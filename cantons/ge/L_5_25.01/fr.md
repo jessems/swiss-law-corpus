@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/170671/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/170672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -302,7 +302,7 @@ Art. 30B(10) Fréquence
 Les contrôles sont effectués une fois tous les 2 ans. En cas de modification notable des émissions d’une installation, le délai peut être modifié en ce qui la concerne.
 Art. 30C(12) Types d’installations
 1 Les installations de puissance calorifique inférieure ou égale à 1 MW sont systématiquement contrôlées par les entreprises de ramonage.
-2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la protection de l’air, du 19 juin 2002.
+2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la protection de l’air, du 22 février 2012 (18).
 
 Section 2(3) Valeurs limites d’émissions – Exigences
 Art. 30D(12) Valeurs limites d’émissions pour l’huile « extra-légère » et le
@@ -322,7 +322,8 @@ maître ramoneur ordonne la remise en état de l’installation qui est effectu�
 cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l’exécution des travaux.(12)
 2 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l’entreprise spécialisée ou par le maître ramoneur. (8)
 3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis au service de la sécurité civile (15) pour quittance.(11)
-4 Si l’installation ne peut être remise en état, un délai d’assainissement est alors fixé par le département conformément aux articles 8 et 10 de l’ordonnance sur la protection de l’air. (6)
+4 Si l’installation ne peut être remise en état, un délai d’assainissement est alors fixé par le département conformément aux articles 8 et 10 de l’ordonnance fédérale sur la protection de
+l’air, du 16 décembre 1985.(6)
 Art. 56(5) Contrôle des appareils
 1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l’Office fédéral de métrologie et d’accréditation. (12)
 2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée au service de la sécurité civile (15) avant le 30 septembre de chaque année. (11)
@@ -689,12 +690,14 @@ Entrée en vigueur
 31.08.2010
 15.06.2011
 29.06.2011
+15.05.2012
 
 10.06.2008
 11.11.2008
 31.08.2010
 23.06.2011
 07.07.2011
+15.05.2012
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
@@ -722,3 +725,4 @@ a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 15. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/2, 2/6, 55/3, 56/2)
 16. n.t. : 58, 58A
 17. n.t. : 1/1
+18. n.t. : rectification selon 7C/1, B 2 05 (30C/2)
