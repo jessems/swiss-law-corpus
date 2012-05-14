@@ -4,21 +4,21 @@ sr: "817.026.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/275"
 title: "Ordinanza dell'UFSP del 12 maggio 2010 sulla gomma di guar originaria o proveniente dall'India"
 lang: "it"
-version: "2010-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/275/20100515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-275-20100515-it-pdf-a.pdf"
+version: "2012-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/275/20120515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-275-20120515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza dell’UFSP
+Ordinanza dell’USAV
 sulla gomma di guar originaria o
 proveniente dall’India
 
 817.026.1
 
-del 12 maggio 2010 (Stato 15 maggio 2010)
+del 12 maggio 2010 (Stato 15 maggio 2012)
 
-L’Ufficio federale della sanità pubblica (UFSP),
-visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle
+L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)1,
+visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20052 sulle
 derrate alimentari e gli oggetti d’uso (ODerr),
 ordina:
 Art. 1
@@ -28,7 +28,7 @@ Oggetto
 La presente ordinanza si applica all’importazione dei prodotti seguenti:
 a.
 
-gomma di guar, cui è attribuito il numero di tariffa doganale2 1302 32 90,
+gomma di guar, cui è attribuito il numero di tariffa doganale3 1302 32 90,
 originaria o proveniente dall’India e destinata al consumo umano;
 
 b.
@@ -42,7 +42,7 @@ Certificato concernente il tenore massimo di pentaclorofenolo (PCP)
 
 1 Un prodotto di cui all’articolo 1 può essere importato in Svizzera soltanto se è
 
-corredato da un certificato secondo l’allegato al regolamento (UE) n. 258/20103 che
+corredato da un certificato secondo l’allegato al regolamento (UE) n. 258/20104 che
 attesta che il prodotto non contiene più di 0,01 mg/kg di PCP.
 2 Il certificato deve essere presentato in tedesco, francese, italiano o inglese.
 3 Il certificato deve essere firmato da un rappresentante autorizzato del ministero
@@ -61,10 +61,14 @@ certificato.
 
 RU 2010 2077
 1
-RS 817.02
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014. Di detta mod è tenuto conto in tutto il presente testo.
 2
-www.tares.ch
+RS 817.02
 3
+www.tares.ch
+4
 Regolamento (UE) n. 258/2010 della Commissione, del 25 mar. 2010, che impone
 condizioni speciali per l’importazione di gomma di guar originaria o proveniente
 dall’India a causa del rischio di contaminazione da pentaclorofenolo e diossine e
@@ -78,7 +82,7 @@ Derrate alimentari e oggetti d'uso
 
 2 Il rapporto deve essere redatto da un laboratorio accreditato secondo la norma
 
-EN ISO/IEC 170254 per l’analisi del PCP nelle derrate alimentari.
+EN ISO/IEC 170255 per l’analisi del PCP nelle derrate alimentari.
 3 Insieme al risultato dell’analisi devono essere indicati:
 
 a.
@@ -103,12 +107,12 @@ Metodi di campionamento e di analisi
 1 Il
 
 campionamento è effettuato dalla competente autorità di controllo indiana
-conformemente alle disposizioni della direttiva 2002/63/CE5.
+conformemente alle disposizioni della direttiva 2002/63/CE6.
 2 L’estrazione ai fini dell’analisi è effettuata mediante un solvente acidificato.
 3 L’analisi
 
 è eseguita conformemente alla versione modificata del metodo
-QuEChERS6. Se è impiegato un altro metodo, va fornita la prova che questo è
+QuEChERS7. Se è impiegato un altro metodo, va fornita la prova che questo è
 altrettanto affidabile.
 Art. 5
 
@@ -127,39 +131,33 @@ Notifica preventiva agli uffici doganali
 
 1 Le partite contenenti prodotti di cui all’articolo 1 devono essere notificate preven-
 
-tivamente all’ufficio doganale interessato7.
+tivamente all’ufficio doganale interessato8.
 2 Nella notifica sono indicati la data e l’ora previsti per l’arrivo della partita; la
 
 notifica avviene mediante fax.
-
-4
-
-5
-
-6
-7
-
-2
-
-Il testo di questa normativa può essere consultato presso l’Ufficio federale della sanità
-pubblica, 3003 Berna, oppure richiesto presso il Centro svizzero d’informazioni sulle
-norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, tel.: 052 224 54 54,
-fax: 052 224 54 74, Internet: http://www.snv.ch, e-mail: verkauf@snv.ch.
-Direttiva 2002/63/CE della Commissione, dell’11 lug. 2002, che stabilisce metodi comunitari di campionamento ai fini del controllo ufficiale dei residui di antiparassitari sui e
-nei prodotti alimentari di origine vegetale e animale e che abroga la direttiva 79/700/CEE,
-GU L 187 del 16.7.2002, pag. 30, rettificata in GU L 171 del 5.5.2004, pag. 3.
-http://www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
-http://www.ezv.admin.ch/kontakt/01972/index.html?lang=it
-
-Gomma di guar originaria o proveniente dall’India
-
 Art. 7
-
-817.026.1
 
 Attività di controllo nell’ambito dell’importazione
 
 1 I controlli ufficiali eseguiti nell’ambito dell’importazione comprendono:
+
+5
+6
+
+7
+8
+
+2
+
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di
+normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Direttiva 2002/63/CE della Commissione, dell’11 lug. 2002, che stabilisce metodi comunitari di campionamento ai fini del controllo ufficiale dei residui di antiparassitari sui e
+nei prodotti alimentari di origine vegetale e animale e che abroga la direttiva 79/700/CEE,
+GU L 187 del 16.7.2002, pag. 30, rettificata in GU L 171 del 5.5.2004, pag. 3.
+www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
+www.ezv.admin.ch/kontakt/01972/index.html?lang=it
+
+Gomma di guar originaria o proveniente dall’India. O dell’USAV
 
 a.
 
@@ -172,6 +170,8 @@ un controllo d’identità;
 c.
 
 un esame della merce.
+
+817.026.1
 
 2 I controlli d’identità e gli esami della merce, compresi il campionamento e l’analisi
 
@@ -194,7 +194,7 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFSP del 17 settembre 20088 sulla gomma di guar originaria o
+L’ordinanza dell’UFSP del 17 settembre 20089 sulla gomma di guar originaria o
 proveniente dall’India è abrogata.
 Art. 10
 
@@ -202,10 +202,14 @@ Entrata in vigore e durata di validità
 
 1 La presente ordinanza entra in vigore il 15 maggio 2010.
 2 Essa ha effetto sino al 14 maggio 2012.
+3 La durata di validità della presente ordinanza è prorogata al 14 maggio 2014.10
 
-8
+9
+10
 
 [RU 2008 4477, 2009 4753]
+Introdotto dal n. I dell’O dell’UFSP dell’11 mag. 2012, in vigore dal 15 mag. 2012
+(RU 2012 2819).
 
 3
 
