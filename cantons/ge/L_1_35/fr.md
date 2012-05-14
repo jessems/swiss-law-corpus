@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/176541/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/176543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ c) les conduites d’eau et d’énergie ainsi que les systèmes d’assainissem
 pouvant résulter d’autres instruments. Sont également prévus, le cas échéant, les secteurs contraignants de gestion des eaux pluviales, conformément au plan général
 d’évacuation des eaux de la commune.
 3 Les plans localisés de quartier mentionnent expressément le contenu de l’alinéa 5 ci-après. Ils indiquent, le cas échéant :
-a) les bâtiments déclarés maintenus en raison de leur intérêt, l’article 90, alinéa 1, de la loi sur les construction et installations diverses, du 14 avril 1988, étant applicable par
+a) les bâtiments déclarés maintenus en raison de leur intérêt, l’article 90, alinéa 1, de la loi sur les constructions et les installations diverses, du 14 avril 1988, étant applicable par
 analogie aux travaux exécutés dans ces immeubles, sous réserve de cas d’intérêts public;
 b) les remaniements parcellaires nécessaires à la réalisation du plan;
 c) les bâtiments dont la démolition est prévue et les arbres à abattre. (24)
@@ -77,8 +77,8 @@ application du plan.(28)
 Déclaration d’utilité publique
 
 6 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2 est déclarée d’utilité publique au sens de l’article
-3, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Les propriétaires peuvent, si nécessaire, demander au Conseil d’Etat de décréter l’expropriation à
-leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi.(24)
+3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (32). Les propriétaires peuvent, si nécessaire, demander au Conseil d’Etat de décréter
+l’expropriation à leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi. (24)
 Délais pour équiper
 
 7 Dans un délai de deux ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
@@ -129,7 +129,7 @@ construction de logements d'utilité publique.
 réalisé des logements d'utilité publique pour au moins un quart du programme et des logements soumis au régime HM, HLM ou en coopérative d'habitation pour au moins un quart du
 programme. Pour permettre la réalisation de ces objectifs, celui qui réalise des logements dans un tel périmètre peut être contraint de céder à l’Etat, à une commune ou à un autre
 organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dans les plans financiers, 25% du périmètre pour la construction de logements d'utilité publique.
-4 La présente disposition est applicable à toute demande déposée dans les 10 ans à compter de son l'entrée en vigueur. A l'issue de cette période, le Conseil d'Etat présente un rapport
+4 La présente disposition est applicable à toute demande déposée dans les 10 ans à compter de son entrée en vigueur. A l'issue de cette période, le Conseil d'Etat présente un rapport
 au Grand Conseil.
 5 Si les circonstances l'exigent, le département des constructions et des technologies de l'information peut accepter de déroger aux proportions énoncées dans le présent article. Dans
 de tels cas, celui qui réalise des logements doit offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du
@@ -345,6 +345,7 @@ Entrée en vigueur
 18.05.2010
 19.11.2010
 23.06.2011
+15.05.2012
 
 30.05.2006
 31.07.2007
@@ -353,6 +354,7 @@ Entrée en vigueur
 18.05.2010
 18.01.2011
 30.08.2011
+15.05.2012
 
 Modifications :
 1. n.t. : 1, 7
@@ -391,3 +393,4 @@ n.t. : 3/3, 3/11-12
 29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
 30. n.t. : 2/1b
 31. n. : 2/4, 4B
+32. n.t. :rectification selon 7C/1, B 2 05 (3/6)
