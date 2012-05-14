@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.15"
 title: "Règlement sur la protection de l'environnement des entreprises"
 lang: "fr"
-version: "2010-12-16"
-source: "https://www.lexfind.ch/tolv/179848/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/179849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31868"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ du 7 décembre 2010
 (Entrée en vigueur : 16 décembre 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : la loi fédérale) et ses ordonnances d'application;
-vu l'ordonnance sur l'utilisation des organismes en milieu confiné, du 25 août 1999;
-vu l'ordonnance sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable, du 15 juin 2001;
-vu l'ordonnance sur les installations de transport par conduites, du 2 février 2000;
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : la loi fédérale), et ses ordonnances d'application;
+vu l'ordonnance fédérale sur l'utilisation des organismes en milieu confiné, du 25 août 1999;
+vu l'ordonnance fédérale sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable, du 15 juin 2001;
+vu l'ordonnance fédérale sur les installations de transport par conduites, du 2 février 2000;
 vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : la loi d'application),
 arrête :
 
@@ -46,7 +46,7 @@ Art. 4 Missions du service
 1 Le service fonctionne en qualité de guichet unique pour les entreprises en matière de protection de l'environnement. Il rend les décisions et préavis concernant les installations
 nouvelles et existantes, les modifications d'installations et les projets d'aménagement et assure le suivi ainsi que les contrôles prévus dans les domaines de sa compétence suivants :
 a) la protection de l'air concernant les installations stationnaires des entreprises, y compris les installations de combustion pour la production de chaleur industrielle au sens de
-l'annexe 3, chiffre 1, alinéa 1, lettres b, c et d, de l'ordonnance sur la protection de l'air, du 16 décembre 1985;
+l'annexe 3, chiffre 1, alinéa 1, lettres b, c et d, de l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985;
 b) la protection contre le bruit des entreprises;
 c) la protection contre les accidents majeurs pour les entreprises, voies de communication et installations de transport par conduites;
 d) la sécurité biologique en matière d'utilisation confinée des organismes.
@@ -76,17 +76,17 @@ b) de la loi d'application et des règlements suivants :
 1° le règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 11 avril 2001,
 2° le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août
 2001,
-3° le règlement sur la protection de l'air, du 19 juin 2002,
+3° le règlement sur la protection de l'air, du 22 février 2012 (1),
 4° le règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;
-c) de l'ordonnance sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable, du 15 juin 2001;
-d) de l'ordonnance sur l'utilisation des organismes en milieu confiné, du 25 août 1999.
+c) de l'ordonnance fédérale sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable, du 15 juin 2001;
+d) de l'ordonnance fédérale sur l'utilisation des organismes en milieu confiné, du 25 août 1999.
 Art. 7 Préavis
 Le service émet les préavis qui relèvent de sa compétence en application :
 a) de la loi fédérale et de ses ordonnances d’application, notamment en matière d'étude de l'impact sur l'environnement, de protection contre les accidents majeurs et les
 organismes dangereux pour l'environnement et de taxe d'incitation sur les composés organiques volatils;
-b) de l'ordonnance sur l'utilisation des organismes en milieu confiné, du 25 août 1999;
-c) de l'ordonnance sur les installations de transport par conduites, du 2 février 2000;
-d) de l'ordonnance sur le registre des rejets de polluants et des transferts de déchets et de polluants dans les eaux usées, du 15 décembre 2006;
+b) de l'ordonnance fédérale sur l'utilisation des organismes en milieu confiné, du 25 août 1999;
+c) de l'ordonnance fédérale sur les installations de transport par conduites, du 2 février 2000;
+d) de l'ordonnance fédérale sur le registre des rejets de polluants et des transferts de déchets et de polluants dans les eaux usées, du 15 décembre 2006;
 e) des dispositions relatives à l'aménagement du territoire, en matière de prévention des accidents majeurs;
 f) de la loi sur l'énergie, du 18 septembre 1986, et de son règlement d'application, du 31 août 1988, en matière d'autorisations de climatiser.
 Art. 8 Dossier d'aménagement
@@ -118,12 +118,12 @@ par le requérant au service.
 2 Les alinéas 3 à 6 de l'article 9 du présent règlement sont applicables.
 3 Le service communique sa décision au requérant ainsi que, le cas échéant, le dossier d'aménagement muni d'un visa.
 Art. 11 Cadastre cantonal des risques
-1 Le service établit et tient à jour le cadastre cantonal des risques au sens de l'ordonnance sur la protection contre les accidents majeurs, du 27 février 1991.
+1 Le service établit et tient à jour le cadastre cantonal des risques au sens de l'ordonnance fédérale sur la protection contre les accidents majeurs, du 27 février 1991.
 2 Le cadastre des risques prend la forme de cartes électroniques géoréférencées. Il est constitué notamment par l'ensemble des données récoltées dans le cadre des attributions
 générales du service décrites dans le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
 l'environnement, du 21 août 2001.
-3 Sur demande, le service fournit des renseignements aux services concernés, à la Confédération et à la population, dans les limites prescrites par l'ordonnance sur la protection contre
-les accidents majeurs, du 27 février 1991, et la loi sur l'information du public, l'accès aux documents et la protection des données personnelles, du 5 octobre 2001.
+3 Sur demande, le service fournit des renseignements aux services concernés, à la Confédération et à la population, dans les limites prescrites par l'ordonnance fédérale sur la
+protection contre les accidents majeurs, du 27 février 1991, et la loi sur l'information du public, l'accès aux documents et la protection des données personnelles, du 5 octobre 2001.
 
 Chapitre III Emoluments
 Art. 12 Emoluments
@@ -217,10 +217,17 @@ K 1 70.15
 
 R sur la protection de l’environnement des entreprises
 
-Modification : néant
-
 Date d'adoption
-07.12.2010
 
 Entrée en vigueur
+
+07.12.2010
+
 16.12.2010
+
+15.05.2012
+
+15.05.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (6/b 3°)
