@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.04"
 title: "Règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale"
 lang: "fr"
-version: "2011-10-31"
-source: "https://www.lexfind.ch/tolv/174341/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/174342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31322"
 format: "pdf"
 ---
@@ -78,8 +78,8 @@ Art. 11 Recours
 Le délai pour recourir contre une décision de refus ou de retrait de l'assistance juridique est de 10 jours. Il court dès le lendemain de la notification de la décision. Le recours n'a pas
 d'effet suspensif.
 Art. 12 Conseil juridique
-Dans le présent règlement, le conseil juridique peut être un avocat ou un mandataire professionnellement qualifié au sens de l'article 10 de la loi d’application du code civil et du code
-des obligations, du 7 mai 1981.
+Dans le présent règlement, le conseil juridique peut être un avocat ou un mandataire professionnellement qualifié au sens de l'article 10 de la loi d’application du code civil suisse et
+autres lois fédérales en matière civile, du 28 novembre 2010(2).
 Art. 13 Nomination
 1 Le conseil juridique choisi par la personne requérante est en règle générale nommé. La personne requérante doit produire l'accord écrit du conseil juridique.
 2 Un autre conseil juridique peut être nommé d'office, notamment pour assurer un tournus entre conseils juridiques, lorsque la nomination d'un avocat breveté ne se justifie pas ou
@@ -169,11 +169,14 @@ civile, administrative et pénale
 01.01.2011
 
 31.10.2011
+15.05.2012
 
 31.10.2011
+15.05.2012
 
-Modification :
+Modifications :
 1. a. : 16/3 (ATF 2C_725/2010)
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
 
 RSG
 
@@ -191,8 +194,11 @@ civile, administrative et pénale
 01.01.2011
 
 31.10.2011
+15.05.2012
 
 31.10.2011
+15.05.2012
 
-Modification :
+Modifications :
 1. a. : 16/3 (ATF 2C_725/2010)
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
