@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/172642/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/172643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -145,8 +145,8 @@ résulter des réparations ou de la reconstruction.
 Art. 13 Travaux
 1 Les propriétaires privés sont tenus de tolérer sur leurs fond les passages, dépôts et travaux qu’exigent l’entretien et la surveillance des ouvrages dépendant de la voie publique et des
 canalisations des services publics qui s’y trouvent, sous réserve de la réparation du préjudice causé.
-2 Les indemnités sont fixées, sur requête de la partie la plus diligente, par le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36, alinéa 1,
-de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933.(35)
+2 Les indemnités sont fixées, sur requête de la partie la plus diligente, par le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi
+sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(36).(35)
 
 Section 6 Sécurité de la circulation
 Art. 14 Sécurité de la circulation
@@ -317,8 +317,8 @@ Section 5 Transfert de chemins privés au domaine public
 Art. 46 Expropriation
 1 Lors de la création d’une nouvelle voie publique par expropriation d’un chemin privé, l’indemnité d’expropriation est compensée à due concurrence avec la participation des
 propriétaires intéressés aux frais que nécessiterait la remise en état du chemin.
-2 La répartition des frais est réglée conformément aux articles 42 et 43. Le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36, alinéa 1, de
-la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, est toutefois seul compétent pour procéder à l’expertise prévue à l’article 43.(35)
+2 La répartition des frais est réglée conformément aux articles 42 et 43. Le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur
+l’expropriation pour cause d’utilité publique, du 10 juin 1933(36), est toutefois seul compétent pour procéder à l’expertise prévue à l’article 43. (35)
 Art. 47 Cession par tous les ayants droit
 Lorsque tous les propriétaires d’un chemin privé offrent de le céder gratuitement et libre de toute charge ou servitude, l’autorité communale doit incorporer ce chemin au domaine public
 s’il remplit les conditions suivantes :
@@ -452,8 +452,8 @@ doivent être raccordés à l’égout chaque fois que cela est possible.
 Art. 68 Eaux s’écoulant sur un terrain situé en aval de la voie publique
 1 Tout propriétaire d’un terrain situé en aval d’une voie publique est tenu d’en recevoir les eaux et de pourvoir à leur écoulement.
 2 Toutefois, s’il en résulte de graves inconvénients pour le propriétaire ou si les frais d’établissement des ouvrages nécessaires lui imposent une charge excessive, il peut, par simple
-requête, saisir le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36, alinéa 1, de la loi sur l’expropriation pour cause d’utilité publique, du
-10 juin 1933, qui tranche les contestations.(35)
+requête, saisir le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
+1933(36), qui tranche les contestations. (35)
 Art. 69 Eaux usées
 Il est interdit de déverser des eaux usées et fécales dans les rigoles et les fossés des voies publiques.
 
@@ -679,12 +679,14 @@ Entrée en vigueur
 26.09.2010
 01.01.2011
 22.09.2011
+15.05.2012
 
 01.01.2009
 18.05.2010
 01.01.2011
 01.01.2011
 27.09.2011
+15.05.2012
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -731,3 +733,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 33. a. : 92
 34. n.t. : rectification selon 7C/1, B 2 05 (93/1)
 35. n.t. : rectification selon 216A/3a, B 1 01 (13/2, 46/2, 68/2)
+36. n.t. : rectification selon 7C/1, B 2 05 (13/2, 46/2, 68/2)
