@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173013/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/173014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -98,9 +98,9 @@ Art. 11 Demande de congé scolaire
 1 L’école professionnelle se prononce sur la demande de congé scolaire présentée par une personne en formation ou par son représentant légal ou sa représentante légale.
 2 L’école professionnelle statue en concertation avec l’office sur les demandes de congé individuel ou collectif de plus d’une semaine.
 
-Chapitre II Formation professionnelle de deux ans
+Chapitre II Formation professionnelle de 2 ans
 Art. 12 Dossier d'admission
-1 Avant de procéder à l’approbation d’un contrat d’apprentissage destiné à une formation professionnelle de deux ans (ci-après : formation avec attestation), l’office constitue un dossier
+1 Avant de procéder à l’approbation d’un contrat d’apprentissage destiné à une formation professionnelle de 2 ans (ci-après : formation avec attestation), l’office constitue un dossier
 d’admission qui est soumis à la signature des parties au contrat d’apprentissage.
 2 Lors de l’admission, la personne candidate à la formation avec attestation est informée que la filière de formation qu’elle envisage de suivre ne conduit pas à l’obtention du certificat
 fédéral de capacité. Les difficultés rencontrées par la personne candidate sont mentionnées dans le dossier d’admission.
@@ -125,10 +125,10 @@ a) un soutien spécifique à la préparation aux examens;
 b) un fractionnement des examens;
 c) une prolongation de la durée de la formation.
 
-Chapitre III Formation professionnelle initiale de trois ou quatre ans
+Chapitre III Formation professionnelle initiale de 3 ou 4 ans
 Art. 15 Mesures particulières
-1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de trois ou quatre ans (ci-après : formation avec
-certificat) en concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
+1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de 3 ou 4 ans (ci‑après : formation avec certificat) en
+concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
 2 L’office peut soumettre une personne en formation avec certificat à un examen intermédiaire, soit de sa propre initiative, soit à la demande de l’école professionnelle, du prestataire de
 la formation, des représentants légaux de la personne en formation ou du commissaire ou de la commissaire de formation lorsque :
 a) il y a doute sur les aptitudes professionnelles de la personne en formation, notamment si ses résultats sont insuffisants;
@@ -138,15 +138,25 @@ b) la formation à la pratique professionnelle de la personne en formation ne se
 s'assure du suivi de la mesure et de son évaluation.
 
 Titre IV Formation professionnelle supérieure
-Art. 16 Surveillance et procédure de reconnaissance
-1 L’office exerce la surveillance des filières de formation professionnelle supérieure proposées par les établissements privés d’enseignement autorisés par la Confédération.
-2 La demande en vue de la reconnaissance par la Confédération des filières de formation et des études postdiplômes des écoles supérieures doit être soumise à l’office, qui se
-prononce et transmet à l’Office fédéral de la formation professionnelle et de la technologie (ci-après : l’office fédéral) la demande accompagnée de sa prise de position.
-3 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur demande de reconnaissance à l’office fédéral.
+Art. 16(5) Procédure de reconnaissance et surveillance
+1 Conformément aux articles 16 à 18 de l'ordonnance fédérale concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
+supérieures, du 11 mars 2005, l'office préavise les demandes de reconnaissance des filières de formation professionnelle supérieure.
+2 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur demande de reconnaissance à l’Office fédéral de la formation
+professionnelle et de la technologie (ci-après : l’office fédéral).
+3 L'office exerce la surveillance des écoles supérieures lorsqu'elles offrent des filières de formation reconnues par l'office fédéral.
+4 Dès réception de la décision de reconnaissance de la filière par l'office fédéral, l'office réexamine, tous les 3 ans, si les conditions de reconnaissance sont toujours respectées.
+5 L'office désigne 2 personnes expertes indépendantes, afin de procéder à l'examen des conditions de reconnaissance dans un délai de 3 mois. L'école peut demander de récuser les
+personnes expertes désignées en cas de doute fondé sur leur indépendance.
+6 Les personnes expertes sont spécialisées dans le domaine d'enseignement de la filière examinée.
+7 A l'occasion d'une visite chez le prestataire de formation, les personnes expertes examinent, dans le cadre d'un entretien avec la direction de l'école supérieure, si les conditions
+formelles liées à la reconnaissance sont toujours respectées.
+8 Sur la base des résultats transmis par les personnes expertes, l'office rédige un rapport à l'intention de l'office fédéral. Le rapport doit être transmis au plus tard 6 mois après le début
+de l'examen.
 Art. 17 Examens professionnels cantonaux
 1 Les associations professionnelles qui organisent des filières de formation supérieure conduisant à l’obtention d’un brevet cantonal établissent un règlement d’examen qui est soumis à
 l’approbation du département après consultation du conseil interprofessionnel pour la formation.
-2 L’organisation de l’examen professionnel cantonal est confiée à une commission d’examen.
+2 L'organisation de l'examen professionnel cantonal est confiée à une commission d'examen. Ses membres sont nommés par le Conseil d'Etat pour un mandat de 4 ans. Ils sont
+rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.(5)
 3 Le règlement d’examen fixe en particulier :
 a) la composition et les attributions de la commission d’examen;
 b) les conditions d’admission à l’examen;
@@ -156,15 +166,21 @@ e) les conditions de réussite et de répétition;
 f) le titre décerné aux personnes qui ont passé avec succès l’ensemble des examens;
 g) la taxe d’examen, le cas échéant.
 4 Les examens sont placés sous la surveillance du département, dont un représentant ou une représentante est membre de droit de la commission d’examen.
-Art. 18 Opposition et recours
-1 Les décisions prises par la commission d’examen prévue à l’article 17, alinéa 2, du présent règlement, ainsi que celles prises par un établissement privé d’enseignement au sens de
-l’article 16, alinéa 1, du présent règlement, peuvent faire l’objet d’une opposition auprès de l’office dans un délai de 30 jours à compter de la notification de la décision.
-2 Pour le surplus, la procédure est régie par l’article 48, alinéas 2 et 3, de la loi, applicable par analogie.
+Art. 18(5) Recours
+1 Peuvent faire l'objet d'un recours auprès de l'office dans un délai de 30 jours à compter de la notification de la décision :
+a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
+b) les décisions prises par un établissement privé d'enseignement supérieur (ES) reconnu par l'office fédéral et ayant un mandat du canton au sens de l'article 61, alinéa 1, lettre
+a, de la loi fédérale sur la formation professionnelle, du 13 décembre 2002.
+2 Les décisions relatives à une évaluation ou à une appréciation selon un système de notes ou par toute autre méthode peuvent faire l'objet d'un recours uniquement pour motif
+d'illégalité ou d'arbitraire.
+3 Les décisions de l'office peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur notification.
+4 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, s'applique.
 Art. 19 Délivrance des brevets cantonaux
 1 Le brevet cantonal, muni du sceau officiel, est signé par la conseillère ou le conseiller d’Etat chargé du département.
 2 L’office tient le rôle des brevets cantonaux délivrés.
 
 Titre V Cours interentreprises
+
 Art. 20 Organisation des cours interentreprises
 1 Avec le concours du département, l’organisation des cours interentreprises incombe aux associations professionnelles. A défaut d’association professionnelle en mesure d’assurer
 cette tâche, l’office recourt aux cours interentreprises intercantonaux.
@@ -179,7 +195,6 @@ Art. 21 Contenu et durée des cours interentreprises
 que jusqu’à concurrence de la durée maximale d’heures prescrites dans les ordonnances fédérales sur la formation professionnelle.
 3 La fondation (1) en faveur de la formation professionnelle et continue se prononce sur la prise en charge financière de la durée supplémentaire sollicitée, en application de l’article 60,
 alinéa 4, lettre a, de la loi, lorsqu’une association professionnelle organisatrice de cours interentreprises lui en fait la demande dûment motivée.
-
 Art. 22 Fréquentation des cours interentreprises et dispense
 1 La fréquentation des cours interentreprises est obligatoire. Le prestataire de formation libère la personne en formation pour lui permettre de suivre les cours interentreprises,
 conformément à l’article 4, alinéa 2, du présent règlement.
@@ -210,7 +225,7 @@ Art. 25 Examens partiels
 1 Les examens partiels, au sens de l’article 39, alinéa 1, de la loi, font partie des procédures de qualification permettant d’attester les qualifications acquises par une personne en
 formation.
 2 En conformité avec les ordonnances fédérales sur la formation professionnelle, le département favorise l’organisation d’examens partiels.
-3 En application de l’article 31, alinéa 2, du présent règlement, la décision relative au résultat d’un examen partiel peut faire l’objet d’une opposition écrite.
+3 En application de l'article 31, alinéas 1 et 3, du présent règlement, la décision relative au résultat d'un examen partiel peut faire l'objet d'un recours écrit. (5)
 Art. 26 Formation professionnelle initiale destinée aux adultes
 1 La formation destinée aux personnes adultes qui se préparent en vue de l’obtention d’une attestation fédérale de formation professionnelle ou d’un certificat fédéral de capacité est
 gratuite, pour autant que les personnes concernées soient domiciliées ou contribuables dans le canton sans interruption depuis une année au moins au moment du dépôt de leur
@@ -237,7 +252,9 @@ formation ou à une autre procédure de qualification équivalente.
 4 Une absence injustifiée à une épreuve comptant pour les examens de fin de formation ou prévue dans le cadre d’une procédure de qualification équivalente est sanctionnée par
 l’attribution de la note 1,0.
 Art. 28 Dispositions particulières pour les personnes handicapées
-1 L’office prend les mesures propres à faciliter l’examen de fin de formation et la procédure de qualification des personnes handicapées.
+1 L'office prend les mesures propres à faciliter l'examen de fin de formation et la procédure de qualification des personnes handicapées ou des jeunes à besoins éducatifs particuliers,
+au sens de la loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008. Les personnes en formation sont informées de ces
+possibilités en début de formation.(5)
 2 L’office permet aux personnes handicapées de disposer des moyens auxiliaires spécifiques dont elles ont besoin. Il peut leur accorder un délai supplémentaire pour la restitution des
 travaux d’examens.
 Art. 29 Fraude à l'examen
@@ -250,11 +267,22 @@ c) invalidation de l’ensemble des examens de la session concernée.
 Art. 30 Cours pour experts et expertes aux examens
 Les experts et les expertes participant aux procédures de qualification doivent suivre les cours pour experts et expertes spécifiques aux formations évaluées, prévus à l’article 47 de la
 loi.
-Art. 31 Opposition et recours
-1 La procédure de recours est régie par l’article 48 de la loi.
-2 Les décisions relatives aux examens partiels et à la procédure de reconnaissance et de validation des acquis, en application de l’article 82, alinéas 2 et 6, de la loi, peuvent faire
-l’objet d’une opposition écrite auprès de l’office dans un délai de 30 jours à compter de leur communication. Pour le surplus, la procédure est régie par l’article 48, alinéas 2 et 3, de la
-loi.
+
+Art. 31(5) Recours
+1 La décision relative au résultat de la procédure de qualification, au sens des articles 39, alinéa 1 (examens partiels), 48 ou 82, alinéa 6, de la loi, suite à une évaluation ou à une
+appréciation selon un système de notes ou par toute autre méthode, peut faire l'objet d'un recours auprès de l'office uniquement pour motif d'illégalité ou d'arbitraire.
+2 Les décisions visées à l'article 83 de la loi peuvent faire l'objet d'un recours auprès de l'office.
+3 Le recours contre les décisions visées aux alinéas 1 et 2 doit être motivé et adressé par écrit à l'office dans les 30 jours à compter de la notification de la décision.
+4 Les décisions de l'office sur recours visées à l'alinéa 3 peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur
+notification.
+5 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, s'applique.
+Art. 31A(5) Duplicata et émolument
+L'office est autorisé à percevoir un émolument de 30 F pour toute demande de duplicata relatif aux documents suivants :
+a) une attestation cantonale;
+b) une attestation fédérale de formation;
+c) un certificat fédéral de capacité;
+d) un bulletin de notes;
+e) un contrat d'apprentissage.
 
 Titre VII Qualité et surveillance
 Art. 32 Critères de qualité de la formation professionnelle en entreprise
@@ -266,7 +294,6 @@ d) la collaboration avec l'ensemble des partenaires impliqués dans le processus
 2 Les entreprises formatrices ainsi que l'office utilisent la carte qualité reconnue au niveau fédéral.
 3 Dans le cadre de la surveillance, l'office peut apporter un soutien aux formateurs et aux formatrices à la pratique professionnelle ainsi qu'aux personnes en formation afin d'améliorer
 les conditions de formation et de prévenir les échecs.
-
 Art. 33 Surveillance de la formation professionnelle en entreprise
 1 La surveillance de la formation professionnelle en entreprise permet de vérifier :
 a) le respect des dispositions légales fédérales et cantonales en matière de formation professionnelle;
@@ -326,13 +353,14 @@ permettre à la personne en formation de poursuivre sa formation professionnelle
 
 Titre VIII Reconnaissance de titres privés
 Chapitre I Généralités
-Art. 39 Autorité de reconnaissance et principes généraux
-1 Le département peut reconnaître, dans le domaine des professions régies par la loi, un titre délivré par une association professionnelle, une institution d'utilité publique ou un
-organisme de formation privé (ci-après : institution).
+Art. 39(5) Autorité de reconnaissance et principes généraux
+
+1 Le département peut reconnaître, dans le domaine des professions régies par la loi, un titre délivré par une association professionnelle, une institution d'utilité publique, un organisme
+de formation privé ou un centre de formation rattaché à une collectivité publique (ci-après : institution).
 2 Pour être habilitée à déposer une demande de reconnaissance, l'institution doit :
-a) être au bénéfice d'une autorisation préalable délivrée en application des dispositions légales et réglementaires sur l'enseignement privé et, notamment, ouvrir ses cours à toute
-personne capable de les suivre, sans opérer de distinction d'appartenance politique, syndicale ou religieuse;
-b) être au bénéfice d'une certification/qualité conformément à l'article 3, alinéa 1, du règlement d'application de la loi sur la formation continue des adultes, du 13 décembre 2000.
+a) répondre aux exigences légales et réglementaires applicables en matière de sécurité, d'hygiène, de salubrité et présenter toute garantie de moralité;
+b) ouvrir ses cours à toute personne capable de les suivre, sans opérer de distinction d'appartenance politique, syndicale ou religieuse;
+c) être au bénéfice d'une certification/qualité conformément à l'article 3, alinéa 1, du règlement d'application de la loi sur la formation continue des adultes, du 13 décembre 2000.
 Art. 40 Conditions de reconnaissance
 1 Seul peut faire l'objet d'une reconnaissance le titre délivré à la suite d'une formation continue à des fins professionnelles.
 2 Le titre soumis à la procédure de reconnaissance doit se rapporter à un dispositif de formation :
@@ -353,7 +381,6 @@ a) le règlement général de la formation qui contient :
 1° le libellé de l'action de formation,
 2° les objectifs de l'action de formation,
 3° l'indication du public cible auquel est destinée l'action de formation,
-
 4° le plan de formation comprenant le contenu détaillé (matière) et la grille horaire,
 5° la dotation horaire en périodes de 45 minutes,
 6° les conditions d'admission (niveau de formation requis) et le niveau de formation à atteindre,
@@ -412,9 +439,11 @@ Art. 52 Modalités de financement
 1 Le département décide de l’octroi des indemnités et des aides financières (ci-après : contributions financières).
 2 Les contributions financières sont calculées sur la base soit :
 a) d’une unité de prestations;
+
 b) d’une unité horaire;
 c) d’une indemnité journalière déterminée en fonction du nombre de personnes en formation.
-3 Le département définit les critères de calcul en se fondant sur la catégorisation des bénéficiaires et sur la nature de leurs activités.
+3 Le département définit les critères de calcul en se fondant sur les catégorisations des bénéficiaires et sur la nature de leurs activités. Il se réfère, pour déterminer les montants
+octroyés, aux coûts définis au niveau suisse par les instances intercantonales et fédérales compétentes pour une prestation similaire.(5)
 4 Demeurent réservées les dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 Art. 53 Conditions d'octroi
 1 Peuvent bénéficier d’une contribution financière les associations professionnelles ainsi que les établissements et institutions de formation réputés d'utilité publique qui remplissent les
@@ -436,7 +465,6 @@ Art. 55(1) Détermination de l'effectif des salariés
 1 Avant le 31 août, les caisses d'allocations familiales communiquent l'effectif des salariés déterminant le montant de la cotisation à l'administration de la fondation en faveur de la
 formation professionnelle et continue (ci-après : la fondation) au moyen d'une formule ad hoc.
 2 Les employeurs et employeuses tenus au versement de la cotisation sont déterminés par l'article 23 de la loi sur les allocations familiales, du 1 er mars 1996.
-
 Art. 56 Détermination de la masse salariale générale
 1 Le montant de la masse salariale générale, au sens de l'article 61, alinéas 2 et 3, de la loi, est communiqué par l'office cantonal de la statistique (enquête annuelle).
 2 Il est tenu compte des salaires versés au cours de l'année civile précédant celle de la fixation de la cotisation.
@@ -492,6 +520,7 @@ Art. 65 Commission et experts
 2 Le conseil peut faire appel à des experts.
 Art. 66 Indemnités
 Les personnes participant aux séances du conseil et des commissions convoquées par le secrétariat reçoivent une indemnité dont le montant est fixé par le Conseil d’Etat.
+
 Art. 67(1) Organe de contrôle de la comptabilité de la fondation
 Sous réserve de la compétence de l’inspection cantonale des finances, le contrôle de la comptabilité de la fondation est soumis à une société fiduciaire agréée par la Chambre des
 experts comptables, conformément à l’article 12 des statuts de la fondation.
@@ -520,7 +549,6 @@ c) la nature des actions prévues, telles qu'elles sont notamment définies à l
 d) le contenu des programmes, la durée, l'époque et la périodicité des interventions ou des cours;
 e) les effectifs et les caractéristiques des bénéficiaires;
 f) le budget détaillé (frais d'enseignement, administratifs, subventions fédérales et cantonales éventuelles).
-
 Art. 70 Présentation des requêtes
 1 Les dispositions du présent titre sont complétées :
 a) en ce qui concerne les cours interentreprises, par les articles 20 à 24 relatifs au subventionnement et à l'organisation de ces cours;
@@ -575,14 +603,16 @@ peuvent en demander la convocation.
 3 Les décisions ne lient pas les départements concernés.
 Art. 81 Bureau
 Sur convocation de son président ou de sa présidente, le bureau se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre.
+
 Art. 82(2) Indemnités
 Les participants et participantes aux séances des groupes de travail convoqués par le secrétariat sont rémunérés selon les modalités prévues par le règlement sur les commissions
 officielles, du 10 mars 2010.
 
-Chapitre II Groupe pour le développement de la politique de formation continue à des fins professionnelles
+Chapitre II(5) Groupes rattachés au conseil interprofessionnel
+Section 1(5) Groupe pour le développement de la politique de formation continue à des fins professionnelles
 Art. 83 Institution
 1 Il est institué un groupe pour le développement de la politique de formation continue à des fins professionnelles (ci-après : groupe).
-2 Le groupe est rattaché au conseil interprofessionnel pour la formation.
+2 Le groupe est rattaché au conseil interprofessionnel.
 Art. 84 Attributions
 De sa propre initiative ou sur mandat, le groupe a pour attributions :
 a) de promouvoir le développement d'une politique de formation continue à des fins professionnelles;
@@ -594,30 +624,63 @@ b) de proposer toutes mesures qui favorisent notamment :
 5° la transparence de l’offre par une information relative au dispositif mis en place;
 c) de prendre en compte les besoins du marché du travail.
 Art. 85 Nomination et composition
-1 Le groupe comprend 14 membres nommés pour 4 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel pour la formation.
+1 Le groupe comprend 14 membres nommés pour 4 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel.
 2 Il est composé :
-a) de 2 personnes représentant le bureau du conseil interprofessionnel pour la formation désignées parmi les personnes représentant les associations professionnelles
-d’employeurs et d’employeuses ainsi que les associations professionnelles de travailleurs et travailleuses;
+a) de 2 personnes représentant le bureau du conseil interprofessionnel désignées parmi les personnes représentant les associations professionnelles d’employeurs et
+d’employeuses ainsi que les associations professionnelles de travailleurs et travailleuses;
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant l'office cantonal de l'emploi;
 d) de 2 personnes représentant les centres de formation des établissements publics;
 e) de 2 personnes représentant les centres de formation d'entreprises privées;
 f) de 2 personnes représentant les institutions publiques de formation continue;
 g) de 2 personnes représentant les institutions réputées d'utilité publique;
-
 h) de 2 personnes représentant les institutions privées de formation continue.
 Art. 86 Séance et secrétariat
-1 Sur convocation de son président ou de sa présidente, le groupe se réunit au moins trois fois par année.
+1 Sur convocation de son président ou de sa présidente, le groupe se réunit au moins 3 fois par année.
 2 Le groupe peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
-3 La présidence du groupe est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel pour la formation.
+3 La présidence du groupe est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel.
 4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe. Le groupe peut faire appel à des experts.
 5 Les membres du groupe et des sous-groupes sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (2)
+
+Section 2(5) Groupe pour l’encouragement à la qualification et à l’insertion professionnelle (EQIP)
+Art. 86A(5) Institution
+1 Il est institué un groupe pour l'encouragement à la qualification et à l'insertion professionnelle (ci-après : groupe EQIP).
+2 Le groupe EQIP est rattaché au conseil interprofessionnel.
+Art. 86B(5) Attributions
+De sa propre initiative ou sur mandat, le groupe EQIP a pour attributions :
+a) de développer les réseaux et les synergies entre les institutions cantonales et communales;
+b) d'identifier et de diffuser les bonnes pratiques en matière de prise en charge et d'insertion professionnelle;
+c) d'identifier les freins éventuels à la collaboration interinstitutionnelle et de proposer des solutions;
+d) de développer, diffuser et mettre à jour l'information sur les prestations disponibles pour l'ensemble des professionnels concernés;
+e) d'identifier les lacunes de couverture de l'offre sur la base d'un système ad hoc et de proposer des mesures aux instances compétentes;
+f) de publier annuellement un rapport sur la qualification des jeunes en rupture en y intégrant les données satistiques.
+Art. 86C(5) Nomination et composition
+1 Le groupe EQIP comprend 13 membres nommés pour 4 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel.
+2 Il est composé :
+a) de 2 personnes représentant le bureau du conseil interprofessionnel, désignées parmi les personnes représentant les associations professionnelles d'employeurs et
+d'employeuses ainsi que les associations professionnelles de travailleurs et de travailleuses;
+b) d'une personne représentant la direction générale de l'office;
+c) d'une personne représentant la direction générale de l'enseignement post-obligatoire;
+d) d'une personne représentant la direction générale de l'office de la jeunesse;
+e) d'une personne représentant la direction générale de l'office cantonal de l'emploi;
+f) d'une personne représentant la direction générale de l'Hospice général;
+g) d'une personne représentant la Fondation genevoise pour l'animation socioculturelle;
+h) de 2 personnes représentant l'Association des communes genevoises;
+i) d'une personne représentant la Ville de Genève;
+j) d'une personne représentant la direction générale de l'office cantonal de l’assurance-invalidité;
+k) d'une personne représentant la direction du service de la recherche en éducation.
+Art. 86D(5) Séance et secrétariat
+1 Sur convocation de son président ou de sa présidente, le groupe EQIP se réunit au moins 4 fois par année.
+2 Le groupe EQIP peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
+3 La présidence du groupe EQIP est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel.
+4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe EQIP, qui peut faire appel également à d'autres experts.
+5 Les membres du groupe EQIP et des sous-groupes sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 
 Chapitre III Commissions de formation professionnelle et sous-commissions par champs professionnels
 ou par métiers
 Art. 87 Institution des commissions de formation professionnelle
-Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation professionnelle (ci-après : la commission) pour chaque pôle de formation
-au sens de l’article 1 du présent règlement.
+Après consultation du conseil interprofessionnel, il est institué une commission de formation professionnelle (ci-après : la commission) pour chaque pôle de formation au sens de
+l’article 1 du présent règlement.
 Art. 88 Composition de la commission
 1 Une commission comporte autant de membres que l'exige l'application de l'article 79 de la loi, mais pas moins de 18 membres.
 2 Elle comprend en nombre égal des personnes représentant les associations professionnelles d’employeurs et d’employeuses, de travailleurs et de travailleuses des métiers
@@ -625,6 +688,7 @@ regroupés au sein du pôle de formation concerné, ainsi que des personnes repr
 3 Dans la composition de la commission, il est tenu compte de la structure et de l’organisation du pôle de formation.
 Art. 89 Organisation de la commission
 1 Une commission se réunit aussi souvent qu'il est nécessaire mais au moins une fois par an; le tiers de ses membres peut en demander la convocation.
+
 2 Le président ou la présidente de la commission peut convoquer une séance extraordinaire.
 3 L'office établit l'ordre du jour de la première séance de la législature et convoque les membres de la commission. Jusqu'à désignation du bureau conformément à l'article 90 du
 présent règlement, la présidence de la première séance est exercée par une personne représentant l'office.
@@ -657,8 +721,10 @@ ou d'expertes dont elle détermine le mandat.
 7 L’office assure l’animation, la coordination et le secrétariat des commissions spécifiques.
 
 Titre XI Dispositions finales et transitoires
-Art. 93 Clause abrogatoire
-Le règlement d’application de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 1 er juillet 1987, est abrogé.
+Art. 93(5) Clause abrogatoire
+Sont abrogés :
+a) le règlement d’application de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 1 er juillet 1987;
+b) le règlement fixant l’émolument pour l’établissement de duplicata en matière d’apprentissage, du 19 mai 1967.
 Art. 94 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er avril 2008.
 Art. 95 Dispositions transitoires
@@ -682,7 +748,6 @@ Chapitre I Allocations d’apprentissage
 Art. 1A Bénéficiaires
 1 Sous réserve des conditions posées à l’article 97 de la loi, sont considérées comme apprentis, au sens du présent règlement, les personnes :
 a) au bénéfice d’un contrat d’apprentissage et qui suivent une formation régie par la loi;
-
 b) qui suivent une formation élémentaire ou pratique ainsi que les élèves des ateliers de préapprentissage;
 c) qui, réalisant les conditions préalables posées par l’article 41, alinéa 1, de la loi fédérale sur la formation professionnelle, du 19 avril 1978 (ci‑après : la loi fédérale), se
 préparent à l’examen de fin d’apprentissage après s’être inscrites auprès de l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office).
@@ -703,6 +768,7 @@ a) l’apprenti confédéré ou étranger qui ne figure pas ou dont le répondan
 b) le répondant de l’apprenti ou celui-ci s’il n’est pas astreint au paiement de l’impôt sur la totalité de ses revenus, en vertu des immunités fiscales prévues en matière
 internationale.
 Art. 5 Poursuite normale de l’apprentissage
+
 1 Est considéré comme poursuivant normalement son apprentissage au sens de l’article 100, lettre b, de la loi, l’apprenti :
 a) qui accomplit sa formation conformément à la législation fédérale et cantonale applicable en la matière;
 b) qui est normalement promu à l’école professionnelle;
@@ -768,7 +834,6 @@ défini à l’article 11 du présent règlement.
 2 Au moment de l’inscription, le service prend en charge la moitié de la taxe d’écolage.
 3 Au terme de la formation, le service procède au remboursement de la somme complémentaire avancée par le requérant, y compris la taxe d’examen.
 Art. 12A Exonération de taxes en vue de l'intégration dans une voie de formation postobligatoire
-
 1 A titre subsidiaire, l'exonération de la taxe des cours dispensés par une institution ou un établissement défini à l'article 11 du présent règlement peut être accordée à des personnes
 libérées de la scolarité obligatoire qui ne sont pas apprenties. Toutefois, le bénéficiaire doit participer à un programme conduit sous la responsabilité de l'office pour la remise à niveau
 en vue d'une intégration dans la voie de l'apprentissage ou dans une voie scolaire postobligatoire.
@@ -788,6 +853,7 @@ Dans la mesure où les conditions et modalités d’octroi, prévues à l’arti
 a) les frais de matériel dûment justifiés par la direction du cours;
 b) les frais éventuels de déplacement hors du canton par un moyen de transport public, sur la base du montant de l’abonnement le moins onéreux.
 Art. 16 Achat d’outillage et d’ouvrages professionnels
+
 1 Un subside pour l’achat d’outillage et d’ouvrages professionnels peut être accordé au bénéficiaire d’une allocation d’apprentissage.
 2 Le montant maximal du subside est fixé à 460 F par année scolaire.
 3 Pour pouvoir bénéficier du subside, le requérant est tenu d’adresser au service une demande préalable, dûment motivée et cautionnée par le maître d’apprentissage.
@@ -853,7 +919,6 @@ Art. 21 Exonération de taxes
 2 Le requérant s’acquitte, à l’inscription, de la totalité de la taxe d’écolage. Le service lui rembourse la moitié de ce montant, en principe dans le mois qui suit la communication de sa
 demande.
 3 Au terme du perfectionnement, le service procède au remboursement de la somme complémentaire avancée par le requérant, y compris la taxe d’examen.
-
 Art. 22 Conditions
 1 Le requérant est tenu, pour pouvoir bénéficier du remboursement :
 a) prévu à l’article 21, alinéa 2, du présent règlement, de retourner au service un questionnaire dûment complété, accompagné d’une attestation du paiement effectué;
@@ -872,6 +937,7 @@ Art. 24 Achat d’outillage et d’ouvrages professionnels
 3 Pour pouvoir bénéficier du subside, le requérant est tenu d’adresser au service une demande préalable et de fournir tout document justificatif requis.
 
 Titre IV Dispositions générales
+
 Art. 25 Conditions générales d’octroi et procédure d’examen des demandes
 1 Les allocations de perfectionnement, les prêts et les exonérations de taxes ne sont accordés que si la formation préalable et l’expérience professionnelle du requérant permettent de
 penser qu’il doit pouvoir en tirer profit de la formation ou du perfectionnement envisagé.
@@ -926,3 +992,6 @@ Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, 
 18.05.2010 18.05.2010
 4. n.t. : rectification selon 7C/1, B 2 05 (51/1)
 01.01.2011 01.01.2011
+5. n. : 31A, section 1 du chap. II du titre X, section 2 du chap. II du titre X, 86A, 86B, 86C, 86D;
+09.05.2012 15.05.2012
+n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
