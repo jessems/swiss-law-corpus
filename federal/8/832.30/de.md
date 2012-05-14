@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20100701-de-pdf-a.pdf"
+version: "2012-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20120515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20120515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung, VUV)
-vom 19. Dezember 1983 (Stand am 1. Juli 2010)
+vom 19. Dezember 1983 (Stand am 15. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
 Allgemeinen Teil des Sozialversicherungsrechts (ATSG),
-die Artikel 81–88 des Bundesgesetzes vom 20. März 19812 über die
-Unfallversicherung (Gesetz/UVG)
+die Artikel 79 Absatz 1, 81–88 und 96 Buchstaben c und f des Bundesgesetzes vom
+20. März 19812 über die Unfallversicherung (Gesetz/UVG)
 sowie auf Artikel 40 des Arbeitsgesetzes vom 13. März 19643 (ArG),4
 verordnet:
 
@@ -64,8 +64,8 @@ SR 832.20
 3
 SR 822.11
 4
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
+Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 15. Mai 2012
+(AS 2012 2405).
 5
 Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3138).
@@ -129,12 +129,14 @@ d.
 die Flugsicherungsanlagen innerhalb und ausserhalb der Flugplätze und die
 Bereitstellung, den Einsatz und die Instandhaltung der notwendigen Hilfsmittel, Einrichtungen und Geräte von Luftfahrtbetrieben.
 
-Aufgehoben durch Ziff. II der V vom 6. Nov. 2002 (AS 2002 4228).
+Aufgehoben durch Ziff. II der V vom 6. Nov. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 4228).
 [AS 1976 1573, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 Art. 21 Ziff. 4,
 1988 1561, 1991 1459 Art. 22 Ziff. 2. AS 1994 1947 Art. 140 Abs. 1 Ziff. 1]. Siehe heute
 die Strahlenschutzverordnung vom 22. Juni 1994 (SR 814.501).
 SR 746.1
-Aufgehoben durch Ziff. II der V vom 6. Nov. 2002 (AS 2002 4228).
+Aufgehoben durch Ziff. II der V vom 6. Nov. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 4228).
 
 832.30
 
@@ -388,10 +390,10 @@ Durchführungsorgan nach den Artikeln 47–51 über die Beizugspflicht eine Verf
 
 6
 
-Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
+Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
 Siehe die SchlB Änd. vom 1. Juni 1993 am Ende der vorliegenden V.
 Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen
-und Spezialisten der Arbeitssicherheit in Kraft seit 1. Jan. 1997 (AS 1996 3121).
+und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996 3121).
 
 832.30
 
@@ -440,7 +442,7 @@ Rechtsmittel ergreifen wie der Arbeitgeber.
 26
 
 Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen
-und Spezialisten der Arbeitssicherheit in Kraft seit 1. Jan. 1997 (AS 1996 3121).
+und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996 3121).
 SR 822.116
 Eingefügt durch Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen
 und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996 3121).
@@ -1187,13 +1189,13 @@ a. Verhütung von Berufsunfällen
 1 Die SUVA beaufsichtigt die Anwendung der Vorschriften über die Verhütung von
 
 Berufsunfällen in folgenden Betrieben:
-
 56
 57
 
 58
 
-Bezeichnung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
+Bezeichnung gemäss Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993
+(AS 1993 1895).
 Fassung des Satzes gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
 Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997
 (AS 1996 3121).
@@ -1346,7 +1348,7 @@ gesundheitsgefährdende Arbeiten einführen.
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1393).
 Eingefügt durch Art. 17 Abs. 2 der Druckgeräteverwendungsverordnung vom
-15. Juni 2007 (AS 2007 2943).
+15. Juni 2007, in Kraft seit 1. Juli 2007 (AS 2007 2943).
 
 21
 
@@ -1411,8 +1413,8 @@ Die Koordinationskommission kann insbesondere:
 
 22
 
-Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
-Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
+Eingefügt durch Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
+Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
 
 832.30
 
@@ -1544,7 +1546,7 @@ zung zusammen und koordiniert gleichartige Bestrebungen.
 
 24
 
-Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
+Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
 
 832.30
 
@@ -1736,25 +1738,179 @@ Vermittlung den Mitbericht der SUVA ein.
 
 3. Kapitel:73 Datenbank der Koordinationskommission
 Art. 69a
-1 Die Arbeitssicherheits-Vollzugsdatenbank der Koordinationskommission wird von
 
-der SUVA betrieben.
-2 Die folgenden Stellen können zur Beaufsichtigung der Anwendung sowie zum
+Vollzugsdatenbank
 
-Vollzug der Vorschriften über die Arbeitssicherheit und die Sicherheit technischer
-Einrichtungen und Geräte mittels Abrufverfahren auf diese Datenbank zugreifen:
+1 Die
+
+Koordinationskommission sorgt für die Einrichtung eines automatisierten
+Systems zur Verwaltung von Daten im Rahmen des Vollzugs der Vorschriften über
+die Arbeitssicherheit (Vollzugsdatenbank).
+
+2 Die SUVA betreibt den Teil der Vollzugsdatenbank, der ihrer Zuständigkeit für die
+
+Arbeitssicherheit entspricht.
+3 Das SECO betreibt den Teil der Vollzugsdatenbank, den es aufgrund von Arti-
+
+kel 85 Absatz 1 Buchstabe d der Verordnung 1 vom 10. Mai 200074 zum Arbeitsgesetz führt.
+Art. 69b
+
+Zweck
+
+Die Vollzugsdatenbank dient:
 a.
 
-die SUVA;
+den Durchführungsorganen zur Erfassung, Planung, Durchführung, Koordination und Auswertung ihrer Aufsichts- und Vollzugsmassnahmen;
 
 b.
 
-die eidgenössischen und kantonalen Durchführungsorgane des ArG;
+der Koordinationskommission zur Erfüllung ihrer Aufgaben, insbesondere
+derjenigen gemäss den Artikeln 52–58;
 
 c.
 
-die Fachorganisationen, wenn sie der Vertrag mit der SUVA nach Artikel 51
-zum Zugriff berechtigt.
+zur Erstellung von Auswertungen im Rahmen der Arbeitssicherheit.
+
+Art. 69c
+
+Inhalt der Vollzugsdatenbank
+
+Die Vollzugsdatenbank enthält:
+
+72
+73
+74
+
+28
+
+a.
+
+Daten über die Zuständigkeiten und Tätigkeiten der Durchführungsorgane;
+
+b.
+
+anonymisierte Schadendaten, die nach Artikel 79 Absatz 1 des Gesetzes
+erhoben werden;
+
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917). Fassung gemäss Ziff. I
+der V vom 25. April 2012, in Kraft seit 15. Mai 2012 (AS 2012 2405).
+SR 822.111
+
+832.30
+
+Verordnung
+
+c.
+
+folgende Betriebsdaten:
+1. Identifikationsnummer des Betriebs gemäss der Verordnung vom
+30. Juni 199375 über das Betriebs- und Unternehmensregister (BURV)
+oder gemäss Bundesgesetz vom 18. Juni 201076 über die Unternehmens-Identifikationsnummer (UIDG),
+2. Versicherer,
+3. Versicherungsnummer oder Policennummer.
+
+Art. 69d
+
+Dateneingabe
+
+1 Die Durchführungsorgane gemäss den Artikeln 47–49 geben die Daten nach Arti-
+
+kel 69c Buchstabe a in die Vollzugsdatenbank ein.
+2 Die Versicherer liefern die Daten nach Artikel 69c Buchstaben b und c direkt an
+
+die Betreiber der Vollzugsdatenbanken nach Artikel 69a Absätze 2 oder 3 respektive
+über das Organ, das die Daten nach Artikel 79 Absatz 1 des Gesetzes verwaltet.
+Art. 69e
+
+Zugriffsberechtigung
+
+1 Die Durchführungsorgane und das Sekretariat der Koordinationskommission sind
+
+zugriffsberechtigt.
+2 Auf Betriebsdaten nach Artikel 69c Buchstabe c dürfen neben dem Sekretariat der
+
+Koordinationskommission jedoch einzig die Durchführungsorgane des ArG zugreifen.
+3 Die Koordinationskommission bestimmt die Einzelheiten der Zugriffsberechtigun-
+
+gen. Diese sind insbesondere zum Schutz von persönlichen oder betriebsspezifischen
+Daten sowie im Hinblick auf mögliche Interessenkonflikte so weit wie nötig zu
+beschränken.
+Art. 69f
+
+Bekanntgabe von Daten an Dritte
+
+1 Die Koordinationskommission kann interessierten Behörden, Organisationen und
+
+Privaten anonymisierte Daten für eigene Auswertungen zur Verfügung stellen. Sie
+kann den Interessierten zu diesem Zweck Auszüge aus der Vollzugsdatenbank
+abgeben oder beschränkte Zugriffsberechtigungen erteilen.
+2 Sie stellt sicher, dass durch die Bekanntgabe von Daten an Dritte insbesondere
+
+nicht auf die Identität von in der Vollzugsdatenbank erfassten Betrieben, beteiligten
+Behörden, Versicherten oder Versicherern geschlossen werden kann.
+Art. 69g
+
+Schutz vor Datenverlust, Protokoll und Datensicherheit
+
+1 Die zur Dateneingabe, -bearbeitung und -zugriff berechtigten Stellen treffen die
+
+technischen und organisatorischen Massnahmen, damit ihre Daten vor Verlust und
+
+75
+76
+
+SR 431.903
+SR 431.03
+
+29
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
+gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder Entwendung geschützt
+sind.
+2 Die Betreiber der Vollzugsdatenbanken nach Artikel 69a Absätze 2 und 3
+
+müssen
+dafür sorgen, dass beim Zugriff auf schaden- und betriebsrelevante Daten (Art. 69c
+Bst. b und c) automatisch protokolliert wird, welche Benutzerinnen oder welche
+Benutzer wann auf die Vollzugsdatenbank zugegriffen haben. Die Versicherer
+erhalten auf Anfrage bei der SUVA oder dem SECO Auszüge dieser Protokolle.
+Art. 69h
+
+Leistungsaufträge für den Betrieb der Vollzugsdatenbank
+
+Die Koordinationskommission kann mit den für den Betrieb der Vollzugsdatenbank
+zuständigen Stellen (Art. 69a Abs. 2 und 3) Leistungsaufträge über die Einzelheiten,
+insbesondere über deren Aufgaben und Entschädigungen abschliessen.
+Art. 69i
+
+Auskunftsrecht
+
+1 Betriebe haben das Recht, bei der für den Betrieb der Vollzugsdatenbank zustän-
+
+digen Stelle (Art. 69a) oder bei den zuständigen Durchführungsorganen Auskunft
+über die sie betreffenden Daten zu verlangen.
+2 Die Stelle oder das zuständige Durchführungsorgan gibt den Inhalt der Daten
+
+innert 30 Tagen seit Erhalt des Auskunftsbegehrens vollständig, unentgeltlich und in
+der Regel schriftlich bekannt.
+3 Die Auskunftsberechtigten können verlangen, dass unrichtige Daten, die sie betref-
+
+fen, berichtigt, ergänzt oder aus der Vollzugsdatenbank entfernt werden.
+Art. 69j
+
+Datenqualität und -berichtigung
+
+1 Für die Richtigkeit, Aktualität und Vollständigkeit der Daten ist diejenige Stelle
+
+verantwortlich, welche die Daten liefert oder in die Vollzugsdatenbank eingibt.
+2 Stellen die Auskunftsberechtigten oder Zugriffsberechtigten fehlerhafte oder nicht
+
+aktuelle Eintragungen fest, so veranlasst das Sekretariat der Koordinationskommission die Berichtigung der entsprechenden Daten.
 
 Vierter Titel: Arbeitsmedizinische Vorsorge
 1. Kapitel: Unterstellung
@@ -1764,15 +1920,7 @@ Art. 70
 Arbeitsarten eigen sind, sowie zur Verhütung gewisser in der Person des Arbeitnehmers liegenden Unfallgefahren kann die SUVA einen Betrieb, einen Betriebsteil
 oder einen Arbeitnehmer durch Verfügung den Vorschriften über die arbeitsmedizinische Vorsorge unterstellen.
 
-72
-73
-
-28
-
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2374).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2917).
+30
 
 832.30
 
@@ -1826,7 +1974,7 @@ stehende Arbeitnehmer, über deren Eignung kein Entscheid vorliegt, müssen spä
 ten, vorgesehen sind, müssen sofort gemeldet werden. Die Eintrittsuntersuchung
 muss vor der Arbeitsaufnahme erfolgen. Der Arbeitnehmer darf nicht bei der gefähr-
 
-29
+31
 
 832.30
 
@@ -1839,7 +1987,7 @@ bezogen hat.
 suchungen vor der Arbeitsaufnahme durchführen lassen oder selbst durchführen,
 wenn bereits kurzdauernde Einsätze zu einer Gefährdung der Arbeitnehmer führen
 können oder der Eignungsentscheid für die weitere Ausbildung der Arbeitnehmer
-bedeutsam ist.74
+bedeutsam ist.77
 Art. 73
 
 Kontrolluntersuchungen
@@ -1879,11 +2027,11 @@ während welcher der Arbeitnehmer ihr ausgesetzt war, angeben. Die Entscheide
 
 Auflösung des Arbeitsverhältnisses dem Arbeitnehmer zuhanden des neuen Arbeitgebers auszuhändigen.
 
-74
+77
 
-30
+32
 
-Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
+Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
 
 832.30
 
@@ -1900,7 +2048,7 @@ durchgeführt, so darf der Arbeitnehmer bei der gefährdenden Arbeit nicht besch
 
 Folge eine damit zusammenhängende Berufskrankheit, verschlimmert sich diese
 oder erleidet er wegen der in seiner Person liegenden Gefährdung einen Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG gekürzt
-oder verweigert.75
+oder verweigert.78
 
 3. Kapitel: Ausschluss gefährdeter Arbeitnehmer
 Art. 78
@@ -1915,7 +2063,7 @@ mit.
 2 Die Nichteignung kann nur dann verfügt werden, wenn der Arbeitnehmer bei der
 
 weiteren Ausübung seiner bisherigen Tätigkeit einer erheblichen Gefährdung ausgesetzt ist. Sie kann befristet oder dauernd sein. Die Verfügung muss auf die Beratungs- und Entschädigungsmöglichkeiten (Art. 82, 83 und 86) verweisen.
-3 …76
+3 …79
 
 Art. 79
 
@@ -1934,15 +2082,15 @@ Wirkung der Entscheide
 Frist gültig, für die eine Kontrolluntersuchung (Art. 73) angesetzt worden ist. Die
 Gültigkeit endet jedoch vorzeitig, wenn die Eignung in der Zwischenzeit durch
 
-75
-76
+78
+79
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3921).
-Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994
-(AS 1994 1947).
+Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994, mit
+Wirkung seit 1. Okt. 1994 (AS 1994 1947).
 
-31
+33
 
 832.30
 
@@ -1959,7 +2107,7 @@ Frist aufnehmen. Ist er bereits mit einer solchen Arbeit beschäftigt, so muss e
 auf den von der SUVA festgesetzten Zeitpunkt verlassen.
 4 Der Arbeitgeber ist für den Vollzug der Verfügung mitverantwortlich.
 
-Art. 8177
+Art. 8180
 
 Nichtbefolgung einer Verfügung
 
@@ -1976,18 +2124,18 @@ Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer kann vo
 der SUVA persönliche Beratung beanspruchen. Die SUVA hat ihn über die praktische Tragweite des Ausschlusses umfassend zu informieren und ihm die Stellen
 bekannt zu geben, an die er sich bei der Suche eines geeigneten Arbeitsplatzes
 wenden kann.
-Art. 82a78
+Art. 82a81
 
 Gebühren
 
-Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198279 über
+Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198282 über
 die Unfallversicherung gilt sinngemäss.
 
-77
-78
-79
+80
+81
+82
 
-32
+34
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3921).
@@ -2023,7 +2171,7 @@ Art. 85
 Auszahlung
 
 1 Das Übergangstaggeld wird monatlich im Nachhinein ausbezahlt.
-2 …80
+2 …83
 
 3. Abschnitt: Übergangsentschädigung
 Art. 86
@@ -2033,9 +2181,6 @@ Anspruch
 1 Der Arbeitnehmer, der von einer Arbeit befristet oder dauernd ausgeschlossen oder
 
 nur als bedingt geeignet erklärt worden ist, erhält vom Versicherer eine Übergangsentschädigung, wenn er:
-
-80
-
 a.
 
 durch die Verfügung trotz persönlicher Beratung, trotz Bezuges von Übergangstaggeld und trotz des ihm zumutbaren Einsatzes, den ökonomischen
@@ -2055,17 +2200,20 @@ ein Anspruch auf Übergangstaggeld erloschen ist, beim Versicherer jenes
 Arbeitgebers, bei dem er zur Zeit des Erlasses der Verfügung gearbeitet hat,
 ein entsprechendes Gesuch stellt.
 
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
+2 Konnte der Arbeitnehmer innerhalb der in Absatz 1 Buchstabe b erwähnten Frist
 
-33
+von zwei Jahren wegen Krankheit, Mutterschaft, Unfall, Militärdienst oder Arbeits83
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3921).
+
+35
 
 832.30
 
 Verhütung von Unfällen und Berufskrankheiten
 
-2 Konnte der Arbeitnehmer innerhalb der in Absatz 1 Buchstabe b erwähnten Frist
-
-von zwei Jahren wegen Krankheit, Mutterschaft, Unfall, Militärdienst oder Arbeitslosigkeit die gefährdende Arbeit während mehr als einem Monat nicht ausüben, so
+losigkeit die gefährdende Arbeit während mehr als einem Monat nicht ausüben, so
 wird die Frist um die Dauer der Verhinderung verlängert.
 3 Hat der Arbeitnehmer die gefährdende Arbeit einzig deshalb nicht während der in
 
@@ -2086,7 +2234,7 @@ Berufskrankheit, die mit der in der Verfügung bezeichneten Arbeit zusammenhäng
 so kann die Übergangsentschädigung an diese Leistungen ganz oder teilweise angerechnet werden.
 3 Die Übergangsentschädigung wird während höchstens vier Jahren ausgerichtet.
 
-Art. 8881
+Art. 8884
 
 Auszahlung
 
@@ -2098,16 +2246,20 @@ Art. 89
 1 Trifft das Übergangstaggeld oder die Übergangsentschädigung mit anderen Sozial-
 
 versicherungsleistungen zusammen, so wird es oder sie nach Artikel 69 ATSG
-gekürzt.82
+gekürzt.85
 2 Die Übergangsentschädigung wird nach Artikel 21 Absätze 1 und 4 ATSG gekürzt
 
-oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:83
+oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:86
+a.
 
-81
-82
-83
+84
+85
+86
 
-34
+36
+
+die Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen
+nicht befolgt hat;
 
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1393).
@@ -2119,11 +2271,6 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 832.30
 
 Verordnung
-
-a.
-
-die Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen
-nicht befolgt hat;
 
 b.
 
@@ -2169,29 +2316,29 @@ e.
 
 die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission;
 
-f.84 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 12. Juni 200985 über die Produktesicherheit im Bereich der
+f.87 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 12. Juni 200988 über die Produktesicherheit im Bereich der
 Arbeitssicherheit.
+Art. 92
 
-84
+Verwendung des Prämienzuschlages
 
-85
+Die SUVA führt über die Verwendung des Prämienzuschlages eine gesonderte
+Rechnung, die sie mit einem Bericht alljährlich bis Ende Juli des folgenden Jahres
+87
+
+88
 
 Eingefügt durch Ziff. II 1 der V vom 27. März 2002 (AS 2002 853). Fassung gemäss
 Anhang 4 Ziff. II 9 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit
 1. Juli 2010 (AS 2010 2583).
 SR 930.11
 
-35
+37
 
 832.30
-Art. 92
 
 Verhütung von Unfällen und Berufskrankheiten
 
-Verwendung des Prämienzuschlages
-
-Die SUVA führt über die Verwendung des Prämienzuschlages eine gesonderte
-Rechnung, die sie mit einem Bericht alljährlich bis Ende Juli des folgenden Jahres
 dem Bundesrat zur Genehmigung und der Koordinationskommission zur Kenntnis
 unterbreitet. Der genehmigte Bericht wird der Öffentlichkeit zugänglich gemacht.
 Art. 93
@@ -2246,19 +2393,18 @@ tungen nach der Vergütungsordnung (Art. 54) den betreffenden Durchführungsorga
 3 Die Koordinationskommission kann die Abrechnungen der Durchführungsorgane
 
 revidieren oder durch eine Revisionsstelle revidieren lassen.
-
-36
-
-832.30
-
-Verordnung
-
 Art. 97
 
 Befreiung vom Prämienzuschlag
 
 Die privaten Haushalte sind von der Entrichtung des Prämienzuschlages für die
 Verhütung von Berufsunfällen und Berufskrankheiten befreit.
+
+38
+
+832.30
+
+Verordnung
 
 2. Kapitel: Verhütung von Nichtberufsunfällen
 Art. 98
@@ -2302,21 +2448,25 @@ Nichtberufsunfällen für die BfU.
 2 Die Versicherer rechnen über die Verwendung des Prämienzuschlages gesondert
 ab.
 
-…86
+…89
 Art. 101
 
-86
+Sechster Titel: …
+Art. 102 und 10390
 
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
+89
+90
 
-37
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
+(AS 2000 2917).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3921).
+
+39
 
 832.30
 
 Verhütung von Unfällen und Berufskrankheiten
-
-Sechster Titel: …
-Art. 102 und 10387
 
 Siebter Titel: Schlussbestimmungen
 Art. 104
@@ -2333,50 +2483,29 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 23. Dezember 196088 über die Verhütung von Berufskrankheiten;
+die Verordnung vom 23. Dezember 196091 über die Verhütung von Berufskrankheiten;
 
 b.
 
-die Verordnung vom 8. Mai 196889 über die Koordination der Durchführung
+die Verordnung vom 8. Mai 196892 über die Koordination der Durchführung
 des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes auf
 dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
 
 c.
 
-die Verfügung vom 9. Februar 197090 des Eidgenössischen Departementes
+die Verfügung vom 9. Februar 197093 des Eidgenössischen Departementes
 des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196591 betreffend Zusammensetzung und Entschädigung der gemäss
+die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196594 betreffend Zusammensetzung und Entschädigung der gemäss
 Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
 
 Art. 106
 
 Änderung bisherigen Rechts
 
-…92
-
-87
-88
-89
-90
-91
-92
-
-38
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
-[AS 1960 1660]
-[AS 1968 617]
-[AS 1970 283]
-[AS 1965 81]
-Die Änderungen können unter AS 1983 1968 konsultiert werden.
-
-832.30
-
-Verordnung
-
+…95
 Art. 107
 
 Weitergeltung von Erlassen
@@ -2384,32 +2513,52 @@ Weitergeltung von Erlassen
 Folgende Erlasse bleiben vorläufig in Kraft:
 a.
 
-die Verordnung III vom 26. März 196993 zum Bundesgesetz über die Arbeit
+91
+92
+93
+94
+95
+96
+
+40
+
+die Verordnung III vom 26. März 196996 zum Bundesgesetz über die Arbeit
 in Industrie, Gewerbe und Handel (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben), für das Plangenehmigungs- und Betriebsbewilligungsverfahren sowie für die allgemeine Gesundheitsvorsorge;
+
+[AS 1960 1660]
+[AS 1968 617]
+[AS 1970 283]
+[AS 1965 81]
+Die Änderungen können unter AS 1983 1968 konsultiert werden.
+[AS 1969 561. AS 1993 2553 Art. 41 Abs. 1]
+
+832.30
+
+Verordnung
 
 b.
 
-die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten94, die gestützt auf das Bundesgesetz vom 13. Juni 191195 über die Kranken- und Unfallversicherung erlassen worden sind;
+die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten97, die gestützt auf das Bundesgesetz vom 13. Juni 191198 über die Kranken- und Unfallversicherung erlassen worden sind;
 
 c.
 
-die Verordnung vom 12. Mai 197196 über Unfallverhütungsmassnahmen bei
+die Verordnung vom 12. Mai 197199 über Unfallverhütungsmassnahmen bei
 landwirtschaftlichen Neu- und Umbauten;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196097 über die technischen Massnahmen zur Verhütung von Berufskrankheiten, die durch chemische Stoffe verursacht werden;
+die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 1960100 über die technischen Massnahmen zur Verhütung von Berufskrankheiten, die durch chemische Stoffe verursacht werden;
 
 e.
 
 die Verfügung I des Eidgenössischen Volkswirtschaftsdepartementes vom
-8. September 194898 über die technischen Massnahmen zur Verhütung und
+8. September 1948101 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge;
 
 f.
 
 die Verfügung II des Eidgenössischen Volkswirtschaftsdepartementes vom
-10. Oktober 195199 über die technischen Massnahmen zur Verhütung und
+10. Oktober 1951102 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge.
 
 Art. 108
@@ -2420,7 +2569,7 @@ Art. 108
 
 schen Weisungen sowie die rechtskräftigen Verfügungen über die Unterstellung von
 Betrieben unter die Vorschriften über die medizinischen Vorbeugungsmassnahmen
-der Verordnung vom 23. Dezember 1960100 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung
+der Verordnung vom 23. Dezember 1960103 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung
 oder Nichteignung.
 2 Bestehende Gebäude und andere Konstruktionen sowie bestehende technische Ein-
 
@@ -2428,32 +2577,6 @@ richtungen und Geräte, die den Anforderungen dieser Verordnung nicht entspreche
 dürfen nur dann weiter benützt werden, wenn die Sicherheit der Arbeitnehmer durch
 andere ebenso wirksame Massnahmen gewährleistet wird, dies jedoch spätestens bis
 31. Dezember 1987.
-93
-94
-95
-
-[AS 1969 561. AS 1993 2553 Art. 41 Abs. 1]
-SR 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
-[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
-1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
-Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350,
-1995 511. AS 1995 1328 Anhang Ziff. 1]
-96
-[AS 1971 749. AS 2005 4289 Art. 85 Bst. g]
-97
-SR 832.321.11
-98
-[AS 1948 970. AS 2005 4289 Art. 85 Bst. e]
-99
-SR 832.323.112
-100 [AS 1960 1660]
-
-39
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
-
 3 Die in Artikel 86 Absatz 1 Buchstabe b (Anspruch auf Übergangsentschädigung)
 
 festgesetzte Frist von zwei Jahren gilt auch dann, wenn der Arbeitnehmer die zur
@@ -2464,13 +2587,38 @@ Art. 109
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
+97
+98
 
-Schlussbestimmung der Änderung vom 1. Juni 1993101
+99
+100
+101
+102
+103
+
+SR 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
+[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
+1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
+Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350,
+1995 511. AS 1995 1328 Anhang Ziff. 1]
+[AS 1971 749. AS 2005 4289 Art. 85 Bst. g]
+SR 832.321.11
+[AS 1948 970. AS 2005 4289 Art. 85 Bst. e]
+SR 832.323.112
+[AS 1960 1660]
+
+41
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
+Schlussbestimmung der Änderung vom 1. Juni 1993104
 Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
 dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel 11b.
 
-101
+104
 
-40
+42
 
 AS 1993 1895
