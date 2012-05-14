@@ -5,140 +5,82 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/194"
 title: "Verordnung des UVEK vom 30. April 2003 über die Zertifizierung von nicht durch die Verordnung (EU) Nr. 1178/2011 geregelten Flugsimulatoren (VJAR-FSTD)"
 short: "VJAR-FSTD"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/194/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-194-20090501-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/194/20120515/de/xml/fedlex-data-admin-ch-eli-cc-2003-194-20120515-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung des UVEK
-über die Zertifizierung von Flugsimulatoren
-
 748.222.4
 
-(VJAR-FSTD)1
-vom 30. April 2003 (Stand am 1. Mai 2009)
+Verordnung des UVEK <br>über die Zertifizierung von nicht durch die Verordnung (EU) Nr. 1178/2011 geregelten Flugsimulatoren<sup>[^1]</sup>
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation,
-gestützt auf Artikel 138a der Luftfahrtverordnung vom 14. November 19732,
+(VJAR-FSTD)[^2]
+
+vom 30. April 2003 (Stand am 15. Mai 2012)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation,
+
+gestützt auf Artikel 138*a* der Luftfahrtverordnung vom 14. November 1973[^3],
+
 verordnet:
-Art. 13
 
-Gegenstand
+###### Art. 1[^4] Gegenstand
 
-1 Mit dieser Verordnung werden die folgenden von der Organisation der gemeinsa-
+<sup>1</sup>
 
-men Luftfahrtbehörden (JAA: Joint Aviation Authorities)4 herausgegebenen JARReglemente über die Zertifizierung von Flugsimulatoren (JAR-FSTD) für an- wendbar erklärt:
-a.
+Mit dieser Verordnung werden die folgenden von der Organisation der gemeinsamen Luftfahrtbehörden (JAA: Joint Aviation Authorities)[^5] herausgegebenen JAR-Reglemente über die Zertifizierung von Flugsimulatoren (JAR‑FSTD) für an- wendbar erklärt:
 
-JAR-FSTD (A) – Aeroplane Flight Simulation Training Devices;
+- a. JAR-FSTD (A) – Aeroplane Flight Simulation Training Devices;
+- b. JAR-FSTD (H) – Helicopter Flight Simulation Training Devices.
 
-b.
+<sup>1bis</sup> Diese Verordnung gilt nur für Lizenzen, auf welche die Verordnung (EU) Nr. 1178/2011[^6] nicht anwendbar ist.[^7]
 
-JAR-FSTD (H) – Helicopter Flight Simulation Training Devices.
+<sup>2</sup> Im Geltungsbereich dieser Verordnung richten sich die Rechte und Pflichten der Betreiber von Flugsimulatoren nach den JAR‑FSTD-Reglementen.[^8]
 
-2 Die Rechte und Pflichten der Betreiber von Flugsimulatoren richten sich nach den
+###### Art. 2 Offizielle Fassung
 
-JAR-FSTD-Reglementen.
-Art. 2
+<sup>1</sup> Die Reglemente sind in der von der JAA publizierten Fassung verbindlich. Sie werden nicht übersetzt.
 
-Offizielle Fassung
+<sup>2</sup> Die Reglemente werden in der Amtlichen Sammlung nicht veröffentlicht. Sie können beim Bundesamt für Zivilluftfahrt (BAZL[^9])[^10] eingesehen oder beim zuständigen Dienst der JAA[^11] erworben werden.
 
-1 Die Reglemente sind in der von der JAA publizierten Fassung verbindlich. Sie
+###### Art. 3 Erteilung der JAR-FSTD[^12]-Zertifikate
 
-wer- den nicht übersetzt.
-2 Die
+Das BAZL stellt die Zertifikate nach den JAR-FSTD-Reglementen (JAR-FSTD-Certificate) aus.
 
-Reglemente werden in der Amtlichen Sammlung nicht veröffentlicht. Sie
-können beim Bundesamt für Zivilluftfahrt (BAZL5)6 eingesehen oder beim zuständigen Dienst der JAA7 erworben werden.
+###### Art. 4 Richtlinien
 
-AS 2003 1139
-1
-Fassung gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1565).
-2
-SR 748.01
-3
-Fassung gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1565).
-4
-Adresse: Joint Aviation Authorities, Saturnusstraat 8–10, P.O. Box 3000,
-NL-2130 KA Hoofddorp, Niederlande (www.jaa.nl).
-5
-Ausdruck gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1565). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-6
-Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch)
-(siehe AS 2009 1565).
-7
-Adresse: IHS Aviation Information, 15 Iverness Way Est, Englewood, CO 80112,
-USA (www.ihsaviation.com); Bezugsadresse in der Schweiz: SNV Schweizerische
-Normen-Vereinigung, Bürglistrasse 29, CH-8400 Winterthur (www.snv.ch) )
-(siehe AS 2009 1565)..
+<sup>1</sup> Das BAZL kann Richtlinien erlassen, die die Bestimmungen der JAR-FSTD-Reglemente ergänzen, um insbesondere den technischen Besonderheiten und Entwicklungen Rechnung zu tragen.
 
-1
+<sup>2</sup> Die Richtlinien können beim BAZL eingesehen oder erworben werden.
 
-748.222.4
-Art. 3
+###### Art. 5 Verweigerung, Entzug oder Einschränkung eines JAR‑FSTD‑Zertifikates
 
-Luftfahrt
+Das BAZL kann in Anwendung von Artikel 92 des Luftfahrtgesetzes vom 21. Dezember 1948[^13] die Erteilung eines JAR‑FSTD-Zertifikates verweigern, ein solches und die damit verbundenen Rechte vorübergehend oder dauernd entziehen oder dessen Gültigkeitsbereich beschränken, namentlich wenn die Person, die sich für ein STD-Zertifikat bewirbt oder ein solches besitzt:
 
-Erteilung der JAR-FSTD8-Zertifikate
+- a. die Anforderungen der JAR-FSTD-Reglemente oder des nationalen Rechts nicht oder nicht mehr erfüllt;
+- b. die JAR-FSTD-Reglemente oder das nationale Recht in schwerer Weise oder wiederholt verletzt;
+- c. die ihr auferlegten Gebühren nicht bezahlt hat.
 
-Das BAZL stellt die Zertifikate nach den JAR-FSTD-Reglementen (JAR-FSTDCertificate) aus.
-Art. 4
+###### Art. 6 Ausnahmen
 
-Richtlinien
+<sup>1</sup> Das BAZL kann in begründeten Fällen Ausnahmen von einzelnen Bestimmungen dieser Verordnung bewilligen, namentlich um Härtefälle abzuwenden oder der technischen Entwicklung Rechnung zu tragen.
 
-1 Das
+<sup>2</sup> Es kann die Ausnahmen befristen und mit Bedingungen und Auflagen versehen.
 
-BAZL kann Richtlinien erlassen, die die Bestimmungen der JAR-FSTDReglemente ergänzen, um insbesondere den technischen Besonderheiten und Entwicklungen Rechnung zu tragen.
-
-2 Die Richtlinien können beim BAZL eingesehen oder erworben werden.
-
-Art. 5
-
-Verweigerung, Entzug oder Einschränkung eines
-JAR-FSTD-Zertifikates
-
-Das BAZL kann in Anwendung von Artikel 92 des Luftfahrtgesetzes vom
-21. Dezember 19489 die Erteilung eines JAR-FSTD-Zertifikates verweigern, ein solches und die damit verbundenen Rechte vorübergehend oder dauernd entziehen oder
-dessen Gültigkeitsbereich beschränken, namentlich wenn die Person, die sich für ein
-STD-Zertifikat bewirbt oder ein solches besitzt:
-a.
-
-die Anforderungen der JAR-FSTD-Reglemente oder des nationalen Rechts
-nicht oder nicht mehr erfüllt;
-
-b.
-
-die JAR-FSTD-Reglemente oder das nationale Recht in schwerer Weise
-oder wiederholt verletzt;
-
-c.
-
-die ihr auferlegten Gebühren nicht bezahlt hat.
-
-Art. 6
-
-Ausnahmen
-
-1 Das BAZL kann in begründeten Fällen Ausnahmen von einzelnen Bestimmungen
-
-dieser Verordnung bewilligen, namentlich um Härtefälle abzuwenden oder der technischen Entwicklung Rechnung zu tragen.
-2 Es kann die Ausnahmen befristen und mit Bedingungen und Auflagen versehen.
-
-Art. 7
-
-Inkrafttreten
+###### Art. 7 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2003 in Kraft.
 
-8
-9
-
-2
-
-Ausdruck gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1565). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-SR 748.0
+[^1]: Fassung gemäss Anhang Ziff. 3 der V des UVEK vom 27. April 2012 über die Ausweise des Flugpersonals nach der Verordnung (EU) Nr. 1178/2011, in Kraft seit 15. Mai 2012 (AS 2012 2397).
+[^2]: Abkürzung gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1565).
+[^3]: SR 748.01
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1565).
+[^5]: Adresse: Joint Aviation Authorities, Saturnusstraat 8–10, P.O. Box 3000, NL‑2130 KA Hoofddorp, Niederlande (www.jaa.nl).
+[^6]: Verordnung (EU) Nr. 1178/2011 der Kommission vom 3. Nov. 2011 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in der Zivilluftfahrt gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen Parlamentes und des Rates, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Abk. vom 21. Juni 1999 (SR 0.748.127.192.68) zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr.
+[^7]: Eingefügt durch Anhang Ziff. 3 der V des UVEK vom 27. April 2012 über die Ausweise des Flugpersonals nach der Verordnung (EU) Nr. 1178/2011, in Kraft seit 15. Mai 2012 (AS 2012 2397).
+[^8]: Fassung gemäss Anhang Ziff. 3 der V des UVEK vom 27. April 2012 über die Ausweise des Flugpersonals nach der Verordnung (EU) Nr. 1178/2011, in Kraft seit 15. Mai 2012 (AS 2012 2397).
+[^9]: Ausdruck gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1565). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern; www.bazl.admin.ch
+[^11]: Adresse: IHS, 321 Inverness Drive South, Englewood, Colorado 80112; www.ihs.com. Bezugsadresse in der Schweiz: Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^12]: Ausdruck gemäss Ziff. I der V des UVEK vom 30. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1565). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^13]: SR 748.0
