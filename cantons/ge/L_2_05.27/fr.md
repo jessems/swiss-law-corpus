@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.27"
 title: "Règlement relatif à la renaturation des cours d’eau et des rives"
 lang: "fr"
-version: "2010-09-23"
-source: "https://www.lexfind.ch/tolv/178063/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/178064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31670"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ Art. 5 Accès aux terrains riverains
 l’application de la loi et du présent règlement.
 Art. 6 Indemnités
 1 Les propriétaires ont droit à une indemnité équitable s’il leur a été causé un dommage appréciable, à moins que ces travaux n’aient été faits dans leur intérêt.
-2 A défaut d’accord à l’amiable, les indemnités sont fixées sur requête de la partie la plus diligente par la commission cantonale de conciliation et d’estimation en matière
-d’expropriation.
+2 A défaut d’accord à l’amiable, les indemnités sont fixées sur requête de la partie la plus diligente par le Tribunal administratif de première instance, siégeant dans la composition
+prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(4).
 Art. 7 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2002.
 
@@ -80,12 +80,15 @@ Entrée en vigueur
 06.04.2005
 28.02.2006
 15.09.2010
+15.05.2012
 
 14.04.2005
 28.02.2006
 23.09.2010
+15.05.2012
 
 Modifications :
 1. n. : 2/1m; n.t. : 1°cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 1/2
+4. n.t. : rectification selon 7C/1, B 2 05 (6/2)
