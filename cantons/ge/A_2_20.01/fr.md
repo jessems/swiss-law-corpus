@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2012-04-04"
-source: "https://www.lexfind.ch/tolv/179749/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/179750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -63,7 +63,8 @@ u) la commission cantonale d’aide au sport;
 v) la commission cantonale de la petite enfance;
 w) la commission de l'éducation spécialisée;
 x) la commission consultative du Fonds cantonal d'art contemporain;
-y) la commission consultative de soutien scolaire aux élèves en difficultés. (4)
+y) la commission consultative de soutien scolaire aux élèves en difficultés; (4)
+z) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle (EQIP). (10)
 Art. 4 Département de la sécurité, de la police et de l’environnement
 Dépendent du département de la sécurité, de la police et de l’environnement :
 a) la commission consultative de l'intégration;
@@ -108,8 +109,8 @@ f) la commission d'attribution des subventions à la restauration des bâtiments
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la chambre des architectes et des ingénieurs;
 i) la commission consultative pour la mise en soumission et l'adjudication des mandats liés à la construction;
-j) la commission consultative instituée par le règlement sur la passation des marchés publics.
 
+j) la commission consultative instituée par le règlement sur la passation des marchés publics.
 Art. 6 Département de l’intérieur et de la mobilité
 Dépendent du département de l’intérieur et de la mobilité :
 a) la commission technique et financière concernant le service du feu;
@@ -197,8 +198,8 @@ Le fonctionnement de la commission émarge au budget du département auquel elle
 Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
-La présidence de la commission :
 
+La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
@@ -336,6 +337,7 @@ Entrée en vigueur
 21.09.2011
 22.02.2012
 28.03.2012
+09.05.2012
 
 20.01.2011
 14.04.2011
@@ -343,6 +345,7 @@ Entrée en vigueur
 29.09.2011
 29.02.2012
 04.04.2012
+15.05.2012
 
 Modifications :
 1. n. : 7/k
@@ -355,3 +358,4 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 7. a. : 4/v
 8. a. : 4/w
 9. n. : (d. : 24/6 >> 24/7) 24/6
+10. n. : 3/z
