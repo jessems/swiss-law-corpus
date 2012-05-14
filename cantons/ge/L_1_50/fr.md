@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/177036/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/177037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31562"
 format: "pdf"
 ---
@@ -193,7 +193,7 @@ Section 2 Recours
 § 1 Recours au Tribunal administratif de première instance (12)
 Art. 35 Recours
 1 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier peut recourir contre les décisions prises par le Conseil d’Etat, en application
-de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36, alinéa 1, de la loi sur l’expropriation.(12)
+de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation(13).(12)
 2 Les dispositions du présent article ne sont pas applicables aux propriétaires qui ont adhéré à l’ensemble du projet de remembrement. (1)
 Art. 36 Compétence du tribunal (12)
 1 Le tribunal (12) est compétent pour contrôler et modifier s’il y a lieu l’estimation des immeubles et la répartition des indemnités, soultes, participations et charges.
@@ -745,3 +745,5 @@ section 3 du chap. III du titre III, 86, 87/1, 87/2, 87/3, 89)
 n.t. : rectification selon 7C/1, B 2 05 (paragraphe 1 de la section 2 du chap. II du titre II, 36 (note), 36/1, 37, 38/1, 39, 40, 65, 66/c, 78/2, 78/4, 79/2, 80, 81/1, 83, paragraphe
 1 de la section 3 du chap. III du titre III, 84, 85/1, 86, 87/1, 116, 118/2)
 27.09.2011 27.09.2011
+13. n.t. : rectification selon 7C/1, B 2 05 (35/1)
+15.05.2012 15.05.2012
