@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2012-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20120417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20120417-de-pdf-a.pdf"
+version: "2012-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20120516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20120516-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 19. Januar 2011 (Stand am 17. April 2012)
+vom 19. Januar 2011 (Stand am 16. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -3466,8 +3466,9 @@ materials, including goods from the EU,
 which have applications in the Iranian
 nuclear programme.
 
-Fassung gemäss Ziff. I der V des EVD vom 4. April 2012, in Kraft seit 17. April 2012
-(AS 2012 1945).
+Fassung gemäss Ziff. I der V des EVD vom 4. April 2012 (AS 2012 1945). Bereinigt
+gemäss Ziff. I der V des EVD vom 14. Mai 2012, in Kraft seit 16. Mai 2012 (AS 2012
+2883).
 
 53
 
@@ -3546,23 +3547,20 @@ Armenia.
 
 Massnahmen gegenüber der Islamischen Republik Iran
 
-9.b
-
 946.231.143.6
 
 Name
 
 Identifizierungsinformation
 
+9.b
+
 Persia International Bank Plc
 
 Number 6 Lothbury, Post Code: EC2R
 7HH, United Kingdom
-60 % owned by Bank Mellat.
 
 10.
-
-10.a
 
 Bank Melli
 Bank Melli Iran
@@ -3576,6 +3574,10 @@ Arian Bank
 
 House 2, Street Number 13, Wazir Akbar
 Khan, Kabul, Afghanistan
+
+60 % owned by Bank Mellat.
+
+10.a
 
 a.k.a.
 
@@ -3617,8 +3619,6 @@ Assa Corporation
 
 ASSA CORP, 650 (or 500) Fifth
 Avenue, New York, USA; Tax ID
-No. 1368932 (United States)
-
 55
 
 946.231.143.6
@@ -3629,6 +3629,7 @@ Aussenhandel
 
 Identifizierungsinformation
 
+No. 1368932 (United States)
 Assa Corporation is a front company
 created and controlled by Bank Melli. It
 was set up by Bank Melli to channel
@@ -3693,7 +3694,6 @@ Special Road, Tehran, Iran; Business
 Registration Number 382231
 Designated by the United States for
 being owned or controlled by Bank
-Melli.
 
 56
 
@@ -3701,14 +3701,15 @@ Massnahmen gegenüber der Islamischen Republik Iran
 
 Name
 
-10.h
-
 946.231.143.6
 
 Identifizierungsinformation
 
-Cement Investment and
+Melli.
+10.h
+
 No 20, West Nahid Blvd. Vali Asr Ave.
+Cement Investment and
 Development Company (CIDCO) Tehran, Iran, 1967757451 No. 241,
 Mirdamad Street, Tehran, Iran
 a.k.a.
@@ -3740,33 +3741,36 @@ Iranian Government for foreign investment in the Tehran Stock Exchange.
 
 Mazandaran Cement Company
 
-10.k
-
-Mehr Cayman Ltd
-
 No 51, sattari st. Afric Ave. Tehran Iran;
 Alt. Loc.: Africa Street, Sattari Street No.
 40, P.O. Box 121, Tehran, Iran 19688;
 Alt Location: 40 Satari Ave. Afrigha
 Highway, P.O. Box 19688, Tehran, Iran
 Controlled by Bank Melli Iran.
+
+10.k
+
+Mehr Cayman Ltd
+
 Cayman Islands; Commercial Registry
 Number 188926 (Cayman Islands)
-Owned or controlled by Bank Melli.
 
 10.l
 
 Melli Agrochemical Company
 PJS
-a.k.a.
-Melli Shimi Keshavarz
 
 5th Floor No 23 15th Street, Gandi Ave.
 Vanak Sq., Tehran, Iran: Alt. Loc.: Mola
 Sadra Street, 215 Khordad, Sadr Alley
 No. 13, Vanak Sq., P.O. Box 158751734, Tehran, Iran.
+
 Owned or controlled by Bank Melli.
 
+a.k.a.
+Melli Shimi Keshavarz
+
+Owned or controlled by Bank Melli.
 10.m Melli Bank plc
 
 London Wall, 11th floor, London EC2Y
@@ -7308,26 +7312,21 @@ behalf of IRISL IRISL front company. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
+225.
+
+…
+
 103
 
 946.231.143.6
 
-225.
+226.
 
 Aussenhandel
 
 Name
 
 Identifizierungsinformation
-
-Morison Menon Chartered
-Accountant
-
-204 Tower A2, Gulf Towers, Dubai,
-PoBox 5562 et 8835 (Sharjah)
-IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
-
-226.
 
 Mount Everest Maritime
 Incorporation
@@ -7399,6 +7398,10 @@ Oasis Freight Agency
 Al Meena Street, Opposite Dubai Ports &
 Customs, 2nd Floor, Sharaf Building,
 Dubai UAE; Sharaf Building, 1st Floor,
+Al Mankhool St., Bur Dubai, P.O. Box
+5562, Dubai, United Arab Emirates;
+Sharaf Building, No. 4, 2nd Floor, Al
+Meena Road, Opposite Customs, Dubai,
 
 Massnahmen gegenüber der Islamischen Republik Iran
 
@@ -7408,10 +7411,6 @@ Name
 
 Identifizierungsinformation
 
-Al Mankhool St., Bur Dubai, P.O. Box
-5562, Dubai, United Arab Emirates;
-Sharaf Building, No. 4, 2nd Floor, Al
-Meena Road, Opposite Customs, Dubai,
 United Arab Emirates, Kayed Ahli
 Building, Jamal Abdul Nasser Road
 (Parallel to Al Wahda St.), P.O. Box
@@ -7460,17 +7459,7 @@ Telephone: 00982120100488; Fax:
 9349576
 Owned or controlled by IRISL
 
-105
-
-946.231.143.6
-
 235.
-
-Aussenhandel
-
-Name
-
-Identifizierungsinformation
 
 Second Ocean Administration
 GMBH
@@ -7480,9 +7469,18 @@ Business Registration Document #
 HRB94312 (Germany) issued 21 July
 2005
 Owned or controlled by IRISL
+105
+
+946.231.143.6
+
+Name
 
 235.a Second Ocean GMBH & Co.
 KG
+
+Aussenhandel
+
+Identifizierungsinformation
 
 Schottweg 5, Hamburg 22087, Germany;
 c/o Hafiz Darya Shipping Co, No 60,
@@ -7495,19 +7493,18 @@ hdslines.com; Telephone:
 00982126100733; Fax:
 00982120100734; IMO number:
 9349588.
+Owned or controlled by IRISL
 
 236.
+
+Third Ocean Administration
+GMBH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94313 (Germany) issued 21 July
 2005
 
-Owned or controlled by IRISL
-Third Ocean Administration
-GMBH
-
-Owned or controlled by IRISL
 236.a Third Ocean GMBH & Co.
 KG
 
@@ -7523,16 +7520,28 @@ Website www.irisl. net; Telephone:
 00982120100486; IMO number:
 9349590
 
+Owned or controlled by IRISL
+
+Owned or controlled by IRISL
 237.
+
+Fourth Ocean Administration
+GmbH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94314 (Germany) issued 21 July
 2005
 
-Owned or controlled by IRISL
-Fourth Ocean Administration
-GmbH
+237.a Fourth Ocean GmbH & Co.
+KG
+
+Schottweg 5, Hamburg 22087, Germany;
+c/o Islamic Republic of Iran Shipping
+Lines (IRISL), No. 37, Aseman Tower,
+Sayyade Shirazee Square, Pasdaran Ave.,
+P.O. Box 19395-1311, Tehran, Iran;
+Business Registration Document #
 
 Owned or controlled by IRISL.
 
@@ -7546,32 +7555,22 @@ Name
 
 Identifizierungsinformation
 
-237.a Fourth Ocean GmbH & Co.
-KG
-
-Schottweg 5, Hamburg 22087, Germany;
-c/o Islamic Republic of Iran Shipping
-Lines (IRISL), No. 37, Aseman Tower,
-Sayyade Shirazee Square, Pasdaran Ave.,
-P.O. Box 19395-1311, Tehran, Iran;
-Business Registration Document #
 HRA102600 (Germany) issued 19 September 2005; Email Address smd@irisl.
 net; Website www.irisl. net; Telephone:
 00494070383392; Telephone:
 00982120100488; Fax: 00982120100486
-
+Owned or controlled by IRISL.
 238.
+
+Fifth Ocean Administration
+GMBH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94315 (Germany) issued 21 July
 2005
-
-Owned or controlled by IRISL.
-Fifth Ocean Administration
-GMBH
-
 Owned or controlled by IRISL
+
 238.a Fifth Ocean GMBH & CO.
 KG
 
@@ -7609,23 +7608,23 @@ Street, Pasdaran Avenue, Tehran, Iran;
 Business Registration Document #
 HRA102501 (Germany) issued
 24 August 2005; Email Address
-107
-
-946.231.143.6
-
-Name
-
-Aussenhandel
-
-Identifizierungsinformation
-
 info@hdslines.com; Website www.
 hdslines.com; Telephone:
 00982126100733; Fax:
 00982120100734; IMO number:
 9349679
 Owned or controlled by IRISL
+107
+
+946.231.143.6
+
 240.
+
+Aussenhandel
+
+Name
+
+Identifizierungsinformation
 
 Seventh Ocean Administration
 GMBH
@@ -7649,19 +7648,19 @@ smd@irisl.net; Website www.irisl. net;
 Telephone: 00982120100488; Fax:
 00982120100486; IMO number:
 9165786
-Owned or controlled by IRISL
 
 241.
-
-Eighth Ocean Administration
-GMBH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94633 (Germany) issued 24 August
 2005
-Owned or controlled by IRISL
 
+Owned or controlled by IRISL
+Eighth Ocean Administration
+GMBH
+
+Owned or controlled by IRISL
 241.a Eighth Ocean GmbH & CO.
 KG
 
@@ -7679,17 +7678,7 @@ Website www.irisl. net; Telephone:
 9165803
 Owned or controlled by IRISL
 
-108
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
 242.
-
-946.231.143.6
-
-Name
-
-Identifizierungsinformation
 
 Ninth Ocean Administration
 GmbH
@@ -7700,8 +7689,18 @@ HRB94698 (Germany) issued
 9 September 2005
 Owned or controlled by IRISL
 
+108
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+Name
+
 242.a Ninth Ocean GmbH & CO.
 KG
+
+946.231.143.6
+
+Identifizierungsinformation
 
 Schottweg 5, Hamburg 22087, Germany;
 c/o Islamic Republic of Iran Shipping
@@ -7714,19 +7713,17 @@ smd@irisl.net; Website www.irisl. net;
 Telephone: 00982120100488; Fax:
 00982120100486; IMO number:
 9165798
+Owned or controlled by IRISL
 
 243.
 
-Schottweg 5, Hamburg 22087, Germany
-
-Owned or controlled by IRISL
 Tenth Ocean Administration
 GmbH
 
-Owned or controlled by IRISL
-
 243.a Tenth Ocean GmbH & CO. KG
 
+Schottweg 5, Hamburg 22087, Germany
+Owned or controlled by IRISL
 c/o Islamic Republic of Iran Shipping
 Lines (IRISL), No. 37, Aseman Tower,
 Sayyade Shirazee Square, Pasdaran Ave.,
@@ -7737,19 +7734,19 @@ HRA102679 (Germany) issued 27 September 2005; Email Address
 smd@irisl.net; Website www.irisl. net;
 Telephone: 00982120100488; Fax:
 00982120100486 IMO number: 9165815
+Owned or controlled by IRISL
 
 244.
+
+Eleventh Ocean Administration
+GmbH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94632 (Germany) issued 24 August
 2005
-
 Owned or controlled by IRISL
-Eleventh Ocean Administration
-GmbH
 
-Owned or controlled by IRISL
 244.a Eleventh Ocean GmbH &
 CO. KG
 
@@ -7757,6 +7754,11 @@ c/o Islamic Republic of Iran Shipping
 Lines (IRISL), No. 37, Aseman Tower,
 Sayyade Shirazee Square, Pasdaran Ave.,
 P.O. Box 19395-1311, Tehran, Iran;
+Schottweg 5, Hamburg 22087, Germany;
+Business Registration Document #
+HRA102544 (Germany) issued 9 September 2005; Email Address
+smd@irisl.net; Website www.irisl. net;
+Telephone: 004940302930; Telephone:
 109
 
 946.231.143.6
@@ -7767,11 +7769,6 @@ Aussenhandel
 
 Identifizierungsinformation
 
-Schottweg 5, Hamburg 22087, Germany;
-Business Registration Document #
-HRA102544 (Germany) issued 9 September 2005; Email Address
-smd@irisl.net; Website www.irisl. net;
-Telephone: 004940302930; Telephone:
 00982120100488; Fax:
 00982120100486; IMO number:
 9209324
@@ -7827,18 +7824,36 @@ Website www.irisl. net; Telephone:
 Owned or controlled by IRISL
 
 Owned or controlled by IRISL
+246.b Fourteenth Ocean Administration Schottweg 5, Hamburg 22087, Germany
+GmbH
+Owned or controlled by IRISL.
+246.c Fourteenth Ocean GmbH & Co.
+KG
 
 110
 
+Schottweg 5, Hamburg 22087, Germany;
+c/o Islamic Republic of Iran Shipping
+Lines (IRISL), No. 37, Aseman Tower,
+Sayyade Shirazee Square, Pasdaran Ave.,
+
 Massnahmen gegenüber der Islamischen Republik Iran
-
-247.
-
-946.231.143.6
 
 Name
 
+946.231.143.6
+
 Identifizierungsinformation
+
+P.O. Box 19395-1311, Tehran, Iran;
+Business Registration Document #
+HRA104174 (Germany) issued
+12 July 2006; Email Address
+smd@irisl.net; Website www.irisl.net;
+Telephone: 00982120100488;
+Fax: 00982120100486
+Owned or controlled by IRISL.
+247.
 
 Fifteenth Ocean Administration
 GmbH
@@ -7891,17 +7906,7 @@ Company acting on behalf of IRISL.
 Ocean Express Agencies Private Limited
 used IRISL transport documents and
 documents used by entities owned or
-controlled by IRISL to circumvent sanctions.
-
-250.
-
-OTS Steinweg Agency
-
-Steinweg – OTS, Iskele Meydani, Alb.
-Faik Sozdener Cad., No:11 D:8 Kat:4
-Kadikoy – 34710 Istanbul
-Company acting on behalf of IRISL.
-OTS Steinweg Agency handled transac111
+111
 
 946.231.143.6
 
@@ -7911,11 +7916,21 @@ Aussenhandel
 
 Identifizierungsinformation
 
-tions for IRISL et entities owned or
+controlled by IRISL to circumvent sanctions.
+250.
+
+OTS Steinweg Agency
+
+Steinweg – OTS, Iskele Meydani, Alb.
+Faik Sozdener Cad., No:11 D:8 Kat:4
+Kadikoy – 34710 Istanbul
+Company acting on behalf of IRISL.
+OTS Steinweg Agency handled transactions for IRISL et entities owned or
 controlled by IRISL, was involved in
 setting up front companies owned or
 controlled by IRISL, involved in acquiring vessels on behalf of IRISL or entities
 owned or controlled by IRISL.
+
 251.
 
 Oxted Shipping Company
@@ -7956,7 +7971,17 @@ IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
+112
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
 254.
+
+946.231.143.6
+
+Name
+
+Identifizierungsinformation
 
 Prosper Basic GmbH
 
@@ -7974,22 +7999,12 @@ Bonham Strand, Sheung Wan, Hong
 Kong; IMO number of the vessel:
 8320145
 Owned or controlled by or acting on
-
-112
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-Name
-
-946.231.143.6
-
-Identifizierungsinformation
-
 behalf of IRISL IRISL front company,
 owned or controlled by IRISL or an
 IRISL affiliate. It is the registered owner
 of a vessel owned by IRISL or an IRISL
 affiliate.
+
 256.
 
 Reigate Shipping Company
@@ -8028,14 +8043,6 @@ Santexlines
 a.k.a.
 IRISL China Shipping Company
 Ltd
-a.k.a.
-Yi Hang Shipping Company
-
-260.
-
-Seibow Logistics Limited
-a.k.a.
-Seibow Limited
 
 No 1 Eighth Narengestan, Artesh Street,
 Farmanieh, PO Box 19635- 1116,
@@ -8050,29 +8057,39 @@ Suite 1501, Shanghai Zhongrong Plaza,
 Shanghai, China; Alternative Address:
 F23A-D, Times Plaza No. 1, Taizi Road,
 Shekou, Shenzhen 518067, China
+113
+
+946.231.143.6
+
+Name
+
+Identifizierungsinformation
+
+a.k.a.
+
 Santexlines act on behalf of HDSL.
 Previously known as IRISL China shipping Company, it acted on behalf of
 IRISL in China.
+
+Yi Hang Shipping Company
+260.
+
+Seibow Logistics Limited
+a.k.a.
+Seibow Limited
+
+261.
+
+Aussenhandel
+
+Shallon Ltd
+
 111 Futura Plaza, How Ming Street,
 Kwun Tong, Hong Kong Registration
 number: 92630
 IRISL front company in Hong Kong,
 owned or controlled by IRISL or an
 IRISL affiliate.
-113
-
-946.231.143.6
-
-261.
-
-Aussenhandel
-
-Name
-
-Identifizierungsinformation
-
-Shallon Ltd
-
 Manning House, 21 Bucks Road, Douglas, Isle of Man. IM1 3DA
 Isle of Man-administered company that
 controls ship-owning companies in Hong
@@ -8104,13 +8121,25 @@ and operated by IRISL.
 
 261.b System Wise Ltd
 a.k.a.
-Sysyem Wise Ltd
-
-261.c Trade Treasure
 
 15th Floor, Tower One, Lippo Centre, 89
 Queensway, Hong Kong
 System Wise Ltd is a Hong Kong based
+
+114
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+Name
+
+Sysyem Wise Ltd
+
+261.c Trade Treasure
+
+946.231.143.6
+
+Identifizierungsinformation
+
 company, owned by Shallon Ltd, whose
 ships are operated by Safiran Payam
 Darya Shipping Lines (SAPID) that took
@@ -8121,23 +8150,13 @@ operated by IRISL.
 89 Queensway, Hong Kong IMO
 number: 8320157
 Trade Treasure is a Hong Kong based
-
-114
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-Name
-
-946.231.143.6
-
-Identifizierungsinformation
-
 company, owned by Shallon Ltd,
 whose ships are operated by Safiran
 Payam Darya Shipping Lines (SAPID)
 that took over IRISL’s bulk services
 and routes and uses vessels previously
 owned and operated by IRISL
+
 261.d True Honour Holdings Ltd
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8183,11 +8202,20 @@ Kong; IMO number of the vessel:
 8320157
 Owned or controlled by or acting on
 behalf of IRISL. IRISL front company,
+115
+
+946.231.143.6
+
+Name
+
+Aussenhandel
+
+Identifizierungsinformation
+
 owned or controlled by IRISL or an
 IRISL affiliate. It is the registered owner
 of a vessel owned by IRISL or an IRISL
 affiliate.
-
 265.
 
 Sinose Maritime
@@ -8196,19 +8224,10 @@ Sinose Maritime
 Centre, Singapore 188980
 IRISL’s head office in Singapore and
 acts as the exclusive agent of Asia Marine Network. Acts for HDSL in Singapore.
-115
-
-946.231.143.6
 
 266.
 
 267.
-
-Aussenhandel
-
-Name
-
-Identifizierungsinformation
 
 SISCO Shipping Company Ltd
 a.k.a.
@@ -8270,7 +8289,17 @@ IRISL affiliate. It is the registered owner
 of a vessel owned by IRISL or an IRISL
 affiliate.
 
+116
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
 270.
+
+946.231.143.6
+
+Name
+
+Identifizierungsinformation
 
 Springthorpe Limited
 
@@ -8284,22 +8313,12 @@ and routes and uses vessels previously
 owned by IRISL. One shareholder is
 Mohammed Hossein Dajmar, the managing director of IRISL.
 The Hong Kong companies are: New
-
-116
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-Name
-
-946.231.143.6
-
-Identifizierungsinformation
-
 Synergy Ltd, Partner Century Ltd, Sackville Holdings Ltd, Sanford Group and
 Sino Access Holdings.
 Technical Management of the vessels is
 carried out by sanctioned Soroush
 Saramin Asatir (SSA).
+
 270.a New Synergy Ltd
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8331,21 +8350,7 @@ IRISL.
 15th Floor, Tower One, Lippo Centre, 89
 Queensway, Hong Kong; IMO numbers:
 8320169; 9167265
-Sackville Holdings Ltd is a Hong Kong
-based company, owned by Springthorpe
-Limited, whose ships are operated by
-Safiran Payam Darya Shipping Lines
-(SAPID) that took over IRISL’s bulk
-services and routes and uses vessels
-previously owned and operated by
-IRISL.
-
-270.d Sanford Group
-
-15th Floor, Tower One, Lippo Centre,
-89 Queensway, Hong Kong
-Sanford Group is a Hong Kong based
-company, owned by Springthorpe Lim117
+117
 
 946.231.143.6
 
@@ -8355,11 +8360,25 @@ Aussenhandel
 
 Identifizierungsinformation
 
-ited, whose ships are operated by Safiran
+Sackville Holdings Ltd is a Hong Kong
+based company, owned by Springthorpe
+Limited, whose ships are operated by
+Safiran Payam Darya Shipping Lines
+(SAPID) that took over IRISL’s bulk
+services and routes and uses vessels
+previously owned and operated by
+IRISL.
+270.d Sanford Group
+
+15th Floor, Tower One, Lippo Centre,
+89 Queensway, Hong Kong
+Sanford Group is a Hong Kong based
+company, owned by Springthorpe Limited, whose ships are operated by Safiran
 Payam Darya Shipping Lines (SAPID)
 that took over IRISL’s bulk services and
 routes and uses vessels previously owned
 and operated by IRISL.
+
 270.e Sino Access Holdings
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8380,7 +8399,7 @@ Statira Maritime Incorporation
 
 272.
 
-Dieser Eintrag wurde gelöscht.
+Dieser Eintrag wurde gestrichen.
 
 273.
 
@@ -8400,9 +8419,19 @@ TEU Feeder Limited
 143/1 Tower Road, Sliema – Registration
 number C44939
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
+
+118
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+Name
+
+946.231.143.6
+
+Identifizierungsinformation
+
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
-
 275.
 
 Theta Nari Navigation
@@ -8422,16 +8451,6 @@ IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
 276.a Top Prestige Trading Limited
 
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
-
-118
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-946.231.143.6
-
-Name
-
-Identifizierungsinformation
 
 277.
 
@@ -8471,28 +8490,8 @@ conducts transfers between Iran and the
 Gulf States such as Kuwait, Qatar, Bahrain, UAE, and Saudi Arabia. Valfajr is a
 Dubai-based subsidiary of Islamic Republic of Iran Shipping Lines (IRISL)
 that provides ferry and feeder services,
-and sometimes couriers freight and
-passengers across the Persian Gulf.
-Valfajr in Dubai booked ship crews,
-booked supply vessel services, prepared
-ships for arrival and departure and for
-loading and unloading in port. Valfajr
-has port calls in the Persian Gulf and
-India. As of mid-June 2009, Valfajr
-shared the same building with IRISL in
-Port Rashid in Dubai, United Arab Emirates (UAE), and also shared the same
-building with IRISL in Tehran, Iran.
-
-280.
-
-Walship SA
-
-Cité Les Sources 400 logts, Promotion,
-Sikh cage B n o 3 – 16005 Bir Mourad
-Rais, Algeria
-Company acting on behalf of IRISL.
-Walship SA handled transactions on
-behalf of IRISL for the benefit of its
+and sometimes couriers freight and passengers across the Persian Gulf. Valfajr
+in Dubai booked ship crews, booked supply vessel services, prepared ships for arrival and departure and for loading and
 119
 
 946.231.143.6
@@ -8503,12 +8502,15 @@ Aussenhandel
 
 Identifizierungsinformation
 
-clients, issued transport documents and
-invoices in the name of an IRISL front
-company, sought out potential clients to
-operate routes in their own name but for
-the sole benefit of entities owned or
-controlled by IRISL.
+unloading in port. Valfajr has port calls
+in the Persian Gulf and India. As of midJune 2009, Valfajr shared the same building with IRISL in Port Rashid in Dubai,
+United Arab Emirates (UAE), and also
+shared the same building with IRISL in
+Tehran, Iran.
+280.
+
+…
+
 281.
 
 Western Surge Shipping
@@ -8536,7 +8538,7 @@ Ltd
 Malta. C39912 issued 2006
 Woking Shipping Investments Ltd is an
 IRISL subsidiary that owns Shere Shipping Company Limited, Tongham Shipping Co. Ltd., Uppercourt Shipping
-Company Limited, Vobster Shipping
+Com-pany Limited, Vobster Shipping
 Company which are all located at the
 same address in Malta.
 
@@ -8546,9 +8548,7 @@ Limited
 143/1 Tower Road, Sliema, SLM1604,
 Malta; IMO number: 9305192
 Shere Shipping Company Limited is a
-wholly owned subsidiary of Woking
-Shipping Investments Ltd, owned by
-IRISL.
+wholly owned subsidiary of Woking Shipping Investments Ltd, owned by IRISL.
 
 283.b Tongham Shipping Co. Ltd
 
@@ -9416,7 +9416,7 @@ shareholder.
 
 59.
 
-Sedghi
+…
 
 60.
 
@@ -9477,15 +9477,8 @@ Hamid
 Managing Director of the EU-designated
 Management Company for Nuclear Power
 Plant Construction (MASNA)
-Member of IRGC involved in furnishing
-ammunition from Iran via Nigeria to a
-third country
 
 66.
-
-67.
-
-A.
 
 Tabatabaei
 
@@ -9499,12 +9492,15 @@ Tahmaesebi
 
 Sayed Akbar
 
+Member of IRGC involved in furnishing
+ammunition from Iran via Nigeria to a
+third country
+
 Tafazoly
 
 Ahmad
 
-Chairman and Non-executive Director of
-the designated Melli Bank PLC
+67.
 
 DOB: 27 May 1956, POB: Bojnord, Iran,
 Passport: R10748186 (Iran) issued 22
