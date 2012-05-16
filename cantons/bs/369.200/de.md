@@ -3,200 +3,93 @@ jurisdiction: "BS"
 number: "369.200"
 title: "Reglement für den Betrieb einer Tierkörpersammelstelle (TKS)"
 lang: "de"
-version: "1999-06-27"
-source: "https://www.lexfind.ch/tolv/13504/de"
+version: "2012-05-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/369.200/versions/2167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3268"
-format: "pdf"
+format: "lexwork"
 ---
 
-Tierkörpersammelstelle: Reglement
-
 369.200
 
-Reglement für den Betrieb einer Tierkörpersammelstelle
-(TKS) 1)
-Vom 18. Juni 1999 (Stand 27. Juni 1999)
-Das Sanitätsdepartement 2),
-gestützt auf Art. 18 der Verordnung über die Entsorgung tierischer
-Abfälle (VETA) vom 3. Februar 1993 3) und gestützt auf § 15 der
-kantonalen Verordnung betreffend die Bekämpfung von Tierseuchen
-vom 26. März 1980 4)
-erlässt folgendes Reglement:
+Reglement für den Betrieb einer Tierkörpersammelstelle (TKS)[^1]
 
-§ 1.
+Vom 8. Mai 2012 (Stand 17. Mai 2012)
 
-Organisation
+Gesundheitsdepartement,
 
-Der Kanton Basel-Stadt betreibt eine Tierkörpersammelstelle
-(TKS). Die TKS ist eine Abteilung des Kantonalen Veterinäramtes
-und steht unter der fachtechnischen und administrativen Leitung der
-Kantonstierärztin oder des Kantonstierarztes.
-2
-Eine Mitarbeiterin oder ein Mitarbeiter des Kantonalen Veterinäramtes ist für den Arbeitsablauf der TKS und die Betreuung der
-angeschlossenen Tierstation zuständig.
-1
+gestützt auf die Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25. Mai 2011[^2] und § 11 der Verordnung über die Bekämpfung von Tierseuchen vom 20. Dezember 2011[^3],
 
-§ 2.
+beschliesst:
 
-Aufgabe der TKS
+###### § 1 Organisation
 
-In der TKS werden tierische Abfälle (Tierkörper, Konfiskate,
-Schlacht- und Metzgereiabfälle) zum Zweck der unschädlichen Beseitigung gemäss VETA gesammelt.
-2
-Im Gebäude der TKS befinden sich auch die Tierstation des Kantonalen Veterinäramtes für seuchenverdächtige Tiere sowie Unterbringungsmöglichkeiten für herrenlose Tiere.
-1
+<sup>1</sup> Das Kantonale Veterinäramt betreibt eine Tierkörpersammelstelle (TKS). Diese steht unter der fachtechnischen und administrativen Leitung der Kantonstierärztin oder des Kantonstierarztes.
 
-§ 3.
+###### § 2 Aufgabe der TKS
 
-Zuführung tierischer Abfälle und Entsorgung
+<sup>1</sup> In der TKS werden tierische Nebenprodukte zum Zweck der unschädlichen Entsorgung gemäss VTNP gesammelt.
 
-Alle tierischen Abfälle sind der TKS zuzuführen. Tierkörper aus
-dem Kanton Basel-Stadt dürfen vor der Ablieferung in der TKS weder geöffnet noch abgehäutet werden. Das Abtrennen einzelner Körperteile ist nicht statthaft.
-1
+###### § 3 Zuführung tierischer Nebenprodukte und Entsorgung
 
-Vom Eidgenössischen Volkswirtschaftsdepartement formell zur Kenntnis
-genommen am 11. 11. 1999.
-Jetzt Gesundheitsdepartement.
-3)
-SR 916.441.22.
-4)
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über
-die Bekämpfung von Tierseuchen vom 20. 12. 2011 (SG 361.300).
-1)
+<sup>1</sup> Im Kantonsgebiet anfallende tierische Nebenprodukte sind in die TKS zu verbringen, sofern nach der VTNP oder der kantonalen Tierseuchenverordnung keine andere Entsorgung vorgeschrieben oder zulässig ist.
 
-2)
+<sup>2</sup> Ausserhalb der Öffnungszeiten der TKS anfallende einzelne Tierkörper von kleinen Haustieren können von der Inhaberin oder dem Inhaber jederzeit im Kleinkühlhaus deponiert werden.
 
-1
+<sup>3</sup> Die Entsorgung ist nach dem Verursacherprinzip gebührenpflichtig. Die von der Inhaberin oder dem Inhaber von tierischen Nebenprodukten zu entrichtenden Gebühren werden gestützt auf den vom Regierungsrat erlassenen Tarif erhoben.
 
-369.200
+<sup>4</sup> Auf die Erhebung einer Gebühr kann verzichtet werden, wenn ein unverhältnismässig hoher administrativer Aufwand entsteht.
 
-Tierkörperverwertung
+###### § 4 Tierische Nebenprodukte aus anderen Kantonen
 
-Im Kantonsgebiet anfallende Tierkörper von Haus- und Nutztieren
-werden auf telephonische Anmeldung hin nach Möglichkeit vom
-Transportdienst des Kantonalen Veterinäramtes abgeholt, andernfalls
-sind sie von der Tierbesitzerin oder vom Tierbesitzer in die TKS zu
-verbringen. Für die Abholung und Entsorgung werden Gebühren erhoben.
-3
-Die Entsorgung ist nach dem Verursacherprinzip gebührenpflichtig.
-4
-Ausserhalb der Öffnungszeiten der TKS anfallende kleine Haustiere
-können jederzeit von der Tierbesitzerin oder vom Tierbesitzer im
-Kleinkühlhaus deponiert werden.
-2
+<sup>1</sup> Tierische Nebenprodukte aus anderen Kantonen dürfen nur mit Genehmigung des Kantonalen Veterinäramtes in die TKS verbracht werden. Vorbehalten bleiben besondere Abmachungen mit anderen Kantonen.
 
-§ 4.
+###### § 5 Desinfektion der Transportbehälter und -fahrzeuge
 
-Tierkörper aus andern Kantonen
+<sup>1</sup> Das Kantonale Veterinäramt besorgt die Reinigung und Desinfektion der entleerten Transportbehälter. Für die Reinigung und Desinfektion der Fahrzeuge ist die Fahrzeugführerin oder der Fahrzeugführer zuständig.
 
-Tierkörper und tierische Abfälle aus andern Kantonen dürfen nur
-mit Genehmigung des Kantonalen Veterinäramtes und gegen Entrichtung von Gebühren in der TKS entgegengenommen und entsorgt
-werden. Vorbehalten bleiben besondere Abmachungen mit anderen
-Kantonen.
-1
+###### § 6 Pflichten vor der Einlieferung von tierischen Nebenprodukten
 
-§ 5.
+<sup>1</sup> Vor der Einlieferung tierischer Nebenprodukte von Tieren, die an einer Tierseuche gelitten haben oder wegen Verdachts auf eine solche Tierseuche getötet wurden, ist das Kantonale Veterinäramt zu benachrichtigen.
 
-Transport von Tierkörpern und tierischen Abfällen
+<sup>2</sup> Bei sämtlichen Arbeiten mit solchen tierischen Nebenprodukten ist Schutzkleidung zu tragen (Gummistiefel, Gummihandschuhe, Overall usw.). Die Reinigung und Desinfektion hat unter Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes des Kantonalen Veterinäramtes zu erfolgen.
 
-Der Transport von Tierkörpern und tierischen Abfällen aller Art hat
-in den vom Kantonalen Veterinäramt als geeignet und zulässig erklärten Behältern zu erfolgen. Für den Transport ganzer Kadaver in Fahrzeugen sind Vorkehrungen zu treffen, welche ein Austreten von Flüssigkeiten verhindern und jegliche Seuchenverschleppung verunmöglichen.
-1
+###### § 7 Empfangsbestätigung
 
-§ 6.
+<sup>1</sup> Für alle Anlieferungen während der Öffnungszeiten werden Empfangsbestätigungen abgegeben.
 
-Desinfektion der Transportbehälter und -fahrzeuge
+###### § 8 Amtliche Probenentnahmen
 
-Eine Mitarbeiterin oder ein Mitarbeiter der TKS besorgt die Reinigung und Desinfektion der entleerten Behälter. Für die Reinigung
-und Desinfektion der Fahrzeuge ist die Fahrzeugführerin oder der
-Fahrzeugführer zuständig.
-1
+<sup>1</sup> Amtliche Probenentnahmen von tierischen Nebenprodukten, die in der TKS durchgeführt werden, dürfen nur von amtlichen Tierärztinnen oder amtlichen Tierärzten in den dafür vorgesehenen Räumen ausgeführt werden.
 
-§ 7.
+###### § 9 Zutritt zur TKS
 
-Pflichten vor der Einlieferung von Tierkadavern
+<sup>1</sup> Zum Betreten der TKS sind nur Mitarbeiterinnen und Mitarbeiter des Kantonalen Veterinäramtes und Angehörige der Kantonspolizei befugt. Die oder der für die TKS zuständige Mitarbeiterin oder Mitarbeiter des Kantonalen Veterinäramts hat Weisungsbefugnis.
 
-Vor der Einlieferung von Tierkadavern, die an einer anzeigepflichtigen Tierseuche oder an einer meldepflichtigen Krankheit gelitten haben oder wegen Verdachts auf eine solche Krankheit getötet wurden,
-ist das Kantonale Veterinäramt zu benachrichtigen.
-2
-Bei sämtlichen Arbeiten mit solchen Tieren oder Tierkörpern ist
-entsprechende Schutzkleidung zu tragen (Gummistiefel, Gummihandschuhe, Overall usw.). Die Arbeiten, namentlich die Reinigung
-und Desinfektion, haben unter Aufsicht einer Tierärztin oder eines
-Tierarztes des Kantonalen Veterinäramtes zu erfolgen.
-1
+###### § 10 Strafbestimmung
 
-§ 8.
+<sup>1</sup> Zuwiderhandlungen gegen dieses Reglement werden nach den Strafbestimmungen der eidgenössischen Tierseuchengesetzgebung geahndet.
 
-Empfangsbestätigung
+Schlussbestimmung
 
-Für alle Anlieferungen während der Öffnungszeiten werden Empfangsbestätigungen abgegeben.
-1
+¹ Dieses Reglement ist zu publizieren; es wird sofort wirksam.[^4] Auf den gleichen Zeitpunkt wird das Reglement für den Betrieb einer Tierkörpersammelstelle (TKS) vom 18. Juni 1999 aufgehoben.
 
-2
+² Das Reglement ist gemäss Art. 60 TSG dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis zu bringen.
 
-Tierkörpersammelstelle: Reglement
+KB 16.05.2012
 
-§ 9.
+# Änderungstabelle - Nach Beschluss
 
-369.200
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.05.2012 | 17.05.2012 | Erlass | Erstfassung | KB 16.05.2012 |
 
-Entsorgungsbetriebe
+# Änderungstabelle - Nach Artikel
 
-Zur Entsorgung bestimmtes Material darf von der TKS aus nur in
-Entsorgungsbetriebe gebracht werden, die über eine Bewilligung des
-Bundesamtes für Veterinärwesen und eine Betriebsbewilligung des
-Standortkantons verfügen.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.05.2012 | 17.05.2012 | Erstfassung | KB 16.05.2012 |
 
-§ 10.
-
-Sektionen
-
-Sektionen von Tierkörpern, die in der TKS durchgeführt werden
-müssen, dürfen nur von Tierärztinnen oder Tierärzten in den dazu zur
-Verfügung gestellten Räumen ausgeführt werden. Über das Ergebnis
-der Sektion ist ein Protokoll zu erstellen.
-2
-Auf Verlangen und gegen Entrichtung einer Gebühr werden Tierkadaver durch vom Kantonalen Veterinäramt beauftragte Tierärztinnen
-oder Tierärzte seziert.
-1
-
-§ 11.
-
-Behandlung lebend eingelieferter Tiere
-
-Zur Beobachtung eingelieferte Tiere und vorübergehend zur Pflege
-eingebrachte Tiere sind nach den Weisungen des Kantonalen Veterinäramtes zu behandeln.
-1
-
-§ 12.
-
-Zutritt zur TKS und zur Tierstation
-
-Zum Betreten der TKS und der Tierstation sind nur Mitarbeiterinnen und Mitarbeiter des Kantonalen Veterinäramtes, speziell bezeichnete Mitarbeiterinnen und Mitarbeiter des Schlachthofs und autorisierte Beamtinnen und Beamte der Kantonspolizei befugt.
-1
-
-§ 13.
-
-Strafbestimmung
-
-Zuwiderhandlungen gegen dieses Reglement werden nach den Strafbestimmungen der eidg. Tierseuchengesetzgebung geahndet.
-1
-
-§ 14.
-
-Schlussbestimmungen und Inkrafttreten
-
-Dieses Reglement ersetzt das Reglement für den Betrieb der Tierkörperverwertungsanlage (TKV) des Kantons Basel-Stadt vom 21.
-August 1970.
-2
-Dieses Reglement ist zu publizieren; es wird sofort wirksam. 5)
-3
-Es ist gemäss Art. 60 TSG dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis zu bringen.
-1
-
-5)
-
-Wirksam seit 27. 6. 1999.
-
-3
+[^1]: Vom Eidgenössischen Volkswirtschaftsdepartement formell zur Kenntnis genommen am 14. 5. 2012.
+[^2]: SR 916.441.22.
+[^3]: SG 361.300.
+[^4]: Wirksam seit 17. 5. 2012.
