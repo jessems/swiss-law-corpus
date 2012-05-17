@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2010-09-03"
-source: "https://www.lexfind.ch/tolv/78331/de"
+version: "2012-05-18"
+source: "https://www.lexfind.ch/tolv/78332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-Vom 10. September 1991 (Stand 3. September 2010)
+Vom 10. September 1991 (Stand 18. Mai 2012)
 
 Der Kantonsrat von Solothurn
-gestützt auf § 55 des Kantonsratsgesetzes vom 24. September 19891)
+gestützt auf § 55 des Kantonsratsgesetzes vom 24. September 1989 1)
 nach Kenntnisnahme von Bericht und Antrag seiner vorberatenden Kommission vom 3. Juli 19912)
 beschliesst:
 § 1
@@ -34,7 +34,7 @@ Antrag.*
 Die Wahlprotokolle werden amteiweise genehmigt. Die Mitglieder der
 betreffenden Amtei dürfen jeweils weder mitberaten noch mitstimmen.*
 4
-Nach der Validierung bestellt der Rat seine Ratsleitung3). Anschliessend
+Nach der Validierung bestellt der Rat seine Ratsleitung 3). Anschliessend
 leisten die Ratsmitglieder das Amtsgelübde.
 § 3*
 
@@ -995,7 +995,8 @@ Regierungsrat und den Medien periodisch zugestellt. Sie können von jedermann ab
 § 78
 Unterzeichnung der Erlasse
 1
-Die Gesetze, Verordnungen und Beschlüsse werden im Namen des Kantonsrates vom Präsidenten und vom Ratssekretär unterzeichnet.
+Die Gesetze, Verordnungen und Beschlüsse werden im Namen des
+Kantonsrates vom Präsidenten und vom Ratssekretär unterzeichnet.
 
 6. Verhandlungsgegenstände
 6.1. Parlamentarische Vorstösse
@@ -1011,9 +1012,7 @@ Der Präsident gibt dem Rat davon Kenntnis.
 Vor der Session eingereichte Vorstösse werden am ersten Sitzungstag zu
 Protokoll genommen.
 4
-Vorstösse können von mehreren Ratsmitgliedern unterzeichnet sein. Der
-Erstunterzeichner gilt als Urheber. Vorstösse von Fraktionen sind von ihrem
-Präsidenten zu unterzeichnen.
+Vorstösse können von mehreren Ratsmitgliedern unterzeichnet sein. Vorstösse, die von Ratsmitgliedern aus zwei oder mehr Fraktionen unterzeichnet sind, können als fraktionsübergreifend bezeichnet werden. Der Erstunterzeichner gilt als Urheber. Vorstösse von Fraktionen sind von ihrem Präsidenten zu unterzeichnen.*
 5
 Vorstösse können vom Urheber bis zum Beginn der Behandlung ohne Zustimmung der Mitunterzeichner zurückgezogen werden.
 6
@@ -1039,17 +1038,17 @@ schriftlich ab. Bei Aufträgen erklärt er, ob und wie er den Vorstoss entgegenn
 Kann der Regierungsrat einen Vorstoss nicht innert der vorgesehenen
 Frist beantworten, gibt er dem Kantonsrat spätestens in der ersten Session
 nach Ablauf der Frist die Gründe dafür bekannt.*
-2
-Steht ein Vorstoss im Zusammenhang mit einem im Rat hängigen Geschäft, ist er in der Regel mit diesem zusammen zu behandeln.
 
 18
 
 121.2
+Steht ein Vorstoss im Zusammenhang mit einem im Rat hängigen Geschäft, ist er in der Regel mit diesem zusammen zu behandeln.
+3
 Bei der Behandlung eines Vorstosses kann der Urheber verlangen, dass er
 die schriftliche Begründung mit neuen Aspekten ergänzen darf. Er erhält
 dafür höchstens drei Minuten Redezeit. Anschliessend wird der Vorstoss
 zur Diskussion gestellt.
-3
+2
 
 § 81bis* Auftrag; Verfahren im Normalfall
 1
@@ -1089,7 +1088,7 @@ Der Interpellant kann sich von der Antwort des Regierungsrates befriedigt, teilw
 kann er in einer Stellungnahme von höchstens zwei Minuten erläutern.
 § 84* Erledigung von Aufträgen
 1
-Der Regierungsrat erfüllt einen Auftrag, welcher die Prüfung eines Gegenstandes verlangt, indem er in einem separaten Bericht, im Geschäftsbericht oder im Rahmen einer Vorlage über das Ergebnis seiner Prüfung Bericht erstattet. Separate Berichte werden von der Geschäftsprüfungskommission vorberaten.
+Der Regierungsrat erfüllt einen Auftrag, welcher die Prüfung eines Gegenstandes verlangt, indem er in einem separaten Bericht, im Geschäftsbericht oder im Rahmen einer Vorlage über das Ergebnis seiner Prüfung Be richt erstattet. Separate Berichte werden von der Geschäftsprüfungskommission vorberaten.
 2
 Der Regierungsrat erstattet im Anhang zum Geschäftsbericht über den
 Bearbeitungsstand der ihm überwiesenen Aufträge Bericht.
@@ -1111,7 +1110,8 @@ oder abgeschrieben wird.
 Sachvorlagen
 1
 Der Regierungsrat stellt Gesetzes- und Beschlussesentwürfe, über die er
-eine Vernehmlassung eröffnet, gleichzeitig auch den Mitgliedern des Kantonsrates zu.
+eine Vernehmlassung eröffnet, gleichzeitig auch den Mitgliedern des
+Kantonsrates zu.
 § 87
 Behandlung von Volksinitiative und Gegenvorschlag
 1
@@ -1134,7 +1134,7 @@ Das Verfahren richtet sich sinngemäss nach § 31bis.
 6.3. Weitere Verhandlungsgegenstände
 § 88* Volksauftrag
 1
-Für die Behandlung von Volksaufträgen gelten die §§ 81bis, 84 und 85 unter Vorbehalt von § 43 des Kantonsratsgesetzes sinngemäss.
+Für die Behandlung von Volksaufträgen gelten die §§ 81 bis, 84 und 85 unter Vorbehalt von § 43 des Kantonsratsgesetzes sinngemäss.
 § 88bis* Politischer Indikator
 1
 Der Kantonsrat legt die Dauer fest, für welche ein politischer Indikator zu
@@ -1160,7 +1160,8 @@ Eintreten, so beauftragt er eine Kommission, eine Vorlage auszuarbeiten.
 Ergreift eine Kommission die Initiative, so kann sie ohne Vorprüfung eine
 Vorlage ausarbeiten.
 2
-Der Regierungsrat nimmt bei Kommissionsanträgen sowohl zum Eintreten als auch zur ausgearbeiteten Vorlage schriftlich zuhanden des Kantonsrats Stellung.
+Der Regierungsrat nimmt bei Kommissionsanträgen sowohl zum Eintreten als auch zur ausgearbeiteten Vorlage schriftlich zuhanden des
+Kantonsrats Stellung.
 3
 Die mit der Ausarbeitung einer Vorlage beauftragte Kommission hört
 den Regierungsrat vor Verabschiedung ihres Berichts an.
@@ -1208,7 +1209,7 @@ Erklärungen des Regierungsrates
 1
 Der Regierungsrat kann dem Kantonsrat im Einvernehmen mit dem Ratspräsidenten von sich aus Erklärungen zu wichtigen Ereignissen oder Problemen abgeben.
 2
-Der Kantonsrat kann beschliessen, dass über die Erklärung eine Diskussion eröffnet wird.
+Der Kantonsrat kann beschliessen, dass über die Erklärung eine Diskus-sion eröffnet wird.
 § 90
 Verordnungsveto
 1
@@ -1283,12 +1284,10 @@ ein Universitätsstudium an einer philosophischen Fakultät oder ein
 Universitäts- oder Hochschulstudium an einer nationalökonomischen
 Fakultät abgeschlossen hat und sich über fundierte staats- und verwaltungsrechtliche Kenntnisse ausweist.
 3
-Als Chef der kantonalen Finanzkontrolle ist wählbar, wer
-a)
-über das eidgenössische Diplom als Wirtschaftsprüfer oder Buchhalter/Controller oder Treuhandexperte verfügt oder
-b)
-ein Universitäts- oder Fachhochschulstudium in Betriebswirtschaft
-und eine Zusatzausbildung in Revision abgeschlossen hat.
+Als Chef der kantonalen Finanzkontrolle ist wählbar, wer über die Zulassung als Revisionsexperte nach Artikel 4 des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) vom 16. Dezember 20051) verfügt.*
+a)*
+…
+b)* …
 
 7. Schlussbestimmungen
 § 96
@@ -1301,7 +1300,7 @@ Inkrafttreten
 Dieses Reglement untersteht dem fakultativen Referendum. Es tritt am
 1. Januar 1992 in Kraft.
 2
-Das Geschäftsreglement vom 10. Dezember 19601) wird aufgehoben.
+Das Geschäftsreglement vom 10. Dezember 19602) wird aufgehoben.
 § 98* Übergangsbestimmung zur Änderung vom 3. September 2003
 1
 Für Motionen und Postulate, die vor dem Inkrafttreten dieser Änderungen eingereicht worden sind, gilt das bisherige Recht.
@@ -1309,13 +1308,15 @@ Die Referendumsfrist ist am 1. Januar 1992 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 16. Januar 1992.
 
 1)
+2)
 
+SR 221.302.
 GS 81, 333.
 
 23
 
 121.2
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 20.02.2001
 21.02.2001
@@ -1549,6 +1550,9 @@ Beschluss
 19.05.2010
 19.05.2010
 19.05.2010
+24.01.2012
+24.01.2012
+24.01.2012
 
 Inkrafttreten
 01.01.2005
@@ -1571,6 +1575,13 @@ Inkrafttreten
 03.09.2010
 03.09.2010
 03.09.2010
+18.05.2012
+18.05.2012
+18.05.2012
+
+24.01.2012
+
+18.05.2012
 
 Element
 § 88quinquies
@@ -1593,6 +1604,12 @@ Titel 4.1.
 § 26 Abs. 4
 § 27 Abs. 3
 § 35 Abs. 3bis
+§ 79 Abs. 4
+§ 95bis Abs. 3
+§ 95bis Abs. 3,
+a)
+§ 95bis Abs. 3,
+b)
 
 Änderung
 eingefügt
@@ -1615,14 +1632,23 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
--
+GS 2012, 7
+GS 2012, 7
+GS 2012, 7
+
+aufgehoben
+
+GS 2012, 7
 
 25
 
 121.2
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 2
 § 2 Abs. 3
@@ -1721,10 +1747,10 @@ Titel 4.1.
 § 70 Abs. 1
 § 77 Abs. 1
 § 77 Abs. 2
+§ 79 Abs. 4
 § 79 Abs. 6
 § 80
 § 81 Abs. 1
-§ 81 Abs. 1bis
 
 03.09.2003
 03.09.2003
@@ -1746,10 +1772,10 @@ Titel 4.1.
 03.09.2003
 03.09.2003
 21.02.2001
+24.01.2012
 03.09.2003
 03.09.2003
 03.09.2003
-19.06.2002
 
 01.01.2005
 01.07.2004
@@ -1771,10 +1797,10 @@ Titel 4.1.
 01.01.2005
 01.01.2005
 01.01.2003
+18.05.2012
 01.01.2005
 01.01.2005
 01.01.2005
-03.05.2005
 
 26
 
@@ -1824,16 +1850,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
-eingefügt
 
 GS Fundstelle
+GS 2012, 7
 -
 
 121.2
 Element
+§ 81 Abs. 1bis
 § 81bis
 § 81ter
 § 82
@@ -1853,9 +1881,15 @@ Titel 6bis
 § 95bis
 § 95bis Abs. 2,
 a)
+§ 95bis Abs. 3
+§ 95bis Abs. 3,
+a)
+§ 95bis Abs. 3,
+b)
 § 98
 
 Beschluss
+19.06.2002
 03.09.2003
 03.09.2003
 03.09.2003
@@ -1876,6 +1910,7 @@ Beschluss
 19.06.2003
 
 Inkrafttreten
+03.05.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -1898,6 +1933,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -1917,6 +1953,26 @@ geändert
 
 GS Fundstelle
 -
+
+24.01.2012
+24.01.2012
+
+18.05.2012
+18.05.2012
+
+geändert
+aufgehoben
+
+GS 2012, 7
+GS 2012, 7
+
+24.01.2012
+
+18.05.2012
+
+aufgehoben
+
+GS 2012, 7
 
 03.09.2003
 
