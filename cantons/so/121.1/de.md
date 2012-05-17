@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/3855/show_as_json"
+version: "2012-05-18"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/3976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 01.09.2011)
+Vom 24.09.1989 (Stand 18.05.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -94,7 +94,7 @@ beschliesst:
 - g) erledigt weitere ihm vom Rat übertragene Aufgaben;
 - h)\* entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom 27. September 1992.
 
-<sup>2</sup> Die Ratsleitung ist ermächtigt, Vernehmlassungen zu staatsrechtlichen Beschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hiefür Auftrag und Vollmacht zu erteilen.
+<sup>2</sup> Die Ratsleitung ist ermächtigt, Vernehmlassungen zu Beschwerden in öffentlich-rechtlichen Angelegenheiten bzw. zu subsidiären Verfassungsbeschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hierfür Auftrag und Vollmacht zu erteilen.\*
 
 ###### § 11 3. Ratsdienste a) Ratssekretär, Stellung
 
@@ -300,7 +300,7 @@ beschliesst:
 
 <sup>1</sup> Mit einem Auftrag wird der Regierungsrat aufgefordert, einen Gegenstand zu prüfen, selber eine Massnahme zu treffen oder den Kantonsrat in der Ausübung seiner Befugnisse zu unterstützen. In ratseigenen Angelegenheiten richtet sich der Auftrag an die Ratsleitung.
 
-<sup>2</sup> m Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen worden sind.
+<sup>2</sup> Im Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen worden sind.
 
 <sup>3</sup> Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen, kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
 
@@ -551,13 +551,13 @@ gelten die Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsf�
 
 ###### § 57 Genehmigung durch Bundesbehörden
 
-<sup>1</sup> Die Änderung von § 24 litera a des Verantwortlichkeitsgesetzes (§ 56 lit. F. dieses Gesetzes) bedarf der Genehmigung der Bundesversammlung.
+<sup>1</sup> Die Änderung von § 24 litera a des Verantwortlichkeitsgesetzes (§ 56 lit. f dieses Gesetzes) bedarf der Genehmigung der Bundesversammlung.
 
 ###### § 58 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Kantonsrat bestimmt das Inkrafttreten.
 
-Inkrafttreten am 1. Januar 1990, § 28, § 56 lit. B bezüglich § 45 StPG und § 56 lit. F am 1. Januar 1992.
+Inkrafttreten am 1. Januar 1990, § 28, § 56 lit. b bezüglich § 45 StPG und § 56 lit. f am 1. Januar 1992.
 
 GS 91, 464
 
@@ -607,6 +607,7 @@ GS 91, 464
 | 29.10.2008 | 01.01.2009 | § 40<sup>bis</sup> | eingefügt | - |
 | 19.05.2010 | 03.09.2010 | § 26<sup>bis</sup> | eingefügt | - |
 | 22.03.2011 | 01.09.2011 | § 10 Abs. 1, h) | eingefügt | GS 9, 2011 |
+| 24.01.2012 | 18.05.2012 | § 10 Abs. 2 | geändert | GS 2012, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -619,6 +620,7 @@ GS 91, 464
 | § 7 Abs. 1 | 21.02.2001 | 01.01.2003 | geändert | - |
 | § 10 Abs. 1, b) | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 10 Abs. 1, h) | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
+| § 10 Abs. 2 | 24.01.2012 | 18.05.2012 | geändert | GS 2012, 6 |
 | § 17 Abs. 2 | 21.02.2001 | 01.01.2003 | geändert | - |
 | § 18 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 25 Abs. 1, e) | 21.02.2001 | 01.01.2003 | geändert | - |
