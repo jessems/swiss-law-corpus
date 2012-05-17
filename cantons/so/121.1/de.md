@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/75585/de"
+version: "2012-05-18"
+source: "https://www.lexfind.ch/tolv/75590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 1. September 2011)
+Vom 24. September 1989 (Stand 18. Mai 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -130,12 +130,11 @@ g)
 h)*
 
 erledigt weitere ihm vom Rat übertragene Aufgaben;
-entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom 27.
-September 1992.
+entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom
+27. September 1992.
 2
-Die Ratsleitung ist ermächtigt, Vernehmlassungen zu staatsrechtlichen
-Beschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hiefür Auftrag und Vollmacht
-zu erteilen.
+Die Ratsleitung ist ermächtigt, Vernehmlassungen zu Beschwerden in öffentlich-rechtlichen Angelegenheiten bzw. zu subsidiären Verfassungsbeschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hierfür Auftrag und Vollmacht zu
+erteilen.*
 § 11
 
 3. Ratsdienste
@@ -446,7 +445,7 @@ Auftrag
 Mit einem Auftrag wird der Regierungsrat aufgefordert, einen Gegenstand zu prüfen, selber eine Massnahme zu treffen oder den Kantonsrat in
 der Ausübung seiner Befugnisse zu unterstützen. In ratseigenen Angelegenheiten richtet sich der Auftrag an die Ratsleitung.
 2
-m Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft
+Im Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft
 zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen worden sind.
 3
 Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen,
@@ -807,19 +806,19 @@ Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 § 57
 Genehmigung durch Bundesbehörden
 1
-Die Änderung von § 24 litera a des Verantwortlichkeitsgesetzes (§ 56 lit.
-F. dieses Gesetzes) bedarf der Genehmigung der Bundesversammlung.
+Die Änderung von § 24 litera a des Verantwortlichkeitsgesetzes (§ 56 lit. f
+dieses Gesetzes) bedarf der Genehmigung der Bundesversammlung.
 § 58
 Inkrafttreten
 1
 Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Kantonsrat bestimmt das Inkrafttreten.
-Inkrafttreten am 1. Januar 1990, § 28, § 56 lit. B bezüglich § 45 StPG und §
-56 lit. F am 1. Januar 1992.
+Inkrafttreten am 1. Januar 1990, § 28, § 56 lit. b bezüglich § 45 StPG und §
+56 lit. f am 1. Januar 1992.
 
 15
 
 121.1
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 20.02.2001
 20.02.2001
@@ -925,6 +924,7 @@ Element
 29.10.2008
 19.05.2010
 22.03.2011
+24.01.2012
 
 01.01.2005
 01.01.2005
@@ -938,6 +938,7 @@ Element
 01.01.2009
 03.09.2010
 01.09.2011
+18.05.2012
 
 § 43
 § 45bis
@@ -951,6 +952,7 @@ Element
 § 40bis
 § 26bis
 § 10 Abs. 1, h)
+§ 10 Abs. 2
 
 16
 
@@ -997,12 +999,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 9, 2011
+GS 2012, 6
 
 121.1
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §3
 §4
@@ -1010,6 +1014,7 @@ Element
 § 7 Abs. 1
 § 10 Abs. 1, b)
 § 10 Abs. 1, h)
+§ 10 Abs. 2
 § 17 Abs. 2
 § 18
 § 25 Abs. 1, e)
@@ -1036,6 +1041,7 @@ Beschluss
 21.02.2001
 19.06.2002
 22.03.2011
+24.01.2012
 21.02.2001
 21.02.2001
 21.02.2001
@@ -1062,6 +1068,7 @@ Inkrafttreten
 01.01.2003
 03.05.2005
 01.09.2011
+18.05.2012
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1143,6 +1150,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -1181,6 +1189,7 @@ eingefügt
 
 GS Fundstelle
 GS 9, 2011
+GS 2012, 6
 -
 
 17
