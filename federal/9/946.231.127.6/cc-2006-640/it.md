@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2009-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090730-it-pdf-a.pdf"
+version: "2012-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20120519/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20120519-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 30 luglio 2009)
+del 25 ottobre 2006 (Stato 19 maggio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -352,6 +352,22 @@ INDIRIZZO
 
 GIUSTIFICAZIONE
 
+AMROGGANG
+DEVELOPMENT
+BANKING
+CORPORATION
+
+AMROGGANG
+DEVELOPMENT
+BANK
+AMNOKKANG
+DEVELOPMENT
+BANK
+
+Tongan-dong,
+Pyongyang,
+DPRK
+
 GENERAL
 BUREAU OF
 ATOMIC
@@ -369,6 +385,96 @@ District,
 Pyongyang,
 DPRK.
 
+Amroggang, which was
+established in 2006, is a
+Tanchon Commercial Bankrelated company managed by
+Tanchon officials. Tanchon
+plays a role in financing
+KOMID’s sales of ballistic
+missiles and has also been
+involved in ballistic missile
+transactions from KOMID to
+Iran’s Shahid Hemmat Industrial Group (SHIG). Tanchon
+Commercial Bank was
+designated by the Committee
+in April 2009 and is the main
+DPRK financial entity for
+sales of conventional arms,
+ballistic missiles and goods
+related to the assembly and
+manufacture of such weapons.
+KOMID was designated by
+the Committee in April 2009
+and is the DPRK’s primary
+arms dealer and main exporter
+of goods and equipment
+related to ballistic missiles
+and conventional weapons.
+The Security Council designated SHIG in resolution 1737
+(2006) as an entity involved
+in Iran’s ballistic missile
+programme.
+The GBAE is responsible for
+the DPRK’s nuclear program,
+which includes the Yongbyon
+Nuclear Research Centre and
+its 5 MWe (25 MWt) plutonium production research
+reactor, as well as its fuel
+fabrication and reprocessing
+facilities. The GBAE has held
+
+14
+
+Nuovo testo giusta il n. I dell'O del DFE del 16 mag. 2012, in vigore dal 19 mag. 2012
+(RU 2012 2875).
+
+7
+
+946.231.127.6
+
+NOME
+
+Commercio con l'estero
+
+ALIAS
+
+INDIRIZZO
+
+GREEN PINE
+ASSOCIATED
+CORPORATION
+
+CHO’NGSONG
+UNITED
+TRADING
+COMPANY
+CHONGSONG
+YONHAP
+CH’O’NGSONG
+YO’NHAP
+CHOSUN
+CHAWO’N
+KAEBAL T’UJA
+HOESA
+JINDALLAE
+KU’MHAERYON
+G COMPANY
+LTD
+NATURAL
+RESOURCES
+DEVELOPMENT
+AND
+INVESTMENT
+CORPORATION
+SAEINGP’IL
+COMPANY
+
+c/o Reconnaissance General
+Bureau Headquarters,
+HyongjesanGuyok, Pyongyang, North
+Korea; Nungrado, Pyongyang,
+DPRK
+
 HONG KONG
 ELECTRONICS
 
@@ -378,6 +484,82 @@ KISH CO.
 
 Sanaee St., Kish
 Island, Iran.
+
+8
+
+GIUSTIFICAZIONE
+
+nuclear-related meetings and
+discussions with the IAEA.
+GBAE is the primary DPRK
+Government agency that
+oversees nuclear programs,
+including the operation of the
+Yongbyon Nuclear Research
+Centre.
+Green Pine Associated
+Corporation («Green Pine»)
+has taken over many of the
+activities of the Korea Mining
+Development Trading Corporation (KOMID). KOMID
+was designated by the Committee in April 2009 and is
+the DPRK’s primary arms
+dealer and main exporter of
+goods and equipment related
+to ballistic missiles and
+conventional weapons. Green
+Pine is also responsible for
+approximately half of the
+arms and related materiel
+exported by the DPRK. Green
+Pine has been identified for
+sanctions for exporting arms
+or related material from North
+Korea. Green Pine specializes
+in the production of maritime
+military craft and armaments,
+such as submarines, military
+boats and missile systems,
+and has exported torpedoes
+and technical assistance to
+Iranian defence-related firms.
+Owned or controlled by, or
+acts or purports to act for or
+on behalf of Tanchon Commercial Bank and KOMID.
+Hong Kong Electronics has
+transferred millions of dollars
+of proliferation-related funds
+on behalf of Tanchon Commercial Bank and KOMID
+(both designated by the
+Committee in April 2009)
+since 2007. Hong Kong
+Electronics has facilitated the
+movement of money from
+Iran to the DPRK on behalf of
+KOMID.
+
+Provvedimenti nei confronti della Corea (Nord)
+
+NOME
+
+ALIAS
+
+KOREA
+HEUNGJIN
+TRADING
+COMPANY
+
+HUNJIN
+Pyongyang,
+TRADING CO.
+DPRK
+KOREA HENJIN
+TRADING CO.
+KOREA HENGJIN
+TRADING
+COMPANY
+
+INDIRIZZO
 
 KOREA
 HYOKSIN
@@ -393,65 +575,8 @@ CORPORATION
 Rakwon-dong,
 Pothonggang
 District,
-Pyong-yang,
+Pyongyang,
 DPRK.
-
-The GBAE is responsible for
-the DPRK’s nuclear program,
-which includes the Yongbyon
-Nuclear Research Centre and
-its 5 MWe (25 MWt) plutonium production research
-reactor, as well as its fuel
-fabrication and reprocessing
-facilities. The GBAE has held
-nuclear-related meetings and
-discussions with the IAEA.
-GBAE is the primary DPRK
-Government agency that
-oversees nuclear programs,
-including the operation of the
-Yongbyon Nuclear Research
-Centre.
-Owned or controlled by, or
-acts or purports to act for or
-on behalf of Tanchon Commercial Bank and KOMID.
-Hong Kong Electronics has
-transferred millions of dollars
-of proliferation-related funds
-on behalf of Tanchon Commercial Bank and KOMID
-(both designated by the
-Committee in April 2009)
-since 2007. Hong Kong
-Electronics has facilitated the
-movement of money from
-Iran to the DPRK on behalf of
-KOMID.
-A DPRK company based in
-Pyongyang that is subordinate
-to Korea Ryonbong General
-Corporation (designated by
-the Committee in April 2009)
-and is involved in the development of weapons of mass
-destruction.
-
-14
-
-Nuovo testo giusta il n. I dell'O del DFE del 27 lug. 2009, in vigore dal 30 lug. 2009
-(RU 2009 3857).
-
-7
-
-946.231.127.6
-
-Commercio con l'estero
-
-NOME
-
-ALIAS
-
-INDIRIZZO
-
-GIUSTIFICAZIONE
 
 KOREA MINING
 DEVELOPMENT
@@ -470,6 +595,69 @@ DEVELOPMENT
 TRADING
 COOPERATION
 KOMID
+
+Central District,
+Pyongyang,
+DPRK.
+
+946.231.127.6
+
+GIUSTIFICAZIONE
+
+The Korea Heungjin Trading
+Company is used by KOMID
+for trading purposes. We
+suspect it has been involved
+in supplying missile-related
+goods to Iran’s Shahid Hemmat Industrial Group (SHIG).
+Heungjin has been associated
+with KOMID, and, more
+specifically, KOMID’s
+procurement office. Heungjin
+has been used to procure an
+advanced digital controller
+with applications in missile
+design. KOMID was designated by the Committee in April
+2009 and is the DPRK’s
+primary arms dealer and main
+exporter of goods and equipment related to ballistic
+missiles and conventional
+weapons. The Security
+Council designated SHIG in
+resolution 1737 (2006) as an
+entity involved in Iran’s
+ballistic missile programme.
+A DPRK company based in
+Pyongyang that is subordinate
+to Korea Ryonbong General
+Corporation (designated by
+the Committee in April 2009)
+and is involved in the development of weapons of mass
+destruction.
+Primary arms dealer and main
+exporter of goods and equipment related to ballistic
+missiles and conventional
+weapons.
+
+9
+
+946.231.127.6
+
+Commercio con l'estero
+
+NOME
+
+ALIAS
+
+INDIRIZZO
+
+GIUSTIFICAZIONE
+
+KOREA
+RYONBONG
+GENERAL
+CORPORATION
+
 KOREA
 YONBONG
 GENERAL
@@ -481,23 +669,14 @@ GENERAL
 TRADING
 CORPORATION
 
-Central District,
-Pyongyang,
-DPRK.
-
-Primary arms dealer and main
-exporter of goods and equipment related to ballistic
-missiles and conventional
-weapons.
-
 Pot’onggang
 District,
-Pyong-yang,
+Pyongyang,
 DPRK;
 Rakwon-dong,
 Pothonggang
 District,
-Pyong-yang,
+Pyongyang,
 DPRK.
 
 Defense conglomerate specializing in acquisition for
@@ -539,11 +718,14 @@ aluminum tubes and other
 equipment specifically
 suitable for an uranium
 enrichment program from the
-
-KOREA
-RYONBONG
-GENERAL
-CORPORATION
+late 1990s. Its representative
+is a former diplomat who
+served as DPRK’s representative for the IAEA inspection
+of the Yongbyon nuclear
+facilities in 2007. Namchongang’s proliferation activities
+are of grave concern given the
+DPRK’s past proliferation
+activities.
 
 KOREAN
 TANGUN
@@ -565,17 +747,23 @@ NAM CHONG
 GAN TRADING
 CORPORATION
 
-8
+10
 
 Provvedimenti nei confronti della Corea (Nord)
 
+946.231.127.6
+
 NOME
+
+ALIAS
+
+INDIRIZZO
+
+GIUSTIFICAZIONE
 
 TANCHON
 COMMERCIAL
 BANK
-
-ALIAS
 
 Prima conosciuta
 col nome di:
@@ -587,26 +775,12 @@ KOREA
 CHANGGWANG
 CREDIT BANK
 
-INDIRIZZO
-
 Saemul 1-Dong
 Pyongchon
 District,
-Pyong-yang,
+Pyongyang,
 DPRK.
 
-946.231.127.6
-
-GIUSTIFICAZIONE
-
-late 1990s. Its representative
-is a former diplomat who
-served as DPRK’s representative for the IAEA inspection
-of the Yongbyon nuclear
-facilities in 2007. Namchongang’s proliferation activities
-are of grave concern given the
-DPRK’s past proliferation
-activities.
 Main DPRK financial entity
 for sales of conventional
 arms, ballistic missiles, and
@@ -627,13 +801,19 @@ Hwang Sok-hwa
 
 Ri Hong-sop
 
-Ri Je-son
-
 1940
+
+Ri Je-son
 
 Ri Che-son
 
 1938
+
+Yun Ho-jin
+
+Yun Ho-chin
+
+13 October 1944
 
 GIUSTIFICAZIONE
 
@@ -660,38 +840,23 @@ Director of the GBAE, chief
 agency directing DPRK’s
 nuclear program; facilitates
 several nuclear endeavors
-including GBAE’s management of Yongbyon Nuclear
-Research Centre and Namchongang Trading Corporation.
-
-9
-
-946.231.127.6
-
-Commercio con l'estero
-
-NOME
-
-ALIAS
-
-DATA DI NASCITA
-
-GIUSTIFICAZIONE
-
-Yun Ho-jin
-
-Yun Ho-chin
-
-13 October 1944
-
+including GBAE’s
+management of Yongbyon
+Nuclear Research Centre and
+Namchongang Trading Corporation.
 Director of Namchongang
 Trading Corporation; oversees
 the import of items needed for
-the uranium enrichment program.
+the uranium enrichment
+program.
 
 Abbreviazioni:
 DPRK
 
 Democratic People’s Republic of Korea
+11
+
+946.231.127.6
 
 GBAE
 
@@ -705,7 +870,9 @@ KOMID
 
 Korea Mining Development Trading Corporation
 
-10
+12
+
+Commercio con l'estero
 
 Provvedimenti nei confronti della Corea (Nord)
 
@@ -788,10 +955,10 @@ General Bureau of Atomic Energy
 Nuovo testo giusta il n. I dell'O del DFE del 27 lug. 2009, in vigore dal 30 lug. 2009
 (RU 2009 3857).
 
-11
+13
 
 946.231.127.6
 
-12
+14
 
 Commercio con l'estero
