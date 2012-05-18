@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2009-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090730-de-pdf-a.pdf"
+version: "2012-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20120519/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20120519-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 30. Juli 2009)
+vom 25. Oktober 2006 (Stand am 19. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -189,19 +189,18 @@ nach Artikel 3 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
+3
+
+946.231.127.6
 Art. 8
+
+Aussenhandel
 
 Strafbestimmungen
 
 1 Wer gegen Artikel 1, 2, 3 oder 5 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 7 verstösst, wird nach Artikel 10 EmbG bestraft.
-
-3
-
-946.231.127.6
-
-Aussenhandel
-
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
@@ -347,6 +346,72 @@ ADRESSE
 
 BEGRÜNDUNG
 
+AMROGGANG
+DEVELOPMENT
+BANKING
+CORPORATION
+
+AMROGGANG
+DEVELOPMENT
+BANK
+AMNOKKANG
+DEVELOPMENT
+BANK
+
+Tongan-dong,
+Pyongyang,
+DPRK
+
+Amroggang, which was
+established in 2006, is a
+Tanchon Commercial
+Bank-related company
+managed by Tanchon officials. Tanchon plays a role in
+financing KOMID’s sales of
+ballistic missiles and has also
+been involved in ballistic
+missile transactions from
+KOMID to Iran’s Shahid
+Hemmat Industrial Group
+(SHIG). Tanchon Commercial
+Bank was designated by the
+Committee in April 2009 and
+is the main DPRK financial
+entity for sales of conventional
+arms, ballistic missiles and
+goods related to the assembly
+and manufacture of such
+weapons. KOMID was
+designated by the Committee
+in April 2009 and is the
+DPRK’s primary arms dealer
+and main exporter of goods
+and equipment related to
+ballistic missiles and conventional weapons. The Security
+Council designated SHIG in
+resolution 1737 (2006) as an
+entity involved in Iran’s
+ballistic missile programme.
+
+14
+
+Fassung gemäss Ziff. I der V des EVD vom 16. Mai 2012, in Kraft seit 19. Mai 2012
+(AS 2012 2875).
+
+7
+
+946.231.127.6
+
+Aussenhandel
+
+NAME
+
+ALIAS
+
+ADRESSE
+
+BEGRÜNDUNG
+
 GENERAL
 BUREAU OF
 ATOMIC
@@ -364,6 +429,43 @@ District,
 Pyongyang,
 DPRK.
 
+GREEN PINE
+ASSOCIATED
+CORPORATION
+
+CHO’NGSONG
+UNITED
+TRADING
+COMPANY
+CHONGSONG
+YONHAP
+CH’O’NGSONG
+YO’NHAP
+CHOSUN
+CHAWO’N
+KAEBAL T’UJA
+HOESA
+JINDALLAE
+KU’MHAERYON
+G COMPANY
+LTD
+NATURAL
+RESOURCES
+DEVELOPMENT
+AND
+INVESTMENT
+CORPORATION
+SAEINGP’IL
+COMPANY
+
+c/o Reconnaissance General
+Bureau Headquarters, Hyongjesan- Guyok,
+Pyongyang,
+North Korea;
+Nungrado,
+Pyongyang,
+DPRK
+
 HONG KONG
 ELECTRONICS
 
@@ -373,23 +475,6 @@ KISH CO.
 
 Sanaee St., Kish
 Island, Iran.
-
-KOREA
-HYOKSIN
-TRADING
-CORPORATION
-
-KOREA
-HYOKSIN
-EXPORT AND
-IMPORT
-CORPORATION
-
-Rakwon-dong,
-Pothonggang
-District,
-Pyong-yang,
-DPRK.
 
 The GBAE is responsible for
 the DPRK’s nuclear program,
@@ -407,6 +492,31 @@ oversees nuclear programs,
 including the operation of the
 Yongbyon Nuclear Research
 Centre.
+Green Pine Associated
+Corporation («Green Pine»)
+has taken over many of the
+activities of the Korea Mining
+Development Trading Corporation (KOMID). KOMID was
+designated by the Committee
+in April 2009 and is the
+DPRK’s primary arms dealer
+and main exporter of goods
+and equipment related to
+ballistic missiles and conventional weapons. Green Pine is
+also responsible for approximately half of the arms and
+related materiel exported by
+the DPRK. Green Pine has
+been identified for sanctions
+for exporting arms or related
+material from North Korea.
+Green Pine specializes in the
+production of maritime
+military craft and armaments,
+such as submarines, military
+boats and missile systems, and
+has exported torpedoes and
+technical assistance to Iranian
+defence-related firms.
 Owned or controlled by, or
 acts or purports to act for or on
 behalf of Tanchon Commercial Bank and KOMID. Hong
@@ -415,28 +525,12 @@ proliferation-related funds on
 behalf of Tanchon Commercial Bank and KOMID (both
 designated by the Committee
 in April 2009) since 2007.
-Hong Kong Electronics has
-facilitated the movement of
-money from Iran to the DPRK
-on behalf of KOMID.
-A DPRK company based in
-Pyongyang that is subordinate
-to Korea Ryonbong General
-Corporation (designated by
-the Committee in April 2009)
-and is involved in the development of weapons of mass
-destruction.
 
-14
-
-Fassung gemäss Ziff. I der V des EVD vom 27. Juli 2009, in Kraft seit 30. Juli 2009
-(AS 2009 3857).
-
-7
+8
 
 946.231.127.6
 
-Aussenhandel
+Massnahmen gegenüber Korea (Nord-)
 
 NAME
 
@@ -444,7 +538,37 @@ ALIAS
 
 ADRESSE
 
-BEGRÜNDUNG
+KOREA
+HEUNGJIN
+TRADING
+COMPANY
+
+HUNJIN
+Pyongyang,
+TRADING CO.
+DPRK
+KOREA HENJIN
+TRADING CO.
+KOREA HENGJIN
+TRADING
+COMPANY
+
+KOREA
+HYOKSIN
+TRADING
+CORPORATION
+
+KOREA
+HYOKSIN
+EXPORT AND
+IMPORT
+CORPORATION
+
+Rakwon-dong,
+Pothonggang
+District,
+Pyongyang,
+DPRK.
 
 KOREA MINING
 DEVELOPMENT
@@ -463,6 +587,71 @@ DEVELOPMENT
 TRADING
 COOPERATION
 KOMID
+
+Central District,
+Pyongyang,
+DPRK.
+
+BEGRÜNDUNG
+
+Hong Kong Electronics has
+facilitated the movement of
+money from Iran to the DPRK
+on behalf of KOMID.
+The Korea Heungjin Trading
+Company is used by KOMID
+for trading purposes. We
+suspect it has been involved in
+supplying missile-related
+goods to Iran’s Shahid Hemmat Industrial Group (SHIG).
+Heungjin has been associated
+with KOMID, and, more
+specifically, KOMID’s
+procurement office. Heungjin
+has been used to procure an
+advanced digital controller
+with applications in missile
+design. KOMID was designated by the Committee in April
+2009 and is the DPRK’s
+primary arms dealer and main
+exporter of goods and equipment related to ballistic
+missiles and conventional
+weapons. The Security
+Council designated SHIG in
+resolution 1737 (2006) as an
+entity involved in Iran’s
+ballistic missile programme.
+A DPRK company based in
+Pyongyang that is subordinate
+to Korea Ryonbong General
+Corporation (designated by
+the Committee in April 2009)
+and is involved in the development of weapons of mass
+destruction.
+Primary arms dealer and main
+exporter of goods and equipment related to ballistic
+missiles and conventional
+weapons.
+
+9
+
+946.231.127.6
+
+Aussenhandel
+
+NAME
+
+ALIAS
+
+ADRESSE
+
+BEGRÜNDUNG
+
+KOREA
+RYONBONG
+GENERAL
+CORPORATION
+
 KOREA
 YONBONG
 GENERAL
@@ -473,67 +662,70 @@ GENERAL
 TRADING
 CORPORATION
 
-Central District,
-Pyongyang,
-DPRK.
-
-Primary arms dealer and main
-exporter of goods and equipment related to ballistic
-missiles and conventional
-weapons.
-
 Pot’onggang
 District,
-Pyong-yang,
+Pyongyang,
 DPRK;
 Rakwon-dong,
 Pothonggang
 District,
-Pyong-yang,
+Pyongyang,
 DPRK.
 
 Defense conglomerate specializing in acquisition for DPRK
 defense industries and support
-to that country’s militaryrelated sales.
+to that country’s military-related sales.
 
 Pyongyang,
 DPRK.
 
-Korean Tangun Trading Corporation is subordinate to
+Korean Tangun Trading
+Corporation is subordinate to
 DPRK’s Second Academy of
-Natural Sciences and is primarily responsible for the procurement of commodities and
-technologies to support
+Natural Sciences and is
+primarily responsible for the
+procurement of commodities
+and technologies to support
 DPRK’s defense research and
-development programs, including, but not limited to, weapons of mass destruction and
-delivery system programs and
-procurement, including materials that are controlled or prohibited under relevant multilateral control regimes.
+development programs,
+including, but not limited to,
+weapons of mass destruction
+and delivery system programs
+and procurement, including
+materials that are controlled or
+prohibited under relevant
+multilateral control regimes.
 Namchongang is a DPRK
 trading company subordinate
 to the GBAE. Namchongang
 has been involved in the
-procurement of Japanse-origin
-vacuum pumps that were
-identified at a DPRK nuclear
-facility, as well as nuclearrelated procurement associated with a German individual.
-It has further been involved in
-the purchase of aluminum
-tubes and other equipment
-specifically suitable for an
-uranium enrichment program
-from the late 1990s. Its representative is a former diplomat
-
-KOREA
-RYONBONG
-GENERAL
-CORPORATION
+procurement of Japanese-origin vacuum pumps that
+were identified at a DPRK
+nuclear facility, as well as
+nuclear-related procurement
+associated with a German
+individual. It has further been
+involved in the purchase of
+aluminum tubes and other
+equipment specifically
+suitable for an uranium
+enrichment program from the
+late 1990s. Its representative is
+a former diplomat who served
+as DPRK’s representative for
+the IAEA inspection of the
+Yongbyon nuclear facilities in
+2007. Namchongang’s proliferation activities are of grave
+concern given the DPRK’s
+past proliferation activities.
 
 KOREAN
 TANGUN
 TRADING
 CORPORATION
 
-Pyongyang,
 NAMCHONGANG NCG
+Pyongyang,
 TRADING
 NAMCHONGANG DPRK.
 CORPORATION
@@ -547,7 +739,7 @@ NAM CHONG
 GAN TRADING
 CORPORATION
 
-8
+10
 
 946.231.127.6
 
@@ -555,14 +747,17 @@ Massnahmen gegenüber Korea (Nord-)
 
 NAME
 
+ALIAS
+
+ADRESSE
+
+BEGRÜNDUNG
+
 TANCHON
 COMMERCIAL
 BANK
 
-ALIAS
-
-Früher bekannt
-als:
+Früher bekannt als:
 CHANGGWANG
 CREDIT BANK
 Früher bekannt als:
@@ -570,21 +765,12 @@ KOREA
 CHANGGWANG
 CREDIT BANK
 
-ADRESSE
-
-BEGRÜNDUNG
-
 Saemul 1-Dong
 Pyongchon
 District,
-Pyong-yang,
+Pyongyang,
 DPRK.
 
-who served as DPRK’s representative for the IAEA inspection of the Yongbyon nuclear
-facilities in 2007. Namchongang’s proliferation activities
-are of grave concern given the
-DPRK’s past proliferation
-activities.
 Main DPRK financial entity
 for sales of conventional arms,
 ballistic missiles, and goods
@@ -624,19 +810,22 @@ Director of Korea Ryongaksan
 General Trading Corporation;
 involved in DPRK’s ballistic
 missile program.
-Director in the GBAE; involved
-in DPRK’s nuclear program; as
+Director in the GBAE; involved in
+DPRK’s nuclear program; as
 Chief of the Scientific Guidance
 Bureau in the GBAE, served on
-the Science Committee inside
-the Joint Institute for Nuclear
-Research.
+the Science Committee inside the
+Joint Institute for Nuclear Research.
 Former director, Yongbyon
-Nuclear Research Centre, oversaw three core facilities that
-assist in the production of weapons-grade plutonium: the Fuel
-Fabrication Facility, the Nuclear Reactor, and the Reprocessing Plant.
+Nuclear Research Centre, oversaw
+three core facilities that assist in
+the production of weapons-grade
+plutonium: the Fuel Fabrication
+Facility, the Nuclear Reactor, and
+the Reprocessing Plant.
 Director of the GBAE, chief
-agency directing DPRK’s nuclear program; facilitates several
+agency directing DPRK’s nuclear
+program; facilitates several
 nuclear endeavors including
 GBAE’s management of Yongbyon Nuclear Research Centre
 and Namchongang Trading
@@ -645,9 +834,6 @@ Director of Namchongang Trading Corporation; oversees the
 import of items needed for the
 uranium enrichment program.
 
-9
-
-946.231.127.6
 Abkürzungen:
 DPRK
 
@@ -665,13 +851,11 @@ KOMID
 
 Korea Mining Development Trading Corporation
 
-10
-
-Aussenhandel
+11
 
 946.231.127.6
 
-Massnahmen gegenüber Korea (Nord-)
+Aussenhandel
 
 Anhang 415
 (Art. 5 Abs. 1)
@@ -750,13 +934,7 @@ General Bureau of Atomic Energy
 
 15
 
-Fassung gemäss Ziff. I der V des EVD vom 27. Juli 2009, in Kraft seit 30. Juli 2009
-(AS 2009 3857).
-
-11
-
-946.231.127.6
-
 12
 
-Aussenhandel
+Fassung gemäss Ziff. I der V des EVD vom 27. Juli 2009, in Kraft seit 30. Juli 2009
+(AS 2009 3857).
