@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2008-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20081215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20081215-de-pdf-a.pdf"
+version: "2012-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20120522/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20120522-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 15. Dezember 2008)
+(Stand am 22. Mai 2012)
 
 Die Vertragsstaaten dieses Paktes
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -65,7 +65,7 @@ Rechts auf Selbstbestimmung zu fördern und dieses Recht zu achten.
 
 Teil II
 Art. 2
-(l) Jeder Vertragsstaat verpflichtet sich, einzeln und durch internationale Hilfe und
+(1) Jeder Vertragsstaat verpflichtet sich, einzeln und durch internationale Hilfe und
 Zusammenarbeit, insbesondere wirtschaftlicher und technischer Art, unter Ausschöpfung aller seiner Möglichkeiten Massnahmen zu treffen, um nach und nach mit
 allen geeigneten Mitteln, vor allem durch gesetzgeberische Massnahmen, die volle
 Verwirklichung der in diesem Pakt anerkannten Rechte zu erreichen.
@@ -203,7 +203,7 @@ wirtschaftlicher und sozialer Ausbeutung geschützt werden. Ihre Beschäftigung 
 unterhalb derer die entgeltliche Beschäftigung von Kindern gesetzlich verboten und strafbar ist.
 
 Art. 11
-(l) Die Vertragsstaaten erkennen das Recht eines jeden auf einen angemessenen
+(1) Die Vertragsstaaten erkennen das Recht eines jeden auf einen angemessenen
 Lebensstandard für sich und seine Familie an, einschliesslich ausreichender Ernährung, Bekleidung und Unterbringung, sowie auf eine stetige Verbesserung der
 Lebensbedingungen. Die Vertragsstaaten unternehmen geeignete Schritte, um die
 Verwirklichung dieses Rechts zu gewährleisten, und erkennen zu diesem Zweck die
@@ -224,7 +224,7 @@ Nahrungsmittelvorräte der Welt unter Berücksichtigung der Probleme der
 Nahrungsmittel einführenden und ausführenden Länder.
 
 Art. 12
-(l) Die Vertragsstaaten erkennen das Recht eines jeden auf das für ihn erreichbare
+(1) Die Vertragsstaaten erkennen das Recht eines jeden auf das für ihn erreichbare
 Höchstmass an körperlicher und geistiger Gesundheit an.
 (2) Die von den Vertragsstaaten zu unternehmenden Schritte zur vollen Verwirklichung dieses Rechts umfassen die erforderlichen Massnahmen
 a)
@@ -252,13 +252,12 @@ zur Schaffung der Voraussetzungen, die für jedermann im Krankheitsfall
 den Genuss medizinischer Einrichtungen und ärztlicher Betreuung sicherstellen.
 
 Art. 13
-(l) Die Vertragsstaaten erkennen das Recht eines jeden auf Bildung an. Sie stimmen
-überein, dass die Bildung auf die volle Entfaltung der menschlichen Persönlichkeit
-und des Bewusstseins ihrer Würde gerichtet sein und die Achtung vor den Menschenrechten und Grundfreiheiten stärken muss. Sie stimmen ferner überein, dass
-die Bildung es jedermann ermöglichen muss, eine nützliche Rolle in einer freien
-Gesellschaft zu spielen, dass sie Verständnis, Toleranz und Freundschaft unter allen
-Völkern und allen rassischen, ethnischen und religiösen Gruppen fördern sowie die
-Tätigkeit der Vereinten Nationen zur Erhaltung des Friedens unterstützen muss.
+(1) Die Vertragsstaaten erkennen das Recht eines jeden auf Bildung an. Sie stimmen überein, dass die Bildung auf die volle Entfaltung der menschlichen Persönlichkeit und des Bewusstseins ihrer Würde gerichtet sein und die Achtung vor den
+Menschenrechten und Grundfreiheiten stärken muss. Sie stimmen ferner überein,
+dass die Bildung es jedermann ermöglichen muss, eine nützliche Rolle in einer
+freien Gesellschaft zu spielen, dass sie Verständnis, Toleranz und Freundschaft unter
+allen Völkern und allen rassischen, ethnischen und religiösen Gruppen fördern sowie
+die Tätigkeit der Vereinten Nationen zur Erhaltung des Friedens unterstützen muss.
 (2) Die Vertragsstaaten erkennen an, dass im Hinblick auf die volle Verwirklichung
 dieses Rechts
 a)
@@ -351,7 +350,7 @@ Menschenrechte und Grundfreiheiten
 
 die nach den Satzungen dieser Organisationen in deren Aufgabenbereich fallen.
 Art. 17
-(l) Die Vertragsstaaten legen ihre Berichte abschnittsweise nach Massgabe eines
+(1) Die Vertragsstaaten legen ihre Berichte abschnittsweise nach Massgabe eines
 Programms vor, das vom Wirtschafts- und Sozialrat binnen eines Jahres nach Inkrafttreten dieses Paktes nach Konsultation der Vertragsstaaten und der betroffenen
 Sonderorganisationen aufzustellen ist.
 (2) Die Berichte können Hinweise auf Umstände und Schwierigkeiten enthalten, die
@@ -469,7 +468,9 @@ vom Zeitpunkt des Inkrafttretens dieses Paktes nach Artikel 27 und vom
 Zeitpunkt des Inkrafttretens von Änderungen nach Artikel 29.
 
 Art. 31
-(l) Dieser Pakt, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird im Archiv der Vereinten Nationen hinterlegt.
+(1) Dieser Pakt, dessen chinesischer, englischer, französischer, russischer und
+spanischer Wortlaut gleichermassen verbindlich ist, wird im Archiv der Vereinten
+Nationen hinterlegt.
 (2) Der Generalsekretär der Vereinten Nationen übermittelt allen in Artikel 26
 bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 (Es folgen die Unterschriften)
@@ -480,13 +481,12 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 15. Dezember 20086
+Geltungsbereich am 22. Mai 20126
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -501,6 +501,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas*
 Bahrain*
 Bangladesch*
 Barbados*
@@ -526,9 +527,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
-Finnland**
 
 24. Januar
 1983 B
@@ -548,6 +546,7 @@ Finnland**
 11. Juni
 1993 B
 10. Dezember 1975
+23. Dezember 2008
 27. September 2007 B
 5. Oktober
 1998 B
@@ -589,12 +588,6 @@ Finnland**
 6. März
 1969
 30. November 1979
-17. April
-2001 B
-21. Oktober
-1991 B
-19. August
-1975
 
 24. April
 1983
@@ -612,6 +605,8 @@ Finnland**
 11. September 1993
 10. März
 1976
+23. März
+2009
 27. Dezember 2007
 5. Januar
 1999
@@ -658,19 +653,13 @@ Finnland**
 1976
 29. Februar
 1980
-17. Juli
-2001
-21. Januar
-1992
-3. Januar
-1976
 
 6
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587 und
+2012 3147. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.103.1
 
@@ -680,11 +669,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eritrea
+Estland
+Finnland**
 Frankreich* **
 Gabun
 Gambia
@@ -725,10 +716,13 @@ Kroatien
 Kuwait*
 Laos
 Lesotho
-Lettland**
-Libanon
-Liberia
 
+17. April
+2001 B
+21. Oktober
+1991 B
+19. August
+1975
 4. November 1980 B
 21. Januar
 1983 B
@@ -800,11 +794,13 @@ Liberia
 13. Februar
 2007
 9. September 1992 B
-14. April
-1992 B
-3. November 1972 B
-22. September 2004
 
+17. Juli
+2001
+21. Januar
+1992
+3. Januar
+1976
 4. Februar
 1981
 21. April
@@ -876,11 +872,6 @@ Liberia
 13. Mai
 2007
 9. Dezember 1992
-14. Juli
-1992
-3. Januar
-1976
-22. Dezember 2004
 
 13
 
@@ -892,11 +883,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lettland**
+Libanon
+Liberia
 Libyen*
 Liechtenstein
 Litauen
@@ -921,7 +914,10 @@ Neuseeland*
 Nicaragua
 Niederlande* **
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint’Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen* **
@@ -934,13 +930,11 @@ Peru
 Philippinen
 Polen
 Portugal**
-Ruanda
-Rumänien*
-Russland
-Salomoninseln
-Sambia*
-San Marino
 
+14. April
+1992 B
+3. November 1972 B
+22. September 2004
 15. Mai
 1970 B
 10. Dezember 1998 B
@@ -975,42 +969,14 @@ San Marino
 12. März
 1980 B
 11. Dezember 1978
-30. Dezember 1985
 11. Dezember 1978
-7. März
-1986 B
-29. Juli
-1993 B
-13. September 1972
-10. September 1978
-17. April
-2008
-8. März
-1977
-21. Juli
-2008 B
-10. Juni
-1992 B
-28. April
-1978
-7. Juni
-1974
-18. März
-1977
-31. Juli
-1978
-16. April
-1975 B
-9. Dezember 1974
-16. Oktober
-1973
-17. März
-1982 N
-10. April
-1984 B
-18. Oktober
-1985 B
+11. Dezember 1978
 
+14. Juli
+1992
+3. Januar
+1976
+22. Dezember 2004
 3. Januar
 1976
 10. März
@@ -1052,8 +1018,38 @@ San Marino
 1980
 11. März
 1979
-1. Januar
-1986
+11. März
+1979
+11. März
+1979
+
+11. Dezember 1978
+11. Dezember 1978
+7. März
+1986 B
+29. Juli
+1993 B
+13. September 1972
+10. September 1978
+17. April
+2008
+8. März
+1977
+21. Juli
+2008 B
+10. Juni
+1992 B
+28. April
+1978
+7. Juni
+1974
+18. März
+1977
+31. Juli
+1978
+
+11. März
+1979
 11. März
 1979
 7. Juni
@@ -1078,18 +1074,6 @@ San Marino
 1977
 31. Oktober
 1978
-3. Januar
-1976
-3. Januar
-1976
-3. Januar
-1976
-7. Juli
-1978
-10. Juli
-1984
-18. Januar
-1986
 
 14
 
@@ -1101,11 +1085,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ruanda
+Rumänien*
+Russland
+Salomoninseln
+Sambia*
+San Marino
 Schweden* **
 Schweiz
 Senegal
@@ -1113,7 +1102,7 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe
-Slowakei
+Slowakei**
 Slowenien
 Somalia
 Spanien**
@@ -1143,13 +1132,18 @@ Venezuela
 Vereinigtes Königreich* **
 Bermudas
 Britische Jungferninseln
-Falklandinseln
-Gibraltar
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
 
+16. April
+1975 B
+9. Dezember 1974
+16. Oktober
+1973
+17. März
+1982 N
+10. April
+1984 B
+18. Oktober
+1985 B
 6. Dezember 1971
 18. Juni
 1992 B
@@ -1216,19 +1210,19 @@ Kaimaninseln
 1976
 20. Mai
 1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
 
+3. Januar
+1976
+3. Januar
+1976
+3. Januar
+1976
+7. Juli
+1978
+10. Juli
+1984
+18. Januar
+1986
 3. Januar
 1976
 18. September 1992
@@ -1295,18 +1289,6 @@ Kaimaninseln
 1976
 20. August
 1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
 
 15
 
@@ -1318,26 +1300,55 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
 St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
+(Ascension und
+Tristan da Cunha)
 Turks- und Caicosinseln
 Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
 20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
 
+1976
+1976
+1976
+1976
+1976
+1976
 1976
 
 20. August
+20. August
+20. August
+20. August
+20. August
+20. August
+20. August
 
+1976
+1976
+1976
+1976
+1976
+1976
 1976
 
 20. Mai
@@ -1378,6 +1389,6 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
