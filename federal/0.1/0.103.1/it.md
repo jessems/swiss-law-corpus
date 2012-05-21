@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2008-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20081215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20081215-it-pdf-a.pdf"
+version: "2012-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20120522/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20120522-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 15 dicembre 2008)
+(Stato 22 maggio 2012)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite3,
@@ -46,7 +46,7 @@ decidono liberamente del loro statuto politico e perseguono liberamente il loro
 sviluppo economico, sociale e culturale.
 2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle proprie
 ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi derivanti
-RU 1993 725; FF 1991 I 925
+dalla cooperazione economica internazionale, fondata sul principio del mutuo inteRU 1993 725; FF 1991 I 925
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
 della presente Raccolta.
@@ -61,7 +61,7 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
-dalla cooperazione economica internazionale, fondata sul principio del mutuo interesse, e dal diritto internazionale. In nessun caso un popolo può essere privato dei
+resse, e dal diritto internazionale. In nessun caso un popolo può essere privato dei
 propri mezzi di sussistenza.
 3. Gli Stati parti dei presente Patto, ivi compresi quelli che sono responsabili
 dell’amministrazione di territori non autonomi e di territori in amministrazione
@@ -95,13 +95,13 @@ con la natura di tali diritti e unicamente allo scopo di promuovere il benessere
 Art. 5
 1. Nessuna disposizione del presente Patto può essere interpretata nel senso di
 implicare un diritto di qualsiasi Stato, gruppo o individuo di intraprendere attività o di
+compiere atti miranti a sopprimere uno dei diritti o delle libertà riconosciuti nel
 2
 
 Diritti economici, sociali e culturale
 
 0.103.1
 
-compiere atti miranti a sopprimere uno dei diritti o delle libertà riconosciuti nel
 presente Patto ovvero a limitarlo in misura maggiore di quanto è previsto nel Patto
 stesso.
 2. Nessuna restrizione o deroga a diritti fondamentali dell’uomo, riconosciuti o
@@ -527,7 +527,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 15 dicembre 20086
+Campo d’applicazione il 22 maggio 20126
 Stati partecipanti
 
 Ratifica
@@ -537,7 +537,7 @@ successione (S)
 
 Entrata in vigore
 
-Afghanistan
+Afghanistan*
 Albania
 Algeria*
 Angola
@@ -546,6 +546,7 @@ Armenia
 Australia
 Austria**
 Azerbaigian
+Bahamas*
 Bahrein*
 Bangladesh*
 Barbados*
@@ -573,9 +574,6 @@ Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
 
 24 gennaio
 1983 A
@@ -591,6 +589,7 @@ Côte d’Ivoire
 10 settembre 1978
 13 agosto
 1992 A
+23 dicembre 2008
 27 settembre 2007 A
 5 ottobre
 1998 A
@@ -638,11 +637,6 @@ Côte d’Ivoire
 1983 A
 1° novembre 1976 A
 14 settembre 1981 A
-10 aprile
-1990 A
-29 novembre 1968
-26 marzo
-1992 A
 
 24 aprile
 4 gennaio
@@ -653,6 +647,7 @@ Côte d’Ivoire
 10 marzo
 10 dicembre
 13 novembre
+23 marzo
 27 dicembre
 5 gennaio
 3 gennaio
@@ -680,9 +675,6 @@ Côte d’Ivoire
 5 gennaio
 1° febbraio
 14 dicembre
-10 luglio
-3 gennaio
-26 giugno
 
 6
 
@@ -697,6 +689,7 @@ Côte d’Ivoire
 1976
 1978
 1992
+2009
 2007
 1999
 1976
@@ -724,12 +717,11 @@ Côte d’Ivoire
 1984
 1977
 1981
-1990
-1976
-1992
 
+RU 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587 e
+2012 3147.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.103.1
 
@@ -742,12 +734,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
 Croazia
 Danimarca* **
 Dominica
 Dominicana, Repubblica
 Ecuador
-Egitto
+Egitto*
 El Salvador
 Eritrea
 Estonia
@@ -783,10 +778,10 @@ Italia**
 Kazakstan
 Kenya*
 Kirghizistan
-Kuwait*
-Laos
-Lesotho
 
+10 aprile
+29 novembre
+26 marzo
 12 ottobre
 6 gennaio
 17 giugno
@@ -828,12 +823,12 @@ Lesotho
 24 gennaio
 1° maggio
 7 ottobre
-21 maggio
-13 febbraio
-9 settembre
 
 Entrata in vigore
 
+1990 A
+1968
+1992 A
 1992 S
 1972
 1993 A
@@ -875,10 +870,10 @@ Entrata in vigore
 2006
 1972 A
 1994 A
-1996 A
-2007
-1992 A
 
+10 luglio
+3 gennaio
+26 giugno
 8 ottobre
 3 gennaio
 17 settembre
@@ -920,10 +915,10 @@ Entrata in vigore
 24 aprile
 3 gennaio
 7 gennaio
-21 agosto
-13 maggio
-9 dicembre
 
+1990
+1976
+1992
 1991
 1976
 1993
@@ -965,9 +960,6 @@ Entrata in vigore
 2006
 1976
 1995
-1996
-2007
-1992
 13
 
 0.103.1
@@ -981,6 +973,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait*
+Laos
+Lesotho
 Lettonia**
 Libano
 Liberia
@@ -1010,8 +1005,11 @@ Nigeria
 Norvegia* **
 Nuova Zelanda*
 Paesi Bassi* **
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan* **
 Panama
 Papua Nuova Guinea
@@ -1019,13 +1017,10 @@ Paraguay
 Perù
 Polonia
 Portogallo**
-Regno Unito* **
-Bermuda
-Gibilterra
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)*
-Guernesey
 
+21 maggio
+13 febbraio
+9 settembre
 14 aprile
 3 novembre
 22 settembre
@@ -1054,20 +1049,10 @@ Guernesey
 29 luglio
 13 settembre
 28 dicembre
-11 dicembre
-11 dicembre
-30 dicembre
-17 aprile
-8 marzo
-21 luglio
-10 giugno
-28 aprile
-18 marzo
-31 luglio
-20 maggio
-20 maggio
-20 maggio
 
+1996 A
+2007
+1992 A
 1992 A
 1972 A
 2004
@@ -1096,20 +1081,10 @@ Guernesey
 1993 A
 1972
 1978
-1978
-1978
-1985
-2008
-1977
-2008 A
-1992 A
-1978
-1977
-1978
-1976
-1976
-1976
 
+21 agosto
+13 maggio
+9 dicembre
 14 luglio
 3 gennaio
 22 dicembre
@@ -1138,20 +1113,10 @@ Guernesey
 29 ottobre
 3 gennaio
 28 marzo
-11 marzo
-11 marzo
-1° gennaio
-17 luglio
-8 giugno
-21 ottobre
-10 settembre
-28 luglio
-18 giugno
-31 ottobre
-20 agosto
-20 agosto
-20 agosto
 
+1996
+2007
+1992
 1992
 1976
 2004
@@ -1180,9 +1145,51 @@ Guernesey
 1993
 1976
 1979
+
+11 dicembre
+11 dicembre
+
+1978
+1978
+
+11 marzo
+11 marzo
+
 1979
 1979
-1986
+
+11 dicembre
+11 dicembre
+17 aprile
+8 marzo
+21 luglio
+10 giugno
+28 aprile
+18 marzo
+31 luglio
+
+1978
+1978
+2008
+1977
+2008 A
+1992 A
+1978
+1977
+1978
+
+11 marzo
+11 marzo
+17 luglio
+8 giugno
+21 ottobre
+10 settembre
+28 luglio
+18 giugno
+31 ottobre
+
+1979
+1979
 2008
 1977
 2008
@@ -1190,21 +1197,6 @@ Guernesey
 1978
 1977
 1978
-1976
-1976
-1976
-
-20 maggio
-20 maggio
-
-1976
-1976
-
-20 agosto
-20 agosto
-
-1976
-1976
 
 14
 
@@ -1221,95 +1213,81 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Isola di Man
-20 maggio
-Isole Caimane
-20 maggio
-Isole Falkland
-20 maggio
-Isole Turche e Caicos
-20 maggio
-Isole Vergini britanniche
-20 maggio
-Jersey
-20 maggio
-Montserrat
-20 maggio
-Sant’Elena e dipendenze (Ascen20 maggio
-sion e Tristan da Cunha)
-Rep. Centrafricana
-8 maggio
-Romania*
-9 dicembre
-Ruanda
-16 aprile
-Russia
-16 ottobre
-Saint Vincent e Grenadine
-9 novembre
-Salomone, Isole
-17 marzo
-San Marino
-18 ottobre
-Seicelle
-5 maggio
-Senegal
-13 febbraio
-Serbia
-12 marzo
-Sierra Leone
-23 agosto
-Siria*
-21 aprile
-Slovacchia
-28 maggio
-Slovenia
-6 luglio
-Somalia
-24 gennaio
-Spagna**
-27 aprile
-Sri Lanka
-11 giugno
-Sudan
-18 marzo
-Suriname
-28 dicembre
-Svezia* **
-6 dicembre
-Svizzera
-18 giugno
-Swaziland
-26 marzo
-Tagikistan
-4 gennaio
-Tanzania
-11 giugno
-Thailandia*
-5 settembre
-Timor-Leste
-16 aprile
-Togo
-24 maggio
-Trinidad e Tobago*
-8 dicembre
-Tunisia
-18 marzo
-Turchia*
-23 settembre
-Turkmenistan
-1° maggio
-Ucraina*
-12 novembre
-Uganda
-21 gennaio
-Ungheria*
-17 gennaio
-Uruguay
-1° aprile
-
 Entrata in vigore
 
+Regno Unito* **
+Bermuda
+Gibilterra
+gruppo Pitcairn (Ducie,
+Oeno, Henderson e Pitcairn)*
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha)
+Rep. Centrafricana
+Romania*
+Ruanda
+Russia
+Saint Vincent e Grenadine
+Salomone, Isole
+San Marino
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Siria*
+Slovacchia**
+Slovenia
+Somalia
+Spagna**
+Sri Lanka
+Sudan
+Suriname
+Svezia* **
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+Timor-Leste
+Togo
+Trinidad e Tobago*
+Tunisia
+
+20 maggio
+20 maggio
+20 maggio
+
+1976
+1976
+1976
+
+20 agosto
+20 agosto
+20 agosto
+
+1976
+1976
+1976
+
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+
+1976
+1976
 1976
 1976
 1976
@@ -1325,6 +1303,8 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
+20 agosto
+20 agosto
 
 1976
 1976
@@ -1333,6 +1313,39 @@ Entrata in vigore
 1976
 1976
 1976
+1976
+1976
+
+20 maggio
+8 maggio
+9 dicembre
+16 aprile
+16 ottobre
+9 novembre
+17 marzo
+18 ottobre
+5 maggio
+13 febbraio
+12 marzo
+23 agosto
+21 aprile
+28 maggio
+6 luglio
+24 gennaio
+27 aprile
+11 giugno
+18 marzo
+28 dicembre
+6 dicembre
+18 giugno
+26 marzo
+4 gennaio
+11 giugno
+5 settembre
+16 aprile
+24 maggio
+8 dicembre
+18 marzo
 
 1976
 1981 A
@@ -1364,12 +1377,6 @@ Entrata in vigore
 1984 A
 1978 A
 1969
-2003
-1997 A
-1973
-1987 A
-1974
-1970
 
 20 agosto
 8 agosto
@@ -1400,12 +1407,6 @@ Entrata in vigore
 16 luglio
 24 agosto
 8 marzo
-3 gennaio
-23 dicembre
-1° agosto
-3 gennaio
-21 aprile
-3 gennaio
 3 gennaio
 
 1976
@@ -1438,12 +1439,6 @@ Entrata in vigore
 1984
 1979
 1976
-2003
-1997
-1976
-1987
-1976
-1976
 15
 
 0.103.1
@@ -1457,6 +1452,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia*
+Turkmenistan
+Ucraina*
+Uganda
+Ungheria*
+Uruguay
 Uzbekistan
 Venezuela
 Vietnam*
@@ -1464,6 +1465,12 @@ Yemen*
 Zambia**
 Zimbabwe
 
+23 settembre
+1° maggio
+12 novembre
+21 gennaio
+17 gennaio
+1° aprile
 28 settembre
 10 maggio
 24 settembre
@@ -1478,6 +1485,12 @@ Zimbabwe
 
 Entrata in vigore
 
+2003
+1997 A
+1973
+1987 A
+1974
+1970
 1995 A
 1978
 1982 A
@@ -1485,6 +1498,12 @@ Entrata in vigore
 1984 A
 1991 A
 
+23 dicembre
+1° agosto
+3 gennaio
+21 aprile
+3 gennaio
+3 gennaio
 28 dicembre
 10 agosto
 24 dicembre
@@ -1492,6 +1511,12 @@ Entrata in vigore
 10 luglio
 13 agosto
 
+2003
+1997
+1976
+1987
+1976
+1976
 1995
 1978
 1982
@@ -1500,7 +1525,8 @@ Entrata in vigore
 1991
 
 Riserve e dichiarazioni.
-Obiezioni
+Obiezioni.
 Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese
 e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.

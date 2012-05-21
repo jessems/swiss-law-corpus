@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2008-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20081215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20081215-fr-pdf-a.pdf"
+version: "2012-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20120522/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20120522-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 15 décembre 2008)
+(Etat le 22 mai 2012)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -122,8 +122,7 @@ La rémunération qui procure, au minimum, à tous les travailleurs:
 i) Un salaire équitable et une rémunération égale pour un travail de valeur
 égale sans distinction aucune; en particulier, les femmes doivent avoir
 la garantie que les conditions de travail qui leur sont accordées ne sont
-pas inférieures à celles dont bénéficient les hommes et recevoir la
-même rémunération qu’eux pour un même travail;
+pas inférieures à celles dont bénéficient les hommes et recevoir la même rémunération qu’eux pour un même travail;
 ii) Une existence décente pour eux et leur famille conformément aux dispositions du présent Pacte;
 
 b)
@@ -177,9 +176,9 @@ Le droit de grève, exercé conformément aux lois de chaque pays.
 de ces droits par les membres des forces armées, de la police ou de la fonction
 publique.
 3. Aucune disposition du présent article ne permet aux Etats parties à la Convention
-de 19483 de l’Organisation internationale du Travail concernant la liberté syndicale
-et la protection du droit syndical de prendre des mesures législatives portant atteinte
-– ou d’appliquer la loi de façon à porter atteinte – aux garanties prévues dans ladite
+de 1948 de l’Organisation internationale du Travail concernant la liberté syndicale et
+la protection du droit syndical3 de prendre des mesures législatives portant atteinte –
+ou d’appliquer la loi de façon à porter atteinte – aux garanties prévues dans ladite
 convention.
 Art. 9
 Les Etats parties au présent Pacte reconnaissent le droit de toute personne à la sécurité sociale, y compris les assurances sociales.
@@ -531,7 +530,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 26.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 15 décembre 20085
+Champ d’application le 22 mai 20125
 Etats parties
 
 Ratification
@@ -551,6 +550,7 @@ Arménie
 Australie
 Autriche**
 Azerbaïdjan
+Bahamas*
 Bahreïn*
 Bangladesh*
 Barbade*
@@ -578,7 +578,6 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
 
 24 janvier
 1983 A
@@ -595,6 +594,7 @@ Côte d’Ivoire
 10 septembre 1978
 13 août
 1992 A
+23 décembre 2008
 27 septembre 2007 A
 5 octobre
 1998 A
@@ -641,8 +641,6 @@ Côte d’Ivoire
 10 avril
 1990 A
 29 novembre 1968
-26 mars
-1992 A
 
 24 avril
 4 janvier
@@ -654,6 +652,7 @@ Côte d’Ivoire
 10 mars
 10 décembre
 13 novembre
+23 mars
 27 décembre
 5 janvier
 3 janvier
@@ -681,7 +680,6 @@ Côte d’Ivoire
 14 décembre
 10 juillet
 3 janvier
-26 juin
 
 5
 
@@ -697,6 +695,7 @@ Côte d’Ivoire
 1976
 1978
 1992
+2009
 2007
 1999
 1976
@@ -724,10 +723,10 @@ Côte d’Ivoire
 1981
 1990
 1976
-1992
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587 et
+2012 3147. Une version du champ d’application mise à jour est publiée sur le site Internet
+du DFAE (www.dfae.admin.ch/traites).
 
 0.103.1
 
@@ -740,6 +739,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Côte d’Ivoire
 Croatie
 Danemark* **
 Djibouti
@@ -784,6 +784,7 @@ Koweït*
 Laos
 Lesotho
 
+26 mars
 12 octobre
 6 janvier
 5 novembre
@@ -830,6 +831,7 @@ Lesotho
 
 Entrée en vigueur
 
+1992 A
 1992 S
 1972
 2002 A
@@ -874,6 +876,7 @@ Entrée en vigueur
 2007
 1992 A
 
+26 juin
 8 octobre
 3 janvier
 5 février
@@ -918,6 +921,7 @@ Entrée en vigueur
 13 mai
 9 décembre
 
+1992
 1991
 1976
 2003
@@ -961,7 +965,6 @@ Entrée en vigueur
 1996
 2007
 1992
-
 13
 
 0.103.1
@@ -1010,15 +1013,15 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
 Portugal* **
-République centrafricaine
-République dominicaine
-République tchèque
 
 14 avril
 3 novembre
@@ -1056,18 +1059,7 @@ République tchèque
 10 juin
 11 décembre
 11 décembre
-30 décembre
-28 avril
-7 juin
-18 mars
-31 juillet
-8 mai
-4 janvier
-22 février
-
-14
-
-Entrée en vigueur
+11 décembre
 
 1992 A
 1972 A
@@ -1105,14 +1097,7 @@ Entrée en vigueur
 1992 A
 1978
 1978
-1985
 1978
-1974
-1977
-1978
-1981 A
-1978 A
-1993 S
 
 14 juillet
 3 janvier
@@ -1150,14 +1135,7 @@ Entrée en vigueur
 10 septembre
 11 mars
 11 mars
-1er janvier
-28 juillet
-3 janvier
-18 juin
-31 octobre
-8 août
-4 avril
-1er janvier
+11 mars
 
 1992
 1976
@@ -1195,14 +1173,39 @@ Entrée en vigueur
 1992
 1979
 1979
-1986
+1979
+
+11 décembre
+11 décembre
+28 avril
+7 juin
+18 mars
+31 juillet
+
+1978
+1978
+1978
+1974
+1977
+1978
+
+11 mars
+11 mars
+28 juillet
+3 janvier
+18 juin
+31 octobre
+
+1979
+1979
 1978
 1976
 1977
 1978
-1981
-1978
-1993
+
+14
+
+Entrée en vigueur
 
 0.103.1
 
@@ -1217,6 +1220,9 @@ succession (S)
 
 Entrée en vigueur
 
+République centrafricaine
+République dominicaine
+République tchèque
 Roumanie*
 Royaume-Uni* **
 Bermudes
@@ -1231,11 +1237,10 @@ Iles Turques et Caïques
 Iles Vierges britanniques*
 Jersey
 Montserrat
-Sainte-Hélène et
-dépendances (Ascension et
-Tristan da Cunha)
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
 Russie
-Rwanda*
+Rwanda
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
@@ -1243,7 +1248,7 @@ Sénégal
 Serbie
 Seychelles
 Sierra Leone
-Slovaquie
+Slovaquie**
 Slovénie
 Somalie
 Soudan
@@ -1259,8 +1264,10 @@ Tchad
 Thaïlande*
 Timor-Leste
 Togo
-Trinité-et-Tobago*
 
+8 mai
+4 janvier
+22 février
 9 décembre
 20 mai
 20 mai
@@ -1270,6 +1277,9 @@ Trinité-et-Tobago*
 20 mai
 20 mai
 
+1981 A
+1978 A
+1993 S
 1974
 1976
 1976
@@ -1279,6 +1289,9 @@ Trinité-et-Tobago*
 1976
 1976
 
+8 août
+4 avril
+1er janvier
 3 janvier
 20 août
 20 août
@@ -1288,6 +1301,9 @@ Trinité-et-Tobago*
 20 août
 20 août
 
+1981
+1978
+1993
 1976
 1976
 1976
@@ -1347,7 +1363,6 @@ Trinité-et-Tobago*
 5 septembre
 16 avril
 24 mai
-8 décembre
 
 1976
 1973
@@ -1375,7 +1390,6 @@ Trinité-et-Tobago*
 1999 A
 2003 A
 1984 A
-1978 A
 
 20 août
 3 janvier
@@ -1403,7 +1417,6 @@ Trinité-et-Tobago*
 5 décembre
 16 juillet
 24 août
-8 mars
 
 1976
 1976
@@ -1431,8 +1444,6 @@ Trinité-et-Tobago*
 1999
 2003
 1984
-1979
-
 15
 
 0.103.1
@@ -1446,6 +1457,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Trinité-et-Tobago*
 Tunisie
 Turkménistan
 Turquie*
@@ -1457,6 +1469,7 @@ Yémen*
 Zambie*
 Zimbabwe
 
+8 décembre
 18 mars
 1er mai
 23 septembre
@@ -1475,6 +1488,7 @@ Zimbabwe
 
 Entrée en vigueur
 
+1978 A
 1969
 1997 A
 2003
@@ -1486,6 +1500,7 @@ Entrée en vigueur
 1984 A
 1991 A
 
+8 mars
 3 janvier
 1er août
 23 décembre
@@ -1497,6 +1512,7 @@ Entrée en vigueur
 10 juillet
 13 août
 
+1979
 1976
 1997
 2003
@@ -1511,6 +1527,6 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
