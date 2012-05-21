@@ -4,8 +4,8 @@ sr: "0.810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/20"
 title: "Zusatzprotokoll vom 12. Januar 1998 zum Übereinkommen zum Schutz der Menschenrechte und der Menschenwürde im Hinblick auf die Anwendung von Biologie und Medizin über das Verbot des Klonens von menschlichen Lebewesen (Zusatzprotokoll über das Verbot des Klonens menschlicher Lebewesen)"
 lang: "de"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20081101-de-pdf-a.pdf"
+version: "2012-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20120522/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20120522-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. Juli 2008
 In Kraft getreten für die Schweiz am 1. November 2008
 
-(Stand am 1. November 2008)
+(Stand am 22. Mai 2012)
 
 Die Mitgliedstaaten des Europarats, die anderen Staaten und die Europäische
 Gemeinschaft, die dieses Zusatzprotokoll zu dem Übereinkommen zum Schutz der
@@ -135,7 +135,7 @@ Erarbeitung dieses Protokolls teilgenommen haben, jedem zum Beitritt zu dem
 
 Medizin und Menschenwürde
 
-Geltungsbereich am 1. November 20084
+Geltungsbereich am 22. Mai 20124
 Vertragsstaaten
 
 Ratifikation
@@ -144,12 +144,16 @@ Inkrafttreten
 
 Bulgarien
 Estland
+Finnland
 Georgien
 Griechenland
 Island
 Kroatien
+Lettland
 Litauen
+Mazedonien
 Moldau
+Montenegro
 Portugal
 Rumänien
 Schweiz
@@ -164,14 +168,19 @@ Zypern
 2006
 8. Februar
 2002
+30. November 2009
 22. November 2000
 22. Dezember 1998
 12. Oktober
 2004
 28. November 2003
+25. Februar
+2010
 17. Oktober
 2002
+3. September 2009
 26. November 2002
+8. Dezember 2010
 13. August
 2001
 24. April
@@ -195,6 +204,8 @@ Zypern
 1. Juni
 2002
 1. März
+2010
+1. März
 2001
 1. März
 2001
@@ -202,10 +213,16 @@ Zypern
 2005
 1. März
 2004
+1. Juni
+2010
 1. Februar
 2003
+1. Januar
+2010
 1. März
 2003
+1. April
+2011
 1. Dezember 2001
 1. August
 2001
@@ -227,5 +244,5 @@ Zypern
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 2009 83 und 2012 3225. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
