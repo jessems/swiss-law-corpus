@@ -4,8 +4,8 @@ sr: "0.810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/20"
 title: "Protocollo aggiuntivo del 12 gennaio 1998 alla Convenzione per la protezione dei diritti dell'uomo e della dignità dell'essere umano riguardo alle applicazioni della biologia e della medicina sul divieto di clonazione di esseri umani (Protocollo aggiuntivo sul divieto di clonazione di esseri umani)"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20081101-it-pdf-a.pdf"
+version: "2012-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20120522/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20120522-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 24 luglio 2008
 Entrato in vigore per la Svizzera il 1° novembre 2008
 
-(Stato 1° novembre 2008)
+(Stato 22 maggio 2012)
 
 Gli Stati membri del Consiglio d’Europa, gli altri Stati e la Comunità europea,
 firmatari del presente Protocollo aggiuntivo alla Convenzione per la protezione dei
@@ -140,7 +140,7 @@ Protocollo, a ogni Stato invitato ad aderire alla Convenzione e alla Comunità e
 
 Medicina e dignità dell'essere umano
 
-Campo d’applicazione il 1° novembre 2008
+Campo d’applicazione il 22 maggio 20124
 Stati partecipanti
 
 Ratifica
@@ -150,11 +150,15 @@ Ceca, Repubblica
 Cipro
 Croazia
 Estonia
+Finlandia
 Georgia
 Grecia
 Islanda
+Lettonia
 Lituania
+Macedonia
 Moldova
+Montenegro
 Portogallo
 Romania
 Slovacchia
@@ -168,11 +172,15 @@ Ungheria
 20 marzo
 28 novembre
 8 febbraio
+30 novembre
 22 novembre
 22 dicembre
 12 ottobre
+25 febbraio
 17 ottobre
+3 settembre
 26 novembre
+8 dicembre
 13 agosto
 24 aprile
 22 ottobre
@@ -183,6 +191,8 @@ Ungheria
 
 4
 
+4
+
 Entrata in vigore
 
 2006
@@ -190,11 +200,15 @@ Entrata in vigore
 2002
 2003
 2002
+2009
 2000
 1998
 2004
+2010
 2002
+2009
 2002
+2010
 2001
 2001
 1998
@@ -210,9 +224,13 @@ Entrata in vigore
 1° giugno
 1° marzo
 1° marzo
-1° febbraio
-1° febbraio
 1° marzo
+1° febbraio
+1° giugno
+1° febbraio
+1° gennaio
+1° marzo
+1° aprile
 1° dicembre
 1° agosto
 1° marzo
@@ -221,16 +239,24 @@ Entrata in vigore
 1° novembre
 1° maggio
 
+RU 2009 83 e 2012 3225.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 2007
 2001
 2002
 2004
 2002
+2010
 2001
 2001
 2005
+2010
 2003
+2010
 2003
+2011
 2001
 2001
 2001
