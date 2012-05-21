@@ -4,8 +4,8 @@ sr: "0.810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/20"
 title: "Protocole additionnel du 12 janvier 1998 à la Convention pour la protection des Droits de l'Homme et de la dignité de l'être humain à l'égard des applications de la biologie et de la médecine, portant interdiction du clonage d'êtres humains (Protocole additionnel portant interdiction du clonage d'êtres humains)"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20081101-fr-pdf-a.pdf"
+version: "2012-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20120522/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20120522-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 24 juillet 2008
 Entré en vigueur pour la Suisse le 1er novembre 2008
 
-(Etat le 1er novembre 2008)
+(Etat le 22 mai 2012)
 
 Les Etats membres du Conseil de l’Europe, les autres Etats et la Communauté
 européenne, signataires du présent Protocole additionnel à la Convention pour la
@@ -57,7 +57,7 @@ RS 0.810.2
 
 0.810.21
 
-Médecine et dignité de l'être humain
+Médecine et dignité de l’être humain
 
 Art. 1
 (1) Est interdite toute intervention ayant pour but de créer un être humain génétiquement identique à un autre être humain vivant ou mort.
@@ -85,7 +85,8 @@ par le Protocole, celui-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date du dépôt de l’instrument de
 ratification, d’acceptation ou d’approbation.
 Art. 6
-(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la Convention pourra adhérer également au présent Protocole.
+(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la
+Convention pourra adhérer également au présent Protocole.
 (2) L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
 l’Europe, d’un instrument d’adhésion qui prendra effet le premier jour du mois qui
 suit l’expiration d’une période de trois mois après la date de son dépôt.
@@ -103,8 +104,9 @@ une notification au Secrétaire Général du Conseil de l’Europe.
 période de trois mois après la date de réception de la notification par le Secrétaire
 Général.
 Art. 8
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à la Communauté européenne, à tout Signataire, à toute Partie et à
-tout autre Etat qui a été invité à adhérer à la Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil de l’Europe, à la Communauté européenne, à tout Signataire, à toute Partie
+et à tout autre Etat qui a été invité à adhérer à la Convention:
 a)
 
 toute signature;
@@ -137,9 +139,9 @@ non membres qui ont participé à l’élaboration du présent Protocole, à tou
 
 0.810.21
 
-Médecine et dignité de l'être humain
+Médecine et dignité de l’être humain
 
-Champ d’application le 1er novembre 2008
+Champ d’application le 22 mai 20123
 Etats parties
 
 Ratification
@@ -149,11 +151,15 @@ Chypre
 Croatie
 Espagne
 Estonie
+Finlande
 Géorgie
 Grèce
 Hongrie
 Islande
+Lettonie
 Lituanie
+Macédoine
+Monténégro
 Moldova
 Portugal
 République tchèque
@@ -167,11 +173,15 @@ Suisse
 28 novembre
 24 janvier
 8 février
+30 novembre
 22 novembre
 22 décembre
 9 janvier
 12 octobre
+25 février
 17 octobre
+3 septembre
+8 décembre
 26 novembre
 13 août
 22 juin
@@ -179,6 +189,8 @@ Suisse
 22 octobre
 5 novembre
 24 juillet
+
+3
 
 4
 
@@ -189,11 +201,15 @@ Entrée en vigueur
 2003
 2000
 2002
+2009
 2000
 1998
 2002
 2004
+2010
 2002
+2009
+2010
 2002
 2001
 2001
@@ -209,9 +225,13 @@ Entrée en vigueur
 1er juin
 1er mars
 1er mars
+1er mars
 1er mai
 1er février
+1er juin
 1er février
+1er janvier
+1er avril
 1er mars
 1er décembre
 1er octobre
@@ -225,11 +245,15 @@ Entrée en vigueur
 2004
 2001
 2002
+2010
 2001
 2001
 2002
 2005
+2010
 2003
+2010
+2011
 2003
 2001
 2001
@@ -237,3 +261,6 @@ Entrée en vigueur
 2001
 2001
 2008
+
+RO 2009 83 et 2012 3225. Une version du champ d’application mise à jour est publiée sur
+le site web du DFAE (www.dfae.admin.ch/traites).
