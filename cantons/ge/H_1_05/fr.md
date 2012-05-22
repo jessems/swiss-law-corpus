@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173907/fr"
+version: "2012-05-23"
+source: "https://www.lexfind.ch/tolv/173908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Une nouvelle enquête publique n'est toutefois pas nécessaire lorsque la commun
 moins d'un an par une mesure d'un contenu et d'une portée similaires.
 Observations
 
-2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre à l'autorité compétente selon l'alinéa 1 ci-dessus ses observations par une
+2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre à l'autorité compétente selon l'alinéa 1 ci‑dessus ses observations par une
 déclaration écrite.
 Art. 5 Préavis
 1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés.
@@ -63,18 +63,48 @@ Art. 6A (16) Recours
 première instance(20). La commune de site a qualité pour recourir.
 2 Les autres règlementations locales du trafic ne sont pas sujettes à recours.
 
-Section 3 Autres dispositions
-Art. 7 Taxes de parcage sur la voie publique
+Section 3(21) Stationnement à usage public des véhicules
+Art. 7 (21) Principes
+1 Afin d’assurer une accessibilité optimale sur le territoire cantonal, en complémentarité avec les transports publics, la mobilité douce, et en tenant compte de l’offre à usage privé en
+matière de stationnement, le stationnement à usage public est organisé de manière à répondre aux besoins propres des divers types d’usagers.
+2 Le Conseil d’Etat établit un plan directeur du stationnement qui détermine son évolution pour une période pluriannuelle. Le plan directeur du stationnement ou ses modifications sont
+présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses recommandations par voie de résolution dans un délai de 3 mois.
+3 Sur la base du plan directeur du stationnement, le Conseil d’Etat établit un plan d’actions, pour une période quadriennale. Son adoption suit la procédure telle que visée à l’alinéa 2 du
+présent article. Il est revu au début de chaque législature.
+4 Pour faciliter la mise en œuvre des objectifs du plan directeur du stationnement, notamment la récupération d’espaces publics, le département veille à l’application du principe de
+compensation tel que défini à l’article 7B.
+Art. 7A (21) Plan directeur du stationnement
+1 Le plan directeur du stationnement a pour objectifs généraux l’organisation du stationnement à usage public pour une meilleure qualité de vie dans les espaces publics, le respect de
+l’environnement et la promotion de l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement pendulaire et à garantir l’accessibilité aux
+services, aux commerces et aux activités de loisirs pour les visiteurs, les clients et le transport professionnel.
+2 Le plan d’actions recense l’offre à usage public, analyse la demande, évalue les besoins et contient des mesures pour y répondre. Le département assure et tient à jour le
+recensement de l’offre à usage public.
+3 On entend par offre à usage public l’offre en matière de stationnement public et privé ouvert au public.
+Art. 7B (21) Gestion de la compensation
+1 Tout en tenant compte de la structure et du contexte géographique du quartier, de l’offre en matière de stationnement privé, ainsi que des possibilités de mutualisation et d’adaptation
+de la typologie des places de stationnement, le département veille à l’application du principe de compensation, notamment afin de récupérer de l’espace public à d’autres usages
+urbains que le stationnement, sous ses deux formes :
+a) lors de la création d’un parking en ouvrage à usage public, la récupération d’espaces publics s’opère en supprimant un nombre équivalent de places à usage public sur voirie;
+b) lors de projets urbains supprimant des places à usage public sur voirie, celles-ci font l’objet d’une compensation pour un nombre équivalent, le cas échéant dans un parking en
+ouvrage à usage public. A titre exceptionnel, il est possible de compenser jusqu’à 20% des places par des stationnements destinés aux véhicules deux-roues motorisés.
+2 Le principe de compensation est appliqué de manière impérative dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses.
+3 L’offre de référence de stationnement à usage public pour les zones denses est celle de 2011.
+4 La compensation s’effectue dans le périmètre d’influence concerné, si possible à moins de 500 mètres de rayon, mais au maximum à 750 mètres.
+5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
+Art. 7C (21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des voitures automobiles.
 2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
 heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
-Art. 7A (4) Zones de parcage
+
+Art. 7D (21) Zones de parcage
 1 La réglementation locale du trafic peut prescrire des dispositions particulières concernant le parcage de véhicules des habitants d’un secteur ou de tout autre cercle déterminé
 d’usagers, selon des modalités que le Conseil d’Etat fixe par règlement.
 2 Une autorisation écrite est délivrée sous forme de macaron aux bénéficiaires potentiels qui la sollicitent contre paiement d’une taxe. Le montant de la taxe ne doit pas dépasser 240 F
 pour les habitants. Le Conseil d’Etat adapte périodiquement ces montants à l’évolution de l’indice genevois des prix à la consommation. En fonction de la nature, de l’intensité et de la
 localisation de l’avantage conféré, le Conseil d’Etat peut édicter un tarif différencié allant de 120 F à 480 F pour une année.
 3 Le produit net des taxes est versé à la Fondation des parkings pour la construction et l’exploitation de parcs de stationnement destinés aux habitants et aux P + R.
+
+Section 4(21) Autres dispositions
 Art. 8 Signalisation particulière
 La signalisation routière placée pour des tiers, en particulier les indicateurs de direction signalant un établissement industriel ou commercial ou un site d’intérêt touristique, est à la
 charge du bénéficiaire.
@@ -94,7 +124,6 @@ Art. 10(18) Contrôle de la capacité de conduire
 de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 a) le Ministère public;
 b) tout fonctionnaire de police.
-
 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des fonctionnaires
 de police titulaires d’un grade ou d’une fonction déterminés.
 Art. 11 Enlèvement, saisie et mise en fourrière
@@ -134,8 +163,8 @@ Le groupe de travail interdépartemental émet un préavis sur les projets de r�
 
 Section 2(12) Conseil des déplacements
 Art. 15(12) Composition
-Le Conseil d’Etat nomme un Conseil des déplacements formé de douze membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il
-en désigne le président.
+Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
+désigne le président.
 Art. 16(12) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
 questions importantes intéressant le domaine de la circulation.
@@ -149,6 +178,7 @@ et de la navigation en application de la loi fédérale sur la circulation routi
 Chapitre VII Disposition pénale
 Art. 20 Disposition pénale
 1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
+
 2 La complicité est punissable.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -200,6 +230,7 @@ Entrée en vigueur
 27.08.2009
 18.05.2010
 01.01.2011
+22.03.2012
 
 16.05.1988
 25.01.1992
@@ -222,6 +253,7 @@ Entrée en vigueur
 01.01.2011
 18.05.2010
 01.01.2011
+23.05.2012
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -245,3 +277,5 @@ a. ad 10 : (autre date d’entrée en vigueur)
 18. n.t. : 10
 19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 10/c, 12/5, 13)
 20. n.t. : rectification selon 7C/1, B 2 05 (6A/1, chap. VI, 17)
+21. n. : (d. : section 3 du chap. II >> section 4 du chap. II) section 3 du chap. II,
+(d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
