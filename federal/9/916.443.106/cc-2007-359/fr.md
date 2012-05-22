@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120427-fr-pdf-a.pdf"
+version: "2012-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 27 avril 2012)
+du 16 mai 2007 (Etat le 23 mai 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -264,7 +264,8 @@ des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), 
 le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
 13 fév. 2012 (RO 2012 807), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 809), du
 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 5 avril 2012
-(RO 2012 1771) et du 26 avril 2012, en vigueur depuis le 27 avril 2012 (RO 2012 2413).
+(RO 2012 1771), du 26 avril 2012 (RO 2012 2413) et du 21 mai 2012 , en vigueur depuis
+le 23 mai 2012 (RO 2012 2913).
 
 Ordonnance sur les contrôles OITE
 
@@ -863,14 +864,16 @@ proboscidiens; abeilles et
 bourdons
 
 Directive 2004/68/CE du Conseil du 26 avril 2004 établissant
-les règles de police sanitaire relatives à l’importation et au
-transit, dans la Communauté, de certains ongulés vivants,
+les règles de police sanitaire relatives à l’importation et
+au transit, dans la Communauté, de certains ongulés vivants,
 modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant
 la directive 72/462/CEE, version du JO L 139 du 30.4.2004,
-p. 320, rectifiée au JO L 226 du 25.6.2004, p. 128.
-Règlement (UE) no 206/2010 de la Commission du 12 mars
-2010 établissant des listes des pays tiers, territoires ou parties
-de pays tiers ou territoires en provenance desquels
+p. 320, rectifiée au JO L 226 du 25.6.2004, p. 128;
+modifiée en dernier lieu par la décision d’exécution
+2012/253/UE, JO L 125 du 12.5.2012, p. 51.
+Règlement (UE) no 206/2010 de la Commission du
+12 mars 2010 établissant des listes des pays tiers, territoires ou
+parties de pays tiers ou territoires en provenance desquels
 l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
