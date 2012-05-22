@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120427-it-pdf-a.pdf"
+version: "2012-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 27 aprile 2012)
+del 16 maggio 2007 (Stato 23 maggio 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -254,16 +254,15 @@ modificata in ultimo dal regolamento di esecuzione
 4
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 dic. 2010
-(RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 25 mag. 2011 (RU 2011 2337),
-del 3 ago. 2011 (2011 3729), del 26 set. 2011 (RU 2011 4471), del 17 ott. 2011 (RU 2011
-4595), del 19 ott. 2011 (RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 8 nov.
-2011 (RU 2011 4955), del 10 nov. 2011 (RU 2011 5041), del 29 dic. 2011 (RU 2012
-375), del 16 gen. 2012 (RU 2012 461), del 14 feb. 2012, (RU 2012 803), dal n. II dell’O
-del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 14 feb. 2012
-(RU 2012 809), del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del
-5 apr. 2012 (RU 2012 1771) e del 26 apr. 2012, in vigore dal 27 apr. 2012 (RU 2012
-2413).
+Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 2 mar. 2011
+(RU 2011 947), del 25 mag. 2011 (RU 2011 2337), del 3 ago. 2011 (2011 3729), del
+26 set. 2011 (RU 2011 4471), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
+(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 10 nov. 2011 (RU 2011 5041), del
+29 dic. 2011 (RU 2012 375), del 16 gen. 2012 (RU 2012 461), del 14 feb. 2012,
+(RU 2012 803), dal n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O
+dell’UFV del 14 feb. 2012 (RU 2012 809), del 28 feb. 2012 (RU 2012 961), del
+29 mar. 2012 (RU 2012 1607), del 5 apr. 2012 (RU 2012 1771), del 26 apr. 2012
+(RU 2012 2413) e del 21 mag. 2012, in vigore dal 23 mag. 2012 (RU 2012 2913).
 
 916.443.106
 
@@ -813,9 +812,9 @@ Testo normativo dell’UE
 1. artiodattili, perissodattili
 (senza equidae) e proboscidati, carni fresche di animali
 dell’ordine artiodattili,
-perissodattili e proboscidati
-e della famiglia equidae; api
-e bombi
+perissodattili, proboscidati e
+della famiglia equidae; api e
+bombi
 
 Direttiva 2004/68/CE del Consiglio, del 26 aprile 2004, che
 stabilisce norme di polizia sanitaria per le importazioni e il
@@ -823,7 +822,9 @@ transito nella Comunità di determinati ungulati vivi, che
 modifica le direttive 90/426/CEE e 92/65/CEE e che abroga
 la direttiva 72/462/CEE, versione della GU L 139 del
 30.4.2004, pag. 321, rettificata nella GU L 226 del 25.6.2004,
-pag. 128.
+pag. 128;
+modificata in ultimo dalla decisione di esecuzione
+2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
 Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
