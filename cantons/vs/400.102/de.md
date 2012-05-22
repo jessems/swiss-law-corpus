@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.102"
 title: "Reglement über Turnen und Sport in der Schule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/93835/de"
+version: "2012-05-23"
+source: "https://www.lexfind.ch/tolv/93836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18643"
 format: "pdf"
 ---
@@ -14,269 +14,218 @@ format: "pdf"
 
 Reglement
 über Turnen und Sport in der Schule
-vom 27. April 1977
+vom 23. Mai 2012
 Der Staatsrat des Kantons Wallis
-eingesehen die Bestimmungen des Gesetzes vom 4. Juli 1962 über das
-öffentliche Unterrichtswesen, insbesondere die Artikel 2, 85, 100, 103 bis 106
-und 130;
-eingesehen die Artikel 20, 24, 26, 33 und 35 des Dekretes vom 7. Februar
-1973 über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und
-Mittelschulen;
-eingesehen das Reglement des Staatsrates vom 29. Mai 1974 über die
-Gewährung von diversen Beiträgen aufgrund des Gesetzes vom 4. Juli 1962
-über das öffentliche Unterrichtswesen;
-eingesehen die Artikel 2 bis 6 und 12 des Bundesgesetzes vom 17. März 1972
-über die Förderung von Turnen und Sport;
-eingesehen die Artikel 1 bis 14, 31 und 32 der Bundesverordnung vom 26.
-Juni 1972 zum Bundesgesetz über die Förderung von Turnen und Sport;
-eingesehen die Verordnung des Eidgenössischen Militärdepartementes vom
-21. Dezember 1972 über Turnen und Sport in der Schule;
-eingesehen die Verordnung des Eidgenössischen Militärdepartementes über
-«Jugend und Sport» vom 28. Juni 1972;
-auf Antrag des Erziehungsdepartementes (im folgenden Departement
-genannt),
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
+1962;
+eingesehen das Gesetz betreffend den Beitritt zur interkantonalen
+Vereinbarung über die Harmonisierung der obligatorischen Schule vom 7.
+Mai 2008;
+eingesehen das Reglement zur Festlegung der Weisungen und Richtlinien
+über Schulhausbauten vom 23. März 2005;
+auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
 
-1. Allgemeine Bestimmungen
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Art. 1
-Anwendungsbereich
-Das Turnen ist als integrierender Bestandteil der Gesamterziehung in allen
-öffentlichen und vom Staat anerkannten privaten Schulen obligatorisches
-Fach.
-Die Anstalten für körperlich- und geistig behinderte Schüler erteilen diesen
-einen ihren Bedürfnissen und Fähigkeiten angepassten Turnunterricht.
+Geltungsbereich
+1
+Turnen und Sport ist ein Teil der Ausbildung aller Schüler und damit an allen
+öffentlichen und vom Staat anerkannten privaten Schulen der obligatorischen
+Schule und der allgemeinen Mittelschulen ein obligatorisches Schulfach.
+2
+Schüler mit besonderen Bedürfnissen, die in Institutionen des Hilfs- und
+Sonderschulwesens eingeschult oder in normale Klassen integriert sind,
+erhalten einen angemessenen Turn- und Sportunterricht.
+3
 Nicht an die Bestimmungen des vorliegenden Reglements gebunden sind die
-Anstalten oder Institutionen, die direkt der Bundesgesetzgebung unterstellt
+Schulen oder Institutionen, die direkt der Bundesgesetzgebung unterstellt
 sind.
 Art. 2
-Ziel
-Das Turnen dient:
-- der Erhaltung und Entwicklung der körperlichen Kräfte und Anlagen;
-- der Verbesserung der geistigen Aufnahmebereitschaft;
-- der sittlichen und sozialen Erziehung.
-
-400.102
--2-
-
-2. Obligatorischer Turnunterricht
-Art. 3
-Programm
-Die verschiedenen Disziplinen des Turnunterrichts werden gemäss den in den
-offiziellen Lehrbüchern des Bundes enthaltenen Programmen und Methoden
-und den besonderen Weisungen des Departements unterrichtet.
-Art. 4
-Stundenplan
-Unter Vorbehalt der Bestimmungen von Artikel 23 des vorliegenden
-Reglements sind dem Turnunterricht in allen Klassen und auf allen Stufen
-wöchentlich drei Stunden zu widmen.
-Mit Ermächtigung des Departements kann eine der drei Turnstunden durch
-eine Rhythmikstunde ersetzt werden.
-Vorbehalten bleiben die besonderen Bestimmungen betreffend die
-Kindergärten und das erste Jahr des obligatorischen Schulunterrichts.
-Art. 5
-Dauer und Häufigkeit des Unterrichts
-Die drei Wochenstunden werden je einzeln an drei verschiedenen Tagen
-abgehalten.
-In Schulen, die über keine Turnhalle verfügen, kann bei ungünstiger
-Witterung die für den Turnunterricht bestimmte Zeit in kürzere und dafür
-häufigere Abschnitte unterteilt werden.
-Die Orientierungs- und Mittelschulen können zwei der drei Turnstunden
-zusammenlegen.
-Art. 6
-Organisation
-In den vier ersten Primarklassen kann der Turnunterricht in gemischten
-Klassen erfolgen. Von der 5. Klasse an wird dieser Unterricht wenn möglich
-für Knaben und Mädchen getrennt erteilt.
-In den Orientierungs- und Mittelschulen werden die Turnstunden
-grundsätzlich für Knaben und Mädchen getrennt erteilt.
-Art. 7
-Dispens
-Eine völlige oder teilweise Befreiung von den Turnstunden wird nur aus
-gesundheitlichen Gründen bewilligt.
-Art. 8
-Schulabschlussprüfungen
-Im 8. Jahr der obligatorischen Schulzeit unterziehen sich Knaben und
-Mädchen den in der Bundesverordnung vom 26. Juni 1972, Artikel 3, und in
-den
-diesbezüglichen
-Richtlinien
-vorgesehenen
+Ziele
+Turnen und Sport hat zum Ziel, den Schülern zu erlauben:
+a) den eigenen Körper kennen zu lernen, zu ihm Sorge zu tragen und die
+persönlichen physiologischen Bedürfnisse zu erkennen;
+b) die
 körperlichen
-Leistungsprüfungen.
-Art. 9
-Lehrpersonal in den Kindergärten und Primarschulen
-Der Turnunterricht wird in den Kindergärten und Primarschulen vom
-Klassenlehrer oder von der Klassenlehrerin erteilt.
-Kann der Klassenlehrer aus triftigen Gründen diesen Unterricht nicht
-übernehmen, nimmt die Schulkommission im Einverständnis mit dem
-Schulinspektor einen Fächeraustausch mit einem anderen Lehrer vor.
+und
+motorischen
+Ressourcen
+sowie
+Ausdrucksmöglichkeiten und Bewegungsgewohnheiten weiter zu
+entwickeln;
+c) durch eine vernünftige Wahl seiner sportlichen Aktivitäten gesund zu
+bleiben;
+d) kognitive, emotionale, psychologische und soziale Kompetenzen zu
+erwerben.
 
 400.102
--3Falls sich ein solcher Austausch als unmöglich erweist, kann die Gemeinde
-mit der vorherigen Bewilligung des Departements und gemäss den von ihm
-erlassenen Bestimmungen diesen Unterricht einem Speziallehrer zuteilen.
+-2Art. 3
+
+Sicherheit im Turn- und Sportunterricht, bei ergänzenden
+Aktivitäten von Sport und Bewegung sowie bei Sportanlässen
+1
+Beim Turn- und Sportunterricht, bei ergänzenden Aktivitäten von Sport und
+Bewegung sowie bei Sportanlässen aller Art muss die Schuldirektion
+respektive die Schulkommission alle erforderlichen Massnahmen treffen, um
+die Sicherheit und Gesundheit der Teilnehmenden zu gewährleisten.
+2
+Diese Massnahmen sind entsprechend den diesbezüglichen Weisungen des
+für den Sport zuständigen Departements (nachstehend Departement genannt)
+anzuwenden.
+Art. 4
+Sicherheit von Sportplätzen und Infrastrukturen
+1
+Die Eigentümer der Sportanlagen (Kanton, Gemeinden oder andere) sorgen
+durch regelmässigen Unterhalt dafür, dass ihre Sportplätze und Infrastrukturen
+den Sicherheitsbestimmungen entsprechen.
+2
+Diese Bestimmungen sind im Reglement zur Festlegung der Weisungen und
+Richtlinien über Schulhausbauten vom 23. März 2005 festgehalten.
+
+2. Abschnitt:
+
+Sportunterricht
+
+Art. 5
+Programm
+Die verschiedenen Disziplinen von Turnen und Sport werden gemäss den
+offiziellen Lehrplänen unterrichtet.
+Art. 6
+Stundentafel
+1
+Im Kindergarten soll der Turn- und Sportunterricht verschiedene Formen von
+Sport und Bewegung annehmen.
+2
+In der Primar- und Orientierungsschule müssen wöchentlich drei Lektionen
+Turn- und Sportunterricht eingeplant werden.
+3
+In den allgemeinen Mittelschulen sollen dem Turn- und Sportunterricht
+wöchentlich im Durchschnitt grundsätzlich drei Lektionen eingeräumt
+werden.
+Art. 7
+Organisation
+1
+Je nach Art der Aktivität (insbesondere Schwimmen, Schneesport, Sporttage)
+ist es, mit einer Bewilligung des Schulinspektors möglich, die Lektionen für
+eine begrenzte Dauer zusammenzulegen.
+2
+Alle anderen, besonderen Organisationsformen unterstehen der Bewilligung
+des Schulinspektors.
+3
+Die von der Schuldirektion validierten Belegungspläne der Turnhallen sind
+dem Inspektor zu Beginn des Schuljahres zu unterbreiten und werden vor der
+Turnhalle angeschlagen.
+Art. 8
+Dispens
+1
+Auf Vorweisen eines Arztzeugnisses wird für den Turn- und Sportunterricht
+eine Teil- oder Volldispens gewährt.
+2
+Ob zusätzlich eine Notendispens erteilt wird, entscheidet der Schulinspektor.
+
+400.102
+-3Art. 9
+Lehrpersonal der obligatorischen Schule
+1
+Turnen und Sport werden im Kindergarten und in der Primarschule von der
+Klassenlehrperson übernommen.
+2
+Allenfalls ordnet die Schuldirektion mit dem Einverständnis des
+Schulinspektors einen Fächerabtausch mit einer anderen Lehrperson an.
+3
+Falls ein solcher Fächerabtausch, wie in Absatz 2 erwähnt, nicht realisierbar
+ist, können die Gemeinden oder Gemeindeverbände den Unterricht auf eigene
+Kosten einem Sportlehrer übertragen.
+4
+Die Wahl des Sportlehrers und die Organisation seiner Arbeit muss
+vorgängig vom Departement gutgeheissen werden.
+5
+In der Orientierungsschule wird der Turn- und Sportunterricht von einer
+Person mit entsprechendem Diplom erteilt.
 Art. 10
-Pädagogische Fachberatung
-Ausnahmsweise und mit der vorherigen Bewilligung des Departements
-können eine oder mehrere Gemeinden zusammen Speziallehrern die
-Verantwortung einer pädagogischen Fachberatung für die Turnstunden in den
-Primarschulen und Kindergärten übertragen.
-Die vom Departement erlassenen Weisungen legen die Modalitäten für die
-Organisation fest. 1
+Fachberatung und Weiterbildung
+Im Unterricht begleiten und unterstützen die Fachberater „Sporterziehung“ der
+Pädagogischen Hochschule Wallis die Lehrpersonen der obligatorischen
+Schule.
+
+3. Abschnitt:
+
+Ergänzende sportliche Aktivitäten und
+Bewegung
+
 Art. 11
-Lehrpersonal in den Orientierungs- und Mittelschulen
-In den Orientierungsschulen wird der Turnunterricht einem Lehrer anvertraut,
-der ein eidgenössisches Turnlehrerdiplom I besitzt, oder nötigenfalls einem
-Lehrer mit einer vom Departement als gleichwertig oder ausreichend
-anerkannten Ausbildung.
-In den Mittelschulen wird der Turnunterricht einem Lehrer anvertraut, der ein
-eidgenössisches Turnlehrerdiplom II oder eine vom Departement als
-gleichwertig anerkannte Ausbildung besitzt.
-Vom Departement erlassene Bestimmungen regeln die Frage der
-erforderlichen Ausbildung und der Gleichwertigkeit der Diplome.
+Sport und Bewegungshalbtage
+1
+Gemäss den Richtlinien vom 18. Juni 2004 betreffend die Organisation der
+besonderen Aktivitäten in der obligatorischen Schule werden die
+regelmässigen Lektionen in Turnen und Sport durch Sport- und
+Bewegungshalbtage ergänzt. Ziel dieser Halbtage ist es, verschiedene Sportund Bewegungsarten auszuüben, die im Lehrplan vorgesehen sind, aber nicht
+in die ordentliche Stundentafel integriert werden können.
+2
+Für die ergänzenden sportlichen Aktivitäten und Bewegung sind pro
+Schuljahr maximal fünf Halbtage bestimmt. Organisationsformen, die diesen
+Rahmen sprengen, müssen vom Schulinspektor bewilligt werden.
+3
+Die Verantwortung für die Organisation dieser Halbtage liegt bei der
+Schuldirektion, wobei der Schulinspektor darüber zu informieren ist.
+4
+Die Bestimmungen zur Organisation und Sicherheit sind in den
+diesbezüglichen Weisungen des Departements festgehalten.
 Art. 12
-Erworbene Rechte
-Die Lehrkräfte, die vor dem Inkrafttreten des vorliegenden Reglements im
-Genuss einer definitiven Ernennung waren, behalten die erworbenen Rechte.
-
-3. Ergänzende sportliche Tätigkeiten
-Art. 13
-Sportnachmittage
-Die regelmässigen Turnstunden werden durch Sportnachmittage ergänzt. Ihr
-Ziel ist es, das Körpertraining zu intensivieren und die Ausübung von
-Sportarten zu ermöglichen, die zwar in den Programmen vorgesehen sind,
-aber sich nicht in den normalen Stundenplan einbauen lassen: Wanderungen,
-Orientierungsläufe, Turniere, Wettkämpfe und, in bestimmten Fällen,
-Skilaufen, Schlittschuhlaufen und Schwimmen.
-In der Primarschule finden diese Nachmittage einmal im Monat statt.
-In den Orientierungs- und Mittelschulen hängt ihre Häufigkeit von den
-Möglichkeiten jeder Schule ab. Sie machen im Mittel nicht mehr als einen
-halben Tag pro Monat aus.
-Die halben Sporttage können nicht ohne besondere Bewilligung des
-Schulinspektors zu einem oder mehreren Tagen zusammengelegt werden.
-Die Bestimmungen von Artikel 23 des vorliegenden Reglements bleiben
-vorbehalten.
-Art. 14
 Sportlager
-Um eine intensivere Ausübung gewisser Sportarten zu ermöglichen und das
-Gemeinschaftsleben zu fördern, kann das Departement die Organisation von
+1
+Wie in den Lehrplänen vorgesehen, besuchen die Schüler während der
+obligatorischen Schulzeit je ein Sportlager zwischen der 3. und 6.
+Primarklasse sowie eines während der Orientierungsschule.
+2
+Den Schülern der allgemeinen Mittelschule wird mindestens ein Sportlager
+angeboten.
+3
+Die Verantwortung für die Organisation liegt bei der Schuldirektion, wobei
+der Schulinspektor darüber zu informieren ist.
+4
+Die Sportlager der obligatorischen Schulzeit unterstehen der Bewilligung des
+Schulinspektors.
 
 400.102
--4Sportlagern bewilligen.
-Diese Lager sind ausschliesslich den Orientierungs- und Mittelschulen
-vorbehalten.
-Besondere Weisungen des Departements regeln deren Organisation und
-Besuch.
-Art. 15
-Freiwilliger Schulsport
-Um den Schülern die Gelegenheit zu bieten, durch eine gesunde Gestaltung
-der Freizeit ihre körperliche Verfassung zu verbessern und ihre sportliche
-Erziehung zu vervollkommnen, fördert das Departement im Rahmen der
-diesbezüglichen Weisungen den freiwilligen Schulsport.
-Art. 16
-Teilnahme an sportlichen Wettkämpfen
-Aussergewöhnlich guten Sportlern können für Trainingslager oder
-Wettkämpfe Spezialurlaube gewährt werden.
-Das Departement legt in Richtlinien die Bedingungen für diese Urlaube sowie
-deren Dauer und Häufigkeit fest.
+-4In den Weisungen des Departements werden die Bestimmungen zur
+Organisation und Sicherheit festgelegt.
+5
 
-4. Gebäude, Einrichtungen und Unterrichtsmaterial
-Art. 17
-Gebäude und Einrichtungen
-Bau, Vergrösserung, Umbau, Einrichtung und Wiederherstellung von
-Turnhallen und -Plätzen unterliegen den Bestimmungen des Reglements über
-die Schulhausbauten.
-Art. 18
+4. Abschnitt:
 
-Unterrichtsmaterial
+Schluss- und Übergangsbestimmungen
 
-Der Staat subventioniert den Ankauf von Material, das die Lehrperson für den
-Unterricht benötigt; dies im Rahmen des Reglements vom 13. Januar 1988
-über die Gewährung von diversen Beiträgen aufgrund des Gesetzes vom 4.
-Juli 1962 über das öffentliche Unterrichtswesen. 1
-Das Departement erstellt eine Richtliste des subventionsberechtigten
-Materials.
-
-5. Aufsicht und Kontrolle
-Art. 19
-Kontrolle
-Die Kontrolle des Turnunterrichts obliegt der Schulkommission, dem
-Schulinspektor und dem Turninspektor.
-Art. 20
-Schulkommission und Schulinspektor
-Schulkommission und Schulinspektor kontrollieren den Turnunterricht in
-gleicher Weise wie den Unterricht der übrigen Fächer.
-Sie wachen im besondern über die regelmässige Erteilung der Stunden, den
-Zustand der Räumlichkeiten und Einrichtungen sowie gegebenenfalls über die
-ordnungsgemässe Abwicklung des freiwilligen Schulsports.
-Sie können jederzeit den Rat des Turninspektors einholen oder ihn zum
-Eingreifen veranlassen.
-
-400.102
--5Art. 21
-Turninspektor
-Der Turninspektor berät das Departement in allen Fragen betreffend den Turnund Sportunterricht.
-Ihm obliegt, in Zusammenarbeit mit den Schulbehörden, die allgemeine
-Aufsicht über den Turnunterricht auf allen Schulstufen. Nötigenfalls berät er
-die lokalen Behörden in Fragen der Ausstattung, der Organisation, des
-Personals und des Programms.
-Er organisiert die körperlichen Leistungsprüfungen, die Prüfungen der
-Lehrerbildungsanstalten sowie gegebenenfalls die Fortbildungskurse des
-Lehrpersonals.
-Er beaufsichtigt insbesondere den Unterricht der Speziallehrer, die Sportlager,
-den freiwilligen Schulsport sowie die übrigen im vorliegenden Reglement
-vorgesehenen sportlichen Tätigkeiten.
-
-6. Beiträge
-Art. 22 1 Subventionierungssatz
-Die vom Staat in Anwendung des vorliegenden Reglements gewährten
-Beiträge belaufen sich auf 30 Prozent.
-
-7. Übergangs- und Schlussbestimmungen
-Art. 23
-Übergangsperiode
-Die Anwendung der Bestimmungen des vorliegenden Reglements, namentlich
-was die Einführung der dritten Turnstunde betrifft, erfolgt stufenweise, unter
-Berücksichtigung der verfügbaren Lehrkräfte, Räumlichkeiten und
-Einrichtungen.
-Wenn die dritte wöchentliche Turnstunde nicht eingeführt werden kann, wird
-sie durch einen zusätzlichen Sportnachmittag pro Monat ersetzt.
-Art. 24
+Art. 13
 Zuständigkeit
-Der Vollzug des vorliegenden Reglements obliegt dem Departement, das in
-den darin nicht ausdrücklich vorgesehenen Fällen die Auslegungs- und
-Entscheidungsbefugnis besitzt.
-Art. 25
-Einsprache
-Gegen die Entscheide des Departements kann innert zwanzig Tagen nach
-deren Bekanntgabe beim Staatsrat Einsprache erhoben werden.
-Art. 26
-Aufhebung Inkraftsetzung
-Das vorliegende Reglement hebt alle früheren diesbezüglichen Bestimmungen
-auf und ersetzt sie.
+Das Departement ist mit der Anwendung des vorliegenden Reglements betraut
+und befindet und entscheidet auch über Fälle, die nicht ausdrücklich geregelt
+sind.
+Art. 14
+Beschwerde
+1
+Gegen die Entscheide des Departements kann innert 30 Tagen nach deren
+Bekanntgabe beim Staatsrat Einsprache erhoben werden.
+2
+Das Beschwerdeverfahren wird durch das Gesetz über das
+Verwaltungsverfahren und die Veraltungsrechtspflege geregelt.
+Art. 15
+Aufhebung, Inkraftsetzung
+1
+Das vorliegende Reglement hebt alle bisherigen Bestimmungen in diesem
+Bereich auf und ersetzt alle widersprechenden früheren Bestimmungen,
+namentlich das Reglement über Turnen und Sport in der Schule vom 27. April
+1977.
+2
 Es tritt mit seiner Veröffentlichung im Amtsblatt in Kraft.
+3
 Das Departement ist mit seinem Vollzug beauftragt.
-So angenommen im Staatsrat in Sitten, den 27. April 1977.
-Der Präsident des Staatsrates: A. Zufferey
-Der Staatskanzler: G. Moulin
-
-400.102
--6-
+So angenommen im Staatsrat zu Sitten, den 23. Mai 2012.
+Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
+Der Staatskanzler: Philipp Spörri
 
 Powered by TCPDF (www.tcpdf.org)
-
-Titel und Änderungen
-
-Veröffentlichung
-
-Inkrafftreten
-
-1
-
-GS/VS 1977, 229
-Abl. Nr. 1/2012
-
-1977
-1.01.2012
-
-Änderung vom 21.12.2011
