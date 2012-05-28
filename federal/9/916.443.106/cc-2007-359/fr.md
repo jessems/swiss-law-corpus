@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120523-fr-pdf-a.pdf"
+version: "2012-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 23 mai 2012)
+du 16 mai 2007 (Etat le 29 mai 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -254,18 +254,17 @@ modifiée en dernier lieu par le règlement d’exécution
 4
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
-à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
-(RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
-des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), du
-15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471), du 17 oct. 2011
-(RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011 (RO 2011 4775), du
-8 nov. 2011 (RO 2011 4955), du 10 nov. 2011 (RO 2011 5041), du 21 nov. 2011
-(RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012 461),
-le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
+à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), le ch. I al. 1 de l’O
+de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I des O de l’OVF du 25 mai 2011 (RO
+2011 2337), du 3 août 2011 (RO 2011 3729), du 15 août 2011 (RO 2011 3799 3803), du
+26 sept. 2011 (RO 2011 4471), du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO
+2011 4597), du 25 oct. 2011 (RO 2011 4775), du 10 nov. 2011 (RO 2011 5041), du 21
+nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012
+461), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
 13 fév. 2012 (RO 2012 807), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 809), du
 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 5 avril 2012
-(RO 2012 1771), du 26 avril 2012 (RO 2012 2413) et du 21 mai 2012 , en vigueur depuis
-le 23 mai 2012 (RO 2012 2913).
+(RO 2012 1771), du 26 avril 2012 (RO 2012 2413), du 21 mai 2012 (RO 2012 2913) et
+du 16 mai 2012, en vigueur depuis le 29 mai 2012 (RO 2012 2857).
 
 Ordonnance sur les contrôles OITE
 
@@ -321,13 +320,14 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
+(UE) no 393/2012, JO L 123 du 9.5.2012, p. 27.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
 en Suisse, JO L 166 du 27.6.2009, p. 74;
-modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 316 du 2.12.2010, p. 10.
+modifiée en dernier lieu par la décision d’exécution
+2012/248/UE,
+JO L 123 du 9.5.2012, p. 42.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -397,18 +397,19 @@ d’embryons de l’espèce porcine, version du JO L 206 du
 des volailles
 
 Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
-et les conditions de quarantaine qui leur sont applicables,
-JO L 84 du 24.3.2007, p. 7;
+23 mars 2007 fixant les conditions de police sanitaire
+applicables aux importations de certains oiseaux dans la
+Communauté et les conditions de quarantaine qui leur sont
+applicables, JO L 84 du 24.3.2007, p. 7;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 66/2012, JO L 23 du 26.1.2012, p. 1.
+no 390/2012, JO L 121 du 8.5.2012, p. 18.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 316 du 2.12.2010, p. 10.
+modifiée en dernier lieu par la décision d’exécution
+2012/248/UE, JO L 123 du 9.5.2012, p. 42.
 
 6
 
@@ -1015,14 +1016,14 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 110/2012, JO L 37 du 10.2.2012, p. 50.
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 393/2012, JO L 123 du 9.5.2012, p. 27.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
 en Suisse, JO L 166 du 27.6.2009, p. 74;
-modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 316 du 2.12.2010, p. 10.
+modifiée en dernier lieu par la décision d’exécution
+2012/248/UE, JO L 123 du 9.5.2012, p. 42.
 
 8. embryons de bovin
 
@@ -1107,18 +1108,19 @@ modifiée en dernier lieu par la décision d’exécution
 des volailles
 
 Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
-et les conditions de quarantaine qui leur sont applicables,
-JO L 84 du 24.3.2007, p. 7;
+23 mars 2007 fixant les conditions de police sanitaire
+applicables aux importations de certains oiseaux dans la
+Communauté et les conditions de quarantaine qui leur sont
+applicables, JO L 84 du 24.3.2007, p. 7;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 66/2012, JO L 23 du 26.1.2012, p. 1.
+no 390/2012, JO L 121 du 8.5.2012, p. 18.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 316 du 2.12.2010, p. 10.
+modifiée en dernier lieu par la décision d’exécution
+2012/248/UE, JO L 123 du 9.5.2012, p. 42.
 
 14. chiens, chats et furets
 
@@ -1442,11 +1444,8 @@ oiseaux
 Décision 2005/692/CE de la Commission du 6 octobre 2005
 concernant certaines mesures de protection contre l’influenza
 aviaire dans plusieurs pays tiers, JO L 263 du 8.10.2005, p. 20;
-modifiée en dernier lieu par la décision 2010/734/UE de la
-Commission du 30 novembre 2010 modifiant les décisions
-2005/692/CE, 2005/734/CE, 2006/415/CE, 2007/25/CE et
-2009/494/CE relatives à l’influenza aviaire, JO L 316 du
-2.12.2010, p. 10.
+modifiée en dernier lieu par la décision d’exécution
+2012/248/UE, JO L 123 du 9.5.2012, p. 42.
 
 20
 
