@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea"
 lang: "it"
-version: "2010-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20100422/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20100422-it-pdf-a.pdf"
+version: "2012-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20120529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20120529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordinanza
 che istituisce provvedimenti nei confronti della Guinea
-del 24 febbraio 2010 (Stato 22 aprile 2010)
+del 24 febbraio 2010 (Stato 29 maggio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -386,8 +386,9 @@ Nome (ed eventuali
 pseudonimi)
 
 Informazioni sull’identità (data e
-luogo di nascita, numero di
-passaporto/carta d’identità, …)
+luogo di nascita (d.d.n. e l.d.n.),
+numero di passaporto
+(Pass.)/carta d’identità, …)
 
 Funzione o motivi
 
@@ -396,475 +397,68 @@ Funzione o motivi
 Moussa Dadis
 CAMARA
 
-Data di nascita: 1.1.1964 o
+d.d.n.: 1.1.1964 o
 29.12.1968
-Passaporto n.: R0001318
+Pass.: R0001318
 
 2.
 
-Mathurin
-BANGOURA
+Moussa Tiégboro
+CAMARA
 
-Data di nascita: 15.11.1962
-Passaporto n.: R0003491
+d.d.n.: 1.1.1968
+Pass.: 7190
 
 3.
 
-Aboubacar Sidiki
-(alias Idi Amin)
-CAMARA
+Dr. Abdoulaye
+Chérif DIABY
 
-Data di nascita: 22.10.1979
-Passaporto n.: R0017873
+d.d.n.: 26.2.1957
+Pass.: 13683
 
 4.
 
-Oumar BALDÉ
-
-Capitano
-Presidente del Conseil National
-pour la Démocratie et le Développement (CNDD)
-Colonnello
-Ministro delle telecomunicazioni e
-delle nuove tecnologie
-dell’informazione
-Tenente colonnello
-Ministro segretario permanente del
-CNDD,
-licenziato dall’esercito il 26.1.2009
-Comandante
-Membro del CNDD
-Comandante
-Membro del CNDD
-Comandante
-Membro del CNDD
-Tenente colonnello
-Membro del CNDD
-Capitano
-Membro del CNDD
-Tenente colonnello della polizia
-Membro del CNDD
-Direttore della polizia regionale di
-Labé
-Colonnello
-Membro del CNDD
-Direttore aggiunto della polizia
-nazionale
-Membro del CNDD
+Aboubacar Chérif
+(alias Toumba)
+DIAKITÉ
 
 5.
-6.
-7.
-8.
-9.
 
-Data di nascita: 26.12.1964
-Passaporto n.: R0003076
-Mamadi (alias
-Data di nascita: 1.1.1954
-Mamady) MARA
-Passaporto n.: R0001343
-Almamy CAMARA Data di nascita: 17.10.1975
-Passaporto n.: R0023013
-Mamadou Bhoye
-Data di nascita: 1.1.1956
-DIALLO
-Passaporto n.: R0001855
-Koulako
-BÉAVOGUI
-Kandia (alias
-Kandja) MARA
+Jean-Claude PIVI
+(alias Coplan)
 
-Passaporto n.: R0178636
-
-10. Sékou MARA
-
-Data di nascita: 1957
-
-11. Morciré CAMARA
-
-Data di nascita: 1.1.1949
-Passaporto n.: R0003216
+Capitano
+Persona identificata dalla commissione internazionale d’inchiesta
+come responsabile degli eventi
+verificatisi il 28 settembre 2009 in
+Guinea.
+Comandante
+Persona identificata dalla commissione internazionale d’inchiesta
+come responsabile degli eventi
+verificatisi il 28 settembre 2009 in
+Guinea.
+Colonnello
+Persona identificata dalla commissione internazionale d’inchiesta
+come responsabile degli eventi
+verificatisi il 28 settembre 2009 in
+Guinea.
+Tenente
+Persona identificata dalla commissione internazionale d’inchiesta
+come responsabile degli eventi
+verificatisi il 28 settembre 2009 in
+Guinea.
+Tenente
+Persona identificata dalla commissione internazionale d’inchiesta
+come responsabile degli eventi
+verificatisi il 28 settembre 2009 in
+Guinea.
 
 7
 
 8
 
-Nuovo testo giusta il n. I dell'O del DFE del 15 apr. 2010, in vigore dal 22 apr. 2010
-(RU 2010 1611).
+d.d.n.: 1.1.1960
 
-946.231.138.1
-
-Provvedimenti nei confronti della Guinea
-
-Nome (ed eventuali
-pseudonimi)
-
-Informazioni sull’identità (data e
-luogo di nascita, numero di
-passaporto/carta d’identità, …)
-
-12. Alpha Yaya
-DIALLO
-13. Mamadou Korka
-DIALLO
-
-Data di nascita: 19.2.1962
-
-14. Fodeba TOURÉ
-
-Data di nascita: 7.6.1961
-Passaporto n.: R0003417/
-R0002132
-
-15. Cheick Sékou (alias
-Ahmed) Tidiane
-CAMARA
-16. Sékou (alias
-Sékouba) SAKO
-
-Data di nascita: 12.5.1966
-
-17. Jean-Claude PIVI
-(alias COPLAN
-PIVI)
-
-Data di nascita: 1.1.1960
-
-18. Saa Alphonse
-TOURÉ
-
-Data di nascita: 3.6.1970
-
-19. Moussa KEITA
-
-Data di nascita: 1.1.1966
-
-20. Aïdor (alias Aëdor)
-BAH
-21. Bamou LAMA
-22. Mohamed Lamine
-KABA
-23. Daman (alias
-Dama) CONDÉ
-24. Aboubacar Amadou
-DOUMBOUYA
-25. Moussa Tiégboro
-CAMARA
-
-Data di nascita: 1.1.1968
-Passaporto n.: 7190
-
-Funzione o motivi
-
-Membro del CNDD
-Direttore del servizio nazionale
-delle dogane
-Colonnello
-Membro del CNDD
-Ministro del commercio,
-dell’industria e delle PMI
-Colonnello
-Governatore di Kindia (ex ministro
-della gioventù, destituito da
-ministro il 7.5.2009)
-Comandante
-Membro del CNDD
-Colonnello
-Membro del CNDD
-Tenente
-Membro del CNDD
-Ministro incaricato della sicurezza
-presidenziale
-Capitano
-Membro del CNDD
-Colonnello
-Membro del CNDD
-Ministro segretario permanente
-del CNDD incaricato delle
-relazioni con le istituzioni
-repubblicane
-Tenente colonnello
-Membro del CNDD
-Comandante
-Membro del CNDD
-Membro del CNDD
-Capitano
-Membro del CNDD
-Comandante
-Membro del CNDD
-Comandante
-Membro del CNDD
-Ministro alla Presidenza, incaricato
-dei servizi speciali della lotta
-antidroga e della grande criminalità
-
-9
-
-946.231.138.1
-
-Nome (ed eventuali
-pseudonimi)
-
-26. Issa CAMARA
-
-27. Dr. Abdoulaye
-Chérif DIABY
-
-28. Mamady CONDÉ
-29. Cheikh Ahmed
-TOURÉ
-30. Aboubacar Biro
-CONDÉ
-31. Bouna KEITA
-32. Idrissa CHERIF
-33. Mamoudou (alias
-Mamadou) CONDÉ
-34. Aboubacar Chérif
-(alias Toumba)
-DIAKITÉ
-35. Ibrahima Khalil
-DIAWARA
-
-Commercio con l'estero
-
-Informazioni sull’identità (data e
-luogo di nascita, numero di
-passaporto/carta d’identità, …)
-
-Data di nascita: 1954
-
-Capitano
-Membro del CNDD
-Governatore di Mamou
-Data di nascita: 26.2.1957 Colonnello
-Passaporto n.: 13683
-Membro del CNDD
-Ministro della sanità e dell’igiene
-pubblica
-Data di nascita: 28.11.1952 Membro del CNDD
-Passaporto n.: R0003212
-Sottotenente
-Membro del CNDD
-Data di nascita: 15.10.1962 Tenente colonnello
-Passaporto n.: 2443/
-Membro del CNDD
-R0004700
-Membro del CNDD
-Data di nascita: 13.11.1967 Ministro incaricato della comunicazione presso la Presidenza e
-Passaporto n.: R0105758
-ministro della difesa
-Data di nascita: 9.12.1960 Segretario di Stato incaricato delle
-questioni strategiche e dello
-Passaporto n.: R0020803
-sviluppo sostenibile
-Tenente
-Aiutante di campo del Presidente
-Data di nascita: 1.1.1976
-Passaporto n.: R0000968
-
-36. Marcel KOIVOGUI
-
-37. Papa Koly
-KOUROUMA
-38. Nouhou THIAM
-
-Funzione o motivi
-
-Data di nascita: 3.11.1962
-Passaporto n.: R11914/
-R001534
-Data di nascita: 1960
-Passaporto n.: 5180
-
-Consigliere speciale di Aboubacar
-Chérif «Toumba» Diakité
-Tenente
-Aggiunto di Aboubacar Chérif
-«Toumba» Diakité
-Ministro dell’ambiente e dello
-sviluppo sostenibile
-
-Comandante
-Ispettore generale delle forze
-armate
-Portavoce del CNDD
-39. Théodore (alias
-Data di nascita: 13.5.1971 Capitano di polizia
-Siba) KOUROUMA Passaporto n.: R0001204
-Addetto presso il Gabinetto della
-Presidenza
-40. Mamadou SANDÉ Data di nascita: 12.12.1969 Capitano
-Passaporto n.: R0003465
-Ministro presso la Presidenza
-incaricato dell’economia e delle
-finanze
-
-10
-
-946.231.138.1
-
-Provvedimenti nei confronti della Guinea
-
-Nome (ed eventuali
-pseudonimi)
-
-Informazioni sull’identità (data e
-luogo di nascita, numero di
-passaporto/carta d’identità, …)
-
-Funzione o motivi
-
-41. Alhassane (alias Al- Data di nascita: 31.12.1961 Ministro presso la Presidenza
-Hassane) Siba
-incaricato del controllo di Stato
-Passaporto n.: 5938/
-ONIPOGUI
-R00003488
-42. Joseph KANDUNO
-Ministro incaricato della revisione
-dei conti, della trasparenza e del
-buongoverno
-43. Fodéba (alias Isto)
-Data di nascita: 4.6.1961
-Ministro della gioventù, dello sport
-KÉIRA
-e della promozione
-Passaporto n.: R0001767
-dell’occupazione dei giovani
-44. Siba
-Data di nascita: 1.8.1962
-Colonnello
-LOHALAMOU
-Passaporto n.: R0001376
-Ministro della giustizia Guardasigilli
-45. Dr. Frédéric KOLIÉ Data di nascita: 1.1.1960
-Ministro dell’amministrazione del
-territorio e degli affari politici
-Passaporto n. : R0001714
-46. Alexandre Cécé
-Data di nascita: 1.1.1956
-Ministro degli affari esteri e dei
-LOUA
-guineani nel mondo
-Passaporto n.: R0001757
-Passaporto diplomatico n.:
-R0000027
-47. Mamoudou (alias
-Data di nascita: 4.10.1968 Ministro delle miniere e
-Mahmoud) THIAM Passaporto n.: R0001758
-dell’energia
-48. Boubacar BARRY
-Data di nascita: 28.5.1964 Ministro di Stato presso la Presidenza incaricato dell’edilizia,
-Passaporto n.: R0003408
-dell’assetto territoriale e del patrimonio edilizio pubblico
-49. Demba FADIGA
-Data di nascita: 1.1.1952
-Membro del CNDD
-Carta di soggiorno:
-Ambasciatore straordinario e
-FR365845/ 365857
-plenipotenziario Incaricato delle
-relazioni fra il CNDD e il governo
-50 Mohamed DIOP
-Data di nascita: 1.1.1963
-Membro del CNDD
-Passaporto n.: R0001798
-Governatore di Conakry
-51. Mohamed (alias
-Sergente
-Tigre) CAMARA
-Membro delle forze di sicurezza
-in servizio presso il campo della
-Guardia presidenziale «Koundara»
-52. Habib HANN
-Data di nascita: 15.12.1950 Comitato di controllo e sorveglianza dei settori strategici dello
-Passaporto n.: 341442
-Stato
-53. Ousmane KABA
-Comitato di controllo e sorveglianza dei settori strategici dello
-Stato
-54. Alfred MATHOS
-Comitato di controllo e sorveglianza dei settori strategici dello
-Stato
-
-11
-
-946.231.138.1
-
-Nome (ed eventuali
-pseudonimi)
-
-55. Mandiou
-DIOUBATÉ
-
-56. Cheik Sydia
-DIABATÉ
-
-57. Ibrahima Ahmed
-BARRY
-58. Alhassane BARRY
-59. Roda Namatala
-FAWAZ
-60. Dioulde DIALLO
-61. Kerfalla CAMARA
-KPC
-
-62. Dr. Moustapha
-ZABATT
-63. Aly MANET
-64. Louis M’bemba
-SOUMAH
-65. Cheik Fantamady
-CONDÉ
-66. Boureima CONDÉ
-67. Mariame SYLLA
-
-12
-
-Commercio con l'estero
-
-Informazioni sull’identità (data e
-luogo di nascita, numero di
-passaporto/carta d’identità, …)
-
-Data di nascita: 1.1.1960
-Passaporto n.: R0003622
-
-Funzione o motivi
-
-Capitano
-Direttore dell’ufficio stampa della
-Presidenza
-Portavoce del CNDD
-Data di nascita: 23.4.1968 Membro delle forze armate
-Passaporto n.: R0004490
-Direttore dei servizi
-d’informazione e d’investigazione
-presso il Ministero della difesa
-Data di nascita: 11.11.1961 Direttore generale della radiotelevisione guineana
-Passaporto n.: R0048243
-Data di nascita: 15.11.1962 Governatore della Banca centrale
-Passaporto n.: R0003484
-Data di nascita: 6.7.1947
-Uomo d’affari legato al CNDD, ha
-fornito al CNDD sostegno finanziaPassaporto n.: R0001977
-rio
-Uomo d’affari legato al CNDD, ha
-fornito al CNDD sostegno finanziario
-Amministratore delegato di Guicopress
-Uomo d’affari legato al CNDD, ha
-fornito al CNDD sostegno finanziario
-Data di nascita: 6.2.1965
-Medico e consigliere personale del
-Presidente
-Movimento «Dadis Doit Rester»
-Ministro del lavoro, della riforma
-amministrativa e della funzione
-pubblica
-Ministro dell’informazione e della
-cultura
-Ministro dell’agricoltura e della
-pastorizia
-Ministro del decentramento e dello
-sviluppo locale
+Nuovo testo giusta il n. I dell'O del DFE dell'11 mag. 2012, in vigore dal 29 mag. 2012
+(RU 2012 2881).
