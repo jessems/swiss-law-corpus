@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120523-it-pdf-a.pdf"
+version: "2012-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 23 maggio 2012)
+del 16 maggio 2007 (Stato 29 maggio 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -255,14 +255,14 @@ modificata in ultimo dal regolamento di esecuzione
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 2 mar. 2011
-(RU 2011 947), del 25 mag. 2011 (RU 2011 2337), del 3 ago. 2011 (2011 3729), del
-26 set. 2011 (RU 2011 4471), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
-(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 10 nov. 2011 (RU 2011 5041), del
-29 dic. 2011 (RU 2012 375), del 16 gen. 2012 (RU 2012 461), del 14 feb. 2012,
-(RU 2012 803), dal n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O
-dell’UFV del 14 feb. 2012 (RU 2012 809), del 28 feb. 2012 (RU 2012 961), del
-29 mar. 2012 (RU 2012 1607), del 5 apr. 2012 (RU 2012 1771), del 26 apr. 2012
-(RU 2012 2413) e del 21 mag. 2012, in vigore dal 23 mag. 2012 (RU 2012 2913).
+(RU 2011 947), del 25 mag. 2011 (RU 2011 2337), del 3 ago. 2011 (2011 3729),
+del 26 set. 2011 (RU 2011 4471), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
+(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 10 nov. 2011 (RU 2011 5041),
+del 29 dic. 2011 (RU 2012 375), del 14 feb. 2012, (RU 2012 803), dal n. II dell’O
+del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 14 feb. 2012
+(RU 2012 809), del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del
+5 apr. 2012 (RU 2012 1771), del 26 apr. 2012 (RU 2012 2413), del 21 mag. 2012
+(RU 2012 2913) e del 16 mag. 2012, in vigore dal 29 mag. 2012 (RU 2012 2857).
 
 916.443.106
 
@@ -316,13 +316,13 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 110/2012, GU L 37 del 10.2.2012, pag. 50.
+(UE) n. 393/2012, GU L 123 del 9.5.2012, pag. 27.
 Decisione 2009/494/CE della Commissione, del
 25 giugno 2009, recante alcune misure di protezione relative
 all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
 Croazia e Svizzera, GU L 166 del 27.6.2009, pag. 74;
-modificata in ultimo dalla decisione 2010/734/UE, GU L 316
-del 2.12.2010, pag. 10.
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -392,18 +392,18 @@ pollame
 
 Regolamento (CE) n. 318/2007 della Commissione, del
 23 marzo 2007, che stabilisce le condizioni di polizia sanitaria
-per le importazioni nella Comunità di determinati volatili e
-le relative condizioni di quarantena, GU L 84 del 24.3.2007,
+per le importazioni nella Comunità di determinati volatili e le
+relative condizioni di quarantena, GU L 84 del 24.3.2007,
 pag. 7;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 66/2012, GU L 23 del 26.1.2012, pag. 1.
-Decisione 2007/25/CE della Commissione, del 22 dicembre
-2006, relativa a talune misure di protezione contro l’influenza
-aviaria ad alta patogenicità e ai movimenti di volatili al seguito
-dei rispettivi proprietari all’interno della Comunità, GU L 8
-del 13.1.2007, pag. 29;
-modificata in ultimo dalla decisione 2010/734/UE, GU L 316
-del 2.12.2010, pag. 10.
+n. 390/2012, GU L 121 dell’8.5.2012, pag. 18.
+Decisione 2007/25/CE della Commissione, del
+22 dicembre 2006, relativa a talune misure di protezione contro
+l’influenza aviaria ad alta patogenicità e ai movimenti di
+volatili al seguito dei rispettivi proprietari all’interno della
+Comunità, GU L 8 del 13.1.2007, pag. 29;
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
 
 11. carni dei conigli
 d’allevamento, carni di
@@ -955,13 +955,13 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 110/2012, GU L 37 del 10.2.2012, pag. 50.
+(UE) n. 393/2012, GU L 123 del 9.5.2012, pag. 27.
 Decisione 2009/494/CE della Commissione, del
 25 giugno 2009, recante alcune misure di protezione relative
 all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
 Croazia e Svizzera, GU L 166 del 27.6.2009, pag. 74;
-modificata in ultimo dalla decisione 2010/734/UE, GU L 316
-del 2.12.2010, pag. 10.
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
 
 8. embrioni di bovini
 
@@ -1044,11 +1044,11 @@ pollame
 
 Regolamento (CE) n. 318/2007 della Commissione, del
 23 marzo 2007, che stabilisce le condizioni di polizia sanitaria
-per le importazioni nella Comunità di determinati volatili e
-le relative condizioni di quarantena, GU L 84 del 24.3.2007,
+per le importazioni nella Comunità di determinati volatili e le
+relative condizioni di quarantena, GU L 84 del 24.3.2007,
 pag. 7;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 66/2012, GU L 23 del 26.1.2012, pag. 1.
+n. 390/2012, GU L 121 dell’8.5.2012, pag. 18.
 
 15
 
@@ -1060,13 +1060,13 @@ Agricoltura
 
 Testo normativo dell’UE
 
-Decisione 2007/25/CE della Commissione, del 22 dicembre
-2006, relativa a talune misure di protezione contro l’influenza
-aviaria ad alta patogenicità e ai movimenti di volatili al seguito
-dei rispettivi proprietari all’interno della Comunità, GU L 8
-del 13.1.2007, pag. 29;
-modificata in ultimo dalla decisione 2010/734/UE, GU L 316
-del 2.12.2010, pag. 10.
+Decisione 2007/25/CE della Commissione, del
+22 dicembre 2006, relativa a talune misure di protezione contro
+l’influenza aviaria ad alta patogenicità e ai movimenti di
+volatili al seguito dei rispettivi proprietari all’interno della
+Comunità, GU L 8 del 13.1.2007, pag. 29;
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
 14. cani, gatti e furetti
 
 Decisione 2005/64/CE della Commissione, del 26 gennaio
@@ -1380,10 +1380,8 @@ Decisione 2005/692/CE della Commissione, del
 6 ottobre 2005, recante alcune misure di protezione contro
 l’influenza aviaria in diversi paesi terzi, GU L 263
 dell’8.10.2005, pag. 20;
-modificata in ultimo dalla decisione 2010/734/UE della Commissione, del 30 novembre 2010, che modifica le decisioni
-2005/692/CE, 2005/734/CE, 2006/415/CE, 2007/25/CE e
-2009/494/CE per quanto riguarda l’influenza aviaria, GU L
-316 del 2.12.2010, pag. 10.
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
 
 3. molluschi bivalvi vivi
 
