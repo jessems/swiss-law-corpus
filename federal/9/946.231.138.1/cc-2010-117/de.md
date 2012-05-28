@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2010-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20100422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20100422-de-pdf-a.pdf"
+version: "2012-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20120529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20120529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.138.1
 
-vom 24. Februar 2010 (Stand am 22. April 2010)
+vom 24. Februar 2010 (Stand am 29. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -413,515 +413,67 @@ Reisepass-Nr.: R0001318
 
 2.
 
-Mathurin
-BANGOURA
-
-Geburtsdatum: 15.11.1962
-Reisepass-Nr.: R0003491
-
-3.
-
-Aboubacar Sidiki
-(alias Idi Amin)
-CAMARA
-
-Geburtsdatum: 22.10.1979
-Reisepass-Nr.: R0017873
-
-4.
-
-Oumar BALDÉ
-
-Hauptmann
-Präsident des Conseil National
-pour la Démocratie et le Développement (CNDD)
-Oberst
-Minister für Telekommunikation
-und neue Informationstechnologien
-Oberstleutnant
-Minister, ständiger Sekretär des
-CNDD
-am 26.1.2009 aus der Armee
-entlassen
-Major
-Mitglied des CNDD
-Major
-Mitglied des CNDD
-Major
-Mitglied des CNDD
-Oberstleutnant
-Mitglied des CNDD
-Hauptmann
-Mitglied des CNDD
-Oberstleutnant der Polizei
-Mitglied des CNDD
-Sicherheitsdirektor für die Region
-Labé
-Oberst
-Mitglied des CNDD
-Stellvertretender Leiter der obersten Polizeibehörde
-
-5.
-6.
-7.
-8.
-9.
-
-Geburtsdatum: 26.12.1964
-Reisepass-Nr.: R0003076
-Mamadi (alias
-Geburtsdatum: 1.1.1954
-Mamady) MARA
-Reisepass-Nr.: R0001343
-Almamy CAMARA Geburtsdatum: 17.10.1975
-Reisepass-Nr.: R0023013
-Mamadou Bhoye
-Geburtsdatum: 1.1.1956
-DIALLO
-Reisepass-Nr.: R0001855
-Koulako
-BÉAVOGUI
-Kandia (alias
-Kandja) MARA
-
-10. Sékou MARA
-
-7
-
-8
-
-Reisepass-Nr.: R0178636
-
-Geburtsdatum: 1957
-
-Fassung gemäss Ziff. I der V des EVD vom 15. April 2010, in Kraft seit 22. April 2010
-(AS 2010 1611).
-
-946.231.138.1
-
-Massnahmen gegenüber Guinea
-
-Name
-(und ggf. Aliasname)
-
-11. Morciré CAMARA
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-Geburtsdatum: 1.1.1949
-Reisepass-Nr.: R0003216
-
-Mitglied des CNDD
-
-12. Alpha Yaya
-DIALLO
-13. Mamadou Korka
-DIALLO
-
-Geburtsdatum: 19.2.1962
-
-14. Fodeba TOURÉ
-
-Geburtsdatum: 7.6.1961
-Reisepass-Nr.: R0003417/
-R0002132
-
-15. Cheick Sékou
-(alias Ahmed)
-Tidiane CAMARA
-16. Sékou (alias Sékouba) SAKO
-
-Geburtsdatum: 12.5.1966
-
-17. Jean-Claude PIVI
-(alias COPLAN
-PIVI)
-
-Geburtsdatum: 1.1.1960
-
-18. Saa Alphonse
-TOURÉ
-
-Geburtsdatum: 3.6.1970
-
-19. Moussa KEITA
-
-Geburtsdatum: 1.1.1966
-
-20. Aïdor (alias Aëdor)
-BAH
-21. Bamou LAMA
-22. Mohamed Lamine
-KABA
-23. Daman (alias
-Dama) CONDÉ
-24. Aboubacar Amadou
-DOUMBOUYA
-
-Mitglied des CNDD
-Direktor des nationalen Zolldienstes
-Oberst
-Mitglied des CNDD
-Minister für Handel, Industrie
-sowie kleine und mittlere Unternehmen
-Oberst
-Gouverneur von Kindia (ehemaliger Minister für Jugend, als solcher
-abgesetzt am 7.5.2009)
-Major
-Mitglied des CNDD
-Oberst
-Mitglied des CNDD
-Oberleutnant
-Mitglied des CNDD
-Minister mit Zuständigkeit für die
-Sicherheit des Präsidenten
-Hauptmann
-Mitglied des CNDD
-Oberst
-Mitglied des CNDD
-Minister, ständiger Sekretär des
-CNDD mit Zuständigkeit für die
-Beziehungen zu den Institutionen
-der Republik
-Oberstleutnant
-Mitglied des CNDD
-Major
-Mitglied des CNDD
-Mitglied des CNDD
-Hauptmann
-Mitglied des CNDD
-Major
-Mitglied des CNDD
-
-9
-
-946.231.138.1
-
-Name
-(und ggf. Aliasname)
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-25. Moussa Tiégboro
+Moussa Tiégboro
 CAMARA
 
 Geburtsdatum: 1.1.1968
 Reisepass-Nr.: 7190
 
-26. Issa CAMARA
+3.
 
-Geburtsdatum: 1954
-
-27. Dr. Abdoulaye
+Dr. Abdoulaye
 Chérif DIABY
 
 Geburtsdatum: 26.2.1957
 Reisepass-Nr.: 13683
 
-28. Mamady CONDÉ
+4.
 
-Geburtsdatum: 28.11.1952
-Reisepass-Nr.: R0003212
-
-Major
-Mitglied des CNDD
-Minister im Präsidialamt mit
-Zuständigkeit für die Sondereinheiten zur Bekämpfung von Drogen
-und Banditentum
-Hauptmann
-Mitglied des CNDD
-Gouverneur von Mamou
-Oberst
-Mitglied des CNDD
-Minister für Gesundheit und
-Hygiene
-Mitglied des CNDD
-
-29. Cheikh Ahmed
-TOURÉ
-30. Aboubacar Biro
-CONDÉ
-31. Bouna KEITA
-32. Idrissa CHERIF
-
-Geburtsdatum: 15.10.1962
-Reisepass-Nr.: 2443/
-R0004700
-Geburtsdatum: 13.11.1967
-Reisepass-Nr.: R0105758
-
-33. Mamoudou (alias
-Mamadou) CONDÉ
-
-Geburtsdatum: 9.12.1960
-Reisepass-Nr.: R0020803
-
-34. Aboubacar Chérif
+Aboubacar Chérif
 (alias Toumba)
 DIAKITÉ
-35. Ibrahima Khalil
-DIAWARA
 
-Geburtsdatum: 1.1.1976
-Reisepass-Nr.: R0000968
+5.
 
-36. Marcel KOIVOGUI
-
-37. Papa Koly
-KOUROUMA
-38. Nouhou THIAM
-
-10
-
-Geburtsdatum: 3.11.1962
-Reisepass-Nr.: R11914/
-R001534
-Geburtsdatum: 1960
-Reisepass-Nr.: 5180
-
-Leutnant
-Mitglied des CNDD
-Oberstleutnant
-Mitglied des CNDD
-Mitglied des CNDD
-Minister mit Zuständigkeit für die
-Kommunikation beim Präsidialamt
-und beim Verteidigungsministerium
-Staatssekretär, zuständig für
-Missionen, strategische Fragen und
-nachhaltige Entwicklung
-Oberleutnant
-Adjutant des Präsidenten
-Sonderberater von Aboubacar
-Chérif «Toumba» Diakité
-Leutnant
-Stellvertreter von Aboubacar
-Chérif «Toumba» Diakité
-Minister für Umwelt und nachhaltige Entwicklung
-Major
-Generalinspekteur der Streitkräfte
-Sprecher des CNDD
-
-946.231.138.1
-
-Massnahmen gegenüber Guinea
-
-Name
-(und ggf. Aliasname)
-
-39. Théodore (alias
-Siba)
-KOUROUMA
-40. Mamadou SANDÉ
-
-41. Alhassane (alias
-Al-Hassane) Siba
-ONIPOGUI
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-Geburtsdatum: 13.5.1971
-Reisepass-Nr.: R0001204
-
-Polizeihauptmann
-Kabinettsattaché im Präsidialamt
-
-Geburtsdatum: 12.12.1969
-Reisepass-Nr.: R0003465
+Jean-Claude PIVI
+(alias Coplan)
 
 Hauptmann
-Minister im Präsidialamt mit
-Zuständigkeit für Wirtschaft und
-Finanzen
-Minister im Präsidialamt mit
-Zuständigkeit für die staatliche
-Kontrolle
-
-Geburtsdatum: 31.12.1961
-Reisepass-Nr.: 5938/
-R00003488
-
-42. Joseph KANDUNO
-
-43. Fodéba (alias Isto)
-KÉIRA
-
-Geburtsdatum: 4.6.1961
-Reisepass-Nr.: R0001767
-
-44. Siba
-LOHALAMOU
-
-Geburtsdatum: 1.8.1962
-Reisepass-Nr.: R0001376
-45. Dr. Frédéric KOLIÉ Geburtsdatum: 1.1.1960
-Reisepass-Nr. : R0001714
-46. Alexandre Cécé
-LOUA
-
-47. Mamoudou (alias
-Mahmoud) THIAM
-48. Boubacar BARRY
-
-Geburtsdatum: 1.1.1956
-Reisepass-Nr.: R0001757
-Diplomatenpass-Nr.:
-R0000027
-Geburtsdatum: 4.10.1968
-Reisepass-Nr.: R0001758
-Geburtsdatum: 28.5.1964
-Reisepass-Nr.: R0003408
-
-49. Demba FADIGA
-
-Geburtsdatum: 1.1.1952
-Aufenthaltstitel
-FR365845/ 365857
-
-50. Mohamed DIOP
-
-Geburtsdatum: 1.1.1963
-Reisepass-Nr.: R0001798
-
-51. Mohamed (alias
-Tigre) CAMARA
-
-52. Habib HANN
-
-Geburtsdatum: 15.12.1950
-Reisepass-Nr.: 341442
-
-Minister mit Zuständigkeit für
-Rechnungsprüfung, Transparenz
-und verantwortliches Regierungshandeln
-Minister für Jugend, Sport und
-Förderung der Jugendbeschäftigung
+Person, die laut der internationalen
+Untersuchungskommission die
+Verantwortung für die Ereignisse
+vom 28. September 2009 in Guinea
+trägt.
+Major
+Person, die laut der internationalen
+Untersuchungskommission die
+Verantwortung für die Ereignisse
+vom 28. September 2009 in Guinea
+trägt.
 Oberst
-Justizminister, Siegelbewahrer
-Minister für die Verwaltung des
-Hoheitsgebiets und politische
-Angelegenheiten
-Minister für auswärtige Angelegenheiten und für Staatsbürger im
-Ausland
-Minister für Minenwesen und
-Energie
-Staatsminister im Präsidialamt mit
-Zuständigkeit für Bauwesen,
-Raumordnung und bauliches Erbe
-in öffentlicher Hand
-Mitglied des CNDD
-Ausserordentlicher und bevollmächtigter Botschafter, zuständig
-für die Beziehungen zwischen
-CNDD und der Regierung
-Mitglied des CNDD
-Gouverneur von Conakry
-Feldweibel
-Mitglied der zur Präsidialgarde
-«Koundara» abgestellten Sicherheitskräfte
-Ausschuss zur Überprüfung und
-Überwachung der strategischen
-Sektoren des Staates
+Person, die laut der internationalen
+Untersuchungskommission die
+Verantwortung für die Ereignisse
+vom 28. September 2009 in Guinea
+trägt.
+Oberleutnant
+Person, die laut der internationalen
+Untersuchungskommission die
+Verantwortung für die Ereignisse
+vom 28. September 2009 in Guinea
+trägt.
+Oberleutnant
+Person, die laut der internationalen
+Untersuchungskommission die
+Verantwortung für die Ereignisse
+vom 28. September 2009 in Guinea
+trägt.
 
-11
+7
 
-946.231.138.1
-
-Name
-(und ggf. Aliasname)
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-53. Ousmane KABA
-54. Alfred MATHOS
-55. Mandiou
-DIOUBATÉ
+8
 
 Geburtsdatum: 1.1.1960
-Reisepass-Nr.: R0003622
 
-56. Cheik Sydia
-DIABATÉ
-
-Geburtsdatum: 23.4.1968
-Reisepass-Nr.: R0004490
-
-57. Ibrahima Ahmed
-BARRY
-
-Geburtsdatum: 11.11.1961
-Reisepass-Nr.: R0048243
-Geburtsdatum: 15.11.1962
-Reisepass-Nr.: R0003484
-Geburtsdatum: 6.7.1947
-Reisepass-Nr.: R0001977
-
-58. Alhassane BARRY
-59. Roda Namatala
-FAWAZ
-60. Dioulde DIALLO
-61. Kerfalla CAMARA
-KPC
-
-62. Dr. Moustapha
-ZABATT
-63. Aly MANET
-64. Louis M’bemba
-SOUMAH
-65. Cheik Fantamady
-CONDÉ
-66. Boureima CONDÉ
-67. Mariame SYLLA
-
-12
-
-Geburtsdatum: 6.2.1965
-
-Funktion bzw. Gründe
-
-Ausschuss zur Überprüfung und
-Überwachung der strategischen
-Sektoren des Staates
-Ausschuss zur Überprüfung und
-Überwachung der strategischen
-Sektoren des Staates
-Hauptmann
-Direktor des Pressedienstes des
-Präsidialamtes
-Sprecher des CNDD
-Mitglied der Streitkräfte
-Direktor des Nachrichten- und
-Ermittlungsdienstes des Verteidigungsministeriums
-Generaldirektor des nationalen
-Fernseh- und Rundfunkdienstes
-Gouverneur der Zentralbank
-Geschäftsmann mit Verbindungen
-zum CNDD, hat den CNDD
-finanziell unterstützt
-Geschäftsmann mit Verbindungen
-zum CNDD, hat den CNDD
-finanziell unterstützt
-Generaldirektor von Guicopress
-Geschäftsmann mit Verbindungen
-zum CNDD, hat den CNDD
-finanziell unterstützt
-Arzt und persönlicher Berater des
-Präsidenten
-Bewegung «Dadis Doit Rester»
-(«Dadis muss bleiben»)
-Minister für Beschäftigung, Verwaltungsreform und den öffentlichen Dienst
-Minister für Information und
-Kultur
-Minister für Landwirtschaft und
-Tierzucht
-Minister für Dezentralisierung und
-örtliche Entwicklung
+Fassung gemäss Ziff. I der V des EVD vom 11. Mai 2012, in Kraft seit 29. Mai 2012
+(AS 2012 2881).

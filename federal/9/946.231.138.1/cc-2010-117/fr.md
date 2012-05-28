@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2010-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20100422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20100422-fr-pdf-a.pdf"
+version: "2012-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20120529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20120529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordonnance
 instituant des mesures à l’encontre de la Guinée
-du 24 février 2010 (Etat le 22 avril 2010)
+du 24 février 2010 (Etat le 29 mai 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -418,685 +418,89 @@ Informations d’identification
 l.d.n.), numéro de passeport
 (Pass.)/carte d’identité)
 
-Fonction resp. motifs
+Fonction et motifs
 
 1.
 
 Moussa Dadis
 CAMARA
 
-d.d.n.: 01/01/1964 ou
-29/12/1968
+d.d.n.: 1.1.1964 ou
+29.12.1968
 Pass.: R0001318
 
 2.
 
-Mathurin
-BANGOURA
+Moussa Tiégboro
+CAMARA
 
-d.d.n.: 15/11/1962
-Pass.: R0003491
+d.d.n.: 1.1.1968
+Pass.: 7190
 
 3.
 
-Aboubacar Sidiki
-(alias Idi Amin)
-CAMARA
+Dr. Abdoulaye Chérif
+DIABY
 
-d.d.n.: 22/10/1979
-Pass.: R0017873
+d.d.n.: 26.2.1957
+Pass.: 13683
 
 4.
 
-Oumar BALDÉ
-
-Capitaine
-Président du Conseil National pour la Démocratie et le
-Développement (CNDD)
-Colonel
-Ministre des Télécommunications et des Nouvelles
-Technologies de l’Information
-Lieutenant Colonel
-Ministre Secrétaire
-Permanent du CNDD
-limogé de l’Armée le
-26/01/2009
-Commandant
-Membre du CNDD
-Commandant
-Membre du CNDD
-Commandant
-Membre du CNDD
-Lieutenant Colonel
-Membre du CNDD
-Capitaine
-Membre du CNDD
-Lieutenant Colonel de Police
-Membre du CNDD
-Directeur Sûreté Régionale
-de Labé
-Colonel
-Membre du CNDD
-Directeur Adjoint de la
-Police Nationale
-Membre du CNDD
+Aboubacar Chérif
+(alias Toumba)
+DIAKITÉ
 
 5.
-6.
-7.
-8.
 
-d.d.n.: 26/12/1964
-Pass.: R0003076
-Mamadi
-d.d.n.: 01/01/1954
-(alias Mamady) MARA Pass.: R0001343
-Almamy CAMARA
-d.d.n.: 17/10/1975
-Pass.: R0023013
-Mamadou Bhoye
-d.d.n.: 01/01/1956
-DIALLO
-Pass.: R0001855
-Koulako BÉAVOGUI
+Jean-Claude PIVI
+(alias Coplan)
 
-9.
-
-Kandia (alias Kandja)
-MARA
-
-Pass.: R0178636
-
-10.
-
-Sékou MARA
-
-d.d.n.: 1957
-
-11.
-
-Morciré CAMARA
-
-d.d.n.: 01/01/1949
-Pass.: R0003216
+Capitaine
+Personne identifiée par la
+commission d’enquête
+internationale comme étant
+responsable des événements
+qui se sont déroulés le
+28 septembre 2009 en
+Guinée.
+Commandant
+Personne identifiée par la
+commission d’enquête
+internationale comme étant
+responsable des événements
+qui se sont déroulés le
+28 septembre 2009 en
+Guinée.
+Colonel
+Personne identifiée par la
+commission d’enquête
+internationale comme étant
+responsable des événements
+qui se sont déroulés le 28
+septembre 2009 en Guinée.
+Lieutenant
+Personne identifiée par la
+commission d’enquête
+internationale comme étant
+responsable des événements
+qui se sont déroulés le
+28 septembre 2009 en
+Guinée.
+Lieutenant
+Personne identifiée par la
+commission d’enquête
+internationale comme étant
+responsable des événements
+qui se sont déroulés le
+28 septembre 2009 en
+Guinée.
 
 7
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 15 avril 2010, en vigueur depuis le
-22 avril 2010 (RO 2010 1611).
+d.d.n.: 1.1.1960
 
-Mesures à l’encontre de la Guinée
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport
-(Pass.)/carte d’identité)
-
-12.
-
-Alpha Yaya DIALLO
-
-13.
-
-Mamadou Korka
-DIALLO
-
-d.d.n.: 19/02/1962
-
-14.
-
-Fodeba TOURÉ
-
-d.d.n. 07/06/1961
-Pass.: R0003417/R0002132
-
-15.
-
-Cheick Sékou
-(alias Ahmed) Tidiane
-CAMARA
-Sékou (alias Sékouba)
-SAKO
-
-d.d.n.: 12/05/1966
-
-17.
-
-Jean-Claude PIVI
-(alias COPLAN PIVI)
-
-01/01/1960
-
-18.
-
-Saa Alphonse TOURÉ
-
-d.d.n.: 03/06/1970
-
-19.
-
-Moussa KEITA
-
-d.d.n.: 01/01/1966
-
-20.
-
-Aïdor (alias Aëdor)
-BAH
-
-21.
-
-Bamou LAMA
-
-22.
-
-Mohamed Lamine
-KABA
-Daman (alias Dama)
-CONDÉ
-
-16.
-
-23.
-24.
-
-Aboubacar Amadou
-DOUMBOUYA
-
-946.231.138.1
-
-Fonction resp. motifs
-
-Membre du CNDD
-Directeur National des
-Douanes
-Colonel
-Membre du CNDD
-Ministre du Commerce, de
-l’Industrie et des PME
-Colonel
-Gouverneur de Kindia
-(ancien Ministre de la
-Jeunesse, limogé comme
-Ministre le 07/05/2009)
-Commandant
-Membre du CNDD
-Colonel
-Membre du CNDD
-Lieutenant
-Membre du CNDD
-Ministre chargé de la
-Sécurité Présidentielle
-Capitaine
-Membre du CNDD
-Colonel
-Membre du CNDD
-Ministre Secretaire Permanent du CNDD chargé des
-Relations avec les Institutions Républicaines
-Lieutenant Colonel
-Membre du CNDD
-Commandant
-Membre du CNDD
-Membre du CNDD
-Capitaine
-Membre du CNDD
-Commandant
-Membre du CNDD
-
-9
-
-946.231.138.1
-
-Commerce extérieur
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport
-(Pass.)/carte d’identité)
-
-Fonction resp. motifs
-
-25.
-
-Moussa Tiégboro
-CAMARA
-
-d.d.n.: 01/01/1968
-Pass.: 7190
-
-26.
-
-Issa CAMARA
-
-d.d.n.: 1954
-
-27.
-
-Dr. Abdoulaye Chérif
-DIABY
-
-d.d.n.: 26/02/1957
-Pass.: 13683
-
-28.
-
-Mamady CONDÉ
-
-d.d.n.: 28/11/1952
-Pass.: R0003212
-
-Commandant
-Membre du CNDD
-Ministre auprès de la Présidence chargé des services
-spéciaux de la lutte
-anti-drogue et du grand
-banditisme
-Capitaine
-Membre du CNDD
-Gouverneur de Mamou
-Colonel
-Membre du CNDD
-Ministre de la Santé et de
-l’Hygiène publique
-Membre du CNDD
-
-29.
-
-Cheikh Ahmed
-TOURÉ
-
-30.
-
-Aboubacar Biro
-CONDÉ
-
-31.
-32.
-
-Bouna KEITA
-Idrissa CHERIF
-
-33.
-
-Mamoudou (alias Mamadou) CONDÉ
-
-d.d.n.: 09/12/1960
-Pass.: R0020803
-
-34.
-
-Aboubacar Chérif
-(alias Toumba)
-DIAKITÉ
-Ibrahima Khalil
-DIAWARA
-
-d.d.n.: 01/01/1976
-Pass.: R0000968
-
-35.
-36.
-
-Marcel KOIVOGUI
-
-37.
-
-Papa Koly
-KOUROUMA
-
-10
-
-d.d.n.: 15/10/1962
-Pass.: 2443/R0004700
-d.d.n.: 13/11/1967
-Pass.: R0105758
-
-d.d.n.: 03/11/1962
-Pass.: R11914/R001534
-
-Lieutenant
-Membre du CNDD
-Lieutenant Colonel
-Membre du CNDD
-Membre du CNDD
-Ministre chargé de la Communication auprès de la
-Présidence et du Ministre de
-la Défense
-Secrétaire d’Etat, Chargé de
-Missions, des questions
-stratégiques et du développement durable
-Lieutenant
-Aide de Camp du Président
-Conseiller Spécial de Aboubacar Chérif «Toumba»
-DIAKITÉ
-Lieutnant
-Adjoint de Aboubacar Chérif
-«Toumba» DIAKITÉ
-Ministre de l’Environnement
-et du Développement
-Durable
-
-Mesures à l’encontre de la Guinée
-
-946.231.138.1
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport
-(Pass.)/carte d’identité)
-
-Fonction resp. motifs
-
-38.
-
-Nouhou THIAM
-
-d.d.n.: 1960
-Pass.: 5180
-
-39.
-
-Théodore (alias Siba)
-KOUROUMA
-
-d.d.n.: 13/05/1971
-Pass.: R0001204
-
-40.
-
-Capitaine Mamadou
-SANDÉ
-
-d.d.n.: 12/12/1969
-Pass.: R0003465
-
-41.
-
-Alhassane (alias
-Al-Hassane) Siba
-ONIPOGUI
-Joseph KANDUNO
-
-d.d.n.: 31/12/1961
-Pass.: 5938/R00003488
-
-Commandant
-Inspecteur Général des forces
-armées
-Porte-parole du CNDD
-Capitaine de Police
-Attaché de cabinet à la
-Présidence
-Ministre à la Présidence
-chargé de l’Economie et des
-Finances
-Ministre à la Présidence
-chargé du Contrôle d’État
-
-43.
-
-Fodéba (alias Isto)
-KÉIRA
-
-d.d.n.: 04/06/1961
-Pass.: R0001767
-
-44.
-
-Siba LOHALAMOU
-
-d.d.n.: 01/08/1962
-Pass.: R0001376
-
-45.
-
-Dr. Frédéric KOLIÉ
-
-d.d.n.: 01/01/1960
-Pass.: R0001714
-
-46.
-
-Alexandre Cécé LOUA d.d.n.: 01/01/1956
-Pass.: R0001757 /
-diplomatique: R 0000027
-Mamoudou (alias
-d.d.n.: 04/10/1968
-Mahmoud) THIAM
-Pass.: R0001758
-Boubacar BARRY
-d.d.n.: 28/05/1964
-Pass.: R0003408
-
-42.
-
-47.
-48.
-
-49.
-
-Demba FADIGA
-
-d.d.n.: 01/01/1952
-Carte de séjour:
-FR365845/ 365857
-
-50.
-
-Mohamed DIOP
-
-d.d.n.: 01/01/1963
-Pass.: R0001798
-
-Ministre chargé des Audits,
-de la Transparence et de la
-Bonne gouvernance
-Ministre de la Jeunesse, des
-Sports et de la Promotion de
-l’emploi des Jeunes
-Colonel
-Ministre de la Justice Garde
-des Sceaux
-Ministre de l’Administration
-du Territoire et des Affaires
-politiques
-Ministre des Affaires Étrangères et des Guinéens de
-l’Étranger
-Ministre des Mines et de
-l’Energie
-Ministre d’Etat à la Présidence chargé de la Construction, de l’Aménagement du
-Territoire et du Patrimoine
-bâti public
-Membre du CNDD
-Ambassadeur Extraordinaire
-et Plénipotentiaire, Chargé
-des relations entre le CNDD
-et le Gouvernement
-Membre du CNDD
-Gouverneur de Conakry
-
-11
-
-946.231.138.1
-
-Nom (et alias éventuels)
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport
-(Pass.)/carte d’identité)
-
-51.
-
-Mohamed (alias Tigre)
-CAMARA
-
-52.
-
-Habib HANN
-
-53.
-
-Ousmane KABA
-
-54.
-
-Alfred MATHOS
-
-55.
-
-Mandiou DIOUBATÉ
-
-56.
-
-Cheik Sydia DIABATÉ d.d.n.: 23/04/1968
-Pass.: R0004490
-
-57.
-
-Ibrahima Ahmed
-BARRY
-
-58.
-
-Alhassane BARRY
-
-59.
-
-Roda Namatala
-FAWAZ
-
-60.
-
-Dioulde DIALLO
-
-61.
-
-Kerfalla CAMARA
-KPC
-
-62.
-
-Dr. Moustapha
-ZABATT
-Aly MANET
-
-63.
-64.
-
-Louis M’bemba
-SOUMAH
-
-65.
-
-Cheik Fantamady
-CONDÉ
-
-12
-
-d.d.n.: 15/12/1950
-Pass.: 341442
-
-d.d.n.: 01/01/1960
-Pass.: R0003622
-
-d.d.n.: 11/11/1961
-Pass.: R0048243
-d.d.n.: 15/11/1962
-Pass.: R0003484
-d.d.n.: 06/07/1947
-Pass.: R0001977
-
-d.d.n.: 06/02/1965
-
-Fonction resp. motifs
-
-Sergent
-Membre des forces de
-sécurité rattaché au camp de
-la Garde Présidentielle
-«Koundara»
-Comité d’Audit et de
-Surveillance des Secteurs
-Stratégiques de l’Etat
-Comité d’Audit et de
-Surveillance des Secteurs
-Stratégiques de l’Etat
-Comité d’Audit et de
-Surveillance des Secteurs
-Stratégiques de l’Etat
-Capitaine
-Directeur du bureau de
-presse à la Présidence
-Porte-parole du CNDD
-Membre des Forces Armées
-Directeur des Services de
-Renseignements et d’Investigation au Ministère de la
-Défense
-Directeur Général de la
-Radio Télévision Guinéenne
-Gouverneur de la Banque
-Centrale
-Homme d’affaires lié au
-CNDD et ayant apporté un
-soutien financier au CNDD
-Homme d’affaires lié au
-CNDD et ayant apporté un
-soutien financier au CNDD
-PDG de Guicopress
-Homme d’affaires lié au
-CNDD et ayant apporté un
-soutien financier au CNDD
-Médecin et Conseiller
-Personnel du Président
-Mouvement «Dadis Doit
-Rester»
-Ministre du Travail, de la
-Réforme Administrative et
-de la Fonction Publique
-Ministre de l’Information et
-de la Culture
-
-Mesures à l’encontre de la Guinée
-
-Nom (et alias éventuels)
-
-66.
-
-Boureima CONDÉ
-
-67.
-
-Mariame SYLLA
-
-Informations d’identification
-(date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport
-(Pass.)/carte d’identité)
-
-946.231.138.1
-
-Fonction resp. motifs
-
-Ministre de l’Agriculture et
-de l’Elevage
-Ministre de la Décentralisation et du Développement
-local
-
-13
-
-946.231.138.1
-
-14
-
-Commerce extérieur
+Nouvelle teneur selon le ch. I de l’O du DFE du 11 mai 2012, en vigueur depuis le
+29 mai 2012 (RO 2012 2881).
