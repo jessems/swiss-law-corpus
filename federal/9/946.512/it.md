@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordinanza del 17 giugno 1996 sul sistema svizzero di accreditamento e la designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d'omologazione (Ordinanza sull'accreditamento e sulla designazione, OAccD)"
 short: "OAccD"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20120101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ di registrazione e d’omologazione
 946.512
 
 (Ordinanza sull’accreditamento e sulla designazione, OAccD)
-del 17 giugno 1996 (Stato 1° gennaio 2012)
+del 17 giugno 1996 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 10, 15 e 16 della legge federale del 6 ottobre 19951 sugli ostacoli
@@ -43,14 +43,12 @@ Oggetto
 
 a.
 
-l’accreditamento di organismi che effettuano prove di prodotti (laboratori di
-prova), valutano la loro conformità (organismi di valutazione della conformità) o svolgono attività analoghe riguardo a persone, prestazioni di servizi
-o procedure;
+l’accreditamento di organismi che effettuano prove di prodotti, valutano la
+loro conformità (organismi di valutazione della conformità) o svolgono attività analoghe riguardo a persone, prestazioni di servizi o procedure;
 
 b.
 
-la designazione di laboratori di prova e di organismi di valutazione della
-conformità, di registrazione e d’omologazione.
+la designazione di organismi di valutazione della conformità7, di registrazione e d’omologazione.
 
 RU 1996 1904
 1
@@ -64,7 +62,11 @@ FF 2001 4499
 5
 RS 0.632.31
 6
-Nuovo testo giusta il n. I dell’O del 29 mag. 2002 (RU 2002 2140).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° giu. 2002
+(RU 2002 2140).
+7
+Nuova espr. giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2887). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
@@ -72,10 +74,9 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2002 (RU 2002 2140).
 
 Commercio con l’estero
 
-2 Per laboratori di prova s’intendono in particolare i laboratori di prova in senso
+2 Per organismi di valutazione della conformità s’intendono gli organismi che effet-
 
-stretto nonché i laboratori di taratura. Per organismi di valutazione della conformità
-s’intendono in particolare gli organismi di certificazione e di ispezione.
+tuano valutazioni della conformità comprese tarature, prove, certificazioni e ispezioni.8
 Art. 2
 
 Scopo dell’accreditamento
@@ -97,49 +98,52 @@ Art. 4
 
 a.
 
-laboratori di prova e organismi di valutazione della conformità di imprese
-iscritte nel registro di commercio svizzero e che hanno il loro domicilio in
-Svizzera;
+organismi di valutazione della conformità di imprese iscritte nel registro di
+commercio svizzero e che hanno il loro domicilio in Svizzera;
 
 b.
 
-laboratori di prova e organismi di valutazione della conformità statali in
-Svizzera.
+ganismi di valutazione della conformità statali in Svizzera.
 
 2 Tenuto conto degli interessi della Svizzera nell’ambito dell’economia nazionale e
 
 delle relazioni economiche esterne, possono essere accreditati anche:
 a.
 
-laboratori di prova e organismi di valutazione della conformità di imprese
-registrate all’estero e che hanno il loro domicilio in Svizzera;
+ganismi di valutazione della conformità di imprese registrate all’estero e che
+hanno il loro domicilio in Svizzera;
 
 b.
 
-laboratori di prova e organismi di valutazione della conformità all’estero.7
+ganismi di valutazione della conformità all’estero.9
 
 3 Tenuto conto degli interessi della Svizzera nell’ambito dell’economia nazionale e
 
 delle relazioni economiche esterne, gli organismi esteri d’accreditamento possono
-essere autorizzati a procedere ad accreditamenti in Svizzera. È fatto salvo l’articolo 38.8
+essere autorizzati a procedere ad accreditamenti in Svizzera. È fatto salvo l’articolo 38.10
 
-7
 8
+9
+10
 
 2
 
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2887).
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 1089).
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 1089).
 
 Ordinanza sull’accreditamento e sulla designazione
 
 946.512
 
 Sezione 2: Servizio d’accreditamento svizzero
-Art. 59
+Art. 511
 1 Il servizio d’accreditamento svizzero (SAS) è subordinato alla Segreteria di Stato
 
-dell’economia (SECO)10.
+dell’economia (SECO)12.
 2 Il SAS deve rispondere ai criteri determinanti a livello internazionale, come risul-
 
 tano segnatamente dalle norme di cui all’allegato 1.
@@ -148,11 +152,11 @@ Sezione 3: Commissione d’accreditamento
 Art. 6
 1 Il Consiglio federale istituisce una commissione consultiva d’accreditamento. Essa
 
-deve rappresentare i diversi ambienti interessati.11
+deve rappresentare i diversi ambienti interessati.13
 2 La Commissione d’accreditamento fornisce la sua consulenza alle autorità incari-
 
 cate dell’accreditamento su tutte le questioni attinenti a questa materia.
-3 ...12
+3 ...14
 
 Sezione 4: Condizioni dell’accreditamento
 Art. 7
@@ -166,13 +170,14 @@ deve poter anche applicare le prescrizioni corrispondenti ed eventualmente ademp
 Sezione 5: Domanda d’accreditamento
 Art. 8
 Le domande d’accreditamento devono essere inoltrate al SAS unitamente ai documenti necessari per la valutazione.
-9
-10
-
 11
 12
 
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 1089).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell'art.
 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
 mod. è tenuto conto in tutto il presente testo.
@@ -187,7 +192,7 @@ Abrogato dal n. I 6.9 dell’O del 9 nov. 2011 (verifica delle commissioni extra
 Commercio con l’estero
 
 Sezione 6: Perizia e valutazione della domanda d’accreditamento
-Art. 913
+Art. 915
 
 Regole della perizia
 
@@ -204,27 +209,21 @@ Perito
 nome del SAS.
 3 In casi motivati, il richiedente può esigere entro dieci giorni dalla comunicazione la
 
-nomina di altri periti. In caso di conflitto decide il capo del SAS.14
+nomina di altri periti. In caso di conflitto decide il capo del SAS.16
 Art. 11
 
 Ricorso ad altri organismi
 
-1 Nell’accreditamento dei laboratori di prova e degli organismi di valutazione della
+1 Nell’accreditamento di organismi di valutazione della conformità che eseguono
 
-conformità che eseguono procedure disciplinate dal diritto federale, la perizia ha
-luogo d’intesa con le autorità federali competenti nel settore specifico.
-2 Nell’accreditamento
-
-di laboratori di prova e di organismi di valutazione della
-conformità che applicano il diritto cantonale, la perizia ha luogo se possibile d’intesa
-con i servizi cantonali competenti nel settore specifico.
-
-3 Nell’accreditamento
-
-di laboratori di prova e di organismi di valutazione della
-conformità che applicano il diritto estero, la perizia ha luogo se possibile d’intesa
-con i rappresentanti dei servizi competenti dello Stato interessato.
-
+procedure disciplinate dal diritto federale, la perizia ha luogo d’intesa con le autorità
+federali competenti nel settore specifico.
+2 Nell’accreditamento di organismi di valutazione della conformità che applicano il
+diritto cantonale, la perizia ha luogo se possibile d’intesa con i servizi cantonali
+competenti nel settore specifico.
+3 Nell’accreditamento di organismi di valutazione della conformità che applicano il
+diritto estero, la perizia ha luogo se possibile d’intesa con i rappresentanti dei servizi
+competenti dello Stato interessato.
 4 Il SAS si fa assistere se possibile anche dai servizi competenti nel settore specifico,
 
 se l’accreditamento ha ripercussioni sull’esecuzione di altri atti.
@@ -239,8 +238,8 @@ Il richiedente deve concedere ai periti l’accesso ai suoi locali e alle sue in
 ed è tenuto a fornire tutte le informazioni necessarie per la perizia della sua
 domanda.
 
-13
-14
+15
+16
 
 4
 
@@ -262,21 +261,21 @@ Valutazione
 esprimere il suo parere in merito.
 2 In base a questi elementi, il perito responsabile propone un accreditamento senza
 
-riserve, un accreditamento vincolato a oneri o condizioni oppure rifiuta l’accreditamento. Il SAS trasmette questa proposta per parere alla Commissione d’accreditamento.15
+riserve, un accreditamento vincolato a oneri o condizioni oppure rifiuta l’accreditamento. Il SAS trasmette questa proposta per parere alla Commissione d’accreditamento.17
 3 La proposta e il parere della Commissione d’accreditamento sono trasmessi per
-decisione al capo del SAS.16
+decisione al capo del SAS.18
 
 Sezione 7: Decisione d’accreditamento
 Art. 14
 1 Sulla base della proposta e del parere della Commissione d’accreditamento, il capo
 
-del SAS rilascia o rifiuta l’accreditamento.17
-2 ... 18
+del SAS rilascia o rifiuta l’accreditamento.19
+2 ... 20
 
 3 L’accreditamento può essere vincolato a oneri o condizioni. Se un organismo
 
 accreditato gestisce più sedi, la decisione di accreditamento definisce i loro settori di
-competenza.19
+competenza.21
 4A
 
 titolo di conferma dell’accreditamento, il richiedente riceve un documento
@@ -293,11 +292,11 @@ L’accreditamento è rilasciato per una durata limitata che non supera i cinque
 Su domanda e dopo nuova valutazione, può essere prorogato di volta in volta per un
 massimo di cinque anni.
 
-15
-16
 17
 18
 19
+20
+21
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
@@ -305,8 +304,9 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
 Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
-Abrogato dal n. I dell’O del 10 mar. 2006 (RU 2006 1089).
-Nuovo testo giusta il n. II dell'O del 7 nov. 2007 (RU 2007 5757).
+Abrogato dal n. I dell’O del 10 mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 1089).
+Nuovo testo giusta il n. II dell'O del 7 nov. 2007, in vigore dal 1° gen. 2007
+(RU 2007 5757).
 
 5
 
@@ -362,14 +362,14 @@ diritto di procedere a un esame.
 
 2 Gli articoli 11 e 12 sono applicabili per analogia.
 
-Art. 2020
+Art. 2022
 
 Adeguamento dei documenti d’accreditamento
 
 Se lo statuto giuridico o la situazione di un organismo accreditato sono modificati
 senza che vi siano ripercussioni sul personale, sulle installazioni e sull’organizzazione, il capo del SAS può adeguare, su domanda, i documenti d’accreditamento.
 
-20
+22
 
 6
 
@@ -386,13 +386,13 @@ Sospensione e revoca dell’accreditamento
 
 Se le condizioni d’accreditamento non sono più adempiute, il capo del SAS può,
 dopo avere sentito il parere della Commissione d’accreditamento, sospendere o
-revocare l’accreditamento con effetto immediato.21 Nei casi di lieve entità, il SAS
+revocare l’accreditamento con effetto immediato.23 Nei casi di lieve entità, il SAS
 può fissare oneri o condizioni supplementari fino al momento in cui sono state
 colmate le lacune constatate.
 
 Sezione 10: Collaborazione internazionale
 Art. 22
-Il SAS tutela gli interessi svizzeri nei confronti degli organismi esteri e internazionali che si occupano della competenza di laboratori di prova e di organismi d’accreditamento o di valutazione della conformità.
+Il SAS tutela gli interessi svizzeri nei confronti degli organismi esteri e internazionali che si occupano della competenza di organismi d’accreditamento o di valutazione della conformità.
 
 Sezione 11: Informazione
 Art. 23
@@ -425,7 +425,7 @@ Art. 24
 1 La designazione e i suoi effetti sono retti dall’accordo internazionale applicabile.
 2 Nella misura in cui l’accordo internazionale non disponga altrimenti:
 
-21
+23
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
@@ -436,7 +436,7 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 
 Commercio con l’estero
 
-a.22 gli articoli 29, 31 capoverso 2, 33 capoversi 1 e 3, 34 a 36 e 38 si applicano
+a.24 gli articoli 29, 31 capoverso 2, 33 capoversi 1 e 3, 34 a 36 e 38 si applicano
 agli organismi che, in virtù di altri regolamenti, sono abilitati a esercitare
 funzioni pubbliche di prova, di valutazione della conformità, di registrazione
 o di omologazione;
@@ -456,44 +456,62 @@ un presupposto di conformità alle condizioni di designazione nel settore d’at
 questione.
 3 Se l’accordo non contiene una regolamentazione sulle condizioni della designa-
 
-zione, il richiedente deve soddisfare le condizioni dell’allegato 5.23
-4 Non sussiste il diritto alla designazione.24
+zione, il richiedente deve soddisfare le condizioni dell’allegato 5, sempre che altri
+atti normativi non contengano disposizioni derogatorie o più severe.25
+4 Non sussiste il diritto alla designazione.26
 
-Sezione 3: Domanda di designazione
+Sezione 3:
+Domanda di designazione e criteri applicabili all’autorità di
+designazione27
 Art. 26
+
+Domanda28
+
 1 Le domande di designazione devono essere presentate all’autorità federale compe-
 
 tente per il settore in questione (autorità di designazione).
 2 Se la domanda è di competenza di diverse autorità federali, queste si consultano e
 
 designano la principale autorità responsabile della domanda.
+Art. 26a29
 
-Sezione 4: Trattazione della domanda
-Art. 27
+Criteri applicabili all’autorità di designazione
 
-Comunicazione alla SECO25
+1 L’autorità di designazione svolge la sua attività in modo obiettivo e imparziale.
 
-L’autorità di designazione comunica ogni domanda di designazione alla SECO.
-
-22
-23
 24
 25
+26
+27
+28
+29
 
 8
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2002 (RU 2002 2140).
-Introdotto dal n. I dell’O del 29 mag. 2002 (RU 2002 2140).
-Nuova denominazione giusta l’art. 21 n. 22 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2887).
+Introdotto dal n. I dell’O del 29 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 2140).
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2887).
+Introdotta dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
 
 Ordinanza sull’accreditamento e sulla designazione
 
-Art. 28
-
 946.512
+
+2 Non può svolgere né offrire attività o consulenze effettuate dagli organismi di
+valutazione della conformità.
+
+Sezione 4: Trattazione della domanda
+Art. 27
+
+Comunicazione alla SECO30
+
+L’autorità di designazione comunica ogni domanda di designazione alla SECO.
+Art. 28
 
 Esame della domanda
 
@@ -505,8 +523,8 @@ nell’accordo internazionale.
 2 L’autorità di designazione collabora con il SAS nell’ambito della trattazione della
 
 domanda se per la valutazione della competenza dell’organismo si fa riferimento
-all’accreditamento.26
-Art. 2927
+all’accreditamento.31
+Art. 2932
 
 Trasmissione della domanda
 
@@ -519,32 +537,25 @@ l’organismo da designare all’istanza competente in virtù dell’accordo int
 
 procedure di decisione supplementari, la SECO informa le autorità interessate sul
 risultato di queste procedure.
-Art. 3028
+Art. 3033
 
 Reiezione della domanda
 
 Se il richiedente non adempie le condizioni dell’articolo 25, l’autorità di designazione respinge con decisione formale la sua domanda, dopo avere consultato la
 SECO.
 
-Sezione 5:29 Decisione
+Sezione 5:34 Decisione
 Art. 31
 1 Se il riconoscimento è accordato dall’autorità competente secondo l’accordo inter-
 
-nazionale, l’autorità di designazione decide del rilascio della designazione. La designazione può essere vincolata a oneri o condizioni ed è comunicata senza indugio al
-richiedente con l’elenco dei diritti e degli obblighi che derivano dalla designazione.
-2 Insieme alla decisione di rilascio della designazione, l’autorità di designazione
+nazionale, l’autorità di designazione decide del rilascio della designazione. La desi30
+31
+32
+33
+34
 
-trasmette al richiedente l’informazione concernente il riconoscimento secondo
-l’accordo internazionale, unitamente a ogni informazione pertinente, in particolare
-concernente l’assegnazione di un numero di identificazione.
-3 Se il riconoscimento è rifiutato, l’autorità di designazione respinge con decisone
-formale la designazione.
-
-26
-27
-28
-29
-
+Nuova denominazione giusta l’art. 21 n. 22 dell’O del 17 nov. 1999, in vigore dal
+1° lug. 1999 (RU 2000 187). Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4323).
 Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
@@ -558,6 +569,16 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 946.512
 
 Commercio con l’estero
+
+gnazione può essere vincolata a oneri o condizioni ed è comunicata senza indugio al
+richiedente con l’elenco dei diritti e degli obblighi che derivano dalla designazione.
+2 Insieme alla decisione di rilascio della designazione, l’autorità di designazione
+
+trasmette al richiedente l’informazione concernente il riconoscimento secondo
+l’accordo internazionale, unitamente a ogni informazione pertinente, in particolare
+concernente l’assegnazione di un numero di identificazione.
+3 Se il riconoscimento è rifiutato, l’autorità di designazione respinge con decisone
+formale la designazione.
 
 Sezione 6: Controllo, sospensione e revoca della designazione
 Art. 32
@@ -585,6 +606,8 @@ Sospensione e revoca della designazione
 smo se questo non soddisfa più le condizioni o gli oneri di designazione. Nei casi di
 lieve entità, l’autorità di designazione può imporre nuovi oneri o vietare all’organismo designato di esercitare la sua attività sino a quando non sono state colmate le
 lacune constatate.
+1bis Su proposta dell’organismo designato l’autorità di designazione revoca la designazione se l’organismo designato rinuncia alla designazione. L’autorità informa
+senza indugio il SAS e la SECO.35
 2 L’autorità di designazione agisce d’intesa con la SECO. Collabora con il SAS se
 
 per la valutazione della competenza dell’organismo, la designazione si riferisce
@@ -592,6 +615,16 @@ all’accreditamento.
 3 La SECO trasmette la decisione all’istanza competente in virtù dell’accordo inter-
 
 nazionale.
+
+35
+
+10
+
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
+
+Ordinanza sull’accreditamento e sulla designazione
+
+946.512
 
 Sezione 7: Informazione
 Art. 34
@@ -609,12 +642,34 @@ sugli organismi designati in Svizzera nel suo settore di competenza.
 2 La SECO tiene un registro degli organismi designati e riconosciuti dalla Svizzera
 
 nell’ambito di accordi internazionali.
+Art. 34a36
 
-10
+Rilascio di certificati di conformità
 
-Ordinanza sull’accreditamento e sulla designazione
+1 L’organismo
 
-946.512
+rilascia un certificato di conformità al cliente, se il prodotto di
+quest’ultimo soddisfa le condizioni stabilite nei criteri fondamentali, nelle corrispondenti norme armonizzate o nelle specifiche tecniche.
+
+2 Qualora il cliente non soddisfi i criteri di cui al capoverso 1, l’organismo lo invita
+
+ad apportare correzioni.
+Art. 34b37
+
+Sospensione e revoca del certificato di conformità
+
+1 L’organismo può sospendere o revocare il certificato di conformità se, nell’ambito
+
+della sorveglianza, constata che il prodotto non soddisfa i criteri di cui all’articolo 34a capoverso 1.
+2 L’organismo invita i clienti ad apportare correzioni.
+3 L’organismo informa l’autorità di designazione quando sospende o revoca certifi-
+
+cati di conformità.
+Art. 34c38
+
+Ricorso a terzi
+
+L’organismo informa l’autorità di designazione e i clienti, quando si avvale di terzi.
 
 Capitolo 4: Disposizioni generali
 Art. 35
@@ -625,7 +680,21 @@ Mediante l’accreditamento o la designazione, la Confederazione non trasferisce
 alcuna competenza pubblica agli organismi accreditati o designati. Questi assumono
 la responsabilità delle loro attività, in particolare dei risultati delle prove alle quali
 hanno proceduto e dei certificati di conformità che hanno rilasciato.
+
+36
+37
+38
+
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
+
+11
+
+946.512
 Art. 36
+
+Commercio con l’estero
 
 Utilizzazione di documenti e sigle
 
@@ -641,7 +710,7 @@ Emolumenti
 
 L’organismo assume le spese derivanti dalla sua domanda di accreditamento o di
 designazione. Gli emolumenti ricossi a tal fine sono fissati in base alle prescrizioni
-applicabili dalle autorità competenti nell’ambito delle procedure corrispondenti.30
+applicabili dalle autorità competenti nell’ambito delle procedure corrispondenti.39
 Art. 38
 
 Perizie da parte di organismi esteri in Svizzera
@@ -650,35 +719,16 @@ Perizie da parte di organismi esteri in Svizzera
 
 SECO, d’intesa con il capo del SAS, può accordare agli organismi esteri
 d’accreditamento o agli organismi che svolgono attività analoghe l’autorizzazione, ai
-sensi dell’articolo 271 capoverso 1 del Codice penale31, di valutare il SAS o organismi svizzeri accreditati o suscettibili di esserlo.32
+sensi dell’articolo 271 capoverso 1 del Codice penale40, di valutare il SAS o organismi svizzeri accreditati o suscettibili di esserlo.41
 2 La SECO, d’intesa con l’autorità di designazione, può accordare agli organismi
 
 esteri competenti l’autorizzazione, ai sensi dell’articolo 271 capoverso 1 del Codice
-penale, di valutare l’autorità di designazione o organismi svizzeri designati o suscettibili di esserlo.33
+penale, di valutare l’autorità di designazione o organismi svizzeri designati o suscettibili di esserlo.42
 3 L’autorizzazione può essere vincolata a oneri e condizioni ed è revocabile in ogni
 momento.
 
-30
-31
-32
-33
-
-Nuovo testo del per. giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4323).
-RS 311.0
-Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4323).
-Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4323).
-
-11
-
-946.512
-
-Commercio con l’estero
-
 Capitolo 5: Disposizioni finali
-Art. 3934
+Art. 3943
 
 Accordi internazionali sul reciproco riconoscimento di valutazioni
 della conformità
@@ -688,8 +738,30 @@ della conformità
 seguenti:
 a.
 
+39
+40
+41
+42
+43
+
+12
+
 Accordo del 3 dicembre 1998 sul reciproco riconoscimento di valutazioni
 della conformità tra la Confederazione Svizzera e il Canada;
+
+Nuovo testo del per. giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4323).
+RS 311.0
+Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4323).
+Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4323).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° giu. 2002
+(RU 2002 2140).
+
+Ordinanza sull’accreditamento e sulla designazione
+
+946.512
 
 b.
 
@@ -699,8 +771,8 @@ conformità;
 
 c.
 
-Allegato I dell’Accordo del 21 giugno 200135 di emendamento della
-Convenzione del 4 gennaio 196036 istitutiva dell’Associazione europea di
+Allegato I dell’Accordo del 21 giugno 200144 di emendamento della
+Convenzione del 4 gennaio 196045 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
 2 D’intesa con le autorità interessate la SECO può consentire alle decisioni prese
@@ -720,7 +792,7 @@ le modifiche di portata limitata di questi accordi.
 
 3 In caso di mancata intesa tra le autorità interessate, il Consiglio federale decide.
 
-Art. 4037
+Art. 4046
 
 Modifica degli allegati
 
@@ -729,36 +801,16 @@ Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 ottobre 199138 sul sistema svizzero d’accreditamento è abrogata.
+L’ordinanza del 30 ottobre 199147 sul sistema svizzero d’accreditamento è abrogata.
 Art. 42
 
 Disposizioni transitorie
 
 1 Gli
 
-accreditamenti concessi in virtù dell’ordinanza del 30 ottobre 199139 sul
+accreditamenti concessi in virtù dell’ordinanza del 30 ottobre 199148 sul
 Sistema svizzero d’accreditamento restano validi conformemente alle disposizioni di
 tale ordinanza. Sono fatti salvi gli articoli 18 a 21 della presente ordinanza.
-
-34
-35
-36
-37
-38
-39
-
-12
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2002 (RU 2002 2140).
-FF 2001 4499
-RS 0.632.31
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
-[RU 1991 2317]
-[RU 1991 2317]
-
-Ordinanza sull’accreditamento e sulla designazione
-
-946.512
 
 2 I nuovi accreditamenti e le proroghe degli accreditamenti esistenti sono retti dalla
 
@@ -771,40 +823,53 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1996.
 
+44
+45
+46
+47
+48
+
+FF 2001 4499
+RS 0.632.31
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 1089).
+[RU 1991 2317]
+[RU 1991 2317]
+
 13
 
 946.512
 
 Commercio con l’estero
 
-Allegato 140
+Allegato 149
 (art. 5 cpv. 2 e art. 9)
 
 Criteri internazionali applicabili al Servizio d’accreditamento
-svizzero41
+svizzero 50
 Valutazione della conformità – requisiti generali degli organismi di accreditamento
 che accreditano gli organismi di valutazione della conformità: ISO/CEI 17011
 
-40
-41
+49
+50
 
 14
 
-Nuovo testo giusta il n. II dell’O del 10 mar. 2006 (RU 2006 1089).
-Le norme menzionate possono essere richieste all’Associazione svizzera di normazione
-(SNV; www.snv.ch), Bürglistrasse 29, 8400 Winterthur.
+Nuovo testo giusta il n. II dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 1089).
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 Ordinanza sull’accreditamento e sulla designazione
 
 946.512
-Allegato 242
+Allegato 251
 (art. 7 cpv. 1)
 
-Criteri internazionali applicabili ai laboratori di prova
-e agli organismi di valutazione della conformità43
+Criteri internazionali applicabili ai laboratori di prova e agli
+organismi di valutazione della conformità52
 
-42
-43
+51
+52
 
 a.
 
@@ -823,7 +888,7 @@ ISO/IEC 17025;
 
 d.
 
-Requisiti di competenza per gli organismi di prova di attitudine (PT provider): ILAC G 13 in combinazione con ISO/IEC 17020 o ISO/IEC 17025;
+Valutazione della conformità: requisiti generali per la competenza degli organismi di prova di attitudine (PT provider): ISO/IEC 17043;
 
 e.
 
@@ -832,26 +897,23 @@ attività di ispezione: ISO/IEC 17020;
 
 f.
 
-Requisiti generali relativi agli organismi che gestiscono sistemi di certificazione di prodotti: EN 45011, rispettivamente ISO/IEC Guide 65;
+Valutazione della conformità: requisiti generali per gli organismi di certificazione di processi e servizi: ISO/IEC 17065;
 
 g.
 
-Requisiti generali degli organismi di valutazione e certificazione dei sistemi
-di qualità: EN 45012, rispettivamente ISO/IEC Guide 62;
+Valutazione della conformità: requisiti generali per gli organismi che forniscono audit e certificazioni di sistemi di gestione: ISO/IEC 17021;
 
 h.
 
-Requisiti generali degli organismi di valutazione e certificazione dei sistemi
-di qualità ambientale: ISO/IEC Guide 66;
+...
 
 i.
 
-Criteri generali per gli organismi di certificazione del personale:
-ISO/IEC 17024.
+Valutazione della conformità: requisiti generali per gli organismi di certificazione delle persone: ISO/IEC 17024.
 
-Nuovo testo giusta il n. II dell’O del 10 mar. 2006 (RU 2006 1089).
-Le norme menzionate possono essere richieste all’Associazione svizzera di normazione
-(SNV; www.snv.ch), Bürglistrasse 29, 8400 Winterthur.
+Nuovo testo giusta il n. II dell’O del 10 mar. 2006 (RU 2006 1089). Aggiornato dal n. II
+dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 15
 
@@ -859,13 +921,14 @@ Le norme menzionate possono essere richieste all’Associazione svizzera di norm
 
 Commercio con l’estero
 
-Allegato 344
+Allegato 353
 
-44
+53
 
 16
 
-Abrogato dal n. II cpv. 2 dell’O del 29 mag. 2002 (RU 2002 2140).
+Abrogato dal n. II cpv. 2 dell’O del 29 mag. 2002, con effetto dal 1° giu. 2002
+(RU 2002 2140).
 
 Ordinanza sull’accreditamento e sulla designazione
 
@@ -896,25 +959,34 @@ Sigla degli organismi d’ispezione accreditati
 
 Commercio con l’estero
 
-Allegato 545
+Allegato 554
 (art. 25 cpv. 3)
 
 Condizioni per la designazione degli organismi di valutazione
 della conformità
 1
-1.1
+11.1
 
 L’organismo designato, il suo direttore ed il personale incaricato della valutazione e della verifica non possono:
-– essere né il progettista, né il fabbricante, né il fornitore, né l’installatore
+– essere né il progettista, né il fabbricante, né il fornitore, né l’installatore,
+né l’acquirente, né il proprietario, né l’utilizzatore, né il manutentore
 dei prodotti, componenti o sottosistemi da controllare, né il mandatario
-di una di queste persone; e
+di una di queste persone;
 – intervenire né direttamente né in veste di mandatari nella progettazione
 e sviluppo, fabbricazione, costruzione, commercializzazione, istallazione, funzionamento o manutenzione di tali prodotti, componenti o
 sottosistemi.
 
 1.2
 
-La cifra 1.1 non esclude la possibilità di uno scambio di informazioni tecniche fra il costruttore e l’organismo di controllo.
+Anche un organismo designato che fa parte di un’associazione economica o
+di un’associazione di categoria e che valuta i prodotti alla cui progettazione,
+fabbricazione, fornitura, montaggio, utilizzo o manutenzione concorrono
+imprese rappresentate da tale associazione può essere considerato un organismo designato, a condizione che sia provata la sua indipendenza e l’assenza
+di qualsiasi conflitto d’interessi.
+
+1.3
+
+Le cifre 1.1 e 1.2 non escludono la possibilità di uno scambio di informazioni tecniche fra il costruttore e l’organismo di controllo.
 
 2
 2.1
@@ -934,44 +1006,61 @@ disposizione dell’organo di controllo competente i documenti relativi alla
 valutazione della competenza del subappaltatore e dei lavori svolti da
 quest’ultimo.
 
-3
-
-L’organismo designato deve:
-– garantire lo svolgimento di tutti i compiti assegnatigli dalla legislazione
-settoriale e per i quali esso è stato designato, indipendentemente dal
-fatto che i suddetti compiti siano eseguiti dall’organismo stesso o sotto
-la sua responsabilità;
-
-45
+54
 
 18
 
-Introdotto dal n. II cpv. 3 dell’O del 29 mag. 2002 (RU 2002 2140).
+Introdotto dal n. II cpv. 3 dell’O del 29 mag. 2002 (RU 2002 2140). Aggiornato dal n. II
+dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
 
 Ordinanza sull’accreditamento e sulla designazione
 
-–
-
-–
-
 946.512
 
-disporre in particolare del personale e dei mezzi necessari per svolgere
-adeguatamente i compiti tecnici e amministrativi connessi con l’esecuzione delle operazioni di valutazione e di verifica; ciò implica la
-presenza in organico, in quantità sufficiente, di personale scientifico
-dotato dell’esperienza e delle competenze adeguate per valutare la funzionalità e le prestazioni dei dispositivi per i quali l’organismo è stato
-designato, in considerazione della legislazione settoriale; e
-inoltre avere accesso al materiale necessario per le verifiche richieste, in
-particolare per le verifiche eccezionali.
+3
+
+L’organismo designato deve soddisfare i seguenti criteri:
+3.1 essere in grado di garantire lo svolgimento di tutti i compiti assegnatigli
+dalla legislazione settoriale e per i quali esso è stato designato, indipendentemente dal fatto che i suddetti compiti siano eseguiti dall’organismo stesso o sotto la sua responsabilità;
+3.2 disporre in particolare del personale e dei mezzi necessari per svolgere
+adeguatamente i compiti tecnici e amministrativi connessi con l’esecuzione delle operazioni di valutazione e di verifica; ciò implica la presenza in organico, in quantità sufficiente, di personale scientifico dotato
+dell’esperienza e delle competenze adeguate per valutare la funzionalità
+e le prestazioni dei dispositivi per i quali l’organismo è stato designato,
+in considerazione della legislazione settoriale;
+3.3 avere accesso al materiale necessario per le verifiche richieste, in particolare per le verifiche eccezionali;
+3.4 disporre delle descrizioni di procedure adeguate all’esecuzione delle valutazioni di conformità che consentono di garantire la trasparenza e la
+ripetibilità di tali procedure;
+3.5 eseguire le valutazioni di conformità nel rispetto del principio di proporzionalità, evitando di imporre inutili stress a produttori, mandatari,
+importatori o commercianti;
+3.6 informare l’autorità di designazione su:
+– il rifiuto, la limitazione, la sospensione o la revoca di un certificato
+di conformità;
+– tutte le circostanze suscettibili di avere ripercussioni sul campo
+d’applicazione e sulle condizioni della designazione;
+– qualsiasi richiesta di informazioni ricevuta da parte delle autorità
+di sorveglianza del mercato in merito alle attività di valutazione
+della conformità,
+– le attività di valutazione della conformità svolte nel campo
+d’applicazione della sua designazione e altre attività, incluse le attività transfrontaliere e l’assegnazione di subappalti, sempre che
+ciò sia richiesto dall’autorità di designazione.
 
 4
 
-Il personale incaricato delle operazioni di controllo deve possedere:
+Il personale incaricato delle operazioni di valutazione e di controllo deve
+possedere:
 – una buona formazione professionale per tutte le operazioni di valutazione e di verifica per le quali l’organismo è stato designato;
-– una conoscenza soddisfacente delle prescrizioni relative ai controlli che
-svolge e una pratica sufficiente di tali controlli; e
+– una conoscenza soddisfacente delle prescrizioni relative alle valutazioni
+e ai controlli che svolge e una pratica sufficiente in tale settore;
 – le capacità necessarie per redigere gli attestati, i verbali e le relazioni
-che dimostrano l’avvenuto svolgimento dei controlli.
+che dimostrano l’avvenuto svolgimento delle valutazioni e dei controlli;
+– conoscenze adeguate dei requisiti essenziali di sicurezza, delle norme e
+delle prescrizioni tecniche vigenti.
+
+19
+
+946.512
+
+Commercio con l’estero
 
 5
 
@@ -981,9 +1070,9 @@ numero dei controlli svolti, né dai risultati di tali controlli.
 
 6
 
-L’organismo deve stipulare un’assicurazione di responsabilità civile, a meno
-che detta responsabilità non sia coperta da un’autorità statale o che i controlli
-non siano svolti direttamente da un’autorità statale.
+L’organismo designato deve stipulare un’assicurazione di responsabilità
+civile, a meno che detta responsabilità non sia coperta da un’autorità statale
+o che i controlli non siano svolti direttamente da un’autorità statale.
 
 7
 
@@ -992,10 +1081,4 @@ segreto professionale per tutte le notizie delle quali esso venga a conoscenza
 nell’esercizio delle proprie funzioni (tranne che nei confronti degli organi di
 controllo competenti) nell’ambito delle attività come organismo designato.
 
-19
-
-946.512
-
 20
-
-Commercio con l’estero
