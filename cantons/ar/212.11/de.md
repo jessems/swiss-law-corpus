@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.11"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8275/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/8277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2280"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Zivilstandswesen
-vom 20. Mai 2003 (Stand 1. Januar 2011)
+vom 20. Mai 2003 (Stand 1. Juni 2012)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches1),
@@ -171,44 +171,41 @@ Einsicht in die Zivilstandsregister
 
 Die Einsichtnahme in die Zivilstandsregister
 Art. 92b Abs. 4 ZStV erfolgt im Staatsarchiv.
-Art. 8
 
 im
 
-Sinne
+Art. 8 *
 
-von
-
-Veröffentlichung von Zivilstandsereignissen
-
-1
-
-Die Gemeinden veröffentlichen die ihre Einwohnerinnen und Einwohner
-betreffenden Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften in den amtlichen Publikationsorganen. *
-2
-
-Die Datenschutzbestimmungen des Bundes2) bleiben vorbehalten.
+…
 
 Art. 8a *
 
 Beurkundungen betreffend den Personenstand
 
+Sinne
+
+von
+
 1
 
-Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet3).
+Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet2).
 2
 
 Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt
-am Sitz des Gerichtes beurkundet4).
+am Sitz des Gerichtes beurkundet3).
+3
+
+Namensänderungen, Adoptionen, die Entmündigung und ihre Aufhebung
+sowie die testamentarische Anerkennung eines Kindes4) werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet.
 
 1)
 
 Art. 15a Abs. 2 und Art. 16 Abs. 6 ZStV
-Art. 30b Abs. 2 ZStV
-3)
 Art. 23 Abs. 3 ZStV
-4)
+3)
 Art. 22 Abs. 4 ZStV
+4)
+Art. 260 Abs. 3 ZGB
 2)
 
 3
@@ -217,10 +214,6 @@ Art. 22 Abs. 4 ZStV
 
 Ausserrhodische Gesetzessammlung
 
-3
-
-Namensänderungen, Adoptionen, die Entmündigung und ihre Aufhebung
-sowie die testamentarische Anerkennung eines Kindes1) werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet.
 4
 
 Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die
@@ -241,7 +234,7 @@ Wer beim Tod einer unbekannten Person zugegen war oder die Leiche einer solchen 
 2
 
 Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt
-schriftlich die Anzeige2).
+schriftlich die Anzeige1).
 Art. 10
 
 Anzeige eines Todesfalls bei der Wohngemeinde
@@ -256,7 +249,7 @@ Dienststelle. *
 Mit der Erstattung der Anzeige sind die ärztliche Todesbescheinigung sowie die für die Beurkundung des Todes erforderlichen Dokumente zu übergeben.
 3
 
-Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen3). Die Dokumente gemäss Abs. 2 sind beizulegen.
+Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen2). Die Dokumente gemäss Abs. 2 sind beizulegen.
 Art. 11
 
 Bestattungswesen
@@ -264,37 +257,37 @@ Bestattungswesen
 1
 
 Die Zivilstandsämter haben jede Anzeige eines Todesfalls oder Leichenfundes zuhanden der für die Bestattung oder die Ausstellung eines Leichenpasses zuständigen Behörde zu bescheinigen.
+2
+
+Das Departement Gesundheit erteilt die Bewilligung zur Bestattung oder
+zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder
+des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist3).
 1)
 2)
 3)
 
 4
 
-Art. 260 Abs. 3 ZGB
 Art. 34 ZStV
 Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
+Art. 86 Abs. 2 ZStV
 
 Ausserrhodische Gesetzessammlung
 
 212.11
 
-2
-
-Das Departement Gesundheit erteilt die Bewilligung zur Bestattung oder
-zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder
-des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist1).
 3
 
 Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der
 Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen
-für Schweizer Staatsangehörige2).
+für Schweizer Staatsangehörige1).
 Art. 12
 
 Findelkind
 
 1
 
-Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen3). Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres
+Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen2). Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres
 und Kultur.
 2
 
@@ -327,11 +320,10 @@ Gegen Verfügungen der Zivilstandsämter sowie der Fachstelle kann innert
 Verfügungen und Rekursentscheide des Departements Inneres und Kultur
 können innert 30 Tagen beim Verwaltungsgericht angefochten werden.
 Art. 14a * …
+
 1)
 2)
-3)
 
-Art. 86 Abs. 2 ZStV
 bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
 Art. 2 Ziff. 1 EG zum ZGB
 
@@ -669,6 +661,14 @@ Art. 14a
 
 aufgehoben
 
+30.05.2012
+
+01.06.2012
+
+Art. 8
+
+aufgehoben
+
 8
 
 Lf. Nr. / Abl.
@@ -690,6 +690,8 @@ Lf. Nr. / Abl.
 1550
 1183 / 2010, S.
 1550
+1221 / 2012, S.
+652
 
 Ausserrhodische Gesetzessammlung
 
@@ -919,15 +921,23 @@ Lf. Nr. / Abl.
 Ausserrhodische Gesetzessammlung
 
 Element
-Art. 8 Abs. 1
+Art. 8
 
 Beschluss
-21.11.2006
+30.05.2012
 
 Inkrafttreten
-01.01.2007
+01.06.2012
 
 Änderung
+aufgehoben
+
+Art. 8 Abs. 1
+
+21.11.2006
+
+01.01.2007
+
 geändert
 
 Art. 8a
@@ -997,6 +1007,8 @@ aufgehoben
 10
 
 Lf. Nr. / Abl.
+1221 / 2012, S.
+652
 968 / 2006, S.
 1044
 892 / 2004, S.
