@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20090701-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 1. Juli 2009)
+vom 19. Oktober 1988 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10a Absatz 3, 10c und 39 Absatz 1
@@ -134,7 +134,8 @@ Entscheid bekannt sein müssen.
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 Satz eingefügt durch Ziff. II 7 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 
 Umweltverträglichkeitsprüfung
 
@@ -145,8 +146,7 @@ Art. 6a
 1 Steht fest oder ist zu erwarten, dass die Schweiz von erheblichen grenzüberschrei-
 
 tenden Auswirkungen eines ausländischen Projekts betroffen ist, so sind für die
-Ausübung der Rechte und Pflichten der Schweiz nach der Espoo-Konvention
-zuständig:
+Ausübung der Rechte und Pflichten der Schweiz nach der Espoo-Konvention zuständig:
 a.
 
 das Bundesamt für Umwelt (BAFU):
@@ -384,9 +384,8 @@ Koordination
 1 Die zuständige Behörde sorgt für die Koordination der Vorarbeiten, insbesondere
 
 der Aufgaben von Gesuchsteller und Umweltschutzfachstelle.
-2 Sie sorgt dafür, dass die Umweltschutzfachstelle über den Bericht des Gesuchstel-
 
-lers sowie über die weiteren Grundlagen des massgeblichen Verfahrens verfügt, welche dazu dienen, dass die Auswirkungen des Projektes auf die Umwelt beurteilt wer19
+19
 20
 21
 22
@@ -406,7 +405,9 @@ Umweltverträglichkeitsprüfung
 
 814.011
 
-den können. Bei einem Projekt, das von einer Bundesbehörde geprüft wird, gehören
+2 Sie sorgt dafür, dass die Umweltschutzfachstelle über den Bericht des Gesuchstel-
+
+lers sowie über die weiteren Grundlagen des massgeblichen Verfahrens verfügt, welche dazu dienen, dass die Auswirkungen des Projektes auf die Umwelt beurteilt werden können. Bei einem Projekt, das von einer Bundesbehörde geprüft wird, gehören
 dazu auch Stellungnahmen, welche die Kantone im massgeblichen Verfahren abgeben.23
 3 Die Kantone können die Aufgaben der zuständigen Behörde nach den Absätzen 1
 und 2 einer andern Behörde übertragen.
@@ -451,8 +452,7 @@ die Vornahme ergänzender Abklärungen und den Beizug von Experten;
 
 c.
 
-den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines
-Berichts.
+den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines Berichts.
 
 3 Sie eröffnet dem Gesuchsteller den Entscheid über die Geheimhaltung von Teilen
 
@@ -461,7 +461,8 @@ seines Berichts, bevor der Bericht öffentlich zugänglich gemacht wird.
 23
 24
 
-Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4261).
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 
@@ -518,14 +519,7 @@ Art. 19
 Berücksichtigung der Prüfergebnisse
 
 Die zuständige Behörde berücksichtigt die Ergebnisse der Prüfung bei ihrem Entscheid über das Gesuch im massgeblichen Verfahren.
-Art. 20
 
-Zugänglichkeit des Entscheides
-
-1 Die zuständige Behörde gibt bekannt, wo der Bericht, die Beurteilung der Umwelt-
-
-schutzfachstelle, die Ergebnisse einer allfälligen Anhörung des BAFU sowie der
-Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden können.
 25
 26
 27
@@ -534,18 +528,28 @@ Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden kö
 
 8
 
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4261).
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4261).
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 SR 172.010
 
 Umweltverträglichkeitsprüfung
 
+Art. 20
+
 814.011
 
+Zugänglichkeit des Entscheides
+
+1 Die zuständige Behörde gibt bekannt, wo der Bericht, die Beurteilung der Umwelt-
+
+schutzfachstelle, die Ergebnisse einer allfälligen Anhörung des BAFU sowie der
+Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden können.
 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das Akteneinsichtsrecht30
 2 Die Unterlagen nach Absatz 1 können während 30 Tagen eingesehen werden; vor-
 
@@ -581,8 +585,7 @@ ten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die Bewilligun
 nach Abschluss der Prüfung (Art. 18).
 3 Hat die Bewilligungsbehörde gegenüber der zuständigen Behörde eine Stellung-
 
-nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
-geändert haben.
+nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebun-
 
 30
 31
@@ -595,20 +598,26 @@ geändert haben.
 
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4261).
 SR 921.0
 SR 451
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4261).
 SR 923.0
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4261).
 SR 814.20
 
 9
 
 814.011
-Art. 2238
 
 Schutz des ökologischen Gleichgewichts
+
+den, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
+geändert haben.
+Art. 2238
 
 Koordination mit Subventionsentscheiden
 
@@ -637,9 +646,7 @@ Art. 23
 
 Änderung bisherigen Rechts
 
-Die Luftfahrtverordnung vom 14. November 197339 wird wie folgt geändert:
-Art. 37 Abs. 2 Bst. c
-Aufgehoben
+…39
 Art. 2440
 
 Übergangsbestimmung zur Änderung vom 19. September 2008
@@ -661,7 +668,7 @@ Diese Verordnung tritt am 1. Januar 1989 in Kraft.
 
 Fassung gemäss Ziff. I 12 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
-SR 748.01
+Die Änderung kann unter AS 1988 1931 konsultiert werden.
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 
@@ -703,33 +710,23 @@ die Nationalstrassen)
 Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom
 8. März 1960 über die Nationalstrassen)
 
-11.2
-
 41
 
 42
-43
-
-*) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
-des Treibstoffzollgesetzes vom
-22. März 198543)
-
-Durch das kantonale Recht zu
-bestimmen
 
 Bereinigt gemäss Art. 47 Ziff. 3 der Technischen Verordnung über Abfälle vom
-10. Dez. 1990 (SR 814.600), Art. 74 der V vom 23. Nov. 1994 über die Infrastruktur der
-Luftfahrt (SR 748.131.1), Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261), Art. 32 der V
+10. Dez. 1990 (AS 1991 169), Art. 74 der V vom 23. Nov. 1994 über die Infrastruktur der
+Luftfahrt (AS 1994 3050), Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261), Art. 32 der V
 vom 25. Sept. 1995 über das Bewilligungsverfahren für militärische Bauten und Anlagen
-[AS 1995 4784], Ziff. II 28 der V vom 25. Nov. 1998 (AS 1999 704), Anhang 5 Ziff. 1
-der Freisetzungsverordnung vom 25. Aug. 1999 (SR 814.912), Ziff. II 7 der V vom
+(AS 1995 4784), Ziff. II 28 der V vom 25. Nov. 1998 (AS 1999 704), Anhang 5 Ziff. 1
+der Freisetzungsverordnung vom 25. Aug. 1999 (AS 1999 2783), Ziff. II 7 der V vom
 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von
 Entscheidverfahren (AS 2000 703), Anhang 7 Ziff. 2 der Kernenergieverordnung vom
-10. Dez. 2004 (SR 732.11), Art. 71 Ziff. 2 der Seilbahnverordnung vom 21. Dez. 2006
-(SR 743.011), Ziff. II der V vom 19. Sept. 2008 (AS 2008 4621) und Ziff. III 1 der V vom
-13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
+10. Dez. 2004 (AS 2005 601), Art. 71 Ziff. 2 der Seilbahnverordnung vom 21. Dez. 2006
+(AS 2007 39), Ziff. II der V vom 19. Sept. 2008 (AS 2008 4621), Ziff. III 1 der V vom
+13. Mai 2009 (AS 2009 2525) und Anhang 5 Ziff. 6 der Einschliessungsverordnung vom
+9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 725.11
-SR 725.116.2
 
 11
 
@@ -742,6 +739,15 @@ Nr.
 Anlagetypa)
 
 Massgebliches Verfahren
+
+11.2
+
+*) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
+des Treibstoffzollgesetzes vom
+22. März 198543)
+
+Durch das kantonale Recht zu
+bestimmen
 
 11.3
 
@@ -784,6 +790,17 @@ und Art. 5 und 6 BG vom 20. Dez.
 195745 über die Eisenbahnen)
 
 Mehrstufige UVP
+
+43
+44
+45
+
+12
+
+SR 725.116.2
+SR 742.31
+SR 742.101
+
 1. Stufe:
 a. SBB
 Antragstellung durch den
@@ -798,22 +815,6 @@ Beschlussfassung durch den
 Bundesrat betreffend die Erteilung der Konzession (Art. 6 BG
 vom 20. Dez. 1957 über die
 Eisenbahnen)
-2. Stufe:
-Plangenehmigung durch die
-Genehmigungsbehörde46 (Art. 18
-Abs. 1 des Eisenbahngesetzes vom
-20. Dez. 1957)
-
-44
-45
-46
-
-12
-
-SR 742.31
-SR 742.101
-Die massgeblichen Verfahren für neue Eisenbahnlinien, die dem Alpentransitbeschluss
-vom 4. Okt. 1991 (SR 742.104) unterstehen, richten sich nach diesem Erlass.
 
 814.011
 
@@ -825,6 +826,11 @@ Anlagetyp
 
 Massgebliches Verfahren
 
+2. Stufe:
+Plangenehmigung durch die
+Genehmigungsbehörde46 (Art. 18
+Abs. 1 des Eisenbahngesetzes vom
+20. Dez. 1957)
 12.2
 
 Andere Anlagen, die ganz oder
@@ -843,9 +849,6 @@ mehr als 40 Millionen Franken
 oder
 – die einem in diesem Anhang
 beschriebenen Anlagetyp entsprechen
-12.3
-
-…
 
 13
 
@@ -895,8 +898,11 @@ Bundesrat
 2. Stufe:
 Detailprojektierung
 
+46
 47
 
+Die massgeblichen Verfahren für neue Eisenbahnlinien, die dem Alpentransitbeschluss
+vom 4. Okt. 1991 (SR 742.104) unterstehen, richten sich nach diesem Erlass.
 SR 747.201
 
 13
@@ -1732,24 +1738,25 @@ bestimmen
 Ortsfeste Funkanlagen58 (nur
 Sendeeinrichtungen) mit 500 kW
 oder mehr Senderleistung
-Betriebe, in denen mit gentechnisch
-veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3
-oder 4 nach der Einschliessungsverordnung vom 25. August 199959
-durchgeführt werden soll
 
 Durch das kantonale Recht zu
 bestimmen
 
 80.8
 
+Betriebe, in denen mit gentechnisch veränderten, pathogenen
+oder gebietsfremden Organismen
+eine Tätigkeit der Klasse 3 oder 4
+nach der Einschliessungsverordnung vom 9. Mai 201259 durchgeführt werden soll.
+
+Durch das kantonale Recht zu
+bestimmen
+
 57
 58
 59
 
 22
-
-Durch das kantonale Recht zu
-bestimmen
 
 SR 910.91
 Für die Begriffsbestimmung vergleiche Art. 2 der V vom 14. Juni 2002 über

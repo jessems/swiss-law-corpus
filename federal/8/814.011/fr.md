@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20090701-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à l’étude de l’impact sur l’environnement
 814.011
 
 (OEIE)
-du 19 octobre 1988 (Etat le 1er juillet 2009)
+du 19 octobre 1988 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 10a, al. 3, 10c, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -139,7 +139,8 @@ une EIE exhaustive.
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
 Phrase introduite par le ch. II 7 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars
+2000 (RO 2000 703).
 
 Etude de l’impact sur l’environnement
 
@@ -463,8 +464,7 @@ l’enquête, l’avis d’enquête doit préciser que le rapport d’impact peu
 3 Si la mise à l’enquête n’est pas prescrite, les cantons rendent le rapport accessible
 
 selon leur législation propre. L’autorité compétente de la Confédération fait savoir
-dans la Feuille fédérale ou dans tout autre organe approprié où le rapport d’impact
-peut être consulté.
+
 21
 22
 23
@@ -474,7 +474,8 @@ Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc.
 (RO 2008 4621).
 Introduit par le ch. I de l’O du 5 sept. 1995 (RO 1995 4261). Abrogé par le ch. I de l’O du
 19 sept. 2008, avec effet au 1er déc. 2008 (RO 2008 4621).
-Phrase introduite par le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
+Phrase introduite par le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
 
@@ -484,6 +485,8 @@ Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc.
 
 Protection de l’équilibre écologique
 
+dans la Feuille fédérale ou dans tout autre organe approprié où le rapport d’impact
+peut être consulté.
 4 Le rapport d’impact peut être consulté pendant 30 jours. Les dispositions spéciales
 
 régissant la procédure décisive sont réservées.
@@ -551,10 +554,10 @@ f.
 
 avis exprimés par des tierces personnes, des commissions, des organisations
 ou des autorités, pour autant qu’ils apportent des éléments utiles au déroulement de l’EIE.
-
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
 
 Etude de l’impact sur l’environnement
 
@@ -655,14 +658,7 @@ achevée (art. 18).39
 l’al. 1 a communiqué son avis à l’autorité cantonale compétente, elle doit s’y tenir,
 sauf si des éléments nouveaux viennent modifier les données sur lesquelles elle s’est
 fondée pour rendre son avis.40
-Art. 2241
 
-Coordination avec les décisions en matière de subventions
-
-1 Si l’autorité cantonale compétente constate qu’un projet ne peut probablement pas
-
-être réalisé sans une subvention de la Confédération octroyée au cas par cas, elle
-demande, avant de prendre sa décision, l’avis de l’autorité fédérale compétente en
 30
 31
 32
@@ -674,29 +670,39 @@ demande, avant de prendre sa décision, l’avis de l’autorité fédérale com
 38
 39
 40
-41
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
 RS 921.0
 RS 451
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
 RS 923.0
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
 RS 814.20
 RS 814.01
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
-Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
-Nouvelle teneur selon le ch. I 12 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4261).
 
 Etude de l’impact sur l’environnement
 
+Art. 2241
+
 814.011
 
+Coordination avec les décisions en matière de subventions
+
+1 Si l’autorité cantonale compétente constate qu’un projet ne peut probablement pas
+
+être réalisé sans une subvention de la Confédération octroyée au cas par cas, elle
+demande, avant de prendre sa décision, l’avis de l’autorité fédérale compétente en
 matière de subventions. Celle-ci consulte l’OFEV et tient compte de son point de vue
 dans son avis. L’OFEV se prononce dans un délai de trois mois.
 2 En ce qui concerne les projets soumis à l’EIE, l’autorité fédérale compétente en
@@ -721,9 +727,7 @@ Art. 23
 
 Modification du droit en vigueur
 
-L’ordonnance du 14 novembre 1973 sur la navigation aérienne42 est modifiée comme il suit:
-Art. 37, al. 2, let. c
-Abrogée
+…42
 Art. 2443
 
 Disposition transitoire concernant la modification
@@ -736,10 +740,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1989.
 
+41
+
 42
 43
 
-RS 748.01. Actuellement «O sur l’aviation».
+Nouvelle teneur selon le ch. I 12 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+La mod. peut être consultée au RO 1988 1931.
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
 
@@ -795,16 +804,16 @@ nationales)
 12
 
 Mise à jour selon l’art. 47 ch. 3 de l’O du 10 déc. 1990 sur le traitement des déchets
-(RS 814.600), l’art. 74 de l’O du 23 nov. 1994 sur l’infrastructure aéronautique
-(RS 748.131.1), le ch. I de l’O du 5 sept. 1995 (RO 1995 4261), l’art. 32 de l’O du
-25 sept. 1995 concernant les permis de construire militaires [RO 1995 4784], le ch. II 28
+(RO 1991 169), l’art. 74 de l’O du 23 nov. 1994 sur l’infrastructure aéronautique
+(RO 1994 3050), le ch. I de l’O du 5 sept. 1995 (RO 1995 4261), l’art. 32 de l’O du
+25 sept. 1995 concernant les permis de construire militaires (RO 1995 4784), le ch. II 28
 de l’O du 25 nov. 1998 (RO 1999 704), le ch. 1 de l’annexe 5 à l’O du 25 août 1999 sur
-l’utilisation confinée (RS 814.912), le ch. II 7 de l’O 2 fév. 2000 relative à la loi fédérale
-sur la coordination et la simplification des procédures de décision (RO 2000 703), le
-ch. 2 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RS 732.11),
-l’art. 71 ch. 2 de l’O du 21 déc. 2006 sur les installations à câbles (RS 743.011), le ch. II
-de l’O du 19 sept. 2008 (RO 2008 4621) et le ch. III 1 de l'O du 13 mai 2009, en vigueur
-depuis le 1er juillet 2009 (RO 2009 2525).
+l’utilisation confinée (RO 1999 2783), le ch. II 7 de l’O 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision (RO 2000 703), le
+ch. 2 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RO 2005 601),
+l’art. 71 ch. 2 de l’O du 21 déc. 2006 sur les installations à câbles (RO 2007 39), le ch. II
+de l’O du 19 sept. 2008 (RO 2008 4621) et le ch. III 1 de l'O du 13 mai 2009
+(RO 2009 2525) et le ch. 6 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée, en
+vigueur depuis le 1er juin 2012 (RO 2012 2777).
 RS 725.11
 
 814.011
@@ -1844,12 +1853,11 @@ A déterminer par le droit cantonal
 
 80.8
 
-Entreprises dans lesquelles une
-activité impliquant des organismes
-génétiquement modifiés ou pathogènes des classes 3 ou 4 au sens
-de l’ordonnance du 25 août 1999
-sur l’utilisation confinée62 doit
-être réalisée
+Entreprises dans lesquelles doit
+être réalisée une activité impliquant des organismes génétiquement modifiés, pathogènes ou
+exotiques des classes 3 ou 4 au
+sens de l’ordonnance du 9 mai
+2012 sur l’utilisation confinée62
 
 A déterminer par le droit cantonal
 
