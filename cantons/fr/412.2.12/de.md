@@ -1,86 +1,125 @@
 ---
 jurisdiction: "FR"
 number: "412.2.12"
-title: "Verordnung über die Einschreibe- und Kursgebühren für die Grundausbildung und den Vorkurs an der Pädagogischen Hochschule"
+title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/29135/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/29138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6142"
 format: "pdf"
 ---
 
 412.2.12
 Verordnung
-vom 5. März 2002
+vom 23. April 2012
 
-über die Einschreibe- und Kursgebühren für die
-Grundausbildung und den Vorkurs an der Pädagogischen
-Hochschule
-
+über die Gebühren und Beiträge von Studierenden an der
+Pädagogischen Hochschule Freiburg
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 3. Oktober 1999 über die Pädagogische
-Hochschule (PHG);
+gestützt auf das Gesetz vom 4. Oktober 1999 über die Pädagogische
+Hochschule;
 in Erwägung:
-Die Pädagogische Hochschule (PH) beginnt im Oktober 2002 mit dem
-ersten Jahrgang der Grundausbildung. Im Weiteren wurde für Personen, die
-in die PH aufgenommen werden möchten, jedoch nicht über einen
-gymnasialen Maturitätsausweis verfügen, ein Vorkurs geschaffen, der auf
-die Grundausbildung vorbereitet. Für die Zeit, in der die Ausbildung noch
-nicht auf der Liste der Studiengänge aufgenommen ist, an die gemäss der
-interkantonalen Fachhochschulvereinbarung vom 4. Juni 1998 (FHV)
-Beiträge geleistet werden, muss die finanzielle Beteiligung der
-Studierenden mit Wohnsitz in anderen Kantonen geregelt werden.
-In diesem Sinn müssen die Einschreibegebühr und die Kursgebühren für
-die Grundausbildung und den Vorkurs festgelegt werden.
-Auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
+Die Pädagogische Hochschule Freiburg (PH FR) erhebt folgende Gebühren
+und Beiträge an die Ausbildungskosten:
+– eine Einschreibegebühr, die bei der Einreichung des Gesuchs zur
+Aufnahme in die Grundausbildung an der PH FR zur Deckung der
+damit verbundenen Verwaltungskosten fällig wird;
+– eine Studiengebühr pro Semester, die von den Studierenden in der
+Grundausbildung bezahlt werden muss; die an der Universität Freiburg
+eingeschriebenen Studierenden in der Lehrerinnen- und Lehrerbildung
+für die Sekundarstufe I (LDS I) müssen diese Gebühr nicht bezahlen;
+– eine Prüfungsgebühr pro Semester für die Zwischen- und
+Schlussprüfungen; da die Mitglieder von Prüfungskommissionen
+Entschädigungen erhalten, wird eine Prüfungsgebühr erhoben, mit der
+diese Vergütungen weitestgehend gedeckt werden können;
+– eine Semestergebühr als Beitrag an die Ausbildungskosten, die
+namentlich die Kosten für spezielle Unterrichtsmittel, für
+Verbrauchsmaterial sowie für die Nutzung der Infrastruktur umfassen;
+– einen Beitrag an die tatsächlichen Kosten der Projektwochen für die
+teilnehmenden Studierenden.
+Die Gebühren sind mit den Beträgen vergleichbar, die an den übrigen
+Hochschulen des Kantons bezahlt werden müssen. Der Beitrag an die
+Projektwochen wird hingegen nur an der PH FR erhoben.
+Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-Art. 1
-1 Eine nicht rückzahlbare Einschreibegebühr wird bei der Einreichung des
-
-Gesuchs zur Aufnahme in die Grundausbildung erhoben.
-2 Die Einschreibegebühr beträgt 100 Franken.
-Art. 2
-Die Studierenden
-Semestergebühr:
-
-in
-
-der
-
-Grundausbildung
-
-bezahlen
-
-folgende
-
 1
+
+Pädagogische Hochschule, Gebühren und Beiträge – V
 
 412.2.12
-a) die Studierenden, deren Eltern ihren Wohnsitz im Kanton oder in einem
-Mitgliedkanton der Interkantonalen Fachhochschulvereinbarung (FHV)
-haben: 500 Franken;
-b) die übrigen Studierenden: 2100 Franken.
+
+Art. 1
+1 Bei der Einreichung des Gesuchs zur Aufnahme in die Grundausbildung
+
+wird eine nicht rückzahlbare Einschreibegebühr erhoben.
+
+2 Die Einschreibegebühr beträgt 100 Franken.
+
+Art. 2
+1 Die Studierenden in der Grundausbildung bezahlen pro Semester folgende
+
+Studiengebühr:
+a) 500 Franken für die Studierenden, die ihren Wohnsitz im Kanton oder
+in
+einem
+Mitgliedkanton
+der
+Interkantonalen
+Fachhochschulvereinbarung (FHV) haben;
+b) 2100 Franken für die Studierenden, die ihren Wohnsitz in einem
+anderen Kanton oder im Ausland haben.
+2 Während eines Urlaubssemesters wird die Studiengebühr auf 150 Franken
+reduziert.
+3 Die Direktion für Erziehung, Kultur und Sport kann Studierenden auf
+Gesuch hin die Studiengebühr ausnahmsweise ganz oder teilweise erlassen,
+wenn dies aufgrund ihrer finanziellen Situation gerechtfertigt ist.
+4 Die Studiengebühr kann nicht rückerstattet werden.
+
 Art. 3
-Die Studierenden im Vorkurs bezahlen folgende Jahresgebühr:
-a) die Studierenden, deren Eltern ihren Wohnsitz seit mindestens zwei
-Jahren im Kanton haben: 500 Franken;
-b) die übrigen Studierenden: 2100 Franken.
-Art. 4
-…
-Art. 5
-Die Direktion für Erziehung, Kultur und Sport kann ausnahmsweise die
-Kursgebühr in Einzelfällen und auf begründetes Gesuch hin ganz oder
-teilweise erlassen.
-Art. 6
-Die Einschreibegebühr und die Kursgebühren werden von der Verwaltung
-der PH eingezogen.
-Art. 7
+Die Prüfungsgebühr pro Semester beträgt für die an der PH FR
+eingeschriebenen Studierenden 100 Franken. Bei Wiederholung der
+Prüfungen ist diese Prüfungsgebühr erneut zu entrichten.
+
 1
 
-Diese Verordnung wird rückwirkend auf den 1. März 2002 in Kraft
-gesetzt.
-2 Für Personen, die im Vorkurs 2001/02 eingeschrieben sind, wird der
-Artikel 3 Bst. b rückwirkend auf den 1. August 2001 in Kraft gesetzt.
+Für die an der Universität Freiburg eingeschriebenen Studierenden,
+welche die LDS I absolvieren, wird pro Semester eine Prüfungsgebühr von
+20 Franken erhoben. Bei Wiederholungsprüfungen ist diese
+Prüfungsgebühr erneut zu entrichten.
 
 2
+
+3 Für das
+
+Ausstellen des Diploms wird keine Gebühr erhoben. Für das
+Ausstellen eines Zertifikatsduplikats beträgt die Gebühr 50 Franken.
+
+Art. 4
+1 Die PH FR erhebt bei allen Studierenden, die ihre Ausbildung an der PH
+
+absolvieren, eine Semestergebühr von 100 Franken als Beitrag an die
+Ausbildungskosten.
+2 Die PH FR erhebt einen Beitrag an die Kosten der Projektwochen. Dieser
+richtet sich nach den tatsächlichen Kosten, beträgt jedoch maximal 600
+Franken pro Woche und pro teilnehmende Person.
+2
+
+Pädagogische Hochschule, Gebühren und Beiträge – V
+
+412.2.12
+
+Art. 5
+1 Die PH FR erlässt Richtlinien über die Erhebung dieser Beiträge,
+namentlich im Falle eines Urlaubs oder bei einer Unterbrechung oder
+Verlängerung des Studiums.
+2 Die Gebühren und Beiträge werden von der Verwaltung der PH
+eingezogen.
+Art. 6
+Die Verordnung vom 5. März 2002 über die Einschreibe- und
+Kursgebühren für die Grundausbildung und den Vorkurs der
+Pädagogischen Hochschule (SGF 412.2.12) wird aufgehoben.
+Art. 7
+Diese Verordnung tritt am 1. Juni 2012 in Kraft.
+
+3
