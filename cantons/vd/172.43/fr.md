@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.43"
 title: "LOI sur la Caisse de pensions de l'Etat de Vaud"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/95011/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/95020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18805"
 format: "pdf"
 ---
 
-Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.06.2010 (en vigueur)
+Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.06.2012 (en vigueur)
 
 LOI
 sur la Caisse de pensions de l'Etat de Vaud
@@ -1711,7 +1711,7 @@ la Caisse et du Conseil d'administration portant sur leurs droits et leurs oblig
 2
 
 L'action est adressée au Tribunal cantonal ou au Conseil d'administration, qui la transmet immédiatement au Tribunal. Les
-dispositions de la LPP A et des assurances y relatives sont applicables.
+dispositions de la LPP Aet des assurances y relatives sont applicables.
 3
 
 Au surplus, les dispositions générales de procédure de la loi sur le Tribunal cantonal des assurances Bsont applicables.
@@ -1991,7 +1991,7 @@ SECTION II
 
 GESTION FINANCIÈRE
 
-Financement 3, 4, 5, 6
+Financement 3, 4, 5, 6, 11
 a) Degré de couverture
 1
 Le degré de couverture est défini conformément à la LPP Aet à ses dispositions d'application (art. 44 OPP2 B).
@@ -2003,7 +2003,7 @@ Le degré de couverture est calculé au 1er janvier de chaque année sur la base
 précédent.
 3
 
-Le degré de couverture minimum de la Caisse évolue conformément à l'article 144k.
+Le degré de couverture minimum de la Caisse est fixé conformément à l'article 144k.
 
 b) Taux technique
 Art. 118
@@ -2290,31 +2290,33 @@ et désignent chacun un membre supplémentaire au Conseil d'administration.
 
 Le mandat de ces deux membres expire à la même date que celui des membres en place.
 
-Dispositions transitoires de la loi du 24 novembre 2003 4, 5
+Dispositions transitoires de la loi du 24 novembre 2003 4, 5, 11
 a) Evolution du degré de couverture minimum
 1
-A l'entrée en vigueur de la loi du 24 novembre 2003, le degré de couverture minimum est de 60%.
+Jusqu'à l'entrée en vigueur des dispositions cantonales prises en application de la modification du 17 décembre 2010 de la
+loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité A, le degré de couverture minimum de la
+Caisse est fixé à 60%.
 Art. 144k
 
 2
 
-Dans un délai de 15 ans dès l'entrée en vigueur de la loi du 24 novembre 2003, le degré de couverture doit atteindre 75%.
+…
 
 3
 
-Le degré de couverture minimum augmente par paliers annuels de 1%.
+…
 
 4
 
-Lorsque le degré de couverture minimum tel que fixé à l'alinéa 3 n'est pas atteint, le degré de couverture, calculé selon
-l'article 117, doit être au moins égal aux 97% du degré de couverture minimum.
+…
+
 5
 
-Si tel n'est pas le cas, on calcule le degré de couverture moyen des trois derniers exercices qui doit être au moins égal aux
-97% du degré de couverture minimum.
+…
+
 6
 
-Si le degré de couverture n'atteint pas l'un des minima prévus aux alinéas 4 et 5, l'article 128 s'applique.
+…
 
 b) Plan complémentaire 5
 Art. 144l
@@ -2397,14 +2399,15 @@ Rachat complémentaire 7
 En dérogation à l'article 17, les assurés âgés de plus de 54 ans lors de l'entrée en vigueur de la loi du 4 octobre 2005, dans
 un délai de 12 mois, ont la possibilité d'effectuer un rachat dans les limites de l'article 16.
 Art. 144r
-Participation des pensionnés aux mesures structurelles 7
+Participation des pensionnés aux mesures structurelles 7, 11
 1
 En cas d'application de l'article 34, alinéa 4, le pourcentage de l'indexation décidé par le Conseil d'administration est
 diminué de 0,75 point.
 2
 
-La mesure prévue à l'alinéa premier s'applique jusqu'à ce que le degré de couverture de 75 % soit durablement atteint,
-mais au plus tard jusqu'à l'expiration du délai fixé à l'article 144k, alinéa 2.
+La mesure prévue à l'alinéa premier s'applique jusqu'à l'entrée en vigueur des dispositions cantonales prises en application
+de la modification du 17 décembre 2010 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et
+invalidité A.
 Art. 144s
 Garantie des prestations 7
 1
@@ -2544,7 +2547,7 @@ Tableau des modifications ( LCP )
 172.43
 
 en vigueur
-Etat au 01.06.2010
+Etat au 01.06.2012
 
 Loi sur la Caisse de pensions de l'Etat de Vaud (LCP)
 du 18.06.1984
@@ -3837,11 +3840,48 @@ Art.
 
 Alinéa(s)
 
+172.43-11
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
 
+(RA/FAO 03.04.2012)
+
+historique
+
+ev le 01.06.2012
+
+(RA/FAO 29/01.06.2012)
+
+bloc le 20.03.2012
+Actes liés
+Art.
+117
+144k
+144k
+144r
+
+Alinéa(s)
+3
+1
+2-6
+2
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Abrogation
+Modification
+
+historique
+historique
+historique
 historique
 
 Tableau des commentaires (LCP)
@@ -3875,13 +3915,13 @@ Art. 3
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
 
@@ -3910,7 +3950,7 @@ Art. 27
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 35
 
@@ -3925,7 +3965,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 Comm. B : Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
-Comm. C : Loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10)
+Comm. C : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 Comm. D : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 Comm. E : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
@@ -4025,7 +4065,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
-Comm. B : Loi du 02.12.1959 sur le Tribunal des assurances ( RSV 173.41)
+Comm. B : Loi du 02.12.1959 sur le Tribunal des assurances (RSV 173.41)
 
 Art. 95
 
@@ -4121,6 +4161,18 @@ Art. 142
 lien vers article
 
 Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud (Recueil annuel 1951, p. 260).
+
+Art. 144k
+
+lien vers article
+
+Comm. A : RO 2011 3385
+
+Art. 144r
+
+lien vers article
+
+Comm. A : RO 2011 3385
 
 Art. 145
 
