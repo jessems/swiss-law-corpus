@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20080701-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+814.012
 Ordonnance
 sur la protection contre les accidents majeurs
-
-814.012
-
 (Ordonnance sur les accidents majeurs, OPAM)
-du 27 février 1991 (Etat le 1er juillet 2008)
+du 27 février 1991 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 4, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -39,12 +37,12 @@ des graves dommages résultant d’accidents majeurs.
 2 Elle s’applique:
 
 a.4 aux entreprises dépassant les seuils quantitatifs des substances, des préparations ou des déchets spéciaux au sens de l’annexe 1.1;
-b.5 aux entreprises utilisant des micro-organismes génétiquement modifiés ou
+b.5 aux entreprises utilisant des microorganismes génétiquement modifiés ou
 pathogènes pour des activités des classes 3 ou 4 au sens de l’ordonnance du
-25 août 1999 sur l’utilisation confinée6;
+9 mai 2012 sur l’utilisation confinée6;
 c.7 aux installations ferroviaires servant au transport ou au transbordement de
-marchandises dangereuses au sens de l’ordonnance du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer (RSD)8 ou
-au sens des accords internationaux en la matière;
+marchandises dangereuses au sens de l’ordonnance du 3 décembre 1996 rela-
+
 RO 1991 748
 1
 RS 814.01
@@ -58,16 +56,14 @@ Nouvelle teneur selon le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et 
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 5
-Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation
-confinée, en vigueur depuis le 1er nov. 1999 (RS 814.912).
+Nouvelle teneur selon le ch. 7 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée,
+en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 6
 RS 814.912
 7
 Nouvelle teneur selon le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
-8
-RS 742.401.6
 
 1
 
@@ -75,6 +71,8 @@ RS 742.401.6
 
 Protection de l'équilibre écologique
 
+tive au transport des marchandises dangereuses par chemin de fer (RSD)8 ou
+au sens des accords internationaux en la matière;
 d.
 
 aux routes de grand transit au sens de l’ordonnance du 6 juin 19839 concernant les routes de grand transit, lorsqu’elles sont utilisées pour le transport
@@ -87,9 +85,9 @@ e.
 au Rhin, lorsqu’il est utilisé pour transporter ou transborder des marchandises dangereuses au sens du règlement du 29 avril 197011 pour le transport de
 matières dangereuses sur le Rhin (ADNR).
 
-3 L’autorité d’exécution est habilitée à appliquer de cas en cas la présente ordon-
+3 L’autorité d’exécution est habilitée à appliquer de cas en cas la présente ordonnan-
 
-nance aux entreprises et voies de communication suivantes si, en raison du danger
+ce aux entreprises et voies de communication suivantes si, en raison du danger
 potentiel qu’elles présentent, elles pourraient porter gravement atteinte à la population ou à l’environnement:
 a.12 les entreprises qui utilisent des substances, des préparations ou des déchets
 spéciaux;
@@ -104,6 +102,7 @@ les voies de communication en dehors des entreprises sur lesquels des matières 
 
 4 La présente ordonnance ne s’applique pas:
 
+8
 9
 10
 
@@ -127,6 +126,7 @@ l’énergie nucléaire et sur la protection contre les radiations, dans la mesu
 où leurs radiations pourraient causer des dommages à la population ou à
 l’environnement.
 
+RS 742.401.6
 [RO 1983 678. RO 1992 341 art. 7]. Actuellement «de l’O du 18 déc. 1991»
 (RS 741.272).
 [RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
@@ -138,7 +138,7 @@ Nouvelle teneur selon le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et 
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation
-confinée, en vigueur depuis le 1er nov. 1999 (RS 814.912).
+confinée, en vigueur depuis le 1er nov. 1999 (RO 1999 2783).
 RS 746.1
 
 Accidents majeurs
@@ -242,8 +242,8 @@ sur le voisinage;
 b.17 une liste indiquant les quantités maximales de substances, de préparations ou
 de déchets spéciaux présents dans l’entreprise et qui dépassent les seuils
 quantitatifs fixés à l’annexe 1.1, ainsi que les seuils quantitatifs applicables;
-c.18 l’évaluation du risque au sens de l’art. 8 de l’ordonnance du 25 août 1999
-sur l’utilisation confinée19;
+c.18 l’étude et l’évaluation du risque au sens des art. 6 et 7 de l’ordonnance du
+9 mai 2012 sur l’utilisation confinée19;
 d.
 
 les informations ayant servi de base à la conclusion éventuelle de contrats
@@ -285,8 +285,8 @@ des indications sur les mesures de sécurité;
 Nouvelle teneur selon le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
-Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation
-confinée, en vigueur depuis le 1er nov. 1999 (RS 814.912).
+Nouvelle teneur selon le ch. 7 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée,
+en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 RS 814.912
 
 Accidents majeurs
@@ -634,9 +634,10 @@ légales sur l’obligation de garder le secret sont réservées.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée,
-en vigueur depuis le 1er nov. 1999 (RS 814.912).
+en vigueur depuis le 1er nov. 1999 (RO 1999 2783).
 Nouvelle teneur selon le ch. II 8 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+coordination et la simplification des procédures de décision, en vigueur depuis le
+1er mars 2000 (RO 2000 703).
 
 9
 
@@ -655,16 +656,7 @@ Art. 24
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 19 décembre 198332 sur la prévention des accidents (OPA) est
-modifiée comme il suit:
-Art. 101, al. 2, let. e
-…
-2. L’ordonnance du 11 septembre 196833 sur les installations de transport
-par conduites est modifiée comme il suit:
-Art. 14, ch. 16
-…
-Art. 26, al. 1, ch. 9 et al 3.
-…
+…32
 Art. 25
 
 Dispositions transitoires
@@ -679,13 +671,13 @@ b.
 
 pour les installations ferroviaires servant au transit national ou international,
 telles que les chemins de fer principaux au sens de l’art. 2 de la loi fédérale
-du 20 décembre 195734 sur les chemins de fer, avant le 1er avril 1993; pour
+du 20 décembre 195733 sur les chemins de fer, avant le 1er avril 1993; pour
 les autres installations ferroviaires, avant le 1er avril 1994;
 
 c.
 
 pour les routes européennes, les autoroutes et les semi-autoroutes au sens de
-l’ordonnance du 6 juin 198335 concernant les routes de grand transit, avant le
+l’ordonnance du 6 juin 198334 concernant les routes de grand transit, avant le
 1er avril 1993; pour les autres routes de grand transit, avant le 1er avril 1994;
 
 d.
@@ -698,28 +690,6 @@ indications requises par l’art. 10, al. 1, seront communiquées à l’autorit
 d’exécution la première fois pour l’année 1991; les informations requises par
 l’art. 10, al. 2, let. a, et al. 4, let. a, seront communiquées avant le 1er octobre 1991.
 
-30
-31
-32
-33
-34
-35
-
-10
-
-RS 510.620
-Introduit par le ch. 5 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juillet 2008 (RS 510.620).
-RS 832.30. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1968 1162 1404, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 ch. 2,
-1993 879 annexe 3 ch. 15 2609, 1996 2418. RO 2000 746 art. 37]
-RS 742.101
-Actuellement «de l’O du 18 déc. 1991» (RS 741.272).
-
-Accidents majeurs
-
-814.012
-
 3 L’autorité d’exécution libère les personnes concernées de l’obligation de rensei-
 
 gner au sens des al. 1 et 2 lorsqu’elle dispose déjà des informations nécessaires.
@@ -729,16 +699,28 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1991.
 
-11
+30
+31
+32
+33
+34
+
+10
+
+RS 510.620
+Introduit par le ch. 5 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
+Les mod. peuvent être consultées au RO 2012 2777.
+RS 742.101
+Actuellement «de l’O du 18 déc. 1991» (RS 741.272).
+
+Accidents majeurs
 
 814.012
-
-Protection de l'équilibre écologique
-
 Annexe 1
 
 Champ d’application et rapport succinct
-Annexe 1.136
+Annexe 1.135
 (art. 1 et 5)
 
 Seuils quantitatifs des substances, des préparations et
@@ -769,18 +751,18 @@ ainsi établi sera le seuil quantitatif.
 
 domaine lorsqu’il établira de manière crédible que l’acquisition des données requerrait un investissement démesuré.
 
-36
-
-12
+35
 
 Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification du
 droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695) et le ch. II 2
 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets, en vigueur depuis le
 1er janv. 2006 (RS 814.610).
 
+11
+
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 22
 
@@ -789,7 +771,7 @@ Déchets spéciaux
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC) fixe les seuils quantitatifs pour les déchets spéciaux
 désignés comme tels dans la liste des déchets établie en vertu de l’art. 2 de
-l’ordonnance du 22 juin 2005 sur les mouvements de déchets37. Il prend en compte
+l’ordonnance du 22 juin 2005 sur les mouvements de déchets36. Il prend en compte
 notamment:
 a.
 
@@ -867,7 +849,11 @@ trioxyde de dinickel)
 17
 
 18
-37
+36
+
+12
+
+RS 814.610
 
 1 000
 
@@ -896,13 +882,9 @@ trioxyde de dinickel)
 
 1
 
-RS 814.610
-
-13
-
 814.012
 
-Protection de l'équilibre écologique
+Accidents majeurs
 
 N°
 
@@ -927,6 +909,8 @@ Hydrogène
 1
 2
 
+SQ (kg)2
+
 624-83-9
 
 150
@@ -940,6 +924,12 @@ Hydrogène
 1
 1 000
 5 000
+
+Numéro d’identification d’après le Chemical Abstract System
+SQ(kg) = seuil quantitatif en kg
+
+4
+41
 
 Critères de détermination des seuils quantitatifs
 Toxicité
@@ -964,26 +954,11 @@ c. Classification SDR2
 – cl. 8
 – cl. 6.1
 VG3 I
-
-14
-
-SQ (kg)2
-
-Numéro d’identification d’après le Chemical Abstract System
-SQ(kg) = seuil quantitatif en kg
-
-4
-41
-
 1
 2
 3
 
 No CAS1
-
-SQ = seuil quantitatif
-RS 741.621
-Groupe d’emballages
 
 SQ1 = 2000 kg
 
@@ -997,17 +972,17 @@ Xn
 
 Xi
 
-25 à ≤ 200
+25 à  200
 
-200 à ≤ 2000
+200 à  2000
 
-50 à ≤ 400
+50 à  400
 
-400 à ≤ 2000
+400 à  2000
 
-0,5 à ≤ 2
+0,5 à  2
 
-2 à ≤ 20
+2 à  20
 
 VG3 I, II
 VG3 II
@@ -1016,9 +991,15 @@ VG3 III
 
 VG3 III
 
+SQ = seuil quantitatif
+RS 741.621
+Groupe d’emballages
+
+13
+
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 42
 
@@ -1052,7 +1033,7 @@ E1
 E2, AF, HF, F1,
 F2, O1, O2
 F+, F, O, R10
-≤ 55
+ 55
 
 F3, F4, O3
 
@@ -1076,23 +1057,25 @@ Ecotoxicité
 Critères
 
 Valeurs pour les critères
-SQ38 = 200 kg
+SQ37 = 200 kg
 
 a. Toxicité aiguë pour
 les daphnies:
-EC5039 (mg/l)
+EC5038 (mg/l)
 après un jour
 b. Toxicité aiguë pour
-les poissons40: LC5041
+les poissons39: LC5040
 (mg/l) après deux à quatre
 jours
 
 5
 
+37
 38
 39
 40
-41
+
+14
 
 SQ = 2000 kg
 
@@ -1100,9 +1083,9 @@ SQ = 20 000 kg
 
 SQ = 200 000 kg
 
-≤ 10
+ 10
 
-≤ 10
+ 10
 
 …
 
@@ -1112,28 +1095,27 @@ Les prescriptions de la législation relative à la protection des animaux doive
 observées
 Concentration létale moyenne
 
+Accidents majeurs
+
+814.012
+
+Annexe 1.241
+
+41
+
+Abrogée par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée, avec
+effet au 1er nov. 1999 (RO 1999 2783).
+
 15
 
 814.012
 
 Protection de l'équilibre écologique
 
-Annexe 1.242
-
-42
-
-16
-
-Abrogée par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée
-(RS 814.912).
-
-Accidents majeurs
-
-814.012
 Annexe 2
 
 Mesures de sécurité générales: principes à respecter
-Annexe 2.143
+Annexe 2.142
 (art. 3)
 
 Entreprises utilisant des substances, des préparations ou des
@@ -1142,7 +1124,9 @@ Le détenteur d’une entreprise utilisant des substances, des préparations ou 
 déchets spéciaux doit, lorsqu’il prend les mesures de sécurité générales, tenir compte
 en particulier des principes ci-après. Il doit:
 
-43
+42
+
+16
 
 a.
 
@@ -1199,17 +1183,12 @@ Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la mo
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-17
+Accidents majeurs
 
 814.012
 
-Protection de l'équilibre écologique
-
 m. engager suffisamment de personnel qualifié et le former afin qu’il soit en
 mesure d’éviter, de limiter et de maîtriser les accidents majeurs;
-
-18
-
 n.
 
 réglementer l’accès à l’entreprise;
@@ -1219,17 +1198,23 @@ o.
 mettre à disposition les moyens d’intervention permettant de maîtriser un
 accident majeur et s’être entendu avec les services d’intervention.
 
-Accidents majeurs
+17
 
 814.012
-Annexe 2.244
+
+Protection de l'équilibre écologique
+
+Annexe 2.243
 (art. 3)
 
 Entreprises utilisant des microorganismes
 Le détenteur d’une entreprise qui effectue une activité impliquant des microorganismes génétiquement modifiés ou pathogènes doit:
 
+43
+
 44
-45
+
+18
 
 a.
 
@@ -1243,7 +1228,7 @@ moins dangereux;
 c.
 
 prendre les mesures de sécurité prévues à l’annexe 4 de l’ordonnance du
-25 août 1999 sur l’utilisation confinée45;
+9 mai 2012 sur l’utilisation confinée44;
 
 d.
 
@@ -1261,15 +1246,14 @@ f.
 rassembler les informations disponibles sur les méthodes et les procédés à
 risques utilisés dans l’entreprise, les évaluer et les communiquer au personnel concerné.
 
-Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation
-confinée, en vigueur depuis le 1er nov. 1999 (RS 814.912).
+Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée, en vigueur depuis le 1er nov. 1999 (RO 1999 2783). Mise à jour selon le ch. 7 de
+l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le
+1er juin 2012 (RO 2012 2777).
 RS 814.912
 
-19
+Accidents majeurs
 
 814.012
-
-Protection de l'équilibre écologique
 
 Annexe 2.3
 (art. 3)
@@ -1277,9 +1261,6 @@ Annexe 2.3
 Voies de communication
 Le détenteur d’une voie de communication doit, lorsqu’il prend les mesures de
 sécurité générales, tenir compte en particulier des principes ci-après. Il doit:
-
-20
-
 a.
 
 choisir un tracé et des normes de construction appropriés et respecter les distances de sécurité nécessaires;
@@ -1320,14 +1301,16 @@ h.
 
 établir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices périodiques.
 
+19
+
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 Annexe 3
 
 Mesures de sécurité particulières
-Annexe 3.146
+Annexe 3.145
 (art. 4)
 
 Entreprises utilisant des substances, des préparations ou
@@ -1335,7 +1318,9 @@ des déchets spéciaux
 Le détenteur d’une entreprise utilisant des substances, des préparations ou des
 déchets spéciaux doit:
 
-46
+45
+
+20
 
 a.
 
@@ -1376,21 +1361,17 @@ Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la mo
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-21
+Accidents majeurs
 
 814.012
 
-Protection de l'équilibre écologique
-
-Annexe 3.247
+Annexe 3.246
 (art. 4)
 
 Entreprises utilisant des micro-organismes
 Le détenteur d’une entreprise qui effectue une activité impliquant des microorganismes génétiquement modifiés ou pathogènes doit:
 
-47
-
-22
+46
 
 a.
 
@@ -1423,16 +1404,18 @@ informer périodiquement et de manière appropriée la population qui pourrait
 adopter.
 
 Mise à jour selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée,
-en vigueur depuis le 1er nov. 1999 (RS 814.912).
+en vigueur depuis le 1er nov. 1999 (RO 1999 2783).
+
+21
 
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 Annexe 4
 
 Etude de risque
-Annexe 4.148
+Annexe 4.147
 (art. 6)
 
 Entreprises utilisant des substances, des préparations ou
@@ -1460,7 +1443,9 @@ calculs et d’analyses détaillées, seront tenues à la disposition de l’aut
 2
 21
 
-48
+47
+
+22
 
 Données de base
 Entreprise et voisinage
@@ -1487,11 +1472,11 @@ Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la mo
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-23
-
-814.012
+Accidents majeurs
 
 22
+
+814.012
 
 Liste des substances, préparations et déchets spéciaux
 présents par unité d’investigation
@@ -1572,18 +1557,16 @@ Description des méthodes utilisées.
 Dangers potentiels
 –
 
-24
-
-Protection de l'équilibre écologique
-
 Vue d’ensemble et caractéristiques des principaux dangers potentiels.
 
-Accidents majeurs
+23
+
+814.012
 
 33
 331
 
-814.012
+Protection de l'équilibre écologique
 
 Principaux scénarios d’accidents majeurs
 Modes de libération
@@ -1638,6 +1621,8 @@ estimation du risque que constitue l’ensemble de l’entreprise.
 
 5
 
+24
+
 Récapitulation de l’étude de risque
 –
 
@@ -1655,13 +1640,11 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue l’ensemble de l’entreprise.
 
-25
+Accidents majeurs
 
 814.012
 
-Protection de l'équilibre écologique
-
-Annexe 4.249
+Annexe 4.248
 (art. 6)
 
 Entreprises utilisant des micro-organismes
@@ -1689,9 +1672,8 @@ calculs et d’analyses détaillées, seront tenues à la disposition de l’aut
 2
 21
 
-49
-
-26
+22
+48
 
 Données de base
 Entreprise et voisinage
@@ -1711,18 +1693,18 @@ noms des responsables,
 
 informations sur le voisinage avec plan de situation.
 
-Mise à jour selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée,
-en vigueur depuis le 1er nov. 1999 (RS 814.912).
-
-Accidents majeurs
-
-22
-
 Activités impliquant des microorganismes
+Mise à jour selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée,
+en vigueur depuis le 1er nov. 1999 (RO 1999 2783) et selon le ch. 7 de l’annexe 5 à l’O du
+9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+25
+
+814.012
 –
 
-Evaluation du risque au sens de l’art. 8 de l’ordonnance du 25 août 1999 sur
-l’utilisation confinée50, en particulier identité et caractéristiques des microorganismes ainsi que nature et ampleur de l’activité:
+Etude et évaluation du risque au sens des art. 6 et 7 de l’ordonnance du
+9 mai 2012 sur l’utilisation confinée49, en particulier identité et caractéristiques des microorganismes ainsi que nature et ampleur de l’activité:
 a. les organismes parentaux ou, le cas échéant, le système hôte-vecteur
 utilisé;
 b. l’origine du matériel génétique servant aux modifications et sa/ses fonction(s) prévue(s),
@@ -1765,16 +1747,18 @@ forme finale et destination des déchets inactivés.
 
 25
 
+49
 50
-51
 
-814.012
+26
+
+Protection de l'équilibre écologique
 
 Mesures de sécurité
 –
 
-Classe de l’activité au sens de l’ordonnance du 25 août 1999 sur l’utilisation
-confinée51,
+Classe de l’activité au sens de l’ordonnance du 9 mai 2012 sur l’utilisation
+confinée50,
 
 –
 
@@ -1791,12 +1775,12 @@ mesures pour limiter les effets des accidents majeurs.
 RS 814.912
 RS 814.912
 
-27
-
-814.012
+Accidents majeurs
 
 3
 31
+
+814.012
 
 Analyse
 Méthodes
@@ -1844,10 +1828,6 @@ estimation du risque que constitue l’ensemble de l’entreprise.
 
 5
 
-28
-
-Protection de l'équilibre écologique
-
 Récapitulation de l’étude de risque
 –
 
@@ -1865,9 +1845,11 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue l’ensemble de l’entreprise.
 
+27
+
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 Annexe 4.3
 (art. 6)
@@ -1916,6 +1898,8 @@ informations sur le voisinage avec plan de situation.
 
 22
 
+28
+
 Volume et structure du trafic, nature et fréquence
 des accidents
 –
@@ -1931,11 +1915,11 @@ informations sur la part de marchandises dangereuses au trafic lourd de marchand
 informations sur le taux d’accidents, les endroits les plus critiques, la nature
 et la fréquence des accidents.
 
-29
-
-814.012
+Accidents majeurs
 
 23
+
+814.012
 
 Mesures de sécurité
 –
@@ -1998,10 +1982,6 @@ description de l’ampleur des dommages possibles pour la population ou l’envi
 
 4
 
-30
-
-Protection de l'équilibre écologique
-
 Conclusions
 –
 
@@ -2011,11 +1991,15 @@ Exposé du risque, compte tenu des mesures de sécurité,
 
 estimation du risque présenté par la voie de communication.
 
-Accidents majeurs
+29
+
+814.012
 
 5
 
-814.012
+30
+
+Protection de l'équilibre écologique
 
 Récapitulation de l’étude de risque
 –
@@ -2034,11 +2018,3 @@ description des principaux scénarios d’accidents majeurs,
 –
 
 estimation du risque que constitue la voie de communication.
-
-31
-
-814.012
-
-32
-
-Protection de l'équilibre écologique

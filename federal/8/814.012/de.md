@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20080701-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.012
 
 (Störfallverordnung, StFV)
-vom 27. Februar 1991 (Stand am 1. Juli 2008)
+vom 27. Februar 1991 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes vom
@@ -37,7 +37,7 @@ gen infolge von Störfällen schützen.
 
 a.4 Betriebe, in denen die Mengenschwellen für Stoffe, Zubereitungen oder
 Sonderabfälle nach Anhang 1.1 überschritten werden;
-b.5 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Mikroorganismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung vom 25. August 19996 der Klasse 3 oder 4 zuzuordnen ist;
+b.5 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Mikroorganismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung vom 9. Mai 20126 der Klasse 3 oder 4 zuzuordnen ist;
 c.7 Eisenbahnanlagen, auf denen gefährliche Güter nach der Verordnung vom
 3. Dezember 19968 über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD) oder den entsprechenden internationalen Übereinkommen
 transportiert oder umgeschlagen werden;
@@ -54,8 +54,8 @@ Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änder
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 5
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+Fassung gemäss Anhang 5 Ziff. 7 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 6
 SR 814.912
 7
@@ -135,12 +135,12 @@ Vorschriften von Artikel 10 USG direkt anwendbar.15
 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 und Art. 6, 1999 751 Ziff. II, 2002 419 1183.
 AS 2002 4212 Art. 29 Abs. 1]. Heute: die V vom 29. Nov. 2002 (SR 741.621).
 [AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom
-29. Nov. 2001 (SR 747.224.141).
+2. März 2010 (SR 747.224.141).
 Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+in Kraft seit 1. Nov. 1999 (AS 1999 2783).
 SR 746.1
 Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
@@ -233,8 +233,7 @@ Umgebung;
 
 b.17 eine Liste der Höchstmengen der im Betrieb vorhandenen Stoffe, Zubereitungen oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen
 überschreiten, sowie die anwendbaren Mengenschwellen;
-c.18 die Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom
-25. August 199919;
+c.18 die Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 201219;
 d.
 
 die Grundlagen allfälliger Sach- und Betriebshaftpflichtversicherungsverträge;
@@ -288,8 +287,8 @@ Beurteilung des Kurzberichts, Risikoermittlung
 Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+Fassung gemäss Anhang 5 Ziff. 7 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 814.912
 
 Störfallverordnung
@@ -609,18 +608,20 @@ Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinforma
 27
 28
 29
+
 30
 31
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+in Kraft seit 1. Nov. 1999 (AS 1999 2783).
 Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 SR 510.620
 Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (SR 510.620).
+seit 1. Juli 2008 (AS 2008 2809).
 
 9
 
@@ -631,15 +632,7 @@ Schutz des ökologischen Gleichgewichts
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 19. Dezember 198332 über die Verhütung von Unfällen und
-Berufskrankheiten wird wie folgt geändert:
-Art. 101 Abs. 2 Bst. e
-…
-2. Die Rohrleitungsverordnung vom 11. September 196833 wird wie folgt geändert:
-Art. 14 Ziff. 16
-…
-Art. 26 Abs. 1 Ziff. 9 und Abs. 3
-…
+…32
 Art. 25
 
 Übergangsbestimmungen
@@ -652,12 +645,12 @@ für Betriebe bis 1. April 1993;
 
 b.
 
-für Eisenbahnanlagen, die dem inländischen und internationalen Durchgangsverkehr dienen wie Hauptbahnen nach Artikel 2 des Eisenbahngesetzes vom 20. Dezember 195734 bis 1. April 1993; für die übrigen Eisenbahnanlagen bis 1. April 1994;
+für Eisenbahnanlagen, die dem inländischen und internationalen Durchgangsverkehr dienen wie Hauptbahnen nach Artikel 2 des Eisenbahngesetzes vom 20. Dezember 195733 bis 1. April 1993; für die übrigen Eisenbahnanlagen bis 1. April 1994;
 
 c.
 
 für Europastrassen, Autobahnen und Autostrassen nach der Verordnung vom
-6. Juni 198335 über die Durchgangsstrassen bis 1. April 1993; für die übrigen Durchgangsstrassen bis 1. April 1994;
+6. Juni 198334 über die Durchgangsstrassen bis 1. April 1993; für die übrigen Durchgangsstrassen bis 1. April 1994;
 
 d.
 
@@ -679,13 +672,10 @@ Diese Verordnung tritt am 1. April 1991 in Kraft.
 32
 33
 34
-35
 
 10
 
-SR 832.30. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 Art. 24
-Ziff. 2, 1993 879 Anhang 3 Ziff. 15 2609, 1996 2418. AS 2000 746 Art. 37]
+Die Änderungen können unter AS 1991 748 konsultiert werden.
 SR 742.101
 Heute: der Durchgangsstrassenverordnung vom 18. Dez. 1991 (SR 741.272).
 
@@ -695,7 +685,7 @@ Störfallverordnung
 Anhang 1
 
 Geltungsbereich und Kurzbericht
-Anhang 1.136
+Anhang 1.135
 (Art. 1 und 5)
 
 Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle
@@ -731,15 +721,15 @@ werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverh�
 
 Sonderabfälle
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200537 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere deren:
-36
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200536 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere deren:
+35
 
-37
+36
 
 Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes
 (AS 2005 2695) und Anhang 3 Ziff. II 2 der V vom 22. Juni 2005 über den Verkehr mit
-Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+Abfällen, in Kraft seit 1. Jan. 2006 (AS 2005 4199).
 SR 814.610
 
 11
@@ -924,17 +914,17 @@ Xn
 
 Xi
 
-25 bis ≤ 200
+25 bis  200
 
-200 bis ≤ 2000
+200 bis  2000
 
-50 bis ≤ 400
+50 bis  400
 
-400 bis ≤ 2000
+400 bis  2000
 
-0,5 bis ≤ 2
+0,5 bis  2
 
-2 bis ≤ 20
+2 bis  20
 
 VG3 I, II
 VG3 II
@@ -979,7 +969,7 @@ E1
 E2, AF, HF, F1,
 F2, O1, O2
 F+, F, O, R10
-≤ 55
+ 55
 
 F3, F4, O3
 
@@ -1018,14 +1008,14 @@ für Daphnien:
 EC502 (mg/l) nach
 einem Tag
 
-≤ 10
+ 10
 
 b. akute Toxizität für
 Fische3:
 LC504 (mg/l) nach zwei
 bis vier Tagen
 
-≤ 10
+ 10
 
 1
 2
@@ -1050,13 +1040,13 @@ Mittlere letale Konzentration
 Störfallverordnung
 
 814.012
-Anhang 1.238
+Anhang 1.237
 (Art. 1 und 5)
 
-38
+37
 
-Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
-(SR 814.912).
+Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+mit Wirkung seit 1. Nov. 1999 (AS 1999 2783).
 
 15
 
@@ -1067,7 +1057,7 @@ Schutz des ökologischen Gleichgewichts
 Anhang 2
 
 Grundsätze beim Treffen allgemeiner Sicherheitsmassnahmen
-Anhang 2.139
+Anhang 2.138
 (Art. 3)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -1075,7 +1065,7 @@ Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss
 beim Treffen der allgemeinen Sicherheitsmassnahmen insbesondere die folgenden
 Grundsätze berücksichtigen; er muss:
 
-39
+38
 
 16
 
@@ -1154,15 +1144,16 @@ und sich mit den Ereignisdiensten absprechen.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.240
+Anhang 2.239
 (Art. 3)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
+39
+
 40
-41
 
 18
 
@@ -1178,7 +1169,7 @@ ersetzen;
 c.
 
 die Sicherheitsmassnahmen nach Anhang 4 der Einschliessungsverordnung
-vom 25. August 199941 ergreifen;
+vom 9. Mai 201240 ergreifen;
 
 d.
 
@@ -1194,8 +1185,9 @@ f.
 die verfügbaren Informationen über risikoreiche Verfahren und Prozesse im
 Betrieb sammeln, auswerten und an das Personal weiterleiten.
 
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
+(AS 1999 2783). Bereinigt gemäss Anhang 5 Ziff. 7 der Einschliessungsverordnung vom
+9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 814.912
 
 Störfallverordnung
@@ -1251,13 +1243,13 @@ Schutz des ökologischen Gleichgewichts
 Anhang 3
 
 Besondere Sicherheitsmassnahmen
-Anhang 3.142
+Anhang 3.141
 (Art. 4)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
 Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss:
 
-42
+41
 
 20
 
@@ -1301,14 +1293,14 @@ in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 Störfallverordnung
 
 814.012
-Anhang 3.243
+Anhang 3.242
 (Art. 4)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-43
+42
 
 a.
 
@@ -1339,7 +1331,7 @@ die Bevölkerung, die von einem Störfall betroffen sein könnte, periodisch in
 geeigneter Weise über die Einsatzplanung und das Verhalten bei einem Störfall informieren.
 
 Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+in Kraft seit 1. Nov. 1999 (AS 1999 2783).
 
 21
 
@@ -1350,7 +1342,7 @@ Schutz des ökologischen Gleichgewichts
 Anhang 4
 
 Risikoermittlung
-Anhang 4.144
+Anhang 4.143
 (Art. 6)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -1378,7 +1370,7 @@ für die Vollzugsbehörde bereitzuhalten.
 2
 21
 
-44
+43
 
 22
 
@@ -1580,7 +1572,7 @@ Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 Störfallverordnung
 
 814.012
-Anhang 4.245
+Anhang 4.244
 (Art. 6)
 
 Betriebe mit Mikroorganismen
@@ -1629,32 +1621,31 @@ Angaben zur Umgebung mit Übersichtsplan.
 Tätigkeiten mit Mikroorganismen
 –
 
+44
+
 45
-46
 
 Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
 Bewilligungen oder Plangenehmigungen,
 
-Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom
-25. August 199946, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
+Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 201245, insbesondere Identität und Eigenschaften
+der Mikroorganismen sowie Art und Umfang der Tätigkeit:
 
-Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.912).
+Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
+(AS 1999 2783) und Anhang 5 Ziff. 7 der Einschliessungsverordnung vom 9. Mai 2012,
+in Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 814.912
 
 25
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
-die verwendeten Ausgangsorganismen oder gegebenenfalls verwendetes Empfängervektorsystem,
-die Herkunft und beabsichtigte Funktion(en) des genetischen Materials,
+die verwendeten Ausgangsorganismen oder gegebenenfalls verwendetes
+Empfängervektorsystem,
+b. die Herkunft und beabsichtigte Funktion(en) des genetischen Materials,
 das für die Veränderung in Frage kommt,
 
-b.
 –
 
 Zweck der Verwendung in geschlossenen Systemen,
@@ -1707,8 +1698,7 @@ endgültige Form und Bestimmung der inaktivierten Abfälle.
 Sicherheitsmassnahmen
 –
 
-Klasse der Tätigkeit nach der Einschliessungsverordnung vom 25. August
-199947
+Klasse der Tätigkeit nach der Einschliessungsverordnung vom 9. Mai 201246
 
 –
 
@@ -1729,11 +1719,14 @@ Analyse
 Methoden
 –
 
-47
+46
 
 26
 
+Schutz des ökologischen Gleichgewichts
+
 Beschreibung der verwendeten Methoden.
+
 SR 814.912
 
 Störfallverordnung
