@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (Ordinanza sul catalogo delle varietà)"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20110601-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e da fibra nonché di barbabietole1
 916.151.6
 
 (Ordinanza sul catalogo delle varietà)
-del 7 dicembre 1998 (Stato 1° giugno 2011)
+del 7 dicembre 1998 (Stato 1° giugno 2012)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 4 capoverso 3 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -54,13 +54,16 @@ sementi possono essere commercializzate.
 
 RU 1999 429
 1
-Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000, in vigore dal 1° mar. 2000
+(RU 2000 626).
 2
 RS 916.151
 3
-Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000, in vigore dal 1° mar. 2000
+(RU 2000 626).
 4
-Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
+Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000, in vigore dal 1° mar. 2000
+(RU 2000 626).
 
 1
 
@@ -83,7 +86,8 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 2
 
-Introdotto dal n. I dell’O dell’UFAG del 19 mag. 2004 (RU 2004 2711).
+Introdotto dal n. I dell’O dell’UFAG del 19 mag. 2004, in vigore dal 1° giu. 2004
+(RU 2004 2711).
 
 916.151.6
 
@@ -184,10 +188,10 @@ Estérel
 Hiberna
 Jasmin
 Landi
-Lomerit
+Lomerit2
 Plaisant
 Bacon
-Estana
+Estana2
 Eunova
 Taiga
 
@@ -205,7 +209,7 @@ Taiga
 1997
 
 3. Segale/Secale cereale L.
-Matador
+Matador2
 Picasso
 
 2002
@@ -237,8 +241,8 @@ Forma autunnale
 41
 41
 
-Nuovo testo giusta il n. I dell’O dell’UFAG dell'11 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 2151).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 14 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2853).
 
 3
 
@@ -260,7 +264,7 @@ Arina
 Arolla
 Ataro
 Balmi
-Boval2
+Camadra
 Cambrena
 Campanin
 Campioni
@@ -270,6 +274,8 @@ Casana
 Cassia
 Cervino
 CH Camedo
+Chaumont
+Chaseral
 CH Campala
 CH Claro
 CH Combin
@@ -278,9 +284,10 @@ CH Nara
 CH Rubli
 Cimetta
 Clivio
+Corbetta
 Delloro
 Digana
-Drifter
+Drifter2
 Fiorina
 Fluela
 Forel
@@ -309,15 +316,12 @@ Pollux
 Prosa
 Rigi
 Runal
-Scaletta
-Scaro
-Segor
 
 1981
 2003
 2004
 1994
-1990
+2012
 2009
 2010
 2011
@@ -327,6 +331,8 @@ Segor
 2007
 2011
 2007
+2012
+2012
 2008
 2007
 2007
@@ -335,6 +341,7 @@ Segor
 2007
 2007
 2007
+2012
 2007
 2011
 2002
@@ -366,16 +373,11 @@ Segor
 2011
 2004
 1995
-2005
-2006
-2003
 
 Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma primaverile
-Forma autunnale
-Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma primaverile
@@ -388,10 +390,15 @@ Forma primaverile
 Forma autunnale
 Forma autunnale
 Forma primaverile
+Forma primaverile
+Forma autunnale
+Forma autunnale
+Forma primaverile
 Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma autunnale
+Forma primaverile
 Forma autunnale
 Forma primaverile
 Forma autunnale
@@ -423,9 +430,6 @@ Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma autunnale
-Forma autunnale
-Forma autunnale
-Forma autunnale
 
 41
 41
@@ -448,7 +452,10 @@ Forma autunnale
 41
 41
 41
+41
+41
 56
+41
 41
 41
 152
@@ -480,9 +487,6 @@ Forma autunnale
 41
 41
 41
-41
-56
-41
 
 4
 
@@ -500,6 +504,9 @@ Osservazioni
 Responsabile della selezione
 per la conservazione delle varietà
 
+Scaletta
+Scaro
+Segor
 Sella
 Sertori
 Siala
@@ -518,9 +525,13 @@ Titlis
 Togano
 Toronit
 Trovat
+Vully
 Wiwa
 Zinal
 
+2005
+2006
+2003
 2007
 2009
 2005
@@ -539,17 +550,10 @@ Zinal
 2004
 1996
 2008
+2012
 2005
 2003
 
-Forma primaverile
-Forma autunnale
-Forma autunnale
-Forma autunnale
-Forma primaverile
-Forma primaverile
-Forma autunnale
-Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma autunnale
@@ -557,12 +561,27 @@ Forma primaverile
 Forma autunnale
 Forma autunnale
 Forma autunnale
+Forma primaverile
+Forma primaverile
+Forma autunnale
+Forma autunnale
+Forma autunnale
+Forma autunnale
+Forma autunnale
+Forma primaverile
+Forma autunnale
+Forma autunnale
+Forma autunnale
+Forma primaverile
 Forma primaverile
 Forma primaverile
 Forma primaverile
 Forma autunnale
 Forma autunnale
 
+41
+56
+41
 41
 41
 41
@@ -574,6 +593,7 @@ Forma autunnale
 41
 41
 56
+41
 41
 41
 41
@@ -594,8 +614,8 @@ Hubel
 1990
 Lueg
 Oberkulmer Rotkorn 1948
-Ostar
 1995
+Ostar
 Ostro
 1978
 Sertel
@@ -606,6 +626,8 @@ Tauro
 2004
 Titan
 2005
+Zürcher Oberländer 2012
+Rotkorn
 
 56
 41
@@ -615,6 +637,7 @@ Titan
 41
 41
 41
+56
 56
 56
 56
@@ -622,31 +645,23 @@ Titan
 6. Triticale/X Triticosecale Wittm.
 Bedretto
 Blenio
-Brio
 Dorena
-Hybridel
-Lamberto
-Méridal
+Lamberto2
 Prader
 Sandro
 Sirius
 Timbo
-Trado
 Trado
 Trialdo
 Tridel
 
 2003
 2003
-1991
 2007
-1998
 2002
-1992
 1997
 1992
 1995
-1998
 1998
 1998
 2011
@@ -657,25 +672,17 @@ Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma autunnale
-Forma autunnale
-Forma autunnale
-Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma autunnale
-Forma autunnale
-Forma primaverile
+Forma alternativo
 Forma autunnale
 Forma autunnale
 
 41
 41
 41
-41
-41
 31
-41
-41
 41
 41
 41
@@ -716,18 +723,16 @@ G.I.
 linea
 linea
 linea
+linea
 G.G
 G.G
 G.I.
 G.I.
 G.G
-G.G
 G.I.
 G.I.
 G.I.
 G.I.
-G.I.
-G.G
 G.G
 G.G
 G.G
@@ -743,8 +748,7 @@ N
 –
 –
 –
-N
-N
+–
 N
 N
 N
@@ -755,7 +759,6 @@ N
 N
 N
 S
-N
 N
 N
 N
@@ -770,20 +773,18 @@ precoce
 –
 –
 –
+–
 semitardiva
-semiprecoce
+precoce
 semitardiva
 precoce
 tardiva
-semitardiva
-semiprecoce
 precoce
 semiprecoce
 precoce
 precoce
 semitardiva
 semiprecoce
-precoce
 precoce
 precoce
 
@@ -796,20 +797,6 @@ Banguy
 
 Birko1
 
-Cecilia
-Ceresia
-Delcampo
-Delizia
-DSP5145C1ms
-DSP5145F3ms
-DSP5145X1ms
-Eurostar1
-Fjord2
-Gavott
-Justina1
-Kuxxar1
-LG 22752
-
 2001
 1995
 2011
@@ -818,23 +805,12 @@ LG 22752
 2010
 2011
 2011
+2012
 2001
-2000
+2012
 2002
 2001
 2001
-2000
-
-Maeva
-Oldham
-Poya
-Pralinia
-PR35P12
-PR39G12
-Stuard
-Tassilo2
-Tiago
-
 2006
 2002
 2010
@@ -842,9 +818,29 @@ Tiago
 2002
 2002
 2007
-2000
 2009
 
+Cecilia
+Ceresia
+Delcampo
+Delizia
+DSP5145C1ms
+DSP5145F3ms
+DSP5145X1ms
+DSP5145Z
+Eurostar1
+Farmgold
+Gavott2
+Justina1
+Kuxxar1
+Maeva
+Oldham2
+Poya
+Pralinia
+PR35P122
+PR39G122
+Stuard
+Tiago
 *
 **
 1
@@ -863,19 +859,18 @@ G.I.:
 41
 41
 41
+41
 164
-78
+255
 78
 107
 116
-83
 41
 163
 41
 41
 107
 107
-78
 78
 41
 
@@ -887,7 +882,7 @@ Varietà la cui attitudine alla coltura principale al Nord delle Alpi è stata p
 S:
 Varietà la cui attitudine alla coltura principale al Sud delle Alpi è stata provata
 ritirata; commerciabile fino al 1° giugno 2013
-ritirata; commerciabile fino al 1° giugno 2012
+ritirata; commerciabile fino al 1° giugno 2014
 
 916.151.6
 
@@ -905,17 +900,17 @@ per la conservazione delle
 varietà
 
 1. Frumento/Triticum aestivum L.
-Valbona
 Cornera
 Quantum
 Turelli
 Toretta
+Valbona
 
-2007
 2006
 1998
 2006
 2008
+2007
 
 Forma primaverile
 Forma primaverile
@@ -933,11 +928,9 @@ Forma primaverile
 Forma primaverile
 Forma autunnale
 Forma primaverile
-Forma autunnale
-Forma primaverile
+Forma alternativo
 Forma primaverile
 
-41
 41
 41
 41
@@ -951,12 +944,10 @@ Activo
 Fangio
 Fangio
 Granador
-Granador
 Vidor
 
 1998
 1998
-2005
 2005
 2005
 2005
@@ -997,49 +988,31 @@ precoci
 semiprecoci
 semiprecoci
 semiprecoci
-semiprecoci
-semiprecoci
-semiprecoci
-semiprecoci
 
 3
-139
-141
 254
 139
 17
-141
-33
 
 Patate/Solanum tuberosum
 Agata1
-Appell2
-Artis2
 Blaue St. Galler
 Fontane1
 Naturella1
-Sempra2
-Victoria2
 
 2001
-2000
-2000
 2007
 2001
 2001
-2000
-2000
 
 1
-2
 
 ritirata; commerciabile fino al 1° giugno 2013
-ritirata; commerciabile fino al 1° giugno 2012
 
 7
 
-Nuovo testo giusta il n. I dell’O dell’UFAG dell'11 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 2151).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 14 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2853).
 
 8
 
@@ -1068,10 +1041,10 @@ per la conservazione delle varietà
 Agrostide gigante e bianca/Agrostis gigantea Roth
 –
 Coda di volpe/Alopecurus pratensis L.
-Alopex
 2006
-1988
+Alopex
 Vulpera
+1988
 
 162
 162
@@ -1089,18 +1062,18 @@ Barexcel
 Beluga
 2008
 semitardive e tardive
+2005
+semitardive e tardive
 Foly
-2005
-semitardive e tardive
-2005
-semitardive e tardive
 Greenly
+2005
+semitardive e tardive
 Prato
 1986
 semitardive e tardive
+precoci e semiprecoci
 Reda
 1976
-precoci e semiprecoci
 
 193
 162
@@ -1130,12 +1103,10 @@ Otaria
 162
 162
 
-Festuca ovina/Festuca ovina L.
-–
 8
 
-Nuovo testo giusta il n. I dell’O dell’UFAG dell'11 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 2151).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 14 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2853).
 
 9
 
@@ -1153,6 +1124,8 @@ Osservazioni
 Responsabile della selezione
 per la conservazione delle varietà
 
+Festuca ovina/Festuca ovina L.
+–
 Festuca dei prati/Festuca pratensis Hudson
 Merifest
 1993
@@ -1162,10 +1135,13 @@ Pardus
 2006
 Pradel
 1998
+Praniza
+2012
 Preval
 1993
 
 202
+162
 162
 162
 162
@@ -1185,6 +1161,7 @@ Alces
 Axis
 Caribu
 Ellire
+Elvis
 Gemini
 Lipurus
 Meribel
@@ -1200,6 +1177,7 @@ Zebu
 1990
 2005
 1985
+2012
 2000
 1995
 1995
@@ -1215,6 +1193,7 @@ Zebu
 162
 162
 162
+263
 202
 162
 202
@@ -1255,32 +1234,16 @@ Speedyl
 116
 
 Loietto inglese/Lolium perenne L.
+2001
 Acento1
-2001
-2001
 Alligator
+2001
 Arara
 2007
-1
+Arion1
 1991
-Arion
 Arolus
 2007
-Artesia
-2006
-Arvella
-2001
-Arvicola
-1996
-1
-Barmetra
-2001
-Calibra
-2001
-Cavia
-1996
-Fetione1
-2001
 
 10
 
@@ -1289,26 +1252,12 @@ tardive
 precoci
 precoci
 precoci
-precoci
-precoci
-precoci
-tardive
-tardive
-precoci
-tardive
 
 147
 162
 162
 162
 162
-162
-162
-162
-193
-192
-162
-194
 
 916.151.6
 
@@ -1324,35 +1273,67 @@ Osservazioni
 Responsabile della selezione
 per la conservazione delle varietà
 
+Artesia
+Arvella
+Arvicola
+Barmetra1
+Calibra
+Cavia
+Fetione1
 Lacerta
 Lipresso
 Premium
 Proton
 Salamandra
+Soraya
 
+2006
+2001
+1996
+2001
+2001
+1996
+2001
 1996
 2001
 2001
 2001
 2001
+2012
 
+precoci
 precoci
 precoci
 tardive
 tardive
 precoci
+tardive
+precoci
+precoci
+tardive
+tardive
+precoci
+tardive
 
+162
+162
+162
+193
+192
+162
+194
 162
 182
 21
 192
 162
+162
 
 Loglio ibrido/Lolium x boucheanum Kunth
-Antilope
 1995
-2010
+Antilope
 Daboya
+2010
 Delicial
 2000
 Dorcas
@@ -1361,8 +1342,8 @@ Ibex
 2000
 Leonis
 2005
+Marmota
 2001
-Marmota1
 Ocadia
 2010
 Palmata
@@ -1391,10 +1372,10 @@ Tirna
 21
 
 Fleolo/Phleum pratense L.
-Anjo
 2005
-1998
+Anjo
 Comer
+1998
 Moverdi
 2004
 
@@ -1419,93 +1400,46 @@ Filla
 2001
 2001
 Fraver
-OS-881
-2001
-Vanda1
-2001
 
 116
 209
 209
-210
-207
-
-Lupinella/Onobrychis viciifolia Scop.
-Perdix
-2011
-Perly
-1992
-
-162
-162
 
 11
 
 916.151.6
 
+Agricoltura
+
 Designazione
 delle varietà
 
-Agricoltura
-
 Ammissione
 
+OS-881
+Vanda1
+
+2001
+2001
+
 Osservazioni
+
+Lupinella/Onobrychis viciifolia Scop.
+Perdix
+2011
+1992
+Perly
 
 Responsabile della selezione
 per la conservazione delle varietà
 
+210
+207
+162
+162
+
 Pisello da foraggio/Pisum sativum L.
-2000
-Algarve2
-Athos2
-2000
-Badminton2
-2000
-2000
-Bison2
-Classic2
-2000
-Croquet2
-2000
-2000
-Decor2
-Faust2
-2000
-Florette2
-2000
-2000
-Inovert2
-Javlo2
-2000
-Laser2
-2000
-2000
-Lumina2
-Major2
-2000
-Marbella2
-2000
-Nitouche2
-2000
-
-214
-215
-35
-216
-21
-35
-86
-216
-86
-134
-35
-214
-21
-134
-21
-192
-
+–
 Trifoglio alessandrino/Trifolium alexandrinum L.
 Elite II
 2001
@@ -1560,19 +1494,18 @@ Corta durata, diploide
 Milvus
 1993
 Lunga durata, diploide
-2
-1970
+Monaco
+2012
 Corta durata, diploide
-Mont Calme
 Pastor
 2011
 Lunga durata, diploide
 Pavo
 2003
 Lunga durata, diploide
-Tedi
 1998
 Corta durata, tetraploide
+Tedi
 
 162
 162
@@ -1586,7 +1519,7 @@ Corta durata, tetraploide
 162
 202
 162
-196
+162
 162
 162
 193
@@ -1613,9 +1546,6 @@ grandi foglie
 grandi foglie
 Seminole
 1995
-SW VK 86022
-2000
-Foglie piccole-medie
 Vysocan
 2000
 Foglie piccole-medie
@@ -1627,8 +1557,17 @@ Foglie piccole-medie
 192
 231
 232
-139
 234
+
+Trifoglio persico/Trifolium resupinatum L.
+2001
+per 1 unico sfalcio
+Ciro1
+Lightning
+2001
+
+223
+219
 
 12
 
@@ -1643,18 +1582,8 @@ Ammissione
 
 Osservazioni
 
-Trifoglio persico/Trifolium resupinatum L.
-2001
-per 1 unico sfalcio
-Ciro1
-Lightning
-2001
-
 Responsabile della selezione
 per la conservazione delle varietà
-
-223
-219
 
 Favetta/Vicia faba L.
 –
@@ -1662,16 +1591,12 @@ Favetta/Vicia faba L.
 3. Altre specie di piante foraggere
 Navoni, navoni rutabaga/Brassica napus L. var. napobrassica (L.) Rchb.
 –
-Cavolo da foraggio/Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell +
-var. viridis L.
-Nokonova2
-2000
-78
+Cavolo da foraggio/Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa
+Thell + var. viridis L.
+–
 1
-2
 
 ritirata; commerciabile fino al 1° giugno 2013
-ritirata; commerciabile fino al 1° giugno 2012
 
 13
 
@@ -1689,7 +1614,7 @@ delle varietà
 Ammissione
 
 1. Canapa/Cannabis sativa
-Fédora 17
+Fédora 172
 
 2002
 
@@ -1708,7 +1633,7 @@ Ammissione
 Responsabile della selezione
 per la conservazione delle varietà
 
-2000
+2012
 2005
 2007
 2000
@@ -1716,62 +1641,47 @@ per la conservazione delle varietà
 2000
 2000
 2000
-2000
-2000
-2000
 2009
 2000
-2000
+2012
 2000
 2009
-2000
-2000
 2000
 2000
 2005
 
-118
 41
 41
 41
 41
 41
-118
-41
-41
-236
 41
 41
 41
 41
-118
 41
-237
+41
+41
 41
 41
 41
 41
 
 2. Soia/Glycine max.
-Amphor2
+Amandine
 Aveline
 Bagera
 Batida
 Cataline
 Ceresia
-Essor2
 Estel
 Gallec
-Maple Arrow2
-OAC Erin2
 Opaline
 Paradis
+Pollux
 Poya
-Pronto2
 Protéix
-Quito2
 Sierra
-Silvia2
 Toliman
 Vanessa
 
@@ -1789,7 +1699,7 @@ Splendor
 167
 
 4. Ravizzone/Brassica rapa L. var. silvestris (Lam.) Briggs
-Saturna2
+–
 1
 2
 
@@ -1797,15 +1707,11 @@ Saturna2
 
 14
 
-2000
-
-224
-
 ritirata; commerciabile fino al 1° giugno 2013
-ritirata; commerciabile fino al 1° giugno 2012
+ritirata; commerciabile fino al 1° giugno 2014
 
-Nuovo testo giusta il n. I dell’O dell’UFAG dell'11 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 2151).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 14 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2853).
 
 916.151.6
 
@@ -1824,26 +1730,18 @@ per la conservazione delle varietà
 
 Barbabietole da zucchero/Beta vulgaris L.
 Belinda1
-Rayo2
-Risana2
 1
-2
 
 10
 
 2001
-2000
-2000
 
 78
-121
-175
 
 ritirata; commerciabile fino al 1° giugno 2013
-Ritirata; commerciabile fino al 1° giugno 2012
 
 Introdotto dal n. II dell'O dell’UFAG del 18 feb. 2000 (RU 2000 626). Nuovo testo giusta
-il n. I dell’O dell’UFAG dell'11 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 2151).
+il n. I dell’O dell’UFAG del 14 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2853).
 
 15
 
@@ -1905,8 +1803,8 @@ GAE (Groupement Agricole Essonnois), Maisse, FR
 Germicopa S.A., Quimper Cedex, FR
 Getreidezüchtung Peter Kunz, Hombrechtikon, CH
 Groetzner Pflanzenzucht GmbH & Co KG, Hamburg, DE
-Handelsmaatschappij Van Rijn BV, AA’s-Gravenzande, NL
-Hans Schmidt, Landau, DE
+KWS Potato B.V., Emmeloord, NL
+Saatzucht Schmidt, Landau, DE
 Hilleshög-NK S.A., Saint Sauveur, FR
 Hybro GbR Saatzucht Langenbrücken, Bad Schönborn, DE
 I.G.Saatzucht GmbH & Co KG, München, DE
@@ -1957,8 +1855,8 @@ PBI, UK-Cambridge CB2 ZLQ, GB
 16
 
 Introdotto dal n. II cpv. 2 dell’O dell’UFAG del 19 mag. 2004 (RU 2004 2711). Nuovo
-testo giusta il n. I dell’O dell’UFAG dell'11 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 2151).
+testo giusta il n. I dell’O dell’UFAG del 14 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2853).
 
 O dell’UFAG sul catalogo delle varietà
 
@@ -2002,8 +1900,6 @@ Responsabile della selezione per la conservazione delle varietà
 153
 154
 155
-156
-157
 158
 159
 160
@@ -2023,6 +1919,8 @@ Responsabile della selezione per la conservazione delle varietà
 174
 175
 176
+177
+178
 
 Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
 Pflanzenzucht Saka GbR, Hamburg, DE
@@ -2060,8 +1958,6 @@ Nickerson GmbH, Lehrte-Arpke, DE
 Nordsaat Saatzucht GmbH, Granskevitz-Rügen, DE
 Probstdorfer Saatzucht GesmbH, Probstdorf, AT
 Serasem, La Chapelle d’Armentières, FR
-Saatbau Linz reg. GenmbH., Linz, AT
-Andreas Beers, Rheinau, CH
 Jürg Hädrich, Hünibach, CH
 Hybritech Europe SNC, Bron Cedex, FR
 Secobra Saatzucht GmbH, Lemgo-Horstmar, DE
@@ -2081,6 +1977,8 @@ Gödölloi Agrartudomanyi, Kompolt, HU
 Hempflax BV, Oude Pekela, NL
 Syngenta Seeds AB, Landskrona, SE
 Dairyland Seed Co, Sloughhouse, CA, US
+IG Saatzucht GmbH & Co KG, Biendorf, DE
+IG Saatzucht GmbH & Co KG, Bocksee, DE
 
 916.151.6
 
@@ -2094,8 +1992,6 @@ N.
 
 Responsabile della selezione per la conservazione delle varietà
 
-177
-178
 179
 180
 181
@@ -2142,7 +2038,6 @@ Responsabile della selezione per la conservazione delle varietà
 222
 223
 224
-225
 226
 227
 228
@@ -2151,9 +2046,10 @@ Responsabile della selezione per la conservazione delle varietà
 231
 232
 233
+234
+235
+236
 
-IG Saatzucht GmbH & Co KG, Biendorf, DE
-IG Saatzucht GmbH & Co KG, Bocksee, DE
 Advanta France, Nerac, FR
 Van der Have France S.a.r.l., Lectoure, FR
 ZNRO, PL
@@ -2200,7 +2096,6 @@ Miatello Sementi SNC, San Martino di Lupari (PD), IT
 Hazera Quality Seeds Ltd, Shikmim, IL
 Centro di Ricerca Miglioramento Genetico Piante Agrarie S.R.L., Tombolo (PD), IT
 Feldsaaten Freudenberger GmbH & Co KG, Krefeld, DE
-fenaco, Winterthur, CH
 Norddeutsche Pflanzenzucht Hans-Georg Lembke KG, Insel Poel, DE
 Przedsiebiorstwo Hodowlano-Nasienne w, Lublinie Sp. z o.o., PL
 Norddeutsche Pflanzenzucht Hans-Georg Lembke KG, Hohenlieth, DE
@@ -2209,6 +2104,9 @@ Iowa Exp. St., US
 Alabama Agricultural Experiment Station, Auburn, US
 Sacramento Valleymilling CO., Orbend, US
 Szarvas Research Institute, Szarvas, HU
+Agrogen, Troubsko, CZ
+Saatzucht M. Herz, DE
+CFIAHPD, CA
 
 18
 
@@ -2218,24 +2116,14 @@ N.
 
 Responsabile della selezione per la conservazione delle varietà
 
-234
-235
-236
 237
 238
 239
 240
 241
 242
-243
-244
 245
-246
-247
-248
-249
 251
-252
 253
 254
 255
@@ -2251,28 +2139,16 @@ Responsabile della selezione per la conservazione delle varietà
 265
 266
 267
-268
-269
 271
 
-Agrogen, Troubsko, CZ
-Saatzucht M. Herz, DE
-CFIAHPD, CA
 Asgrow Seed Co., Kalamazoo, Michigan, US
 Dekalb France C/O RAGT, Rodez Cedex 9, FR
 RAPS GbR, Grundhof, DE
 CPB Twyford Ltd., Royston, Hertfordshire, GB
 Saatzucht Bauer GmbH & Co. KG, Niedertraubling, DE
 Nordsaat Saatzuchtgesellschaft mbH, Gudow-Segrahn, DE
-fenaco Lyssach, Lyssach, CH
-fenaco Yverdon, Yverdon, CH
 Monsanto (Suisse) SA, Le Mont-sur-Lausanne, CH
-Eric Schweizer Samen AG, Thun, CH
-Otto Hauenstein Samen AG, Rafz, CH
-Roth Saatgut, Erlinsbach, CH
-SEMENA AG, Basel, CH
 Pioneer Hi-Bred (Switzerland) SA, Manno, CH
-fenaco Bern, Bern, CH
 Saaten-Ring, Friedrichswerth, DE
 St.Gallische Saatzuchtgenossenschaft, Flawil, CH
 Freiherr von Moreau Saatzucht GmbH, Alburg, DE
@@ -2288,8 +2164,6 @@ Genossenschaft Getreidesammelstelle Hüntwangen, Hüntwangen, CH
 Prof. Dr. Wilhelm Jahn-Deesbach, Giessen, DE
 Saaten-Zentrum Schöndorf, Weimar/Thür., DE
 Monsanto SAS, St. Amand Longpré, FR
-Migros-Genossenschaftsbund, Zürich, CH
-Forschungsinstitut für Biologischen Landbau FiBL, Frick, CH
 Südwestsaat GbR, Rastatt, DE
 
 916.151.6
