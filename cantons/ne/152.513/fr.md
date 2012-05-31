@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/54901/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/54902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans l'enseignement (RSten)
 
 Etat au
 er
-1 août 2011
+1 juin 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -817,7 +817,8 @@ suivants:
 
 L'autorité accorde un congé payé notamment dans les cas
 
-a) en cas de mariage de la personne concernée: 3 jours;
+a) en cas de mariage d'un titulaire de fonction publique, ou de conclusion par
+lui d'un partenariat enregistré fédéral ou cantonal: 3 jours;
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
 du premier degré: 3 jours;
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
@@ -876,9 +877,11 @@ trois mois avant la date à laquelle la personne concernée souhaite bénéficie
 du congé.
 
 13)
-14)
 
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
+er
+22) avec effet au 1 juin 2012
+14)
 Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 
 11
@@ -1167,7 +1170,6 @@ RSN 152.511.2
 15
 
 152.513
-
 REGLEMENT GENERAL D’APPLICATION DE LA LOI SUR LE
 STATUT DE LA FONCTION PUBLIQUE DANS L’ENSEIGNEMENT
 (RSTen)
