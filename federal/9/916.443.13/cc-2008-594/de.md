@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Verordnung vom 27. August 2008 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV)"
 short: "EDTpV"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20110701-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aus Drittstaaten im Luftverkehr
 916.443.13
 
 (EDTpV)
-vom 27. August 2008 (Stand am 1. Juli 2011)
+vom 27. August 2008 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -170,9 +170,10 @@ nach dieser Verordnung erforderlichen Informationen und Belege fristgerecht vorz
 
 Fluggesellschaften verpflichtet, dem Abfertigungsunternehmen die erforderlichen
 Informationen und Belege fristgerecht zur Verfügung zu stellen.
-3 Bei allen anderen Sendungen ist der Importeur oder der in seinem Namen handeln-
+3 Bei allen anderen Sendungen ist der Importeur oder der in seinem Namen han-
 
-de Spediteur verpflichtet, dem Abfertigungsunternehmen die erforderlichen Informationen und Belege fristgerecht zur Verfügung zu stellen.
+delnde Spediteur verpflichtet, dem Abfertigungsunternehmen die erforderlichen
+Informationen und Belege fristgerecht zur Verfügung zu stellen.
 Art. 7
 
 Postsendungen, die im Rahmen des Universaldienstes
@@ -310,10 +311,9 @@ Lebensmittelrechts verlangt. Das BVET veröffentlicht das Verzeichnis der zugela
 Staaten stammen, die für die entsprechende Lebensmittelkategorie über ein von der
 Europäischen Gemeinschaft genehmigtes nationales Programm zur Untersuchung
 von Rückständen in Lebensmitteln verfügen.
-3 Die
+3 Die Herkunftsbetriebe müssen den Anforderungen des schweizerischen Tierseu-
 
-Herkunftsbetriebe müssen den Anforderungen des schweizerischen Tierseuchen- und Lebensmittelrechts entsprechen.
-
+chen- und Lebensmittelrechts entsprechen.
 4 Die Herkunft der Tierprodukte und die Einhaltung der Anforderungen müssen in
 
 einer Bescheinigung nach den Bestimmungen der Europäischen Gemeinschaft
@@ -356,7 +356,7 @@ gesetzliches Produktionsverbot gilt, darf Fleisch nach Artikel 1 Absatz 1 Buchst
 10
 
 AS 2008 4869
-http://www.bvet.admin.ch/ein_ausfuhr/?lang=de
+www.bvet.admin.ch/ein_ausfuhr/?lang=de
 Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
 (AS 2009 1569).
 SR 916.51
@@ -789,14 +789,12 @@ GVDE
 1 Das gemeinsame Veterinärdokument (GVDE) ist für jede Sendung, die vom grenz-
 
 tierärztlichen Dienst kontrolliert werden muss, vollständig auszufüllen. Teil 1 ist von
-der anmeldepflichtigen Person, die weiteren Teile sind vom grenztierärztlichen
-Dienst auszufüllen. Für Sendungen nach Artikel 19 Absatz 1 muss das GVDE nicht
-ausgefüllt werden.
-2 Für Sendungen, die durch einen Importeur mit Sitz im Einfuhrgebiet eingeführt
+der anmeldepflichtigen Person elektronisch via Traces auszufüllen, die weiteren
+Teile sind vom grenztierärztlichen Dienst auszufüllen. Für Sendungen nach Artikel 19 Absatz 1 muss das GVDE nicht ausgefüllt werden.20
+2 Für Fische und Fischereierzeugnisse, die für Privatpersonen ausschliesslich zum
 
-oder in Mitgliedstaaten der Europäischen Union weiterbefördert werden und die ein
-Gewicht von mehr als 30 Kilogramm aufweisen, muss Teil 1 des GVDE elektronisch via Traces ausgefüllt werden. Für andere Sendungen kann Teil 1 des GVDE in
-Papierform vorgelegt werden.
+Eigengebrauch bestimmt sind, kann Teil 1 des GVDE in Papierform ausgefüllt
+werden, sofern das Nettogewicht der Sendung höchstens 30 kg beträgt.21
 3 Die anmeldepflichtige Person übermittelt dem grenztierärztlichen Dienst Teil 1 des
 
 GVDE vor der Ankunft der Sendung per Fax. Die Übermittlung gilt als Voranmeldung.
@@ -833,14 +831,18 @@ Art. 26
 
 Kontrolle von Wild
 
-Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200520
+Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200522
 über das Schlachten und die Fleischkontrolle im Rahmen der Selbstkontrolle und
 amtlich überwacht werden.
 
 20
+21
+22
 
 12
 
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2863).
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2863).
 SR 817.190
 
 Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
@@ -853,12 +855,12 @@ Kontrollen durch die Zollstelle
 
 1 Stellen die Zollstellen Sendungen nach den Artikeln 15 und 16 fest, die den Be-
 
-stimmungen von Anhang 4 der EDAV-Kontrollverordnung vom 16. Mai 200721
-nicht entsprechen, so ziehen sie diese Sendungen ein.22
+stimmungen von Anhang 4 der EDAV-Kontrollverordnung vom 16. Mai 200723
+nicht entsprechen, so ziehen sie diese Sendungen ein.24
 2 Das
 
 BVET organisiert die Entsorgung der eingezogenen Sendungen nach den
-Bestimmungen der VTNP23.24
+Bestimmungen der VTNP25.26
 
 Art. 28
 
@@ -904,17 +906,17 @@ Mitgliedstaaten der Europäischen Union, durch die der Transport führen sollte.
 
 päischen Union über eine für das Einfuhrgebiet bestimmte Sendung ein, so bestätigen ihr die Kontrollbehörden die Ankunft der Sendung und den Kontrollbefund.
 
-21
-22
 23
 24
+25
+26
 
 SR 916.443.106
 Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
 (AS 2009 1569).
 SR 916.441.22
 Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
-AS 2009 1569).
+(AS 2009 1569).
 
 13
 
@@ -988,18 +990,17 @@ Rückweisung
 Der grenztierärztliche Dienst verfügt die Rückweisung der Tierprodukte innerhalb
 einer von ihm festzulegenden Frist, längstens aber innerhalb von 60 Tagen, sofern
 keine Gründe des Tierseuchen-, Tierschutz- und Lebensmittelrechts dagegen sprechen.
+Art. 33
+
+Behandlung
+
+1 Der grenztierärztliche Dienst kann verfügen:
 
 14
 
 Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 
-Art. 33
-
 916.443.13
-
-Behandlung
-
-1 Der grenztierärztliche Dienst kann verfügen:
 
 a.
 
@@ -1055,23 +1056,23 @@ Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. April 200725 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr wird aufgehoben.
+Die Verordnung vom 18. April 200727 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr wird aufgehoben.
+Art. 38
 
-25
+Änderung bisherigen Rechts
+
+Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
+
+27
 
 [AS 2007 2755, 2008 2275 Ziff. II 5]
 
 15
 
 916.443.13
-Art. 38
+Art. 39
 
 Landwirtschaft
-
-Änderung bisherigen Rechts
-
-Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
-Art. 39
 
 Inkrafttreten
 
@@ -1082,9 +1083,9 @@ Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 
 916.443.13
-Anhang 126
+Anhang 128
 
-26
+28
 
 Aufgehoben durch Ziff. II der V vom 8. April 2009, mit Wirkung seit 1. Mai 2009
 (AS 2009 1569).
@@ -1099,9 +1100,9 @@ Anhang 2
 (Art. 38)
 
 Änderung bisherigen Rechts
-…27
+…29
 
-27
+29
 
 18
 

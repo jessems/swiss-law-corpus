@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Ordonnance du 27 août 2008 concernant l'importation et le transit de produits animaux par voie aérienne en provenance de pays tiers (OITPA)"
 short: "OITPA"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20110701-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation et le transit de produits animaux
 par voie aérienne en provenance de pays tiers
 (OITPA)
-du 27 août 2008 (Etat le 1er juillet 2011)
+du 27 août 2008 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -332,7 +332,7 @@ animaux est autorisée, y compris les mesures de sauvegarde à prendre;
 
 b.
 
-les certificats, et
+les certificats; et
 
 c.
 
@@ -362,8 +362,8 @@ pas une interdiction d’utiliser des hormones dans la production carnée qui so
 10
 
 RO 2008 4869
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
-Nouvelle teneur selon le ch. I de l'O du 8 avril 2009, en vigueur depuis le 1er mai 2009
+www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
+Nouvelle teneur selon le ch. I de l’O du 8 avril 2009, en vigueur depuis le 1er mai 2009
 (RO 2009 1569).
 RS 916.51
 
@@ -505,7 +505,7 @@ humaine.
 
 14
 
-RS 916.441.22. Voir actuellement l'art. 21.
+RS 916.441.22. Voir actuellement l’art. 21.
 
 7
 
@@ -647,7 +647,7 @@ conditions suivantes:
 a.
 
 s’effectuer sans transbordement et sans fractionnement dans des véhicules
-ou des conteneurs scellés par les autorités, et
+ou des conteneurs scellés par les autorités; et
 
 b.
 
@@ -745,7 +745,7 @@ s’ils restent plus de 48 heures à l’aéroport;
 
 b.
 
-s’ils sont assortis de charges visées à l’art. 8, ou
+s’ils sont assortis de charges visées à l’art. 8; ou
 
 c.
 
@@ -773,7 +773,7 @@ contrôle documentaire et à un contrôle d’identité par le Service vétérin
 
 a.
 
-si le lot est transbordé d’un avion dans un autre dans les 12 heures sans quitter l’emplacement officiel, ou
+si le lot est transbordé d’un avion dans un autre dans les 12 heures sans quitter l’emplacement officiel; ou
 
 b.
 
@@ -795,17 +795,17 @@ Agriculture
 
 DVCE
 
-1 Un document vétérinaire commun d’entrée (DVCE) doit être entièrement rempli
+1 Le document vétérinaire commun d’entrée (DVCE) doit être rempli entièrement
 
-pour chaque lot que le Service vétérinaire de frontière a à contrôler. La partie 1 du
-document doit être remplie par la personne assujettie à l’obligation de déclarer, les
-autres parties par le Service vétérinaire de frontière. Il n’y a pas besoin de remplir de
-DVCE pour les lots visés à l’art. 19, al. 1.
-2 La partie 1 du DVCE doit être remplie électroniquement dans le système Traces
+pour chaque lot qui doit être contrôlé par le Service vétérinaire de frontière. La
+partie 1 du document doit être remplie électroniquement dans le système Traces par
+la personne assujettie à l’obligation de déclarer, les autres parties, par le Service
+vétérinaire de frontière. Il ne faut pas remplir de DVCE pour les lots visés à l’art. 19,
+al. 1.20
+2 S’il s’agit de poissons ou de produits de la pêche destinés uniquement à l’usage
 
-s’il s’agit d’un lot importé par un importateur domicilié sur le territoire d’importation ou d’un lot qui poursuit sa route vers un Etat membre de l’Union européenne et
-dont le poids est supérieur à 30 kilos. Pour les autres lots, la partie 1 du DVCE peut
-être présentée sur papier.
+personnel des particuliers, la partie 1 du DVCE peut être remplie sur papier si le
+poids net du lot ne dépasse pas les 30 kg.21
 3 La personne assujettie à l’obligation de déclarer transmet la partie 1 du DVCE au
 
 Service vétérinaire de frontière par fax avant l’arrivée du lot. Cette transmission tient
@@ -819,7 +819,7 @@ fois que le contrôle vétérinaire de frontière est terminé;
 
 b.
 
-saisit les données du DVCE dans Traces, et
+saisit les données du DVCE dans Traces; et
 
 c.
 
@@ -847,12 +847,17 @@ Contrôle du gibier
 Le gibier à poil non dépouillé et les oiseaux sauvages non plumés doivent faire
 l’objet d’un autocontrôle de la part de l’entreprise de destination conformément aux
 dispositions de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux
-et le contrôle des viandes20 ainsi que d’un contrôle vétérinaire officiel.
-
+et le contrôle des viandes22 ainsi que d’un contrôle vétérinaire officiel.
 20
+21
+22
 
 12
 
+Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2863).
+Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2863).
 RS 817.190
 
 Importation et transit de produits animaux par voie aérienne en provenance
@@ -867,10 +872,10 @@ Contrôle par le bureau de douane
 1 Si les bureaux de douane constatent que les lots visés aux art. 15 et 16 ne remplis-
 
 sent pas les conditions fixées à l’annexe 4 de l’ordonnance du 16 mai 2007 sur les
-contrôles OITE21, ils les confisquent. 22
+contrôles OITE23, ils les confisquent. 24
 2 L’OVF organise l’élimination des lots confisqués en respectant les dispositions de
 
-l’OESPA23.24
+l’OESPA25.26
 Art. 28
 
 Produits animaux sous la garde du bureau de douane
@@ -884,7 +889,7 @@ conserver une copie du DVCE accompagnant le lot;
 
 b.
 
-prendre note de la date d’arrivée du lot au bureau de douane, et
+prendre note de la date d’arrivée du lot au bureau de douane; et
 
 c.
 
@@ -917,10 +922,10 @@ dû transiter.
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné au
 territoire d’importation, elles confirment l’arrivée du lot audit poste d’inspection et
 l’informent des résultats des contrôles qu’elles ont effectués.
-21
-22
 23
 24
+25
+26
 
 RS 916.443.106
 Nouvelle teneur selon le ch. I de l’O du 8 avril 2009, en vigueur depuis le 1er mai 2009
@@ -955,7 +960,7 @@ doivent être respectées dans le pays d’origine ne l’ont pas été;
 
 d.
 
-que le certificat vétérinaire ou le DVCE n’est pas conforme aux prescriptions, ou
+que le certificat vétérinaire ou le DVCE n’est pas conforme aux prescriptions; ou
 
 e.
 
@@ -1022,7 +1027,7 @@ a.
 
 un traitement ou une transformation visant à mettre les produits animaux en
 conformité avec les dispositions de la législation sur les épizooties ou les
-denrées alimentaires, ou
+denrées alimentaires; ou
 
 b.
 
@@ -1047,7 +1052,7 @@ humaine ou animale;
 b.
 
 les produits animaux séquestrés dont l’importation est interdite et qui ne
-peuvent être retournés à l’expéditeur dans le délai imparti, et
+peuvent être retournés à l’expéditeur dans le délai imparti; et
 
 c.
 
@@ -1088,7 +1093,7 @@ Agriculture
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 avril 2007 concernant l’importation et le transit de produits
-animaux par voie aérienne en provenance de pays tiers25 est abrogée.
+animaux par voie aérienne en provenance de pays tiers27 est abrogée.
 Art. 38
 
 Modification du droit en vigueur
@@ -1100,7 +1105,7 @@ Entré en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-25
+27
 
 16
 
@@ -1111,9 +1116,9 @@ de pays tiers
 
 916.443.13
 
-Annexe 126
+Annexe 128
 
-26
+28
 
 Abrogée par le ch. II de l’O du 8 avril 2009, avec effet au 1er mai 2009 (RO 2009 1569).
 
@@ -1127,10 +1132,10 @@ Annexe 2
 (art. 38)
 
 Modification du droit en vigueur
-…27
+…29
 
-27
+29
 
 18
 
-Les modifications peuvent être consultées au RO 2008 4173.
+Les mod. peuvent être consultées au RO 2008 4173.
