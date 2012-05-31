@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120401-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti dell’Ufficio federale dell’ambiente
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° aprile 2012)
+del 3 giugno 2005 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -259,8 +259,9 @@ Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di ri
 4199), dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE (2006 4889,
 2007 2267), dal n. 4 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente (RU 2008 4377), dall’art. 61 n. 1 dell’O del 27 ott. 2010 sulla protezione
-dei vegetali (RU 2010 6167), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063) e del 26
-ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 5293).
+dei vegetali (RU 2010 6167), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063), del
+26 ott. 2011 (RU 2011 5293) e dal n. 8 dell'all. 5 all'O del 9 mag. 2012 sull’impiego
+confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 451
 RS 748.0
 RS 748.01
@@ -280,8 +281,8 @@ franchi
 ordinanza del 10 settembre 200821 sull’emissione
 deliberata nell’ambiente (art. 44 cpv. 1)
 
-– ordinanza del 25 agosto 199922 sull’impiego confinato
-(art. 17 cpv. 1 e 3 nonché art. 18 cpv. 1)
+– ordinanza del 9 maggio 201222 sull’impiego confinato
+(art. 19 cpv. 1 e 2, 20 cpv. 1 nonché 21 cpv. 1)
 – ordinanza del 18 maggio 200523 sui prodotti fitosanitari
 (art. 56 cpv. 1–4)
 – ordinanza del 10 gennaio 200124 sui concimi
@@ -299,13 +300,6 @@ prodotti animali (art. 25 cpv. 3 lett. e 50 cpv. 2 lett. c)
 – legge del 21 giugno 199130 sulla pesca (art. 21 cpv. 4)
 2.
 
-Revoca di decisioni di sussidi federali
-
-2a.
-
-Atti amministrativi secondo l’ordinanza del 22 giugno
-200531 sul traffico di rifiuti
-
 21
 22
 23
@@ -320,7 +314,8 @@ Atti amministrativi secondo l’ordinanza del 22 giugno
 
 29
 30
-31
+
+Revoca di decisioni di sussidi federali
 
 500
 
@@ -345,7 +340,6 @@ art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1
 18 apr. 2007 (RS 916.443.10)
 RS 921.0
 RS 923.0
-RS 814.610
 
 5
 
@@ -355,6 +349,10 @@ Protezione dell’equilibrio ecologico
 
 franchi
 
+2a.
+
+Atti amministrativi secondo l’ordinanza del 22 giugno
+200531 sul traffico di rifiuti
 a. autorizzazione per l’esportazione di rifiuti
 
 350–2 500
@@ -436,15 +434,7 @@ Autorizzazione per l’introduzione di pesci e gamberi non
 indigeni secondo l’ordinanza del 24 novembre 199335
 relativa alla legge federale sulla pesca
 
-500
-
-Sedute di informazione e di perfezionamento, per persona e
-per giorno
-
-200
-
-7.
-
+31
 32
 33
 34
@@ -452,16 +442,24 @@ per giorno
 
 6
 
+RS 814.610
 RS 916.20
 RS 921.01
 RS 922.01
 RS 923.01
+
+500
 
 814.014
 
 Emolumenti dell’UFAM
 
 franchi
+
+7.
+
+Sedute di informazione e di perfezionamento, per persona e
+per giorno
 
 8.
 
@@ -512,6 +510,8 @@ tabelle NADUF
 – registrazioni limnigrafiche, delle
 temperature o NADUF
 
+200
+
 540
 24
 140
@@ -544,10 +544,8 @@ Invio di dati idrologici su supporti informatici o in forma
 grafica
 Emolumento di base per ordinazione
 Supplemento per stazione, parametro di misura e anno
-– per medie giornaliere, mensili o valori estremi
 
 100
-1
 
 RS 814.20
 RS 721.100
@@ -561,6 +559,7 @@ Protezione dell’equilibrio ecologico
 
 franchi
 
+– per medie giornaliere, mensili o valori estremi
 Supplemento per stazione, parametro di misura e mese
 – per medie orarie o idrogrammi
 Supplemento per statistiche dei valori estremi secondo la
@@ -603,6 +602,8 @@ Supplemento per giorno
 – rimorchio per taratura
 
 8
+
+1
 
 1
 15
