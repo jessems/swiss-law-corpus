@@ -3,181 +3,151 @@ jurisdiction: "BL"
 number: "144.28"
 title: "Verordnung über das Parkieren auf Staatsareal"
 lang: "de"
-version: "1996-08-01"
-source: "https://www.lexfind.ch/tolv/12598/de"
+version: "2012-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.28/versions/1981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3129"
-format: "pdf"
+format: "lexwork"
 ---
 
 144.28
 
-1
+Verordnung<br>über das Parkieren auf Staatsareal
 
-Verordnung
-über das Parkieren auf Staatsareal
+Vom 14.02.2012 (Stand 01.06.2012)
 
-144.28
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-2
-a. für einen gedeckten Parkplatz
-b. für einen ungedeckten Parkplatz
-c. für die sporadische Benützung
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
-Fr.
-Fr.
-Fr.
+beschliesst:
 
-60.–
-30.–
-2.50
+# 1 Allgemeines
 
-pro Monat,
-pro Monat,
-pro halber Tag.
+###### § 1 Geltungsbereich
 
-2
+<sup>1</sup> Diese Verordnung gilt für alle zugänglichen Parkplätze für Motorfahrzeuge (Autos) auf Grundstücken, die dem Kanton gehören oder von ihm gemietet werden, vorbehältlich der selbständigen öffentlich-rechtlichen Institutionen.
 
-Vom 10. November 1992
+###### § 2 Grundsatz
 
-GS 31.144
+<sup>1</sup> Für das Parkieren von Motorfahrzeugen auf Staatsareal werden sowohl von Drittpersonen als auch von Mitarbeiterinnen und Mitarbeitern des Kantons in der Regel Gebühren erhoben.
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst
-A.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf einen Parkplatz.
 
-Allgem eines
+# 2 Parkierungsregelung für Drittpersonen
 
-§1
-Geltungsbereich
-Diese Verordnung gilt für alle Parkplätze für Motorwagen (Autos) auf Grundstücken, die dem Kanton gehören oder von ihm gemietet werden.
-§2
-Grundsätze
-Für das Parkieren von Autos auf Staatsareal werden sowohl von Privaten als
-auch von den Mitarbeiterinnen und Mitarbeitern des Kantons Gebühren erhoben.
-2
-Niemand hat einen Anspruch auf die Zuteilung eines Parkplatzes.
+###### § 3 Gebühren
 
-1
+<sup>1</sup> Wer als Drittperson einen Parkplatz auf Staatsareal benutzt, hat dafür in der Regel eine Parkgebühr zu entrichten. Die Höhe und Strukturierung der Gebühr richtet sich nach den Örtlichkeiten, wird vom Hochbauamt festgelegt und beträgt für Kurzparkierung zwischen CHF 1 und CHF 2 pro Stunde. Bei Missbrauch wird eine Nachgebühr erhoben.
 
-B.
+# 3 Parkierungsregelung für MitarbeiterInnen des Kantons
 
-Parkierungsregelung für Autos von Privatpersonen
+###### § 4 Ordentliche Bedingungen
 
-§ 31
-Wer als Privatperson einen Parkplatz auf Staatsareal benutzt, hat dafür eine
-Gebühr von 1 Fr. pro Stunde zu bezahlen.
-2
-Angehörige bzw. Betreuer von kranken Kindern, Schwerstkranken und Langzeitpatienten können gegen eine Pauschal-Gebühr Dauerparkierkarten beziehen.
-3
-Das Nähere regelt die Bau- und Umweltschutzdirektion.
+<sup>1</sup> Wer als Mitarbeiterin oder Mitarbeiter des Kantons dauernd für sein Motorfahrzeug einen Parkplatz auf Staatsareal benutzt, hat dafür – unabhängig des Beschäftigungsgrades – folgende Gebühr zu entrichten:
 
-1
+- a. für einen gedeckten Parkplatz
+- b. für einen ungedeckten Parkplatz
 
-C.
+<sup>2</sup> Lehrerinnen und Lehrer der kantonalen Schulen bezahlen – unabhängig des Beschäftigungsgrades – pauschal eine Parkgebühr von CHF 50 pro Monat inkl. MWST. Die Parkierberechtigung ist auf allen Parkplätzen der kantonalen Schulen gültig, an denen die Lehrperson unterrichtet.[^2]
 
-Parkierungsregelung für Autos von Mitarbeiterinnen und
-Mitarbeitern des Kantons
+<sup>3</sup> Wer für seinen Arbeitsweg – unter Verwendung des öffentlichen Verkehrsmittels – insgesamt weniger als 30 Minuten benötigt, erhält keinen Parkplatz zugeteilt. Ausgenommen von dieser Einschränkung sind Mitarbeiterinnen und Mitarbeiter, die:
 
-§4
-Ordentliche Bedingungen
-1
-Wer als Mitarbeiterin oder Mitarbeiter des Kantons einen Tages-Parkplatz auf
-Staatsareal benutzt, bezahlt dafür folgende Gebühr:
-1
+- a. Schicht-, Nacht- oder Wochenendarbeit leisten,
+- b. aus gesundheitlichen Gründen auf die Benützung des Motorfahrzeuges angewiesen sind,
+- c. ihr privates Motorfahrzeug regelmässig für Dienstfahrten zur Verfügung stellen (vgl. § 6),
+- d. durch den Fahrplan des öffentlichen Verkehrs in unzumutbarer Weise eingeschränkt würden.
 
-Fassung vom 18. Juni 1996 (GS 32.468), in Kraft seit 1. August 1996.
+<sup>4</sup> Wer als Mitarbeiterin oder Mitarbeiter des Kantons auf Staatsareal ausserhalb seines bewilligten Parkareals zu Geschäftszwecken parkiert, hat die entsprechende Gebühr zu entrichten und kann diese über die Spesenabrechnung zurückfordern.
 
-57 - 1.9.1996
+###### § 5 Gültigkeit der Parkierberechtigung
 
-Wer für seinen Arbeitsweg – unter Verwendung des öffentlichen Verkehrsmittels
-– insgesamt weniger als 20 Minuten benötigt, erhält keinen Tages-Parkplatz
-zugeteilt. Ausgenommen von dieser Einschränkung sind Mitarbeiterinnen und
-Mitarbeiter, die:
-a. Schicht-, Nacht- oder Wochenendarbeit leisten,
-b. aus gesundheitlichen Gründen auf die Benützung des Privatautos angewiesen sind oder
-c. in einer Fahrgemeinschaft (Car-Pool) zum Arbeitsplatz kommen.
+<sup>1</sup> Die Parkierberechtigung gilt nur während der Arbeitszeit, ist persönlich und nicht übertragbar.
 
-3
+<sup>2</sup> Bei Ferien und arbeitsfreien Tagen gilt die Berechtigung nicht. Bei Missbrauch der Parkierberechtigung wird eine Nachgebühr erhoben.
 
-Wer keinen Tages-Parkplatz benützt, kann sein Auto sporadisch an einzelnen
-Halbtagen nach Absatz 1 Buchstabe c parkieren.
-§5
-Vorzugs-Bedingungen
-Wer sein privates Auto regelmässig für Dienstfahrten zur Verfügung stellt oder
-wer ein Solarfahrzeug benutzt, geniesst bei der Parkplatzzuteilung Priorität und
-bezahlt folgende Gebühr:
-a. für einen gedeckten Parkplatz
-30 Fr. pro Monat
-b. für einen ungedeckten Parkplatz
-15 Fr. pro Monat
+<sup>3</sup> Bei wiederholtem Missbrauch kann der Mietvertrag über die Parkierberechtigung gekündigt werden, bei grobem Missbrauch fristlos.
 
-1
+###### § 6 Vorzugsbedingungen
 
-2
-Die reduzierten Gebühren gelten auch für Personen, deren Arbeitsplatz durch
-den öffentlichen Verkehr ungenügend erschlossen ist.1
-3
-Keine Gebühr dagegen haben Personen zu entrichten, deren Arbeitsplatz durch
-den öffentlichen Verkehr nicht erschlossen ist.2
-4
-Das Nähere regelt die Bau- und Umweltschutzdirektion.3
+<sup>1</sup> Wer sein privates Motorfahrzeug regelmässig für Dienstfahrten zur Verfügung stellt, hat bei der Parkplatzzuteilung Priorität und hat dafür folgende reduzierte Gebühr zu entrichten:
 
-§6
-Zuschlag auf fest zugeteilte, reservierte Parkplätze
-Auf Parkplätzen, die der Benützerin oder dem Benützer fest zugeteilt sind, wird
-ein Zuschlag zur ordentlichen Gebühr von Fr. 10.– pro Monat erhoben.
-D.
+- a. für einen gedeckten Parkplatz
+- b. für einen ungedeckten Parkplatz
 
-Parkierungsregelung für Autos von Mitgliedern des Landrates
+<sup>2</sup> Eine regelmässige Zurverfügungstellung liegt vor, wenn das private Motorfahrzeug durchschnittlich mindestens einmal wöchentlich für eine Dienstfahrt zur Verfügung gestellt wird.
 
-§7
-Die Mitglieder des Landrates entrichten für das Parkieren ihres Autos im Parking
-Gutsmatte eine Pauschalgebühr von Fr. 60.– pro Semester.
-E.
-1
-2
-3
+###### § 7 Zuschlag auf fest zugeteilte, reservierte Parkplätze
 
-Vollzug
-Fassung vom 28. März 1995 (GS 32.150), in Kraft seit 1. April 1995.
-Ergänzung vom 28. März 1995 (GS 32.150), in Kraft seit 1. April 1995.
-Ergänzung vom 28. März 1995 (GS 32.150), in Kraft seit 1. April 1995.
+<sup>1</sup> Auf Parkplätzen, die der Mitarbeiterin oder dem Mitarbeiter fest zugeteilt sind, wird ein Zuschlag zur ordentlichen Gebühr von CHF 20 pro Monat inkl. MwSt. erhoben.
 
-144.28
+# 4 Parkierungsregelung für die Mitglieder des Landrates und für nebenamtliche Richterinnen und Richter
 
-3
+###### § 8 Landrätinnen und Landräte
 
-§8
-Zuteilung und Bemessung der Gebühren
-1
-Über die Zuteilung von Parkplätzen und die zu bezahlenden Gebühren entscheiden das Hochbauamt, das Amt für Liegenschaftsverkehr bzw. die Spitäler.
-2
-Wer eine Ausnahme nach § 4 Absatz 2 oder eine Vorzugs-Bedingung nach § 5
-geltend macht, braucht dazu eine schriftliche Bestätigung der Dienststellenleiterin
-oder des Dienststellenleiters.
-§9
-Einrichtungen zur Erhebung von Gebühren
-Das Hochbauamt bzw. die Spitäler sorgen dafür, dass überall dort, wo Parkplätze
-sporadisch von Mitarbeiterinnen und Mitarbeitern oder von privaten Personen benutzt werden, Einrichtungen zur Erhebung von Gebühren (Parkuhren) errichtet
-werden.
-§ 10
+<sup>1</sup> Die Landrätinnen und Landräte entrichten für das Parkieren ihres Motorfahrzeuges im Parking Gutsmatte eine Pauschalgebühr von CHF 100 pro Semester inkl. MWST.
 
-Erhebung von Gebühren bei Mitarbeiterinnen und Mitarbeitern
-des Kantons
-Die Gebühren für Tagesparkplätze werden vom Lohn abgezogen.
-F.
+<sup>2</sup> Ausserhalb der Landrats- und Kommissionssitzungen ist die Parkierberechtigung nicht gültig.
 
-Schlussbestimmungen
+###### § 9 Nebenamtliche Richterinnen und Richter
 
-§ 11
-Aufhebung bisherigen Rechts
-Das Reglement vom 7. Juni 19661 über die Benützung der Autoeinstellhalle auf
-der Gutsmatte in Liestal wird aufgehoben.
-§ 12
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1993 in Kraft.
+<sup>1</sup> Die nebenamtlichen Richterinnen und Richter entrichten für das Parkieren ihres Motorfahrzeuges auf dem Parkplatz des Gerichtes Liestal und im Parking Gutsmatte eine Pauschalgebühr von CHF 100 pro Semester inkl. MwSt.
 
-1
+<sup>2</sup> Ausserhalb von Gerichtssitzungen ist die Parkierberechtigung nicht gültig.
 
-RRB Nr. 1759 vom 7. Juni 1966.
+# 5 Vollzug
 
-57 - 1.9.1996
+###### § 10 Kein Anspruch auf Parkierberechtigung
+
+<sup>1</sup> Wer die Voraussetzungen für eine Parkierberechtigung erfüllt, erlangt dadurch keinen Anspruch auf Zuteilung eines Parkplatzes.
+
+<sup>2</sup> Die Zahl der Zuteilungen richtet sich nach Massgabe der jeweils verfügbaren lokalen Parkplätze.
+
+###### § 11 Zuteilung und Bemessung der Gebühren
+
+<sup>1</sup> Über die Zuteilung von Parkplätzen und die zu bezahlenden Gebühren entscheidet das Hochbauamt oder eine damit beauftragte Dienststelle des Kantons.
+
+<sup>2</sup> Wer eine Ausnahme nach § 4 Absatz 4 oder eine Vorzugsbedingung nach § 6 dieser Verordnung geltend macht, braucht dazu eine schriftliche Bestätigung der Dienststellenleiterin oder des Dienststellenleiters. Zur Überprüfung der Zurverfügungstellung werden vom Hochbauamt Stichproben durchgeführt.
+
+<sup>3</sup> Voraussetzung für die Parkierberechtigung nach § 4 und § 7 dieser Verordnung ist der Abschluss eines Mietvertrages mit dem Hochbauamt.
+
+<sup>4</sup> Das parkierberechtigte Fahrzeug ist mit einer gut sichtbaren, vom Hochbauamt herausgegebenen Parkiervignette zu versehen.
+
+<sup>5</sup> Die Gebühren für die zugeteilten Parkplätze werden vom Lohn abgezogen.
+
+<sup>6</sup> Die Berechtigung zum Parkieren erlischt bei Kündigung des Mietvertrages zur Parkierberechtigung, bei Beendigung des Mandats oder des Arbeitsverhältnisses.
+
+###### § 12 Einrichtungen zur Erhebung von Gebühren
+
+<sup>1</sup> Das Hochbauamt sorgt dafür, dass überall dort, wo Parkplätze sporadisch von Mitarbeiterinnen und Mitarbeitern oder von Drittpersonen benutzt werden, Einrichtungen (z.B. Parkuhren, Schranken) zur Erhebung von Gebühren errichtet werden.
+
+# 6 Schlussbestimmungen
+
+###### § 13 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 10. November 1992[^3] über das Parkieren auf Staatsareal wird aufgehoben.
+
+<sup>2</sup> Die mit der bisherigen Verordnung ausgegebenen Parkiervignetten verlieren per 1. Juni 2012 ihre Gültigkeit.
+
+###### § 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt vorbehältlich § 4 Absatz 2 dieser Verordnung am 1. Juni 2012 in Kraft.
+
+<sup>2</sup> § 4 Absatz 2 dieser Verordnung tritt am 1. August 2012 in Kraft.
+
+GS 37.0825
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 14.02.2012 | 01.06.2012 | Erlass | Erstfassung | GS 37.0825 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 14.02.2012 | 01.06.2012 | Erstfassung | GS 37.0825 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: In Kraft seit 1. August 2012.
+[^3]: GS 31.144, SGS 144.28
