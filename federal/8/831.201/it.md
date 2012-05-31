@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20120301-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sull’assicurazione per l’invalidità
 (OAI)1
-del 17 gennaio 1961 (Stato 1° marzo 2012)
+del 17 gennaio 1961 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale del
@@ -281,7 +281,6 @@ paralisi trasversale del midollo spinale, la poliomielite, tale momento è riten
 
 vedimenti fisioterapeutici nell’ambito dei provvedimenti sanitari secondo il capoverso 1, il diritto a detti provvedimenti sussiste fin tanto che con essi la capacità funzionale, da cui dipende la capacità di guadagno o la capacità di svolgere mansioni
 consuete, può essere migliorata.18
-
 11
 12
 13
@@ -299,7 +298,8 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 Originaria lett. A. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5155).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3859).
 Nuovo testo del per. 2 giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
@@ -500,9 +500,7 @@ protetto.
 
 siderate rilevanti se la differenza, cagionata dall’invalidità, tra le predette spese e
 quelle che l’assicurato dovrebbe sostenere, se non fosse invalido, per una formazione analoga, supera l’importo annuo di franchi 400.30
-3 Il calcolo delle spese suppletive viene effettuato confrontando le spese inerenti alla
 
-formazione dell’invalido con quelle che una persona sana dovrebbe probabilmente
 27
 28
 29
@@ -511,8 +509,10 @@ formazione dell’invalido con quelle che una persona sana dovrebbe probabilment
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 Introdotto dal n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1980 (RU 1980 1972).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1980, in vigore dal 1° gen. 1981
+(RU 1980 1972).
 
 7
 
@@ -520,6 +520,9 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1980 (RU 1980 1972).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+3 Il calcolo delle spese suppletive viene effettuato confrontando le spese inerenti alla
+
+formazione dell’invalido con quelle che una persona sana dovrebbe probabilmente
 assumere al fine di raggiungere lo stesso scopo. Se l’assicurato aveva già iniziato la
 sua formazione professionale prima di essere invalido oppure se, non essendo invalido, avesse ricevuto una formazione evidentemente meno costosa, le spese necessarie a quella formazione servono di base comparativa per il calcolo delle spese suppletive causate dall’invalidità.31
 4 Entrano nell’ambito delle spese sopportate dall’assicurazione, nei limiti previsti al
@@ -782,12 +785,12 @@ d.55 i sussidi di ammortamento ad assicurati che hanno acquistato a proprio cari
 54
 55
 
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
 Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto
 dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004
-(RU 2003 3859).
+Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
 (RU 1976 2650).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
@@ -863,7 +866,7 @@ del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
 Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6491). Nuovo testo giusta il n. I dell'O
 del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
 Introdotto dal n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-Abrogati dal n. I dell’O del 19 nov. 1976 (RU 1976 2650).
+Abrogati dal n. I dell’O del 19 nov. 1976, con effetto dal 1° gen. 1977 (RU 1976 2650).
 
 831.201
 
@@ -1483,7 +1486,7 @@ considerate esigenze minime dell’assicurazione ai sensi dell’articolo 26bis 
 Abrogato dal n. I dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I
 dell’O del 4 dic. 2000 (RU 2001 89).
-Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 89).
+Introdotto dal n. I dell’O del 4 dic. 2000, in vigore dal 1° gen. 2001 (RU 2001 89).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3859).
 Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
@@ -1558,7 +1561,7 @@ Introdotta dal n. I dell’O del 1° lug. 1987, in vigore dal 1° gen. 1988 (RU 
 RS 834.1
 Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
 (RU 1976 2650).
-Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 60).
+Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 60).
 
 831.201
 
@@ -1673,7 +1676,7 @@ Art. 29quater 135
 24
 
 Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-Abrogato dal n. I dell’O del 12 set. 1984 (RU 1984 1186).
+Abrogato dal n. I dell’O del 12 set. 1984, con effetto dal 1° nov. 1984 (RU 1984 1186).
 Introdotto dal n. II 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
 Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del
 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
@@ -1683,8 +1686,8 @@ Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta
 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 Originario art. 29. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5155).
-Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell'O del 16
-nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell'O del
+16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 
 831.201
 
@@ -1896,10 +1899,9 @@ Abrogato dal n. I dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 201
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-3 Il soggiorno in una famiglia d’accoglienza è assimilato a un soggiorno in un isti-
+3 ... 159
 
-tuto.
-Art. 37159
+Art. 37160
 
 Valutazione della grande invalidità
 
@@ -1957,9 +1959,11 @@ della realtà quotidiana ai sensi dell’articolo 38.
 invalido della stessa età.
 
 159
+160
 
 28
 
+Abrogato dal n. I dell'O del 18 apr. 2012, con effetto dal 1° giu. 2012 (RU 2012 2403).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3859).
 
@@ -1967,8 +1971,8 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 
 OAI
 
-…160
-Art. 38161
+…161
+Art. 38162
 
 Accompagnamento nell’organizzazione della realtà quotidiana
 
@@ -1999,9 +2003,9 @@ considerato unicamente l’accompagnamento nell’organizzazione della realtà
 quotidiana che è regolare e necessario in relazione con le situazioni menzionate nel
 capoverso 1. Fra queste non rientrano in particolare le attività di rappresentanza e di
 amministrazione nel quadro delle misure di tutela conformemente agli articoli 398–
-419 del Codice civile162.
+419 del Codice civile163.
 
-Art. 39163
+Art. 39164
 
 Supplemento per cure intensive
 
@@ -2017,14 +2021,14 @@ ausiliario, nonché alle misure pedagogico-terapeutiche.
 supplementare permanente, quest’ultima può essere conteggiata come due ore di
 assistenza. Una sorveglianza particolarmente intensiva necessaria a causa dell’invalidità può essere conteggiata come quattro ore di assistenza.
 
-160
+161
 
 Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Abrogato dal n. I
-dell’O dell’11 set. 2002 (RU 2002 3721).
-161 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
+dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+162 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3859).
-162 RS 210
-163 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
+163 RS 210
+164 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3859).
 
 29
@@ -2033,7 +2037,7 @@ dell’O dell’11 set. 2002 (RU 2002 3721).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-E.164 Il contributo per l’assistenza
+E.165 Il contributo per l’assistenza
 Art. 39a
 
 Assicurati minorenni
@@ -2085,7 +2089,7 @@ Ambiti di assistenza
 
 Può essere riconosciuto un bisogno di aiuto negli ambiti seguenti:
 
-164
+165
 
 30
 
@@ -2200,7 +2204,7 @@ ammonta a 86.70 franchi per notte.
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 4 Per l’adeguamento degli importi di cui ai capoversi 1–3 all’evoluzione dei prezzi e
-dei salari è applicabile per analogia l’articolo 33ter LAVS165.
+dei salari è applicabile per analogia l’articolo 33ter LAVS166.
 
 Art. 39g
 
@@ -2228,7 +2232,7 @@ Impedimento al lavoro
 1 Se l’assistente è impedito senza sua colpa di lavorare, per motivi inerenti alla sua
 
 persona, il contributo per l’assistenza continua a essere versato per la durata del
-diritto al salario secondo l’articolo 324a del Codice delle obbligazioni166, ma al
+diritto al salario secondo l’articolo 324a del Codice delle obbligazioni167, ma al
 massimo per tre mesi; le prestazioni assicurative versate per compensare le conseguenze economiche di tale impedimento al lavoro sono dedotte.
 2 Se l’assistente è impedito di lavorare per motivi inerenti alla persona dell’assicu-
 
@@ -2253,8 +2257,8 @@ importo che supera di oltre il 50 per cento l’importo mensile del contributo p
 l’assistenza. I limiti massimi di ore mensili di cui all’articolo 39e capoverso 2 non
 possono essere superati.
 
-165
 166
+167
 
 32
 
@@ -2279,33 +2283,34 @@ contributo massimo per prestazioni di consulenza e sostegno ammonta a
 75 franchi all’ora. L’importo totale massimo pagato dall’assicurazione è di 1500
 franchi.
 
-F.167 Rapporto con l’assicurazione contro gli infortuni e
-l’assicurazione militare168
-Art. 39k 169
+F.168 Rapporto con l’assicurazione contro gli infortuni e
+l’assicurazione militare169
+Art. 39k 170
 1 Se l’assicurato ha diritto a un assegno per grandi invalidi dell’AI e può in seguito
 pretendere un assegno per grandi invalidi dell’assicurazione contro gli infortuni, la
 cassa di compensazione versa l’assegno per grandi invalidi dell’AI all’assicuratore
-contro gli infortuni tenuto a prestazioni. Gli assegni per grandi invalidi per gli assicurati minorenni sono versati dall’Ufficio centrale di compensazione.170
+contro gli infortuni tenuto a prestazioni. Gli assegni per grandi invalidi per gli assicurati minorenni sono versati dall’Ufficio centrale di compensazione.171
 2 Se l’assicurato ha diritto a un assegno per grandi invalidi dell’assicurazione contro
 
 gli infortuni e il suo ammontare è in seguito maggiorato per cause estranee a infortunio, la cassa di compensazione versa all’assicuratore contro gli infortuni, tenuto a
 prestazioni, l’importo dell’assegno per grandi invalidi che l’AI avrebbe dovuto pagare all’assicurato se non si fosse infortunato. Gli assegni per grandi invalidi per gli
-assicurati minorenni sono versati dall’Ufficio centrale di compensazione.171
+assicurati minorenni sono versati dall’Ufficio centrale di compensazione.172
 3 Non ha diritto all’indennità giornaliera dell’AI l’assicurato al beneficio d’indennità
 
 giornaliera o di rendita dell’assicurazione militare durante l’esecuzione di provvedimenti d’integrazione.
 
 …
-Art. 39ter 172
+Art. 39ter 173
 
-167
 168
 169
 170
 171
 172
+173
 
-Originaria E. Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Originaria E. Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1986
+(RU 1968 43).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3721).
 Originario art. 39bis. Nuovo testo giusta l’art. 144 dell’O del 20 dic. 1982
@@ -2313,7 +2318,7 @@ sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 
 Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
 Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
 Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O
-dell’11 set. 2002 (RU 2002 3721).
+dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
 
 33
 
@@ -2322,7 +2327,7 @@ dell’11 set. 2002 (RU 2002 3721).
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Capo quarto: L’organizzazione
-A.173 Gli uffici AI
+A.174 Gli uffici AI
 I. Competenza
 Art. 40
 1 Per la ricezione e l’esame delle richieste è competente:
@@ -2331,7 +2336,7 @@ a.
 
 l’ufficio AI nel cui campo d’attività gli assicurati hanno il loro domicilio;
 
-b.174 l’ufficio AI per gli assicurati residenti all’estero, fatti salvi i capoversi 2 e
+b.175 l’ufficio AI per gli assicurati residenti all’estero, fatti salvi i capoversi 2 e
 2bis, se gli assicurati sono domiciliati all’estero.
 2 Per la ricezione e l’esame delle richieste dei frontalieri è competente l’ufficio AI
 
@@ -2343,30 +2348,31 @@ all’estero notifica le decisioni.
 (art. 13 cpv. 2 LPGA), la ricezione e l’esame delle richieste sono di competenza
 dell’ufficio AI nel cui campo d’attività gli assicurati hanno la loro dimora abituale.
 Se, durante la procedura, un assicurato cessa di avere la sua dimora abituale in
-Svizzera, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.175
+Svizzera, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.176
 2ter Se, durante la procedura, un assicurato domiciliato all’estero trasferisce la sua
 
 dimora abituale o il suo domicilio in Svizzera, la competenza passa all’ufficio AI nel
-cui campo d’attività l’assicurato ha la sua dimora abituale o il suo domicilio conformemente al capoverso 1 lettera a.176
+cui campo d’attività l’assicurato ha la sua dimora abituale o il suo domicilio conformemente al capoverso 1 lettera a.177
 2quater Se, durante la procedura, un assicurato domiciliato in Svizzera trasferisce il
-suo domicilio all’estero, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.177
+suo domicilio all’estero, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.178
 3 L’ufficio AI competente al momento della registrazione della domanda lo rimane
 
-durante tutta la procedura, con riserva dei capoversi 2bis–2quater.178
+durante tutta la procedura, con riserva dei capoversi 2bis–2quater.179
 4 In caso di conflitto di competenza, l’Ufficio federale designa l’ufficio AI compe-
 
 tente.
 
-173
 174
 175
 176
 177
 178
+179
 
 34
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 Introdotto dal n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
@@ -2384,25 +2390,24 @@ Art. 41
 1 L’ufficio AI esegue, oltre ai compiti menzionati esplicitamente nella legge e nella
 
 presente ordinanza, anche i seguenti:
-a.179 ricevere, esaminare e registrare le comunicazioni di cui all’articolo 3b LAI e
+a.180 ricevere, esaminare e registrare le comunicazioni di cui all’articolo 3b LAI e
 le domande di cui all’articolo 29 LPGA;
-b.180 ricevere le comunicazioni di cui all’articolo 77 relative al diritto alle prestazioni;
-c.181 trasmettere immediatamente alla cassa di compensazione competente le
+b.181 ricevere le comunicazioni di cui all’articolo 77 relative al diritto alle prestazioni;
+c.182 trasmettere immediatamente alla cassa di compensazione competente le
 comunicazioni riguardanti il diritto alle indennità giornaliere, alle rendite e
 agli assegni per grandi invalidi per gli assicurati maggiorenni in corso;
-d.182 notificare le comunicazioni, i preavvisi e le decisioni, come pure la relativa
+d.183 notificare le comunicazioni, i preavvisi e le decisioni, come pure la relativa
 corrispondenza;
-e.183 definire il piano d’integrazione di cui all’articolo 70 capoverso 2 e sorvegliare l’esecuzione dei provvedimenti d’integrazione ordinati;
-f.184 offrire ai datori di lavoro e ai medici curanti consulenza e informazioni per
+e.184 definire il piano d’integrazione di cui all’articolo 70 capoverso 2 e sorvegliare l’esecuzione dei provvedimenti d’integrazione ordinati;
+f.185 offrire ai datori di lavoro e ai medici curanti consulenza e informazioni per
 quanto concerne l’integrazione degli assicurati interessati e le relative questioni di diritto delle assicurazioni sociali;
-g.185 fornire informazioni conformemente all’articolo 27 LPGA;
+g.186 fornire informazioni conformemente all’articolo 27 LPGA;
 h.
 
 conservare gli incarti AI;
 
-i.186 prendere posizione in caso di ricorso e interporre i ricorsi al Tribunale federale;
-k.187 valutare l’invalidità delle persone che chiedono una prestazione complementare secondo l’articolo 2c lettera b188 legge federale del 19 marzo 1965189
-179
+i.187 prendere posizione in caso di ricorso e interporre i ricorsi al Tribunale federale;
+k.188 valutare l’invalidità delle persone che chiedono una prestazione complementare secondo l’articolo 2c lettera b189 legge federale del 19 marzo 1965190
 180
 181
 182
@@ -2413,6 +2418,7 @@ k.187 valutare l’invalidità delle persone che chiedono una prestazione comple
 187
 188
 189
+190
 
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
@@ -2443,12 +2449,12 @@ Ora: giusta l’art. 4 cpv. 1 lett. d della LF del 6. ott. 2006 (RS 831.30).
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 sulle prestazioni complementari al l’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC);
-l.190 concludere convenzioni secondo l’articolo 27 LAI per provvedimenti di cui
+l.191 concludere convenzioni secondo l’articolo 27 LAI per provvedimenti di cui
 agli articoli 14a, 15, 16, 17 e 18 LAI nel luogo in cui il fornitore di prestazioni ha un’installazione permanente o esercita l’attività professionale.
 2 Gli uffici AI tengono, in collaborazione con gli uffici del lavoro, una lista dei posti
 
-vacanti nel loro campo d’attività.191
-3 …192
+vacanti nel loro campo d’attività.192
+3 …193
 
 III. Questioni finanziarie
 Art. 42
@@ -2465,20 +2471,20 @@ Dipartimento federale delle finanze, d’intesa con il Dipartimento federale
 dell’interno e con il Dipartimento federale degli affari esteri, emana le prescrizioni
 necessarie in materia d’organizzazione.
 
-B. Casse di compensazione193
-Art. 44194
+B. Casse di compensazione194
+Art. 44195
 
 Competenza
 
-Gli articoli 122–125bis OAVS195 si applicano per analogia per determinare la cassa
+Gli articoli 122–125bis OAVS196 si applicano per analogia per determinare la cassa
 di compensazione competente per calcolare e versare le rendite, le indennità giornaliere e gli assegni per grandi invalidi per gli assicurati maggiorenni.
 
-190
 191
 192
 193
 194
 195
+196
 
 36
 
@@ -2486,8 +2492,8 @@ Introdotta dal n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 201
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
 Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-Originario tit. avanti l’art. 43. Nuovo testo giusta il n. I dell’O del 15 giu. 1992
-(RU 1992 1251).
+Originario tit. avanti l’art. 43. Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore
+dal 1° lug. 1992 (RU 1992 1251).
 Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004
 (RU 2004 743).
 RS 831.101
@@ -2500,9 +2506,9 @@ Art. 45
 
 Passaggio da una cassa all’altra
 
-1 L’articolo 125 OAVS196 si applica per analogia in caso di cambiamento della cassa
+1 L’articolo 125 OAVS197 si applica per analogia in caso di cambiamento della cassa
 
-di compensazione competente per calcolare e versare le indennità giornaliere, le rendite e gli assegni per grandi invalidi per gli assicurati maggiorenni.197
+di compensazione competente per calcolare e versare le indennità giornaliere, le rendite e gli assegni per grandi invalidi per gli assicurati maggiorenni.198
 2 Se una rendita dell’assicurazione per l’invalidità è sostituita con una dell’assicura-
 
 zione per la vecchiaia e per i superstiti, la competenza per fissare le prestazioni e
@@ -2513,8 +2519,8 @@ Conflitto di competenza
 
 In caso di conflitto di competenza l’Ufficio federale designa la cassa di compensazione competente.
 
-C. Servizi medici regionali198
-Art. 47199
+C. Servizi medici regionali199
+Art. 47200
 
 Regioni
 
@@ -2527,20 +2533,20 @@ può autorizzare eccezioni.
 regioni. Quest’ultimo stabilisce le regioni.
 3 Gli uffici AI di ciascuna regione istituiscono e gestiscono assieme i servizi medici
 
-regionali. ...200
-Art. 48201
+regionali. ...201
+Art. 48202
 
 Discipline
 
 Nei servizi medici regionali sono rappresentate in particolare le discipline di medicina interna e di medicina generale, di ortopedia, di reumatologia, di pediatria e di
 psichiatria.
 
-196
 197
 198
 199
 200
 201
+202
 
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004
@@ -2556,7 +2562,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 37
 
 831.201
-Art. 49202
+Art. 49203
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
@@ -2573,8 +2579,8 @@ sugli assicurati. Mettono per scritto i risultati degli esami.
 
 regione.
 
-D. Vigilanza203
-Art. 50204
+D. Vigilanza204
+Art. 50205
 
 Vigilanza materiale
 
@@ -2594,14 +2600,14 @@ loro compiti.
 sulla formazione e il perfezionamento del personale specializzato degli uffici AI e
 dei servizi medici regionali. Prende le misure necessarie a garantire tale formazione
 e tale perfezionamento.
-Art. 51205
+Art. 51206
 
 Vigilanza amministrativa
 
 Nel quadro dei controlli sul rispetto dei criteri prescritti per garantire l’efficacia, la
 qualità e l’uniformità di cui all’articolo 64a capoverso 2 LAI, l’Ufficio federale può
 chiedere od ordinare agli uffici AI e ai servizi medici regionali di adottare provvedimenti al fine di procedere alla necessaria ottimizzazione.
-Art. 52206
+Art. 52207
 
 Convenzioni sugli obiettivi
 
@@ -2609,11 +2615,11 @@ Convenzioni sugli obiettivi
 
 cui agli articoli 57 e 59 capoverso 2 LAI, l’Ufficio federale conclude con ogni
 
-202
 203
 204
 205
 206
+207
 
 38
 
@@ -2642,7 +2648,7 @@ dell’adempimento dei compiti.
 3 L’Ufficio federale mette a disposizione degli uffici AI cantonali gli indicatori
 
 necessari per raggiungere gli obiettivi.
-Art. 53207
+Art. 53208
 
 Vigilanza finanziaria
 
@@ -2657,7 +2663,7 @@ AI cantonali.
 3 Alla vigilanza finanziaria sull’ufficio AI per gli assicurati residenti all’estero si
 
 applica l’articolo 43 capoverso 2.
-Art. 54208
+Art. 54209
 
 Contabilità e revisione
 
@@ -2669,12 +2675,12 @@ Cassa svizzera di compensazione.
 
 contabilizzati separatamente anche i contributi e le prestazioni dell’assicurazione, da
 una parte, e le spese di gestione dell’ufficio AI conformemente all’articolo 67 capoverso 1 lettera a LAI, dall’altra. L’Ufficio federale emana istruzioni in proposito.
-3 Gli articoli 159, 160 e 164–170 OAVS209 si applicano per analogia alla revisione
+3 Gli articoli 159, 160 e 164–170 OAVS210 si applicano per analogia alla revisione
 
 della contabilità degli uffici AI. In deroga all’articolo 160 capoverso 2 OAVS, il
 controllo dell’applicazione materiale delle disposizioni legali nell’ambito
 dell’articolo 64a capoverso 1 lettera a LAI è effettuato dall’Ufficio federale.
-Art. 55210
+Art. 55211
 
 Rimborso delle spese
 
@@ -2682,14 +2688,14 @@ Rimborso delle spese
 
 capoverso 1 lettera a LAI.
 
-207
+208
 
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-208 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+209 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-209 RS 831.101
-210 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+210 RS 831.101
+211 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
 
 39
@@ -2702,7 +2708,7 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 cassa di compensazione viene risarcita per i compiti svolti a favore
 dell’assicurazione per l’invalidità.
-Art. 56211
+Art. 56212
 
 Locali per gli organi d’esecuzione
 
@@ -2718,10 +2724,10 @@ d’esercizio.
 dell’AI competono all’Ufficio federale e all’Amministrazione federale delle finanze
 (Centrale di compensazione).
 3 Inoltre, per l’acquisto o la costruzione di locali da parte della Confederazione si
-applicano le prescrizioni generali, in particolare l’ordinanza del 5 dicembre 2008212
-sulla gestione immobiliare e la logistica della Confederazione.213
+applicano le prescrizioni generali, in particolare l’ordinanza del 5 dicembre 2008213
+sulla gestione immobiliare e la logistica della Confederazione.214
 
-Art. 57214
+Art. 57215
 
 Spese di amministrazione delle casse di compensazione
 
@@ -2731,7 +2737,7 @@ presso i datori di lavoro, gli assicurati che esercitano un’attività lucrativ
 2 Il Dipartimento stabilisce eventuali sussidi del Fondo di compensazione per coprire
 
 le spese d’amministrazione delle casse di compensazione.
-Art. 58 a 64215
+Art. 58 a 64216
 
 Capo quinto: La procedura
 A. La richiesta
@@ -2741,14 +2747,14 @@ Modulo di richiesta e allegati
 
 1 Chiunque fa valere un diritto a prestazioni dell’assicurazione deve servirsi del
 
-modulo ufficiale di richiesta.216
+modulo ufficiale di richiesta.217
 
-211
 212
 213
 214
 215
 216
+217
 
 40
 
@@ -2759,7 +2765,7 @@ Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
 
@@ -2773,8 +2779,8 @@ federale.
 3 L’assicurato deve corredare la richiesta del certificato di assicurazione e, se è il
 
 caso, di quello della moglie, degli eventuali libretti delle marche e di una carta
-d’identità.217
-Art. 66218
+d’identità.218
+Art. 66219
 
 Legittimazione
 
@@ -2784,11 +2790,11 @@ tante legale e le autorità o i terzi che lo assistono regolarmente o ne hanno d
 cura.
 1bis Se non esercita direttamente il diritto alle prestazioni, l’assicurato deve autorizzare le persone e i servizi menzionati nella comunicazione a fornire agli organi
 dell’assicurazione invalidità tutte le informazioni necessarie e a mettere a loro disposizione tutti i documenti necessari per accertare il diritto alle prestazioni e il diritto al
-regresso (art. 6a cpv. 1 LAI).219
+regresso (art. 6a cpv. 1 LAI).220
 2 Se l’assicurato è incapace di discernimento, il suo rappresentante legale accorda
 
-l’autorizzazione di cui all’articolo 6a capoverso 1 LAI firmando la comunicazione.220
-Art. 67221
+l’autorizzazione di cui all’articolo 6a capoverso 1 LAI firmando la comunicazione.221
+Art. 67222
 
 Presentazione
 
@@ -2799,7 +2805,7 @@ di presentazione, devono inviarle immediatamente all’ufficio AI.
 3 La richiesta può essere presentata a un servizio sociale dell’aiuto pubblico o priva-
 
 to agli invalidi, a destinazione dell’ufficio AI.
-Art. 68222
+Art. 68223
 
 Pubblicazioni
 
@@ -2807,13 +2813,13 @@ Gli uffici AI cantonali e comuni, in collaborazione con le casse di compensazion
 cantonali, devono, mediante pubblicazioni, almeno annuali, richiamare l’attenzione
 sulle prestazioni dell’assicurazione, le condizioni per ottenerle e il modo di chiederle.
 
-217
 218
-
 219
+
 220
 221
 222
+223
 
 Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
 (RU 1976 2650).
@@ -2823,8 +2829,10 @@ del 20 dic. 1982 sull’assicurazione contro gli infortuni (RU 1983 38).
 Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 
 41
 
@@ -2833,7 +2841,7 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 B. L’istruttoria
-Art. 69223
+Art. 69224
 
 In generale
 
@@ -2844,13 +2852,13 @@ con la cassa di compensazione competente giusta l’articolo 44.
 
 lare circa lo stato di salute, l’attività, la capacità di lavoro e l’idoneità all’integrazione. A tale scopo possono essere domandati rapporti e informazioni, ordinate
 perizie, eseguiti sopralluoghi e consultati specialisti dell’aiuto pubblico o privato
-agli invalidi. …224
+agli invalidi. …225
 3 Gli uffici AI possono convocare gli assicurati per un colloquio. La data del collo-
 
-quio deve essere comunicata loro entro un termine adeguato.225
-4 ...226
+quio deve essere comunicata loro entro un termine adeguato.226
+4 ...227
 
-Art. 70227
+Art. 70228
 
 Valutazione
 
@@ -2859,9 +2867,9 @@ Valutazione
 idoneità dell’assicurato all’integrazione.
 2 In base all’esito della valutazione, l’ufficio AI elabora un piano d’integrazione.
 
-Art. 71228
-Art. 72229
-Art. 72bis 230
+Art. 71229
+Art. 72230
+Art. 72bis 231
 
 Perizie mediche pluridisciplinari
 
@@ -2870,9 +2878,6 @@ Perizie mediche pluridisciplinari
 peritale con cui l’Ufficio federale ha concluso una convenzione.
 2 I mandati sono attribuiti con metodo aleatorio.
 
-Art. 73231
-
-223
 224
 225
 226
@@ -2884,31 +2889,34 @@ Art. 73231
 
 42
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Per. abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
+Per. abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003
+(RU 2002 3721).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
 Abrogato dal n. I dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
 Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I
 dell'O del 16 nov. 2011, in vigore dal 1° mar. 2012 (RU 2011 5679).
-Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 
 831.201
 
 OAI
 
-C. Determinazione delle prestazioni232
-Art. 73bis 233
+Art. 73232
+
+C. Determinazione delle prestazioni233
+Art. 73bis 234
 
 Oggetto e notifica del preavviso
 
 1 Il preavviso di cui all’articolo 57a LAI concerne unicamente questioni che secondo
 
-l’articolo 57 capoverso 1 lettere c–f LAI rientrano nei compiti degli uffici AI.234
+l’articolo 57 capoverso 1 lettere c–f LAI rientrano nei compiti degli uffici AI.235
 2 Il preavviso è notificato segnatamente:
 
 a.
@@ -2941,7 +2949,7 @@ prestazioni secondo gli articoli 66 capoverso 2 e 70 LPGA. Ove la competenza non
 persona assicurata era stata affiliata o all’istituto presso il quale sono stati
 annunciati diritti a prestazioni.
 
-Art. 73ter 235
+Art. 73ter 236
 
 Procedura di preavviso
 
@@ -2958,19 +2966,21 @@ sommario che deve essere firmato dall’assicurato.
 né al rimborso delle spese di viaggio.
 
 232
+233
 
+Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 Originaria avanti l’art. 74. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5155).
-233 Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I
+234 Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I
 dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-234 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
+235 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-235 Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+236 Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
 
 43
 
 831.201
-Art. 74236
+Art. 74237
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
@@ -2979,27 +2989,27 @@ Deliberazione dell’ufficio AI
 1 Terminata l’istruttoria, l’ufficio AI si pronuncia sulla richiesta di prestazioni.
 2 La motivazione della deliberazione tiene conto delle obiezioni formulate dalle parti
 
-sul preavviso, in quanto siano rilevanti per la deliberazione.237
-Art. 74bis 238
-Art. 74ter 239
+sul preavviso, in quanto siano rilevanti per la deliberazione.238
+Art. 74bis 239
+Art. 74ter 240
 
 Assegnazione delle prestazioni senza decisione
 
 Se le condizioni per l’assegnazione di una prestazione sono manifestamente adempiute e corrispondono alla richiesta dell’assicurato, le seguenti prestazioni possono
 essere accordate o protratte senza la notificazione di un preavviso o di una decisione
-(art. 58 LAI):240
+(art. 58 LAI):241
 a.
 
 provvedimenti sanitari;
 
-abis.241 i provvedimenti di reinserimento per preparare all’integrazione professionale;
+abis.242 i provvedimenti di reinserimento per preparare all’integrazione professionale;
 b.
 
 provvedimenti d’ordine professionale;
 
 c.
 
-…242
+…243
 
 d.
 
@@ -3014,29 +3024,30 @@ f.
 rendite e assegni per grandi invalidi in seguito a una revisione effettuata
 d’ufficio, a condizione che non sia stata constatata alcuna modificazione della situazione atta a influenzare il diritto alle prestazioni;
 
-g.243 prestazione transitoria.
-Art. 74quater 244 Comunicazione delle deliberazioni
+g.244 prestazione transitoria.
+Art. 74quater 245 Comunicazione delle deliberazioni
 1 L’ufficio AI comunica per iscritto all’assicurato la deliberazione emanata giusta articolo 74ter e gli segnala che, in caso di contestazione, può chiedere la notificazione
 di una decisione.
 
-236
 237
 238
 239
 240
 241
 242
-
 243
+
 244
+245
 
 44
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
 Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I
-dell’O del 15 giu. 1992 (RU 1992 1251).
+dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006
 (RU 2006 2007).
 Introdotta dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
@@ -3045,7 +3056,7 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con 
 dal 1° gen. 2008 (RU 2007 5823).
 Introdotta dal n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
 Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I
-dell’O del 15 giu. 1992 (RU 1992 1251).
+dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
 
 831.201
 
@@ -3053,40 +3064,39 @@ OAI
 
 2 Comunica inoltre la decisione relativa alla prestazione transitoria di cui all’articolo 74ter lettera g all’istituto di previdenza tenuto a versare prestazioni e al competente organo esecutivo dell’assicurazione contro la disoccupazione. L’istituto di
 previdenza tenuto a versare prestazioni ha il diritto di chiedere la notificazione di
-una decisione.245
+una decisione.246
 
-Art. 75246
-Art. 76247
+Art. 75247
+Art. 76248
 
 Notificazione della decisione
 
-1 La decisione è notificata segnatamente:248
+1 La decisione è notificata segnatamente:249
 
-a.249 alle persone, agli istituti e agli assicuratori ai quali è stato notificato il preavviso;
-b. e c. …250
-d.251 all’Ufficio centrale di compensazione, se non si tratta di decisioni riguardanti rendite o assegni per grandi invalidi per gli assicurati maggiorenni;
+a.250 alle persone, agli istituti e agli assicuratori ai quali è stato notificato il preavviso;
+b. e c. …251
+d.252 all’Ufficio centrale di compensazione, se non si tratta di decisioni riguardanti rendite o assegni per grandi invalidi per gli assicurati maggiorenni;
 e.
 
-…252
+…253
 
 f.
 
 agli agenti esecutori;
 
-g.253 ai medici o ai centri medici d’accertamento che, senza essere agenti esecutori, hanno steso una perizia per incarico dell’assicurazione;
+g.254 ai medici o ai centri medici d’accertamento che, senza essere agenti esecutori, hanno steso una perizia per incarico dell’assicurazione;
 h.
-
-…254
-
-i.
 
 …255
 
+i.
+
+…256
+
 2 Se si tratta di una decisione di rendita o di assegno per grandi invalidi per gli assi-
 
-curati maggiorenni, l’articolo 70 OAVS256 si applica per analogia.257
+curati maggiorenni, l’articolo 70 OAVS257 si applica per analogia.258
 
-245
 246
 247
 248
@@ -3099,10 +3109,12 @@ curati maggiorenni, l’articolo 70 OAVS256 si applica per analogia.257
 255
 256
 257
+258
 
 Introdotto dal n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3721).
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006
@@ -3123,7 +3135,7 @@ Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 200
 45
 
 831.201
-Art. 77258
+Art. 77259
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
@@ -3136,9 +3148,9 @@ grande invalidità, del bisogno di assistenza o di aiuto dovuto all’invalidit�
 di residenza determinante per stabilire l’importo dell’assegno per grandi invalidi e
 del contributo per l’assistenza e delle condizioni personali ed eventualmente economiche dell’assicurato.
 
-D. Pagamento delle prestazioni259
+D. Pagamento delle prestazioni260
 I. Provvedimenti d’integrazione, d’accertamento e spese di viaggio
-Art. 78260
+Art. 78261
 
 Pagamento
 
@@ -3146,26 +3158,21 @@ Pagamento
 
 spese dei provvedimenti d’integrazione preventivamente stabiliti da quest’ufficio.
 Essa si addossa, inoltre, alle condizioni stabilite dall’articolo 10 capoverso 2 LAI, le
-spese dei provvedimenti integrativi già attuati.261
-2 …262
+spese dei provvedimenti integrativi già attuati.262
+2 …263
 3 Le
 
 spese dei provvedimenti d’accertamento sono assunte dall’assicurazione se
 questi furono ordinati dall’ufficio AI o, altrimenti, se erano indispensabili all’erogazione delle prestazioni, oppure erano inerenti ai provvedimenti integrativi concessi
-in seguito. …263.264
+in seguito. …264.265
 
 4 Le spese dei provvedimenti d’integrazione come pure quelle d’accertamento e di
 
-viaggio sono pagate dall’Ufficio centrale di compensazione. È fatto salvo l’articolo 79bis.265
+viaggio sono pagate dall’Ufficio centrale di compensazione. È fatto salvo l’articolo 79bis.266
 5 Di regola, il pagamento è fatto all’agente che ha attuato i provvedimenti o ha ese-
 
 guito l’accertamento.
-6 Se il pagamento è fatto all’assicurato o al suo rappresentante legale e si presume
 
-che la somma pagata non sia utilizzata allo scopo previsto, l’assicurazione prenderà i
-provvedimenti intesi a garantirne l’adeguato impiego.
-
-258
 259
 260
 261
@@ -3173,18 +3180,23 @@ provvedimenti intesi a garantirne l’adeguato impiego.
 263
 264
 265
+266
 
 46
 
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Per. abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+Per. abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003
+(RU 2002 3721).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 
@@ -3192,10 +3204,14 @@ Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 
 OAI
 
+6 Se il pagamento è fatto all’assicurato o al suo rappresentante legale e si presume
+
+che la somma pagata non sia utilizzata allo scopo previsto, l’assicurazione prenderà i
+provvedimenti intesi a garantirne l’adeguato impiego.
 7 Le fatture degli organi d’esecuzione e delle persone in contatto permanente con
 
-l’assicurazione sono pagate tramite girata sul conto postale o sul conto bancario.266
-Art. 79267
+l’assicurazione sono pagate tramite girata sul conto postale o sul conto bancario.267
+Art. 79268
 
 Presentazione delle fatture
 
@@ -3215,7 +3231,7 @@ all’ufficio AI competente che trasmette in seguito le fatture all’Ufficio ce
 
 giustificate e l’Ufficio centrale di compensazione verifica la loro concordanza con
 eventuali convenzioni. L’Ufficio centrale di compensazione effettua il pagamento
-delle fatture.268
+delle fatture.269
 3 I dati necessari alla verifica delle fatture sono trasmessi elettronicamente dall’uf-
 
 ficio AI all’Ufficio centrale di compensazione o dall’Ufficio centrale di compensazione all’ufficio AI.
@@ -3224,22 +3240,22 @@ l’ufficio AI emana le necessarie decisioni.
 5 L’Ufficio federale emana direttive in merito alla presentazione, alla trasmissione,
 
 alla verifica e al pagamento delle fatture.
-Art. 79bis 269
+Art. 79bis 270
 
 Regolazione particolare della competenza
 
 L’Ufficio federale può affidare agli uffici AI la verificazione della conformità ad
 eventuali convenzioni e il rimborso delle spese per determinate prestazioni.
 
-266
+267
 
 Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O
 dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-267 Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 15 ago. 1998
+268 Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 15 ago. 1998
 (RU 1998 1839).
-268 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
+269 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3859).
-269 Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I
+270 Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I
 dell’O del 15 giu. 1992 (RU 1992 1251).
 
 47
@@ -3255,14 +3271,14 @@ Pagamento
 
 1 Le casse di compensazione o i datori di lavoro pagano le indennità giornaliere
 
-mensilmente, scaduto il termine, o le compensano ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS270.271 L’Ufficio federale può, in
-certi casi, affidare il pagamento delle indennità giornaliere ai centri d’integrazione.272
+mensilmente, scaduto il termine, o le compensano ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS271.272 L’Ufficio federale può, in
+certi casi, affidare il pagamento delle indennità giornaliere ai centri d’integrazione.273
 2 Acconti possono essere pagati a domanda, se l’assicurato o i suoi congiunti abbiso-
 
-gnano d’indennità giornaliere a scadenze più brevi.273
-3 …274
+gnano d’indennità giornaliere a scadenze più brevi.274
+3 …275
 
-Art. 81275
+Art. 81276
 
 Attestato
 
@@ -3274,23 +3290,22 @@ diritto all’indennità giornaliera o a un’indennità per spese di custodia e
 Il periodo di attesa per il quale è dato un diritto all’indennità giornaliera è attestato
 dall’ufficio AI competente. Se il diritto all’indennità giornaliera dipende dal grado
 d’incapacità al lavoro, l’ufficio AI deve procurarsi, ove occorra, un’attestazione
-medica.276
+medica.277
 2 L’attestato
 
 dev’essere rilasciato prima del termine di pagamento. Terminata
 l’applicazione di provvedimenti prescritti o spirato il termine per il quale è dato il
 diritto all’indennità giornaliera, l’attestato deve essere trasmesso senza indugio
 all’ufficio AI.
-Art. 81bis 277
+Art. 81bis 278
 
 Conteggio dei contributi
 
-1 Gli articoli 37 e 38 dell’ordinanza del 24 novembre 2004278 sulle indennità per
+1 Gli articoli 37 e 38 dell’ordinanza del 24 novembre 2004279 sulle indennità per
 
 perdita di guadagno (OIPG) si applicano per analogia al computo delle indennità
 giornaliere quali reddito dal lavoro ai sensi dell’AVS e all’iscrizione di queste
 indennità nel conto individuale dell’assicurato. L’articolo 37 capoversi 1 e 2 OIPG è
-270
 271
 272
 273
@@ -3299,6 +3314,7 @@ indennità nel conto individuale dell’assicurato. L’articolo 37 capoversi 1 
 276
 277
 278
+279
 
 48
 
@@ -3309,8 +3325,9 @@ Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 198
 (RU 1987 456).
 Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987
 (RU 1987 456).
-Abrogato dal n. I dell’O del 29 nov. 1995 (RU 1996 691).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 691).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
 Introdotto dal n. III dell’O del 27 ott. 1987 (RU 1987 1397). Nuovo testo giusta il n. I
@@ -3323,14 +3340,14 @@ OAI
 
 parimenti applicato per analogia ai centri d’integrazione cui è affidato il pagamento
 delle indennità giornaliere (art. 80 cpv. 1).
-2 Non sono riscossi contributi sull’indennità per spese di custodia e d’assistenza.279
+2 Non sono riscossi contributi sull’indennità per spese di custodia e d’assistenza.280
 
-III. Rendite, assegno per grandi invalidi e contributo per l’assistenza280
-Art. 82281
+III. Rendite, assegno per grandi invalidi e contributo per l’assistenza281
+Art. 82282
 
 Pagamento
 
-1 Gli articoli 71, 71ter, 72, 73 e 75 OAVS282 si applicano per analogia al pagamento
+1 Gli articoli 71, 71ter, 72, 73 e 75 OAVS283 si applicano per analogia al pagamento
 
 delle rendite e degli assegni per grandi invalidi per gli assicurati maggiorenni.
 2 Nel caso di assicurati maggiorenni che cambiano il luogo di residenza determi-
@@ -3340,20 +3357,19 @@ preso in considerazione a partire dal mese successivo.
 3 Gli articoli 78 e 79 si applicano per analogia al pagamento dell’assegno per grandi
 
 invalidi per gli assicurati minorenni e del contributo per l’assistenza. L’assegno per
-grandi invalidi per i minorenni è fatturato trimestralmente, il contributo per l’assistenza mensilmente. 283
+grandi invalidi per i minorenni è fatturato trimestralmente, il contributo per l’assistenza mensilmente. 284
 Art. 83
 
 Misure di garanzia
 
-1 L’articolo 74 OAVS284 si applica per analogia alle rendite e agli assegni per grandi
+1 L’articolo 74 OAVS285 si applica per analogia alle rendite e agli assegni per grandi
 
-invalidi per gli assicurati maggiorenni.285
-2 …286
+invalidi per gli assicurati maggiorenni.286
+2 …287
 
 IV. Disposizioni comuni
-Art. 84287
+Art. 84288
 
-279
 280
 281
 282
@@ -3362,6 +3378,7 @@ Art. 84287
 285
 286
 287
+288
 
 Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
@@ -3375,7 +3392,7 @@ RS 831.101
 Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004
 (RU 2004 743).
 Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
 
 49
 
@@ -3386,16 +3403,16 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Ricupero e restituzione
 
-1 …288
+1 …289
 2 Quando una prestazione deve essere ridotta o soppressa in seguito al riesame dei
 
 diritti dell’assicurato, la modificazione corrispondente è valida soltanto a partire dal
 mese seguente la nuova decisione. Per le rendite, l’assegno per grandi invalidi e il
-contributo per l’assistenza è applicabile l’articolo 88bis capoverso 2.289
+contributo per l’assistenza è applicabile l’articolo 88bis capoverso 2.290
 3 Alla restituzione non condonata di prestazioni irrecuperabili si applica per analogia
 
-l’articolo 79bis OAVS.290
-Art. 85bis 291
+l’articolo 79bis OAVS.291
+Art. 85bis 292
 
 Versamento dell’arretrato di una rendita a terzi che hanno
 effettuato anticipi
@@ -3405,7 +3422,7 @@ effettuato anticipi
 malattie, gli organismi d’assistenza pubblici o privati o le assicurazioni di responsabilità civile con sede in Svizzera che, in vista della concessione di una rendita
 dell’assicurazione invalidità, hanno effettuato anticipi possono esigere che si versi
 loro l’arretrato di questa rendita come compensazione e fino a concorrenza dei loro
-anticipi. È fatta salva la compensazione prevista dall’articolo 20 LAVS292. Gli organismi che hanno consentito anticipi devono far valere i loro diritti per mezzo di un
+anticipi. È fatta salva la compensazione prevista dall’articolo 20 LAVS293. Gli organismi che hanno consentito anticipi devono far valere i loro diritti per mezzo di un
 formulario speciale al più presto all’atto della domanda di rendita e, al più tardi, al
 momento della decisione dell’ufficio AI.
 2 Sono considerati anticipi le prestazioni:
@@ -3424,16 +3441,16 @@ versate contrattualmente o legalmente, nella misura in cui il diritto al rimbors
 
 cipi fino a concorrenza di questi ultimi e per il periodo nel quale sono stati forniti.
 
-288
 289
+290
 
 Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-290 Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I
+291 Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I
 dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-291 Introdotto dal n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2925).
-292 RS 831.10
+292 Introdotto dal n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2925).
+293 RS 831.10
 
 50
 
@@ -3441,19 +3458,19 @@ dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
 
 OAI
 
-Dbis. ...293
-Art. 86294
-Art. 86bis 295
+Dbis. ...294
+Art. 86295
+Art. 86bis 296
 
 E. Revisione della rendita, dell’assegno per grandi invalidi e del
-contributo per l’assistenza296
-Art. 86ter 297
+contributo per l’assistenza297
+Art. 86ter 298
 
 Principio
 
 La revisione tiene conto unicamente della parte di miglioramento del reddito che non
 dipende dal rincaro.
-Art. 87298
+Art. 87299
 
 Motivo di revisione
 
@@ -3481,17 +3498,17 @@ riconosciuta una grande invalidità o perché il bisogno di aiuto era troppo esi
 avere diritto al contributo per l’assistenza, una nuova richiesta è riesaminata soltanto
 se sono soddisfatte le condizioni previste nel capoverso 2.
 
-293
 294
 295
 296
 297
 298
+299
 
 Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell'O del
 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 Abrogato dal n. I dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155).
+Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 Originario avanti l’art. 86. Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal
 1° gen. 2012 (RU 2011 5679).
 Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
@@ -3509,18 +3526,18 @@ Procedura
 
 1 La procedura di revisione è avviata dall’ufficio AI che alla data dell’inoltro della
 
-domanda di revisione o di riesame è competente d’ufficio ai sensi dell’articolo 40.299
-2 …300
+domanda di revisione o di riesame è competente d’ufficio ai sensi dell’articolo 40.300
+2 …301
 3 L’ufficio AI comunica il risultato del riesame di rendite o di assegni per grandi
 
 invalidi per gli assicurati maggiorenni alla competente cassa di compensazione. Nel
 caso degli assegni per grandi invalidi per assicurati minorenni e dei contributi per
 l’assistenza, esso comunica il risultato all’Ufficio centrale di compensazione.
 L’ufficio AI emana la relativa decisione se la prestazione assicurativa è modificata o
-se l’assicurato ha chiesto una modificazione.301
+se l’assicurato ha chiesto una modificazione.302
 4 Sono applicabili, per analogia, gli articoli 66 e 69 a 76.
 
-Art. 88a302
+Art. 88a303
 
 Modificazione del diritto
 
@@ -3536,18 +3553,23 @@ continuerà a durare.
 se la grande invalidità si aggrava o se il bisogno di assistenza o di aiuto dovuto
 all’invalidità aumenta, il cambiamento va tenuto in considerazione non appena è
 durato tre mesi senza interruzione notevole. L’articolo 29bis è applicabile per analogia.
-Art. 88bis 303
+Art. 88bis 304
 
 Effetto
 
 1 L’aumento
 
 della rendita, dell’assegno per grandi invalidi o del contributo per
-l’assistenza avviene al più presto:304
+l’assistenza avviene al più presto:305
 
-299
 300
 301
+302
+303
+304
+305
+
+52
 
 a.
 
@@ -3558,18 +3580,17 @@ b.
 
 se la revisione ha luogo d’ufficio, a partire dal mese in cui è stata prevista;
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
+Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-302 Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il
+Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il
 n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-303 Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I
+Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I
 dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-304 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
+Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-
-52
 
 OAI
 
@@ -3578,25 +3599,25 @@ OAI
 c.
 
 se viene costatato che la decisione dell’ufficio AI, sfavorevole all’assicurato,
-era manifestamente errata, a partire dal momento in cui il vizio è stato scoperto.305
+era manifestamente errata, a partire dal momento in cui il vizio è stato scoperto.306
 
 2 La riduzione o la soppressione della rendita, dell’assegno per grandi invalidi o del
 
-contributo per l’assistenza è messa in atto:306
-a.307 il più presto, il primo giorno del secondo mese che segue la notifica della
+contributo per l’assistenza è messa in atto:307
+a.308 il più presto, il primo giorno del secondo mese che segue la notifica della
 decisione;
-b.308 retroattivamente dalla data in cui avvenne la modificazione determinante se
+b.309 retroattivamente dalla data in cui avvenne la modificazione determinante se
 l’erogazione indebita è dovuta all’ottenimento illecito di una prestazione da
 parte dell’assicurato o se quest’ultimo ha violato l’obbligo di informare, impostogli ragionevolmente dall’articolo 77.
 
-Capo sesto:309 Rapporti con l’assicurazione contro le malattie
-Art. 88ter 310
+Capo sesto:310 Rapporti con l’assicurazione contro le malattie
+Art. 88ter 311
 
 Annuncio agli assicuratori-malattie ai sensi dell’articolo 11 LAMal
 
-Se l’assicurato di un assicuratore-malattie ai sensi dell’articolo 11 della legge federale del 18 marzo 1994 sull’assicurazione malattie311 (LAMal) (assicuratore-malattie) chiede all’assicurazione provvedimenti sanitari, il competente ufficio AI ne
+Se l’assicurato di un assicuratore-malattie ai sensi dell’articolo 11 della legge federale del 18 marzo 1994 sull’assicurazione malattie312 (LAMal) (assicuratore-malattie) chiede all’assicurazione provvedimenti sanitari, il competente ufficio AI ne
 informa l’assicuratore-malattie interessato o un ufficio di collegamento.
-Art. 88quater 312
+Art. 88quater 313
 
 Notificazione delle decisioni degli uffici AI e diritto di ricorso
 degli assicuratori-malattie
@@ -3606,9 +3627,8 @@ degli assicuratori-malattie
 competenti di aver prestato garanzia di pagamento o di aver effettuato un pagamento
 per un assicurato annunciatogli, va notificata la decisione di accordo o di rifiuto
 delle prestazioni.
-2 e 3 …313
+2 e 3 …314
 
-305
 306
 307
 308
@@ -3617,21 +3637,23 @@ delle prestazioni.
 311
 312
 313
+314
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983
 (RU 1982 1284).
 Nuovo testo giusta il n. I dell'O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
 Nuovo testo giusta il n. 2 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie,
 in vigore dal 1° gen. 1996 (RU 1995 3867).
 RS 832.10
 Nuovo testo giusta il n. 2 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie,
 in vigore dal 1° gen. 1996 (RU 1995 3867).
-Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
+Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
 
 53
 
@@ -3639,25 +3661,25 @@ Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 88quinquies 314
+Art. 88quinquies 315
 
-Capo settimo315: Disposizioni diverse
-Art. 89316
+Capo settimo316: Disposizioni diverse
+Art. 89317
 
 Disposizioni dell’OAVS applicabili
 
 Salvo disposizioni contrarie della LAI o della presente ordinanza, i capi IV e VI,
-come anche gli articoli 205 a 214 OAVS317 sono applicabili per analogia.
-Art. 89bis 318
-Art. 89ter 319
+come anche gli articoli 205 a 214 OAVS318 sono applicabili per analogia.
+Art. 89bis 319
+Art. 89ter 320
 
 Diritto dell’Ufficio federale di impugnare le decisioni dei tribunali
-arbitrali cantonali320
+arbitrali cantonali321
 
 1 Le decisioni dei tribunali arbitrali cantonali (art. 27bis LAI) sono notificate all’Ufficio federale.
-2 L’Ufficio federale può impugnare queste decisioni davanti al Tribunale federale.321
+2 L’Ufficio federale può impugnare queste decisioni davanti al Tribunale federale.322
 
-Art. 90322
+Art. 90323
 
 Spese di viaggio in Svizzera
 
@@ -3671,12 +3693,8 @@ spese supplementari.
 mezzi di trasporto delle imprese pubbliche per l’itinerario più diretto. Se
 l’assicurato, a causa dell’invalidità, deve tuttavia utilizzare un altro mezzo di
 trasporto, gli verranno risarcite le relative spese. Non sono rifuse le piccole spese per
-tragitti nel raggio locale.323
-3 Oltre alle spese di trasporto, l’assicurazione rimborsa il viatico e le indispensabili
+tragitti nel raggio locale.324
 
-spese accessorie, in particolare, le spese di viaggio per una persona che deve neces-
-
-314
 315
 316
 317
@@ -3686,22 +3704,26 @@ spese accessorie, in particolare, le spese di viaggio per una persona che deve n
 321
 322
 323
+324
 
 54
 
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
-Nuova numerazione giusta il n. II del DCF del 15 gen. 1968 (RU 1968 43).
-Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
+(RU 1992 1251).
 RS 831.101
 Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 3038). Abrogato dal n. I dell’O
-dell’11 set. 2002 (RU 2002 3721).
+dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
 Originario art. 89bis. Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo
 testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
 Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
 giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
 Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
 giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
 (RU 1976 2650).
 
@@ -3709,8 +3731,10 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 197
 
 OAI
 
-sariamente accompagnare l’assicurato. Nel caso di viaggi di congedo o per visite,
-non viene accordato nessun viatico.324
+3 Oltre alle spese di trasporto, l’assicurazione rimborsa il viatico e le indispensabili
+
+spese accessorie, in particolare, le spese di viaggio per una persona che deve necessariamente accompagnare l’assicurato. Nel caso di viaggi di congedo o per visite,
+non viene accordato nessun viatico.325
 4 Il viatico ammonta a:
 Fr.
 
@@ -3724,19 +3748,19 @@ b. quando l’assenza dal domicilio supera le otto ore
 
 c. per il pernottamento fuori di casa
 
-37.50 la notte.325
+37.50 la notte.326
 
 5 Per viaggi con mezzi di trasporto delle imprese pubbliche sono concessi buoni.
 
 L’Ufficio federale designa gli uffici autorizzati a consegnare buoni per viaggi. Sono
 inoltre applicabili gli articoli 78 e 79.
-Art. 90bis 326
+Art. 90bis 327
 
 Spese di viaggio all’estero
 
 I sussidi per le spese di viaggio dalla Svizzera all’estero e viceversa, come pure
 all’estero sono fissati dall’Ufficio federale in ogni singolo caso.
-Art. 91327
+Art. 91328
 
 Perdita di guadagno dovuta ad accertamento
 
@@ -3746,7 +3770,7 @@ curazione di versargli prestazioni, subisce una perdita di guadagno in giorni pe
 quali non ha diritto ad indennità giornaliere della stessa, l’assicurazione versa, in
 caso di perdita di guadagno comprovata, un’indennità giornaliera pari al 30 per
 cento dell’importo massimo del guadagno giornaliero assicurato conformemente alla
-legge federale del 20 marzo 1981328 sull’assicurazione contro gli infortuni.
+legge federale del 20 marzo 1981329 sull’assicurazione contro gli infortuni.
 2 Se
 
 persone chiamate a dare informazioni nel contesto di un accertamento
@@ -3758,11 +3782,11 @@ all’estero sono fissati dall’Ufficio federale in ogni singolo caso.
 
 3 Sulle indennità ai sensi dei capoversi 1 e 2 non devono essere versati contributi:
 
-324
 325
 326
 327
 328
+329
 
 a.
 
@@ -3774,8 +3798,9 @@ all’assicurazione contro l’invalidità;
 
 Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
 (RU 1976 2650).
-Nuovo testo giusta il n. I dell’O del 13 gen. 1993 (RU 1993 347)
-Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2116).
+Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3721).
 RS 832.20
@@ -3795,12 +3820,12 @@ d.
 
 all’assicurazione contro la disoccupazione.
 
-Art. 92329
-Art. 92bis 330
-Art. 93331
-Art. 93bis e 93ter 332
-Art. 94 e 95333
-Art. 96334
+Art. 92330
+Art. 92bis 331
+Art. 93332
+Art. 93bis e 93ter 333
+Art. 94 e 95334
+Art. 96335
 
 Valutazioni scientifiche
 
@@ -3811,7 +3836,7 @@ Verifica costantemente il programma di cui stabilisce un bilancio preventivo.
 2 L’Ufficio federale è incaricato dell’esecuzione del programma. Può delegare a terzi
 
 l’esecuzione parziale o integrale del programma.
-Art. 97335
+Art. 97336
 
 Informazione concernente le prestazioni e la procedura
 
@@ -3823,13 +3848,13 @@ le prestazioni dell’assicurazione. Verifica costantemente il programma di cui 
 
 a.
 
-329
 330
 331
 332
 333
 334
 335
+336
 
 56
 
@@ -3860,7 +3885,7 @@ fornire a gruppi di rischio e a gruppi bersaglio dell’assicurazione informazio
 3 L’Ufficio federale è incaricato dell’esecuzione del programma e provvede al coor-
 
 dinamento dei compiti d’informazione del pubblico affidati agli uffici AI. Può delegare a terzi l’esecuzione parziale o integrale del programma.
-Art. 98336
+Art. 98337
 
 Progetti pilota
 
@@ -3879,8 +3904,8 @@ decide sull’esecuzione di progetti pilota;
 c.
 
 provvede al coordinamento fra i progetti pilota eseguiti in virtù della LAI
-nonché fra questi e i progetti pilota eseguiti in virtù della legge del 13 dicembre 2002337 sull’eliminazione di svantaggi nei confronti dei disabili e
-della legge del 25 giugno 1982338 sull’assicurazione contro la disoccupazione;
+nonché fra questi e i progetti pilota eseguiti in virtù della legge del 13 dicembre 2002338 sull’eliminazione di svantaggi nei confronti dei disabili e
+della legge del 25 giugno 1982339 sull’assicurazione contro la disoccupazione;
 
 d.
 
@@ -3890,12 +3915,12 @@ sorveglia la valutazione dei progetti pilota.
 
 prestazioni.
 
-336
+337
 
 Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal
 1° lug. 2007 (RU 2007 5155).
-337 RS 151.3
-338 RS 837.0
+338 RS 151.3
+339 RS 837.0
 
 57
 
@@ -3903,18 +3928,16 @@ Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 28 set. 2007, i
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Capo ottavo: I sussidi al promovimento dell’aiuto agli invalidi339
-Art. 99 a 104340
-Art. 104bis 341
-Art. 104ter 342
-Art. 105 e 106343
-Art. 106bis 344
-Art. 107345
-Art. 107bis 346
+Capo ottavo: I sussidi al promovimento dell’aiuto agli invalidi340
+Art. 99 a 104341
+Art. 104bis 342
+Art. 104ter 343
+Art. 105 e 106344
+Art. 106bis 345
+Art. 107346
+Art. 107bis 347
 
-339
 340
-
 341
 
 342
@@ -3926,6 +3949,8 @@ Art. 107bis 346
 345
 
 346
+
+347
 
 58
 
@@ -3960,8 +3985,8 @@ dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 200
 
 OAI
 
-...347
-Art. 108348
+...348
+Art. 108349
 
 Diritto ai sussidi
 
@@ -3971,13 +3996,13 @@ specializzato e autoaiuto – agli invalidi per prestazioni che forniscono nell�
 degli invalidi a livello svizzero o di regione linguistica. Le organizzazioni devono
 dedicarsi interamente o in larga misura all’aiuto agli invalidi e possono delegare a
 terzi una parte della fornitura delle prestazioni. In caso di prestazioni simili, sono
-tenute a concludere accordi reciproci onde armonizzare le loro offerte rispettive.349
+tenute a concludere accordi reciproci onde armonizzare le loro offerte rispettive.350
 2 L’Ufficio federale conclude con le organizzazioni secondo il capoverso 1 contratti
 
 di prestazioni di al massimo quattro anni sulle prestazioni computabili. Se risulta
 impossibile concludere un contratto, l’Ufficio federale emana una decisione sul
-diritto ai sussidi suscettibile di essere impugnata mediante ricorso.350
-Art. 108bis 351 Prestazioni computabili
+diritto ai sussidi suscettibile di essere impugnata mediante ricorso.351
+Art. 108bis 352 Prestazioni computabili
 1 Sussidi sono versati per le prestazioni seguenti fornite in Svizzera in modo finaliz-
 
 zato ed economico:
@@ -3991,13 +4016,13 @@ corsi per invalidi o i loro familiari;
 
 c.
 
-…352
+…353
 
 d.
 
 prestazioni per il sostegno e la promozione dell’integrazione degli invalidi;
 
-e.353 accompagnamento a domicilio.
+e.354 accompagnamento a domicilio.
 2 L’Ufficio federale definisce le prestazioni dettagliatamente. L’attività del comitato
 
 e delle assemblee sociali e di delegati, nonché le collette per l’acquisizione dei mezzi
@@ -4005,17 +4030,17 @@ finanziari non sono considerate prestazioni computabili.
 3 Nel
 
 quadro dell’accompagnamento a domicilio sono computabili al massimo
-quattro ore d’assistenza settimanali per invalido.354
+quattro ore d’assistenza settimanali per invalido.355
 
-347
 348
 349
 350
 351
 352
-
 353
+
 354
+355
 
 Abrogato dal n. I dell’O del 26 gen. 2011, con effetto dal 1° gen. 2011 (RU 2011 561).
 Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
@@ -4038,14 +4063,14 @@ Introdotto dal n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 108ter 355 Condizioni
+Art. 108ter 356 Condizioni
 1 Sussidi sono versati soltanto se il bisogno di prestazioni secondo l’articolo 108bis è
 
 provato. L’Ufficio federale emana direttive a questo scopo.
 2 Le organizzazioni provvedono al rilevamento statistico delle prestazioni e dei loro
 
 beneficiari e adempiono le esigenze relative alla contabilità e alla qualità delle prestazioni fornite. L’Ufficio federale emana direttive a questo scopo.
-Art. 108quater 356
+Art. 108quater 357
 
 Calcolo e ammontare dei sussidi
 
@@ -4064,23 +4089,23 @@ deve superare la crescita potenziale del prodotto interno lordo reale.
 4 L’Ufficio federale può concedere un supplemento per l’assunzione di invalidi nelle
 
 organizzazioni. Il supplemento annuo corrisponde al 2 % al massimo del totale dei
-sussidi versati per l’ultimo anno del periodo contrattuale precedente.357
-Art. 109358
-Art. 109bis 359
-Art. 110360
+sussidi versati per l’ultimo anno del periodo contrattuale precedente.358
+Art. 109359
+Art. 109bis 360
+Art. 110361
 
 Procedura
 
 1 Le organizzazioni di aiuto privato agli invalidi secondo l’articolo 108 capoverso 1
 
 che intendono ottenere sussidi devono presentare una richiesta all’Ufficio federale.
-355
 356
-
 357
+
 358
 359
 360
+361
 
 60
 
@@ -4093,7 +4118,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 (RU 2005 5635).
 Abrogato dal n. I dell’O del 26 gen. 2011, con effetto dal 1° gen. 2011 (RU 2011 561).
 Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del
-4 dic. 2000 (RU 2001 89).
+4 dic. 2000, con effetto dal 1° gen. 2001 (RU 2001 89).
 Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1199).
 
@@ -4108,7 +4133,7 @@ conclusione di un contratto di prestazioni.
 periodo di durata del contratto, entro sei mesi a contare dalla fine dell’esercizio
 annuale. Prima della sua scadenza, il termine può essere prorogato dietro richiesta
 scritta debitamente motivata. L’inosservanza, senza ragioni valide, del termine ordinario o prorogato comporta una riduzione del sussidio di un quinto per ritardi fino a
-un mese e poi di un altro quinto per ogni ulteriore mese di ritardo.361
+un mese e poi di un altro quinto per ogni ulteriore mese di ritardo.362
 3 I versamenti di sussidi sono effettuati in due rate all’anno.
 4 Il versamento di un sussidio più elevato in cambio di prestazioni più estese di
 
@@ -4118,11 +4143,11 @@ contrattuale in corso e soltanto previa modifica del contratto.
 
 sull’utilizzazione dei sussidi e a autorizzare gli organi di controllo a consultare i
 conti.
-Art. 111 a 114362
+Art. 111 a 114363
 
-Capo nono363: Disposizioni finali e transitorie
-Art. 115364
-Art. 116365
+Capo nono364: Disposizioni finali e transitorie
+Art. 115365
+Art. 116366
 Art. 117
 
 Entrata in vigore e esecuzione
@@ -4131,26 +4156,27 @@ Entrata in vigore e esecuzione
 
 anche alle richieste presentate nel 1960, ma non ancora risolte alla data della sua
 entrata in vigore.
-2 …366
+2 …367
 3 Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
 
-361
 362
-
 363
+
 364
 365
 366
+367
 
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1374).
 Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto
 dal 1° gen. 2008 (RU 2007 5823).
-Nuova numerazione giusta il n. II del DCF del 15 gen. 1968 (RU 1968 43).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Abrogato dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Abrogato dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968
+(RU 1968 43).
+Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
+Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
 
 61
 
@@ -4160,32 +4186,32 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 4 L’Ufficio federale emana le disposizioni d’esecuzione relative agli articoli 108–
 
-110.367
+110.368
 
-Disposizioni finali della modifica del 21 gennaio 1987368
-Disposizioni finali della modifica del 1° luglio 1987369
-Disposizione finale della modifica del 15 giugno 1992370
+Disposizioni finali della modifica del 21 gennaio 1987369
+Disposizioni finali della modifica del 1° luglio 1987370
+Disposizione finale della modifica del 15 giugno 1992371
 La presente modificazione si applica a ogni ufficio AI e alla cassa di compensazione
 interessata a partire dall’entrata in vigore della legge cantonale d’applicazione rispettivamente a partire dall’istituzione dell’ufficio AI per gli assicurati residenti
 all’estero.
 
-Disposizione finale della modifica del 27 settembre 1993371
-Le nuove disposizioni dell’articolo 21bis capoversi 1372 e 4 lettera a sono applicabili
+Disposizione finale della modifica del 27 settembre 1993372
+Le nuove disposizioni dell’articolo 21bis capoversi 1373 e 4 lettera a sono applicabili
 per la determinazione d’indennità giornaliere il cui diritto nasce dopo l’entrata in
 vigore di questa modificazione.
 
-Disposizione finale della modifica del 29 novembre 1995373
-
-367
+Disposizione finale della modifica del 29 novembre 1995374
 
 368
 
 369
 
 370
+
 371
 372
 373
+374
 
 62
 
@@ -4210,22 +4236,22 @@ con effetto dal 1° gen. 2008 (RU 2007 5823).
 
 OAI
 
-Disposizione finale della modifica del 28 febbraio 1996374
-Disposizione finale della modifica del 25 novembre 1996375
-Disposizione finale della modifica del 30 ottobre 1996376
+Disposizione finale della modifica del 28 febbraio 1996375
+Disposizione finale della modifica del 25 novembre 1996376
+Disposizione finale della modifica del 30 ottobre 1996377
 1 A partire dall’entrata in vigore della presente modifica, la prova del bisogno ai
 
-sensi dell’articolo 108377 deve essere fornita per le nuove offerte di servizi.
-2 Dal 1° gennaio 2000, la prova del bisogno ai sensi dell’articolo 108378 dev’essere
+sensi dell’articolo 108378 deve essere fornita per le nuove offerte di servizi.
+2 Dal 1° gennaio 2000, la prova del bisogno ai sensi dell’articolo 108379 dev’essere
 
 fornita per tutte le offerte di servizi.
 
-Disposizione finale della modifica del 2 febbraio 2000379
-Disposizione finale della modifica del 4 dicembre 2000380
+Disposizione finale della modifica del 2 febbraio 2000380
+Disposizione finale della modifica del 4 dicembre 2000381
 1 Per i provvedimenti d’integrazione in corso al momento dell’entrata in vigore della
 
 presente modifica rimangono valide le disposizioni della presente ordinanza e
-dell’ordinanza del 26 maggio 1961381 concernente l’assicurazione facoltativa per la
+dell’ordinanza del 26 maggio 1961382 concernente l’assicurazione facoltativa per la
 vecchiaia, i superstiti e l’invalidità degli Svizzeri dell’estero, in vigore fino al
 31 dicembre 2000, nella misura in cui siano più favorevoli per le persone interessate.
 2 Le nuove disposizioni concernenti i provvedimenti d’integrazione sono applicabili
@@ -4238,16 +4264,16 @@ presente modifica.
 
 tre anni.
 
-374
-
 375
 
 376
+
 377
 378
 379
 380
 381
+382
 
 RU 1996 1005. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
@@ -4269,13 +4295,13 @@ l’invalidità (OAF).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Disposizioni finali della modifica del 12 febbraio 2003382
-Disposizioni finali della modifica del 2 luglio 2003383
-Disposizioni finali della modifica del 21 maggio 2003384
+Disposizioni finali della modifica del 12 febbraio 2003383
+Disposizioni finali della modifica del 2 luglio 2003384
+Disposizioni finali della modifica del 21 maggio 2003385
 1 Se una rendita per caso di rigore assegnata in virtù della versione previgente
 
 dell’articolo 28 LAI è soppressa con l’entrata in vigore della modifica del 21 marzo
-2003385 della LAI (IV revisione AI), l’autorità cantonale competente esamina l’importo della prestazione complementare accordata precedentemente e lo aumenta
+2003386 della LAI (IV revisione AI), l’autorità cantonale competente esamina l’importo della prestazione complementare accordata precedentemente e lo aumenta
 eventualmente a partire dall’entrata in vigore della modifica legislativa.
 2 Dall’entrata in vigore della modifica del 21 marzo 2003 della LAI (IV revisione
 
@@ -4299,18 +4325,18 @@ passaggio dal controllo periodico a quello annuale degli uffici AI da parte
 dell’Ufficio federale conformemente all’articolo 92 capoverso 3 avviene al più tardi
 due anni dopo l’entrata in vigore della presente modifica.
 
-Disposizioni finali della modifica del 28 gennaio 2004386
+Disposizioni finali della modifica del 28 gennaio 2004387
 
-382
 383
+384
 
 Abrogato dal n. II dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 RU 2003 2181. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 con effetto dal 1° gen. 2008 (RU 2007 5823).
-384 RU 2003 3859
-385 RU 2003 3837
-386 Abrogato dal n. II dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+385 RU 2003 3859
+386 RU 2003 3837
+387 Abrogato dal n. II dell'O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 
 64
 
@@ -4319,9 +4345,9 @@ con effetto dal 1° gen. 2008 (RU 2007 5823).
 OAI
 
 Disposizioni transitorie della modifica del 6 ottobre 2006 (5a revisione
-dell’AI)387
+dell’AI)388
 Importo degli assegni familiari
-Fino all’entrata in vigore della legge federale del 24 marzo 2006388 sugli assegni
+Fino all’entrata in vigore della legge federale del 24 marzo 2006389 sugli assegni
 familiari, in riferimento all’articolo 21septies capoverso 4 si applicano i seguenti
 importi mensili:
 a.
@@ -4338,12 +4364,12 @@ delle disposizioni transitorie della 5a revisione dell’AI, la deduzione per le
 vitto e alloggio conformemente agli articoli 21octies capoverso 1 e 22 capoverso 5
 lettera b ammonta a 18 franchi.
 
-Disposizioni transitorie della modifica del 16 novembre 2011389
+Disposizioni transitorie della modifica del 16 novembre 2011390
 1 Hanno diritto al contributo per l’assistenza anche gli assicurati minorenni che in
 
-virtù dell’ordinanza del 10 giugno 2005390 concernente il progetto pilota «Budget di
+virtù dell’ordinanza del 10 giugno 2005391 concernente il progetto pilota «Budget di
 assistenza» sono stati ammessi a partecipare al progetto pilota e che al momento
-dell’entrata in vigore della modifica del 16 novembre 2011391 della presente ordinanza non adempiono le condizioni di cui all’articolo 39a ma le adempiranno entro
+dell’entrata in vigore della modifica del 16 novembre 2011392 della presente ordinanza non adempiono le condizioni di cui all’articolo 39a ma le adempiranno entro
 il 31 dicembre 2012.
 2 Agli assicurati maggiorenni con una capacità limitata di esercitare i diritti civili che
 
@@ -4359,14 +4385,14 @@ valere prima di questa data.
 4 In caso di interruzione per malattia, infortunio o maternità dei provvedimenti di
 
 reintegrazione attuati conformemente alla lettera a capoverso 2 della disposizione
-finale della modifica del 18 marzo 2011392 della LAI, l’assicurato continua a ricevere la rendita.
+finale della modifica del 18 marzo 2011393 della LAI, l’assicurato continua a ricevere la rendita.
 
-387
 388
 389
 390
 391
 392
+393
 
 RU 2007 5155
 RS 836.2
