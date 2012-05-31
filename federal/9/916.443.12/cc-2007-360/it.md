@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/360"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA)"
 short: "OITA"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20081001-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione e il transito per via aerea
 di animali provenienti da Paesi terzi
 (OITA)
-del 18 aprile 2007 (Stato 1° ottobre 2008)
+del 18 aprile 2007 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 9 della legge del 9 marzo 19781 sulla protezione degli animali;
@@ -201,7 +201,7 @@ Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4167).
 RS 455.1
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
+www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4167).
 
@@ -273,7 +273,7 @@ glianza veterinaria ufficiale.
 
 4
 
-Introdotto dal n. II 4 dell’O del 14 mag. 2008 (RU 2008 2275).
+Introdotto dal n. II 4 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4167 4867).
 RS 916.401
@@ -384,9 +384,11 @@ Art 14a27
 
 Partite destinate direttamente a un Paese terzo
 
-1 Alle partite provenienti da Paesi terzi e trasportate direttamente dal territorio d’im-
+1 Alle
 
-portazione in un Paese terzo, si applica l’articolo 14 capoversi 1 e 3–5.
+partite provenienti da Paesi terzi e trasportate direttamente dal territorio
+d’importazione in un Paese terzo, si applica l’articolo 14 capoversi 1 e 3–5.
+
 2 L’UFV indica in una direttiva tecnica come effettuare la notificazione preventiva
 
 per tali partite.
@@ -399,9 +401,6 @@ Controllo veterinario di confine
 1 Gli animali devono essere controllati dal servizio veterinario di confine presso il
 
 posto d’ispezione frontaliero designato dal servizio stesso.
-2 L’UFV può ridurre le frequenza dei controlli fisici e d’identità per gli animali
-
-provenienti dai Paesi di cui all’articolo 16 della direttiva 91/496/CEE28.29
 
 26
 27
@@ -416,6 +415,9 @@ Importazione e transito per via aerea di animali provenienti da Paesi terzi
 
 916.443.12
 
+2 L’UFV può ridurre le frequenza dei controlli fisici e d’identità per gli animali
+
+provenienti dai Paesi di cui all’articolo 16 della direttiva 91/496/CEE28.29
 3 Gli animali che soddisfano le condizioni d’importazione o di transito vengono
 
 rilasciati dal servizio veterinario di confine.
@@ -460,15 +462,11 @@ effettuare un controllo d’identità o un controllo fisico se ciò si rende nec
 ragioni di salute degli animali, di sicurezza alimentare o di protezione degli animali.
 6 Il servizio veterinario di confine:
 
-a.32 rilascia alla persona soggetta all’obbligo di dichiarazione una copia autenticata del certificato veterinario e ne conserva l’originale; e
-
 28
 
 29
 30
 31
-
-32
 
 Direttiva del Consiglio 91/496/CEE del 15 lug. 1991 che fissa i principi relativi
 all’organizzazione dei controlli veterinari per gli animali che provengono dai paesi terzi e
@@ -482,17 +480,17 @@ Direttiva del Consiglio 91/496/CEE del 15 lug. 1991 che fissa i principi relativ
 all’organizzazione dei controlli veterinari per gli animali che provengono dai Paesi
 terzi e che sono introdotti nella Comunità e che modifica le direttive 89/662/CEE,
 90/425/CEE e 90/675/CEE, GU L 268 del 24 set. 1991, pag. 56.
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4167).
 
 7
 
 916.443.12
+
+Agricoltura
+
+a.32 rilascia alla persona soggetta all’obbligo di dichiarazione una copia autenticata del certificato veterinario e ne conserva l’originale; e
 b.
 
 Art. 18
-
-Agricoltura
 
 attesta che i controlli non hanno dato adito a contestazioni; se sono stati prelevati campioni indica i risultati o, in loro assenza, il termine entro cui
 saranno disponibili.
@@ -516,19 +514,23 @@ DVCE
 1 Il documento veterinario comune di entrata (DVCE) va compilato in tutte le sue
 
 parti per ogni partita che deve essere controllata dal servizio veterinario di confine.
-La parte 1 viene compilata dalla persona soggetta all’obbligo di dichiarazione, le
-parti restanti dal servizio veterinario di confine. Per le partite di cui all’articolo 14a
-capoverso 1 il DVCE non deve essere compilato.33
-2 Per quanto riguarda le partite importate da un importatore con sede nel territorio
-
-d’importazione o fatte transitare attraverso uno Stato membro dell’Unione europea,
-la parte 1 del DVCE deve essere compilata elettronicamente mediante Traces. Per le
-altre partite la parte 1 del DVCE può essere presentata in formato cartaceo.34
+La parte 1 deve essere compilata elettronicamente mediante Traces dalla persona
+soggetta all’obbligo di dichiarazione, le parti restanti dal servizio veterinario di
+confine. Per le partite di cui all’articolo 14a capoverso 1 il DVCE non deve essere
+compilato.33
+2 ...34
 3 La persona soggetta all’obbligo di dichiarazione trasmette per fax, a titolo di noti-
 
 ficazione preventiva, la parte 1 del DVCE al servizio veterinario di confine prima
 dell’arrivo degli animali.35
 4 Il servizio veterinario di confine:
+
+32
+33
+34
+35
+
+8
 
 a.
 
@@ -543,19 +545,11 @@ c.
 consegna il DVCE debitamente compilato alla persona soggetta all’obbligo
 di dichiarazione affinché questa lo inoltri all’ufficio doganale.
 
-5 L’ufficio doganale restituisce il DVCE alla persona soggetta all’obbligo di dichia-
-
-razione dopo l’imposizione doganale.
-33
-34
-35
-
-8
-
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4167).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2861).
+Abrogato dal n. I dell’O del 9 mag. 2012, con effetto dal 1° giu. 2012 (RU 2012 2861).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4167).
 
@@ -563,6 +557,9 @@ Importazione e transito per via aerea di animali provenienti da Paesi terzi
 
 916.443.12
 
+5 L’ufficio doganale restituisce il DVCE alla persona soggetta all’obbligo di dichia-
+
+razione dopo l’imposizione doganale.
 6 Il Il DVCE accompagna gli animali fino alla prima azienda di destinazione nel
 
 territorio d’importazione o in uno Stato membro dell’Unione europea.36
@@ -616,8 +613,6 @@ competente dell’arrivo di una partita conformemente al capoverso 2 lettera d.
 5 Se ha motivo di ritenere che una partita non sia giunta all’azienda di destinazione o
 
 al posto d’ispezione frontaliero entro i termini previsti, oppure che non siano stati
-adempiuti gli oneri, il servizio veterinario di confine informa l’autorità di controllo
-competente.
 36
 37
 38
@@ -635,6 +630,8 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 
 Agricoltura
 
+adempiuti gli oneri, il servizio veterinario di confine informa l’autorità di controllo
+competente.
 6 Se ricevono una notificazione da un posto d’ispezione frontaliero dell’Unione
 
 europea concernente una partita destinata al territorio d’importazione, le autorità di
@@ -651,14 +648,21 @@ colo 14.
 lasceranno il territorio d’importazione o l’Unione europea a destinazione di un Paese
 terzo. Il posto d’ispezione frontaliero informa il servizio veterinario di confine
 svizzero quando gli animali hanno lasciato l’Unione europea.40
-3 Se ha motivo di ritenere che una partita non abbia lasciato il territorio d’importazione o dell’Unione europea entro i termini previsti, il servizio veterinario di confine
-informa l’Amministrazione delle dogane. Quest’ultima compie ulteriori accertamenti. Se l’esportazione dal territorio d’importazione o l’uscita dall’Unione europea non
-possono essere dimostrate, l’UFV informa gli Stati membri dell’Unione europea
-attraverso cui doveva transitare la partita.41
+3 Se
+
+ha motivo di ritenere che una partita non abbia lasciato il territorio
+d’importazione o dell’Unione europea entro i termini previsti, il servizio veterinario
+di confine informa l’Amministrazione delle dogane. Quest’ultima compie ulteriori
+accertamenti. Se l’esportazione dal territorio d’importazione o l’uscita dall’Unione
+europea non possono essere dimostrate, l’UFV informa gli Stati membri dell’Unione
+europea attraverso cui doveva transitare la partita.41
+
 4 Se
 
 ricevono una notificazione da parte di un posto d’ispezione frontaliero
-dell’Unione europea concernente una partita in transito attraverso il territorio d’importazione, le autorità di controllo gli confermano l’arrivo e il risultato dei controlli.42
+dell’Unione europea concernente una partita in transito attraverso il territorio
+d’importazione, le autorità di controllo gli confermano l’arrivo e il risultato dei
+controlli.42
 Art. 22
 
 Partite non conformi
@@ -694,11 +698,6 @@ e.
 
 gli animali non sono idonei al trasporto;
 
-f.
-
-i certificati veterinari ufficiali o il DVCE non sono conformi alle norme
-vigenti;
-
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4167).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
@@ -711,6 +710,11 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 Importazione e transito per via aerea di animali provenienti da Paesi terzi
 
 916.443.12
+
+f.
+
+i certificati veterinari ufficiali o il DVCE non sono conformi alle norme
+vigenti;
 
 g.
 
@@ -771,11 +775,6 @@ Respingimento
 Il servizio veterinario di confine decide il respingimento degli animali entro un
 termine da esso stabilito, purché non vi si oppongano motivi contemplati dalla
 legislazione sulle epizoozie e sulle derrate alimentari.
-Art. 25
-
-Confisca
-
-1 Il servizio veterinario di confine confisca:
 
 43
 
@@ -784,8 +783,13 @@ RS 916.401
 11
 
 916.443.12
+Art. 25
 
 Agricoltura
+
+Confisca
+
+1 Il servizio veterinario di confine confisca:
 
 a.
 
@@ -812,8 +816,9 @@ delle carni.
 
 macellazione in seguito a tale esame e di tutti gli altri animali.
 4 La persona soggetta all’obbligo di dichiarazione è tenuta a eliminare le carcasse
-secondo le disposizioni dell’ordinanza del 23 giugno 200445 concernente l’eliminazione dei sottoprodotti di origine animale. Il servizio veterinario di confine sorveglia
-l’eliminazione.
+secondo le disposizioni dell’ordinanza del 23 giugno 200445 concernente
+l’eliminazione dei sottoprodotti di origine animale. Il servizio veterinario di confine
+sorveglia l’eliminazione.
 5 Le carcasse degli animali senza proprietario che sono stati confiscati vengono
 
 consegnate al centro di raccolta designato dal Cantone. La Confederazione rimborsa
@@ -847,7 +852,8 @@ all’obbligo di dichiarazione.
 12
 
 RS 817.190
-RS 916.441.22
+[RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2,
+2008 1189. RU 2011 2699 all. 8 n. I]. Vedi ora l'O del 25 mag. 2011 (RS 916.441.22).
 RS 817.190
 
 Importazione e transito per via aerea di animali provenienti da Paesi terzi

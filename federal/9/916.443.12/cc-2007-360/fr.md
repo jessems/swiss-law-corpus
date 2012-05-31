@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/360"
 title: "Ordonnance du 18 avril 2007 concernant l'importation et le transit d'animaux par voie aérienne en provenance de pays tiers (OITA)"
 short: "OITA"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20081001-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par voie aérienne en provenance de pays tiers
 916.443.12
 
 (OITA)
-du 18 avril 2007 (Etat le 1er octobre 2008)
+du 18 avril 2007 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 9 de la loi fédérale du 9 mars 1978 sur la protection des animaux1,
@@ -203,14 +203,14 @@ est autorisée, y compris les mesures de sauvegarde à prendre;
 
 b.
 
-les certificats, et
+les certificats; et
 
 Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4167).
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4167).
 RS 455.1
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
+www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
 
 3
 
@@ -219,7 +219,7 @@ http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
 Agriculture
 
 c.17 les mesures de quarantaine à prendre avant et après le transport des animaux
-dans le territoire d’importation
+dans le territoire d’importation.
 5 Si les textes législatifs ou les modifications de textes législatifs visés à l’al. 4
 
 concernent des détails techniques mineurs, les références peuvent être publiées par
@@ -251,7 +251,7 @@ Quarantaine et surveillance vétérinaire officielle
 
 a.
 
-dans une station de quarantaine agréée par l’OVF et remplissant les exigences fixées dans l’annexe, ou
+dans une station de quarantaine agréée par l’OVF et remplissant les exigences fixées dans l’annexe; ou
 
 b.
 
@@ -461,7 +461,7 @@ n’a été conclue;
 
 b.
 
-s’ils sont composés d’animaux de boucherie, ou
+s’ils sont composés d’animaux de boucherie; ou
 
 c.
 
@@ -536,24 +536,18 @@ Art. 19
 
 DVCE
 
-1 Un document vétérinaire commun d’entrée (DVCE)
+1 Le document vétérinaire commun d’entrée (DVCE) doit être rempli entièrement
 
-doit être entièrement rempli
-pour chaque lot que le Service vétérinaire de frontière a à contrôler. La partie 1 du
-document doit être remplie par la personne assujettie à l’obligation de déclarer, les
-autres parties par le Service vétérinaire de frontière. Il n’y a pas besoin de remplir de
-DVCE pour les lots visés à l’art. 14a, al. 1.33
-
-2 Si
-
-les animaux sont importés par un importateur domicilié sur le territoire
-d’importation ou qu’ils poursuivent leur route via un Etat membre de l’Union européenne, la partie 1 du DVCE doit être remplie électroniquement dans le système
-Traces. Pour les autres animaux, la partie 1 du DVCE peut être présentée sur
-papier.34
-
+pour chaque lot qui doit être contrôlé par le Service vétérinaire de frontière. La
+partie 1 du document doit être remplie électroniquement dans le système Traces par
+la personne assujettie à l’obligation de déclarer, les autres parties, par le Service
+vétérinaire de frontière. Il ne faut pas remplir de DVCE pour les lots visés à
+l’art. 14a, al. 1.33
+2 …34
 3 La personne assujettie à l’obligation de déclarer transmet la partie 1 du DVCE au
 
 Service vétérinaire de frontière par fax avant l’arrivée des animaux. Cette transmission tient lieu d’annonce préalable du lot.35
+4 Le Service vétérinaire de frontière:
 
 32
 33
@@ -562,30 +556,27 @@ Service vétérinaire de frontière par fax avant l’arrivée des animaux. Cett
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4167).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4167).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4167).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4167).
-
-Importation et transit d’animaux par voie aérienne en provenance de pays tiers
-
-916.443.12
-
-4 Le Service vétérinaire de frontière:
-
 a.
 
 remplit la partie 2 et les autres parties requises du DVCE et les signe, lorsque le contrôle vétérinaire est terminé;
 
 b.
 
-saisit les données du DVCE dans Traces, et
+saisit les données du DVCE dans Traces; et
+
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4167).
+Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2861).
+Abrogé par le ch. I de l’O du 9 mai 2012, avec effet au 1er juin 2012 (RO 2012 2743).
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4167).
+
+Importation et transit d’animaux par voie aérienne en provenance de pays tiers
 
 c.
+
+916.443.12
 
 rend le DVCE dûment rempli à la personne assujettie à l’obligation de déclarer pour qu’elle le remette au bureau de douane.
 
@@ -637,6 +628,12 @@ frontière complet.
 3 Le résultat des contrôles effectués par le Service vétérinaire de frontière doit être
 
 communiqué au Service vétérinaire de frontière du pays de destination des animaux.
+4 L’exploitation de destination informe l’autorité de contrôle compétente de l’arrivée
+
+des animaux visés à l’al. 2, let. a à c. Cette autorité contrôle en particulier les lots
+arrivés et le respect des charges et informe le Service vétérinaire de frontière par le
+biais de Traces de l’arrivée des animaux et du résultat des contrôles dans les 15 jours
+qui suivent la livraison. Le poste d’inspection frontalier de l’Etat membre de l’Union
 
 36
 37
@@ -655,12 +652,6 @@ Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1
 
 Agriculture
 
-4 L’exploitation de destination informe l’autorité de contrôle compétente de l’arrivée
-
-des animaux visés à l’al. 2, let. a à c. Cette autorité contrôle en particulier les lots
-arrivés et le respect des charges et informe le Service vétérinaire de frontière par le
-biais de Traces de l’arrivée des animaux et du résultat des contrôles dans les 15 jours
-qui suivent la livraison. Le poste d’inspection frontalier de l’Etat membre de l’Union
 européenne informe l’autorité de contrôle compétente de l’arrivée des animaux visés
 à l’al. 2, let, d.
 5 Si le Service vétérinaire de frontière dispose d’indices faisant penser qu’un lot
@@ -698,6 +689,11 @@ lot aurait dû transiter.41
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné à
 transiter par le territoire d’importation, elles confirment audit poste d’inspection
 l’arrivée du lot et l’informent des résultats des contrôles effectués.42
+Art. 22
+
+Lots non conformes
+
+1 L’importation et le transit sont interdits, lorsque les contrôles révèlent:
 
 39
 40
@@ -705,6 +701,15 @@ l’arrivée du lot et l’informent des résultats des contrôles effectués.42
 42
 
 10
+
+a.
+
+que les animaux ne remplissent pas les conditions d’importation ou de transit;
+
+b.
+
+que les animaux sont atteints ou suspectés d’être atteints d’une maladie
+contagieuse ou d’être porteurs d’un agent épizootique;
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4167).
@@ -717,22 +722,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1
 
 Importation et transit d’animaux par voie aérienne en provenance de pays tiers
 
-Art. 22
-
 916.443.12
-
-Lots non conformes
-
-1 L’importation et le transit sont interdits, lorsque les contrôles révèlent:
-
-a.
-
-que les animaux ne remplissent pas les conditions d’importation ou de transit;
-
-b.
-
-que les animaux sont atteints ou suspectés d’être atteints d’une maladie
-contagieuse ou d’être porteurs d’un agent épizootique;
 
 c.
 
@@ -755,7 +745,7 @@ que le certificat vétérinaire ou le DVCE n’est pas conforme aux prescription
 g.
 
 que le poste d’inspection frontalier n’est pas agréé pour le contrôle de
-l’espèce animale en question, ou
+l’espèce animale en question; ou
 
 h.
 
@@ -777,7 +767,7 @@ si les animaux:
 1. sont atteints d’une épizootie,
 2. sont suspectés d’être atteints d’une épizootie,
 3. sont suspectés de véhiculer des agents épizootiques, ou
-4. présentent un autre risque pour la santé humaine ou la santé animale, et
+4. présentent un autre risque pour la santé humaine ou la santé animale; et
 
 c.
 
@@ -790,25 +780,15 @@ Séquestre
 
 1 Le Service vétérinaire de frontière séquestre:
 
-43
-
 a.
 
 les animaux atteints ou suspectés d’être atteints d’une épizootie, dans
-l’attente d’une décision sur les mesures à prendre, et
+l’attente d’une décision sur les mesures à prendre; et
 
 b.
 
 les animaux qui ne sont pas aptes à poursuivre leur route pour des raisons de
 protection des animaux.
-
-RS 916.401
-
-11
-
-916.443.12
-
-Agriculture
 
 2 Il héberge les animaux séquestrés aux frais et aux risques de la personne assujettie
 
@@ -816,7 +796,17 @@ Agriculture
 3 Il prend ensuite une mesure prévue aux art. 24 ou 25 en fonction de la situation ou
 
 libère les animaux.
+
+43
+
+RS 916.401
+
+11
+
+916.443.12
 Art. 24
+
+Agriculture
 
 Refoulement
 
@@ -841,7 +831,7 @@ les animaux séquestrés, s’ils n’ont pas été réexpédiés dans le délai
 
 c.
 
-les animaux abandonnés, et
+les animaux abandonnés; et
 
 d.
 
@@ -873,24 +863,29 @@ quarantaine et de la surveillance vétérinaire officielle.
 2 Si les conditions et les charges figurant sur la décision de mise en quarantaine ne
 
 sont pas respectées, l’OVF décide de la suite de la procédure sur demande du vétérinaire cantonal.
-44
-45
-
-12
-
-RS 817.190
-RS 916.441.22
-
-Importation et transit d’animaux par voie aérienne en provenance de pays tiers
-
-916.443.12
-
 3 Les
 
 animaux de boucherie sont régis par les dispositions de l’ordonnance du
 23 novembre 2005 concernant l’abattage des animaux et le contrôle des viandes46.
 
+44
+45
+
+46
+
+12
+
+RS 817.190
+[RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711 ch. II 2,
+2008 1189. RO 2011 2699 annexe 8 ch. I]. Voir actuellement l’O du 25 mai 2011
+(RS 916.441.22).
+RS 817.190
+
+Importation et transit d’animaux par voie aérienne en provenance de pays tiers
+
 Art. 27
+
+916.443.12
 
 Frais
 
@@ -903,10 +898,6 @@ Entrée en vigueur
 
 Art. 28
 La présente ordonnance entre en vigueur le 1er juillet 2007.
-
-46
-
-RS 817.190
 
 13
 
@@ -928,7 +919,7 @@ officiel;
 b.
 
 être située dans un lieu suffisamment éloigné d’unités d’élevage comportant
-des animaux réceptifs aux épizooties concernées, et
+des animaux réceptifs aux épizooties concernées; et
 
 c.
 
@@ -967,7 +958,7 @@ e.
 
 d’équipements appropriés permettant l’échange rapide d’informations par le
 biais de Traces avec les autres postes d’inspection frontaliers et les autorités
-vétérinaires compétentes, et
+vétérinaires compétentes; et
 
 f.
 
