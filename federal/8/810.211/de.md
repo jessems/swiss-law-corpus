@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20110901-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Organen, Geweben und Zellen
 810.211
 
 (Transplantationsverordnung)
-vom 16. März 2007 (Stand am 1. September 2011)
+vom 16. März 2007 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absatz 3,
@@ -1004,12 +1004,8 @@ a.
 
 die Unterlagen nach Artikel 29;
 
-b.
-
-Angaben zu deren Risiken für Mensch, Tier und Umwelt, einschliesslich der
-im Rahmen der Einschliessungsverordnung vom 25. August 199911 oder in
-einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
-
+b.11 Angaben zu deren Risiken für Mensch, Tier und Umwelt, einschliesslich der
+im Rahmen der Einschliessungsverordnung vom 9. Mai 201212 oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
 c.
 
 eine Bewertung des mit der Transplantation verbundenen Risikos für
@@ -1068,7 +1064,10 @@ unabhängige Expertinnen und Experten oder unabhängige Gremien beiziehen.
 der zuständigen Ethikkommission zur Kenntnis.
 
 11
+12
 
+Fassung gemäss Anhang 5 Ziff. 3 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 814.912
 
 15
@@ -1286,7 +1285,7 @@ beiten, die sie benötigen, um die ihnen nach dem Transplantationsgesetz übertr
 tionen sowie internationale Organisationen weitergeben.
 3 Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet
 
-werden, richten sich nach dem Bundesgesetz vom 19. Juni 199212 über den Datenschutz.
+werden, richten sich nach dem Bundesgesetz vom 19. Juni 199213 über den Datenschutz.
 Art. 49
 
 Datensicherheit
@@ -1294,7 +1293,7 @@ Datensicherheit
 Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung,
 Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich
 
-12
+13
 
 18
 
@@ -1304,27 +1303,27 @@ Transplantationsverordnung
 
 810.211
 
-die nach der Verordnung vom 14. Juni 199313 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
+die nach der Verordnung vom 14. Juni 199314 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
 
 3. Abschnitt: Stammzellenregister
 Art. 50
 
 Führung des Registers
 
-1 Die Schweizer Stiftung Blut-Stammzellen (Stiftung) wird mit der Führung des
+1 Die Blutspende SRK Schweiz AG (Blutspende SRK)15 wird mit der Führung des
 
 Stammzellenregisters nach Artikel 62 des Transplantationsgesetzes beauftragt.
-2 Das BAG schliesst mit der Stiftung zu diesem Zweck eine Vereinbarung ab, die
+2 Das BAG schliesst mit der Blutspende SRK zu diesem Zweck eine Vereinbarung
+ab, die namentlich auch die finanzielle Abgeltung der übertragenen Aufgaben durch
+den Bund regelt.
 
-namentlich auch die finanzielle Abgeltung der übertragenen Aufgaben durch den
-Bund regelt.
 Art. 51
 
 Aufgaben
 
-1 Die Stiftung bearbeitet alle Anfragen aus dem In- und Ausland, mit denen für eine
+1 Die Blutspende SRK bearbeitet alle Anfragen aus dem In- und Ausland, mit denen
 
-Patientin oder einen Patienten gewebeverträgliche Blut-Stammzellen gesucht werden.
+für eine Patientin oder einen Patienten gewebeverträgliche Blut-Stammzellen gesucht werden.
 2 Sie koordiniert die Entnahme, Gewebetypisierung und Transplantation von Blut-
 
 Stammzellen und stellt die Nachsorge des Gesundheitszustands der Spenderinnen
@@ -1337,8 +1336,11 @@ Meldepflicht
 
 1 Wer die zur Abklärung der Gewebeübereinstimmung notwendigen Daten bearbei-
 
-tet, muss diese der Stiftung melden.
+tet, muss diese der Blutspende SRK melden.
 2 Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
+
+14
+15
 
 a.
 
@@ -1360,15 +1362,10 @@ e.
 
 die Gewebemerkmale.
 
-9. Kapitel: Schlussbestimmungen
-Art. 53
-
-Nachführung der Anhänge
-
-Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
-der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nach13
-
 SR 235.11
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 19
 
@@ -1376,12 +1373,18 @@ SR 235.11
 
 Medizin und Menschenwürde
 
-führungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement vor.
+9. Kapitel: Schlussbestimmungen
+Art. 53
+
+Nachführung der Anhänge
+
+Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
+der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement vor.
 Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199614 über die Kontrolle von Transplantaten wird
+Die Verordnung vom 26. Juni 199616 über die Kontrolle von Transplantaten wird
 aufgehoben.
 Art. 55
 
@@ -1397,10 +1400,10 @@ Art. 56
 vor Inkrafttreten dieser Verordnung begonnen wurden, dürfen bis zur nächsten
 wesentlichen Änderung des Versuchsplans oder bis zum Ablauf der Bewilligung,
 längstens aber bis zum 1. Juli 2012, nach den Bestimmungen der Verordnung vom
-26. Juni 199615 über die Kontrolle von Transplantaten weitergeführt werden.
-2 …16
+26. Juni 199617 über die Kontrolle von Transplantaten weitergeführt werden.
+2 …18
 
-Art. 56a17
+Art. 56a19
 
 Übergangsbestimmung zur Änderung vom 10. September 2008
 
@@ -1413,10 +1416,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-14
-15
 16
 17
+18
+19
 
 20
 
@@ -1430,7 +1433,7 @@ Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 Transplantationsverordnung
 
 810.211
-Anhang 118
+Anhang 120
 (Art. 7, 27, 29 Abs. 1 Bst. a und 51 Abs. 3)
 
 Richtlinien
@@ -1438,34 +1441,34 @@ Richtlinien
 
 Ziffer II 1 und 2 sowie Ziffer III A–C der Medizinisch-ethischen Richtlinien
 der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung
-vom 24. Mai 201119.
+vom 24. Mai 201121.
 
 2.
 
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199620 (ICH-Leitlinie).
+Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199622 (ICH-Leitlinie).
 
 3.
 
 Richtlinien der World Marrow Donor Association in der Fassung vom
-1. November 200821.
+1. November 200823.
 
-18
+20
 
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010 (AS 2010 373) und
 Ziff. I der V des EDI vom 15. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3797).
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern kostenlos eingesehen werden. Er kann bei der Schweizerischen Akademie der
-Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel, bezogen oder unter der Internetadresse www.samw.ch > Ethik > Richtlinien abgerufen werden.
+Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel bezogen oder unter der Internetadresse www.samw.ch > Ethik > Richtlinien abgerufen werden.
 Der Text der Leitlinie kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
-19
-
-20
-
 21
+
+22
+
+23
 
 21
 
@@ -1473,16 +1476,16 @@ Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomediz
 
 Medizin und Menschenwürde
 
-Anhang 222
+Anhang 224
 (Art. 13, 14 Abs. 1 und 2, 16 Bst. d, 17 Bst. b, 18 Bst. b und 34 Bst. b)
 
 Internationale Regeln zur Sicherheit und Qualitätssicherung
 beim Umgang mit Organen, Geweben und Zellen
 Der Ratgeber des Europarates über die Sicherheit und die Qualitätssicherung von
-Organen, Geweben und Zellen in der Fassung von 200923 ist wie folgt anwendbar:
+Organen, Geweben und Zellen in der Fassung von 200925 ist wie folgt anwendbar:
 
-22
-23
+24
+25
 
 22
 
@@ -1509,31 +1512,31 @@ Abteilung Biomedizin, 3003 Bern kostenlos eingesehen oder gegen Verrechnung in f
 Transplantationsverordnung
 
 810.211
-Anhang 324
+Anhang 326
 (Art. 14 Abs. 2)
 
 Internationale Regeln der Guten Herstellungspraxis
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice; GMP) sind
 folgende Bestimmungen anwendbar:
 
-24
-25
-
 26
-
 27
+
+28
+
+29
 
 1.
 
-Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200325 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
+Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200327 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
 
 2.
 
-Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)26.
+Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)28.
 
 3.
 
-Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197027 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
+Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197029 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
@@ -1554,17 +1557,17 @@ werden.
 
 Medizin und Menschenwürde
 
-Anhang 428
+Anhang 430
 (Art. 14 Abs. 3)
 
 Internationale Regeln für den Umgang mit Blut-Stammzellen
 Als Regeln für den Umgang mit Blut-Stammzellen sind folgende Bestimmungen
 anwendbar:
 
-28
-29
-
 30
+31
+
+32
 
 24
 
@@ -1572,13 +1575,13 @@ anwendbar:
 
 Internationale Normen für die Entnahme, Aufbereitung und Transplantation
 von hämatopoietischen Stammzellen, Vierte Version in der Fassung vom
-Oktober 200829.
+Oktober 200831.
 
 2.
 
 Internationale Normen für die Entnahme, Aufbereitung, Testung, Lagerung,
 Auswahl und Abgabe von Nabelschnurblut, in der Fassung vom Dezember
-200830.
+200832.
 
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 12. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 373).
@@ -1592,7 +1595,7 @@ oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werde
 Transplantationsverordnung
 
 810.211
-Anhang 531
+Anhang 533
 (Art. 14 Abs. 3, 23 Abs. 2)
 
 Beurteilung der Spendetauglichkeit, Ausschluss von der Spende,
@@ -1629,7 +1632,7 @@ bei Personen:
 mit Ausnahme von Personen mit Retinoblastom, hämatologischen
 Neoplasien oder malignen Tumoren des Augenhintergrunds.
 
-31
+33
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
@@ -1911,9 +1914,9 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…32
+…34
 
-32
+34
 
 Die Änderungen können unter AS 2007 1961 konsultiert werden.
 
