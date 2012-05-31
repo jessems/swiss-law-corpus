@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2011-05-03"
-source: "https://www.lexfind.ch/tolv/4422/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/4424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2011
+Gesetzessammlung Appenzell I. Rh. – Mai 2012
 1
 
 172.111
@@ -22,7 +22,7 @@ vom 3. April 20011
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
-Art. 1
+Art. 13
 1
 
 Mit diesem Beschluss wird in Ausführung der Verordnung über die Departemente
@@ -41,8 +41,28 @@ Amtsstellen und Kommissionen zu.
 
 Jedes Departement bezeichnet einen Departementssekretär, welcher für den Verkehr mit der Standeskommission sowie mit den anderen Departementen und den
 ihnen unterstellten Amtsstellen zuständig ist.
-Art. 23
+5
+
+Legt die Standeskommission für eine von ihr gewählte Kommission oder ein Kommissionsmitglied nichts anderes fest, beginnt die Amtstätigkeit für neu gewählte
+Kommissionsmitglieder am 1. Juni, und es besteht keine Amtsperiode. Rücktritte
+sind spätestens 40 Tage im Voraus auf Ende Mai einzureichen.
+Art. 24
 Bau- und Umweltdepartement
+
+1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011 und
+15. Mai 2012
+2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
+3 Eingefügt (Abs. 5) durch StKB vom 15. Mai 2012 (Inkrafttreten: 1. Juni 2012).
+4 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
+3. Mai 2011
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Mai 2012
+
+172.111
+
+2
+
 1
 
 Amtsstellen:
@@ -52,18 +72,6 @@ Amtsstellen:
 – Amt für Umwelt
 – Jagd- und Fischereiverwaltung
 – Fachstelle Hochbau und Energie
-1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007 und 3. Mai 2011.
-2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
-3 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
-3. Mai 2011
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2011
-
-172.111
-
-2
-
 2
 
 Kommissionen:
@@ -103,23 +111,28 @@ Kommissionen:
 – Kommission für Erwachsenenbildung
 – Sportkommission
 – Maturitätskommission
-– Stiftungsrat "Pro Innerrhoden"
-– Stiftungsrat "Innerrhoder Kunststiftung"
-– Kinder- und Jugendkommission
-– Fachkommission Denkmalpflege
+1 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
+vom 3. Mai 2011.
+
+Gesetzessammlung Appenzell I. Rh. – Mai 2012
+3
+
+–
+–
+–
+–
+
+Stiftungsrat "Pro Innerrhoden"
+Stiftungsrat "Innerrhoder Kunststiftung"
+Kinder- und Jugendkommission
+Fachkommission Denkmalpflege
+
 3
 
 Weitere Aufgaben:
 – Freizeitgestaltung
 – Erwachsenenbildung
-1 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
-vom 3. Mai 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2011
-3
-
 4
-
 Administrativ zugewiesen:
 – Museum Appenzell
 Art. 41
@@ -156,6 +169,17 @@ Amtsstellen:
 – Kantonsarzt
 – Sozialamt
 – Vormundschaftsamt
+1 Abgeändert durch StKB vom 3. Mai 2011.
+2 Abgeändert durch StKB vom 3. Mai 2011.
+
+172.111
+
+Gesetzessammlung Appenzell I. Rh. – Mai 2012
+
+172.111
+
+4
+
 2
 
 Kommissionen:
@@ -165,17 +189,6 @@ Kommissionen:
 – Heimkommission Torfnest
 – Spitalrat
 – Kommission für Gesundheitsförderung
-1 Abgeändert durch StKB vom 3. Mai 2011.
-2 Abgeändert durch StKB vom 3. Mai 2011.
-
-172.111
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2011
-
-172.111
-
-4
-
 3
 
 Weitere Aufgaben:
@@ -216,20 +229,22 @@ Kommissionen:
 – Kantonale Schiesskommission
 – Verkehrserziehungskommission
 – Beratungskommission Strafanzeigen
-– Kantonaler Führungsstab
+1 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011.
+
+Gesetzessammlung Appenzell I. Rh. – Mai 2012
+5
+
+–
+
+172.111
+
+Kantonaler Führungsstab
+
 3
 
 Verbindungsdepartement für
 – Datenschutzbeauftragten
 – Gerichte
-
-1 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2011
-5
-
-172.111
-
 Art. 71
 Land- und Forstwirtschaftsdepartement
 1
@@ -269,36 +284,34 @@ Das Volkswirtschaftsdepartement wird in folgende Amtsstellen gegliedert:
 – Stiftungsaufsicht
 – Amt für öffentlichen Verkehr
 – Arbeitsamt
-– Betreibungs- und Konkursamt
-– Erbschaftsamt
-– Grundbuchamt
-2
-
-Kommissionen:
-– Wirtschaftsförderungskommission
 1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
 2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2011
+Gesetzessammlung Appenzell I. Rh. – Mai 2012
 
 172.111
 
 –
 –
 –
-–
-–
 
 6
 
-Einigungsstelle
-Grenzkommission
-Schlichtungsstelle Gleichstellung von Frau und Mann
-Tripartite Kommission
-Erbschaftsbehörden
+Betreibungs- und Konkursamt
+Erbschaftsamt
+Grundbuchamt
+
+2
+
+Kommissionen:
+– Wirtschaftsförderungskommission
+– Einigungsstelle
+– Grenzkommission
+– Schlichtungsstelle Gleichstellung von Frau und Mann
+– Tripartite Kommission
+– Erbschaftsbehörden
 Art. 91
 Ratskanzlei
-
 1
 
 Amtsstellen:
