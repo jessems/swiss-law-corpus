@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20110401-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.131.1
 
 (VIL)
-vom 23. November 1994 (Stand am 1. April 2011)
+vom 23. November 1994 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 6a, 8 Absätze 2 und 6, 12 Absätze 1 und 2,
@@ -154,7 +154,8 @@ Abflügen stets gewährleistet ist.6
 SR 700
 SR 0.748.0
 Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 
 748.131.1
 
@@ -219,7 +220,8 @@ AIP-Services, 8602 Wangen b. Dübendorf/www.skyguide.ch/de/AIMServices/Shop.*
 * Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 
 3
 
@@ -266,6 +268,7 @@ Projekt, so muss das geänderte Projekt den Betroffenen erneut zur Stellungnahme
 vorgelegt oder gegebenenfalls öffentlich aufgelegt werden.
 
 14
+
 15
 16
 17
@@ -273,13 +276,15 @@ vorgelegt oder gegebenenfalls öffentlich aufgelegt werden.
 4
 
 Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 [AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695
 Ziff. II 5. AS 2007 5101 Art. 52]. Siehe heute: die V vom 28. Sept. 2007 (SR 748.112.11).
 Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2010
+(AS 2000 703).
 
 748.131.1
 
@@ -491,7 +496,11 @@ dass er gegenüber dem Dritten jederzeit Anweisungen durchsetzen kann.
 2 Äussert sich das BAZL nicht innert 30 Tagen zur Übertragung, so gilt dies als
 
 Verzicht auf die Erhebung von Einwänden.22
+Art. 16
 
+Entzug
+
+1 Das UVEK entzieht die Konzession ohne Entschädigung, wenn:
 22
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
@@ -500,13 +509,8 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 7
 
 748.131.1
-Art. 16
 
 Luftfahrt
-
-Entzug
-
-1 Das UVEK entzieht die Konzession ohne Entschädigung, wenn:
 
 a.
 
@@ -566,15 +570,12 @@ Voraussetzung der Bewilligungserteilung
 
 Die Betriebsbewilligung wird erteilt bzw. die Änderung der Betriebsbewilligung wird
 genehmigt, wenn:
-a.
 
 8
 
+a.
+
 das Projekt den Zielen und Vorgaben des SIL entspricht;
-
-748.131.1
-
-Infrastruktur
 
 b.
 
@@ -584,6 +585,10 @@ verfügt, um einen rechtmässigen Betrieb aufrechtzuerhalten;
 c.
 
 das Betriebsreglement genehmigt werden kann.
+
+748.131.1
+
+Infrastruktur
 
 Art. 20
 
@@ -638,17 +643,7 @@ Inhalt
 Das Betriebsreglement regelt den Flugplatzbetrieb in allen Belangen. Es enthält Vorschriften über:23
 a.
 
-23
-
 die Organisation des Flugplatzes;
-
-Fassung gemäss Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
-
-9
-
-748.131.1
-
-Luftfahrt
 
 b.
 
@@ -663,7 +658,18 @@ d.
 die Benützung von Flugplatzanlagen durch Passagiere, Luft- und Bodenfahrzeuge sowie sonstige Benützer;
 
 e.24 die Bodenabfertigungsdienste.
+23
+24
+
+Fassung gemäss Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+
+9
+
+748.131.1
 Art. 23a25
+
+Luftfahrt
 
 Flugplatzhandbuch und Sicherheitsmanagement
 
@@ -687,15 +693,6 @@ Art. 24
 Gesuch
 
 Das Gesuch für die erstmalige Genehmigung oder die Änderung eines Betriebsreglements hat zu enthalten:
-
-24
-25
-26
-
-27
-
-10
-
 a.
 
 einen Entwurf des Reglements bzw. der Änderung des Reglements mit Erläuterung und Begründung;
@@ -707,7 +704,18 @@ der Umweltverträglichkeitsprüfung unterliegen, ist ein entsprechender Umweltve
 Nachweis zu erbringen, dass die Vorschriften über den Schutz der Umwelt
 eingehalten sind;
 
-Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+c.28 bei Auswirkungen auf den Flugbetrieb: den Nachweis, dass die Anforderungen der Flugsicherheit eingehalten sind, sowie alle Angaben, die für die
+Festsetzung oder Anpassung des Hindernisbegrenzungsflächen-Katasters erforderlich sind;
+
+25
+26
+
+27
+
+28
+
+10
+
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 Dieses Dokument kann beim Bundesamt in französischer und englischer Sprache
@@ -716,13 +724,13 @@ abonniert werden.
 Dieses Dokument kann beim Bundesamt in französischer und englischer Sprache
 eingesehen werden. Es kann auch im Buchhandel oder bei der ICAO bestellt oder
 abonniert werden.
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 
 748.131.1
 
 Infrastruktur
 
-c.28 bei Auswirkungen auf den Flugbetrieb: den Nachweis, dass die Anforderungen der Flugsicherheit eingehalten sind, sowie alle Angaben, die für die
-Festsetzung oder Anpassung des Hindernisbegrenzungsflächen-Katasters erforderlich sind;
 d.29 bei Auswirkungen auf die Lärmbelastung: alle Angaben, die für die Festlegung der zulässigen Lärmimmissionen gemäss Artikel 37a der Lärmschutz-Verordnung vom 15. Dezember 198630 erforderlich sind;
 e.31 gegebenenfalls Entwürfe der zu ändernden Sicherheitszonen von Flughäfen.
 Art. 25
@@ -759,8 +767,14 @@ Veröffentlichung
 Die wesentlichen Vorschriften über die Benutzung des Flugplatzes werden im AIP
 veröffentlicht. Dazu gehören namentlich die Vorschriften nach Artikel 23 Buchstaben
 b, c und d, soweit diese die Luftfahrzeuge betreffen.
+Art. 26
 
-28
+Anpassung durch das BAZL
+
+Das BAZL verfügt zur Anpassung an den rechtmässigen Zustand Änderungen des
+Betriebsreglements, wenn veränderte rechtliche oder tatsächliche Verhältnisse dies
+erfordern.
+
 29
 30
 31
@@ -769,8 +783,6 @@ b, c und d, soweit diese die Luftfahrzeuge betreffen.
 34
 35
 
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
-(AS 2008 595).
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 SR 814.41
@@ -788,16 +800,9 @@ Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 11
 
 748.131.1
-Art. 26
+Art. 2736
 
 Luftfahrt
-
-Anpassung durch das BAZL
-
-Das BAZL verfügt zur Anpassung an den rechtmässigen Zustand Änderungen des
-Betriebsreglements, wenn veränderte rechtliche oder tatsächliche Verhältnisse dies
-erfordern.
-Art. 2736
 
 Vorübergehende Abweichungen von den Betriebsverfahren
 
@@ -823,13 +828,6 @@ Gesuch
 
 verlangten Anzahl bei der Genehmigungsbehörde einzureichen. Das Gesuch muss
 namentlich enthalten:
-
-36
-37
-38
-
-12
-
 a.
 
 das Bauprojekt mit allen ortsüblichen Unterlagen, die für die Beurteilung
@@ -856,21 +854,31 @@ e.
 Angaben, wie Anforderungen nach sonstigen anwendbaren Bestimmungen
 von Bund und Kanton erfüllt werden;
 
-Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
-Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
-Ursprünglich: Art. 27a.
-
-748.131.1
-
-Infrastruktur
-
 f.
 
 Angaben über die Auswirkungen des Vorhabens auf den Betrieb des Flugplatzes;
 
 fbis.39 den Nachweis, dass die Anforderungen der Flugsicherheit erfüllt sind;
+
+36
+37
+38
+39
+
+12
+
+Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+Ursprünglich: Art. 27a.
+Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+
+748.131.1
+
+Infrastruktur
+
 g.
 
 allfällige Änderungen des Betriebsreglements, die mit dem Bauvorhaben in
@@ -924,24 +932,13 @@ beeinflusst, so sind die entsprechenden betrieblichen Belange ebenfalls im Plang
 2 Sofern die künftige Nutzung einer Flugplatzanlage, für die ein Plangenehmigungs-
 
 gesuch gestellt ist, nur sinnvoll erfolgen kann, wenn auch das Betriebsreglement geändert wird, so ist das Betriebsreglementsverfahren mit dem Plangenehmigungsverfahren zu koordinieren.
-
-39
-40
-
-Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
-SR 711
-
-13
-
-748.131.1
 Art. 27d
-
-Luftfahrt
 
 Voraussetzungen der Plangenehmigung
 
 1 Die Plangenehmigung wird erteilt, wenn das Projekt:
+
+40
 
 a.
 
@@ -950,6 +947,14 @@ den Zielen und Vorgaben des SIL entspricht;
 b.
 
 die Anforderungen nach Bundesrecht erfüllt, namentlich die luftfahrtspezifischen und technischen Anforderungen sowie die Anforderungen der Raumplanung, des Umwelt-, Natur- und Heimatschutzes.
+
+SR 711
+
+13
+
+748.131.1
+
+Luftfahrt
 
 2 Auf kantonales Recht gestützte Anträge sind zu berücksichtigen, soweit dadurch der
 Betrieb oder der Bau des Flugplatzes nicht übermässig behindert wird.
@@ -1012,17 +1017,13 @@ durch Dritte kontrollieren. Der Flugplatzhalter trägt die Kosten.
 
 schriften, Bedingungen und Auflagen veranlasst das BAZL die Herstellung des
 rechtmässigen Zustandes.
-14
-
-748.131.1
-
-Infrastruktur
-
 Art. 27h
 
 Projektierungszonen
 
 1 Gesuche betreffend die Festlegung von Projektierungszonen haben zu enthalten:
+
+14
 
 a.
 
@@ -1032,6 +1033,10 @@ b.
 
 eine Begründung, zu welchen Zwecken und für welche Zeitdauer das Gebiet
 freigehalten werden soll;
+
+748.131.1
+
+Infrastruktur
 
 c.
 
@@ -1088,13 +1093,9 @@ untergeordnete Abweichungen von genehmigten Plänen, sofern sicher ist,
 dass keine Interessen Dritter berührt sind und dass keine Konflikte mit der
 Raumplanung sowie den Anforderungen von Umwelt-, Natur- und Heimatschutz bestehen.
 
-15
-
-748.131.1
-
-Luftfahrt
-
 2 Absatz 1 findet keine Anwendung auf Bauvorhaben:
+
+41
 
 a.
 
@@ -1104,6 +1105,15 @@ Genehmigung erfordern; oder
 b.
 
 für die das BAZL eine luftfahrtspezifische Prüfung nach Artikel 9 vornimmt.41
+
+Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+
+15
+
+748.131.1
+
+Luftfahrt
 
 3 Alle Bauvorhaben sind mindestens zehn Arbeitstage vor Baubeginn dem BAZL zur
 
@@ -1134,17 +1144,24 @@ vollständigen Unterlagen mit, ob es das Projekt einer luftfahrtspezifischen Pr�
 unterziehen will. Eine Baubewilligung darf erst erteilt werden, nachdem das BAZL
 diese abgeschlossen hat.
 
-41
-42
+7. Abschnitt:47 Bodenabfertigungsdienste
+Art. 29a
+
+Anwendbare Bestimmungen
+
+Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flughäfen gelten die Richtlinie 96/67/EG des Rates vom 15. Oktober 199648 über den
+Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft und deren Änderungen, welche nach Artikel 23 des Abkommens vom 21. Juni
+199949 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidge42
 43
 44
 45
 46
+47
+48
+49
 
 16
 
-Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Fassung gemäss Ziff. I 2
@@ -1155,19 +1172,15 @@ Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
+Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+ABl. L 272 vom 25. Oktober 1996, S. 36; die Richtlinie kann beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern bezogen werden.
+SR 0.748.127.192.68
 
 748.131.1
 
 Infrastruktur
 
-7. Abschnitt:47 Bodenabfertigungsdienste
-Art. 29a
-
-Anwendbare Bestimmungen
-
-Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flughäfen gelten die Richtlinie 96/67/EG des Rates vom 15. Oktober 199648 über den
-Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft und deren Änderungen, welche nach Artikel 23 des Abkommens vom 21. Juni
-199949 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Luftverkehr durch den gemischten Ausschuss vereinbart
+nossenschaft über den Luftverkehr durch den gemischten Ausschuss vereinbart
 wurden.
 Art. 29b
 
@@ -1200,24 +1213,7 @@ nehmung ihrer Aufgaben erforderlichen Fähigkeiten verfügt.
 wiederholt verletzt.
 4 Das UVEK kann die Einzelheiten regeln.
 
-47
-48
-49
-50
-
-Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
-ABl. L 272 vom 25. Oktober 1996, S. 36; die Richtlinie kann beim Bundesamt
-für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern bezogen werden.
-SR 0.748.127.192.68 (BBl 1999 6128)
-Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
-(AS 2008 595).
-
-17
-
-748.131.1
 Art. 29d
-
-Luftfahrt
 
 Umfang der Verantwortung
 
@@ -1232,7 +1228,18 @@ antwortungsbereich.
 3 Das UVEK kann die Einzelheiten regeln. Es kann zur Angleichung an internationale
 
 Normen zusätzliche Aufgaben festlegen.
+
+50
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+17
+
+748.131.1
 Art. 29e
+
+Luftfahrt
 
 Organisation des Flugplatzes
 
@@ -1276,13 +1283,6 @@ schriften sofort schriftlich gemeldet werden.
 Flugplatzleiter oder die Flugplatzleiterin ermächtigt, Fehlbaren die fliegerischen
 Ausweise abzunehmen. Er oder sie stellt diese innerhalb von zwei Tagen zusammen
 mit einem schriftlichen Bericht dem BAZL zu.
-
-18
-
-748.131.1
-
-Infrastruktur
-
 5 Liegen bei Flugbesatzungsmitgliedern Anzeichen der Angetrunkenheit oder des
 
 Einflusses von Betäubungsmitteln oder psychotropen Substanzen vor, so ordnet der
@@ -1296,10 +1296,17 @@ gemäss den Anordnungen des BAZL zu überprüfen.
 2 Er oder sie verweigert den Abflug, wenn eine Besatzung oder ein Luftfahrzeug nicht
 über die erforderlichen gültigen Ausweise oder Bordpapiere verfügt oder wenn bei
 einem Luftfahrzeug ein technischer Mangel besteht.
-3 Vorfälle nach Absatz 2 meldet der Flugplatzleiter oder die Flugplatzleiterin dem
-BAZL ohne Verzug.
 1 Der
 
+18
+
+748.131.1
+
+Infrastruktur
+
+3 Vorfälle nach Absatz 2 meldet der Flugplatzleiter oder die Flugplatzleiterin dem
+
+BAZL ohne Verzug.
 Art. 29i
 
 Ausweise und Gebühren
@@ -1330,24 +1337,6 @@ der Genehmigung die Zustimmung der zuständigen Stelle des VBS ein.
 3 Die Bestimmungen über die Betriebsreglemente für zivile Flugplätze finden sinn-
 
 gemäss Anwendung.
-51
-52
-
-53
-
-SR 748.112.11
-Fassung gemäss Ziff. II 6 der V zum Bundesgesetz über die Koordination und
-Vereinfachung von Entscheidverfahren vom 2. Febr. 2000 (AS 2000 703). Ursprünglich
-vor Art. 29.
-Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
-
-19
-
-748.131.1
-
-Luftfahrt
-
 4 Für Bauten, welche ganz oder überwiegend für die zivile Benützung eines Militär-
 
 flugplatzes erstellt, geändert oder umgenutzt werden, gelten sinngemäss die Bestimmungen über die zivilen Flugplätze. Zusätzlich ist die Zustimmung des VBS
@@ -1360,6 +1349,28 @@ Umnutzung von Militärflugplätzen in zivile Flugplätze
 
 davon als ziviler Flugplatz ist eine Betriebsbewilligung oder eine Betriebskonzession
 erforderlich.
+
+51
+52
+
+53
+54
+
+SR 748.112.11
+Fassung gemäss Ziff. II 6 der V zum Bundesgesetz über die Koordination und
+Vereinfachung von Entscheidverfahren vom 2. Febr. 2000, in Kraft seit 1. März 2000
+(AS 2000 703). Ursprünglich vor Art. 29.
+Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+
+19
+
+748.131.1
+
+Luftfahrt
+
 2 Für die Erteilung einer Betriebsbewilligung oder einer Betriebskonzession muss die
 
 Bestätigung des VBS vorliegen, dass keine Konflikte zwischen den Interessen der
@@ -1371,67 +1382,8 @@ Landesverteidigung und dem zivilen Flugplatzbetrieb bestehen.
 
 Verfahren nach den Artikeln 36d und 37d LFG durch.
 
-3. Kapitel: Flughafengebühren
-Art. 32
-
-Anforderungen
-
-1 Der Flughafenhalter führt für die einzelnen Gebührenelemente wie Lande-, Flug-
-
-gast-, Fracht-, Treibstoff- oder Abfertigungstaxen getrennte Kostenrechnungen.
-Flugsicherungsgebühren gelten nicht als Flughafengebühren.
-2 Bei der Festlegung der Gebühren sind emissionsarme Luftfahrzeuge bevorzugt zu
-
-behandeln.
-3 Das UVEK kann die Einzelheiten regeln. Es kann insbesondere die Gebühren- und
-
-die Emissionsberechnungen festlegen.55
-Art. 33
-
-Aufsicht
-
-1 Das BAZL überwacht die Festlegung und die Anwendung der Flughafengebühren.
-
-Es wendet dabei die Bestimmungen des Preisüberwachungsgesetzes vom 20. Dezember 198556 sinngemäss an.
-2 Der Flughafenhalter unterstützt das BAZL und gewährt ihm jederzeit Einsicht in die
-
-Betriebsrechnungen.
-
-54
-55
-56
-
-20
-
-Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
-(AS 2008 595).
-SR 942.20
-
-748.131.1
-
-Infrastruktur
-
-Art. 34
-
-Veröffentlichung
-
-Der Flughafenhalter lässt die Flughafengebühren und die Taxen, aus denen sie sich
-zusammensetzen, im Luftfahrthandbuch (AIP) veröffentlichen.
-Art. 3557
-
-Änderung
-
-1 Beabsichtigte Änderungen des Systems oder der Höhe der Flughafengebühren sind
-
-im Informations-Zirkular für die Luftfahrt (AIC) bekannt zu geben mit dem Hinweis,
-dass Flughafenbenützer innert zwei Monaten beim Flughafenhalter die Unterlagen
-einsehen und Stellung nehmen können.
-2 Wird nach Ablauf der Vernehmlassungsfrist die Änderung vom Flughafenhalter
-
-beschlossen, ist sie den Flughafenbenützern und dem BAZL mitzuteilen. Sie kann
-frühestens zwei Monate nach Mitteilung in Kraft gesetzt werden.
+3. Kapitel: …
+Art. 32–3555
 
 4. Kapitel: Lärmbekämpfung
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1460,19 +1412,19 @@ den.
 
 festzulegen. Diese sollen abwechslungsweise benützt werden.
 
-57
+55
 
-Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+20
 
-21
+Aufgehoben durch Art. 50 der V vom 25. April 2012 über die Flughafengebühren, mit
+Wirkung seit 1. Juni 2012 (AS 2012 2753).
 
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 2. Abschnitt: Nachtflugordnung
-Art. 3958
+Art. 3956
 
 Grundsätze
 
@@ -1488,7 +1440,7 @@ Uhr grösste Zurückhaltung.
 4 Die Anzahl der Starts und der Landungen zwischen 22 und 06 Uhr sowie die ein-
 
 gesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
-Art. 39a59
+Art. 39a57
 
 Einschränkungen für gewerbsmässige Flüge bei den
 Landesflughäfen Genf und Zürich
@@ -1498,7 +1450,7 @@ Landesflughäfen Genf und Zürich
 a.
 
 erlaubt zwischen 22 und 24 Uhr:
-1.60 zu gewerbsmässigen Flügen mit einer Nonstop-Flugdistanz von über
+1. zu gewerbsmässigen Flügen mit einer Nonstop-Flugdistanz von über
 5000 km mit Flugzeugen, deren Emissionen den Lärmindex 98 nicht
 übersteigen,
 2. zu den übrigen gewerbsmässigen Flügen mit Flugzeugen, deren Emissionen den Lärmindex 96 nicht übersteigen;
@@ -1520,49 +1472,49 @@ verboten zwischen 24 und 05 Uhr.
 3 Gegenüber dem Flugplan verspätete Starts oder Landungen sind bis spätestens um
 
 00.30 Uhr erlaubt.
-Art. 39b61
+Art. 39b58
 
 Einschränkungen für gewerbsmässige Flüge bei den übrigen
 Flugplätzen
 
 1 Starts und Landungen gewerbsmässiger Flüge bei den übrigen Flughäfen sind:
 
-a.
-
+56
+57
 58
-59
-60
-61
 
-22
+a.
 
 erlaubt zwischen 22 und 23 Uhr mit Flugzeugen, deren Emissionen den
 Lärmindex 87 nicht übersteigen;
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
-(AS 2008 595).
-Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
-Siehe auch die SchlB Änd. 12. 4. 2000 am Ende dieses Textes.
-Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
-
-748.131.1
-
-Infrastruktur
 
 b.
 
 verboten zwischen 23 und 06 Uhr.
 
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. Mai 2008
+(AS 2008 595).
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 , in Kraft seit 1. März 2000
+(AS 2000 1388).
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 2008
+(AS 2000 1388).
+
+21
+
+748.131.1
+
+Luftfahrt
+
 2 Starts und Landungen gewerbsmässiger Flüge bei Flugfeldern sind zwischen 22 und
 
 06 Uhr verboten.
-Art. 39c62
+Art. 39c59
 
 Massgebender Lärmindex
 
 Als massgebender Lärmindex gilt der arithmetische Mittelwert der beiden Zulassungswerte lateral und flyover eines Flugzeugmusters, ermittelt nach der Norm der
-internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 363.
-Art. 39d64
+internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 360.
+Art. 39d61
 
 Ausnahmen
 
@@ -1600,19 +1552,22 @@ Anhörung der betroffenen Kantone und Flugplätze;
 b.
 
 für Messflüge auf den Landesflughäfen Genf und Zürich, sofern sich diese
-nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.65
+nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.62
 
 4 Das BAZL informiert die Öffentlichkeit und das Bundesamt für Umwelt über die
 
-gemäss Absatz 3 bewilligten Nachtflüge.66
+gemäss Absatz 3 bewilligten Nachtflüge.63
 
+59
+60
+61
 62
 63
-64
-65
-66
 
-Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
+22
+
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 2008
+(AS 2000 1388).
 Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern.
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
@@ -1621,17 +1576,15 @@ Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
-23
-
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
-3. Abschnitt: 67 …
-Art. 40–47
+3. Abschnitt: …
+Art. 40–4764
 
-3. Titel: 68…
-Art. 48–49
+3. Titel: …
+Art. 48–4965
 
 4. Titel: Aussenlandungen
 1. Kapitel: Allgemeine Bestimmungen
@@ -1669,31 +1622,31 @@ Berücksichtigung der Wohngebiete
 
 Mit der Bewilligung sind unter Wahrung der Flugsicherheit die nötigen Weisungen
 zum Schutz der Wohngebiete zu erteilen. Flugwege und Flughöhen sind so festzulegen, dass eine übermässige Störung von Wohngebieten, Spitälern, Schulen und ähnlichen Anstalten vermieden wird.
+64
+65
 
-67
-68
-
-24
-
-Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
+Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000
+(AS 2000 1388).
 Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000
+(AS 2000 703).
+
+23
 
 748.131.1
-
-Infrastruktur
-
 Art. 53
+
+Luftfahrt
 
 Berücksichtigung des Naturschutzes
 
-1 Das BAZL beteiligt sich unter Beizug des Bundesamts für Umwelt69 an der Erar-
+1 Das BAZL beteiligt sich unter Beizug des Bundesamts für Umwelt66 an der Erar-
 
 beitung von freiwilligen Betriebsregeln zum Schutze der Natur für bestimmte Kategorien von Luftfahrzeugen.
 2 Das UVEK kann zum Schutz der Natur in genau bezeichneten Gebieten für be-
 
 stimmte Kategorien von Luftfahrzeugen Start-, Lande- oder Überflugbeschränkungen
-erlassen.70
+erlassen.67
 
 2. Kapitel: Gebirgslandeplätze
 Art. 54
@@ -1704,7 +1657,7 @@ Bezeichnung
 
 Zwecken oder der Personenbeförderung zu touristischen Zwecken dienen, sind vom
 UVEK im Einvernehmen mit dem VBS sowie den zuständigen kantonalen Behörden
-als Gebirgslandeplätze zu bezeichnen.71
+als Gebirgslandeplätze zu bezeichnen.68
 2 Vor der Bezeichnung sind die Eidgenössische Natur- und Heimatschutzkommis-
 
 sion, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
@@ -1730,26 +1683,30 @@ sind.
 
 2 Solche Aussenlandungen dürfen nur von Flugschülern ausgeführt werden, welche
 
-die vom UVEK im Reglement vom 25. März 197572 über die Ausweise für Flugpersonal (RFP) festgesetzten Voraussetzungen erfüllen. Das Mitführen von Fluggästen gegen Entgelt ist nicht zulässig.
+die vom UVEK im Reglement vom 25. März 197569 über die Ausweise für Flugpersonal (RFP) festgesetzten Voraussetzungen erfüllen. Das Mitführen von Fluggästen gegen Entgelt ist nicht zulässig.
+
+66
+67
+
+68
 
 69
-70
-71
-72
+
+24
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 SR 748.222.1
-
-25
 
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 3 Für die Weiterbildung von Personen, die im Dienste von Rettungsorganisationen
 
@@ -1793,29 +1750,28 @@ Vorbehaltenes Privatrecht
 Die Rechte der an einem Grundstück Berechtigten auf Abwehr von Besitzesstörungen
 und Ersatz ihres Schadens bleiben vorbehalten.
 
-5. Titel: Luftfahrthindernis- und Geländedaten73
-1. Kapitel:74 Allgemeine Bestimmungen
+5. Titel: Luftfahrthindernis- und Geländedaten70
+1. Kapitel:71 Allgemeine Bestimmungen
 Art. 58a
 
 Vorrang des Geoinformationsrechts
 
 Die Bestimmungen dieses Titels finden Anwendung, soweit die Geoinformationsgesetzgebung nichts anderes vorschreibt.
 
-73
-74
-
-26
+70
+71
 
 Ursprünglich vor Art. 59. Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15.
 März 2008 (AS 2008 595).
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 
+25
+
 748.131.1
-
-Infrastruktur
-
 Art. 58b
+
+Luftfahrt
 
 Zuständigkeiten
 
@@ -1831,7 +1787,7 @@ führt und verwaltet.
 4 Das BAZL kann mit ausländischen Behörden Vereinbarungen treffen über das Er-
 
 fassen und Vermessen von Gelände und Luftfahrthindernissen sowie über das Nachführen und Verwalten von deren Daten unter grenzüberschreitenden TMA oder in
-einem Umkreis von 45 km um IFR-Flugplätze (Area 2 gemäss ICAO-Anhang 1575).
+einem Umkreis von 45 km um IFR-Flugplätze (Area 2 gemäss ICAO-Anhang 1572).
 Das Bundesamt für Landestopografie wird zu den Verhandlungen beigezogen, soweit
 das Gelände betroffen ist.
 Art. 59
@@ -1869,20 +1825,20 @@ und beantragt dem BAZL, ihn in Kraft zu setzen.
 
 Gemeinden zu. Diese tragen dem Kataster in ihrer Nutzungsordnung Rechnung,
 bestimmen die nach Artikel 63 bewilligungspflichtigen Objekte und orientieren deren
-Eigentümer sowie die kantonale Meldestelle.76
+Eigentümer sowie die kantonale Meldestelle.73
 
-75
-76
+72
+73
+
+26
 
 SR 0.748.0
 Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
-27
-
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 3 Der Flugplatzhalter überprüft den Kataster periodisch, übermittelt die Prüfungsergebnisse dem BAZL und beantragt diesem die nötigen Änderungen. Auf IFRFlugplätzen erfolgt die Überprüfung mindestens alle fünf Jahre, auf den übrigen
 Flugplätzen mindestens alle zehn Jahre.
@@ -1898,10 +1854,10 @@ fenen Kantonen und Gemeinden zu.
 2 Die
 
 Kantone und Gemeinden tragen dem Kataster in ihrer Nutzungsordnung
-Rechnung.77
+Rechnung.74
 
-2. Kapitel: Bewilligungs- und Meldepflichten78
-Art. 62b79
+2. Kapitel: Bewilligungs- und Meldepflichten75
+Art. 62b76
 
 Geländeänderung auf IFR-Flugplätzen
 
@@ -1909,23 +1865,21 @@ Geländeänderung auf IFR-Flugplätzen
 
 topografie ohne Verzug jede relevante Geländeänderung auf dem Flugplatz durch
 Übermittlung der entsprechenden Vermessungsdaten (Area 3 und Area 4 gemäss
-ICAO-Anhang 1580).
+ICAO-Anhang 1577).
 2 Er vermisst die Geländeänderung gemäss ICAO-Anhang 15 und auf eigene Kosten.
 
-Art. 6381
+Art. 6378
 
 Erstellung und Änderung von Luftfahrthindernissen
 
 Der Eigentümer muss für die Erstellung oder Änderung von Bauten, Anlagen und
 Bepflanzungen eine Bewilligung des BAZL einholen, wenn das Objekt:
 
+74
+75
+76
 77
 78
-79
-80
-81
-
-28
 
 a.
 
@@ -1951,11 +1905,12 @@ SR 0.748.0
 Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
+27
+
 748.131.1
+Art. 6479
 
-Infrastruktur
-
-Art. 6482
+Luftfahrt
 
 Gesuch
 
@@ -2021,15 +1976,17 @@ sserung oder Beseitigung direkt zu unterrichten.
 meldeten Zeitpunkt hin abzubrechen und abzumelden.
 
 3. Kapitel: Bearbeitung
-Art. 6683
+Art. 6680
 
 Prüfung und Entscheid
 
-1 Das BAZL entscheidet, im Einvernehmen mit dem VBS, mit einer Verfügung:84
+1 Das BAZL entscheidet, im Einvernehmen mit dem VBS, mit einer Verfügung:81
 
-82
-83
-84
+79
+80
+81
+
+28
 
 a.
 
@@ -2047,11 +2004,9 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
-29
-
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 c.
 
@@ -2063,30 +2018,30 @@ d.
 ob und gegebenenfalls welche Sicherheitsmassnahmen (z.B. Projektänderung, Publikation, Markierung, Befeuerung) zugunsten der Luftfahrt zu treffen sind.
 
 1bis Das BAZL stellt dem Eigentümer die Verfügung innert 30 Tagen nach Eingang
-des Gesuchs zu. Eine Kopie davon geht an die kantonale Meldestelle.85
+des Gesuchs zu. Eine Kopie davon geht an die kantonale Meldestelle.82
 1ter Das BAZL kann die Bewilligung befristen. Eine Verlängerung ist spätestens
 30 Tage vor Ablauf der Befristung bei der kantonalen Meldestelle zuhanden des
 BAZL zu beantragen. Bei unbefristeten Bewilligungen prüft das BAZL regelmässig,
 ob die Voraussetzungen der Bewilligung eingehalten sind, und verfügt wenn nötig
-zusätzliche Auflagen.86
+zusätzliche Auflagen.83
 2 Das BAZL stellt der kantonalen Meldestelle eine Kopie der Verfügung zu.
 3 Vor Eintritt der Rechtskraft der Verfügung des BAZL darf mit der Errichtung oder
 
 Änderung eines Luftfahrthindernisses nicht begonnen werden. Bei zeitlicher Dringlichkeit kann das BAZL eine Ausnahme gewähren, wenn es sich um eine temporäre
 Baute, Anlage oder Bepflanzung handelt.
-4 …87
+4 …84
 
-Art. 66a88
+Art. 66a85
 
 Vermessungsprozess
 
 Das UVEK kann die Einzelheiten des Vermessungsprozesses regeln. Es kann insbesondere die erforderliche Qualität der Vermessung durch die Eigentümer und Flugplatzhalter von IFR-Flugplätzen festlegen.
-Art. 66b89
+Art. 66b86
 
 Vermessung von Luftfahrthindernissen auf IFR-Flugplätzen
 
 Der Flugplatzhalter eines IFR-Flugplatzes vermisst sämtliche Luftfahrthindernisse in
-Pisten- und Rollwegnähe (Area 3 gemäss ICAO-Anhang 1590) auf eigene Kosten.
+Pisten- und Rollwegnähe (Area 3 gemäss ICAO-Anhang 1587) auf eigene Kosten.
 Art. 67
 
 Anpassung bestehender Anlagen
@@ -2094,14 +2049,12 @@ Anpassung bestehender Anlagen
 1 Stellt sich nachträglich heraus, dass bestehende Bauten, Anlagen oder Bepflanzun-
 
 gen ein Luftfahrthindernis darstellen, ordnet das BAZL die notwendigen Sicherheitsmassnahmen an.
+82
+83
+84
 85
 86
 87
-88
-89
-90
-
-30
 
 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
@@ -2115,14 +2068,16 @@ Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 SR 0.748.0
 
+29
+
 748.131.1
 
-Infrastruktur
+Luftfahrt
 
 2 Muss eine Anlage ganz oder teilweise beseitigt werden, so kann das UVEK das
 
 Enteignungsrecht ausüben oder dieses auf Dritte übertragen.
-Art. 6891
+Art. 6888
 
 Stillgelegte Luftfahrthindernisse
 
@@ -2136,7 +2091,7 @@ Unterhalt
 
 Der Eigentümer eines Luftfahrthindernisses ist für den einwandfreien Zustand der
 angeordneten Markierungen und das richtige Funktionieren der installierten Befeuerungen verantwortlich.
-Art. 7092
+Art. 7089
 
 Kosten
 
@@ -2166,11 +2121,13 @@ einen Flugweg.
 
 3 Für die Festsetzung der Sicherheitszonen sind die Hindernisbegrenzungsflächen-
 
-Kataster massgebend.93
+Kataster massgebend.90
 
-91
-92
-93
+88
+89
+90
+
+30
 
 Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
@@ -2179,12 +2136,11 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 
-31
-
 748.131.1
-Art. 72
 
-Luftfahrt
+Infrastruktur
+
+Art. 72
 
 Sicherheitszonenplan
 
@@ -2220,13 +2176,11 @@ Sicherheitszonenpläne.
 
 kantonalen Publikationsorganen verbindlich.
 
-5a. Titel:94 Strafbestimmung
+5a. Titel:91 Strafbestimmung
 Art 73a
 Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
 
-94
-
-32
+91
 
 a.
 
@@ -2255,9 +2209,11 @@ dem anwendbaren Betriebsreglement nach Artikel 23 nicht erlaubt sind;
 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
+31
+
 748.131.1
 
-Infrastruktur
+Luftfahrt
 
 e.
 
@@ -2275,8 +2231,8 @@ Art. 74
 
 Änderung bisherigen Rechts
 
-…95
-Art. 74a96
+…92
+Art. 74a93
 
 Übergangsbestimmung
 
@@ -2287,13 +2243,13 @@ dieser Änderung hängig sind, werden nach neuem Recht weitergeführt.
 
 und Zürich) im Jahr 2001 sind sämtliche Regelungen des Betriebsreglements zu
 überprüfen. Es ist eine Umweltverträglichkeitsprüfung durchzuführen.
-Art. 74b97
+Art. 74b94
 
 Übergangsbestimmungen zur Änderung vom 13. Februar 2008
 
 1 Die Flugplätze Zürich, Genf, Bern, St. Gallen-Altenrhein, Sion und Lugano müssen
 
-die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 1498 bis spätestens zum 31.
+die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 1495 bis spätestens zum 31.
 Dezember 2009 erfüllen. Die übrigen Flughäfen müssen diese Voraussetzungen bis
 spätestens zum 31. Dezember 2012 erfüllen.
 2 Die Melde- und Vermessungspflicht der Flugplatzhalter von IFR-Flugplätzen nach
@@ -2310,25 +2266,29 @@ November 2010 angeordnet werden.
 
 die Änderung von Luftfahrthindernissen in Pisten- und Rollwegnähe (Area 3 gemäss
 ICAO-Anhang 15) gilt ab 1. November 2010. Hindernisse, welche vor diesem Datum
-errichtet wurden, müssen bis zu diesem Zeitpunkt ebenfalls nach den neuen Anforderungen vermessen werden.
+
+92
+93
+
+94
 95
-96
-97
-98
+
+32
 
 Die Änderung kann unter AS 1994 3050 konsultiert werden.
 Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
 SR 0.748.0
 
-33
-
 748.131.1
-Art. 74c99
 
-Luftfahrt
+Infrastruktur
+
+errichtet wurden, müssen bis zu diesem Zeitpunkt ebenfalls nach den neuen Anforderungen vermessen werden.
+Art. 74c96
 
 Übergangsbestimmungen zur Änderung vom 4. März 2011
 
@@ -2345,21 +2305,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 12. April 2000100
+Schlussbestimmung der Änderung vom 12. April 200097
 
-99
+96
+97
 
 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
-100 AS 2000 1388. Aufgehoben durch Ziff. I 2 der V vom 4. März 2011, mit Wirkung seit
+AS 2000 1388. Aufgehoben durch Ziff. I 2 der V vom 4. März 2011, mit Wirkung seit
 1. April 2011 (AS 2011 1139).
 
-34
-
-Infrastruktur
+33
 
 748.131.1
-Anhang101
+
+Luftfahrt
+
+Anhang98
 (Art. 29b)
 
 Bodenabfertigungsdienste
@@ -2417,14 +2379,8 @@ Flugplatzhalter sicherzustellen.
 und 16 im Sinne von Artikel 21 dem BAZL vorgelegt werden, welches eine
 Verfügung erlässt.
 
-101
+98
+
+34
 
 Eingefügt durch Ziff. II der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
-
-35
-
-748.131.1
-
-36
-
-Luftfahrt
