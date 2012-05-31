@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/173014/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/173016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ c) une prolongation de la durée de la formation.
 
 Chapitre III Formation professionnelle initiale de 3 ou 4 ans
 Art. 15 Mesures particulières
-1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de 3 ou 4 ans (ci‑après : formation avec certificat) en
-concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
+1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de trois ou quatre ans (ci-après : formation avec
+certificat) en concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
 2 L’office peut soumettre une personne en formation avec certificat à un examen intermédiaire, soit de sa propre initiative, soit à la demande de l’école professionnelle, du prestataire de
 la formation, des représentants légaux de la personne en formation ou du commissaire ou de la commissaire de formation lorsque :
 a) il y a doute sur les aptitudes professionnelles de la personne en formation, notamment si ses résultats sont insuffisants;
@@ -138,7 +138,7 @@ b) la formation à la pratique professionnelle de la personne en formation ne se
 s'assure du suivi de la mesure et de son évaluation.
 
 Titre IV Formation professionnelle supérieure
-Art. 16(5) Procédure de reconnaissance et surveillance
+Art. 16(6) Procédure de reconnaissance et surveillance
 1 Conformément aux articles 16 à 18 de l'ordonnance fédérale concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
 supérieures, du 11 mars 2005, l'office préavise les demandes de reconnaissance des filières de formation professionnelle supérieure.
 2 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur demande de reconnaissance à l’Office fédéral de la formation
@@ -156,7 +156,7 @@ Art. 17 Examens professionnels cantonaux
 1 Les associations professionnelles qui organisent des filières de formation supérieure conduisant à l’obtention d’un brevet cantonal établissent un règlement d’examen qui est soumis à
 l’approbation du département après consultation du conseil interprofessionnel pour la formation.
 2 L'organisation de l'examen professionnel cantonal est confiée à une commission d'examen. Ses membres sont nommés par le Conseil d'Etat pour un mandat de 4 ans. Ils sont
-rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.(5)
+rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.(6)
 3 Le règlement d’examen fixe en particulier :
 a) la composition et les attributions de la commission d’examen;
 b) les conditions d’admission à l’examen;
@@ -166,7 +166,7 @@ e) les conditions de réussite et de répétition;
 f) le titre décerné aux personnes qui ont passé avec succès l’ensemble des examens;
 g) la taxe d’examen, le cas échéant.
 4 Les examens sont placés sous la surveillance du département, dont un représentant ou une représentante est membre de droit de la commission d’examen.
-Art. 18(5) Recours
+Art. 18(6) Recours
 1 Peuvent faire l'objet d'un recours auprès de l'office dans un délai de 30 jours à compter de la notification de la décision :
 a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
 b) les décisions prises par un établissement privé d'enseignement supérieur (ES) reconnu par l'office fédéral et ayant un mandat du canton au sens de l'article 61, alinéa 1, lettre
@@ -225,7 +225,7 @@ Art. 25 Examens partiels
 1 Les examens partiels, au sens de l’article 39, alinéa 1, de la loi, font partie des procédures de qualification permettant d’attester les qualifications acquises par une personne en
 formation.
 2 En conformité avec les ordonnances fédérales sur la formation professionnelle, le département favorise l’organisation d’examens partiels.
-3 En application de l'article 31, alinéas 1 et 3, du présent règlement, la décision relative au résultat d'un examen partiel peut faire l'objet d'un recours écrit. (5)
+3 En application de l'article 31, alinéas 1 et 3, du présent règlement, la décision relative au résultat d'un examen partiel peut faire l'objet d'un recours écrit. (6)
 Art. 26 Formation professionnelle initiale destinée aux adultes
 1 La formation destinée aux personnes adultes qui se préparent en vue de l’obtention d’une attestation fédérale de formation professionnelle ou d’un certificat fédéral de capacité est
 gratuite, pour autant que les personnes concernées soient domiciliées ou contribuables dans le canton sans interruption depuis une année au moins au moment du dépôt de leur
@@ -254,7 +254,7 @@ l’attribution de la note 1,0.
 Art. 28 Dispositions particulières pour les personnes handicapées
 1 L'office prend les mesures propres à faciliter l'examen de fin de formation et la procédure de qualification des personnes handicapées ou des jeunes à besoins éducatifs particuliers,
 au sens de la loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008. Les personnes en formation sont informées de ces
-possibilités en début de formation.(5)
+possibilités en début de formation.(6)
 2 L’office permet aux personnes handicapées de disposer des moyens auxiliaires spécifiques dont elles ont besoin. Il peut leur accorder un délai supplémentaire pour la restitution des
 travaux d’examens.
 Art. 29 Fraude à l'examen
@@ -268,7 +268,7 @@ Art. 30 Cours pour experts et expertes aux examens
 Les experts et les expertes participant aux procédures de qualification doivent suivre les cours pour experts et expertes spécifiques aux formations évaluées, prévus à l’article 47 de la
 loi.
 
-Art. 31(5) Recours
+Art. 31(6) Recours
 1 La décision relative au résultat de la procédure de qualification, au sens des articles 39, alinéa 1 (examens partiels), 48 ou 82, alinéa 6, de la loi, suite à une évaluation ou à une
 appréciation selon un système de notes ou par toute autre méthode, peut faire l'objet d'un recours auprès de l'office uniquement pour motif d'illégalité ou d'arbitraire.
 2 Les décisions visées à l'article 83 de la loi peuvent faire l'objet d'un recours auprès de l'office.
@@ -276,7 +276,7 @@ appréciation selon un système de notes ou par toute autre méthode, peut faire
 4 Les décisions de l'office sur recours visées à l'alinéa 3 peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur
 notification.
 5 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, s'applique.
-Art. 31A(5) Duplicata et émolument
+Art. 31A(6) Duplicata et émolument
 L'office est autorisé à percevoir un émolument de 30 F pour toute demande de duplicata relatif aux documents suivants :
 a) une attestation cantonale;
 b) une attestation fédérale de formation;
@@ -353,7 +353,7 @@ permettre à la personne en formation de poursuivre sa formation professionnelle
 
 Titre VIII Reconnaissance de titres privés
 Chapitre I Généralités
-Art. 39(5) Autorité de reconnaissance et principes généraux
+Art. 39(6) Autorité de reconnaissance et principes généraux
 
 1 Le département peut reconnaître, dans le domaine des professions régies par la loi, un titre délivré par une association professionnelle, une institution d'utilité publique, un organisme
 de formation privé ou un centre de formation rattaché à une collectivité publique (ci-après : institution).
@@ -443,7 +443,7 @@ a) d’une unité de prestations;
 b) d’une unité horaire;
 c) d’une indemnité journalière déterminée en fonction du nombre de personnes en formation.
 3 Le département définit les critères de calcul en se fondant sur les catégorisations des bénéficiaires et sur la nature de leurs activités. Il se réfère, pour déterminer les montants
-octroyés, aux coûts définis au niveau suisse par les instances intercantonales et fédérales compétentes pour une prestation similaire.(5)
+octroyés, aux coûts définis au niveau suisse par les instances intercantonales et fédérales compétentes pour une prestation similaire.(6)
 4 Demeurent réservées les dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 Art. 53 Conditions d'octroi
 1 Peuvent bénéficier d’une contribution financière les associations professionnelles ainsi que les établissements et institutions de formation réputés d'utilité publique qui remplissent les
@@ -608,8 +608,8 @@ Art. 82(2) Indemnités
 Les participants et participantes aux séances des groupes de travail convoqués par le secrétariat sont rémunérés selon les modalités prévues par le règlement sur les commissions
 officielles, du 10 mars 2010.
 
-Chapitre II(5) Groupes rattachés au conseil interprofessionnel
-Section 1(5) Groupe pour le développement de la politique de formation continue à des fins professionnelles
+Chapitre II(6) Groupes rattachés au conseil interprofessionnel
+Section 1(6) Groupe pour le développement de la politique de formation continue à des fins professionnelles
 Art. 83 Institution
 1 Il est institué un groupe pour le développement de la politique de formation continue à des fins professionnelles (ci-après : groupe).
 2 Le groupe est rattaché au conseil interprofessionnel.
@@ -642,11 +642,11 @@ Art. 86 Séance et secrétariat
 4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe. Le groupe peut faire appel à des experts.
 5 Les membres du groupe et des sous-groupes sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (2)
 
-Section 2(5) Groupe pour l’encouragement à la qualification et à l’insertion professionnelle (EQIP)
-Art. 86A(5) Institution
+Section 2(6) Groupe pour l’encouragement à la qualification et à l’insertion professionnelle (EQIP)
+Art. 86A(6) Institution
 1 Il est institué un groupe pour l'encouragement à la qualification et à l'insertion professionnelle (ci-après : groupe EQIP).
 2 Le groupe EQIP est rattaché au conseil interprofessionnel.
-Art. 86B(5) Attributions
+Art. 86B(6) Attributions
 De sa propre initiative ou sur mandat, le groupe EQIP a pour attributions :
 a) de développer les réseaux et les synergies entre les institutions cantonales et communales;
 b) d'identifier et de diffuser les bonnes pratiques en matière de prise en charge et d'insertion professionnelle;
@@ -654,7 +654,7 @@ c) d'identifier les freins éventuels à la collaboration interinstitutionnelle 
 d) de développer, diffuser et mettre à jour l'information sur les prestations disponibles pour l'ensemble des professionnels concernés;
 e) d'identifier les lacunes de couverture de l'offre sur la base d'un système ad hoc et de proposer des mesures aux instances compétentes;
 f) de publier annuellement un rapport sur la qualification des jeunes en rupture en y intégrant les données satistiques.
-Art. 86C(5) Nomination et composition
+Art. 86C(6) Nomination et composition
 1 Le groupe EQIP comprend 13 membres nommés pour 4 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel.
 2 Il est composé :
 a) de 2 personnes représentant le bureau du conseil interprofessionnel, désignées parmi les personnes représentant les associations professionnelles d'employeurs et
@@ -669,7 +669,7 @@ h) de 2 personnes représentant l'Association des communes genevoises;
 i) d'une personne représentant la Ville de Genève;
 j) d'une personne représentant la direction générale de l'office cantonal de l’assurance-invalidité;
 k) d'une personne représentant la direction du service de la recherche en éducation.
-Art. 86D(5) Séance et secrétariat
+Art. 86D(6) Séance et secrétariat
 1 Sur convocation de son président ou de sa présidente, le groupe EQIP se réunit au moins 4 fois par année.
 2 Le groupe EQIP peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
 3 La présidence du groupe EQIP est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel.
@@ -721,251 +721,15 @@ ou d'expertes dont elle détermine le mandat.
 7 L’office assure l’animation, la coordination et le secrétariat des commissions spécifiques.
 
 Titre XI Dispositions finales et transitoires
-Art. 93(5) Clause abrogatoire
+Art. 93(6) Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 1 er juillet 1987;
 b) le règlement fixant l’émolument pour l’établissement de duplicata en matière d’apprentissage, du 19 mai 1967.
 Art. 94 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er avril 2008.
-Art. 95 Dispositions transitoires
-Jusqu’à l’entrée en vigueur d’une nouvelle loi sur les bourses d’études et de formation ainsi que de son règlement d’application, les articles 1A à 27 du règlement d’application de la loi
-sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 1 er juillet 1987, demeurent applicables.
-
-ANNEXE
-
-Extrait du règlement d’application de la loi sur
-l’orientation, la formation professionnelle et le
-travail des jeunes gens
-Tableau historique
-du 1 er juillet 1987
-
-Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 159 de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : la loi),
-arrête :
-
-Titre II Mesures en faveur de la formation professionnelle
-Chapitre I Allocations d’apprentissage
-Art. 1A Bénéficiaires
-1 Sous réserve des conditions posées à l’article 97 de la loi, sont considérées comme apprentis, au sens du présent règlement, les personnes :
-a) au bénéfice d’un contrat d’apprentissage et qui suivent une formation régie par la loi;
-b) qui suivent une formation élémentaire ou pratique ainsi que les élèves des ateliers de préapprentissage;
-c) qui, réalisant les conditions préalables posées par l’article 41, alinéa 1, de la loi fédérale sur la formation professionnelle, du 19 avril 1978 (ci‑après : la loi fédérale), se
-préparent à l’examen de fin d’apprentissage après s’être inscrites auprès de l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office).
-2 Sous réserve de l’article 14 du présent règlement, les apprentis formés dans les écoles de métiers et d’arts appliqués ainsi que dans les écoles supérieures de commerce, à
-l’exception de ceux qui suivent leur formation en entreprise, sont soumis en la matière à la loi sur l’encouragement aux études, du 25 mai 1973.
-Art. 2 Procédure
-1 Au début de l’année scolaire, il est adressé au répondant de l’apprenti ou à celui-ci, s’il est majeur ou à défaut de répondant, un questionnaire rappelant les conditions légales d’octroi.
-2 S’il considère que sa situation correspond aux conditions posées par la loi pour donner droit à une aide financière, le destinataire retourne le questionnaire, dûment rempli, au service
-ou à celui-ci par l’intermédiaire de l’école professionnelle.
-3 Le service contrôle si les conditions légales d’octroi sont réalisées. En cas de refus ou d’octroi partiel, il notifie sa décision, par écrit, au requérant, avec mention des voies de recours.
-4 Le service peut solliciter tout renseignement utile des services sociaux, officiels ou privés.
-Art. 3 Revenus bruts
-Au sens de l’article 98, alinéa 5, lettre a, de la loi, les revenus bruts comprennent, à l’exclusion des allocations de formation professionnelle et des allocations familiales, les revenus
-annuels de toute nature du répondant et de son conjoint ou partenaire enregistré, tels que retenus par l’administration fiscale cantonale sur la base de la loi.
-Art. 4 Absence de droit à l’allocation pour raisons fiscales
-Ne peuvent prétendre à une allocation :
-a) l’apprenti confédéré ou étranger qui ne figure pas ou dont le répondant ne figure pas au registre des contribuables;
-b) le répondant de l’apprenti ou celui-ci s’il n’est pas astreint au paiement de l’impôt sur la totalité de ses revenus, en vertu des immunités fiscales prévues en matière
-internationale.
-Art. 5 Poursuite normale de l’apprentissage
-
-1 Est considéré comme poursuivant normalement son apprentissage au sens de l’article 100, lettre b, de la loi, l’apprenti :
-a) qui accomplit sa formation conformément à la législation fédérale et cantonale applicable en la matière;
-b) qui est normalement promu à l’école professionnelle;
-c) qui poursuit régulièrement sa préparation à l’examen de fin d’apprentissage conformément à l’article 41, alinéa 1, de la loi fédérale.
-2 Demeure réservé l’octroi d’une allocation spéciale en vertu de l’article 105 de la loi.
-Art. 6 Allocation augmentée
-1 Les personnes mentionnées à l’article 1, lettres a et b, du présent règlement, qui poursuivent leur formation à Genève, mais qui ne vivent pas chez leur répondant, reçoivent l’allocation
-à laquelle elles ont normalement droit. Cette allocation est augmentée de 10% si elles peuvent justifier avoir pris effectivement un logement séparé.
-2 L’alinéa 1 est applicable, par analogie, à l’apprenti au sens de l’article 1, lettre a, du présent règlement, qui est contraint de prendre un logement séparé de son répondant afin de
-poursuivre, en Suisse, une formation qui n’est pas dispensée à Genève. Dans ce cas, l’allocation est augmentée de 20%.
-3 Les personnes mentionnées à l’article 1, lettres a et b, du présent règlement, dont le revenu brut annuel de leur répondant n’atteint pas les 85% de la limite du revenu déterminant, ont
-droit à une allocation de base augmentée de 20%.
-4 Les personnes mentionnées à l’article 1, lettres a et b, du présent règlement, qui sont orphelines de père et de mère, ont droit à une allocation de base augmentée de 30%. Si leur
-revenu dépasse le montant maximum de l’allocation accordée à un apprenti majeur au sens de l’article 99, alinéa 3, de la loi, l’allocation est diminuée des 60% du dépassement.
-5 Les personnes mentionnées à l’article 98, alinéa 2, lettre b, de la loi, sont assimilées à des orphelins de père et de mère au sens de l’alinéa 4. Cette disposition peut s’appliquer, par
-analogie, aux personnes visées à l’article 98, alinéa 3, de la loi, pour autant qu’elles apportent la preuve de ne plus avoir, au sens social et économique, de groupe familial à la suite
-d’une rupture durable des rapports avec leurs parents ou leurs répondants.
-Art. 7 Logement séparé
-Les personnes qui peuvent prétendre à une allocation augmentée en vertu de l’article 6, alinéas 1 et 2, du présent règlement, doivent pouvoir justifier avoir pris un logement séparé en
-présentant au service, soit :
-a) une attestation de leur logeur, indiquant le montant du loyer qui leur incombe ainsi que la durée de la location;
-b) un bail à loyer établi à leur nom ou tout autre titre jugé équivalent.
-Art. 8 Versements
-1 L’allocation est versée pour la durée d’une année de formation, soit une période de 12 mois (septembre à août). Le montant d’une mensualité représente un douzième de l’allocation
-annuelle totale préalablement déterminée.
-2 Dans la règle, le premier versement intervient au plus tard à la fin du mois de février de l’année de formation en cours. Il représente 6 mensualités, soit la moitié de l’aide financière
-annuelle accordée.
-3 Le second versement intervient au plus tard à la fin du mois de juin. Il correspond au solde de l’aide financière accordée, soit les 6 dernières mensualités.
-4 Sur demande motivée, le service peut accorder des avances.
-5 Si le droit à l’allocation prend naissance ou s’éteint au cours de l’année de formation au sens de l’alinéa 1, l’allocation due est versée au prorata des mois durant lesquels le
-bénéficiaire a été effectivement en formation.
-6 En principe, l’allocation est versée à la personne dont les conditions de revenu et de fortune sont prises en considération. Si des circonstances exceptionnelles l’exigent, elle peut être
-versée, notamment, à la personne ou à l’institution à laquelle le bénéficiaire est confié, après examen d’une demande écrite adressée au service.
-7 L’allocation est versée directement aux personnes visées à l’article 99, alinéas 3 et 4, de la loi.
-
-Chapitre II Prêt, exonération et remboursement de taxes, subside pour l’achat d’outillage et d’ouvrages
-professionnels
-Art. 9 Prêt
-1 Le prêt au sens de l’article 106 de la loi, consiste dans la mise à disposition, sans intérêt, d’une somme d’argent.
-2 Un prêt ne peut être accordé que si le revenu du groupe familial du requérant ou de son répondant ne dépasse pas le triple du revenu déterminant défini à l’article 99 de la loi.
-3 Dans les limites de l’alinéa 2, le service détermine le montant du prêt en fonction des besoins particuliers qui commandent cette mesure.
-4 Le bénéficiaire du prêt est tenu de signer une convention par laquelle il s’engage à respecter les modalités de remboursement et à aviser, par écrit et sans retard, le service :
-a) de toute interruption de sa formation;
-b) de la date précise de l’achèvement de sa formation;
-c) de tout changement d’état civil et de domicile, intervenu pendant ou après sa formation.
-5 Sont applicables les conditions et modalités d’octroi prévues à l’article 117 de la loi et aux articles 4 et 25 du présent règlement.
-Art. 10 Remboursement du prêt
-1 Le prêt est remboursable à raison du cinquième de son montant par année civile. Le premier remboursement intervient l’année suivant celle pendant laquelle a pris fin la formation qui
-a donné lieu à un prêt, et cela pendant 5 ans.
-2 En cas de retard dans le remboursement, il est tenu compte d’un intérêt de 5% l’an sur le montant de l’amortissement dû.
-3 Lorsque le remboursement du prêt occasionne des difficultés financières au bénéficiaire, le département de l’instruction publique peut, sur demande motivée, accorder des facilités.
-4 Le service adresse un rappel au bénéficiaire d’un prêt qui ne respecte pas les termes de la convention. Sans réponse ou arrangement dans le délai d’un mois, le dossier est
-communiqué au département qui procède au recouvrement de la sommedue par la voie de poursuites.
-Art. 11 Institution ou établissement organisateur du cours
-Dans la règle, les aides financières prévues aux articles 12 et 15 du présent règlement ne sont accordées que pour des cours organisés par :
-a) des institutions publiques ou réputées d’utilité publique au sens de l’article 34 du présent règlement;
-b) d’autres établissements, institutions ou associations professionnelles bénéficiant de subventions ou d’autres mesures financières, en application de la loi et du présent
-règlement;
-c) à défaut, si la formation souhaitée n’est pas offerte à Genève, par des institutions, établissements ou associations professionnelles situés en Suisse.
-Art. 12 Exonération de taxes
-1 L’exonération de taxes, au sens de l’article 107 de la loi, consiste dans la prise en charge, partielle ou totale, de la taxe des cours dispensés par une institution ou un établissement
-défini à l’article 11 du présent règlement.
-2 Au moment de l’inscription, le service prend en charge la moitié de la taxe d’écolage.
-3 Au terme de la formation, le service procède au remboursement de la somme complémentaire avancée par le requérant, y compris la taxe d’examen.
-Art. 12A Exonération de taxes en vue de l'intégration dans une voie de formation postobligatoire
-1 A titre subsidiaire, l'exonération de la taxe des cours dispensés par une institution ou un établissement défini à l'article 11 du présent règlement peut être accordée à des personnes
-libérées de la scolarité obligatoire qui ne sont pas apprenties. Toutefois, le bénéficiaire doit participer à un programme conduit sous la responsabilité de l'office pour la remise à niveau
-en vue d'une intégration dans la voie de l'apprentissage ou dans une voie scolaire postobligatoire.
-2 Les articles 12 et 13 du présent règlement s'appliquent par analogie.
-Art. 13 Conditions
-1 Le requérant est tenu, pour pouvoir bénéficier de la mesure :
-a) prévue à l’article 12, alinéa 2, du présent règlement, de retourner au service un questionnaire, dûment complété, accompagné d’une attestation du paiement effectué;
-b) prévue à l’article 12, alinéa 3, du présent règlement, de produire une copie du certificat ou du diplôme obtenu, à défaut un document attestant qu’il a suivi régulièrement le
-cours ou le stage.
-2
-3 Les conditions et modalités d’octroi, prévues à l’article 117 de la loi et aux articles 4 et 25 du présent règlement, sont applicables.
-Art. 14 Apprentis formés dans les écoles
-1 Les apprentis formés dans les écoles au sens de l’article 1, alinéa 2, du présent règlement, peuvent bénéficier des aides financières prévues à l’article 12 du présent règlement.
-2 Les conditions et modalités d’octroi prévues par la loi et le présent règlement sont applicables.
-Art. 15 Remboursement de frais de matériel et de déplacement hors du canton
-Dans la mesure où les conditions et modalités d’octroi, prévues à l’article 13 du présent règlement sont remplies, le service rembourse également :
-a) les frais de matériel dûment justifiés par la direction du cours;
-b) les frais éventuels de déplacement hors du canton par un moyen de transport public, sur la base du montant de l’abonnement le moins onéreux.
-Art. 16 Achat d’outillage et d’ouvrages professionnels
-
-1 Un subside pour l’achat d’outillage et d’ouvrages professionnels peut être accordé au bénéficiaire d’une allocation d’apprentissage.
-2 Le montant maximal du subside est fixé à 460 F par année scolaire.
-3 Pour pouvoir bénéficier du subside, le requérant est tenu d’adresser au service une demande préalable, dûment motivée et cautionnée par le maître d’apprentissage.
-
-Chapitre III Financement de l’allocation d’encouragement à la formation
-Art. 16A Détermination des dépenses globales
-1 Les services compétents du département de l’instruction publique déterminent à la fin de chaque année les dépenses globales entraînées par le paiement des allocations
-d’encouragement à la formation prévues à l’article 120A de la loi et déterminent la part incombant au budget de l’Etat, conformément à l’article 120A, alinéa 3, lettre b, de ladite loi.
-2 Ils communiquent ces renseignements aux services financiers du département de la solidarité et de l’emploi, avant le 30 juin.
-Art. 16B Détermination des dépenses à charge des caisses d’allocations familiales
-1 Les services financiers du département de la solidarité et de l’emploi fixent la part des dépenses supportée par les caisses d’allocations familiales mentionnées à l’article 120A, alinéa
-3, lettre b, de la loi et, le cas échéant, celle qui est à la charge des caisses visées à l’article 120A, alinéa 3, lettre c, de ladite loi. Ils reçoivent du Conseil d’Etat toute information
-nécessaire pour déterminer ces parts, ainsi que les caisses concernées.
-2 Les caisses d’allocations familiales concernées sont informées, par écrit, du montant à leur charge et de son calcul avant le 30 septembre.
-3 Les montants dus doivent être versés, en trois fois au plus, jusqu’au 31 décembre aux services financiers du département de la solidarité et de l’emploi qui les transfèrent sans délai
-au département de l’instruction publique.
-Art. 16C Information des caisses d’allocations familiales
-Régulièrement, mais au moins une fois par an, le service d’allocations d’études et d’apprentissage fournit aux caisses d’allocations familiales les renseignements concernant les
-conditions d’octroi de l’allocation d’encouragement à la formation.
-
-Titre III Mesures en faveur du perfectionnement professionnel
-Chapitre I Définitions, mesures et bénéficiaires
-Art. 17 Définitions
-Au sens de l’article 86, lettre h, de la loi, le perfectionnement professionnel comprend :
-a) la formation supérieure, soit les études conduisant :
-1° à l’examen professionnel (brevet cantonal ou fédéral) ou à un perfectionnement professionnel jugé équivalent,
-2° à l’examen professionnel supérieur (diplôme cantonal ou fédéral) ou à un perfectionnement professionnel supérieur jugé équivalent;
-b) le perfectionnement, soit l’acquisition d’un complément de formation dans un domaine où une formation de base a déjà été acquise;
-c) la reconversion, soit l’acquisition d’une formation nouvelle en vue d’un changement de profession;
-d) le recyclage, soit la mise à jour des connaissances professionnelles acquises.
-Art. 18 Mesures en faveur du perfectionnement professionnel et conditions générales
-1 Les mesures en faveur du perfectionnement professionnel sont les suivantes :
-a) allocation de perfectionnement;
-b) prêt;
-c) exonération de taxes;
-d) remboursement de frais de matériel et de déplacement hors du canton;
-e) subside pour l’achat d’outillage et d’ouvrages professionnels.
-2 Les mesures prévues à l’alinéa 1 ne sont accordées :
-a) dans les cas visés à l’article 17, lettres b et d, du présent règlement qu’en faveur d’un perfectionnement professionnel lié à l’exercice d’une profession dont la formation de base
-est régie par la loi;
-b) dans le cas visé à l’article 17, lettre c, du présent règlement que si la formation nouvelle est régie par la loi.
-3 Toutefois, les mesures prévues à l’alinéa 1 ne sont accordées que pour autant qu’elles ne puissent être octroyées en vertu d’une autre loi.
-Art. 19 Bénéficiaires
-1 Peuvent bénéficier des mesures prévues à l’article 18 du présent règlement :
-a) les personnes mentionnées à l’article 116 de la loi;
-b) les personnes qui ne justifient pas d’une formation professionnelle de base, au sens de l’article 85, alinéa 2, de la loi, pour autant cependant qu’elles remplissent les conditions
-posées à l’article 116, alinéa 2, de la loi.
-2 Les conditions et modalités d’octroi, prévues à l’article 117 de la loi, sont applicables.
-
-Chapitre II Allocation, prêt, exonération de taxes, remboursement de frais et subside pour l’achat
-d’outillage et d’ouvrages professionnels pour le perfectionnement professionnel
-Art. 20 Allocation de perfectionnement et prêt
-1 L’allocation de perfectionnement et le prêt sont des prestations complémentaires aux ressources de l’ayant droit afin de lui permettre de subvenir à son entretien durant son
-perfectionnement.
-2 Seules peuvent bénéficier d’une allocation de perfectionnement les personnes qui entreprennent un perfectionnement professionnel après l’âge de 25 ans révolus. Les modalités de
-versement, précisées à l’article 8 du présent règlement, sont applicables par analogie.
-3 Dans la règle, un prêt ne peut être accordé que si le requérant est majeur. Les dispositions des articles 9 et 10 du présent règlement sont applicables, par analogie, en matière d’octroi
-et de remboursement du prêt.
-4 Sont applicables pour le calcul, les conditions d’octroi, la suppression et la restitution, les articles 117 à 119 de la loi, ainsi que les articles 4 et 25 du présent règlement.
-Art. 21 Exonération de taxes
-1 L’exonération de taxes, au sens de l’article 115, alinéa 1, de la loi, consiste dans la prise en charge, partielle ou totale, de la taxe des cours dispensés par une institution ou un
-établissement défini à l’article 11 du présent règlement.
-2 Le requérant s’acquitte, à l’inscription, de la totalité de la taxe d’écolage. Le service lui rembourse la moitié de ce montant, en principe dans le mois qui suit la communication de sa
-demande.
-3 Au terme du perfectionnement, le service procède au remboursement de la somme complémentaire avancée par le requérant, y compris la taxe d’examen.
-Art. 22 Conditions
-1 Le requérant est tenu, pour pouvoir bénéficier du remboursement :
-a) prévu à l’article 21, alinéa 2, du présent règlement, de retourner au service un questionnaire dûment complété, accompagné d’une attestation du paiement effectué;
-b) prévu à l’article 21, alinéa 3, du présent règlement, de produire une copie du certificat ou du diplôme obtenu, à défaut un document attestant qu’il a suivi régulièrement le cours
-ou le stage.
-2 Le service procède aux remboursements prévus à l’article 21 du présent règlement, pour autant que le revenu du groupe familial du requérant ne dépasse pas le double du revenu
-déterminant défini à l’article 99 de la loi.
-3 Les conditions et modalités d’octroi, prévues à l’article 117 de la loi et aux articles 4 et 25 du présent règlement sont applicables.
-Art. 23 Remboursement de frais de matériel et de déplacement hors du canton
-Dans la mesure où les conditions et modalités d’octroi, prévues à l’article 22 du présent règlement, sont remplies, le service rembourse également :
-a) les frais de matériel dûment justifiés par la direction du cours;
-b) les frais éventuels de déplacement hors du canton par un moyen de transport public, sur la base du montant de l’abonnement le moins onéreux.
-Art. 24 Achat d’outillage et d’ouvrages professionnels
-1 Un subside pour l’achat d’outillage et d’ouvrages professionnels peut être accordé au bénéficiaire d’une allocation de perfectionnement.
-2 Le montant maximal du subside est fixé à 740 F par année de perfectionnement.
-3 Pour pouvoir bénéficier du subside, le requérant est tenu d’adresser au service une demande préalable et de fournir tout document justificatif requis.
-
-Titre IV Dispositions générales
-
-Art. 25 Conditions générales d’octroi et procédure d’examen des demandes
-1 Les allocations de perfectionnement, les prêts et les exonérations de taxes ne sont accordés que si la formation préalable et l’expérience professionnelle du requérant permettent de
-penser qu’il doit pouvoir en tirer profit de la formation ou du perfectionnement envisagé.
-2 Le service procède aux consultations nécessaires, notamment auprès des services spécialisés de l’office. Il statue sur chaque cas en tenant compte des autres aides financières qui
-peuvent être accordées.
-3 Dans le cadre de l’instruction du dossier, le service peut convoquer le requérant pour examiner sa situation. Il l’invite à produire tout document nécessaire à l’application de la loi et du
-présent règlement.
-Art. 26 Changement de situation
-1 Le bénéficiaire d’une prestation ou, le cas échéant, son répondant, doit déclarer au service, par écrit et sans retard, tout fait nouveau de nature à entraîner la suppression, la réduction
-ou l’augmentation de l’aide financière qui lui est accordée.
-2 Sont considérées notamment comme faits nouveaux au sens de l’alinéa 1 toutes modifications concernant :
-a) l’état civil;
-b) la nationalité ou le droit de cité;
-c) le domicile;
-d) la situation de revenu et de fortune;
-e) le nombre des membres du groupe familial;
-f) la poursuite de la formation et du perfectionnement.
-3 Sont applicables les articles 112, 113 et 119 de la loi qui prescrivent la suppression et la restitution des aides financières indûment reçues et les sanctions pénales encourues en cas
-d’indications inexactes ou incomplètes.
-Art. 27 Voies de droit
-Réclamation
-
-1 Les décisions prises par le service, en application de la loi et de la première partie du présent règlement, peuvent, dans le délai de 30 jours, faire l'objet d'une réclamation écrite
-adressée au service, avec indication du motif et, s'il y a lieu, des pièces justificatives.
-2 Le service statue sur la réclamation dans les 30 jours dès son dépôt.
-Recours
-
-3 La décision sur réclamation rendue par le service des allocations d'études et d'apprentissage peut faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours.
+Art. 95(5) Dispositions transitoires
+Jusqu’à l’entrée en vigueur de la loi sur les bourses et prêts d’études, du 17 décembre 2009, ainsi que de son règlement d’application, du 2 mai 2012, les articles 1A à 27 du règlement
+d’application de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 1er juillet 1987, demeurent applicables.
 
 RSG
 
@@ -992,6 +756,8 @@ Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, 
 18.05.2010 18.05.2010
 4. n.t. : rectification selon 7C/1, B 2 05 (51/1)
 01.01.2011 01.01.2011
-5. n. : 31A, section 1 du chap. II du titre X, section 2 du chap. II du titre X, 86A, 86B, 86C, 86D;
+5. n.t. : 95
+02.05.2012 01.06.2012
+6. n. : 31A, section 1 du chap. II du titre X, section 2 du chap. II du titre X, 86A, 86B, 86C, 86D;
 09.05.2012 15.05.2012
 n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
