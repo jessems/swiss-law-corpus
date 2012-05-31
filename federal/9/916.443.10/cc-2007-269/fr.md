@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE)"
 short: "OITE"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20120101-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit
 et l’exportation d’animaux et de produits animaux
 (OITE)
-du 18 avril 2007 (Etat le 1er janvier 2012)
+du 18 avril 2007 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 15 de la loi du 16 décembre 2005 sur la protection des animaux1,
@@ -175,11 +175,11 @@ Importation, transit et exportation d’animaux et de produits animaux
 
 916.443.10
 
-j.15 lot: une quantité d’animaux de même espèce ou une quantité de produits
-animaux de même nature, transportés par le même moyen de transport, provenant d’un même pays ou, en cas de régionalisation pour raison de police
-des épizooties, d’une même région, et destinés à un même destinataire; si le
-lot provient d’un pays tiers, l’identité des produits animaux est exigée par
-l’indication de la catégorie dans le DVCE;
+j.15 lot: une quantité d’animaux de la même espèce ou une quantité de produits
+animaux de la même nature, transportés dans le même moyen de transport,
+provenant du même pays ou, en cas de régionalisation d’un pays pour des
+raisons de police des épizooties, de la même région, destinés à un même destinataire et pouvant être mentionnés sur le même DVCE dans la mesure où il
+s’agit d’animaux ou de produits animaux provenant de pays tiers;
 k.
 
 DVCE: document vétérinaire commun d’entrée au sens du règlement CE
@@ -233,8 +233,8 @@ s.
 contrôle documentaire: vérification des documents prescrits, tels que les
 autorisations et les certificats accompagnant le lot d’animaux ou de produits
 animaux;
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4157).
+Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2855).
 JO L 49 du 19.2.2004, p. 11
 JO L 21 du 28.1.2004, p. 11
 JO L 94 du 31.3.2004, p. 63
@@ -604,12 +604,10 @@ Nouvelle teneur selon le ch. II 6 de l’annexe 8 à l’O du 25 mai 2011 concer
 l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
 (RO 2011 2699).
 RS 916.441.22
-Règlement (UE) no 142/2011 de la Commission du 25 fév. 2011 portant application du
-règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
-sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
-consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
-qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
-aux frontières en vertu de cette directive, version du JO L 54 du 26.2.2011, p. 1 à 254.
+R (UE) no 142/2011 de la Commission du 25 fév. 2011 portant application du R (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation
+humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne
+certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, version du JO L 54 du 26.2.2011, p. 1 à 254.
 Introduite par le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
 Nouvelle teneur selon le ch. II 6 de l’annexe 8 à l’O du 25 mai 2011 concernant
