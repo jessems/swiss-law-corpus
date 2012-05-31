@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/170036/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/170037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -224,8 +224,7 @@ détermination du droit au chèque annuel de formation. (3)
 3 La requérante ou le requérant est tenu de fournir au service tous renseignements et documents nécessaires à la détermination de son droit.
 Art. 28(3) Cas spécifiques
 1 Il peut être prorogé au délai indiqué à l'alinéa premier de l'article 27 du présent règlement, lorsque l'examen d'une demande requiert une procédure particulière. (3)
-2 La ou le contribuable taxé d’office qui sollicite l’obtention d’un chèque annuel de formation doit accomplir, préalablement, les formalités prescrites à l’article 61, du règlement
-d’application de la loi sur l’encouragement aux études, du 3 juin 1991.
+2 (10)
 3 En cas de production d’une décision judiciaire exécutoire ordonnant des mesures protectrices de l’union conjugale ou des mesures provisoires ou pré-provisoires dans le cadre d’une
 procédure de divorce ou de séparation de corps, il n’est tenu compte que du revenu propre de la requérante ou du requérant.
 Art. 29(3) Délivrance du chèque annuel de formation
@@ -320,10 +319,12 @@ Entrée en vigueur
 24.06.2009
 10.03.2010
 18.05.2010
+02.05.2012
 
 02.07.2009
 01.06.2010
 18.05.2010
+01.06.2012
 
 Modifications :
 1. n.t. : 14/3
@@ -339,3 +340,4 @@ Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 7. n. : 21/2, (d. : 33 >> 35) 33, 34
 8. n.t. : 5/3
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
+10. a. : 28/2
