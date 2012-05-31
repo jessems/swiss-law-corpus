@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/49896/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/49898/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -739,8 +739,9 @@ est le propriétaire du bien-fonds ou, si la construction a été érigée en
 droit de superficie, le titulaire de ce droit.
 3
 
-Pour la prétention à la compensation des charges, il existe une
-hypothèque légale qui prend rang après les gages immobiliers inscrits.
+La prétention à la compensation des charges est garantie par une
+hypothèque légale, conformément à l'article 88 de la loi d'introduction du
+Code civil suisse13).36)
 b) Procédure
 
 Art. 33 1 L’avantage particulier au sens de l’article 32 sera signalé lors
@@ -873,8 +874,8 @@ ou ne l’ont pas été selon les prescriptions, l’autorité de police des
 constructions les fait exécuter par des tiers aux frais de l’assujetti.
 2
 
-Pour les créances et l’intérêt, il existe une hypothèque légale qui prend
-rang après les gages immobiliers conventionnels inscrits.
+Ces frais sont garantis par une hypothèque légale, conformément à
+l'article 88 de la loi d'introduction du Code civil suisse13).36)
 3
 
 …30)
@@ -2864,6 +2865,10 @@ Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis
 35)
 Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 1er janvier
 2012
+36)
+Nouvelle teneur selon le ch. IX de la loi du 29 février 2012 portant adaptation du droit
+cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
+depuis le 1er juin 2012
 13)
 
 50
