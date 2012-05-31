@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8331/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/8332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches
 (EG zum ZGB)
-vom 27. April 1969 (Stand 1. Januar 2011)
+vom 27. April 1969 (Stand 1. Juni 2012)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 gestützt auf Art. 52 des Schlusstitels zum Schweizerischen Zivilgesetzbuch
@@ -3392,6 +3392,15 @@ D. Zivilprozessordnung
 (3.4.)
 
 Art. 281 * …
+Dbis. Kindes- und Erwachsenenschutzrecht *
+
+(3.41)
+
+Art. 281a *
+1
+
+Bereits vor dem Inkrafttreten der Änderung der Art. 37–70 vom 20. Februar
+2012 können die Mitglieder der neuen Kindes- und Erwachsenenschutzbehörde, die Personen der Fachdienste sowie der Berufsbeistandschaften angestellt werden. Sie können Einsicht in die Akten der bestehenden Massnahmen wie auch der hängigen Verfahren im Bereich des neuen Kindesund Erwachsenenschutzrechts nehmen.
 E. Aufhebung kantonalen Rechtes
 
 (3.5.)
@@ -3406,11 +3415,6 @@ Bestimmungen des kantonalen Rechts aufgehoben. Insbesondere sind aufgehoben:
 
 3.
 4.
-5.
-
-6.
-7.
-8.
 
 1)
 
@@ -3420,15 +3424,6 @@ Kantonale Einführungsverordnung zum Bundesgesetz über die Revision der Titel X
 Gesetz vom 29. April 1906 betreffend die Berechtigung der Gemeinden zur Aufstellung von Baureglementen3);
 Verordnung vom 27. Dezember 1917 betreffend die Ausführung der
 Wasserrechtsgesetzgebung des Bundes im Kanton Appenzell A.Rh.4);
-Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz
-vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)5);
-Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche
-Organisationen vom 20. Dezember 19626);
-Einführungsverordnung zum Bundesgesetz über den Abzahlungs- und
-den Vorauszahlungsvertrag vom 23. März 19627);
-Art. 40 Abs. 1 des Gesetzes vom 27. April 1941 über die Einführung
-und Anwendung des Schweizerischen Strafgesetzbuches und über
-das kantonale Strafrecht für den Kanton Appenzell A.Rh.8);
 
 a/GS I/26
 aGS I/33
@@ -3436,29 +3431,36 @@ aGS I/33
 aGS II/196
 4)
 aGS II/208
-5)
-aGS III/414
-6)
-aGS III/399
-7)
-aGS III/400
-8)
-EG zum StGB (aGS I/38)
 2)
 
 62
 
 Ausserrhodische Gesetzessammlung
 
+5.
+
+6.
+7.
+8.
+
 9.
 10.
 
 211.1
 
+Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz
+vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)5);
+Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche
+Organisationen vom 20. Dezember 19622);
+Einführungsverordnung zum Bundesgesetz über den Abzahlungs- und
+den Vorauszahlungsvertrag vom 23. März 19623);
+Art. 40 Abs. 1 des Gesetzes vom 27. April 1941 über die Einführung
+und Anwendung des Schweizerischen Strafgesetzbuches und über
+das kantonale Strafrecht für den Kanton Appenzell A.Rh.4);
 Art. 50k Abs. 3 des Gesetzes vom 27. April 1958 über die direkten
-Steuern für den Kanton Appenzell A.Rh.1);
+Steuern für den Kanton Appenzell A.Rh.5);
 Art. 7 des Reglementes vom 22. März 1952 betreffend die Fürsorge
-Alkoholgefährdeter2).
+Alkoholgefährdeter6).
 
 F. Schlussbestimmung
 
@@ -3467,16 +3469,23 @@ F. Schlussbestimmung
 Art. 283
 1
 
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde3) in Kraft.
+Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde7) in Kraft.
 
-1)
+5)
 
-bGS 621.11
-aGS II/138
-27. April 1969
-
-2)
+aGS III/414
+aGS III/399
 3)
+aGS III/400
+4)
+EG zum StGB (aGS I/38)
+5)
+bGS 621.11
+6)
+aGS II/138
+7)
+27. April 1969
+2)
 
 63
 
@@ -4985,14 +4994,29 @@ aufgehoben
 
 01.01.2011
 
+eingefügt
+
+20.02.2012
+
+01.06.2012
+
 Art. 3 Abs. 1,
 3ter.
+Titel 3.41
+
+20.02.2012
+
+01.06.2012
+
+Art. 281a
 
 eingefügt
 
 70
 
 aufgehoben
+
+eingefügt
 
 Lf. Nr. / Abl.
 1009 / 2007, S.
@@ -5015,6 +5039,10 @@ Lf. Nr. / Abl.
 1387
 1173 / 2010, S.
 1124
+1206 / 2012, S.
+246
+1206 / 2012, S.
+246
 
 Ausserrhodische Gesetzessammlung
 
@@ -6527,6 +6555,22 @@ Art. 281
 
 aufgehoben
 
+Titel 3.41
+
+20.02.2012
+
+01.06.2012
+
+eingefügt
+
+Art. 281a
+
+20.02.2012
+
+01.06.2012
+
+eingefügt
+
 211.1
 Lf. Nr. / Abl.
 661 / 1996, S.
@@ -6549,5 +6593,9 @@ Lf. Nr. / Abl.
 1010
 22 / 1979, S.
 346, 659
+1206 / 2012, S.
+246
+1206 / 2012, S.
+246
 
 77
