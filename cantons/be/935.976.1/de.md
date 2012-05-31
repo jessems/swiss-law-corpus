@@ -3,153 +3,373 @@ jurisdiction: "BE"
 number: "935.976.1"
 title: "Verordnung über das Halten und Führen von Taxis"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99445/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/99459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19461"
 format: "pdf"
 ---
 
+1
+
 935.976.1
-3. November 1993
 
 Verordnung
-über das Halten und Führen von Taxis
-(Taxiverordnung)
+über das Halten und Führen von Taxis (Taxiverordnung, TaxiV)
+vom 11.01.2012 (Stand 01.06.2012)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 25 des Gesetzes vom 4. November 1992 über Handel und Gewerbe [BSG 930.1]
-(HGG),
+gestützt auf Artikel 8 und 25 des Gesetzes vom 4. November 1992 über Handel
+und Gewerbe (HGG)1),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
+
+1 Allgemeine Bestimmungen
 Art. 1
-Zweck und Geltungsbereich
-1 Diese Verordnung regelt das Halten und Führen von Taxis auf öffentlichen Strassen und Plätzen im
+Geltungsbereich
+1
+Diese Verordnung regelt das Halten und Führen von Taxis auf öffentlichen
+Strassen und Plätzen im Sinne der Strassenverkehrsgesetzgebung.
+2
 
-Sinne der Strassenverkehrsgesetzgebung.
-2 Der Verordnung unterstehen die Halterinnen und Halter von Strassenfahrzeugen (Motorfahrzeugen und
+Ihr unterstehen die Halterinnen und Halter von Strassenfahrzeugen
+(Motorfahrzeugen, Pferdekutschen, Fahrradrikschas und dergleichen) zum
+gewerbsmässigen Personentransport ohne feste Route und Fahrplan sowie die
+Führerinnen und Führer dieser Fahrzeuge. Vorbehalten bleiben Bewilligungsund Konzessionspflichten nach Bundesrecht.
+3
 
-Pferdekutschen) zum gewerbsmässigen Personentransport ohne feste Route und Fahrplan, welche nicht
-Inhaberinnen bzw. Inhaber einer Automobilkonzession des Eidgenössischen Verkehrs- und
-Energiewirtschaftsdepartementes für die regelmässige gewerbsmässige Beförderung von Personen mit
-Motorfahrzeugen sind sowie die Führerinnen und Führer dieser Fahrzeuge.
-3 Die Verordnung gilt nicht für Hoteltaxis, sofern sie ausschliesslich für den Transport von hoteleigenen
+Sie gilt nicht für Hoteltaxis, sofern sie ausschliesslich für den Transport von
+hoteleigenen Gästen von den nächstgelegenen Bahnhöfen auf direktem Weg
+zum Hotel und umgekehrt dienen.
+4
 
-Gästen von den nächstgelegenen Bahnhöfen auf direktem Weg zum Hotel und umgekehrt dienen.
+Sie gilt nicht für Behinderten-, Kranken- und Ambulanztransporte.
+
 Art. 2
-Bewilligungspflicht
-1 Das Halten und Führen von Taxis bedarf einer gewerbepolizeilichen Bewilligung der Standortgemeinde.
-2 Es sind nur Einheitsbewilligungen zulässig. Mehrere Bewilligungskategorien (mit bzw. ohne öffentlichem
+Zuständigkeit
+1
+Die Gemeinden vollziehen die Vorschriften zum Taxiwesen und überwachen
+deren Einhaltung.
+2
 
-Standplatz, mit bzw. ohne Funkausrüstung) sind nicht statthaft.
+Sie bezeichnen die zuständige Behörde. Vorbehalten bleibt die Zuständigkeit
+der Kantonspolizei.
+
+1)
+
+BSG 930.1
+* Änderungstabellen am Schluss des Erlasses
+12-16
+
+935.976.1
+
+2
+
 Art. 3
 Vorbehalt des Bundesrechts
-Für die Zulassung zum Verkehr von Fahrzeugführerinnen und Fahrzeugführern als Taxiführerinnen bzw.
-Taxiführer sowie für Bau und Ausrüstung der für den gewerbsmässigen Personentransport eingesetzten
-Fahrzeuge gelten die einschlägigen Vorschriften des Bundes.
+1
+Für die Zulassung zum Verkehr von berufsmässigen Fahrzeugführerinnen
+und Fahrzeugführern als Taxiführerinnen oder Taxiführer sowie für Bau und
+Ausrüstung der für den gewerbsmässigen Personentransport eingesetzten
+Fahrzeuge gelten die Vorschriften des Bundesrechts.
+
+2 Bewilligungen
 Art. 4
-Halterbewilligung
-1 Bewilligungen zum Betrieb eines Taxiunternehmens werden nur an Personen mit Wohnsitz in der
+Taxihalterbewilligung
+1
+Die Bewilligung zum Halten von Taxis (Taxihalterbewilligung) berechtigt die Inhaberin oder den Inhaber, vom Gebiet der Gemeinde aus, bei welcher das Bewilligungsgesuch gestellt wurde (Standortgemeinde), das Taxigewerbe zu betreiben, Auftragsfahrten ab anderen Gemeinden auszuführen und zu diesem
+Zweck Taxis einzusetzen und Personal zu beschäftigen.
+2
 
-Standortgemeinde ausgestellt, die handlungsfähig sind und einen guten Leumund geniessen. Letzterer ist
-mittels Leumundszeugnis der Gemeinde und Strafregisterauszug nachzuweisen. Das zuständige
-Gemeindeorgan kann Ausnahmen von der Wohnsitzpflicht gestatten.
-2 Halterbewilligungen sind nicht übertragbar und erlöschen mit der Aufgabe der bewilligten
+Die Taxihalterbewilligung wird auf schriftliches Gesuch einer natürlichen Person hin erteilt oder erneuert, die
+a
+b
+c
 
-Erwerbstätigkeit, mit Ablauf der Bewilligungsdauer und mit dem Tod der Bewilligungsinhaberin oder des
-Bewilligungsinhabers.
-3 Halterbewilligungen an juristische Personen werden nur ausgestellt, wenn und solange die
+handlungsfähig ist,
+ausländerrechtlich zur Ausübung der Tätigkeit berechtigt ist,
+durch ihr Vorleben und bisheriges Verhalten Gewähr für eine rechtskonforme Ausübung der Tätigkeit bietet,
+d
+über gute Kenntnisse der Amtsprache bzw. der Amtsprachen der
+Standortgemeinde verfügt,
+e
+in geordneten finanziellen Verhältnissen lebt,
+f
+nachweist, dass sie für jedes von ihr betriebene Taxi während mindestens
+40 Wochen pro Jahr die Transportbereitschaft aufrechterhält.
+3
+Das zuständige Gemeindeorgan kann von der Bestimmung gemäss Absatz 2
+Buchstabe f abweichen, wenn die Grundversorgung im Taxiwesen auf dem
+Gemeindegebiet nicht anders sichergestellt werden kann.
+4
 
-vorstehenden Voraussetzungen in der Person eines von ihr bezeichneten Mitglieds eines Organs erfüllt
-werden.
+Einer juristischen Person wird die Taxihalterbewilligung erteilt oder erneuert,
+wenn eine natürliche Person als zeichnungsberechtigtes Mitglied eines Organs
+die Voraussetzungen nach Absatz 2 erfüllt.
+5
+
+Die Bestimmung gemäss Absatz 2 Buchstabe f gilt nicht für Bewilligungsgesuche zum Halten von Pferdekutschen und Fahrradrikschas (mit oder ohne elektrische Tretunterstützung).
 Art. 5
-Führerbewilligung
-Bewilligungen zum Führen eines Taxis werden nur ausgestellt an Personen, die im Besitze eines
+Taxiführerbewilligung
+1
+Zuständig zur Erteilung und Erneuerung der Bewilligung zum Führen von Taxis (Taxiführerbewilligung) ist die Standortgemeinde des Taxis.
 
-Ausweises für das Führen der entsprechenden Fahrzeugkategorie sind, seit mehr als einem Jahr ein
-Motorfahrzeug geführt haben, ohne dabei eine verkehrsgefährdende Verletzung von Verkehrsregeln
-begangen zu haben, über einen guten Leumund verfügen und Gewähr für korrekte Berufsausübung
-bieten.
+3
+
+935.976.1
+
+2
+
+Die Taxiführerbewilligung wird auf schriftliches Gesuch einer natürlichen Person hin erteilt oder erneuert, die
+a
+b
+c
+
+handlungsfähig ist,
+ausländerrechtlich zur Ausübung der Tätigkeit berechtigt ist,
+durch ihr Vorleben und bisheriges Verhalten Gewähr für eine rechtskonforme Ausübung der Tätigkeit bietet,
+d
+über genügende Kenntnisse der Amtsprache bzw. der Amtsprachen der
+Standortgemeinde verfügt,
+e
+im Besitz eines Ausweises für das Führen der entsprechenden Fahrzeugkategorie ist und seit mehr als drei Jahren ein Motorfahrzeug führt, ohne
+dabei eine verkehrsgefährdende Verletzung der Verkehrsregeln begangen
+zu haben,
+f
+sich an einer theoretischen und praktischen Eignungsprüfung über genügende Ortskenntnisse in der Standortgemeinde und der dazugehörigen
+Agglomeration nach Definition des Bundesamtes für Statistik (Stand
+2000) ausweist,
+g
+sich an einer theoretischen Eignungsprüfung über genügende Kenntnisse
+der kantonalen und kommunalen Bestimmungen zum Taxiwesen ausweist.
+3
+Bewilligungsinhaberinnen und Bewilligungsinhabern wird die Bewilligung auf
+Gesuch hin erneuert, wenn sie nachweislich regelmässig ein Taxi geführt haben. Andernfalls haben sie erneut die Eignungsprüfung gemäss Absatz 2 Buchstaben f und g abzulegen.
+4
+
+Die Gemeinden können im Bereich der Eignungsprüfungen zusammenarbeiten und diese gemeinsam durchführen. Die Gemeinden, die nach Definition
+des Bundesamtes für Statistik eine Agglomeration (Stand 2000) bilden, sorgen
+für möglichst einheitliche Eignungsprüfungen.
+5
+
+Verfügt die Gesuchstellerin oder der Gesuchsteller bereits über die Taxiführerbewilligung einer anderen Gemeinde im Kanton Bern, kann die Standortgemeinde auf die theoretische Eignungsprüfung gemäss Absatz 2 Buchstabe g
+verzichten. Bilden die andere Gemeinde und die Standortgemeinde eine Agglomeration nach Definition des Bundesamtes für Statistik (Stand 2000), kann die
+Standortgemeinde zusätzlich auf die theoretische und praktische Eignungsprüfung gemäss Absatz 2 Buchstabe f verzichten.
+6
+
+Die Bestimmungen gemäss Absatz 2 Buchstaben e, f und g sowie Absatz 3
+gelten nicht für Bewilligungsgesuche zum Führen von Pferdekutschen und
+Fahrradrikschas (mit oder ohne elektrische Tretunterstützung).
+
+935.976.1
+
+4
+
 Art. 6
-Gemeinsame Bestimmungen für beide Bewilligungsarten
-1 Bewilligungen zum Halten und Führen von Taxis sind jeweils während dreier Jahre gültig. Spätestens
+Bewilligungsgesuch
+1
+Die Gesuchstellerin oder der Gesuchsteller hat dem Bewilligungsgesuch die
+notwendigen Unterlagen beizulegen, insbesondere
+a
+b
+c
 
-einen Monat vor Ablauf ist um deren Erneuerung nachzusuchen.
-2 Für den Widerruf, den Entzug und das Erlöschen der Bewilligungen gelten die einschlägigen
+einen Strafregisterauszug,
+ein Handlungsfähigkeitszeugnis,
+einen Auszug aus dem Administrativmassnahmen-Register im Strassenverkehr.
+2
+Wer um eine Taxihalterbewilligung ersucht, hat zusätzlich einen Betreibungsregisterauszug beizulegen.
+3
 
-Vorschriften des Gesetzes vom 4. November 1992 über Handel und Gewerbe [BSG 930.1]sinngemäss.
-3 Die Gemeinden können für die Bewilligungen Gebühren erheben, sofern sie dies in einem Reglement
+Die einzureichenden Unterlagen dürfen nicht älter als drei Monate sein.
 
-vorgesehen haben.
+4
+
+Hängige Strafverfahren und hängige Administrativverfahren im Strassenverkehrsbereich sind zu melden.
 Art. 7
-Unerlaubte Fahrten und Anbieten
-Der Fahrzeugführerin bzw. dem Fahrzeugführer ist es verboten, sich dem Publikum an Ort und Stelle
-durch Zurufe oder in sonstiger Weise anzubieten oder durch Drittpersonen anbieten zu lassen,
-insbesondere zu «wischen», d. h. die Strassen ohne bestimmtes Fahrziel lediglich zur Kundenwerbung zu
-befahren. Die Fahrzeugführerin bzw. der Fahrzeugführer darf ihre bzw. seine Dienste nicht in öffentlichen
-Lokalen anbieten.
-Art. 8
-Ergänzendes Gemeinderecht
-1 Die Gemeinden werden ermächtigt, innerhalb der Schranken der Handels- und Gewerbefreiheit auf dem
+Persönliche Anforderungen
+1
+Gewähr für eine rechtskonforme Ausübung der bewilligungspflichtigen Tätigkeiten im Sinne von Artikel 4 Absatz 2 Buchstabe c und Artikel 5 Absatz 2
+Buchstabe c bietet in der Regel nicht,
+a
 
-Reglementswege ergänzende gewerbepolizeiliche Vorschriften zu erlassen.
-2 Sie sind namentlich berechtigt
+b
+c
+d
+
+1)
+
+wer in den letzten drei Jahren wiederholt gegen die Bestimmungen über
+das Taxiwesen oder die Bestimmungen des Bundes über die Arbeits- und
+Ruhezeit der berufsmässigen Motorfahrzeugführer (Artikel 56 des
+Strassenverkehrsgesetzes vom 19. Dezember 1958 [SVG 1)]) verstossen
+hat,
+wer in den vergangenen fünf Jahren zu einer Freiheitsstrafe von mindestens sechs Monaten oder einer Geldstrafe von mindestens 180 Tagessätzen verurteilt worden ist,
+wer als Arbeitgeberin oder Arbeitgeber wiederholt oder in schwerwiegender Weise gegen Bestimmungen des Arbeits- oder Ausländerrechts verstossen hat,
+wem in den letzten drei Jahren eine Taxihalter- oder Taxiführerbewilligung
+entzogen worden ist.
+
+SR 741.01
+
+5
+
+935.976.1
+
+2
+
+Gute bzw. genügende Sprachkenntnisse im Sinne von Artikel 4 Absatz 2
+Buchstabe d und Artikel 5 Absatz 2 Buchstabe d können durch Sprachdiplome
+der Stufen B1 und A2 des Gemeinsamen Europäischen Referenzrahmens für
+Sprachen des Europarates1) oder gleichwertige oder höhere Sprachausbildungen belegt werden. Erfüllt die Gesuchstellerin oder der Gesuchsteller die
+Sprachanforderungen offensichtlich, kann die Bewilligungsbehörde auf den
+Nachweis verzichten.
+Art. 8
+Übertragbarkeit und Geltungsdauer der Bewilligung
+1
+Die Taxihalterbewilligung und die Taxiführerbewilligung sind persönlich und
+nicht übertragbar.
+2
+
+Eine Bewilligung gilt für die Dauer von drei Jahren. Spätestens zwei Monate
+vor Ablauf hat die Bewilligungsinhaberin oder der Bewilligungsinhaber schriftlich um Erneuerung zu ersuchen.
+Art. 9
+Gebühren
+1
+Die Bewilligungsbehörde kann eine Gebühr für die Erteilung, die Erneuerung,
+die Verweigerung, den Widerruf oder den Entzug der Bewilligung sowie für eine
+Verwarnung erheben, sofern dies in einem Reglement vorgesehen ist.
+Art. 10
+Pflichten der Bewilligungsinhaberinnen und Bewilligungsinhaber
+1
+Den Taxiführerinnen und Taxiführern ist es untersagt, sich dem Publikum an
+Ort und Stelle durch Zurufe oder in sonstiger Weise anzubieten oder durch
+Drittpersonen anbieten zu lassen, insbesondere die Strassen ohne bestimmtes
+Fahrziel lediglich zur Kundenwerbung zu befahren (sog. Wischen). Sie dürfen
+ihre Dienste nicht in öffentlichen Lokalen anbieten.
+2
+
+Sie sind insbesondere verpflichtet,
 
 a
 
-eine Transport- und Bereitschaftspflicht zu statuieren, sofern öffentliche Standplätze zur
-Verfügung stehen, unter Vorbehalt von Ablehnungsgründen,
-
+eine schriftliche Fahrtenkontrolle zuhanden der Taxihalterin oder des Taxihalters zu führen,
 b
-
-verbindliche Höchsttarife aufzustellen,
-
+die Taxiführerbewilligung jederzeit im Fahrzeug mitzuführen,
 c
-
-weitere gewerbepolizeiliche Anforderungen an Taxihalterinnen bzw. Taxihalter und
-Taxiführerinnen bzw. Taxiführer aufzustellen,
-
+das Fahrzeug innen und aussen stets sauber zu halten,
 d
+das Fahrzeug täglich auf liegen gelassene Gegenstände zu kontrollieren
+und diese im öffentlichen Fundbüro abzugeben, falls sie dem Fahrgast
+nicht unmittelbar zurückgegeben werden können.
+3
+Die Taxihalterinnen und Taxihalter sind verpflichtet, die Tarife gut sichtbar aussen am Fahrzeug bekannt zu geben. Sie haben die schriftliche Fahrtenkontrolle gemäss Absatz 2 Buchstabe a mindestens zwei Jahre lang aufzubewahren.
+1)
 
-von den einschlägigen Bestimmungen der Verordnung vom 6. Mai 1981 über die Arbeits- und
-Ruhezeit der berufsmässigen Motorfahrzeugführer [SR 822.22] abweichende Vorschriften
-gemäss deren Artikel 25 Absatz 1 zu erlassen,
+http://www.coe.int/t/dg4/linguistic/cadre1_EN.asp?
 
-e
+935.976.1
 
-spezielle Auflagen und Bedingungen für Kutschentaxis (z. B. Verbot, gewisse Strassenzüge zu
-befahren) festzulegen,
+6
 
-f
+4
 
-für ganz- oder teilweise autofreie Bezirke den Einsatz von Elektrofahrzeugen vorzuschreiben.
-
-3 ... [Aufgehoben am 17. 9. 2003]
-
-Art. 9
-Rechtsweg
-1 Verfügungen und Entscheide der letzten Instanz gemäss Gemeindeordnung sind innert 30 Tagen mit
-
-Beschwerde [Fassung vom 29. 10. 2008] an den Regierungsstatthalter bzw. an die Regierungsstatthalterin
-anfechtbar.
-2 Im übrigen richtet sich das Beschwerdeverfahren nach den Bestimmungen des Gesetzes vom 23. Mai
-
-1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) [Fassung vom 29. 10. 2008] .
-Art. 10
-Aufhebung eines Erlasses
-Die Verordnung vom 4. Oktober 1957 über das Halten und Führen von Taxis (Motordroschken) in den
-Gemeinden wird aufgehoben.
+Die Inhaberinnen und Inhaber von Taxihalter- oder Taxiführerbewilligungen
+haben die kantonalen und kommunalen Behörden bei Kontrollen zu unterstützen und die notwendigen Unterlagen vorzulegen.
 Art. 11
+Ergänzendes Gemeinderecht
+1
+Die Gemeinden werden ermächtigt, innerhalb der Schranken der Wirtschaftsfreiheit ergänzende gewerbepolizeiliche Vorschriften in einem Reglement zu erlassen.
+2
 
-Inkraftsetzung
-Diese Verordnung tritt auf den 1. Januar 1994 in Kraft.
-Bern, 3. November 1993
+Sie sind namentlich berechtigt,
+
+a
+
+unter Vorbehalt von besonderen Ablehnungsgründen eine Transport- und
+Bereitschaftspflicht zu statuieren, sofern öffentliche Standplätze zur Verfügung stehen,
+b
+weitere oder weiter gehende gewerbepolizeiliche Anforderungen an die
+Taxihalterinnen und Taxihalter, die Taxiführerinnen und Taxiführer sowie
+die Ausrüstung der Taxifahrzeuge aufzustellen,
+c
+Verhaltensanordnungen für die Taxiführerinnen und Taxiführer zu erlassen,
+d
+spezielle Auflagen und Bedingungen für Pferdekutschen, Fahrradrikschas
+(mit oder ohne elektrische Tretunterstützung) und dergleichen festzulegen
+(beispielsweise ein Verbot, gewisse Strassenzüge zu befahren).
+3
+Sie organisieren die theoretische und praktische Eignungsprüfung für die Taxiführerinnen und Taxiführer.
+
+3 Übergangs- und Schlussbestimmungen
+Art. 12
+Übergangsbestimmungen
+1
+Auf Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht worden
+sind, bleibt das bisherige Recht anwendbar.
+2
+
+Bestehende Bewilligungen zum Halten und Führen von Taxis bleiben gültig
+bis zu deren Widerruf, Entzug oder Erlöschen.
+3
+
+Bisherige Taxiführerinnen und Taxiführer, die um Erneuerung ihrer Bewilligung
+ersuchen und nachweislich regelmässig ein Taxi geführt haben, haben keine
+Eignungsprüfung gemäss Artikel 5 Absatz 2 Buchstaben f und g abzulegen.
+Art. 13
+Aufhebung eines Erlasses
+1
+Die Verordnung vom 3. November 1993 über das Halten und Führen von Taxis (Taxiverordnung), BSG 935.976.1 wird aufgehoben.
+
+7
+
+935.976.1
+
+Art. 14
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Juni 2012 in Kraft.
+
+Bern, 11. Januar 2012
+
 Im Namen des Regierungsrates
-Der Vizepräsident: Annoni
+Der Präsident: Pulver
 Der Staatsschreiber: Nuspliger
-Anhang
-3.11.1993 V
-GS 1993/644, in Kraft am 1. 1. 1994
-Änderungen
-17.9.2003 V
-BAG 03–88, in Kraft am 1. 1. 2004
-29.10.2008 V
-BAG 08–122, in Kraft am 1. 1. 2009
+
+935.976.1
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+11.01.2012
+
+Inkrafttreten
+01.06.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-16
+
+9
+
+935.976.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+11.01.2012
+
+Inkrafttreten
+01.06.2012
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-16
