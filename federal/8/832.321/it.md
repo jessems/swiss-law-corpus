@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/445"
 title: "Ordinanza del 25 agosto 1999 sulla protezione dei lavoratori dal pericolo derivante da microrganismi (OPLM)"
 short: "OPLM"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/445/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-445-20081001-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/445/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-445-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ derivante da microrganismi
 832.321
 
 (OPLM)
-del 25 agosto 1999 (Stato 1° ottobre 2008)
+del 25 agosto 1999 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
-visto l’articolo 83 della legge del 20 marzo 1981 sull’assicurazione contro
-gli infortuni1;
-visto l’articolo 6 capoversi 4 e 40 della legge del 13 marzo 1964 sul lavoro2,
+visto l’articolo 83 della legge del 20 marzo 19811 sull’assicurazione contro
+gli infortuni;
+visto l’articolo 6 capoversi 4 e 40 della legge del 13 marzo 19642 sul lavoro,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -42,14 +42,11 @@ Art. 2
 Definizioni
 
 Ai sensi della presente ordinanza s’intende per:
-a.
-
-microrganismi: entità microbiologiche cellulari o non cellulari capaci di
+a.5 microrganismi: entità microbiologiche cellulari o non cellulari in grado di
 moltiplicarsi o di trasmettere materiale genetico, in particolare batteri, alghe,
-funghi, protozoi, virus e viroidi; sono loro equiparati le miscele e gli oggetti
-che contengono tali entità nonché le colture cellulari, i parassiti, i prioni e il
-materiale genetico biologicamente attivo;
-
+funghi, protozoi, virus e viroidi; sono loro equiparati le miscele, gli oggetti e i
+prodotti che contengono tali entità, nonché le colture cellulari, i parassiti
+umani, i prioni e il materiale genetico biologicamente attivo;
 b.
 
 microrganismi geneticamente modificati: microrganismi il cui materiale genetico è stato modificato mediante tecniche di modificazione genetica secondo l’allegato 1 in modo tale da non essere riscontrabile in condizioni naturali in seguito a incrocio o ricombinazione naturale;
@@ -63,6 +60,9 @@ RS 822.11
 RS 832.30
 4
 RS 822.113/.114
+5
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
 
 1
 
@@ -112,37 +112,28 @@ d.
 
 gruppo 4: microrganismi che presentano un rischio elevato.
 
-Art. 4
+Art. 46
 
-Elenco dei microrganismi classificati e dei sistemi di sicurezza
-biologica
+Elenco dei microrganismi classificati
 
-1 L’Ufficio federale dell’ambiente (UFAM)5 , d’intesa con l’Ufficio federale della
+1 L’Ufficio federale dell’ambiente (UFAM), d’intesa con l’Ufficio federale della
 
-sanità pubblica, l’Ufficio federale di veterinaria, l’Ufficio federale dell’agricoltura, il
-Segretariato di Stato dell’economia e l’Istituto nazionale svizzero di assicurazione
+sanità pubblica, l’Ufficio federale di veterinaria, l’Ufficio federale dell’agricoltura, la
+Segreteria di Stato dell’economia e l’Istituto nazionale svizzero di assicurazione
 contro gli infortuni (INSAI) e previa consultazione della Commissione federale di
 esperti per la sicurezza biologica, tiene un elenco accessibile al pubblico nel quale
-figurano:
-a.
+figurano i microrganismi classificati in uno dei quattro gruppi secondo i criteri
+menzionati nell’allegato 2.1.
+2 A tal fine l’UFAM tiene conto degli elenchi già esistenti, in particolare di quelli
 
-i microrganismi classificati in uno dei quattro gruppi secondo i criteri menzionati nell’allegato 2.1, e
+dell’Unione europea e dei suoi Stati membri.
 
-b.
-
-i sistemi di sicurezza biologica che soddisfano le condizioni secondo l’allegato 2.2.
-
-2 In tale ambito l’UFAM tiene conto degli elenchi già esistenti, segnatamente di quelli
-
-dell’Unione Europea.
-
-5
+6
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
 
 Protezione dei lavoratori dal pericolo derivante da microrganismi
 
@@ -154,9 +145,9 @@ Art. 5
 
 Modo di procedere generale
 
-1 Per proteggere i lavoratori ogni volta che utilizzano microrganismi o vi sono esposti,
+1 Per proteggere i lavoratori ogni volta che utilizzano microrganismi e vi sono esposti
 
-il datore di lavoro deve individuare i pericoli e valutare i rischi connessi.
+il datore di lavoro deve individuare i pericoli e valutare i rischi a essi connessi.7
 2 L’individuazione dei pericoli e la valutazione dei rischi vanno ripetute regolarmente,
 
 in particolare ad ogni cambiamento delle condizioni o se si acquisiscono nuove
@@ -171,40 +162,42 @@ Modo di procedere nell’utilizzazione di microrganismi
 1 Il datore di lavoro deve stabilire a quale gruppo appartengono i microrganismi uti-
 
 lizzati. Determinante è l’elenco di cui all’articolo 4.
-2 Se un microrganismo non figura nell’elenco, spetta al datore di lavoro effettuare la
+2 Se
 
-classificazione in uno dei quattro gruppi secondo i criteri menzionati nell’allegato 2.1.
-L’autorità competente può controllare o modificare detta classificazione.
+un microrganismo presenta un rischio più elevato o minore o non figura
+nell’elenco di cui all’articolo 4, spetta al datore di lavoro effettuare la classificazione
+in uno dei quattro gruppi secondo i criteri menzionati nell’allegato 2.1. La classificazione deve essere documentata. L’autorità competente può controllare e modificare
+detta classificazione.8
+
 3 Nella classificazione dei microrganismi geneticamente modificati bisogna tenere
 
 conto di come le loro proprietà interagiscono con quelle dell’organismo ricevente,
 dell’organismo donatore, del vettore (qualora venga usato), del gene clonato, inclusa
 la sua sequenza regolatrice, o del prodotto di tale gene. Se si conoscono con precisione
 le proprietà del materiale genetico trasferito, per classificare i microrganismi geneticamente modificati e isolati devono essere considerate soltanto le proprietà sopraccitate e non tutte le caratteristiche dell’organismo donatore.
-4 La valutazione dei rischi può essere combinata con quella secondo l’articolo 8
+4 La valutazione dei rischi può essere combinata con quella di cui agli articoli 6 e 7
 
-dell’ordinanza del 25 agosto 19996 sull’impiego confinato.
+dell’ordinanza del 9 maggio 20129 sull’impiego confinato (OIConf).10
 5 Le misure di sicurezza devono essere stabilite secondo gli articoli 8 e 9.
 6 Per determinate attività che richiedono l’utilizzazione di microrganismi, ma che in
 
-ragione di un’esperienza pluriennale o ai sensi dell’ordinanza del 10 settembre 20087
+ragione di un’esperienza pluriennale o ai sensi dell’ordinanza del 10 settembre 200811
 sull’emissione deliberata nell’ambiente non devono essere svolte in sistemi chiusi,
 sono sufficienti l’individuazione dei pericoli e la valutazione del rischio secondo
-l’articolo 7 e la determinazione delle misure di sicurezza secondo l’articolo 8. Si tratta
-in particolare di determinate attività:
 
-6
 7
+8
+9
+10
+11
 
-a.
-
-nell’agricoltura;
-
-b.
-
-nella produzione di generi alimentari;
-
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
 RS 814.912
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
 RS 814.911
 
 3
@@ -213,13 +206,23 @@ RS 814.911
 
 Prevenzione delle malattie professionali
 
+l’articolo 7 e la determinazione delle misure di sicurezza secondo l’articolo 8. Si tratta
+in particolare di determinate attività:
+a.
+
+nell’agricoltura;
+
+b.
+
+nella produzione di generi alimentari;
+
 c.
 
 in impianti di depurazione;
 
 d.
 
-in impianti di compostaggio.8
+in impianti di compostaggio.12
 
 Art. 7
 
@@ -270,18 +273,27 @@ all’esperienza, applicabili secondo lo stato della tecnica e adatte alle circo
 caso.
 2 Il datore di lavoro è tenuto in particolare a:
 
-8
+a.13 scegliere i microrganismi che presentano il minor potenziale di pericolo e
+prediligere sistemi di sicurezza biologica secondo l’allegato 2.2 rispetto ad
+altri sistemi;
+b.
+
+12
+13
 
 4
 
-a.
-
-scegliere i microrganismi che presentano il minor potenziale di pericolo;
-
-b.
-
 assicurarsi che il minor numero possibile di lavoratori utilizzi microrganismi
 o vi sia esposto;
+
+Nuovo testo giusta il n. 9 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
+
+Protezione dei lavoratori dal pericolo derivante da microrganismi
+
+832.321
 
 c.
 
@@ -300,12 +312,6 @@ prendere provvedimenti atti a far fronte al danno e a limitarlo in caso di infor
 f.
 
 raccogliere, depositare ed eliminare i rifiuti in modo da non esporre i lavoratori a pericoli.
-Nuovo testo giusta il n. 9 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
-832.321
 
 3 Il datore di lavoro deve adottare misure di protezione collettive o, se questo non
 
@@ -343,31 +349,43 @@ necessari per il lavaggio e la decontaminazione.
 
 microrganismi patogeni, il datore di lavoro deve inoltre emanare e far osservare un divieto di mangiare, bere, fumare, fiutare tabacco o truccarsi. In questi locali è vietato
 inoltre conservare generi alimentari.
-Art. 9
+Art. 914
 
-Misure di sicurezza supplementari nell’utilizzazione
-di microrganismi
+Misure di sicurezza particolari nell’utilizzazione di microrganismi
 
 1 Per l’utilizzazione di microrganismi dei gruppi 1–4 si devono adottare le misure che
 
-riflettano il grado di sicurezza 1–4 secondo l’allegato 3; nell’utilizzazione di microrganismi dei gruppi 2–4 si tratta di sistemi chiusi. È fatto salvo l’articolo 6 capoverso 6.
-2 Per le analisi microbiologiche effettuate in laboratorio su campioni di terreno, acqua,
-aria o generi alimentari, di regola è sufficiente adottare le misure di sicurezza del 1°
-grado per laboratori di ricerca e sviluppo. Se si deve mettere in conto una pericolosità
-chiaramente superiore, occorre adottare misure supplementari.
-3 Per le analisi di laboratorio su materiale clinico (diagnostica medico-microbiologica) è di regola sufficiente adottare le misure di sicurezza del 2° grado per laboratori
-di ricerca e sviluppo.
-4 Se microrganismi patogeni del gruppo 3 sono arricchiti a scopi diagnostici, au-
+riflettano il grado di sicurezza 1–4 secondo l’allegato 3. Per l’utilizzazione di microrganismi dei gruppi 2–4 occorre impiegare sistemi chiusi. Per le attività di cui
+all’articolo 6 capoverso 6 sono sufficienti le misure di sicurezza generali secondo
+l’articolo 8.
 
-mentandone quindi la pericolosità, si devono adottare misure di sicurezza del 3° grado
-per laboratori di ricerca e sviluppo. Nell’utilizzazione di microrganismi del gruppo 4 a
-scopi diagnostici occorre adottare le misure di sicurezza del 4° grado.
+14
+
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
 
 5
 
 832.321
 
 Prevenzione delle malattie professionali
+
+2 Per le analisi microbiologiche effettuate in laboratorio su campioni di terreno, acqua,
+aria o generi alimentari, è sufficiente adottare le misure di sicurezza del 1° grado
+indicate per tutte le altre attività di laboratorio. Se si deve mettere in conto una
+pericolosità chiaramente superiore, occorre adottare misure di sicurezza particolari.
+3 Per le analisi di laboratorio su materiale clinico (diagnostica medico-microbiologica
+
+e veterinaria) è sufficiente adottare le misure di sicurezza del 2° grado indicate per
+tutte le altre attività di laboratorio. Se in base alla valutazione del rischio non vi è
+alcun dubbio in merito alla presenza di microrganismi del gruppo 3 o 4 e la rilevazione
+avviene senza riproduzione o, in caso di arricchimento esiguo, esclusivamente in
+recipienti chiusi, può essere effettuata l’analisi corrispondente al 1° grado di sicurezza.
+4 Se i microrganismi patogeni del gruppo 3 sono arricchiti a scopi diagnostici, au-
+
+mentandone quindi la pericolosità, si devono adottare le misure di sicurezza del
+3° grado indicate per le altre attività di laboratorio. Nell’utilizzazione di microrganismi del gruppo 4 a scopi diagnostici occorre adottare le misure di sicurezza del
+4° grado.
 
 Sezione 3: Informazione e istruzione
 Art. 10
@@ -410,27 +428,33 @@ i procedimenti per la neutralizzazione o la distruzione di microrganismi negli
 equipaggiamenti di protezione contaminati, negli apparecchi di lavoro e nei
 rifiuti.
 
-2 Il datore di lavoro deve informare immediatamente l’INSAI di ogni infortunio o
+2 ...15
 
-incidente che possa aver provocato la diffusione nell’azienda di un microrganismo dei
-gruppi 3 o 4.
-Art. 11
-
-Istruzione dei lavoratori
-
-1 Prima di iniziare un’attività nel corso della quale potrebbero utilizzare microrgani-
-
-smi o esservi esposti, i lavoratori devono essere informati sui rischi connessi a tale
-attività e istruiti sulle misure atte a prevenirli. Occorre in particolare sottolineare
-pericoli specifici cui sono sottoposti alcuni gruppi di persone come donne incinte o
-persone con problemi al sistema immunitario. L’informazione e l’istruzione devono
-essere ripetute regolarmente e, se necessario, adattate ai rischi mutati.
-2 Il datore di lavoro deve tenere pronte sul posto di lavoro e, se necessario, rendere
-
-note mediante affissione istruzioni scritte che stabiliscano la procedura da seguire:
+15
 
 6
 
+Abrogato dal n. I dell'O del 9 mag. 2012, con effetto dal 1° giu. 2012 (RU 2012 2821).
+
+Protezione dei lavoratori dal pericolo derivante da microrganismi
+
+Art. 11
+
+832.321
+
+Istruzione dei lavoratori
+
+1 Prima di iniziare un’attività nel corso della quale potrebbero utilizzare microrga-
+
+nismi o esservi esposti, i lavoratori devono essere informati sui rischi connessi a tale
+attività e istruiti sulle misure atte a prevenirli. Occorre in particolare rendere attenti ai
+pericoli specifici cui sono sottoposti alcuni gruppi di persone come le donne incinte, le
+madri che allattano, i giovani lavoratori o le persone con un sistema immunitario
+debole. L’informazione e l’istruzione devono essere ripetute regolarmente e, se
+necessario, adattate ai rischi mutati.16
+2 Il datore di lavoro deve tenere pronte sul posto di lavoro e, se necessario, rendere
+
+note mediante affissione istruzioni scritte che stabiliscano la procedura da seguire:
 a.
 
 in caso di infortunio o incidente nell’utilizzazione di microrganismi dei gruppi
@@ -440,11 +464,7 @@ b.
 
 nell’utilizzare un microrganismo dei gruppi 3 o 4.
 
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
 Art. 12
-
-832.321
 
 Informazione dei lavoratori in casi particolari
 
@@ -496,6 +516,18 @@ infortuni e incidenti con microrganismi.
 2 Il datore di lavoro deve conservare l’elenco per almeno dieci anni dopo l’ultima
 
 utilizzazione di microrganismi o l’ultima esposizione a microrganismi nota.
+
+16
+
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
+
+7
+
+832.321
+
+Prevenzione delle malattie professionali
+
 3 L’elenco va conservato per un periodo proporzionalmente più lungo, ma al massimo
 
 per un periodo di 40 anni dopo l’ultima utilizzazione o esposizione nota, se:
@@ -530,12 +562,7 @@ a.
 
 i lavoratori per quanto concerne i dati che li riguardano personalmente;
 
-7
-
-832.321
 b.
-
-Prevenzione delle malattie professionali
 
 i medici menzionati nell’articolo 14 capoverso 2, gli organi d’esecuzione
 della prevenzione degli infortuni e gli assicuratori-infortuni per prevenire gli
@@ -553,6 +580,8 @@ vaccino efficace.
 medicina del lavoro, il datore di lavoro deve disporre che il medico del lavoro consultato, il medico aziendale o un medico di fiducia tenga un particolare fascicolo
 sanitario.
 3 Nel fascicolo sanitario vengono indicati i seguenti dati:
+
+8
 
 a.
 
@@ -572,6 +601,10 @@ esiti di esami medici in caso di infortuni e incidenti o altre esposizioni a
 microrganismi, nonché in caso di sospetti fondati di una malattia infettiva
 contratta nell’ambito dell’attività lavorativa.
 
+Protezione dei lavoratori dal pericolo derivante da microrganismi
+
+832.321
+
 4 Per la conservazione del fascicolo sanitario si applica per analogia l’articolo 13
 
 capoversi 2 e 3.
@@ -582,28 +615,56 @@ attività; devono inoltre essere istruiti sul comportamento da tenere in caso di
 
 misure di medicina del lavoro che li riguardano.
 
+Sezione 4a:17
+Protezione della salute in caso di maternità e protezione
+dei giovani lavoratori
+Art. 14a
+1 Nell’individuare i pericoli, valutare i rischi e determinare le corrispondenti misure di
+
+sicurezza destinate a proteggere le donne incinte e le madri che allattano, il datore di
+lavoro deve attenersi agli articoli 62–66 dell’ordinanza 1 del 10 maggio 2000 18
+concernente la legge sul lavoro.
+2 Nell’individuare i pericoli e valutare i rischi destinati a proteggere i giovani lavo-
+
+ratori, il datore di lavoro deve attenersi all’articolo 4 dell’ordinanza del 28 settembre
+200719 sulla protezione dei giovani lavoratori.
+
 Sezione 5: Notificazione dell’utilizzazione di microrganismi
 Art. 15
-1 Il datore di lavoro deve notificare al Centro di contatto «Biotecnologia» della Confederazione (art. 15 dell’O del 25 ago. 19999 sull’impiego confinato) l’utilizzazione
-di microrganismi dei gruppi 2–4. Le attività con microrganismi dei gruppi 3 o 4
-9
-
-8
-
-RS 814.912
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
-832.321
-
-nonché le prime attività con microrganismi del gruppo 2 devono essere notificate
-almeno 45 giorni prima dell’inizio dei lavori.
+1 Il datore di lavoro deve notificare l’utilizzazione di microrganismi dei gradi di
+sicurezza 2–4 al Centro di contatto «Biotecnologia» della Confederazione (art. 17
+OIConf 20 ). Le attività con microrganismi da svolgere nei gradi di sicurezza 2–4
+devono essere notificate al più tardi quando iniziano. È fatta salva l’autorizzazione di
+cui all’articolo 10 OIConf.21
 2 È necessaria una nuova notificazione se ai processi o ai sistemi di lavoro sono state
 
 apportate modifiche sostanziali, importanti per la sicurezza e la salute dei lavoratori.
-3 La notificazione può essere combinata con quella secondo l’articolo 9 capoverso 6
+3 La notificazione può essere combinata con la notifica o la domanda di autorizza-
 
-dell’ordinanza sull’impiego confinato e deve contenere:
+zione di cui agli articoli 9 e 10 OIConf e deve contenere le informazioni seguenti:22
+
+17
+18
+19
+20
+21
+22
+
+Introdotta dal n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2821).
+RS 822.111
+RS 822.115
+RS 814.912
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
+
+9
+
+832.321
+
+Prevenzione delle malattie professionali
+
 a.
 
 il nome e l’indirizzo dell’azienda;
@@ -625,13 +686,18 @@ e.
 
 le misure protettive pianificate.
 
+4 Le informazioni di cui al capoverso 3 possono essere inserite direttamente nella
+
+banca dati elettronica messa a disposizione dal Centro di contatto «Biotecnologia»
+della Confederazione.23
+
 Capitolo 3: Obblighi dei lavoratori
 Art. 16
 1 I lavoratori devono seguire le istruzioni del datore di lavoro in materia di sicurezza
 
-del lavoro e di prevenzione sanitaria e osservare le norme di sicurezza generalmente
+del lavoro e di protezione della salute e osservare le norme di sicurezza generalmente
 riconosciute. In particolare devono usare gli equipaggiamenti protettivi personali e
-non devono compromettere l’efficacia degli impianti di sicurezza.
+non devono compromettere l’efficacia degli impianti di sicurezza.24
 2 I lavoratori devono segnalare immediatamente alla persona responsabile della sicu-
 
 rezza e della salute sul posto di lavoro ogni infortunio o incidente nei quali sono
@@ -639,49 +705,60 @@ esposti a microrganismi.
 
 Capitolo 4: Procedura e contenzioso
 Art. 17
-Per la procedura e il contenzioso valgono le disposizioni dell’OPI10.
+Per la procedura e il contenzioso valgono le disposizioni dell’OPI25.
 
 Capitolo 5: Disposizioni finali
 Art. 18
 
 Modifica del diritto vigente
 
-L’ordinanza 4 del 18 agosto 199311 concernente la legge sul lavoro è modificata come
-segue:
+…26
+
+23
+24
+25
+26
 
 10
-11
 
+Introdotto dal n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2821).
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
 RS 832.30
-RS 822.114. La modifica qui appresso è inserita nell’O menzionata.
+La mod. può essere consultata alla RU 1999 2826.
 
-9
+Protezione dei lavoratori dal pericolo derivante da microrganismi
+
+Art. 1927
 
 832.321
 
-Prevenzione delle malattie professionali
+Disposizione transitoria concernente la modifica del 9 maggio 2012
 
-Art. 1 cpv. 2 lett. m
-...
-Art. 19
-
-Disposizione transitoria
-
-Le aziende che prima dell’entrata in vigore della presente ordinanza hanno iniziato
-attività che ai sensi dell’articolo 15 vanno notificate al Centro di contatto «Biotecnologia» della Confederazione devono provvedere alla notificazione entro un anno
-dall’entrata in vigore della presente ordinanza.
+Le attività che, al momento dell’entrata in vigore della modifica del 9 maggio 2012
+della presente ordinanza, sono state debitamente notificate devono essere esaminate
+dall’azienda che le notifica in merito alla loro conformità con la medesima entro
+cinque anni dall’entrata in vigore della presente modifica e nuovamente notificate
+soltanto se, in base al nuovo diritto, subentrano modifiche nell’attività o nelle misure
+di sicurezza.
 Art. 20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1999.
 
-10
+27
 
-Protezione dei lavoratori dal pericolo derivante da microrganismi
+Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2821).
+
+11
 
 832.321
-Allegato 1
+
+Prevenzione delle malattie professionali
+
+Allegato 128
 (art. 2 lett. b)
 
 Definizione delle tecniche di modificazione genetica
@@ -690,8 +767,11 @@ Definizione delle tecniche di modificazione genetica
 a.
 
 le tecniche di ricombinazione degli acidi nucleici mediante le quali, grazie
-all’inserzione di molecole di acido nucleico ottenute all’esterno di un microrganismo, si formano in un virus, in un plasmide batterico o in un altro sistema vettore nuove combinazioni di materiale genetico che vengono a loro
-volta incorporate in un organismo ospite, nel quale non sono presenti in condizioni naturali, ma nel quale sono capaci di riprodursi;
+all’inserzione di molecole di acido nucleico ottenute all’esterno di un
+microrganismo, si formano in un virus, in un plasmide batterico o in un altro
+sistema vettore nuove combinazioni di materiale genetico che vengono a loro
+volta incorporate in un organismo ricevente, nel quale non sono presenti in
+condizioni naturali, ma nel quale sono capaci di riprodursi;
 
 b.
 
@@ -715,6 +795,10 @@ genetico attraverso processi fisiologici naturali.
 3 Non sono considerate tecniche di modificazione genetica l’autoclonazione di
 microrganismi non patogeni nonché le tecniche seguenti se non sono connesse
 all’impiego di molecole ricombinanti di acido nucleico o di microrganismi geneticamente modificati:
+
+28
+
+12
 
 a.
 
@@ -740,18 +824,17 @@ f.
 
 il cambiamento del grado di ploidia, compresa l’aneuploidia, e l’eliminazione
 di cromosomi.
-
-11
+Aggiornato dal n. II dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2821).
 
 832.321
 
-Prevenzione delle malattie professionali
+Protezione dei lavoratori dal pericolo derivante da microrganismi
 
 Allegato 2
 
 Valutazione dei rischi
-Allegato 2.1
-(art. 4 cpv. 1 lett. a)
+Allegato 2.129
+(art. 4 cpv. 1)
 
 Classificazione dei microrganismi in gruppi
 1 I microrganismi devono essere classificati in un gruppo sulla base delle loro pro-
@@ -798,22 +881,29 @@ j.
 
 la presenza di sequenze di acidi nucleici oncogeni;
 
+jbis.
+
+la mutagenicità;
+
 k.
 
-il rilascio del virus da linee cellulari;
+la produzione e il rilascio del virus da linee cellulari;
 
 l.
 
 le proprietà parassitarie;
 
-m. per le sequenze di acidi nucleici da trasferire: il grado di purezza e di caratterizzazione;
+lbis. la potenziale contaminazione con microrganismi patogeni;
+m. per le sequenze di acidi nucleici da trasferire: la funzione delle modifiche
+genetiche e il grado di purezza e di caratterizzazione;
 
-12
+29
 
 n.
 
-per i vettori: la specificità dell’ospite, la presenza di un sistema di trasferimento di materiale genetico, la capacità di mobilitazione, la contagiosità
-propria;
+le proprietà dei vettori, concernenti in particolare la capacità di riprodursi, la
+specificità dell’ospite, la presenza di un sistema di trasferimento di materiale
+genetico, la capacità di mobilitazione e la contagiosità propria;
 
 o.
 
@@ -829,16 +919,17 @@ la pressione selettiva per materiale genetico ricombinante;
 
 r.
 
-le tecniche di rilevamento, identificazione e controllo di materiale genetico
-ricombinante;
+la disponibilità di tecniche adatte per rilevare, comprovare, identificare, controllare e combattere il microrganismo in questione;
+Aggiornato dal n. II dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2821).
 
-s.
-
-la capacità di rigenerazione di cellule eucariotiche in organismi superiori.
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
+13
 
 832.321
+s.
+
+Prevenzione delle malattie professionali
+
+la capacità di rigenerazione di cellule eucariotiche in organismi superiori.
 
 2 I microrganismi devono essere assegnati al gruppo 1 (rischio nullo o trascurabile)
 
@@ -940,14 +1031,14 @@ terapia e la contagiosità è alta.
 
 ganismo occorre scegliere il gruppo con il potenziale di rischio più elevato.
 
-13
+14
 
 832.321
 
-Prevenzione delle malattie professionali
+Protezione dei lavoratori dal pericolo derivante da microrganismi
 
-Allegato 2.2
-(art. 4 cpv. 1 lett. b)
+Allegato 2.230
+(art. 8 cpv. 2 lett. a)
 
 Sistemi di sicurezza biologici
 1 Una combinazione di organismi riceventi e di vettori può essere considerata un
@@ -976,7 +1067,7 @@ ridotto di geni con organismi del mondo animale o vegetale.
 
 3 Il vettore:
 
-14
+30
 
 a.
 
@@ -1003,10 +1094,15 @@ e.
 nel caso di vettori virali non può ricuperare, mediante ricombinazione, la
 contagiosità o la capacità di riprodursi.
 
-Protezione dei lavoratori dal pericolo derivante da microrganismi
+Aggiornato dal n. II dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2821).
+
+15
 
 832.321
-Allegato 3
+
+Prevenzione delle malattie professionali
+
+Allegato 331
 (art. 9 cpv. 1)
 
 Misure di sicurezza nell’utilizzazione di microrganismi
@@ -1074,37 +1170,43 @@ combattere regolarmente i parassiti.
 nell’eseguire i suoi compiti, questa persona deve avere sufficienti conoscenze non
 solo dal punto di vista tecnico, ma anche in questioni di sicurezza.
 
-15
-
-832.321
-
-Prevenzione delle malattie professionali
-
-2. Misure di sicurezza supplementari
-1 Le tabelle che seguono indicano le misure supplementari che devono essere adottate
-
-secondo il livello di sicurezza in caso di utilizzazione di microrganismi. La protezione
-dei lavoratori dev’essere attuata mediante installazioni tecniche adatte, equipaggiamenti personali di protezione e un’organizzazione appropriata del lavoro.
-2 La tabella 1 indica le esigenze supplementari relative ai quattro livelli di sicurezza
-
-per attività in laboratori di ricerca e di sviluppo, la tabella 2 quelle per attività in locali
-di coltura e serre, la tabella 3 quelle per attività in impianti con animali e la tabella 4
-quelle per attività in impianti di produzione.
+31
 
 16
+
+Aggiornato dal n. II dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2821).
 
 832.321
 
 Protezione dei lavoratori dal pericolo derivante da microrganismi
 
-Tabella 1
-Misure di sicurezza supplementari per attività in laboratori
-di ricerca e di sviluppo
+2. Misure di sicurezza particolari
+La tabella che segue indica le misure di sicurezza che devono essere adottate secondo
+il livello di sicurezza in caso di utilizzazione di microrganismi. Tali misure di sicurezza particolari devono tener conto del rischio rilevato nel singolo caso e si applicano
+per analogia a situazioni quali il trasporto all’interno dell’azienda e il deposito. La
+protezione dei lavoratori deve essere attuata mediante installazioni tecniche appropriate, equipaggiamenti personali di protezione e un’adeguata organizzazione del
+lavoro.
+Tabella
 Legenda:
-+ significa che la misura è necessaria,
-– significa che la misura non è necessaria.
+P
+significa che la misura è necessaria per le attività di produzione.
+L
+significa che la misura è necessaria per tutte le altre attività di laboratorio.
+G
+significa che la misura è necessaria per le attività in serre.
+V
+significa che la misura è necessaria per le attività in impianti con animali.
+[]
+significa che la misura è necessaria per il settore di attività menzionato tra parentesi, con
+la possibilità di derogarvi in funzione della valutazione del rischio.
+–
+significa che la misura corrispondente non è necessaria.
+BSM II/III significa «banco di lavoro di sicurezza microbiologica» della classe II/III.
+Filtro HEPA significa «High Efficiency Particulate Air Filter» (sistema di filtrazione a elevata
+efficienza di fluidi).
+N.
+
 Misure di sicurezza
-Nr.
 
 Livello di sicurezza
 1
@@ -1115,172 +1217,120 @@ Livello di sicurezza
 
 4
 
-–
-
-–
-
-+
-
-+
-+
-
 Edificio
 1
 
-Settore di lavoro separato1
+Settore di lavoro separato
+fisicamente dagli altri settori
+
+– –
+–
+–
+
+P –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
 
 2
 
-Settore di lavoro sigillato in modo –
-tale da rendere possibili le
-fumigazioni
+Accesso limitato al settore di
+lavoro
 
+– –
+–
 –
 
-+2
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
 
 3
 
-Segnalazioni di pericolo biologico –
+Locali in cui sono tenuti gli
+animali separati da porte che
+possono essere bloccate
 
-+
+– –
+–
+V
 
-+
+– –
+–
+V
 
-+
+– –
+–
+V
+
+– –
+–
+V
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+solo in impianti solo in impianti
+con vertebrati
+con vertebrati
 
 4
 
-Accesso al settore di lavoro limitato –
-alle persone autorizzate
+Accesso al settore di lavoro
+attraverso una camera di
+separazione (locale separato)
+La parte interna della camera di
+separazione deve essere divisa dalla
+parte esterna da un vestiario e di
+preferenza da porte che possono essere
+chiuse a chiave.
 
-+
-
-+
-
-+
-
-5
-
-Camera di separazione3 per
-accedere al settore di lavoro
-
+– –
+–
 –
 
+– –
+–
 –
 
-+2
-
-+
-
-6
-
-Finestre o altri dispositivi per
-–
-l’osservazione del settore di lavoro
-
-–
-
-+2
-
-+
-
-7
-
-Pressione atmosferica del settore
-di lavoro mantenuta al di sotto di
-quella dei locali adiacenti
-
-–
-
-–
-
-+2
-
-+
-
-8
-
-Filtraggio con HEPA4 dell’aria in
-entrata e in uscita dal settore di
-lavoro
-
-–
-
-–
-
-+2
-
-+5
-
-(per l’aria
-in uscita)
-
-(per l’aria in
-entrata e in
-uscita)
-
-Equipaggiamento
-9
-
-Superfici resistenti agli acidi, alle
-liscivie, ai solventi e ai disinfettanti
-
-+
-
-+
-
-+
-
-+
-
-(banco di
-lavoro)
-
-(banco di
-lavoro)
-
-(banco di
-lavoro e
-pavimento)
-
-(banco di
-lavoro, pavimento, soffitto
-e pareti)
-
-10 Settore di lavoro con equipaggiamento completo proprio
-
-–
-
-–
-
-+2
-
-+
-
-11 Banco di lavoro di sicurezza
-microbiologica
-
-–
-
-+2
-
-+
-
-+
+porte della
+camera di
+separazione
+bloccate da
+entrambe le
+parti
 
 17
 
 832.321
 
+N.
+
 Misure di sicurezza
 
 Prevenzione delle malattie professionali
 
 Livello di sicurezza
-
-Nr.
-
 1
 
 2
@@ -1289,313 +1339,443 @@ Nr.
 
 4
 
-12 Misure contro la formazione di
-aerosol
-
-–
-
-+
-
-+
-
-+
-
-13 Autoclave
-
-+
-
-(ridurre
-(evitare gli
-al minimo gli aerosol)
-aerosol)
-
-(evitare gli
-aerosol)
-
-+
-
-+
-
-+6
-
-(disponibile) (nell’edificio) (nel laboratorio)
-
-(nel laboratorio,
-autoclave ad
-attraversamento)
-
-–
-
-–
-
-+2
-
-+
-
-15 Indumenti particolari per il
-settore di lavoro
-
-+
-
-+
-
-+
-
-+
-
-(tuta da
-laboratorio)
-
-(tuta da
-laboratorio)
-
-(tuta di
-(ricambio
-protezione
-completo e
-adatta
-scarpe prima di
-ed ev. scarpe) entrare e di
-uscire)
-
-16 Guanti
-
-–
-
-+7
-
-+
-
-+
-
-17 Disinfezione regolare dei posti di
-lavoro
-
-–
-
-+
-
-+
-
-+
-
-18 Inattivazione dei microrganismi
-nell’acqua di scarico dei bacini di
-lavaggio, delle condotte e delle
-docce
-
-–
-
-–
-
-+2
-
-+
-
-–
-+
-19 Inattivazione dei microrganismi
-nel materiale contaminato, nei
-(smaltimento
-rifiuti e sugli apparecchi contami- non dannoso)
-nati
-
-+
-
-+
-
-14 Docce
-Organizzazione del lavoro
-
-1
-2
-3
-
-4
 5
+
+Locale docce nella camera
+di separazione
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+[P] [L]
+[G]
+[V]
+
 6
+
+Kit di decontaminazione
+personale nel settore di lavoro
+
+– –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
 
 7
 
-18
+Finestre o altri dispositivi per
+l’osservazione del settore di
+lavoro
 
-Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
-dagli altri settori.
-Con possibili divergenze a seconda della valutazione dei rischi.
-Camera di separazione = l’accesso al settore controllato del laboratorio deve avvenire
-attraverso una camera di separazione. Il lato «pulito» di detta camera deve essere diviso
-dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
-devono poter essere chiuse a chiave.
-HEPA = High Efficiency Particulate Air.
-Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
-necessarie ulteriori misure di sicurezza per l’aria in uscita.
-O esterna al laboratorio nel settore controllato mediante procedure convalidate che
-permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
-laboratorio e che garantiscano un corrispondente livello di sicurezza.
-Necessari se non si può evitare che la pelle entri in contatto con i microrganismi.
-
-832.321
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
-Tabella 2
-Misure di sicurezza supplementari per attività in locali di coltura
-e in serre
-Per locale di coltura e serra s’intende un edificio con pareti, tetto e pavimento, che è
-stato costruito e viene impiegato principalmente per la coltura di piante in un ambiente
-controllato e protetto.
-Legenda:
-+ significa che la misura è necessaria,
-– significa che la misura non è necessaria.
-Misure di sicurezza
-Nr.
-
-Livello di sicurezza
-1
-
-2
-
-3
-
-4
-
-Edificio
-1
-
-Costruzione solida con tetto
-impermeabile all’acqua e porte
-che si chiudono da sé e che
-possono essere sprangate
-
+– –
+–
 –
 
-+
-
-+
-
-+
-
-2
-
-Settore di lavoro separato1
-
+– –
+–
 –
 
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+8
+
+Segnalazioni di pericolo
+biologico
+
+– –
+–
 –
 
-+
+P L
+G
+V
 
-+
-+
+P L
+G
+V
 
-3
+P L
+G
+V
+
+9
+
+Locali con pavimenti facilmente lavabili
+
+P L
+–
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+10
+
+Locali con pareti facilmente
+lavabili
+
+– –
+–
+–
+
+– –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
+
+11
 
 Settore di lavoro sigillato in
 modo tale da rendere possibili
 le fumigazioni
 
+– –
+–
 –
 
+[P] –
+–
 –
 
-+2
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+12
+
+Pressione atmosferica del
+settore di lavoro inferiore a
+quella degli ambienti adiacenti
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+13
+
+Aria in entrata nel settore di
+lavoro filtrata con filtro HEPA
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+14
+
+Aria in uscita dal settore di
+lavoro filtrata con filtro HEPA
+
+– –
+–
+–
+
+– –
+–
+–
+
+P [L]
+[G]
+[V]
+
+P L
+G
+V
+per i virus non
+trattenuti dai
+filtri HEPA
+sono necessarie misure
+supplementari
+
+18
+
+832.321
+
+Protezione dei lavoratori dal pericolo derivante da microrganismi
+
+N.
+
+Misure di sicurezza
+
+Livello di sicurezza
+1
+
+2
+
+3
 
 4
 
-Segnalazioni di pericolo biologico –
+15
 
-+
-
-+
-
-+
-
-5
-
-Accesso al settore di lavoro limitato –
-alle persone autorizzate
-
-+
-
-+
-
-+
-
-6
-
-Accesso al settore di lavoro attra- –
-verso un locale separato con due
-porte che possono essere sprangate
-
-+2
-
-+2
-
-+
-
-7
-
-Finestre o altri dispositivi per
+Mantenimento di microrgani– –
+smi in un sistema chiuso
 –
-l’osservazione del settore di lavoro
+primario che separa fisicamente
+il processo dal resto del settore –
+di lavoro. Il sistema chiuso
+primario deve trovarsi completamente all’interno del settore
+di lavoro
 
+P –
+–
 –
 
-+2
-
-+
-
-8
-
-Pressione atmosferica del settore
-di lavoro mantenuta al di sotto di
-quella dei locali adiacenti
-
+P –
+–
 –
 
+P –
+–
 –
 
-+2
+16
 
-+
+Settore di lavoro costruito in
+modo tale da raccogliere e
+trattenere un'eventuale fuoriuscita di tutto il contenuto del
+sistema chiuso primario
 
-Filtraggio con HEPA3 dell’aria
-in entrata e in uscita dal settore di
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+17
+
+Requisiti relativi all’aria in
+uscita dal sistema chiuso
+primario
+
+– –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+ridurre al
+minimo la
+fuoriuscita di
+microrganismi
+
+impedire la
+fuoriuscita di
+microrganismi
+
+impedire la
+fuoriuscita di
+microrganismi
+
+– –
+–
+–
+
+[P] –
+–
+–
+
+[P] –
+–
+–
+
+P –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+banco di
 lavoro
 
+banco di
+lavoro
+
+banco di
+lavoro e
+pavimento
+
+banco di
+lavoro,
+pavimento,
+soffitto e pareti
+
+18
+
+Aerazione del settore di lavoro
+in modo tale da ridurre al
+minimo la contaminazione
+dell’aria con microrganismi
+Equipaggiamento
+
+19
+
+Superfici resistenti all’acqua,
+agli acidi, alle liscive, ai
+solventi, ai disinfettanti e ai
+decontaminanti
+
+20
+
+Settore di lavoro con proprio
+equipaggiamento completo
+
+– –
+–
 –
 
+– –
+–
 –
 
-+3
+[P] [L]
+[G]
+[V]
 
-+4
+P L
+G
+V
 
-(ridurre
-al minimo la
-fuoriuscita
-di microrganismi)
+21
 
-(per l’aria in
-uscita)
+Banco di lavoro di sicurezza
+microbiologica (BSM), in caso
+di lavoro con microrganismi
 
-(per l’aria in
-entrata e in
-uscita)
+– –
+–
+–
 
-9
+[P] [L]
+[G]
+[V]
 
-(ridurre
-al minimo la
-fuoriuscita
-di microrganismi)
+P L
+G
+V
+
+P L
+G
+V
+BSM III con
+sistema di
+introduzione
+ed estrazione o
+BSM II con
+protezione
+totale; è
+possibile
 
 19
 
 832.321
 
+N.
+
 Misure di sicurezza
-Nr.
 
 Prevenzione delle malattie professionali
 
@@ -1607,185 +1787,162 @@ Livello di sicurezza
 3
 
 4
-
-+
-
-Equipaggiamento
-10 Superfici resistenti agli acidi,
-alle liscivie, ai solventi e ai
-disinfettanti
-
-+
-
-+
-
-+
-
-(banco di
-lavoro)
-
-(banco di
-lavoro)
-
-(banco di
-(banco
-lavoro
-di lavoro,
-e pavimento) pavimento,
-soffitto e
-pareti)
-
-11 Settore di lavoro con proprio
-equipaggiamento completo
-
-–
-
-–
-
-+2
-
-+
-
-12 Banco di lavoro di sicurezza
-microbiologica in caso si lavori
-con microrganismi
-
-–
-
-+5
-
-+
-
-+
-
-13 Misure contro la formazione di
-aerosol
-
-–
-
-+
-
-+
-
-+
-
-(ridurre al
-minimo gli
-aerosol)
-
-(evitare
-gli aerosol)
-
-(evitare
-gli aerosol)
-
-14 Autoclave
-
-+
-
-+
-
-+5
-
-+
-
-(disponibile) (nell’edificio) (nel laboratorio)
-
-(nel laboratorio,
-autoclave ad
-attraversamento)
-
-–
-
-–
-
-+5
-
-+
-
-16 Indumenti particolari per il
-settore di lavoro
-
-+
-
-+
-
-+
-
-+
-
-(tuta da
-laboratorio)
-
-(tuta da
-laboratorio)
-
-(tuta di
+rinunciare alla
 protezione
-adatta e
-scarpe)
+totale in caso
+di attività con
+organismi
+patogeni per
+piante e
+animali in
+funzione della
+valutazione del
+rischio
 
-(ricambio
-completo e
-scarpe prima di
-entrare e di
-uscire)
+22
 
-17 Guanti
+23
 
-–
+24
 
-+6
+Misure contro la propagazione
+di aerosol
 
-+
+Autoclave
 
-+
+P L
+G
+V
 
-18 Disinfezione regolare dei posti di
+P L
+G
+V
+
+P L
+G
+V
+
+ridurre al
+minimo la
+propagazione
+di aerosol
+
+impedire la
+propagazione
+di aerosol
+
+impedire la
+propagazione
+di aerosol
+
+[P] [L]
+[G]
+[V]
+
+[P] [L]
+[G]
+[V]
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+disponibile
+
+nell’edificio
+
+nel settore di
 lavoro
 
+nel settore di
+lavoro, autoclave ad attraversamento
+
+––
+–
+V
+
+––
+–
+V
+
+––
+–
+V
+
+decontaminabili
+
+decontaminabili
+
+decontaminabili
+
+– –
+–
 –
 
-+
+Sistemi di detenzione degli
+––
+animali adatti alla specie (p. es. –
+gabbie) facilmente decontamiV
+nabili
+lavabili
 
-+
+25
 
-+
+Isolatori muniti di filtro (isola- – –
+tore = contenitore trasparente
+–
+nel quale gli animali sono tenuti
+all’interno o all’esterno di una –
+gabbia) o locali isolati (per
+animali di grossa taglia)
 
-+
+– –
+–
+[V]
 
-+
+– –
+–
+V
 
-+
+– –
+–
+V
 
-+
+26
 
-(ridurre
-al minimo)
-
-(ridurre
-al minimo)
-
-(evitare)
-
-(evitare)
-
+Requisiti relativi alla sigillatura – –
+dei sistemi chiusi primari
+–
 –
 
-+5
-
-+
-
-15 Docce
-Edificio
-
-19 Acque di scarico contaminate
-
-20 Inattivazione dei microrganismi
+P –
 –
-nell’acqua di scarico dei bacini
-di lavaggio, delle condotte e delle
-docce
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+ridurre al
+minimo la
+fuoriuscita di
+microrganismi
+
+impedire la
+fuoriuscita di
+microrganismi
+
+impedire la
+fuoriuscita di
+microrganismi
 
 20
 
@@ -1793,12 +1950,11 @@ docce
 
 Protezione dei lavoratori dal pericolo derivante da microrganismi
 
+N.
+
 Misure di sicurezza
 
 Livello di sicurezza
-
-Nr.
-
 1
 
 2
@@ -1807,90 +1963,238 @@ Nr.
 
 4
 
-21 Inattivazione dei microrganismi
-nel materiale contaminato, nei
-rifiuti e sugli apparecchi
-contaminati
+P L
+G
+V
 
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+per attività di
+laboratorio:
+tuta da
+laboratorio
+
+per attività di
+laboratorio:
+tuta da
+laboratorio
+
+tuta di
+protezione
+adatta ed ev.
+scarpe
+
+ricambio
+completo di
+indumenti e
+scarpe prima di
+entrare e di
+uscire
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+Organizzazione del lavoro
+27
+
+28
+
+Indumenti adatti al settore del
+lavoro
+
+Dispositivi di protezione
+individuale
+Misure di protezione individuali da
+adottare in funzione dell’attività e dei
+microrganismi utilizzati
+
+29
+
+Disinfezione regolare dei posti
+di lavoro
+
+– –
+–
 –
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-(smalti-mento
-non dannoso)
+30
 
-22 Fuoriuscita di organismi durante
-il trasporto fra diversi settori di
+Inattivazione di microrganismi
+nell’acqua di scarico dei bacini
+di lavaggio, delle condotte e
+delle docce
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+31
+
+Fuoriuscita di acque di scarico
+contaminate
+
+– –
+[G]
+–
+
+– –
+[G]
+–
+
+– –
+G
+–
+
+– –
+G
+–
+
+ridurre al
+minimo
+
+ridurre al
+minimo
+
+impedire
+
+impedire
+
+– –
+[G]
+–
+
+– –
+G
+–
+
+– –
+G
+–
+
+ridurre al
+minimo
+
+ridurre al
+minimo
+
+impedire
+
+impedire
+
+– –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+smaltimento
+innocuo
+
+nell’edificio
+(salvo se
+l'autoclave si
+trova in un
+altro luogo
+autorizzato
+conformemente alla
+misura di
+sicurezza n.
+23) possono
+
+nel settore di
+nel settore di
+lavoro;
 lavoro
-23 Misure contro eventuali nocivi e
-parassiti
-1
-2
-3
-4
-5
+l’inattivazione
+può aver luogo
+nell’edificio in
+funzione della
+valutazione del
+rischio
 
-6
+32
 
-+
+33
 
-+
+Fuoriuscita di parti riproduttive – –
+di piante attraverso l’aria o
+[G]
+vettori
+–
 
-+
-
-+
-
-(ridurre
-al minimo)
-
-(ridurre
-al minimo)
-
-(evitare)
-
-(evitare)
-
-+
-
-+
-
-+
-
-+
-
-Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
-dagli altri settori.
-Con possibili divergenze a seconda della valutazione dei rischi.
-HEPA = High Efficiency Particulate Air.
-Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
-necessarie ulteriori misure di sicurezza per l’aria in uscita.
-O esterna al laboratorio nel settore controllato mediante procedure convalidate che
-permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
-laboratorio e che garantiscono un corrispondente livello di sicurezza.
-Necessari se non si può evitare che la pelle entri in contatto con i microrganismi.
+Inattivazione di microrganismi
+nel materiale contaminato, nei
+rifiuti e sugli apparecchi
+contaminati, di animali e piante
+e di liquidi di processo per le
+attività di produzione «P»
 
 21
 
 832.321
 
-Prevenzione delle malattie professionali
+N.
 
-Tabella 3
-Misure di sicurezza supplementari per attività in impianti
-con animali
-Per impianto con animali s’intende un edificio o un settore di lavoro all’interno
-dell’edificio che comprende locali in cui si tengono animali e laboratori, nonché altri
-locali ed equipaggiamenti come vestiari, docce, autoclavi e locali per il deposito di
-mangime per animali.
-Legenda:
-+ significa che la misura è necessaria,
-– significa che la misura non è necessaria.
 Misure di sicurezza
-Nr.
+
+Prevenzione delle malattie professionali
 
 Livello di sicurezza
 1
@@ -1901,943 +2205,72 @@ Livello di sicurezza
 
 4
 
-Edificio
-1
+essere smaltiti
+come rifiuti
+speciali:
+a. il materiale
+contaminato,
+le carcasse di
+animali e i
+campioni
+diagnostici;
+b. le colture
+solide, in
+funzione della
+valutazione del
+rischio
 
-Impianto con animali separato
+34
 
-+
-
-+
-
-+
-
-+
-
-2
-
-I locali dove vengono tenuti
-+
-animali devono essere separati da
-porte che possono essere sprangate1
-
-+
-
-+
-
-+
-
-3
-
-Il pavimento e le pareti dei locali
-dove vengono tenuti animali
-devono essere
-facilmente lavabili
-
-+
-
-+
-
-+
-
-+
-
-(pavimento)
-
-(pavimento)
-
-(pavimento e (pavimento e
-pareti)
-pareti)
-
+Inattivazione di grandi quantità – –
+di terreno di coltura prima del –
+prelievo dai recipienti di coltura
 –
 
-+2
-
-4
-
-Settore di lavoro sigillato in modo –
-tale da rendere possibili le
-fumigazioni
-
-5
-
-Segnalazioni di pericolo biologico –
-
-+
-
-+
-
-+
-
-6
-
-Accesso al settore di lavoro
-limitato alle persone autorizzate
-
+P –
+–
 –
 
-+
-
-+
-
-+
-
-7
-
-Camera di separazione3 per
-accedere al settore di lavoro
-
+P –
+–
 –
 
+P –
+–
 –
 
-+3
+35
 
-+
+Ridurre al minimo o impedire la
+fuoriuscita di microorganismi
+durante il trasporto all’interno
+dell’azienda tra un settore di
+lavoro e l’altro
 
-8
+PL
+G
+V
 
-Finestre o altri dispositivi per
-–
-l’osservazione del settore di lavoro
+PL
+G
+V
 
-–
+PL
+G
+V
 
-+3
+PL
+G
+V
 
-+
+ridurre al
+minimo
 
-9
+ridurre al
+minimo
 
-Pressione atmosferica del settore
-di lavoro mantenuta al di sotto di
-quella dei locali adiacenti
+impedire
 
-–
-
-+3
-
-+
+impedire
 
 22
-
-–
-
-(ridurre
-al minimo la
-fuoriuscita di
-microrganismi)
-
-+
-
-832.321
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
-Misure di sicurezza
-
-Livello di sicurezza
-
-Nr.
-
-1
-
-2
-
-3
-
-4
-
-10 Filtraggio con HEPA4 dell’aria
-in entrata e in uscita dal settore di
-lavoro
-
-–
-
-–
-
-+2
-
-+5
-
-(ridurre
-(per l’aria in
-al minimo la uscita)
-fuoriuscita di
-microrganismi)
-
-(per l’aria in
-entrata e in
-uscita)
-
-Equipaggiamento
-11 Superfici del settore di lavoro
-resistenti agli acidi, alle liscivie,
-ai solventi e ai disinfettanti
-
-+
-
-+
-
-+
-
-+
-
-(banco
-di lavoro)
-
-(banco
-di lavoro)
-
-(banco di
-lavoro e
-pavimento)
-
-(banco di
-lavoro, pavimento, soffitto
-e pareti)
-
-12 Settore di lavoro con proprio
-equipaggiamento completo
-
-–
-
-–
-
-+5
-
-+
-
-13 Banco di lavoro di sicurezza
-microbiologica in caso si lavori
-con microrganismi
-
-–
-
-+5
-
-+
-
-+
-
-14 Gabbie, stalle o contenitori idonei +
-a tenervi animali e facilmente
-(lavabile)
-decontaminabili (p. es. gabbie in
-materiale impermeabile all’acqua)
-
-+
-
-+
-
-+
-
-(deconta-minabile)
-
-(deconta-minabile)
-
-(deconta-minabile)
-
-15 Isolatori muniti di filtro6 o locale
-isolato
-
-–
-
-+5
-
-+
-
-+
-
-16 Misure contro la formazione di
-aerosol
-
-–
-
-+
-
-+
-
-+
-
-17 Autoclave
-
-+
-
-(ridurre
-(evitare gli
-al minimo gli aerosol)
-aerosol)
-
-(evitare gli
-aerosol)
-
-+
-
-+
-
-+7
-
-(disponibile) (nell’edificio) (nel laborato- (nel laboratorio)
-rio, autoclave
-ad attraversamento)
-
-18 Docce
-
-–
-
-–
-
-+5
-
-+
-
-19 Indumenti particolari per il
-settore di lavoro
-
-+
-
-+
-
-+
-
-+
-
-(tuta da
-laboratorio)
-
-(tuta da
-laboratorio)
-
-(tuta di prote- (ricambio
-zione adatta completo e
-ed ev. scarpe) scarpe prima di
-entrare e di
-uscire)
-
-20 Guanti
-
-–
-
-+8
-
-+
-
-Organizzazione del lavoro
-
-+
-
-23
-
-832.321
-
-Misure di sicurezza
-
-Prevenzione delle malattie professionali
-
-Livello di sicurezza
-
-Nr.
-
-1
-
-2
-
-3
-
-4
-
-21 Disinfezione regolare dei posti di
-lavoro
-
-–
-
-+
-
-+
-
-+
-
-22 Inattivazione dei microrganismi
-nell’acqua di scarico dei bacini di
-lavaggio, delle condotte e delle
-docce
-
-–
-
-–
-
-+2
-
-+
-
-23 Inattivazione dei microrganismi
-nel materiale contaminato, nei
-rifiuti e sugli apparecchi
-contaminati
-
-–
-
-+
-
-+
-
-+
-
-1
-2
-3
-
-4
-5
-6
-
-7
-
-8
-
-24
-
-(smalti-mento
-non dannoso)
-
-Locali in cui di norma vengono tenuti animali da riproduzione o da esperimento.
-Con possibili divergenze a seconda della valutazione dei rischi.
-Camera di separazione = l’accesso al settore controllato del laboratorio deve avvenire
-attraverso una camera di separazione. Il lato "pulito" di detta camera deve essere diviso
-dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
-devono poter essere chiuse a chiave.
-HEPA = High Efficiency Particulate Air.
-Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
-necessarie ulteriori misure di sicurezza per l’aria in uscita.
-Isolatore = contenitore trasparente nel quale gli animali sono tenuti all’interno o
-all’esterno di una gabbia; per animali di grossa taglia può essere necessario un locale
-isolato.
-O esterna al laboratorio nel settore controllato mediante procedure convalidate che
-permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
-laboratorio e che garantiscono un corrispondente livello di sicurezza.
-Necessari se non si può evitare che la pelle entri in contatto con i microrganismi.
-
-832.321
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
-Tabella 4
-Misure di sicurezza supplementari per attività in impianti
-di produzione
-Legenda:
-+ significa che la misura è necessaria,
-– significa che la misura non è necessaria.
-Misure di sicurezza
-Nr.
-
-Livello di sicurezza
-1
-
-2
-
-3
-
-4
-
-–
-
-+
-
-+
-
-+
-
-2
-
-Settore di lavoro sigillato in modo –
-tale da rendere possibili le
-fumigazioni
-
-+2
-
-+3
-
-+
-
-3
-
-Segnalazioni di pericolo biologico –
-
-+
-
-+
-
-+
-
-4
-
-Accesso al settore di lavoro
-limitato alle persone autorizzate
-
-–
-
-+
-
-+
-
-+
-
-5
-
-Camera di separazione12
-per accedere al settore di lavoro
-
-–
-
-–
-
-+3
-
-+
-
-6
-
-Finestre o altri dispositivi per
-–
-l’osservazione del settore di lavoro
-
-–
-
-+3
-
-+
-
-7
-
-Pressione atmosferica del settore
-di lavoro mantenuta al di sotto di
-quella dei locali adiacenti
-
-–
-
-–
-
-+3
-
-+
-
-8
-
-Filtraggio con HEPA4 dell’aria
-in entrata e in uscita dal settore di
-lavoro
-
-–
-
-–
-
-+
-
-+5
-
-(per l’aria
-in uscita)
-
-(per l’aria
-in entrata e in
-uscita)
-
-Edificio
-1
-
-Settore di lavoro separato1
-
-+3
-(per l’aria in
-entrata)
-
-9
-
-–
-I microrganismi devono essere
-tenuti in un sistema chiuso primario
-che separi completamente, sotto il
-profilo fisico, il processo dal resto
-del settore di lavoro
-
-+
-
-+
-
-+
-
-–
-
-+2
-
-+
-
-+
-
-10 Il sistema chiuso primario deve
-trovarsi all’interno del settore di
-lavoro controllato
-
-12
-
-25
-
-832.321
-
-Misure di sicurezza
-Nr.
-
-Prevenzione delle malattie professionali
-
-Livello di sicurezza
-1
-
-2
-
-3
-
-4
-
-+
-11 Il settore di lavoro deve essere
-costruito in modo tale da poter
-raccogliere e trattenere un’eventuale
-fuoriuscita di tutto
-il contenuto del sistema chiuso
-primario
-
-+
-
-+
-
-+
-
-12 Sorveglianza dei gas di scarico in –
-uscita dal sistema chiuso primario
-
-+
-
-+
-
-+
-
-(ridurre
-al minimo la
-fuoriuscita di
-microrganismi)
-
-(evitare
-la fuoriuscita
-di microrganismi)
-
-(evitare
-la fuoriuscita
-di microrganismi)
-
-13 Il settore di lavoro dev’essere
-aerato in modo da ridurre al
-minimo una contaminazione
-dell’aria
-
-–
-
-+6
-
-+6
-
-+
-
-14 Superfici resistenti agli acidi,
-alle liscivie, ai solventi e ai
-disinfettanti
-
-+
-
-+
-
-+
-
-+
-
-(banco
-di lavoro)
-
-(banco
-di lavoro)
-
-(banco di
-lavoro e
-pavimento)
-
-(banco di
-lavoro, pavimento, soffitto
-e pareti)
-
-15 Settore di lavoro con proprio
-equipaggiamento completo
-
-–
-
-–
-
-+2
-
-+
-
-16 Banco di lavoro di sicurezza
-microbiologica
-
-–
-
-+2
-
-+
-
-+
-
-17 Misure contro la formazione di
-aerosol
-
-–
-
-+2
-
-+
-
-+
-
-(ridurre al
-minimo gli
-aerosol)
-
-(evitare gli
-aerosol)
-
-(evitare gli
-aerosol)
-
-18 Autoclave
-
-+
-
-+
-
-+6
-
-+
-
-Equipaggiamento
-
-(disponibile) (nell’edificio) (nel laborato- (nel laboratorio)
-rio, autoclave
-ad attraversamento)
-
-19 Esigenze relative alla tenuta
-stagna
-
-26
-
-–
-
-+
-
-+
-
-+
-
-(ridurre al
-minimo la
-fuoriuscita
-di microrganismi)
-
-(evitare la
-fuoriuscita
-di microrganismi)
-
-(evitare la
-fuoriuscita
-di microrganismi)
-
-832.321
-
-Protezione dei lavoratori dal pericolo derivante da microrganismi
-
-Misure di sicurezza
-Nr.
-
-Livello di sicurezza
-1
-
-2
-
-3
-
-4
-
-+
-
-+
-
-+
-
-+
-
-(tuta da
-laboratorio)
-
-(tuta da
-laboratorio)
-
-(tuta di prote- (ricambio
-zione adatta completo e
-ed ev. scarpe) scarpe prima di
-entrare e di
-uscire)
-
-21 Obbligo di fare la doccia prima di –
-uscire dal settore di lavoro
-
-–
-
-+2
-
-+
-
-22 Guanti
-
-–
-
-+7
-
-+
-
-+
-
-23 Disinfezione regolare dei posti di
-lavoro
-
-–
-
-+
-
-+
-
-+
-
-–
-24 Evitare la formazione di aerosol
-durante il prelievo di campioni,
-l’introduzione di materiale in un
-sistema chiuso primario o durante
-il prelievo di tale materiale
-
-+
-
-+
-
-+
-
-(ridurre al
-minimo la
-fuoriuscita
-di microrganismi)
-
-(evitare la
-fuoriuscita
-di microrganismi)
-
-(evitare la
-fuoriuscita
-di microrganismi)
-
-25 Inattivazione di grandi quantità di –
-terreno di coltura prima del
-prelievo dal sistema chiuso
-
-+
-
-+
-
-+
-
-26 Inattivazione dei microrganismi
-nell’acqua di scarico dei bacini di
-lavaggio, delle condotte e delle
-docce
-
-–
-
-+2
-
-+
-
-Organizzazione del lavoro
-20 Indumenti particolari per il
-settore di lavoro
-
-–
-
-27
-
-832.321
-
-Misure di sicurezza
-Nr.
-
-27 Inattivazione dei microrganismi
-nel materiale contaminato,
-nei rifiuti e sugli apparecchi
-contaminati, compresa
-l’inattivazione dei liquidi di
-processo prima della fornitura
-definitiva
-1
-2
-3
-
-4
-5
-6
-
-7
-
-28
-
-Prevenzione delle malattie professionali
-
-Livello di sicurezza
-1
-
-2
-
-3
-
-4
-
-–
-
-+
-
-+
-
-+
-
-(smalti-mento
-non dannoso)
-
-Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
-dagli altri settori.
-Con possibili divergenze a seconda della valutazione dei rischi.
-Camera di separazione = L’accesso al settore controllato del laboratorio deve avvenire
-attraverso una camera di separazione. Il lato «pulito» di detta camera deve essere diviso
-dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
-devono poter essere chiuse a chiave.
-HEPA = High Efficiency Particulate Air.
-Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
-necessarie ulteriori misure di sicurezza per l’aria in uscita.
-O esterna al laboratorio nel settore controllato mediante procedure convalidate che
-permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
-laboratorio e che garantiscono un corrispondente livello di sicurezza.
-Necessari se non pùo evitare che la pelle entri in contatto con i mocrorganismi.
