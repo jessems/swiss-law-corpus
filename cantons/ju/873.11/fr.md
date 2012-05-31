@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "873.11"
 title: "Loi sur l’assurance immobilière"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47713/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/47714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8980"
 format: "pdf"
 ---
@@ -217,12 +217,12 @@ Art. 18 Les bordereaux de primes sont assimilés à un jugement
 exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur
 la poursuite pour dettes et la faillite2).
 
-Droit de gage
-légal
+Hypothèque
+légale
 
-Art. 19 Les montants des primes font l'objet d'un droit de gage légal
-au sens de l'article 88, alinéa 1, lettre a,3) de la loi d'introduction du
-Code civil suisse.
+Art. 1915) Les primes sont garanties par une hypothèque légale,
+conformément à l'article 88 de la loi d'introduction du Code civil
+suisse16).
 
 Responsabilité
 pour les primes
@@ -251,12 +251,11 @@ contre l'incendie
 Art. 23 1 Les bâtiments sont assurés contre les dommages dus :
 1. au feu, à la fumée ou à la chaleur;
 2. à la foudre;
-3. à l'explosion;
 
 4
 
 873.11
-
+3. à l'explosion;
 4. aux météores.
 2
 
@@ -305,15 +304,15 @@ Art. 26 1 En cas de reconstruction, l'ECA Jura couvre les dommages
 au bâtiment à la valeur à neuf en se fondant sur les valeurs
 d'assurance établies, pour autant que la dépréciation du bâtiment au
 moment du sinistre ne dépasse pas 40%.
-2
-
-Si la dépréciation dépasse 40 % de la valeur à neuf, l'ECA Jura
-couvre la valeur aux prix du jour, ainsi que 40 % de la valeur à neuf.
 
 5
 
 873.11
 
+2
+
+Si la dépréciation dépasse 40 % de la valeur à neuf, l'ECA Jura
+couvre la valeur aux prix du jour, ainsi que 40 % de la valeur à neuf.
 Dommages
 partiels
 
@@ -375,17 +374,17 @@ Art. 32 L'ECA Jura rembourse en outre :
 1. les frais de démolition et de déblaiement nécessaires en tant qu'ils
 concernent le bâtiment, mais à concurrence de 10 % de l'indemnité
 au maximum;
+
+6
+
+873.11
+
 2. les frais des mesures nécessaires pour protéger les parties du
 bâtiment qui subsistent; si ces mesures ne servent pas uniquement
 à protéger les restes du bâtiment ou d'une partie du bâtiment,
 l'ECA Jura ne rembourse que les frais afférents à cette protection;
 3. les dommages aux bâtiments assurés auprès de l'ECA Jura s'ils se
 sont produits en combattant un sinistre;
-
-6
-
-873.11
-
 4. les dommages aux cultures s'ils se sont produits en combattant un
 sinistre, mais a concurrence de 5 % de l'indemnité au maximum.
 Participation au
@@ -437,6 +436,11 @@ avait été remplie.
 L'ECA Jura est tenu de rembourser au propriétaire les frais engagés
 pour restreindre le dommage et qui n'apparaissent pas manifestement
 inappropriés, même si les mesures prises sont restées sans succès.
+
+7
+
+873.11
+
 Etablissement de
 la cause du
 dommage
@@ -447,11 +451,6 @@ les responsabilités éventuelles.
 
 L'ECA Jura peut consulter le dossier de l'enquête dès que l'état de
 l'instruction le permet.
-
-7
-
-873.11
-
 Evaluation du
 dommage
 
@@ -663,7 +662,7 @@ RSJU 175.1
 10)
 RSJU 325.1
 11) er
-1 janvier 1970
+1 janvier 1979
 12)
 Nouvelle dénomination selon l'article 39 de la loi du 21 novembre 2007 sur la
 protection contre les incendies et les dangers naturels, en vigueur depuis le
@@ -674,8 +673,18 @@ protection contre les incendies et les dangers naturels, en vigueur depuis le
 1er janvier 2009 (RSJU 871.1)
 14)
 Abrogés par l'article 39 de la loi du 21 novembre 2007 sur la protection contre les
-incendies et les dangers naturels), en vigueur depuis le 1er janvier 2009 (RSJU
-871.1
+incendies et les dangers naturels, en vigueur depuis le 1er janvier 2009 (RSJU
+871.1)
+15)
+Nouvelle teneur selon le ch. XIV de la loi du 29 février 2012 portant adaptation du
+droit cantonal à la modification du Code civil suisse du 11 décembre 2009, en
+vigueur depuis le 1er juin 2012
+16)
+RSJU 211.1
 2)
 
 11
+
+873.11
+
+12
