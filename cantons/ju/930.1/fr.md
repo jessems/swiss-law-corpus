@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "930.1"
 title: "Loi sur les activités économiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48309/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/48310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9103"
 format: "pdf"
 ---
@@ -121,14 +121,21 @@ Personnes
 morales
 
 Art. 6 Sont soumises à une autorisation :
-a) les activités soumises à autorisation au sens de la loi fédérale du 23
+a)
+
+les activités soumises à autorisation au sens de la loi fédérale du 23
 mars 2001 sur le commerce itinérant3);
-b) les activités soumises à la loi fédérale du 23 mars 2001 sur le crédit à la
-consommation4);
-c) les agences matrimoniales et mandataires au sens de l'article 406c du
+b)
+les activités soumises à la loi fédérale du 23 mars 2001 sur le crédit à
+la consommation4);
+c)
+les agences matrimoniales et mandataires au sens de l'article 406c du
 Code des obligations5);
-d) les activités soumises à autorisation au sens de la loi fédérale du 20 juin
-1997 sur les armes, les accessoires d'armes et les munitions6).
+d)
+les activités soumises à autorisation au sens de la loi fédérale du 20
+juin 1997 sur les armes, les accessoires d'armes et les munitions6);
+e)17) les activités de prêteurs sur gages au sens des articles 907 et suivants
+du Code civil suisse18).
 Art. 7 1 Pour les personnes morales, l'autorisation est délivrée au chef
 d'exploitation qui est directement responsable de l'observation des
 prescriptions de police du commerce.
@@ -166,7 +173,6 @@ au sens de la loi fédérale sur les armes6).
 Le Gouvernement peut déléguer, par voie d'ordonnance, à une autre
 autorité la compétence d'octroyer des autorisations au sens du présent
 article.
-
 3
 
 930.1
@@ -647,6 +653,12 @@ RSJU 271.1
 16)
 Abrogé par l'article 17, chiffre 7, de la loi d'introduction du Code de procédure civile
 suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011(RSJU 271.1)
+17)
+Introduite par le ch. XVI de la loi du 29 février 2012 portant adaptation du droit cantonal
+à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin
+2012
+18)
+RS 210
 2)
 
 12
