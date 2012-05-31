@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "752.461"
 title: "Décret sur les redevances et les émoluments dus pour l’utilisation des eaux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48416/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/48418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9129"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 Décret
 sur les redevances et les émoluments dus pour
 l’utilisation des eaux1)
+(Abrogé le 28 octobre 2015, avec effet au 1er février 2016)
 du 6 décembre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -55,15 +56,15 @@ l'extension, du renouvellement, de la modification ou du transfert.
 Le Département peut accorder des facilités de paiement jusqu'à la mise
 en service d'une installation, nouvelle ou agrandie, pour l'utilisation de la
 force hydraulique ou d'eau d'usage.
-3
-
-Passé le délai de trente jours à partir de la facturation, un intérêt
-moratoire de 5 % est dû.
 
 1
 
 752.461
 
+3
+
+Passé le délai de trente jours à partir de la facturation, un intérêt
+moratoire de 5 % est dû.
 b) taxe d'eau
 
 Art. 3 1 Celui qui est titulaire légal d'une concession le 1er janvier doit la
@@ -176,16 +177,16 @@ la puissance moyenne brute du semestre d'hiver est calculée pour toute
 l'année et taxée à raison de 20 francs par CV brut. L'excédent de la
 puissance d'été, réparti sur toute l'année, est taxé à raison de 12 francs
 par CV brut.
-2
-
-Si la puissance moyenne du semestre d'été est inférieure à celle du
-semestre d'hiver, c'est la puissance moyenne de toute l'année qui est
-taxée à raison de 20 francs par CV brut.
 
 3
 
 752.461
 
+2
+
+Si la puissance moyenne du semestre d'été est inférieure à celle du
+semestre d'hiver, c'est la puissance moyenne de toute l'année qui est
+taxée à raison de 20 francs par CV brut.
 Réduction
 
 Art. 11 Si, pendant un laps de temps assez long et sans qu'il y ait faute
@@ -220,16 +221,12 @@ effective.
 Au surplus sont applicables les dispositions légales de la Confédération
 concernant la réduction de la taxe d'eau au cours des travaux de
 construction.
-
 Hypothèque
 légale
 
-Art. 14 En vertu de l'article 88, alinéa 2, chiffre 2, de la loi du
-9 novembre 19783) sur l'introduction du Code civil suisse, il y a
-hypothèque légale en faveur de l'Etat sur l'installation de force motrice
-hydraulique et les ouvrages qui en font partie, pour les deux dernières
-taxes d'eau annuelles dues, ainsi que pour la taxe d'eau de l'année
-courante.
+Art. 148) La taxe d'eau pour les droits de force hydraulique est garantie
+par une hypothèque légale, conformément à l'article 88 de la loi
+d'introduction du Code civil suisse3).
 SECTION 2 : Redevances pour la concession
 
 Octroi
@@ -238,15 +235,15 @@ Art. 15 Lorsqu'une concession pour l'utilisation de la force hydraulique
 est octroyée la première fois, la redevance s'élève au double de la taxe
 d'eau prévue aux articles 6 et suivants ci-dessus.
 
+4
+
+752.461
+
 Extension
 
 Art. 16 En cas d'extension de la concession, la redevance pour le
 supplément d'énergie concédé est calculée d'après le taux applicable au
 total de la puissance concédée.
-
-4
-
-752.461
 
 Renouvellement
 
@@ -257,7 +254,6 @@ mais elle est de 20 francs au minimum.
 
 Si la concession est renouvelée pour une période inférieure à quarante
 ans, le taux est diminué en conséquence.
-
 Transfert
 
 Art. 18 1 La redevance pour le transfert s'élève au quart de la redevance
@@ -267,7 +263,6 @@ prévue à l'article 15 ci-dessus pour l'octroi de la concession, mais à
 
 En cas de transfert par voie de succession, il n'est pas perçu de
 redevance.
-
 CHAPITRE III : Redevances pour droits d'eau d'usage
 SECTION 1 : Taxe d'eau
 Principe
@@ -301,6 +296,10 @@ pour des établissements de pisciculture, l'irrigation, etc.
 
 1.-2.--.20
 
+5
+
+752.461
+
 2
 
 La taxe d'eau annuelle pour le soutirage de chaleur dans les eaux
@@ -309,11 +308,6 @@ publiques est de 4 francs pour 1000 Kcal/h.
 
 La moitié du rendement prévu aux alinéas 1 et 2 sera en premier lieu
 utilisée aux fins d'établissement de la carte hydrogéologique.
-
-5
-
-752.461
-
 Réduction
 
 Art. 21 1 L'autorité compétente peut réduire les taux au maximum de
@@ -339,7 +333,6 @@ des dépenses.
 Cette augmentation du taux peut s'opérer à l'égard des
 concessionnaires existants aussi bien qu'à celui des concessionnaires
 futurs.
-
 3
 
 L'augmentation n'est pas opérée pour les subventions de l'Etat et les
@@ -358,6 +351,10 @@ installations construites avant le 16 mars 1948 et pour lesquelles, en
 vertu de l'ancienne loi bernoise du 28 mai 1907 sur l'utilisation des forces
 hydrauliques, aucune autorisation n'était requise.
 
+6
+
+752.461
+
 b) établissements de
 pisciculture
 d'intérêt public
@@ -375,9 +372,11 @@ eau de secours
 Art. 25 1 Il n'est pas perçu de taxe pour les prises d'eau de surface
 destinées à enrichir les eaux souterraines.
 
-6
+Début de
+l'assujettissement
 
-752.461
+Art. 26 L'assujettissement à la taxe d'eau commence avec la mise en
+service totale ou partielle de l'installation d'eau d'usage.
 
 2
 
@@ -385,13 +384,7 @@ Pour les prises d'eau effectuées uniquement en cas de nécessité, par
 exemple pour combattre un incendie ou pour les besoins de la protection
 civile, il n'est pas perçu de taxe.
 
-Début de
-l'assujettissement
-
-Art. 26 L'assujettissement à la taxe d'eau commence avec la mise en
-service totale ou partielle de l'installation d'eau d'usage.
 SECTION 2 : Redevances pour la concession
-
 Octroi
 
 Art. 27 Lorsqu'une concession pour un droit d'eau d'usage est octroyée
@@ -419,8 +412,12 @@ Principe
 Art. 306) Les émoluments perçus en application du présent décret sont
 fixés par la législation sur les émoluments.
 Art. 31 et 327)
-CHAPITRE V : Dispositions finales
 
+7
+
+752.461
+
+CHAPITRE V : Dispositions finales
 Disposition
 transitoire pour
 les taxes d'eau
@@ -430,10 +427,6 @@ taxes d'eau pour les installations existantes d'utilisation de la force
 hydraulique et d'eau d'usage seront adaptées aux nouveaux barèmes en
 trois étapes annuelles égales, à dater de l'entrée en vigueur du présent
 décret.
-
-7
-
-752.461
 
 Entrée en
 vigueur
@@ -457,17 +450,22 @@ Le secrétaire général : Joseph Boinay
 
 7)
 
+8)
+
 Décret du 2 septembre 1968 sur les redevances et les émoluments dus pour
-l'utilisation des eaux (RSB 752.461 )
+l'utilisation des eaux (RSB 752.461)
 RSJU 752.41
 RSJU 211.1
 RSJU 176.21
 1er janvier 1979
 Nouvelle teneur selon l'article 30, alinéa 2, lettre l, du décret du 24 mars 2010 fixant
-les émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le 1er
-janvier 2011
+les émoluments de l'administration cantonale, en vigueur depuis le 1er janvier 2011
+(RSJU 176.21)
 Abrogé par l'article 30, alinéa 2, lettre l, du décret du 24 mars 2010 fixant les
-émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le 1er
-janvier 2011
+émoluments de l'administration cantonale, en vigueur depuis le 1er janvier 2011
+(RSJU 176.21)
+Nouvelle teneur selon le ch. XII de la loi du 29 février 2012 portant adaptation du
+droit cantonal à la modification du Code civil suisse du 11 décembre 2009, en
+vigueur depuis le 1er juin 2012
 
 8
