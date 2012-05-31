@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20111101-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 1. November 2011)
+vom 17. November 1999 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -59,7 +59,8 @@ SR 172.010
 2
 SR 172.010.1
 3
-Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1849).
 
 1
 
@@ -127,33 +128,32 @@ Art. 3
 Besondere Zuständigkeiten
 
 Das Departement entscheidet über:
+a.
 
 4
 5
 6
-7
 
 2
 
-a.
-
 die gerichtliche Verfolgung politischer Delikte; in Fällen, welche die Beziehungen zum Ausland betreffen, entscheidet es nach Rücksprache mit dem
-Eidgenössischen Departement für auswärtige Angelegenheiten (EDA); Fälle
-von besonderer Bedeutung kann es dem Bundesrat vorlegen;
 
-b.
-
-…7
-
-Aufgehoben durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-Fassung gemäss Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr. 2004
-(AS 2004 433).
+Aufgehoben durch Ziff. I der V vom 28. Juni 2000, mit Wirkung seit 1. Juli 2000
+(AS 2000 1849).
+Fassung gemäss Ziff. II 2 der V vom 25. Juni 2003, in Kraft seit 1. Juli 2003
+(AS 2003 2122).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 1089).
 
 Organisationsverordnung für das EJPD
 
 172.213.1
+
+Eidgenössischen Departement für auswärtige Angelegenheiten (EDA); Fälle
+von besonderer Bedeutung kann es dem Bundesrat vorlegen;
+b.
+
+…7
 
 2. Kapitel:
 Ämter und weitere Verwaltungseinheiten
@@ -200,30 +200,28 @@ Es instruiert Beschwerden gegen Ämter des Departements.
 4 Dem Generalsekretariat administrativ zugeordnet sind die Kommission zur Ver-
 
 hütung von Folter und deren Sekretariat. Die Kommissionsmitglieder haben Anspruch auf Ersatz ihrer Auslagen und auf eine Entschädigung. Für deren Bemessung
-gilt sinngemäss die Verordnung vom 3. Juni 199610 über ausserparlamentarische
-Kommissionen sowie Leitungsorgane und Vertretungen des Bundes.11
 
+7
 8
 
 9
-10
-11
 
+Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr. 2004
+(AS 2004 433).
 Eingefügt durch Art. 125 Ziff. 2 der Spielbankenverordnung vom 23. Febr. 2000
 (AS 2000 766). Aufgehoben durch Ziff. I der V vom 27. Okt. 2010, mit Wirkung seit
 1. Jan. 2011 (AS 2010 5051).
 Eingefügt durch Ziff. II 2 der V vom 22. Aug. 2007 (AS 2007 3967). Aufgehoben durch
 Ziff. I der V vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5051).
-[AS 1996 1651, 2000 1157, 2008 5949. AS 2009 6137 Ziff. II 1]. Siehe heute: die
-Art. 8l - 8t der Regierungs- und Verwaltungsorganisationsverordnung (SR 172.010.1).
-Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5391).
 
 3
 
 172.213.1
 
 Bundeskanzlei und eidgenössische Departemente
+
+gilt sinngemäss die Verordnung vom 3. Juni 199610 über ausserparlamentarische
+Kommissionen sowie Leitungsorgane und Vertretungen des Bundes.11
 
 2. Abschnitt: Gemeinsame Bestimmungen für die Ämter
 Art. 5
@@ -259,10 +257,25 @@ Ziele und Funktionen
 
 anderer Departemente die Fachbehörde und das Dienstleistungszentrum13 des Bundes für Rechtsfragen. Es verfolgt insbesondere folgende Ziele:
 
+10
+11
 12
 13
 
 4
+
+[AS 1996 1651, 2000 1157, 2008 5949. AS 2009 6137 Ziff. II 1]. Siehe heute: die
+Art. 8l - 8t der Regierungs- und Verwaltungsorganisationsverordnung (SR 172.010.1).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5391).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1849).
+Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000, in Kraft seit 1. Jan. 2001
+(AS 2001 265).
+
+Organisationsverordnung für das EJPD
+
+172.213.1
 
 a.
 
@@ -280,13 +293,6 @@ c.
 Erarbeitung zweckmässiger bundesrechtlicher Regelungen, die verständlich
 und widerspruchsfrei sind und mit dem übergeordneten Recht im Einklang
 stehen;
-
-Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
-
-Organisationsverordnung für das EJPD
-
-172.213.1
 
 d.
 
@@ -330,16 +336,12 @@ Regelungen über das Handelsregister und über das Zivilstands- und das
 Grundbuchwesen, das landwirtschaftliche Boden- und Pachtrecht sowie die
 Regelungen über den Erwerb von Grundstücken durch Personen im Ausland; nicht eingeschlossen ist das Immaterialgüterrecht;
 
-c.14 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die Opfer von Gewaltverbrechen;
-d.15 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
-mit ausländischen und internationalen Gerichten, Verwaltungsverfahren, allgemeiner Datenschutz, Presserecht, Lotteriewesen, Sozialhilfe für Auslandschweizerinnen und -schweizer sowie weitere Bereiche des öffentlichen
-Rechts, die nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
+c.14 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstre-
 
 14
-15
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1849).
 
 5
 
@@ -347,6 +349,11 @@ Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
 
 Bundeskanzlei und eidgenössische Departemente
 
+ckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die
+Opfer von Gewaltverbrechen;
+d.15 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
+mit ausländischen und internationalen Gerichten, Verwaltungsverfahren, allgemeiner Datenschutz, Presserecht, Lotteriewesen, Sozialhilfe für Auslandschweizerinnen und -schweizer sowie weitere Bereiche des öffentlichen
+Rechts, die nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
 2 Das BJ erteilt in den Rechtsbereichen nach Absatz 1 Rechtsauskünfte und erstellt
 
 Rechtsgutachten zuhanden der Bundesversammlung, des Bundesrates und der Bundesverwaltung.
@@ -365,7 +372,9 @@ vor.
 6 Es bereitet die Berichte des Bundesrates zu Begnadigungen nach den Artikeln 394
 
 und 395 des Strafgesetzbuches16 (StGB) vor.
-6a Es stellt eine rasch funktionierende internationale Rechtshilfe in Straf-, Verwaltungs-, Zivil- und Handelssachen sicher und entscheidet über Rechtshilfeersuchen,
+6a Es stellt eine rasch funktionierende internationale Rechtshilfe in Straf-, Verwal-
+
+tungs-, Zivil- und Handelssachen sicher und entscheidet über Rechtshilfeersuchen,
 Auslieferungen, Überstellungen sowie über die stellvertretende Strafverfolgung und
 Strafvollstreckung.17
 7 Es wirkt als Zentralbehörde des Bundes im Bereich der internationalen Kindsent-
@@ -374,34 +383,36 @@ führungen, des internationalen Minderjährigenschutzes, der internationalen Ali
 in Zivil- und Handelssachen.18
 8 Es instruiert Beschwerden, über die der Bundesrat entscheidet, mit Ausnahme von
 
-Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195819, SVG), Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197620 über die
-politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
-Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen (Art. 13 Abs. 1).
-9 Es vertritt die Schweiz in den Beschwerdeverfahren vor dem Europäischen
-Gerichtshof für Menschenrechte und dem Ausschuss der Vereinten Nationen gegen
-die Folter. Es kann dazu Beraterinnen und Berater beiziehen.21
-10 Es vollzieht die Übereinkommen des Internationalen Privat- und Zivilprozessrechts, soweit diese nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
+Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195819, SVG),
+Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197620 über
 
+15
 16
 17
 18
 19
 20
-21
 
 6
 
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000, in Kraft seit 1. Jan. 2011 (AS 2001 265).
 SR 311.0. Heute: Art. 381 und 382.
-Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1849).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000, in Kraft seit 1. Jan. 2011 (AS 2001 265).
 SR 741.01
 SR 161.1
-Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 
 Organisationsverordnung für das EJPD
 
 172.213.1
 
+die politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
+Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen (Art. 13 Abs. 1).
+9 Es vertritt die Schweiz in den Beschwerdeverfahren vor dem Europäischen
+Gerichtshof für Menschenrechte und dem Ausschuss der Vereinten Nationen gegen
+die Folter. Es kann dazu Beraterinnen und Berater beiziehen.21
+10 Es vollzieht die Übereinkommen des Internationalen Privat- und Zivilprozessrechts, soweit diese nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
 11 Es führt eine Fachstelle für Rechtsinformatik.
 12 Es stellt Formulare für Gerichtsurkunden und Parteieingaben in Zivilverfahren
 nach der Zivilprozessordnung vom 19. Dezember 200822 (ZPO) zur Verfügung.23
@@ -426,12 +437,36 @@ c.
 
 das Amt für das Handelsregister;
 
-d.26
-
-ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden
+d.26 ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden
 und der Kantone.
-
 2 Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen27 geregelt.
+
+21
+22
+23
+24
+25
+26
+27
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1849).
+SR 272
+Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
+an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
+an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1849).
+SR 211.112.2, 211.432.1, 221.411, 331
+
+7
+
+172.213.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 4. Abschnitt:28 Bundesamt für Polizei
 Art. 9
@@ -442,16 +477,6 @@ Ziele und Funktionen
 
 Es verfolgt durch präventive, repressive und flankierende Massnahmen insbesondere
 folgende Ziele:29
-
-22
-23
-24
-25
-26
-27
-28
-29
-
 a.
 
 Schutz des schweizerischen Rechtsstaates und seiner demokratischen Grundlagen;
@@ -460,26 +485,7 @@ b.
 
 Wahrung der inneren Sicherheit der Schweiz;
 
-SR 272
-Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
-an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
-an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-SR 211.112.2, 211.432.1, 221.411, 331
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 433).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-
-7
-
-172.213.1
 c.
-
-Bundeskanzlei und eidgenössische Departemente
 
 Bekämpfung der Kriminalität, insbesondere von Straftaten, für deren Verfolgung der Bund zuständig ist;
 
@@ -492,9 +498,16 @@ a.
 
 …32
 
-b.33
+b.33 Es erstellt Kriminalanalysen.
 
-Es erstellt Kriminalanalysen.
+28
+29
+30
+31
+32
+33
+
+8
 
 c.
 
@@ -521,9 +534,26 @@ h.
 
 Es gewährleistet eine einheitliche Kooperationsstrategie, beteiligt sich an
 internationalen polizeilichen Instrumenten und fördert deren Entwicklung,
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6305).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+
+Organisationsverordnung für das EJPD
+
+172.213.1
+
 vertritt die polizeilichen Interessen des Landes in nationalen, internationalen
 und supranationalen Gremien und arbeitet in den Bereichen Ausbildung, Organisation und Technologie mit in- und ausländischen Sicherheits- und Polizeibehörden fachlich zusammen und unterstützt sie.
-
 i.
 
 Es beurteilt die Gefährdung von Personen und Gebäuden, für deren Schutz
@@ -537,34 +567,11 @@ Besondere Aufgaben
 
 a.
 
-30
-31
-32
-33
-34
-35
-
-8
-
 folgende Zentralstellen:
 1.35 Waffen,
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-
-Organisationsverordnung für das EJPD
-
-172.213.1
-
 2. und 3. …36
 4. Sprengstoff und Pyrotechnik;
+
 b.
 
 …37
@@ -573,7 +580,10 @@ c.
 
 das Nationale Zentralbüro INTERPOL;
 
-d.38 die nationale EUROPOL-Kontaktstelle;
+d.38
+
+die nationale EUROPOL-Kontaktstelle;
+
 e.39 die Alarmzentrale zur Entgegennahme von Meldungen und Alarmen aus den
 zivilen Gebäuden des Bundes, während sieben Tagen in der Woche rund um
 die Uhr;
@@ -583,8 +593,42 @@ h.42 die gemeinsame Koordinationsstelle von Bund und Kantonen zur Bekämpfung de
 des Internets sowie zur Koordination der Ermittlungsverfahren und zur
 Durchführung von Analysen der Internetkriminalität (KOBIK);
 i.
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
 
 …43
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6305).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6305).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Ursprünglich Bst. e.
+Ursprünglich Bst. f.
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Aufgehoben durch
+Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
+
+9
+
+172.213.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 2 Es leitet die Koordinationsstelle gegen Menschenhandel und Menschenschmuggel
 
@@ -605,40 +649,6 @@ Risiko- und Bedrohungsanalysen im Zusammenhang mit ihrem Einsatz.45
 7 Es sorgt für die ständige Einsatzbereitschaft des Sonderstabes Geiselnahme und
 
 Erpressung und führt den Kernstab im Einsatzfall.
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-
-Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6305).
-Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6305).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Ursprünglich Bst. e.
-Ursprünglich Bst. f.
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Aufgehoben durch
-Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6305).
-
-9
-
-172.213.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 8 Es betreibt die Informationssysteme im Bereich der Polizei und der Strafverfol-
 
 gung.47
@@ -651,6 +661,41 @@ Führung von Polizeiverbindungsleuten zuständig. Die Weisungsbefugnis der Missi
 13 …51
 14 Es übt die Aufsicht aus über die forensischen DNA-Analyselabors sowie über
 Laboratorien, die DNA-Profile im zivilen und administrativen Bereich erstellen.52
+44
+45
+46
+47
+48
+49
+50
+51
+52
+
+10
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6305).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+Aufgehoben durch Ziff. II der V vom 30. Juni 2010, mit Wirkung seit 15. Juli 2010
+(AS 2010 2945).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Aufgehoben durch
+Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+
+Organisationsverordnung für das EJPD
+
+172.213.1
+
 15 Es leitet und koordiniert im Einvernehmen mit dem EDA und den kantonalen
 Behörden Einsätze des schweizerischen Disaster-Victim-Identification-Teams (DVI)
 im Ausland.53
@@ -672,38 +717,6 @@ nach vermissten Personen im In- und Ausland.
 3 Es ist die verfügende Behörde für im Ausland beantragte Ausweise gemäss Aus-
 
 weisgesetz vom 22. Juni 200156.
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-
-10
-
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-Aufgehoben durch Ziff. II der V vom 30. Juni 2010, mit Wirkung seit 15. Juli 2010
-(AS 2010 2945).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Aufgehoben durch
-Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-SR 101
-Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-SR 143.1
-
-Organisationsverordnung für das EJPD
-
-172.213.1
-
 4 Es trifft in Zusammenarbeit mit den Kantonen Massnahmen zur Verhinderung von
 
 Gewalt anlässlich von Sportveranstaltungen.57
@@ -722,13 +735,47 @@ Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flüchtli
 Ziele:
 a.
 
+53
+54
+55
+56
+57
+58
+
+59
+
 Gewährleistung einer kohärenten Ausländerpolitik; dazu gehören namentlich:
-1. die Zulassung und der Aufenthalt von Ausländerinnen und Ausländern
+
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+SR 101
+Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+SR 143.1
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4787).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss
+Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in
+Kraft seit 1. Jan. 2010 (AS 2009 6937).
+Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
+
+11
+
+172.213.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+1.
+
+die Zulassung und der Aufenthalt von Ausländerinnen und Ausländern
 in Erfüllung der völkerrechtlichen Verpflichtungen und unter Berücksichtigung humanitärer Gründe und der Zusammenführung der Familien,
-2. die Zulassung ausländischer Arbeitskräfte unter Berücksichtigung der
+die Zulassung ausländischer Arbeitskräfte unter Berücksichtigung der
 gesamtwirtschaftlichen Interessen, der langfristigen beruflichen und
 gesellschaftlichen Integrationschancen sowie der wissenschaftlichen
 und kulturellen Bedürfnisse der Schweiz;
+
+2.
 
 b.
 
@@ -746,26 +793,8 @@ demografische und soziale Entwicklung.
 Schweizer Bürgerrechts nimmt das BFM folgende Funktionen wahr:
 a.
 
-57
-58
-
-59
-
 In Zusammenarbeit mit dem EDA und weiteren interessierten Bundesstellen
 erarbeitet es die Grundlagen der schweizerischen Visumspolitik und entwickelt Strategien zur Missbrauchsbekämpfung im Bereich des Ausländerrechts unter Berücksichtigung der internationalen Lage und setzt diese um.
-
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss
-Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in
-Kraft seit 1. Jan. 2010 (AS 2009 6937).
-Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
-
-11
-
-172.213.1
-
-Bundeskanzlei und eidgenössische Departemente
 
 b.
 
@@ -787,6 +816,9 @@ Es bearbeitet alle Fragen des Schweizer Bürgerrechts.
 3 Zur Verfolgung der Ziele nach Absatz 1 im Asyl- und Flüchtlingsbereich nimmt
 
 das BFM folgende Funktionen wahr:
+
+12
+
 a.
 
 Es entscheidet über die Gewährung oder Verweigerung des Asyls, über die
@@ -806,6 +838,10 @@ EDA.
 d.
 
 Es setzt die gesetzlichen Grundlagen betreffend die Finanzierung der Fürsorge, Betreuung und Verwaltung um, richtet die entsprechenden Subventionen aus und überwacht deren Verwendung.
+
+Organisationsverordnung für das EJPD
+
+172.213.1
 
 e.
 
@@ -830,18 +866,6 @@ rechtlichen Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen.
 2 Es bereitet in Absprache mit dem EDA Staatsverträge über die Rückübernahme
 
 und den Transit sowie über Migrationspartnerschaften vor und vollzieht sie.60
-
-60
-
-12
-
-Fassung gemäss Ziff. I 3 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
-
-Organisationsverordnung für das EJPD
-
-172.213.1
-
 3 Es stellt Ausweisschriften für Flüchtlinge, Schriften- und Staatenlose aus.
 4 Es unterhält einen Informations- und Beratungsdienst für Auswanderungsinteres-
 
@@ -858,11 +882,30 @@ Bürgerrecht ermächtigt.
 instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.61
 3 Es ist zuständig für die Anerkennung von Staatenlosen.
 
-6. Abschnitt:62 …
-Art. 15–16
+6. Abschnitt: …
+Art. 15–1662
 
-7. Abschnitt:63 …
-Art. 17–18
+60
+
+61
+
+62
+
+Fassung gemäss Ziff. I 3 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003, mit Wirkung seit 1. Juli 2003
+(AS 2003 2122).
+
+13
+
+172.213.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+7. Abschnitt: …
+Art. 17–1863
 
 8. Abschnitt: Bundesamt für Metrologie64
 Art. 19
@@ -883,28 +926,6 @@ Bereitstellung und Vermittlung der für die Schweizer Wirtschaft nötigen
 metrologischen und konformitätsbewertenden Infrastruktur und Kompetenz.
 
 2 Zur Verfolgung dieser Ziele nimmt das METAS folgende Funktionen wahr:66
-
-61
-
-62
-63
-64
-65
-66
-
-Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
-Aufgehoben durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-
-13
-
-172.213.1
-
-Bundeskanzlei und eidgenössische Departemente
 
 a.
 
@@ -932,8 +953,36 @@ Art. 20
 Besondere Aufgaben
 
 1 Das METAS68 nimmt neben seinen Kernfunktionen folgende Aufgaben wahr:69
+63
+64
+65
+66
+67
+68
+69
+
+14
+
+Aufgehoben durch Ziff. I der V vom 28. Juni 2000, mit Wirkung seit 1. Juli 2000
+(AS 2000 1849).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 1089).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 1089).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 1089).
+Aufgehoben durch Ziff. III 2 der V vom 10. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 1089).
+Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000, in Kraft seit 1. Jan. 2011 (AS 2001
+265). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 1089).
+
+Organisationsverordnung für das EJPD
 
 a.
+
+172.213.1
 
 Es unterstützt andere Bundesstellen und die Kantone bei der Lösung metrologischer Probleme.
 
@@ -947,57 +996,50 @@ der Generalkonferenz für Mass und Gewicht.
 3 Das METAS vertritt die Schweiz nach dem Übereinkommen vom 12. Oktober
 
 195574 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
+Art. 2175
 
-67
-68
-69
+Besondere Zuständigkeiten und Befugnisse
+
+Das METAS kann Leistungen auch für andere Bundesstellen erbringen und für diese
+insbesondere Labors und Messnetze betreiben und unterhalten.
+
+9. Abschnitt: …
+Art. 22–2476
+
 70
 71
 72
 73
 74
+75
+76
 
-14
-
-Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265). Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1063).
 Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Nov. 2011
 (AS 2011 4325).
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 1089).
 SR 0.941.291
 SR 0.941.290
+Fassung gemäss Ziff. IV 1 der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2887).
+Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4813).
 
-Organisationsverordnung für das EJPD
-
-Art. 21
+15
 
 172.213.1
 
-Besondere Zuständigkeiten und Befugnisse75
-
-1 Das
-
-METAS ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewertungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
-Abkommen.
-
-2 Es kann Leistungen auch für andere Bundesstellen erbringen und für diese insbe-
-
-sondere Labors und Messnetze betreiben und unterhalten.76
-
-9. Abschnitt:77 …
-Art. 22–24
+Bundeskanzlei und eidgenössische Departemente
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt:78
+1. Abschnitt:77
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Art. 25
 1 Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im
 
-Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200079 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
+Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200078 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
 2 Er erfüllt die Aufgaben nach den Artikeln 11–15 BÜPF selbstständig und ohne
 
 Weisungen des Departements.
@@ -1009,48 +1051,46 @@ Art. 28
 1 Das Schweizerische Institut für Rechtsvergleichung (SIR) erschliesst als Doku-
 
 mentations- und Forschungsstätte für Rechtsvergleichung und für ausländisches und
-75
-76
-77
-78
-79
-
-Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1063).
-Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1063).
-Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4813).
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5051).
-SR 780.1
-
-15
-
-172.213.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 internationales Recht den Behörden und Privaten den Zugang zu Informationen über
 ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
 
-Bundesgesetz vom 6. Oktober 197880 über das Schweizerische Institut für Rechtsvergleichung.
+Bundesgesetz vom 6. Oktober 197879 über das Schweizerische Institut für Rechtsvergleichung.
 
 3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
 Art. 29
 1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
 
-gesetz vom 24. März 199581 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen82.
+gesetz vom 24. März 199580 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen81.
+
+77
+78
+79
+80
+81
+
+16
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5051).
+SR 780.1
+SR 425.1
+SR 172.010.31
+SR 231.1–232.23, 0.231.0–0.232.163.
+
+Organisationsverordnung für das EJPD
+
+172.213.1
+
 2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
 
 Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 3 Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht
 
-berechtigt.83
+berechtigt.82
 
-4. Abschnitt:84 Eidgenössische Revisionsaufsichtsbehörde
+4. Abschnitt:83 Eidgenössische Revisionsaufsichtsbehörde
 Art. 29a
 1 Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für
 
@@ -1060,43 +1100,42 @@ Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und
 Rechtshilfe im Bereich der Revisionsaufsicht.
 2 Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200585, der Revisionsaufsichtsverordnung vom 22. August 200786 und nach den massgeblichen internationalen Abkommen.
+sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200584, der Revisionsaufsichtsverordnung vom 22. August 200785 und nach den massgeblichen internationalen Abkommen.
 
-80
-81
-82
-83
-
-84
-85
-86
-
-16
-
-SR 425.1
-SR 172.010.31
-SR 231.1–232.23, 0.231.0–0.232.163.
-Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(AS 2007 3989).
-SR 221.302
-SR 221.302.3
-
-Organisationsverordnung für das EJPD
-
-172.213.1
-
-5. Abschnitt:87 Eidgenössische Spielbankenkommission
+5. Abschnitt:86 Eidgenössische Spielbankenkommission
 Art. 29b
 1 Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten
 
-sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199888.
+sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199887.
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
 zugeordnet.
 
-6. Abschnitt:89
+82
+
+83
+84
+85
+86
+87
+
+Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
+in Kraft seit 1. Sept. 2007 (AS 2007 3989).
+SR 221.302
+SR 221.302.3
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5051).
+SR 935.52
+
+17
+
+172.213.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+6. Abschnitt:88
 Eidgenössische Schiedskommission für die Verwertung
 von Urheberrechten und verwandten Schutzrechten
 Art. 29c
@@ -1104,7 +1143,7 @@ Art. 29c
 
 und Aufgaben der Eidgenössischen Schiedskommission für die
 Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach
-den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199290.
+den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199289.
 
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
@@ -1122,41 +1161,41 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-87
 88
 89
-90
 
-Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5051).
-SR 935.52
+18
+
 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
 SR 231.1
 
-17
+Organisationsverordnung für das EJPD
 
 172.213.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 Anhang
 (Art. 30)
 
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197791 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197790 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
-…92
+…91
 
+90
 91
-92
-
-18
 
 [AS 1977 1549]
 Die Änderungen können unter AS 2000 291 konsultiert werden.
+
+19
+
+172.213.1
+
+20
+
+Bundeskanzlei und eidgenössische Departemente
