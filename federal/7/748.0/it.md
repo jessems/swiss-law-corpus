@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20111101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.0
 
 (LNA1)
-del 21 dicembre 1948 (Stato 1° novembre 2011)
+del 21 dicembre 1948 (Stato 1° giugno 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87 e 92 della Costituzione federale2 (Cost.);3
@@ -1151,8 +1151,10 @@ Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998
 (RU 1998 2566; FF 1997 III 982).
 Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998
 (RU 1998 2566; FF 1997 III 982).
-Abrogato dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540).
-Abrogato giusta il n. I della LF del 26 giu. 1998 (RU 1998 2566; FF 1997 III 982).
+Abrogato dal n. I della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010;
+FF 1992 I 540).
+Abrogato giusta il n. I della LF del 26 giu. 1998, con effetto dal 15 nov. 1998
+(RU 1998 2566; FF 1997 III 982).
 Nuovo testo giusta il n. I 13 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
@@ -1819,14 +1821,110 @@ civile.
 capoversi 1 e 2.
 Art. 39123
 11. Tasse
-d’aerodromo124
+aeroportuali124
 
-1 L’UFAC sorveglia le tasse degli aerodromi pubblici, nella misura in
+1 L’esercente dell’aeroporto può riscuotere tasse per l’uso delle infra-
 
-cui sono riscosse per l’uso degli impianti nel traffico aereo.
-2 Per la fissazione delle tasse, l’esercente dell’aerodromo tiene pari-
+strutture aeroportuali necessarie alle operazioni di volo, inclusi i
+controlli di sicurezza specifici, e per l’accesso a tali infrastrutture.
+2 In caso di contestazione delle tasse l’esercente dell’aeroporto statui-
 
-menti conto delle emissioni foniche e di sostanze nocive degli aeromobili.
+sce mediante decisione formale.
+3 Le tasse comprendono in particolare le seguenti categorie:
+
+a.
+
+tasse passeggeri;
+
+b.
+
+tasse di sicurezza;
+
+c.
+
+tasse d’atterraggio;
+
+d.
+
+tasse di stazionamento;
+
+e.
+
+tasse sul rumore e sulle emissioni;
+
+f.
+
+tasse per l’uso dell’infrastruttura centrale;
+
+g.
+
+tasse per l’accesso agli impianti aeroportuali.
+
+4 Per stabilire le tasse l’esercente dell’aeroporto tiene segnatamente
+
+conto dei seguenti criteri:
+120
+
+121
+122
+123
+
+124
+
+26
+
+Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
+FF 1998 2029).
+RS 711
+Originario n. 3.
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° giu. 2012
+(RU 2011 1119, 2012 2751; FF 2009 4263).
+Originario n. 4.
+
+748.0
+
+Legge federale
+
+a.
+
+peso massimo ammissibile dell’aeromobile al decollo;
+
+b.
+
+numero di passeggeri;
+
+c.
+
+impatto fonico;
+
+d.
+
+emissioni di sostanze nocive.
+
+5 L’importo massimo complessivo delle tasse deve essere stabilito in
+
+modo che queste non superino i costi comprovati, tenendo conto di
+un’adeguata rimunerazione del capitale investito.
+6 Il Consiglio federale stabilisce quali costi e quali utili devono essere
+
+presi in considerazione per il calcolo delle tasse. Se un aeroporto
+realizza utili in un ramo d’attività diverso da quello direttamente
+legato alle operazioni di volo, il Consiglio federale può obbligare
+l’esercente dell’aeroporto a includere una parte di tali utili nel calcolo
+delle tasse. Nel fissare le modalità, il Consiglio federale tiene adeguatamente conto degli interessi dell’esercente e degli utenti dell’aeroporto, della situazione del mercato e delle esigenze specifiche
+dell’aeroporto interessato.
+7 Il Consiglio federale può prevedere che nel calcolo delle tasse si
+
+tenga conto della sollecitazione degli impianti aeroportuali al
+momento dell’uso. Le compagnie aeree con un importante volume di
+trasbordo non devono essere svantaggiate nel contesto generale del
+mercato.
+8 L’UFAC esercita la sorveglianza sulle tasse aeroportuali. In caso di
+
+controversia tra esercente e utenti dell’aeroporto, l’UFAC approva le
+tasse, su richiesta. Il Consiglio federale disciplina la procedura.
 Art. 39a125
 12. Coordinamento delle
 bande orarie
@@ -1838,32 +1936,6 @@ bande orarie
 2 L’UFAC designa l’organo competente per il coordinamento delle
 
 bande orarie. Può delegare tale coordinamento a organi privati.
-
-120
-
-121
-122
-123
-124
-125
-
-26
-
-Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
-RS 711
-Originario n. 3.
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010; FF 1992 I 540).
-Originario n. 4.
-Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
-FF 2009 4263).
-
-748.0
-
-Legge federale
-
 Art. 40126
 II. Servizio della
 sicurezza aerea
@@ -1873,6 +1945,20 @@ sicurezza aerea
 2 L’attività del servizio della sicurezza aerea non è limitata alle fron-
 
 tiere nazionali.
+
+125
+
+Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
+FF 2009 4263).
+126 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+
+27
+
+748.0
+
+Navigazione aerea
+
 Art. 40a127
 2. Delega di
 servizi della
@@ -1935,27 +2021,26 @@ all’articolo 40e.
 società può delegare servizi locali della sicurezza aerea agli
 esercenti degli aerodromi.
 
-126
+3 La delega di servizi locali della sicurezza aerea deve essere appro-
 
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-127 Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo
+vata dall’UFAC. Se la sicurezza aerea lo esige, l’UFAC può ordinare
+la delega all’esercente dell’aerodromo.
+
+127
+
+Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo
 giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009
 4263).
 128 Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo
 giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009
 4263).
 
-27
+28
 
 748.0
 
-Navigazione aerea
+Legge federale
 
-3 La delega di servizi locali della sicurezza aerea deve essere appro-
-
-vata dall’UFAC. Se la sicurezza aerea lo esige, l’UFAC può ordinare
-la delega all’esercente dell’aerodromo.
 Art. 40c129
 4. Obiettivi
 strategici e
@@ -1997,8 +2082,6 @@ Art. 40e131
 fiscale della
 società
 
-129
-
 La società è esentata da qualsiasi imposta della Confederazione, dei
 Cantoni e dei Comuni; sono fatte salve le seguenti imposte federali:
 a.
@@ -2009,23 +2092,29 @@ b.
 
 l’imposta preventiva.
 
+Art. 40f132
+7. Impianti
+
+1 Per la costruzione e le modifiche importanti di un impianto di sicu-
+
+rezza aerea occorre l’approvazione dei piani da parte dell’UFAC.
+129
+
 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
 130 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
 131 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
+132 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
+FF 2009 4263).
 
-28
+29
 
 748.0
 
-Legge federale
+Navigazione aerea
 
-Art. 40f132
-7. Impianti
-
-1 Per la costruzione e le modifiche importanti di un impianto di sicurezza aerea occorre l’approvazione dei piani da parte dell’UFAC.
 2 Gli articoli 37–37t si applicano per analogia.
 3 All’impresa che chiede l’approvazione dei piani per provvedimenti
 
@@ -2046,7 +2135,6 @@ aerea
 
 re un’autorizzazione dell’UFAC. 135
 1bis Il Consiglio federale può emanare prescrizioni per impedire che
-
 siano creati ostacoli alla navigazione aerea, per eliminare quelli esistenti o per adeguarli ai bisogni della sicurezza della navigazione
 aerea. 136
 2 Per la soppressione totale o parziale di ostacoli alla navigazione
@@ -2067,16 +2155,24 @@ edifici o altri ostacoli soltanto in quanto non compromettano la sicurezza della
 
 svizzero anche per aeroporti, impianti del servizio della sicurezza
 aerea o vie aeree situati all’estero.
+3 Ogni esercente di aeroporto in Svizzera elabora un piano delle zone
 
-132
+di sicurezza. Quest’ultimo contiene l’estensione territoriale e la natura
+delle restrizioni della proprietà in favore dell’aeroporto. L’esercente
+dell’aeroporto sente i Governi dei Cantoni interessati e l’UFAC.
+4 Il
+
+capoverso 3 si applica per analogia agli aeroporti all’estero;
+l’UFAC agisce al posto dell’esercente dell’aeroporto.
+
 133
 134
 135
 136
 137
 
-Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
-FF 2009 4263).
+30
+
 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
@@ -2088,23 +2184,11 @@ FF 2009 4263).
 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1119; FF 2009 4263).
 
-29
-
 748.0
 
-Navigazione aerea
+Legge federale
 
-3 Ogni esercente di aeroporto in Svizzera elabora un piano delle zone
-
-di sicurezza. Quest’ultimo contiene l’estensione territoriale e la natura
-delle restrizioni della proprietà in favore dell’aeroporto. L’esercente
-dell’aeroporto sente i Governi dei Cantoni interessati e l’UFAC.
-4 Il
-
-capoverso 3 si applica per analogia agli aeroporti all’estero;
-l’UFAC agisce al posto dell’esercente dell’aeroporto.
 Art. 43138
-
 b. Procedura
 
 1 I piani delle zone di sicurezza sono depositati pubblicamente nei
@@ -2129,6 +2213,18 @@ pubblicazione nel Foglio ufficiale cantonale. 141
 Art. 44142
 c. Indennizzo
 
+1 La restrizione della proprietà fondiaria mediante un piano delle zone
+di sicurezza dà diritto a indennizzo se, negli effetti, equivale a
+un’espropriazione.143
+2 Il sorgere del diritto e il calcolo dell’indennizzo sono stabiliti dalle
+
+condizioni esistenti all’atto della pubblicazione del piano delle zone di
+sicurezza nel Foglio ufficiale cantonale.144
+3 L’interessato deve far valere le proprie pretese entro cinque anni
+
+dalla pubblicazione del piano delle zone di sicurezza:
+a.
+
 138
 139
 140
@@ -2136,12 +2232,9 @@ c. Indennizzo
 142
 
 143
+144
 
-30
-
-1 La restrizione della proprietà fondiaria mediante un piano delle zone
-di sicurezza dà diritto a indennizzo se, negli effetti, equivale a
-un’espropriazione.143
+presso l’esercente dell’aeroporto, se il piano delle zone di sicurezza è stabilito in favore di un aeroporto situato su territorio svizzero;
 
 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738; FF 1971 I 197).
@@ -2156,21 +2249,14 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 197
 17 dic. 1971, alla fine del presente testo.
 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1119; FF 2009 4263).
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+
+31
 
 748.0
 
-Legge federale
-
-2 Il sorgere del diritto e il calcolo dell’indennizzo sono stabiliti dalle
-
-condizioni esistenti all’atto della pubblicazione del piano delle zone di
-sicurezza nel Foglio ufficiale cantonale.144
-3 L’interessato deve far valere le proprie pretese entro cinque anni
-
-dalla pubblicazione del piano delle zone di sicurezza:
-a.
-
-presso l’esercente dell’aeroporto, se il piano delle zone di sicurezza è stabilito in favore di un aeroporto situato su territorio svizzero;
+Navigazione aerea
 
 b.
 
@@ -2212,30 +2298,8 @@ d’esercizio e di manutenzione del medesimo.
 
 a.
 
-144
-145
-146
-147
-148
-
 le spese di soppressione o adattamento degli ostacoli alla navigazione aerea che pregiudicano l’impiego dell’aerodromo, se
 situato su territorio svizzero;
-
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-Originario art. 44bis.
-Originario art. 44ter.Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738; FF 1971 I 197).
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738; FF 1971 I 197).
-
-31
-
-748.0
-
-Navigazione aerea
 
 b.
 
@@ -2243,6 +2307,31 @@ le indennità dovute conformemente all’articolo 44 capoverso
 1, se l’aerodromo è situato su territorio svizzero.149
 
 3 …150
+
+145
+146
+147
+148
+149
+150
+
+32
+
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+Originario art. 44bis.
+Originario art. 44ter. Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen.
+1974 (RU 1973 1738; FF 1971 I 197).
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738; FF 1971 I 197).
+Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
+(RU 1977 2110; FF 1976 III 1235).
+Abrogato dal n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, con
+effetto dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+
+748.0
+
+Legge federale
 
 Art. 46151
 2. ...
@@ -2282,15 +2371,6 @@ VI. Costi del
 servizio della
 sicurezza aerea
 
-149
-150
-151
-152
-153
-154
-
-32
-
 1 I fornitori di servizi della sicurezza aerea riscuotono tasse per garan-
 
 tire la sicurezza:
@@ -2302,24 +2382,6 @@ b.
 
 degli avvicinamenti e dei decolli su aerodromi.
 
-Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
-(RU 1977 2110; FF 1976 III 1235).
-Abrogato dal n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984
-(RU 1985 660; FF 1984 I 1013).
-Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119;
-FF 2009 4263).
-Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
-1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263), i cpv. 3 - 5 entrano in vigore il 1° ago. 2011
-(RU 2011 1119 n. V cpv. 2 3467).
-
-748.0
-
-Legge federale
-
 2 L’importo massimo complessivo delle tasse deve essere stabilito in
 
 modo che queste non superino i costi, tenendo conto di un’adeguata
@@ -2329,7 +2391,25 @@ rimunerazione del capitale investito.
 ogni categoria disciplina i principi secondo cui sono stabilite le tasse
 per la sicurezza di avvicinamento e di decollo e gli altri mezzi da
 utilizzare per coprire i costi della sicurezza degli avvicinamenti e dei
-decolli. Al riguardo tiene conto anche delle possibilità di finanziamento dei Cantoni e dei Comuni in cui sono ubicati gli aerodromi o
+decolli. Al riguardo tiene conto anche delle possibilità di finanzia151
+
+Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119;
+FF 2009 4263).
+152 Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
+1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+153 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+154 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263), i cpv. 3 - 5 entrano in vigore il 1° ago. 2011
+(RU 2011 1119 n. V cpv. 2 3467).
+
+33
+
+748.0
+
+Navigazione aerea
+
+mento dei Cantoni e dei Comuni in cui sono ubicati gli aerodromi o
 dei privati.
 4 I proventi della tassa prelevata per una categoria di aerodromi non
 
@@ -2371,19 +2451,6 @@ a.
 
 quali aeromobili sono considerati aeromobili svizzeri di Stato;
 
-155
-
-Abrogato dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
-156 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010; FF 1992 I 540).
-
-33
-
-748.0
-
-Navigazione aerea
-
 b.
 
 a quali speciali categorie di aeromobili si applicano norme
@@ -2394,6 +2461,21 @@ particolari (art. 2 e 108).
 minate categorie di aeromobili senza occupanti in vista della riduzione
 degli effetti nocivi sull’ambiente e dei pericoli ai quali sono esposti
 persone e beni al suolo.
+
+155
+
+Abrogato dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
+FF 1998 2029).
+156 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010; FF 1992 I 540).
+
+34
+
+748.0
+
+Legge federale
+
 Art. 52157
 II. Matricola
 degli aeromobili
@@ -2433,26 +2515,17 @@ Art. 55
 4. Effetti
 giuridici
 
-157
-
 Gli aeromobili iscritti nella matricola svizzera160 sono considerati
 come aeromobili svizzeri.
-
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738; FF 1971 I 197).
-158 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
-(RU 1994 733; FF 1993 I 609).
-159 Abrogati dal n. I della LF del 18 giu. 1993 (RU 1994 733; FF 1993 I 609).
-160 RU 1960 1331
-
-34
-
-748.0
-
-Legge federale
-
 Art. 56161
+
 III. Certificati
+
+157
+158
+159
+160
+161
 
 1 L’UFAC certifica per gli aeromobili iscritti nella matricola svizzera:
 
@@ -2468,6 +2541,22 @@ c.
 
 l’emissione di rumori o sostanze nocive degli aeromobili a
 motore.
+
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738; FF 1971 I 197).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
+(RU 1994 733; FF 1993 I 609).
+Abrogati dal n. I della LF del 18 giu. 1993, con effetto dal 1° apr. 1994 (RU 1994 733;
+FF 1993 I 609).
+RU 1960 1331
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+
+35
+
+748.0
+
+Navigazione aerea
 
 2 Il Consiglio federale emana disposizioni sul rilascio, la durata di
 
@@ -2502,37 +2591,6 @@ motore sottostanno a controllo.166
 
 ché sulla limitazione delle emissioni foniche e delle sostanze nocive
 prodotte dagli aeromobili a motore.167
-
-161
-162
-163
-164
-165
-166
-167
-
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010; FF 1992 I 540).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738; FF 1971 I 197).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010; FF 1992 I 540).
-Nuovo testo giusta il n. II 8 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
-di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
-FF 2001 3431).
-
-35
-
-748.0
-
-Navigazione aerea
-
 3 L’UFAC emana un regolamento concernente l’esame degli aeromo-
 
 bili. Esso designa quegli apparecchi i quali, pur non essendo aeromobili, soggiacciono all’esame.
@@ -2547,6 +2605,32 @@ portare contrassegni ben visibili.
 2 L’UFAC fissa il genere dei contrassegni, se non sono prescritti da
 
 accordi internazionali.
+162
+163
+164
+165
+166
+167
+
+36
+
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010; FF 1992 I 540).
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738; FF 1971 I 197).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010; FF 1992 I 540).
+Nuovo testo giusta il n. II 8 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
+FF 2001 3431).
+
+748.0
+
+Legge federale
 
 Capo secondo: Personale aeronautico
 Art. 60
@@ -2582,21 +2666,6 @@ licenze.
 Art. 61170
 II. ...
 
-168
-
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-169 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
-FF 2009 4263).
-170 Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119;
-FF 2009 4263).
-
-36
-
-748.0
-
-Legge federale
-
 Art. 62
 III. Certificati
 stranieri
@@ -2618,6 +2687,21 @@ Il Consiglio federale determina i diritti e gli obblighi del personale
 aeronautico mediante ordinanze e regolamenti speciali, entro i limiti
 degli accordi internazionali e della legislazione federale. Le condizioni
 di lavoro sono regolate mediante contratto.
+
+168
+
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+169 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
+FF 2009 4263).
+170 Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119;
+FF 2009 4263).
+
+37
+
+748.0
+
+Navigazione aerea
 
 Parte seconda:
 Rapporti giuridici derivanti dall’esercizio
@@ -2655,14 +2739,8 @@ Art. 65
 
 Chi usa un aeromobile senza il consenso dell’esercente risponde del
 danno cagionato. L’esercente risponde con chi ha causato il danno soltanto fino all’importo della garanzia che è tenuto a prestare in applicazione degli articoli 70 e 71.
-
-37
-
-748.0
-
-Navigazione aerea
-
 Art. 66
+
 3. Collisione
 
 In caso di danno cagionato a terra da due o più aeromobili entrati in
@@ -2674,8 +2752,20 @@ II. ...
 Art. 68
 III. Prescrizione
 
+171
+
+38
+
 1 Queste azioni si prescrivono entro un anno dal giorno in cui è stato
 cagionato il danno. Se il danneggiato prova di non aver avuto conoscenza sia del danno, sia della sua importanza, ovvero dell’identità
+
+Abrogato dal n. II 25 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+748.0
+
+Legge federale
+
 della persona responsabile, la prescrizione comincia a decorrere dal
 giorno in cui egli ne ha avuto conoscenza.
 2 In ogni caso, l’azione si prescrive entro tre anni dal giorno in cui il
@@ -2708,26 +2798,12 @@ Art. 71
 2. Deposito
 e cauzione
 
-171
-
 1 La garanzia per le conseguenze della responsabilità può consistere
 
 anche in un deposito di valori, facilmente realizzabili, presso una
 cassa pubblica o una banca accetta all’UFAC, come pure in una cauzione solidalmente prestata da una banca o da una società
 d’assicurazione autorizzata dal Consiglio federale a operare nella
 Svizzera.
-
-Abrogato dal n. II 25 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-172 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-
-38
-
-748.0
-
-Legge federale
-
 2 I valori e la cauzione devono essere completati non appena vi è la
 
 possibilità che le somme da essi rappresentate vengano diminuite per
@@ -2743,11 +2819,22 @@ Art. 73
 4. Aeromobili
 stranieri
 
+172
+
 L’obbligo di prestare garanzia per gli aeromobili stranieri è regolato
 dagli accordi internazionali. In mancanza di tali accordi, l’UFAC può
+
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+
+39
+
+748.0
+
+Navigazione aerea
+
 subordinare l’uso dello spazio aereo svizzero alla prestazione anticipata di una garanzia.
 Art. 74173
-
 5. Altre
 prescrizioni
 
@@ -2780,21 +2867,6 @@ per la Svizzera.175
 il traffico interno, il Consiglio federale può semplificare le
 modalità di spedizione.
 
-173
-
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010; FF 1992 I 540).
-174 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
-(RU 1977 2110; FF 1976 III 1235).
-175 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-
-39
-
-748.0
-
-Navigazione aerea
-
 3 Il Consiglio federale può regolare in altro modo il limite della re-
 
 sponsabilità civile in favore del danneggiato per il traffico interno ed il
@@ -2806,6 +2878,22 @@ tuale dei limiti di responsabilità, il Consiglio federale può emanare
 prescrizioni giusta le quali il rilascio di concessioni e di autorizzazioni
 a imprese svizzere del traffico aereo commerciale deve essere subordinato alla condizione che esse offrano ai passeggeri una somma maggiore per la responsabilità civile.
 5 ...176
+173
+
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010; FF 1992 I 540).
+174 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
+(RU 1977 2110; FF 1976 III 1235).
+175 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+176 Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal
+n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+
+40
+
+748.0
+
+Legge federale
 
 Art. 76
 II. Riserva della
@@ -2833,25 +2921,10 @@ I. Assicurazione
 federale contro
 gli infortuni
 
-176
-
 1 I diritti derivanti dalla presente legge sono garantiti alle persone
 danneggiate assicurate giusta la legge federale del 20 marzo 1981178
 sull’assicurazione contro gli infortuni. L’assicuratore dispone del
 diritto di regresso nei confronti degli assicurati conformemente agli
-
-Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal
-n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-177 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
-FF 1992 I 540).
-178 RS 832.20
-
-40
-
-748.0
-
-Legge federale
-
 articoli 72–75 della legge federale del 6 ottobre 2000179 sulla parte
 generale del diritto delle assicurazioni sociali.180
 2 Più ampi diritti, derivanti da infortunio causato da un aeromobile,
@@ -2864,8 +2937,24 @@ militare
 Se una persona, al beneficio dell’assicurazione militare, rimane vittima di infortunio cagionato dall’uso di un aeromobile militare svizzero,
 è applicabile esclusivamente la legislazione federale sull’assicurazione
 militare.
-Art. 79
 
+177
+
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
+FF 1992 I 540).
+178 RS 832.20
+179 RS 830.1
+180 Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766 1994 V 897 1999 3896).
+
+41
+
+748.0
+
+Navigazione aerea
+
+Art. 79
 III. Diritto delle
 obbligazioni
 
@@ -2898,21 +2987,6 @@ b.
 
 gli aeromobili effettivamente in servizio su una linea di trasporti pubblici esercitata regolarmente e gli aeromobili di riserva indispensabili;
 
-179
-180
-
-RS 830.1
-Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766 1994 V 897 1999 3896).
-181 RS 220
-
-41
-
-748.0
-
-Navigazione aerea
-
 c.
 
 tutti gli altri aeromobili destinati o adibiti al trasporto retribuito di persone e di cose, quando sono pronti a prendere il
@@ -2929,10 +3003,23 @@ III. a V. ....
 Art. 85
 VI. Riserve
 
+181
+182
+
+42
+
 Le prescrizioni che precedono non si applicano ai provvedimenti conservativi presi in virtù della legislazione sul fallimento, del diritto
 amministrativo o del diritto penale.
-Art. 86
 
+RS 220
+Abrogati dal n. II 25 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+748.0
+
+Legge federale
+
+Art. 86
 VII. Aeromobili
 stranieri
 
@@ -2954,8 +3041,6 @@ I. Delitti
 1. Divieto di
 circolazione
 
-182
-
 1 Chiunque,
 
 violando un divieto di circolazione emanato in virtù
@@ -2963,19 +3048,6 @@ dell’articolo 7, penetra intenzionalmente nello spazio aereo svizzero, o
 parte in volo dalla Svizzera, o sorvola una zona vietata,
 è punito con la detenzione fino ad un anno o con la multa fino a
 10 000 franchi.
-
-Abrogati dal n. II 25 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-183 RU 1960 1331
-184 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-
-42
-
-748.0
-
-Legge federale
 
 2 Se il colpevole ha inoltre violato le prescrizioni dell’articolo 18 su
 l’obbligo di atterrare, la pena è la detenzione fino a due anni o la multa
@@ -2999,6 +3071,22 @@ sei mesi o la multa fino a 10 000 franchi.
 
 zera un aeromobile indebitamente munito dei contrassegni svizzeri. È
 applicabile l’articolo 4 capoverso 2 del Codice penale svizzero185.
+
+183
+184
+
+RU 1960 1331
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+185 RS 311.0
+
+43
+
+748.0
+
+Navigazione aerea
+
 Art. 89a186
 2a. Inosservanza
 delle istruzioni
@@ -3037,20 +3125,6 @@ in tal modo scientemente in pericolo la persona o i beni di terzi a terra,
 2 Se il colpevole ha agito per negligenza, la pena è la detenzione fino a
 
 sei mesi o la multa fino a 10 000 franchi.
-185
-186
-
-RS 311.0
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
-FF 1992 I 540).
-187 RS 311.0
-
-43
-
-748.0
-
-Navigazione aerea
-
 Art. 90bis188
 4. Facoltà
 menomate dei
@@ -3070,7 +3144,7 @@ II. Contravvenzioni
 
 Art. 91189
 
-188
+186
 
 mente o per negligenza:
 a.
@@ -3081,6 +3155,20 @@ b.
 
 viola prescrizioni sull’esercizio della navigazione aerea volte a
 garantire la sicurezza di persone o cose;
+
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
+FF 1992 I 540).
+187 RS 311.0
+188 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738;
+FF 1971 I 197). Originario art. 44ter.
+189 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1119; FF 2009 4263).
+
+44
+
+748.0
+
+Legge federale
 
 c
 
@@ -3119,17 +3207,6 @@ i.
 
 viola prescrizioni d’esecuzione la cui trasgressione è dichiarata punibile sotto comminatoria della pena prevista dalla presente disposizione.
 
-Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738;
-FF 1971 I 197). Originario art. 44ter.
-189 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1119; FF 2009 4263).
-
-44
-
-748.0
-
-Legge federale
-
 2 È punito con la multa fino a 20 000 franchi chiunque, intenzional-
 
 mente:
@@ -3156,11 +3233,21 @@ Art. 91bis 190
 IIa. Altre
 disposizioni
 penali
+190
 
 Le disposizioni speciali della legge federale del 22 marzo 1974191 sul
 diritto penale amministrativo (art. 14 a 18) sono applicabili.
-Art. 92
 
+Introdotto dal n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+
+45
+
+748.0
+
+Navigazione aerea
+
+Art. 92
 III. Provvedimenti amministrativi
 1. In generale
 
@@ -3184,24 +3271,10 @@ Una concessione accordata conformemente agli articoli 28, 30 o 37
 può essere ritirata, in qualsiasi tempo e senza indennità, in caso di
 contravvenzione grave o ripetuta agli obblighi del concessionario.
 
-190
-
-Introdotto dal n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-191 RS 313.0
-192 Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998
-(RU 1998 2566; FF 1997 III 982).
-
-45
-
-748.0
-
 IV. Persone
 giuridiche
 e società
 commerciali
-
-Navigazione aerea
 
 Art. 94193
 
@@ -3216,6 +3289,29 @@ penale amministrativo.
 2 Alle altre infrazioni si applicano le disposizioni generali del Codice
 
 penale svizzero196.
+
+191
+192
+193
+194
+195
+196
+
+46
+
+RS 313.0
+Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998
+(RU 1998 2566; FF 1997 III 982).
+Abrogato dal n. 15 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Nuovo testo giusta il n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+RS 311.0
+
+748.0
+
+Legge federale
 
 Capo secondo:
 Campo d’applicazione e perseguimento penale
@@ -3247,33 +3343,6 @@ non è stato estradato all’estero o quando è stato estradato alla Confederazi
 4 L’articolo 6 numero 2 del Codice penale svizzero200 è applicabile
 indipendentemente dalla cittadinanza dell’autore.
 
-193
-194
-195
-196
-197
-198
-199
-200
-
-46
-
-Abrogato dal n. 15 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-Nuovo testo giusta il n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-RS 311.0
-Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
-(RU 1977 2110; FF 1976 III 1235).
-RS 311.0. Ora: art. 4–7.
-Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
-(RU 1977 2110; FF 1976 III 1235).
-RS 311.0. Ora: art. 6 cpv. 3.
-
-748.0
-
-Legge federale
-
 Art. 98
 II. Giurisdizione
 
@@ -3287,6 +3356,33 @@ cate dall’UFAC secondo le norme procedurali della legge federale del
 3 Se i reati sono stati commessi a bordo di un aeromobile straniero
 
 sopra il territorio svizzero o a bordo di un aeromobile svizzero fuori
+
+197
+198
+199
+200
+201
+202
+203
+
+Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
+(RU 1977 2110; FF 1976 III 1235).
+RS 311.0. Ora: art. 4–7.
+Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
+(RU 1977 2110; FF 1976 III 1235).
+RS 311.0. Ora: art. 6 cpv. 3.
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738; FF 1971 I 197).
+RS 313.0
+Nuovo testo giusta il n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+
+47
+
+748.0
+
+Navigazione aerea
+
 della Svizzera, l’autorità svizzera competente a procedere penalmente
 può rinunciare al procedimento penale.204
 Art. 99
@@ -3311,10 +3407,23 @@ federale del 22 marzo 1974209 sul diritto penale amministrativo circa
 l’interrogatorio dell’imputato, la raccolta di informazioni orali,
 l’attuazione di provvedimenti coattivi, il sequestro, la perquisizione e
 il fermo.210
+Art. 100
+IV. Obbligo
+di denuncia
 
-201
-202
-203
+Tutte le autorità, sia di polizia sia giudiziarie, sono tenute a denunciare
+all’UFAC qualsiasi atto punibile che potrebbe provocare il ritiro di
+autorizzazioni, licenze e certificati nel senso dell’articolo 92.
+
+V. Provve
+dimenti per
+prevenire
+attentati
+
+1 Ove esistano sospetti che possa essere commesso un attentato su un
+
+Art. 100bis211
+
 204
 205
 206
@@ -3322,12 +3431,14 @@ il fermo.210
 208
 209
 210
+211
 
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738; FF 1971 I 197).
-RS 313.0
-Nuovo testo giusta il n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
+48
+
+aeromobile in partenza dalla Svizzera, il comandante di polizia competente per l’aerodromo ha diritto di ordinare un controllo e,
+all’occorrenza, la perquisizione dell’aeromobile. Su richiesta della
+polizia cantonale, l’equipaggio e il personale dell’infrastruttura sono
+
 Nuovo testo giusta il n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
 FF 1971 I 727).
 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
@@ -3341,32 +3452,13 @@ FF 1971 I 727).
 RS 313.0
 Introdotto dal n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
 FF 1971 I 727).
-
-47
+Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738;
+FF 1971 I 197). Originario art. 44ter.
 
 748.0
 
-Navigazione aerea
+Legge federale
 
-Art. 100
-IV. Obbligo
-di denuncia
-
-Tutte le autorità, sia di polizia sia giudiziarie, sono tenute a denunciare
-all’UFAC qualsiasi atto punibile che potrebbe provocare il ritiro di
-autorizzazioni, licenze e certificati nel senso dell’articolo 92.
-Art. 100bis211
-
-V. Provve
-dimenti per
-prevenire
-attentati
-
-1 Ove esistano sospetti che possa essere commesso un attentato su un
-
-aeromobile in partenza dalla Svizzera, il comandante di polizia competente per l’aerodromo ha diritto di ordinare un controllo e,
-all’occorrenza, la perquisizione dell’aeromobile. Su richiesta della
-polizia cantonale, l’equipaggio e il personale dell’infrastruttura sono
 tenuti a coadiuvare gli organi di polizia nell’esecuzione di tali provvedimenti.
 2 Ove esistano sospetti che possa essere commesso un attentato me-
 
@@ -3395,27 +3487,10 @@ VI. Accertamento dell’ebrietà
 e di altri stati
 analoghi
 
-211
-
 1 I membri dell’equipaggio che presentano indizi di ebrietà o di influs-
 
 so di narcotici o di sostanze psicotrope sono sottoposti a un esame
 adeguato. Può essere loro imposto il prelievo del sangue.
-
-Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738;
-FF 1971 I 197). Originario art. 44ter.
-212 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
-poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
-213 RS 170.32
-214 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738;
-FF 1971 I 197). Originario art. 44ter.
-
-48
-
-748.0
-
-Legge federale
-
 2 I capi d’aerodromo e gli organi di polizia competenti per luogo han-
 
 no facoltà di ordinare i provvedimenti necessari. In caso d’intervento
@@ -3425,6 +3500,20 @@ l’operato della polizia se i sospetti di cui al capoverso 1 siano confermati d
 
 prelievo e l’analisi del sangue e sugli altri provvedimenti verso gli
 utenti della strada.
+
+212
+
+Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+213 RS 170.32
+214 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738;
+FF 1971 I 197). Originario art. 44ter.
+
+49
+
+748.0
+
+Navigazione aerea
 
 Parte terza: Promovimento della navigazione aerea
 Art. 101215
@@ -3461,6 +3550,8 @@ concordata con questo Stato.
 Confederazione deve continuare ad assumere queste perdite di proventi. La Confederazione le assume al massimo per nove anni a partire
 dall’entrata in vigore della modifica del 1° ottobre 2010 della presente
 legge.
+Art. 102220
+II. Partecipazioni
 
 215
 216
@@ -3468,6 +3559,13 @@ legge.
 218
 
 219
+220
+
+50
+
+La Confederazione può partecipare a imprese esercitanti aerodromi e a
+imprese di trasporto aereo se siffatta partecipazione è giustificata
+dall’interesse generale.
 
 Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
@@ -3481,21 +3579,14 @@ della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1�
 (RU 2007 5779; FF 2005 5349).
 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
-
-49
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738; FF 1971 I 197).
 
 748.0
 
-Navigazione aerea
+Legge federale
 
-Art. 102220
-II. Partecipazioni
-
-La Confederazione può partecipare a imprese esercitanti aerodromi e a
-imprese di trasporto aereo se siffatta partecipazione è giustificata
-dall’interesse generale.
 Art. 103221
-
 III. Esame degli
 aiuti pubblici
 
@@ -3537,33 +3628,27 @@ istruttori o piloti di ricognizione.
 aerea la direzione amministrativa, l’informazione sulle possibilità
 della carriera aeronautica e la pubblicità. La Confederazione assume le
 spese al prezzo di costo. I dettagli sono disciplinati in via contrattuale.
-220
-221
-222
-223
-
-224
-
-50
-
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738; FF 1971 I 197).
-Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004
-(RU 2004 3867; FF 2003 5424).
-RS 0.748.127.192.68
-Nuovo testo giusta il n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
-FF 1992 I 540).
-
-748.0
-
-Legge federale
-
 4 Il Consiglio federale disciplina la sorveglianza e istituisce un organo
 
 incaricato di conciliare gli interessi dei servizi interessati.
+
+221
+
+Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004
+(RU 2004 3867; FF 2003 5424).
+222 RS 0.748.127.192.68
+223 Nuovo testo giusta il n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+224 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
+FF 1992 I 540).
+
+51
+
+748.0
+
+Navigazione aerea
+
 Art. 103b225
 V. Istruzione e
 perfezionamento,
@@ -3613,11 +3698,14 @@ circolazione e
 ordinanza sui
 segnali
 
+225
+
 Il servizio competente del DDPS prende, d’intesa con l’UFAC, i
 provvedimenti necessari affinché gli aeromobili militari osservino le
 norme emanate per la sicurezza della circolazione, nonché l’ordinanza
-
-225
+sui segnali. Se queste norme sono fissate da accordi internazionali
+conclusi dalla Svizzera, esse si applicano senz’altro agli aeromobili
+militari svizzeri.
 
 Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo
 giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009
@@ -3627,15 +3715,12 @@ n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF
 227 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
 poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 
-51
+52
 
 748.0
 
-Navigazione aerea
+Legge federale
 
-sui segnali. Se queste norme sono fissate da accordi internazionali
-conclusi dalla Svizzera, esse si applicano senz’altro agli aeromobili
-militari svizzeri.
 Art. 107a228
 IIIa. Protezione
 dei dati
@@ -3696,25 +3781,25 @@ i fornitori di servizi della sicurezza aerea civile e militare possono
 registrare conversazioni e rumori di fondo in ambienti adibiti al traffico aereo. Il Consiglio federale disciplina le responsabilità per la
 raccolta dei dati, la procedura di valutazione, i destinatari dei dati, la
 durata di conservazione e le misure tecniche e organizzative di protezione.
-
-228
-
-52
-
-Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo
-giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009
-4263).
-
-748.0
-
-Legge federale
-
 5 Per l’esecuzione dei loro compiti legali, gli organi che trattano i dati
 
 possono comunicare dati personali, inclusi i dati degni di particolare
 protezione e i profili della personalità, alle autorità svizzere o estere
 incaricate di compiti analoghi nonché a organizzazioni internazionali,
+
+228
+
+Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo
+giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
+FF 2009 4263).
+
+53
+
+748.0
+
+Navigazione aerea
+
 se dette autorità e organizzazioni garantiscono un’adeguata protezione
 dei dati trasmessi.
 Art. 107b229
@@ -3773,6 +3858,10 @@ tecnica e della sostenibilità economica.
 2 Può designare norme tecniche dal cui rispetto si presume che siano
 
 adempiuti anche i requisiti fondamentali relativi alla sicurezza.
+3 Può delegare all’UFAC l’emanazione di prescrizioni amministrative
+
+e tecniche, in particolare la designazione delle norme tecniche di cui al
+capoverso 2.
 
 229
 
@@ -3783,16 +3872,12 @@ FF 2009 4263).
 231 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
 
-53
+54
 
 748.0
 
-Navigazione aerea
+Legge federale
 
-3 Può delegare all’UFAC l’emanazione di prescrizioni amministrative
-
-e tecniche, in particolare la designazione delle norme tecniche di cui al
-capoverso 2.
 Art. 109
 V. Esecuzione di
 accordi
@@ -3843,15 +3928,15 @@ Data dell’entrata in vigore: 15 giugno 1950234
 233
 234
 
-54
-
 [RU 36 183]
 [RU 37 84]
 DCF del 5 giu. 1950.
 
+55
+
 748.0
 
-Legge federale
+Navigazione aerea
 
 Disposizioni finali della modifica del 17 dicembre 1971235
 III
@@ -3892,15 +3977,16 @@ espropriazioni va, se del caso, attuata a posteriori la procedura d’opposizion
 RU 1973 1738; FF 1971 I 197
 Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
 23 nov. 1973 (RU 1973 1750).
-237 Abrogati dal n. II della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540).
+237 Abrogati dal n. II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010;
+FF 1992 I 540).
 238 RU 1998 2566; FF 1997 III 982
 239 RU 1999 3071; FF 1998 2029
 
-55
+56
 
 748.0
 
-Navigazione aerea
+Legge federale
 
 Disposizioni transitorie della modifica del 1° ottobre 2010240
 1 Le
@@ -3924,7 +4010,13 @@ e tra quali categorie.
 240
 241
 
-56
-
 RU 2011 1119; FF 2009 4263
 RU 1994 3010
+
+57
+
+748.0
+
+58
+
+Navigazione aerea
