@@ -1,411 +1,398 @@
 ---
 jurisdiction: "ZH"
 number: "415.462"
-title: "Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
+title: "Rahmenverordnung für das Studium in den Bachelor- und Masterstudiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/415.462-061.html"
+version: "2012-06-01"
+source: "https://zh.odat.ch/cc/415.462-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21819"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich
+Rahmenverordnung für das Studium in den Bachelor- und Masterstudiengängen der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich
 
-(vom 29. März 2004)[^1]
+(vom 5. März 2012)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
-# 1. Teil: Studiengänge an der Mathematisch-naturwissenschaftlichen Fakultät
+# 1. Teil: Allgemeine Bestimmungen
 
 ## 1. Abschnitt: Allgemeines, Begriffe
 
 ###### § 1 Regelungsbereich
 
-Diese Rahmenordnung regelt die allgemeinen Bedingungen für die Bachelor- und Master-Studiengänge an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich.
+Diese Rahmenverordnung regelt die allgemeinen Bedingungen für die Bachelor- und Masterstudiengänge an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich.
 
-###### § 2 European Credit Transfer System
+###### § 2 Ergänzende Bestimmungen
 
-Alle Studiengänge werden nach dem Prinzip des European Credit Transfer Systems (ECTS-System) bewertet: Im Rahmen eines Vollzeitstudiums sind pro Semester durchschnittlich 30 Kreditpunkte zu erwerben. Ein Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Stunden.
+<sup>1</sup> Die Fakultät erlässt die «Studienordnung für das Studium in den Bachelor- und Masterstudiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich», in der die Anforderungen für die einzelnen Studiengänge sowie die Modalitäten der Leistungsnachweise geregelt werden.
 
-###### § 3 Hauptfach und Nebenfach
+<sup>2</sup> Für spezialisierte Masterstudiengänge und Joint-Degree-Studiengänge können separate Studienordnungen erlassen werden, welche diese Verordnung ergänzen.
 
-<sup>1</sup> Bei den Studiengängen wird grundsätzlich unterschieden zwischen
+<sup>3</sup> In Fällen, die nicht von dieser Rahmenverordnung oder der jeweiligen Studienordnung erfasst werden, entscheidet die Prodekanin oder der Prodekan Lehre.
 
-- a. Hauptfach: Fach des mit allfälligen Spezifikationen versehenen Studienganges (vergleiche §§ 7 und 8).
-- b. Nebenfach: Zu einem Studiengang gehörendes, vom Hauptfach mit allfälligen Spezifikationen verschiedenes Fach, dessen Umfang 20 Kreditpunkte (KP) nicht unterschreiten darf.
+###### § 3 Titel
 
-<sup>2</sup> Studiengänge können auch Lehrveranstaltungen enthalten, die weder Teil des Hauptfachs noch der Nebenfächer sind.
+<sup>1</sup> Die Fakultät verleiht für einen erfolgreich absolvierten Studiengang den Titel «Bachelor of Science» bzw. «Master of Science» mit dem Zusatz der jeweiligen wissenschaftlichen Ausrichtung.
 
-###### § 4 Studienordnung
-
-Die Fakultät erlässt eine Studienordnung für das Studium in den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät, in der die Anforderungen für die einzelnen Studiengänge gemäss § 3 sowie die Modalitäten der Prüfungen und Leistungsnachweise geregelt werden.
-
-###### § 5 Module
-
-Lehrveranstaltungen werden zu Modulen zusammengefasst. Ein Modul kann auch aus einer einzelnen Lehrveranstaltung bestehen. Kreditpunkte werden für Module vergeben. Module erstrecken sich in der Regel über ein Semester. Der Besuch eines Moduls kann von der Erfüllung von Vorbedingungen abhängig gemacht werden.
-
-###### § 6 Modultypen
-
-Es wird unterschieden zwischen:
-
-- Pflichtmodul: Modul, welches für alle Studierenden eines Studiengangs obligatorisch ist.
-- Wahlpflichtmodul: Modul, das in einer vorgegebenen Anzahl aus einer vorgegebenen Liste auszuwählen ist.
-- Wahlmodul: Modul, das aus dem Angebot eines Faches oder einer Fächergruppe frei wählbar ist.
-
-## 2. Abschnitt: Verliehene akademische Grade
-
-###### § 7 Bachelorgrad
-
-<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Bachelorstudium in den nachstehenden Fächern die folgenden akademischen Grade:
-
-- BSc in Mathematik / Bachelor of Science in Mathematics
-- BSc in Physik / Bachelor of Science in Physics
-- BSc in Chemie / Bachelor of Science in Chemistry
-- BSc in Biochemie / Bachelor of Science in Biochemistry
-- BSc in Wirtschaftschemie / Bachelor of Science in Chemistry and Business Studies
-- BSc in Biologie / Bachelor of Science in Biology
-- BSc in Geographie / Bachelor of Science in Geography
-- BSc in Erdwissenschaften / Bachelor of Science in Earth Sciences
-
-<sup>2</sup> Der englische Titel «Bachelor of Science» wird mit «BSc» abgekürzt.
+<sup>2</sup> Diese Titel können mit zusätzlichen Spezifikationen versehen werden. Die Studienordnung regelt die Einzelheiten. Der Titel «Bachelor of Science» wird mit «BSc», der «Master of Science» wird mit «MSc» abgekürzt.
 
 <sup>3</sup> Alle Titel werden mit dem Zusatz «Universität Zürich» bzw. «University of Zurich» (abgekürzt «UZH») gekennzeichnet.
 
-###### § 8 Mastergrad
+###### § 4 Zulassung allgemein
 
-<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Masterstudium in den nachstehenden Fächern die folgenden akademischen Grade:[^2]
+<sup>1</sup> Für die Zulassung zu den Studiengängen ist grundsätzlich die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS)[^3] massgebend.
 
-- MSc in Mathematik / Master of Science in Mathematics
-- MSc in Physik / Master of Science in Physics
-- MSc in Chemie / Master of Science in Chemistry
-- MSc in Biochemie / Master of Science in Biochemistry
-- MSc in Wirtschaftschemie / Master of Science in Chemistry and Business Studies
-- MSc in Biologie / Master of Science in Biology
-- MSc in Geographie / Master of Science in Geography
-- MSc in Umweltwissenschaften / Master of Science in Environmental Sciences
-- MSc in Erdwissenschaften / Master of Science in Earth Sciences
-- MSc in Medizinischer Biologie / Master of Science in Medical Biology
-- MSc in Computergestützten Wissenschaften / Master of Science in Computational Sciences
-- MSc in Computergestützter Biologie und Bioinformatik / Master of Science in Computational Biology and Bioinformatics
-- MSc in Neuronalen Systemen und Informationsverarbeitung / Master of Science in Neural Systems and Computation
-- MSc in Statistik / Master of Science in Statistics
+<sup>2</sup> Studierende, welche an anderen Hochschulen definitiv von der Fortsetzung ihres Studiums ausgeschlossen worden sind, können an der Mathematisch-naturwissenschaftlichen Fakultät nicht in Studiengänge der gleichen Studienrichtung eintreten.
 
-<sup>2</sup> Diese Titel können mit zusätzlichen Spezifikationen versehen werden. Die Studienordnung regelt die Einzelheiten. Der englische Titel «Master of Science» wird mit «MSc» abgekürzt.
+<sup>3</sup> Studierende, welche an der UZH oder an anderen Hochschulen ein Modul zweimal nicht bestanden haben, können an der Mathematisch-naturwissenschaftlichen Fakultät nicht in Studiengänge eintreten, bei denen die zweimal nicht bestandene Veranstaltung in vergleichbarer Form zum Pflichtprogramm gehört.
 
-<sup>3</sup> Alle Titel werden mit dem Zusatz «Universität Zürich» bzw. «University of Zurich» (abgekürzt «UZH») gekennzeichnet.
+###### § 5 Studium und Behinderung
 
-###### § 9 Inhalt des Bachelorstudiums
+<sup>1</sup> Bei Vorliegen einer ärztlich bescheinigten Behinderung oder chronischen Krankheit mit Auswirkung auf studienrelevante Aktivitäten kann bei der Beratungsstelle «Studium und Behinderung» ein Gesuch um Anerkennung der Behinderung oder der chronischen Krankheit eingereicht werden.
 
-Im Bachelorstudium wird den Studierenden solides Grundlagenwissen und die Fähigkeit zu methodisch-wissenschaftlichem Denken vermittelt.
+<sup>2</sup> Bei einer Anerkennung einer Behinderung oder einer chronischen Krankheit kann die Fakultät semesterweise ausgleichende Massnahmen gewähren.
 
-###### § 10 Inhalt des Masterstudiums
+## 2. Abschnitt: Inhalt und Struktur
 
-Das Masterstudium vermittelt den Studierenden eine vertiefte wissenschaftliche Ausbildung und die Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten.
+###### § 6 Hauptfach und Nebenfach
 
-## 3. Abschnitt: Zulassung
+<sup>1</sup> Studiengänge können sich grundsätzlich gliedern in
 
-###### § 11 Bachelorstudium
+- a. Hauptfach: Fach des Studienganges, das mit allfälligen Spezifikationen versehen sein kann;
+- b. Nebenfach: Zu einem Studiengang gehörendes Fach, das sich vom Hauptfach unterscheidet und mit allfälligen Spezifikationen versehen sein kann. Sein Umfang darf 20 ECTS Credits nicht unterschreiten.
 
-Für die Zulassung zum Bachelorstudium ist das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^3] massgebend.
+<sup>2</sup> Studiengänge können auch Lehrveranstaltungen enthalten, die weder Teil des Hauptfachs noch der Nebenfächer sind. Konsekutive Nebenfächer haben einen Umfang von mindestens 15 ECTS Credits.
 
-###### § 12[^4] Zulassung zu den Masterstudiengängen
+###### § 7 Regelcurriculum
 
-<sup>1</sup> Die Zulassung zum Masterstudium setzt grundsätzlich das Bachelordiplom einer universitären Hochschule oder einen gleichwertigen Abschluss voraus.
+Die Studienordnung legt für jedes Fach sowohl im Bachelor- als auch im Masterstudium unter Angabe einer Richtstudienzeit ein Regelcurriculum fest, das so konzipiert ist, dass Vollzeit-Studierende in einem Semester mindestens 30 ECTS Credits erwerben können.
 
-<sup>2</sup> Inhaberinnen und Inhaber eines Bachelor-Diploms der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich werden zu den Masterstudiengängen in der entsprechenden Studienrichtung ohne zusätzliche Bedingungen zugelassen.
+###### § 8 Maximale Studienzeit
 
-<sup>3</sup> Entsprechende Abschlüsse in- und ausländischer Universitäten erlauben ebenfalls die prüfungsfreie Zulassung.
+<sup>1</sup> Die maximale Studienzeit für das Bachelor- bzw. das Masterstudium beträgt das Doppelte der Richtstudienzeit, vom Beginn des jeweiligen Studiums an gerechnet. Wer innerhalb dieser Frist die Bedingungen für den Erwerb des Bachelor- bzw. Mastergrades nicht erfüllt hat, kann an der Mathematisch-naturwissenschaftlichen Fakultät in den betroffenen Studiengängen keinen Abschluss mehr erwerben.
 
-<sup>4</sup> Die Universität kann den Abschluss eines Masterstudiums vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen, die während des Masterstudiums zu erwerben sind (Zulassung mit Auflagen).
+<sup>2</sup> Die Fakultät kann auf begründetes Gesuch längere Studienzeiten bewilligen.
 
-<sup>5</sup> Für die Zulassung zu spezialisierten Masterstudiengängen können für alle Bewerberinnen und Bewerber identische Anforderungen gestellt werden. Die Studienordnung regelt die Einzelheiten.
+## 3. Abschnitt: Module und ECTS Credits
 
-<sup>6</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien[^5] der Schweizerischen Universitätskonferenz.
+###### § 9 European Credit Transfer System
 
-###### § 13 Weitere Zulassungsmöglichkeiten zum Masterstudium
+<sup>1</sup> Alle Studiengänge werden nach dem Prinzip des European Credit Transfer Systems (ECTS) bewertet: Im Rahmen eines Vollzeitstudiums sind pro Semester durchschnittlich 30 ECTS Credits zu erwerben.
 
-In allen andern Fällen, insbesondere bei Fachhochschulabschlüssen, entscheidet die Fakultät nach von ihr festgelegten Kriterien. Dabei gilt für die Prüfung der Äquivalenz von Bachelordiplomen der Grundsatz der Gleichbehandlung. Die Fakultät kann Auflagen in der Form von zusätzlichen Leistungsnachweisen verlangen. Sie entscheidet auch über eine Anrechnung von andernorts absolvierten Studienleistungen bzw. erworbenen Kreditpunkten.
+<sup>2</sup> Ein ECTS Credit entspricht einer studentischen Arbeitsleistung von 30 Stunden.
 
-## 4. Abschnitt: Generelle Bestimmungen für alle Studiengänge
+###### § 10 Module
 
-###### § 14 Verleihung des Bachelorgrades
+<sup>1</sup> Lerninhalte werden in inhaltlich und zeitlich kohärente Lerneinheiten, sogenannte Module, gegliedert.
 
-Der Bachelorgrad wird verliehen, wenn innerhalb der Maximalstudienzeit 180 Kreditpunkte erworben worden sind. Davon müssen mindestens 90 Kreditpunkte an der Universität Zürich erworben worden sein. Ferner müssen alle weiteren Bedingungen gemäss Studienordnung erfüllt sein. Die Fakultät kann Ausnahmen bewilligen.
+<sup>2</sup> Für jedes bestandene Modul wird eine Anzahl von ECTS Credits vergeben, die dem durchschnittlichen Aufwand entsprechen, der für das Bestehen des Moduls erforderlich ist. Zudem wird in der Regel eine Note erteilt.
 
-###### § 15[^4] Verleihung des Mastergrades
+<sup>3</sup> Für das Bestehen des Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits auf der Basis blosser Anwesenheit ist ausgeschlossen.
 
-Für das Masterstudium sind je nach Fach 90 oder 120 Kreditpunkte erforderlich. Der Mastergrad wird verliehen, wenn innerhalb der Maximalstudienzeit die erforderliche Anzahl Kreditpunkte erworben, eine Masterarbeit angenommen und die themenübergreifende Masterprüfung (vergleiche §§ 39–41) bestanden worden ist sowie alle weiteren Bedingungen gemäss Studienordnung erfüllt sind. Mindestens die Hälfte der Kreditpunkte muss an der Universität Zürich erworben worden sein. Die Fakultät kann Ausnahmen bewilligen.
+<sup>4</sup> Der Besuch eines Moduls kann von der Erfüllung von Vorbedingungen abhängig gemacht werden.
 
-###### § 16 Regelcurriculum
+###### § 11 Modultypen
 
-Die Studienordnung legt für jedes Fach sowohl im Bachelor- als auch im Masterstudium unter Angabe einer Richtstudienzeit ein Regelcurriculum fest, das so konzipiert ist, dass Vollzeit-Studierende in einem Semester mindestens 30 Kreditpunkte erwerben können.
+Es werden unterschieden:
 
-###### § 17 Maximale Studienzeit
+- Pflichtmodule: Module, welche für alle Studierenden eines Studiengangs obligatorisch sind;
+- Wahlpflichtmodule: Module, die in einer vorgegebenen Anzahl aus einer vorgegebenen Gruppe auszuwählen sind;
+- Wahlmodule: Module, die aus dem Angebot eines Faches oder einer Fächergruppe frei wählbar sind.
 
-Die maximale Studienzeit für das Bachelor- bzw. das Masterstudium beträgt das Doppelte der Richtstudienzeit, vom Beginn des jeweiligen Studiums an gerechnet. Wer innerhalb dieser Frist die Bedingungen für den Erwerb des Bachelor- bzw. Mastergrades nicht erfüllt hat, kann an der Mathematisch-naturwissenschaftlichen Fakultät keinen Abschluss mehr erwerben. Die Fakultät kann auf begründetes Gesuch hin längere Studienzeiten bewilligen.
+###### § 12 Modulverantwortliche
 
-###### § 18 Vergabe von Kreditpunkten
+<sup>1</sup> Die Fachbereiche bestimmen für sämtliche Module Modulverantwortliche, die für den Inhalt und den Leistungsnachweis der Module verantwortlich sind.
 
-Für jedes Modul wird auf Grund eines Leistungsnachweises eine festgelegte Anzahl von Kreditpunkten und in der Regel eine Note vergeben.
+<sup>2</sup> Als Modulverantwortliche können ordentliche und ausserordentliche Professorinnen und Professoren, Assistenzprofessorinnen und -professoren, Titularprofessorinnen und -professoren sowie Privatdozentinnen und Privatdozenten der Mathematisch-naturwissenschaftlichen Fakultät herangezogen werden, in Ausnahmefällen auch entsprechende Personen anderer Fakultäten oder universitärer Hochschulen.
 
-###### § 19 Belegung von Modulen
+<sup>3</sup> Die Modulverantwortlichen können durch Lehrbeauftragte unterstützt werden.
 
-Studierende sind im Rahmen der Vorschriften der Studienordnung frei, wie viele und welche Module sie pro Semester belegen. § 17 bleibt vorbehalten.
+###### § 13 Information für die Studierenden
 
-###### § 20 An- und Abmeldung
+Alle studienrelevanten Informationen (insbesondere die zu erwerbende Anzahl ECTS Credits sowie Zeitpunkt, Form und Umfang der Leistungsnachweise für die Module) werden in geeigneter Weise bekannt gegeben.
+
+###### § 14 Belegung von Modulen
+
+Studierende können im Rahmen der Vorschriften der Studienordnung entscheiden, wie viele und welche Module sie pro Semester belegen. § 8 bleibt vorbehalten.
+
+###### § 15 An- und Abmeldung
 
 <sup>1</sup> Für jedes Modul ist eine Einschreibung erforderlich. Diese enthält auch die Anmeldung für den Leistungsnachweis.
 
-<sup>2</sup> Die Modulverantwortlichen legen im kommentierten Vorlesungsverzeichnis einen Abmeldetermin fest, bis zu dem sich die Studierenden von einem Modul abmelden können. Dieser Termin liegt in der Regel im letzten Drittel der Moduldauer. Später erfolgende Abmeldungen sind nur noch aus wichtigen und belegbaren Gründen möglich.[^4]
+<sup>2</sup> Die Modulverantwortlichen legen im kommentierten Vorlesungsverzeichnis einen Abmeldetermin fest, bis zu dem sich die Studierenden von einem Modul abmelden können. Dieser Termin liegt in der Regel am Ende der ersten Hälfte der Moduldauer.
 
-<sup>3</sup> Wer die Kriterien für den Leistungsnachweis eines Moduls insbesondere wegen Fernbleibens, Nichtabgabe oder Abbruchs nicht erfüllt, hat den Leistungsnachweis nicht bestanden. Die Fakultät kann beim Vorliegen triftiger und belegbarer Gründe oder eines ärztlichen Zeugnisses eine bereits erfolgte Anmeldung auf Antrag nachträglich annulieren.
+<sup>3</sup> Wurde der Abmeldetermin verpasst, ist nur eine Abmeldung gemäss § 23 möglich.
 
-###### § 21[^4] Wiederholung von Modulen
+###### § 16 Vergabe der ECTS Credits
 
-<sup>1</sup> Nicht bestandene Module können in der Regel einmal wiederholt werden. Die Ausnahme wird in § 36 ausgeführt.
+<sup>1</sup> ECTS Credits werden erteilt, wenn die Leistung mit «bestanden» bzw. mit der Note 4 oder besser bewertet wurde.
 
-<sup>2</sup> Ist ein Pflichtmodul nach der zulässigen Repetition nicht bestanden, kann das Studium nur in denjenigen Studiengängen fortgesetzt werden, für welche dieses Modul nicht obligatorisch ist.
+<sup>2</sup> Die ECTS Credits für ein Modul werden ausschliesslich vollständig vergeben, eine teilweise Vergabe ist nicht möglich.
 
-<sup>3</sup> Ist ein Wahlpflichtmodul nach der zulässigen Repetition nicht bestanden, kann es einmal durch ein anderes Modul substituiert werden, wiederum mit der Möglichkeit einer einmaligen Repetition. Bei einem Hauptfachwechsel wird dieses Recht im neuen Studium nicht eingeschränkt, wenn im abgebrochenen Studium bereits Wahlpflichtmodule repetiert und/oder substituiert wurden. Wahlmodule können unbeschränkt substituiert werden.
+###### § 17 ECTS Credits für gleiche oder ähnliche Module
 
-<sup>4</sup> Studierende, welche an anderen Hochschulen wegen nicht bestandener Module oder Prüfungen von der Fortsetzung ihres Studiums ausgeschlossen worden sind, können an der Mathematisch-naturwissenschaftlichen Fakultät nicht in die Studiengänge eintreten, für welche ein derartiges oder ein inhaltlich vergleichbares Modul an der Mathematisch-naturwissenschaftlichen Fakultät im jeweiligen Studiengang Pflichtmodul ist. Bestandene Module oder vergleichbare Studienleistungen können auf Gesuch hin angerechnet werden.
+Wurde ein Modul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS Credits angerechnet werden. In Zweifelsfällen entscheidet die Prodekanin oder der Prodekan Lehre über die Ähnlichkeit von Modulen.
 
-###### § 22 Kreditpunkte für gleiche oder ähnliche Module
+###### § 18 Überzählige ECTS Credits
 
-Wurde ein Modul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet werden. In Zweifelsfällen entscheidet die Fakultät über die Ähnlichkeit von Modulen.
+<sup>1</sup> Für den Abschluss können bis zu 10 ECTS Credits mehr als die für den jeweiligen Studiengang geforderte Anzahl ECTS Credits angerechnet werden.
 
-###### § 23 Modulverantwortliche
+<sup>2</sup> Die übrigen Leistungen werden nicht an den Abschluss angerechnet und nicht für die Berechnung der Noten berücksichtigt. Sie werden jedoch im Academic Record unter «nicht an den Abschluss angerechnete Leistungen» ausgewiesen.
 
-Die Fächer bestimmen für sämtliche Module Modulverantwortliche, die für den Inhalt und den Leistungsnachweis der Module verantwortlich sind. Als Modulverantwortliche können ordentliche und ausserordentliche Professorinnen und Professoren, Assistenzprofessorinnen und -professoren, Titularprofessorinnen und -professoren sowie Privatdozentinnen und Privatdozenten der Fakultät herangezogen werden und bei fakultätsfremden Fächern entsprechende Personen anderer Fakultäten oder universitärer Hochschulen. Die Modulverantwortlichen können durch Lehrbeauftragte unterstützt werden.
+###### § 19 Anrechnung früher erworbener ECTS Credits
 
-## 5. Abschnitt: Strukturierung der Studiengänge
+<sup>1</sup> Über die vollständige oder teilweise Anrechnung früher erworbener ECTS Credits bei einem Universitäts-, einem Fakultäts- oder einem Fachwechsel entscheidet die Prodekanin oder der Prodekan Lehre.
 
-###### § 24 Strukturierung des Bachelorstudiums
+<sup>2</sup> Sämtliche Studierenden sind verpflichtet, alle bisher erbrachten bestandenen und nicht bestandenen Studienleistungen bei der Anmeldung zum Studiengang zu deklarieren.
+
+<sup>3</sup> Nach der Deklaration entscheiden die Studierenden, ob früher erbrachte Leistungen unter Berücksichtigung der Fehlversuche entweder gemäss Abs. 1 angerechnet werden oder ob auf eine Anrechnung vollständig verzichtet wird.
+
+<sup>4</sup> Für den jeweiligen Bachelor- oder Masterabschluss können nur ECTS Credits angerechnet werden, deren Erwerb nicht mehr als acht Jahre zurückliegt. Stichtag ist der Tag der Anmeldung zum Bachelor- bzw. Masterabschluss einerseits und anderseits der letzte Tag des Semesters, in dem diese ECTS Credits erworben wurden.
+
+<sup>5</sup> In begründeten Fällen kann die Prodekanin bzw. der Prodekan Lehre die Frist der Anrechnungsdauer verlängern.
+
+###### § 20 ECTS Credits für fakultätsfremde Module
+
+Für fakultätsfremde Module und Nebenfächer erfolgt die Vergabe von ECTS Credits nach den Bestimmungen der betreffenden Fakultäten bzw. der ETHZ. Die Einzelheiten werden in der jeweiligen Studienordnung geregelt.
+
+## 4. Abschnitt: Leistungsnachweise
+
+###### § 21 Leistungsnachweise
+
+<sup>1</sup> Die Organisation der Leistungsnachweise obliegt den Fachbereichen. Die Fakultät übernimmt Koordinationsaufgaben.
+
+<sup>2</sup> Die Modulverantwortlichen sind für die Organisation der Leistungsnachweise zuständig. Bei mündlichen Prüfungen hat eine Beisitzerin oder ein Beisitzer anwesend zu sein, die oder der einen akademischen Abschluss auf der Stufe Diplom bzw. Master oder höher besitzt.
+
+<sup>3</sup> Leistungsnachweise zu den einzelnen Modulen sind insbesondere:
+
+- a. benotete mündliche oder schriftliche Prüfungen über den Stoff eines Moduls,
+- b. Referate im Rahmen eines Moduls,
+- c. schriftliche Arbeiten im Rahmen eines Moduls,
+- d. Nachweise von Studienleistungen, die im Selbststudium erbracht wurden,
+- e. Verfassen einer Bachelor- bzw. Masterarbeit,
+- f. Berichte über ausseruniversitäre Praktika,
+- g. unterschriebene Belege über tutorielle Tätigkeiten.
+
+###### § 22 Sprache
+
+<sup>1</sup> Die Leistungsnachweise sind in der Regel in der Sprache zu erbringen, in der das betreffende Modul durchgeführt wird.
+
+<sup>2</sup> Ausnahmen bedürfen der Zustimmung der oder des Modulverantwortlichen.
+
+###### § 23 Verhinderung oder unentschuldigtes Fernbleiben
+
+<sup>1</sup> Tritt vor Beginn eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Prodekanin oder dem Prodekan Lehre unverzüglich ein schriftlich begründetes Abmeldungsgesuch einzureichen.
+
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der oder dem Modulverantwortlichen oder der Prüfungsaufsicht mitzuteilen und ein Abmeldungsgesuch nachzureichen.
+
+<sup>3</sup> Das Abmeldungsgesuch ist spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) der Prodekanin oder dem Prodekan Lehre einzureichen. In Zweifelsfällen kann die Prodekanin oder der Prodekan Lehre eine Ärztin oder einen Arzt ihres bzw. seines Vertrauens beiziehen.
+
+<sup>4</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+
+<sup>5</sup> Über die Genehmigung eines Abmeldungsgesuchs entscheidet die Prodekanin oder der Prodekan Lehre. Wird das Gesuch um Abmeldung nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
+
+<sup>6</sup> Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
+
+###### § 24 Wiederholung von Modulen
+
+<sup>1</sup> Nicht bestandene Module können einmal wiederholt werden. Wird das Modul wiederholt, kann der Leistungsnachweis nur noch einmal abgelegt werden.
+
+<sup>2</sup> Ein bestandenes Modul kann nicht wiederholt werden.
+
+<sup>3</sup> Auf Gesuch kann ein einziges Pflichtmodul des Hauptfachs im Bachelorstudiengang nach nicht bestandener Repetition ein zweites Mal wiederholt werden. Dies gilt nicht für die Bachelorarbeit.
+
+<sup>4</sup> Ist ein Pflichtmodul endgültig nicht bestanden, kann das Studium in jenen Fächern nicht fortgesetzt bzw. aufgenommen werden, bei denen dieses Modul ein Pflichtmodul ist.
+
+<sup>5</sup> Ist ein Wahlpflichtmodul nach der zulässigen Repetition nicht bestanden, kann es einmal durch ein anderes Modul aus derselben Gruppe substituiert werden, wiederum mit der Möglichkeit einer einmaligen Repetition. Bei einem Hauptfachwechsel wird dieses Recht im neuen Studium nicht eingeschränkt, auch wenn im abgebrochenen Studium bereits Wahlpflichtmodule repetiert oder substituiert wurden.
+
+<sup>6</sup> Wahlmodule können unbeschränkt substituiert werden.
+
+###### § 25 Wiederholung von Leistungsnachweisen in Form einer Modulprüfung
+
+<sup>1</sup> Wer eine Modulprüfung nicht bestanden hat, erhält mit dem Bescheid die Einladung zur Repetition verbunden mit dem Wahlrecht, entweder den Leistungsnachweis einmal zu repetieren oder das gesamte Modul einmal zu wiederholen.
+
+<sup>2</sup> Für die Teilnahme an der Wiederholung des Leistungsnachweises ist eine Anmeldung erforderlich, für welche das Studiendekanat eine Frist festlegt. Die Anmeldung ist verbindlich.
+
+<sup>3</sup> Wird die Wiederholung des Leistungsnachweises nicht bestanden, so gilt das Modul als endgültig nicht bestanden. In diesem Fall kann das Modul nicht mehr wiederholt werden, es sei denn, § 24 Abs. 3 findet Anwendung.
+
+<sup>4</sup> Wird die Wiederholung des Leistungsnachweises nicht gewählt oder kann sie begründet nicht abgelegt werden, so ist das Modul gemäss § 24 zu wiederholen.
+
+###### § 26 Betrugshandlungen
+
+<sup>1</sup> Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet, während der Durchführung eines Leistungsnachweises unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht, die Masterarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erwirkt hat, erklärt die Prodekanin oder der Prodekan Lehre das Modul als ungültig bzw. nicht bestanden.
+
+<sup>2</sup> Die Prodekanin oder der Prodekan Lehre beschliesst, ob ein Disziplinarverfahren beantragt werden soll.
+
+<sup>3</sup> Wurde aufgrund des ungültig erklärten Moduls ein Titel verliehen, so wird dieser durch Beschluss der Fakultätsversammlung aberkannt. Allfällig bereits ausgestellte Urkunden werden eingezogen.
+
+###### § 27 Leistungsbewertung
+
+<sup>1</sup> Die Benotung der Leistungsnachweise erfolgt auf einer Skala von 1 bis 6, wobei 6 die beste, 1 die geringste Leistung bezeichnet. Halbe Noten sind zulässig. Noten unter 4 stehen für ungenügende Leistungen.
+
+<sup>2</sup> Unbenotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
+
+###### § 28 Leistungsausweise
+
+<sup>1</sup> Nach Abschluss eines Semesters erhalten die Studierenden einen Leistungsausweis (Transcript of Records) über die bisher erbrachten Studienleistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen ECTS Credits und gegebenenfalls Noten. Er weist die bestandenen und nicht bestandenen Module aus.
+
+<sup>2</sup> Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Studiendekanat innerhalb von 30 Tagen schriftlich mitzuteilen. Über eine Korrektur des erhaltenen Leistungsausweises entscheidet die Prodekanin oder der Prodekan Lehre. Dieser Entscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+
+###### § 29 Validierung
+
+Die Studienkommission validiert nach jeder Prüfungsperiode die Ergebnisse der Leistungsnachweise, die von der Fakultätsversammlung zu bestätigen sind.
+
+## 5. Abschnitt: Bachelorarbeit und Masterarbeit
+
+###### § 30 Durchführung und Benotung
+
+Eine Person aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren, der Titularprofessorinnen und -professoren und der Privatdozentinnen und Privatdozenten überwacht die Durchführung der Bachelorarbeit bzw. der Masterarbeit und ist zuständig für die Erteilung der Note.
+
+###### § 31 Wiederholung der Bachelor- bzw. Masterarbeit
+
+<sup>1</sup> Wird eine Bachelor- bzw. Masterarbeit mit einer ungenügenden Note bewertet, so kann einmal eine weitere Arbeit zu einem neuen Thema verfasst werden.
+
+<sup>2</sup> Wenn auch die zweite Bachelorarbeit bzw. die zweite Masterarbeit ungenügend ist, kann die Kandidatin bzw. der Kandidat im betreffenden Fach an der Mathematisch-naturwissenschaftlichen Fakultät den Bachelorgrad bzw. den Mastergrad nicht mehr erwerben.
+
+## 6. Abschnitt: Studienabschluss
+
+###### § 32 Bewerbung
+
+Die Bewerbung für die Erteilung eines Diploms (Bachelor- oder Mastergrad) ist im Studiendekanat einzureichen. Die Prodekanin oder der Prodekan Lehre prüft, ob alle Bedingungen erfüllt sind, und stellt einen Antrag an die Fakultätsversammlung.
+
+###### § 33 Abschlussnote
+
+<sup>1</sup> Der Studienabschluss wird mit einer Note (Bachelornote bzw. Masternote) bewertet. Diese ist das nach ECTS Credits gewichtete Mittel der in den benoteten Modulen des Bachelor- bzw. des Masterstudiengangs sowie in der Masterarbeit und gegebenenfalls der Bachelorarbeit erworbenen Noten.
+
+<sup>2</sup> Zusätzlich wird je eine Note für das Hauptfach und jedes Nebenfach getrennt ermittelt und ausgewiesen.
+
+<sup>3</sup> Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf eine Dezimalstelle gerundet.
+
+###### § 34 Dokumente
+
+Die Absolventinnen und Absolventen eines Studiengangs erhalten folgende Dokumente: die Diplomurkunde, das Diploma Supplement und den Academic Record (Zeugnis).
+
+###### § 35 Diplomurkunde
+
+<sup>1</sup> Die Diplomurkunde trägt die Unterschriften der Rektorin bzw. des Rektors und der Dekanin bzw. des Dekans der Mathematisch-naturwissenschaftlichen Fakultät der Universität sowie die Siegel der Universität und der Fakultät.
+
+<sup>2</sup> Die Diplomurkunde wird in deutscher Sprache ausgefertigt, mit der Urkunde wird eine englische Übersetzung ausgehändigt.
+
+###### § 36 Diploma Supplement
+
+<sup>1</sup> Zu jeder Diplomurkunde wird ein Diploma Supplement (Diplomzusatz) ausgehändigt.
+
+<sup>2</sup> Das Diploma Supplement wird in deutscher Sprache mit englischer Übersetzung ausgestellt.
+
+###### § 37 Academic Record
+
+Im Academic Record (Zeugnis) werden alle an den Abschluss angerechneten sowie alle anerkannten Module mit der jeweiligen Bewertung ausgewiesen. Ferner werden die Bewertung und der Titel der Masterarbeit aufgeführt.
+
+# 2. Teil: Bachelorstudiengang
+
+###### § 38 Ziele des Bachelorstudiums
+
+Im Bachelorstudium werden den Studierenden solides Grundlagenwissen und die Fähigkeit zu methodisch-wissenschaftlichem Denken vermittelt.
+
+###### § 39 Strukturierung des Bachelorstudiums
 
 <sup>1</sup> Die Strukturierungselemente des Bachelorstudiums sind:
 
 - a. Hauptfach und
-- b. Nebenfach.
+- b. Nebenfach bzw. Wahlbereich.
 
-<sup>2</sup> Ein Bachelor-Studiengang kann mehrere Nebenfächer oder auch kein Nebenfach enthalten.
+<sup>2</sup> Ein Bachelorstudiengang kann keines, eines oder mehrere Nebenfächer enthalten.
 
-<sup>3</sup> Der Kreditpunkteanteil des Hauptfachs im Bachelorstudium beträgt 60 bis 140 Kreditpunkte. Die restlichen Kreditpunkte sind durch Nebenfach- oder Wahlmodule ausserhalb des Hauptfachs zu erwerben. Die Studienordnung regelt in den einzelnen Fächern die Gewichtung von Haupt- und Nebenfächern.
+<sup>3</sup> Der Umfang des Hauptfachs im Bachelorstudium beträgt mindestens 120 ECTS Credits. Die restlichen ECTS Credits sind durch Nebenfach- oder Wahlmodule ausserhalb des Hauptfachs zu erwerben. Die Studienordnung regelt in den einzelnen Fächern die Gewichtung von Haupt- und Nebenfächern.
 
-###### § 25 Strukturierung des Masterstudiums
+###### § 40 Verleihung des Bachelorgrades
+
+<sup>1</sup> Der Bachelorgrad wird auf Antrag durch die Fakultätsversammlung verliehen, wenn innerhalb der Maximalstudienzeit 180 ECTS Credits erworben worden sind.
+
+<sup>2</sup> Es müssen mindestens 90 ECTS Credits an der Universität Zürich erworben worden sein. Die Prodekanin oder der Prodekan Lehre kann Ausnahmen bewilligen.
+
+<sup>3</sup> Ferner müssen alle weiteren Bedingungen gemäss Studienordnung erfüllt sein.
+
+# 3. Teil: Masterstudiengang
+
+## 1. Abschnitt: Inhalt und Struktur
+
+###### § 41 Ziele des Masterstudiums
+
+Das Masterstudium vermittelt den Studierenden eine vertiefte wissenschaftliche Ausbildung und die Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten.
+
+###### § 42 Strukturierung des Masterstudiums
 
 <sup>1</sup> Die Strukturierungselemente des Masterstudiums sind:
 
 - a. Hauptfach und
-- b. Nebenfach.
+- b. Nebenfach bzw. Wahlbereich.
 
-<sup>2</sup> Der Kreditpunkteanteil des Nebenfachs im Masterstudium beträgt maximal 30 KP. Die Studienordnung regelt in den einzelnen Fächern die Gewichtung von Haupt- und Nebenfächern. Es ist möglich, dass ein Studiengang kein Nebenfach enthält.
+<sup>2</sup> Der Umfang des Hauptfachs im Masterstudium beträgt mindestens 60 ECTS Credits. Die Studienordnung regelt in den einzelnen Fächern die Gewichtung von Haupt- und Nebenfächern. Es ist möglich, dass ein Studiengang kein Nebenfach enthält.
 
-<sup>3</sup> Eine Masterarbeit und die themenübergreifende Masterprüfung sind obligatorische Elemente des Masterstudiums. Für die Masterarbeit werden je nach Fach 30 bis 60, für die themenübergreifende Masterprüfung maximal 10 Kreditpunkte vergeben; die Details regelt die Studienordnung.
+<sup>3</sup> Eine Masterarbeit ist obligatorisches Element des Masterstudiums. Für die Masterarbeit werden je nach Fach 30 bis 60 ECTS Credits vergeben; die Details regelt die Studienordnung.
 
-# 2. Teil: Vorschriften über die Vergabe von Kreditpunkten
+###### § 43 Unterrichtssprache
 
-## 1. Abschnitt: Kreditpunkte und Leistungsnachweise
+Die Unterrichtssprache ist in der Regel Englisch. Alle Bewerberinnen und Bewerber, deren Muttersprache nicht Englisch ist oder deren bisherige höhere Ausbildung nicht in Englisch erfolgte, haben den Nachweis ausreichender Englischkenntnisse zu erbringen.
 
-###### § 26 Leistungsnachweise
+###### § 44 Verleihung des Mastergrades
 
-Kreditpunkte werden auf Grund eines Leistungsnachweises vergeben. Diese können insbesondere erworben werden durch:
+<sup>1</sup> Für das Masterstudium sind je nach Fach 90 oder 120 ECTS Credits erforderlich.
 
-- a. Benotete mündliche oder schriftliche Prüfung(en) über den Stoff eines Moduls (Modul-Prüfung)
-- b. Referat(e) im Rahmen eines Moduls
-- c. Schriftliche Arbeit(en) im Rahmen eines Moduls
-- d. Nachweis von im Selbststudium erbrachten Studienleistungen
-- e. Ausführung einer Bachelor- oder Masterarbeit
-- f. Ausseruniversitäre Praktika
-- g. Tutorielle Tätigkeit
-- h. Themenübergreifende Masterprüfung
+<sup>2</sup> Der Mastergrad wird durch die Fakultätsversammlung verliehen, wenn innerhalb der Maximalstudienzeit 90 bzw. 120 ECTS Credits erworben und die Masterarbeit angenommen worden ist sowie alle weiteren Bedingungen gemäss Studienordnung erfüllt sind.
 
-###### § 27 Information der Studierenden
+<sup>3</sup> Mindestens die Hälfte der ECTS Credits muss an der Universität Zürich erworben worden sein. Die Fakultät kann Ausnahmen bewilligen.
 
-Die zu erwerbende Anzahl Kreditpunkte sowie Zeitpunkt, Form und Umfang der Leistungsüberprüfung für die Module werden in der Studienordnung oder im kommentierten Vorlesungsverzeichnis des betreffenden Semesters veröffentlicht.
+## 2. Abschnitt: Zulassung
 
-###### § 28 Benotung
+###### § 45 Zulassung zu den Masterstudiengängen
 
-Die Benotung der Leistungen erfolgt auf einer Skala von 1 bis 6, wobei 6 die beste, 1 die geringste Leistung bezeichnet. Halbe Noten sind zulässig. Noten unter 4 stehen für ungenügende Leistungen. Zu jeder Note wird das entsprechende Äquivalent der ECTS-Notenskala ausgewiesen.
+<sup>1</sup> Die Zulassung zum Masterstudium setzt grundsätzlich das Bachelordiplom einer universitären Hochschule oder einen gleichwertigen Abschluss in der entsprechenden Studienrichtung voraus.
 
-###### § 29 Vergabe von Kreditpunkten
+<sup>2</sup> In allen anderen Fällen, insbesondere bei Fachhochschulabschlüssen, entscheidet die Fakultät nach den Kriterien, die sie festlegt. Die Fachbereiche können zusätzliche Mindestanforderungen festlegen.
 
-Kreditpunkte werden erteilt, wenn die Leistung mit bestanden bzw. bei Erteilung einer Note mit der Note 4 oder besser bewertet wurde. Kreditpunkte zu einem Modul werden entweder vollständig oder gar nicht vergeben.
+<sup>3</sup> Für die Zulassung zu den spezialisierten Masterstudiengängen können weitere Anforderungen gestellt werden. Die Einzelheiten werden in der Studienordnung geregelt.
 
-###### § 30 Anrechnung bereits erworbener Kreditpunkte
+###### § 46 Zulassung mit Bedingungen und Auflagen
 
-Über die Anrechnung bereits erworbener Kreditpunkte bei einem Universitäts-, einem Fakultäts- oder einem Fachwechsel entscheidet die Fakultät.
+<sup>1</sup> Von Inhaberinnen und Inhabern eines Bachelordiploms in einer anderen Studienrichtung oder von Absolventinnen und Absolventen von Fachhochschulen kann vor der definitiven Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
 
-###### § 31 Mitteilung der Studienresultate, Rekurs
+<sup>2</sup> In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
 
-<sup>1</sup> Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen Kreditpunkte und die erzielten Noten. Sie sind verpflichtet, allfällige Unstimmigkeiten innert 30 Tagen dem Studiendekanat zu melden. Nach Ablauf dieser Frist gelten die aufgeführten Daten als akzeptiert.
+<sup>3</sup> Die Bedingungen und Auflagen dürfen insgesamt 60 ECTS Credits nicht übersteigen.
 
-<sup>2</sup> Der Rekurs richtet sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen vom 19. Oktober 1998[^6].
+## 3. Abschnitt: Fast Track
 
-## 2. Abschnitt: Modulprüfungen (gemäss § 26 lit. a)
+###### § 47 Fast-Track-Programme
 
-###### § 32 Leistungsüberprüfungen
+<sup>1</sup> Studierende, die eine akademische Karriere anstreben und über einen sehr guten Bachelorabschluss verfügen, können an einem Fast-Track-Programm teilnehmen.
 
-<sup>1</sup> Die Organisation der Leistungsüberprüfungen obliegt den Instituten. Die Fakultät übernimmt Koordinationsaufgaben.
+<sup>2</sup> Teilnehmerinnen und Teilnehmer an Fast-Track-Programmen erwerben einen Masterabschluss. Sie können jedoch bereits während des Masterstudiums an einer Dissertation arbeiten und an Veranstaltungen der Graduate School ihres Fachs teilnehmen.
 
-<sup>2</sup> Die Leistungsüberprüfungen werden von den Modulverantwortlichen oder den ihnen zugeteilten Lehrbeauftragten durchgeführt. Bei mündlichen Prüfungen hat eine Beisitzerin oder ein Beisitzer anwesend zu sein, die oder der einen akademischen Abschluss auf Stufe Diplom bzw. Master oder höher besitzt.
+<sup>3</sup> Fast-Track-Programme sind spezialisierte Masterstudiengänge. Es gelten entsprechend spezielle Bedingungen für die Bewerbung und die Zulassung. Die Einzelheiten werden in der Studienordnung geregelt.
 
-###### § 33 Benotete schriftliche Prüfungen
+###### § 48 Abbruch des Fast-Track-Programms
 
-Resultate von benoteten schriftlichen Prüfungen, die im Rahmen der Lehrveranstaltungen durchgeführt wurden, können bei der Benotung des Moduls berücksichtigt werden.
+Studierende, welche das Fast-Track-Programm abbrechen, können beim Studiendekanat einen Antrag auf Anerkennung ihrer Studienleistungen und einen Übertritt in einen konsekutiven Masterstudiengang in ihrem Fach stellen. Dieser kann gemäss § 32 abgeschlossen werden.
 
-###### § 34 Dauer
+# 4. Teil: Schluss- und Übergangsbestimmungen
 
-Schriftliche Modulprüfungen dauern 60–240 Minuten, mündliche 15–60 Minuten.
+###### § 49 Rechtsschutz
 
-###### § 35 Prüfungstermine
+<sup>1</sup> Verfügungen gemäss dieser Verordnung sind der Betroffenen bzw. dem Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen.
 
-Modulprüfungen finden innerhalb von maximal drei Prüfungsperioden von maximal je zwei Wochen Dauer im Zeitraum zwischen dem Beginn der letzten Veranstaltungswoche und dem Ende der darauf folgenden Semesterferien statt. Die Fakultät legt die Termine fest. Für einzelne Module, insbesondere Blockkurse und themenübergreifende Masterprüfungen, sind zeitliche Ausnahmen möglich.
+<sup>2</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
 
-###### § 36 Repetition
+###### § 50 Akteneinsichtsrecht
 
-<sup>1</sup> Wer eine Prüfung nicht bestanden hat, erhält mit dem Prüfungsbescheid die Einladung zur Repetition verbunden mit dem Wahlrecht, entweder die Prüfung einmal zu repetieren oder das Modul einmal zu wiederholen.
+Zur Sicherstellung der Geheimhaltung der Prüfungsfragen kann die Herausgabe der Prüfungsunterlagen eingeschränkt oder verweigert, die Herstellung von Kopien oder Abschriften verboten und die Dauer der Einsichtnahme beschränkt werden.
 
-<sup>2</sup> Die Repetitionsprüfung gilt als gewählt, sofern sich die Kandidatin oder der Kandidat nicht bis 10 Tage vor der betreffenden Repetitionsprüfung abmeldet. Erfolgt die Abmeldung später oder bleibt die Kandidatin oder der Kandidat der Prüfung fern oder bricht diese ab, kann die Fakultät beim Vorliegen triftiger und belegbarer Gründe oder eines ärztlichen Zeugnisses eine Ausnahme von dieser Regelung bewilligen. Andernfalls gilt das Modul als definitiv nicht bestanden.
+###### § 51 Übergangsbestimmungen
 
-<sup>3</sup> Wird das Modul wiederholt, kann die Modul-Prüfung nur noch einmal abgelegt werden.
+Studierende, die ihr Studium vor dem 1. September 2004 begonnen haben, können dieses gemäss der Prüfungsordnung für das Diplom an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich vom 24. August 2001 bis spätestens 30. April 2012 abschliessen. Ein Wechsel zu dieser Verordnung ist auf Antrag an die Fakultät möglich.
 
-## 3. Abschnitt: Andere Leistungsnachweise (gemäss § 26 lit. b–g)
-
-###### § 37 Zuständigkeit
-
-Die Modulverantwortlichen sind zuständig für die Leistungsnachweise bei Modulen gemäss § 26 lit. b–g, für die keine Modulprüfungen durchgeführt werden.
-
-###### § 38 Nachholen von Leistungsnachweisen
-
-Der oder die Modulverantwortliche legt fest, ob oder unter welchen Bedingungen nicht erfüllte Leistungsnachweise oder Teilleistungen innerhalb einer festgelegten Frist einmalig überarbeitet oder nachgeholt werden können.
-
-## 4. Abschnitt: Themenübergreifende Masterprüfung (gemäss § 26 lit. h)
-
-###### § 39 Inhalt
-
-Mit der themenübergreifenden Masterprüfung soll die Breite der Kenntnisse im Fach überprüft werden.
-
-###### § 40 Geltung
-
-Die themenübergreifende Masterprüfung wird als Modul aufgefasst. Die Einschreibe- und Prüfungsvorschriften für Module gelten sinngemäss. Die Studierenden können sich bis zehn Tage vor dem Prüfungstermin von der Prüfung abmelden. Später erfolgende Abmeldungen sind nur noch aus triftigen und belegbaren Gründen möglich.
-
-###### § 41 Repetition
-
-Die themenübergreifende Masterprüfung kann einmal wiederholt werden. Wenn die Wiederholung ungenügend ist, kann die Kandidatin / der Kandidat im betreffenden Fach an der Mathematisch-naturwissenschaftlichen Fakultät den Mastergrad nicht mehr erwerben.
-
-## 5. Abschnitt: Bachelorarbeit und Masterarbeit
-
-###### § 42 Bachelorarbeit
-
-In folgenden Fächern ist eine Bachelorarbeit vorgeschrieben: Physik, Biochemie, Geographie, Erdwissenschaften.
-
-###### § 43 Masterarbeit
-
-Im Verlauf des Masterstudiums ist eine Masterarbeit zu verfassen. Diese wird benotet.
-
-###### § 44 Kreditpunkte
-
-Die Anzahl der Kreditpunkte für die Bachelorarbeit bzw. die Masterarbeit wird für jedes Fach in der Studienordnung festgelegt.
-
-###### § 45 Durchführung und Benotung
-
-Eine Person aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren, der Titularprofessorinnen und -professoren und der Privatdozentinnen und Privatdozenten überwacht die Durchführung der Bachelorarbeit bzw. der Masterarbeit und ist zuständig für die Erteilung der Note.
-
-###### § 46 Wiederholung
-
-<sup>1</sup> Wird eine Bachelor- bzw. Masterarbeit mit einer ungenügenden Note bewertet, so kann einmal eine weitere Arbeit zu einem neuen Thema verfasst werden.
-
-<sup>2</sup> Wenn auch die zweite Bachelorarbeit bzw. die zweite Masterarbeit ungenügend ist, kann die Kandidatin / der Kandidat im betreffenden Fach an der Mathematisch-naturwissenschaftlichen Fakultät den Bachelorgrad bzw. den Mastergrad nicht mehr erwerben.
-
-## 6. Abschnitt: Ausseruniversitäre Praktika und tutorielle Tätigkeit
-
-###### § 47 Praktika
-
-Die Fächer können obligatorische oder fakultative ausseruniversitäre Praktika von maximal 6 KP vorsehen und sind für die Festlegung der Anforderungen, des Leistungsnachweises und der Kreditpunkte verantwortlich.
-
-###### § 48 Wiederholung
-
-Bei Nichterfüllung der Anforderungen kann ein ausseruniversitäres Praktikum einmal wiederholt werden.
-
-###### § 49 Kreditpunkte
-
-Die Fächer können für kontrollierte tutorielle Tätigkeiten pro Person maximal 5 Kreditpunkte vergeben.
-
-###### § 50 Regelung
-
-Die Studienordnung regelt die ausseruniversitären Praktika und die tutorielle Tätigkeit.
-
-## 7. Abschnitt: Unlauteres Prüfungsverhalten
-
-###### § 51 Verwendung unerlaubter Hilfsmittel
-
-Werden anlässlich einer Modul-Prüfung oder bei der Durchführung eines Leistungsnachweises unerlaubte Hilfsmittel verwendet oder werden sonstige Unredlichkeiten begangen, so wird die betroffene einzelne Prüfung oder der Leistungsnachweis als nicht bestanden erklärt. Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
-
-###### § 52 Entzug bereits verliehener Titel
-
-Wird ein derartiges Verhalten nachträglich aufgedeckt, so kann die Fakultät einen bereits verliehenen Titel entziehen.
-
-## 8. Abschnitt: Validierung der Prüfungsergebnisse
-
-###### § 53 Validierung
-
-Der Fakultätsausschuss validiert nach jeder Prüfungsperiode die Ergebnisse der Modulprüfungen.
-
-## 9. Abschnitt: Fakultätsfremde Module und Nebenfächer
-
-###### § 54 Kreditpunkte
-
-Für fakultätsfremde Module und Nebenfächer erfolgt die Vergabe von Kreditpunkten (§§ 11–53) in der Regel nach den Bestimmungen der betreffenden Fakultäten bzw. der ETHZ. Die Einzelheiten werden in der Studienordnung geregelt.
-
-# 3. Teil: Erteilung der Diplome
-
-## 1. Abschnitt: Verfahren
-
-###### § 55 Bewerbung
-
-Die Bewerbung für die Erteilung eines Diploms (Bachelor- oder Mastergrad) ist im Dekanat einzureichen. Dieses prüft, ob alle Bedingungen erfüllt sind und stellt Antrag an die Fakultätsversammlung.
-
-###### § 56 Verleihung
-
-Der Bachelor- bzw. Mastergrad wird durch die Fakultätsversammlung verliehen, wenn alle Bedingungen gemäss Rahmen- und Studienordnung erfüllt sind.
-
-###### § 57 Benotung
-
-<sup>1</sup> Der Abschluss wird mit einer Note (Bachelornote bzw. Masternote) bewertet. Diese ist das nach Kreditpunkten gewichtete Mittel der in den benoteten Modulen des Bachelor- bzw. des Master-Studiengangs sowie in der Masterarbeit (sowie gegebenenfalls der Bachelorarbeit) erworbenen Noten.
-
-<sup>2</sup> Zusätzlich wird je eine Note für das Hauptfach und jedes Nebenfach gemäss § 3 Abs. 1 lit. b der Rahmenordnung getrennt ermittelt und ausgewiesen.
-
-## 2. Abschnitt: Diplomurkunden
-
-###### § 58 Sprache und Formales
-
-Die Diplomurkunden werden in deutscher und in englischer Sprache abgefasst. Sie tragen die Unterschrift des Dekans und des Rektors sowie die Siegel der Universität und der Fakultät.
-
-###### § 59 Inhalt
-
-<sup>1</sup> Die Diplomurkunden enthalten die Bachelornote bzw. die Masternote sowie die Noten für das Hauptfach und die Nebenfächer gemäss § 57 Abs. 2. Allfällige Nebenfächer werden auch dann aufgeführt, wenn sie nicht getrennt benotet sind.
-
-<sup>2</sup> Die Liste der im betreffenden Studiengang absolvierten Module samt zugehörigen Noten wird dem Diplom beigegeben, ebenso Note und Titel der Masterarbeit bzw., falls vorhanden, der Bachelorarbeit.
-
-###### § 60 Diploma supplement
-
-Zu jedem Diplom wird ein «Diploma supplement» (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
-
-# 4. Teil: Schlussbestimmungen
-
-###### § 61 Übergangsbestimmungen
-
-<sup>1</sup> Diese Rahmenordnung tritt auf den 1. September 2004 in Kraft. Studierende, die ihr Studium vor diesem Zeitpunkt begonnen haben, können dieses bis spätestens 30. April 2012 nach der Prüfungsordnung für das Diplom an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich vom 24. August 2001[^7] abschliessen. Ab dem Beginn des Wintersemesters 2004/05 kann die Fakultät schriftliche Gesuche für den Wechsel zur neuen Studienordnung bewilligen. Die ersten Bachelor-Studiengänge beginnen im Wintersemester 2004/05, daran anschliessende Master-Studiengänge im Wintersemester 2007/08. Fachweise können Master-Studiengänge bereits ab dem Wintersemester 2004/05 angeboten werden. Für fakultätsfremde Fächer, in denen das ECTS-System noch nicht eingeführt ist, legt die Fakultät in Absprache mit den Fächern Anrechnungsskalen für die erbrachten Studienleistungen in KP fest.
-
-<sup>2</sup> Studierende, die auf das Wintersemester 2005/06 in die Masterstudiengänge in Umweltwissenschaften und Medizinischer Biologie aufgenommen worden sind, setzen ihr Studium ab Wintersemester 2006/07 im zweiten Studienjahr gemäss den in der Studienordnung festgelegten Bedingungen fort.[^8]
-
-[^1]: OS 59, 220.
-[^2]: Fassung gemäss URB vom 19. Mai 2008 (OS 63, 242). In Kraft seit 1. Juli 2008.
+[^1]: OS 67, 163; Begründung siehe ABl 2012, 394.
+[^2]: Inkrafttreten: 1. Juni 2012.
 [^3]: LS 415.31.
-[^4]: Fassung gemäss URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
-[^5]: SR 414.205.1.
-[^6]: LS 415.111.7.
-[^7]: LS 415.464.
-[^8]: Eingefügt durch URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
-[^9]: Fassung gemäss URB vom 20. August 2007 (OS 62, 378). In Kraft seit 15. September 2007.
