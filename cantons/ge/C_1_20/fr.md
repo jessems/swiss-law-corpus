@@ -1,573 +1,271 @@
 ---
 jurisdiction: "GE"
 number: "C 1 20"
-title: "Loi sur l’encouragement aux études"
+title: "Loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171102/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/171103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
 
-Loi sur l’encouragement aux études
-(LEE)
+Loi sur les bourses et prêts d'études
+(LBPE)
 
 C 1 20
 
 Tableau historique
-du 4 octobre 1989
-(Entrée en vigueur : 1 er septembre 1991)
+du 17 décembre 2009
+(Entrée en vigueur : 1 er juin 2012)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-1re partie Principes et définitions
-Art. 1 But et nature des prestations
-1 L’Etat encourage les jeunes et les adultes qui reprennent des études à développer leurs connaissances et à acquérir, dans le cadre des établissements de l’instruction publique ou de
-certains autres établissements subventionnés ou privés reconnus au sens de l’article 6, alinéa 2, de la présente loi, une instruction et une formation aussi étendues que possible.
-2 A cet effet, ils bénéficient de la gratuité de la formation ou d’exonérations ou de remboursements partiels de taxes, dans les limites fixées dans la deuxième partie de la présente loi.
-3 Selon les conditions définies dans la troisième partie de la présente loi, ils reçoivent des allocations et des prêts qui complètent l’effort financier incombant aux parents, au tiers qui y
-est légalement tenu et, le cas échéant, à eux-mêmes.
-Art. 2 Champ d’application de la loi
-La présente loi s’applique à toutes les personnes qui répondent à la notion de l’étudiant, telle qu’elle est définie à l’article 7, à l’exclusion de celles :
-a) qui bénéficient de mesures d’aide individuelle en faveur de la formation et du perfectionnement professionnels, en application de la loi sur l’orientation, la formation
-professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle);
-b) qui peuvent prétendre à des prestations en faveur de la reconversion, du perfectionnement et de l’intégration professionnels, en application de la loi fédérale sur l’assurancechômage, du 25 juin 1982;
-c) qui sont, elles-mêmes ou leur répondant, au bénéfice d’immunités fiscales en matière internationale;
-d) qui ont droit à une rente de vieillesse en application de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.
-Art. 3 Etendue de l’instruction et de la formation
-Afin d’encourager les personnes, désireuses de s’instruire, à acquérir une formation de base, à améliorer leur niveau de formation et à développer leur culture générale ou leurs
-qualifications professionnelles, l’article 1, alinéa 1, recouvre :
-a) la formation de base constituée soit par un programme de formation professionnelle sanctionnée par un diplôme, soit par la formation préparant au certificat de maturité, suivie
-d’un programme de licence ou de diplôme universitaire. La préparation au diplôme de culture générale permettant l’admission à la formation professionnelle en fait partie
-intégrante;
-b) la deuxième formation de base sanctionnée par un diplôme professionnel de niveau secondaire, ou par une licence ou par un diplôme universitaire, titre qui ne soit pas
-supérieur à celui obtenu au terme de la première formation de base;
-c) la formation supérieure ou approfondie, sanctionnée par un nouveau titre ou un certificat et consécutive à une formation de base précédemment acquise. Elle se caractérise soit
-par la satisfaction d’exigences plus élevées fixées à l’intérieur d’un même ordre d’enseignement, soit par l’engagement dans des études universitaires. Un complément de
-formation de culture générale ou professionnelle exigé à l’entrée de ce nouveau cycle de formation peut en faire partie;
-d) le perfectionnement professionnel au sens de l’article 4, sanctionné par un certificat ou un diplôme, de niveau secondaire ou universitaire;
-e) le perfectionnement linguistique au sens de l’article 5, sanctionné par une attestation, un certificat ou un diplôme.
-Art. 4 Perfectionnement professionnel
-1 Le perfectionnement professionnel au sens de la présente loi recouvre des programmes d’enseignement théoriques ou pratiques destinés aux personnes au bénéfice :
-a) d’un certificat final d’un cycle de formation secondaire postobligatoire;
-b) d’une formation professionnelle reconnue par l’office fédéral de la formation professionnelle et de la technologie ou par le canton; (14)
-c) d’une licence ou d’un diplôme universitaire.
-2 Il vise à développer les qualifications professionnelles et à faciliter la reprise d’une activité professionnelle.
-3 L’enseignement dispensé :
-a) doit constituer soit un complément à une formation ou à des connaissances professionnelles acquises, soit une mise à jour d’une formation ou de connaissances
-professionnelles;
-b) doit être lié à l’exercice d’une activité professionnelle ou à la reprise d’une telle activité.
-4 Pour être pris en considération, le perfectionnement professionnel doit être entrepris après l’âge de 25 ans révolus.
-Art. 5 Perfectionnement linguistique
-1 Par perfectionnement linguistique, il faut entendre un programme de cours intensifs de langue, d’une durée de trois mois au moins et de six mois au plus, organisé par une école
-reconnue dans une région non francophone de Suisse ou de l’étranger.
-2 Destiné aux personnes au bénéfice de l’une des formations énumérées à l’article 4, alinéa 1, il vise à les préparer à des études ou à l’exercice d’une activité professionnelle.
-3 Le perfectionnement doit s’effectuer, en principe, dans l’une des langues nationales, à l’exclusion du français, ou dans une langue moderne citée par l’ordonnance fédérale sur la
-reconnaissance de certificats de maturité, du 22 mai 1968. Des dérogations peuvent être accordées par la commission des allocations spéciales.
-Art. 6 Etablissements d’enseignement
-1 Par établissements de l’instruction publique au sens de l’article 1, alinéa 1, il faut entendre :
-a) les établissements de la division postobligatoire de l’enseignement secondaire genevois;
-b) les écoles et filières de formation rattachées à la Haute école de Genève; (18)
-c) l’université de Genève ainsi que les écoles qui lui sont rattachées et les instituts universitaires qui sont en relation avec elle; (9)
-d) les établissements universitaires situés dans un autre canton suisse ou, le cas échéant, à l’étranger, lorsqu’il n’existe pas d’établissement dispensant une formation équivalente
-à Genève;(9)
-e) les établissements d’enseignement publics non universitaires, en particulier du domaine paramédical, social et artistique, situés dans un autre canton suisse ou, le cas échéant,
-à l’étranger, lorsqu’il n’existe pas d’établissement dispensant une formation équivalente à Genève;(9)
-f) les établissements universitaires ainsi que les établissements d’enseignement publics non universitaires, en particulier du domaine paramédical, social et artistique, situés dans
-un autre canton suisse, lorsque des circonstances particulières justifient qu’une formation y soit entreprise ou poursuivie alors même qu’il existerait un établissement dispensant
-une formation équivalente à Genève. (9)
-2 Sont considérés comme autres établissements au sens de l’article 1, alinéa 1 :
-a) les établissements d’enseignement subventionnés par le canton de Genève, pour autant que la formation ou les enseignements dispensés ne relèvent pas du champ
-d’application de la loi sur la formation professionnelle;
-b) les établissements d’enseignement situés dans un autre canton suisse dispensant une formation qui ne peut pas être acquise à Genève, pour autant que le diplôme obtenu soit
-reconnu par l’office fédéral de l’industrie, des arts et métiers et du travail et que les ressources de l’Etat affectées à l’octroi de ses allocations soient subventionnées par la
-Confédération.
-3 Le Conseil d’Etat dresse la liste des formations prises en considération, dispensées par :
-a) les instituts universitaires en relation avec l’université de Genève, visés à l’alinéa 1, lettre b;
-b) les établissements d’enseignement subventionnés par le canton de Genève, visés à l’alinéa 2, lettre a.
-Art. 7 Etudiant
-1 Par étudiant au sens de la présente loi, il faut entendre une personne régulièrement inscrite dans un des établissements d’enseignement énumérés à l’article 6 ou dans une des écoles
-de langue visées à l’article 5, alinéa 1. Il suit régulièrement les cours et les travaux prévus par son programme d’études, en vue d’acquérir une formation ou un perfectionnement au
-sens de l’article 3, 4 ou 5.
-2 Lorsqu’elle est saisie d’une requête motivée, la commission des allocations spéciales peut continuer à reconnaître la qualité d’étudiant à la personne qui participe, durant une année
-au plus, à un échange scolaire organisé par une institution reconnue et effectué avec l’accord de l’établissement d’enseignement qu’il fréquente. Le même traitement peut être accordé
-pour une durée maximale identique à un étudiant qui se consacre à une recherche liée à la rédaction d’un travail de diplôme universitaire sans avoir à poursuivre la fréquentation de
-cours.
-Art. 8 Répondant
-1 Par répondant de l’étudiant mineur, il faut entendre :
-a) les détenteurs de l’autorité parentale ou, à défaut d’un exercice commun de celle-ci, le parent titulaire du droit de garde;
-b) lorsque le droit de garde à été retiré tant au père qu’à la mère, celui des parents qui pourvoit à son entretien de manière prépondérante et durable.
-2 Pour l’étudiant majeur, la qualité de répondant est déterminée par le statut qui était le sien au terme de sa minorité.
+Chapitre I Dispositions générales
+Art. 1 Principe
+1 La présente loi règle l'octroi d'aides financières aux personnes en formation.
+2 Le financement de la formation incombe :
+a) aux parents et aux tiers qui y sont légalement tenus;
+b) aux personnes en formation elles-mêmes.
+3 Les aides financières sont accordées à titre subsidiaire.
+Art. 2 Objectifs
+L'octroi d'aides financières à la formation doit notamment :
+a) encourager et faciliter l'accès à la formation;
+b) permettre le libre choix de la formation et de l'établissement de formation;
+c) encourager la mobilité;
+d) favoriser l'égalité des chances de formation;
+e) soutenir les personnes en formation en les aidant à faire face à leurs besoins.
+Art. 3 Champ d'application
+1 La présente loi s’applique aux personnes en formation au sens de l’article 4, alinéa 3.
+2 Ne peuvent pas bénéficier d’une aide financière les personnes :
+a) qui peuvent prétendre aux mesures relatives au marché du travail en application de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du
+25 juin 1982;
+b) qui bénéficient des prestations de vieillesse de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946;
+c) qui peuvent prétendre à des prestations de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
+d) qui sont elles-mêmes ou leur conjoint ou partenaire enregistré ou leurs répondants au bénéfice d'exemptions fiscales en vertu du droit international public.
+Art. 4 Définitions
+1 Les bourses d'études sont des prestations uniques ou périodiques non remboursables, qui permettent aux bénéficiaires d'entreprendre, de poursuivre ou de terminer une formation.
+2 Les prêts sont des prestations uniques ou périodiques, qui doivent être remboursées à la fin de la formation ou en cas d'interruption ou d'échec de la formation.
+3 Une personne en formation au sens de la présente loi est une personne qui suit une formation reconnue au sens de l’article 11 et est régulièrement inscrite dans un des
+établissements de formation reconnus selon l’article 12. Le statut de personne en formation est également reconnu à la personne qui, dans le cadre de sa formation et avec l’accord de
+l’établissement qu’elle fréquente, participe à un échange scolaire ou académique organisé par un autre établissement de formation reconnu.
+Art. 5 Types d'aides financières
+1 Les aides financières sont accordées sous forme de bourses, de prêts ou de remboursement de taxes.
+2 Demeurent réservés les cas qui, au sens de l'article 26, peuvent donner lieu à une conversion des prêts en bourses d'études.
+Art. 6 Collecte de données personnelles
+1 Le service des bourses et prêts d'études (ci-après : service) est autorisé à consulter les bases de données des établissements de formation, de l'office cantonal de la population et de
+l'administration fiscale cantonale pour disposer des données personnelles nécessaires à l'examen des demandes d'aides financières.
+2 Les personnes chargées du traitement des demandes d'aides financières sont tenues de garder le secret sur les données dont elles ont connaissance. Elles prêtent le serment prévu
+à l’article 11, alinéas 2 et 3, de la loi de procédure fiscale, du 4 octobre 2001.
+3 Les parents et les tiers tenus légalement au financement, qui ignorent que des données les concernant sont collectées, en sont informés par le service au plus tard au moment de la
+collecte des premières données.
+Art. 7 Libre choix de la formation et de l'établissement de formation
+1 Le principe du libre choix de la formation dans le cadre des formations donnant droit aux bourses et prêts d'études est garanti.
+2 Lorsque la filière de formation choisie n'est pas la plus économique, le montant de l’aide financière est calculé sur la base de la formation la moins onéreuse.
+3 Lorsque la formation choisie est dispensée à l’étranger, l’octroi d’une aide financière est subordonné à la condition que la personne en formation remplisse les conditions requises en
+Suisse pour suivre une formation équivalente.
+Art. 8 Collaboration
+Le canton collabore avec les cantons et la Confédération à l'harmonisation des systèmes d'aides à la formation.
+Art. 9 Commission consultative
+Le Conseil d'Etat peut nommer une commission consultative pour analyser la politique d'aides financières à la formation et faire des propositions d'adaptation.
 
-3 La référence au répondant est précisée, pour l’étudiant majeur, dans le titre I de la troisième partie de la loi, selon que l’étudiant est dépendant, indépendant ou marié.
+Chapitre II Conditions d'octroi
+Art. 10 Principe
+Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les conditions du présent chapitre.
+Art. 11 Formations pouvant donner droit à une aide financière
+1 Peuvent donner droit à des bourses :
+a) les classes de préparation aux études du degré secondaire II et du degré tertiaire (y compris les programmes passerelles et les solutions transitoires);
+b) les formations initiales (secondaire II) :
+1° les formations générales menant au certificat de culture générale, à la maturité spécialisée et à la maturité gymnasiale,
+2° les formations professionnelles menant à l'attestation fédérale en 2 ans, au certificat fédéral de capacité, à la maturité professionnelle fédérale;
+c) la formation professionnelle supérieure non universitaire (tertiaire B) :
+1° les formations dispensées par les écoles supérieures menant à un diplôme supérieur reconnu par la Confédération (ES),
+2° les formations préparant aux examens professionnels fédéraux et examens professionnels fédéraux supérieurs;
+d) la formation professionnelle supérieure universitaire (tertiaire A) :
+1° les formations dispensées par les universités et les écoles polytechniques fédérales aboutissant à un baccalauréat,
+2° les formations dispensées par les hautes écoles spécialisées (HES) aboutissant à un baccalauréat;
+e) la reconversion rendue nécessaire par la conjoncture économique ou pour des raisons de santé, pour autant qu'elle ne soit pas financée par une assurance sociale.
+2 Peuvent donner droit à des prêts :
+a) la deuxième formation initiale de niveau secondaire II;
+b) les deuxièmes formations de niveau HES et universitaire aboutissant à un baccalauréat;
+c) les études menant à la maîtrise;
+d) les études pour lesquelles les frais de formation dépassent largement les frais reconnus;
+e) les formations de niveau secondaire II ou tertiaire lorsque la personne en formation n'a pas droit à une bourse.
+3 Ne donnent pas droit aux bourses ou aux prêts :
+a) les formations dispensées dans l’enseignement obligatoire;
+b) la formation continue à des fins professionnelles;
+c) les formations doctorales et les maîtrises universitaires d'études avancées de formation approfondie;
+d) les séjours linguistiques.
+4 Des remboursements de taxes peuvent être accordés à la personne qui suit une formation professionnelle initiale pour des cours en relation directe avec sa formation et pour autant
+que les écoles professionnelles n'organisent pas de cours d'appui ou facultatifs similaires.
 
-2e partie Gratuité de la formation, exonération et remboursement partiel des taxes
-Titre I Définition et conditions générales
-Art. 9 Taxes
-Par taxes, il faut entendre les taxes scolaires, d’immatriculation, d’inscription, d’examens, de laboratoires et des droits de graduation.
-Art. 10 Conditions générales
-Les dispositions de la présente partie s’appliquent :
-a) à l’étudiant genevois, quel que soit le lieu de son domicile ou celui de son répondant;
-b) à l’étudiant confédéré dont le répondant est domicilié ou contribuable dans le canton;
-c) à l’étudiant confédéré ou étranger non domicilié dans le canton, mais dont le canton de domicile accorde la réciprocité aux étudiants domiciliés sur le territoire genevois;
-d) à l’étudiant confédéré de plus de 20 ans, domicilié et contribuable sans interruption sur le territoire genevois depuis 2 ans au moins avant qu’il n’entreprenne la formation pour
-laquelle il demande une aide;
-e) à l’étudiant confédéré domicilié sur le territoire genevois, lorsqu’il est orphelin de père et de mère;
-f) à l’étudiant étranger dont le répondant est domicilié ou contribuable dans le canton;
-g) à l’étudiant étranger qui, après l’âge de 20 ans, a été domicilié et contribuable en Suisse pendant 5 ans dont les deux derniers passés sans interruption dans le canton avant
-qu’il n’entreprenne la formation pour laquelle il demande une aide;
-h) à l’étudiant dont le répondant jouit du statut de frontalier assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente dans le canton;
-i) à l’étudiant qui jouit du statut de frontalier assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente dans le canton, depuis deux ans
-au moins sans interruption;
-j) à l’étudiant dont le répondant, domicilié dans le canton, jouit du statut de réfugié accordé par l’autorité fédérale compétente;
-k) à l’étudiant qui jouit du statut de réfugié après avoir été demandeur d’asile dans le canton et dont le répondant n’est pas domicilié en Suisse;
-l) à l’étudiant qui exerce une fonction permanente au service de la Confédération, à l’Etat de Genève, dans une commune genevoise ou dans une institution genevoise de droit
-public;
-m) à l’étudiant boursier de la Confédération ou assistant à l’université.
+Art. 12 Etablissements de formation reconnus
+1 Sont des établissements de formation reconnus :
+a) les établissements de formation publics en Suisse et à l'étranger;
+b) les entreprises publiques ou privées en Suisse qui sont autorisées à former des apprentis;
+c) les établissements de formation privés sans but lucratif qui offrent des cours dans le cadre de professions ou de formations reconnues au plan fédéral, intercantonal ou
+cantonal, s'ils sont au bénéfice d'une autorisation.
+2 Les établissements de formation ne sont reconnus que s'ils délivrent un diplôme reconnu par le canton ou la Confédération.
+3 Sur proposition du département de l'instruction publique, de la culture et du sport, le Conseil d'Etat peut reconnaître d'autres établissements de formation, pour autant qu'ils puissent
+justifier d'une qualité de formation équivalente.
+Art. 13 Délai pour le dépôt de la demande
+Les demandes de bourses ou de prêts doivent être déposées au plus tard 6 mois après le début de l'année scolaire ou académique. Les aides financières ne sont octroyées que pour
+l'année de formation en cours.
+Art. 14 Durée de l’aide
+1 Les bourses sont octroyées pour la durée minimale de la formation. Lorsque cette durée est de 2 ans ou plus et que la formation n’est pas encore achevée, les bourses peuvent être
+versées pendant 2 semestres supplémentaires.
+2 Lorsque la durée des études dépasse de plus de 2 semestres la durée minimale de formation, des prêts peuvent être octroyés si des circonstances particulières le justifient.
+3 En cas de changement de filière de formation, la nouvelle formation donne aussi droit à l'octroi d'une bourse. Deux changements de filière sont admis. Si un changement de formation
+est dicté par des raisons médicales impératives, le droit à l'aide financière n'est pas diminué par les années de formation inachevées.
+4 La durée des études pouvant donner droit à une aide financière est prolongée proportionnellement lorsque la formation ne peut être suivie qu'à temps partiel pour des raisons
+professionnelles, familiales ou de santé.
+Art. 15 Cercle des bénéficiaires
+1 Ont droit à des aides financières pour autant qu’elles soient domiciliées ou contribuables dans le canton de Genève :
+a) les personnes de nationalité suisse;
+b) les personnes de nationalité suisse ou visées par l’Accord sur la libre circulation des personnes, du 21 juin 1999, et ses protocoles additionnels dont le répondant, frontalier, à
+savoir qui travaille à Genève et rentre quotidiennement à son domicile, est assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente
+dans le canton de Genève;
+c) les personnes de nationalité suisse dont les parents vivent à l'étranger ou qui vivent à l'étranger sans leurs parents, pour des formations dispensées en Suisse, sauf si ces
+personnes y ont par principe droit en leur lieu de domicile étranger;
+d) les personnes de nationalité étrangère bénéficiaires d'un permis d'établissement (permis C) ou ayant leur domicile en Suisse depuis 5 ans et bénéficiant d'un permis de séjour
+(permis B);
+e) les personnes réfugiées ou apatrides reconnues par la Suisse, et les citoyennes et citoyens d'Etats avec lesquels la Suisse a conclu des accords internationaux à ce sujet.
+2 Les personnes séjournant en Suisse à des fins exclusives de formation n'ont pas droit à des aides financières.
+Art. 16 Domicile légal en matière d'aides à la formation
+1 Le domicile légal est déterminé de la manière suivante :
+a) le domicile en matière d'aides à la formation se trouve dans le canton de Genève si les parents de la personne en formation y ont leur domicile légal ou si la dernière autorité
+tutélaire compétente y a son siège; l'alinéa 5 est réservé;
+b) lorsque les parents n'ont pas leur domicile civil dans le même canton, il est retenu le domicile civil de celui des deux parents qui exerce l'autorité parentale, le cas échéant le
+domicile du dernier détenteur de l'autorité parentale et, lorsque celle-ci est exercée conjointement, le domicile du parent qui exerce principalement la garde de la personne en
+formation ou de celui qui l'a exercée en dernier;
+c) si la garde a été retirée aussi bien au père qu'à la mère, il est retenu le domicile de celui des parents qui doit pourvoir à l'entretien de la personne en formation de manière
+prépondérante et durable;
+d) en cas de séparation de fait, le canton de domicile du parent qui, dans les faits, exerce le droit de garde;
+e) en cas de décision judiciaire sur mesures provisoires, protectrices ou pré-protectrices de l'union conjugale, le canton de domicile du parent à qui le droit de garde a été attribué.
+2 Les personnes de nationalité suisse dont les parents vivent à l'étranger ont leur domicile légal dans le canton de Genève si leur lieu d'origine se trouve dans le canton et qu'elles
+suivent une formation en Suisse. Il en va de même pour les orphelines et les orphelins de nationalité suisse et originaires du canton de Genève. En cas de lieux d'origine multiples, le
+dernier acquis est déterminant.
+3 Les ressortissantes et les ressortissants majeurs d'un Etat qui n'est membre ni de l'UE ni de l'AELE, dont les parents vivent à l'étranger ou qui sont orphelines ou orphelins, ont leur
+domicile en matière d'aides à la formation dans le canton de Genève s'ils ont également leur domicile légal dans le canton; l'alinéa 5 est réservé.
+4 Les personnes majeures ayant le statut de réfugié ou d'apatride dont les parents vivent à l'étranger ou qui sont orphelines ont leur domicile en matière d'aides à la formation dans le
+canton de Genève si elles ont été assignées au canton de Genève; l'alinéa 5 est réservé.
+5 Les personnes majeures qui, après avoir terminé une première formation, ont habité le canton de Genève pendant 2 ans sans interruption en y exerçant une activité lucrative leur
+permettant d'être financièrement indépendantes, sans avoir suivi simultanément une formation, se constituent également un domicile légal en matière d'aides à la formation dans le
+canton de Genève. Le fait d'assister des proches vivant dans le même ménage est également considéré comme une activité lucrative.
+6 Une fois acquis, le domicile déterminant reste valable aussi longtemps qu'un nouveau domicile n'est pas constitué.
+Art. 17 Limite d’âge
+Une personne âgée de plus de 35 ans révolus au début de la formation ne peut pas bénéficier d'une bourse ou d'un prêt sauf si :
+a) la formation entreprise sert à l'insertion ou à la réinsertion après une période consacrée à la famille ou après une période consacrée à l'assistance des proches;
+b) de justes motifs liés à la personne en formation entravent considérablement la poursuite de l'activité professionnelle actuelle.
 
-Titre II Exonération et remboursement de taxes pour la formation de base, supérieure ou approfondie, la
-deuxième formation de base, et le perfectionnement professionnel
-Art. 11(5) Principe
-1 Pour bénéficier de la gratuité au sens de la présente loi, l’étudiant doit suivre sa formation dans un établissement public d’enseignement non universitaire situé en Suisse.
-Etablissements non universitaires subventionnés
+Chapitre III Calcul des aides financières
+Art. 18 Principe d'octroi des bourses et des prêts
+1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement
+de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de
+bourses ou de prêts.
+2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005.
+3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en
+formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ciaprès : règlement).
+4 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.
+Art. 19 Principes de calcul des aides financières
+1 Les frais reconnus engendrés par la formation et l'entretien de la personne en formation servent de base de calcul pour les aides financières. Le règlement peut prévoir des
+exceptions, notamment pour la formation professionnelle non universitaire.
+2 Une aide financière est versée s'il existe un découvert entre les frais reconnus engendrés par la formation et l'entretien de la personne en formation et les revenus qui peuvent être
+pris en compte selon l'article 18, alinéas 1 et 2. Le découvert représente la différence négative entre les revenus de la personne en formation et des personnes légalement tenues de
+financer les frais de formation et les coûts d'entretien et de formation de ces mêmes personnes.
+3 Le calcul du découvert est établi à partir du budget des parents ou des personnes légalement tenues au financement de la personne en formation. Ce budget tient compte des
+revenus et des charges minimales pour couvrir les besoins essentiels.
+4 Pour le calcul du budget de la personne en formation, il est pris en compte le revenu réalisé durant la formation après déduction d'une franchise dont le montant est fixé par le
+règlement, la pension alimentaire et les rentes versées par les assurances sociales et la fortune déclarée.
+Art. 20 Frais résultant de l'entretien et de la formation
+1 Sont considérés comme frais résultant de l'entretien :
+a) un montant de base défini par le règlement;
+b) les frais de logement dans les limites des forfaits définis par le règlement;
+c) les primes d'assurance-maladie obligatoire dans les limites des forfaits définis par le règlement;
+d) le supplément d'intégration par personne suivant une formation dans les limites des forfaits définis par le règlement;
+e) les impôts cantonaux tels qu'ils figurent dans les bordereaux établis par l'administration fiscale cantonale;
+f) les frais de déplacement et de repas tels qu'ils sont admis par l'administration fiscale cantonale.
+2 Sont considérés comme frais résultant de la formation les forfaits fixés par le règlement.
+Art. 21 Obligation d'informer
 
-2 A droit au remboursement des taxes jusqu’à concurrence d’un montant global de 3 220 F par an l’étudiant qui suit sa formation dans un établissement non universitaire subventionné
-par le canton.
-Etablissements universitaires suisses
+1 Les personnes en formation, les parents et les tiers légalement tenus au financement de la formation doivent fournir tous les renseignements nécessaires au calcul de l’aide
+financière.
+2 Les bénéficiaires des aides financières sont tenus de communiquer immédiatement toute modification relative aux données personnelles servant de base de calcul.
+Art. 22 Montants des bourses et prêts d'études
+1 Le montant maximum annuel des bourses et/ou prêts d'études s'élève à 12 000 F pour le niveau secondaire II et à 16 000 F pour le niveau tertiaire.
+2 Le maximum annuel prévu à l'alinéa 1 est augmenté de 4 000 F par enfant à charge de la personne en formation.
+3 La bourse n'est pas octroyée lorsqu'elle n'atteint pas 500 F.
+4 La somme totale des prêts ne peut pas dépasser 50 000 F par personne en formation.
+Art. 23 Cas particuliers
+1 Lors de l'octroi des bourses et des prêts d'études, il est tenu compte des particularités que comportent les filières d'études en matière d'organisation dans le temps ou de contenu.
+2 La bourse peut être complétée par un prêt lorsqu'une formation fortement structurée rend plus difficile l'exercice d'une activité professionnelle en parallèle. Il en va de même lorsque
+les frais de formation dépassent largement les frais reconnus.
+3 Des bourses pour des cas de rigueur peuvent être octroyées dans les limites des disponibilités budgétaires.
+Art. 24 Indexation
+Le règlement définit les conditions et modalités de l'indexation des montants des bourses et des prêts, ainsi que des forfaits servant de base de calcul.
 
-3 Pour les enseignements dispensés par les établissements universitaires en Suisse, seul l’étudiant qui jouit du statut d’allocataire au sens de la présente loi bénéficie de la gratuité
-des études.
-Etablissements à l’étranger ou établissements non officiels dans un canton confédéré
+Chapitre IV Remboursement
+Art. 25 Paiement des intérêts et remboursement des prêts
+Le règlement fixe les conditions de paiement des intérêts et les modalités de remboursement des prêts.
+Art. 26 Prêts convertibles
+1 En cas de réussite des études menant à la maîtrise, les prêts sont convertis en bourses d’études non remboursables.
+2 Le règlement peut prévoir d’autres exceptions.
+Art. 27 Aide indûment perçue
+1 La personne en formation qui bénéficie d'une aide financière à laquelle elle n'a pas droit doit la restituer sur la base d'une décision du service.
+2 Les modalités de restitution tiennent compte des circonstances de chaque cas, notamment de la situation financière et de la bonne foi de la personne qui a reçu l'aide financière. Elles
+sont définies dans le règlement.
+3 Les erreurs de calcul ou de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d'office, être corrigées dans le délai d'un an qui suit la
+notification par l'autorité qui les a commises.
+4 L'obligation de restituer s'éteint à l'expiration du délai d'une année à compter du jour où le service a connaissance des faits qui justifient la restitution. Dans tous les cas, elle s'éteint 5
+ans après l'octroi de l'aide.
 
-4 A droit au remboursement annuel des taxes jusqu’à concurrence d’un montant global correspondant à une allocation de base complète l’étudiant qui suit sa formation dans un
-établissement d’enseignement à l’étranger, au sens de l’article 6, alinéa 1, lettre c ou d, ou dans un canton confédéré, au sens de l’article 6, alinéa 2, lettre b, pour autant :
-a) qu’il ait le statut d’allocataire au sens de la présente loi;
-b) que, sans être allocataire, le revenu déterminant du groupe familial du répondant ne dépasse pas la limite fixée pour l’octroi d’une allocation complète augmentée de la somme
-de base prévue à l’article 18, alinéa 1.
-Modalité de remboursement
+Chapitre V Voies de recours et sanctions pénales
+Art. 28 Voies de droit
+1 Les décisions prises en application de la présente loi peuvent faire l’objet d’une réclamation écrite auprès du service, avec indication du motif et, s'il y a lieu, dépôt des pièces
+justificatives, dans un délai de 30 jours à compter de la notification.
+2 Le service statue sur la réclamation dans les 30 jours dès son dépôt.
+3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours, dès sa notification.
+Art. 29 Sanctions pénales
+1 A moins d'encourir une peine plus sévère en vertu du code pénal suisse, sera puni d’une amende pouvant s’élever jusqu’à 10 000 F celui qui :
+a) étant astreint à donner des renseignements, en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
+b) par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, une prestation indue.
+2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
 
-5 Le service des allocations d’études et d’apprentissage (21) effectue le remboursement des taxes sur présentation des pièces justificatives.
-Art. 12 Limites
-1 Pour les enseignements de formation continue au sens de l’article 2 de la loi sur l’université, du 13 juin 2008, ainsi que pour les formations et perfectionnements professionnels
-énumérés dans le règlement, seul l’étudiant qui jouit du statut d’allocataire bénéficie de la gratuité des études. (19)
-2 Le règlement fixe les conditions et modalités d’exonération et de remboursement partiels de taxes s’appliquant à l’étudiant qui n’a pas le statut d’allocataire.
-
-Titre III Exonération et remboursement de taxes pour le perfectionnement linguistique
-Art. 13 Perfectionnement linguistique
-1 L’étudiant a droit au remboursement des taxes jusqu’à concurrence d’un montant global de 3 220 F (3) pour la période complète de formation, pour autant :
-a) qu’il ait le statut d’allocataire;
-b) que, s’il n’est pas allocataire, le revenu déterminant du groupe familial de son répondant ne dépasse pas le double de la limite fixée pour l’octroi d’une allocation complète.
-2 Le service des allocations d’études et d’apprentissage (21) effectue le remboursement des taxes sur présentation des pièces justificatives.
-
-3e partie Allocations et prêts
-Titre I Conditions d’octroi des allocations et des prêts
-Chapitre I Conditions générales
-Art. 14 Bénéficiaires
-Les dispositions de la présente partie s’appliquent :
-a) aux étudiants qui répondent aux exigences de l’article 10, lettres a, e, j et k;
-b) à l’étudiant confédéré dont le répondant est domicilié et contribuable dans le canton;
-c) à l’étudiant confédéré de plus de 20 ans, domicilié et contribuable sans interruption sur le territoire genevois depuis 2 ans au moins avant qu’il n’entreprenne la formation pour
-laquelle il demande une aide, pour autant qu’il réponde aux exigences de l’article 19, alinéa 1;
-d) à l’étudiant étranger dont le répondant est domicilié et contribuable en Suisse depuis 5 ans dont les 2 derniers passés sans interruption dans le canton;
-e) à l’étudiant étranger qui, après l’âge de 20 ans, a été domicilié et contribuable en Suisse pendant 5 ans, dont les 2 derniers passés sans interruption dans le canton avant qu’il
-n’entreprenne la formation pour laquelle il demande une aide, pour autant qu’il réponde aux exigences de l’article 19, alinéa 1.
-Art. 15 Référence au revenu du groupe familial et au revenu propre
-Le droit à l’allocation est déterminé :
-a) pour l’étudiant célibataire qui n’est pas indépendant au sens de l’article 19, par le revenu du groupe familial du répondant;
-b) pour l’étudiant indépendant, par le revenu propre et, dans les limites de l’article 22, par le revenu du groupe familial de celui qui était son répondant au terme de sa minorité;
-c) pour l’étudiant marié ou lié par un partenariat enregistré, par le revenu du couple et, dans les limites de l’article 25, par le revenu du groupe familial de celui qui était son
-répondant au terme de sa minorité. Sont réservés les cas particuliers mentionnés à l’article 26. (17)
-
-Chapitre II Conditions particulières relatives à l’étudiant dépendant
-Art. 16 Etudiant dépendant
-1 Le calcul de l’allocation de l’étudiant dépendant est fondé sur le revenu déterminant du groupe familial auquel il appartient.
-Groupe familial
-
-2 Le groupe familial est composé :
-a) du répondant et de son conjoint dans la mesure où il n’y a pas de séparation de corps;
-b) du répondantetdeson partenaire enregistré; (17)
-c) des enfants mineurs et majeurs, apprentis ou étudiants, à l’exclusion de ceux qui sont mariés, liés par un partenariat enregistré, ou considérés comme indépendants en vertu
-de la présente loi ou de la loi sur la formation professionnelle, du 15 juin 2007;(17)
-d) des autres enfants de moins de 20 ans non salariés; (17)
-e) des enfants de moins de 20 ans salariés qui n’ont pas un domicile séparé. (17)
-
-Art. 17 Revenu déterminant du groupe familial
-Le revenu déterminant du groupe familial se compose de la somme :
-a) des revenus bruts du répondant et de son conjoint ou de son partenaire enregistré, après déduction du total des allocations familiales reçues jusqu’à concurrence du montant
-fixé par la législation genevoise sur les allocations familiales;(17)
-b) du total des revenus bruts des enfants de moins de 20 ans qui font ménage commun, des apprentis et étudiants, après déduction d’une franchise égale à autant de fois 7 460 F
-que la famille compte d’enfants âgés de plus de 15 ans mais de moins de 20 ans, d’apprentis et d’étudiants, qui font ménage commun;(7)
-c) du quinzième de la fortune nette totale de l’ensemble des personnes appartenant au groupe familial, après déduction d’une franchise de 30 000 F par personne.
-Art. 18 Limite du revenu déterminant du groupe familial
-Etudiant de moins de 20 ans suivant un 1 er cycle de formation (7)
-1 Lors de la détermination du droit à une allocation complète d’un étudiant de moins de 20 ans qui suit un premier cycle de formation postobligatoire, la limite du revenu déterminant de
-son groupe familial se compose d’une somme de 36 710 F(3) augmentée de 7 460 F (3) par membre du groupe familial.
-Etudiant de plus de 20 ans suivant un 2 e cycle de formation (7)
-2 Dans le cas d’un étudiant de plus de 20 ans ou d’un étudiant qui suit un second cycle de formation postobligatoire, de niveau secondaire ou universitaire, la limite du revenu
-déterminant défini à l’alinéa 1 est augmentée :
-a) de 5 160 F (3) lorsqu’il poursuit ses études à Genève, ou lorsqu’il poursuit ses études hors de Genève alors qu’il existe un établissement dispensant une formation équivalente
-dans le canton;
-b) de 10 320 F(3) lorsqu’il poursuit ses études hors de Genève parce qu’il n’existe pas d’établissement dispensant une formation équivalente dans le canton. Il en va de même
-d’un étudiant qui suit un perfectionnement linguistique.
-3 La limite du revenu déterminant du groupe familial défini selon les alinéas 1 et 2 est augmentée de 5 160 F par membre du groupe familial, lorsque :
-a) les parents ou le répondant et son conjoint ne font pas ménage commun et qu’ils sont au bénéfice d’une décision judiciaire ordonnant des mesures protectrices de l’union
-conjugale, ou des mesures provisoires ou préprovisoires dans le cadre d’une procédure de divorce ou de séparation de corps;
-b) le répondant et son partenaire enregistré ne font pas ménage commun et qu’ils sont au bénéfice d’une décision judiciaire réglant les effets de la suspension de la vie
-commune. (17)
-
-Chapitre III Conditions particulières relatives à l’étudiant indépendant
-Art. 19 Indépendance économique
-1 Est considéré comme économiquement indépendant, l’étudiant célibataire, réunissant les cinq conditions cumulatives suivantes, qui :
-a) grâce à une activité rémunérée exercée sans interruption et au moins à mi-temps, a subvenu seul à son entretien pendant 2 ans, avant qu’il n’entreprenne la formation pour
-laquelle il demande une aide, et ceci sans qu’il ait été en formation pendant cette période. Cette dernière condition n’est pas applicable aux étudiants qui ont obtenu un certificat
-de maturité au collège pour adultes, un diplôme à l’école technique supérieure du soir ou à l’école de culture générale pour adultes, ainsi qu’à d’autres cas prévus par le
-règlement;
-b) immédiatement avant qu’il n’entreprenne la formation pour laquelle il demande une aide, a déposé auprès de l’administration genevoise des contributions publiques deux
-déclarations fiscales consécutives faisant état d’un revenu annuel brut minimum :
-1° de 17 200 F(3) chacune, lorsqu’il entreprend sa formation avant l’âge de 25 ans révolus,
-2° de 20 650 F(3) chacune, lorsqu’il entreprend sa formation après l’âge de 25 ans révolus;
-Pour les étudiants qui ont obtenu un certificat de maturité au collège pour adultes ou un diplôme à l’école technique supérieure du soir ou à l’école de culture générale pour
-adultes, les montants de 17 200 F(3) et 20 650 F(3) sont remplacés par un montant de 13 760 F; (3)
-c) occupe un logement indépendant de celui de son répondant ou – à défaut – lui verse une contribution régulière pour le paiement du loyer, laquelle figure dans la déclaration
-fiscale du répondant;
-d) pendant la formation, exerce, en principe, une activité rémunérée;
-e) n’est pas reconnu comme charge dans la déclaration fiscale d’un tiers.
-2 Un arrêt d’activité rémunérée de moins de 4 mois ne constitue pas une interruption au sens de l’alinéa 1, lettre a, du présent article. Le règlement fixe les autres situations dans
-lesquelles l’activité n’est pas réputée interrompue, telles que les périodes de maternité, de service militaire, de maladie, de chômage.
-3 Est également considéré comme économiquement indépendant :
-a) l’orphelin de père et de mère;
-b) l’étudiant majeur pour lequel le service de protection des mineurs (16) ou le service des tutelles d’adultes (16) apporte la preuve du défaut de groupe familial, au sens social et
-économique du terme, état découlant d’une rupture totale et durable des rapports avec ses parents ou son répondant intervenue avant la majorité;
-c) l’étudiant qui s’est vu octroyer le statut de réfugié par l’autorité fédérale compétente après avoir été demandeur d’asile dans le canton, et dont le répondant n’est pas domicilié
-en Suisse;
-d) l’étudiant veuf, divorcé ou séparé de corps, ou dont le partenariat enregistré a été dissous. (17)
-Art. 20 Revenu propre déterminant
-1 Le calcul de l’allocation pour l’étudiant indépendant est fondé sur le revenu propre déterminant.
-2 Le revenu propre déterminant est constitué du revenu annuel brut de l’étudiant qui est réalisé pendant la période de formation. A ce dernier s’ajoute la fortune nette après déduction
-sur cette fortune d’une franchise de 15 000 F par année prévisible de formation. Ces années sont limitées au temps minimum d’études pour le programme de formation suivi. Une
-franchise supplémentaire de 30 000 F par enfant à charge est déduite de cette fortune.
-3 L’activité exercée durant la formation en faveur des enfants et du foyer est assimilée à une activité professionnelle rémunérée.
-Art. 21 Limite du revenu propre déterminant
-1 La limite du revenu propre déterminant pour l’octroi d’une allocation complète est fixée :
-a) à 14 910 F(3) pour l’étudiant célibataire visé à l’article 19, alinéa 3, lettres a, b et c;
-b) à 14 910 F(3) pour l’étudiant célibataire qui entreprend une formation de base, supérieure ou approfondie, une deuxième formation de base ou un perfectionnement linguistique,
-avant l’âge de 25 ans révolus, pour autant qu’il apporte la preuve de son indépendance économique au sens de l’article 19, alinéas 1 et 2;
-c) à 20 760 F(3) pour l’étudiant célibataire qui entreprend une formation ou un perfectionnement après l’âge de 25 ans révolus, pour autant qu’il apporte la preuve de son
-indépendance économique au sens de l’article 19, alinéas 1 et 2;
-d) à 20 760 F(3) pour l’étudiant célibataire qui détient l’autorité parentale sur un ou plusieurs enfants, pour l’étudiant veuf, divorcé ou séparé de corps, ou pour l’étudiant qui peut
-faire état d’une décision judiciaire exécutoire au sens de l’article 26.
-Charge d’enfant
-
-2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (23), la limite du revenu propre déterminant
-est augmentée de 7 460 F par enfant. Cette somme est répartie entre les deux parents lorsque la situation de l’un et de l’autre est régie par le présent article.(11)
-Art. 22 Référence au revenu déterminant du groupe familial
-1 Lorsque le revenu déterminant du groupe familial de son répondant dépasse le double de la limite établie, selon l’article 18, pour l’octroi d’une allocation complète, l’allocation d’un
-étudiant visé à l’article 19, alinéa 3, lettre b, ou à l’article 21, alinéa 1, lettre b, est supprimée. Elle peut être remplacée par un prêt du même montant.
-2 Lorsque le revenu déterminant du groupe familial d’un étudiant visé à l’article 21, alinéa 1, lettres c et d, dépasse le triple de la limite, établie selon l’article 18, pour l’octroi d’une
-allocation complète à un étudiant dépendant, l’allocation pour l’étudiant visé à l’article 21 est supprimée. Elle peut être remplacée par un prêt de même montant.
-
-Chapitre IV Conditions particulières relatives à l’étudiant marié ou lié par un partenariat enregistré(17)
-Art. 23(17) Revenu déterminant du couple
-1 Le calcul de l’allocation de l’étudiant est fondé sur le revenu déterminant du couple marié ou lié par un partenariat enregistré.
-2 Par revenu déterminant du couple marié ou lié par un partenariat enregistré, il faut entendre le revenu annuel brut, auquel s’ajoute la fortune nette après déduction d’une franchise de
-30 000 F par année prévisible de formation. Le nombre des années prises en compte correspond au temps minimal requis pour l’accomplissement du programme de la formation
-considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(23), donne droit à une franchise supplémentaire de 30 000 F à
-déduire de la fortune.
-Art. 24(17) Limite du revenu déterminant
-1 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple d’étudiants mariés ou liés par un partenariat enregistré est fixée à 20 760 F, montant augmenté de
-7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(23).
-2 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple marié ou lié par un partenariat enregistré, dont un seul conjoint ou partenaire enregistré est
-étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(23).
-
-Art. 25 Référence au revenu déterminant du groupe familial
-1 Le droit à toute allocation cesse lorsque le revenu déterminant du groupe familial du répondant d’un étudiant marié ou lié par un partenariat enregistré dépasse le triple de la limite
-établie, selon l’article 18, pour l’octroi d’une allocation complète à un étudiant dépendant.(17)
-2 Le cas échéant, l’allocation que l’étudiant pourrait obtenir en application de l’article 24 est remplacée par un prêt de même montant.
-Art. 26 Décision judiciaire
-Lorsque l’étudiant peut faire état d’une décision judiciaire exécutoire ordonnant des mesures protectrices de l’union conjugale ou des mesures provisoires ou préprovisoires dans le
-cadre d’une procédure de divorce ou de séparation de corps, l’allocation est calculée d’après son revenu propre selon les dispositions des articles 20 et 21, alinéa 1, lettre d.
-
-Chapitre V Conditions particulières relatives aux allocations spéciales et aux prêts
-Art. 27 Allocation spéciale ou prêt se substituant à une allocation
-1 Une demande motivée en vue de l’octroi d’une allocation spéciale ou, en lieu et place, d’un prêt peut être présentée par l’étudiant :
-a) qui ne poursuit pas normalement sa formation selon les conditions fixées par le règlement;
-b) qui suit un enseignement menant à un certificat de maturité reconnu par l’autorité fédérale, dispensé par un établissement privé, non subventionné et situé dans le canton.
-L’octroi d’une aide implique également le remboursement des taxes scolaires jusqu’à concurrence d’un montant correspondant à une allocation complète;
-c) qui est taxé d’office ou dont le répondant est taxé d’office, dès que la situation financière réelle a pu être déterminée par l’administration fiscale cantonale;
-d) qui entreprend une deuxième formation de base au sens de l’article 3, lettre b;
-e) qui entreprend un perfectionnement professionnel ou linguistique sans remplir les conditions fixées à l’article 4, alinéa 1, mais justifiant d’une expérience professionnelle ou
-personnelle jugée équivalente;
-f) qui suit, en cours d’emploi, un programme de formation à temps partiel et qui interrompt son activité rétribuée soit temporairement, soit en fin de formation;
-g) qui est candidat au doctorat, s’il interrompt temporairement son activité rémunérée de recherche ou d’enseignement, ou une autre activité professionnelle pour se consacrer à
-ses travaux de préparation de thèse ou lorsqu’il achève ses études. Une aide ne peut être accordée que pendant 5 semestres.
-2 Dans la mesure où les limites des revenus déterminant l’octroi d’une allocation ne sont pas dépassées, la requête est transmise pour décision à la commission instituée par l’article
-41, alinéa 1.
-3 Le règlement fixe les conditions dans lesquelles la commission peut renoncer au remboursement, total ou partiel, d’un prêt accordé en application de l’alinéa 1.
-Art. 28 Octroi conditionnel ou refus d’allocations spéciales et de prêts
-L’octroi d’une allocation spéciale ou d’un prêt peut être subordonné à des conditions, différé, ou refusé en tout ou partie, à l’étudiant :
-a) qui entreprend une nouvelle formation, et dont la requête est jugée excessive, vu notamment l’ampleur de l’aide financière dont il a antérieurement bénéficié en application de
-la présente loi ou de la loi sur la formation professionnelle ;
-b) qui n’a pas achevé normalement sa formation antérieure ou qui a commencé plusieurs formations sans les terminer;
-c) qui aurait pu se constituer une épargne pour financer en tout ou en partie la nouvelle formation entreprise;
-d) qui, en raison de son âge, ne peut très probablement pas exercer l’activité à laquelle prépare habituellement la formation entreprise. La demande est refusée lorsque l’étudiant
-ne peut exercer cette activité pendant un laps de temps correspondant au moins à deux fois la durée prévisible de formation, avant ses 65 ans révolus.
-Art. 29 Allocation majorée ou prêt complémentaire pour charges de famille
-1 Lorsqu’ils ont une ou plusieurs charges de famille, l’allocataire marié ou lié par un partenariat enregistré et l’allocataire indépendant qui remplit les conditions posées à l’article 21,
-alinéa 1, lettre d, peuvent présenter une demande motivée en vue d’une majoration ou en vue d’un prêt complémentaire à leur allocation. Ces prestations supplémentaires peuvent être
-accordées si les ressources indispensables à l’entretien de leurs enfants ou de tierces personnes à leur charge, au sens de la loi sur l’imposition des personnes physiques, du 27
-septembre 2009(23), sont insuffisantes en raison de circonstances indépendantes de leur volonté. (17)
-2 La majoration de l’allocation et le prêt complémentaire s’élèvent chacun à 50% du montant de l’allocation entière. Ces deux prestations peuvent être cumulées.
-Art. 30 Prêt convertible en allocation
-Lorsque des examens de passage sont prévus au terme d’une période préparatoire, pour les types d’enseignement fixés dans le règlement, seuls des prêts sont accordés. Ils sont
-convertibles en allocations en cas de réussite de ces examens.
-Art. 31 Prêts spéciaux
-L’étudiant majeur qui répond aux conditions posées à l’article 14, sans toutefois remplir toutes les autres conditions fixées par la loi, peut présenter à la commission instituée par l’article
-41, alinéa 1, une requête motivée en vue d’obtenir un prêt ou un prêt complémentaire à une allocation réduite.
-
-Titre II Montants des allocations
-Chapitre I Allocations complètes pour formation de base, supérieure ou approfondie et pour deuxième
-formation de base
-Art. 32 Etudiant de moins de 20 ans (7)
-1 er cycle de formation
-1 L’étudiant de moins de 20 ans a droit à une allocation de 4 120 F (2) par an, pour le premier degré de la division postobligatoire de l’enseignement secondaire. Cette allocation est
-augmentée de 820 F(2) par degré, jusqu’à concurrence de 6 580 F. (2)
-2 e cycle de formation
-2 Elle est de 9 880 F(2) pour la 1 re année d’un second cycle de formation postobligatoire, de niveau secondaire ou universitaire, et de 10 700 F (2) au plus pour les années
-subséquentes.
-Etudiant de plus de 20 ans(7)
-
-3 L’étudiant de plus de 20 ans a droit à une allocation de 10 700 F (2) par an.
-
-Chapitre II Allocations complètes pour le perfectionnement professionnel et linguistique
-Art. 33 Perfectionnement professionnel
-1 Le perfectionnement professionnel ne peut donner droit à une allocation que si l’étudiant, quel que soit son état civil, remplit les conditions posées par les articles 4 et 19, alinéas 1 et
-2. L’activité exercée en faveur des enfants et du foyer étant assimilée à une activité rémunérée.
-2 Cette allocation s’élève à 10 700 F (2) par an.
-Perfectionnement linguistique
-
-3 Pour l’étudiant qui entreprend un perfectionnement linguistique au sens de l’article 5, l’allocation s’élève à 1 480 F (2) par mois de formation.
-
-Chapitre III Allocations réduites ou augmentées
-Art. 34 Allocation réduite
-1 La réduction opérée sur l’allocation complète correspond :
-a) pour l’étudiant dépendant, à 60% de la part du revenu du groupe familial qui dépasse la limite fixée à l’article 18;
-b) pour l’étudiant indépendant, à 60% de la part de son revenu propre qui dépasse la limite fixée par l’article 21;
-c) pour le couple d’étudiants mariés ou liés par un partenariat enregistré, à 30% de la part de son revenu qui dépasse la limite fixée par l’article 24, alinéa 1; (17)
-d) pour le couple marié ou lié par un partenariat enregistré dont un seul conjoint est étudiant, à 60% de la part de son revenu qui dépasse la limite fixée par l’article 24,
-alinéa 2. (17)
-2 Toute allocation est supprimée lorsqu’elle n’atteint pas 500 F.
-Art. 35 Allocation augmentée
-1 L’étudiant qui poursuit ses études à Genève mais qui ne vit pas chez son répondant reçoit l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris effectivement
-un logement séparé.
-2 L’étudiant qui poursuit sa formation dans un établissement en Suisse ou le cas échéant à l’étranger, parce qu’il n’existe pas d’établissement dispensant une formation équivalente à
-Genève, reçoit l’allocation à laquelle il a droit, augmentée de 20% s’il vit chez son répondant, ou de 30% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
-3 L’étudiant qui poursuit en tout ou partie sa formation dans un établissement en Suisse, alors qu’il existe un établissement dispensant une formation équivalente à Genève, reçoit
-l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
-4 L’étudiant de moins de 25 ans révolus, orphelin de père et de mère, reçoit l’allocation à laquelle il a droit, augmentée de 30%. L’étudiant qui remplit les conditions de l’article 19, alinéa
-3, lettre b ou c, peut être assimilé à un orphelin de père et de mère.
-
-5 L’étudiant célibataire dépendant a droit à une allocation augmentée de 20% lorsque le revenu déterminant du groupe familial de son répondant n’atteint pas 85% de la limite fixée à
-l’article 18.
-6 Les dispositions ci-dessus ne sont pas cumulatives.
-
-Chapitre IV(6) Allocations pour frais de matériel(20)
-Art. 36(6) Allocation pour frais de matériel
-Tout allocataire a droit à une allocation annuelle pour frais de matériel fixée à 440 F pour des études au niveau de l’enseignement secondaire et à 710 F pour des études au niveau de
-l’enseignement universitaire.
-Art. 36A(20)
-
-Titre III Montants des prêts
-Art. 37 Montants
-La somme totale prêtée à l’étudiant par année scolaire ou universitaire ne peut pas dépasser le montant maximal d’une allocation complète.
-
-Titre IV Modalités d’octroi des allocations et des prêts
-Chapitre I Examen d’office
-Art. 38 Allocation automatique
-1 A droit automatiquement à une allocation, l’étudiant qui poursuit sa formation à Genève pour autant :
-a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant définie à l’article 18, alinéa 1 ou 2;
-b) qu’il poursuive normalement sa formation dans les conditions fixées par le règlement.
-2 Les modalités d’application de cette procédure d’office sont fixées par le règlement. Cette procédure peut s’étendre à d’autres catégories d’étudiants.
-Allocation sur demande
-
-3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations
-d’études et d’apprentissage(21).
-
-Chapitre II Examen par la commission des allocations spéciales
-Art. 39 Examen des demandes
-La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le
-demandeur, par le service des allocations d’études et d’apprentissage(21) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que
-l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se
-satisfaire de déclarations faites sous serment et sur l’honneur.
-
-4e partie Organes d’exécution
-Titre I Service des allocations d’études et d’apprentissage(21)
-Art. 40 Compétences
-1 Le service des allocations d’études et d’apprentissage (21) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1.
-2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
-
-Titre II Commission des allocations spéciales
-Art. 41 Compétences et nomination
-1 Il est institué une commission des allocations spéciales, chargée de statuer sur les demandes présentées en application des articles 5, alinéa 3, 7, alinéa 2, 27, 28, 29, 30, 31 et 49.
-2 La commission est divisée en 3 sous-commissions selon les filières de formation.
-3 Le Conseil d’Etat nomme les membres de la commission ainsi qu’un suppléant pour chacun d’eux et veille à une représentation masculine et féminine équitable.
-Art. 42 Composition
-1 Participent à chacune des 3 sous-commissions :
-a) 1 représentant juriste du département de l’instruction publique, de la culture et du sport (24);
-b) 1 représentant de l’administration fiscale cantonale;
-c) 1 représentant des associations professionnelles d’employeurs;
-d) 1 représentant des associations professionnelles de travailleurs;
-e) 2 personnes émanant des milieux de la formation continue, choisies, le cas échéant, parmi les représentants des employeurs et des travailleurs.
-Première sous-commission
-
-2 Outre les membres énumérés à l’alinéa 1, font partie de la première sous-commission :
-a) 1 représentant du rectorat de l’université;
-b) 2 professeurs ou conseillers aux études de l’université;
-c) 1 représentant de la direction de l’école supérieure des arts visuels;
-d) 1 assistant social;
-e) 1 représentant des étudiants.
-Deuxième sous-commission
-
-3 Outre les membres énumérés à l’alinéa 1, font partie de la deuxième sous-commission :
-a) 3 directeurs ou doyens d’établissements de la division postobligatoire de l’enseignement secondaire;
-b) 1 assistant social.
-Troisième sous-commission
-
-4 Outre les membres énumérés à l’alinéa 1, font partie de la troisième sous-commission :
-a) 1 représentant de l’Institut d’études sociales;
-b) 1 représentant de la direction du conservatoire de musique ou de l’Institut Jaques-Dalcroze;
-c) 1 représentant du centre d’enseignement des professions de la santé et de la petite enfance, ou de l’école de soins infirmiers « Le Bon Secours »;
-d) 1 assistant social;
-e) 1 représentant des étudiants.
-Art. 43 Présidence
-1 Le chef du département de l’instruction publique, de la culture et du sport (24) nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres
-de la commission.
-2 Les 3 présidents veillent à la cohérence de la pratique suivie par la commission.
-Art. 44(10)
-
-5e partie Dispositions diverses et finales
-Titre I Dispositions diverses
-Art. 45 Analyse, évaluation, rapport
-L’application de la présente loi doit faire l’objet d’une évaluation périodique fondée sur une analyse de ses effets sociaux et économiques et de ses incidences financières sous forme
-d’un rapport du Conseil d’Etat au Grand Conseil.
-Art. 46 Indexation
-
-1 A l’exclusion des montants mentionnés aux articles 17, lettre c, 20, alinéa 2, 23, alinéa 2, 34, alinéa 2, et 50, alinéa 1, les montants en francs énoncés dans la présente loi sont
-indexés sur l’indice genevois des prix à la consommation calculé au 1er mai, lorsque l’indice a varié de plus de 1,5%. L’indexation prend effet au 1 er septembre. Les montants des
-allocations sont arrondis à la dizaine inférieure ou supérieure la plus proche.
-2 En dérogation à l'alinéa 1 et en rattrapage partiel de l'indexation pour la période du 1 er septembre 1993 au 31 août 2002, les montants en franc énoncés dans la présente loi sont
-indexés de 4,3%, à l'exclusion des montants mentionnés aux articles 17, lettre c, 20, alinéa 2, 23, alinéa 2, 34, alinéa 2, et 50, alinéa 1. L'indexation prend effet au 1 er septembre 2002.
-Les montants des allocations sont arrondis à la dizaine inférieure ou supérieure la plus proche.(13)
-Art. 47 Prescription
-Tout droit à la réclamation d’une allocation ou d’un remboursement de taxes se prescrit par un an à compter de la fin de la période scolaire ou universitaire pour laquelle la prestation
-est réclamée.
-Art. 48 Changement de situation
-L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un remboursement de taxes, ou leurs représentants légaux :
-a) doivent déclarer au service des allocations d’études et d’apprentissage (21) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont
-accordées;
-b) doivent déclarer au service des allocations d’études et d’apprentissage (21) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
-Art. 49 Aide indûment reçue
-1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations
-spéciales, de les restituer totalement ou partiellement.
-2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a
-reçu l’aide financière.
-3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (21) a eu connaissance des faits qui
-justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
-Art. 50 Sanctions pénales
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins
-d'encourir une peine plus sévère en vertu du code pénal suisse.(15)
-2 Le département de l'instruction publique, de la culture et du sport (24) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
-3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (22)
-Art. 51 Secret fiscal
-Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (21) sont tenus au secret de fonction. Ils
-prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
-
-Titre II Dispositions finales et transitoires
-Art. 52 Règlement
-Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
-Art. 53 Clause abrogatoire
-La loi sur l’encouragement aux études, du 25 mai 1973, est abrogée.
-Art. 54(1) Entrée en vigueur
-La présente loi entre en vigueur le 1 er septembre 1991.
-Art. 55(1) Dispositions transitoires
-Les montants en francs énoncés dans la présente loi sont indexés au 1 er mai 1990, selon les conditions et modalités prévues à l’article 46 de la présente loi. Les montants ainsi
-indexés le seront une nouvelle fois au 1er mai 1991 pour prendre effet au 1 er septembre 1991.
+Chapitre VI Dispositions finales et transitoires
+Art. 30 Règlement
+Le Conseil d'Etat édicte le règlement d'application de la présente loi et règle en particulier les points suivants :
+a) les modalités d'octroi des subsides;
+b) la description des formations reconnues;
+c) les critères de reconnaissance des diplômes et des établissements de formation;
+d) la procédure de demande;
+e) les montants reconnus pour les frais de formation et d'entretien;
+f) les cas de rigueur;
+g) le calcul des bourses ou des prêts, ainsi que les modalités de restitution;
+h) les conditions de remboursement des prêts et de paiements des intérêts.
+Art. 31 Clause abrogatoire
+La loi sur l’encouragement aux études, du 4 octobre 1989, est abrogée.
+Art. 32 Entrée en vigueur
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+Art. 33 Dispositions transitoires
+1 Les aides financières accordées sous l’ancien droit restent valables jusqu’à l’achèvement ordinaire de la formation. Le calcul et le versement des aides se font conformément au
+nouveau droit.
+2 Le droit applicable au remboursement des aides à la formation est celui qui est applicable à la date de l'octroi de l'aide, à moins que l'application du nouveau droit soit plus
+avantageuse pour la personne concernée.
+3 Les demandes et les recours en suspens sont traités conformément au nouveau droit, sauf si l'ancien droit est plus favorable.
 
 RSG
 
 Intitulé
 
-Date
-Entrée en
-d'adoption vigueur
-
 C 1 20
 
-L sur l’encouragement aux études
+L sur les bourses et prêts d’études
 
-04.10.1989 01.09.1991
+Modification : néant
 
-1. n.t. : 54-55
-2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE)
-3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE)
-4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997
-5. n.t. : 11
-6. n. : 36A;
-n.t. : chap. IV du titre II de la troisième partie, 36
-7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note)
-8. a. : 46/2
-9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b
-10. a. : titre III de la 4 e partie, 44
+Date d'adoption
+17.12.2009
 
-07.06.1990 11.08.1990
-10.06.1991 01.09.1991
-02.09.1992 01.09.1992
-17.12.1993 01.09.1993
-15.12.1994 01.09.1995
-01.03.1996 01.01.1997
-
-11. n.t. : 21/2, 23/2, 24/1-2, 29/1
-12. n.t. : 36A/3b; a. : 36A/3c
-13. n. : 46/2
-14. n.t. : 4/1b, 6/1b
-15. n.: 50/3; n.t. : 50/1-2
-16. n.t. : rectification selon 7C/1, B 2 05 (19/3b)
-17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b;
-
-22.09.2000 01.01.2001
-21.09.2001 01.01.2002
-28.06.2002 01.09.2002
-11.06.2004 24.08.2004
-17.11.2006 27.01.2007
-20.02.2007 20.02.2007
-24.01.2008 01.07.2008
-
-n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d;
-a. : 24 (sous-note)
-18. n.t. : 6/1b
-19. n.t. : 12/1
-20. n.t. : chap. IV du titre II de la 3 e partie;
-
-22.05.2008 01.01.2009
-13.06.2008 17.03.2009
-19.09.2008 01.01.2009
-
-Modifications :
-
-26.04.1996 01.01.1996
-—
-31.08.1997
-19.03.1998 16.05.1998
-11.06.1999 01.01.2000
-
-a. : 36A
-21. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
-22. n.t. : 50/3
-23. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à
-froid), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 21/2, 23/2, 24, 29/1
-24. n.t. : rectification selon 7C/1, B 2 05 (42/1a, 43/1, 50/2)
-
-11.11.2008 11.11.2008
-27.08.2009 01.01.2011
-27.09.2009 01.01.2010
-18.05.2010 18.05.2010
+Entrée en vigueur
+01.06.2012
