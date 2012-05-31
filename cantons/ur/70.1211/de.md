@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1211"
 title: "REGLEMENT über das Messwesen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/86436/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/86438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17580"
 format: "pdf"
 ---
@@ -12,82 +12,77 @@ format: "pdf"
 70.1211
 REGLEMENT
 über das Messwesen
-(vom 4. Mai 19921; Stand am 1. Januar 2007)
+(vom 8. Mai 2012 1 ; Stand am 1. Juni 2012)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 13 und 14 des Bundesgesetzes vom 9. Juni 1977 über
-das Messwesen2, Artikel 33 der Verordnung vom 15. Juli 1970 über verbindliche Angaben in Handel und Verkehr mit messbaren Gütern3 und die Verordnung vom 25. Juni 1980 über Aufgaben und Befugnisse der Kantone im
-Messwesen4 sowie Artikel 94 Absatz 1 der Kantonsverfassung5,
+das Messwesen 2 , die Messmittelverordnung vom 15. Februar 2006 3 , die
+Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen
+vom 15. Februar 2006 4 , der Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 2005 (Eichgebührenverordnung) 5
+sowie Artikel 94 Absatz 1 der Kantonsverfassung 6 ,
 beschliesst:
 1. Abschnitt:
 
-Zweck und Eichkreis
+Allgemeine Bestimmungen
 
 Artikel 1
 
 Zweck
 
-1 Dieses Reglement vollzieht die Bundesgesetzgebung über das Messwe-
-
-sen.
-
-2 Vorbehalten bleiben besondere Vorschriften über Auslagen-Ansätze und
-
-Gebühren im Messwesen.6
-
+Dieses Reglement vollzieht die Bundesgesetzgebung über das Messwesen.
 Artikel 2
 
 Eichkreis
 
-Das Gebiet des Kantons Uri bildet einen einzigen Eichkreis.
+Das Gebiet des Kantons Uri bildet einen Eichkreis.
+Artikel 3
+
+Kantonale Eichstätte
+
+Die Erfüllung der Aufgaben, für welche gemäss der Bundesgesetzgebung
+über das Messwesen und der eidgenössischen Verordnung über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung 7 die Kantone zuständig sind, wird mit Verwaltungsvereinbarung 8 dem Kanton Schwyz übertragen.
 
 ___________
 1
 
-AB vom 15. Mai 1992
+AB vom 25. Mai 2012
 SR 941.20
-Jetzt Deklarationsverordnung vom 8. Juni 1998 (SR 941.281)
-4
-Jetzt Verordnung vom 15. Februar 2006 über Aufgaben und Befugnisse im Messwesen
-(SR 941.292)
-5
-RB 1.1101
-6
-Fassung gemäss RRB vom 16. November 1999, in Kraft gesetzt auf den 1. Januar 2000
-(AB vom 26. November 1999).
-2
 3
+SR 941.210
+4
+SR 941.292
+5
+SR 941.298.1
+6
+RB 1.1101
+7
+SR 941.281
+8
+RRB vom 12. Dezember 2006
+2
 
 1
 
 70.1211
+Artikel 4
+
+Aufsicht
+
+1 Die zuständige Direktion 9 übt die Aufsicht über den Vollzug der Bundes-
+
+gesetzgebung über das Messwesen aus. Das Eichamt hat der Aufsichtsbehörde zuhanden des Bundesamts jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
+2 Sie kann Weisungen erlassen.
 2. Abschnitt:
-
-Zuständigkeiten
-
-Artikel 37
-Artikel 48
-
-Sicherheitsdirektion
-
-Die Sicherheitsdirektion übt die Aufsicht über den Vollzug der Bundesgesetzgebung über das Messwesen aus.
-Artikel 59
-
-Zuständige kantonale Behörde
-
-Das Amt für Strassen- und Schiffsverkehr ist die zuständige kantonale
-Behörde für den Vollzug der Bundesgesetzgebung über das Messwesen.
-3. Abschnitt:
 
 Öffentliche Wiegegeräte
 
-Artikel 610
+Artikel 5
 
 Bewilligung
 
 Die Sicherheitsdirektion erteilt die Bewilligungen für den Betrieb öffentlicher
 Wiegegeräte.
-Artikel 7
+Artikel 6
 
 Betriebsvorschriften
 
@@ -96,41 +91,76 @@ Betriebsvorschriften
 Stunden zur Verfügung stehen. Die Waagzeiten und der Gebührentarif sind
 gut sichtbar anzuschlagen.
 2 Für jede Wägung ist ein Waagschein unentgeltlich auszustellen.
-Artikel 8
+Artikel 7
 
 Wägedokumente
 
 1 Die zu amtlichen Wägungen befugten Personen dürfen nur Gewichte mit
 
 ihrer Unterschrift bescheinigen, die sie persönlich mit dem bewilligten öffentlichen Wiegegerät festgestellt haben.
-2 Ein Exemplar des Waagscheines ist vom Waagmeister während fünf Jahren aufzubewahren.
+2 Ein Exemplar des Waagscheins ist vom Waagmeister während fünf Jahren aufzubewahren.
+3. Abschnitt:
 
+Gebühren und Auslagen
+
+Artikel 8
+
+Gebühren und Auslagen
+
+1 Die Eichmeister erheben die Gebühren gemäss der Eichgebührenverord-
+
+nung.
+2 Die zuständige Direktion 10
+
+legt in ihrer Tarifordnung die Gebühren nach
+den Bestimmungen der Gebührenverordnung 11 und des Gebührenreglements 12 sowie der Eichgebührenverordnung fest.
 ___________
-7
-
-Aufgehoben durch RRB vom 10. Dezember 2002, in Kraft gesetzt auf den
-1. Januar 2003 (AB vom 20. Dezember 2002).
-8
-Fassung gemäss RRB vom 10. Dezember 2002, in Kraft gesetzt auf den 1. Januar 2003
-(AB vom 20. Dezember 2002).
 9
-Fassung gemäss RRB vom 16. November 1999, in Kraft gesetzt auf den 1. Januar 2000
-(AB vom 26. November 1999).
+
+Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+11
+RB 3.2512
+12
+RB 3.2521
 10
-Fassung gemäss RRB vom 10. Dezember 2002, in Kraft gesetzt auf den 1. Januar 2003
-(AB vom 20. Dezember 2002).
 
 2
 
 70.1211
 4. Abschnitt:
 
-Inkrafttreten
+Rechtsschutz
 
 Artikel 9
-Dieses Reglement tritt am 1. Juli 1992 in Kraft.
-Im Namen des Regierungsrates
-Der Landammann: Ambros Gisler
-Der Kanzleidirektor: Dr. Peter Huber
+
+Rechtsschutz
+
+Gegen Verfügungen des Eichamts kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege 13 Beschwerde bei der zuständigen
+Direktion 14 geführt werden.
+5. Abschnitt:
+
+Schlussbestimmungen
+
+Artikel 10
+
+Aufhebung bisherigen Rechts
+
+Das Reglement über das Messwesen vom 4. Mai 1992 15 wird aufgehoben.
+Artikel 11
+Dieses Reglement tritt am 1. Juni 2012 in Kraft.
+
+Im Namen des Regierungsrats
+Der Landammann: Markus Züst
+Der Kanzleidirektor: Roman Balli
+
+___________
+13
+14
+15
+
+RB 2.2345
+Sicherheitsdirektion, siehe Organisationsreglement (RB 2.3322).
+RB 70.1211
 
 3
