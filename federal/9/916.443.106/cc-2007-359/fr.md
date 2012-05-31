@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120529-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 29 mai 2012)
+du 16 mai 2007 (Etat le 1er juin 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -65,8 +65,8 @@ RS 916.443.14
 Nouvelle teneur selon le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le
 1er mai 2009 (RO 2009 1619).
 6
-Introduite par le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1619).
+Introduite par le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1619).
 
 1
 
@@ -144,8 +144,8 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 13 fév. 2012, en vigueur depu
 www.bvet.admin.ch/ein_ausfuhr/?lang=fr
 Nouvelle teneur selon le ch. I de l’O du DFE du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
-JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la décision d’exécution
-2012/31/UE, JO L 21 du 24.1.2012, p. 1.
+JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 2012/31/UE,
+JO L 21 du 24.1.2012, p. 1.
 
 Ordonnance sur les contrôles OITE
 
@@ -262,9 +262,10 @@ de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I des O de l’OVF du 25 mai 201
 nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012
 461), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
 13 fév. 2012 (RO 2012 807), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 809), du
-28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 5 avril 2012
-(RO 2012 1771), du 26 avril 2012 (RO 2012 2413), du 21 mai 2012 (RO 2012 2913) et
-du 16 mai 2012, en vigueur depuis le 29 mai 2012 (RO 2012 2857).
+28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 5 avril 2012 (RO 2012
+1771), du 26 avril 2012 (RO 2012 2413), du 16 mai 2012 (RO 2012 2857), du 21 mai
+2012 (RO 2012 2913) et le ch. I de l’O du DFE du 29 mars 2012, en vigueur depuis le 1er
+juin 2012 (RO 2012 1607).
 
 Ordonnance sur les contrôles OITE
 
@@ -619,16 +620,6 @@ douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
 p. 1.
 
-9
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
-
 4. boyaux d’animaux
 
 Décision 1999/120/CE de la Commission du 27 janvier 1999
@@ -636,6 +627,17 @@ Décision 1999/120/CE de la Commission du 27 janvier 1999
 en provenance desquels les Etats membres autorisent les
 importations de boyaux d’animaux, JO L 36 du 10.2.1999,
 p. 21;
+
+9
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006 de
 la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -647,7 +649,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
 p. 1.
-
 5. produits d’origine animale
 destinés à la consommation
 humaine
@@ -811,15 +812,13 @@ Décision d’exécution 2011/630/UE de la Commission du
 sperme d’animaux domestiques de l’espèce bovine, version
 du JO L 247 du 24.9.2011, p. 32.
 
-13. sperme d’animaux
-domestiques de l’espèce
-porcine
+13. sperme de porcs
+domestiques
 
-Décision 2009/893/CE de la Commission du 30 novembre
-2009 relative à l’importation de sperme d’animaux domestiques de l’espèce porcine dans la Communauté pour ce qui
-concerne les listes des pays tiers et des centres de collecte de
-sperme, ainsi qu’aux conditions de certification, version du
-JO L 320 du 5.12.2009, p. 12.
+Décision d’exécution 2012/137/UE de la Commission du
+1er mars 2012 relative à l’importation dans l’Union de sperme
+d’animaux domestiques de l’espèce porcine, version du
+JO L 64 du 3.3.2012, p. 29.
 
 14. produits de la pêche et
 de l’aquaculture
@@ -867,9 +866,8 @@ bourdons
 Directive 2004/68/CE du Conseil du 26 avril 2004 établissant
 les règles de police sanitaire relatives à l’importation et
 au transit, dans la Communauté, de certains ongulés vivants,
-modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant
-la directive 72/462/CEE, version du JO L 139 du 30.4.2004,
-p. 320, rectifiée au JO L 226 du 25.6.2004, p. 128;
+modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant la directive 72/462/CEE, version du JO L 139 du
+30.4.2004, p. 320, rectifiée au JO L 226 du 25.6.2004, p. 128;
 modifiée en dernier lieu par la décision d’exécution
 2012/253/UE, JO L 125 du 12.5.2012, p. 51.
 Règlement (UE) no 206/2010 de la Commission du
@@ -1013,17 +1011,17 @@ plumes sauvage, œufs et
 ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
-établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
-volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
-vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 393/2012, JO L 123 du 9.5.2012, p. 27.
+établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits
+de volailles peuvent être importés dans la Communauté et
+transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 110/2012, JO L 37 du 10.2.2012, p. 50.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
 en Suisse, JO L 166 du 27.6.2009, p. 74;
-modifiée en dernier lieu par la décision d’exécution
-2012/248/UE, JO L 123 du 9.5.2012, p. 42.
+modifiée en dernier lieu par la décision 2010/734/UE,
+JO L 316 du 2.12.2010, p. 10.
 
 8. embryons de bovin
 
@@ -1071,15 +1069,12 @@ Catégorie
 
 Texte législatif de l’UE
 
-10. sperme d’animaux
-domestiques de l’espèce
-porcine
+10. sperme de porcs domestiques
 
-Décision 2009/893/CE de la Commission du 30 novembre
-2009 relative à l’importation de sperme d’animaux domestiques de l’espèce porcine dans la Communauté pour ce qui
-concerne les listes des pays tiers et des centres de collecte de
-sperme, ainsi qu’aux conditions de certification, version du
-JO L 320 du 5.12.2009, p. 12.
+Décision d’exécution 2012/137/UE de la Commission du
+1er mars 2012 relative à l’importation dans l’Union de sperme
+d’animaux domestiques de l’espèce porcine, version du
+JO L 64 du 3.3.2012, p. 29.
 
 11. sperme, ovules et
 embryons d’équidés
@@ -1108,28 +1103,27 @@ modifiée en dernier lieu par la décision d’exécution
 des volailles
 
 Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire
-applicables aux importations de certains oiseaux dans la
-Communauté et les conditions de quarantaine qui leur sont
-applicables, JO L 84 du 24.3.2007, p. 7;
+23 mars 2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
+et les conditions de quarantaine qui leur sont applicables,
+JO L 84 du 24.3.2007, p. 7;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 390/2012, JO L 121 du 8.5.2012, p. 18.
+no 66/2012, JO L 23 du 26.1.2012, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision d’exécution
-2012/248/UE, JO L 123 du 9.5.2012, p. 42.
+modifiée en dernier lieu par la décision 2010/734/UE,
+JO L 316 du 2.12.2010, p. 10.
 
 14. chiens, chats et furets
 
 16
 
 Décision 2005/64/CE de la Commission du 26 janvier 2005
-portant modalités d’application de la directive 92/65/CEE en ce
-qui concerne les conditions d’importation des chats, chiens ou
-furets destinés à des organismes, instituts ou centres agréés,
+portant modalités d’application de la directive 92/65/CEE en
+ce qui concerne les conditions d’importation des chats, chiens
+ou furets destinés à des organismes, instituts ou centres agréés,
 version du JO L 27 du 29.1.2005, p. 48.
 Décision d’exécution 2011/874/UE de la Commission du
 15 décembre 2011 établissant la liste des pays tiers et des
@@ -1444,8 +1438,11 @@ oiseaux
 Décision 2005/692/CE de la Commission du 6 octobre 2005
 concernant certaines mesures de protection contre l’influenza
 aviaire dans plusieurs pays tiers, JO L 263 du 8.10.2005, p. 20;
-modifiée en dernier lieu par la décision d’exécution
-2012/248/UE, JO L 123 du 9.5.2012, p. 42.
+modifiée en dernier lieu par la décision 2010/734/UE de la
+Commission du 30 novembre 2010 modifiant les décisions
+2005/692/CE, 2005/734/CE, 2006/415/CE, 2007/25/CE et
+2009/494/CE relatives à l’influenza aviaire, JO L 316 du
+2.12.2010, p. 10.
 
 20
 
