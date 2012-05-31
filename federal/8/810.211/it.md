@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20110901-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente il trapianto di organi, tessuti e cellule umani
 (Ordinanza sui trapianti)
-del 16 marzo 2007 (Stato 1° settembre 2011)
+del 16 marzo 2007 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoverso 3,
@@ -967,9 +967,11 @@ a.
 
 i documenti di cui all’articolo 29;
 
-b.
+b.10
 
-i dati concernenti i rischi che essi comportano per gli esseri umani, gli animali e l’ambiente, incluse le analisi dei rischi eseguite a norma dell’ordinanza del 25 agosto 199910 sull’impiego confinato o nell’ambito di una procedura estera concernente l’utilizzazione di microrganismi in ambienti confinati;
+i dati concernenti i rischi che essi comportano per l’uomo, gli animali e
+l’ambiente, incluse le analisi del rischio eseguite a norma dell’ordinanza del
+9 maggio 201211 sull’impiego confinato o nell’ambito di una procedura estera concernente l’utilizzazione di microrganismi in ambienti confinati;
 
 c.
 
@@ -1011,12 +1013,14 @@ standard devono essere presentati:
 a.
 
 10
+11
 
 14
 
 una documentazione scientifica contenente i risultati delle sperimentazioni
 cliniche e precliniche;
-
+Nuovo testo giusta il n. 3 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 814.912
 
 Ordinanza sui trapianti
@@ -1248,9 +1252,9 @@ necessitano per adempiere i compiti loro attribuiti dalla legge sui trapianti.
 organizzazioni internazionali.
 3 Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono
 
-retti dalla legge federale del 19 giugno 199211 sulla protezione dei dati.
+retti dalla legge federale del 19 giugno 199212 sulla protezione dei dati.
 
-11
+12
 
 RS 235.1
 
@@ -1267,24 +1271,24 @@ I servizi incaricati dell’esecuzione prendono le misure organizzative e tecnic
 necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati
 personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i
 necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno
-199312 relativa alla legge federale sulla protezione dei dati.
+199313 relativa alla legge federale sulla protezione dei dati.
 
 Sezione 3: Registro delle cellule staminali
 Art. 50
 
 Tenuta del registro
 
-1 La Fondazione cellule staminali del sangue (Fondazione) è incaricata della tenuta
+1 Trasfusione CRS Svizzera SpA (Trasfusione CRS)14 è incaricata della tenuta del
 
-del registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
-2 L’UFSP conclude un pertinente accordo con la Fondazione disciplinante segnata-
+registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
+2 L’UFSP conclude un pertinente accordo con Trasfusione CRS disciplinante segna-
 
-mente anche l’indennizzo finanziario dei compiti attribuiti da parte della Confederazione.
+tamente anche l’indennizzo finanziario dei compiti attribuiti da parte della Confederazione.
 Art. 51
 
 Compiti
 
-1 La Fondazione elabora tutte le richieste dall’interno e dall’estero, destinate alla
+1 Trasfusione CRS elabora tutte le richieste dall’interno e dall’estero, destinate alla
 
 ricerca di cellule staminali del sangue compatibili con i tessuti di un paziente.
 2 Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del
@@ -1298,10 +1302,11 @@ Obbligo di notifica
 
 1 Chi elabora i dati necessari per accertare la compatibilità dei tessuti deve notificare
 
-tali dati alla Fondazione.
+tali dati a Trasfusione CRS.
 2 La notifica ha luogo in forma pseudonimizzata e include segnatamente:
 
-12
+13
+14
 
 18
 
@@ -1326,6 +1331,9 @@ e.
 le caratteristiche dei tessuti.
 
 RS 235.11
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 Ordinanza sui trapianti
 
@@ -1342,7 +1350,7 @@ Art. 54
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 199613 concernente il controllo degli espianti è abrogata.
+L’ordinanza del 26 giugno 199615 concernente il controllo degli espianti è abrogata.
 Art. 55
 
 Modifica del diritto vigente
@@ -1356,10 +1364,10 @@ Disposizioni transitorie
 
 dell’entrata in vigore della presente ordinanza, possono essere proseguite fino alla
 seguente modifica essenziale del protocollo delle sperimentazioni o fino alla scadenza dell’autorizzazione, ma al più tardi fino al 1° luglio 2012, secondo le disposizioni
-dell’ordinanza del 26 giugno 199614 concernente il controllo degli espianti.
-2 …15
+dell’ordinanza del 26 giugno 199616 concernente il controllo degli espianti.
+2 …17
 
-Art. 56a16
+Art. 56a18
 
 Disposizione transitoria della modifica del 10 settembre 2008
 
@@ -1372,10 +1380,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-13
-14
 15
 16
+17
+18
 
 [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
 [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
@@ -1388,7 +1396,7 @@ Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 20
 
 Medicina e dignità umana
 
-Allegato 117
+Allegato 119
 (art. 7, 27, 29 cpv. 1 lett. a e 51 cpv. 3)
 
 Direttive
@@ -1397,24 +1405,24 @@ Direttive
 Numero II 1 e 2 nonché numero III A–C delle Direttive medico-etiche
 dell’Accademia svizzera delle scienze mediche concernenti l’accertamento
 della morte nel contesto del trapianto di organi, nella versione del 24 maggio
-201118.
+201120.
 
 2.
 
 Direttive della Buona prassi clinica della Conferenza internazionale di
-armonizzazione, nella versione del 10 giugno 199619 (Direttive ICH).
+armonizzazione, nella versione del 10 giugno 199621 (Direttive ICH).
 
 3.
 
 Direttive della World Marrow Donor Association nella versione del
-1° novembre 200820.
-
-17
-18
+1° novembre 200822.
 
 19
-
 20
+
+21
+
+22
 
 20
 
@@ -1434,16 +1442,16 @@ dal sito Internet www.bag.admin.ch/transplantation/.
 Ordinanza sui trapianti
 
 810.211
-Allegato 221
+Allegato 223
 (art. 13, 14 cpv. 1 e 2, 16 lett. d, 17 lett. b, 18 lett. b e 34 lett. b)
 
 Norme internazionali concernenti la sicurezza e la garanzia
 della qualità nell’impiego di organi, tessuti e cellule
 La guida del Consiglio d’Europa concernente la sicurezza e la garanzia della qualità
-di organi, tessuti e cellule nella versione del 200922 è applicabile come segue:
+di organi, tessuti e cellule nella versione del 200924 è applicabile come segue:
 
-21
-22
+23
+24
 
 1.
 
@@ -1469,35 +1477,35 @@ Divisione biomedicina, 3003 Berna.
 
 Medicina e dignità umana
 
-Allegato 323
+Allegato 325
 (art. 14 cpv. 2)
 
 Norme internazionali della Buona prassi di fabbricazione
 Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice;
 GMP) sono applicabili le seguenti disposizioni:
 
-23
-24
-
 25
-
 26
+
+27
+
+28
 
 22
 
 1.
 
-Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200324, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
+Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200326, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
 
 2.
 
 Guida per la Buona prassi di fabbricazione, medicinali per uso umano e
 medicamenti per uso veterinario della Commissione europea (EudraLex,
-volume 4)25;
+volume 4)27;
 
 3.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197026 per il riconoscimento reciproco delle ispezioni
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197028 per il riconoscimento reciproco delle ispezioni
 concernenti la fabbricazione dei prodotti farmaceutici, nella versione del
 gennaio 2009.
 
@@ -1519,7 +1527,7 @@ richiamato dal sito Internet www.samw.ch > Rubrica Etica > Direttive.
 Ordinanza sui trapianti
 
 810.211
-Allegato 427
+Allegato 429
 (art. 14 cpv. 3)
 
 Norme internazionali concernenti l’utilizzazione
@@ -1527,21 +1535,21 @@ di cellule staminali del sangue
 Quali norme per l’impiego di cellule staminali del sangue sono applicabili le
 seguenti disposizioni:
 
-27
-28
-
 29
+30
+
+31
 
 1.
 
 norme internazionali concernenti il prelievo, la preparazione e il trapianto di
-cellule staminali ematopoietiche, quarta versione dell’ottobre 200828;
+cellule staminali ematopoietiche, quarta versione dell’ottobre 200830;
 
 2.
 
 norme internazionali concernenti il prelievo, la preparazione, l’analisi, la
 conservazione, la selezione e la consegna di sangue del cordone ombelicale,
-nella versione del dicembre 200829.
+nella versione del dicembre 200831.
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 12 gen. 2010, in vigore dal
 1° feb. 2010 (RU 2010 373).
@@ -1559,7 +1567,7 @@ visionato gratuitamente presso l’Ufficio federale della sanità pubblica, Divi
 
 Medicina e dignità umana
 
-Allegato 530
+Allegato 532
 (art. 14 cpv. 3, 23 cpv. 2)
 
 Valutazione dell’idoneità alla donazione, esclusione dalla
@@ -1598,7 +1606,7 @@ un’esclusione:
 2. nel caso di donatori di cornea che soffrono di affezioni maligne,
 purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
 
-30
+32
 
 24
 
@@ -1908,9 +1916,9 @@ Allegato 7
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…31
+…33
 
-31
+33
 
 30
 
