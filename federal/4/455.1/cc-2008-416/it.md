@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20120101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 1° gennaio 2012)
+del 23 aprile 2008 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 1 della legge federale del 16 dicembre 20051
@@ -2760,20 +2760,16 @@ eccettuati:
 
 Protezione degli animali. O
 
-455.1
-
 a.
+
+455.1
 
 le persone con una formazione di responsabile d’esperimento;
 
-b.
-
-nei centri di detenzione di animali da laboratorio in cui non si producono né
-si tengono animali geneticamente modificati secondo l’articolo 3 lettera c
-dell’ordinanza del 25 agosto 199916 sull’impiego confinato o animali con
-particolari esigenze di accudimento e cura: i guardiani di animali o le persone che dimostrano di possedere le conoscenze e le capacità richieste per
-accudire gli animali in modo adeguato.
-
+b.16 nei centri di detenzione di animali da laboratorio in cui non si producono né
+si tengono animali geneticamente modificati secondo l’articolo 3 lettera d
+dell’ordinanza del 9 maggio 201217 sull’impiego confinato o animali con
+particolari esigenze di accudimento e cura: i guardiani di animali e le persone che dimostrano di possedere le conoscenze e le capacità richieste per accudire gli animali in modo adeguato.
 2 L’autorità cantonale ordina un corso di perfezionamento integrativo se le dimen-
 
 sioni del centro di detenzione, la specie animale, il modello animale o altre ragioni
@@ -2788,8 +2784,8 @@ animali deve essere un guardiano di animali.
 2 Il numero dei guardiani di animali deve consentire di regolamentare le supplenze,
 
 in particolare per la sorveglianza di animali geneticamente modificati secondo
-l’articolo 3 lettera c dell’ordinanza del 25 agosto 199917 sull’impiego confinato, di
-animali con mutazioni patologiche e per i lavori di documentazione prescritti.
+l’articolo 3 lettera d dell’ordinanza del 9 maggio 201218 sull’impiego confinato, di
+animali con mutazioni patologiche e per i lavori di documentazione prescritti.19
 Art. 117
 
 Requisiti per i locali e i parchi
@@ -2813,14 +2809,28 @@ disturbo.
 4 I centri di detenzione di animali da laboratorio devono avere o poter utilizzare
 
 sufficienti locali e impianti affinché:
+a.
 
 16
 17
-
-a.
+18
+19
 
 gli animali malati e gli animali con uno stato igienico incerto possano essere
 isolati;
+
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+RS 814.912
+RS 814.912
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+
+39
+
+455.1
+
+Protezione della natura e del paesaggio
 
 b.
 
@@ -2828,15 +2838,7 @@ la conservazione di foraggio e di altri materiali quali i prodotti di pulizia e
 disinfezione nonché la loro eliminazione possano essere separati in modo
 appropriato dal centro di detenzione degli animali.
 
-RS 814.912
-RS 814.912
-
-39
-
-455.1
 Art. 118
-
-Protezione della natura e del paesaggio
 
 Provenienza degli animali da laboratorio
 
@@ -2890,18 +2892,12 @@ Sorveglianza della salute
 Nei centri di detenzione di animali da laboratorio si devono sorvegliare la salute, il
 benessere e lo stato igienico degli animali.
 Art. 122
+1 Chiunque
 
 Autorizzazione per i centri di detenzione
 
-1 Chiunque
-
 detiene, alleva o commercia animali da laboratorio necessita di
 un’autorizzazione cantonale.
-
-2 La domanda deve essere presentata mediante il sistema d’informazione elettronico
-
-per la gestione degli esperimenti sugli animali. In casi motivati l’autorità cantonale
-può ammettere domande in forma cartacea sul modello di formulario dell’UFV.
 
 40
 
@@ -2909,6 +2905,10 @@ Protezione degli animali. O
 
 455.1
 
+2 La domanda deve essere presentata mediante il sistema d’informazione elettronico
+
+per la gestione degli esperimenti sugli animali. In casi motivati l’autorità cantonale
+può ammettere domande in forma cartacea sul modello di formulario dell’UFV.
 3 I centri di detenzione di animali da laboratorio sono autorizzati se sono adempiuti i
 requisiti concernenti:
 
@@ -2930,7 +2930,6 @@ d.
 la tenuta di un adeguato registro di controllo dell’effettivo degli animali;
 
 4 L’autorizzazione è rilasciata nominalmente al direttore del centro di detenzione di
-
 animali da laboratorio. La sua validità è limitata a dieci anni al massimo.
 5 L’autorizzazione può essere vincolata a condizioni e oneri riguardanti:
 
@@ -2966,25 +2965,19 @@ domestici, di animali selvatici e di animali da compagnia in cui sono tenuti sal
 Sezione 3:
 Detenzione, allevamento e commercio di animali geneticamente
 modificati e di animali con mutazioni patologiche
-Art. 123
+Art. 12320
 
 Attestazione della modificazione genetica
 
 I discendenti di linee o ceppi con animali geneticamente modificati secondo
-l’articolo 3 lettera c dell’ordinanza del 25 agosto 199918 sull’impiego confinato sono
+l’articolo 3 lettera d dell’ordinanza del 9 maggio 201221 sull’impiego confinato sono
 considerati animali geneticamente modificati, salvo se è dimostrato che non presentano la modificazione genetica del genitore.
-Art. 124
 
-Rilevamento dell’aggravio
+20
+21
 
-1 Lo stato di salute degli animali geneticamente modificati e degli animali con
-
-mutazioni patologiche deve essere verificato con regolarità e con una frequenza tale
-da poter registrare tempestivamente eventuali aggravi secondo l’articolo 3 LPAn o
-disturbi del loro stato generale e valutarli in modo adeguato (rilevamento dell’aggra-
-
-18
-
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 814.912
 
 41
@@ -2993,7 +2986,15 @@ RS 814.912
 
 Protezione della natura e del paesaggio
 
-vio). Il rilevamento dell’aggravio deve essere documentato e figurare nel registro di
+Art. 124
+
+Rilevamento dell’aggravio
+
+1 Lo stato di salute degli animali geneticamente modificati e degli animali con
+
+mutazioni patologiche deve essere verificato con regolarità e con una frequenza tale
+da poter registrare tempestivamente eventuali aggravi secondo l’articolo 3 LPAn o
+disturbi del loro stato generale e valutarli in modo adeguato (rilevamento dell’aggravio). Il rilevamento dell’aggravio deve essere documentato e figurare nel registro di
 controllo dell’effettivo.
 2 L’UFV definisce i requisiti per il rilevamento dell’aggravio di animali genetica-
 
@@ -3028,6 +3029,8 @@ ad animali con mutazioni patologiche, il fatto deve essere notificato all’auto
 cantonale.
 2 La notifica deve riportare informazioni sugli aspetti seguenti:
 
+42
+
 a.
 
 caratterizzazione della linea o del ceppo;
@@ -3045,7 +3048,11 @@ d.
 utilità della linea o del ceppo per fini di ricerca, terapeutici o diagnostici
 sull’uomo o sull’animale.
 
+Protezione degli animali. O
+
 Art. 127
+
+455.1
 
 Decisione sull’ammissibilità di linee e ceppi con mutazioni
 patologiche
@@ -3054,13 +3061,6 @@ patologiche
 
 derarne la gravità rispetto alla sua utilità secondo l’articolo 137. In particolare bisogna considerare se gli animali, oltre alle limitazioni del proprio benessere legate alla
 mutazione genetica, subiranno successivamente anche ulteriori limitazioni riconducibili all’esperimento.
-
-42
-
-Protezione degli animali. O
-
-455.1
-
 2 L’autorità trasmette la notifica di linee o ceppi con mutazioni patologiche alla
 
 commissione cantonale per gli esperimenti sugli animali e, in base a una proposta
@@ -3117,6 +3117,13 @@ sugli animali.
 
 dev’essere garantita la sua supplenza. Se vengono designati più responsabili, la loro
 sfera di competenze deve essere definita in modo inequivocabile.
+
+43
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 130
 
 Competenze del capounità
@@ -3134,11 +3141,6 @@ del rispetto delle prescrizioni della legislazione sulla protezione degli animal
 c.
 
 delle notifiche di cui all’articolo 145 capoverso 2;
-43
-
-455.1
-
-Protezione della natura e del paesaggio
 
 d.
 
@@ -3192,10 +3194,16 @@ ad essa demandati nell’ambito dell’esperimento.
 
 a.
 
+44
+
 si assume la responsabilità del benessere degli animali durante l’esecuzione
 di detti interventi e misure;
 
+Protezione degli animali. O
+
 b.
+
+455.1
 
 conosce il contenuto dell’autorizzazione per eseguire esperimenti sugli animali.
 
@@ -3206,13 +3214,6 @@ Requisiti per le persone che eseguono esperimenti
 1 Le persone che eseguono esperimenti devono aver conseguito una formazione di
 
 cui all’articolo 197.
-
-44
-
-Protezione degli animali. O
-
-455.1
-
 2 Per eseguire esperimenti su animali di specie poco utilizzate o con metodi speri-
 
 mentali non standardizzati è necessario fornire attestazione di ulteriori conoscenze
@@ -3259,16 +3260,17 @@ sono soddisfatti.
 8 Se un esperimento ha causato a un animale dolori, sofferenze, lesioni o ansietà di
 
 grado elevato oppure di grado medio ma per una durata media o lunga, occorre
-assicurare mediante misure adeguate che lo stesso animale non venga più utilizzato
-per tali esperimenti.
-9 Nei locali di detenzione non possono essere uccisi animali e non possono essere
-eseguiti interventi o misure che provochino dolori, sofferenze, lesioni o ansietà.
 
 45
 
 455.1
 
 Protezione della natura e del paesaggio
+
+assicurare mediante misure adeguate che lo stesso animale non venga più utilizzato
+per tali esperimenti.
+9 Nei locali di detenzione non possono essere uccisi animali e non possono essere
+eseguiti interventi o misure che provochino dolori, sofferenze, lesioni o ansietà.
 
 Art. 136
 
@@ -3335,6 +3337,8 @@ che compromettono il benessere degli animali
 
 1 Il richiedente deve dimostrare che l’obiettivo dell’esperimento:
 
+46
+
 a.
 
 è connesso con il mantenimento o la protezione della vita e con la salute
@@ -3349,6 +3353,10 @@ c.
 
 serve a proteggere l’ambiente naturale.
 
+Protezione degli animali. O
+
+455.1
+
 2 Il richiedente deve inoltre dimostrare che l’obiettivo dell’esperimento non può
 
 essere conseguito attraverso metodi non implicanti la sperimentazione animale e
@@ -3359,12 +3367,6 @@ neo per conseguire l’obiettivo dell’esperimento.
 4 Un esperimento sugli animali e le sue singole parti devono essere pianificati in
 
 modo tale che:
-46
-
-Protezione degli animali. O
-
-455.1
-
 a.
 
 venga impiegato il minor numero possibile di animali e si persegua la riduzione al minimo della loro sofferenza;
@@ -3423,6 +3425,12 @@ c.
 come animali da reddito per la produzione di generi alimentari o di merci, se
 si tratta unicamente della produzione di beni di lusso.
 
+47
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Sezione 5: Autorizzazione di esperimenti sugli animali
 Art. 139
 
@@ -3434,12 +3442,6 @@ domanda di autorizzazione deve essere presentata mediante il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali. In casi
 motivati l’autorità cantonale può ammettere domande in forma cartacea sul modello
 di formulario dell’UFV.
-
-47
-
-455.1
-
-Protezione della natura e del paesaggio
 
 2 Se un esperimento concerne più Cantoni in seguito allo spostamento del luogo in
 
@@ -3505,7 +3507,14 @@ durante e dopo l’esperimento.
 2 Per gli esperimenti che non compromettono il benessere degli animali, le condi-
 
 zioni di autorizzazione sono costituite dalle lettere e–i.
+
+48
+
+Protezione degli animali. O
+
 Art. 141
+
+455.1
 
 Contenuto dell’autorizzazione per esperimenti sugli animali
 
@@ -3517,13 +3526,6 @@ validità è limitata a tre anni al massimo.
 3 Le necessarie deroghe alle seguenti disposizioni devono essere indicate nell’auto-
 
 rizzazione:
-
-48
-
-Protezione degli animali. O
-
-455.1
-
 a.
 
 i requisiti riguardanti la detenzione e il trattamento degli animali, i locali e i
@@ -3611,6 +3613,12 @@ f.
 
 si redige un verbale secondo l’articolo 144.
 
+49
+
+455.1
+
+Protezione della natura e del paesaggio
+
 2 La validità dell’autorizzazione è limitata a quella del centro di detenzione di ani-
 
 mali da laboratorio.
@@ -3620,12 +3628,6 @@ zazione è retta dall’articolo 122.
 4 L’UFV stabilisce, dopo aver consultato le cerchie interessate, quali metodi di
 
 modificazione genetica sono riconosciuti.
-
-49
-
-455.1
-
-Protezione della natura e del paesaggio
 
 Sezione 6: Documentazione e statistica
 Art. 143
@@ -3700,6 +3702,10 @@ conclusione dell’esperimento (data).
 
 50
 
+Protezione degli animali. O
+
+455.1
+
 a.
 
 riportare l’iscrizione sulle gabbie o il numero di marchiatura degli animali;
@@ -3712,11 +3718,7 @@ c.
 
 essere conservati per tre anni dopo la scadenza dell’autorizzazione.
 
-Protezione degli animali. O
-
 Art. 145
-
-455.1
 
 Notifiche
 
@@ -3755,7 +3757,7 @@ modello di formulario dell’UFV.
 4 I Cantoni trasmettono all’UFV, mediante sistema d’informazione elettronico per la
 
 gestione degli esperimenti sugli animali:
-a.19 di volta in volta, le autorizzazioni per i centri di detenzione di animali da
+a.22 di volta in volta, le autorizzazioni per i centri di detenzione di animali da
 laboratorio di cui all’articolo 122, le decisioni di cui all’articolo 127 capoverso 3, le autorizzazioni per esperimenti su animali secondo l’articolo 141 e
 le autorizzazioni semplificate per la produzione di animali geneticamente
 modificati con metodi riconosciuti secondo l’articolo 142 e le domande corrispondenti;
@@ -3763,7 +3765,7 @@ b.
 
 entro la fine di aprile di ogni anno, le notifiche di cui ai capoversi 1 e 2;
 
-c.20
+c.23
 
 di volta in volta, ulteriori decisioni relative a esperimenti sugli animali e a
 centri di detenzione di animali da laboratorio.
@@ -3771,30 +3773,31 @@ centri di detenzione di animali da laboratorio.
 5 Dopo aver sentito le autorità cantonali, l’UFV può stabilire quali indicazioni pos-
 
 sono essere trasmesse in forma diversa da quella elettronica.
+
+22
+
+23
+
+Nuovo testo giusta il n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
+d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
+dal 1° gen. 2011 (RU 2010 3953).
+Introdotta dal n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema d’informazione
+elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2011 (RU
+2010 3953).
+
+51
+
+455.1
 Art. 146
+
+Protezione della natura e del paesaggio
 
 Registro delle decisioni relative a linee e ceppi con mutazioni
 patologiche
 
 L’UFV tiene, all’attenzione delle autorità di autorizzazione, un registro delle decisioni relative alle linee e ai ceppi con mutazioni patologiche, comprese le condizioni
 e gli oneri disposti.
-19
-
-20
-
-Nuovo testo giusta il n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
-d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
-dal 1° gen. 2011 (RU 2010 3953).
-Introdotta dal n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema d’informazione
-elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2011
-(RU 2010 3953).
-
-51
-
-455.1
 Art. 147
-
-Protezione della natura e del paesaggio
 
 Statistica
 
@@ -3842,6 +3845,12 @@ Commissioni cantonali per gli esperimenti sugli animali
 
 no essere collaboratori delle autorità cantonali di autorizzazione. Queste ultime
 possono gestire la segreteria della commissione.
+52
+
+Protezione degli animali. O
+
+455.1
+
 2 Dopo la loro nomina, i membri delle commissioni cantonali per gli esperimenti
 
 sugli animali devono frequentare un corso d’introduzione di una giornata organizzato dall’UFV.
@@ -3849,11 +3858,6 @@ sugli animali devono frequentare un corso d’introduzione di una giornata organ
 
 giorni di perfezionamento nell’ambito della formazione teorica secondo gli articoli
 132 o 134.
-52
-
-Protezione degli animali. O
-
-455.1
 
 Capitolo 7: Trasporto di animali
 Sezione 1: Formazione e responsabilità per il trasporto di animali
@@ -3918,6 +3922,12 @@ Responsabilità dei destinatari
 1 Il destinatario, insieme con l’autista, deve scaricare senza indugio gli animali al
 
 loro arrivo e, se necessario, in considerazione dei disagi subiti, dare loro ricovero,
+53
+
+455.1
+
+Protezione della natura e del paesaggio
+
 abbeverarli, alimentarli e curarli. Ciò vale anche per i soggiorni temporanei nei
 mercati, nelle esposizioni e nelle fiere di bestiame.
 2 Gli animali selvatici devono essere riambientati con riguardo.
@@ -3929,12 +3939,6 @@ Designazione di una persona responsabile
 1 Per ogni trasporto professionale deve essere designata una persona che si assuma la
 
 responsabilità del benessere degli animali durante il trasporto.
-53
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 La persona responsabile deve poter fornire in ogni momento agli organi di esecu-
 
 zione informazioni sull’organizzazione e sullo svolgimento del trasporto.
@@ -3978,7 +3982,13 @@ tente o sufficientemente istruito che, se necessario, li abbeveri e li foraggi. 
 durante tutto il trasporto o durante le soste intermedie gli animali hanno a disposizione acqua e alimenti e vengono curati.
 4 Il bestiame lattifero in lattazione deve essere munto due volte al giorno.
 
+54
+
+Protezione degli animali. O
+
 Art. 158
+
+455.1
 
 Separazione degli animali
 
@@ -3994,12 +4004,6 @@ Carico e scarico degli animali
 1 I solipedi e gli ungulati, se non trasportati in contenitori, devono essere caricati e
 
 scaricati mediante rampe antisdrucciolevoli. Le rampe non devono essere troppo
-54
-
-Protezione degli animali. O
-
-455.1
-
 ripide né presentare fessure ampie a tal punto che gli animali potrebbero ferirsi.
 Devono essere provviste di assi trasversali se l’inclinazione supera 10 gradi e di
 protezioni laterali adeguate alla taglia e al peso degli animali, tranne se questi ultimi
@@ -4047,6 +4051,13 @@ limitazione del loro benessere. I tempi di trasporto devono essere brevi.
 
 prendere le precauzioni necessarie per impedire l’introduzione e la fuoriuscita di
 microrganismi.
+
+55
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 161
 
 Guida
@@ -4055,13 +4066,6 @@ Guida
 2 All’atto della composizione dei treni, i carri ferroviari devono essere spostati il
 
 meno possibile e senza urti.
-
-55
-
-455.1
-
-Protezione della natura e del paesaggio
-
 Art. 162
 
 Deroghe alla durata massima del trasporto
@@ -4121,16 +4125,16 @@ e.
 i mezzi di trasporto devono essere dotati di una fonte di illuminazione fissa o
 portatile di potenza sufficiente per controllare gli animali;
 
+Protezione degli animali. O
+
+455.1
+
 f.
 
 gli animali devono disporre di uno spazio sufficiente. Per gli animali da reddito devono essere soddisfatti i requisiti di spazio minimo di cui all’allegato 4. Se gli animali dispongono di più del doppio della superficie minima
 di cui all’allegato 4, è necessario inserire pareti divisorie. Occorre tenere
 conto delle esigenze delle singole specie, delle condizioni climatiche e
 segnatamente dello stato di tosatura;
-
-Protezione degli animali. O
-
-455.1
 
 g.
 
@@ -4197,17 +4201,17 @@ d.
 sufficientemente spaziosi affinché gli animali trasportati possano assumere
 la postura normale;
 
-e.
-
-provvisti di sufficienti aperture d’aerazione sistemate in modo che, anche se
-i contenitori sono collocati fittamente l’uno accanto all’altro, sia assicurato
-un sufficiente afflusso di aria fresca; nei contenitori chiusi contenenti animali eterotermi deve essere disposta una riserva d’aria o d’ossigeno; se necessario, occorre prevedere un isolamento termico;
-
 57
 
 455.1
 
 Protezione della natura e del paesaggio
+
+e.
+
+provvisti di sufficienti aperture d’aerazione sistemate in modo che, anche se
+i contenitori sono collocati fittamente l’uno accanto all’altro, sia assicurato
+un sufficiente afflusso di aria fresca; nei contenitori chiusi contenenti animali eterotermi deve essere disposta una riserva d’aria o d’ossigeno; se necessario, occorre prevedere un isolamento termico;
 
 f.
 
@@ -4261,10 +4265,6 @@ Autorizzazione
 1 Le imprese che trasportano animali da e verso l’estero a titolo professionale devo-
 
 no essere titolari di un’autorizzazione rilasciata dal Cantone.
-2 L’autorizzazione è rilasciata soltanto se l’impresa dimostra di soddisfare i requisiti
-
-relativi all’attrezzatura tecnica dei mezzi di trasporto e alla formazione dei collaboratori.
-3 L’autorizzazione è rilasciata al massimo per cinque anni.
 
 58
 
@@ -4272,6 +4272,10 @@ Protezione degli animali. O
 
 455.1
 
+2 L’autorizzazione è rilasciata soltanto se l’impresa dimostra di soddisfare i requisiti
+
+relativi all’attrezzatura tecnica dei mezzi di trasporto e alla formazione dei collaboratori.
+3 L’autorizzazione è rilasciata al massimo per cinque anni.
 4 Le imprese con sede commerciale in un Paese membro dell’Unione europea devo-
 
 no presentare, su richiesta, un’autorizzazione rilasciata dall’autorità competente di
@@ -4284,7 +4288,7 @@ Notifica di violazioni
 
 L’UFV comunica allo Stato in cui è registrata l’impresa i dettagli sulle violazioni
 accertate se esso è parte contraente della Convenzione europea del 6 novembre
-200321 sulla protezione degli animali nel trasporto internazionale.
+200324 sulla protezione degli animali nel trasporto internazionale.
 Art. 172
 
 Piano di trasporto e libretto di bordo
@@ -4322,18 +4326,10 @@ periodo.
 4 Il capoverso 1 non si applica al trasporto di animali verso aziende d’estivazione
 
 situate nei Paesi esteri limitrofi.
-Art. 17522
 
-Transito di animali
-
-Il transito di bovini, ovini, caprini, suini, cavalli da macello e pollame da macello in
-Svizzera è limitato al traffico ferroviario o aereo.
-21
-22
+24
 
 RS 0.452
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1071).
 
 59
 
@@ -4341,12 +4337,18 @@ Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 
 
 Protezione della natura e del paesaggio
 
+Art. 17525
+
+Transito di animali
+
+Il transito di bovini, ovini, caprini, suini, cavalli da macello e pollame da macello in
+Svizzera è limitato al traffico ferroviario o aereo.
 Art. 176
 
 Trasporto aereo
 
 Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni
-tecniche riconosciute, in particolare di quelle contenute nella normativa IATA23.
+tecniche riconosciute, in particolare di quelle contenute nella normativa IATA26.
 
 Capitolo 8: Abbattimento e macellazione di animali
 Sezione 1: Disposizioni generali
@@ -4370,7 +4372,7 @@ b.
 
 lo stordimento e il dissanguamento degli animali negli impianti di macellazione.
 
-3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr24
+3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr27
 
 come macellaia/macellaio o macellaia-salumiere/macellaio-salumiere con l’indirizzo
 di specializzazione «Produzione» non è richiesta la formazione di cui al capoverso 2.
@@ -4387,6 +4389,12 @@ Obbligo di stordimento
 per ridurre al minimo dolori, sofferenze e ansietà.
 2 L’uccisione di un animale vertebrato senza stordimento è ammessa:
 
+25
+26
+27
+
+60
+
 a.
 
 durante la caccia;
@@ -4395,25 +4403,22 @@ b.
 
 nell’ambito di misure consentite di lotta contro i parassiti.
 
-Art. 179
-
-Metodi di uccisione
-
-Dopo aver consultato le autorità cantonali, l’UFV può stabilire i metodi di uccisione
-ammessi per determinate specie animali o per particolari scopi.
-
-23
-24
-
-60
-
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1071).
 Possono essere richieste informazioni al servizio veterinario di confine presso gli
 aeroporti di Ginevra e Zurigo oppure all’UFV.
 RS 412.10
 
 Protezione degli animali. O
 
+Art. 179
+
 455.1
+
+Metodi di uccisione
+
+Dopo aver consultato le autorità cantonali, l’UFV può stabilire i metodi di uccisione
+ammessi per determinate specie animali o per particolari scopi.
 
 Sezione 2: Trattamento degli animali
 Art. 180
@@ -4467,16 +4472,15 @@ menti devono essere munti almeno due volte al giorno.
 
 pianto di macellazione, il loro benessere e lo stato di salute devono essere controllati la
 sera e la mattina da una persona designata dall’azienda di macellazione.
-8 I cavalli devono essere macellati subito dopo la consegna se non esistono infra-
-
-strutture adeguate per un ricovero rispettoso.
-
 61
 
 455.1
 
 Protezione della natura e del paesaggio
 
+8 I cavalli devono essere macellati subito dopo la consegna se non esistono infra-
+
+strutture adeguate per un ricovero rispettoso.
 Art. 182
 
 Conduzione degli animali
@@ -4555,16 +4559,16 @@ per volatili:
 – proiettile captivo,
 – appropriata miscela di gas;
 
+455.1
+
+Protezione degli animali. O
+
 g.
 
 per struzioniformi:
 
 – proiettile captivo nel cervello,
 – elettronarcosi;
-
-455.1
-
-Protezione degli animali. O
 
 h.
 
@@ -4628,7 +4632,13 @@ individuare ed eliminare immediatamente i difetti tecnici che causano errori.
 3 La manutenzione degli apparecchi e degli impianti di stordimento, il controllo del
 
 loro funzionamento e l’eliminazione dei difetti devono essere documentati.
+
+63
+
+455.1
 Art. 187
+
+Protezione della natura e del paesaggio
 
 Dissanguamento
 
@@ -4636,13 +4646,6 @@ Dissanguamento
 
 principali nella regione del collo. Deve avvenire il più rapidamente possibile dopo lo
 stordimento e finché l’animale è incosciente.
-
-63
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Fino
 
 al sopraggiungere della morte per dissanguamento, gli animali soggetti
@@ -4665,7 +4668,7 @@ macellazione.
 2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
 
 degli animali da macello e il controllo delle carni secondo l’ordinanza del
-23 novembre 200525 concernente la macellazione e il controllo delle carni.
+23 novembre 200528 concernente la macellazione e il controllo delle carni.
 3 Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione
 
 degli animali nell’ambito della macellazione non sono riscossi emolumenti.
@@ -4687,14 +4690,8 @@ responsabile e rispettoso degli stessi.
 formazione, il perfezionamento e l’aggiornamento sono trasmessi in modo
 specifico tenendo conto delle specie o categorie animali con esigenze simili a livello
 di detenzione o trattamento.
-Art. 190
 
-Obbligo di aggiornamento, perfezionamento
-
-1 Devono seguire i corsi di aggiornamento per almeno quattro giorni sull’arco di
-
-quattro anni:
-25
+28
 
 64
 
@@ -4702,8 +4699,15 @@ RS 817.190
 
 Protezione degli animali. O
 
+Art. 190
+
 455.1
 
+Obbligo di aggiornamento, perfezionamento
+
+1 Devono seguire i corsi di aggiornamento per almeno quattro giorni sull’arco di
+
+quattro anni:
 a.
 
 i guardiani di animali;
@@ -4765,6 +4769,12 @@ a.
 
 una formazione specialistica professionale o universitaria oppure una formazione professionale o universitaria integrata da un perfezionamento specialistico;
 
+65
+
+455.1
+
+Protezione della natura e del paesaggio
+
 b.
 
 una formazione specialistica riconosciuta dall’UFV, non legata a una professione;
@@ -4773,12 +4783,6 @@ c.
 
 un corso riconosciuto dall’UFV che trasmetta conoscenze o competenze
 specialistiche;
-
-65
-
-455.1
-
-Protezione della natura e del paesaggio
 
 2 È considerata specialistica una formazione che fornisce le conoscenze necessarie
 
@@ -4821,7 +4825,7 @@ Professioni agricole
 a.
 
 la formazione di agricoltrice o agricoltore con certificato federale di formazione pratica di cui all’articolo 37 o con attestato federale di capacità di cui
-all’articolo 38 LFPr26;
+all’articolo 38 LFPr29;
 
 b.
 
@@ -4839,6 +4843,11 @@ una formazione equivalente per una professione specifica nel settore agricolo.
 2 Alla formazione agricola di cui al capoverso 1 è equiparata qualsiasi altra forma-
 
 zione professionale di cui all’articolo 37 o 38 LFPr integrata:
+
+29
+
+66
+
 a.
 
 da un corso di perfezionamento in ambito agricolo conseguito entro due anni
@@ -4848,34 +4857,30 @@ b.
 
 dall’attività pratica comprovata in un’azienda agricola per almeno tre anni.
 
+RS 412.10
+
+Protezione degli animali. O
+
 Art. 195
+
+455.1
 
 Guardiani di animali
 
 Ai sensi della presente ordinanza si intendono per guardiani di animali le persone
 titolari di:
-26
-
-66
-
-RS 412.10
-
-Protezione degli animali. O
-
-455.1
-
 a.
 
-un attestato federale di capacità di cui all’articolo 38 LFPr27;
+un attestato federale di capacità di cui all’articolo 38 LFPr30;
 
 b.
 
-un certificato di capacità secondo l’ordinanza del DFE del 22 agosto 198628
+un certificato di capacità secondo l’ordinanza del DFE del 22 agosto 198631
 concernente l’ottenimento del certificato di capacità di guardiano d’animali;
 
 c.
 
-un certificato di capacità rilasciato dall’UFV prima del 199829.
+un certificato di capacità rilasciato dall’UFV prima del 199832.
 
 Art. 196
 
@@ -4885,7 +4890,7 @@ Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 a.
 
 la formazione di pescatrice o pescatore professionista con attestato federale
-di capacità di cui all’articolo 42 LFPr30;
+di capacità di cui all’articolo 42 LFPr33;
 
 b.
 
@@ -4923,10 +4928,10 @@ rispettoso degli animali.
 
 della formazione.
 
-27
-28
-29
 30
+31
+32
+33
 
 RS 412.10
 [RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
@@ -5049,7 +5054,7 @@ Requisiti per i centri di formazione
 
 Le formazioni di cui all’articolo 203 possono essere offerte da:
 
-31
+34
 
 a.
 
@@ -5063,7 +5068,7 @@ c.
 
 un’altra organizzazione che dimostri di avere il personale docente qualificato
 per impartire tale formazione e che un’organizzazione accreditata secondo
-l’ordinanza del 17 giugno 199631 sull’accreditamento e sulla designazione
+l’ordinanza del 17 giugno 199634 sull’accreditamento e sulla designazione
 esegue un controllo esterno di qualità.
 
 RS 946.512
@@ -5114,14 +5119,14 @@ Ordinanze dell’Ufficio federale e sistema informatico centrale
 2 Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i
 
 risultati dei controlli ufficiali nel sistema informatico centrale di cui all’articolo 54a
-LFE32.33
+LFE35.36
 3 Esso redige i modelli per i formulari previsti nella presente ordinanza.
 4 Il modello di formulario per le domande di autorizzazione e le notifiche contiene i
 
 dati seguenti:
 
-32
-33
+35
+36
 
 70
 
@@ -5169,9 +5174,9 @@ Organi esecutivi cantonali
 1 Il veterinario cantonale dirige il servizio specializzato cantonale.
 2 Il Cantone impiega persone in numero tale da assicurare un’esecuzione efficace.
 
-Le esigenze sono disciplinate dall’ordinanza del 16 novembre 201134 concernente la
+Le esigenze sono disciplinate dall’ordinanza del 16 novembre 201137 concernente la
 formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel
-settore veterinario pubblico.35
+settore veterinario pubblico.38
 Art. 211
 
 Cauzione
@@ -5196,31 +5201,31 @@ sono più adempiuti oppure se, nonostante avvertimento, le condizioni e gli oner
 sono rispettati.
 3 Sono fatti salvi i provvedimenti di cui agli articoli 23 e 24 LPAn.
 
-Art. 212a36
+Art. 212a39
 
 Inserimento nel sistema informatico dei divieti di tenere animali
 
 Le autorità cantonali competenti provvedono affinché i divieti di tenere animali di
 cui all’articolo 23 LPAn vengano inseriti nel sistema informatico centrale secondo
-l’articolo 54a LFE37.
+l’articolo 54a LFE40.
 
-34
-35
-
-36
 37
+38
+
+39
+40
 
 RS 916.402
-Nuovo testo giusta il n. II 2 dell'all. 2 all'O del 16 nov. 2011 concernente la formazione, il
-perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per
-il Servizio veterinario pubblico, in vigore dal 1° gen. 2009 (RU 2008 5589).
+Nuovo testo giusta il n. II 2 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per il
+Servizio veterinario pubblico, in vigore dal 1° gen. 2009 (RU 2008 5589).
 RS 916.40
 
 71
 
 455.1
-Art. 212b38
+Art. 212b41
 
 Protezione della natura e del paesaggio
 
@@ -5231,7 +5236,7 @@ abbandono del procedimento pronunciate in applicazione della legislazione sulla
 protezione degli animali.
 
 Sezione 3: Controlli
-Art. 21339
+Art. 21342
 
 Aziende agricole detentrici di animali
 
@@ -5240,18 +5245,18 @@ Aziende agricole detentrici di animali
 alpaca, equini, suini, caprini, ovini, conigli e volatili domestici siano controllate.
 2 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-sono retti dall’ordinanza del 26 ottobre 201140 sul coordinamento dei controlli.
+sono retti dall’ordinanza del 26 ottobre 201143 sul coordinamento dei controlli.
 3 Il servizio specializzato cantonale redige annualmente, secondo le disposizioni
 
 dell’UFV, un rapporto sulla propria attività di controllo e sulle misure disposte.
 4 Le autorità cantonali competenti provvedono affinché i risultati dei controlli uffi-
 
-ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema informatico centrale di cui all’articolo 54a LFE41.
+ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema informatico centrale di cui all’articolo 54a LFE44.
 5 Un’organizzazione privata può essere incaricata di svolgere controlli unicamente
 
-se è accreditata secondo la norma europea ISO/IEC 1702042 «Criteri generali per il
+se è accreditata secondo la norma europea ISO/IEC 1702045 «Criteri generali per il
 funzionamento dei vari tipi di organismi che effettuano attività di ispezione» e
-secondo l’ordinanza del 17 giugno 199643 sull’accreditamento e sulla designazione.
+secondo l’ordinanza del 17 giugno 199646 sull’accreditamento e sulla designazione.
 Art. 214
 
 Detenzioni di animali selvatici soggette ad autorizzazione
@@ -5270,12 +5275,12 @@ di animali da compagnia, pensioni o rifugi per animali
 due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i
 controlli può essere prolungato fino a tre anni al massimo. Le borse di settore, i
 
-38
-39
-40
 41
 42
 43
+44
+45
+46
 
 72
 
@@ -5404,7 +5409,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 Sezione 2: Disposizioni transitorie e derogatorie
 Art. 221
 
-Disposizione transitoria della modifica del 27 giugno 200144
+Disposizione transitoria della modifica del 27 giugno 200147
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i
 bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è
@@ -5423,9 +5428,9 @@ animali.
 2 Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come
 
 gestori di un’azienda di detenzione professionale di cavalli non devono presentare
-l’attestato di formazione di cui all’articolo 31 capoverso 5.45
-44
-45
+l’attestato di formazione di cui all’articolo 31 capoverso 5.48
+47
+48
 
 74
 
@@ -5486,7 +5491,7 @@ entrano in vigore il 1° gennaio 2009.
 Protezione della natura e del paesaggio
 
 455.1
-Allegato 146
+Allegato 149
 (art. 10)
 
 Requisiti minimi per la detenzione di animali domestici
@@ -5508,7 +5513,7 @@ Categoria animale
 21 Larghezza
 22 Lunghezza
 
-46
+49
 
 76
 
@@ -7329,7 +7334,7 @@ Protezione degli animali. O
 
 455.1
 
-Allegato 247
+Allegato 250
 (art. 10)
 
 Requisiti minimi per la detenzione di animali selvatici (con o senza autorizzazione)
@@ -7362,7 +7367,7 @@ E.
 Per le specie che hanno particolari esigenze, ad esempio per quanto concerne l’umidità dell’aria, la temperatura, le caratteristiche del suolo
 o l’alimentazione, occorre tenere conto di tali esigenze anche se nella tabella non vi è alcuna indicazione in merito.
 
-47
+50
 
 93
 
@@ -11805,11 +11810,11 @@ d)
 3) 5) 4) 7) 9) 12) 13) 26)
 
 Varani terricoli di grossa taglia provenienti
-dalle zone aride48
+dalle zone aride51
 Varani terricoli di grossa taglia provenienti
 da zone semiaride
 V. bengalensis, V. komodoensis, V. nebulosus
-Varani arboricoli provenienti da zone umide49
+Varani arboricoli provenienti da zone umide52
 Varani semiacquatici di grossa taglia
 Varanus niloticus, V. ornatus, V. salvator
 Varani acquatici, Varanus mertensi
@@ -11918,12 +11923,12 @@ d)
 2) 5)10) 12)
 5) 12)
 
-Boidi di grossa taglia50
+Boidi di grossa taglia53
 Anaconde, Eunectes spp.
 
-48
-49
-50
+51
+52
+53
 
 121
 
@@ -12179,11 +12184,11 @@ d)
 
 d)
 
-Alligatori, gaviali, caimani, coccodrilli52
+Alligatori, gaviali, caimani, coccodrilli55
 Tuatara, Sphenodon spp.
 
-51
-52
+54
+55
 
 123
 
@@ -12283,7 +12288,7 @@ Specie
 Atractaspididae
 Vipere e crotali terricoli
 Viperidae, Viperinae e Crotalinae
-Viperidi e crotalini51
+Viperidi e crotalini54
 Viperidi e crotalini arboricoli
 Viperidae, Viperinae e Crotalinae
 Mocassino acquatico, Agkistrodon piscivorus
@@ -13452,7 +13457,7 @@ Protezione degli animali. O
 
 455.1
 
-Allegato 453
+Allegato 456
 (art. 165 cpv. 1 lett. f)
 
 Spazio minimo per il trasporto di animali da reddito
@@ -13460,7 +13465,7 @@ Osservazioni preliminari
 Le misure indicano lo spazio minimo medio per animale, non sono ammesse misure inferiori.
 A seconda della durata del trasporto, delle condizioni degli animali e delle condizioni climatiche può essere necessario aumentare i valori minimi.
 
-53
+56
 
 141
 
@@ -13733,7 +13738,7 @@ Protezione degli animali. O
 
 455.1
 
-Allegato 554
+Allegato 557
 (art. 225)
 
 Disposizioni transitorie
@@ -13741,7 +13746,7 @@ Osservazioni preliminari
 Nella colonna C sono indicati i periodi transitori relativi agli articoli elencati qui di seguito. Tali periodi transitori valgono soltanto per il campo
 d’applicazione menzionato nella colonna D. Durante il periodo transitorio devono essere osservate le condizioni di cui alla colonna E.
 
-54
+57
 
 145
 
@@ -15008,13 +15013,13 @@ Allegato 6
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 27 maggio 198155 sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 198158 sulla protezione degli animali è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...56
+...59
 
-55
-56
+58
+59
 
 158
 
