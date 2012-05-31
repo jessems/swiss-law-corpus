@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° gennaio 2012)
+del 16 marzo 2007 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -54,9 +54,7 @@ Contingenti doganali
 1 Le merci il cui quantitativo annuo importato con trattamento preferenziale è limi-
 
 tato (contingenti doganali) sono indicate nell’allegato 2.5
-2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
 
-federale dell’economia (DFE) può aumentare temporaneamente i contingenti per le
 RU 2007 875
 1
 RS 632.91
@@ -65,7 +63,8 @@ RS 632.10
 3
 RS 946.39
 4
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007 (RU 2007 7053).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigoe dal 1° gennaio 2008
+(RU 2007 7053).
 5
 Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
 (RU 2009 1149).
@@ -76,6 +75,9 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 200
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
+2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
+
+federale dell’economia (DFE) può aumentare temporaneamente i contingenti per le
 merci delle voci di tariffa 1701.1300/14006 dopo aver sentito gli ambienti interessati.
 3 Dopo aver sentito gli ambienti interessati, il DFE può aumentare o ridurre i contin-
 
@@ -127,8 +129,6 @@ Least Developed Countries) (allegato 1 colonna C) è esente da dazio.
 
 Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del
 debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna
-D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione
-temporanea termina dopo lo sdebitamento.
 
 6
 7
@@ -141,9 +141,11 @@ RS 0.632.11
 
 O sulle preferenze tariffali
 
-Art. 7
-
 632.911
+
+D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione
+temporanea termina dopo lo sdebitamento.
+Art. 7
 
 Cooperazione amministrativa
 
@@ -189,6 +191,22 @@ Diritto previgente: abrogazione
 
 L’ordinanza del 29 gennaio 199710 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
+
+8
+9
+10
+
+RS 946.39
+RS 946.201
+[RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
+1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
+
+3
+
+632.911
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
 Art. 1011
 Art. 11
 
@@ -196,23 +214,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-8
-9
-10
 11
 
-RS 946.39
-RS 946.201
-[RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
-1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
+4
+
 Abrogato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
 doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
 
-3
-
 632.911
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+O sulle preferenze tariffali
 
 Allegato 112
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
@@ -277,13 +288,7 @@ Brasile
 
 X
 
-BT
-
-Bhutan
-
 12
-
-4
 
 D E
 
@@ -301,23 +306,33 @@ saccarosio chimicamente puro, allo
 stato solido) della tariffa doganale
 svizzera non sono applicabili alle
 merci originarie di questo Paese.
-X
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2541 3781). Per l’Ucraina (n. II di detta mod.) nonché l’Arabia Saudita, il Bahrain e l’Oman (RU 2011 2539), la data d’entrata in vigore sarà determinata più tardi.
-Aggiornato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331, 2012 1507).
+(RU 2011 2541 3781). Giusta l'O del 9 mag. 2012 l’entrata in vigore per l’Ucraina é
+fissata al 1° giu. 2012 (RU 2012 2749). Per l’Arabia Saudita, il Bahrain e l’Oman
+(RU 2011 2539), la data d’entrata in vigore sarà determinata più tardi. Aggiornato dal
+n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale
+(RU 2011 3331, 2012 1507).
+
+5
 
 632.911
 
-O sulle preferenze tariffali
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 A
 
 B
 
+C
+
+BT
 BY
 BZ
 CD
+
+X
+
 CF
 CG
 CI
@@ -325,6 +340,7 @@ CK
 CM
 CN
 
+Bhutan
 Bielorussia
 Belize
 Repubblica Democratica
@@ -354,7 +370,6 @@ GD
 GE
 GH
 GM
-GN
 
 Costa Rica
 Cuba
@@ -374,13 +389,12 @@ Grenada
 Georgia
 Ghana
 Gambia
-Guinea
 
-C
-
-D E
+6
 
 X
+
+D E
 
 X
 
@@ -411,16 +425,12 @@ X
 X
 
 X
-X
 
 X
-
-X
-5
 
 632.911
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+O sulle preferenze tariffali
 
 A
 
@@ -428,6 +438,9 @@ B
 
 C
 
+D E
+
+GN
 GQ
 GT
 GW
@@ -447,6 +460,7 @@ KM
 KN
 KP
 
+Guinea
 Guinea Equatoriale
 Guatemala
 Guinea-Bissau
@@ -467,6 +481,13 @@ Saint Kitts e Nevis
 Corea del Nord
 
 X
+X
+
+X
+
+X
+
+X
 
 KZ
 LA
@@ -474,7 +495,6 @@ LC
 LK
 LR
 LY
-MD
 
 Kazakistan
 Laos
@@ -482,15 +502,6 @@ Santa Lucia
 Sri Lanka
 Liberia
 Libia
-Moldavia
-
-6
-
-X
-
-D E
-
-X
 
 X
 
@@ -526,14 +537,19 @@ X
 
 X
 
+7
+
 632.911
 
-O sulle preferenze tariffali
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 A
 
 B
 
+C
+
+MD
 ME
 MG
 MH
@@ -579,8 +595,8 @@ TH
 TJ
 TK
 TL
-TM
 
+Moldavia
 Montenegro
 Madagascar
 Isole Marshall
@@ -626,9 +642,8 @@ Thailandia
 Tagikistan
 Tokelau
 Timor Est
-Turkmenistan
 
-C
+8
 
 D E
 
@@ -659,22 +674,19 @@ X
 X
 
 X
-X
 
 X
-
-7
+X
 
 632.911
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+O sulle preferenze tariffali
 
 A
 
 B
 
-C
-
+TM
 TO
 TT
 TV
@@ -694,6 +706,7 @@ YE
 ZM
 ZW
 
+Turkmenistan
 Tonga
 Trinidad e Tobago
 Tuvalu
@@ -713,22 +726,24 @@ Jemen
 Zambia
 Zimbabwe
 
-8
-
-X
-X
-X
-
-X
-X
-X
-X
+C
 
 D E
 
+X
+X
+X
+
+X
+X
+X
+X
+
+9
+
 632.911
 
-O sulle preferenze tariffali
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Allegato 213
 (art. 3 e 4)
@@ -768,6 +783,8 @@ esente
 13
 
 14
+
+10
 
 10.—
 10.—
@@ -839,15 +856,16 @@ dal n. I cpv. 2 dell’O del 10 giu. 2011 (RU 2011 2541) e dal n. 11 dell’all.
 (RU 2011 3331).
 RS 632.10, all.
 
-9
-
 632.911
+
+O sulle preferenze tariffali
 
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 Fr./pezzo
@@ -903,8 +921,6 @@ Fr./pezzo
 49 10, 51 00
 59 10
 
-10
-
 esente
 esente
 esente
@@ -913,17 +929,6 @@ esente
 
 esente
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 esente
 esente
 
@@ -962,13 +967,25 @@ Fr./pezzo
 75.—
 75.—
 
-Contingenti doganali; disposizioni particolari
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+11
 
 632.911
 
-O sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1040,6 +1057,10 @@ esente
 
 15
 
+12
+
+elemento mobile
+
 Fr./pezzo
 
 25.—
@@ -1075,23 +1096,22 @@ esente
 esente
 esente
 
-miele d’acacia
-altro
-
 17.—
 20.—
 
-elemento mobile
-
-11
+miele d’acacia
+altro
 
 632.911
 
+O sulle preferenze tariffali
+
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 Fr./pezzo
@@ -1148,8 +1168,6 @@ Fr./pezzo
 90 50/90 51
 90 60/90 61
 
-12
-
 esente
 esente
 esente
@@ -1164,39 +1182,6 @@ esente
 esente
 esente
 esente
-5.—
-5.—
-esente
-esente
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-2.—
-2.—
-2.—
-2.—
-3.50
-5.—
-5.—
 5.—
 5.—
 
@@ -1206,13 +1191,47 @@ Fr./pezzo
 
 5.—
 
-Contingenti doganali; disposizioni particolari
+esente
+esente
+esente
+5.—
+esente
+esente
+esente
+esente
+esente
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+2.—
+2.—
+2.—
+2.—
+3.50
+5.—
+5.—
+5.—
+5.—
+
+13
 
 632.911
 
-O sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1270,6 +1289,8 @@ Fr./pezzo
 0714. 10 90, 20 90
 30 90, 40 90
 
+14
+
 Fr./pezzo
 
 5.—
@@ -1314,34 +1335,35 @@ esente
 10.—
 50 %
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+–.75
+–.75
+
 CN
 altri Paesi tranne CN
 aglio e pomodori, non mescolati: CN
 aglio e pomodori, non mescolati: altri
 Paesi tranne CN
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-–.75
-–.75
-
-13
-
 632.911
+
+O sulle preferenze tariffali
 
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 Fr./pezzo
@@ -1393,8 +1415,6 @@ Fr./pezzo
 0906. 20 00
 0908. 12 00, 22 00
 32 00
-
-14
 
 Fr./pezzo
 
@@ -1450,13 +1470,13 @@ esente
 5.—
 15.50
 
-Contingenti doganali; disposizioni particolari
+15
 
 632.911
 
-O sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1557,18 +1577,18 @@ esente
 esente
 esente
 
+16
+
 Fr./pezzo
 
 amaranto (Amaranthus L.) e kañiwa
 (Chenopodium pallidicaule)
 
-15
-
 632.911
 
-Voce di tariffa
+O sulle preferenze tariffali
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1676,8 +1696,6 @@ em
 em
 em
 
-16
-
 Fr./pezzo
 
 per usi tecnici
@@ -1725,11 +1743,13 @@ per usi tecnici
 per usi tecnici
 per usi tecnici
 
+17
+
 632.911
 
-O sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1819,38 +1839,38 @@ esente
 2001. 90 11
 90 20
 
+18
+
+esente
+esente
+em
+esente
+em
+esente
+em
+em
+esente
+em
+esente
+em
+em
+em
+em
+em
+esente
+esente
+
 contingente doganale annuale di 7 000 t
 peso netto, solo a uso commestibile, non
 per raffinazione)
 contingente doganale annuale di 10 000 t
 peso netto
 
-esente
-esente
-em
-esente
-em
-esente
-em
-em
-esente
-em
-esente
-em
-em
-em
-em
-em
-esente
-esente
-
-17
-
 632.911
 
-Voce di tariffa
+O sulle preferenze tariffali
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1941,8 +1961,6 @@ esente
 esente
 esente
 
-18
-
 esente
 
 Fr./pezzo
@@ -1987,11 +2005,13 @@ prugne
 14.—
 14.—
 
+19
+
 632.911
 
-O sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -2048,6 +2068,8 @@ Fr./pezzo
 2501. 00 10/
 2706. 0000
 
+20
+
 Fr./pezzo
 
 esente
@@ -2100,18 +2122,15 @@ non a base di frutta a granella
 
 esente
 esente
+esente
 
 Beedies
 
-esente
-
-19
-
 632.911
 
-Voce di tariffa
+O sulle preferenze tariffali
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -2167,8 +2186,6 @@ Fr./pezzo
 12 90/13 00
 19 90/70 00
 
-20
-
 Fr./pezzo
 
 esente
@@ -2201,6 +2218,9 @@ esente
 
 30 %
 
+CN
+altri Paesi tranne CN
+
 esente
 esente
 esente
@@ -2211,19 +2231,15 @@ esente
 
 1.—
 
-CN
-altri Paesi tranne CN
+21
 
 632.911
 
-O sulle preferenze tariffali
-
 Voce di tariffa
 
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
 Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
 applicabile Aliquota normale
 meno
 Fr./pezzo
@@ -2272,6 +2288,8 @@ Fr./pezzo
 6507. 00 00
 6601. 10 00/99 00
 
+22
+
 esente
 esente
 esente
@@ -2309,15 +2327,18 @@ esente
 esente
 esente
 
-21
+Contingenti doganali; disposizioni particolari
 
 632.911
 
+O sulle preferenze tariffali
+
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 Fr./pezzo
@@ -2325,23 +2346,9 @@ Fr./pezzo
 6602. 00 00/
 9706. 00 00
 
-22
-
-esente
-
 Fr./pezzo
 
-Contingenti doganali; disposizioni particolari
-
-O sulle preferenze tariffali
-
-632.911
-Allegato 2a16
-
-16
-
-Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053). Abrogato dal II cpv. 2
-dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
+esente
 
 23
 
@@ -2349,6 +2356,18 @@ dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
+Allegato 2a16
+
+16
+
+24
+
+Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053). Abrogato dal II cpv. 2
+dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
+
+O sulle preferenze tariffali
+
+632.911
 Allegato 3
 (art. 10)
 
@@ -2368,4 +2387,10 @@ chimicamente puro, allo stato solido):
 1° luglio 2008 – riduzione dell’80 % dell’aliquota normale
 1° luglio 2009 – riduzione completa
 
-24
+25
+
+632.911
+
+26
+
+Ordinamento tariffale a favore dei Paesi in sviluppo

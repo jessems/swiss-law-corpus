@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120101-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er janvier 2012)
+du 16 mars 2007 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -64,13 +64,11 @@ RS 632.10
 3
 RS 946.39
 4
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007 (RO 2007 7053).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 7053).
 5
 Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1149).
-6
-Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif
-des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 
 1
 
@@ -130,10 +128,13 @@ de produits originaires des pays les moins avancés (PMA)
 désendettement à laquelle la Suisse participe et qui ne sont pas encore désendettés
 (annexe 1, colonne D). Cette assimilation temporaire est levée au terme du désendettement.
 
+6
 7
 
 2
 
+Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif
+des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 RS 0.632.11
 
 O sur les préférences tarifaires
@@ -191,7 +192,6 @@ Art. 11
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
-
 8
 9
 10
@@ -300,11 +300,10 @@ originaires de ce pays.
 X
 
 Nouvelle teneur selon le ch. I al. 1 de l’O du 10 juin 2011, en vigueur depuis le
-1er juillet 2011 (RO 2011 2541 3781). Pour l’Ukraine (ch. II al. 2 de ladite modification),
-et pour l’Arabie saoudite, le Bahreïn et Oman (RO 2011 2539), la date d’entrée en
-vigueur sera fixée ultérieurement. Mise à jour selon le ch. 11 de l’annexe 3 à l’O du 22
-juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012
-(RO 2011 3331, 2012 1507).
+1er juillet 2011 (RO 2011 2541 3781). Selon l’O du 9 mai 2012, l’entrée en vigueur pour
+l’Ukraine est fixée au 1er juin 2012 (RO 2012 2749). Pour l’Arabie saoudite, le Bahreïn et
+Oman (RO 2011 2539), la date d’entrée en vigueur sera fixée ultérieurement. Mise à jour
+selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331, 2012 1507).
 
 632.911
 
