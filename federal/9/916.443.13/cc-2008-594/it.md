@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Ordinanza del 27 agosto 2008 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA)"
 short: "OITPA"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20110701-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione e il transito per via aerea
 di prodotti animali provenienti da Paesi terzi
 (OITPA)
-del 27 agosto 2008 (Stato 1° luglio 2011)
+del 27 agosto 2008 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 9 ottobre 19921 sulle derrate alimentari;
@@ -354,7 +354,7 @@ all’articolo 2 capoverso 3 lettera a ODAgr può essere importata soltanto se:
 10
 
 RU 2008 4869
-http://www.bvet.admin.ch/ein_ausfuhr/?lang=it
+www.bvet.admin.ch/ein_ausfuhr/?lang=it
 Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1569).
 RS 916.51
@@ -498,7 +498,7 @@ cantonali controllano l’adempimento degli oneri.
 15
 16
 
-Ora: l’art. 22 dell'O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di
+Ora: l’art. 21 dell'O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di
 origine animale (OESA).
 RS 916.441.22
 RS 916.441.22
@@ -769,24 +769,26 @@ Art. 25
 
 DVCE
 
-1 Il documento veterinario comune di entrata (DVCE) va compilato in tutte le sue
+1 Il documento veterinario comune di entrata (DVCE) deve essere compilato in tutte
 
-parti per ogni partita che deve essere controllata dal servizio veterinario di confine.
-La parte 1 viene compilata dalla persona soggetta all’obbligo di dichiarazione, le
-parti restanti dal servizio veterinario di confine. Per le partite di cui all’articolo 19
-capoverso 1 il DVCE non va compilato.
-2 Per quanto riguarda le partite importate da un importatore con sede nel territorio
+le sue parti per ogni partita controllata dal servizio veterinario di confine. La parte 1
+deve essere compilata elettronicamente dalla persona soggetta all’obbligo di dichiarazione mediante Traces, le parti restanti dal servizio veterinario di confine. Per le
+partite di cui all’articolo 19 capoverso 1 il DVCE non deve essere compilato.21
+21
 
-d’importazione o fatte transitare in uno Stato membro dell’Unione europea e aventi
-un peso superiore ai 30 chilogrammi, la parte 1 del DVCE deve essere compilata
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2863).
+
 11
 
 916.443.13
 
 Agricoltura
 
-elettronicamente mediante Traces. Per le altre partite la parte 1 del DVCE può
-essere presentata in formato cartaceo.
+2 Per i pesci e i prodotti della pesca destinati a privati esclusivamente per uso perso-
+
+nale, la parte 1 del DVCE può essere compilata in forma cartacea, purché il peso
+netto della partita non superi i 30 chilogrammi.22
 3 La persona soggetta all’obbligo di dichiarazione trasmette per fax la parte 1 del
 
 DVCE al servizio veterinario di confine prima dell’arrivo degli animali. Tale trasmissione funge da notificazione preventiva.
@@ -828,7 +830,7 @@ Controllo della selvaggina
 
 La selvaggina di pelo importata con la pelle e la selvaggina di piuma non spennata
 devono essere oggetto di autocontrollo nell’azienda di destinazione secondo le
-disposizioni dell’ordinanza del 23 novembre 200521 concernente la macellazione e il
+disposizioni dell’ordinanza del 23 novembre 200523 concernente la macellazione e il
 controllo delle carni, nonché di una sorveglianza veterinaria ufficiale.
 Art. 27
 
@@ -836,12 +838,9 @@ Controlli da parte dell’ufficio doganale
 
 1 Gli uffici doganali confiscano le partite di cui agli articoli 15 e 16 non conformi
 
-alle disposizioni dell’allegato 4 dell’ordinanza del DFE del 16 maggio 200722 sul
-controllo dell’importazione e del transito di animali e prodotti animali.23
-2 L’UFV provvede all’eliminazione delle partite confiscate secondo le disposizioni
+alle disposizioni dell’allegato 4 dell’ordinanza del DFE del 16 maggio 200724 sul
+controllo dell’importazione e del transito di animali e prodotti animali.25
 
-dell’OESA24.25
-21
 22
 23
 24
@@ -849,20 +848,22 @@ dell’OESA24.25
 
 12
 
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2863).
 RS 817.190
 RS 916.443.106
-Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1569).
-RS 916.441.22
 Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1569).
 
 Importazione e transito per via aerea di prodotti animali
 provenienti da Paesi terzi
 
-Art. 28
-
 916.443.13
+
+2 L’UFV provvede all’eliminazione delle partite confiscate secondo le disposizioni
+
+dell’OESA26.27
+Art. 28
 
 Prodotti animali sotto custodia dell’ufficio doganale
 
@@ -913,6 +914,9 @@ Partite non conformi
 
 1 L’importazione e il transito sono vietati se dai controlli risulta che:
 
+26
+27
+
 a.
 
 la partita non soddisfa le condizioni di importazione o di transito;
@@ -920,6 +924,16 @@ la partita non soddisfa le condizioni di importazione o di transito;
 b.
 
 la partita rappresenta un rischio per la salute umana o degli animali;
+
+RS 916.441.22
+Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1569).
+
+13
+
+916.443.13
+
+Agricoltura
 
 c.
 
@@ -934,12 +948,6 @@ vigenti; oppure
 e.
 
 il posto d’ispezione frontaliero non è riconosciuto per il controllo della categoria di prodotti animali in questione.
-
-13
-
-916.443.13
-
-Agricoltura
 
 2 Nei casi di cui al capoverso 1 il servizio veterinario di confine ordina senza indu-
 
@@ -988,6 +996,8 @@ Trattamento
 
 1 Il servizio veterinario di confine può decidere:
 
+14
+
 a.
 
 un trattamento o una trasformazione affinché il prodotto animale sia conforme alle disposizioni della legislazione sulle epizoozie e sulle derrate alimentari; oppure
@@ -996,18 +1006,15 @@ b.
 
 una trasformazione per scopi diversi dall’alimentazione umana o animale.
 
-2 Per il trattamento possono essere utilizzati soltanto i metodi ammessi dal diritto in
-
-materia di derrate alimentari, di alimenti per animali e di epizoozie. È vietato effettuare diluizioni.
-
-14
-
 Importazione e transito per via aerea di prodotti animali
 provenienti da Paesi terzi
 
-Art. 34
-
 916.443.13
+
+2 Per il trattamento possono essere utilizzati soltanto i metodi ammessi dal diritto in
+
+materia di derrate alimentari, di alimenti per animali e di epizoozie. È vietato effettuare diluizioni.
+Art. 34
 
 Confisca
 
@@ -1051,7 +1058,7 @@ Art. 37
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 18 aprile 200726 concernente l’importazione e il transito per via
+L’ordinanza del 18 aprile 200728 concernente l’importazione e il transito per via
 aerea di prodotti animali provenienti da Paesi terzi è abrogata.
 Art. 38
 
@@ -1063,8 +1070,7 @@ Art. 39
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
-
-26
+28
 
 [RU 2007 2755, 2008 2275 n. II 5]
 
@@ -1074,9 +1080,9 @@ La presente ordinanza entra in vigore il 1° ottobre 2008.
 
 Agricoltura
 
-Allegato 127
+Allegato 129
 
-27
+29
 
 16
 
@@ -1091,9 +1097,9 @@ Allegato 2
 (art. 38)
 
 Modifica del diritto vigente
-…28
+…30
 
-28
+30
 
 Le mod. possono essere consultate alla RU 2008 4173.
 
