@@ -4,8 +4,8 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte)"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20070201-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui principi generali della costituzione di scorte
 531.211
 
 (Ordinanza sulla costituzione di scorte)
-del 6 luglio 1983 (Stato 19 dicembre 2006)
+del 6 luglio 1983 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 8, 10, 10a, 11, 16, 27, 28 capoverso 4, 52, 55, 56 e 57 della legge
@@ -41,8 +41,8 @@ Deroghe riservate
 
 Il Consiglio federale può derogare all’articolo 1 qualora l’approvvigionamento in
 beni e servizi d’importanza vitale sia seriamente minacciato o perturbato a causa di
-un conflitto armato o di altri eventi egemonici e non si possa rimediare altrimenti alla
-situazione.
+un conflitto armato o di altri eventi egemonici e non si possa rimediare altrimenti
+alla situazione.
 
 RU 1983 956
 1
@@ -54,7 +54,7 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 200
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
 4
-Abrogato dal n. I dell’O del 25 apr. 2001 (RU 2001 1448).
+Abrogato dal n. I dell’O del 25 apr. 2001, con effetto dal 1° lug. 2001 (RU 2001 1448).
 5
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
@@ -73,9 +73,9 @@ Scorte domestiche
 le) informa periodicamente la popolazione sulla necessità di costituire scorte domestiche.
 2 Le scorte costituite per il proprio fabbisogno da un’economia domestica o da una
 
-persona sola rimangono a disposizione dei proprietari anche in caso di emanazione di
-prescrizioni sul disciplinamento delle merci e non sono computate sui contingenti cui
-questi hanno diritto.
+persona sola rimangono a disposizione dei proprietari anche in caso di emanazione
+di prescrizioni sul disciplinamento delle merci e non sono computate sui contingenti
+cui questi hanno diritto.
 3 ...6
 
 Sezione 2: Costituzione di scorte obbligatorie7
@@ -88,7 +88,8 @@ Costituzione imperativa e volontaria di scorte obbligatorie
 di scorte sottostanno alla costituzione imperativa di scorte obbligatorie.
 2 I beni d’importanza vitale per i quali non è prescritta la costituzione di scorte
 
-possono, su una base facoltativa, essere oggetto di contratti per la costituzione volontaria di scorte obbligatorie.
+possono, su una base facoltativa, essere oggetto di contratti per la costituzione
+volontaria di scorte obbligatorie.
 Art. 6
 
 Contratti per la costituzione di scorte obbligatorie
@@ -118,7 +119,7 @@ ogni luogo di deposito.
 
 2
 
-Abrogato dal n. I dell’O del 25 apr. 2001 (RU 2001 1448).
+Abrogato dal n. I dell’O del 25 apr. 2001, con effetto dal 1° lug. 2001 (RU 2001 1448).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
@@ -143,9 +144,8 @@ Costituzione di scorte obbligatorie da parte di terzi o in comune
 
 di scorte obbligatorie può prevedere che il depositario possa trasferire una parte del
 suo obbligo di costituire scorte a un terzo qualificato (costituzione di scorte obbligatorie da parte di terzi).
-2 Sono considerati terzi anche le società la cui attività principale consiste nella ge-
-
-stione di depositi con scorte obbligatorie per un determinato ramo dell’economia
+2 Sono considerati terzi anche le società la cui attività principale consiste nella
+gestione di depositi con scorte obbligatorie per un determinato ramo dell’economia
 (costituzione di scorte obbligatorie in comune).
 3 Il Dipartimento federale dell’economia (Dipartimento) determina mediante istru-
 
@@ -178,18 +178,17 @@ al momento dell’allestimento dell’imposta federale diretta sono ammesse le s
 rettifiche di valore:
 a.
 
-per la costituzione imperativa di scorte obbligatorie, al massimo il 50% del
-prezzo di base;
+per la costituzione imperativa di scorte obbligatorie, al massimo il 50 per
+cento del prezzo di base;
 
 b.
 
-per la costituzione volontaria di scorte obbligatorie, al massimo l’80% del
-prezzo d’acquisto o di produzione; se è inferiore, il prezzo effettivo della
-merce serve di base per calcolare la rettifica di valore.
+per la costituzione volontaria di scorte obbligatorie, al massimo l’80 per cento del prezzo d’acquisto o di produzione; se è inferiore, il prezzo effettivo
+della merce serve di base per calcolare la rettifica di valore.
 
-2 La tassazione di riserve latenti risultanti dalle rettifiche di valore giusta il capoverso
-1 avviene al momento della liquidazione di queste ultime.
+2 La tassazione di riserve latenti risultanti dalle rettifiche di valore giusta il capover-
 
+so 1 avviene al momento della liquidazione di queste ultime.
 12
 13
 14
@@ -206,9 +205,11 @@ Difesa economica
 
 3 Qualora in seguito a una modifica del contratto effettuata dall’Ufficio federale il
 
-contenuto delle riserve non sia più soggetto alla costituzione di scorte obbligatorie, la
-liquidazione della rettifica di valore non più giustificata può essere ripartita in modo
-lineare su tre periodi fiscali al massimo. Se liquida volontariamente la rettifica di valore, il depositario della scorta obbligatoria non ha il diritto di procedere a una ripartizione.
+contenuto delle riserve non sia più soggetto alla costituzione di scorte obbligatorie,
+la liquidazione della rettifica di valore non più giustificata può essere ripartita in
+modo lineare su tre periodi fiscali al massimo. Se liquida volontariamente la rettifica
+di valore, il depositario della scorta obbligatoria non ha il diritto di procedere a una
+ripartizione.
 4 Le
 
 disposizioni dei capoversi 1 e 2 si applicano per analogia all’allestimento
@@ -255,8 +256,8 @@ Art. 10a15
 
 Obbligo di fornire informazioni
 
-L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici (Swissmedic) mettono, nella dovuta forma, i dati necessari per le autorizzazioni e
-le importazioni, in particolare le dichiarazioni doganali, a disposizione dell’Ufficio
+L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici (Swissmedic) mettono, nella dovuta forma, i dati necessari per le autorizzazioni
+e le importazioni, in particolare le dichiarazioni doganali, a disposizione dell’Ufficio
 federale e delle organizzazioni da esso incaricate di rilasciare i permessi d’importazione o di censire i depositari delle scorte obbligatorie.
 
 15
@@ -275,23 +276,36 @@ Fondi di garanzia e istituzioni analoghe
 
 1 Se un ramo economico costituisce un fondo di garanzia o istituzioni analoghe per
 
-assicurare la costituzione delle scorte obbligatorie e i compiti connessi sono affidati a
-una corporazione, gli statuti devono determinare giusta quali criteri generali si potranno prelevare contributi sulle importazioni o su merci che vengono messe in
+assicurare la costituzione delle scorte obbligatorie e i compiti connessi sono affidati
+a una corporazione, gli statuti devono determinare giusta quali criteri generali si
+potranno prelevare contributi sulle importazioni o su merci che vengono messe in
 commercio per la prima volta e versare indennità ai depositari delle scorte obbligatorie al fine di sopperire alle spese di deposito e al rischio di un ribasso dei prezzi,
 nonché di ammortare le merci oggetto delle scorte obbligatorie.
-2 Le disposizioni emanate da una corporazione per precisare i diritti e gli obblighi dei
+2 Le corporazioni devono sottoporre per approvazione all’Ufficio federale mediante
 
-membri e fondate sugli statuti approvati dal Dipartimento (art. 10 cpv. 2 LAP) devono essere sottoposte per approvazione all’Ufficio federale. L’approvazione dei
-contributi versati ai fondi di garanzia avviene sotto forma di decisione.17
+richiesta motivata:
+a.
+
+le disposizioni emanate per precisare i diritti e gli obblighi dei membri e
+fondate sugli statuti approvati dal Dipartimento;
+
+b.
+
+le decisioni in merito ai contributi versati ai fondi di garanzia. 17
+
+2bis L’approvazione avviene sotto forma di decisione.18
 3 I fondi di garanzia e altre istituzioni analoghe devono essere esaminati almeno una
+
 volta all’anno da organi di controllo o di revisione indipendenti. Questi presentano
 annualmente all’Ufficio federale un rapporto sull’estensione e sul risultato dell’esame.
-4 L’Ufficio federale o il servizio designato dal Dipartimento vigila in particolare
+4 L’Ufficio federale vigila affinché i mezzi finanziari dei fondi di garanzia e di altre
+istituzioni analoghe siano usati conformemente al loro scopo e affinché i contributi
+riscossi siano proporzionati al fabbisogno finanziario. Se l’utilizzo dei mezzi
+finanziari non avviene conformemente al loro scopo o i contributi non sono
+proporzionati al fabbisogno finanziario, l’Ufficio federale impone alla corporazione
+interessata di effettuare gli adattamenti necessari.19
 
-affinché i mezzi finanziari dei fondi di garanzia e di altre istituzioni analoghe siano
-usati conformemente al loro scopo e affinché i contributi riscossi siano proporzionati
-al fabbisogno finanziario.18
-Art. 11a19
+Art. 11a20
 
 Fissazione del livello massimo dei contributi ai fondi di garanzia
 
@@ -304,19 +318,21 @@ zione degli obblighi dell’OMC, detti montanti sono ridotti nella stessa propor
 dell’aliquota doganale per le merci interessate.
 3 È possibile derogare a tale regola qualora gli obiettivi di approvvigionamento eco-
 
-nomico del Paese siano minacciati dall’abbassamento dei contributi ai fondi di garanzia o i mezzi disponibili dei fondi di garanzia in questione permettano di ridurre i
-contributi in misura maggiore.
+nomico del Paese siano minacciati dall’abbassamento dei contributi ai fondi di ga-
 
 16
 17
 18
 19
+20
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
-Secondo per. introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007
-(RU 2006 5341).
-Introdotto dal n. I dell’O del 15 gen. 2003, in vigore dal 1° lug. 2001 (RU 2003 251).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2579).
+Introdotto dal n. I dell’O del 25 apr. 2012, in vigore dal 1° giu. 2012 (RU 2012 2579).
+Introdotto dal n. I dell’O del 15 gen. 2003 (RU 2003 251). Nuovo testo giusta il n. I
+dell’O del 25 apr. 2012, in vigore dal 1° giu. 2012 (RU 2012 2579).
 Introdotto dal n.I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995 (RU 1995 1796).
 
 5
@@ -325,14 +341,19 @@ Introdotto dal n.I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995 (RU 19
 
 Difesa economica
 
-Sezione 3:20 Liberazione di scorte obbligatorie in caso di grave penuria
+ranzia o i mezzi disponibili dei fondi di garanzia in questione permettano di ridurre i
+contributi in misura maggiore.
+
+Sezione 3:21 Liberazione di scorte obbligatorie in caso di grave penuria
 Art. 12
-1 Il Dipartimento può ordinare la liberazione di scorte obbligatorie se le perturbazioni
+1 Il Dipartimento può ordinare la liberazione di scorte obbligatorie se le perturbazio-
 
-dei mercati generano situazioni di grave penuria (Titolo terzo LAP). Esso può subordinare la liberazione a determinate condizioni.
-2 L’Ufficio federale disciplina con i depositari delle scorte obbligatorie la liberazione
+ni dei mercati generano situazioni di grave penuria (Titolo terzo LAP). Esso può
+subordinare la liberazione a determinate condizioni.
+2 L’Ufficio federale disciplina con i depositari delle scorte obbligatorie la liberazio-
 
-nel singolo caso. A tal fine, nell’ambito della costituzione imperativa di scorte obbligatorie, esso fa capo alle organizzazioni interessate dell’economia.
+ne nel singolo caso. A tal fine, nell’ambito della costituzione imperativa di scorte
+obbligatorie, esso fa capo alle organizzazioni interessate dell’economia.
 
 Sezione 4: Rilevamenti statistici
 Art. 13
@@ -343,7 +364,7 @@ d’importanza vitale devono essere coordinati con le altre statistiche federali
 2 L’Ufficio federale può utilizzare per fini statistici i dati ottenuti nell’esecuzione.
 
 Sezione 5: Disposizioni finali
-Art. 1421
+Art. 1422
 
 Esecuzione
 
@@ -355,14 +376,7 @@ economico del Paese, ai Cantoni o a corporazioni di diritto pubblico o privato n
 2 Sentite le cerchie economiche interessate, il Dipartimento emana istruzioni d’ese-
 
 cuzione relative alla costituzione delle scorte obbligatorie all’attenzione delle corporazioni che amministrano un fondo di garanzia o istituzioni analoghe.
-Art. 15
 
-Abrogazione
-
-L’ordinanza del 15 luglio 195822 concernente la preparazione della difesa nazionale
-economica (misure preparatorie e misure da prendere in tempi malsicuri) è abrogata.
-
-20
 21
 22
 
@@ -372,13 +386,18 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 (RU 2001 1448).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
-[RU 1958 482, 1959 599, 1969 81 n. II lett. E n. 10]
 
 Costituzione di scorte
 
-Art. 16
+Art. 15
 
 531.211
+
+Abrogazione
+
+L’ordinanza del 15 luglio 195823 concernente la preparazione della difesa nazionale
+economica (misure preparatorie e misure da prendere in tempi malsicuri) è abrogata.
+Art. 16
 
 Disposizione transitoria
 
@@ -390,6 +409,10 @@ Art. 17
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1983.
+
+23
+
+[RU 1958 482, 1959 599, 1969 81 n. II lett. E n. 10]
 
 7
 
