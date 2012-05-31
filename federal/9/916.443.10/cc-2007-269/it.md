@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20120101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali
 (OITE)
-del 18 aprile 2007 (Stato 1° gennaio 2012)
+del 18 aprile 2007 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 e 15 della legge federale del 16 dicembre 20051 sulla protezione
@@ -139,8 +139,9 @@ i.
 impresa che presta servizi di sdoganamento: azienda di servizio che garantisce il collegamento tra le compagnie aeree e le imprese di spedizione;
 
 j.14 partita: un numero di animali della stessa specie o di prodotti animali dello
-stesso genere che vengono trasportati con lo stesso mezzo di trasporto, che
-provengono dallo stesso Stato o dalla stessa regione in caso di regionalizzazione per ragioni di polizia sanitaria, e sono destinati allo stesso destinatario;
+stesso genere trasportati con lo stesso mezzo di trasporto, provenienti dallo
+stesso Stato o, in caso di regionalizzazione per ragioni di polizia sanitaria,
+dalla stessa regione, destinati allo stesso destinatario e che, qualora si tratti
 7
 
 8
@@ -168,15 +169,15 @@ RS 453
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 RS 631.0
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
+(RU 2012 2855).
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
-per le partite provenienti da Paesi terzi l’omogeneità dei prodotti animali è
-garantita dall’indicazione della categoria corrispondente nel DVCE;
+di animali e prodotti animali provenienti da un Paese terzo, possono figurare
+sullo stesso DVCE;
 k.
 
 DVCE: il documento veterinario comune di entrata secondo il regolamento
@@ -243,7 +244,7 @@ ulteriore controllo dell’imballaggio, della temperatura e del valore pH;
 GU L 49 del 19.2.2004, pag. 11.
 GU L 21 del 28.1.2004, pag. 11.
 GU L 94 del 31.03.2004, pag. 63.
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 RS 916.441.22
 
@@ -530,7 +531,7 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 (RU 2008 4157).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 RS 916.441.22
 
@@ -597,12 +598,12 @@ di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del C
 riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera;
 versione secondo GU L 54 del 26.2.2011, pag. 1.
 Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-http://www.bvet.admin.ch/ein_ausfuhr/01707/01712/index.html?lang=it
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+www.bvet.admin.ch/ein_ausfuhr/01707/01712/index.html?lang=it
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
@@ -670,7 +671,7 @@ epizoozie, sulla protezione degli animali e sulle derrate alimentari.
 43
 44
 
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 Nuovo termine giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -875,7 +876,7 @@ b.
 
 proteine animali trasformate ai sensi dell’allegato I numero 5 del regolamento (UE) n. 142/2011.
 
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 RS 916.441.22
 V. nota relativa all’art. 14 cpv. 2 lett. b.
@@ -949,11 +950,11 @@ certificati e sulle condizioni di cui al presente articolo.62
 61
 62
 
-Nuovo testo giusta il n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
+Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1567).
-Nuovo testo giusta il n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
+Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1567).
-Introdotto dal n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009 (RU 2009 1567).
+Introdotto dal n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009 (RU 2009 1567).
 
 13
 
@@ -1018,7 +1019,7 @@ presente ordinanza.
 
 14
 
-Introdotto dal n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009 (RU 2009 1567).
+Introdotto dal n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009 (RU 2009 1567).
 RS 817.02
 RS 812.21
 
@@ -1102,7 +1103,7 @@ sufficiente di veterinari ufficiali e, se necessario, di assistenti specializzat
 66
 67
 
-Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 6 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
