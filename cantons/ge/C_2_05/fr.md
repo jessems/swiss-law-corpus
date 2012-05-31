@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/176390/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/176391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ h) corriger un éventuel déséquilibre sur le marché de la formation professio
 i) développer la qualité de la formation et les innovations dans celle-ci.
 3 L’Etat encourage par des subventions et d’autres mesures les buts mentionnés aux lettres a à i de l’alinéa 2 du présent article.
 Art. 4 Autorités compétentes
-1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la culture et du sport (7) (ci-après : département)
+1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la culture et du sport (8) (ci-après : département)
 comme département compétent chargé de l’exécution de la loi fédérale et des dispositions d’application.
 2 Sont réservées les compétences dévolues par la loi à d’autres autorités ou aux organisations du monde du travail.
 Art. 5 Organe d’application
@@ -470,7 +470,7 @@ d) adopter les décisions de taxation d’office lorsqu’un employeur ou une em
 son calcul; si l’employeur persiste à ne pas remplir ses obligations les années suivantes, le montant de la taxation d’office est majoré;
 e) procéder au recouvrement de la cotisation.
 Art. 66 Recours et force exécutoire des décisions
-1 Les décisions prises en application de l’article 65, lettres a, b et d, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice. (9)
+1 Les décisions prises en application de l’article 65, lettres a, b et d, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice. (10)
 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
 3 Sont assimilées à un jugement exécutoire, au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par les caisses
 d’allocations familiales qui n’ont pas fait l’objet d’un recours dans les 30 jours suivant leur notification.
@@ -488,7 +488,7 @@ Art. 70 Conditions de prise en charge des mesures
 2 L’unanimité des parties est requise pour l’acceptation par la direction de la fondation (5) des requêtes présentées.
 3 La direction de la fondation (5) établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
 Art. 71 Recours
-Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (10).
+Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (11).
 Art. 71A(5) Approbation des statuts
 Les statuts de la fondation, tels qu'ils ont été adoptés par les membres de la fondation le 7 octobre 2008, sont approuvés.
 
@@ -544,7 +544,7 @@ Art. 77 Règlement du conseil interprofessionnel pour la formation
 L’organisation du conseil interprofessionnel pour la formation est précisée par voie réglementaire.
 Art. 78 Commissions de formation professionnelle
 1 Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation professionnelle par profession ou champ professionnel, dont les
-membres sont nommés par le Conseil d'Etat.(8)
+membres sont nommés par le Conseil d'Etat.(9)
 2 Les commissions de formation professionnelle ont pour tâche de veiller au bon fonctionnement de la formation professionnelle, dans l’ensemble des filières aux niveaux secondaire et
 tertiaire non universitaire, et de faire toutes les propositions nécessaires à son développement et à son amélioration.
 3 L’organisation des commissions de formation professionnelle est définie par voie réglementaire.
@@ -573,8 +573,8 @@ concernées.
 associations professionnelles.
 Art. 81 Membres des commissions de formation professionnelle
 1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les conditions posées par la loi sur les commissions officielles, du 18 septembre
-2009, et en outre présenter toute garantie de moralité.(8)
-2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (8)
+2009, et en outre présenter toute garantie de moralité.(9)
+2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (9)
 Art. 82 Commission de validation des acquis
 1 Selon les besoins, l’office constitue pour chaque domaine de formation une commission de validation des acquis dont la composition est la suivante :
 a) des personnes représentant à part égale les organisations du monde du travail représentatives du domaine de formation concerné;
@@ -606,7 +606,7 @@ c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans 
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
-Art. 86(11) Compétences pénales
+Art. 86(12) Compétences pénales
 1 Le département prononce l'amende et l'avertissement prévus à l'article 85 de la présente loi; il peut déléguer cette compétence à l'un de ses services.
 2 L'article 357 du code de procédure pénale suisse, du 5 octobre 2007, s'applique.
 Art. 87 Compétence disciplinaire
@@ -619,278 +619,9 @@ Art. 89 Clause abrogatoire
 La loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, est abrogée.
 Art. 90 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 91 Dispositions transitoires
-Jusqu'à l'entrée en vigueur d'une nouvelle loi en matière d'encouragement aux études et à la formation professionnelle, les articles 3, alinéa 2, 75, alinéas 4 et 5, 85, alinéa 2, 86, lettres
-d et h, 96 à 119F et 120A de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, demeurent applicables (voir annexe ci-dessous).
-
-ANNEXE
-
-Extrait de la loi sur l’orientation, la formation
-professionnelle et le travail des jeunes gens
-Tableau historique
-du 21 juin 1985
-
-Le GRAND CONSEIL de la République et canton de Genève
-décrète ce qui suit :
-Art. 3 Office pour l’orientation, la formation professionnelle et continue
-1 Par délégation du département, l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office) est chargé, en collaboration avec les services de l’Etat, de
-l’application des dispositions de la présente loi.
-2 Sont réservées les compétences dévolues par la loi au service des allocations d’études et d’apprentissage ainsi qu’à l’office cantonal de l’inspection et des relations du travail.
-
-Titre IV Perfectionnement professionnel
-Chapitre I Encouragement
-Art. 75 Bénéficiaires et aides financières
-1 L’office encourage toute mesure facilitant aux intéressés la fréquentation de cours ou de stages.
-2 Il développe notamment des stratégies d’information diversifiées et efficaces, dirigées vers la population concernée, sur les moyens et mesures à disposition et tient à jour une
-documentation à cet effet.
-3 Toute personne majeure qui a travaillé pendant un an au moins dans l’une des professions faisant l’objet d’un règlement d’apprentissage peut être admise à suivre l’enseignement
-professionnel.
-4 L’office peut venir en aide aux participants aux cours et stages organisés par les institutions d’utilité publique et les associations professionnelles, notamment en leur accordant des
-exonérations et remboursements de textes, ainsi que des allocations et des prêts.
-5 Le règlement précise les conditions et limites des aides financières accordées.
-
-3e partie Dispositions complémentaires de droit cantonal
-Titre I Formation et perfectionnement professionnels
-Chapitre I Champ d’application
-Art. 85 Champ d’application
-1 La présente loi et les dispositions du titre III (art. 6 à 49, formation professionnelle de base) de la loi fédérale s’appliquent également et par analogie :
-a) à la formation requise pour l’exercice des professions non soumises à la loi fédérale à condition que leur règlement d’apprentissage et d’examen ait été édicté par le Conseil
-d’Etat;
-b) aux professions soumises à la loi fédérale sur l’agriculture, du 3 octobre 1951, sous réserve des dispositions contraires de celle-ci.
-2 L’office applique également à l’égard de personnes ne justifiant pas d’une formation professionnelle de base les mesures prévues aux articles 72 à 75 de la présente loi, dans les
-limites de l’article 116.
-
-Chapitre II Encouragement à la formation et au perfectionnement professionnels
-Section 1 Généralités
-Art. 86 Mesures
-Le département prend, d’entente avec les associations professionnelles, le conseil central interprofessionnel et les commissions d’apprentissage, toutes les mesures utiles pour
-permettre aux majeurs comme aux mineurs de recevoir une formation de base, y compris la culture générale, un perfectionnement professionnel et une formation continue, compte tenu
-de leurs aptitudes personnelles et/ou professionnelles et de leurs intentions, notamment :
-a) il favorise la création de places d’apprentissage en nombre suffisant dans l’économie par des mesures permettant d’augmenter le nombre des apprentis et par l’extension des
-écoles professionnelles à temps plein;
-b) il met tout en œuvre pour que, dans toutes les professions faisant l’objet d’un règlement d’apprentissage, les apprentis bénéficient de cours d’introduction dans les meilleures
-conditions, ainsi que, selon les besoins, de stages interentreprises ou de cours spéciaux;
-c) il favorise les contacts entre les apprentis des écoles techniques et professionnelles et les entreprises, notamment par des stages dans l’économie organisés en collaboration
-avec les directions d’écoles;
-d) il accorde aux apprentis et aux élèves des ateliers de préapprentissage des allocations d’apprentissage, le cas échéant, des subsides pour l’achat d’outillage et d’ouvrages
-professionnels;
-e) il encourage par des subventions et par d’autres mesures l’assistance pédagogique aux apprentis, au besoin il veille à l’organisation de celle-ci, notamment par des cours
-d’appui, de rattrapage et de dépannage, afin de leur permettre de réussir leur formation professionnelle;
-f) il délivre des récompenses aux meilleurs apprentis et élèves;
-g) il encourage les institutions spécialisées pour l’éducation professionnelle des invalides, les oeuvres d’entraide professionnelle, les foyers d’apprentis et de jeunes travailleurs;
-h) il s’assure que tout intéressé a la possibilité de suivre des cours en vue de son perfectionnement professionnel, de son recyclage ou de sa reconversion; il facilite leur
-fréquentation en accordant des remboursements de taxes de cours, des prêts et des subsides pour l’achat d’outillage et d’ouvrages professionnels ainsi que des allocations;
-i) il participe à la gestion du fonds prévu à l’article 87, avec les associations professionnelles;
-j) il favorise et encourage la formation continue des adultes en octroyant des chèques annuels de formation, conformément aux articles 9, 10, 11 et 12, de la loi sur la formation
-continue des adultes, du 18 mai 2000 (ci‑après : la loi sur la formation continue);
-
-k) il promeut les bilans de compétence et met en œuvre un système de validation et de reconnaissance des acquis.
-
-Section 4 Allocations d’apprentissage
-Art. 96 Généralités
-En vue d’encourager la formation professionnelle au sens de l’article 86, le département accorde des allocations d’apprentissage aux apprentis et, par analogie, aux jeunes gens en
-formation élémentaire ou pratique et aux élèves des ateliers de préapprentissage.
-Art. 97 Bénéficiaires
-1 A droit automatiquement à une allocation d’apprentissage :
-a) l’apprenti genevois;
-b) l’apprenti confédéré :
-1° dont le répondant est domicilié dans le canton,
-2° dont le répondant est domicilié en zone frontalière et travaille dans le canton;
-c) l’apprenti étranger :
-1° dont le répondant est domicilié dans le canton et a résidé en Suisse depuis 3 ans au moment de l’entrée en apprentissage,
-2° dont le répondant est au bénéfice depuis 3 ans d’un permis de travailleur frontalier,
-3° dont le répondant est domicilié dans le canton et jouit du statut de réfugié accordé par l’autorité fédérale compétente.
-2 Les conditions d’octroi définies dans la présente section pour les apprentis s’appliquent également :
-a) aux jeunes gens en formation élémentaire ou pratique;
-b) aux élèves des ateliers de préapprentissage;
-c) aux personnes désirant se préparer à l’examen de fin d’apprentissage, pour autant qu’elles réalisent les conditions préalables posées par l’article 41, alinéa 1, de la loi fédérale.
-3 La présente section n’est pas applicable aux apprentis formés dans les écoles au sens des articles 52 et 53 de la présente loi.
-Art. 98 Définitions
-Répondant
-
-1 Par répondant, il faut entendre :
-a) les parents ou, à défaut d’autorité parentale conjointe, celui des parents qui a la garde de l’apprenti mineur;
-b) à défaut de parent ayant la garde, celui des parents qui pourvoit effectivement à l’entretien de l’apprenti mineur;
-c) celui des parents qui a pourvu, de manière prépondérante et durable, pendant sa minorité, à l’entretien de l’apprenti majeur.
-2 En l’absence d’un répondant au sens de l’alinéa 1, est considéré comme son propre répondant :
-a) l’orphelin de père et de mère;
-b) l’apprenti dont le service de protection des mineurs ou le service des tutelles d’adultes apporte la preuve qu’il n’a plus, au sens social et économique, de groupe familial à la
-suite d’une rupture durable des rapports avec ses parents ou ses répondants.
-3 Est considéré également comme son propre répondant, l’apprenti, dont les parents ne sont pas domiciliés en Suisse, qui jouit d’un statut de réfugié accordé par l’autorité fédérale
-compétente et qui a obtenu le droit d’asile dans notre canton.
-Groupe familial
-
-4 Par groupe familial, il faut entendre :
-a) les parents;
-b) les enfants mineurs et majeurs qui sont apprentis ou étudiants;
-c) les autres enfants de moins de 20 ans non salariés;
-d) les enfants de moins de 20 ans salariés qui n’ont pas un domicile séparé.
-Revenu du groupe familial
-
-5 Par revenu du groupe familial, il faut entendre la somme composée :
-a) des revenus bruts du répondant et de son conjoint ou partenaire enregistré, après déduction du total des allocations familiales reçues, jusqu’à concurrence du montant fixé par
-la législation genevoise sur les allocations familiales;(1)
-b) du total des revenus des enfants de moins de 20 ans qui font ménage commun, des apprentis et des étudiants, après déduction d’une franchise égale à autant de fois 7 460 F
-que la famille compte d’enfants âgés de plus de 15 ans mais de moins de 20 ans qui font ménage commun, d’apprentis et d’étudiants;
-c) du 1 /15 de la fortune nette totale de l’ensemble des personnes appartenant au groupe familial, après déduction d’une franchise de 30 000 F par personne.
-Art. 99 Limite du revenu déterminant
-1 Pour le calcul de l’allocation d’un apprenti âgé, au début de son apprentissage, de moins de 20 ans, la limite du revenu du groupe familial pris en considération (ci-après : revenu
-déterminant) se compose d’une somme de 36 710 F augmentée :
-a) de 7 460 F pour le répondant;
-b) de 7 460 F pour le conjoint ou le partenaire enregistré; (1)
-c) de 7 460 F pour chacun des autres membres du groupe familial.
-2 Pour le calcul de l’allocation d’un apprenti âgé, au début de son apprentissage, d’au moins 20 ans, la limite du revenu déterminant définie à l’alinéa 1 est augmentée :
-a) de 5 160 F lorsqu’il poursuit sa formation à Genève;
-b) de 10 320 F lorsqu’il est contraint d’entreprendre, hors du canton, une formation qui n’est pas dispensée à Genève. Cette disposition s’applique par analogie à la personne qui
-entreprend un stage linguistique en entreprise.
-4 L’article 118, alinéa 1, est applicable par analogie à l’apprenti marié et à celui qui entreprend un apprentissage après l’âge de 25 ans révolus.
-Art. 100 Catégories
-L’apprenti visé à l’article 97 a droit à l’allocation pour autant :
-a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant défini à l’article 99;
-b) qu’il poursuive normalement son apprentissage selon la législation fédérale et cantonale en la matière;
-c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l'article
-16de la loi sur l'imposition sur les personnes physiques, du 27 septembre 2009;(6)
-d) que lui-même ou son répondant n’ait pas été taxé d’office.
-Art. 101 Montant de l’allocation d’apprentissage
-1 L’apprenti qui remplit les conditions fixées par la loi a droit à une allocation de 4 120 F par an, pour la première année de formation. Cette allocation est augmentée de 820 F par
-degré de formation subséquent, jusqu’à concurrence de 6 580 F.
-2 L’allocation est de 10 700 F par an pour l’apprenti âgé d’au moins 20 ans au début de son apprentissage.
-Art. 102 Allocation réduite
-Lorsque le revenu déterminant du groupe familial dépasse la limite fixée à l’article 99, l’allocation d’apprentissage de base est diminuée du 60% du dépassement; elle est supprimée si
-elle n’atteint pas 500 F.
-Art. 103 Allocation augmentée
-L’allocation d’apprentissage de base est remplacée par une allocation augmentée :
-a) lorsque les revenus du répondant de l’apprenti n’atteignent pas 85% de la limite du revenu déterminant;
-b) lorsque l’apprenti ne vit pas chez son répondant;
-c) lorsqu’il est orphelin de père et de mère;
-les conditions d’octroi et le montant de l’allocation augmentée sont fixés par le règlement.
-Art. 105 Allocation spéciale
-1 Sur demande motivée, le service des allocations d’études et d’apprentissage (ci-après : service) peut accorder une allocation spéciale d’apprentissage :
-a) à l’apprenti qui ne poursuit pas normalement son apprentissage;
-b) à l’apprenti qui a été taxé d’office ou dont le répondant a été taxé d’office.
-2 En outre, à titre exceptionnel, sur demande motivée, le service peut accorder une allocation spéciale d’apprentissage à l’apprenti qui ne satisfait pas aux autres conditions fixées aux
-articles 97 à 100.
-3 Le montant de l’allocation spéciale est fixé conformément aux articles 101 à 104.
-Art. 106 Prêt
-1 Sur demande motivée de l’intéressé, le service peut accorder un prêt à un apprenti majeur.
-2 Le prêt mis à disposition de l’apprenti majeur ne peut dépasser le montant maximal d’une allocation complète.
-3 Les modalités de remboursement du prêt sont fixées par le règlement.
-Art. 107 Exonérations et remboursements de taxes
-1 Des exonérations et remboursements de taxes peuvent être accordés :
-
-a) à des apprentis pour des cours en relation directe avec leur formation pour autant que l’école professionnelle n’organise pas de cours facultatifs similaires;
-b) à des personnes désirant acquérir une formation de base au sens de l’article 41, alinéa 1, de la loi fédérale.
-2 Les conditions et modalités d’octroi prévues à l’article 117, alinéas 1, 2 et 4 de la présente loi, sont applicables par analogie.
-Art. 108 Procédure d’octroi
-1 Le droit à l’allocation d’apprentissage inscrit à l’article 97 fait l’objet d’une procédure d’office dont les modalités sont fixées par le règlement.
-2 Le service sollicite au besoin, avec l’accord de l’intéressé et de son répondant, les institutions qui encouragent la formation professionnelle.
-3 L’allocation d’apprentissage et le prêt sont versés au répondant de l’apprenti mineur ou à l’apprenti majeur.
-Art. 109 Indexation
-1 A l’exclusion des montants mentionnés aux articles 98, alinéa 5, lettre c, 102 et 113, alinéa 1, les montants en francs énoncés dans la présente loi sont indexés sur l’indice genevois
-des prix à la consommation calculé au 1 er mai, pour autant que l’indice ait varié de plus de 1,5% depuis la précédente indexation. L’indexation déploie ses effets au 1 er septembre. Les
-montants des allocations sont arrondis à la dizaine inférieure ou supérieure la plus proche.
-2 En dérogation à l'alinéa 1 et en rattrapage partiel de l'indexation pour la période allant du 1 er septembre 1993 au 31 août 2002, les montants en franc énoncés dans la présente loi
-sont indexés de 4,3%, à l'exclusion des montants mentionnés aux articles 98, alinéa 5, lettre c, 102 et 113, alinéa 1. L'indexation déploie ses effets au 1er septembre 2002. Les
-montants des allocations sont arrondis à la dizaine inférieure ou supérieure la plus proche.
-Art. 110 Prescription
-Tout droit à la réclamation d’une allocation due se prescrit par un an à partir de la fin de la période scolaire pour laquelle la prestation est réclamée.
-Art. 111 Changement de situation
-L’allocataire ou son répondant légal doit déclarer au service tout fait nouveau de nature à entraîner la suppression, la réduction ou l’augmentation des prestations qui lui sont
-accordées.
-Art. 112 Aide indûment reçue
-1 Celui qui a reçu des allocations d’apprentissage auxquelles il n’avait pas droit peut être obligé de les restituer totalement ou partiellement.
-2 La décision appartient au département qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la
-mauvaise foi de celui qui a reçu ces allocations.
-3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution, mais au plus par 5 ans dès le paiement
-des allocations.
-Art. 113 Sanctions pénales
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d’obtenir, pour lui-même ou pour autrui, une allocation d’apprentissage indue sera puni de l'amende, à moins
-d'encourir une peine plus sévère en vertu du code pénal suisse.
-2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
-Art. 114 Secret fiscal
-Le personnel qui administre les allocations d’apprentissage est tenu au secret de fonction. Il prête le serment prévu pour le personnel de l’administration des contributions publiques.
-
-Section 5 Exonérations, remboursements de taxes, allocations et prêts pour le perfectionnement professionnel
-Art. 115 Généralités
-1 En vue d’encourager le perfectionnement professionnel au sens de l’article 86, le service accorde des exonérations et remboursements de taxes, des prêts, des allocations, ainsi que
-des chèques annuels de formation.
-2 Le prêt et l’allocation sont des prestations complémentaires aux ressources de l’ayant droit pour son entretien pendant la durée de son perfectionnement.
-Art. 116 Bénéficiaires
-1 Les exonérations et remboursements de taxes, les prêts ainsi que les allocations peuvent être accordés :
-a) à des titulaires de certificat de capacité et des porteurs d’attestation de formation élémentaire ou pratique qui désirent compléter leur formation professionnelle par des cours ou
-des stages;
-b) à des candidats à un examen professionnel ou à un examen professionnel supérieur, soit pour suivre des cours préparatoires, soit pour l’achat de manuels et d’outillage, soit
-pour couvrir les frais d’examen et de déplacement;
-c) à des personnes désirant effectuer un recyclage ou une reconversion professionnelle;
-d) à des personnes désirant approfondir leurs connaissances dans le cadre de la formation continue.
-2 Ces exonérations et remboursements de taxes, ces prêts ainsi que ces allocations peuvent être alloués :
-a) aux personnes d’origine genevoise;
-b) aux personnes confédérées domiciliées et contribuables dans le canton depuis 2 ans au moins au moment de la demande;
-c) aux personnes étrangères domiciliées et contribuables dans le canton depuis 5 ans au moins au moment de la demande;
-d) aux personnes qui jouissent du statut de réfugié accordé par l’autorité fédérale compétente pour autant qu’elles aient obtenu le droit d’asile dans notre canton.
-Art. 117 Conditions et modalités d’octroi
-1 Les exonérations et remboursements de taxes, les prêts ainsi que les allocations ne sont pas accordés aux personnes :
-a) qui peuvent bénéficier de prestations pour le perfectionnement professionnel en vertu d’autres dispositions légales;
-b) qui suivent un perfectionnement professionnel en Suisse ou à l’étranger alors qu’il existe une formation équivalente à Genève;
-c) qui sont exemptées des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. (6)
-2 Les exonérations de taxes, les prêts ainsi que les allocations ne sont accordés que si la formation préalable du candidat permet de penser qu’il doit pouvoir tirer profit du
-perfectionnement envisagé.
-3 Seules peuvent bénéficier d’une allocation les personnes qui entreprennent un perfectionnement après l’âge de 25 ans révolus.
-4 En outre, les remboursements de taxes ne sont accordés que si le candidat peut présenter un document attestant qu’il a suivi régulièrement le cours ou le stage.
-5 Les autres conditions et modalités d’octroi sont fixées par le règlement.
-Art. 118 Montant
-1 Le montant de l’allocation est fixé conformément à l’article 101, alinéa 2. Cette allocation totale est diminuée de 60% du revenu brut de l’allocataire après déduction d’une franchise de
-20 760 F sur ce revenu. Cette franchise est augmentée de 7 460 F par personne du groupe familial supplémentaire. Cette somme est portée à 10 200 F pour le conjoint ou le partenaire
-enregistré, qui n’est pas au bénéfice d’une allocation de formation. L’article 98, alinéa 5, lettre c, est applicable par analogie.(1)
-2 Le montant maximal des allocations et prêts accordés ne peut être supérieur à 19 880 F par an.
-3 Le montant des exonérations et remboursements de taxes ainsi que des prêts est calculé dans chaque cas par le service, compte tenu des autres aides financières qui peuvent être
-accordées.
-4 Le service sollicite au besoin, avec l’accord de l’intéressé, les institutions qui encouragent le perfectionnement professionnel.
-5 L’article 109 relatif à l’indexation est applicable par analogie.
-6 Le règlement précise les autres conditions et limites des aides financières accordées.
-Art. 119 Suppression et restitution
-1 Les exonérations et remboursements de taxes ainsi que les allocations cessent d’être accordés, le prêt devient caduc et remboursable selon les modalités fixées dans chaque cas par
-le service, lorsqu’ils ne se justifient plus ou que le but en vue duquel ils ont été alloués ne peut plus être atteint.
-2 En outre, le département peut, sans préjudice d’une poursuite pénale, suspendre son aide et exiger la restitution immédiate des sommes versées à titre d’exonération et de
-remboursements de taxes, comme aussi exiger immédiatement le remboursement des sommes prêtées ou allouées :
-a) lorsqu’il a été induit en erreur par des déclarations incomplètes ou inexactes;
-b) lorsque volontairement le bénéficiaire ne remplit pas les obligations que lui impose son perfectionnement professionnel.
-
-Section 5A Stages en entreprises
-Art. 119A Nature et durée du stage
-1 En vue de permettre à des personnes de 18 ans révolus au moins de compléter ou parfaire leur formation sur le plan linguistique et professionnel par des stages en entreprise, le
-service accorde des allocations ou des prêts.
-
-2 Ces stages, d’une durée de 3 mois au moins et de 6 mois au plus, doivent être accomplis dans une région non francophone.
-Art. 119B Bénéficiaires
-1 Les allocations et les prêts peuvent être accordés :
-a) à des titulaires d’un certificat fédéral ou cantonal de capacité;
-b) à des porteurs d’attestations de formation élémentaire ou pratique;
-c) à des titulaires d’un diplôme fédéral jugé équivalent.
-2 A titre exceptionnel, ils peuvent être consentis à des personnes qui suivent une formation en vue de l’obtention de l’un des diplômes mentionnés à l’alinéa 1.
-3 Cette aide financière n’est cependant pas accordée aux personnes qui peuvent bénéficier de prestations analogues en vertu d’autres dispositions légales.
-4 Les conditions prévues à l’article 116, alinéa 2, sont applicables par analogie.
-Art. 119C Conditions et modalités d’octroi
-1 Le candidat doit démontrer la nécessité ou l’utilité du stage envisagé ainsi que la complémentarité de celui-ci avec sa formation professionnelle.
-2 L’activité de l’entreprise choisie pour le stage doit être de nature à permettre le perfectionnement professionnel envisagé. Aucun lien juridique ne doit exister entre cette entreprise et
-celle qui emploie ou forme le candidat au moment du dépôt de la demande.
-3 L’aide financière n’est accordée que pour un seul stage. A titre exceptionnel, un second stage peut donner lieu à une aide financière pour autant que la durée totale des stages
-n’excède pas 9 mois.
-4 Les autres conditions et modalités d’octroi sont fixées par le règlement.
-Art. 119D Calculs et montant de l’allocation
-1 Les articles 98 et 99 sont applicables par analogie pour déterminer la limite du revenu du groupe familial pris en considération.
-2 Le montant maximal de l’allocation s’élève à 1 480 F par mois de stage.
-3 Les dispositions prévues à l’article 109 sont applicables par analogie.
-Art. 119E Calcul du montant du prêt
-1 Sur demande motivée, un prêt peut être accordé à un candidat majeur pour autant que le revenu du groupe familial ne dépasse pas le triple du revenu déterminant défini à l’article 99.
-2 Le prêt mis à disposition ne peut dépasser le montant prévu à l’article 119D, alinéa 2.
-3 La procédure d’octroi et les modalités de remboursement du prêt sont fixées par le règlement.
-Art. 119F Restitution de l’aide financière
-1 Le département peut, sans préjudice d’une poursuite pénale, exiger immédiatement la restitution de la somme allouée ou prêtée :
-a) lorsqu’il a été induit en erreur par des déclarations incomplètes ou inexactes;
-b) lorsque le bénéficiaire ne remplit pas les obligations que lui impose son stage.
-2 Les dispositions prévues aux articles 111 et 113 sont applicables par analogie.
+Art. 91(7) Dispositions transitoires
+Les articles 3, alinéa 2, 75, alinéas 4 et 5, 85, alinéa 2, 86, lettres d et h, et 96 à 119F de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985,
+demeurent applicables jusqu'à l'entrée en vigueur de la loi sur les bourses et prêts d’études, du 17 décembre 2009.
 
 RSG
 
@@ -921,10 +652,12 @@ L sur la formation professionnelle
 01.05.2009
 
 27.09.2009
+17.12.2009
 18.05.2010
 02.07.2010
 
 01.01.2010
+01.06.2012
 18.05.2010
 31.08.2010
 
@@ -945,9 +678,10 @@ Modifications :
 n.t. : titre VII, chap. II du titre VII, 60/1;
 Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 61/2, 61/3a, 61/3b, 61/6, 64/2, 67/2, 69 (note), 69/1, 70/1, 70/2, 70/3, 71
 6. n.t. : annexe : 100/c, 117/1c
-7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
-8. n.t. : 78/1, 81/1;
+7. n.t. : 91
+8. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+9. n.t. : 78/1, 81/1;
 a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
-9. n.t. : 66/1
-10. n.t. : rectification selon 7C/1, B 2 05 (71)
-11. n.t. : 86
+10. n.t. : 66/1
+11. n.t. : rectification selon 7C/1, B 2 05 (71)
+12. n.t. : 86
