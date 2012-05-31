@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/46961/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/46962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -1967,6 +1967,8 @@ LFOR)
 
 500
 
+30
+
 à
 
 2 000
@@ -1978,16 +1980,9 @@ Renseignements juridiques
 
 2.
 
-Surveillance du tirage des lettres de rentes
-conformément à l’article 882 du Code civil
-suisse, par heure
+…22)
 
 3.
-4.
-
-30
-
-selon l'article 5
 
 Communication de dossiers à des tiers, en
 particulier aux sociétés d'assurance
@@ -2006,10 +2001,6 @@ par des personnes domiciliées à l’étranger
 à
 
 1 500
-14
-
-176.21
-5.
 
 Décision en matière de droit foncier rural
 
@@ -2019,15 +2010,15 @@ Décision en matière de droit foncier rural
 
 1 500
 
+4.
+5.
+
+14
+
+176.21
 6.
 
 Décision d'approbation en matière de bail
-
-60
-
-à
-
-300
 
 7.
 
@@ -2061,6 +2052,12 @@ Dans cette fourchette, l'émolument est
 fixé en tenant compte des critères de la
 loi sur les émoluments ainsi que du
 montant de la fortune de la fondation.
+
+60
+
+à
+
+300
 
 50
 100
@@ -2103,8 +2100,8 @@ commination d'amende
 à
 200
 Décisions ordonnant la mise en
-liquidation et la radiation
 300
+liquidation et la radiation
 Autres décisions
 50
 à
@@ -2124,6 +2121,7 @@ de notaire
 
 max. 1 500
 150
+
 15
 
 176.21
@@ -4498,5 +4496,12 @@ Abrogé par le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvie
 21)
 Introduit par l'art. 25 de la loi du 26 octobre 2011 concernant le guichet virtuel sécurisé, en
 vigueur depuis le 1er mai 2012 (RSJU 170.42)
+22)
+Abrogé par le ch. III de la loi du 29 février 2012 portant adaptation du droit cantonal à la
+modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin 2012
 
 39
+
+176.21
+
+40
