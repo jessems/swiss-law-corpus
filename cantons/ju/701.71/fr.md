@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.71"
 title: "Décret concernant les contributions des propriétaires fonciers"
 lang: "fr"
-version: "1993-03-01"
-source: "https://www.lexfind.ch/tolv/49692/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/49694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9391"
 format: "pdf"
 ---
@@ -125,12 +125,11 @@ b) les possibilités d’utilisation de leur bien-fonds, définies par la
 législation sur les constructions, s’améliorent suite à une modification
 de la réglementation en matière de construction et d’aménagement
 du territoire;
-c) une dérogation améliore considérablement l’utilisation du bien-fonds.
 
 2
 
 701.71
-
+c) une dérogation améliore considérablement l’utilisation du bien-fonds.
 2
 
 Aucune contribution postérieure ne peut être exigée :
@@ -246,16 +245,16 @@ publics
 
 Art. 17 1 Pour les biens-fonds sis dans une zone d’utilité publique, la
 surface utile imputable se calcule en fonction du but prévu.
-2
-
-L’article 16, alinéa 2, est applicable pour les constructions et l’espace
-environnant. Les zones de verdure ou tout autre aménagement de nature
-paysagère ne sont pas compris dans le calcul.
 
 4
 
 701.71
 
+2
+
+L’article 16, alinéa 2, est applicable pour les constructions et l’espace
+environnant. Les zones de verdure ou tout autre aménagement de nature
+paysagère ne sont pas compris dans le calcul.
 c) Biens-fonds
 industriels et
 autres
@@ -304,6 +303,11 @@ La contribution de chaque propriétaire est calculée en multipliant sa
 surface de contribution par le rapport entre le coût total de l’équipement
 considéré et la somme des surfaces de contribution contenues dans le
 périmètre.
+
+5
+
+701.71
+
 SECTION 3 : Procédure
 1. Plan et
 tableau des
@@ -316,11 +320,6 @@ contributions. II peut déléguer cette compétence à une commission.
 
 Le plan des contributions indique les équipements faisant l’objet de la
 répartition et le ou les périmètres de contribution.
-
-5
-
-701.71
-
 3
 
 Le tableau des contributions indique, pour chaque bien-fonds, et, si
@@ -362,6 +361,11 @@ Les décisions du conseil communal peuvent faire l’objet d’un recours
 devant le juge administratif dans les 30 jours à compter de leur
 notification. Pour le surplus, les dispositions du Code de procédure
 administrative3) sont applicables.
+
+6
+
+701.71
+
 4
 
 Les pertes subies suite à l’acceptation d’un recours sont à la charge de
@@ -372,11 +376,6 @@ SECTION 4 : Perception des contributions
 Art. 25 1 Le plan et le tableau des contributions entrés en force ont les
 mêmes effets qu’un jugement exécutoire au sens de l’article 80 de la loi
 fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite4).
-
-6
-
-701.71
-
 2
 
 Les contributions sont exigibles dès que les décisions sont exécutoires.
@@ -385,15 +384,9 @@ au taux de l’intérêt moratoire en matière d’impôt cantonal.
 2. Hypothèque
 légale
 
-Art. 26 1 Pour ses créances de contributions, la commune a, sur les
-biens fonds en question et pour une durée de dix ans dès l’exigibilité, un
-droit de gage légal postérieur aux droits de gage existants.
-2
+Art. 265) Les contributions sont garanties par une hypothèque légale,
+conformément à l'article 88 de la loi d'introduction du Code civil suisse6).
 
-Le conseil communal est autorisé à requérir l’inscription de ce droit de
-gage au registre foncier. Elle doit être radiée après le paiement des
-contributions, mais au plus tard dix ans après leur exigibilité. Le conseil
-communal en informe le conservateur du registre foncier.
 3. Compensation
 
 Art. 27 Les créances de contribution peuvent être compensées avec les
@@ -423,6 +416,11 @@ communales
 
 Art. 30 1 Les communes qui souhaitent prélever des contributions selon
 le principe de la taxe d’équipement édictent un règlement à cet effet.
+
+7
+
+701.71
+
 2
 
 Sous réserve des dispositions ci-après, le règlement communal doit
@@ -434,10 +432,6 @@ c) le mode de calcul et le taux;
 d) la prise en compte des conditions particulières du lieu;
 e) le mode de notification et de perception de la contribution;
 f) la procédure d’opposition;
-
-7
-
-701.71
 g) les exceptions éventuelles.
 3
 
@@ -478,6 +472,11 @@ a) Principe
 Art. 33 1 La taxe d’équipement est calculée sur la différence de valeur
 entre l’estimation officielle du bien-fonds avant et celle après la
 construction ou la transformation.
+
+8
+
+701.71
+
 2
 
 Les modifications de valeur officielle dues à une indexation ou à une
@@ -495,11 +494,6 @@ d’autre part.
 
 En cas de fluctuation sensible de l’un des paramètres, mais au moins
 une fois tous les cinq ans, le taux doit être révisé.
-
-8
-
-701.71
-
 5. Conditions du
 lieu
 
@@ -539,6 +533,11 @@ rigueur
 
 Art. 39 Pour le surplus, les articles 10 et 25 à 29 sont applicables par
 analogie.
+
+9
+
+701.71
+
 SECTION 6 : Dispositions finales
 
 1. Abrogation du
@@ -559,18 +558,21 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Edmond Bourquard
 Le vice-chancelier : Jean-Claude Montavon
 
-9
-
-701.71
-
 1)
 2)
 3)
 4)
+5)
+
+6)
 
 RSJU 701.1
 RSJU 722.11
 RSJU 175.1
 RS 281.1
+Nouvelle teneur selon le ch. X de la loi du 29 février 2012 portant adaptation du droit
+cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
+depuis le 1er juin 2012
+RSJU 211.1
 
 10
