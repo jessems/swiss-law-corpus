@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/55300/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/55302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de la fonction publique (RSt)
 
 Etat au
 er
-1 juin 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -72,24 +72,23 @@ des aspirant-e-s et des assistant-e-s de police.
 
 Le service des ressources humaines est informé des engagements conclus.
 
-b) enseignement
-
-Art. 44)
 o
 
-FO 2005 N 20
+FO 2012 N 20
 1)
 RSN 152.510
 2)
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 3)
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-4)
-Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 
 1
 
 152.511
+b) enseignement
+
+Art. 44)
+
 Forme de
 l'engagement
 
@@ -153,12 +152,14 @@ Le service des ressources humaines est seul compétent pour ordonner la
 diffusion ou la publication de l’offre publique d’emploi, sous réserve de
 dispositions légales contraires.
 
+4)
 5)
 6)
 7)
 
 2
 
+Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 28 septembre 2009 (FO
@@ -488,13 +489,15 @@ congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 
 Un congé payé est notamment accordé dans les cas suivants;
 
-a) en cas de mariage d'un titulaire de fonction publique: 3 jours;
-
+a) en cas de mariage d'un titulaire de fonction publique, ou de conclusion par
+lui d'un partenariat enregistré fédéral ou cantonal: 3 jours;
 15)
 
 6
 
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
+er
+22) avec effet au 1 juin 2012
 
 152.511
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
@@ -605,7 +608,7 @@ fonction
 Art. 3522) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de la justice, de
-la sécurité et des finances.
+la sécurité et de la culture.
 2
 
 Ce montant peut être déduit du traitement à la fin de chaque mois.
@@ -644,7 +647,10 @@ neuchâteloise.
 21)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 23)
 FO 1996 N° 5
 22)
