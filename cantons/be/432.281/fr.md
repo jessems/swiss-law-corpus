@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281"
 title: "Verordnung über die Sonderschulung von invaliden Kindern und Jugendlichen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130953/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/130962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23284"
 format: "pdf"
 ---
@@ -13,14 +13,14 @@ format: "pdf"
 31 octobre 2007
 
 Ordonnance
-sur l’enseignement spécialisé des enfants et adolescents invalides
+sur l'enseignement spécialisé des enfants et adolescents invalides
 (OESEAI)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 3 de la Constitution du canton de Berne du 6 juin 1993 (ConstC) [RSB 101.1] et
-l’article 197, chiffre 2 de la disposition transitoire de la Constitution fédérale de la Confédération suisse du
+vu l'article 88, alinéa 3 de la Constitution du canton de Berne du 6 juin 1993 (ConstC) [RSB 101.1] et
+l'article 197, chiffre 2 de la disposition transitoire de la Constitution fédérale de la Confédération suisse du
 18 avril 1999 (Cst.) [RS 101],
 sur proposition de la Direction de la santé publique et de la prévoyance sociale ainsi que de la Direction de
-l’instruction publique,
+l'instruction publique,
 arrête:
 1. Généralités
 Art. 1
@@ -74,7 +74,7 @@ l’enseignement de l’école obligatoire ou à y participer.
 3 Les dispositions sur les conditions d’assurance au sens de la législation sur l’assurance-invalidité
 
 appliquée jusqu’ici ne sont pas déterminantes pour le droit à l’octroi de subventions et d’indemnités.
-2.1.2 Fréquentation d’une école spéciale
+2.1.2 Fréquentation d'une école spéciale
 Art. 6
 Types de subventions et d’indemnités
 Les subventions et indemnités suivantes sont allouées pour la fréquentation d’une école spéciale:
@@ -197,8 +197,8 @@ supporter elles-mêmes les coûts supplémentaires qui en résultent.
 4 La Direction de la santé publique et de la prévoyance sociale (SAP) peut délivrer des bons pour les
 
 trajets effectués en transports publics.
-2.1.3 Mesures préparatoires à l’école obligatoire ou à l’enseignement spécialisé et permettant de
-fréquenter l’école obligatoire ainsi que de suivre des offres passerelles
+2.1.3 Mesures préparatoires à l'école obligatoire ou à l'enseignement spécialisé et permettant de
+fréquenter l'école obligatoire ainsi que de suivre des offres passerelles
 Art. 11
 Indemnités pour les mesures pédago-thérapeutiques
 1 Le canton prend en charge les frais d’exécution des mesures pédago-thérapeutiques nécessaires
@@ -358,7 +358,7 @@ Art. 25
 Communication des décisions
 L’inspection scolaire fait part à l’OPAH de ses décisions concernant l’autorisation d’une autre forme de
 scolarisation au sens de l’article 18 de la loi du 19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210].
-2.1.6 Dispositions d’exécution
+2.1.6 Dispositions d'exécution
 Art. 26
 
 Versement des contributions et indemnités
@@ -505,8 +505,8 @@ ressort de l’inspection scolaire.
 2.2.7 Liste
 Art. 44
 L’OPAH publie une liste des écoles spéciales qu’il a reconnues.
-2.3 Formation scolaire intégrative d’enfants et d’adolescents souffrant d’un handicap mental ou
-d’autisme
+2.3 Formation scolaire intégrative d'enfants et d'adolescents souffrant d'un handicap mental ou
+d'autisme
 Art. 45
 1 L’OPAH alloue des subventions aux écoles spéciales reconnues qui en font la demande pour les leçons
 
@@ -561,11 +561,11 @@ elles disposent déjà tient lieu de reconnaissance cantonale à compter de l’
 présente ordonnance.
 Art. 50
 Entrée en vigueur
-La présente ordonnance entre en vigueur en même temps que l’arrêté fédéral du 3 octobre 2003
+La présente ordonnance entre en vigueur en même temps que l'arrêté fédéral du 3 octobre 2003
 concernant la réforme de la péréquation financière et de la répartition des charges entre la Confédération
-et les cantons ainsi que la loi fédérale du 6 octobre 2006 concernant l’édiction et la modification d’actes
+et les cantons ainsi que la loi fédérale du 6 octobre 2006 concernant l'édiction et la modification d'actes
 dans le cadre de la réforme de la péréquation financière et de la répartition des charges entre la
-Confédération et les cantons. Sa validité est limitée au 31 décembre 2012 au plus tard.
+Confédération et les cantons. Sa validité est limitée au 31 juillet 2013 [Teneur du 28. 3. 2012] au plus tard.
 Berne, le 31 octobre 2007
 Au nom du Conseil-exécutif,
 le président: Gasche
@@ -573,3 +573,6 @@ le chancelier: Nuspliger
 Appendice
 31.10.2007 O
 ROB 07–134; en vigueur dès le 1. 1. 2008
+Modification
+28.3.2012 O
+ROB 12–27; en vigueur dès le 1. 6. 2012
