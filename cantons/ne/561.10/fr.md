@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.10"
 title: "Règlement d'exécution de la loi sur la police neuchâteloise"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/62409/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/62410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11797"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur la police neuchâteloise
 
 Etat au
-er
-1 janvier 2012
+25 juin 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police neuchâteloise (LPol), du 20 février 20071;
@@ -61,7 +60,7 @@ cantonal avec voix consultative.
 o
 
 FO 2009 N 19
-1
+1)
 RSN 561.1
 
 1
@@ -284,16 +283,16 @@ conservation des données représente un intérêt pour la poursuite pénale, le
 commandant en refuse la destruction.
 
 4)
+5)
+6)
+
+4
 
 er
 
 Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 RSN 152.510
-6)
 RSN 150.30
-5)
-
-4
 
 561.10
 Information
@@ -1525,6 +1524,16 @@ l'exception de celles qui ont pu bénéficier d'un échelon discrétionnaire à 
 titre.
 2Cette prime est versée trois fois au maximum.
 
+Prime d'officier
+
+Art. 97d18) 1Les membres de la police neuchâteloise nommés à un grade
+d'officier ont droit, après trois ans de service à ce titre, à une prime unique de
+2.000 francs non indexée.
+2
+
+Cette prime est versée une seule fois au cours de la carrière au sein de la
+police neuchâteloise.
+
 CHAPITRE 5
 Obligations
 Horaire de travail:
@@ -1546,22 +1555,10 @@ Les chefs des diverses unités fixent les horaires de travail de leurs
 collaborateurs en fonction des évènements et des besoins.
 2. Cas particuliers
 
-Art. 9918) 1En dehors de l'horaire normal, les membres de la police
+Art. 9919) 1En dehors de l'horaire normal, les membres de la police
 neuchâteloise sont astreints à des services de piquet ou de permanence
 durant lesquels ils peuvent être requis.
-2
 
-Au surplus, ils sont tenus d'intervenir en cas de besoin même s'ils ne sont pas
-en service. Le commandant de la police neuchâteloise édicte les modalités de
-disponibilité.
-Domicile
-
-Art. 10019) 1Les officiers de police sont tenus de prendre domicile sur le
-territoire cantonal.
-2
-
-Le commandant de la police neuchâteloise émet les directives nécessaires,
-portant sur le stationnement des agents de police et des assistants de sécurité
 16)
 
 er
@@ -1570,8 +1567,7 @@ Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 20
 er
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 18)
-er
-Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Introduit par A du 25 juin 2012 (FO 2012 N° 26) avec effet immédiat
 19)
 er
 Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
@@ -1580,6 +1576,19 @@ Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 201
 21
 
 561.10
+2
+
+Au surplus, ils sont tenus d'intervenir en cas de besoin même s'ils ne sont pas
+en service. Le commandant de la police neuchâteloise édicte les modalités de
+disponibilité.
+Domicile
+
+Art. 10020) 1Les officiers de police sont tenus de prendre domicile sur le
+territoire cantonal.
+2
+
+Le commandant de la police neuchâteloise émet les directives nécessaires,
+portant sur le stationnement des agents de police et des assistants de sécurité
 publique et sur les modalités de rappel, respectivement de mise de piquet
 desdits fonctionnaires, quel que soit le lieu de leur domicile privé.
 3
@@ -1634,6 +1643,15 @@ Port de l'uniforme
 Art. 105 Le port de l'uniforme de la police neuchâteloise est réglementé par
 une directive du commandant de la police neuchâteloise.
 
+20)
+
+22
+
+er
+
+Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+
+561.10
 CHAPITRE 6
 Droits
 Formation des
@@ -1651,12 +1669,8 @@ Armement,
 habillement et
 équipement
 
-22
-
 Art. 107 1L'armement, l'habillement et l'équipement individuels sont fournis
 par l'Etat et remis à titre de prêt. Il est incessible.
-
-561.10
 2
 
 En cas de résiliation des rapports de service, ces effets doivent être restitués,
@@ -1665,12 +1679,13 @@ sauf décision contraire du commandant de la police neuchâteloise.
 
 En cas de départ à la retraite, l'agent reçoit à titre de souvenir son arme de
 service personnelle et sa carte de légitimation.
-Dédommagements Art. 10820) 1Les dédommagements de frais attribués aux
+Dédommagements Art. 10821)
 de frais
+
+1
+
+Les dédommagements de frais attribués aux membres des
 différents services de la police neuchâteloise sont les suivants:
-
-membres des
-
 a) abrogée
 b) Automobile ou motocyclette privée pour les besoins du service:
 indemnité prévue pour les fonctionnaires de l'Etat.
@@ -1696,6 +1711,16 @@ de département sur proposition du commandant de la police neuchâteloise
 et du chef des ressources humaines. Cette indemnité est évaluée en
 fonction du coût de l'abonnement, des frais liés à la transmission des
 données ainsi que des frais de communication hors réseau ACN.
+
+21)
+
+er
+
+Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+
+23
+
+561.10
 2Les dédommagements de frais prévus par le présent article ne sont versés
 
 que si les objets ou locaux utilisés pour le service, le cas échéant le service
@@ -1712,16 +1737,7 @@ Le chef du département peut décider en cas de besoin le remboursement de
 frais extraordinaires autres que ceux prévus par le présent article.
 5Abrogée
 
-20)
-
-er
-
-Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-
-23
-
-561.10
-Dédommagements Art. 10921) Les membres nommés de la gendarmerie, à l'exception des
+Dédommagements Art. 10922) Les membres nommés de la gendarmerie, à l'exception des
 forfaitaires de
 bénéficiaires des articles 111 et 112, ont droit aux dédommagements
 frais:
@@ -1729,13 +1745,13 @@ mentionnés à l'article 108 lettre d à raison de 85 francs par mois.
 1. Gendarmerie
 2. Police judiciaire
 
-Art. 11022) Les membres nommés de la police judiciaire et du service
+Art. 11023) Les membres nommés de la police judiciaire et du service
 forensique, à l'exception des bénéficiaires des articles 111 et 112, ont droit aux
 dédommagements mentionnés à l'article 108 lettre d à raison de 250 francs
 par mois.
 
 Autres
-Art. 11123) Les autres dédommagements forfaitaires sont les suivants:
+Art. 11124) Les autres dédommagements forfaitaires sont les suivants:
 dédommagements
 forfaitaires
 a) officiers de police: 190 francs par mois;
@@ -1747,7 +1763,7 @@ d) personnel policier du centre de formation de la police: 190 francs par mois;
 e) psychocriminologue: 190 francs par mois;
 f) responsable du bureau des armes: 190 francs par mois;
 g) juriste: 190 francs par mois.
-Dédommagements Art. 11224) 1Le personnel administratif de la police neuchâteloise, sous
+Dédommagements Art. 11225) 1Le personnel administratif de la police neuchâteloise, sous
 des frais
 réserve de l'article 111 lettre c, a droit aux indemnités conformément à la loi
 1. Personnel
@@ -1758,36 +1774,18 @@ administratif
 2. Aspirants de
 police
 
-Art. 11325) 1Les aspirants ont droit, lorsqu'ils sont en stage à la gendarmerie
+Art. 11326) 1Les aspirants ont droit, lorsqu'ils sont en stage à la gendarmerie
 ou à la police judiciaire, aux dédommagements et aux indemnités prévus aux
 articles 108 et 115 du présent règlement.
 2Les aspirants ont droit à des indemnités dont le montant est fixé par le Conseil
 
 d'Etat lorsqu'ils sont mariés et/ou ont des enfants.
-3. Apprentis et
-stagiaires
 
-Art. 11426) 1Les apprentis et stagiaires de la police neuchâteloise ont droit aux
-indemnités prévues pour les fonctionnaires de l'Etat.
-
-Indemnités
-1. Indemnités
-horaires
-
-Art. 11527) Les indemnités attribuées aux membres des différents services de
-la police neuchâteloise sont les suivantes:
-a) indemnité horaire de 8 francs par heure de travail accomplie entre 20h00 et
-07h00;
-b) indemnité horaire de 8 francs par heure de travail accomplie entre 07h00 et
-20h00 lors de dimanches ou de jours fériés;
-21)
+22)
 
 er
 
 Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-23)
 er
 Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 24)
@@ -1799,22 +1797,36 @@ Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 201
 26)
 er
 Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-27)
-er
-Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-22)
+23)
 
 24
 
 561.10
+3. Apprentis et
+stagiaires
+
+Art. 11427) 1Les apprentis et stagiaires de la police neuchâteloise ont droit aux
+indemnités prévues pour les fonctionnaires de l'Etat.
+
+Indemnités
+1. Indemnités
+horaires
+
+Art. 11528) Les indemnités attribuées aux membres des différents services de
+la police neuchâteloise sont les suivantes:
+a) indemnité horaire de 8 francs par heure de travail accomplie entre 20h00 et
+07h00;
+b) indemnité horaire de 8 francs par heure de travail accomplie entre 07h00 et
+20h00 lors de dimanches ou de jours fériés;
 c) indemnité horaire de 5 francs par heure d'intervention effective durant un
 service de piquet, sauf dans les cas où l'indemnité horaire prévue aux
 lettres a et b du présent article doit être servie.
+
 2. Indemnité de
 spécialiste
 a) Principe
 
-Art. 115a28) 1Les indemnités attribuées aux membres des groupes spécialisés
+Art. 115a29) 1Les indemnités attribuées aux membres des groupes spécialisés
 de la police neuchâteloise sont les suivantes:
 a) membres permanents du groupe d'intervention (GI) et membres non
 permanents: 3.900 francs, respectivement 1.320 francs, par an, pour autant
@@ -1845,7 +1857,7 @@ b) Extinction du
 droit à
 l'indemnité
 
-Art. 115b29) 1L'indemnité de spécialiste est maintenue pour les membres de
+Art. 115b30) 1L'indemnité de spécialiste est maintenue pour les membres de
 la police neuchâteloise qui, après avoir exercé durant 5 ans au moins une
 fonction donnant droit à l'indemnité au sens de l'article 115a du présent
 règlement, ont été affectés, sans faute de leur part et sans qu'ils le demandent,
@@ -1854,6 +1866,24 @@ dans une fonction n'y donnant plus droit.
 
 Lorsque le traitement du titulaire dans sa nouvelle fonction, augmenté de
 l'indemnité de spécialiste et des autres dédommagements forfaitaires des
+27)
+
+er
+
+Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+er
+Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+29)
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+30)
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+28)
+
+25
+
+561.10
 articles 108 à 111, est supérieur au traitement perçu dans l'ancienne fonction,
 augmenté des mêmes éléments à leur valeur au moment du changement de
 fonction, l'indemnité est réduite en proportion ou, cas échéant, s'éteint.
@@ -1866,18 +1896,6 @@ changement d'affectation.
 Les alinéas 2 et 3 de l'article 115a du présent règlement sont au surplus
 applicables.
 
-28)
-29)
-
-er
-
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-
-25
-
-561.10
 CHAPITRE 7
 Procédure disciplinaire
 Procédure
@@ -1896,11 +1914,11 @@ Dispositions
 abrogées
 
 Art. 117 Sont abrogés les textes suivants:
-a) le règlement d'exécution de la police cantonale, du 25 mai 200530);
+a) le règlement d'exécution de la police cantonale, du 25 mai 200531);
 b) l'arrêté provisoire d'exécution de la loi sur la police neuchâteloise, du 15
-août 200731);
+août 200732);
 c) l'arrêté concernant l'indemnité versée aux membres de la police
-neuchâteloise relative aux frais de téléphonie mobile, du 18 février 200832).
+neuchâteloise relative aux frais de téléphonie mobile, du 18 février 200833).
 
 Entrée en vigueur
 
@@ -1911,12 +1929,12 @@ Publication
 Art. 119 Le présent règlement est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-30)
+31)
 
 FO 2005 N° 40
 FO 2007 N° 61
-32)
+33)
 FO 2008 N° 14
-31)
+32)
 
 26
