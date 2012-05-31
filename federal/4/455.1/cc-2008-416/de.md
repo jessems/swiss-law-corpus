@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20120101-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzverordnung
 455.1
 
 (TSchV)
-vom 23. April 2008 (Stand am 1. Januar 2012)
+vom 23. April 2008 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051
@@ -49,8 +49,9 @@ Wildtiere: Wirbeltiere, ausser den Haustieren, sowie Kopffüsser und Panzerkrebs
 
 a.
 
-Nutztiere: Tiere von Arten, die direkt oder indirekt zur Produktion von Lebensmitteln oder für eine bestimmte andere Leistung gehalten werden oder
-dafür vorgesehen sind;
+Nutztiere: Tiere von Arten, die direkt oder indirekt zur Produktion von
+Lebensmitteln oder für eine bestimmte andere Leistung gehalten werden
+oder dafür vorgesehen sind;
 
 b.
 
@@ -82,9 +83,9 @@ decken; die Gegenleistung muss dabei nicht in Geld erfolgen;
 
 b.
 
-Nutzungsänderung: Einrichtung eines Haltungssystems in bestehenden Gebäuden, Einrichtung eines Haltungssystems für Tiere einer anderen Tierart
-oder einer anderen Kategorie derselben Tierart oder Einrichtung eines neuen
-Haltungssystems für Tiere derselben Kategorie;
+Nutzungsänderung: Einrichtung eines Haltungssystems in bestehenden
+Gebäuden, Einrichtung eines Haltungssystems für Tiere einer anderen Tierart oder einer anderen Kategorie derselben Tierart oder Einrichtung eines
+neuen Haltungssystems für Tiere derselben Kategorie;
 
 c.
 
@@ -126,14 +127,13 @@ Zuchtziel: Ausprägung aller durch Selektion angestrebten inneren und äusseren 
 
 k.
 
-belastete Mutante: Tier, das genetisch bedingt Schmerzen oder Leiden erfährt, Schäden aufweist, in Angst lebt oder anderweitig einen tiefgreifenden
-Eingriff in seine Erscheinung oder seine Fähigkeiten erleidet; die belastende
-Mutation kann spontan entstanden, physikalisch oder chemisch induziert
-sowie gentechnisch verursacht sein;
+belastete Mutante: Tier, das genetisch bedingt Schmerzen oder Leiden
+erfährt, Schäden aufweist, in Angst lebt oder anderweitig einen tiefgreifenden Eingriff in seine Erscheinung oder seine Fähigkeiten erleidet; die belastende Mutation kann spontan entstanden, physikalisch oder chemisch induziert sowie gentechnisch verursacht sein;
 
 l.
 
-belastete Linie oder belasteter Stamm: Zuchtlinien oder Stämme, die belastete Mutanten umfassen oder bei deren Zucht Tiere übermässig instrumentalisiert werden;
+belastete Linie oder belasteter Stamm: Zuchtlinien oder Stämme, die
+belastete Mutanten umfassen oder bei deren Zucht Tiere übermässig instrumentalisiert werden;
 
 m. Versuchstierhaltung: Tierhaltung, die Versuchstiere hält, züchtet oder mit
 ihnen handelt;
@@ -251,7 +251,8 @@ eine Auswilderung vorgesehen ist; oder
 
 c.
 
-Wildtier und Beutetier in einem gemeinsamen Gehege gehalten werden, wobei das Gehege auch für das Beutetier tiergerecht eingerichtet sein muss.
+Wildtier und Beutetier in einem gemeinsamen Gehege gehalten werden,
+wobei das Gehege auch für das Beutetier tiergerecht eingerichtet sein muss.
 
 Art. 5
 
@@ -750,7 +751,8 @@ Weitere verbotene Handlungen
 Verboten sind zudem:
 a.
 
-das Amputieren der Krallen von Hauskatzen und anderen Katzenartigen (Felidae);
+das Amputieren der Krallen von Hauskatzen und anderen Katzenartigen
+(Felidae);
 
 b.
 
@@ -875,7 +877,8 @@ Bestandeskontrolle führen.
 
 a.
 
-für Hunde, Katzen und Grosspapageien: Name, Identifikation und Geburtsoder Schlüpfdatum sämtlicher Zuchttiere und Nachkommen; Abgänge soweit bekannt mit Ursache;
+für Hunde, Katzen und Grosspapageien: Name, Identifikation und Geburtsoder Schlüpfdatum sämtlicher Zuchttiere und Nachkommen; Abgänge
+soweit bekannt mit Ursache;
 
 b.
 
@@ -910,7 +913,8 @@ die Haltung und Betreuung verantwortliche Person einen Sachkundenachweis nach
 Artikel 198 erbringen für die Haltung von:
 a.
 
-mehr als drei Schweinen oder mehr als zehn Schafen oder zehn Ziegen, wobei vom Muttertier abhängige Jungtiere nicht mitzuzählen sind;
+mehr als drei Schweinen oder mehr als zehn Schafen oder zehn Ziegen,
+wobei vom Muttertier abhängige Jungtiere nicht mitzuzählen sind;
 
 b.
 
@@ -942,10 +946,12 @@ Art. 32
 
 Enthornung und Kastration durch Tierhalterinnen und Tierhalter
 
-1 Tierhalterinnen und Tierhalter dürfen eine Enthornung nur in den ersten drei Le-
+1 Tierhalterinnen
 
-benswochen und eine Kastration von männlichen Jungtieren nur in den ersten zwei
-Lebenswochen des betreffenden Tieres und nur im eigenen Bestand durchführen.
+und Tierhalter dürfen eine Enthornung nur in den ersten drei
+Lebenswochen und eine Kastration von männlichen Jungtieren nur in den ersten
+zwei Lebenswochen des betreffenden Tieres und nur im eigenen Bestand durchführen.
+
 2 Die Tierhalterinnen und Tierhalter müssen einen vom Bundesamt für Landwirt-
 
 schaft und vom BVET anerkannten Sachkundenachweis erbringen und die Eingriffe
@@ -1418,9 +1424,11 @@ müssen täglich mindestens zwei Stunden Auslauf erhalten.
 5 Genutzte Pferde müssen an mindestens zwei Tagen pro Woche je mindestens zwei
 
 Stunden Auslauf erhalten.
-6 Auf den Auslauf kann in den folgenden Situationen während maximal vier Wo-
+6 Auf
 
-chen verzichtet werden, sofern die Pferde während dieser Zeit täglich genutzt werden:
+den Auslauf kann in den folgenden Situationen während maximal vier
+Wochen verzichtet werden, sofern die Pferde während dieser Zeit täglich genutzt
+werden:
 a.
 
 für neu in einem Betrieb eingestallte Pferde;
@@ -1575,7 +1583,8 @@ antwortliche Person den Sachkundenachweis zu erbringen, dass der Hund in Alltags
 
 a.
 
-Ausbilderin oder Ausbilder für Hundehalterinnen und Hundehalter nach Artikel 203;
+Ausbilderin oder Ausbilder für Hundehalterinnen und Hundehalter nach
+Artikel 203;
 
 b.
 
@@ -1834,7 +1843,8 @@ Meldung von Vorfällen
 
 1 Tierärztinnen und Tierärzte, Ärztinnen und Ärzte, Tierheimverantwortliche, Hun-
 
-deausbilderinnen und Hundeausbilder sowie Zollorgane sind verpflichtet, der zuständigen kantonalen Stelle Vorfälle zu melden, bei denen ein Hund:
+deausbilderinnen und Hundeausbilder sowie Zollorgane sind verpflichtet, der
+zuständigen kantonalen Stelle Vorfälle zu melden, bei denen ein Hund:
 a.
 
 Menschen oder Tiere erheblich verletzt hat; oder
@@ -2109,7 +2119,8 @@ Fische, die in Freiheit mehr als 1 m lang werden, ausgenommen einheimische Arten
 
 f.
 
-Meeresschildkröten, Riesenschildkröten, Alligatorschildkröten, Schlangenhalsschildkröten, Pelomedusenschildkröte; alle Krokodilartigen (Crocodilia); grosse Leguane, Fidji-Leguan, Drusenköpfe, alle Chamäleons, alle Tejus, Warane, die erwachsen eine Gesamtlänge von mehr als 1 m erreichen,
+Meeresschildkröten, Riesenschildkröten, Alligatorschildkröten, Schlangenhalsschildkröten, Pelomedusenschildkröte; alle Krokodilartigen (Crocodilia); grosse Leguane, Fidji-Leguan, Drusenköpfe, alle Chamäleons, alle
+Tejus, Warane, die erwachsen eine Gesamtlänge von mehr als 1 m erreichen,
 Varanus mitchelli, Varanus semiremex; Brückenechsen, Meerechsen, Krustenechsen, Giftschlangen, Riesenschlangen, die erwachsen mehr als 3 m
 lang werden, ausgenommen Boa constrictor; Seeschlangen;
 
@@ -2179,7 +2190,7 @@ nach Artikel 95 Absatz 2.
 
 a.
 
-alle Walartigen (Cetacae), Seekühe, Seeotter, Hundsrobben, Ohrenrobben
+alle Walartigen (Cetacea), Seekühe, Seeotter, Hundsrobben, Ohrenrobben
 und Walrosse;
 
 b.
@@ -2190,7 +2201,8 @@ c.
 
 Waldhund, Mähnenwolf, Hyänenhund, Erdwolf, Hyänen; alle Bären mit
 Ausnahme der Waschbären, Wickelbären, Katzenfrette und Nasenbären;
-Riesenotter; Tayra, Vielfrass und Skunk; Grosskatzen wie Nebelparder, Jaguar, Leopard, Schneeleopard, Puma, Löwe, Tiger; Gepard; Erdferkel; alle
+Riesenotter; Tayra, Vielfrass und Skunk; Grosskatzen wie Nebelparder,
+Jaguar, Leopard, Schneeleopard, Puma, Löwe, Tiger; Gepard; Erdferkel; alle
 Elefanten; alle Wildequiden; Tapire, alle Nashörner; alle Wildschweine ausgenommen Sus scrofa; Zwergflusspferd, Flusspferd; Hirschferkel; Okapi,
 Giraffen; alle Hornträger der Familie Bovidae mit Ausnahme der Gämse
 (Rupicapra rupicapra), des Alpensteinbocks (Capra ibex), des Mufflons,
@@ -2294,7 +2306,8 @@ sind;
 
 d.
 
-die personellen Anforderungen betreffend Tierpflege nach Artikel 195 erfüllt sind;
+die personellen Anforderungen betreffend Tierpflege nach Artikel 195
+erfüllt sind;
 
 e.
 
@@ -2746,13 +2759,10 @@ a.
 
 Personen mit einer Ausbildung als Versuchsleiterin oder -leiter;
 
-b.
-
-in Versuchstierhaltungen, in denen weder gentechnisch veränderte Tiere
-nach Artikel 3 Buchstabe c der Einschliessungsverordnung vom 25. August
-199915 noch Tiere mit besonderen Ansprüchen an Betreuung und Pflege erzeugt oder gehalten werden: Tierpflegerinnen und Tierpfleger sowie Personen, die nachweislich über die verlangten Kenntnisse und Fähigkeiten zur
+b.15 in Versuchstierhaltungen, in denen weder gentechnisch veränderte Tiere
+nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai
+201216 noch Tiere mit besonderen Ansprüchen an Betreuung und Pflege erzeugt oder gehalten werden: Tierpflegerinnen und Tierpfleger sowie Personen, die nachweislich über die verlangten Kenntnisse und Fähigkeiten zur
 fachgerechten Betreuung der Tiere verfügen.
-
 2 Die kantonale Behörde verordnet eine ergänzende Weiterbildung, wenn Umfang
 
 der Tierhaltung, Tierart, Tiermodell oder andere Gründe besondere Kenntnisse und
@@ -2767,8 +2777,8 @@ Person Tierpflegerin oder Tierpfleger sein.
 2 Die Zahl der Tierpflegerinnen und Tierpfleger muss eine geregelte Stellvertretung
 
 erlauben, insbesondere bei der Überwachung von gentechnisch veränderten Tieren
-nach Artikel 3 Buchstabe c der Einschliessungsverordnung vom 25. August 199916
-und belasteten Mutanten sowie für die vorgeschriebenen Dokumentationsarbeiten.
+nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 201217 und
+belasteten Mutanten sowie für die vorgeschriebenen Dokumentationsarbeiten.18
 Art. 117
 
 Anforderungen an Räume und Gehege
@@ -2788,22 +2798,29 @@ es erlauben, das Befinden aller Tiere zu überprüfen, ohne sie erheblich zu st�
 4 Versuchstierhaltungen müssen über ausreichend Räume und Einrichtungen verfü-
 
 gen oder solche nutzen können, damit:
-a.
 
 15
 16
+17
+18
 
-kranke Tiere und Tiere mit unklarem Hygienestatus abgesondert werden
-können;
-
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 814.912
 SR 814.912
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 
 39
 
 455.1
 
 Natur- und Heimatschutz
+
+a.
+
+kranke Tiere und Tiere mit unklarem Hygienestatus abgesondert werden
+können;
 
 b.
 
@@ -2860,6 +2877,13 @@ Art. 121
 Gesundheitsüberwachung
 
 In Versuchstierhaltungen müssen die Gesundheit, das Wohlergehen und der Hygienestatus der Tiere überwacht werden.
+
+40
+
+455.1
+
+Tierschutzverordnung
+
 Art. 122
 
 Bewilligung für Versuchstierhaltungen
@@ -2867,12 +2891,6 @@ Bewilligung für Versuchstierhaltungen
 1 Wer Versuchstiere hält, züchtet oder mit ihnen handelt, benötigt eine kantonale
 
 Bewilligung.
-40
-
-455.1
-
-Tierschutzverordnung
-
 2 Das Gesuch ist über das Informationssystem E-Tierversuche einzureichen. Die
 
 kantonale Behörde kann in begründeten Fällen Gesuche nach der Formularvorlage
@@ -2937,16 +2955,18 @@ Heimtierhaltungen, in denen vereinzelt oder vorübergehend Tiere zu Versuchszwec
 3. Abschnitt:
 Haltung und Zucht von gentechnisch veränderten Tieren und
 belasteten Mutanten sowie Handel mit ihnen
-Art. 123
+Art. 12319
 
 Nachweis der gentechnischen Veränderung
 
 Nachkommen aus Linien oder Stämmen mit gentechnisch veränderten Tieren nach
-Artikel 3 Buchstabe c der Einschliessungsverordnung vom 25. August 199917 gelten
-als gentechnisch verändert, bis nachgewiesen ist, dass sie die genetische Veränderung des Elterntieres nicht tragen.
+Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 201220 gelten als
 
-17
+19
+20
 
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 814.912
 
 41
@@ -2955,6 +2975,8 @@ SR 814.912
 
 Natur- und Heimatschutz
 
+gentechnisch verändert, bis nachgewiesen ist, dass sie die genetische Veränderung
+des Elterntieres nicht tragen.
 Art. 124
 
 Belastungserfassung
@@ -2997,6 +3019,8 @@ Meldepflicht für belastete Linien und Stämme
 hervorbringt, so ist dies der kantonalen Behörde zu melden.
 2 Die Meldung muss Angaben zu den folgenden Aspekten enthalten:
 
+42
+
 a.
 
 Charakterisierung der Linie oder des Stamms;
@@ -3014,7 +3038,11 @@ d.
 Nutzen der Linie oder des Stamms für die Forschung, die Therapie oder die
 Diagnostik an Menschen oder Tieren.
 
+Tierschutzverordnung
+
 Art. 127
+
+455.1
 
 Entscheid über die Zulässigkeit belasteter Linien und Stämme
 
@@ -3024,13 +3052,6 @@ nach Artikel 137 die Schwere der Belastung gegenüber dem Nutzen abzuwägen.
 Dabei ist insbesondere zu berücksichtigen, ob die Tiere zusätzlich zur genetisch
 bedingten Beeinträchtigung des Wohlergehens künftig versuchsbedingt weitere
 Beeinträchtigungen erfahren.
-
-42
-
-Tierschutzverordnung
-
-455.1
-
 2 Die Behörde überweist die Meldung über belastete Linien oder Stämme an die
 
 kantonale Tierversuchskommission und entscheidet auf Grund des Antrags der
@@ -3090,6 +3111,13 @@ oder ein Bereichsleiter zu bezeichnen.
 nen; die Stellvertretung ist zu regeln. Werden mehrere Versuchsleiterinnen und
 Versuchsleiter bezeichnet, so muss ihr Verantwortungsbereich eindeutig festgelegt
 sein.
+
+43
+
+455.1
+
+Natur- und Heimatschutz
+
 Art. 130
 
 Zuständigkeit der Bereichsleiterin oder des Bereichsleiters
@@ -3104,11 +3132,6 @@ b.
 
 das Einhalten der Vorschriften der Tierschutzgesetzgebung und der mit der
 Bewilligung verbundenen Bedingungen und Auflagen;
-43
-
-455.1
-
-Natur- und Heimatschutz
 
 c.
 
@@ -3161,6 +3184,8 @@ versuchsdurchführende Person führt im Rahmen des Tierversuchs die ihr
 
 2 Sie:
 
+44
+
 a.
 
 übernimmt während der Eingriffe und Massnahmen die Verantwortung für
@@ -3170,7 +3195,11 @@ b.
 
 kennt die Tierversuchsbewilligung.
 
+Tierschutzverordnung
+
 Art. 134
+
+455.1
 
 Anforderungen an die versuchsdurchführenden Personen
 
@@ -3181,12 +3210,6 @@ kel 197 verfügen.
 
 mit nicht standardmässigen experimentellen Methoden ist zusätzlich der Nachweis
 der speziellen Kenntnis zu erbringen.
-44
-
-Tierschutzverordnung
-
-455.1
-
 3 Die Zahl der versuchsdurchführenden Personen richtet sich nach der Anzahl und
 
 der Aufwändigkeit der durchzuführenden Eingriffe und Massnahmen; sie muss eine
@@ -3232,6 +3255,13 @@ Abbruchkriterien erfüllt sind.
 telgradige Schmerzen, Leiden, Schäden oder Angst zur Folge, so ist durch geeignete
 Massnahmen sicherzustellen, dass es nicht erneut für solche Versuche verwendet
 wird.
+
+45
+
+455.1
+
+Natur- und Heimatschutz
+
 9 Das Töten von Tieren sowie Massnahmen oder Eingriffe, die Schmerzen, Leiden,
 
 Schäden oder Angst zur Folge haben, dürfen nicht in Räumen durchgeführt werden,
@@ -3249,11 +3279,6 @@ das Wohlergehen der Tiere beeinträchtigt wird;
 b.
 
 an den Tieren chirurgische Eingriffe vorgenommen werden;
-45
-
-455.1
-
-Natur- und Heimatschutz
 
 c.
 
@@ -3324,9 +3349,13 @@ Tierversuche, die nach dem Stand der Kenntnisse tauglich sind, nicht erreicht we
 3 Die Methode muss unter Berücksichtigung des neusten Standes der Kenntnisse
 
 geeignet sein, das Versuchsziel zu erreichen.
-4 Ein Tierversuch und dessen einzelne Teile müssen so geplant werden, dass:
-
 46
+
+Tierschutzverordnung
+
+455.1
+
+4 Ein Tierversuch und dessen einzelne Teile müssen so geplant werden, dass:
 
 a.
 
@@ -3343,11 +3372,7 @@ c.
 
 die einzelnen Teile zeitlich gezielt gestaffelt werden.
 
-Tierschutzverordnung
-
 Art. 138
-
-455.1
 
 Unzulässige Versuchszwecke für belastende Tierversuche
 
@@ -3401,6 +3426,13 @@ Bewilligungsverfahren
 
 tem E-Tierversuche einzureichen. Die kantonale Behörde kann in begründeten
 Fällen Gesuche nach der Formularvorlage des BVET in Papierform zulassen.
+
+47
+
+455.1
+
+Natur- und Heimatschutz
+
 2 Betrifft ein Tierversuch, durch Änderung des Aufenthaltsorts der Tiere während
 
 des Versuchs oder bei Feldstudien, mehrere Kantone, so ist das Gesuch bei der
@@ -3416,13 +3448,6 @@ kantonale Behörde überweist Gesuche für belastende Tierversuche an die
 kantonale Tierversuchskommission und entscheidet auf Grund des Antrags der
 Kommission. Entscheidet die kantonale Behörde gegen den Antrag, so begründet sie
 dies gegenüber der Kommission.
-
-47
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 140
 
 Bewilligungsvoraussetzungen für Tierversuche
@@ -3485,6 +3510,12 @@ schlossener Fragestellung oder mit fest umrissener Zielsetzung. Sie wird auf hö
 3 Notwendige Abweichungen von folgenden Bestimmungen sind in der Bewilligung
 festzuhalten:
 
+48
+
+Tierschutzverordnung
+
+455.1
+
 a.
 
 Anforderungen an die Haltung, den Umgang, die Räumlichkeiten und Gehege, die Herkunft und die Markierung;
@@ -3504,9 +3535,6 @@ personelle Anforderungen.
 4 Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden hinsicht-
 
 lich:
-
-48
-
 a.
 
 Tierart, Linie oder Stamm und Anzahl Tiere;
@@ -3514,10 +3542,6 @@ Tierart, Linie oder Stamm und Anzahl Tiere;
 b.
 
 Herkunft und Gesundheitsstatus der Tiere;
-
-Tierschutzverordnung
-
-455.1
 
 c.
 
@@ -3586,6 +3610,12 @@ verfahren richtet sich nach Artikel 122.
 
 nischen Methoden als anerkannt gelten.
 
+49
+
+455.1
+
+Natur- und Heimatschutz
+
 6. Abschnitt: Dokumentation und Statistik
 Art. 143
 
@@ -3605,12 +3635,6 @@ den Abgang (Datum, Abnehmer oder Tod, Ursache des Todes wenn bekannt; Anzahl);
 c.
 
 die allfällige Markierung.
-
-49
-
-455.1
-
-Natur- und Heimatschutz
 
 2 Gentechnisch veränderte Tiere sowie belastete Mutanten sind in der Tierbestan-
 
@@ -3659,6 +3683,8 @@ Versuchsende (Datum).
 
 2 Die Aufzeichnungen müssen:
 
+50
+
 a.
 
 anhand der Käfigbeschriftung oder der Markierung der Tiere nachvollziehbar sein;
@@ -3671,7 +3697,11 @@ c.
 
 während drei Jahren nach Ablauf der Bewilligung aufbewahrt werden.
 
+Tierschutzverordnung
+
 Art. 145
+
+455.1
 
 Meldungen
 
@@ -3691,8 +3721,6 @@ Tiere, jeweils bis Ende Februar des folgenden Jahres.
 2 Die Bereichsleiterin oder der Bereichsleiter muss der kantonalen Behörde über das
 Informationssystem E-Tierversuche für jeden Tierversuch melden:
 
-50
-
 a.
 
 den Abschluss eines Versuchs oder einer Versuchsreihe innerhalb von zwei
@@ -3701,10 +3729,6 @@ Monaten nach Beendigung;
 b.
 
 bei Versuchen, die sich über mehrere Jahre erstrecken, jeweils bis Ende Februar die Angaben über die Versuchstätigkeit im abgelaufenen Kalenderjahr.
-
-Tierschutzverordnung
-
-455.1
 
 3 Die kantonale Behörde kann in begründeten Fällen Meldungen nach der Formular-
 
@@ -3722,7 +3746,7 @@ b.
 
 jeweils bis Ende April die Meldungen nach den Absätzen 1 und 2;
 
-c.18 fortlaufend weitere Verfügungen im Zusammenhang mit Tierversuchen und
+c.21 fortlaufend weitere Verfügungen im Zusammenhang mit Tierversuchen und
 Versuchstierhaltungen.
 5 Das BVET kann nach Anhören der kantonalen Behörden festlegen, welche Angaben in anderer als der elektronischen Form übermittelt werden können.
 
@@ -3740,6 +3764,19 @@ Statistik
 1 Das BVET führt die Statistik nach Artikel 36 TSchG. Diese muss die notwendigen
 
 Angaben enthalten, mit denen die Anwendung der Tierschutzgesetzgebung in den
+
+21
+
+Eingefügt durch Anhang 2 Ziff. 1 der V vom 1. Sept. 2010 über das elektronische
+Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
+(AS 2010 3953).
+
+51
+
+455.1
+
+Natur- und Heimatschutz
+
 Bereichen Tierversuche, Versuchstiere und gentechnisch veränderte Tiere beurteilt
 werden kann.
 2 Das BVET berücksichtigt bei der Erstellung und Veröffentlichung der Statistik
@@ -3758,19 +3795,6 @@ Eidgenössische Kommission für Tierversuche
 1 Die Eidgenössische Kommission für Tierversuche zählt höchstens neun Mitglieder.
 
 Sie setzt sich aus mindestens einer Vertreterin oder einem Vertreter der Kantone
-
-18
-
-Eingefügt durch Anhang 2 Ziff. 1 der V vom 1. Sept. 2010 über das elektronische
-Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
-(AS 2010 3953).
-
-51
-
-455.1
-
-Natur- und Heimatschutz
-
 sowie aus Fachleuten für Tierversuche, Versuchstierhaltung und Tierschutzfragen
 zusammen.
 2 Der Bundesrat wählt die Mitglieder der Kommission und bestimmt das Präsidium.
@@ -3803,6 +3827,12 @@ Wahl einen eintägigen, durch das BVET veranstalteten Einführungskurs absolvier
 dung zu Themen im Bereich theoretische Ausbildung nach Artikel 132 oder 134
 ausweisen.
 
+52
+
+Tierschutzverordnung
+
+455.1
+
 7. Kapitel: Tiertransporte
 1. Abschnitt: Ausbildung und Verantwortlichkeiten beim Tiertransport
 Art. 150
@@ -3826,12 +3856,6 @@ Verantwortlichkeit der Tierhalterinnen und Tierhalter
 1 Die verantwortliche Tierhalterin oder der verantwortliche Tierhalter des Betriebs,
 
 von dem das Tier abtransportiert wird, muss:
-52
-
-Tierschutzverordnung
-
-455.1
-
 a.
 
 die für den Transport und die Ablieferung notwendigen Dokumente zum
@@ -3871,7 +3895,13 @@ melden.
 
 Empfängerin oder den Empfänger für die Unterbringung und Betreuung der Tiere
 verantwortlich.
+
+53
+
+455.1
 Art. 153
+
+Natur- und Heimatschutz
 
 Verantwortlichkeit der Empfängerinnen und Empfänger
 
@@ -3900,13 +3930,6 @@ Auswahl der Tiere
 1 Tiere dürfen nur transportiert werden, wenn zu erwarten ist, dass sie den Transport
 
 ohne Schaden überstehen.
-
-53
-
-455.1
-
-Natur- und Heimatschutz
-
 2 Hochträchtige Tiere und Tiere, die kurz zuvor geboren haben, Jungtiere, die von
 
 ihren Eltern abhängig sind, und geschwächte Tiere dürfen nur unter besonderen
@@ -3934,6 +3957,13 @@ oder ein- und ausladen. Sie müssen dabei die Tiere schonend behandeln.
 instruiertem Personal begleitet und von diesem, soweit nötig, getränkt und gefüttert
 werden. Das Personal muss die Tiere regelmässig kontrollieren und für die nötigen
 Ruhepausen sorgen.
+
+54
+
+Tierschutzverordnung
+
+455.1
+
 3 Betreuendes Personal ist nicht notwendig, wenn sichergestellt ist, dass den Tieren,
 
 soweit nötig, während des gesamten Transports oder bei Zwischenhalten Wasser und
@@ -3964,13 +3994,7 @@ Transport gewöhnt sind und die Höhe der Ladebrücke 50 cm nicht übersteigt.
 Tiere geblendet werden.
 3 Absatz 2 gilt nicht für das Ein- und Ausladen von Geflügel und Kaninchen.
 
-54
-
-Tierschutzverordnung
-
 Art. 160
-
-455.1
 
 Umgang mit bestimmten Tierarten
 
@@ -4000,6 +4024,13 @@ spezielle Vorkehrungen für einen sicheren Transport und einen sicheren Einund A
 
 nicht vorgängig an den Transport gewöhnt worden ist.
 6 Panzerkrebse sind während des Transports ausreichend feucht zu halten.
+
+55
+
+455.1
+
+Natur- und Heimatschutz
+
 7 Lebende Frösche dürfen nicht aufeinander geschichtet transportiert werden.
 8 Werden Tiere während eines Versuchs oder belastete Mutanten transportiert, so
 
@@ -4024,12 +4055,6 @@ Ausnahmen von der maximalen Fahrzeit
 
 sofern sie 48 Stunden nach dem Schlüpfen am Bestimmungsort sind.
 2 Bei internationalen Transporten darf die maximale Fahrzeit überschritten werden.
-
-55
-
-455.1
-
-Natur- und Heimatschutz
 
 3. Abschnitt: Transportmittel und -behälter
 Art. 163
@@ -4063,6 +4088,10 @@ b.
 Türen, Fenster und Luken müssen während des Transports sicher fixiert
 werden können.
 
+Tierschutzverordnung
+
+455.1
+
 c.
 
 Gleitsichere Böden sowie Trennwände, Gatter und Stützvorrichtungen müssen verhindern, dass Tiere ausgleiten oder Transportbehälter sich verschieben können. Mitgeführte Rampen müssen den Anforderungen nach Artikel 159 Absatz 1 genügen.
@@ -4090,10 +4119,6 @@ eine genügende Frischluftzufuhr für alle Tiere gewährleisten. Fahrzeuge für
 den Transport von Schweinen auf drei Stöcken müssen mit einer Ventilation
 versehen sein. Der Schutz vor schädlichen Witterungseinflüssen und den
 Abgasen des Transportmittels muss gesichert sein.
-
-Tierschutzverordnung
-
-455.1
 
 h.
 
@@ -4124,6 +4149,12 @@ Beigeladene Waren
 
 zu laden, dass sie den Tieren keine Schäden, Schmerzen oder Leiden zufügen.
 2 Waren, die die Tiere beeinträchtigen, dürfen nicht beigeladen werden.
+
+57
+
+455.1
+
+Natur- und Heimatschutz
 
 Art. 167
 
@@ -4163,12 +4194,6 @@ können; Behälter für länger dauernde Transporte müssen mit Einrichtungen
 zum Tränken und Füttern ausgerüstet sein, die bedient werden können, ohne
 dass die Tiere zu entweichen vermögen.
 
-57
-
-455.1
-
-Natur- und Heimatschutz
-
 2 Transportbehälter, in denen sich Tiere befinden, müssen aufrecht stehen. Sie dür-
 
 fen nicht gestossen, geworfen oder gekippt werden.
@@ -4195,6 +4220,12 @@ Ausnahmen
 Für den Lufttransport darf von den Transportvorschriften abgewichen werden,
 soweit dies wegen der besonderen Verhältnisse nötig ist und die Tiere dadurch nicht
 leiden oder Schaden nehmen.
+
+58
+
+Tierschutzverordnung
+
+455.1
 
 4. Abschnitt: Internationale Tiertransporte
 Art. 169
@@ -4227,19 +4258,13 @@ Anforderungen an die technische Ausrüstung der Transportfahrzeuge und die Ausbi
 muss auf Verlangen eine Bewilligung der zuständigen Behörde dieses Staates vorweisen.
 5 Eine Kopie der Bewilligung ist mit jeder Tiersendung mitzuführen.
 
-58
-
-Tierschutzverordnung
-
 Art. 171
-
-455.1
 
 Meldung von Verstössen
 
 Das BVET übermittelt dem Staat, in dem das betreffende Unternehmen registriert
 ist, detaillierte Informationen über Verletzungen von Vorschriften oder Widerhandlungen, wenn der Staat Vertragspartei des Europäischen Übereinkommens vom
-6. November 200319 über den Schutz von Tieren beim internationalen Transport ist.
+6. November 200322 über den Schutz von Tieren beim internationalen Transport ist.
 Art. 172
 
 Transportplan und Fahrtenbuch
@@ -4253,6 +4278,17 @@ BVET zu erstellen, sofern der Transport vom Verladen bis zum Ausladen am Bestimm
 die Zeiten und Orte ein, an denen die transportierten Tiere gefüttert und getränkt
 wurden und eine Ruhepause erhalten haben. Das Dokument ist der zuständigen
 Behörde auf Verlangen vorzuweisen.
+
+22
+
+SR 0.452
+
+59
+
+455.1
+
+Natur- und Heimatschutz
+
 Art. 173
 
 Besondere Ausrüstung
@@ -4277,32 +4313,18 @@ ins Ausland transportiert werden.
 4 Für Tiertransporte im Verkehr mit Sömmerungsbetrieben im angrenzenden Aus-
 
 land gilt Absatz 1 nicht.
-Art. 17520
+Art. 17523
 
 Durchfuhr von Tieren
 
 Rinder, Schafe, Ziegen, Schweine, Schlachtpferde und Schlachtgeflügel dürfen nur
 im Bahn- oder Luftverkehr durch die Schweiz durchgeführt werden.
-
-19
-20
-
-SR 0.452
-Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1071).
-
-59
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 176
 
 Transport mit Flugzeugen
 
 Für den Transport von Tieren mit Flugzeugen sind die anerkannten Regeln der
-Technik, wie sie insbesondere in der Norm der IATA21 festgehalten sind, zu berücksichtigen.
+Technik, wie sie insbesondere in der Norm der IATA24 festgehalten sind, zu berücksichtigen.
 
 8. Kapitel: Töten und Schlachten von Tieren
 1. Abschnitt: Allgemeine Bestimmungen
@@ -4318,14 +4340,28 @@ keiten hat.
 Ausbildung muss aufgabenspezifisch erfolgen für:
 a.
 
+23
+24
+
+60
+
 das Ausladen, das Treiben, die Aufstallung und die Betreuung von Tieren in
 Schlachtanlagen;
 
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1071).
+Die Informationen können bezogen werden beim grenztierärztlichen Dienst an den
+Flughäfen Genf und Zürich oder beim BVET.
+
+Tierschutzverordnung
+
 b.
+
+455.1
 
 die Betäubung und das Entbluten der Tiere in Schlachtanlagen.
 
-3 Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG22 als
+3 Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG25 als
 
 Metzgerin oder Metzger sowie als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung sind von der Ausbildung nach Absatz 2 befreit.
 4 Personen mit einer landwirtschaftlichen Ausbildung nach Artikel 194 sind von der
@@ -4355,19 +4391,6 @@ Tötungsmethoden
 
 Das BVET kann nach Anhörung der kantonalen Behörden die zulässigen Tötungsmethoden für bestimmte Tierarten oder für besondere Zwecke festlegen.
 
-21
-22
-
-60
-
-Die Informationen können bezogen werden beim grenztierärztlichen Dienst an den
-Flughäfen Genf und Zürich oder beim BVET.
-SR 412.10
-
-Tierschutzverordnung
-
-455.1
-
 2. Abschnitt: Umgang mit den Tieren
 Art. 180
 
@@ -4391,7 +4414,16 @@ ausgeladen werden, so sind die Fahrzeuge bei hohen Temperaturen oder schwülem
 Wetter ausreichend zu belüften.
 5 Nicht gehfähige Tiere müssen an Ort und Stelle betäubt und entblutet werden.
 
+25
+
+SR 412.10
+
+61
+
+455.1
 Art. 181
+
+Natur- und Heimatschutz
 
 Unterbringung
 
@@ -4424,13 +4456,6 @@ einer vom Schlachtbetrieb bezeichneten Person überprüft werden.
 8 Pferde sind unmittelbar nach der Anlieferung zu schlachten, wenn keine geeigne-
 
 ten Infrastrukturen zur schonenden Unterbringung vorhanden sind.
-
-61
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 182
 
 Treiben
@@ -4453,14 +4478,18 @@ thoden, wie Homogenisieren oder Einsatz einer geeigneten Gasmischung, getötet
 werden.
 2 Lebende Küken dürfen nicht aufeinander geschichtet werden.
 
+62
+
+455.1
+
+Tierschutzverordnung
+
 3. Abschnitt: Betäubung und Entblutung der Tiere
 Art. 184
 
 Zulässige Betäubungsmethoden
 
 1 Folgende Betäubungsverfahren sind zulässig für:
-
-62
 
 a.
 
@@ -4517,10 +4546,6 @@ Laufvögel:
 – Bolzenschuss ins Gehirn,
 – Elektrizität;
 
-455.1
-
-Tierschutzverordnung
-
 h.
 
 Zuchtschalenwild:
@@ -4557,6 +4582,12 @@ von Schmerzen oder Leiden in einen bis zum Tod anhaltenden Zustand der Empfindun
 
 Tiere in eine solche Stellung zu bringen, dass das Gerät ohne Schwierigkeiten,
 präzise und so lange wie nötig angesetzt und bedient werden kann.
+63
+
+455.1
+
+Natur- und Heimatschutz
+
 3 Fixationseinrichtungen dürfen nicht zu vermeidbaren Schmerzen oder Verletzun-
 
 gen führen und müssen gewährleisten, dass die zur Schlachtung bestimmten Tiere
@@ -4593,12 +4624,6 @@ das Tier bewusstlos ist, vorgenommen werden.
 2 Bis zum Eintritt des Todes durch Blutentzug müssen sich Tiere, die der Betäu-
 
 bungspflicht nach Artikel 21 TSchG unterliegen, in einem Zustand der Empfindungs- und Wahrnehmungslosigkeit befinden.
-63
-
-455.1
-
-Natur- und Heimatschutz
-
 3 Verzögert sich die Entblutung betäubter Tiere, so ist das Betäuben weiterer Tiere
 
 unverzüglich einzustellen.
@@ -4612,9 +4637,16 @@ Art. 188
 1 Die Kantone regeln die Aufgaben und Befugnisse der amtlichen Tierärztinnen und
 
 Tierärzte beim Vollzug der Tierschutzgesetzgebung in den Schlachtbetrieben.
+
+64
+
+Tierschutzverordnung
+
+455.1
+
 2 Die Untersuchungen und Kontrollen sind koordiniert mit der Schlachttier- und der
 
-Fleischuntersuchung nach der Verordnung vom 23. November 200523 über das
+Fleischuntersuchung nach der Verordnung vom 23. November 200526 über das
 Schlachten und die Fleischkontrolle durchzuführen.
 3 Für die amtliche Überwachung des Vollzugs der Tierschutzgesetzgebung im Rah-
 
@@ -4638,10 +4670,6 @@ Fortbildungspflicht, Weiterbildung
 
 1 An mindestens vier Tagen innerhalb von vier Jahren müssen sich fortbilden:
 
-23
-
-64
-
 a.
 
 Tierpflegerinnen und Tierpfleger;
@@ -4654,12 +4682,6 @@ c.
 
 Personen, die vom BVET anerkannte Ausbildungen für Tierhalterinnen und
 Tierhalter anbieten.
-
-SR 817.190
-
-Tierschutzverordnung
-
-455.1
 
 2 An mindestens einem Tag innerhalb von drei Jahren müssen sich fortbilden:
 
@@ -4686,6 +4708,16 @@ Aus- und Weiterbildungsmassnahmen auf Anordnung
 1 Die kantonale Behörde kann für Tierhalterinnen und Tierhalter, betreuende Perso-
 
 nen oder Betriebe Aus- oder Weiterbildungsmassnahmen anordnen, wenn Mängel
+26
+
+SR 817.190
+
+65
+
+455.1
+
+Natur- und Heimatschutz
+
 betreffend die Fütterung, die Betreuung oder die Pflege der Tiere oder andere Verstösse gegen die Bestimmungen der Tierschutzgesetzgebung festgestellt worden
 sind.
 2 Die kantonale Behörde kann Hundehalterinnen und Hundehalter dazu verpflichten,
@@ -4720,13 +4752,6 @@ oder Fähigkeiten.
 
 dige Wissen über die Bedürfnisse und das Verhalten der gehaltenen Tiere und den
 Umgang mit ihnen vermittelt.
-
-65
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 193
 
 Ausbildungsnachweis
@@ -4756,7 +4781,14 @@ betreffenden Tierart.
 4 Das BVET kann ein Formular für den Nachweis der verlangten Ausbildung vor-
 
 schreiben.
+
+66
+
+Tierschutzverordnung
+
 Art. 194
+
+455.1
 
 Landwirtschaftliche Berufe
 
@@ -4764,7 +4796,7 @@ Landwirtschaftliche Berufe
 
 a.
 
-die Ausbildung als Landwirtin oder Landwirt mit eidgenössischem Berufsattest nach Artikel 37 oder mit eidgenössischem Fähigkeitszeugnis nach Artikel 38 BBG24;
+die Ausbildung als Landwirtin oder Landwirt mit eidgenössischem Berufsattest nach Artikel 37 oder mit eidgenössischem Fähigkeitszeugnis nach Artikel 38 BBG27;
 
 b.
 
@@ -4797,37 +4829,34 @@ Tierpflegeberufe
 Als Tierpflegerinnen und Tierpfleger im Sinne dieser Verordnung gelten Personen
 mit:
 a.
-24
-25
 
-66
-
-einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG25;
-SR 412.10
-SR 412.10
-
-Tierschutzverordnung
-
-455.1
+einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG28;
 
 b.
 
 einem Fähigkeitsausweis nach der Verordnung des EVD vom 22. August
-198626 über den Erwerb des Fähigkeitsausweises für Tierpfleger;
+198629 über den Erwerb des Fähigkeitsausweises für Tierpfleger;
 
 c.
 
-einem Fähigkeitsausweis des BVET, der vor 1998 ausgestellt wurde27.
+einem Fähigkeitsausweis des BVET, der vor 1998 ausgestellt wurde30.
 
 Art. 196
 
 Fischereiberufe
 
 Als Ausbildung in einem Fischereiberuf gelten:
+
+27
+28
+29
+30
+31
+
 a.
 
 die Ausbildung als Berufsfischerin oder Berufsfischer mit eidgenössischem
-Fachausweis nach Artikel 42 BBG28;
+Fachausweis nach Artikel 42 BBG31;
 
 b.
 
@@ -4837,7 +4866,18 @@ c.
 
 eine gleichwertige, von der zuständigen kantonalen Stelle bestätigte Ausbildung oder praktische Erfahrung von mindestens drei Jahren.
 
+SR 412.10
+SR 412.10
+[AS 1986 1511. AS 2008 4303 Art. 70]
+Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
+SR 412.10
+
+67
+
+455.1
 Art. 197
+
+Natur- und Heimatschutz
 
 Fachspezifische berufsunabhängige Ausbildung
 
@@ -4872,22 +4912,8 @@ Anerkennung durch das BVET und die kantonale Behörde
 
 BVET anerkennt die fachspezifische berufsunabhängige Ausbildung nach
 Artikel 192 Absatz 1 Buchstabe b, die Ausbildung nach Artikel 192 Absatz 1 Buchstabe c sowie die fachspezifische Weiterbildung für Detailhandelsfachpersonen im
-
-26
-27
-28
-
-[AS 1986 1511. AS 2008 4303 Art. 70]
-Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
-SR 412.10
-
-67
-
-455.1
-
-Natur- und Heimatschutz
-
 Zoofachhandel nach Artikel 103 Buchstabe b und veröffentlicht die Liste der anerkannten Ausbildungen. Es bestimmt über die Gleichwertigkeit ausländischer Ausbildungen nach den Artikeln 197 und 198.
+
 2 Es kann Organisationen mit der Durchführung oder der Qualitätskontrolle von
 
 Aus- und Weiterbildungen beauftragen. Pflichtenheft und Qualitätskriterien sind im
@@ -4907,6 +4933,12 @@ Anerkennungskriterien und Anerkennungsverfahren
 
 ses nach Artikel 198 Absatz 2 muss dem BVET zusammen mit der Dokumentation
 und dem Stundenplan in elektronischer Form zugestellt werden.
+68
+
+Tierschutzverordnung
+
+455.1
+
 2 Die Dokumentation muss Angaben über Lernziele, Form, Umfang und Inhalt der
 
 Ausbildung sowie über die Ausbildung und Berufserfahrung der Lehrkräfte enthalten.
@@ -4940,12 +4972,6 @@ Prüfung abzuschliessen.
 
 2 Das EVD erlässt die Prüfungsvorschriften.
 
-68
-
-Tierschutzverordnung
-
-455.1
-
 4. Abschnitt:
 Anforderungen an die Ausbilderinnen und Ausbilder
 im Bereich Tierhaltung
@@ -4976,6 +5002,12 @@ Kursorganisation.
 
 3 Die Ausbildung muss bei einer Organisation nach Artikel 205 absolviert werden.
 
+69
+
+455.1
+
+Natur- und Heimatschutz
+
 Art. 204
 
 Ausbilderinnen und Ausbilder für Eingriffe unter
@@ -5001,7 +5033,7 @@ c.
 
 einer anderen Organisation, die den Nachweis erbringt, dass sie über die für
 die Ausbildung qualifizierten Lehrkräfte verfügt und dass eine nach der
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199629 akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199632 akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
 
 Art. 206
 
@@ -5014,15 +5046,6 @@ entspricht, den die Praktikantin oder der Praktikant zu betreuen beabsichtigt.
 2 Der Praktikant oder die Praktikantin muss direkt durch die für die Betreuung der
 
 Tiere verantwortliche Person angewiesen werden.
-29
-
-SR 946.512
-
-69
-
-455.1
-
-Natur- und Heimatschutz
 
 10. Kapitel: Verwaltungsaufgaben und Vollzug
 1. Abschnitt: Aufgaben des BVET
@@ -5043,25 +5066,30 @@ nung durch die Kantone.
 2 Es fördert durch seine Information den tiergerechten Umgang mit Tieren und
 
 berichtet über die Entwicklungen im Tierschutz.
+
+32
+
+70
+
+SR 946.512
+
+Tierschutzverordnung
+
 Art. 209
+
+455.1
 
 Amtsverordnungen und zentrales Informationssystem
 
 1 Das BVET kann Amtsverordnungen technischer Art erlassen.
 2 Es kann die zuständigen kantonalen Behörden verpflichten, die Bewilligungen und
 
-Ergebnisse der amtlichen Kontrollen in das zentrale Informationssystem nach Artikel 54a TSG30 einzugeben.31
+Ergebnisse der amtlichen Kontrollen in das zentrale Informationssystem nach Artikel 54a TSG33 einzugeben.34
 3 Es erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formulare.
 4 Die
 
 Formularvorlage für Bewilligungsgesuche und Meldungen sieht folgende
 Angaben vor:
-
-30
-31
-
-70
-
 a.
 
 verantwortliche Person und deren Wohn- oder Geschäftssitz;
@@ -5090,14 +5118,6 @@ g.
 
 bei Werbung: Art und Dauer der Verwendung der Tiere.
 
-SR 916.40
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 565).
-
-Tierschutzverordnung
-
-455.1
-
 2. Abschnitt: Aufgaben der Kantone
 Art. 210
 
@@ -5107,7 +5127,7 @@ Kantonale Vollzugsorgane
 2 Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl Personen
 
 ein. Die Anforderungen richten sich nach der Verordnung vom 16. November
-201132 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.33
+201135 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.36
 Art. 211
 
 Kaution
@@ -5119,7 +5139,25 @@ Betrag richtet sich nach Art und Zahl der Tiere.
 2 Mit der Kaution können Kosten für Massnahmen gedeckt werden, die der Kanton
 
 nach Artikel 24 TSchG treffen muss.
+33
+34
+35
+36
+
+SR 916.40
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 565).
+SR 916.402
+Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+
+71
+
+455.1
 Art. 212
+
+Natur- und Heimatschutz
 
 Verweigerung und Entzug von Bewilligungen
 
@@ -5134,40 +5172,20 @@ aussetzungen dafür nicht mehr erfüllt sind oder die Bedingungen und Auflagen t
 Mahnung nicht eingehalten werden.
 3 Vorbehalten bleiben die Massnahmen nach den Artikeln 23 und 24 TSchG.
 
-Art. 212a34
+Art. 212a37
 
 Eingabe von Tierhalteverboten ins Informationssystem
 
 Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach
-Artikel 23 TSchG in das zentrale Informationssystem nach Artikel 54a TSG35 eingegeben werden.
-
-32
-33
-
-34
-35
-
-SR 916.402
-Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den
-öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2009 (AS 2008 5589).
-SR 916.40
-
-71
-
-455.1
-Art. 212b36
-
-Natur- und Heimatschutz
+Artikel 23 TSchG in das zentrale Informationssystem nach Artikel 54a TSG38 eingegeben werden.
+Art. 212b39
 
 Mitteilung kantonaler Strafentscheide
 
 Die kantonalen Behörden teilen dem BVET sämtliche Strafentscheide und Einstellungsverfügungen mit, die nach der Tierschutzgesetzgebung ergangen sind.
 
 3. Abschnitt: Kontrollen
-Art. 21337
+Art. 21340
 
 Landwirtschaftliche Tierhaltungen
 
@@ -5179,7 +5197,7 @@ werden, kontrolliert werden.
 
 Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
 Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
-26. Oktober 201138.
+26. Oktober 201141.
 
 3 Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BVET einen Bericht
 
@@ -5187,12 +5205,35 @@ Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
 4 Die zuständige kantonalen Behörden sorgen dafür, dass die Ergebnisse der amt-
 
 lichen Kontrollen in Nutztierbeständen in das zentrale Informationssystem nach
-Artikel 54a TSG39 eingegeben werden.
+Artikel 54a TSG42 eingegeben werden.
+37
+38
+39
+40
+41
+42
+
+72
+
+Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den
+öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2009 (AS 2008 5589).
+SR 916.40
+Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5001).
+Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 910.15
+SR 916.40
+
+Tierschutzverordnung
+
+455.1
+
 5 Private Organisationen dürfen nur dann mit Kontrollen beauftragt werden, wenn
 
 sie nach der europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den
-Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»40 und der
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199641 akkreditiert
+Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»43 und der
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199644 akkreditiert
 sind.
 Art. 214
 
@@ -5201,30 +5242,7 @@ Bewilligungspflichtige Wildtierhaltungen
 Die kantonale Fachstelle kontrolliert die bewilligungspflichtigen Wildtierhaltungen
 mindestens alle zwei Jahre. Haben zwei aufeinander folgende Kontrollen zu keiner
 Beanstandung geführt, so kann das Kontrollintervall auf höchstens vier Jahre verlängert werden.
-
-36
-37
-38
-39
-40
-41
-
-72
-
-Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5001).
-Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-SR 910.15
-SR 916.40
-Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen werden.
-SR 946.512
-
-Tierschutzverordnung
-
 Art. 215
-
-455.1
 
 Tierhandlungen, gewerbsmässige Heimtierhaltungen und -zuchten,
 Tierheime
@@ -5271,6 +5289,18 @@ Stämme.
 
 von mindestens einem Fünftel der laufenden Bewilligungen. Die Auswahl erfolgt
 nach dem Ausmass der Belastung für die Tiere und der Anzahl Tiere, der technischen Aufwändigkeit der Versuche und den früher festgestellten Mängeln.
+43
+44
+
+Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen werden.
+SR 946.512
+
+73
+
+455.1
+
+Natur- und Heimatschutz
+
 4 Die Kontrollen umfassen namentlich:
 
 a.
@@ -5298,13 +5328,6 @@ Art. 217
 Tiertransporte
 
 Die kantonale Fachstelle veranlasst, dass die Tiertransporte stichprobenweise kontrolliert werden.
-
-73
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 218
 
 Überprüfung der Kontrolltätigkeit Dritter
@@ -5341,10 +5364,16 @@ nach Zeitaufwand
 Art. 220
 Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 6 geregelt.
 
+74
+
+Tierschutzverordnung
+
+455.1
+
 2. Abschnitt: Übergangs- und Ausnahmebestimmungen
 Art. 221
 
-Übergangsbestimmung der Änderung vom 27. Juni 200142
+Übergangsbestimmung der Änderung vom 27. Juni 200145
 
 Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme
 von Gehegen für Aras, Kakadus und grossen Leguanen für die bestehenden Gehege
@@ -5358,21 +5387,10 @@ Ausnahmebestimmungen
 1 Personen, die am 1. September 2008 als Bewirtschafterinnen oder Bewirtschafter
 
 eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Artikel
-
-42
-
-74
-
-AS 2001 2063
-
-Tierschutzverordnung
-
-455.1
-
 31 Absatz 4 erfasst waren, müssen für die Tierhaltung die Ausbildung nach Artikel 31 Absätze 1 und 4 nicht nachholen.
 2 Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines
 
-Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.43
+Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.46
 3 Die
 
 Ausbildungsanforderungen nach Artikel 132 an Versuchsleiterinnen oder
@@ -5404,7 +5422,19 @@ Schmerzausschaltung bei der Kastration von männlichen Ferkeln
 
 Für das Kastrieren ohne Schmerzausschaltung von männlichen Ferkeln bis zum
 Alter von 14 Tagen gilt eine Übergangsfrist bis zum 31. Dezember 2009.
+45
+46
+
+AS 2001 2063
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 565).
+
+75
+
+455.1
 Art. 225
+
+Natur- und Heimatschutz
 
 Weitere Übergangsbestimmungen
 
@@ -5420,18 +5450,12 @@ Kraft.
 Absatz 1 Buchstabe a sowie die Artikel 3 zweiter Satz, 5b und 5d des Anhangs 6
 Ziffer II/4 treten am 1. Januar 2009 in Kraft.
 
-43
+76
 
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 565).
-
-75
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
-
-Anhang 144
+Anhang 147
 (Art. 10)
 
 Mindestanforderungen für das Halten von Haustieren
@@ -5558,15 +5582,15 @@ cm
 –
 –
 
-44
+47
 
-76
+77
 
 Bereinigt gemäss Ziff. II der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Tierkategorie
 
@@ -5712,7 +5736,7 @@ Anmerkungen zu Tabelle 1 – Rinder
 
 3
 
-77
+78
 
 Als hochträchtig gelten Kühe und Erstkalbende in den letzten beiden Monaten vor dem Abkalben.
 Am 1. September 2008 bereits bestehende Ställe für Milchkühe im Sömmerungsgebiet müssen eine Standplatzbreite von 99 cm und eine Standplatzlänge im
@@ -5723,9 +5747,7 @@ für kleinere Tiere dürfen sie angemessen reduziert werden. Die Masse für Tier
 eingerichtete Ställe sowie für Ställe, die eine Übergangsfrist von 5 Jahren zur Anpassung von Anbindeplätzen und Liegeboxen nach Anhang 5 Ziffer 48
 beanspruchen können.
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 4
 5
@@ -5737,6 +5759,8 @@ Natur- und Heimatschutz
 10
 11
 12
+
+455.1
 
 Beim Kurzstand muss der Raum über der Krippe den Tieren zum Abliegen, Aufstehen, Ruhen und Fressen jederzeit zur Verfügung stehen. Die Gestaltung der
 Krippe muss arttypische Bewegungsabläufe und eine ungehinderte Futteraufnahme ermöglichen.
@@ -5759,7 +5783,7 @@ Tierkategorie
 1 Gruppenhaltung im Laufstall
 11 Bodenfläche bei vollperforierten Böden, pro Tier m2
 
-78
+79
 
 Tabelle 2
 Jungtiere
@@ -5783,9 +5807,9 @@ bis 200 kg
 
 3,0
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Schweine (ausgenommen Minipigs)
 
@@ -5988,11 +6012,11 @@ Neu eingerichtete Abferkelbuchten
 Anmerkungen zu Tabelle 3 – Schweine (ausgenommen Minipigs)
 1
 
-79
+80
 
 Diese Masse gelten für Schweine, die in Gruppen von ausschliesslich gleichaltrigen Tieren gehalten werden.
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 2
 3
@@ -6005,7 +6029,7 @@ Natur- und Heimatschutz
 10
 11
 
-80
+81
 
 455.1
 
@@ -6025,9 +6049,9 @@ muss in dem von der Sau begehbaren Bereich eine zusammenhängende Liegefläche v
 Mindestlänge von 125 cm vorhanden sein. Die Mindestbreite von Abferkelbuchten muss 150 cm betragen. Buchten, die schmaler als 170 cm sind, dürfen in
 den hinteren 150 cm der Bucht keine Einrichtungen aufweisen.
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Schafe
 
@@ -6118,7 +6142,7 @@ Anmerkungen zu Tabelle 4 – Schafe
 4
 5
 
-81
+82
 
 Bei weiblichen Schafen ist das Gewicht bei Nichtträchtigkeit massgebend.
 Die Abmessungen gelten für Schafe mit Lämmern bis 20 kg.
@@ -6126,9 +6150,9 @@ Für Rundraufen darf die Breite um 40 Prozent reduziert werden.
 Die Buchtenfläche muss mindestens 1 m2 aufweisen.
 Gilt auch für kurzfristig separierte Mutterschafe mit Lämmern.
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Ziegen
 
@@ -6261,14 +6285,14 @@ Anmerkungen zu Tabelle 5 – Ziegen
 3
 4
 
-82
+83
 
 Bei weiblichen Ziegen ist das Gewicht bei Nichtträchtigkeit massgebend.
 Die Standplätze dürfen auf der vorgeschriebenen Mindestlänge nicht perforiert sein.
 Mindestens 75 Prozent müssen Liegefläche sein. Von erhöht angebrachten Liegenischen können 80 Prozent der Fläche an die Liegefläche angerechnet werden.
 Die Buchtenfläche muss im Minimum 1 m2 aufweisen.
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -6317,13 +6341,13 @@ m2
 Anmerkungen zu Tabelle 6 – Lamas und Alpakas
 1
 
-83
+84
 
 Dazu dürfen im selben Gehege die Nachzuchten bis zum Alter von sechs Monaten gehalten werden.
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Pferde
 
@@ -6379,7 +6403,7 @@ Empfohlene Fläche8 pro Pferd
 
 m2
 
-84
+85
 
 120–134 cm
 
@@ -6467,7 +6491,7 @@ m2
 
 –
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -6481,7 +6505,7 @@ Anmerkungen zu Tabelle 7 – Pferde
 7
 8
 
-85
+86
 
 Für Stuten mit Fohlen, die älter als zwei Monate sind, muss die Fläche um mindestens 30 Prozent vergrössert sein. Dies gilt auch für Abfohlboxen.
 Die Breite von Einzelboxen muss mindestens 1,5 mal die Widerristhöhe betragen.
@@ -6494,9 +6518,9 @@ Bei Jungpferdegruppen von 2–5 Tieren entspricht die Mindestauslauffläche derj
 Für einen nicht an den Stall angrenzenden, reversibel wettertauglich eingerichteten Auslaufplatz beträgt die Fläche maximal 800 m2, auch wenn mehr als
 5 Pferde gehalten werden. Bei Gruppenlaufställen mit permanent zugänglichem Auslauf werden ab dem sechsten Pferd zusätzlich 75 m2 je Pferd empfohlen.
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Hauskaninchen
 
@@ -6617,13 +6641,13 @@ cm2
 1500
 1200
 
-86
+87
 
 3
 
 3
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -6635,7 +6659,7 @@ Anmerkungen zu Tabelle 8 – Hauskaninchen
 5
 6
 
-87
+88
 
 Zibben mit Jungen bis etwa zum 35. Alterstag, Rammler, Zibben ohne Junge. Auf der doppelten Mindestfläche (Doppelbox) kann die Zibbe mit ihren Jungen
 bis zu deren 56. Alterstag gehalten werden.
@@ -6648,9 +6672,9 @@ zehn Tieren muss dieser unterteilt werden.
 Für die mit der Zibbe vom 36. bzw. vom 57. Alterstag (siehe Anmerkung 1) bis zur Geschlechtsreife gehaltenen Jungtiere gelten die in Tabelle 8 Ziffern 42 und
 43 aufgeführten Mindestflächen.
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Hausgeflügel
 Tab. 9-1
@@ -6792,7 +6816,7 @@ cm
 142
 143
 
-88
+89
 
 Begehbare Flächen5
 freie Höhe über Fläche6
@@ -6808,13 +6832,13 @@ maximale Bodenneigung
 11
 11
 
-Tierschutzverordnung
+455.1
+
+Natur- und Heimatschutz
 
 Tab. 9-1
 
 Haushühner
-
-455.1
 
 Tierkategorie Küken
 
@@ -6856,12 +6880,12 @@ kg
 21–40 Tiere:
 Belegungsgewicht/m2
 kg
+41–80 Tiere:
 Belegungsgewicht/m2
 kg
-41–80 Tiere:
+kg
 über 80 Tiere:
 Belegungsgewicht/m2
-kg
 
 –
 –
@@ -6896,8 +6920,8 @@ cm2
 1400
 
 2 Begehbare Fläche je Tier7 in Haltungen mit
-Anzahl (n) Tiere/m2
 21 bis 150 Tiere:
+Anzahl (n) Tiere/m2
 22 mehr als 150 Tiere: Anzahl (n) Tiere/m2
 
 Masttiere
@@ -6921,7 +6945,7 @@ Anmerkungen zu Tabelle 9-1 – Haushühner
 7
 8
 
-89
+90
 
 Diese Werte gelten für Masttiere mit einem Gewicht über 2 kg. Für kleinere Tiere können sie angemessen reduziert werden.
 Für grössere Cuptränken kann das BVET im Rahmen des Bewilligungsverfahrens für Stalleinrichtungen nach Artikel 82 Absatz 5 höhere Tierzahlen bewilligen
@@ -6933,9 +6957,7 @@ Die kleinste Haltungseinheit im Tierversuch muss mindestens folgende Kriterien e
 Grundfläche 4000 cm2 für maximal 2 Tiere; Höhe 80 cm; Einstreubereich 1/3 der Fläche; erhöhte Sitzstangen.
 Werden für Masttiere erhöhte Sitzgelegenheiten angeboten, so kann das BVET die Besatzdichtenregelung angemessen anpassen.
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Tab. 9-2
 
@@ -6950,6 +6972,8 @@ Tab. 9-3
 12
 
 Haustruten
+
+455.1
 
 Bis Ende 6. Lebenswoche
 
@@ -6998,7 +7022,7 @@ Anmerkungen zu Tabelle 9-3 – Haustauben
 6
 7
 
-90
+91
 
 Die Mindestflächen gelten für die Zuchtpaare und ihre Jungen bis zum Absetzen.
 Bei der Haltung von adulten Tieren ausserhalb der Zuchtperiode und von Jungtieren kann die Besatzdichte um 50 % erhöht werden.
@@ -7008,9 +7032,9 @@ Bei permanentem Freiflug im ganzen Lichttag: Besatzdichte im Innengehege + 25 %;
 Das Aussengehege ist den ganzen Lichttag zugänglich.
 Auch im Aussengehege müssen dem Alter und dem Verhalten der Tiere angepasste erhöhte Sitzgelegenheiten auf verschiedenen Höhen vorhanden sein.
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Haushunde
 
@@ -7084,15 +7108,15 @@ Anmerkungen zu Tabelle 10 – Haushunde
 1
 2
 
-91
+92
 
 Für Hunde, die in keine Gruppe eingegliedert werden können oder sich mit keinem Artgenossen vertragen, ist die Mindestboxenfläche für zwei Hunde einzuhalten.
 Soll eine Hündin mit einem Körpergewicht von weniger als 20 kg bzw. zwischen 20 und 45 kg bzw. von mehr als 45 kg mit ihrem Wurf im Zwinger gehalten
 werden, so muss ihr bis zum Absetzen zusätzlich zur Zwingerfläche eine frei zugängliche Boxe von 2 m2 bzw. 4 m2 bzw. 5 m2 angeboten werden.
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Hauskatzen
 
@@ -7126,17 +7150,17 @@ Anmerkungen zu Tabelle 11– Hauskatzen
 2
 3
 
-92
+93
 
 Angegeben ist die höchstzulässige Anzahl Katzen pro Flächeneinheit. Dazu dürfen die Jungtiere bis zum Absetzen gehalten werden.
 Vorübergehende Einzelhaltung während maximal 3 Wochen: 1 m2 begehbare Fläche auf maximal drei Ebenen, davon mindestens 0,5 m2 Grundfläche.
 Höhe von 1 m über mindestens 35 Prozent der Grundfläche.
 Das Verhältnis Länge zu Breite darf höchstens 2:1 betragen.
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
-Anhang 245
+Anhang 248
 (Art. 10)
 
 Mindestanforderungen für das Halten von Wildtieren (mit oder ohne Bewilligung)
@@ -7168,13 +7192,13 @@ E.
 Bei Arten, die besondere Ansprüche z.B. an Luftfeuchtigkeit, Temperatur, Bodensubstrat oder Nahrung stellen, sind diese Ansprüche zu
 berücksichtigen, auch wenn dazu in der Tabelle keine Angaben gemacht werden.
 
-45
+48
 
-93
+94
 
 Bereinigt gemäss Ziff. II der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 F.
 
@@ -7222,9 +7246,9 @@ In naturnah gestalteten Grossgehegen erfolgt die Überprüfung des Wohlergehens 
 Sicherstellen, dass die Tiere ihre Nahrungsbedürfnisse befriedigen können und angemessene Lebensbedingungen vorfinden, sowie durch
 eine Bestandesüberwachung.
 
-94
+95
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -7241,9 +7265,9 @@ P.
 
 Gehege müssen so gewartet und betrieben werden, dass die besonderen klimatischen und hygienischen Ansprüche der verschiedenen Tierarten, ungeachtet der in den Tabellen im Einzelnen festgehaltenen Vorgaben, ausreichend berücksichtigt sind.
 
-95
+96
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
 
@@ -7496,11 +7520,11 @@ c)
 9) 10)
 9) 10) 50)
 
-96
-
-Tierschutzverordnung
+97
 
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -7743,11 +7767,11 @@ c)e)
 
 2) 6) 11) 14)
 
-97
+98
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -8011,13 +8035,13 @@ d)
 40) 41) 45) 46) 47)
 39) 41) 42) 43) 45) 46) 47)
 
-98
+99
 
 d)
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -8230,7 +8254,7 @@ c)
 
 1) 3) 6) 19)
 
-99
+100
 
 c)
 c)
@@ -8260,9 +8284,9 @@ Für jedes weitere
 Tiera)
 Innen
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Gehege für Säugetiere
 
@@ -8538,11 +8562,11 @@ c)
 3) 4)
 3) 4)
 
-100
-
-Tierschutzverordnung
+101
 
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -8811,11 +8835,11 @@ c)
 2) 4) 6) 11) 15) 17) 21)
 23) 52), 53)
 
-101
+102
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -9048,16 +9072,16 @@ c)e)
 8) 25) 26) 52)
 8) 25) 26) 52)
 
-102
+103
 
 16
 
 –
 –
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -9325,11 +9349,11 @@ c)
 8) 27) 29) 30) 31) 52)
 * zusätzlich 18)
 
-103
+104
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Säugetiere
 
@@ -9578,9 +9602,9 @@ c)
 2) 8) 52) andere Wildschafe: 27)
 2) 8) 27) 52)
 
-104
+105
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -9624,9 +9648,9 @@ nicht winterharte Arten Innengehege oder Stall wie angegeben.
 10) Mehrere Futterplätze, die von den Tieren auch kletternd erreicht werden können.
 11) Trenn- bzw. Absperrmöglichkeit.
 
-105
+106
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
 
@@ -9658,9 +9682,9 @@ unterteilbar sein.
 33) Zusätzlich Veranda oder Innenauslauf von 80 m2.
 34) Monogames Paar mit tolerierten Nachkommen.
 
-106
+107
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 35)
 36)
@@ -9705,11 +9729,11 @@ Für Katzen muss die Abnützung der Krallen zusätzlich durch geeignete Einricht
 53) Das Futter ist so anzubieten, dass das Tier Arbeit leisten muss, um es zu erlangen.
 54) Grob strukturiertes Futter, wie Heu oder Stroh und Vitamin-C-haltiges Futter.
 
-107
+108
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Vögel
 
@@ -9984,11 +10008,11 @@ e)
 5) 8) 10) 11)
 8) 9) 13)
 
-108
-
-Tierschutzverordnung
+109
 
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Vögel
 
@@ -10046,8 +10070,8 @@ e)
 
 11) 12) 14) 15) 16)
 
-Kleine Adler (Zwergadler), Fischadler,
 e)
+Kleine Adler (Zwergadler), Fischadler,
 grosse Habichte, Bussarde, Milane, kleine Geier, Weihen
 
 2
@@ -10252,13 +10276,13 @@ Tierarten
 
 Grosse Adler und Geier
 
-109
+110
 
 Besondere Anforderungen
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Gehege für Vögel
 
@@ -10423,9 +10447,9 @@ e)
 11) 15)
 5) 11) 15)
 
-110
+111
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -10464,7 +10488,7 @@ Besondere Anforderungen
 7)
 8)
 
-111
+112
 
 Sandbad.
 Fläche gilt für befestigte Anlagen. Bei Anlagen, die über Naturboden verfügen, sind die Masse mindestens zu verdreifachen, bis die Bodenqualität den
@@ -10478,7 +10502,7 @@ Haltung innen und aussen. Haltung antarktischer und subantarktischer Arten im So
 Freigehege oder Spaziergänge («Pinguinparade»).
 Für Bassins siehe Tabelle 4. Auch für nicht in Tabelle 4 aufgeführte Arten ist ein angemessenes Bassin erforderlich.
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 9)
 10)
@@ -10496,7 +10520,7 @@ Natur- und Heimatschutz
 22)
 23)
 
-112
+113
 
 455.1
 
@@ -10518,7 +10542,7 @@ von Strukturen sein muss.
 In Gehegen kleiner als 2 m2 muss das Verhältnis von Länge zu Breite der Gehegeabmessungen höchstens 2:1 betragen.
 Den Vögeln ist geeigneter Sand zur Aufnahme zur Verfügung zu stellen.
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -10659,7 +10683,7 @@ See-Elefanten, Walrossb)
 15
 40
 
-113
+114
 
 Für jedes weitere Tiera) Besondere Anforderungen
 
@@ -10670,9 +10694,9 @@ Für jedes weitere Tiera) Besondere Anforderungen
 1)
 1)
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Bassins für Säugetiere
 
@@ -10740,7 +10764,7 @@ Besondere Anforderungen
 6)
 7)
 
-114
+115
 
 Die angegebenen Masse gelten nur für die Bassins. Zusätzlich ist ein angemessener Landteil nötig. Mindestmasse pro Tier: Seehund 10 m2; Seelöwe, Seebär,
 Walross, See-Elefant: 15 m2.
@@ -10751,9 +10775,9 @@ Einschliesslich Nebenbecken und Abtrennbecken; mindestens 1 Abtrennbecken mit de
 Das Bassin muss mit für den Biber bearbeitbarem Holz strukturiert sein. Das Holz muss regelmässig erneuert werden.
 Das Innengehege muss auch über ein Bassin verfügen.
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Bassins für Vögel
 
@@ -10855,12 +10879,12 @@ Besondere Anforderungen
 1)
 2)
 
-115
+116
 
 Bassin mit Steilufer und Ausstiegen.
 Tiefe variabel mit Wattbereich.
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
 
@@ -10881,11 +10905,11 @@ C.
 Gehege für giftige Reptilien, Riesenschlangen über 3 m Körperlänge sowie Warane und Leguane über einen Meter Körperlänge sind so zu
 gestalten und zu betreiben, dass den Sicherheitsaspekten ausreichend Rechnung getragen wird. Die Gehege müssen mit Sicherheitsverschlüssen ausgerüstet sein. In öffentlich zugänglichen Tierhaltungen müssen sie mit Sicherheitsglas sowie Schlupfkästen oder Absperranlagen versehen sein.
 
-116
-
-Tierschutzverordnung
+117
 
 455.1
+
+Natur- und Heimatschutz
 
 Reptilien
 
@@ -11097,11 +11121,11 @@ Schmuck- und Zierschildkröten,
 Trachemys, Pseudemys, Graptemys, Chrysemys,
 Deirochelys spp.
 
-117
+118
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Reptilien
 
@@ -11284,11 +11308,11 @@ c)
 3) 29) 31)
 3) 8) 11) 27) 30)
 
-c)
 Nachtaktive Geckos - kletternd,
-Tarentola, Diplodactylus, Oedura spp., Uroplates
-Nachtaktive Geckos - Bodenbewohner,
 c)
+Tarentola, Diplodactylus, Oedura spp., Uroplates
+c)
+Nachtaktive Geckos - Bodenbewohner,
 Eublepharis, Coleonix, Nephrurus spp.
 
 2
@@ -11343,11 +11367,11 @@ Tannenzapfenechse, Tiliqua rugosa
 Blauzungenskinke, Tiliqua spp.
 Wickelschwanzskink, Corucia zebrata
 
-118
-
-Tierschutzverordnung
+119
 
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Reptilien
 
@@ -11582,11 +11606,11 @@ Chamaeleo
 Erdchamäleons,
 Brookesia, Rhampholeon
 
-119
+120
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Reptilien
 
@@ -11724,7 +11748,7 @@ d)
 3) 5) 6) 9) 12) 26)
 3) 5) 6) 8) 9) 12) 25) 26)
 
-Grosse Riesenschlangen48
+Grosse Riesenschlangen51
 Anakondas, Eunectes spp.
 
 d)
@@ -11771,23 +11795,23 @@ d)
 Tierarten
 
 Bodenbewohnende Grosswarane
-aus trockenen Gebieten46
+aus trockenen Gebieten49
 Bodenbewohnende Grosswarane
 aus halbtrockenen Gebieten,
 V. bengalensis, V. komodoensis, V. nebulosus
 Baumbewohnende Grosswarane
-aus feuchten Gebieten47
+aus feuchten Gebieten50
 Halbaquatisch lebende Grosswarane,
 Varanus niloticus, V. ornatus, V. salvator
 Wasserwarane, Varanus mertensi
 Herbivore Grosswarane,
 Varanus mabitang, V. olivaceus
 
-46
-47
-48
+49
+50
+51
 
-120
+121
 
 0,5x0,1
 
@@ -11799,9 +11823,9 @@ Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, 
 V. spinulosus, V. yuwonoi.
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Gehege für Reptilien
 
@@ -12000,14 +12024,14 @@ d)
 0,5
 0,5
 
-121
+122
 
 5) 7) 9) 12) 13) 17) 23)
 4) 11) 12) 13) 17) 23)
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Gehege für Reptilien
 
@@ -12048,7 +12072,7 @@ KL
 
 Besondere Anforderungen
 
-Seitenwindende Vipern und Grubenottern49
+Seitenwindende Vipern und Grubenottern52
 Baumbewohnende Vipern und Grubenottern,
 Viperidae, Viperinae und Crotalinae
 Wassermokassinotter, Agkistrodon piscivorus
@@ -12087,7 +12111,7 @@ d)
 
 4) 11) 12) 13) 17) 23)
 
-Alligatoren, Gaviale, Kaimane, Krokodile50
+Alligatoren, Gaviale, Kaimane, Krokodile53
 
 d)
 
@@ -12123,10 +12147,10 @@ d)
 
 9) 11) 16) 17)
 
-49
-50
+52
+53
 
-122
+123
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligator, Caiman, Crocodylus, Gavialis, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
@@ -12134,7 +12158,7 @@ Alligator, Caiman, Crocodylus, Gavialis, Mecistops, Melanosuchus, Paleosuchus, O
 4) 11) 12) 13) 17) 23) 24)
 8) 11) 12) 13) 17) 23)
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -12167,7 +12191,7 @@ Besondere Anforderungen
 12)
 13)
 
-123
+124
 
 Zusätzlicher Auslauf im Freien, solange es die Wetterverhältnisse erlauben, jedoch Heizung im Aussengehege erforderlich.
 Gewisse Arten müssen in einem heizbaren Bassin oder Becken ausreichender Grösse baden können, auch im Abtrenngehege.
@@ -12187,7 +12211,7 @@ Einsehbare Versteckmöglichkeiten, wie Boden- oder Baumhöhlen, Schlupfkästen, 
 Solide Gehegekonstruktion (Terrarium).
 In der Nacht muss eine deutliche Abkühlung stattfinden.
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 14)
 15)
@@ -12209,7 +12233,7 @@ Natur- und Heimatschutz
 31)
 32)
 
-124
+125
 
 455.1
 
@@ -12236,7 +12260,7 @@ Die relative Luftfeuchtigkeit muss konstant zwischen 70 und 100 % betragen.
 Die relative Luftfeuchtigkeit muss zwischen 70 und 100 % betragen und starke Schwankungen aufweisen.
 Haltung im Freien mit geschütztem, wärmeoptimiertem Bereich.
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -12262,11 +12286,11 @@ D.
 Die Nahrung der Amphibien nach Metamorphose (juvenil und adult) muss vor allem aus ganzen Futtertieren (Insekten, Spinnentiere,
 Würmer, Schnecken, kleine Reptilien und Säugetiere) zusammengesetzt sein. Die Futtertiere müssen von guter Qualität, allenfalls mit Vitaminen und Mineralstoffen angereichert und als Ganzes schluckbar sein.
 
-125
+126
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Amphibien
 Gehege für Amphibien
@@ -12462,13 +12486,13 @@ Pantherkröte, Bufo pardalis
 Tropfenkröte, Bufo guttatus
 Coloradokröte, Bufo alvarius
 
-126
-
-Tierschutzverordnung
-
-Gehege für Amphibien
+127
 
 455.1
+
+Natur- und Heimatschutz
+
+Gehege für Amphibien
 
 Für Gruppen bis zu n Tierena)
 Anzahl
@@ -12504,7 +12528,7 @@ Salamandra Ambystoma spp.
 Axolotl, Armmolch,
 Ambystoma mexicanum
 
-127
+128
 
 Für jedes weitere Tier
 
@@ -12584,7 +12608,7 @@ KL
 
 1) 2) 4) 11)
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
 
@@ -12614,11 +12638,11 @@ angegebene höhere Temperatur aufweisen muss.
 11) Das Becken für überwiegend aquatisch lebende Arten muss eine ausreichende Infrastruktur mit Versteckmöglichkeiten aufweisen.
 12) Stark saisonal schwankendes Klima. Starke Absenkung der Temperatur während der Nacht.
 
-128
-
-Tierschutzverordnung
+129
 
 455.1
+
+Natur- und Heimatschutz
 
 Mindestanforderungen für das Halten und den Transport von Speise- und Besatzfischen
 
@@ -12662,7 +12686,7 @@ Maximaler Kochsalzgehalt
 Kohlendioxydgehalt
 pH-Werte
 
-129
+130
 
 maximale Sättigung
 minimale Sättigung
@@ -12749,9 +12773,9 @@ mg/l
 20
 6,5–9,0
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Haltung
 
@@ -12813,9 +12837,9 @@ Tagesgrade
 
 Der Tierbesatz ist so zu wählen, dass jederzeit alle Parameter der Wasserqualität eingehalten werden.
 
-130
+131
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 
@@ -12834,16 +12858,14 @@ C.
 
 Die Körperlänge bedeutet bei Fischen die Gesamtlänge.
 
-131
+132
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
-
-Mindestanforderungen für das Halten von Fischen zu Zierzweckena)
-
 Tabelle 8
 
+Mindestanforderungen für das Halten von Fischen zu Zierzweckena)
 Für Gruppen bis zu n Tieren
 
 1
@@ -12888,14 +12910,14 @@ Besondere Anforderungen
 1)
 2)
 
-132
+133
 
 Der Tag-Nachtrhythmus ist einzuhalten.
 Das Aquarium darf nicht allseitig direkt einsehbar sein.
 
 1) 2)
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 455.1
 Anhang 3
@@ -12905,19 +12927,17 @@ Mindestanforderungen für das Halten von Versuchstieren
 Vorbemerkungen
 Die Vorbemerkungen von Anhang 2 gelten auch für Anhang 3.
 
-133
+134
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Nagetiere (nicht züchtend): Maus, Ratte, Hamster, Mongolische Rennmaus, Meerschweinchen
 
 Tabelle 1
 
 Die Werte gelten für belüftete Gehege oder Räume. Ansonsten gelten die Werte aus Anhang 2.
-Tierarten, Gewicht
-
 Mindestbodenfläche der
 Haltungseinheit
 cm2
@@ -13035,11 +13055,13 @@ Meerschweinchen, Cavia porcellus
 1) 2) 3) 4)
 1) 2) 3) 4)
 
-134
+Tierarten, Gewicht
+
+135
 
 Anmerkungen
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 Anmerkungen zu Tabelle 1 (Nagetiere, nicht züchtend)
 1)
@@ -13050,7 +13072,7 @@ Anmerkungen zu Tabelle 1 (Nagetiere, nicht züchtend)
 6)
 7)
 
-135
+136
 
 Festboden mit geeigneter Einstreu, z.B. entstaubtes Holzgranulat.
 Grob strukturiertes Futter, z.B. Heu oder Stroh.
@@ -13062,9 +13084,9 @@ Zum Graben einer Höhle geeignete Einstreu oder undurchsichtiger Tunnel von mind
 
 455.1
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Nagetiere (züchtend): Maus, Ratte, Hamster, Mongolische Rennmaus, Meerschweinchen
 
@@ -13124,13 +13146,13 @@ Meerschweinchen, Cavia porcellus
 
 Tierarten, Gewicht
 
-136
+137
 
 Anmerkungen
 
 cm
 
-Tierschutzverordnung
+Natur- und Heimatschutz
 
 Anmerkungen zu Tabelle 2 (Nagetiere, züchtend)
 1)
@@ -13146,7 +13168,7 @@ Anmerkungen zu Tabelle 2 (Nagetiere, züchtend)
 11)
 12)
 
-137
+138
 
 Festboden mit geeigneter Einstreu, z.B. entstaubtes Holzgranulat.
 Grob strukturiertes Futter, z.B. Heu oder Stroh.
@@ -13164,9 +13186,9 @@ als 20 Tiere gehalten, so kann die Bodenfläche pro Muttertier auf 900 cm2 reduz
 
 455.1
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Primaten (nicht züchtend)
 Tierart
@@ -13245,7 +13267,7 @@ Anmerkungen zu Tabelle 3 (Primaten, nicht züchtend)
 7)
 8)
 
-138
+139
 
 Klettermöglichkeiten, je nach Art Äste oder Kletterfelsen. Die Astdicke muss den Greiforganen der Tiere entsprechen.
 Schlafboxen. Sie sind der Art entsprechend auf Bodenhöhe oder erhöht anzubringen. Bei zeitweise unverträglichen Arten muss für jedes Tier eine Boxe
@@ -13259,9 +13281,9 @@ In Gehegen mit 45 m3 können 5 adulte Tiere oder 10 Jungtiere (bis maximal 3-jä
 Kleine Gruppen (max. 3 Tiere) oder in begründeten Fällen unverträgliche Einzeltiere können maximal 1 Jahr lang in kleineren Gehegen mit mindestens 15 m3
 gehalten werden, wenn sie täglich während der Aktivitätszeit mindestens 5 Stunden Zugang zum grossen Auslaufgehege mit 45 m3 haben.
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Krallenfrosch (Xenopus laevis)
 
@@ -13272,7 +13294,7 @@ Körperlänge
 
 Xenopus
 
-139
+140
 
 < 6 cm
 6–9 cm
@@ -13306,10 +13328,10 @@ Höhe
 
 cm
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
-Anhang 451
+Anhang 454
 (Art. 165 Abs. 1 Bst. f)
 
 Mindestraumbedarf für den Transport von Nutztieren
@@ -13317,15 +13339,15 @@ Vorbemerkungen
 Die Masse bezeichnen den minimalen durchschnittlichen Raumbedarf je Tier. Sie dürfen nicht unterschritten werden.
 Es kann notwendig sein, aufgrund der Transportdauer, des Zustandes der Tiere und der Witterung die Mindestwerte angemessen zu vergrössern.
 
-51
+54
 
-140
+141
 
 Bereinigt gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 2979).
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Mindestraumbedarf für den Transport von Rindern und Schweinen
 Mindestraumbedarf für den Transport von Rindern
@@ -13417,11 +13439,11 @@ Widerristhöhe + 35 cm
 110 cm
 110 cm
 
-141
+142
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Mindestraumbedarf für den Transport von Schafen, Ziegen und Pferden
 Mindestraumbedarf für den Transport von geschorenen Schafen
@@ -13503,7 +13525,7 @@ und von Zuchtwiddern
 Auen
 Widder
 
-142
+143
 
 Fläche je Tier
 m2
@@ -13540,9 +13562,9 @@ Widerristhöhe + 40 cm
 Widerristhöhe + 40 cm
 Widerristhöhe + 40 cm
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Mindestraumbedarf für den Transport von Geflügel
 Mindestraumbedarf für den Transport von adulten Hühnern, Gänsen, Enten und Truten
@@ -13577,7 +13599,7 @@ bis 15,0 kg
 35
 40
 
-143
+144
 
 Tabelle 3
 Mindestraumbedarf für den Transport von Eintagsküken
@@ -13597,10 +13619,10 @@ cm
 10
 10
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
-Anhang 552
+Anhang 555
 (Art. 225)
 
 Übergangsbestimmungen
@@ -13608,15 +13630,15 @@ Vorbemerkungen
 Für die nachstehend aufgeführten Artikel gelten die in Spalte C genannten Übergangsfristen. Diese Übergangsfristen sind nur auf den in Spalte D
 genannten Geltungsbereich anwendbar. Während der Übergangsfrist sind die in Spalte E genannten Bedingungen zu beachten.
 
-52
+55
 
-144
+145
 
 Bereinigt gemäss Ziff. I der V vom 25. Juni 2008 (AS 2008 2979) und Ziff. II der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
 
-Tierschutzverordnung
-
 455.1
+
+Natur- und Heimatschutz
 
 Übergangsbestimmungen
 Ziffer
@@ -13715,13 +13737,13 @@ Verbot neuer Standplätze mit Elektrobügel
 
 5 Jahre
 
-145
+146
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Ziffer
+
+455.1
 
 A
 
@@ -13829,7 +13851,7 @@ Abtrennen von Kälbern bei der Anbindehaltung von Mutter- und Ammenkühen
 am 1. September 2008
 bestehende Tierhaltungen
 
-146
+147
 
 Die Bodenfläche muss je Tier
 bis 200 kg 1,80 m2,
@@ -13837,11 +13859,11 @@ bis 300 kg 2,0 m2,
 bis 400 kg 2,3 m2 und
 mehr als 400 kg 2,5 m2 betragen.
 
-Tierschutzverordnung
+455.1
+
+Natur- und Heimatschutz
 
 Ziffer
-
-455.1
 
 A
 
@@ -13945,13 +13967,13 @@ Futteraufnahme bei Schweinen
 am 1. September 2008
 bestehende Tierhaltungen
 
-147
+148
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Ziffer
+
+455.1
 
 A
 
@@ -14047,7 +14069,7 @@ Pferden
 am 1. September 2008
 bestehende Tierhaltungen
 
-148
+149
 
 1. Schafe, die angebunden gehalten werden, müssen
 sich regelmässig, mindestens jedoch an 60 Tagen
@@ -14059,11 +14081,11 @@ Unterbruch angebunden sein.
 3. Der Auslauf im Winter muss spätestens ab
 1. September 2010 gewährt werden.
 
-Tierschutzverordnung
+455.1
+
+Natur- und Heimatschutz
 
 Ziffer
-
-455.1
 
 A
 
@@ -14169,13 +14191,13 @@ Badegelegenheit für Haustauben
 am 1. September 2008
 bestehende Tierhaltungen
 
-149
+150
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Ziffer
+
+455.1
 
 A
 
@@ -14277,16 +14299,16 @@ bestehende Tierhaltungen,
 ausgenommen für Primaten,
 Hunde und Katzen
 
-150
+151
 
 am 1. September 2008
 bestehende Tierhaltungen
 
-Tierschutzverordnung
+455.1
+
+Natur- und Heimatschutz
 
 Ziffer
-
-455.1
 
 A
 
@@ -14378,7 +14400,7 @@ für Ausbildungsstätten
 
 Ausbildung für Hundehalterinnen und Hundehalter
 
-151
+152
 
 am 1. September 2008
 bestehende Fahrzeuge und
@@ -14388,11 +14410,11 @@ In Grossbetrieben müssen während der
 20 Prozent des betroffenen Personals
 ausgebildet werden.
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Ziffer
+
+455.1
 
 A
 
@@ -14460,7 +14482,7 @@ Fläche für Eber und Länge der Buchtenseite
 am 1. September 2008
 bestehende Tierhaltungen
 
-152
+153
 
 Für Jungtiere im Kurzstand von 301 bis 400 kg:
 – Breite von 90 cm und Länge von 145 cm;
@@ -14478,11 +14500,11 @@ Breite von 120 cm und Länge von 220 cm.
 Höchstens ein Drittel der Kastenstände
 darf 55 cm x 170 cm aufweisen.
 
-Tierschutzverordnung
+455.1
+
+Natur- und Heimatschutz
 
 Ziffer
-
-455.1
 
 A
 
@@ -14565,13 +14587,13 @@ bis 12 Monate 0,9 m2,
 für Ziegen über 12 Monate 1,0 m2 und für Böcke
 1,5 m2 pro Tier betragen.
 
-153
+154
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Ziffer
+
+455.1
 
 A
 
@@ -14665,7 +14687,7 @@ hunden in Boxen und Zwingern
 am 1. September 2008
 bestehende Tierhaltungen
 
-154
+155
 
 Höchstens 25 Prozent des Standplatzes
 dürfen perforiert sein.
@@ -14674,11 +14696,11 @@ hinlegen, Ruhen und
 Aufstehen müssen
 möglich sein.
 
-Tierschutzverordnung
+455.1
+
+Natur- und Heimatschutz
 
 Ziffer
-
-455.1
 
 A
 
@@ -14760,27 +14782,32 @@ Geflügel
 
 5 Jahre
 
-155
+156
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
-
 Anhang 6
 (Art. 220)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Tierschutzverordnung vom 27. Mai 198153 wird aufgehoben.
+Die Tierschutzverordnung vom 27. Mai 198156 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…54
+…57
 
-53
-54
-
-156
+56
+57
 
 [AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
 2063, 2006 1427 5217 Anhang Ziff. 2, 2007 1847 Anhang 3 Ziff. 1]
 Die Änderungen können unter AS 2008 2985 konsultiert werden.
+
+157
+
+455.1
+
+158
+
+Natur- und Heimatschutz
