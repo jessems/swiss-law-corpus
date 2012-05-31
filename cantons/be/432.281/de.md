@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281"
 title: "Verordnung über die Sonderschulung von invaliden Kindern und Jugendlichen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130953/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/130962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23284"
 format: "pdf"
 ---
@@ -553,8 +553,8 @@ Inkrafttreten
 Diese Verordnung tritt zusammen mit dem Bundesbeschluss vom 3. Oktober 2003 zur Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen und dem Bundesgesetz vom 6.
 Oktober 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs
-und der Aufgabenteilung zwischen Bund und Kantonen in Kraft und gilt längstens bis am 31. Dezember
-2012.
+und der Aufgabenteilung zwischen Bund und Kantonen in Kraft und gilt längstens bis am 31. Juli 2013
+[Fassung vom 28. 3. 2012] .
 Bern, 31. Oktober 2007
 Im Namen des Regierungsrates
 Der Präsident: Gasche
@@ -562,3 +562,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 31.10.2007 V
 BAG 07–134, in Kraft am 1. 1. 2008
+Änderungen
+28.3.2012 V
+BAG 12–27, in Kraft am 1. 6. 2012
