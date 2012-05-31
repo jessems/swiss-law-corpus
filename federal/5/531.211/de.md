@@ -4,8 +4,8 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Verordnung vom 6. Juli 1983 über die allgemeinen Grundsätze der Vorratshaltung (Vorratshaltungsverordnung)"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20070201-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Vorratshaltung
 531.211
 
 (Vorratshaltungsverordnung)
-vom 6. Juli 1983 (Stand am 19. Dezember 2006)
+vom 6. Juli 1983 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 8, 10, 10a, 11, 16, 27, 28 Absatz 4, 52, 55, 56 und 57 des
@@ -56,7 +56,8 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
 4
-Aufgehoben durch Ziff. I der V vom 25. April 2001 (AS 2001 1448).
+Aufgehoben durch Ziff. I der V vom 25. April 2001, mit Wirkung seit 1. Juli 2001
+(AS 2001 1448).
 5
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
@@ -77,7 +78,7 @@ Bevölkerung periodisch über die Notwendigkeit, Haushaltsvorräte anzulegen.
 
 bleiben auch bei Anordnung von Bewirtschaftungsmassnahmen den Eigentümern
 überlassen und werden nicht auf die Bezugsansprüche angerechnet.
-3 ...6
+3 …6
 
 2. Abschnitt:
 Pflichtlagerhaltung7
@@ -119,7 +120,8 @@ träge abgeschlossen. Dabei sind die Artikel 6–11 des LVG zu beachten.
 
 2
 
-Aufgehoben durch Ziff. I der V vom 25. April 2001 (AS 2001 1448).
+Aufgehoben durch Ziff. I der V vom 25. April 2001, mit Wirkung seit 1. Juli 2001
+(AS 2001 1448).
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
@@ -182,12 +184,12 @@ stand eines Pflichtlagervertrags sind, folgende steuerwirksame Wertberichtigunge
 zulässig:
 a.
 
-bei obligatorischen Pflichtlagern höchstens 50 % auf dem Grundpreis;
+bei obligatorischen Pflichtlagern höchstens 50 Prozent auf dem Grundpreis;
 
 b.
 
-bei freiwilligen Pflichtlagern höchstens 80 % auf dem Erwerbs- oder dem
-Gestehungspreis; ist der effektive Warenwert tiefer, so bildet er die Berechnungsbasis der Wertberichtigung.
+bei freiwilligen Pflichtlagern höchstens 80 Prozent auf dem Erwerbs- oder
+dem Gestehungspreis; ist der effektive Warenwert tiefer, so bildet er die Berechnungsbasis der Wertberichtigung.
 
 2 Die Besteuerung von stillen Reserven, die durch Wertberichtigungen nach Absatz 1
 
@@ -289,47 +291,57 @@ zur Durchführung der Pflichtlagerhaltung errichtet und die damit verbundenen Au
 gebrachten Waren erhoben und Vergütungen an die Pflichtlagerhalter zur Deckung
 der Lagerkosten und des Preisrisikos sowie zur Amortisation der Pflichtlagerwaren
 ausgerichtet werden.
-2 Die Körperschaften müssen Bestimmungen, welche die Rechte und Pflichten der
+2 Die Körperschaften müssen dem Bundesamt mit einem begründeten Antrag zur
 
-Mitglieder näher regeln und sich auf Statuten stützen, die das Departement genehmigt hat (Art. 10 Abs. 2 LVG), dem Bundesamt zur Genehmigung vorlegen. Die
-Genehmigung der Beiträge an Garantiefonds erfolgt durch Verfügung.17
+Genehmigung vorlegen:
+a.
+
+Bestimmungen, welche die Rechte und Pflichten der Mitglieder näher regeln
+und sich auf Statuten stützen, die das Departement genehmigt hat;
+
+b.
+
+Beschlüsse über Beiträge an Garantiefonds.17
+
+2bis Die Genehmigung erfolgt durch Verfügung.18
 3 Garantiefonds
 
 und ähnliche Einrichtungen müssen jährlich mindestens einmal
 durch unabhängige Revisions- oder Kontrollstellen geprüft werden. Diese erstatten
 dem Bundesamt jährlich einen Bericht über den Umfang und das Ergebnis der Prüfung.
 
-4 Das Bundesamt oder die vom Departement beauftragte Amtsstelle wacht insbe-
+4 Das Bundesamt wacht darüber, dass die Mittel von Garantiefonds und ähnlichen
 
-sondere darüber, dass die Mittel von Garantiefonds und ähnlichen Einrichtungen
-zweckentsprechend verwendet werden und dass die erhobenen Beiträge im angemessenen Verhältnis zu den benötigten Mitteln stehen.18
-Art. 11a19
+Einrichtungen zweckentsprechend verwendet werden und dass die erhobenen Beiträge in einem angemessenen Verhältnis zu den benötigten Mitteln stehen. Ist die
+Mittelverwendung nicht zweckentsprechend oder stehen die Beiträge nicht in einem
+angemessenen Verhältnis zu den benötigten Mitteln, so verpflichtet das Bundesamt
+die betreffende Körperschaft, die erforderlichen Anpassungen vorzunehmen.19
+Art. 11a20
 
 Festsetzung der maximal zulässigen Höhe
 für Garantiefondsbeiträge
 
-1 Das Departement kann die maximal zulässige Höhe der im Rahmen des Agrarabkommens der Uruguay-Runde der WTO20 tarifizierten Garantiefondsbeiträge für
+1 Das Departement kann die maximal zulässige Höhe der im Rahmen des Agrarabkommens der Uruguay-Runde der WTO21 tarifizierten Garantiefondsbeiträge für
 Zucker, Speisefett, Speiseöl, Futtermittel und Feldsämereien bestimmen.
 2 Wird die maximal zulässige Höhe der tarifizierten Garantiefondsbeiträge aufgrund
 
 von Verpflichtungen des WTO reduziert, so erfolgt der Abbau dieser Beiträge im
 selben Verhältnis wie der Zollansatz für die betreffenden Waren.
-3 Von dieser Regel kann abgewichen werden, wenn die Ziele der wirtschaftlichen
-
-Landesversorgung durch die Herabsetzung der Garantiefondsbeiträge gefährdet
-werden oder wenn die verfügbaren Mittel der betreffenden Garantiefonds eine weitergehende Herabsetzung der Beiträge zulassen.
-
 16
 17
 18
 19
 20
+21
 
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
-Zweiter Satz eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2006 5341).
-Eingefügt durch Ziff. I der V vom 15. Jan. 2003, in Kraft seit 1. Juli 2001 (AS 2003 251).
+Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2579).
+Eingefügt durch Ziff. I der V vom 25. April 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2579).
+Eingefügt durch Ziff. I der V vom 15. Jan. 2003 (AS 2003 251). Fassung gemäss Ziff. I
+der V vom 25. April 2012, in Kraft seit 1. Juni 2012 (AS 2012 2579).
 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 (AS 1995 1796).
 SR 0.632.20
@@ -340,7 +352,12 @@ SR 0.632.20
 
 Wirtschaftliche Verteidigung
 
-3. Abschnitt:21
+3 Von dieser Regel kann abgewichen werden, wenn die Ziele der wirtschaftlichen
+
+Landesversorgung durch die Herabsetzung der Garantiefondsbeiträge gefährdet
+werden oder wenn die verfügbaren Mittel der betreffenden Garantiefonds eine weitergehende Herabsetzung der Beiträge zulassen.
+
+3. Abschnitt:22
 Freigabe von Pflichtlagern bei schweren Mangellagen
 Art. 12
 1 Führen Marktstörungen zu schweren Mangellagen (3. Titel LVG), so kann das
@@ -359,7 +376,7 @@ Dienstleistungen sind mit den übrigen Statistiken des Bundes zu koordinieren.
 2 Das Bundesamt kann die beim Vollzug erhaltenen Angaben statistisch auswerten.
 
 5. Abschnitt: Schlussbestimmungen
-Art. 1422
+Art. 1423
 
 Vollzug
 
@@ -369,9 +386,8 @@ dere Amtsstelle mit dem Vollzug beauftragt. Es kann die Durchführung von Kontro
 2 Das Departement erlässt nach Anhören der beteiligten Wirtschaftskreise zu Handen
 
 der Körperschaften, welche einen Garantiefonds oder ähnliche Einrichtungen verwalten, Weisungen im Zusammenhang mit der Durchführung der Pflichtlagerhaltung.
-
-21
 22
+23
 
 6
 
@@ -388,7 +404,7 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 15. Juli 195823 über die wirtschaftliche Kriegsvorsorge (Vorbereitungsmassnahmen und Massnahmen in unsicheren Zeiten) wird aufgehoben.
+Die Verordnung vom 15. Juli 195824 über die wirtschaftliche Kriegsvorsorge (Vorbereitungsmassnahmen und Massnahmen in unsicheren Zeiten) wird aufgehoben.
 Art. 16
 
 Übergangsbestimmung
@@ -401,7 +417,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
-23
+24
 
 [AS 1958 462, 1959 597, 1969 77 Ziff. II Bst. E Ziff. 10]
 

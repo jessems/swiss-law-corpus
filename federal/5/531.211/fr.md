@@ -4,19 +4,17 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Ordonnance du 6 juillet 1983 sur les principes généraux de la constitution de réserves (Ordonnance sur la constitution de réserves)"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20070201-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+531.211
 Ordonnance
 sur les principes généraux
 de la constitution de réserves
-
-531.211
-
 (Ordonnance sur la constitution de réserves)
-du 6 juillet 1983 (Etat le 19 décembre 2006)
+du 6 juillet 1983 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 8, 10, 10a, 11, 16, 27, 28, al. 4, 52, 55, 56 et 57 de la loi du
@@ -57,7 +55,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1448).
 4
-Abrogé par le ch. I de l’O du 25 avril 2001 (RO 2001 1448).
+Abrogé par le ch. I de l’O du 25 avril 2001, avec effet au 1er juillet 2001 (RO 2001 1448).
 5
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1448).
@@ -123,7 +121,7 @@ forme. Ils seront conformes aux art. 6 à 11 LAP.
 
 2
 
-Abrogé par le ch. I de l’O du 25 avril 2001 (RO 2001 1448).
+Abrogé par le ch. I de l’O du 25 avril 2001, avec effet au 1er juillet 2001 (RO 2001 1448).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1448).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
@@ -293,37 +291,53 @@ analogues pour procéder au stockage obligatoire et que les tâches qui en déco
 sont confiées à une collectivité, les statuts détermineront selon quels critères généraux il est licite de prélever des contributions sur les importations ou sur les marchandises mises pour la première fois en circulation et de verser aux propriétaires de
 réserves obligatoires des indemnités destinées à couvrir les frais d’entreposage et les
 risques inhérents à une baisse du prix des marchandises composant les réserves obligatoires ainsi qu’à amortir ces marchandises.
-2 Les dispositions édictées par une collectivité en vue de préciser les droits et obligations de ses membres et fondées sur les statuts approuvés par le Département (art.
-10, al. 2, LAP) doivent être soumises à l’Office fédéral pour approbation.
-L’approbation des cotisations au fonds de garantie est donnée sous forme de décision.17
+2 Les collectivités doivent soumettre à l’approbation de l’Office fédéral sous la
+
+forme d’une requête motivée:
+a.
+
+les dispositions réglant les droits et obligations de leurs membres, fondées
+sur les statuts approuvés par le Département;
+
+b.
+
+les décisions concernant les contributions aux fonds de garantie.17
+
+2bis L’approbation est donnée par voie de décision.18
 3 Les fonds de garantie et autres institutions analogues doivent être révisés, au moins
 
 une fois par an, par des organes de contrôle ou de révision indépendants. Ceux-ci
 fournissent chaque année à l’Office fédéral un rapport sur la portée et le résultat de
 cette révision.
-4 L’Office fédéral ou le service désigné par le Département vérifie en particulier que
+4 L’Office fédéral veille à ce que les moyens financiers des fonds de garantie et
 
-les moyens financiers des fonds de garantie et institutions analogues sont utilisés
-conformément à leur affectation et que les contributions prélevées sont proportionnées aux besoins financiers.18
+institutions analogues soient utilisés conformément à leur affectation et à ce que les
+contributions prélevées soient proportionnées aux besoins financiers. Si l’utilisation
+des moyens financiers n’est pas conforme ou si les contributions sont sans commune
+mesure avec les moyens requis, l’Office fédéral exigera de la collectivité concernée
+qu’elle procède aux ajustements qui s’imposent.19
 
 15
 16
 17
 18
+19
 
 Introduit par le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2006 5341).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1448).
-Phrase introduite par le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er fév. 2007
-(RO 2006 5341).
-Introduit par le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er juillet 2001
-(RO 2003 251).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2579).
+Introduit par le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2579).
+Introduit par le ch. I de l’O du 15 janv. 2003 (RO 2003 251). Nouvelle teneur selon le ch.
+I de l’O du 25 avril 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2579).
 
 5
 
 531.211
-Art. 11a19
+Art. 11a20
 
 Défense économique
 
@@ -342,7 +356,7 @@ du pays sont menacés par l’abaissement des contributions aux fonds de garanti
 si les moyens disponibles des fonds de garantie en question permettent de réduire les
 contributions dans une plus large mesure.
 
-Section 320
+Section 321
 Libération de réserves obligatoires en cas de graves pénuries
 Art. 12
 1 Si les perturbations des marchés entraînent de graves pénuries (Titre troisième
@@ -367,8 +381,8 @@ Confédération.
 
 l’exécution.
 
-19
 20
+21
 
 6
 
@@ -383,7 +397,7 @@ Section 5
 
 Dispositions finales
 
-Art. 1421
+Art. 1422
 
 Exécution
 
@@ -401,7 +415,7 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 juillet 195822 sur la préparation de la défense nationale économique (mesures préparatoires et mesures à prendre en période troublée) est abrogée.
+L’ordonnance du 15 juillet 195823 sur la préparation de la défense nationale économique (mesures préparatoires et mesures à prendre en période troublée) est abrogée.
 Art. 16
 
 Disposition transitoire
@@ -414,8 +428,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 1983.
 
-21
 22
+23
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1448).
