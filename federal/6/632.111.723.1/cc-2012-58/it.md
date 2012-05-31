@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20120401-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° aprile 2012)
+del 9 gennaio 2012 (Stato 1° giugno 2012)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -144,13 +144,13 @@ MMP
 VMP
 BUT
 
-140.15
-268.75
-628.75
+173.00
+294.20
+695.60
 
-132.15
-271.30
-675.25
+168.10
+305.45
+725.00
 
 d 
 
@@ -171,27 +171,38 @@ tra la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-140.15
-268.75
-628.75
+173.00
+294.20
+695.60
 
-132.15
-271.30
-675.25
+168.10
+305.45
+725.00
 
 0.00
 0.00
 0.00
 
 3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
-Esportazioni verso gli Stati membri dell’UE
-
-Aliquota materie grasse del latte UE 
 
 3
 4
 
 2
+
+Aggiornato dai n. I delle O del DFF del 14 feb. 2012 (RU 2012 789), del 10 apr. 2012
+(RU 2012 1813) e del 4 giu. 2012, in vigore dal 1° giu. 2012 (RU 2012 3547).
+RS 632.10 all.
+
+Aliquote dei contributi all’esportazione dei prodotti agricoli di base
+
+632.111.723.1
+
+Esportazioni verso gli Stati membri dell’UE
+
+Aliquota materie grasse del latte UE 
+
+Aliquota proteine del latte UE
 
 Aliquota
 (fr./100 kg)
@@ -204,25 +215,6 @@ UE  b
 
 aVMP  b MMP  a MMP  b VMP
 
-=
-
-646.00
-
-Aggiornato dai n. I delle O del DFF del 14 feb. 2012 (RU 2012 789) e del 10 apr. 2012,
-in vigore retroattivamente il 1° apr. 2012 (RU 2012 1813).
-RS 632.10 all.
-
-Aliquote dei contributi all’esportazione dei prodotti agricoli di base
-
-632.111.723.1
-
-Esportazioni verso gli Stati membri dell’UE
-
-Aliquota proteine del latte UE 
-
-Aliquota
-(fr./100 kg)
-
 MMP
 MMP
 e VMP
@@ -230,13 +222,20 @@ e VMP
  a VMP
 UE  a
 
+
+
 b VMP  a MMP  b MMP  a VMP
 
 =
 
+651.60
+
+=
+
+499.20
+
 Altre esportazioni5
 
-403.20
 Aliquota
 (fr./100 kg)
 
@@ -244,18 +243,16 @@ Aliquota materie grasse del latte Mondo
 
 Aliquota proteine del latte Mondo
 
-
-
-
+
 
 MMP
-VM
+VMP
 e VMP
  e MMP
 Mondo  b
 Mondo  b
 
-aVMP  b MMP  a MMP  b VMP=
+aVMP  b MMP  a MMP  b VMP
 
 MMP
 VMP
@@ -264,28 +261,27 @@ e VMP
 Mondo  a
 Mondo  a
 
+
+
 b VMP  a MMP  b MMP  a VMP
 
 =
 
-678.60
+709.20
 
-379.50
+=
+
+484.30
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
-Aliquota materie grasse del latte UE
+Aliquota materie grasse del latte UE 
 
-Aliquota proteine del latte UE
-
-
+Aliquota proteine del latte UE 
 
 Aliquota
 (fr./100 kg)
-
-
-
 BUT
 BUT
 e UE
@@ -304,50 +300,46 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-763.30
+844.70
 
 =
 
-281.10
+298.40
 Aliquota
 (fr./100 kg)
 
 Altre esportazioni6
 
-Aliquota materie grasse del latte Mondo
+Aliquota materie grasse del latte Mondo 
 
-Aliquota proteine del latte Mondo
+Aliquota proteine del latte Mondo 
 
 5
 6
 
-
-
-
-
-VMP
-BU
-e BUT
- e VMP
-Mondo  b
-Mondo  b
-
-a BUT  b VMP  a VMP  b BUT =
-
-VMP
 BUT
-e BUT
- e VMP
-Mondo  a
+BUT
+e Mondo
+ b VMP  e VMP
+Mondo  b
+
+a BUT  b VMP  a VMP  b BUT
+
+BUT
+BUT
+e Mondo
+ a VMP  e VMP
 Mondo  a
 
 b BUT  a VMP  b VMP  a BUT
 
 =
 
-820.60
+880.40
 
-231.70
+=
+
+306.20
 
 Fatto salvo l’art. 2 n. 2.
 Fatto salvo l’art. 2 n. 2.
