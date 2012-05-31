@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.752"
 title: "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD)"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.752/versions/330/show_as_json"
+version: "2012-06-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.752/versions/959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21087"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Berei
 
 (VBD)
 
-Vom 17. Dezember 2010 (Stand 1. Januar 2011)
+Vom 17. Dezember 2010 (Stand 1. Juni 2012)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
@@ -133,7 +133,7 @@ verfügt:
 
 - 1. Bestimmung der Haftanstalt, des Spitals oder der psychiatrischen Klinik im Falle der Anordnung von Sicherheitshaft (Art. 234 i.V.m. Art. 440 Abs. 1 StPO);
 - 2. Zustimmung zum vorzeitigen Massnahmenvollzug (Art. 236 Abs. 3 StPO i.V.m. § 119 GOG);
-- 3. Durchführung und Kontrolle der Auflage, sich im Rahmen einer Ersatzmassnahme einer ärztlichen Behandlung oder einer Kontrolle zu unterziehen (Art. 237 Abs. 2 Bst. f. StPO);
+- 3. \* Durchführung und Überwachung von Ersatzmassnahmen, welche das Gericht an Stelle der Untersuchungs- oder der Sicherheitshaft anordnet (Art. 237 Abs. 2 und 3 StPO);
 - 4. Meldung an das Gericht im Falle der Nichteinhaltung einer durch den Vollzugs- und Bewährungsdienst durchzuführenden Ersatzmassnahme (Art. 237 Abs. 5 StPO);
 - 5. Erlass des Vollzugsbefehls (Art. 439 Abs. 2 StPO);
 - 6. Prüfung, Entscheid und Veranlassung des sofortigen Vollzugs von rechtskräftigen Freiheitsstrafen und freiheitsentziehenden Massnahmen (Art. 439 Abs. 3 StPO);
@@ -171,12 +171,14 @@ GS 30, 817
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 817 |
+| 25.04.2012 | 01.06.2012 | Ziff. 3 Abs. 1, 3. | geändert | GS 31, 477 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | GS 30, 817 |
+| Ziff. 3 Abs. 1, 3. | 25.04.2012 | 01.06.2012 | geändert | GS 31, 477 |
 
 [^1]: BGS 153.1
 [^2]: BGS 161.1
