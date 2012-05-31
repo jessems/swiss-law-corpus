@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120101-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2012)
+vom 16. März 2007 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -62,7 +62,8 @@ SR 632.10
 3
 SR 946.39
 4
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7053).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7053).
 5
 Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1149).
@@ -283,12 +284,6 @@ Brasilien
 
 X
 
-BT
-BY
-
-Bhutan
-Belarus
-
 12
 
 D E
@@ -306,23 +301,31 @@ sowie chemisch reine Saccharose, fest)
 des schweizerischen Zolltarifs sind auf
 Waren mit Ursprung in diesem Land
 nicht anwendbar.
-X
 
 Fassung gemäss Ziff. I Abs. 1 der V vom 10. Juni 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2541 3781). Die Änderung ist betreffend der Ukraine (Ziff. II Abs. 2 dieser
-Änd.) sowie betreffend Bahrain, Oman und Saudi-Arabien (AS 2011 2539) nocht nicht in
-Kraft getreten. Bereinigt gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331, 2012 1507).
+(AS 2011 2541 3781). Gemäss V vom 9. Mai 2012 wurde das Inkrafttreten für die Ukraine auf den 1. Juni 2012 festgelegt (AS 2012 2749). Die Änderung ist betreffend Bahrain,
+Oman und Saudi-Arabien (AS 2011 2539) noch nicht in Kraft getreten. Bereinigt gemäss
+Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit
+1. Jan. 2012 (AS 2011 3331, 2012 1507).
 
 5
 
 632.911
 
+Zollbehandlung zugunsten der Entwicklungsländer
+
 A
 
 B
 
+C
+
+BT
+BY
 BZ
 CD
+
+X
 
 CG
 CI
@@ -330,6 +333,8 @@ CK
 CM
 CN
 
+Bhutan
+Belarus
 Belize
 Kongo,
 Demokratische Republik
@@ -356,8 +361,6 @@ FM
 GA
 GD
 GE
-GH
-GM
 
 Costa Rica
 Kuba
@@ -374,20 +377,14 @@ Mikronesien
 Gabun
 Grenada
 Georgien
-Ghana
-Gambia
 
 CF
 
 6
 
-Zollbehandlung zugunsten der Entwicklungsländer
-
-C
+X
 
 D E
-
-X
 
 X
 
@@ -417,8 +414,6 @@ X
 
 X
 
-X
-
 632.911
 
 Zollpräferenzenverordnung
@@ -427,10 +422,8 @@ A
 
 B
 
-C
-
-D E
-
+GH
+GM
 GN
 GQ
 GT
@@ -451,6 +444,8 @@ KM
 KN
 KP
 
+Ghana
+Gambia
 Guinea
 Äquatorialguinea
 Guatemala
@@ -471,28 +466,29 @@ Komoren
 St. Kitts und Nevis
 Korea (Nord-)
 
-X
-X
-
-X
-
-X
-
-X
-
 KZ
 LA
 LC
 LK
-LR
-LY
 
 Kasachstan
 Laos
 St. Lucia
 Sri Lanka
-Liberia
-Libyen
+
+C
+
+D E
+
+X
+X
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -520,18 +516,23 @@ ex 5608.9000 (Jute und Kokosprodukte), 5701.1000/5703.9000,
 ex 6305.9000 (Kokosprodukte).
 
 X
-X
-
-X
 
 7
 
 632.911
 
+Zollbehandlung zugunsten der Entwicklungsländer
+
 A
 
 B
 
+C
+
+D E
+
+LR
+LY
 MD
 ME
 MG
@@ -576,9 +577,9 @@ TD
 TG
 TH
 TJ
-TK
-TL
 
+Liberia
+Libyen
 Moldau
 Montenegro
 Madagaskar
@@ -623,16 +624,12 @@ Tschad
 Togo
 Thailand
 Tadschikistan
-Tokelau
-Timor-Leste
+
+X
+
+X
 
 8
-
-Zollbehandlung zugunsten der Entwicklungsländer
-
-C
-
-D E
 
 X
 X
@@ -658,8 +655,6 @@ X
 
 X
 X
-X
-
 X
 
 X
@@ -673,6 +668,8 @@ A
 
 B
 
+TK
+TL
 TM
 TO
 TT
@@ -684,6 +681,8 @@ UY
 UZ
 VC
 
+Tokelau
+Timor-Leste
 Turkmenistan
 Tonga
 Trinidad und Tobago
@@ -718,6 +717,8 @@ ZW
 C
 
 D E
+
+X
 
 X
 X
