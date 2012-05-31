@@ -1,172 +1,114 @@
 ---
 jurisdiction: "TG"
 number: "415.11"
-title: "Verordnung des Regierungsrates über die Förderung des Sports"
+title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/87049/de"
+version: "2012-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/785/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
-format: "pdf"
+format: "lexwork"
 ---
 
 415.11
 
-Verordnung des Regierungsrates über die
-Förderung des Sports
-vom 14. November 1995
+Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung (Sportförderungsverordnung)
 
-I. Zweck, Organisation
-§ 1
-Zum Wohle der Jugend und im Interesse der Volksgesundheit fördert der
-Kanton die sportliche Betätigung der Bevölkerung aller Altersstufen. Er
-kann die sportfördernden Aktivitäten der Schulen, Sportverbände und
-anderer Institutionen unterstützen.
-§ 2
-Dem Departement für Erziehung und Kultur obliegt der Vollzug dieser
-Verordnung sowie des Bundesgesetzes über die Förderung von Turnen
-und Sport 1).
-§ 3
-Das Sportamt ist insbesondere zuständig für:
-1. Aufsicht und Beratung im Sportunterricht an den Schulen in Zusammenarbeit mit der Schulaufsicht 2) und den Behörden;
-2. Vollzug von Jugend und Sport sowie freiwilligem Schulsport;
-3. Kontaktpflege und Zusammenarbeit mit Sportverbänden und Sportorganisationen;
-4. Beratung, Dokumentation und Koordination im Zusammenhang mit
-der Förderung des Sports.
+vom 15.05.2012 (Stand 01.06.2012)
 
-Grundsatz
+# 1. Grundsätze
 
-Departement
+###### § 1 Fördergrundsätze
 
-Sportamt
+<sup>1</sup> Der Kanton fördert insbesondere nicht gewinnorientierte Sport- und Bewegungsangebote von Verbänden, Vereinen und Institutionen.
 
-1) SR 415.0
-2) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
+<sup>2</sup> Er fördert vereinsunabhängige Sport- und Bewegungsangebote, wenn sie eine grosse Breitenwirkung erzielen, sowie Angebote für ältere Menschen und Menschen mit Behinderungen.
 
-RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+<sup>3</sup> Besonderes Gewicht wird auf die Regelmässigkeit der sportlichen Aktivitäten und auf Eigeninitiative gelegt.
 
-2/2011
+###### § 2 Fördermittel
 
-1
+<sup>1</sup> Förderung erfolgt durch Bereitstellen und Vermitteln von Wissen und durch die Gewährung von Beiträgen.
 
-415.11
+# 2. Sportfonds
 
-Sportkonferenz
+###### § 3 Sportfonds
 
-Kommissionen
+<sup>1</sup> Der Kanton führt einen Sportfonds.
 
-Förderung des Sports - RRV
+<sup>2</sup> 19 % des Jahresanteils des Kantons an den Ausschüttungen der Swisslos fallen in den Sportfonds.
 
-§ 4
-Mindestens einmal pro Jahr findet eine Sportkonferenz statt, zu der insbesondere Vertreterinnen und Vertreter von Behörden sowie Verbänden,
-Organisationen und Institutionen im Dienste der Sportförderung einzuladen sind.
-2
-Die Sportkonferenz dient insbesondere der Rechenschaftsablage über
-Jugend und Sport, Sport in der Schule, freiwilligem Schulsport sowie der
-Förderung des Sports im allgemeinen.
-1
+###### § 4 Verwendungszweck
 
-§ 5
-Das Departement für Erziehung und Kultur kann zur Beratung in Fragen
-des Sports und der Sportförderung Kommissionen einsetzen, insbesondere
-eine Schulturnkommission sowie eine Kommission für Jugend und Sport.
+<sup>1</sup> Beiträge werden namentlich ausgerichtet:
 
-II. Sport in der Schule
-Grundsatz
+- 1. für den Trainings- und Wettkampfbetrieb;
+- 2. für die Ausbildung von Leitern und Leiterinnen;
+- 3. als Anerkennung für herausragende Leistungen;
+- 4. für die Errichtung neuer Sportanlagen oder die Erneuerung und Erweiterung bestehender Sportanlagen;
+- 5. zur Unterstützung von Sportanlässen von überregionaler, nationaler oder internationaler Bedeutung im Kanton;
+- 6. zur Unterstützung von Sportangeboten mit grosser Breitenwirkung für Jugendliche, Familien und Erwachsene;
+- 7. für Materialanschaffungen.
 
-Freiwilliger
-Schulsport
+<sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
 
-2
+###### § 5 Verbandsbeiträge
 
-§ 6
-1
-Der Sportunterricht an den öffentlichen und privaten Schulen ist
-obligatorisch und richtet sich nach den Vorschriften des Bundes, den
-Stundentafeln und den Lehrplänen.
-2
-Vor Ende der Schulpflicht ist die körperliche Leistungsfähigkeit von
-Schülerinnen und Schülern zu prüfen.
-§ 7
-1
-Neben dem obligatorischen Sportunterricht können die Schulträger freiwilligen Schulsport anbieten. Dem Sportamt ist das Kursprogramm zur
-Genehmigung einzureichen.
-2
-Die Teilnahme am freiwilligen Schulsport ist in der Regel unentgeltlich.
-Der Kanton kann nach Massgabe der Richtlinien des Departementes
-Beiträge an die Entschädigung der Leiterinnen und Leiter sowie an
-kantonale Anlässe leisten.
+<sup>1</sup> Die jährlichen Beiträge zugunsten der kantonalen Sportverbände für Leistungen gemäss § 4 Ziffern 1, 2 und 7 betragen gesamthaft in der Regel 40 % des Jahresanteils des Sportfonds.
 
-2/2011
+###### § 6 Zuständigkeiten
 
-Förderung des Sports - RRV
+<sup>1</sup> Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–.
 
-§ 8 1)
-Das Sportamt arbeitet mit Lehrerbildungsstätten und Ämtern zusammen,
-die mit der Aus- und Fortbildung der Lehrkräfte im Sportunterricht befasst
-sind.
+<sup>2</sup> Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer Höhe von Fr. 20 000.–.
 
-415.11
+<sup>3</sup> Über höhere Beiträge entscheidet der Regierungsrat.
 
-Lehrkräfte
+# 3. Organisation
 
-III. Jugend und Sport
-§ 9
-Das Sportamt stellt in Zusammenarbeit mit den Sportverbänden und
-anderen Institutionen die Aus- und Fortbildung der Leiterinnen und Leiter
-sicher, sorgt für das erforderliche Kader und führt Jugend und Sport-Lager
-durch.
-§ 10
-Der Kanton leistet an die Kosten von Aus- und Fortbildungskursen für
-Leiterinnen und Leiter, kantonale Jugend und Sport-Lager sowie Anlässe
-Beiträge nach Massgabe der Richtlinien des Departementes.
+###### § 7 Sportkommission
 
-Grundsatz
+<sup>1</sup> Die Sportkommission besteht aus höchstens 13 Mitgliedern. Ihr gehören namentlich an: die Chefin oder der Chef des Departementes für Erziehung und Kultur, je eine Vertretung des Verbandes Thurgauer Gemeinden, des Verbandes Thurgauer Schulgemeinden, der Vereinigung Thurgauer Sportverbände und der Sportstiftung Thurgau sowie die Vertreterinnen oder Vertreter der Sportverbände.
 
-Beiträge
+<sup>2</sup> Den Vorsitz hat die Chefin oder der Chef des Departementes für Erziehung und Kultur.
 
-IV. Sportanlagen und Einrichtungen
-§ 11
-Das Sportamt erstellt in Zusammenarbeit mit dem Raumplanungsamt eine
-Sportstättenplanung, welche vom Departement zu genehmigen ist. Diese
-dient insbesondere als Grundlage für kantonale Beitragsleistungen.
-§ 12
-Das Departement erlässt Richtlinien über die Anforderungen für Sportstätten und Einrichtungen.
-2
-Die Schulträger haben die Anlagen und Einrichtungen mit Ausnahme
-von Veranstaltungen für den ausserschulischen Jugend- und Erwachsenensport in der Regel unentgeltlich zur Verfügung zu stellen.
-1
+<sup>3</sup> Das Sportamt führt das Sekretariat.
 
-Planung
+###### § 8 Aufgaben der Sportkommission
 
-Bau, Unterhalt
+<sup>1</sup> Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung.
 
-1) Fassung gemäss RRV vom 16. Mai 2006 betreffend Änderung der Verordnung
+<sup>2</sup> Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und Verbänden im Bereich der Sport- und Bewegungsförderung.
 
-des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Volksschulen
-und Kindergärten, in Kraft gesetzt auf den 1. August 2006.
+<sup>3</sup> Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und erarbeitet Vorschläge für die Kriterien der Vergabe.
 
-2/2011
+###### § 9 Sportamt
 
-3
+<sup>1</sup> Das Sportamt koordiniert die Massnahmen zur Förderung von Sport und Bewegung. Es erfüllt namentlich folgende Aufgaben:
 
-415.11
+- 1. Umsetzung von „Jugend+Sport“ (J+S);
+- 2. Betreuung der Vereine;
+- 3. Sicherstellung der Zusammenarbeit mit den Gemeinden, den Sportverbänden und anderen Institutionen;
+- 4. Sicherstellung der Aus- und Weiterbildung der Leiterinnen und Leiter sowie der Lehrpersonen;
+- 5. Durchführung von Sportanlässen und Jugendsportlagern;
+- 6. Beratung bei der Errichtung und Erneuerung von Sportanlagen;
+- 7. Unterstützung der kantonalen Bildungsämter bei der Umsetzung der Bundesvorgaben zum Schulsport.
 
-Förderung des Sports - RRV
+<sup>2</sup> Das Sportamt bearbeitet die Geschäfte des Sportfonds.
 
-V. Schlussbestimmungen
-Aufhebung
-bisherigen
-Rechtes
+# 4. Schlussbestimmungen
 
-Inkrafttreten
+###### § 10 Aufhebung bisherigen Rechtes
 
-4
+<sup>1</sup> Die Verordnung des Regierungsrates über die Förderung des Sports vom 14. November 1995 und die Verordnung des Regierungsrates über die Verwendung des Anteils am Gewinn der Sport-Toto-Gesellschaft vom 7. Juni 1994 werden aufgehoben.
 
-§ 13
-Die Verordnung über «Jugend und Sport» (J+S) vom 20. Februar 1973
-sowie die Verordnung über Turnen und Sport an den Schulen vom 9. April
-1974 werden aufgehoben.
-§ 14
-Diese Verordnung tritt auf den 1. Januar 1996 in Kraft.
+###### § 11 Inkraftreten
 
-2/2011
+<sup>1</sup> Diese Verordnung und das Gesetz über die Förderung von Sport und Bewegung (Sportförderungsgesetz) vom 26. Oktober 2011 treten auf den 1. Juni 2012 in Kraft.
+
+21/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 15.05.2012 | 01.06.2012 | Erstfassung | 21/2012 |
