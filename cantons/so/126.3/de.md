@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/77946/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/77948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Januar 2012)
+vom 25. Oktober 2004 (Stand 1. Juni 2012)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -84,17 +84,13 @@ Stehen andere Verordnungen im Widerspruch zum GAV, so gilt der GAV.
 3
 Andere personalrechtliche Normen (Weisungen, Dienstbefehle, Reglemente u.ä.) sind mit Inkrafttreten dieses GAV aufgehoben, mit folgenden
 Ausnahmen:
-a) Ist der Gegenstand solcher Normen im GAV nicht geregelt, bleiben
-
-sie in Kraft, bis entweder ihr Gegenstand durch Änderung des GAV
-in diesen aufgenommen wird oder die Normen aufgehoben werden,
-längstens aber bis zum 31. Dezember 2009;
-b) Ist der Gegenstand solcher Normen im GAV geregelt und sind die
-Normen für die Arbeitnehmenden günstiger, bleiben die Normen bis
-am 31. Dezember 2009 in Kraft; vorbehalten sind ausdrückliche
-Übergangsbestimmungen in diesem GAV.
+a) Ist der Gegenstand solcher Normen im GAV nicht geregelt, bleiben sie in
+Kraft, bis entweder ihr Gegenstand durch Änderung des GAV in diesen
+aufgenommen wird oder die Normen aufgehoben werden, längstens
+aber bis zum 31. Dezember 2009;
+b) Ist der Gegenstand solcher Normen im GAV geregelt und sind die Normen für die Arbeitnehmenden günstiger, bleiben die Normen bis am 31.
+Dezember 2009 in Kraft; vorbehalten sind ausdrückliche Übergangsbestimmungen in diesem GAV.
 4
-
 Nicht als personalrechtliche Normen im Sinne von Absatz 3 gelten Regelungen über:
 - die Benützung von EDV-Anlagen (Weisung über die Benutzung der Informatiksysteme und -anwendungen in der kantonalen Verwaltung; RRB
 Nr. 2003/1296 vom 1. Juli 2003)
@@ -103,7 +99,6 @@ BGS 126.161)
 - die Benützung von Parkplätzen (Verordnung über das Parkieren auf
 Staatsareal; RRB Nr. 2000/1243 vom19. Juni 2000)
 - sowie weitere Regelungen, welche die GAV-Kommission bezeichnet.
-
 1
 
 )
@@ -172,7 +167,7 @@ Wegmacher und Wegmacher/Chauffeure
 IV
 Wallierhof
 V
-Nebenamtliche Inspektorinnen und Inspektoren
+…1)
 VI
 Praktikanten und Rechtspraktikanten
 VII Einzelregelungen Verwaltung
@@ -182,7 +177,7 @@ Mittelschule
 X
 Berufsschule
 XI
-Pädagogische Fachhochschule.
+…2)
 
 5. Zusammenarbeit zwischen den
 Vertragsparteien
@@ -212,7 +207,17 @@ Die GAVKO kann für Vorabklärungen und Vorarbeiten Ad-hocAusschüsse bilden.
 Einzelheiten werden in einer besonderen Regelung festgehalten.
 1
 
+1
+
+)
+)
+
+2
+
 4
+
+§ 7 Absatz 4 Ziffer V aufgehoben am 8. Mai 2012.
+§ 7 Absatz 4 Ziffer XI aufgehoben am 8. Mai 2012.
 
 126.3
 § 10. Aufgaben der GAVKO
@@ -624,23 +629,25 @@ dem Dienstweg Bericht und Antrag.
 14
 
 126.3
-§ 43bis.1) Vereinfachtes ordentliches Kündigungsverfahren beim obersten
+§ 43bis.1) Vereinfachtes ordentliches Kündigungsverfahren beim oberen
 Kader
 1
-Zum obersten Kader zählen:
-a) Verwaltung: Amtschefinnen und Amtschefs, Departementssekretärinnen und Departementsekretäre;
-b) Spitäler: Die Mitglieder der Geschäftleitung der Solothurner Spitäler
-AG (Direktoren und Direktorinnen) und ihr direkt unterstellte Führungspersonen.2)
+Zum oberen Kader zählen:
+a) Kantonale Verwaltung, Gerichte, kantonale Schulen, kantonale Anstalten, kantonales Polizeikorps, Zentralbibliothek Solothurn: Arbeitnehmende ab Lohnklasse 24;
+b) Spitäler: Die Mitglieder der Geschäftsleitung der Solothurner Spitäler
+AG (Direktorinnen und Direktoren) und ihr direkt unterstellte Führungspersonen.
 2
-Haben wesentliche Kündigungsgründe gemäss § 42 Absatz 4 Buchstabe b
-oder andere wichtige Gründe zur irreparablen Zerstörung des Vertrauensverhältnisses zwischen Personen des obersten Kaders und Vorgesetzten
-geführt, kann auf eine Bewährungsfrist verzichtet werden.
+Bei diesem Personenkreis kann auf eine Bewährungsfrist verzichtet werden, wenn Kündigungsgründe gemäss § 42 Absatz 4 Buchstabe b oder
+andere wichtige Gründe zur irreparablem Zerstörung des Vertrauensverhältnisses zwischen ihnen und den Vorgesetzten geführt haben.
 3
 Wird eine Kündigung aus anderen wichtigen Gründen ausgesprochen,
-wird eine Abgangsentschädigung von mindestens sechs Monatsgehältern
+wird eine Abgangsentschädigung von mindestens sechs Monatslöhnen
 ausgerichtet.
+4
+Von dieser Regelung ausgenommen sind die von der Solothurner Spitäler
+AG angestellten Oberärztinnen und Oberärzte, leitenden Ärztinnen und
+leitenden Ärzte, Chefärztinnen und Chefärzte.
 § 44. Kündigung zur Unzeit (§ 27bis StPG)
-1
 Nach Ablauf der Probezeit gelten folgende Sperrfristen:
 a) bei unverschuldeter Arbeitsverhinderung wegen Krankheit oder Unfall
 während zwölf Monaten;
@@ -660,17 +667,13 @@ Erfolgt die Kündigung vor Beginn einer solchen Frist und ist die Kündigungsfri
 4
 Gilt für die Beendigung des Arbeitsverhältnisses ein Endtermin, wie z.B.
 das Ende eines Monats, und fällt dieser nicht mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum nächstfolgenden Endtermin.
+1
 
 1
 
 )
-)
 
-2
-
-§ 43bis eingefügt am 27. Januar 2009.
-Zur Zeit sind dies die im Protokoll der 67. Sitzung der GAVKO vom 25.11.2008
-aufgelisteten Personen.
+§ 43bis Fassung vom 8. Mai 2012.
 
 15
 
@@ -1779,11 +1782,10 @@ Der Leistungsbonus beträgt höchstens 5% der im Einzelfall massgebenden Summe v
 Ausrichtung des Leistungsbonus stehen höchstens 2,5% der gesamten
 Lohnsumme zur Verfügung.
 1bis
-Beim obersten Kader gemäss § 43bis Absatz 1 beträgt der individuell
-mögliche Leistungsbonus höchstens 10 % der im Einzelfall massgebenden
-Summe von Grundlohn, Erfahrungszuschlag und 13. Monatslohn. Zur Ausrichtung des Leistungsbonus stehen höchstens 5 % der Lohnsumme, die
-sich aus der Gesamtheit der individuellen Löhne des obersten Kaders
-ergibt, zur Verfügung.1)
+Beim oberen Kader gemäss § 43bis beträgt der individuell mögliche Leistungsbonus höchstens 10% der im Einzelfall massgebenden Summe von
+Grundlohn, Erfahrungszuschlag und 13. Monatslohn. Zur Ausrichtung des
+Leistungsbonus stehen höchstens 5% der Lohnsumme, die sich aus der
+Gesamtheit der individuellen Löhne des oberen Kaders ergibt, zur Verfügung.1)
 2
 Der Leistungsbonus wird jährlich in Anlehnung an die individuelle Mitarbeiter- und Mitarbeiterinnenbeurteilung (§ 198 ff. GAV) festgesetzt.
 3
@@ -1819,7 +1821,7 @@ und dem Erfahrungszuschlag ausgerichtet.
 
 38
 
-§ 134 Absatz 1bis eingefügt am 27. Januar 2009.
+§ 134 Absatz 1bis Fassung vom 8. Mai 2012.
 
 126.3
 1.2.
@@ -2452,7 +2454,7 @@ Vollzug der Krankentaggeldversicherung beauftragte Stelle überweisen.
 3
 Die kantonale Finanzkontrolle kann von der GAV-Kommission mit Prüfungshandlungen beauftragt werden, wenn ein begründeter Verdacht
 besteht, dass das Rechnungsprüfungsorgan einer Einwohnergemeinde
-oder eines Zweckverbandes seiner Aufgabe nicht oder unvollständig nachkom mt.
+oder eines Zweckverbandes seiner Aufgabe nicht oder unvollständig nachkommt.
 1
 
 § 183. Übergangsbestimmung Krankentaggeldversicherung
@@ -2460,8 +2462,8 @@ Anspruch auf Krankentaggeldleistungen haben versicherte Personen,
 deren Lohnfortzahlung am 31. Dezember 2004 oder später endet.
 2
 Lehrpersonen an der Volksschule und kommunalen Kindergärten unterstehen der kantonalen Krankentaggeldversicherung erst nach Ablauf der
-von den Einwohnergemeinden oder den Zweckverbänden allenfalls abgeschlossenen Krankentaggeld-Versicherungsverträgen, spätestens aber ab 1.
-Januar 2006.
+von den Einwohnergemeinden oder den Zweckverbänden allenfalls abgeschlossenen Krankentaggeld-Versicherungsverträgen, spätestens aber ab
+1. Januar 2006.
 1
 
 § 184. Unterbruch der Arbeitsunfähigkeit
@@ -2795,15 +2797,20 @@ Altersrücktritt höher war als der Maximallohn in der Lohnklasse 19;
 höchstens dem Maximallohn in der Lohnklasse 19 entsprach, so wird
 der prozentuale Anteil durch lineare Interpolation bestimmt. Die Interpolation ist in Anhang 2 NB AT GAV tabellarisch dargestellt.
 2
-Wer wegen unverschuldeter Entlassung oder Nichtwiederwahl eine Rente
-nach § 37 der Statuten verlangt, hat nur Anspruch auf die in den Statuten
-vorgesehene Beteiligung des Arbeitgebers an der Finanzierung der AHVErsatzrenten.
+…1)
 
 E. Verantwortlichkeit, Rechtsbeistand,
 Administrative Untersuchung
 § 206. Verantwortlichkeit (§ 8 StPG)
 Verantwortlichkeit und Haftung der Arbeitnehmenden richten sich nach
 dem Verantwortlichkeitsgesetz (VG; BGS 124.21)
+
+1
+
+)
+
+§ 205 Absatz 2 aufgehoben am 8. Mai 2012.
+
 57
 
 126.3
@@ -3361,22 +3368,22 @@ LK
 - Chef/in Amt für Finanzen
 - Hauptabteilungsleiter/in
 - Oberstaatsanwalt/anwältin
-- Chef Finanzkontrolle3)
+- Chef/in Finanzkontrolle3)
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
-- Polizeioffizier I
 - OberstaatsanwaltStellvertreter/in
+- Polizeioffizier I
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
 - Leitende/r Staatsanwalt/anwältin
 - Polizeioffizier I
 - Abteilungsleiter/in I
-- Amtschreiber/in
+- Departementssekretär/in I
 - Departementssekretär/in II
 - Jugendanwalt/anwältin
 - Polizeioffizier I
-- Staatsanwalt/anwältin
 - Ratssekretär/in
+- Staatsanwalt/anwältin
 - Wissenschafl. Sachbearb. I
 
 Fr.
@@ -3414,13 +3421,13 @@ Mittel- und Berufsschule8)
 
 93'330
 
-LK 29 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
-LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
+LK 29 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
+LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Eingefügt am 26. September 2006.
 Fassung vom 20. Juni 2011.
-LK 27 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
+LK 27 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Fassung vom 20. Juni 2011.
-LK 26 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
+LK 26 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Fassung vom 20. Juni 2011.
 
 69
@@ -3452,7 +3459,8 @@ lohn in
 
 ten
 
-LK 25
+LK
+251)
 
 LK 24
 
@@ -3474,12 +3482,14 @@ LK 22
 )
 7
 )
+8
+)
 2
 
 70
 
 - Abteilungsleiter/in I
-- Amtschreiber/in1)
+- Amtschreiber/in2)
 - Departementssekretär/in II
 - Polizeioffizier I
 - Staatsanwalt/anwältin
@@ -3494,13 +3504,13 @@ LK 22
 - wissenschaftl. Sachbearb. I
 - Abteilungsleiter/in I
 - Amtschreiber/in
-- ...4)
+- ...5)
 - Polizeioffizier II
 - wissenschaftl. Sachbearbeiter/in I
 
 - Abteilungsleiter/in II
 - Admin. Sachbearbeiter/in I
-- Amtsgerichtsschreiber/in6)
+- Amtsgerichtsschreiber/in7)
 - Gerichtsschreiber/in I
 - Polizeioffizier II
 - Techn. Sachbearbeiter/in I
@@ -3510,23 +3520,15 @@ LK 22
 
 - Leiter/in Pflegedienst
 
-Eingefügt am 22. April 2008.
-Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-Aufgehoben am 26. September 2006.
-Fassung vom 20. Juni 2011.
-Eingefügt am 4. November 2008.
-Fassung vom 20. Juni 2011.
-
 Fr.
 
 - Schulleiter/in
-Mittel- und Berufsschule2)
+Mittel- und Berufsschule3)
 
 88'998
 
 - Schulleiter/in
-Mittel- und Berufsschule3)
+Mittel- und Berufsschule4)
 
 84'832
 
@@ -3535,7 +3537,7 @@ Mittel- und Berufsschule3)
 höherer Fachschule
 - Mittelschullehrperson
 - Schulleiter/in
-Mittel- und Berufsschule5)
+Mittel- und Berufsschule6)
 - Berufsfachschullehrperson
 - Lehrperson an
 höherer Fachschule
@@ -3544,9 +3546,18 @@ Mittel- und Berufsschule
 - Lehrbeauftragte/r
 an Berufsfachschule
 - Lehrbeauftragte/r
-an höherer Fachschule7)
+an höherer Fachschule8)
 
 80'833
+
+LK 25 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
+Eingefügt am 22. April 2008.
+Fassung vom 20. Juni 2011.
+Fassung vom 20. Juni 2011.
+Aufgehoben am 26. September 2006.
+Fassung vom 20. Juni 2011.
+Eingefügt am 4. November 2008.
+Fassung vom 20. Juni 2011.
 
 76'997
 
@@ -5564,26 +5575,40 @@ Spital und zu 35% an den Vertreter.
 § 258. Leistungsbonus und Erfahrungszuschlag bei befristet angestellten
 Assistenz- und Oberärztinnen und -ärzten
 1
-Befristet angestellten Assistenz- und Oberärztinnen und -ärzten wird der
-Leistungsbonus pro rata temporis ausbezahlt. Massgebend als Bemessungsperiode ist die effektive Anstellungsdauer bis zum Ende der jeweiligen Mitarbeiterbeurteilungsperiode bzw. bis zum Austrittstermin. Umfasst
-die Anstellungsdauer weniger als sechs Monate, kann ein Leistungsbonus
-nur ausgerichtet werden, wenn die Ärztin oder der Arzt Sonderleistungen
-erbracht hat.
+Befristet angestellten Assistenz- und Oberärztinnen und –ärzten wird der
+Leistungsbonus in Anlehnung an die Mitarbeitendenbeurteilung festgesetzt und pro rata temporis ausbezahlt. Massgebend als Bemessungsperiode ist die effektive Anstellungsdauer bis zum Ende der jeweiligen Mitarbeitendenbeurteilungsperiode bzw. bis zum Austrittstermin. Umfasst die
+Anstellungsdauer weniger als sechs Monate, kann ein Leistungsbonus nur
+ausgerichtet werden, wenn die Ärztin oder der Arzt Sonderleistungen
+erbracht hat.2)
 2
 Befristet angestellten Assistenz- und Oberärztinnen und -ärzten wird der
 Erfahrungszuschlag nicht auf den 1. Januar, sondern jeweils nach 12monatiger Anstellungsdauer, auf den 1. des darauffolgenden Monats gewährt.
-2. Lohnnebenleistungen
-§ 259. Vergütung für inkonveniente Dienste von Chefärztinnen und ärzten sowie Leitenden Ärztinnen und Ärzten
-Chefärztinnen und -ärzte sowie Leitende Ärztinnen und Ärzte haben keinen Anspruch auf Vergütung für inkonveniente Dienste.
+3
+Die Beurteilungsperiode dauert jeweils 12 Monate, gerechnet ab Anstellungsbeginn.3)
+4
+Am Anfang jeder Beurteilungsperiode (erstmals bei Anstellungsbeginn,
+spätestens bis zum Ende der Probezeit) werden auch die zu erreichenden
+
 1
 
 )
+)
+3
+)
+2
 
 § 256bis eingefügt am 8. Juni 2010.
+§ 258 Absatz 1 Fassung vom 8. Mai 2012.
+§ 258 Absatz 3 angefügt am 8. Mai 2012.
 
 81
 
 126.3
+Weiterbildungsziele vereinbart und am Ende jeder Beurteilungsperiode
+beurteilt.1)
+2. Lohnnebenleistungen
+§ 259. Vergütung für inkonveniente Dienste von Chefärztinnen und ärzten sowie Leitenden Ärztinnen und Ärzten
+Chefärztinnen und -ärzte sowie Leitende Ärztinnen und Ärzte haben keinen Anspruch auf Vergütung für inkonveniente Dienste.
 § 260. Besitzstandsregelung
 1
 Für bestehende Anstellungsverhältnisse gelten folgende Regelungen:
@@ -5607,6 +5632,15 @@ d. Gesundheits- und Persönlichkeitsschutz
 § 262. Gesundheitskontrolle
 Das Personal hat sich einer ärztlichen Eintrittsuntersuchung sowie periodischen Gesundheitskontrollen und prophylaktischen Massnahmen zu unterziehen. Eine ärztliche Untersuchung hat auch beim Dienstaustritt zu erfolgen. Die Kosten gehen zu Lasten des Spitals.
 
+1
+
+)
+
+82
+
+§ 258 Absatz 4 angefügt am 8. Mai 2012.
+
+126.3
 e. Arbeitszeit der Chefärztinnen und -ärzte und der Leitenden
 Ärztinnen und Ärzte1)
 § 263.2) Arbeitszeit
@@ -5620,10 +5654,10 @@ Die durchschnittliche wöchentliche Arbeitszeit der Chefärztinnen und
 
 2
 
-82
-
 Titel e Fassung vom 8. Juni 2010.
 § 263 Fassung vom 8. Juni 2010.
+
+83
 
 126.3
 Normative Bestimmungen
@@ -5652,16 +5686,17 @@ Aus dienstlichen Gründen kann das Kommando die Wohnsitznahme am
 Dienstort oder in der Nähe des Dienstortes vorschreiben. Einzelheiten regelt ein Dienstbefehl.
 § 268. Telefon (§ 17 KapoG)
 Korpsangehörige sind verpflichtet, auf eigene Kosten einen privaten Telefonanschluss zu unterhalten (fix oder mobile).
-83
+84
 
 126.3
 § 269. Uniform / Legitimation (§ 18 KapoG)
-1
 Der Polizeidienst wird unter Vorbehalt der Spezialgesetzgebung grundsätzlich in Uniform ausgeübt. Das Kommando kann weitere Ausnahmen
 vorsehen.
 2
 Bei Amtshandlungen gilt die Uniform als Ausweis. Korpsangehörige in
 Zivil haben sich auf Verlangen auszuweisen.
+1
+
 § 270. Qualifikation
 1
 Die Korpsangehörigen werden vom Kommando periodisch qualifiziert.
@@ -5694,9 +5729,9 @@ bewilligen.
 
 )
 
-84
-
 Titel Fassung vom 9. Mai 2011.
+
+85
 
 126.3
 2. Rechte
@@ -5742,11 +5777,11 @@ Wohn- und Arbeitsort als Dienstfahrten.
 )
 2
 
+86
+
 § 275 aufgehoben am 12. März 2007.
 § 276 Fassung vom 12. März 2007.
 §§ 277-278 aufgehoben am 12. März 2007.
-
-85
 
 126.3
 § 279. Versicherungspflicht
@@ -5791,10 +5826,10 @@ als Ersatz für die gesetzlichen Feiertage.
 
 2
 
-86
-
 Titel bbis eingefügt am 8. Juni 2010.
 § 281bis eingefügt am 8. Juni 2010.
+
+87
 
 126.3
 3
@@ -5838,7 +5873,7 @@ keine ordentliche Pause eingehalten und das Dienstende nicht festgesetzt
 werden kann. Sie sind im Dienstplan als solche zu bezeichnen und dauern
 in der Regel mindestens 6, höchstens 10 Stunden.
 
-87
+88
 
 126.3
 2
@@ -5884,7 +5919,7 @@ Hundeführer, auf Antrag und unter Berücksichtigung der marktüblichen
 Preise, 2/3 der Anschaffungskosten des Hundes (max. 1000 Franken) rückvergütet.
 1
 
-88
+89
 
 126.3
 d. Beförderungsbestimmungen1)
@@ -5932,9 +5967,9 @@ Auflagen und Bedingungen werden in der Kommandierung festgelegt.
 
 )
 
-Abschnitt d mit §§ 292bis-292quater eingefügt am 26. September 2006.
+90
 
-89
+Abschnitt d mit §§ 292bis-292quater eingefügt am 26. September 2006.
 
 126.3
 3
@@ -5979,7 +6014,7 @@ Der Kanton gewährt den Korpsangehörigen unentgeltlich Rechtsbeistand
 nach § 207 GAV sowie in den Fällen, in denen ihr Verhalten beanstandet
 wird.
 
-90
+91
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6017,7 +6052,7 @@ Wegmacher und Wegmacher/Chauffeure werden bei Bedarf jährlich folgende Kleider 
 - 1 Warnweste und 1 Fleece-Jacke;
 - Regenjacke, 1 Regenschutzhose und 1 Regenhut;
 - 1 Schutzhelm und 1 Schutzbrille.
-91
+92
 
 126.3
 2
@@ -6063,16 +6098,15 @@ mindestens 3 km zurückzulegen sind, für die Zusatzfahrten beim Winterdienst (P
 Wegmacher und Wegmacher/Chauffeure, welche regelmässig für Winterdienstarbeiten eingesetzt werden, Pikettdienst leisten müssen und ausserhalb von Oensingen oder Balsthal wohnen, haben für die Winterdienstperiode (November bis April) Anspruch auf eine Entschädigung von 280
 Franken.
 
-92
+93
 
 126.3
 § 303. Kontrolle
+1
 Das Tiefbauamt bezeichnet auf Vorschlag der Kreisbauämter beziehungsweise des Autobahnunterhaltsdienstes die Wegmacher und Wegmacher/-Chauffeure, welche Anspruch auf eine Vergütung nach § 301 GAV
 haben.
 2
 Die Kreisbauämter und der Autobahnunterhaltsdienst führen eine Kontrolle über die Anzahl Gruppenarbeitstage jedes Anspruchsberechtigten.
-1
-
 § 304. Auszahlung
 Die Entschädigungen werden mit dem Dezember-Lohn ausbezahlt.
 2
@@ -6080,7 +6114,7 @@ Die Pikettentschädigungen nach § 300 GAV sowie die Versetzungsentschädigungen
 mit dem Mai-Lohn ausbezahlt.
 1
 
-93
+94
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6118,7 +6152,7 @@ C. Inhalt des Anstellungsverhältnisses
 Die Lehrpersonen sind innerhalb des Unterrichtsprogramms in der Behandlung des Lehrstoffes gemäss Lehrplan frei und selbständig. Wünschen und
 Anregungen der Aufsichtsbehörden in Bezug auf Gestaltung und Ausdehnung des Unterrichts sind möglichst Rechnung zu tragen.
 
-94
+95
 
 126.3
 § 309. Tätigkeit ausserhalb der Schule
@@ -6156,12 +6190,11 @@ Der Ferienanspruch richtet sich sinngemäss nach § 463 GAV.
 Die Ferienzeit wird auf die Organisation der beiden Kurse und auf die
 Ferienregelung für die Schülerinnen abgestimmt.
 
-95
+96
 
 126.3
 3. Urlaub für Lehrpersonen
 § 313. Allgemeines, Befugnisse
-1
 Auf rechtzeitiges und begründetes Gesuch hin kann Hauptlehrpersonen
 unbezahlter Urlaub oder bezahlter Studienurlaub gewährt werden. Die
 Lehrpersonen haben den Urlaub nach Absprache mit dem Direktor oder
@@ -6170,6 +6203,8 @@ der Direktorin zu beziehen.
 Urlaub bis zu zehn Halbtagen pro Schuljahr wird vom Direktor oder von
 der Direktorin, längere Urlaube und Studienurlaube werden auf Antrag
 der Aufsichtskommission vom Volkswirtschaftsdepartement bewilligt.
+1
+
 § 314. Anspruch auf Studienurlaub
 Anrecht auf den Bezug von bezahltem Studienurlaub haben Lehrpersonen, die in einem definitiven Anstellungsverhältnis stehen und mindestens
 5 Jahre ohne längeren Unterbruch am Wallierhof unterrichtet haben. In
@@ -6204,9 +6239,9 @@ Kanton.
 
 )
 
-96
-
 § 314 Absatz 1 Satz 1 Fassung vom 9. Mai 2011.
+
+97
 
 126.3
 c. Löhne und Lohnnebenleistungen
@@ -6228,47 +6263,24 @@ Die übrigen hauptamtlichen Berater können die Zeit für eine Beratungsveransta
 Experten, Beratungsgehilfen und Kursleiter erhalten eine Entschädigung
 nach vertraglicher Vereinbarung.
 
-97
+98
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
-V. Nebenamtliche Inspektorinnen und
-Inspektoren (NB BT Inspektoren)
-§ 319. Geltungsbereich
-Der Besondere Teil Nebenamtliche Inspektorinnen und Inspektoren regelt
-die Abweichungen und Ergänzungen gegenüber dem Allgemeinen Teil für
-das Anstellungsverhältnis der nebenamtlichen Inspektoren und Inspektorinnen an der Volksschule (§ 5 Abs. 1 GAV). Soweit dieser Besondere Teil
-nichts anderes bestimmt, findet der Allgemeine Teil Anwendung.
-§ 320. Arbeitspensum
-1
-Das wöchentliche Arbeitspensum der nebenamtlichen Inspektoren und
-Inspektorinnen beträgt 14 Stunden, zuzüglich 13 Minuten Vorholzeit (1/3
-Pensum).
-2
-Die Teilnahme an dienstlichen Sitzungen gilt als Arbeitszeit.
-§ 321. Absenzen
-Die Abwesenheiten sind nach Möglichkeit entsprechend dem Anstellungsgrad auf die Schule, an welcher der nebenamtliche Inspektor oder die nebenamtliche Inspektorin unterrichtet, und auf die inspektorale Tätigkeit
-zu verteilen.
-§ 322. Lohn
-Lehrpersonen, die als nebenamtliche Inspektoren oder nebenamtliche
-Inspektorinnen amten, werden entsprechend ihrer bisherigen Lohnklasse
-und Erfahrungsstufe entlöhnt.
-2
-Die Entlöhnung der Kindergärtnerinnen und Kindergärtner erfolgt in
-Lohnklasse 17.
-3
-Der Lohn wird monatlich ausgerichtet.
+V. …1)
+§§ 319. – 323. …2)
+
 1
 
-§ 323. Weitere Ansprüche
-Die Entschädigung für die Tätigkeit als nebenamtlicher Inspektor oder
-nebenamtliche Inspektorin beträgt bei einem Arbeitspensum von 1/3 pauschal 2’200 Franken pro Jahr.
-2
-Die Aufwendungen für die Administration werden mit pauschal 800
-Franken pro Jahr abgegolten.
-1
+)
+)
 
-98
+2
+
+Teil V aufgehoben am 8. Mai 2012.
+§§ 319 – 323 aufgehoben am 8. Mai 2012.
+
+99
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6296,11 +6308,23 @@ c) sich praktische Kenntnisse über die kantonale Verwaltungstätigkeit
 aneignen will.
 § 326. Dauer
 Das einzelne Praktikum dauert in der Regel nicht länger als 1 Jahrespensum.
-§ 327. Monatliche Pauschalentschädigung
-Die Praktikanten haben für die Dauer des Praktikums Anspruch auf eine
-monatliche Pauschalentschädigung zwischen 900 Franken und 2400 Franken. Sie wird im Einzelfall je nach Vorbildung und Ausbildungsstand festgesetzt.
+§ 327.1) Monatliche Pauschalentschädigung
+1
+Die Praktikanten gemäss § 325 Buchstabe a und b haben für die Dauer
+des Praktikums Anspruch auf eine monatliche Pauschalentschädigung von
+900 bis 2‘400 Franken.
+2
+Für Praktikanten gemäss § 325 Buchstabe c beträgt die Pauschalentschädigung für die Dauer des Praktikums monatlich mindestens 500 Franken.
+3
+Die Praktikumsentschädigung wird im Einzelfall je nach Vorbildung und
+Ausbildungsstand festgesetzt.
+1
 
-99
+)
+
+100
+
+§ 327 Fassung vom 8. Mai 2012.
 
 126.3
 C. Rechtspraktikanten
@@ -6321,9 +6345,9 @@ Pauschalentschädigung nach Buchstabe a.
 
 )
 
-100
-
 § 328 Buchstabe a Fassung vom 4. November 2008.
+
+101
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6371,9 +6395,9 @@ b) dem Obergerichtsweibel:
 
 )
 
-§ 329bis eingefügt am 3. Dezember 2007.
+102
 
-101
+§ 329bis eingefügt am 3. Dezember 2007.
 
 126.3
 § 332. Verpflegungsentschädigung für spezielle Funktionen
@@ -6403,10 +6427,10 @@ sowie an ihre Stellvertreter und Stellvertreterinnen (BGS 123.425).
 
 2
 
-102
-
 § 332bis eingefügt am 3. Dezember 2007.
 § 335 Buchstabe a aufgehoben am 8. Juni 2010.
+
+103
 
 126.3
 Normative Bestimmungen, Besonderer Teil
@@ -6451,9 +6475,9 @@ b) die betreffende Stelle oder ein Teil davon nicht sicher gestellt ist.
 
 )
 
-§ 337bis eingefügt am 20. Juni 2011.
+104
 
-103
+§ 337bis eingefügt am 20. Juni 2011.
 
 126.3
 Für den gesicherten Stellenteil (Sockelpensum) ist die Anstellung unbefristet.
@@ -6499,9 +6523,9 @@ wie insbesondere der Lehrplan für die Volksschule.
 
 )
 
-104
-
 § 341 Fassung vom 9. Mai 2011.
+
+105
 
 126.3
 2
@@ -6554,10 +6578,10 @@ ihr Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
 
 2
 
+106
+
 § 342 Fassung vom 9. Mai 2011.
 § 342 Absatz 3 aufgehoben am 9. Mai 2011.
-
-105
 
 126.3
 § 346. Kompensation des vorhersehbaren Unterrichtsausfalls
@@ -6608,11 +6632,11 @@ Die Weiterbildung der Lehrpersonen soll nach Möglichkeit in der unterrichtsfrei
 )
 2
 
-106
-
 § 347 aufgehoben am 9. Mai 2011.
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
+
+107
 
 126.3
 2. Rechte der Lehrpersonen
@@ -6657,9 +6681,9 @@ Projektarbeit usw.).
 
 )
 
-§ 350 Fassung vom 9. Mai 2011.
+108
 
-107
+§ 350 Fassung vom 9. Mai 2011.
 
 126.3
 § 353. Wöchentliches Unterrichtspensum der Kindergärtnerinnen und
@@ -6709,11 +6733,11 @@ Die Lehrpersonen stehen der Schule grundsätzlich während der ordentlichen Unte
 )
 2
 
-108
-
 § 356 Fassung vom 20. Juni 2011.
 § 357 Fassung vom 20. Juni 2011.
 § 358 Absatz 1 Fassung vom 9. Mai 2011.
+
+109
 
 126.3
 2
@@ -6760,10 +6784,10 @@ Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektione
 
 2
 
+110
+
 § 358 Absatz 3 Fassung vom 9. Mai 2011.
 § 359 Fassung vom 20. Juni 2011.
-
-109
 
 126.3
 2
@@ -6798,7 +6822,7 @@ und mehr gilt als ein ganzes Dienstjahr.
 Der Lohnanspruch für das erste Schulhalbjahr beginnt am 1. August und
 endigt am 31. Januar, der Lohnanspruch für das zweite Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 
-110
+111
 
 126.3
 § 371.1) Einreihung
@@ -6845,10 +6869,10 @@ Liegt Vorsatz oder grobe Fahrlässigkeit vor, so kann der Anspruch gekürzt werd
 
 2
 
+112
+
 § 371 Fassung vom 20. Juni 2011.
 § 376 Fassung vom 20. Juni 2011.
-
-111
 
 126.3
 2. Lohnnebenleistungen
@@ -6884,7 +6908,7 @@ d. Schutz vor sexueller Belästigung und Mobbing
 Die formelle Anzeige bei sexueller Belästigung oder Mobbing nach § 221
 und 234 GAV ist beim Departement für Bildung und Kultur einzureichen.
 
-112
+113
 
 126.3
 F. Schlussbestimmungen
@@ -6909,9 +6933,9 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 )
 
-§ 383bis eingefügt am 20. Juni 2011.
+114
 
-113
+§ 383bis eingefügt am 20. Juni 2011.
 
 126.3
 Anhang 1: Lohn
@@ -6941,8 +6965,6 @@ Hochschuldiplom oder kantonales Primarschulpatent
 Hochschulstudium ohne Abschluss oder Studierende
 Berufsausbildung oder Maturität
 
-2
-
 20
 
 20
@@ -6951,6 +6973,8 @@ Berufsausbildung oder Maturität
 18
 15
 12
+
+2
 
 Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:
 Kategorie
@@ -6970,12 +6994,12 @@ Schulische Heilpädagogik) vom 12. Juni 20084)
 )
 2
 
-114
-
 § 384 Fassung vom 20. Juni 2011.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.2.
+
+115
 
 126.3
 Diplom gemäss Art. 22* des Reglementes über die 20
@@ -7021,6 +7045,8 @@ Lehrbeauftragte
 
 2
 
+116
+
 Hochschuldiplom oder kantonales Kindergärtne- 15
 rinnendiplom
 Hochschulstudium ohne Abschluss oder Studie- 12
@@ -7030,8 +7056,6 @@ Berufsausbildung oder Maturität
 
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.3.
-
-115
 
 126.3
 4
@@ -7099,11 +7123,11 @@ Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psych
 )
 2
 
-116
-
 EDK Rechtssammlung 4.2.2.3.
 EDK Rechtssammlung 4.2.2.3.
 EDK Rechtssammlung 4.2.2.5.
+
+117
 
 126.3
 Altrechtliche Diplome in Logopädie
@@ -7131,7 +7155,7 @@ rückwirkend ab Beginn der Vertretung der Lohn auszurichten, der ihr als
 Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
 a. …2)
 §§ 386. – 392. ...3)
-b. 4)
+b. …4)
 §§ 393. und 394. …5)
 § 395. ...6)
 
@@ -7149,14 +7173,14 @@ b. 4)
 )
 2
 
+118
+
 § 385 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 393 - 394 aufgehoben am 20. Juni 2011.
 § 395 aufgehoben am 3. Dezember 2007.
-
-117
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -7198,9 +7222,9 @@ festsetzen.
 
 )
 
-118
-
 § 400 aufgehoben am 3. Dezember 2007.
+
+119
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -7223,12 +7247,12 @@ e) ...4)
 )
 2
 
+120
+
 § 401 Buchstabe a aufgehoben am 8. Juni 2010.
 § 401 Buchstabe c aufgehoben am 8. Juni 2010.
 § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
 § 401 Buchstabe e aufgehoben am 9. Mai 2011.
-
-119
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7272,10 +7296,10 @@ Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höch
 
 2
 
-120
-
 § 403 Fassung vom 20. Juni 2011.
 § 404 Fassung vom 20. Juni 2011.
+
+121
 
 126.3
 4
@@ -7322,11 +7346,11 @@ sich durch eine hohe Professionalität aus.
 )
 2
 
+122
+
 § 404bis eingefügt am 20. Juni 2011.
 § 405 Fassung vom 20. Juni 2011.
 § 406 Fassung vom 9. Mai 2011.
-
-121
 
 126.3
 4
@@ -7369,9 +7393,9 @@ Grössere, länger dauernde Arbeiten werden angerechnet oder entschädigt.
 
 )
 
-122
-
 § 406bis eingefügt am 9. Mai 2011.
+
+123
 
 126.3
 § 407. Pflichten bei Teilzeitbeschäftigung
@@ -7425,11 +7449,11 @@ Unbefristet angestellte Mittelschullehrpersonen, denen an der Stammschule kein U
 )
 2
 
+124
+
 § 407 Absatz 2 Fassung vom 9. Mai 2011.
 § 407 Absatz 3 angefügt am 9. Mai 2011.
 § 407 Absatz 4 angefügt am 9. Mai 2011.
-
-123
 
 126.3
 Pensums zugeteilt werden kann, können verpflichtet werden, Unterrichtsstunden aufgrund ihrer Ausbildung an einer anderen kantonalen Schule
@@ -7479,13 +7503,13 @@ Mittelschulen beträgt grundsätzlich 23.5 Lektionen zu 45 Minuten.
 
 )
 
-124
-
 § 412bis eingefügt am 9. Mai 2011.
 Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
 Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
 § 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
 § 413 Fassung vom 20. Juni 2011.
+
+125
 
 126.3
 2
@@ -7539,13 +7563,13 @@ Sie entscheidet im Rahmen der Bedürfnisse und finanziellen Möglichkeiten und n
 )
 2
 
+126
+
 § 313bis eingefügt am 9. Mai 2011.
 Titel eingefügt am 9. Mai 2011.
 § 414 Fassung vom 20. Juni 2011.
 § 414bis eingefügt am 9. Mai 2011.
 § 414ter eingefügt am 9. Mai 2011.
-
-125
 
 126.3
 gelegten Prioritäten über die Durchführung von gemeinsamen Weiterbildungen und über die Ausrichtung von Beiträgen an die Kosten individueller Weiterbildungen.
@@ -7591,10 +7615,10 @@ schriftlich zu benachrichtigen.
 
 2
 
-126
-
 § 414quater eingefügt am 9. Mai 2011.
 § 414quinquies eingefügt am 9. Mai 2011.
+
+127
 
 126.3
 3. Altersentlastung
@@ -7631,9 +7655,9 @@ Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber 
 
 )
 
-§ 417 Fassung vom 20. Juni 2011.
+128
 
-127
+§ 417 Fassung vom 20. Juni 2011.
 
 126.3
 Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
@@ -7676,19 +7700,16 @@ möglich ist, werden die Zusatzlektionen entschädigt.
 
 )
 
-128
-
 § 425 Fassung vom 20. Juni 2011.
+
+129
 
 126.3
 § 430.1) Entschädigung für Zusatzlektionen
 Die Entschädigung für Lektionen, die das Vollpensum übersteigen, entspricht dem Ansatz der Einzellektion des individuellen Lohnes.
 § 431. Beschränkung der Zusatzlektionen
 Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt werden. Lektionen an andern Schulen gelten ebenfalls als Zusatzlektionen. In zwingenden Fällen kann das Departement für Bildung und Kultur Ausnahmen gestatten.
-1.3.
-
-…2)
-
+1.3. …2)
 § 432. - 437. …3)
 2. Lohnnebenleistungen
 § 438.4) Reisespesen von Stellvertretenden
@@ -7717,12 +7738,12 @@ in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 )
 2
 
+130
+
 § 430 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 432 – 437 aufgehoben am 20. Juni 2011.
 § 438 Fassung vom 20. Juni 2011.
-
-129
 
 126.3
 § 440bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
@@ -7739,9 +7760,9 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 )
 
-130
-
 § 440bis eingefügt am 20. Juni 2011.
+
+131
 
 126.3
 Anhang 1: Lohn
@@ -7792,16 +7813,16 @@ Anhang 2: …6)
 )
 2
 
+132
+
 § 441 aufgehoben am 20. Juni 2011.
 § 442 Fassung vom 20. Juni 2011.
 § 443 Fassung vom 20. Juni 2011.
 § 443bis eingefügt am 20. Juni 2011.
 § 444 Fassung vom 20. Juni 2011.
-Titel aufgehoben am 20. Juni 2011.
+Anhang 2 aufgehoben am 20. Juni 2011.
 §§ 445 und 446 aufgehoben am 20. Juni 2011.
 § 447 aufgehoben am 9. Mai 2011.
-
-131
 
 126.3
 Anhang 3: Einzelregelungen
@@ -7822,7 +7843,7 @@ Teilnahme an einer Veranstaltung 50 Franken ausgerichtet.
 Die jährliche Entschädigung darf 400 Franken nicht übersteigen.
 1
 
-Anhang 4: 1)
+Anhang 4: …1)
 § 451. … 2)
 
 1
@@ -7832,10 +7853,10 @@ Anhang 4: 1)
 
 2
 
-132
-
 Anhang 4 aufgehoben am 9. Mai 2011.
 § 451 aufgehoben am 9. Mai 2011.
+
+133
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7882,15 +7903,14 @@ wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 )
 2
 
+134
+
 § 452 Fassung vom 9. Mai 2011.
 § 453 Fassung vom 20. Juni 2011.
 § 454 Fassung vom 20. Juni 2011.
 
-133
-
 126.3
-§ 454bis.1)
-Befristete Anstellung
+§ 454bis.1) Befristete Anstellung
 1
 Lehrpersonen werden soweit befristet angestellt, als mit dem Pensenrahmen die Unsicherheit in der Pensenfestlegung nicht abgedeckt werden
 kann.
@@ -7937,11 +7957,11 @@ gesamten Lehrtätigkeit an ihrer fachlichen, pädagogischen und persönlichen Ko
 )
 2
 
-134
-
 § 454bis eingefügt am 20. Juni 2011.
 § 456 Sachüberschrift Fassung vom 9. Mai 2011.
 § 456 Absatz 3 Fassung vom 9. Mai 2011.
+
+135
 
 126.3
 logischen, wirtschaftlichen, politischen und gesellschaftlichen Gegebenheiten gewachsen zu sein.
@@ -7986,13 +8006,13 @@ Der Auftrag für die Lehrpersonen mit Vollpensum gilt auch für die Lehrpersonen
 )
 2
 
+136
+
 § 456 Absatz 5 Fassung vom 9. Mai 2011.
 § 456 Absatz 6 Fassung vom 9. Mai 2011.
 § 456 Absatz 7 Fassung vom 9. Mai 2011.
 § 456 Absatz 8 aufgehoben am 9. Mai 2011.
 § 456bis eingefügt am 9. Mai 2011.
-
-135
 
 126.3
 der Schulleitung leisten die Lehrpersonen in den Bereichen gemäss § 456bis
@@ -8044,10 +8064,10 @@ Schulleitung und bei den einzelnen Lehrpersonen.
 
 2
 
-136
-
 § 457 Absatz 1 Fassung vom 9. Mai 2011.
 § 457 Absatz 2 aufgehoben am 9. Mai 2011.
+
+137
 
 126.3
 c. Unterricht ausserhalb der Stammschule
@@ -8091,9 +8111,9 @@ Der Tätigkeitsbereich gemäss § 456bis Absatz 2 Buchstabe a umfasst mindestens
 
 )
 
-§ 463bis eingefügt am 9. Mai 2011.
+138
 
-137
+§ 463bis eingefügt am 9. Mai 2011.
 
 126.3
 § 464.1) Pflichtpensum
@@ -8146,14 +8166,14 @@ werden, haben den Direktor oder die Direktorin sofort nach Veröffentli1
 )
 2
 
-138
-
 § 464 Fassung vom 22. April 2008.
 § 464 Absatz 1 Fassung vom 20. Juni 2011.
 § 464 Absatz 2 Fassung vom 20. Juni 2011.
 § 464 Absatz 3 angefügt am 9. Mai 2011.
 § 464 Absatz 4 angefügt am 9. Mai 2011.
 § 465 Sachüberschrift Fassung vom 20. Juni 2011.
+
+139
 
 126.3
 chung des Aufgebotsplakates oder, wenn nur durch persönlichen Marschbefehl aufgeboten wird, sofort nach dessen Empfang schriftlich zu benachrichtigen.
@@ -8203,7 +8223,7 @@ Nach dem Urlaub hat die Lehrperson zuhanden des kantonalen Berufsschulinspektors
 
 1
 
-139
+140
 
 126.3
 2
@@ -8254,9 +8274,9 @@ die Anzeige auf dem Dienstweg an das Departement für Bildung und Kultur weiter.
 
 )
 
-140
-
 § 474 Fassung vom 20. Juni 2011.
+
+141
 
 126.3
 2
@@ -8297,9 +8317,9 @@ und mehr gilt als ein ganzes Dienstjahr.
 
 )
 
-§ 482 Fassung vom 20. Juni 2011.
+142
 
-141
+§ 482 Fassung vom 20. Juni 2011.
 
 126.3
 § 485. Beginn und Ende des Lohnanspruches
@@ -8337,11 +8357,11 @@ Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen s
 )
 2
 
-142
-
 § 487 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
+
+143
 
 126.3
 E. Schlussbestimmungen
@@ -8364,9 +8384,9 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 )
 
-§ 496bis eingefügt am 20. Juni 2011.
+144
 
-143
+§ 496bis eingefügt am 20. Juni 2011.
 
 126.3
 Anhang 1: Lohn
@@ -8415,12 +8435,12 @@ bisherigen Funktion entsprechende Lohnklasse, sofern diese höher liegt als
 )
 2
 
-144
-
 § 497 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 § 498 Fassung vom 20. Juni 2011.
 § 499 Fassung vom 20. Juni 2011.
+
+145
 
 126.3
 die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
@@ -8450,12 +8470,12 @@ c. …3)
 )
 2
 
+146
+
 Titel aufgehoben am 20. Juni 2011.
 § 500 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 501 und 502 aufgehoben am 20. Juni 2011.
-
-145
 
 126.3
 Anhang 2: Einzelregelungen
@@ -8494,9 +8514,9 @@ Amt stehenden Lehrperson ein Mentor oder eine Mentorin zugewiesen
 
 )
 
-146
-
 § 503 aufgehoben am 20. Juni 2011.
+
+147
 
 126.3
 werden. Für diese Massnahme ist die Zustimmung des Inspektorates erforderlich.
@@ -8529,7 +8549,7 @@ oder die betreffende Mentorin während der Dauer der Stundenentlastung
 für andere Betreuungsaufgaben einsetzen.
 1
 
-147
+148
 
 126.3
 § 514. Entschädigung
@@ -8566,12 +8586,12 @@ Anhang 3: …3)
 )
 2
 
-148
-
 Titel c aufgehoben am 22. April 2008.
 §§ 516-518 aufgehoben am 22. April 2008.
 Anhang 3 aufgehoben am 9. Mai 2011.
 § 519 aufgehoben am 9. Mai 2011.
+
+149
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -8591,6 +8611,8 @@ Inkrafttreten GAV am 1. Januar 2005 (§ 21).4)
 )
 2
 
+150
+
 Titel XI aufgehoben am 8. Juni 2010.
 Titel A aufgehoben am 8. Juni 2010.
 §§ 520 - 521 aufgehoben am 8. Juni 2010.
@@ -8609,6 +8631,8 @@ Bst. a);
 Bst. d);
 - 9. Mai 2011 am 1. August 2011;
 - 20. Juni 2011 am 1. August 2011;
-- 8. Mai 2012 (§ 177 Abs. 1 und § 239 LK 29 -25 Spalte 1) am 1. Januar 2012.
-
-149
+- 8. Mai 2012 (§ 177 Abs. 1 und § 239 LK 29 -25 Spalte 1) am 1. Januar 2012;
+- 8. Mai 2012 (§ 7 Abs. 4, Besonderer Teil V, § 258 Abs. 1, 3 und 4, § 43bis,
+§ 134 Abs. 1bis, § 327, § 205 Abs. 2) am 1. Juni 2012;
+- 5. Juni 2012 am 1. Januar 2012 (Korrektur des Beschlusses vom 8. Mai 2012;
+§ 239 LK 29 -25 Spalte 1).
