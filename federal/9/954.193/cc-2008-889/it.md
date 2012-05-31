@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Ordinanza del 25 ottobre 2008 dell'Autorità federale di vigilanza sui mercati finanziari sulle borse e il commercio di valori mobiliari (Ordinanza FINMA sulle borse, OBVM-FINMA)"
 short: "OBVM-FINMA"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 dell’Autorità federale di vigilanza sui mercati finanziari
 sulle borse e il commercio di valori mobiliari
 (Ordinanza FINMA sulle borse, OBVM-FINMA)
-del 25 ottobre 2008 (Stato 1° gennaio 2012)
+del 25 ottobre 2008 (Stato 1° giugno 2012)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 15 capoverso 3, 20 capoverso 5 e 32 capoversi 2 e 6 della legge
@@ -366,8 +366,8 @@ cipazione globale sono esclusi dall’obbligo di dichiarazione.
 di persone e nella natura dell’intesa o del gruppo.
 2
 
-Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
-2012 (RU 2011 6285).
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal
+1° gen. 2012 (RU 2011 6285).
 
 5
 
@@ -646,8 +646,8 @@ detengono nell’ambito di prestiti di valori mobiliari, di cessioni in garanzia
 di operazioni di riporto, se tale quota non raggiunge il 5 per cento dei diritti
 di voto;
 
-Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
-2012 (RU 2011 6285).
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal
+1° gen. 2012 (RU 2011 6285).
 Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6285).
 Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
@@ -824,7 +824,7 @@ Pubblicazione
 
 1 La società pubblica la dichiarazione secondo l’articolo 21 sulla piattaforma elettro-
 
-nica pubblica gestita dal competente organo per la pubblicità.
+nica gestita dal competente organo per la pubblicità. Deve segnalare la pubblicazione precedente della stessa persona soggetta all’obbligo di dichiarazione.11
 2 Se il competente organo per la pubblicità non dispone di una piattaforma elettronica,
 
 la società pubblica tale dichiarazione sul Foglio ufficiale svizzero di commercio
@@ -837,23 +837,26 @@ dichiarazione ai media elettronici. La pubblicazione deve essere trasmessa simul
 4 Qualora una società ometta una pubblicazione o effettui una pubblicazione erronea
 
 o incompleta, gli organi per la pubblicità possono pubblicare immediatamente le
-informazioni prescritte e imputare alla società i costi originati dalla misura sostitutiva. Possono rendere pubblici i motivi della misura sostitutiva. La società
-dev’esserne preventivamente informata.
 9
 10
+11
 
 12
 
 Introdotta dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6285).
-Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
-2012 (RU 2011 6285).
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal
+1° gen. 2012 (RU 2011 6285).
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal
+1° giu. 2012 (RU 2011 6285).
 
 Ordinanza FINMA sulle borse
 
-Art. 24
-
 954.193
+
+informazioni prescritte e imputare alla società i costi originati dalla misura sostitutiva. Possono rendere pubblici i motivi della misura sostitutiva. La società
+dev’esserne preventivamente informata.
+Art. 24
 
 Deroghe e agevolazioni
 (art. 20 cpv. 5 e 21 LBVM)
@@ -912,11 +915,6 @@ Procedura
 1 Le richieste di decisione preliminare (art. 20), nonché di deroga e di agevolazione
 
 (art. 24) devono essere corredate di un esposto dei fatti, di una domanda e di una
-motivazione. L’esposto dei fatti dev’essere documentato con i giustificativi adeguati
-e contenere tutte le indicazioni di cui all’articolo 21.
-2 L’organo per la pubblicità emana una raccomandazione a destinazione del richie-
-
-dente; la raccomandazione deve essere motivata e comunicata anche alla FINMA.
 
 13
 
@@ -924,6 +922,11 @@ dente; la raccomandazione deve essere motivata e comunicata anche alla FINMA.
 
 Borse e commercio di valori immobiliari
 
+motivazione. L’esposto dei fatti dev’essere documentato con i giustificativi adeguati
+e contenere tutte le indicazioni di cui all’articolo 21.
+2 L’organo per la pubblicità emana una raccomandazione a destinazione del richie-
+
+dente; la raccomandazione deve essere motivata e comunicata anche alla FINMA.
 3 L’organo per la pubblicità può indirizzare le sue raccomandazioni alla società.
 
 Sono fatti salvi interessi essenziali del richiedente, in particolare i segreti d’affari.
@@ -947,11 +950,11 @@ di borsa.
 6 Il richiedente deve motivare il rifiuto di una raccomandazione per scritto alla
 
 FINMA entro cinque giorni di borsa. Su richiesta, la FINMA può prorogare tale
-termine.11
+termine.12
 7 Nei casi di cui al capoverso 4, la FINMA apre immediatamente un procedimento e
 
 ne informa l’organo per la pubblicità e le parti. Nel contempo invita l’organo per la
-pubblicità a trasmetterle gli atti.12
+pubblicità a trasmetterle gli atti.13
 Art. 27
 
 Indagini
@@ -971,28 +974,29 @@ Disposizioni applicabili
 Oltre all’articolo 32 LBVM e alle disposizioni seguenti, l’offerta obbligatoria soggiace agli articoli 22–31, 33–33d e 52–54 LBVM nonché alle disposizioni
 d’esecuzione del Consiglio federale e della Commissione delle offerte pubbliche di
 acquisto.
+
+12
+13
+
+14
+
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal
+1° gen. 2012 (RU 2011 6285).
+Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6285).
+
+Ordinanza FINMA sulle borse
+
 Art. 29
+
+954.193
 
 Principio
 (art. 32 cpv. 1 e 6 LBVM)
 
 È soggetto all’obbligo di presentare un’offerta chiunque acquisti direttamente o
 indirettamente titoli di partecipazione superando in tal modo il limite legale o statutario conformemente all’articolo 32 capoverso 1 LBVM (limite).
-11
-12
-
-14
-
-Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
-2012 (RU 2011 6285).
-Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6285).
-
-Ordinanza FINMA sulle borse
-
 Art. 30
-
-954.193
 
 Acquisto indiretto
 (art. 32 cpv. 1 e 6 LBVM)
@@ -1040,15 +1044,16 @@ Se il precedente avente diritto ai titoli di partecipazione era soggetto, confor
 un’offerta relativa a tutti i titoli di partecipazione in caso di superamento del limite
 del 50 per cento dei diritti di voto, quest’obbligo è trasferito all’acquirente di una
 partecipazione compresa tra il 33⅓ e il 50 per cento dei diritti di voto, se
-l’acquirente è esonerato ai sensi dell’articolo 32 capoverso 3 LBVM dall’obbligo di
-presentare un’offerta.
 
 15
 
 954.193
-Art. 35
 
 Borse e commercio di valori immobiliari
+
+l’acquirente è esonerato ai sensi dell’articolo 32 capoverso 3 LBVM dall’obbligo di
+presentare un’offerta.
+Art. 35
 
 Ristabilimento dell’obbligo di presentare un’offerta
 (art. 32 cpv. 6 LBVM)
@@ -1099,14 +1104,18 @@ Deroghe di ordine generale
 
 1 L’obbligo di presentare un’offerta decade se:
 
-16
-
 a.
+
+16
 
 il limite è superato nell’ambito di un risanamento a seguito di una riduzione
 di capitale per compensare una perdita e del conseguente aumento di capitale;
 
+Ordinanza FINMA sulle borse
+
 b.
+
+954.193
 
 banche o commercianti di valori mobiliari, soli o sotto forma di sindacato,
 assumono a fermo, nell’ambito di un’emissione, titoli di partecipazione e si
@@ -1115,10 +1124,6 @@ supera il limite entro tre mesi a contare dal superamento, e che l’alienazione
 avvenga anche effettivamente entro questo termine. In casi motivati, la
 Commissione delle offerte pubbliche di acquisto può, su richiesta, prorogare
 il termine.
-
-Ordinanza FINMA sulle borse
-
-954.193
 
 2 La richiesta di deroga secondo il capoverso 1 deve essere dichiarata alla Commis-
 
@@ -1173,6 +1178,13 @@ Corso in borsa
 1 Il prezzo offerto per ogni categoria di titoli di partecipazione della società mirata
 
 deve corrispondere almeno al corso in borsa.
+
+17
+
+954.193
+
+Borse e commercio di valori immobiliari
+
 2 Il corso in borsa secondo l’articolo 32 capoverso 4 LBVM corrisponde al corso
 
 medio, calcolato in funzione della ponderazione dei volumi, delle transazioni in
@@ -1181,12 +1193,6 @@ borsa degli ultimi 60 giorni di borsa prima della pubblicazione dell’offerta, 
 
 dividendi o le transazioni di capitale, occorse durante questo periodo che influenzano considerevolmente il corso. Un organo di controllo (art. 25 LBVM) conferma in
 un rapporto l’adeguatezza delle rettifiche e indica le basi del calcolo.
-17
-
-954.193
-
-Borse e commercio di valori immobiliari
-
 4 Se i titoli di partecipazione quotati non sono liquidi prima della pubblicazione
 
 dell’offerta, rispettivamente dell’annuncio preliminare, un organo di controllo
@@ -1225,7 +1231,14 @@ Se l’acquisto anteriore è avvenuto indirettamente ai sensi dell’articolo 30
 prospetto dell’offerta la quota del prezzo pagato corrispondente all’acquisto dei titoli
 di partecipazione della società mirata; la valutazione di questa quota deve essere
 esaminata da un organo di controllo.
+
+18
+
+Ordinanza FINMA sulle borse
+
 Art. 43
+
+954.193
 
 Pagamento del prezzo offerto
 (art. 32 cpv. 4–6 LBVM)
@@ -1236,14 +1249,7 @@ liari.
 2 È ammesso il pagamento mediante permuta di valori mobiliari, purché sia offerta
 
 l’alternativa del pagamento in contanti.
-
-18
-
-Ordinanza FINMA sulle borse
-
 Art. 44
-
-954.193
 
 Valutazione dei valori mobiliari
 (art. 32 cpv. 4–6 LBVM)
@@ -1279,8 +1285,18 @@ Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza della CFB del 25 giugno 199713 sulle borse (OBVM-CFB) è abrogata.
+L’ordinanza della CFB del 25 giugno 199714 sulle borse (OBVM-CFB) è abrogata.
+
+14
+
+[RU 1997 2045, 2005 5671, 2007 2953 5759]
+
+19
+
+954.193
 Art. 48
+
+Borse e commercio di valori immobiliari
 
 Disposizioni transitorie
 
@@ -1288,19 +1304,8 @@ Disposizioni transitorie
 2 Le dichiarazioni relative a fatti che si verificano dopo l’entrata in vigore della
 
 presente ordinanza possono essere effettuate, facendone menzione all’atto della
-dichiarazione e della pubblicazione, entro il 30 giugno 2009 secondo il diritto anteriore (art. 9–23 OBVM-CFB14).
-13
-14
-
-[RU 1997 2045, 2005 5671, 2007 2953 5759]
-[RU 1997 2045, 2007 2953 5759]
-
-19
-
-954.193
-Art. 48a15
-
-Borse e commercio di valori immobiliari
+dichiarazione e della pubblicazione, entro il 30 giugno 2009 secondo il diritto anteriore (art. 9–23 OBVM-CFB15).
+Art. 48a16
 
 Disposizione transitoria della modifica del 23 novembre 2011
 
@@ -1314,8 +1319,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
 15
+16
 
 20
 
+[RU 1997 2045, 2007 2953 5759]
 Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6285).

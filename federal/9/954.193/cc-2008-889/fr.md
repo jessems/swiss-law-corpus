@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Ordonnance du 25 octobre 2008 de l'Autorité fédérale de surveillance des marchés financiers sur les bourses et le commerce des valeurs mobilières (Ordonnance de la FINMA sur les bourses, OBVM-FINMA)"
 short: "OBVM-FINMA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120101-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des valeurs mobilières
 954.193
 
 (Ordonnance de la FINMA sur les bourses, OBVM-FINMA)
-du 25 octobre 2008 (Etat le 1er janvier 2012)
+du 25 octobre 2008 (Etat le 1er juin 2012)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 15, al. 3, 20, al. 5, et 32, al. 2 et 6, de la loi du 24 mars 1995
@@ -852,6 +852,7 @@ Publication
 
 1 La société publie la déclaration prévue à l’art. 21 sur une plate-forme électronique
 publique exploitée par l’instance pour la publicité des participations compétente.
+Elle doit renvoyer à la publication précédente de la même personne tenue de déclarer.11
 2 Si l’instance pour la publicité des participations compétente n’exploite pas de
 
 plate-forme électronique publique, la société publie cette déclaration dans la Feuille
@@ -862,13 +863,10 @@ importants qui diffusent des informations boursières.
 tion de la déclaration aux médias électroniques est déterminant pour le respect du
 délai de l’art. 22, al. 2. La publication doit être transmise simultanément à l’instance
 pour la publicité des participations compétente.
-4 Dès lors qu’une société omet une publication ou procède à une publication erronée
 
-ou incomplète, les instances pour la publicité des participations peuvent publier
-immédiatement les informations prescrites et imputer à la société les frais résultant
-de cette mesure supplétive. Elles peuvent rendre publics les motifs de cette publication supplétive. La société doit avoir été informée au préalable.
 9
 10
+11
 
 12
 
@@ -876,12 +874,19 @@ Introduite par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis 
 1er janv. 2012 (RO 2011 6285).
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6285).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
+1er juin 2012 (RO 2011 6285).
 
 Ordonnance de la FINMA sur les bourses
 
-Art. 24
-
 954.193
+
+4 Dès lors qu’une société omet une publication ou procède à une publication erronée
+
+ou incomplète, les instances pour la publicité des participations peuvent publier
+immédiatement les informations prescrites et imputer à la société les frais résultant
+de cette mesure supplétive. Elles peuvent rendre publics les motifs de cette publication supplétive. La société doit avoir été informée au préalable.
+Art. 24
 
 Exemptions et allégements
 (art. 20, al. 5, et. 21 LBVM)
@@ -935,7 +940,12 @@ objectifs de la LBVM. Les recommandations doivent, en règle générale, être p
 FINMA et pour le traitement des demandes. Les tarifs sont soumis à la FINMA pour
 approbation.
 
+13
+
+954.193
 Art. 26
+
+Bourses et commerce des valeurs mobilières
 
 Procédure
 (art. 20, al. 5 et 6, et. 21 LBVM)
@@ -943,13 +953,6 @@ Procédure
 1 Les demandes de décision préalable (art. 20) et les demandes d’exemption ou
 
 d’allégement (art. 24) doivent contenir un exposé des faits et des conclusions et
-
-13
-
-954.193
-
-Bourses et commerce des valeurs mobilières
-
 doivent être motivées. L’exposé des faits doit s’appuyer sur des documents pertinents et contenir toutes les informations requises en vertu de l’art. 21.
 2 L’instance
 
@@ -981,10 +984,10 @@ de bourse.
 6 S’il rejette une recommandation, le requérant doit le motiver par écrit dans un délai
 
 de cinq jours de bourse auprès de la FINMA. Sur demande, celle-ci peut prolonger
-ce délai.11
+ce délai.12
 7 Dans les cas selon l’al. 4, la FINMA ouvre immédiatement une procédure et en
 
-informe l’instance pour la publicité des participations ainsi que les parties concernées. Parallèlement, elle demande à cette instance de lui remettre ses dossiers.12
+informe l’instance pour la publicité des participations ainsi que les parties concernées. Parallèlement, elle demande à cette instance de lui remettre ses dossiers.13
 Art. 27
 
 Enquêtes
@@ -993,23 +996,8 @@ Enquêtes
 La FINMA peut ordonner aux instances pour la publicité des participations ou aux
 sociétés d’audit de procéder à des enquêtes.
 
-Chapitre 4
-Section 1
-
-Obligation de présenter une offre
-Offre obligatoire
-
-Art. 28
-
-Dispositions applicables
-(art. 32, al. 6, LBVM)
-
-En sus de l’art. 32 LBVM et des dispositions ci-après, l’offre obligatoire est soumise
-aux art. 22 à 31, 33 à 33d et 52 à 54 LBVM ainsi qu’aux dispositions d’exécution du
-Conseil fédéral et de la Commission des offres publiques d’acquisition.
-
-11
 12
+13
 
 14
 
@@ -1020,9 +1008,21 @@ Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis l
 
 Ordonnance de la FINMA sur les bourses
 
-Art. 29
+Chapitre 4
+Section 1
+Art. 28
 
 954.193
+
+Obligation de présenter une offre
+Offre obligatoire
+Dispositions applicables
+(art. 32, al. 6, LBVM)
+
+En sus de l’art. 32 LBVM et des dispositions ci-après, l’offre obligatoire est soumise
+aux art. 22 à 31, 33 à 33d et 52 à 54 LBVM ainsi qu’aux dispositions d’exécution du
+Conseil fédéral et de la Commission des offres publiques d’acquisition.
+Art. 29
 
 Principe
 (art. 32, al. 1 et 6, LBVM)
@@ -1067,6 +1067,13 @@ Objet de l’offre obligatoire
 1 L’offre obligatoire doit porter sur toutes les catégories de titres de participation
 
 cotées de la société visée.
+
+15
+
+954.193
+
+Bourses et commerce des valeurs mobilières
+
 2 Elle doit également porter sur les titres de participation qui sont nouvellement
 
 créées par le biais d’instruments financiers, lorsque les droits de vote y relatifs sont
@@ -1082,12 +1089,7 @@ tous les titres de participation lors du dépassement du seuil de 50 % des droit
 vote, cette obligation passe à l’acquéreur d’une participation comprise entre 33⅓ et
 50 % des droits de vote dispensé de présenter une offre en vertu de l’art. 32, al. 3,
 LBVM.
-15
-
-954.193
 Art. 35
-
-Bourses et commerce des valeurs mobilières
 
 Rétablissement de l’obligation de présenter une offre
 (art. 32, al. 6, LBVM)
@@ -1129,18 +1131,20 @@ ment du seuil.
 
 de ce délai pour justes motifs.
 
+16
+
+Ordonnance de la FINMA sur les bourses
+
 Section 2
-
-Dérogations à l’obligation de présenter une offre
-
 Art. 38
 
+954.193
+
+Dérogations à l’obligation de présenter une offre
 Dérogations générales
 (art. 32, al. 2, 3 et 6, LBVM)
 
 1 Il n’y a pas d’obligation de présenter une offre dans les cas suivants:
-
-16
 
 a.
 
@@ -1154,10 +1158,6 @@ ferme des titres de participation lors d’une émission et s’engagent à reve
 le nombre de titres de participation dépassant le seuil dans les trois mois suivant son dépassement, si cette revente a effectivement lieu dans le délai; sur
 demande, la Commission des offres publiques d’acquisition peut prolonger
 le délai si les circonstances le justifient.
-
-Ordonnance de la FINMA sur les bourses
-
-954.193
 
 2 Quiconque fait valoir une dérogation au sens de l’al. 1 doit l’annoncer à la Com-
 
@@ -1198,10 +1198,18 @@ peut se voir imposer certaines obligations.
 de plus de 33⅓ et qui est dispensé de présenter une offre en vertu de l’art. 32, al. 3,
 LBVM.
 
+17
+
+954.193
+
+Bourses et commerce des valeurs mobilières
+
 Section 3
-Art. 40
 
 Calcul du prix de l’offre
+
+Art. 40
+
 Cours de bourse
 (art. 32, al. 4 à 6, LBVM)
 
@@ -1218,12 +1226,6 @@ rablement le cours, comme des paiements de dividende ou des transactions portant
 sur le capital, ne sont pas pris en compte dans le calcul. Dans son rapport, l’organe
 de contrôle (art. 25 LBVM) atteste du bien-fondé des corrections et expose les bases
 de calcul.
-17
-
-954.193
-
-Bourses et commerce des valeurs mobilières
-
 4 Si les titres de participation cotés ne sont pas liquides avant la publication de
 
 l’offre ou de l’annonce préalable, l’organe de contrôle (art. 25 LBVM) procède à
@@ -1257,7 +1259,14 @@ du montant correspondant à la valeur de ces prestations.
 
 aux titres de participation conformément à l’al. 3, atteste que la correction visée à
 l’al. 4 est équitable et expose les calculs.
+
+18
+
+Ordonnance de la FINMA sur les bourses
+
 Art. 42
+
+954.193
 
 Acquisition préalable indirecte
 (art. 32, al. 4 à 6, LBVM)
@@ -1281,14 +1290,7 @@ Evaluation des valeurs mobilières
 (art. 32, al. 4 à 6, LBVM)
 
 L’art. 40, al. 2 à 4, s’applique par analogie pour déterminer le prix des valeurs mobilières offertes en échange.
-
-18
-
-Ordonnance de la FINMA sur les bourses
-
 Art. 45
-
-954.193
 
 Dérogations
 (art. 32, al. 4 à 6, LBVM)
@@ -1311,6 +1313,12 @@ secret professionnel et le secret des affaires; elles n’utilisent les informat
 documents reçus que dans le cadre des tâches qui leur incombent en vertu de la
 LBVM.
 
+19
+
+954.193
+
+Bourses et commerce des valeurs mobilières
+
 Chapitre 6
 
 Dispositions finales
@@ -1319,7 +1327,7 @@ Art. 47
 
 Abrogation du droit en vigueur
 
-L’ordonnance de la CFB du 25 juin 1997 sur les bourses (OBVM-CFB)13 est abrogée.
+L’ordonnance de la CFB du 25 juin 1997 sur les bourses (OBVM-CFB)14 est abrogée.
 Art. 48
 
 Disposition transitoire
@@ -1327,21 +1335,9 @@ Disposition transitoire
 1 Les déclarations effectuées en vertu de l’ancien droit restent valables.
 2 Les faits survenus après l’entrée en vigueur de la présente ordonnance peuvent être
 
-déclarés conformément à l’ancien droit (art. 9 à 23 OBVM-CFB14) jusqu’au 30 juin
+déclarés conformément à l’ancien droit (art. 9 à 23 OBVM-CFB15) jusqu’au 30 juin
 2009, à condition de contenir une mention correspondante.
-
-13
-14
-
-[RO 1997 2045, 2005 5671, 2007 2953 5759]
-[RO 1997 2045, 2007 2953 5759]
-
-19
-
-954.193
-Art. 48a15
-
-Bourses et commerce des valeurs mobilières
+Art. 48a16
 
 Disposition transitoire de la modification du
 23 novembre 2011
@@ -1355,9 +1351,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
+14
 15
+16
 
 20
 
+[RO 1997 2045, 2005 5671, 2007 2953 5759]
+[RO 1997 2045, 2007 2953 5759]
 Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6285).
