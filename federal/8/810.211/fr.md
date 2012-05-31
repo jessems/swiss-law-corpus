@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20110901-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la transplantation d’organes, de tissus et de cellules
 d’origine humaine
 (Ordonnance sur la transplantation)
-du 16 mars 2007 (Etat le 1er septembre 2011)
+du 16 mars 2007 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 3, 14, al. 4, 15, 24, al. 2, 25, al. 4, 26,
@@ -581,7 +581,7 @@ modifiés
 1 Toute personne qui souhaite transplanter, dans le cadre d’un traitement standard,
 
 des organes, des tissus ou des cellules génétiquement modifiés, ou les remettre à des
-tiers, doit être titulaire d’une autorisation de l’OFSP. 7
+tiers, doit être titulaire d’une autorisation de l’OFSP.7
 2 L’autorisation est délivrée si:
 
 7
@@ -654,7 +654,7 @@ f.
 
 toute autre donnée que les centres de transplantation collectent à partir
 d’études ou de registres nationaux et internationaux ainsi que les évaluations
-y relatives. 8
+y relatives.8
 
 3 Le Département fédéral de l’intérieur peut:
 
@@ -1059,14 +1059,11 @@ a.
 
 le dossier visé à l’art. 29;
 
-b.
-
-les données concernant les risques pour l’être humain, les animaux et
+b.10 les données concernant les risques pour l’être humain, les animaux et
 l’environnement; ces données doivent aussi comprendre les résultats de
-l’évaluation des risques effectuée en application de l’ordonnance du 25 août
-1999 sur l’utilisation confinée10 ou menée dans le cadre d’une procédure
+l’évaluation des risques effectuée en application de l’ordonnance du 9 mai
+2012 sur l’utilisation confinée11 ou menée dans le cadre d’une procédure
 étrangère applicable à l’utilisation d’organismes en milieu confiné;
-
 c.
 
 l’évaluation des risques liés à la transplantation pour l’être humain, les animaux et l’environnement;
@@ -1107,6 +1104,7 @@ la donneuse ou au couple concerné et de leur consentement.
 standard, de tissus ou de cellules issus d’embryons ou de fœtus doit comprendre:
 
 10
+11
 
 a.
 
@@ -1118,6 +1116,8 @@ b.
 les documents et les formulaires rendant compte de l’information fournie à
 la donneuse ou au couple concerné et de leur consentement.
 
+Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée,
+en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 RS 814.912
 
 15
@@ -1359,9 +1359,9 @@ institutions étrangères et à des organisations internationales.
 3 Le traitement des données et les droits des personnes qui font l’objet d’un traite-
 
 ment de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des
-données11.
+données12.
 
-11
+12
 
 18
 
@@ -1379,7 +1379,7 @@ Les organes chargés de l’exécution de la législation prennent les mesures t
 et organisationnelles prévues par la législation sur la protection des données pour
 empêcher que des données personnelles ne soient perdues, traitées ou consultées
 sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale
-sur la protection des données12.
+sur la protection des données13.
 
 Section 3
 
@@ -1391,18 +1391,20 @@ Tenue du registre des cellules souches
 
 1 La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplan-
 
-tation est confiée à la Fondation suisse Cellules souches du sang (fondation).
-2 A cet effet, l’OFSP conclut avec la fondation un accord qui règle notamment la
+tation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)14.
+2 A cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment
 
-rémunération, par la Confédération, des tâches déléguées.
+la rémunération, par la Confédération, des tâches déléguées.
 Art. 51
 
 Tâches
 
-1 La fondation traite toutes les demandes de recherche de cellules souches hémato-
+1 Transfusion
 
-poïétiques histocompatibles avec un patient donné qui émanent de la Suisse ou de
-l’étranger.
+CRS traite toutes les demandes de recherche de cellules souches
+hématopoïétiques histocompatibles avec un patient donné qui émanent de la Suisse
+ou de l’étranger.
+
 2 Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules
 
 souches hématopoïétiques et assure le suivi de l’état de santé du donneur.
@@ -1415,10 +1417,11 @@ Obligation de communiquer des données
 
 1 Quiconque traite les données nécessaires à l’établissement de la compatibilité des
 
-tissus doit communiquer ces données à la fondation.
+tissus doit communiquer ces données à Transfusion CRS.
 2 La communication se fait sous une forme pseudonymisée et comprend notamment:
 
-12
+13
+14
 
 a.
 
@@ -1441,6 +1444,9 @@ e.
 les caractéristiques tissulaires.
 
 RS 235.11
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
 
 19
 
@@ -1464,7 +1470,7 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants13 est abrogée.
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants15 est abrogée.
 Art. 55
 
 Modification du droit en vigueur
@@ -1478,10 +1484,10 @@ Dispositions transitoires
 
 cés avant l’entrée en vigueur de la présente ordonnance peuvent être poursuivis
 jusqu’à la prochaine modification essentielle apportée au protocole ou jusqu’à
-l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants14.
-2 …15
+l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants16.
+2 …17
 
-Art. 56a16
+Art. 56a18
 
 Dispositions transitoires relative à la modification
 du 10 septembre 2008
@@ -1495,10 +1501,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-13
-14
 15
 16
+17
+18
 
 20
 
@@ -1511,7 +1517,7 @@ Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2
 Ordonnance sur la transplantation
 
 810.211
-Annexe 117
+Annexe 119
 (art. 7, 27, 29, al. 1, let. a, et 51, al. 3)
 
 Directives
@@ -1520,36 +1526,37 @@ Directives
 Ch. II, chap. 1 et 2, et ch. III, chap. A à C, des directives médico-éthiques de
 l’Académie suisse des sciences médicales relatives au diagnostic de la mort
 dans le contexte de la transplantation d’organes, dans leur version du
-24 mai 201118.
+24 mai 201120.
 
 2.
 
 Directives des bonnes pratiques cliniques de la Conférence internationale sur
-l’harmonisation (Directives ICH), dans leur version du 10 juin 199619.
+l’harmonisation (Directives ICH), dans leur version du 10 juin 199621.
 
 3.
 
-Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200820.
-
-17
-
-Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010 (RO 2010 373) et le ch. I de
-l’O du DFI du 15 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3797).
-Le texte des directives peut être consulté gratuitement auprès de l’Office fédéral de la
-santé publique, division Biomédecine, 3003 Berne. Il peut être obtenu auprès de
-l’Académie suisse des sciences médicales, Petersplatz 13, 4051 Bâle; il peut également
-être téléchargé à l’adresse Internet www.samw.ch > Ethique > Directives.
-Le texte de ces directives peut être commandé contre paiement ou consulté gratuitement
-auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il peut
-également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
-Le texte de ces lignes directrices peut être commandé contre paiement ou consulté gratuitement auprès de l’Office fédéral de le santé publique, division Biomédecine, 3003 Berne;
-il peut également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
-
-18
+Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200822.
 
 19
 
+Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010 (RO 2010 373) et le ch. I de
+l’O du DFI du 15 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3797).
+Ce texte peut être consulté gratuitement auprès de l’Office fédéral de la santé publique,
+division Biomédecine, 3003 Berne. Il peut être obtenu auprès de l’Académie suisse des
+sciences médicales, Petersplatz 13, 4051 Bâle ou téléchargé à l’adresse Internet
+www.samw.ch > Ethique > Directives.
+Ce texte peut être commandé contre paiement, consulté gratuitement auprès de l’Office
+fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse
+Internet www.bag.admin.ch/transplantation/.
+Ce texte peut être commandé contre paiement, consulté gratuitement auprès de l’Office
+fédéral de le santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse
+Internet www.bag.admin.ch/transplantation/.
+
 20
+
+21
+
+22
 
 21
 
@@ -1557,17 +1564,17 @@ il peut également être téléchargé à l’adresse Internet www.bag.admin.ch/
 
 Médecine et dignité humaine
 
-Annexe 221
+Annexe 223
 (art. 13, 14, al. 1 et 2, 16, let. d, 17, let. b, 18, let. b, et 34, let. b)
 
 Règles internationales concernant la sécurité et l’assurance
 qualité applicables à l’utilisation d’organes, de tissus et
 de cellules
 Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules du
-Conseil de l’Europe, dans sa version de 200922, est applicable de la façon suivante:
+Conseil de l’Europe, dans sa version de 200924, est applicable de la façon suivante:
 
-21
-22
+23
+24
 
 22
 
@@ -1593,53 +1600,49 @@ Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et c
 
 Ordonnance sur la transplantation
 
-Annexe 323
+Annexe 325
 (art. 14, al. 2)
 
 Règles internationales de Bonnes pratiques de fabrication
 Les dispositions applicables au titre des règles de Bonnes pratiques de fabrication
 (BPF) sont les suivantes:
 
-23
-24
-
 25
-
 26
+
+27
+
+28
 
 1.
 
 Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les
 principes et lignes directrices de bonnes pratiques de fabrication concernant
 les médicaments à usage humain et les médicaments expérimentaux à usage
-humain24;
+humain26;
 
 2.
 
-Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)25.
+Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)27.
 
 3.
 
 Principes et lignes directrices de bonnes pratiques de fabrication établies en
 vertu de la Convention du 8 octobre 1970 pour la reconnaissance mutuelle
-des inspections concernant la fabrication des produits pharmaceutiques26,
+des inspections concernant la fabrication des produits pharmaceutiques28,
 dans leur version de janvier 2009.
 
 Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
 l'O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
-JO L 262 du 14.10.2003, p. 22. Le texte de cette directive peut être commandé contre
-paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique,
-division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet
-www.bag.admin.ch/transplantation/.
+JO L 262 du 14.10.2003, p. 22. Ce texte directive peut être commandé contre paiement,
+consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
 Le texte du guide «Rules Governing Medicinal Products in the European Union,
 Volume 4: Medicinal Products for Human and Veterinary Use – Good Manufacturing
-Practices (2009)» peut être commandé contre paiement ou consulté gratuitement auprès
-de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il peut
-également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
-RS 0.812.101. Le texte de ces principes et lignes directrices peut être commandé contre
-paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique,
-division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet
-www.bag.admin.ch/transplantation.
+Practices (2009)» peut être commandé contre paiement, consulté gratuitement auprès de
+l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à
+l’adresse Internet www.bag.admin.ch/transplantation/.
+RS 0.812.101. Ce texte peut être commandé contre paiement, consulté gratuitement
+auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation.
 
 23
 
@@ -1647,7 +1650,7 @@ www.bag.admin.ch/transplantation.
 
 Médecine et dignité humaine
 
-Annexe 427
+Annexe 429
 (art. 14, al. 3)
 
 Règles internationales concernant l’utilisation de cellules souches
@@ -1655,40 +1658,40 @@ hématopoïétiques
 Les dispositions applicables à l’utilisation de cellules souches hématopoïétiques sont
 les suivantes:
 
-27
-28
-
 29
+30
+
+31
 
 24
 
 1.
 
 Normes internationales régissant le prélèvement, la préparation et la transplantation de cellules souches hématopoïétiques, quatrième édition, dans
-leur version d’octobre 200828.
+leur version d’octobre 200830.
 
 2.
 
 Normes internationales régissant le prélèvement, la préparation, la soumission à des tests, le stockage, la sélection et la remise du sang de cordon
-ombilical, dans leur version de décembre 200829.
+ombilical, dans leur version de décembre 200831.
 
 Nouvelle teneur selon le ch. I al. 2 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
 1er fév. 2010 (RO 2010 373).
 Le texte intitulé «FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» peut être commandé contre paiement ou
+Collection, Processing, and Administration» peut être commandé contre paiement,
 consulté gratuitement auprès de l’Office fédéral de la santé publique, division
-Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet
+Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet
 www.bag.admin.ch/transplantation/.
 Le texte intitulé «NetCord FACT International Standards for Cord Blood Collection,
 Processing, Testing, Banking, Selection, and Release» peut être commandé contre
-paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique,
-division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet
+paiement, consulté gratuitement auprès de l’Office fédéral de la santé publique, division
+Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet
 www.bag.admin.ch/transplantation/.
 
 Ordonnance sur la transplantation
 
 810.211
-Annexe 530
+Annexe 532
 (art. 14, al. 3, et 23, al. 2)
 
 Evaluation de l’aptitude au don, exclusion du don,
@@ -1727,7 +1730,7 @@ cinq ans;
 2. les personnes atteintes par une affection maligne pour les dons de
 cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
 
-30
+32
 
 Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
 l'O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
@@ -2028,12 +2031,11 @@ Annexe 7
 (art. 55)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…31
+…33
 
-31
+33
 
-Les modifications peuvent être consultées au RO 2007 1961
+Les mod. peuvent être consultées au RO 2007 1961
 
 31
 
