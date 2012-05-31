@@ -1,0 +1,200 @@
+---
+jurisdiction: "FR"
+number: "433.16"
+title: "Verordnung über die Entschädigungen an die Mitglieder der Prüfungskommissionen der Pädagogischen Hochschule Freiburg"
+lang: "fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/220248/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6608"
+format: "pdf"
+---
+
+433.16
+Ordonnance concernant les indemnités dues aux membres
+des jurys d'examens de la Haute Ecole pédagogique
+fribourgeoise
+du 23.04.2012 (version entrée en vigueur le 01.06.2012)
+
+Le Conseil d'Etat du canton de Fribourg 1)
+Vu la loi du 4 octobre 1999 sur la Haute Ecole pédagogique;
+Considérant:
+La taxe prélevée par la Haute Ecole pédagogique fribourgeoise (ci-après:
+HEP FR) pour les examens finals est supprimée au profit d'une taxe d'examens par semestre. Celle-ci sera perçue auprès des étudiants et étudiantes immatriculés à la HEP FR et auprès des étudiants et étudiantes en formation
+DAES 1 immatriculés à l'Université de Fribourg et suivant certains éléments
+de formation à la HEP FR. Cette taxe d'examens par semestre est destinée à
+couvrir en partie le montant des indemnités versées aux membres des différents jurys.
+La base légale précédente, qui comprenait les taxes d'examens et les indemnités, est dès lors scindée en deux nouvelles ordonnances.
+Les montants des indemnités sont adaptés au volume de travail et au renchérissement des coûts.
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
+
+Arrête:
+Art. 1
+1
+Reçoivent une indemnité pour les examens les examinateurs ou examinatrices et les experts ou expertes.
+2
+Les membres du corps professoral de la HEP FR exerçant un rôle d'expert
+ou d'experte à un examen reçoivent l'indemnité uniquement lorsque cette
+tâche n'est pas inscrite dans leur feuille de charges (ci-après: FDC) annuelle.
+
+1)
+
+Acte classé sous 412.2.16 jusqu'au 31.12.2015.
+
+1
+
+433.16
+
+Haute Ecole pédagogique, indemnités des jurys d'examens – O
+
+Les indemnités sont forfaitaires et comprennent l'ensemble des tâches inhérentes à la session d'examens: préparation, évaluation des travaux, séances,
+surveillance et travaux administratifs.
+3
+
+Art. 2
+1
+Par personne candidate aux examens intermédiaires, le montant de l'indemnité est calculé comme il suit:
+Examinateur ou examinatrice 2)
+
+Expert ou experte
+
+Examen oral
+
+–
+
+Fr. 20
+
+Examen écrit
+
+–
+
+Fr. 20
+
+Lorsque l'examen est organisé pour certifier un groupe de trois étudiants ou
+étudiantes au minimum, une indemnité de 200 francs par demi-jour d'examen
+est versée à l'examinateur ou à l'examinatrice et/ou à l'expert ou à l'experte.
+2
+
+Art. 3
+1
+Par personne candidate aux examens finals, le montant de l'indemnité est
+calculé comme il suit:
+Examinateur ou examinatrice
+
+Expert ou experte
+
+Examen oral
+
+Fr. 40
+
+Fr. 30
+
+Examen écrit
+
+Fr. 40
+
+Fr. 30
+
+3)
+
+Fr. 120
+
+Travail de diplôme (y c. soutenance) – 4)
+
+Fr. 150
+
+Examen pratique
+
+2)
+
+3)
+
+4)
+
+–
+
+Note d'auteur: Ces tâches sont comprises dans la FDC des membres du corps professoral de la
+HEP FR qui enseignent les disciplines concernées ou font l'objet d'un mandat spécifique inscrit dans leur FDC. Si tel n'est pas le cas, une indemnité de 20 francs par examen écrit est ver sée.
+Note d'auteur: Ces tâches sont en règle générale comprises dans la FDC des membres du
+corps professoral de la HEP FR qui assument les rôles de mentor ou de tuteur ou tutrice. Si
+elles ne le sont pas, une indemnité de 120 francs pour un examen pratique et de 150 francs
+pour un travail de diplôme est versée.
+Note d'auteur: Ces tâches sont en règle générale comprises dans la FDC des membres du
+corps professoral de la HEP FR qui assument les rôles de mentor ou de tuteur ou tutrice. Si
+elles ne le sont pas, une indemnité de 120 francs pour un examen pratique et de 150 francs
+pour un travail de diplôme est versée.
+
+2
+
+Haute Ecole pédagogique, indemnités des jurys d'examens – O
+
+433.16
+
+Art. 4
+1
+Les experts ou expertes qui ne sont pas membres du corps professoral de la
+HEP FR ont droit aux indemnités kilométriques et aux indemnités de repas
+fixées par le barème officiel de l'Etat, applicable à son personnel. Ces indemnités ne leur sont dues que s'ils ne sont pas domiciliés à Fribourg ou, pour les
+examens pratiques, s'ils ne sont pas domiciliés dans la commune où se trouve
+l'école dans laquelle a lieu l'examen.
+2
+Les membres du corps professoral de la HEP FR ont droit, pour les examens
+pratiques, aux indemnités kilométriques et aux indemnités de repas fixées par
+le barème officiel de l'Etat, applicable à son personnel. Ces indemnités ne
+leur sont dues que s'ils ne sont pas domiciliés dans la commune où se trouve
+l'école dans laquelle a lieu l'examen pratique.
+Art. 5
+1
+L'ordonnance du 24 mai 2005 concernant les taxes d'examens finals et les
+indemnités pour la formation initiale à la Haute Ecole pédagogique (RSF
+412.2.16) est abrogée.
+Art. 6
+1
+La présente ordonnance entre en vigueur le 1er juin 2012.
+
+3
+
+433.16
+
+Haute Ecole pédagogique, indemnités des jurys d'examens – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+23.04.2012
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.06.2012
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.06.2012
+
+Source (ROF depuis 2002)
+
+2012_037
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+23.04.2012
+
+4
+
+2012_037
