@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2010-01-21"
-source: "https://www.lexfind.ch/tolv/178935/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/178936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 6 décembre 2006
 (Entrée en vigueur : 1 er janvier 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Champ d'application, période de référence et définitions
@@ -28,7 +28,7 @@ Art. 1 Champ d'application
 En application de l'article 2, alinéa 2, de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005 (ci-après : la loi), sont exclues du champ
 d'application de la loi :
 a) les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité;
-b) les différentes prestations d'encouragement à la formation et aux études.
+b) les différentes prestations d'encouragement à la formation et aux études, à l'exception de celles relevant de la loi sur les bourses et prêts d'études, du 17 décembre 2009. (5)
 Art. 2 (1) Période de référence pour les prestations catégorielles et les prestations tarifaires
 Pour les prestations catégorielles et les prestations tarifaires définies à l'article 12, lettres a et c, de la loi, le revenu déterminant est établi sur la base de la situation économique et
 personnelle du requérant deux ans avant l'année d'ouverture du droit à la prestation.
@@ -47,6 +47,15 @@ a) 0,91 :
 1° pour les subsides de l'assurance-maladie,
 2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires;
 b) 1,09 pour les prestations tarifaires.
+Art. 4A (5) Période de référence et calcul du revenu déterminant pour les prestations relevant de la loi sur les bourses et prêts d'études
+1 Pour les prestations octroyées selon la loi sur les bourses et prêts d'études, du 17 décembre 2009, le revenu déterminant est, en dérogation à l'article 2, le revenu fiscal brut résultant
+du dernier avis de taxation de l'administration fiscale cantonale ou le salaire brut le plus récent.
+2 Le revenu déterminant est établi comme suit :
+a) pour les personnes soumises à l’impôt au barème ordinaire, il est calculé sur la base du revenu brut fiscal résultant du dernier avis de taxation de l'administration fiscale
+cantonale, multiplié par le coefficient 0,96, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi;
+b) pour les personnes imposées à la source, il est calculé sur la base du produit brut de l'activité lucrative ou du salaire brut le plus récent, multiplié par le coefficient 0,94,
+augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi;
+c) pour toutes les autres situations, il est calculé conformément à la lettre b.
 Art. 5 Période de référence pour le calcul du revenu déterminant pour les prestations de comblement
 1 Pour les prestations de comblement définies à l'article 12, lettre b, de la loi, le revenu déterminant est établi sur la base du revenu actuel.
 2 Lorsqu'un bénéficiaire de prestations de comblement demande des prestations tarifaires, il peut demander que son droit à ces prestations soit établi sur la base de son revenu actuel.
@@ -77,28 +86,21 @@ Entrée en vigueur
 
 01.01.2007
 
-1. n. : 2A; n.t. : 2, 3, 4
-
 17.12.2007
+01.12.2008
+28.10.2009
+13.01.2010
+23.05.2012
 
 01.01.2008
-
-2. n.t. : 3/a, 4/a
-
-01.12.2008
-
 01.01.2009
-
-3. n.t. : 3, 4
-
-28.10.2009
-
 01.01.2010
-
-4. n.t. : 6
-
-13.01.2010
-
 21.01.2010
+01.06.2012
 
 Modifications :
+1. n. : 2A; n.t. : 2, 3, 4
+2. n.t. : 3/a, 4/a
+3. n.t. : 3, 4
+4. n.t. : 6
+5. n. : 4A; n.t. : 1/b
