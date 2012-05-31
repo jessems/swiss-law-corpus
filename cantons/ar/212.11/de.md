@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.11"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/212.11/versions/593/show_as_json"
+version: "2012-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/212.11/versions/728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Zivilstandswesen
 
-vom 20.05.2003 (Stand 01.01.2011)
+vom 20.05.2003 (Stand 01.06.2012)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -77,19 +77,15 @@ verordnet:
 
 <sup>1</sup> Die Einsichtnahme in die Zivilstandsregister im Sinne von Art. 92b Abs. 4 ZStV erfolgt im Staatsarchiv.
 
-###### Art. 8 Veröffentlichung von Zivilstandsereignissen
-
-<sup>1</sup> Die Gemeinden veröffentlichen die ihre Einwohnerinnen und Einwohner betreffenden Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften in den amtlichen Publikationsorganen. \*
-
-<sup>2</sup> Die Datenschutzbestimmungen des Bundes[^8] bleiben vorbehalten.
+###### Art. 8 \* …
 
 ###### Art. 8a \* Beurkundungen betreffend den Personenstand
 
-<sup>1</sup> Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet[^9].
+<sup>1</sup> Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet[^8].
 
-<sup>2</sup> Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt am Sitz des Gerichtes beurkundet[^10].
+<sup>2</sup> Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt am Sitz des Gerichtes beurkundet[^9].
 
-<sup>3</sup> Namensänderungen, Adoptionen, die Entmündigung und ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes[^11] werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet.
+<sup>3</sup> Namensänderungen, Adoptionen, die Entmündigung und ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes[^10] werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet.
 
 <sup>4</sup> Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die Entscheide an das für die Beurkundung zuständige Zivilstandsamt gemäss den Absätzen 1 bis 3. Vorbehalten bleiben Änderungen hinsichtlich der Mitteilungsempfänger, wenn für die Zuständigkeit der Beurkundung das Sonderzivilstandsamt bestimmt wird.
 
@@ -99,7 +95,7 @@ verordnet:
 
 <sup>1</sup> Wer beim Tod einer unbekannten Person zugegen war oder die Leiche einer solchen findet, hat die Kantonspolizei ohne Verzug zu benachrichtigen.
 
-<sup>2</sup> Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt schriftlich die Anzeige[^12].
+<sup>2</sup> Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt schriftlich die Anzeige[^11].
 
 ###### Art. 10 Anzeige eines Todesfalls bei der Wohngemeinde
 
@@ -107,19 +103,19 @@ verordnet:
 
 <sup>2</sup> Mit der Erstattung der Anzeige sind die ärztliche Todesbescheinigung sowie die für die Beurkundung des Todes erforderlichen Dokumente zu übergeben.
 
-<sup>3</sup> Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen[^13]. Die Dokumente gemäss Abs. 2 sind beizulegen.
+<sup>3</sup> Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen[^12]. Die Dokumente gemäss Abs. 2 sind beizulegen.
 
 ###### Art. 11 Bestattungswesen
 
 <sup>1</sup> Die Zivilstandsämter haben jede Anzeige eines Todesfalls oder Leichenfundes zuhanden der für die Bestattung oder die Ausstellung eines Leichenpasses zuständigen Behörde zu bescheinigen.
 
-<sup>2</sup> Das Departement Gesundheit erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist[^14].
+<sup>2</sup> Das Departement Gesundheit erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist[^13].
 
-<sup>3</sup> Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige[^15].
+<sup>3</sup> Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige[^14].
 
 ###### Art. 12 Findelkind
 
-<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen[^16]. Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres und Kultur.
+<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen[^15]. Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres und Kultur.
 
 <sup>2</sup> Fehlen Anhaltspunkte über die Abstammung des Kindes, so überweist das Departement Inneres und Kultur die Akten an die Vormundschaftsbehörde des Auffindungsortes, welche dem Kind einen Familien- und Vornamen gibt, die Bevormundung anordnet und dem Zivilstandsamt schriftliche Anzeige erstattet.
 
@@ -139,11 +135,11 @@ verordnet:
 
 ###### Art. 15 Übergangsbestimmung
 
-<sup>1</sup> Die Verzeichnisse über die von auswärts eingegangenen Geburts-, Todes- und Ehescheine (B-Register) gemäss Art. 12 der Verordnung vom 7. Dezember 1987 über das Zivilstandswesen[^17] werden noch bis zum 31. Dezember 2004 geführt.
+<sup>1</sup> Die Verzeichnisse über die von auswärts eingegangenen Geburts-, Todes- und Ehescheine (B-Register) gemäss Art. 12 der Verordnung vom 7. Dezember 1987 über das Zivilstandswesen[^16] werden noch bis zum 31. Dezember 2004 geführt.
 
 ###### Art. 16 Aufhebung bisherigen Rechts; Inkrafttreten
 
-<sup>1</sup> Die Verordnung über das Zivilstandswesen[^18] wird aufgehoben.
+<sup>1</sup> Die Verordnung über das Zivilstandswesen[^17] wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Juli 2003 in Kraft. Sie bedarf der Genehmigung des Bundes.
 
@@ -184,6 +180,7 @@ Lf. Nr. / Abl. 836
 | 14.12.2010 | 01.01.2011 | Art. 13 Abs. 1 | geändert | 1183 / 2010, S. 1550 |
 | 14.12.2010 | 01.01.2011 | Art. 14 Abs. 1 | geändert | 1183 / 2010, S. 1550 |
 | 14.12.2010 | 01.01.2011 | Art. 14a | aufgehoben | 1183 / 2010, S. 1550 |
+| 30.05.2012 | 01.06.2012 | Art. 8 | aufgehoben | 1221 / 2012, S. 652 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -211,6 +208,7 @@ Lf. Nr. / Abl. 836
 | Art. 6 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 1183 / 2010, S. 1550 |
 | Art. 7 | 30.11.2004 | 01.01.2005 | aufgehoben | 892 / 2004, S. 1064 |
 | Art. 7a | 14.12.2010 | 01.01.2011 | eingefügt | 1183 / 2010, S. 1550 |
+| Art. 8 | 30.05.2012 | 01.06.2012 | aufgehoben | 1221 / 2012, S. 652 |
 | Art. 8 Abs. 1 | 21.11.2006 | 01.01.2007 | geändert | 968 / 2006, S. 1044 |
 | Art. 8a | 30.11.2004 | 01.01.2005 | eingefügt | 892 / 2004, S. 1064 |
 | Art. 9 | 30.11.2004 | 01.01.2005 | aufgehoben | 892 / 2004, S. 1064 |
@@ -228,14 +226,13 @@ Lf. Nr. / Abl. 836
 [^5]: Art. 45 Abs. 1 ZGB
 [^6]: Art. 45a ZGB und Art. 77 ZStV
 [^7]: Art. 15a Abs. 2 und Art. 16 Abs. 6 ZStV
-[^8]: Art. 30b Abs. 2 ZStV
-[^9]: Art. 23 Abs. 3 ZStV
-[^10]: Art. 22 Abs. 4 ZStV
-[^11]: Art. 260 Abs. 3 ZGB
-[^12]: Art. 34 ZStV
-[^13]: Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
-[^14]: Art. 86 Abs. 2 ZStV
-[^15]: bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
-[^16]: Art. 2 Ziff. 1 EG zum ZGB
-[^17]: lf. Nr. 259
-[^18]: bGS 212.11 (lf. Nr. 259)
+[^8]: Art. 23 Abs. 3 ZStV
+[^9]: Art. 22 Abs. 4 ZStV
+[^10]: Art. 260 Abs. 3 ZGB
+[^11]: Art. 34 ZStV
+[^12]: Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
+[^13]: Art. 86 Abs. 2 ZStV
+[^14]: bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
+[^15]: Art. 2 Ziff. 1 EG zum ZGB
+[^16]: lf. Nr. 259
+[^17]: bGS 212.11 (lf. Nr. 259)
