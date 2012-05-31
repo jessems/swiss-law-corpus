@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Ordonnance du 1<sup>er</sup> juillet 1998 sur les atteintes portées aux sols (OSol)"
 short: "Osol"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20080701-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les atteintes portées aux sols
 814.12
 
 (OSol)
-du 1er juillet 1998 (Etat le 1er juillet 2008)
+du 1er juillet 1998 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 33, al. 2, 35, al. 1, et 39, al. 1, de la loi fédérale du 7 octobre 19831
@@ -89,7 +89,8 @@ Protection de l’équilibre écologique
 
 3 On entend par atteintes biologiques aux sols les atteintes portées aux sols par des
 
-organismes, en particulier par des organismes génétiquement modifiés ou pathogènes.
+organismes, en particulier par des organismes génétiquement modifiés, pathogènes
+ou exotiques.2
 4 On entend par atteintes physiques aux sols les atteintes à la structure, à la succes-
 
 sion des couches pédologiques ou à l’épaisseur des sols résultant d’interventions
@@ -107,7 +108,7 @@ Art. 3
 
 Observation par la Confédération des atteintes portées aux sols
 
-1 L’Office fédéral de l’environnement (OFEV)2 gère en collaboration avec l’Office
+1 L’Office fédéral de l’environnement (OFEV)3 gère en collaboration avec l’Office
 
 fédéral de l’agriculture (OFAG) un réseau national de référence pour l’observation
 des atteintes portées aux sols (NABO).
@@ -139,12 +140,14 @@ si la fertilité du sol est assurée à long terme sur la base des critères én
 l’art. 2, al. 1.
 
 2
+3
 
 2
 
+Nouvelle teneur selon le ch. 9 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 
 Atteintes portées au sol
 
@@ -278,7 +281,7 @@ Section 6
 
 Dispositions finales
 
-Art. 133
+Art. 134
 
 Exécution
 
@@ -293,28 +296,30 @@ légales sur l’obligation de garder le secret sont réservées.
 
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation4.5
+l’ordonnance du 21 mai 2008 sur la géoinformation5.6
 Art. 14
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 9 juin 19866 sur les polluants du sol est abrogée.
+L’ordonnance du 9 juin 19867 sur les polluants du sol est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1998.
 
-3
 4
+
 5
 6
+7
 
 Nouvelle teneur selon le ch. II 11 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+coordination et la simplification des procédures de décision, en vigueur depuis le
+1er mars 2000 (RO 2000 703).
 RS 510.620
 Introduit par le ch. 6 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juillet 2008 (RS 510.620).
+en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
 [RO 1986 1147, 1996 2243 ch. I 26]
 
 5
@@ -386,8 +391,7 @@ Cultures fourragères
 Risque par ingestion1
 
 Teneurs
-(mg/kg de matière sèche jusqu’à 15 % de matière organique et
-mg/dm3 au-dessus de 15 % de matière organique)
+(mg/kg de matière sèche jusqu’à 15 % de matière organique et mg/dm3 au-dessus de 15 % de matière organique)
 Plomb (Pb)
 
 Cadmium (Cd)
@@ -538,11 +542,11 @@ teneur fixée.
 
 teneur totale ou soluble en polluant d’un échantillon composé représentatif de la profondeur de prélèvement prescrite au ch. 1 dépasse la teneur fixée.
 3 Dans les cas motivés, d’autres profondeurs de prélèvement peuvent être prescrites.
-4 Les échantillons de sol seront séchés à l’air à une température de 40°C jusqu’à
+4 Les échantillons de sol seront séchés à l’air à une température de 40C jusqu’à
 
 poids constant. Ils seront tamisés à 2 mm de diamètre. Pour transformer les résultats
 d’analyse en mg/kg de matière sèche (MS), des sous-échantillons représentatifs
-seront séchés à 105°C jusqu’à poids constant.
+seront séchés à 105C jusqu’à poids constant.
 5 Les teneurs totales et solubles sont mesurées après extraction selon les procédures
 
 suivantes:
@@ -667,8 +671,8 @@ Profondeur de
 PAH1
 prélèvement
 (en mg/kg de matière sèche de sol pour les sols
-(cm)
 jusqu’à 15 % de matière organique et en mg/dm3
+(cm)
 pour les sols au-dessus de 15 % de matière organique)
 
 Valeurs
@@ -732,10 +736,10 @@ Valeurs
 
 Profondeur de
 PCB1
-(en mg/kg de matière sèche de sol pour les sols
 prélèvement
-jusqu’à 15 % de matière organique et en mg/dm3
+(en mg/kg de matière sèche de sol pour les sols
 (cm)
+jusqu’à 15 % de matière organique et en mg/dm3
 pour les sols au-dessus de 15 % de matière organique)
 
 Seuils d’investigation
@@ -805,7 +809,7 @@ Protection de l’équilibre écologique
 Annexe 3
 (art. 5, al. 1, et 6, al. 2)
 
-Valeurs indicatives pour l’érosion sur les terres assolées7
+Valeurs indicatives pour l’érosion sur les terres assolées8
 1
 
 Valeurs indicatives
@@ -843,7 +847,7 @@ informations couvrant au moins les cinq dernières années. Ce faisant, on tiend
 compte de la fréquence d’apparition des rigoles et des ravines, de leur nombre et de
 leur profondeur.
 
-7
+8
 
 12
 

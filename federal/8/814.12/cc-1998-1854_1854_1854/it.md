@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Ordinanza del 1° luglio 1998 contro il deterioramento del suolo (O suolo)"
 short: "O suolo"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20080701-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro il deterioramento del suolo
 814.12
 
 (O suolo)
-del 1° luglio 1998 (Stato 1° luglio 2008)
+del 1° luglio 1998 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 33 capoverso 2, 35 capoverso 1 e 39 capoverso 1 della legge del
@@ -88,7 +88,7 @@ Protezione dell’ambiente
 
 3 È considerato deterioramento biologico del suolo il deterioramento derivante in
 
-particolare da organismi geneticamente modificati o patogeni.
+particolare da organismi geneticamente modificati, patogeni o alloctoni.2
 4 Sono considerate deterioramento fisico del suolo le modificazioni della struttura,
 
 della conformazione o dello spessore del suolo derivanti da interventi dell’uomo.
@@ -104,7 +104,7 @@ Art. 3
 
 Osservazione da parte della Confederazione
 
-1 L’Ufficio federale dell’ambiente (UFAM)2 gestisce in collaborazione con l’Ufficio
+1 L’Ufficio federale dell’ambiente (UFAM)3 gestisce in collaborazione con l’Ufficio
 
 federale dell’agricoltura (UFAG) una rete nazionale di osservazione del deterioramento del suolo (NABO).
 2 L’UFAM informa i Cantoni sui risultati dell’osservazione e li pubblica.
@@ -136,12 +136,15 @@ che figurano nell’articolo 2 capoverso 1, se la fertilità del suolo è garant
 termine.
 
 2
+3
 
 2
 
+Nuovo testo giusta il n. 9 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
+Di detta mod. è tenuto conto in tutto il presente testo.
 
 Deterioramento del suolo
 
@@ -261,7 +264,7 @@ Deterioramento del suolo
 814.12
 
 Sezione 6: Disposizioni finali
-Art. 133
+Art. 134
 
 Esecuzione
 
@@ -276,28 +279,30 @@ sull’obbligo di tutela del segreto.
 3 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per
 
 i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-20084 sulla geoinformazione.5
+20085 sulla geoinformazione.6
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 9 giugno 19866 concernente le sostanze nocive nel suolo è abrogata.
+L’ordinanza del 9 giugno 19867 concernente le sostanze nocive nel suolo è abrogata.
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-3
 4
+
 5
 6
+7
 
 Nuovo testo giusta il n. II 11 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
 RS 510.620
 Introdotto dal n. 6 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RS 510.620).
+dal 1° lug. 2008 (RU 2008 2809).
 [RU 1986 1147, 1996 2243 n. I 26]
 
 5
@@ -371,6 +376,9 @@ Utilizzazioni
 con possibile assunzione
 diretta di terra*
 
+Tenore
+(mg/kg SS per i suoli con fino al 15 % di humus,
+mg/dm3 per i suoli con più del 15 % di humus)
 Piombo (Pb)
 
 Cadmio (Cd)
@@ -435,10 +443,6 @@ Profondità
 di prelievo
 (in cm)
 
-Tenore
-(mg/kg SS per i suoli con fino al 15 % di humus,
-mg/dm3 per i suoli con più del 15 % di humus)
-
 t = tenore totale
 
 814.12
@@ -451,6 +455,10 @@ Valori di risanamento
 
 Categorie
 di utilizzazione
+
+Tenore
+(mg/kg SS per i suoli con fino al 15 % di humus,
+mg/dm3 per i suoli con più del 15 % di humus)
 
 Agricoltura,
 orticoltura
@@ -469,9 +477,6 @@ Profondità
 di prelievo
 (in cm)
 
-Tenore
-(mg/kg SS per i suoli con fino al 15 % di humus,
-mg/dm3 per i suoli con più del 15 % di humus)
 Piombo (Pb)
 
 Cadmio (Cd)
@@ -831,7 +836,7 @@ Protezione dell’ambiente
 Allegato 3
 (art. 5 cpv. 1 e 6 cpv. 2)
 
-Valori indicativi per l’erosione di superfici coltive7
+Valori indicativi per l’erosione di superfici coltive8
 1
 
 Valori indicativi
@@ -869,7 +874,7 @@ variano fortemente nell’ambito di una parcella, l’erosione del suolo viene d
 delle osservazioni degli ultimi cinque anni. Come fattori vanno considerati la frequenza della formazione dei solchi di erosione, la loro profondità usuale e il loro
 numero.
 
-7
+8
 
 12
 

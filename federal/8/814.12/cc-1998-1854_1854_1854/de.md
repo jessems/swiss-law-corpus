@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo)"
 short: "VBBo"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20080701-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.12
 
 (VBBo)
-vom 1. Juli 1998 (Stand am 1. Juli 2008)
+vom 1. Juli 1998 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 33 Absatz 2, 35 Absatz 1 und 39 Absatz 1
@@ -83,7 +83,7 @@ Schutz des ökologischen Gleichgewichts
 
 3 Biologische Bodenbelastungen sind Belastungen des Bodens, insbesondere durch
 
-gentechnisch veränderte oder pathogene Organismen.
+gentechnisch veränderte, pathogene oder gebietsfremde Organismen.2
 4 Physikalische Bodenbelastungen sind Belastungen des Bodens durch künstliche
 
 Veränderungen der Struktur, des Aufbaus oder der Mächtigkeit des Bodens.
@@ -98,7 +98,7 @@ Art. 3
 
 Beobachtung der Bodenbelastung durch den Bund
 
-1 Das Bundesamt für Umwelt (BAFU)2 betreibt in Zusammenarbeit mit dem Bun-
+1 Das Bundesamt für Umwelt (BAFU)3 betreibt in Zusammenarbeit mit dem Bun-
 
 desamt für Landwirtschaft (BLW) ein nationales Referenznetz zur Beobachtung der
 Belastungen des Bodens (NABO).
@@ -132,9 +132,12 @@ festgelegten Richt-, Prüf- und Sanierungswerte.
 beurteilt, ob die Fruchtbarkeit des Bodens langfristig gewährleistet ist.
 
 2
+3
 
 2
 
+Fassung gemäss Anhang 5 Ziff. 9 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
 wurde im ganzen Text vorgenommen.
@@ -264,7 +267,7 @@ Belastungen des Bodens
 814.12
 
 6. Abschnitt: Schlussbestimmungen
-Art. 133
+Art. 134
 
 Vollzug
 
@@ -280,29 +283,28 @@ bleiben vorbehalten.
 3 Das
 
 BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 20084 als Fachstelle des Bundes bezeichnet ist.5
-
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 20085 als Fachstelle des Bundes bezeichnet ist.6
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 9. Juni 19866 über Schadstoffe im Boden wird aufgehoben.
+Die Verordnung vom 9. Juni 19867 über Schadstoffe im Boden wird aufgehoben.
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-3
 4
 5
 6
+7
 
 Fassung gemäss Ziff. II 13 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 SR 510.620
 Eingefügt durch Anhang 2 Ziff. 6 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (SR 510.620).
+seit 1. Juli 2008 (AS 2008 2809).
 [AS 1986 1147, 1996 2243 Ziff. I 26]
 
 5
@@ -376,14 +378,13 @@ Probenahmetiefe
 Gehalte
 (mg/kg TS für Böden bis 15 % Humus,
 mg/dm3 für Böden über 15 % Humus)
-Blei (Pb)
-
 Cadmium (Cd)
 
 Kupfer (Cu)
 
 t
 
+Blei (Pb)
 l
 
 t
@@ -733,18 +734,22 @@ Werte für polychlorierte Biphenyle (PCB)
 
 Werte
 
+Prüfwerte
+Nutzungen mit möglicher direkter2
+Bodenaufnahme
+Nahrungspflanzenanbau
+Futterpflanzenanbau
+Sanierungswerte
+Kinderspielplätze
+Haus- und Familiengärten
+Landwirtschaft und Gartenbau
+
 PCB-Gehalte1
 (mg/kg TS für Böden bis 15 % Humus,
 mg/dm3 für Böden über 15 % Humus)
 
 Probenahmetiefe
 (in cm)
-
-Prüfwerte
-Nutzungen mit möglicher direkter2
-Bodenaufnahme
-Nahrungspflanzenanbau
-Futterpflanzenanbau
 
 0,1
 
@@ -755,11 +760,6 @@ Futterpflanzenanbau
 
 0–20
 0–20
-
-Sanierungswerte
-Kinderspielplätze
-Haus- und Familiengärten
-Landwirtschaft und Gartenbau
 
 1
 1
@@ -791,8 +791,7 @@ organischen Schadstoffe werden möglichst vollständig extrahiert (Totalgehalte)
 4 Für die Umrechnung von ng I-TEQ/kg Trockensubstanz in ng I-TEQ/dm3 bzw.
 
 von mg/kg Trockensubstanz in mg/dm3 der Schadstoffgehalte in Böden mit einem
-Humusgehalt über 15 Prozent werden die gewichtsbezogenen Gehalte mit dem
-Trockenraumgewicht multipliziert.
+Humusgehalt über 15 Prozent werden die gewichtsbezogenen Gehalte mit dem Trockenraumgewicht multipliziert.
 
 11
 
@@ -803,7 +802,7 @@ Schutz des ökologischen Gleichgewichts
 Anhang 3
 (Art. 5 Abs. 1 und 6 Abs. 2)
 
-Richtwerte für Erosion auf Ackerflächen7
+Richtwerte für Erosion auf Ackerflächen8
 1
 
 Richtwerte
@@ -840,7 +839,7 @@ sie für die entsprechenden Teilflächen ermittelt.
 
 Beobachtungen der letzten fünf Jahre geschätzt. Dabei werden die zeitliche Häufigkeit der Bildung von Erosionsrinnen sowie deren Anzahl und Tiefe berücksichtigt.
 
-7
+8
 
 12
 
