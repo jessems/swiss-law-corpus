@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Verordnung vom 25. Oktober 2008 der Eidgenössischen Finanzmarktaufsicht über die Börsen und den Effektenhandel (Börsenverordnung-FINMA, BEHV-FINMA)"
 short: "BEHV-FINMA"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120101-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Eidgenössischen Finanzmarktaufsicht
 954.193
 
 (Börsenverordnung-FINMA, BEHV-FINMA)
-vom 25. Oktober 2008 (Stand am 1. Januar 2012)
+vom 25. Oktober 2008 (Stand am 1. Juni 2012)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 15 Absatz 3, 20 Absatz 5 sowie 32 Absätze 2 und 6 des
@@ -110,7 +110,7 @@ Art. 2
 Grundsätze
 (Art. 15 BEHG)
 
-1 Grundsätzlich müssen Effektenhändlern sämtliche börslichen und ausserbörslichen
+1 Grundsätzlich müssen Effektenhändler sämtliche börslichen und ausserbörslichen
 
 Abschlüsse in Effekten, die an einer schweizerischen Börse zum Handel zugelassen
 sind, melden.
@@ -832,7 +832,7 @@ Veröffentlichung
 
 1 Die Gesellschaft veröffentlicht die Meldung nach Artikel 21 über die von der
 
-zuständigen Offenlegungsstelle betriebene elektronische Veröffentlichungsplattform.
+zuständigen Offenlegungsstelle betriebene elektronische Veröffentlichungsplattform. Sie muss dabei auf die vorangegangene Veröffentlichung desselben Meldepflichtigen verweisen.15
 2 Betreibt die zuständige Offenlegungsstelle keine elektronische Veröffentlichungs-
 
 plattform, so veröffentlicht die Gesellschaft diese Meldung im Schweizerischen
@@ -875,6 +875,17 @@ Offenlegungsstelle zu richten.
 
 Gesuche für bereits abgeschlossene Geschäfte tritt die zuständige Offenlegungsstelle nur ausnahmsweise und bei Vorliegen ausserordentlicher Gründe ein.
 
+15
+
+Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Juni 2012
+(AS 2011 6285).
+
+13
+
+954.193
+
+Börsen und Effektenhandel
+
 3. Abschnitt: Überwachung
 Art. 25
 
@@ -887,12 +898,6 @@ die Überwachung der Meldungs- und Veröffentlichungspflicht sehen die
 Börsen in ihrer Organisation eine besondere Stelle vor (Offenlegungsstelle). Diese
 bearbeitet auch Gesuche um Vorabentscheid (Art. 20) sowie um Ausnahmen und
 Erleichterungen (Art. 24).
-
-13
-
-954.193
-
-Börsen und Effektenhandel
 
 2 Ist die Errichtung einer solchen Stelle unverhältnismässig, so kann diese Aufgabe
 
@@ -940,29 +945,21 @@ die Offenlegungsstelle sie um einen Entscheid ersucht.
 5 Will die FINMA selber in der Sache entscheiden, so erklärt sie dies innert fünf
 
 Börsentagen.
-6 Die Ablehnung einer Empfehlung hat der Gesuchsteller oder die Gesuchstellerin
-
-innert fünf Börsentagen mit einer schriftlichen Eingabe an die FINMA zu begründen. Die FINMA kann diese Frist für die Begründung auf Gesuch hin verlängern.15
-7 In den Fällen nach Absatz 4 eröffnet die FINMA unverzüglich ein Verfahren und
-
-zeigt dies der Offenlegungsstelle sowie den Parteien an. Gleichzeitig fordert sie die
-Offenlegungsstelle auf, ihre Akten vorzulegen.16
-
-15
-16
 
 14
 
-Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6285).
-Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6285).
-
 Börsenverordnung-FINMA
 
-Art. 27
-
 954.193
+
+6 Die Ablehnung einer Empfehlung hat der Gesuchsteller oder die Gesuchstellerin
+
+innert fünf Börsentagen mit einer schriftlichen Eingabe an die FINMA zu begründen. Die FINMA kann diese Frist für die Begründung auf Gesuch hin verlängern.16
+7 In den Fällen nach Absatz 4 eröffnet die FINMA unverzüglich ein Verfahren und
+
+zeigt dies der Offenlegungsstelle sowie den Parteien an. Gleichzeitig fordert sie die
+Offenlegungsstelle auf, ihre Akten vorzulegen.17
+Art. 27
 
 Untersuchungen
 (Art. 4, 20 Abs. 4 und 5 sowie Art. 21 BEHG)
@@ -998,7 +995,20 @@ Handeln in gemeinsamer Absprache oder als organisierte Gruppe
 (Art. 32 Abs. 1, 3 und 6 BEHG)
 
 Für im Hinblick auf die Beherrschung der Zielgesellschaft in gemeinsamer Absprache oder als organisierte Gruppe handelnde Erwerbspersonen von angebotspflichtigen Beteiligungen der Zielgesellschaft gilt Artikel 10 Absätze 1 und 2 sinngemäss.
+16
+17
+
+Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+
+15
+
+954.193
 Art. 32
+
+Börsen und Effektenhandel
 
 Berechnung des Grenzwertes
 (Art. 32 Abs. 1 und 6 BEHG)
@@ -1006,12 +1016,6 @@ Berechnung des Grenzwertes
 1 Der Grenzwert ist gestützt auf die Gesamtzahl der Stimmrechte gemäss dem Ein-
 
 trag im Handelsregister zu berechnen.
-
-15
-
-954.193
-
-Börsen und Effektenhandel
 
 2 Für das Überschreiten des Grenzwertes sind sämtliche im Eigentum der Erwerbs-
 
@@ -1049,7 +1053,14 @@ Wer nach Inkrafttreten des BEHG eine vorbestandene Beteiligung von 50 oder mehr
 Prozent der Stimmrechte einer Gesellschaft auf einen Anteil von unter 50 Prozent
 reduziert, muss ein Angebot nach Artikel 32 des BEHG unterbreiten, wenn diese
 Person später den Grenzwert von 50 Prozent wieder überschreitet.
+
+16
+
+Börsenverordnung-FINMA
+
 Art. 36
+
+954.193
 
 Pflichtangebot und Bedingungen
 (Art. 32 Abs. 1, 3 und 6 BEHG)
@@ -1060,8 +1071,6 @@ Pflichtangebot darf ausser aus wichtigen Gründen nicht an Bedingungen
 geknüpft werden.
 
 2 Wichtige Gründe liegen insbesondere vor, wenn:
-
-16
 
 a.
 
@@ -1076,11 +1085,7 @@ c.
 der Anbieter will, dass die konkret bezeichnete wirtschaftliche Substanz der
 Zielgesellschaft nicht verändert wird.
 
-Börsenverordnung-FINMA
-
 Art. 37
-
-954.193
 
 Frist
 (Art. 32 Abs. 1 und 6 BEHG)
@@ -1120,7 +1125,13 @@ Grund zur Annahme hat, dass die Voraussetzungen von Absatz 1 nicht erfüllt sind
 3 Die Beanspruchung einer Ausnahme nach Artikel 32 Absatz 3 des BEHG ist nicht
 
 zu melden.
+
+17
+
+954.193
 Art. 39
+
+Börsen und Effektenhandel
 
 Besondere Ausnahmen
 (Art. 32 Abs. 2 und 6 BEHG)
@@ -1141,12 +1152,7 @@ b.
 
 ein Mitglied einer organisierten Gruppe nach Artikel 32 Absatz 2 Buchstabe a des BEHG auch einzeln den Grenzwert überschreitet; oder
 
-17
-
-954.193
 c.
-
-Börsen und Effektenhandel
 
 der vorausgegangene Erwerb indirekt (Art. 30) erfolgte, dieser Erwerb nicht
 zu den Hauptzielen der Transaktion zählt und die Interessen der Aktionäre
@@ -1183,7 +1189,14 @@ die kotierten Beteiligungspapiere vor der Veröffentlichung des Angebots
 beziehungsweise der Voranmeldung nicht liquid, so ist auf eine Bewertung einer
 Prüfstelle (Art. 25 BEHG) abzustellen. Diese Prüfstelle hat in ihrem Bericht die
 Bewertungsmethode sowie die Bewertungsgrundlagen aufzuzeigen.
+
+18
+
+Börsenverordnung-FINMA
+
 Art. 41
+
+954.193
 
 Preis des vorausgegangenen Erwerbs
 (Art. 32 Abs. 46 BEHG)
@@ -1200,13 +1213,6 @@ zum Nominalwert höchstbezahlten Beteiligungspapiers zugrunde zu legen.
 
 Beteiligungspapiere der Zielgesellschaft sind zum Wert im Zeitpunkt des Tausches
 anzurechnen.
-
-18
-
-Börsenverordnung-FINMA
-
-954.193
-
 4 Sind beim vorausgegangenen Erwerb neben den Hauptleistungen andere wesent-
 
 liche Leistungen der erwerbenden beziehungsweise der veräussernden Person erfolgt, wie die Gewährung von Sicherheiten oder Sachleistungen, so wird der Preis
@@ -1240,7 +1246,13 @@ Bewertung der Effekten
 
 Für die Bestimmung des Wertes von zum Tausch angebotenen Effekten gilt Artikel 40
 Absätze 2–4 sinngemäss.
+
+19
+
+954.193
 Art. 45
+
+Börsen und Effektenhandel
 
 Ausnahmen
 (Art. 32 Abs. 46 BEHG)
@@ -1255,12 +1267,6 @@ Art. 46
 1 Die FINMA, die Übernahmekommission, die Zulassungs-, die Offenlegungs- und
 
 die Überwachungsstellen der Börsen stellen einander von sich aus oder auf Anfrage
-19
-
-954.193
-
-Börsen und Effektenhandel
-
 hin sämtliche Informationen und sachbezogenen Unterlagen zur Verfügung, die
 diese Behörden und Stellen zur Erfüllung ihrer jeweiligen Aufgaben benötigen. Sie
 informieren einander insbesondere, wenn sie Grund zur Annahme haben, es liege
@@ -1276,7 +1282,7 @@ Art. 47
 
 Aufhebung bisherigen Rechts
 
-Die Börsenverordnung-EBK vom 25. Juni 199717 (BEHV-EBK) wird aufgehoben.
+Die Börsenverordnung-EBK vom 25. Juni 199718 (BEHV-EBK) wird aufgehoben.
 Art. 48
 
 Übergangsbestimmungen
@@ -1287,9 +1293,22 @@ Gültigkeit.
 2 Zu meldende Sachverhalte, die nach Inkrafttreten dieser Verordnung eintreten,
 
 können, mit entsprechendem Hinweis bei der Meldung und Veröffentlichung, bis
-zum 30. Juni 2009 nach bisherigem Recht (Art. 9–23 BEHV-EBK18) gemeldet
+zum 30. Juni 2009 nach bisherigem Recht (Art. 9–23 BEHV-EBK19) gemeldet
 werden.
-Art. 48a19
+
+18
+19
+
+20
+
+[AS 1997 2045, 2005 5671, 2007 2953 5759]
+[AS 1997 2045, 2007 2953, 5759]
+
+Börsenverordnung-FINMA
+
+Art. 48a20
+
+954.193
 
 Übergangsbestimmung zur Änderung vom 23. November 2011
 
@@ -1302,13 +1321,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-17
-18
-19
-
 20
 
-[AS 1997 2045, 2005 5671, 2007 2953 5759]
-[AS 1997 2045, 2007 2953, 5759]
 Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6285).
+
+21
+
+954.193
+
+22
+
+Börsen und Effektenhandel
