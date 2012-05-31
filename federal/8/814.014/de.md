@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120401-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.014
 
 (Gebührenverordnung BAFU; GebV-BAFU)1
-vom 3. Juni 2005 (Stand am 1. April 2012)
+vom 3. Juni 2005 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832,
@@ -252,8 +252,9 @@ Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr 
 und Aufsichtsabgaben des Bundesamtes für Energie (AS 2006 4889), Anhang 5 Ziff. 4
 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377), Art. 61 Ziff. 1 der
 Pflanzenschutzverordnung vom 27. Okt. 2010 (AS 2010 6167), Ziff. II der V vom
-11. März 2011 (AS 2011 1063) und vom 26. Okt. 2011, in Kraft seit 1. April 2012
-(AS 2011 5293).
+11. März 2011 (AS 2011 1063), vom 26. Okt. 2011 (AS 2011 5293) und gemäss Anhang
+5 Ziff. 8 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2777).
 SR 451
 SR 748.0
 SR 748.01
@@ -273,8 +274,8 @@ Franken
 Freisetzungsverordnung vom 10. September 200821
 (Art. 44 Abs. 1)
 
-– Einschliessungsverordnung 25. August 199922
-(Art. 17 Abs. 1 und 3 sowie Art. 18 Abs. 1)
+–– Einschliessungsverordnung vom 9. Mai 201222
+(Art. 19 Abs. 1 und 2, 20 Abs. 1 sowie 21 Abs. 1)
 – Pflanzenschutzmittelverordnung vom 18. Mai 200523
 (Art. 56 Abs. 1–4)
 – Dünger-Verordnung vom 10. Januar 200124

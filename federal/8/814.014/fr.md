@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120401-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
-du 3 juin 2005 (Etat le 1er avril 2012)
+du 3 juin 2005 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
@@ -260,8 +260,8 @@ déchets (RO 2005 4199), le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur l
 de l’OFEN (RO 2006 4889, 2007 2267), le ch. 4 de l’annexe 5 à l’O du 10 sept. 2008 sur
 la dissémination dans l’environnement (RO 2008 4377), l’art. 61 ch. 1 de l’O du
 27 oct. 2010 sur la protection des végétaux (RO 2010 6167), le ch. II de l’O du
-11 mars 2011 (RO 2011 1063) et le ch. II de l’O du 26 oct. 2011, en vigueur depuis le
-1er avril 2012 (RO 2011 5293).
+11 mars 2011 (RO 2011 1063), le ch. II de l’O du 26 oct. 2011 (RO 2011 5293) et le ch. 8
+de l’annexe 5 à l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 RS 451
 RS 748.0
 RS 748.01
@@ -278,8 +278,8 @@ francs
 
 – ordonnance du 10 septembre 2008 sur la dissémination
 dans l’environnement21 (art. 44, al. 1)
-– ordonnance du 25 août 1999 sur l’utilisation confinée22
-(art. 17, al. 1 et 3, et art. 18, al. 1)
+– ordonnance du 9 mai 2012 sur l’utilisation confinée22
+(art. 19, al. 1 et 2, art. 20, al. 1, et art. 21, al. 1)
 – ordonnance du 18 mai 2005 sur les produits
 phytosanitaires23 (art. 56, al. 1 à 4)
 – ordonnance du 10 janvier 2001 sur les engrais24
@@ -297,7 +297,7 @@ d’animaux28 (art. 25, al. 3, let. e et 50, al. 2, let. c)
 (art. 49, al. 2)
 – loi fédérale du 21 juin 1991 sur la pêche30
 (art. 21, al. 4)
-2.
+
 21
 22
 23
@@ -312,10 +312,6 @@ d’animaux28 (art. 25, al. 3, let. e et 50, al. 2, let. c)
 
 29
 30
-
-Révocation de décisions de subventionnement
-
-500
 
 RS 814.911
 RS 814.912
@@ -348,6 +344,10 @@ Protection de l'équilibre écologique
 
 francs
 
+2.
+
+Révocation de décisions de subventionnement
+
 2a.
 
 Actes administratifs selon l’ordonnance du 22 juin 2005 sur
@@ -364,20 +364,20 @@ c. fourniture de 50 documents de suivi électroniques ou plus
 par année civile, par document de suivi
 3.
 
-3a.
-
 0.40
 
 Actes administratifs selon l’ordonnance du
 10 septembre 2008 sur la dissémination dans
 l’environnement:
 a. autorisation de disséminations expérimentales
-
-1 000 – 20 000
-
 b. surveillance de disséminations expérimentales,
 par demi-journée et par personne
 
+3a.
+
+500
+
+1 000 – 20 000
 600 – 900
 
 c. autorisation de mise en circulation
@@ -430,15 +430,6 @@ Autorisation pour l’introduction de poissons et d’écrevisses
 étrangers au pays ou à la région selon l’ordonnance
 du 24 novembre 1993 relative à la loi fédérale sur la pêche35
 
-500
-
-Séances d’information et de formation continue,
-par personne et par jour
-
-200
-
-7.
-
 31
 32
 33
@@ -453,10 +444,20 @@ RS 921.01
 RS 922.01
 RS 923.01
 
+500
+
 814.014
 
 Emoluments de l’OFEV
 
+francs
+
+7.
+
+Séances d’information et de formation continue,
+par personne et par jour
+
+200
 francs par station
 et par an
 
@@ -538,10 +539,6 @@ par graphique
 
 Fourniture de données sous forme numérique ou
 de représentation graphique
-Emolument de base par commande
-supplément par station, paramètre et année
-
-100
 
 RS 814.20
 RS 721.100
@@ -555,6 +552,8 @@ Protection de l'équilibre écologique
 
 francs
 
+Emolument de base par commande
+supplément par station, paramètre et année
 – pour moyennes journalières, moyennes mensuelles et
 valeurs extrêmes, supplément par station, paramètre et mois
 – pour moyennes horaires ou chroniques, par statistiques
@@ -596,6 +595,7 @@ supplément par jaugeage
 supplément par jour
 – remorque de jaugeage complète
 
+100
 1
 1
 15
