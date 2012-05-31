@@ -1,895 +1,1340 @@
 ---
 jurisdiction: "VD"
 number: "725.01.3"
-title: "ARRÊTÉ portant sur le transfert de routes cantonales aux communes"
+title: "RÈGLEMENT sur la hiérarchie des routes cantonales"
 lang: "fr"
-version: "1998-02-25"
-source: "https://www.lexfind.ch/tolv/104030/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/104040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19998"
 format: "pdf"
 ---
 
-Adopté le 25.02.1998, entrée en vigueur le 25.02.1998 - Etat au 01.04.2004 (en vigueur)
+Adopté le 23.05.2012, entrée en vigueur le 01.06.2012 - Etat au 01.06.2012 (en vigueur)
 
-ARRÊTÉ
-portant sur le transfert de routes cantonales aux communes
-(ATRC)
+RÈGLEMENT
+sur la hiérarchie des routes cantonales
+(RHRC)
 
 725.01.3
 
-du 25 février 1998
+du 23 mai 2012
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 5 de la loi du 10 décembre 1991 sur les routes A
-vu la décision du Grand Conseil du 23 septembre 1997 accordant un crédit pour la réfection de routes cantonales à
-transférer aux communes
-vu le préavis du Département des travaux publics, de l'aménagement et des transports B
+vu l'article 5 de la loi du 10 décembre 1991 sur les routes (LRou) A
+vu le préavis du Département des infrastructures
 arrête
-
-725.01.3
-
-A. transfert de routes cantonales aux communes
 
 Art. 1
 1
 
-Les tronçons suivants de routes cantonales sont transférés du domaine public cantonal au domaine public des communes
-territoriales par le Département des travaux publics, de l'aménagement et des transports A, Service des routes et des
-autoroutes :
-arrdt RC Communes
-Tronçons
-Longueurs m Total
-En
-Hors m
-1
-4d Founex
-RC 5d Founex-limite canton
-795 579 1374
-GE, Céligny
-1
-13d Borex
-RC 11b Borex- RC 12c La
-309 1319 1628
-Rippe
-Crassier
-"Tranchepied"
-238 238
-La Rippe
-357 357
-143 15d Gingins
-RC 12c-RC 17d Le Martinet
-112 712 824
-1
-21d Givrins
-Givrins-RC 96d Trélex
-180 280 460
-Trélex
-781 781
-1
-27d Prangins
-RC la "Sadex"-RC 30b, rte de 1211
-1211
-l'Etraz
-1
-28d Trélex
-RC 12d Trélex-RC 24c
-500 280 780
-Duillier "En Bucleis"
-Duillier
-884 884
-1
-37d Dully
-RC 36d Dully-RC 38d
-632
-632
-Bursinel
-Bursinel
-450 221 671
-1
-37d Gilly
-RC 40d Gilly-RC 30b, rte de
-396 396
-l'Etraz
-1
-41d Rolle
-RC 1a Rolle-RC 30b, rte de
-510 705 1215
-l'Etraz
-1
-42d Burtigny
-RC 26d Burtigny-RC 43d
-2226 2226
-Gimel
-Longirod
-2248 2248
-Gimel
-1626 1626
-1
-42d Saubraz
-RC 48d Saubraz-RC 48d Bière
-989 989
-"Casernes"
-Saubraz
-*418 418
-Bière
-*1732 1732
-1
-49d Gimel
-Gimel, RC 42d-Hôpital, ch. de 324 643 967
-la Rosière
-1
-56d Saubraz
-RC 42d Saubraz-RC 54c
-53 1099 1152
-Montherod
-Montherod
-"Gottette"
-1328 1328
-1
-58c Bière
-RC 99d Les Sauges-RC 85c rte
-722 722
-d'évitement
-1
-96d Trélex
-RC 23d Trélex-RC 19a "Main
-178 2486 2664
-de Gingins"
-St-Cergue
-48 48
-1
-97d Prangins
-RC 30b Prangins, rte de
-793 793
-l'Etraz-RC 31b Gland
-Gland
-550 628 1178
-Total arrondissement : 16 tronçons (aucun tronçon
-29542
-commun avec un autre arrdt)
-1
-
-99d Bière
-
-Bière, RC 48d
-(720)
-"Casernes"-RC 58c "Les
-Sauges" (chaussée
-actuellement sur le domaine
-privé de la Confédération, à
-transférer en RC "en
-traversée")
-* Transfert à la Confédération suisse-Place d'armes de Bière.
-2
-57d Buchillon
-Buchillon (sortie est)-giratoire
-200 200
-de Bellefontaine
-Etoy
-122 122
-2
-60d Saint-Prex
-Saint-Prex,
-572
-572
-débarcadaire-RC 1a
-2
-71d Denens
-RC 70b Denens-RC 69c le
-1537 1537
-Bucley
-2
-73d Colombier
-RC 75c Colombier-RC 151c
-933 933
-Vullierens
-Vullierens
-1293 1293
-
-725.01.3
-
-Routes et voies de communications en général
-
+Les routes cantonales du réseau de base (B) ainsi que certaines routes du réseau complémentaire (C) ont le statut de routes
+principales.
 2
 
-74d Echichens
-
-Echichens, RC 75c-centre de la 173
-localité
-2
-76d Echandens
-RC 79b pont sur la
-373
-Venoge-Echandens-RC 80d Le
-Saugey
-2
-76d Saint-Saphorin RC 75c
-Saint-Saphorin-RC 74d
-Vaux-sur-Morges
-Monnaz
-Vaux-sur-Morges
-2
-81d St-Sulpice
-RC 82d St-Sulpice-RC 1a
-1055
-2
-82d St-Sulpice
-Port de St-Sulpice-RC 1a
-790
-2
-83d Chavannes-près-Renens
-RC 76b
-1166
-Chavannes-près-Renens-RC 151b
-Renens
-Renens
-395
-2
-166d Vullierens
-Limite arrondissement
-120
-Cossonay-RC 151c Vullierens
-2
-180d Renens
-RC 151b
-10
-Renens-Gare-RC 251a Crissier
-Crissier
-1220
-2
-303d Cheseaux-sur-Lausanne
-Limite arrondissement
-Cossonay (Boussens)-RC 317b
-carrefour du Bugnon
-2
-318d Villars-St-Croix RC 251a-Villars-St-Croix-RC 313b
-238
-2
-643d Epalinges
-RC 601a Epalinges-RC 701b
-930
-Montblesson pont sur la
-Chandelard
-Lausanne
-1077
-2
-760d Rivaz
-RC 780a Rivaz-RC 758b
-604
-Chexbres
-Chexbres
-165
-2
-761d Puidoux
-RC 758b Puidoux-Gare-Gare
-CFF de Puidoux-Chexbres
-2
-762d Forel-Lavaux RC 758b Le Pigeon - RC 761d
-halte CFF de Moreillon
-(Puidoux)
-Puidoux
-2
-767d Villette
-RC 773c Jordillon - RC 769c
-Chalet Blanc
-Forel-Lavaux
-Savigny
-2
-769d Lutry
-RC 780a Lutry - RC 773c
-281
-Jordillon par Savuit
-Total arrondissement 2 : 20 tronçons communs avec un autre
-arrdt)
+Les autres routes cantonales du réseau complémentaire (C) ainsi que les routes cantonales du réseau d'intérêt local ont le
+statut de routes secondaires.
 3
-707d Ormont-Dessus RC 706b - Vers-l'Eglise
-3
-712d Lavey-Morcles Lavey (village), accès nord à la
-localité
-3
-717d Ollon
-Panex- Plambuit
-175
-3
-721d Aigle
-Aigle, RC 780a Pautex 1110
-RC 705b
-3
-740d Blonay
-Blonay, RC 734c - RC 735c
-755
-plane de Pierraz - L'Alliaz
-Blonay
-Tusinge - RC 734d Les
-Chevalleyres
-3
-742d Blonay
-Blonay, RC 734d Cojonnex 575
-RC 740d Prélaz
-3
-744b Corseaux
-Vevey, passage sous-voies
-CFF - RC 780a
-Vevey
-Les Gonelles
-65
-Total arrondissements 3 : 7 tronçons (aucun tronçon
-commun avec un autre arrdt)
-4
-42d L'Isle
-RC 151b - La Coudre 195
-RC 151b
-Mont-la-Ville
-125
-4
-62d Montricher
-350
-4
-88d Le Chenit
-RC 89d Chez-les-Aubert RC 84b Le Sentier
-4
-89d Le Chenit
-RC 84a Le Brassus - RC 84b
-363
 
-173
-648 1021
-815 815
-266 266
-1082 1082
-1055
-790
-1166
-395
-1440 1560
-10
-1220
-400 400
-539 777
-598 1528
-1077
-189 793
-307 472
-317 317
-25
-
-25
-
-2258 2258
-2202 2202
-12 12
-563 563
-2377 2658
-27292
-370 370
-370 370
-2320 2495
-1110
-5625 6380
-335 335
-575
-1030 1030
-65
-12730
-560 755
-485 610
-1180 1530
-880 880
-5570 5933
-
-725.01.3
-4
-
-155d Vallorbe
-
-A. transfert de routes cantonales aux communes
-
-Le Solliat
-RC 251a Le Day - RC 157d
-Premier
-
-Les Clées
-Premier
-4
-163d Romainmôtier-Envy
-RC 159d Envy - RC 158d
-Moiry (Sapin de Croix)
-4
-163d Cuarnens
-RC 164b Cuarnens - RC 166d
-Chavannes-leL'Isle
-Veyron - L'Isle
-4
-164d Chevilly
-RC 170d Chevilly - RC 165b
-Cuarnens
-La Chaux
-Cuarnens
-4
-166d Grançy
-RC 171b Grancy - RC 151c,
-limite arrdt 2 Vuillerens
-4
-169d Moiry
-RC 163d Moiry - RC 164d
-Chevilly
-Chevilly
-4
-283d Bretonnières
-RC 251a Bretonnières - limite
-arrdt 6 Agiez
-Bofflens
-4
-303d Boussens
-Boussens, RC 313c (Chevrine)
-- limite arrdt 2 Cheseaux
-4
-313d Boussens
-RC 316d Boussens - RC 317b
-Sullens
-Sullens
-4
-316d Boussens
-RC 303d (collège) - RC 303b
-(giratoire)
-Total arrondissement 4 : 15 tronçons (3 tronçons
-communs avec un autre arrdt)
-5
-299d Penthéréaz
-RC 294c Penthéréaz - lim.
-arrdt 6 Chavornay
-5
-431d Bercher
-RC 428d Bercher - RC 431d
-Oppens, embranchement de la
-gare
-5
-432d Thierrens
-RC 422b Thierrens - lim.
-arrdt 7 Correvon
-5
-438d Poliez-le-Grand RC 501b - RC 439d Sugnens
-5
-529d Saint-Cierges RC 538d Corrençon - RC 537b
-Les Rutannes
-Thierrens
-Neyruz
-5
-539d Martherenges RC 539d Martherenges,
-embranchement localité
-5
-539d Chapelle-sur-Moudon
-RC 542d
-Chapelle-sur-Moudon RC 501b Boulens
-Boulens
-5
-542d Sottens
-RC 543d Sottens - RC 542d
-Villars-Mendraz
-5
-544d Peyres-Possnes RC 501b Peyres-Possens collège de Peyres-Possens
-5
-546d Chapelle-sur-Moudon
-RC 546d
-Chapelle-sur-Moudon RC 539d, embranchement de
-Chapelle centre
-5
-546d Montaubion-Chardonney
-RC 546d - Chrdonney RC 546d
-5
-547d Dommartin
-RC 545d Dommartin RC 501b
-Naz
-5
-554d Ropraz
-Ropraz, limite de traversée est
-- RC 601a
-5
-555d Ropraz
-RC 544d Ropraz - RC 548d
-Corcelles-le-Jorat
-Corcelles-le-Jorat
-5
-627d Chavannes-sur-Moudon
-RC 627d
-Chavannes-sur-Moudon - lim.
-arrdt 7 Chesalles
-
-3500 3500
-200
-
-200 200
-2690 2690
-105 2645 2750
-270
-
-760 1030
-
-280 280
-363 1750 2113
-400 400
-1250 1250
-129 1160 1289
-860 860
-1140 1140
-1480 1480
-460 460
-500 1430 1930
-810 810
-56
-
-540 540
-250 306
-33196
-
-300 1320 1620
-640 640
-870 870
-36
-
-441 441
-1251 1251
-
-390
-
-460 460
-79 79
-45 435
-
-368
-
-922 1290
-240 240
-770 770
-
-360
-
-360
-
-170
-
-350 520
-
-162
-
-250 412
-
-106 1180 1286
-266 266
-1164 1164
-340 340
-224 224
-2175 2175
-
-725.01.3
-
-Routes et voies de communications en général
-
-5
-
-630d Carrouge
-
-5
-
-635d Essertes
-
-5
-
-637d Servion
-
-5
-
-754d Palézieux
-
-5
-
-Ecoteaux
-757d Châtillens
-
-5
-
-Oron-la-Ville
-757d Les Tavernes
-
-RC 636b Carrouge - RC 629d
-Le Borgeau
-RC 701b Essertes - RC 636b
-Servion
-RC 636b Servion - RC 637d
-raccordem. Scierie
-RC 755d Palézieux - RC 753d
-Ecoteaux
-
-62 1072 1134
-
-RC 701b Châtillens - RC 701b
-- Oron-la-Ville
-
-285
-
-RC 756d Les tavernes RC 761d
-Les Thioleyres Les Thioleyres
-Total arrondissement 5 : 21 tronçons (3 tronçons
-communs avec un autre arrdt)
-6
-263d Champagne
-RC 253d Champagne RC 261d Vaugondry
-Vaugondry
-Villars-Burquin
-6
-267d Vuiteboeuf
-RC 254b (Peney) - RC 253d
-Baulmes
-Baulmes
-(La Roulette)
-6
-271d Rances
-RC 278d Rances - RC 253d
-Champ des Bois
-6
-283d Agiez
-RC 284b Agiez - limite
-arrdt 4 Bretonnières
-6
-290d Suscévaz
-RC 276b Suscévaz - RC 290d
-Mathod/Ependes
-6
-291d Essert-Pittet
-RC 289c Essert-Pittet RC 292d Suchy
-6
-299d Chavornay
-RC 289b Chavornay - limite
-arrdt 5 Penthéréaz
-6
-421d Cronay
-Cronay - RC 424d Ursins
-Ursins
-6
-422d Pomy
-Pomy, RC 422b - RC 407d
-6
-424d Pomy
-Pomy, RC 422b - RC 422b
-6
-428d Essertines-sur-Yverdon
-RC 423d Nonfoux - RC 428d
-Essertines/Pailly
-Total arrondissement 6 : 11 tronçons (2 tronçons
-communs avec un autre arrdt)
-7
-409d Yvonand
-RC 408d Yvonand - RC 409d
-Arrissoules/Rovray
-Arrissoules
-7
-414d Prahins
-RC 422b Prahins - RC 410d
-Démoret
-Démoret
-7
-417d Prahins
-RC 422b Prahins - RC 419d
-Molondin
-Molondin
-7
-419d Démoret
-RC 414d Démoret - limite
-canton de Fribourg
-7
-420d Mézery-près-Donneloye
-Mézery, embranchement vers
-RC 415d
-7
-432d Correvon
-Correvon - limite
-arrdt 5 Thierrens
-7
-432d Chanéaz
-RC 422b - Chanéaz - RC 422b
-7
-503d Cudrefin
-route du Port
-7
-503d Avenches
-RC 601a - Avenches RC 601a
-7
-504d Avenches
-RC 503d Avenches - RC 503b
-nouv. jonction A1
-7
-508d Vallamand
-RC 507d Vallamand RC 505d Bellerive
-Bellerive
-7
-509d Montmagny
-RC 509d Monmagny (pt 522) RC 510d Constantine (pt 505)
-Constantine
-7
-510d Chabrey
-RC 503d Chabrey - RC 511d
-
-29
-
-495 524
-360 360
-885 885
-
-422
-
-240 240
-285
-364 786
-490 490
-560 560
-21562
-
-286 3650 3936
-285
-
-290 575
-48 48
-1305 1305
-
-693 693
-108 2131 2239
-408 1253 1661
-54
-
-576 630
-
-210
-
-620 830
-
-322 1924 2246
-1915 1915
-990 990
-355 200 555
-141 150 291
-55 747 802
-18716
-1192 1192
-292
-
-600 600
-380 672
-198 198
-920 920
-
-115 1575 1690
-1250 1250
-100
-
-856 956
-579 579
-
-147
-904
-
-422 569
-306 306
-904
-
-620 1080 1700
-263
-
-530 793
-780 780
-400 400
-
-316 316
-144 1510 1654
-
-725.01.3
-
-A. transfert de routes cantonales aux communes
-
-Montmagny
-7
-
-Montmagny
-513d Chevroux
-
-Chevroux, limite de traversée port de Chevroux
-7
-530d Forel-sur-LucensRC 527d - Forel-sur-Lucens
-(Forel-Dessus)
-Forel-sur-LucensRC 529d Villars-le-Comte, y.c.
-embranchement sur RC 529d
-Forel-Dessous
-Villars-le-Comte
-7
-606d Corcelles-près-Payerne
-RC 518b
-Corcelles-près-Payerne - limite
-cantonale Fribourg Cousset
-7
-608d Payerne
-RC 518b Payerne - RC 524b
-route de contournement
-RC 601a Boulex/jonction A1
-7
-617d Villars-Bramard RC 613d Villars-Bramard limite canton de Fribourg
-Romont
-7
-621d Curtilles
-RC 647d Curtilles - RC 622d
-Sarzens
-Sarzens
-7
-627d Chesalles-sur-Moudon
-RC 624d
-VChesalles-sur-Moudon limite
-arrdt 5 Chavannes-sur-Moudon
-Total arrondissement 7 : 20 tronçons (2 tronçons
-communs avec un autre arrdt)
-Total Canton - 105 tronçons
-
-155
-
-947 1102
-650 650
-
-136 1750 1886
-230
-
-190 420
-
-337
-
-133 133
-840 1177
-
-788 1000 1788
-390 1269 1659
-446 446
-1670 1670
-140 140
-
-26550
-169 588
+L'annexe au présent règlement définit pour chaque route son statut et son classement.
 
 Art. 2
 1
 
-Le règlement du 17 juillet 1996 sur la classification des routes cantonales sera modifié pour tenir compte de ces transferts.
+Les routes cantonales sont classées selon l'ordre numérique avec indication du système de repérage de base.
 
+2
+
+Le système de repérage de base permet de localiser les tronçons de routes cantonales mentionnées ci-dessous. Ce
+système se réfère aux axes de maintenance (axe) et aux points de repères (PR).
 Art. 3
 1
 
-Le transfert sera effectif au 31 mars 1998, au terme de la saison hivernale. La décision sera communiquée à toutes les
-communes concernées.
+Le règlement sur la classification des routes cantonales A fondé sur l'article 36 LRou relatif aux limites de constructions
+est réservé.
 Art. 4
 1
 
-Les secteurs à transférer seront remis en état. Les travaux définis par le Service des routes et des autoroutes seront
-planifiés sur quatre ans, en tenant compte de la durée de vie résiduelle des revêtements.
-Art. 5
-1
-
-Le Département des travaux publics, de l'aménagement et des transports A est chargé de l'exécution du présent arrêté qui
-entre immédiatement en vigueur.
-
-Tableau des modifications ( ATRC )
+Le Département des infrastructures est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juin 2012.
 
 725.01.3
 
+R. hiérarchie des routes cantonales
+
+Annexe
+au règlement du 23 mai 2012 sur la hiérarchie des routes cantonales
+Hiérarchie par type de statut et de réseau selon l'ordre numérique avec indication du système
+de repérage de base "axe – PR – distance".
+A. Routes principales du réseau de base:
+1. de Lausanne à Genève (route du Lac).
+1-B-P axe 2100 du PR 0 + 14 au PR 4165 + 0
+1-B-P axe 2100 du PR 4350 + 0 au PR 4950 + 0
+2. de limite genevoise (Versoix) à Crassier.
+2-B-P axe 1110 du PR 0 + 23.6 au PR 525 + 33
+2-B-P axe 1110 du PR 626 + 8.3 au PR 1000 + 65.5
+6. de Coppet à frontière française (Divonne).
+6-B-P axe 1110 du PR 525 + 33 au PR 625 + 0
+11. de Nyon à frontière française (Divonne).
+11-B-P axe 1110 du PR 1000 + 65.5 au PR 1025 + 28.5
+11-B-P axe 1120 du PR 0 + 14.75 au PR 425 + 122.45
+11-B-P axe 1120 du PR 439 + 7.15 au PR 444 + 0
+12. de Crassier à Vich.
+12-B-P axe 1110 du PR 1025 + 28.5 au PR 1500 + 167
+12-B-P axe 1110 du PR 1636 + 6.5 au PR 1825 + 151
+12-B-P axe 2116 du PR 0 + 3.1 au PR 375 + 198.85
+19. de Nyon à frontière française La Cure (route Blanche).
+19-B-P axe 1500 du PR 0 + 16 au PR 2285 + 0
+23. de Grens à Genolier.
+23-B-P axe 1124 du PR 150 + 146 au PR 225 + 89
+23-B-P axe 2115 du PR 375 + 14.3 au PR 375 + 256.95
+26. de Gland au Brassus (Le Chenit).
+26-B-P axe 2120 du PR 200 + 192 au PR 250 + 211
+30. de Nyon à Cottens (route de l'Etraz).
+30-B-P axe 2110 du PR 75 + 176.9 au PR 3100 + 209.1
+30-B-P axe 2110 du PR 3783 + 15.5 au PR 3825 + 155.1
+31. de RC 1-B-P Le Bochet (Gland) à RC 30-B-P giratoire de la Bichette (Vich).
+31-B-P axe 2120 du PR 0 + 8.75 au PR 200 + 192
+42. de Gimel à RC151-B-P L'Isle.
+42-B-P axe 2152 du PR 0 + 9.45 au PR 125 + 119.94
+47. de Rolle à Gimel.
+47-B-P axe 2140 du PR 0 + 4.95 au PR 75 + 268.87
+48. de Saubraz au Marchairuz.
+48-B-P axe 2152 du PR 125 + 119.94 au PR 600 + 42.5
+54. d'Allaman à Gimel.
+54-B-P axe 2142 du PR 55 + 0 au PR 150 + 178.6
+54-B-P axe 2150 du PR 100 + 27.78 au PR 950 + 108.7
+54-B-P axe 2150 du PR 1516 + 3.5 au PR 1516 + 219.1
+54-B-P axe 2150 du PR 1539 + 4.2 au PR 1539 + 77.25
+55. de RC 1-B-P pont sur l'Aubonne à RC 54-B-P Roveray.
+55-B-P axe 2150 du PR 0 + 4.2 au PR 100 + 27.78
+Page 1/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+58. d'Etoy à Bière.
+58-B-P axe 2154 du PR 0 + 3.9 au PR 650 + 186.9
+61. de Saint-Livres à L'Isle.
+61-B-P axe 2241 du PR 425 + 227 au PR 1200 + 34.8
+63. de RC 151-B-P Tuilerie de Commune (Pampigny) à Montricher.
+63-B-P axe 2243 du PR 0 + 5.7 au PR 175 + 174.55
+65. d'Apples à Pampigny-Gare.
+65-B-P axe 2216 du PR 0 + 7.9 au PR 275 + 79.2
+67. de Morges à Bière.
+67-B-P axe 2210 du PR 500 + 58.15 au PR 1600 + 53.85
+69. de Morges à Lavigny.
+69-B-P axe 2210 du PR 54 + 14 au PR 200 + 56.65
+70. de Lully à Bussy-Chardonney.
+70-B-P axe 2210 du PR 200 + 56.65 au PR 500 + 58.15
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-B-P axe 2550 du PR 0 + 6.7 au PR 100 + 195
+77. de Morges à Aclens.
+77-B-P axe 2220 du PR 52 + 10 au PR 650 + 127.87
+78. de Morges à RC 151-B-P Bussigny-près-Lausanne.
+78-B-P axe 2500 du PR 1487 + 14 au PR 1325 + 100
+79. de RC 151-B-P giratoire de Poimboeuf (Bussigny-près-Lausanne) à Préverenges.
+79-B-P axe 2500 du PR 700 + 200.8 au PR 1125 + 139.75
+80. de RC 78-B-P Lonay à Echandens.
+80-B-P axe 2500 du PR 1141 + 14 au PR 1325 + 100
+82. de RC 1-B-P Saint-Sulpice à RC 251-B-P Crissier.
+82-B-P axe 2553 du PR 80 + 10.4 au PR 525 + 78.6
+82-B-P axe 2553 du PR 534 + 8 au PR 534 + 172.97
+84. des Charbonnières à frontière française (Bois d'Amont).
+84-B-P axe 2310 du PR 1325 + 54.15 au PR 1937 + 0
+90. du Pont au Brassus.
+90-B-P axe 2310 du PR 200 + 94.8 au PR 1325 + 54.15
+91. de RC 151-B-P Mont du Lac (L'Abbaye) à L'Abbaye.
+91-B-P axe 2310 du PR 1938 + 13.2 au PR 2075 + 37.5
+96. de Nyon à Trélex.
+96-B-P axe 2115 du PR 300 + 219.6 au PR 375 + 14.3
+99. de RC 48-B-P Cassernes de Bière à RC 67-B-P.
+99-B-P axe 2152 du PR 600 + 42.5 au PR 650 + 251.95
+99-B-P axe 2152 du PR 676 + 19.3 au PR 676 + 184.61
+151. de Lausanne à frontière française (Mouthe).
+151-B-P axe 2230 du PR 0 + 18.25 au PR 500 + 86.6
+151-B-P axe 2230 du PR 1200 + 15.3 au PR 1425 + 45.8
+151-B-P axe 2230 du PR 1725 + 25.2 au PR 1775 + 133.7
+151-B-P axe 2410 du PR 900 + 40.15 au PR 3017 + 0
+151-B-P axe 2500 du PR 600 + 38.6 au PR 700 + 200.8
+151-B-P axe 2555 du PR 230 + 152.2 au PR 375 + 171.45
+Page 2/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+152. de Vallorbe au Pont.
+152-B-P axe 2430 du PR 0 + 4.75 au PR 825 + 296.4
+152-B-P axe 2430 du PR 856 + 3.85 au PR 875 + 82.35
+152-B-P axe 2430 du PR 885 + 2.25 au PR 885 + 44.55
+161. de Mont-la-Ville à La Sarraz.
+161-B-P axe 2414 du PR 300 + 99.9 au PR 800 + 159.95
+163. de Pampigny à RC 158-IL-S Prins Bois (Romainmôtier-Envy).
+163-B-P axe 2414 du PR 0 + 3.55 au PR 300 + 99.9
+164. de L'Isle à Ferreyres.
+164-B-P axe 2410 du PR 650 + 121.35 au PR 900 + 40.15
+165. de Cossonay à Cuarnens.
+165-B-P axe 2410 du PR 0 + 3.9 au PR 325 + 175.1
+166. de L'Isle à Grancy.
+166-B-P axe 2234 du PR 175 + 45.55 au PR 250 + 29.95
+166-B-P axe 2237 du PR 0 + 4.25 au PR 275 + 112.4
+167. de Saint-Denis (Grancy) à La Chaux.
+167-B-P axe 2237 du PR 288 + 3.4 au PR 425 + 87.25
+171. de Cottens à Cossonay.
+171-B-P axe 2110 du PR 3100 + 209.1 au PR 3775 + 61.5
+173. d'Aclens à Cossonay.
+173-B-P axe 2220 du PR 650 + 127.87 au PR 1200 + 135.6
+175. de RC 251-B-P Les Planches (Vufflens-la-Ville) à Vufflens-la-Ville.
+175-B-P axe 2231 du PR 150 + 31.9 au PR 225 + 276.3
+176. d'Aclens à RC 251-B-P Montilier (Mex).
+176-B-P axe 2232 du PR 25 + 109.8 au PR 275 + 217.1
+179. de Crissier à RC 151-B-P Croix de Plan (Bussigny-près-Lausanne).
+179-B-P axe 2500 du PR 500 + 62.8 au PR 600 + 38.6
+251. de Lausanne à frontière française Le Creux (Vallorbe).
+251-B-P axe 2500 du PR 0 + 15 au PR 500 + 62.8
+251-B-P axe 3100 du PR 0 + 9.15 au PR 625 + 140.35
+251-B-P axe 3100 du PR 700 + 176.4 au PR 1600 + 210.4
+251-B-P axe 3100 du PR 3375 + 230.9 au PR 3650 + 214.6
+252. d'Orbe à la jonction A9 Ballaigues.
+252-B-P axe 3220 du PR 0 + 15.25 au PR 1206 + 0
+254. d'Yverdon-les-Bains à frontière française (La Grand'Borne).
+254-B-P axe 3250 du PR 0 + 6.7 au PR 2418 + 0
+257. de RC 254-B-P col des Etroits à limite neuchâteloise (Val-de-Travers).
+257-B-P axe 3260 du PR 0 + 5.3 au PR 340 + 0
+271. de RC 401-B-P Yverdon-les-Bains à Rances.
+271-B-P axe 3230 du PR 0 + 5.7 au PR 400 + 45.1
+276. d'Orbe à Yverdon-les-Bains.
+276-B-P axe 3210 du PR 700 + 180.35 au PR 1250 + 28.8
+288. d'Orny à RC 276-B-P jonction A 9 Orbe.
+288-B-P axe 3140 du PR 125 + 192.4 au PR 700 + 269.25
+288-B-P axe 3160 du PR 1475 + 3.2 au PR 1750 + 239.95
+Page 3/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+289. du Moulin Bornu (Pompaples) au Sous Les Monts (Gressy).
+289-B-P axe 3140 du PR 0 + 3.7 au PR 125 + 192.4
+293. de Vuarrens à Orbe.
+293-B-P axe 3160 du PR 850 + 95.5 au PR 1400 + 192.8
+293-B-P axe 3170 du PR 0 + 4.1 au PR 425 + 255.85
+293-B-P axe 3173 du PR 25 + 2.75 au PR 0 + 4.75
+299. d'Echallens à Penthéréaz.
+299-B-P axe 3160 du PR 0 + 4.8 au PR 0 + 229.2
+303. de RC 317-B-P Sullens à Bavois.
+303-B-P axe 3150 du PR 400 + 79.8 au PR 575 + 69.3
+305. de La Sarraz à Goumoens-la-Ville.
+305-B-P axe 3130 du PR 0 + 4.25 au PR 700 + 116.4
+306. de Cossonay Gare à Echallens.
+306-B-P axe 3123 du PR 550 + 30.7 au PR 1050 + 172.1
+309. de Penthaz à Eclépens.
+309-B-P axe 3124 du PR 0 + 4.6 au PR 50 + 134.8
+317. de RC 251-B-P Penthalaz à Cheseaux-sur-Lausanne.
+317-B-P axe 3120 du PR 0 + 19.7 au PR 675 + 116.05
+319. de Crissier à Cheseaux-sur-Lausanne.
+319-B-P axe 3111 du PR 0 + 12.1 au PR 375 + 45.15
+321. de Prilly centre à Prilly Chasseur.
+321-B-P axe 4111 du PR 0 + 3.75 au PR 50 + 198.15
+401. de Lausanne à Neuchâtel.
+401-B-P axe 4100 du PR 125 + 59.95 au PR 4620 + 0
+402. d'Yverdon-les-Bains à Estavayer-le-Lac (FR).
+402-B-P axe 4350 du PR 50 + 208.9 au PR 1100 + 0
+402-B-P axe 4350 du PR 4641 + 12 au PR 4641 + 476.60
+414. de RC 401-B-P Grange à Janin (Villars-le-Terroir) à Combremont-le-Grand.
+414-B-P axe 4130 du PR 0 + 4.3 au PR 950 + 176.4
+414-B-P axe 4130 du PR 969 + 4.8 au PR 1275 + 235.2
+414-B-P axe 4130 du PR 1762 + 4.6 au PR 1762 + 229.15
+414-B-P axe 4360 du PR 250 + 171.6 au PR 250 + 196.8
+422. d'Yverdon-les-Bains à Thierrens.
+422-B-P axe 4290 du PR 0 + 6.85 au PR 1525 + 205.5
+429. de Vuarrens à Bioley-Magnoux.
+429-B-P axe 4131 du PR 50 + 108 au PR 100 + 195.8
+429-B-P axe 4131 du PR 825 + 142.4 au PR 816 + 4.7
+436. de Vuarrens à Possens.
+436-B-P axe 4131 du PR 100 + 195.8 au PR 800 + 149.5
+440. d'Echallens à RC 501-B-P Les Novalles (Poliez-le-Grand).
+440-B-P axe 4120 du PR 0 + 13 au PR 250 + 234
+441. de Poliez-le-Grand à Poliez-Pittet.
+441-B-P axe 4120 du PR 250 + 234 au PR 375 + 60.8
+448. de Lausanne à Cheseaux-sur-Lausanne.
+448-B-P axe 4110 du PR 0 + 6.4 au PR 775 + 119.5
+Page 4/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+449. de Prilly Chasseur à En Coppoz (Le Mont-sur-Lausanne) y compris route du Châtelard.
+449-B-P axe 4111 du PR 50 + 198.15 au PR 250 + 233.2
+449-B-P axe 4112 du PR 0 + 8 au PR 225 + 205
+450. Le Mont-sur-Lausanne.
+450-B-P axe 4112 du PR 248 + 8.8 au PR 277 + 0
+501. de Lausanne à Estavayer-le-Lac (FR).
+501-B-P axe 4240 du PR 0 + 16 au PR 0 + 1350
+501-B-P axe 4250 du PR 0 + 6.3 au PR 2325 + 223
+502. d'Estavayer-le-Lac (FR) à Sugiez (FR).
+502-B-P axe 4350 du PR 2450 + 0 au PR 2900 + 0
+502-B-P axe 4350 du PR 2970 + 0 au PR 3125 + 0
+503. d'Avenches à limite fribourgeoise La Sauge.
+503-B-P axe 4350 du PR 3375 + 0 au PR 4640 + 0
+503-B-P axe 4460 du PR 0 + 16.3 au PR 400 + 209.9
+517. de Payerne à limite fribourgeoise Bussy.
+517-B-P axe 4440 du PR 150 + 43.5 au PR 247 + 0
+524. de RC 601-B-P Champ Nouveau (Payerne) à RC 513-C-P giratoire de l'Aviation (Payerne).
+524-B-P axe 4590 du PR 1775 + 135 au PR 2125 + 190.15
+537. de Thierrens à Moudon.
+537-B-P axe 4280 du PR 875 + 62.15 au PR 925 + 226
+537-B-P axe 4290 du PR 1525 + 205.5 au PR 2250 + 196.85
+541. Moudon de RC 543-B-P à RC 537-B-P.
+541-B-P axe 4280 du PR 825 + 193.7 au PR 875 + 62.15
+543. de Possens à Moudon.
+543-B-P axe 4280 du PR 0 + 7.4 au PR 825 + 193.7
+543-B-P axe 4560 du PR 2450 + 188 au PR 2500 + 297.85
+543-B-P axe 4560 du PR 2531 + 3.4 au PR 2531 + 226.45
+559. du Mont-sur-Lausanne à RC 601-B-P En Marin.
+559-B-P axe 4251 du PR 0 + 5.45 au PR 550 + 21.7
+601. de Lausanne à Berne.
+601-B-P axe 4500 du PR 0 + 14 au PR 4826 + 0
+601-B-P axe 4500 du PR 5317 + 0 au PR 5926 + 0
+601-B-P axe 4500 du PR 9000 + 5.6 au PR 9000 + 148.4
+601-B-P axe 4500 du PR 9002 + 4.7 au PR 9002 + 139
+601-B-P axe 4500 du PR 9004 + 6.1 au PR 9004 + 180.2
+601-B-P axe 4500 du PR 9006 + 5.65 au PR 9006 + 123.5
+601-B-P axe 4500 du PR 9008 + 6 au PR 9009 + 0
+601-B-P axe 4500 du PR 9010 + 8.15 au PR 9010 + 123.5
+601-B-P axe 4500 du PR 9012 + 4.5 au PR 9012 + 255
+601-B-P axe 4500 du PR 9014 + 0 au PR 9014 + 179.05
+601-B-P axe 4500 du PR 9016 + 0 au PR 9016 + 228.2
+601-B-P axe 4500 du PR 9018 + 2.7 au PR 9018 + 181.9
+601-B-P axe 4500 du PR 9020 + 0 au PR 9020 + 178
+601-B-P axe 4500 du PR 9022 + 0 au PR 9022 + 276.8
+601-B-P axe 4500 du PR 9024 + 3.5 au PR 9025 + 0
+601-B-P axe 4500 du PR 9026 + 0 au PR 9026 + 267.2
+601-B-P axe 4500 du PR 9028 + 0 au PR 9028 + 203.1
+601-B-P axe 4500 du PR 9030 + 11.1 au PR 9031 + 0
+601-B-P axe 4500 du PR 9032 + 0 au PR 9033 + 0
+601-B-P axe 4500 du PR 9035 + 0 au PR 9035 + 179.7
+601-B-P axe 4500 du PR 9039 + 0 au PR 9039 + 126.05
+Page 5/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+601-B-P axe 4500 du PR 9041 + 3 au PR 9042 + 0
+601-B-P axe 4500 du PR 9043 + 0 au PR 9043 + 154.2
+601-B-P axe 4582 du PR 751 + 4.2 au PR 775 + 0
+601-B-P axe 4582 du PR 776 + 0 au PR 800 + 0
+602. d'Avenches à Fribourg.
+602-B-P axe 4462 du PR 425 + 0 au PR 700 + 271.8
+608. de RC 601-B-P Champ Nouveau (Payerne) à Fribourg.
+608-B-P axe 4590 du PR 1575 + 0 au PR 1775 + 135
+609. de Payerne à Romont (FR).
+609-B-P axe 4585 du PR 775 + 0 au PR 1175 + 0
+609-B-P axe 4586 du PR 0 + 4.5 au PR 426 + 0
+618. de Lucens à Romont (FR).
+618-B-P axe 4580 du PR 235 + 0 au PR 1025 + 223.1
+626. d'Oron-la-Ville à Moudon.
+626-B-P axe 4560 du PR 1162 + 3.9 au PR 1300 + 0
+626-B-P axe 4560 du PR 2122 + 0 au PR 2300 + 222.3
+636. de RC 701-B-P Bretonnaire (Essertes) à RC 601-B-P Les Brits (Syens).
+636-B-P axe 4540 du PR 0 + 9.05 au PR 1000 + 66.6
+636-B-P axe 4540 du PR 1062 + 3 au PR 1075 + 155.25
+642. de RC 601-B-P En Marin à La Claie-aux-Moines.
+642-B-P axe 4251 du PR 550 + 21.7 au PR 800 + 238.35
+701. de Lausanne à Bulle (FR).
+701-B-P axe 4530 du PR 0 + 16.5 au PR 1990 + 0
+702. de Bulle (FR) à Saanen (BE).
+702-B-P axe 5300 du PR 3895 + 0 au PR 5670 + 0
+705. de limite valaisanne (Vionnaz) à Château-d'Oex.
+705-B-P axe 5100 du PR 3900 + 25.75 au PR 4050 + 114.2
+705-B-P axe 5200 du PR 200 + 189.9 au PR 3425 + 122.85
+705-B-P axe 5400 du PR 234 + 0 au PR 0 + 6.4
+706. du Sépey à Gstaad (BE).
+706-B-P axe 5210 du PR 0 + 5.65 au PR 1431 + 0
+709. Leysin à La Forclaz.
+709-B-P axe 5211 du PR 0 + 5.95 au PR 435 + 0
+714. de Bex à Massongex (VS).
+714-B-P axe 5170 du PR 0 + 16.4 au PR 117 + 0
+717. de limite valaisanne pont sur le Rhône (Collombey) à Panex sur Ollon.
+717-B-P axe 5160 du PR 154 + 28.4 au PR 391 + 0
+719. d'Ollon à La Barboleusaz.
+719-B-P axe 5161 du PR 0 + 10.8 au PR 1425 + 110
+719-B-P axe 5161 du PR 2803 + 2.2 au PR 2803 + 171.4
+725. de RC 780-B-P Les Fourches à la Porte du Scex (VS).
+725-B-P axe 5150 du PR 375 + 29.7 au PR 597 + 0
+726. de Rennaz aux abords de Crebelley.
+726-B-P axe 5151 du PR 0 + 8.45 au PR 275 + 189.9
+Page 6/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+734. de Clarens à Châtel-Saint-Denis (FR).
+734-B-P axe 5110 du PR 400 + 163.2 au PR 400 + 610.06
+734-B-P axe 5115 du PR 0 + 5.35 au PR 125 + 43.4
+735 de Montreux à Blonay (Tercier).
+735-B-P axe 5110 du PR 400 + 610.06 au PR 625 + 139.95
+737. de La Tour-de-Peilz à Chernex.
+737-B-P axe 5115 du PR 125 + 43.4 au PR 275 + 37.3
+742. de Vevey à Blonay.
+742-B-P axe 5110 du PR 175 + 203.2 au PR 400 + 163.2
+742-B-P axe 5111 du PR 0 + 3.3 au PR 150 + 213.15
+742-B-P axe 5112 du PR 0 + 8.45 au PR 0 + 684.85
+743. de RC 744-B-P Terraux (Corsier) à RC 742-B-P Saint-Légier.
+743-B-P axe 5110 du PR 0 + 16.7 au PR 175 + 203.2
+744. de Vevey à Châtel-Saint-Denis (FR).
+744-B-P axe 4520 du PR 0 + 21.2 au PR 1120 + 0
+749. de Jongny à Oron-la-Ville.
+749-B-P axe 4560 du PR 0 + 2.85 au PR 128 + 0
+749-B-P axe 4560 du PR 725 + 0 au PR 1150 + 106.5
+758. de Vevey à Forel.
+758-B-P axe 4550 du PR 0 + 13.4 au PR 1100 + 97.45
+762. de Savigny à RC 758-B-P Le Pigeon (Forel).
+762-B-P axe 4525 du PR 0 + 11.95 au PR 325 + 101.6
+770. de Lutry au Landar.
+770-B-P axe 4512 du PR 0 + 7.55 au PR 300 + 172.1
+773. de Lausanne à Grandvaux (route des Monts-de-Lavaux).
+773-B-P axe 4521 du PR 575 + 210.88 au PR 850 + 305.75
+777. de RC 1-B-P La Bourdonnette à Lutry.
+777-B-P axe 2550 du PR 350 + 194.3 au PR 510 + 0
+777-B-P axe 2550 du PR 511 + 10 au PR 1100 + 283.25
+780. de Lausanne à Saint-Maurice (VS).
+780-B-P axe 5100 du PR 44 + 14 au PR 3900 + 25.75
+780-B-P axe 5100 du PR 4061 + 8.4 au PR 5332 + 0
+780-B-P axe 5100 du PR 5333 + 7.95 au PR 5333 + 228.83
+784. de Les Moulins (Château-d'Oex) à RC 705-B-P La Rosette.
+784-B-P axe 5311 du PR 0 + 4.1 au PR 100 + 232.65
+
+Page 7/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+B. Routes principales du réseau complémentaire:
+21. de Givrins à RC 32-C-P La Cézille (Bassins).
+21-C-P axe 2120 du PR 600 + 158.05 au PR 650 + 37.8
+24. de Nyon à Arzier.
+24-C-P axe 2120 du PR 800 + 72.7 au PR 875 + 81.7
+25. d'Arzier à Saint-Cergue.
+25-C-P axe 2120 du PR 875 + 81.7 au PR 1700 + 241.55
+26. de Gland au Brassus (Le Chenit).
+26-C-P axe 2120 du PR 250 + 211 au PR 425 + 194.9
+26-C-P axe 2130 du PR 1150 + 96.65 au PR 2625 + 210.3
+30. de Nyon à Cottens (route de l'Etraz).
+30-C-P axe 2110 du PR 0 + 11.2 au PR 75 + 176.9
+32. de Luins à Bassins.
+32-C-P axe 2120 du PR 425 + 194.9 au PR 600 + 158.05
+32-C-P axe 2131 du PR 0 + 3.3 au PR 125 + 207.09
+33. de RC 21-C-P Bois-de-Chênes au Muids.
+33-C-P axe 2120 du PR 650 + 37.8 au PR 800 + 72.7
+42. de Gimel à RC151-B-P L'Isle.
+42-C-P axe 2150 du PR 950 + 108.7 au PR 1075 + 183.6
+45. de Gimel à Saint-George.
+45-C-P axe 2150 du PR 1075 + 183.6 au PR 1500 + 144.95
+47. de Rolle à Gimel.
+47-C-P axe 2143 du PR 0 + 6.75 au PR 800 + 184.35
+66. d'Apples à Cottens.
+66-B-P axe 2215 du PR 0 + 3.25 au PR 0 + 205.7
+75. de Morges à Cottens.
+75-C-P axe 2213 du PR 80 + 10 au PR 850 + 143.2
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-C-P axe 2550 du PR 100 + 195 au PR 350 + 194.3
+84. des Charbonnières à frontière française (Bois d'Amont).
+84-C-P axe 2312 du PR 0 + 3.35 au PR 1300 + 214.85
+90. du Pont au Brassus.
+90-C-P axe 2310 du PR 0 + 4.3 au PR 200 + 94.8
+151. de Lausanne à frontière française (Mouthe).
+151-C-P axe 2230 du PR 1000 + 3.85 au PR 1000 + 168.1
+151-C-P axe 2230 du PR 1018 + 6.55 au PR 1200 + 15.3
+151-C-P axe 2555 du PR 0 + 22 au PR 230 + 152.2
+151-C-P axe 2556 du PR 0 + 27 au PR 0 + 951.65
+153. de Croy à Pétra Félix (L'Abbaye).
+153-C-P axe 2420 du PR 0 + 0.2 au PR 1400 + 61.55
+153-C-P axe 2420 du PR 1407 + 3.3 au PR 1407 + 134.55
+153-C-P axe 2420 du PR 1421 + 3 au PR 1421 + 157
+165. de Cossonay à Cuarnens.
+165-C-P axe 2410 du PR 325 + 175.1 au PR 650 + 121.35
+Page 8/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+178. de RC 179-B-P Croix de Plan (Bussigny-près-Lausanne) à RC 251-B-P Villars-Sainte-Croix.
+178-C-P axe 3112 du PR 0 + 11 au PR 125 + 127.2
+251. de Lausanne à frontière française Le Creux (Vallorbe).
+251-C-P axe 3100 du PR 1600 + 210.4 au PR 3375 + 230.9
+253. de RC 252-B-P Bois à Grivaz (Les Clées) à RC 401-B-P Les Oux.
+253-C-P axe 3221 du PR 406 + 6.65 au PR 1475 + 20
+276. d'Orbe à Yverdon-les-Bains.
+276-C-P axe 3210 du PR 575 + 14.15 au PR 600 + 27.3
+276-C-P axe 3210 du PR 1250 + 28.8 au PR 2050 + 144.5
+282. de RC 251-C-P Derrière Monfrioud (Bretonnières) à La Russille (Les Clées).
+282-C-P axe 3221 du PR 350 + 146.1 au PR 350 + 187.2
+284. de Croy à Orbe.
+284-C-P axe 3210 du PR 0 + 0.2 au PR 575 + 14.15
+284-C-P axe 3210 du PR 1994 + 3.35 au PR 1994 + 54.75
+289. du Moulin Bornu (Pompaples) au Sous Les Monts (Gressy).
+289-C-P axe 3150 du PR 1050 + 226 au PR 2150 + 238.7
+293. de Vuarrens à Orbe.
+293-C-P axe 3160 du PR 1400 + 192.8 au PR 1450 + 123.6
+303. de RC 317-B-P Sullens à Bavois.
+303-C-P axe 3150 du PR 0 + 5.05 au PR 200 + 63.7
+303-C-P axe 3150 du PR 575 + 69.3 au PR 1050 + 226
+312. de Bettens à Assens.
+312-C-P axe 3114 du PR 0 + 5.6 au PR 150 + 14.9
+313. de RC 251-B-P Villars-Sainte-Croix à RC 306-B-P Blanc Perey (Saint-Barthélemy).
+313-C-P axe 3112 du PR 125 + 127.2 au PR 475 + 240.75
+313-C-P axe 3112 du PR 500 + 3.4 au PR 675 + 35.45
+401. de Lausanne à Neuchâtel.
+401-C-P axe 4100 du PR 0 + 12.65 au PR 125 + 59.95
+501. de Lausanne à Estavayer-le-Lac (FR).
+501-C-P axe 4250 du PR 2325 + 223 au PR 2750 + 0
+501-C-P axe 4250 du PR 2925 + 0 au PR 3508 + 0
+502. d'Estavayer-le-Lac (FR) à Sugiez (FR).
+502-C-P axe 4465 du PR 225 + 162 au PR 350 + 209.8
+505. de RC 601-B-P Le Russalet (Avenches) à Montet, y compris embranchement de Faoug.
+505-C-P axe 4464 du PR 0 + 4.3 au PR 375 + 250.8
+507. de Vallamand-Dessous à Cudrefin.
+507-C-P axe 4469 du PR 0 + 3.3 au PR 425 + 178
+513. de Payerne à Chevroux.
+513-C-P axe 4451 du PR 150 + 176.32 au PR 882 + 0
+518. de RC 601-B-P Corcelles-près-Payerne à Estavayer-le-Lac (FR).
+518-C-P axe 4450 du PR 0 + 9.1 au PR 583 + 0
+519. de Combremont-le-Grand à Payerne.
+519-C-P axe 4390 du PR 1241 + 0 au PR 1350 + 213.9
+Page 9/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+521. de Granges-près-Marnand à limite fribourgeoise (Ménières).
+521-C-P axe 4583 du PR 1075 + 181.2 au PR 1250 + 0
+522. de Marnand à Sassel.
+522-C-P axe 4583 du PR 975 + 39 au PR 1075 + 181.2
+524. de RC 601-B-P Champ Nouveau (Payerne) à RC 513-C-P giratoire de l'Aviation (Payerne).
+524-C-P axe 4590 du PR 2125 + 190.15 au PR 2300 + 35.6
+607. de Payerne à Fribourg.
+607-C-P axe 4591 du PR 1550 + 0 au PR 1650 + 298.7
+632. de RC 601-B-P Ussières à RC 701-B-P Châtillens.
+632-C-P axe 4270 du PR 1175 + 45.6 au PR 1325 + 38.65
+725. de RC 780-B-P Les Fourches à la Porte du Scex (VS).
+725-C-P axe 5150 du PR 0 + 9 au PR 375 + 29.7
+725-C-P axe 5150 du PR 598 + 6.4 au PR 598 + 219.35
+734. de Clarens à Châtel-Saint-Denis (FR).
+734-C-P axe 5112 du PR 350 + 244.8 au PR 450 + 228.95
+734-C-P axe 5123 du PR 0 + 12.3 au PR 644 + 0
+737. de La Tour-de-Peilz à Chernex.
+737-C-P axe 5114 du PR 0 + 4.4 au PR 200 + 69.5
+740. de Vevey à Blonay (Champ Savau).
+740-C-P axe 5112 du PR 0 + 684.85 au PR 350 + 244.8
+773. de Lausanne à Grandvaux (route des Monts-de-Lavaux).
+773-C-P axe 4521 du PR 0 + 10 au PR 575 + 210.88
+
+Page 10/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+C. Routes secondaires du réseau complémentaire:
+3. de Tannay à limite genevoise (Sauverny).
+3-C-S axe 1112 du PR 275 + 191 au PR 400 + 167
+4. de Crans-près-Céligny à Eysins.
+4-C-S axe 1114 du PR 75 + 50.9 au PR 100 + 134.21
+4-C-S axe 1115 du PR 0 + 8.05 au PR 225 + 177.35
+6. de Coppet à frontière française (Divonne).
+6-C-S axe 1113 du PR 0 + 4.11 au PR 150 + 151
+7. de Chavannes-de-Bogis à Chavannes-des-Bois.
+7-C-S axe 1112 du PR 0 + 15 au PR 275 + 191
+8. de Crans-près-Céligny à Crassier.
+8-C-S axe 1114 du PR 100 + 134.21 au PR 257 + 0
+8-C-S axe 1114 du PR 324 + 0 au PR 400 + 137.45
+9. de RC 1-B-P (route du Lac) à Crans-près-Céligny.
+9-C-S axe 1114 du PR 0 + 5.5 au PR 75 + 50.9
+10. d'Eysins à Arnex-sur-Nyon.
+10-C-S axe 1115 du PR 244 + 3.3 au PR 275 + 30.15
+15. d'Eysins à Grens.
+15-C-S axe 1122 du PR 0 + 3.05 au PR 175 + 50
+17. de Chéserex à RC 96-C-S L'Asse (Nyon).
+17-C-S axe 1125 du PR 0 + 3.55 au PR 300 + 254.4
+21. de Givrins à RC 32-C-P La Cézille (Bassins).
+21-C-S axe 2115 du PR 575 + 231 au PR 625 + 119.9
+21-C-S axe 2115 du PR 638 + 4.4 au PR 775 + 244.55
+21-C-S axe 2115 du PR 801 + 5.5 au PR 801 + 125
+23. de Grens à Genolier.
+23-C-S axe 2115 du PR 375 + 256.95 au PR 575 + 231
+24. de Nyon à Arzier.
+24-C-S axe 2114 du PR 0 + 18.15 au PR 550 + 83
+26. de Gland au Brassus (Le Chenit).
+26-C-S axe 2130 du PR 0 + 3.42 au PR 1150 + 96.65
+32. de Luins à Bassins.
+32-C-S axe 2126 du PR 0 + 3.5 au PR 300 + 249.6
+34. du Muids à Marchissy.
+34-C-S axe 2127 du PR 250 + 152.4 au PR 550 + 75.9
+39. de Rolle à Burtigny.
+39-C-S axe 2132 du PR 0 + 3.4 au PR 25 + 245.78
+39-C-S axe 2132 du PR 51 + 6.4 au PR 500 + 244.2
+39-C-S axe 2133 du PR 75 + 21.9 au PR 75 + 61.5
+40. de Bursins à RC 47-C-P contour du Paradis (Mont-sur-Rolle).
+40-C-S axe 2133 du PR 0 + 6.35 au PR 75 + 21.9
+40-C-S axe 2133 du PR 75 + 61.5 au PR 375 + 234.95
+41. de Rolle à Tartegnin.
+41-C-S axe 2134 du PR 0 + 2.75 au PR 75 + 174.7
+Page 11/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+42. de Gimel à RC151-B-P L'Isle.
+42-C-S axe 2245 du PR 175 + 154.45 au PR 1325 + 126.25
+51. de RC 47-C-P Les Granges (Mont-sur-Rolle) à Aubonne.
+51-C-S axe 2145 du PR 0 + 3.15 au PR 425 + 109.32
+58. d'Etoy à Bière.
+58-C-S axe 2154 du PR 650 + 186.9 au PR 775 + 190.5
+60. de Saint-Prex à Berolle.
+60-C-S axe 2157 du PR 0 + 7.35 au PR 425 + 86.3
+60-C-S axe 2157 du PR 425 + 167.4 au PR 1125 + 80.75
+63. de RC 151-B-P Tuilerie de Commune (Pampigny) à Montricher.
+63-C-S axe 2243 du PR 175 + 174.55 au PR 325 + 138.75
+66. d'Apples à Cottens.
+66-C-S axe 2215 du PR 0 + 205.7 au PR 300 + 103.05
+67. de Morges à Bière.
+67-C-S axe 2211 du PR 0 + 5.1 au PR 0 + 365
+67-C-S axe 2211 du PR 45 + 6 au PR 500 + 298.2
+69. de Morges à Lavigny.
+69-C-S axe 2157 du PR 425 + 86.3 au PR 425 + 167.4
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-C-S axe 2214 du PR 200 + 108.7 au PR 225 + 215.05
+76-C-S axe 2222 du PR 350 + 169.45 au PR 400 + 233.1
+76-C-S axe 2223 du PR 25 + 185.7 au PR 225 + 246.45
+77. de Morges à Aclens.
+77-C-S axe 2217 du PR 0 + 8 au PR 125 + 50
+78. de Morges à RC 151-B-P Bussigny-près-Lausanne.
+78-C-S axe 2214 du PR 225 + 215.05 au PR 500 + 271.35
+78-C-S axe 2222 du PR 150 + 6 au PR 350 + 169.45
+80. de RC 78-B-P Lonay à Echandens.
+80-C-S axe 2223 du PR 0 + 13.7 au PR 25 + 185.7
+81. de RC 1-B-P Saint-Sulpice à RC 76-B-P Ecublens.
+81-C-S axe 2552 du PR 0 + 5.05 au PR 200 + 270.9
+85. du Séchey (Le Lieu) à RC 151-B-P Chalet du Bonhomme (Le Lieu).
+85-C-S axe 2315 du PR 0 + 3.45 au PR 150 + 17.6
+85-C-S axe 2315 du PR 153 + 4.1 au PR 153 + 234.35
+86. de L'Orient (route des Crêtets) au Sentier.
+86-C-S axe 2314 du PR 0 + 3.3 au PR 100 + 89.3
+94. de Grens à Chéserex.
+94-C-S axe 1122 du PR 175 + 50 au PR 325 + 35.8
+95. de RC 1-B-P Morges à RC 78-B-P Lonay.
+95-C-S axe 2221 du PR 0 + 5 au PR 25 + 218.55
+96. de Nyon à Trélex.
+96-C-S axe 2115 du PR 0 + 7.5 au PR 200 + 31.1
+151. de Lausanne à frontière française (Mouthe).
+151-C-S axe 2230 du PR 500 + 86.6 au PR 1000 + 3.85
+Page 12/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+159. de RC 151-B-P Combes du Cerisier (Mont-la-Ville) à Romainmôtier.
+159-C-S axe 2418 du PR 0 + 3.95 au PR 125 + 11
+161. de Mont-la-Ville à La Sarraz.
+161-C-S axe 2411 du PR 500 + 209.35 au PR 409 + 7.3
+162. de Moiry à La Praz.
+162-C-S axe 2411 du PR 500 + 209.35 au PR 725 + 250.1
+166. de L'Isle à Grancy.
+166-C-S axe 2234 du PR 0 + 3.5 au PR 175 + 45.55
+174. de Gollion à Cossonay Gare.
+174-C-S axe 2238 du PR 0 + 2.9 au PR 300 + 256.2
+176. d'Aclens à RC 251-B-P Montilier (Mex).
+176-C-S axe 2232 du PR 0 + 4.3 au PR 25 + 109.8
+181. de Renens à Prilly.
+181-C-S axe 2557 du PR 0 + 3.4 au PR 75 + 178.3
+253. de RC 252-B-P Bois à Grivaz (Les Clées) à RC 401-B-P Les Oux.
+253-C-S axe 3221 du PR 1475 + 20 au PR 1475 + 65.7
+253-C-S axe 3221 du PR 1483 + 18.12 au PR 2700 + 129.5
+256. de RC 257-B-P Combe de Noirvaux à limite neuchâteloise Les Rochettes.
+256-C-S axe 3261 du PR 0 + 3.4 au PR 363 + 0
+258. de Bullet à Sainte-Croix.
+258-C-S axe 3257 du PR 1775 + 242.85 au PR 2250 + 54.3
+258-C-S axe 3257 du PR 2257 + 3.5 au PR 2257 + 60.9
+259. de RC 254-B-P sous Sainte-Croix à RC 260-C-S La Magnena (Mauborget).
+259-C-S axe 3257 du PR 1250 + 161.15 au PR 1775 + 242.85
+260. de Grandson à limite neuchâteloise Nouvelle Censière.
+260-C-S axe 3257 du PR 0 + 3 au PR 1250 + 161.15
+263. de RC 401-B-P Corcelettes (Grandson) à Champagne.
+263-C-S axe 3254 du PR 0 + 15 au PR 125 + 121.4
+265. de Concise à limite neuchâteloise (Montalchez).
+265-C-S axe 3255 du PR 0 + 3 au PR 734 + 0
+278. de RC 251-C-P croisée des Fourches (Arnex-sur-Orbe) à Baulmes.
+278-C-S axe 3142 du PR 0 + 3.1 au PR 475 + 149.4
+278-C-S axe 3224 du PR 0 + 4.75 au PR 600 + 53.25
+282. de RC 251-C-P Derrière Monfrioud (Bretonnières) à La Russille (Les Clées).
+282-C-S axe 3221 du PR 0 + 6.35 au PR 350 + 146.1
+282-C-S axe 3221 du PR 350 + 187.2 au PR 405 + 0
+282-C-S axe 3221 du PR 2778 + 2.7 au PR 2778 + 27.35
+294. de Penthéréaz à Ependes.
+294-C-S axe 3160 du PR 575 + 39.55 au PR 850 + 95.5
+294-C-S axe 3173 du PR 25 + 2.75 au PR 275 + 47.2
+296. de Suchy à Gressy.
+296-C-S axe 3172 du PR 221 + 3.85 au PR 550 + 81.7
+296-C-S axe 3172 du PR 560 + 3.15 au PR 725 + 139.7
+299. d'Echallens à Penthéréaz.
+299-C-S axe 3160 du PR 0 + 229.2 au PR 575 + 39.55
+Page 13/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+300. de RC 293-B-P Champ de Vaud à RC 294-C-S Bois du Buron (Penthéréaz).
+300-C-S axe 3170 du PR 451 + 4.15 au PR 550 + 171
+305. de La Sarraz à Goumoens-la-Ville.
+305-C-S axe 3130 du PR 713 + 4 au PR 1000 + 213.65
+306. de Cossonay Gare à Echallens.
+306-C-S axe 3123 du PR 0 + 14.45 au PR 550 + 30.7
+309. de Penthaz à Eclépens.
+309-C-S axe 3124 du PR 325 + 200 au PR 675 + 140
+313. de RC 251-B-P Villars-Sainte-Croix à RC 306-B-P Blanc Perey (Saint-Barthélemy).
+313-C-S axe 3112 du PR 675 + 35.45 au PR 850 + 110.3
+320. de Prilly à RC 401-B-P La Fleur de Lys (Prilly).
+320-C-S axe 2557 du PR 131 + 8.45 au PR 250 + 156.95
+407. de Pomy à Yvonand.
+407-C-S axe 4352 du PR 0 + 15.7 au PR 775 + 56.8
+408. d'Yvonand à Combremont-le-Petit.
+408-C-S axe 4368 du PR 0 + 8.9 au PR 1150 + 102.1
+410. de Prahins à limite fribourgeoise (Murist).
+410-C-S axe 4130 du PR 1300 + 3.5 au PR 1404 + 0
+410-C-S axe 4130 du PR 1686 + 74.6 au PR 1750 + 113.8
+410-C-S axe 4373 du PR 919 + 0 au PR 1300 + 139.1
+418. d'Ogens à Yvonand.
+418-C-S axe 4360 du PR 500 + 39.9 au PR 1400 + 233
+424. de Fey à Pomy.
+424-C-S axe 4136 du PR 0 + 2.5 au PR 200 + 139.7
+424-C-S axe 4136 du PR 215 + 2.9 au PR 650 + 16.7
+425. de RC 422-B-P Calamin (Pomy) à Ursins.
+425-C-S axe 4138 du PR 0 + 3.4 au PR 50 + 27.8
+426. de RC 401-B-P Le Moulin (Gressy) à RC 422-B-P Fréte (Pomy).
+426-C-S axe 4141 du PR 0 + 3.6 au PR 150 + 53.6
+428. d'Essertines-sur-Yverdon à Bercher.
+428-C-S axe 4133 du PR 341 + 4.2 au PR 675 + 288.45
+429. de Vuarrens à Bioley-Magnoux.
+429-C-S axe 4132 du PR 0 + 3.1 au PR 425 + 95
+429-C-S axe 4134 du PR 300 + 169.13 au PR 575 + 88
+431. de Bercher à RC 429-C-S La Tuilière d'Oppens.
+431-C-S axe 4135 du PR 0 + 3.75 au PR 300 + 7.8
+439. de Bottens à Fey.
+439-C-S axe 4121 du PR 300 + 163.3 au PR 975 + 117.7
+446. de Cheseaux-sur-Lausanne à Cugy.
+446-C-S axe 4113 du PR 0 + 16 au PR 325 + 218.9
+502. d'Estavayer-le-Lac (FR) à Sugiez (FR).
+502-C-S axe 4465 du PR 0 + 6.8 au PR 225 + 162
+502-C-S axe 4465 du PR 350 + 209.8 au PR 605 + 0
+Page 14/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+505. de RC 601-B-P Le Russalet (Avenches) à Montet, y compris embranchement de Faoug.
+505-C-S axe 4464 du PR 663 + 4.5 au PR 900 + 103.9
+513. de Payerne à Chevroux.
+513-C-S axe 4451 du PR 0 + 12.1 au PR 150 + 176.32
+514. de Corcelles-près-Payerne à Ressudens (Grandcour).
+514-C-S axe 4453 du PR 325 + 71.4 au PR 550 + 190.1
+514-C-S axe 4455 du PR 191 + 5.8 au PR 425 + 97.8
+516. de Payerne (casernes) à RC 514-C-S Pont-Neuf.
+516-C-S axe 4453 du PR 0 + 6.45 au PR 325 + 71.4
+517. de Payerne à limite fribourgeoise Bussy.
+517-C-S axe 4440 du PR 0 + 10.1 au PR 150 + 43.5
+520. de Lucens à Granges-près-Marnand.
+520-C-S axe 4393 du PR 0 + 3.6 au PR 225 + 0
+520-C-S axe 4393 du PR 600 + 0 au PR 700 + 229.5
+522. de Marnand à Sassel.
+522-C-S axe 4391 du PR 0 + 7.6 au PR 25 + 110.75
+523. de Granges-près-Marnand à RC 527-C-S Combremont-le-Petit.
+523-C-S axe 4391 du PR 25 + 110.75 au PR 247 + 0
+523-C-S axe 4391 du PR 667 + 0 au PR 675 + 109.4
+527. de Lucens à RC 501-C-P Combremont-le-Petit.
+527-C-S axe 4385 du PR 0 + 3.3 au PR 502 + 0
+527-C-S axe 4385 du PR 615 + 0 au PR 625 + 220.6
+527-C-S axe 4391 du PR 675 + 109.4 au PR 700 + 166.5
+529. de RC 537-B-P Les Rutannes à Forel-sur-Lucens.
+529-C-S axe 4381 du PR 0 + 4.65 au PR 225 + 228.3
+529-C-S axe 4384 du PR 0 + 2.7 au PR 325 + 90.5
+542. de RC 601-B-P Chalet-à-Gobet à Saint-Cierges (route des Paysans).
+542-C-S axe 4260 du PR 0 + 5.4 au PR 750 + 261
+542-C-S axe 4260 du PR 776 + 5.2 au PR 1425 + 199.3
+542-C-S axe 4270 du PR 625 + 103 au PR 625 + 162.7
+543. de Possens à Moudon.
+543-C-S axe 4560 du PR 2402 + 3.9 au PR 2450 + 188
+543-C-S axe 4570 du PR 975 + 106.75 au PR 975 + 45.3
+545. de RC 501-B-P La Rose (Dommartin) à Hermenches.
+545-C-S axe 4272 du PR 0 + 3.35 au PR 375 + 161.25
+546. de Cugy à Chapelle-sur-Moudon.
+546-C-S axe 4252 du PR 0 + 3.35 au PR 725 + 101.1
+547. de Dommmartin à Poliez-Pittet.
+547-C-S axe 4124 du PR 20 + 4.5 au PR 175 + 51
+548. de Poliez-Pittet à RC 601-B-P Ussières.
+548-C-S axe 4120 du PR 375 + 60.8 au PR 450 + 91.75
+548-C-S axe 4253 du PR 0 + 6.3 au PR 125 + 218.2
+548-C-S axe 4270 du PR 125 + 147.85 au PR 250 + 162.2
+548-C-S axe 4270 du PR 400 + 65.45 au PR 625 + 103
+548-C-S axe 4270 du PR 625 + 162.7 au PR 1175 + 45.6
+
+Page 15/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+558. de Froideville à Bottens.
+558-C-S axe 4121 du PR 0 + 12.4 au PR 300 + 163.3
+563. de Bottens à Poliez-Pittet.
+563-C-S axe 4270 du PR 0 + 7 au PR 125 + 147.85
+611. de Villarzel à Sédeilles.
+611-C-S axe 4584 du PR 125 + 158 au PR 250 + 218.2
+612. de Villarzel à Rossens.
+612-C-S axe 4584 du PR 0 + 5.1 au PR 125 + 158
+613. de Prévonloup à Marnand.
+613-C-S axe 4582 du PR 0 + 3.9 au PR 175 + 41.5
+613-C-S axe 4583 du PR 290 + 3.25 au PR 975 + 39
+621. de RC 647-C-S Les Obèques (Curtilles) à Curtilles.
+621-C-S axe 4571 du PR 525 + 172 au PR 625 + 246
+624. de Moudon à limite fribourgeoise (Siviriez).
+624-C-S axe 4570 du PR 550 + 222.5 au PR 975 + 45.3
+626. d'Oron-la-Ville à Moudon.
+626-C-S axe 4560 du PR 2300 + 222.3 au PR 2375 + 260.8
+631. de RC 601-B-P Usine des Moilles à RC 636-B-P Praz Repos (Carrouge).
+631-C-S axe 4535 du PR 100 + 218.1 au PR 275 + 87.4
+632. de RC 601-B-P Ussières à RC 701-B-P Châtillens.
+632-C-S axe 4270 du PR 1330 + 3.2 au PR 1584 + 0
+632-C-S axe 4270 du PR 1585 + 0 au PR 1675 + 188.05
+637. de Montpreveyres à Servion.
+637-C-S axe 4534 du PR 0 + 5.2 au PR 475 + 196.15
+638. de Savigny à Mézières.
+638-C-S axe 4533 du PR 0 + 18.1 au PR 750 + 137.4
+639. de RC 601-B-P Chalet-à-Gobet à RC 701-B-P Les Cornes-de-Cerf.
+639-C-S axe 4532 du PR 0 + 5.3 au PR 500 + 271
+639-C-S axe 4532 du PR 526 + 3.4 au PR 725 + 165.35
+645. d'Oron-le-Châtel à limite fribourgeoise (Pont).
+645-C-S axe 4567 du PR 0 + 4.1 au PR 100 + 0
+647. de Chesalles-sur-Moudon à RC 621-C-S Les Obèques (Curtilles).
+647-C-S axe 4571 du PR 357 + 3.6 au PR 525 + 172
+705. de limite valaisanne (Vionnaz) à Château-d'Oex.
+705-C-S axe 5200 du PR 0 + 4.9 au PR 200 + 189.9
+705-C-S axe 5200 du PR 3440 + 7 au PR 3465 + 248.03
+711. de RC 780-B-P à Morcles.
+711-C-S axe 5172 du PR 0 + 5.05 au PR 124 + 0
+711-C-S axe 5172 du PR 125 + 3 au PR 275 + 75.75
+711-C-S axe 5172 du PR 1014 + 4.05 au PR 1022 + 0
+711-C-S axe 5172 du PR 1023 + 3 au PR 1042 + 0
+712. Lavey-Village.
+712-C-S axe 5171 du PR 0 + 0 au PR 25 + 109.85
+
+Page 16/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+714. de Bex à Massongex (VS).
+714-C-S axe 5164 du PR 0 + 6.3 au PR 100 + 22.2
+715. de Bex à La Barboleusaz.
+715-C-S axe 5161 du PR 1425 + 110 au PR 2800 + 0
+732. Montreux.
+732-C-S axe 5117 du PR 0 + 7 au PR 100 + 960.55
+735 de Montreux à Blonay (Tercier).
+735-C-S axe 5110 du PR 625 + 139.95 au PR 725 + 1880
+756. de RC 701-B-P Les Cornes de Cerf (Forel-Lavaux) à Palézieux-Village.
+756-C-S axe 4524 du PR 921 + 3.55 au PR 1400 + 196.9
+756-C-S axe 4532 du PR 725 + 165.35 au PR 775 + 226.85
+761. de RC 758-B-P Puidoux à Palézieux-Village.
+761-C-S axe 4553 du PR 0 + 5.45 au PR 825 + 191.9
+763. de Cully à Chardonne (route de la Corniche).
+763-C-S axe 4516 du PR 0 + 4.8 au PR 475 + 300.92
+763-C-S axe 4551 du PR 0 + 15 au PR 450 + 60.05
+764. de Cully à RC 758-B-P Les Cornes de Cerf (Forel).
+764-C-S axe 4524 du PR 175 + 161.15 au PR 900 + 173.25
+765. de Riex au sud de la Gare de Grandvaux.
+765-C-S axe 4524 du PR 0 + 6.7 au PR 175 + 161.15
+
+Page 17/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+D. Routes secondaires du réseau d'intérêt local:
+3. de Tannay à limite genevoise (Sauverny).
+3-IL-S axe 1111 du PR 0 + 3.7 au PR 325 + 37.5
+5. de RC 1-B-P (route du Lac) à Founex.
+5-IL-S axe 1116 du PR 0 + 5.1 au PR 73 + 0
+10. d'Eysins à Arnex-sur-Nyon.
+10-IL-S axe 1115 du PR 275 + 30.15 au PR 368 + 0
+14. de RC 12-B-P Les Crottes (Crassier) à La Rippe.
+14-IL-S axe 1110 du PR 1842 + 7 au PR 1897 + 0
+16. de Signy à RC 19-B-P (route Blanche).
+16-IL-S axe 1123 du PR 0 + 16.3 au PR 125 + 55.1
+18. de Gingins à RC 19-B-P (route Blanche).
+18-IL-S axe 1110 du PR 1500 + 167 au PR 1625 + 95.6
+21. de Givrins à RC 32-C-P La Cézille (Bassins).
+21-IL-S axe 2113 du PR 75 + 137.62 au PR 200 + 97.25
+22. de RC 23-C-S Bevières à Givrins.
+22-IL-S axe 2113 du PR 0 + 12.2 au PR 75 + 137.62
+23. de Grens à Genolier.
+23-IL-S axe 1124 du PR 0 + 6.9 au PR 150 + 146
+24. de Nyon à Arzier.
+24-IL-S axe 2114 du PR 550 + 83 au PR 775 + 69.95
+29. de Coinsins à Genolier.
+29-IL-S axe 2117 du PR 0 + 2.8 au PR 225 + 180.6
+34. du Muids à Marchissy.
+34-IL-S axe 2127 du PR 0 + 3.25 au PR 250 + 152.4
+36. de Dully à Luins.
+36-IL-S axe 2121 du PR 0 + 4 au PR 250 + 105.3
+37. de Bursinel à Gilly.
+37-IL-S axe 2123 du PR 50 + 208 au PR 225 + 182.3
+38. de RC 1-B-P Choisi (Bursinel) à Bursinel.
+38-IL-S axe 2123 du PR 0 + 3.5 au PR 50 + 208
+39. de Rolle à Burtigny.
+39-IL-S axe 2124 du PR 0 + 3.75 au PR 200 + 199.86
+42. de Gimel à RC151-B-P L'Isle.
+42-IL-S axe 2245 du PR 0 + 122.56 au PR 175 + 154.45
+43. de Longirod à Gimel.
+43-IL-S axe 2137 du PR 0 + 3.1 au PR 450 + 98.95
+44. de RC 47-C-P Le Pontet (Essertines-sur-Rolle) à Saint-Oyens.
+44-IL-S axe 2135 du PR 0 + 3.5 au PR 150 + 105
+46. de Saint-Oyens à Gimel.
+46-IL-S axe 2135 du PR 150 + 105 au PR 225 + 189.32
+Page 18/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+48. de Saubraz au Marchairuz.
+48-IL-S axe 2154 du PR 795 + 3.5 au PR 1375 + 145.3
+48-IL-S axe 2245 du PR 0 + 10.3 au PR 0 + 122.56
+50. de Perroy-Malessert à Bougy-Villars.
+50-IL-S axe 2144 du PR 0 + 2.75 au PR 125 + 90.83
+52. de Rolle à Féchy.
+52-IL-S axe 2141 du PR 0 + 5.9 au PR 225 + 209.94
+53. de Bougy-Villars à Aubonne.
+53-IL-S axe 2144 du PR 125 + 90.83 au PR 400 + 174.4
+57. de Buchillon à Etoy.
+57-IL-S axe 2155 du PR 0 + 11.3 au PR 175 + 217.9
+57-IL-S axe 2155 du PR 408 + 14.7 au PR 408 + 344.95
+58. d'Etoy à Bière.
+58-IL-S axe 2155 du PR 175 + 217.9 au PR 400 + 65.75
+59. d'Etoy à RC 60-C-S.
+59-IL-S axe 2156 du PR 0 + 5.25 au PR 150 + 119.6
+60. de Saint-Prex à Berolle.
+60-IL-S axe 2242 du PR 0 + 3.5 au PR 200 + 77.95
+61. de Saint-Livres à L'Isle.
+61-IL-S axe 2241 du PR 0 + 3.75 au PR 425 + 227
+67. de Morges à Bière.
+67-IL-S axe 2210 du PR 1600 + 53.85 au PR 1625 + 194.2
+69. de Morges à Lavigny.
+69-IL-S axe 2158 du PR 0 + 4.05 au PR 125 + 45.05
+69-IL-S axe 2158 du PR 131 + 4.45 au PR 450 + 204.8
+74. d'Echichens au Moulin (Reverolle).
+74-IL-S axe 2212 du PR 0 + 2.95 au PR 400 + 267.65
+74-IL-S axe 2212 du PR 426 + 4.4 au PR 525 + 54.65
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-IL-S axe 2214 du PR 0 + 4 au PR 200 + 108.7
+88. de L'Orient au Sentier.
+88-IL-S axe 2313 du PR 0 + 3.05 au PR 100 + 189.95
+96. de Nyon à Trélex.
+96-IL-S axe 2115 du PR 200 + 31.1 au PR 300 + 219.6
+98. de Bursins au Centre d'entretien des routes nationales de Bursins.
+98-IL-S axe 2122 du PR 0 + 3.6 au PR 128 + 0
+98-IL-S axe 2122 du PR 129 + 5.7 au PR 173 + 0
+151. de Lausanne à frontière française (Mouthe).
+151-IL-S axe 2230 du PR 1425 + 45.8 au PR 1725 + 25.2
+155. de Premier à RC 153-C-P Nidau (Vaulion).
+155-IL-S axe 2419 du PR 382 + 6.75 au PR 675 + 36.3
+156. de Premier à Bretonnières.
+156-IL-S axe 2419 du PR 50 + 252.65 au PR 375 + 54.45
+Page 19/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+157. de RC 153-C-P Combe Aubert (Premier) à Premier.
+157-IL-S axe 2419 du PR 0 + 3.1 au PR 50 + 252.65
+158. de RC 163-IL-S Prins Bois (Romainmôtier-Envy) à RC 153-C-P Nidau (Vaulion).
+158-IL-S axe 2416 du PR 275 + 207.2 au PR 500 + 113.95
+158-IL-S axe 2418 du PR 425 + 71.8 au PR 725 + 58.2
+159. de RC 151-B-P Combes du Cerisier (Mont-la-Ville) à Romainmôtier.
+159-IL-S axe 2417 du PR 0 + 3.6 au PR 225 + 88.45
+159-IL-S axe 2418 du PR 125 + 11 au PR 425 + 71.8
+161. de Mont-la-Ville à La Sarraz.
+161-IL-S axe 2415 du PR 0 + 3.15 au PR 275 + 249.25
+163. de Pampigny à RC 158-IL-S Prins Bois (Romainmôtier-Envy).
+163-IL-S axe 2235 du PR 0 + 3.4 au PR 450 + 55.65
+163-IL-S axe 2416 du PR 0 + 2.7 au PR 275 + 207.2
+164. de L'Isle à Ferreyres.
+164-IL-S axe 2412 du PR 250 + 239.2 au PR 500 + 102.55
+168. de Chavannes-le-Veyron à Cuarnens.
+168-IL-S axe 2234 du PR 250 + 29.95 au PR 450 + 41.2
+169. de RC 251-B-P Cossonay à RC 164-IL-S Le Tombey (Chevilly).
+169-IL-S axe 2411 du PR 0 + 13 au PR 400 + 87.1
+170. de La Chaux à Chevilly.
+170-IL-S axe 2412 du PR 0 + 2.7 au PR 250 + 239.2
+176. d'Aclens à RC 251-B-P Montilier (Mex).
+176-IL-S axe 2231 du PR 0 + 4.9 au PR 150 + 31.9
+182. de Villars-Bozon (L'Isle) à Mauraz.
+182-IL-S axe 2236 du PR 0 + 3.45 au PR 100 + 239.15
+251. de Lausanne à frontière française Le Creux (Vallorbe).
+251-IL-S axe 3100 du PR 625 + 140.35 au PR 700 + 176.4
+255. de RC 256-C-S pont de Noirvaux (Sainte-Croix) à L'Auberson.
+255-IL-S axe 3261 du PR 364 + 3.6 au PR 550 + 28.1
+255-IL-S axe 3261 du PR 554 + 5.9 au PR 625 + 251.65
+259. de RC 254-B-P sous Sainte-Croix à RC 260-C-S La Magnena (Mauborget).
+259-IL-S axe 3258 du PR 0 + 3.7 au PR 250 + 237.1
+260. de Grandson à limite neuchâteloise Nouvelle Censière.
+260-IL-S axe 3259 du PR 0 + 4.2 au PR 785 + 0
+260-IL-S axe 3259 du PR 786 + 0 au PR 900 + 0
+260-IL-S axe 3259 du PR 901 + 8.15 au PR 901 + 95.45
+261. de Bonvillars à Villars-Burquin.
+261-IL-S axe 3254 du PR 138 + 6.4 au PR 825 + 33.05
+262. de Fontaines-sur-Grandson à Grandevent.
+262-IL-S axe 3256 du PR 0 + 7.9 au PR 155 + 0
+267. de La Verne (Vuiteboeuf) à Grandson.
+267-IL-S axe 3253 du PR 0 + 4.8 au PR 725 + 130.8
+
+Page 20/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+268. des Tuileries (Grandson) à Giez.
+268-IL-S axe 3252 du PR 0 + 3.55 au PR 200 + 177.6
+269. de RC 401-B-P Les Tuileries (Grandson) à Vugelles.
+269-IL-S axe 3251 du PR 0 + 5.45 au PR 375 + 195.25
+269-IL-S axe 3251 du PR 396 + 7.7 au PR 650 + 51.4
+270. de Essert-sous-Champvent à Villars-sous-Champvent.
+270-IL-S axe 3225 du PR 451 + 2.7 au PR 550 + 26.4
+271. de RC 401-B-P Yverdon-les-Bains à Rances.
+271-IL-S axe 3223 du PR 0 + 3.85 au PR 300 + 214.25
+271-IL-S axe 3230 du PR 410 + 5 au PR 605 + 116.8
+271-IL-S axe 3251 du PR 656 + 6 au PR 656 + 44.75
+272. de RC 253-C-P Panneville (Baulmes) à Essert-sous-Champvent.
+272-IL-S axe 3225 du PR 0 + 3.45 au PR 425 + 251.7
+274. de RC 276-C-P Le Châtelard (Treycovagnes) à Chamblon.
+274-IL-S axe 3231 du PR 0 + 3.45 au PR 110 + 0
+276. d'Orbe à Yverdon-les-Bains.
+276-IL-S axe 3210 du PR 600 + 27.3 au PR 700 + 180.35
+276-IL-S axe 3210 du PR 9998 + 3.9 au PR 9998 + 233.16
+280. de Montcherand à L'Abergement.
+280-IL-S axe 3222 du PR 0 + 2.9 au PR 346 + 0
+285. de Bofflens à Arnex-sur-Orbe.
+285-IL-S axe 3141 du PR 0 + 2.85 au PR 225 + 245.45
+286. de RC 288-C-P Le Marais (Arney-sur-Orbe) à Bavois.
+286-IL-S axe 3144 du PR 0 + 2.65 au PR 225 + 163.1
+289. du Moulin Bornu (Pompaples) au Sous Les Monts (Gressy).
+289-IL-S axe 3143 du PR 0 + 4.42 au PR 450 + 121.25
+290. d'Ependes à Mathod.
+290-IL-S axe 3173 du PR 575 + 3.35 au PR 1000 + 149.7
+291. de RC 292-IL-S Gros Buissons (Essert-Pittet) à Suchy.
+291-IL-S axe 3172 du PR 200 + 202.95 au PR 75 + 99
+292. du Chêne (Chavornay) à Gros Buissons (Essert-Pittet).
+292-IL-S axe 3172 du PR 75 + 99 au PR 11 + 4.05
+294. de Penthéréaz à Ependes.
+294-IL-S axe 3173 du PR 275 + 47.2 au PR 550 + 183.35
+295. de RC 297-IL-S La Robellaz à RC 289-C-P Sous Les Monts.
+295-IL-S axe 3171 du PR 175 + 214.1 au PR 825 + 166.2
+295-IL-S axe 3171 du PR 981 + 2.75 au PR 1000 + 91.95
+297. d'Essertines-sur-Yverdon à RC 293-B-P Le Grand Bois (Corcelles-sur-Chavornay).
+297-IL-S axe 3171 du PR 0 + 4 au PR 175 + 214.1
+297-IL-S axe 3171 du PR 850 + 7.1 au PR 975 + 45.4
+301. de RC 401-B-P La Grange à Janin (Villars-le-Terroir) à Penthéréaz.
+301-IL-S axe 3162 du PR 0 + 4.25 au PR 450 + 232.7
+302. de Villars-le-Terroir à RC 401-B-P.
+302-IL-S axe 3162 du PR 472 + 5.25 au PR 525 + 126.1
+Page 21/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+303. de RC 317-B-P Sullens à Bavois.
+303-IL-S axe 3150 du PR 200 + 63.7 au PR 400 + 79.8
+304. de Goumoens-la-Ville à RC 303-C-P Maladaires (Bavois).
+304-IL-S axe 3161 du PR 0 + 4 au PR 375 + 161.25
+309. de Penthaz à Eclépens.
+309-IL-S axe 3124 du PR 50 + 134.8 au PR 225 + 147.5
+309-IL-S axe 3124 du PR 241 + 3.7 au PR 325 + 200
+310. de Cossonay à Eclépens.
+310-IL-S axe 3121 du PR 0 + 3.35 au PR 375 + 262.65
+311. de Penthalaz à Lussery.
+311-IL-S axe 3122 du PR 0 + 2.85 au PR 225 + 251.3
+312. de Bettens à Assens.
+312-IL-S axe 3114 du PR 150 + 14.9 au PR 350 + 146
+314. de Bournens à Sullens.
+314-IL-S axe 3125 du PR 306 + 5.1 au PR 400 + 103.9
+316. de Penthaz à Boussens.
+316-IL-S axe 3125 du PR 0 + 6.45 au PR 250 + 228.35
+404. d'Yverdon-les-Bains à Yvonand.
+404-IL-S axe 4350 du PR 0 + 12.85 au PR 50 + 208.9
+404-IL-S axe 4351 du PR 0 + 10.4 au PR 625 + 166.3
+405. de RC 407-C-S La Mauguettaz (Yvonand) à RC 404-IL-S Grande Chenau (Cheseaux-Noréaz).
+405-IL-S axe 4353 du PR 0 + 3 au PR 300 + 134.1
+409. d'Arrissoules à Rovray.
+409-IL-S axe 4371 du PR 175 + 0 au PR 350 + 88.6
+412. de Chavannes-le-Chêne à Treytorrens.
+412-IL-S axe 4372 du PR 0 + 3.4 au PR 200 + 290.2
+412-IL-S axe 4372 du PR 376 + 4.75 au PR 376 + 47.8
+413. de Treytorrens à RC 408-C-S Valbroye.
+413-IL-S axe 4372 du PR 231 + 2.5 au PR 350 + 296.83
+414. de RC 401-B-P Grange à Janin (Villars-le-Terroir) à Combremont-le-Grand.
+414-IL-S axe 4363 du PR 90 + 3.8 au PR 450 + 80
+414-IL-S axe 4363 du PR 459 + 2.8 au PR 459 + 120.9
+414-IL-S axe 4390 du PR 0 + 12.5 au PR 150 + 125
+415. de En Jon (Donneloye) à RC 408-C-S Braye (Chêne-Pâquier).
+415-IL-S axe 4366 du PR 0 + 6.5 au PR 625 + 39.6
+417. de Molondin à Niédens Dessous (Yvonand).
+417-IL-S axe 4367 du PR 233 + 1.55 au PR 500 + 185.6
+418. d'Ogens à Yvonand.
+418-IL-S axe 4360 du PR 250 + 196.8 au PR 500 + 39.9
+419. de Démoret à Molondin.
+419-IL-S axe 4367 du PR 0 + 8.8 au PR 225 + 80.5
+420. de Donneloye à RC 422-B-P Nerbon (Prahins).
+420-IL-S axe 4361 du PR 0 + 4.3 au PR 175 + 180.5
+Page 22/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+423. d'Essertines-sur-Yverdon à RC 422-B-P Moulin du Pont (Cronay).
+423-IL-S axe 4137 du PR 0 + 3.3 au PR 725 + 123.55
+424. de Fey à Pomy.
+424-IL-S axe 4134 du PR 0 + 3.7 au PR 300 + 169.13
+425. de RC 422-B-P Calamin (Pomy) à Ursins.
+425-IL-S axe 4138 du PR 50 + 27.8 au PR 350 + 240.85
+426. de RC 401-B-P Le Moulin (Gressy) à RC 422-B-P Fréte (Pomy).
+426-IL-S axe 4141 du PR 150 + 53.6 au PR 175 + 175.6
+428. d'Essertines-sur-Yverdon à Bercher.
+428-IL-S axe 4133 du PR 0 + 4 au PR 325 + 154.75
+428-IL-S axe 4133 du PR 705 + 3.6 au PR 705 + 142.68
+429. de Vuarrens à Bioley-Magnoux.
+429-IL-S axe 4131 du PR 0 + 3.4 au PR 50 + 108
+429-IL-S axe 4131 du PR 825 + 142.4 au PR 925 + 172.6
+432. de Thierrens à RC 422-B-P Chanéaz.
+432-IL-S axe 4284 du PR 0 + 3 au PR 275 + 144.5
+433. de Thierrens à Ogens.
+433-IL-S axe 4283 du PR 0 + 3 au PR 200 + 242.25
+433-IL-S axe 4360 du PR 175 + 110 au PR 250 + 171.6
+434. de Saint-Cierges à Ogens.
+434-IL-S axe 4360 du PR 0 + 8.15 au PR 175 + 110
+435. de Boulens à RC 501-B-P Moulins de l'Augine.
+435-IL-S axe 4281 du PR 0 + 0 au PR 100 + 15.1
+438. de RC 414-B-P Montandrey (Villars-le-Terroir) à Sugnens.
+438-IL-S axe 4123 du PR 0 + 2.9 au PR 125 + 173
+440. d'Echallens à RC 501-B-P Les Novalles (Poliez-le-Grand).
+440-IL-S axe 4122 du PR 0 + 4.75 au PR 125 + 84.2
+442. d'Assens à Malapalud.
+442-IL-S axe 4115 du PR 0 + 3.15 au PR 125 + 145.1
+442-IL-S axe 4115 du PR 469 + 4.25 au PR 541 + 0
+443. de Morrens à Echallens.
+443-IL-S axe 4114 du PR 0 + 7.1 au PR 425 + 276.15
+444. de RC 442-IL-S L'Ivoex (Malapalud) à Bretigny-sur-Morrens.
+444-IL-S axe 4115 du PR 125 + 145.1 au PR 450 + 183.4
+505. de RC 601-B-P Le Russalet (Avenches) à Montet, y compris embranchement de Faoug.
+505-IL-S axe 4464 du PR 406 + 3.7 au PR 650 + 112.4
+505-IL-S axe 4470 du PR 275 + 187.6 au PR 500 + 100.4
+506. de RC 502-C-S Guévaux à La Rotte (Mur).
+506-IL-S axe 4466 du PR 0 + 3.7 au PR 157 + 0
+509. de Villars-le-Grand à Montmagny.
+509-IL-S axe 4470 du PR 0 + 3.9 au PR 175 + 59.2
+510. de Les Marnes (Vully-les-Lacs) à Montmagny.
+510-IL-S axe 4468 du PR 0 + 3.8 au PR 175 + 239.2
+Page 23/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+511. de Montmagny à RC 505-IL-S Bois de l'Asse, y compris embranchement sur Bellerive.
+511-IL-S axe 4464 du PR 911 + 4.3 au PR 925 + 158.7
+511-IL-S axe 4470 du PR 175 + 59.2 au PR 275 + 187.6
+512. de RC 513-C-P Terraillon (Grandcour) à limite fribourgeoise (Gletterens).
+512-IL-S axe 4452 du PR 0 + 3.2 au PR 140 + 0
+519. de Combremont-le-Grand à Payerne.
+519-IL-S axe 4390 du PR 164 + 3 au PR 447 + 0
+519-IL-S axe 4390 du PR 487 + 0 au PR 652 + 0
+522. de Marnand à Sassel.
+522-IL-S axe 4394 du PR 0 + 6.2 au PR 225 + 147.1
+526. de Cremin à limite fribourgeoise (Praratoud).
+526-IL-S axe 4392 du PR 0 + 3.6 au PR 50 + 0
+530. de RC 529-C-S Forel-sur-Lances à RC 527-C-S La Croix-Dessus, y compris embranchement sur
+Forel-Dessus.
+530-IL-S axe 4384 du PR 335 + 2.85 au PR 350 + 303.1
+530-IL-S axe 4384 du PR 381 + 0 au PR 400 + 195.4
+532. de Villars-le-Comte à Oulens-sur-Lucens.
+532-IL-S axe 4381 du PR 225 + 228.3 au PR 425 + 222
+533. de RC 537-B-P à Denezy.
+533-IL-S axe 4382 du PR 0 + 3.4 au PR 125 + 200.45
+533-IL-S axe 4382 du PR 146 + 3.2 au PR 500 + 208.3
+534. de Oulens-sur-Lucens à Lucens.
+534-IL-S axe 4381 du PR 425 + 222 au PR 775 + 221.3
+535. de Moudon à Oulens-sur-Lucens.
+535-IL-S axe 4383 du PR 0 + 6.05 au PR 500 + 283.1
+538. de Saint-Cierges à Corrençon.
+538-IL-S axe 4282 du PR 0 + 4.3 au PR 287 + 0
+539. de Chapelle-sur-Moudon à Moudon.
+539-IL-S axe 4281 du PR 102 + 3.2 au PR 725 + 277.3
+543. de Possens à Moudon.
+543-IL-S axe 4570 du PR 1050 + 105.95 au PR 975 + 106.75
+545. de RC 501-B-P La Rose (Dommartin) à Hermenches.
+545-IL-S axe 4272 du PR 375 + 161.25 au PR 675 + 229.65
+546. de Cugy à Chapelle-sur-Moudon.
+546-IL-S axe 4252 du PR 736 + 3.7 au PR 1275 + 37.8
+548. de Poliez-Pittet à RC 601-B-P Ussières.
+548-IL-S axe 4270 du PR 250 + 162.2 au PR 400 + 65.45
+549. de RC 601-B-P de Corcelles-le-Jorat à Moudon.
+549-IL-S axe 4271 du PR 0 + 9.1 au PR 175 + 248.15
+549-IL-S axe 4271 du PR 201 + 6.25 au PR 201 + 194.7
+549-IL-S axe 4272 du PR 675 + 229.65 au PR 1100 + 197.1
+549-IL-S axe 4273 du PR 0 + 3.45 au PR 350 + 183.7
+551. de RC 601-B-P Vers le Clos du Château à RC 601-B-P Les Brits (Syens).
+551-IL-S axe 4536 du PR 0 + 5.3 au PR 0 + 601.5
+551-IL-S axe 4536 du PR 61 + 3 au PR 61 + 85.8
+Page 24/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+554. de Corcelles-le-Jorat à Ropraz.
+554-IL-S axe 4274 du PR 0 + 3.3 au PR 106 + 0
+603. de Donatyre à limite fribourgeoise (Villarepos).
+603-IL-S axe 4463 du PR 0 + 5.3 au PR 76 + 0
+604. d'Avenches à Oleyres.
+604-IL-S axe 4461 du PR 0 + 4.7 au PR 207 + 0
+604-IL-S axe 4461 du PR 208 + 0 au PR 291 + 0
+610. de Granges-sous-Trey à Trey.
+610-IL-S axe 4587 du PR 0 + 5.2 au PR 175 + 254.3
+610-IL-S axe 4587 du PR 201 + 5.35 au PR 201 + 154.1
+612. de Villarzel à Rossens.
+612-IL-S axe 4584 du PR 273 + 2.7 au PR 425 + 228.1
+615. de Dompierre à Henniez.
+615-IL-S axe 4582 du PR 175 + 41.5 au PR 600 + 135.15
+616. de Cerniaz à Treize-Cantons.
+616-IL-S axe 4582 du PR 615 + 3.15 au PR 700 + 53
+616-IL-S axe 4582 du PR 711 + 4.1 au PR 725 + 193.4
+616-IL-S axe 4583 du PR 1251 + 3 au PR 1263 + 0
+619. de RC 618b L'Etruve à Dompierre.
+619-IL-S axe 4581 du PR 0 + 4.1 au PR 175 + 104.5
+622. de RC 624-IL-S Traversin (Sarzens) à RC 618-B-P Prassy (Lovatens).
+622-IL-S axe 4572 du PR 0 + 3.5 au PR 425 + 99.8
+624. de Moudon à limite fribourgeoise (Siviriez).
+624-IL-S axe 4570 du PR 139 + 0 au PR 550 + 222.5
+627. de RC 626-B-P ChampMartin à Chavannes-sur-Moudon.
+627-IL-S axe 4571 du PR 0 + 4.7 au PR 145 + 0
+628. de RC 636-B-P Pra Botsard (Vulliens) à Bressonnaz.
+628-IL-S axe 4541 du PR 550 + 52.35 au PR 975 + 265.55
+628-IL-S axe 4541 du PR 1001 + 6 au PR 1025 + 233.8
+628-IL-S axe 4544 du PR 0 + 4.1 au PR 100 + 204.85
+629. de RC 630-IL-S Le Borgeau à Vulliens.
+629-IL-S axe 4541 du PR 325 + 160 au PR 550 + 52.35
+630. de Servion à RC 629-IL-S Le Borgeau.
+630-IL-S axe 4541 du PR 0 + 11.9 au PR 325 + 160
+631. de RC 601-B-P Usine des Moilles à RC 636-B-P Praz Repos (Carrouge).
+631-IL-S axe 4535 du PR 0 + 6.65 au PR 100 + 218.1
+633. de RC 701-B-P Crépillau à Vuibroye.
+633-IL-S axe 4542 du PR 0 + 3.5 au PR 72 + 0
+646. de Chesalles-sur-Oron à limite fribourgeoise (Besencens).
+646-IL-S axe 4568 du PR 0 + 3.75 au PR 50 + 0
+648. d'Oron-le-Châtel à limite fribourgeoise (Chapelle).
+648-IL-S axe 4566 du PR 0 + 5.3 au PR 45 + 0
+709. Leysin à La Forclaz.
+709-IL-S axe 5212 du PR 0 + 5.8 au PR 532 + 0
+Page 25/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+711. de RC 780-B-P à Morcles.
+711-IL-S axe 5172 du PR 275 + 75.75 au PR 1013 + 0
+716. de RC 715-C-S Le Bévieux aux Plans-sur-Bex.
+716-IL-S axe 5163 du PR 0 + 5.2 au PR 646 + 0
+717. de limite valaisanne pont sur le Rhône (Collombey) à Panex sur Ollon.
+717-IL-S axe 5162 du PR 0 + 3.45 au PR 415 + 0
+722. d'Aigle à Corbeyrier.
+722-IL-S axe 5152 du PR 0 + 5.2 au PR 675 + 262.1
+731. de Montreux à Caux.
+731-IL-S axe 5118 du PR 0 + 3.2 au PR 621 + 0
+733. de Montreux aux Avants.
+733-IL-S axe 5119 du PR 0 + 5.35 au PR 729 + 0
+734. de Clarens à Châtel-Saint-Denis (FR).
+734-IL-S axe 5113 du PR 0 + 3.5 au PR 100 + 244
+737. de La Tour-de-Peilz à Chernex.
+737-IL-S axe 5116 du PR 0 + 3.65 au PR 125 + 405.05
+739. de Chamby à Saumont.
+739-IL-S axe 5121 du PR 0 + 6 au PR 346 + 0
+748. de RC 749-B-P La Chaudette au Mont-Pèlerin.
+748-IL-S axe 4552 du PR 0 + 3 au PR 232 + 0
+750. d'Ecoteaux à Bossonnens (FR).
+750-IL-S axe 4564 du PR 0 + 0 au PR 100 + 289.3
+751. de Palézieux-Gare à Semsales (FR).
+751-IL-S axe 4561 du PR 215 + 0 au PR 840 + 0
+752. de RC 751-IL-S Bugnon à limite fribourgeoise (Saint-Martin).
+752-IL-S axe 4565 du PR 0 + 2.6 au PR 146 + 0
+752-IL-S axe 4565 du PR 147 + 2.65 au PR 210 + 0
+753. d'Ecoteaux à Chesalles-sur-Oron.
+753-IL-S axe 4563 du PR 0 + 3.5 au PR 475 + 154.5
+755. de Palézieux-Village à RC 751-IL-S Fochau.
+755-IL-S axe 4562 du PR 0 + 3.25 au PR 200 + 221.3
+757. de Les Tavernes à Châtillens.
+757-IL-S axe 4555 du PR 0 + 3.1 au PR 150 + 236.95
+763. de Cully à Chardonne (route de la Corniche).
+763-IL-S axe 4517 du PR 0 + 6.85 au PR 125 + 242.63
+763-IL-S axe 4517 du PR 151 + 10.35 au PR 151 + 183.25
+763-IL-S axe 4517 du PR 171 + 5.85 au PR 171 + 229.65
+764. de Cully à RC 758-B-P Les Cornes de Cerf (Forel).
+764-IL-S axe 4515 du PR 0 + 8.3 au PR 175 + 83.62
+766. de Grandvaux à RC 764-IL-S à RC 765-C-S.
+766-IL-S axe 4514 du PR 200 + 215.9 au PR 300 + 116.6
+768. de Lutry à Grandvaux (route de la Petite Corniche).
+768-IL-S axe 4514 du PR 0 + 7 au PR 200 + 215.9
+Page 26/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+769. de RC 773-B-P Lutry à Savigny.
+769-IL-S axe 4522 du PR 0 + 11 au PR 325 + 313.85
+771. de Paudex à La Conversion.
+771-IL-S axe 4511 du PR 0 + 5.4 au PR 100 + 112.8
+
+Page 27/27
+
+Tableau des modifications ( RHRC )
+
+725.01.3
+
+Règlement sur la hiérarchie des routes cantonales (RHRC)
+du 23.05.2012
+
+(RA/FAO 05.06.2012)
+
 en vigueur
-Etat au 01.04.2004
+Etat au 01.06.2012
 
-Arrêté portant sur le transfert de routes cantonales aux
-communes (ATRC)
-du 25.02.1998
-
-(RA/FAO 1998 143)
-
-ev le 25.02.1998
-
-(RA/FAO 1998 143)
-
-Tableau des commentaires (ATRC)
+Tableau des commentaires (RHRC)
 
 725.01.3
 
@@ -897,30 +1342,1278 @@ en vigueur
 
 lien vers acte en vigueur
 
-Arrêté portant sur le transfert de routes cantonales aux communes (ATRC)
-du 25.02.1998
+Règlement sur la hiérarchie des routes cantonales (RHRC)
+du 23.05.2012
 Préambule
+Comm. A : Loi du 10.12.1991 sur les routes (RSV 725.01)
 
-Art. 1
-
-Comm. A :
-
-Loi du 10.12.1991 sur les routes ( RSV 725.01)
-
-Comm. B :
-
-Actuellement Département des infrastructures
+Art. 3
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 25.03.1998 sur la classification des routes cantonales (RSV 725.01.2)
 
-Art. 5
+725.01.3
 
-Actuellement Département des infrastructures
+R. hiérarchie des routes cantonales
 
-lien vers article
+Annexe
+au règlement du 23 mai 2012 sur la hiérarchie des routes cantonales
+Hiérarchie par type de statut et de réseau selon l'ordre numérique avec indication du système
+de repérage de base "axe – PR – distance".
+A. Routes principales du réseau de base:
+1. de Lausanne à Genève (route du Lac).
+1-B-P axe 2100 du PR 0 + 14 au PR 4165 + 0
+1-B-P axe 2100 du PR 4350 + 0 au PR 4950 + 0
+2. de limite genevoise (Versoix) à Crassier.
+2-B-P axe 1110 du PR 0 + 23.6 au PR 525 + 33
+2-B-P axe 1110 du PR 626 + 8.3 au PR 1000 + 65.5
+6. de Coppet à frontière française (Divonne).
+6-B-P axe 1110 du PR 525 + 33 au PR 625 + 0
+11. de Nyon à frontière française (Divonne).
+11-B-P axe 1110 du PR 1000 + 65.5 au PR 1025 + 28.5
+11-B-P axe 1120 du PR 0 + 14.75 au PR 425 + 122.45
+11-B-P axe 1120 du PR 439 + 7.15 au PR 444 + 0
+12. de Crassier à Vich.
+12-B-P axe 1110 du PR 1025 + 28.5 au PR 1500 + 167
+12-B-P axe 1110 du PR 1636 + 6.5 au PR 1825 + 151
+12-B-P axe 2116 du PR 0 + 3.1 au PR 375 + 198.85
+19. de Nyon à frontière française La Cure (route Blanche).
+19-B-P axe 1500 du PR 0 + 16 au PR 2285 + 0
+23. de Grens à Genolier.
+23-B-P axe 1124 du PR 150 + 146 au PR 225 + 89
+23-B-P axe 2115 du PR 375 + 14.3 au PR 375 + 256.95
+26. de Gland au Brassus (Le Chenit).
+26-B-P axe 2120 du PR 200 + 192 au PR 250 + 211
+30. de Nyon à Cottens (route de l'Etraz).
+30-B-P axe 2110 du PR 75 + 176.9 au PR 3100 + 209.1
+30-B-P axe 2110 du PR 3783 + 15.5 au PR 3825 + 155.1
+31. de RC 1-B-P Le Bochet (Gland) à RC 30-B-P giratoire de la Bichette (Vich).
+31-B-P axe 2120 du PR 0 + 8.75 au PR 200 + 192
+42. de Gimel à RC151-B-P L'Isle.
+42-B-P axe 2152 du PR 0 + 9.45 au PR 125 + 119.94
+47. de Rolle à Gimel.
+47-B-P axe 2140 du PR 0 + 4.95 au PR 75 + 268.87
+48. de Saubraz au Marchairuz.
+48-B-P axe 2152 du PR 125 + 119.94 au PR 600 + 42.5
+54. d'Allaman à Gimel.
+54-B-P axe 2142 du PR 55 + 0 au PR 150 + 178.6
+54-B-P axe 2150 du PR 100 + 27.78 au PR 950 + 108.7
+54-B-P axe 2150 du PR 1516 + 3.5 au PR 1516 + 219.1
+54-B-P axe 2150 du PR 1539 + 4.2 au PR 1539 + 77.25
+55. de RC 1-B-P pont sur l'Aubonne à RC 54-B-P Roveray.
+55-B-P axe 2150 du PR 0 + 4.2 au PR 100 + 27.78
+Page 1/27
 
-Comm. A :
+725.01.3
 
-Actuellement Département des infrastructures
+R. hiérarchie des routes cantonales
+
+58. d'Etoy à Bière.
+58-B-P axe 2154 du PR 0 + 3.9 au PR 650 + 186.9
+61. de Saint-Livres à L'Isle.
+61-B-P axe 2241 du PR 425 + 227 au PR 1200 + 34.8
+63. de RC 151-B-P Tuilerie de Commune (Pampigny) à Montricher.
+63-B-P axe 2243 du PR 0 + 5.7 au PR 175 + 174.55
+65. d'Apples à Pampigny-Gare.
+65-B-P axe 2216 du PR 0 + 7.9 au PR 275 + 79.2
+67. de Morges à Bière.
+67-B-P axe 2210 du PR 500 + 58.15 au PR 1600 + 53.85
+69. de Morges à Lavigny.
+69-B-P axe 2210 du PR 54 + 14 au PR 200 + 56.65
+70. de Lully à Bussy-Chardonney.
+70-B-P axe 2210 du PR 200 + 56.65 au PR 500 + 58.15
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-B-P axe 2550 du PR 0 + 6.7 au PR 100 + 195
+77. de Morges à Aclens.
+77-B-P axe 2220 du PR 52 + 10 au PR 650 + 127.87
+78. de Morges à RC 151-B-P Bussigny-près-Lausanne.
+78-B-P axe 2500 du PR 1487 + 14 au PR 1325 + 100
+79. de RC 151-B-P giratoire de Poimboeuf (Bussigny-près-Lausanne) à Préverenges.
+79-B-P axe 2500 du PR 700 + 200.8 au PR 1125 + 139.75
+80. de RC 78-B-P Lonay à Echandens.
+80-B-P axe 2500 du PR 1141 + 14 au PR 1325 + 100
+82. de RC 1-B-P Saint-Sulpice à RC 251-B-P Crissier.
+82-B-P axe 2553 du PR 80 + 10.4 au PR 525 + 78.6
+82-B-P axe 2553 du PR 534 + 8 au PR 534 + 172.97
+84. des Charbonnières à frontière française (Bois d'Amont).
+84-B-P axe 2310 du PR 1325 + 54.15 au PR 1937 + 0
+90. du Pont au Brassus.
+90-B-P axe 2310 du PR 200 + 94.8 au PR 1325 + 54.15
+91. de RC 151-B-P Mont du Lac (L'Abbaye) à L'Abbaye.
+91-B-P axe 2310 du PR 1938 + 13.2 au PR 2075 + 37.5
+96. de Nyon à Trélex.
+96-B-P axe 2115 du PR 300 + 219.6 au PR 375 + 14.3
+99. de RC 48-B-P Cassernes de Bière à RC 67-B-P.
+99-B-P axe 2152 du PR 600 + 42.5 au PR 650 + 251.95
+99-B-P axe 2152 du PR 676 + 19.3 au PR 676 + 184.61
+151. de Lausanne à frontière française (Mouthe).
+151-B-P axe 2230 du PR 0 + 18.25 au PR 500 + 86.6
+151-B-P axe 2230 du PR 1200 + 15.3 au PR 1425 + 45.8
+151-B-P axe 2230 du PR 1725 + 25.2 au PR 1775 + 133.7
+151-B-P axe 2410 du PR 900 + 40.15 au PR 3017 + 0
+151-B-P axe 2500 du PR 600 + 38.6 au PR 700 + 200.8
+151-B-P axe 2555 du PR 230 + 152.2 au PR 375 + 171.45
+Page 2/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+152. de Vallorbe au Pont.
+152-B-P axe 2430 du PR 0 + 4.75 au PR 825 + 296.4
+152-B-P axe 2430 du PR 856 + 3.85 au PR 875 + 82.35
+152-B-P axe 2430 du PR 885 + 2.25 au PR 885 + 44.55
+161. de Mont-la-Ville à La Sarraz.
+161-B-P axe 2414 du PR 300 + 99.9 au PR 800 + 159.95
+163. de Pampigny à RC 158-IL-S Prins Bois (Romainmôtier-Envy).
+163-B-P axe 2414 du PR 0 + 3.55 au PR 300 + 99.9
+164. de L'Isle à Ferreyres.
+164-B-P axe 2410 du PR 650 + 121.35 au PR 900 + 40.15
+165. de Cossonay à Cuarnens.
+165-B-P axe 2410 du PR 0 + 3.9 au PR 325 + 175.1
+166. de L'Isle à Grancy.
+166-B-P axe 2234 du PR 175 + 45.55 au PR 250 + 29.95
+166-B-P axe 2237 du PR 0 + 4.25 au PR 275 + 112.4
+167. de Saint-Denis (Grancy) à La Chaux.
+167-B-P axe 2237 du PR 288 + 3.4 au PR 425 + 87.25
+171. de Cottens à Cossonay.
+171-B-P axe 2110 du PR 3100 + 209.1 au PR 3775 + 61.5
+173. d'Aclens à Cossonay.
+173-B-P axe 2220 du PR 650 + 127.87 au PR 1200 + 135.6
+175. de RC 251-B-P Les Planches (Vufflens-la-Ville) à Vufflens-la-Ville.
+175-B-P axe 2231 du PR 150 + 31.9 au PR 225 + 276.3
+176. d'Aclens à RC 251-B-P Montilier (Mex).
+176-B-P axe 2232 du PR 25 + 109.8 au PR 275 + 217.1
+179. de Crissier à RC 151-B-P Croix de Plan (Bussigny-près-Lausanne).
+179-B-P axe 2500 du PR 500 + 62.8 au PR 600 + 38.6
+251. de Lausanne à frontière française Le Creux (Vallorbe).
+251-B-P axe 2500 du PR 0 + 15 au PR 500 + 62.8
+251-B-P axe 3100 du PR 0 + 9.15 au PR 625 + 140.35
+251-B-P axe 3100 du PR 700 + 176.4 au PR 1600 + 210.4
+251-B-P axe 3100 du PR 3375 + 230.9 au PR 3650 + 214.6
+252. d'Orbe à la jonction A9 Ballaigues.
+252-B-P axe 3220 du PR 0 + 15.25 au PR 1206 + 0
+254. d'Yverdon-les-Bains à frontière française (La Grand'Borne).
+254-B-P axe 3250 du PR 0 + 6.7 au PR 2418 + 0
+257. de RC 254-B-P col des Etroits à limite neuchâteloise (Val-de-Travers).
+257-B-P axe 3260 du PR 0 + 5.3 au PR 340 + 0
+271. de RC 401-B-P Yverdon-les-Bains à Rances.
+271-B-P axe 3230 du PR 0 + 5.7 au PR 400 + 45.1
+276. d'Orbe à Yverdon-les-Bains.
+276-B-P axe 3210 du PR 700 + 180.35 au PR 1250 + 28.8
+288. d'Orny à RC 276-B-P jonction A 9 Orbe.
+288-B-P axe 3140 du PR 125 + 192.4 au PR 700 + 269.25
+288-B-P axe 3160 du PR 1475 + 3.2 au PR 1750 + 239.95
+Page 3/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+289. du Moulin Bornu (Pompaples) au Sous Les Monts (Gressy).
+289-B-P axe 3140 du PR 0 + 3.7 au PR 125 + 192.4
+293. de Vuarrens à Orbe.
+293-B-P axe 3160 du PR 850 + 95.5 au PR 1400 + 192.8
+293-B-P axe 3170 du PR 0 + 4.1 au PR 425 + 255.85
+293-B-P axe 3173 du PR 25 + 2.75 au PR 0 + 4.75
+299. d'Echallens à Penthéréaz.
+299-B-P axe 3160 du PR 0 + 4.8 au PR 0 + 229.2
+303. de RC 317-B-P Sullens à Bavois.
+303-B-P axe 3150 du PR 400 + 79.8 au PR 575 + 69.3
+305. de La Sarraz à Goumoens-la-Ville.
+305-B-P axe 3130 du PR 0 + 4.25 au PR 700 + 116.4
+306. de Cossonay Gare à Echallens.
+306-B-P axe 3123 du PR 550 + 30.7 au PR 1050 + 172.1
+309. de Penthaz à Eclépens.
+309-B-P axe 3124 du PR 0 + 4.6 au PR 50 + 134.8
+317. de RC 251-B-P Penthalaz à Cheseaux-sur-Lausanne.
+317-B-P axe 3120 du PR 0 + 19.7 au PR 675 + 116.05
+319. de Crissier à Cheseaux-sur-Lausanne.
+319-B-P axe 3111 du PR 0 + 12.1 au PR 375 + 45.15
+321. de Prilly centre à Prilly Chasseur.
+321-B-P axe 4111 du PR 0 + 3.75 au PR 50 + 198.15
+401. de Lausanne à Neuchâtel.
+401-B-P axe 4100 du PR 125 + 59.95 au PR 4620 + 0
+402. d'Yverdon-les-Bains à Estavayer-le-Lac (FR).
+402-B-P axe 4350 du PR 50 + 208.9 au PR 1100 + 0
+402-B-P axe 4350 du PR 4641 + 12 au PR 4641 + 476.60
+414. de RC 401-B-P Grange à Janin (Villars-le-Terroir) à Combremont-le-Grand.
+414-B-P axe 4130 du PR 0 + 4.3 au PR 950 + 176.4
+414-B-P axe 4130 du PR 969 + 4.8 au PR 1275 + 235.2
+414-B-P axe 4130 du PR 1762 + 4.6 au PR 1762 + 229.15
+414-B-P axe 4360 du PR 250 + 171.6 au PR 250 + 196.8
+422. d'Yverdon-les-Bains à Thierrens.
+422-B-P axe 4290 du PR 0 + 6.85 au PR 1525 + 205.5
+429. de Vuarrens à Bioley-Magnoux.
+429-B-P axe 4131 du PR 50 + 108 au PR 100 + 195.8
+429-B-P axe 4131 du PR 825 + 142.4 au PR 816 + 4.7
+436. de Vuarrens à Possens.
+436-B-P axe 4131 du PR 100 + 195.8 au PR 800 + 149.5
+440. d'Echallens à RC 501-B-P Les Novalles (Poliez-le-Grand).
+440-B-P axe 4120 du PR 0 + 13 au PR 250 + 234
+441. de Poliez-le-Grand à Poliez-Pittet.
+441-B-P axe 4120 du PR 250 + 234 au PR 375 + 60.8
+448. de Lausanne à Cheseaux-sur-Lausanne.
+448-B-P axe 4110 du PR 0 + 6.4 au PR 775 + 119.5
+Page 4/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+449. de Prilly Chasseur à En Coppoz (Le Mont-sur-Lausanne) y compris route du Châtelard.
+449-B-P axe 4111 du PR 50 + 198.15 au PR 250 + 233.2
+449-B-P axe 4112 du PR 0 + 8 au PR 225 + 205
+450. Le Mont-sur-Lausanne.
+450-B-P axe 4112 du PR 248 + 8.8 au PR 277 + 0
+501. de Lausanne à Estavayer-le-Lac (FR).
+501-B-P axe 4240 du PR 0 + 16 au PR 0 + 1350
+501-B-P axe 4250 du PR 0 + 6.3 au PR 2325 + 223
+502. d'Estavayer-le-Lac (FR) à Sugiez (FR).
+502-B-P axe 4350 du PR 2450 + 0 au PR 2900 + 0
+502-B-P axe 4350 du PR 2970 + 0 au PR 3125 + 0
+503. d'Avenches à limite fribourgeoise La Sauge.
+503-B-P axe 4350 du PR 3375 + 0 au PR 4640 + 0
+503-B-P axe 4460 du PR 0 + 16.3 au PR 400 + 209.9
+517. de Payerne à limite fribourgeoise Bussy.
+517-B-P axe 4440 du PR 150 + 43.5 au PR 247 + 0
+524. de RC 601-B-P Champ Nouveau (Payerne) à RC 513-C-P giratoire de l'Aviation (Payerne).
+524-B-P axe 4590 du PR 1775 + 135 au PR 2125 + 190.15
+537. de Thierrens à Moudon.
+537-B-P axe 4280 du PR 875 + 62.15 au PR 925 + 226
+537-B-P axe 4290 du PR 1525 + 205.5 au PR 2250 + 196.85
+541. Moudon de RC 543-B-P à RC 537-B-P.
+541-B-P axe 4280 du PR 825 + 193.7 au PR 875 + 62.15
+543. de Possens à Moudon.
+543-B-P axe 4280 du PR 0 + 7.4 au PR 825 + 193.7
+543-B-P axe 4560 du PR 2450 + 188 au PR 2500 + 297.85
+543-B-P axe 4560 du PR 2531 + 3.4 au PR 2531 + 226.45
+559. du Mont-sur-Lausanne à RC 601-B-P En Marin.
+559-B-P axe 4251 du PR 0 + 5.45 au PR 550 + 21.7
+601. de Lausanne à Berne.
+601-B-P axe 4500 du PR 0 + 14 au PR 4826 + 0
+601-B-P axe 4500 du PR 5317 + 0 au PR 5926 + 0
+601-B-P axe 4500 du PR 9000 + 5.6 au PR 9000 + 148.4
+601-B-P axe 4500 du PR 9002 + 4.7 au PR 9002 + 139
+601-B-P axe 4500 du PR 9004 + 6.1 au PR 9004 + 180.2
+601-B-P axe 4500 du PR 9006 + 5.65 au PR 9006 + 123.5
+601-B-P axe 4500 du PR 9008 + 6 au PR 9009 + 0
+601-B-P axe 4500 du PR 9010 + 8.15 au PR 9010 + 123.5
+601-B-P axe 4500 du PR 9012 + 4.5 au PR 9012 + 255
+601-B-P axe 4500 du PR 9014 + 0 au PR 9014 + 179.05
+601-B-P axe 4500 du PR 9016 + 0 au PR 9016 + 228.2
+601-B-P axe 4500 du PR 9018 + 2.7 au PR 9018 + 181.9
+601-B-P axe 4500 du PR 9020 + 0 au PR 9020 + 178
+601-B-P axe 4500 du PR 9022 + 0 au PR 9022 + 276.8
+601-B-P axe 4500 du PR 9024 + 3.5 au PR 9025 + 0
+601-B-P axe 4500 du PR 9026 + 0 au PR 9026 + 267.2
+601-B-P axe 4500 du PR 9028 + 0 au PR 9028 + 203.1
+601-B-P axe 4500 du PR 9030 + 11.1 au PR 9031 + 0
+601-B-P axe 4500 du PR 9032 + 0 au PR 9033 + 0
+601-B-P axe 4500 du PR 9035 + 0 au PR 9035 + 179.7
+601-B-P axe 4500 du PR 9039 + 0 au PR 9039 + 126.05
+Page 5/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+601-B-P axe 4500 du PR 9041 + 3 au PR 9042 + 0
+601-B-P axe 4500 du PR 9043 + 0 au PR 9043 + 154.2
+601-B-P axe 4582 du PR 751 + 4.2 au PR 775 + 0
+601-B-P axe 4582 du PR 776 + 0 au PR 800 + 0
+602. d'Avenches à Fribourg.
+602-B-P axe 4462 du PR 425 + 0 au PR 700 + 271.8
+608. de RC 601-B-P Champ Nouveau (Payerne) à Fribourg.
+608-B-P axe 4590 du PR 1575 + 0 au PR 1775 + 135
+609. de Payerne à Romont (FR).
+609-B-P axe 4585 du PR 775 + 0 au PR 1175 + 0
+609-B-P axe 4586 du PR 0 + 4.5 au PR 426 + 0
+618. de Lucens à Romont (FR).
+618-B-P axe 4580 du PR 235 + 0 au PR 1025 + 223.1
+626. d'Oron-la-Ville à Moudon.
+626-B-P axe 4560 du PR 1162 + 3.9 au PR 1300 + 0
+626-B-P axe 4560 du PR 2122 + 0 au PR 2300 + 222.3
+636. de RC 701-B-P Bretonnaire (Essertes) à RC 601-B-P Les Brits (Syens).
+636-B-P axe 4540 du PR 0 + 9.05 au PR 1000 + 66.6
+636-B-P axe 4540 du PR 1062 + 3 au PR 1075 + 155.25
+642. de RC 601-B-P En Marin à La Claie-aux-Moines.
+642-B-P axe 4251 du PR 550 + 21.7 au PR 800 + 238.35
+701. de Lausanne à Bulle (FR).
+701-B-P axe 4530 du PR 0 + 16.5 au PR 1990 + 0
+702. de Bulle (FR) à Saanen (BE).
+702-B-P axe 5300 du PR 3895 + 0 au PR 5670 + 0
+705. de limite valaisanne (Vionnaz) à Château-d'Oex.
+705-B-P axe 5100 du PR 3900 + 25.75 au PR 4050 + 114.2
+705-B-P axe 5200 du PR 200 + 189.9 au PR 3425 + 122.85
+705-B-P axe 5400 du PR 234 + 0 au PR 0 + 6.4
+706. du Sépey à Gstaad (BE).
+706-B-P axe 5210 du PR 0 + 5.65 au PR 1431 + 0
+709. Leysin à La Forclaz.
+709-B-P axe 5211 du PR 0 + 5.95 au PR 435 + 0
+714. de Bex à Massongex (VS).
+714-B-P axe 5170 du PR 0 + 16.4 au PR 117 + 0
+717. de limite valaisanne pont sur le Rhône (Collombey) à Panex sur Ollon.
+717-B-P axe 5160 du PR 154 + 28.4 au PR 391 + 0
+719. d'Ollon à La Barboleusaz.
+719-B-P axe 5161 du PR 0 + 10.8 au PR 1425 + 110
+719-B-P axe 5161 du PR 2803 + 2.2 au PR 2803 + 171.4
+725. de RC 780-B-P Les Fourches à la Porte du Scex (VS).
+725-B-P axe 5150 du PR 375 + 29.7 au PR 597 + 0
+726. de Rennaz aux abords de Crebelley.
+726-B-P axe 5151 du PR 0 + 8.45 au PR 275 + 189.9
+Page 6/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+734. de Clarens à Châtel-Saint-Denis (FR).
+734-B-P axe 5110 du PR 400 + 163.2 au PR 400 + 610.06
+734-B-P axe 5115 du PR 0 + 5.35 au PR 125 + 43.4
+735 de Montreux à Blonay (Tercier).
+735-B-P axe 5110 du PR 400 + 610.06 au PR 625 + 139.95
+737. de La Tour-de-Peilz à Chernex.
+737-B-P axe 5115 du PR 125 + 43.4 au PR 275 + 37.3
+742. de Vevey à Blonay.
+742-B-P axe 5110 du PR 175 + 203.2 au PR 400 + 163.2
+742-B-P axe 5111 du PR 0 + 3.3 au PR 150 + 213.15
+742-B-P axe 5112 du PR 0 + 8.45 au PR 0 + 684.85
+743. de RC 744-B-P Terraux (Corsier) à RC 742-B-P Saint-Légier.
+743-B-P axe 5110 du PR 0 + 16.7 au PR 175 + 203.2
+744. de Vevey à Châtel-Saint-Denis (FR).
+744-B-P axe 4520 du PR 0 + 21.2 au PR 1120 + 0
+749. de Jongny à Oron-la-Ville.
+749-B-P axe 4560 du PR 0 + 2.85 au PR 128 + 0
+749-B-P axe 4560 du PR 725 + 0 au PR 1150 + 106.5
+758. de Vevey à Forel.
+758-B-P axe 4550 du PR 0 + 13.4 au PR 1100 + 97.45
+762. de Savigny à RC 758-B-P Le Pigeon (Forel).
+762-B-P axe 4525 du PR 0 + 11.95 au PR 325 + 101.6
+770. de Lutry au Landar.
+770-B-P axe 4512 du PR 0 + 7.55 au PR 300 + 172.1
+773. de Lausanne à Grandvaux (route des Monts-de-Lavaux).
+773-B-P axe 4521 du PR 575 + 210.88 au PR 850 + 305.75
+777. de RC 1-B-P La Bourdonnette à Lutry.
+777-B-P axe 2550 du PR 350 + 194.3 au PR 510 + 0
+777-B-P axe 2550 du PR 511 + 10 au PR 1100 + 283.25
+780. de Lausanne à Saint-Maurice (VS).
+780-B-P axe 5100 du PR 44 + 14 au PR 3900 + 25.75
+780-B-P axe 5100 du PR 4061 + 8.4 au PR 5332 + 0
+780-B-P axe 5100 du PR 5333 + 7.95 au PR 5333 + 228.83
+784. de Les Moulins (Château-d'Oex) à RC 705-B-P La Rosette.
+784-B-P axe 5311 du PR 0 + 4.1 au PR 100 + 232.65
+
+Page 7/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+B. Routes principales du réseau complémentaire:
+21. de Givrins à RC 32-C-P La Cézille (Bassins).
+21-C-P axe 2120 du PR 600 + 158.05 au PR 650 + 37.8
+24. de Nyon à Arzier.
+24-C-P axe 2120 du PR 800 + 72.7 au PR 875 + 81.7
+25. d'Arzier à Saint-Cergue.
+25-C-P axe 2120 du PR 875 + 81.7 au PR 1700 + 241.55
+26. de Gland au Brassus (Le Chenit).
+26-C-P axe 2120 du PR 250 + 211 au PR 425 + 194.9
+26-C-P axe 2130 du PR 1150 + 96.65 au PR 2625 + 210.3
+30. de Nyon à Cottens (route de l'Etraz).
+30-C-P axe 2110 du PR 0 + 11.2 au PR 75 + 176.9
+32. de Luins à Bassins.
+32-C-P axe 2120 du PR 425 + 194.9 au PR 600 + 158.05
+32-C-P axe 2131 du PR 0 + 3.3 au PR 125 + 207.09
+33. de RC 21-C-P Bois-de-Chênes au Muids.
+33-C-P axe 2120 du PR 650 + 37.8 au PR 800 + 72.7
+42. de Gimel à RC151-B-P L'Isle.
+42-C-P axe 2150 du PR 950 + 108.7 au PR 1075 + 183.6
+45. de Gimel à Saint-George.
+45-C-P axe 2150 du PR 1075 + 183.6 au PR 1500 + 144.95
+47. de Rolle à Gimel.
+47-C-P axe 2143 du PR 0 + 6.75 au PR 800 + 184.35
+66. d'Apples à Cottens.
+66-B-P axe 2215 du PR 0 + 3.25 au PR 0 + 205.7
+75. de Morges à Cottens.
+75-C-P axe 2213 du PR 80 + 10 au PR 850 + 143.2
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-C-P axe 2550 du PR 100 + 195 au PR 350 + 194.3
+84. des Charbonnières à frontière française (Bois d'Amont).
+84-C-P axe 2312 du PR 0 + 3.35 au PR 1300 + 214.85
+90. du Pont au Brassus.
+90-C-P axe 2310 du PR 0 + 4.3 au PR 200 + 94.8
+151. de Lausanne à frontière française (Mouthe).
+151-C-P axe 2230 du PR 1000 + 3.85 au PR 1000 + 168.1
+151-C-P axe 2230 du PR 1018 + 6.55 au PR 1200 + 15.3
+151-C-P axe 2555 du PR 0 + 22 au PR 230 + 152.2
+151-C-P axe 2556 du PR 0 + 27 au PR 0 + 951.65
+153. de Croy à Pétra Félix (L'Abbaye).
+153-C-P axe 2420 du PR 0 + 0.2 au PR 1400 + 61.55
+153-C-P axe 2420 du PR 1407 + 3.3 au PR 1407 + 134.55
+153-C-P axe 2420 du PR 1421 + 3 au PR 1421 + 157
+165. de Cossonay à Cuarnens.
+165-C-P axe 2410 du PR 325 + 175.1 au PR 650 + 121.35
+Page 8/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+178. de RC 179-B-P Croix de Plan (Bussigny-près-Lausanne) à RC 251-B-P Villars-Sainte-Croix.
+178-C-P axe 3112 du PR 0 + 11 au PR 125 + 127.2
+251. de Lausanne à frontière française Le Creux (Vallorbe).
+251-C-P axe 3100 du PR 1600 + 210.4 au PR 3375 + 230.9
+253. de RC 252-B-P Bois à Grivaz (Les Clées) à RC 401-B-P Les Oux.
+253-C-P axe 3221 du PR 406 + 6.65 au PR 1475 + 20
+276. d'Orbe à Yverdon-les-Bains.
+276-C-P axe 3210 du PR 575 + 14.15 au PR 600 + 27.3
+276-C-P axe 3210 du PR 1250 + 28.8 au PR 2050 + 144.5
+282. de RC 251-C-P Derrière Monfrioud (Bretonnières) à La Russille (Les Clées).
+282-C-P axe 3221 du PR 350 + 146.1 au PR 350 + 187.2
+284. de Croy à Orbe.
+284-C-P axe 3210 du PR 0 + 0.2 au PR 575 + 14.15
+284-C-P axe 3210 du PR 1994 + 3.35 au PR 1994 + 54.75
+289. du Moulin Bornu (Pompaples) au Sous Les Monts (Gressy).
+289-C-P axe 3150 du PR 1050 + 226 au PR 2150 + 238.7
+293. de Vuarrens à Orbe.
+293-C-P axe 3160 du PR 1400 + 192.8 au PR 1450 + 123.6
+303. de RC 317-B-P Sullens à Bavois.
+303-C-P axe 3150 du PR 0 + 5.05 au PR 200 + 63.7
+303-C-P axe 3150 du PR 575 + 69.3 au PR 1050 + 226
+312. de Bettens à Assens.
+312-C-P axe 3114 du PR 0 + 5.6 au PR 150 + 14.9
+313. de RC 251-B-P Villars-Sainte-Croix à RC 306-B-P Blanc Perey (Saint-Barthélemy).
+313-C-P axe 3112 du PR 125 + 127.2 au PR 475 + 240.75
+313-C-P axe 3112 du PR 500 + 3.4 au PR 675 + 35.45
+401. de Lausanne à Neuchâtel.
+401-C-P axe 4100 du PR 0 + 12.65 au PR 125 + 59.95
+501. de Lausanne à Estavayer-le-Lac (FR).
+501-C-P axe 4250 du PR 2325 + 223 au PR 2750 + 0
+501-C-P axe 4250 du PR 2925 + 0 au PR 3508 + 0
+502. d'Estavayer-le-Lac (FR) à Sugiez (FR).
+502-C-P axe 4465 du PR 225 + 162 au PR 350 + 209.8
+505. de RC 601-B-P Le Russalet (Avenches) à Montet, y compris embranchement de Faoug.
+505-C-P axe 4464 du PR 0 + 4.3 au PR 375 + 250.8
+507. de Vallamand-Dessous à Cudrefin.
+507-C-P axe 4469 du PR 0 + 3.3 au PR 425 + 178
+513. de Payerne à Chevroux.
+513-C-P axe 4451 du PR 150 + 176.32 au PR 882 + 0
+518. de RC 601-B-P Corcelles-près-Payerne à Estavayer-le-Lac (FR).
+518-C-P axe 4450 du PR 0 + 9.1 au PR 583 + 0
+519. de Combremont-le-Grand à Payerne.
+519-C-P axe 4390 du PR 1241 + 0 au PR 1350 + 213.9
+Page 9/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+521. de Granges-près-Marnand à limite fribourgeoise (Ménières).
+521-C-P axe 4583 du PR 1075 + 181.2 au PR 1250 + 0
+522. de Marnand à Sassel.
+522-C-P axe 4583 du PR 975 + 39 au PR 1075 + 181.2
+524. de RC 601-B-P Champ Nouveau (Payerne) à RC 513-C-P giratoire de l'Aviation (Payerne).
+524-C-P axe 4590 du PR 2125 + 190.15 au PR 2300 + 35.6
+607. de Payerne à Fribourg.
+607-C-P axe 4591 du PR 1550 + 0 au PR 1650 + 298.7
+632. de RC 601-B-P Ussières à RC 701-B-P Châtillens.
+632-C-P axe 4270 du PR 1175 + 45.6 au PR 1325 + 38.65
+725. de RC 780-B-P Les Fourches à la Porte du Scex (VS).
+725-C-P axe 5150 du PR 0 + 9 au PR 375 + 29.7
+725-C-P axe 5150 du PR 598 + 6.4 au PR 598 + 219.35
+734. de Clarens à Châtel-Saint-Denis (FR).
+734-C-P axe 5112 du PR 350 + 244.8 au PR 450 + 228.95
+734-C-P axe 5123 du PR 0 + 12.3 au PR 644 + 0
+737. de La Tour-de-Peilz à Chernex.
+737-C-P axe 5114 du PR 0 + 4.4 au PR 200 + 69.5
+740. de Vevey à Blonay (Champ Savau).
+740-C-P axe 5112 du PR 0 + 684.85 au PR 350 + 244.8
+773. de Lausanne à Grandvaux (route des Monts-de-Lavaux).
+773-C-P axe 4521 du PR 0 + 10 au PR 575 + 210.88
+
+Page 10/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+C. Routes secondaires du réseau complémentaire:
+3. de Tannay à limite genevoise (Sauverny).
+3-C-S axe 1112 du PR 275 + 191 au PR 400 + 167
+4. de Crans-près-Céligny à Eysins.
+4-C-S axe 1114 du PR 75 + 50.9 au PR 100 + 134.21
+4-C-S axe 1115 du PR 0 + 8.05 au PR 225 + 177.35
+6. de Coppet à frontière française (Divonne).
+6-C-S axe 1113 du PR 0 + 4.11 au PR 150 + 151
+7. de Chavannes-de-Bogis à Chavannes-des-Bois.
+7-C-S axe 1112 du PR 0 + 15 au PR 275 + 191
+8. de Crans-près-Céligny à Crassier.
+8-C-S axe 1114 du PR 100 + 134.21 au PR 257 + 0
+8-C-S axe 1114 du PR 324 + 0 au PR 400 + 137.45
+9. de RC 1-B-P (route du Lac) à Crans-près-Céligny.
+9-C-S axe 1114 du PR 0 + 5.5 au PR 75 + 50.9
+10. d'Eysins à Arnex-sur-Nyon.
+10-C-S axe 1115 du PR 244 + 3.3 au PR 275 + 30.15
+15. d'Eysins à Grens.
+15-C-S axe 1122 du PR 0 + 3.05 au PR 175 + 50
+17. de Chéserex à RC 96-C-S L'Asse (Nyon).
+17-C-S axe 1125 du PR 0 + 3.55 au PR 300 + 254.4
+21. de Givrins à RC 32-C-P La Cézille (Bassins).
+21-C-S axe 2115 du PR 575 + 231 au PR 625 + 119.9
+21-C-S axe 2115 du PR 638 + 4.4 au PR 775 + 244.55
+21-C-S axe 2115 du PR 801 + 5.5 au PR 801 + 125
+23. de Grens à Genolier.
+23-C-S axe 2115 du PR 375 + 256.95 au PR 575 + 231
+24. de Nyon à Arzier.
+24-C-S axe 2114 du PR 0 + 18.15 au PR 550 + 83
+26. de Gland au Brassus (Le Chenit).
+26-C-S axe 2130 du PR 0 + 3.42 au PR 1150 + 96.65
+32. de Luins à Bassins.
+32-C-S axe 2126 du PR 0 + 3.5 au PR 300 + 249.6
+34. du Muids à Marchissy.
+34-C-S axe 2127 du PR 250 + 152.4 au PR 550 + 75.9
+39. de Rolle à Burtigny.
+39-C-S axe 2132 du PR 0 + 3.4 au PR 25 + 245.78
+39-C-S axe 2132 du PR 51 + 6.4 au PR 500 + 244.2
+39-C-S axe 2133 du PR 75 + 21.9 au PR 75 + 61.5
+40. de Bursins à RC 47-C-P contour du Paradis (Mont-sur-Rolle).
+40-C-S axe 2133 du PR 0 + 6.35 au PR 75 + 21.9
+40-C-S axe 2133 du PR 75 + 61.5 au PR 375 + 234.95
+41. de Rolle à Tartegnin.
+41-C-S axe 2134 du PR 0 + 2.75 au PR 75 + 174.7
+Page 11/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+42. de Gimel à RC151-B-P L'Isle.
+42-C-S axe 2245 du PR 175 + 154.45 au PR 1325 + 126.25
+51. de RC 47-C-P Les Granges (Mont-sur-Rolle) à Aubonne.
+51-C-S axe 2145 du PR 0 + 3.15 au PR 425 + 109.32
+58. d'Etoy à Bière.
+58-C-S axe 2154 du PR 650 + 186.9 au PR 775 + 190.5
+60. de Saint-Prex à Berolle.
+60-C-S axe 2157 du PR 0 + 7.35 au PR 425 + 86.3
+60-C-S axe 2157 du PR 425 + 167.4 au PR 1125 + 80.75
+63. de RC 151-B-P Tuilerie de Commune (Pampigny) à Montricher.
+63-C-S axe 2243 du PR 175 + 174.55 au PR 325 + 138.75
+66. d'Apples à Cottens.
+66-C-S axe 2215 du PR 0 + 205.7 au PR 300 + 103.05
+67. de Morges à Bière.
+67-C-S axe 2211 du PR 0 + 5.1 au PR 0 + 365
+67-C-S axe 2211 du PR 45 + 6 au PR 500 + 298.2
+69. de Morges à Lavigny.
+69-C-S axe 2157 du PR 425 + 86.3 au PR 425 + 167.4
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-C-S axe 2214 du PR 200 + 108.7 au PR 225 + 215.05
+76-C-S axe 2222 du PR 350 + 169.45 au PR 400 + 233.1
+76-C-S axe 2223 du PR 25 + 185.7 au PR 225 + 246.45
+77. de Morges à Aclens.
+77-C-S axe 2217 du PR 0 + 8 au PR 125 + 50
+78. de Morges à RC 151-B-P Bussigny-près-Lausanne.
+78-C-S axe 2214 du PR 225 + 215.05 au PR 500 + 271.35
+78-C-S axe 2222 du PR 150 + 6 au PR 350 + 169.45
+80. de RC 78-B-P Lonay à Echandens.
+80-C-S axe 2223 du PR 0 + 13.7 au PR 25 + 185.7
+81. de RC 1-B-P Saint-Sulpice à RC 76-B-P Ecublens.
+81-C-S axe 2552 du PR 0 + 5.05 au PR 200 + 270.9
+85. du Séchey (Le Lieu) à RC 151-B-P Chalet du Bonhomme (Le Lieu).
+85-C-S axe 2315 du PR 0 + 3.45 au PR 150 + 17.6
+85-C-S axe 2315 du PR 153 + 4.1 au PR 153 + 234.35
+86. de L'Orient (route des Crêtets) au Sentier.
+86-C-S axe 2314 du PR 0 + 3.3 au PR 100 + 89.3
+94. de Grens à Chéserex.
+94-C-S axe 1122 du PR 175 + 50 au PR 325 + 35.8
+95. de RC 1-B-P Morges à RC 78-B-P Lonay.
+95-C-S axe 2221 du PR 0 + 5 au PR 25 + 218.55
+96. de Nyon à Trélex.
+96-C-S axe 2115 du PR 0 + 7.5 au PR 200 + 31.1
+151. de Lausanne à frontière française (Mouthe).
+151-C-S axe 2230 du PR 500 + 86.6 au PR 1000 + 3.85
+Page 12/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+159. de RC 151-B-P Combes du Cerisier (Mont-la-Ville) à Romainmôtier.
+159-C-S axe 2418 du PR 0 + 3.95 au PR 125 + 11
+161. de Mont-la-Ville à La Sarraz.
+161-C-S axe 2411 du PR 500 + 209.35 au PR 409 + 7.3
+162. de Moiry à La Praz.
+162-C-S axe 2411 du PR 500 + 209.35 au PR 725 + 250.1
+166. de L'Isle à Grancy.
+166-C-S axe 2234 du PR 0 + 3.5 au PR 175 + 45.55
+174. de Gollion à Cossonay Gare.
+174-C-S axe 2238 du PR 0 + 2.9 au PR 300 + 256.2
+176. d'Aclens à RC 251-B-P Montilier (Mex).
+176-C-S axe 2232 du PR 0 + 4.3 au PR 25 + 109.8
+181. de Renens à Prilly.
+181-C-S axe 2557 du PR 0 + 3.4 au PR 75 + 178.3
+253. de RC 252-B-P Bois à Grivaz (Les Clées) à RC 401-B-P Les Oux.
+253-C-S axe 3221 du PR 1475 + 20 au PR 1475 + 65.7
+253-C-S axe 3221 du PR 1483 + 18.12 au PR 2700 + 129.5
+256. de RC 257-B-P Combe de Noirvaux à limite neuchâteloise Les Rochettes.
+256-C-S axe 3261 du PR 0 + 3.4 au PR 363 + 0
+258. de Bullet à Sainte-Croix.
+258-C-S axe 3257 du PR 1775 + 242.85 au PR 2250 + 54.3
+258-C-S axe 3257 du PR 2257 + 3.5 au PR 2257 + 60.9
+259. de RC 254-B-P sous Sainte-Croix à RC 260-C-S La Magnena (Mauborget).
+259-C-S axe 3257 du PR 1250 + 161.15 au PR 1775 + 242.85
+260. de Grandson à limite neuchâteloise Nouvelle Censière.
+260-C-S axe 3257 du PR 0 + 3 au PR 1250 + 161.15
+263. de RC 401-B-P Corcelettes (Grandson) à Champagne.
+263-C-S axe 3254 du PR 0 + 15 au PR 125 + 121.4
+265. de Concise à limite neuchâteloise (Montalchez).
+265-C-S axe 3255 du PR 0 + 3 au PR 734 + 0
+278. de RC 251-C-P croisée des Fourches (Arnex-sur-Orbe) à Baulmes.
+278-C-S axe 3142 du PR 0 + 3.1 au PR 475 + 149.4
+278-C-S axe 3224 du PR 0 + 4.75 au PR 600 + 53.25
+282. de RC 251-C-P Derrière Monfrioud (Bretonnières) à La Russille (Les Clées).
+282-C-S axe 3221 du PR 0 + 6.35 au PR 350 + 146.1
+282-C-S axe 3221 du PR 350 + 187.2 au PR 405 + 0
+282-C-S axe 3221 du PR 2778 + 2.7 au PR 2778 + 27.35
+294. de Penthéréaz à Ependes.
+294-C-S axe 3160 du PR 575 + 39.55 au PR 850 + 95.5
+294-C-S axe 3173 du PR 25 + 2.75 au PR 275 + 47.2
+296. de Suchy à Gressy.
+296-C-S axe 3172 du PR 221 + 3.85 au PR 550 + 81.7
+296-C-S axe 3172 du PR 560 + 3.15 au PR 725 + 139.7
+299. d'Echallens à Penthéréaz.
+299-C-S axe 3160 du PR 0 + 229.2 au PR 575 + 39.55
+Page 13/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+300. de RC 293-B-P Champ de Vaud à RC 294-C-S Bois du Buron (Penthéréaz).
+300-C-S axe 3170 du PR 451 + 4.15 au PR 550 + 171
+305. de La Sarraz à Goumoens-la-Ville.
+305-C-S axe 3130 du PR 713 + 4 au PR 1000 + 213.65
+306. de Cossonay Gare à Echallens.
+306-C-S axe 3123 du PR 0 + 14.45 au PR 550 + 30.7
+309. de Penthaz à Eclépens.
+309-C-S axe 3124 du PR 325 + 200 au PR 675 + 140
+313. de RC 251-B-P Villars-Sainte-Croix à RC 306-B-P Blanc Perey (Saint-Barthélemy).
+313-C-S axe 3112 du PR 675 + 35.45 au PR 850 + 110.3
+320. de Prilly à RC 401-B-P La Fleur de Lys (Prilly).
+320-C-S axe 2557 du PR 131 + 8.45 au PR 250 + 156.95
+407. de Pomy à Yvonand.
+407-C-S axe 4352 du PR 0 + 15.7 au PR 775 + 56.8
+408. d'Yvonand à Combremont-le-Petit.
+408-C-S axe 4368 du PR 0 + 8.9 au PR 1150 + 102.1
+410. de Prahins à limite fribourgeoise (Murist).
+410-C-S axe 4130 du PR 1300 + 3.5 au PR 1404 + 0
+410-C-S axe 4130 du PR 1686 + 74.6 au PR 1750 + 113.8
+410-C-S axe 4373 du PR 919 + 0 au PR 1300 + 139.1
+418. d'Ogens à Yvonand.
+418-C-S axe 4360 du PR 500 + 39.9 au PR 1400 + 233
+424. de Fey à Pomy.
+424-C-S axe 4136 du PR 0 + 2.5 au PR 200 + 139.7
+424-C-S axe 4136 du PR 215 + 2.9 au PR 650 + 16.7
+425. de RC 422-B-P Calamin (Pomy) à Ursins.
+425-C-S axe 4138 du PR 0 + 3.4 au PR 50 + 27.8
+426. de RC 401-B-P Le Moulin (Gressy) à RC 422-B-P Fréte (Pomy).
+426-C-S axe 4141 du PR 0 + 3.6 au PR 150 + 53.6
+428. d'Essertines-sur-Yverdon à Bercher.
+428-C-S axe 4133 du PR 341 + 4.2 au PR 675 + 288.45
+429. de Vuarrens à Bioley-Magnoux.
+429-C-S axe 4132 du PR 0 + 3.1 au PR 425 + 95
+429-C-S axe 4134 du PR 300 + 169.13 au PR 575 + 88
+431. de Bercher à RC 429-C-S La Tuilière d'Oppens.
+431-C-S axe 4135 du PR 0 + 3.75 au PR 300 + 7.8
+439. de Bottens à Fey.
+439-C-S axe 4121 du PR 300 + 163.3 au PR 975 + 117.7
+446. de Cheseaux-sur-Lausanne à Cugy.
+446-C-S axe 4113 du PR 0 + 16 au PR 325 + 218.9
+502. d'Estavayer-le-Lac (FR) à Sugiez (FR).
+502-C-S axe 4465 du PR 0 + 6.8 au PR 225 + 162
+502-C-S axe 4465 du PR 350 + 209.8 au PR 605 + 0
+Page 14/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+505. de RC 601-B-P Le Russalet (Avenches) à Montet, y compris embranchement de Faoug.
+505-C-S axe 4464 du PR 663 + 4.5 au PR 900 + 103.9
+513. de Payerne à Chevroux.
+513-C-S axe 4451 du PR 0 + 12.1 au PR 150 + 176.32
+514. de Corcelles-près-Payerne à Ressudens (Grandcour).
+514-C-S axe 4453 du PR 325 + 71.4 au PR 550 + 190.1
+514-C-S axe 4455 du PR 191 + 5.8 au PR 425 + 97.8
+516. de Payerne (casernes) à RC 514-C-S Pont-Neuf.
+516-C-S axe 4453 du PR 0 + 6.45 au PR 325 + 71.4
+517. de Payerne à limite fribourgeoise Bussy.
+517-C-S axe 4440 du PR 0 + 10.1 au PR 150 + 43.5
+520. de Lucens à Granges-près-Marnand.
+520-C-S axe 4393 du PR 0 + 3.6 au PR 225 + 0
+520-C-S axe 4393 du PR 600 + 0 au PR 700 + 229.5
+522. de Marnand à Sassel.
+522-C-S axe 4391 du PR 0 + 7.6 au PR 25 + 110.75
+523. de Granges-près-Marnand à RC 527-C-S Combremont-le-Petit.
+523-C-S axe 4391 du PR 25 + 110.75 au PR 247 + 0
+523-C-S axe 4391 du PR 667 + 0 au PR 675 + 109.4
+527. de Lucens à RC 501-C-P Combremont-le-Petit.
+527-C-S axe 4385 du PR 0 + 3.3 au PR 502 + 0
+527-C-S axe 4385 du PR 615 + 0 au PR 625 + 220.6
+527-C-S axe 4391 du PR 675 + 109.4 au PR 700 + 166.5
+529. de RC 537-B-P Les Rutannes à Forel-sur-Lucens.
+529-C-S axe 4381 du PR 0 + 4.65 au PR 225 + 228.3
+529-C-S axe 4384 du PR 0 + 2.7 au PR 325 + 90.5
+542. de RC 601-B-P Chalet-à-Gobet à Saint-Cierges (route des Paysans).
+542-C-S axe 4260 du PR 0 + 5.4 au PR 750 + 261
+542-C-S axe 4260 du PR 776 + 5.2 au PR 1425 + 199.3
+542-C-S axe 4270 du PR 625 + 103 au PR 625 + 162.7
+543. de Possens à Moudon.
+543-C-S axe 4560 du PR 2402 + 3.9 au PR 2450 + 188
+543-C-S axe 4570 du PR 975 + 106.75 au PR 975 + 45.3
+545. de RC 501-B-P La Rose (Dommartin) à Hermenches.
+545-C-S axe 4272 du PR 0 + 3.35 au PR 375 + 161.25
+546. de Cugy à Chapelle-sur-Moudon.
+546-C-S axe 4252 du PR 0 + 3.35 au PR 725 + 101.1
+547. de Dommmartin à Poliez-Pittet.
+547-C-S axe 4124 du PR 20 + 4.5 au PR 175 + 51
+548. de Poliez-Pittet à RC 601-B-P Ussières.
+548-C-S axe 4120 du PR 375 + 60.8 au PR 450 + 91.75
+548-C-S axe 4253 du PR 0 + 6.3 au PR 125 + 218.2
+548-C-S axe 4270 du PR 125 + 147.85 au PR 250 + 162.2
+548-C-S axe 4270 du PR 400 + 65.45 au PR 625 + 103
+548-C-S axe 4270 du PR 625 + 162.7 au PR 1175 + 45.6
+
+Page 15/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+558. de Froideville à Bottens.
+558-C-S axe 4121 du PR 0 + 12.4 au PR 300 + 163.3
+563. de Bottens à Poliez-Pittet.
+563-C-S axe 4270 du PR 0 + 7 au PR 125 + 147.85
+611. de Villarzel à Sédeilles.
+611-C-S axe 4584 du PR 125 + 158 au PR 250 + 218.2
+612. de Villarzel à Rossens.
+612-C-S axe 4584 du PR 0 + 5.1 au PR 125 + 158
+613. de Prévonloup à Marnand.
+613-C-S axe 4582 du PR 0 + 3.9 au PR 175 + 41.5
+613-C-S axe 4583 du PR 290 + 3.25 au PR 975 + 39
+621. de RC 647-C-S Les Obèques (Curtilles) à Curtilles.
+621-C-S axe 4571 du PR 525 + 172 au PR 625 + 246
+624. de Moudon à limite fribourgeoise (Siviriez).
+624-C-S axe 4570 du PR 550 + 222.5 au PR 975 + 45.3
+626. d'Oron-la-Ville à Moudon.
+626-C-S axe 4560 du PR 2300 + 222.3 au PR 2375 + 260.8
+631. de RC 601-B-P Usine des Moilles à RC 636-B-P Praz Repos (Carrouge).
+631-C-S axe 4535 du PR 100 + 218.1 au PR 275 + 87.4
+632. de RC 601-B-P Ussières à RC 701-B-P Châtillens.
+632-C-S axe 4270 du PR 1330 + 3.2 au PR 1584 + 0
+632-C-S axe 4270 du PR 1585 + 0 au PR 1675 + 188.05
+637. de Montpreveyres à Servion.
+637-C-S axe 4534 du PR 0 + 5.2 au PR 475 + 196.15
+638. de Savigny à Mézières.
+638-C-S axe 4533 du PR 0 + 18.1 au PR 750 + 137.4
+639. de RC 601-B-P Chalet-à-Gobet à RC 701-B-P Les Cornes-de-Cerf.
+639-C-S axe 4532 du PR 0 + 5.3 au PR 500 + 271
+639-C-S axe 4532 du PR 526 + 3.4 au PR 725 + 165.35
+645. d'Oron-le-Châtel à limite fribourgeoise (Pont).
+645-C-S axe 4567 du PR 0 + 4.1 au PR 100 + 0
+647. de Chesalles-sur-Moudon à RC 621-C-S Les Obèques (Curtilles).
+647-C-S axe 4571 du PR 357 + 3.6 au PR 525 + 172
+705. de limite valaisanne (Vionnaz) à Château-d'Oex.
+705-C-S axe 5200 du PR 0 + 4.9 au PR 200 + 189.9
+705-C-S axe 5200 du PR 3440 + 7 au PR 3465 + 248.03
+711. de RC 780-B-P à Morcles.
+711-C-S axe 5172 du PR 0 + 5.05 au PR 124 + 0
+711-C-S axe 5172 du PR 125 + 3 au PR 275 + 75.75
+711-C-S axe 5172 du PR 1014 + 4.05 au PR 1022 + 0
+711-C-S axe 5172 du PR 1023 + 3 au PR 1042 + 0
+712. Lavey-Village.
+712-C-S axe 5171 du PR 0 + 0 au PR 25 + 109.85
+
+Page 16/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+714. de Bex à Massongex (VS).
+714-C-S axe 5164 du PR 0 + 6.3 au PR 100 + 22.2
+715. de Bex à La Barboleusaz.
+715-C-S axe 5161 du PR 1425 + 110 au PR 2800 + 0
+732. Montreux.
+732-C-S axe 5117 du PR 0 + 7 au PR 100 + 960.55
+735 de Montreux à Blonay (Tercier).
+735-C-S axe 5110 du PR 625 + 139.95 au PR 725 + 1880
+756. de RC 701-B-P Les Cornes de Cerf (Forel-Lavaux) à Palézieux-Village.
+756-C-S axe 4524 du PR 921 + 3.55 au PR 1400 + 196.9
+756-C-S axe 4532 du PR 725 + 165.35 au PR 775 + 226.85
+761. de RC 758-B-P Puidoux à Palézieux-Village.
+761-C-S axe 4553 du PR 0 + 5.45 au PR 825 + 191.9
+763. de Cully à Chardonne (route de la Corniche).
+763-C-S axe 4516 du PR 0 + 4.8 au PR 475 + 300.92
+763-C-S axe 4551 du PR 0 + 15 au PR 450 + 60.05
+764. de Cully à RC 758-B-P Les Cornes de Cerf (Forel).
+764-C-S axe 4524 du PR 175 + 161.15 au PR 900 + 173.25
+765. de Riex au sud de la Gare de Grandvaux.
+765-C-S axe 4524 du PR 0 + 6.7 au PR 175 + 161.15
+
+Page 17/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+D. Routes secondaires du réseau d'intérêt local:
+3. de Tannay à limite genevoise (Sauverny).
+3-IL-S axe 1111 du PR 0 + 3.7 au PR 325 + 37.5
+5. de RC 1-B-P (route du Lac) à Founex.
+5-IL-S axe 1116 du PR 0 + 5.1 au PR 73 + 0
+10. d'Eysins à Arnex-sur-Nyon.
+10-IL-S axe 1115 du PR 275 + 30.15 au PR 368 + 0
+14. de RC 12-B-P Les Crottes (Crassier) à La Rippe.
+14-IL-S axe 1110 du PR 1842 + 7 au PR 1897 + 0
+16. de Signy à RC 19-B-P (route Blanche).
+16-IL-S axe 1123 du PR 0 + 16.3 au PR 125 + 55.1
+18. de Gingins à RC 19-B-P (route Blanche).
+18-IL-S axe 1110 du PR 1500 + 167 au PR 1625 + 95.6
+21. de Givrins à RC 32-C-P La Cézille (Bassins).
+21-IL-S axe 2113 du PR 75 + 137.62 au PR 200 + 97.25
+22. de RC 23-C-S Bevières à Givrins.
+22-IL-S axe 2113 du PR 0 + 12.2 au PR 75 + 137.62
+23. de Grens à Genolier.
+23-IL-S axe 1124 du PR 0 + 6.9 au PR 150 + 146
+24. de Nyon à Arzier.
+24-IL-S axe 2114 du PR 550 + 83 au PR 775 + 69.95
+29. de Coinsins à Genolier.
+29-IL-S axe 2117 du PR 0 + 2.8 au PR 225 + 180.6
+34. du Muids à Marchissy.
+34-IL-S axe 2127 du PR 0 + 3.25 au PR 250 + 152.4
+36. de Dully à Luins.
+36-IL-S axe 2121 du PR 0 + 4 au PR 250 + 105.3
+37. de Bursinel à Gilly.
+37-IL-S axe 2123 du PR 50 + 208 au PR 225 + 182.3
+38. de RC 1-B-P Choisi (Bursinel) à Bursinel.
+38-IL-S axe 2123 du PR 0 + 3.5 au PR 50 + 208
+39. de Rolle à Burtigny.
+39-IL-S axe 2124 du PR 0 + 3.75 au PR 200 + 199.86
+42. de Gimel à RC151-B-P L'Isle.
+42-IL-S axe 2245 du PR 0 + 122.56 au PR 175 + 154.45
+43. de Longirod à Gimel.
+43-IL-S axe 2137 du PR 0 + 3.1 au PR 450 + 98.95
+44. de RC 47-C-P Le Pontet (Essertines-sur-Rolle) à Saint-Oyens.
+44-IL-S axe 2135 du PR 0 + 3.5 au PR 150 + 105
+46. de Saint-Oyens à Gimel.
+46-IL-S axe 2135 du PR 150 + 105 au PR 225 + 189.32
+Page 18/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+48. de Saubraz au Marchairuz.
+48-IL-S axe 2154 du PR 795 + 3.5 au PR 1375 + 145.3
+48-IL-S axe 2245 du PR 0 + 10.3 au PR 0 + 122.56
+50. de Perroy-Malessert à Bougy-Villars.
+50-IL-S axe 2144 du PR 0 + 2.75 au PR 125 + 90.83
+52. de Rolle à Féchy.
+52-IL-S axe 2141 du PR 0 + 5.9 au PR 225 + 209.94
+53. de Bougy-Villars à Aubonne.
+53-IL-S axe 2144 du PR 125 + 90.83 au PR 400 + 174.4
+57. de Buchillon à Etoy.
+57-IL-S axe 2155 du PR 0 + 11.3 au PR 175 + 217.9
+57-IL-S axe 2155 du PR 408 + 14.7 au PR 408 + 344.95
+58. d'Etoy à Bière.
+58-IL-S axe 2155 du PR 175 + 217.9 au PR 400 + 65.75
+59. d'Etoy à RC 60-C-S.
+59-IL-S axe 2156 du PR 0 + 5.25 au PR 150 + 119.6
+60. de Saint-Prex à Berolle.
+60-IL-S axe 2242 du PR 0 + 3.5 au PR 200 + 77.95
+61. de Saint-Livres à L'Isle.
+61-IL-S axe 2241 du PR 0 + 3.75 au PR 425 + 227
+67. de Morges à Bière.
+67-IL-S axe 2210 du PR 1600 + 53.85 au PR 1625 + 194.2
+69. de Morges à Lavigny.
+69-IL-S axe 2158 du PR 0 + 4.05 au PR 125 + 45.05
+69-IL-S axe 2158 du PR 131 + 4.45 au PR 450 + 204.8
+74. d'Echichens au Moulin (Reverolle).
+74-IL-S axe 2212 du PR 0 + 2.95 au PR 400 + 267.65
+74-IL-S axe 2212 du PR 426 + 4.4 au PR 525 + 54.65
+76. de RC 1-B-P La Bourdonnette (Lausanne) à RC 75-C-P Saint-Saphorin-sur-Morges.
+76-IL-S axe 2214 du PR 0 + 4 au PR 200 + 108.7
+88. de L'Orient au Sentier.
+88-IL-S axe 2313 du PR 0 + 3.05 au PR 100 + 189.95
+96. de Nyon à Trélex.
+96-IL-S axe 2115 du PR 200 + 31.1 au PR 300 + 219.6
+98. de Bursins au Centre d'entretien des routes nationales de Bursins.
+98-IL-S axe 2122 du PR 0 + 3.6 au PR 128 + 0
+98-IL-S axe 2122 du PR 129 + 5.7 au PR 173 + 0
+151. de Lausanne à frontière française (Mouthe).
+151-IL-S axe 2230 du PR 1425 + 45.8 au PR 1725 + 25.2
+155. de Premier à RC 153-C-P Nidau (Vaulion).
+155-IL-S axe 2419 du PR 382 + 6.75 au PR 675 + 36.3
+156. de Premier à Bretonnières.
+156-IL-S axe 2419 du PR 50 + 252.65 au PR 375 + 54.45
+Page 19/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+157. de RC 153-C-P Combe Aubert (Premier) à Premier.
+157-IL-S axe 2419 du PR 0 + 3.1 au PR 50 + 252.65
+158. de RC 163-IL-S Prins Bois (Romainmôtier-Envy) à RC 153-C-P Nidau (Vaulion).
+158-IL-S axe 2416 du PR 275 + 207.2 au PR 500 + 113.95
+158-IL-S axe 2418 du PR 425 + 71.8 au PR 725 + 58.2
+159. de RC 151-B-P Combes du Cerisier (Mont-la-Ville) à Romainmôtier.
+159-IL-S axe 2417 du PR 0 + 3.6 au PR 225 + 88.45
+159-IL-S axe 2418 du PR 125 + 11 au PR 425 + 71.8
+161. de Mont-la-Ville à La Sarraz.
+161-IL-S axe 2415 du PR 0 + 3.15 au PR 275 + 249.25
+163. de Pampigny à RC 158-IL-S Prins Bois (Romainmôtier-Envy).
+163-IL-S axe 2235 du PR 0 + 3.4 au PR 450 + 55.65
+163-IL-S axe 2416 du PR 0 + 2.7 au PR 275 + 207.2
+164. de L'Isle à Ferreyres.
+164-IL-S axe 2412 du PR 250 + 239.2 au PR 500 + 102.55
+168. de Chavannes-le-Veyron à Cuarnens.
+168-IL-S axe 2234 du PR 250 + 29.95 au PR 450 + 41.2
+169. de RC 251-B-P Cossonay à RC 164-IL-S Le Tombey (Chevilly).
+169-IL-S axe 2411 du PR 0 + 13 au PR 400 + 87.1
+170. de La Chaux à Chevilly.
+170-IL-S axe 2412 du PR 0 + 2.7 au PR 250 + 239.2
+176. d'Aclens à RC 251-B-P Montilier (Mex).
+176-IL-S axe 2231 du PR 0 + 4.9 au PR 150 + 31.9
+182. de Villars-Bozon (L'Isle) à Mauraz.
+182-IL-S axe 2236 du PR 0 + 3.45 au PR 100 + 239.15
+251. de Lausanne à frontière française Le Creux (Vallorbe).
+251-IL-S axe 3100 du PR 625 + 140.35 au PR 700 + 176.4
+255. de RC 256-C-S pont de Noirvaux (Sainte-Croix) à L'Auberson.
+255-IL-S axe 3261 du PR 364 + 3.6 au PR 550 + 28.1
+255-IL-S axe 3261 du PR 554 + 5.9 au PR 625 + 251.65
+259. de RC 254-B-P sous Sainte-Croix à RC 260-C-S La Magnena (Mauborget).
+259-IL-S axe 3258 du PR 0 + 3.7 au PR 250 + 237.1
+260. de Grandson à limite neuchâteloise Nouvelle Censière.
+260-IL-S axe 3259 du PR 0 + 4.2 au PR 785 + 0
+260-IL-S axe 3259 du PR 786 + 0 au PR 900 + 0
+260-IL-S axe 3259 du PR 901 + 8.15 au PR 901 + 95.45
+261. de Bonvillars à Villars-Burquin.
+261-IL-S axe 3254 du PR 138 + 6.4 au PR 825 + 33.05
+262. de Fontaines-sur-Grandson à Grandevent.
+262-IL-S axe 3256 du PR 0 + 7.9 au PR 155 + 0
+267. de La Verne (Vuiteboeuf) à Grandson.
+267-IL-S axe 3253 du PR 0 + 4.8 au PR 725 + 130.8
+
+Page 20/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+268. des Tuileries (Grandson) à Giez.
+268-IL-S axe 3252 du PR 0 + 3.55 au PR 200 + 177.6
+269. de RC 401-B-P Les Tuileries (Grandson) à Vugelles.
+269-IL-S axe 3251 du PR 0 + 5.45 au PR 375 + 195.25
+269-IL-S axe 3251 du PR 396 + 7.7 au PR 650 + 51.4
+270. de Essert-sous-Champvent à Villars-sous-Champvent.
+270-IL-S axe 3225 du PR 451 + 2.7 au PR 550 + 26.4
+271. de RC 401-B-P Yverdon-les-Bains à Rances.
+271-IL-S axe 3223 du PR 0 + 3.85 au PR 300 + 214.25
+271-IL-S axe 3230 du PR 410 + 5 au PR 605 + 116.8
+271-IL-S axe 3251 du PR 656 + 6 au PR 656 + 44.75
+272. de RC 253-C-P Panneville (Baulmes) à Essert-sous-Champvent.
+272-IL-S axe 3225 du PR 0 + 3.45 au PR 425 + 251.7
+274. de RC 276-C-P Le Châtelard (Treycovagnes) à Chamblon.
+274-IL-S axe 3231 du PR 0 + 3.45 au PR 110 + 0
+276. d'Orbe à Yverdon-les-Bains.
+276-IL-S axe 3210 du PR 600 + 27.3 au PR 700 + 180.35
+276-IL-S axe 3210 du PR 9998 + 3.9 au PR 9998 + 233.16
+280. de Montcherand à L'Abergement.
+280-IL-S axe 3222 du PR 0 + 2.9 au PR 346 + 0
+285. de Bofflens à Arnex-sur-Orbe.
+285-IL-S axe 3141 du PR 0 + 2.85 au PR 225 + 245.45
+286. de RC 288-C-P Le Marais (Arney-sur-Orbe) à Bavois.
+286-IL-S axe 3144 du PR 0 + 2.65 au PR 225 + 163.1
+289. du Moulin Bornu (Pompaples) au Sous Les Monts (Gressy).
+289-IL-S axe 3143 du PR 0 + 4.42 au PR 450 + 121.25
+290. d'Ependes à Mathod.
+290-IL-S axe 3173 du PR 575 + 3.35 au PR 1000 + 149.7
+291. de RC 292-IL-S Gros Buissons (Essert-Pittet) à Suchy.
+291-IL-S axe 3172 du PR 200 + 202.95 au PR 75 + 99
+292. du Chêne (Chavornay) à Gros Buissons (Essert-Pittet).
+292-IL-S axe 3172 du PR 75 + 99 au PR 11 + 4.05
+294. de Penthéréaz à Ependes.
+294-IL-S axe 3173 du PR 275 + 47.2 au PR 550 + 183.35
+295. de RC 297-IL-S La Robellaz à RC 289-C-P Sous Les Monts.
+295-IL-S axe 3171 du PR 175 + 214.1 au PR 825 + 166.2
+295-IL-S axe 3171 du PR 981 + 2.75 au PR 1000 + 91.95
+297. d'Essertines-sur-Yverdon à RC 293-B-P Le Grand Bois (Corcelles-sur-Chavornay).
+297-IL-S axe 3171 du PR 0 + 4 au PR 175 + 214.1
+297-IL-S axe 3171 du PR 850 + 7.1 au PR 975 + 45.4
+301. de RC 401-B-P La Grange à Janin (Villars-le-Terroir) à Penthéréaz.
+301-IL-S axe 3162 du PR 0 + 4.25 au PR 450 + 232.7
+302. de Villars-le-Terroir à RC 401-B-P.
+302-IL-S axe 3162 du PR 472 + 5.25 au PR 525 + 126.1
+Page 21/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+303. de RC 317-B-P Sullens à Bavois.
+303-IL-S axe 3150 du PR 200 + 63.7 au PR 400 + 79.8
+304. de Goumoens-la-Ville à RC 303-C-P Maladaires (Bavois).
+304-IL-S axe 3161 du PR 0 + 4 au PR 375 + 161.25
+309. de Penthaz à Eclépens.
+309-IL-S axe 3124 du PR 50 + 134.8 au PR 225 + 147.5
+309-IL-S axe 3124 du PR 241 + 3.7 au PR 325 + 200
+310. de Cossonay à Eclépens.
+310-IL-S axe 3121 du PR 0 + 3.35 au PR 375 + 262.65
+311. de Penthalaz à Lussery.
+311-IL-S axe 3122 du PR 0 + 2.85 au PR 225 + 251.3
+312. de Bettens à Assens.
+312-IL-S axe 3114 du PR 150 + 14.9 au PR 350 + 146
+314. de Bournens à Sullens.
+314-IL-S axe 3125 du PR 306 + 5.1 au PR 400 + 103.9
+316. de Penthaz à Boussens.
+316-IL-S axe 3125 du PR 0 + 6.45 au PR 250 + 228.35
+404. d'Yverdon-les-Bains à Yvonand.
+404-IL-S axe 4350 du PR 0 + 12.85 au PR 50 + 208.9
+404-IL-S axe 4351 du PR 0 + 10.4 au PR 625 + 166.3
+405. de RC 407-C-S La Mauguettaz (Yvonand) à RC 404-IL-S Grande Chenau (Cheseaux-Noréaz).
+405-IL-S axe 4353 du PR 0 + 3 au PR 300 + 134.1
+409. d'Arrissoules à Rovray.
+409-IL-S axe 4371 du PR 175 + 0 au PR 350 + 88.6
+412. de Chavannes-le-Chêne à Treytorrens.
+412-IL-S axe 4372 du PR 0 + 3.4 au PR 200 + 290.2
+412-IL-S axe 4372 du PR 376 + 4.75 au PR 376 + 47.8
+413. de Treytorrens à RC 408-C-S Valbroye.
+413-IL-S axe 4372 du PR 231 + 2.5 au PR 350 + 296.83
+414. de RC 401-B-P Grange à Janin (Villars-le-Terroir) à Combremont-le-Grand.
+414-IL-S axe 4363 du PR 90 + 3.8 au PR 450 + 80
+414-IL-S axe 4363 du PR 459 + 2.8 au PR 459 + 120.9
+414-IL-S axe 4390 du PR 0 + 12.5 au PR 150 + 125
+415. de En Jon (Donneloye) à RC 408-C-S Braye (Chêne-Pâquier).
+415-IL-S axe 4366 du PR 0 + 6.5 au PR 625 + 39.6
+417. de Molondin à Niédens Dessous (Yvonand).
+417-IL-S axe 4367 du PR 233 + 1.55 au PR 500 + 185.6
+418. d'Ogens à Yvonand.
+418-IL-S axe 4360 du PR 250 + 196.8 au PR 500 + 39.9
+419. de Démoret à Molondin.
+419-IL-S axe 4367 du PR 0 + 8.8 au PR 225 + 80.5
+420. de Donneloye à RC 422-B-P Nerbon (Prahins).
+420-IL-S axe 4361 du PR 0 + 4.3 au PR 175 + 180.5
+Page 22/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+423. d'Essertines-sur-Yverdon à RC 422-B-P Moulin du Pont (Cronay).
+423-IL-S axe 4137 du PR 0 + 3.3 au PR 725 + 123.55
+424. de Fey à Pomy.
+424-IL-S axe 4134 du PR 0 + 3.7 au PR 300 + 169.13
+425. de RC 422-B-P Calamin (Pomy) à Ursins.
+425-IL-S axe 4138 du PR 50 + 27.8 au PR 350 + 240.85
+426. de RC 401-B-P Le Moulin (Gressy) à RC 422-B-P Fréte (Pomy).
+426-IL-S axe 4141 du PR 150 + 53.6 au PR 175 + 175.6
+428. d'Essertines-sur-Yverdon à Bercher.
+428-IL-S axe 4133 du PR 0 + 4 au PR 325 + 154.75
+428-IL-S axe 4133 du PR 705 + 3.6 au PR 705 + 142.68
+429. de Vuarrens à Bioley-Magnoux.
+429-IL-S axe 4131 du PR 0 + 3.4 au PR 50 + 108
+429-IL-S axe 4131 du PR 825 + 142.4 au PR 925 + 172.6
+432. de Thierrens à RC 422-B-P Chanéaz.
+432-IL-S axe 4284 du PR 0 + 3 au PR 275 + 144.5
+433. de Thierrens à Ogens.
+433-IL-S axe 4283 du PR 0 + 3 au PR 200 + 242.25
+433-IL-S axe 4360 du PR 175 + 110 au PR 250 + 171.6
+434. de Saint-Cierges à Ogens.
+434-IL-S axe 4360 du PR 0 + 8.15 au PR 175 + 110
+435. de Boulens à RC 501-B-P Moulins de l'Augine.
+435-IL-S axe 4281 du PR 0 + 0 au PR 100 + 15.1
+438. de RC 414-B-P Montandrey (Villars-le-Terroir) à Sugnens.
+438-IL-S axe 4123 du PR 0 + 2.9 au PR 125 + 173
+440. d'Echallens à RC 501-B-P Les Novalles (Poliez-le-Grand).
+440-IL-S axe 4122 du PR 0 + 4.75 au PR 125 + 84.2
+442. d'Assens à Malapalud.
+442-IL-S axe 4115 du PR 0 + 3.15 au PR 125 + 145.1
+442-IL-S axe 4115 du PR 469 + 4.25 au PR 541 + 0
+443. de Morrens à Echallens.
+443-IL-S axe 4114 du PR 0 + 7.1 au PR 425 + 276.15
+444. de RC 442-IL-S L'Ivoex (Malapalud) à Bretigny-sur-Morrens.
+444-IL-S axe 4115 du PR 125 + 145.1 au PR 450 + 183.4
+505. de RC 601-B-P Le Russalet (Avenches) à Montet, y compris embranchement de Faoug.
+505-IL-S axe 4464 du PR 406 + 3.7 au PR 650 + 112.4
+505-IL-S axe 4470 du PR 275 + 187.6 au PR 500 + 100.4
+506. de RC 502-C-S Guévaux à La Rotte (Mur).
+506-IL-S axe 4466 du PR 0 + 3.7 au PR 157 + 0
+509. de Villars-le-Grand à Montmagny.
+509-IL-S axe 4470 du PR 0 + 3.9 au PR 175 + 59.2
+510. de Les Marnes (Vully-les-Lacs) à Montmagny.
+510-IL-S axe 4468 du PR 0 + 3.8 au PR 175 + 239.2
+Page 23/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+511. de Montmagny à RC 505-IL-S Bois de l'Asse, y compris embranchement sur Bellerive.
+511-IL-S axe 4464 du PR 911 + 4.3 au PR 925 + 158.7
+511-IL-S axe 4470 du PR 175 + 59.2 au PR 275 + 187.6
+512. de RC 513-C-P Terraillon (Grandcour) à limite fribourgeoise (Gletterens).
+512-IL-S axe 4452 du PR 0 + 3.2 au PR 140 + 0
+519. de Combremont-le-Grand à Payerne.
+519-IL-S axe 4390 du PR 164 + 3 au PR 447 + 0
+519-IL-S axe 4390 du PR 487 + 0 au PR 652 + 0
+522. de Marnand à Sassel.
+522-IL-S axe 4394 du PR 0 + 6.2 au PR 225 + 147.1
+526. de Cremin à limite fribourgeoise (Praratoud).
+526-IL-S axe 4392 du PR 0 + 3.6 au PR 50 + 0
+530. de RC 529-C-S Forel-sur-Lances à RC 527-C-S La Croix-Dessus, y compris embranchement sur
+Forel-Dessus.
+530-IL-S axe 4384 du PR 335 + 2.85 au PR 350 + 303.1
+530-IL-S axe 4384 du PR 381 + 0 au PR 400 + 195.4
+532. de Villars-le-Comte à Oulens-sur-Lucens.
+532-IL-S axe 4381 du PR 225 + 228.3 au PR 425 + 222
+533. de RC 537-B-P à Denezy.
+533-IL-S axe 4382 du PR 0 + 3.4 au PR 125 + 200.45
+533-IL-S axe 4382 du PR 146 + 3.2 au PR 500 + 208.3
+534. de Oulens-sur-Lucens à Lucens.
+534-IL-S axe 4381 du PR 425 + 222 au PR 775 + 221.3
+535. de Moudon à Oulens-sur-Lucens.
+535-IL-S axe 4383 du PR 0 + 6.05 au PR 500 + 283.1
+538. de Saint-Cierges à Corrençon.
+538-IL-S axe 4282 du PR 0 + 4.3 au PR 287 + 0
+539. de Chapelle-sur-Moudon à Moudon.
+539-IL-S axe 4281 du PR 102 + 3.2 au PR 725 + 277.3
+543. de Possens à Moudon.
+543-IL-S axe 4570 du PR 1050 + 105.95 au PR 975 + 106.75
+545. de RC 501-B-P La Rose (Dommartin) à Hermenches.
+545-IL-S axe 4272 du PR 375 + 161.25 au PR 675 + 229.65
+546. de Cugy à Chapelle-sur-Moudon.
+546-IL-S axe 4252 du PR 736 + 3.7 au PR 1275 + 37.8
+548. de Poliez-Pittet à RC 601-B-P Ussières.
+548-IL-S axe 4270 du PR 250 + 162.2 au PR 400 + 65.45
+549. de RC 601-B-P de Corcelles-le-Jorat à Moudon.
+549-IL-S axe 4271 du PR 0 + 9.1 au PR 175 + 248.15
+549-IL-S axe 4271 du PR 201 + 6.25 au PR 201 + 194.7
+549-IL-S axe 4272 du PR 675 + 229.65 au PR 1100 + 197.1
+549-IL-S axe 4273 du PR 0 + 3.45 au PR 350 + 183.7
+551. de RC 601-B-P Vers le Clos du Château à RC 601-B-P Les Brits (Syens).
+551-IL-S axe 4536 du PR 0 + 5.3 au PR 0 + 601.5
+551-IL-S axe 4536 du PR 61 + 3 au PR 61 + 85.8
+Page 24/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+554. de Corcelles-le-Jorat à Ropraz.
+554-IL-S axe 4274 du PR 0 + 3.3 au PR 106 + 0
+603. de Donatyre à limite fribourgeoise (Villarepos).
+603-IL-S axe 4463 du PR 0 + 5.3 au PR 76 + 0
+604. d'Avenches à Oleyres.
+604-IL-S axe 4461 du PR 0 + 4.7 au PR 207 + 0
+604-IL-S axe 4461 du PR 208 + 0 au PR 291 + 0
+610. de Granges-sous-Trey à Trey.
+610-IL-S axe 4587 du PR 0 + 5.2 au PR 175 + 254.3
+610-IL-S axe 4587 du PR 201 + 5.35 au PR 201 + 154.1
+612. de Villarzel à Rossens.
+612-IL-S axe 4584 du PR 273 + 2.7 au PR 425 + 228.1
+615. de Dompierre à Henniez.
+615-IL-S axe 4582 du PR 175 + 41.5 au PR 600 + 135.15
+616. de Cerniaz à Treize-Cantons.
+616-IL-S axe 4582 du PR 615 + 3.15 au PR 700 + 53
+616-IL-S axe 4582 du PR 711 + 4.1 au PR 725 + 193.4
+616-IL-S axe 4583 du PR 1251 + 3 au PR 1263 + 0
+619. de RC 618b L'Etruve à Dompierre.
+619-IL-S axe 4581 du PR 0 + 4.1 au PR 175 + 104.5
+622. de RC 624-IL-S Traversin (Sarzens) à RC 618-B-P Prassy (Lovatens).
+622-IL-S axe 4572 du PR 0 + 3.5 au PR 425 + 99.8
+624. de Moudon à limite fribourgeoise (Siviriez).
+624-IL-S axe 4570 du PR 139 + 0 au PR 550 + 222.5
+627. de RC 626-B-P ChampMartin à Chavannes-sur-Moudon.
+627-IL-S axe 4571 du PR 0 + 4.7 au PR 145 + 0
+628. de RC 636-B-P Pra Botsard (Vulliens) à Bressonnaz.
+628-IL-S axe 4541 du PR 550 + 52.35 au PR 975 + 265.55
+628-IL-S axe 4541 du PR 1001 + 6 au PR 1025 + 233.8
+628-IL-S axe 4544 du PR 0 + 4.1 au PR 100 + 204.85
+629. de RC 630-IL-S Le Borgeau à Vulliens.
+629-IL-S axe 4541 du PR 325 + 160 au PR 550 + 52.35
+630. de Servion à RC 629-IL-S Le Borgeau.
+630-IL-S axe 4541 du PR 0 + 11.9 au PR 325 + 160
+631. de RC 601-B-P Usine des Moilles à RC 636-B-P Praz Repos (Carrouge).
+631-IL-S axe 4535 du PR 0 + 6.65 au PR 100 + 218.1
+633. de RC 701-B-P Crépillau à Vuibroye.
+633-IL-S axe 4542 du PR 0 + 3.5 au PR 72 + 0
+646. de Chesalles-sur-Oron à limite fribourgeoise (Besencens).
+646-IL-S axe 4568 du PR 0 + 3.75 au PR 50 + 0
+648. d'Oron-le-Châtel à limite fribourgeoise (Chapelle).
+648-IL-S axe 4566 du PR 0 + 5.3 au PR 45 + 0
+709. Leysin à La Forclaz.
+709-IL-S axe 5212 du PR 0 + 5.8 au PR 532 + 0
+Page 25/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+711. de RC 780-B-P à Morcles.
+711-IL-S axe 5172 du PR 275 + 75.75 au PR 1013 + 0
+716. de RC 715-C-S Le Bévieux aux Plans-sur-Bex.
+716-IL-S axe 5163 du PR 0 + 5.2 au PR 646 + 0
+717. de limite valaisanne pont sur le Rhône (Collombey) à Panex sur Ollon.
+717-IL-S axe 5162 du PR 0 + 3.45 au PR 415 + 0
+722. d'Aigle à Corbeyrier.
+722-IL-S axe 5152 du PR 0 + 5.2 au PR 675 + 262.1
+731. de Montreux à Caux.
+731-IL-S axe 5118 du PR 0 + 3.2 au PR 621 + 0
+733. de Montreux aux Avants.
+733-IL-S axe 5119 du PR 0 + 5.35 au PR 729 + 0
+734. de Clarens à Châtel-Saint-Denis (FR).
+734-IL-S axe 5113 du PR 0 + 3.5 au PR 100 + 244
+737. de La Tour-de-Peilz à Chernex.
+737-IL-S axe 5116 du PR 0 + 3.65 au PR 125 + 405.05
+739. de Chamby à Saumont.
+739-IL-S axe 5121 du PR 0 + 6 au PR 346 + 0
+748. de RC 749-B-P La Chaudette au Mont-Pèlerin.
+748-IL-S axe 4552 du PR 0 + 3 au PR 232 + 0
+750. d'Ecoteaux à Bossonnens (FR).
+750-IL-S axe 4564 du PR 0 + 0 au PR 100 + 289.3
+751. de Palézieux-Gare à Semsales (FR).
+751-IL-S axe 4561 du PR 215 + 0 au PR 840 + 0
+752. de RC 751-IL-S Bugnon à limite fribourgeoise (Saint-Martin).
+752-IL-S axe 4565 du PR 0 + 2.6 au PR 146 + 0
+752-IL-S axe 4565 du PR 147 + 2.65 au PR 210 + 0
+753. d'Ecoteaux à Chesalles-sur-Oron.
+753-IL-S axe 4563 du PR 0 + 3.5 au PR 475 + 154.5
+755. de Palézieux-Village à RC 751-IL-S Fochau.
+755-IL-S axe 4562 du PR 0 + 3.25 au PR 200 + 221.3
+757. de Les Tavernes à Châtillens.
+757-IL-S axe 4555 du PR 0 + 3.1 au PR 150 + 236.95
+763. de Cully à Chardonne (route de la Corniche).
+763-IL-S axe 4517 du PR 0 + 6.85 au PR 125 + 242.63
+763-IL-S axe 4517 du PR 151 + 10.35 au PR 151 + 183.25
+763-IL-S axe 4517 du PR 171 + 5.85 au PR 171 + 229.65
+764. de Cully à RC 758-B-P Les Cornes de Cerf (Forel).
+764-IL-S axe 4515 du PR 0 + 8.3 au PR 175 + 83.62
+766. de Grandvaux à RC 764-IL-S à RC 765-C-S.
+766-IL-S axe 4514 du PR 200 + 215.9 au PR 300 + 116.6
+768. de Lutry à Grandvaux (route de la Petite Corniche).
+768-IL-S axe 4514 du PR 0 + 7 au PR 200 + 215.9
+Page 26/27
+
+725.01.3
+
+R. hiérarchie des routes cantonales
+
+769. de RC 773-B-P Lutry à Savigny.
+769-IL-S axe 4522 du PR 0 + 11 au PR 325 + 313.85
+771. de Paudex à La Conversion.
+771-IL-S axe 4511 du PR 0 + 5.4 au PR 100 + 112.8
+
+Page 27/27
