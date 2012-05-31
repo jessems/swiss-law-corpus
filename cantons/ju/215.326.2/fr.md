@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "215.326.2"
 title: "Loi réglant les droits de mutation et les droits perçus pour la constitution de gages"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/45486/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/45488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8479"
 format: "pdf"
 ---
@@ -27,11 +27,9 @@ Principe
 Article premier 1 Pour toute acquisition d'immeuble ou constitution de
 gage immobilier, il est dû au Canton un droit proportionnel conformément
 aux dispositions qui suivent.
-2
+2 L'émolument d'inscription n'est pas compris dans le droit proportionnel. 3)
 
 Débiteur du droit
-
-L'émolument d'inscription n'est pas compris dans le droit proportionnel.3)
 
 Art. 2 Les droits sont dus :
 a) en cas de mutation, par l'acquéreur et, dans le cas de l'article 5, alinéa
@@ -70,9 +68,7 @@ sur des constructions;
 b) la constitution de droits distincts et permanents;
 c) la cession de nouvelles terres, la prescription acquisitive et l'acquisition
 par occupation.
-2
-
-Sont assimilés à la transmission de propriété reposant sur le droit civil :
+2 Sont assimilés à la transmission de propriété reposant sur le droit civil :
 
 a) la cession des droits découlant de promesses de vente ou de contrats
 de vente;
@@ -88,7 +84,7 @@ propriété.
 SECTION 2 : Montant des droits, calcul et exceptions
 Taux
 
-Art. 6 Pour les mutations, le droit est de 2,1 % et de 30 francs au moins.3)
+Art. 6 Pour les mutations, le droit est de 2,1 % et de 30 francs au moins. 3)
 
 Principes de
 calcul, valeurs
@@ -103,70 +99,64 @@ de l'aliénateur ou de tiers pour l'immeuble y compris les accessoires.
 b) Prestations
 périodiques
 
-2
+2 Si des prestations périodiques ont été convenues, on admettra comme
 
-Si des prestations périodiques ont été convenues, on admettra comme
 contre-prestation la somme de toutes les prestations périodiques pendant
 les vingt premières années du contrat.
 
 2
 
 215.326.2
-3
+3 Lorsque les prestations périodiques ont été convenues jusqu'au décès de
 
-Lorsque les prestations périodiques ont été convenues jusqu'au décès de
 l'ayant droit, on multipliera la prestation annuelle par le nombre des années
 d'espérance de vie selon la table de calcul des rentes, mais au plus par
 vingt.
-4
-
 c) Valeur
 officielle
 
-Si aucune autre contre-prestation n'est convenue, ou si, au moment de
-l'assujettissement au droit, la valeur officielle est plus élevée que la contreprestation convenue, la perception a lieu sur la base de la valeur officielle.
-Celle-ci doit être rectifiée si des changements de valeurs intervenus dans
-l'intervalle n'ont pas encore été estimés.
+4 Si aucune autre contre-prestation n'est convenue, ou si, au moment de
 
 d) Echange
 
 5
-
-En cas d'échange, toutes les prestations ou valeurs entrant en
-considération sont additionnées. Si les immeubles échangés sont désignés
-comme étant de valeur égale sans indication de montant, on prendra
-comme base le double de la valeur officielle la plus élevée.
 
 e) Par
 appréciation
 
 6
 
-S'il manque aussi bien une contre-prestation déterminée ou
-immédiatement déterminable qu'une valeur officielle, le conservateur du
-registre foncier fixe les droits par appréciation. Il entendra préalablement le
-débiteur.
-
 Propriété
 commune
 
 Art. 8 1 Pour le calcul des droits, les cas de propriété commune sont
 assimilés à un rapport de copropriétaire.
-2
 
-Si le montant des parts n'est pas connu, celles-ci sont réputées être
+l'assujettissement au droit, la valeur officielle est plus élevée que la contreprestation convenue, la perception a lieu sur la base de la valeur officielle.
+Celle-ci doit être rectifiée si des changements de valeurs intervenus dans
+l'intervalle n'ont pas encore été estimés.
+En cas d'échange, toutes les prestations ou valeurs entrant en
+considération sont additionnées. Si les immeubles échangés sont désignés
+comme étant de valeur égale sans indication de montant, on prendra
+comme base le double de la valeur officielle la plus élevée.
+S'il manque aussi bien une contre-prestation déterminée ou
+immédiatement déterminable qu'une valeur officielle, le conservateur du
+registre foncier fixe les droits par appréciation. Il entendra préalablement le
+débiteur.
+
+2 Si
+
+le montant des parts n'est pas connu, celles-ci sont réputées être
 d'égale valeur.
-3
+3 Le rapport des différentes parts entre elles, constaté lors de l'acquisition,
 
-Le rapport des différentes parts entre elles, constaté lors de l'acquisition,
 est déterminant en cas d'aliénation ultérieure, pour autant que de
 nouvelles entrées ou sorties n'aient pas provoqué un déplacement des
 parts.
 Droit réduit
 1. Transfert à
 des descendants
-9)
-ou au conjoint
+ou au conjoint9)
 
 Art. 9 1 Le droit sera de 1,1 %3) :
 a) lorsque les immeubles sont acquis par des descendants, par l'autre
@@ -176,9 +166,7 @@ lorsque les immeubles sont transférés à des descendants, à l'époux
 survivant ou au partenaire enregistré survivant;
 c) en cas d'acquisition d'immeubles par suite de dissolution du régime
 matrimonial ou du partenariat enregistré.14)
-2
-
-Les enfants adoptifs sont assimilés aux descendants.
+2 Les enfants adoptifs sont assimilés aux descendants.
 
 3
 
@@ -218,16 +206,14 @@ Cas soumis aux
 droits
 
 Art. 11 1 Il est dû un droit pour la constitution d'un gage immobilier.
-2
+2 La transformation d'un pareil droit en une autre forme de gage immobilier
 
-La transformation d'un pareil droit en une autre forme de gage immobilier
 vaut constitution.
 Exceptions
 
 Art. 12 1 La constitution d'une hypothèque légale est exempte de droit.
-2
+2 L'extension du gage est exempte de droit. Si toutefois un échange de
 
-L'extension du gage est exempte de droit. Si toutefois un échange de
 gages a été voulu, l'exemption n'est maintenue que si l'objet du gage
 primitif reste grevé pour un montant supérieur à la moitié de sa valeur
 officielle.
@@ -235,9 +221,8 @@ Taux du gage
 
 Art. 13 1 Les droits seront de 3,5 ‰ du montant de la somme garantie par
 le gage et de 30 francs au moins.3)
-2
+2 S'il est dû des droits en vertu de l'article 12, alinéa 2, ils seront calculés
 
-S'il est dû des droits en vertu de l'article 12, alinéa 2, ils seront calculés
 sur le montant garanti ou sur la valeur officielle de l'objet du gage ajouté si
 elle est inférieure.
 
@@ -261,9 +246,10 @@ d'inscription
 Art. 15 1 La taxation est faite sur la base des pièces justificatives jointes à
 la réquisition d'inscription. Le conservateur du registre foncier peut exiger
 des indications complémentaires.
-2
+2 La taxation peut être rectifiée jusqu'au moment de l'inscription dans
 
-La taxation peut être rectifiée jusqu'au moment de l'inscription dans le
+le
+
 grand livre.
 Taxation sans
 réquisition
@@ -283,9 +269,8 @@ surtaxe de 30 % du montant des droits dus.
 Le notaire instrumentant et le préposé au registre du commerce
 informeront les parties de leur obligation de payer les droits et d'annoncer
 le fait soumis aux droits.
-4
+4 Les préposés au registre du commerce communiqueront au conservateur
 
-Les préposés au registre du commerce communiqueront au conservateur
 du registre foncier toutes les inscriptions donnant lieu au paiement de
 droits. Le Service des contributions l'informera dès qu'il constatera une
 nouvelle participation majoritaire à une société immobilière; il lui
@@ -312,10 +297,7 @@ par écrit et avec indication des motifs, dans un délai de trente jours.
 Le conservateur du registre foncier examine à nouveau la taxation et
 rend une nouvelle décision qu'il notifie brièvement motivée à l'opposant par
 pli recommandé et en le renseignant sur les moyens de recours.
-3
-
-Il n'est pas alloué de frais d'intervention.
-
+3 Il n'est pas alloué de frais d'intervention.
 4
 
 La nouvelle décision devenue définitive est assimilée à un jugement
@@ -325,9 +307,7 @@ Voies de recours
 Art. 19 1 Le débiteur des droits ou le notaire instrumentant peuvent
 recourir à la Cour administrative contre la décision rendue sur l'opposition
 par le conservateur du registre foncier.
-2
-
-Le délai de recours est de trente jours.
+2 Le délai de recours est de trente jours.
 
 CHAPITRE V : Perception des droits, exonérations
 En cas de
@@ -346,9 +326,8 @@ payer les droits dès qu'il en aura eu connaissance.14)
 En cas de modification ultérieure de la décision de taxation, le
 conservateur du registre foncier restitue les montants perçus en trop et
 procède à l'encaissement de ceux qui n'ont pas été payés.
-4
+4 Si la réquisition d'inscription est rejetée ou si elle est retirée, les droits
 
-Si la réquisition d'inscription est rejetée ou si elle est retirée, les droits
 sont restitués sauf un dixième. Le Canton perçoit cependant en pareil cas
 10 francs au moins et 200 francs au plus.
 Sans réquisition
@@ -370,10 +349,9 @@ Sûreté
 
 Art. 22 1 Aucune inscription ne peut être faite au grand livre avant
 l'acquittement des droits.
-2
+2 Les droits échus sont garantis par une hypothèque légale, conformément
 
-Les droits échus sont garantis par un droit de gage légal primant toutes
-les charges de droit privé.
+à l'article 88 de la loi d'introduction du Code civil suisse17).16)
 Exonération
 a) accordée par
 le Département
@@ -391,10 +369,7 @@ d'affectation de ce dernier, ou lorsque ses subventions sont garanties
 par des sûretés réelles;
 c) lorsque la perception des droits placerait le débiteur dans une situation
 manifestement difficile.
-2
-
-La décision peut être assortie de conditions.
-
+2 La décision peut être assortie de conditions.
 3
 
 La décision n'est pas sujette à opposition; elle peut faire l'objet d'un
@@ -409,13 +384,8 @@ de l'économie jurassienne;
 b)
 lorsque le transfert de l'entreprise est souhaitable pour des raisons
 d'aménagement local ou régional.
-2
-
-La décision peut être assortie de conditions.
-
-3
-
-…15)
+2 La décision peut être assortie de conditions.
+3 …15)
 
 CHAPITRE VI : Dispositions finales
 Prescriptions de
@@ -431,7 +401,7 @@ concernant la perception des droits.
 Entrée en
 vigueur
 
-Art. 25 Le Gouvernement fixe la date de l'entrée en vigueur8) de la
+Art. 25 Le Gouvernement fixe la date de l'entrée en vigueur 8) de la
 présente loi.
 Delémont, le 9 novembre 1978
 
@@ -444,46 +414,36 @@ Le secrétaire général : Joseph Boinay
 
 Nouvelle teneur du titre selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le
 1er février 1984
-2)
-RSJU 101
-3)
-Nouvelle teneur selon la section 3 de la loi du 21 octobre 1992 instituant des mesures
+2) RSJU 101
+3) Nouvelle teneur selon la section 3 de la loi du 21 octobre 1992 instituant des mesures
 d'économie, en vigueur du 1er janvier 1993 au 31 décembre 1993, selon l'arrêté du
 Parlement du 22 septembre 1993 prorogeant les mesures d'économie appliquées en
 1993, en vigueur du 1er janvier 1994 au 31 décembre 1994 et selon le chapitre premier,
 section 1, de la loi du 22 juin 1994 portant adoption définitive des mesures d'économie
 1993 et 1994, en vigueur depuis le 1er janvier 1995.
-4)
-RSJU 176.331
-5)
-Nouvelle teneur selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1er
+4) RSJU 176.331
+5) Nouvelle teneur selon le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1er
 février 1984
-6)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+6) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
-7)
-Introduit par le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1er février 1984
-8)
-1er janvier 1979
-9)
-Nouvelle teneur selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1er juillet
+7) Introduit par le ch. I de la loi du 27 octobre 1983, en vigueur depuis le 1 er février 1984
+8) 1er janvier 1979
+9) Nouvelle teneur selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er juillet
 2005
-10)
-Introduit par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1er juillet 2005
-11)
-Introduite par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1er janvier 2006
-12)
-RSJU 641.11
-13)
-Nouvelle teneur selon le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1er
+10) Introduit par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er juillet 2005
+11) Introduite par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1 er janvier 2006
+12) RSJU 641.11
+13) Nouvelle teneur selon le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1 er
 janvier 2006
-14)
-Nouvelle teneur selon le ch. XlX de l'annexe à la loi du 22 novembre 2006 portant
+14) Nouvelle teneur selon le ch. XlX de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même
-sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
-15)
-Abrogé par le ch. III de la modification du 27 mai 2009 du Code de procédure
+sexe, en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
+15) Abrogé par le ch. III de la modification du 27 mai 2009 du Code de procédure
 administrative, en vigueur depuis le 1er septembre 2009
+16) Nouvelle teneur selon le ch. VI de la loi du 29 février 2012 portant adaptation du droit
+cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
+depuis le 1er juin 2012
+17) RSJU 211.1
 
 8
