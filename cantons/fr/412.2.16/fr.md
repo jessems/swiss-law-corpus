@@ -1,256 +1,156 @@
 ---
 jurisdiction: "FR"
 number: "412.2.16"
-title: "Verordnung über die Gebühren und die Entschädigungen für die Schlussprüfungen in der Grundausbildung an der Pädagogischen Hochschule"
+title: "Verordnung über die Entschädigungen an die Mitglieder der Prüfungskommissionen der Pädagogischen Hochschule Freiburg --> 433.16"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/25367/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/25370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5622"
 format: "pdf"
 ---
 
 412.2.16
 Ordonnance
-du 24 mai 2005
+du 23 avril 2012
 
-concernant les taxes d'examens finals et les indemnités
-pour la formation initiale à la Haute Ecole pédagogique
-
+concernant les indemnités dues aux membres des jurys
+d’examens de la Haute Ecole pédagogique fribourgeoise
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 4 octobre 1999 sur la Haute Ecole pédagogique (LHEP) ;
+Vu la loi du 4 octobre 1999 sur la Haute Ecole pédagogique ;
 Considérant :
-La Haute Ecole pédagogique organisera pour la première fois une session
-d’examens finals, au terme de laquelle elle délivrera ses premiers diplômes
-le 14 juillet 2005.
-Il convient dès lors que soit édictée une base légale pour les taxes
-d’examens finals ainsi que pour les indemnités dues aux personnes
-assumant les fonctions d’examinateurs ou examinatrices et d’experts ou
-expertes lors des examens finals ou des évaluations certificatives organisés
-en formation initiale.
+La taxe prélevée par la Haute Ecole pédagogique fribourgeoise (ci-après :
+HEP FR) pour les examens finals est supprimée au profit d’une taxe
+d’examens par semestre. Celle-ci sera perçue auprès des étudiants et
+étudiantes immatriculés à la HEP FR et auprès des étudiants et étudiantes
+en formation DAES 1 immatriculés à l’Université de Fribourg et suivant
+certains éléments de formation à la HEP FR. Cette taxe d’examens par
+semestre est destinée à couvrir en partie le montant des indemnités versées
+aux membres des différents jurys.
+La base légale précédente, qui comprenait les taxes d’examens et les
+indemnités, est dès lors scindée en deux nouvelles ordonnances.
+Les montants des indemnités sont adaptés au volume de travail et au
+renchérissement des coûts.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
 Art. 1
-1
-
-Les taxes d’examens finals de la formation initiale à la Haute Ecole
-pédagogique sont les suivantes :
-
-A:
-
-A
-
-B
-
-C
-
-Fr.
-
-Fr.
-
-Fr.
-
-320.–
-
-720.–
-
-970.–
-
-Etudiant-e-s dont les parents sont domiciliés dans le canton ou dans un canton
-membre de l’Accord intercantonal sur les hautes écoles spécialisées (AHES)
-
-B:
-
-Etudiant-e-s dont les parents sont domiciliés dans un autre canton
-
-C:
-
-Etudiant-e-s dont les parents sont domiciliés à l’étranger
-
-2 Il n’est pas perçu d’émoluments pour l’établissement du diplôme.
+1 Reçoivent une indemnité pour les examens les examinateurs ou
+examinatrices et les experts ou expertes.
+2 Les membres du corps professoral de la HEP FR exerçant un rôle d’expert
+ou d’experte à un examen reçoivent l’indemnité uniquement lorsque cette
+tâche n’est pas inscrite dans leur feuille de charges (ci-après : FDC)
+annuelle.
 
 1
+
+Haute Ecole pédagogique, indeminités des jurys d'examens – O
 
 412.2.16
 
-Haute Ecole pédagogique, taxes pour la formation initiale – O
-3
+3 Les indemnités sont forfaitaires et comprennent l’ensemble des tâches
 
-Pour l’établissement d’un duplicata du diplôme, les émoluments se
-montent à 50 francs.
+inhérentes à la session d’examens : préparation, évaluation des travaux,
+séances, surveillance et travaux administratifs.
 Art. 2
-Les taxes d’examens finals sont automatiquement adaptées dès que
-l’évolution de l’indice suisse des prix à la consommation atteint 10 %.
-Art. 3
-La Direction de l’instruction publique, de la culture et du sport (ci-après : la
-Direction) peut, dans des cas particuliers et sur requête motivée, adapter le
-montant de la taxe d’examens finals, si des circonstances spéciales le
-justifient.
 
-Art. 4
-Reçoivent une indemnité les formateurs examinateurs ou formatrices
-examinatrices ainsi que les experts ou expertes des examens finals pour
-l’octroi du diplôme d’enseignement délivré au terme de la formation
-initiale ainsi que les personnes surveillant ces examens, dans la mesure où
-celles-ci ne sont pas des formateurs ou formatrices libérés de leurs cours en
-raison de la session d’examens.
-2 Par personne candidate aux examens finals, le montant de l’indemnité est
-calculé comme il suit :
+Par personne candidate aux examens intermédiaires, le montant de
+l’indemnité est calculé comme il suit :
+
 1
 
-Formateur examinateur
-Formatrice examinatrice
+Examinateur ou examinatrice
 
-Expert
-Experte
+Expert ou experte
 
-Fr.
+Examen oral
 
-Fr.
-
-a) Examen final oral
+–.– *
 
 20.–
 
+Examen écrit
+
+–.– *
+
+20.–
+
+*
+
+Ces tâches sont comprises dans la FDC des membres du corps professoral de
+la HEP FR qui enseignent les disciplines concernées ou font l’objet d’un
+mandat spécifique inscrit dans leur FDC. Si tel n’est pas le cas, une indemnité
+de 20 francs par examen écrit est versée.
+
+2 Lorsque l’examen est organisé pour certifier un groupe de trois étudiants
+ou étudiantes au minimum, une indemnité de 200 francs par demi-jour
+d’examen est versée à l’examinateur ou à l’examinatrice et/ou à l’expert ou
+à l’experte.
+
+Art. 3
+Par personne candidate aux examens finals, le montant de l’indemnité est
+calculé comme il suit :
+Examinateur ou examinatrice
+
+Expert ou experte
+
+Examen oral
+
+40.–
+
 30.–
 
-b) Examen final écrit
+Examen écrit
 
-40.– *
+40.–
 
-20.– **
+30.–
 
-c) Examen pratique
+Examen pratique
 
-–.– ***
+–.– *
 
 120.–
 
-d) Travail de diplôme
-(y c. la soutenance)
+Travail de diplôme
+(y c. soutenance)
 
-–.– ***
+–.– *
 
 150.–
 
 *
 
-La préparation des épreuves écrites d’examens finals donne droit à une
-indemnité de 150 francs par épreuve. Lorsque plusieurs personnes ont été
-chargées de la préparation d’une même épreuve, ce montant est réparti entre
-elles.
+Ces tâches sont en règle générale comprises dans la FDC des membres du
+corps professoral de la HEP FR qui assument les rôles de mentor ou de tuteur
+ou tutrice. Si elles ne le sont pas, une indemnité de 120 francs pour un examen
+pratique et de 150 francs pour un travail de diplôme est versée.
 
-**
+Art. 4
+1 Les experts ou expertes qui ne sont pas membres du corps professoral de
 
-Cette indemnité est versée par examen écrit évalué en détail, en plus d’une
-indemnité globale de 200 francs donnée pour la supervision de l’ensemble de
-l’examen écrit.
+la HEP FR ont droit aux indemnités kilométriques et aux indemnités de
+repas fixées par le barème officiel de l’Etat, applicable à son personnel. Ces
 
 2
 
-Haute Ecole pédagogique, taxes pour la formation initiale – O
-
-***
+Haute Ecole pédagogique, indeminités des jurys d'examens – O
 
 412.2.16
 
-Ces tâches sont comprises dans le cahier des charges des formateurs
-examinateurs ou formatrices examinatrices qui assument les rôles de mentor ou
-de tuteur.
-
-3 L’indemnité due par heure de surveillance est de 16 francs.
-4 Ces indemnités sont forfaitaires et comprennent l’ensemble des tâches
-inhérentes à la session d’examens : préparation, correction, séances,
-surveillance et travaux administratifs.
-
-Art. 5
-1
-
-Reçoivent une indemnité les formateurs examinateurs ou formatrices
-examinatrices ainsi que les experts ou expertes des évaluations
-certificatives en cours de formation initiale.
-2 Par personne candidate aux évaluations certificatives, le montant de
-l’indemnité est calculé comme il suit :
-
-a) Examens liés à la formation
-disciplinaire : éducation
-musicale, musique
-instrumentale, éducation
-physique et sportive,
-rythmique, arts visuels et
-activités créatrices
-b) Examen en langue 2 :
-– oral
-– écrit
-
-Formateur examinateur
-Formatrice examinatrice
-
-Expert
-Experte
-
-Fr.
-
-Fr.
-
-–.– *
-
-20.– **
-
-15.–
-15.–
-
-20.– **
-20.– **
-
-*
-
-Ces tâches sont comprises dans le cahier des charges des formateurs ou
-formatrices qui enseignent les disciplines concernées.
-
-**
-
-Si l’organisation des évaluations certificatives nécessite la présence d’un
-expert ou d’une experte par demi-journée, une indemnité maximale de 150
-francs est versée par demi-journée d’évaluation.
-
-3 Les formateurs examinateurs ou formatrices examinatrices en charge des
-
-évaluations certificatives de 1re et 2e années de formation initiale ne
-perçoivent pas d’indemnité s’ils enseignent dans les cours sur lesquels
-portent ces évaluations ; toutefois, s'ils sont sollicités pour une évaluation
-certificative liée à un cours qu’ils ne dispensent pas, ils perçoivent une
-indemnité de 20 francs par travail évalué.
-
-3
-
-Haute Ecole pédagogique, taxes pour la formation initiale – O
-
-412.2.16
-
-4 Ces indemnités sont forfaitaires et comprennent l’ensemble des tâches
-
-inhérentes à la session d’évaluations certificatives : préparation, correction,
-séances, surveillance et travaux administratifs.
-Art. 6
-1 Les experts ou expertes ont droit aux indemnités kilométriques et aux
-
-indemnités de repas fixées par le barème officiel de l’Etat, applicable à son
-personnel. Ces indemnités ne leur sont dues que s’ils ne sont pas domiciliés
-dans la commune où se trouve l’Ecole.
-2 Pour les examens pratiques, les formateurs examinateurs ou formatrices
-examinatrices ont droit aux indemnités kilométriques et aux indemnités de
+indemnités ne leur sont dues que s’ils ne sont pas domiciliés à Fribourg ou,
+pour les examens pratiques, s’ils ne sont pas domiciliés dans la commune
+où se trouve l’école dans laquelle a lieu l’examen.
+2 Les membres du corps professoral de la HEP FR ont droit, pour les
+examens pratiques, aux indemnités kilométriques et aux indemnités de
 repas fixées par le barème officiel de l’Etat, applicable à son personnel. Ces
 indemnités ne leur sont dues que s’ils ne sont pas domiciliés dans la
-commune où se trouve l’école où a lieu l’examen pratique.
-Art. 7
-Si des tâches particulières sont demandées à des formateurs examinateurs
-ou formatrices examinatrices et à des experts ou expertes, particulièrement
-en raison de sessions extraordinaires ou d’examens nouvellement
-introduits, la Direction décide de l’indemnité accordée, sur la proposition
-du Rectorat de l’Ecole.
-Art. 8
-Cette ordonnance entre en vigueur le 1er juin 2005.
+commune où se trouve l’école dans laquelle a lieu l’examen pratique.
+Art. 5
+L’ordonnance du 24 mai 2005 concernant les taxes d’examens finals et les
+indemnités pour la formation initiale à la Haute Ecole pédagogique (RSF
+412.2.16) est abrogée.
+Art. 6
+La présente ordonnance entre en vigueur le 1er juin 2012.
 
-4
+3
