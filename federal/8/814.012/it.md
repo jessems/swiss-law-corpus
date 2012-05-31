@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20080701-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione contro gli incidenti rilevanti
 814.012
 
 (OPIR)
-del 27 febbraio 1991 (Stato 1° luglio 2008)
+del 27 febbraio 1991 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 4 e 39 capoverso 1 della legge federale del
@@ -37,8 +37,8 @@ danni gravi in seguito a incidenti rilevanti.
 
 a.5 alle aziende in cui i quantitativi soglia, ai sensi dell’allegato 1.1, per le
 sostanze, i preparati o i rifiuti speciali sono superati;
-b.6 alle aziende in cui viene eseguita un’attività mediante microrganismi geneticamente modificati o patogeni la quale, in virtù dell’ordinanza del 25 agosto
-19997 sull’impiego confinato, dev’essere assegnata alla classe 3 o 4;
+b.6 alle aziende in cui viene eseguita un’attività mediante microrganismi geneticamente modificati o patogeni la quale, in virtù dell’ordinanza del 9 maggio
+20127 sull’impiego confinato, deve essere assegnata alla classe 3 o 4;
 c.8 agli impianti ferroviari mediante i quali sono trasportate o trasbordate merci
 pericolose secondo l’ordinanza del 3 dicembre 19969 concernente il trasporto
 di merci pericolose per ferrovia (RSD) o secondo i corrispondenti accordi
@@ -58,8 +58,8 @@ Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la 
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
 6
-Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
-in vigore dal 1° nov. 1999 (RS 814.912). Vedi anche l’art. 30 cpv. 2 della detta O.
+Nuovo testo giusta il n. 7 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in vigore
+dal 1° giu. 2012 (RU 2012 2777).
 7
 RS 814.912
 8
@@ -138,7 +138,7 @@ Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la 
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
 1° ago. 2005 (RU 2005 2695).
 Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
-in vigore dal 1° nov. 1999 (RS 814.912).
+in vigore dal 1° nov. 1999 (RU 1999 2783).
 RS 746.1
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
@@ -198,7 +198,13 @@ seche, suscettibili di provocare un incidente rilevante, nonché degli intervent
 3 Nella messa in opera delle misure occorre tener conto segnatamente dei principi
 
 enunciati nell’allegato 2.
+Art. 4
 
+Misure particolari di sicurezza per le aziende
+
+Se, considerati la natura dell’azienda, il potenziale dei pericoli e quanto esiste nelle
+vicinanze dell’azienda, il detentore deve assumere per certo di dover eseguire
+un’analisi dei rischi oppure se questa gli è imposta dall’articolo 6, egli è tenuto a
 17
 
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
@@ -208,15 +214,9 @@ dal 1° ago. 2005 (RU 2005 2695).
 3
 
 814.012
-Art. 4
 
 Protezione dell'equilibrio ecologico
 
-Misure particolari di sicurezza per le aziende
-
-Se, considerati la natura dell’azienda, il potenziale dei pericoli e quanto esiste nelle
-vicinanze dell’azienda, il detentore deve assumere per certo di dover eseguire
-un’analisi dei rischi oppure se questa gli è imposta dall’articolo 6, egli è tenuto a
 mettere in opera, oltre alle misure generali di sicurezza, anche le misure particolari di
 sicurezza fissate nell’allegato 3.
 Art. 5
@@ -233,8 +233,8 @@ di quanto esiste nelle vicinanze;
 
 b.18 l’elenco delle quantità massime di sostanze, preparati o rifiuti speciali presenti nell’azienda che superano i quantitativi soglia ai sensi dell’allegato 1.1
 nonché i quantitativi soglia utilizzabili;
-c.19 la valutazione dei rischi ai sensi dell’articolo 8 dell’ordinanza del 25 agosto
-199920 sull’impiego confinato;
+c.19 la determinazione e la valutazione del rischio ai sensi degli articoli 6 e 7
+dell’ordinanza del 9 maggio 201220 sull’impiego confinato;
 d.
 
 le basi di eventuali contratti di assicurazione contro i rischi di responsabilità
@@ -273,6 +273,12 @@ popolazione o all’ambiente.
 3 Il detentore è tenuto a completare il rapporto qualora le condizioni si siano modifi-
 
 cate in modo sostanziale o qualora egli sia in possesso di nuove conoscenze di rilievo.
+Art. 6
+
+Valutazione del rapporto, analisi dei rischi
+
+1 L’autorità esecutiva controlla che il rapporto sia completo e corretto.
+2 Essa controlla in particolare che:
 18
 
 19
@@ -283,20 +289,13 @@ cate in modo sostanziale o qualora egli sia in possesso di nuove conoscenze di r
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
-Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
-in vigore dal 1° nov. 1999 (RS 814.912).
+Nuovo testo giusta il n. 7 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in vigore
+dal 1° giu. 2012 (RU 2012 2777).
 RS 814.912
 
 Incidenti rilevanti
 
-Art. 6
-
 814.012
-
-Valutazione del rapporto, analisi dei rischi
-
-1 L’autorità esecutiva controlla che il rapporto sia completo e corretto.
-2 Essa controlla in particolare che:
 
 a.
 
@@ -360,19 +359,23 @@ Informazione sull’esito dei controlli
 
 Su domanda, l’autorità esecutiva rende noti il riassunto dell’analisi dei rischi secondo l’allegato 4 e il rapporto di controllo, fatti salvi gli obblighi legali di tutela del
 segreto.
-
-5
-
-814.012
 Art. 10
-
-Protezione dell'equilibrio ecologico
 
 Indicazioni sul trasporto di merci pericolose
 
 1 Il detentore di un impianto ferroviario mediante il quale sono trasportate merci
 
 pericolose secondo la RSD21 deve rilevare periodicamente tutte le indicazioni sui
+21
+
+RS 742.401.6
+
+5
+
+814.012
+
+Protezione dell'equilibrio ecologico
+
 trasporti effettuati, come il momento, la classificazione e la massa nonché il luogo di
 partenza e quello di destinazione, necessarie per stabilire e valutare i rischi e comunicarle, in forma elaborata, all’autorità esecutiva.22
 2 L’imprenditore di trasporti che trasporta merci pericolose secondo lo SDR23, deve
@@ -407,8 +410,8 @@ su richiesta, tutte le altre indicazioni sui trasporti effettuati, come il momen
 Sezione 3: Comportamento in caso di incidente rilevante
 Art. 11
 1 Il detentore deve fare di tutto per far fronte all’incidente rilevante.
+2 In particolare deve:
 
-21
 22
 
 23
@@ -419,7 +422,18 @@ Art. 11
 
 6
 
-RS 742.401.6
+a.
+
+combattere immediatamente l’incidente e avvisare il posto d’annuncio;
+
+b.
+
+circoscrivere immediatamente il luogo dell’evento e prevenire ulteriori effetti;
+
+c.
+
+eliminare il più presto possibile gli effetti prodottisi.
+
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
 1° ago. 2005 (RU 2005 2695).
@@ -435,23 +449,8 @@ Incidenti rilevanti
 
 814.012
 
-2 In particolare deve:
+3 Entro tre mesi dall’incidente deve inviare all’autorità esecutiva un rapporto comprendente:
 
-a.
-
-combattere immediatamente l’incidente e avvisare il posto d’annuncio;
-
-b.
-
-circoscrivere immediatamente il luogo dell’evento e prevenire ulteriori effetti;
-
-c.
-
-eliminare il più presto possibile gli effetti prodottisi.
-
-3 Entro tre mesi dall’incidente deve inviare all’autorità esecutiva un rapporto com-
-
-prendente:
 a.
 
 la descrizione dello svolgimento, degli effetti e del modo in cui è stato fronteggiato l’incidente;
@@ -499,13 +498,7 @@ Coordinamento dell’organizzazione di catastrofe
 
 I Cantoni coordinano l’organizzazione di catastrofe con il piano d’intervento del
 detentore.
-
-7
-
-814.012
 Art. 15
-
-Protezione dell'equilibrio ecologico
 
 Coordinamento dei controlli d’azienda
 
@@ -517,6 +510,12 @@ Informazione dell’Ufficio federale
 1 I Cantoni informano periodicamente l’Ufficio federale, mediante una tabella sinot-
 
 tica, sul potenziale dei pericoli e sui rischi (catasto dei rischi) presenti sul loro territorio, nonché sulle misure adottate.
+7
+
+814.012
+
+Protezione dell'equilibrio ecologico
+
 2 A tale scopo, i competenti uffici della Confederazione e dei Cantoni gli mettono a
 
 disposizione, su richiesta, le necessarie indicazioni.
@@ -559,14 +558,7 @@ Informazione
 
 Nel caso di incidente rilevante che possa avere effetti seri oltre frontiera, i competenti uffici della Confederazione informano le rappresentanze svizzere all’estero e le
 autorità estere interessate.
-
-8
-
-Incidenti rilevanti
-
 Art. 21
-
-814.012
 
 Commissioni di esperti
 
@@ -574,6 +566,18 @@ Commissioni di esperti
 
 sporti, dell’energia e delle comunicazioni28 può nominare commissioni di esperti
 nelle quali siano equamente rappresentate le cerchie interessate.
+
+28
+
+8
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+
+Incidenti rilevanti
+
+814.012
+
 2 L’organo consultivo per le aziende in cui vengono eseguite attività con microrga-
 
 nismi geneticamente modificati o patogeni è la Commissione federale di esperti per
@@ -603,49 +607,23 @@ dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le dis
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
 del 21 maggio 200831 sulla geoinformazione.32
-
-28
-29
-30
-
-31
-32
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Introdotto dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato, in vigore dal
-1° nov. 1999 (RS 814.912).
-Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-RS 510.620
-Introdotto dal n. 5 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RS 510.620).
-
-9
-
-814.012
 Art. 24
-
-Protezione dell'equilibrio ecologico
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 19 dicembre 198333 sulla prevenzione degli infortuni e delle
-malattie professionali (OPI) è modificata come segue:
-Art. 101 cpv. 2 lett. e
-…
-2. L’ordinanza dell’11 settembre 196834 sugli impianti di trasporto in condotta è
-modificata come segue:
-Art. 14 n. 16
-…
-Art. 26 cpv. 1 n. 9 e cpv. 3
-…
+…33
 Art. 25
 
 Disposizioni transitorie
 
 1 Il detentore deve inviare all’autorità esecutiva il breve rapporto (art. 5):
+
+29
+30
+
+31
+32
+33
 
 a.
 
@@ -653,12 +631,29 @@ per le aziende entro il 1° aprile 1993;
 
 b.
 
-per gli impianti ferroviari che servono il traffico di transito nazionale e internazionale, come le ferrovie principali ai sensi dell’articolo 2 della legge federale del 20 dicembre 195735 sulle ferrovie, entro il 1° aprile 1993; per gli altri
-impianti ferroviari, entro il 1° aprile 1994;
+per gli impianti ferroviari che servono il traffico di transito nazionale e internazionale, come le ferrovie principali ai sensi dell’articolo 2 della legge fede-
 
+Introdotto dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato, in vigore dal
+1° nov. 1999 (RU 1999 2783).
+Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore
+dal 1° mar. 2000 (RU 2000 703).
+RS 510.620
+Introdotto dal n. 5 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RU 2008 2809).
+Le mod. possono essere consultate alla RU 1991 748.
+
+9
+
+814.012
+
+Protezione dell'equilibrio ecologico
+
+rale del 20 dicembre 195734 sulle ferrovie, entro il 1° aprile 1993; per gli altri
+impianti ferroviari, entro il 1° aprile 1994;
 c.
 
-per le strade europee, le autostrade e le semiautostrade ai sensi dell’ordinanza del 6 giugno 198336 concernente le strade di grande transito, entro il
+per le strade europee, le autostrade e le semiautostrade ai sensi dell’ordinanza del 6 giugno 198335 concernente le strade di grande transito, entro il
 1° aprile 1993; per le altre strade di grande transito, entro il 1° aprile 1994;
 
 d.
@@ -678,16 +673,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1991.
 
-33
 34
 35
-36
 
 10
 
-RS 832.30. La modificazione qui appresso è inserita nell’O menzionata.
-[RU 1968 1079, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 n. 2,
-1993 879 all. 3 ch. 15 2609, 1996 2418. RU 2000 746 art. 37].
 RS 742.101
 Ora: ai sensi dell’O del 18 dic. 1991 (RS 741.272).
 
@@ -698,8 +688,7 @@ Incidenti rilevanti
 Allegato 1
 
 Campo d’applicazione e rapporto
-
-Allegato 1.137
+Allegato 1.136
 (art. 1 e 5)
 
 Quantitativi soglia per sostanze, preparati o rifiuti speciali
@@ -730,26 +719,32 @@ stabiliti.
 per un settore, se riesce a dimostrare in modo credibile che i dati possono essere
 acquisiti soltanto con un impegno sproporzionato.
 
-37
-
-Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 2695) e dal
-n. II 2 dell’all. 3 dell’O del 22 giu. 2005 sul traffico di rifiuti, in vigore dal 1° gen. 2006
-(RS 814.610).
-
-11
-
-814.012
-
 22
-
-Protezione dell'equilibrio ecologico
 
 Rifiuti speciali
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) stabilisce i quantitativi soglia per i rifiuti speciali designati come tali
 nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno
-200538 sul traffico di rifiuti. Tiene segnatamente conto della loro:
+200537 sul traffico di rifiuti. Tiene segnatamente conto della loro:
+
+36
+
+37
+
+Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
+in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 2695) e dal
+n. II 2 dell’all. 3 dell’O del 22 giu. 2005 sul traffico di rifiuti, in vigore dal 1° gen. 2006
+(RU 2005 4199).
+RS 814.610
+
+11
+
+814.012
+
+3
+
+Protezione dell'equilibrio ecologico
+
 a.
 
 tossicità;
@@ -761,8 +756,6 @@ infiammabilità ed esplosività;
 c.
 
 ecotossicità.
-
-3
 
 Sostanze e preparati per i quali è stato fissato
 il quantitativo soglia (elenco delle eccezioni)
@@ -799,6 +792,13 @@ Composti di nichel in polvere per inalazione
 nichel, solfuro di trinichel, triossido di dinichel)
 4-Nitrodifenile
 Metilsocianato
+Policlorodibenzo-furano, calcolato in equivalenti
+TCDD
+Policlorodibenzo-diossina (ivi compresi
+TCDD), calcolato in equivalenti TCDD
+1,3-Propansultone
+Dicloruro di zolfo
+Idrogeno
 
 4
 5
@@ -816,11 +816,13 @@ Metilsocianato
 17
 18
 19
-38
+20
+21
+22
+23
+24
 
 12
-
-RS 814.610
 
 N. CAS1
 
@@ -857,58 +859,33 @@ QS (kg)2
 92-93-3
 624-83-9
 
+1120-71-4
+10545-99-0
+1333-74-0
+
 1
 150
+1
+1
+1
+1 000
+5 000
 
 814.012
 
 Incidenti rilevanti
 
 N.
-
-Designazione della sostanza
-
-20
-
-Policlorodibenzo-furano, calcolato in equivalenti
-TCDD
-Policlorodibenzo-diossina (ivi compresi
-TCDD), calcolato in equivalenti TCDD
-1,3-Propansultone
-Dicloruro di zolfo
-Idrogeno
-
-21
-22
-23
-24
 1
 2
 
 4
 41
 
-QS (kg)2
-
-1
-
-1120-71-4
-10545-99-0
-1333-74-0
-
-1
-1
-1 000
-5 000
-
-Numero d’identificazione di una sostanza secondo il Chemical Abstract System
-QS(kg) = quantitativo soglia in kg
+Designazione della sostanza
 
 Criteri per determinare i quantitativi soglia
 Tossicità
-
-Criteri
-
 Valori per i criteri
 
 a. Classificazione UE
@@ -922,11 +899,8 @@ c. Classificazione
 SDR2
 – cl. 8
 – cl. 6.1
-1
-2
-3
 
-N. CAS1
+42
 
 QS1 = 200 kg
 
@@ -946,17 +920,17 @@ Xi
 
 < 25
 
-25 fino a ≤ 200 200 fino a ≤ 2000
+25 fino a  200 200 fino a  2000
 
 < 50
 
-50 fino a ≤ 400 400 fino a ≤ 2000
+50 fino a  400 400 fino a  2000
 
 < 0,5
 
-0,5 fino a ≤ 2
+0,5 fino a  2
 
-2 fino a ≤ 20
+2 fino a  20
 
 GI3 I
 
@@ -970,14 +944,6 @@ GI3 III
 QS = quantitativo soglia
 RS 741.621
 GI = Gruppo d’imballaggio
-
-13
-
-814.012
-
-42
-
-Protezione dell'equilibrio ecologico
 
 Infiammabilità ed esplosività
 
@@ -997,7 +963,18 @@ SDR3
 3
 4
 
-43
+QS (kg)2
+
+Numero d’identificazione di una sostanza secondo il Chemical Abstract System
+QS(kg) = quantitativo soglia in kg
+
+Criteri
+
+1
+2
+3
+
+N. CAS1
 
 QS1 = 2000 kg
 
@@ -1010,7 +987,7 @@ E1
 E2, AF, HF, F1,
 F2, O1, O2
 F+, F, O, R10
-≤ 55
+ 55
 
 F3, F4, O3
 
@@ -1026,6 +1003,14 @@ QS = quantitativo soglia
 Istituto di sicurezza
 RS 741.621
 Gruppo d’imballaggio
+
+13
+
+814.012
+
+43
+
+Protezione dell'equilibrio ecologico
 
 Ecotossicità
 
@@ -1046,8 +1031,8 @@ QS1 = 20 000 kg
 
 QS1 = 200 000 kg
 
-≤ 10
-≤ 10
+ 10
+ 10
 
 Osservazioni:
 1
@@ -1061,30 +1046,24 @@ Concentrazione letale media.
 
 5
 
+…
+
+Allegato 1.238
+
+38
+
 14
 
-…
+Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato
+(RU 1999 2783).
 
 Incidenti rilevanti
 
 814.012
-Allegato 1.239
-
-39
-
-Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato (RS 814.912).
-
-15
-
-814.012
-
-Protezione dell'equilibrio ecologico
-
 Allegato 2
 
 Principi per prendere le misure generali di sicurezza
-
-Allegato 2.140
+Allegato 2.139
 (art. 3)
 
 Aziende con sostanze, preparati o rifiuti speciali
@@ -1143,17 +1122,20 @@ raccogliere, attualizzare e trasmettere al personale interessato le informazioni
 disponibili sui processi e metodi ad alto rischio nell’azienda;
 
 m. impiegare personale idoneo e sufficiente ed istruirlo sulle modalità di prevenzione, di circoscrizione e di lotta contro gli incidenti rilevanti;
-40
+
+39
+
+Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
+in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago.
+2005 (RU 2005 2695).
+
+15
+
+814.012
 
 16
 
-Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
-
-Incidenti rilevanti
-
-814.012
+Protezione dell'equilibrio ecologico
 
 n.
 
@@ -1164,22 +1146,18 @@ o.
 tenere pronti i mezzi d’intervento necessari in caso di incidente rilevante e
 concordare le modalità con l’organizzazione di catastrofe.
 
-17
+Incidenti rilevanti
 
 814.012
-
-Protezione dell'equilibrio ecologico
-
-Allegato 2.241
+Allegato 2.240
 (art. 3)
 
 Aziende che utilizzano microrganismi
 Il detentore di un’azienda in cui vengono eseguite attività con microrganismi geneticamente modificati o patogeni deve:
 
-41
-42
+40
 
-18
+41
 
 a.
 
@@ -1192,8 +1170,8 @@ pericolosi;
 
 c.
 
-adottare le misure di sicurezza definite nell’allegato 4 dell’ordinanza del
-25 agosto 199942 sull’impiego confinato;
+adottare le misure di sicurezza definite nell’allegato 4 dell’ordinanza del 9
+maggio 201241 sull’impiego confinato;
 
 d.
 
@@ -1209,19 +1187,25 @@ f.
 raccogliere, valutare e trasmettere al personale le informazioni disponibili sui
 metodi e i procedimenti ad alto rischio nell’azienda.
 
-Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
-in vigore dal 1° nov. 1999 (RS 814.912).
+Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato
+(RU 1999 2783). Aggiornato dal n. 7 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 814.912
 
-Incidenti rilevanti
+17
 
 814.012
+
+Protezione dell'equilibrio ecologico
+
 Allegato 2.3
 (art. 3)
 
 Vie di comunicazione
 Il detentore di una via di comunicazione deve, nel prendere le misure generali di
 sicurezza, tener conto dei seguenti principi; in particolare deve:
+
+18
+
 a.
 
 scegliere un tracciato idoneo e un tipo di costruzione adeguato e rispettare le
@@ -1264,25 +1248,19 @@ elaborare insieme all’organizzazione di catastrofe un piano d’intervento in
 caso di incidente rilevante e eseguire esercitazioni periodiche sulla base dello
 stesso.
 
-19
+Incidenti rilevanti
 
 814.012
-
-Protezione dell'equilibrio ecologico
-
 Allegato 3
 
 Misure particolari di sicurezza
-
-Allegato 3.143
+Allegato 3.142
 (art. 4)
 
 Aziende con sostanze, preparati o rifiuti speciali
 Il detentore di un’azienda con sostanze, prodotti o rifiuti speciali deve:
 
-43
-
-20
+42
 
 a.
 
@@ -1324,19 +1302,24 @@ g.
 informare il personale sui risultati dell’analisi dei rischi.
 
 Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago.
+2005 (RU 2005 2695).
 
-Incidenti rilevanti
+19
 
 814.012
-Allegato 3.244
+
+Protezione dell'equilibrio ecologico
+
+Allegato 3.243
 (art. 4)
 
 Aziende con microrganismi
 Il detentore di un’azienda in cui vengono eseguite attività con microrganismi geneticamente modificati o patogeni deve:
 
-44
+43
+
+20
 
 a.
 
@@ -1370,19 +1353,15 @@ informare periodicamente e in modo adeguato la popolazione che potrebbe
 essere colpita da un incidente rilevante sul piano d’intervento e sul comportamento da tenere in caso di incidente rilevante.
 
 Aggiornato giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
-in vigore dal 1° nov. 1999 (RS 814.912).
+in vigore dal 1° nov. 1999 (RU 1999 2783).
 
-21
+Incidenti rilevanti
 
 814.012
-
-Protezione dell'equilibrio ecologico
-
 Allegato 4
 
 Analisi dei rischi
-
-Allegato 4.145
+Allegato 4.144
 (art. 6)
 
 Aziende con sostanze, preparati o rifiuti speciali
@@ -1410,9 +1389,7 @@ devono essere tenuti a disposizione dell’autorità esecutiva.
 2
 21
 
-45
-
-22
+44
 
 Dati di base
 Azienda e adiacenze
@@ -1434,14 +1411,14 @@ Informazioni su adiacenze con piano della situazione
 Suddivisione dell’azienda in unità d’indagine e motivazione
 
 Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago.
+2005 (RU 2005 2695).
 
-Incidenti rilevanti
-
-22
+21
 
 814.012
+
+22
 
 Elenco dei preparati, sostanze o rifiuti speciali presenti
 per unità d’indagine
@@ -1521,14 +1498,18 @@ Descrizione dei metodi impiegati
 Potenziale di pericolo
 –
 
+22
+
+Protezione dell'equilibrio ecologico
+
 Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
 
-23
-
-814.012
+Incidenti rilevanti
 
 33
 331
+
+814.012
 
 Principali scenari di incidente rilevante
 Emanazioni
@@ -1589,10 +1570,6 @@ Valutazione dei rischi esistenti nell’intera azienda
 Riassunto dell’analisi del rischi
 –
 
-24
-
-Protezione dell'equilibrio ecologico
-
 Descrizione dell’azienda e dei potenziali di pericolo più importanti
 
 –
@@ -1607,10 +1584,13 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi esistenti nell’intera azienda
 
-Incidenti rilevanti
+23
 
 814.012
-Allegato 4.246
+
+Protezione dell'equilibrio ecologico
+
+Allegato 4.245
 (art. 6)
 
 Aziende con microrganismi
@@ -1642,6 +1622,10 @@ dati sperimentali, le fonti bibliografiche, i risultati di calcoli e le analisi 
 Dati di base
 Azienda e adiacenze
 –
+
+Determinazione e valutazione del rischio secondo gli articoli 6 e 7
+dell’ordinanza del 9 maggio 201246 sull’impiego confinato, segnatamente identità e proprietà dei microrganismi, nonché tipo e portata dell’attività
+
 –
 
 Descrizione dell’azienda
@@ -1656,27 +1640,27 @@ Informazioni sulle adiacenze con piano della situazione
 
 22
 
-46
-47
-
-Designazione dell’azienda con piano topografico, comprese eventuali autorizzazioni, approvazioni di piani o concessioni
-
 Attività con microrganismi
 –
 
+45
+
+46
+
+24
+
 Valutazione dei rischi secondo l’articolo 8 dell’ordinanza del 25 agosto
 199947 sull’impiego confinato, segnatamente identità e proprietà dei microrganismi nonché tipo e portata dell’attività.
+Aggiornato giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato
+(RU 1999 2783). Aggiornato dal n. 7 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+RS 814.912
+
+Incidenti rilevanti
 
 –
 
 Scopo dell’impiego in sistema chiuso
-Aggiornato giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
-in vigore dal 1° nov. 1999 (RS 814.912).
-RS 814.912
 
-25
-
-814.012
 –
 
 Volumi di coltura
@@ -1727,20 +1711,20 @@ Forma finale e destinazione dei rifiuti disattivati
 Misure di sicurezza
 –
 
-Classe dell’attività secondo l’ordinanza del 25 agosto 199948 sull’impiego
-confinato.
+Classe dell’attività secondo l’ordinanza del 9 maggio 201248 sull’impiego
+confinato
 
 –
 
-Misure secondo l’ordinanza del 25 agosto 1999 sull’impiego confinato.
+Misure secondo l’ordinanza del 25 agosto 1999 sull’impiego confinato
 
 –
 
-Misure per prevenire gli incidenti rilevanti.
+Misure per prevenire gli incidenti rilevanti
 
 –
 
-Misure per limitare le conseguenze di incidenti rilevanti.
+Misure per limitare le conseguenze di incidenti rilevanti
 
 3
 31
@@ -1749,28 +1733,28 @@ Analisi
 Metodi
 –
 
+47
+48
+
+814.012
+
 Descrizione dei metodi impiegati
+
+RS 814.912
+RS 814.912
+
+25
+
+814.012
 
 32
 
 Potenziale dei pericoli
 –
 
-48
-
-26
-
-Protezione dell'equilibrio ecologico
-
-Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
-
-RS 814.912
-
-Incidenti rilevanti
-
 33
 
-814.012
+Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
 
 Principali scenari di incidente rilevante
 –
@@ -1804,6 +1788,10 @@ Valutazione dei rischi esistenti nell’azienda
 
 5
 
+26
+
+Protezione dell'equilibrio ecologico
+
 Riassunto dell’analisi dei rischi
 –
 
@@ -1821,11 +1809,9 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi esistenti nell’azienda
 
-27
-
 814.012
 
-Protezione dell'equilibrio ecologico
+Incidenti rilevanti
 
 Allegato 4.3
 (art. 6)
@@ -1877,8 +1863,6 @@ Informazioni sulle adiacenze con piano di situazione
 
 22
 
-28
-
 Volume e struttura del traffico e natura e frequenza
 degli incidenti
 –
@@ -1895,12 +1879,11 @@ traffico merci totale
 
 Informazioni sulla percentuale degli incidenti, sui tratti più pericolosi e sulla
 natura e frequenza degli incidenti
-
-Incidenti rilevanti
-
-23
+27
 
 814.012
+
+23
 
 Misure di sicurezza
 –
@@ -1963,6 +1946,10 @@ sicurezza
 
 4
 
+28
+
+Protezione dell'equilibrio ecologico
+
 Conclusioni
 –
 
@@ -1972,15 +1959,11 @@ Illustrazione dei rischi, tenendo conto delle misure di sicurezza
 
 Valutazione dei rischi della via di comunicazione
 
-29
-
-814.012
+Incidenti rilevanti
 
 5
 
-30
-
-Protezione dell'equilibrio ecologico
+814.012
 
 Riassunto dell’analisi dei rischi
 –
@@ -1999,3 +1982,11 @@ Descrizione dei principali scenari di incidente rilevante
 –
 
 Valutazione dei rischi derivanti dalla via di comunicazione
+
+29
+
+814.012
+
+30
+
+Protezione dell'equilibrio ecologico
