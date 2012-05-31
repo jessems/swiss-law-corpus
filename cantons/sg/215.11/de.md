@@ -3,474 +3,1170 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75260/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/75268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "pdf"
 ---
 
+Gesetzessammlung des Kantons St.Gallen
+
 215.11
 
 Mittelschulverordnung
-vom 17. März 1981 1
-Landammann und Regierung2 des Kantons St.Gallen
+vom 17. März 1981 (Stand 27. März 2012)
+
+Landammann und Regierung des Kantons St.Gallen
 erlassen
-in Ausführung von Art. 85 des Mittelschulgesetzes vom 12. Juni 1980 3
-als Verordnung:
+in Ausführung von Art. 85 des Mittelschulgesetzes vom 12. Juni 19801*
+als Verordnung:2
 
 I. Allgemeine Bestimmung
+Art. 1
+
 Geltungsbereich
-Art. 1.
-1 Diese Verordnung gilt für die staatlichen Mittelschulen4.
-2 ...5
+
+1
+
+Diese Verordnung gilt für die staatlichen Mittelschulen.3
+
+2
+
+…*
 
 II. Führung und Organisation
 1. Schulleitung
-Führungsstruktur6
+Art. 2*
+
+(1.)
+
+(2.)
+(2.1.)
+
+Führungsstruktur
 a) Zweck
-Art. 2.
-1 Die Führungsstruktur bestimmt die Anzahl der Prorektoren und der
-Abteilungsvorstände und legt die Abteilungs- und Verwaltungsorganisation
-der Schule fest.
+
+Die Führungsstruktur bestimmt die Anzahl der Prorektorinnen und Prorektoren
+und legt die Abteilungs- und Verwaltungsorganisation der Schule fest.
+1
+
+Art. 3*
+
 b) Aufgabenzuweisung
-Art. 3.
-1 Die Übertragung von Aufgaben der Schulleitung an Prorektoren,
-Abteilungsvorstände, Rektoratskommission und andere Kommissionen
-erfolgt in Pflichtenheften.
+
+Die Übertragung von Aufgaben der Schulleitung an Prorektorinnen und Prorektoren, Rektoratskommission und andere Kommissionen erfolgt in Pflichtenheften.
+1
+
+1
+2
+3
+
+sGS 215.1.
+Abgekürzt MSV. nGS 16–19; nGS 44–76. Im Amtlichen Schulblatt veröffentlicht am 15. April
+1981, SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82.
+Art. 4 MSG, sGS 215.1.
+
+nGS 47–70
+
+215.11
+Art. 4*
+
 c) unübertragbare Aufgaben
-Art. 4.
-1 Dem Rektor 7 obliegen als unübertragbare Aufgaben:
+
+Der Rektorin oder dem Rektor4 obliegen als unübertragbare Aufgaben:
 a) die Gesamtverantwortung für die Schule;
 b) die Vertretung der Schule gegenüber Behörden;
 c) die Aufsicht über die Verwaltung;
-d) Aufgaben, die ihm durch Gesetz, Verordnung oder Reglement
-ausdrücklich übertragen sind.
-Rektoratskommission8
+d) Aufgaben, die ihr oder ihm durch Gesetz, Verordnung oder Reglement ausdrücklich übertragen sind.
+1
+
+Art. 5*
+
+Rektoratskommission
 a) Aufgaben
-Art. 5.
-1 Die Rektoratskommission unterstützt den Rektor in der Leitung der Schule.
-2 Sie hat insbesondere folgende Aufgaben:
+
+Die Rektoratskommission unterstützt die Rektorin oder den Rektor in der Leitung der Schule.
+1
+
+Sie hat insbesondere folgende Aufgaben:
 a) Erlass von schulinternen Reglementen;
 b) Erlass des Stundenplans;
 c) Bestimmung der anzubietenden Wahlpflicht- und Freifächer;
-d) Planung und Genehmigung von Schulanlässen. Die Durchführung von
-Schul- und Studienreisen sowie von Studienwochen bedarf ausserdem der
-Genehmigung der Aufsichtskommission;
+d) Planung und Genehmigung von Schulanlässen;
 e) Organisation der Schülerberatung;
-f) Übertragung von zusätzlichen Aufgaben an Lehrer;
-g) Verpflichtung und Dispensation von Lehrern in bezug auf Schulanlässe.
+f) Übertragung von zusätzlichen Aufgaben an Lehrpersonen;
+g) Verpflichtung und Dispensation von Lehrpersonen in Bezug auf Schulanlässe.
+2
+
+Art. 6*
+
 b) Sitzungen
-Art. 6.
+
+Die Rektoratskommission versammelt sich nach Sitzungsplan, auf Anordnung
+der Rektorin oder des Rektors oder auf Verlangen eines Drittels der Mitglieder.
 1
-Die Rektoratskommission versammelt sich nach Sitzungsplan, auf
-Anordnung des Rektors oder auf Verlangen eines Drittels der Mitglieder.
-2 Die Einladung erfolgt unter Angabe der Geschäfte durch den Rektor.
+
+Die Einladung erfolgt unter Angabe der Geschäfte durch die Rektorin oder den
+Rektor.
+2
+
+Art. 7
+
 c) Beschlüsse
-Art. 7.
+
+Die Rektoratskommission ist beschlussfähig, wenn die Mehrheit der Mitglieder
+anwesend ist.
 1
-Die Rektoratskommission ist beschlussfähig, wenn die Mehrheit der
 
-Mitglieder anwesend ist.
-2 Die Beschlüsse werden durch einfaches Mehr gefasst. Stimmenthaltung ist
-unzulässig. Bei Stimmengleichheit ist der Antrag angenommen, für den der
+Die Beschlüsse werden durch einfaches Mehr gefasst. Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist der Antrag angenommen, für den die oder der
 Vorsitzende gestimmt hat.
+2
 
-2. Schulbetrieb
+4
+
+2
+
+Art. 22 und 23 MSG, sGS 215.1.
+
+215.11
+Schulbetrieb
+Art. 8
+1
+
+(II. 2.)
+
 Unterrichtsfreie Tage
-Art. 8.
-1 Der Unterricht wird an den öffentlichen Ruhetagen 9 eingestellt.
+
+Der Unterricht wird an den öffentlichen Ruhetagen5 eingestellt.
+
+Die Rektoratskommission kann in begründeten Fällen einzelne zusätzliche unterrichtsfreie Tage festsetzen.
 2
-Die Rektoratskommission kann in begründeten Fällen einzelne zusätzliche
-unterrichtsfreie Tage festsetzen.
+
+Art. 9
+
 Studienwochen
-Art. 9.
-1 Der ordentliche Unterricht kann zur Durchführung von Studienwochen
-unterbrochen werden.
+
+Der ordentliche Unterricht kann zur Durchführung von Studienwochen unterbrochen werden.
+1
+
 2
+
 Der Erziehungsrat regelt Art, Anzahl und Durchführung.
+
+Art. 10*
+1
+
 Stundenplan
 a) Grundsatz
-Art. 10.
-1
+
 Der Stundenplan bestimmt die Verteilung der Unterrichtslektionen.
-2 Die Bedürfnisse der Schüler gehen bei der Stundenplangestaltung den
-Bedürfnissen der Lehrer vor.
-b) Lektionsdauer
-Art. 11.
+
+Die Bedürfnisse der Schülerinnen und Schüler gehen bei der Stundenplangestaltung den Bedürfnissen der Lehrpersonen vor.
+2
+
+Art. 11
 1
+
 Die Unterrichtslektionen dauern ohne Pause in der Regel 45 Minuten.
+
+Art. 12*
+1
+
+b) Lektionsdauer
+
 c) Lektionsverteilung
-Art. 12. 10
-1
+
 Die Wochentage von Montag bis Freitag sind mit Lektionen zu belegen.
-2
-Erfordern es die räumlichen Verhältnisse, kann auch der Samstagvormittag
-mit Lektionen belegt werden.
-Art. 13. 11
-1
 
+Erfordern es die räumlichen Verhältnisse, kann auch der Samstagvormittag mit
+Lektionen belegt werden.
+2
+
+Art. 13*
+Art. 14*
+
+…
 Leistungsbewertung
-Art. 14.
-1 Im Semesterzeugnis werden die Leistungen mit Noten von 6 bis 1 bewertet.
-Die Noten 6 bis 4 bezeichnen genügende Leistungen, die Noten unter 4
-ungenügende Leistungen. Halbe Noten sind zulässig.
-2
-Die Noten müssen sich auf mehrere schriftliche Prüfungen oder Arbeiten
-abstützen. Die mündlichen Leistungen sind zu berücksichtigen.
+
+Im Zeugnis werden die Leistungen mit Noten von 6 bis 1 bewertet. Die Noten 6
+bis 4 bezeichnen genügende Leistungen, die Noten unter 4 ungenügende Leistungen. Halbe Noten sind zulässig.
+1
+
+5
+6
+
+6
+
+Art. 2 RTG, sGS 454.1(aufgehoben).
+Art. 34 MSG, sGS 215.1.
+
 3
+
+215.11
+Die Noten müssen sich auf mehrere schriftliche Prüfungen oder Arbeiten abstützen. Die mündlichen Leistungen sind zu berücksichtigen.
+2
+
+3
+
 Die Rektoratskommission erlässt eine Klausurenordnung.
+
+Art. 15*
+
 Bibliothek
-Art. 15.
-1
-Die Mittelschule unterhält eine Schülerbibliothek. Die Leitung obliegt dem
-Bibliothekar.
-2 Die Benützung der Bibliothek ist unentgeltlich.
-Art. 16. 12
 
-III. Schüler
+Die Mittelschule unterhält eine Schülerbibliothek. Die Leitung obliegt der
+Bibliothekarin oder dem Bibliothekar.
+1
+
+2
+
+Die Benützung der Bibliothek ist unentgeltlich.
+
+Art. 16*
+
+…
+
+III. Schülerinnen und Schüler*
 1. Allgemeine Bestimmungen
-Freifächer
-Art. 17.
-1 Der Besuch von Freifächern bedarf der Zustimmung der Schulleitung.
-2 Das Freifach muss in der Regel während des ganzen Schuljahres besucht
-werden.
-3
-Die Rektoratskommission kann Schüler nach Anhören des Klassenlehrers
-vom Freifachunterricht ausschliessen, die:
-a) sich im Freifachunterricht ungebührlich benehmen;
-b) ungenügende Leistungen im Freifach oder in obligatorischen Fächern
-erbringen.
-Freistellung von obligatorischen Fächern
+Art. 17*
 
-Art. 18.
-1 Die Rektoratskommission kann den Schüler in begründeten Ausnahmefällen
-vom Besuch der obligatorischen Fächer freistellen. 13
-2
-Die Freistellung vom Religionsunterricht 14 an den Kantonsschulen 15erfolgt
-aufgrund einer schriftlichen Erklärung des Inhabers der elterlichen Gewalt16
-oder des Schülers nach vollendetem 16. Altersjahr an die Schulleitung.
-Freiwilliger Instrumentalunterricht
-Art. 19.
-1 Zum Besuch von freiwilligem Instrumentalunterricht werden nur definitiv
-promovierte Schüler neu zugelassen.
-2 Der Eintritt in den Instrumentalunterricht ohne genügende Vorkenntnisse
-kann in der Regel nur bis Beginn der Klassenstufe erfolgen, die der fünften
-Gymnasialklasse entspricht.
-3
-Für den Ausschluss vom freiwilligen Instrumentalunterricht wird Art. 17
-Abs. 3 dieser Verordnung sachgemäss angewendet.
-4 Für den Musik- und Instrumentalunterricht an den Lehrerseminaren 17 erlässt
-der Erziehungsrat besondere Vorschriften.
-Hospitanten
-Art. 20.
-1 Schüler aus Schulen mit wesentlich verschiedenem Lehrprogramm oder aus
-anderen Sprachgebieten können von der Rektoratskommission18 als
-Hospitanten ohne Aufnahmeprüfung für ein bis zwei Semester zum Unterricht
-zugelassen werden.
-2
-Sie sind den übrigen Schülern in Rechten und Pflichten gleichgestellt.
-Vereinigungen
-Art. 21. 19
-1 Vereinigungen von Schülern, die mit Namen oder Zweck auf die Schule
-Bezug nehmen, bedürfen der Anerkennung der Rektoratskommission.
-2
-Statuten und Vorstandsmitglieder werden dem Rektor bekanntgegeben.
-Art. 22. 20
+(3.)
+(3.1.)
+
+Freifächer
+
 1
+
+Der Besuch von Freifächern bedarf der Zustimmung der Schulleitung.
+
+2
+
+Das Freifach muss in der Regel während des ganzen Schuljahres besucht werden.
+
+Die Rektoratskommission kann Schülerinnen und Schüler nach Anhören der
+Klassenlehrperson vom Freifachunterricht ausschliessen, die:
+a) sich im Freifachunterricht ungebührlich benehmen;
+b) ungenügende Leistungen im Freifach oder in obligatorischen Fächern erbringen.
+3
+
+Art. 18*
+
+Freistellung vom obligatorischen Unterricht
+
+Die Rektoratskommission kann Schülerinnen und Schüler in begründeten Ausnahmefällen vom Besuch der obligatorischen Fächer freistellen.
+1
+
+2
+
+…
+
+Art. 19*
+
+Freiwilliger Instrumentalunterricht
+
+Zum Besuch von freiwilligem Instrumentalunterricht werden nur definitiv promovierte Schülerinnen und Schüler neu zugelassen.
+1
+
+Der Eintritt in den Instrumentalunterricht ohne Vorkenntnisse erfolgt bis zum
+Beginn der zweiten Klasse.
+2
+
+4
+
+215.11
+Für den Ausschluss vom freiwilligen Instrumentalunterricht wird Art. 17 Abs. 3
+dieser Verordnung sachgemäss angewendet.
+3
+
+4
+
+…
+
+Art. 20*
+
+Hospitantinnen und Hospitanten
+
+Schülerinnen und Schüler aus Schulen mit wesentlich verschiedenem Lehrprogramm oder aus anderen Sprachgebieten können von der Rektoratskommission als
+Hospitantinnen und Hospitanten ohne Aufnahmeprüfung für ein bis zwei Semester zum Unterricht zugelassen werden.
+1
+
+Sie sind den übrigen Schülerinnen und Schülern in Rechten und Pflichten gleichgestellt.
+2
+
+Art. 21*
+
+Vereinigungen
+
+Vereinigungen von Schülerinnen und Schülern, die mit Namen oder Zweck auf
+die Schule Bezug nehmen, bedürfen der Anerkennung der Rektoratskommission.
+1
+
+Statuten und Vorstandsmitglieder werden der Rektorin oder dem Rektor bekanntgegeben.
+2
+
+Art. 22*
+
+…
 
 2. Schülerorganisation
+Art. 23*
+
+(3.2.)
+
 Organe
-Art. 23.
-1
+
 Organe der Schülerorganisation sind:
-a) die Gesamtheit der Schüler (Schülerschaft);
+a) die Gesamtheit der Schülerinnen und Schüler (Schülerschaft);
 b) der Schülerrat;
-c) an der Kantonsschule am Burggraben St.Gallen 21 der Abteilungsrat;
+c) …
 d) der Vorstand.
-Schülerschaft
-Art. 24.
 1
-Die Schülerschaft beschliesst über Gründung und Aufhebung der
-Schülerorganisation und wählt die Mitglieder des Vorstandes und aus deren
-Mitte den Präsidenten.
+
+Art. 24*
+
+Schülerschaf
+
+Die Schülerschaft beschliesst über Gründung und Aufhebung der Schülerorganisation und wählt die Mitglieder des Vorstandes und aus deren Mitte die Präsiden tin oder den Präsidenten.
+1
+
+Sie erlässt Statuten, die der Genehmigung des Erziehungsrates bedürfen. Die Statuten dürfen die Rechte der Schülerinnen und Schüler nicht beschränken und Beteiligten ohne ihre Zustimmung keine Pflichten auferlegen. Obligatorische Mitgliederbeiträge sind unzulässig.
 2
-Sie erlässt Statuten, die der Genehmigung des Erziehungsrates bedürfen.
-Die Statuten dürfen die Rechte der Schüler nicht beschränken und Beteiligten
-ohne ihre Zustimmung keine Pflichten auferlegen. Obligatorische
-Mitgliederbeiträge sind unzulässig.
+
+5
+
+215.11
 3
+
 Sie trifft Beschlüsse und Wahlen durch Abstimmung in den Klassen.
+
+Art. 25*
+1
+
 Schülerrat
-Art. 25.
-1
-Der Schülerrat besteht:
-a) aus einem Vertreter je Klasse;
-b) an der Kantonsschule am Burggraben St.Gallen 22 aus den von den
-Abteilungsräten gewählten Delegierten. Die Statuten bestimmen die Zahl
-der Delegierten der einzelnen Abteilungen.
-2
-Die Mitglieder des Vorstandes gehören dem Schülerrat von Amtes wegen
-an. Der Präsident des Vorstandes führt den Vorsitz.
-Abteilungsrat
-Art. 26.
-1
-Der Abteilungsrat besteht aus einem Vertreter je Klasse der Abteilung, die
-Klassen des Untergymnasiums ausgenommen.
 
+Der Schülerrat besteht aus einer Vertretung je Klasse.
+
+Die Mitglieder des Vorstandes gehören dem Schülerrat von Amtes wegen an. Die
+Präsidentin oder der Präsident des Vorstandes führt den Vorsitz.
 2
 
-Er organisiert sich selbst.
+Art. 26*
+
+…
+
+Art. 27*
 
 Vorstand
-Art. 27.
+
+Der Vorstand besteht aus der Präsidentin oder dem Präsidenten und zwei bis vier
+weiteren Mitgliedern. Die Statuten bestimmen die Mitgliederzahl.
 1
-Der Vorstand besteht aus dem Präsidenten und zwei bis vier weiteren
-Mitgliedern. Die Statuten bestimmen die Mitgliederzahl.
+
+Art. 28
+1
+
 Aufgaben
-Art. 28.
-1 Die Statuten bestimmen die Aufgaben der Organe der Schülerorganisation.
+
+Die Statuten bestimmen die Aufgaben der Organe der Schülerorganisation.
+
+Art. 29
+
 Mitsprache in Schulorganen
-Art. 29.
-1 Die Mitwirkung der Schülerorganisation in den Schulorganen nach Art. 46
-Abs. 3 des Mittelschulgesetzes23 erfolgt in Form der Mitsprache.
+
+Die Mitwirkung der Schülerorganisation in den Schulorganen nach Art. 46 Abs. 3
+des Mittelschulgesetzes7 erfolgt in Form der Mitsprache.
+1
 
 3. Disziplinarordnung
+Art. 30*
+
+(3.3.)
+
 Geltung
-Art. 30.
+
+Der Disziplinarordnung unterstehen die Schülerinnen und Schüler und die Hospitantinnen und Hospitanten.
 1
-Der Disziplinarordnung unterstehen Schüler und Hospitanten.
+
+Art. 31*
+
 Disziplinarmassnahmen
-Art. 31.
-1
-Neben den Disziplinarmassnahmen nach Art. 47 Abs. 2 des
-Mittelschulgesetzes24 können angeordnet werden:
+
+Neben den Disziplinarmassnahmen nach Art. 47 Abs. 2 des Mittelschulgesetzes
+können angeordnet werden:
 a) zusätzliche Arbeit;
-b) Wegweisen aus einer Unterrichtsstunde unter Mitteilung an die
-Schulleitung;
-c) schriftlicher Verweis; die Kenntnisnahme ist vom Inhaber der elterlichen
-Gewalt25oder vom volljährigen Schüler unterschriftlich zu bestätigen;
+b) Wegweisen aus einer Unterrichtsstunde unter Mitteilung an die Schulleitung;
+c) schriftlicher Verweis. Die Kenntnisnahme ist von der Inhaberin oder vom Inhaber der elterlichen Sorge oder von der volljährigen Schülerin oder vom volljährigen Schüler unterschriftlich zu bestätigen;
 d) herabgesetzte Betragensnote im Zeugnis.
+1
+
+7
+
+6
+
+sGS 215.1.
+
+215.11
+Die befristete Androhung des Ausschlusses von der Schule wird dem Bildungsdepartement mitgeteilt.
 2
-Die befristete Androhung des Ausschlusses von der Schule wird dem
-Erziehungsrat mitgeteilt.
-3 Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
+
+3
+
+Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
+
+Art. 32
+
 Ermessensgrundsatz
-Art. 32.
-1 Ob ein Disziplinarfehler zu verfolgen ist und welche
-Disziplinarmassnahmen zu verhängen sind, wird nach pflichtgemässem
-Ermessen entschieden.
+
+Ob ein Disziplinarfehler zu verfolgen ist und welche Disziplinarmassnahmen zu
+verhängen sind, wird nach pflichtgemässem Ermessen entschieden.
+1
+
+Art. 33
+
 Zumessung
-Art. 33.
+
+Die Art der Massnahme richtet sich nach den Beweggründen, dem Mass des Verschuldens, dem bisherigen Verhalten an der Schule sowie nach Umfang und Bedeutung der gestörten oder gefährdeten Interessen.
 1
-Die Art der Massnahme richtet sich nach den Beweggründen, dem Mass des
-Verschuldens, dem bisherigen Verhalten an der Schule sowie nach Umfang
-und Bedeutung der gestörten oder gefährdeten Interessen.
+
+Art. 34*
+
 Zuständigkeit
-Art. 34.
-1
+
 Zur Anordnung von Disziplinarmassnahmen sind zuständig:
-a) der Lehrer für zusätzliche Arbeit bis zu zwei Stunden und für das
-Wegweisen aus einer Unterrichtsstunde;
-b) die Mitglieder der Schulleitung für zusätzliche Arbeit von mehr als zwei
-Stunden;
-c) der Rektor für den schriftlichen Verweis;
+a) die Lehrperson für zusätzliche Arbeit bis zu zwei Stunden und für das Wegweisen aus einer Unterrichtsstunde;
+b) die Mitglieder der Schulleitung für zusätzliche Arbeit von mehr als zwei Stunden und für eine Geldleistung bis Fr. 50.–;
+c) die Rektorin oder der Rektor für den schriftlichen Verweis und für eine Geldleistung bis Fr. 100.–;
 d) die Klassenkonferenz für die herabgesetzte Betragensnote.
+1
+
+Art. 35
+
 Ausschluss von der Schule
-Art. 35.
+
+Vor der Androhung des Ausschlusses von der Schule ist die Klassenkonferenz anzuhören, vor dem Ausschluss von der Schule zusätzlich die Rektoratskommission.
 1
-Vor der Androhung des Ausschlusses von der Schule ist die
-Klassenkonferenz anzuhören, vor dem Ausschluss von der Schule zusätzlich
-die Rektoratskommission.
+
+Art. 36*
+
 Ausschluss vom Unterricht
-Art. 36.
+
+Bei schweren Disziplinarfehlern kann die Rektorin oder der Rektor bis zum Entscheid über eine Disziplinarmassnahme den Ausschluss vom Unterricht verfügen.
 1
-Bei schweren Disziplinarfehlern kann der Rektor bis zum Entscheid über
-eine Disziplinarmassnahme den Ausschluss vom Unterricht verfügen.
+
+Art. 37*
+
 Disziplinaruntersuchung
-Art. 37.
+
+Bei schweren Disziplinarfehlern führt die Rektorin oder der Rektor oder eine von
+ihr oder ihm beauftragte Person eine Disziplinaruntersuchung durch. Die oder der
+Untersuchende stellt der Rektoratskommission nach Abschluss der Disziplinaruntersuchung einen begründeten Antrag.
 1
-Bei schweren Disziplinarfehlern führt der Rektor oder ein von ihm
-Beauftragter eine Disziplinaruntersuchung durch. Der Untersuchende stellt
 
-der Rektoratskommission nach Abschluss der Disziplinaruntersuchung einen
-begründeten Antrag.
-2 Dem Betroffenen ist Gelegenheit zu geben, zum begründeten Antrag des
-Untersuchenden Stellung zu nehmen.
+Der oder dem Betroffenen ist Gelegenheit zu geben, zum begründeten Antrag der
+oder des Untersuchenden Stellung zu nehmen.
+2
 
-IV. Lehrer
+7
+
+215.11
+
+IV. Lehrperson*
+Art. 38*
+
+(4.)
+
 Urlaub
-a) im Allgemeinen
-Art. 38.26
+
+Für die Erteilung von Urlaub an Lehrpersonen sind zuständig:
+a) die Rektorin oder der Rektor bis zu einer Woche;
+b) das Bildungsdepartement für mehr als eine Woche;
+c) …
 1
-Für die Erteilung von Urlaub an Lehrer sind zuständig:
-a) der Rektor bis zu einer Woche;
-b) das Bildungsdepartement bis zu vier Wochen;
-c) der Erziehungsrat für mehr als vier Wochen.
+
+Die zuständige Instanz beschliesst über die Dauer des Urlaubs und über die Ausrichtung von Lohn und Spesen.
 2
-Die zuständige Instanz beschliesst über die Dauer des Urlaubs und über die
-Ausrichtung von Besoldung und Spesenvergütungen.
+
 3
+
 Anspruch auf Urlaub besteht nicht.
-b) zur Fortbildung
-Art. 39.
+
+Art. 39*
+
+Fortbildungssemester
+
+Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr 8
+und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im
+Kanton ein bezahltes Fortbildungssemester gewähren.
 1
-Der Erziehungsrat kann Lehrern nach jeweils wenigstens zehnjährigem
-Schuldienst als Hauptlehrer27 an staatlichen Mittelschulen im Kanton 28 einen
-besoldeten Fortbildungsurlaub von längstens einem Semester gewähren.
+
 2
-Er beschliesst nach Anhören des Rektors aufgrund der vom Grossen Rat
-bewilligten Kredite.
-3 Er kann die Urlaubsgewährung mit Auflagen verbinden.
-Konvent29
-a) Sitzungen
-Art. 40.
-1
-Die Sitzungen des Konventes finden in der Regel in der unterrichtsfreien
-Zeit statt.
-2
-Die Einladung erfolgt unter Angabe der Geschäfte durch den Rektor. Nicht
-angekündigte Geschäfte dürfen nur beraten werden.
+
+…
+
 3
+
+Das Bildungsdepartement kann Auflagen verfügen.
+
+Art. 40*
+
+Konvent
+a) Sitzungen9
+
+Die Sitzungen des Konventes finden in der Regel in der unterrichtsfreien Zeit
+statt.
+1
+
+Die Einladung erfolgt unter Angabe der Geschäfte durch die Rektorin oder den
+Rektor. Nicht angekündigte Geschäfte dürfen nur beraten werden.
+2
+
+3
+
 Die Mitglieder sind zur Teilnahme verpflichtet.
+
+Art. 41*
+
 b) Beschlüsse
-Art. 41.
+
 1
-Der Konvent ist beschlussfähig, wenn die Mehrheit der Mitglieder
-anwesend ist.
+
+Der Konvent ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+
 2
+
 Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst.
+
 3
-Der Vorsitzende stimmt nur, wenn Stimmengleichheit festgestellt ist.
+
+Die oder der Vorsitzende stimmt nur, wenn Stimmengleichheit festgestellt ist.
+
+8
+9
+
+8
+
+Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+Art. 60 und 61 MSG, sGS 215.1.
+
+215.11
+Art. 42*
+
 c) Anträge zur Tagesordnung
-Art. 42.
+
+Anträge von Lehrpersonen zur Tagesordnung sind der Rektorin oder dem Rektor
+vor der Einberufung des Konventes schriftlich einzureichen.
 1
-Anträge von Lehrern zur Tagesordnung sind dem Rektor vor der
-Einberufung des Konventes schriftlich einzureichen.
+
+Art. 43
+
 d) Ordnungsanträge
-Art. 43.
-1 Ordnungsanträge sind Anträge, die sich auf den Gang des Verfahrens
-beziehen, wie Anträge auf Schluss der Diskussion oder auf Rückkommen.
+
+Ordnungsanträge sind Anträge, die sich auf den Gang des Verfahrens beziehen,
+wie Anträge auf Schluss der Diskussion oder auf Rückkommen.
+1
+
 2
+
 Sie sind sofort zu behandeln.
+
 3
+
 Rückkommensanträge sind bis Verhandlungsschluss zulässig.
 
 V. Besondere Bestimmungen für einzelne Schulen
-1. Lehrerseminar30
-Lehramtskurs
-Art. 44.31
-1
-Zum Eintritt in den Ausbildungsgang für Inhaber eines Maturitätszeugnisses
-(Lehramtskurs) sind neben den Inhabern eines st.gallischen oder eines vom
-Bund anerkannten Maturitätszeugnisses32berechtigt:
-a) Inhaber eines kantonalen oder eines ausländischen Maturitätszeugnisses,
-das vom Erziehungsrat als einem st.gallischen Maturitätszeugnis
-gleichwertig anerkannt wird;
-b) Studierende der Interstaatlichen 33 Maturitätsschule für Erwachsene, die
-über eine abgeschlossene Berufslehre verfügen und die Voraussetzungen
+1. Lehrerseminar
+Art. 44*
 
-für die definitive Promotion in das sechste Semester erfüllen.
+(5.2.)
 
-2. Arbeits- und Hauswirtschaftslehrerinnenseminar34
-Praktikum
-Art. 45.35
-1
-Vor Eintritt in das Seminar haben die Schülerinnen ein von der
-Aufsichtskommission anerkanntes Praktikum zu bestehen. Die Dauer des
-Praktikums wird von der Aufsichtskommission aufgrund der Vorbildung
-festgesetzt.
-2
-Der Erziehungsrat erlässt Richtlinien.
-3
-Gibt das charakterliche Verhalten der Schülerin während des Praktikums zu
-schweren Klagen Anlass, so kann die Aufsichtskommission den Eintritt in das
-Seminar verweigern.
+…
 
-3. Übungsschulen36
-Art. 46.37
-Art. 47.38
+3. Übungsschulen
+Art. 46*
 
-Vbis. Schulbesuch ausserhalb des Kantons St.Gallen 39
+…
+
+Art. 47*
+
+…
+
+Vbis. Schulbesuch ausserhalb des Kantons St.Gallen*
+Art. 47bis*
+
+(5.1.)
+
+…
+
+2. Arbeits- und Hauswirtschaftslehrerinnenseminar
+Art. 45*
+
+(5.)
+
+(5.3.)
+
+(5bis.)
+
 Beiträge
-Art. 47bis.40
+
+Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des Mittelschulgesetzes10 fest.
 1
-Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des
-Mittelschulgesetzes41 fest.
+
+10
+
+sGS 215.1.
+
+9
+
+215.11
 
 VI. Schlussbestimmungen
+Art. 48
+
+(6.)
+
 Aufhebung bisherigen Rechts
-Art. 48.
-1 Es werden aufgehoben:
-a) die Kantonsschulordnung vom 12. Dezember 1955 42;
+
+Es werden aufgehoben:
+a) die Kantonsschulordnung vom 12. Dezember 1955;11
 b) der Regierungsratsbeschluss über die Mitverantwortung der Schüler an der
-Kantonsschule St.Gallen vom 3. März 197043;
-c) die Seminarordnung vom 4. Januar 1955 44;
-d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife
-zum Primarlehrer vom 17. April 197345;
-e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer
-vom 17. April 197346;
-f) die Schulordnung des kantonalen Arbeits- und
-Hauswirtschaftslehrerinnenseminars vom 8. Dezember 197047.
+Kantonsschule St.Gallen vom 3. März 1970;12
+c) die Seminarordnung vom 4. Januar 1955;13
+d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife zum
+Primarlehrer vom 17. April 1973;14
+e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer vom
+17. April 1973;15
+f) die Schulordnung des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars vom 8. Dezember 1970.16
+1
+
+Art. 49
+1
+
 Vollzugsbeginn
-Art. 49.
-1 Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
-1 nGS 16-19. Im Amtlichen Schulblatt veröffentlicht am 15. April 1981,
-SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82. Nachtrag
-vom 2. Mai 1989, nGS 24-31; Abschnitt II Ziff. 7 des VII. Nachtrags zur
-EDBO-MS vom 15. Januar 1996, nGS 31-31 (sGS 143.4); II. Nachtrag vom
-12. August 1997, nGS 32-66; III. Nachtrag vom 6. Juni 2000, nGS 35-37;
-Abschnitt II Ziff. 12 des VI. Nachtrags zur GeschR vom 30. Oktober 2007,
-nGS 42-101 (sGS 141.3).
-2 Fassung gemäss II. Nachtrag.
-3 sGS 215.1.
-4 Art. 4 MSG, sGS 215.1.
-5 Aufgehoben durch II. Nachtrag.
-6 Art. 23 MSG, sGS 215.1.
-7 Art. 22 und 23 MSG, sGS 215.1.
-8 Art. 24 und 25 MSG, sGS 215.1.
-9 Art. 2 RTG, sGS 454.1.
-10 Fassung gemäss II. Nachtrag.
-11 Aufgehoben durch II. Nachtrag.
-12 Aufgehoben durch III. Nachtrag.
-13 Geändert durch VII. Nachtrag zur EDBO-MS.
-14 Art. 31 MSG, sGS 215.1.
+Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
-15 Art. 4 lit. a MSG, sGS 215.1.
-16 Art. 296 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
-1907, SR 210.
-17 Art. 4 lit. c und d MSG, sGS 215.1.
-18 Geändert durch VII. Nachtrag zur EDBO-MS.
-19 Fassung gemäss II. Nachtrag.
-20 Aufgehoben durch II. Nachtrag.
-21 Fassung gemäss II. Nachtrag.
-22 Fassung gemäss II. Nachtrag.
-23 sGS 215.1.
-24 sGS 215.1.
-25 Art. 296 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
-1907, SR 210.
-26 Geändert durch VI. Nachtrag zum GeschR.
-27 Art. 51 MSG, sGS 215.1.
-28 Art. 4 MSG, sGS 215.1.
-29 Art. 60 und 61 MSG, sGS 215.1.
-30 Art. 13 ff. MSG, sGS 215.1.
-31 Überholt durch Gesetz über die Pädagogische Fachhochschule Rorschach
-vom 17. Juni 1999, nGS 34-61 (sGS 216.1).
-32 Art. 1 ff. der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995,
-SR 413.11.
-33 Fassung gemäss II. Nachtrag.
-34 Art. 20 und 21 MSG, sGS 215.1.
-35 Überholt durch Gesetz über die Pädagogische Fachhochschule Rorschach
-vom 17. Juni 1999, nGS 34-61 (sGS 216.1).
-36 Art. 19 und 21 MSG, sGS 215.1.
-37 Aufgehoben durch VI. Nachtrag zum GeschR.
-38 Aufgehoben durch VI. Nachtrag zum GeschR.
-39 Eingefügt durch Nachtrag.
-40 Fassung gemäss III. Nachtrag.
-41 sGS 215.1.
-42 nGS 12-44 (sGS 215.31).
-43 nGS 13-87 (sGS 215.311).
-44 nGS 10-38 (sGS 215.532).
-45 nGS 9, 84 (sGS 215.534).
-46 nGS 9, 87 (sGS 215.535).
-47 nGS 10-39 (sGS 215.552).
+Übergangsbestimmung des IV. Nachtrags vom 27. März 201217
+II.
+Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem
+12. Laufbahnjahr18 und bis ins Jahr 2018 nach dem 14. Laufbahnjahr19, je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein
+bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom
+17. März 198120 in der Fassung gemäss IV. Nachtrag vom 27. März 201221
+gewähren.
+
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+10
+
+nGS 12–44 (sGS 215.31).
+nGS 13–87 (sGS 215.311).
+nGS 10–38 (sGS 215.532).
+nGS 9, 84 (sGS 215.534).
+nGS 9, 87 (sGS 215.535).
+nGS 10–39 (sGS 215.552).
+nGS 47–69.
+Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+sGS 215.11.
+nGS 47–69.
+
+215.11
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Ingress
+Art. 1, Abs. 2
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 10
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Gliederungstitel 3.
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 30
+Art. 31
+Art. 34
+Art. 36
+Art. 37
+Gliederungstitel 4.
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 44
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+47–70
+32–66
+32–66
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+32–66
+32–66
+47–69
+47–69
+35–37
+47-69
+47–69
+47–69
+47–69
+31–31
+47–69
+47–69
+32–66
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47-69
+47–69
+47–69
+47–69
+24–31
+47–69
+47–69
+
+Erlassdatum
+17.03.1981
+12.08.1997
+12.08.1997
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+12.08.1997
+12.08.1997
+27.03.2012
+27.03.2012
+06.06.2000
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+15.01.1996
+27.03.2012
+27.03.2012
+12.08.1997
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+02.05.1989
+27.03.2012
+27.03.2012
+
+Vollzugsbeginn
+01.08.1981
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+11
+
+215.11
+Bestimmung
+Art. 45
+Art. 46
+Art. 47
+Gliederungstitel 5bis.
+Art. 47bis
+
+Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+
+nGS-Fundstelle
+47–69
+42–101
+42–101
+24-31
+35–37
+
+Erlassdatum
+27.03.2012
+30.10.2007
+30.10.2007
+02.05.1989
+06.06.2000
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+nGS-Fundstelle
+47–70
+24–31
+24-31
+31–31
+32–66
+32–66
+32–66
+32–66
+32–66
+35–37
+35–37
+42–101
+42–101
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47-69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+17.03.1981
+02.05.1989
+02.05.1989
+15.01.1996
+12.08.1997
+12.08.1997
+12.08.1997
+12.08.1997
+12.08.1997
+06.06.2000
+06.06.2000
+30.10.2007
+30.10.2007
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+
+12
+
+Vollzugsbeginn
+01.08.1981
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 41
+Gliederungstitel 5bis.
+Art. 20
+Ingress
+Art. 1, Abs. 2
+Art. 12
+Art. 13
+Art. 22
+Art. 16
+Art. 47bis
+Art. 46
+Art. 47
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 10
+Art. 14
+Art. 15
+Gliederungstitel 3.
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 30
+
+215.11
+Erlassdatum
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+27.03.2012
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 31
+Art. 34
+Art. 36
+Art. 37
+Gliederungstitel 4.
+Art. 38
+Art. 39
+Art. 40
+Art. 42
+Art. 44
+Art. 45
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+47–69
+47–69
+47–69
+47–69
+47-69
+47–69
+47–69
+47–69
+47–69
+47–69
+47–69
+
+13
