@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Verordnung vom 10. September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)"
 short: "FrSV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20081001-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.911
 
 (Freisetzungsverordnung, FrSV)
-vom 10. September 2008 (Stand am 1. Oktober 2008)
+vom 10. September 2008 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29c Absätze 2 und 3, 29d Absätze 2 und 4, 29f, 38 Absatz 3,
@@ -70,21 +70,21 @@ Schutz des ökologischen Gleichgewichts
 
 2 Für den Umgang mit Organismen in geschlossenen Systemen gilt die Einschlies-
 
-sungsverordnung vom 25. August 19995.
+sungsverordnung vom 9. Mai 20125.6
 3 Für den Arbeitnehmerschutz beim Umgang mit Mikroorganismen gilt die Verord-
 
-nung vom 25. August 19996 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen.
+nung vom 25. August 19997 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen.
 4 Für das Inverkehrbringen pathogener Organismen:
 
 a.
 
 zur Verwendung als Pflanzenschutzmittel in der Landwirtschaft gilt die
-Pflanzenschutzmittelverordnung vom 18. Mai 20057;
+Pflanzenschutzmittelverordnung vom 18. Mai 20058;
 
 b.
 
 zur Verwendung als Biozidprodukt gilt die Biozidprodukteverordnung vom
-18. Mai 20058.
+18. Mai 20059.
 
 5 Für das Inverkehrbringen gebietsfremder Insekten, Milben und Fadenwürmer zur
 
@@ -98,7 +98,7 @@ im Rahmen klinischer Versuche am Menschen;
 
 b.
 
-die in den Anhängen 1 und 2 der Pflanzenschutzverordnung vom 28. Februar 20019 aufgeführt sind.
+die in den Anhängen 1 und 2 der Pflanzenschutzverordnung vom 28. Februar 200110 aufgeführt sind.
 
 Art. 3
 
@@ -106,23 +106,23 @@ Begriffe
 
 1 Im Sinne dieser Verordnung gelten als:
 
-5
-6
-7
-8
-9
-
-2
-
 a.
 
 Organismen: zelluläre oder nichtzelluläre biologische Einheiten, die fähig
 sind, sich zu vermehren oder genetisches Material zu übertragen, insbesondere Tiere, Pflanzen und Mikroorganismen; ihnen gleichgestellt sind Gemische, Gegenstände und Erzeugnisse, die solche Einheiten enthalten;
 
-b.
+b.11 Mikroorganismen: mikrobiologische Einheiten, insbesondere Bakterien,
+Algen, Pilze, Protozoen, Viren und Viroide; ihnen gleichgestellt sind Zellkulturen, Prionen und biologisch aktives genetisches Material;
 
-Mikroorganismen: mikrobiologische Einheiten, insbesondere Bakterien,
-Algen, Pilze, Protozoen, Viren und Viroide; ihnen gleichgestellt sind Zellkulturen, Parasiten, Prionen und biologisch aktives genetisches Material;
+5
+6
+7
+8
+9
+10
+11
+
+2
 
 c.
 
@@ -132,35 +132,33 @@ d.
 
 gentechnisch veränderte Organismen: Organismen, deren genetisches Material durch gentechnische Verfahren nach Anhang 1 so verändert worden ist,
 wie dies unter natürlichen Bedingungen durch Kreuzen oder natürliche
-Rekombination nicht vorkommt, sowie pathogene oder gebietsfremde Organismen, die zugleich gentechnisch verändert sind;
 
 SR 814.912
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 832.321
 SR 916.161
 SR 813.12
 SR 916.20
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 
 Freisetzungsverordnung
 
 814.911
 
-e.
-
-pathogene Organismen: Organismen, die beim Menschen, bei Nutztieren
-und Nutzpflanzen, bei der Wildflora oder -fauna oder bei anderen Organismen Krankheiten verursachen können, sowie gebietsfremde Organismen, die
-zugleich pathogen sind;
-
-f.
-
-gebietsfremde Organismen: Organismen, die:
-1. als Art in der Schweiz, den übrigen EFTA- oder den EU-Mitgliedstaaten (ohne Überseegebiete) nicht natürlicherweise oder in der Landwirtschaft oder im produzierenden Gartenbau dieser Länder nicht in
-domestizierter Form vorkommen, und
-2. nicht aus Populationen aus Ländern nach Ziffer 1 stammen;
-
+Rekombination nicht vorkommt, sowie pathogene oder gebietsfremde Organismen, die zugleich gentechnisch verändert sind;
+e.12 pathogene Organismen: Organismen, die beim Menschen, bei domestizierten Tieren und Pflanzen, bei der Wildflora oder -fauna oder bei anderen
+Organismen Krankheiten verursachen können, sowie gebietsfremde Organismen, die zugleich pathogen sind;
+f.13 gebietsfremde Organismen: Organismen einer Art, Unterart oder tieferen
+taxonomischen Einheit, wenn:
+1. deren natürliches Verbreitungsgebiet weder in der Schweiz noch in den
+übrigen EFTA- und den EU-Mitgliedstaaten (ohne Überseegebiete)
+liegt, und
+2. sie nicht für die Verwendung in der Landwirtschaft oder dem produzierenden Gartenbau derart gezüchtet worden sind, dass ihre Überlebensfähigkeit in der Natur vermindert ist;
 g.
 
-domestiziert: durch künstliche Auswahl nach Zuchtkriterien so verändert,
-dass die Überlebensfähigkeit in der Natur vermindert ist;
+…14
 
 h.
 
@@ -191,6 +189,23 @@ den Umgang in der Umwelt.
 
 nicht als Inverkehrbringen.
 
+12
+13
+14
+
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Aufgehoben durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012,
+mit Wirkung seit 1. Juni 2012 (AS 2012 2777).
+
+3
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
+
 2. Kapitel:
 Anforderungen an den Umgang mit Organismen in der Umwelt
 1. Abschnitt:
@@ -202,13 +217,6 @@ Selbstkontrolle für das Inverkehrbringen
 1 Wer Organismen für den Umgang in der Umwelt in Verkehr bringen will, muss
 
 vorgängig:
-
-3
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 die möglichen Gefährdungen und Beeinträchtigungen durch die Organismen, ihre Stoffwechselprodukte und Abfälle zum einen für den Menschen,
@@ -259,6 +267,9 @@ Sorgfalt
 
 umgeht, muss die nach den Umständen gebotene Sorgfalt anwenden, damit die
 Organismen, ihre Stoffwechselprodukte und Abfälle:
+
+4
+
 a.
 
 Menschen, Tiere und Umwelt nicht gefährden können;
@@ -267,15 +278,13 @@ b.
 
 die biologische Vielfalt und deren nachhaltige Nutzung nicht beeinträchtigen.
 
-2 Insbesondere sind die entsprechenden Vorschriften sowie die Anweisungen und
-
-Empfehlungen der Abgeberinnen und Abgeber zu befolgen.
-
-4
-
 Freisetzungsverordnung
 
 814.911
+
+2 Insbesondere sind die entsprechenden Vorschriften sowie die Anweisungen und
+
+Empfehlungen der Abgeberinnen und Abgeber zu befolgen.
 
 2. Abschnitt: Anforderungen an den Umgang mit gentechnisch
 veränderten Organismen
@@ -325,13 +334,21 @@ bei Freisetzungsversuchen keine der neuen Eigenschaften, die auf die gentechnisc
 2 Mit gentechnisch veränderten Organismen darf nicht direkt in der Umwelt umge-
 
 gangen werden, wenn:
+a.15 sie nach Artikel 6 der Einschliessungsverordnung vom 9. Mai 201216 der
+Gruppe 3 oder 4 zugeordnet sind;
 
-10
+15
+16
 
-a.
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+SR 814.912
 
-sie nach Artikel 6 der Einschliessungsverordnung vom 25. August 199910
-der Gruppe 3 oder 4 zugeordnet sind;
+5
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -343,14 +360,7 @@ c.
 die für die gentechnische Veränderung verwendeten Empfängerorganismen
 invasiv sind.
 
-SR 814.912
-
-5
-
-814.911
 Art. 8
-
-Schutz des ökologischen Gleichgewichts
 
 Schutz besonders empfindlicher oder schützenswerter Lebensräume
 und Landschaften vor gentechnisch veränderten Organismen
@@ -374,7 +384,7 @@ c.
 
 unterirdische Gewässer und die Zone S1 sowie für Mikroorganismen die
 engere Schutzzone S2 von Grundwasserschutzzonen nach Artikel 29
-Absatz 2 der Gewässerschutzverordnung vom 28. Oktober 199811;
+Absatz 2 der Gewässerschutzverordnung vom 28. Oktober 199817;
 
 d.
 
@@ -382,7 +392,7 @@ Wald;
 
 e.
 
-Schutzgebiete nach Artikel 11 des Jagdgesetzes vom 20. Juni 198612;
+Schutzgebiete nach Artikel 11 des Jagdgesetzes vom 20. Juni 198618;
 
 f.
 
@@ -399,8 +409,8 @@ die erforderlichen technischen, organisatorischen und personellen Massnahmen
 treffen, um eine unerwünschte Vermischung mit gentechnisch nicht veränderten
 Organismen zu verhindern; insbesondere muss sie oder er:
 
-11
-12
+17
+18
 
 6
 
@@ -413,6 +423,13 @@ b.
 alle Geräte und Maschinen nach Gebrauch nach anerkannten Methoden
 gründlich reinigen, wenn sie auch für gentechnisch nicht veränderte Organismen eingesetzt werden;
 
+SR 814.201
+SR 922.0
+
+Freisetzungsverordnung
+
+814.911
+
 c.
 
 Vorkehrungen zur Verhinderung von Verlusten gentechnisch veränderter
@@ -421,13 +438,6 @@ Organismen treffen;
 d.
 
 die relevanten Informationen über den Umgang aufbewahren und in geeigneter Form an die Abnehmerinnen und Abnehmer weitergeben.
-
-SR 814.201
-SR 922.0
-
-Freisetzungsverordnung
-
-814.911
 
 2 Wer mit gentechnisch veränderten Organismen direkt in der Umwelt umgeht, muss
 
@@ -461,10 +471,13 @@ eine vollständige Dokumentation geführt wird.
 4 Wer gentechnisch veränderte Organismen oder Erzeugnisse, die aus solchen herge-
 
 stellt wurden, in Verkehr bringt, muss:
+
+19
+
 a.
 
 schriftlich den entsprechenden Erkennungsmarker nach dem Anhang der
-Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 200413 über
+Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 200419 über
 ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die
 Identität der Organismen unter Angabe der wesentlichen Eigenschaften und
 Merkmale mitteilen, sofern die Organismen und die Erzeugnisse nach Artikel 10 zu kennzeichnen sind;
@@ -482,13 +495,6 @@ von Erzeugnissen ohne gentechnisch veränderte Organismen von Bedeutung
 sind, und solche über den Umgang in der Umwelt, damit die Vorschriften
 über den Schutz der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen nicht verletzt werden.
 
-5 Wer gentechnisch veränderte Organismen oder Erzeugnisse, die aus solchen herge-
-
-stellt wurden, in Verkehr bringt, muss folgende Angaben während fünf Jahren
-aufbewahren:
-
-13
-
 ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern
 bezogen werden.
 
@@ -498,6 +504,10 @@ bezogen werden.
 
 Schutz des ökologischen Gleichgewichts
 
+5 Wer gentechnisch veränderte Organismen oder Erzeugnisse, die aus solchen herge-
+
+stellt wurden, in Verkehr bringt, muss folgende Angaben während fünf Jahren
+aufbewahren:
 a.
 
 die Angaben nach Absatz 4;
@@ -561,22 +571,21 @@ gentechnisch veränderte Organismen sicherstellen.
 
 bewilligungspflichtige gentechnisch veränderte Organismen im Versuch
 freisetzen will, muss die gesetzliche Haftpflicht sicherstellen:
+a.
 
 8
-
-a.
 
 im Umfang von 10 Millionen Franken zur Deckung von Personen- und
 Sachschäden (Art. 30 GTG); und
 
+Freisetzungsverordnung
+
 b.
+
+814.911
 
 im Umfang von 1 Million Franken zur Deckung von Schäden an der Umwelt
 (Art. 31 GTG).
-
-Freisetzungsverordnung
-
-814.911
 
 3 Wer solche Organismen für den direkten Umgang in der Umwelt erstmals in
 
@@ -613,6 +622,14 @@ b.
 die Kantone sowie ihre öffentlich-rechtlichen Körperschaften und Anstalten,
 sofern die Kantone für deren Verbindlichkeiten haften.
 
+6 Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Auf-
+
+hören der Sicherstellung der zuständigen Vollzugsbehörde melden.20
+7 Aussetzen
+
+und Aufhören der Sicherstellung werden, sofern diese nicht vorher
+durch eine andere Sicherstellung ersetzt wurde, erst 60 Tage nach Eingang der Meldung bei der zuständigen Vollzugsbehörde wirksam.21
+
 3. Abschnitt:
 Anforderungen an den Umgang mit pathogenen Organismen
 Art. 12
@@ -624,6 +641,10 @@ pathogenen Organismen
 
 dadurch weder Menschen, Tiere und Umwelt gefährdet noch die biologische Vielfalt
 und deren nachhaltige Nutzung beeinträchtigt werden, insbesondere dass:
+
+20
+21
+
 a.
 
 die Gesundheit von Menschen und Tieren nicht gefährdet werden kann, insbesondere nicht durch toxische oder allergene Stoffe oder durch die Verbreitung von Antibiotikaresistenzen;
@@ -631,6 +652,17 @@ die Gesundheit von Menschen und Tieren nicht gefährdet werden kann, insbesonder
 b.
 
 die Organismen sich in der Umwelt nicht unkontrolliert verbreiten und vermehren können;
+
+Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+
+9
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -650,16 +682,10 @@ f.
 
 wichtige Funktionen des betroffenen Ökosystems, insbesondere die Fruchtbarkeit des Bodens, nicht schwerwiegend oder dauerhaft beeinträchtigt werden.
 
-9
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
-
 2 Mit pathogenen Organismen, die nach Artikel 6 der Einschliessungsverordnung
 
-vom 25. August 199914 der Gruppe 3 oder 4 zugeordnet werden oder die invasiv
-sind, darf in der Umwelt nicht direkt umgegangen werden.
+vom 9. Mai 201222 der Gruppe 3 oder 4 zugeordnet werden oder die invasiv sind,
+darf in der Umwelt nicht direkt umgegangen werden.23
 Art. 13
 
 Schutz besonders empfindlicher oder schützenswerter Lebensräume
@@ -699,6 +725,20 @@ im Umfang von 100 000 Franken zur Deckung von Schäden an der Umwelt
 3 Wer solche Organismen für den direkten Umgang in der Umwelt erstmals in
 
 Verkehr bringen will, muss die gesetzliche Haftpflicht sicherstellen:
+
+22
+23
+
+10
+
+SR 814.912
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+
+Freisetzungsverordnung
+
+814.911
+
 a.
 
 im Umfang von 2 Millionen Franken zur Deckung von Personen- und Sachschäden (Art. 59abis Abs. 1 USG); und
@@ -721,10 +761,6 @@ durch die Leistung gleichwertiger Sicherheiten.
 
 5 Von der Sicherstellungspflicht sind befreit:
 
-14
-
-10
-
 a.
 
 der Bund sowie seine öffentlich-rechtlichen Körperschaften und Anstalten;
@@ -734,11 +770,13 @@ b.
 die Kantone sowie ihre öffentlich-rechtlichen Körperschaften und Anstalten,
 sofern die Kantone für deren Verbindlichkeiten haften.
 
-SR 814.912
+6 Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Auf-
 
-Freisetzungsverordnung
+hören der Sicherstellung der zuständigen Vollzugsbehörde melden.24
+7 Aussetzen
 
-814.911
+und Aufhören der Sicherstellung werden, sofern diese nicht vorher
+durch eine andere Sicherstellung ersetzt wurde, erst 60 Tage nach Eingang der Meldung bei der zuständigen Vollzugsbehörde wirksam.25
 
 4. Abschnitt:
 Anforderungen an den Umgang mit gebietsfremden Organismen
@@ -750,6 +788,9 @@ gebietsfremden Organismen
 1 Der Umgang mit gebietsfremden Organismen in der Umwelt muss so erfolgen,
 dass dadurch weder Menschen, Tiere und Umwelt gefährdet noch die biologische
 Vielfalt und deren nachhaltige Nutzung beeinträchtigt werden, insbesondere dass:
+
+24
+25
 
 a.
 
@@ -769,6 +810,17 @@ d.
 
 keine Art von Nichtzielorganismen in ihrem Bestand gefährdet werden kann;
 
+Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+
+11
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
+
 e.
 
 der Stoffhaushalt der Umwelt nicht schwerwiegend oder dauerhaft beeinträchtigt wird;
@@ -777,19 +829,20 @@ f.
 
 wichtige Funktionen des betroffenen Ökosystems, insbesondere die Fruchtbarkeit des Bodens, nicht schwerwiegend oder dauerhaft beeinträchtigt werden.
 
-2 Mit invasiven gebietsfremden Tieren und Pflanzen nach Anhang 2 darf in der
+2 Mit invasiven gebietsfremden Organismen nach Anhang 2 darf in der Umwelt
 
-Umwelt nicht direkt umgegangen werden; ausgenommen sind Massnahmen, die
-deren Bekämpfung dienen. Das Bundesamt für Umwelt (BAFU) kann im Einzelfall
-eine Ausnahmebewilligung für den direkten Umgang in der Umwelt erteilen, wenn
-die Gesuchstellerin oder der Gesuchsteller nachweist, dass sie oder er alle erforderlichen Massnahmen zur Einhaltung von Absatz 1 ergriffen hat.
-3 Bodenaushub,
+nicht direkt umgegangen werden; ausgenommen sind Massnahmen, die deren
+Bekämpfung dienen. Das Bundesamt für Umwelt (BAFU) kann im Einzelfall eine
+Ausnahmebewilligung für den direkten Umgang in der Umwelt erteilen, wenn die
+Gesuchstellerin oder der Gesuchsteller nachweist, dass sie oder er alle erforderlichen
+Massnahmen zur Einhaltung von Absatz 1 ergriffen hat.26
+3 Aushub, der mit invasiven gebietsfremden Organismen nach Anhang 2 belastet ist,
+muss am Entnahmeort verwertet oder so entsorgt werden, dass eine Weiterverbreitung dieser Organismen ausgeschlossen ist.27
+4 Vorbehalten
 
-der mit invasiven gebietsfremden Organismen nach Anhang 2
-belastet ist, darf nur am Entnahmeort verwertet werden.
+bleiben die Regelungen der Wald-, Fischerei- und Jagdgesetzge-
 
-4 Vorbehalten bleiben die Regelungen der Fischerei- und der Jagdgesetzgebung.
-
+bung.28
 Art. 16
 
 Schutz besonders empfindlicher oder schützenswerter Lebensräume
@@ -803,20 +856,45 @@ Beeinträchtigungen von Menschen, Tieren und Umwelt oder der biologischen Vielfa
 2 Vorbehalten bleiben in Gebieten nach Artikel 8 Absatz 2 Buchstabe a abweichende
 
 Bestimmungen, die in den jeweiligen Schutzvorschriften enthalten sind.
-11
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
 
 3. Kapitel: Bewilligungen und Meldungen
 1. Abschnitt: Freisetzungsversuche
-Art. 17
+Art. 1729
 
 Bewilligungspflicht
 
-Eine Bewilligung des BAFU benötigt, wer gentechnisch veränderte Organismen,
-pathogene Organismen oder gebietsfremde wirbellose Kleintiere im Versuch freisetzen will.
+Eine Bewilligung des BAFU benötigt, wer folgende Organismen im Versuch freisetzen will:
+a.
+26
+27
+28
+29
+
+12
+
+gentechnisch veränderte Organismen;
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+
+Freisetzungsverordnung
+
+814.911
+
+b.
+
+pathogene Organismen;
+
+c.
+
+gebietsfremde wirbellose Kleintiere, die für den direkten Umgang in der
+Umwelt und nicht als Heimtiere bestimmt sind.
+
 Art. 18
 
 Ausnahmen von der Bewilligungspflicht
@@ -856,9 +934,9 @@ den Freisetzungsversuch die Anforderungen nach den Artikeln 7–9 und 11 nicht
 verletzt werden können.
 2 Das Gesuch muss insbesondere folgende Unterlagen enthalten:
 
-a.
+30
 
-12
+a.
 
 eine Beschreibung des Versuchs mit mindestens folgenden Angaben:
 1. Angaben zum Ziel und zum Kontext des Versuchs,
@@ -869,17 +947,22 @@ Vielfalt und deren nachhaltige Nutzung sowie über die Wirksamkeit
 von Sicherheitsmassnahmen, die dank dem Versuch gewonnen werden
 können;
 
-Freisetzungsverordnung
-
-814.911
-
 b.
 
 ein technisches Dossier mit den Angaben nach Anhang IIIA oder IIIB der
 Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom
-12. März 200115 über die absichtliche Freisetzung genetisch veränderter
+12. März 200130 über die absichtliche Freisetzung genetisch veränderter
 Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG
 des Rates, jedoch ohne Ausführungen zu den Überwachungsplänen;
+
+ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern
+bezogen werden.
+
+13
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -927,8 +1010,6 @@ Buchstabe b verzichten, wenn die Gesuchstellerin oder der Gesuchsteller nachweis
 5 Ein einziges Gesuch kann eingereicht werden, wenn ein Freisetzungsversuch zum
 gleichen Zweck und innerhalb eines begrenzten Zeitraums durchgeführt wird:
 
-15
-
 a.
 
 mit einem gentechnisch veränderten Organismus an verschiedenen Orten;
@@ -937,15 +1018,7 @@ b.
 
 mit einer Kombination von Organismen am gleichen Ort oder an verschiedenen Orten.
 
-ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern
-bezogen werden.
-
-13
-
-814.911
 Art. 20
-
-Schutz des ökologischen Gleichgewichts
 
 Bewilligungsgesuch für Freisetzungsversuche mit pathogenen
 Organismen
@@ -954,6 +1027,13 @@ Organismen
 
 men muss alle erforderlichen Angaben enthalten, die belegen, dass durch den Freisetzungsversuch die Anforderungen nach den Artikeln 12–14 nicht verletzt werden
 können.
+
+14
+
+Freisetzungsverordnung
+
+814.911
+
 2 Das Gesuch muss insbesondere folgende Unterlagen enthalten:
 
 a.
@@ -1010,8 +1090,6 @@ Buchstabe b verzichten, wenn die Gesuchstellerin oder der Gesuchsteller nachweis
 5 Ein einziges Gesuch kann eingereicht werden, wenn ein Freisetzungsversuch zum
 gleichen Zweck und innerhalb eines begrenzten Zeitraums durchgeführt wird:
 
-14
-
 a.
 
 mit einem pathogenen Organismus an verschiedenen Orten;
@@ -1021,11 +1099,7 @@ b.
 mit einer Kombination von pathogenen Organismen am gleichen Ort oder an
 verschiedenen Orten.
 
-Freisetzungsverordnung
-
 Art. 21
-
-814.911
 
 Bewilligungsgesuch für Freisetzungsversuche mit gebietsfremden
 wirbellosen Kleintieren
@@ -1036,6 +1110,12 @@ losen Kleintieren muss alle erforderlichen Angaben enthalten, die belegen, dass
 durch den Freisetzungsversuch die Anforderungen nach den Artikeln 15 und 16
 nicht verletzt werden können.
 2 Das Gesuch muss insbesondere folgende Unterlagen enthalten:
+
+15
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -1097,12 +1177,7 @@ b.
 mit einer Kombination von gebietsfremden Organismen am gleichen Ort
 oder an verschiedenen Orten.
 
-15
-
-814.911
 Art. 22
-
-Schutz des ökologischen Gleichgewichts
 
 Vereinfachtes Bewilligungsverfahren
 
@@ -1110,6 +1185,9 @@ Vereinfachtes Bewilligungsverfahren
 
 technisch veränderten Organismen, pathogenen Organismen oder gebietsfremden
 wirbellosen Kleintieren beantragt werden, wenn:
+
+16
+
 a.
 
 bereits ein Freisetzungsversuch mit vergleichbaren möglichen Gefährdungen
@@ -1119,8 +1197,12 @@ die gleichen Organismen betroffen sind;
 b.
 
 diese aus einer Kreuzung zweier bereits für das Inverkehrbringen zur direkten Verwendung in der Umwelt bewilligter Organismen hervorgegangen
-sind und gezeigt werden kann, dass die Summe der Eigenschaften der Kreuzung sich nicht von der Summe der Eigenschaften der bewilligten Organismen unterscheidet.
 
+Freisetzungsverordnung
+
+814.911
+
+sind und gezeigt werden kann, dass die Summe der Eigenschaften der Kreuzung sich nicht von der Summe der Eigenschaften der bewilligten Organismen unterscheidet.
 2 Für ein vereinfachtes Bewilligungsverfahren müssen mindestens die Unterlagen
 
 nach Artikel 19 Absatz 2 Buchstaben a, d, e und h beziehungsweise nach Artikel 20
@@ -1157,9 +1239,6 @@ Berichterstattung
 testens vier Monate nach Abschluss des Freisetzungsversuchs Bericht erstatten. Das
 BAFU kann die Frist auf begründeten Antrag verlängern. Der Bericht ist öffentlich
 zugänglich und umfasst insbesondere folgende Angaben:
-
-16
-
 a.
 
 tatsächlicher Ablauf des Freisetzungsversuchs;
@@ -1174,10 +1253,6 @@ c.
 
 Ergebnisse und Schlussfolgerungen der Überwachung.
 
-814.911
-
-Freisetzungsverordnung
-
 2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber stellt dem BAFU so bald
 
 als möglich die übrigen aus dem Versuch gewonnenen Ergebnisse und Erkenntnisse
@@ -1185,14 +1260,32 @@ zu. Werden diese in einem wissenschaftlichen Organ publiziert, so ist dem BAFU
 bei deren Publikation ein Belegexemplar einzureichen.
 3 Das BAFU informiert die Fachstellen (Art. 37 Abs. 1).
 
+17
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
+
 2. Abschnitt: Inverkehrbringen
-Art. 25
+Art. 2531
 
 Bewilligungspflicht
 
-Eine Bewilligung benötigt, wer gentechnisch veränderte Organismen, pathogene
-Organismen oder gebietsfremde wirbellose Kleintiere für den Umgang in der
-Umwelt erstmals oder für eine neue Verwendung in Verkehr bringen will.
+Eine Bewilligung benötigt, wer folgende Organismen für den Umgang in der
+Umwelt erstmals oder für eine neue Verwendung in Verkehr bringen will:
+a.
+
+gentechnisch veränderte Organismen;
+
+b.
+
+pathogenen Organismen;
+
+c.
+
+gebietsfremde wirbellose Kleintiere, die für den direkten Umgang in der
+Umwelt und nicht als Heimtiere bestimmt sind.
+
 Art. 26
 
 Massgebliches Bewilligungsverfahren
@@ -1205,30 +1298,43 @@ Bewilligungsbehörde
 
 massgebliches Bewilligungsverfahren
 
-Arzneimittelverordnung vom
-17. Oktober 200116
-Lebensmittel- und Gebrauchsgegenständeverordnung vom
-23. November 200517
-Freisetzungsverordnung vom
-10. September 2008
-
-e.
-
 Schweizerisches
 Heilmittelinstitut
-Lebensmittel, Zusatzstoffe und Bundesamt für
+b. Lebensmittel, Zusatzstoffe und Bundesamt für
 Verarbeitungshilfsstoffe
 Gesundheit
 (BAG)
 BAFU
-pflanzliches Vermehrungsmaterial für ausschliesslich
+c. pflanzliches Vermehrungsmaterial für ausschliesslich
 forstwirtschaftliche Verwendungen
 Bundesamt für
-pflanzliches VermehrungsLandwirtschaft
+d.34 pflanzliches VermehrungsLandwirtschaft
 material für alle übrigen Ver(BLW)
 wendungen
-Pflanzenschutzmittel
+e. Pflanzenschutzmittel
 BLW
+
+Arzneimittelverordnung vom
+17. Oktober 200132
+Lebensmittel- und Gebrauchsgegenständeverordnung vom
+23. November 200533
+Freisetzungsverordnung vom
+10. September 2008
+
+a.
+
+31
+32
+33
+34
+35
+36
+37
+38
+
+18
+
+Arzneimittel
 
 f.
 
@@ -1250,46 +1356,35 @@ für den tierärztlichen Gebrauch
 Bundesamt
 für Veterinärwesen (BVET)
 
-a.
-b.
-c.
-
-d.
-
-16
-17
-18
-19
-20
-21
-
-Arzneimittel
-
-Saatgut-Verordnung vom
-7. Dezember 199818
+VermehrungsmaterialVerordnung vom 7. Dezember
+199835
 Pflanzenschutzmittelverordnung
-vom 18. Mai 200519
+vom 18. Mai 200536
 Dünger-Verordnung vom
-10. Januar 200120
+10. Januar 200137
 Futtermittel-Verordnung vom
-26. Mai 199921
+26. Mai 199938
 Arzneimittelverordnung vom
 17. Oktober 2001
 
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 812.212.21
 SR 817.02
+Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 SR 916.151
 SR 916.161
 SR 916.171
 SR 916.307
 
-17
-
 814.911
 
-Schutz des ökologischen Gleichgewichts
+Freisetzungsverordnung
 
 Produkt
+
+i.
 
 Bewilligungsbehörde
 
@@ -1298,7 +1393,7 @@ massgebliches Bewilligungsverfahren
 BLW
 
 Pflanzenschutzverordnung vom
-28. Februar 200122
+28. Februar 200139
 
 j.
 
@@ -1318,11 +1413,9 @@ alle übrigen Produkte
 BAFU
 
 Biozidprodukteverordnung vom
-18. Mai 200523
+18. Mai 200540
 Freisetzungsverordnung vom
 10. September 2008
-
-i.
 
 Art. 27
 
@@ -1331,16 +1424,16 @@ Ausnahmen von der Bewilligungspflicht
 Keine Bewilligung ist erforderlich für das Inverkehrbringen von:
 a.
 
-pflanzlichem Vermehrungsmaterial nach Artikel 14a der Saatgut-Verordnung vom 7. Dezember 199824;
+pflanzlichem Vermehrungsmaterial nach Artikel 14a der Saatgut-Verordnung vom 7. Dezember 199841;
 
 b.
 
 Futtermitteln nach Artikel 21b der Futtermittel-Verordnung vom 26. Mai
-199925;
+199942;
 
 c.
 
-Lebensmitteln, sofern die Voraussetzungen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 200526 erfüllt
+Lebensmitteln, sofern die Voraussetzungen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 200543 erfüllt
 sind.
 
 Art. 28
@@ -1358,16 +1451,14 @@ nicht verletzt werden können.
 
 a.
 
-22
-23
-24
-25
-26
-27
+39
+40
+41
+42
+43
+44
 
-18
-
-ein technisches Dossier mit den Angaben nach den Anhängen IIIA beziehungsweise IIIB und IV der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 200127 über die absichtliche Freisetzung
+ein technisches Dossier mit den Angaben nach den Anhängen IIIA beziehungsweise IIIB und IV der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 200144 über die absichtliche Freisetzung
 genetisch veränderter Organismen in die Umwelt und zur Aufhebung der
 Richtlinie 90/220/EWG des Rates;
 
@@ -1379,9 +1470,11 @@ SR 817.02
 ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern
 bezogen werden.
 
-Freisetzungsverordnung
+19
 
 814.911
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -1440,6 +1533,8 @@ Umgang mit den Organismen die Anforderungen nach den Artikeln 12–14 nicht
 verletzt werden können.
 2 Das Gesuch muss insbesondere folgende Angaben enthalten:
 
+20
+
 a.
 
 ein technisches Dossier mit den Angaben nach Anhang 3.2;
@@ -1451,11 +1546,9 @@ betreffend Gefährdungen oder Beeinträchtigungen des Menschen oder der
 Umwelt, insbesondere solche Untersuchungen in geschlossenen Systemen
 und allenfalls im Freiland;
 
-19
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -1508,8 +1601,6 @@ und 16 nicht verletzt werden können.
 
 2 Das Gesuch muss insbesondere folgende Angaben enthalten:
 
-20
-
 a.
 
 ein technisches Dossier mit den Angaben nach Anhang 3.4;
@@ -1535,12 +1626,13 @@ einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller übe
 nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der
 Anforderungen nach den Artikeln 15 und 16 ausreichen, und der mindestens
 folgende Angaben umfasst:
+21
 
-Freisetzungsverordnung
+814.911
 
 f.
 
-814.911
+Schutz des ökologischen Gleichgewichts
 
 1.
 
@@ -1583,7 +1675,9 @@ Organismen in der Umwelt
 sind, direkt in die Umwelt ausbringt, muss dem BAFU spätestens zwei Wochen
 nach dem Ausbringen melden:
 
-28
+45
+
+22
 
 a.
 
@@ -1593,7 +1687,7 @@ b.
 
 den Erkennungsmarker des gentechnisch veränderten Organismus nach dem
 Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar
-200428 über ein System für die Entwicklung und Zuweisung spezifischer
+200445 über ein System für die Entwicklung und Zuweisung spezifischer
 Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser
 fehlt, die Identität des Organismus unter Angabe der wesentlichen Eigenschaften und Merkmale;
 
@@ -1612,11 +1706,9 @@ die Art der Verwendung und des Ausbringens der Organismen.
 ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern
 bezogen werden.
 
-21
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
 
 2 Wer gentechnisch veränderte Organismen direkt in die Umwelt ausbringt, muss
 
@@ -1675,11 +1767,11 @@ weist es diese mit Angabe der noch fehlenden Informationen zur Ergänzung oder
 
 ständig ist, und sorgt dafür, dass die nicht vertraulichen Akten während 30 Tagen
 zur Einsicht aufliegen:
-22
-
-Freisetzungsverordnung
+23
 
 814.911
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -1689,7 +1781,7 @@ b.
 
 in der Gemeinde, in welcher der Freisetzungsversuch stattfinden soll.
 
-3 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 196829 über
+3 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 196846 über
 
 das Verwaltungsverfahren Parteirechte beansprucht, muss während der Auflagefrist
 schriftlich, mit Angaben zur Parteistellung, Einsprache erheben.
@@ -1743,24 +1835,22 @@ Erteilung der Bewilligung
 
 gangenen Stellungnahmen der Parteien und der Fachstellen in der Regel innerhalb
 von drei Monaten nach der Publikation des Gesuchseingangs im Bundesblatt zuzüglich der Fristverlängerung, wenn:
-
-29
-
-SR 172.021
-
-23
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
-
 a.
+
+46
+
+24
 
 die Beurteilung des Gesuchs, insbesondere der Risikobewertung nach
 Anhang 4, ergibt, dass nach dem Stand von Wissenschaft und Erfahrung der
+SR 172.021
+
+Freisetzungsverordnung
+
+814.911
+
 Freisetzungsversuch Menschen, Tiere und Umwelt nicht gefährden kann und
 die biologische Vielfalt sowie deren nachhaltige Nutzung nicht beeinträchtigt (Art. 7 und 8, 12 und 13 bzw. 15 und 16);
-
 b.
 
 die angestrebten Erkenntnisse nicht durch weitere Versuche im geschlossenen System gewonnen werden können;
@@ -1816,13 +1906,12 @@ verlangen, dass ihm die für die Kontrollen erforderlichen Proben, Nachweismitte
 zu und macht diesen über automatisierte Informations- und Kommunikationsdienste
 öffentlich zugänglich.
 
-24
-
-Freisetzungsverordnung
-
-Art. 39
+25
 
 814.911
+Art. 39
+
+Schutz des ökologischen Gleichgewichts
 
 Vereinfachtes Bewilligungsverfahren
 
@@ -1879,6 +1968,9 @@ erforderlichen Massnahmen.
 
 Kanton, in dem der Freisetzungsversuch stattfindet, Einsitz nehmen kann. Die
 Begleitgruppe hat folgende Aufgaben:
+
+26
+
 a.
 
 Sie kontrolliert durch Stichproben die Durchführung des Freisetzungsversuchs vor Ort und überprüft dabei insbesondere die Einhaltung der mit der
@@ -1896,11 +1988,9 @@ c.
 Sie kann mit Zustimmung des BAFU die Öffentlichkeit über ihren Auftrag
 und das geplante Vorgehen orientieren.
 
-25
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -1965,16 +2055,17 @@ Absätze 3 und 4 zu.
 3 Sie stellt die Stellungnahmen der Fachstellen den Parteien zur Stellungnahme und
 
 den Fachstellen wechselseitig zur Kenntnis zu.
+4 Zeigt sich bei der Prüfung, dass die eingereichten Unterlagen zur Beurteilung des
 
-26
+Gesuchs nicht ausreichen, so verlangt die Bewilligungsbehörde von der Gesuchstel-
 
-Freisetzungsverordnung
+27
 
 814.911
 
-4 Zeigt sich bei der Prüfung, dass die eingereichten Unterlagen zur Beurteilung des
+Schutz des ökologischen Gleichgewichts
 
-Gesuchs nicht ausreichen, so verlangt die Bewilligungsbehörde von der Gesuchstellerin oder vom Gesuchsteller die zusätzlich erforderlichen Unterlagen und holt zu
+lerin oder vom Gesuchsteller die zusätzlich erforderlichen Unterlagen und holt zu
 diesen die Stellungnahmen der Parteien und der Fachstellen ein.
 Art. 44
 
@@ -2029,12 +2120,13 @@ tens zehn weitere Jahre verlängert, wenn die zuständige Behörde und die Fachs
 unter Einbezug allfälliger neuer Erkenntnisse zur Schlussfolgerung gelangen, dass
 die Anforderungen nach Absatz 1 weiterhin erfüllt sind.
 
-27
+28
 
-814.911
+Freisetzungsverordnung
+
 Art. 45
 
-Schutz des ökologischen Gleichgewichts
+814.911
 
 Neue Erkenntnisse
 
@@ -2103,13 +2195,13 @@ der betreffenden Organismen verbieten.
 
 4 Das BAFU orientiert die Kantone über die von ihm angeordneten Massnahmen.
 
-28
-
-Freisetzungsverordnung
-
-Art. 47
+29
 
 814.911
+
+Schutz des ökologischen Gleichgewichts
+
+Art. 47
 
 Nachträgliche Kontrolle (Marktüberwachung) nach anderen Erlassen
 
@@ -2117,33 +2209,33 @@ Nachträgliche Kontrolle (Marktüberwachung) nach anderen Erlassen
 
 a.
 
-bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 200030;
+bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 200047;
 
 b.
 
-bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 199231;
+bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 199248;
 
 c.
 
-bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 199232;
+bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 199249;
 
 d.
 
 bei pflanzlichem Vermehrungsmaterial für alle übrigen Verwendungen nach
-der Saatgut-Verordnung vom 7. Dezember 199833;
+der Saatgut-Verordnung vom 7. Dezember 199850;
 
 e.
 
 bei Pflanzenschutzmitteln nach der Pflanzenschutzmittelverordnung vom
-18. Mai 200534;
+18. Mai 200551;
 
 f.
 
-bei Düngern nach der Dünger-Verordnung vom 10. Januar 200135;
+bei Düngern nach der Dünger-Verordnung vom 10. Januar 200152;
 
 g.
 
-bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 199936;
+bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 199953;
 
 h.
 
@@ -2153,12 +2245,12 @@ dem Heilmittelgesetz vom 15. Dezember 2000;
 i.
 
 bei der Einfuhr von gentechnisch nicht veränderten, nicht besonders gefährlichen Schadorganismen für Kulturen der Landwirtschaft und des produzierenden Gartenbaus nach der Pflanzenschutzverordnung vom 28. Februar
-200137;
+200154;
 
 j.
 
 bei Biozidprodukten nach der Biozidprodukteverordnung vom 18. Mai
-200538.
+200555.
 
 2 Die zuständige Behörde informiert das BAFU und das BAG über die von ihr
 
@@ -2169,16 +2261,25 @@ den zuständigen Behörden zur Verfügung zu stellen.
 4 Ergibt die Kontrolle, dass Bestimmungen dieser Verordnung verletzt werden, so
 
 muss die verantwortliche Person die Kosten der Kontrolle tragen.
+Art. 48
+
+Nachträgliche Kontrolle (Marktüberwachung) nach dieser
+Verordnung
+
+1 Für die nachträgliche Kontrolle (Marktüberwachung) von in Verkehr gebrachten
+
+Organismen, die nicht nach Artikel 47 kontrolliert werden, sind die Kantone zuständig.
+47
+48
+49
+50
+51
+52
+53
+54
+55
 
 30
-31
-32
-33
-34
-35
-36
-37
-38
 
 SR 812.21
 SR 817.0
@@ -2190,19 +2291,10 @@ SR 916.307
 SR 916.20
 SR 813.12
 
-29
+Freisetzungsverordnung
 
 814.911
-Art. 48
 
-Schutz des ökologischen Gleichgewichts
-
-Nachträgliche Kontrolle (Marktüberwachung) nach dieser
-Verordnung
-
-1 Für die nachträgliche Kontrolle (Marktüberwachung) von in Verkehr gebrachten
-
-Organismen, die nicht nach Artikel 47 kontrolliert werden, sind die Kantone zuständig.
 2 Sie kontrollieren anhand von Stichproben oder auf Ersuchen des BAFU insbeson-
 
 dere, ob:
@@ -2260,14 +2352,13 @@ Art. 49
 
 die erforderlichen Massnahmen an.
 
-30
-
-Freisetzungsverordnung
+31
 
 814.911
 
-4. Abschnitt:
+Schutz des ökologischen Gleichgewichts
 
+4. Abschnitt:
 Überwachung der Umweltbelastung und Bekämpfung von Organismen
 Art. 50
 
@@ -2310,38 +2401,35 @@ Beobachtungen Dritter.
 
 len Stellen teilen dem BAFU auf Anfrage die erforderlichen Daten mit; insbesondere
 teilt das BLW die Daten aufgrund der Landwirtschaftlichen Datenverordnung vom
-7. Dezember 199839, der Direktzahlungsverordnung vom 7. Dezember 199840, der
-Öko-Qualitätsverordnung vom 4. April 200141, der Bio-Verordnung vom 22. September 199742 und der Verordnung vom 7. Dezember 199843 über die Beurteilung
+7. Dezember 199856, der Direktzahlungsverordnung vom 7. Dezember 199857, der
+Öko-Qualitätsverordnung vom 4. April 200158, der Bio-Verordnung vom 22. September 199759 und der Verordnung vom 7. Dezember 199860 über die Beurteilung
 der Nachhaltigkeit in der Landwirtschaft sowie aufgrund von Artikel 27 Absatz 3
-der Pflanzenschutzverordnung vom 28. Februar 200144 mit.
+der Pflanzenschutzverordnung vom 28. Februar 200161 mit.
+5 Ergibt die Auswertung der Daten und Beobachtungen Hinweise auf Schädigungen
 
-39
-40
-41
-42
-43
-44
+oder Beeinträchtigungen, so:
+a.
+56
+57
+58
+59
+60
+61
 
-SR 919.117.71
+32
+
+lässt das BAFU, unter Beizug anderer betroffener Bundesstellen, wissenschaftlich abklären, ob ein kausaler Zusammenhang bestehen könnte zwiSR 919.117.71
 SR 910.13
 SR 910.14
 SR 910.18
 SR 919.118
 SR 916.20
 
-31
+Freisetzungsverordnung
 
 814.911
 
-Schutz des ökologischen Gleichgewichts
-
-5 Ergibt die Auswertung der Daten und Beobachtungen Hinweise auf Schädigungen
-
-oder Beeinträchtigungen, so:
-a.
-
-lässt das BAFU, unter Beizug anderer betroffener Bundesstellen, wissenschaftlich abklären, ob ein kausaler Zusammenhang bestehen könnte zwischen diesen Beeinträchtigungen oder Schädigungen und dem Vorhandensein der überwachten Organismen nach Absatz 1;
-
+schen diesen Beeinträchtigungen oder Schädigungen und dem Vorhandensein der überwachten Organismen nach Absatz 1;
 b.
 
 informiert das BAFU die Kantone.
@@ -2390,12 +2478,6 @@ für die Abwehr und die Behebung der Schädigung und der Beeinträchtigung.
 
 gungspflichtige Freisetzungsversuche durchführen oder die nicht bewilligungspflichtige Organismen in Verkehr bringen, wenn ihnen mit hinreichender Wahrscheinlichkeit nachgewiesen werden kann, dass sie den Schaden verursacht haben.
 
-32
-
-Freisetzungsverordnung
-
-814.911
-
 5. Abschnitt: Zugänglichkeit von Informationen
 Art. 54
 
@@ -2403,7 +2485,15 @@ Art. 54
 
 1 Informationen, die beim Vollzug dieser Verordnung oder anderer Bundeserlasse
 
-über den Umgang mit gentechnisch veränderten Organismen, mit daraus gewonnenen Erzeugnissen, mit pathogenen oder gebietsfremden Organismen erhoben werden, sind öffentlich, wenn keine überwiegenden schutzwürdigen privaten oder
+über den Umgang mit gentechnisch veränderten Organismen, mit daraus gewonnenen Erzeugnissen, mit pathogenen oder gebietsfremden Organismen erhoben wer-
+
+33
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
+
+den, sind öffentlich, wenn keine überwiegenden schutzwürdigen privaten oder
 öffentlichen Interessen entgegenstehen.
 2 Das BAFU informiert über die Ergebnisse der Erhebungen (Art. 50), des Monito-
 
@@ -2469,15 +2559,15 @@ das geltend gemachte Geheimhaltungsinteresse begründen.
 3 Will eine Behörde Angaben, deren Geheimhaltung verlangt wird, nicht vertraulich
 behandeln, so prüft sie, ob das geltend gemachte Geheimhaltungsinteresse schutzwürdig ist. Weicht ihre Beurteilung vom Antrag der Auskunftgeberin oder des
 Auskunftgebers ab, so teilt sie dieser oder diesem nach vorgängiger Anhörung durch
+Verfügung mit, bezüglich welcher Angaben sie kein schutzwürdiges Interesse anerkennt.
 
-33
+34
+
+Freisetzungsverordnung
+
+Art. 56
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
-
-Verfügung mit, bezüglich welcher Angaben sie kein schutzwürdiges Interesse anerkennt.
-Art. 56
 
 Verzeichnisse
 
@@ -2505,12 +2595,12 @@ können ganz oder auszugsweise veröffentlicht werden.
 Art. 57
 1 Für Verfügungen und Dienstleistungen des BAFU werden Gebühren nach der
 
-Gebührenverordnung BAFU vom 3. Juni 200545 erhoben.
+Gebührenverordnung BAFU vom 3. Juni 200562 erhoben.
 2 Für Stellungnahmen von Bundesämtern, die im Rahmen des Erlasses von Verfü-
 
 gungen und der Erbringung von Dienstleistungen durch das BAFU diesem eine
 Stellungnahme einreichen, wird eine Gebühr nach Artikel 8 der Allgemeinen
-Gebührenverordnung vom 8. September 200446 erhoben.
+Gebührenverordnung vom 8. September 200463 erhoben.
 
 7. Abschnitt: Weitere Aufgaben des BAFU und des UVEK
 Art. 58
@@ -2525,19 +2615,18 @@ nung. Es hört vorher die betroffenen Fachstellen an.
 und Weiterbildung von Personen durchgeführt werden, die Aufgaben nach dieser
 Verordnung erfüllen.
 
-45
-46
-
-34
+62
+63
 
 SR 814.014
 SR 172.041.1
 
-Freisetzungsverordnung
-
-Art. 59
+35
 
 814.911
+Art. 59
+
+Schutz des ökologischen Gleichgewichts
 
 Änderung der Listen von Anhang 2
 
@@ -2549,7 +2638,7 @@ Art. 60
 
 Aufhebung bisherigen Rechts
 
-Die Freisetzungsverordnung vom 25. August 199947 wird aufgehoben.
+Die Freisetzungsverordnung vom 25. August 199964 wird aufgehoben.
 Art. 61
 
 Änderung bisherigen Rechts
@@ -2568,18 +2657,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
-47
+64
+
+36
 
 [AS 1999 2748, 2001 522 Anhang Ziff. 4 1191 Art. 51 Ziff. 2 3294 Ziff. II 9, 2003 4793
 Ziff. I 2, 2004 4801 Art. 14, 2005 973 Ziff. II 2603 Art. 8 Ziff. 1 2695 Ziff. II 14 3035
 Art. 69 Ziff. 2, 2006 4705 Ziff. II 81]
 
-35
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 1
 (Art. 3 Bst. d)
 
@@ -2615,9 +2703,6 @@ Material über natürliche physiologische Prozesse austauschen können.
 Organismen sowie die nachstehenden Verfahren, wenn sie nicht mit dem Einsatz
 von rekombinanten Nukleinsäuremolekülen oder von gentechnisch veränderten
 Organismen verbunden sind:
-
-36
-
 a.
 
 Mutagenese;
@@ -2645,9 +2730,11 @@ f.
 
 Veränderung des Ploidie-Niveaus, einschliesslich der Aneuploidie, und Elimination von Chromosomen.
 
+37
+
 814.911
 
-Freisetzungsverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2
 (Art. 15 Abs. 2)
@@ -2781,13 +2868,13 @@ Trachemys scripta
 elegans
 Rana catesbeiana
 
-Grenouille taureau
+38
 
-37
+Grenouille taureau
 
 814.911
 
-Schutz des ökologischen Gleichgewichts
+Freisetzungsverordnung
 
 Anhang 3
 
@@ -2862,11 +2949,11 @@ Beteiligung an Umweltprozessen.
 276
 277
 
-38
-
-Freisetzungsverordnung
+39
 
 814.911
+
+Schutz des ökologischen Gleichgewichts
 
 3
 
@@ -2949,11 +3036,11 @@ andere möglicherweise bedeutsame Einwirkungen.
 528
 529
 
-39
+40
+
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
 
 6
 
@@ -2993,11 +3080,12 @@ biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 633
 634
 
-40
-
-Freisetzungsverordnung
+41
 
 814.911
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 3.2
 (Art. 29)
 
@@ -3085,9 +3173,9 @@ Gesundheit (z.B. allergene, pathogene oder toxische Wirkung, Hautreizung);
 Einwirkungen auf die Umwelt und die biologische Vielfalt:
 Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens;
 
-41
+42
 
-814.911
+Freisetzungsverordnung
 
 322
 323
@@ -3098,7 +3186,7 @@ Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens;
 328
 329
 
-Schutz des ökologischen Gleichgewichts
+814.911
 
 Potenzial zur Festsetzung und Ausbreitung über den Verwendungsort
 hinaus;
@@ -3129,8 +3217,6 @@ Methoden und Verfahren zur Vermeidung und Minimierung der Ausbreitung der Organi
 433
 434
 
-42
-
 Abfallentsorgung:
 Art und Menge der beim direkten Umgang in der Umwelt erzeugten Abfälle;
 mögliche Gefahren;
@@ -3146,9 +3232,11 @@ sind;
 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der
 biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
+43
+
 814.911
 
-Freisetzungsverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 3.3
 (Art. 21)
@@ -3227,11 +3315,11 @@ Pflanzenschutzmittel usw.);
 285
 286
 
-43
+44
+
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
 
 287
 288
@@ -3320,9 +3408,9 @@ andere möglicherweise bedeutsame Einwirkungen.
 528
 529
 
-44
+45
 
-Freisetzungsverordnung
+814.911
 
 6
 
@@ -3344,7 +3432,9 @@ Vorsorgemassnahmen:
 633
 634
 
-814.911
+46
+
+Schutz des ökologischen Gleichgewichts
 
 Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Versuchsgeländes;
 Methoden und Verfahren zum Schutz des Geländes vor dem Betreten durch
@@ -3364,12 +3454,9 @@ usw., die von der Ausbreitung der Organismen betroffen sind;
 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der
 biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
-45
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 3.4
 (Art. 30)
 
@@ -3447,16 +3534,16 @@ Pathogene, Kommensalen) und Methoden, diese zu eliminieren;
 284
 285
 
-46
+47
 
-Freisetzungsverordnung
+814.911
 
 286
 287
 288
 289
 
-814.911
+Schutz des ökologischen Gleichgewichts
 
 besondere Resistenzen bzw. Empfindlichkeiten (Kälte, Trockenheit,
 Pflanzenschutzmittel usw.);
@@ -3518,6 +3605,8 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organ
 431
 432
 
+48
+
 Abfallentsorgung:
 Art und Menge der beim direkten Umgang in der Umwelt
 erzeugten Abfälle;
@@ -3529,16 +3618,12 @@ Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer
 unerwarteten Ausbreitung;
 Methoden zur Dekontaminierung betroffener Lebensräume;
 
-47
-
-814.911
+Freisetzungsverordnung
 
 433
 434
 
-48
-
-Schutz des ökologischen Gleichgewichts
+814.911
 
 Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden
 usw., die von der unerwünschten Ausbreitung der Organismen betroffen
@@ -3546,9 +3631,11 @@ sind;
 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der
 biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
+49
+
 814.911
 
-Freisetzungsverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 4
 (Art. 19–21 und 28–30)
@@ -3619,11 +3706,11 @@ Risikoermittlung
 
 unter Ziffer 1 Absatz 1 genannten Schutzziele und der Wahrscheinlichkeit, mit der
 die Schädigungen eintreten.
-49
+50
+
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
 
 2 Zum Schutz von Mensch, Tier und Umwelt sowie der biologischen Vielfalt und
 
@@ -3668,9 +3755,6 @@ für Bekämpfungsstrategien und die ökologischen Auswirkungen der alternativen 
 
 von Erzeugnissen ohne gentechnisch veränderte Organismen mindestens folgende
 Schadensszenarien zu prüfen:
-
-50
-
 a.
 
 Verunreinigung von Produktionsflächen durch vertikalen Gentransfer: der
@@ -3684,9 +3768,11 @@ Verunreinigungen von Erzeugnissen ohne gentechnisch veränderte Organismen durch
 Genossenschaften geliehene Maschinen) sowie Reinigungsverfahren sind
 anzugeben;
 
-Freisetzungsverordnung
+51
 
 814.911
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -3736,6 +3822,8 @@ und Wahrscheinlichkeit möglicher Schäden und unter Berücksichtigung der gepla
 Ziffer 1 Absatz 1 genannten Schutzziele tragbar ist.
 3 Bei der Bewertung der Tragbarkeit sind zu berücksichtigen:
 
+52
+
 a.
 
 das Vorsorgeprinzip nach Artikel 2 GTG bzw. Artikel 1 Absatz 2 USG;
@@ -3756,263 +3844,23 @@ e.
 
 dass die Wahrscheinlichkeit eines möglichen Schadenseintritts umso geringer sein muss, je grösser das Ausmass eines möglichen Schadens ist.
 
-51
+Freisetzungsverordnung
 
 814.911
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 5
 (Art. 61)
 
 Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Arzneimittelverordnung vom 17. Oktober 200148
-Art. 4 Abs. 1
-…
-Art. 7 Abs. 1
-…
-Art. 44a
-…
-
-2. Medizinprodukteverordnung vom 17. Oktober 200149
-Art. 4 Abs. 4
-…
-
-3. Biozidprodukteverordnung vom 18. Mai 200550
-Art. 3 Abs. 2
-…
-Art. 13a
-…
-Art. 14 Abs. 4
-…
-48
-49
-50
-
-52
-
-SR 812.212.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 812.213. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 813.12. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Freisetzungsverordnung
-
-814.911
-
-Art. 16 Abs. 5
-…
-Art. 39 Abs. 3
-…
-Art. 47
-…
-
-4. Gebührenverordnung BAFU vom 3. Juni 200551
-Anhang Ziff. 1 8. Lemma (Freisetzungsverordnung) und 3
-…
-
-5. Verordnung vom 27. Juni 199052 über die Bezeichnung der im
-Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes
-beschwerdeberechtigten Organisationen
-Ingress
-…
-Art. 1
-…
-Art. 3 Abs. 1
-…
-Anhang: Titel, Tabellenkopfzeile, Tabelle Ziff. 31 und Tabellenfusszeile
-…
-
-51
-52
-
-SR 814.014. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 814.076. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-53
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
-
-6. Einschliessungsverordnung vom 25. August 199953
-Art. 2 Abs. 2
-…
-Art. 5 Abs. 1
-…
-Anhang 2.3 Ziff. 1 Abs. 3 Bst. c
-…
-
-7. Cartagena-Verordnung vom 3. November 200454
-Art. 2 Bst. a und b
-…
-Art. 5 Abs. 1
-…
-Art. 8 Bst. b
-…
-
-8. Lebensmittel- und Gebrauchsgegenständeverordnung
-vom 23. November 200555
-Art. 22 Abs. 2 Bst. c, 3 und 4
-…
-
-53
-54
-55
-
-54
-
-SR 814.912. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 814.912.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 817.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Freisetzungsverordnung
-
-814.911
-
-9. Verordnung vom 25. August 199956 über den Schutz der
-Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch
-Mikroorganismen
-Art. 6 Abs. 6
-…
-
-10. Saatgut-Verordnung vom 7. Dezember 199857
-Art. 9b Abs. 2 und 3
-…
-Art. 14a Abs. 3 Einleitungssatz und Bst. a
-…
-
-11. Pflanzenschutzmittelverordnung vom 18. Mai 200558
-Art. 4 Abs. 3
-…
-Art. 10 Abs. 1 Bst. bbis
-…
-Art. 11 Abs. 7
-…
-Art. 12 Abs. 5
-…
-Art. 35 Abs. 5
-…
-Art. 43 Abs. 2
-…
-56
-57
-58
-
-SR 832.321. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 916.151. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 916.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-55
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 2 Teil B Einleitung Abs. 5
-…
-
-12. Dünger-Verordnung vom 10. Januar 200159
-Art. 11 Abs. 3
-…
-Art. 12 Abs. 2
-…
-Art. 16 Abs. 3
-…
-Art. 18 Abs. 3
-…
-Art. 25 Abs. 2
-…
-Art. 30 Abs. 2
-…
-
-13. Pflanzenschutzverordnung vom 28. Februar 200160
-Art. 6 Abs. 3
-…
-Art. 7 Abs. 2 und 3
-…
-Art. 18 Abs. 3
-…
-
-59
-60
-
-56
-
-SR 916.171. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 916.20. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Freisetzungsverordnung
-
-814.911
-
-14. Futtermittel-Verordnung vom 26. Mai 199961
-Ersatz eines Ausdrucks
-In den Artikeln 6 Absatz 2 Buchstabe b, 7a Absatz 2 Buchstabe b, 8 Absatz 1bis
-Buchstabe b und 17 Absatz 3 wird der Ausdruck «Freisetzungsverordnung vom
-25. August 1999» ersetzt durch «...».
-Art. 18 Abs. 2
-…
-
-15. Tierseuchenverordnung vom 27. Juni 199562
-Art. 49 Abs. 3
-…
-
-16. Waldverordnung vom 30. November 199263
-Art. 22 Abs. 2bis
-…
-
-17. Jagdverordnung vom 29. Februar 198864
-Ersatz eines Ausdrucks
-In den Artikeln 4 Absätze 1, 2 und 3, 8 Absatz 4, 10 Absätze 5 und 6, 11 Absätze 2
-und 3, 13 Absätze 2 und 3, 15a, 16 Absätze 1 und 2, 17 sowie 18 Sachüberschrift
-und Absatz 1 wird der Ausdruck «Bundesamt» ersetzt durch «...».
-Ingress
-…
-Art. 3 Abs. 3
-…
-
-61
-62
-63
-64
-
-SR 916.307. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 916.401. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 921.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 922.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-57
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
-
-Art. 8 Abs. 1, 1bis und 2
-…
-
-18. Verordnung vom 24. November 199365 zum Bundesgesetz
-über die Fischerei
-Ingress
-…
-Art. 9 Abs. 1
-…
-Gliederungstitel vor Art. 9a
-…
-Art. 9a
-…
-Art. 10 Abs. 3
-…
-Art. 18 Abs. 2
-Aufgehoben
-Anhang 3 Artikelverweis
-…
-Anhang 4
-Aufgehoben
+…65
 
 65
 
-58
+Die Änderungen können unter AS 2008 4377 konsultiert werden.
 
-SR 923.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+53
+
+814.911
+
+54
+
+Schutz des ökologischen Gleichgewichts
