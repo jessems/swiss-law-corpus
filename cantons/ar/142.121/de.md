@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/676/show_as_json"
+version: "2012-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsverordnung, OrV)
 
-vom 31.05.2005 (Stand 01.01.2012)
+vom 31.05.2005 (Stand 01.06.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -628,7 +628,7 @@ verordnet:
 
 - a) \* Das Departement Inneres und Kultur ist wie folgt gegliedert:
   -  Departementssekretariat: Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsicht
-  -  Amt für Gesellschaft: Fachstelle Bürgerrecht und Zivilstand; Fachstelle Asyl und Integration; Fachstelle Familien und Gleichstellung
+  -  Amt für Gesellschaft
   -  Amt für Kultur: Kantonsbibliothek; Fachstelle Denkmalpflege; Fachstelle Kulturförderung
   -  Fachstelle für Sozialhilfe und Sozialarbeit
 - b) Dem Departement Inneres und Kultur sind zugeordnet:
@@ -739,6 +739,7 @@ Lf. Nr. / Abl. 904
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 8, a) | geändert | 1181 / 2010, S. 1507 |
 | 03.05.2011 | 01.09.2011 | Art. 42 Abs. 3, d) | geändert | 1194 / 2011, S. 989 |
 | 13.12.2011 | 01.01.2012 | Art. 42 Abs. 4, d) | geändert | 1200 / 2011, S. 1452 |
+| 24.01.2012 | 01.06.2012 | Art. 44 Abs. 8, a), 2. | geändert | 1204 / 2012, S. 172 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -789,6 +790,7 @@ Lf. Nr. / Abl. 904
 | Art. 44 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 44 Abs. 8 | 31.08.2010 | 01.01.2011 | geändert | 1171 / 2010, S. 1060 |
 | Art. 44 Abs. 8, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 8, a), 2. | 24.01.2012 | 01.06.2012 | geändert | 1204 / 2012, S. 172 |
 | Titel 4a. | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
 | Art. 45a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
 | Art. 45b | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
