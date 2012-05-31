@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/71178/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/71179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Abs. 1 des Dekrets.
 Amtsblatt 1996, S. 939.
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 1
 
@@ -54,9 +54,6 @@ AHV-Ausgleichskasse
 
 Aufgaben der
 Gemeinden
-
-Ausstand von
-Leistungserbringern
 
 2
 
@@ -73,8 +70,16 @@ e) der Abschluss von Vereinbarungen mit privaten Institutionen
 der Sozialhilfe betreffend Beitragszahlungen gemäss § 19 Abs.
 1 des Dekrets;
 f) die Abrechnung mit dem Kanton über die ausbezahlten Beiträge;
-g) der Entscheid über Gesuche um Befreiung von der Versicherungspflicht.
-2 Die Buchhaltung und Geschäftsführung der AHV-Ausgleichskasse betreffend die Durchführung der Prämienverbilligung wird
+g) der Entscheid über Gesuche um Befreiung von der Versicherungspflicht;
+h) die Vergütung des bundesrechtlich festgelegten Anteils der offenen Forderungen an die Versicherer und die Entgegennahme der Rückzahlungen gemäss Art. 64a Abs. 4 und 5
+34)
+KVG;
+i) das Führen der elektronischen Liste gemäss § 26d des Dek34)
+rets;
+j) die Information der Gemeinden über säumige Prämienzahle34)
+rinnen und -zahler.
+2
+Die Buchhaltung und Geschäftsführung der AHV-Ausgleichskasse betreffend die Durchführung der Prämienverbilligung wird
 jährlich von einer unabhängigen Revisionsstelle geprüft, die auch
 für die Revision der AHV-Ausgleichskasse zuständig ist. Diese
 stellt den Bericht dem Departement des Innern zu.
@@ -91,25 +96,30 @@ d) die Mitwirkung bei der Überprüfung unvollständiger Anträge auf
 22)
 Prämienverbilligung;
 e) die Mitwirkung bei der Information der Bezugsberechtigten und
-der Bevölkerung.
-33)
-f) …
-33)
-g) …
-2 Die Gemeinde meldet der AHV-Ausgleichskasse die Stellen, denen die Aufgaben gemäss Abs. 1 übertragen werden.
-§ 4
-Leistungserbringer, welche im Sinne von Art. 44 Abs. 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994
-3)
-(KVG) in den Ausstand treten wollen, haben dem Departement
-des Innern zeitgerecht Meldung zu erstatten.
+der Bevölkerung;
+f) die Beratung und Unterstützung der Personen, die ihrer Prämienzahlungspflicht nicht nachkommen können gemäss § 26b
+35)
+Abs. 3 des Dekrets;
 
 Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-II.
-
 832.111
+
+g) die Information der AHV-Ausgleichskasse über Personen, die
+wirtschaftliche Sozialhilfe beziehen gemäss § 26b Abs. 3 des
+35)
+Dekrets.
+2 Die Gemeinde meldet der AHV-Ausgleichskasse die Stellen, denen die Aufgaben gemäss Abs. 1 übertragen werden.
+§ 4
+Leistungserbringer, welche im Sinne von Art. 44 Abs. 2 des Bun- Ausstand von
+desgesetzes über die Krankenversicherung vom 18. März 1994 Leistungserbringern
+3)
+(KVG) in den Ausstand treten wollen, haben dem Departement
+des Innern zeitgerecht Meldung zu erstatten.
+
+II.
 
 Versicherungspflicht
 
@@ -131,31 +141,38 @@ schweizerischen Versicherungspflicht unterstellt sind.
 AHV-Ausgleichskasse zuständig. Ergibt sich die Versicherungspflicht aus dem Bezug einer schweizerischen Rente, so ist die
 16)
 Gemeinsame Einrichtung zuständig.
-5 Die Information dieser Personen und ihrer nichterwerbstätigen
+5
+Die Information dieser Personen und ihrer nichterwerbstätigen
 Familienangehörigen über die Versicherungspflicht erfolgt durch
 die AHV-Ausgleichskasse (Grenzgängerinnen und Grenzgänger),
-die Arbeitslosenkassen (Bezügerinnen und Bezüger von Arbeitslosenentschädigung), die Gemeinden (nichterwerbstätige Familienangehörige von Kurz- und Jahresaufenthaltern sowie Niedergelassenen) oder die rentenauszahlenden Sozialversicherer (Rentnerinnen und Rentner). Das Migrationsamt und Passbüro, die Arbeitslosenkassen, die Gemeinden und die rentenauszahlenden Sozialversicherer melden der AHV-Ausgleichskasse die zur Überprüfung
-31)
-der Versicherungspflicht erforderlichen Daten.
-17)
-
-§ 6
-1 Personen, welche innert 30 Tagen nach Versand der Mahnung Zuweisung zu
-gemäss § 5 Abs. 2 die einverlangten Unterlagen nicht beibringen, einem
-Versicherer
-werden umgehend einem Versicherer zugewiesen.
-2 In besonderen Fällen, insbesondere wenn offensichtlich kein genügender Versicherungsschutz vorhanden ist und keine Anstrengungen der Betroffenen zur Beseitigung des Mangels erkennbar
-sind, kann eine vorzeitige Zuweisung zu einem Versicherer vorgenommen werden.
+die Arbeitslosenkassen (Bezügerinnen und Bezüger von Arbeitslosenentschädigung), die Gemeinden (nichterwerbstätige Familienangehörige von Kurz- und Jahresaufenthaltern sowie Niedergelassenen) oder die rentenauszahlenden Sozialversicherer (Rentnerinnen und Rentner). Das Migrationsamt und Passbüro, die Arbeitslosenkassen, die Gemeinden und die rentenauszahlenden Sozial-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
+
+versicherer melden der AHV-Ausgleichskasse die zur Überprüfung
+31)
+der Versicherungspflicht erforderlichen Daten.
+17)
+
+Zuweisung zu
+einem
+Versicherer
+
+§ 6
+1
+Personen, welche innert 30 Tagen nach Versand der Mahnung
+gemäss § 5 Abs. 2 die einverlangten Unterlagen nicht beibringen,
+werden umgehend einem Versicherer zugewiesen.
+2 In besonderen Fällen, insbesondere wenn offensichtlich kein genügender Versicherungsschutz vorhanden ist und keine Anstrengungen der Betroffenen zur Beseitigung des Mangels erkennbar
+sind, kann eine vorzeitige Zuweisung zu einem Versicherer vorgenommen werden.
 17)
 
 Befreiung von
@@ -166,8 +183,6 @@ Gesuche
 
 Meldepflicht,
 Überprüfung
-
-Rechtsmittel
 
 4
 
@@ -193,21 +208,23 @@ verpflichtet, wenn kein gleichwertiger Versicherungsschutz bei einem ausländisc
 Voraussetzungen für die Befreiung von der Versicherungspflicht
 17)
 dahinfallen.
+Schaffhauser Rechtsbuch 1997
+
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
+
+832.111
+
 2
 Die AHV-Ausgleichskasse ist befugt, die weitere Erfüllung der
 gesetzlichen Voraussetzungen für die Befreiung von der Versicherungspflicht periodisch zu überprüfen. Die betroffenen Personen
 sind verpflichtet, die benötigten Unterlagen beizubringen. Sind die
 Voraussetzungen nicht mehr gegeben, wird die Befreiung von der
 Versicherungspflicht widerrufen.
+
 § 10
-Bei Entscheiden der AHV-Ausgleichskasse bezüglich der Befreiung von der Versicherungspflicht gelten die Rechtsmittel gemäss
+Bei Entscheiden der AHV-Ausgleichskasse bezüglich der Befrei- Rechtsmittel
+ung von der Versicherungspflicht gelten die Rechtsmittel gemäss
 § 24 des Dekretes sinngemäss.
-
-Schaffhauser Rechtsbuch 1997
-
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
-832.111
 
 III. Prämienverbilligung
 22)
@@ -227,43 +244,44 @@ der Anträge durch die Organe der Sozialhilfe schriftlich zu informieren.
 22)
 
 § 13
-1 Massgebend sind die definitiven Steuerwerte gemäss § 12 Abs. 1 Anrechenbares
+1
+Massgebend sind die definitiven Steuerwerte gemäss § 12 Abs. 1 Anrechenbares
 des Dekretes für das zweite oder – bei deren Fehlen – das dritte Einkommen
 dem Zahlungsjahr vorangehende Jahr. Liegen diese Daten zum
 Zeitpunkt der Antragserstellung nicht vor, so sind die letzten verfügbaren provisorischen Daten massgebend.
-2
-Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten ausbezahlt wurden oder deren Antrag aufgrund provisorischer
+2 Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten ausbezahlt wurden oder deren Antrag aufgrund provisorischer
 Steuerdaten abgewiesen wurde, wird von Amtes wegen eine Neuberechnung vorgenommen und eine Rückforderung bzw. Nachzahlung veranlasst, wenn sich das anrechenbare Einkommen gemäss definitiver Veranlagung für das massgebliche Basisjahr gegenüber dem angerechneten provisorischen Wert um mehr als 25
 Prozent, mindestens aber 5'000 Franken, erhöht bzw. reduziert.
-§ 14
-1 Personen, die für die im Regelfall massgebliche Steuerperiode Ausschlussdrei Monate nach Ablauf der ordentlichen Frist ohne bewilligte gründe
-Fristverlängerung keine Steuererklärung eingereicht haben, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
-2
-Liegt die letzte definitive Steuerveranlagung mehr als drei Jahre
-zurück, kann das Verfahren sistiert werden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 5
 
 832.111
 
+Ausschlussgründe
+
 Antragsverfahren
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-§ 15
-Personen, die Anspruch auf Prämienverbilligung erheben, reichen den Antrag mit den notwendigen Angaben fristgerecht bei der
-22)
-AHV-Ausgleichskasse ein.
-2
-Beim Vorliegen wichtiger Gründe kann die ordentliche Frist durch
-die AHV-Ausgleichskasse erstreckt werden.
-3 ... 19)
+§ 14
+Personen, die für die im Regelfall massgebliche Steuerperiode
+drei Monate nach Ablauf der ordentlichen Frist ohne bewilligte
+Fristverlängerung keine Steuererklärung eingereicht haben, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
+2 Liegt die letzte definitive Steuerveranlagung mehr als drei Jahre
+zurück, kann das Verfahren sistiert werden.
 1
 
+§ 15
+1 Personen, die Anspruch auf Prämienverbilligung erheben, reichen den Antrag mit den notwendigen Angaben fristgerecht bei der
+22)
+AHV-Ausgleichskasse ein.
+2 Beim Vorliegen wichtiger Gründe kann die ordentliche Frist durch
+die AHV-Ausgleichskasse erstreckt werden.
+3 ... 19)
 22)
 
 Prüfung der
@@ -292,21 +310,22 @@ Gesamtanspruch, können die Beiträge auf Gesuch der anspruchsberechtigten Perso
 1 Bei Personen, welche durch die Sozialhilfe gemäss § 19 des
 Dekrets unterstützt werden, werden maximal 90 Prozent der anre32)
 chenbaren Prämien erstattet.
-2 Zur Gewährleistung der zweckmässigen Verwendung der Beiträge kann die unterstützende Stelle bei der AHV-Ausgleichskasse
-eine Drittauszahlung verlangen. Liegt keine schriftliche Zustimmung der anspruchsberechtigten Person vor, kann eine Drittauszahlung nur erfolgen, wenn die unterstützende Stelle nachweist,
-dass sie die Prämien direkt bezahlt hat.
-3 Werden für das gleiche Jahr Ansprüche in ordentlichen Verfahren
-sowie im Sinne von § 19 des Dekrets geltend gemacht, so geht
-das Verfahren gemäss § 19 vor. Die Ansprüche werden gegensei8)
-tig verrechnet. ...
-
-Schaffhauser Rechtsbuch 1997
+2
+Zur Gewährleistung der zweckmässigen Verwendung der Beiträge kann die unterstützende Stelle bei der AHV-Ausgleichskasse
+eine Drittauszahlung verlangen. Liegt keine schriftliche Zustimmung der anspruchsberechtigten Person vor, kann eine DrittausSchaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-§ 19
-
 832.111
+
+zahlung nur erfolgen, wenn die unterstützende Stelle nachweist,
+dass sie die Prämien direkt bezahlt hat.
+3
+Werden für das gleiche Jahr Ansprüche in ordentlichen Verfahren
+sowie im Sinne von § 19 des Dekrets geltend gemacht, so geht
+das Verfahren gemäss § 19 vor. Die Ansprüche werden gegensei8)
+tig verrechnet. ...
+§ 19
 
 bis 33)
 
@@ -327,22 +346,20 @@ des steuerpflichtigen Vermögens berechnet.
 2 In der Regel ist das Einkommen massgebend, welches im zweiten dem Zahlungsjahr vorangehenden Jahr erzielt wurde. In besonderen Fällen kann auf das Einkommen des Vorjahres oder das
 zu erwartende Einkommen des laufenden Jahres abgestellt wer29)
 den.
-3 Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
+3
+Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
 7)
 (Saisonniers), werden die Beiträge anteilsmässig ausbezahlt.
 bis 16)
 
 § 21
-1 Anspruchsberechtigte Personen, die in einem Mitgliedstaat der EG-Bewohner,
+1
+Anspruchsberechtigte Personen, die in einem Mitgliedstaat der EG-Bewohner,
 Europäischen Gemeinschaft wohnen, haben zusammen mit ihren Beitragsberechtigung
 anspruchsberechtigten Familienangehörigen einen gemeinschaftlichen Anspruch.
-2 Für die Berechnung des anrechenbaren Einkommens sind 75
-Prozent des in die Kaufkraft des Wohnlandes umgerechneten
-quellensteuerpflichtigen Einkommen zuzüglich 10 Prozent des
-steuerpflichtigen Vermögens dieser Personen massgebend. Beantragt eine Person Prämienverbilligung auch für Familienangehörige, so werden auch Einkommen und Vermögen der Familie einbezogen.
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 7
 
@@ -350,11 +367,14 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-3
-Massgebend sind die vom Bund festgelegten Richtprämien des
+2
+Für die Berechnung des anrechenbaren Einkommens sind 75
+Prozent des in die Kaufkraft des Wohnlandes umgerechneten
+quellensteuerpflichtigen Einkommen zuzüglich 10 Prozent des
+steuerpflichtigen Vermögens dieser Personen massgebend. Beantragt eine Person Prämienverbilligung auch für Familienangehörige, so werden auch Einkommen und Vermögen der Familie einbezogen.
+3 Massgebend sind die vom Bund festgelegten Richtprämien des
 jeweiligen Mitgliedstaates.
-4
-§ 21 Abs. 2 und 3 gelten sinngemäss.
+4 § 21 Abs. 2 und 3 gelten sinngemäss.
 5 Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der
 20)
 Prämienverbilligung orientiert.
@@ -367,10 +387,12 @@ Verfahren
 ziehen.
 2 Die eingegangenen Gesuche werden durch die AHV-Ausgleichs29)
 kasse geprüft.
-3 Die Anträge werden durch die kantonale Steuerverwaltung um die
+3
+Die Anträge werden durch die kantonale Steuerverwaltung um die
 massgeblichen Einkommenswerte ergänzt und anschliessend an
 die AHV-Ausgleichskasse weitergeleitet.
-4 Die AHV-Ausgleichskasse sorgt in Zusammenarbeit mit der kantonalen Steuerverwaltung für die Information der Betroffenen.
+4
+Die AHV-Ausgleichskasse sorgt in Zusammenarbeit mit der kantonalen Steuerverwaltung für die Information der Betroffenen.
 5)
 
 Asylsuchende,
@@ -378,6 +400,8 @@ vorläufig
 Aufgenommene
 
 Anhang
+
+8
 
 § 23
 Das kantonale Sozialamt unterstützt die AHV-Ausgleichskasse mit
@@ -388,15 +412,115 @@ Bund gewährleistet wird (§ 9 Abs. 4 des Dekretes).
 Der massgebliche Anteil der anrechenbaren Prämien am anrechenbaren Einkommen gemäss § 10 des Dekrets, die Richtprämien gemäss § 11 des Dekrets und andere jährlich zu überprüfende Bestimmungen werden im Rahmen eines Anhanges zu dieser
 Verordnung geregelt.
 
-IV. Übergangs- und Schlussbestimmungen
-Versicherungspflicht
+Schaffhauser Rechtsbuch 1997
 
-8
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-§ 25
-1 Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versicherungsschutz sämtlicher Gemeindeeinwohnerinnen und -einwohner.
-2 Versicherungspflichtige Personen, bei denen das Bestehen eines
-genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die
+832.111
+
+IV. Zahlungsverzug der Versicherten 34)
+34)
+
+§ 24a
+Die Sozialhilfebehörde meldet der AHV-Ausgleichskasse innert Meldefrist der
+zwei Monaten nach Eingang der Meldung nach § 26b Abs. 2 des Sozialhilfebehörde
+Dekrets die Personen, die wirtschaftliche Sozialhilfe beziehen.
+34)
+
+§ 24b
+Der Leistungserbringer entscheidet, was als Notfallbehandlung im Notfallbehandlungen
+Sinne von Art. 64a Abs. 7 KVG gilt.
+34)
+
+§ 24c
+Die von den Versicherern gemeldeten Personen gemäss Art. 64a Meldung
+Abs. 3 KVG werden auf der Liste gemäss § 26d Abs. 1 des Dek- säumiger
+Prämienrets geführt.
+zahlerinnen und
+–zahler
+34)
+
+§ 24d
+1 Die Liste gemäss § 26d des Dekretes enthält die folgenden An- Liste säumiger
+Prämiengaben:
+zahlerinnen und
+a) den Namen, den Vornamen und das Geburtsdatum der versi- –zahler
+cherten Person;
+b) die AHV-Versichertennummer;
+c) die Adresse der versicherten Person;
+d) den Namen und die Adresse des Versicherers;
+e) das Datum der Aufnahme in die Liste und das Datum des Beginns des Leistungsaufschubs.
+2 Die AHV-Ausgleichskasse erfasst die versicherten Personen auf
+der Liste und erstattet darüber den Versicherern Meldung. Die versicherte Person und die Sozialhilfebehörde der Wohnsitzgemeinde
+erhalten eine Kopie der Mitteilung.
+3 Die Versicherer melden der AHV-Ausgleichskasse den Leistungsaufschub und dessen Aufhebung nach Begleichung der ausstehenden Forderungen.
+4
+Die Sozialhilfebehörde meldet der AHV-Ausgleichskasse auf der
+Liste erfasste Personen, die wirtschaftliche Sozialhilfe beziehen.
+5 Sind die ausstehenden Forderungen beglichen oder bezieht die
+versicherte Person Sozialhilfe, Ergänzungsleistungen oder Erwerbsersatzleistungen für Alleinerziehende, wird die versicherte
+Person von der AHV-Ausgleichskasse umgehend von der Liste gelöscht.
+6
+Die AHV-Ausgleichskasse informiert die versicherte Person, die
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+9
+
+832.111
+
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
+
+Versicherer und die Sozialhilfebehörde über die Löschung der versicherten Person von der Liste.
+34)
+
+Zugriffsberechtigung
+auf die Liste
+
+§ 24e
+1
+Zum Zugriff auf die Liste berechtigt sind:
+a) Leistungserbringer mit einer KVG-Zulassung;
+b) die für die Sozialhilfe zuständigen Stellen der Schaffhauser
+Gemeinden.
+2 Die Zugriffsberechtigten sind betreffend die aus der Liste bezogenen Daten verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses und der Vorschriften des Datenschutzgesetzes. Bei Missbrauch kann die AHV-Ausgleichskasse
+die Zugriffsberechtigung sperren. Vorbehalten bleibt die strafrecht2)
+liche Verfolgung nach Art. 320 StGB .
+34)
+
+Abfrage
+
+§ 24f
+1 Die Abfrage, ob eine bestimmte Person auf der Liste verzeichnet
+ist, kann schriftlich oder online erfolgen.
+2
+Für die Einsichtnahme haben die Zugriffsberechtigten sich als
+solche auszuweisen. Die zugriffsberechtigten Personen haben zu
+diesem Zweck ihren Namen, Vornamen, ihr Amt oder ihre Firma
+und ihre Adresse anzugeben.
+3 Um Einsicht zu erhalten, haben die Zugriffsberechtigten vorgängig Name, Vorname und Geburtsdatum der versicherten Person
+korrekt anzugeben.
+4 Sämtliche Einsichtnahmen werden von der AHV-Ausgleichskasse
+protokolliert.
+34)
+
+Einem
+Verlustschein
+gleichzusetzende
+Rechtstitel
+
+10
+
+§ 24g
+Als Rechtstitel, die das Fehlen von finanziellen Mitteln der versicherten Person belegen, gelten:
+a) die Verfügung über die Ausrichtung von Ergänzungsleistungen
+gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung;
+b) die Verfügung über die Ausrichtung von Erwerbsersatzleistungen für Alleinerziehende gemäss kantonalem Familien- und
+Sozialzulagengesetz;
+c) die Verfügung oder die Mitteilung über die Zusprechung von
+Sozialhilfeleistungen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -404,9 +528,25 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 832.111
 
+34)
+
+§ 24h
+Als Revisionsstelle gilt die Revisionsstelle des Versicherers nach Revisionsstelle
+gemäss Art. 64a
+Art. 86 KVV.
+Abs. 3 KVG
+
+V. Übergangs- und Schlussbestimmungen
+
+35)
+
+§ 25
+1 Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versi- Versicherungscherungsschutz sämtlicher Gemeindeeinwohnerinnen und -ein- pflicht
+wohner.
+2 Versicherungspflichtige Personen, bei denen das Bestehen eines
+genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die
 Gemeinden vor Ablauf des 3. Quartals schriftlich aufzufordern, einen Versicherungsnachweis beizubringen bzw. ein Gesuch um Befreiung von der Versicherungspflicht einzureichen.
-3
-Die Gemeinden sorgen dafür, dass sämtliche Personen, welche
+3 Die Gemeinden sorgen dafür, dass sämtliche Personen, welche
 bis dahin keinen genügenden Versicherungsnachweis beigebracht
 haben bzw. nicht von der Versicherungspflicht befreit wurden, bis
 spätestens 1. Januar 1997 einem Versicherer zugewiesen sind.
@@ -418,13 +558,15 @@ aufgehoben.
 § 27
 1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Inkrafttreten
 Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+12)
+2
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
-9
+11
 
 832.111
 
@@ -489,7 +631,7 @@ a) Alleinstehende Jahrgang 1986 und älter
 Fr. 23’430.—
 1
 
-10
+12
 
 Schaffhauser Rechtsbuch 1997
 
@@ -547,9 +689,9 @@ den 1. Januar 1997 (Amtsblatt 1997, S. 137).
 1. Juni 2002 (Amtsblatt 2002, S. 893).
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
-11
+13
 
 832.111
 
@@ -577,7 +719,11 @@ getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 am 1. Januar 2012 (Amtsblatt 2011, S. 1736).
 33) Aufgehoben durch RRB vom 13. Dezember 2011, in Kraft getreten
 am 1. Januar 2012 (Amtsblatt 2011, S. 1736).
+34) Eingefügt durch RRB vom 22. Mai 2012, in Kraft getreten am 1. Juni
+2012 (Amtsblatt 2012, S. 745).
+35) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
+Juni 2012 (Amtsblatt 2012, S. 745).
 
-12
+14
 
 Schaffhauser Rechtsbuch 1997
