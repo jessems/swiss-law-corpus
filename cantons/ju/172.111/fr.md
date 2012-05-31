@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/48741/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/48742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -1574,8 +1574,8 @@ t) toute autre attribution découlant de concordats ou autres conventions,
 ainsi que de la législation.
 Commission
 
-Art. 109 La commission d'estimation des lettres de rentes et des immeubles
-est adjointe au Service juridique.
+Art. 10973) La commission cantonale d'estimation foncière est adjointe au
+Service juridique.
 
 Service de
 renseignements
@@ -2341,8 +2341,8 @@ Abrogée par le ch. I du décret du 27 mai 2009, en vigueur depuis le 1er septem
 Nouvelle teneur selon le ch. I du décret du 27 mai 2009, en vigueur depuis le
 1er septembre 2009
 68)
-Introduite par l'article 31 de la loi du 20 octobre 2010 sur l'archivage (RSJU 441.21), en
-vigueur depuis le 1er janvier 2011
+Introduite par l'article 31 de la loi du 20 octobre 2010 sur l'archivage, en vigueur depuis le
+1er janvier 2011 (RSJU 441.21)
 69)
 Nouvelle teneur selon le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
 70)
@@ -2352,6 +2352,10 @@ Abrogé(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er ao
 72)
 Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier
 2012
+73)
+Nouvelle teneur selon le ch. II de la loi du 29 février 2012 portant adaptation du droit
+cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
+1er juin 2012
 
 40
 
