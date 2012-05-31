@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120501-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2012)
+du 4 avril 2007 (Etat le 1er juin 2012)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -766,8 +766,8 @@ DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017), du
 28 nov. 2011 (RO 2011 5917), de la DGD du 28 nov. 2011 (RO 2011 5921), du
 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
-(RO 2012 2395) et du DFF du 27 avril 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 2581).
+(RO 2012 2395), du DFF du 27 avril 2012 (RO 2012 2581) et de la DGD du 29 mai 2012,
+en vigueur depuis le 1er juin 2012 (RO 2012 3135).
 RS 632.10 annexe
 
 11
@@ -1412,13 +1412,13 @@ exempt
 
 4.—
 
-2.—
+2.50
 
-2.—
+2.50
 
-3.50
+3.––
 
-2.—
+2.50
 
 20.—
 20.—
@@ -1570,7 +1570,11 @@ mondés ou perlés
 29 22 – – – de millet
 
 29 22 – – – de millet
-29 32 – – – d’orge
+1104.
+
+29 32
+
+Autres grains travaillés d’orge
 
 29 32 – – – d’orge
 29 99 – – – d’autres céréales
@@ -1654,7 +1658,7 @@ pour usages techniques
 —.20
 
 10.—
-7.20
+10.20
 
 10.—
 10.—
