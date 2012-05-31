@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "642.1"
 title: "Loi sur l'impôt de succession et de donation"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/49312/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/49314/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9305"
 format: "pdf"
 ---
@@ -564,17 +564,9 @@ CHAPITRE VIII : Garantie de la créance fiscale
 Hypothèque
 légale
 
-Art. 38 1 Les immeubles et les forces hydrauliques imposables sont grevés
-d'une hypothèque légale au profit de l'Etat et de la commune.
-2
-
-L'hypothèque légale existe sans inscription et prime tous les autres droits de
-gage. L'Etat précède la commune.
-
-3
-
-Elle garantit l'impôt de succession et de donation afférent aux immeubles et
-aux forces hydrauliques dès la naissance de la créance fiscale.
+Art. 387) L'impôt de succession et de donation afférent aux immeubles et aux
+forces hydrauliques est garanti par une hypothèque légale, conformément à
+l'article 88 de la loi d'introduction du Code civil suisse8).
 
 Sûretés,
 séquestre et
@@ -624,14 +616,15 @@ triple en cas de faute grave.
 Lorsque le contribuable dénonce lui-même l'infraction avant qu'il ait pu
 prévoir l'ouverture d'une procédure pour soustraction, l'amende est réduite au
 cinquième de l'impôt soustrait.
-
-10
-
-642.1
 4
 
 En cas de tentative de soustraction d'impôt, l'amende est fixée aux deux
 tiers de celle qui aurait été infligée en cas de soustraction consommée.
+
+10
+
+642.1
+
 Instigation et
 complicité
 
@@ -771,6 +764,9 @@ Le vice-chancelier : Jean-Claude Montavon
 4)
 5)
 6)
+7)
+
+8)
 
 RSJU 101
 RS 210
@@ -778,6 +774,10 @@ RSJU 641.11
 1er janvier 2007
 Introduit par le ch. I de la loi du 25 mars 2009, en vigueur depuis le 1er septembre 2009
 RSJU 175.1
+Nouvelle teneur selon le ch. VIII de la loi du 29 février 2012 portant adaptation du droit
+cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
+1er juin 2012
+RSJU 211.1
 
 13
 
