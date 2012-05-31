@@ -3,25 +3,30 @@ jurisdiction: "SG"
 number: "125.33"
 title: "Verordnung über die Zahl der Mitglieder des Kantonsrates im Wahlkreis"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/76311/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/76312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15270"
 format: "pdf"
 ---
 
 125.33
 
+Gesetzessammlung des Kantons St.Gallen
+
 Verordnung
 über die Zahl der Mitglieder des Kantonsrates im Wahlkreis
-vom 23. November 2010 1
+vom 23. November 2010 (Stand 1. Juni 2012)
+
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung von Art. 53 des Gesetzes über die Urnenabstimmungen vom
-4. Juli 19712
-als Verordnung:
+in Ausführung von Art. 53 des Gesetzes über die Urnenabstimmungen vom 4. Juli
+19711
+als Verordnung:2
+Art. 1
+1
 
-Art. 1.
-1 In den Kantonsrat werden gewählt:
+In den Kantonsrat werden gewählt:
+
 Wahlkreise
 
 Gemeinden
@@ -38,8 +43,6 @@ Andwil
 Gossau
 Gaiserwald
 
-Wohnbevölkerung
-
 72 642
 2 164
 9 125
@@ -48,15 +51,9 @@ Wohnbevölkerung
 3 297
 1 863
 17 477
-8 147
-
-Mitglieder
-
-117 007
+8 147 117 007
 
 30
-
-Rorschach
 
 Mörschwil
 Goldach
@@ -78,9 +75,27 @@ Thal
 8 817
 6 267
 
+10
+
+Rorschach
+
+Wohnbevölkerung
+
 40 840
 
-10
+Mitglieder
+
+1
+sGS 125.3.
+2	Im Amtsblatt veröffentlicht am 29. November 2010, ABl 2010, 3671 ff.; in Vollzug für die
+Amtsdauer 2012 / 2016.
+
+nGS 47–30
+
+125.33
+Wahlkreise
+
+Gemeinden
 
 Rheintal
 
@@ -160,22 +175,11 @@ Quarten
 
 9
 
-See-Gaster
-
 Amden
 Weesen
 Schänis
 Benken
-
-1 650
-1 529
-3 508
-2 522
-
 Kaltbrunn
-
-4 075
-
 Rieden
 Gommiswald
 Ernetschwil
@@ -186,6 +190,11 @@ Eschenbach
 Goldingen
 St.Gallenkappel
 
+1 650
+1 529
+3 508
+2 522
+4 075
 698
 2 823
 1 422
@@ -194,11 +203,22 @@ St.Gallenkappel
 26 177
 5 539
 1 101
-1 792
-
-62 115
+1 792 62 115
 
 16
+
+See-Gaster
+
+2
+
+Wohnbevölkerung
+
+Mitglieder
+
+125.33
+Wahlkreise
+
+Gemeinden
 
 Toggenburg
 
@@ -238,8 +258,6 @@ Ganterschwil
 
 11
 
-Wil
-
 Jonschwil
 Oberuzwil
 Uzwil
@@ -264,28 +282,33 @@ Niederhelfenschwil
 1 416
 2 840
 
-Insgesamt Kanton
-
 70 821
 
 18
 
-474 676
+Insgesamt Kanton		 474 676
 
 120
 
-Art. 2.
-1 Die Verordnung über die Zahl der in jedem Wahlkreis zu wählenden
-Mitglieder des Kantonsrates vom 3. April 20073 wird aufgehoben.
-Art. 3
-1
-Diese Verordnung wird für die Amtsdauer 2012 / 2016 angewendet.
-Der Präsident der Regierung:
-Willi Haag
-Der Staatssekretär:
-Canisius Braun
+Wil
 
-1 Im Amtsblatt veröffentlicht am 29. November 2010, ABl 2010, 3671 ff.; in
-Vollzug für die Amtsdauer 2012 / 2016.
-2 sGS 125.3.
-3 nGS 43-46 (sGS 125.33).
+Wohnbevölkerung
+
+Mitglieder
+
+Art. 2
+1
+
+Die Verordnung über die Zahl der in jedem Wahlkreis zu wählenden Mitglieder
+des Kantonsrates vom 3. April 20073 wird aufgehoben.
+Art. 3
+
+1
+
+3
+
+Diese Verordnung wird für die Amtsdauer 2012 / 2016 angewendet.
+
+nGS 43–46 (sGS 125.33).
+
+3
