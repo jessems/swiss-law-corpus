@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/445"
 title: "Verordnung vom 25. August 1999 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV)"
 short: "SAMV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/445/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-445-20081001-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/445/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-445-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über den Schutz der Arbeitnehmerinnen und
 Arbeitnehmer vor Gefährdung durch Mikroorganismen
 (SAMV)
-vom 25. August 1999 (Stand am 1. Oktober 2008)
+vom 25. August 1999
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 83 des Unfallversicherungsgesetzes vom 20. März 19811
@@ -40,14 +40,11 @@ Art. 2
 Begriffe
 
 Im Sinne dieser Verordnung gelten als:
-a.
-
-Mikroorganismen: zelluläre oder nichtzelluläre mikrobiologische Einheiten,
+a.5 Mikroorganismen: zelluläre oder nichtzelluläre mikrobiologische Einheiten,
 die fähig sind, sich zu vermehren oder genetisches Material zu übertragen,
 insbesondere Bakterien, Algen, Pilze, Protozoen, Viren und Viroide; ihnen
-gleichgestellt sind Gemische und Gegenstände, die solche Einheiten enthalten, sowie Zellkulturen, Humanparasiten, Prionen und biologisch aktives
-genetisches Material;
-
+gleichgestellt sind Gemische, Gegenstände und Erzeugnisse, die solche Einheiten enthalten sowie Zellkulturen, Humanparasiten, Prionen und biologisch
+aktives genetisches Material;
 b.
 
 gentechnisch veränderte Mikroorganismen: Mikroorganismen, deren genetisches Material durch gentechnische Verfahren nach Anhang 1 so verändert
@@ -62,6 +59,9 @@ SR 822.11
 SR 832.30
 4
 SR 822.113, 822.114
+5
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
 
 1
 
@@ -114,34 +114,26 @@ d.
 
 Gruppe 4: Mikroorganismen, die ein hohes Risiko aufweisen.
 
-Art. 4
+Art. 46
 
-Liste der eingeteilten Mikroorganismen und der biologischen
-Sicherheitssysteme
+Liste der eingeteilten Mikroorganismen
 
-1 Das Bundesamt für Umwelt (BAFU)5 führt im Einvernehmen mit den Bundesäm-
+1 Das Bundesamt für Umwelt (BAFU) führt im Einvernehmen mit den Bundesämtern
 
-tern für Gesundheit, für Veterinärwesen und für Landwirtschaft, mit dem Staatssekretariat für Wirtschaft sowie mit der Schweizerischen Unfallversicherungsanstalt
-(SUVA) und nach Anhörung der Eidgenössischen Fachkommission für biologische
-Sicherheit eine öffentlich zugängliche Liste, in der:
-a.
-
-Mikroorganismen nach den Kriterien von Anhang 2.1 in eine der vier Gruppen eingeteilt sind; und
-
-b.
-
-die biologischen Sicherheitssysteme aufgeführt sind, welche die Voraussetzungen nach Anhang 2.2 erfüllen.
-
+für Gesundheit, für Veterinärwesen und für Landwirtschaft, mit dem Staatssekretariat
+für Wirtschaft sowie mit der Schweizerischen Unfallversicherungsanstalt (SUVA),
+und nach Anhörung der Eidgenössischen Fachkommission für biologische Sicherheit
+eine öffentlich zugängliche Liste, in der Mikroorganismen nach den Kriterien von
+Anhang 2.1 in eine der vier Gruppen eingeteilt sind.
 2 Das BAFU berücksichtigt dabei die bestehenden Listen, insbesondere diejenigen der
-Europäischen Union.
+Europäischen Union und von deren Mitgliedstaaten.
 
-5
+6
 
 2
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
 
 Schutz der Arbeitnehmerinnen und
 Arbeitnehmer vor Gefährdung durch Mikroorganismen
@@ -154,9 +146,9 @@ Art. 5
 
 Allgemeines Vorgehen
 
-1 Der Arbeitgeber muss zum Schutz der Arbeitnehmerinnen und Arbeitnehmer bei
+1 Der Arbeitgeber muss zum Schutz der Arbeitnehmerinnen und Arbeitnehmer vor
 
-jedem Umgang mit Mikroorganismen und bei jeder Exposition gegenüber Mikroorganismen die Gefahr ermitteln und das damit verbundene Risiko bewerten.
+jedem Umgang mit Mikroorganismen und vor jeder Exposition gegenüber Mikroorganismen die Gefahr ermitteln und das damit verbundene Risiko bewerten.7
 2 Die Gefahrenermittlung und die Risikobewertung sind regelmässig zu wiederholen,
 
 insbesondere bei jeder Änderung der Bedingungen oder beim Vorliegen wesentlicher
@@ -171,27 +163,43 @@ Vorgehen beim Umgang mit Mikroorganismen
 1 Der Arbeitgeber muss feststellen, zu welcher Gruppe die verwendeten Mikroorga-
 
 nismen gehören. Massgebend ist die Liste nach Artikel 4.
-2 Figuriert ein Mikroorganismus nicht auf dieser Liste, so muss der Arbeitgeber die
+2 Bestehen bei einem Mikroorganismus Anzeichen eines erhöhten oder eines verrin-
 
-Zuordnung zu einer der vier Gruppen nach den Kriterien von Anhang 2.1 selbst
-vornehmen. Die zuständige Behörde kann die Zuordnung überprüfen und ändern.
+gerten Risikos oder ist dieser Mikroorganismus nicht auf der Liste nach Artikel 4
+aufgeführt, so muss der Arbeitgeber die Zuordnung zu einer der vier Gruppen nach
+den Kriterien von Anhang 2.1 selbst vornehmen. Diese Zuordnung ist zu dokumentieren. Die zuständige Behörde kann die Zuordnung überprüfen und ändern.8
 3 Bei der Zuordnung gentechnisch veränderter Mikroorganismen ist zu berücksich-
 
 tigen, wie deren Eigenschaften mit den Eigenschaften des Empfängerorganismus, des
 Spenderorganismus, des Vektors (falls ein solcher verwendet wird), des klonierten
 Gens einschliesslich seiner Regulationsregion oder des Genproduktes zusammenwirken. Sind die Eigenschaften des übertragenen genetischen Materials genau bekannt, so müssen nur diese Eigenschaften bei der Zuordnung der isolierten gentechnisch veränderten Mikroorganismen berücksichtigt werden und nicht alle Eigenschaften des Spenderorganismus.
-4 Die Risikobewertung kann mit derjenigen nach Artikel 8 der Einschliessungsver-
-
-ordnung vom 25. August 19996 kombiniert werden.
+4 Die Risikobewertung kann mit derjenigen nach den Artikeln 6 und 7 der Einschliessungsverordnung vom 9. Mai 20129 (ESV) kombiniert werden.10
 5 Die Sicherheitsmassnahmen sind nach den Artikeln 8 und 9 festzulegen.
+
+7
+8
+9
+10
+
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+SR 814.912
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+3
+
+832.321
+
+Verhütung von Berufskrankheiten
+
 6 Für bestimmte Tätigkeiten, die zwar einen Umgang mit Mikroorganismen erfordern,
 aber aufgrund langjähriger Erfahrung oder nach der Freisetzungsverordnung vom
-10. September 20087 nicht in geschlossenen Systemen durchgeführt werden müssen,
+10. September 200811 nicht in geschlossenen Systemen durchgeführt werden müssen,
 genügen die Gefahrenermittlung und die Risikobewertung nach Artikel 7 sowie die
 Festlegung der Sicherheitsmassnahmen nach Artikel 8. Es handelt sich dabei insbesondere um bestimmte Tätigkeiten:
-
-6
-7
 
 a.
 
@@ -201,22 +209,13 @@ b.
 
 in der Lebensmittelproduktion;
 
-SR 814.912
-SR 814.911
-
-3
-
-832.321
-
-Verhütung von Berufskrankheiten
-
 c.
 
 in Kläranlagen;
 
 d.
 
-in Kompostierwerken.8
+in Kompostierwerken.12
 
 Art. 7
 
@@ -266,15 +265,23 @@ Allgemeine Sicherheitsmassnahmen
 Gefährdung ihrer Sicherheit und Gesundheit durch Mikroorganismen alle Massnahmen treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den gegebenen Verhältnissen angemessen sind.
 2 Der Arbeitgeber ist insbesondere verpflichtet:
 
-8
+11
+12
 
 4
 
-a.
+SR 814.911
+Fassung gemäss Anhang 5 Ziff. 9 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft
+seit 1. Okt. 2008 (AS 2008 4377).
 
-die Mikroorganismen auszuwählen, die das kleinste Gefährdungspotenzial
-aufweisen;
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
 
+832.321
+
+a.13 die Mikroorganismen auszuwählen, die das kleinste Gefährdungspotenzial
+aufweisen, und biologische Sicherheitssysteme nach Anhang 2.2 anderen
+Systemen vorzuziehen;
 b.
 
 dafür zu sorgen, dass möglichst wenige Arbeitnehmerinnen und Arbeitnehmer Umgang mit Mikroorganismen haben oder Mikroorganismen ausgesetzt
@@ -293,15 +300,8 @@ e.
 
 Vorkehren für die Schadensbewältigung und -begrenzung bei Unfällen oder
 Zwischenfällen mit Mikroorganismen zu treffen;
-Fassung gemäss Anhang 5 Ziff. 9 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft
-seit 1. Okt. 2008 (SR 814.911).
-
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
 
 f.
-
-832.321
 
 Abfälle so zu sammeln, zu lagern und zu beseitigen, dass die Arbeitnehmerinnen und Arbeitnehmer nicht gefährdet werden.
 
@@ -342,35 +342,40 @@ vorhanden sind.
 die Gefahr einer Kontamination durch pathogene Mikroorganismen besteht, ein Ess-,
 Trink-, Rauch-, Schnupf- und Schminkverbot aussprechen sowie durchsetzen. In
 solchen Räumen dürfen auch keine Nahrungsmittel aufbewahrt werden.
-Art. 9
+13
 
-Zusätzliche Sicherheitsmassnahmen beim Umgang
-mit Mikroorganismen
-
-1 Beim Umgang mit Mikroorganismen der Gruppen 1–4 sind die Sicherheitsmass-
-
-nahmen der entsprechenden Sicherheitsstufen 1–4 nach Anhang 3 zu treffen; beim
-Umgang mit Mikroorganismen der Gruppen 2–4 handelt es sich dabei um geschlossene Systeme. Vorbehalten bleibt Artikel 6 Absatz 6.
-2 Für mikrobiologische Laboranalysen von Boden-, Wasser-, Luft- oder Lebensmit-
-
-telproben genügen in der Regel die Sicherheitsmassnahmen der Sicherheitsstufe 1 für
-Forschungs- und Entwicklungslaboratorien. Ist mit einer deutlich erhöhten Gefährdung zu rechnen, so sind weiter gehende zusätzliche Massnahmen zu treffen.
-3 Für Laboranalysen von klinischem Material (medizinisch-mikrobiologische Dia-
-
-gnostik) genügen in der Regel die Sicherheitsmassnahmen der Sicherheitsstufe 2 für
-Forschungs- und Entwicklungslaboratorien.
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
 
 5
 
 832.321
+Art. 914
 
 Verhütung von Berufskrankheiten
 
+Besondere Sicherheitsmassnahmen beim Umgang
+mit Mikroorganismen
+
+1 Beim Umgang mit Mikroorganismen der Gruppen 1–4 sind die Sicherheitsmass-
+
+nahmen der entsprechenden Sicherheitsstufen 1–4 nach Anhang 3 zu treffen. Beim
+Umgang mit Mikroorganismen der Gruppen 2–4 sind geschlossene Systeme zu
+verwenden. Für Tätigkeiten nach Artikel 6 Absatz 6 genügen die allgemeinen Sicherheitsmassnahmen nach Artikel 8.
+2 Für mikrobiologische Laboranalysen von Boden-, Wasser-, Luft- oder Lebensmit-
+
+telproben genügen die Sicherheitsmassnahmen der Sicherheitsstufe 1, die für alle
+übrigen Labortätigkeiten gelten. Ist mit einer deutlich erhöhten Gefährdung zu
+rechnen, so sind weitergehende, besondere Sicherheitsmassnahmen zu treffen.
+3 Für Laboranalysen von klinischem Material (medizinisch-mikrobiologische und
+
+veterinärmedizinische Diagnostik) genügen die Sicherheitsmassnahmen der Sicherheitsstufe 2, die für alle übrigen Labortätigkeiten gelten. Besteht aufgrund der Risikobewertung kein Verdacht, dass Mikroorganismen der Gruppe 3 oder 4 vorliegen
+und erfolgt der Nachweis ohne Vermehrung oder bei geringer Anreicherung ausschliesslich in geschlossenen Gefässen, kann die Analyse in Stufe 1 durchgeführt
+werden.
 4 Werden pathogene Mikroorganismen der Gruppe 3 zu diagnostischen Zwecken
 
 angereichert und ist dadurch mit einer erhöhten Gefährdung zu rechnen, so sind die
-Sicherheitsmassnahmen der Sicherheitsstufe 3 für Forschungs- und Entwicklungslaboratorien zu treffen. Beim Umgang mit Mikroorganismen der Gruppe 4 zu diagnostischen Zwecken sind die Sicherheitsmassnahmen der Sicherheitsstufe 4 zu
-treffen.
+Sicherheitsmassnahmen der Sicherheitsstufe 3 zu treffen, die für alle übrigen Labortätigkeiten gelten. Beim Umgang mit Mikroorganismen der Gruppe 4 zu diagnostischen Zwecken sind die Sicherheitsmassnahmen der Sicherheitsstufe 4 zu treffen.
 
 3. Abschnitt: Information und Anleitung
 Art. 10
@@ -378,6 +383,10 @@ Art. 10
 Information der zuständigen Behörde
 
 1 Der Arbeitgeber muss die zuständige Behörde auf Verlangen informieren über:
+
+14
+
+6
 
 a.
 
@@ -402,6 +411,14 @@ die Arbeitsverfahren und -methoden, soweit sie die Sicherheit und Gesundheit
 der Arbeitnehmerinnen und Arbeitnehmer betreffen, und die getroffenen
 Schutz- und Vorbeugungsmassnahmen;
 
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
+
+832.321
+
 f.
 
 den Notfallplan zum Schutz der Arbeitnehmerinnen und Arbeitnehmer vor
@@ -413,10 +430,8 @@ g.
 die Verfahren zur Unschädlichmachung oder zur Vernichtung von Mikroorganismen an kontaminierten Schutzausrüstungen, Arbeitsgeräten und in
 den Abfällen.
 
-2 Der Arbeitgeber muss die SUVA unverzüglich über jeden Unfall oder Zwischenfall
+2 …15
 
-informieren, der möglicherweise zur Ausbreitung eines Mikroorganismus der Gruppe
-3 oder 4 im Betrieb geführt hat.
 Art. 11
 
 Anleitung der Arbeitnehmerinnen und Arbeitnehmer
@@ -425,20 +440,12 @@ Anleitung der Arbeitnehmerinnen und Arbeitnehmer
 
 keit, bei der sie Umgang mit Mikroorganismen haben oder Mikroorganismen ausgesetzt sein könnten, über die damit verbundenen Gefahren informiert und über die
 Massnahmen zu deren Verhütung angeleitet werden. Insbesondere ist auf besondere
-Gefahren für bestimmte Personengruppen, zum Beispiel schwangere Frauen oder
-Personen mit Immunschwäche, aufmerksam zu machen. Information und Anleitung
-müssen regelmässig wiederholt und nötigenfalls den veränderten Risiken angepasst
-werden.
+Gefahren für bestimmte Personengruppen wie schwangere Frauen, stillende Mütter,
+jugendliche Arbeitnehmerinnen und Arbeitnehmer oder Personen mit Immunschwäche aufmerksam zu machen. Information und Anleitung müssen regelmässig
+wiederholt und nötigenfalls den veränderten Risiken angepasst werden.16
 2 Der Arbeitgeber muss am Arbeitsplatz schriftliche Anweisungen bereitstellen und
 
 nötigenfalls durch Aushang bekannt geben, die das Vorgehen festlegen:
-6
-
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
-
-832.321
-
 a.
 
 bei einem Unfall oder Zwischenfall beim Umgang mit einem Mikroorganismus der Gruppen 2–4;
@@ -455,6 +462,10 @@ in besonderen Fällen
 1 Der Arbeitgeber muss die Arbeitnehmerinnen und Arbeitnehmer oder ihre Vertre-
 
 tung im Betrieb:
+
+15
+16
+
 a.
 
 über Unfälle oder Zwischenfälle informieren, bei denen Arbeitnehmerinnen
@@ -471,6 +482,17 @@ c.
 
 so schnell wie möglich über die Ursachen sowie über bereits getroffene oder
 noch zu treffende Abhilfemassnahmen informieren.
+
+Aufgehoben durch Ziff. I der V vom 9. Mai 2012, mit Wirkung seit 1. Juni 2012
+(AS 2012 2821).
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+7
+
+832.321
+
+Verhütung von Berufskrankheiten
 
 2 Die Arbeitnehmerinnen und Arbeitnehmer oder ihre Vertretung im Betrieb haben
 
@@ -515,11 +537,6 @@ a.
 
 Mikroorganismen im Spiel sind, die bekanntermassen dauerhafte oder latente
 Infektionen hervorrufen können;
-7
-
-832.321
-
-Verhütung von Berufskrankheiten
 
 b.
 
@@ -541,6 +558,8 @@ eine allfällige Krankheit Folgen haben kann, die trotz Behandlung über länger
 4 Stellt der Betrieb seine Tätigkeit ein, so ist das Verzeichnis der SUVA zu übergeben.
 5 Zugang zu diesem Verzeichnis haben:
 
+8
+
 a.
 
 die Arbeitnehmerinnen und Arbeitnehmer hinsichtlich aller Angaben, die sie
@@ -550,6 +569,11 @@ b.
 
 die in Artikel 14 Absatz 2 aufgeführten Ärztinnen und Ärzte, die Durchführungsorgane der Unfallverhütung und die Unfallversicherer, um Unfällen
 vorbeugen oder Versicherungsfälle abklären zu können.
+
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
+
+832.321
 
 4. Abschnitt: Gesundheitsüberwachung
 Art. 14
@@ -566,8 +590,6 @@ sinnvoll ist.
 arbeitsmedizinische Schutzmassnahmen erforderlich sind, muss der Arbeitgeber veranlassen, dass der beigezogene Arbeitsarzt, der Betriebs- oder ein Vertrauensarzt eine
 besondere Gesundheitsakte führt.
 3 In der Gesundheitsakte werden folgende Daten festgehalten:
-
-8
 
 a.
 
@@ -587,11 +609,6 @@ medizinische Untersuchungsergebnisse bei Unfällen und Zwischenfällen oder
 anderen Expositionen gegenüber Mikroorganismen sowie bei begründetem
 Verdacht auf eine bei der beruflichen Tätigkeit erworbene Infektionskrankheit.
 
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
-
-832.321
-
 4 Für die Aufbewahrung der Gesundheitsakte gilt Artikel 13 Absätze 2 und 3 sinn-
 
 gemäss.
@@ -603,20 +620,43 @@ beim Auftreten bestimmter Krankheitssymptome zu verhalten haben.
 
 und allen Unterlagen über die sie betreffenden arbeitsmedizinischen Massnahmen.
 
+4a. Abschnitt:17
+Gesundheitsschutz bei Mutterschaft und Jugendarbeitsschutz
+Art. 14a
+1 Der Arbeitgeber muss bei der Gefahrenermittlung und der Risikobewertung sowie
+
+der Festlegung der Sicherheitsmassnahmen zum Schutz von schwangeren Frauen und
+17
+
+Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+9
+
+832.321
+
+Verhütung von Berufskrankheiten
+
+stillenden Mütter die Artikel 62–66 der Verordnung 1 vom 10. Mai 2000 18 zum
+Arbeitsgesetz befolgen.
+2 Er muss bei der Gefahrenermittlung und Risikobewertung zum Schutz von jugend-
+
+lichen Arbeitnehmerinnen und Arbeitnehmer Artikel 4 der Jugendarbeitsschutzverordnung vom 28. September 200719 befolgen.
+
 5. Abschnitt: Anmeldung des Umgangs mit Mikroorganismen
 Art. 15
-1 Der Arbeitgeber muss den Umgang mit Mikroorganismen der Gruppen 2–4 der
+1 Der Arbeitgeber muss den Umgang mit Mikroorganismen, der in den Sicherheits-
 
-Kontaktstelle Biotechnologie des Bundes (Art. 15 der Einschliessungsverordnung
-vom 25. August 19999 anmelden. Tätigkeiten mit Mikroorganismen der Gruppe 3
-oder 4 sowie erstmalige Tätigkeiten mit Mikroorganismen der Gruppe 2 müssen
-mindestens 45 Tage vor Aufnahme der Arbeiten angemeldet werden.
+stufen 2–4 stattzufinden hat, der Kontaktstelle Biotechnologie des Bundes (Art. 17
+ESV20) anmelden. Tätigkeiten mit Mikroorganismen, die in den Sicherheitsstufen
+2–4 durchzuführen sind, müssen spätestens mit deren Beginn angemeldet werden.
+Vorbehalten bleibt die Bewilligung nach Artikel 10 ESV.21
 2 Eine Neuanmeldung ist erforderlich, wenn an den Arbeitsprozessen oder -verfahren
 
 wesentliche Änderungen, die für die Sicherheit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer von Bedeutung sind, vorgenommen werden.
-3 Die Anmeldung kann mit derjenigen nach Artikel 9 Absatz 6 der Einschliessungs-
+3 Die Anmeldung kann mit der Meldung oder dem Bewilligungsgesuch nach den
 
-verordnung kombiniert werden und muss folgende Angaben enthalten:
+Artikeln 9 und 10 ESV kombiniert werden und muss folgende Angaben enthalten:22
 a.
 
 Name und Adresse des Betriebs;
@@ -638,24 +678,42 @@ e.
 
 die geplanten Schutzmassnahmen.
 
+4 Die Angaben nach Absatz 3 können direkt in die von der Kontaktstelle Biotechno-
+
+logie des Bundes zur Verfügung gestellte elektronische Datenbank eingegeben
+werden.23
+
+18
+19
+20
+21
+22
+23
+
+10
+
+SR 822.111
+SR 822.115
+SR 814.912
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
+
+832.321
+
 3. Kapitel: Pflichten der Arbeitnehmerinnen und Arbeitnehmer
 Art. 16
 1 Die Arbeitnehmerinnen und Arbeitnehmer müssen die Weisungen des Arbeitgebers
 
-in Bezug auf Arbeitssicherheit und Gesundheitsvorsorge befolgen und die allgemein
-anerkannten Sicherheitsregeln beachten. Sie müssen insbesondere die persönlichen
-Schutzausrüstungen benützen und dürfen die Wirksamkeit der Sicherheitseinrichtungen nicht beeinträchtigen.
-
-9
-
-SR 814.912
-
-9
-
-832.321
-
-Verhütung von Berufskrankheiten
-
+in Bezug auf die Arbeitssicherheit und den Gesundheitsschutz befolgen und die
+allgemein anerkannten Sicherheitsregeln beachten. Sie müssen insbesondere die
+persönlichen Schutzausrüstungen benützen und dürfen die Wirksamkeit der Sicherheitseinrichtungen nicht beeinträchtigen.24
 2 Die Arbeitnehmerinnen und Arbeitnehmer müssen jeden Unfall oder Zwischenfall,
 
 bei dem sie Mikroorganismen ausgesetzt sind, unverzüglich der für die Sicherheit und
@@ -663,44 +721,48 @@ Gesundheit am Arbeitsplatz beauftragten Person melden.
 
 4. Kapitel: Verfahren und Rechtspflege
 Art. 17
-Für das Verfahren und die Rechtspflege gelten die Bestimmungen der VUV10.
+Für das Verfahren und die Rechtspflege gelten die Bestimmungen der VUV25.
 
 5. Kapitel: Schlussbestimmungen
 Art. 18
 
 Änderung bisherigen Rechts
 
-Die Verordnung 4 vom 18. August 199311 zum Arbeitsgesetz wird wie folgt geändert:
-Art. 1 Abs. 2 Bst. m
-…
-Art. 19
+…26
+Art. 1927
 
-Übergangsbestimmung
+Übergangsbestimmung zur Änderung vom 9. Mai 2012
 
-Betriebe, die vor Inkrafttreten dieser Verordnung Tätigkeiten aufgenommen haben,
-die nach Artikel 15 der Kontaktstelle Biotechnologie des Bundes anzumelden sind,
-müssen die Anmeldung innerhalb eines Jahres nach Inkrafttreten dieser Verordnung
-nachholen.
+Tätigkeiten, die beim Inkrafttreten der Änderung vom 9. Mai 2012 dieser Verordnung
+ordnungsgemäss gemeldet sind, müssen von der Melderin oder dem Melder innert
+fünf Jahren seit Inkrafttreten dieser Änderung auf ihre Vereinbarkeit mit derselben
+überprüft und nur dann neu gemeldet werden, wenn sich aufgrund des neuen Rechts
+Änderungen für die Tätigkeiten oder die Sicherheitsmassnahmen ergeben.
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1999 in Kraft.
 
-10
-11
+24
+25
+26
+27
 
-10
-
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
 SR 832.30
-SR 822.114. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderung kann unter AS 1999 2826 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
 
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
+11
 
 832.321
 
-Anhang 1
+Verhütung von Berufskrankheiten
+
+Anhang 128
 (Art. 2 Bst. b)
 
 Definition gentechnischer Verfahren
@@ -711,8 +773,8 @@ a.
 Nukleinsäuren-Rekombinationstechniken, bei denen durch die Insertion von
 Nukleinsäuremolekülen, die ausserhalb eines Mikroorganismus erzeugt
 wurden, in Viren, bakteriellen Plasmiden oder anderen Vektorsystemen neue
-Kombinationen von genetischem Material gebildet und in einen Wirtsorganismus eingesetzt werden, in dem sie unter natürlichen Bedingungen nicht
-vorkommen, aber vermehrungsfähig sind;
+Kombinationen von genetischem Material gebildet und in einen Empfängerorganismus eingesetzt werden, in dem sie unter natürlichen Bedingungen
+nicht vorkommen, aber vermehrungsfähig sind;
 
 b.
 
@@ -735,6 +797,11 @@ Art oder in Zellen, die phylogenetisch eng verwandt sind und untereinander genet
 
 Mikroorganismen sowie die nachstehenden Verfahren, wenn sie nicht mit dem Einsatz von rekombinanten Nukleinsäuremolekülen oder von gentechnisch veränderten
 Mikroorganismen verbunden sind:
+
+28
+
+12
+
 a.
 
 Mutagenese;
@@ -754,6 +821,14 @@ d.
 
 In-vitro-Befruchtung;
 
+Bereinigt gemäss Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
+
+832.321
+
 e.
 
 natürliche Prozesse wie Konjugation, Transduktion oder Transformation;
@@ -762,7 +837,7 @@ f.
 
 Veränderung des Ploidie-Niveaus, einschliesslich der Aneuploidie, und Elimination von Chromosomen.
 
-11
+13
 
 832.321
 
@@ -771,8 +846,8 @@ Verhütung von Berufskrankheiten
 Anhang 2
 
 Risikobewertung
-Anhang 2.1
-(Art. 4 Abs. 1 Bst. a)
+Anhang 2.129
+(Art. 4 Abs. 1)
 
 Einteilung der Mikroorganismen in Gruppen
 1 Mikroorganismen sind auf Grund ihrer schädigenden Eigenschaften für die Arbeit-
@@ -819,25 +894,43 @@ j.
 
 Vorhandensein onkogener Nukleinsäuresequenzen;
 
+jbis. Mutagenität;
 k.
 
-Virusausscheidung bei Zelllinien;
+Virusproduktion und Virusausscheidung bei Zelllinien;
 
 l.
 
 parasitäre Eigenschaften;
 
-m. bei zu transferierenden Nukleinsäuresequenzen: Reinheits- und Charakterisierungsgrad;
+lbis.
 
-12
+potenzielle Kontamination mit pathogenen Mikroorganismen;
+
+m. bei zu transferierenden Nukleinsäuresequenzen: Funktion der gentechnischen
+Veränderungen, Reinheits- und Charakterisierungsgrad;
+
+29
+
+14
 
 n.
 
-bei Vektoren: Wirtsspezifität, Vorhandensein eines Transfersystems, Mobilisierbarkeit, eigenständige Infektiosität;
+Eigenschaften von Vektoren, insbesondere betreffend Replikationsfähigkeit,
+Wirtsspezifität, Vorhandensein eines Transfersystems, Mobilisierbarkeit und
+eigenständige Infektiosität;
 
 o.
 
 Stabilität und Expression rekombinanten genetischen Materials;
+
+Bereinigt gemäss Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
+
+832.321
 
 p.
 
@@ -849,17 +942,12 @@ Selektionsdruck für rekombinantes genetisches Material;
 
 r.
 
-Techniken zur Erfassung, Identifizierung und Überwachung rekombinanten
-genetischen Materials;
+Verfügbarkeit geeigneter Techniken, um den betroffenen Mikroorganismus
+zu erfassen, nachzuweisen, zu identifizieren, zu überwachen und zu bekämpfen.
 
 s.
 
 Regenerationsfähigkeit eukaryontischer Zellen zu höheren Organismen.
-
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
-
-832.321
 
 2 Mikroorganismen sind in die Gruppe 1 (kein oder ein vernachlässigbar kleines
 
@@ -947,6 +1035,12 @@ g.
 
 sie keine nichtzellulären Einheiten der Gruppe 4 abgeben.
 
+15
+
+832.321
+
+Verhütung von Berufskrankheiten
+
 5 Mikroorganismen sind in die Gruppe 4 (hohes Risiko) einzuteilen, wenn:
 
 a.
@@ -961,14 +1055,15 @@ die verursachte Krankheit weder prophylaktisch noch therapeutisch kontrollierbar
 
 zuteilen ist, so ist die Gruppe mit dem höheren Gefährdungspotenzial zu wählen.
 
-13
+16
 
 832.321
 
-Verhütung von Berufskrankheiten
+Schutz der Arbeitnehmerinnen und
+Arbeitnehmer vor Gefährdung durch Mikroorganismen
 
-Anhang 2.2
-(Art. 4 Abs. 1 Bst. b)
+Anhang 2.230
+(Art. 8 Abs. 2 Bst. a)
 
 Biologische Sicherheitssysteme
 1 Eine Kombination von Empfängerorganismus und Vektor kann als biologisches
@@ -996,7 +1091,7 @@ tier- oder pflanzenassoziierten Organismen aufweisen.
 
 3 Der Vektor:
 
-14
+30
 
 a.
 
@@ -1023,12 +1118,16 @@ e.
 darf im Falle viraler Vektoren durch Rekombination die Infektiosität oder
 Vermehrungsfähigkeit nicht zurückerlangen können.
 
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
+Bereinigt gemäss Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
+
+17
 
 832.321
 
-Anhang 3
+Verhütung von Berufskrankheiten
+
+Anhang 331
 (Art. 9 Abs. 1)
 
 Sicherheitsmassnahmen beim Umgang
@@ -1096,358 +1195,47 @@ Ungeziefer muss regelmässig bekämpft werden.
 
 eingesetzt werden; diese muss sowohl in fachlicher Hinsicht als auch in Sicherheitsfragen ausreichende Kenntnisse zur Erfüllung der Aufgabe haben.
 
-15
-
-832.321
-
-Verhütung von Berufskrankheiten
-
-2. Zusätzliche Sicherheitsmassnahmen
-1 Die nachstehenden Tabellen bezeichnen die Massnahmen, die beim Umgang mit
-
-Mikroorganismen auf der jeweiligen Sicherheitsstufe zusätzlich getroffen werden
-müssen. Der Schutz der Arbeitnehmerinnen und Arbeitnehmer muss durch geeignete
-technische Installationen, persönliche Schutzausrüstungen und eine geeignete Arbeitsorganisation erreicht werden.
-2 Tabelle 1 bezeichnet die zusätzlichen Anforderungen auf den vier Sicherheitsstufen
-
-für Tätigkeiten in Forschungs- und Entwicklungslaboratorien, Tabelle 2 solche für
-Tätigkeiten in Anzuchträumen und Gewächshäusern, Tabelle 3 solche für Tätigkeiten
-in Anlagen mit Tieren und Tabelle 4 solche für Tätigkeiten in Produktionsanlagen.
-
-16
-
-832.321
-
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
-
-Tabelle 1
-Zusätzliche Sicherheitsmassnahmen für Tätigkeiten in Forschungsund Entwicklungslaboratorien
-Legende:
-+ bedeutet, dass die Massnahme erforderlich ist,
-– bedeutet, dass die Massnahme nicht erforderlich ist.
-Sicherheitsmassnahmen
-Nr.
-
-Sicherheitsstufe
-1
-
-2
-
-3
-
-4
-
-–
-
-–
-
-+
-
-+
-+
-
-Gebäude
-1
-
-Arbeitsbereich abgetrennt1
-
-2
-
-Arbeitsbereich so abgedichtet,
-dass Begasung möglich ist
-
-–
-
-–
-
-+2
-
-3
-
-Warnzeichen Biogefährdung
-
-–
-
-+
-
-+
-
-+
-
-4
-
-Zugang zum Arbeitsbereich eingeschränkt
-
-–
-
-+
-
-+
-
-+
-
-5
-
-Zugang zum Arbeitsbereich über
-Schleuse3
-
-–
-
-–
-
-+2
-
-+
-
-6
-
-Sichtfenster oder andere Vorrich- –
-tung zur Beobachtung des Arbeitsbereichs
-
-–
-
-+2
-
-+
-
-7
-
-atmosphärischer Unterdruck des
-Arbeitsbereichs gegenüber der
-unmittelbaren Umgebung
-
-–
-
-–
-
-+2
-
-+
-
-8
-
-Zu- und Abluft zum Arbeitsbereich HEPA-gefiltert4
-
-–
-
-–
-
-+2
-
-+5
-
-(für die Abluft)(für die Zuund Abluft)
-
-Ausrüstung
-9
-
-Oberflächen gegen Säuren,
-+
-+
-+
-+
-Laugen, Lösemittel und Desinfek- (Werkbank) (Werkbank) (Werkbank (Werkbank,
-und Fussbo- Fussboden,
-tionsmittel resistent
-den)
-Decke und
-Wände)
-
-–
-
-–
-
-+2
-
-+
-
-11 mikrobiologische Sicherheitswerk- –
-bank
-
-+2
-
-+
-
-+
-
-10 Arbeitsbereich mit kompletter,
-eigener Ausrüstung
-
-17
-
-832.321
-
-Sicherheitsmassnahmen
-Nr.
-
-Verhütung von Berufskrankheiten
-
-Sicherheitsstufe
-1
-
-2
-
-3
-
-4
-
-12 Massnahmen gegen die Aerosolbil- –
-dung
-
-+
-
-+
-
-+
-
-(Aerosole
-minimieren)
-
-(Aerosole
-verhindern)
-
-(Aerosole
-verhindern)
-
-13 Autoklav vorhanden
-
-+
-
-+
-
-+6
-
-+
-
-(verfügbar)
-
-(im Gebäude) (im Labor)
-
-(im Labor,
-Durchreicheautoklav)
-
-–
-
-–
-
-+2
-
-+
-
-15 besondere Bekleidung für den
-Arbeitsbereich
-
-+
-
-+
-
-+
-
-+
-
-(Laborbeklei- (Laborbeklei- (geeignete
-dung)
-dung)
-Schutzkleidung und
-gegebenenfalls Schuhe)
-
-(vollständiger
-Kleider- und
-Schuhwechsel
-vor dem
-Betreten bzw.
-Verlassen)
-
-16 Handschuhe
-
-–
-
-+7
-
-+
-
-+
-
-17 regelmässige Desinfektion der
-Arbeitsplätze
-
-–
-
-+
-
-+
-
-+
-
-18 Inaktivierung der
-Mikroorganismen im Ausfluss
-von Abwaschbecken, Leitungen
-und Duschen
-
-–
-
-–
-
-+2
-
-+
-
-19 Inaktivierung der Mikroorganismen –
-+
-in kontaminiertem Material, Abfall (unschädliche
-Entsorgung)
-und an kontaminierten Geräten
-
-+
-
-+
-
-14 Duschmöglichkeiten
-Arbeitsorganisation
-
-1
-2
-3
-
-4
-5
-6
-
-7
+31
 
 18
 
-in abgetrenntem Gebäude oder im gleichen Gebäude abgetrennt von anderen Bereichen
-mit möglichen Abweichungen, je nach Risikobewertung
-Schleuse = Der Zugang muss durch einen vom kontrollierten Laborbereich getrennten
-Raum erfolgen. Die saubere Seite der Schleuse muss von der anderen Seite durch
-Umkleide- oder Duscheinrichtungen und vorzugsweise durch abschliessbare Türen
-getrennt sein.
-HEPA = High Efficiency Particulate Air
-wenn Viren eingesetzt werden, die nicht durch HEPA-Filter zurückgehalten werden, sind
-zusätzliche Massnahmen für die Abluft erforderlich
-oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, die einen
-sicheren Transfer von kontaminiertem Material in einem Autoklav ausserhalb des Labors
-ermöglichen und ein entsprechendes Schutzniveau gewährleisten
-erforderlich, wenn sich Hautkontakt mit den Mikroorganismen nicht vermeiden lässt
+Bereinigt gemäss Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 2821).
 
 832.321
 
 Schutz der Arbeitnehmerinnen und
 Arbeitnehmer vor Gefährdung durch Mikroorganismen
 
-Tabelle 2
-Zusätzliche Sicherheitsmassnahmen für Tätigkeiten in Anzuchträumen
-und Gewächshäusern
-Als Anzuchtraum oder Gewächshaus gilt ein Gebäude mit Wänden, Dach und Boden,
-das hauptsächlich zur Aufzucht von Pflanzen in einer kontrollierten und geschützten
-Umgebung gebaut und verwendet wird.
+2. Besondere Sicherheitsmassnahmen
+Die nachstehende Tabelle bezeichnet die besonderen Sicherheitsmassnahmen, die
+beim Umgang mit Mikroorganismen auf der jeweiligen Sicherheitsstufe getroffen
+werden müssen. Diese besonderen Sicherheitsmassnahmen müssen dem im Einzelfall
+ermittelten Risiko Rechnung tragen und gelten sinngemäss für Situationen wie den
+innerbetrieblichen Transport und die Lagerung. Der Schutz der Arbeitnehmerinnen
+und Arbeitnehmer muss durch geeignete technische Installationen, persönliche
+Schutzausrüstungen und eine geeignete Arbeitsorganisation erreicht werden.
+Tabelle
 Legende:
-+ bedeutet, dass die Massnahme erforderlich ist,
-– bedeutet, dass die Massnahme nicht erforderlich ist.
-Sicherheitsmassnahmen
+P
+bedeutet, dass die Massnahme für Produktionstätigkeiten erforderlich ist.
+bedeutet, dass die Massnahme für alle Labortätigkeiten erforderlich ist.
+L
+G
+bedeutet, dass die Massnahme für Tätigkeiten in Gewächshäusern erforderlich ist.
+V
+bedeutet, dass die Massnahme für Tätigkeiten in Anlagen mit Tieren erforderlich ist.
+bedeutet, dass die Massnahme für den in Klammern gesetzten Tätigkeitsbereich
+[]
+erforderlich ist, dass jedoch je nach Resultat der Risikobewertung Abweichungen von
+der Massnahme möglich sind.
+–
+bedeutet, dass die entsprechende Massnahme nicht erforderlich ist.
+MSW II/III bedeutet mikrobiologische Sicherheitswerkbank der Klasse II/III.
+HEPA-Filter bedeutet High Efficiency Particulate Air Filter (Hochleistungs-Schwebstofffilter).
 Nr.
+
+Sicherheitsmassnahmen
 
 Sicherheitsstufe
 1
@@ -1458,146 +1246,111 @@ Sicherheitsstufe
 
 4
 
+Gebäude
 1
 
-festes Bauwerk mit wasserdichtem –
-Dach und selbstschliessenden,
-verriegelbaren Türen
+Arbeitsbereich von übrigen
+Bereichen räumlich abgetrennt
 
-+
+– –
+–
+–
 
-+
+P –
+–
+–
 
-+
+P L
+G
+V
+
+P L
+G
+V
 
 2
 
-Arbeitsbereich abgetrennt1
+Zugang zum Arbeitsbereich
+eingeschränkt
 
+– –
+–
 –
 
-–
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
-+
-
-Gebäude
+P L
+G
+V
 
 3
 
-Arbeitsbereich so abgedichtet,
-dass Begasung möglich ist
+Tierhaltungsräume durch
+verriegelbare Türen abgetrennt
 
+– –
 –
+V
 
+– –
 –
+V
 
-+2
+– –
+–
+V
+
+– –
+–
+V
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+nur in Anlagen nur in Anlagen
+mit Wirbelmit Wirbeltieren
+tieren
 
 4
 
-Warnzeichen Biogefährdung
-
+Der Zugang zum Arbeitsbe– –
+reich muss durch eine Schleuse –
+(getrennter Raum) erfolgen.
 –
 
-+
+Die innere Seite der Schleuse muss von
+der äusseren Seite durch Umkleideeinrichtungen, und vorzugsweise durch
+abschliessbare Türen, getrennt sein.
 
-+
-
-+
-
-5
-
-Zugang zum Arbeitsbereich eingeschränkt
-
+– –
+–
 –
 
-+
-
-+
-
-+
-
-6
-
-Eingang zum Arbeitsbereich über
-einen getrennten Raum mit zwei
-verriegelbaren Türen
-
-–
-
-+2
-
-+2
-
-+
-
-7
-
-Sichtfenster oder andere Vorrichtung zur Beobachtung des
-Arbeitsbereichs
-
-–
-
-–
-
-+2
-
-+
-
-8
-
-atmosphärischer Unterdruck des
-Arbeitsbereichs gegenüber der
-unmittelbaren Umgebung
-
-–
-
-–
-
-+2
-
-+
-
-Zu- und Abluft zum Arbeitsbereich HEPA-gefiltert3
-
-–
-
-+3
-
-+4
-
-9
-
-(Entweichen
-von Mikroorganismen
-minimieren)
-
-–
-
-(Entweichen (für die
-von Mikroor- Abluft)
-ganismen
-minimieren)
-
-(für die
-Zu- und
-Abluft)
+Schleusentüren gegenseitig
+verriegelt
 
 19
 
 832.321
 
+Nr.
+
 Sicherheitsmassnahmen
 
 Verhütung von Berufskrankheiten
 
 Sicherheitsstufe
-
-Nr.
-
 1
 
 2
@@ -1606,184 +1359,217 @@ Nr.
 
 4
 
-10 Oberflächen gegen Säuren,
-Laugen, Lösemittel und
-Desinfektionsmittel resistent
+5
 
-+
+Duscheinrichtungen
+in Schleuse
 
-+
-
-+
-
-+
-
-(Werkbank)
-
-(Werkbank)
-
-(Werkbank,
-Fussboden)
-
-(Werkbank,
-Fussboden,
-Decke und
-Wände)
-
+– –
+–
 –
 
+– –
+–
 –
 
-+2
+[P] [L]
+[G]
+[V]
 
-+
+[P] [L]
+[G]
+[V]
 
-12 mikrobiologische Sicherheitswerk- –
-bank, falls mit Mikroorganismen
-gearbeitet wird
+6
 
-+5
+Einrichtung zur persönlichen
+Dekontamination im Arbeitsbereich
 
-+
-
-+
-
-13 Massnahmen gegen die
-Aerosolbildung
-
+– –
+–
 –
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-(Aerosole
-minimieren)
+7
 
-(Aerosole
-verhindern)
+Sichtfenster oder andere
+Vorrichtung zur Beobachtung
+des Arbeitsbereichs
 
-(Aerosole
-verhindern)
-
-14 Autoklav vorhanden
-
-+
-
-+
-
-+5
-
-+
-
-(verfügbar)
-
-(im Gebäude) (im Labor)
-
-(im Labor,
-Durchreicheautoklav)
-
+– –
+–
 –
 
+– –
+–
 –
 
-+5
+[P] [L]
+[G]
+[V]
 
-+
+P L
+G
+V
 
-16 besondere Bekleidung für den
-Arbeitsbereich
+8
 
-+
+Warnzeichen Biogefährdung
 
-+
-
-+
-
-+
-
-(Laborbeklei- (Laborbeklei- (geeignete
-dung)
-dung)
-Schutzkleidung und
-gegebenenfalls Schuhe)
-
-(vollständiger
-Kleider- und
-Schuhwechsel
-vor dem
-Betreten bzw.
-Verlassen)
-
-17 Handschuhe
-
+– –
+–
 –
 
-+6
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-18 regelmässige Desinfektion der
-Arbeitsplätze
+9
 
+Räume mit leicht abwaschbaren P L
+Böden
+–
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+10
+
+Räume mit leicht abwaschbaren – –
+Wänden
+–
 –
 
-+
-
-+
-
-+
-
-+
-
-+
-
-+
-
-+
-
-11 Arbeitsbereich mit kompletter,
-eigener Ausrüstung
-
-15 Duschmöglichkeiten
-Arbeitsorganisation
-
-19 kontaminiertes Ablaufwasser
-
-(minimieren) (minimieren) (vermeiden)
-
-20 Inaktivierung der Mikroorganismen –
-im Ausfluss von Abwaschbecken,
-Leitungen und Duschen
-
-(vermeiden)
-
+– –
+–
 –
 
-+5
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
-21 Inaktivierung der Mikroorganismen –
-in kontaminiertem Material, Abfall (unschädliche
-Entsorgung)
-und an kontaminierten Geräten
+11
 
-+
+Arbeitsbereich so abgedichtet,
+dass Begasung möglich ist
 
-+
+– –
+–
+–
 
-+
-+
-+
-22 Entweichen von Mikroorganismen +
-während des Transports zwischen (minimieren) (minimieren) (verhindern) (verhindern)
-verschiedenen Arbeitsbereichen
+[P] –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+12
+
+Atmosphärischer Unterdruck
+des Arbeitsbereichs gegenüber
+der unmittelbaren Umgebung
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+13
+
+Zuluft zum Arbeitsbereich via
+HEPA-Filter
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+14
+
+Abluft des Arbeitsbereichs
+via HEPA-Filter
+
+– –
+–
+–
+
+– –
+–
+–
+
+P [L]
+[G]
+[V]
+
+P L
+G
+V
+Für Viren, die
+nicht durch
+HEPA-Filter
+zurückgehalten werden,
+sind zusätzliche Massnahmen erforderlich.
 
 20
 
@@ -1792,12 +1578,11 @@ verschiedenen Arbeitsbereichen
 Schutz der Arbeitnehmerinnen und
 Arbeitnehmer vor Gefährdung durch Mikroorganismen
 
+Nr.
+
 Sicherheitsmassnahmen
 
 Sicherheitsstufe
-
-Nr.
-
 1
 
 2
@@ -1806,50 +1591,200 @@ Nr.
 
 4
 
-23 Massnahmen gegen allfällige
-Schädlinge und Ungeziefer
+15
 
-+
+Mikroorganismen müssen in
+einem primären geschlossenen
+System gehalten werden, das
+den Prozess physikalisch ganz
+vom übrigen Arbeitsbereich
+abtrennt. Dieses primäre
+geschlossene System muss
+vollständig innerhalb des
+Arbeitsbereichs sein.
 
-+
+– –
+–
+–
 
-+
+P –
+–
+–
 
-+
+P –
+–
+–
 
-1
-2
-3
-4
-5
+P –
+–
+–
 
-6
+16
 
-in abgetrenntem Gebäude oder im gleichen Gebäude abgetrennt von anderen Bereichen
-mit möglichen Abweichungen, je nach Risikobewertung
-HEPA = High Efficiency Particulate Air
-wenn Viren eingesetzt werden, die nicht durch HEPA-Filter zurückgehalten werden, sind
-zusätzliche Massnahmen für die Abluft erforderlich
-oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, die einen
-sicheren Transfer von kontaminiertem Material in einem Autoklav ausserhalb des Labors
-ermöglichen und ein entsprechendes Schutzniveau gewährleisten
-erforderlich, wenn sich Hautkontakt mit den Mikroorganismen nicht vermeiden lässt
+Der Arbeitsbereich muss so
+gebaut sein, dass er ein allfälliges Austreten des gesamten
+Inhalts des primären geschlossenen Systems auffangen und
+zurückhalten kann.
+
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+17
+
+Anforderungen an die Abluft
+aus dem primären geschlossenen System
+
+– –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+Entweichen
+von Mikroorganismen
+minimieren
+
+Entweichen
+von Mikroorganismen
+verhindern
+
+Entweichen
+von Mikroorganismen
+verhindern
+
+[P] –
+–
+–
+
+[P] –
+–
+–
+
+P –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+Werkbank
+
+Werkbank
+
+Werkbank und
+Fussboden
+
+Werkbank,
+Fussboden,
+Decke und
+Wände
+
+18
+
+Der Arbeitsbereich muss so
+– –
+belüftet sein, dass die Belastung –
+der Luft mit Mikroorganismen
+–
+minimiert wird.
+Ausrüstung
+
+19
+
+Oberflächen gegen Wasser,
+Säuren, Laugen, Lösungs-,
+Desinfektions- und Dekontaminationsmittel resistent
+
+20
+
+Arbeitsbereich mit kompletter,
+eigener Ausrüstung
+
+– –
+–
+–
+
+– –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+21
+
+Mikrobiologische Sicherheitswerkbank (MSW), falls mit
+Mikroorganismen gearbeitet
+wird
+
+– –
+–
+–
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+P L
+G
+V
+MSW III
+inklusive Einund Ausschleusesystem oder MSW
 
 21
 
 832.321
 
-Verhütung von Berufskrankheiten
-
-Tabelle 3
-Zusätzliche Sicherheitsmassnahmen für Tätigkeiten in Anlagen
-mit Tieren
-Als Anlage mit Tieren (Tieranlage) gilt ein Gebäude oder ein Arbeitsbereich innerhalb eines Gebäudes, der Tierhaltungsräume und Labors sowie weitere Räumlichkeiten und Ausrüstungen wie Umkleideräume, Duschen, Autoklaven und Futterlagerungsräume umfasst.
-Legende:
-+ bedeutet, dass die Massnahme erforderlich ist,
-– bedeutet, dass die Massnahme nicht erforderlich ist.
-Sicherheitsmassnahmen
 Nr.
+
+Sicherheitsmassnahmen
+
+Verhütung von Berufskrankheiten
 
 Sicherheitsstufe
 1
@@ -1859,158 +1794,171 @@ Sicherheitsstufe
 3
 
 4
-
-Gebäude
-1
-
-Tieranlage abgetrennt
-
-+
-
-+
-
-+
-
-+
-
-2
-
-Tierhaltungsräume durch verriegel- +
-bare Türen abgetrennt1
-
-+
-
-+
-
-+
-
-3
-
-Tierhaltungsräume mit leicht abwaschbaren Böden und Wänden
-
-+
-
-+
-
-+
-
-+
-
-(Boden)
-
-(Boden)
-
-(Boden und
-Wände)
-
-(Boden und
-Wände)
-
-4
-
-Arbeitsbereich so abgedichtet,
-dass Begasung möglich ist
-
-–
-
-–
-
-+2
-
-+
-
-5
-
-Warnzeichen Biogefährdung
-
-–
-
-+
-
-+
-
-+
-
-6
-
-Zugang zum Arbeitsbereich eingeschränkt
-
-–
-
-+
-
-+
-
-+
-
-7
-
-Zugang zum Arbeitsbereich über
-Schleuse3
-
-–
-
-–
-
-+3
-
-+
-
-8
-
-Sichtfenster oder andere Vorrichtung zur Beobachtung des
-Arbeitsbereichs
-
-–
-
-–
-
-+3
-
-+
-
-9
-
-atmosphärischer Unterdruck des
-Arbeitsbereichs gegenüber der
-unmittelbaren Umgebung
-
-–
-
-–
-
-+3
-
-+
-
-+2
-
-+5
-
-10 Zu- und Abluft zum Arbeitsbereich –
-HEPA-gefiltert4
+II mit Vollschutz;
+bei Tätigkeiten
+mit Tier- und
+Pflanzenpathogenen kann je
+nach Resultat
+der Risikobewertung auf
+den Vollschutz
+verzichtet
+werden.
 
 22
 
-(Entweichen
-von Mikroorganismen
-minimieren)
+23
 
+24
+
+Massnahmen gegen die
+Verbreitung von Aerosolen
+
+Autoklav
+
+Für die jeweilige Tierart
+geeignete Haltungssysteme
+(z.B. Käfige), die leicht zu
+dekontaminieren sind
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+Aerosolverbreitung
+minimieren
+
+Aerosolverbreitung
+verhindern
+
+Aerosolverbreitung
+verhindern
+
+[P] [L]
+[G]
+[V]
+
+[P] [L]
+[G]
+[V]
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+verfügbar
+
+im Gebäude
+
+im Arbeitsbereich
+
+im Arbeitsbereich, Durchreicheautoklav
+
+––
+–
+V
+
+––
+–
+V
+
+––
+–
+V
+
+––
+–
+V
+
+waschbar
+
+dekontaminierbar
+
+dekontaminierbar
+
+dekontaminierbar
+
+– –
+–
 –
 
-(Entweichen (für Abluft)
-von Mikroorganismen
-minimieren)
+25
 
-(für Zuund Abluft)
+Filter an den Isolatoren (Isolator – –
+= durchsichtiger Behälter, in
+–
+dem das Tier inner- oder
+ausserhalb eines Käfigs aufbe- –
+wahrt wird) oder isolierte
+Räume (für grosse Tiere)
+
+– –
+–
+[V]
+
+– –
+–
+V
+
+– –
+–
+V
+
+26
+
+Anforderungen an Dichtungen
+von primären geschlossenen
+Systemen
+
+P –
+–
+–
+
+P –
+–
+–
+
+P –
+–
+–
+
+Entweichen
+von Mikroorganismen
+minimieren
+
+Entweichen
+von Mikroorganismen
+verhindern
+
+Entweichen
+von Mikroorganismen
+verhindern
+
+22
+
+– –
+–
+–
 
 832.321
 
 Schutz der Arbeitnehmerinnen und
 Arbeitnehmer vor Gefährdung durch Mikroorganismen
 
-Sicherheitsmassnahmen
 Nr.
+
+Sicherheitsmassnahmen
 
 Sicherheitsstufe
 1
@@ -2021,184 +1969,222 @@ Sicherheitsstufe
 
 4
 
-Ausrüstung
-11 Oberflächen des Arbeitsbereichs
-gegen Säuren, Laugen, Lösemittel und Desinfektionsmittel
-resistent
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+für Labortätigkeiten:
+Laborbekleidung
 
-(Werkbank)
+für Labortätigkeiten:
+Laborbekleidung
 
-(Werkbank)
-
-(Werkbank
-und Fussboden)
-
-(Werkbank,
-Fussboden,
-Decke und
-Wände)
-
-–
-
-–
-
-+5
-
-+
-
-13 mikrobiologische Sicherheitswerk- –
-bank, falls mit Mikroorganismen
-gearbeitet wird
-
-+5
-
-+
-
-+
-
-12 Arbeitsbereich mit kompletter,
-eigener Ausrüstung
-
-+
-
-+
-
-+
-
-+
-
-(waschbar)
-
-(dekontaminierbar)
-
-(dekontaminierbar)
-
-(dekontaminierbar)
-
-15 Filter an den Isolatoren6 oder
-isolierter Raum
-
-–
-
-+5
-
-+
-
-+
-
-16 Massnahmen gegen die Aerosolbildung
-
-–
-
-+
-
-+
-
-+
-
-(Aerosole
-minimieren)
-
-(Aerosole
-verhindern)
-
-(Aerosole
-verhindern)
-
-17 Autoklav vorhanden
-
-+
-
-+
-
-+7
-
-+
-
-(verfügbar)
-
-(im Gebäude) (im Labor)
-
-(im Labor,
-Durchreicheautoklav)
-
-–
-
-–
-
-+5
-
-+
-
-19 besondere Bekleidung für den
-Arbeitsbereich
-
-+
-
-+
-
-+
-
-+
-
-(Laborbekleidung)
-
-(Laborbekleidung)
-
-(geeignete
+geeignete
 Schutzkleidung und
-gegebenenfalls Schuhe)
+gegebenenfalls
+Schuhe
 
-(vollständiger
+vollständiger
 Kleider- und
 Schuhwechsel
 vor dem
 Betreten bzw.
-Verlassen)
+Verlassen
 
-20 Handschuhe
+P L
+G
+Personenbezogene Schutzmassnahmen V
+sind je nach Tätigkeit und verwendeten
 
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+29
+
+Regelmässige Desinfektion
+der Arbeitsplätze
+
+– –
+–
 –
 
-+8
+P L
+G
+V
 
-+
+P L
+G
+V
 
-+
+P L
+G
+V
 
-21 regelmässige Desinfektion der
-Arbeitsplätze
+30
 
+Inaktivierung der Mikroorganismen im Ausfluss von
+Abwaschbecken, Leitungen
+und Duschen
+
+– –
+–
 –
 
-+
+– –
+–
+–
 
-+
+[P] [L]
+[G]
+[V]
 
-+
+P L
+G
+V
 
-14 für Tierhaltung geeignete Käfige,
-Ställe oder Behälter, die leicht zu
-dekontaminieren sind
-(z. B. Käfige mit wasserundurchlässigem Material)
+31
 
-18 Duschmöglichkeiten
-Sicherheitsorganisation
+Austritt von kontaminiertem
+Ablaufwasser
+
+– –
+[G]
+–
+
+– –
+[G]
+–
+
+– –
+G
+–
+
+– –
+G
+–
+
+minimieren
+
+minimieren
+
+verhindern
+
+verhindern
+
+– –
+[G]
+–
+
+– –
+[G]
+–
+
+– –
+G
+–
+
+– –
+G
+–
+
+minimieren
+
+minimieren
+
+verhindern
+
+verhindern
+
+– –
+–
+–
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+unschädliche
+Entsorgung
+
+im Gebäude;
+(ausser bei
+Abweichung
+des Standortes
+des Autoklaven nach
+Sicherheitsmassnahme
+Nr. 23) als
+Sonderabfall
+entsorgt
+
+im Arbeitsbereich; die
+Inaktivierung
+kann je nach
+Resultat der
+Risikobewertung im
+Gebäude
+erfolgen
+
+im Arbeitsbereich
+
+Arbeitsorganisation
+27
+
+28
+
+Geeignete Bekleidung für den
+Arbeitsbereich
+
+Persönliche Schutzausrüstungen
+Mikroorganismen zu treffen.
+
+32
+
+33
+
+Entweichen von reproduktiven
+Pflanzenteilen über die Luft
+oder über Vektoren
+
+Inaktivierung von Mikroorganismen in kontaminiertem
+Material, Abfall und an kontaminierten Geräten, von Tieren
+und Pflanzen sowie von Prozessflüssigkeit bei Produktionstätigkeiten «P»
 
 23
 
 832.321
 
-Sicherheitsmassnahmen
 Nr.
+
+Sicherheitsmassnahmen
 
 Verhütung von Berufskrankheiten
 
@@ -2211,531 +2197,66 @@ Sicherheitsstufe
 
 4
 
-22 Inaktivierung der
+werden
+können:
+a. kontaminiertes
+Material,
+Tierkadaver
+und diagnostische Proben;
+b. feste Kulturen je nach
+Resultat der
+Risikobewertung
+
+34
+
+Inaktivierung grosser Mengen
+Kulturmedium vor der Entnahme aus den Kulturgefässen
+
+– –
 –
-Mikroorganismen im Ausfluss von
-Abwaschbecken, Leitungen und
-Duschen
-
 –
 
-+2
-
-+
-
+P –
 –
-23 Inaktivierung der
-+
-Mikroorganismen in kontaminier- (unschädliche
-Entsorgung)
-tem Material, Abfall und an
-kontaminierten Geräten
+–
 
-+
+P –
+–
+–
 
-+
+P –
+–
+–
 
-1
-2
-3
+35
 
-4
-5
-6
-7
+Entweichen von Mikroorganismen während des innerbetrieblichen Transports
+zwischen verschiedenen
+Arbeitsbereichen minimieren
+bzw. verhindern
 
-8
+PL
+G
+V
+
+PL
+G
+V
+
+PL
+G
+V
+
+PL
+G
+V
+
+minimieren
+
+minimieren
+
+verhindern
+
+verhindern
 
 24
-
-Räume, in denen normalerweise Zucht- oder Versuchstiere gehalten werden
-mit möglichen Abweichungen, je nach Risikobewertung
-Schleuse = Der Zugang muss durch einen vom kontrollierten Laborbereich getrennten
-Raum erfolgen. Die saubere Seite der Schleuse muss von der anderen Seite durch
-Umkleide- oder Duscheinrichtungen und vorzugsweise durch abschliessbare Türen
-getrennt sein.
-HEPA = High Efficiency Particulate Air
-wenn Viren eingesetzt werden, die nicht durch HEPA-Filter zurückgehalten werden, sind
-zusätzliche Massnahmen für die Abluft erforderlich
-Isolator = durchsichtiger Behälter, in dem das Tier inner- oder ausserhalb eines Käfigs
-aufbewahrt wird; für grosse Tiere können isolierte Räume nötig sein
-oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, die einen
-sicheren Transfer von kontaminiertem Material in einen Autoklav ausserhalb des Labors
-ermöglichen und ein entsprechendes Schutzniveau gewährleisten
-erforderlich, wenn sich Hautkontakt mit den Mikroorganismen nicht vermeiden lässt
-
-832.321
-
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
-
-Tabelle 4
-Zusätzliche Sicherheitsmassnahmen für Tätigkeiten
-in Produktionsanlagen
-Legende:
-+ bedeutet, dass die Massnahme erforderlich ist,
-– bedeutet, dass die Massnahme nicht erforderlich ist.
-Sicherheitsmassnahmen
-Nr.
-
-Sicherheitsstufe
-1
-
-2
-
-3
-
-4
-
-–
-
-+
-
-+
-
-+
-
-+3
-
-+
-
-Gebäude
-1
-
-Arbeitsbereich abgetrennt1
-
-2
-
-Arbeitsbereich so abgedichtet,
-dass Begasung möglich ist
-
-–
-
-+2
-
-3
-
-Warnzeichen Biogefährdung
-
-–
-
-+
-
-+
-
-+
-
-4
-
-Zugang zum Arbeitsbereich eingeschränkt
-
-–
-
-+
-
-+
-
-+
-
-5
-
-Zugang zum Arbeitsbereich über
-Schleuse3
-
-–
-
-–
-
-+3
-
-+
-
-6
-
-Sichtfenster oder andere Vorrichtung zur Beobachtung des
-Arbeitsbereichs
-
-–
-
-–
-
-+3
-
-+
-
-7
-
-atmosphärischer Unterdruck des
-Arbeitsbereichs gegenüber der
-unmittelbaren Umgebung
-
-–
-
-–
-
-+3
-
-+
-
-8
-
-Zu- und Abluft zum Arbeitsbereich –
-HEPA-gefiltert4
-
-–
-
-+
-
-+5
-
-(für die Abluft)(für die Zuund Abluft)
-+3
-(für die Zuluft)
-
-Mikroorganismen müssen in einem –
-primären geschlossenen System
-gehalten werden, das den Prozess
-physikalisch ganz vom übrigen
-Arbeitsbereich abtrennt.
-
-+
-
-+
-
-+
-
-10 Das primäre geschlossene System –
-muss innerhalb des kontrollierten
-Arbeitsbereichs liegen.
-
-+2
-
-+
-
-+
-
-9
-
-25
-
-832.321
-
-Sicherheitsmassnahmen
-
-Verhütung von Berufskrankheiten
-
-Sicherheitsstufe
-
-Nr.
-
-1
-
-2
-
-3
-
-4
-
-11 Der Arbeitsbereich muss so
-gebaut sein, dass er ein allfälliges
-Auslaufen des gesamten Inhalts
-des primären geschlossenen
-Systems auffangen und zurückhalten kann.
-
-+
-
-+
-
-+
-
-+
-
-12 Überwachung der Abgase aus dem –
-primären geschlossenen System
-
-+
-
-+
-
-+
-
-13 Der Arbeitsbereich muss so
-–
-belüftet sein, dass die Kontamination der Luft minimiert wird.
-
-+6
-
-+6
-
-+
-
-(Entweichen (Entweichen (Entweichen
-von Mikroor- von Mikroor- von Mikroorganismen
-ganismen
-ganismen
-minimieren) verhindern) verhindern)
-
-Ausrüstung
-14 Oberflächen gegen Säuren,
-Laugen, Lösemittel und
-Desinfektionsmittel resistent
-
-+
-
-+
-
-+
-
-+
-
-(Werkbank)
-
-(Werkbank)
-
-(Werkbank
-und Fussboden)
-
-(Werkbank,
-Fussboden,
-Decke und
-Wände)
-
-15 Arbeitsbereich mit kompletter,
-eigener Ausrüstung
-
-–
-
-–
-
-+2
-
-+
-
-16 mikrobiologische Sicherheitswerk- –
-bank
-
-+2
-
-+
-
-+
-
-17 Massnahmen gegen die
-Aerosolbildung
-
-–
-
-+2
-
-+
-
-+
-
-(Aerosole
-minimieren)
-
-(Aerosole
-verhindern)
-
-(Aerosole
-verhindern)
-
-18 Autoklav vorhanden
-
-+
-
-+
-
-+6
-
-+
-
-(verfügbar)
-
-(im Gebäude) (im Labor)
-
-(Im Labor,
-Durchreicheautoklav)
-
-–
-
-+
-
-+
-
-19 Anforderungen an Dichtungen
-
-+
-
-(Entweichen (Entweichen (Entweichen
-von Mikroor- von Mikroor- von Mikroorganismen
-ganismen
-ganismen
-minimieren) verhindern) verhindern)
-
-Arbeitsorganisation
-20 besondere Bekleidung für den
-Arbeitsbereich
-
-26
-
-+
-
-+
-
-+
-
-+
-
-(Laborbekleidung)
-
-(Laborbekleidung)
-
-(geeignete
-Schutzkleidung und
-gegebenenfalls Schuhe)
-
-(vollständiger
-Kleider- und
-Schuhwechsel
-vor dem
-Betreten bzw.
-Verlassen)
-
-832.321
-
-Schutz der Arbeitnehmerinnen und
-Arbeitnehmer vor Gefährdung durch Mikroorganismen
-
-Sicherheitsmassnahmen
-
-Sicherheitsstufe
-
-Nr.
-
-1
-
-2
-
-3
-
-4
-
-21 Duschpflicht beim Verlassen des
-Arbeitsbereichs
-
-–
-
-–
-
-+2
-
-+
-
-22 Handschuhe
-
-–
-
-+7
-
-+
-
-+
-
-23 regelmässige Desinfektion der
-Arbeitsplätze
-
-–
-
-+
-
-+
-
-+
-
-24 Aerosolverhinderung während der –
-Probenahme, des Einbringens von
-Material in ein primäres geschlossenes System oder der Entnahme
-von solchem Material
-
-+
-
-+
-
-+
-
-–
-
-+
-
-+
-
-+
-
-26 Inaktivierung der
-–
-Mikroorganismen im Abwasser von
-Abwaschbecken, Leitungen und
-Duschen
-
-–
-
-+2
-
-+
-
-–
-27 Inaktivierung der
-+
-Mikroorganismen in kontaminier- (unschädliche
-tem Material, Abfall und an konta- Entsorgung)
-minierten Geräten, einschliesslich
-der Prozessflüssigkeit
-vor der endgültigen Abgabe
-
-+
-
-+
-
-25 Inaktivierung grosser Mengen
-Kulturmedium vor der Entnahme
-aus dem primären geschlossenen
-System
-
-1
-2
-3
-
-4
-5
-6
-
-7
-
-(Entweichen (Entweichen (Entweichen
-von Mikroor- von Mikroor- von Mikroorganismen
-ganismen
-ganismen
-minimieren) verhindern) verhindern)
-
-in abgetrenntem Gebäude oder im gleichen Gebäude abgetrennt von anderen Bereichen
-mit möglichen Abweichungen, je nach Risikobewertung
-Schleuse = Der Zugang muss durch einen vom kontrollierten Laborbereich getrennten
-Raum erfolgen. Die saubere Seite der Schleuse muss von der anderen Seite durch
-Umkleide- oder Duscheinrichtungen und vorzugsweise durch abschliessbare Türen
-getrennt sein.
-HEPA = High Efficiency Particulate Air
-wenn Viren eingesetzt werden, die nicht durch HEPA-Filter zurückgehalten werden, sind
-zusätzliche Massnahmen für die Abluft erforderlich
-oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, die einen
-sicheren Transfer von kontaminiertem Material in einen Autoklav ausserhalb des Labors
-ermöglichen und ein entsprechendes Schutzniveau gewährleisten
-erforderlich, wenn sich Hautkontakt mit den Mikroorganismen nicht vermeiden lässt
-
-27
-
-832.321
-
-28
-
-Verhütung von Berufskrankheiten
