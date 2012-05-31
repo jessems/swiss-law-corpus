@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/2184/show_as_json"
+version: "2012-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/3905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Base
 
 (Arbeitszeitverordnung)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2012)
+Vom 6. Juli 2004 (Stand 1. Juni 2012)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -25,9 +25,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung Basel-Stadt. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle vom Regierungsrat genehmigte Erlasse bestehen.
-
-[^1]
+<sup>1</sup> Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung Basel-Stadt. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle vom Regierungsrat genehmigte Erlasse bestehen.[^1]
 
 <sup>2</sup> Die Organisationseinheit legt nach Mitsprache der Mitarbeiterinnen und Mitarbeiter und mit der Genehmigung des Departements bzw. des Betriebs oder der Direktion das für die Ausführungen zum Arbeitszeitmodell erforderliche Reglement fest. Die Zuständigkeiten werden von den Departementen bzw. den Betrieben oder Direktionen geregelt.
 
@@ -306,9 +304,9 @@ beschliesst:
 
 # 3. Ausrichtung von Zulagen bei Krankheit, Berufs- und Nichtberufsunfall
 
-###### § 39
+###### § 39 \*
 
-<sup>1</sup> Die in dieser Verordnung geregelten Nacht-, Sonn- und Feiertagszulagen, die regelmässig bezogen werden, werden bei Krankheit ab dem 15. Tag und bei Berufs- und Nichtberufsunfall ab dem 4. Tag weiter ausgerichtet.
+<sup>1</sup> Die in dieser Verordnung geregelten Nacht-, Sonn-, Feiertags- undPikettdienstzulagen, die regelmässig bezogen werden, werden bei Krankheit ab dem 15. Tag und bei Berufs- und Nichtberufsunfall ab dem 4. Tag weiter ausgerichtet.
 
 ## 4. Ausrichtung von Geldzulagen während Ferien, Schwangerschafts- und Mutterschaftsurlaub und obligatorischen Dienstleistungen \*
 
@@ -385,7 +383,7 @@ beschliesst:
 
 <sup>1</sup> Mitarbeitende der Lohnklassen 16–28 kompensieren Überstundenarbeit im möglichen Rahmen durch entsprechende Ersatzfreizeit ohne Zuschlag. Eine Barauszahlung ist nicht möglich.
 
-<sup>2</sup> Sofern in besonderen Fällen regelmässig oder während längerer Zeit Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann die Departementsleitung bzw. Direktion oder Betriebsleitung gemäss § 15 des Lohngesetzes eine angemessene Vergütung zusprechen.
+<sup>2</sup> Sofern in besonderen Fällen regelmässig oder während längerer Zeit Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann die Departementsleitung bzw. Direktion oder Betriebsleitung für Funktionen in den Lohnklassen 16–19 nach den Grundsätzen von § 44 dieser Verordnung die Auszahlung von maximal 50% der nicht kompensierbaren Überstunden veranlassen. Der Rest verfällt ohne Vergütung. \*
 
 ###### § 49 Abweichende Regelungen
 
@@ -428,8 +426,10 @@ KB 10.07.2004
 | 11.05.2010 | 20.05.2010 | § 45 | Titel geändert | - |
 | 11.05.2010 | 20.05.2010 | § 45a | eingefügt | - |
 | 22.05.2012 | 01.01.2012 | § 14 | totalrevidiert | - |
+| 22.05.2012 | 01.06.2012 | § 39 | totalrevidiert | - |
 | 22.05.2012 | 01.01.2012 | Titel 4. | eingefügt | - |
 | 22.05.2012 | 01.01.2012 | § 39a | eingefügt | - |
+| 22.05.2012 | 01.06.2012 | § 48 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -446,11 +446,13 @@ KB 10.07.2004
 | § 28 | 08.01.2008 | 01.01.2008 | Titel geändert | - |
 | § 30 | 11.05.2010 | 20.05.2010 | Titel geändert | - |
 | § 31 | 08.01.2008 | 01.01.2008 | Titel geändert | - |
+| § 39 | 22.05.2012 | 01.06.2012 | totalrevidiert | - |
 | Titel 4. | 22.05.2012 | 01.01.2012 | eingefügt | - |
 | § 39a | 22.05.2012 | 01.01.2012 | eingefügt | - |
 | § 40 Abs. 1, lit. b) | 11.05.2010 | 20.05.2010 | geändert | - |
 | § 44 | 11.05.2010 | 20.05.2010 | Titel geändert | - |
 | § 45 | 11.05.2010 | 20.05.2010 | Titel geändert | - |
 | § 45a | 11.05.2010 | 20.05.2010 | eingefügt | - |
+| § 48 Abs. 2 | 22.05.2012 | 01.06.2012 | geändert | - |
 
-[^1]: § 1 Abs. 1: Vgl. hiezu 1. RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschchauffeusen und -chauffeure; 2. RRB vom 20. 3. 2012 i.S. Arbeitszeitreglement Schichtdienst Berufsfeuerwehr.
+[^1]: § 1 Abs. 1: Vgl. hiezu 1. RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschchauffeusen und -chauffeure; 2. RRB vom 20. 3. 2012 i.S. Arbeitszeitreglement Schichtdienst Berufsfeuerwehr (mit Änderung gemäss RRB vom 28. 6. 2016).
