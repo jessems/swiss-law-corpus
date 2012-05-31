@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM)"
 short: "OStrM"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20110101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli strumenti di misurazione
 
 941.210
 
-del 15 febbraio 2006 (Stato 1° gennaio 2011)
+del 15 febbraio 2006 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 10, 15, 16 capoverso 2 e 20 della legge federale del
@@ -704,15 +704,7 @@ Art. 34
 METAS
 
 Il METAS svolge in particolare i compiti seguenti:
-a.
-
-è l’autorità designatrice dei servizi svizzeri che eseguono procedure di valutazione della conformità secondo il capitolo 2 sezione 3;
-
-b.
-
-sorveglia i servizi di valutazione della conformità e provvede allo scambio di
-informazioni;
-
+a. e b. ...7
 c.
 
 è competente per l’assistenza amministrativa internazionale ai sensi
@@ -732,11 +724,8 @@ f.
 
 decide le modalità d’esecuzione della verificazione;
 
-g.7
-
-è competente per verificare gli strumenti di misurazione delle categorie per
+g.8 è competente per verificare gli strumenti di misurazione delle categorie per
 le quali gli uffici di verificazione non sono competenti.
-
 h.
 
 assiste e ispeziona gli uffici di verificazione e i laboratori di verificazione;
@@ -757,12 +746,18 @@ Art. 36
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 dicembre 19848 sulle verificazioni è abrogata.
+L’ordinanza del 17 dicembre 19849 sulle verificazioni è abrogata.
+Art. 37
 
-7
+Disposizioni transitorie
 
+Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 198410 sulle verificazioni rimangono in vigore. Sulla base di tali ammissioni, nuovi strumenti di misura7
 8
 
+9
+
+Abrogate dal n. IV 2 dell’O del 9 mag. 2012, con effetto dal 1° giu. 2012
+(RU 2012 2887).
 Nuovo testo giusta il n. I 3 dell'O dell'8 set. 2010 concernente la modifica di determinate
 disposizioni riguardanti gli strumenti di misurazione delle immissioni sonore, in vigore
 dal 1° gen. 2011 (RU 2010 4489).
@@ -771,13 +766,10 @@ dal 1° gen. 2011 (RU 2010 4489).
 11
 
 941.210
-Art. 37
 
 Commercio
 
-Disposizioni transitorie
-
-Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 19849 sulle verificazioni rimangono in vigore. Sulla base di tali ammissioni, nuovi strumenti di misurazione possono essere immessi sul mercato e sottoposti a verificazione iniziale ancora
+zione possono essere immessi sul mercato e sottoposti a verificazione iniziale ancora
 per 10 anni.
 Art. 38
 
@@ -785,7 +777,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
 
-9
+10
 
 12
 
@@ -1212,7 +1204,7 @@ da una scala, accompagnati dall’unità di misura.
 9.7
 
 Le unità di misura impiegate e i rispettivi simboli devono essere conformi
-alle disposizioni dell’ordinanza del 23 novembre 199410 sulle unità.
+alle disposizioni dell’ordinanza del 23 novembre 199411 sulle unità.
 
 9.8
 
@@ -1255,7 +1247,7 @@ servizi di pubblica utilità, esso deve essere munito di un visualizzatore
 metrologicamente controllato facilmente accessibile al consumatore senza
 alcun ausilio. Il valore indicato dal visualizzatore è il risultato della misurazione che costituisce la base su cui è calcolato l’importo da corrispondere.
 
-10
+11
 
 20
 

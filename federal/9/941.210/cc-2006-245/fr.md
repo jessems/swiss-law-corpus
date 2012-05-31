@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)"
 short: "OIMes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20110101-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les instruments de mesure
 
 941.210
 
-du 15 février 2006 (Etat le 1er janvier 2011)
+du 15 février 2006 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 10, 15, 16, al. 2, et 20 de la loi fédérale du 9 juin 1977
@@ -730,16 +730,7 @@ Art. 34
 METAS
 
 Le METAS remplit notamment les tâches suivantes:
-a.
-
-il est l’autorité de désignation pour les organismes suisses qui effectuent les
-procédures d’évaluation de la conformité définies au chap. 2, section 3;
-
-b.
-
-il surveille les organismes d’évaluation de la conformité et assure l’échange
-d’informations;
-
+a. et b. …7
 c.
 
 il est compétent pour l’entraide administrative internationale dans le cadre
@@ -757,10 +748,7 @@ f.
 
 il fixe les modalités de la vérification;
 
-g.7
-
-il est compétent en matière de vérification des instruments de mesure appartenant à des catégories ne relevant pas de la compétence des offices de vérification;
-
+g.8 il est compétent en matière de vérification des instruments de mesure appartenant à des catégories ne relevant pas de la compétence des offices de vérification;
 h.
 
 il encadre et surveille les offices de vérification et les laboratoires de vérification;
@@ -777,10 +765,13 @@ Entraide administrative
 L’autorité fédérale compétente peut exiger de l’administration des douanes l’annonce de l’importation d’instruments de mesure déterminés pour une durée définie.
 
 7
+8
 
-Nouvelle teneur selon le ch. I 3 de l’O du 8 sept. 2010 portant modification de certaines
-dispositions concernant les instruments de mesure des émissions sonores, en vigueur
-depuis le 1er janv. 2011 (RO 2010 4489).
+Abrogées par le ch. IV 2 de l’O du 9 mai 2012, avec effet au 1er juin 2012
+(RO 2012 2887).
+Nouvelle teneur selon le ch. I 3 de l’O du 8 sept. 2010 portant mod. de certaines disp.
+concernant les instruments de mesure des émissions sonores, en vigueur depuis
+le 1er janv. 2011 (RO 2010 4489).
 
 11
 
@@ -791,12 +782,12 @@ Commerce
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 décembre 1984 sur les vérifications8 est abrogée.
+L’ordonnance du 17 décembre 1984 sur les vérifications9 est abrogée.
 Art. 37
 
 Dispositions transitoires
 
-Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les vérifications9 demeurent valables. En vertu de telles approbations, des instruments de
+Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les vérifications10 demeurent valables. En vertu de telles approbations, des instruments de
 mesure neufs peuvent être mis sur le marché et être soumis à la vérification initiale
 encore pendant dix ans.
 Art. 38
@@ -805,8 +796,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
-8
 9
+10
 
 12
 
@@ -1253,7 +1244,7 @@ accompagnée d’une unité de mesure.
 9.7
 
 Les unités de mesure utilisées et leurs symboles doivent être conformes aux
-dispositions de l’ordonnance du 23 novembre 1994 sur les unités10.
+dispositions de l’ordonnance du 23 novembre 1994 sur les unités11.
 
 9.8
 
@@ -1295,7 +1286,7 @@ au mesurage dans le domaine des services d’utilité publique, celui-ci doit en
 tout état de cause être équipé d’un système d’affichage contrôlé métrologiquement accessible au consommateur sans outils. Les résultats délivrés par
 cet affichage servent de base pour la détermination du prix à payer.
 
-10
+11
 
 20
 
