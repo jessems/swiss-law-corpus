@@ -1,0 +1,3861 @@
+---
+jurisdiction: "CH"
+sr: "814.911"
+eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
+title: "Verordnung vom 10. September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)"
+lang: "en"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20120601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20120601-en-pdf-a.pdf"
+format: "pdf"
+---
+
+814.911
+English is not an official language of the Swiss Confederation. This translation is
+provided for information purposes only and has no legal force.
+
+Ordinance
+on the Handling of Organisms in the Environment
+(Release Ordinance, RO)*
+of 10 September 2008 (Status as of 1 June 2012)
+
+Please note: this translation does not yet include the amendments of 1.1.2016
+
+The Swiss Federal Council,
+in accordance with Article 29c paragraphs 2 and 3, 29d paragraphs 2 and 4, 29f, 38
+paragraph 3, 39 paragraph 1, 41 paragraphs 2 and 3, 44 paragraph 3, 46 paragraphs 2
+and 3, 48 paragraph 2 and 59b of the Environmental Protection Act of 7 October
+19831 (EPA)
+with Article 11 paragraph 2, 12 paragraph 2, 14, 17 paragraphs 1, 2, 4 and 5, 19, 20
+paragraphs 1–3, 24 paragraphs 2 and 3, 25 and 34 of the Gene Technology Act of 21
+March 20032 (GTA)
+and Article 29a paragraphs 2 and 3 as well as 29d of the Epidemics Act of 18
+December 19703
+as well as in implementation of Articles 8 and 19 of the Convention on Biological
+Diversity of 5 June 19924
+ordains:
+
+Chapter 1:
+
+General Provisions
+
+Art. 1
+
+Purpose
+
+1 The purpose of this Ordinance is to protect human beings, animals and the envi-
+
+ronment, as well as biological diversity and the sustainable use thereof, from hazards
+or impairment caused by handling organisms, their metabolic products and wastes.
+2 It also aims, during the handling of genetically modified organisms, their metabolic
+
+products and wastes, to guarantee consumers’ freedom of choice and protect production that does not use genetically modified organisms.
+
+AS 2008 4377
+1
+SR 814.01
+2
+SR 814.91
+3
+SR 818.101
+4
+SR 0.451.43
+
+1
+
+814.911
+Art. 2
+
+Protection of the Ecological Balance
+
+Scope and area of validity
+
+1 This Ordinance regulates the handling of organisms, their metabolic products and
+
+wastes in the environment, in particular the handling of genetically modified, pathogenic or alien organisms.
+2 Handling organisms in contained systems is regulated by the Containment Ordi-
+
+nance of 9 May 20125.6
+3 The
+
+protection of personnel working with microorganisms is regulated by the
+Ordinance of 25 August 19997 on Protection of Employees from Dangerous Organisms.
+
+4 The marketing of pathogenic organisms:
+
+a.
+
+for application as plant protection products in agriculture is regulated by the
+Plant Protection Products Ordinance of 18 May 20058;
+
+b.
+
+for application as biocidal products, the Biocidal Products Ordinance of
+18 May 20059.
+
+5 For the marketing of alien insects, mites and nematodes for use as plant protection
+
+products in agriculture as well as for experimental releases of such organisms, the
+Ordinance of 18 May 2005 on Plant Protection Products applies.
+6 This Ordinance does not apply to uses of organisms:
+
+a.
+
+in clinical trials on human beings;
+
+b.
+
+which are listed in Annexes 1 and 2 of the Plant Protection Ordinance of
+28 February 200110.
+
+Art. 3
+
+Definitions
+
+1 In this Ordinance:
+
+a.
+
+organisms means cellular or non-cellular biological entities capable of replication or of transferring genetic material. Mixtures and articles and products
+containing such entities are also regarded as organisms;
+
+b.11 microorganisms means microbiological entities, in particular bacteria, algae,
+fungi, protozoa, viruses and viroids; cell cultures, parasites, prions and biologically active genetic material are also regarded as microorganisms;
+
+5
+6
+7
+8
+9
+10
+11
+
+2
+
+c.
+
+small invertebrates means arthropods, annelids, nematodes and flatworms;
+
+d.
+
+genetically modified organisms means organisms in which the genetic material has been altered by methods of gene technology in accordance with An-
+
+SR 814.912
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+SR 832.321
+SR 916.161
+SR 813.12
+SR 916.20
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+
+Release Ordinance
+
+814.911
+
+nex 1, in a way that does not occur under natural conditions by crossing or
+natural recombination, as well as pathogenic or alien organisms that have also been genetically modified;
+e.12 pathogenic organisms means organisms that can cause diseases in human
+beings, livestock and useful plants, in wild flora or fauna or other organisms,
+as well as alien organisms that are also pathogenic;
+f.13 alien organisms means organisms of a species, sub-species or lower taxonomic level that:
+1. as a species, do not occur in Switzerland, the other EFTA and EU
+member states (not including overseas areas) in their wild form,
+2. have not undergone selection for use in agriculture or horticultural production to such an extent that their viability in the wild is reduced;
+g.14 …
+h.
+
+invasive alien organisms means alien organisms of which it is known or
+should be assumed that they will spread in Switzerland and could achieve
+such a high population density that biological diversity or the sustainable use
+thereof could be impaired or human beings, animals and the environment
+could be endangered;
+
+i.
+
+handling of organisms in the environment means any deliberate activity using organisms that takes place outside a contained system, in particular culturing, processing, multiplication, modification, experimental release, marketing, transport, storage or disposal;
+
+j.
+
+direct handling of organisms in the environment means handling organisms
+in the environment, not including the handling of therapeutic products, foodstuffs and animal feedstuffs;
+
+k.
+
+marketing means the transfer of organisms to third parties in Switzerland for
+use in the environment, in particular by sale, exchange, giving as a gift, renting, lending or sending on approval, as well as their import for the use in the
+environment.
+
+2 Transfer of organisms in order to carry out an experimental release does not count
+
+as marketing.
+
+12
+13
+14
+
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+Repealed by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, with effect
+from 1 June 2012 (AS 2012 2777).
+
+3
+
+814.911
+
+Protection of the Ecological Balance
+
+Chapter 2:
+Requirements for the Handling of Organisms in the Environment
+Section 1: General Requirements for Handling Organisms
+Art. 4
+
+Self-supervision for marketing
+
+1 Any person who intends to market organisms for use in the environment must first:
+
+a.
+
+assess the possible hazards and impairments caused by the organisms, their
+metabolic products and wastes to human beings, animals or the environment
+as well as to biological diversity or the sustainable use thereof; and
+
+b.
+
+arrive at a justifiable conclusion that no such hazards and impairments are to
+be expected.
+
+2 The assessment referred to in paragraph 1 letter a must in particular consider:
+
+a.
+
+the organisms’ potential for survival, dissemination and replication in the
+environment;
+
+b.
+
+possible interactions with other organisms and communities as well as impacts on habitats.
+
+Art. 5
+
+Informing the recipients
+
+Any person marketing organisms for use in the environment must:
+a.
+
+inform the recipient of the identity of the organisms, their metabolic products and wastes, as well as of their properties in relation to public health and
+the environment;
+
+b.
+
+instruct the recipient in such a way that handling the organisms in the environment in accordance with the regulations and the instructions will not endanger human beings, animals or the environment, or impair biological diversity or the sustainable use thereof;
+
+c.
+
+instruct the recipient as to the safety measures to be taken in the event of unintentional release.
+
+Art. 6
+
+Taking due care
+
+1 Any person handling organisms in the environment in ways other than marketing
+
+must take all due care to ensure that organisms, their metabolic and waste products:
+a.
+
+cannot endanger human beings, animals or the environment;
+
+b.
+
+do not impair biological diversity or the sustainable use thereof.
+
+2 In particular, applicable regulations as well as the distributor’s instructions and
+
+recommendations must be followed.
+
+4
+
+Release Ordinance
+
+814.911
+
+Section 2:
+Requirements for Handling Genetically Modified Organisms
+Art. 7
+
+Protection of human beings, animals, the environment and biological
+diversity from genetically modified organisms
+
+1 The handling of genetically modified organisms in the environment must be car-
+
+ried out in such a manner that it neither endangers human beings, animals and the
+environment nor impairs biological diversity or the sustainable use thereof, and in
+particular so that:
+a.
+
+the health of human beings and animals cannot be endangered, in particular
+by toxic or allergenic substances or through the spread of antibiotic resistances;
+
+b.
+
+the genetically modified organisms cannot spread or multiply in an uncontrolled way in the environment;
+
+c.
+
+no undesired properties can be permanently passed on to other organisms;
+
+d.
+
+populations of protected organisms, in particular those included in the Red
+Lists, or organisms that are important for the ecosystem in question, in particular those that are important for the growth and reproduction of plants, are
+not affected;
+
+e.
+
+no species of non-target organisms can be endangered;
+
+f.
+
+the material balance of the environment is not severely or permanently impaired;
+
+g.
+
+important functions of the ecosystem in question, in particular the fertility of
+the soil, are not severely or permanently impaired;
+
+h.
+
+in experimental releases, none of the new properties based on genetic modification can be permanently passed on to wild flora or fauna.
+
+2 Genetically modified organisms may not be directly handled in the environment,
+
+if:
+a.15 they are classified into Group 3 or 4 in accordance with Article 6 of the Containment Ordinance of 9 May 201216;
+
+15
+16
+
+b.
+
+they contain genes resistant to antibiotics inserted by gene technology that
+are authorised for use in human and veterinary medicine;
+
+c.
+
+the recipient organisms used for the genetic modification are invasive.
+
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+SR 814.912
+
+5
+
+814.911
+Art. 8
+
+Protection of the Ecological Balance
+
+Protecting habitats and landscapes that are particularly sensitive or
+worthy of protection against genetically modified organisms
+
+1 In habitats and landscapes that are particularly sensitive or worthy of protection,
+
+the direct handling of genetically modified organisms is permissible only if it serves
+to prevent or eliminate hazards to human beings, animals, the environment, biological diversity or the sustainable use thereof, or impairments to the same. For areas in
+accordance with paragraph 2 letters a, e and f, deviating provisions in the applicable
+protection regulations are reserved.
+2 Habitats and landscapes that are particularly sensitive or worthy of protection are:
+
+a.
+
+areas that are designated nature reserves, on the basis of federal or cantonal
+law;
+
+b.
+
+surface waters and a strip 3 m wide along or around them;
+
+c.
+
+subterranean waters and catchment areas S1 and, for microorganisms,
+catchment areas S2 of groundwater protection zones (Art. 29 para. 2 of the
+Water Protection Ordinance of 28 October 199817);
+
+d.
+
+forests;
+
+e.
+
+nature reserves in accordance with Article 11 of the Hunting Act of 20 June
+198618;
+
+f.
+
+areas under landscape protection in accordance with federal or cantonal law.
+
+Art. 9
+
+Protection of production that does not use genetically modified
+organisms
+
+1 Any person who handles genetically modified organisms directly in the environ-
+
+ment must take the required technical, organisational and staffing measures to prevent undesired mixing with non-genetically modified organisms; in particular, he or
+she must:
+a.
+
+observe the required distances for production that does not use genetically
+modified organisms;
+
+b.
+
+clean all equipment and machines thoroughly after use in accordance with
+recognised methods, if they are also used for non-genetically modified organisms;
+
+c.
+
+take precautions to prevent losses of genetically modified organisms;
+
+d.
+
+keep the relevant information about the handling and forward it to the recipients in an appropriate form.
+
+2 Any person who handles genetically modified organisms directly in the environ-
+
+ment must, in exceptional events, document losses of genetically modified organisms and take appropriate measures to restore the original conditions.
+
+17
+18
+
+6
+
+SR 814.201
+SR 922.0
+
+Release Ordinance
+
+814.911
+
+3 Any person who markets genetically modified organisms must have an appropriate
+
+quality control system, which ensures, in particular, that:
+a.
+
+weak points at which mixtures or confusions could occur are recognised;
+
+b.
+
+the required technical, organisational and staffing measures to prevent mixtures are established and enforced;
+
+c.
+
+regular checks are carried out to examine the workability of the measures;
+
+d.
+
+the persons responsible are adequately trained;
+
+e.
+
+complete records are kept.
+
+4 Any person who markets genetically modified organisms or products made from
+
+such organisms must:
+a.
+
+provide written information of the corresponding unique identifier, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of
+14 January 200419 establishing a system for the development and assignment
+of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics, if the
+organisms and products require labelling in accordance with Article 10;
+
+b.
+
+provide the name and address of the person from whom further information
+can be obtained;
+
+c.
+
+forward all further relevant information that comes from their own supplier,
+in particular such information about the properties of the organisms, if it is
+significant for the protection of production that does not use genetically
+modified organisms, and information about the handling in the environment,
+to prevent the provisions on the protection of production that does not use
+genetically modified organisms being contravened.
+
+5 Any person who markets genetically modified organisms or products made from
+
+such organisms must keep the following details for five years:
+a.
+
+the information in accordance with paragraph 4;
+
+b.
+
+the name and address of the recipient, but not those of the consumers;
+
+c.
+
+the name and address of the supplier.
+
+6 Corresponding provisions in the legislation on foodstuffs and agriculture are re-
+
+served.
+Art. 10
+
+Labelling of genetically modified organisms
+
+1 Any person who markets genetically modified organisms must inform the recipient
+
+of the nature of the organisms through an easily recognisable label, with the note
+“genetically modified”.
+2 Labelling may be waived for mixtures, articles and products that contain genetical-
+
+ly modified organisms if it is demonstrated that the mixtures, articles and products
+19
+
+ABl. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from FOEN,
+3003 Bern.
+
+7
+
+814.911
+
+Protection of the Ecological Balance
+
+contain only unintentional traces of authorised genetically modified organisms. The
+content of such traces may not:
+a.
+
+exceed 0.1 percent by mass for mixtures, articles and products that are handled directly in the environment;
+
+b.
+
+exceed 0.9 percent by mass for all other mixtures, articles and products.
+
+3 The corresponding requirements for the labelling of mixtures, articles and products
+
+that contain genetically modified organisms stipulated by the regulations on therapeutic products and agriculture are reserved.
+4 The requirements for foodstuffs guaranteeing freedom of choice for consumers are
+
+regulated in the legislation on foodstuffs.
+Art. 11
+
+Liability guarantee for genetically modified organisms
+
+1 Any person who intends to release genetically modified organisms that require a
+
+licence for experimental purposes (Art. 17) must guarantee sufficient financial
+reserves for determining, preventing or correcting possible hazards or impairments
+caused by genetically modified organisms.
+2 Any person who intends to release genetically modified organisms that require a
+
+licence for experimental purposes must guarantee legal liability:
+a.
+
+of 10 million Swiss francs to cover damage to persons or property (Art. 30
+GTA); and
+
+b.
+
+of 1 million Swiss francs to cover damage to the environment (Art. 31
+GTA).
+
+3 Any person who intends to market organisms for direct handling in the environ-
+
+ment for the first time must guarantee legal liability:
+a.
+
+of 20 million Swiss francs to cover damage to persons or property (Art. 30
+GTA); and
+
+b.
+
+of 2 million Swiss francs to cover damage to the environment (Art. 31
+GTA).
+
+4 The obligation to guarantee liability can be fulfilled:
+
+a.
+
+by taking out insurance from an insurance company that is authorised to do
+business in Switzerland;
+
+b.
+
+by providing securities of equivalent value.
+
+5 The following are exempt from this guarantee of liability:
+
+8
+
+a.
+
+the Federal Government, its public corporations and institutions;
+
+b.
+
+the cantons as well as their public corporations and institutions, where the
+cantons cover their liabilities.
+
+Release Ordinance
+
+814.911
+
+6 The person who guarantees liability must notify the competent executive authority
+
+of the start, suspension and termination of the guarantee.20
+7 The suspension and termination of the guarantee, unless previously replaced by a
+
+different guarantee, shall become effective 60 days after receipt of notification by
+the competent executive authority.21
+
+Section 3:
+
+Requirements for Handling Pathogenic Organisms
+
+Art. 12
+
+Protection of human beings, animals, the environment and biological
+diversity from pathogenic organisms
+
+1 The handling of pathogenic organisms in the environment must be carried out in
+
+such a manner that it neither endangers human beings, animals or the environment
+nor impairs biological diversity or the sustainable use thereof, and in particular so
+that:
+a.
+
+the health of human beings and animals cannot be endangered, in particular
+not by toxic or allergenic substances or through the spread of antibiotic resistances;
+
+b.
+
+the organisms cannot spread or multiply in an uncontrolled way in the environment;
+
+c.
+
+populations of protected organisms are not impaired, in particular those included in the Red Lists, or organisms that are important for the ecosystem in
+question, in particular those that are important for the growth and reproduction of plants;
+
+d.
+
+no species of non-target organisms species can be endangered;
+
+e.
+
+the material balance of the environment is not severely or permanently impaired;
+
+f.
+
+important functions of the ecosystem in question, in particular the fertility of
+the soil, are not severely or permanently impaired.
+
+2 Pathogenic organisms which are classified into Groups 3 or 4 in accordance with
+
+Article 6 of the Containment Ordinance of 9 May 201222, or which are invasive,
+may not be handled directly in the environment.23
+
+20
+21
+22
+23
+
+Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+SR 814.912
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+
+9
+
+814.911
+Art. 13
+
+Protection of the Ecological Balance
+
+Protecting habitats that are particularly sensitive or worthy of
+protection against pathogenic organisms
+
+1 In habitats that are particularly sensitive or worthy of protection in accordance with
+
+Article 8 paragraph 2 letters a–d, the direct handling of pathogenic organisms is
+permissible only if it serves to prevent or eliminate hazards to human beings, animals, the environment, biological diversity or the sustainable use thereof, or impairments to the same.
+2 For areas in accordance with Article 8 paragraph 2 letter a, deviating provisions in
+
+the applicable protection regulations are reserved.
+Art. 14
+
+Liability guarantee for pathogenic organisms
+
+1 Any person who intends to release pathogenic organisms that require a licence for
+
+experimental purposes (Art. 17) must guarantee sufficient financial reserves for
+determining, preventing or correcting possible hazards or impairments caused by
+such organisms.
+2 Any person who intends to release pathogenic organisms that require a licence for
+
+experimental purposes must guarantee legal liability:
+a.
+
+of 1 million Swiss francs to cover damage to persons or property (Art. 59abis
+para. 1 EPA); and
+
+b.
+
+of 100,000 Swiss francs to cover damage to the environment (Art. 59abis para. 9 EPA).
+
+3 Any person who intends to market such organisms for direct handling in the environment for the first time must guarantee legal liability:
+
+a.
+
+of 2 million Swiss francs to cover damage to persons or property (Art. 59abis
+para. 1 EPA); and
+
+b.
+
+of 200,000 Swiss francs to cover damage to the environment (Art. 59abis para. 9 EPA).
+
+4 The obligation to guarantee liability can be fulfilled:
+
+a.
+
+by taking out insurance from an insurance company that is authorised to do
+business in Switzerland;
+
+b.
+
+by providing securities of equivalent value.
+
+5 The following are exempt from this guarantee of liability:
+
+a.
+
+the Federal Government, its public corporations and institutions;
+
+b.
+
+the cantons as well as their public corporations and institutions, where the
+cantons cover their liabilities.
+
+6 The person who guarantees liability must notify the competent executive authority
+
+of the start, suspension and termination of the guarantee.24
+
+24
+
+10
+
+Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+
+Release Ordinance
+
+814.911
+
+7 The suspension and termination of the guarantee, unless previously replaced by a
+
+different guarantee, shall become effective 60 days after receipt of notification by
+the competent executive authority.25
+
+Section 4:
+
+Requirements for Handling Alien Organisms
+
+Art. 15
+
+Protection of human beings, animals, the environment and biological
+diversity from alien organisms
+
+1 The handling of alien organisms in the environment must be carried out in such a
+
+manner that it neither endangers human beings, animals or the environment nor
+impairs biological diversity or the sustainable use thereof, and in particular so that:
+a.
+
+the health of human beings and animals cannot be endangered, in particular
+not by toxic or allergenic substances;
+
+b.
+
+the organisms cannot spread or multiply in an uncontrolled way in the environment;
+
+c.
+
+populations of protected organisms are not impaired, in particular those included in the Red Lists, or organisms that are important for the ecosystem in
+question, in particular those that are important for the growth and reproduction of plants;
+
+d.
+
+no species of non-target organisms species can be endangered;
+
+e.
+
+the material balance of the environment is not severely or permanently impaired;
+
+f.
+
+important functions of the ecosystem in question, in particular the fertility of
+the soil, are not severely or permanently impaired.
+
+2 Invasive alien organisms in accordance with Annex 2 may not be handled directly
+
+in the environment, other than in the case of measures to control them. The Federal
+Office for the Environment (FOEN) may in exceptional cases grant a licence for
+direct handling in the environment if the applicant can prove that he or she has taken
+all the measures required to observe paragraph 1.26
+3 Excavated soil that is contaminated with invasive alien organisms in accordance
+
+with Annex 2 must be used only at the place of excavation or disposed of so as to
+prevent the spread of such organisms.27
+4 The provisions in the legislation on forests, hunting and fishing are reserved.28
+
+25
+26
+27
+28
+
+Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+
+11
+
+814.911
+Art. 16
+
+Protection of the Ecological Balance
+
+Protecting habitats and landscapes that are particularly sensitive or
+worthy of protection against alien organisms
+
+1 In habitats that are particularly sensitive or worthy of protection in accordance with
+
+Article 8 paragraph 2 letters a–d, the direct handling of alien organisms is permissible only if it serves to prevent to eliminate hazards to human beings, animals, the
+environment, biological diversity or the sustainable use thereof, or impairments to
+the same.
+2 For areas in accordance with Article 8 paragraph 2 letter a, deviating provisions in
+
+the applicable protection regulations are reserved.
+
+Chapter 3:
+Section 1:
+
+Licensing and Notifications
+Experimental Releases
+
+Art. 1729
+
+Licensing requirement
+
+Any person who intends to release the following organisms for experimental purposes shall require a licence from the FOEN:
+a.
+
+genetically modified organisms;
+
+b.
+
+pathogenic organisms;
+
+c.
+
+alien small invertebrates that are intended for use in the environment and not
+as pets.
+
+Art. 18
+
+Exceptions from the licensing requirement
+
+1 A licence is not required for experimental releases involving genetically modified
+
+organisms, if they are authorised for a particular direct application in the environment in accordance with Article 25 and if the experimental release aims to gather
+further information for the same application.
+2 A licence is not required for experimental releases involving pathogenic organisms
+
+if they:
+a.
+
+are authorised for a particular direct application in the environment in accordance with Article 25; or
+
+b.
+
+are not alien and are not pathogenic to human beings or vertebrates.
+
+3 A licence is not required for experimental releases involving alien small inverte-
+
+brates if they are authorised for a particular direct application in the environment in
+accordance with Article 25.
+
+29
+
+12
+
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+
+Release Ordinance
+
+Art. 19
+
+814.911
+
+Licence applications for experimental releases of genetically
+modified organisms
+
+1 The licence application for an experimental release of genetically modified organ-
+
+isms must contain all the required information to prove that the experimental release
+cannot contravene the requirements of Articles 7–9 and 11.
+2 The application must contain the following documents, in particular:
+
+30
+
+a.
+
+a description of the experiment with at least the following details:
+1. details of the objective and context of the experiment,
+2. reasons why the information sought cannot be obtained through experiments in contained systems,
+3. a presentation of the anticipated new scientific results in terms of the
+impacts on human beings, animals or the environment, biological diversity and the sustainable use thereof and the efficacy of safety measures
+which can be gained thanks to the experiment;
+
+b.
+
+a technical dossier with the information in accordance with Annexes IIIA or
+IIIB and IV of the Directive 2001/18/EC of the European Parliament and of
+the Council of 12 March 200130 on the deliberate release into the environment of genetically modified organisms and repealing Council Directive
+90/220/EEC, but without details of the monitoring plans;
+
+c.
+
+the results of previous experiments, in particular:
+1. results of preliminary experiments in contained systems to determine
+biological safety,
+2. data, results and evaluations of experimental releases carried out with
+the same organisms or their host organisms under comparable climatic
+conditions and with comparable fauna and flora;
+
+d.
+
+the risk determination and assessment in accordance with Annex 4;
+
+e.
+
+a monitoring plan to show how the applicant will examine whether the assumptions of the risk determination and assessment in accordance with Annex 4 are correct and whether the measures to adhere to the requirements of
+Article 6 paragraphs 1 and 2 and Art. 7 GTA are sufficient, and which contains at least the following details:
+1. the type, specificity, sensitivity and reliability of the methods,
+2. the duration and frequency of the monitoring;
+
+f.
+
+an evaluation of interests in accordance with Article 8 GTA that shows that
+the genetic modification of the genetic material of animals or plants has not
+failed to respect the dignity of living beings;
+
+g.
+
+a public information plan that gives information about how, when and where
+the public will be informed about the object, time and place of the planned
+experimental release;
+
+ABl. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN,
+3003 Bern.
+
+13
+
+814.911
+h.
+
+Protection of the Ecological Balance
+
+proof that the liability guarantee has been fulfilled.
+
+3 The
+
+documentation of the results of previous experiments in accordance with
+paragraph 2 letter c subsection 2 may refer to data or results from another applicant
+if this person has given written permission.
+
+4 The FOEN may waive certain details of the technical dossier in accordance with
+
+paragraph 2 letter b if the applicant can prove that these details are not necessary for
+an evaluation of the application.
+5 A single application may be submitted if an experimental release is being carried
+
+out for the same purpose and within a limited period:
+a.
+
+with a single genetically modified organism at different places;
+
+b.
+
+with a combination of organisms at the same place or in different places.
+
+Art. 20
+
+Licence applications for experimental releases of pathogenic
+organisms
+
+1 The licence application for an experimental release of pathogenic organisms must
+
+contain all the required information to prove that the experimental release cannot
+contravene the requirements of Articles 12–14.
+2 The application must contain the following documents, in particular:
+
+a.
+
+details of the objective and context of the experiment;
+
+b.
+
+a technical dossier with the information in accordance with Annex 3.1;
+
+c.
+
+the results of previous experiments, in particular:
+1. results of preliminary experiments in contained systems to determine
+biological safety,
+2. data, results and evaluations of experimental releases carried out with
+the same organisms under comparable climatic conditions and with
+comparable fauna and flora;
+
+d.
+
+the risk determination and assessment in accordance with Annex 4;
+
+e.
+
+a monitoring plan to show how the applicant will examine whether the assumptions of the risk determination and assessment in accordance with Annex 4 are correct and whether the measures to adhere to the requirements of
+Articles 12 and 13 are sufficient, and which contains at least the following
+details:
+1. the type, specificity, sensitivity and reliability of the methods,
+2. the duration and frequency of the monitoring;
+
+f.
+
+details of whether the public will be informed about the planned experimental release;
+
+g.
+
+proof that the liability guarantee has been fulfilled.
+
+3 The documentation of the results of previous experiments in accordance with
+
+paragraph 2 letter c subsection 2 may refer to data or results from another applicant
+if this person has given written permission.
+14
+
+Release Ordinance
+
+814.911
+
+4 The FOEN may waive certain details of the technical dossier in accordance with
+
+paragraph 2 letter b if the applicant can prove that these details are not necessary for
+an evaluation of the application.
+5 A single application may be submitted if an experimental release is being carried
+
+out for the same purpose and within a limited period:
+a.
+
+with a single pathogenic organism at different places;
+
+b.
+
+with a combination of pathogenic organisms at the same place or in different
+places.
+
+Art. 21
+
+Licence applications for experimental releases of alien small
+invertebrates
+
+1 The licence application for an experimental release of alien small invertebrates
+
+must contain all the required information to prove that the experimental release
+cannot contravene the requirements of Articles 15 and 16.
+2 The application must contain the following documents, in particular:
+
+a.
+
+details of the objective and context of the experiment;
+
+b.
+
+a technical dossier with the information in accordance with Annex 3.3;
+
+c.
+
+the results of previous experiments, in particular:
+1. results of preliminary experiments in contained systems to determine
+biological safety,
+2. data, results and evaluations of experimental releases carried out with
+the same organisms under comparable climatic conditions and with
+comparable fauna and flora;
+
+d.
+
+the risk determination and assessment in accordance with Annex 4;
+
+e.
+
+a monitoring plan to show how the applicant will examine whether the assumptions of the risk determination and assessment in accordance with Annex 4 are correct and whether the measures to adhere to the requirements of
+Articles 15 and 16 are sufficient, and which contains at least the following
+details:
+1. the type, specificity, sensitivity and reliability of the methods,
+2. the duration and frequency of the monitoring;
+
+f.
+
+details of whether the public will be informed about the planned experimental release.
+
+3 The documentation of the results of previous experiments in accordance with
+
+paragraph 2 letter c subsection 2 may refer to data or results from another applicant
+if this person has given written permission.
+4 The FOEN may waive certain details of the technical dossier in accordance with
+
+paragraph 2 letter b if the applicant can prove that these details are not necessary for
+an evaluation of the application.
+5 A single application may be submitted if an experimental release is being carried
+
+out for the same purpose and within a limited period:
+15
+
+814.911
+
+Protection of the Ecological Balance
+
+a.
+
+with a single alien organism at different places;
+
+b.
+
+with a combination of alien organisms at the same place or in different places.
+
+Art. 22
+
+Simplified licensing procedure
+
+1 The applicant may request a simplified licensing procedure for experimental re-
+
+leases of genetically modified organisms, pathogenic organisms or alien small
+invertebrates if:
+a.
+
+an experimental release with comparable possible hazards and impairments
+has been authorised in Switzerland, in particular, if it involves the same organisms;
+
+b.
+
+these organisms originate from the crossing of two organisms that have already been authorised for marketing for direct use in the environment, and it
+can be shown that the sum of the properties of the crossing do not differ
+from the sum of the properties of the authorised organisms.
+
+2 For a simplified licensing procedure, at least the documents in accordance with
+
+Article 19 paragraph 2 letters a, d, e and h or in accordance with Article 20 paragraph 2 letters a, d, e and g or Article 21 paragraph 2 letters a, d and e must be
+submitted.
+Art. 23
+
+Changes and new findings
+
+1 The applicant or licence holder must inform the FOEN without delay about:
+
+a.
+
+new findings and observations that might require a reassessment of the risk.
+
+b.
+
+changes to the experimental conditions and the monitoring plan.
+
+2 The applicant or licence holder must examine the measures listed in the licence
+
+and, if the observance of the requirements in accordance with Articles 7–9, 12 and
+13 or 15 and 16 is directly and seriously endangered, take the additional measures
+required.
+3 The FOEN shall inform the specialist agencies concerned (Art. 37 para. 1).
+
+Art. 24
+
+Reporting
+
+1 The licence holder must submit a report to the FOEN within 4 months of comple-
+
+tion of the experimental release. The FOEN may extend the deadline upon reasonable request. The report shall be publicly accessible and shall encompass, in particular, the following details:
+
+16
+
+a.
+
+the actual course of the experimental release;
+
+b.
+
+description of the deviations from the planned course of the experiment and
+their evaluation in terms of a hazard to human beings, animals or the environment or an impairment of biological diversity and the sustainable use
+thereof;
+
+814.911
+
+Release Ordinance
+
+c.
+
+results and conclusions of the monitoring.
+
+2 The applicant or licence holder must submit to the FOEN as soon as possible the
+
+rest of the results and findings of the experiment. If these are published in a scientific organ, a copy of the article must be submitted to the FOEN on its publication.
+3 The FOEN shall inform the specialist agencies (Art. 37 para. 1).
+
+Section 2:
+
+Marketing
+
+Art. 2531
+
+Licensing requirement
+
+Any person who intends to market the following organisms for use in the environment either for the first time or for a new use shall require a licence from the FOEN:
+a.
+
+genetically modified organisms;
+
+b.
+
+pathogenic organisms;
+
+c.
+
+alien small invertebrates that are intended for use in the environment and not
+as pets
+
+Art. 26
+
+Applicable licensing procedure
+
+The licence in accordance with Article 25 shall be issued by one of the following
+authorities, in accordance with the product, as part of the applicable licensing procedure:
+Application
+
+a.
+
+therapeutic products
+
+b.
+
+foodstuffs, additives and processing aids
+
+c.
+
+Competent authority
+
+Applicable licensing procedure
+
+Swiss Agency
+for Therapeutic
+Products
+Federal Office of
+Public Health
+(FOPH)
+FOEN
+
+Therapeutic Products Ordinance of
+17 October 200132
+
+plant propagation material exclusively for use in forests
+d.34 plant propagation material for all Federal Office
+other uses
+for Agriculture
+(FOAG)
+e. plant protection products
+FOAG
+
+31
+32
+33
+34
+35
+36
+
+Foodstuffs and Utility Articles
+Ordinance of
+23 November 200533
+Release Ordinance of
+10 September 2008
+Seeds Ordinance of
+7 December 199835
+Plant Protection Products Ordinance of 18 May 200536
+
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+SR 812.212.21
+SR 817.02
+Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since
+1 June 2012 (AS 2012 2777).
+SR 916.151
+SR 916.161
+
+17
+
+814.911
+
+Protection of the Ecological Balance
+
+Application
+
+Competent authority
+
+Applicable licensing procedure
+
+Fertilisers Ordinance of
+10 January 200137
+Feedstuffs Ordinance of
+26 May 199938
+Therapeutic Products Ordinance of
+17 October 2001
+
+f.
+
+fertilisers
+
+FOAG
+
+g.
+
+animal feedstuffs
+
+FOAG
+
+h.
+
+immunological products for
+veterinary use
+
+i.
+
+j.
+
+import of harmful organisms
+that are not genetically modified
+nor particularly hazardous for
+agricultural crops or horticultural production
+biocidal products
+
+Federal Veterinary Office
+(FVO)
+FOAG
+
+FOPH
+
+k.
+
+all other uses
+
+FOEN
+
+Art. 27
+
+Plant Protection Ordinance of 28
+February 200139
+
+Biocidal Products Ordinance of 18
+May 200540
+Release Ordinance of 10 September 2008
+
+Exceptions from the licensing requirement
+
+A licence is not required for marketing:
+a.
+
+plant reproductive material in accordance with Article 14a of the Seeds Ordinance of 7 December 199841;
+
+b.
+
+animal feedstuffs in accordance with Article 21b Feedstuffs Ordinance of 26
+May 199942;
+
+c.
+
+foodstuffs, if the requirements of Article 23 of the Foodstuffs and Utility Articles Ordinance of 23 November 200543 have been fulfilled.
+
+Art. 28
+
+Licence applications for marketing genetically modified organisms
+
+1 The licence application for placing genetically modified organisms on the market,
+
+which must be submitted as part of the applicable licensing procedure in accordance
+with Article 26, must contain all the required information to prove that the handling
+of the organisms cannot contravene the requirements of Articles 7–11.
+2 The application must contain the following documents, in particular:
+
+a.
+
+37
+38
+39
+40
+41
+42
+43
+
+18
+
+a technical dossier with the information in accordance with Annexes IIIA or
+IIIB and IV of the Directive 2001/18/EC of the European Parliament and of
+
+SR 916.171
+SR 916.307
+SR 916.20
+SR 813.12
+SR 916.151
+SR 916.307
+SR 817.02
+
+Release Ordinance
+
+814.911
+
+the Council of 12 March 200144 on the deliberate release into the environment of genetically modified organisms and repealing Council Directive
+90/220/EEC;
+b.
+
+the results of previous experiments using the same organisms concerning
+hazards to human beings or the environment, or impairments caused to the
+same, in particular, experiments in contained systems or, possibly, field trials;
+
+c.
+
+if available, any licences and evaluations from Swiss and foreign authorities
+for experimental releases and marketing of the same organisms;
+
+d.
+
+a risk determination and assessment in accordance with Annex 4;
+
+e.
+
+a monitoring plan to show how the applicant will examine whether the assumptions of the risk determination and assessment in accordance with Annex 4 are correct and whether the measures to adhere to the principles of Article 6 paragraphs 1 and 3 and Art. 7 GTA are sufficient, and which contains
+at least the following details:
+1. the type, specificity, sensitivity and reliability of the methods,
+2. the duration and frequency of the monitoring;
+
+f.
+
+an evaluation of interests in accordance with Article 8 GTA that shows that
+the genetic modification of the genetic material of animals or plants has not
+failed to respect the dignity of living beings;
+
+g.
+
+a proposal for the labelling (Art. 10), informing the recipients (Art. 5), and
+for any packaging of the organisms;
+
+h.
+
+proof that the liability guarantee has been fulfilled.
+
+3 The documentation of the results of previous experiments in accordance with
+
+paragraph 2 letter b may refer to data or results from another applicant, if this person
+has given written permission.
+Art. 29
+
+Licence applications for marketing pathogenic organisms
+
+1 The licence application for placing pathogenic organisms on the market, which
+
+must be submitted as part of the applicable licensing procedure in accordance with
+Article 26, must contain all the required information to prove that the handling of the
+organisms cannot contravene the requirements of Articles 12–14.
+2 The application must contain the following documents, in particular:
+
+44
+
+a.
+
+a technical dossier with the information in accordance with Annex 3.2;
+
+b.
+
+the results of previous experiments using the same organisms concerning
+hazards to human beings or the environment, or impairments caused to the
+same, in particular, experiments in contained systems or field trials;
+
+ABl. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN,
+3003 Bern.
+
+19
+
+814.911
+
+Protection of the Ecological Balance
+
+c.
+
+if available, any licences and evaluations from Swiss and foreign authorities
+for experimental releases and marketing of the same organisms;
+
+d.
+
+a risk determination and assessment in accordance with Annex 4;
+
+e.
+
+a monitoring plan to show how the applicant will examine whether the assumptions of the risk determination and assessment in accordance with Annex 4 are correct and whether the measures to adhere to the principles of Articles 12 and 13 are sufficient, and which contains at least the following
+details:
+1. the type, specificity, sensitivity and reliability of the methods,
+2. the duration and frequency of the monitoring;
+
+f.
+
+a proposal for informing the recipients (Art. 5), and for any packaging of the
+organisms;
+
+g.
+
+proof that the liability guarantee has been fulfilled.
+
+3 The documentation of the results of previous experiments in accordance with
+
+paragraph 2 letter b may refer to data or results from another applicant, if this person
+has given written permission.
+Art. 30
+
+Licence applications for marketing alien small invertebrates
+
+1 The licence application for placing alien small invertebrates on the market, which
+
+must be submitted as part of the applicable licensing procedure in accordance with
+Article 26, must contain all the required information to prove that the handling of the
+organisms cannot contravene the requirements of Articles 15 and 16.
+2 The application must contain the following documents, in particular:
+
+20
+
+a.
+
+a technical dossier with the information in accordance with Annex 3.4;
+
+b.
+
+the results of previous experiments using the same organisms concerning
+hazards to human beings or the environment, or impairments caused to the
+same, in particular, experiments in contained systems or, possibly, field trials;
+
+c.
+
+if available, any licences and evaluations from Swiss and foreign authorities
+for experimental releases and marketing of the same organisms;
+
+d.
+
+a risk determination and assessment in accordance with Annex 4;
+
+e.
+
+a monitoring plan to show how the applicant will examine whether the assumptions of the risk determination and assessment in accordance with Annex 4 are correct and whether the measures to adhere to the principles of Articles 15 and 16 are sufficient, and which contains at least the following
+details:
+1. the type, specificity, sensitivity and reliability of the methods,
+2. the duration and frequency of the monitoring;
+
+f.
+
+a proposal for informing the recipients (Art. 5), and for any packaging of the
+organisms;
+
+Release Ordinance
+
+814.911
+
+3 The documentation of the results of previous experiments in accordance with
+
+paragraph 2 letter b may refer to data or results from another applicant, if this person
+has given written permission.
+Art. 31
+
+New findings
+
+1 The applicant or the licence holder must inform the licensing authority without
+
+delay of new findings or observations that might require a reassessment of the risk.
+2 At the same time, the licence holder must examine the measures given in the
+
+licence and, if adherence to any of the requirements of Articles 7–9, 12 and 13 or 15
+and 16 is directly and seriously endangered, take the additional measures required.
+3 The FOEN shall inform the specialist agencies (Art. 43 para. 1).
+
+Art. 32
+
+Notification of the release of genetically modified organisms in the
+environment
+
+1 Any person who releases directly in the environment genetically modified organ-
+
+isms that are authorised for marketing must notify the FOEN by two weeks after the
+release at the latest of:
+a.
+
+his or her name and address;
+
+b.
+
+the unique identifier of the genetically modified organisms, in accordance
+with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 200445 establishing a system for the development and assignment of
+unique identifiers for genetically modified organisms, or, if this is lacking,
+the identity of the organisms, giving the essential characteristics;
+
+c.
+
+the sites on which the organisms are being released;
+
+d.
+
+the timeframe, in particular the beginning and end of the release of the organisms;
+
+e.
+
+the type of use and release of the organisms.
+
+2 Any person who releases genetically modified organisms directly in the environ-
+
+ment must keep records of this; he or she must give the required information to the
+FOEN and carry out or tolerate investigations if necessary.
+
+Section 3:
+
+Common Provisions
+
+Art. 33
+
+Residence, business premises
+
+1 Any person who applies to release organisms for experimental purposes or to place
+
+them on the market must have a residence or business premises in Switzerland.
+
+45
+
+ABl. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from the FOEN,
+3003 Bern.
+
+21
+
+814.911
+
+Protection of the Ecological Balance
+
+2 In relation to the placing on the market of foodstuffs, the provisions of the legisla-
+
+tion on foodstuffs are reserved.
+Art. 34
+
+Number of copies of application
+
+1 The licence application should be submitted in the required number of copies. For
+
+experimental releases, the application should also be submitted in the official language of the local community where the experimental release will take place.
+2 Further copies in the required number should be submitted for public information
+
+purposes; these must contain at least the details in accordance with Article 54 paragraph 4.
+Art. 35
+
+Legal succession
+
+1 The legal successor of the holder of a licence for experimental releases or market-
+
+ing in accordance with Article 26 letters c and k, must request transfer of the licence
+from the FOEN.
+2 The licence shall be transferred once the conditions for the licence have been
+
+fulfilled.
+
+Chapter 4:
+Section 1:
+
+Responsibilities of the Authorities
+Experimental Releases
+
+Art. 36
+
+Application documents, publication and public information
+
+1 The FOEN shall examine whether the documentation submitted (Art. 19, 20 or 21)
+
+for evaluating the application is complete. If the documentation is incomplete, it
+shall return this to the applicant for supplementation or revision, indicating which
+information is lacking.
+2 It shall give notice of receipt of the application in the Federal Gazette, when the
+
+application is complete, and shall ensure that the non-confidential documents are
+displayed for 30 days for examination:
+a.
+
+at the FOEN;
+
+b.
+
+in the local commune where the experimental release will take place.
+
+3 Any person who claims party rights in accordance with the the Federal Act of 20
+
+December 1968 on Administrative Procedure (APA)46 must object in writing during
+the display period, giving details of their party status.
+4 During the display period all further persons may submit a written statement on the
+
+files.
+5 The FOEN may take part in public information events to inform the public about
+
+the progress of the procedure.
+46
+
+22
+
+SR 172.021
+
+Release Ordinance
+
+Art. 37
+
+814.911
+
+Examination of the application, involvement of the specialist
+agencies
+
+1 The FOEN shall examine the application. Concomitantly with announcement of
+the receipt of the application in the Federal Gazette, the FOEN shall forward the
+application to the following other authorities, who shall evaluate it in their field of
+responsibility and state their position within 50 days:
+
+a.
+
+the FOPH, FVO and FOAG;
+
+b.
+
+the Federal Expert Committee for Biosafety (FECB) and the Federal Ethics
+Committee on Non-human Biotechnology (ECNH);
+
+c.
+
+the designated authority of the canton in question for information about local
+features.
+
+2 The FOEN shall supply the specialist agencies with the submissions in accordance
+
+with Article 36 paragraphs 3 and 4.
+3 It shall supply the specialist agencies’ statements to the parties for their comments
+
+and the specialist agencies reciprocally for their information.
+4 If the examination shows that the documents submitted are insufficient for as-
+
+sessing the application, the FOEN shall request additional documents from the
+applicant, stating the reasons therefor, and request comments on them from the
+parties and the specialist agencies. In this case the deadline shall be extended accordingly.
+5 On request, it shall inform the State Secretariat for Economic Affairs (seco) and the
+
+Swiss Accident Insurance Organisation (SUVA) of the application.
+Art. 38
+
+Issue of a licence
+
+1 The FOEN shall authorise the experimental release, taking into consideration the
+
+statements received from the parties and the specialist agencies, as a rule within 3
+months of announcing the receipt of the application in the Federal Gazette plus any
+extension of deadline, if:
+a.
+
+examination of the application, in particular the risk assessment in accordance with Annex 4, leads to the conclusion that, given the current state of
+scientific knowledge and experience, the experimental release cannot endanger human beings, animals and the environment or impair biological diversity and the sustainable use thereof (Art. 7 and 8, 12 and 13, or 15 and 16);
+
+b.
+
+the information sought cannot be gained through further experiments in contained systems;
+
+c.
+
+in the case of genetically modified organisms, additionally:
+1. production that does not use genetically modified organisms and consumers’ freedom of choice are not impaired (Art. 9),
+2. the assessment of the application, in particular based on the evaluation
+of interests in accordance with Article 8 GTA, leads to the conclusion
+that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used,
+23
+
+814.911
+3.
+
+d.
+
+Protection of the Ecological Balance
+
+it has been shown that in terms of direct handling in the environment,
+the experimental release contributes to researching the biosafety of genetically modified organisms;
+
+based on the assessment of the application, in particular based on the risk
+assessment, the experimental release is permissible under the laws enforced
+by the FOPH, FVO and FOAG, and if these offices approve carrying out the
+experimental release.
+
+2 The FOEN shall make the licence subject to conditions and stipulations necessary
+
+for protecting human beings, the environment, biological diversity and the sustainable use thereof. It may in particular:
+a.
+
+demand that the site of the experimental release be marked, fenced in or specially secured;
+
+b.
+
+order that, in addition to the monitoring plan (Art. 19 para. 2 letter e, 20 para. 2 letter e, or 21 para. 2 letter e), the site of the experimental release and
+surroundings be kept under observation during and after the experimental release, and that samples be taken and tested, all at the expense of the applicant;
+
+c.
+
+order that the carrying out of and monitoring of the experimental release be
+inspected by a support group (Art. 41 para. 2) at the applicant’s expense;
+
+d.
+
+demand interim reports;
+
+e.
+
+demand that the samples, detection methods and materials required for
+monitoring be made available free of charge.
+
+3 The FOEN shall inform the parties and the specialist agencies of its decision (Art.
+
+37 para. 1) and make it publicly accessible via automated information and communication services.
+Art. 39
+
+Simplified licensing procedure
+
+1 If the conditions of Article 22 have been fulfilled, the FOEN shall carry out a
+
+simplified licensing procedure.
+2 It may in particular:
+
+a.
+
+waive the need to submit the documentation in accordance with Article 19
+paragraph 2 letters b, c, f and g, or in accordance with Article 20 paragraph 2
+letters b, c and f, or Article 21 paragraph 2 letters b, c and f;
+
+b.
+
+shorten the deadlines for statements to be submitted.
+
+Art. 40
+
+New findings
+
+1 If any of the specialist agencies involved in the procedure (Art. 37 para. 1) comes
+
+into possession of new findings on the risks posed by the experimental release after
+issue of the licence, it shall inform the FOEN.
+
+24
+
+Release Ordinance
+
+814.911
+
+2 In the case of information in accordance with paragraph 1 and Article 23, the
+
+FOEN shall, with the consent of the federal agencies involved in the procedure,
+prescribe appropriate measures. In particular, it may require that:
+a.
+
+the risk determination and assessment (Art. 19 para. 2 letter d, 20 para. 2 letter d, or 21 para. 2 letter d) be carried out again;
+
+b.
+
+the conditions of the experimental release be changed;
+
+c.
+
+the experimental release be interrupted or if necessary terminated and, as far
+as possible, the original conditions restored.
+
+3 It shall consult the SECB and the ECNH.
+
+Art. 41
+
+Monitoring of authorised experimental releases
+
+1 The FOEN shall monitor the carrying out of experimental releases and order the
+
+necessary measures.
+2 For this purpose, it may appoint a support group with representatives, in particular,
+
+of the canton in which the experimental release is taking place. The support group:
+a.
+
+shall monitor the carrying out of the experimental release by spot checks at
+the site and examine, in particular, adherence to the conditions and stipulations associated with the licence; in particular it shall have unannounced access to the site of the experimental release, it may take samples, and it may
+view all documents;
+
+b.
+
+shall inform the FOEN without delay about deviations from the conditions
+and stipulations associated with the licence or about other observations and
+findings relevant to safety;
+
+c.
+
+may, with the agreement of the FOEN, provide public information about its
+mandate and planned procedure.
+
+d.
+
+shall keep records of its activities as well as its observations and findings.
+
+e.
+
+shall, after conclusion of the experiment, draw up a report of the results of
+the monitoring and transmit it to the FOEN.
+
+3 The FOEN shall inform the specialist agencies and the applicant of the monitoring
+
+results.
+
+Section 2:
+
+Marketing
+
+Art. 42
+
+Application documents and publication
+
+1 The licensing authority under Article 26 shall examine whether the documentation
+
+submitted (Art. 28, 29 or 30) is complete. If the documentation is incomplete, it shall
+return this to the applicant for supplementation or revision, indicating which information is lacking.
+2 If the application concerns organisms that will be handled directly in the environ-
+
+ment, the licensing authority shall announce receipt of the application in the Federal
+25
+
+814.911
+
+Protection of the Ecological Balance
+
+Gazette, once the application is complete, and shall ensure that the non-confidential
+documents are displayed for 30 days for examination.
+3 During the display period, any person may submit a written statement on the
+
+application. Any person who makes use of this opportunity does not acquire party
+rights in the licensing procedure through this alone.
+4 If the organisms concerned are genetically modified or pathogenic organisms that
+
+will be handled directly in the environment, the environmental protection organisations in accordance with Article 28 GTA or in accordance with Article 55f EPA may
+register their objections during the display period.
+Art. 43
+
+Examination of the application, involvement of federal offices and
+committees
+
+1 The licensing authority in accordance with Article 26 shall examine the applica-
+
+tion. It shall forward it to the following other specialist agencies, who shall evaluate
+it in their field of responsibility and state their position:
+a.
+
+the FOPH and FOEN;
+
+b.
+
+the FVO and FOAG, if the application falls within their area of responsibility;
+
+c.
+
+the SECB and the ECNH.
+
+2 The licensing authority shall supply the specialist agencies with the details in
+
+accordance with Article 42 paragraphs 3 and 4.
+3 It shall supply the specialist agencies’ statements to the parties concerned for their
+
+comments and the specialist agencies reciprocally for their information.
+4 If the examination shows that the documents submitted are insufficient for as-
+
+sessing the application, the FOEN shall request additional documents from the
+applicant and request comments on them from the parties and the specialist agencies.
+Art. 44
+
+Issue of a licence
+
+1 The licensing authority shall authorise marketing, taking into consideration the
+
+statements received from the parties and the specialist agencies, if the assessment of
+the application leads to the conclusion that:
+
+26
+
+a.
+
+the requirements of the applicable licensing procedure have been fulfilled;
+
+b.
+
+marketing cannot endanger human beings, animals and the environment or
+impair biological diversity and the sustainable use thereof (Art. 7 and 8, 12
+and 13, or 15 and 16);
+
+c.
+
+in the case of genetically modified organisms, additionally:
+1. production that does not use genetically modified organisms (Art. 9)
+and consumers’ freedom of choice are not impaired,
+2. the assessment of the application, in particular based on the evaluation
+of interests in accordance with Article 8 GTA, leads to the conclusion
+
+Release Ordinance
+
+814.911
+
+that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used;
+d.
+
+marketing is permissible under the laws enforced by the FOPH and FOEN,
+and if applicable the FVO and FOAG, and these offices therefore approve
+marketing.
+
+2 The licensing authority may make the licence subject to conditions, and may in
+
+particular:
+a.
+
+limit the use of the organisms or permit the use only under certain conditions;
+
+b.
+
+demand, at the applicant’s expense, further investigations in addition to the
+monitoring plan (Art. 28 para. 2 letter e 29 para. 2 letter e and 30 para. 2 letter e) to identify possible delayed consequences for human beings, animals
+or the environment, for biological diversity and the sustainable use thereof,
+or for the protection of production that does not use genetically modified organisms; and the production of a report.
+
+3 A licence is valid for up to 10 years. It may be extended for a further 10 years
+
+maximum if the competent authority and the specialist agencies, taking into account
+possible new findings, conclude that the conditions given in paragraph 1 continue to
+be met.
+Art. 45
+
+New findings
+
+1 If one of the specialist agencies involved in the procedure comes into possession of
+
+new findings about the risks posed by the marketing, it shall inform the licensing
+authority.
+2 The specialist agencies whose agreement is necessary for the issue of a licence
+
+may demand that the licensing authority, in particular:
+a.
+
+change the conditions imposed for the marketing;
+
+b.
+
+if necessary, prohibit the marketing temporarily or indefinitely;
+
+c.
+
+in serious cases, order the return of organisms placed on the market.
+
+3 If the licensing authority comes into possession of such new findings or if such
+
+new findings are reported by the applicant or licence holder (Art. 31), it shall order
+the necessary measures after consulting the SECB and the ECNH, and with the
+agreement of the federal agencies involved in the procedure. No consultation is
+required for precautionary measures if the risk is imminent. The licensing authority
+shall inform without delay the specialist agencies about the new findings and the
+measures taken.
+Art. 46
+
+Monitoring of self-supervision
+
+1 For organisms that may be marketed without a licence, the FOEN may demand
+
+evidence from the distributor that he or she is exercising self-supervision, together
+with documentation, if there is reason to believe that organisms placed on the market
+could endanger human beings, animals or the environment, or could impair biologi27
+
+814.911
+
+Protection of the Ecological Balance
+
+cal diversity or the sustainable use thereof. It shall give the distributor sufficient time
+to respond. The FOEN shall consult further federal agencies as required.
+2 The FOEN may:
+
+a.
+
+demand that the person marketing the organisms repeat the self-supervision
+within a certain period and, if necessary, supplement or amend it;
+
+b.
+
+prescribe the form and the content of the information supplied to recipients,
+in particular the details of the organisms’ properties and the recommendations and instructions for their handling in the environment;
+
+c.
+
+demand that the person marketing the organisms remove inappropriate or
+misleading labelling or information.
+
+3 If the distributor does not comply with the demands within the deadline set, the
+
+FOEN may then prohibit marketing of the organisms in question.
+4 The FOEN shall inform the cantons of the measures prescribed.
+
+Art. 47
+
+Subsequent monitoring (supervising the market) in accordance with
+other regulations
+
+1 Subsequent monitoring (supervising the market) shall be carried out:
+
+47
+48
+49
+50
+51
+52
+53
+
+28
+
+a.
+
+for therapeutic products in accordance with the Therapeutic Products Act of
+15 December 200047;
+
+b.
+
+for foodstuffs and utensils in accordance with the Foodstuffs Act of 9 October 199248;
+
+c.
+
+for plant propagation materials exclusively for use in forests in accordance
+with the Forests Ordinance of 30 November 199249;
+
+d.
+
+for plant propagation materials for all other uses in accordance with the
+Seeds Ordinance of 7 December 199850;
+
+e.
+
+for plant protection products in accordance with the Plant Protection Products Ordinance of 18 May 200551;
+
+f.
+
+for fertilisers in accordance with the Fertilisers Ordinance of 10 January
+200152;
+
+g.
+
+for animal feedstuffs in accordance with the Feedstuffs Ordinance of 26 May
+199953;
+
+h.
+
+for immunological products for veterinary use in accordance with the Therapeutic Products Act of 15 December 2000;
+
+SR 812.21
+SR 817.0
+SR 921.01
+SR 916.151
+SR 916.161
+SR 916.171
+SR 916.307
+
+Release Ordinance
+
+814.911
+
+i.
+
+for the import of organisms that are not genetically modified nor particularly
+hazardous for agricultural crops and horticultural production in accordance
+with the Plant Protection Ordinance of 28 February 200154;
+
+j.
+
+for biocidal products in accordance with the Biocidal Products Ordinance of
+18 May 200555.
+
+2 The responsible authority shall inform the FOEN and FOPH about orders it has
+
+issued, if the requirements of this Ordinance are affected.
+3 The samples, detection methods and materials required for monitoring shall be
+
+made available to the competent authorities.
+4 If the monitoring shows that provisions of this Ordinance have been contravened,
+
+the person responsible shall bear the costs of the monitoring.
+Art. 48
+
+Subsequent monitoring (supervising the market) in accordance with
+this Ordinance
+
+1 The cantons are responsible for subsequent monitoring (supervising the market) of
+
+organisms placed on the market which are not subject to the controls stipulated by
+Article 47.
+2 The
+
+cantonal authorities shall monitor by spot checks or at the request of the
+FOEN, in particular, whether:
+a.
+
+the regulations regarding the informing of recipients (Art. 5) are being observed;
+
+b.
+
+the marketing of genetically modified or pathogenic organisms has been authorised;
+
+c.
+
+the handling of particular organisms is not prohibited;
+
+d.
+
+the conditions and stipulations linked to the issue of the marketing licence
+are being observed;
+
+e.
+
+genetically modified organisms are correctly labelled (Art. 10);
+
+f.
+
+the measures prescribed by the FOEN in accordance with paragraph 4 are
+being implemented.
+
+3 If the monitoring shows that the provisions of paragraph 2 letters b-f are being
+
+contravened, the canton in which the distributor is resident or has business premises
+shall prescribe the necessary measures and inform the FOEN and the other cantons.
+4 If the monitoring shows that provisions of this Ordinance concerning marketing are
+
+being contravened, the canton shall inform the FOEN. The FOEN shall conduct the
+necessary investigations, and prescribe the necessary measures. If the organisms in
+question may be placed on the market without a licence, Article 46 applies.
+5 The samples, detection methods and materials required for monitoring shall be
+
+made available to the competent authorities.
+54
+55
+
+SR 916.20
+SR 813.12
+
+29
+
+814.911
+
+Protection of the Ecological Balance
+
+6 If the monitoring shows that requirements in this Ordinance are being contravened,
+
+the persons responsible shall pay the costs of the monitoring. The monitoring authorities shall issue an invoice directly to these persons.
+
+Section 3:
+
+Monitoring the Duty of Care
+
+Art. 49
+1 The cantonal authorities shall monitor observance of the duty of care when han-
+
+dling organisms in the environment, in accordance with Articles 6–9, 12, 13, 15 and
+16.
+2 If the monitoring shows cause for complaint, the canton in question shall prescribe
+the necessary measures to be taken.
+
+Section 4:
+Monitoring Environmental Pollution and Control of Organisms
+Art. 50
+
+Surveys
+
+1 The FOEN shall carry out surveys that are necessary to assess the environmental
+
+pollution caused by particular organisms, by particular properties of organisms, or
+by particular genetic material.
+2 For this purpose it shall ensure, as required:
+
+a.
+
+the development of appropriate methods to detect these organisms, these
+properties or this genetic material in the environment;
+
+b.
+
+the targeted investigation of environmental samples for the presence of these
+organisms, these properties or this genetic material.
+
+Art. 51
+
+Environmental monitoring
+
+1 The FOEN shall ensure the establishment of a monitoring system for the early
+
+recognition of possible hazards to the environment and impairments of biological
+diversity by genetically modified organisms and their transgenic genetic material, or
+by invasive alien organisms.
+2 For this purpose, it shall designate the specific monitoring objectives and shall
+
+stipulate the required methods, indicators and assessment criteria. Before establishing the methods, indicators and assessment criteria, it shall consult the federal agencies and cantons concerned and the stakeholders.
+3 For the monitoring, it shall use, as far as possible, data from existing monitoring
+
+systems in the environmental and agricultural sector, and shall also examine particular observations of third parties.
+4 The federal and cantonal authorities responsible for enforcing this Ordinance shall
+
+provide the FOEN with the necessary information on request; in particular the
+30
+
+Release Ordinance
+
+814.911
+
+FOAG shall supply the data on the basis of the Agricultural Data Ordinance of 7
+December 199856, the Direct Subsidies Ordinance of 7 December 199857, the Environmental Quality Ordinance of 4 April 200158, the Organic Farming Ordinance of
+22 September 199759 and the Ordinance of 7 December 199860 on the Evaluation of
+Sustainability in Agriculture as well as on the basis of Article 27 paragraph 3 of the
+Plant Protection Ordinance of 28 February 200161.
+5 If the analysis of the data and observations produces indications of damage or
+impairment:
+
+a.
+
+the FOEN, together with other affected federal agencies, shall investigate
+scientifically whether a causal connection could exist between these damage
+or impairments and the presence of the monitored organisms in accordance
+with paragraph 1;
+
+b.
+
+the FOEN shall inform the cantons.
+
+Art. 52
+
+Control
+
+1 If organisms appear that could endanger human beings, animals or the environment
+
+or could impair biological diversity and the sustainable use thereof, the cantonal
+authorities shall prescribe appropriate control measures and, if necessary and useful,
+measures to prevent their future occurrence.
+2 The cantonal authorities shall inform the FOEN and other affected federal agencies
+
+about the occurrence and control of such organisms. They may draw up a publicly
+accessible cadastral register of the sites of the organisms.
+3 The FOEN shall coordinate, as far as is necessary, the control measures and shall
+
+develop, together with the other affected federal agencies and the cantons, a national
+strategy to control the organisms.
+4 Regulations in other federal legislation on the control of harmful organisms are
+
+reserved.
+Art. 53
+
+Costs
+
+1 If scientific investigations lead to the conclusion that it may be assumed with
+
+sufficient probability that there is a causal connection between damage to human
+beings, animals or the environment or impairments of biological diversity and the
+sustainable use thereof and the presence of pathogenic, alien or genetically modified
+organisms or their transgenic material, the licence holder shall bear the costs:
+
+56
+57
+58
+59
+60
+61
+
+a.
+
+of determining the damage, the impairment and the causal connection;
+
+b.
+
+of the prevention and remediation of the damage and the impairment.
+
+SR 919.117.71
+SR 910.13
+SR 910.14
+SR 910.18
+SR 919.118
+SR 916.20
+
+31
+
+814.911
+
+Protection of the Ecological Balance
+
+2 The costs in accordance with paragraph 1 shall also be borne by persons who carry
+
+out experimental releases that are not subject to a licence or who place organisms
+not subject to a licence on the market, if it can be shown with sufficient probability
+that they have caused the damage.
+
+Section 5:
+
+Accessibility of Information
+
+Art. 54
+
+Public nature of the information
+
+1 Information obtained in the enforcement of this Ordinance or other federal legisla-
+
+tion on the handling of genetically modified organisms or products obtained from
+them, or of pathogenic or alien organisms, shall be made public, in the absence of
+any legitimate and overriding private or public interests.
+2 The FOEN shall provide public information about the results of the surveys (Art.
+
+50), of the monitoring (Art. 51) and the control (Art. 52), in the absence of any
+legitimate and overriding private or public interests.
+3 In particular, the protection of business and production secrets shall be worthy of
+
+protection.
+4 The following information shall in every case be made public:
+
+a.
+
+the names and addresses of those responsible for the experimental release or
+the marketing;
+
+b.
+
+a general description of the organisms and their properties;
+
+c.
+
+the aim of the experimental release or the use of the organisms to be placed
+on the market;
+
+d.
+
+the site of the experimental release;
+
+e.
+
+the site where genetically modified organisms authorised for marketing are
+directly released (Art. 32 para. 1 letter c);
+
+f.
+
+methods and plans for monitoring the genetically modified or pathogenic
+organisms in the environment and emergency measures;
+
+g.
+
+a summary of the risk determination and assessment in accordance with Annex 4;
+
+h.
+
+the report in accordance with Article 24 paragraph 1, in which the FOEN has
+determined correctness and completeness.
+
+Art. 55
+
+Confidentiality of information
+
+1 The authorities responsible for the enforcement of this Ordinance shall treat as
+
+confidential information where there is a legitimate and overriding interest in doing
+so. They shall classify this information as such when forwarding it to other authorities.
+2 Any person submitting documents to the authorities must:
+
+32
+
+Release Ordinance
+
+a.
+
+indicate information which is to be treated as confidential; and
+
+b.
+
+give the grounds for confidentiality.
+
+814.911
+
+3 An authority that does not wish to accede to a request for confidentiality shall
+
+investigate whether the grounds given for confidentiality are justifiable. If their
+assessment differs from the proposal of the persons supplying the information, the
+authorities, after consultation with the notifier, shall inform the notifier by order
+which information they do not find worthy of protection.
+Art. 56
+
+Registers
+
+1 The FOEN shall maintain a register of all authorised experimental releases. The
+
+register shall record whether, when, where, by whom and with what an experimental
+release was carried out.
+2 It shall also maintain a register of genetically modified organisms authorised for
+
+marketing. The federal and cantonal authorities responsible for enforcing this Ordinance shall provide the necessary information.
+3 It shall maintain a register of genetically modified organisms authorised for mar-
+
+keting that are released directly (Art. 32); the register shall record what, when,
+where and for what purpose the release was carried out.
+4 The registers shall contain no confidential information and shall be publicly acces-
+
+sible via automated information and communication services. They may be published in full or in part.
+
+Section 6:
+
+Fees
+
+Art. 57
+1 Fees shall be charged for orders and services provided by the FOEN in accordance
+
+with the Ordinance of 3 June 200562 on the Fees charged by the FOEN.
+2 A fee shall be charged for statements from federal agencies that submit a statement
+as part of the issuing of orders and the provision of services by the FOEN in accordance with Article 8 of the General Ordinance on Charges of 8 September 200463.
+
+Section 7:
+
+Further Duties of the FOEN and of DETEC
+
+Art. 58
+
+Guidelines, training and further education
+
+1 The FOEN may issue guidelines on the enforcement of this Ordinance if required.
+
+It shall first consult the specialist agencies concerned.
+
+62
+63
+
+SR 814.014
+SR 172.041.1
+
+33
+
+814.911
+
+Protection of the Ecological Balance
+
+2 The FOEN together with the FOPH shall ensure that training and further education
+
+events are organised periodically for people who carry out tasks in terms of this
+Ordinance.
+Art. 59
+
+Modification of the lists in Annex 2
+
+DETEC shall modify the lists in Annex 2 after consulting the federal agencies concerned and the stakeholders if it comes into possession of new findings about the
+invasiveness of alien organisms.
+
+Chapter 5:
+
+Final Provisions
+
+Art. 60
+
+Repeal of current legislation
+
+The Release Ordinance of 25 August 199964 is repealed.
+Art. 61
+
+Amendment of current legislation
+
+The amendments to current legislation are regulated in Annex 5.
+Art. 62
+
+Transitional provisions
+
+Genes inserted by gene technology methods and inducing resistance to antibiotics
+that are authorised for use in human and veterinary medicine may be used in field
+trials up to 31 December 2008.
+Art. 63
+
+Commencement
+
+This Ordinance comes into force on 1 October 2008.
+
+64
+
+34
+
+[AS 1999 2748, 2001 522 Annex No 4 1191 Art. 51 No 2 3294 No II 9, 2003 4793 No I
+2, 2004 4801 Art. 14, 2005 973 No II 2603 Art. 8 No 1 2695 No II 14 3035 Art. 69 No 2,
+2006 4705 No II 81]
+
+Release Ordinance
+
+814.911
+Annex 1
+(Art. 3 letter d)
+
+Definition of Gene Technology Methods
+1 Gene technology methods means, in particular:
+
+a.
+
+recombinant nucleic acid techniques, in which nucleic acid molecules synthesised outside the organism are inserted into viruses, bacterial plasmids or
+other vector systems to produce novel combinations of genetic material,
+which are then transferred to a recipient (host) organism in which they
+would not naturally occur but are capable of continued propagation;
+
+b.
+
+techniques in which genetic material produced outside the organism is inserted directly into an organism, in particular by microinjection, macroinjection and microencapsulation, electroporation or on microprojectiles;
+
+c.
+
+cell fusion or hybridisation techniques in which cells with novel combinations of genetic material are produced by the fusion of two or more cells
+through processes that do not occur under natural conditions.
+
+2 Self-cloning of pathogenic organisms shall be regarded as a method of gene tech-
+
+nology. This consists of the removal of nucleic acid sequences from one cell of an
+organism and the complete or partial insertion of this nucleic acid or a synthetic
+equivalent (possibly after a previous enzymatic or mechanical treatment) into cells
+of the same species or cells which are closely related phylogenetically and which
+can exchange genetic material by natural physiological processes.
+3 Self-cloning of non-pathogenic organisms and the following methods shall not be
+
+regarded as methods of gene technology, as long as they are not used in association
+with recombinant nucleic acid molecules or genetically modified organisms:
+a.
+
+mutagenesis;
+
+b.
+
+cell and protoplast fusion of prokaryotic microorganisms that exchange genetic material by natural physiological processes;
+
+c.
+
+cell and protoplast fusion of eukaryotic cells, including the production of
+hybridoma cell lines and the fusion of plant cells;
+
+d.
+
+in vitro fertilisation;
+
+e.
+
+natural processes such as conjugation, transduction and transformation;
+
+f.
+
+changes in ploidy level, including aneuploidy and the elimination of chromosomes.
+
+35
+
+814.911
+
+Protection of the Ecological Balance
+
+Annex 2
+(Art. 15 para. 2)
+
+Prohibited Invasive Alien Organisms
+1 Plants
+Scientific name
+
+Deutscher Name
+
+Ambrosia
+artemisiifolia
+
+Aufrechte Ambrosie, Common ragweed,
+Beifussblättriges
+Roman ragweed
+Traubenkraut
+
+Crassula helmsii Nadelkraut
+
+English name
+
+Nom français
+
+Nome italiano
+
+Ambroisie à
+Ambrosia con
+feuilles d’armoise, foglie di artemisia
+Ambroisie élevée
+
+Cockayne, New
+Orpin de Helms
+Zealand pigmyweed,
+Australian swamp
+stonecrop
+
+Erba grassa di
+Helms
+
+Elodée de Nuttall Peste d’acqua di
+Elodea nuttallii Nuttalls Wasserpest Planch St John,
+Nuttall’s waterweed
+Nuttall
+Heracleum
+Riesenbärenklau
+mantegazzianum
+
+Giant hogweed,
+Giant cow parsnip
+
+Berce du Caucase, Panace di ManteBerce de Mante- gazzi
+gazzi
+
+Hydrocotyle
+ranunculoides
+
+Grosser
+Wassernabel
+
+Floating
+marshpennywort,
+Water pennywort
+
+Hydrocotyle
+fausse-renoncule
+
+Impatiens
+glandulifera
+
+Drüsiges
+Springkraut
+
+Himalayan balsam, Impatiente glanduleuse
+ornamental
+jewelweed,
+Policeman’s helmet,
+Indian touch-me-not
+
+Soldinella
+reniforme
+Balsamina
+ghiandalosa
+
+Ludwigia spp. Südamerikanische
+(L. grandiflora, Heusenkräuter
+L. peploides)
+
+South American
+water primroses
+
+Jussies sudaméri- Porracchie
+caines
+sudamericane
+
+Reynoutria spp. Asiatische
+(Fallopia spp., Staudenknöteriche
+inkl. Hybride
+Polygonum
+polystachyum,
+P. cuspidatum)
+
+Asian knotweeds
+incl. hybrids
+
+Renouées asiatiques, hybrides
+incl.
+
+Poligono asiatici,
+incl. ibridi
+
+Rhus typhina
+
+Essigbaum
+
+Staghorn sumac
+
+Sumac
+
+Sommacco maggiore
+
+Senecio
+inaequidens
+
+Schmalblättriges
+Greiskraut
+
+Narrow-leaved
+ragwort
+
+Séneçon du Cap
+
+Senecione
+sudafricano
+
+Solidago spp.
+(S.canadensis,
+S. gigantea,
+S. nemoralis;
+ohne
+S. virgaurea)
+
+Amerikanische
+Goldruten
+inkl. Hybride
+
+American goldenrod Solidages améri- Verge d’oro
+incl. hybrids
+cains, Verges d’or americane,
+américaines,
+incl. ibridi
+hybrides incl.
+
+36
+
+814.911
+
+Release Ordinance
+
+2 Animals
+Scientific name
+
+Deutscher Name
+
+Harmonia
+axyridis
+
+English name
+
+Nom français
+
+Nome italiano
+
+Asiatischer Marien- Asian ladybeetle,
+käfer
+harlequin ladybird
+
+Coccinelle
+asiatique
+
+Coccinella asiatica
+
+Trachemys
+scripta elegans
+
+RotwangenRed-eared slider
+Schmuckschildkröte
+
+Tortue de Floride Tartarugha dalle
+orecchie rosse
+
+Rana
+catesbeiana
+
+Amerikanischer
+Ochsenfrosch
+
+Grenouille taureau Rana toro
+
+North American
+bullfrog
+
+37
+
+814.911
+
+Protection of the Ecological Balance
+
+Annex 3
+
+Information for Licence Applications concerning Pathogenic and
+Alien Organisms
+Annex 3.1
+(Art. 20)
+
+Licence Applications for Releases of Pathogenic Organisms for
+Experimental Purposes
+1
+
+General information
+
+11
+
+Name and address of the applicant (company or institution);
+
+12
+
+Name, qualifications and experience of the responsible scientists.
+
+2
+
+Identity and characterisation of the organisms
+
+21
+
+Scientific and other names;
+
+22
+
+Taxonomic data, including subspecies, strain or biotype;
+
+23
+
+Phenotypic and genetic markers and description of the ways of identifying the
+organisms unambiguously in the environment;
+
+24
+
+Methods of culturing and producing the organisms;
+
+25
+
+Precise source and purity of the strains and cultures intended for the experiment;
+
+26
+
+Regions in which the organisms have already been deliberately or accidentally
+released and experience gained;
+
+27
+271
+272
+273
+274
+275
+276
+277
+
+Biology and ecology:
+Type of pathogenicity, host organisms;
+Toxins and other environmentally hazardous metabolites;
+Resistance or sensitivity to antibiotics, fungicides or other agents;
+Geographic distribution and natural habitat;
+Persistence and reproduction under conditions in Switzerland;
+Mobility;
+Involvement in environmental processes.
+
+3
+
+Performing the experimental release
+
+31
+
+Description of the experimental release, including the methods and the quantity of organisms to be released;
+
+32
+
+Timetable;
+
+33
+
+Interventions at the site of the experimental release before, during and after
+the experimental release;
+
+38
+
+Release Ordinance
+
+814.911
+
+34
+
+Measures to protect operators during the experimental release;
+
+35
+
+Processes for inactivating the organisms after completion of the experimental
+release.
+
+4
+
+Site of the experimental release
+
+41
+
+Geographical situation, size of the site of the experimental release and description of the surroundings;
+
+42
+
+Climatic, geological and pedological characteristics of the site of the experimental release and its surroundings;
+
+43
+
+Flora and fauna including crops, livestock and migratory species;
+
+44
+
+Description of the ecosystem.
+
+5
+
+Possible effects
+
+51
+
+Effects on human beings and animals, in particular, health hazards (e.g. allergenic, pathogenic or toxic effect, skin irritation);
+
+52
+521
+522
+523
+
+Effects on the environment and biological diversity:
+Effects on environmental processes or important soil functions;
+Potential for establishment and spread at the site of the experimental release;
+Anticipated ecological role at the site of the experimental release, identification and description of the target organisms, consequences of the effects on
+the target organisms;
+Indigenous enemies of the target organisms at the site of the experimental
+release that may be indirectly affected;
+Possible direct and indirect effects on non-target organisms;
+Possible competition with or displacement of indigenous species;
+Potential for hybridisation with indigenous strains or biotypes;
+Effects on plants;
+Other possible significant effects.
+
+524
+525
+526
+527
+528
+529
+6
+
+Safety measures
+
+61
+611
+
+613
+
+Precautions:
+Methods and procedures to prevent or minimise the spread of organisms
+beyond the site of the experimental release;
+Methods and procedures to prevent trespass on the site of the experimental
+release;
+Methods and procedures to prevent other organisms from entering the site.
+
+62
+621
+622
+623
+
+Waste disposal:
+Type and amount of waste produced;
+Possible hazards;
+Description of the planned disposal procedure.
+
+63
+631
+
+Emergency plans:
+Methods and procedures for controlling the organisms in case of unexpected
+spread;
+Methods for decontaminating the areas affected;
+
+612
+
+632
+
+39
+
+814.911
+633
+634
+
+40
+
+Protection of the Ecological Balance
+
+Methods for disposing of or treating plants, animals, soil etc. affected by the
+spread of the organisms;
+Plans for protecting human beings and animals, and the environment and
+biological diversity in the event of undesirable effects occurring.
+
+Release Ordinance
+
+814.911
+Annex 3.2
+(Art. 29)
+
+Licence Application for Placing Pathogenic Organisms on the
+Market
+1
+
+General information
+
+11
+
+Name and address of the applicant (company or institution);
+
+12
+
+Description of the type and extent of the intended uses;
+
+13
+
+Description of the geographic areas and parts of the environment in which the
+organisms are to be used.
+
+2
+
+Identity and characterisation of the organisms
+
+21
+
+Scientific and other names;
+
+22
+
+Taxonomic data, including subspecies, strain or biotype;
+
+23
+
+Phenotypic and genetic markers and description of the ways of identifying the
+organisms unambiguously in the environment;
+
+24
+
+Methods of culturing and producing the organisms;
+
+25
+
+Precise source and purity of the strains and cultures intended for marketing;
+
+26
+
+Regions in which the organisms have already been deliberately or accidentally
+released and experience gained;
+
+27
+271
+272
+273
+274
+275
+276
+277
+
+Biology and ecology:
+Type of pathogenicity, host organisms;
+Toxins and other environmentally hazardous metabolites;
+Resistance or sensitivity to antibiotics, fungicides or other agents;
+Geographic distribution and natural habitat;
+Persistence and multiplication under conditions in Switzerland;
+Mobility;
+Involvement in environmental processes.
+
+3
+
+Possible effects
+
+31
+
+Effects on human beings and animals, in particular, health hazards (e.g. allergenic, pathogenic or toxic effect, skin irritation);
+
+32
+321
+322
+323
+
+Effects on the environment and biological diversity:
+Effects on environmental processes or important soil functions;
+Potential for establishment and spread at the site of the experimental release;
+Anticipated ecological role at the site of use, effects on target organisms,
+biology and spread of target organisms;
+Indigenous enemies of the target organisms at the site of use;
+Possible direct and indirect effects on non-target organisms;
+Possible competition with or displacement of indigenous species;
+Potential for hybridisation with indigenous strains or biotypes;
+
+324
+325
+326
+327
+
+41
+
+814.911
+328
+329
+
+Protection of the Ecological Balance
+
+Effects on plants;
+Other possible significant effects.
+
+4
+
+Safety measures
+
+41
+
+Precautions:
+Methods and procedures to prevent or minimise the spread of organisms
+beyond the site of use;
+
+42
+421
+422
+423
+
+Waste disposal:
+Type and amount of waste produced by handling directly in the environment;
+Possible hazards;
+Appropriate disposal by the user;
+
+43
+431
+
+Emergency plans:
+Methods and procedures for controlling the organisms in case of unexpected
+spread;
+Methods for decontaminating the habitats affected;
+Methods for disposing of or treating plants, animals, soil etc. affected by the
+spread of the organisms;
+Plans for protecting human beings and animals, and the environment and
+biological diversity in the event of undesirable effects occurring.
+
+432
+433
+434
+
+42
+
+Release Ordinance
+
+814.911
+Annex 3.3
+(Art. 21)
+
+Licence Application for Experimental Releases of Alien
+Invertebrates (arthropods, annelids, nematodes, platyhelminths)
+1
+
+General information
+
+11
+
+Name and address of the applicant (company or institution);
+
+12
+
+Name, qualifications and experience of the responsible scientist.
+
+2
+
+Identity and characterisation of the organisms
+
+21
+
+Scientific and other names;
+
+22
+
+Taxonomic data, including subspecies, strain or biotype;
+
+23
+
+Confirmation of the taxonomic data by a recognised scientific authority, as
+well as name and address of the institution in which reference animals are
+archived;
+
+24
+
+Phenotypic and genetic markers and description of the ways of identifying the
+organisms unambiguously in the environment;
+
+25
+
+Methods of culturing and producing the organisms;
+
+26
+
+Precise source and purity of the strains and biotypes intended for the experiment, as well as name and address of the organisation that breeds the animals
+and precise information about the site (longitude and latitude, height above
+sea level, habitat, hosts) and seasons of field collection;
+
+27
+
+Regions in which the organisms have already been deliberately or accidentally
+released and experience gained;
+
+28
+281
+282
+283
+
+Biology and ecology:
+Natural spread of the organisms;
+Role and significance of the organisms in their original ecosystem;
+Description of the biology, in particular of their reproduction, paths of biological spread, and the host, habitat and climate requirements of the organisms
+and of their possible host range;
+Description of the organisms tested as hosts and methods of investigating the
+host specificity;
+Description of the possible associated organisms (natural enemies, pathogens
+commensals) and methods of eliminating them;
+Particular resistances or sensitivities (cold, dryness, plant protection products
+etc.);
+Current geographic distribution;
+Persistence and multiplication under conditions in Switzerland;
+Information on invasive behaviour in other areas by the organisms themselves
+or by closely related organisms.
+
+284
+285
+286
+287
+288
+289
+
+43
+
+814.911
+
+Protection of the Ecological Balance
+
+3
+
+Performing the experimental release
+
+31
+
+Description of the experimental release, including the methods and the quantity of organisms to be released;
+
+32
+
+Timetable;
+
+33
+
+Interventions at the site of the experimental release before, during and after
+the experimental release;
+
+34
+
+Processes for inactivating the organisms after completion of the experimental
+release.
+
+4
+
+Site of the experimental release
+
+41
+
+Geographical situation, size of the site of the experimental release and description of the surroundings;
+
+42
+
+Climatic, geological and pedological characteristics of the site of the experimental release and its nearby surroundings;
+
+43
+
+Flora and fauna including crops, livestock and migratory species;
+
+44
+
+Description of the ecosystem.
+
+5
+
+Possible effects
+
+51
+
+Effects on human beings and animals, in particular, health hazards (e.g. allergenic, pathogenic or toxic effect, skin irritation, transmission of disease);
+
+52
+521
+522
+523
+
+525
+526
+527
+528
+529
+
+Effects on the environment and biological diversity:
+Effects on environmental processes or important soil functions;
+Potential for establishment and spread at the site of the experimental release;
+Anticipated ecological role at the site of the experimental release, identification and description of the target organisms, consequences of the effects on
+the target organisms;
+Indigenous enemies of the target organisms at the site of the experimental
+release that may be indirectly affected;
+Possible direct and indirect effects on non-target organisms;
+Possible competition with or displacement of indigenous species;
+Potential for hybridisation with indigenous strains or biotypes;
+Effects on plants;
+Other possible significant effects.
+
+6
+
+Safety measures
+
+61
+
+613
+
+Precautions:
+Methods and procedures to prevent or minimise the spread of organisms
+beyond the site of the experimental release;
+Methods and procedures to prevent trespass on the site of the experimental
+release;
+Methods and procedures to prevent other organisms from entering the site.
+
+62
+
+Waste disposal:
+
+524
+
+612
+
+44
+
+Release Ordinance
+
+814.911
+
+621
+622
+623
+
+Type and amount of waste produced;
+Possible hazards;
+Description of the planned disposal procedure.
+
+63
+631
+
+Emergency plans:
+Methods and procedures for controlling the organisms in case of unexpected
+spread;
+Methods for decontaminating the areas affected;
+Methods for disposing of or treating plants, animals, soil etc. affected by the
+spread of the organisms;
+Plans for protecting human beings and animals, and the environment and
+biological diversity in the event of undesirable effects occurring.
+
+632
+633
+634
+
+45
+
+814.911
+
+Protection of the Ecological Balance
+
+Annex 3.4
+(Art. 30)
+
+Licence Application for Placing Alien Invertebrates (arthropods,
+annelids, nematodes, platyhelminths) on the Market
+1
+
+General information
+
+11
+
+Name and address of the applicant (company or institution);
+
+12
+
+Description of the type and extent of the intended uses;
+
+13
+
+Description of the geographic areas and parts of the environment in which the
+organisms are to be used.
+
+2
+
+Identity and characterisation of the organisms
+
+21
+
+Scientific and other names;
+
+22
+
+Taxonomic data, including subspecies, strain or biotype;
+
+23
+
+Confirmation of the taxonomic data by a recognised scientific authority, as
+well as name and address of the institution in which reference animals are
+archived;
+
+24
+
+Phenotypic and genetic markers and description of the ways of identifying the
+organisms unambiguously in the environment;
+
+25
+
+Methods of culturing and producing the organisms;
+
+26
+
+Precise source and purity of the strains and biotypes intended for the experiment, as well as name and address of the organisation that breeds the animals
+and precise information about the site (longitude and latitude, height above
+sea level, habitat, hosts) and seasons of field collection;
+
+27
+
+Regions in which the organisms have already been deliberately or accidentally
+released, or countries in which they are already marketed, and experience
+gained;
+
+28
+281
+282
+283
+
+Biology and ecology:
+Natural spread of the organisms;
+Role and significance of the organisms in their original ecosystem;
+Description of the biology, in particular of their reproduction, generation time,
+paths of biological spread, and the host, habitat and climate requirements of
+the organisms and of their possible host range;
+Description of the organisms tested as hosts and methods of investigating the
+host specificity;
+Description of the possible associated organisms (natural enemies, pathogens
+commensals) and methods of eliminating them;
+Particular resistances or sensitivities (cold, dryness, plant protection products
+etc.);
+Current geographic distribution;
+Persistence and multiplication under conditions in Switzerland;
+
+284
+285
+286
+287
+288
+46
+
+Release Ordinance
+
+289
+
+814.911
+
+Information on invasive behaviour in other areas by the organisms themselves
+or by closely related organisms.
+
+3
+
+Possible effects
+
+31
+
+Effects on human beings and animals, in particular, health hazards (e.g. allergenic, pathogenic or toxic effect, skin irritation, transmission of disease);
+
+32
+321
+322
+323
+
+325
+326
+327
+328
+329
+
+Effects on the environment and biological diversity:
+Effects on environmental processes or important soil functions;
+Potential for establishment and spread at the site of use;
+Anticipated ecological role at the site of use, identification and description of
+the target organisms, consequences of the effects on the target organisms;
+Indigenous enemies of the target organisms at the site of use that may be
+indirectly affected;
+Possible direct and indirect effects on non-target organisms;
+Possible competition with or displacement of indigenous species;
+Potential for hybridisation with indigenous strains or biotypes;
+Effects on plants;
+Other possible significant effects.
+
+4
+
+Safety measures
+
+41
+
+Precautions:
+Methods and procedures to prevent or minimise the spread of organisms
+beyond the site of use;
+
+42
+421
+422
+423
+
+Waste disposal:
+Type and amount of waste produced by handling directly in the environment;
+Possible hazards;
+Appropriate disposal by the user;
+
+43
+431
+
+Emergency plans:
+Methods and procedures for controlling the organisms in case of unexpected
+spread;
+Methods for decontaminating the habitats affected;
+Methods for disposing of or treating plants, animals, soil etc. affected by the
+spread of the organisms;
+Plans for protecting human beings and animals, and the environment and
+biological diversity in the event of undesirable effects occurring.
+
+324
+
+432
+433
+434
+
+47
+
+814.911
+
+Protection of the Ecological Balance
+
+Annex 4
+(Art. 19, 20, 21, 28, 29 and 30)
+
+Determination and Assessment of Risk
+1
+
+Purpose and procedure
+
+1 The purpose of determining the risk is to determine and assess the consequences of
+
+the real case of handling organisms in the environment, for
+a.
+
+human beings, animals or the environment and biological diversity and the
+sustainable use thereof;
+
+b.
+
+in the case of genetically modified organisms, the long-term preservation
+of production that does not use genetically modified organisms.
+
+2 The risk assessment must evaluate the justifiability of the risk.
+3 The determination of risk must be carried out in accordance with scientific criteria
+
+and methods and be based on available scientific and technical data, scientific publications, results of calculations and detailed analyses. The evaluation of the risks for
+their justifiability must be presented in a grounded and understandable way.
+
+2
+2.1
+
+Identification of hazards and determination of risk
+Identification of hazards
+
+1 The potential of organisms, when handled in the environment, to impair the two
+protection targets given under Number 1 paragraph 1 shall be determined. In particular, the following must be taken into consideration:
+
+a.
+
+the properties of the organisms;
+
+b.
+
+experience in using the organisms;
+
+c.
+
+the genetic modifications in the case of genetically modified organisms;
+
+d.
+
+the interactions with the environment;
+
+e.
+
+the customary transport and processing paths for these organisms.
+
+2 This determination shall be based on details in accordance with Articles 19, 20 or
+
+21, or 28, 29 or 30.
+
+2.2
+
+Determination of risk
+
+1 The risk is determined by the extent of the possible damage to the protection
+
+targets given under Number 1 paragraph 1 and the probability that this damage will
+occur.
+2 To protect human beings, animals and the environment, as well as biological
+
+diversity and the sustainable use thereof, the following damage scenarios, at least,
+must be examined:
+
+48
+
+Release Ordinance
+
+814.911
+
+a.
+
+Endangerment to human health caused by the organisms or their gene products: the type (allergenicity, pathogenicity, toxicity etc.) and the severity of
+possible effects must be indicated;
+
+b.
+
+Establishment and spread of the organisms: the paths of escape from the site
+of use, the conditions for establishment in the environment, the development
+of population density, the extent of displacement of other organisms (single
+individuals, whole populations, whole species) and the species affected (cultivated or wild organisms, endangered or useful species) must be indicated;
+
+c.
+
+Gene transfer: the paths for a transmission of genetic material, the mechanisms of crossing out or recombination and the possible crossing partners,
+the fertility of the offspring and their selective advantages must be indicated;
+
+d.
+
+Impairment of other organisms (non-target organisms): the type of direct
+effects (e.g. through toxic gene products) or indirect effects (e.g. through an
+alteration of soil cultivation) and the duration (acute, chronic) and severity
+of the effects must be indicated;
+
+e.
+
+Endangerment of material cycles: the type of alteration of pollutants and nutrients in the soil or in water and the degree of the alteration must be indicated and must be evaluated in terms of the disturbance of important ecosystem
+functions (nitrogen fixation, soil respiration etc.);
+
+f.
+
+Development of resistance: the type of resistance developed, the consequences for control strategies and the ecological impacts of alternative control strategies must be indicated.
+
+3 In the case of genetically modified organisms, to protect production that does not
+
+use genetically modified organisms the following damage scenarios, at least, must
+be examined:
+a.
+
+Contamination of production areas through vertical gene transfer: gene
+transfer through sexual recombination (e.g. crossing-out mechanisms, pollen flight distances, possible crossing partners within the species cultivated
+or used, fertility of offspring and their selective advantages) must be indicated;
+
+b.
+
+Contamination of products without genetically modified organisms
+through the use of equipment: the use of equipment to release and process
+the organisms (e.g. sowing or harvesting machines), customary usage (e.g.
+one’s own machines and those borrowed from cooperatives), as well as
+cleaning procedures must be indicated;
+
+c.
+
+Contamination of products without genetically modified organisms
+through unintentional losses: possible escape paths (e.g. second growth,
+drift of plant protection products, losses in transport), as well as the establishment and spread of the organisms (e.g. conditions for establishment in
+the environment, development of population density) must be indicated;
+
+d.
+
+Contamination of products without genetically modified organisms in processing: the usual processing paths, steps and locations at which mixtures
+and ambiguities could occur must be indicated.
+49
+
+814.911
+
+Protection of the Ecological Balance
+
+4 The probability that damage could occur during handling in the environment must
+
+be determined for all damage scenarios.
+5 The information must be quantified as far as possible.
+
+3
+3.1
+
+Risk assessment and risk management
+Evaluation of safety measures
+
+1 On the basis of the risk determination, the possible safety measures must be deter-
+
+mined; their efficacy in terms of reducing the risk should be evaluated.
+2 If several equivalent safety measures are available, the choice of the proposed
+
+measure must be justified.
+
+3.2
+
+Assessment of risk
+
+1 The risk of the planned handling in the environment shall be examined for its
+
+justifiability, on the basis of the type, severity and probability of possible damage,
+and taking account of the planned safety measures.
+2 Reasons must be presented as to why the risk determined in Number 2 is justifiable
+
+for the protection targets given in section 1 paragraph 1.
+3 When assessing justifiability, the following should be considered:
+
+50
+
+a.
+
+the precautionary principle in accordance with Article 2 GTA and Article
+1 paragraph 2 EPA;
+
+b.
+
+the effectiveness of the safety measures determined in accordance with
+Number 3.1;
+
+c.
+
+other risks within the meaning of Article 6 paragraph 4 GTA and Article 8
+EPA;
+
+d.
+
+whether damage could be reversed;
+
+e.
+
+that the greater the extent of possible damage, the smaller the probability
+of its occurrence must be.
+
+Release Ordinance
+
+814.911
+Annex 5
+(Art. 61)
+
+Amendments to existing Ordinances
+…65
+
+65
+
+The amendments may be consulted under AS 2008 4377.
+
+51
+
+814.911
+
+52
+
+Protection of the Ecological Balance

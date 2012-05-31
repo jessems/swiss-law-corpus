@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordinanza del 10 settembre 2008 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20081001-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione di organismi nell’ambiente
 814.911
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
-del 10 settembre 2008 (Stato 1° ottobre 2008)
+del 10 settembre 2008 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29c capoversi 2 e 3, 29d capoversi 2 e 4, 29f, 38 capoverso 3, 39
@@ -53,10 +53,6 @@ Oggetto e campo d’applicazione
 
 dei loro rifiuti nell’ambiente, in particolare di organismi geneticamente modificati,
 patogeni o alloctoni.
-2 Per
-
-l’utilizzazione di organismi in sistemi chiusi si applica l’ordinanza del
-25 agosto 19995 sull’impiego confinato.
 
 RU 2008 4377
 1
@@ -67,8 +63,6 @@ RS 814.91
 RS 818.101
 4
 RS 0.451.43
-5
-RS 814.912
 
 1
 
@@ -76,20 +70,21 @@ RS 814.912
 
 Protezione dell’equilibrio ecologico
 
+2 Per l’utilizzazione di organismi in sistemi chiusi si applica l’ordinanza del 9 maggio 20125 sull’impiego confinato.6
 3 Per la protezione dei lavoratori in caso di utilizzazione di microrganismi si applica
 
-l’ordinanza del 25 agosto 19996 sulla protezione dei lavoratori dal pericolo derivante
+l’ordinanza del 25 agosto 19997 sulla protezione dei lavoratori dal pericolo derivante
 da microrganismi.
 4 Per la messa in commercio di organismi patogeni:
 
 a.
 
 destinati ad essere impiegati come prodotti fitosanitari nell’agricoltura si
-applica l’ordinanza del 18 maggio 20057 concernente l’emissione sul mercato di prodotti fitosanitari;
+applica l’ordinanza del 18 maggio 20058 concernente l’emissione sul mercato di prodotti fitosanitari;
 
 b.
 
-destinati ad essere impiegati come biocidi si applica l’ordinanza del 18 maggio 20058 concernente l’emissione sul mercato e l’utilizzazione di biocidi.
+destinati ad essere impiegati come biocidi si applica l’ordinanza del 18 maggio 20059 concernente l’emissione sul mercato e l’utilizzazione di biocidi.
 
 5 Per la messa in commercio di insetti, acari e nematodi alloctoni destinati ad essere
 impiegati come prodotti fitosanitari nell’agricoltura e per le emissioni sperimentali
@@ -102,7 +97,7 @@ negli esperimenti clinici sull’uomo;
 
 b.
 
-menzionati negli allegati 1 e 2 dell’ordinanza del 28 febbraio 20019 sulla
+menzionati negli allegati 1 e 2 dell’ordinanza del 28 febbraio 200110 sulla
 protezione dei vegetali.
 
 Art. 3
@@ -111,23 +106,24 @@ Definizioni
 
 1 Ai sensi della presente ordinanza si intende per:
 
-6
-7
-8
-9
-
-2
-
 a.
 
 organismi: entità biologiche cellulari o non cellulari capaci di moltiplicarsi o
 di trasmettere materiale genetico, in particolare animali, piante e microrganismi; sono loro equiparati anche le miscele, gli oggetti e i prodotti che contengono tali entità;
 
-b.
+b.11 microrganismi: entità microbiologiche, in particolare batteri, alghe, funghi,
+protozoi, virus e viroidi; sono loro equiparati le colture cellulari, i prioni e il
+materiale genetico biologicamente attivo;
 
-microrganismi: entità microbiologiche, in particolare batteri, alghe, funghi,
-protozoi, virus e viroidi; sono loro equiparati le colture cellulari, i parassiti, i
-prioni, nonché il materiale genetico biologicamente attivo;
+5
+6
+7
+8
+9
+10
+11
+
+2
 
 c.
 
@@ -138,36 +134,34 @@ d.
 organismi geneticamente modificati: organismi il cui materiale genetico è
 stato modificato con tecniche di modificazione genetica secondo l’allegato 1
 in un modo non riscontrabile in condizioni naturali in seguito a incrocio o a
-ricombinazione naturale, nonché organismi patogeni o alloctoni che sono al
-contempo geneticamente modificati;
 
-e.
-
-organismi patogeni: organismi che possono causare malattie nell’uomo,
-negli animali da reddito, nelle piante utili, nella flora e nella fauna selvatiche
-o in altri organismi, nonché organismi alloctoni che sono al contempo patogeni.
-
+RS 814.912
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 832.321
 RS 916.161
 RS 813.12
 RS 916.20
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
 
 Emissione deliberata nell’ambiente
 
 814.911
 
-f.
-
-organismi alloctoni: organismi che:
-1. non sono presenti come specie naturali in Svizzera, negli altri Stati
-membri dell’AELS o nei Paesi membri dell’UE (senza territori d’oltremare) o come specie addomesticate nell’agricoltura o nell’orticoltura
-produttiva di tali Paesi, e
-2. non provengono da popolazioni di Paesi contemplati al numero 1;
-
+ricombinazione naturale, nonché organismi patogeni o alloctoni che sono al
+contempo geneticamente modificati;
+e.12 organismi patogeni: organismi che possono causare malattie nell’uomo, negli animali e nelle piante addomesticati, nella flora e nella fauna selvatiche o
+in altri organismi, nonché organismi alloctoni che sono nel contempo patogeni;
+f.13 organismi alloctoni: organismi di una specie, sottospecie o unità tassonomica inferiore se:
+1. la loro area di diffusione naturale non comprende né la Svizzera né gli
+altri Stati membri dell’AELS e i Paesi membri dell’UE (senza territori
+d’oltremare), e
+2. non sono stati coltivati per un’utilizzazione nell’agricoltura o
+nell’orticoltura produttiva, al punto tale da ridurne le capacità di sopravvivenza in natura;
 g.
 
-addomesticato: modificato, in base a una selezione artificiale e a criteri di
-allevamento e coltivazione, al punto tale da ridurne le capacità di sopravvivenza in natura;
+... 14
 
 h.
 
@@ -200,6 +194,23 @@ fini dell’utilizzazione nell’ambiente.
 
 zione di emissioni sperimentali.
 
+12
+13
+14
+
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+Abrogata dal n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, con effetto dal
+1° giu. 2012 (RU 2012 2777).
+
+3
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
 Capitolo 2:
 Esigenze relative all’utilizzazione di organismi nell’ambiente
 Sezione 1: Esigenze generali relative all’utilizzazione di organismi
@@ -219,11 +230,6 @@ arrecare loro; e
 b.
 
 giungere alla conclusione motivata che tali pericoli e tali pregiudizi non sussistono.
-3
-
-814.911
-
-Protezione dell’equilibrio ecologico
 
 2 Per la valutazione di cui al capoverso 1 lettera a è necessario considerare segnata-
 
@@ -275,6 +281,11 @@ pregiudicare la diversità biologica e la sua utilizzazione sostenibile.
 2 Devono in particolare essere rispettate le relative prescrizioni, nonché le istruzioni
 
 e raccomandazioni del fornitore.
+4
+
+Emissione deliberata nell’ambiente
+
+814.911
 
 Sezione 2:
 Esigenze relative all’utilizzazione di organismi geneticamente
@@ -289,13 +300,6 @@ biologica da organismi geneticamente modificati
 in modo tale da non mettere in pericolo l’uomo, gli animali e l’ambiente e da non
 pregiudicare la diversità biologica e la sua utilizzazione sostenibile, in particolare in
 modo tale da:
-
-4
-
-Emissione deliberata nell’ambiente
-
-814.911
-
 a.
 
 non mettere in pericolo la salute dell’uomo e degli animali, in particolare
@@ -338,10 +342,11 @@ modificazione genetica.
 2 Gli organismi geneticamente modificati non possono essere utilizzati direttamente
 
 nell’ambiente se:
-a.
+a.15 sono classificati nei gruppi 3 o 4 secondo l’articolo 6 dell’ordinanza del 9
+maggio 201216 sull’impiego confinato;
 
-sono classificati nei gruppi 3 o 4 secondo l’articolo 6 dell’ordinanza del
-25 agosto 199910 sull’impiego confinato;
+15
+16
 
 b.
 
@@ -353,7 +358,16 @@ c.
 
 gli organismi riceventi impiegati per la modificazione genetica sono invasivi.
 
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+RS 814.912
+
+5
+
+814.911
 Art. 8
+
+Protezione dell’equilibrio ecologico
 
 Protezione di spazi vitali e paesaggi particolarmente sensibili o degni
 di protezione da organismi geneticamente modificati
@@ -365,17 +379,6 @@ prevenire o a eliminare pericoli o pregiudizi per l’uomo, gli animali e l’am
 oppure per la diversità biologica e la sua utilizzazione sostenibile. Nelle zone di cui
 al capoverso 2 lettere a, e ed f sono fatte salve le disposizioni divergenti contenute
 nelle corrispondenti prescrizioni di protezione.
-
-10
-
-RS 814.912
-
-5
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 2 Sono considerati spazi vitali e paesaggi particolarmente sensibili o degni di prote-
 
 zione:
@@ -390,7 +393,7 @@ le acque superficiali e una striscia larga tre metri lungo tali acque;
 c.
 
 le acque sotterranee e la zona di protezione delle acque sotterranee S1 nonché, per i microrganismi, la zona di protezione adiacente S2 secondo
-l’articolo 29 capoverso 2 dell’ordinanza del 28 ottobre 199811 sulla protezione delle acque;
+l’articolo 29 capoverso 2 dell’ordinanza del 28 ottobre 199817 sulla protezione delle acque;
 
 d.
 
@@ -398,7 +401,7 @@ i boschi;
 
 e.
 
-le zone protette secondo l’articolo 11 della legge del 20 giugno 198612 sulla
+le zone protette secondo l’articolo 11 della legge del 20 giugno 198618 sulla
 caccia;
 
 f.
@@ -437,13 +440,20 @@ in forma adeguata agli acquirenti.
 
 geneticamente modificati deve documentare eventuali perdite di tali organismi e
 ripristinare lo stato iniziale con misure idonee.
-3 Chi mette in commercio organismi geneticamente modificati deve disporre di un
-sistema di assicurazione della qualità il quale garantisca in particolare che:
-
-11
-12
+17
+18
 
 6
+
+RS 814.201
+RS 922.0
+
+Emissione deliberata nell’ambiente
+
+814.911
+
+3 Chi mette in commercio organismi geneticamente modificati deve disporre di un
+sistema di assicurazione della qualità il quale garantisca in particolare che:
 
 a.
 
@@ -459,11 +469,6 @@ c.
 
 siano eseguiti controlli periodici dell’idoneità delle misure;
 
-RS 814.201
-RS 922.0
-
-Emissione deliberata nell’ambiente
-
 d.
 
 le persone incaricate dispongano di una formazione sufficiente;
@@ -472,14 +477,12 @@ e.
 
 sia tenuta una documentazione completa.
 
-814.911
-
 4 Chi mette in commercio organismi geneticamente modificati o prodotti fabbricati
 
 con tali organismi deve:
 a.
 
-comunicare per iscritto l’identificatore unico secondo l’allegato del regolamento (CE) n. 65/2004 della Commissione del 14 gennaio 200413 che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici
+comunicare per iscritto l’identificatore unico secondo l’allegato del regolamento (CE) n. 65/2004 della Commissione del 14 gennaio 200419 che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici
 per gli organismi geneticamente modificati o, in assenza dell’identificatore,
 l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali se gli organismi e i prodotti devono essere etichettati
 secondo l’articolo 10;
@@ -522,21 +525,8 @@ Etichettatura degli organismi geneticamente modificati
 
 acquirenti, per mezzo della dicitura «geneticamente modificato» ben visibile, che si
 tratta di tali organismi.
-2 Tale etichettatura non è necessaria per miscele, oggetti e prodotti che contengono
 
-organismi geneticamente modificati se è dimostrato che tali miscele, oggetti e prodotti contengono solo tracce involontarie di organismi geneticamente modificati
-autorizzati. Dette tracce non devono superare:
-
-13
-
-a.
-
-lo 0,1 per cento di massa in miscele, oggetti e prodotti destinati ad essere utilizzati direttamente nell’ambiente;
-
-b.
-
-lo 0,9 per cento di massa in tutte le altre miscele e in tutti gli altri oggetti e
-prodotti.
+19
 
 GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
 
@@ -545,6 +535,19 @@ GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 300
 814.911
 
 Protezione dell’equilibrio ecologico
+
+2 Tale etichettatura non è necessaria per miscele, oggetti e prodotti che contengono
+
+organismi geneticamente modificati se è dimostrato che tali miscele, oggetti e prodotti contengono solo tracce involontarie di organismi geneticamente modificati
+autorizzati. Dette tracce non devono superare:
+a.
+
+lo 0,1 per cento di massa in miscele, oggetti e prodotti destinati ad essere utilizzati direttamente nell’ambiente;
+
+b.
+
+lo 0,9 per cento di massa in tutte le altre miscele e in tutti gli altri oggetti e
+prodotti.
 
 3 Sono fatte salve le corrispondenti norme della legislazione sull’agricoltura e sui
 
@@ -604,19 +607,26 @@ il deposito di garanzie equivalenti.
 
 5 Sono esentati dall’obbligo di fornire garanzie:
 
-8
-
 a.
+
+8
 
 la Confederazione e i suoi enti e istituti di diritto pubblico;
 
+Emissione deliberata nell’ambiente
+
 b.
+
+814.911
 
 i Cantoni e i loro enti e istituti di diritto pubblico, purché i Cantoni rispondano degli obblighi di tali enti e istituti.
 
-Emissione deliberata nell’ambiente
+6 La persona che garantisce la responsabilità civile deve annunciare l’inizio, la
+sospensione e la cessazione della garanzia all’autorità esecutiva competente.20
+7 La sospensione e la cessazione della garanzia, se quest’ultima non è stata previa-
 
-814.911
+mente sostituita con un’altra garanzia, diventano effettive soltanto 60 giorni dopo il
+ricevimento della notifica da parte dell’autorità esecutiva competente.21
 
 Sezione 3: Esigenze relative all’utilizzazione di organismi patogeni
 Art. 12
@@ -660,9 +670,28 @@ dell’ecosistema interessato, in particolare la fertilità del suolo.
 2 Gli
 
 organismi patogeni classificati nei gruppi 3 o 4 secondo l’articolo 6
-dell’ordinanza del 25 agosto 199914 sull’utilizzazione di organismi in sistemi chiusi
-o gli organismi patogeni invasivi non possono essere utilizzati direttamente nell’ambiente.
+dell’ordinanza del 9 maggio 201222 sull’impiego confinato o gli organismi patogeni
+invasivi non possono essere utilizzati direttamente nell’ambiente.23
+
+20
+21
+22
+23
+
+Introdotto dal n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal
+1° giu. 2012 (RU 2012 2777).
+Introdotto dal n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal
+1° giu. 2012 (RU 2012 2777).
+RS 814.912
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+
+9
+
+814.911
 Art. 13
+
+Protezione dell’equilibrio ecologico
 
 Protezione di spazi vitali particolarmente sensibili o degni
 di protezione da organismi patogeni
@@ -676,16 +705,7 @@ sostenibile.
 2 Nelle zone di cui all’articolo 8 capoverso 2 lettera a sono fatte salve le disposizioni
 divergenti contenute nelle corrispondenti norme di protezione.
 
-14
-
-RS 814.912
-
-9
-
-814.911
 Art. 14
-
-Protezione dell’equilibrio ecologico
 
 Obbligo di fornire garanzie per organismi patogeni
 
@@ -745,6 +765,24 @@ b.
 
 i Cantoni e i loro enti e istituti di diritto pubblico, purché i Cantoni rispondano degli obblighi di tali enti e istituti.
 
+6 La persona che garantisce la responsabilità civile deve annunciare l’inizio, la
+sospensione e la cessazione della garanzia all’autorità esecutiva competente.24
+24
+
+10
+
+Introdotto dal n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal
+1° giu. 2012 (RU 2012 2777).
+
+Emissione deliberata nell’ambiente
+
+814.911
+
+7 La sospensione e la cessazione della garanzia, se quest’ultima non è stata previa-
+
+mente sostituita con un’altra garanzia, diventano effettive soltanto 60 giorni dopo il
+ricevimento della notifica da parte dell’autorità esecutiva competente.25
+
 Sezione 4: Esigenze relative all’utilizzazione di organismi alloctoni
 Art. 15
 
@@ -755,9 +793,6 @@ biologica da organismi alloctoni
 
 non mettere in pericolo l’uomo, gli animali e l’ambiente e da non pregiudicare la
 diversità biologica e la sua utilizzazione sostenibile, in particolare in modo tale da:
-
-10
-
 a.
 
 non mettere in pericolo la salute dell’uomo e degli animali, in particolare
@@ -766,10 +801,6 @@ mediante sostanze tossiche o allergeniche;
 b.
 
 non permettere la propagazione e la moltiplicazione incontrollate degli organismi nell’ambiente;
-
-Emissione deliberata nell’ambiente
-
-814.911
 
 c.
 
@@ -789,17 +820,38 @@ f.
 
 non pregiudicare in maniera grave o duratura funzioni importanti dell’ecosistema interessato, in particolare la fertilità del suolo.
 
-2 Gli animali e le piante alloctoni invasivi secondo l’allegato 2 non possono essere
+2 Gli organismi alloctoni invasivi secondo l’allegato 2 non possono essere utilizzati
 
-utilizzati direttamente nell’ambiente; fanno eccezione le misure intese a combattere
-tali organismi. Nel singolo caso, l’Ufficio federale dell’ambiente (UFAM) può
-concedere una deroga per l’utilizzazione diretta se il richiedente prova che ha adottato tutte le misure necessarie per adempiere a quanto disposto dal capoverso 1.
+direttamente nell’ambiente; fanno eccezione le misure intese a combattere tali organismi. Nel singolo caso, l’Ufficio federale dell’ambiente (UFAM) può concedere
+una deroga per l’utilizzazione diretta se il richiedente prova che ha adottato tutte le
+misure necessarie per adempiere a quanto disposto dal capoverso 1.26
 3 Il materiale di sterro inquinato da organismi alloctoni invasivi di cui all’allegato 2
 
-può essere riciclato unicamente nel luogo in cui viene prelevato.
-4 Sono fatte salve le disposizioni della legislazione sulla caccia e sulla pesca.
+deve essere riciclato o smaltito nel luogo in cui viene prelevato in modo tale da
+escludere l’ulteriore diffusione di tali organismi.27
+4 Sono fatte salve le disposizioni della legislazione sulle foreste, sulla caccia e sulla
 
+pesca.28
+25
+26
+27
+28
+
+Introdotto dal n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal
+1° giu. 2012 (RU 2012 2777).
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+
+11
+
+814.911
 Art. 16
+
+Protezione dell’equilibrio ecologico
 
 Protezione di spazi vitali particolarmente sensibili o degni
 di protezione da organismi alloctoni
@@ -815,13 +867,24 @@ divergenti contenute nelle corrispondenti norme di protezione.
 
 Capitolo 3: Autorizzazioni e notificazioni
 Sezione 1: Emissioni sperimentali
-Art. 17
+Art. 1729
 
 Obbligo di autorizzazione
 
-Chi intende immettere nell’ambiente a titolo sperimentale organismi geneticamente
-modificati, organismi patogeni oppure piccoli invertebrati alloctoni necessita di
-un’autorizzazione dell’UFAM.
+Necessita di un’autorizzazione dell’UFAM chi intende immettere nell’ambiente a
+titolo sperimentale:
+a.
+
+organismi geneticamente modificati;
+
+b.
+
+organismi patogeni;
+
+c.
+
+piccoli invertebrati alloctoni destinati a un’utilizzazione diretta nell’ambiente e non come animali da compagnia.
+
 Art. 18
 
 Deroghe all’obbligo di autorizzazione
@@ -831,12 +894,6 @@ Deroghe all’obbligo di autorizzazione
 geneticamente modificati se tali organismi sono autorizzati per una determinata
 utilizzazione diretta secondo l’articolo 25 e se l’emissione sperimentale mira ad
 ampliare le conoscenze su tale utilizzazione.
-11
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 2 Non è necessaria un’autorizzazione per le emissioni sperimentali di organismi
 
 patogeni se:
@@ -853,7 +910,19 @@ tali organismi non sono alloctoni né patogeni per l’uomo e i vertebrati.
 
 tebrati alloctoni se tali organismi sono autorizzati per una determinata utilizzazione
 diretta nell’ambiente ai sensi dell’articolo 25.
+
+29
+
+12
+
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+
+Emissione deliberata nell’ambiente
+
 Art. 19
+
+814.911
 
 Domanda di autorizzazione per emissioni sperimentali di organismi
 geneticamente modificati
@@ -864,9 +933,7 @@ organismi geneticamente modificati deve contenere tutti i dati necessari per doc
 11.
 2 La domanda deve in particolare comprendere i seguenti documenti:
 
-15
-
-12
+30
 
 a.
 
@@ -883,7 +950,7 @@ sua utilizzazione sostenibile, nonché all’efficacia delle misure di sicurezza
 b.
 
 un dossier tecnico con i dati secondo l’allegato IIIA o IIIB della direttiva
-2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 200115,
+2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 200130,
 sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio, ma senza
 informazioni relative ai piani di sorveglianza;
 
@@ -899,13 +966,6 @@ d.
 
 l’analisi e la valutazione del rischio secondo l’allegato 4;
 
-GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM,
-3003 Berna.
-
-Emissione deliberata nell’ambiente
-
-814.911
-
 e.
 
 un piano di sorveglianza che permetta al richiedente di verificare se le ipotesi alla base dell’analisi e della valutazione del rischio secondo l’allegato 4
@@ -920,6 +980,15 @@ f.
 una ponderazione degli interessi secondo l’articolo 8 LIG che mostri che la
 modificazione del materiale genetico di animali e piante mediante tecniche
 d’ingegneria genetica non ha leso la dignità della creatura;
+
+GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM,
+3003 Berna.
+
+13
+
+814.911
+
+Protezione dell’equilibrio ecologico
 
 g.
 
@@ -962,6 +1031,8 @@ l’emissione sperimentale non viola le esigenze di cui agli articoli 12–14.
 
 2 La domanda deve in particolare comprendere i seguenti documenti:
 
+14
+
 a.
 
 indicazioni sullo scopo e sul contesto dell’emissione sperimentale;
@@ -982,12 +1053,6 @@ d.
 
 l’analisi e la valutazione del rischio secondo l’allegato 4;
 
-13
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 e.
 
 un piano di sorveglianza che permetta al richiedente di verificare se le ipotesi alla base dell’analisi e della valutazione del rischio secondo l’allegato 4
@@ -1004,6 +1069,10 @@ indicazioni circa l’intenzione d’informare il pubblico sull’emissione sper
 g.
 
 la prova che l’obbligo di fornire garanzie è adempiuto.
+
+Emissione deliberata nell’ambiente
+
+814.911
 
 3 Nella documentazione relativa ai risultati di esperimenti precedenti secondo il
 
@@ -1038,8 +1107,6 @@ che l’emissione sperimentale non viola le esigenze di cui agli articoli 15 e 1
 
 2 La domanda deve in particolare comprendere i seguenti documenti:
 
-14
-
 a.
 
 indicazioni sullo scopo e sul contesto dell’emissione sperimentale;
@@ -1064,15 +1131,11 @@ e.
 
 un piano di sorveglianza che permetta al richiedente di verificare se le ipotesi alla base dell’analisi e della valutazione del rischio secondo l’allegato 4
 sono giuste e se le misure di protezione adottate per adempiere alle esigenze
-
-Emissione deliberata nell’ambiente
-
-814.911
-
 di cui agli articoli 15 e 16 sono sufficienti, e che contenga almeno i seguenti
 dati:
 1. tipo, specificità, sensibilità e attendibilità dei metodi;
 2. durata e frequenza della sorveglianza;
+
 f.
 
 indicazioni circa l’intenzione d’informare il pubblico sull’emissione sperimentale prevista.
@@ -1081,6 +1144,13 @@ indicazioni circa l’intenzione d’informare il pubblico sull’emissione sper
 
 capoverso 2 lettera c numero 2 è possibile fare riferimento a dati o a risultati di un
 altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
+
+15
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
 4 L’UFAM può rinunciare a singoli dati del dossier tecnico di cui al capoverso 2
 
 lettera b se il richiedente è in grado di provare che tali dati non sono necessari per la
@@ -1137,18 +1207,18 @@ b.
 
 cambiamenti delle condizioni di sperimentazione e del piano di sorveglianza.
 
-15
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 2 Il titolare dell’autorizzazione deve verificare le misure riportate nell’autorizzazione
 
 e, qualora vi sia un pericolo grave e imminente di violazione delle esigenze di cui
 agli articoli 7–9, 12 e 13, rispettivamente 15 e 16, deve adottare le ulteriori misure
 che si rendono necessarie.
 3 L’UFAM informa i servizi specializzati (art. 37 cpv. 1).
+
+16
+
+814.911
+
+Emissione deliberata nell’ambiente
 
 Art. 24
 
@@ -1179,51 +1249,89 @@ deve essere inviata all’UFAM come giustificativo.
 3 L’UFAM informa i servizi specializzati (art. 37 cpv. 1).
 
 Sezione 2: Messa in commercio
-Art. 25
+Art. 2531
 
 Obbligo di autorizzazione
 
-Chi intende mettere in commercio organismi geneticamente modificati, organismi
-patogeni o piccoli invertebrati alloctoni, per la prima volta o per un nuovo impiego
-ai fini dell’utilizzazione nell’ambiente, necessita di un’autorizzazione.
+Necessita di un’autorizzazione chi intende mettere in commercio per la prima volta
+per un’utilizzazione diretta nell’ambiente o per una nuova utilizzazione:
+a.
+
+organismi geneticamente modificati;
+
+b.
+
+organismi patogeni;
+
+c.
+
+piccoli invertebrati alloctoni destinati a un’utilizzazione
+nell’ambiente e non come animali da compagnia.
+
 Art. 26
+
+diretta
 
 Procedura di autorizzazione determinante
 
 A seconda del prodotto, l’autorizzazione di cui all’articolo 25 è rilasciata da uno dei
 seguenti servizi federali nell’ambito della procedura di autorizzazione determinante
 nel caso specifico:
-
-16
-
-814.911
-
-Emissione deliberata nell’ambiente
-
 Prodotto
 
 a.
 
-e.
+31
+32
+
+Medicamenti
+
+Autorità competente
+per il rilascio
+dell’autorizzazione
+
+Atto che stabilisce la procedura di
+autorizzazione determinante
 
 Istituto svizzero
 per gli agenti
 terapeutici
+
+ordinanza del 17 ottobre 200132
+sui medicamenti
+
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+RS 812.212.21
+
+17
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
+Prodotto
+
+Autorità competente
+per il rilascio
+dell’autorizzazione
+
+b.
+
 Derrate alimentari, additivi e Ufficio federale
 materie ausiliarie per la lavora- della sanità
 pubblica
 zione
 (UFSP)
-Materiale vegetale di moltipli- UFAM
+c. Materiale vegetale di moltipli- UFAM
 cazione destinato a un impiego
 esclusivamente forestale
-Materiale vegetale di moltipli- Ufficio federale
+d.34 Materiale vegetale di moltipli- Ufficio federale
 cazione destinato a tutti gli altri dell’agricoltura
-(UFAG)
 impieghi
-Prodotti fitosanitari
+(UFAG)
+e. Prodotti fitosanitari
 UFAG
-
 f.
 
 Concimi
@@ -1260,25 +1368,7 @@ k.
 
 Tutti gli altri prodotti
 
-b.
-
-c.
-d.
-
-16
-17
-18
-19
-20
-21
-22
-23
-
-Autorità competente
-per il rilascio
-dell’autorizzazione
-
-Medicamenti
+Art. 27
 
 UFSP
 UFAM
@@ -1286,66 +1376,75 @@ UFAM
 Atto che stabilisce la procedura di
 autorizzazione determinante
 
-ordinanza del 17 ottobre 200116
-sui medicamenti
 ordinanza del 23 novembre
-200517 sulle derrate alimentari e
+200533 sulle derrate alimentari e
 gli oggetti d’uso
 ordinanza del 10 settembre 2008
 sull’emissione deliberata
 nell’ambiente
-ordinanza del 7 dicembre 199818
-sulle sementi
-ordinanza del 18 maggio 200519
+Ordinanza del 7 dicembre 199835
+sul materiale di moltiplicazione
+ordinanza del 18 maggio 200536
 sui prodotti fitosanitari
-ordinanza del 10 gennaio 200120
+ordinanza del 10 gennaio 200137
 sui concimi
-ordinanza del 26 maggio 199921
+ordinanza del 26 maggio 199938
 sugli alimenti per animali
 ordinanza del 17 ottobre 2001 sui
 medicamenti
-ordinanza del 28 febbraio 200122
+ordinanza del 28 febbraio 200139
 sulla protezione dei vegetali
 
-ordinanza del 18 maggio 200523
+ordinanza del 18 maggio 200540
 sui biocidi
 ordinanza del 10 settembre 2008
 sull’emissione deliberata
 nell’ambiente
-
-RS 812.212.21
-RS 817.02
-RS 916.151
-RS 916.161
-RS 916.171
-RS 916.307
-RS 916.20
-RS 813.12
-
-17
-
-814.911
-Art. 27
-
-Protezione dell’equilibrio ecologico
 
 Deroghe all’obbligo di autorizzazione
 
 Non necessita di un’autorizzazione la messa in commercio di:
 a.
 
+33
+34
+35
+36
+37
+38
+39
+40
+41
+
+18
+
 materiale vegetale di moltiplicazione secondo l’articolo 14a dell’ordinanza
-del 7 dicembre 199824 sulle sementi;
+del 7 dicembre 199841 sulle sementi;
+
+RS 817.02
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+RS 916.151
+RS 916.161
+RS 916.171
+RS 916.307
+RS 916.20
+RS 813.12
+RS 916.151
+
+Emissione deliberata nell’ambiente
+
+814.911
 
 b.
 
 alimenti per animali secondo l’articolo 21b dell’ordinanza del 26 maggio
-199925 sugli alimenti per animali;
+199942 sugli alimenti per animali;
 
 c.
 
 derrate alimentari, sempre che siano soddisfatte le condizioni di cui
-all’articolo 23 dell’ordinanza del 23 novembre 200526 sulle derrate alimentari e gli oggetti d’uso.
+all’articolo 23 dell’ordinanza del 23 novembre 200543 sulle derrate alimentari e gli oggetti d’uso.
 
 Art. 28
 
@@ -1358,17 +1457,14 @@ mente modificati, che deve essere presentata nell’ambito della procedura di au
 documentare che l’utilizzazione non viola le esigenze di cui agli articoli 7–11.
 2 La domanda deve comprendere in particolare i seguenti dati:
 
-24
-25
-26
-27
-
-18
+42
+43
+44
 
 a.
 
 un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva
-2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 200127
+2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 200144
 sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
 
 b.
@@ -1400,15 +1496,6 @@ f.
 una ponderazione degli interessi secondo l’articolo 8 LIG che mostri che la
 modificazione del materiale genetico di animali e piante mediante tecniche
 d’ingegneria genetica non ha leso la dignità della creatura;
-RS 916.151
-RS 916.307
-RS 817.02
-GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM,
-3003 Berna.
-
-Emissione deliberata nell’ambiente
-
-814.911
 
 g.
 
@@ -1418,6 +1505,17 @@ una proposta per l’etichettatura (art. 10), l’informazione degli acquirenti
 h.
 
 la prova che l’obbligo di fornire garanzie è adempiuto.
+
+RS 916.307
+RS 817.02
+GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM,
+3003 Berna.
+
+19
+
+814.911
+
+Protezione dell’equilibrio ecologico
 
 3 Nella documentazione relativa ai risultati di ricerche precedenti secondo il capo-
 
@@ -1482,20 +1580,17 @@ invertebrati alloctoni
 1 La domanda di autorizzazione per la messa in commercio di piccoli invertebrati
 
 alloctoni, che deve essere presentata nell’ambito della procedura di autorizzazione
-determinante secondo l’articolo 26, deve contenere tutti i dati necessari per docu-
-
-19
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
-mentare che l’utilizzazione degli organismi non viola le esigenze di cui agli articoli 15 e 16.
+determinante secondo l’articolo 26, deve contenere tutti i dati necessari per documentare che l’utilizzazione degli organismi non viola le esigenze di cui agli articoli 15 e 16.
 2 La domanda deve in particolare comprendere i seguenti dati:
 
 a.
+20
 
 un dossier tecnico con i dati di cui all’allegato 3.4;
+
+Emissione deliberata nell’ambiente
+
+814.911
 
 b.
 
@@ -1557,11 +1652,7 @@ nell’ambiente
 messa in commercio è autorizzata deve comunicare all’UFAM al più tardi due
 settimane dopo l’emissione:
 
-20
-
-Emissione deliberata nell’ambiente
-
-814.911
+45
 
 a.
 
@@ -1570,11 +1661,19 @@ il nome e l’indirizzo;
 b.
 
 l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004
-della Commissione, del 14 gennaio 200428, che stabilisce un sistema per la
+della Commissione, del 14 gennaio 200445, che stabilisce un sistema per la
 determinazione e l’assegnazione di identificatori unici per gli organismi
+
+GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
+
+21
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
 geneticamente modificati o, in mancanza dell’identificatore, l’identità degli
 organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
-
 c.
 
 i terreni su cui avviene l’emissione degli organismi;
@@ -1626,15 +1725,12 @@ chiedere all’UFAM il trasferimento dell’autorizzazione.
 2 L’autorizzazione è trasferita se sono soddisfatte le condizioni richieste per il suo
 
 rilascio.
-28
 
-GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
+22
 
-21
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
 
 Capitolo 4: Compiti delle autorità
 Sezione 1: Emissioni sperimentali
@@ -1661,7 +1757,7 @@ b.
 
 nel Comune in cui è prevista l’emissione sperimentale.
 
-3 Chi, secondo le prescrizioni della legge federale del 20 dicembre 196829 sulla
+3 Chi, secondo le prescrizioni della legge federale del 20 dicembre 196846 sulla
 
 procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso
 per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
@@ -1699,21 +1795,20 @@ versi 3 e 4.
 3 Trasmette i pareri dei servizi specializzati alle parti affinché possano esprimersi in
 
 merito, nonché ai servizi specializzati per reciproca informazione.
-
-29
-
-22
-
-RS 172.021
-
-Emissione deliberata nell’ambiente
-
-814.911
-
 4 Se dall’esame risulta che i documenti presentati sono insufficienti per la valutazio-
 
 ne della domanda, l’UFAM esige dal richiedente documenti supplementari indicando la relativa motivazione e chiede alle parti e ai servizi specializzati di esprimersi in
 merito. In tal caso i termini sono prorogati di conseguenza.
+46
+
+RS 172.021
+
+23
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
 5 Su
 
 richiesta, l’UFAM informa la Segreteria di Stato dell’economia (SECO) e
@@ -1756,6 +1851,8 @@ esecuzione sono competenti l’UFSP, l’UFV e l’UFAG e tali Uffici acconsento
 2 L’UFAM vincola l’autorizzazione alle condizioni e agli oneri necessari alla protezione dell’uomo, dell’ambiente, della diversità biologica e della sua utilizzazione
 sostenibile. Può in particolare:
 
+24
+
 a.
 
 esigere che la zona di sperimentazione sia contrassegnata, delimitata o protetta in modo particolare;
@@ -1767,12 +1864,6 @@ lett. e, 20 cpv. 2 lett. e nonché 21 cpv. 2 lett. e) una sorveglianza della zon
 di sperimentazione e dei dintorni durante e dopo l’emissione sperimentale,
 nonché il prelievo e l’analisi di campioni;
 
-23
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 c.
 
 ordinare, a spese del richiedente, che l’attuazione e la sorveglianza dell’emissione sperimentale vengano controllate da un gruppo d’accompagnamento (art. 41 cpv. 2);
@@ -1781,7 +1872,11 @@ d.
 
 chiedere rapporti intermedi;
 
+Emissione deliberata nell’ambiente
+
 e.
+
+814.911
 
 esigere che i campioni, i mezzi e i metodi di rilevazione necessari ai controlli siano messi a disposizione.
 
@@ -1845,17 +1940,16 @@ necessarie.
 2 A tale scopo, l’UFAM può istituire un gruppo d’accompagnamento nel quale può
 
 essere in particolare rappresentato il Cantone in cui si effettua l’emissione sperimentale. Il gruppo d’accompagnamento ha i seguenti compiti:
-
-24
-
-814.911
-
-Emissione deliberata nell’ambiente
-
 a.
 
 controlla sul posto, mediante campioni, l’attuazione dell’emissione sperimentale e verifica in particolare il rispetto delle condizioni e degli oneri stabiliti nell’autorizzazione; a tal fine può accedere senza preavviso al sito
 dell’emissione sperimentale, prelevare campioni e consultare tutti i documenti;
+
+25
+
+814.911
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -1919,13 +2013,6 @@ competente per il rilascio dell’autorizzazione secondo l’articolo 26
 esamina la domanda. La sottopone ai seguenti servizi specializzati affinché possano
 effettuare una valutazione nell’ambito del proprio settore di competenza e formulare
 un parere:
-
-25
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 a.
 
 UFSP e UFAM;
@@ -1941,6 +2028,12 @@ CFSB e CENU.
 2 L’autorità competente per il rilascio dell’autorizzazione trasmette ai servizi specia-
 
 lizzati i documenti di cui all’articolo 42 capoversi 3 e 4.
+26
+
+Emissione deliberata nell’ambiente
+
+814.911
+
 3 L’autorità
 
 competente per il rilascio dell’autorizzazione trasmette i pareri dei
@@ -1987,9 +2080,6 @@ e tali Uffici acconsentono pertanto alla messa in commercio.
 2 L’autorità
 
 competente per il rilascio dell’autorizzazione può vincolare l’autorizzazione a determinati oneri e può in particolare:
-
-26
-
 a.
 
 limitare l’impiego degli organismi o autorizzarla solo a determinate condizioni;
@@ -2002,16 +2092,18 @@ animali, l’ambiente, la diversità biologica o la sua utilizzazione sostenibil
 nonché per la protezione della produzione senza organismi geneticamente
 modificati, e che presenti un rapporto in merito.
 
-Emissione deliberata nell’ambiente
-
-814.911
-
 3 L’autorizzazione è limitata a dieci anni al massimo. Di volta in volta, viene proro-
 
 gata al massimo di dieci anni se l’autorità competente e i servizi specializzati, tenuto
 conto di eventuali nuove conoscenze, giungono alla conclusione che le esigenze di
 cui al capoverso 1 sono ancora soddisfatte.
+
+27
+
+814.911
 Art. 45
+
+Protezione dell’equilibrio ecologico
 
 Nuove conoscenze
 
@@ -2072,19 +2164,19 @@ c.
 esigere da chi mette in commercio gli organismi che vengano tolte iscrizioni
 e informazioni inappropriate o ingannevoli.
 
-27
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 3 Se chi mette in commercio gli organismi non esegue quanto richiestogli entro il
 
 termine impartito, l’UFAM può vietare la messa in commercio degli organismi in
 questione.
 4 L’UFAM informa i Cantoni sulle misure da esso ordinate.
 
+28
+
+Emissione deliberata nell’ambiente
+
 Art. 47
+
+814.911
 
 Controllo successivo (sorveglianza del mercato) secondo altri atti
 normativi
@@ -2093,49 +2185,49 @@ normativi
 
 a.
 
-per i medicamenti, secondo la legge del 15 dicembre 200030 sugli agenti
+per i medicamenti, secondo la legge del 15 dicembre 200047 sugli agenti
 terapeutici;
 
 b.
 
 per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre
-199231 sulle derrate alimentari;
+199248 sulle derrate alimentari;
 
 c.
 
-per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 199232 sulle foreste;
+per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 199249 sulle foreste;
 
 d.
 
 per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi,
-secondo l’ordinanza del 7 dicembre 199833 sulle sementi;
+secondo l’ordinanza del 7 dicembre 199850 sulle sementi;
 
 e.
 
-per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 200534 sui prodotti fitosanitari;
+per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 200551 sui prodotti fitosanitari;
 
 f.
 
-per i concimi, secondo l’ordinanza del 10 gennaio 200135 sui concimi;
+per i concimi, secondo l’ordinanza del 10 gennaio 200152 sui concimi;
 
 g.
 
-per gli alimenti per animali, secondo l’ordinanza del 26 maggio 199936 sugli
+per gli alimenti per animali, secondo l’ordinanza del 26 maggio 199953 sugli
 alimenti per animali;
 
 h.
 
 per i medicamenti immunologici per uso veterinario, secondo la legge del
-15 dicembre 200037 sugli agenti terapeutici;
+15 dicembre 200054 sugli agenti terapeutici;
 
 i.
 
 per l’importazione di organismi nocivi non geneticamente modificati e non
-particolarmente pericolosi per le colture agricole e dell’orticoltura produttrice, secondo l’ordinanza del 28 febbraio 200138 sulla protezione dei vegetali;
+particolarmente pericolosi per le colture agricole e dell’orticoltura produttrice, secondo l’ordinanza del 28 febbraio 200155 sulla protezione dei vegetali;
 
 j.
 
-per i biocidi, secondo l’ordinanza del 18 maggio 200539 sui biocidi.
+per i biocidi, secondo l’ordinanza del 18 maggio 200556 sui biocidi.
 
 2 L’autorità competente informa l’UFAM e l’UFSP riguardo alle decisioni da essa
 
@@ -2143,18 +2235,20 @@ emanate, se si rifanno a disposizioni della presente ordinanza.
 3 I campioni, i mezzi e metodi di rilevazione necessari ai controlli devono essere
 
 messi a disposizione delle autorità competenti.
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
+4 Se dal controllo emerge che sono state violate le disposizioni della presente ordi-
 
-28
+nanza, la persona responsabile deve farsi carico dei costi del controllo.
+
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
 
 RS 812.21
 RS 817.0
@@ -2167,13 +2261,12 @@ RS 812.21
 RS 916.20
 RS 813.12
 
-Emissione deliberata nell’ambiente
+29
 
 814.911
 
-4 Se dal controllo emerge che sono state violate le disposizioni della presente ordi-
+Protezione dell’equilibrio ecologico
 
-nanza, la persona responsabile deve farsi carico dei costi del controllo.
 Art. 48
 
 Controllo successivo (sorveglianza del mercato) secondo la presente
@@ -2238,11 +2331,12 @@ Art. 49
 2 Se il controllo dà adito a contestazioni, il Cantone interessato ordina le misure
 
 necessarie.
-29
+
+30
+
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
 
 Sezione 4:
 Sorveglianza dell’inquinamento ambientale e lotta contro gli organismi
@@ -2283,23 +2377,21 @@ monitoraggio già esistenti nei settori dell’ambiente e dell’agricoltura ed 
 inoltre osservazioni particolari effettuate da terzi.
 4 I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza
 
-comunicano all’UFAM, su richiesta, i dati necessari; in particolare, l’UFAG comunica i dati secondo l’ordinanza del 7 dicembre 199840 sui dati agricoli, l’ordinanza
-del 7 dicembre 199841 sui pagamenti diretti, l’ordinanza del 4 aprile 200142 sulla
-qualità ecologica, l’ordinanza del 22 settembre 199743 sull’agricoltura biologica e
-l’ordinanza del 7 dicembre 199844 concernente l’analisi della sostenibilità in agricoltura, come pure secondo l’articolo 27 capoverso 3 dell’ordinanza del 28 febbraio
-200145 sulla protezione dei vegetali.
+comunicano all’UFAM, su richiesta, i dati necessari; in particolare, l’UFAG comunica i dati secondo l’ordinanza del 7 dicembre 199857 sui dati agricoli, l’ordinanza
+del 7 dicembre 199858 sui pagamenti diretti, l’ordinanza del 4 aprile 200159 sulla
+qualità ecologica, l’ordinanza del 22 settembre 199760 sull’agricoltura biologica e
+l’ordinanza del 7 dicembre 199861 concernente l’analisi della sostenibilità in agricoltura, come pure secondo l’articolo 27 capoverso 3 dell’ordinanza del 28 febbraio
+200162 sulla protezione dei vegetali.
 5 Se l’analisi dei dati e delle osservazioni indica la presenza di danni o pregiudizi,
 
 l’UFAM:
 
-40
-41
-42
-43
-44
-45
-
-30
+57
+58
+59
+60
+61
+62
 
 RS 919.117.71
 RS 910.13
@@ -2308,9 +2400,11 @@ RS 910.18
 RS 919.118
 RS 916.20
 
-Emissione deliberata nell’ambiente
+31
 
 814.911
+
+Protezione dell’equilibrio ecologico
 
 a.
 
@@ -2367,12 +2461,6 @@ sioni sperimentali di organismi non soggette ad autorizzazione o che mettono in
 commercio organismi non soggetti ad autorizzazione, se può essere provato con
 sufficiente probabilità che hanno causato il danno.
 
-31
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 Sezione 5: Accessibilità delle informazioni
 Art. 54
 
@@ -2381,6 +2469,12 @@ Carattere pubblico delle informazioni
 1 Le informazioni rilevate nell’ambito dell’esecuzione della presente ordinanza o di
 
 altri atti normativi federali relativi all’utilizzazione di organismi geneticamente
+32
+
+Emissione deliberata nell’ambiente
+
+814.911
+
 modificati, di prodotti ottenuti da tali organismi e di organismi patogeni o alloctoni
 sono pubbliche, purché non vi si oppongano interessi pubblici o privati preponderanti degni di protezione.
 2 L’UFAM informa sui risultati dei rilevamenti (art. 50), del monitoraggio (art. 51) e
@@ -2445,18 +2539,17 @@ b.
 motivare l’interesse alla segretezza fatto valere.
 
 3 Un’autorità che non intenda trattare in modo confidenziale dati per i quali è stata
-
 chiesta la segretezza esamina se l’interesse fatto valere è degno di protezione. Se la
 sua valutazione diverge da quanto richiesto da chi ha fornito le informazioni,
-32
-
-Emissione deliberata nell’ambiente
-
-814.911
-
 l’autorità, sentito quest’ultimo, gli comunica mediante decisione per quali dati non
 riconosce un interesse degno di protezione.
+
+33
+
+814.911
 Art. 56
+
+Protezione dell’equilibrio ecologico
 
 Elenchi
 
@@ -2482,11 +2575,11 @@ Sezione 6: Emolumenti
 Art. 57
 1 Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo
 
-l’ordinanza del 3 giugno 200546 sugli emolumenti dell’UFAM.
+l’ordinanza del 3 giugno 200563 sugli emolumenti dell’UFAM.
 2 Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da
 
 parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza
-generale dell’8 settembre 200447 sugli emolumenti.
+generale dell’8 settembre 200464 sugli emolumenti.
 
 Sezione 7: Altri compiti dell’UFAM e del DATEC
 Art. 58
@@ -2503,18 +2596,19 @@ periodicamente manifestazioni destinate alla formazione e al perfezionamento di
 persone che svolgono compiti che rientrano nel campo d’applicazione della presente
 ordinanza.
 
-46
-47
+63
+64
+
+34
 
 RS 814.014
 RS 172.041.1
 
-33
+Emissione deliberata nell’ambiente
 
-814.911
 Art. 59
 
-Protezione dell’equilibrio ecologico
+814.911
 
 Modifica degli elenchi di cui all’allegato 2
 
@@ -2526,7 +2620,7 @@ Art. 60
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 agosto 199948 sull’emissione deliberata nell’ambiente è abrogata.
+L’ordinanza del 25 agosto 199965 sull’emissione deliberata nell’ambiente è abrogata.
 Art. 61
 
 Modifica del diritto vigente
@@ -2545,17 +2639,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
-48
-
-34
+65
 
 [RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2,
 2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14 3035 art. 69 n. 2,
 2006 4705 n. II 81]
 
-Emissione deliberata nell’ambiente
+35
 
 814.911
+
+Protezione dell’equilibrio ecologico
+
 Allegato 1
 (art. 3 lett. d)
 
@@ -2593,6 +2688,9 @@ piano filogenetico e che sono in grado di scambiarsi reciprocamente materiale ge
 sono considerate tecniche di modificazione genetica l’autoclonazione di
 organismi non patogeni e le tecniche seguenti se non sono connesse all’impiego di
 molecole ricombinanti di acido nucleico o di organismi geneticamente modificati:
+
+36
+
 a.
 
 la mutagenesi;
@@ -2617,11 +2715,9 @@ f.
 
 il cambiamento del grado di ploidia, compresa l’aneuploidia, e l’eliminazione di cromosomi.
 
-35
-
 814.911
 
-Protezione dell’equilibrio ecologico
+Emissione deliberata nell’ambiente
 
 Allegato 2
 (art. 15 cpv. 2)
@@ -2671,10 +2767,10 @@ Ludwigia spp.
 Heusenkräuter
 (L. grandiflora,
 L. peploides)
-Asiatische
 Reynoutria spp.
-Staudenknöteriche
+Asiatische
 (Fallopia spp.,
+Staudenknöteriche
 Polygonum
 inkl. Hybride
 polystachyum,
@@ -2683,9 +2779,9 @@ Rhus typhina
 Essigbaum
 Senecio inaequidens Schmalblättriges
 Greiskraut
-Amerikanische GoldSolidago spp.
+Solidago spp.
+Amerikanische Gold(S. canadensis,
 ruten inkl. Hybride
-(S. canadensis,
 S. gigantea,
 S. nemoralis;
 senza S. virgaurea)
@@ -2741,16 +2837,16 @@ Amerikanischer
 Grenouille taureau
 Ochsenfrosch
 
-36
-
 Coccinella asiatica
 Tartaruga dalle
 orecchie rosse
 Rana toro
 
+37
+
 814.911
 
-Emissione deliberata nell’ambiente
+Protezione dell’equilibrio ecologico
 
 Allegato 3
 
@@ -2824,11 +2920,11 @@ persistenza e riproduzione alle condizioni presenti in Svizzera;
 mobilità;
 partecipazione ai processi ambientali.
 
-37
+38
+
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
 
 3
 
@@ -2926,9 +3022,9 @@ organismi al di fuori del terreno destinato alla sperimentazione;
 
 524
 
-38
+39
 
-Emissione deliberata nell’ambiente
+814.911
 
 612
 613
@@ -2942,7 +3038,9 @@ Emissione deliberata nell’ambiente
 633
 634
 
-814.911
+40
+
+Protezione dell’equilibrio ecologico
 
 metodi e procedure di protezione del terreno dall’ingresso di persone non
 autorizzate;
@@ -2960,11 +3058,9 @@ alla diffusione degli organismi;
 piani di protezione dell’uomo, degli animali, dell’ambiente e della diversità
 biologica in caso di effetti indesiderati.
 
-39
-
 814.911
 
-Protezione dell’equilibrio ecologico
+Emissione deliberata nell’ambiente
 
 Allegato 3.2
 (art. 29)
@@ -3062,11 +3158,12 @@ possibili effetti diretti e indiretti su organismi non bersaglio;
 
 324
 325
-40
 
-Emissione deliberata nell’ambiente
+41
 
 814.911
+
+Protezione dell’equilibrio ecologico
 
 326
 327
@@ -3114,12 +3211,11 @@ diversità biologica in caso di effetti indesiderati.
 433
 434
 
-41
+42
+
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
-
 Allegato 3.3
 (art. 21)
 
@@ -3202,14 +3298,14 @@ particolari resistenze e sensibilità (freddo, siccità, prodotti fitosanitari e
 288
 289
 
-42
-
 diffusione geografica attuale;
 persistenza e riproduzione alle condizioni presenti in Svizzera;
 indicazioni sul comportamento invasivo in altre zone da parte degli stessi
 organismi o di organismi strettamente imparentati.
 
-Emissione deliberata nell’ambiente
+43
+
+814.911
 
 3
 31
@@ -3222,7 +3318,7 @@ Emissione deliberata nell’ambiente
 43
 44
 
-814.911
+Protezione dell’equilibrio ecologico
 
 Effettuazione dell’emissione sperimentale
 Descrizione dell’emissione sperimentale, inclusi i metodi e la quantità
@@ -3297,11 +3393,11 @@ metodi e procedure per impedire l’intrusione di altri organismi.
 
 524
 
-43
+44
+
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
 
 62
 621
@@ -3329,11 +3425,11 @@ diversità biologica in caso di effetti indesiderati.
 633
 634
 
-44
+45
 
 814.911
 
-Emissione deliberata nell’ambiente
+Protezione dell’equilibrio ecologico
 
 Allegato 3.4
 (art. 30)
@@ -3419,11 +3515,11 @@ diffusione geografica attuale;
 286
 287
 
-45
+46
+
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
 
 288
 289
@@ -3504,11 +3600,11 @@ diversità biologica in caso di effetti indesiderati.
 433
 434
 
-46
+47
 
 814.911
 
-Emissione deliberata nell’ambiente
+Protezione dell’equilibrio ecologico
 
 Allegato 4
 (art. 19–21 e 28–30)
@@ -3582,11 +3678,11 @@ Analisi del rischio
 
 tezione di cui al numero 1 capoverso 1, come pure dalla loro probabilità.
 
-47
+48
+
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
 
 2 Per proteggere l’uomo, gli animali e l’ambiente, come pure la diversità biologica e
 
@@ -3631,8 +3727,6 @@ lotta alternative.
 essere analizzati e valutati, in caso di organismi geneticamente modificati, almeno i
 seguenti scenari di danno:
 
-48
-
 a.
 
 contaminazione di superfici di produzione mediante trasferimento verticale
@@ -3649,11 +3743,11 @@ raccoglitrici meccaniche), la prassi abituale (p. es. mediante macchine proprie 
 c.
 
 contaminazione di prodotti senza organismi geneticamente modificati a causa di perdite involontarie: si devono indicare le possibili vie di fuga (p. es.
-tubero-seme spontaneo, deriva di prodotti fitosanitari, perdite durante il tra-
-
-Emissione deliberata nell’ambiente
+tubero-seme spontaneo, deriva di prodotti fitosanitari, perdite durante il tra49
 
 814.911
+
+Protezione dell’equilibrio ecologico
 
 sporto), nonché l’insediamento e la diffusione degli organismi (p. es. condizioni per l’insediamento nell’ambiente, andamento della densità di popolazione);
 d.
@@ -3694,6 +3788,8 @@ possibili danni e tenendo conto delle misure di sicurezza previste.
 per gli obiettivi di protezione di cui al numero 1 capoverso 1 è sopportabile.
 3 Nell’ambito della valutazione della sopportabilità occorre considerare:
 
+50
+
 a.
 
 il principio di prevenzione secondo l’articolo 2 LIG o l’articolo 1 capoverso
@@ -3716,262 +3812,24 @@ e.
 il fatto che la probabilità di un eventuale danno deve essere inversamente
 proporzionale all’entità del possibile danno.
 
-49
+Emissione deliberata nell’ambiente
 
 814.911
-
-Protezione dell’equilibrio ecologico
-
 Allegato 5
 (art. 61)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza del 17 ottobre 200149 sui medicamenti
-Art. 4 cpv. 1
-…
-Art. 7 cpv. 1
-…
-Art. 44a
-…
-
-2. Ordinanza del 17 ottobre 200150 relativa ai dispositivi medici
-Art. 4 cpv. 4
-…
-
-3. Ordinanza del 18 maggio 200551 sui biocidi
-Art. 3 cpv. 2
-…
-Art. 13a
-…
-Art. 14 cpv. 4
-…
-
-49
-50
-51
-
-50
-
-RS 812.212.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 812.213. La modifica qui appresso é inserita nell’O menzionata.
-RS 813.12. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Emissione deliberata nell’ambiente
-
-814.911
-
-Art. 16 cpv. 5
-…
-Art. 39 cpv. 3
-…
-Art. 47
-…
-
-4. Ordinanza del 3 giugno 200552 sugli emolumenti dell’UFAM
-Allegato: n. 1, lemma 8 (ordinanza sull’emissione deliberata nell’ambiente),
-nonché n. 3
-…
-
-5. Ordinanza del 27 giugno 199053 che designa le organizzazioni
-di protezione dell’ambiente nonché di protezione della natura
-e del paesaggio legittimate a ricorrere
-Ingresso
-…
-Art. 1
-…
-Art. 3 cpv. 1
-…
-Allegato: titolo, intestazione della tabella, tabella n. 31 e nota a piè pagina
-della tabella
-…
-
-52
-53
-
-RS 814.014. La modifica qui appresso é inserita nell’O menzionata.
-RS 814.076. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-51
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
-6. Ordinanza del 25 agosto 199954 sull’impiego confinato
-Art. 2 cpv. 2
-…
-Art. 5 cpv. 1
-…
-Allegato 2.3 n. 1 cpv. 3 lett. c
-…
-
-7. Ordinanza del 3 novembre 200455 di Cartagena
-Art. 2 lett. a e b
-…
-Art. 5 cpv. 1
-…
-Art. 8 lett. b
-…
-
-8. Ordinanza del 23 novembre 200556 sulle derrate alimentari e gli
-oggetti d’uso
-Art. 22 cpv. 2 lett. c, 3 e 4
-…
-
-9. Ordinanza del 25 agosto 199957 sulla protezione dei lavoratori
-dal pericolo derivante da microrganismi
-Art. 6 cpv. 6
-…
-54
-55
-56
-57
-
-52
-
-RS 814.912. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 814.912.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 817.02. La modifica qui appresso é inserita nell’O menzionata.
-RS 832.321. La modifica qui appresso é inserita nell’O menzionata.
-
-Emissione deliberata nell’ambiente
-
-814.911
-
-10. Ordinanza del 7 dicembre 199858 sulle sementi
-Art. 9b cpv. 2 e 3
-…
-Art. 14a cpv. 3, frase introduttiva e lett. a
-…
-
-11. Ordinanza del 18 maggio 200559 sui prodotti fitosanitari
-Art. 4 cpv. 3
-…
-Art. 10 cpv. 1 lett. bbis
-…
-Art. 11 cpv. 7
-…
-Art. 12 cpv. 5
-…
-Art. 35 cpv. 5
-…
-Art. 43 cpv. 2
-…
-Allegato 2 parte B, introduzione, cpv. 5
-…
-
-58
-59
-
-RS 916.151. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 916.161. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-53
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
-12. Ordinanza del 10 gennaio 200160 sui concimi
-Art. 11 cpv. 3
-…
-Art. 12 cpv. 2
-…
-Art. 16 cpv. 3
-…
-Art. 18 cpv. 3
-…
-Art. 25 cpv. 2
-…
-Art. 30 cpv. 2
-…
-
-13. Ordinanza del 28 febbraio 200161 sulla protezione dei vegetali
-Art. 6 cpv. 3
-…
-Art. 7 cpv. 2 e 3
-…
-Art. 18 cpv. 3
-…
-
-60
-61
-
-54
-
-RS 916.171. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 916.20. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Emissione deliberata nell’ambiente
-
-814.911
-
-14. Ordinanza del 26 maggio 199962 sugli alimenti per animali
-Modifica di un’espressione
-Negli articoli 6 capoverso 2 lettera b, 7a capoverso 2 lettera b, 8 capoverso 1bis lettera b e 17 capoverso 3, l’espressione ... è sostituita con ...
-Art. 18 cpv. 2
-…
-
-15. Ordinanza del 27 giugno 199563 sulle epizoozie
-Art. 49 cpv. 3
-…
-
-16. Ordinanza del 30 novembre 199264 sulle foreste
-Art. 22 cpv. 2bis
-…
-
-17. Ordinanza del 29 febbraio 198865 sulla caccia
-Sostituzione di un’espressione
-Negli articoli 4 capoversi 1, 2 e 3, 8 capoverso 4, 10 capoversi 5 e 6, 11 capoversi 2
-e 3, 13 capoversi 2 e 3, 15a, 16 capoversi 1 e 2, 17 e 18, rubrica e capoverso 1,
-l’espressione ... è sostituita con ...
-Ingresso
-…
-Art. 3 cpv. 3
-…
-
-62
-63
-64
-65
-
-RS 916.307. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 916.401. La modifica qui appresso é inserita nell’O menzionata.
-RS 921.01. La modifica qui appresso é inserita nell’O menzionata.
-RS 922.01. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-55
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
-Art. 8 cpv. 1, 1bis e 2
-…
-
-18. Ordinanza del 24 novembre 199366 concernente la legge federale
-sulla pesca
-Ingresso
-…
-Art. 9 cpv. 1
-…
-Titolo prima dell’art. 9a
-…
-Art. 9a
-…
-Art. 10 cpv. 3
-…
-Art. 18 cpv. 2
-…
-Allegato 3, rinvio agli articoli
-…
-Allegato 4
-Abrogato
+...66
 
 66
 
-56
+Le mod. possono essere consultate alla RU 2008 4377
 
-RS 923.01. Le modifiche qui appresso sono inserite nell’O menzionata.
+51
+
+814.911
+
+52
+
+Protezione dell’equilibrio ecologico

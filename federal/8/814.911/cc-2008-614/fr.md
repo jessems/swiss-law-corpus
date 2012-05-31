@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordonnance du 10 septembre 2008 sur l'utilisation d'organismes dans l'environnement (Ordonnance sur la dissémination dans l'environnement, ODE)"
 short: "ODE"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20081001-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation d’organismes dans l’environnement
 814.911
 
 (Ordonnance sur la dissémination dans l’environnement, ODE)
-du 10 septembre 2008 (Etat le 1er octobre 2008)
+du 10 septembre 2008 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 29c, al. 2 et 3, 29d, al. 2 et 4, 29f, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44,
@@ -53,10 +53,9 @@ Objet et champ d’application
 1 La présente ordonnance régit l’utilisation d’organismes, de leurs métabolites et de
 
 leurs déchets dans l’environnement, en particulier l’utilisation d’organismes génétiquement modifiés, pathogènes ou exotiques.
-2 L’utilisation d’organismes en milieu confiné est régie par l’ordonnance du 25 août
+2 L’utilisation d’organismes en milieu confiné est régie par l’ordonnance du 9 mai
 
-1999 sur l’utilisation confinée5.
-
+2012 sur l’utilisation confinée5.6
 RO 2008 4377
 1
 RS 814.01
@@ -68,6 +67,8 @@ RS 818.101
 RS 0.451.43
 5
 RS 814.912
+6
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 
 1
 
@@ -78,16 +79,16 @@ Protection de l’équilibre écologique
 3 La protection des travailleurs qui utilisent des micro-organismes est régie par
 
 l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés
-aux micro-organismes6.
+aux micro-organismes7.
 4 La mise en circulation d’organismes pathogènes est régie par:
 
 a.
 
-l’ordonnance du 18 mai 2005 sur les produits phytosanitaires7, pour l’utilisation en tant que produits phytosanitaires dans l’agriculture;
+l’ordonnance du 18 mai 2005 sur les produits phytosanitaires8, pour l’utilisation en tant que produits phytosanitaires dans l’agriculture;
 
 b.
 
-l’ordonnance du 18 mai 2005 sur les produits biocides8, pour l’utilisation en
+l’ordonnance du 18 mai 2005 sur les produits biocides9, pour l’utilisation en
 tant que produits biocides.
 
 5 La
@@ -106,7 +107,7 @@ d’organismes dans le cadre d’essais cliniques chez l’être humain;
 b.
 
 des organismes mentionnés aux annexes 1 et 2 de l’ordonnance du 28 février
-2001 sur la protection des végétaux9.
+2001 sur la protection des végétaux10.
 
 Art. 3
 
@@ -114,25 +115,23 @@ Définitions
 
 1 Au sens de la présente ordonnance, on entend par:
 
-6
-7
-8
-9
-
-2
-
 a.
 
 organismes: les entités biologiques, cellulaires ou non, capables de se reproduire ou de transférer du matériel génétique, en particulier les animaux, les
 plantes et les microorganismes; les mélanges, les objets et les produits qui
 contiennent de telles entités leur sont assimilés;
 
-b.
-
-microorganismes: les entités microbiologiques, en particulier les bactéries,
+b.11 microorganismes, les entités microbiologiques, en particulier les bactéries,
 les algues, les champignons, les protozoaires, les virus et les viroïdes; les
-cultures de cellules, les parasites, les prions et le matériel génétique ayant
-une activité biologique leur sont assimilés;
+cultures de cellules, les prions et le matériel génétique ayant une activité biologique leur sont assimilés;
+
+7
+8
+9
+10
+11
+
+2
 
 c.
 
@@ -144,39 +143,33 @@ organismes génétiquement modifiés: les organismes dont le matériel génétiq
 l’annexe 1, d’une manière qui ne se produit pas naturellement par croisement ou par recombinaison naturelle ainsi que les organismes pathogènes ou
 exotiques qui sont aussi génétiquement modifiés;
 
-e.
-
-organismes pathogènes: les organismes qui peuvent provoquer des maladies
-chez l’être humain, les animaux, les plantes utiles, la flore et la faune sauvages ou chez d’autres organismes ainsi que les organismes exotiques qui sont
-aussi pathogènes;
 RS 832.321
 RS 916.161
 RS 813.12
 RS 916.20
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 
 Dissémination dans l’environnement
 
 814.911
 
-f.
-
-organismes exotiques: les organismes:
-1. qui n’existent pas naturellement en tant qu’espèces en Suisse, dans les
-autres pays de l’AELE ou dans les Etats membres de l’UE (sans les territoires d’outre-mer) ou en tant qu’espèces non domestiquées dans
-l’agriculture ou l’horticulture productrice, dans ces pays, et
-2. qui ne sont pas issus de populations provenant des pays énoncés au
-ch. 1;
-
+e.12 organismes pathogènes, les organismes qui peuvent provoquer des maladies
+chez l’être humain, les animaux et les plantes domestiqués, la flore et la faune sauvages ou chez d’autres organismes ainsi que les organismes exotiques
+qui sont aussi pathogènes;
+f.13 organismes exotiques, les organismes d’une espèce, d’une sous-espèce ou
+d’une unité taxonomique de niveau inférieur:
+1. dont l’aire de répartition naturelle ne se situe ni en Suisse, ni dans les
+autres pays de l’AELE ou dans les Etats membres de l’UE (sans les territoires d’outre-mer), et
+2. qui n’ont pas fait l’objet, pour leur utilisation dans l’agriculture ou
+l’horticulture productrice, d’une sélection telle que leur capacité de survie dans la nature en est réduite.
 g.
 
-espèce domestiquée: une espèce modifiée par une sélection artificielle selon
-des critères de culture de telle manière que sa capacité de survie dans la
-nature est diminuée;
+…14
 
 h.
 
-organismes envahissants exotiques: les organismes exotiques dont on sait ou
-on doit supposer qu’ils pourraient se propager en Suisse et atteindre ainsi
+organismes exotiques envahissants15: les organismes exotiques dont on sait
+ou on doit supposer qu’ils pourraient se propager en Suisse et atteindre ainsi
 une densité de peuplement qui pourrait porter atteinte à la diversité biologique et à l’utilisation durable de ses éléments ou mettre en danger l’être
 humain, les animaux ou l’environnement;
 
@@ -203,6 +196,23 @@ fins d’utilisation dans l’environnement.
 
 n’est pas considérée comme une mise en circulation.
 
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Abrogée par le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, avec
+effet au 1er juin 2012 (RO 2012 2777).
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+3
+
+814.911
+
+Protection de l’équilibre écologique
+
 Chapitre 2
 Exigences relatives à l’utilisation d’organismes dans l’environnement
 Section 1
@@ -220,12 +230,8 @@ a.
 pourraient présenter d’une part pour l’être humain, et d’autre part pour les
 animaux, l’environnement ou la diversité biologique et l’utilisation durable
 de ses éléments, ainsi que les atteintes qu’ils pourraient leur porter;
-3
 
-814.911
 b.
-
-Protection de l’équilibre écologique
 
 arriver à la conclusion fondée qu’il n’y a pas lieu de s’attendre à de tels dangers ou atteintes.
 
@@ -273,6 +279,9 @@ Diligence
 
 tant en circulation doit agir avec les précautions que la situation exige afin que ces
 organismes, leurs métabolites ou leurs déchets:
+
+4
+
 a.
 
 ne puissent pas mettre en danger l’être humain, les animaux ou l’environnement;
@@ -282,15 +291,13 @@ b.
 ne portent pas atteinte à la diversité biologique ni à l’utilisation durable de
 ses éléments.
 
-2 Les prescriptions spécifiques ainsi que les instructions et les recommandations du
-
-remettant doivent être respectées.
-
-4
-
 Dissémination dans l’environnement
 
 814.911
+
+2 Les prescriptions spécifiques ainsi que les instructions et les recommandations du
+
+remettant doivent être respectées.
 
 Section 2
 Exigences posées à l’utilisation d’organismes génétiquement modifiés
@@ -349,13 +356,20 @@ durable à la flore ou à la flore sauvages.
 2 Les organismes génétiquement modifiés ne doivent pas être utilisés directement
 
 dans l’environnement:
+a.16 s’ils font partie du groupe 3 ou 4 au sens de l’art. 6 de l’ordonnance du 9 mai
+2012 sur l’utilisation confinée17;
 
-10
+16
+17
 
-a.
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+RS 814.912
 
-s’ils font partie du groupe 3 ou 4 au sens de l’art. 6 de l’ordonnance du
-25 août 1999 sur l’utilisation confinée10;
+5
+
+814.911
+
+Protection de l’équilibre écologique
 
 b.
 
@@ -367,14 +381,7 @@ c.
 
 si les organismes hôtes employés pour la modification génétique sont envahissants.
 
-RS 814.912
-
-5
-
-814.911
 Art. 8
-
-Protection de l’équilibre écologique
 
 Protection des biotopes et des paysages particulièrement sensibles ou
 dignes d’être protégés contre les organismes génétiquement modifiés
@@ -401,7 +408,7 @@ c.
 
 les eaux souterraines et la zone S1 ainsi que, en cas d’utilisation de microorganismes, la zone de protection rapprochée S2 des zones de protection des
 eaux souterraines au sens de l’art. 29, al. 2, de l’ordonnance du 28 octobre
-1998 sur la protection des eaux11;
+1998 sur la protection des eaux18;
 
 d.
 
@@ -409,7 +416,7 @@ les forêts;
 
 e.
 
-les zones protégées au sens de l’art. 11 de la loi du 20 juin 1986 sur la chasse12;
+les zones protégées au sens de l’art. 11 de la loi du 20 juin 1986 sur la chasse19;
 
 f.
 
@@ -426,8 +433,8 @@ utilise directement des organismes génétiquement modifiés dans
 l’environnement doit prendre toutes les mesures requises sur les plans de la technique, de l’organisation et du personnel pour éviter un mélange indésirable avec des
 organismes n’ayant subi aucune modification génétique; il doit notamment:
 
-11
-12
+18
+19
 
 6
 
@@ -441,6 +448,13 @@ b.
 nettoyer à fond après usage, selon des méthodes reconnues, tous les appareils et machines qui sont aussi employés pour des organismes n’ayant subi
 aucune modification génétique;
 
+RS 814.201
+RS 922.0
+
+Dissémination dans l’environnement
+
+814.911
+
 c.
 
 prendre des mesures pour minimiser les pertes d’organismes génétiquement
@@ -450,13 +464,6 @@ d.
 
 conserver les informations relatives à l’utilisation et les transmettre aux
 acquéreurs sous une forme appropriée.
-
-RS 814.201
-RS 922.0
-
-Dissémination dans l’environnement
-
-814.911
 
 2 Quiconque
 
@@ -498,7 +505,7 @@ a.
 communiquer par écrit l’identificateur unique au sens de l’annexe du
 Règlement (CE) no 65/2004 de la Commission du 14 janvier 2004 instaurant
 un système pour l’élaboration et l’attribution d’identificateurs uniques pour
-les organismes génétiquement modifiés13 ou, s’il n’existe pas, l’identité des
+les organismes génétiquement modifiés20 ou, s’il n’existe pas, l’identité des
 organismes ainsi que leurs principales propriétés et caractéristiques, dans la
 mesure où les organismes et les produits doivent être désignés au sens de
 l’art. 10;
@@ -518,6 +525,9 @@ production exempte d’organismes génétiquement modifiés soient respectées.
 
 met en circulation des organismes génétiquement modifiés ou des
 produits qui en sont issus doit conserver les informations suivantes pendant cinq ans:
+
+20
+
 a.
 
 les indications énumérées à l’al. 4;
@@ -530,21 +540,19 @@ c.
 
 le nom et l’adresse du fournisseur.
 
-6
-
-Les prescriptions pertinentes du droit des denrées alimentaires et de l’agriculture
-sont réservées.
-
-13
-
 JOCE L 10 du 16.1.2004, p. 5; le règlement peut être commandé à l’OFEV, 3003 Berne.
 
 7
 
 814.911
-Art. 10
 
 Protection de l’équilibre écologique
+
+6
+
+Les prescriptions pertinentes du droit des denrées alimentaires et de l’agriculture
+sont réservées.
+Art. 10
 
 Désignation des organismes génétiquement modifiés
 
@@ -598,8 +606,6 @@ b.
 à des fins d’utilisation directe dans l’environnement, doit garantir sa responsabilité
 civile:
 
-4
-
 8
 
 a.
@@ -611,6 +617,12 @@ b.
 
 à hauteur de 2 millions de francs pour couvrir les dommages à l’environnement (art. 31 LGG).
 
+Dissémination dans l’environnement
+
+4
+
+814.911
+
 L’obligation de fournir des garanties peut être remplie par:
 a.
 
@@ -620,10 +632,6 @@ d’assurance agréée en Suisse;
 b.
 
 le dépôt de garanties d’un montant équivalent.
-
-Dissémination dans l’environnement
-
-814.911
 
 5 Sont exemptés du régime des garanties:
 
@@ -635,6 +643,13 @@ b.
 
 les cantons ainsi que leurs corporations et établissements de droit public,
 pour autant que les premiers répondent des engagements des seconds.
+
+6 La personne qui couvre la responsabilité civile doit annoncer le début, la suspensi-
+
+on et l’expiration de la garantie à l’autorité compétente.21
+7 La suspension et l’expiration de la garantie deviennent effectives 60 jours après
+
+réception de la notification par l’autorité compétente si la garantie n’a pas été auparavant remplacée par une autre.22
 
 Section 3
 
@@ -650,6 +665,10 @@ la diversité biologique contre les organismes pathogènes
 ne pas mettre en danger l’être humain, les animaux ou l’environnement et à ne pas
 porter atteinte à la diversité biologique ni à l’utilisation durable de ses éléments,
 notamment de manière:
+
+21
+22
+
 a.
 
 que la santé de l’être humain et des animaux ne puisse pas être menacée, en
@@ -676,14 +695,24 @@ e.
 que l’équilibre des composantes de l’environnement ne soit pas perturbé
 gravement ou durablement;
 
+Introduit par le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en
+vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Introduit par le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en
+vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+9
+
+814.911
 f.
+
+Protection de l’équilibre écologique
 
 que les fonctions importantes de l’écosystème touché, en particulier la fertilité du sol, ne soient pas perturbées gravement ou durablement.
 
 2 Les organismes pathogènes qui font partie du groupe 3 ou 4 au sens de l’art. 6 de
 
-l’ordonnance du 25 août 1999 sur l’utilisation confinée14 ou qui sont envahissants ne
-doivent pas être utilisés directement dans l’environnement.
+l’ordonnance du 9 mai 2012 sur l’utilisation confinée23 ou qui sont envahissants ne
+doivent pas être utilisés directement dans l’environnement.24
 Art. 13
 
 Protection des biotopes particulièrement sensibles ou dignes d’être
@@ -694,16 +723,6 @@ protégés contre les organismes pathogènes
 sensibles ou dignes d’être protégés au sens de l’art. 8, al. 2, let. a à d, n’est autorisée
 que si elle sert à éviter ou à éliminer des dangers menaçant l’être humain, les animaux et l’environnement, ainsi que la diversité biologique et l’utilisation durable de
 ses éléments, ou des atteintes qui leur sont portées.
-14
-
-RS 814.912
-
-9
-
-814.911
-
-Protection de l’équilibre écologique
-
 2 Dans les zones au sens de l’art. 8, al. 2, let. a, les dispositions dérogatoires conte-
 
 nues dans les ordonnances de protection correspondantes sont réservées.
@@ -749,6 +768,12 @@ b.
 (art. 59abis, al. 9, LPE).
 
 L’obligation de fournir des garanties peut être remplie par:
+
+23
+24
+
+10
+
 a.
 
 la conclusion d’une assurance responsabilité civile auprès d’une institution
@@ -757,6 +782,13 @@ d’assurance agréée en Suisse;
 b.
 
 le dépôt de garanties d’un montant équivalent.
+
+RS 814.912
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+Dissémination dans l’environnement
+
+814.911
 
 5 Sont exemptés du régime des garanties:
 
@@ -768,6 +800,14 @@ b.
 
 les cantons ainsi que leurs corporations et établissements de droit public,
 pour autant que les premiers répondent des engagements des seconds.
+
+6 La personne qui couvre la responsabilité civile doit annoncer le début, la suspensi-
+
+on et l’expiration de la garantie à l’autorité compétente.25
+7 La suspension et l’expiration de la garantie deviennent effectives 60 jours après
+
+réception de la notification par l’autorité compétente si la garantie n’a pas été
+remplacée par une autre.26
 
 Section 4
 
@@ -783,13 +823,6 @@ la diversité biologique contre les organismes exotiques
 ne pas mettre en danger l’être humain, les animaux ou l’environnement et à ne pas
 porter atteinte à la diversité biologique ni à l’utilisation durable de ses éléments;
 notamment de manière:
-
-10
-
-Dissémination dans l’environnement
-
-814.911
-
 a.
 
 que la santé de l’être humain et des animaux ne puisse pas être menacée,
@@ -818,17 +851,33 @@ f.
 
 que les fonctions importantes de l’écosystème touché, en particulier la fertilité du sol, ne soient pas perturbées gravement ou durablement.
 
-2 Les animaux et les plantes exotiques envahissants au sens de l’annexe 2 ne doivent
+2 Les organismes exotiques envahissants au sens de l’annexe 2 ne doivent pas être
 
-pas être utilisés directement dans l’environnement; sont exceptées, les mesures de
-lutte contre ces organismes. L’Office fédéral de l’environnement (OFEV) peut
-accorder, au cas par cas, des dérogations pour l’utilisation directe dans l’environnement si le requérant prouve qu’il a pris toutes les mesures requises pour respecter les
-exigences de l’al. 1.
+utilisés directement dans l’environnement; sont exceptées les mesures de lutte contre
+ces organismes. L’Office fédéral de l’environnement (OFEV) peut accorder, au cas
+par cas, des dérogations pour l’utilisation directe dans l’environnement si le requé25
+26
+
+Introduit par le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en
+vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Introduit par le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en
+vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+11
+
+814.911
+
+Protection de l’équilibre écologique
+
+rant prouve qu’il a pris toutes les mesures requises pour respecter les exigences de
+l’al. 1.27
 3 Les matériaux d’excavation contaminés par des organismes exotiques envahissants
 
-au sens de l’annexe 2 ne peuvent être utilisés qu’à l’endroit où ils ont été prélevés.
-4 Les dispositions de la législation sur la pêche et la chasse sont réservées.
+au sens de l’annexe 2 doivent être valorisés au lieu d’enlèvement ou éliminés de
+manière à exclure toute nouvelle propagation de ces organismes.28
+4 Les dispositions de la législation sur les forêts, la pêche et la chasse sont réser-
 
+vées.29
 Art. 16
 
 Protection des biotopes particulièrement sensibles ou dignes d’être
@@ -849,25 +898,49 @@ Section 1
 Autorisation et notification
 Dissémination expérimentale
 
-Art. 17
+Art. 1730
 
 Régime de l’autorisation
 
-Quiconque entend disséminer à titre expérimental des organismes génétiquement
-modifiés, des organismes pathogènes ou des petits invertébrés exotiques doit avoir
-une autorisation de l’OFEV.
-11
+Quiconque entend disséminer à titre expérimental les organismes suivants doit
+obtenir une autorisation de l’OFEV:
+a.
 
-814.911
+organismes génétiquement modifiés;
+
+b.
+
+organismes pathogènes;
+
+c.
+
+petits invertébrés exotiques qui sont destinés à une utilisation directe dans
+l’environnement et non à une utilisation comme animaux de compagnie.
+
 Art. 18
-
-Protection de l’équilibre écologique
 
 Dérogations au régime de l’autorisation
 
 1 Aucune autorisation n’est requise pour la dissémination expérimentale d’orga-
 
 nismes génétiquement modifiés si un emploi direct déterminé de ces organismes
+
+27
+28
+29
+30
+
+12
+
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+Dissémination dans l’environnement
+
+814.911
+
 dans l’environnement a été autorisé au sens de l’art. 25, et que la dissémination
 expérimentale vise à élargir les connaissances portant sur ce même emploi.
 2 Aucune autorisation n’est requise pour la dissémination expérimentale d’orga-
@@ -898,9 +971,7 @@ génétiquement modifiés doit comprendre toutes les indications nécessaires po
 prouver que la dissémination respecte les exigences des art. 7 à 9 et 11.
 2 La demande doit notamment comprendre les documents suivants:
 
-15
-
-12
+31
 
 a.
 
@@ -917,23 +988,14 @@ b.
 un dossier technique comprenant les indications détaillées aux annexes IIIA
 ou IIIB de la Directive 2001/18/CE du Parlement européen et du Conseil du
 12 mars 2001 relative à la dissémination volontaire d’organismes génétiquement modifiés dans l’environnement et abrogeant la Directive
-90/220/CEE du Conseil15, sans les remarques sur les plans de surveillance;
+90/220/CEE du Conseil31, sans les remarques sur les plans de surveillance;
 
 c.
 
 les résultats d’essais antérieurs, en particulier:
 1. les résultats d’essais préliminaires en milieu confiné, notamment s’ils
 servent à déterminer la sécurité biologique,
-
-JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
-
-Dissémination dans l’environnement
-
-2.
-
-814.911
-
-les données, résultats et évaluations de disséminations expérimentales
+2. les données, résultats et évaluations de disséminations expérimentales
 réalisées avec les mêmes organismes ou avec leurs organismes hôtes,
 dans des conditions climatiques et dans un environnement de faune et
 de flore comparables;
@@ -941,6 +1003,14 @@ de flore comparables;
 d.
 
 l’étude et l’évaluation du risque au sens de l’annexe 4;
+
+JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
+
+13
+
+814.911
+
+Protection de l’équilibre écologique
 
 e.
 
@@ -994,6 +1064,8 @@ d’organismes pathogènes
 pathogènes doit comprendre toutes les indications requises prouvant que la dissémination respecte les exigences des art. 12 à 14.
 2 La demande doit notamment comprendre les documents suivants:
 
+14
+
 a.
 
 une présentation de l’objectif et du contexte de la dissémination;
@@ -1007,20 +1079,17 @@ c.
 les résultats d’essais antérieurs, en particulier:
 1. les résultats d’essais préliminaires en milieu confiné, notamment s’ils
 servent à évaluer la sécurité biologique,
-13
-
-814.911
-2.
-
-Protection de l’équilibre écologique
-
-les données, résultats et évaluations de disséminations expérimentales
+2. les données, résultats et évaluations de disséminations expérimentales
 réalisées avec les mêmes organismes dans des conditions climatiques et
 dans un environnement de faune et de flore comparables;
 
 d.
 
 l’étude et l’évaluation du risque au sens de l’annexe 4;
+
+Dissémination dans l’environnement
+
+814.911
 
 e.
 
@@ -1068,8 +1137,6 @@ de petits invertébrés exotiques
 brés exotiques doit comprendre toutes les indications requises prouvant que la dissémination respecte les exigences des art. 15 et 16.
 2 La demande doit notamment comprendre les documents suivants:
 
-14
-
 a.
 
 une présentation de l’objectif et du contexte de la dissémination;
@@ -1091,19 +1158,23 @@ d.
 
 l’étude et l’évaluation du risque au sens de l’annexe 4;
 
-Dissémination dans l’environnement
-
-814.911
-
 e.
 
 un plan de surveillance permettant au requérant de vérifier si les hypothèses
 de l’étude et de l’évaluation du risque au sens de l’annexe 4 sont correctes et
 si les mesures de protection choisies suffisent à garantir le respect des exigences des art. 15 et 16, et comprenant au moins les données suivantes:
-1. la nature, la spécificité, la sensibilité et la fiabilité des méthodes,
-2. la durée et la fréquence de la surveillance;
 
+15
+
+814.911
+1.
+2.
 f.
+
+Protection de l’équilibre écologique
+
+la nature, la spécificité, la sensibilité et la fiabilité des méthodes,
+la durée et la fréquence de la surveillance;
 
 des indications précisant si le public sera informé de la dissémination expérimentale prévue.
 
@@ -1159,11 +1230,7 @@ Modifications et éléments nouveaux
 
 l’OFEV:
 
-15
-
-814.911
-
-Protection de l’équilibre écologique
+16
 
 a.
 
@@ -1173,6 +1240,10 @@ réévaluation du risque;
 b.
 
 toute modification des conditions expérimentales et du plan de surveillance.
+
+Dissémination dans l’environnement
+
+814.911
 
 2 Le titulaire d’une autorisation doit vérifier les mesures indiquées dans l’autorisa-
 
@@ -1212,26 +1283,41 @@ Section 2
 
 Mise en circulation
 
-Art. 25
+Art. 2532
 
 Régime de l’autorisation
 
-Quiconque entend mettre en circulation des organismes génétiquement modifiés, des
-organismes pathogènes ou des petits invertébrés exotiques pour la première fois ou
-pour un nouvel emploi, à des fins d’utilisation dans l’environnement, doit avoir une
-autorisation.
+Quiconque entend utiliser pour la première fois dans l’environnement ou mettre en
+circulation pour une nouvelle utilisation les organismes suivants doit obtenir une
+autorisation:
+a.
+
+organismes génétiquement modifiés;
+
+b.
+
+organismes pathogènes;
+
+c.
+
+petits invertébrés exotiques qui sont destinés à une utilisation directe dans
+l’environnement et non à une utilisation comme animaux de compagnie.
+
 Art. 26
 
 Procédure d’autorisation applicable
 
 L’autorisation au sens de l’art. 25 est délivrée par l’un des services fédéraux mentionnés ci-dessous, selon le produit, dans le cadre de la procédure d’autorisation
 applicable:
+32
 
-16
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+
+17
 
 814.911
 
-Dissémination dans l’environnement
+Protection de l’équilibre écologique
 
 Produit
 
@@ -1239,25 +1325,24 @@ a.
 
 Autorité compétente
 
-e.
+médicaments
 
 Institut suisse
 des produits
 thérapeutiques
-denrées alimentaires, additifs Office fédéral de
+b. denrées alimentaires, additifs Office fédéral de
 et auxiliaires technologiques
 la santé publique
 (OFSP)
-matériel végétal de multiplica- OFEV
+c. matériel végétal de multiplica- OFEV
 tion pour emplois sylvicoles
 uniquement
-matériel végétal de multiplica- Office fédéral de
+d.35 matériel végétal de multiplica- Office fédéral de
 tion pour tout autre emploi
 l’agriculture
 (OFAG)
-produits phytosanitaires
+e. produits phytosanitaires
 OFAG
-
 f.
 
 engrais
@@ -1290,13 +1375,7 @@ autres produits
 
 OFEV
 
-b.
-c.
-d.
-
 i.
-
-médicaments
 
 Art. 27
 
@@ -1305,28 +1384,28 @@ OFSP
 Procédure d’autorisation applicable
 
 ordonnance du 17 octobre 2001
-sur les médicaments16
+sur les médicaments33
 ordonnance du 23 novembre 2005
 sur les denrées alimentaires et les
-objets usuels17
+objets usuels34
 ordonnance du 10 septembre 2008
 sur la dissémination dans
 l’environnement
-ordonnance du 7 décembre 1998
-sur les semences18
+Ordonnance du 7 décembre 1998
+sur le matériel de multiplication36
 ordonnance du 18 mai 2005 sur
-les produits phytosanitaires19
+les produits phytosanitaires37
 ordonnance du 10 janvier 2001 sur
-les engrais20
+les engrais38
 ordonnance du 26 mai 1999 sur
-les aliments pour animaux21
+les aliments pour animaux39
 ordonnance du 17 octobre 2001
 sur les médicaments
 ordonnance du 28 février 2001 sur
-la protection des végétaux22
+la protection des végétaux40
 
 ordonnance du 18 mai 2005 sur
-les produits biocides23
+les produits biocides41
 ordonnance du 10 septembre 2008
 sur la dissémination dans
 l’environnement
@@ -1336,21 +1415,24 @@ Dérogations au régime de l’autorisation
 N’est pas soumise à autorisation, la mise en circulation:
 a.
 
-16
-17
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+
 18
-19
-20
-21
-22
-23
-24
 
 de matériel végétal de multiplication au sens de l’art. 14a de l’ordonnance
-du 7 décembre 1998 sur les semences24;
-
+du 7 décembre 1998 sur les semences42;
 RS 812.212.21
 RS 817.02
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 RS 916.151
 RS 916.161
 RS 916.171
@@ -1359,22 +1441,20 @@ RS 916.20
 RS 813.12
 RS 916.151
 
-17
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 b.
 
 d’aliments pour animaux au sens de l’art. 21b de l’ordonnance du 26 mai
-1999 sur les aliments pour animaux25;
+1999 sur les aliments pour animaux43;
 
 c.
 
 de denrées alimentaires, dans la mesure où les prescriptions de l’art. 23 de
 l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
-usuels26 sont remplies.
+usuels44 sont remplies.
 
 Art. 28
 
@@ -1386,11 +1466,9 @@ modifiés, qui doit être présentée dans le cadre de la procédure d’autoris
 que l’utilisation de ces organismes respecte les exigences des art. 7 à 11.
 2 La demande doit notamment inclure les documents suivants:
 
-25
-26
-27
-
-18
+43
+44
+45
 
 a.
 
@@ -1398,7 +1476,7 @@ un dossier technique comprenant les indications détaillées aux annexes IIIA
 ou IIIB et IV de la Directive 2001/18/CE du Parlement européen et du
 Conseil du 12 mars 2001 relative à la dissémination volontaire d’organismes
 génétiquement modifiés dans l’environnement et abrogeant la Directive
-90/220/CEE du Conseil27;
+90/220/CEE du Conseil45;
 
 b.
 
@@ -1444,9 +1522,11 @@ RS 916.307
 RS 817.02
 JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
 
-Dissémination dans l’environnement
+19
 
 814.911
+
+Protection de l’équilibre écologique
 
 3 Dans la documentation des résultats de recherches antérieures au sens de l’al. 2,
 
@@ -1516,11 +1596,11 @@ ques, qui doit être présentée dans le cadre de la procédure d’autorisation
 au sens de l’art. 26, doit comprendre toutes les indications requises prouvant que
 l’utilisation de ces organismes respecte les exigences des art. 15 et 16.
 
-19
+20
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 2 La demande doit notamment inclure les documents suivants:
 
@@ -1589,23 +1669,21 @@ dans l’environnement
 
 ment modifiés dont la mise en circulation est autorisée doit notifier à l’OFEV, au
 plus tard deux semaines après l’épandage:
-
-20
-
-Dissémination dans l’environnement
-
-814.911
-
 a.
 
 son nom et son adresse;
 
+21
+
+814.911
 b.
+
+Protection de l’équilibre écologique
 
 l’identificateur unique des organismes génétiquement modifiés, élaboré au
 sens de l’annexe du Règlement (CE) no 65/2004 de la Commission du
 14 janvier 2004 instaurant un système pour l’élaboration et l’attribution
-d’identificateurs uniques pour les organismes génétiquement modifiés28, ou,
+d’identificateurs uniques pour les organismes génétiquement modifiés46, ou,
 s’il n’existe pas, l’identité des organismes ainsi que leurs principales propriétés et caractéristiques;
 
 c.
@@ -1661,15 +1739,13 @@ Succession
 ou une mise en circulation au sens de l’art. 26, let. c et k, doit demander la transmission de l’autorisation à l’OFEV.
 2 L’autorisation est transmise si les conditions d’autorisation sont remplies.
 
-28
+46
+
+22
 
 JOCE L 10 du 16.1.2004, p. 5; le règlement peut être commandé à l’OFEV, 3003 Berne.
 
-21
-
-814.911
-
-Protection de l’équilibre écologique
+Dissémination dans l’environnement
 
 Chapitre 4
 Section 1
@@ -1680,6 +1756,8 @@ Disséminations expérimentales
 Art. 36
 
 Documents relatifs à la demande, publication et information
+
+814.911
 
 1 L’OFEV
 
@@ -1703,7 +1781,7 @@ lieu.
 
 3 Quiconque fait usage de ses droits de partie au sens de la loi du 20 décembre 1968
 
-sur la procédure administrative29 doit déposer une opposition écrite dans le délai de
+sur la procédure administrative47 doit déposer une opposition écrite dans le délai de
 mise à l’enquête, en indiquant sa qualité de partie.
 4 Pendant le délai de mise à l’enquête, toute autre personne peut donner par écrit son
 
@@ -1723,12 +1801,9 @@ a.
 
 l’OFSP, l’OVF et l’OFAG;
 
-b.
-
-la Commission fédérale d’experts pour la sécurité biologique (CFSB) et la
-Commission fédérale d’éthique pour le génie génétique dans le domaine non
+b.48 la Commission fédérale d’experts pour la sécurité biologique (CFSB) et la
+Commission fédérale d’éthique pour la biotechnologie dans le domaine non
 humain (CENH);
-
 c.
 
 le service spécialisé désigné par le canton concerné afin qu’il donne des
@@ -1740,18 +1815,20 @@ indications concernant les particularités du site.
 spécialisés pour information mutuelle.
 4 Si, lors de l’examen, il s’avère que les documents remis ne sont pas suffisants pour
 
-évaluer la demande, l’OFEV exige, en motivant sa demande, que le requérant fournisse des informations complémentaires qu’il soumet aux parties et aux services
-spécialisés pour avis. Dans ce cas le délai est prolongé en conséquence.
-29
-
-22
+évaluer la demande, l’OFEV exige, en motivant sa demande, que le requérant four47
+48
 
 RS 172.021
+Nouvelle teneur selon le ch. 10 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 
-Dissémination dans l’environnement
+23
 
 814.911
 
+Protection de l’équilibre écologique
+
+nisse des informations complémentaires qu’il soumet aux parties et aux services
+spécialisés pour avis. Dans ce cas le délai est prolongé en conséquence.
 5 Sur demande, l'OFEV informe le Secrétariat d’Etat à l’économie (SECO) et la
 
 Caisse nationale suisse d’assurance en cas d’accidents (SUVA).
@@ -1797,6 +1874,9 @@ ont donné leur accord à sa réalisation.
 
 l’être humain, l’environnement, la diversité biologique et l’utilisation durable de ses
 éléments. Il peut notamment:
+
+24
+
 a.
 
 exiger, pour le site d’expérimentation, un marquage, la pose de clôtures ou
@@ -1809,15 +1889,13 @@ ordonner, aux frais du requérant, en complément du plan de surveillance
 site d’expérimentation et des alentours pendant et après la dissémination
 expérimentale, et le prélèvement d’échantillons à des fins d’analyse;
 
-c.
-
-ordonner, aux frais du requérant, le contrôle de la réalisation et de la surveillance de l’essai par un groupe de suivi (art. 41, al. 2);
-
-23
+Dissémination dans l’environnement
 
 814.911
 
-Protection de l’équilibre écologique
+c.
+
+ordonner, aux frais du requérant, le contrôle de la réalisation et de la surveillance de l’essai par un groupe de suivi (art. 41, al. 2);
 
 d.
 
@@ -1892,17 +1970,16 @@ dissémination expérimentale a lieu peut notamment être représenté. Le group
 suivi a les tâches suivantes:
 a.
 
-24
-
 il contrôle la réalisation de la dissémination expérimentale en effectuant des
 sondages sur place et vérifie en particulier que les obligations et les conditions fixées dans l’autorisation sont respectées; pour ce faire, il a notamment
-accès sans préavis au site de dissémination expérimentale, peut prélever des
-échantillons et consulter tous les documents;
-
-Dissémination dans l’environnement
+25
 
 814.911
 
+Protection de l’équilibre écologique
+
+accès sans préavis au site de dissémination expérimentale, peut prélever des
+échantillons et consulter tous les documents;
 b.
 
 il informe immédiatement l’OFEV des écarts observés par rapport aux obligations et aux conditions fixées dans l’autorisation, ou d’autres observations
@@ -1958,6 +2035,9 @@ Examen de la demande, consultation des services spécialisés
 1 L’autorité compétente au sens de l’art. 26 examine la demande. Elle la soumet aux
 
 autres services spécialisés suivants pour évaluation dans leur domaine de compétences et pour avis:
+
+26
+
 a.
 
 à l’OFSP et à l’OFEV;
@@ -1970,15 +2050,13 @@ c.
 
 à la CFSB et à la CENH.
 
-2 L’autorité compétente soumet aux services spécialisés les requêtes au sens de
-
-l’art. 42, al. 3 et 4.
-25
+Dissémination dans l’environnement
 
 814.911
 
-Protection de l’équilibre écologique
+2 L’autorité compétente soumet aux services spécialisés les requêtes au sens de
 
+l’art. 42, al. 3 et 4.
 3 Elle soumet les avis des services spécialisés aux parties pour avis et aux services
 
 spécialisés pour information mutuelle.
@@ -2039,13 +2117,12 @@ exempte d’organismes génétiquement modifiés, et qu’il en fasse rapport.
 ans au plus si l’autorité compétente et les services spécialisés, après avoir pris
 connaissance d’éventuels éléments nouveaux, concluent que les exigences mentionnées à l’al. 1 sont toujours remplies.
 
-26
-
-Dissémination dans l’environnement
-
-Art. 45
+27
 
 814.911
+Art. 45
+
+Protection de l’équilibre écologique
 
 Eléments nouveaux
 
@@ -2108,12 +2185,13 @@ et les informations inappropriées ou trompeuses.
 délai imparti, l’OFEV peut interdire la mise en circulation des organismes concernés.
 4 L’OFEV informe les cantons des mesures qu’il a ordonnées.
 
-27
+28
 
-814.911
+Dissémination dans l’environnement
+
 Art. 47
 
-Protection de l’équilibre écologique
+814.911
 
 Contrôle ultérieur (surveillance du marché) en vertu d’autres actes
 législatifs
@@ -2122,52 +2200,52 @@ législatifs
 
 a.
 
-pour les médicaments, selon la loi du 15 décembre 2000 sur les produits thérapeutiques30;
+pour les médicaments, selon la loi du 15 décembre 2000 sur les produits thérapeutiques49;
 
 b.
 
 pour les denrées alimentaires et les objets usuels, selon la loi du 9 octobre
-1992 sur les denrées alimentaires31;
+1992 sur les denrées alimentaires50;
 
 c.
 
 pour le matériel végétal de multiplication destiné exclusivement à un usage
-sylvicole, selon l’ordonnance du 30 novembre 1992 sur les forêts32;
+sylvicole, selon l’ordonnance du 30 novembre 1992 sur les forêts51;
 
 d.
 
 pour le matériel végétal de multiplication destiné à tous les autres usages,
-selon l’ordonnance du 7 décembre 1998 sur les semences33;
+selon l’ordonnance du 7 décembre 1998 sur les semences52;
 
 e.
 
 pour les produits phytosanitaires, selon l’ordonnance du 18 mai 2005 sur les
-produits phytosanitaires34;
+produits phytosanitaires53;
 
 f.
 
-pour les engrais, selon l’ordonnance du 10 janvier 2001 sur les engrais35;
+pour les engrais, selon l’ordonnance du 10 janvier 2001 sur les engrais54;
 
 g.
 
 pour les aliments pour animaux, selon l’ordonnance du 26 mai 1999 sur les
-aliments pour animaux36;
+aliments pour animaux55;
 
 h.
 
 pour les médicaments immunologiques à usage vétérinaire, selon la loi du
-15 décembre 2000 sur les produits thérapeutiques37;
+15 décembre 2000 sur les produits thérapeutiques56;
 
 i.
 
 pour l’importation d’organismes nuisibles n’ayant subi aucune modification
 génétique et qui ne sont pas particulièrement dangereux pour les cultures du
 secteur agricole et de l’horticulture productrice, selon l’ordonnance du
-28 février 2001 sur la protection des végétaux38;
+28 février 2001 sur la protection des végétaux57;
 
 j.
 
-pour les produits biocides, selon l’ordonnance du 18 mai 2005 sur les produits biocides39.
+pour les produits biocides, selon l’ordonnance du 18 mai 2005 sur les produits biocides58.
 
 2 L’autorité compétente informe l’OFEV et l’OFSP des décisions qu’elle a arrêtées
 
@@ -2178,18 +2256,16 @@ contrôles doivent être mis à la disposition des autorités compétentes.
 4 Si le contrôle indique que des dispositions de la présente ordonnance sont violées,
 le responsable doit supporter les frais du contrôle.
 
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-
-28
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
 
 RS 812.21
 RS 817.0
@@ -2202,11 +2278,12 @@ RS 812.21
 RS 916.20
 RS 813.12
 
-Dissémination dans l’environnement
-
-Art. 48
+29
 
 814.911
+Art. 48
+
+Protection de l’équilibre écologique
 
 Contrôle ultérieur (surveillance du marché) en vertu de la présente
 ordonnance
@@ -2269,11 +2346,11 @@ Art. 49
 
 res requises.
 
-29
+30
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 Section 4
 Surveillance de la charge environnementale et lutte contre
@@ -2319,22 +2396,20 @@ examine en outre les observations spécifiques de tiers.
 4 Sur demande, les services fédéraux et cantonaux chargés de l’exécution de la
 
 présente ordonnance fournissent à l’OFEV les données nécessaires; il s’agit notamment, pour l’OFAG, des données collectées en vertu de l’ordonnance du 7 décembre
-1998 sur les données agricoles40, de l’ordonnance du 7 décembre 1998 sur les paiements directs41, de l’ordonnance du 4 avril 2001 sur la qualité écologique42, de
-l’ordonnance du 22 septembre 1997 sur l’agriculture biologique43, de l’ordonnance
-du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture44 et de l’art. 27,
-al. 3, de l’ordonnance du 28 février 2001 sur la protection des végétaux45.
+1998 sur les données agricoles59, de l’ordonnance du 7 décembre 1998 sur les paiements directs60, de l’ordonnance du 4 avril 2001 sur la qualité écologique61, de
+l’ordonnance du 22 septembre 1997 sur l’agriculture biologique62, de l’ordonnance
+du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture63 et de l’art. 27,
+al. 3, de l’ordonnance du 28 février 2001 sur la protection des végétaux64.
 5 Si le dépouillement des données et des observations indique des dommages ou des
 
 atteintes:
 
-40
-41
-42
-43
-44
-45
-
-30
+59
+60
+61
+62
+63
+64
 
 RS 919.117.71
 RS 910.13
@@ -2343,9 +2418,11 @@ RS 910.18
 RS 919.118
 RS 916.20
 
-Dissémination dans l’environnement
+31
 
 814.911
+
+Protection de l’équilibre écologique
 
 a.
 
@@ -2420,11 +2497,11 @@ Publication des informations
 ou d’autres actes fédéraux sur l’utilisation d’organismes génétiquement modifiés, de
 produits qui en sont issus ou d’organismes pathogènes ou exotiques sont publiques
 
-31
+32
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 sauf si des intérêts privés ou publics prépondérants dignes de protection s’y opposent.
 2 L’OFEV donne des informations sur les résultats des enquêtes (art. 50), du monito-
@@ -2496,13 +2573,12 @@ est digne de protection. Si son évaluation diffère de celle du requérant, ell
 part, après l’avoir entendu, par voie de décision, en précisant les données qu’elle ne
 reconnaît pas comme étant dignes de protection.
 
-32
-
-Dissémination dans l’environnement
-
-Art. 56
+33
 
 814.911
+Art. 56
+
+Protection de l’équilibre écologique
 
 Registres
 
@@ -2528,10 +2604,10 @@ Emoluments
 Art. 57
 1 Les décisions et les prestations de l’OFEV sont soumises aux émoluments prévus
 
-par l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV46.
+par l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV65.
 2 Les avis remis par les offices fédéraux à l’OFEV dans le cadre de décisions et de
 
-prestations de cet office sont soumis à émoluments en vertu de l’art. 8 de l’ordonnance générale du 8 septembre 2004 sur les émoluments47.
+prestations de cet office sont soumis à émoluments en vertu de l’art. 8 de l’ordonnance générale du 8 septembre 2004 sur les émoluments66.
 
 Section 7
 
@@ -2555,17 +2631,15 @@ Modification des listes de l’annexe 2
 Après avoir pris l’avis des services fédéraux et des milieux concernés, le DETEC
 adapte les listes de l’annexe 2 s’il prend connaissance de nouveaux éléments
 concernant l’invasivité des organismes exotiques.
-46
-47
+65
+66
+
+34
 
 RS 814.014
 RS 172.041.1
 
-33
-
-814.911
-
-Protection de l’équilibre écologique
+Dissémination dans l’environnement
 
 Chapitre 5
 
@@ -2575,7 +2649,9 @@ Art. 60
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 août 1999 sur la dissémination dans l’environnement48 est
+814.911
+
+L’ordonnance du 25 août 1999 sur la dissémination dans l’environnement67 est
 abrogée.
 Art. 61
 
@@ -2594,17 +2670,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-48
-
-34
+67
 
 [RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
 2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
 2006 4705 ch. II 81]
 
-Dissémination dans l’environnement
+35
 
 814.911
+
+Protection de l’équilibre écologique
+
 Annexe 1
 (art. 3, let. d)
 
@@ -2641,6 +2718,9 @@ sont pas considérés comme des techniques de modification génétique
 l’autoclonage d’organismes non pathogènes ainsi que les techniques suivantes,
 lorsqu’elles ne sont pas liées à l’usage de molécules d’acide nucléique recombinant
 ou d’organismes génétiquement modifiés:
+
+36
+
 a.
 
 la mutagenèse;
@@ -2667,11 +2747,9 @@ f.
 la modification du degré de ploïdie, aneuploïdie comprise, et l’élimination
 de chromosomes.
 
-35
-
 814.911
 
-Protection de l’équilibre écologique
+Dissémination dans l’environnement
 
 Annexe 2
 (art. 15, al. 2)
@@ -2808,13 +2886,14 @@ Trachemys scripta
 elegans
 Rana catesbeiana
 
-36
-
 Grenouille taureau
 
-Dissémination dans l’environnement
+37
 
 814.911
+
+Protection de l’équilibre écologique
+
 Annexe 3
 
 Indications requises pour les demandes d’autorisation
@@ -2901,11 +2980,11 @@ mobilité
 
 participation à des processus environnementaux
 
-37
+38
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 3
 
@@ -2994,11 +3073,11 @@ autres effets potentiellement significatifs
 528
 529
 
-38
-
-Dissémination dans l’environnement
+39
 
 814.911
+
+Protection de l’équilibre écologique
 
 6
 
@@ -3039,12 +3118,11 @@ l’environnement et de la diversité biologique en cas d’effets indésirables
 633
 634
 
-39
+40
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
-
 Annexe 3.2
 (art. 29)
 
@@ -3137,13 +3215,14 @@ du sol
 potentiel de fixation et de propagation au-delà du lieu de l’emploi
 
 322
-40
 
-Dissémination dans l’environnement
+41
+
+814.911
 
 323
 
-814.911
+Protection de l’équilibre écologique
 
 327
 328
@@ -3190,6 +3269,8 @@ dangers éventuels
 433
 434
 
+42
+
 Plans d’urgence:
 méthodes et procédures de contrôle des organismes au cas où ils se
 propageraient de manière inattendue
@@ -3199,11 +3280,9 @@ etc., affectés par la propagation indésirable des organismes
 plans de protection de l’être humain et des animaux ainsi que de
 l’environnement et de la diversité biologique en cas d’effets indésirables
 
-41
-
 814.911
 
-Protection de l’équilibre écologique
+Dissémination dans l’environnement
 
 Annexe 3.3
 (art. 21)
@@ -3288,11 +3367,12 @@ persistance et multiplication dans les conditions suisses
 286
 287
 288
-42
 
-Dissémination dans l’environnement
+43
 
 814.911
+
+Protection de l’équilibre écologique
 
 289
 
@@ -3382,11 +3462,11 @@ autres effets potentiellement significatifs
 528
 529
 
-43
+44
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 6
 
@@ -3415,8 +3495,6 @@ pénétrer dans le site
 633
 634
 
-44
-
 Elimination des déchets:
 type et quantité de déchets produits
 dangers éventuels
@@ -3430,9 +3508,11 @@ etc., affectés par la propagation indésirable des organismes
 plans de protection de l’être humain et des animaux ainsi que de
 l’environnement et de la diversité biologique en cas d’effets indésirables
 
+45
+
 814.911
 
-Dissémination dans l’environnement
+Protection de l’équilibre écologique
 
 Annexe 3.4
 (art. 30)
@@ -3517,16 +3597,16 @@ pathogènes, commensaux) et méthodes visant à les éliminer
 284
 285
 
-45
+46
 
-814.911
+Dissémination dans l’environnement
 
 286
 287
 288
 289
 
-Protection de l’équilibre écologique
+814.911
 
 résistances et sensibilités particulières (froid, sécheresse, produits
 phytosanitaires, etc.)
@@ -3597,8 +3677,6 @@ dangers éventuels
 433
 434
 
-46
-
 Plans d’urgence:
 méthodes et procédures de contrôle des organismes au cas où ils se
 propageraient de manière inattendue
@@ -3607,10 +3685,11 @@ méthodes d’élimination ou de traitement des plantes, des animaux, des sols,
 etc., affectés par la propagation des organismes
 plans de protection de l’être humain et des animaux ainsi que de
 l’environnement et de la diversité biologique en cas d’effets indésirables
+47
 
 814.911
 
-Dissémination dans l’environnement
+Protection de l’équilibre écologique
 
 Annexe 4
 (art. 19 à 21, et 28 à 30)
@@ -3687,11 +3766,11 @@ de ces dommages.
 biologique et l’utilisation durable de ses éléments, il faut au moins examiner les
 scénarios de dommages suivants:
 
-47
+48
+
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
 
 a.
 
@@ -3734,9 +3813,6 @@ des stratégies de lutte alternatives.
 3 En cas d’utilisation d’organismes génétiquement modifiés, afin de protéger une
 
 production exempte d’organismes génétiquement modifiés, il faut au moins examiner les scénarios de dommages suivants:
-
-48
-
 a.
 
 contamination de surfaces de production par transfert génétique vertical:
@@ -3756,11 +3832,12 @@ contamination de produits exempts d’organismes génétiquement modifiés
 par des pertes fortuites: indiquer les voies de fuites possibles (p. ex. plants
 spontanés, dérive par des produits phytosanitaires, pertes au cours du transport), ainsi que la fixation et la propagation des organismes (p. ex. conditions de fixation dans l’environnement, évolution de la densité de population);
 
-Dissémination dans l’environnement
-
-d.
+49
 
 814.911
+d.
+
+Protection de l’équilibre écologique
 
 contamination de produits exempts d’organismes génétiquement modifiés
 lors de la transformation: indiquer les voies habituelles, étapes et lieux de
@@ -3798,6 +3875,8 @@ dommages potentiels, en tenant compte des mesures de sécurité prévues.
 le ch. 2 pour les objectifs de protection mentionnés au ch. 1, al. 1, est acceptable.
 3 L’évaluation de l’acceptabilité doit tenir compte:
 
+50
+
 a.
 
 du principe de précaution tel qu’il est défini aux art. 2 LGG et 1, al. 2, LPE;
@@ -3818,271 +3897,23 @@ e.
 
 du fait que plus un dommage potentiel est de grande ampleur, plus sa probabilité d’occurrence doit être faible.
 
-49
+Dissémination dans l’environnement
 
 814.911
-
-Protection de l’équilibre écologique
-
 Annexe 5
 (art. 61)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…68
 
-1. Ordonnance du 17 octobre 2001 sur les médicaments49
-Art. 4, al. 1
-…
-Art. 7, al. 1
-…
-Art. 44a
-…
+68
 
-2. Ordonnance du 17 octobre 2001 sur les dispositifs médicaux50
-Art.4, al. 4
-…
-
-3. Ordonnance du 18 mai 2005 sur les produits biocides51
-Art. 3, al. 2
-…
-Art. 13a
-…
-
-49
-50
-51
-
-50
-
-RS 812.212.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 812.213. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 813.12. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Dissémination dans l’environnement
-
-814.911
-
-Art. 14, al. 4
-…
-Art. 16, al. 5
-…
-Art. 39, al. 3
-…
-Art. 47
-…
-
-4. Ordonnance du 3 juin 2005 sur les émoluments de l’OFEV52
-Annexe: ch. 1, 8e tiret (ordonnance sur la dissémination), et 3
-…
-
-5. Ordonnance du 27 juin 1990 relative à la désignation des
-organisations habilitées à recourir dans les domaines de la protection
-de l’environnement ainsi que de la protection de la nature et
-du paysage53
-Préambule
-…
-Art. 1
-…
-Art. 3, al. 1
-…
-Annexe: titre, en-tête, ch. 31 et bas du tableau
-…
-
-52
-53
-
-RS 814.014. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 814.076. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les mod. peuvent être consultées au RO 2012 2777.
 
 51
 
 814.911
 
-Protection de l’équilibre écologique
-
-6. Ordonnance du 25 août 1999 sur l’utilisation confinée54
-Art. 2, al. 2
-…
-Art. 5, al. 1
-…
-Annexe 2.3, ch. 1, al. 3, let. c
-…
-
-7. Ordonnance du 3 novembre 2004 de Cartagena55
-Art. 2, let. a et b
-…
-Art.5, al. 1
-…
-Art. 8, let. b
-…
-
-8. Ordonnance du 23 novembre 2005 sur les denrées alimentaires et
-les objets usuels56
-Art. 22, al. 2, let. c, et al. 3 et 4
-…
-
-54
-55
-56
-
 52
 
-RS 814.912. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 814.912.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 817.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Dissémination dans l’environnement
-
-814.911
-
-9. Ordonnance du 25 août 1999 sur la protection des travailleurs
-contre les risques liés aux microorganismes57
-Art. 6, al. 6
-…
-
-10. Ordonnance du 7 décembre 1998 sur les semences58
-Art. 9b, al. 2 et 3
-…
-Art. 14a, al. 3, phrase introductive et let. a
-…
-
-11. Ordonnance du 18 mai 2005 sur les produits phytosanitaires59
-Art. 4, al. 3
-…
-Art. 10, al. 1, let. bbis
-…
-Art. 11, al. 7
-…
-Art. 12, al. 5
-…
-Art. 35, al. 5
-…
-Art. 43, al. 2
-…
-57
-58
-59
-
-RS 832.321. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 916.151. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 916.161. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-53
-
-814.911
-
 Protection de l’équilibre écologique
-
-Annexe 2, partie B, introduction, al. 5
-…
-
-12. Ordonnance du 10 janvier 2001 sur les engrais60
-Art. 11, al. 3
-…
-Art. 12, al. 2
-…
-Art. 16, al. 3
-…
-Art. 18, al. 3
-…
-Art. 25, al. 2
-…
-Art. 30, al. 2
-…
-
-13. Ordonnance du 28 février 2001 sur la protection des végétaux61
-Art. 6, al. 3
-…
-Art. 7, al. 2 et 3
-…
-Art. 18, al. 3
-…
-60
-61
-
-54
-
-RS 916.171. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 916.20. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Dissémination dans l’environnement
-
-814.911
-
-14. Ordonnance du 26 mai 1999 sur les aliments pour animaux62
-Remplacement d’une expression
-…
-Art. 18, al. 2
-…
-
-15. Ordonnance du 27 juin 1995 sur les épizooties63
-Art. 49, al. 3
-…
-
-16. Ordonnance du 30 novembre 1992 sur les forêts64
-Art. 22, al. 2bis
-…
-
-17. Ordonnance du 29 février 1988 sur la chasse65
-Remplacement d’une expression
-…
-Préambule
-…
-Art. 3, al. 3
-…
-Art. 8, al. 1, 1bis et 2
-…
-62
-63
-64
-65
-
-RS 916.307. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 916.401. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 921.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 922.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-55
-
-814.911
-
-Protection de l’équilibre écologique
-
-18. Ordonnance du 24 novembre 1993 relative à la loi fédérale
-sur la pêche66
-Préambule
-…
-Art. 9, al. 1
-…
-Titre précédant l’art. 9a
-…
-Art. 9a
-…
-Art. 10, al. 3
-…
-Art. 18, al. 2
-Abrogé
-Annexe 3, renvoi
-…
-Annexe 4
-Abrogée
-
-66
-
-56
-
-RS 923.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
