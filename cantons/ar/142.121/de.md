@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/8813/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/8815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2012)
+vom 31. Mai 2005 (Stand 1. Juni 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1324,21 +1324,18 @@ Departement Inneres und Kultur *
 a) * Das Departement Inneres und Kultur ist wie folgt gegliedert:
 1.
 Departementssekretariat: Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsicht
-2.
-Amt für Gesellschaft: Fachstelle Bürgerrecht und Zivilstand;
-Fachstelle Asyl und Integration; Fachstelle Familien und Gleichstellung
+2. * Amt für Gesellschaft
+5.
+Amt für Kultur: Kantonsbibliothek; Fachstelle Denkmalpflege;
+Fachstelle Kulturförderung
 21
 
 142.121
 
-Ausserrhodische Gesetzessammlung
-
-5.
-
 b)
 
-Amt für Kultur: Kantonsbibliothek; Fachstelle Denkmalpflege;
-Fachstelle Kulturförderung
+Ausserrhodische Gesetzessammlung
+
 7.
 Fachstelle für Sozialhilfe und Sozialarbeit
 Dem Departement Inneres und Kultur sind zugeordnet:
@@ -1377,6 +1374,12 @@ Art. 45b * Anordnung
 Administrativuntersuchungen werden vom Regierungsrat angeordnet. Er
 erteilt dem Untersuchungsorgan einen schriftlichen Untersuchungsauftrag
 und gibt den betroffenen Organisationseinheiten die Eröffnung der Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
+2
+
+Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und
+Einsichtsrechte der Untersuchungsorgane sowie über die Auskunftspflicht
+der betroffenen Angestellten. Die in die Administrativuntersuchung einbezogene Angestellten des Kantons sind verpflichtet, an der Feststellung des
+Sachverhaltes mitzuwirken.
 
 22
 
@@ -1384,12 +1387,6 @@ Ausserrhodische Gesetzessammlung
 
 142.121
 
-2
-
-Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und
-Einsichtsrechte der Untersuchungsorgane sowie über die Auskunftspflicht
-der betroffenen Angestellten. Die in die Administrativuntersuchung einbezogene Angestellten des Kantons sind verpflichtet, an der Feststellung des
-Sachverhaltes mitzuwirken.
 3
 
 Mit der Untersuchung können Personen ausserhalb der kantonalen Verwaltung beauftragt werden.
@@ -1424,6 +1421,11 @@ und präsentiert Vorschläge für das weitere Vorgehen.
 
 Der Regierungsrat informiert die in eine Administrativuntersuchung einbezogenen Behörden und Personen über das Ergebnis und entscheidet über
 die Folgen der Administrativuntersuchung.
+4
+
+Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
+die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
+
 1)
 
 bGS 143.1
@@ -1433,11 +1435,6 @@ bGS 143.1
 142.121
 
 Ausserrhodische Gesetzessammlung
-
-4
-
-Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
-die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
 5. Abschnitt: Schlussbestimmung
 Art. 46
@@ -1948,13 +1945,20 @@ geändert
 
 01.01.2012
 
+24.01.2012
+
+01.06.2012
+
 Art. 44 Abs. 8,
 a)
 Art. 42 Abs. 3,
 d)
 Art. 42 Abs. 4,
 d)
+Art. 44 Abs. 8,
+a), 2.
 
+geändert
 geändert
 geändert
 
@@ -1970,6 +1974,8 @@ Lf. Nr. / Abl.
 2011, S. 989
 1200 / 2011, S.
 1452
+1204 / 2012, S.
+172
 
 27
 
@@ -2441,15 +2447,23 @@ Lf. Nr. / Abl.
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 44 Abs. 8,
+a), 2.
 Titel 4a.
 
 Beschluss
-11.12.2007
+24.01.2012
 
 Inkrafttreten
-01.01.2008
+01.06.2012
 
 Änderung
+geändert
+
+11.12.2007
+
+01.01.2008
+
 eingefügt
 
 Art. 45a
@@ -2487,6 +2501,8 @@ eingefügt
 30
 
 Lf. Nr. / Abl.
+1204 / 2012, S.
+172
 1065 / Abl.
 2007, S. 1419
 1065 / Abl.
