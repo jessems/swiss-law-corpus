@@ -3,21 +3,20 @@ jurisdiction: "UR"
 number: "20.2205"
 title: "Pflegeheimliste für den Kanton Uri"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/87902/de"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/87904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17818"
 format: "pdf"
 ---
 
 20.2205
 Pflegeheimliste für den Kanton Uri
-(vom 28. Juni 2011 1 ; Stand am 1. Juli 2011)
+(vom 24. April 2012 1 ; Stand am 1. Juni 2012)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
 Krankenversicherung (KVG) 2 und auf Artikel 2 Buchstabe f der kantonalen
-Verordnung zum Bundesgesetz über die Krankenversicherung vom
-15. November 1995 3 ,
+Verordnung zum Bundesgesetz über die Krankenversicherung vom 15. November 1995 3 ,
 beschliesst:
 Artikel 1
 
@@ -31,22 +30,19 @@ Leistungsauftrag
 maximale Anzahl
 Pflegebetten
 
-Alters- und Pflegeheim
-Gosmergartä, Bürglen
+Alters- und Pflegeheim Gosmergartä, Bürglen
 
 alle Pflegestufen
 
 69
 
-Alters- und Pflegeheim
-Rosenberg, Altdorf
+Alters- und Pflegeheim Rosenberg, Altdorf
 
 alle Pflegestufen
 
-147
+130
 
-Alters- und Pflegeheim
-Rüttigarten, Schattdorf
+Alters- und Pflegeheim Rüttigarten, Schattdorf
 
 alle Pflegestufen
 
@@ -58,28 +54,26 @@ alle Pflegestufen
 
 33
 
-Betagten- und Pflegeheim
-Oberes Reusstal, Wassen
+Betagten- und Pflegeheim Oberes Reusstal,
 
 alle Pflegestufen
 
 42
 
-"Spannort - Wohnen Begleiten Pflegen", Erstfeld
-
 alle Pflegestufen
 
 77
 
-Betagten- und Pflegeheim
-Ursern, Andermatt
+Wassen
+"Spannort - Wohnen Begleiten Pflegen",
+Erstfeld
+Betagten- und Pflegeheim Ursern, Andermatt
 
 alle Pflegestufen
 
 22
 
-Kantonsspital Uri,
-Geriatrieabteilung, Altdorf
+Kantonsspital Uri, Geriatrieabteilung, Altdorf
 
 alle Pflegestufen
 
@@ -89,7 +83,7 @@ Pflegewohngruppe Höfli, Altdorf
 
 alle Pflegestufen
 
-20
+25
 
 Urner Altersheim, Flüelen
 
@@ -102,7 +96,7 @@ ___________
 2
 3
 
-AB vom 15. Juli 2011
+AB vom 4. Mai 2012
 SR 832.10
 RB 20.2202
 
@@ -126,25 +120,27 @@ Artikel 3
 
 Rechtsmittelbelehrung
 
-Gegen diesen Beschluss kann innert 30 Tagen seit der Eröffnung beim
-Bundesverwaltungsgericht Beschwerde erhoben werden (Art. 53 KVG). Das
-Verfahren richtet sich nach dem Bundesgesetz vom 17. Juni 2005 über das
-Bundesverwaltungsgericht 5 und dem Bundesgesetz vom 20. Dezember
-1968 über das Verwaltungsverfahren 6 .
+1 Gegen diesen Beschluss kann innert 30 Tagen seit der Eröffnung beim
+
+Bundesverwaltungsgericht Beschwerde erhoben werden (Art. 53 KVG).
+Verfahren richtet sich nach dem Bundesgesetz über das Verwaltungsgericht 5 und dem Bundesgesetz über das Verwaltungsverfahren 6 .
+
+2 Das
+
 Artikel 4
 
 Aufhebung bisherigen Rechts
 
-Die Pflegeheimliste für den Kanton Uri vom 27. September 2007 7 wird aufgehoben.
+Die Pflegeheimliste für den Kanton Uri vom 28. Juni 2011 7 wird aufgehoben.
 Artikel 5
 
 Inkrafttreten
 
-Dieser Beschluss tritt am 1. Juli 2011 in Kraft.
+Dieser Beschluss tritt am 1. Juni 2012 in Kraft.
 
 Im Namen des Regierungsrats
 Der Landammann: Markus Züst
-Der Kanzleidirektor: Dr. Peter Huber
+Der Kanzleidirektor: Roman Balli
 
 ___________
 4
