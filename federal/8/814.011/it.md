@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20090701-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 1° luglio 2009)
+del 19 ottobre 1988 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10a capoverso 3, 10c e 39 capoverso 1 della legge del
@@ -134,7 +134,8 @@ non sia accertato nella misura necessaria per la decisione corrispondente.
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 Per. introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
 
 Esame dell’impatto sull’ambiente
 
@@ -311,7 +312,8 @@ e al rapporto fondandosi sul parere espresso dal servizio cantonale della protez
 dell’ambiente.
 Art. 12a18
 
-Termini di trattazione per l’analisi preliminare e il capitolato d’oneri
+Termini di trattazione per l’indagine preliminare e il capitolato
+d’oneri
 
 1 Per i progetti esaminati da un’autorità cantonale, il diritto cantonale fissa il termine
 
@@ -465,7 +467,7 @@ prima che il rapporto sia reso accessibile al pubblico.
 23
 24
 
-Per. introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
+Per. introdotto dal n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995 (RU 1995 4261).
 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 
 7
@@ -540,7 +542,8 @@ concerna i risultati dell’esame. Restano salvi gli obblighi legali di tutela d
 
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
+Nuovo testo giusta il n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4261).
 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 RS 172.010
 
@@ -587,7 +590,6 @@ realizzazione implica un’autorizzazione di cui al capoverso 1, l’autorizzazi
 3 L’autorità che rilascia l’autorizzazione è vincolata al parere che ha espresso all’au-
 
 torità decisionale a meno che, nel frattempo, siano mutate le premesse per la valutazione.
-
 29
 30
 31
@@ -600,12 +602,15 @@ torità decisionale a meno che, nel frattempo, siano mutate le premesse per la v
 
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
+Nuovo testo giusta il n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4261).
 RS 921.0
 RS 451
-Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
+Nuovo testo giusta il n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4261).
 RS 923.0
-Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
+Nuovo testo giusta il n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4261).
 RS 814.20
 RS 814.01
 
@@ -643,10 +648,7 @@ Art. 23
 
 Modificazione del diritto vigente
 
-L’ordinanza del 14 novembre 197339 sulla navigazione aerea è modificata come
-segue:
-Art. 37 cpv. 2 lett. c
-Abrogata
+..39
 Art. 2440
 
 Disposizione transitoria relativa alla modifica del 19 settembre 2008
@@ -668,7 +670,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1989.
 Nuovo testo giusta il n. I 12 dell’O del 7 nov. 2007 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5823).
-RS 748.01
+Le mod. possono essere consultate alla RU 1988 1931.
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 
@@ -721,17 +723,17 @@ nazionali)
 
 42
 
-Aggiornato dall’art. 47 n. 3 dell’O tecnica del 10 dic. 1990 sui rifiuti (RS 814.600),
-dall’art. 74 dell’O del 23 nov. 1994 sull’infrastruttura aeronautica (RS 748.131.1), dal n. I
-dell’O del 5 set. 1995 (RU 1995 4261), dall’art. 32 dell’O del 25 set. 1995 conc. la
-procedura d’autorizzazione per costruzioni e impianti militari [RU 1995 4784], dal n. II 28
+Aggiornato dall’art. 47 n. 3 dell’O tecnica del 10 dic. 1990 sui rifiuti (RU 1991 169),
+dall’art. 74 dell’O del 23 nov. 1994 sull’infrastruttura aeronautica (RU 1994 3050), dal n.
+I dell’O del 5 set. 1995 (RU 1995 4261), dall’art. 32 dell’O del 25 set. 1995 conc. la
+procedura d’autorizzazione per costruzioni e impianti militari (RU 1995 4784), dal n. II 28
 dell’O del 25 nov. 1998 (RU 1999 704), dal n. 1 dell’all. 5 dell’O del 25 ago. 1999
-sull’impiego confinato (RS 814.912), dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge
-federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare
-(RS 732.11), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RS 743.011),
-dal n. II dell’O del 19 set. 2008 (RU 2008 4621) e dal n. III 1 dell’O del 13 mag. 2009,
-in vigore dal 1° lug. 2009 (RU 2009 2525).
+sull’impiego confinato (RU 1999 2783), dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei
+piani (RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare
+(RU 2005 601), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RU 2007
+39), dal n. II dell’O del 19 set. 2008 (RU 2008 4621), dal n. III 1 dell’O del 13 mag. 2009
+(RU 2009 2525) e dal n. 6 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 725.11
 
 11
@@ -1731,11 +1733,11 @@ Determinata dal diritto cantonale
 
 80.8
 
-Aziende in cui, mediante organismi geneticamente modificati o
-patogeni, viene eseguita un’attività
-della classe 3 o 4 secondo
-l’ordinanza del 25 agosto 199959
-sull’impiego confinato
+Aziende in cui, mediante organismi geneticamente modificati,
+patogeni o alloctoni viene eseguita
+un’attività della classe 3 o 4
+secondo l’ordinanza del 9 maggio
+201259 sull’impiego confinato.
 
 Secondo il diritto cantonale
 
