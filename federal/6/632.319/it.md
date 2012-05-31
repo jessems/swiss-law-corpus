@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20120101-it-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20120601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel traffico con partner di libero scambio
 632.319
 
 (Ordinanza sul libero scambio 2)1
-del 27 giugno 1995 (Stato 1° gennaio 2012)
+del 27 giugno 1995 (Stato 1° giugno 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure
@@ -60,8 +60,8 @@ l’Albania (RU 2010 4609). Per gli Stati membri del Consiglio di cooperazione d
 Arabi del Golfo (RU 2011 2539), l’entrata in vigore sarà determinata più tardi.
 7
 Nuovo testo giusta il n. I dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2455). L’entrata in vigore per l’Ucraina sarà determinata più tardi (n. III cpv. 2
-di detta mod.).
+(RU 2011 2455). Giusta l'O del 9 mag. 2012 l’entrata in vigore per l’Ucraina é fissata
+al 1° giu. 2012 (RU 2012 2749).
 8
 Unione doganale dell’Africa australe: Botswana, Lesotho, Namibia, Sudafrica,
 Swaziland.
@@ -615,10 +615,10 @@ CL, KR, SACU, CO, PE
 CL, KR, SACU, JP, CO, PE
 3.— KR, LB, SACU, JP, GCC, CO, PE
 
-Nuovo testo giusta il n. II dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011 (RU 2011 2455). Per l’Ucraina (RU 2011 2455) e per gli Stati membri del
-Consiglio di cooperazione degli Stati Arabi del Golfo (RU 2011 2539), l’entrata in vigore sarà determinata più tardi. Aggiornato dal n. 9 dell’all. 3
-all’O del 22 giu. 2011 (modifica della tariffa doganale) (RU 2011 3331) e dal n. I cpv. 3 dell’O del 26 ott. 2011 (cereali per l’alimentazione di animali),
-in vigore dal 1° gen. 2012 (RU 2011 5249).
+Nuovo testo giusta il n. II dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011 (RU 2011 2455). Giusta l'O del 9 mag. 2012 l’entrata in vigore per l’Ucraina é
+fissata al 1° giu. 2012 (RU 2012 2749). Per gli Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo (RU 2011 2539), l’entrata in vigore sarà
+determinata più tardi. Aggiornato dal n. 9 dell’all. 3 all’O del 22 giu. 2011 (modifica della tariffa doganale) (RU 2011 3331) e dal n. I cpv. 3 dell’O del 26 ott.
+2011 (cereali per l’alimentazione di animali), in vigore dal 1° gen. 2012 (RU 2011 5249).
 
 632.319
 
@@ -5502,15 +5502,14 @@ Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
 
 9067
-
-em
-
 1518. 00 11
 00 19
 00 81
 00 89
 00 92
 
+em
+esente
 esente
 esente
 
@@ -5551,8 +5550,6 @@ esente
 00 49
 
 56
-
-esente
 
 110.—
 60.—
@@ -7263,8 +7260,8 @@ TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
 MK, LB, UA, PE
 IL, MA, JO, CL, TN, JP
 KR, SACU, EG, SG, TR, CA, PS, GCC, CO, RS, AL, MK, LB,
-diversi dagli sciroppi di zucchero colorati o aromatizUA, PE
-zati
+diversi dagli sciroppi di zucchero colorati o aromatizzati
+UA, PE
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
 JP, GCC, CO, RS, AL, UA, PE
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
