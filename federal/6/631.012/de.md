@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120501-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2012)
+vom 4. April 2007 (Stand am 1. Juni 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -722,8 +722,9 @@ EFD vom 13. Dez. 2010 (AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011
 EFD vom 26. Okt. 2011 (AS 2011 5017), vom 28. Nov. 2011 (AS 2011 5917), der V der
 OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349), vom 30.
 Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
-(AS 2012 1603), vom 25. April 2012 (AS 2012 2395) und der V des EFD vom 27. April
-2012, in Kraft seit 1. Mai 2012 (AS 2012 2581).
+(AS 2012 1603), vom 25. April 2012 (AS 2012 2395), der V des EFD vom 27. April 2012
+(AS 2012 2581) und der V der OZD vom 29. Mai 2012, in Kraft seit 1. Juni 2012
+(AS 2012 3135).
 SR 632.10 Anhang
 
 631.012
@@ -770,7 +771,6 @@ Länge von weniger als 20 cm
 0404.
 Molke in Pulverform, demineralisiert
 10 00
-
 0405.
 0407.
 
@@ -980,10 +980,10 @@ Tarifnummer
 Warenbezeichnung
 
 Früchte, nicht gekocht oder in Wasser
-10 00 oder Dampf gekocht, gefroren, ohne
-20 90 Zusatz von Zucker oder anderen
-90 10 Süssstoffen
-90 29 Bemerkung:
+oder Dampf gekocht, gefroren, ohne
+Zusatz von Zucker oder anderen
+Süssstoffen
+Bemerkung:
 Die Zulassung zum ermässigten
 Ansatz setzt voraus, dass die Früchte
 einen Fabrikationsprozess durchmachen. Das blosse Abpacken in kleinere
@@ -1019,7 +1019,10 @@ Hartweizen
 19 39 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung verwendet werden.
+und gemäss Verwendungsverpflich10 00
+20 90
+90 10
+90 29
 
 Verwendung
 
@@ -1074,23 +1077,29 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
+1001.
+
+tung verwendet werden.
+Weichweizen
+
+1001.
+
+99 29
+99 29
+
+Weichweizen
 
 1001.
 
 Weichweizen
-
-zur Herstellung von
-Quellmehl
-zur Herstellung von
-Kaffeesurrogaten
-zur Herstellung von
-Stärke
-
+99 29 Bemerkung:
+Die Zollbegünstigung wird gewährt,
+wenn aus dem Weizen mindestens
+55 % Fabrikmehl gewonnen und zu
+Stärke verarbeitet wird.
 1001.
-1001.
-
-1001.
+Weichweizen
+99 29
 
 1001.
 1002.
@@ -1108,16 +1117,6 @@ Stärke
 14
 
 99 29
-99 29
-
-Weichweizen
-
-Weichweizen
-99 29 Bemerkung:
-
-99 29
-
-99 29
 10 00
 90 29
 90 49
@@ -1129,12 +1128,6 @@ Weichweizen
 29 29
 30 20
 40 29
-
-Die Zollbegünstigung wird gewährt,
-wenn aus dem Weizen mindestens
-55 % Fabrikmehl gewonnen und zu
-Stärke verarbeitet wird.
-Weichweizen
 
 Dinkel
 Saatroggen
@@ -1148,6 +1141,15 @@ Buchweizen
 Hirse
 Kanariensaat
 Fonio (Digitaria spp.)
+
+Verwendung
+
+zur Herstellung von
+Quellmehl
+zur Herstellung von
+Kaffeesurrogaten
+zur Herstellung von
+Stärke
 
 Zollansatz
 Fr. je 100 kg
@@ -1208,7 +1210,7 @@ frei
 2.50
 frei
 4.––
-2.––
+2.50
 
 631.012
 
@@ -1310,9 +1312,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-2.––
-3.50
-2.––
+2.50
+3.––
+2.50
 20.—
 20.—
 20.—
@@ -1427,10 +1429,9 @@ Nahrungsmitteln mit
 Futtermittelanfall
 
 10.—
-
-10.—
 10.—
 
+10.—
 7.20
 
 631.012
@@ -1528,7 +1529,7 @@ Zwecken
 40.—
 10.—
 1.—
-7.20
+10.20
 10.—
 10.—
 10.—
@@ -1918,7 +1919,6 @@ Einzelverkauf genügt nicht.
 Pflanzliche Fette und Öle
 /
 1515
-
 1508.
 
 Erdnussöl und seine Fraktionen, auch
@@ -1994,9 +1994,9 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
 
-1.—
-
 140.20
+
+1.—
 
 139.75
 
@@ -2261,16 +2261,21 @@ modifiziert
 90 98
 9098
 
-Palmöl, anderes als rohes
-Palmöl, anderes als rohes
-
-Sonnenblumenöl, Safloröl oder
-11 90 Baumwollsamenöl und ihre Fraktio19 18 nen, auch raffiniert, aber nicht che19 19 misch
-19 98 modifiziert
+11 90
+19 18
+19 19
+19 98
 19 99
 21 90
 29 91
 29 99
+
+Palmöl, anderes als rohes
+Palmöl, anderes als rohes
+
+Sonnenblumenöl, Safloröl oder
+Baumwollsamenöl und ihre Fraktionen, auch raffiniert, aber nicht chemisch
+modifiziert
 
 Zollansatz
 Fr. je 100 kg
@@ -2581,70 +2586,30 @@ Desodorieren.)
 
 631.012
 
-Tarifnummer
-
 Zollordnung im Allgemeinen
+
+Tarifnummer
 
 Warenbezeichnung
 
-1515.
-
-Andere pflanzliche Fette und andere
-11 90 fette pflanzliche Öle (einschliesslich
-19 91 Jojoba-Öl) und ihre Fraktionen, auch
-19 99 raffiniert, aber nicht chemisch
-21 90 modifiziert
-29 91
-29 99
-30 91
-30 99
-50 19
-50 91
-50 99
-90 13
-90 18
-90 19
-90 28
-90 29
-90 38
-90 39
-90 98
-90 99
-1515.
-Andere pflanzliche Fette und andere
-19 91 fette pflanzliche Öle (einschliesslich
-29 91 Jojoba-Öl) und ihre Fraktionen, auch
-30 91 raffiniert, aber nicht chemisch
-50 91 modifiziert
-90 18
-90 28
-90 38
-90 98
-1516.
-
-Tierische oder pflanzliche Fette und
-10 91 Öle und ihre Fraktionen, ganz oder
-10 99 teilweise hydriert, umgeestert, wieder20 92 verestert oder elaidiniert, auch raffi20 93 niert, jedoch nicht anders zubereitet
-20 97
-20 98
-1516.
-Tierische oder pflanzliche Fette und
-10 91 Öle und ihre Fraktionen, andere als
-20 93 Kokos- und Palmkernöle, ganz oder
-teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet
-
-28
-
 Verwendung
+
+1515.
+
+Andere pflanzliche Fette und andere
+fette pflanzliche Öle (einschliesslich
+Jojoba-Öl) und ihre Fraktionen, auch
+raffiniert, aber nicht chemisch
+modifiziert
 
 zu technischen
 Zwecken
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-1.—
+Andere pflanzliche Fette und andere
+fette pflanzliche Öle (einschliesslich
+Jojoba-Öl) und ihre Fraktionen, auch
+raffiniert, aber nicht chemisch
+modifiziert
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
@@ -2671,6 +2636,64 @@ Entsäuern, Entfärben,
 Desodorieren.)
 
 139.75
+
+1515.
+
+1516.
+
+1516.
+
+28
+
+11 90
+19 91
+19 99
+21 90
+29 91
+29 99
+30 91
+30 99
+50 19
+50 91
+50 99
+90 13
+90 18
+90 19
+90 28
+90 29
+90 38
+90 39
+90 98
+90 99
+19 91
+29 91
+30 91
+50 91
+90 18
+90 28
+90 38
+90 98
+10 91
+10 99
+20 92
+20 93
+20 97
+20 98
+
+Tierische oder pflanzliche Fette und
+Öle und ihre Fraktionen, ganz oder
+teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet
+
+Tierische oder pflanzliche Fette und
+10 91 Öle und ihre Fraktionen, andere als
+20 93 Kokos- und Palmkernöle, ganz oder
+teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+1.—
 
 1.––
 
@@ -2717,9 +2740,10 @@ Umschmelzen in kleinere Behältnisse
 oder in bestimmte Formen für den
 Einzelverkauf genügt nicht.
 1517.
-Flüssige, geniessbare Mischungen oder
-90 62/ Zubereitungen von tierischen oder
-90 99 pflanzlichen Fetten oder Ölen oder von
+Flüssige, geniessbare Mischungen
+90 62/ oder
+90 99 Zubereitungen von tierischen oder
+pflanzlichen Fetten oder Ölen oder von
 Fraktionen verschiedener Fette oder
 Öle
 1518.
@@ -2947,7 +2971,6 @@ Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlös
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-
 2009.
 
 Andere Säfte als von tropischen
@@ -3012,11 +3035,12 @@ Weiterverarbeitung
 
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 
+1.—
+
 ––.10
 
 —.10
 —.10
-1.—
 
 31
 
@@ -3300,7 +3324,6 @@ Sulfat-Holzzellstoff, anderer als
 4703.
 Sulfat-Holzzellstoff, anderer als
 21 00 solcher zum Auflösen
-
 4705.
 
 Verwendung
@@ -3341,10 +3364,11 @@ Kraftpapier und Kraftpappe, maschi55 19 nenglatt oder einseitig glatt, in Rollen
 58 10 mit einer Breite von mehr als 36 cm,
 mit einem auf den gesamten Fasergehalt bezogenen Anteil an im Sulfatoder Natronverfahren chemisch
 gewonnenen Fasern aus Holz von
-mindestens 80 Gewichtsprozent, einem
-Quadratmetergewicht von 115 g oder
-mehr und einer minimalen Berstfestigkeit nach Mullen entsprechend den
-Werten in der Übersicht in UnternummernAnmerkung 1 zu Kapitel 48
+mindestens 80 Gewichtsprozent,
+einem Quadratmetergewicht von 115 g
+oder mehr und einer minimalen
+Berstfestigkeit nach Mullen entsprechend den Werten in der Übersicht in
+UnternummernAnmerkung 1 zu Kapitel 48
 Kraftpapier und Kraftpappe
 4804.
 11 00
@@ -3415,8 +3439,8 @@ Karton zu Verpackungszwecken oder Displays
 ––.10
 
 zur Herstellung von
-Zigaretten-Verpackungs-Zuschnitten,
-sog. hinge lid (HL)
+Zigaretten-Verpackungs-Zuschnitten, sog.
+hinge lid (HL)
 zur Beschichtung von
 geschäumten
 Polystyrolplatten
@@ -3597,8 +3621,8 @@ Multifilament-Garne aus Polyamid, im
 11 00 Titerbereich von 220 bis 5500 Dezitex
 19 00
 5402.
-Synthetische Filamentgarne (andere als
-11 00 Nähgarne) aus Polyamid, roh,
+Synthetische Filamentgarne (andere
+11 00 als Nähgarne) aus Polyamid, roh,
 19 00 gebleicht oder weiss mattiert, nicht
 45 00 texturiert,
 51 00 ungezwirnt, von 16,7 Dezitex oder
@@ -3646,9 +3670,6 @@ Seilen, Kordeln,
 Bänder und Gurten
 zum Zwirnen oder
 Weben
-
-––.50
-
 zum Zwirnen oder
 Weben
 zum Umspinnen oder
@@ -3656,6 +3677,7 @@ Umzwirnen
 
 10.—
 
+––.50
 55.—
 40.—
 10.—
@@ -3722,10 +3744,6 @@ Gewebe aus synthetischen
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Herstellung von
 Kautschukfäden und
 -kordeln, mit Spinnstoffen überzogen der
@@ -3740,11 +3758,8 @@ oder Bindfäden (Schnüren), Seilen und Tauen
 der Tarifnummer 5607
 zum Umspinnen oder
 Umzwirnen
-
-––.10
-
-zur Herstellung von
-Bürsten- und Pinselwaren, Besen und Staubwischern
+zur Herstellung von Bürsten- und Pinselwaren,
+Besen und Staubwischern
 zur Herstellung von
 Seilen, Kordeln,
 Bändern und Gurten
@@ -3758,11 +3773,16 @@ Tarifnummer 6302
 gewerbsmässige
 Stickerei
 
-30.—
+Zollansatz
+Fr. je 100 kg
+brutto
+
+––.10
 
 ––.10
 
 10.—
+30.—
 
 ––.50
 ––.10
@@ -3789,8 +3809,8 @@ Gewebe aus Filamentgarnen aus
 91 00
 92 00
 5408.
-Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Er31 00 zeugnissen der Nr. 5405, roh, gebleicht
-oder weiss mattiert
+Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Er31 00 zeugnissen der Nr. 5405, roh,
+gebleicht oder weiss mattiert
 5509.
 Garne aus synthetischen Kurzfasern
 21 00
