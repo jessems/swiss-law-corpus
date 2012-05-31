@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/521"
 title: "Verordnung vom 17. Oktober 2001 über klinische Versuche mit Heilmitteln (VKlin)"
 short: "VKlin"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20101001-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.214.2
 
 (VKlin)
-vom 17. Oktober 2001 (Stand am 1. Oktober 2010)
+vom 17. Oktober 2001 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 53–57 und 82 des Heilmittelgesetzes vom
@@ -38,8 +38,8 @@ Geltungsbereich2
 1 Diese Verordnung gilt für klinische Versuche mit Heilmitteln und für klinische
 
 Versuche der somatischen Gentherapie.
-
 1bis Sie gilt sinngemäss auch für klinische Versuche mit Transplantatprodukten nach
+
 Artikel 3 Buchstabe d des Transplantationsgesetzes vom 8. Oktober 20043, die aus
 menschlichen Organen, Geweben oder Zellen hergestellt wurden einschliesslich der
 Ex-vivo-Gentherapie, soweit es sich dabei um solche Transplantatprodukte handelt.4
@@ -51,7 +51,8 @@ AS 2001 3511
 1
 SR 812.21
 2
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
 3
 SR 810.21
 4
@@ -62,7 +63,8 @@ Eingefügt durch Anhang 7 Ziff. 4 der Transplantationsverordnung vom 16. März 2
 Aufgehoben durch Ziff. I der V vom 8. Sept. 2010, mit Wirkung seit 1. Okt. 2010
 (AS 2010 4043).
 6
-Aufgehoben durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
+Aufgehoben durch Ziff. I 6 der V vom 18. Aug. 2004, mit Wirkung seit 1. Sept. 2004
+(AS 2004 4037).
 
 1
 
@@ -77,13 +79,12 @@ Internationale Richtlinien
 
 schen Praxis der Internationalen Harmonisierungskonferenz (ICH-Leitlinie) in der
 Fassung vom 1. Mai 19967 durchgeführt werden.
-
 2 Klinische Versuch mit Medizinprodukten müssen nach den Anhängen VIII und X
+
 der Richtlinie 93/42/EWG des Rates vom 14. Juni 19938 über Medizinprodukte
 (Richtlinie 93/42/EWG) sowie den Anhängen 6 und 7 der Richtlinie 90/385/EWG
 des Rates vom 20. Juni 19909 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte (Richtlinie 90/385/EWG)
 durchgeführt werden.10 Die gute Praxis für klinische Versuche mit Medizinprodukten wird durch die Normen EN ISO 14155-1 und -2: 200311 konkretisiert.12 Abweichungen von der Guten Praxis bedürfen der ausdrücklichen Zustimmung der zuständigen Ethikkommission.
-
 Art. 5
 
 Begriffe
@@ -92,6 +93,18 @@ Im Sinne dieser Verordnung gelten als:
 a.13 Klinischer Versuch: am Menschen durchgeführte Untersuchung, mit der die
 Sicherheit, die Wirksamkeit oder weitere Eigenschaften eines Heilmittels
 oder die Bioverfügbarkeit systematisch überprüft werden;
+
+7
+
+8
+9
+10
+11
+12
+13
+
+2
+
 b.
 
 Sponsor: Person oder Organisation, die für die Einleitung, das Management
@@ -102,25 +115,10 @@ c.
 Prüferin, Prüfer: Person, welche für die praktische Durchführung eines klinischen Versuchs sowie für den Schutz der Gesundheit und das Wohlergehen der Versuchspersonen verantwortlich ist; wenn eine Prüferin oder ein
 Prüfer selber einen klinischen Versuch beginnt und die gesamte Verantwortung übernimmt, ist sie oder er zugleich Sponsor;
 
-d.14 Versuchspersonen: Personen, die an einem klinischen Versuch teilnehmen
-und bei denen entweder das zu prüfende Heilmittel angewendet wird oder
-die einer Kontrollgruppe zugeteilt sind.
-7
-
-8
-9
-10
-11
-12
-13
-14
-
-2
-
 Der Text dieser Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern,
 eingesehen werden. Eine englische Originalausgabe kann beim ICH-Sekretariat, c/o
-IFPMA, 30 rue de St-Jean, Postfach 758, 1211 Genf 13, bezogen oder unter der Internetadresse http://www.ich.org/MediaServer.jser?@_ID=482&@_MODE=GLB abgerufen
-werden (siehe AS 2004 4037 Ziff. I 6).
+IFPMA, 30 rue de St-Jean, Postfach 758, 1211 Genf 13, bezogen oder unter der Internetadresse www.ich.org/ > Work products > ICH Guidelines > Efficacy Guidelines > Good
+clinical practices E6 abgerufen werden (siehe AS 2004 4037 Ziff. I 6).
 ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
 ABl. L 247 vom 21.9.2007, S. 21.
 ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
@@ -129,13 +127,18 @@ Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 Diese Normen können beim Schweizerischen Informationszentrum für technische Regeln
 (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch bezogen werden.
-Fassung des zweiten Satzes gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung des zweiten Satzes gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit
+1. Sept. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 , in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
 
 Klinische Versuche
 
 812.214.2
+
+d.14 Versuchspersonen: Personen, die an einem klinischen Versuch teilnehmen
+und bei denen entweder das zu prüfende Heilmittel angewendet wird oder
+die einer Kontrollgruppe zugeteilt sind.
 
 2. Abschnitt:
 Anforderungen für die Durchführung klinischer Versuche
@@ -146,11 +149,9 @@ Schutz der Versuchspersonen
 1 Bei einem klinischen Versuch muss der Schutz der Versuchspersonen nach den
 
 Artikeln 54–56 des Heilmittelgesetzes gewährleistet sein.
-
 2 Vor jedem klinischen Versuch ist die Einwilligung der Versuchspersonen einzu-
 
 holen. Dabei ist die Ziffer 4.8 der ICH-Leitlinie (Art. 4) zu befolgen.
-
 3 Der Sponsor und die Prüferin oder der Prüfer vereinbaren zugunsten der Ver-
 
 suchspersonen Modalitäten zur Verhütung von Schäden aus klinischen Versuchen,
@@ -162,15 +163,12 @@ Deckung von Schäden
 1 Der Sponsor ersetzt der Versuchsperson den Schaden, den sie im Rahmen eines
 
 klinischen Versuchs erleidet.
-
 2 Der Sponsor muss diese Verpflichtung sicherstellen. Er kann zu diesem Zweck
 
 eine Versicherung abschliessen, die seine vertragliche und ausservertragliche Haftpflicht gegenüber der Versuchsperson und jene der Prüferin oder des Prüfers deckt.
-
 3 Hat er seinen Sitz im Ausland, so muss er eine Person in der Schweiz bezeichnen,
 
 welche die Verpflichtung sicherstellt, und der Versuchsperson einen direkten Anspruch gegen diese Person einräumen.
-
 4 Er kann Rückgriff nehmen auf die Prüferin oder den Prüfer oder auf andere Perso-
 
 nen, die der Versuchsperson für den Schaden haften.
@@ -185,9 +183,22 @@ Prüferinnen und Prüfer
 
 a.
 
+14
+15
+
 wer Arzt oder Ärztin ist und zur Ausübung dieses Berufs berechtigt ist; und
 
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+3
+
+812.214.2
 b.
+
+Heilmittel
 
 eine hinreichende Ausbildung oder Erfahrung in der Guten Praxis der klinischen Versuche aufweist.
 
@@ -197,16 +208,6 @@ liche Qualifikation die Verantwortung als Prüferin oder Prüfer übernehmen, so
 sie zur Ausübung des Berufs berechtigt ist, der zum klinischen Versuch spezifisch
 qualifiziert.
 
-15
-
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-3
-
-812.214.2
-
-Heilmittel
-
 3. Abschnitt: Stellungnahme der Ethikkommission
 Art. 9
 
@@ -215,11 +216,9 @@ Gesuch
 1 Die Prüferin oder der Prüfer muss die Stellungnahme der für den Versuchsort
 
 zuständigen Ethikkommission einholen.16
-
 2 Dazu reicht ihr die Prüferin oder der Prüfer eine Dokumentation mit den für die
 
 Begutachtung erforderlichen Unterlagen ein. Diese muss insbesondere enthalten:
-
 a.17 den Prüfplan einschliesslich des Erhebungsbogens (Case Report Form,
 CRF);
 b.
@@ -254,6 +253,17 @@ den Nachweis über Qualifikation und Berechtigung zur Berufsausübung der
 verantwortlichen Prüferin oder des verantwortlichen Prüfers sowie eine Liste
 der ihm oder ihr unterstellten Personen;
 
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+Klinische Versuche
+
+812.214.2
+
 h.
 
 Informationen über Versuchsort, geplanten Beginn und geplante Dauer des
@@ -268,14 +278,6 @@ j.
 für Medizinprodukte die Liste der Abweichungen von der Guten Praxis nach
 Artikel 4 Absatz 2 sowie die Liste der anwendbaren technischen Normen
 und der Abweichungen davon;
-
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-Klinische Versuche
-
-812.214.2
 
 k.19 alle Vereinbarungen im Zusammenhang mit dem klinischen Versuch, die
 zwischen dem Sponsor einerseits und der Prüferin oder dem Prüfer, oder einem Auftragsforschungsinstitut andererseits vorgesehen oder abgeschlossen
@@ -293,6 +295,9 @@ Art. 10
 Versuch eingehalten werden, sowie die wissenschaftliche und die medizinische
 Qualität des klinischen Versuchs. Sie vergewissert sich, ob der Schutz der Versuchspersonen, insbesondere der schutzbedürftigen Personen, gewährleistet ist.
 2 Insbesondere prüft sie:
+
+19
+20
 
 a.
 
@@ -328,6 +333,17 @@ h.
 ob die Informationen – insbesondere über den Ablauf des klinischen Versuchs, die möglichen Wirkungen des Heilmittels und die Rechte der Versuchsperson sowie die Verfahren zur Geltendmachung dieser Rechte –, die
 den Versuchspersonen schriftlich abgegeben werden, angemessen und vollständig sind;
 
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+5
+
+812.214.2
+
+Heilmittel
+
 i.
 
 ob der Einbezug von Personen, die nicht in der Lage sind, selbst einzuwilligen, gerechtfertigt ist;
@@ -347,18 +363,6 @@ wie Schäden, die die Versuchsperson im Rahmen des klinischen Versuchs
 erleidet, ersetzt werden;
 
 m. wie Prüferinnen und Prüfer und Versuchspersonen entschädigt werden sollen;
-19
-20
-
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-5
-
-812.214.2
-
-Heilmittel
-
 n.21 die einschlägigen Elemente jeder Vereinbarung, die zwischen dem Sponsor
 einerseits und der Prüferin oder dem Prüfer oder dem Auftragsforschungsinstitut andererseits oder zwischen einem Auftragsforschungsinstitut und der
 Prüferin oder dem Prüfer vorgesehen ist;
@@ -375,7 +379,6 @@ Frist für die Stellungnahme
 1 Die Ethikkommission nimmt innerhalb von 30 Tagen Stellung, nachdem sie die
 
 vollständige Dokumentation erhalten hat.
-
 2 Verlangt die Ethikkommission zusätzliche Informationen oder einen Bericht exter-
 
 ner Fachleute nach Artikel 9 Absatz 3, so beginnt der Fristenlauf, sobald diese
@@ -387,11 +390,27 @@ Rückzug der befürwortenden Stellungnahme und Neubeurteilung
 1 Die Ethikkommission beurteilt einen klinischen Versuch neu, wenn neue wissen-
 
 schaftliche Erkenntnisse oder schwerwiegende unerwünschte Arzneimittelwirkungen oder Vorkommnisse es erfordern. Sie kann dabei ihre befürwortende Stellungnahme zurückziehen.
-
 2 Sie
 
 teilt einen Rückzug ihrer befürwortenden Stellungnahme unverzüglich der
 Prüferin oder dem Prüfer, dem zuständigen Kanton und dem Schweizerischen Heilmittelinstitut (Institut) mit.
+
+21
+22
+23
+
+6
+
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+Klinische Versuche
+
+812.214.2
 
 4. Abschnitt: Meldepflicht vor Versuchsbeginn
 Art. 13
@@ -404,27 +423,11 @@ Meldung an das Institut
 gemeldet werden, sofern diese Produkte:
 a.24 in der Schweiz in Verkehr gebracht werden dürfen; und
 b.
-21
-22
-23
-24
-
-6
-
-ausschliesslich gemäss der Zweckbestimmung angewendet werden, die bei
-ihrer Konformitätsbewertung vorgesehen war.
-
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-Klinische Versuche
 
 Art. 14
 
-812.214.2
-
+ausschliesslich gemäss der Zweckbestimmung angewendet werden, die bei
+ihrer Konformitätsbewertung vorgesehen war.
 Einzureichende Unterlagen
 
 1 Der Meldung ist eine vollständige Dokumentation beizulegen. Diese umfasst:
@@ -454,7 +457,33 @@ a.
 klinische Versuche, die mit Arzneimitteln mit bekannten Wirkstoffen durchgeführt werden, um Anwendungsbelege zu sammeln;
 
 b.29 klinische Versuche der Phase IV mit Arzneimitteln.
+
+24
+25
+26
+27
+28
+29
+
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+Aufgehoben durch Ziff. I 6 der V vom 18. Aug. 2004, mit Wirkung seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+7
+
+812.214.2
 Art. 15
+
+Heilmittel
 
 Freigabe des klinischen Versuchs
 
@@ -464,34 +493,12 @@ Gesuchs keine Einwände, so kann mit dem klinischen Versuch begonnen werden.
 Diese Frist verlängert sich auf 60 Tage, wenn der klinische Versuch mit Radiopharmazeutika nach Artikel 29 der Strahlenschutzverordnung vom 22. Juni 199430
 durchgeführt wird.
 2 Hat das Institut keine Einwände, so gibt es den klinischen Versuch schon früher
+
 frei.
-3 Falls dem Institut oder dem Bundesamt für Gesundheit (BAG) zusätzliche Informationen oder Berichte externer Fachleute einzureichen sind, beginnt der Fristenlauf
+3 Falls dem Institut oder dem Bundesamt für Gesundheit (BAG) zusätzliche Infor-
+
+mationen oder Berichte externer Fachleute einzureichen sind, beginnt der Fristenlauf
 nach Absatz 1, sobald diese Unterlagen beim Institut oder beim BAG vorliegen.31
-
-25
-26
-27
-28
-29
-30
-31
-
-Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
-ABl. L 247 vom 21.9.2007, S. 21.
-ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
-ABl. L 247 vom 21.9.2007, S. 21.
-Aufgehoben durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-SR 814.501
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-7
-
-812.214.2
-
-Heilmittel
 
 5. Abschnitt:
 Besondere Bestimmungen für klinische Versuche
@@ -508,19 +515,33 @@ a.
 das Einbringen genetischer Information in somatische Zellen (somatische
 Gentherapie);
 
-b.
-
-klinische Versuche mit Heilmitteln, die gentechnisch veränderte Mikroorganismen im Sinne der Einschliessungsverordnung vom 25. August 199932
-enthalten.
-
+b.32 klinische Versuche mit Heilmitteln, die gentechnisch veränderte Mikroorganismen im Sinne der Einschliessungsverordnung vom 9. Mai 201233 enthalten.
 2 Der Sponsor muss das Bewilligungsgesuch einreichen. Dieses muss zusätzlich zur
-Dokumentation nach Artikel 14 Absätze 1 und 2 dieser Verordnung folgende Angaben zur Beurteilung der möglichen Risiken für Mensch und Umwelt enthalten (Umweltdaten):
 
+Dokumentation nach Artikel 14 Absätze 1 und 2 dieser Verordnung folgende Angaben zur Beurteilung der möglichen Risiken für Mensch und Umwelt enthalten (Umweltdaten):
 a.
+
+30
+31
+32
+33
+
+8
 
 Angaben zu den Risiken des Versuchspräparats; dazu gehören auch die im
 Rahmen der Einschliessungsverordnung oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen für die Produkte, die für den zu bewilligenden klinischen Versuch entwickelt worden
 sind;
+
+SR 814.501
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Anhang 5 Ziff. 4 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+SR 814.912
+
+Klinische Versuche
+
+812.214.2
 
 b.
 
@@ -545,22 +566,7 @@ Bewilligungsverfahren
 1 Vor der Erteilung der Bewilligung holt das Institut die Stellungnahmen der Eidge-
 
 nössischen Fachkommission für biologische Sicherheit, des Bundesamts für Umwelt
-(BAFU)33 und des BAG ein.
-
-32
-33
-
-8
-
-SR 814.912
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-Klinische Versuche
-
-812.214.2
-
+(BAFU)34 und des BAG ein.
 2 Es erteilt die Bewilligung, wenn:
 
 a.
@@ -586,7 +592,6 @@ klinischen Versuch zugestimmt haben.
 3 Es entscheidet über das Gesuch innert 90 Tagen nach Eingang des vollständigen
 
 Gesuchs.
-
 4 Das Institut teilt seinen Entscheid den zuständigen Behörden des Bundes und der
 
 betroffenen Kantone, der zuständigen Ethikkommission sowie der Eidgenössischen
@@ -599,6 +604,18 @@ Eine Bewilligung für klinische Versuche der somatischen Gentherapie und mit
 Heilmitteln, die gentechnisch veränderte Mikroorganismen enthalten, bleibt für die
 Dauer des klinischen Versuchs, jedoch höchstens fünf Jahre nach Erteilung gültig.
 
+34
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+9
+
+812.214.2
+
+Heilmittel
+
 6. Abschnitt:
 Informations- und Berichterstattungspflichten
 und Sicherheitsmassnahmen
@@ -606,11 +623,9 @@ Art. 19
 
 Änderungen bei der Durchführung eines klinischen Versuchs
 
-1 Der Sponsor meldet jede Änderung der Dokumentation dem Institut.34
-1bis Nimmt der Sponsor nach Beginn des klinischen Versuchs am Prüfplan wesent-
-
-liche Änderungen vor, so unterrichtet er das Institut über die Gründe und den Inhalt
-der Änderungen und beauftragt die Prüferin oder den Prüfer, die befürwortende Stellungnahme der zuständigen Ethikkommission einzuholen.35
+1 Der Sponsor meldet jede Änderung der Dokumentation dem Institut.35
+1bis Nimmt der Sponsor nach Beginn des klinischen Versuchs am Prüfplan wesentliche Änderungen vor, so unterrichtet er das Institut über die Gründe und den Inhalt
+der Änderungen und beauftragt die Prüferin oder den Prüfer, die befürwortende Stellungnahme der zuständigen Ethikkommission einzuholen.36
 2 Als wesentlich gelten insbesondere Änderungen, die:
 
 a.
@@ -629,28 +644,13 @@ die anderen von der Ethikkommission beurteilten Parameter beeinflussen.
 3 Die Ethikkommission nimmt innerhalb von höchstens 30 Tagen nach Eingang des
 
 Änderungsvorschlags dazu Stellung.
-34
-35
-
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Ursprünglich Abs. 1.
-
-9
-
-812.214.2
-
-Heilmittel
-
 4 Befürwortet die Ethikkommission die Änderung und äussert das Institut innerhalb
 
 von 30 Tagen nach Eingang der Änderung keine Einwände, so führt der Sponsor den
-klinischen Versuch nach dem geänderten Prüfplan durch.36 Im gegenteiligen Fall
+klinischen Versuch nach dem geänderten Prüfplan durch.37 Im gegenteiligen Fall
 muss der Sponsor entweder die Einwände berücksichtigen und den Prüfplan entsprechend anpassen oder seinen Änderungsvorschlag zurückziehen.
-
 5 Nimmt der Sponsor am Prüfplan geringfügige Änderungen vor, die nicht unter
-
 Absatz 2 fallen, so müssen diese von der Prüferin oder dem Prüfer der Ethikkommission gemeldet werden.
-
 6 Bei Versuchen, die einer Bewilligung bedürfen, bedürfen auch alle Änderungen
 
 einer Bewilligung. Der Sponsor reicht dazu dem Institut ein Gesuch mit den von der
@@ -664,6 +664,23 @@ Sicherheitsmassnahmen
 
 nen beeinträchtigen können, so ergreifen der Sponsor sowie die Prüferin oder der
 Prüfer unverzüglich alle erforderlichen Sicherheitsmassnahmen, um die Versuchspersonen vor unmittelbarer Gefahr zu schützen.
+
+35
+36
+37
+
+10
+
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Ursprünglich Abs. 1.
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+Klinische Versuche
+
+812.214.2
+
 2 Der Sponsor unterrichtet unverzüglich das Institut und die Prüferin oder der Prüfer
 
 die Ethikkommission über diese neuen Umstände.
@@ -675,13 +692,12 @@ Meldung von Versuchsende und Versuchsabbruch
 
 der Sponsor das Institut und die Prüferin oder der Prüfer die Ethikkommission über
 die Beendigung des klinischen Versuchs.
-
 2 Beim Abbruch des klinischen Versuchs verkürzt sich diese Frist auf 15 Tage. In
 
 der Meldung sind die Gründe für den Abbruch klar anzugeben.
 3 Der Sponsor reicht dem Institut innert sechs Monaten nach Abbruch oder Ab-
 
-schluss des klinischen Versuchs einen Schlussbericht ein.37
+schluss des klinischen Versuchs einen Schlussbericht ein.38
 Art. 22
 
 Meldung unerwünschter Ereignisse bei klinischen Versuchen
@@ -694,24 +710,11 @@ Ausgenommen davon sind Ereignisse, über die laut Prüfplan oder Prüferinformat
 nicht unverzüglich berichtet werden muss. Die Prüferin oder der Prüfer erstattet dem
 Sponsor in der Folge ausführlich und schriftlich Bericht. Die Versuchspersonen sind
 mit einer Codenummer zu benennen.
-
-36
-37
-
-10
-
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-Klinische Versuche
-
-812.214.2
-
 2 Unerwünschte Ereignisse und Laboranomalien, die im Prüfplan für die Unbedenk-
 
 lichkeitsbewertungen als entscheidend bezeichnet werden, sind dem Sponsor innerhalb der im Prüfplan angegebenen Fristen zu melden.
-
 3 Wird der Tod einer Versuchsperson festgestellt, so übermittelt die Prüferin oder
+
 der Prüfer dem Sponsor und der zuständigen Ethikkommission alle zusätzlich geforderten Auskünfte.
 4 Der Sponsor führt ausführlich Buch über alle unerwünschten Ereignisse, die ihm
 
@@ -729,19 +732,33 @@ jeden Fall aber innerhalb von sieben Tagen nach Kenntnisnahme zu melden. Die
 Meldepflicht gegenüber dem Institut obliegt dem Sponsor, diejenige gegenüber der
 Ethikkommission der Prüferin oder dem Prüfer.
 
+38
+
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+11
+
+812.214.2
+
+Heilmittel
+
 2 Alle anderen unerwarteten schwerwiegenden Vorkommnisse, von denen vermutet
 
 wird, dass sie auf unerwünschte Arzneimittelwirkungen zurückzuführen sind, sind
 so rasch wie möglich, in jedem Fall aber innerhalb von 15 Tagen nach Kenntnisnahme zu melden.
-3 Der Sponsor unterrichtet alle Prüferinnen und Prüfer, die Versuche nach einheitlichem Prüfplan, aber an verschiedenen Versuchsorten durchführen, über solche
+3 Der Sponsor unterrichtet alle Prüferinnen und Prüfer, die Versuche nach einheit-
+
+lichem Prüfplan, aber an verschiedenen Versuchsorten durchführen, über solche
 Vorkommnisse.
 4 Während der gesamten Dauer des klinischen Versuchs legen der Sponsor dem
+
 Institut und die Prüferin oder der Prüfer der zuständigen Ethikkommission einmal
 jährlich eine Liste mit allen unerwünschten Arzneimittelwirkungen und Vorkommnissen nach den Absätzen 1 und 2 vor und erstatten ihnen Bericht über die Sicherheit
 der Versuchspersonen.
 5 Schwerwiegende unerwünschte Arzneimittelwirkungen von Radiopharmazeutika
-hat der Sponsor innerhalb der Frist von Absatz 2 zusätzlich dem BAG zu melden.38
 
+hat der Sponsor innerhalb der Frist von Absatz 2 zusätzlich dem BAG zu melden.39
 Art. 24
 
 Meldung schwerwiegender Vorkommnisse mit Medizinprodukten
@@ -752,25 +769,14 @@ auf die Anwendung von Medizinprodukten ausserhalb ihrer Zweckbestimmung oder
 auf versuchsbedingte Eingriffe zurückgeführt werden könnten und die zum Tod oder
 zu einer schwerwiegenden Beeinträchtigung des Gesundheitszustandes von Patientinnen oder Patienten, von Anwenderinnen oder Anwendern oder Dritter geführt
 haben oder hätten führen können, sind dem Institut und der zuständigen Ethikkommission sofort nach Kenntnisnahme zu melden. Die Meldepflicht gegenüber dem
-38
-
-Eingefügt durch Ziff. II 3 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-11
-
-812.214.2
-
-Heilmittel
-
 Institut obliegt dem Sponsor, diejenige gegenüber der Ethikkommission der Prüferin
-oder dem Prüfer.39
+oder dem Prüfer.40
 2 Während der gesamten Dauer des klinischen Versuchs legt der Sponsor dem Insti-
 
 tut und die Prüferin oder der Prüfer den zuständigen Ethikkommissionen einmal
 jährlich eine Liste mit allen Vorkommnissen nach Absatz 1 vor und erstatten ihnen
 Bericht über die Sicherheit der Versuchpersonen.
-Art. 2540
+Art. 2541
 
 Aufbewahrungspflicht
 
@@ -778,6 +784,24 @@ Aufbewahrungspflicht
 
 Verfalldatum der letzten ausgelieferten Charge des Versuchspräparats beziehungsweise des zuletzt hergestellten Medizinprodukts, mindestens aber während zehn
 Jahren nach der Beendigung oder dem Abbruch eines klinischen Versuchs aufbewahren, bei implantierbaren Medizinprodukten während mindestens 15 Jahren.
+
+39
+40
+41
+
+12
+
+Eingefügt durch Ziff. II 3 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+Klinische Versuche
+
+812.214.2
+
 2 Die verantwortliche Prüferin oder der verantwortliche Prüfer muss sämtliche für
 
 die Identifizierung und die Nachbetreuung der Versuchspersonen notwendigen
@@ -791,11 +815,10 @@ Richtlinien über das Bewilligungs- und Meldewesen
 
 und die Dokumentation; es berücksichtigt dabei die entsprechenden international
 harmonisierten Normen.
-
 2 Das Institut, das BAG und das BAFU erlassen für klinische Versuche nach Arti-
 
 kel 16 gemeinsame Richtlinien zur Beurteilung des Risikos für Mensch und Umwelt.
-Art. 26a41
+Art. 26a42
 
 Bearbeiten von Personendaten
 
@@ -812,27 +835,9 @@ b.
 Daten über administrative und strafrechtliche Verfolgungen und Sanktionen,
 die für die Beurteilung von klinischen Versuchen wesentlich sind.
 
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199242 über
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199243 über
 
 den Datenschutz.
-
-39
-40
-41
-42
-
-12
-
-Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-SR 235.1
-
-Klinische Versuche
-
-812.214.2
 
 7. Abschnitt:
 Inspektionen, Verwaltungsmassnahmen und Information der Kantone
@@ -843,13 +848,29 @@ Inspektionen und Verwaltungsmassnahmen
 1 Das
 
 Institut kann jederzeit Inspektionen bei den Sponsoren und Auftragsforschungsinstituten sowie der Versuchsorte, Einrichtungen und Laboratorien vornehmen oder vornehmen lassen sowie sämtliche Dokumentationen und Daten einsehen,
-die den klinischen Versuch betreffen.43 Es informiert die kantonalen Behörden
+die den klinischen Versuch betreffen.44 Es informiert die kantonalen Behörden
 darüber. Diese können an der Inspektion teilnehmen.
+
+42
+43
+44
+
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+SR 235.1
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+13
+
+812.214.2
+
+Heilmittel
+
 2 Das Institut kann den klinischen Versuch unterbrechen, von der Einhaltung von
 
 Auflagen und Bedingungen abhängig machen oder verbieten, wenn:
-
-a.44 es Gründe zur Annahme hat, dass die Anforderungen für die Durchführung
+a.45 es Gründe zur Annahme hat, dass die Anforderungen für die Durchführung
 klinischer Versuche nicht erfüllt sind oder die Dokumentation nach Artikel
 14 geändert wurde, ohne dass dies gemeldet wurde, oder der Versuch nicht
 gemäss der Dokumentation durchgeführt wird;
@@ -882,9 +903,6 @@ Information der Kantone
 Das Institut informiert die betroffenen Kantone über:
 a.
 
-43
-44
-
 die Art des klinischen Versuchs;
 
 b.
@@ -902,15 +920,6 @@ den Versuchsort;
 e.
 
 die verantwortliche Prüferin oder den verantwortlichen Prüfer;
-
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-13
-
-812.214.2
-
-Heilmittel
 
 f.
 
@@ -933,6 +942,17 @@ Organisation
 1 Die Kantone legen die Zusammensetzung der Ethikkommissionen fest und wählen
 
 deren Mitglieder. Sie melden diese dem Institut. Sie können auch eine Ethikkommission eines anderen Kantons als zuständig erklären.
+45
+
+14
+
+Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+Klinische Versuche
+
+812.214.2
+
 2 Sie regeln die Finanzierung der Ethikkommissionen.
 3 Sie sorgen für die Aus- und Weiterbildung der Mitglieder der Ethikkommissionen.
 
@@ -961,19 +981,15 @@ Anforderungen an die Mitglieder
 
 Die Mitglieder der Ethikkommission müssen je nach ihrer Qualifikation gemäss
 Artikel 30 folgende Anforderungen erfüllen:
-
-14
-
-Klinische Versuche
-
 a.
-
-812.214.2
 
 Sie müssen über das Fachwissen und die Kenntnis der örtlichen Voraussetzungen verfügen, die nötig sind, um die Eignung der Prüferinnen und Prüfer,
 die Einrichtungen und die Versuchspläne, die Auswahl der Versuchspersonen und die Massnahmen zum Schutz der Vertraulichkeit beurteilen zu können.
 
-abis.45 Sie müssen im Hinblick auf die Aufgaben der Ethikkommission einen Einführungskurs besuchen und sich diesbezüglich regelmässig weiterbilden.
+abis.46 Sie müssen im Hinblick auf die Aufgaben der Ethikkommission einen Einführungskurs besuchen und sich diesbezüglich regelmässig weiterbilden.
+
+46
+
 b.
 
 Sie müssen von der Prüferin oder dem Prüfer sowie vom Sponsor unabhängig sein.
@@ -982,14 +998,21 @@ c.
 
 Sie treffen ihre Beschlüsse ohne Weisung der Behörden.
 
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+15
+
+812.214.2
 Art. 32
+
+Heilmittel
 
 Beschlussfähigkeit
 
 1 Die Ethikkommission ist beschlussfähig, wenn mindestens fünf ihrer Mitglieder
 
 anwesend sind und die Zusammensetzung im Sinne von Artikel 30 ausgewogen ist.
-
 2 Ein Mitglied der Ethikkommission muss in den Ausstand treten, wenn es selber
 
 oder eine ihm nahe stehende Person persönlich oder in der Sache befangen ist.
@@ -1010,6 +1033,7 @@ Reglement
 1 Jede
 
 Ethikkommission erlässt ein Reglement über ihre Arbeitsweise und Beschlussfassung.
+
 2 Das Reglement ist dem Kanton zu unterbreiten.
 3 Der Kanton veröffentlicht das Reglement zusammen mit einer Liste der Mitglieder
 
@@ -1020,27 +1044,14 @@ Art. 35
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199646 über klinische Versuche mit immunbiologischen Erzeugnissen wird aufgehoben.
-
-45
-46
-
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-[AS 1996 2342]
-
-15
-
-812.214.2
+Die Verordnung vom 26. Juni 199647 über klinische Versuche mit immunbiologischen Erzeugnissen wird aufgehoben.
 Art. 36
-
-Heilmittel
 
 Übergangsrecht
 
 1 Die Kantone melden innerhalb eines Jahres nach Inkrafttreten dieser Verordnung
 
 dem Institut die von ihnen ernannten und die anerkannten Ethikkommissionen.
-
 2 Für klinische Versuche, mit denen vor Inkrafttreten dieser Verordnung begonnen
 
 wurde, gilt bisheriges Recht.
@@ -1050,4 +1061,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+47
+
 16
+
+[AS 1996 2342]
