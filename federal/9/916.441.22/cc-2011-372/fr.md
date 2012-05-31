@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)"
 short: "OSPA"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20110701-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’élimination des sous-produits animaux
 (OESPA)
-du 25 mai 2011 (Etat le 1er juillet 2011)
+du 25 mai 2011 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 1, 10a, 22 et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties
@@ -116,7 +116,7 @@ aux sous-produits animaux qui sont désignés comme déchets spéciaux dans
 la liste des déchets établie en application de l’art. 2 de l’ordonnance du
 22 juin 2005 sur les mouvements de déchets3.
 
-3 L’ordonnance du 25 août 1999 sur l’utilisation confinée4 est applicable en outre:
+3 L’ordonnance du 9 mai 2012 sur l’utilisation confinée4 est applicable en outre:5
 
 a.
 
@@ -141,6 +141,7 @@ Au sens de la présente ordonnance, on entend:
 
 3
 4
+5
 
 2
 
@@ -157,6 +158,7 @@ destinés à être utilisés dans l’alimentation humaine ou qui ont été excl
 
 RS 814.610
 RS 814.912
+Nouvelle teneur selon le ch. 14 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 
 Elimination des sous-produits animaux
 
@@ -284,8 +286,8 @@ Sous-produits animaux de catégorie 1
 
 Sont des sous-produits animaux de catégorie 1:
 
-5
 6
+7
 
 4
 
@@ -298,7 +300,7 @@ b.
 les carcasses entières et parties de carcasses:
 1. d’animaux chez lesquels une encéphalopathie spongiforme transmissible a été constatée,
 2. desquelles le matériel à risque spécifié visé aux art. 179d, al. 1, et 180c,
-al. 1, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)5 n’a pas
+al. 1, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)6 n’a pas
 été retiré,
 
 c.
@@ -307,7 +309,7 @@ le matériel à risque spécifié visé aux art. 179d, al. 1, et 180c, al. 1, OF
 
 d.
 
-les sous-produits animaux d’animaux auxquels des substances ou des préparations visées à l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires6 ont été administrées,
+les sous-produits animaux d’animaux auxquels des substances ou des préparations visées à l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires7 ont été administrées,
 
 e.
 
@@ -367,7 +369,7 @@ sont impropres à la consommation humaine;
 f.
 
 les sous-produits animaux qui contiennent des résidus dans des concentrations supérieures aux valeurs limites fixées par l’ordonnance du 26 juin 1995
-sur les substances étrangères et les composants7, ou qui ne peuvent entrer
+sur les substances étrangères et les composants8, ou qui ne peuvent entrer
 dans la chaîne alimentaire en raison d’un résultat positif au test de détection
 de substances inhibitrices;
 
@@ -384,7 +386,7 @@ Sont des sous-produits animaux de catégorie 3, dans la mesure où ils n’ont p
 attribués aux catégories 1 ou 2:
 a.
 
-7
+8
 
 les carcasses et parties de carcasses provenant d’abattoirs et d’ateliers de
 découpe qui:
@@ -798,8 +800,8 @@ d’animaux de compagnie;
 d.
 
 d’animaux auxquels ont été administrées des substances ou des préparations
-interdites visées à l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires8, ou chez qui ont été constatés des dépassements de valeurs limites fixées dans l’ordonnance du 26 juin 1995 sur les substances
-étrangères et les composants9;
+interdites visées à l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires9, ou chez qui ont été constatés des dépassements de valeurs limites fixées dans l’ordonnance du 26 juin 1995 sur les substances
+étrangères et les composants10;
 
 e.
 
@@ -812,8 +814,8 @@ catégorie 1 pour des activités artistiques ou à des fins de diagnostic, d’e
 et de recherche, de taxidermie ou de fabrication de trophées, à condition qu’il n’y ait
 pas de risque pour la santé humaine ou animale.
 
-8
 9
+10
 
 RS 812.212.27
 RS 817.021.23
@@ -927,8 +929,8 @@ Elimination des résidus de l’incinération et de la fermentation
 L’élimination ou la valorisation des résidus produits par les usines d’incinération et
 par les usines de production de biogaz ou de compostage sont régies par la législation sur la protection de l’environnement et par la législation sur l’agriculture,
 notamment par l’ordonnance du 10 décembre 1990 sur le traitement des déchets
-(OTD)10, par l’ordonnance du 22 juin 2005 sur les mouvements de déchets11, par
-l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques12 et par l’ordonnance du 10 janvier 2001 sur les engrais13.
+(OTD)11, par l’ordonnance du 22 juin 2005 sur les mouvements de déchets12, par
+l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques13 et par l’ordonnance du 10 janvier 2001 sur les engrais14.
 
 Chapitre 4
 Utilisation de sous-produits animaux dans l’alimentation
@@ -946,10 +948,10 @@ même espèce. Cette règle ne s’applique pas aux animaux aquatiques.
 
 d’élevage de la même espèce.
 
-10
 11
 12
 13
+14
 
 RS 814.600
 RS 814.610
@@ -1001,7 +1003,7 @@ c.
 les protéines hydrolysées de non-ruminants et celles obtenues à partir de
 peaux de ruminants;
 
-d.14 les graisses de catégorie 3 après les avoir soumises à un des traitements visés
+d.15 les graisses de catégorie 3 après les avoir soumises à un des traitements visés
 à l’annexe 5, ch. 31.
 
 Section 2
@@ -1018,7 +1020,7 @@ En dérogation à l’art. 27, il est permis d’utiliser des sous-produits de c
 d’animaux aquatiques comme composant dans la fabrication d’aliments pour les
 porcs et la volaille ainsi que les farines de poisson comme composant dans la fabrication d’aliments succédanés du lait en poudre pour les veaux, à condition:
 
-14
+15
 
 14
 
@@ -1300,7 +1302,7 @@ les mois à l’OVF.
 5 Pour le reste, l’exportation des sous-produits animaux est régie par les art. 25 et 32
 
 de l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation
-d’animaux et de produits animaux15.
+d’animaux et de produits animaux16.
 Art. 40
 
 Prise en charge des coûts d’élimination
@@ -1313,7 +1315,7 @@ d’élimination mis à sa charge.
 
 l’intérêt général ou qu’il en résulterait des charges administratives disproportionnées.
 
-15
+16
 
 18
 
@@ -1433,7 +1435,7 @@ autorisés ou enregistrés périodiquement, en fonction du type et de l’ampleu
 activité.
 2 Le contrôle de la production et de la mise sur le marché des aliments pour animaux
 
-est régi, en outre, par l’ordonnance du 26 mai 1999 sur les aliments pour animaux16.
+est régi, en outre, par l’ordonnance du 26 mai 1999 sur les aliments pour animaux17.
 
 Chapitre 8
 
@@ -1445,7 +1447,7 @@ Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées à l’annexe 8.
 
-16
+17
 
 20
 
@@ -1529,10 +1531,10 @@ sous-produits animaux ou qui dépouillent des animaux ou retirent le matériel
 Etablissements qui stockent ou transportent des produits dérivés qui:
 a. seront éliminés par incinération;
 b. seront utilisés comme aliments pour animaux, à l’exception des établissements qui sont enregistrés ou autorisés en application des art. 20 et
-20a de l’ordonnance du 26 mai 1999 sur les aliments pour animaux17;
+20a de l’ordonnance du 26 mai 1999 sur les aliments pour animaux18;
 c. seront destinés à la fabrication d’engrais organiques ou d’amendements.
 
-17
+18
 
 22
 
@@ -1772,8 +1774,8 @@ Les sous-produits animaux doivent être entreposés dans des récipients fermés
 222
 
 Les usines ou installations doivent être construites, équipées et exploitées de
-façon à ce qu’il n’y ait pas de propagation d’agents pathogènes; pour le reste, les art. 38 à 42 de l’OTD18 et l’ordonnance du 16 décembre 1985 sur la
-protection de l’air19 sont applicables.
+façon à ce qu’il n’y ait pas de propagation d’agents pathogènes; pour le reste, les art. 38 à 42 de l’OTD19 et l’ordonnance du 16 décembre 1985 sur la
+protection de l’air20 sont applicables.
 
 223
 
@@ -1791,8 +1793,8 @@ Le montage et le fonctionnement corrects des appareils de surveillance
 automatiques doivent être contrôlés, et un test de surveillance doit être effectué tous les ans. Le calibrage doit être effectué au moins tous les trois ans
 selon les méthodes de référence à l’aide de mesures parallèles.
 
-18
 19
+20
 
 26
 
@@ -1812,7 +1814,7 @@ de production de biogaz et de compostage
 
 Les exigences visées aux art. 43 à 45 de l’OTD et à l’annexe 2.6 de
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques20 doivent être satisfaites.
+chimiques21 doivent être satisfaites.
 
 232
 
@@ -1866,7 +1868,7 @@ d’accès à l’usine ou à l’installation et la voie utilisée pour quitter
 l’installation. Les distances doivent être fixées de manière à ce qu’aucun risque inacceptable de propagation d’une maladie transmissible à l’homme ou
 aux animaux n’émane de l’usine ou de l’installation.
 
-20
+21
 
 RS 814.81
 
@@ -2366,7 +2368,7 @@ obtenus à partir de produits dérivés.
 
 Aliments pour animaux de compagnie et articles à mâcher en confectionnement fini, prêts à l’emploi, dans des récipients ou emballages étiquetés
 conformément à l’art. 22 de l’ordonnance du 26 mai 1999 sur les aliments
-pour animaux21.
+pour animaux22.
 
 3
 
@@ -2386,7 +2388,7 @@ a. de gibier ongulé ou à plumes qui ont été soumis à un traitement taxiderm
 b. d’autres espèces que le gibier ongulé ou à plumes provenant de régions
 qui ne sont soumises à aucune restriction pour des raisons sanitaires.
 
-522
+523
 
 Laine qui a subi un lavage en usine.
 
@@ -2396,8 +2398,8 @@ Plumes, parties de plumes et duvets qui ont subi un lavage en usine ou un
 traitement thermique pendant au moins 30 minutes à la vapeur chaude à une
 température de 100 °C.
 
-21
 22
+23
 
 36
 
@@ -2424,7 +2426,7 @@ S 2, S 3), ni dans les périmètres de protection des eaux souterraines. En cas
 d’enfouissement de grandes quantités de cadavres d’animaux, le site
 d’enfouissement ne doit pas se situer dans les secteurs particulièrement
 menacés visés à l’art. 29, al. 1, de l’ordonnance du 28 octobre 1998 sur la
-protection des eaux23.
+protection des eaux24.
 
 12
 
@@ -2457,7 +2459,7 @@ animale.
 Les cimetières pour animaux doivent être clôturés ou séparés d’une autre
 manière des alentours.
 
-23
+24
 
 RS 814.201
 
@@ -2472,17 +2474,17 @@ Annexe 8
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux24
+L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux25
 est abrogée.
 II
 Les ordonnances suivantes sont modifiées comme il suit:
-... 25
+... 26
 
-24
 25
+26
 
 38
 
 [RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711 ch. II 2,
 2008 1189]
-Les modifications peuvent être consultées au RO 2011 2699.
+Les mod. peuvent être consultées au RO 2011 2699.

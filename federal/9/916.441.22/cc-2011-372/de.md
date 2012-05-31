@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Verordnung vom 25. Mai 2011 über tierische Nebenprodukte (VTNP)"
 short: "VTNP"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20110701-de-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20120601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Entsorgung von tierischen Nebenprodukten
 (VTNP)
-vom 25. Mai 2011 (Stand am 1. Juli 2011)
+vom 25. Mai 2011 (Stand am 1. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 1, 10a, 22 und 53 Absatz 1
@@ -113,7 +113,7 @@ wurde, als Sonderabfälle bezeichnet sind.
 
 3 Für folgende tierische Nebenprodukte gilt zusätzlich die Einschliessungsverord-
 
-nung vom 25. August 19994:
+nung vom 9. Mai 20124:5
 a.
 
 Nebenprodukte, die gentechnisch veränderte oder pathogene Organismen
@@ -136,6 +136,7 @@ Die folgenden Ausdrücke bedeuten:
 
 3
 4
+5
 
 2
 
@@ -147,16 +148,18 @@ b.
 
 tierische Nebenprodukte: Tierkörper und Schlachttierkörper sowie Teile von
 beiden, Erzeugnisse tierischen Ursprungs, Speisereste, Eizellen, Embryonen
-und Samen, die nicht verzehrt werden dürfen oder aus der Lebensmittelkette
-ausgeschlossen worden sind;
 
 SR 814.610
 SR 814.912
+Fassung gemäss Anhang 5 Ziff. 14 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
 
 Entsorgung von tierischen Nebenprodukten
 
 916.441.22
 
+und Samen, die nicht verzehrt werden dürfen oder aus der Lebensmittelkette
+ausgeschlossen worden sind;
 c.
 
 Entsorgung: Sammeln, Lagern, Befördern, Verarbeiten, Verwerten, Verbrennen und Vergraben von tierischen Nebenprodukten;
@@ -228,16 +231,16 @@ q.
 
 Imkereiprodukte: Honig, Bienenwachs, Gelée royale, Propolis und Pollen;
 
-r.
-
-Sammelstelle: Stelle zum Zwischenlagern von tierischen Nebenprodukten
-vor deren Weiterverarbeitung;
-
 3
 
 916.441.22
 
 Landwirtschaft
+
+r.
+
+Sammelstelle: Stelle zum Zwischenlagern von tierischen Nebenprodukten
+vor deren Weiterverarbeitung;
 
 s.
 
@@ -267,8 +270,8 @@ Tierische Nebenprodukte der Kategorie 1
 
 Tierische Nebenprodukte der Kategorie 1 sind:
 
-5
 6
+7
 
 4
 
@@ -283,7 +286,7 @@ Schlachttierkörper oder Teile davon:
 festgestellt worden ist,
 2. von denen das spezifizierte Risikomaterial nach den Artikeln 179d
 Absatz 1 und 180c Absatz 1 der Tierseuchenverordnung vom 27. Juni
-19955 (TSV) nicht entfernt worden ist;
+19956 (TSV) nicht entfernt worden ist;
 
 c.
 
@@ -293,7 +296,7 @@ Absatz 1 TSV;
 d.
 
 tierische Nebenprodukte von Tieren, denen Stoffe oder Zubereitungen nach
-Anhang 4 der Tierarzneimittelverordnung vom 18. August 20046 verabreicht
+Anhang 4 der Tierarzneimittelverordnung vom 18. August 20047 verabreicht
 worden sind;
 
 e.
@@ -352,7 +355,7 @@ genusstauglich sind;
 f.
 
 tierische Nebenprodukte mit Rückständen in Konzentrationen, welche die
-Grenzwerte nach der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19957
+Grenzwerte nach der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19958
 überschreiten, oder die aufgrund eines positiven Hemmstofftests aus der
 Lebensmittelkette ausgeschlossen werden;
 
@@ -368,7 +371,7 @@ Tierische Nebenprodukte der Kategorie 3
 Tierische Nebenprodukte der Kategorie 3 sind, sofern sie nicht zur Kategorie 1 oder
 2 gehören:
 
-7
+8
 
 a.
 
@@ -767,8 +770,8 @@ Heimtieren;
 
 d.
 
-Tieren, denen Stoffe oder Zubereitungen nach Anhang 4 der Tierarzneimittelverordnung vom 18. August 20048 verabreicht oder bei denen Grenzwertüberschreitungen nach der Fremd- und Inhaltsstoffverordnung vom 26. Juni
-19959 festgestellt worden sind;
+Tieren, denen Stoffe oder Zubereitungen nach Anhang 4 der Tierarzneimittelverordnung vom 18. August 20049 verabreicht oder bei denen Grenzwertüberschreitungen nach der Fremd- und Inhaltsstoffverordnung vom 26. Juni
+199510 festgestellt worden sind;
 
 e.
 
@@ -818,8 +821,8 @@ Entsorgen von tierischen Nebenprodukten der Kategorie 3
 
 1 Tierische Nebenprodukte der Kategorie 3 sind zu entsorgen:
 
-8
 9
+10
 
 SR 812.212.27
 SR 817.021.23
@@ -886,14 +889,14 @@ Entsorgung von Verbrennungs- und Fermentationsrückständen
 
 Die Entsorgung oder Verwertung von Rückständen aus Verbrennungs-, Biogas- und
 Kompostierungsanlagen richtet sich nach der Umweltschutz- und der Landwirtschaftsgesetzgebung, insbesondere nach der Technischen Verordnung vom
-10. Dezember 199010 über Abfälle (TVA), der Verordnung vom 22. Juni 200511
+10. Dezember 199011 über Abfälle (TVA), der Verordnung vom 22. Juni 200512
 über den Verkehr mit Abfällen, der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200512 und der Dünger-Verordnung vom 10. Januar 200113.
+18. Mai 200513 und der Dünger-Verordnung vom 10. Januar 200114.
 
-10
 11
 12
 13
+14
 
 12
 
@@ -959,7 +962,7 @@ c.
 hydrolisiertes Eiweiss von Nichtwiederkäuern und aus Häuten und Fellen
 von Wiederkäuern;
 
-d.14 Fette der Kategorie 3 nach einer Verarbeitung gemäss Anhang 5 Ziffer 31.
+d.15 Fette der Kategorie 3 nach einer Verarbeitung gemäss Anhang 5 Ziffer 31.
 
 2. Abschnitt: Fütterung von Nutztieren
 Art. 29
@@ -972,7 +975,7 @@ Bestandteil von pulverförmigen Milchaustauschfuttermitteln für Kälber verwend
 werden, wenn:
 a.
 
-14
+15
 
 sie nach Anhang 5 drucksterilisiert oder nach einem anderen Verfahren verarbeitet werden, das die Einhaltung der mikrobiologischen Normen nach
 
@@ -1227,7 +1230,7 @@ pro Jahr, so ist keine Übernahmegarantie erforderlich.
 gemeldet werden.
 5 Im Übrigen richtet sich die Ausfuhr von tierischen Nebenprodukten nach den
 
-Artikeln 25 und 32 der Verordnung vom 18. April 200715 über die Ein-, Durch- und
+Artikeln 25 und 32 der Verordnung vom 18. April 200716 über die Ein-, Durch- und
 Ausfuhr von Tieren und Tierprodukten.
 Art. 40
 
@@ -1241,7 +1244,7 @@ Entsorgung.
 für die er die Entsorgung übernommen hat, anteilsmässig die bei ihm anfallenden
 Entsorgungskosten.
 
-15
+16
 
 SR 916.443.10
 
@@ -1365,7 +1368,7 @@ Tätigkeit.
 
 2 Die Kontrolle über die Herstellung und das Inverkehrbringen von Futtermitteln
 
-richtet sich zusätzlich nach der Futtermittel-Verordnung vom 26. Mai 199916.
+richtet sich zusätzlich nach der Futtermittel-Verordnung vom 26. Mai 199917.
 
 8. Kapitel: Schlussbestimmungen
 Art. 47
@@ -1374,7 +1377,7 @@ Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 8 geregelt.
 
-16
+17
 
 SR 916.307
 
@@ -1452,10 +1455,10 @@ Betriebe, die Folgeprodukte lagern oder transportieren, die:
 a. durch Verbrennung entsorgt werden;
 b. als Futtermittel verwendet werden, ausgenommen Betriebe, die nach
 den Artikeln 20 und 20a der Futtermittel-Verordnung vom 26. Mai
-199917 registriert oder zugelassen sind;
+199918 registriert oder zugelassen sind;
 c. zur Herstellung von organischen Düngern und Bodenverbesserungsmitteln bestimmt sind.
 
-17
+18
 
 SR 916.307
 
@@ -1685,8 +1688,8 @@ Tierische Nebenprodukte sind vor der Verbrennung in geschlossenen Behältern zu 
 222
 
 Die Anlagen müssen baulich, technisch und betrieblich so angelegt sein,
-dass daraus keine Krankheitserreger verbreitet werden; im Übrigen gelten die Artikel 38–42 TVA18 und die Luftreinhalte-Verordnung vom
-16. Dezember 198519.
+dass daraus keine Krankheitserreger verbreitet werden; im Übrigen gelten die Artikel 38–42 TVA19 und die Luftreinhalte-Verordnung vom
+16. Dezember 198520.
 
 223
 
@@ -1702,8 +1705,8 @@ Zeit, müssen ständig erhoben und aufgezeichnet werden.
 Der ordnungsgemässe Einbau und das Funktionieren automatischer Überwachungsgeräte müssen kontrolliert werden, und jedes Jahr ist ein Überwachungstest durchzuführen. Die Kalibrierung muss mindestens alle drei Jahre
 anhand von parallelen Messungen nach den Referenzmethoden erfolgen.
 
-18
 19
+20
 
 SR 814.600
 SR 814.318.142.1
@@ -1722,7 +1725,7 @@ Anforderungen an Biogas- und Kompostierungsanlagen
 
 Die Anforderungen nach den Artikeln 43–45 TVA und diejenigen nach
 Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai
-200520 müssen eingehalten werden.
+200521 müssen eingehalten werden.
 
 232
 
@@ -1770,7 +1773,7 @@ Die Zu- und Abfahrtswege zur Anlage sind in die baulichen und betrieblichen Mass
 Die Abstände sind so festzulegen, dass von der Anlage kein unannehmbares
 Risiko hinsichtlich der Übertragung einer auf Mensch oder Tier übertragbaren Krankheit ausgeht.
 
-20
+21
 
 26
 
@@ -2257,7 +2260,7 @@ und andere Treibstoffe aus Folgeprodukten;
 2
 
 endkonfektioniertes Heimtierfutter und Kauartikel in gebrauchsfertigen und
-nach Artikel 22 der Futtermittel-Verordnung vom 26. Mai 199921 gekennzeichneten Gebinden oder Verpackungen;
+nach Artikel 22 der Futtermittel-Verordnung vom 26. Mai 199922 gekennzeichneten Gebinden oder Verpackungen;
 
 3
 
@@ -2289,7 +2292,7 @@ Federn, Federnteile und Daunen, die industriell gewaschen oder mindestens
 30 Minuten lang mit heissem Dampf bei einer Temperatur von 100 °C
 behandelt wurden.
 
-21
+22
 
 SR 916.307
 
@@ -2311,7 +2314,7 @@ Standort
 11
 
 Plätze zum Vergraben von Tierkörpern dürfen nicht in Grundwasserschutzzonen (Zonen S 1, S 2, S 3) und in Grundwasserschutzarealen liegen. Werden grosse Mengen von Tierkörpern vergraben, so darf der Platz nicht in den
-besonders gefährdeten Bereichen nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 199822 liegen.
+besonders gefährdeten Bereichen nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 199823 liegen.
 
 12
 
@@ -2342,7 +2345,7 @@ ein Risiko für die Gesundheit von Menschen und Tieren darstellt.
 Tierfriedhöfe müssen eingezäunt oder sonst in geeigneter Weise von der
 Umgebung abgegrenzt sein.
 
-22
+23
 
 36
 
@@ -2356,13 +2359,13 @@ Anhang 8
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 23. Juni 200423 über die Entsorgung von tierischen Nebenprodukten wird aufgehoben.
+Die Verordnung vom 23. Juni 200424 über die Entsorgung von tierischen Nebenprodukten wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…24
+…25
 
-23
 24
+25
 
 [AS 2004 3079, 2005 4199 Anhang 3 Ziff. II 9, 2006 5217 Anhang Ziff. 6, 2007 2711
 Ziff. II 2, 2008 1189]
