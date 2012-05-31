@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20120101-fr-pdf-a.pdf"
+version: "2012-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20120601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats partenaires de libre-échange
 (excepté les Etats membres de l’UE et de l’AELE)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 1er janvier 2012)
+du 27 juin 1995 (Etat le 1er juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -40,8 +40,7 @@ bande de Gaza (PS), de Macédoine (MK), du Mexique (MX), de Croatie
 du Liban (LB), de la République de Corée (KR), des Etats de la SACU8,
 d’Egypte (EG), du Canada (CA), du Japon (JP), des Etats membres9 du
 Conseil de coopération des Etats arabes du Golfe (CCG), de Colombie (CO),
-d’Albanie (AL), de Serbie (RS), du Pérou (PE) et d’Ukraine (UA), les taux
-des droits de douane figurant dans cette annexe sont applicables;
+
 RO 1995 2695
 1
 Nouvelle teneur selon l’art. 8 de l’O du 18 juin 2008 sur le libre-échange 1, en vigueur
@@ -53,7 +52,8 @@ RS 631.0
 4
 RS 632.10
 5
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3483).
 6
 Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2669), depuis le 1er oct. 2010 pour la Serbie (RO 2010 4095) et depuis le
@@ -61,7 +61,8 @@ Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1e
 d’entrée en vigueur sera fixée ultérieurement (RO 2011 2539).
 7
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er juillet 2011
-(RO 2011 2455). Pour l’Ukraine (art. 1, let. a), la date d’entrée en vigueur sera fixée ultérieurement. (ch. III al. 2 de ladite modification).
+(RO 2011 2455). Selon l’O du 9 mai 2012, l’entrée en vigueur pour l’Ukraine est fixée au
+1er juin 2012 (RO 2012 2749).
 8
 Union douanière d’Afrique australe: Afrique du Sud, Botswana, Lesotho, Namibie,
 Swaziland.
@@ -74,6 +75,8 @@ Arabie saoudite, Bahreïn, Emirats arabes unis, Koweït, Oman, Qatar.
 
 Régime tarifaire AELE
 
+d’Albanie (AL), de Serbie (RS), du Pérou (PE) et d’Ukraine (UA), les taux
+des droits de douane figurant dans cette annexe sont applicables;
 b. 10 pour les marchandises mentionnées à l’annexe 3 provenant de Colombie
 (CO) et du Pérou (PE), les taux additionnels figurant dans cette annexe sont
 applicables;
@@ -585,7 +588,6 @@ applicable
 92 20
 0104. 10 10
 10 20
-20 10
 77
 
 9
@@ -626,12 +628,11 @@ KR, SACU
 CL, KR, SACU, CO, PE
 5.— CL, KR, SACU, JP, GCC, CO, PE
 CL, KR, SACU, JP, CO, PE
-3.— KR, LB, SACU, JP, GCC, CO, PE
 
-Nouvelle teneur selon le ch. II de l’O du 10 juin 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 2455). Pour l’Ukraine (ch. III al. 2 de ladite modification et
-pour les Etats membres du CCG (RO 2011 2539), la date d’entrée en vigueur sera fixée ultérieurement. Mise à jour selon l’annexe 3 ch. 9 à l’O du
-22 juin 2011 modifiant le tarif des douanes annexé à la loi sur le tarif des douanes et adaptant des actes législatifs suite à cette modification (RO 2011 3331) et
-le ch. I al. 3 de l’O du 26 oct. 2011 (Céréales fourragères), en vigueur depuis le 1er janv. 2012 (RO 2011 5249).
+Nouvelle teneur selon le ch. II de l’O du 10 juin 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 2455). Selon l’O du 9 mai 2012, l’entrée en vigueur pour
+l’Ukraine est fixée au 1er juin 2012 (RO 2012 2749). Pour les Etats membres du CCG (RO 2011 2539), la date d’entrée en vigueur sera fixée ultérieurement.
+Mise à jour selon l’annexe 3 ch. 9 à l’O du 22 juin 2011 modifiant le tarif des douanes annexé à la loi sur le tarif des douanes et adaptant des actes législatifs
+suite à cette mod. (RO 2011 3331) et le ch. I al. 3 de l’O du 26 oct. 2011 (Céréales fourragères), en vigueur depuis le 1er janv. 2012 (RO 2011 5249).
 
 632.319
 
@@ -642,27 +643,13 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+20 10
 20 20
 0105. 11 00
 12 00/15 00
 99 00
 0106. 11 00
 12 00
-
-40.—
-exempt
-exempt
-exempt
-exempt
-exempt
-
-KR, LB, SACU, JP
-SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE
-SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE
-KR, SACU, JP, GCC, CO, PE
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE
-TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE
-
 13 00
 14 00
 19 00
@@ -675,6 +662,12 @@ TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE
 10 91
 20 11
 
+40.—
+exempt
+exempt
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -685,6 +678,28 @@ exempt
 exempt
 85.—
 
+20 91
+30 11
+30 91
+0202. 10 11
+10 91
+20 11
+
+10
+
+85.—
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+3.— KR, LB, SACU, JP, GCC, CO, PE
+KR, LB, SACU, JP
+SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE
+SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE
+KR, SACU, JP, GCC, CO, PE
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE
+TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE
 MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE
@@ -707,23 +722,6 @@ CL, KR, SACU, JP, CO, UA, PE
 9.— CL, KR, SACU, JP, CO, UA, PE
 9.— CL, KR, JP, CO, UA, PE
 38.— SACU
-9.— CL, KR, JP, CO, UA, PE
-
-20 91
-30 11
-30 91
-0202. 10 11
-10 91
-20 11
-20 91
-
-10
-
-85.—
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
 
 baleines, dauphins et marsouins (mammifères de
 l’ordre des cétacés); lamantins et dugongs (mammifères
@@ -738,6 +736,7 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+20 91
 30 11
 30 91
 0203. 11 10
@@ -780,10 +779,10 @@ exempt
 15.—
 20.—
 15.—
-20.—
 
 Taux normal moins
 
+9.— CL, KR, JP, CO, UA, PE
 56.— SACU
 9.— CL, KR, JP, CO, PE
 38.— SACU
@@ -814,7 +813,6 @@ SACU
 CL, KR, JP, CO, PE
 SACU
 10.— MK
-CL, KR, LB, JP, CO, UA, PE
 
 Contingents tarifaires; dispositions particulières
 
@@ -835,6 +833,7 @@ applicable
 0206. 10 11
 10 21
 
+20.—
 15.—
 20.—
 15.—
@@ -857,7 +856,6 @@ applicable
 41 10
 41 91
 49 10
-49 91
 
 12
 
@@ -869,10 +867,10 @@ exempt
 exempt
 38.—
 exempt
-38.—
 
 Taux normal moins
 
+CL, KR, LB, JP, CO, UA, PE
 SACU
 10.— MK
 CL, KR, JP, CO, UA, PE
@@ -904,7 +902,6 @@ CL, KR, SACU, CO, PE
 CL, KR, SACU, JP, CO, PE
 CL, KR, SACU, CO, PE
 CL, KR, SACU, CO, PE
-CL, KR, SACU, CO, PE
 
 Contingents tarifaires; dispositions particulières
 
@@ -917,9 +914,13 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+49 91
 80 10
 90 10
 0207. 11 10
+
+38.—
+
 12 10
 14 81
 14 91
@@ -933,7 +934,6 @@ applicable
 43 00
 45 10
 45 91
-51 10
 
 13
 
@@ -945,6 +945,7 @@ Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+CL, KR, SACU, CO, PE
 9.— CL, KR, LB, SACU, JP, CO, PE
 10.— CL, KR, SACU, JP, CO, PE
 6.— JO, CL, KR, LB, EG, CO, UA, PE
@@ -976,7 +977,6 @@ TR
 15.— TR
 15.— KR, JP
 30.— CL, SACU, CO, PE
-6.— CL, KR, SACU, JP, CO, UA, PE
 
 foies
 foies
@@ -995,6 +995,7 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+51 10
 52 10
 53 00
 55 10
@@ -1040,6 +1041,7 @@ Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+6.— CL, KR, SACU, JP, CO, UA, PE
 15.— CL, KR, SACU, CO, UA, PE
 22.50 TR, CL
 KR, SACU, JP, CO, PE
