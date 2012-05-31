@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "725.01"
 title: "LOI sur les routes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/132706/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/132739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23631"
 format: "pdf"
 ---
 
-Adopté le 10.12.1991, entrée en vigueur le 01.04.1992 - Etat au 01.01.2009 (en vigueur)
+Adopté le 10.12.1991, entrée en vigueur le 01.04.1992 - Etat au 01.06.2012 (en vigueur)
 
 LOI
 sur les routes
@@ -34,9 +34,7 @@ Champ d'application
 La présente loi régit tout ce qui a trait à la construction, à l'entretien ou à l'utilisation des routes ouvertes au public et qui
 font partie du domaine public, cantonal ou communal.
 2
-
 Sont également soumis à la présente loi les servitudes de passage public et les sentiers publics.
-
 Art. 2
 Définition
 1
@@ -45,7 +43,6 @@ les talus, les murs qui ne font pas partie de la propriété privée, les ouvrag
 domaine public, les aires de repos, de ravitaillement ou de stationnement, les baies d'arrêts des transports publics, ainsi que
 toutes les installations accessoires nécessaires à son entretien ou son exploitation.
 2
-
 Les ouvrages nécessaires tels que les ponts ou tunnels font également partie de la route, ainsi que les espaces libres
 supérieurs ou inférieurs à la chaussée.
 Art. 3
@@ -53,23 +50,16 @@ Compétences 2, 3, 6
 1
 Le Conseil d'Etat exerce la haute surveillance du réseau routier, sous réserve des compétences fédérales.
 2
-
 La Confédération administre le réseau des routes nationales.
-
 2bis
-
 Le Conseil d'Etat est compétent pour conclure avec la Confédération des accords sur les prestations relatifs à l’exécution
 de l’entretien courant des routes nationales et des travaux d’entretien ne faisant pas l’objet d’un projet. Il peut conclure des
 conventions de collaboration avec d'autres cantons pour l’exécution en commun de cette tâche.
 2ter
-3
-
 Le Département des infrastructures (ci-après : le département) administre le réseau des routes cantonales.
-
+3
 Le Service des routes procède à l'examen préalable des projets de routes communales.
-
 4
-
 La municipalité administre les routes communales et les tronçons de routes cantonales en traversée de localité délimités
 par le département, après consultation des communes, sous réserve des mesures que peut prendre le département pour
 assurer la sécurité et la fluidité du trafic.
@@ -78,48 +68,58 @@ Arrondissements de voyers 5
 1
 Le canton est divisé en arrondissements, placés sous la responsabilité de voyers.
 2
-
 Le Conseil d'Etat définit, par voie réglementaire, le nombre des arrondissements.
-
 Art. 4
+1
+
+Les routes nationales sont définies par la législation fédérale A.
+
+Art. 5
+1
 
 Classification des routes
 a) Routes nationales
-1
-Les routes nationales sont définies par la législation fédérale A.
-b) Routes cantonales
-Art. 5
-1
-Les routes cantonales se subdivisent en:
-a. routes principales de 1re classe, avec accès latéral limité;
-b. routes principales de 2e classe, qui comprennent les autres routes principales;
-c. routes secondaires à fort trafic;
-d. autres routes secondaires;
-e. routes de berges, situées sur le domaine public cantonal construites sur des berges de cours d'eau ou de canaux
-et destinées en priorité à l'entretien de ceux-ci;
-f. passages publics en faveur du canton.
+b) Routes cantonales 8
+
+Les routes cantonales se subdivisent en trois catégories :
+a. les routes du réseau de base (B), qui ont notamment pour fonctions de relier les centres cantonaux et régionaux entre
+eux dans le canton et hors du canton, de desservir les pôles économiques du canton et les centres touristiques ainsi
+que d'assurer l'accessibilité aux jonctions autoroutières et au réseau des routes nationales. L'accès latéral à ces routes
+est limité ;
+b. les routes du réseau complémentaire (C), qui ont notamment pour buts d'assurer l'accessibilité locale dans les zones
+fortement urbanisées, d'offrir un complément de maillage routier accessible au trafic des poids lourds pour desservir
+les pôles économiques secondaires, de favoriser la reprise du trafic depuis les voiries communales et cantonales
+d'intérêt local ainsi que de délester le réseau de base lorsque celui-ci est saturé ;
 
 725.01
 
 L. routes
 
+c. les routes du réseau d'intérêt local (IL), qui servent notamment à assurer les liaisons entre localités dans les zones à
+faible densité de population.
 2
-
-La classification des routes cantonales fait l'objet d'un règlement du Conseil d'Etat A; lorsqu'une modification de cette
-classification est envisagée, les communes territoriales sont consultées au préalable.
-c) Routes communales 4
+La hiérarchie des routes cantonales fait l'objet d'un règlement A. Lorsqu'une modification de cette hiérarchie est envisagée,
+les communes territoriales sont consultées au préalable.
+3
+Font également partie du domaine public cantonal :
+a. les routes de berges construites sur des berges de cours d'eau ou de canaux et destinées en priorité à l'entretien de
+ceux-ci ;
+b. les passages publics en faveur du canton.
 Art. 6
+
+c) Routes communales 4
+
 1
+
 Les routes communales se subdivisent en:
-a. routes de 1re classe, qui comprennent les routes d'intérêt régional, au besoin avec accès latéral limité, et les
-voies de débord le long des routes cantonales de 1re classe;
+a. routes de 1re classe, qui comprennent les routes d'intérêt régional, au besoin avec accès latéral limité, et les voies de
+débord le long des routes cantonales de 1re classe;
 b. routes de 2e classe, qui comprennent les routes et chemins vicinaux servant de moyen de communication entre
 plusieurs communes ou agglomérations d'une même commune, ainsi que les rues, ruelles et places publiques;
-c. routes de 3e classe, qui comprennent les autres voies de circulation, notamment les chemins forestiers et
-ruraux, les autres routes de berge, les passages et les sentiers situés sur le domaine public communal ou qui font
-l'objet d'une servitude de passage public en faveur de la commune.
+c. routes de 3e classe, qui comprennent les autres voies de circulation, notamment les chemins forestiers et ruraux, les
+autres routes de berge, les passages et les sentiers situés sur le domaine public communal ou qui font l'objet d'une
+servitude de passage public en faveur de la commune.
 2
-
 La classification des routes communales, établie par les autorités communales, est soumise à l'approbation du chef de
 département concerné.
 Art. 7
@@ -138,11 +138,9 @@ Planification
 Les études de base formant le plan sectoriel du réseau routier ont pour but d'assurer la planification des voies publiques à
 construire ou à modifier pour desservir les besoins de la population et de l'économie, compte tenu des liaisons existantes.
 2
-
 Elles fixent les tracés de routes en fonction des impératifs de sécurité et de fluidité du trafic ainsi que des objectifs de
 l'aménagement du territoire et de la protection de l'environnement.
 3
-
 Les éléments déterminés par des études de base sont adjoints au plan directeur d'aménagement du territoire sous forme de
 fiches de coordination tenues à jour.
 Art. 9
@@ -152,19 +150,15 @@ Il peut être établi, pour les routes ou fractions de routes existantes ou à c
 constructions. Ces plans peuvent comporter un gabarit d'espace libre, ainsi qu'une limite secondaire pour les constructions
 souterraines et les dépendances de peu d'importance.
 2
-
 Une zone réservée peut être adoptée par le département d'office ou à la requête d'une commune concernée.
-
 3
-
-Les dispositions du titre V de la loi sur l'aménagement du territoire et les constructions (ci-après: LATC A) sont au surplus
-applicables.
+Les articles 11 à 15 (planification cantonale), respectivement 34 à 45 (planification communale) de la loi sur
+l'aménagement du territoire et les constructions (ci-après : LATC) sont au surplus applicables.
 Art. 10
 Concordance des réseaux 1, 2
 1
 L'Etat et les communes s'assurent de la concordance des réseaux routiers qui sont de leur compétence.
 2
-
 L'Etat renseigne la municipalité sur les projets cantonaux et lui fait part de ses observations sur les projets communaux
 dans le cadre de l'examen préalable du Service des routes et des autoroutes.
 Art. 11
@@ -183,40 +177,33 @@ Procédure 1, 2, 3, 6
 Les projets de construction sont mis à l'enquête publique durant trente jours dans la ou les communes territoriales
 intéressées.
 2
-
 Les projets de réaménagement de peu d'importance réalisés dans le gabarit existant sont mis à l'enquête durant 30 jours.
 Ils font l'objet d'un permis de construire.
-3
-
-Pour les plans communaux, l'autorité d'adoption est le conseil général ou communal. Les articles 57 à 62 LATC Asont
-applicables par analogie.
-4
-
-Pour les plans cantonaux, l'autorité d'adoption est le département. Les articles 73 et 74 LATC sont applicables par
-analogie.
 
 Routes et voies de communications en général
 
 725.01
 
+3
+
+Pour les plans communaux, l'autorité d'adoption est le conseil général ou communal. Les articles 34 et 38 à 45 LATC sont
+applicables par analogie.
+4
+Pour les plans cantonaux, l'autorité d'adoption est le département. Les articles 12 à 15 LATC sont applicables par
+analogie.
 Art. 14
 Acquisition de terrains
 1
 Les terrains nécessaires à l'ouvrage peuvent être acquis de gré à gré, par remaniement parcellaire ou par expropriation.
 2
-
 Les expropriations nécessaires à la réalisation de l'ouvrage font l'objet d'une procédure distincte. La loi sur l'expropriation
-est applicable.
-
-A
-
+Aest applicable.
 Art. 15
 Remaniements parcellaires
 1
 Lors de tout remaniement parcellaire, l'Etat et les communes examinent la possibilité d'exécuter simultanément les
 améliorations prévues au réseau routier.
 2
-
 Lors de la préparation de projets routiers portant sur une certaine étendue, l'Etat et les communes examinent si leur
 exécution rend nécessaire un remaniement parcellaire.
 Art. 16
@@ -229,7 +216,6 @@ Changement d'affectation
 1
 La procédure, en matière de désaffectation d'une route, est régie par les articles 10 à 13, appliqués par analogie.
 2
-
 La surface désaffectée entre dans le domaine privé de l'Etat ou de la commune territoriale, selon qu'il s'agit d'une route
 cantonale ou communale.
 Art. 18
@@ -238,20 +224,16 @@ Déclassement
 Lorsque, à la suite d'une correction de route cantonale, un tronçon de l'ancien tracé demeure nécessaire aux besoins
 locaux, la route est maintenue; elle devient communale et l'entretien en incombe à la commune territoriale.
 2
-
 Le déclassement est mis à l'enquête simultanément au projet d'exécution de la correction.
-
 Art. 19
 Délimitation
 1
 Lors de toute modification routière, la limite exacte de la route et de ses annexes est définie avec précision à l'occasion de
 l'abornement.
 2
-
 Les surfaces inutilisables pour les propriétaires privés sont en règle générale acquises par la collectivité. Le cas échéant,
 une convention peut prévoir que des talus ou des murs peu élevés restent dans la propriété privée.
 3
-
 Le plan cadastral reçoit les indications appropriées concernant le domaine public cantonal ou communal.
 
 Chapitre III
@@ -269,11 +251,9 @@ Eclairage
 1
 L'éclairage est à la charge des communes.
 2
-
 A titre exceptionnel, l'Etat peut prendre à sa charge tout ou partie de l'éclairage de tronçons de routes cantonales,
 notamment dans les tunnels et aux jonctions de routes importantes.
 3
-
 Les communes territoriales peuvent décider d'éclairer des tronçons de routes cantonales; les plans d'éclairage doivent alors
 être soumis à l'approbation du département.
 Art. 22
@@ -285,12 +265,10 @@ Service hivernal 4
 1
 Le département peut décider de ne pas ouvrir à la circulation durant l'hiver des tronçons déterminés de routes cantonales.
 2
-
 Les communes ont la même faculté pour des tronçons de routes communales sis hors des localités; ces décisions sont
 soumises à l'approbation du département. Les communes peuvent en outre adopter à cet effet des règlements, qui doivent
 être approuvés par le chef de département concerné.
 3
-
 A l'exception des routes désignées à l'article 6, lettre c, les tronçons ainsi fermés à la circulation seront dûment signalés et
 leur liste publiée.
 
@@ -315,9 +293,7 @@ Usage commun
 L'usage commun de la route est réservé à la circulation des véhicules autorisés et des piétons, dans de bonnes conditions
 de sécurité et de fluidité.
 2
-
 Les règles de la législation fédérale Aet cantonale sur la circulation routière Bsont applicables.
-
 Art. 26
 Autres usages 4
 1
@@ -325,7 +301,6 @@ Tout usage excédant l'usage commun est soumis à autorisation, permis ou conces
 s'agissant du domaine public cantonal et par la municipalité s'agissant du domaine public communal. Ils donnent lieu à la
 perception d'un émolument unique ou périodique.
 2
-
 Le Conseil d'Etat arrête le tarif des émoluments perçus pour l'usage du domaine public cantonal A. L'autorité communale
 fait de même pour l'usage du domaine public communal, sous réserve d'approbation par le chef de département concerné.
 Art. 27
@@ -333,19 +308,16 @@ Usage accru
 1
 Les usages excédant l'usage commun, sans emprise sur le domaine public, font l'objet d'autorisations.
 2
-
 Sont notamment soumis à autorisation:
 a. les dévalages de bois sur une pente aboutissant à une route, ainsi que le transport de bois en traîne;
 b. les écoulements d'eaux captées dans le collecteur d'une route;
 c. les dépôts ou échafaudages sur la voie publique.
-
 Art. 28
 Travaux sur la voie publique
 1
 Les demandes d'autorisation touchant des travaux sur la voie publique et aux abords doivent être adressées à l'autorité
 compétente suffisamment tôt pour lui permettre d'assurer la sécurité de la circulation.
 2
-
 L'autorité fixe la date du déroulement des travaux. Sont réservés les cas d'interventions urgentes dont elle est informée
 dans les plus brefs délais.
 Art. 29
@@ -354,17 +326,13 @@ Usage privatif
 Les usages entraînant une emprise sur le domaine public, notamment la pose de conduites souterraines ou aériennes, font
 l'objet de permis ou de concessions.
 2
-
 Les permis sont délivrés à bien plaire et peuvent être révoqués en tout temps sans indemnité. Les installations qui en
 bénéficient ne doivent pas entraver l'entretien de la route. Elles doivent être adaptées aux modifications que l'autorité
 jugerait utiles d'adopter; les dépenses qui en résultent pour les bénéficiaires des permis sont à leur charge. Le permis est en
 outre révocable en tout temps.
 3
-
 Les concessions ne sont octroyées que pour des investissements importants; leur durée est déterminée.
-
 4
-
 Les dommages résultant de défauts d'installations faisant l'objet de permis ou de concessions engagent la responsabilité
 exclusive de leurs bénéficiaires.
 Art. 30
@@ -372,15 +340,11 @@ Usage abusif; souillures
 1
 Il est interdit d'utiliser la route et ses annexes de manière abusive et notamment de les salir ou de les endommager.
 2
-
 Celui qui salit la route est tenu de la nettoyer dans les meilleurs délais. A défaut, l'autorité procède au nettoyage aux frais
 de la personne responsable.
 3
-
 De même, les frais d'entretien ou de réparation peuvent être mis à la charge de la personne responsable de l'usage abusif.
-
 4
-
 Les frais mis à la charge de l'administré font l'objet d'une décision de l'autorité compétente. Une fois définitive, la décision
 vaut titre exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite A.
 Art. 31
@@ -388,42 +352,41 @@ Places publiques
 1
 Les dispositions du présent chapitre sont applicables par analogie aux places publiques.
 
-Routes et voies de communications en général
-
 Chapitre V
+Art. 32
+1
+
+Les routes et leurs abords
+Accès:
+a) Règle générale
+
+L'aménagement d'un accès privé aux routes cantonales est soumis à autorisation du département; pour les routes
+communales, l'autorisation est délivrée par la municipalité.
+
+Routes et voies de communications en général
 
 725.01
 
-Les routes et leurs abords
-
-Art. 32
-
-Accès:
-a) Règle générale
-1
-L'aménagement d'un accès privé aux routes cantonales est soumis à autorisation du département; pour les routes
-communales, l'autorisation est délivrée par la municipalité.
 2
 
 L'autorisation n'est donnée que si l'accès est indispensable pour les besoins du fonds, s'il correspond à l'usage commun de
 la route, en particulier s'il n'en résulte pas d'inconvénient pour la fluidité ou la sécurité du trafic, et si l'accès envisagé
 s'intègre à l'aménagement du territoire et à l'environnement.
 3
-
 Les frais de l'ouvrage incombent au propriétaire intéressé.
-
 4
-
 L'autorité compétente peut, notamment dans le but d'améliorer la visibilité de l'accès d'un fonds riverain, prendre les
 mesures nécessaires à l'égard des propriétaires des fonds voisins; une participation aux frais de ces mesures peut alors être
 exigée du bénéficiaire de celles-ci.
-b) Accès existants
 Art. 33
+
+b) Accès existants
+
 1
+
 Il incombe à la collectivité publique qui entreprend des travaux entraînant la modification ou l'aménagement d'accès
 existants de les rétablir à ses frais, à moins que le propriétaire intéressé ne dispose d'un autre accès suffisant.
 2
-
 Lorsque la sécurité l'exige, notamment à proximité de carrefours, l'autorité ordonne l'amélioration, le déplacement, le
 changement de niveau des accès privés; elle peut également supprimer des accès latéraux à la voie publique, à condition de
 maintenir un accès indirect, et imposer un regroupement des accès privés. Les droits de tiers peuvent être expropriés à cet
@@ -439,113 +402,124 @@ Terrains instables; ouvrages défectueux
 Lorsque les fonds voisins d'une route sont menacés d'éboulement ou de glissement naturel, l'Etat ou la commune a le droit
 d'y exécuter, à ses frais, les travaux utiles.
 2
-
 Si le danger d'éboulement ou de glissement provient du fait du propriétaire ou d'un tiers, l'Etat ou la commune somme
 celui-ci de procéder aux travaux nécessaires. En cas d'urgence, l'Etat ou la commune agit d'office aux frais du propriétaire
 ou du tiers responsable.
 3
-
 La règle de l'alinéa qui précède est applicable par analogie lorsqu'une construction, un ouvrage défectueux ou un arbre
 crée un danger pour la route.
 Art. 36
 
-Limites de constructions
+Limites de constructions 8
 a) Règle générale
+
 1
-A défaut de plan fixant la limite des constructions, les distances minima à observer, lors de la construction de tout
-bâtiment ou annexe de bâtiment, sont les suivantes:
+
+A défaut de plan fixant la limite des constructions et sous réserve de l'alinéa 4, les distances minima à observer, lors de la
+construction de tout bâtiment ou annexe de bâtiment, sont les suivantes :
 a. pour les routes cantonales principales de 1re classe, 18 mètres hors des localités et 15 mètres à l'intérieur des
-localités;
-b. pour les routes cantonales principales de 2e classe et secondaires à fort trafic, ainsi que pour les routes
-communales de 1re classe, 13 mètres hors des localités et 10 mètres à l'intérieur des localités;
-c. pour les autres routes cantonales secondaires, les routes de berges et les routes communales de 2e classe, 10
-mètres hors des localités et 7 mètres à l'intérieur des localités;
+localités ;
+b. pour les routes cantonales principales de 2e classe et secondaires à fort trafic, ainsi que pour les routes communales
+de 1re classe, 13 mètres hors des localités et 10 mètres à l'intérieur des localités ;
+c. pour les autres routes cantonales secondaires, les routes de berges et les routes communales de 2e classe, 10 mètres
+hors des localités et 7 mètres à l'intérieur des localités ;
 d. pour les routes communales de 3e classe, 5 mètres à l'extérieur, comme à l'intérieur des localités, sauf en ce qui
 concerne les sentiers et les servitudes de passage public.
 2
-
 La distance est calculée par rapport à l'axe de la chaussée, délimitée par les voies de circulation principales.
-
 3
-
 Aux abords des carrefours, les distances à observer sont déterminées par le département ou par la municipalité selon qu'il
 s'agit de routes cantonales ou communales.
-b) Constructions souterraines et dépendances de peu d'importance
+4
+En dérogation à l'article 5 de la présente loi, les catégories de routes mentionnées à l'alinéa premier sont déterminées selon
+les règles applicables avant l'entrée en vigueur de la loi du 7 février 2012 modifiant la présente loi et mises en œuvre dans
+le règlement sur la classification des routes cantonales A.
 Art. 37
 1
+
+b) Constructions souterraines et dépendances de peu d'importance
+
 A défaut de plan fixant la limite des constructions souterraines, l'autorité compétente peut autoriser celles-ci ainsi que les
 dépendances de peu d'importance à une distance de 3 mètres au moins du bord de la chaussée; l'autorisation est refusée
 lorsque la sécurité du trafic ou la stabilité de la chaussée l'exigent.
 2
-3
-
 L'alinéa qui précède est applicable par analogie à la pose de poteaux de lignes aériennes.
-
+3
 Le règlement d'application Apeut prévoir des distances plus élevées pour des installations particulières, telles que les
 garages s'ouvrant sur la voie publique.
 
 725.01
+Art. 38
 
 L. routes
 
 c) Constructions existantes
-Art. 38
+
 1
+
 S'agissant de la transformation ou de l'agrandissement de bâtiments frappés d'une limite de construction découlant de la
 présente loi, l'article 82 de la loi sur l'aménagement du territoire et les constructions Aest applicable par analogie.
 L'autorisation nécessaire est notamment refusée lorsque la transformation ou l'agrandissement projeté sont de nature à
 diminuer la sécurité du trafic.
-d) Aménagements extérieurs
 Art. 39
+
+d) Aménagements extérieurs
+
 1
+
 Des aménagements extérieurs tels que mur, clôture, haie ou plantation de nature à nuire à la sécurité du trafic, notamment
 par une diminution de la visibilité, ne peuvent être créés sans autorisation sur les fonds riverains de la route.
 2
-
 Le règlement d'application Afixe les distances et hauteurs à observer.
-
 Art. 40
 
 Cas particuliers
 a) Forêts
+
 1
+
 Une zone déboisée, pouvant aller jusqu'à 7 mètres du bord de la chaussée, doit être réservée dans les forêts traversées par
 les routes cantonales.
 2
-
 L'Etat acquiert la propriété de cette zone ou s'assure tout au moins une servitude sur celle-ci. Dans les deux cas, l'Etat en
 assume l'entretien.
 3
-
 Les zones déboisées sont créées lors de la construction ou de la correction des routes; s'agissant des routes existantes, elles
 ne sont créées que si des inconvénients sérieux en font ressortir la nécessité. Les dispositions relatives au défrichement
 A
 sont réservées.
-b) Carrières et autres excavations permanentes
 Art. 41
-1
-Aucune carrière ne peut être exploitée à une distance de moins de 6 mètres du bord de la chaussée.
-2
 
+b) Carrières et autres excavations permanentes
+
+1
+
+Aucune carrière ne peut être exploitée à une distance de moins de 6 mètres du bord de la chaussée.
 Du côté de la route, la hauteur du talus de l'excavation ne doit pas dépasser les deux tiers de la base de ce talus; des
 dérogations peuvent être accordées ou des restrictions imposées suivant la nature du sol.
 3
-
 Les excavations souterraines qui doivent être exploitées à une distance horizontale de moins de 50 mètres du bord de la
 chaussée sont soumises à autorisation. Cette dernière peut être assortie de l'obligation de prendre des précautions
 particulières.
-c) Fouilles, remblais
+2
+
 Art. 42
+
+c) Fouilles, remblais
+
 1
+
 Les fouilles et remblais importants, ainsi que les autres travaux semblables qui doivent être réalisés à proximité de routes
 sont soumis à autorisation. Cette dernière peut être assortie de l'obligation de prendre des précautions particulières.
-d) Dépôts et installations de chantier
 Art. 43
+
+d) Dépôts et installations de chantier
+
 1
+
 Les dépôts de matériaux dépassant le niveau de la chaussée et les installations de chantier sont interdits à moins de 5
 mètres du bord de celle-ci, sauf autorisation de l'autorité compétente.
 2
-
 Les dépôts de matériaux et les installations de chantier doivent en outre être aménagés de manière à prévenir tout risque
 pour la circulation.
 Art. 44
@@ -553,11 +527,9 @@ Gabarit d'espace libre
 1
 Les gabarits d'espace libre sont définis par les normes professionnelles en vigueur.
 2
-
 La législation fédérale sur les installations électriques Aest réservée; il en va de même des règles fédérales et cantonales en
 matière de procédés de réclame B.
 3
-
 Le département peut prescrire un gabarit d'espace libre plus étendu lorsque les nécessités du trafic l'exigent, notamment
 pour les routes d'approvisionnement; il peut aussi, à titre exceptionnel, accorder des dérogations.
 Art. 45
@@ -574,16 +546,16 @@ Dérivation d'eaux privées
 1
 La modification du régime de l'écoulement des eaux de surface en amont des routes et la dérivation d'eaux privées sur les
 routes sont soumises à autorisation.
-
-Routes et voies de communications en général
-
-725.01
-
 Art. 48
 Neige; écoulement des eaux
 1
 Le propriétaire d'un fonds riverain d'une route est tenu de recevoir la neige rejetée sur celui-ci à l'occasion du service
 hivernal.
+
+Routes et voies de communications en général
+
+725.01
+
 2
 
 Il est également tenu, lorsque son fonds est constitué de prés, de forêts ou de pâturages, d'y recevoir les eaux rassemblées
@@ -600,9 +572,7 @@ Les propriétaires intéressés sont tenus de tolérer sur leur terrain les trav
 cadre d'un projet routier. Il en va de même des travaux d'entretien, effectués en particulier sur des ouvrages annexes à la
 route.
 2
-
 Les propriétaires sont avisés à l'avance de l'exécution de ces travaux.
-
 Art. 51
 Indemnité
 1
@@ -614,48 +584,50 @@ Interdiction d'entraver les travaux routiers
 Toute entrave au travail et toute atteinte à la sécurité des personnes occupées à la construction et à l'entretien des routes
 sont interdites. Il est notamment prohibé:
 a. de déplacer des matériaux déposés sur les routes;
-b. de détruire, détériorer, enlever ou déplacer les installations, piquets, jalons ou autres repères, qu'ils soient
-disposés sur les routes en vue de travaux ou sur le terrain pour des relevés.
+b. de détruire, détériorer, enlever ou déplacer les installations, piquets, jalons ou autres repères, qu'ils soient disposés
+sur les routes en vue de travaux ou sur le terrain pour des relevés.
 
 Chapitre VI
+Art. 53
 
 Dispositions financières
 
-Art. 53
-
 Routes cantonales
 a) Principe
+
 1
+
 Les constructions et corrections de routes sont ordonnées par décret du Grand Conseil si leur coût excède 1'000'000 de
 francs et par le Conseil d'Etat si la dépense ne dépasse pas ce montant. Le Conseil d'Etat peut en outre déléguer cette
 compétence au département, par voie réglementaire.
 2
-
 Lorsque la sécurité de la circulation sur une route cantonale est menacée par un phénomène naturel tel qu'un éboulement,
 une inondation ou un affaissement de chaussée, le département prend immédiatement les mesures nécessaires. Si la dépense
 dépasse 1'000'000 de francs, le Conseil d'Etat présente au Grand Conseil, à sa plus prochaine session, un rapport sur les
 mesures prises; la dépense fait alors l'objet d'un décret spécial.
-b) Ouvrages particuliers
 Art. 54
+
+b) Ouvrages particuliers
+
 1
+
 Les dépenses relatives aux aménagements annexes en bordure de routes, en dehors des traversées de localités, demandés
 par les communes, tels que trottoirs, places de parc, baies d'arrêt de bus, voies de présélection et pistes cyclables sont
 supportées par les communes.
 2
-
 L'Etat prend à sa charge la moitié des frais de construction et d'acquisition des terrains pour les trottoirs, baies d'arrêt de
 bus et pistes cyclables dont il admet la nécessité.
 3
-
 Les frais d'entretien de ces aménagements sont à la charge des communes.
-
 4
-
 Les passages dénivelés et les accès nécessités par les nouvelles zones de constructions ne sont réalisés que sur la base de
 conventions.
-c) Evitement des localités
 Art. 55
+
+c) Evitement des localités
+
 1
+
 La commune qui tire profit de la construction d'une route cantonale évitant une localité est tenue de participer à la
 dépense; à cet effet, l'autorité cantonale tient compte des circonstances locales et de l'intérêt que la déviation présente pour
 la commune.
@@ -665,69 +637,68 @@ Traversées de localités
 Dans la traversée des localités, les dépenses de construction, de correction et d'entretien des routes cantonales sont à la
 charge des communes territoriales.
 2
-
 Ces travaux, à l'exclusion des travaux d'entretien, peuvent être subventionnés à concurrence de 50 % au maximum de la
 dépense.
+3
+Ce taux peut être augmenté pour les routes à fort trafic, lorsque les nécessités de la circulation imposent aux communes
+territoriales des frais excessifs par rapport à leurs possibilités financières.
+4
+Les travaux de renouvellement des revêtements de chaussées peuvent en outre être mis au bénéfice d'une subvention à
+taux réduit.
 
 725.01
 
 L. routes
 
-3
-
-Ce taux peut être augmenté pour les routes à fort trafic, lorsque les nécessités de la circulation imposent aux communes
-territoriales des frais excessifs par rapport à leurs possibilités financières.
-4
-
-Les travaux de renouvellement des revêtements de chaussées peuvent en outre être mis au bénéfice d'une subvention à
-taux réduit.
 Art. 57
 Routes communales d'intérêt régional
 1
 L'Etat peut accorder des subventions aux communes pour la construction ou la correction de routes communales dont
 l'intérêt dépasse le cadre local.
 2
-
 La subvention ne peut excéder 50 % des coûts de l'entreprise.
-
 Art. 58
 Compétences financières en matière de subventions
 1
 Les subventions prévues par les articles 56 et 57 sont accordées par décret du Grand Conseil lorsqu'elles dépassent
 500'000 francs et par le Conseil d'Etat lorsqu'elles n'atteignent pas ce montant.
 2
-
 Le Conseil d'Etat peut en outre déléguer cette compétence au département par voie réglementaire.
 
 Chapitre VII
+Art. 59
 
 Dispositions finales
 
-Art. 59
-
 Mesures d'exécution
 a) Principe
+
 1
+
 Lorsqu'un propriétaire ou un usager ne donne pas suite aux mesures ordonnées en vertu de la présente loi, l'autorité
 compétente peut les exécuter d'office et aux frais de celui-ci.
 2
-
 Pour le recouvrement de ces frais, l'Etat ou la commune est au bénéfice d'une hypothèque légale à l'encontre du
 propriétaire intéressé.
 3
-
 L'hypothèque d'un montant supérieur à 1'000 francs est inscrite au Registre foncier sur réquisition du département ou de la
 municipalité. La réquisition indique le nom du débiteur, les immeubles grevés et la durée de la garantie; elle est
 accompagnée d'une copie de l'avis de perception certifié conforme à l'original ainsi que, le cas échéant, des décisions prises
 par l'autorité de recours.
-b) Dépôts non autorisés
 Art. 60
+
+b) Dépôts non autorisés
+
 1
+
 Les dépôts non autorisés dont les propriétaires ne sont pas connus sont enlevés d'office par l'autorité compétente; cette
 dernière en dispose.
-c) Carence
 Art. 61
+
+c) Carence
+
 1
+
 En cas de carence manifeste des communes dans l'exécution des obligations qui leur incombent en vertu de la présente loi,
 le Conseil d'Etat ordonne qu'il y soit pourvu à leurs frais.
 Art. 62
@@ -736,15 +707,12 @@ Sanctions pénales
 Celui qui, intentionnellement ou par négligence, viole les obligations qui lui incombent en vertu des dispositions des
 chapitres IV et V de la présente loi, ainsi que des dispositions réglementaires correspondantes, est passible d'une amende.
 2
-
-La loi sur les contraventions A est applicable.
-
+La loi sur les contraventions Aest applicable.
 Art. 63
 Dispositions d'application 4
 1
 Le Conseil d'Etat adopte les dispositions d'application Ade la présente loi.
 2
-
 Les communes peuvent également adopter des règlements, soumis à l'approbation du chef de département concerné,
 concernant la construction, l'entretien et l'utilisation des routes communales.
 Art. 64
@@ -760,13 +728,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.04.1992.
 
+en vigueur
+Etat au 01.06.2012
+
 Tableau des modifications ( LRou )
 
 725.01
-
-en vigueur
-Etat au 01.01.2009
-
 Loi sur les routes (LRou)
 du 10.12.1991
 
@@ -785,6 +752,7 @@ EMPL :
 725.01-01
 
 modif. en
+bloc le 09.02.1994
 
 (RA/FAO 1994 37)
 
@@ -796,33 +764,36 @@ ev le 09.02.1994
 
 (RA/FAO 1994 37)
 
-bloc le 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
 de l'art.6 paragraphe 1 CEDH
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-2
-Modification
-historique
 10
-2,3
-Modification
-historique
+
+Alinéa(s)
+2
+
 13
+
+2,3
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
 
 725.01-02
 
 modif. en
-
-(RA/FAO 1996 31)
-
-ev le 30.04.1996
-
-(RA/FAO 1996 31)
-
 bloc le 20.02.1996
+
+(RA/FAO 1996 31)
+
 EMPL :
 06.11.1995 pm 2542
 
@@ -834,27 +805,47 @@ EMPL :
 
 Art.
 3
-3
-10
-13
+
+Alinéa(s)
+4
 
 En vigueur le
 
 Etat
 Introduction
-Modification
-Modification
+
+historique
+
+3
+
+3
+
 Modification
 
-Alinéa(s)
-4
-3
+historique
+
+10
+
 2
+
+Modification
+
+historique
+
+13
+
 2,3
+
+Modification
+
+historique
 
 725.01-03
 
 modif. en
+bloc le 11.02.2003
+
+(RA/FAO 2003 109)
 
 EMPL :
 04.02.2003 pm 6535
@@ -862,42 +853,47 @@ EMPL :
 1er débat :
 04.02.2003 pm 7003, 7004
 
-(RA/FAO 2003 109)
+2ème débat :
+11.02.2003 am 7061
 
-historique
-historique
-historique
-historique
+ev le 30.04.1996
 
 ev le 01.01.2004
 
-(RA/FAO 2003 109)
+(RA/FAO 1996 31)
 
-bloc le 11.02.2003
-2ème débat :
-11.02.2003 am 7061
+(RA/FAO 2003 109)
 
 Une erreur est intervenue lors de la publication de la loi dans la FAO et dans le recueil annuel. L'alinée 3 a été omis. Il a été réintroduit suite à une
 décision de la commission de rédaction du 22 juin 2004. Il a la teneur suivante:"Pour les plans communaux, l'autorité d'adoption est le conseil général
 ou communal. Les articles 57 à 62 LATC sont applicables par analogie".
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-2,3
-Modification
-historique
 3
+
+Alinéa(s)
 2,3
-Modification
-historique
+
 13
 
-(RA/FAO 24.05.2005)
+2,3
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
 
 725.01-04
 
 modif. en
+bloc le 03.05.2005
+
+(RA/FAO 24.05.2005)
 
 EMPL :
 19.04.2005 pm 9071
@@ -911,46 +907,48 @@ EMPL :
 
 Art.
 6
-23
-26
-63
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
 
-ev le 01.07.2005
+historique
 
-(RA/FAO 08.07.2005)
+23
 
-bloc le 03.05.2005
-
-Alinéa(s)
-2
 2,3
+
+Modification
+
+historique
+
+26
+
 2
+
+Modification
+
+historique
+
+63
+
 2
+
+Modification
+
+historique
 
 725.01-05
 
 modif. en
+bloc le 14.11.2006
 
 (RA/FAO 28.11.2006)
 
-historique
-historique
-historique
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 23.01.2007)
-
-bloc le 14.11.2006
 EMPL :
 07.11.2006 am 4897
 
@@ -960,81 +958,213 @@ EMPL :
 2ème débat :
 14.11.2006 5194
 
+ev le 01.07.2005
+
+ev le 01.01.2007
+
+(RA/FAO 08.07.2005)
+
+(RA/FAO 23.01.2007)
+
 Art.
-3a
-
-En vigueur le
-
-Etat
-Introduction
 
 Alinéa(s)
 
-historique
+En vigueur le
+
+3a
+
+Etat
+Introduction
 
 725.01-06
 
 modif. en
+bloc le 04.09.2007
 
 (RA/FAO 14.09.2007)
+
+EMPL :
+Législatue 20072012 TOME 1 Conseil
+d'Etat 91
+
+1er débat :
+TOME 1 Grand Conseil 141
+
+2ème débat :
+TOME 1 Grand Conseil 250
+
+historique
 
 ev le 01.11.2007
 
 (RA/FAO 06.11.2007)
-
-bloc le 04.09.2007
 Actes liés
+
 A l'exception des articles 3 alinéas 2 et 2ter et 7 qui entrent en vigueur le 01.01.2008
 Art.
+3
+
 Alinéa(s)
-En vigueur le
-Etat
 2
-01.01.2008
-Modification
+
 3
+
 2bis
-Introduction
+
 3
+
 2ter
-01.01.2008
-Introduction
-3
-1
-01.01.2008
-Modification
+
 7
-2
-Modification
+
+1
+
 13
+
+2
+
+En vigueur le
+01.01.2008
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+01.01.2008
+
+Introduction
+
+historique
+
+01.01.2008
+
+Modification
+
+historique
+
+Modification
+
+historique
 
 725.01-07
 
 modif. en
+bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
 
-historique
-historique
-historique
-historique
-historique
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
 
-ev le 01.01.2009
+1er débat :
+TOME 4 Grand Conseil 497
 
-(RA/FAO 12.09.2008)
+2ème débat :
+TOME 5 Grand Conseil 17
 
-bloc le 06.05.2008
-Actes liés
 Art.
 9
-
-Alinéa(s)
-2
 
 En vigueur le
 
 Etat
+Modification
+
+Alinéa(s)
+2
+
+725.01-08
+
+modif. en
+bloc le 07.02.2012
+
+(RA/FAO 21.02.2012)
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+Actes liés
+
+historique
+
+ev le 01.06.2012
+
+(RA/FAO 05.06.2012)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+1,2
+
+5
+
+Etat
+Modification
+
+historique
+
+3
+
+Introduction
+
+historique
+
+36
+
+1
+
+Modification
+
+historique
+
+36
+
+4
+
+Introduction
+
+historique
+
+725.01-09
+
+En vigueur le
+
+modif. en
+bloc le 24.04.2018
+
+(RA/FAO 08.05.2018)
+
+ev le 01.09.2018
+
+(RA/FAO 28.08.2018)
+Actes liés
+
+Art.
+9
+
+Alinéa(s)
+3
+
+13
+
+3,4
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
 Modification
 
 historique
@@ -1049,60 +1179,59 @@ lien vers acte en vigueur
 
 Loi sur les routes (LRou)
 du 10.12.1991
+
 Art. 4 lien vers article
 Comm. A : Loi fédérale du 08.03.1960 sur les routes nationales (RS 725.11)
 
 Art. 5 lien vers article
-Comm. A : Règlement du 25.03.1998 sur la classification des routes cantonales ( RSV 725.01.2)
-
-Art. 9 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
-
-Art. 13 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Règlement du 25.03.1998 sur la classification des routes cantonales (RSV 725.01.2)
 
 Art. 14 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 16 lien vers article
 Comm. A : Règlement du 25.04.1990 d'application de l'ordonnance fédérale relative à l'étude de l'impact sur
-l'environnement ( RSV 814.03.1)
+l'environnement (RSV 814.03.1)
 
 Art. 25 lien vers article
 Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-Comm. B : Loi du 25.11.1974 sur la circulation routière ( RSV 741.01)
+Comm. B : Loi du 25.11.1974 sur la circulation routière (RSV 741.01)
 
 Art. 26 lien vers article
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
+Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 172.55.1)
 
 Art. 30 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 36 lien vers article
+Comm. A : Règlement du 25.03.1998 sur la classification des routes cantonales (RSV 725.01.2)
 
 Art. 37 lien vers article
 Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
 
 Art. 38 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 39 lien vers article
+
 Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
 
 Art. 40 lien vers article
-Comm. A : Loi du 19.06.1996 forestière ( RSV 921.01) et règlement d'application du 16.05.1980 de la loi
-forestière du 05.06.1979 ( RSV 921.01.1)
+Comm. A : Loi du 08.05.2012 forestière (RSV 921.01) et règlement d'application du 18.12.2013 de la loi
+forestière du 08.05.2012 (RSV 921.01.1)
 
 Art. 44 lien vers article
 Comm. A : Voir loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS
 734.0), ordonnance du 30.03.1994 sur les installations électriques à courant faible (RS 734.1) et
 ordonnance du 30.03.1994 sur les installations électriques à courant fort (RS 734.2)
 Comm. B : Loi du 06.12.1988 sur les procédés de réclame ( RSV 943.11) et règlement du 31.01.1990
-d'application de la loi du 06.12.1988 sur les procédés de réclame ( RSV 943.11.1)
+d'application de la loi du 06.12.1988 sur les procédés de réclame (RSV 943.11.1)
 
 Art. 51 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 62 lien vers article
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 63 lien vers article
 Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
