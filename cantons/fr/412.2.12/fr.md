@@ -1,77 +1,115 @@
 ---
 jurisdiction: "FR"
 number: "412.2.12"
-title: "Verordnung über die Einschreibe- und Kursgebühren für die Grundausbildung und den Vorkurs an der Pädagogischen Hochschule"
+title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/29135/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/29138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6142"
 format: "pdf"
 ---
 
 412.2.12
 Ordonnance
-du 5 mars 2002
+du 23 avril 2012
 
-concernant la finance d’inscription et les taxes de cours
-pour la formation initiale et le cours préparatoire à la
-Haute Ecole pédagogique
-
+concernant les taxes et contributions dues par les étudiants
+et étudiantes de la Haute Ecole pédagogique fribourgeoise
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 3 octobre 1999 sur la Haute Ecole pédagogique (LHEP) ;
+Vu la loi du 4 octobre 1999 sur la Haute Ecole pédagogique ;
 Considérant :
-La Haute Ecole pédagogique (HEP) accueillera la première volée des
-étudiants et étudiantes en formation initiale en octobre 2002. De plus, un
-cours préparatoire à l’admission à la formation initiale a été mis sur pied
-pour les personnes désirant être admises à la HEP mais ne possédant pas le
-certificat de maturité gymnasiale. Enfin, dans l’attente de l’intégration de la
-formation dispensée par la HEP dans la liste des filières d’études ayant
-droit à des contributions en vertu de l’accord intercantonal du 4 juin 1998
-sur les hautes écoles spécialisées (AHES), il y a lieu que soient prises des
-dispositions pour les contributions financières des étudiants et étudiantes
-domiciliés dans les autres cantons.
-Il convient dès lors que les taxes et finances d’inscription à la formation
-initiale et au cours préparatoire soient fixées.
-Sur la proposition de la Direction de l’instruction publique et des affaires
-culturelles,
+La Haute Ecole pédagogique fribourgeoise (ci-après : HEP FR) prélève les
+taxes et contributions aux frais de formation suivantes :
+– une taxe d’inscription lors du dépôt du dossier d’admission à la HEP
+FR, destinée à couvrir les frais administratifs liés ;
+– une taxe semestrielle d’études due par les étudiants et étudiantes, à
+l’exception des étudiants et étudiantes en formation DAES I
+immatriculés à l’Université de Fribourg ;
+– une taxe semestrielle d’examens pour les examens intermédiaires et les
+examens finals ; des indemnités étant versées aux membres des jurys
+d’examens, il s’agit dès lors de prévoir une taxe d’examens qui couvre
+le plus possible le montant de ces indemnités ;
+– une contribution semestrielle aux frais de formation incluant,
+notamment, le matériel particulier lié à certains enseignements, les
+consommables, l’utilisation des infrastructures ;
+– une contribution aux frais effectifs des semaines thématiques pour les
+étudiants et étudiantes y prenant part.
+Les taxes et la contribution aux frais de formation sont semblables à celles
+qui sont perçues dans les autres hautes écoles du canton. En revanche, la
+contribution pour les semaines thématiques est propre à la HEP FR.
+Sur la proposition de la Direction de l’instruction publique, de la culture et
+du sport,
 
 Arrête :
-Art. 1
-1 Une finance d’inscription, non remboursable, est perçue lors du dépôt de
-la demande d’admission à la formation initiale.
-2 La finance d’inscription s’élève à 100 francs.
-Art. 2
-Les étudiants et étudiantes en formation initiale s’acquittent d’une taxe de
-cours semestrielle dont le montant est de :
+
 1
 
-412.2.12
-a) 500 francs pour les étudiants et étudiantes dont les parents sont
-domiciliés dans le canton ou dans un canton membre de l’accord
-intercantonal sur les hautes écoles spécialisées (AHES) ;
-b) 2100 francs pour les étudiants et étudiantes dont les parents sont
-domiciliés dans un autre canton ou à l’étranger.
-Art. 3
-Les étudiants et étudiantes fréquentant le cours préparatoire sont soumis au
-paiement d’une taxe de cours annuelle dont le montant est de :
-a) 500 francs pour les étudiants et étudiantes dont les parents sont
-domiciliés dans le canton depuis au moins deux ans ;
-b) 2100 francs pour les étudiants et étudiantes dont les parents sont
-domiciliés depuis moins de deux ans dans le canton, dans un autre
-canton ou à l’étranger.
-Art. 4
-…
-Art. 5
-La Direction de l’instruction publique, de la culture et du sport peut
-exceptionnellement accorder, dans des cas particuliers et sur requête
-motivée, une dispense totale ou partielle du paiement de la taxe de cours.
-Art. 6
-La perception de la finance d’inscription et des taxes relève de
-l’administration de la HEP.
-Art. 7
-1 La présente ordonnance entre en vigueur avec effet rétroactif au 1er mars
-2002.
-2 Pour les personnes inscrites au cours préparatoire 2001/02, l’article 3 let.
-b entre en vigueur avec effet rétroactif au 1er août 2001.
+Haute Ecole pédagogique, taxes et contributions – O
 
+412.2.12
+
+Art. 1
+1 Une taxe d’inscription, non remboursable, est perçue lors du dépôt de la
+
+demande d’admission.
+
+2 La taxe d’inscription s’élève à 100 francs.
+
+Art. 2
+1 Les étudiants et étudiantes immatriculés à la HEP FR en formation initiale
+s’acquittent d’une taxe semestrielle d’études dont le montant est de :
+a) 500 francs pour les étudiants et étudiantes domiciliés dans le canton ou
+dans un canton signataire de l’accord intercantonal sur les hautes écoles
+spécialisées (AHES) ;
+b) 2100 francs pour les étudiants et étudiantes domiciliés dans un autre
+canton ou à l’étranger.
+2 La taxe semestrielle d’études est réduite à 150 francs en cas de congé.
+3 La Direction de l’instruction publique, de la culture et du sport peut,
+
+exceptionnellement, accorder aux étudiants et étudiantes dont la situation
+financière le justifie, et sur requête motivée, une dispense totale ou partielle
+de la taxe d’études.
+4 La taxe d’études ne fait pas l’objet de remboursement.
+
+Art. 3
+1 La taxe semestrielle d’examens pour les étudiants et étudiantes
+immatriculés à la HEP FR s’élève à 100 francs. En cas d’échec, elle est
+perçue également lors de la répétition des examens.
+2 Pour les étudiants et étudiantes en formation DAES I, immatriculés à
+
+l’Université de Fribourg, il est perçu une taxe semestrielle d’examens de 20
+francs. En cas d’échec, elle est perçue également lors de la répétition des
+examens.
+3 Il n’est pas perçu d’émolument pour l’établissement du diplôme. Pour
+
+l’établissement d’un duplicata du diplôme, l’émolument se monte à 50
+francs.
+
+Art. 4
+1 La HEP FR perçoit une contribution semestrielle de 100 francs comme
+
+participation aux frais de formation. Elle est perçue auprès de tous les
+étudiants et toutes les étudiantes en formation à la HEP FR.
+2 La HEP FR perçoit une contribution aux frais des semaines thématiques.
+Celle-ci se fonde sur les coûts effectifs mais s’élève au maximum à 600
+francs par semaine par étudiant ou étudiante y prenant part.
 2
+
+Haute Ecole pédagogique, taxes et contributions – O
+
+412.2.12
+
+Art. 5
+1 La HEP FR édicte des règles relatives à la perception de ces contributions,
+notamment en cas de congé ou lors d’interruption ou de prolongation de
+formation.
+2 La perception des taxes et des contributions relève de l’administration de
+la HEP FR.
+Art. 6
+L’ordonnance du 5 mars 2002 concernant la finance d’inscription et les
+taxes de cours pour la formation initiale et le cours préparatoire à la Haute
+Ecole pédagogique (RSF 412.2.12) est abrogée.
+Art. 7
+La présente ordonnance entre en vigueur le 1er juin 2012.
+
+3
