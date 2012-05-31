@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2012-01-25"
-source: "https://www.lexfind.ch/tolv/169775/fr"
+version: "2012-06-01"
+source: "https://www.lexfind.ch/tolv/169776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ c) la direction des affaires juridiques, qui comprend :
 3° le greffe de la Cour d’appel du pouvoir judiciaire (7);
 d) le service administratif du Conseil d’Etat;
 e) le service du protocole;
-f) le service des affaires fédérales et intercantonales. (13)
+f) le service des affaires fédérales et intercantonales. (14)
 2 Sont rattachés administrativement à la chancellerie d’Etat :
 a) le groupe de confiance;
 b) le préposé à la protection des données et à la transparence.
@@ -154,7 +154,7 @@ h) la direction générale de l'office pour l'orientation, la formation professi
 2° le service d'orientation scolaire et professionnelle,
 3° le service de la formation professionnelle,
 4° le service de la formation continue,
-5° le service des allocations d'études et d'apprentissage.
+5° le service des bourses et prêts d’études (15).
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) soit pour lui du secrétariat général :
 – les institutions et écoles chargées de l'enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre;
@@ -291,8 +291,13 @@ d) la direction générale de la nature et du paysage, qui comprend :
 2° la direction des espaces naturels,
 3° la direction du paysage; (11)
 e) la direction générale de la mobilité, qui comprend :
-1° la direction de la planification et des offres de mobilité,
-2° la direction de l'organisation et de l'exploitation du réseau routier;
+1° la direction des services généraux,
+2° la direction de la planification,
+3° la direction des transports collectifs,
+4° la direction régionale Lac-Rhône,
+5° la direction régionale Rhône-Arve,
+6° la direction régionale Arve-Lac,
+7° le service de la signalisation et des marquages; (13)
 f) la direction générale de l'eau, qui comprend :
 1° le service de la planification de l'eau,
 2° le service de l'écologie de l'eau,
@@ -307,12 +312,12 @@ a) le secrétariat général, qui comprend :
 1° le contrôle interne,
 2° les finances,
 3° les ressources humaines,
+
 4° les systèmes d’information, (3)
 5° la logistique;
 b) la direction générale de l'action sociale, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l'assurance-maladie,
-
 3° le service cantonal d'avance et de recouvrement des pensions alimentaires,
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
@@ -416,7 +421,9 @@ Entrée en vigueur
 12.09.2011
 21.09.2011
 30.11.2011
+30.11.2011
 18.01.2012
+01.06.2012
 
 09.12.2010
 16.12.2010
@@ -427,7 +434,9 @@ Entrée en vigueur
 20.09.2011
 01.11.2011
 01.01.2012
+01.06.2012
 25.01.2012
+01.06.2012
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -445,4 +454,6 @@ a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
 10. n.t. : 4/1b 10°
 11. n.t. : 7/1d
 12. n.t. : 6/1b 2°, : 6/1b 4°
-13. n.t. : 2/1f
+13. n.t. : 7/1e
+14. n.t. : 2/1f
+15. n.t. : rectification selon 7C/1, B 2 05 (4/1h 5°)
