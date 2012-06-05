@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120421-de-pdf-a.pdf"
+version: "2012-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120606/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 21. April 2012)
+vom 18. Mai 2011 (Stand am 6. Juni 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -607,8 +607,8 @@ Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
 Fassung gemäss Ziff. I der V des EVD vom 8. März 2012 (AS 2012 1209). Bereinigt
-gemäss Ziff. I der V des EVD vom 19. April 2012, in Kraft seit 21. April 2012
-(AS 2012 2339).
+gemäss Ziff. I der V des EVD vom 19. April 2012 (AS 2012 2339) und vom 4. Juni 2012,
+in Kraft seit 6. Juni 2012 (AS 2012 3257).
 
 9
 
@@ -1199,15 +1199,6 @@ Jumah Al-Ahmad
 
 Lu’ai al-Ali
 
-59.
-
-Ali Abdullah
-Ayyub
-
-60.
-
-Jasim al-Furayj
-
 Funktion bzw. Gründe
 
 Präsident der Industriekammer
@@ -1224,8 +1215,13 @@ Industrie- und Wohnanlagen für
 improvisierte Internierungslager
 sowie logistische Unterstützung
 für das Regime (Busse und Transportfahrzeuge für Panzer) bereit.
-Präsident von Anbouba for Agricultural Industries Co. Unterstützt
-das syrische Regime finanziell.
+Präsident von Anbouba for Agricultural Industries Co. Leistet
+finanzielle Unterstützung für den
+Repressionsapparat und die paramilitärischen Gruppen, die Gewalt
+gegen die Zivilbevölkerung in
+Syrien ausüben. Stellt Liegenschaften (Räumlichkeiten, Lagerhäuser) für improvisierte Haftanlagen zur Verfügung. Finanzielle
+Beziehungen zu hochrangigen
+syrischen Amtsträgern.
 Justizminister; Verbindungen zum
 syrischen Regime, unterstützt u.a.
 dessen Politik und Praxis der
@@ -1242,35 +1238,26 @@ Oberst; Leiter des syrischen
 militärischen Nachrichtenwesens,
 Abteilung Dera’a; verantwortlich
 für die Gewalt gegen Demonstranten in Dera’a.
-Generalleutnant; stellvertretender
-Generalstabschef (Personal und
-Arbeitskräfte); verantwortlich für
-die Anwendung von Gewalt gegen
-Demonstranten in ganz Syrien.
-Generalleutnant; Generalstabschef;
-verantwortlich für die Anwendung
-von Gewalt gegen Demonstranten
-in ganz Syrien.
 
 15
 
 946.231.172.7
 
-Aussenhandel
-
 Name
 (und ggf. Aliasname)
 
-Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
-Personalausweis-Nr.)
+59.
 
-Funktion bzw. Gründe
+Ali Abdullah
+Ayyub
+
+60.
+
+Jasim al-Furayj
 
 61.
 
 Aous (Aws) Aslan
-
-geboren 1958
 
 62.
 
@@ -1292,14 +1279,26 @@ Zuhair Hamad
 
 Amar Ismael
 
-67.
+16
 
-Mujahed Ismail
+Aussenhandel
 
-68.
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
 
-Saqr Khayr Bek
+geboren 1958
 
+Funktion bzw. Gründe
+
+Generalleutnant; stellvertretender
+Generalstabschef (Personal und
+Arbeitskräfte); verantwortlich für
+die Anwendung von Gewalt gegen
+Demonstranten in ganz Syrien.
+Generalleutnant; Generalstabschef;
+verantwortlich für die Anwendung
+von Gewalt gegen Demonstranten
+in ganz Syrien.
 General; Bataillonskommandeur in
 der Republikanischen Garde; steht
 Mahir Al-Assad und Präsident
@@ -1336,15 +1335,6 @@ der Aufstachelung zur Gewalt
 gegen die Zivilbevölkerung im
 gesamten Hoheitsgebiet Syriens
 beteiligt.
-Mitglied der syrischen CyberArmee; ist an gewaltsamen
-Repressionen und an der Aufstachelung zur Gewalt gegen die
-Zivilbevölkerung im gesamten
-Hoheitsgebiet Syriens beteiligt.
-Stellvertretender Innenminister;
-verantwortlich für die gewaltsamen Repressionen gegen die
-Zivilbevölkerung in Syrien.
-
-16
 
 946.231.172.7
 
@@ -1353,11 +1343,14 @@ Massnahmen gegenüber Syrien
 Name
 (und ggf. Aliasname)
 
-Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
-Personalausweis-Nr.)
+67.
 
+Mujahed Ismail
+
+68.
 69.
 
+…
 Nazih
 
 70.
@@ -1387,6 +1380,17 @@ Al-Jleilati
 Dr. Mohammad
 Nidal Al-Shaar
 
+76.
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+Mitglied der syrischen CyberArmee; ist an gewaltsamen
+Repressionen und an der Aufstachelung zur Gewalt gegen die
+Zivilbevölkerung im gesamten
+Hoheitsgebiet Syriens beteiligt.
 Generalmajor; stellvertretender
 Leiter der Direktion für allgemeines Nachrichtenwesen; verantwortlich für die Anwendung von
 Gewalt in ganz Syrien und für
@@ -1430,22 +1434,6 @@ geboren 1956 in Aleppo.
 Minister für Wirtschaft und
 Handel; trägt Verantwortung für
 die syrische Wirtschaft.
-Generalleutnant und Stabschef; als
-Offizier am gewaltsamen Vorgehen in Homs beteiligt.
-Generalmajor und Stellvertretender Stabschef; als Offizier am
-gewaltsamen Vorgehen in Homs
-beteiligt.
-
-76.
-77.
-
-Fahid Al-Jassim
-
-78.
-
-Ibrahim Al-Hassan
-
-Funktion bzw. Gründe
 
 17
 
@@ -1453,6 +1441,14 @@ Funktion bzw. Gründe
 
 Name
 (und ggf. Aliasname)
+
+77.
+
+Fahid Al-Jassim
+
+78.
+
+Ibrahim Al-Hassan
 
 79.
 
@@ -1496,15 +1492,6 @@ Jawdat Ibrahim Safi
 Muhammad Ali
 Durgham
 
-89.
-
-Ramadan Mahmoud Ramadan
-
-90.
-
-Ahmed Yousef
-Jarad
-
 18
 
 Aussenhandel
@@ -1514,6 +1501,11 @@ Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+Generalleutnant und Stabschef; als
+Offizier am gewaltsamen Vorgehen in Homs beteiligt.
+Generalmajor und Stellvertretender Stabschef; als Offizier am
+gewaltsamen Vorgehen in Homs
+beteiligt.
 Brigadegeneral der 14. Division;
 als Offizier am gewaltsamen
 Vorgehen in Homs beteiligt.
@@ -1547,15 +1539,6 @@ auf Demonstranten in Damaskus
 und Umgebung, u.a. in
 Mo’adamiyeh, Douma (Duma),
 Abasiyeh, zu schiessen.
-Generalmajor; Befehlshaber des
-35. Regiments der Sondereinsatzkräfte; erteilte den Befehl, auf
-Demonstranten in Baniyas und
-Deraa zu schiessen.
-Brigadegeneral; Befehlshaber der
-132. Brigade; erteilte den Befehl,
-auf Demonstranten in Deraa zu
-schiessen und dabei Maschinengewehre und Flugabwehrgeschütze
-einzusetzen.
 
 946.231.172.7
 
@@ -1563,6 +1546,15 @@ Massnahmen gegenüber Syrien
 
 Name
 (und ggf. Aliasname)
+
+89.
+
+Ramadan Mahmoud Ramadan
+
+90.
+
+Ahmed Yousef
+Jarad
 
 91.
 
@@ -1593,21 +1585,20 @@ Mohamed Maaruf
 
 Yousef Ismail
 
-98.
-
-Jamal Yunes
-
-99.
-
-Mohsin Makhlouf
-
-100. Ali Dawwa
-
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+Generalmajor; Befehlshaber des
+35. Regiments der Sondereinsatzkräfte; erteilte den Befehl, auf
+Demonstranten in Baniyas und
+Deraa zu schiessen.
+Brigadegeneral; Befehlshaber der
+132. Brigade; erteilte den Befehl,
+auf Demonstranten in Deraa zu
+schiessen und dabei Maschinengewehre und Flugabwehrgeschütze
+einzusetzen.
 Generalmajor; Befehlshaber der
 3. Division; erteilte den Befehl,
 auf Demonstranten in Douma zu
@@ -1640,16 +1631,6 @@ während der Beisetzung von tags
 zuvor getöteten Demonstranten in
 Talbiseh auf Häuser und auf
 Menschen auf Dächern zu schiessen.
-Brigadegeneral; Befehlshaber des
-555. Regiments; Erteilte den
-Befehl, auf Demonstranten in
-Mo’adamiyeh zu schiessen.
-Brigadegeneral; erteilte den
-Befehl, auf Demonstranten in
-Al-Herak zu schiessen.
-Brigadegeneral; erteilte den
-Befehl, auf Demonstranten in
-Al-Herak zu schiessen.
 
 19
 
@@ -1658,11 +1639,15 @@ Al-Herak zu schiessen.
 Name
 (und ggf. Aliasname)
 
-Aussenhandel
+98.
 
-Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
-Personalausweis-Nr.)
+Jamal Yunes
 
+99.
+
+Mohsin Makhlouf
+
+100. Ali Dawwa
 101. Mohamed Khaddor
 
 102. Suheil Salman
@@ -1678,25 +1663,25 @@ Ibrahim
 
 107. Nasser Al-Ali
 
-108. Mehran (auch
-Mahran) Khwanda
-
-109. Dr. Wael Nader AlHalqi
-
 20
 
-geboren am 11.5.1938;
-Reisepässe: Nr. 3298 858,
-gültig bis 9.5.2004;
-Nr. 001452904, gültig bis
-29.11.2011;
-Nr. 006283523, gültig bis
-28.6.2017.
-geboren 1964 in der
-Provinz Daraa
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+Brigadegeneral; Befehlshaber des
+555. Regiments; Erteilte den
+Befehl, auf Demonstranten in
+Mo’adamiyeh zu schiessen.
+Brigadegeneral; erteilte den
+Befehl, auf Demonstranten in
+Al-Herak zu schiessen.
+Brigadegeneral; erteilte den
+Befehl, auf Demonstranten in
+Al-Herak zu schiessen.
 Brigadegeneral; Befehlshaber der
 106. Brigade, Präsidentengarde;
 erteilte den Befehl, Demonstranten
@@ -1727,11 +1712,6 @@ Deraa (Direktion für politische
 Sicherheit); verantwortlich für
 Verhaftungen und die Folterung
 von Gefangenen.
-Eigentümer des Transportunternehmens Qadmous Transport Co.;
-unterstützt logistisch die regierungsfreundlichen Milizen
-(«Schabbihas») bei der gewaltsamen Unterdrückung der Zivilbevölkerung.
-Gesundheitsminister. Unter seiner
-Verantwortung wurden Krankenhäuser angewiesen, Demonstranten die Behandlung zu verweigern.
 
 946.231.172.7
 
@@ -1744,6 +1724,22 @@ Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 Funktion bzw. Gründe
+
+Eigentümer des Transportunternehmens Qadmous Transport Co.;
+unterstützt logistisch die regierungsfreundlichen Milizen
+(«Schabbihas») bei der gewaltsamen Unterdrückung der Zivilbevölkerung.
+
+109. Dr. Wael Nader AlHalqi
+
+geboren am 11.5.1938;
+Reisepässe: Nr. 3298 858,
+gültig bis 9.5.2004;
+Nr. 001452904, gültig bis
+29.11.2011;
+Nr. 006283523, gültig bis
+28.6.2017.
+geboren 1964 in der
+Provinz Daraa
 
 110. Mansour Fadlallah
 Azzam
@@ -1784,16 +1780,11 @@ Shawkat)
 
 geboren am 24.10.1960
 
-118. Asma Al-Assad
-(alias Asma Fawaz
-Al Akhras)
+108. Mehran (auch
+Mahran) Khwanda
 
-geboren am 11.8.1975 in
-London, UK;
-Reisepass Nr. 707512830,
-gültig bis 22.9.2020;
-Geburtsname: Al Akhras
-
+Gesundheitsminister. Unter seiner
+Verantwortung wurden Krankenhäuser angewiesen, Demonstranten die Behandlung zu verweigern.
 Präsidialamtsminister; Berater des
 Präsidenten.
 Minister für Kommunikation und
@@ -1826,28 +1817,28 @@ dem stellvertretenden Stabschef
 für Sicherheit und Aufklärung.
 Angesichts der engen persönlichen
 Beziehung und inhärenten finanziellen Beziehung zum syrischen
-Präsidenten, Bashar Al-Assad,
-sowie zu weiteren Schlüsselfiguren des syrischen Regimes profitiert sie vom syrischen Regime
-und ist mit ihm verbunden.
-Ehefrau von Bashar Al-Assad.
-Angesichts der engen persönlichen
-Beziehung und inhärenten finanziellen Beziehung zum syrischen
-Präsidenten, Bashar Al-Assad,
-profitiert sie vom syrischen Regime und ist mit ihm verbunden.
 
 21
 
 946.231.172.7
 
-Aussenhandel
-
 Name
 (und ggf. Aliasname)
+
+Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
-Funktion bzw. Gründe
+118. Asma Al-Assad
+(alias Asma Fawaz
+Al Akhras)
+
+geboren am 11.8.1975 in
+London, UK;
+Reisepass Nr. 707512830,
+gültig bis 22.9.2020;
+Geburtsname: Al Akhras
 
 119. Manal Al-Assad
 (alias Manal Al
@@ -1855,15 +1846,11 @@ Ahmad)
 
 geboren am 2.2.1970 in
 Damaskus;
-Syrischer Reisepass Nr.
-0000000914;
-Geburtsname: Al-Jada’an
+Syrischer Reisepass
+Nr. 0000000914;
+Geburtsname: Al-Jadaan
 geboren am 1.8.1961 nahe
 Damaskus
-
-Ehefrau von Maher Al-Assad;
-profitiert als solche vom Regime
-und ist eng mit diesem verbunden.
 
 120. Imad Mohammad
 Deeb Khamis
@@ -1898,12 +1885,25 @@ geboren 1953 in Hama
 
 geboren am 1.1.1958 in
 Damaskus;
-Syrischer Reisepass Nr.
-004415063, gültig bis
+Syrischer Reisepass
+Nr. 004415063, gültig bis
 6.5.2015
 
 22
 
+Funktion bzw. Gründe
+
+Präsidenten, Bashar Al-Assad,
+sowie zu weiteren Schlüsselfiguren des syrischen Regimes profitiert sie vom syrischen Regime
+und ist mit ihm verbunden.
+Ehefrau von Bashar Al-Assad.
+Angesichts der engen persönlichen
+Beziehung und inhärenten finanziellen Beziehung zum syrischen
+Präsidenten, Bashar Al-Assad,
+profitiert sie vom syrischen Regime und ist mit ihm verbunden.
+Ehefrau von Maher Al-Assad;
+profitiert als solche vom Regime
+und ist eng mit diesem verbunden.
 Minister für Elektrizität. Verantwortlich für den Einsatz von
 Stromabschaltungen als Mittel der
 Repression.
@@ -1924,14 +1924,61 @@ verbunden.
 Staatsminister und als solcher eng
 mit der Politik des Regimes
 verbunden.
-Geschäftspartner von Ihab Makhlouf und Nizar al-Assad; gemeinsam mit Rami Makhlouf. Miteigentümer des
-Devisenunternehmens Al-Diyar
-lil- Saraafa, das die Politik der
-syrischen Zentralbank unterstützt.
+Geschäftspartner von Ihab Makhlouf und Nizar Al-Assad; gemeinsam mit Rami Makhlouf Miteigentümer des Devisenunternehmens
+Al-Diyar lil-Saraafa (alias Diar
+Electronic Services), das die
+Politik der syrischen Zentralbank
+unterstützt.
 
 946.231.172.7
 
 Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+128. Adib Mayaleh
+
+129. Salim Altoun (alias
+Saleem Altoun,
+alias Abu Shaker)
+
+130. Youssef Klizli
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+geboren 1955 in Daraa
+
+Im Rahmen seiner Tätigkeit als
+Gouverneur der Zentralbank
+Syriens verantwortlich für wirtschaftliche und finanzielle Unterstützung des syrischen Regimes.
+geboren 1940 in Caracas, Vorsitzender und Geschäftsführer
+Venezuela;
+des Konzerns Altoun Group.
+venezolanischer StaatsUnterstützt das Regime finanziell.
+bürger;
+Über die Altoun Group beteiligt an
+ID-Nr. 028173131
+einem System zur Ausfuhr syri(möglicherweise im Besitz schen Öls mit dem in die Liste
+eines venezolanischen
+aufgenommenen Unternehmen
+Passes);
+Sytrol als Einnahmequelle für das
+verfügt über einen libane- Regime.
+sischen Wohnsitz und eine
+libanesische Arbeitserlaubnis (Nr. 1486/2011)
+Assistent von Salim Altoun.
+Unterstützt das Regime finanziell.
+Helfer von Salim Altoun bei der
+Entwicklung eines Systems, über
+die Altoun Group, zur Ausfuhr
+syrischen Öls mit dem in die Liste
+aufgenommenen Unternehmen
+Sytrol als Einnahmequelle für das
+Regime.
 
 B. Unternehmen und Organisationen
 Name
@@ -1958,30 +2005,6 @@ Group)
 Military Housing
 Establishment
 (alias Milihouse)
-
-5.
-
-Direktion für
-politische Sicherheit
-Direktion für
-allgemeinen Nachrichtendienst
-Direktion für
-militärischen
-Nachrichtendienst
-Nachrichtendienst
-der Luftwaffe
-Qods-Einheit des
-IRGC (alias QudsEinheit)
-
-6.
-7.
-8.
-9.
-
-10. Mada Transport
-
-11. Cham Investment
-Group
 
 Adresse
 
@@ -2010,10 +2033,50 @@ Kontrolliert von Mohamed
 Hamcho bzw. Hamsho;
 finanziert das Regime.
 
-Unternehmen für öffentliche
-Arbeiten, kontrolliert von Riyad
-Chaliche und dem Verteidigungsministerium; finanziert das
-Regime.
+Unternehmen für öffentliche Arbeiten, kontrolliert von Riyad Chaliche und dem Verteidigungsministerium; finanziert das Regime.
+
+23
+
+946.231.172.7
+
+Name
+
+5.
+6.
+7.
+8.
+9.
+
+Adresse
+
+Direktion für
+politische Sicherheit
+Direktion für
+allgemeinen Nachrichtendienst
+Direktion für
+militärischen
+Nachrichtendienst
+Nachrichtendienst
+der Luftwaffe
+Qods-Einheit des
+IRGC (alias QudsEinheit)
+
+10. Mada Transport
+
+11. Cham Investment
+Group
+
+12. Real Estate Bank
+
+13. Addounia TV (alias
+Dounia TV)
+
+24
+
+Aussenhandel
+
+Gründe
+
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
 Unmittelbar an der Repression
@@ -2031,6 +2094,21 @@ Cham Holding
 (Sehanya daraa Highway,
 PO Box 9525;
 Tel.: +963 11 9962
+Insurance Bldg. Yousef
+Al-azmeh sqr., Damaskus,
+P.O.Box: 2337 Damaskus;
+Tel.: +963 11 2456777 und
+2218602;
+Fax: +963 11 2237938 und
+2211186;
+E-Mail:
+Publicrelations@reb.sy;
+Website: www.reb.sy
+Tel.: +963 11 5667274,
++963 11 5667271;
+Fax: +963 11 5667272;
+Website:
+http://www.addounia.tv
 
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
@@ -2049,35 +2127,23 @@ Regime finanziert.
 Wirtschaftliche Einheit, die das
 Regime finanziert.
 
-23
+Im staatlichen Eigentum stehende
+Bank, die das Regime finanziell
+unterstützt.
+
+Aufstachelung zur Gewalt gegen
+die Zivilbevölkerung in Syrien.
 
 946.231.172.7
 
+Massnahmen gegenüber Syrien
+
 Name
 
-12. Real Estate Bank
-
-Aussenhandel
+14. Cham Holding
 
 Adresse
 
-Insurance Bldg. Yousef
-Al-azmeh sqr., Damaskus,
-P.O.Box: 2337 Damaskus;
-Tel.: +963 11 2456777 und
-2218602;
-Fax: +963 11 2237938 und
-2211186;
-E-Mail:
-Publicrelations@reb.sy;
-Website: www.reb.sy
-13. Addounia TV (alias Tel.: +963 11 5667274,
-Dounia TV)
-+963 11 5667271;
-Fax: +963 11 5667272;
-Website:
-http://www.addounia.tv
-14. Cham Holding
 Cham Holding, Building
 Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq,
 P.O Box 9525;
@@ -2119,17 +2185,17 @@ sorohco@gmail.com;
 Website:
 http://sites.google.com/
 site/sorohco
-
-24
+18. Syriatel
+Thawra Street,
+Ste Building 6. Etage,
+P.O. Box 2900;
+Tel.: +963 11 6126270;
+Fax: +963 11 23739719;
+E-Mail:
+info@syriatel.com.sy;
+Website: http://syriatel.sy/
 
 Gründe
-
-Im staatlichen Eigentum stehende
-Bank, die das Regime finanziell
-unterstützt.
-
-Aufstachelung zur Gewalt gegen
-die Zivilbevölkerung in Syrien.
 
 Unter der Kontrolle von Rami
 Makhlouf; grösste Holdinggesellschaft Syriens, zieht Nutzen aus
@@ -2143,23 +2209,24 @@ und anderen Gebäuden für militärische Zwecke.
 Investitionen in örtliche Rüstungsprojekte, Herstellung von Waffenteilen und dazugehörigen Erzeugnissen; zu 100 % im Eigentum von
 Rami Makhlouf.
 
-946.231.172.7
-
-Massnahmen gegenüber Syrien
-
-Name
-
-Adresse
-
-18. Syriatel
-
 Unter der Kontrolle von Rami
 Makhlouf; unterstützt das Regime
 finanziell: zahlt im Rahmen seines
 Lizenzvertrags 50 % seines
 Gewinns an die Regierung.
 
-19.
+25
+
+946.231.172.7
+
+Name
+
+Aussenhandel
+
+Adresse
+
+19. Commercial Bank
+of Syria
 
 Im staatlichen Eigentum stehende
 Bank, die das Regime finanziell
@@ -2167,21 +2234,20 @@ unterstützt.
 
 20.
 
+Fernsehkanal, der sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
+Demonstranten beteiligt.
+
 21.
 
 22.
 
-Thawra Street,
-Ste Building 6. Etage,
-P.O. Box 2900;
-Tel.: +963 11 6126270;
-Fax: +963 11 23739719;
-E-Mail:
-info@syriatel.com.sy;
-Website: http://syriatel.sy/
-Commercial Bank
+23.
+
+24.
+
+26
+
 Zweigstelle Damaskus,
-of Syria
 Postfach 2231, Moawiya
 St., Damaskus;
 Postfach 933, Yousef
@@ -2223,11 +2289,17 @@ and Research
 Center; alias Centre
 de Recherche de
 Kaboun
+Business Lab
+Maysat Square Al Rasafi
+Street Bldg. 9,
+PO Box 7155, Damaskus;
+Tel.: +963 11 2725499;
+Fax: +963 11 2725399
+Industrial Solutions Baghdad Street 5,
+PO Box 6394, Damaskus;
+Tel./Fax: +963 11 4471080
 
 Gründe
-
-Fernsehkanal, der sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
-Demonstranten beteiligt.
 
 Tageszeitung, die sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
 Demonstranten beteiligt.
@@ -2237,15 +2309,19 @@ die unmittelbar zur Überwachung
 von Demonstranten und Repression
 gegen Demonstranten dient.
 
-25
+Scheinfirma, die zur Beschaffung
+von sensibler Ausrüstung für das
+CERS dient.
+Scheinfirma, die zur Beschaffung
+von sensibler Ausrüstung für das
+CERS dient.
 
 946.231.172.7
 
+Massnahmen gegenüber Syrien
+
 Name
 
-23. Business Lab
-
-24. Industrial Solutions
 25. Mechanical Construction Factory
 (MCF)
 26. Syronics – Syrian
@@ -2261,22 +2337,12 @@ Corporation (GPC)
 30. Al Furat Petroleum
 Company
 
-26
-
-Aussenhandel
+31. Industrial Bank
 
 Adresse
 
 Gründe
 
-Maysat Square Al Rasafi
-Street Bldg. 9,
-PO Box 7155, Damaskus;
-Tel.: +963 11 2725499;
-Fax: +963 11 2725399
-Baghdad Street 5,
-PO Box 6394, Damaskus;
-Tel./Fax: +963 11 4471080
 PO Box 35202,
 Industrial Zone,
 Al- Qadam Road,
@@ -2319,13 +2385,13 @@ Tel.: +963 11 6183333,
 Fax: +963 11 6184444,
 +963 11 31914444;
 Email: afpc@afpc.net.sy
+Dar Al Muhanisen Building, 7th Floor, Maysaloun
+Street, P.O. Box 7572
+Damaskus;
+Tel.: +963 11 222 8200,
++963 11 222 7910;
+Fax: +963 11 222 8412
 
-Scheinfirma, die zur Beschaffung
-von sensibler Ausrüstung für das
-CERS dient.
-Scheinfirma, die zur Beschaffung
-von sensibler Ausrüstung für das
-CERS dient.
 Scheinfirma, die zur Beschaffung
 von sensibler Ausrüstung für das
 CERS dient.
@@ -2346,13 +2412,14 @@ Zu 50 % im Eigentum von GPC
 stehendes Joint Venture; unterstützt
 das Regime finanziell.
 
+Staatliche Bank; beteiligt sich an
+der Finanzierung des Regimes.
+
+27
+
 946.231.172.7
 
-Massnahmen gegenüber Syrien
-
 Name
-
-31. Industrial Bank
 
 32. Popular Credit
 Bank
@@ -2371,16 +2438,14 @@ Company
 38. Dijla Petroleum
 Company
 
+28
+
+Aussenhandel
+
 Adresse
 
 Gründe
 
-Dar Al Muhanisen Building, 7th Floor, Maysaloun
-Street, P.O. Box 7572
-Damaskus;
-Tel.: +963 11 222 8200,
-+963 11 222 7910;
-Fax: +963 11 222 8412
 Dar Al Muhanisen Building, 6th Floor, Maysaloun
 Street, Damaskus;
 Tel. +963 11 222 7604,
@@ -2433,9 +2498,6 @@ der Finanzierung des Regimes.
 Staatliche Bank; beteiligt sich an
 der Finanzierung des Regimes.
 
-Staatliche Bank; beteiligt sich an
-der Finanzierung des Regimes.
-
 Tochtergesellschaft der Commercial Bank of Syria.; beteiligt sich
 an der Finanzierung des Regimes.
 
@@ -2450,18 +2512,16 @@ Joint Venture von GPC; leistet
 finanzielle Unterstützung für das
 Regime.
 
-27
-
 946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 Name
 
+Adresse
+
 39. Syrian Petroleum
 company
-
-Aussenhandel
-
-Adresse
 
 Anschrift: Dummar
 Province, Expansion
@@ -2486,8 +2546,19 @@ E-Mail:
 mahrukat@net.sy;
 Website:
 www. mahrukat.gov.sy/indexeng.php
+41. General Organisati- Salhieh Street 616, Daon of Tobacco
+maskus, Syrien
 
-28
+42. Altoun Group
+
+Altoun Group, Maaraba
+Damascus Countryside,
+North Circular Highway,
+Damaskus;
+Tel.: +963 11 5915685;
+POB 30484;
+1987 US SIC Codes; 6719;
+NACE Codes 7415
 
 Gründe
 
@@ -2499,9 +2570,26 @@ Staatliche Erdölgesellschaft.
 Unterstützt das syrische Regime
 finanziell.
 
-Massnahmen gegenüber Syrien
+Unterstützt das syrische Regime
+finanziell. Die Organisation steht
+vollständig im Eigentum des
+syrischen Staates. Ihre Gewinne,
+die u.a. aus dem Verkauf von
+Lizenzen zur Vermarktung ausländischer Tabakmarken und aus der
+Besteuerung von deren Einfuhr
+stammen, werden an den syrischen
+Staat abgeführt.
+Unterstützt das syrische Regime
+finanziell. Beteiligt an einem
+System zur Ausfuhr syrischen Öls
+mit dem in die Liste aufgenommenen Unternehmen Sytrol als Einnahmequelle für das Regime.
+
+29
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 318
 (Art. 1a Abs. 1)
 
@@ -2544,13 +2632,7 @@ Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z. B. Asphal
 
 18
 
-Eingefügt durch Ziff. III der V vom 23. Sept. 2011 (AS 2011 4483). Fassung gemäss
-Ziff. I der V des EVD vom 7. Dez. 2011, in Kraft seit 9. Dez. 2011 (AS 2011 6269).
-
-29
-
-946.231.172.7
-
 30
 
-Aussenhandel
+Eingefügt durch Ziff. III der V vom 23. Sept. 2011 (AS 2011 4483). Fassung gemäss
+Ziff. I der V des EVD vom 7. Dez. 2011, in Kraft seit 9. Dez. 2011 (AS 2011 6269).
