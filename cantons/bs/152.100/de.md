@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2151/show_as_json"
+version: "2012-06-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. April 2012)
+Vom 29. Juni 2006 (Stand 6. Juni 2012)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -216,11 +216,11 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Keiner Vorberatung bedürfen verfahrensleitende Beschlüsse des Grossen Rates und der Beschluss über die Ergreifung des Kantonsreferendums.
 
-###### § 23 Beschlussfähigkeit, Namensaufruf
+###### § 23 Beschlussfähigkeit, Präsenzfeststellung \*
 
 <sup>1</sup> Für Beschlüsse und Wahlen des Grossen Rates ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich, bei der Beschlussfassung über Begnadigungsgesuche diejenige von wenigstens 60 Mitgliedern.
 
-<sup>2</sup> Um die Beschlussfähigkeit festzustellen, kann das Präsidium jederzeit einen Namensaufruf anordnen.
+<sup>2</sup> Um die Beschlussfähigkeit zu überprüfen, kann das Präsidium jederzeit die Präsenz feststellen lassen. \*
 
 ###### § 24 Tagesordnung
 
@@ -254,13 +254,11 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Sofern Verfassung und Gesetz nichts anderes festlegen, entscheidet das einfache Mehr der Stimmen
 
-<sup>2</sup> Die Beschlussfassung über die Aufhebung der Immunität gemäss § 79 Abs. 2 der Kantonsverfassung sowie über die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 84 der Kantonsverfassung erfolgt mit Namensaufruf. Sie bedarf der Zustimmung von zwei Dritteln der anwesenden Mitglieder.
+<sup>2</sup> Die Beschlussfassung über die Aufhebung der Immunität gemäss § 79 Abs. 2 der Kantonsverfassung sowie über die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 84 der Kantonsverfassung bedarf der Zustimmung von zwei Dritteln der anwesenden Mitglieder. \*
 
 <sup>3</sup> Die Überschreitung der Vorgabe gemäss § 4 des Finanzhaushaltsgesetzes bedarf der Zustimmung von zwei Dritteln der Stimmen.
 
-###### § 30 Namentliche Abstimmung
-
-<sup>1</sup> Eine namentliche Abstimmung ist durchzuführen, falls zehn Ratsmitglieder dies schriftlich verlangen.
+###### § 30 \* …
 
 ## (2.)III. Wahlen
 
@@ -328,7 +326,7 @@ erlässt folgendes Gesetz:
 
 ###### § 41 Begnadigungsgesuche
 
-<sup>1</sup> Begnadigungsgesuche werden nach den Vorschriften des Gesetzes über Strafvollzug und Begnadigungbehandelt.
+<sup>1</sup> Begnadigungsgesuche werden nach den Vorschriften des Gesetzes über Strafvollzug und Begnadigung[^3] behandelt.
 
 # 3. Instrumentarium
 
@@ -574,7 +572,7 @@ erlässt folgendes Gesetz:
 
 ###### § 74 Begnadigungskommission
 
-<sup>1</sup> Tätigkeit und Befugnisse der Begnadigungskommission sind im Gesetz über Strafvollzug und Begnadigung geregelt.
+<sup>1</sup> Tätigkeit und Befugnisse der Begnadigungskommission sind im Gesetz über Strafvollzug und Begnadigung[^4] geregelt.
 
 ###### § 75 Disziplinarkommission für die Gerichte und die Staatsanwaltschaft
 
@@ -622,7 +620,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Die parlamentarische Untersuchungskommission ist befugt, Sachverständige beizuziehen, Augenscheine durchzuführen und von Privatpersonen schriftliche und mündliche Auskünfte einzuholen.
 
-<sup>2</sup> Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kann die parlamentarische Untersuchungskommission die förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung[^3] und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
+<sup>2</sup> Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kann die parlamentarische Untersuchungskommission die förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung[^5] und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
 
 <sup>3</sup> Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
@@ -684,7 +682,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup>
 
-- a) Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert:[^4]
+- a) Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert:[^6]
 - b) Das Reglement zu den §§ 40 und 43 des Gesetzes über die Geschäftsordnung des Grossen Rates vom 29. Juni 1983 wird aufgehoben.
 - c) Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom 24. März 1988 wird aufgehoben.
 
@@ -726,6 +724,10 @@ KB 05.07.2006
 | 07.01.2009 | 17.05.2009 | § 47 Abs. 1 | geändert | - |
 | 07.01.2009 | 17.05.2009 | § 48 | aufgehoben | - |
 | 11.02.2009 | 01.01.2010 | § 85 Abs. 1, lit. e) | eingefügt | - |
+| 07.12.2011 | 06.06.2012 | § 23 | Titel geändert | - |
+| 07.12.2011 | 06.06.2012 | § 23 Abs. 2 | geändert | - |
+| 07.12.2011 | 06.06.2012 | § 29 Abs. 2 | geändert | - |
+| 07.12.2011 | 06.06.2012 | § 30 | aufgehoben | - |
 | 14.03.2012 | 01.04.2012 | § 37 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 68 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 71 Abs. 1, lit. b) | geändert | - |
@@ -740,6 +742,10 @@ KB 05.07.2006
 | § 9 Abs. 4 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 10 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 11 | 05.12.2007 | 01.02.2009 | aufgehoben | - |
+| § 23 | 07.12.2011 | 06.06.2012 | Titel geändert | - |
+| § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 30 | 07.12.2011 | 06.06.2012 | aufgehoben | - |
 | § 35 | 07.01.2009 | 17.05.2009 | totalrevidiert | - |
 | § 37 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
 | § 46 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
@@ -754,5 +760,7 @@ KB 05.07.2006
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^3]: § 80 Abs. 2: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-[^4]: § 87: Diese Änderung wird hier nicht abgedruckt.
+[^3]: § 41: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
+[^4]: § 74: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
+[^5]: § 80 Abs. 2: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+[^6]: § 87: Diese Änderung wird hier nicht abgedruckt.
