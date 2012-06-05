@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/174870/fr"
+version: "2012-06-06"
+source: "https://www.lexfind.ch/tolv/174873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -251,8 +251,10 @@ c) si nécessaire, une évaluation psychologique complémentaire de l'élève.
 Art. 22(23) Dispense d’âge
 Des dispenses d’âge sont accordées, conformément au règlement relatif aux dispenses d’âge, du 21 décembre 2011.
 Art. 23(21) Elèves domiciliés hors du canton
-1 Les enfants dont le répondant jouit du statut de frontalier, assujetti à Genève sur le revenu de l’activité rémunérée qu’il exerce de manière permanente dans le canton, ainsi que les
-enfants genevois domiciliés hors canton peuvent être admis dans l’enseignement public genevois dans la limite des places disponibles.
+1 Peuvent être admis dans l’enseignement primaire public genevois dans la limite des places disponibles :
+a) les élèves genevois, quel que soit leur domicile;
+b) les élèves habitant en France voisine dont l'un des parents au moins est assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente
+dans le canton. (24)
 2 Les enfants non genevois domiciliés hors canton peuvent être scolarisés très exceptionnellement à Genève, selon les termes fixés par la convention intercantonale réglant la
 fréquentation d'une école située dans un autre canton que celui de domicile.
 
@@ -280,8 +282,8 @@ Art. 27 Absences
 motivée, le cas échéant, avec une pièce justificative à l’appui.(12)
 4 En cas d'absence non motivée ou dont le motif n'est pas reconnu valable, une sanction peut être infligée, soit à l'enfant, soit à ses parents. L'amende infligée aux parents ne peut en
 aucun cas dépasser 10 000 F, conformément à l'article 1, lettre a, de la loi pénale genevoise, du 17 novembre 2006, et à l'article 106 du code pénal suisse.(14)
-Art. 28 Absences de courte durée
 
+Art. 28 Absences de courte durée
 1 En principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure réglementaire. Des dérogations sont admises pour des traitements médicaux ou des
 mesures de soutien.
 2 Sauf en cas de force majeure, notamment par suite d’accident ou de maladie, aucun enfant ne peut sortir ou être envoyé hors du périmètre de l’école pendant l’horaire scolaire.
@@ -363,9 +365,9 @@ Art. 38A(18) Interventions pédagogiques
 1 Sont de la compétence de l'enseignante ou de l'enseignant les interventions pédagogiques suivantes :
 a) la notification écrite aux parents ou aux représentants légaux de la transgression commise par l'élève;
 b) la demande à l'élève de réparer sa faute dans la mesure du possible et le cas échéant de présenter ses excuses orales ou écrites;
+
 c) la rédaction par l'élève d'un travail de réflexion;
 d) l'entretien avec l'élève et ses parents ou ses représentants légaux, suivi le cas échéant d'une confirmation écrite et d'une mise en garde de l'élève;
-
 e) l'exclusion de l'élève de la classe pour 2 heures au plus, accompagnée d'une prise en charge complète dans une autre classe de l'établissement scolaire.
 2 Les interventions pédagogiques peuvent être cumulées entre elles.
 3 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
@@ -407,16 +409,17 @@ Section 2(21) Apprentissages dans les domaines et les disciplines
 Art. 41(10) Modalités d'évaluation au cycle élémentaire
 1 L'enseignante ou l'enseignant titulaire de classe, en accord avec ses collègues intervenant auprès de l'élève, évalue la progression de celui-ci dans l'acquisition des connaissances et
 des compétences requises.
-2 Dès le 3 e trimestre de la 1 re année primaire et jusqu’au 2 e trimestre de la 2 e année primaire, elle ou il évalue chaque trimestre la progression de l’élève dans les domaines
-disciplinaires et communique celle-ci aux parents. (21)
-3 Dès le 3 e trimestre de la 2 e année primaire, la progression de l’élève dans les domaines disciplinaires est évaluée selon les appréciations suivantes :
+2 Du 3 e trimestre de la 1 re année primaire au 2 e trimestre de la 2 e année primaire, elle ou il évalue chaque trimestre la progression de l’élève dans les domaines disciplinaires et
+communique celle-ci aux parents. (24)
+3 Au 3 e trimestre de la 2 e année primaire, la progression de l’élève dans les domaines disciplinaires est évaluée selon les appréciations suivantes :
 a) très satisfaisante;
 b) satisfaisante;
-c) peu satisfaisante.(21)
+c) peu satisfaisante.(24)
 Disciplines évaluées
 
-4 Dès la 3 e année primaire les disciplines suivantes font l'objet de l'évaluation de la progression de l'élève : français, mathématiques, auxquelles s'ajoutent, dès le 2 e trimestre :
-écriture-graphisme, sciences de la nature, sciences humaines et sociales, activités créatrices et manuelles et arts visuels, musique, ainsi que l’éducation physique.(21)
+4 Dès la 3 e année primaire, les disciplines suivantes font l'objet d'une évaluation de la progression de l'élève selon les appréciations figurant à l'alinéa 3 : français, mathématiques,
+auxquelles s'ajoutent, dès le 3e trimestre : écriture-graphisme, sciences de la nature, sciences humaines et sociales, activités créatrices et manuelles et arts visuels, musique, ainsi que
+l’éducation physique.(24)
 Bilan certificatif
 
 5 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant, en accord avec ses collègues intervenant auprès de l'élève, établit un bilan certificatif indiquant si
@@ -429,8 +432,8 @@ d) n'a pas atteint les connaissances et compétences requises. (21)
 Art. 42(10) Modalités d’évaluation au cycle moyen
 1 Dès la 5 e année primaire, l'évaluation des travaux de l'élève, les évaluations trimestrielles de ses apprentissages ainsi que le bilan certificatif de fin d'année font l'objet de notes allant
 de 6 (maximum) à 1 (minimum) pour les disciplines notées et d’appréciations pour les autres.(21)
-2 La note indique le niveau d'acquisition des connaissances et des compétences définies dans le plan d'études romand. (21)
-3 Le niveau d'acquisition des connaissances et des compétences requis est communiqué au moyen de l'échelle de notes suivante :
+2 La note ou l'appréciation indique le niveau d'acquisition des connaissances et des compétences définies dans le plan d'études romand. (24)
+3 Dans les disciplines évaluées au moyen d'une note, le niveau d'acquisition des connaissances et des compétences requis est communiqué au moyen de l'échelle suivante :
 Atteint avec grande aisance : 6
 Atteint avec aisance :
 
@@ -452,7 +455,7 @@ Pas du tout atteint :
 
 1
 
-La note de 4 correspond au niveau d'acquisition requis pour être promu.
+La note de 4 correspond au niveau d'acquisition requis pour être promu. (24)
 4 La note des évaluations trimestrielles du travail de l'élève résulte de la moyenne arrondie à la demi-note de ses résultats aux travaux.
 5 En fin d'année, les disciplines évaluées par des notes font l'objet d'une note certificative annuelle, obtenue par la moyenne des 3 trimestres, arrondie au dixième.
 6 Les résultats aux épreuves cantonales sont intégrés à la moyenne du 3 e trimestre.
@@ -460,13 +463,13 @@ La note de 4 correspond au niveau d'acquisition requis pour être promu.
 Disciplines notées
 
 8 Dès la 5 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I (production orale et écrite, lecture et compréhension orale), français II
-
 (grammaire, conjugaison, vocabulaire, orthographe) et mathématiques, auxquelles s'ajoutent l'allemand, dès la 6e année primaire, puis les sciences de la nature dès la 7 e année
 primaire et enfin les sciences humaines et sociales dès la 8e année primaire. (21)
-9 Les autres disciplines font l'objet d’appréciationsune fois par année, en lien avec les connaissances et compétences requises. (21)
+
+9 Les autres disciplines font l'objet d’appréciations une fois par année, en lien avec les connaissances et compétences requises. (21)
 Bilan certificatif annuel
 
-10 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciationsdans les autres disciplines, et les résultats aux épreuves
+10 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciations dans les autres disciplines, et les résultats aux épreuves
 cantonales.(21)
 Art. 43(21) Epreuves cantonales
 Des épreuves cantonales sont organisées par le département à la fin de la 4 e année, de la 6 e année et de la 8 e année primaire. Ces épreuves cantonales portent au moins sur les
@@ -493,8 +496,9 @@ en outre sur les modalités d'évaluation en vigueur, sur les conditions d'admis
 Art. 47(21) Cycle élémentaire
 1 Durant les 2 premières années primaires, le bulletin scolaire atteste les 3 réunions d'information annuelles destinées aux parents et les informe de la progression de l'élève dans ses
 apprentissages dans la vie scolaire et dans les domaines disciplinaires.
-2 Dès le 3 e trimestre de la 2 e année primaire, l'enseignante ou l'enseignant titulaire de classe y inscrit chaque trimestre la progression de l'élève dans l'acquisition des connaissances
-et des compétences requises dans chaque domaine disciplinaire ainsi que la progression de ses apprentissages dans la vie scolaire.
+2 Dès le 3 e trimestre de la 2 e année primaire, l'enseignante ou l'enseignant titulaire de classe inscrit chaque trimestre dans le bulletin scolaire la progression de l'élève dans
+l'acquisition des connaissances et des compétences requises dans chaque domaine disciplinaire, conformément aux alinéas 3 et 4 de l'article 41, ainsi que la progression de ses
+apprentissages dans la vie scolaire.(24)
 3 Le bulletin scolaire atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa 2.
 4 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant y inscrit le bilan certificatif annuel. Elle ou il mentionne la promotion, la promotion par tolérance, la
 non-promotion avec admission par dérogation, la non-promotion avec redoublement. Les promotions par tolérance et les admissions par dérogation sont obligatoirement assorties de
@@ -543,8 +547,8 @@ b) le résultat aux épreuves cantonales pour les élèves de 4 e , 6 e et 8 e p
 c) le bilan pédagogique de l'enseignante ou de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
 e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (12)
-
 3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
+
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, vocabulaire, conjugaison, orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par
@@ -785,3 +789,5 @@ a. : 4, 5, 6, 7/2, 7/3, 15, 21/3 ( d. : 21/4 >> 21/3), 42/11
 21.09.2011 29.09.2011
 23. n. : 21A; n.t. : 21, 22
 21.12.2011 29.12.2011
+24. n.t. : 23/1, 41/2, 41/3, 41/4, 42/2, 42/3, 47/2
+30.05.2012 06.06.2012
