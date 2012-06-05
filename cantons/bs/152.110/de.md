@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/2095/show_as_json"
+version: "2012-06-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/2275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2012)
+Vom 29. Juni 2006 (Stand 6. Juni 2012)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -49,7 +49,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 <sup>1</sup> Die Mitglieder sind verpflichtet, allen Sitzungen beizuwohnen.
 
-<sup>2</sup> Zu Beginn jeder Sitzung findet ein Namensaufruf statt. Wer sich innerhalb einer Viertelstunde nach der Eröffnung in die Präsenzliste eingetragen hat, gilt als anwesend.
+<sup>2</sup> Zu Beginn jeder Sitzung wird die Präsenz festgestellt. Wer sich innerhalb einer Viertelstunde nach der Eröffnung der Sitzung angemeldet hat, gilt als anwesend. \*
 
 <sup>3</sup> Die Namen der Abwesenden werden im Protokoll vermerkt.
 
@@ -81,8 +81,8 @@ erlässt folgende Ausführungsbestimmungen:
 - b) die Namen der Votierenden;
 - c) die zur Abstimmung kommenden Anträge;
 - d) sämtliche Beschlüsse; für umfangreiche Beschlüsse kann auf die Publikation im Kantonsblatt verwiesen werden;
-- e) bei Stimmenzählung die Anzahl der Stimmenden;
-- f) bei namentlicher Abstimmung und bei Namensaufruf die Namen der Stimmenden bzw. der anwesenden Ratsmitglieder;
+- e) \* die vollständigen Ergebnisse der durchgeführten Abstimmungen;
+- f) \* bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO die Namen der anwesenden Ratsmitglieder;
 - g) die zu Protokoll gegebenen Erklärungen der Mitglieder des Regierungsrates.
 
 <sup>4</sup> Das Beschlussprotokoll wird von der Präsidentin oder vom Präsidenten und von der Ersten Sekretärin oder dem Ersten Sekretär unterzeichnet.
@@ -125,11 +125,11 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Für aufwändige Zusatz- und Untersuchungsaufträge kann das Ratsbüro einem Mitglied des Grossen Rates auf sein Gesuch hin eine einmalige Entschädigung ausrichten.
 
-###### § 13 Verlust des Sitzungsgeldes \*
+###### § 13 \* Verlust des Sitzungsgeldes
 
-<sup>1</sup> Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die beim Namensaufruf zum Sitzungsbeginn nicht anwesend waren oder sich nicht rechtzeitig in die Präsenzliste eingetragen haben. \*
+<sup>1</sup> Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die bei Sitzungsbeginn nicht anwesend waren.
 
-<sup>2</sup> Er entfällt auch für Mitglieder, die bei einem vom Präsidium angeordneten Namensaufruf nicht anwesend sind.
+<sup>2</sup> Er entfällt auch für Mitglieder, die bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO nicht anwesend sind.
 
 ###### § 14 \* Fraktionsentschädigungen
 
@@ -242,11 +242,21 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>3</sup> Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
 
-###### § 30 Stimmabgabe
+###### § 30 \* Stimmabgabe
 
-<sup>1</sup> Die Stimmabgabe erfolgt in der Regel durch Handerheben. Das Präsidium stellt fest, ob das Mehr unzweifelhaft ist oder ob eine Auszählung stattzufinden hat. Diese ist auch durchzuführen, wenn ein Ratsmitglied es verlangt. Die Stimmen werden vom Ratssekretariat gezählt.
+<sup>1</sup> Die Stimmabgabe erfolgt in der Regel mit der Abstimmungsanlage.
 
-<sup>2</sup> Liegt zu einem Gegenstand nur ein einziger Antrag vor, so stellt das Präsidium dessen stillschweigende Annahme fest; bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen und über Bürgeraufnahmen ist immer abzumehren.
+<sup>2</sup> Liegt zu einem Gegenstand nur ein einziger Antrag vor, so stellt das Präsidium dessen stillschweigende Annahme fest. Bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen und über Bürgeraufnahmen ist immer abzustimmen.
+
+###### § 30a \* Ausnahmen von der elektronischen Stimmabgabe
+
+<sup>1</sup> Falls die Abstimmungsanlage nicht verfügbar ist oder das Präsidium dies anordnet, erfolgt die Stimmabgabe durch Handerheben. Das Präsidium stellt fest, ob das Mehr unzweifelhaft ist oder ob eine Auszählung stattzufinden hat. Die Stimmen werden vom Ratssekretariat gezählt
+
+<sup>2</sup> Die Stimmen sind in jedem Fall auszuzählen, wenn ein Ratsmitglied es verlangt, bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen und über Bürgeraufnahmen.
+
+<sup>3</sup> Eine namentliche Abstimmung ist durchzuführen, falls zehn Ratsmitglieder dies schriftlich verlangen
+
+<sup>4</sup> Die Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO sowie die Aufhebung der Immunität und die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 29 Abs. 2 GO werden mit namentlicher Abstimmung durchgeführt.
 
 ###### § 31 Wahlen
 
@@ -465,8 +475,6 @@ KB 05.07.2006
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.06.2006 | 09.09.2006 | Erlass | Erstfassung | KB 05.07.2006 |
-| 05.12.2007 | 01.02.2009 | § 13 | Titel geändert | - |
-| 05.12.2007 | 01.02.2009 | § 13 Abs. 1 | geändert | - |
 | 05.12.2007 | 01.02.2009 | § 14 | totalrevidiert | - |
 | 12.11.2008 | 01.02.2009 | § 26 Abs. 2 | geändert | - |
 | 12.11.2008 | 01.02.2009 | § 26 Abs. 3 | eingefügt | - |
@@ -477,22 +485,32 @@ KB 05.07.2006
 | 12.11.2008 | 01.02.2009 | § 48 | aufgehoben | - |
 | 13.10.2010 | 17.10.2010 | § 9 Abs. 2 | geändert | - |
 | 19.01.2011 | 23.01.2011 | § 22a | eingefügt | - |
+| 07.12.2011 | 06.06.2012 | § 5 Abs. 2 | geändert | - |
+| 07.12.2011 | 06.06.2012 | § 8 Abs. 3, lit. e) | geändert | - |
+| 07.12.2011 | 06.06.2012 | § 8 Abs. 3, lit. f) | geändert | - |
 | 07.12.2011 | 01.02.2012 | § 11 | totalrevidiert | - |
+| 07.12.2011 | 06.06.2012 | § 13 | totalrevidiert | - |
+| 07.12.2011 | 06.06.2012 | § 30 | totalrevidiert | - |
+| 07.12.2011 | 06.06.2012 | § 30a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
+| § 5 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 8 Abs. 3, lit. e) | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 8 Abs. 3, lit. f) | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 9 Abs. 2 | 13.10.2010 | 17.10.2010 | geändert | - |
 | § 11 | 07.12.2011 | 01.02.2012 | totalrevidiert | - |
-| § 13 | 05.12.2007 | 01.02.2009 | Titel geändert | - |
-| § 13 Abs. 1 | 05.12.2007 | 01.02.2009 | geändert | - |
+| § 13 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
 | § 22a | 19.01.2011 | 23.01.2011 | eingefügt | - |
 | § 26 Abs. 2 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 26 Abs. 3 | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 29 Abs. 2 | 12.11.2008 | 01.02.2009 | geändert | - |
+| § 30 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
+| § 30a | 07.12.2011 | 06.06.2012 | eingefügt | - |
 | § 42a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 46a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 47 Abs. 3 | 12.11.2008 | 01.02.2009 | geändert | - |
