@@ -4,8 +4,8 @@ sr: "0.672.976.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/185"
 title: "Convention du 18 juin 2010 entre la Confédération suisse et la République de Turquie en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot.)"
 lang: "fr"
-version: "2012-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/185/20120208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-185-20120208-fr-pdf-a.pdf"
+version: "2012-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/185/20120607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-185-20120607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 17 juin 20111
 Instruments de ratification échangés le 8 février 2012
 Entrée en vigueur le 8 février 2012
 
-(Etat le 8 février 2012)
+(Etat le 7 juin 2012)
 
 Le Conseil fédéral suisse
 et
@@ -63,7 +63,6 @@ RO 2012 1249
 1
 
 0.672.976.31
-
 b)
 
 Double imposition
@@ -1095,3 +1094,92 @@ Hans-Rudolf Merz
 Mehmet Şimşek
 
 20
+
+Impôts sur le revenu. Conv. avec la Turquie
+
+0.672.976.31
+
+Traduction3
+
+Accord amiable4
+concernant l’interprétation du paragraphe 6, lettre b,
+du Protocole
+Conclu le 7 juin 2012
+Entré en vigueur le 7 juin 2012
+
+Les autorités compétentes de la Confédération suisse et de la République de Turquie
+ont conclu le présent Accord amiable concernant l’interprétation du par. 6, let. b, du
+Protocole (ci-après désigné par «Protocole») de la Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en
+matière d’impôts sur le revenu5 (ci-après désignée par «Convention»), signée le
+18 juin 2010 à Berne:
+Le par. 6, let. b, du Protocole précise les éléments que les autorités compétentes de
+l’Etat requérant doivent donner à l’autorité compétente de l’Etat requis lorsqu’une
+demande de renseignements selon l’art. 25 de la Convention est déposée. Selon cette
+disposition, l’Etat requérant doit fournir, entre autres informations, (i) le nom et
+l’adresse de la personne ou des personnes faisant l’objet d’un contrôle ou d’une
+enquête et, pour autant qu’elle soit disponible, toute autre donnée facilitant l’identification de cette personne ou de ces personnes, telle que la date de naissance, l’état
+civil ou le numéro d’identification fiscale, et (v) le nom et l’adresse du détenteur
+présumé des renseignements demandés. La let. c établit que même si le par. 6, let. b
+contient des conditions importantes de procédure visant à empêcher des «pêches aux
+renseignements», ces conditions doivent néanmoins être interprétées de manière à ne
+pas entraver un échange effectif de renseignements.
+Selon ces conditions, une demande d’assistance administrative doit être satisfaite
+lorsque l’Etat requérant, en plus des données demandées selon le par. 6, let. b,
+points (ii) à (iv) du Protocole:
+a)
+
+identifie la personne ou les personnes faisant l’objet d’un contrôle ou d’une
+enquête, cette identification pouvant reposer sur d’autres éléments que le
+nom et l’adresse; et
+
+b)
+
+fournit, s’ils sont connus, le nom et l’adresse du détenteur présumé des renseignements;
+
+à moins qu’il ne s’agisse d’une «pêche aux renseignements».
+
+3
+4
+5
+
+Traduction du texte original anglais.
+RO 2012 1251
+RS 0.672.976.31
+
+21
+
+0.672.976.31
+
+Double imposition
+
+Le présent Accord amiable signé par les deux autorités compétentes est applicable à
+partir de l’entrée en vigueur de la Convention.
+
+Fait à Berne, le 7 juin 2012
+
+Fait à Ankara, le 7 juin 2012
+
+Pour
+l’autorité compétente suisse:
+
+Pour
+l’autorité compétente turque:
+
+Jürg Giraudi
+
+Mehmet Kilci
+
+Délégué aux négociations des
+conventions contre les doubles impositions
+
+Commissaire
+
+Département fédéral des finances
+Secrétariat d’Etat aux questions
+financières internationales SFI
+
+22
+
+Présidence de
+l’Administration des impôts
+Ministère des finances

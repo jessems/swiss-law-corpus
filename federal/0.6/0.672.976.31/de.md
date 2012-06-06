@@ -4,8 +4,8 @@ sr: "0.672.976.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/185"
 title: "Abkommen vom 18. Juni 2010 zwischen der Schweizerischen Eidgenossenschaft und der Republik Türkei zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Prot.)"
 lang: "de"
-version: "2012-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/185/20120208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-185-20120208-de-pdf-a.pdf"
+version: "2012-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/185/20120607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-185-20120607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Juni 20112
 Ratifikationsurkunden ausgetauscht am 8. Februar 2012
 In Kraft getreten am 8. Februar 2012
 
-(Stand am 8. Februar 2012)
+(Stand am 7. Juni 2012)
 
 Der Schweizerische Bundesrat
 und
@@ -131,8 +131,8 @@ h)
 bedeuten die Ausdrücke «Unternehmen eines Vertragsstaats» und «Unternehmen des anderen Vertragsstaats», je nachdem, ein Unternehmen, das von
 einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -261,8 +261,8 @@ d)
 
 eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten wird, für das Unternehmen Güter oder Waren einzukaufen oder Informationen zu beschaffen;
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -359,8 +359,8 @@ ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der
 Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des
 anderen Vertragsstaats beteiligt ist; oder
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 b)
 
@@ -462,8 +462,8 @@ Gewinne ganz oder teilweise aus im anderen Staat erzielten Gewinnen oder Einkün
 
 8
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 Art. 11
 
@@ -556,8 +556,8 @@ wird dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann
 
 10
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -663,8 +663,8 @@ Sportler seine Tätigkeit ausübt.
 
 12
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -768,8 +768,8 @@ die Durchführung von zwischenstaatlichen Abkommen des Bundes zur
 
 14
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -868,8 +868,8 @@ Herbeiführung einer Einigung zweckmässig, so kann ein solcher Meinungsaustausc
 
 16
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -970,10 +970,10 @@ Einhaltung einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahre
 
 [AS 1990 1362]
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
-
 0.672.976.31
+
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 Steuerjahre, die am oder nach dem 1. Januar des auf die Kündigung folgenden
 Kalenderjahres beginnen.
@@ -1032,8 +1032,8 @@ Begehren um Austausch von Informationen erst dann stellt, wenn er alle in
 seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur
 Beschaffung der Informationen ausgeschöpft hat.
 
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen. Abk. mit der Türkei
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
 
 0.672.976.31
 
@@ -1095,3 +1095,95 @@ Hans-Rudolf Merz
 Mehmet Şimşek
 
 22
+
+Vermeidung auf dem Gebiet der Steuern vom Einkommen.
+Abk. mit der Türkei
+
+Verständigungsvereinbarung
+
+0.672.976.31
+
+Übersetzung4
+5
+
+betreffend die Auslegung von Ziffer 6 Buchstabe b des Protokolls
+Abgeschlossen am 7. Juni 2012
+In Kraft getreten am 7. Juni 2012
+
+Die zuständigen Behörden der Schweizerischen Eidgenossenschaft und der Republik
+Türkei haben die folgende Verständigungsvereinbarung abgeschlossen betreffend
+die Auslegung von Ziffer 6 Buchstabe b des Protokolls (nachfolgend «Protokoll»)
+zum Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der
+Steuern vom Einkommen (nachfolgend «Abkommen»), unterzeichnet am 18. Juni
+20106 in Bern:
+Ziffer 6 Buchstabe b des Protokolls legt die Informationen fest, die die zuständige
+Behörde des ersuchenden Staats der zuständigen Behörde des ersuchten Staats zu
+übermitteln hat, wenn sie Auskünfte nach Artikel 25 des Abkommens verlangt.
+Nach dieser Bestimmung muss der ersuchende Staat unter anderem i) den Namen
+und die Adresse der in eine Untersuchung oder Überprüfung einbezogenen Person(en) und, sofern verfügbar, weitere Angaben zur Identifikation dieser Person(en)
+wie Geburtsdatum, Zivilstand oder Steuernummer sowie v) den Namen und die
+Adresse des mutmasslichen Inhabers der verlangten Informationen übermitteln.
+Buchstabe c hält fest, dass Buchstabe b wichtige verfahrenstechnische Anforderungen enthält, die «fishing expeditions» vermeiden sollen, diese Anforderungen
+aber so auszulegen sind, dass sie einen wirksamen Informationsaustausch nicht
+behindern.
+Diese Voraussetzungen sind daher so zu verstehen, dass einem Amtshilfeersuchen
+nachgekommen wird, wenn der ersuchende Staat, nebst den Informationen nach
+Ziffer 6 Buchstabe b Unterabsätze ii)–iv) des Protokolls,
+a)
+
+die in eine Untersuchung oder Überprüfung einbezogene Person identifiziert; wobei diese Identifikation auch auf andere Weise als durch Angabe
+von Namen und Adresse der betreffenden Person erfolgen kann; und,
+
+b)
+
+soweit bekannt, den Namen und die Adresse des mutmasslichen Informationsinhabers angibt,
+
+sofern das Ersuchen keine «fishing expedition» ist.
+
+4
+5
+6
+
+Übersetzung des englischen Originaltextes.
+AS 2012 4143
+SR 0.672.976.31
+
+23
+
+0.672.976.31
+
+Doppelbesteuerung
+
+Mit den Unterschriften von beiden zuständigen Behörden ist diese Verständigungsvereinbarung ab dem Tag des Inkrafttretens des Abkommens anzuwenden.
+
+Geschehen zu Bern am 7. Juni 2012
+
+Geschehen zu Ankara am 7. Juni 2012
+
+Für die
+zuständige Behörde der Schweiz:
+
+Für die
+zuständige Behörde der Türkei:
+
+Jürg Giraudi
+
+Mehmet Kilci
+
+Delegierter für Verhandlungen
+von Abkommen zur Vermeidung der
+Doppelbesteuerung
+
+Kommissar
+
+Eidgenössisches Finanzdepartement
+
+Finanzministerium
+
+Staatssekretariat
+für internationale Finanzfragen SIF
+
+24
+
+Präsidium für
+Einkommensverwaltung
