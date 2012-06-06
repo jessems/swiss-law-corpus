@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05.10"
 title: "Règlement fixant le tarif des frais en matière civile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179868/fr"
+version: "2012-06-07"
+source: "https://www.lexfind.ch/tolv/179869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31872"
 format: "pdf"
 ---
@@ -94,7 +94,7 @@ Emolument
 
 - jusqu'à 10 000 F
 
-de 500 F à 2 000 F
+de 200 F (1) à 2 000 F
 
 - de 10 001 F à 30 000 F
 
@@ -108,13 +108,16 @@ de 2 000 F à 8 000 F
 
 de 5 000 F à 30 000 F
 
-- dès 1 000 001 F à 10 000 000 F de 20 000 F à 100 000 F
+- dès 1 000 001 F à 10 000 000 F
+
+de 20 000 F à 100 000 F
+
 - dès 10 000 001 F
 
 de 100 000 F à 200 000 F
 
 Art. 18 Causes non pécuniaires
-L'émolument forfaitaire de décision est fixé entre 500 F et 50 000 F.
+L'émolument forfaitaire de décision est fixé entre 200 F (1) et 50 000 F.
 Art. 19 Récusation
 L'émolument forfaitaire pour une décision d'irrecevabilité ou de rejet d'une requête en récusation est fixé entre 300 F et 2 000 F.
 Art. 20 Intervention et appel en cause
@@ -247,7 +250,10 @@ Art. 59 Administration d'office
 2 L'émolument forfaitaire de décision ordonnant l'envoi en possession est de 300 F, majoré de 5‰ de la valeur des biens excédant 5 000 F.
 Art. 60 Dépôt de dispositions testamentaires
 1 Le dépôt de dispositions testamentaires donne lieu aux émoluments suivants :
-a) testament ou pacte successoral 250 F
+a) testament ou pacte successoral
+
+250 F
+
 b) codicille
 
 100 F
@@ -285,19 +291,21 @@ Emolument
 
 - de 75 001 F à 100 000 F
 
-de 500 F à 2 000 F
+de 200 F (1) à 2 000 F
 
 - de 100 001 F à 300 000 F
 
 de 1 000 F à 3 000 F
 
-- de 300 001 F à 1 000 000 F de 2 000 F à 8 000 F
+- de 300 001 F à 1 000 000 F
+
+de 2 000 F à 8 000 F
+
 - dès 1 000 001 F
 
 10 000 F
 
-Art. 70 Causes non pécuniaires
-L'émolument forfaitaire de décision est fixé entre 100 F et 10 000 F.
+Art. 70(1)
 
 Chapitre III Chambre des prud'hommes de la Cour de justice
 Art. 71 Causes pécuniaires
@@ -308,19 +316,21 @@ Emolument
 
 - de 50 001 F à 100 000 F
 
-de 500 F à 2 000 F
+de 200 F (1) à 2 000 F
 
 - de 100 001 F à 300 000 F
 
 de 1 000 F à 3 000 F
 
-- de 300 001 F à 1 000 000 F de 2 000 F à 8 000 F
+- de 300 001 F à 1 000 000 F
+
+de 2 000 F à 8 000 F
+
 - dès 1 000 001 F
 
 10 000 F
 
-Art. 72 Causes non pécuniaires
-L'émolument forfaitaire de décision est fixé entre 300 F et 10 000 F.
+Art. 72(1)
 
 3e partie Frais d'administration des preuves
 Art. 73 Principe
@@ -444,10 +454,18 @@ E 1 05.10
 
 R fixant le tarif des frais en matière civile
 
-Modification : néant
-
 Date d'adoption
-22.12.2010
 
 Entrée en vigueur
+
+22.12.2010
+
 01.01.2011
+
+07.06.2012
+
+07.06.2012
+
+Modifications :
+1. n.t. : 17, 18, 69, 71;
+a. : 70, 72 (ATF 2C_122/2011)
