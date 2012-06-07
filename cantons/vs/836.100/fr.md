@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "836.100"
-title: "Kantonale Verordnung über die Familienzulagen"
+title: "Kantonale Verordnung Verordnung über die Familienzulagen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95834/fr"
+version: "2012-06-08"
+source: "https://www.lexfind.ch/tolv/95836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 -1-
 
 Ordonnance cantonale
-sur les allocations familiales (OcAFam)
+cantonale sur les allocations familiales (OcAFam)
 du 14 janvier 2009
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les allocations familiales du 24 mars 2006 (LAFam) et
@@ -229,9 +229,11 @@ responsabilité encourue par les organes des caisses.
 Le cas échéant, ceux-ci peuvent être appelés par le Conseil d'Etat à fournir
 des sûretés sous forme de dépôt d'argent, de papiers-valeurs ou d'acte de
 cautionnement. A défaut, l'autorisation pourra être refusée ou retirée.
-Art. 20
-Organes de la Caisse cantonale d'allocations familiales1
+Art. 20 1
 1
+
+Organes de la Caisse cantonale d'allocations familiales
+
 L'assemblée des délégués est composée de membres en nombre égal
 d'employeurs et de leurs salariés selon le mode de répartition prévu dans les
 statuts.
@@ -244,21 +246,16 @@ La Caisse de compensation du canton du Valais dirige et gère la Caisse
 cantonale d'allocations familiales selon les dispositions de la loi d'application
 de la loi fédérale sur l'assurance-vieillesse et survivants, compte tenu des
 statuts qui délimitent rôle et les compétences des organes.
-Art. 21
+
+836.100
+-5Art. 21
 Obligations résultant de la dissolution
 1
 Les statuts ou règlements des caisses d'allocations familiales prévoient les
 conditions de leur dissolution et de leur liquidation.
-1
-
-Nouvelle teneur selon ch. I de la modification du 23 juin 2010. En vigueur depuis le 1erjanv. 2011 (BO No.
-27/2011)
-
-836.100
--5La caisse dont la dissolution est envisagée doit poursuivre son activité
-jusqu'à la fin de l'année.
 2
-
+La caisse dont la dissolution est envisagée doit poursuivre son activité
+jusqu'à la fin de l'année.
 Art. 22
 Contrôle d'affiliation
 1
@@ -495,37 +492,14 @@ a) les moyens financiers à disposition;
 
 836.100
 -9b) la situation familiale des personnes concernées.
-Art. 46
-Revenu déterminant
-1
-Le revenu déterminant le droit à l'allocation correspond au revenu net avant
-les déductions personnelles du bordereau d'impôt de la période fiscale prise en
-compte, auquel s'ajoute le cinq pour cent de la fortune revalorisée nette. Les
-éléments de revenu et de fortune acquis à l'étranger sont pris en compte dans
-le calcul de revenu déterminant.
-2
-Pour les personnes domiciliées dans le canton imposées à la source, le revenu
-correspond au 80 pour cent du revenu brut soumis à l'impôt l'année précédente
-ou l'année en cours auquel s'ajoutent les éléments de fortune.
-Art. 47
-Fortune
-1
-La fortune revalorisée nette correspond à la fortune fiscale revalorisée brute
-diminuée des dettes et des déductions forfaitaires. La valeur des bâtiments est
-réévaluée sur la base d'un coefficient fixé par le Conseil d'Etat.
-2
-Les familles dont la fortune revalorisée brute excède un montant fixé par le
-Conseil d'Etat n'ont pas droit aux prestations du fonds.
-Art. 48
-Déductions
-Sont déduites du revenu déterminant les pensions alimentaires versées en
-vertu du droit de la famille ou d'une convention et les prestations en capital.
+Art. 46 à 48 2
+Abrogés
 Art. 49
 Détermination du droit
 1
-Les dispositions applicables pour le calcul de l'impôt cantonal sont retenues
-pour la détermination du droit aux prestations du fonds, sous réserve des
-dispositions ci-après.
+Les dispositions sur le revenu déterminant, la fortune et les déductions
+correspondent à celles applicables en matière de réduction des primes de
+l’assurance-maladie de base. 2
 2
 La situation familiale déterminante est celle qui prévaut au 31 décembre de
 l'année précédant celle pour laquelle l'allocation de ménage est due.
@@ -550,9 +524,8 @@ Modalités
 1
 Le droit à l'allocation de ménage est déterminé en principe automatiquement
 sur la base des données fiscales.
-
-836.100
-- 10 Le droit des personnes seules ou couples avec charge d'enfant qui ont fait
+2
+Le droit des personnes seules ou couples avec charge d'enfant qui ont fait
 valoir leurs attestations en vue de bénéficier des subventions destinées à la
 réduction des primes d'assurance maladie, est examiné automatiquement.
 3
@@ -560,8 +533,6 @@ Les personnes seules ou couples avec charge d'enfant domiciliés dans le
 canton pour qui les données fiscales font défaut doivent présenter une
 demande auprès de l'administration du fonds jusqu'au 30 septembre de l'année
 pour laquelle les prestations sont demandées.
-2
-
 Art. 53
 Notification
 1
@@ -574,7 +545,9 @@ Art. 54
 Versement des prestations
 Pour autant que le droit à la prestation ait pu être fixé, l'allocation annuelle de
 ménage est versée uniquement en Suisse, en décembre, sur un compte postal
-ou bancaire de l'assuré. A défaut d'indications nécessaires au paiement sur un
+
+836.100
+- 10 ou bancaire de l'assuré. A défaut d'indications nécessaires au paiement sur un
 compte, les frais seront déduits de l'allocation.
 Art. 55
 Contributions au financement
@@ -608,9 +581,7 @@ règlement final intervient en fin d'exercice, sur la base de la facture établi
 la Caisse de compensation du canton du Valais.
 2
 Les frais d'administration sont inclus dans les dépenses du fonds.
-
-836.100
-- 11 Art. 58
+Art. 58
 Organe de révision
 L'organe de révision de la Caisse de compensation du canton du Valais
 procède au contrôle de la gestion du Fonds pour la famille. Il adresse son
@@ -628,7 +599,9 @@ Art. 60
 Caisses d'allocations familiales concernées
 Participent obligatoirement à la surcompensation toutes les caisses
 d'allocations familiales admises dans le canton.
-Art. 61
+
+836.100
+- 11 Art. 61
 Données nécessaires
 1
 Chaque année jusqu'au 31 mai de l'année suivante, les caisses d'allocations
@@ -665,9 +638,7 @@ Pour une caisse donnée, le montant faisant l'objet de la surcompensation
 correspond au 80 pour cent de la différence entre son taux de financement et
 le taux moyen de toutes les caisses d'allocations familiales, multipliée par la
 somme de ses salaires AVS.
-
-836.100
-- 12 Exemples:
+Exemples:
 taux de financement de la caisse A: 4%
 taux de financement de la caisse B: 3.2%
 taux de financement moyen: 3.5%
@@ -687,7 +658,9 @@ lorsque les données définitives sont connues.
 2
 En règle générale, les contributions sont perçues en trois tranches annuelles
 égales sur un compte bancaire pour le 10 avril, le 10 juillet et le 10 novembre.
-Les subventions sont versées pour le 30 avril, le 30 juillet et le 30 novembre.
+
+836.100
+- 12 Les subventions sont versées pour le 30 avril, le 30 juillet et le 30 novembre.
 3
 La différence entre les montants définitifs et les montants provisoires donne
 lieu à des intérêts compensatoires. Les intérêts sont calculés sur la base du
@@ -720,9 +693,7 @@ réceptionner et contrôler les données;
 b) calculer les montants provisoires faisant l'objet de la surcompensation;
 c) établir les décomptes sur la base des montants définitifs de la dernière
 année connue;
-
-836.100
-- 13 d) percevoir les contributions et reverser les subventions aux caisses
+d) percevoir les contributions et reverser les subventions aux caisses
 d'allocations familiales;
 e) tenir la comptabilité et gérer la réserve de fluctuation du fonds;
 f) établir le rapport de gestion annuel à l'intention du Conseil de surveillance
@@ -741,6 +712,9 @@ Organe de révision
 L'organe de révision de la Caisse de compensation du canton du Valais
 procède au contrôle de la gestion du fonds. Il adresse son rapport de contrôle
 au Conseil de surveillance et au Conseil d'Etat.
+
+836.100
+- 13 -
 
 Chapitre 5: Service cantonal des allocations familiales
 Art. 69
@@ -777,9 +751,7 @@ Nouvelles caisses d'allocations familiales
 Les nouvelles caisses d'allocations familiales qui se font reconnaître et les
 nouvelles caisses d'allocations familiales gérées par des caisses AVS qui
 s'annoncent, ne peuvent affilier que des nouveaux employeurs ou
-
-836.100
-- 14 indépendants non assujettis sous l'ancien droit durant deux ans à partir de
+indépendants non assujettis sous l'ancien droit durant deux ans à partir de
 l'entrée en vigueur de la LALAFam.
 Art. 72
 Dispositions transitoires
@@ -798,4 +770,23 @@ Ainsi arrêté en Conseil d'Etat à Sion, le 14 janvier 2009.
 Le président du Conseil d'Etat: Jean-Michel Cina
 Le chancelier d'Etat: Henri v. Roten
 
+836.100
+- 14 Intitulé et modifications
+1
+
+Modification du 23.06.2010
+2
+Modification du 23.05.2012
+
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 2009, 161
+BO No 27/2010
+BO No 23/2012
+
+Entrée en
+vigueur
+1.01.2009
+1.01.2011
+8.06.2012
