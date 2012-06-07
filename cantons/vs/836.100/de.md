@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "836.100"
-title: "Kantonale Verordnung über die Familienzulagen"
+title: "Kantonale Verordnung Verordnung über die Familienzulagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95834/de"
+version: "2012-06-08"
+source: "https://www.lexfind.ch/tolv/95836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 -1-
 
 Kantonale Verordnung
-über die Familienzulagen (kFamZV)
+Verordnung über die Familienzulagen (kFamZV)
 vom 14. Januar 2009
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Familienzulagen vom 24. März 2006
@@ -239,9 +239,11 @@ Der Staatsrat kann von den Kassenorganen verlangen, dass sie Sicherheiten
 leisten in Form von Geldanlagen, Wertpapieren oder Bürgerschaftsleistungen.
 In Ermangelung dieser Sicherheit kann die Anerkennung verweigert oder
 zurückgezogen werden.
-Art. 20
-Organe der kantonalen Familienzulagekasse1
+Art. 20 1
 1
+
+Organe der kantonalen Familienzulagekasse
+
 Die Delegiertenversammlung setzt sich zusammen aus gleichviel Vertretern
 der Arbeitgeber und Arbeitnehmer gemäss der in den Statuten vorgesehenen
 Art der Verteilung.
@@ -260,9 +262,6 @@ des
 Ausführungsgesetzes zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung unter Einhaltung der Statuten, welche die
 Aufgaben und Kompetenzen der Organe bestimmen.
-1
-
-Fassung gemäss Ziff. I der Änderung vom 23. Juni 2010, in Kraft seit dem 1. Jan. 2011 (Abl. Nr. 27/2010)
 
 836.100
 -5Art. 21
@@ -521,53 +520,24 @@ Der Staatsrat bestimmt jährlich die Einkommensgrenzen zur Berechtigung
 der Haushaltungszulage. Er stützt sich dafür besonders auf:
 a) die zur Verfügung stehenden finanziellen Mittel;
 b) die familiären Verhältnisse der betreffenden Personen.
-Art. 46
-Massgebendes Einkommen
-1
-Das massgebende Einkommen für den Anspruch auf die Zulage entspricht
-dem reinen Einkommen vor Vornahme der persönlichen Abzüge, gemäss der
-letzten berücksichtigten Steuerveranlagung, zu dem fünf Prozent des
-aufgewerteten Nettovermögens hinzugerechnet werden. Die im Ausland
-erworbenen Einkommens- und Vermögenselemente werden in der
-Berechnung des massgebenden Einkommens mitberücksichtigt.
-2
-Für die an der Quelle besteuerten Personen entspricht das Einkommen
-80 Prozent des im Vorjahr oder im laufenden Jahr steuerbaren
-Bruttoeinkommens, erhöht durch die Vermögenselemente.
-Art. 47
-Vermögen
-1
-Das aufgewertete Nettovermögen entspricht dem neu eingeschätzten
-Bruttovermögen, abzüglich Schulden und Pauschalabzüge. Der Wert der
-Gebäude wird aufgrund eines durch den Staatsrat festgesetzten Koeffizienten
-neu eingeschätzt.
-2
-Familien, dessen aufgewertetes Bruttovermögen einen durch den Staatsrat
-festgesetzten Betrag überschreitet, haben kein Anrecht auf Leistungen des
-Fonds.
-Art. 48
-Abzüge
-Vom massgebenden Einkommen werden die kraft des Familienrechts oder
-einer Vereinbarung bezahlten Unterhaltsbeiträge sowie die Kapitalleistungen
-abgezogen.
+Art. 46 bis 48 2
+Aufgehoben
 Art. 49
 Anspruchsbedingungen
 1
-Für die Festsetzung des Anspruchs auf Leistungen des Fonds werden die
-Berechnungsbestimmungen der Kantonssteuer berücksichtigt, unter Vorbehalt
-der nachstehenden Bestimmungen.
+Die Bestimmungen im Zusammenhang mit dem massgebenden Einkommen,
+mit dem Vermögen und mit den Abzügen entsprechen denjenigen, die im
+Bereich der Prämienverbilligungen der obligatorischen Krankenversicherung
+anwendbar sind. 2
 2
 Massgebend ist das familiäre Verhältnis am 31. Dezember des
 vorhergehenden Jahres, für welches die Haushaltungszulage geschuldet ist.
 3
 Änderungen der familiären oder persönlichen Verhältnisse, welche im
 Verlaufe des Jahres eintreten, werden im folgenden Jahr berücksichtigt.
-
-836.100
-- 10 Der Anspruch auf die Haushaltungszulage besteht nur noch, wenn die
-Familie am 30. September im Wallis wohnhaft ist.
 4
-
+Der Anspruch auf die Haushaltungszulage besteht nur noch, wenn die
+Familie am 30. September im Wallis wohnhaft ist.
 Art. 50
 Meldepflicht
 Der Anspruchsberechtigte oder sein gesetzlicher Vertreter hat der
@@ -591,7 +561,9 @@ geltend gemacht haben, wird automatisch überprüft.
 Die im Kanton wohnhaften Alleinstehenden oder Ehepaare mit Kinderlasten,
 die keine Steuerangaben haben, müssen ein Gesuch bis zum 30. September
 des Jahres, für welches die Leistungen geltend gemacht werden, bei der
-zuständigen Fondsverwaltung einreichen.
+
+836.100
+- 10 zuständigen Fondsverwaltung einreichen.
 Art. 53
 Zustellung
 1
@@ -621,9 +593,7 @@ Anzahlungen vor Erstellung der Jahresrechnung verlangt werden.
 4
 Für Kassen, die sich weigern den Beitrag zu bezahlen, finden die
 Bestimmungen der Artikel 18 und 20 des Gesetzes Anwendung.
-
-836.100
-- 11 Art. 56
+Art. 56
 Aufgaben des Familienfonds
 Der Familienfonds muss insbesondere:
 a) alle nötigen Arbeiten ausführen, die für die Festsetzung des
@@ -648,6 +618,9 @@ Revisionsorgan
 Das Revisionsorgan der Ausgleichskasse des Kantons Wallis kontrolliert die
 Verwaltung des Familienfonds. Es stellt den Kontrollbericht dem Aufsichtsrat
 und dem Staatsrat zu.
+
+836.100
+- 11 -
 
 4. Kapitel:
 
@@ -677,9 +650,7 @@ c) die bei den Arbeitgebern einkassierten Beiträge.
 Der Ausgleichsfonds kann nötigenfalls Bescheinigungen einholen, welche
 die Richtigkeit der Angaben nachweisen, oder ergänzende Kontrollen auf
 Kosten der Kassen anfordern.
-
-836.100
-- 12 Art. 62
+Art. 62
 Ausgleichsprinzipien
 1
 Der Finanzierungssatz jeder Kasse entspricht dem Betrag der während des
@@ -714,7 +685,9 @@ durchschnittlicher Finanzierungssatz: 3.5%
 der Kasse A;
 => Beitrag der Kasse B: 80% x (3.5% -3.2%) = 0.24% der AHV-Löhne der
 Kasse B.
-Art. 63
+
+836.100
+- 12 Art. 63
 Berechnungsmodalitäten
 1
 Im Oktober jedes Jahres setzt der Ausgleichsfonds für das folgende Jahr den
@@ -741,9 +714,7 @@ Zahlungsverzug der Beiträge
 Die Kassen, die ihre Beiträge nicht innert den festgesetzten Fristen bezahlen,
 müssen zusätzlich zu den Mahnspesen Verzugszinsen entrichten. Der Satz des
 Verzugszinses wird um ½ Prozent höher berechnet als derjenige Satz, der von
-
-836.100
-- 13 der Walliser Kantonalbank für das dem Ausgleichsfonds entsprechende
+der Walliser Kantonalbank für das dem Ausgleichsfonds entsprechende
 Darlehen festgesetzt wurde.
 2
 Im Falle von wiederholten Verspätungen oder von Nichtzahlung, sind die
@@ -767,7 +738,9 @@ d) die Beiträge einkassieren und die Subventionen wieder den Kassen
 e) die Buchhaltung führen und die Reserve des Fonds verwalten;
 f) den jährlichen Verwaltungsbericht zuhanden des Aufsichtsrats und des
 Staatsrates erstellen.
-Art. 67
+
+836.100
+- 13 Art. 67
 Verwaltungskosten
 1
 Der Ausgleichsfonds leistet an die Ausgleichskasse des Kantons Wallis
@@ -793,9 +766,6 @@ Der Kanton leistet an die Ausgleichskasse des Kantons Wallis vierteljährliche
 Vorauszahlungen, die für die Deckung der vorgesehenen Ausgaben bestimmt
 sind. Die Schlussabrechnung erfolgt auf Ende des Rechnungsjahres aufgrund
 der von der Ausgleichskasse des Kantons Wallis erstellten Rechnung.
-
-836.100
-- 14 -
 
 6. Kapitel:
 
@@ -832,7 +802,9 @@ von AHV-Kassen geführten Familienzulagekassen die sich anmelden, können
 nur neue Arbeitgeber oder dem alten Recht nicht unterstellte
 Selbständigerwerbende während zwei Jahren ab dem Inkrafttreten des
 AGFamZG anschliessen können.
-Art. 72
+
+836.100
+- 14 Art. 72
 Übergangsbestimmungen
 Die durch das neue Recht vorgesehenen Fristen sind ab dem 1. Januar 2009
 anwendbar. Das alte Recht hat noch Gültigkeit für Situationen vor dem 1.
@@ -848,5 +820,21 @@ Januar 2009 in Kraft zu treten.
 So beschlossen im Staatsrat zu Sitten, am 14. Januar 2009.
 Der Präsident des Staatsrates: Jean-Michel Cina
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+1
+2
 
 Powered by TCPDF (www.tcpdf.org)
+
+Änderung vom 23.06.2010
+Änderung vom 23.05.2012
+
+Veröffentlichung
+GS/VS 2009, 170
+Abl. Nr. 27/2010
+Abl. Nr. 23/2012
+
+Inkrafftreten
+1.01.2009
+1.01.2011
+8.06.2012
