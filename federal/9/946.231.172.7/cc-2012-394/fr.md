@@ -1,0 +1,3652 @@
+---
+jurisdiction: "CH"
+sr: "946.231.172.7"
+eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
+title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
+lang: "fr"
+version: "2012-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120609-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+instituant des mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+du 8 juin 2012 (Etat le 9 juin 2012)
+
+Le Conseil fédéral suisse,
+vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
+arrête:
+
+Section 1
+
+Définitions
+
+Art. 1
+Au sens de la présente ordonnance, on entend par:
+a.
+
+avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+créances monétaires, les lettres de change, les mandats ou autres moyens de
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties
+d’exécution de contrats ou autres engagements financiers; les accréditifs, les
+connaissements, les contrats d’assurance, les documents de titrisation de
+parts à des fonds ou à d’autres ressources financières et tout autre instrument
+de financement des exportations;
+
+b.
+
+gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
+l’utilisation des avoirs, à l’exception des actions administratives normales
+effectuées par des instituts financiers;
+
+c.
+
+ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+
+d.
+
+gel des ressources économiques: toute action visant à empêcher l’utilisation
+de ressources économiques afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location
+ou leur hypothèque;
+
+e.
+
+personne ou entité syrienne:
+1. l’Etat syrien ou toute autorité publique de cet Etat,
+2. toute personne physique résidant ou domiciliée en Syrie,
+3. toute personne morale ou toute entité ayant son siège en Syrie,
+
+RO 2012 3489
+1
+RS 946.231
+
+1
+
+946.231.172.7
+4.
+
+f.
+
+Commerce extérieur
+
+toute personne morale ou toute entité à l’intérieur ou à l’extérieur de la
+Syrie, détenue ou contrôlée directement ou indirectement par une ou
+plusieurs des personnes ou des entités susmentionnées.
+
+banque syrienne:
+1. une banque ayant son siège en Syrie, y compris la Banque centrale de
+Syrie,
+2. les succursales et filiales d’une banque ayant son siège en Syrie,
+3. une banque n’ayant pas son siège en Syrie, mais qui est contrôlée par
+des personnes ou des entités ayant leur siège en Syrie.
+
+Section 2
+
+Restrictions des échanges
+
+Art. 2
+
+Interdiction de fournir des biens d’équipement militaires
+et des biens utilisés à des fins de répression interne
+
+1 La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires
+de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
+militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
+rechange, à destination de la Syrie ou à des fins d’utilisation en Syrie sont interdits.
+2 La vente, la fourniture, l’exportation et le transit des biens cités à l’annexe 1 sus-
+
+ceptibles d’être utilisés à des fins de répression interne, à destination de la Syrie ou à
+des fins d’utilisation en Syrie sont interdits.
+3 La fourniture de services de toute sorte, y compris les services financiers, les
+
+services de courtage et le conseil technique, ainsi que l’octroi de moyens financiers
+liés à la vente, à la fourniture, à l’exportation, au transit, à la fabrication ou à
+l’utilisation des biens cités aux al. 1 et 2 sont interdits.
+4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
+
+compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
+exceptions aux interdictions prévues aux al. 1 à 3 pour:
+a.
+
+des biens et services destinés exclusivement au soutien des observateurs
+militaires des forces des Nations Unies ou à être utilisés par cette dernière;
+
+b.
+
+des équipements militaires non létaux destinés exclusivement à un usage
+humanitaire ou de protection ou à des programmes des Nations Unies, de
+l’Union européenne ou de la Confédération pour la mise en place
+d’institutions ou pour des opérations de gestion de crise;
+
+c.
+
+des armes de chasse et de sport, ainsi que leurs munitions, accessoires et pièces de rechange.
+
+5 Les interdictions prévues aux al. 1 à 3 ne s’appliquent pas à l’exportation tempo-
+
+raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
+personnel des Nations Unies, de l’Union européenne ou de la Confédération, les
+représentants des médias et les agents humanitaires, pour leur usage personnel.
+
+2
+
+Mesures à l’encontre de la Syrie
+
+Art. 3
+
+946.231.172.7
+
+Interdictions concernant le pétrole et les produits pétroliers
+
+1 Il est interdit:
+
+a.
+
+d’importer ou de transporter le pétrole et les produits pétroliers cités à
+l’annexe 2 si ceux-ci sont originaires de Syrie ou ont été exportés de Syrie;
+
+b.
+
+d’acheter le pétrole et les produits pétroliers cités à l’annexe 2 si ceux-ci se
+trouvent en Syrie ou en sont originaires.
+
+2 Il est interdit de fournir, directement ou indirectement, un financement ou une aide
+
+financière, y compris des produits financiers dérivés, ainsi que des produits
+d’assurance et de réassurance, en lien avec les activités visées à l’al. 1.
+3 Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à l’achat de pétrole et
+
+de produits pétroliers exportés depuis la Syrie avant le 24 septembre 2011.
+4 Il est interdit d’octroyer un prêt ou un crédit à une personne ou une entité syrienne
+
+exerçant des activités d’exploration, de production ou de raffinage de pétrole. Cette
+interdiction ne s’applique pas aux contrats conclus avant le 1er octobre 2011.
+5 Il est interdit d’acquérir ou d’augmenter une participation dans une personne ou
+
+entité syrienne participant à des activités d’exploration, de production ou de raffinage de pétrole et de créer une coentreprise avec elle. Cette interdiction ne
+s’applique pas aux contrats conclus avant le 1er octobre 2011.
+Art. 4
+
+Interdictions concernant les équipements ou les technologies
+permettant l’exploration et la production de pétrole et de gaz naturel,
+le raffinage du pétrole et la liquéfaction du gaz naturel
+
+1 La vente, la livraison, l’exportation et le transit des équipements et des technolo-
+
+gies cités à l’annexe 3, à destination de personnes ou d’entités syriennes ou destinés
+à un usage en Syrie sont interdits.
+2 Il est interdit de fournir une assistance technique, des services de courtage ou un
+
+financement en relation avec les activités visées à l’al. 1.
+3 Le SECO peut accorder des dérogations aux interdictions formulées aux al. 1 à 2
+
+pour permettre d’honorer des contrats existants, après consultation des services
+compétents du DFAE.
+Art. 5
+
+Interdictions concernant la production d’électricité
+
+1 Il est interdit d’octroyer des prêts ou des crédits et de fournir une assistance techni-
+
+que ou des aides financières destinés à la construction de nouvelles centrales à des
+personnes ou des entités syriennes impliquées dans la construction de nouvelles
+centrales visant la production d’électricité.
+2 Il est interdit d’acquérir ou d’augmenter une participation à des personnes ou des
+
+entités syriennes qui participent à la construction de nouvelles centrales pour la
+production d’électricité en Syrie et de créer des coentreprises avec elles.
+
+3
+
+946.231.172.7
+
+Commerce extérieur
+
+3 La vente, la livraison, l’exportation et le transit à destination de la Syrie des équi-
+
+pements et des technologies cités à l’annexe 4 devant servir pour la construction de
+nouvelles centrales pour la production d’électricité sont interdits.
+4 Il est interdit de fournir une assistance technique et une aide financière en relation
+
+avec la vente, la livraison, l’exportation et le transit d’équipement et de technologie
+visés à l’annexe 4.
+5 Le SECO peut accorder des dérogations aux interdictions formulées aux al. 3 et 4
+
+pour permettre d’honorer des contrats existants, après consultation des services
+compétents du DFAE.
+Art. 6
+
+Interdictions concernant les équipements, technologies et logiciels
+destinés à être utilisés pour la surveillance
+
+1 Il est interdit de vendre, de fournir, de transférer ou d’exporter, à des personnes ou
+
+des entités syriennes, des équipements, des technologies et des logiciels énumérés à
+l’annexe 5 et pouvant servir à la surveillance ou à l’interception des communications
+téléphoniques ou Internet.
+2 Il est interdit de fournir une assistance technique, des services de courtage ou un
+
+financement en rapport avec la vente, la fourniture, l’exportation, le transfert, la
+mise à disposition, la fabrication, l’entretien ou l’utilisation des biens visés à l’al. 1.
+3 Il est interdit de fournir des services de surveillance ou d’interception des commu-
+
+nications téléphoniques ou Internet à des personnes ou des entités syriennes ou à des
+personnes ou des entités agissant selon leurs instructions.
+4 Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
+des dérogations aux interdictions prévues aux al. 1 et 2, dans la mesure où les biens
+et services concernés ne servent pas à la surveillance ou à l’interception de communications téléphoniques ou Internet.
+
+Art. 7
+
+Interdictions concernant les pièces et les billets
+
+Il est interdit de fournir, de vendre ou de faire parvenir d’une autre manière à la
+Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie
+syrienne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou
+une assistance technique dans ce cadre.
+Art. 8
+
+Interdictions concernant les métaux précieux et les diamants
+
+Il est interdit:
+
+4
+
+a.
+
+de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des métaux précieux et des diamants figurant sur la liste de l’annexe 6
+au gouvernement syrien, à ses organismes, entreprises et agences publics, à
+la Banque centrale de Syrie et à toute personne ou entité agissant pour leur
+compte, selon leurs instructions, ou contrôlée par eux;
+
+b.
+
+d’acheter, d’importer ou de transporter, directement ou indirectement, des
+métaux précieux et des diamants figurant sur la liste de l’annexe 6 au gou-
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+vernement syrien, à ses organismes, entreprises et agences publics, à la Banque centrale de Syrie et à toute personne ou entité agissant pour leur compte,
+selon leurs instructions, ou contrôlée par eux;
+c.
+
+Art. 9
+
+de fournir des services de courtage ou un financement pour les activités
+visées aux let. a et b.
+Interdictions concernant la livraison d’articles de luxe
+
+Il est interdit de vendre, de fournir, d’exporter et de transférer en Syrie les articles de
+luxe figurant à l’annexe 8.
+
+Section 3
+Gel des valeurs patrimoniales et interdiction de mise à disposition
+Art. 10
+
+Gel des avoirs et des ressources économiques
+
+1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
+
+sonnes physiques, entreprises et entités citées à l’annexe 7 sont gelés.
+2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
+
+visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
+3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
+
+comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
+a.
+
+d’éviter des cas de rigueur;
+
+b.
+
+d’honorer des contrats existants;
+
+c.
+
+d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale; ou
+
+d.
+
+de sauvegarder des intérêts suisses.
+
+4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
+
+économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
+économiques gelés détenus par la Banque centrale de Syrie, ou autoriser la mise à
+disposition d’avoirs et de ressources économiques destinées à la Banque centrale de
+Syrie pour permettre:
+a.
+
+d’approvisionner en liquidités des établissements financiers ou de crédit
+pour le financement de transactions commerciales;
+
+b.
+
+d’honorer les crédits commerciaux;
+
+c.
+
+d’honorer les contrats commerciaux, dans la mesure où le paiement ne favorise pas une activité interdite au sens de la présente ordonnance.
+
+5 Le SECO autorise les dérogations prévues aux al. 3 et 4 après avoir consulté les
+
+services compétents du DFAE et du Département fédéral des finances (DFF).
+
+5
+
+946.231.172.7
+Art. 11
+
+Commerce extérieur
+
+Interdictions concernant la Banque européenne d’investissement
+
+Les paiements de la Banque européenne d’investissement dans le cadre d’un accord
+de prêt existant conclu avec l’Etat syrien ou une autorité de l’Etat syrien sont interdits.
+Art. 12
+
+Interdictions concernant les obligations d’Etat ou garanties par l’Etat
+
+1 Il est interdit de vendre ou d’acheter des obligations de l’Etat syrien ou garanties
+
+par l’Etat syrien émises après l’entrée en vigueur de la présente ordonnance, directement ou indirectement à:
+a.
+
+la Syrie ou à son gouvernement et à ses organismes, entreprises et agences
+publics;
+
+b.
+
+une banque syrienne;
+
+c.
+
+une personne physique ou morale, ou à une entité agissant pour le compte ou
+selon les instructions d’une personne morale ou d’une entité visée à la let. a
+ou b;
+
+d.
+
+une personne morale ou à une entité détenue par ou sous le contrôle d’une
+personne ou d’une entité visée à la let. a, b, ou c.
+
+2 Il est interdit de fournir des services de courtage relatifs à des obligations garanties
+
+par l’Etat émises après l’entrée en vigueur de la présente ordonnance à une personne
+ou à une entité visée à l’al. 1.
+3 Il est interdit d’assister une personne ou une entité visée à l’al. 1 lors de l’émission
+
+d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre service
+relatif à celles-ci.
+Art. 13
+
+Relations bancaires interdites avec la Syrie
+
+1 Il est interdit aux banques:
+
+a.
+
+d’ouvrir un compte auprès d’une banque syrienne;
+
+b.
+
+de nouer une nouvelle relation bancaire avec une banque syrienne;
+
+c.
+
+d’ouvrir une représentation, une succursale ou une filiale en Syrie;
+
+d.
+
+de créer une coentreprise avec une banque syrienne.
+
+2 Les banques syriennes ont l’interdiction:
+
+6
+
+a.
+
+d’ouvrir une représentation, une succursale ou une filiale;
+
+b.
+
+d’acquérir une participation ou toute autre part de capital dans une banque.
+
+Mesures à l’encontre de la Syrie
+
+Art. 14
+
+946.231.172.7
+
+Interdictions concernant les produits d’assurance et de réassurance
+
+1 Il est interdit de conclure, de prolonger ou de reconduire des conventions d’assu-
+
+rance ou de réassurance avec:
+a.
+
+la Syrie ou son gouvernement et ses organismes, entreprises et agences
+publics;
+
+b.
+
+une personne physique ou morale ou une entité agissant pour le compte ou
+selon les instructions d’une personne morale ou d’une entité visée à la let. a.
+
+2 L’al. 1 ne s’applique pas à la livraison de services d’assurance obligatoire ou de
+
+responsabilité civile aux personnes et entités syriennes établies en Suisse et à la
+fourniture de services d’assurance aux représentations diplomatiques et consulaires
+en Suisse.
+3 L’al. 1, let. b, ne s’applique pas à la livraison de services d’assurance à des particu-
+
+liers, ni aux services de réassurance connexes.
+4 L’al. 1, let. b, ne s’applique pas à la livraison de services d’assurance ou de réassu-
+
+rance au propriétaire d’un navire, d’un aéronef ou d’un véhicule affrété ou loué par
+une personne ou une entité visée à l’al. 1, let. a.
+5 Les contrats d’assurance ou de réassurance conclus avant l’entrée en vigueur de la
+
+présente ordonnance peuvent être honorés.
+
+Section 4
+
+Autres restrictions
+
+Art. 15
+
+Interdictions concernant les vols de fret
+
+1 L’accès aux aéroports suisses est interdit à tous les vols de fret effectués par des
+
+transporteurs syriens, à l’exception des vols mixtes pour les passagers et le fret.
+2 Les vols de fret à but humanitaire sont autorisés.
+
+Art. 16
+
+Interdiction d’honorer certaines créances
+
+Il est interdit d’honorer les créances de personnes ou entités syriennes lorsque ces
+créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou
+affectée directement ou indirectement par des mesures imposées par la présente
+ordonnance.
+Art. 17
+
+Interdiction d’entrée en Suisse et de transit par la Suisse
+
+1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
+
+citées à l’annexe 7.
+2 L’Office fédéral des migrations (ODM) peut accorder des dérogations:
+
+a.
+
+s’il existe des motifs humanitaires avérés;
+
+b.
+
+si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la Syrie; ou
+7
+
+946.231.172.7
+c.
+
+Commerce extérieur
+
+si la sauvegarde d’intérêts suisses l’exige.
+
+Section 5
+
+Exécution et dispositions pénales
+
+Art. 18
+
+Contrôle et exécution
+
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 2 à 14 et
+
+16.
+2 L’Office fédéral de l’aviation civile surveille le respect des mesures relatives aux
+
+vols de fret prévues à l’art. 15.
+3 L’ODM
+
+surveille l’exécution de l’interdiction d’entrée et de transit prévue à
+
+l’art. 17.
+4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+5 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
+
+saires pour le gel des ressources économiques, par exemple la mention d’un blocage
+au registre foncier ou la saisie ou la mise sous scellé d’articles de luxe.
+Art. 19
+
+Déclaration obligatoire
+
+1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
+
+connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
+coup du gel des avoirs prévu à l’art. 10, al. 1, doivent le déclarer sans délai au
+SECO.
+2 La déclaration doit mentionner le nom du bénéficiaire ainsi que la nature et la
+
+valeur des avoirs et des ressources économiques concernés.
+Art. 20
+
+Dispositions pénales
+
+1 Quiconque contrevient aux dispositions des art. 2 à 17 est puni conformément à
+
+l’art. 9 LEmb.
+2 Quiconque
+
+contrevient aux dispositions de l’art. 19 est puni conformément à
+l’art. 10 LEmb.
+
+3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
+saisies ou des confiscations.
+
+8
+
+Mesures à l’encontre de la Syrie
+
+Section 6
+
+Dispositions finales
+
+Art. 21
+
+Abrogation du droit en vigueur
+
+946.231.172.7
+
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie2 est
+abrogée.
+Art. 22
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 9 juin 2012.3
+
+2
+3
+
+[RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
+La présente ordonnance a été publiée le 8 juin 2012 selon la procédure extraordinaire
+(art. 7, al. 3, LPubl; RS 170.512)
+
+9
+
+946.231.172.7
+
+Commerce extérieur
+
+Annexe 1
+(art. 2, al. 2)
+
+Biens susceptibles d’être utilisés à des fins de répression interne
+1
+
+Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
+du 25 février 1998 sur le matériel de guerre (OMG)4 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)5.
+
+2
+
+Véhicules autres que ceux spécialement conçus pour la lutte contre
+l’incendie, comme suit:
+2.1
+véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
+2.2
+véhicules spécialement conçus ou modifiés pour être électrifiés en
+vue de repousser des assaillants;
+2.3
+véhicules spécialement conçus ou modifiés pour l’enlèvement de
+barricades;
+2.4
+véhicules spécialement conçus pour le transport ou le transfèrement
+de prisonniers et/ou de détenus;
+2.5
+véhicules et remorques spécialement conçus pour la mise en place de
+barrages mobiles;
+2.6
+composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
+conçus pour lutter contre les troubles et les débordements.
+
+3
+
+Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1 de
+l’OMG et dans l’annexe 3 de l’OCB, comme suit:
+3.1
+appareils et dispositifs spécialement conçus pour déclencher des
+explosions par des moyens électriques ou non électriques, y compris
+les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
+font exception les appareils et dispositifs qui sont utilisés dans les
+produits industriels, par exemple les gonfleurs de coussins d’air de
+voiture;
+3.2
+explosifs et substances connexes, comme suit:
+a. amatol,
+b. nitrocellulose (contenant plus de 12,5 % d’azote),
+c. nitroglycol,
+d. pentaérythritol tétranitrate (PETN),
+e. chlorure de picryle,
+f. 2,4,6-trinitrotoluène (TNT).
+
+4
+5
+
+10
+
+RS 514.511
+RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels > Bases légales et listes des biens.
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+4
+
+Equipements de protection autres que ceux cités dans la rubrique ML 13 de
+l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
+4.1
+vêtements blindés offrant une protection balistique et/ou une protection contre les armes blanches;
+4.2
+casques offrant une protection balistique et/ou une protection contre
+les éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers
+balistiques.
+
+5
+
+Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3 de
+l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels
+spécialement conçus.
+
+6
+
+Autres appareils de vision nocturne et d’image thermique et autres tubes
+intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
+
+7
+
+Barbelé rasoir.
+
+8
+
+Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame
+d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de
+l’annexe 5 de l’OCB.
+
+9
+
+Biens conçus pour exécuter des êtres humains, comme suit:
+9.1
+potences et guillotines;
+9.2
+chaises électriques;
+9.3
+chambres hermétiques, en acier ou en verre par exemple, conçues
+pour l’exécution d’êtres humains par l’administration d’un gaz ou
+d’un agent mortel;
+9.4
+systèmes d’injection automatique conçus pour l’exécution d’êtres
+humains par l’administration d’un agent chimique mortel.
+
+10
+
+Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
+par l’administration de décharges électriques et ayant une tension à vide
+supérieure à 10 000 V.
+
+11
+
+Biens conçus pour immobiliser des êtres humains, comme suit:
+11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas
+visées les chaises conçues pour les personnes handicapées;
+11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
+manille individuels; ne sont pas visées les menottes dont la dimension totale, chaîne comprise, mesurée depuis le bord extérieur d’une
+menotte jusqu’au bord extérieur de l’autre menotte est comprise
+entre 150 et 280 mm en position verrouillée et qui n’ont pas été
+modifiées de façon à provoquer une douleur physique ou des
+souffrances;
+11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
+
+12
+
+Dispositifs portatifs à décharge électrique, notamment les matraques à
+décharge électrique, les boucliers à décharges électriques, les armes
+d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
+11
+
+946.231.172.7
+
+Commerce extérieur
+
+tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
+l’annexe 5 de l’OCB;
+ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
+accompagnent leur utilisateur aux fins de la protection personnelle de celuici.
+13
+
+Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
+équipement portatif de projection associé, comme suit:
+13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou
+d’autoprotection par l’administration ou la projection d’un agent
+chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de
+l’OCB;
+ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection de celuici, même s’ils renferment un agent chimique;
+13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
+13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
+
+14
+
+Equipements spécialement conçus pour la production des biens cités dans la
+présente liste.
+
+15
+
+Technologies spécifiques requises pour la mise au point, la production ou
+l’utilisation des biens cités dans la présente liste.
+
+12
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+Annexe 2
+(art. 3, al. 1)
+
+Pétrole et produits pétroliers
+No du tarif
+
+Désignation
+
+2709
+
+Huiles brutes de pétrole ou de minéraux bitumineux
+
+2710
+
+Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes; préparations non dénommées ni comprises ailleurs,
+contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base;
+déchets d’huile
+
+2712
+
+Vaseline; paraffine, cire de pétrole microcristalline, slack wax,
+ozokérite, cire de lignite, cire de tourbe, autres cires minérales et
+produits similaires obtenus par synthèse ou par d’autres procédés,
+même colorés
+
+2713
+
+Coke de pétrole, bitume de pétrole et autres résidus des huiles
+de pétrole ou de minéraux bitumineux
+
+2714
+
+Bitumes et asphaltes, naturels; schistes et sables bitumineux;
+asphaltites et roches asphaltiques
+
+2715.0000
+
+Mélanges bitumineux à base d’asphalte ou de bitume naturels,
+de bitume de pétrole, de goudron minéral ou de brai de goudron
+minéral (mastics bitumineux, cut-backs, par exemple)
+
+13
+
+946.231.172.7
+
+Commerce extérieur
+
+Annexe 3
+(art. 4, al. 1)
+
+Equipements et technologies visés à l’art. 4
+Notes générales
+1. Les interdictions dont il est question dans la présente annexe ne doivent pas être
+rendues inopérantes par l’exportation de biens non interdits (y compris des installations) contenant un ou plusieurs composants interdits, lorsque lesdits composants
+sont l’élément principal de ces biens et peuvent en pratique en être détachés et
+utilisés à d’autres fins.
+N.B.: Pour décider si le ou les composant(s) interdit(s) doit/doivent être considéré(s)
+comme l’élément principal, il convient d’évaluer les facteurs de quantité, de valeur
+et de savoir-faire technologique le(s) concernant, ainsi que d’autres circonstances
+particulières qui pourraient faire du ou des composant(s) interdit(s) l’élément
+principal des biens fournis.
+2. Les biens figurant dans la présente annexe s’entendent comme neufs ou usagés.
+3. Les définitions des termes entre ’apostrophes’ sont données dans une note technique se rapportant au bien en question.
+
+Note générale relative à la technologie (NGT)
+1. La «technologie» «nécessaire» au «développement», à la «production» ou à
+«l’utilisation» de biens interdits demeure interdite même lorsqu’elle s’applique à des
+biens non interdits.
+2. Les interdictions ne s’appliquent pas à la «technologie» minimale nécessaire à
+l’installation, à l’exploitation, à l’entretien (vérification) et à la réparation des biens
+qui ne sont pas interdits ou dont l’exportation a été autorisée, conformément à la
+présente ordonnance.
+3. Les interdictions portant sur les transferts de «technologie» ne s’appliquent, ni
+aux connaissances «relevant du domaine public», ni à la «recherche scientifique
+fondamentale», pas plus qu’aux connaissances minimales nécessaires pour les
+demandes de brevet.
+
+1. Exploration et production de pétrole brut et de gaz naturel
+1. A. Equipements
+1. Equipements, véhicules, navires et aéronefs d’étude géophysique spécialement
+conçus ou adaptés aux fins de l’acquisition de données pour la prospection de pétrole et de gaz, ainsi que leurs composants spécialement conçus.
+
+14
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+2. Capteurs spécialement conçus pour les opérations de fond de puits dans les puits
+de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les
+équipements associés spécialement conçus pour l’acquisition et le stockage de
+données provenant de ces capteurs.
+3. Equipements de forage conçus pour la perforation de formations rocheuses à des
+fins spécifiques de prospection ou de production de pétrole, de gaz et d’autres
+hydrocarbures naturels.
+4. Trépans, tiges de forage, masses-tiges, centreurs et autres équipements, spécialement conçus pour être utilisés dans et avec les équipements de forage de puits de
+pétrole et de gaz.
+5. Têtes de puits de forage, «blocs obturateurs de puits (BOP)» et «arbres de Noël
+ou arbres de production», ainsi que leurs composants spécialement conçus, répondant aux «spécifications API et ISO» et destinés aux puits de pétrole et de gaz.
+Notes techniques:
+a)
+
+le «bloc obturateur de puits» est un dispositif installé en principe en surface
+(ou, en cas de forage sous-marin, au fond de la mer) destiné à empêcher
+l’écoulement accidentel de pétrole et/ou de gaz s’échappant du puits lors du
+forage;
+
+b)
+
+l’«arbre de Noël ou arbre de production» est un dispositif normalement utilisé pour réguler l’écoulement des fluides provenant du puits lorsqu’il est
+terminé et que la production de pétrole et/ou de gaz a commencé;
+
+c)
+
+aux fins de la présente rubrique, les «spécifications API et ISO» concernées
+sont les spécifications 6A, 16A, 17D et 11IW de l’American Petroleum Institute et/ou les spécifications 10423 et 13533 de l’Organisation internationale
+de normalisation concernant les blocs obturateurs de puits, les têtes de puits
+et les arbres de Noël destinés à équiper les puits de pétrole et/ou de gaz.
+
+6. Plateformes de forage et de production de pétrole brut et de gaz naturel.
+7. Navires et barges contenant des équipements de forage et/ou de traitement du
+pétrole utilisés pour la production de pétrole, de gaz et d’autres matières inflammables naturelles.
+8. Séparateurs liquides/gaz répondant à la spécification 12J de l’API, spécialement
+conçus pour traiter la production de puits de pétrole ou de gaz, afin de séparer le
+pétrole liquide de l’eau et les gaz des liquides.
+9. Compresseurs de gaz d’une pression nominale supérieure ou égale à 40 bars (PN
+40 et/ou ANSI 300), ayant une capacité d’aspiration d’au moins 300 000 Nm3/h,
+destinés au premier traitement et au transport du gaz naturel, à l’exclusion des
+compresseurs de gaz destinés aux stations-service de gaz naturel comprimé (GNC),
+ainsi que leurs composants spécialement conçus.
+10. Equipements de contrôle de production immergés ainsi que leurs composants
+spécialement conçus, répondant aux «spécifications API et ISO» et destinés aux
+puits de pétrole et de gaz.
+
+15
+
+946.231.172.7
+
+Commerce extérieur
+
+Note technique:
+Aux fins de la présente rubrique, on entend par «spécifications API et ISO» la
+spécification 17F de l’American Petroleum Institute et/ou la spécification 13268 de
+l’Organisation internationale de normalisation concernant les commandes pour
+équipements immergés.
+11. Pompes, généralement à haute capacité et/ou à haute pression (supérieure à
+0,3 m3 par minute et/ou 40 bars), spécialement conçues pour pomper les boues de
+forage et/ou le ciment dans les puits de pétrole et de gaz.
+1. B. Equipements d’essai et d’inspection
+1. Equipements spécialement conçus pour le prélèvement d’échantillons, les essais
+et l’analyse des propriétés effectués sur les boues de forage, les ciments pour la
+cimentation des puits et autres matériaux spécialement conçus et/ou formulés pour
+être utilisés dans les puits de pétrole et de gaz.
+2. Equipements spécialement conçus pour le prélèvement d’échantillons, les essais
+et l’analyse des propriétés effectués sur les roches, liquides, gaz et autres matériaux
+extraits d’un puits de pétrole et/ou de gaz, soit pendant soit après le forage, ou provenant des installations de premier traitement s’y rattachant.
+3. Equipements spécialement conçus pour la collecte et l’interprétation d’informations concernant l’état physique et mécanique d’un puits de pétrole et/ou de gaz et
+pour la détermination des propriétés «in situ» de la formation rocheuse et de la
+couche pétrolifère.
+1. C. Matériaux
+1. Boues de forage, additifs de boues de forage et leurs composants, spécialement
+formulés pour stabiliser les puits de pétrole et de gaz pendant le forage, pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir les équipements de
+forage dans le puits.
+2. Ciments et autres matériaux répondant aux «spécifications API et ISO» et destinés à être utilisés dans les puits de pétrole et de gaz.
+Note technique:
+Les «spécifications API et ISO» en question sont la spécification 10A de l’American
+Petroleum Institute ou la spécification 10426 de l’Organisation internationale de
+normalisation concernant les ciments et autres matériaux spécialement formulés
+pour la cimentation des puits de pétrole et de gaz.
+3. Agents anticorrosion, désémulsifiants, antimousse et autres produits chimiques
+spécialement formulés pour être utilisés lors du forage de puits de pétrole et/ou de
+gaz et du premier traitement du pétrole extrait.
+1. D. Logiciels
+1. «Logiciels» spécialement conçus pour la collecte et l’interprétation de données
+provenant des études sismiques, électromagnétiques, magnétiques ou gravimétriques
+destinées à déterminer le potentiel de production de pétrole ou de gaz.
+
+16
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+2. «Logiciels» spécialement conçus pour le stockage, l’analyse et l’interprétation
+d’informations acquises lors du forage et de la production afin d’évaluer les caractéristiques physiques et le comportement des gisements de pétrole ou de gaz.
+3. «Logiciels» spécialement conçus pour «l’exploitation» d’installations de production et de traitement du pétrole ou de sous-éléments particuliers de telles installations.
+1. E. Technologie
+1. «Technologies» «nécessaires» au «développement», à la «production» et à
+«l’exploitation» des équipements visés aux points 1.A.01 à 1.A.11.
+
+2. Raffinage du pétrole brut et liquéfaction du gaz naturel
+2. A. Equipements
+1. Echangeurs de chaleur, comme suit, et leurs composants spécialement conçus:
+a)
+
+échangeurs de chaleur à ailettes-plaques présentant un rapport surface/volume supérieur à 500 m2/m3, spécialement conçus pour le prérefroidissement du gaz naturel;
+
+b)
+
+échangeurs de chaleur à serpentin spécialement conçus pour la liquéfaction
+ou le sous-refroidissement du gaz naturel.
+
+2. Pompes cryogéniques pour le transport de matières à une température inférieure à
+–120 °C présentant une capacité de transport supérieure à 500 m3/h, ainsi que leurs
+composants spécialement conçus.
+3. «Boîte froide» et équipements de «boîte froide» non compris au point 2.A1.
+Note technique:
+Les équipements de «boîte froide» désignent une construction spécialement conçue,
+qui est propre aux installations GNL et prend en charge la phase de liquéfaction. La
+«boîte froide» comprend des échangeurs de chaleur, des tuyauteries, divers instruments et des isolants thermiques. La température à l’intérieur de la «boîte froide»
+est inférieure à –120 °C (conditions de condensation du gaz naturel). Elle a pour
+fonction d’assurer l’isolation thermique des équipements décrits plus haut.
+4. Equipements pour terminaux de transport de gaz liquéfié à une température
+inférieure à –120 °C, ainsi que leurs composants spécialement conçus.
+5. Conduite de transfert, souple ou non, d’un diamètre supérieur à 50 mm pour le
+transport de matières à une température inférieure à –120 °C.
+6. Navires de transport maritime spécialement conçus pour le transport de GNL.
+7. Unités de dessalage électrostatique spécialement conçues pour éliminer les
+contaminants présents dans le pétrole brut, tels que les sels, les substances solides et
+l’eau, ainsi que leurs composants spécialement conçus.
+
+17
+
+946.231.172.7
+
+Commerce extérieur
+
+8. Tous les craqueurs, y compris les hydrocraqueurs et les unités de cokéfaction,
+spécialement conçus pour la conversion des gazoles sous vide ou des résidus sous
+vide, ainsi que leurs composants spécialement conçus.
+9. Appareils d’hydrogénation spécialement conçus pour la désulfuration de
+l’essence et du kérosène, ainsi que leurs composants spécialement conçus.
+10. Reformeurs catalytiques spécialement conçus pour la conversion d’essence
+désulfurée en essence à haut indice d’octane, ainsi que leurs composants spécialement conçus.
+11. Unités de raffinage pour l’isomérisation de coupes C5-C6, et unités de raffinage
+pour l’alkylation d’oléfines légers, destinées à améliorer l’indice d’octane des coupes d’hydrocarbures.
+12. Pompes spécialement conçues pour le transport de pétrole brut et de combustibles, d’une capacité égale ou supérieure à 50 m3/h, ainsi que leurs composants
+spécialement conçus.
+13. Tubes d’un diamètre extérieur égal ou supérieur à 0,2 m, constitués de l’un des
+matériaux suivants:
+a)
+
+aciers inoxydables contenant au minimum 23 % en poids de chrome;
+
+b)
+
+aciers inoxydables et alliages de nickel présentant un indice PRE de résistance à la corrosion par piqûres supérieur à 33.
+
+Note technique:
+L’indice PRE («Pitting Resistance Equivalent») de résistance à la corrosion par
+piqûres caractérise la résistance des aciers inoxydables et des alliages du nickel à la
+corrosion par piqûration ou à la corrosion caverneuse. La résistance à la corrosion
+des aciers inoxydables et des alliages de nickel est déterminée en premier lieu par
+leur composition, à savoir: chrome, molybdène et azote. La formule mathématique
+de l’indice PRE est la suivante: PRE = Cr + 3,3 % Mo + 30 % NFR.
+14. «Racleurs», ainsi que leurs composants spécialement conçus.
+Note technique:
+Le «racleur» est un appareil normalement utilisé pour nettoyer ou inspecter
+l’intérieur d’un pipeline (état de corrosion ou formation de fissures) et qui est
+propulsé par la pression du produit dans le pipeline.
+15. Gares de lancement et de réception de racleurs pour l’introduction ou
+l’extraction des racleurs.
+16. Réservoirs de stockage de pétrole brut et de combustibles d’un volume supérieur à 1000 m3 (1 000 000 litres), comme suit, ainsi que leurs composants spécialement conçus:
+a)
+
+réservoirs à toit fixe;
+
+b)
+
+réservoirs à toit flottant.
+
+17. Conduites sous-marines souples spécialement conçues pour le transport
+d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamètre supérieur à
+50 mm.
+18
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+18. Conduites flexibles à haute pression pour applications sous-marines et de surface.
+19. Equipements d’isomérisation spécialement conçus pour la production d’essence
+à haut indice d’octane à partir d’hydrocarbures légers ainsi que leurs composants
+spécialement conçus.
+2. B. Equipements d’essai et d’inspection
+1. Equipements spécialement conçus pour les essais et analyses de qualité (propriétés) du pétrole brut et des combustibles.
+2. Systèmes de contrôle d’interface spécialement conçus pour le contrôle et
+l’optimisation du processus de dessalage.
+2. C. Matériaux
+1. Diéthylèneglycol (CAS 111-46-6), triéthylèneglycol (CAS 112-27-6).
+2. N-méthyl-pyrrolidone (CAS 872-50-4), sulfolane (CAS 126-33-0).
+3. Zéolithes, d’origine naturelle ou de synthèse, spécialement conçus pour le craquage catalytique sur lit fluide ou pour la purification et/ou la déshydratation de gaz,
+y compris de gaz naturels.
+4. Catalyseurs de craquage et de conversion d’hydrocarbures, comme suit:
+a)
+
+métal unique (groupe du platine) sur support de type alumine ou zéolithe,
+spécialement conçu pour le procédé de reformage catalytique;
+
+b)
+
+espèce métallique mixte (platine combiné à d’autres métaux nobles) sur support de type alumine ou zéolithe, spécialement conçue pour le procédé de reformage catalytique;
+
+c)
+
+catalyseurs au cobalt ou au nickel dopé au molybdène sur support de type
+alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration
+catalytique;
+
+d)
+
+catalyseurs au palladium, au nickel, au chrome et au tungstène sur support
+de type alumine ou zéolithe, spécialement conçus pour le procédé
+d’hydrocraquage catalytique.
+
+5. Additifs pour essence spécialement formulés pour accroître l’indice d’octane de
+l’essence.
+Note:
+Cette rubrique comprend l’éthyl-tertio-butyl-éther (ETBE) (CAS 637-92-3) et le
+méthyl-tertio-butyl-éther (MTBE) (CAS 1634-04-4).
+2. D. Logiciels
+1. «Logiciels» spécialement conçus pour «l’exploitation» d’installations de GNL ou
+de sous-éléments particuliers de telles installations.
+2. «Logiciels» spécialement conçus pour le «développement», la «production» ou
+«l’exploitation» d’installations (ainsi que leurs sous-éléments) de raffinage du
+pétrole.
+19
+
+946.231.172.7
+
+Commerce extérieur
+
+2. E. Technologie
+1. «Technologies» de conditionnement et de purification du gaz naturel brut (déshydratation, adoucissement, élimination des impuretés).
+2. «Technologies» de liquéfaction du gaz naturel, y compris les «technologies» nécessaires au «développement», à la «production» ou à «l’exploitation» d’installations de GNL.
+3. «Technologies» de transport du gaz naturel liquéfié.
+4. «Technologies» «nécessaires» au «développement», à la «production» ou à
+«l’exploitation» de navires de transport maritime spécialement conçus pour le transport
+de gaz naturel liquéfié.
+5. «Technologie» de stockage du pétrole brut et des combustibles.
+6. «Technologies» «nécessaires» au «développement», à la «production» et à
+«l’exploitation» d’une raffinerie comme, par exemple:
+
+6.1. «Technologie» de conversion des oléfines légers en essence;
+6.2. Technologies de reformage catalytique et d’isomérisation;
+6.3. Technologies de craquage catalytique et thermique.
+
+20
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Annexe 4
+(art. 5, al. 3 et 4)
+
+Equipements et technologies devant servir pour la construction
+de nouvelles centrales pour la production d’électricité
+No du tarif
+
+Désignation
+
+8406 81
+
+Turbines à vapeur d’une puissance supérieure à 40 MW
+
+8411 82
+
+Turbines à gaz d’une puissance excédant 5000 kW
+
+ex 8501
+
+Tous moteurs et machines génératrices électriques d’une puissance excédant 3 MW ou 5000 kVA
+
+21
+
+946.231.172.7
+
+Commerce extérieur
+
+Annexe 5
+(art. 6, al. 1)
+
+Equipements, technologies et logiciels destinés à être utilisés
+pour la surveillance
+Note générale
+Nonobstant son contenu, la présente annexe ne s’applique pas aux:
+a)
+
+logiciels qui sont conçus pour être installés par l’utilisateur sans assistance
+ultérieure importante de la part du fournisseur et qui sont couramment à la
+disposition du public en étant vendus directement sur stock à des points de
+vente au détail, sans restriction, que cette vente soit effectuée:
+i) en magasin,
+ii) par correspondance,
+iii) par transaction électronique, ou
+iv) par téléphone;
+
+b)
+
+logiciels qui se trouvent dans le domaine public.
+
+Les «équipements, technologies et logiciels» visés à l’art. 6 sont les suivants:
+A. Liste des équipements
+
+22
+
+–
+
+Equipements d’inspection approfondie des paquets.
+
+–
+
+Equipements d’interception des réseaux, y compris les équipements de gestion des interceptions (IMS) et les équipements de conservation des données.
+
+–
+
+Equipements de surveillance des radiofréquences.
+
+–
+
+Equipements de brouillage des réseaux et des satellites.
+
+–
+
+Equipements d’infection à distance.
+
+–
+
+Equipements de reconnaissance et de traitement de la voix.
+
+Mesures à l’encontre de la Syrie
+
+6
+
+7
+
+8
+
+9
+
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+946.231.172.7
+
+–
+
+Equipements d’interception et de surveillance IMSI6, MSISDN7, IMEI8 et
+TMSI9.
+
+–
+
+Equipements tactiques d’interception et de surveillance
+SMS10/GSM11/GPS12/GPRS13/UMTS14/CDMA15/PSTN16.
+
+–
+
+Equipements d’interception et de surveillance de données DHCP17/SMTP18
+et GTP19.
+
+–
+
+Equipements de reconnaissance et de profilage de formes.
+
+–
+
+Equipements de criminalistique.
+
+–
+
+Equipements de traitement sémantique.
+
+–
+
+Equipements de violation de codes WEP et WPA.
+
+–
+
+Equipements d’interception pour les protocoles VoIP propriétaires ou standard.
+
+IMSI est le sigle de «International Mobile Subscriber Identity» (identité internationale
+d’abonné mobile). C’est le code d’identification unique de chaque appareil téléphonique
+mobile, qui est intégré dans la carte SIM et permet d’identifier celle-ci via les réseaux
+GSM et UMTS.
+MSISDN est le sigle de «Mobile Subscriber Integrated Services Digital Network Number» (numéro de réseau numérique à intégration de services de l’abonné mobile). C’est un
+numéro identifiant de façon unique un abonnement à un réseau mobile GSM ou UMTS.
+Pour simplifier, c’est le numéro de téléphone attribué à la carte SIM d’un téléphone mobile, qui identifie donc un abonné mobile aussi bien que l’IMSI, mais dont le but est de
+permettre l’acheminement des appels.
+IMEI est le sigle de «International Mobile Equipment Identity» (identité internationale de
+l’équipement mobile). C’est un numéro, d’ordinaire unique, permettant d’identifier les
+téléphones mobiles GSM, WCDMA et IDEN, ainsi que certains téléphones satellitaires. Il
+est généralement imprimé à l’intérieur du compartiment de la batterie du téléphone.
+L’interception (écoute téléphonique) peut être spécifiée au moyen du numéro IMEI, ainsi
+que par l’IMSI et le MSISDN.
+TMSI est le sigle de «Temporary Mobile Subscriber Identity» (identité temporaire
+d’abonné mobile). C’est l’identité qui est la plus communément transmise entre le téléphone mobile et le réseau.
+SMS est le sigle de «Short Message System» (service de messages courts).
+GSM est le sigle de «Global System for Mobile Communications » (système mondial de
+communications mobiles).
+GPS est le sigle de «Global Positioning System» (système de positionnement à capacité
+globale).
+GPRS est le sigle de «General Package Radio Service» (service général de radiocommunication par paquets).
+UMTS est le sigle de «Universal Mobile Telecommunication System» (système universel
+de télécommunications mobiles).
+CDMA est le sigle de «Code Division Multiple Access» (accès multiple par différence de
+code).
+PSTN est le sigle de «Public Switch Telephone Network» (réseau téléphonique public
+commuté).
+DHCP est le sigle de «Dynamic Host Configuration Protocol» (protocole de configuration dynamique d’hôte).
+SMTP est le sigle de «Simple Mail Transfer Protocol» (protocole de transfert de courrier
+simple).
+GTP est le sigle de «GPRS Tunneling Protocol» (protocole tunnel GPRS).
+
+23
+
+946.231.172.7
+
+Commerce extérieur
+
+B. «Logiciels» pour le «développement», la «production» ou l’«utilisation» de
+l’équipement spécifié au point A.
+C. «Technologies» pour le «développement», la «production» ou l’«utilisation»
+de l’équipement spécifié au point A.
+Les équipements, technologies et logiciels figurant dans ces catégories entrent dans
+le champ d’application de la présente annexe uniquement s’ils sont couverts par la
+description générale des «systèmes d’interception et de surveillance des communications téléphoniques, satellitaires et par Internet».
+Aux fins de la présente annexe, on entend par «surveillance», l’acquisition,
+l’extraction, le décodage, l’enregistrement, le traitement, l’analyse et l’archivage du
+contenu d’appels ou de données relatives à un réseau.
+
+24
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+Annexe 6
+(art. 8)
+
+Métaux précieux et diamants
+No du tarif
+
+Désignation
+
+7102
+
+Diamants, même travaillés, mais non montés ni sertis:
+– industriels
+– non industriels
+
+7106
+
+Argent (y compris l’argent doré ou vermeil et l’argent platiné), sous
+formes brutes ou mi-ouvrées, ou en poudre
+
+7108
+
+Or (y compris l’or platiné), sous formes brutes ou mi-ouvrées, ou en
+poudre
+
+7109
+
+Plaqué ou doublé d’or sur métaux communs ou sur argent, sous formes brutes ou mi-ouvrées
+
+7110
+
+Platine, sous formes brutes ou mi-ouvrées, ou en poudre
+
+7111
+
+Plaqué ou doublé de platine sur métaux communs, sur argent ou sur
+or, sous formes brutes ou mi-ouvrées
+
+7012
+
+Déchets et débris de métaux précieux ou de plaqué ou doublé de métaux précieux; autres déchets et débris contenant des métaux précieux
+ou des composés de métaux précieux du type de ceux utilisés principalement pour la récupération des métaux précieux
+
+25
+
+946.231.172.7
+
+Commerce extérieur
+
+Annexe 7
+(art. 10, al. 1 et 17, al. 1)
+
+Personnes physiques, entreprises et entités soumises
+aux mesures prévues aux art. 10 et 17
+A. Personnes physiques
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+1.
+
+Bashar Al-Assad
+
+Né le 11.9.1965 à Damas;
+passeport diplomatique
+no D1903
+
+2.
+
+Mahir (ou Maher)
+Al-Assad
+
+Né le 8.12.1967;
+passeport diplomatique
+no 4138
+
+3.
+
+Ali Mamluk
+(ou Mamlouk)
+
+Né le 19.2.1946 à Damas;
+passeport diplomatique
+no 983
+
+4.
+
+Muhammad Ibrahim
+Al-Sha’ar
+(ou Mohammad
+Ibrahim Al-Chaar)
+Atej (ou Atef ou Atif)
+Najib
+
+Président de la République;
+ordonnateur et maître
+d’œuvre de la répression
+contre les manifestants.
+Commandant de la 4e division blindée de l’armée,
+membre du commandement
+central du parti Baath,
+homme fort de la Garde
+républicaine; frère du président Bashar Al-Assad;
+principal maître d’œuvre
+de la répression contre
+les manifestants.
+Chef de la direction des
+renseignements généraux
+syriens; impliqué dans
+la répression contre
+les manifestants.
+Ministre de l’intérieur;
+impliqué dans la répression
+contre les manifestants.
+
+5.
+
+6.
+
+Hafiz Makhluf
+(ou Hafez Makhlouf)
+
+7.
+
+Muhammad Dib
+Né le 20.5.1951 à Damas;
+Zaytun (ou Mohammed passeport diplomatique
+Dib Zeitoun)
+no D 000 00 13 00
+
+26
+
+Né le 2.4.1971 à Damas;
+passeport diplomatique
+no 2246
+
+Ancien responsable de
+direction de la sécurité
+politique à Deraa; cousin du
+président Bashar Al-Assad;
+impliqué dans la répression
+contre les manifestants.
+Colonel dirigeant l’unité de
+Damas au sein de la direction
+des renseignements généraux; cousin du président
+Bashar Al-Assad; proche de
+Mahir Al-Assad; impliqué
+dans la répression contre les
+manifestants.
+Chef de la direction de la
+sécurité politique; impliqué
+dans la répression contre les
+manifestants.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+8.
+
+Amjad Al-Abbas
+
+9.
+
+Rami Makhlouf
+
+Né le 10.7.1969 à Damas;
+passeport no 454224
+
+10.
+
+Abd Al-Fatah
+Qudsiyah
+
+Né en 1953 à Hama;
+passeport diplomatique
+no D0005788
+
+11.
+
+Jamil Hassan
+
+12.
+
+Rustum Ghazali
+
+Né le 3.5.1953 à Deraa;
+passeport diplomatique
+no D 000 000 887
+
+13.
+
+Fawwaz Al-Assad
+
+Né le 18.6.1962 à Kerdala;
+passeport no 88238
+
+14.
+
+Munzir Al-Assad
+
+Né le 1.3.1961 à Lattaquié;
+passeports no 86449 ou
+no 842781
+
+15.
+
+Asif Shawkat
+
+né le 15.1.1950 à
+Al-Madehleh, dans le
+gouvernorat de Tartous
+
+16.
+
+Hisham Ikhtiyar
+
+Né en 1941
+
+17.
+
+Faruq Al Shar’
+
+Né le 10.12.1938
+
+18.
+
+Muhammad Nasif
+Khayrbik
+
+Né le 10.4.1937 ou le
+20.5.1937 à Hama;
+passeport diplomatique
+no 0002250
+
+Fonction resp. motifs
+
+Chef de la sécurité politique
+à Banyas, impliqué dans la
+répression contre les manifestants à Baida.
+Homme d’affaires syrien;
+cousin du président Bachar
+Al-Assad; contrôle le fonds
+d’investissement Al Mahreq;
+ainsi que Bena Properties,
+Cham Holding, Syriatel,
+Souruh Company et fournit à
+ce titre financement et
+soutien au régime.
+Chef du service de renseignement militaire syrien;
+impliqué dans la répression
+contre la population civile.
+Chef du service de renseignement de l’armée de l’air
+syrienne; impliqué dans la
+répression contre la population civile.
+Chef du service de renseignement militaire pour
+le gouvernorat de Damas;
+impliqué dans la répression
+contre la population civile.
+Impliqué dans la répression
+contre la population civile en
+tant que membre de la milice
+Shabiha.
+Impliqué dans la répression
+contre la population civile en
+tant que membre de la milice
+Shabiha.
+Vice-chef d’état-major
+chargé de la sécurité et de la
+reconnaissance; impliqué
+dans la répression contre la
+population civile.
+Chef du Bureau de la sécurité
+nationale; impliqué dans
+la répression contre la
+population civile.
+Vice-président; impliqué
+dans la répression contre
+la population civile.
+Proche conseiller du régime;
+impliqué dans
+la répression contre la
+population civile.
+
+27
+
+946.231.172.7
+
+Commerce extérieur
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+19.
+
+Mohamed Hamcho
+
+Né le 20.5.1966;
+passeport no 002954347
+
+20.
+
+Iyad (ou Eyad)
+Makhlouf
+
+Né le 21.1.1973 à Damas;
+passeport no 001820740.
+
+21.
+
+Bassam Al Hassan
+
+22.
+
+Dawud Rajiha
+
+23.
+
+Ihab (ou Ehab ou
+Iehab) Makhlouf
+
+Né le 21.1.1973 à Damas;
+passeport no 002848852
+
+24.
+
+Zoulhima Chaliche (ou
+Dhu Al-Himma Shalish)
+
+Né en 1951 ou en 1946 à
+Kerdaha.
+
+25.
+
+Riyad Chaliche (ou
+Rigad Shalish)
+
+26.
+
+Mohammad Ali Jafari
+(ou Ja’fari, Aziz; ou
+Jafari, Ali; ou Jafari,
+Mohammad Ali; ou
+Ja’fari, Mohammad
+Ali; ou JafariNajafabadi, Mohammad Ali)
+Qasem Soleimani, ou
+Qasim Soleimany
+
+Homme d’affaires syrien et
+agent local de plusieurs
+sociétés étrangères; associé
+de Maher Al-Assad, dont il
+gère une partie des intérêts
+économiques et financiers;
+finance à ce titre le régime.
+Frère de Rami Makhlouf et
+officier de la direction des
+renseignements généraux;
+impliqué dans la répression
+contre la population civile.
+Conseiller du président pour
+les affaires stratégiques;
+impliqué dans la répression
+contre la population civile.
+Chef d’état-major des forces
+armées; responsable de la
+participation de l’armée à
+la répression contre des
+manifestants pacifiques.
+Président de SyriaTel qui
+verse 50 % de ses bénéfices
+au gouvernement syrien par
+l’intermédiaire de son contrat
+de licence à ce titre.
+Chef de la protection présidentielle; impliqué dans la
+répression contre les manifestants; cousin germain du
+président Bachar Al-Assad.
+Directeur du Military Housing Establishment; source
+de financement pour le
+régime; cousin germain du
+président Bachar Al-Assad.
+Commandant de brigade.
+Commandant général du
+Corps des gardiens de la révolution islamique; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
+Général de division.
+Commandant du Corps des
+gardiens de la révolution
+islamique – Qods; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
+
+27.
+
+28
+
+Né le 1er septembre 1957 à
+Yazd, Iran.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+28.
+
+Hossein Taeb (ou Taeb, Né en 1963 à Téhéran, Iran.
+Hassan; ou Taeb,
+Hosein; ou Taeb,
+Hossein; ou Taeb,
+Hussayn; ou Hojjatoleslam Hossein Ta’eb)
+
+29.
+
+Khalid Qaddur
+
+30.
+
+Ra’if Al-Quwatli
+(ou Ri’af Al-Quwatli;
+ou Raeef Al-Kouatly)
+
+31.
+
+Mohammad Mufleh
+
+32.
+
+Tawfiq Younes
+
+33.
+
+Mohammed Makhlouf
+(ou Abu Rami)
+
+Né à Lattaquié le
+19.10.1932.
+
+34.
+
+Ayman Jabir
+
+Né à Lattaquié.
+
+35.
+
+Ali Habib Mahmoud
+
+Né à Tartous en 1939.
+
+36.
+
+Hayel Al-Assad
+
+Fonction resp. motifs
+
+Commandant adjoint du
+Corps des gardiens de la
+révolution islamique pour le
+renseignement; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
+Partenaire d’affaires de
+Maher Al-Assad; source de
+financement pour le régime.
+Partenaire d’affaires de
+Maher Al-Assad et chargé de
+la gestion de certains de ses
+intérêts; source de financement pour le régime.
+Chef de la sécurité militaire
+syrienne dans la ville de
+Hama, impliqué dans la
+répression contre les manifestants.
+Général de division; chef de
+la division «Sécurité intérieure» des renseignements
+généraux; impliqué dans les
+violences à l’encontre de la
+population civile.
+Proche associé et oncle
+maternel de Bachar et Mahir
+Al-Assad, associé d’affaires
+et père de Rami, Ihab et Iyad
+Makhlouf.
+Associé de Mahir Al-Assad
+dans le cadre de la milice
+Shabiha; directement impliqué dans la répression et les
+violences à l’encontre de la
+population civile et la coordination des groupes dépendant de la milice Shabiha.
+Ministre de la défense;
+Responsable de la conduite
+et des opérations des forces
+armées syriennes impliquées
+dans la répression et les
+violences à l’encontre de la
+population civile.
+Adjoint de Maher Al-Assad;
+chef de l’unité de police
+militaire de la 4ème division
+de l’armée, impliquée dans la
+répression.
+
+29
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+37.
+
+Ali Al-Salim
+
+38.
+
+Nizar Al-Assad
+
+39.
+
+Rafiq Shahadah
+
+40.
+
+Jamea Jamea
+(Jami Jami)
+
+41.
+
+Hassan Bin-Ali
+Al-Turkmani
+
+42.
+
+Mohammed Said
+Bukhaytan
+
+30
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Né à Alep en 1935.
+
+Fonction resp. motifs
+
+Directeur du bureau des
+approvisionnements du
+ministère syrien de la défense, point d’entrée pour
+l’ensemble des acquisitions
+d’armements de l’armée
+syrienne.
+Cousin de Bashar Al-Assad;
+ancien dirigeant de la société
+«Nizar Oilfield Supplies»;
+très proche de responsables
+gouvernementaux de premier
+plan. Finance la milice
+Shabiha dans la région de
+Lattaquié.
+Général de brigade; chef de
+la section 293 (affaires
+intérieures) des renseignements militaires syriens
+(SMI) à Damas; directement
+impliqué dans la répression
+et les violences à l’encontre
+de la population civile à
+Damas; conseiller du président Bashar Al-Assad pour
+les questions stratégiques et
+les renseignements militaires.
+Général de brigade; chef de
+section aux renseignements
+militaires syriens (SMI) à
+Deir Ezzor; directement
+impliqué dans la répression
+et les violences à l’encontre
+de la population civile à Deir
+Ezzor et Albou Kamal.
+Vice-ministre adjoint, ancien
+ministre de la défense,
+envoyé spécial du président
+Bashar Al-Assad.
+Depuis 2005, secrétaire
+régional adjoint du parti
+socialiste arabe Baas, de
+2000 à 2005, directeur
+régional du parti Baas pour la
+sécurité nationale; ancien
+gouverneur de Hama
+(1998–2000); proche associé
+du président Bashar
+Al-Assad et de Maher
+Al-Assad; haut responsable
+du régime responsable de la
+répression à l’encontre de la
+population civile.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+43.
+
+Ali Douba
+
+44.
+
+Nawful Al-Husayn
+
+45.
+
+Husam Sukkar
+
+46.
+
+Mohammed Zamrini
+
+47.
+
+Munir Adanov (Adnuf)
+
+48.
+
+Ghassan Khalil
+
+49.
+
+Mohammed Jabir
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Né à Lattaquié.
+
+Fonction resp. motifs
+
+Responsable du massacre de
+Hama en 1980, a été rappelé
+à Damas en qualité de
+conseiller spécial du président Bashar Al-Assad.
+Général de brigade; chef de
+la section d’Idlib des
+renseignements militaires
+syriens (SMI); directement
+impliqué dans la répression
+et les violences à l’encontre
+de la population civile dans
+la province d’Idlib.
+Brigadier; conseiller présidentiel pour les questions de
+sécurité; conseiller présidentiel responsable de la répression exercée par les services
+de sécurité et des violences
+commises par ceux-ci à
+l’encontre de la population
+civile.
+Général de brigade; chef de
+section d’Homs des renseignements militaires syriens
+(SMI); directement impliqué
+dans la répression et les
+violences à l’encontre de la
+population civile à Homs.
+Lieutenant général; chef
+d’état major adjoint, opérations et formation de l’armée
+syrienne; directement impliqué dans la répression et les
+violences à l’encontre de la
+population civile en Syrie.
+Général de brigade; chef de
+la section Information du
+directorat des renseignements généraux (GID);
+directement impliqué dans la
+répression et les violences à
+l’encontre de la population
+civile en Syrie.
+Milice Shabiha; associé de
+Maher Al-Assad pour la
+milice Shabiha; directement
+impliqué dans la répression
+et les violences à l’encontre
+de la population civile et la
+coordination des groupes
+dépendant de la milice
+Shabiha.
+
+31
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+50.
+
+Samir Hassan
+
+51.
+
+Fares Chehabi (Fares
+Shihabi)
+
+52.
+
+Tarif Akhras
+
+Né le 2.6.1951 à Homs;
+Passeport syrien
+no 0000092405
+
+53.
+
+Issam Anbouba
+
+Né en 1952 à Homs
+
+54.
+
+Tayseer Qala Awwad
+
+Né en1943à Damas.
+
+32
+
+Fonction resp. motifs
+
+Proche associé d’affaires de
+Maher Al-Assad; connu pour
+le soutien économique qu’il
+apporte au régime syrien.
+Président de la chambre de
+commerce et d’industrie
+d’Alep; apporte un soutien
+économique au régime
+syrien.
+Homme d’affaires important
+bénéficiant du régime et
+soutenant celui-ci. Fondateur
+du groupe Akhras (matières
+premières, commerce,
+transformation et logistique)
+et ancien président de la
+Chambre de commerce
+d’Homs. Relations professionnelles étroites avec la
+famille du président AlAssad. Membre du conseil
+d’administration de la
+fédération des chambres de
+commerce syriennes. A
+fourni des locaux industriels
+et d’habitation pour servir de
+camps de détention improvisés, ainsi qu’un appui logistique au régime (autobus et
+véhicules de transport de
+chars).
+Président de Anbouba for
+Agricultural Industries Co.;
+impliqué dans la fourniture
+d’assistance financière pour
+l’appareil répressif et les
+groupes paramilitaires
+exerçant des violences à
+l’encontre de la population
+civile en Syrie. Fournissant
+des biens immobiliers
+(locaux; entrepôts) pour des
+centres de détention improvisés. Relations financières
+avec de hauts fonctionnaires
+syriens.
+Ministre de la justice; associé
+au régime syrien, dont il a
+notamment soutenu les
+politiques et les pratiques
+d’arrestation et de détention
+arbitraires.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+55.
+
+Dr. Adnan Hassan
+Mahmoud
+
+Né en 1966 à Tartous
+
+56.
+
+Jumah Al-Ahmad
+
+57.
+
+Lu’ai al-Ali
+
+58.
+
+Ali Abdullah Ayyub
+
+59.
+
+Jasim Al- Furayj
+
+60.
+
+Aous (Aws) Aslan
+
+61.
+
+Ghassan Belal
+
+Ministre de l’information;
+associé au régime syrien,
+notamment par le soutien et
+la contribution qu’il a apportés à la politique de l’information de celui-ci.
+Général de division; commandant des forces spéciales;
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Colonel; chef du service de
+renseignement militaire
+syrien, section de Deraa;
+responsable du recours à la
+violence exercée contre des
+manifestants à Deraa.
+Général de corps d’armée;
+chef d’état-major général
+adjoint (chargé du personnel
+et des ressources humaines);
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Général de corps d’armée;
+chef d’état-major général;
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Général; chef de bataillon au
+sein de la Garde républicaine; proche de Maher
+Al-Assad et du président
+Al-Assad; participation à la
+répression violente exercée
+contre la population civile
+sur l’ensemble du territoire
+syrien.
+Général; commandant le
+bureau réservé de la
+4e division; conseiller de
+Maher Al- Assad et coordinateur des opérations sécuritaires; responsable de la
+répression violente exercée
+contre la population civile
+sur l’ensemble du territoire
+syrien.
+
+Né en 1958
+
+33
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+62.
+
+Abdullah Berri
+
+63.
+
+George Chaoui
+
+64.
+
+Zuhair Hamad
+
+65.
+
+Amar Ismael
+
+66.
+
+Mujahed Ismail
+
+67.
+
+Nazih
+
+68.
+
+Kifah Moulhem
+
+34
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Dirige les milices de la
+famille Berri; responsable
+des milices progouvernementales impliquées dans la répression
+violente exercée contre la
+population civile à Alep.
+Membre de l’armée électronique syrienne; participation
+à la répression violente et
+appel à la violence contre la
+population civile sur
+l’ensemble du territoire
+syrien.
+Général de division; chef
+adjoint de la direction des
+renseignements généraux;
+responsable du recours à la
+violence exercée sur
+l’ensemble du territoire
+syrien ainsi que de
+l’intimidation et de la torture
+de manifestants.
+Civil; chef de l’armée électronique syrienne (service de
+renseignement de l’armée de
+terre); participation à la
+répression violente et appel à
+la violence contre la population civile sur l’ensemble du
+territoire syrien.
+Membre de l’armée électronique syrienne; participation
+à la répression violente et
+appel à la violence contre la
+population civile sur
+l’ensemble du territoire
+syrien.
+Général de division. Directeur adjoint de la direction
+des renseignements généraux; responsable du recours
+à la violence exercée sur
+l’ensemble du territoire
+syrien ainsi que de
+l’intimidation et de la torture
+de manifestants.
+Commandant de bataillon au
+sein de la 4e division; responsable de la répression
+violente exercée contre la
+population civile à Deir ezZor.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+69.
+
+Wajih Mahmud
+
+70.
+
+Bassam Sabbagh
+
+71.
+
+Tala Mustafa Tlass
+
+72.
+
+Fu’ad Tawil
+
+73.
+
+Mohammad Al-Jleilati
+
+74.
+
+Dr Mohammad Nidal
+Al-Shaar
+
+75.
+
+Fahid Al-Jassim
+
+76.
+
+Ibrahim Al-Hassan
+
+77.
+
+Khalil Zghraybih
+
+Général de division; commandant de la 18e division
+blindée; responsable du
+recours à la violence exercée
+contre des manifestants à
+Homs.
+Né le 24 août 1959 à DaConseiller juridique et
+mas. Adresse: Kasaa, rue
+financier et gestionnaire des
+Anwar al Attar, immeuble
+affaires de Rami Makhlouf et
+al Midani, Damas. Passeport de Khaldoun Makhlouf;
+o
+Syrien n 004326765
+associé à Bachar Al-Assad
+délivré le 2.11.2008, valable dans le financement d’un
+jusqu’en novembre 2014
+projet immobilier à Lattaquié; fournit un soutien
+financier au régime.
+Général de corps d’armée.
+Chef d’état-major général
+adjoint (chargé de la logistique et du ravitaillement);
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Général de division; chef
+adjoint du service de renseignement de l’armée de l’air
+syrienne; responsable du
+recours à la violence exercée
+sur l’ensemble du territoire
+syrien ainsi que de
+l’intimidation et de la torture
+de manifestants.
+Né en 1945 à Damas.
+Ministre des finances; exerce
+des responsabilités pour
+l’économie syrienne.
+Né en 1956 à Alep.
+Ministre de l’économie et du
+commerce; exerce des
+responsabilités pour
+l’économie syrienne.
+Général de corps d’armée et
+Chef d’état-major; militaire
+impliqué dans les violences
+commises à Homs.
+Général de division et Vicechef d’état-major; militaire
+impliqué dans les violences
+commises à Homs.
+Brigadier de la 14e division;
+militaire impliqué dans les
+violences commises à Homs.
+
+35
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+78.
+
+Ali Barakat
+
+79.
+
+Talal Makhluf
+
+80.
+
+Nazih Hassun
+
+81.
+
+Maan Jdiid
+
+82.
+
+Muahmamd Al-Shaar
+
+83.
+
+Khald Al-Taweel
+
+84.
+
+Ghiath Fayad
+
+85.
+
+Jawdat Ibrahim Safi
+
+86.
+
+Muhammad Ali Durgham
+
+36
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Brigadier de la 103e brigade
+de la division de la Garde
+républicaine; militaire
+impliqué dans les violences
+commises à Homs.
+Brigadier de la 103e brigade
+de la division de la Garde
+républicaine. Militaire
+impliqué dans les violences
+commises à Homs.
+Brigadier. Service de renseignement de l’armée de l’air
+syrienne; militaire impliqué
+dans les violences commises
+à Homs.
+Capitaine dans la Garde
+présidentielle; militaire
+impliqué dans les violences
+commises à Homs.
+Division de la sécurité
+politique; militaire impliqué
+dans les violences commises
+à Homs.
+Division de la sécurité
+politique; militaire impliqué
+dans les violences commises
+à Homs.
+Division de la sécurité
+politique; militaire impliqué
+dans les violences commises
+à Homs.
+Général de brigade; commandant du 154e Régiment;
+a ordonné aux troupes de
+tirer sur les manifestants à
+Damas et dans ses environs,
+notamment à Mo’adamiyeh,
+Douma (Duma) et Abbassieh.
+Général de division; commandant de la 4e Division; a
+ordonné aux troupes de tirer
+sur les manifestants à Damas
+et dans ses environs, notamment à Mo’adamiyeh,
+Douma (Duma), et Abbassieh.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+87.
+
+Ramadan Mahmoud
+Ramadan
+
+88.
+
+Ahmed Yousef Jarad
+
+89.
+
+Naim Jasem Suleiman
+
+90.
+
+Jihad Mohamed Sultan
+
+91.
+
+Fo’ad Hamoudeh
+
+92.
+
+Bader Aqel
+
+93.
+
+Ghassan Afif
+
+94.
+
+Mohamed Maaruf
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Général de division; commandant du 35e Régiment
+des Forces spéciales; a
+ordonné aux troupes de tirer
+sur les manifestants à
+Baniyas et à Deraa.
+Général de brigade; commandant de la 132e Brigade;
+a ordonné aux troupes de
+tirer sur les manifestants à
+Deraa, notamment en utilisant des mitrailleuses et des
+armes de défense antiaériennes.
+Général de division; commandant de la 3e Division; a
+ordonné aux troupes de tirer
+sur les manifestants à Douma.
+Général de brigade; commandant de la 65e Brigade; a
+ordonné aux troupes de tirer
+sur les manifestants à Douma.
+Général de division. Commandant des opérations
+militaires à Idlib; a ordonné
+aux troupes de tirer sur les
+manifestants à Idlib au début
+du mois de septembre 2011.
+Général de division; commandant des Forces spéciales; a ordonné aux soldats de
+ramasser les corps et de les
+remettre au «moukhabarat»
+(services de sécurité et de
+renseignement); responsable
+des violences à Bukamal.
+Général de brigade;
+commandant issu du
+45e Régiment; commandant
+des opérations militaires à
+Homs, Baniyas et Idlib.
+Général de brigade;
+commandant issu du
+45e Régiment; commandant
+des opérations militaires à
+Homs; a donné l’ordre de
+tirer sur les manifestants à
+Homs.
+
+37
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+95.
+
+Yousef Ismail
+
+96.
+
+Jamal Yunes
+
+97.
+
+Mohsin Makhlouf
+
+98.
+
+Ali Dawwa
+
+99.
+
+Mohamed Khaddor
+
+100. Suheil Salman Hassan
+
+101. Wafiq Nasser
+
+38
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Général de brigade; commandant de la 134e Brigade;
+a ordonné aux troupes de
+tirer sur des maisons et sur
+des personnes sorties sur les
+toits, au cours de funérailles
+organisées à Talbisseh pour
+les manifestants tués la
+veille.
+Général de brigade; commandant du 555e Régiment;
+a ordonné aux troupes de
+tirer sur les manifestants à
+Mo’adamiyeh.
+Général de brigade; a ordonné aux troupes de tirer sur les
+manifestants à Al-Hirak.
+Général de brigade; a ordonné aux troupes de tirer sur les
+manifestants à Al-Hirak.
+Général de brigade; commandant de la 106e Brigade,
+Garde présidentiel; a ordonné
+aux troupes de frapper les
+manifestants avec des bâtons,
+puis de les arrêter; responsable d’actes de répression à
+l’encontre de manifestants
+pacifiques à Douma.
+Général de division; commandant de la 5e Division; a
+ordonné aux troupes de tirer
+sur les manifestants dans le
+gouvernorat de Deraa.
+Chef de la section régionale
+de Suweyda (Service de
+renseignement militaire); en
+tant que chef de la section
+régionale de Suweyda du
+Service de renseignement
+militaire, responsable de la
+détention arbitraire et de la
+torture de prisonniers à
+Suweyda.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+102. Ahmed Dibe
+
+103. Makhmoud al- Khattib
+
+104. Mohamed Heikmat
+Ibrahim
+
+105. Nasser Al-Ali
+
+106. Mehran (ou Mahran)
+Khwanda
+
+107. Dr. Wael Nader Al –
+Halqi
+108. Mansour Fadlallah
+Azzam
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Chef de la section régionale
+de Deraa (Direction de la
+sécurité générale); en tant
+que chef de la section régionale de Deraa de la Direction
+de la sécurité générale,
+responsable de la détention
+arbitraire et de la torture de
+prisonniers à Deraa.
+Chef de la division chargée
+des enquêtes (Direction de la
+sécurité politique); en tant
+que chef de la division
+chargée des enquêtes de la
+Direction de la sécurité
+politique, responsable de la
+détention et de la torture de
+prisonniers.
+Chef de la Division des
+opérations (Direction de la
+sécurité politique); en tant
+que chef de la Division des
+opérations de la Direction de
+la sécurité politique, responsable de la détention et de la
+torture de prisonniers.
+Chef de la section régionale
+de Deraa (Direction de la
+sécurité politique); en tant
+que chef de la section régionale de Deraa de la Direction
+de la sécurité politique,
+responsable de la détention et
+de la torture de prisonniers.
+né le 11.05.1938;
+Propriétaire de la compagnie
+Passeports: no 3298 858, a
+de transports Qadmous
+expiré le 09.05.2004,
+Transport Co.; fournit un
+o
+n 001452904, a expiré le
+appui logistique à la répres29.11.2011,
+sion violente exercée contre
+o
+n 006283523, expirera le
+la population civile dans les
+28.06.2017.
+zones d’action des milices
+pro-gouvernementales
+impliquées dans les violences
+(«chabbihas»).
+Né en 1964 dans la province Ministre de la santé; sous son
+de Deraa.
+autorité, les hôpitaux ont
+reçu l’ordre de refuser de
+soigner les protestataires.
+Né en 1960 dans la province Ministre des affaires préside As- Suwayda.
+dentielles Conseiller du
+président.
+
+39
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+109. Dr. Emad Abdul-Ghani
+Sabouni
+
+110. Sufian Allaw
+
+111. Dr. Adnan Slakho
+
+112. Dr. Saleh Al-Rashed
+
+113. Dr. Fayssal Abbas
+
+114. Anisa Al-Assad (alias
+Anisah Al-Assad)
+
+115. Bushra Al-Assad
+(alias Bushra Shawkat)
+
+40
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Né en 1964 à Damas.
+
+Fonction resp. motifs
+
+Ministre des communications
+et de la technologie; sous son
+autorité, la liberté d’accès
+aux médias est gravement
+entravée.
+Né en 1944 à al-Bukamal,
+Ministre du pétrole et des
+province de Deir es-Zor.
+ressources minières; responsable des politiques concernant le pétrole et les ressources minières qui constituent
+une source importante de
+soutien financier pour le
+régime
+Né en 1955 à Damas.
+Ministre de l’industrie;
+responsable des politiques
+économiques et industrielles
+qui fournissent des ressources et un soutien au régime.
+Né en 1964 à Alep.
+Ministre de l’éducation; sous
+son autorité, les écoles sont
+utilisées comme prisons de
+fortune
+Né en 1955 dans la province Ministre des transports; sous
+de Hama.
+son autorité, un soutien
+logistique est fourni à la
+répression.
+Née en 1934;
+Mère du président Al-Assad.
+Nom de jeune fille:
+Etant donné la relation
+Makhlouf
+personnelle étroite et la
+relation financière indissociable qu’elle entretient avec
+le président syrien, Bashar
+Al-Assad, elle profite du
+régime syrien et y est associée.
+Née le 24.10.1960
+Sœur de Bashar Al-Assad et
+épouse de Asif Shawkat,
+vice-chef d’état-major chargé
+de la sécurité et de la reconnaissance. Etant donné la
+relation personnelle étroite et
+la relation financière indissociable qu’elle entretient avec
+le président syrien, Bashar
+Al-Assad, et d’autres personnages clés du régime
+syrien, elle profite du régime
+syrien et y est associée.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+116. Asma Al-Assad
+(alias Asma Fawaz
+Al Akhras)
+
+Née le 11.8.1975 à Londres,
+Royaume-Uni;
+Numéro de passeport:
+707512830, expire le
+22.9.2020;
+Nom de jeune fille:
+Al Akhras
+
+117. Manal Al-Assad (alias
+Manal Al Ahmad)
+
+Née le 2.2.1970 à Damas;
+Numéro de passeport
+(syrien): 0000000914;
+Nom de jeune fille:
+
+Epouse de Bashar Al-Assad.
+Etant donné la relation
+personnelle étroite et la
+relation financière indissociable qu’elle entretient avec
+le président syrien, Bashar
+Al-Assad, elle profite du
+régime syrien et y est associée.
+Epouse de Maher Al-Assad;
+en tant que telle, elle profite
+du régime, auquel elle est
+étroitement associée.
+
+Al-Jadaan
+
+118. Imad Mohammad Deeb Né le: 1.7.1961 près de
+Khamis
+Damas
+
+119. Omar Ibrahim
+Ghalawanji
+
+Né en 1954 à Tartous
+
+120. Joseph Suwaid
+
+Né en 1958 à Damas
+
+121. Ghiath Jeraatli
+
+Né en 1950 à Salamiya
+
+122. Hussein Mahmoud
+Farzat
+
+Né en 1957 à Hama
+
+123. Yousef Suleiman
+Al-Ahmad
+
+Né en 1956 à Hasaka
+
+124. Hassan al-Sari
+
+Né en 1953 à Hama
+
+125. Mazen al-Tabba
+
+Né le 1.1.1958 à Damas;
+no de passeport (syrien):
+004415063, expire le
+6.5.2015
+
+Ministre de l’électricité.
+Responsable de l’utilisation
+des coupures d’électricité
+comme méthode de répression.
+Ministre de l’administration
+locale. Responsable des
+autorités locales et par
+conséquent de la répression
+menée par les autorités
+locales contre la population
+civile.
+Ministre d’Etat; en tant que
+tel, est étroitement associé à
+la politique du régime.
+Ministre d’Etat; en tant que
+tel, est étroitement associé à
+la politique du régime.
+Ministre d’Etat; en tant que
+tel, est étroitement associé à
+la politique du régime.
+Ministre d’Etat; en tant que
+tel, est étroitement associé à
+la politique du régime.
+Ministre d’Etat; en tant que
+tel, est étroitement associé à
+la politique du régime.
+Partenaire en affaires avec
+Ihab Makhlouf et Nizar alAssad; co-propriétaire, avec
+Rami Makhlouf, de la société
+de change Al-Diyar lilSaraafa (alias Diar Electronic
+Services) qui soutient la
+politique de la Banque
+centrale syrienne.
+
+41
+
+946.231.172.7
+
+Commerce extérieur
+
+Nom (et alias éventuels)
+
+126. Adib Mayaleh
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+né en 1955 à Deraa
+
+Apporte un soutien économique et financier au régime
+syrien dans le cadre de ses
+fonctions de gouverneur de
+la Banque centrale de Syrie.
+PDG d’Altoun Group;
+soutient financièrement le
+régime. Participe à un
+programme via le groupe
+Altoun pour l’exportation de
+pétrole syrien avec la compagnie Sytrol, inscrite sur la
+liste, afin d’assurer des
+revenus au régime.
+
+127. Salim Altoun (ou
+Né en 1940 à Caracas
+Saleem Altoun, ou Abu (Venezuela);
+Shaker)
+Possède la citoyenneté
+vénézuélienne, no
+d’identification: 028173131
+(probablement en possession d’un passeport vénézuélien).
+Possède un titre de séjour et
+de travail libanais (no:
+1486/2011).
+128. Youssef Klizli
+
+Assistant de Salim Altoun.
+Soutient financièrement le
+régime; a aidé Salim Altoun
+à mettre en place un programme via le groupe Altoun
+pour l’exportation de pétrole
+syrien avec la compagnie
+Sytrol, inscrite sur la liste,
+afin d’assurer des revenus au
+régime.
+
+B. Entreprises et entités
+Nom
+
+1.
+
+Bena Properties
+
+2.
+
+Al Mashreq
+Investment Fund
+(AMIF) (ou Sunduq
+Al Mashrek Al
+Istithmari)
+Hamcho International (ou Hamsho
+International
+Group)
+
+3.
+
+42
+
+Adresse
+
+P.O. Box 108, Damas;
+Tél.: (+ 963) 11 2110059,
++963 11 211004;
+Fax: +963 93 3333149
+Baghdad Street,
+P.O. Box 8254, Damas;
+Tél.: +963 11 2316675;
+Fax: +963 11 2318875;
+Site Internet:
+www.hamshointl. com;
+Adresse électronique:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Motifs
+
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Mohamed
+Hamcho ou Hamsho; source de
+financement pour le régime.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom
+
+4.
+
+Military Housing
+Establishment
+(ou Milihouse)
+
+5.
+
+Direction de la
+sécurité politique
+Direction des
+renseignements
+généraux
+Direction des
+renseignements
+militaires
+Service des renseignements de
+l’Armée de l’air
+Forces Qods du
+Corps des gardiens
+de la révolution
+(IRGC)
+
+6.
+7.
+8.
+9.
+
+10. Mada Transport
+
+11. Cham Investment
+Group
+12. Real Estate Bank
+
+13. Addounia TV (ou
+Dounia TV)
+
+Adresse
+
+Motifs
+
+Société de travaux publics sous le
+contrôle de Riyad Chaliche et du
+ministère de la défense; source de
+financement pour le régime.
+Service de l’Etat syrien participant
+directement à la répression.
+Service de l’Etat syrien participant
+directement à la répression.
+Service de l’Etat syrien participant
+directement à la répression.
+Service de l’Etat syrien participant
+directement à la répression.
+Teheran, Iran
+
+Les forces Qods sont des forces
+spéciales du Corps des gardiens de
+la révolution islamique d’Iran; elles
+participent à la fourniture de
+matériel et de soutien au régime
+syrien pour aider celui-ci à réprimer la contestation en Syrie.
+Filiale de la Holding Cham Entité économique finançant le
+(Sehanya daraa Highway,
+régime.
+PO Box 9525;
+Tél.: +963 11 9962
+Filiale de la Holding Cham Entité économique finançant le
+(Sehanya daraa Highway,
+régime.
+PO Box 9525;
+Tél.: +963 11 9962
+Insurance Bldg. Yousef
+Banque d’État apportant un soutien
+Al-azmeh sqr. Damas, PO financier au régime.
+Box: 2337 Damas, Syrian
+Arab Republic;
+Tél.: +963 11 2456777 et
+2218602;
+Fax: +963 11 2237938 et
+2211186;
+Adresse électronique
+de la banque:
+Publicrelations@reb.sy;
+Site web: www.reb.sy
+Addounia TV a incité à la violence
+Tél.: +963 11 5667274,
+contre la population civile en Syrie.
++963 11 5667271;
+Fax: +963 11 5667272
+Site web:
+http://www.addounia.tv
+
+43
+
+946.231.172.7
+
+Nom
+
+14. Cham Holding
+
+15. El-Tel Co.
+(ou El-Tel Middle
+East Company)
+
+16. Ramak Constructions Co.
+
+17. Souruh Company
+(ou Soroh Al Cham
+Company)
+
+18. Syriatel
+
+44
+
+Commerce extérieur
+
+Adresse
+
+Motifs
+
+Cham Holding Building
+Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq,
+P.O Box 9525;
+Tél.: +963 11 9962,
++963 11 66814000,
++963 11 6731044;
+Fax: +963 11 6731274
+Adresse électronique:
+info@chamholding.sy
+www.chamholding.sy
+Adresse: Dair Ali Jordan
+Highway, P.O. Box 13052,
+Damas;
+Tél.: +963 11 2212345;
+Fax: +963 11 44694450;
+Adresse électronique:
+sales@eltelme.com Site
+web: www.eltelme.com
+Adresse: Daa’ra Highway,
+Damas;
+Tél.: +963 11 6858111;
+Mobile:
++963 933 240231
+Adresse: Adra Free Zone
+Area Damas;
+Tél.: +963 11 5327266;
+Mobile:
++963 933 526812,
++963 932 878282;
+Fax: +963 11 5316396;
+Adresse électronique:
+sorohco@gmail.com;
+Site web:
+http://sites.google.com/
+site/sorohco
+Thawra Street, Ste Building 6e étage, BP 2900;
+Tél.: +963 11 6126270;
+Fax: +963 11 23739719;
+Adresse électronique:
+info@syriatel.com.sy;
+Site web: http://syriatel.sy
+
+Contrôlée par Rami Makhlouf;
+première société holding de Syrie,
+profite des politiques du régime et
+les soutient.
+
+Fabrication et fourniture de pylônes
+pour lignes électriques et télécommunications et d’autres équipements pour le compte de l’armée.
+
+Construction de casernes militaires,
+de postes-frontières et d’autres
+bâtiments pour les besoins de
+l’armée.
+Investissements dans des projets
+liés à l’industrie militaire nationale,
+fabrication de pièces détachées et
+d’articles connexes destinés à
+l’armement; société détenue à
+100 % par Rami Makhlouf.
+
+Contrôlée par Rami Makhlouf;
+apporte un soutien financier au
+régime; verse 50 % de ses bénéfices au gouvernement par le biais de
+son contrat de licence.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom
+
+Adresse
+
+19. Commercial Bank
+of Syria
+
+Banque d’État apportant un soutien
+financier au régime.
+
+20.
+
+Chaîne de télévision participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
+
+21.
+
+22.
+
+23.
+
+24.
+
+- Succursale de Damas,
+P.O. Box 2231, Moawiya
+St., Damas; P.O. Box 933,
+Yousef Azmeh Square,
+Damas;
+Succursale d’Alep, P.O.
+Box 2, Kastel Hajjarin St.,
+Alep;
+SWIFT/BIC CMSY SY
+DA;
+Tous les bureaux dans le
+monde;
+Site web:
+http://cbs-bank.sy/Enindex.php;
+Tél.: +963 11 2218890;
+Fax: +963 11 2216975;
+Direction générale:
+dir.cbs@mail.sy
+Cham Press TV
+Al Qudsi building, 2ème
+étage, Baramkeh, Damas;
+Tél: +963 11 2260805;
+Fax: +963 11 2260806;
+Adresse électronique:
+mail@champress. com;
+Site web:
+www.champress.net
+Al Watan
+Al Watan Newspaper,
+Damas, Duty Free Zone;
+Tél.: +963 11 2137400;
+Fax: +963 11 2139928
+Centre d’études et
+Barzeh Street
+de recherches syrien P.O. Box 4470
+(CERS) (ou CERS, Damas
+Centre d’Etude et
+de Recherche
+Scientifique; ou
+SSRC, Scientific
+Studies and
+Research Center; ou
+Centre de Recherche de Kaboun
+Business Lab
+Maysat Square Al Rasafi
+Street, Bldg. 9,
+P.O. Box 7155, Damas;
+Tél.: +963 11 2725499;
+Fax: +963 11 2725399
+Industrial Solutions Baghdad Street 5, P.O.
+Box 6394, Damas
+Tél. /fax:
++963 11 4471080
+
+Motifs
+
+Quotidien de presse participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
+Fournit un soutien à l’armée
+syrienne pour l’acquisition de
+matériels servant directement à la
+surveillance et la répression des
+manifestants.
+
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+
+45
+
+946.231.172.7
+
+Nom
+
+25. Mechanical Construction Factory
+(MCF)
+26. Syronics – Syrian
+Arab Co. for Electronic Industries
+27. Handasieh – Organization for Engineering Industries
+
+28. Syria Trading Oil
+Company (Sytrol)
+29. General Petroleum
+Corporation (GPC)
+
+30. Al Furat Petroleum
+Company
+
+31. Industrial Bank
+
+46
+
+Commerce extérieur
+
+Adresse
+
+Motifs
+
+P.O. Box 35202,
+Industrial Zone,
+Al- Qadam Road, Damas
+Kaboon Street,
+P.O.Box 5966, Damas;
+Tél.: +963 11 5111352;
+Fax: +963 11 5110117
+P.O.Box 5966,
+Abou Bakr Al Seddeq Str.,
+Damas;
+P.O. Box 2849,
+Al Moutanabi Street,
+Damas;
+P.O. Box 21120
+Baramkeh, Damas;
+Tél.: +963 11 2121816,
++963 11 2121834,
++963 11 2214650,
++963 11 2212743,
++963 11 5110117
+Prime Minister Building,
+17 Street Nissan, Damas,
+
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+
+New Sham-Building of
+Syrian Oil Company, P.O.
+Box 60694, Damas,
+P.O. Box: 60694;
+Tél.: +963 11 3141635;
+Fax: +963 11 3141634;
+Adresse électronique:
+info@gpc-sy.com
+Dummar, New Sham,
+Western Dummer, 1st.
+Island, Property 2299,
+AFPC Building,
+P.O. Box 7660, Damas,;
+Tél: +963 11 6183333,
++963 11 31913333;
+Fax: +963 11 6184444,
++963 11 31914444;
+afpc@afpc.net.sy
+Dar Al Muhanisen Building, 7th Floor, Maysaloun
+Street, P.O. Box 7572,
+Damas;
+Tél: +963 11 222 8200,
++963 11 222 7910;
+Fax: +963 11 222 8412
+
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+
+Société d’État chargée de
+l’exportation du pétrole de Syrie.
+Apporte un soutien financier au
+régime.
+Société pétrolière d’État. Apporte
+un soutien financier au régime.
+
+Entreprise commune détenue à
+50 % par GPC. Apporte un soutien
+financier au régime.
+
+Banque d’État. Participe au financement du régime.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom
+
+32. Popular Credit
+Bank
+
+33. Saving Bank
+
+34. Agricultural Cooperative Bank
+
+35. Syrian Lebanese
+Commercial Bank
+
+36. Deir ez-Zur Petroleum Company
+
+37. Ebla Petroleum
+Company
+
+38. Dijla Petroleum
+Company
+
+Adresse
+
+Motifs
+
+Dar Al Muhanisen Building, 6th Floor, Maysaloun
+Street, Damas;
+Tél: +963 11 222 7604,
++963 11 221 8376;
+Fax: +963 11 221 0124
+Merjah - Al-Furat St., P.O.
+Box 5467, Damas;
+Tél: 222 8403;
+Fax: 224 4909, 245 3471;
+Adresse électronique:
+s.bank@scs-net.org postgm@net.sy
+Agricultural Cooperative
+Bank Building, Damas
+Tajhez, P.O. Box 4325,
+Damas;
+Tél: +963 11 221 3462,
++963 11 222 1393;
+Fax: +963 11 224 1261;
+Site Internet:
+www.agrobank.org
+Syrian Lebanese Commercial Bank Building, 6th
+Floor, Makdessi Street,
+Hamra, P.O. Box 11-8701,
+Beyrouth, Liban;
+Tél: +961 1 741666;
+Fax: +961 1 738228,
++961 1 753215,
++961 1 736629;
+Site Internet:
+www.slcb.com.lb
+Dar Al Saadi Building 1st,
+5th, and 6th Floor, Zillat
+Street, Mazza Area, P.O.
+Box 9120, Damas;
+Tél: +963 11 662 1175,
++963 11 662 1400;
+Fax: +963 11 662 1848
+Siège Mazzeh Villat
+Ghabia Dar Es Saada 16,
+P.O. Box 9120, Damas,
+Syrie;
+Tél: +963 11 669 1100
+Building no 653, 1st Floor,
+Daraa Highway, P.O. Box
+81, Damas
+
+Banque d’État. Participe au financement du régime.
+
+Banque d’État. Participe au financement du régime.
+
+Banque d’État. Participe au financement du régime.
+
+Filiale de la Commercial Bank of
+Syria. Participe au financement du
+régime.
+
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+
+47
+
+946.231.172.7
+
+Nom
+
+39. Syrian Petroleum
+company
+
+40. Mahrukat Company
+(Entreprise syrienne
+en charge du
+stockage et de la
+distribution des
+produits pétroliers)
+
+41. General Organisation of Tobacco
+
+Commerce extérieur
+
+Adresse
+
+Motifs
+
+Dummar Province, Expansion Square, Island 19,
+Building 32,
+P.O. BOX: 2849 ou 3378;
+Tél.: +963 11 3137935 ou
+3137913;
+Fax: +963 11 3137979 ou
+3137977;
+Adresse électronique:
+spccom1@scs-net.org ou
+spccom2@scs-net.org;
+Site Internet:
+www.spc.com.sy ou
+www.spc-sy.com
+Al Adawi st., Petroleum
+building, Damas;
+Tél.: +963 11 44451348 et
+4451349;
+Fax: +963 11 4445796;
+Adresse électronique:
+mahrukat@net.sy;
+Site Internet:
+www.mahrukat.gov.sy/ind
+exeng.php
+rue Salhieh 616, Damas,
+Syrie
+
+Société pétrolière d’Etat. Apporte
+un soutien financier au régime
+syrien.
+
+42. Altoun Group
+
+Altoun Group, Maaraba
+Damas Countryside, North
+Circular Highway, Damas;
+Tél.: +963 11 5915685;
+POB 30484 1987;
+US SIC Codes 6719;
+NACE Codes 7415
+
+43. Central Bank of
+
+Sabah Bahrat Square,
+Damas;
+Adresse postale: Altjreda
+al Maghrebeh square,
+Damas, P.O. Box: 2254
+
+Syria
+
+48
+
+Société pétrolière d’Etat. Apporte
+un soutien financier au régime
+syrien.
+
+Soutient financièrement le régime.
+La General Organisation of Tobacco est détenue à 100 % par l’État
+syrien. Ses bénéfices, y compris
+ceux provenant de la vente de
+licences de mise sur le marché de
+tabac de marques étrangères ainsi
+que des taxes perçues sur les
+importations de tabac de marques
+étrangères, sont transférés à l’État
+syrien.
+Soutient financièrement le régime.
+Participe à un programme
+d’exportation de pétrole syrien
+avec la compagnie Sytrol, inscrite
+sur la liste, afin d’assurer des
+revenus au régime.
+
+Fournit un soutien financier au
+régime.
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+Annexe 8
+(art. 9)
+
+Articles de luxe
+La présente annexe ne contient pas d’inscriptions à l’heure actuelle.
+
+49
+
+946.231.172.7
+
+50
+
+Commerce extérieur
