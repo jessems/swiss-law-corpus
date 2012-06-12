@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2012-04-14"
-source: "https://www.lexfind.ch/tolv/178965/fr"
+version: "2012-06-13"
+source: "https://www.lexfind.ch/tolv/178966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -324,14 +324,22 @@ b) obtenir de l’office une attestation l’autorisant à séjourner pendant le
 2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif de première instance (8), une aide financière lui est accordée si elle est
 autorisée à séjourner en Suisse jusqu’à droit jugé sur son recours.
 3 Si la personne fait l'objet d'une décision de renvoi, une aide financière peut lui être accordée jusqu’à ce que la décision de renvoi soit exécutoire. Les personnes qui font l'objet d'un
-délai de départ sont invitées à s’adresser au Bureau d’aide au départ de la Croix-Rouge.
+délai de départ sont invitées à s’adresser au service d'aide au retour de la Croix-Rouge genevoise qui fonctionne en tant que centre cantonal de conseil en vue du retour.(10)
 4 Sont exclues de l'aide financière exceptionnelle prévue par la présente disposition les personnes dont la demande d’asile a été définitivement rejetée.
+Art. 17A(10) Personnes étrangères sans autorisation de séjour retournant dans le pays d'origine
+Peut être mise au bénéfice d'une aide au retour, dont les modalités sont définies à l'article 19A, la personne étrangère non titulaire d'une autorisation de séjour qui se trouve en situation
+d'échec migratoire et qui remplit les conditions cumulatives suivantes :
+a) justifier avoir résidé dans le canton de Genève depuis 2 ans au moins sans être en possession d'un titre de séjour valable;
+b) faire des démarches volontaires et coopérantes en vue d'un retour dans le pays d'origine;
+c) se trouver dans une situation financière difficile ne lui permettant pas de prendre en charge les frais de voyage et de réinstallation dans le pays d'origine;
+d) ne pas avoir déjà bénéficié ou bénéficier d'une autre aide au retour;
+e) ne pas s'être rendue coupable d'une atteinte grave à la sécurité ou à l'ordre publics.
 Art. 18 Personnes de passage
 Les prestations d’aide financière exceptionnelle octroyées aux personnes de passage sont limitées au versement d’une somme de 500 F au maximum, quelle que soit la composition du
 groupe familial.
 
 Section 2 Prestations
-Art. 19 Prestations
+Art. 19 Aide financière (10)
 1 L’aide financière exceptionnelle est accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
 2 Elle comprend les prestations mensuelles suivantes : (3)
 a) le forfait d'entretien, soit :
@@ -356,15 +364,28 @@ a) des franchises et quote-part, au sens de l'article 9, alinéa 2, sur présent
 b) des frais dentaires au sens de l'article 9, alinéa 4;
 c) des frais de lunettes ou de lentilles au sens de l'article 9, alinéa 5;
 d) des frais spéciaux dus à la maladie ou au handicap au sens de l'article 9, alinéa 6;
-e) de la prime d'assurance responsabilité civile et inventaire du ménage et de la franchise pour les sinistres reconnus par l'assurance au sens de l'article 9, alinéa 7; (7)
+e) de la prime d’assurance responsabilité civile et inventaire du ménage et de la franchise pour les sinistres reconnus par l’assurance au sens de l’article 9, alinéa 7; (7)
 f) des frais de séjour temporaire d'un enfant au sens de l'article 9, alinéa 11; (3)
-g) des frais d'installation au sens de l'article 9, alinéa 16, mais uniquement lorsque les personnes quittent un appartement d'urgence pour une solution stable de logement; (7)
-h) des frais de transport hors canton liés à la participation au stage d'évaluation à l'emploi au sens de l'article 42B de la loi et à concurrence de 350 F pour 4 semaines de stage, sur
-présentation des justificatifs.(7)
+g) des frais d’installation au sens de l’article 9, alinéa 16, mais uniquement lorsque les personnes quittent un appartement d’urgence pour une solution stable de logement; (7)
+h) des frais de transport hors canton liés à la participation au stage d'évaluation à l'emploi au sens de l'article 42B de la loi et à concurrence de 350 F pour 4 semaines de stage,
+sur présentation des justificatifs.(7)
 4 Les membres composant le groupe familial qui ne sont pas visés par les articles 13, 14, 15 ou 17 du présent règlement sont mis au bénéfice :
 a) des prestations circonstancielles prévues par l'article 5;
 b) des prestations à caractère incitatif prévues par les articles 6 à 8;
 c) des autres prestations circonstancielles prévues par l'article 9. (3)
+Art. 19A(10) Aide au retour
+1 L'aide au retour est une prestation unique accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
+2 Elle ne constitue pas un droit et comprend les prestations suivantes :
+a) la prise en charge des frais de voyage, soit du prix du billet d'avion à tarif négocié;
+b) une aide à la réinstallation à concurrence de 3 000 F par dossier (personnes seules ou groupes familiaux);
+c) une aide individuelle supplémentaire de 1 000 F par personne adulte et de 500 F par enfant composant le groupe familial;
+d) si nécessaire, une aide médicale destinée à la prise en charge de médicaments pendant une durée de 3 mois, à concurrence de 1 500 F par dossier (personnes seules ou
+groupes familiaux).
+3 Les personnes qui perçoivent une prestation d'aide au retour en application de l'alinéa 2 ont en outre droit à la prise en charge des mesures d'accompagnement fournies par le centre
+cantonal de conseil en vue du retour, ainsi que par les organismes mandatés par celui-ci, telles que la recherche d'informations dans le pays du retour, l'assistance au voyage, le
+versement dans le pays de retour de l'aide financière pour la réalisation du projet de réinstallation sur la base des vérifications utiles, le suivi de la réalisation de ce projet.
+4 Les prestations d'aide au retour sont fournies par la Croix-Rouge genevoise, par le biais de son service d'aide au retour.
+5 Les articles 50 à 53 de la loi sont applicables par analogie aux décisions du service d'aide au retour de la Croix-Rouge genevoise.
 
 Chapitre III Personnes séjournant dans un établissement
 Art. 20(3) Personnes majeures
@@ -372,6 +393,7 @@ Art. 20(3) Personnes majeures
 reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
 règlement, sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 4, lettres a, b et c.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
+
 soumis à la convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
 où l'établissement a son siège.
 3 Le contrat d'aide sociale individuel s'applique :
@@ -395,7 +417,6 @@ sociales, du 13 décembre 2002, le prix de pension est défini par l'office de l
 Art. 21(7)
 
 Chapitre IV Autres prestations
-
 Art. 22 Prestations servies par le service des prestations complémentaires (2)
 1 Le service des prestations complémentaires (2) reçoit et instruit les demandes de prestations visées par l'article 3, alinéa 2, de la loi, procède aux calculs, rend les décisions et verse
 les prestations. Le versement de ces prestations émarge à son propre budget.
@@ -462,6 +483,7 @@ d) le service est l'interlocuteur des prestataires pour ce qui est du suivi indi
 et indicateurs de résultat sont établis trimestriellement et communiqués au département de la solidarité et de l’emploi.
 
 Section 2(7) Stage d'évaluation à l'emploi et mesures d'insertion professionnelle
+
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi
 1 Avant toute inscription au stage d'évaluation à l'emploi, l'Hospice général vérifie que le bénéficiaire dispose de la pleine disponibilité nécessaire pour pouvoir participer au stage de
 manière efficace.
@@ -482,7 +504,6 @@ Section 3(7) Lien avec les mesures cantonales en matière de chômage
 Art. 23F(7) Allocation de retour en emploi
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'une allocation de retour en emploi sans être inscrits auprès de l'office cantonal de l'emploi, ni astreints aux
 conditions énumérées à l'article 32, alinéa 3, lettres a à d, de la loi en matière de chômage, du 11 novembre 1983.
-
 2 Si le service estime la mesure appropriée dans le cadre du plan de réinsertion, il dépose une demande d'allocation de retour en emploi auprès de l'office cantonal de l'emploi. Cette
 demande est accompagnée du contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la branche.
 3 Déposée auprès de l'office cantonal de l'emploi qui est compétent pour la suite de la procédure, la demande est régie par les articles 26 (préavis de la commission tripartite du marché
@@ -549,6 +570,7 @@ Art. 27 Prestations en fonction du comportement
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
 2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
 3 La situation est revue tous les six mois.
+
 Art. 28 Travaux d'utilité communautaire
 Les personnes dont le comportement est conforme au règlement du foyer ont la possibilité d'effectuer des travaux d'utilité communautaire ou d'autres activités qui leur sont proposées
 par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de poche une somme de 50 F par mois au maximum.
@@ -568,7 +590,6 @@ d) la mise à disposition par l'Hospice général d'une permanence qui assure un
 2 En complément des prestations d'aide d'urgence visées à l'alinéa 1, les personnes concernées bénéficient de la couverture d'une assurance obligatoire des soins, en application de
 l’article 92d de l’ordonnance fédérale sur l’assurance-maladie, du 27 juin 1995, avec prise en charge de la prime, franchise et quote-part, moyennant affiliation auprès d’un assureur
 faisant partie du réseau de soins asile.
-
 Art. 29B(1) Prestations d'aide financière
 Un montant de 10 F par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont adaptées en fonction de la composition du groupe familial, en application de l'article
 25, alinéa 2.
@@ -606,7 +627,7 @@ Art. 32 Information
 Les organes d'application du présent règlement veillent à ce que les personnes concernées disposent de toutes les informations et adresses nécessaires à l'obtention des prestations
 d'aide d'urgence et sur la manière dont cette aide est fournie.
 Art. 33(1) Aide au départ cantonale
-1 L'office, en collaboration avec le bureau d'aide au départ de la Croix-Rouge, apporte aide et conseils au départ aux personnes visées par le présent chapitre.
+1 L'office, en collaboration avec le service d'aide au retour de la Croix-Rouge genevoise, apporte aide et conseils au départ aux personnes visées par le présent chapitre. (10)
 2 Il est accordé, à titre exceptionnel, une aide financière aux personnes précitées pour lesquelles le canton de Genève est responsable de l'exécution du renvoi lorsqu'elles collaborent
 activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
@@ -628,6 +649,7 @@ Art. 36 Principe
 2 Le service des prestations complémentaires exerce cette même compétence pour les prestations d'aide financière qu'il verse en application de l'article 3, alinéa 2, de la loi. (3)
 Art. 37 Jeunes adultes
 1 Pour les jeunes adultes au sens de l'article 11, alinéa 3, lettre b, de la loi une contribution est demandée aux parents, pour autant que leur revenu dépasse les montants suivants :
+
 – 60 000 F pour une personne seule;
 – 80 000 F pour un couple marié ou lié par un partenariat enregistré.
 2 Ces montants sont majorés de 10 000 F par enfant à charge, mineur ou en formation.
@@ -648,7 +670,6 @@ Art. 39A(3) Rentiers AVS ou AI en établissement : cas de dessaisissement
 1 Pour les personnes en âge AVS ou au bénéfice d'une rente AI qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes
 handicapées et qui sollicitent du service des prestations complémentaires des prestations d'aide financière après s'être dessaisies d'éléments patrimoniaux, une contribution est
 demandée aux parents bénéficiaires du dessaisissement pour autant que leur revenu dépasse les montants fixés par l'article 37.
-
 2 Dès que la contribution des parents atteint le montant du dessaisissement dont ils ont bénéficié, leur contribution est calculée en application de l'article 38.
 3 L'article 39 s'applique par analogie.
 
@@ -705,7 +726,7 @@ R d’exécution de la loi sur l’insertion et l’aide sociale individuelle
 
 Modifications :
 1. n. : (d. : 9/12f >> 9/12g) 9/12f, section 1A du chap. V, 29A, 29B, 29C, 29D, 29E;
-n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
+n.t. : 4/1, 4/2, 19/2f, chap. V, section 1 du chap. V, 25/2, 26, 30/2, 30/3, 33
 2. n.t. : rectification selon 7C/1, B 2 05
 (22 (note), 22/1, 22/3)
 3. n. : (d. : 7 >> 7A) 7, 13/5, 14/6, 19/2g, 19/3, 19/4, 36/2, 39A;
@@ -719,6 +740,7 @@ n.t. : intitulé du règlement, 1°cons., 3/1, 5/1, 5/6, 9/1, 9/7, 9/12d, 9/13, 
 a. : 21
 8. n.t. : rectification selon 7C/1, B 2 05 (17/2)
 9. n. : 43/4
+10. n. : 17A, 19A; n.t. : 17/3, 19 (note), 33/1
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -730,3 +752,4 @@ a. : 21
 
 21.02.2012 21.02.2012
 04.04.2012 14.04.2012
+06.06.2012 13.06.2012
