@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20110101-fr-pdf-a.pdf"
+version: "2012-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20120613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20120613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 1er janvier 2011)
+du 11 août 1999 (Etat le 13 juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -81,7 +81,7 @@ RS 142.31
 Nouvelle teneur selon le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5421).
 3
-Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
+Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin; RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
 4
@@ -93,12 +93,13 @@ RS 142.513
 142.314
 j.
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 le système d’information AURORA visé à l’art. 12 de l’ordonnance du
-11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers6.
+11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers6;
 
-Art. 1b7
+k.7 la banque de données sur le pool d’interprètes (DOPO).
+Art. 1b8
 
 Banque de données Artis
 
@@ -129,7 +130,7 @@ c.
 
 aux autorités d’Etats étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.
 
-Art. 1c8
+Art. 1c9
 
 Administration des prêts
 
@@ -137,7 +138,7 @@ Administration des prêts
 2 Les collaborateurs de l’ODM chargés de l’administration des prêts ont accès aux
 
 données.
-Art. 1d9
+Art. 1d10
 
 Collection de documents judiciaires turcs
 
@@ -152,10 +153,13 @@ ont accès aux données.
 7
 8
 9
+10
 
 2
 
 RS 142.281
+Introduite par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 13 juin 2012
+(RO 2012 2903).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
@@ -167,15 +171,15 @@ Introduit par le ch. I 5 de l’O du 22 oct. (Schengen et Dublin), en vigueur de
 
 O 3 sur l’asile
 
-Art. 1e10
+Art. 1e11
 
 Banque de données Finasi
 
 1 La banque de données Finasi contient les données nécessaires au versement des
 
 forfaits conformément aux art. 20, 22, 24, 26, 28 et 31 de l’ordonnance 2 du 11 août
-1999 sur l’asile (OA 2)11 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
-l’intégration des étrangers (OIE)12.
+1999 sur l’asile (OA 2)12 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
+l’intégration des étrangers (OIE)13.
 2 Y figurent les données personnelles de réfugiés, de réfugiés admis à titre provisoire
 
 et d’apatrides, à savoir leurs nom, prénom, date de naissance, nationalité, activité
@@ -186,7 +190,7 @@ lorsque les Archives fédérales les jugent sans valeur archivistique, elles son
 4 Les collaborateurs de l’ODM chargés du versement des forfaits ont accès aux
 
 données.
-Art. 1f13
+Art. 1f14
 
 Banque de données sur les cas médicaux
 
@@ -196,7 +200,7 @@ sions concernant les cas médicaux. Elle permet la mise en place d’une procéd
 uniforme pour le traitement des cas médicaux.
 2 Les collaborateurs de l’ODM chargés des cas médicaux ont accès aux données.
 
-Art. 1g14
+Art. 1g15
 
 Banque de données Aide au retour individuelle
 
@@ -206,7 +210,7 @@ sommes versées aux requérants au titre de l’aide au retour individuelle.
 2 Les collaborateurs de l’ODM chargés de la surveillance en matière d’aide au retour
 
 individuelle et de son évaluation ont accès à cette banque de données.
-Art. 1h15
+Art. 1h16
 
 Banque de données LINGUA
 
@@ -218,12 +222,12 @@ ne figure pas dans la banque de données.
 
 au sein de l’unité LINGUA.
 
-10
 11
 12
 13
 14
 15
+16
 
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -239,9 +243,9 @@ Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigue
 3
 
 142.314
-Art. 1i16
+Art. 1i17
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Système d’information MIDES
 (art. 99a, al. 3, 99b, 99c et 99d, al. 1, LAsi)
@@ -256,7 +260,86 @@ d’accès et les autorisations de traitement des données.
 tionnelles et techniques à prendre pour éviter le traitement non autorisé des données
 et règle la journalisation automatique du traitement des données et la sécurité des
 données.
-Art. 217
+Art. 1j18
+
+Banque de données DOPO
+
+1 La banque de données DOPO contient les données ci-après concernant les person-
+
+nes qui sont indispensables pour planifier et mener les auditions:
+a.
+
+les données personnelles;
+
+b.
+
+les plans d’intervention; et
+
+c.
+
+les données entrant en ligne de compte dans la rémunération des personnes
+suivantes:
+1. les interprètes,
+2. les procès-verbalistes,
+3. les spécialistes des pays de provenance,
+4. les experts LINGUA, et
+5. les collaborateurs LINGUA chargés des auditions.
+
+2 Ont accès à ces données les collaborateurs de l’ODM qui sont chargés de planifier
+
+et de mener les auditions, ainsi que de verser les rémunérations conformément à
+l’al. 1, let. c.
+3 Les personnes suivantes peuvent accéder uniquement à leurs propres plans d’inter-
+
+vention:
+
+17
+18
+
+4
+
+a.
+
+les interprètes;
+
+b.
+
+les procès-verbalistes;
+
+c.
+
+les spécialistes des pays de provenance;
+
+d.
+
+les experts LINGUA; et
+
+e.
+
+les collaborateurs LINGUA chargés des auditions.
+
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5775).
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 13 juin 2012
+(RO 2012 2903).
+
+142.314
+
+O 3 sur l’asile
+
+4 La banque de données DOPO dispose d’interfaces avec les systèmes suivants:
+
+a.
+
+SYMIC pour consulter les données des requérants d’asile qui sont nécessaires pour planifier les auditions, en particulier le numéro de référence, la
+nationalité, la langue, de même que la date et le lieu du dépôt de la demande;
+
+b.
+
+le système d’information concernant le personnel de l’administration fédérale BV PLUS pour prélever les données nécessaires au versement des
+rémunérations conformément à l’al. 1, let. c.
+
+Art. 219
 
 Interdiction de communiquer des données
 (art. 97, al. 1 et 2 LAsi)
@@ -275,36 +358,16 @@ de voyage
 S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son
 Etat d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit
 pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
-Art. 418
+Art. 420
 
 Collaboration avec des autorités de poursuite pénale
 (art. 98a LAsi)
 
 Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1,
-par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés19,
+par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés21,
 l’ODM transmet aux autorités de poursuite pénale compétentes les informations et
 les moyens de preuve dont il dispose.
-
-16
-17
-18
-19
-
-4
-
-Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5775).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5611).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5611).
-RS 0.142.30
-
-142.314
-
-O 3 sur l’asile
-
-Art. 520
+Art. 522
 
 Données biométriques
 (art. 98b LAsi)
@@ -314,21 +377,39 @@ Données biométriques
 tés compétentes peuvent relever les données biométriques suivantes:
 a.
 
+19
+20
+21
+22
+
 empreintes digitales;
 
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5611).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5611).
+RS 0.142.30
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5611).
+
+5
+
+142.314
 b.
+
+Migration
 
 photographies.
 
 2 L’accès aux données énumérées à l’al. 1 est réglementé à l’annexe 1 de l’ordon-
 
-nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)21. Les données biométriques sont enregistrées dans le Système
+nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)23. Les données biométriques sont enregistrées dans le Système
 automatique d’identification des empreintes digitales (AFIS), lequel ne contient
 aucune donnée sur la personne.
-Art. 622
+Art. 624
 
 Relevé et traitement des données biométriques
-(art. 99 LAsi et art. 13, al. 2, LDEA23)
+(art. 99 LAsi et art. 13, al. 2, LDEA25)
 
 1 Aucune donnée biométrique concernant des enfants de moins de 14 ans accompa-
 
@@ -359,24 +440,23 @@ délits. Les services de police ne sont habilités à transmettre ces données �
 (INTERPOL) concordent avec celles enregistrées par l’ODM, ce dernier décide, en
 vertu de l’art. 97, al. 1, LAsi, s’il est licite de transmettre les résultats à des autorités
 étrangères.
-20
-21
-22
-23
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5611).
+23
+24
+25
+
+6
+
 RS 142.513
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5611).
 RS 142.51
 
-5
-
 142.314
-Art. 6a24
 
-Droit de cité. Etablissement. Séjour
+O 3 sur l’asile
+
+Art. 6a26
 
 Communication de données personnelles à un Etat non lié
 par un des accords d’association à Dublin
@@ -430,7 +510,7 @@ k.
 
 la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
 
-Art. 7 et 825
+Art. 7 et 827
 Art. 9
 
 Communication dans des cas particuliers
@@ -443,21 +523,20 @@ ration, des cantons et des communes ainsi qu’à des organisations privées, le
 particuliers. A titre exceptionnel, l’adresse d’une personne peut être communiquée
 lorsque la personne requérante est à même de prouver qu’elle en a besoin pour exercer des droits lui revenant ou pour défendre d’autres intérêts dignes de protection.
 
-24
-25
-
-6
+26
+27
 
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
-Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
+Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+
+7
 
 142.314
-
-O 3 sur l’asile
-
 Art. 10
+
+Migration
 
 Communication de listes
 
@@ -468,7 +547,7 @@ l’objectif défini en la matière par la loi.
 2 La communication de listes comportant des données personnelles à des particuliers
 
 n’est pas autorisée.
-Art. 1126
+Art. 1128
 Art. 12
 
 Sécurité des données
@@ -477,12 +556,12 @@ Sécurité des données
 
 mément aux dispositions sur la protection des données pour prévenir la perte, la
 falsification, la destruction et le traitement non autorisé des données.
-2 …27
+2 …29
 3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
 
 s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
 effacer sans autorisation.
-4 et 5 …28
+4 et 5 …30
 
 Art. 13
 
@@ -493,7 +572,7 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 …29
+1 …31
 2 L’ODM peut communiquer aux autorités, aux universités et à leurs instituts ainsi
 
 qu’à des organisations privées des données personnelles à des fins relevant de la
@@ -501,81 +580,85 @@ recherche et de la planification. Le nom des personnes concernées ne doit pas �
 fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être
 publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment de l’ODM.
 
-26
-27
 28
 29
+30
+31
 
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
+8
 
-7
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
 
 142.314
-Art. 15
 
-Droit de cité. Etablissement. Séjour
+O 3 sur l’asile
+
+Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-8
-
-O 3 sur l’asile
-
-142.314
-Annexes 1 et 230
-
-30
-
-Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-
 9
 
 142.314
 
-Droit de cité. Etablissement. Séjour
+Migration
 
-Annexe 3
+Annexes 1 et 232
 
-Modification du droit en vigueur
-...31
-
-31
+32
 
 10
 
-Les modifications peuvent être consultées au RO 1999 2351.
+Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
 
 O 3 sur l’asile
 
 142.314
-Annexe 432
+Annexe 3
+
+Modification du droit en vigueur
+…33
+
+33
+
+Les mod. peuvent être consultées au RO 1999 2351.
+
+11
+
+142.314
+
+Migration
+
+Annexe 434
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-32
-33
 34
 35
 36
+37
+38
+
+12
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)33;
+Etat membre ou en Suisse (AAD)35;
 
 b.
 
@@ -583,36 +666,34 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège34;
+d’asile introduite en Suisse, en Islande ou en Norvège36;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse35;
+présentée dans un Etat membre ou en Suisse37;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse36.
+Membre ou en Suisse38.
 
 Introduite par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 RS 0.142.392.68
-RS 0.360.598.1
+RS 0.362.32
 RS 0.142.393.141
-RS 0.142.395.141; pas encore publié.
-
-11
+RS 0.142.395.141
 
 142.314
 
-Droit de cité. Etablissement. Séjour
+O 3 sur l’asile
 
-Annexe 537
+Annexe 539
 (art. 1i)
 
 Niveaux d’accès et autorisations de traitement des données
@@ -685,14 +766,19 @@ Sécurité:
 
 Collaborateurs externes du domaine Sécurité
 
-37
-
-12
+39
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
 
 13
+
+142.314
+
+Migration
+
+Catalogue des données MIDES
+Champs de données MIDES
 
 1. Données de base
 Nom
@@ -712,12 +798,17 @@ Deuxième langue
 Etat civil
 Représentant légal
 Personne de confiance
+14
 
-Champs de données MIDES
+ODM
 
-Catalogue des données MIDES
+Partenaires de l’ODM
 
-O 3 sur l’asile
+I
+
+II
+
+III
 
 IV
 
@@ -725,240 +816,306 @@ V
 
 VI
 
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+A
+A
+
 VII
 
 VIII IX
 
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-A
-A
-A
-B
-A
-B
-A
-B
-B
-B
-B
-B
-B
-A
-A
-
-B
-B
-A
-A
-A
-B
-A
-A
-A
-B
-B
-B
-B
-B
-B
-A
-A
+Flupo
 
 Sécurité
 
-Flupo
+Encadrement
 
-III
+AFIS
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+A
+A
+A
+B
+A
+B
+A
+B
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+A
+A
+A
+B
+A
+A
+A
+B
+B
+B
+B
+B
+B
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+142.314
+
+O 3 sur l’asile
+
+Champs de données MIDES
+
+ODM
+
+Partenaires de l’ODM
 
 I
 
 II
 
-Partenaires de l’ODM
+III
 
-ODM
+IV
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+V
 
-Encadrement
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFIS
-
-142.314
+VI
 
 B
 B
 B
 B
 B
+
 B
 B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+Pré-enregistrement
+Date du pré-enregistrement
+Date de confirmation du pré-enregistrement
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
 
 Entrée
 Date d’entrée CEP
 Date de la demande d’asile (ouverture procédure)
 Entrée provisoire
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
 
 Transfert
 Date prévue pour le transfert
@@ -970,160 +1127,16 @@ B
 B
 B
 B
-B
-
-B
-B
-
-14
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII IX
 
 B
 B
 B
 B
 
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-
 A
 A
 A
 A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-
-B
-B
-A
-B
-B
-
-Sécurité
-
-Partenaires de l’ODM
-III
-
-Flupo
-
-II
-
-ODM
-I
-
-Pré-enregistrement
-Date du pré-enregistrement
-Date de confirmation du pré-enregistrement
-
-2. Hébergement
 
 Type de personne (personne principale/personne secondaire)
 Type de relation
@@ -1131,68 +1144,137 @@ Statut de la personne
 Statut de la dactyloscopie
 Statut mesures sanitaires à la frontière
 
-Champs de données MIDES
+VII
 
-Droit de cité. Etablissement. Séjour
+VIII IX
 
-A
-A
-A
-A
+Flupo
 
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-B
+Sécurité
 
 Encadrement
 
+AFIS
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+A
+B
+B
+
+A
+A
+A
+A
+B
+
 A
 A
 A
 B
 A
 
-AFIS
+A
+A
 
-142.314
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+2. Hébergement
 
 15
 
-B
-B
-B
-B
-B
-B
+142.314
+
+Migration
+
+Champs de données MIDES
+
+ODM
+
+Partenaires de l’ODM
+
+I
+
+II
+
+III
+
+Date d’arrivée du transfert
+Remarque transfert
+
 B
 B
 
 B
 B
-B
-B
 
-B
-B
-B
-B
-B
-B
-B
-B
+Disparition
+Date de la disparition
 
-B
-B
-B
 B
 
 Départ
@@ -1200,24 +1282,6 @@ Date de départ
 Remarque au canton
 Canton de départ
 Heure d’arrivée dans le canton
-
-B
-
-B
-
-B
-
-Disparition
-Date de la disparition
-
-B
-B
-
-B
-
-B
-B
-
 3. Affaires
 Collaborateur chargé de la saisie
 (indication numéro d’identification/sigle)
@@ -1229,179 +1293,6 @@ Synchronisation SYMIC
 Possible affaire SYMIC
 Date de l’événement (audition)
 Genre de règlement
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII IX
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-
-B
-B
-B
-B
-
-B
-
-B
-B
-
-Sécurité
-
-Partenaires de l’ODM
-III
-
-Flupo
-
-II
-
-ODM
-I
-
-Date d’arrivée du transfert
-Remarque transfert
-
-Champs de données MIDES
-
-O 3 sur l’asile
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-Encadrement
-
-AFIS
-
-142.314
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-4. Données de référence
-Données de référence
-
-5. Gestion des sorties
-Historique des sorties
-Interdiction de sortie
-Sortie extraordinaire
-
-6. Décisions de non-entrée en matière/Gestion des délais
-Date de notification NEM
-Ultime délai de recours
-Date de la disparition
-
 16
 
 IV
@@ -1410,112 +1301,174 @@ V
 
 VI
 
+A
+A
+
+A
+A
+
+B
+
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
 VII
 
 VIII IX
 
-B
-B
-B
-
-B
-B
-B
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
+Flupo
 
 Sécurité
 
-Partenaires de l’ODM
-III
+Encadrement
 
-Flupo
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+AFIS
+
+142.314
+
+O 3 sur l’asile
+
+Champs de données MIDES
+
+ODM
+
+Partenaires de l’ODM
+
+I
 
 II
 
-ODM
-I
+III
 
 Date du règlement
 Type d’annulation
@@ -1526,37 +1479,171 @@ Remarque sur l’affaire
 Date de la remarque
 Titre de la remarque
 
-Champs de données MIDES
+B
+B
+B
+B
+B
+B
+B
+B
 
-Droit de cité. Etablissement. Séjour
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+4. Données de référence
+Données de référence
+
+B
+
+A
+
+5. Gestion des sorties
+Historique des sorties
+Interdiction de sortie
+Sortie extraordinaire
 
 B
 B
 B
+
+B
+B
+B
+
+A
+A
+A
+
+6. Décisions de non-entrée en matière/Gestion des délais
+Date de notification NEM
+Ultime délai de recours
+Date de la disparition
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+17
+
+IV
+
+V
+
+VI
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+A
+A
+
+A
+A
+A
+
+VII
+
+VIII IX
+
+Flupo
+
+Sécurité
 
 Encadrement
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+A
+A
+A
 
 AFIS
 
 142.314
 
-B
+Migration
+
+Champs de données MIDES
+
+ODM
+
+Partenaires de l’ODM
+
+I
+
+II
+
+III
+
 B
 
 B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
+
 B
 B
 
@@ -1567,7 +1654,6 @@ Langue de l’audition
 Indications sur la feuille d’information
 Indications sur la représentation légale
 Indications sur l’interprète
-
 1. Identité
 Clan/tribu/caste
 Nom de jeune fille
@@ -1577,199 +1663,11 @@ Deuxième nationalité
 Nationalité à la naissance
 Code de provenance
 Etat civil depuis:
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-
-B
-
-17
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII IX
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-
-Sécurité
-
-Partenaires de l’ODM
-III
-
-Flupo
-
-II
-
-ODM
-I
 
 Date d’entrée du recours au Tribunal administratif fédéral
 (TAF)
 Date pour l’arrêt du TAF
 Entrée en force de l’arrêt du TAF
-
-Champs de données MIDES
-
-O 3 sur l’asile
-
-Encadrement
-
-AFIS
-
-142.314
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-2. Séjours
-Dernier lieu de domicile dans le pays d’origine
-Dernière adresse officielle dans le pays d’origine
-Séjour antérieur en Suisse
-Séjour antérieur à l’étranger (hors Suisse)
-Demande d’asile antérieure dans un pays tiers/
-représentation pays tiers
-Demande d’asile antérieure en Suisse/représentation suisse
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
 
 18
 
@@ -1783,57 +1681,30 @@ VII
 
 VIII IX
 
-A
+Flupo
 
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 
 A
 
 A
-A
-A
-A
-A
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 
 B
+B
 
-B
-B
-B
-B
-B
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
 
 B
 B
@@ -1841,16 +1712,29 @@ B
 B
 B
 B
-B
-B
-B
-B
-B
-B
-B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 B
-
 B
 B
 B
@@ -1862,6 +1746,53 @@ B
 B
 B
 B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+
 B
 B
 B
@@ -1873,15 +1804,15 @@ B
 
 Sécurité
 
-Partenaires de l’ODM
-III
+Encadrement
 
-Flupo
+AFIS
 
-II
+142.314
 
-ODM
-I
+O 3 sur l’asile
+
+Champs de données MIDES
 
 Indications sur le partenaire
 Religion
@@ -1896,48 +1827,60 @@ Niveau scolaire/formation, métier
 Dernière activité exercée
 Moyens à disposition en francs suisses
 Moyens à disposition en devises étrangères
-
-Champs de données MIDES
-
-Droit de cité. Etablissement. Séjour
-
-Encadrement
-
-AFIS
-
-142.314
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-4. Itinéraire de voyage
-Date de départ du pays d’origine
-Voyage du pays d’origine jusqu’en Suisse
-Date d’entrée en Suisse
-Type d’entrée
-Lieu de dépôt de la demande
-Questions relatives au pays de provenance
-
-5. Motifs de la demande d’asile
-Départ/motifs de la demande d’asile
-Moyens de preuve
-Autres documents
-
+2. Séjours
+Dernier lieu de domicile dans le pays d’origine
+Dernière adresse officielle dans le pays d’origine
+Séjour antérieur en Suisse
+Séjour antérieur à l’étranger (hors Suisse)
+Demande d’asile antérieure dans un pays tiers/
+représentation pays tiers
+Demande d’asile antérieure en Suisse/représentation suisse
 19
+
+ODM
+
+Partenaires de l’ODM
+
+I
+
+II
+
+III
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
 
 IV
 
@@ -1949,16 +1892,7 @@ VII
 
 VIII IX
 
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
+Flupo
 
 A
 A
@@ -1967,11 +1901,6 @@ A
 A
 A
 A
-
-A
-A
-A
-
 A
 A
 A
@@ -1986,19 +1915,6 @@ A
 A
 A
 A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -2009,7 +1925,10 @@ A
 B
 B
 B
-
+B
+B
+B
+B
 B
 B
 B
@@ -2024,11 +1943,6 @@ B
 B
 B
 B
-
-B
-B
-B
-
 B
 B
 B
@@ -2036,25 +1950,67 @@ B
 B
 B
 
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
 B
 B
 B
 B
 B
+
 B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+B
+
 B
 
 Sécurité
 
-Partenaires de l’ODM
-III
+Encadrement
 
-Flupo
+AFIS
+
+142.314
+
+Migration
+
+Champs de données MIDES
+
+ODM
+
+Partenaires de l’ODM
+
+I
 
 II
 
-ODM
-I
+III
 
 3. Relations
 Dans le pays d’origine
@@ -2065,28 +2021,47 @@ Indications sur les mineurs inclus dans la demande d’asile
 Indications sur les identités secondaires des enfants
 Documents d’identité des enfants
 
-Champs de données MIDES
+B
+B
+B
+B
+B
+B
+B
 
-O 3 sur l’asile
+A
+A
+A
+A
+A
+A
+A
 
-Encadrement
+4. Itinéraire de voyage
+Date de départ du pays d’origine
+Voyage du pays d’origine jusqu’en Suisse
+Date d’entrée en Suisse
+Type d’entrée
+Lieu de dépôt de la demande
+Questions relatives au pays de provenance
 
-AFIS
+B
+B
+B
+B
+B
+B
 
-142.314
+5. Motifs de la demande d’asile
+Départ/motifs de la demande d’asile
+Moyens de preuve
+Autres documents
+
+B
+B
+B
 
 20
-
-6. Autres questions
-Remarques complémentaires du requérant
-Interprète
-Durée de l’audition
-Catégorie d’identité
-Retraduction du procès-verbal, langue de l’audition
-
-Champs de données MIDES
-
-Droit de cité. Etablissement. Séjour
 
 IV
 
@@ -2098,6 +2073,126 @@ VII
 
 VIII IX
 
+Flupo
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+Sécurité
+
+Encadrement
+
+AFIS
+
+142.314
+
+O 3 sur l’asile
+
+Champs de données MIDES
+
+6. Autres questions
+Remarques complémentaires du requérant
+Interprète
+Durée de l’audition
+Catégorie d’identité
+Retraduction du procès-verbal, langue de l’audition
+
+21
+
+ODM
+
+Partenaires de l’ODM
+
+I
+
+II
+
+III
+
 B
 B
 B
@@ -2116,6 +2211,12 @@ A
 A
 A
 
+IV
+
+V
+
+VI
+
 A
 A
 A
@@ -2127,6 +2228,12 @@ B
 B
 B
 B
+
+VII
+
+VIII IX
+
+Flupo
 
 B
 B
@@ -2136,18 +2243,12 @@ B
 
 Sécurité
 
-Partenaires de l’ODM
-III
-
-Flupo
-
-II
-
-ODM
-I
-
 Encadrement
 
 AFIS
+
+Migration
+
+22
 
 142.314
