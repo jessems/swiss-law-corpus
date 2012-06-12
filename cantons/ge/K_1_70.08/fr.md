@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2012-02-29"
-source: "https://www.lexfind.ch/tolv/173076/fr"
+version: "2012-06-13"
+source: "https://www.lexfind.ch/tolv/173077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -167,18 +167,20 @@ l'arrêt de l'installation pour la durée de l'assainissement.
 dioxyde d'azote et les particules fines sont assainies dans un délai de 3 ans.
 
 Section 3 Autorités compétentes
-Art. 14 Installations stationnaires destinées au chauffage
+Art. 14(1) Installations stationnaires destinées au chauffage
 Installations nouvelles
 
-1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de la sécurité civile.
-2 Lorsque l'installation est d'une puissance calorifique inférieure ou égale à 350 kW, le service de la sécurité civile procède au contrôle de la limitation préventive des émissions.
-3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, le service de la sécurité civile transmet le dossier au service de protection de l'air qui délivre
-l'autorisation, procède au contrôle de la limitation préventive des émissions et, le cas échéant, ordonne l'assainissement.
+1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de protection de l'air.
+2 Lorsque l'installation est d'une puissance calorifique inférieure ou égale à 350 kW, les maîtres ramoneurs officiels procèdent au contrôle de la limitation préventive des émissions,
+conformément aux articles 30 et suivants du règlement d'application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 24 mars 1982.
+3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, le service de protection de l'air délivre l'autorisation, procède au contrôle de la limitation préventive
+des émissions et, le cas échéant, ordonne l'assainissement.
 Installations existantes
 
-4 Le contrôle de la limitation préventive des émissions et l'assainissement des installations stationnaires existantes destinées au chauffage des locaux d'une puissance calorifique :
-a) inférieure ou égale à 1 MW est du ressort du service de la sécurité civile;
+4 Le contrôle de la limitation préventive des émissions des installations stationnaires existantes destinées au chauffage des locaux d'une puissance calorifique :
+a) inférieure ou égale à 1 MW est du ressort des maîtres ramoneurs officiels;
 b) supérieure à 1 MW est du ressort du service de protection de l'air.
+5 L'assainissement des installations stationnaires existantes destinées au chauffage des locaux est du ressort du service de protection de l'air.
 Art. 15 Installations stationnaires des entreprises
 1 Les installations stationnaires des entreprises, y compris les installations de combustion pour la production de chaleur industrielle au sens de l'annexe 3, chiffre 1, alinéa 1, lettres b, c
 et d, de l'ordonnance fédérale, relèvent de la compétence du service de l'environnement des entreprises qui autorise les nouvelles installations.
@@ -191,7 +193,6 @@ l'annexe 4 de l'ordonnance fédérale, notamment l'application des directives f�
 
 Section 4 Composés organiques volatils
 Art. 17 Bilan de composés organiques volatils
-
 1 Le service de l'environnement des entreprises est l'autorité compétente au sens des articles 8, 9, 10, 20, 21 et 22 de l'ordonnance fédérale sur la taxe d'incitation sur les composés
 organiques volatils, du 12 novembre 1997 (ci‑après : OCOV).
 2 A ce titre, il est chargé :
@@ -271,9 +272,9 @@ Art. 30 Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende, ainsi que les bordereaux
 définitifs relatifs aux frais des travaux d'office, aux émoluments administratifs, sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour
 dettes et la faillite, du 11 avril 1889.
+
 2 Le recouvrement est poursuivi à la requête de la conseillère ou du conseiller d'Etat chargé du département dont dépend l'autorité concernée, représentant l'Etat de Genève,
 conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
-
 3 Les poursuites sont exercées dans le canton quel que soit le domicile du débiteur.
 
 Section 3 Voie de recours
@@ -295,10 +296,17 @@ K 1 70.08
 
 R sur la protection de l'air
 
-Modification : néant
-
 Date d'adoption
-22.02.2012
 
 Entrée en vigueur
+
+22.02.2012
+
 29.02.2012
+
+06.06.2012
+
+13.06.2012
+
+Modification :
+1. n.t. : 14
