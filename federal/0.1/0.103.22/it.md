@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2009-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20090306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20090306-it-pdf-a.pdf"
+version: "2012-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20120613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20120613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 25 maggio 2009)
+(Stato 13 giugno 2012)
 
 Gli Stati parte al presente Protocollo,
 Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
@@ -174,7 +174,7 @@ RS 0.103.2
 
 Diritti civili e politici
 
-Campo d'applicazione il 25 maggio 200910
+Campo d'applicazione il 13 giugno 201210
 Stati partecipanti
 
 Ratifica
@@ -190,6 +190,7 @@ Austria
 Azerbaigian*
 Belgio
 Bosnia e Erzegovina
+Brasile*
 Bulgaria
 Canada
 Capo Verde
@@ -213,14 +214,10 @@ Honduras
 Irlanda
 Islanda
 Italia
+Kirghizistan
 Liberia
 Liechtenstein
 Lituania
-Lussemburgo
-Macedonia
-Malta
-Messico
-Moldova*
 
 17 ottobre
 22 settembre
@@ -230,6 +227,7 @@ Moldova*
 22 gennaio
 8 dicembre
 16 marzo
+25 settembre
 10 agosto
 25 novembre
 19 maggio
@@ -253,14 +251,10 @@ Moldova*
 18 giugno
 2 aprile
 14 febbraio
+6 dicembre
 16 settembre
 10 dicembre
 27 marzo
-12 febbraio
-26 gennaio
-29 dicembre
-26 settembre
-20 settembre
 
 10
 
@@ -274,6 +268,7 @@ Entrata in vigore
 1999 A
 1998
 2001
+2009 A
 1999
 2005 A
 2000 A
@@ -297,14 +292,10 @@ Entrata in vigore
 1993 A
 1991
 1995
+2010 A
 2005 A
 1998 A
 2002
-1992
-1995 A
-1994 A
-2007 A
-2006 A
 
 17 gennaio
 22 dicembre
@@ -314,6 +305,7 @@ Entrata in vigore
 22 aprile
 8 marzo
 16 giugno
+25 dicembre
 10 novembre
 25 febbraio
 19 agosto
@@ -337,14 +329,10 @@ Entrata in vigore
 18 settembre
 11 luglio
 14 maggio
+6 marzo
 16 dicembre
 10 marzo
 27 giugno
-12 maggio
-26 aprile
-29 marzo
-26 dicembre
-20 dicembre
 
 2008
 2006
@@ -354,6 +342,7 @@ Entrata in vigore
 1999
 1999
 2001
+2009
 1999
 2006
 2000
@@ -377,17 +366,14 @@ Entrata in vigore
 1993
 1991
 1995
+2011
 2005
 1999
 2002
-1992
-1995
-1995
-2007
-2006
 
+RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289 e 2012 3597.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -402,7 +388,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lussemburgo
+Macedonia
+Malta
+Messico
+Moldova*
 Monaco
+Mongolia
 Montenegro
 Mozambico
 Namibia
@@ -411,8 +403,10 @@ Nicaragua
 Norvegia
 Nuova Zelanda
 Paesi Bassi** a
-Antille olandesi
-Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Panama
 Paraguay
 Portogallo
@@ -436,11 +430,14 @@ Turchia
 Turkmenistan
 Ucraina
 Ungheria
-Uruguay
-Uzbekistan
-Venezuela
 
+12 febbraio
+26 gennaio
+29 dicembre
+26 settembre
+20 settembre
 28 marzo
+13 marzo
 23 ottobre
 21 luglio
 28 novembre
@@ -449,6 +446,59 @@ Venezuela
 5 settembre
 22 febbraio
 26 marzo
+26 marzo
+
+1992
+1995 A
+1994 A
+2007 A
+2006 A
+2000 A
+2012 A
+2006 S
+1993 A
+1994 A
+1998 A
+2009
+1991
+1990
+1991
+1991
+
+12 maggio
+26 aprile
+29 marzo
+26 dicembre
+20 dicembre
+28 giugno
+13 giugno
+3 giugno
+21 ottobre
+28 febbraio
+4 giugno
+25 maggio
+5 dicembre
+11 luglio
+11 luglio
+11 luglio
+
+1992
+1995
+1995
+2007
+2006
+2000
+2012
+2006
+1993
+1995
+1998
+2009
+1991
+1991
+1991
+1991
+
 26 marzo
 26 marzo
 21 gennaio
@@ -474,28 +524,7 @@ Venezuela
 11 gennaio
 25 luglio
 24 febbraio
-21 gennaio
-23 dicembre
-22 febbraio
 
-*
-**
-
-a
-
-6
-
-Entrata in vigore
-
-2000 A
-2006 S
-1993 A
-1994 A
-1998 A
-2009
-1991
-1990
-1991
 1991
 1991
 1993 A
@@ -521,19 +550,7 @@ Entrata in vigore
 2000 A
 2007 A
 1994 A
-1993
-2008 A
-1993
 
-28 giugno
-3 giugno
-21 ottobre
-28 febbraio
-4 giugno
-25 maggio
-5 dicembre
-11 luglio
-11 luglio
 11 luglio
 11 luglio
 21 aprile
@@ -559,19 +576,7 @@ Entrata in vigore
 11 aprile
 25 ottobre
 24 maggio
-21 aprile
-23 marzo
-22 maggio
 
-2000
-2006
-1993
-1995
-1998
-2009
-1991
-1991
-1991
 1991
 1991
 1993
@@ -597,13 +602,61 @@ Entrata in vigore
 2000
 2007
 1994
+
+6
+
+Entrata in vigore
+
+0.103.22
+
+Diritti civili e politici
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uruguay
+Uzbekistan
+Venezuela
+
+21 gennaio
+23 dicembre
+22 febbraio
+
+*
+**
+
+a
+
+Entrata in vigore
+
+1993
+2008 A
+1993
+
+21 aprile
+23 marzo
+22 maggio
+
 1993
 2009
 1993
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
+
+7
+
+0.103.22
+
+8
+
+Diritti dell’uomo e libertà fondamentali

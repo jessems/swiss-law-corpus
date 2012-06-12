@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2009-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20090306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20090306-de-pdf-a.pdf"
+version: "2012-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20120613/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20120613-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 25. Mai 2009)
+(Stand am 13. Juni 2012)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -147,13 +147,12 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe
 
-Geltungsbereich am 25. Mai 20094
+Geltungsbereich am 13. Juni 20124
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -164,6 +163,7 @@ Aserbaidschan*
 Australien
 Belgien
 Bosnien und Herzegowina
+Brasilien*
 Bulgarien
 Chile*
 Costa Rica
@@ -182,6 +182,7 @@ Island
 Italien
 Kanada
 Kap Verde
+Kirgisistan
 Kolumbien
 Kroatien
 Liberia
@@ -191,9 +192,6 @@ Luxemburg
 Malta
 Mazedonien
 Mexiko
-Moldau*
-Monaco
-Montenegro
 
 17. Oktober
 2007 B
@@ -206,6 +204,7 @@ Montenegro
 8. Dezember 1998
 16. März
 2001
+25. September 2009 B
 10. August
 1999
 26. September 2008
@@ -239,6 +238,7 @@ Montenegro
 25. November 2005 B
 19. Mai
 2000 B
+6. Dezember 2010 B
 5. August
 1997 B
 12. Oktober
@@ -253,11 +253,6 @@ Montenegro
 26. Januar
 1995 B
 26. September 2007 B
-20. September 2006 B
-28. März
-2000 B
-23. Oktober
-2006 N
 
 17. Januar
 2008
@@ -271,6 +266,7 @@ Montenegro
 1999
 16. Juni
 2001
+25. Dezember 2009
 10. November 1999
 26. Dezember 2008
 5. September 1998
@@ -302,6 +298,8 @@ Montenegro
 2006
 19. August
 2000
+6. März
+2011
 5. November 1997
 12. Januar
 1996
@@ -317,16 +315,12 @@ Montenegro
 26. April
 1995
 26. Dezember 2007
-20. Dezember 2006
-28. Juni
-2000
-3. Juni
-2006
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289 und 2012 3597.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -338,11 +332,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Moldau*
+Monaco
+Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
@@ -350,7 +347,10 @@ Neuseeland
 Nicaragua
 Niederlande**a
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Panama
@@ -378,6 +378,13 @@ Uruguay
 Usbekistan
 Venezuela
 
+20. September 2006 B
+28. März
+2000 B
+13. März
+2012 B
+23. Oktober
+2006 N
 21. Juli
 1993 B
 28. November 1994 B
@@ -389,6 +396,35 @@ Venezuela
 2009
 26. März
 1991
+26. März
+1991
+26. März
+1991
+
+20. Dezember 2006
+28. Juni
+2000
+13. Juni
+2012
+3. Juni
+2006
+21. Oktober
+1993
+28. Februar
+1995
+4. Juni
+1998
+11. Juli
+1991
+25. Mai
+2009
+11. Juli
+1991
+11. Juli
+1991
+11. Juli
+1991
+
 26. März
 1991
 26. März
@@ -439,18 +475,6 @@ Venezuela
 22. Februar
 1993
 
-21. Oktober
-1993
-28. Februar
-1995
-4. Juni
-1998
-11. Juli
-1991
-25. Mai
-2009
-11. Juli
-1991
 11. Juli
 1991
 11. Juli
@@ -509,8 +533,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -536,18 +559,17 @@ Zypern
 2000
 10. Dezember 1999
 
-a
-
 *
 **
 
-Für das Königreich in Europa.
-Vorbehalte und Erklärungen
+a
+
+Vorbehalte und Erklärungen.
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
 
 7
 
