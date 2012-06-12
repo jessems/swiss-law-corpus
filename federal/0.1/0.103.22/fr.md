@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2009-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20090306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20090306-fr-pdf-a.pdf"
+version: "2012-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20120613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20120613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 25 mai 2009)
+(Etat le 13 juin 2012)
 
 Les Etats parties au présent Protocole,
 convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
@@ -151,7 +151,7 @@ Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmettra une copie
 certifiée conforme du présent Protocole à tous les Etats visés à l’art. 48 du Pacte.
 
-Champ d'application le 25 mai 20093
+Champ d'application le 13 juin 20123
 Etats parties
 
 Ratification
@@ -169,6 +169,7 @@ Autriche
 Azerbaïdjan*
 Belgique
 Bosnie et Herzégovine
+Brésil*
 Bulgarie
 Canada
 Cap-Vert
@@ -186,7 +187,6 @@ Finlande**
 France
 Géorgie
 Grèce*
-Honduras
 
 28 août
 17 octobre
@@ -198,6 +198,7 @@ Honduras
 22 janvier
 8 décembre
 16 mars
+25 septembre
 10 août
 25 novembre
 19 mai
@@ -215,7 +216,6 @@ Honduras
 2 octobre
 22 mars
 5 mai
-1er avril
 
 3
 
@@ -233,6 +233,7 @@ Entrée en vigueur
 1999 A
 1998
 2001
+2009 A
 1999
 2005 A
 2000 A
@@ -250,7 +251,6 @@ Entrée en vigueur
 2007 A
 1999 A
 1997 A
-2008
 
 28 novembre
 17 janvier
@@ -262,6 +262,7 @@ Entrée en vigueur
 22 avril
 8 mars
 16 juin
+25 décembre
 10 novembre
 25 février
 19 août
@@ -279,7 +280,6 @@ Entrée en vigueur
 2 janvier
 22 juin
 5 août
-1er juillet
 
 2002
 2008
@@ -291,6 +291,7 @@ Entrée en vigueur
 1999
 1999
 2001
+2009
 1999
 2006
 2000
@@ -308,8 +309,8 @@ Entrée en vigueur
 2008
 1999
 1997
-2008
 
+RO 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289 et 2012 3597.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -324,10 +325,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Honduras
 Hongrie
 Irlande
 Islande
 Italie
+Kirghizistan
 Libéria
 Liechtenstein
 Lituanie
@@ -337,6 +342,7 @@ Malte
 Mexique
 Moldova*
 Monaco
+Mongolie
 Monténégro
 Mozambique
 Namibie
@@ -348,8 +354,11 @@ Ouzbékistan
 Panama
 Paraguay
 Pays-Bas** a
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
+Sint Maarten
 Philippines
 Portugal
 République tchèque
@@ -362,16 +371,13 @@ Rwanda
 Saint-Marin
 Serbie
 Seychelles
-Slovaquie
-Slovénie
-Suède**
-Suisse
-Timor-Leste
 
+1er avril
 24 février
 18 juin
 2 avril
 14 février
+6 décembre
 16 septembre
 10 décembre
 27 mars
@@ -381,6 +387,7 @@ Timor-Leste
 26 septembre
 20 septembre
 28 mars
+13 mars
 23 octobre
 21 juillet
 28 novembre
@@ -392,6 +399,99 @@ Timor-Leste
 21 janvier
 18 août
 26 mars
+26 mars
+26 mars
+
+2008
+1994 A
+1993 A
+1991
+1995
+2010 A
+2005 A
+1998 A
+2002
+1992
+1995 A
+1994 A
+2007 A
+2006 A
+2000 A
+2012 A
+2006 S
+1993 A
+1994 A
+1998 A
+2009
+1991
+1990
+2008 A
+1993 A
+2003 A
+1991
+1991
+1991
+
+1er juillet
+24 mai
+18 septembre
+11 juillet
+14 mai
+6 mars
+16 décembre
+10 mars
+27 juin
+12 mai
+26 avril
+29 mars
+26 décembre
+20 décembre
+28 juin
+13 juin
+3 juin
+21 octobre
+28 février
+4 juin
+25 mai
+5 décembre
+11 juillet
+23 mars
+21 avril
+18 novembre
+11 juillet
+11 juillet
+11 juillet
+
+2008
+1994
+1993
+1991
+1995
+2011
+2005
+1999
+2002
+1992
+1995
+1995
+2007
+2006
+2000
+2012
+2006
+1993
+1995
+1998
+2009
+1991
+1991
+2009
+1993
+2003
+1991
+1991
+1991
+
 26 mars
 26 mars
 20 novembre
@@ -406,38 +506,7 @@ Timor-Leste
 17 août
 6 septembre
 15 décembre
-22 juin
-10 mars
-11 mai
-16 juin
-18 septembre
 
-Entrée en vigueur
-
-1994 A
-1993 A
-1991
-1995
-2005 A
-1998 A
-2002
-1992
-1995 A
-1994 A
-2007 A
-2006 A
-2000 A
-2006 S
-1993 A
-1994 A
-1998 A
-2009
-1991
-1990
-2008 A
-1993 A
-2003 A
-1991
 1991
 1991
 2007
@@ -452,36 +521,7 @@ Entrée en vigueur
 2004
 2001 A
 1994 A
-1999
-1994
-1990
-1994 A
-2003 A
 
-24 mai
-18 septembre
-11 juillet
-14 mai
-16 décembre
-10 mars
-27 juin
-12 mai
-26 avril
-29 mars
-26 décembre
-20 décembre
-28 juin
-3 juin
-21 octobre
-28 février
-4 juin
-25 mai
-5 décembre
-11 juillet
-23 mars
-21 avril
-18 novembre
-11 juillet
 11 juillet
 11 juillet
 20 février
@@ -496,36 +536,7 @@ Entrée en vigueur
 17 novembre
 6 décembre
 15 mars
-22 septembre
-10 juin
-11 juillet
-16 septembre
-18 décembre
 
-1994
-1993
-1991
-1995
-2005
-1999
-2002
-1992
-1995
-1995
-2007
-2006
-2000
-2006
-1993
-1995
-1998
-2009
-1991
-1991
-2009
-1993
-2003
-1991
 1991
 1991
 2008
@@ -540,12 +551,6 @@ Entrée en vigueur
 2004
 2001
 1995
-1999
-1994
-1991
-1994
-2003
-
 5
 
 0.103.22
@@ -559,12 +564,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovaquie
+Slovénie
+Suède**
+Suisse
+Timor-Leste
 Turkménistan
 Turquie
 Ukraine
 Uruguay
 Venezuela
 
+22 juin
+10 mars
+11 mai
+16 juin
+18 septembre
 11 janvier
 2 mars
 25 juillet
@@ -580,18 +595,33 @@ a
 
 Entrée en vigueur
 
+1999
+1994
+1990
+1994 A
+2003 A
 2000 A
 2006
 2007 A
 1993
 1993
 
+22 septembre
+10 juin
+11 juillet
+16 septembre
+18 décembre
 11 avril
 2 juin
 25 octobre
 21 avril
 22 mai
 
+1999
+1994
+1991
+1994
+2003
 2000
 2006
 2007
