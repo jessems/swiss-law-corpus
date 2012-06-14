@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convention de Vienne du 23 mai 1969 sur le droit des traités (avec annexe)"
 lang: "fr"
-version: "2009-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20090304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20090304-fr-pdf-a.pdf"
+version: "2012-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20120615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20120615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19891
 Instrument d’adhésion déposé par la Suisse le 7 mai 1990
 Entrée en vigueur pour la Suisse le 6 juin 1990
 
-(Etat le 4
+(Etat le 15
 
-mars 2009)
+juin 2012)
 
 Les Etats Parties à la présente Convention,
 Considérant le rôle fondamental des traités dans l’histoire des relations internationales,
@@ -1708,7 +1708,7 @@ peut avoir besoin. Les dépenses de la Commission sont supportées par l’Organ
 
 Droit des traités
 
-Champ d'application le 4 mars 20093
+Champ d'application le 15 juin 20123
 Etats parties
 
 Ratification
@@ -1731,6 +1731,7 @@ Barbade
 Bélarus*
 Belgique*
 Bosnie et Herzégovine
+Brésil*
 Bulgarie
 Burkina Faso
 Cameroun
@@ -1755,7 +1756,6 @@ Gabon
 Géorgie
 Grèce
 Guatemala*
-Guinée
 
 27 juin
 2001 A
@@ -1779,6 +1779,7 @@ Guinée
 1986 A
 1er septembre 1992 A
 1er septembre 1993 S
+25 septembre 2009
 21 avril
 1987 A
 25 mai
@@ -1822,7 +1823,6 @@ Guinée
 1974 A
 21 juillet
 1997
-16 septembre 2005 A
 
 27 juillet
 8 décembre
@@ -1837,6 +1837,7 @@ Guinée
 31 mai
 1er octobre
 6 mars
+25 octobre
 21 mai
 24 juin
 22 novembre
@@ -1861,7 +1862,6 @@ Guinée
 8 juillet
 27 janvier
 20 août
-16 octobre
 
 3
 
@@ -1880,6 +1880,7 @@ Guinée
 1986
 1992
 1992
+2009
 1987
 2006
 1991
@@ -1904,8 +1905,8 @@ Guinée
 1995
 1980
 1997
-2005
 
+RO 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293 et 2012 3599.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1920,10 +1921,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guinée
 Guyana
 Haïti
 Honduras
-Hongrie*
+Hongrie
 Irlande
 Italie
 Jamaïque
@@ -1963,8 +1965,8 @@ Panama
 Paraguay
 Pays-Bas* **
 Pérou*
-Philippines
 
+16 septembre
 15 septembre
 25 août
 20 septembre
@@ -2008,10 +2010,10 @@ Philippines
 3 février
 9 avril
 14 septembre
-15 novembre
 
 Entrée en vigueur
 
+2005 A
 2005
 1980 A
 1979
@@ -2055,8 +2057,8 @@ Entrée en vigueur
 1972 A
 1985 A
 2000
-1972
 
+16 octobre
 15 octobre
 24 septembre
 27 janvier
@@ -2100,8 +2102,8 @@ Entrée en vigueur
 27 janvier
 9 mai
 14 octobre
-27 janvier
 
+2005
 2005
 1980
 1980
@@ -2145,7 +2147,6 @@ Entrée en vigueur
 1980
 1985
 2000
-1980
 31
 
 0.111
@@ -2159,8 +2160,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Philippines
 Pologne
 Portugal*
+République dominicaine
 République centrafricaine
 République tchèque
 Royaume-Uni* **
@@ -2187,8 +2190,10 @@ Ukraine*
 Uruguay
 Vietnam*
 
+15 novembre
 2 juillet
 6 février
+1er avril
 10 décembre
 22 février
 25 juin
@@ -2222,8 +2227,10 @@ Vietnam*
 
 Entrée en vigueur
 
+1972
 1990 A
 2004 A
+2010 A
 1971 A
 1993 S
 1971
@@ -2250,8 +2257,10 @@ Entrée en vigueur
 1982
 2001 A
 
+27 janvier
 1er août
 7 mars
+1er mai
 27 janvier
 1er janvier
 27 janvier
@@ -2278,8 +2287,10 @@ Entrée en vigueur
 4 avril
 9 novembre
 
+1980
 1990
 2004
+2010
 1980
 1993
 1980
@@ -2307,8 +2318,8 @@ Entrée en vigueur
 2001
 
 Réserves et déclarations.
-Objections
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.

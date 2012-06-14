@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Wiener Übereinkommen vom 23. Mai 1969 über das Recht der Verträge (mit Anhang)"
 lang: "de"
-version: "2009-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20090304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20090304-de-pdf-a.pdf"
+version: "2012-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20120615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20120615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19892
 Schweizerische Beitrittsurkunde hinterlegt am 7. Mai 1990
 In Kraft getreten für die Schweiz am 6. Juni 1990
 
-(Stand am 4. März 2009)
+(Stand am 15. Juni 2012)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der grundlegenden Rolle der Verträge in der Geschichte der internationalen Beziehungen,
@@ -1682,6 +1682,7 @@ Geschehen zu Wien am 23. Mai 1969.
 Recht der Verträge
 
 Anhang
+
 (1) Der Generalsekretär der Vereinten Nationen erstellt und führt ein Verzeichnis
 qualifizierter Juristen als Vermittler. Zu diesem Zweck wird jeder Staat, der Mitglied
 der Vereinten Nationen oder Vertragspartei dieses Übereinkommens ist, ersucht,
@@ -1745,13 +1746,12 @@ werden von den Vereinten Nationen getragen.
 
 Recht der Verträge
 
-Geltungsbereich am 4. März 20094
+Geltungsbereich am 15. Juni 20124
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1766,6 +1766,7 @@ Barbados
 Belarus*
 Belgien*
 Bosnien und Herzegowina
+Brasilien*
 Bulgarien
 Burkina Faso
 Chile* **
@@ -1773,6 +1774,7 @@ China*
 Costa Rica*
 Dänemark* **
 Deutschland* **
+Dominikanische Republik
 Ecuador*
 Estland
 Finnland* **
@@ -1791,9 +1793,6 @@ Jamaika
 Japan**
 Kamerun
 Kanada* **
-Kasachstan
-Kirgisistan
-Kiribati
 
 11. Februar
 1982 B
@@ -1813,6 +1812,7 @@ Kiribati
 1986 B
 1. September 1992 B
 1. September 1993 N
+25. September 2009
 21. April
 1987 B
 25. Mai
@@ -1825,6 +1825,8 @@ Kiribati
 1976
 21. Juli
 1987
+1. April
+2010 B
 11. Februar
 2005
 21. Oktober
@@ -1857,11 +1859,6 @@ Kiribati
 1991 B
 14. Oktober
 1970 B
-5. Januar
-1994 B
-11. Mai
-1999 B
-15. September 2005 B
 
 13. März
 1982
@@ -1884,6 +1881,8 @@ Kiribati
 1992
 6. März
 1992
+25. Oktober
+2009
 21. Mai
 1987
 24. Juni
@@ -1897,6 +1896,8 @@ Kiribati
 1980
 20. August
 1987
+1. Mai
+2010
 13. März
 2005
 20. November 1991
@@ -1928,19 +1929,14 @@ Kiribati
 22. November 1991
 27. Januar
 1980
-4. Februar
-1994
-10. Juni
-1999
-15. Oktober
-2005
 
 4
 
 32
 
+AS 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293 und 2012 3599.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.111
 
@@ -1950,11 +1946,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kasachstan
+Kirgisistan
+Kiribati
 Kolumbien*
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -1996,9 +1994,12 @@ Peru*
 Philippinen
 Polen
 Portugal*
-Ruanda
-Russland*
 
+5. Januar
+1994 B
+11. Mai
+1999 B
+15. September 2005 B
 10. April
 1985
 12. April
@@ -2072,11 +2073,13 @@ Russland*
 1990 B
 6. Februar
 2004 B
-3. Januar
-1980 B
-29. April
-1986 B
 
+4. Februar
+1994
+10. Juni
+1999
+15. Oktober
+2005
 10. Mai
 1985
 12. Mai
@@ -2154,11 +2157,6 @@ Russland*
 1990
 7. März
 2004
-2. Februar
-1980
-29. Mai
-1986
-
 33
 
 0.111
@@ -2169,11 +2167,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ruanda
+Russland*
 Salomoninseln
 Saudi-Arabien*
 Schweden**
@@ -2194,7 +2193,7 @@ Tschechische Republik
 Tunesien*
 Turkmenistan
 Ukraine*
-Ungarn*
+Ungarn
 Uruguay
 Usbekistan
 Vereinigtes Königreich* **
@@ -2202,6 +2201,10 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+3. Januar
+1980 B
+29. April
+1986 B
 9. August
 1989 B
 14. April
@@ -2254,6 +2257,10 @@ Zypern
 10. Dezember 1971 B
 28. Dezember 1976 B
 
+2. Februar
+1980
+29. Mai
+1986
 8. September 1989
 14. Mai
 2003
@@ -2315,6 +2322,6 @@ Zypern
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
