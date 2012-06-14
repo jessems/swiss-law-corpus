@@ -4,13 +4,14 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convenzione di Vienna del 23 maggio 1969 sul diritto dei trattati (con. All.)"
 lang: "it"
-version: "2009-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20090304/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20090304-it-pdf-a.pdf"
+version: "2012-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20120615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20120615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.111
 Traduzione 1
+
+0.111
 
 Convenzione di Vienna sul diritto dei trattati
 Conclusa a Vienna il 23 maggio 1969
@@ -18,7 +19,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19892
 Istrumento d’adesione depositato dalla Svizzera il 7 maggio 1990
 Entrata in vigore per la Svizzera il 6 giugno 1990
 
-(Stato 4 marzo 2009)
+(Stato 15 giugno 2012)
 
 Gli Stati parti della presente convenzione,
 considerando l’importanza fondamentale dei trattati nella storia delle relazioni
@@ -910,7 +911,7 @@ quest’ultimo non disponga o le parti non convengano altrimenti.
 sospensione dell’applicazione del trattato, riconosciuto ai sensi della presente convenzione, non può essere invocato che nei confronti del trattato nel suo insieme,
 fatte salve le condizioni previste dai paragrafi seguenti o dall’articolo 60.
 3. Se il motivo in questione si riferisce soltanto ad alcune clausole particolari, esso
-non può essere invocato nei confronti di quelle sole clausole quando:
+può essere invocato nei confronti di quelle sole clausole quando:4
 a)
 
 tali clausole si possano scindere dal resto del trattato per quanto attiene alla
@@ -919,9 +920,9 @@ loro esecuzione;
 b)
 
 risulti dal trattato o sia altrimenti accertato che l’accettazione delle suddette
-clausole abbia costituito per l’altra parte o per le altre parti del trattato, la
-base essenziale del loro consenso ad essere vincolate dal trattato nel suo
-insieme; e
+clausole non abbia costituito per l’altra parte o per le altre parti del trattato
+una base essenziale del loro consenso ad essere vincolate dal trattato nel suo
+insieme; e5
 
 c)
 
@@ -941,14 +942,21 @@ Uno Stato non può più invocare una causa di nullità di un trattato o un motiv
 porre termine ad esso, di ritirarsi dal trattato o di sospenderne l’applicazione in base
 agli articoli da 46 a 50 od agli articoli 60 e 62 se, dopo essere venuto a conoscenza
 dei fatti, tale Stato:
-a)
+4
+5
 
-abbia esplicitamente accettato di considerare che, a seconda del caso, il trattato sia o valido, o in vigore, od ancora applicabile; o
+RU 2011 3783
+RU 2011 3783
+
 15
 
 0.111
 
 Diritto dei trattati
+
+a)
+
+abbia esplicitamente accettato di considerare che, a seconda del caso, il trattato sia o valido, o in vigore, od ancora applicabile; o
 
 b)
 
@@ -994,18 +1002,19 @@ ad essere vincolato dal trattato.
 condotta a tale errore o quando le circostanze siano state tali che esso avrebbe dovuto essere a conoscenza della possibilità di un errore.
 3. Un errore che riguardi soltanto il modo in cui il testo di un trattato è redatto non
 ne pregiudica la validità; in tal caso viene applicato l’articolo 79.
-Art. 49
 
-Dolo
-
-Ove uno Stato sia stato spinto a concludere un trattato dalla condotta fraudolenta di
-un altro Stato che ha partecipato ai negoziati, esso può invocare il dolo come suscettibile di viziare il proprio consenso ad essere vincolato dal trattato.
 16
 
 0.111
 
 Conv. di Vienna
 
+Art. 49
+
+Dolo
+
+Ove uno Stato sia stato spinto a concludere un trattato dalla condotta fraudolenta di
+un altro Stato che ha partecipato ai negoziati, esso può invocare il dolo come suscettibile di viziare il proprio consenso ad essere vincolato dal trattato.
 Art. 50
 
 Corruzione del rappresentante di uno Stato
@@ -1057,7 +1066,6 @@ b)
 
 in ogni momento, con il consenso di tutte le parti, previa consultazione degli
 altri Stati contraenti.
-
 17
 
 0.111
@@ -1759,7 +1767,7 @@ cui possa aver bisogno. Le spese della Commissione sono a carico dell’Organizz
 
 Conv. di Vienna
 
-Campo d'applicazione il 4 marzo 20094
+Campo d'applicazione il 15 giugno 20126
 Stati partecipanti
 
 Ratifica
@@ -1779,6 +1787,7 @@ Barbados
 Belarus*
 Belgio*
 Bosnia e Erzegovina
+Brasile*
 Bulgaria
 Burkina Faso
 Camerun
@@ -1795,6 +1804,7 @@ Costa Rica*
 Croazia
 Cuba*
 Danimarca* **
+Dominicana, Repubblica
 Ecuador*
 Egitto**
 Estonia
@@ -1803,8 +1813,6 @@ Finlandia* **
 Gabon
 Georgia
 Germania* **
-Giamaica
-Giappone**
 
 27 giugno
 8 novembre
@@ -1818,6 +1826,7 @@ Giappone**
 1° maggio
 1° settembre
 1° settembre
+25 settembre
 21 aprile
 25 maggio
 23 ottobre
@@ -1834,6 +1843,7 @@ Giappone**
 12 ottobre
 9 settembre
 1° giugno
+1° aprile
 11 febbraio
 11 febbraio
 21 ottobre
@@ -1842,10 +1852,8 @@ Giappone**
 5 novembre
 8 giugno
 21 luglio
-28 luglio
-2 luglio
 
-4
+6
 
 Entrata in vigore
 
@@ -1861,6 +1869,7 @@ Entrata in vigore
 1986 A
 1992 A
 1993 S
+2009
 1987 A
 2006 A
 1991 A
@@ -1877,6 +1886,7 @@ Entrata in vigore
 1992 S
 1998 A
 1976
+2010 A
 2005
 1982 A
 1991 A
@@ -1885,8 +1895,6 @@ Entrata in vigore
 2004 A
 1995 A
 1987
-1970
-1981 A
 
 27 luglio
 8 dicembre
@@ -1900,6 +1908,7 @@ Entrata in vigore
 31 maggio
 1° ottobre
 6 marzo
+25 ottobre
 21 maggio
 24 giugno
 22 novembre
@@ -1916,6 +1925,7 @@ Entrata in vigore
 8 ottobre
 9 ottobre
 27 gennaio
+1° maggio
 13 marzo
 13 marzo
 20 novembre
@@ -1924,8 +1934,6 @@ Entrata in vigore
 5 dicembre
 8 luglio
 20 agosto
-27 gennaio
-1° agosto
 
 2001
 1988
@@ -1939,6 +1947,7 @@ Entrata in vigore
 1986
 1992
 1992
+2009
 1987
 2006
 1991
@@ -1955,6 +1964,7 @@ Entrata in vigore
 1991
 1998
 1980
+2010
 2005
 1982
 1991
@@ -1963,11 +1973,10 @@ Entrata in vigore
 2004
 1995
 1987
-1980
-1981
 
+RU 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293 e 2012 3599.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 31
 
@@ -1982,6 +1991,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giamaica
+Giappone**
 Grecia
 Guatemala*
 Guinea
@@ -2024,9 +2035,9 @@ Paesi Bassi* **
 Panama
 Paraguay
 Perù*
-Polonia
-Portogallo*
 
+28 luglio
+2 luglio
 30 ottobre
 21 luglio
 16 settembre
@@ -2069,13 +2080,13 @@ Portogallo*
 28 luglio
 3 febbraio
 14 settembre
-2 luglio
-6 febbraio
 
 32
 
 Entrata in vigore
 
+1970
+1981 A
 1974 A
 1997
 2005 A
@@ -2118,9 +2129,9 @@ Entrata in vigore
 1980 A
 1972 A
 2000
-1990 A
-2004 A
 
+27 gennaio
+1° agosto
 27 gennaio
 20 agosto
 16 ottobre
@@ -2163,9 +2174,9 @@ Entrata in vigore
 27 agosto
 27 gennaio
 14 ottobre
-1° agosto
-7 marzo
 
+1980
+1981
 1980
 1997
 2005
@@ -2208,8 +2219,6 @@ Entrata in vigore
 1980
 1980
 2000
-1990
-2004
 
 0.111
 
@@ -2222,6 +2231,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia
+Portogallo*
 Regno Unito* **
 Rep. Centrafricana
 Ruanda
@@ -2245,11 +2256,13 @@ Togo
 Tunisia*
 Turkmenistan
 Ucraina*
-Ungheria*
+Ungheria
 Uruguay
 Uzbekistan
 Vietnam*
 
+2 luglio
+6 febbraio
 25 giugno
 10 dicembre
 3 gennaio
@@ -2283,6 +2296,8 @@ Vietnam*
 
 Entrata in vigore
 
+1990 A
+2004 A
 1971
 1971 A
 1980 A
@@ -2311,6 +2326,8 @@ Entrata in vigore
 1995 A
 2001 A
 
+1° agosto
+7 marzo
 27 gennaio
 27 gennaio
 2 febbraio
@@ -2339,6 +2356,8 @@ Entrata in vigore
 11 agosto
 9 novembre
 
+1990
+2004
 1980
 1980
 1980
@@ -2369,9 +2388,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni, non sono pubblicate nella RU. Il testo, in
-francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
-Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 33
