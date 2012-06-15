@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/174673/fr"
+version: "2012-06-16"
+source: "https://www.lexfind.ch/tolv/174675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -900,37 +900,49 @@ Ratification
 
 b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
 
-Section 2(88) Budget et comptes
-Art. 137 (88) Débat sur le budget
+Section 2(101) Budget
+Art. 137 (101) Débat sur le budget
 Premier débat
 
-1 Le premier débat porte sur la prise en considération de la loi établissant le budget administratif de l’Etat de Genève.
+1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève.
 Deuxième débat
 
-2 Lors du deuxième débat, chaque chapitre et chaque sous-chapitre du projet de budget sont appelés, puis l’ensemble du chapitre est mis aux voix, ainsi que les annexes.
+2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les
+annexes.
 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent.
-4 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève.
+4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève.
 Troisième débat
 
-5 Lors du troisième débat, chaque chapitre du projet de budget est appelé, ainsi que les annexes.
-6 Seuls les chapitres faisant l’objet d’un amendement sont mis aux voix. Les autres sont considérés comme adoptés sans opposition. Il en va de même pour les annexes.
+5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes.
+6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les
+annexes.
 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il
 résulte du débat visé aux alinéas 5 et 6.
-8 Le Grand Conseil vote la loi établissant le budget administratif de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi
-requiert la majorité absolue des membres composant le Grand Conseil.
-Art. 138 (88) Débat sur les comptes
-Premier débat
+8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la
+majorité absolue des membres composant le Grand Conseil.
 
-1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat.
-Deuxième débat
+Section 2A (101) Rapport de gestion et états financiers
+Art. 138 (101) Débat sur le rapport de gestion du Conseil d’Etat
+1 Le Conseil d’Etat présente au Grand Conseil un projet de loi approuvant sa gestion.
+2 Le premier débat porte sur l’entrée en matière de la loi approuvant la gestion du Conseil d’Etat.
+3 En deuxième débat, chaque politique publique de l’exposé des motifs est appelée. Les députés peuvent poser leurs questions touchant la gestion du Conseil d’Etat en indiquant quel
+programme est concerné. Ensuite, la gestion de chaque politique publique est mise aux voix.
+4 Le Grand Conseil examine ensuite, en deuxième débat, la loi approuvant la gestion du Conseil d’Etat. L’éventuel refus de la gestion du Conseil d’Etat se fait par voie d’amendement
+au projet de loi.
+5 A la fin du troisième débat, l'assemblée vote la loi sur la gestion du Conseil d’Etat.
+Art. 139 (101) Débat sur les états financiers individuels et consolidés
+1 Préalablement au débat sur les états financiers de l'Etat de Genève, le Grand Conseil examine les états financiers des établissements de droit public qui, de par la loi, sont soumis à
+son approbation.
+Examen et vote des états financiers individuels
 
-2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le
-chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers.
-3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat.
-Troisième débat
+2 Le premier débat porte sur l’entrée en matière de la loi approuvant les états financiers individuels de l’Etat de Genève.
+3 Lors du deuxième débat, chaque politique publique du compte de fonctionnement et du compte d’investissement est appelée. Les députés peuvent poser leurs questions en indiquant
+quel programme est concerné.
+4 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève.
+5 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève.
+Examen et vote des états financiers consolidés
 
-4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
-Art. 139 (88)
+6 Le Grand Conseil examine ensuite le projet de loi sur les états financiers consolidés de l’Etat de Genève comme une loi ordinaire.
 
 Section 3 Projet préparé sans l’intermédiaire du Conseil d’Etat
 Art. 140 Délibération
@@ -989,6 +1001,7 @@ Art. 153 Retrait
 2 La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député. (19)
 Art. 154 (65) Procédure applicable à une résolution
 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de résolution, à moins qu’il ne décide de la renvoyer
+
 encommission.
 Art. 155 Envoi
 Le bureau achemine la résolution adoptée par le Grand Conseil à son destinataire.
@@ -1004,7 +1017,6 @@ Réserve
 3 La voie de la motion est réservée.
 
 Chapitre X Interpellation
-
 Art. 157 Définition
 L’interpellation est une question posée oralement au Conseil d’Etat sur sa politique. Elle doit porter sur un objet déterminé.
 Art. 158 (19) Forme de la demande
@@ -1067,6 +1079,7 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 Art. 171 Procédure
 1 Le président du Grand Conseil annonce les pétitions au cours de la séance qui suit leur réception.
 2 Il n’en est donné lecture que sur demande de 20 députés. (47)
+
 3 Elles sont renvoyées à la commission des pétitions sans discussion. Toutefois, cette dernière peut décider de les renvoyer à une autre commission saisie de l’objet auquel elles se
 rapportent. A l'unanimité, la commission peut décider souverainement de ne pas auditionner les pétitionnaires.(60)
 4 Le texte de la pétition est en principe joint au rapport. (60)
@@ -1081,7 +1094,6 @@ traitement de la pétition.(60)
 Rapport du Conseil d’Etat
 
 3 Dans le cas de l’alinéa 1, lettre b, le Conseil d’Etat ou l’autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la
-
 décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60)
 4 Le Grand Conseil prend acte de ce rapport. (60)
 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat ou à l’autorité compétente de lui fournir un rapport complémentaire. (60)
@@ -1148,6 +1160,7 @@ b) par toutes autres pièces dignes d’être conservées.
 2 Après 10 ans, ces registres sont déposés aux Archives d’Etat. (19)
 
 Titre IV Commissions
+
 Chapitre I Règles générales
 Art. 179 Nomination
 1 Le Grand Conseil peut nommer parmi ses membres des commissions chargées d’examiner des objets.
@@ -1158,7 +1171,6 @@ Art. 179 Nomination
 Art. 180 Modifications
 1 Sous réserve des dispositions concernant les commissions :
 a) de grâce;
-
 b) (83)
 c) des finances;
 d) des jurys;
@@ -1229,6 +1241,7 @@ approbation.
 5 Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d, ainsi que, sauf décision contraire de la commission, aux autres députés et autres
 conseillers d'Etat et aux assistants politiques qui en font la demande.(48)
 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut
+
 être assortie de charges et conditions. Elle n'est pas sujette à recours. (48)
 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat.
 Art. 189A(56) Secrétaires de commissions
@@ -1241,7 +1254,6 @@ a) de préparer et d’organiser les travaux et les séances de commissions;
 b) d’assurer les travaux de documentation et d’archivage en relation avec le centre de documentation du Grand Conseil;
 c) de veiller à ce que le suivi des décisions soit assuré;
 d) d’aider à la préparation des rapports des commissions (de majorité et de minorité), notamment en fournissant au rapporteur le texte voté et les résultats détaillés de tous les
-
 votes; (79)
 e) d’assister les membres du Grand Conseil, notamment les présidents et les membres de la commission dont ils dépendent, en les conseillant dans les domaines de la
 procédure et en leur fournissant des informations techniques ou juridiques dans le domaine relevant de la compétence de leur(s) commission(s);
@@ -1309,6 +1321,7 @@ Art. 199 Composition et attributions
 commerce, du travail et de l’emploi.
 
 Section 3 Commission de l’enseignement, de l’éducation, de la culture et du sport (94)
+
 Art. 200 (94) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement, de l’éducation, de la culture et du sport composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la formation des jeunes, leur instruction et leur éducation, ainsi que les
@@ -1321,7 +1334,6 @@ Art. 200A(9) Composition et attributions
 a) l'activité des établissements publics médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980;
 b) la police sanitaire, selon les dispositions de la loi sur la santé, du 7 avril 2006;
 c) le maintien à domicile, au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008;
-
 d) les questions relevant de la protection des consommateurs et de l'écotoxicologie. (78)
 
 Section 3B (9) Commission des affaires sociales
@@ -1392,6 +1404,7 @@ Art. 202 Composition et attributions
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant le domaine de la fiscalité.
 
 Section 6 Commission de grâce
+
 Art. 203 Composition et mode de désignation
 1 En application de l’article 77 de la constitution, le Grand Conseil forme dans son sein une commission de grâce.
 2 Cette commission comprend 16 membres dont :
@@ -1403,7 +1416,6 @@ bureau.(19)
 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d’un suppléant en plus quand un groupe n’a droit qu’à un seul
 titulaire.
 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61)
-
 7 Les députés qui exercent une fonction judiciaire au sein d’une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort. (61)
 Art. 204 Modalités du recours
 1 Le recours en grâce est formé par le condamné ou son représentant légal, ou, avec son consentement exprès, par son défenseur, son conjoint ou son partenaire enregistré. (70)
@@ -1474,6 +1486,7 @@ Art. 216 Composition et attributions
 2 Cette commission examine la validité de toute initiative populaire dont le Conseil d’Etat a constaté l’aboutissement. Elle peut être chargée de vérifier la constitutionnalité d’un projet,
 de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses
 commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.(17)
+
 3 Tout objet peut lui être renvoyé par le Grand Conseil.
 4 L’auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative.
 5 Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission
@@ -1484,7 +1497,6 @@ Art. 216A(59) Rectifications formelles et matérielles
 Conseil et la chancellerie procèdent en vertu de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956. (76)
 2 La commission législative peut être saisie par le Grand Conseil, le bureau, le sautier ou la chancellerie pour examiner des textes votés par le plénum qui contiendraient des erreurs
 matérielles.
-
 3 Lorsque la commission législative constate une erreur matérielle, elle saisit le Grand Conseil d’une proposition de correction qui est formulée :
 a) soit sous forme d’une résolution, s’il s’agit d’une correction de peu d’importance portant sur une erreur manifeste;
 b) soit sous forme de projet de loi.
@@ -1553,6 +1565,7 @@ Art. 226 Organisation
 La commission se réunit dans un délai de 30 jours à compter de la date de sa constitution ou de son renouvellement et désigne un président, un vice-président et un rapporteur.
 Art. 227 (34) Compétences
 1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton.
+
 2 Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives
 de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois. (80)
 3 La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise.
@@ -1563,7 +1576,6 @@ au sujet des décisions ou jugements rendus.
 6 Les commissaires sont tenus au secret sur toutes les informations relatives à des procédures pénales et aux dispositifs de sécurité des établissements dont ils ont connaissance.
 Art. 228 (34) Visite d’établissements
 1 La commission ou une délégation de celle-ci, composée de trois membres au moins, si possible de partis différents, procède, deux fois par année au moins, à la visite des prisons
-
 situées sur le territoire du canton de Genève. La commission visite, si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de
 condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son
 gré à la visite d'autres établissements.(80)
@@ -1935,6 +1947,8 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 n.t. : 107/2b, 107/3, 107A/1
 99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2
 100. n.t. : rectification selon 7C/1, B 2 05 (200B/2b)
+101. n. : section 2A du chap. VII du titre III, 139;
+n.t. : section 2 du chap. VII du titre III, 137, 138
 
 14.06.2007 28.08.2007
 
@@ -1971,3 +1985,4 @@ n.t. : 107/2b, 107/3, 107A/1
 27.05.2011 27.09.2011
 23.06.2011 30.08.2011
 21.02.2012 21.02.2012
+20.04.2012 16.06.2012
