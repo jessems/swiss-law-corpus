@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 7 04"
-title: "Loi relative à l'office cantonal des assurances sociales"
+title: "Loi relative à l'office cantonal des assurances sociales --> J 4 18"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/169673/fr"
+version: "2012-06-16"
+source: "https://www.lexfind.ch/tolv/169674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30875"
 format: "pdf"
 ---
@@ -91,7 +91,7 @@ l'exécution à la caisse.
 j) d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée par l’article 2, ordonne toutes études et tous actes que requièrent la
 bonne administration de l’établissement et le développement de son activité.
 Art. 7 Séances
-1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt de l’OCAS, mais au moins quatre fois par année.
+1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt de l’OCAS, mais au moins 4 fois par année.
 2 Il est convoqué par le président ou, à défaut, par le vice-président.
 3 Il est aussi convoqué si 3 administrateurs au moins ou le Conseil d’Etat le demandent.
 4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors
@@ -151,17 +151,17 @@ Art. 14 Membres et cotisants
 La caisse groupe toutes les personnes soumises à cotisations domiciliées dans le canton qui ne sont membres ni d’une caisse de compensation professionnelle ou interprofessionnelle,
 ni d’une caisse de compensation de la Confédération, ainsi que tous les salariés travaillant chez ces personnes.
 Art. 15 Direction
-1 La caisse est dirigée par un directeur ou une directrice (ci-après : le directeur), nommé par le conseil d'administration de l’OCAS. Cette nomination est approuvée par le Conseil
-d'Etat.
+1 La caisse est dirigée par un directeur ou une directrice (ci-après : directeur), nommé par le conseil d'administration de l’OCAS. Cette nomination est approuvée par le Conseil d'Etat.
 2 Le directeur est responsable de la bonne exécution des tâches confiées à la caisse par les législations fédérale et cantonale. Il engage la caisse et la représente vis-à-vis des tiers. Il
 traite avec les administrations fédérales et cantonales, et les autres caisses publiques et privées.
 3 Il établit le budget qu’il soumet à l’approbation de l’OCAS.
 4 Il présente les comptes de la caisse et le rapport d’activités qu’il soumet à l’approbation de la Confédération et de l’OCAS.
 Art. 16 Couverture des frais d'administration
 1 Pour couvrir ses frais d’administration découlant de l’application de l’assurance-vieillesse et survivants, y compris ceux qui résultent des révisions et des contrôles, la caisse –
-indépendamment des subsides qui lui reviennent en vertu de l’article 69, alinéa 2 LAVS – perçoit de ses affiliés (employeurs, personnes exerçant une activité lucrative indépendante et
-personnes n’exerçant aucune activité lucrative) des contributions dont le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse par le conseil
-d’administration selon les normes établies par le Conseil fédéral et, compte tenu des subsides, calculé de manière à éviter tout déficit.
+indépendamment des subsides qui lui reviennent en vertu de l’article 69, alinéa 2, LAVS – perçoit de ses affiliés (employeurs, personnes exerçant une activité indépendante, salariés
+dont l’employeur n’est pas tenu de payer des cotisations et personnes n’exerçant aucune activité lucrative) des contributions dont le taux, en pour-cent des cotisations, est fixé
+périodiquement, sur proposition de la caisse par le conseil d’administration selon les normes établies par le Conseil fédéral et, compte tenu des subsides, calculé de manière à éviter
+tout déficit.(11)
 2 Les contributions aux frais d'administration doivent aussi être prélevées sur les contributions des employeurs agricoles au sens de l'article 18, alinéa 1, de la loi fédérale sur les
 allocations familiales dans l'agriculture, du 20 juin 1952. Le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse, par le conseil d'administration selon
 les normes établies par le Conseil fédéral.(7)
@@ -179,6 +179,7 @@ Art. 21(2) Obligation de renseigner
 gratuitement à la caisse, dans des cas particuliers et sur demande écrite et motivée, les données et pièces nécessaires à l'exécution de la LAVS. Les dispositions du droit fédéral
 relatives à la communication des données sont réservées.
 2 En matière de lutte contre le travail au noir, les articles 11 et 12 de la loi fédérale contre le travail au noir, du 17 juin 2005, ainsi que le chapitre IVA de la loi sur l’inspection et les
+
 relations du travail, du 12 mars 2004, sont applicables.(6)
 
 Chapitre III Office AI
@@ -239,7 +240,7 @@ Art. 27D(2) Assistance juridique gratuite
 3 En cas de recours au sens de l’article 27A de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure
 administrative, du 12 septembre 1985. (10)
 Art. 28 Tribunal arbitral
-La composition du tribunal arbitral prévu par l’article 26, alinéa 4, LAI, et sa procédure sont réglées par les articles 39 et suivants de la loi d'application de la loi fédérale sur l'assurancemaladie du 29 mai 1997.
+La composition du tribunal arbitral prévu par l’article 26, alinéa 4, LAI, et sa procédure sont réglées par les articles 39 et suivants de la loi d'application de la loi fédérale sur l'assurancemaladie, du 29 mai 1997.
 Art. 29 Procédure pénale
 1 La poursuite et le jugement des actes punissables, selon la législation fédérale sur l'AVS et l’AI, incombent aux autorités ordinaires de poursuite pénale.
 2 La caisse ou l'office dénonce les actes punissables à ces autorités. Ils peuvent se constituer partie civile. (2)
@@ -307,10 +308,12 @@ Entrée en vigueur
 27.08.2009
 31.08.2010
 26.09.2010
+20.04.2012
 
 01.01.2011
 31.08.2010
 01.01.2011
+16.06.2012
 
 Modifications :
 1. n.t. : 27
@@ -326,3 +329,4 @@ a. : 20
 8. n.t. : 11/7
 9. n.t. : rectification selon 7C/1, B 2 05 (6/h, 11/3)
 10. n.t. : 27A, 27D/3
+11. n.t. : 16/1
