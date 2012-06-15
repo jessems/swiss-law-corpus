@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 60"
 title: "Loi sur l’action publique en vue d’un développement durable (Agenda 21)"
 lang: "fr"
-version: "2011-01-18"
-source: "https://www.lexfind.ch/tolv/173551/fr"
+version: "2012-06-16"
+source: "https://www.lexfind.ch/tolv/173552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31248"
 format: "pdf"
 ---
@@ -36,8 +36,8 @@ Art. 2 Convergence des politiques publiques
 Le Grand Conseil et le Conseil d’Etat veillent à la cohérence des objectifs poursuivis et des modalités adoptées, dans tous les domaines de l’action publique, avec la perspective d’un
 développement durable.
 Art. 3 Orientation pluriannuelle
-Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre 2 de la présente loi). Ils sont revus et actualisés au moins tous les quatre
-ans, durant la première année de chaque législature.
+Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre II de la présente loi). Ils sont revus et actualisés au moins tous les 4 ans,
+durant la première année de chaque législature.
 Art. 4 (3) Calendrier de législature
 1 Le Conseil d'Etat publie et tient à jour un calendrier de législature des actions spécifiquement mises en œuvre en vue d'atteindre les objectifs déterminés par le Grand Conseil.
 2 Une évaluation de l’impact des actions mises en œuvre est réalisée en fin de législature.
@@ -64,6 +64,8 @@ Art. 8 Actions de la société civile
 en vue de la réalisation d'actions sur un thème précis. Le conseil du développement durable peut être chargé d'attribuer le prix et de mettre sur pied le concours. (2)
 
 Chapitre II Objectifs 2014(3)
+Art. 8A (4) Plan climat cantonal
+L’Etat élabore un plan climat cantonal décrivant les mesures à entreprendre pour réduire les émissions de gaz à effet de serre.
 Art. 9 (3) Système de management environnemental
 L'Etat met en place, par étapes, un système de management environnemental dans le but de diminuer l'impact des activités de l'administration cantonale sur l'environnement.
 Art. 9A (2) Politique d'achats et d'investissements
@@ -85,9 +87,9 @@ Art. 13(2) Lutte contre l'exclusion
 L'Etat met en place, encourage ou coordonne des actions transversales en vue de prévenir l'exclusion, dans le cadre du développement durable.
 Art. 13A(3) Entités subventionnées et établissements publics autonomes
 L'Etat encourage l’intégration des principes de développement durable par les entités subventionnées et les établissements publics autonomes.
+
 Art. 14(2) Promotion de la santé et prévention
 Dans le cadre des actions organisées par l'Etat en matière de promotion de la santé et de prévention des maladies, ce dernier prend en compte les déterminants sociaux, économiques
-
 et environnementaux.
 Art. 15(2) Développement économique
 1 Dans le cadre de la promotion économique, l'Etat met en place des actions favorisant le développement ou l'implantation d'entreprises actives en matière de développement durable.
@@ -129,6 +131,10 @@ Entrée en vigueur
 
 18.01.2011
 
+19.04.2012
+
+16.06.2012
+
 Modifications :
 1. n. : 6A, 11A, 15A;
 n.t. : 6/2c, chap. II, 9, 11, 12-13, 15, 17
@@ -137,3 +143,4 @@ n.t. : 1°-4°cons., 6/1-2, 6A phr. 2, 6A/b, 6A/e, 7, 8/2, chap. II (note), 10, 
 3. n. : (d. : 4°cons. >> 5°cons.) 4°cons., 9A/3, 13A, 15/2;
 n.t. : 1/2, 4, chap. II, 9, 9A/2, 11, 12, 17;
 a. : 6A/d ( d. : 6A/e >> 6A/d)
+4. n. : 8A
