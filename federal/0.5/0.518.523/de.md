@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2011-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20110720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20110720-de-pdf-a.pdf"
+version: "2012-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20120619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20120619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 20. Juli 2011)
+(Stand am 19. Juni 2012)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -37,9 +37,6 @@ Vertragsparteien nicht berührt, die Zeichen weiter zu verwenden, die sie in Üb
 Genfer Abkommen und ihre Zusatzprotokolle geschützten Personen und Objekte aus
 dem Schutz ergibt, den ihnen das Völkerrecht gewährt, und nicht von der Verwendung der Schutzzeichen, Kennzeichen oder Erkennungssignale abhängig ist,
 (PP5) unter Betonung der Tatsache, dass den Schutzzeichen keine religiöse, ethnische, rassische, regionale oder politische Bedeutung zukommen soll,
-(PP6) unter Hervorhebung der Notwendigkeit, die uneingeschränkte Einhaltung der
-Verpflichtungen zu gewährleisten, die mit den durch die Genfer Abkommen und,
-soweit anwendbar, ihre Zusatzprotokolle anerkannten Schutzzeichen verbunden sind,
 
 AS 2007 189; BBl 2006 1929
 1
@@ -64,6 +61,9 @@ SR 0.518.522
 
 Schutz der Kriegsopfer
 
+(PP6) unter Hervorhebung der Notwendigkeit, die uneingeschränkte Einhaltung der
+Verpflichtungen zu gewährleisten, die mit den durch die Genfer Abkommen und,
+soweit anwendbar, ihre Zusatzprotokolle anerkannten Schutzzeichen verbunden sind,
 (PP7) eingedenk dessen, dass Artikel 44 des I. Genfer Abkommens zwischen der
 Verwendung der Schutzzeichen zum Schutz und ihrer Verwendung zur Bezeichnung
 unterscheidet,
@@ -100,16 +100,17 @@ im Anhang zu diesem Protokoll. In diesem Protokoll wird dieses Schutzzeichen als
 «Zeichen des III. Protokolls» bezeichnet.
 3. Die Bedingungen für die Verwendung und Achtung des Zeichens des III. Protokolls sind die gleichen wie die durch die Genfer Abkommen und, soweit anwendbar,
 die Zusatzprotokolle von 1977 für die Schutzzeichen festgelegten Bedingungen.
-4. Die Sanitätsdienste und das Seelsorgepersonal der Streitkräfte der Hohen Vertragsparteien können alle in Absatz 1 bezeichneten Schutzzeichen unbeschadet ihrer
-gegenwärtigen Zeichen vorübergehend verwenden, sofern dadurch ihr Schutz erhöht
-werden kann.
+
 2
 
 Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
-Art. 3
-
 0.518.523
+
+4. Die Sanitätsdienste und das Seelsorgepersonal der Streitkräfte der Hohen Vertragsparteien können alle in Absatz 1 bezeichneten Schutzzeichen unbeschadet ihrer
+gegenwärtigen Zeichen vorübergehend verwenden, sofern dadurch ihr Schutz erhöht
+werden kann.
+Art. 3
 
 Verwendung des Zeichens des III. Protokolls
 zum Zweck der Bezeichnung
@@ -156,18 +157,18 @@ Missionen unter dem Dach der Vereinten Nationen
 Die Sanitätsdienste und das Seelsorgepersonal, die an Einsätzen unter dem Dach der
 Vereinten Nationen beteiligt sind, können mit dem Einverständnis der teilnehmenden
 Staaten eines der in den Artikeln 1 und 2 genannten Schutzzeichen verwenden.
+
+3
+
+0.518.523
 Art. 6
+
+Schutz der Kriegsopfer
 
 Verhinderung und Ahndung von Missbrauch
 
 1. Die Bestimmungen der Genfer Abkommen und, soweit anwendbar, der Zusatzprotokolle von 1977, welche die Verhinderung und Ahndung des Missbrauchs der
 Schutzzeichen regeln, finden gleichermassen auf das Zeichen des III. Protokolls
-3
-
-0.518.523
-
-Schutz der Kriegsopfer
-
 Anwendung. Insbesondere treffen die Hohen Vertragsparteien die erforderlichen
 Massnahmen, um jeden Missbrauch der in den Artikeln 1 und 2 genannten Schutzzeichen und ihrer Bezeichnungen, einschliesslich ihrer heimtückischen Verwendung
 und der Verwendung aller Zeichen und Bezeichnungen, die eine Nachahmung der
@@ -209,21 +210,21 @@ Beitritt
 Dieses Protokoll steht für jede Vertragspartei der Genfer Abkommen, die es nicht
 unterzeichnet hat, zum Beitritt offen. Die Beitrittsurkunden werden beim Depositar
 hinterlegt.
+
+4
+
+Annahme eines zusätzlichen Schutzzeichens. Prot. III
+
 Art. 11
+
+0.518.523
 
 Inkrafttreten
 
 1. Dieses Protokoll tritt sechs Monate nach Hinterlegung von zwei Ratifikationsoder Beitrittsurkunden in Kraft.
 2. Für jede Vertragspartei der Genfer Abkommen, die dieses Protokoll zu einem
 späteren Zeitpunkt ratifiziert oder ihm beitritt, tritt es sechs Monate nach Hinterlegung ihrer eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
-
-4
-
-Annahme eines zusätzlichen Schutzzeichens. Prot. III
-
 Art. 12
-
-0.518.523
 
 Vertragsbeziehungen beim Inkrafttreten dieses Protokolls
 
@@ -260,7 +261,13 @@ allen Hohen Vertragsparteien.
 oder der Besetzung von der kündigenden Vertragspartei nach diesem Protokoll bereits
 eingegangenen Verpflichtungen in Bezug auf eine vor dem Wirksamwerden der
 Kündigung begangene Handlung.
+
+5
+
+0.518.523
 Art. 15
+
+Schutz der Kriegsopfer
 
 Notifikationen
 
@@ -274,11 +281,6 @@ b)
 
 vom Zeitpunkt des Inkrafttretens dieses Protokolls nach Artikel 11, und zwar
 innerhalb von zehn Tagen nach diesem Inkrafttreten;
-5
-
-0.518.523
-
-Schutz der Kriegsopfer
 
 c)
 
@@ -336,7 +338,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 20. Juli 20119
+Geltungsbereich am 19. Juni 20129
 Vertragsstaaten
 
 Ratifikation
@@ -345,13 +347,15 @@ Beitritt (B)
 Inkrafttreten
 
 Albanien
-Argentinien
+Argentinien*
+Armenien
 Australien
 Belarus
 Belize
 Brasilien
 Bulgarien
 Chile
+Cook-Inseln
 Costa Rica
 Dänemark
 Deutschland
@@ -379,12 +383,13 @@ Mazedonien
 Mexiko
 Moldau*
 Monaco
-Nicaragua
 
 6. Februar
 2008 B
 16. März
 2011
+12. August
+2011 B
 15. Juli
 2009
 31. März
@@ -396,6 +401,7 @@ Nicaragua
 13. September 2006
 6. Juli
 2009
+7. September 2011 B
 30. Juni
 2008
 25. Mai
@@ -444,12 +450,12 @@ Nicaragua
 2008
 12. März
 2007
-2. April
-2009
 
 6. August
 2008
 16. September 2011
+12. Februar
+2012
 15. Januar
 2010
 30. September 2011
@@ -461,6 +467,8 @@ Nicaragua
 2007
 6. Januar
 2010
+7. März
+2012
 30. Dezember 2008
 25. November 2007
 17. Dezember 2009
@@ -507,16 +515,14 @@ Nicaragua
 19. Februar
 2009
 12. September 2007
-2. Oktober
-2009
 
 9
 
 8
 
-AS 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529 und 2011 3681.
+AS 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681 und 2012 3811.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
 
 0.518.523
 
@@ -529,10 +535,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nicaragua
 Niederlandea
-Arubab
+Aruba
 Curaçao
 Sint Maarten
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegen
 Österreich
 Paraguay
@@ -545,6 +554,7 @@ Spanien
 Singapur
 Slowakei
 Slowenien
+Timor-Leste
 Tschechische Republik
 Uganda
 Ukraine
@@ -568,13 +578,20 @@ Henderson und Pitcairn)
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-Südgeorgien und Südliche
-Sandwichinseln
-Turks- und Caicosinseln
 
+2. April
+2009
 13. Dezember 2006
 13. Dezember 2006
 13. Dezember 2006
+13. Dezember 2006
+
+2. Oktober
+13. Juni
+13. Juni
+13. Juni
+13. Juni
+
 13. Dezember 2006
 13. Juni
 2006
@@ -599,6 +616,8 @@ Turks- und Caicosinseln
 2007
 10. März
 2008
+29. Juli
+2011
 23. Mai
 2007
 21. Mai
@@ -609,12 +628,6 @@ Turks- und Caicosinseln
 8. März
 2007
 
-13. Juni
-2007
-13. Juni
-2007
-13. Juni
-2007
 13. Juni
 2007
 14. Januar
@@ -637,6 +650,8 @@ Turks- und Caicosinseln
 2009
 30. November 2007
 10. September 2008
+29. Januar
+2012
 23. November 2007
 21. November 2008
 19. Juli
@@ -696,48 +711,48 @@ Turks- und Caicosinseln
 
 15. Dezember 2011
 
-15. Juni
-15. Juni
-
-2011
-2011
-
-15. Dezember 2011
-15. Dezember 2011
+2009
+2007
+2007
+2007
+2007
 
 9
 
 0.518.523
 
-Schutz der Kriegsopfer
-
 Vertragsstaaten
+
+Südgeorgien und Südliche
+Sandwichinseln
+Turks- und Caicosinseln
+Zypern
+*
+
+a
+
+10
+
+Schutz der Kriegsopfer
 
 Ratifikation
 Beitritt (B)
 
 Inkrafttreten
 
-Zypern
-
+15. Juni
+2011
+15. Juni
+2011
 27. November 2007
 
+15. Dezember 2011
+15. Dezember 2011
 27. Mai
-
-*
-
-a
-b
-
-10
-
 2008
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
 auf der Internetseite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
-Niederlande.

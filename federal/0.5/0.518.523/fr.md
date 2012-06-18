@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2011-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20110720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20110720-fr-pdf-a.pdf"
+version: "2012-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20120619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20120619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 20 juillet 2011)
+(Etat le 19 juin 2012)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -338,14 +338,15 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 20 juillet 20118
+Champ d’application le 19 juin 20128
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne
-Argentine
+Argentine*
+Arménie
 Australie
 Autriche
 Bélarus
@@ -371,6 +372,7 @@ Guatemala
 Guyana
 Honduras
 Hongrie
+Iles Cook
 Islande
 Israël*
 Italie
@@ -381,12 +383,11 @@ Lituanie
 Macédoine
 Mexique
 Moldova*
-Monaco
-Nicaragua
 
 6 février
 17 juin
 16 mars
+12 août
 15 juillet
 3 juin
 31 mars
@@ -412,6 +413,7 @@ Nicaragua
 21 septembre
 8 décembre
 15 novembre
+7 septembre
 4 août
 22 novembre
 29 janvier
@@ -422,8 +424,6 @@ Nicaragua
 14 octobre
 7 juillet
 19 août
-12 mars
-2 avril
 
 8
 
@@ -434,6 +434,7 @@ Entrée en vigueur
 2008 A
 2009
 2011
+2011 A
 2009
 2009
 2011 A
@@ -459,6 +460,7 @@ Entrée en vigueur
 2009 A
 2006
 2006
+2011 A
 2006
 2007
 2009
@@ -469,12 +471,11 @@ Entrée en vigueur
 2008
 2008
 2008
-2007
-2009
 
 6 août
 17 décembre
 16 septembre
+12 février
 15 janvier
 3 décembre
 30 septembre
@@ -500,6 +501,7 @@ Entrée en vigueur
 21 mars
 8 juin
 15 mai
+7 mars
 4 février
 22 mai
 29 juillet
@@ -510,12 +512,11 @@ Entrée en vigueur
 14 avril
 7 janvier
 19 février
-12 septembre
-2 octobre
 
 2008
 2009
 2011
+2012
 2010
 2009
 2011
@@ -541,6 +542,7 @@ Entrée en vigueur
 2010
 2007
 2007
+2012
 2007
 2008
 2009
@@ -550,13 +552,11 @@ Entrée en vigueur
 2008
 2009
 2009
-2009
-2007
 2009
 
-RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529 et 2011 3681.
+RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681 et 2012 3811.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.518.523
 
@@ -566,6 +566,10 @@ Etats parties
 
 Ratification
 
+Monaco
+12 mars
+Nicaragua
+2 avril
 Norvège
 13 juin
 Ouganda
@@ -574,9 +578,12 @@ Paraguay
 13 octobre
 Pays-Bas a
 13 décembre
-Aruba b
+Aruba
 13 décembre
 Curaçao
+13 décembre
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 13 décembre
 Sint Maarten
 13 décembre
@@ -632,23 +639,36 @@ Singapour
 7 juillet
 Slovaquie
 30 mai
-Slovénie
-10 mars
-Suisse
-14 juillet
-Ukraine
-19 janvier
-*
-
-a
 
 Entrée en vigueur
 
+2007
+2009
 2006
 2008 A
 2008
 2006
 2006
+2006
+
+12 septembre
+2 octobre
+14 janvier
+21 novembre
+13 avril
+13 juin
+13 juin
+13 juin
+
+2007
+2009
+2007
+2008
+2009
+2007
+2007
+2007
+
 2006
 2006
 2006
@@ -661,11 +681,6 @@ Entrée en vigueur
 2011
 2011
 
-14 janvier
-21 novembre
-13 avril
-13 juin
-13 juin
 13 juin
 13 juin
 22 février
@@ -679,11 +694,6 @@ Entrée en vigueur
 15 décembre
 
 2007
-2008
-2009
-2007
-2007
-2007
 2007
 2007
 2010
@@ -739,26 +749,60 @@ Entrée en vigueur
 2010
 2008
 2007
-2008
-2006
-2010
 
 15 décembre
 22 décembre
 18 février
 7 janvier
 30 novembre
-10 septembre
-14 janvier
-19 juillet
 
 2011
 2007
 2011
 2009
 2007
+
+9
+
+0.518.523
+
+Protection des victimes de la guerre
+
+Etats parties
+
+Ratification
+
+Slovénie
+Suisse
+Timor-Leste
+Ukraine
+
+10 mars
+14 juillet
+29 juillet
+19 janvier
+
+*
+
+a
+
+10
+
+Entrée en vigueur
+
+2008
+2006
+2011
+2010
+
+10 septembre
+14 janvier
+29 janvier
+19 juillet
+
 2008
 2007
+2012
 2010
 
 Réserves et déclarations.
@@ -767,22 +811,3 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront 
 de la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 Pour le Royaume en Europe.
-
-9
-
-0.518.523
-
-Etats parties
-b
-
-10
-
-Protection des victimes de la guerre
-
-Ratification
-
-Entrée en vigueur
-
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.

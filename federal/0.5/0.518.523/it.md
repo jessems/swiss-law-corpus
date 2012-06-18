@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2011-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20110720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20110720-it-pdf-a.pdf"
+version: "2012-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20120619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20120619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 20 luglio 2011)
+(Stato 19 giugno 2012)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -335,14 +335,15 @@ Incorporazione secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 20 luglio 20119
+Campo d’applicazione il 19 giugno 20129
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
-Argentina
+Argentina*
+Armenia
 Australia
 Austria
 Belize
@@ -353,6 +354,7 @@ Canada*
 Ceca, Repubblica
 Cile
 Cipro
+Cook, Isole
 Costa Rica
 Croazia
 Danimarca
@@ -376,10 +378,10 @@ Kazakistan
 Lettonia
 Liechtenstein
 Lituania
-Macedonia
 
 6 febbraio
 16 marzo
+12 agosto
 15 luglio
 3 giugno
 3 aprile
@@ -390,6 +392,7 @@ Macedonia
 23 maggio
 6 luglio
 27 novembre
+7 settembre
 30 giugno
 13 giugno
 25 maggio
@@ -413,7 +416,6 @@ Macedonia
 2 aprile
 24 agosto
 28 novembre
-14 ottobre
 
 9
 
@@ -423,6 +425,7 @@ Entrata in vigore
 
 2008 A
 2011
+2011 A
 2009
 2009
 2007 A
@@ -433,6 +436,7 @@ Entrata in vigore
 2007
 2009
 2007
+2011 A
 2008
 2007
 2007
@@ -456,10 +460,10 @@ Entrata in vigore
 2007
 2006
 2007
-2008
 
 6 agosto
 16 settembre
+12 febbraio
 15 gennaio
 3 dicembre
 3 ottobre
@@ -470,6 +474,7 @@ Entrata in vigore
 23 novembre
 6 gennaio
 27 maggio
+7 marzo
 30 dicembre
 13 dicembre
 25 novembre
@@ -493,14 +498,14 @@ Entrata in vigore
 2 ottobre
 24 febbraio
 28 maggio
-14 aprile
 
-RU 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529 e 2011 3681.
+RU 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681 e 2012 3811.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2008
 2011
+2012
 2010
 2009
 2007
@@ -511,6 +516,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2010
 2008
+2012
 2008
 2007
 2007
@@ -534,7 +540,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2007
 2008
-2009
 
 0.518.523
 
@@ -545,6 +550,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Macedonia
+14 ottobre
 Messico
 7 luglio
 Moldova*
@@ -559,9 +566,12 @@ Polonia
 26 ottobre
 Paesi Bassia
 13 dicembre
-Arubab
+Aruba
 13 dicembre
 Curaçao
+13 dicembre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 13 dicembre
 Sint Maarten
 13 dicembre
@@ -592,9 +602,7 @@ Pitcairn, Isole (Ducie, Oeno,
 Henderson e Pitcairn)
 15 giugno
 Sant’Elena e dipendenze
-(Ascension e Tristan
-da Cunha)
-15 giugno
+(Ascension e Tristan da Cunha) 15 giugno
 Territorio Antartico Britannico 15 giugno
 Territorio Britannico dell’Oceano
 Indiano
@@ -619,13 +627,12 @@ Stati Uniti
 8 marzo
 Svizzera
 14 luglio
-Ucraina
-19 gennaio
-Uganda
-21 maggio
+Timor Est
+29 luglio
 
 Entrata in vigore
 
+2008
 2008
 2008
 2007
@@ -635,6 +642,30 @@ Entrata in vigore
 2006
 2006
 2006
+
+14 aprile
+7 gennaio
+19 febbraio
+12 settembre
+2 ottobre
+14 gennaio
+26 aprile
+13 giugno
+13 giugno
+13 giugno
+
+2009
+2009
+2009
+2007
+2009
+2007
+2010
+2007
+2007
+2007
+
+2006
 2006
 2008
 2006
@@ -644,14 +675,6 @@ Entrata in vigore
 2011
 2011
 
-7 gennaio
-19 febbraio
-12 settembre
-2 ottobre
-14 gennaio
-26 aprile
-13 giugno
-13 giugno
 13 giugno
 13 giugno
 13 aprile
@@ -662,14 +685,6 @@ Entrata in vigore
 15 dicembre
 15 dicembre
 
-2009
-2009
-2007
-2009
-2007
-2010
-2007
-2007
 2007
 2007
 2009
@@ -721,8 +736,7 @@ Entrata in vigore
 2010
 2007
 2006
-2010
-2008 A
+2011
 
 15 dicembre
 15 dicembre
@@ -735,8 +749,7 @@ Entrata in vigore
 10 giugno
 8 settembre
 14 gennaio
-19 luglio
-21 novembre
+29 gennaio
 
 2011
 2011
@@ -749,8 +762,7 @@ Entrata in vigore
 2011
 2007
 2007
-2010
-2008
+2012
 
 9
 
@@ -763,23 +775,32 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ucraina
+Uganda
 Ungheria
 
+19 gennaio
+21 maggio
 15 novembre
 
 *
 
 a
-b
 
 10
 
 Entrata in vigore
 
+2010
+2008 A
 2006
 
+19 luglio
+21 novembre
 15 maggio
 
+2010
+2008
 2007
 
 Riserve e dichiarazioni.
@@ -788,6 +809,3 @@ sul sito Internet del depositario www.dfae.admin.ch/depositario, oppure ottenuto
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
 Per il Regno in Europa.
-Il 1° gen. 1986 l’Isola di Aruba, che faceva parte delle Antille Olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
