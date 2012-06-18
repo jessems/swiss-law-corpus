@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120501-fr-pdf-a.pdf"
+version: "2012-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 1er mai 2012)
+du 2 octobre 2000 (Etat le 19 juin 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -132,7 +132,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 
 Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2579).
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 Art. 4a16
@@ -260,7 +260,7 @@ Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -309,14 +309,15 @@ www.un.org/french/sc/committees/1988/list.shtml
 6
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 6 mars 2012 (RO 2012 1031). Voir aussi
-les mod. du 27 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 2415).
+les mod. du 27 avril 2012 (RO 2012 2415) et celles du 15 juin 2012, en vigueur depuis le
+19 juin 2012 (RO 2012 3579).
 Une mise à jour de l’annexe 2 est publiée au RO tous les six mois. Sa version la plus récente ainsi que ses mod. subséquentes peuvent être obtenues auprès du Secrétariat d’Etat
 à l’économie (SECO), Secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultées à
 l’adresse suivante: www.seco.admin.ch > Thèmes > Politique économique extérieure >
 Sanctions / Embargos > Sanctions de la Suisse > Mesures à l’encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban. Seule la version
 imprimée fait foi.
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -391,7 +392,7 @@ Inscrite depuis: date à laquelle le nom a été inscrit sur la liste de l’ONU
 
 8
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -537,7 +538,7 @@ Version originale
 
 10
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 Entrée en vigueur
@@ -766,7 +767,7 @@ Version
 
 12
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -864,7 +865,7 @@ information: Taliban member responsible for Nangarhar Province as at 2011.
 
 14
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -960,7 +961,7 @@ Title: a) Mullah b) Haji Designation: a) President of Central Bank (Da Afghanist
 Bank) under the Taliban regime b) Minister of Finance under the Taliban regime
 DOB: Approximately 1963 POB: a) Daman District, Kandahar Province, Afghani16
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1053,7 +1054,7 @@ Member of Taliban Supreme Council in charge of the Medical Committee as of Jan.
 
 18
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1149,7 +1150,7 @@ a) Mohammad Taher Anwari b) Muhammad Tahir Anwari c) Mohammad Tahre
 Anwari Low quality a.k.a.: Haji Mudir Nationality: Afghan Passport no.: na
 20
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1241,7 +1242,7 @@ Council resolution 1822 (2008) was concluded on 27 Jul. 2010. Additional title:
 Mawlana.
 22
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1342,7 +1343,7 @@ Title: Maulavi Designation: Minister of Frontier Affairs under the Taliban regim
 DOB: a) Approximately 1942 b) Approximately 1948 POB: a) Garda Saray area,
 24
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1438,7 +1439,7 @@ Province Good quality a.k.a.: Najibullah Haqani Low quality a.k.a.: na Nationali
 on: 23 Feb. 2001 (amended on 3 Sep. 2003, 18 Jul. 2007, 21 Sep. 2007, 27 Sep.
 26
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1534,7 +1535,7 @@ Arab Emirates DOB: na POB: Panjwai District, Kandahar Province, Afghanistan
 Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.:
 28
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1627,7 +1628,7 @@ AKBAR 4: na
 Title: na Designation: Deputy Head of Police Academy, Ministry of Interior Affairs
 30
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1720,7 +1721,7 @@ Amir Khan Muttaqi Low quality a.k.a.: na Nationality: Afghan Passport no.: na
 National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on
 32
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1816,7 +1817,7 @@ National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on
 Security Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
 34
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -1908,7 +1909,7 @@ no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001
 
 36
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2001,7 +2002,7 @@ identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep.
 
 38
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2092,7 +2093,7 @@ identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep.
 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Member of Taliban Supreme Council responsible for Takhar and Badakhshan provinces as at Dec. 2009.
 40
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2190,7 +2191,7 @@ TI.M.153.11. Name: 1: FAIZULLAH 2: KHAN 3: NOORZAI 4: na
 Title: Haji Designation: na DOB: a) 1966 b) 1961 c) Between 1968 and 1970
 42
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2277,7 +2278,7 @@ d) Qasi Sa’id Jan e) Said Jhan f) Farhan Khan g) Aziz Cairo h) Nangiali Nation
 2006, expires 27 Feb. 2011, under name Said Jan ’Abd al-Salam b) Pakistani passport number 4117921, issued on 9 Sep. 2008, expires 9 Sep. 2013, issued under
 44
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2372,7 +2373,7 @@ Islamic Fighting Group (QE.L.11.01). Review pursuant to Security Council resolut
 
 46
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2455,7 +2456,7 @@ QI.A.237.08. Name: 1: JABER 2: ABDALLAH 3: JABER 4: AHMAD ALJALAHMAH
 Title: na Designation: na DOB: 24 Sep. 1959 POB: Al-Khitan area, Kuwait Good
 quality a.k.a.: a) Jaber Al-Jalamah b) Abu Muhammad Al-Jalahmah c) Jabir Abdallah Jabir Ahmad Jalahmah d) Jabir ’Abdallah Jabir Ahmad Al-Jalamah e) Jabir Al48
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2554,7 +2555,7 @@ QI.A.291.11. Name: 1: IBRAHIM 2: HASSAN 3: TALI 4: AL-ASIRI
 Title: na Designation: na DOB: a) 19 Apr. 1982 b) 18 Apr. 1982 c) 24/06/1402
 50
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2644,7 +2645,7 @@ QI.A.132.03. Name: 1: ASCHRAF 2: AL-DAGMA 3: na 4: na
 Title: na Designation: na DOB: 28 Apr. 1969 POB: Abasan, Gaza Strip, Palestinian Territories Good quality a.k.a.: Aschraf Al-Dagma, born 28 Apr. 1969 in
 52
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2736,7 +2737,7 @@ HDDFTH63H28Z352V. Review pursuant to Security Council resolution 1822
 
 54
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2828,7 +2829,7 @@ Manzal Tmim, Nabul, Tunisia (home address) Listed on: 23 Jun. 2004 (amended on
 Fiscal Code: JMM MDI 68A25 Z352D. In detention in Tunis (Tunisia) as at Dec.
 56
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -2917,7 +2918,7 @@ Ghazy Fezzaa Hishan b) Mushari Abd Aziz Saleh Shlash Low quality a.k.a.: a)
 Abu Faysal b) Abu Ghazzy Nationality: na Passport no.: na National identification no.: na Address: Zabadani, Syrian Arab Republic Listed on: 11 Mar. 2010
 58
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3009,7 +3010,7 @@ Address: na Listed on: 25 Jan. 2001 (amended on 23 Apr. 2007, 16 May 2011)
 Other information: Brother-in-law and close associate of Usama bin Laden
 60
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3106,7 +3107,7 @@ Nabeul, Tunisia Listed on: 12 Nov. 2003 (amended on 20 Dec. 2005, 10 Aug. 2009,
 2008. Inadmissible to the Schengen area. Mother’s name is Mabrukah al-Yazidi.
 62
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3215,7 +3216,7 @@ Title: na Designation: na DOB: a) 1 Jan. 1968 b) 24 Apr. 1968 POB: a) Kef Rih,
 Algeria b) Guelma, Algeria Good quality a.k.a.: a) Abdalarak b) El Para (combat
 64
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3311,7 +3312,7 @@ Ba’asyir e) Abdurrahim Bashir f) Abdul Rachim Ba’asyir g) Abdul Rachim Bashi
 h) Abdul Rochim Ba’asyir i) Abdul Rochim Bashir j) Abdurochim Ba’asyir
 k) Abdurochim Bashir l) Abdurrochim Ba’asyir m) Abdurrochim Bashir n) Abdur66
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3405,7 +3406,7 @@ on 20 Dec. 2005, 7 Jun. 2007, 23 Dec. 2010) Other information: Italian Fiscal
 Code: BNSDLA70L14Z352B. Deported from Italy to Tunisia on 28 February 2004.
 Serving a 12-year prison sentence in Tunisia for membership in a terrorist organiza68
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3501,7 +3502,7 @@ Title: na Designation: na DOB: 1983 POB: Tashkent, Uzbekistan Good quality
 a.k.a.: Suhayl Fatilloyevich Buranov Low quality a.k.a.: na Nationality: Uzbek
 70
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3595,7 +3596,7 @@ Algerian Passport no.: na National identification no.: na Address: na Listed on:
 3 Jul. 2008 (amended on 24 Mar. 2009) Other information: Belongs to the leadership and is the finance chief of the Organization of Al-Qaida in the Islamic Maghreb
 72
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3694,7 +3695,7 @@ QI.E.169.04. Name: 1: DHOU 2: EL-AICH 3: na 4: na
 Title: na Designation: na DOB: 5 Aug. 1964 POB: Blida, Algeria Good quality
 74
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3793,7 +3794,7 @@ expired on 13 Feb. 2000 National identification no.: 00319547 issued on 8 Dec.
 on: 24 Apr. 2002 (amended on 10 Apr. 2003, 26 Nov. 2004, 9 Sep. 2005, 20 Dec.
 76
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3889,7 +3890,7 @@ Title: na Designation: na DOB: 1965 POB: a) Al-Mukalla, Yemen b) AI-Mukala,
 Yemen Good quality a.k.a.: a) Saqr Al-Jaddawi b) Saqar Al Jadawi c) Saqar Aljawadi d) Salem Ahmed Salem Hamdan Low quality a.k.a.: na Nationality: Yemeni Passport no.: Yemeni passport number 00385937 National identification no.:
 78
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -3982,7 +3983,7 @@ Convicted and sentenced on 21 Sep. 2006 to seven years of detention by the Milan
 Assizes Court, Italy, for belonging to a criminal association with terrorist aims and
 80
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4079,7 +4080,7 @@ Review pursuant to Security Council resolution 1822 (2008) was concluded on
 
 82
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4173,7 +4174,7 @@ QI.K.115.03. Name: 1: ABDUL MANAF 2: KASMURI 3: na 4: na
 Title: na Designation: na DOB: 28 May 1955 POB: Selangor, Malaysia Good
 quality a.k.a.: na Low quality a.k.a.: a) Muhammad Al-Filipini b) Intan Nationality: Malaysian Passport no.: A 9226483 National identification no.: 550528-1084
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4266,7 +4267,7 @@ Taliban Pakistan (TTP) (QE.T.132.11.), an organization based in the tribal areas
 along the Afghanistan/Pakistan border.
 86
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4362,7 +4363,7 @@ Mehdia, Tiaret province, Algeria National identification no.: na Address: Algeri
 Listed on: 23 Sep. 2003 (amended on 7 Sep. 2007, 7 Apr. 2008, 25 Jan. 2010,
 88
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4455,7 +4456,7 @@ Reportedly residing in Algeria as of 2009. Father’s name is Ahmed Nacer Abder-
 
 90
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4548,7 +4549,7 @@ born 12 Sep. 1974 in France Low quality a.k.a.: na Nationality: Algerian Passpor
 no.: na National identification no.: na Address: Algeria Listed on: 25 Jun. 2003
 92
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4641,7 +4642,7 @@ Listed on: 6 Dec. 2005 Other information: Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 8 Jun. 2010.
 94
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4738,7 +4739,7 @@ of Jordan no. E778675, issued in Rusaifah on 23 Jun. 1996, valid until 23 Jun. 2
 b) Passport of the Hashemite Kingdom of Jordan no. H401056, JOR 9731050433,
 96
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4828,7 +4829,7 @@ Pakistani Passport no.: na National identification no.: na Address: na Listed on
 24 Dec. 2001 (amended on 19 Jan. 2011) Other information: Served as a director
 98
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -4924,7 +4925,7 @@ Youseff d) Hani Yusef e) Hani al-Sayyid Al-Sabai f) Hani al-Sayyid El Sebai
 g) Hani al-Sayyid Al Siba’i h) Hani al-Sayyid El Sabaay i) El-Sababt j) Abu Tusnin
 100
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5015,7 +5016,7 @@ Pakistan. Review pursuant to Security Council resolution 1822 (2008) was conclud
 
 102
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5111,7 +5112,7 @@ Council resolution 1822 (2008) was concluded on 22 Jun. 2010.
 
 104
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5208,7 +5209,7 @@ Ansar al-Sunna k) Ansar al-Sunna F.k.a.: na Address: na Listed on: 24 Feb. 2003
 Associated with Al-Qaida in Iraq (QE.J.115.04). Located and primarily active in
 106
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5303,7 +5304,7 @@ QE.H.8.01. Name: HARAKAT UL-MUJAHIDIN / HUM
 A.k.a.: a) Al-Faran b) Al-Hadid c) Al-Hadith d) Harakat Ul-Ansar e) HUA f) Harakat Ul- Mujahideen F.k.a.: na Address: Pakistan Listed on: 6 Oct. 2001 (amended
 108
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5392,7 +5393,7 @@ A.k.a.: a) Jema’ah Islamiyah b) Jemaah Islamiya c) Jemaah Islamiah d) Jamaah
 Islamiyah e) Jama’ah Islamiyah F.k.a.: na Address: na Listed on: 25 Oct. 2002
 (amended on 13 Dec. 2011) Other information: Operates in Southeast Asia, includ110
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5485,7 +5486,7 @@ F.k.a.: na Address: na Listed on: 4 Mar. 2003 (amended on 25 Jul. 2006, 13 Dec.
 (QE.I.99.03), the Special Purpose Islamic Regiment (SPIR) (QE.S.101.03) and
 112
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
@@ -5560,7 +5561,7 @@ was concluded on 21 Jun. 2010.
 
 114
 
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
