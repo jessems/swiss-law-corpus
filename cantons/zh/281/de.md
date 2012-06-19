@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/281-071.html"
+version: "2012-06-20"
+source: "https://zh.odat.ch/cc/281-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -248,9 +248,8 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 ## Bezirk Meilen
 
 - Erlenbach, Herrliberg, Meilen
-- Hombrechtikon, Stäfa
+- Hombrechtikon, Männedorf, Oetwil a. S., Stäfa, Uetikon a. S.
 - Küsnacht, Zollikon, Zumikon
-- Männedorf, Oetwil a. S., Uetikon a. S.
 
 ## Bezirk Hinwil
 
@@ -266,16 +265,16 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Fällanden, Maur, Schwerzenbach
 - Volketswil
 
-## Bezirk Pfäffikon
+## Bezirk Pfäffikon[^13][^14]
 
 - Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
-- Illnau-Effretikon, Kyburg, Lindau
-- Bauma, Sternenberg, Wila, Wildberg
+- Illnau-Effretikon, Lindau
+- Bauma, Wila, Wildberg
 
-## Bezirk Winterthur
+## Bezirk Winterthur[^15]
 
 - Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
-- Altikon, Bertschikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten, Rickenbach, Schlatt, Wiesendangen
+- Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten, Rickenbach, Schlatt, Wiesendangen
 - Stadtkreis Oberwinterthur
 - Stadtkreise Wülflingen und Veltheim
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
@@ -324,7 +323,10 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 [^10]: LS 211.1.
 [^11]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^12]: SR 272.
-[^13]: LS 131.1.
-[^14]: Vom Bund genehmigt am 18. Januar 2008.
-[^15]: Text siehe OS 63, 553.
-[^16]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507) und 27. Mai 2009 (ABl 2009, 789).
+[^13]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^14]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+[^15]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^16]: LS 131.1.
+[^17]: Vom Bund genehmigt am 18. Januar 2008.
+[^18]: Text siehe OS 63, 553.
+[^19]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
