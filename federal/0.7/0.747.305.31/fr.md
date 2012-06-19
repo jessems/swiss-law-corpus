@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convention du 9 avril 1965 visant à faciliter le trafic maritime international (avec annexe)"
 lang: "fr"
-version: "2008-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20080528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20080528-fr-pdf-a.pdf"
+version: "2012-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20120620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20120620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 19681
 Entrée en vigueur le 5 mars 1967
 Entrée en vigueur pour la Suisse le 22 juin 1968
 
-(Etat le 28 mai 2008)
+(Etat le 20
+
+juin 2012)
 
 Les Gouvernements contractants,
 désireux de faciliter le trafic maritime en simplifiant et en réduisant au minimum les
@@ -295,8 +297,7 @@ La date à laquelle la Convention entrera en vigueur conformément à l’art. X
 
 d.
 
-Les notifications reçues conformément aux art. XII et XIII ainsi que leur
-date;
+Les notifications reçues conformément aux art. XII et XIII ainsi que leur date;
 
 e.
 
@@ -308,9 +309,8 @@ qui en communiquera des copies certifiées conformes aux Gouvernements signatair
 que la Convention entrera en vigueur, le Secrétaire général la fera enregistrer
 conformément aux dispositions de l’Art. 102 de la Charte des Nations Unies4.
 Art. XVI
-La présente Convention et son Annexe sont rédigées en langues anglaise et française, les deux textes faisant également foi. Il en est établi des traductions officielles
-en langues russe et espagnole, lesquelles sont déposées avec les textes originaux
-signés.
+La présente Convention et son Annexe sont rédigées en langues anglaise et française, les deux textes faisant également foi. Il en est établi des traductions officielles en
+langues russe et espagnole, lesquelles sont déposées avec les textes originaux signés.
 En foi de quoi, les soussignés dûment autorisés à cet effet par leurs gouvernements
 ont signé la présente Convention.
 Fait à Londres, le 9 avril 1965.
@@ -898,8 +898,8 @@ fournis, étant entendu qu’une traduction écrite ou orale dans une des langue
 de façon lisible et compréhensible, y compris les documents manuscrits, à l’encre ou
 au crayon indélébile, ou établis au moyen des techniques de traitement automatique
 de l’information.
-2.15.1 Norme. Si la signature est requise, les pouvoirs publics l’acceptent manuscrite, imprimée en fac-similé, appliquée par perforation ou par tampon, sous forme
-de symbole ou portée par tout autre moyen mécanique ou électronique, si le procédé
+2.15.1 Norme. Si la signature est requise, les pouvoirs publics l’acceptent manuscrite, imprimée en fac-similé, appliquée par perforation ou par tampon, sous forme de
+symbole ou portée par tout autre moyen mécanique ou électronique, si le procédé
 n’est pas incompatible avec les lois nationales. L’authentification de renseignements
 soumis au moyen d’autres supports que le papier doit être jugée acceptable par le
 pouvoir public concerné.
@@ -1218,12 +1218,9 @@ premier sur les documents relatifs aux passagers et à l’équipage; lorsqu’i
 usage des noms du père et de la mère, le nom du père devrait être inscrit le premier.
 Lorsque pour les femmes mariées il est fait usage du nom du mari et du nom de la
 femme, le nom du mari devrait être inscrit le premier.
-3.14 Norme. Les pouvoirs publics doivent procéder, sans retard injustifié, au
-contrôle des passagers et de l’équipage en vue de leur admission sur le territoire de
-l’Etat, lorsque ce contrôle est exigé.
-3.15 Norme. Les pouvoirs publics n’infligent pas de sanctions aux armateurs lorsqu’ils jugent insuffisants les documents présentés par un passager aux fins de
-contrôle ou lorsqu’un passager ne peut être admis, pour ce motif, sur le territoire de
-l’Etat.
+3.14 Norme. Les pouvoirs publics doivent procéder, sans retard injustifié, au contrôle des passagers et de l’équipage en vue de leur admission sur le territoire de l’Etat,
+lorsque ce contrôle est exigé.
+3.15 Norme. Les pouvoirs publics n’infligent pas de sanctions aux armateurs lorsqu’ils jugent insuffisants les documents présentés par un passager aux fins de contrôle ou lorsqu’un passager ne peut être admis, pour ce motif, sur le territoire de l’Etat.
 3.15.1 Norme. Les pouvoirs publics doivent inviter les armateurs à prendre toutes
 dispositions utiles pour que les passagers soient en possession de tous documents
 exigés aux fins de contrôle par les Gouvernements contractants.
@@ -1262,9 +1259,8 @@ d’entrer sur son territoire.
 
 3.16.6 Norme. Les passagers en croisière ne doivent pas subir de retard inutile du
 fait de l’application de mesures de contrôle par les pouvoirs publics.
-3.16.7 Norme. D’une manière générale, les services publics responsables du
-contrôle de l’immigration ne doivent pas interroger les passagers en croisière, sauf
-pour des raisons de sûreté et aux fins de vérification d’identité et d’admissibilité.
+3.16.7 Norme. D’une manière générale, les services publics responsables du contrôle de l’immigration ne doivent pas interroger les passagers en croisière, sauf pour
+des raisons de sûreté et aux fins de vérification d’identité et d’admissibilité.
 3.16.8 Norme. Lorsqu’un navire en croisière touche successivement plusieurs ports
 d’un même pays, les passagers ne doivent en général être soumis à des formalités
 par les pouvoirs publics qu’aux premier et dernier ports.
@@ -1353,8 +1349,8 @@ limiter à ceux qui sont énoncés à la norme 3.10.
 Chapitre 4
 Hygiène, services médicaux et quarantaine, services vétérinaires
 et phytosanitaires
-4.1 Norme. Les pouvoirs publics d’un Etat qui n’est pas partie au Règlement sanitaire international doivent s’efforcer d’appliquer les dispositions de ce Règlement
-aux transports maritimes internationaux.
+4.1 Norme. Les pouvoirs publics d’un Etat qui n’est pas partie au Règlement sanitaire international doivent s’efforcer d’appliquer les dispositions de ce Règlement aux
+transports maritimes internationaux.
 4.2 Pratique recommandée. Les Gouvernements contractants ayant des intérêts
 communs en raison de leurs conditions sanitaires, géographiques, sociales et économiques devraient conclure des arrangements spéciaux, au titre de l’art. 98 du Règlement sanitaire international, dans le cas où de tels arrangements facilitent l’application de ce Règlement.
 
@@ -1387,8 +1383,8 @@ Règlement sanitaire international. Les pouvoirs publics doivent prendre toutes 
 mesures souhaitables pour que les personnes qui procèdent à des vaccinations utilisent les certificats internationaux de vaccination ou de revaccination, pour en assurer
 l’uniformisation de l’emploi.
 4.6 Pratique recommandée. Les pouvoirs publics devraient fournir les installations
-et les services nécessaires à la vaccination ou la revaccination, ainsi qu’à la délivrance des certificats internationaux correspondants, dans le plus grand nombre
-possible de ports.
+et les services nécessaires à la vaccination ou la revaccination, ainsi qu’à la délivrance des certificats internationaux correspondants, dans le plus grand nombre possible
+de ports.
 4.7 Norme. Les pouvoirs publics s’assurent que les mesures sanitaires et les formalités de santé sont entreprises sur le champ, terminées sans retard et appliquées sans
 discrimination.
 4.8 Pratique recommandée. Les pouvoirs publics devraient entretenir, dans le plus
@@ -1545,7 +1541,7 @@ maritime ou d’un organisme de coordination national analogue, les Gouvernement
 
 Trafic maritime international
 
-Champ d'application le 28 mai 20086
+Champ d’application le 20 juin 20126
 Etats parties
 
 Ratification
@@ -1564,6 +1560,7 @@ Allemagne*
 Argentine
 Australie
 Autriche
+Azerbaïdjan
 Bahamas
 Bangladesh
 Barbade
@@ -1589,11 +1586,9 @@ Cuba*
 Danemark
 Dominique
 Egypte*
+El Salvador
 Equateur
 Espagne
-Estonie
-Etats-Unis
-Guam
 
 19 décembre
 28 novembre
@@ -1601,6 +1596,7 @@ Guam
 29 janvier
 28 avril
 20 juin
+12 juin
 22 juillet
 21 septembre
 30 septembre
@@ -1626,11 +1622,9 @@ Guam
 9 janvier
 31 août
 19 février
+21 décembre
 17 mai
 24 août
-22 mars
-17 mars
-9 septembre
 
 17 février
 27 janvier
@@ -1638,6 +1632,7 @@ Guam
 29 mars
 27 juin
 19 août
+11 août
 20 septembre
 20 novembre
 29 novembre
@@ -1663,11 +1658,9 @@ Guam
 9 mars
 30 octobre
 20 avril
+19 février
 16 juillet
 23 octobre
-21 mai
-16 mai
-9 septembre
 
 6
 
@@ -1677,6 +1670,7 @@ Guam
 1980
 1986 A
 1975 A
+2006
 1976 A
 2000 A
 1982 A
@@ -1702,11 +1696,9 @@ Guam
 1968
 2001 A
 1987
+2006 A
 1988
 1973
-2002 A
-1967
-1975 A
 
 2006
 1984
@@ -1714,6 +1706,7 @@ Guam
 1980
 1986
 1975
+2006
 1976
 2000
 1982
@@ -1739,14 +1732,14 @@ Guam
 1968
 2001
 1987
+2007
 1988
 1973
-2002
-1967
-1975
 
+RO 1973 254, 1976 1330, 1978 1572, 1981 1133, 1983 159, 1985 243, 1987 482 1146,
+1989 159, 1990 1697, 1993 1907, 2005 1297, 2008 3975 et 2012 3815.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 31
 
@@ -1764,6 +1757,14 @@ Signature sans
 réserve de ratification
 (Si)
 
+Estonie
+22 mars
+2002 A
+Etats-Unis
+17 mars
+1967
+Guam
+9 septembre 1975 A
 Iles Midway, Wake, Johnston
 18 mars
 1976 A
@@ -1774,8 +1775,6 @@ Samoa américaines
 Tous les territoires et possessions
 des Etats-Unis, y compris Porto
 Rico
-9 septembre 1975 A
-Zone du canal du Panama
 9 septembre 1975 A
 Fidji
 29 novembre 1972 A
@@ -1802,6 +1801,9 @@ Guinée
 1981 A
 Guyana
 10 décembre 1997 A
+Honduras
+26 janvier
+2006 A
 Hongrie*
 15 décembre 1976
 Iles Marshall
@@ -1832,6 +1834,8 @@ Japon
 Jordanie
 27 mars
 1997 A
+Kenya
+10 novembre 2006 A
 Lettonie
 20 janvier
 1998 A
@@ -1858,27 +1862,24 @@ Mali
 2004 A
 Malte*
 24 septembre 2002 A
-Maurice
-18 juin
-1990 A
-Mexique
-31 mai
-1983 A
-Monaco
-9 avril
-1965 Si
-Nicaragua
-4 juillet
-2007
 32
 
 Entrée en vigueur
 
-18 mars
-1976
-9 septembre 1975
-9 septembre 1975
+21 mai
+16 mai
 9 septembre
+18 mars
+9 septembre
+9 septembre
+
+2002
+1967
+1975
+1976
+1975
+1975
+
 9 septembre
 28 janvier
 19 mai
@@ -1890,6 +1891,7 @@ Entrée en vigueur
 7 août
 20 mars
 8 février
+25 mars
 13 février
 28 janvier
 24 juillet
@@ -1902,6 +1904,7 @@ Entrée en vigueur
 24 novembre
 1er novembre
 26 mai
+9 janvier
 21 mars
 15 septembre
 15 avril
@@ -1911,12 +1914,7 @@ Entrée en vigueur
 6 septembre
 11 décembre
 23 novembre
-17 août
-30 juillet
-5 mars
-2 septembre
 
-1975
 1975
 1973
 1967
@@ -1928,6 +1926,7 @@ Entrée en vigueur
 1972
 1981
 1998
+2006
 1977
 1995
 1976
@@ -1940,6 +1939,7 @@ Entrée en vigueur
 1972
 2005
 1997
+2007
 1998
 2001
 1978
@@ -1949,10 +1949,6 @@ Entrée en vigueur
 1970
 2004
 2002
-1990
-1983
-1967
-2007
 
 0.747.305.31
 
@@ -1970,12 +1966,22 @@ réserve de ratification
 
 Entrée en vigueur
 
+Maurice
+Mexique
+Monaco
+Monténégro
+Nicaragua
 Nigéria
 Norvège
 Nouvelle-Zélande
+Palaos
+Panama
 Pays-Bas*
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
 Portugal
@@ -1999,20 +2005,68 @@ Suède
 Suisse
 Suriname
 Syrie*
+Tanzanie
 Thaïlande
 Tonga
-Trinité-et-Tobago
-Tunisie
-Ukraine
-Uruguay*
-Vanuatu
 
+18 juin
+31 mai
+9 avril
+3 juin
+4 juillet
 24 janvier
 8 septembre
 27 juillet
-21 septembre
+29 septembre
+1er septembre
 21 septembre
 24 décembre
+21 septembre
+
+1990 A
+1983 A
+1965 Si
+2006 S
+2007
+1967 A
+1966
+1973 A
+2011 A
+2008 A
+1967
+1985
+1967
+
+17 août
+30 juillet
+5 mars
+3 juin
+2 septembre
+5 mars
+5 mars
+25 septembre
+28 novembre
+13 octobre
+20 novembre
+1er janvier
+20 novembre
+
+1990
+1983
+1967
+2006
+2007
+1967
+1967
+1973
+2011
+2008
+1967
+1986
+1967
+
+21 septembre
+21 septembre
 16 juillet
 25 juillet
 6 août
@@ -2036,57 +2090,12 @@ Vanuatu
 23 avril
 29 novembre
 6 février
+23 juillet
 28 novembre
 18 septembre
-16 mars
-27 janvier
-25 octobre
-2 décembre
-13 janvier
 
-5 mars
-5 mars
-25 septembre
-20 novembre
-20 novembre
-1er janvier
-14 septembre
-23 septembre
-6 octobre
-5 mars
-1er janvier
-24 juin
-5 mars
-5 mars
-19 juillet
-6 décembre
-17 juillet
-16 décembre
-27 avril
-11 février
-9 mai
-2 juin
-1er janvier
-25 juin
-5 mai
-26 septembre
-22 juin
-25 novembre
-7 avril
-27 janvier
-17 novembre
-15 mai
-28 mars
-24 décembre
-31 janvier
-14 mars
-
-1967 A
-1966
-1973 A
 1967
 1967
-1985
 1982 A
 1969
 1990 A
@@ -2110,20 +2119,41 @@ Vanuatu
 1968
 1975 S
 1975 A
+2008 A
 1991 A
 2003 A
-1967
-1969 A
-1993
-1992 A
-1989 A
+
+20 novembre
+20 novembre
+14 septembre
+23 septembre
+6 octobre
+5 mars
+1er janvier
+24 juin
+5 mars
+5 mars
+19 juillet
+6 décembre
+17 juillet
+16 décembre
+27 avril
+11 février
+9 mai
+2 juin
+1er janvier
+25 juin
+5 mai
+26 septembre
+22 juin
+25 novembre
+7 avril
+21 septembre
+27 janvier
+17 novembre
 
 1967
 1967
-1973
-1967
-1967
-1986
 1982
 1969
 1990
@@ -2147,14 +2177,9 @@ Vanuatu
 1968
 1975
 1975
+2008
 1992
 2003
-1967
-1969
-1993
-1993
-1989
-
 33
 
 0.747.305.31
@@ -2171,13 +2196,37 @@ Signature sans
 réserve de ratification
 (Si)
 
+Entrée en vigueur
+
+Trinité-et-Tobago
+Tunisie
+Ukraine
+Uruguay*
+Vanuatu
 Venezuela
+Vietnam
 Yémen
 Zambie
 
+16 mars
+27 janvier
+25 octobre
+2 décembre
+13 janvier
 10 mai
+23 janvier
 6 mars
 14 décembre
+
+15 mai
+28 mars
+24 décembre
+31 janvier
+14 mars
+9 juillet
+24 mars
+5 mai
+5 mars
 
 *
 **
@@ -2186,28 +2235,32 @@ a
 
 34
 
-Entrée en vigueur
-
+1967
+1969 A
+1993
+1992 A
+1989 A
 2002 A
+2006 A
 1979 A
 1965 A
 
-9 juillet
-5 mai
-5 mars
-
+1967
+1969
+1993
+1993
+1989
 2002
+2006
 1979
 1967
 
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être consultés à l’adresse du site Internet l’Organisation maritime internationale
-(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 et
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+pourront être obtenus à l’adresse du site Internet l’Organisation maritime internationale
+(OMI): www.imo.org/OurWork/Facilitation ou à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Du 5 mars 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
