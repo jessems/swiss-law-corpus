@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123469/de"
+version: "2012-06-20"
+source: "https://www.lexfind.ch/tolv/123480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der
 Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeinderäte. Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 1. 11 - 71
+1. 1. 16 - 91
 
 1
 
@@ -84,8 +84,8 @@ Wahlorgan
 
 § 7.12 1 Die Wahl oder Ernennung der Betreibungsbeamtin oder
 des Betreibungsbeamten richtet sich nach dem Gesetz über die politischen Rechte4.
-2 Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt
-sich das Wahlorgan wie folgt:
+2 Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich
+das Wahlorgan wie folgt:
 a. Sehen alle Gemeinden die Wahl oder Ernennung durch den
 Gemeinderat vor, ist der Gemeinderat der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der
 Betreibungsbeamte gewählt oder ernannt wird.
@@ -137,7 +137,7 @@ beamten angemessen vertreten sind.
 2 Die Prüfungskommission entscheidet über die Zulassung zur
 Fähigkeitsprüfung und nimmt die Prüfung ab.
 
-1. 1. 11 - 71
+1. 1. 16 - 91
 
 3
 
@@ -231,7 +231,7 @@ c.14 die Organisation und Geschäftsführung der Betreibungsämter.
 § 25.14 Das Einführungsgesetz zum Bundesgesetz über Schuld- Aufhebung bisherigen Rechts
 betreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
 
-1. 1. 11 - 71
+1. 1. 16 - 91
 
 5
 
@@ -262,8 +262,7 @@ Genehmigung
 und Inkrafttreten
 
 § 28.14 Dieses Gesetz tritt nach seiner Genehmigung durch den
-Bund9 auf den vom Regierungsrat zu bestimmenden Zeitpunkt in
-Kraft.
+Bund9 auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
 
 1
 
@@ -281,9 +280,6 @@ ABl 2006, 1201.
 12 Inkrafttreten: 1. Januar 2009.
 13 Inkrafttreten: 1. Januar 2010.
 14 Inkrafttreten: 1. Juli 2010.
-15 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
-und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489).
-In Kraft seit 1. Januar 2011.
 2
 
 6
@@ -291,6 +287,23 @@ In Kraft seit 1. Januar 2011.
 EG SchKG
 
 281
+
+15
+
+Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
+16 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+17 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+18 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
+Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+1. 1. 16 - 91
+
+7
+
+281
+
+EG SchKG
 
 Anhang
 
@@ -314,37 +327,34 @@ Bezirk Horgen
 – Kilchberg, Rüschlikon, Thalwil
 Bezirk Meilen
 – Erlenbach, Herrliberg, Meilen
-– Hombrechtikon, Stäfa
+– Hombrechtikon, Männedorf, Oetwil a. S., Stäfa, Uetikon a. S.
 – Küsnacht, Zollikon, Zumikon
-– Männedorf, Oetwil a. S., Uetikon a. S.
 Bezirk Hinwil
 – Bäretswil, Seegräben, Wetzikon
 – Bubikon, Dürnten, Rüti
 – Fischenthal, Wald
 – Gossau, Grüningen, Hinwil
 
-1. 1. 11 - 71
-
-7
-
-281
+8
 
 EG SchKG
+
+281
 
 Bezirk Uster
 – Dübendorf, Wangen-Brüttisellen
 – Egg, Greifensee, Mönchaltorf, Uster
 – Fällanden, Maur, Schwerzenbach
 – Volketswil
-Bezirk Pfäffikon
+Bezirk Pfäffikon17, 18
 – Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
-– Illnau-Effretikon, Kyburg, Lindau
-– Bauma, Sternenberg, Wila, Wildberg
-Bezirk Winterthur
+– Illnau-Effretikon, Lindau
+– Bauma, Wila, Wildberg
+Bezirk Winterthur16
 – Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen,
 Seuzach
-– Altikon, Bertschikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch,
-Hofstetten, Rickenbach, Schlatt, Wiesendangen
+– Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten,
+Rickenbach, Schlatt, Wiesendangen
 – Stadtkreis Oberwinterthur
 – Stadtkreise Wülflingen und Veltheim
 – Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie
@@ -363,11 +373,13 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-8
+1. 1. 16 - 91
 
-EG SchKG
+9
 
 281
+
+EG SchKG
 
 Bezirk Dielsdorf
 – Bachs, Dielsdorf, Neerach, Niederweningen, Oberweningen,
@@ -386,10 +398,8 @@ Bezirk Dietikon
 
 1
 
+10
+
 Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008
-(ABl 2009, 35), 25. März 2009 (ABl 2009, 507) und 27. Mai 2009 (ABl 2009,
-789).
-
-1. 1. 11 - 71
-
-9
+(ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789)
+und vom 20. Juni 2012 (ABl 2012, 1300).
