@@ -1,137 +1,321 @@
 ---
 jurisdiction: "TI"
 number: "702.110"
-title: "Regolamento d’ applicazione della legge sul raggruppamento e la permuta dei terreni"
+title: "Regolamento della legge sul raggruppamento e la permuta dei terreni"
 lang: "it"
-version: "1991-06-01"
-source: "https://www.lexfind.ch/tolv/100747/it"
+version: "2012-06-22"
+source: "https://www.lexfind.ch/tolv/100757/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19644"
 format: "pdf"
 ---
 
-7.3.2.1.1: R d’ applicazione della L sul raggruppamento e la permuta dei terreni - 9 aprile 1991
 7.3.2.1.1
 Regolamento
-d’ applicazione della legge sul raggruppamento
-e la permuta dei terreni
-(del 9 aprile 1991)
+della legge sul raggruppamento e la permuta dei terreni
+(del 20 giugno 2012)
 IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-vista la legge sul raggruppamento e la permuta dei terreni del 23 novembre 1970 relativa modiﬁcazione del
-21 febbraio 1989,
-d e c r e t a :
+DELLA REPUBBLICA E CANTONE TICINO
+vista la legge sul raggruppamento e la permuta dei terreni del 23 novembre 1970
+decreta:
 Autorità competente
 Art. 1
-Competente per l’ applicazione della legge sul raggruppamento e la permuta dei terreni (LRPT) è
-il Dipartimento dell’ economia pubblica (in seguito abbreviato Dipartimento).
-Domanda promovimento RT (Art. 2a)
+Competente per l’applicazione della legge sul raggruppamento e la permuta dei terreni
+è l’Ufficio per l’approvvigionamento idrico e la sistemazione fondiaria (in seguito UAS) del
+Dipartimento delle finanze e dell’economia (in seguito Dipartimento), in quanto determinate
+competenze non siano espressamente riservate ad altri organi.
+Domanda di promovimento di un raggruppamento
+terreni o di una ricomposizione particellare
+(art. 2a legge)
 Art. 2
-La domanda di promovimento di un RT dev’ essere accompagnata:
-dall’ elenco proprietari con l’ indicazione delle relative interessenze
-dall’ elenco degli invii per raccomandata dei documenti per la votazione sul principio dell’ esecuzione
-del raggruppamento terreni (RT)
-da un riassunto dell’ esito della votazione
-dalle schede di voto originali.
-Modificazione stato fisico dei fondi (Art. 6)
+La domanda di promovimento di un raggruppamento terreni a carattere generale (RT) o
+di una ricomposizione particellare (RP) è accompagnata:
+–
+dall’elenco dei proprietari con l’indicazione delle relative interessenze;
+–
+dall’elenco degli invii dei documenti per la richiesta di adesione sul principio dell’esecuzione
+del RT o della RP;
+–
+da un riassunto dell’esito della consultazione;
+–
+dai formulari delle risposte in originale.
+Decisione
+(art. 2b legge)
 Art. 3
-La richiesta d’ autorizzazione per il taglio di alberi e di boschi deve essere accompagnata dalla
-concessione rilasciata dall’ ingegnere forestale di circondario.
-Pubblicazione progetto di massima (Art. 11)
-Art.
-4
-L’ avviso di pubblicazione del progetto di massima è intimato agli interessati per lettera
-raccomandata. A tale scopo i promotori del RT sono tenuti a fornire al Dipartimento gli elenchi degli
-interessati con i relativi recapiti.
-Progetto particolareggiato (Art. 16)
+L’esecuzione del RT è deciso:
+a) dall’UAS nei casi di cui all’art. 2b cpv. 1 lett. a) e b) della legge;
+b) dal Consiglio di Stato in tutti gli altri casi.
+Comprensorio
+(art. 2e legge)
+1Il comprensorio del RT o della RP si estende di regola a una zona delimitata da confini
+Art. 4
+naturali, inclusi i nuclei abitati, rappresentante un’unità economica e comprendente in parte o
+interamente il territorio di uno o più Comuni.
+2I fabbricati non agricoli con le costruzioni ed i terreni accessori sono soggetti unicamente alle
+operazioni di sistemazione dei confini; essi possono essere soggetti a permute parziali o a
+espropriazioni per l’esecuzione di opere consortili.
+3I fabbricati agricoli e le stalle sono inclusi nel comprensorio e soggetti alle operazioni previste
+dalla legge per il RT.
+Mutazioni di Proprietà
+(art. 5 legge)
+1La decisione del Dipartimento sul termine di cui all’art. 5 della legge è comunicata
 Art. 5
-Il progetto particolareggiato è allestito in base alle norme emanate dalla Sezione delle boniﬁche
-fondiarie e del catasto (SBC).
-Atti NR (Art. 18)
-1Il geometra assuntore del RT, con gli atti del nuovo riparto dei fondi (NR), consegna l’ elenco
+dall’UAS a tutti i proprietari almeno un mese prima dell’inizio della decorrenza di tale termine e
+iscritta come menzione a registro fondiario.
+2Il geometra esecutore del progetto di RT o RP dà comunicazione agli interessati delle mutazioni
+che non possono essere prese in considerazione agli effetti del nuovo riparto dei fondi.
+Modificazione dello stato fisico dei fondi
+(art. 6 legge)
+1La richiesta d’autorizzazione per il taglio di alberi e di boschi è accompagnata dalla
 Art. 6
-delle servitù degli oneri fondiari e di ogni altro diritto reale limitato, soppressi o mantenuti, come pure delle
-servitù di nuova costituzione.
-2Tale elenco è verificato dall’ ispettore del registro fondiario.
-Risarcimento per espropriazioni (Art. 19)
+concessione rilasciata dall’ingegnere forestale di circondario.
+2L’inflazione di multe per infrazioni alle disposizioni dell’art. 6 della legge è di competenza
+dell’UAS fino a fr. 5’000.- e della Divisione dell’economia oltre fr. 5’000.-.
+
+1
+
+Pubblicazione del progetto di massima
+(art. 12 legge)
 Art. 7
-Il versamento dei risarcimenti ai proprietari espropriati a’ sensi dell’ art . 19 cpv. 2 della LRPT
-avviene nella misura del 90% con l’ immissione in possesso provvisoria dei nuovi fondi. Il saldo avverrà con
-la regolazione dei conguagli definitivi.
-(Desiderata) - Notifica diritti reali (Art. 20)
-1Per l’ audizione dei desiderata relativi al NR, il geometra invia a tutti gli interessati un estratto
+L’avviso di pubblicazione del progetto di massima è inviato agli interessati. A tale scopo
+i promotori del RT sono tenuti a fornire all’UAS gli elenchi degli interessati con i relativi recapiti.
+Progetto particolareggiato:
+a) allestimento
+(art. 16 legge)
 Art. 8
-delle proprietà possedute prima del RT come pure i formulari per la notiﬁca dei diritti reali preesistenti al
-1912.
-2L’ ispettorato del registro fondiario invia al geometra un estratto dei diritti e delle servitù iscritte nel registro
-fondiario provvisorio.
-Sussidi RT a carattere generale (Art. 24)
+Il progetto particolareggiato è allestito in base alle norme emanate dall’UAS.
+b) opere costruttive
+(art. 16 legge)
 Art. 9
-Il sussidio cantonale per i raggruppamenti terreni a carattere generale è graduato come segue:
-zone di montagna (secondo il catasto della produzione animale)
-- Comuni finanziariamente forti (zona inferiore e superiore): 35%
-- Comuni finanziariamente medi o deboli (zona inferiore e superiore): 40%
-
--
-
-zone del piano
-- Comuni finanziariamente forti (zona inferiore e superiore): 30%
-- Comuni finanziariamente medi (zona inferiore e superiore): 35%
-- Comuni finanziariamente deboli (zona inferiore e superiore): 40%.
-
-Consegna nuovi fondi (Art. 35)
-1Il geometra sottopone alla SBC il programma per la consegna dei nuovi fondi. Egli invia ai
+Il progetto delle opere costruttive contiene:
+a) il piano del comprensorio consortile;
+b) il progetto delle opere consortili e quello degli eventuali ampliamenti richiesti da enti pubblici
+giusta l’art. 22 della legge;
+c) il preventivo di spesa;
+d) un piano provvisorio di finanziamento;
+e) la relazione tecnica;
+f) l’elenco delle indennità offerte per le colture, i fabbricati e gli eventuali diritti espropriati, come
+pure per i pregiudizi arrecati ai fondi dalle opere costruttive.
+c) nuovo riparto
+(art. 19 legge)
+1Il progetto di nuovo riparto contiene:
 Art. 10
-proprietari per lettera raccomandata l’ avviso di convocazione, unitamente a un estratto planimetrico delle
-relative particelle con l’ indicazione dei segni di confine posati sul terreno.
-2Ogni proprietario è tenuto a presenziare, o a farsi rappresentare, alla consegna dei fondi. In tale sede
-verrà stilato un verbale attestante l’ esistenza sul terreno dei segni di conﬁne. La consegna verrà ritenuta
-validamente avvenuta anche nel caso di assenza ingiustificata del proprietario.
-Approvazione definitiva NR (Art. 38)
+a) il piano particellare prima dell’RT o della RP con i registri annessi;
+b) le stime dei terreni, dei fabbricati, delle cinte, delle piante e dei boschi, dei diritti reali limitati e
+dei diritti per sé stanti e permanenti;
+c) i piani del nuovo riparto ed i registri annessi;
+d) il calcolo della percentuale di cessione per le opere consortili e quello dell’eventuale
+espropriazione collettiva.
+2Il geometra assuntore del RT, con gli atti del nuovo riparto dei fondi, consegna l’elenco delle
+servitù degli oneri fondiari e di ogni altro diritto reale limitato, soppressi o mantenuti, come pure
+delle servitù di nuova costituzione.
+3Tale elenco è verificato dall’Ufficio del registro fondiario federale.
+Risarcimento per espropriazioni
+(art. 19 legge)
 Art. 11
-L’ approvazione deﬁnitiva del nuovo riparto dei fondi avviene previa veriﬁca della terminazione
-da parte della SBC.
-Acconti di contributo (Art. 43)
+I proprietari espropriati completamente ai sensi dell’art. 19 cpv. 2 e quelli che hanno
+ceduto volontariamente e completamente le loro interessenze, possono richiedere il versamento di
+quanto loro dovuto nella misura del 90% con l’immissione in possesso provvisoria dei nuovi fondi.
+Il saldo avviene in sede di conguaglio definitivo.
+Notifica di diritti reali
+(art. 20 legge)
+1Onde rendere possibile l’avanzamento di richieste relative al nuovo riparto, il geometra
 Art. 12
-Nel caso di alienazione parziale o totale di fondi, il Consorzio RT provvede al riporto degli acconti
-di contributo versati dal venditore sul conto del compratore al quale comunica la sua situazione contabile
-nei confronti del Consorzio.
-Sussidi di ricomposizione particellari (Art. 52)
+invia a tutti gli interessati un estratto delle proprietà possedute prima del RT come pure i formulari
+per la notifica dei diritti reali preesistenti al 1912.
+2Il geometra richiede all’Ufficio del registro fondiario federale un estratto dei diritti e delle servitù
+iscritte nel registro fondiario provvisorio.
+Espropriazione per opere di pubblica utilità
+(art. 22 legge)
 Art. 13
-Il sussidio cantonale per le opere di ricomposizione particellare è graduato come segue:
-Nei comuni finanziariamente forti (zona inf. e sup.): 30%.
-Nei comuni finanziariamente medi (zona inf. e sup.): 35%.
-Nei comuni finanziariamente deboli (zona inf. e sup.): 40%.
-Sussidi RT volontari (Art. 55)
+Il Dipartimento è l’autorità competente nell’ambito dell’assegnazione di terreno per
+l’esecuzione di opere di pubblica utilità.
+Sussidi RT a carattere generale
+(art. 24 legge)
 Art. 14
-Per il raggruppamento volontario in zone edificabili il sussidio è graduato come segue:
-Nei comuni finanziariamente forti (zona inf. e sup.): 40%.
-Nei comuni finanziariamente medi (zona inf. e sup.): 50%.
-Nei comuni finanziariamente deboli (zona inf. e sup.): 60%.
-Elenco interessati (Art. 13 e 57)
-1L’ ente promotore allestisce l’ elenco degli interessati il quale, previo accertamento da parte del
-Art. 15
-Consiglio di Stato, è pubblicato sul Foglio ufficiale con l’ ordine di costituzione del Consorzio.
-2Il Consorzio aggiorna costantemente tale elenco sulla base delle comunicazioni dell’ uﬃcio dei registri e lo
-mette a disposizione, completo dei relativi recapiti, della SBC per le pubblicazioni previste dalle varie
-procedure.
-Frazionamento terreni (Art. 75)
-1Tutti i piani di mutazione riguardanti il frazionamento dei fondi vanno inoltrati al Municipio. Esso
-Art. 16
-trasmette alla SBC i piani che riguardano i casi contemplati dai capoversi 3, 4 e 5 dell’ art. 75 nonchè quelli
-che interessano particelle di bosco o parzialmente boscate.
-2Nel caso di frazionamenti di fondi soggetti alla legge sulla protezione della riva dei laghi del 20.11.1961 il
-Dipartimento dell’ economia pubblica emanerà la sua decisione sentito il preavviso del Dipartimento dell’
-ambiente e delle pubbliche costruzioni. Nella decisione, il Dipartimento, se del caso, indicherà il calcolo per
-il trasporto degli indici, come pure il dispositivo per la menzione a RF.
-Trapasso opere consortili (Art. 81)
-Art. 17
-Il Consorzio, con la richiesta per il trapasso a un altro ente pubblico delle opere consortili deve
-presentare al Dipartimento l’ estratto censuario dei fondi in oggetto come pure gli estratti del verbale dell’
-assemblea consortile e del legislativo dell’ ente subentrante riguardante la cessione - assunzione di dette
-opere.
-Entrata in vigore
-1Il presente regolamento viene pubblicato nel Bollettino delle leggi e degli atti esecutivi.
-Art. 18
-2Esso entra in vigore il 1° giugno 1991.
+La percentuale di sussidio cantonale per i raggruppamenti terreni a carattere generale
+è la seguente:
+–
+zone di montagna:
+- nei Comuni finanziariamente forti: 35%;
 
-Pubblicato nel BU 91, 197.
+2
+
+–
+
+- nei Comuni finanziariamente medi o deboli: 40%
+zone del piano:
+- nei Comuni finanziariamente forti: 30%;
+- nei Comuni finanziariamente medi: 35%;
+- nei Comuni finanziariamente deboli: 40%.
+
+Pubblicazione del progetto delle opere costruttive
+(art. 25 legge)
+1L’UAS, mediante avviso nel Foglio ufficiale, ordina la pubblicazione del progetto delle
+Art. 15
+opere costruttive presso la cancelleria dei Comuni interessati, per un periodo di trenta giorni.
+2Gli interessati sono personalmente informati della pubblicazione.
+Pubblicazione del progetto di nuovo riparto dei fondi
+(art. 31 legge)
+1L’UAS, mediante avviso nel Foglio ufficiale, ordina la pubblicazione del progetto di
+Art. 16
+nuovo riparto dei fondi presso la cancelleria dei Comuni interessati, per un periodo di trenta giorni.
+2Agli interessati sono inviati gli atti relativi alle loro proprietà prima e dopo il RT o la RP.
+Ricorsi contro il nuovo riparto dei fondi
+(art. 32 legge)
+Art. 17
+I ricorsi contro il contenuto del nuovo riparto dei fondi di cui all’art. 9 del presente
+regolamento sono presentati in doppio esemplare.
+Decisione dei ricorsi in prima istanza
+(art. 34 legge)
+1La Commissione, prima di decidere, sente i ricorrenti e le controparti interessate, le cui
+Art. 18
+assegnazioni potrebbero subire delle variazioni rispetto alle risultanze dei piani e ai registri
+esposti.
+2Entro il termine fissato nella risoluzione di nomina, la Commissione trasmette le proprie decisioni
+all’UAS, il quale provvede alla loro notificazione.
+3Le decisioni sono intimate a tutti gli interessati se una situazione ha subìto modificazioni.
+Consegna dei nuovi fondi
+(art. 35 legge)
+1Il geometra sottopone all’UAS il programma per la consegna dei nuovi fondi e invia ai
+Art. 19
+proprietari l’avviso di convocazione, unitamente a un estratto planimetrico delle relative particelle
+con l’indicazione dei segni di confine posati sul terreno.
+2Ogni proprietario è tenuto a presenziare, o a farsi rappresentare, alla consegna dei fondi. In tale
+sede è stilato un verbale attestante l’esistenza sul terreno dei segni di confine. La consegna è
+ritenuta validamente avvenuta anche nel caso di assenza ingiustificata del proprietario.
+3La verifica della terminazione avviene da parte dell’UAS.
+Piano definitivo di finanziamento:
+allestimento e pubblicazione
+(art. 39 legge)
+Art. 20
+L’UAS, approvato il piano, ne ordina la pubblicazione presso la cancelleria dei Comuni
+interessati per un periodo di trenta giorni, dandone avviso nel Foglio ufficiale e ad ogni interessato.
+Acconti di contributo
+(art. 43 legge)
+Art. 21
+Nel caso di alienazione parziale o totale di fondi, il Consorzio RT provvede al riporto
+degli acconti di contributo versati dal venditore sul conto del compratore al quale comunica la sua
+situazione contabile nei confronti del Consorzio.
+Incasso dei conguagli
+(art. 46 legge)
+Art. 22
+L’incasso dei conguagli definitivi avviene entro tre mesi dall’approvazione definitiva del
+nuovo riparto dei fondi.
+Sussidi per le opere di ricomposizione particellare
+(art. 52 legge)
+Art. 23
+La percentuale di sussidio cantonale per le opere di RP è la seguente:
+
+3
+
+–
+–
+–
+
+nei Comuni finanziariamente forti: 30%;
+nei Comuni finanziariamente medi: 35%;
+nei Comuni finanziariamente deboli: 40%.
+
+Elenco degli interessati
+(art. 13 e 57 legge)
+1L’ente promotore allestisce l’elenco degli interessati, il quale, previo accertamento da
+Art. 24
+parte dell’UAS, è pubblicato nel Foglio ufficiale unitamente all’ordine di costituzione del Consorzio.
+2Il Consorzio aggiorna costantemente tale elenco sulla base delle comunicazioni dell’Ufficio dei
+registri e lo mette a disposizione, completo dei relativi recapiti, dell’UAS per le pubblicazioni
+previste dalle varie procedure.
+Assemblea costitutiva
+(art. 56 legge)
+1All’Assemblea costitutiva sono convocati gli interessati di cui all’ art. 57 della legge.
+Art. 25
+2La convocazione è fatta dall’UAS mediante avviso personale e pubblicazione nel Foglio ufficiale.
+3L’assemblea è presieduta dal delegato dell’UAS. Udita la relazione dei promotori, essa provvede:
+a) all’approvazione del regolamento;
+b) all’elezione degli organi del Consorzio.
+L’assemblea costitutiva funziona e delibera secondo le norme degli art. 59 e ss. della legge.
+Convocazione
+(art. 63 legge)
+Art. 26
+L’assemblea è convocata dalla delegazione consortile mediante avviso personale e
+pubblicazione nel Foglio ufficiale almeno otto giorni prima dell’assemblea; l’avviso di convocazione
+indica le trattande e le proposte all’ordine del giorno.
+Nomina dei rappresentanti del Cantone
+nella delegazione consortile
+(art. 64 legge)
+Art. 27
+Il Dipartimento è l’autorità competente per la nomina dei rappresentanti del Cantone
+nella delegazione consortile.
+Divieto di frazionamento
+(art. 75 legge)
+Art. 28
+La Sezione dell’agricoltura è l’autorità competente per autorizzare il frazionamento fuori
+dalle zone edificabili.
+Assunzione delle opere consortili
+(art. 81 legge)
+1Entro tre mesi dall’approvazione definitiva del nuovo riparto dei fondi il Consorzio
+Art. 29
+inizia le trattative con altri enti pubblici per la cessione delle opere consortili già realizzate e
+pagate.
+2Il Consorzio, con la richiesta per il trapasso a un altro ente pubblico, presenta all’UAS l’estratto
+censuario dei fondi in oggetto come pure gli estratti dei verbali dell’assemblea consortile e
+dell’organo legislativo dell’ente subentrante riguardanti la cessione di dette opere.
+3Il Dipartimento è l’autorità competente per la cessione delle opere consortili.
+Permuta generale
+(art. 83a legge)
+Art. 30
+Il Consiglio di Stato decide l’esecuzione della permuta generale, mentre l’UAS fissa il
+relativo comprensorio e ratifica la nomina dei periti estimatori.
+Permuta
+a) domanda
+(art. 89 legge)
+1La domanda di permuta contiene:
+Art. 31
+a) la designazione dei proprietari;
+b) la descrizione e superficie dei fondi da permutare corredata della planimetria ufficiale;
+c) il valore attribuito ai fondi da permutare;
+d) una breve motivazione.
+2La domanda è presentata in tre copie, più una per ciascuno dei proprietari interessati.
+
+4
+
+b) citazione delle parti
+(art. 92 legge)
+1La citazione contiene l’avviso agli interessati:
+Art. 32
+a) che si procederà alla discussione e alla visita in luogo anche in loro assenza e che in questo
+caso si riterrà che le parti rinunciano ad ulteriori prove;
+b) che i mezzi di prova dovranno essere prodotti o indicati all’udienza.
+2Il perito tiene verbale delle operazioni.
+Nomina del perito distrettuale e del supplente
+(art. 105 legge)
+Art. 33
+Il Consiglio di Stato nomina un perito distrettuale e un supplente.
+Nomina della Commissione di ricorso
+(art. 107 legge)
+Art. 34
+Il Dipartimento nomina la Commissione di ricorso e ne designa il presidente.
+Onorari
+(art. 110 legge)
+Art. 35
+Gli onorari di cui all’art. 110 della legge sono fissati dal Consiglio di Stato.
+Autorità di vigilanza
+(art. 112 legge)
+Art. 36
+L’UAS è l’autorità di vigilanza sui raggruppamenti.
+Abrogazione
+Art. 37
+È abrogato il regolamento d’applicazione della legge sul raggruppamento e la permuta
+dei terreni del 9 aprile 1991.
+Entrata in vigore
+Art. 38
+Il presente regolamento è pubblicato nel Bollettino delle leggi e degli atti esecutivi ed
+1
+entra immediatamente in vigore.
+
+Pubblicato nel BU 2012, 234.
+
+1
+
+Entrata in vigore: 22 giugno 2012 - BU 2012, 234.
+
+5
