@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "317.123"
 title: "Verordnung über die Gebühren an den Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/66061/de"
+version: "2012-06-22"
+source: "https://www.lexfind.ch/tolv/66063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12806"
 format: "pdf"
 ---
 
-317.123 Verordnung über die Gebühren an den Pädagogischen Hochschule
-Zentralschweiz (PHZ-Gebührenverordnung)
+317.123 Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz (PHZGebührenverordnung)
 vom 18. Dezember 2008 1
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz
 gestützt auf Art. 12 Absatz 4 des Konkordates über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) 2
@@ -46,20 +45,7 @@ Art. 2
 
 Aufnahmegebühren
 
-1 Die Aufnahmegebühren betragen:
-
-a.
-b.
-
-Diplomstudien ohne Masterstudium Schulische
-Heilpädagogik
-
-CHF 200.–
-
-Masterstudium Schulische Heilpädagogik
-
-CHF 400.–
-
+1 Die Aufnahmegebühren betragen für die Diplomstudien CHF 200.–. 5
 2 Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des Studiengangs keine zusätzliche Aufnahmegebühr
 erhoben.
 
@@ -78,39 +64,52 @@ a.
 
 b.
 
-für Teilnehmende mit Wohnsitz in einem
-Konkordatskanton oder in einem Kanton, der Mitglied
-eines regionalen oder bilateralen Abkommens ist:
+für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem Kanton, der
+Mitglied eines regionalen oder bilateralen Abkommens ist:
 Vorbereitungskurs Niveau I
 
-CHF 500.–
+CHF
+
+500.–
 
 Vorbereitungskurs Niveau II
 
-CHF 750.–
+CHF
+
+750.–
+
+Vorbereitungskurs Niveau I
+
+CHF
+
+8'400.–
+
+Vorbereitungskurs Niveau II
+
+CHF
+
+14'000.–
 
 für alle übrigen Teilnehmenden:
-Vorbereitungskurs Niveau I
-
-CHF 8'400.–
-
-Vorbereitungskurs Niveau II
-
-CHF 14'000.–
 
 2 Für die Feststellung des Wohnsitzes gelten die Bestimmungen der Interkantonalen Fachhochschulvereinbarung
 (FHV).
 3 Für Teilnehmende, die infolge Nichtbestehens der Eintrittsprüfung den Vorbereitungskurs oder Teile davon
 wiederholen, beträgt die Teilnahmegebühr unabhängig vom Wohnsitz:
 
-Vorbereitungskurs Niveau I
-
-CHF 500.–
-
-Vorbereitungskurs Niveau II
 Art. 4
 
-CHF 750.–
+Vorbereitungskurs Niveau I
+
+CHF
+
+500.–
+
+Vorbereitungskurs Niveau II
+
+CHF
+
+750.–
 
 Diplomstudien
 
@@ -120,13 +119,17 @@ a.
 
 für immatrikulierte Studierende pro Semester
 
-CHF 550.–
+CHF
+
+550.–
 
 b.
 
 für Hörerinnen und Hörer pro Semesterwochenstunde
 
-CHF 150.–
+CHF
+
+150.–
 
 2 Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gehen allfällige
 Studiengeldregelungen der entsprechenden Abkommen den Bestimmungen dieser Verordnung vor.
@@ -153,13 +156,13 @@ stufenübergreifenden Grundjahrs
 
 unentgeltlich
 
+c.
+
 freiwilliger Instrumentalunterricht für Studierende ohne
 Studienfach Musik während des stufenübergreifenden
 Grundjahrs
 
 unentgeltlich
-
-c.
 
 d.
 
@@ -171,22 +174,31 @@ e.
 
 Einzelunterricht (in begründeten Ausnahmefällen)
 
-CHF 900.–
+CHF
+
+900.–
 
 Gruppenunterricht
 
-CHF 450.–
+CHF
 
-freiwilliger Instrumentalunterricht oder freiwilliger
-Unterricht in Sologesang für alle Studierenden ab dem
-zweiten Studienjahr:
+450.–
+
 Einzelunterricht (in begründeten Ausnahmefällen)
 
-CHF 900.–
+CHF
+
+900.–
 
 Gruppenunterricht
 
-CHF 450.–
+CHF
+
+450.–
+
+freiwilliger Instrumentalunterricht oder freiwilliger Unterricht
+in Sologesang für alle Studierenden ab dem zweiten
+Studienjahr:
 
 2 Die Lektionen bei Instrumental- oder Gesangsunterricht dauern 45 Minuten. Gilt eine andere Lektionsdauer, sind die
 entsprechenden Gebühren im massgebenden Verhältnis zu bezahlen.
@@ -213,19 +225,25 @@ a.
 
 Bachelorprüfung
 
-CHF 400.–
+CHF
+
+400.–
 
 b.
 
 Masterprüfung
 
-CHF 200.–
+CHF
+
+200.–
 
 c.
 
 Prüfung Erweiterungsdiplom
 
-CHF 200.–
+CHF
+
+200.–
 
 2 Die Gebühren für Wiederholungsprüfungen betragen die Hälfte der Gebühren nach Absatz 1.
 
@@ -242,13 +260,17 @@ a.
 
 Bachelor mit Lehrdiplom/Master mit Lehrdiplom
 
-CHF 220.–
+CHF
+
+220.–
 
 b.
 
 Nachträgliche Ausstellung von Duplikaten, pro Stück
 
-CHF 50.–
+CHF
+
+50.–
 
 VI.
 
@@ -320,7 +342,6 @@ Rechtsmittel
 
 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die
 Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 3 beim Bildungsdepartement des Kantons Luzern
-
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2 Die Beschwerdefrist beträgt 30 Tage.
 
@@ -330,6 +351,7 @@ Aufhebung eines Erlasses
 
 Die Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz vom 13. März 2003 4
 wird aufgehoben.
+
 Art. 18
 
 Inkrafttreten
@@ -351,3 +373,7 @@ SRL 040
 4
 
 A 2003, 643
+
+5
+
+Fassung gemäss Beschluss des Konkordatsrats vom 22. Juni 2012, A 2012, 1190
