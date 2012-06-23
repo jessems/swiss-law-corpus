@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.120"
 title: "Verordnung über Solarstrom"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/14261/de"
+version: "2012-06-24"
+source: "https://www.lexfind.ch/tolv/14263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3430"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Solarstrom: Verordnung
 772.120
 
 Verordnung über Solarstrom
-Vom 4. August 2009 (Stand 1. Januar 2012)
+Vom 4. August 2009 (Stand 24. Juni 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Energiegesetz (EnG) vom 9. September 1998 1),
 beschliesst:
@@ -52,14 +52,14 @@ Kontingente werden auf das Folgejahr übertragen.
 
 § 4.
 Für Kleinanlagen können anstelle der kostenbasierten Vergütung
-nach § 3 Abs. 1 wahlweise Förderbeiträge von CHF 2'500/kWp, jedoch maximal 40% der Investitionskosten, aus der Förderabgabe beantragt werden. 2)
+nach § 3 Abs. 1 wahlweise Förderbeiträge von CHF 1'250/kWp, jedoch maximal 40% der Investitionskosten aus der Förderabgabe beantragt werden. 2)
 1
 
 1)
 2)
 
 SG 772.100.
-§ 4 Abs. 1 in der Fassung des RRB vom 6. 12. 2011 (wirksam seit 1. 1. 2012).
+§ 4 Abs. 1 in der Fassung des RRB vom 19. 6. 2012 (wirksam seit 24. 6. 2012).
 
 1
 
@@ -99,36 +99,41 @@ und der Vermarktung des Solarstroms beauftragen.
 § 8.
 Die Börse untersteht der Aufsicht des Departementes für Wirtschaft, Soziales und Umwelt.
 2
-Das Departement für Wirtschaft, Soziales und Umwelt berichtet im
-Rahmen der Energiestatistik jährlich über den von der Netzbetreiberin vergüteten sowie den von ihr verkauften Solarstrom.
+Das Departement für Wirtschaft, Soziales und Umwelt veröffentlicht
+jährlich die installierte Photovoltaikleistung sowie die Menge des produzierten Solarstroms. 3)
 1
 
 § 9.
 Aufgrund der eingereichten Anmeldungen für neue Anlagen verpflichtet sich die Netzbetreiberin mit einer Absichtserklärung zu einem Vertragsabschluss für eine Laufzeit von 25 Jahren oder bis zur
 Ablösung des Vertrags durch die nationale Netzgesellschaft. Die Verpflichtung zum Abschluss des Vertrages besteht während zwei Jahren
 ab Abgabe der Absichtserklärung.
-2
-Die Netzbetreiberin kann nach Rücksprache mit dem Amt für Umwelt und Energie auch eigene Anlagen erstellen.
 1
 
+3)
+
 2
+
+§ 8 Abs. 2 in der Fassung des RRB vom 19. 6. 2012 (wirksam seit 24. 6. 2012).
 
 Solarstrom: Verordnung
 
 772.120
 
-§ 10. 3)
+Die Netzbetreiberin kann nach Rücksprache mit dem Amt für Umwelt und Energie auch eigene Anlagen erstellen.
+2
+
+§ 10. 4)
 Zur Förderung der Nutzung von Solarenergie kann ein Solarkataster
 veröffentlicht werden, welcher die solaren Potenziale für Photovoltaik- und solarthermische Anlagen für jede Liegenschaft im Kanton
 aufzeigt.
 1
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 4) Auf
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 5) Auf
 den gleichen Zeitpunkt wird die Verordnung zur Solarstrombörse
 vom 26. Oktober 1999 aufgehoben.
 
-3)
 4)
+5)
 
 § 10 beigefügt durch RRB vom 6. 12. 2011 (wirksam seit 1. 1. 2012).
 Wirksam seit 9. 8. 2009.
