@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.120"
 title: "Verordnung über Solarstrom"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.120/versions/1988/show_as_json"
+version: "2012-06-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.120/versions/2192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3430"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über Solarstrom
 
-Vom 4. August 2009 (Stand 1. Januar 2012)
+Vom 4. August 2009 (Stand 24. Juni 2012)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Für Kleinanlagen können anstelle der kostenbasierten Vergütung nach § 3 Abs. 1 wahlweise Förderbeiträge von CHF 2'500/kWp, jedoch maximal 40% der Investitionskosten, aus der Förderabgabe beantragt werden. \*
+<sup>1</sup> Für Kleinanlagen können anstelle der kostenbasierten Vergütung nach § 3 Abs. 1 wahlweise Förderbeiträge von CHF 1'250/kWp, jedoch maximal 40% der Investitionskosten aus der Förderabgabe beantragt werden. \*
 
 <sup>2</sup> In diesem Fall entfällt die Anmeldepflicht bei der nationalen Netzgesellschaft nach § 3 Abs. 2.
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>1</sup> Die Börse untersteht der Aufsicht des Departementes für Wirtschaft, Soziales und Umwelt.
 
-<sup>2</sup> Das Departement für Wirtschaft, Soziales und Umwelt berichtet im Rahmen der Energiestatistik jährlich über den von der Netzbetreiberin vergüteten sowie den von ihr verkauften Solarstrom.
+<sup>2</sup> Das Departement für Wirtschaft, Soziales und Umwelt veröffentlicht jährlich die installierte Photovoltaikleistung sowie die Menge des produzierten Solarstroms. \*
 
 ###### § 9
 
@@ -92,15 +92,23 @@ KB 08.08.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.08.2009 | 09.08.2009 | Erlass | Erstfassung | KB 08.08.2009 |
+| 04.08.2009 | 24.06.2012 | § 4 Abs. 1 | geändert | [KB 23.06.2012] |
+| 04.08.2009 | 24.06.2012 | § 8 Abs. 2 | geändert | [KB 23.06.2012] |
 | 06.12.2011 | 01.01.2012 | § 4 Abs. 1 | geändert | - |
 | 06.12.2011 | 01.01.2012 | § 10 | eingefügt | - |
+| 19.06.2012 | 24.06.2012 | § 4 Abs. 1 | geändert | - |
+| 19.06.2012 | 24.06.2012 | § 8 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.08.2009 | 09.08.2009 | Erstfassung | KB 08.08.2009 |
+| § 4 Abs. 1 | 04.08.2009 | 24.06.2012 | geändert | [KB 23.06.2012] |
 | § 4 Abs. 1 | 06.12.2011 | 01.01.2012 | geändert | - |
+| § 4 Abs. 1 | 19.06.2012 | 24.06.2012 | geändert | - |
+| § 8 Abs. 2 | 04.08.2009 | 24.06.2012 | geändert | [KB 23.06.2012] |
+| § 8 Abs. 2 | 19.06.2012 | 24.06.2012 | geändert | - |
 | § 10 | 06.12.2011 | 01.01.2012 | eingefügt | - |
 
 [^1]: SG 772.100.
