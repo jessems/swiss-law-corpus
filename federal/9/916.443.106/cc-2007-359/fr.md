@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120601-fr-pdf-a.pdf"
+version: "2012-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er juin 2012)
+du 16 mai 2007 (Etat le 25 juin 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -261,11 +261,10 @@ de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I des O de l’OVF du 25 mai 201
 2011 4597), du 25 oct. 2011 (RO 2011 4775), du 10 nov. 2011 (RO 2011 5041), du 21
 nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012
 461), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
-13 fév. 2012 (RO 2012 807), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 809), du
-28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 5 avril 2012 (RO 2012
-1771), du 26 avril 2012 (RO 2012 2413), du 16 mai 2012 (RO 2012 2857), du 21 mai
-2012 (RO 2012 2913) et le ch. I de l’O du DFE du 29 mars 2012, en vigueur depuis le 1er
-juin 2012 (RO 2012 1607).
+13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 28 fév. 2012 (RO 2012 961), du
+29 mars 2012 (RO 2012 1607), du 5 avril 2012 (RO 2012 1771), du 26 avril 2012 (RO
+2012 2413), du 16 mai 2012 (RO 2012 2857), du 21 mai 2012 (RO 2012 2913), le ch. I de
+l’O du DFE du 29 mars 2012 (RO 2012 1607) et de l’O de l’OVF du 11 juin 2012, en vigueur depuis le 25 juin 2012 (RO 2012 3469).
 
 Ordonnance sur les contrôles OITE
 
@@ -1369,14 +1368,21 @@ d’origine végétale
 
 Règlement (UE) no 28/2012 de la Commission du
 11 janvier 2012 fixant les exigences de certification applicables
-à certains produits composés importés dans l’Union ou transitant par celle-ci, et modifiant la décision 2007/275/CE et le
-règlement (CE) no 1162/2009, JO L 12 du 14.1.2012, p. 1.
+à certains produits composés importés dans l’Union ou
+transitant par celle-ci, et modifiant la décision 2007/275/CE et
+le règlement (CE) no 1162/2009, JO L 12 du 14.1.2012, p. 1;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 468/2012, JO L 144 du 5.6.2012, p. 1.
 
 19
 
 916.443.106
 
+Catégorie
+
 Agriculture
+
+Texte législatif de l’UE
 
 4. Pays tiers bénéficiant des certificats vétérinaires officiels simplifiés
 Catégorie
