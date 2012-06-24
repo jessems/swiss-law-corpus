@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120601-de-pdf-a.pdf"
+version: "2012-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120625/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Juni 2012)
+vom 16. Mai 2007 (Stand am 25. Juni 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -240,11 +240,12 @@ Abs. 1 der V des BVET vom 2. März 2011 (AS 2011 947), Ziff. I der V des BVET vo
 (AS 2011 4471), vom 17. Okt. 2011 (AS 2011 4595), vom 19. Okt. 2011 (AS 2011 4597),
 vom 25. Okt. 2011 (AS 2011 4775), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez.
 2011 (AS 2012 375), vom 14. Febr. 2012 (AS 2012 803), Ziff. II der V des EVD vom 13.
-Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 14. Febr. 2012 (AS 2012 809),
-vom 28. Febr. 2012 (AS 2012 961), vom 29. März 2012 (AS 2012 1607), vom 16. Jan.
-2012 (AS 2012 461), vom 5. April 2012 (AS 2012 1771), vom 26. April 2012 (AS 2012
-2413), vom 16. Mai 2012 (AS 2012 2857), vom 21. Mai 2012 (AS 2012 2913) und Ziff. I
-der V des EVD vom 29. März 2012, in Kraft seit 1. Juni 2012 (AS 2012 1607).
+Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 28. Febr. 2012 (AS 2012 961),
+vom 29. März 2012 (AS 2012 1607), vom 16. Jan. 2012 (AS 2012 461), vom 5. April
+2012 (AS 2012 1771), vom 26. April 2012 (AS 2012 2413), vom 16. Mai 2012 (AS 2012
+2857), vom 21. Mai 2012 (AS 2012 2913), Ziff. I der V des EVD vom 29. März 2012
+(AS 2012 1607) und der V des BVET vom 11. Juni 2012, in Kraft seit 25. Juni 2012
+(AS 2012 3469).
 
 916.443.106
 
@@ -1284,7 +1285,9 @@ Ursprungs enthalten
 Verordnung (EU) Nr. 28/2012 der Kommission vom 11. Januar
 2012 mit Bescheinigungsanforderungen für die Einfuhr in und
 die Durchfuhr durch die Europäische Union bestimmter zusammengesetzter Erzeugnisse und zur Änderung der Entscheidung 2007/275/EG und der Verordnung (EG) Nr. 1162/2009,
-ABl. L 12 vom 14.1.2012, S. 1.
+ABl. L 12 vom 14.1.2012, S. 1;
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 468/2012, ABl. L 144 vom 5.6.2012, S. 1.
 
 4. Drittländer, für die betreffend amtstierärztliche Bescheinigungen
 Erleichterungen gelten
