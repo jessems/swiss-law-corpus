@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120601-it-pdf-a.pdf"
+version: "2012-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120625/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° giugno 2012)
+del 16 maggio 2007 (Stato 25 giugno 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -259,11 +259,11 @@ Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 2 ma
 26 set. 2011 (RU 2011 4471), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
 (RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 10 nov. 2011 (RU 2011 5041),
 del 29 dic. 2011 (RU 2012 375), del 14 feb. 2012 (RU 2012 803), dal n. II dell’O del
-DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 14 feb. 2012
-(RU 2012 809), del 28 feb. 2012 (RU 2012 961), del 5 apr. 2012 (RU 2012 1771), del
-26 apr. 2012 (RU 2012 2413), del 16 mag. 2012 (RU 2012 2857), del 21 mag. 2012
-(RU 2012 2913) e daI n. I delle O del DFE del 29 mar. 2012, in vigore dal 1° giu. 2012
-(RU 2012 1607).
+DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 28 feb. 2012
+(RU 2012 961), del 5 apr. 2012 (RU 2012 1771), del 26 apr. 2012 (RU 2012 2413),
+del 16 mag. 2012 (RU 2012 2857), del 21 mag. 2012 (RU 2012 2913), dai n. I delle O
+del DFE del 29 mar. 2012 (RU 2012 1607) e dell’UFV dell’11 giu. 2012, in vigore dal
+25 giu. 2012 (RU 2012 3469).
 
 916.443.106
 
@@ -1310,7 +1310,9 @@ dell’11 gennaio 2012, che fissa requisiti per importare
 nell’Unione e per consentire il transito attraverso di essa di
 alcuni prodotti composti e che modifica la decisione
 2007/275/CE nonché il regolamento (CE) n. 1162/2009,
-GU L 12 del 14.1.2012, pag. 1.
+GU L 12 del 14.1.2012, pag. 1;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
 
 4. Paesi terzi che beneficiano di agevolazioni sui certificati veterinari
 ufficiali
@@ -1329,6 +1331,12 @@ modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agost
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 338 del 5.12.2006, pag. 45.
 
+19
+
+916.443.106
+
+Agricoltura
+
 5. Misure protettive nei confronti della salute animale e
 della sicurezza delle derrate alimentari
 Categoria
@@ -1342,17 +1350,6 @@ Decisione 2002/994/CE della Commissione, del
 20 dicembre 2002, recante misure di protezione nei confronti
 di prodotti di origine animale importati dalla Cina, GU L 348
 del 21.12.2002, pag. 154;
-
-19
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione 2009/799/CE, GU L 285
 del 31.10.2009, pag. 42.
 Regolamento di esecuzione (UE) n. 284/2012 della Commissione, del 29 marzo 2012, che impone condizioni speciali per
@@ -1361,6 +1358,7 @@ originari del Giappone o da esso provenienti, a seguito
 dell’incidente alla centrale nucleare di Fukushima e che abroga
 il regolamento di esecuzione (UE) n. 961/2011, versione della
 GU L 92 del 30.3.2012, pag. 16.
+
 2. carni fresche di pollame,
 ratiti, selvaggina da penna
 selvatica e d’allevamento;
@@ -1407,12 +1405,6 @@ Decisione 2007/642/CE della Commissione, del
 ai prodotti della pesca importati dall’Albania e destinati
 al consumo umano, versione della GU L 260 del 5.10.2007,
 pag. 21.
-Decisione 2008/630/CE della Commissione, del
-24 luglio 2008, relativa a misure urgenti da applicare
-ai crostacei importati dal Bangladesh destinati al consumo
-umano, GU L 205 dell’1.8.2008, pag. 49;
-modificata in ultimo dalla decisione di esecuzione
-2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
 
 20
 
@@ -1424,6 +1416,12 @@ Categoria
 
 Testo normativo dell’UE
 
+Decisione 2008/630/CE della Commissione, del
+24 luglio 2008, relativa a misure urgenti da applicare
+ai crostacei importati dal Bangladesh destinati al consumo
+umano, GU L 205 dell’1.8.2008, pag. 49;
+modificata in ultimo dalla decisione di esecuzione
+2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
 Decisione 2008/866/CE della Commissione, del
 12 novembre 2008, relativa a misure di emergenza che
 sospendono le importazioni dal Perù di determinati molluschi
@@ -1490,15 +1488,6 @@ dall’Albania, dall’ex Repubblica iugoslava di Macedonia e
 dalla Serbia e Montenegro, versione della GU L 321 del
 6.12.2003, pag. 61.
 
-10. carne equina e prodotti
-a base di carne equina
-
-Decisione 2006/27/CE della Commissione,
-del 16 gennaio 2006, relativa alle condizioni particolari di
-importazione della carne equina e dei prodotti a base di carne
-equina originari del Messico e destinati al consumo umano,
-versione della GU L 19 del 24.1.2006, pag. 30.
-
 21
 
 916.443.106
@@ -1508,6 +1497,15 @@ Agricoltura
 Categoria
 
 Testo normativo dell’UE
+
+10. carne equina e prodotti
+a base di carne equina
+
+Decisione 2006/27/CE della Commissione,
+del 16 gennaio 2006, relativa alle condizioni particolari di
+importazione della carne equina e dei prodotti a base di carne
+equina originari del Messico e destinati al consumo umano,
+versione della GU L 19 del 24.1.2006, pag. 30.
 
 11. volpi volanti, cani e gatti
 
