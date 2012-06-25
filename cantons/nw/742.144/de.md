@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.144"
 title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2012 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/69239/de"
+version: "2012-06-26"
+source: "https://www.lexfind.ch/tolv/69241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "pdf"
 ---
@@ -23,8 +23,9 @@ Dieser Beschluss regelt die Referenztarife für stationäre, nicht medizinisch i
 nach Art. 41 Abs. 1bis KVG 2 von Personen mit zivilrechtlichem Wohnsitz im Kanton Nidwalden in Spitälern ohne
 Leistungsauftrag des Kantons Nidwalden, jedoch mit Leistungsauftrag des Standortkantons.
 2.
-1 Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzbaserate in der Höhe von 9'800
-Franken (SwissDRG, CW 1.0).
+1 Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzbaserate in der Höhe von 9'735
+
+Franken (SwissDRG, CW 1.0). 4
 2 Für den Bereich der spezialisierten Zentrumsleistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von
 10'350 Franken (SwissDRG, CW 1.0).
 3 Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von
@@ -70,6 +71,7 @@ Kanton bleibt vorbehalten.
 
 5.
 1 Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Regierungsrat Einsprache
+
 erhoben werden (Art. 29 Abs. 1 kKVG 3 ).
 2 Den Einsprachen gegen diesen Beschluss wird die aufschiebende Wirkung entzogen.
 
@@ -86,3 +88,7 @@ SR 832.10
 3
 
 NG 742.1
+
+4
+
+Fassung gemäss Regierungsratsbeschluss vom 26. Juni 2012, A 2012, 1059
