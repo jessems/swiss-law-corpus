@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Abkommen vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20110414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20110414-de-pdf-a.pdf"
+version: "2012-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20120627/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20120627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 14. April 2011)
+(Stand am 27. Juni 2012)
 
 Die Regierungen, in deren Namen das vorliegende Abkommen unterzeichnet ist,
 kommen wie folgt überein:
@@ -319,6 +319,9 @@ hierfür erforderliche Währungen oder gegen Gold umgewechselt.
 (e) Währungsbeträge, welche auf den Märkten von Mitgliedern durch Nehmer
 von Darlehen aufgebracht wurden, die von der Bank gemäss Abschnitt 1 (a)
 (iii) dieses Artikels garantiert worden sind, werden ebenfalls ohne Einschränkung seitens dieser Mitglieder verwendet oder gegen andere Währungen umgewechselt.
+Abschnitt 3: Bereitstellung von Währungsbeträgen für direkte Darlehen
+Die nachfolgenden Bestimmungen finden auf gemäss Abschnitt 1 (a) (i) und (ii)
+dieses Artikels gewährte direkte Darlehen Anwendung:
 
 8
 
@@ -326,9 +329,6 @@ Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
-Abschnitt 3: Bereitstellung von Währungsbeträgen für direkte Darlehen
-Die nachfolgenden Bestimmungen finden auf gemäss Abschnitt 1 (a) (i) und (ii)
-dieses Artikels gewährte direkte Darlehen Anwendung:
 (a) Die Bank stellt dem Darlehensnehmer diejenigen Mitgliederwährungen, ausser der Währung des Mitglieds, auf dessen Gebieten das Projekt zur Durchführung gelangt, zur Verfügung, die von dem Darlehensnehmer für die in
 den Gebieten dieser anderen Mitglieder zur Durchführung des Darlehenszwecks entstehenden Ausgaben benötigt werden.
 (b) In Ausnahmefällen, wenn die für die Durchführung des Darlehenszwecks
@@ -351,16 +351,15 @@ Bei Darlehen gemäss Abschnitt 1 (a) (ii) dieses Artikels beträgt dieser Provis
 jährlich; er wird auf den ausstehenden Teil des Darlehens belastet. Nach Ablauf dieser zehn Jahre kann die Bank den Provisionssatz sowohl für die ausstehenden Teile bereits gegebener Darlehen als auch für künftige Darlehen
 ermässigen, wenn die Höhe der von der Bank gemäss Abschnitt 6 dieses Artikels und aus anderen Einnahmen angesammelten Reserven ihrer Auffassung nach eine Ermässigung rechtfertigt. Bei künftigen Darlehen bleibt es
 ebenfalls dem Ermessen der Bank überlassen, den Provisionssatz über die
-
+obenerwähnte Grenze hinaus zu erhöhen, wenn die Erfahrung eine Erhöhung
+ratsam erscheinen lässt.
+(b) In allen Darlehensverträgen ist die Währung bzw. sind die Währungen festzulegen, in denen die vertragsmässigen Zahlungen an die Bank zu erfolgen
 9
 
 0.979.2
 
 Wirtschaftliche und technische Zusammenarbeit
 
-obenerwähnte Grenze hinaus zu erhöhen, wenn die Erfahrung eine Erhöhung
-ratsam erscheinen lässt.
-(b) In allen Darlehensverträgen ist die Währung bzw. sind die Währungen festzulegen, in denen die vertragsmässigen Zahlungen an die Bank zu erfolgen
 haben. Nach Wahl des Darlehensnehmers können diese Zahlungen indessen
 in Gold oder, vorbehaltlich der Zustimmung der Bank, in einer anderen als
 der im Anleihevertrag vorgeschriebenen Währung eines Mitglieds erfolgen.
@@ -389,16 +388,16 @@ Laufzeit des Darlehens verlängern.
 Abschnitt 5: Garantien
 (a) Bei der Übernahme der Garantie für ein auf den üblichen Kapitalbeschaffungswegen gegebenes Darlehen belastet die Bank eine periodisch zahlbare
 Garantie-Provision auf den ausstehenden Darlehensbetrag zu einem von der
+Bank festgelegten Satz. Während der ersten zehn Jahre der Tätigkeit der
+Bank beträgt dieser Provisionssatz mindestens ein Prozent und höchstens
+eineinhalb Prozent jährlich. Nach Ablauf dieser zehn Jahre kann die Bank
+den Provisionssatz sowohl für die ausstehenden Teile bereits garantierter
 10
 
 Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
-Bank festgelegten Satz. Während der ersten zehn Jahre der Tätigkeit der
-Bank beträgt dieser Provisionssatz mindestens ein Prozent und höchstens
-eineinhalb Prozent jährlich. Nach Ablauf dieser zehn Jahre kann die Bank
-den Provisionssatz sowohl für die ausstehenden Teile bereits garantierter
 Darlehen als auch für künftige Darlehen ermässigen, wenn die Höhe der von
 der Bank gemäss Abschnitt 6 dieses Artikels oder aus anderen Einnahmen
 angesammelten Reserven, ihrer Auffassung nach eine Ermässigung rechtfertigt. Bei künftigen Darlehen bleibt es ebenfalls dem Ermessen der Bank
@@ -427,14 +426,14 @@ oder garantiert wurden, werden belastet:
 Verfügung stehenden anderen Reserven, der Gewinnvortrag und das
 Kapital.
 (c) Wenn vertragsmässige Zins-, Spesen- oder Amortisationszahlungen auf die
-eigenen Anleihen der Bank zu leisten oder ähnliche Zahlungsverpflichtungen der Bank im Zusammenhang mit von ihr garantierten Darlehen zu erfül11
+eigenen Anleihen der Bank zu leisten oder ähnliche Zahlungsverpflichtungen der Bank im Zusammenhang mit von ihr garantierten Darlehen zu erfüllen sind, so kann die Bank gemäss Artikel II Abschnitt 5 und 7 einen entsprechenden Betrag der nicht eingezahlten Mitgliederanteile einfordern.
+Darüber hinaus kann die Bank, wenn sie annimmt, dass ein Verzug von langer Dauer sein kann, einen zusätzlichen Betrag auf diese nicht eingezahlten
+11
 
 0.979.2
 
 Wirtschaftliche und technische Zusammenarbeit
 
-len sind, so kann die Bank gemäss Artikel II Abschnitt 5 und 7 einen entsprechenden Betrag der nicht eingezahlten Mitgliederanteile einfordern.
-Darüber hinaus kann die Bank, wenn sie annimmt, dass ein Verzug von langer Dauer sein kann, einen zusätzlichen Betrag auf diese nicht eingezahlten
 Anteile, der jährlich höchstens ein Prozent der gesamten Anteile der Mitglieder betragen darf, für die folgenden Zwecke einfordern:
 (i) um den ausstehenden Teil eines von der Bank garantierten Darlehens,
 hinsichtlich dessen der Darlehensnehmer in Verzug ist, vor der Fälligkeit ganz oder teilweise zurückzuzahlen oder die Verpflichtungen der
@@ -522,8 +521,14 @@ Teilnahme an Sitzungen entstehenden angemessenen Ausgaben.
 sowie das Gehalt und die Bedingungen des Dienstvertrags des Präsidenten
 fest.
 Abschnitt 3: Abstimmung
-(a) Jedes Mitglied hat zweihundertfünfzig Stimmen zuzüglich einer weiteren
-Stimme für jeden Anteil, den es besitzt.
+(a)5 Die Stimmenzahl jedes Mitglieds entspricht der Summe seiner Grundstimmen und seiner Anteilsstimmen.
+(i) Die Grundstimmen jedes Mitglieds betragen mit der Massgabe, dass es
+keine Teilgrundstimmen gibt, die Anzahl Stimmen, die sich aus der
+gleichmässigen Aufteilung von 5,55 Prozent der Gesamtstimmenzahl
+aller Mitglieder unter allen Mitgliedern ergeben.
+(ii) Die Anteilsstimmen jedes Mitglieds betragen die Anzahl Stimmen, die
+sich aus der Zuteilung von einer Stimme für jeden Anteil ergeben, den
+es besitzt.
 (b) Wenn nicht ausdrücklich etwas anderes bestimmt ist, wird über alle der
 Bank vorliegenden Angelegenheiten mit Stimmenmehrheit entschieden.
 Abschnitt 4: Direktoren
@@ -540,6 +545,18 @@ Ländern zu verstehen, deren Namen im Anhang A aufgeführt sind, gleichgültig, 
 die Mitgliedschaft erwerben, kann der Gouverneursrat mit einer Mehrheit
 von vier Fünfteln der Gesamtstimmenzahl die Gesamtzahl der Direktoren
 durch Erhöhung der Anzahl der zu wählenden Direktoren heraufsetzen.
+
+5
+
+14
+
+Fassung gemäss Beschluss des Gouverneursrats vom 30. Jan. 2009, in Kraft seit 27. Juni
+2012 (AS 2012 3545).
+
+Internationale Bank für Wiederaufbau und Entwicklung
+
+0.979.2
+
 Die Direktoren werden alle zwei Jahre ernannt oder gewählt.
 (c) Jeder Direktor ernennt einen Stellvertreter, der befugt ist, für ihn zu handeln,
 wenn er nicht anwesend ist. Wenn die Direktoren, die sie ernennen, anwesend sind, können die Stellvertreter an Sitzungen teilnehmen, dürfen jedoch
@@ -547,13 +564,7 @@ nicht ihre Stimme abgeben.
 (d) Die Direktoren bleiben im Amt, bis ihre Nachfolger ernannt oder gewählt
 sind. Wird die Stelle eines gewählten Direktors mehr als neunzig Tage vor
 Ablauf seiner Amtszeit frei, so wird für den Rest der Amtszeit von den Gouverneuren, die den früheren Direktor gewählt haben, ein anderer Direktor
-gewählt. Für die Wahl ist die Mehrheit der abgegebenen Stimmen erforder14
-
-Internationale Bank für Wiederaufbau und Entwicklung
-
-0.979.2
-
-lich. Solange der Posten unbesetzt bleibt, übt der Stellvertreter des früheren
+gewählt. Für die Wahl ist die Mehrheit der abgegebenen Stimmen erforderlich. Solange der Posten unbesetzt bleibt, übt der Stellvertreter des früheren
 Direktors dessen Befugnisse aus, ist jedoch nicht ermächtigt, einen Stellvertreter zu ernennen.
 (e) Die Direktoren amtieren kontinuierlich am Hauptsitz der Bank und treten so
 oft zusammen, wie die Geschäfte der Bank es erfordern.
@@ -575,11 +586,6 @@ den Sitzungen des Gouverneursrats teilnehmen, hat aber bei solchen Sitzungen kei
 Amt niederzulegen.
 (b) Der Präsident ist Vorgesetzter des Bankpersonals und führt gemäss den Weisungen der Direktoren die laufenden Geschäfte der Bank. Vorbehaltlich der
 allgemeinen Kontrolle durch die Direktoren ist er für die Organisation sowie
-für die Anstellung und Entlassung der Beamten und Angestellten verantwortlich.
-(c) Der Präsident und die Beamten und Angestellten der Bank sind bei der Ausübung ihrer Dienstgeschäfte ausschliesslich der Bank und keiner anderen
-Behörde verantwortlich. Jedes Mitglied der Bank hat den internationalen
-Charakter dieser Verpflichtung zu respektieren und sich aller Versuche zu
-enthalten, das Personal in der Ausübung seiner Dienstgeschäfte zu beeinflussen.
 
 15
 
@@ -587,6 +593,11 @@ enthalten, das Personal in der Ausübung seiner Dienstgeschäfte zu beeinflussen
 
 Wirtschaftliche und technische Zusammenarbeit
 
+für die Anstellung und Entlassung der Beamten und Angestellten verantwortlich.
+(c) Der Präsident und die Beamten und Angestellten der Bank sind bei der Ausübung ihrer Dienstgeschäfte ausschliesslich der Bank und keiner anderen
+Behörde verantwortlich. Jedes Mitglied der Bank hat den internationalen
+Charakter dieser Verpflichtung zu respektieren und sich aller Versuche zu
+enthalten, das Personal in der Ausübung seiner Dienstgeschäfte zu beeinflussen.
 (d) Bei der Ernennung der Beamten und Angestellten hat der Präsident, vorausgesetzt, dass ein Höchstmass an Leistungsfähigkeit und technischem Können
 gewährleistet ist, gebührend darauf zu achten, dass die Personalauswahl auf
 möglichst breiter geographischer Grundlage erfolgt.
@@ -613,18 +624,17 @@ bedingen würden, können erst nach Abänderung dieses Abkommens gemäss
 Artikel VIII getroffen werden.
 (b) Bei Entscheidungen über die Gewährung von Darlehen oder Garantien in
 Angelegenheiten, die unmittelbar in den Aufgabenbereich einer internationalen Organisation von der Art, wie sie im vorhergehenden Absatz beschrieben
-wurde, fallen und an denen vor allem Mitglieder der Bank beteiligt sind, hat
-die Bank die Auffassungen und Empfehlungen dieser Organisation zu berücksichtigen.
-Abschnitt 9: Sitz der Geschäftsstellen
-(a) Die Bank hat ihren Hauptsitz im Gebiet des Mitglieds, das die grösste Zahl
-von Anteilen besitzt.
-
 16
 
 Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
+wurde, fallen und an denen vor allem Mitglieder der Bank beteiligt sind, hat
+die Bank die Auffassungen und Empfehlungen dieser Organisation zu berücksichtigen.
+Abschnitt 9: Sitz der Geschäftsstellen
+(a) Die Bank hat ihren Hauptsitz im Gebiet des Mitglieds, das die grösste Zahl
+von Anteilen besitzt.
 (b) Die Bank kann Agenturen oder Zweigstellen in den Gebieten jedes Mitglieds
 der Bank errichten.
 Abschnitt 10: Regionale Geschäftsstellen und Beiräte
@@ -651,11 +661,6 @@ Mitglieds, die gemäss Artikel II Abschnitt 7 (i) an die Bank eingezahlt werden 
 als Amortisationszahlungen auf in einer solchen Währung gewährte Darlehen dienen, und von der Bank zur Durchführung ihrer Operationen nicht benötigt werden,
 Schuldscheine oder ähnliche Obligationen anzunehmen, welche von der Regierung
 des Mitglieds oder von der durch ein solches Mitglied bezeichneten Hinterlegungsstelle ausgegeben worden sind. Diese Papiere sind unübertragbar, unverzinslich und
-bei Sicht zum Nennwert durch Gutschrift auf das Konto der Bank in der bezeichneten Hinterlegungsstelle zahlbar.
-Abschnitt 13: Veröffentlichungen von Berichten und Erteilung von Auskünften
-(a) Die Bank veröffentlicht einen Jahresbericht mit einer geprüften Bilanz und
-übermittelt den Mitgliedern in Abständen von drei Monaten oder weniger
-eine kurze Übersicht über ihre finanzielle Lage sowie eine Gewinn- und Verlustrechnung, aus der die Ergebnisse ihrer Geschäftstätigkeit ersichtlich sind.
 
 17
 
@@ -663,6 +668,11 @@ eine kurze Übersicht über ihre finanzielle Lage sowie eine Gewinn- und Verlust
 
 Wirtschaftliche und technische Zusammenarbeit
 
+bei Sicht zum Nennwert durch Gutschrift auf das Konto der Bank in der bezeichneten Hinterlegungsstelle zahlbar.
+Abschnitt 13: Veröffentlichungen von Berichten und Erteilung von Auskünften
+(a) Die Bank veröffentlicht einen Jahresbericht mit einer geprüften Bilanz und
+übermittelt den Mitgliedern in Abständen von drei Monaten oder weniger
+eine kurze Übersicht über ihre finanzielle Lage sowie eine Gewinn- und Verlustrechnung, aus der die Ergebnisse ihrer Geschäftstätigkeit ersichtlich sind.
 (b) Die Bank kann auch andere Berichte veröffentlichen, soweit sie ihr zur
 Durchführung ihrer Ziele wünschenswert erscheinen.
 (c) Alle gemäss diesem Paragraphen angefertigten Berichte, Aufstellungen und
@@ -695,11 +705,6 @@ Wenn ein Mitglied eine seiner Verpflichtungen gegenüber der Bank nicht erfüllt
 kann diese es auf Beschluss einer Mehrheit der Gouverneure, die eine Mehrheit der
 gesamten Stimmenzahl vertreten, von der Mitgliedschaft suspendieren. Das auf
 diese Art suspendierte Mitglied verliert seine Mitgliedschaft automatisch ein Jahr
-nach dem Zeitpunkt seiner Suspendierung, es sei denn, dass mit derselben Mehrheit
-beschlossen wird, es wieder in seine Mitgliedschaft einzusetzen.
-Während der Suspendierung ist das Mitglied nicht berechtigt, irgendeines der Rechte
-aus diesem Abkommen, mit Ausnahme des Austrittsrechts, auszuüben; es bleibt
-jedoch allen ihm daraus obliegenden Verpflichtungen unterworfen.
 
 18
 
@@ -707,6 +712,11 @@ Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
+nach dem Zeitpunkt seiner Suspendierung, es sei denn, dass mit derselben Mehrheit
+beschlossen wird, es wieder in seine Mitgliedschaft einzusetzen.
+Während der Suspendierung ist das Mitglied nicht berechtigt, irgendeines der Rechte
+aus diesem Abkommen, mit Ausnahme des Austrittsrechts, auszuüben; es bleibt
+jedoch allen ihm daraus obliegenden Verpflichtungen unterworfen.
 Abschnitt 3: Erlöschen der Mitgliedschaft beim Internationalen Währungsfonds
 Ein Mitglied, dessen Mitgliedschaft beim Internationalen Währungsfonds erlischt,
 verliert automatisch nach Ablauf von drei Monaten seine Mitgliedschaft bei der
@@ -733,12 +743,6 @@ Mitgliedschaft der Regierung erlischt, ausbezahlt werden.
 vollen Rückkaufpreis erhalten hat.
 (iii) Zahlungen werden in der Währung des die Zahlung empfangenden
 Landes geleistet oder, nach Wahl der Bank, in Gold.
-(iv) Hat die Bank aus Garantien, Beteiligungen an Darlehen oder Darlehen,
-die zum Zeitpunkt des Erlöschens der Mitgliedschaft der Regierung
-noch ausstanden, Verluste erlitten, und übersteigen diese Verluste die
-für solche Verluste zum Zeitpunkt des Erlöschens der Mitgliedschaft
-der Regierung vorgesehene Reserve, so ist die Regierung verpflichtet,
-auf Verlangen den Betrag zurückzuzahlen, um welchen sich der Rückkaufpreis ihrer Anteile vermindert hätte, wenn der Verlust zum Zeit-
 
 19
 
@@ -746,7 +750,14 @@ auf Verlangen den Betrag zurückzuzahlen, um welchen sich der Rückkaufpreis ihr
 
 Wirtschaftliche und technische Zusammenarbeit
 
-punkt der Bestimmung des Rückkaufpreises in Rechnung gestellt worden wäre. Darüber hinaus bleibt die frühere Mitgliedsregierung hinsichtlich jeder Einforderung unbezahlter Anteile gemäss Artikel II Abschnitt 5 (ii) soweit haftbar, als dies der Fall gewesen wäre, wenn die
+(iv) Hat die Bank aus Garantien, Beteiligungen an Darlehen oder Darlehen,
+die zum Zeitpunkt des Erlöschens der Mitgliedschaft der Regierung
+noch ausstanden, Verluste erlitten, und übersteigen diese Verluste die
+für solche Verluste zum Zeitpunkt des Erlöschens der Mitgliedschaft
+der Regierung vorgesehene Reserve, so ist die Regierung verpflichtet,
+auf Verlangen den Betrag zurückzuzahlen, um welchen sich der Rückkaufpreis ihrer Anteile vermindert hätte, wenn der Verlust zum Zeitpunkt der Bestimmung des Rückkaufpreises in Rechnung gestellt worden wäre. Darüber hinaus bleibt die frühere Mitgliedsregierung
+hinsichtlich jeder Einforderung unbezahlter Anteile gemäss Artikel II
+Abschnitt 5 (ii) soweit haftbar, als dies der Fall gewesen wäre, wenn die
 Verminderung des Kapitals und die Einforderung zum Zeitpunkt der
 Bestimmung des Rückkaufpreises seiner Anteile erfolgt wäre.
 (d) Stellt die Bank ihre Geschäftstätigkeit gemäss Abschnitt 5 (b) dieses Artikels
@@ -771,19 +782,22 @@ treffen, um sicherzustellen, dass Gläubiger mit Eventualforderungen und
 Gläubiger mit direkten Forderungen bei der Verteilung im gleichen Verhältnis berücksichtigt werden.
 (e) An Mitglieder wird eine Verteilung auf Grund ihrer Zeichnungen auf das
 Grundkapital der Bank erst dann vorgenommen, wenn
-(i) alle Verbindlichkeiten gegenüber den Gläubigern erfüllt oder gedeckt
-worden sind und
-(ii) eine Mehrheit der Gouverneure, die die Mehrheit der Gesamtstimmenzahl vertreten, die Vornahme einer Verteilung beschlossen hat.
-(f) Nachdem ein Beschluss zur Vornahme einer Verteilung gemäss (e) gefasst
-worden ist, können die Direktoren mit Zweidrittelmehrheit nacheinander
-Verteilungen der Vermögensmasse der Bank an die Mitglieder vornehmen,
-bis sämtliche Vermögenswerte verteilt sind. Voraussetzung für eine solche
+
 20
 
 Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
+(i)
+
+alle Verbindlichkeiten gegenüber den Gläubigern erfüllt oder gedeckt
+worden sind und
+(ii) eine Mehrheit der Gouverneure, die die Mehrheit der Gesamtstimmenzahl vertreten, die Vornahme einer Verteilung beschlossen hat.
+(f) Nachdem ein Beschluss zur Vornahme einer Verteilung gemäss (e) gefasst
+worden ist, können die Direktoren mit Zweidrittelmehrheit nacheinander
+Verteilungen der Vermögensmasse der Bank an die Mitglieder vornehmen,
+bis sämtliche Vermögenswerte verteilt sind. Voraussetzung für eine solche
 Verteilung ist die vorherige Erfüllung aller ausstehenden Forderungen der
 Bank gegen jedes Mitglied.
 (g) Bevor eine Verteilung der Vermögenswerte erfolgt, haben die Direktoren
@@ -819,6 +833,13 @@ Abschnitt 1: Zweck des Artikels
 Um der Bank die Erfüllung der ihr übertragenen Aufgaben zu ermöglichen, sind ihr
 in den Territorien eines jeden Mitglieds die Rechtsstellung, die Immunitätsrechte
 und die Privilegien, wie sie in diesem Artikel näher bezeichnet sind, einzuräumen.
+
+21
+
+0.979.2
+
+Wirtschaftliche und technische Zusammenarbeit
+
 Abschnitt 2: Rechtsstellung der Bank
 Die Bank besitzt die vollen Rechte einer juristischen Person und insbesondere die
 Fähigkeit:
@@ -828,12 +849,6 @@ Verträge abzuschliessen;
 
 (ii) unbewegliches und bewegliches Eigentum zu erwerben und darüber zu verfügen;
 (iii) Prozesse zu führen.
-21
-
-0.979.2
-
-Wirtschaftliche und technische Zusammenarbeit
-
 Abschnitt 3: Stellung der Bank in bezug auf gerichtliche Verfahren
 Klagen gegen die Bank können nur vor einem zuständigen Gericht im Gebiet eines
 Mitglieds erhoben werden, in dem die Bank eine Geschäftsstelle hat, einen Prozessbevollmächtigten ernannt oder Schuldtitel ausgegeben oder garantiert hat. Es dürfen
@@ -863,19 +878,18 @@ es sei denn, dass die Bank auf diese Immunität verzichtet;
 
 (ii) geniessen, wenn sie nicht einheimische Staatsangehörige sind, die gleiche
 Befreiung von Einwanderungsbeschränkungen, von der Registrierungspflicht für Ausländer und von staatlichen Dienstverpflichtungen und die
-gleichen Erleichterungen bezüglich Devisenbeschränkungen, wie sie die
-Mitglieder den Vertretern, Beamten und Angestellten vergleichbaren Rangs
-anderer Mitglieder einräumen;
-(iii) geniessen bezüglich Reiseerleichterungen die gleiche Behandlung, wie sie
-die Mitglieder den Vertretern, Beamten und Angestellten vergleichbaren
-Rangs anderer Mitglieder gewähren.
-
 22
 
 Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
+gleichen Erleichterungen bezüglich Devisenbeschränkungen, wie sie die
+Mitglieder den Vertretern, Beamten und Angestellten vergleichbaren Rangs
+anderer Mitglieder einräumen;
+(iii) geniessen bezüglich Reiseerleichterungen die gleiche Behandlung, wie sie
+die Mitglieder den Vertretern, Beamten und Angestellten vergleichbaren
+Rangs anderer Mitglieder gewähren.
 Abschnitt 9: Abgabenbefreiung
 (a) Die Bank, ihre Vermögenswerte, ihr Eigentum, ihr Einkommen und ihre
 durch dieses Abkommen erlaubten Operationen und Transaktionen sind von
@@ -904,7 +918,12 @@ ist.
 Abschnitt 10: Anwendung des Artikels
 Jedes Mitglied hat diejenigen Massnahmen zu treffen, die in seinen eigenen Gebieten erforderlich sind, um durch eigene Gesetze die in diesem Artikel niedergelegten
 Grundsätze in Kraft zu setzen, es hat die Bank über die einzelnen von ihr getroffenen Massnahmen zu unterrichten.
+23
+
+0.979.2
 Art. VIII
+
+Wirtschaftliche und technische Zusammenarbeit
 
 Änderungen des Abkommens
 
@@ -912,14 +931,8 @@ Art. VIII
 einem Mitglied, einem Gouverneur oder den Direktoren ausgehen, sind dem
 Vorsitzenden des Gouverneursrats zuzuleiten, der sie dem Rat vorlegt. Wird
 die vorgeschlagene Änderung vom Rat genehmigt, so hat die Bank durch
-23
-
-0.979.2
-
-Wirtschaftliche und technische Zusammenarbeit
-
 Rundschreiben oder Telegramm alle Mitglieder zu befragen, ob sie die vorgeschlagene Änderung annehmen. Haben drei Fünftel der Mitglieder, die
-fünfundachtzig Prozent5 der Gesamtstimmenzahl vertreten, die vorgeschlagene Änderung angenommen, so hat die Bank diese Tatsache durch eine an
+fünfundachtzig Prozent6 der Gesamtstimmenzahl vertreten, die vorgeschlagene Änderung angenommen, so hat die Bank diese Tatsache durch eine an
 alle Mitglieder gerichtete formelle Mitteilung zu bestätigen.
 (b) Unbeschadet der Bestimmung des vorstehenden Absatzes (a) ist die Annahme durch alle Mitglieder erforderlich für den Fall einer Änderung
 (i) des Rechts zum Austritt aus der Bank gemäss Artikel VI Abschnitt 1;
@@ -946,10 +959,7 @@ Schiedsgericht zu unterbreiten. Ein Schiedsrichter wird von der Bank und
 der zweite von dem beteiligten Land ernannt, der Obmann des Schiedsgerichts wird, sofern die Parteien nicht anders übereinkommen, von dem
 Präsidenten des Ständigen Internationalen Gerichtshofes oder einer anderen
 durch Verfügung der Bank bestimmten Instanz ernannt. Der Obmann hat
-Vollmacht, alle Verfahrensfragen zu regeln, über die die Parteien sich nicht
-zu einigen vermögen.
-
-5
+6
 
 24
 
@@ -958,9 +968,11 @@ Fünftel» gesetzt.
 
 Internationale Bank für Wiederaufbau und Entwicklung
 
-Art. X
-
 0.979.2
+
+Vollmacht, alle Verfahrensfragen zu regeln, über die die Parteien sich nicht
+zu einigen vermögen.
+Art. X
 
 Stillschweigende Zustimmung
 
@@ -998,15 +1010,14 @@ Preises jedes ihrer Anteile in Gold oder US-Dollar zu überweisen. Diese
 Zahlung angerechnet. Die Regierung der Vereinigten Staaten von Amerika
 hat diese Beträge auf einem besonderen Depositenkonto zu vereinnahmen
 und dem Gouverneursrat der Bank zu überweisen, sobald die Eröffnungssitzung gemäss Abschnitt 3 dieses Artikels einberufen worden ist. Ist dieses
-Abkommen nicht bis zum 31. Dezember 1945 in Kraft getreten, so hat die
-Regierung der Vereinigten Staaten von Amerika diese Beträge den Regierungen, die sie überwiesen haben, zurückzuerstatten.
-
 25
 
 0.979.2
 
 Wirtschaftliche und technische Zusammenarbeit
 
+Abkommen nicht bis zum 31. Dezember 1945 in Kraft getreten, so hat die
+Regierung der Vereinigten Staaten von Amerika diese Beträge den Regierungen, die sie überwiesen haben, zurückzuerstatten.
 (e) Die Unterzeichnung dieses Abkommens steht bis zum 31. Dezember 1945 in
 Washington den Regierungen der im Anhang A angeführten Länder offen.
 (f) Nach dem 31. Dezember 1945 steht die Unterzeichnung dieses Abkommens
@@ -1203,7 +1214,7 @@ diesen Stimmen gewählt.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Geltungsbereich am 14. April 20116
+Geltungsbereich am 14. April 20117
 Vertragsstaaten
 
 Ratifikation
@@ -1365,11 +1376,11 @@ Dominica
 1952
 29. September 1980
 
-6
+7
 
 30
 
-Diese Veröffentlichung ergänzt die früheren in AS 1992 2675, 2005 2111 und 2011 2237.
+Diese Veröffentlichung ergänzt die früheren in AS 1992 2646, 2005 2111 und 2011 2237.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 

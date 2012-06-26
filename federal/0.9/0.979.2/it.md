@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 luglio 1944 (con. All.)"
 lang: "it"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20110414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20110414-it-pdf-a.pdf"
+version: "2012-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20120627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20120627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 14 aprile 2011)
+(Stato 27 giugno 2012)
 
 I Governi nel nome dei quali è firmato il presente Accordo convengono quanto
 segue:
@@ -583,7 +583,14 @@ retribuiti dalla Banca; nondimeno, questa rimborsa loro le spese ragionevoli
 che ad essi incombono per il fatto di assistere alle riunioni della Banca.
 (h) Il Consiglio dei Governatori fissa la retribuzione accordata ai Direttori esecutivi, come pure il trattamento e le condizioni del contratto del Presidente.
 Sezione 3: Voto
-(a) Ogni Stato membro dispone di duecentocinquanta voti, più un voto supplementare per ogni parte di capitale detenuta.
+(a)5 Il numero di voti di ogni Stato membro corrisponde alla somma dei suoi voti
+di base e dei voti per ogni parte di capitale detenuta.
+(i) Il numero di voti di base assegnato a ogni Stato membro corrisponde al
+risultato di una equa ripartizione tra tutti gli Stati membri del 5,55 per
+cento della somma complessiva dei voti di tutti gli Stati membri, a condizione che non vi siano voti di base frazionari.
+(ii) Il numero di voti per ogni parte di capitale detenuta assegnato a ogni
+Stato membro corrisponde alla cifra risultante dalla distribuzione di un
+voto per ogni parte di capitale detenuta.
 (b) Salvo nei casi specialmente previsti, le questioni sottoposte alla Banca sono
 decise a maggioranza dei voti espressi.
 Sezione 4: Direttori esecutivi
@@ -592,13 +599,11 @@ Banca e, a tal fine, esercitano i poteri loro delegati dal Consiglio dei Governa
 (b) I Direttori esecutivi che non sono obbligatoriamente Governatori, sono dodici, di cui
 (i) cinque sono nominati, mediante nomina da parte di ciascuno dei cinque
 Stati membri che possiedono il maggior numero di parti;
-(ii) sette sono eletti, conformemente all’allegato B, da tutti i Governatori
-diversi da quelli nominati dai cinque Stati membri menzionati in precedenza sotto (i).
-Ai fini dell’applicazione del presente paragrafo, s’intendono per «Stati membri» gli
-Stati enumerati nell’allegato A, sia che si tratti di Stati originari, sia che si tratti di
-Stati divenuti membri in applicazione dell’articolo II, sezione 1 (b). Ove altri Stati
-divengano membri, il Consiglio dei Governatori può, alla maggioranza di quattro
-quinti dei voti attribuiti, accrescere il numero totale dei Direttori esecutivi, aumentando il numero dei Direttori esecutivi da eleggere.
+
+5
+
+Nuovo testo giusta la Dec. del Consiglio dei Governatori del 30 gen. 2009, in vigore dal
+27 giu. 2012 (RU 2012 3545).
 
 13
 
@@ -606,6 +611,13 @@ quinti dei voti attribuiti, accrescere il numero totale dei Direttori esecutivi,
 
 Cooperazione economica e tecnica
 
+(ii) sette sono eletti, conformemente all’allegato B, da tutti i Governatori
+diversi da quelli nominati dai cinque Stati membri menzionati in precedenza sotto (i).
+Ai fini dell’applicazione del presente paragrafo, s’intendono per «Stati membri» gli
+Stati enumerati nell’allegato A, sia che si tratti di Stati originari, sia che si tratti di
+Stati divenuti membri in applicazione dell’articolo II, sezione 1 (b). Ove altri Stati
+divengano membri, il Consiglio dei Governatori può, alla maggioranza di quattro
+quinti dei voti attribuiti, accrescere il numero totale dei Direttori esecutivi, aumentando il numero dei Direttori esecutivi da eleggere.
 I Direttori esecutivi sono nominati o eletti ogni due anni.
 (c) Ogni Direttore esecutivo designa un supplente che ha pieni poteri, in sua
 assenza per agire in suo luogo e vece. Quando siano presenti i Direttori
@@ -634,8 +646,14 @@ assistere a qualsiasi riunione dei Direttori esecutivi in cui sia presa in consi
 che lo concerna particolarmente.
 (i)
 
+14
+
 I Direttori esecutivi possono nominare i comitati che ritengano opportuni. La
 partecipazione a tali comitati non è riservata ai Governatori, ai Direttori esecutivi o ai loro supplenti.
+
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
+
+0.979.2
 
 Sezione 5: Presidente e personale
 (a) I Direttori esecutivi scelgono un Presidente (President), che non sia Governatore, Direttore esecutivo o supplente. Il Presidente dirige le riunioni dei
@@ -643,13 +661,6 @@ Direttori esecutivi ma non partecipa alle votazioni, salvo in caso di uguaglianz
 parte, senza diritto di voto, alle riunioni del Consiglio dei Governatori. Il
 presidente cessa di esercitare le sue funzioni quando così sia deciso dai
 Direttori esecutivi.
-
-14
-
-Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
-
-0.979.2
-
 (b) Il Presidente è il capo dei servizi della Banca e gestisce gli affari correnti
 secondo le istruzioni dei Direttori esecutivi. Sotto il controllo generale dei
 Direttori esecutivi, egli organizza i servizi, e nomina e revoca gli agenti
@@ -679,13 +690,7 @@ Governatore che rappresenta lo Stato membro sui cui territori il progetto dev’
 attuato, come pure uno o più tecnici della Banca.
 Sezione 8: Relazioni con altri organismi internazionali
 (a) Nel quadro del presente Accordo, la Banca coopera con ogni organizzazione
-internazionale generale, come pure con le organizzazioni pubbliche internazionali che abbiano funzioni specializzate negli ambiti connessi. Le intese
-in vista di tale cooperazione possono, in quanto implichino una modifica di
-una clausola qualsiasi del presente Accordo, essere realizzate soltanto in
-seguito a un emendamento apportato a tale Accordo, conformemente
-all’articolo VIII.
-(b) Nel decidere su domande di mutuo o di garanzia relative a questioni di competenza di un organismo internazionale appartenente a una delle categorie
-specificate nel paragrafo precedente e in cui la partecipazione dei membri
+internazionale generale, come pure con le organizzazioni pubbliche inter-
 
 15
 
@@ -693,6 +698,13 @@ specificate nel paragrafo precedente e in cui la partecipazione dei membri
 
 Cooperazione economica e tecnica
 
+nazionali che abbiano funzioni specializzate negli ambiti connessi. Le intese
+in vista di tale cooperazione possono, in quanto implichino una modifica di
+una clausola qualsiasi del presente Accordo, essere realizzate soltanto in
+seguito a un emendamento apportato a tale Accordo, conformemente
+all’articolo VIII.
+(b) Nel decidere su domande di mutuo o di garanzia relative a questioni di competenza di un organismo internazionale appartenente a una delle categorie
+specificate nel paragrafo precedente e in cui la partecipazione dei membri
 della Banca è preponderante, quest’ultima prende in considerazione le opinioni e le raccomandazioni di tale organismo.
 Sezione 9: Sede degli uffici
 (a) La sede centrale della Banca è installata sul territorio dello Stato membro
@@ -722,18 +734,17 @@ offra adeguata protezione.
 Sezione 12: Sostituzione della moneta con effetti
 In sostituzione di qualsiasi parte della moneta di uno Stato membro che debba essere
 versata alla Banca, conformemente all’articolo II, sezione 7 (i) o che sia destinata ad
-ammortizzare un mutuo contratto in tale moneta, e di cui la Banca non necessiti per
-le proprie operazioni, la Banca accetta buoni o impegni similari emessi dal Governo
-dello Stato membro o dal depositario da questi designato; tali effetti non sono cedibili, non producono interessi e sono pagabili a vista per il loro valore nominale
-mediante accreditamento sul conto aperto a favore della Banca presso il depositario
-designato.
-
 16
 
 Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
+ammortizzare un mutuo contratto in tale moneta, e di cui la Banca non necessiti per
+le proprie operazioni, la Banca accetta buoni o impegni similari emessi dal Governo
+dello Stato membro o dal depositario da questi designato; tali effetti non sono cedibili, non producono interessi e sono pagabili a vista per il loro valore nominale
+mediante accreditamento sul conto aperto a favore della Banca presso il depositario
+designato.
 Sezione 13: Pubblicazione di rapporti e comunicazione d’informazioni
 (a) La Banca pubblica un rapporto annuale contenente una situazione sottoposta
 a perizia dei suoi conti e fa pervenire, a intervalli non eccedenti tre mesi, un
@@ -767,18 +778,18 @@ data in cui è ricevuta la notifica.
 Sezione 2: Sospensione di uno Stato membro
 Se uno Stato membro contravviene a uno dei suoi obblighi nei confronti della Banca,
 questa può sospenderlo in seguito a decisione presa da una maggioranza di Governatori che rappresenti la maggioranza del numero dei voti. Lo Stato membro così
-sospeso perde automaticamente la sua qualità di Stato membro dopo la data della
-sospensione, salvo che sia adottata, alla stessa maggioranza, una decisione tendente
-a riabilitarlo.
-Durante la sua sospensione, lo Stato membro non è autorizzato a esercitare alcun
-diritto ai sensi del presente Accordo, salvo quello di recedere, ma rimane vincolato a
-tutti gli obblighi degli Stati membri.
 17
 
 0.979.2
 
 Cooperazione economica e tecnica
 
+sospeso perde automaticamente la sua qualità di Stato membro dopo la data della
+sospensione, salvo che sia adottata, alla stessa maggioranza, una decisione tendente
+a riabilitarlo.
+Durante la sua sospensione, lo Stato membro non è autorizzato a esercitare alcun
+diritto ai sensi del presente Accordo, salvo quello di recedere, ma rimane vincolato a
+tutti gli obblighi degli Stati membri.
 Sezione 3: Cessazione dell’affiliazione al Fondo Monetario Internazionale
 Ogni Stato che cessi d’essere affiliato al Fondo Monetario Internazionale cessa
 automaticamente, tre mesi dopo, d’essere membro della Banca, salvo che questa
@@ -812,19 +823,18 @@ in precedenza sotto (b) ecceda il totale degli impegni risultante dai
 mutui o dalle garanzie indicate in precedenza sotto (c) (i), fino al
 momento in cui l’ex-Stato membro abbia incassato il prezzo integrale di
 riscatto.
-(iii) I pagamenti sono effettuati nella moneta del Paese beneficiario o, a
-scelta della Banca, in oro.
-(iv) Se la Banca ha subito perdite a causa di garanzie, di partecipazioni a
-mutui o di mutui pendenti alla data in cui il Governo ha cessato d’essere
-membro, e se l’ammontare di tali perdite eccede, a quella data,
-l’ammontare della riserva costituita per farvi fronte, tale Governo è
-
 18
 
 Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
+(iii) I pagamenti sono effettuati nella moneta del Paese beneficiario o, a
+scelta della Banca, in oro.
+(iv) Se la Banca ha subito perdite a causa di garanzie, di partecipazioni a
+mutui o di mutui pendenti alla data in cui il Governo ha cessato d’essere
+membro, e se l’ammontare di tali perdite eccede, a quella data,
+l’ammontare della riserva costituita per farvi fronte, tale Governo è
 tenuto a rimborsare, a richiesta, l’ammontare a concorrenza del quale il
 prezzo di riscatto delle sue parti sarebbe stato ridotto, se fosse stato
 tenuto conto di dette perdite al momento della determinazione del prezzo di riscatto. Inoltre, l’ex-Stato membro rimane soggetto a qualsiasi
@@ -859,17 +869,17 @@ di quella assicurata ai creditori titolari di crediti diretti.
 al capitale della Banca prima che:
 (i) tutte le obbligazioni nei confronti dei creditori siano state adempite o
 abbiano fatto oggetto di accantonamenti; e
-(ii) una maggioranza dei Governatori che rappresenti la maggioranza dei
-voti attribuiti abbia deciso di procedere a una ripartizione.
-(f) Ove una decisione di effettuare una ripartizione sia stata adottata nel modo
-menzionato in precedenza sotto (e), i Direttori esecutivi possono, alla maggioranza di due terzi, procedere a ripartizioni successive degli attivi della
-Banca tra gli Stati membri, fino a che tutti gli attivi siano stati distribuiti.
 19
 
 0.979.2
 
 Cooperazione economica e tecnica
 
+(ii) una maggioranza dei Governatori che rappresenti la maggioranza dei
+voti attribuiti abbia deciso di procedere a una ripartizione.
+(f) Ove una decisione di effettuare una ripartizione sia stata adottata nel modo
+menzionato in precedenza sotto (e), i Direttori esecutivi possono, alla maggioranza di due terzi, procedere a ripartizioni successive degli attivi della
+Banca tra gli Stati membri, fino a che tutti gli attivi siano stati distribuiti.
 Tale ripartizione non può intervenire prima che siano stati liquidati tutti i
 crediti pendenti della Banca nei confronti di ogni Stato membro.
 (g) Prima di qualsiasi ripartizione degli attivi, i Direttori esecutivi determinano
@@ -907,19 +917,18 @@ Allo scopo di mettere la Banca in grado di adempiere le funzioni affidatele, son
 accordate alla Banca sui territori di ogni Stato membro lo statuto giuridico, le immunità e i privilegi definiti nel presente articolo.
 Sezione 2: Statuto giuridico della Banca
 La Banca ha personalità giuridica completa e, in particolare, la capacità:
+20
+
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
+
 (i)
+
+0.979.2
 
 di stipulare contratti;
 
 (ii) di acquistare e alienare beni mobili e immobili;
 (iii) di essere parte in giudizio.
-
-20
-
-Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
-
-0.979.2
-
 Sezione 3: Situazione della Banca dal punto di vista delle azioni giudiziarie
 La Banca può essere convenuta soltanto dinanzi a un tribunale che abbia giurisdizione sui territori di uno Stato membro in cui essa possieda un ufficio, abbia designato
 un agente incaricato di ricevere notifiche o ingiunzioni, oppure in cui abbia emesso o
@@ -1000,14 +1009,13 @@ comunicata al Presidente del Consiglio dei Governatori, che la sottopone a
 detto Consiglio. Se l’emendamento proposto è approvato dal Consiglio, la
 Banca chiede, mediante lettera o telegramma circolare, a tutti gli Stati
 membri se accettano tale progetto di emendamento. Ove i tre quinti degli
-Stati membri che rappresentino l’85 per cento5 dei voti attribuiti abbiano
+Stati membri che rappresentino l’85 per cento6 dei voti attribuiti abbiano
 
-5
+6
 
 22
 
-L’espressione: «quattro quinti» è stata sostituita con quella: «85 per cento», in virtù di un
-emendamento entrato in vigore il 16 feb. 1989.
+L’espr.: «quattro quinti» è stata sostituita con quella: «85 per cento», in virtù di un emendamento entrato in vigore il 16 feb. 1989.
 
 Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
@@ -1294,7 +1302,7 @@ tali voti.
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione il 14 aprile 20116
+Campo d’applicazione il 14 aprile 20117
 Stati partecipanti
 
 Ratifica
@@ -1379,7 +1387,7 @@ Cipro
 18 giugno
 21 dicembre
 
-6
+7
 
 28
 
@@ -1463,9 +1471,9 @@ Entrata in vigore
 1° luglio
 21 dicembre
 
-RU 1992 2674, 2005 2111 e 2011 2337.
+RU 1992 2646, 2005 2111 e 2011 2337.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 1955
 1991
