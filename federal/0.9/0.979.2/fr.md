@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuts de la Banque internationale pour la Reconstruction et le Développement, du 22 juillet 1944 (avec annexes)"
 lang: "fr"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20110414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20110414-fr-pdf-a.pdf"
+version: "2012-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20120627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20120627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvés par l’Assemblée fédérale le 4 octobre 19912
 Signés et acceptés par la Suisse le 29 mai 1992
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 14
+(Etat le 27
 
-avril 2011)
+juin 2012)
 
 Les Gouvernements aux noms desquels est signé le présent Accord conviennent de
 ce qui suit:
@@ -561,16 +561,21 @@ seront pas rémunérés par la Banque; cependant, celle-ci leur remboursera les
 frais raisonnables qui leur incomberont du fait de leur assistance aux réunions de la Banque.
 (h) Le Conseil des Gouverneurs fixera la rémunération à allouer aux Administrateurs ainsi que le traitement et les conditions du contrat du Président.
 Section 3: Vote
-(a) Tout Etat-membre disposera de deux cent cinquante voix, plus une voix supplémentaire pour chaque part de capital détenue.
+(a)5 Le pouvoir de vote de chaque membre se compose de la somme de ses voix
+de base et de ses voix proportionnelles.
+(i) Les voix de base de chaque membre se composent du nombre de voix
+résultant de la répartition égale entre tous les membres de 5,55 % du
+pouvoir de vote total de tous les membres, étant entendu qu’il n’y a pas
+de voix de base fractionnelle.
+(ii) Le nombre de voix proportionnelles de chaque membre est égal au
+nombre de parts détenues par ce membre.
 (b) Sauf dans les cas spécialement prévus, toutes les questions soumises à la
 Banque seront décidées à la majorité des voix exprimées.
-Section 4: Administrateurs
-(a) Les Administrateurs seront chargés de la conduite des opérations générales
-de la Banque et, à cet effet, exerceront tous les pouvoirs à eux délégués par
-le Conseil des Gouverneurs.
-(b) Les Administrateurs qui ne seront pas obligatoirement des Gouverneurs, seront au nombre de douze, dont:
-(i) Cinq seront nommés, à raison d’une nomination par chacun des cinq
-Etats-membres qui possèdent le plus grand nombre de parts;
+
+5
+
+Nouvelle teneur selon la D du Conseil des gouverneurs du 30 janv. 2009, en vigueur
+depuis le 27 juin 2012 (RO 2012 3545).
 
 13
 
@@ -578,6 +583,13 @@ Etats-membres qui possèdent le plus grand nombre de parts;
 
 Institutions de Bretton Woods
 
+Section 4: Administrateurs
+(a) Les Administrateurs seront chargés de la conduite des opérations générales
+de la Banque et, à cet effet, exerceront tous les pouvoirs à eux délégués par
+le Conseil des Gouverneurs.
+(b) Les Administrateurs qui ne seront pas obligatoirement des Gouverneurs, seront au nombre de douze, dont:
+(i) Cinq seront nommés, à raison d’une nomination par chacun des cinq
+Etats-membres qui possèdent le plus grand nombre de parts;
 (ii) Sept seront élus, conformément à l’annexe B, par tous les Gouverneurs
 autres que ceux nommés par les cinq Etats-membres visés ci-dessus
 sous (i).
@@ -610,18 +622,19 @@ son élection. Tout Administrateur usera en bloc des voix dont il disposera.
 (h) Le Conseil des Gouverneurs adoptera des règles aux termes desquelles un
 Etat-membre non habilité à nommer un Administrateur dans les conditions
 prévues ci-dessus sous (b) pourra désigner un représentant pour assister à
-toute réunion des Administrateurs où sera prise en considération une requête
-présentée par cet Etat-membre ou une question l’affectant particulièrement.
-(i)
 
 14
-
-Les Administrateurs peuvent nommer tels comités qu’ils jugent opportuns.
-La participation à ces comités n’est pas réservée aux Gouverneurs, aux Administrateurs ou à leurs suppléants.
 
 Banque internationale pour la reconstruction et le Développement
 
 0.979.2
+
+toute réunion des Administrateurs où sera prise en considération une requête
+présentée par cet Etat-membre ou une question l’affectant particulièrement.
+(i)
+
+Les Administrateurs peuvent nommer tels comités qu’ils jugent opportuns.
+La participation à ces comités n’est pas réservée aux Gouverneurs, aux Administrateurs ou à leurs suppléants.
 
 Section 5: Président et personnel
 (a) Les Administrateurs choisiront un Président (Président) pris en dehors des
@@ -650,8 +663,6 @@ remboursés des frais raisonnables qui leur incomberont du fait de la Banque.
 Section 7: Comités des prêts
 Les Comités chargés des rapports sur les prêts, au titre de l’art. III, section 4, seront
 nommés par la Banque. Chacun de ces Comités comprendra un expert choisi par le
-Gouverneur représentant l’Etat-membre sur les territoires duquel le projet devra être
-réalisé ainsi qu’un ou plusieurs techniciens de la Banque.
 
 15
 
@@ -659,6 +670,8 @@ réalisé ainsi qu’un ou plusieurs techniciens de la Banque.
 
 Institutions de Bretton Woods
 
+Gouverneur représentant l’Etat-membre sur les territoires duquel le projet devra être
+réalisé ainsi qu’un ou plusieurs techniciens de la Banque.
 Section 8: Relations avec d’autres organismes internationaux
 (a) Dans le cadre du présent Accord, la Banque coopérera avec toute organisation internationale générale ainsi qu’avec les organisations publiques internationales ayant des fonctions spécialisées dans des domaines connexes.
 Tous arrangements en vue d’une telle coopération ne pourront, s’ils impliquent une modification d’une clause quelconque du présent Accord, être réalisés qu’à la suite d’un amendement audit Accord, conformément à
@@ -688,8 +701,7 @@ son siège central et quarante pour cent au moins seront confiés aux dépositai
 de ces dépositaires devant détenir, à l’origine, une quantité d’or au moins
 égale à celle qui aura été versée en règlement du prix des parts par l’Etatmembre qui a désigné ledit dépositaire. Toutefois, tous les transferts d’or
 auxquels procédera la Banque seront effectués compte tenu des frais de
-transport et des besoins probables de la Banque. Dans les circonstances graves, les Administrateurs pourront transférer tout ou partie des avoirs-or de la
-Banque en tout lieu offrant une protection convenable.
+transport et des besoins probables de la Banque. Dans les circonstances gra-
 
 16
 
@@ -697,6 +709,8 @@ Banque internationale pour la reconstruction et le Développement
 
 0.979.2
 
+ves, les Administrateurs pourront transférer tout ou partie des avoirs-or de la
+Banque en tout lieu offrant une protection convenable.
 Section 12: Substitution d’effets à la monnaie
 En remplacement de toute partie de la monnaie d’un Etat-membre à verser à la
 Banque, conformément à l’art. II, section 7 (i) ou destinée à amortir un prêt contracté dans cette monnaie, et dont la Banque n’a pas besoin pour ses opérations, celle-ci
@@ -735,7 +749,6 @@ Section 1: Droit dévolu aux Etats-membres de se retirer de la Banque
 Tout Etat-membre pourra se retirer à tout moment de la Banque, en lui notifiant par
 écrit sa décision à son siège central. Le retrait prendra effet à la date de réception de
 la notification.
-
 17
 
 0.979.2
@@ -957,7 +970,7 @@ Amendements
 (a) Toute proposition tendant à apporter des modifications au présent Accord,
 qu’elle émane d’un Etat-membre, d’un Gouverneur ou des Administrateurs,
 sera communiquée au Président du Conseil des Gouverneurs qui la soumettra audit Conseil. Si l’amendement proposé est approuvé par le Conseil, la
-Banque demandera, par lettre ou télégramme circulaire, à tous les Etatsmembres, s’ils acceptent ce projet d’amendement. Quand les trois cinquièmes des Etats-membres, disposant des 85 pour cent des voix5 attribuées
+Banque demandera, par lettre ou télégramme circulaire, à tous les Etatsmembres, s’ils acceptent ce projet d’amendement. Quand les trois cinquièmes des Etats-membres, disposant des 85 pour cent des voix6 attribuées
 auront accepté l’amendement proposé, la Banque en donnera acte par une
 communication officielle à tous les Etats-membres.
 (b) Nonobstant l’al. (a) ci-dessus, l’acceptation par tous les Etats-membres est
@@ -986,7 +999,7 @@ l’estime nécessaire, agir sur la base de la décision des Administrateurs.
 membre, ou entre la Banque et un Etat-membre durant la suspension permanente des opérations de la Banque, ce désaccord sera soumis à l’arbitrage
 d’un tribunal de trois arbitres, comprenant un arbitre nommé par la Banque,
 un arbitre désigné par l’Etat-membre et un sur-arbitre qui, à moins que les
-5
+6
 
 Les mots «quatre cinquièmes» ont été remplacés par les mots «85 pour cent» en vertu
 d’un amendement entré en vigueur le 16 fév. 1989.
@@ -1237,10 +1250,10 @@ réserve qu’après l’élection de six personnes, la septième pourra être �
 
 Banque internationale pour la reconstruction et le Développement
 
-Champ d’application le 14 avril 20116
+Champ d’application le 14 avril 20117
 Etats parties
 
-Acceptation7
+Acceptation8
 Déclaration de
 succession (S)
 
@@ -1316,9 +1329,9 @@ Chili
 20 novembre
 31 décembre
 
-6
-
 7
+
+8
 
 Entrée en vigueur
 
@@ -1430,7 +1443,7 @@ Entrée en vigueur
 1978
 1945
 
-RO 1992 2673, 2005 2111 et 2011 2237
+RO 1992 2646, 2005 2111 et 2011 2237
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 La date de l’acceptation est aussi la date de la signature.
