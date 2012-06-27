@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.11"
 title: "Geschäftsordnung des Verwaltungsgerichtes"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.11/versions/332/show_as_json"
+version: "2012-06-28"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.11/versions/979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsordnung des Verwaltungsgerichtes
 
-Vom 14. Januar 1977 (Stand 1. Januar 2009)
+Vom 14. Januar 1977 (Stand 28. Juni 2012)
 
 Das Verwaltungsgericht des Kantons Zug,
 
@@ -45,12 +45,15 @@ beschliesst:
 - 4. \* Erlass der Geschäftsordnung;
 - 5. \* Erlass der Verordnung über die Gebühren;
 - 6. \* Verabschiedung des Voranschlages zuhanden des Regierungsrates;
-- 7. \* Festsetzung der Besoldung der Beamten und Angestellten im Rahmen des Besoldungsgesetzes nach Anhörung des Personalamtes;
+- 7. \* Festsetzung der Besoldung der Mitarbeiterinnen und Mitarbeiter im Rahmen des Personalgesetzes.
 - 8. \* Erstattung des Rechenschaftsberichtes zuhanden des Kantonsrates;
 - 9. \* Beschlussfassung im Verkehr mit dem Kantonsrat und dem Regierungsrat;
 - 10. \* Beurteilung von grundsätzlichen Rechtsfragen, die ihm von einer Kammer oder vom Präsidenten vorgelegt werden.
+- 11. \* Aufsicht über die Schätzungskommission und Genehmigung der Geschäftsordnung der Schätzungskommission gemäss den §§ 61 Abs. 3 und 61a Abs. 4 des Planungs- und Baugesetzes[^2].
 
-<sup>2</sup> Für die Behandlung von Verwaltungsgeschäften ist das Gesamtgericht bei Anwesenheit von mindestens fünf Richtern beschlussfähig. Die Wahl der Beamten und Angestellten erfolgt nach den Vorschriften von § 26 des Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrates[^2]. \*
+<sup>2</sup> Für die Behandlung von Verwaltungsgeschäften ist das Gesamtgericht bei Anwesenheit von mindestens fünf Richtern beschlussfähig. Die Wahl der Beamten und Angestellten erfolgt nach den Vorschriften von § 26 des Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrates[^3]. \*
+
+<sup>3</sup> Die Anstellung der Mitarbeiterinnen und Mitarbeiter erfolgt nach den Vorschriften von § 4 ff. des Personalgesetzes[^4]. \*
 
 ###### § 4 Organisation
 
@@ -72,6 +75,7 @@ beschliesst:
 - 1. \* die Verwaltungsgerichtsbeschwerden, ausgenommen die der abgaberechtlichen und der fürsorgerechtlichen Kammer zugewiesenen;
 - 2. die Streitigkeiten vorwiegend vermögensrechtlicher Art nach kantonalem Recht gemäss § 76 des Verwaltungsrechtspflegegesetzes, ausgenommen Beschwerden gegen Verfügungen der Familienausgleichskassen (§ 76 Ziffer 1 des Verwaltungsrechtspflegegesetzes);
 - 3. \* die verwaltungsrechtlichen Klagen aus Streitigkeiten zwischen Körperschaften des öffentlichen Rechts sowie zwischen Privaten und Körperschaften des öffentlichen Rechts gemäss § 80 und § 81 des Verwaltungsrechtspflegegesetzes.
+- 4. \* Beschwerden und Haftüberprüfungen im Zusammenhang mit Entfernungs-, Fernhalte- und Zwangsmassnahmen gemäss §§ 64 ff. des Bundesgesetzes über die Ausländerinnen und Ausländer[^5] in Einzelrichterkompetenz.
 
 ###### § 6 Abgaberechtliche Kammer
 
@@ -131,11 +135,11 @@ beschliesst:
 
 <sup>1</sup> Der Präsident zieht ein Ersatzmitglied bei, wenn ein Mitglied des Gerichtes verhindert ist oder wenn es angezeigt erscheint, ein Ersatzmitglied mit besonderen Fachkenntnissen beizuziehen; im zweiten Fall ist das Einverständnis des zu ersetzenden Mitgliedes notwendig.
 
-###### § 13 Gerichtsschreiber
+###### § 13 Generalsekretär und Gerichtsschreiber \*
 
-<sup>1</sup> An den Sitzungen des Gerichtes und der Kammern nimmt ein Gerichtsschreiber teil; er führt das Protokoll und hat beratende Stimme mit dem Recht, Anträge zu stellen. Der Gerichtsschreiber redigiert die Entscheide. \*
+<sup>1</sup> Der Generalsekretär ist dem Präsidenten unterstellt. Er leitet die gesamte Tätigkeit der Gerichtskanzlei und ist der Gerichtsschreiber des Gesamtgerichts. \*
 
-<sup>2</sup> Der Generalsekretär und die weiteren Gerichtsschreiber sind dem Präsidenten unterstellt. Der Generalsekretär leitet die gesamte Tätigkeit der Kanzlei und ist Gerichtsschreiber des Gesamtgerichtes. \*
+<sup>2</sup> An den Sitzungen der einzelnen Kammern nimmt ein Gerichtsschreiber teil, der beratende Stimme und das Recht hat, Anträge zu stellen. Der Gerichtsschreiber ist für die Redaktion der Entscheide der entsprechenden Kammer verantwortlich. \*
 
 <sup>3</sup> … \*
 
@@ -149,7 +153,7 @@ beschliesst:
 
 <sup>2</sup> Die Auditoren können im Verfahren vor Einzelrichter und im Beweisverfahren zur Protokollführung beigezogen werden.
 
-<sup>3</sup> Die Vorschriften der Geschäftsordnung des Obergerichtes für die Gerichtskanzlei, die die Auditoren betreffen, sind sinngemäss anwendbar.[^3]
+<sup>3</sup> Die Vorschriften der Geschäftsordnung des Obergerichtes für die Gerichtskanzlei, die die Auditoren betreffen, sind sinngemäss anwendbar.[^6]
 
 # 2. Geschäftsgang
 
@@ -180,13 +184,13 @@ beschliesst:
 
 <sup>3</sup> Der Referent unterbreitet dem Gericht einen schriftlichen Antrag oder einen Urteilsentwurf.
 
-###### § 20 Beurteilung im Dreier- oder Fünferverfahren
+###### § 20 Beurteilung als Einzelrichter, in Dreier- oder Fünferbesetzung \*
 
 <sup>1</sup> Die verwaltungsrechtliche Kammer urteilt in Fünferbesetzung, über Administrativmassnahmen gemäss SVG in Dreierbesetzung. \*
 
-<sup>2</sup> Die abgaberechtliche Kammer und die sozialversicherungsrechtliche Kammer urteilen in Dreierbesetzung, sofern nicht ein Mitglied der Dreierkammer die Beurteilung in Fünferbesetzung verlangt. \*
+<sup>2</sup> Die abgaberechtliche, die sozialversicherungsrechtliche und die fürsorgerechtliche Kammer urteilen in Dreierbesetzung, sofern nicht ein Mitglied der Dreierkammer die Beurteilung in Fünferbesetzung verlangt. \*
 
-<sup>3</sup> Die fürsorgerechtliche Kammer urteilt in Dreierbesetzung. \*
+<sup>3</sup> Sind die Voraussetzungen für ein Nichteintreten auf eine Beschwerde, eine Klage oder einen Rekurs offensichtlich erfüllt, so kann die Beurteilung durch den Einzelrichter erfolgen. \*
 
 ###### § 21 Vollmacht
 
@@ -276,7 +280,7 @@ beschliesst:
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat[^4] in Kraft. Sie gilt auch für die bereits anhängigen Verfahren.
+<sup>1</sup> Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat[^7] in Kraft. Sie gilt auch für die bereits anhängigen Verfahren.
 
 <sup>2</sup> Diese Geschäftsordnung ist in die Gesetzessammlung aufzunehmen.
 
@@ -319,6 +323,16 @@ GS 21, 3
 | 23.10.2007 | 01.01.2008 | § 7<sup>bis</sup> Abs. 1 | geändert | GS 29, 681 |
 | 23.10.2007 | 01.01.2008 | § 13 Abs. 2 | geändert | GS 29, 681 |
 | 31.10.2008 | 01.01.2009 | § 6 Abs. 1, 3. | eingefügt | GS 30, 57 |
+| 31.01.2012 | 28.06.2012 | § 3 Abs. 1, 7. | geändert | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 3 Abs. 1, 11. | eingefügt | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 3 Abs. 3 | eingefügt | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 5 Abs. 1, 4. | eingefügt | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 13 | Titel geändert | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 13 Abs. 1 | geändert | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 13 Abs. 2 | geändert | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 20 | Titel geändert | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 20 Abs. 2 | geändert | GS 31, 575 |
+| 31.01.2012 | 28.06.2012 | § 20 Abs. 3 | geändert | GS 31, 575 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -333,15 +347,19 @@ GS 21, 3
 | § 3 Abs. 1, 5. | 07.11.1991 | 26.03.1992 | geändert | GS 24, 21 |
 | § 3 Abs. 1, 6. | 07.11.1991 | 26.03.1992 | geändert | GS 24, 21 |
 | § 3 Abs. 1, 7. | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
+| § 3 Abs. 1, 7. | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
 | § 3 Abs. 1, 8. | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
 | § 3 Abs. 1, 9. | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
 | § 3 Abs. 1, 10. | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
+| § 3 Abs. 1, 11. | 31.01.2012 | 28.06.2012 | eingefügt | GS 31, 575 |
 | § 3 Abs. 2 | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
+| § 3 Abs. 3 | 31.01.2012 | 28.06.2012 | eingefügt | GS 31, 575 |
 | § 4 Abs. 1, 4. | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
 | § 4 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 4 Abs. 3 | 31.10.1996 | 28.11.1996 | aufgehoben | GS 25, 451 |
 | § 5 Abs. 1, 1. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 5 Abs. 1, 3. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 5 Abs. 1, 4. | 31.01.2012 | 28.06.2012 | eingefügt | GS 31, 575 |
 | § 6 Abs. 1, 3. | 31.10.2008 | 01.01.2009 | eingefügt | GS 30, 57 |
 | § 7 Abs. 1, 3. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 7<sup>bis</sup> | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
@@ -350,15 +368,24 @@ GS 21, 3
 | § 9 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 10 Abs. 1 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 10 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 13 | 31.01.2012 | 28.06.2012 | Titel geändert | GS 31, 575 |
 | § 13 Abs. 1 | 07.11.1991 | 26.03.1992 | geändert | GS 24, 21 |
+| § 13 Abs. 1 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
 | § 13 Abs. 2 | 23.10.2007 | 01.01.2008 | geändert | GS 29, 681 |
+| § 13 Abs. 2 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
 | § 13 Abs. 3 | 07.11.1991 | 26.03.1992 | aufgehoben | GS 24, 21 |
+| § 20 | 31.01.2012 | 28.06.2012 | Titel geändert | GS 31, 575 |
 | § 20 Abs. 1 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 20 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 20 Abs. 2 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
 | § 20 Abs. 3 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 20 Abs. 3 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
 | § 25 Abs. 4 | 29.01.2004 | 09.04.2004 | geändert | GS 28, 55 |
 
 [^1]: BGS 162.1
-[^2]: BGS 151.1
-[^3]: BGS 161.113
-[^4]: Vom Kantonsrat genehmigt am 27. Jan. 1977 (GS 21, 11), am 26. März 1992 (GS 24, 23) und am 28. Nov.1996 (GS 25, 453).
+[^2]: BGS 721.11
+[^3]: BGS 151.1
+[^4]: BGS 154.21
+[^5]: SR 142.20
+[^6]: BGS 161.113
+[^7]: Vom Kantonsrat genehmigt am 27. Jan. 1977 (GS 21, 11), am 26. März 1992 (GS 24, 23) und am 28. Nov.1996 (GS 25, 453).
