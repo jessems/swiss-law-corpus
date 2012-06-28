@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "812.10"
-title: "Verordnung über den Suchtmittelmissbrauch"
+title: "Verordnung über suchtbedingte Abhängigkeiten"
 lang: "de"
-version: "1996-12-01"
-source: "https://www.lexfind.ch/tolv/96949/de"
+version: "2012-06-29"
+source: "https://www.lexfind.ch/tolv/96950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19084"
 format: "pdf"
 ---
@@ -13,71 +13,83 @@ format: "pdf"
 -1-
 
 Verordnung
-über den Suchtmittelmissbrauch
-vom 20. November 1996
+über suchtbedingte Abhängigkeiten
+vom 30. Mai 2012
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz vom 18. März 1994 über die
-Krankenversicherung (KVG);
-eingesehen das Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel
-(BetmG) und dessen Ausführungsverordnungen;
-eingesehen das Bundesgesetz vom 18. September 1970 über die Bekämpfung
-übertragbarer Krankheiten (Epidemiengesetz);
-eingesehen das Gesundheitsgesetz vom 9. Februar 1996;
-auf Antrag des Gesundheitsdepartementes,
+eingesehen die Bestimmungen des Bundesgesetzes vom 18. März 1994 über
+die Krankenversicherung (KVG);
+eingesehen die Bestimmungen des Bundesgesetzes vom 3. Oktober 1951 über
+die Betäubungsmittel (BetmG) und dessen Ausführungsbestimmungen;
+eingesehen die Bestimmungen des Bundesgesetzes vom 18. September 1970
+über die Bekämpfung übertragbarer Krankheiten (Epidemiengesetz);
+eingesehen die Bestimmungen des Gesundheitsgesetzes vom 14. Februar
+1996;
+eingesehen die Bestimmungen des Gesetzes über die Eingliederung
+behinderter Menschen vom 31. Januar 1991;
+auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
 verordnet:
 
 1. Abschnitt:
 
-Allgemeines
+Allgemeine Bestimmungen
 
 Art. 1
 Zweck
-Diese Verordnung präzisiert und ergänzt die Bestimmungen des
-Gesundheitsgesetzes vom 9. Februar 1996 (nachfolgend: das Gesetz), die die
-Bekämpfung und die Verhütung des Suchtmittelmissbrauchs sowie den
-Schutz der Personen, die wegen eines Suchtmittelmissbrauchs medizinische
-oder soziale Betreuung benötigen, zum Gegenstand haben. Des weiteren hat
-diese Verordnung auch die Aufsicht über die Anstalten und Institutionen für
-Suchtkranke zum Gegenstand.
+Die vorliegende Verordnung bezweckt die Präzisierung und Ergänzung der
+Bestimmungen des Gesundheitsgesetzes vom 14. Februar 2008 (nachstehend:
+GesG) über die Suchtprävention und das Angebot an Hilfe, Beratung und
+Therapien für alle Personen, die mit einem Suchtproblem konfrontiert sind,
+sowie über die Aufsicht über die Anstalten und Institutionen, die auf den
+Suchtbereich spezialisiert sind.
 Art. 2
 Behörde
-Der Vollzug dieser Verordnung obliegt dem Departement, in Zusammenarbeit
-mit den anderen betroffenen Departementen.
+1
+Der Vollzug dieser Verordnung obliegt dem Departement in
+Zusammenarbeit mit den anderen betroffenen Departementen.
+2
+Vorbehalten bleibt die Anwendung der Gesetzgebung, die bei den anderen
+Departementen liegt, insbesondere des Gesetzes über die Eingliederung
+behinderter Menschen vom 31. Januar 1991 betreffend die Wohnbereiche
+hinsichtlich der Anerkennung der Gemeinnützigkeit, der Subventionierung
+und der Aufsicht.
 Art. 3
 Kommission
 1
-Die vom Staatsrat ernannte Kommission für die Bekämpfung des
-Suchtmittelmissbrauchs hat beratende Funktionen im Bereich der
-Bekämpfung des Suchtmittelmissbrauchs.
+Die vom Staatsrat ernannte Kommission für die Suchtprävention (vormals
+die Kommission für die Bekämpfung des Suchtmittelmissbrauchs) hat
+beratende Funktionen im Bereich der Suchtbekämpfung.
 2
-Die Kommission schlägt alle Massnahmen vor, die sie als geeignet erachtet.
-Sie wird bei allen Gesetzesvorhaben und wichtigen Entscheidungen im
-Zusammenhang mit der Bekämpfung des Suchtmittelmissbrauchs angehört.
-3
-Die Kommission setzt sich aus 9 bis 13 Mitgliedern zusammen, die vom
-Staatsrat ernannt werden.
-4
-Die Führung des ständigen Sekretariats der Kommission obliegt der Walliser
-Liga gegen die Suchtgefahr, unter der Verantwortung der Dienststelle für
-Gesundheitswesen.
+Die Kommission schlägt alle Massnahmen vor, die sie als geeignet erachtet,
+und sie wird bei allen Gesetzesvorhaben und wichtigen Entscheidungen im
+Zusammenhang mit der Politik im Suchtbereich angehört.
 
 812.10
--2Art. 4
-Walliser Liga gegen die Suchtgefahr
+-2Die Kommission setzt sich aus 9 bis 13 Mitgliedern zusammen, die vom
+Staatsrat ernannt werden.
+4
+Die Führung des ständigen Sekretariats der Kommission obliegt der Stiftung
+«Addiction Valais/Sucht Wallis» unter der Verantwortung der Dienststelle für
+Gesundheitswesen.
+3
+
+Art. 4
+Die Stiftung „Addiction Valais/Sucht Wallis“
 1
 Im Rahmen der vom Departement delegierten Aufgaben und unter dessen
-Aufsicht ist die Walliser Liga gegen die Suchtgefahr (nachfolgend: LVT)
-zuständig für die Koordinierung der Anstalten und Institutionen, die sich im
-Kanton mit Suchtmittelmissbrauch befassen.
+Verantwortung sowie jener der anderen betroffenen Departemente ist die
+Stiftung «Addiction Valais/Sucht Wallis» (nachstehend: die Stiftung) mit der
+Koordinierung der Anstalten und Institutionen beauftragt, die sich im Kanton
+mit suchtbedingten Abhängigkeiten befassen.
 2
-Die LVT wird als Verein des Privatrechts ausgestaltet. Die Statuten sowie
-deren spätere Änderungen werden dem Staatsrat zur Kenntnis gebracht.
+Die Stiftung besteht in der Form einer Stiftung im Sinne von Artikel 80 ff.
+des schweizerischen Zivilgesetzbuches. Die Statuten und ihre späteren
+Änderungen werden dem Staatsrat zur Kenntnis gebracht.
 3
-Alle Mitarbeiter der LVT unterliegen dem Berufsgeheimnis sowie der
-Gesetzgebung über den Datenschutz.
+Alle Mitarbeiter der Stiftung sind an das Berufsgeheimnis gebunden und
+wenden die Regeln des Datenschutzes an.
 4
-Die LVT arbeitet mit allen Anstalten und Institutionen zusammen, die in
-diesem Bereich tätig sind.
+Die Stiftung arbeitet mit allen Anstalten und Instituten zusammen, die in
+diesen Bereichen tätig sind.
 
 2. Abschnitt:
 
@@ -87,8 +99,8 @@ Betäubungsmittel
 Art. 5
 Behörden
 1
-Der Staatsrat ist die kantonale Aufsichtsbehörde im Sinne von Artikel 34,
-Absatz 1, Buchstabe e BetmG.
+Der Staatsrat ist die kantonale Aufsichtsbehörde im Sinne von Artikel 29d
+Absatz 1 Buchstabe f BetmG.
 2
 Das Departement ist zuständig für den Vollzug der Bundesgesetzgebung
 über die Betäubungsmittel. Innerhalb des Departements werden die
@@ -101,191 +113,225 @@ a) es erteilt die Bewilligungen;
 b) es bezeichnet die anerkannten Betreuungsinstitutionen und -organe;
 c) es führt Kontrollen durch;
 d) es führt im Rahmen seines Aufgabenbereichs Beschlagnahmungen durch,
-entzieht Bewilligungen, stellt Betäubungsmittel sicher, die ihm anvertraut
+entzieht Bewilligungen, stellt Betäubungsmittel sicher, die ihm übergeben
 werden, und ergreift Massnahmen zwecks Verkaufs oder Vernichtung
 dieser Betäubungsmittel;
-e) es kontrolliert die Umwandlung unzulässiger Betäubungsmittel in erlaubte
-Substanzen, bzw. sorgt für die Vernichtung solcher Betäubungsmittel;
+e) es kontrolliert in Zusammenarbeit mit der Polizei die Umwandlung von
+allfälligen Beständen an unzulässigen Betäubungsmitteln in erlaubte
+Substanzen, oder es sorgt, falls diese unmöglich ist, für die Vernichtung
+solcher Betäubungsmittel;
 f) es kann den Erwerb von Betäubungsmitteln untersagen;
-g) es erteilt Sonderbewilligungen für die Verschreibung, die Abgabe, und die
+g) es erteilt Sonderbewilligungen für die Verschreibung, die Abgabe und die
 Verabreichung von Betäubungsmitteln für die Behandlung suchtkranker
 Menschen;
-h) es kann das anwendbare Verfahren für die Verschreibung von
+
+812.10
+-3h) es kann das anwendbare Verfahren für die Verschreibung von
 Betäubungsmitteln zu medizinischen Zwecken festsetzen.
 Art. 6
 Einweisende Behörden
-Massnahmen, die in Anwendung von Artikel 15b BetmG durchgeführt
-werden,
-unterstehen
-den
-Bestimmungen
-des
-Schweizerischen
-Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung.
+Vorbehalten bleiben die Ausführungsbestimmungen zur fürsorgerischen
+Freiheitsentziehung und zum neuen Bundesrecht über den Erwachsenen- und
+Kinderschutz.
 Art. 7
 Apotheker
 Die Apotheker haben die Pflicht:
-
-812.10
--3a) alljährlich eine genaue Aufstellung der Betäubungsmittel vorzunehmen,
+a) alljährlich eine genaue Aufstellung der Betäubungsmittel vorzunehmen,
 die sie verwahren;
 b) die Lagerinventare stets zu aktualisieren;
 c) Bestellungen, Lieferscheine und Rezepte chronologisch zu ordnen;
 d) der Dienststelle für Gesundheitswesen auf Anfrage alle verlangten Belege
 zuzustellen;
-e) der Dienststelle für Gesundheitswesen alle verdorbenen oder sonstwie
+e) der Dienststelle für Gesundheitswesen alle verdorbenen oder anderswie
 nicht mehr nutzbaren Betäubungsmittel zwecks Vernichtung zuzustellen.
 Das Departement bestätigt den Empfang und die Vernichtung dieser
 Betäubungsmittel. Für diese Vorgänge werden keine Entschädigungen
 ausbezahlt;
 f) die Herausgabe von Betäubungsmitteln zu verweigern, wenn die
-Verordnung von einem ausländischen Arzt ausgestellt wurde, der nicht
-befugt ist, seinen Beruf in der Schweiz auszuüben.
+Verschreibung von einem ausländischen Arzt ausgestellt wurde, der nicht
+befugt ist, seinen Beruf in der Schweiz auszuüben, untere Vorbehalt von
+Artikel 10 Absatz 2 BetmG;
+g) dem Kantonsapotheker die Abgaben von Betäubungsmitteln ohne Rezept
+in Notfällen im Sinne von Artikel 52 BetmKV zu melden, die nicht
+nachträglich mit der Verschreibung durch einen Arzt bestätigt wurden.
 Art. 8
 Ärzte, Zahnärzte und Tierärzte
-Ärzte, Zahnärzte und Tierärzte, die über eine Sonderbewilligung des
-Departements verfügen, unterliegen den gleichen Pflichten wie die Apotheker.
-Sie können, ausser in Notfällen, keine direkte Abgabe von Betäubungsmitteln
-vornehmen.
+1
+Die Ärzte und Zahnärzte, die über eine Sonderbewilligung des
+Departementes zur Betreibung einer Privatapotheke verfügen, unterliegen den
+gleichen Pflichten wie die Apotheker.
+2
+Die Verschreibung von Betäubungsmitteln durch die Tierärzte ist im
+kantonalen Veterinärgesetz vom 16. Juni 2011 geregelt. Diese unterliegen
+ebenfalls den gleichen Pflichten wie die Apotheker.
+3
+Die Ärzte, Zahnärzte und Tierärzte, die zugelassene Betäubungsmittel als
+Medikamente für eine andere als die zulässige Indikation abgeben oder
+verschreiben (off label), müssen dies dem Kantonsapotheker innert 30 Tagen
+bekanntgeben.
 Art. 9
 Krankenanstalten
 1
-Das Departement kann den Krankenanstalten eine Genehmigung zum
-Erwerb, Besitz und zur Verwendung von Betäubungsmitteln erteilen, um die
-Bedürfnisse ihrer Patienten zu decken. Für die Erteilung dieser Genehmigung
-müssen folgende Voraussetzungen erfüllt sein:
-a) Die für die Betäubungsmittel verantwortliche Person und deren Vertreter
-müssen bezeichnet sein. Einzig diese Personen haben das Recht,
-Verschreibungen vorzunehmen;
-b) Die Krankenanstalt muss über ein internes Kontrollsystem verfügen, so
-dass jederzeit festgestellt werden kann, welche Betäubungsmittel erworben
-wurden und wie sie verwendet wurden;
-c) Die Betäubungsmittel müssen in Schränken aufbewahrt werden, die einzig
-diesem Zweck dienen und die über Sicherheitsschlösser verfügen. Die
-Personen, die im Besitz eines Schlüssels sind, müssen bezeichnet werden.
-Beim Erwerb der Betäubungsmittel haben die Krankenanstalten die
+Die Krankenanstalten können vom Departement die Bewilligung erlangen,
+für die Bedürfnisse ihrer Patienten Betäubungsmittel zu erwerben, zu besitzen
+und zu verwenden. Für die Erteilung dieser Bewilligung müssen folgende
+Voraussetzungen erfüllt sein:
+a) die Bezeichnung der für die Betäubungsmittel verantwortlichen Person
+und deren Vertreter, oder von anderen Kaderärzten, die aufgrund der
+
+812.10
+-4Weisungen des Departements einzig dazu befugt sind, Verschreibungen zu
+unterzeichnen;
+b) die Organisation eines anstaltsinternen Kontrollsystems für die
+Betäubungsmittel, so dass die Erwerbungen der Betäubungsmittel sowie
+die davon gemachte Verwendung jederzeit nachgewiesen werden können;
+c) die Aufbewahrung der Betäubungsmittel in Schränken, die einzig diesem
+Zweck dienen und über Sicherheitsschlösser verfügen, sowie die
+Bezeichnung der Personen, die den Schlüssel dafür besitzen. Für den
+Erwerb der Betäubungsmittel haben die Krankenanstalten die
 Bundesgesetzgebung zu beachten.
 2
 Nötigenfalls erlässt das Departement Richtlinien, mit welchen je nach
 Anstaltstyp die Verantwortung der Ärzte bei der Verschreibung von
 Betäubungsmitteln und diejenige der Apotheker bei der Abgabe dieser
-Betäubungsmittel umschrieben wird.
+Betäubungsmittel umschrieben werden.
 Art. 10
-Herstellung und Handel
-Personen und Unternehmen, die alkaloidhaltige Pflanzen zwecks Gewinnung
-von Betäubungsmitteln züchten, Betäubungsmittel herstellen, zubereiten oder
-mit diesen Betäubungsmitteln Handel treiben wollen, benötigen hierfür eine
-Bewilligung des Departements. Die Gesetzgebung des Bundes bleibt
-vorbehalten.
-
-812.10
--4-
+Hersteller und Händler
+1
+Hersteller und Händler, die alkaloidhaltige Pflanzen zwecks Gewinnung von
+Betäubungsmitteln züchten, Betäubungsmittel herstellen, zubereiten oder mit
+diesen Betäubungsmitteln Handel treiben wollen, benötigen hierfür eine dem
+Bundesrecht entsprechende Bewilligung.
+2
+Für jede Einfuhr und Ausfuhr von kontrollpflichtigen Betäubungsmitteln ist
+eine Bewilligung des schweizerischen Heilmittelinstituts erforderlich.
 
 3. Abschnitt:
 
-Prävention, Therapie, Betreuung
+Prävention, Therapie und
+Risikoverminderung
 
 Art. 11
-Konvention
-Mit einer Konvention erteilt der Staatsrat der LVT einen mehrjährigen
-Leistungsauftrag, der bei Bedarf angepasst wird, und in welchem er
-- die der LVT zugewiesenen Aufgaben näher umschreibt;
-- Kompetenzen delegiert;
-- der LVT die im Gesetz vorgesehenen nötigen Mittel gewährleistet;
-und in welcher die LVT:
-- sich verpflichtet, die verlangten Leistungen im Rahmen der verfügbaren
-Mittel und in Übereinstimmung mit den Modalitäten des Leistungsauftrags
-zu erbringen;
-- sich verpflichtet, die Qualität und die Angemessenheit der Leistungen zu
-gewährleisten und die Kosten unter Kontrolle zu halten.
-Art. 12
+Vereinbarung
+1
+Das Departement regelt die Modalitäten der auf die Stiftung übertragenen
+Aufgaben mit einer Vereinbarung, die der Genehmigung des Staatsrates
+unterliegt.
+2
+Das Departement erteilt in Anwendung der Vereinbarung einen jährlichen
+Leistungsauftrag, indem es:
+- die auf die Stiftung übertragenen Aufgaben präzisiert;
+- Kompetenzdelegationen vornimmt;
+- der Stiftung die gesetzlich vorgesehenen notwendigen Mittel
+gewährleistet;
+und in welcher die Stiftung:
+- sich verpflichtet, die verlangten Leistungen im Rahmen der gewährten
+Mittel und den im Leistungsauftrag festgelegten Modalitäten
+entsprechend zu erbringen;
+- sich zur Qualität und Angemessenheit der Leistungen sowie zur
+Beherrschung der Kosten verpflichtet.
+3
+Die betroffenen Departemente errichten die anderen notwendigen
+Leistungsaufträge für die Tätigkeiten der Stiftung im Bereich der
+Beherbergungs- und Beschäftigungsleistungen für erwachsene Personen mit
+einem Suchtproblem sowie der Bekämpfung der Abhängigkeit von
+Geldspielen und sonstigen nicht substanzgebundenen Abhängigkeiten.
+
+812.10
+-5Art. 12
 Therapie, Prävention, Betreuung und Koordination
-Die Leistungen der LVT umfassen namentlich:
+Die Leistungen der Stiftung umfassen namentlich:
 a) die Teilnahme an der Erarbeitung und an der Verwirklichung von
-Projekten oder Programmen, die vom Departement oder von der
-Kommission für die Bekämpfung des Suchtmittelmissbrauchs zum
-Zwecke der Prävention initiiert werden;
+Projekten oder Programmen, die vom Departement, von der kantonalen
+Kommission für die Suchtprävention oder von der kantonalen
+Kommission für Gesundheitsförderung stammen;
 b) die Unterstützung von Programmen zur Förderung der Gesundheit;
-c) die Erarbeitung von Aktionen auf allen drei Stufen der Prävention des
-Suchtmittelmissbrauchs;
+c) die Erarbeitung von Aktionen auf allen drei Stufen der Suchtprävention;
 d) den Schutz der Personen, die wegen ihres suchtbedingten Zustandes eine
 medizinische Behandlung oder Betreuungsmassnahmen benötigen;
 e) die berufliche und soziale Wiedereingliederung der betroffenen Personen;
-f) die Abgabe einer Stellungnahme bezüglich der Voraussetzungen, die
-erfüllt sein müssen, um im Kanton eine Anstalt oder Institution für
-Prävention, Betreuung oder Therapie zu schaffen, aus- oder umzubauen
-und zu betreiben;
+f) die Abgabe einer Stellungnahme an das betreffende Departement
+bezüglich der Voraussetzungen, die erfüllt sein müssen, um im Kanton
+eine Anstalt oder Institution für Prävention, Betreuung oder Therapie im
+Suchtbereich zu schaffen, aus- oder umzubauen und zu betreiben;
 g) die Koordinierung und die Kontrolle der Tätigkeiten der verschiedenen
-Anstalten und Institutionen, die sich im Kanton mit dem
-Suchtmittelmissbrauch befassen, auf Auftrag des Departements und unter
-dessen Verantwortung. Nötigenfalls können Experten beigezogen werden.
+Anstalten und Institutionen, die sich im Kanton mit der suchtbedingten
+Abhängigkeiten befassen, nötigenfalls unter Beizug von Experten im
+Auftrag der betroffenen Departemente und unter deren Verantwortung.
 Art. 13
-Finanzierung der LVT
+Finanzierung der Stiftung
 1
-Die Finanzierung der LVT wird in den Statuten geregelt und beruht im
-übrigen auf einem jährlichen Beitrag aus den Alkoholabgabe sowie auf
-Subventionen des Bundes und des Kantons.
+Die Tätigkeit der Stiftung wird aufgrund ihrer Statuten und zudem mit einem
+jährlichen Beitrag aus dem Alkoholzehntel sowie mit Subventionen des
+Bundes und des Kantons finanziert.
 2
-Das Budget wird dem Departement zur Genehmigung unterbreitet. Die
-definitive Beteiligung des Kantons am Überschuss der berücksichtigten
-Ausgaben wird gestützt auf die Rechnung und den Tätigkeitsbericht
-festgelegt.
-
-812.10
--5-
+Das Budget wird den betroffenen Departementen zur Genehmigung
+unterbreitet. Die definitive Beteiligung des Kantons am Überschuss der
+berücksichtigten Ausgaben wird gestützt auf die Rechnung, den
+Tätigkeitsbericht und die betreffenden Leistungsaufträge festgelegt.
 
 4. Abschnitt:
 
+Verschiedene Bestimmungen und
 Schlussbestimmungen
 
 Art. 14
 Bewilligung
 1
 Die Schaffung, der Ausbau, der Umbau und der Betrieb von Anstalten und
-Institutionen für Suchtkranke sind vom Departement zu bewilligen.
+Institutionen für Suchtabhängige unterliegen der Bewilligung der betroffenen
+Departemente.
 2
-Das Departement entscheidet über die Erteilung, die Verweigerung, den
-Entzug oder die Einschränkung der Bewilligung und stützt sich hierfür auf die
-Artikel 88 bis 94 des Gesundheitsgesetzes. In jedem Fall wird eine
-Stellungnahme der LVT eingeholt.
+Die Departemente entscheiden über die Erteilung, die Verweigerung, den
+Entzug oder die Einschränkung der Bewilligung und stützen sich hierfür auf
+das Gesundheitsgesetz vom 14. Februar 2008 und das Gesetz über die
+Eingliederung behinderter Menschen vom 31. Januar 1991. In jedem Fall wird
+eine Stellungnahme der Stiftung eingeholt.
 3
-Falls bei der Umsetzung der im vorstehenden Absatz zitierten Bestimmungen
-weitere Erlasse zur Anwendung kommen, sorgt das Departement für die
+Falls die Umsetzung der im vorstehenden Absatz zitierten Bestimmungen die
+Anwendung weiterer Erlasse erfordert, sorgt das Departement für die
 entsprechende Koordinierung.
 Art. 15
 Gebühren
-Die Bewilligungen und die übrigen Entscheidungen, die in Anwendung dieser
-Verordnung erteilt oder gefällt werden, sind gebührenpflichtig. Die Höhe der
-Gebühren wird in einem Beschluss festgelegt.
+Die Bewilligungen und die übrigen Verfügungen, die in Anwendung dieser
+Verordnung erlassen werden, ergehen gegen eine Gebühr, die in einem
+
+812.10
+-6Beschluss festgelegt ist.
 Art. 16
-Strafbestimmungen und Rechtsmittel
+Sanktionen und Beschwerden
 1
-Werden Bestimmungen dieser Verordnung verletzt, so finden die Artikel 153
-bis 157 des Gesundheitsgesetzes vom 9. Februar 1996 Anwendung.
+Im Fall der Verletzung der Bestimmungen der vorliegenden Verordnung
+finden die Bestimmungen des 11. Titels des Gesundheitsgesetzes vom 14.
+Februar 2008 und die Artikel 38 und 39 des Gesetzes über die Eingliederung
+behinderter Menschen vom 31. Januar 1991 Anwendung.
 2
-Verstösse gegen das BetmG werden gemäss Strafprozessordnung verfolgt
-und abgeurteilt.
+Die Verfolgung und die Beurteilung der Verstösse gegen das BetmG sind in
+der schweizerischen Strafprozessordnung geregelt.
 Art. 17
-Aufgehobene Bestimmungen
-Alle Bestimmungen, die im Widerspruch zu dieser Verordnung stehen,
-namentlich das Dekret vom 11. Mai 1977 betreffend die Vollziehung des
-Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel sowie das
-Reglement vom 16. April 1980 über die Bekämpfung des Alkoholismus, sind
-aufgehoben.
+Aufhebung
+Alle Bestimmungen, die der vorliegenden Verordnung zuwiderlaufen,
+insbesondere die Verordnung über den Suchtmittelmissbrauch vom 20.
+November 1996, sind aufgehoben.
 Art. 18
 Übergangsbestimmungen
-Die Anstalten und Institutionen für Suchtkranke, die nicht über eine
-Betriebsbewilligung verfügen, haben innert Jahresfrist den Anforderungen
-dieser Verordnung zu entsprechen.
+Die Anstalten und Institutionen für Personen mit Suchtproblemen, die keine
+Betriebsbewilligung besitzen, verfügen über eine Frist von einem Jahr, um
+sich den Anforderungen dieser Verordnung anzupassen.
 Art. 19
 Inkrafttreten
 1
-Das Departement ist für den Vollzug dieser Verordnung zuständig.
+Das Departement ist mit dem Vollzug der vorliegenden Verordnung
+beauftragt.
 2
-Diese Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit
-dem Gesetz in Kraft.
-So angenommen im Staatsrat zu Sitten, den 20. November 1996.
-Der Präsident des Staatsrates: Serge Sierro
-Der Staatskanzler: Henri v. Roten
+Celle-ci sera publiée au Bulletin officiel et entrera en vigueur dès sa
+publication.1
+So angenommen im Staatsrat zu Sitten, den 30. Mai 2012.
+Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
+Der Staatskanzler: Philipp Spörri
+
+1
 
 Powered by TCPDF (www.tcpdf.org)
+
+Inkrafttreten am 29. Juni 2012
