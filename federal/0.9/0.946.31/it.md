@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convenzione regionale del 15 giugno 2011 sulle norme di origine preferenziali paneuromediterranee (con all.)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120101-it-pdf-a.pdf"
+version: "2012-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120629/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120629-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Bruxelles il 15 giugno 2011
 Strumento di accettazione depositato dalla Svizzera il 28 novembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 1° gennaio 2012)
+(Stato 29 giugno 2012)
 
 L’Unione europea,
 l’Islanda,
@@ -271,43 +271,75 @@ Art. 11
 Il Segretariato generale del Consiglio dell’Unione europea è depositario della presente Convenzione.
 (Seguono le firme)
 
-Campo d’applicazione il 19 dicembre 20112
-Stati partecipanti
-
-Ratifica
-
-Liechtenstein
-Norvegia
-Svizzera
-
-28 novembre
-9 novembre
-28 novembre
-
-2
-
 6
-
-Entrata in vigore
-
-2011
-2011
-2011
-
-1° gennaio
-1° gennaio
-1° gennaio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-2012
-2012
-2012
 
 0.946.31
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Campo d’applicazione il 29 giugno 20122
+Stati partecipanti
+
+Ratifica
+
+Albania
+Croazia
+Islanda
+Liechtenstein
+Macedonia
+Norvegia
+Svizzera
+Unione europea
+
+5 marzo
+20 gennaio
+12 marzo
+28 novembre
+14 giugno
+9 novembre
+28 novembre
+26 marzo
+
+2
+
+Entrata in vigore
+
+2012
+2012
+2012
+2011
+2012
+2011
+2011
+2012
+
+1° maggio
+1° marzo
+1° maggio
+1° gennaio
+1° agosto
+1° gennaio
+1° gennaio
+1° maggio
+
+2012
+2012
+2012
+2012
+2012
+2012
+2012
+2012
+
+RU 2012 117 3927.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+7
+
+0.946.31
+
+Commercio con l’estero
 
 Appendice I
 
@@ -388,16 +420,16 @@ Art. 21
 Art. 22
 Art. 23
 Art. 24
+8
 
-7
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 Art. 25
 Art. 26
 Art. 27
 Art. 28
 
-Commercio con l’estero
+0.946.31
 
 Art. 29
 Art. 30
@@ -441,11 +473,11 @@ Elenco delle Parti contraenti che non applicano disposizioni sulla
 restituzione parziale di cui all’articolo 14, paragrafo 7 della presente
 appendice
 
-8
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+9
 
 0.946.31
+
+Commercio con l’estero
 
 Titolo I
 Disposizioni generali
@@ -457,6 +489,8 @@ Ai fini della presente Convenzione si intende per:
 
 3
 4
+
+10
 
 a)
 
@@ -520,12 +554,11 @@ k)
 RS 0.632.231.3
 RS 0.632.11
 
-9
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 l)
 
-Commercio con l’estero
+0.946.31
 
 «spedizione», i prodotti spediti contemporaneamente da un esportatore a un
 destinatario ovvero accompagnati da un unico titolo di trasporto che copra il
@@ -578,17 +611,17 @@ a lavorazioni o trasformazioni più complesse rispetto alle operazioni di cui al
 6
 7
 
-10
-
 FF 1992 IV 380
 In considerazione dell’Unione doganale tra Liechtenstein e Svizzera, i prodotti originari
 del Liechtenstein sono considerati originari della Svizzera.
 Il Principato del Liechtenstein ha un’unione doganale con la Svizzera ed è una delle Parti
 contraenti dell’Accordo sullo Spazio economico europeo.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+11
 
 0.946.31
+
+Commercio con l’estero
 
 colo 6. Non è necessario a tal fine che tali materiali siano stati oggetto di lavorazioni
 o trasformazioni sufficienti.
@@ -633,14 +666,15 @@ date di entrata in vigore.
 
 8
 
+12
+
 RS 0.632.21
 
-11
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 Art. 4
 
-Commercio con l’estero
+0.946.31
 
 Prodotti interamente ottenuti
 
@@ -724,13 +758,12 @@ Parte contraente esportatrice.
 
 3. Ai fini del paragrafo 2, lettere a) e b), quando la Parte contraente è l’Unione
 europea, si intende uno Stato membro dell’Unione europea.
-12
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 5
+13
 
 0.946.31
+Art. 5
+
+Commercio con l’estero
 
 Prodotti sufficientemente lavorati o trasformati
 
@@ -764,6 +797,9 @@ Lavorazioni o trasformazioni insufficienti
 1. Fatto salvo il disposto del paragrafo 2, si considerano insufficienti a conferire il
 carattere originario, a prescindere dal rispetto dei requisiti dell’articolo 5, le seguenti
 lavorazioni o trasformazioni:
+
+14
+
 a)
 
 le operazioni di conservazione per assicurare che i prodotti restino in buone
@@ -803,11 +839,9 @@ i)
 
 l’affilatura, la semplice macinatura o il semplice taglio;
 
-13
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 j)
 
@@ -874,13 +908,12 @@ Gli accessori, i pezzi di ricambio e gli utensili che vengono consegnati con
 un’attrezzatura, una macchina, un apparecchio o un veicolo, che fanno parte del suo
 normale equipaggiamento e sono inclusi nel suo prezzo o per i quali non viene
 emessa una fattura distinta, si considerano un tutto unico con l’attrezzatura, la macchina, l’apparecchio o il veicolo in questione.
-14
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 9
+15
 
 0.946.31
+Art. 9
+
+Commercio con l’estero
 
 Assortimenti
 
@@ -937,15 +970,16 @@ enunciate al titolo II non è condizionata da una lavorazione o trasformazione e
 quest’ultima e successivamente reimportati, purché:
 a)
 
+16
+
 i suddetti materiali siano interamente ottenuti nella Parte contraente esportatrice o siano stati sottoposti a una lavorazione o trasformazione che vanno
 oltre le operazioni di cui all’articolo 6 prima della loro esportazione; e
 
-15
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 b)
 
-Commercio con l’estero
+0.946.31
 
 si possa dimostrare alle autorità doganali che:
 i) le merci reimportate derivano dalla lavorazione o dalla trasformazione
@@ -985,11 +1019,11 @@ I prodotti originari possono essere trasportati mediante tubazioni attraverso te
 diversi da quelli delle Parti contraenti che fungono da esportatore e importatore.
 2. La prova che sono state soddisfatte le condizioni di cui al paragrafo 1 è fornita
 alle autorità doganali della Parte contraente importatrice presentando:
-16
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+17
 
 0.946.31
+
+Commercio con l’estero
 
 a)
 
@@ -1053,11 +1087,11 @@ Divieto di restituzione dei dazi doganali o di esenzione da tali dazi
 
 1. I materiali non originari utilizzati nella fabbricazione di prodotti originari di una
 Parte contraente per i quali viene rilasciata o compilata una prova dell’origine in
-17
+18
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 base alle disposizioni del titolo V non sono soggetti, nella Parte contraente esportatrice, ad alcun tipo di restituzione dei dazi doganali o di esenzione da tali dazi.
 2. Il divieto di cui al paragrafo 1 si applica a tutti gli accordi relativi a rimborsi,
@@ -1095,9 +1129,6 @@ materiali originari di una delle altre Parti contraenti di cui all’articolo 3.
 per i prodotti che rientrano nei capitoli 1–24 del sistema armonizzato, la restituzione
 o l’esenzione per i dazi doganali o per gli oneri di effetto equivalente applicabili ai
 materiali non originari utilizzati nella fabbricazione dei prodotti originari in conformità delle seguenti disposizioni:
-
-18
-
 a)
 
 è prelevato un dazio doganale applicando un’aliquota del 4 per cento per i
@@ -1109,9 +1140,11 @@ b)
 è prelevato un dazio doganale applicando un’aliquota del 8 per cento per i
 prodotti dei capitoli 50–63 del sistema armonizzato, oppure un’eventuale aliquota meno elevata in vigore nella Parte contraente esportatrice.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+19
 
 0.946.31
+
+Commercio con l’estero
 
 Le disposizioni del presente paragrafo non sono applicate dalle Parti contraenti
 elencate nell’allegato V.
@@ -1164,11 +1197,11 @@ sono scritti con inchiostro e in stampatello. La descrizione dei prodotti è red
 nell’apposita casella senza spaziature tra le righe. Se lo spazio della casella non è
 completamente utilizzato, si traccia una linea orizzontale sotto l’ultima riga e si
 sbarra la parte non riempita.
-19
+20
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 3. L’esportatore che chiede il rilascio di un certificato di circolazione delle merci
 EUR.1 o EUR-MED è pronto a presentare in qualsiasi momento, su richiesta delle
@@ -1177,9 +1210,6 @@ carattere originario dei prodotti in questione e l’adempimento degli altri obb
 cui alla presente Convenzione.
 4. Fatto salvo il paragrafo 5, le autorità doganali della Parte contraente esportatrice
 rilasciano un certificato di circolazione EUR.1 nei seguenti casi:
-
-20
-
 a)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
@@ -1215,11 +1245,13 @@ paragrafo 2, in una delle Parti contraenti di cui all’articolo 3, paragrafo 2,
 i) i prodotti in questione possono essere considerati originari della Parte
 contraente esportatrice o della Parte contraente importatrice, senza applicazione del cumulo con i materiali originari di una delle altre Parti
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+21
+
+0.946.31
 
 ii)
 
-0.946.31
+Commercio con l’estero
 
 contraenti, e soddisfano gli altri obblighi della presente Convenzione,
 oppure
@@ -1234,6 +1266,9 @@ doganali della Parte contraente esportatrice se i prodotti in questione possono 
 considerati originari della Parte contraente esportatrice, della Parte contraente importatrice o di una delle altre Parti contraenti di cui all’articolo 3 con le quali si
 applica il cumulo e soddisfano gli obblighi della presente Convenzione, nei seguenti
 casi:
+
+22
+
 a)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
@@ -1269,11 +1304,9 @@ c)
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 2, in una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e:
 
-21
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 i)
 
@@ -1315,9 +1348,6 @@ delle merci EUR.1 o EUR-MED
 1. In deroga all’articolo 16, paragrafo 9, il certificato di circolazione delle merci
 EUR.1 o EUR-MED può essere rilasciato, in via eccezionale, dopo l’esportazione
 dei prodotti cui si riferisce se:
-
-22
-
 a)
 
 non è stato rilasciato al momento dell’esportazione a causa di errori, omissioni involontarie o circostanze particolari; oppure
@@ -1327,10 +1357,11 @@ b)
 viene fornita alle autorità doganali la prova soddisfacente che un certificato
 di circolazione delle merci EUR.1 o EUR-MED è stato rilasciato, ma non è
 stato accettato all’importazione per motivi tecnici.
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+23
 
 0.946.31
+
+Commercio con l’estero
 
 2. Fatto salvo l’articolo 16, paragrafo 9, un certificato di circolazione delle merci
 EUR-MED può essere rilasciato dopo l’esportazione dei prodotti cui si riferisce e
@@ -1371,11 +1402,11 @@ compilata in precedenza
 
 Se i prodotti originari sono posti sotto il controllo di un ufficio doganale in una Parte
 contraente, si può sostituire l’originale della prova dell’origine con uno o più certificati di circolazione delle merci EUR.1 o EUR-MED al fine di inviare tutti i prodotti,
-23
+24
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 o parte di essi, altrove in tale Parte contraente. I certificati di circolazione delle
 merci EUR.1 o EUR-MED sostitutivi sono rilasciati dall’ufficio doganale sotto il cui
@@ -1421,18 +1452,18 @@ da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più coll
 seguenti casi:
 a)
 
-24
-
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 1, in una delle altre Parti contraenti di cui all’articolo 3, paragrafo 1, e:
 i) i prodotti in questione possono essere considerati originari della Parte
 contraente esportatrice, della Parte contraente importatrice o di una delle altre Parti contraenti di cui all’articolo 3, paragrafo 1, con cui si applica il cumulo, senza applicazione del cumulo con i materiali originari
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+25
+
+0.946.31
 
 ii)
 
-0.946.31
+Commercio con l’estero
 
 di una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e soddisfano gli altri obblighi della presente Convenzione, oppure
 i prodotti in questione possono essere considerati originari di una delle
@@ -1477,13 +1508,14 @@ della Parte contraente importatrice o di una delle altre Parti contraenti di cui
 all’articolo 3 con le quali si applica il cumulo e soddisfano gli obblighi della presente Convenzione, nei seguenti casi:
 a)
 
+26
+
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 1, in una delle altre Parti contraenti di cui all’articolo 3, paragrafo 1, e
-25
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 i)
 
@@ -1534,13 +1566,12 @@ se il carattere originario è stato ottenuto applicando il cumulo con i material
 originari di almeno una delle Parti contraenti:
 «CUMULATION APPLIED WITH … (nome del Paese/dei Paesi)»
 
-26
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-b)
+27
 
 0.946.31
+b)
+
+Commercio con l’estero
 
 se il carattere originario è stato ottenuto senza applicare il cumulo con i materiali originari di almeno una delle Parti contraenti:
 «NO CUMULATION APPLIED».
@@ -1584,11 +1615,11 @@ condizioni che considerano appropriate.
 di origine EUR-MED.
 4. Le autorità doganali controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
 
-27
+28
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 5. Le autorità doganali possono ritirare l’autorizzazione in qualsiasi momento. Esse
 lo faranno se l’esportatore autorizzato non offre più le garanzie di cui al paragrafo 1,
@@ -1637,11 +1668,11 @@ della presente Convenzione e laddove non sussistano dubbi circa la veridicità d
 dichiarazione. Nel caso di prodotti spediti per posta, detta dichiarazione può essere
 effettuata sulla dichiarazione in dogana CN22/CN23 o su un foglio a essa allegato.
 
-28
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+29
 
 0.946.31
+
+Commercio con l’estero
 
 2. Si considerano prive di qualsiasi carattere commerciale le importazioni che
 presentano un carattere occasionale e riguardano esclusivamente prodotti riservati
@@ -1697,11 +1728,11 @@ origine EUR-MED conserva per almeno tre anni una copia di tale dichiarazione e i
 documenti di cui all’articolo 21, paragrafo 5.
 3. Le autorità doganali della Parte contraente esportatrice che rilasciano un certificato di circolazione EUR.1 o EUR-MED conservano per almeno tre anni il formulario di domanda di cui all’articolo 16, paragrafo 2.
 
-29
+30
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 4. Le autorità doganali della Parte contraente importatrice conservano per almeno
 tre anni i certificati di circolazione EUR.1 e EUR-MED, le dichiarazioni di origine e
@@ -1740,11 +1771,11 @@ in moneta nazionale può restare invariato se la conversione dà luogo a una dim
 qualsiasi Parte contraente. Nel procedere a detta revisione il comitato misto tiene
 conto dell’opportunità di preservare in termini reali gli effetti dei valori limite stabiliti. A tal fine esso può decidere di modificare gli importi espressi in euro.
 
-30
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+31
 
 0.946.31
+
+Commercio con l’estero
 
 Titolo VI
 Metodi di cooperazione amministrativa
@@ -1788,11 +1819,11 @@ Parti contraenti e se soddisfino gli altri obblighi della presente Convenzione.
 6. Qualora, in caso di ragionevole dubbio, non sia pervenuta alcuna risposta entro
 dieci mesi dalla data della richiesta di controllo o qualora la risposta non contenga
 informazioni sufficienti per determinare l’autenticità del documento in questione o
-31
+32
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 l’effettiva origine dei prodotti, le autorità doganali che hanno richiesto il controllo li
 escludono dal trattamento preferenziale, salvo circostanze eccezionali.
@@ -1826,11 +1857,12 @@ lavorazioni o trasformazioni, le autorità competenti rilasciano, su richiesta
 dell’esportatore, un nuovo certificato di circolazione EUR.1 o EUR-MED se la
 lavorazione o la trasformazione subita è conforme alla presente Convenzione.
 
-32
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+33
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato I
 
 Note introduttive all’elenco dell’allegato II
@@ -1878,11 +1910,11 @@ materiali non originari incorporati non deve superare il 40 per cento del
 prezzo franco fabbrica, è ottenuto da «sbozzi di forgia di altri acciai legati»
 della voce ex 7224.
 
-33
+34
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Se la forgiatura è stata effettuata nell’Unione europea a partire da un lingotto
 non originario, il pezzo forgiato ha già ottenuto il carattere di prodotto originario conformemente alla norma dell’elenco per la voce ex 7224. Pertanto
@@ -1926,12 +1958,11 @@ anche la nota 6.2 per quanto riguarda i tessili).
 Esempio
 La norma per le preparazioni alimentari della voce 1904, che esclude specificamente l’uso di cereali e loro derivati, non impedisce l’uso di sali minerali,
 sostanze chimiche e altri additivi che non sono prodotti a partire da cereali.
-
-34
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+35
 
 0.946.31
+
+Commercio con l’estero
 
 Tuttavia ciò non si applica ai prodotti che, pur non potendo essere ottenuti a
 partire dal particolare materiale specificato nell’elenco, possono essere prodotti a partire da un materiale della stessa natura ad uno stadio di lavorazione
@@ -1984,11 +2015,12 @@ base usati (cfr. anche le note 5.3 e 5.4).
 5.2
 
 Tuttavia, la tolleranza di cui alla nota 5.1 si applica esclusivamente ai prodotti misti nella cui composizione entrano due o più materiali tessili di base.
-35
+
+36
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Per materiali tessili di base si intendono i seguenti:
 – seta,
@@ -2024,11 +2056,11 @@ un’anima di pellicola di materia plastica, anche ricoperta di polvere di
 alluminio, di larghezza non superiore a 5 mm, inserita mediante incollatura con adesivo trasparente o colorato tra due pellicole di plastica,
 – altri prodotti della voce 5605.
 
-36
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+37
 
 0.946.31
+
+Commercio con l’estero
 
 Esempio
 Un filato della voce 5205, ottenuto da fibre di cotone della voce 5203 e da
@@ -2068,17 +2100,18 @@ plastica, anche ricoperta di polvere di alluminio, di larghezza non superiore a
 Nota 6
 6.1
 
+38
+
 Quando nell’elenco viene fatto riferimento alla presente nota, si possono
 utilizzare materiali tessili, escluse le fodere e le controfodere, che non soddisfano la norma indicata nella colonna 3 per il prodotto finito in questione,
 purché siano classificati in una voce diversa da quella del prodotto e il loro
 valore non superi l’8 per cento del prezzo franco fabbrica del prodotto.
 
-37
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 6.2
 
-Commercio con l’estero
+0.946.31
 
 Fatto salvo quanto disposto alla nota 6.3, i materiali non classificati nei
 capitoli 50–63, contenenti o meno materiali tessili, possono essere utilizzati
@@ -2124,12 +2157,11 @@ all’acido solforico concentrato, all’oleum o all’anidride solforica; neutr
 g) polimerizzazione;
 h) alchilazione;
 i) isomerizzazione;
-
-38
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+39
 
 0.946.31
+
+Commercio con l’estero
 
 j)
 
@@ -2151,17 +2183,17 @@ o) solo per i prodotti greggi (diversi dalla vaselina, dall’ozocerite, dalla c
 0,75 % di olio) della voce ex 2712, disoleatura mediante cristallizzazione frazionata.
 7.3.
 
+40
+
 Ai sensi delle voci ex 2707, 2713–2715, ex 2901, ex 2902 ed ex 3403, le
 operazioni semplici quali la pulitura, la decantazione, la desalificazione, la
 disidratazione, il filtraggio, la colorazione, la marcatura, l’ottenimento di un
 tenore di zolfo mescolando prodotti con tenori di zolfo diversi, qualsiasi
 combinazione di queste operazioni o di operazioni analoghe non conferiscono l’origine.
 
-39
-
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Allegato II
 
@@ -2214,7 +2246,7 @@ utilizzati sono interamente ottenuti
 
 0403
 
-40
+41
 
 o
 
@@ -2230,7 +2262,7 @@ del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -2294,7 +2326,7 @@ ex 0502
 0902
 ex 0910
 
-41
+42
 
 o
 
@@ -2312,7 +2344,7 @@ Produzione a partire da materiali di qualsiasi voce
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -2353,7 +2385,7 @@ oleoresine (per esempio: balsami), naturali
 
 Capitolo 14
 
-42
+43
 
 Succhi ed estratti vegetali; sostanze pectiche,
 pectinati e pectati; agar-agar ed altre mucillagini
@@ -2390,7 +2422,7 @@ utilizzati sono interamente ottenuti
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -2408,8 +2440,8 @@ di prodotti originari
 o
 
 ex Capitolo 15 Grassi e oli animali o vegetali; prodotti della loro Fabbricazione a partire da materiali di qualsiasi voce,
-scissione; grassi alimentari lavorati; cere di
 esclusi quelli della stessa voce del prodotto
+scissione; grassi alimentari lavorati; cere di
 origine animale o vegetale; esclusi:
 1501
 Grassi di maiale (compreso lo strutto) e grassi di
@@ -2449,13 +2481,13 @@ Fabbricazione a partire dal grasso di lana greggio
 Altri grassi e oli animali e loro frazioni, anche
 raffinati, ma non modificati chimicamente:
 
-43
+44
 
 (4)
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -2485,7 +2517,7 @@ da 1507 a
 
 1517
 
-44
+45
 
 o
 
@@ -2528,7 +2560,7 @@ ottenuti. Tuttavia, possono essere utilizzati materiali delle voci 1507, 1508, 1
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -2560,7 +2592,7 @@ ex 1701
 ex 1703
 1704
 
-45
+46
 
 o
 
@@ -2598,7 +2630,7 @@ quelli della stessa voce del prodotto, e
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -2639,7 +2671,7 @@ sgrassata, non nominate né comprese altrove:
 
 1902
 
-46
+47
 
 Paste alimentari, anche cotte o farcite (di carne o
 di altre sostanze) oppure altrimenti preparate,
@@ -2664,7 +2696,7 @@ fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -2684,7 +2716,7 @@ di prodotti originari
 
 1905
 
-47
+48
 
 o
 
@@ -2720,8 +2752,8 @@ altrove
 utilizzati non ecceda il 30 % del prezzo franco
 fabbrica del prodotto
 Prodotti della panetteria, della pasticceria o della Fabbricazione a partire da materiali di qualsiasi voce,
-biscotteria, anche con aggiunta di cacao; ostie,
 esclusi quelli del capitolo 11
+biscotteria, anche con aggiunta di cacao; ostie,
 capsule vuote dei tipi utilizzati per medicamenti,
 ostie per sigilli, paste in sfoglie essiccate di
 farina, di amido o di fecola e prodotti simili
@@ -2730,7 +2762,7 @@ farina, di amido o di fecola e prodotti simili
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -2785,7 +2817,7 @@ cuori di palma; granturco
 guscio) cotte ma non in acqua o al vapore,
 senza aggiunta di zuccheri, congelate
 
-48
+49
 
 o
 
@@ -2817,7 +2849,7 @@ fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -2870,7 +2902,7 @@ minestre o brodi, preparati
 
 Preparazioni alimentari non nominate né comprese altrove
 
-49
+50
 
 o
 
@@ -2898,7 +2930,7 @@ quelli della stessa voce del prodotto, e
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -2926,7 +2958,7 @@ ex Capitolo 22 Bevande, liquidi alcolici ed aceti, esclusi:
 
 2208
 
-50
+51
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -2966,7 +2998,7 @@ distillazione
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3013,7 +3045,7 @@ esclusi:
 Sigari (compresi i sigari spuntati), sigaretti e
 sigarette, di tabacco o di succedanei del tabacco
 
-51
+52
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -3038,7 +3070,7 @@ tabacco della voce 2401 utilizzati sono originari
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -3088,7 +3120,7 @@ ex 2520
 Gessi specialmente preparati per l’odontoiatria
 ex 2524
 
-52
+53
 
 Fibre di amianto naturali
 
@@ -3118,7 +3150,7 @@ Fabbricazione a partire dal minerale di amianto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3163,7 +3195,7 @@ carburanti o come combustibili
 ex 2709
 2710
 
-53
+54
 
 o
 
@@ -3195,7 +3227,7 @@ prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -3254,7 +3286,7 @@ prezzo franco fabbrica del prodotto
 Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
 o
 
-54
+55
 
 o
 
@@ -3262,7 +3294,7 @@ o
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3289,8 +3321,8 @@ prezzo franco fabbrica del prodotto
 Miscele bituminose a base di asfalto o di bitume Operazioni di raffinazione e/o uno o diversi trattanaturali, di bitume di petrolio, di catrame minera- menti specifici(1)
 o
 le o di pece di catrame minerale (per esempio:
-mastici bituminosi, «cut-backs»)
 Altre operazioni in cui tutti i materiali utilizzati
+mastici bituminosi, «cut-backs»)
 devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
@@ -3308,7 +3340,7 @@ ex 2811
 
 Triossido di zolfo
 
-55
+56
 
 o
 
@@ -3333,7 +3365,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -3364,7 +3396,7 @@ pentaidrato
 
 ex 2852
 
-56
+57
 
 (4)
 
@@ -3395,8 +3427,8 @@ come combustibili
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-materiali della stessa voce del prodotto possono
 del prezzo franco fabbrica del prodotto
+materiali della stessa voce del prodotto possono
 essere utilizzati a condizione che il loro valore totale
 non ecceda il 20 % del prezzo franco fabbrica del
 prodotto
@@ -3410,7 +3442,7 @@ prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3472,7 +3504,7 @@ Produzione a partire da materiali di qualsiasi voce
 derivati alogenati, solfonati, nitrati o nitrosi
 2933
 
-57
+58
 
 Composti eterociclici con uno o più eteroatomi
 di solo azoto
@@ -3502,7 +3534,7 @@ franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -3548,7 +3580,7 @@ condizionati per la vendita al minuto
 – Altri
 – Sangue umano
 
-58
+59
 
 o
 
@@ -3573,7 +3605,7 @@ tuttavia essere utilizzati materiali corrispondenti alla
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3598,7 +3630,7 @@ di prodotti originari
 
 3003 e 3004
 
-59
+60
 
 Medicamenti (esclusi i prodotti delle voci 3002,
 3005 o 3006):
@@ -3642,7 +3674,7 @@ materiali delle voci 3003 e 3004 possono essere
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -3670,7 +3702,7 @@ o l’odontoiatria, riassorbibili o non riassorbibili
 
 – Dispositivi per stomia
 
-60
+61
 
 o
 
@@ -3707,7 +3739,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3762,7 +3794,7 @@ Tannini e loro sali, eteri, esteri e altri derivati
 Lacche coloranti; preparazioni a base di lacche
 coloranti, previste nella nota 3 di questo capitolo(3)
 
-61
+62
 
 o
 
@@ -3793,14 +3825,14 @@ materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli delle voci 3203, 3204 e 3205. Tuttavia, materiali utilizzati non ecceda il 40 %
-materiali della voce 3205 possono essere utilizzati a
 del prezzo franco fabbrica del prodotto
+materiali della voce 3205 possono essere utilizzati a
 condizione che il loro valore totale non ecceda il
 20 % del prezzo franco fabbrica del prodotto.
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -3828,12 +3860,12 @@ prodotto
 Oli essenziali (deterpenati o no) compresi quelli Fabbricazione a partire da materiali di qualsiasi voce,
 detti «concreti» o «assoluti»; resinoidi; oloresine compresi i materiali di un «gruppo»(4) diverso di
 questa stessa voce. Tuttavia, materiali dello stesso
-d’estrazione; soluzioni concentrate di oli essengruppo del prodotto possono essere utilizzati a
-ziali nei grassi, negli oli fissi, nelle cere o nei
+d’estrazione; soluzioni concentrate di oli essenziali nei grassi, negli oli fissi, nelle cere o nei
+gruppo del prodotto possono essere utilizzati a
 condizione che il loro valore totale non ecceda il
 prodotti analoghi, ottenute per «enfleurage» o
-20 % del prezzo franco fabbrica del prodotto
 macerazione; sottoprodotti terpenici residuali
+20 % del prezzo franco fabbrica del prodotto
 della deterpenazione degli oli essenziali; acque
 distillate aromatiche e soluzioni acquose di oli
 essenziali
@@ -3847,7 +3879,7 @@ Preparazioni lubrificanti contenenti meno di
 70 % in peso di oli di petrolio o di minerali
 bituminosi
 
-62
+63
 
 (4)
 
@@ -3876,7 +3908,7 @@ prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -3904,7 +3936,7 @@ di fecole modificati; colle; enzimi; esclusi:
 
 3505
 
-63
+64
 
 Destrina ed altri amidi e fecole modificati (per
 esempio: amidi e fecole pregelatinizzati od
@@ -3948,7 +3980,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4004,14 +4036,14 @@ condizione che il loro valore totale non ecceda il
 
 3701
 
-64
+65
 
 (4)
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 materiali della stessa voce del prodotto possono
+del prezzo franco fabbrica del prodotto
 essere utilizzati a condizione che il loro valore totale
 non ecceda il 20 % del prezzo franco fabbrica del
 prodotto
@@ -4025,7 +4057,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4054,8 +4086,8 @@ materiali delle voci 3701 e 3702 possono essere
 utilizzati a condizione che il loro valore totale non
 ecceda il 20 % del prezzo franco fabbrica del prodotto.
 Pellicole fotografiche sensibilizzate, non impres- Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli delle voci 3701 e 3702
 sionate, in rotoli, di materie diverse dalla carta,
+esclusi quelli delle voci 3701 e 3702
 dal cartone o dai tessili; pellicole fotografiche a
 sviluppo e a stampa istantanei, in rotoli, sensibilizzate, non impressionate
 Lastre, pellicole, carte, cartoni e tessili, fotogra- Fabbricazione a partire da materiali di qualsiasi voce,
@@ -4068,7 +4100,7 @@ ex 3801
 
 ex 3803
 
-65
+66
 
 – Grafite colloidale in sospensione in olio e
 grafite semicolloidale; paste di carbonio per
@@ -4117,7 +4149,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4177,7 +4209,7 @@ fabbrica del prodotto
 
 3810
 
-66
+67
 
 o
 
@@ -4203,7 +4235,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4234,8 +4266,8 @@ utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 Preparazioni dette «acceleranti di vulcanizzazio- Fabbricazione in cui il valore di tutti i materiali
 ne»; plastificanti composti per gomma o materie utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
 plastiche, non nominati né compresi altrove;
+fabbrica del prodotto
 preparazioni antiossidanti ed altri stabilizzanti
 composti per gomma o materie plastiche
 Preparazioni e cariche per apparecchi estintori;
@@ -4262,7 +4294,7 @@ utilizzati in elettronica
 3814
 3818
 
-67
+68
 
 o
 
@@ -4270,7 +4302,7 @@ o
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4306,7 +4338,7 @@ ex 3821
 
 3824
 
-68
+69
 
 Mezzi di coltura preparati per lo sviluppo e la
 conservazione dei microrganismi (compresi i
@@ -4348,7 +4380,7 @@ compresi gli altri materiali della voce 3823
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4397,7 +4429,7 @@ prodotto
 da 3901 a
 3915
 
-69
+70
 
 Materie plastiche in forme primarie, cascami,
 ritagli e avanzi di materie plastiche; esclusi i
@@ -4414,7 +4446,7 @@ fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4440,7 +4472,7 @@ ex 3907
 da 3916 a
 3921
 
-70
+71
 
 o
 
@@ -4496,7 +4528,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4537,7 +4569,7 @@ da 3922 a
 
 Articoli di plastica
 
-71
+72
 
 o
 
@@ -4590,7 +4622,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4638,7 +4670,7 @@ altrimenti preparati
 4107, 4112 e
 4113
 
-72
+73
 
 Cuoi preparati dopo la concia o dopo
 l’essiccazione e cuoi e pelli pergamenati, depilati, anche spaccati, diversi da quelli della voce
@@ -4671,7 +4703,7 @@ esclusi quelli delle voci 4104–4113
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4725,7 +4757,7 @@ ex 4403
 Legno semplicemente squadrato
 ex 4407
 
-73
+74
 
 Legno segato o tagliato per il lungo, tranciato o
 sfogliato, piallato, levigato o incollato con
@@ -4748,7 +4780,7 @@ testa
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4798,7 +4830,7 @@ ex 4418
 
 ex 4421
 
-74
+75
 
 – Liste e modanature
 Legno preparato per fiammiferi; zeppe di legno
@@ -4825,7 +4857,7 @@ escluso il legno in fuscelli della voce 4409
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4880,7 +4912,7 @@ carta o di cartone, contenenti un assortimento di
 prodotti cartotecnici per corrispondenza
 ex 4818
 
-75
+76
 
 Carta igienica
 
@@ -4903,7 +4935,7 @@ Fabbricazione a partire da materiali per la fabbricazione della carta del capito
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -4953,7 +4985,7 @@ blocchi di fogli sostituibili, montati su supporti di materia diversa dalla cart
 
 – altri
 
-76
+77
 
 o
 
@@ -4974,7 +5006,7 @@ esclusi quelli delle voci 4909 e 4911
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -4996,7 +5028,7 @@ da 5004 a ex
 
 5007
 
-77
+78
 
 Cascami di seta (compresi i bozzoli non atti alla
 trattura, i cascami di filatura e gli sfilacciati),
@@ -5039,7 +5071,7 @@ fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5063,12 +5095,73 @@ Filati di lana, di peli fini o grossolani o di crine
 da 5111 a
 5113
 
-78
+79
 
 Tessuti di lana, di peli fini o di peli grossolani o
 di crine:
 – contenenti fili di gomma
 – altri
+
+o
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Fabbricazione a partire da(7):
+– seta greggia o cascami di seta, cardati o pettinati o
+altrimenti preparati per la filatura,
+– fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura,
+– materiali chimici o paste tessili, oppure
+– materiali per la produzione della carta
+Fabbricazione a partire da filati semplici(7)
+Fabbricazione a partire da(7):
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate
+né pettinate, né altrimenti preparate per la filatura,
+– materiali chimici o paste tessili, oppure
+– carta
+o
+Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+
+(4)
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex Capitolo 52 Cotone, esclusi:
+da 5204 a
+5207
+
+Filati di cotone
+
+da 5208 a
+5212
+
+Tessuti di cotone:
+– contenenti fili di gomma
+– altri
+
+80
 
 o
 
@@ -5116,67 +5209,6 @@ di prodotti originari
 
 (3)
 
-ex Capitolo 52 Cotone, esclusi:
-da 5204 a
-5207
-
-Filati di cotone
-
-da 5208 a
-5212
-
-Tessuti di cotone:
-– contenenti fili di gomma
-– altri
-
-79
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da(7):
-– seta greggia o cascami di seta, cardati o pettinati o
-altrimenti preparati per la filatura,
-– fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– materiali per la produzione della carta
-Fabbricazione a partire da filati semplici(7)
-Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate
-né pettinate, né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– carta
-o
-Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
 ex Capitolo 53 Altre fibre tessili vegetali; filati di carta e tessuti
 di filati di carta; esclusi:
 da 5306 a
@@ -5186,7 +5218,7 @@ Filati di altre fibre tessili vegetali; filati di carta
 da 5309 a
 5311
 
-80
+81
 
 Tessuti di altre fibre tessili vegetali; tessuti di
 filati di carta:
@@ -5225,7 +5257,7 @@ franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -5278,7 +5310,7 @@ paste tessili
 da 5501 a
 5507
 
-81
+82
 
 o
 
@@ -5286,7 +5318,7 @@ o
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5325,7 +5357,7 @@ ex Capitolo 56 Ovatte, feltri e stoffe non tessute; filati speciali;
 spago, corde e funi; manufatti di corderia;
 esclusi:
 
-82
+83
 
 o
 
@@ -5353,7 +5385,7 @@ Fabbricazione a partire da(7):
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -5382,7 +5414,7 @@ stratificati:
 
 5604
 
-83
+84
 
 Fabbricazione a partire da(7):
 – fibre naturali, o
@@ -5419,7 +5451,7 @@ Fabbricazione a partire da(7):
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5445,7 +5477,7 @@ polveri, oppure ricoperti di metallo
 
 Capitolo 57
 
-84
+85
 
 o
 
@@ -5487,7 +5519,7 @@ Il tessuto di iuta può essere utilizzato come supporto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -5510,7 +5542,7 @@ Fabbricazione a partire da(7):
 
 ex capitolo 58
 
-85
+86
 
 Tessuti speciali; superfici tessili «tufted»; pizzi;
 arazzi; passamaneria; ricami; esclusi:
@@ -5549,7 +5581,7 @@ fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5598,7 +5630,7 @@ Fabbricazione a partire da filati
 
 5903
 
-86
+87
 
 Tessuti impregnati, spalmati o ricoperti di
 materia plastica o stratificati con materia plastica, diversi da quelli della voce 5902
@@ -5624,7 +5656,7 @@ calandratura, trattamento per impartire stabilità
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -5642,7 +5674,7 @@ di prodotti originari
 5904
 5905
 
-87
+88
 
 Linoleum, anche tagliati; rivestimenti del suolo
 costituiti da una spalmatura o da una ricopertura
@@ -5681,7 +5713,7 @@ fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5706,7 +5738,7 @@ Tessuti gommati, diversi da quelli della voce
 
 5908
 
-88
+89
 
 – Altri tessuti di filati sintetici contenenti, in
 peso, più del 90 % di materie tessili
@@ -5751,7 +5783,7 @@ esclusi quelli della stessa voce del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -5780,7 +5812,7 @@ semplici o multiple, o a tessitura piana, a catene e/o a trame multiple della vo
 
 – altri
 
-89
+90
 
 o
 
@@ -5816,7 +5848,7 @@ pettinate, né altrimenti preparate per la filatura, o
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5866,7 +5898,7 @@ ex 6206,
 ex 6209 ed
 ex 6211
 
-90
+91
 
 o
 
@@ -5887,7 +5919,7 @@ prezzo franco fabbrica del prodotto(9)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -5925,7 +5957,7 @@ veli e velette e manufatti simili:
 
 6217
 
-91
+92
 
 Altri accessori di abbigliamento confezionati;
 parti di indumenti ed accessori di abbigliamento,
@@ -5952,7 +5984,7 @@ prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -5987,8 +6019,8 @@ Fabbricazione a partire da tessuti non ricamati, a
 condizione che il loro valore non ecceda il 40 % del
 prezzo franco fabbrica del prodotto(9)
 – Equipaggiamenti ignifughi in tessuto ricoperto Fabbricazione a partire da filati(9)
-di un foglio di poliestere alluminizzato
 o
+di un foglio di poliestere alluminizzato
 Fabbricazione a partire da tessuti non spalmati, a
 condizione che il loro valore non ecceda il 40 % del
 prezzo franco fabbrica del prodotto(9)
@@ -6008,7 +6040,7 @@ da 6301 a
 – altri:
 – ricamati
 
-92
+93
 
 Fabbricazione a partire da(7):
 – fibre naturali, o
@@ -6022,7 +6054,7 @@ esclusione di quelli a maglia e ad uncinetto) a condizione che il valore del tes
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6062,7 +6094,7 @@ ricamati, o di manufatti tessili simili, in imballaggi per la vendita al minuto
 ex Capitolo 64 Calzature, ghette ed oggetti simili; parti di questi
 oggetti, esclusi:
 
-93
+94
 
 o
 
@@ -6098,7 +6130,7 @@ della voce 6406
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -6147,8 +6179,6 @@ giardino e simili)
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 
-Capitolo 67
-
 o
 
 Fabbricazione in cui il valore di tutti i materiali
@@ -6175,13 +6205,15 @@ esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire dall’ardesia lavorata
 Fabbricazione a partire da materiali di qualsiasi voce
 
-94
+Capitolo 67
+
+95
 
 (4)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6227,7 +6259,7 @@ ex 7005
 7008
 7009
 
-95
+96
 
 Vetro con uno strato non riflettente
 Vetro delle voci 7003, 7004 o 7005, curvato,
@@ -6257,7 +6289,7 @@ Fabbricazione a partire da materiali della voce 7001
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -6318,13 +6350,13 @@ si, metalli placcati o ricoperti di metalli preziosi
 e lavori di queste materie; minuterie di fantasia;
 monete; esclusi:
 
-96
+97
 
 (4)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6363,7 +6395,7 @@ ex 7111
 7116
 7117
 
-97
+98
 
 Metalli preziosi:
 – greggi
@@ -6404,7 +6436,7 @@ il 50 % del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -6484,7 +6516,7 @@ rotaie a cremagliera, aghi, cuori, tiranti per aghi
 ed altri elementi per incroci o scambi, traverse,
 stecche (ganasce), cuscinetti, cunei, piastre di
 
-98
+99
 
 o
 
@@ -6499,7 +6531,7 @@ Fabbricazione a partire da materiali della voce 7206
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6524,7 +6556,7 @@ ex 7315
 
 ex capitolo 74
 
-99
+100
 
 appoggio, piastre di fissaggio, piastre e barre di
 scartamento ed altri pezzi specialmente costruiti
@@ -6573,7 +6605,7 @@ ecceda il 50 % del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -6631,7 +6663,7 @@ nichel
 
 ex Capitolo 76 Alluminio e lavori di alluminio, esclusi:
 
-100
+101
 
 o
 
@@ -6651,7 +6683,7 @@ quelli della stessa voce del prodotto, e
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6686,7 +6718,7 @@ Capitolo 77
 Riservato a un eventuale uso futuro nel sistema
 armonizzato
 
-101
+102
 
 o
 
@@ -6714,7 +6746,7 @@ ecceda il 50 % del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -6751,7 +6783,7 @@ Zinco greggio
 
 Cascami ed avanzi di zinco
 
-102
+103
 
 o
 
@@ -6783,7 +6815,7 @@ esclusi quelli della stessa voce del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6846,7 +6878,7 @@ vendita al minuto
 
 8206
 
-103
+104
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -6860,7 +6892,7 @@ dell’assortimento.
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -6913,21 +6945,21 @@ chiudibili
 possono tuttavia utilizzare lame di coltello e manici
 di metalli comuni
 Altri oggetti di coltelleria (per esempio: tosatrici, Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Si
 fenditoi, coltellacci, scuri da macellaio o da
-possono tuttavia utilizzare manici di metalli comuni
+esclusi quelli della stessa voce del prodotto. Si
 cucina e tagliacarte); utensili ed assortimenti di
+possono tuttavia utilizzare manici di metalli comuni
 utensili per manicure o pedicure (comprese le
 lime da unghie)
 Cucchiai, forchette, mestoli, schiumarole, palette Fabbricazione a partire da materiali di qualsiasi voce,
-da torta, coltelli speciali da pesce o da burro,
 esclusi quelli della stessa voce del prodotto. Si
+da torta, coltelli speciali da pesce o da burro,
 pinze da zucchero e oggetti simili
 possono tuttavia utilizzare manici di metalli comuni
 
 ex Capitolo 83 Lavori diversi di metalli comuni, esclusi:
 
-104
+105
 
 o
 
@@ -6938,7 +6970,7 @@ esclusi quelli della stessa voce del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -6976,7 +7008,7 @@ ex capitolo 84
 ex 8401
 8402
 
-105
+106
 
 o
 
@@ -7015,7 +7047,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -7047,7 +7079,7 @@ Turbine a vapore
 8412
 ex 8413
 
-106
+107
 
 o
 
@@ -7088,17 +7120,17 @@ Altri motori e macchine motrici
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
 Pompe volumetriche rotative
 Fabbricazione:
-materiali utilizzati non ecceda il 25 %
+Fabbricazione in cui il valore di tutti i
 – a partire da materiali di qualsiasi voce, esclusi
+materiali utilizzati non ecceda il 25 %
 quelli della stessa voce del prodotto, e
 del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -7121,7 +7153,7 @@ ex 8414
 
 ex 8419
 
-107
+108
 
 o
 
@@ -7177,7 +7209,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -7237,7 +7269,7 @@ rulli compressori, semoventi:
 – Rulli compressori
 – altri
 
-108
+109
 
 o
 
@@ -7268,7 +7300,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -7292,7 +7324,7 @@ ex 8431
 
 ex 8443
 
-109
+110
 
 o
 
@@ -7300,14 +7332,14 @@ o
 della voce 8431 utilizzati non ecceda il 10 % del
 prezzo franco fabbrica del prodotto
 Altre macchine ed apparecchi per lo sterramento, Fabbricazione in cui:
-– il valore di tutti i materiali utilizzati non ecceda il
 il livellamento, lo spianamento, la escavazione,
-40 % del prezzo franco fabbrica del prodotto, e
+– il valore di tutti i materiali utilizzati non ecceda il
 per rendere compatto il terreno, l’estrazione o la
-– entro il predetto limite, il valore di tutti i materiali
+40 % del prezzo franco fabbrica del prodotto, e
 perforazione della terra, dei minerali o dei
-della voce 8431 utilizzati non ecceda il 10 % del
+– entro il predetto limite, il valore di tutti i materiali
 minerali metalliferi; battipali e macchine per
+della voce 8431 utilizzati non ecceda il 10 % del
 prezzo franco fabbrica del prodotto
 l’estrazione dei pali; spazzaneve
 Parti riconoscibili come destinate, esclusivamen- Fabbricazione in cui il valore di tutti i materiali
@@ -7356,7 +7388,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -7384,7 +7416,7 @@ da 8456 a
 da 8469 a
 8472
 
-110
+111
 
 o
 
@@ -7430,7 +7462,7 @@ duplicatori, cucitrici meccaniche)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -7464,7 +7496,7 @@ fabbrica del prodotto
 
 ex 8486
 
-111
+112
 
 o
 
@@ -7477,10 +7509,10 @@ Guarnizioni metalloplastiche; serie o assortimen- Fabbricazione in cui il valore
 ti di guarnizioni di composizione diversa, presen- utilizzati non ecceda il 40 % del prezzo franco
 tati in involucri, buste o imballaggi simili; giunti fabbrica del prodotto
 di tenuta stagna meccanici
-Fabbricazione in cui il valore di tutti i materiali
-– Macchine utensili che operano con asportazione di qualsiasi materia, operanti con laser o utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
+– Macchine utensili che operano con asportaFabbricazione in cui il valore di tutti i materiali
+zione di qualsiasi materia, operanti con laser o utilizzati non ecceda il 40 % del prezzo franco
 altri fasci di luce o di fotoni, con ultrasuoni,
+fabbrica del prodotto
 per elettroerosione, con procedimenti elettrochimici, con fasci di elettroni, fasci ionici o a
 getto di plasma, loro parti e accessori
 – macchine (comprese le presse) rullatrici,
@@ -7499,7 +7531,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -7547,7 +7579,7 @@ apparecchi, esclusi:
 Motori e generatori elettrici, esclusi i gruppi
 elettrogeni
 
-112
+113
 
 o
 
@@ -7579,7 +7611,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -7605,7 +7637,7 @@ ex 8518
 
 8519
 
-113
+114
 
 o
 
@@ -7620,12 +7652,12 @@ automatiche per l’elaborazione dell’informazione utilizzati non ecceda il 40
 fabbrica del prodotto
 Altri apparecchi per la trasmissione o la ricezio- Fabbricazione in cui:
 ne della voce, di immagini o di altri dati, com– il valore di tutti i materiali utilizzati non ecceda il
-40 % del prezzo franco fabbrica del prodotto, e
 presi gli apparecchi per la comunicazione in una
+40 % del prezzo franco fabbrica del prodotto, e
 rete senza filo (come una rete locale o estesa)
 – il valore di tutti i materiali non originari utilizzati
-non ecceda il valore di tutti i materiali originari
 diversi da quelli delle voci 8443, 8525, 8527 o
+non ecceda il valore di tutti i materiali originari
 8528
 utilizzati
 Microfoni e loro supporti, altoparlanti anche
@@ -7665,7 +7697,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -7688,7 +7720,7 @@ segnali videofonici
 8522
 8523
 
-114
+115
 
 o
 
@@ -7741,7 +7773,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -7760,7 +7792,7 @@ di prodotti originari
 
 8526
 
-115
+116
 
 o
 
@@ -7796,10 +7828,10 @@ o la riproduzione del suono; telecamere, fotoca- – il valore di tutti i materi
 mere digitali e videocamere digitali
 non ecceda il valore di tutti i materiali originari
 utilizzati
-Apparecchi di radiorilevamento e di radioscanFabbricazione in cui:
-daglio (radar), apparecchi di radionavigazione e – il valore di tutti i materiali utilizzati non ecceda il
-apparecchi di radiotelecomando
+Fabbricazione in cui:
+Apparecchi di radiorilevamento e di radioscandaglio (radar), apparecchi di radionavigazione e – il valore di tutti i materiali utilizzati non ecceda il
 40 % del prezzo franco fabbrica del prodotto, e
+apparecchi di radiotelecomando
 
 (4)
 
@@ -7821,7 +7853,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -7842,7 +7874,7 @@ di prodotti originari
 
 8529
 
-116
+117
 
 o
 
@@ -7871,15 +7903,15 @@ tipi esclusivamente o essenzialmente destinati fabbrica del prodotto
 ad una macchina automatica per
 l’elaborazione dell’informazione della voce
 8471
-– Altri monitor e proiettori, senza apparecchio
 Fabbricazione in cui:
+– Altri monitor e proiettori, senza apparecchio
 ricevente per la televisione incorporato; appa- – il valore di tutti i materiali utilizzati non ecceda il
-recchi riceventi per la televisione, anche in40 % del prezzo franco fabbrica del prodotto, e
+40 % del prezzo franco fabbrica del prodotto, e
+recchi riceventi per la televisione, anche in– il valore di tutti i materiali non originari utilizzati
 corporanti un apparecchio ricevente per la
-– il valore di tutti i materiali non originari utilizzati
-radiodiffusione o la registrazione o la riprodunon ecceda il valore di tutti i materiali originari
+non ecceda il valore di tutti i materiali originari
+radiodiffusione o la registrazione o la riproduutilizzati
 zione del suono o di immagini;
-utilizzati
 Parti riconoscibili come destinate esclusivamente
 o principalmente agli apparecchi delle voci
 8525–8528:
@@ -7896,7 +7928,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -7924,7 +7956,7 @@ dell’informazione della voce 8471
 
 8536
 
-117
+118
 
 o
 
@@ -7971,7 +8003,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8006,7 +8038,7 @@ fibre ottiche
 
 ex 8541
 
-118
+119
 
 o
 
@@ -8051,7 +8083,7 @@ tagliati in microplacchette
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -8084,7 +8116,7 @@ in questo capitolo
 
 8544
 
-119
+120
 
 Fili, cavi (compresi i cavi coassiali), e altri
 conduttori isolati per l’elettricità (anche laccati
@@ -8127,7 +8159,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8176,7 +8208,7 @@ capitolo
 
 – Altri
 
-120
+121
 
 o
 
@@ -8205,7 +8237,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -8220,6 +8252,8 @@ di prodotti originari
 
 (3)
 
+o
+
 ex Capitolo 86 Veicoli e materiale per strade ferrate o simili e
 loro parti; materiale fisso per strade ferrate o
 simili; apparecchi meccanici (compresi quelli
@@ -8229,6 +8263,11 @@ comunicazione, esclusi:
 Materiale fisso per strade ferrate o simili; apparecchi meccanici (compresi quelli elettromeccanici) di segnalazione, di sicurezza, di controllo o
 di comando per strade ferrate o simili, reti
 stradali o fluviali, aree di parcheggio, installazioni portuali o aerodromi; loro parti
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+
 ex Capitolo 87 Vetture automobili, trattori, velocipedi, motocicli
 ed altri veicoli terrestri, loro parti ed accessori,
 esclusi:
@@ -8236,6 +8275,21 @@ esclusi:
 Autocarrelli non muniti di un dispositivo di
 sollevamento, dei tipi utilizzati negli stabilimenti, nei depositi, nei porti o negli aeroporti, per il
 trasporto di merci su brevi distanze; carrellitrattori dei tipi utilizzati nelle stazioni; loro parti
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto
+
 8710
 
 Carri da combattimento e autoblinde, anche
@@ -8247,33 +8301,15 @@ Motocicli (compresi i ciclomotori) e velocipedi
 con motore ausiliario, anche con carrozzini
 laterali; carrozzini laterali («side-car»):
 
-121
+122
 
-o
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto
 
 (4)
-
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 40 % del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 40 % del prezzo franco fabbrica del prodotto
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 40 % del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 30 %
@@ -8289,7 +8325,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8325,7 +8361,7 @@ trasporto dei bambini e loro parti
 Rimorchi e semirimorchi per qualsiasi veicolo;
 altri veicoli non automobili; loro parti
 
-122
+123
 
 o
 
@@ -8385,7 +8421,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -8453,7 +8489,7 @@ ottiche diversi da quelli della voce 8544; materie utilizzati non ecceda il 40 %
 polarizzanti in fogli o in lastre; lenti (comprese le fabbrica del prodotto
 lenti oftalmiche a contatto), prismi, specchi ed
 
-123
+124
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 30 %
@@ -8461,7 +8497,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8496,7 +8532,7 @@ ex 9005
 
 ex 9006
 
-124
+125
 
 o
 
@@ -8535,7 +8571,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -8563,7 +8599,7 @@ ex 9014
 
 9016
 
-125
+126
 
 o
 
@@ -8610,7 +8646,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8649,7 +8685,7 @@ fabbrica del prodotto
 
 9020
 
-126
+127
 
 o
 
@@ -8678,19 +8714,19 @@ del prezzo franco fabbrica del prodotto
 solterapia, apparecchi respiratori di rianimazione – in cui il valore di tutti i materiali utilizzati non
 ed altri apparecchi di terapia respiratoria
 ecceda il 40 % del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
 Altri apparecchi respiratori e maschere antigas,
 Fabbricazione:
-materiali utilizzati non ecceda il 25 %
+Fabbricazione in cui il valore di tutti i
 escluse le maschere di protezione prive del
 – a partire da materiali di qualsiasi voce, esclusi
+materiali utilizzati non ecceda il 25 %
+meccanismo e dell’elemento filtrante amovibile
 quelli della stessa voce del prodotto, e
 del prezzo franco fabbrica del prodotto
-meccanismo e dell’elemento filtrante amovibile
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -8715,7 +8751,7 @@ di prodotti originari
 
 9028
 
-127
+128
 
 o
 
@@ -8726,12 +8762,12 @@ Macchine e apparecchi per prove di durezza, di
 trazione, di compressione, di elasticità o di altre utilizzati non ecceda il 40 % del prezzo franco
 proprietà meccaniche dei materiali (per esempio: fabbrica del prodotto
 metalli, legno, tessili, carta, materie plastiche)
-Densimetri, aerometri, pesaliquidi e strumenti
 Fabbricazione in cui il valore di tutti i materiali
-simili a galleggiamento, termometri, pirometri,
+Densimetri, aerometri, pesaliquidi e strumenti
 utilizzati non ecceda il 40 % del prezzo franco
-barometri, igrometri e psicometri, registratori o
+simili a galleggiamento, termometri, pirometri,
 fabbrica del prodotto
+barometri, igrometri e psicometri, registratori o
 no, anche combinati fra loro
 Strumenti ed apparecchi di misura o di controllo Fabbricazione in cui il valore di tutti i materiali
 della portata, del livello, della pressione o di altre utilizzati non ecceda il 40 % del prezzo franco
@@ -8740,11 +8776,11 @@ esempio: misuratori di portata, indicatori di
 livello, manometri, contatori di calore), esclusi
 gli strumenti ed apparecchi delle voci 9014,
 9015, 9028 o 9032
-Strumenti ed apparecchi per analisi fisiche o
 Fabbricazione in cui il valore di tutti i materiali
+Strumenti ed apparecchi per analisi fisiche o
 chimiche (per esempio: polarimetri, rifrattometri, utilizzati non ecceda il 40 % del prezzo franco
-spettrometri, analizzatori di gas o di fumi);
 fabbrica del prodotto
+spettrometri, analizzatori di gas o di fumi);
 strumenti e apparecchi per prove di viscosità, di
 porosità, di dilatazione, di tensione superficiale o
 simili, o per misure calorimetriche, acustiche o
@@ -8756,7 +8792,7 @@ Contatori di gas, di liquidi o di elettricità, compresi i contatori per la loro
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8783,7 +8819,7 @@ o
 9032
 9033
 
-128
+129
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
@@ -8796,8 +8832,8 @@ Fabbricazione in cui:
 non ecceda il valore di tutti i materiali originari
 utilizzati
 Altri contatori [per esempio: contagiri, contatori Fabbricazione in cui il valore di tutti i materiali
-di produzione, tassametri, totalizzatori del
 utilizzati non ecceda il 40 % del prezzo franco
+di produzione, tassametri, totalizzatori del
 cammino percorso (contachilometri), pedometri]; fabbrica del prodotto
 indicatori di velocità e tachimetri, diversi da
 quelli delle voci 9014 o 9015; stroboscopi
@@ -8831,7 +8867,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -8859,7 +8895,7 @@ ex Capitolo 91 Orologeria, esclusi:
 
 9112
 
-129
+130
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
@@ -8924,7 +8960,7 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -8978,7 +9014,7 @@ ex 9403
 tessuti non imbottiti di cotone di peso non
 superiore ai 300 g/m²
 
-130
+131
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
@@ -8988,8 +9024,8 @@ utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della stessa voce del prodotto
 materiali utilizzati non ecceda il 40 %
+esclusi quelli della stessa voce del prodotto
 del prezzo franco fabbrica del prodotto
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
@@ -9002,7 +9038,7 @@ fabbricazione a partire da tessuto in cotone, confezionato e pronto all’uso, c
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -9052,7 +9088,7 @@ ex 9506
 
 Bastoni per golf e loro parti e pezzi staccati
 
-131
+132
 
 o
 
@@ -9072,7 +9108,7 @@ di teste di bastoni per golf
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
@@ -9098,7 +9134,7 @@ ex 9603
 
 9608
 
-132
+133
 
 o
 
@@ -9133,13 +9169,13 @@ pressione; sbozzi di bottoni
 quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 50 % del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce,
 Penne e matite a sfera; penne e stilografi con
-esclusi quelli della stessa voce del prodotto. Tuttavia,
+Fabbricazione a partire da materiali di qualsiasi voce,
 punta di feltro o con altre punte porose; penne
+esclusi quelli della stessa voce del prodotto. Tuttavia,
 stilografiche ed altre penne; stili per duplicatori; possono essere utilizzati pennini o punte di pennini
-della stessa voce
 portamine; portapenne, portamatite ed oggetti
+della stessa voce
 simili; parti (compresi i cappucci e i fermagli) di
 questi oggetti, esclusi quelli della voce 9609
 
@@ -9147,7 +9183,7 @@ questi oggetti, esclusi quelli della voce 9609
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
@@ -9203,7 +9239,7 @@ Oggetti d’arte, da collezione o di antichità
 (10)
 (11)
 
-133
+134
 
 o
 
@@ -9227,10 +9263,9 @@ Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assembla
 forma voluta), cfr. la nota introduttiva 6.
 SEMII – Semiconductor Equipment and Materials Institute Incorporated.
 
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 0.946.31
-
-Commercio con l’estero
-
 Allegato IIIa
 
 Modello di certificato di circolazione delle merci EUR.1
@@ -9249,12 +9284,6 @@ deve recare il nome e l’indirizzo della tipografia oppure un contrassegno che 
 permette l’identificazione. Il certificato deve recare inoltre un numero di serie,
 stampato o meno, destinato a contraddistinguerlo.
 
-134
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 135
 
 0.946.31
@@ -9271,7 +9300,13 @@ Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
+138
+
 Commercio con l’estero
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
 
 Dichiarazione dell’esportatore
 Il sottoscritto, esportatore delle merci descritte a tergo,
@@ -9298,14 +9333,15 @@ chiede il rilascio del certificato allegato per queste merci.
 
 (1)
 
-138
-
 Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
 del fabbricante, ecc., relativi ai prodotti impiegati nella fabbricazione o alle merci riesportate nello stesso Stato.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+139
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato IIIb
 
 Modello del certificato di circolazione EUR-MED
@@ -9324,13 +9360,7 @@ deve recare il nome e l’indirizzo della tipografia oppure un contrassegno che 
 permette l’identificazione. Il certificato deve recare inoltre un numero di serie,
 stampato o meno, destinato a contraddistinguerlo.
 
-139
-
-0.946.31
-
 140
-
-Commercio con l’estero
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
@@ -9347,6 +9377,12 @@ Commercio con l’estero
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
+
+143
+
+0.946.31
+
+Commercio con l’estero
 
 Dichiarazione dell’esportatore
 Il sottoscritto, esportatore delle merci descritte a tergo,
@@ -9373,15 +9409,14 @@ chiede il rilascio del certificato allegato per queste merci.
 
 (1)
 
+144
+
 Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
 del fabbricante, ecc., relativi ai prodotti impiegati nella fabbricazione o alle merci riesportate nello stesso Stato.
 
-143
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato IVa
 
 Testo della dichiarazione di origine
@@ -9415,11 +9450,11 @@ Versione tedesca
 Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ……(1)) der Waren, auf
 die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes angegeben, präferenzbegünstigte ……(2) Ursprungswaren sind.
 
-144
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+145
 
 0.946.31
+
+Commercio con l’estero
 
 Versione estone
 Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ……(1))
@@ -9455,11 +9490,11 @@ Versione dell’ex Repubblica iugoslava di Macedonia
 одобрение бр. ……(1)) изjавува дека, освен ако тоа не е jасно поинаку
 назначено, овие производи се со ……(2) преференциjaлно потекло.
 
-145
+146
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Versione maltese
 L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
@@ -9496,11 +9531,11 @@ preferencijalnog porekla.
 Versione slovacca
 Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
 ……(2).
-146
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+147
 
 0.946.31
+
+Commercio con l’estero
 
 Versione slovena
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
@@ -9531,11 +9566,11 @@ Versione turca
 açıkça belirtilmedikçe, bu maddelerin …… tercihli menşeli(2) maddeler olduğunu
 beyan eder.
 
-147
+148
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 ................................................................................................................................... (3)
 (Luogo e data)
@@ -9551,8 +9586,6 @@ firma la dichiarazione)
 (3)
 (4)
 
-148
-
 Se la dichiarazione di origine è compilata da un esportatore autorizzato, il numero
 dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione di origine non è redatta da un esportatore autorizzato, si omettono le parole tra
 parentesi o si lascia in bianco lo spazio.
@@ -9563,9 +9596,12 @@ Queste indicazioni possono essere omesse se contenute nel documento stesso.
 Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
 implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+149
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato IVb
 
 Testo della dichiarazione di origine EUR-MED
@@ -9602,11 +9638,11 @@ preferencijalnog podrijetla.
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
 
-149
+150
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Versione ceca
 Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1)) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v …(2).
@@ -9647,11 +9683,11 @@ n° ……(1)) déclare que, sauf indication claire du contraire, ces produits o
 préférentielle ……(2)).
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
-150
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+151
 
 0.946.31
+
+Commercio con l’estero
 
 Versione italiana
 L’esportatore delle merci contemplate nel presente documento (autorizzazione
@@ -9691,11 +9727,11 @@ Versione montenegrina
 ……(1)) изјављује да су, осим ако је то другачије изричито наведено, ови
 производи ……(2) преференцијалног пориjекла.
 
-151
+152
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1))
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
@@ -9734,11 +9770,11 @@ preferencijalnog porekla.
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
 
-152
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+153
 
 0.946.31
+
+Commercio con l’estero
 
 Versione slovacca
 Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
@@ -9774,11 +9810,11 @@ Versione faroese
 váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ……(2).
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
-153
+154
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Versione islandese
 Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ……(1)),
@@ -9811,8 +9847,6 @@ firma la dichiarazione)
 (4)
 (5)
 
-154
-
 Se la dichiarazione di origine è compilata da un esportatore autorizzato, il numero
 dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione di origine non è redatta da un esportatore autorizzato, si omettono le parole tra
 parentesi o si lascia in bianco lo spazio.
@@ -9824,9 +9858,12 @@ Queste indicazioni possono essere omesse se contenute nel documento stesso.
 Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
 implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+155
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato V
 
 Elenco delle Parti contraenti che non applicano disposizioni
@@ -9857,12 +9894,11 @@ le Isole Færøer,
 i partecipanti al processo di stabilizzazione e di associazione dell’Unione
 europea.
 
-155
+156
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Appendice II
 
 Disposizioni particolari che derogano alle disposizioni
@@ -9907,8 +9943,6 @@ Allegato D
 
 Allegato E
 
-156
-
 Dichiarazione del fornitore relativa alle merci che hanno subito
 lavorazioni o trasformazioni nell’Unione europea, in Algeria, in
 Marocco o in Tunisia senza aver acquisito il carattere originario a
@@ -9928,11 +9962,12 @@ Dichiarazione del fornitore relativa alle merci che hanno subito
 lavorazioni o trasformazioni in uno Stato AELS o in Tunisia senza
 aver acquisito il carattere originario a titolo preferenziale
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Allegato F
+157
 
 0.946.31
+Allegato F
+
+Commercio con l’estero
 
 Dichiarazione a lungo termine del fornitore relativa alle merci che
 hanno subito lavorazioni o trasformazioni in uno Stato AELS o in
@@ -9948,12 +9983,11 @@ prodotti originari nel commercio diagonale di cui all’articolo 3 dell’append
 condizione che un certificato EUR-MED o una dichiarazione di origine EUR-MED
 siano stati rilasciati nel Paese di origine.
 
-157
+158
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato I
 
 Scambi commerciali tra l’Unione europea
@@ -10015,13 +10049,13 @@ né comprese altrove; preparazioni alimentari di prodotti delle voci 0401–
 calcolato su una base completamente sgrassata, non nominate né comprese
 altrove
 
-158
+159
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+0.946.31
 
 Codice NC
 
-0.946.31
+Commercio con l’estero
 
 Designazione delle merci
 
@@ -10068,12 +10102,11 @@ dal latte, meno di 5 % di saccarosio o di isoglucosio, meno di
 5 % di glucosio o di amido o fecola
 – – – – – altre
 
-159
+160
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato II
 
 Scambi commerciali tra l’Unione europea e
@@ -10112,13 +10145,12 @@ dell’Unione europea o dell’Algeria, con applicazione del cumulo di cui agli 
 dichiarazione di origine se i prodotti in questione possono essere considerati originari dell’Unione europea o dell’Algeria, con applicazione del cumulo di cui agli
 articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all’appendice I.
 
-160
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 5
+161
 
 0.946.31
+Art. 5
+
+Commercio con l’estero
 
 Dichiarazioni del fornitore
 
@@ -10156,12 +10188,13 @@ momento, su richiesta delle autorità doganali del Paese in cui viene compilata 
 dichiarazione, tutti i documenti atti a comprovare l’esattezza delle informazioni
 fornite in detta dichiarazione.
 
-161
+162
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 6
 
-Commercio con l’estero
+0.946.31
 
 Documenti giustificativi
 
@@ -10209,11 +10242,11 @@ termine del fornitore, le fatture, le bolle di consegna e gli altri documenti co
 Paese in cui la dichiarazione è stata compilata indicando, se del caso, i motivi di
 sostanza o di forma che giustificano una richiesta di controllo.
 
-162
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+163
 
 0.946.31
+
+Commercio con l’estero
 
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella la dichiarazione a lungo termine del fornitore.
@@ -10247,12 +10280,11 @@ dell’origine e siano oggetto di lavorazioni o trasformazioni, le autorità com
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-163
+164
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato III
 
 Scambi commerciali tra l’Unione europea
@@ -10291,13 +10323,12 @@ dell’Unione europea o del Marocco, con applicazione del cumulo di cui agli art
 dichiarazione di origine se i prodotti in questione possono essere considerati originari dell’Unione europea o del Marocco, con applicazione del cumulo di cui agli
 articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all’appendice I.
 
-164
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 5
+165
 
 0.946.31
+Art. 5
+
+Commercio con l’estero
 
 Dichiarazioni del fornitore
 
@@ -10335,12 +10366,13 @@ momento, su richiesta delle autorità doganali del Paese in cui viene compilata 
 dichiarazione, tutti i documenti atti a comprovare l’esattezza delle informazioni
 fornite in detta dichiarazione.
 
-165
+166
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 6
 
-Commercio con l’estero
+0.946.31
 
 Documenti giustificativi
 
@@ -10386,11 +10418,11 @@ termine del fornitore, le fatture, le bolle di consegna o gli altri documenti co
 Paese in cui è stata compilata la dichiarazione indicando, se del caso, i motivi di
 sostanza o di forma che giustificano una richiesta di controllo.
 
-166
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+167
 
 0.946.31
+
+Commercio con l’estero
 
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
@@ -10423,12 +10455,11 @@ Marocco siano importati in una zona franca sotto la scorta di una prova dell’o
 e siano oggetto di lavorazioni o trasformazioni, le autorità competenti rilasciano, su
 richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-167
+168
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato IV
 
 Scambi commerciali tra l’Unione europea
@@ -10465,13 +10496,12 @@ articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all
 dichiarazione di origine se i prodotti in questione possono essere considerati originari dell’Unione europea o della Tunisia, con applicazione del cumulo di cui agli
 articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all’appendice I.
 
-168
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 5
+169
 
 0.946.31
+Art. 5
+
+Commercio con l’estero
 
 Dichiarazioni del fornitore
 
@@ -10507,12 +10537,13 @@ momento, su richiesta delle autorità doganali del Paese in cui viene compilata 
 dichiarazione, tutti i documenti atti a comprovare l’esattezza delle informazioni
 fornite in detta dichiarazione.
 
-169
+170
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 6
 
-Commercio con l’estero
+0.946.31
 
 Documenti giustificativi
 
@@ -10560,11 +10591,11 @@ termine del fornitore, le fatture, le bolla di consegna o gli altri documenti co
 Paese in cui è stata compilata la dichiarazione indicando, se del caso, i motivi di
 sostanza o di forma che giustificano una richiesta di controllo.
 
-170
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+171
 
 0.946.31
+
+Commercio con l’estero
 
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
@@ -10598,12 +10629,11 @@ dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità compe
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-171
+172
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato V
 
 Ceuta e Melilla
@@ -10653,11 +10683,11 @@ europea, purché siano stati oggetto di lavorazioni o trasformazioni
 che vanno oltre le operazioni di cui all’articolo 6 dell’appendice I.
 
 2. Ceuta e Melilla sono considerate un unico territorio.
-172
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+173
 
 0.946.31
+
+Commercio con l’estero
 
 3. L’esportatore, o il suo rappresentante autorizzato, inserisce il nome della Parte
 contraente esportatrice o importatrice e «Ceuta e Melilla» nella casella 2 dei certificati di circolazione EUR.1 o EUR-MED o nelle dichiarazioni di origine o nelle
@@ -10668,12 +10698,11 @@ EUR-MED.
 4. Le autorità doganali spagnole sono responsabili dell’applicazione della presente
 Convenzione a Ceuta e Melilla.
 
-173
+174
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato VI
 
 Dichiarazione comune
@@ -10683,11 +10712,12 @@ dell’Unione europea, ai sensi della presente Convenzione, i prodotti originari
 Principato di Andorra di cui ai capitoli 25–97 del sistema armonizzato.
 2. La Convenzione si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
 
-174
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+175
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato VII
 
 Dichiarazione comune
@@ -10697,12 +10727,11 @@ dell’Unione europea, ai sensi della presente Convenzione, i prodotti originari
 Repubblica di San Marino.
 2. La Convenzione si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
 
-175
+176
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato VIII
 
 Scambi commerciali tra la Repubblica di Turchia
@@ -10765,13 +10794,13 @@ né comprese altrove; preparazioni alimentari di prodotti delle voci 0401–
 calcolato su una base completamente sgrassata, non nominate né comprese
 altrove
 
-176
+177
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+0.946.31
 
 Codice NC
 
-0.946.31
+Commercio con l’estero
 
 Designazione delle merci
 
@@ -10820,15 +10849,14 @@ meno di 5 % di glucosio o di amido o fecola
 
 (1)
 
+178
+
 Questo prodotto non è escluso dal cumulo di cui all’articolo 1 del presente allegato negli
 scambi preferenziali tra la Repubblica di Turchia e l’ex Repubblica iugoslava di Macedonia.
 
-177
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato IX
 
 Scambi commerciali tra la Repubblica di Turchia
@@ -10870,11 +10898,11 @@ Dichiarazioni del fornitore
 1. Quando viene rilasciato un certificato di circolazione EUR.1 o viene compilata
 una dichiarazione di origine, in Turchia o in Marocco, per prodotti originari nella cui
 fabbricazione sono state impiegate merci provenienti dall’Algeria, dal Marocco,
-178
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+179
 
 0.946.31
+
+Commercio con l’estero
 
 dalla Tunisia o dalla Turchia, che sono state sottoposte a lavorazione o trasformazione in questi Paesi senza avere acquisito il carattere originario a titolo preferenziale, si prende in considerazione la dichiarazione del fornitore compilata per dette
 merci conformemente al presente articolo.
@@ -10910,11 +10938,11 @@ Documenti giustificativi
 
 Le dichiarazioni del fornitore comprovanti la lavorazione o la trasformazione di cui
 sono stati oggetto in Algeria, in Marocco, in Tunisia o in Turchia i materiali utilizzati, compilate in uno di questi Paesi, sono considerate come uno dei documenti di
-179
+180
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 cui all’articolo 16, paragrafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e
 all’articolo 5, paragrafo 6, del presente allegato, utilizzati per attestare che i prodotti
@@ -10959,11 +10987,11 @@ sostanza o di forma che giustificano una richiesta di controllo.
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
 
-180
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+181
 
 0.946.31
+
+Commercio con l’estero
 
 3. Il controllo viene effettuato dalle autorità doganali del Paese in cui è stata redatta
 la dichiarazione del fornitore o la dichiarazione a lungo termine del fornitore. A tale
@@ -10994,12 +11022,11 @@ dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità compe
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-181
+182
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato X
 
 Scambi commerciali tra la Repubblica di Turchia
@@ -11046,11 +11073,11 @@ Dichiarazioni del fornitore
 1. Quando viene rilasciato un certificato di circolazione EUR.1 o viene compilata
 una dichiarazione di origine, in Turchia o in Tunisia, per prodotti originari nella cui
 fabbricazione sono state impiegate merci provenienti dall’Algeria, dal Marocco,
-182
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+183
 
 0.946.31
+
+Commercio con l’estero
 
 dalla Tunisia o dalla Turchia, che sono state sottoposte a lavorazione o trasformazione in questi Paesi senza avere acquisito il carattere originario a titolo preferenziale, si prende in considerazione la dichiarazione del fornitore compilata per dette
 merci conformemente al presente articolo.
@@ -11088,11 +11115,11 @@ Documenti giustificativi
 
 La dichiarazione del fornitore comprovante la lavorazione o la trasformazione di cui
 sono stati oggetto in Algeria, Marocco, Tunisia o Turchia i materiali utilizzati,
-compilata in uno di questi Paesi, è considerata uno dei documenti di cui all’arti183
+compilata in uno di questi Paesi, è considerata uno dei documenti di cui all’arti184
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 colo 16, paragrafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e all’articolo 5,
 paragrafo 6, del presente allegato, utilizzati per attestare che i prodotti contemplati
@@ -11138,11 +11165,11 @@ sostanza o di forma che giustificano una richiesta di controllo.
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
 
-184
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+185
 
 0.946.31
+
+Commercio con l’estero
 
 3. Il controllo viene effettuato dalle autorità doganali del Paese in cui è stata redatta
 la dichiarazione del fornitore o la dichiarazione a lungo termine del fornitore. A tale
@@ -11173,12 +11200,11 @@ dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità compe
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-185
+186
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato XI
 
 Scambi commerciali tra gli Stati AELS
@@ -11224,11 +11250,11 @@ Dichiarazioni del fornitore
 1. Quando viene rilasciato un certificato di circolazione EUR.1 o viene compilata
 una dichiarazione di origine, in uno Stato AELS o in Tunisia, per prodotti originari
 nella cui fabbricazione sono state impiegate merci provenienti dalla Tunisia o dagli
-186
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+187
 
 0.946.31
+
+Commercio con l’estero
 
 Stati AELS che sono state sottoposte a lavorazione o trasformazione in questi Paesi
 senza avere acquisito il carattere originario a titolo preferenziale, si prende in considerazione la dichiarazione del fornitore compilata per dette merci conformemente al
@@ -11267,11 +11293,11 @@ Documenti giustificativi
 
 Le dichiarazioni del fornitore comprovanti la lavorazione o la trasformazione di cui
 sono stati oggetto negli Stati AELS o in Tunisia i materiali utilizzati, compilate in
-uno di questi Paesi, sono considerate uno dei documenti di cui all’articolo 16, para187
+uno di questi Paesi, sono considerate uno dei documenti di cui all’articolo 16, para188
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 grafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e all’articolo 5, paragrafo 6,
 del presente allegato, utilizzati per attestare che i prodotti contemplati da un certificato di circolazione EUR.1 o da una dichiarazione di origine possono essere considerati prodotti originari di uno Stato AELS o della Tunisia e soddisfano gli altri
@@ -11314,11 +11340,11 @@ sostanza o di forma che giustificano una richiesta di controllo.
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
 
-188
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+189
 
 0.946.31
+
+Commercio con l’estero
 
 3. Il controllo viene effettuato dalle autorità doganali del Paese in cui è stata redatta
 la dichiarazione del fornitore o la dichiarazione a lungo termine del fornitore. A tale
@@ -11349,12 +11375,11 @@ Tunisia siano importati in una zona franca sotto la scorta di una prova dell’o
 siano oggetto di lavorazioni o trasformazioni, le autorità competenti rilasciano, su
 richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-189
+190
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato XII
 
 Scambi commerciali nell’ambito dell’Accordo
@@ -11367,11 +11392,12 @@ scambi di tali materiali non sono liberalizzati nell’ambito degli accordi di l
 scambio conclusi tra il Paese di destinazione finale e il Paese di origine dei materiali
 utilizzati per la fabbricazione del prodotto.
 
-190
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+191
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato A
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
@@ -11418,13 +11444,13 @@ fuori dell’Unione europea, dell’Algeria, del Marocco o della Tunisia in conf
 norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il
 valore aggiunto totale seguente:
 
-191
+192
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Designazione delle merci fornite
 
-Commercio con l’estero
+0.946.31
 
 Valore aggiunto totale acquisito al di fuori
 dell’Unione europea, dell’Algeria, del Marocco
@@ -11444,8 +11470,6 @@ dichiarazione)
 (3)
 
 (4)
-
-192
 
 Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
 allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
@@ -11483,9 +11507,12 @@ ivi aggiunti. L’esatto valore aggiunto totale acquisito al di fuori dell’Uni
 dell’Algeria, del Marocco o della Tunisia deve essere indicato per ciascuna unità delle
 merci specificate nella colonna «Designazione delle merci fornite».
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+193
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato B
 
 Dichiarazione a lungo termine del fornitore relativa
@@ -11532,20 +11559,20 @@ fuori dell’Unione europea, dell’Algeria, del Marocco o della Tunisia in conf
 norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il
 valore aggiunto totale seguente:
 
-193
+194
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Designazione delle merci fornite
 
-Commercio con l’estero
+0.946.31
 
 Valore aggiunto totale acquisito al di fuori dell’Unione
 europea, dell’Algeria, del Marocco o della Tunisia(5)
 
 La presente dichiarazione è valida per tutte le successive spedizioni di dette merci
-da ....................................................................................................................................
-a .................................................................................................................................. (6)
+da ...................................................................................................................................
+a ................................................................................................................................. (6)
 Mi impegno ad informare immediatamente ……(1) qualora la dichiarazione non sia
 più valida.
 .......................................................................................................................................
@@ -11561,8 +11588,6 @@ nome della persona che firma la dichiarazione)
 (2)
 
 (3)
-
-194
 
 Nome e indirizzo del cliente.
 Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
@@ -11590,15 +11615,18 @@ una macchina per la quale la norma di origine limita ad una data percentuale
 l’utilizzazione di tutti i materiali non originari, occorre indicare nella colonna «Valore
 dei materiali non originari utilizzati» il valore delle barre non originarie.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+195
 
+0.946.31
 (4)
 
 (5)
 
 (6)
 
-0.946.31
+196
+
+Commercio con l’estero
 
 Per «valore dei materiali» s’intende il valore in dogana al momento dell’importazione
 dei materiali non originari impiegati o, qualora non sia noto né verificabile, il primo
@@ -11615,12 +11643,9 @@ Indicare le date. Di regola, fatte salve le condizioni stabilite dalle autorità
 Paese in cui essa viene redatta, il periodo di validità della dichiarazione a lungo termine
 del fornitore non dovrebbe superare 12 mesi.
 
-195
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato C
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
@@ -11663,13 +11688,13 @@ le merci seguenti hanno subito a lavorazioni o trasformazioni al di fuori
 dell’Algeria, del Marocco, della Tunisia o della Turchia in conformità
 dell’appendice I, articolo 11, della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
 
-196
+197
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+0.946.31
 
 Designazione delle merci fornite
 
-0.946.31
+Commercio con l’estero
 
 Valore aggiunto totale acquisito al di fuori dell’Unione
 europea, dell’Algeria, del Marocco, della Tunisia o della
@@ -11689,6 +11714,8 @@ dichiarazione)
 (3)
 
 (4)
+
+198
 
 Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
 allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
@@ -11725,12 +11752,9 @@ del Marocco, della Tunisia o della Turchia, compreso il valore di tutti i materi
 aggiunti. L’esatto valore aggiunto totale acquisito al di fuori della Turchia, dell’Algeria,
 del Marocco o della Tunisia deve essere indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle merci fornite».
 
-197
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato D
 
 Dichiarazione a lungo termine del fornitore relativa alle merci
@@ -11775,20 +11799,20 @@ le merci seguenti sono state sottoposte a lavorazioni o trasformazioni al di
 fuori dell’Algeria, del Marocco, della Tunisia o della Turchia in conformità
 dell’appendice I, articolo 11, della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
 
-198
+199
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+0.946.31
 
 Designazione delle merci fornite
 
-0.946.31
+Commercio con l’estero
 
 Valore aggiunto totale acquisito al di fuori dell’Algeria,
 del Marocco, della Tunisia o della Turchia(5)
 
 La presente dichiarazione è valida per tutte le successive spedizioni di dette merci
-da ...................................................................................................................................
-a ................................................................................................................................. (6)
+da ....................................................................................................................................
+a .................................................................................................................................. (6)
 Mi impegno ad informare immediatamente ……(1) qualora la dichiarazione non sia
 più valida.
 .......................................................................................................................................
@@ -11804,6 +11828,8 @@ nome della persona che firma la dichiarazione)
 (2)
 
 (3)
+
+200
 
 Nome e indirizzo del cliente.
 Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
@@ -11831,18 +11857,15 @@ una macchina per la quale la norma di origine limita ad una data percentuale
 l’utilizzazione di tutti i materiali non originari, occorre indicare nella colonna «Valore
 dei materiali non originari utilizzati» il valore delle barre non originarie.
 
-199
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 (4)
 
 (5)
 
 (6)
 
-200
-
-Commercio con l’estero
+0.946.31
 
 Per «valore dei materiali» s’intende il valore in dogana al momento dell’importazione
 dei materiali non originari impiegati o, qualora non sia noto né verificabile, il primo
@@ -11858,9 +11881,12 @@ Indicare le date. Di regola, fatte salve le condizioni stabilite dalle autorità
 Paese in cui essa viene redatta, il periodo di validità della dichiarazione a lungo termine
 del fornitore non dovrebbe superare 12 mesi.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+201
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato E
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
@@ -11903,13 +11929,13 @@ le merci seguenti hanno subito lavorazioni o trasformazioni al di fuori di uno
 Stato AELS o della Tunisia in conformità dell’appendice I, articolo 11, della
 Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
 
-201
+202
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Designazione delle merci fornite
 
-Commercio con l’estero
+0.946.31
 
 Valore aggiunto totale acquisito al di fuori
 di uno Stato AELS o della Tunisia(4)
@@ -11928,8 +11954,6 @@ dichiarazione)
 (3)
 
 (4)
-
-202
 
 Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
 allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
@@ -11965,9 +11989,11 @@ aggiunto totale acquisito al di fuori di uno Stato AELS o della Tunisia deve ess
 indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle
 merci fornite».
 
+203
+
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Allegato F
 
@@ -12014,18 +12040,18 @@ Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e
 
 Designazione delle merci fornite
 
+204
+
 Valore aggiunto totale acquisito al di fuori
 di uno Stato AELS o della Tunisia(5)
 
-203
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
-Commercio con l’estero
-
 La presente dichiarazione è valida per tutte le successive spedizioni di dette merci
-da ....................................................................................................................................
-a .................................................................................................................................. (6)
+da ...................................................................................................................................
+a ................................................................................................................................. (6)
 Mi impegno ad informare immediatamente ……(1) qualora la dichiarazione non sia
 più valida.
 .......................................................................................................................................
@@ -12046,8 +12072,6 @@ nome della persona che firma la dichiarazione)
 (5)
 
 (6)
-
-204
 
 Nome e indirizzo del cliente.
 Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
@@ -12085,3 +12109,11 @@ merci fornite».
 Indicare le date. Di regola, fatte salve le condizioni stabilite dalle autorità doganali del
 Paese in cui essa viene redatta, il periodo di validità della dichiarazione a lungo termine
 del fornitore non dovrebbe superare 12 mesi.
+
+205
+
+0.946.31
+
+206
+
+Commercio con l’estero
