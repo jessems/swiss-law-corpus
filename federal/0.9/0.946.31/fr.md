@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convention régionale du 15 juin 2011 sur les règles d'origine préférentielles paneuroméditerranéennes (avec annexes)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120101-fr-pdf-a.pdf"
+version: "2012-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120629-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Bruxelles le 15 juin 2011
 Instrument d’acceptation déposé par la Suisse le 28 novembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 1er janvier 2012)
+(Etat le 29 juin 2012)
 
 L’Union européenne,
 l’Islande,
@@ -284,43 +284,75 @@ Art. 11
 Le secrétariat général du Conseil de l’Union européenne agit en qualité de dépositaire de la présente Convention.
 (Suivent les signatures)
 
-Champ d’application le 19 décembre 20112
-Etats parties
-
-Ratification
-
-Liechtenstein
-Norvège
-Suisse
-
-28 novembre
-9 novembre
-28 novembre
-
-2
-
 6
-
-Entrée en vigueur
-
-2011
-2011
-2011
-
-1er janvier
-1er janvier
-1er janvier
-
-2012
-2012
-2012
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
 
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
+
+Champ d’application le 29 juin 20122
+Etats parties
+
+Ratification
+
+Albanie
+Croatie
+Islande
+Liechtenstein
+Macédoine
+Norvège
+Suisse
+Union européenne
+
+5 mars
+20 janvier
+12 mars
+28 novembre
+14 juin
+9 novembre
+28 novembre
+26 mars
+
+2
+
+Entrée en vigueur
+
+2012
+2012
+2012
+2011
+2012
+2011
+2011
+2012
+
+1er mai
+1er mars
+1er mai
+1er janvier
+1er août
+1er janvier
+1er janvier
+1er mai
+
+2012
+2012
+2012
+2012
+2012
+2012
+2012
+2012
+
+RO 2012 117 3927. Une version du champ d’application mise à jour est publiée sur le site
+web du DFAE (www.dfae.admin.ch/traites).
+
+7
+
+0.946.31
+
+Commerce extérieur
+
 Appendice I
 
 Définition de la notion de «produits originaires»
@@ -398,16 +430,16 @@ Art. 21
 Art. 22
 Art. 23
 Art. 24
+8
 
-7
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
-0.946.31
 Art. 25
 Art. 26
 Art. 27
 Art. 28
 
-Commerce extérieur
+0.946.31
 
 Art. 29
 Art. 30
@@ -451,11 +483,11 @@ Liste des Parties contractantes qui n’appliquent pas de dispositions
 relatives à des ristournes partielles conformément à l’art. 14, par. 7,
 du présent appendice
 
-8
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+9
 
 0.946.31
+
+Commerce extérieur
 
 Titre I
 Dispositions générales
@@ -467,6 +499,8 @@ Aux fins de la présente Convention, on entend par:
 
 3
 4
+
+10
 
 a)
 
@@ -530,12 +564,11 @@ k)
 RS 0.632.231.3
 RS 0.632.11
 
-9
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
-0.946.31
 l)
 
-Commerce extérieur
+0.946.31
 
 «envoi»: les produits envoyés simultanément par un même exportateur à un
 même destinataire ou transportés sous le couvert d’un document de transport
@@ -592,15 +625,15 @@ une autre Partie contractante s’ils y sont obtenus par incorporation de matiè
 5
 6
 
-10
-
 FF 1992 IV 541
 Dut fait de l’existence d’une union douanière entre le Liechtenstein et la Suisse, les
 produits originaires du Liechtenstein sont considérés comme originaires de Suisse.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+11
 
 0.946.31
+
+Commerce extérieur
 
 originaires de Suisse (y compris le Liechtenstein)7, d’Islande, de Norvège, de Turquie ou de l’Union européenne, à condition que ces matières aient fait l’objet, dans
 la Partie contractante, d’ouvraisons ou de transformations allant au-delà des opérations visées à l’art. 6. Il n’est pas exigé que ces matières y aient fait l’objet
@@ -629,6 +662,8 @@ contractantes.
 7
 8
 
+12
+
 a)
 
 un accord commercial préférentiel conforme à l’art. XXIV de l’accord général sur les tarifs douaniers et le commerce8 existe entre les Parties contractantes participant à l’acquisition du caractère originaire et la Partie contractante de destination;
@@ -648,11 +683,9 @@ La principauté de Liechtenstein forme une union douanière avec la Suisse et es
 contractante à l’accord sur l’Espace économique européen.
 RS 0.632.21
 
-11
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Le cumul prévu au présent article s’applique à partir de la date indiquée dans l’avis
 publié au Journal officiel de l’Union européenne (série C).
@@ -717,9 +750,6 @@ visés aux points a) à j).
 
 2. Les expressions «ses navires» et «ses navires-usines» au par. 1, points f) et g), ne
 sont applicables qu’aux navires et navires-usines:
-
-12
-
 a)
 
 qui sont immatriculés ou enregistrés dans la Partie contractante exportatrice;
@@ -738,9 +768,11 @@ ces conseils sont des ressortissants de la Partie contractante exportatrice et
 dont, en outre, en ce qui concerne les sociétés de personnes ou les sociétés à
 responsabilité limitée, la moitié du capital au moins appartient à la Partie
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+13
 
 0.946.31
+
+Commerce extérieur
 
 contractante exportatrice, à des collectivités publiques ou à des ressortissants
 de ladite Partie contractante;
@@ -790,6 +822,9 @@ Ouvraisons ou transformations insuffisantes
 
 1. Sans préjudice du par. 2, les opérations suivantes sont considérées comme des
 ouvraisons ou des transformations insuffisantes pour conférer le caractère de produits originaires, que les conditions de l’art. 5 soient ou non remplies:
+
+14
+
 a)
 
 les manipulations destinées à assurer la conservation en l’état des produits
@@ -798,11 +833,10 @@ pendant leur transport et leur stockage;
 b)
 
 les divisions et réunions de colis;
-13
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 c)
 
@@ -881,16 +915,15 @@ fondée sur la nomenclature du système harmonisé.
 Il s’ensuit que:
 a)
 
-14
-
 lorsqu’un produit composé d’un groupe ou assemblage d’articles est classé
 dans une seule position aux termes du système harmonisé, l’ensemble constitue l’unité à prendre en considération;
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-b)
+15
 
 0.946.31
+b)
+
+Commerce extérieur
 
 lorsqu’un envoi est composé d’un certain nombre de produits identiques
 classés sous la même position du système harmonisé, les dispositions de la
@@ -947,11 +980,11 @@ sous réserve de l’art. 2, par. 1, point c), de l’art. 3 et du par. 3 du pr�
 2. Sous réserve de l’art. 3, lorsque des marchandises originaires exportées d’une
 Partie contractante vers un autre pays y sont retournées, elles sont considérées com-
 
-15
+16
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 me étant non originaires, à moins qu’il puisse être démontré à la satisfaction des
 autorités douanières:
@@ -1002,13 +1035,12 @@ système harmonisé.
 exportatrice dans les conditions prévues par le présent article sont réalisées sous
 couvert du régime de perfectionnement passif ou de régimes similaires.
 
-16
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 12
+17
 
 0.946.31
+Art. 12
+
+Commerce extérieur
 
 Transport direct
 
@@ -1054,6 +1086,9 @@ visés à l’art. 3 avec lesquels le cumul est applicable et qui sont vendus, �
 l’exposition, en vue d’être importés dans une Partie contractante, bénéficient à
 l’importation des dispositions de l’accord pertinent, pour autant qu’il soit démontré à
 la satisfaction des autorités douanières:
+
+18
+
 a)
 
 qu’un exportateur a expédié ces produits d’une Partie contractante vers le
@@ -1073,11 +1108,10 @@ d)
 
 que, depuis le moment où ils ont été expédiés en vue de l’exposition, les
 produits n’ont pas été utilisés à des fins autres que la présentation à cette exposition.
-17
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 2. Une preuve de l’origine est délivrée ou établie conformément aux dispositions du
 titre V et produite selon les modalités habituelles aux autorités douanières de la
@@ -1116,17 +1150,16 @@ originaires.
 par l’accord pertinent.
 6. a)
 
-18
-
 L’interdiction prévue au par. 1 du présent article ne s’applique pas aux
 échanges bilatéraux entre l’une des Parties contractantes visées à l’art. 3,
 par. 1, et l’une des Parties contractantes visées à l’art. 3, par. 2, à l’exclusion
 d’Israël, des Îles Féroé et des participants au processus de stabilisation et
 d’association de l’Union européenne, si les produits sont considérés comme
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+19
 
 0.946.31
+
+Commerce extérieur
 
 originaires de la Partie contractante exportatrice ou importatrice, sans application du cumul avec des matières originaires de l’une des autres Parties
 contractantes visées à l’art. 3.
@@ -1163,6 +1196,9 @@ Art. 15
 Conditions générales
 
 1. Lorsqu’ils sont importés dans d’autres Parties contractantes, les produits originaires de l’une des Parties contractantes bénéficient des dispositions des accords pertinents, sur présentation d’une des preuves de l’origine suivantes:
+
+20
+
 a)
 
 un certificat de circulation des marchandises EUR.1, dont le modèle figure à
@@ -1180,11 +1216,9 @@ l’exportateur sur une facture, un bon de livraison ou tout autre document
 commercial, décrivant les produits concernés d’une manière suffisamment
 détaillée pour pouvoir les identifier. Les textes des déclarations d’origine figurent aux annexes IVa et IVb.
 
-19
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 2. Nonobstant le par. 1, dans les cas visés à l’art. 26, les produits originaires au sens
 de la présente Convention sont admis au bénéfice des accords pertinents sans qu’il
@@ -1215,8 +1249,6 @@ délivré par les autorités douanières de la Partie contractante exportatrice 
 suivants:
 a)
 
-20
-
 si les produits sont exportés de l’une des Parties contractantes visées à
 l’art. 3, par. 1, vers l’une des autres Parties contractantes visées à l’art. 3,
 par. 1, et:
@@ -1231,9 +1263,11 @@ avec lesquelles le cumul est applicable, sans application du cumul avec
 des matières originaires de l’une des Parties contractantes visées à
 l’art. 3, et qu’ils remplissent les autres conditions de la présente
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+21
 
 0.946.31
+
+Commerce extérieur
 
 Convention, pour autant qu’un certificat EUR-MED ou une déclaration
 d’origine EUR-MED ait été établi dans le pays d’origine;
@@ -1275,6 +1309,8 @@ exportatrice, de la Partie contractante importatrice ou de l’une des autres Pa
 contractantes visées à l’art. 3 avec lesquelles le cumul est applicable et qu’ils remplissent les conditions de la présente Convention, dans les cas suivants:
 a)
 
+22
+
 si les produits sont exportés de l’une des Parties contractantes visées à
 l’art. 3, par. 1, vers l’une des autres Parties contractantes visées à l’art. 3,
 par. 1, et:
@@ -1282,11 +1318,10 @@ i) si le cumul a été appliqué avec des matières originaires de l’une ou de
 plusieurs des Parties contractantes visées à l’art. 3, par. 2, pour autant
 qu’un certificat EUR-MED ou une déclaration d’origine EUR-MED ait
 été établi dans le pays d’origine, ou
-21
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 ii)
 
@@ -1336,11 +1371,11 @@ si l’origine a été obtenue sans l’application du cumul avec des matières 
 7. Les autorités douanières délivrant des certificats de circulation des marchandises
 EUR.1 ou EUR-MED prennent toutes les mesures nécessaires afin de contrôler le
 caractère originaire des produits et le respect des autres conditions prévues par la
-22
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+23
 
 0.946.31
+
+Commerce extérieur
 
 présente Convention. A cet effet, elles sont habilitées à exiger toutes les preuves et à
 effectuer tous les contrôles des comptes de l’exportateur ou tout autre contrôle
@@ -1388,11 +1423,11 @@ Les certificats de circulation des marchandises EUR-MED délivrés a posteriori 
 application du par. 2 sont revêtus de la mention suivante, en anglais:
 «ISSUED RETROSPECTIVELY (Original EUR.1 No … [lieu et date de délivrance])».
 
-23
+24
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 6. La mention visée au par. 5 est apposée dans la case 7 du certificat de circulation
 des marchandises EUR.1 ou EUR-MED.
@@ -1437,11 +1472,11 @@ celui qui aurait été obtenu s’il y avait eu séparation physique des stocks.
 par. 1 aux conditions qu’elles estiment appropriées.
 4. La méthode est appliquée et son utilisation, enregistrée conformément aux principes de comptabilité généralement admis dans le pays où le produit a été fabriqué.
 5. Le bénéficiaire de la méthode peut, selon le cas, établir ou demander des preuves
-de l’origine pour la quantité de produits qui peuvent être considérés comme originai24
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+de l’origine pour la quantité de produits qui peuvent être considérés comme originai25
 
 0.946.31
+
+Commerce extérieur
 
 res. A la demande des autorités douanières, le bénéficiaire est tenu de fournir une
 déclaration sur la façon dont ces quantités ont été gérées.
@@ -1467,6 +1502,9 @@ contenant des produits originaires dont la valeur totale n’excède pas
 
 2. Sans préjudice du par. 3, une déclaration d’origine peut être établie dans les cas
 suivants:
+
+26
+
 a)
 
 si les produits sont exportés de l’une des Parties contractantes visées à
@@ -1494,13 +1532,13 @@ i) si les produits concernés peuvent être considérés comme des produits
 originaires de la Partie contractante exportatrice ou de la Partie contractante importatrice, sans application du cumul avec des matières originaires de l’une des autres Parties contractantes, et qu’ils remplissent les
 autres conditions de la présente Convention, ou
 
-25
-
-0.946.31
-
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 ii)
+
+c)
+
+0.946.31
 
 si les produits concernés peuvent être considérés comme des produits
 originaires de l’une des autres Parties contractantes visées à l’art. 3 avec
@@ -1509,8 +1547,6 @@ matières originaires de l’une des Parties contractantes visées à l’art. 3
 et qu’ils remplissent les autres conditions de la présente Convention,
 pour autant qu’un certificat EUR-MED ou une déclaration d’origine
 EUR-MED ait été établi dans le pays d’origine;
-
-c)
 
 si les produits sont exportés de l’une des Parties contractantes visées à
 l’art. 3, par. 2, vers l’une des Parties contractantes visées à l’art. 3, par. 2, et
@@ -1529,9 +1565,6 @@ EUR-MED ait été établi dans le pays d’origine.
 peuvent être considérés comme des produits originaires de la Partie contractante
 exportatrice, de la Partie contractante importatrice ou de l’une des autres Parties
 contractantes visées à l’art. 3 avec lesquelles le cumul est applicable et s’ils remplissent les conditions de la présente Convention, dans les cas suivants:
-
-26
-
 a)
 
 si les produits sont exportés de l’une des Parties contractantes visées à
@@ -1552,9 +1585,11 @@ si les produits sont exportés de l’une des Parties contractantes visées à
 l’art. 3, par. 1, vers l’une des Parties contractantes visées à l’art. 3, par. 2, ou
 de l’une des Parties contractantes visées à l’art. 3, par. 2, vers l’une des Parties contractantes visées à l’art. 3, par. 1, et
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+27
 
 0.946.31
+
+Commerce extérieur
 
 i)
 
@@ -1601,11 +1636,11 @@ aux dispositions du droit interne du pays d’exportation. Si la déclaration es
 la main, elle doit l’être à l’encre et en caractères d’imprimerie.
 7. Les déclarations d’origine et les déclarations d’origine EUR-MED portent la
 signature manuscrite originale de l’exportateur. Toutefois, un exportateur agréé au
-27
+28
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 sens de l’art. 22 n’est pas tenu de signer ces déclarations, à condition de présenter
 aux autorités douanières de la partie contractante exportatrice un engagement écrit
@@ -1651,13 +1686,12 @@ non-respect du délai est dû à des circonstances exceptionnelles.
 3. En dehors de ces cas de présentation tardive, les autorités douanières de la Partie
 contractante importatrice peuvent accepter les preuves de l’origine lorsque les produits leur ont été présentés avant l’expiration dudit délai.
 
-28
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 24
+29
 
 0.946.31
+Art. 24
+
+Commerce extérieur
 
 Présentation de la preuve de l’origine
 
@@ -1703,11 +1737,11 @@ produits couverts par un certificat de circulation des marchandises EUR.1 ou EUR
 aux autres conditions de la présente Convention, peuvent notamment se présenter
 sous les formes suivantes:
 
-29
+30
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 1)
 
@@ -1766,13 +1800,12 @@ document correspond au produit présenté.
 de l’origine n’entraînent pas le refus du document si ces erreurs ne sont pas de
 nature à mettre en doute l’exactitude des déclarations contenues dans ledit document.
 
-30
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 30
+31
 
 0.946.31
+Art. 30
+
+Commerce extérieur
 
 Montants exprimés en euros
 
@@ -1815,11 +1848,11 @@ d’origine et des déclarations d’origine EUR-MED.
 contractantes se prêtent mutuellement assistance, par l’entremise de leurs administrations douanières respectives, pour le contrôle de l’authenticité des certificats de
 circulation des marchandises EUR.1 ou EUR-MED, des déclarations d’origine ou
 
-31
+32
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 des déclarations d’origine EUR-MED et de l’exactitude des renseignements fournis
 dans lesdits documents.
@@ -1862,11 +1895,11 @@ l’accord pertinent. Lorsque des différends autres que ceux liés aux contrôl
 l’art. 32 naissent à propos de l’interprétation de la présente Convention, ils sont
 soumis au comité mixte.
 
-32
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+33
 
 0.946.31
+
+Commerce extérieur
 
 Dans tous les cas, le règlement des différends entre l’importateur et les autorités
 douanières de la Partie contractante importatrice s’effectue conformément à la
@@ -1890,12 +1923,11 @@ un nouveau certificat de circulation des marchandises EUR.1 ou EUR-MED à la
 demande de l’exportateur, si le traitement ou la transformation auxquels il a été
 procédé sont conformes à la présente Convention.
 
-33
+34
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe I
 
 Notes introductives à la liste de l’annexe II
@@ -1940,16 +1972,16 @@ dans la colonne 4. Lorsqu’aucune règle n’est prévue dans la colonne 4, la 
 Note 3:
 3.1
 
-34
-
 Les dispositions de l’art. 5 du présent appendice concernant les produits qui
 ont acquis le caractère originaire et qui sont mis en œuvre dans la fabrication
 d’autres produits s’appliquent, que ce caractère ait été acquis dans l’usine où
 ces produits sont mis en œuvre ou dans une autre usine d’une Partie contractante.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+35
 
 0.946.31
+
+Commerce extérieur
 
 Exemple:
 Un moteur du no 8407, pour lequel la règle prévoit que la valeur des matières non originaires susceptibles d’être mises en œuvre ne peut pas excéder
@@ -1993,12 +2025,14 @@ naturelles peuvent être utilisées et que des matières chimiques, entre autres
 peuvent l’être également. Cette règle n’implique pas que les fibres naturelles
 et les matières chimiques doivent être utilisées simultanément; il est possible
 d’utiliser l’une ou l’autre de ces matières, ou même les deux ensemble.
-35
 
-0.946.31
+36
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 3.5
 
-Commerce extérieur
+0.946.31
 
 Lorsqu’une règle de la liste prévoit qu’un produit doit être fabriqué à partir
 d’une matière déterminée, cette condition n’empêche pas l’utilisation
@@ -2042,11 +2076,11 @@ nos 5002 et 5003, ainsi que la laine, les poils fins et les poils grossiers des
 nos 5101 à 5105, les fibres de coton des nos 5201 à 5203 et les autres fibres
 d’origine végétale des nos 5301 à 5305.
 
-36
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+37
 
 0.946.31
+
+Commerce extérieur
 
 4.3
 
@@ -2097,17 +2131,22 @@ Les matières textiles de base sont les suivantes:
 – les fibres synthétiques discontinues de polyimide,
 – les fibres synthétiques discontinues de polytétrafluoroéthylène,
 – les fibres synthétiques discontinues de poly(sulfure de phénylène),
-37
+
+38
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+–
+–
+–
+–
+–
+–
+–
+
+–
 
 0.946.31
-
-Commerce extérieur
-
-–
-–
-–
-–
-–
 
 les fibres synthétiques discontinues de poly(chlorure de vinyle),
 les autres fibres synthétiques discontinues,
@@ -2121,11 +2160,6 @@ pellicule de matière plastique recouverte ou non de poudre d’aluminium, d’u
 collage entre deux pellicules de matière plastique à l’aide d’une colle
 transparente ou colorée,
 les autres produits du no 5605.
-
-–
-–
-
-–
 
 Exemple:
 Un fil du no 5205 obtenu à partir de fibres de coton du no 5203 et de fibres
@@ -2150,11 +2184,11 @@ Si la même surface touffetée est fabriquée à partir de fils de coton du
 no 5205 et d’un tissu synthétique du no 5407, il est alors évident que les deux
 fils utilisés sont deux matières textiles différentes et que la surface textile
 touffetée est par conséquent un produit mélangé.
-38
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+39
 
 0.946.31
+
+Commerce extérieur
 
 5.3
 
@@ -2204,6 +2238,8 @@ le calcul de la valeur des matières non originaires incorporées.
 Note 7:
 7.1
 
+40
+
 Les «traitements spécifiques» au sens des nos ex 2707, 2713 à 2715, ex 2901,
 ex 2902 et ex 3403 sont les suivants:
 a) la distillation sous vide;
@@ -2213,25 +2249,20 @@ d) le reformage;
 e) l’extraction par solvants sélectifs;
 f) le traitement comportant l’ensemble des opérations suivantes: traitement à l’acide sulfurique concentré ou à l’oléum ou à l’anhydride sulfurique; neutralisation par des agents alcalins; décoloration et épuration
 
-39
-
-0.946.31
-
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 g)
 h)
 i)
+7.2
+
+0.946.31
 
 par la terre active par sa nature, la terre activée, le charbon actif ou la
 bauxite;
 la polymérisation;
 l’alkylation;
 l’isomérisation.
-
-7.2
-
-40
 
 Les «traitements spécifiques» au sens des nos 2710, 2711 et 2712 sont les
 suivants:
@@ -2264,29 +2295,31 @@ n) le traitement par l’effluve électrique à haute fréquence, uniquement en
 ce qui concerne les huiles lourdes autres que le gazole et les fuel oils du
 no ex 2710;
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-o)
-
-7.3
+41
 
 0.946.31
+
+Commerce extérieur
+
+o)
 
 le déshuilage par cristallisation fractionnée, uniquement en ce qui
 concerne les produits du no ex 2712, autres que la vaseline, l’ozokérite,
 la cire de lignite, la cire de tourbe ou la paraffine contenant en poids
 moins de 0,75 % d’huile.
 
+7.3
+
+42
+
 Aux fins des nos ex 2707, 2713 à 2715, ex 2901, ex 2902 et ex 3403, les
 opérations simples telles que le nettoyage, la décantation, le dessalage, la séparation de l’eau, le filtrage, la coloration, le marquage, l’obtention d’une
 teneur en soufre donnée par mélange de produits ayant des teneurs en soufre
 différentes, toutes combinaisons de ces opérations ou des opérations similaires ne confèrent pas l’origine.
 
-41
-
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Annexe II
 
@@ -2342,7 +2375,7 @@ chap. 4 utilisées doivent être entièrement obtenues
 
 0403
 
-42
+43
 
 ou
 
@@ -2358,7 +2391,7 @@ du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -2435,7 +2468,7 @@ ex 0502
 0902
 ex 0910
 
-43
+44
 
 ou
 
@@ -2446,7 +2479,7 @@ Fabrication à partir de matières de toute position
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -2484,8 +2517,8 @@ Séchage et mouture de légumes à cosse du no 0708
 Chapitre 12
 
 Graines et fruits oléagineux; graines, semences et Fabrication dans laquelle toutes les matières du
-fruits divers; plantes industrielles ou médicinachap. 12 utilisées doivent être entièrement obtenues
-les; pailles et fourrages
+chap. 12 utilisées doivent être entièrement obtenues
+fruits divers; plantes industrielles ou médicinales; pailles et fourrages
 
 1301
 
@@ -2507,7 +2540,7 @@ départ usine du produit
 
 Chapitre 14
 
-44
+45
 
 Matières à tresser et autres produits d’origine
 végétale, non dénommés ni compris ailleurs
@@ -2519,7 +2552,7 @@ chap. 14 utilisées doivent être entièrement obtenues
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -2560,7 +2593,7 @@ non chimiquement modifiées:
 
 ex 1505
 
-45
+46
 
 Lanoline raffinée
 
@@ -2592,7 +2625,7 @@ Fabrication à partir de graisse de suint du no 1505
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -2617,7 +2650,7 @@ modifiées:
 
 1516
 
-46
+47
 
 Huiles végétales et leurs fractions:
 – huiles de soja, d’arachide, de palme, de coco
@@ -2657,7 +2690,7 @@ des nos 1507, 1508, 1511 et 1513 peuvent être utilisées
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -2699,7 +2732,7 @@ ex Chapitre 17 Sucres et sucreries; à l’exclusion des:
 ex 1701
 1702
 
-47
+48
 
 ou
 
@@ -2734,7 +2767,7 @@ doivent être déjà originaires
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -2795,7 +2828,7 @@ comprises ailleurs:
 – extraits de malt
 Fabrication à partir des céréales du chap. 10
 
-48
+49
 
 ou
 
@@ -2803,7 +2836,7 @@ ou
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -2831,7 +2864,7 @@ départ usine du produit
 1903
 1904
 
-49
+50
 
 Pâtes alimentaires, même cuites ou farcies (de
 viande ou d’autres substances) ou bien autrement
@@ -2851,10 +2884,10 @@ Fabrication dans laquelle:
 l’exclusion du blé dur et de ses dérivés) sont entièrement obtenus, et
 – toutes les matières des chap. 2 et 3 utilisées
 doivent être entièrement obtenues
-Fabrication à partir de matières de toute position, à
 Tapioca et succédanés préparés à partir de
-l’exclusion de la fécule de pommes de terre du
+Fabrication à partir de matières de toute position, à
 fécules sous forme de flocons, grumeaux,
+l’exclusion de la fécule de pommes de terre du
 grains perlés, criblures ou formes similaires
 no 1108
 Produits à base de céréales obtenus par soufflage Fabrication:
@@ -2862,19 +2895,19 @@ ou grillage (corn flakes, par exemple); céréales
 – à partir de matières de toute position, à l’exclusion
 (autres que le maïs) en grains ou sous forme de
 des matières du no 1806,
-– dans laquelle toutes les céréales et la farine (à
 flocons ou d’autres grains travaillés (à
-l’exclusion du blé dur et du maïs de la variété Zea
-l’exclusion de la farine, du gruau et de la semouindurata, et leurs dérivés) utilisées doivent être
+– dans laquelle toutes les céréales et la farine (à
+l’exclusion de la farine, du gruau et de la semoul’exclusion du blé dur et du maïs de la variété Zea
 le), précuites ou autrement préparées, non
-entièrement obtenues, et
+indurata, et leurs dérivés) utilisées doivent être
 dénommées ni comprises ailleurs
+entièrement obtenues, et
 
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -2917,7 +2950,7 @@ Confitures, gelées, marmelades, purées et pâtes
 de fruits, obtenues par cuisson, avec ou sans
 addition de sucre ou d’autres édulcorants
 
-50
+51
 
 ou
 
@@ -2949,7 +2982,7 @@ départ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3006,7 +3039,7 @@ des:
 
 2103
 
-51
+52
 
 ou
 
@@ -3029,7 +3062,7 @@ de moutarde et moutarde préparée:
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3076,7 +3109,7 @@ l’exclusion des:
 
 2202
 
-52
+53
 
 ou
 
@@ -3085,16 +3118,16 @@ Fabrication:
 des matières de la même position que le produit, et
 – dans laquelle tout le raisin ou toutes les matières
 dérivées du raisin utilisés doivent être entièrement obtenus
-Fabrication:
 Eaux, y compris les eaux minérales et les eaux
-– à partir de matières de toute position, à l’exclusion
+Fabrication:
 gazéifiées, additionnées de sucre ou d’autres
-des matières de la même position que le produit,
+– à partir de matières de toute position, à l’exclusion
 édulcorants ou aromatisées, et autres boissons
+des matières de la même position que le produit,
 non alcooliques, à l’exclusion des jus de fruits ou – dans laquelle la valeur de toutes les matières du
 o
-chap. 17 utilisées ne doit pas excéder 30 % du prix
 de légumes du n 2009
+chap. 17 utilisées ne doit pas excéder 30 % du prix
 départ usine du produit, et
 – dans laquelle tous les jus de fruits utilisés (à
 l’exclusion des jus d’ananas, de limes, de limettes
@@ -3104,7 +3137,7 @@ ou de pamplemousse) doivent être déjà originaires
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3155,7 +3188,7 @@ Résidus de l’amidonnerie du maïs (à l’exclusion
 des eaux de trempe concentrées), d’une teneur
 en protéines, calculée sur la matière sèche, supérieure à 40 % en poids
 
-53
+54
 
 ou
 
@@ -3171,7 +3204,7 @@ entièrement obtenu
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3228,7 +3261,7 @@ ciments; à l’exclusion des:
 ex 2504
 ex 2515
 
-54
+55
 
 Graphite naturel cristallin, enrichi de carbone,
 purifié et broyé
@@ -3249,7 +3282,7 @@ si déjà sciées) d’une épaisseur excédant 25 cm
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3306,7 +3339,7 @@ Huiles dans lesquelles les constituants aromatiques prédominent en poids par ra
 constituants non aromatiques, similaires aux
 huiles minérales obtenues par distillation de
 
-55
+56
 
 ou
 
@@ -3335,7 +3368,7 @@ ou
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3403,7 +3436,7 @@ Gaz de pétrole et autres hydrocarbures gazeux
 Vaseline; paraffine, cire de pétrole microcristalline, slack wax, ozokérite, cire de lignite, cire de
 tourbe, autres cires minérales et produits similaires obtenus par synthèse ou par d’autres procédés, même colorés
 
-56
+57
 
 ou
 
@@ -3411,7 +3444,7 @@ ou
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3442,7 +3475,7 @@ Mélanges bitumineux à base d’asphalte ou de
 bitume naturels, de bitume de pétrole, de goudron minéral ou de brai de goudron minéral
 (mastics bitumineux, cut-backs, par exemple)
 
-57
+58
 
 ou
 
@@ -3478,7 +3511,7 @@ pas 50 % du prix départ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3521,7 +3554,7 @@ ou nitrosés
 leurs sels, de constitution chimique définie ou
 non; autres composés hétérocycliques
 
-58
+59
 
 ou
 
@@ -3577,7 +3610,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3609,7 +3642,7 @@ ex 2905
 Alcoolates métalliques des alcools de la présente
 position et de l’éthanol
 
-59
+60
 
 ou
 
@@ -3656,7 +3689,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3712,7 +3745,7 @@ moins 50 % en poids d’alcaloïdes
 
 ex Chapitre 30 Produits pharmaceutiques; à l’exclusion des:
 
-60
+61
 
 ou
 
@@ -3758,7 +3791,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3812,8 +3845,8 @@ pas 20 % du prix départ usine du produit
 – constituants du sang à l’exclusion des anti- Fabrication à partir de matières de toute position, y
 sérums, de l’hémoglobine, des globulines
 compris à partir des autres matières du no 3002.
-Toutefois, les matières visées ci-contre peuvent être
 du sang et des sérum-globulines
+Toutefois, les matières visées ci-contre peuvent être
 utilisées, à condition que leur valeur totale n’excède
 pas 20 % du prix départ usine du produit
 – hémoglobine, globulines du sang et
@@ -3822,13 +3855,13 @@ du sérum-globulines
 compris à partir des autres matières du no 3002.
 Toutefois, les matières visées ci-contre peuvent être
 
-61
+62
 
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3854,7 +3887,7 @@ nos 3002, 3005 ou 3006):
 
 ex 3006
 
-62
+63
 
 ou
 
@@ -3898,7 +3931,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3933,6 +3966,18 @@ départ usine du produit
 
 ex Chapitre 31 Engrais; à l’exclusion des:
 
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+
+ex 3105
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit. Toutefois, des matières de la même position
@@ -3959,24 +4004,12 @@ utilisées ne doit pas excéder 50 % du prix départ
 – sulfate de magnésium et de potassium
 usine du produit
 
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
-ex 3105
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
 ex Chapitre 32 Extraits tannants ou tinctoriaux; tanins et leurs
 dérivés; pigments et autres matières colorantes;
 peintures et vernis; mastics; encres; à l’exclusion
 des:
 
-63
+64
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -3990,7 +4023,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4018,8 +4051,8 @@ végétale
 
 Laques colorantes; préparations visées à la note 3 Fabrication à partir de matières de toute position, à
 l’exclusion des matières des nos 3203, 3204 et 3205.
-du présent chapitre, à base de laques colorantes(3)
-Toutefois, des matières du no 3205 peuvent être
+du présent chapitre, à base de laques coloranToutefois, des matières du no 3205 peuvent être
+tes(3)
 utilisées, à condition que leur valeur totale n’excède
 pas 20 % du prix départ usine du produit
 
@@ -4048,7 +4081,7 @@ déterpénation des huiles essentielles; eaux
 distillées aromatiques et solutions aqueuses
 d’huiles essentielles
 
-64
+65
 
 (4)
 
@@ -4071,7 +4104,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4103,7 +4136,7 @@ minéraux bitumineux, de résidus paraffineux
 
 – autres
 
-65
+66
 
 ou
 
@@ -4151,7 +4184,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4179,7 +4212,7 @@ d’amidons ou de fécules modifiés; colles; enzymes; à l’exclusion des:
 
 ex 3507
 
-66
+67
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -4222,7 +4255,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4293,7 +4326,7 @@ même en chargeurs:
 
 – autres
 
-67
+68
 
 ou
 
@@ -4306,7 +4339,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4385,7 +4418,7 @@ ex 3801
 
 ex 3803
 
-68
+69
 
 ou
 
@@ -4402,7 +4435,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4461,7 +4494,7 @@ départ usine du produit
 
 3810
 
-69
+70
 
 ou
 
@@ -4490,7 +4523,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4512,7 +4545,7 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 3814
 3818
 
-70
+71
 
 pâtes et poudres à souder ou à braser composées
 de métal et d’autres produits; préparations des
@@ -4549,12 +4582,12 @@ teurs; grenades et bombes extinctrices
 matières utilisées ne doit pas excéder 50 % du prix
 départ usine du produit
 Solvants et diluants organiques composites, non Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
 dénommés ni compris ailleurs; préparations
+matières utilisées ne doit pas excéder 50 % du prix
 conçues pour enlever les peintures ou les vernis départ usine du produit
 Eléments chimiques dopés en vue de leur utilisa- Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
 tion en électronique, sous forme de disques,
+matières utilisées ne doit pas excéder 50 % du prix
 plaquettes ou formes analogues; composés
 départ usine du produit
 
@@ -4562,7 +4595,7 @@ départ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4587,7 +4620,7 @@ ex 3821
 
 3824
 
-71
+72
 
 chimiques dopés en vue de leur utilisation en
 électronique
@@ -4634,7 +4667,7 @@ industries chimiques ou des industries connexes
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4675,7 +4708,7 @@ graphiques, même sur un support en papier
 ou en matières textiles
 – autres
 
-72
+73
 
 ou
 
@@ -4699,7 +4732,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4742,7 +4775,7 @@ polycarbonates et copolymères acrylonitrilebutadiène-styrène (ABS)
 
 3912
 
-73
+74
 
 Cellulose et ses dérivés chimiques, non dénommés ni compris ailleurs, sous formes primaires
 
@@ -4776,7 +4809,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4839,7 +4872,7 @@ ex 3920
 
 – Feuilles ou pellicules d’ionomères
 
-74
+75
 
 ou
 
@@ -4869,7 +4902,7 @@ métalliques, principalement de zinc et de sodium
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4906,7 +4939,7 @@ ex 4001
 
 ex 4017
 
-75
+76
 
 ou
 
@@ -4944,7 +4977,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4988,7 +5021,7 @@ ex Chapitre 43 Pelleteries et fourrures; pelleteries factices; à
 l’exclusion des:
 ex 4302
 
-76
+77
 
 Pelleteries tannées ou apprêtées, assemblées:
 – nappes, sacs, croix, carrés et présentations
@@ -5028,7 +5061,7 @@ non assemblées
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5082,7 +5115,7 @@ ex 4410 à
 ex 4413
 ex 4415
 
-77
+78
 
 ou
 
@@ -5110,7 +5143,7 @@ dimension
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5184,7 +5217,7 @@ ex Chapitre 48 Papiers et cartons; ouvrages en pâte de cellulose,
 en papier ou en carton; à l’exclusion des:
 ex 4811
 
-78
+79
 
 Papiers et cartons simplement réglés, lignés ou
 quadrillés
@@ -5198,7 +5231,7 @@ Fabrication à partir de matières servant à la fabrication du papier du chap. 
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5253,7 +5286,7 @@ dactylographiés et plans; à l’exclusion des:
 Cartes postales imprimées ou illustrées; cartes
 imprimées comportant des vœux ou des messa-
 
-79
+80
 
 ou
 
@@ -5284,7 +5317,7 @@ l’exclusion des matières des nos 4909 et 4911
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5316,7 +5349,7 @@ ex 5003
 
 5007
 
-80
+81
 
 Déchets de soie (y compris les cocons non
 dévidables, les déchets de fils et les effilochés),
@@ -5357,7 +5390,7 @@ Fabrication à partir(7):
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5390,7 +5423,7 @@ crin; à l’exclusion des:
 
 5111 à 5113
 
-81
+82
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -5415,7 +5448,7 @@ Fabrication à partir(7):
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5453,7 +5486,7 @@ Tissus de coton:
 – incorporant des fils de caoutchouc
 – autres
 
-82
+83
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -5474,7 +5507,7 @@ Fabrication à partir(7):
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5532,13 +5565,13 @@ Fabrication à partir(7):
 – de fils de jute,
 – de fibres naturelles,
 
-83
+84
 
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5563,7 +5596,7 @@ artificiels:
 – incorporant des fils de caoutchouc
 – autres
 
-84
+85
 
 ou
 
@@ -5599,7 +5632,7 @@ pour la filature,
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5629,7 +5662,7 @@ discontinues:
 – incorporant des fils de caoutchouc
 – autres
 
-85
+86
 
 ou
 
@@ -5663,7 +5696,7 @@ ou
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5689,7 +5722,7 @@ ficelles, cordes et cordages; articles de corderie;
 à l’exclusion des:
 5602
 
-86
+87
 
 Fabrication à partir(7):
 – de fils de coco,
@@ -5718,7 +5751,7 @@ n’excède pas 40 % du prix départ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5746,7 +5779,7 @@ de caséine, ou
 
 5606
 
-87
+88
 
 Fils et cordes de caoutchouc, recouverts de
 textiles; fils textiles, lames et formes similaires
@@ -5790,7 +5823,7 @@ pour la filature,
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5814,7 +5847,7 @@ textiles:
 
 – autres
 
-88
+89
 
 ou
 
@@ -5851,7 +5884,7 @@ support
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5875,7 +5908,7 @@ dentelles; tapisseries; passementeries; broderies;
 
 5810
 
-89
+90
 
 Tapisseries tissées à la main (genre Gobelins,
 Flandres, Aubusson, Beauvais et similaires) et
@@ -5912,7 +5945,7 @@ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5965,7 +5998,7 @@ matière plastique ou d’autres matières
 5904
 5905
 
-90
+91
 
 ou
 
@@ -5973,7 +6006,7 @@ ou
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6007,7 +6040,7 @@ du produit
 
 5907
 
-91
+92
 
 ou
 
@@ -6019,8 +6052,8 @@ Fabrication à partir(7):
 non cardées ni peignées ou autrement travaillées
 pour la filature, ou
 – de matières chimiques ou de pâtes textiles
-Fabrication à partir de matières chimiques
-– autres tissus obtenus à partir de fils de filaments synthétiques, contenant plus de 90 % en
+– autres tissus obtenus à partir de fils de filaFabrication à partir de matières chimiques
+ments synthétiques, contenant plus de 90 % en
 poids de matières textiles
 – autres
 Fabrication à partir de fils
@@ -6037,7 +6070,7 @@ blanchiment, mercerisage, thermofixage, lainage,
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6059,7 +6092,7 @@ du produit
 
 5909 à 5911
 
-92
+93
 
 Mèches tissées, tressées ou tricotées, en matières
 textiles, pour lampes, réchauds, briquets, bougies
@@ -6072,10 +6105,10 @@ Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit
 Produits et articles textiles pour usages techniques:
-Fabrication à partir de fils ou de déchets de tissus ou
 – disques et couronnes à polir, autres qu’en
-de chiffons du no 6310
+Fabrication à partir de fils ou de déchets de tissus ou
 feutre, du no 5911
+de chiffons du no 6310
 – tissus feutrés ou non, des types communément Fabrication à partir(7):
 utilisés sur les machines à papier ou pour
 – de fils de coco,
@@ -6097,7 +6130,7 @@ d’acide isophtalique,
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6147,7 +6180,7 @@ autrement, de deux ou plusieurs pièces de
 bonneterie qui ont été découpées en forme ou
 obtenues directement en forme
 
-93
+94
 
 ou
 
@@ -6155,7 +6188,7 @@ ou
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6195,7 +6228,7 @@ feuille de polyester aluminisée
 
 6213 et 6214
 
-94
+95
 
 ou
 
@@ -6228,7 +6261,7 @@ d’au moins deux opérations de préparation ou de
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6263,7 +6296,7 @@ d’une feuille de polyester aluminisée
 – autres
 ex Chapitre 63 Autres articles textiles confectionnés; assortiments; friperie et chiffons; à l’exclusion des:
 
-95
+96
 
 Fabrication à partir de fils(9)
 ou
@@ -6290,7 +6323,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6319,7 +6352,7 @@ autres articles d’ameublement:
 6307
 6308
 
-96
+97
 
 – autres
 Sacs et sachets d’emballage:
@@ -6366,7 +6399,7 @@ présenté en assortiment. Toutefois, des articles non
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6413,7 +6446,7 @@ Parapluies, ombrelles et parasols (y compris les
 parapluies-cannes, les parasols de jardin et
 articles similaires)
 
-97
+98
 
 ou
 
@@ -6441,7 +6474,7 @@ départ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6486,7 +6519,7 @@ ex 7004 et
 ex 7005
 7006
 
-98
+99
 
 Verre à couches non réfléchissantes
 Verre des nos 7003, 7004 ou 7005, courbé,
@@ -6515,7 +6548,7 @@ Fabrication à partir des matières du no 7001
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6551,7 +6584,7 @@ Fabrication à partir de plaques de verre non recouvertes (substrats) du no 7006
 
 7013
 
-99
+100
 
 ou
 
@@ -6586,7 +6619,7 @@ n’excède pas 50 % du prix départ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6627,7 +6660,7 @@ ex 7104
 Pierres gemmes (précieuses ou fines) et pierres
 synthétiques ou reconstituées, travaillées
 
-100
+101
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -6669,7 +6702,7 @@ métaux précieux, sous formes brutes
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6732,7 +6765,7 @@ alliés; Barres et profilés en autres aciers alliés;
 barres creuses pour le forage en aciers alliés ou
 non alliés
 
-101
+102
 
 ou
 
@@ -6756,7 +6789,7 @@ formes primaires des nos 7206, 7218 ou 7224
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6794,7 +6827,7 @@ ex 7301
 ex 7307
 7308
 
-102
+103
 
 Palplanches
 Eléments de voies ferrées, en fonte, fer ou acier:
@@ -6836,7 +6869,7 @@ du no 7301 ne peuvent pas être utilisés
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6885,7 +6918,7 @@ Déchets et débris de cuivre
 
 Alliages mères de cuivre
 
-103
+104
 
 ou
 
@@ -6917,7 +6950,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6951,7 +6984,7 @@ Aluminium sous forme brute
 
 Déchets et débris d’aluminium
 
-104
+105
 
 ou
 
@@ -6987,7 +7020,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7033,7 +7066,7 @@ Plomb sous forme brute:
 
 Déchets et débris de plomb
 
-105
+106
 
 ou
 
@@ -7056,7 +7089,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7090,7 +7123,7 @@ Etain sous forme brute
 
 Déchets et débris d’étain; autres articles en étain
 
-106
+107
 
 ou
 
@@ -7125,7 +7158,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7160,7 +7193,7 @@ au détail
 
 8208
 
-107
+108
 
 ou
 
@@ -7203,7 +7236,7 @@ des matières de la même position que le produit, et
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7233,11 +7266,11 @@ l’exclusion des matières de la même position que le
 fermantes
 produit. Toutefois, des lames de couteaux et des
 manches en métaux communs peuvent être utilisés
-Autres articles de coutellerie (tondeuses, fenFabrication à partir de matières de toute position, à
+Fabrication à partir de matières de toute position, à
+Autres articles de coutellerie (tondeuses, fenl’exclusion des matières de la même position que le
 doirs, couperets, hachoirs de boucher ou de
-l’exclusion des matières de la même position que le
-cuisine et coupe-papier, par exemple); outils et
 produit. Toutefois, des manches en métaux communs
+cuisine et coupe-papier, par exemple); outils et
 assortiments d’outils de manucures ou de pédicu- peuvent être utilisés
 res (y compris les limes à ongles)
 Cuillers, fourchettes, louches, écumoires, pelles à Fabrication à partir de matières de toute position, à
@@ -7253,7 +7286,7 @@ ex 8302
 
 ex 8306
 
-108
+109
 
 ou
 
@@ -7278,7 +7311,7 @@ n’excède pas 30 % du prix départ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7306,7 +7339,7 @@ ex 8401
 8407
 8408
 
-109
+110
 
 Eléments de combustible nucléaire
 
@@ -7334,8 +7367,8 @@ toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
 Chaudières à vapeur (générateurs de vapeur),
-Fabrication:
 Fabrication dans laquelle la valeur de
+Fabrication:
 autres que les chaudières pour le chauffage
 – à partir de matières de toute position, à l’exclusion toutes les matières utilisées ne doit pas
 central conçues pour produire à la fois de l’eau
@@ -7346,12 +7379,12 @@ res dites «à eau surchauffée»
 utilisées ne doit pas excéder 40 % du prix départ
 (12)
 usine du produit
-Chaudières pour le chauffage central autres que
 Fabrication à partir de matières de toute position, à
 Fabrication dans laquelle la valeur de
-celles du no 8402 et appareils auxiliaires pour
+Chaudières pour le chauffage central autres que
 l’exclusion des matières des nos 8403 et 8404
 toutes les matières utilisées ne doit pas
+celles du no 8402 et appareils auxiliaires pour
 chaudières pour le chauffage central
 excéder 40 % du prix départ usine du
 produit
@@ -7371,7 +7404,7 @@ départ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7442,7 +7475,7 @@ des dispositifs propres à modifier la température
 et l’humidité, y compris ceux dans lesquels le
 degré hygrométrique n’est pas réglable séparément
 
-110
+111
 
 ou
 
@@ -7464,7 +7497,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7493,7 +7526,7 @@ ex 8419
 
 8423
 
-111
+112
 
 ou
 
@@ -7556,7 +7589,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7607,17 +7640,17 @@ des minerais; sonnettes de battage et machines
 pour l’arrachage des pieux; chasse-neige
 toutes les matières du no 8431 utilisées ne doit pas
 excéder 10 % du prix départ usine du produit
-Parties reconnaissables comme étant exclusiveFabrication dans laquelle la valeur de toutes les
+Fabrication dans laquelle la valeur de toutes les
+Parties reconnaissables comme étant exclusivematières utilisées ne doit pas excéder 40 % du prix
 ment ou principalement destinées aux rouleaux
-matières utilisées ne doit pas excéder 40 % du prix
-compresseurs
 départ usine du produit
+compresseurs
 
 8430
 
 ex 8431
 
-112
+113
 
 ou
 
@@ -7639,7 +7672,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7697,7 +7730,7 @@ départ usine du produit
 ex 8448
 8452
 
-113
+114
 
 ou
 
@@ -7705,8 +7738,8 @@ Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 Machines et appareils auxiliaires pour les machi- Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
 nes des nos 8444 et 8445
+matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 Machines à coudre, autres que les machines à
 coudre les feuillets du no 8440; meubles, embases et couvercles spécialement conçus pour
@@ -7727,7 +7760,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7754,7 +7787,7 @@ point de navette, dont la tête pèse au plus
 
 8482
 
-114
+115
 
 Fabrication dans laquelle:
 – la valeur de toutes les matières utilisées ne doit pas
@@ -7768,10 +7801,10 @@ crochet et le mécanisme zigzag doivent
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
 Machines, machines-outils et leurs parties et
-matières utilisées ne doit pas excéder 40 % du prix
+Fabrication dans laquelle la valeur de toutes les
 accessoires, des nos 8456 à 8466
+matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 Fabrication dans laquelle la valeur de toutes les
 Machines et appareils de bureau (machines à
@@ -7804,7 +7837,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7851,7 +7884,7 @@ ex 8486
 
 – Machines et appareils de levage, de chargement, de déchargement ou de manutention
 
-115
+116
 
 ou
 
@@ -7878,7 +7911,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7922,7 +7955,7 @@ Unités d’alimentation électrique du type utilisé
 avec les machines automatiques de traitement de
 l’information
 
-116
+117
 
 ou
 
@@ -7965,7 +7998,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8041,7 +8074,7 @@ Disques, bandes, dispositifs de stockage rémanent des données à base de semi-
 
 8523
 
-117
+118
 
 ou
 
@@ -8066,7 +8099,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8127,7 +8160,7 @@ excéder 40 % du prix départ usine du produit, et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières des nos 8541 et 8542 utilisées
 
-118
+119
 
 (4)
 
@@ -8150,7 +8183,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8177,7 +8210,7 @@ produit
 
 8527
 
-119
+120
 
 ou
 L’opération de diffusion, dans laquelle les circuits
@@ -8186,15 +8219,15 @@ grâce à l’introduction sélective d’un dopant adéquat,
 qu’il soit ou non assemblée et/ou testée dans un pays
 autre que ceux visés à l’art. 3
 Appareils d’émission pour la radiodiffusion ou la Fabrication dans laquelle:
-télévision, même incorporant un appareil de
 – la valeur de toutes les matières utilisées ne doit pas
-réception ou un appareil d’enregistrement ou de
+télévision, même incorporant un appareil de
 excéder 40 % du prix départ usine du produit, et
-reproduction du son; caméras de télévision,
+réception ou un appareil d’enregistrement ou de
 – la valeur de toutes les matières non originaires
-appareils photographiques numériques et camésutilisées ne doit pas excéder la valeur de toutes les
+reproduction du son; caméras de télévision,
+utilisées ne doit pas excéder la valeur de toutes les
+appareils photographiques numériques et camésmatières originaires utilisées
 copes
-matières originaires utilisées
 Appareils de radiodétection et de radiosondage
 Fabrication dans laquelle:
 (radars), appareils de radionavigation et appareils – la valeur de toutes les matières utilisées ne doit pas
@@ -8228,7 +8261,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8270,7 +8303,7 @@ du no 8471
 
 8529
 
-120
+121
 
 ou
 
@@ -8308,7 +8341,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8328,7 +8361,7 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 8536
 
-121
+122
 
 ou
 
@@ -8387,7 +8420,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8411,7 +8444,7 @@ ex 8541
 
 8542
 
-122
+123
 
 Fabrication:
 – à partir de matières de toute position, à l’exclusion
@@ -8421,13 +8454,13 @@ utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
 Tableaux, panneaux, consoles, pupitres, armoires Fabrication dans laquelle:
 et autres supports comportant plusieurs appareils – la valeur de toutes les matières utilisées ne doit pas
-des nos 8535 ou 8536, pour la commande ou la
 excéder 40 % du prix départ usine du produit, et
+des nos 8535 ou 8536, pour la commande ou la
 distribution électrique, y compris ceux incorpo- – dans la limite indiquée ci-dessus, la valeur de
 rant des instruments ou appareils du chap. 90
 toutes les matières du no 8538 utilisées ne doit pas
-ainsi que les appareils de commande numérique,
 excéder 10 % du prix départ usine du produit
+ainsi que les appareils de commande numérique,
 autres que les appareils de commutation du
 no 8517
 Diodes, transistors et dispositifs similaires à
@@ -8468,7 +8501,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8493,7 +8526,7 @@ ailleurs dans le présent chapitre
 
 8546
 
-123
+124
 
 Fils, câbles (y compris les câbles coaxiaux) et
 autres conducteurs isolés pour l’électricité
@@ -8543,7 +8576,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8588,7 +8621,7 @@ mécaniques (y compris électromécaniques) de
 signalisation pour voies de communications; à
 l’exclusion des:
 
-124
+125
 
 ou
 
@@ -8615,7 +8648,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8658,7 +8691,7 @@ ou non; leurs parties
 
 8711
 
-125
+126
 
 Motocycles (y compris les cyclomoteurs) et
 cycles équipés d’un moteur auxiliaire, avec ou
@@ -8709,7 +8742,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8729,7 +8762,7 @@ ex 8712
 
 8716
 
-126
+127
 
 ou
 
@@ -8769,29 +8802,29 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
-Landaus, poussettes et voitures similaires pour le Fabrication:
 Fabrication dans laquelle la valeur de
+Landaus, poussettes et voitures similaires pour le Fabrication:
 transport des enfants, et leurs parties:
 – à partir de matières de toute position, à l’exclusion toutes les matières utilisées ne doit pas
 des matières de la même position que le produit, et excéder 30 % du prix départ usine du
-– dans laquelle la valeur de toutes les matières
 produit
+– dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
-Remorques et semi-remorques pour tous véhicu- Fabrication:
 Fabrication dans laquelle la valeur de
+Remorques et semi-remorques pour tous véhicu- Fabrication:
 les; autres véhicules non automobiles; leurs
 – à partir de matières de toute position, à l’exclusion toutes les matières utilisées ne doit pas
 parties
 des matières de la même position que le produit, et excéder 30 % du prix départ usine du
-– dans laquelle la valeur de toutes les matières
 produit
+– dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8874,7 +8907,7 @@ toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
 
-127
+128
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -8891,7 +8924,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8914,7 +8947,7 @@ ex 9006
 
 9007
 
-128
+129
 
 d’optique en toutes matières, non montés, autres
 que ceux en verre non travaillé optiquement
@@ -8983,7 +9016,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -9005,7 +9038,7 @@ ex 9014
 9016
 9017
 
-129
+130
 
 ou
 
@@ -9030,9 +9063,9 @@ Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 Instruments et appareils de géodésie, de topogra- Fabrication dans laquelle la valeur de toutes les
-phie, d’arpentage, de nivellement, de photomatières utilisées ne doit pas excéder 40 % du prix
+matières utilisées ne doit pas excéder 40 % du prix
+phie, d’arpentage, de nivellement, de photodépart usine du produit
 grammétrie, d’hydrographie, d’océanographie,
-départ usine du produit
 d’hydrologie, de météorologie ou de géophysique, à l’exclusion des boussoles; télémètres
 Balances sensibles à un poids de 5 cg ou moins, Fabrication dans laquelle la valeur de toutes les
 avec ou sans poids
@@ -9055,7 +9088,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -9089,7 +9122,7 @@ compris à partir des autres matières du no 9018
 
 9020
 
-130
+131
 
 ou
 
@@ -9133,7 +9166,7 @@ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -9186,7 +9219,7 @@ départ usine du produit
 
 9028
 
-131
+132
 
 ou
 
@@ -9209,7 +9242,7 @@ départ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -9264,7 +9297,7 @@ appareils, instruments ou articles du chap. 90
 
 ex Chapitre 91 Horlogerie; à l’exclusion des:
 
-132
+133
 
 ou
 
@@ -9294,7 +9327,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -9322,7 +9355,7 @@ de montre
 
 9112
 
-133
+134
 
 ou
 
@@ -9389,7 +9422,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -9432,7 +9465,7 @@ ex 9403
 tissus non rembourrés de coton d’un poids
 maximal de 300 g/m2
 
-134
+135
 
 ou
 
@@ -9474,7 +9507,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -9521,7 +9554,7 @@ Clubs de golf et parties de clubs
 
 ex Chapitre 96 Ouvrages divers; à l’exclusion des:
 
-135
+136
 
 ou
 
@@ -9546,7 +9579,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -9598,7 +9631,7 @@ mèche feutre ou à autres pointes poreuses; stylos
 articles similaires; parties (y compris les capuchons et les agrafes) de ces articles, à l’exclusion
 de celles du no 9609
 
-136
+137
 
 ou
 
@@ -9623,7 +9656,7 @@ pour plumes de la même position peuvent
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -9681,7 +9714,7 @@ Objets d’art, de collection ou d’antiquité
 (11)
 (12)
 
-137
+138
 
 ou
 
@@ -9709,10 +9742,9 @@ SEMI — Semiconductor Equipement and Materials Institute Incorporated.
 
 Cette règle est applicable jusqu’au 31.12.2005.
 
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 0.946.31
-
-Commerce extérieur
-
 Annexe IIIa
 
 Modèles de certificat de circulation des marchandises EUR.1
@@ -9731,12 +9763,6 @@ est revêtu d’une mention indiquant le nom et l’adresse de l’imprimeur ou 
 permettant l’identification de celui-ci. Il porte en outre un numéro de série, imprimé
 ou non, destiné à l’individualiser.
 
-138
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-0.946.31
-
 139
 
 0.946.31
@@ -9753,7 +9779,13 @@ Règles d’origine préférentielles paneuroméditerranéennes. Conv. régional
 
 0.946.31
 
+142
+
 Commerce extérieur
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+0.946.31
 
 Déclaration de l’exportateur
 Je soussigné, exportateur des marchandises désignées au recto,
@@ -9783,15 +9815,16 @@ demande la délivrance du certificat ci-annexé pour ces marchandises.
 
 (1)
 
-142
-
 Par exemple: documents d’importation, certificats de circulation, factures, déclarations
 du fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées
 en l’état.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+143
 
 0.946.31
+
+Commerce extérieur
+
 Annexe IIIb
 
 Modèles de certificat de circulation des marchandises EUR-MED
@@ -9809,13 +9842,7 @@ est revêtu d’une mention indiquant le nom et l’adresse de l’imprimeur ou 
 permettant l’identification de celui-ci. Il porte en outre un numéro de série, imprimé
 ou non, destiné à l’individualiser.
 
-143
-
-0.946.31
-
 144
-
-Commerce extérieur
 
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
@@ -9832,6 +9859,12 @@ Commerce extérieur
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
+
+147
+
+0.946.31
+
+Commerce extérieur
 
 Déclaration de l’exportateur
 Je soussigné, exportateur des marchandises désignées au recto,
@@ -9861,16 +9894,15 @@ demande la délivrance du certificat ci-annexé pour ces marchandises.
 
 (1)
 
+148
+
 Par exemple: documents d’importation, certificats de circulation, factures, déclarations
 du fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées
 en l’état.
 
-147
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe IVa
 
 Texte de la déclaration d’origine
@@ -9906,11 +9938,11 @@ Version allemande
 Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ……(1)) der Waren, auf
 die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes angegeben, präferenzbegünstigte ……(2) Ursprungswaren sind.
 
-148
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+149
 
 0.946.31
+
+Commerce extérieur
 
 Version estonienne
 Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ……(1))
@@ -9947,11 +9979,11 @@ Version de l’ancienne République yougoslave de Macédoine
 одобрение бр. ……(1)) изjавува дека, освен ако тоа не е jасно поинаку
 назначено, овие производи се со ……(2) преференциjaлно потекло.
 
-149
+150
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version maltaise
 L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
@@ -9989,11 +10021,11 @@ Version slovène
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
 ……(1)) izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno
 ……(2) poreklo.
-150
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+151
 
 0.946.31
+
+Commerce extérieur
 
 Version slovaque
 Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
@@ -10023,11 +10055,11 @@ Version turque
 açıkça belirtilmedikçe, bu maddelerin …… tercihli menşeli(2) maddeler olduğunu
 beyan eder.
 
-151
+152
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 ................................................................................................................................... (3)
 
@@ -10044,8 +10076,6 @@ déclaration)
 (3)
 (4)
 
-152
-
 Si la déclaration d’origine est établie par un exportateur agréé, le numéro d’autorisation
 de cet exportateur doit être mentionné ici. Si la déclaration d’origine n’est pas établie par
 un exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu
@@ -10058,9 +10088,12 @@ Ces indications sont facultatives si les informations figurent dans le document 
 Dans les cas où l’exportateur n’est pas tenu de signer, la dispense de signature dégage
 aussi de l’obligation d’indiquer le nom du signataire.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+153
 
 0.946.31
+
+Commerce extérieur
+
 Annexe IVb
 
 Texte de la déclaration d’origine EUR-MED
@@ -10097,11 +10130,11 @@ preferencijalnog podrijetla.
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
 
-153
+154
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version tchèque
 Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1)) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v ……(2).
@@ -10142,11 +10175,11 @@ no ……(1)) déclare que, sauf indication claire du contraire, ces produits on
 préférentielle ……(2).
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
-154
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+155
 
 0.946.31
+
+Commerce extérieur
 
 Version italienne
 L’esportatore delle merci contemplate nel presente documento (autorizzazione
@@ -10187,11 +10220,11 @@ Version monténégrine
 ……(1)) изјављује да су, осим ако је тo другачије изричито наведено, ови
 производи ……(2) преференцијалног пориjекла.
 
-155
+156
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1))
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
@@ -10230,11 +10263,11 @@ preferencijalnog porekla.
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
 
-156
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+157
 
 0.946.31
+
+Commerce extérieur
 
 Version slovène
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
@@ -10270,11 +10303,11 @@ Version des Îles Féroé
 váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ……(2).
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
-157
+158
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version islandaise
 Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ……(1)),
@@ -10307,8 +10340,6 @@ déclaration)
 (4)
 (5)
 
-158
-
 Si la déclaration d’origine est établie par un exportateur agréé, le numéro d’autorisation
 de cet exportateur doit être mentionné ici. Si la déclaration d’origine n’est pas établie par
 un exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu
@@ -10322,9 +10353,12 @@ Ces indications sont facultatives si les informations figurent dans le document 
 Dans les cas où l’exportateur n’est pas tenu de signer, la dispense de signature dégage
 aussi de l’obligation d’indiquer le nom du signataire.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+159
 
 0.946.31
+
+Commerce extérieur
+
 Annexe V
 
 Liste des Parties contractantes qui n’appliquent pas
@@ -10354,12 +10388,11 @@ Les Iles Féroé,
 
 Les participants au processus de stabilisation et d’association de l’Union européenne.
 
-159
+160
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Appendice II
 
 Dispositions particulières
@@ -10388,8 +10421,6 @@ Annexe C
 Annexe D
 
 Annexe E
-
-160
 
 Echanges entre l’Union européenne et les participants au processus
 de stabilisation et d’association de l’Union européenne
@@ -10423,11 +10454,13 @@ Déclaration du fournisseur relative à des marchandises ayant subi
 une ouvraison ou une transformation dans un Etat de l’AELE ou en
 Tunisie sans avoir acquis le caractère originaire à titre préférentiel
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Annexe F
+161
 
 0.946.31
+
+Commerce extérieur
+
+Annexe F
 
 Déclaration à long terme du fournisseur relative à des marchandises
 ayant subi une ouvraison ou une transformation dans un Etat de
@@ -10445,12 +10478,11 @@ considérées comme des produits originaires dans le commerce diagonal visé à
 l’art. 3 de l’appendice I, pour autant qu’un certificat EUR-MED ou une déclaration
 d’origine EUR-MED ait été établi dans le pays d’origine.
 
-161
+162
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe I
 
 Echanges entre l’Union européenne et
@@ -10506,11 +10538,11 @@ en emballages immédiats, d’un contenu excédant 2 kg
 – – autres
 – – – autres
 
-162
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+163
 
 0.946.31
+
+Commerce extérieur
 
 Code NC
 
@@ -10568,12 +10600,11 @@ provenant du lait, moins de 5 % de saccharose ou d’isoglucose,
 moins de 5 % de glucose ou d’amidon ou de fécule
 – – – – – autres
 
-163
+164
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe II
 
 Echanges entre l’Union européenne et la République algérienne
@@ -10619,13 +10650,12 @@ peut être établie si les produits concernés peuvent être considérés comme 
 visé aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-164
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 5
+165
 
 0.946.31
+Art. 5
+
+Commerce extérieur
 
 Déclarations du fournisseur
 
@@ -10666,11 +10696,11 @@ aux dispositions du droit interne du pays dans lequel la déclaration est établ
 portent la signature manuscrite originale du fournisseur. La déclaration peut aussi
 être établie à la main; dans ce cas, elle est écrite à l’encre en caractères d’imprimerie.
 
-165
+166
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 6. Le fournisseur qui établit une déclaration doit pouvoir produire à tout moment, à
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
@@ -10717,11 +10747,11 @@ douanières du pays où ces déclarations ont été prises en considération pou
 d’une déclaration d’origine ont des doutes fondés quant à l’authenticité du document
 ou à l’exactitude des renseignements fournis dans ce document.
 
-166
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+167
 
 0.946.31
+
+Commerce extérieur
 
 2. Aux fins de l’application des dispositions du par. 1, les autorités douanières du
 pays visé à ce paragraphe renvoient la déclaration du fournisseur et la ou les factures, le ou les bons de livraison ou tout autre document commercial concernant les
@@ -10761,12 +10791,11 @@ délivrent un nouveau certificat de circulation des marchandises EUR.1 à la dem
 de l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-167
+168
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe III
 
 Echanges entre l’Union européenne et le Royaume du Maroc
@@ -10810,13 +10839,12 @@ peut être établie si les produits concernés peuvent être considérés comme 
 visé aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-168
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 5
+169
 
 0.946.31
+Art. 5
+
+Commerce extérieur
 
 Déclarations du fournisseur
 
@@ -10858,11 +10886,11 @@ portent la signature manuscrite originale du fournisseur. La déclaration peut a
 être établie à la main; dans ce cas, elle est écrite à l’encre en caractères
 d’imprimerie.
 
-169
+170
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 6. Le fournisseur qui établit une déclaration doit pouvoir produire à tout moment, à
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
@@ -10909,11 +10937,11 @@ douanières du pays où ces déclarations ont été prises en considération pou
 d’une déclaration d’origine ont des doutes fondés quant à l’authenticité du document
 ou l’exactitude des renseignements fournis dans ce document.
 
-170
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+171
 
 0.946.31
+
+Commerce extérieur
 
 2. Aux fins de l’application des dispositions du par. 1, les autorités douanières du
 pays visé à ce paragraphe renvoient la déclaration du fournisseur ou la déclaration à
@@ -10953,12 +10981,11 @@ nouveau certificat de circulation des marchandises EUR.1 à la demande de
 l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-171
+172
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe IV
 
 Echanges entre l’Union européenne et la République de Tunisie
@@ -11002,13 +11029,12 @@ peut être établie si les produits concernés peuvent être considérés comme 
 visé aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-172
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 5
+173
 
 0.946.31
+Art. 5
+
+Commerce extérieur
 
 Déclarations du fournisseur
 
@@ -11050,11 +11076,11 @@ portent la signature manuscrite originale du fournisseur. La déclaration peut a
 être établie à la main; dans ce cas, elle est écrite à l’encre en caractères
 d’imprimerie.
 
-173
+174
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 6. Le fournisseur qui établit une déclaration doit pouvoir produire à tout moment, à
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
@@ -11101,11 +11127,11 @@ douanières du pays où ces déclarations ont été prises en considération pou
 d’une déclaration d’origine ont des doutes fondés quant à l’authenticité du document
 ou l’exactitude des renseignements fournis dans ce document.
 
-174
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+175
 
 0.946.31
+
+Commerce extérieur
 
 2. Aux fins de l’application des dispositions du par. 1, les autorités douanières du
 pays visé à ce paragraphe renvoient la déclaration du fournisseur ou la déclaration à
@@ -11145,12 +11171,11 @@ nouveau certificat de circulation des marchandises EUR.1 à la demande de
 l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-175
+176
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe V
 
 Ceuta et Melilla
@@ -11197,13 +11222,13 @@ point a), à condition que:
 i) ces produits aient fait l’objet d’ouvraisons ou de transformations
 suffisantes au sens de l’art. 5 de l’appendice I, ou que
 
-176
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-ii)
+177
 
 0.946.31
+
+Commerce extérieur
+
+ii)
 
 ces produits soient originaires de Ceuta et Melilla ou de l’Union
 européenne, à condition qu’ils aient été soumis à des ouvraisons
@@ -11219,12 +11244,11 @@ cas de produits originaires de Ceuta et Melilla, le caractère originaire doit �
 4. Les autorités douanières espagnoles sont chargées d’assurer à Ceuta et Melilla
 l’application de la présente Convention.
 
-177
+178
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe VI
 
 Déclaration commune
@@ -11234,11 +11258,12 @@ système harmonisé sont acceptés par les Parties contractantes autres que l’
 européenne comme produits originaires de l’Union européenne au sens de la présente Convention.
 2. La convention s’applique mutatis mutandis pour la définition du caractère originaire des produits mentionnés ci-dessus.
 
-178
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+179
 
 0.946.31
+
+Commerce extérieur
+
 Annexe VII
 
 Déclaration commune
@@ -11248,12 +11273,11 @@ Parties contractantes autres que l’Union européenne comme produits originaire
 l’Union européenne au sens de la présente Convention.
 2. La convention s’applique mutatis mutandis pour la définition du caractère originaire des produits mentionnés ci-dessus.
 
-179
+180
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe VIII
 
 Echanges entre la République de Turquie
@@ -11309,11 +11333,11 @@ en emballages immédiats, d’un contenu excédant 2 kg
 – – autres
 – – – autres
 
-180
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+181
 
 0.946.31
+
+Commerce extérieur
 
 Code NC
 
@@ -11373,15 +11397,14 @@ moins de 5 % de glucose ou d’amidon ou de fécule
 
 (1)
 
+182
+
 Ce produit n’est pas exclu du cumul visé à l’art. 1er de la présente annexe dans les
 échanges préférentiels entre la République de Turquie et l’ancienne République yougoslave de Macédoine.
 
-181
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe IX
 
 Echanges entre la République de Turquie et
@@ -11426,13 +11449,12 @@ peut être établie si les produits concernés peuvent être considérés comme 
 et 3 de la présente annexe, et qu’ils remplissent les autres conditions prévues à
 l’appendice I de la présente Convention.
 
-182
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 5
+183
 
 0.946.31
+Art. 5
+
+Commerce extérieur
 
 Déclarations du fournisseur
 
@@ -11477,12 +11499,13 @@ la demande des autorités douanières du pays dans lequel la déclaration est é
 tous les documents appropriés établissant que les informations qu’elle contient sont
 correctes.
 
-183
+184
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 6
 
-Commerce extérieur
+0.946.31
 
 Documents probants
 
@@ -11530,11 +11553,11 @@ long terme du fournisseur et la ou les factures, le ou les bons de livraison ou 
 autre document commercial concernant les marchandises couvertes par cette déclaration aux autorités douanières du pays où la déclaration a été établie en indiquant, le
 cas échéant, les motifs de fond ou de forme de la demande de contrôle.
 
-184
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+185
 
 0.946.31
+
+Commerce extérieur
 
 A l’appui de leur demande de contrôle a posteriori, elles joignent tous les documents
 et renseignements obtenus qui donnent à penser que les mentions portées sur la
@@ -11567,12 +11590,11 @@ traitement ou une transformation, les autorités compétentes délivrent un nouv
 certificat de circulation des marchandises EUR.1 à la demande de l’exportateur, si le
 traitement ou la transformation auxquels il a été procédé sont conformes aux dispositions de la présente Convention.
 
-185
+186
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe X
 
 Echanges entre la République de Turquie et
@@ -11615,13 +11637,12 @@ peut être établie si les produits concernés peuvent être considérés comme 
 et 3 de la présente annexe, et qu’ils remplissent les autres conditions prévues à
 l’appendice I.
 
-186
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 5
+187
 
 0.946.31
+Art. 5
+
+Commerce extérieur
 
 Déclarations du fournisseur
 
@@ -11666,12 +11687,13 @@ la demande des autorités douanières du pays dans lequel la déclaration est é
 tous les documents appropriés établissant que les informations qu’elle contient sont
 correctes.
 
-187
+188
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 6
 
-Commerce extérieur
+0.946.31
 
 Documents probants
 
@@ -11719,11 +11741,11 @@ long terme du fournisseur et la ou les factures, le ou les bons de livraison ou 
 autre document commercial concernant les marchandises couvertes par cette déclaration aux autorités douanières du pays où la déclaration a été établie en indiquant, le
 cas échéant, les motifs de fond ou de forme de la demande de contrôle.
 
-188
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+189
 
 0.946.31
+
+Commerce extérieur
 
 A l’appui de leur demande de contrôle a posteriori, elles joignent tous les documents
 et renseignements obtenus qui donnent à penser que les mentions portées sur la
@@ -11755,12 +11777,11 @@ un traitement ou une transformation, les autorités compétentes délivrent un n
 certificat de circulation des marchandises EUR.1 à la demande de l’exportateur, si le
 traitement ou la transformation auxquels il a été procédé sont conformes aux dispositions de la présente Convention.
 
-189
+190
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe XI
 
 Echanges entre les Etats de l’AELE et
@@ -11802,13 +11823,12 @@ peut être établie si les produits concernés peuvent être considérés comme 
 aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-190
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 5
+191
 
 0.946.31
+Art. 5
+
+Commerce extérieur
 
 Déclarations du fournisseur
 
@@ -11854,12 +11874,13 @@ d’imprimerie.
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
 tous les documents appropriés établissant que les informations qu’elle contient sont
 correctes.
-191
+192
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 6
 
-Commerce extérieur
+0.946.31
 
 Documents probants
 
@@ -11907,11 +11928,11 @@ long terme du fournisseur et la ou les factures, le ou les bons de livraison ou 
 autre document commercial concernant les marchandises couvertes par cette déclaration aux autorités douanières du pays où la déclaration a été établie en indiquant, le
 cas échéant, les motifs de fond ou de forme de la demande de contrôle.
 
-192
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+193
 
 0.946.31
+
+Commerce extérieur
 
 A l’appui de leur demande de contrôle a posteriori, elles joignent tous les documents
 et renseignements obtenus qui donnent à penser que les mentions portées sur la
@@ -11946,12 +11967,11 @@ nouveau certificat de circulation des marchandises EUR.1 à la demande de
 l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-193
+194
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe XII
 
 Echanges dans le cadre de l’accord de libre-échange
@@ -11964,11 +11984,12 @@ contractantes lorsque les échanges concernant ces matières ne sont pas libéra
 dans le cadre des accords de libre-échange conclus entre le pays de destination finale
 et le pays d’origine des matières utilisées pour la fabrication de ce produit.
 
-194
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+195
 
 0.946.31
+
+Commerce extérieur
+
 Annexe A
 
 Déclaration du fournisseur relative à des marchandises
@@ -12015,13 +12036,13 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-195
+196
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Désignation des marchandises fournies
 
-Commerce extérieur
+0.946.31
 
 Valeur ajoutée totale acquise hors de l’Union
 européenne, d’Algérie, du Maroc ou de Tunisie(4)
@@ -12039,8 +12060,6 @@ personne qui signe la déclaration)
 (3)
 
 (4)
-
-196
 
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
 déclaration est annexée se rapporte à des marchandises de différents types ou à des
@@ -12081,9 +12100,12 @@ matières qui y ont été incorporées. Le montant exact de la valeur ajoutée t
 hors de l’Union européenne, d’Algérie, du Maroc ou de Tunisie doit être précisé par
 unité des marchandises mentionnées dans la première colonne.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+197
 
 0.946.31
+
+Commerce extérieur
+
 Annexe B
 
 Déclaration à long terme du fournisseur relative
@@ -12131,19 +12153,19 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-197
+198
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Désignation des marchandises fournies
 
-Commerce extérieur
+0.946.31
 
 Valeur ajoutée totale acquise hors de l’Union
 européenne, d’Algérie, du Maroc ou de Tunisie(5)
 
 La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées de ..................................................................................................
-à .................................................................................................................................. (6)
+à ................................................................................................................................. (6)
 Je m’engage à informer immédiatement ……(1) de la cessation éventuelle de validité
 de la présente déclaration.
 .......................................................................................................................................
@@ -12159,8 +12181,6 @@ personne qui signe la déclaration)
 (2)
 
 (3)
-
-198
 
 Nom et adresse du client.
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
@@ -12190,15 +12210,18 @@ entrer dans la fabrication d’une machine dont la règle d’origine limite la 
 matières non originaires utilisées à un pourcentage déterminé de sa valeur, il convient
 d’indiquer la valeur des barres non originaires dans la troisième colonne.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+199
 
+0.946.31
 (4)
 
 (5)
 
 (6)
 
-0.946.31
+200
+
+Commerce extérieur
 
 Les termes «valeur des matières» désignent la valeur en douane, au moment de
 l’importation, des matières non originaires utilisées ou, si elle n’est pas connue et ne peut
@@ -12215,12 +12238,9 @@ Indiquer les dates. La période de validité de la déclaration à long terme du
 devrait pas normalement dépasser 12 mois, sous réserve des conditions fixées par les
 autorités douanières du pays où la déclaration à long terme du fournisseur est établie.
 
-199
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe C
 
 Déclaration du fournisseur relative à des marchandises
@@ -12269,13 +12289,13 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-200
+201
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+0.946.31
 
 Désignation des marchandises fournies
 
-0.946.31
+Commerce extérieur
 
 Valeur ajoutée totale acquise hors de l’Algérie, du
 Maroc, de la Tunisie ou de la Turquie(4)
@@ -12293,6 +12313,8 @@ personne qui signe la déclaration)
 (3)
 
 (4)
+
+202
 
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
 déclaration est annexée se rapporte à des marchandises de différents types ou à des
@@ -12331,12 +12353,9 @@ matières qui y ont été incorporées. Le montant exact de la valeur ajoutée t
 hors de l’Algérie, du Maroc, de la Tunisie ou de la Turquie doit être précisé par unité des
 marchandises mentionnées dans la première colonne.
 
-201
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe D
 
 Déclaration à long terme du fournisseur relative à
@@ -12386,19 +12405,19 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-202
+203
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+0.946.31
 
 Désignation des marchandises fournies
 
-0.946.31
+Commerce extérieur
 
 Valeur ajoutée totale acquise hors de l’Algérie,
 du Maroc, de la Tunisie ou de la Turquie(5)
 
 La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées de .............................................................................................. (6)
-à .....................................................................................................................................
+à ......................................................................................................................................
 Je m’engage à informer immédiatement ……(1) de la cessation éventuelle de validité
 de la présente déclaration.
 .......................................................................................................................................
@@ -12414,6 +12433,8 @@ personne qui signe la déclaration)
 (2)
 
 (3)
+
+204
 
 Nom et adresse du client.
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
@@ -12443,18 +12464,15 @@ entrer dans la fabrication d’une machine dont la règle d’origine limite la 
 matières non originaires utilisées à un pourcentage déterminé de sa valeur, il convient
 d’indiquer la valeur des barres non originaires dans la troisième colonne.
 
-203
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
-0.946.31
 (4)
 
 (5)
 
 (6)
 
-204
-
-Commerce extérieur
+0.946.31
 
 Les termes «valeur des matières» désignent la valeur en douane, au moment de
 l’importation, des matières non originaires utilisées ou, si elle n’est pas connue et ne peut
@@ -12470,9 +12488,12 @@ Indiquer les dates. La période de validité de la déclaration à long terme du
 devrait pas normalement dépasser 12 mois, sous réserve des conditions fixées par les
 autorités douanières du pays où la déclaration à long terme du fournisseur est établie.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+205
 
 0.946.31
+
+Commerce extérieur
+
 Annexe E
 
 Déclaration du fournisseur relative à des marchandises
@@ -12517,13 +12538,13 @@ de l’AELE ou de Tunisie;
 les marchandises figurant ci-après ont fait l’objet d’une ouvraison ou transformation hors d’un Etat de l’AELE ou de Tunisie conformément à l’art. 11
 de l’appendice I de la Convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la valeur ajoutée totale précisée ci-dessous:
 
-205
+206
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Désignation des marchandises fournies
 
-Commerce extérieur
+0.946.31
 
 Valeur ajoutée totale acquise hors d’un Etat de l’AELE
 ou de Tunisie(4)
@@ -12541,8 +12562,6 @@ personne qui signe la déclaration)
 (3)
 
 (4)
-
-206
 
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
 déclaration est annexée se rapporte à des marchandises de différents types ou à des
@@ -12581,9 +12600,12 @@ incorporées. Le montant exact de la valeur ajoutée totale acquise hors d’un 
 l’AELE ou de Tunisie doit être précisé par unité des marchandises mentionnées dans la
 première colonne.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+207
 
 0.946.31
+
+Commerce extérieur
+
 Annexe F
 
 Déclaration à long terme du fournisseur relative
@@ -12628,19 +12650,19 @@ de l’AELE ou de Tunisie;
 les marchandises figurant ci-après ont fait l’objet d’une ouvraison ou transformation hors d’un Etat de l’AELE ou de Tunisie conformément à l’art. 11
 de l’appendice I de la Convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la valeur ajoutée totale précisée ci-dessous:
 
-207
+208
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Désignation des marchandises fournies
 
-Commerce extérieur
+0.946.31
 
 Valeur ajoutée totale acquise hors d’un Etat de l’AELE
 ou de Tunisie(5)
 
-La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées du ..................................................................................................
-à .................................................................................................................................. (6)
+La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées du .................................................................................................
+à ................................................................................................................................. (6)
 Je m’engage à informer immédiatement ……(1) de la cessation éventuelle de validité
 de la présente déclaration.
 .......................................................................................................................................
@@ -12656,8 +12678,6 @@ personne qui signe la déclaration)
 (2)
 
 (3)
-
-208
 
 Nom et adresse du client.
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
@@ -12687,15 +12707,18 @@ entrer dans la fabrication d’une machine dont la règle d’origine limite la 
 matières non originaires utilisées à un pourcentage déterminé de sa valeur, il convient
 d’indiquer la valeur des barres non originaires dans la troisième colonne.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+209
 
+0.946.31
 (4)
 
 (5)
 
 (6)
 
-0.946.31
+210
+
+Commerce extérieur
 
 Les termes «valeur des matières» désignent la valeur en douane au moment de
 l’importation des matières non originaires mises en œuvre ou, si elle n’est pas connue ou
@@ -12710,11 +12733,3 @@ première colonne.
 Indiquer les dates. La période de validité de la déclaration à long terme du fournisseur ne
 devrait pas normalement dépasser 12 mois, sous réserve des conditions fixées par les
 autorités douanières du pays où la déclaration à long terme du fournisseur est établie.
-
-209
-
-0.946.31
-
-210
-
-Commerce extérieur

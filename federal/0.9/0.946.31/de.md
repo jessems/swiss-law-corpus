@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120101-de-pdf-a.pdf"
+version: "2012-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120629-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Brüssel am 15. Juni 2011
 Schweizerische Annahmeurkunde hinterlegt am 28. November 2011
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 1. Januar 2012)
+(Stand am 29. Juni 2012)
 
 Die Europäische Union,
 Island,
@@ -279,22 +279,42 @@ dieses Übereinkommens.
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
-Geltungsbereich am 19. Dezember 20112
+Geltungsbereich am 29. Juni 20122
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Albanien
+Europäische Union
+Island
+Kroatien
 Liechtenstein
+Mazedonien
 Norwegen
 Schweiz
 
+5. März
+2012
+26. März
+2012
+12. März
+2012
+20. Januar
+2012
 28. November 2011
+14. Juni
+2012
 9. November 2011
 28. November 2011
 
+1. Mai
+1. Mai
+1. Mai
+1. März
 1. Januar
+1. August
 1. Januar
 1. Januar
 
@@ -303,9 +323,14 @@ Schweiz
 2012
 2012
 2012
+2012
+2012
+2012
+2012
+2012
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2012 117 3927. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -12461,7 +12486,6 @@ oder der Türkei erzielter Wertzuwachs(4)
 (Anschrift und Unterschrift des Lieferanten
 und Name des Unterzeichners der Erklärung
 in Druckschrift)
-
 (1)
 
 (2)
