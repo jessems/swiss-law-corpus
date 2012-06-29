@@ -3,759 +3,683 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/91367/de"
+version: "2012-06-30"
+source: "https://www.lexfind.ch/tolv/91372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
 
 177.22
 
-Verordnung des Grossen Rates über die Besoldung
-des Staatspersonals (Besoldungsverordnung)
-vom 18. November 1998 1)
+Verordnung des Grossen Rates über die Besoldung des
+Staatspersonals (Besoldungsverordnung)
+vom 18. November 1998 (Stand 30. Juni 2012)
 
-I. Allgemeine Bestimmungen
-1. Grundlagen
-§ 1 2)
-1
-Diese Verordnung regelt die Besoldung des im Dienste des Kantons
-stehenden Personals.
-2
-Auf das Personal der Ausgleichskasse des Kantons Thurgau, der Familienausgleichskasse des Kantons Thurgau und der Pädagogischen
-Hochschule ist sie nur anwendbar, soweit die für diese Institutionen
-massgebenden Bestimmungen dies vorsehen.
-3
-Diese Verordnung findet keine Anwendung auf das Personal der
-Thurgauer Kantonalbank, der Elektrizitätswerk des Kantons Thurgau AG,
-der Gebäudeversicherung des Kantons Thurgau und der Spital Thurgau
-AG.
-4
-Die Besoldungen der Lehrkräfte an Kindergärten, Volks-, Berufs- und
-Mittelschulen werden in besonderen Erlassen geregelt.
+1. Allgemeine Bestimmungen
+1.1. Grundlagen
+§ 1*
+Zweck, Geltungsbereich
+1 Diese Verordnung regelt die Besoldung des im Dienste des Kantons stehenden Personals.
+2 Auf das Personal der Ausgleichskasse des Kantons Thurgau, der Familienausgleichskasse des Kantons Thurgau und der Pädagogischen Hochschule ist sie nur anwendbar, soweit die für diese Institutionen massgebenden Bestimmungen dies vorsehen.
+3 Diese Verordnung findet keine Anwendung auf das Personal der Thurgauer Kantonalbank, der Elektrizitätswerk des Kantons Thurgau AG, der Gebäudeversicherung
+des Kantons Thurgau und der Spital Thurgau AG.
+4 Die Besoldungen der Lehrkräfte an Kindergärten, Volks-, Berufs- und Mittelschulen werden in besonderen Erlassen geregelt.
 § 2
-Der Regierungsrat regelt insbesondere:
-1. Besoldungen und Entschädigungen von Kommissionsmitgliedern,
-Expertinnen und Experten sowie Inhaberinnen und Inhabern einzelner Nebenämter;
-2. 2) Besoldungen für bis zu einem Jahr befristet angestellte Mitarbeiterinnen und Mitarbeiter, für Praktikantinnen und Praktikanten sowie
-für Auszubildende;
-3. Inkonvenienzzulagen;
+Erlasse des Regierungsrates
+1 Der Regierungsrat regelt insbesondere:
+1.
+Besoldungen und Entschädigungen von Kommissionsmitgliedern, Expertinnen und Experten sowie Inhaberinnen und Inhabern einzelner Nebenämter;
+2. * Besoldungen für bis zu einem Jahr befristet angestellte Mitarbeiterinnen und
+Mitarbeiter, für Praktikantinnen und Praktikanten sowie für Auszubildende;
+3.
+Inkonvenienzzulagen;
+4.
+Funktionszulagen;
+5. * …
+6.
+Entschädigungen für Auslagen zu dienstlichen Zwecken;
+7.
+Entschädigungen im Zusammenhang mit der Wohnsitzpflicht für Polizeibeamtinnen und Polizeibeamte.
 
-Zweck,
-Geltungsbereich
-
-Erlasse des
-Regierungsrates
-
-1) In Kraft gesetzt auf den 1. Januar 2000.
-2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni
-
-2004.
-
-1/2012
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 177.22
 
-Besoldungsverordnung - GRV
-
-4. Funktionszulagen;
-5. 1) ...
-6. Entschädigungen für Auslagen zu dienstlichen Zwecken;
-7. Entschädigungen im Zusammenhang mit der Wohnsitzpflicht für
-Polizeibeamtinnen und Polizeibeamte.
-
-Vereinbarungen
-des Regierungsrates
-
-Begriffe
-
-Voranschlag
+Besoldungsverordnung (BesVO)
 
 § 3
-Der Regierungsrat trifft Vereinbarungen mit anderen Kantonen oder mit
-Institutionen über die Besoldung der von diesen gestellten Mitarbeiterinnen und Mitarbeiter.
-1)2 ...
-1
-
+Vereinbarungen des Regierungsrates
+1 Der Regierungsrat trifft Vereinbarungen mit anderen Kantonen oder mit Institutionen über die Besoldung der von diesen gestellten Mitarbeiterinnen und Mitarbeiter.
+2 … *
 § 4
-1
-Magistratspersonen sind:
-1. die Mitglieder des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes;
-2. die Staatsschreiberin oder der Staatsschreiber.
-1)2 Mitarbeiterinnen und Mitarbeiter sind:
-1. Angestellte, die unbefristet oder befristet in einem Dienstverhältnis
-beim Kanton stehen;
-2. auf Amtsdauer gewählte Personen;
-3. Auszubildende;
-4. Praktikantinnen und Praktikanten.
+Begriffe
+1 Magistratspersonen sind:
+1.
+die Mitglieder des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes;
+2.
+die Staatsschreiberin oder der Staatsschreiber.
+2 Mitarbeiterinnen und Mitarbeiter sind: *
+1.
+Angestellte, die unbefristet oder befristet in einem Dienstverhältnis beim
+Kanton stehen;
+2.
+auf Amtsdauer gewählte Personen;
+3.
+Auszubildende;
+4.
+Praktikantinnen und Praktikanten.
 § 5
-Der Regierungsrat orientiert den Grossen Rat jährlich mit dem Voranschlag ausführlich über den Personalaufwand.
+Voranschlag
+1 Der Regierungsrat orientiert den Grossen Rat jährlich mit dem Voranschlag ausführlich über den Personalaufwand.
 
-2. Besoldung
-Bestandteile
-der Besoldung
-
+1.2. Besoldung
 § 6
-1
-Die Besoldung des Staatspersonals besteht aus:
-1. 2) Grundbesoldung;
+Bestandteile der Besoldung
+1 Die Besoldung des Staatspersonals besteht aus:
+1. * Grundbesoldung;
+2.
+Sozialzulagen (Familienzulage, Kinderzulage, Ausbildungszulage) 1);
+3.
+Zulagen gemäss § 2 dieser Verordnung.
+2 Als Grundbesoldung gelten der Ansatz nach der Besoldungsklasse sowie die Ansätze nach den Besonderen Bestimmungen dieser Verordnung, soweit diese nicht als
+Zulagen bezeichnet werden.
+3 Zulagen gemäss Absatz 1 Ziffer 3 werden nur gewährt, wenn ihre Voraussetzungen
+nicht in der Grundbesoldung berücksichtigt sind, namentlich bei Erschwernissen
+oder Belastungen vorübergehender Natur.
 
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni
-
-2004.
-
-2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
-
-2004.
+1)
 
 2
 
-1/2012
+Jetzt Familienzulagen; SR 836.2.
 
-Besoldungsverordnung - GRV
+Besoldungsverordnung (BesVO)
 
 177.22
 
-2. Sozialzulagen (Familienzulage, Kinderzulage, Ausbildungszulage) 1);
-3. Zulagen gemäss § 2 dieser Verordnung.
-2
-Als Grundbesoldung gelten der Ansatz nach der Besoldungsklasse sowie
-die Ansätze nach den Besonderen Bestimmungen dieser Verordnung,
-soweit diese nicht als Zulagen bezeichnet werden.
-3
-Zulagen gemäss Absatz 1 Ziffer 3 werden nur gewährt, wenn ihre Voraussetzungen nicht in der Grundbesoldung berücksichtigt sind, namentlich
-bei Erschwernissen oder Belastungen vorübergehender Natur.
 § 7
-Der Einreihungsplan enthält nach Funktionsbereichen und Besoldungsklassen geordnete Richtpositionen. Er ist Bestandteil dieser Verordnung
-(Anhang 1).
-2
-Der Regierungsrat umschreibt die einzelnen Richtpositionen.
-3
-Er passt diese Umschreibungen veränderten Verhältnissen an, insbesondere bei Änderungen der Berufs- oder Funktionsbilder. Er achtet auf
-die Gleichstellung der Geschlechter.
-1
-
-§ 8
-Die Zuordnung der Stellen zu Besoldungsklassen erfolgt nach den
-Grundsätzen der Arbeitsbewertung.
-2
-Die Höher- oder Tieferzuordnung einer Stelle erfordert eine andere
-Funktion oder eine wesentliche Veränderung der Aufgaben und Anforderungen.
-1
-
-§ 9
-1
-Es bestehen 27 Besoldungsklassen.
-2
-Die Besoldungsansätze für die einzelnen Klassen werden in der Lohntabelle festgelegt. Sie ist Bestandteil dieser Verordnung (Anhang 2).
-3
-Der Regierungsrat regelt die individuelle positive oder negative Besoldungsentwicklung innerhalb des Besoldungsrahmens.
-4
-Er überprüft periodisch das staatliche Lohngefüge auf seine Marktkonformität und unterbreitet dem Grossen Rat Antrag auf Anpassung der
-Lohnkurve.
-
 Einreihungsplan
-
-Zuordnung
-der Stellen
-
+1 Der Einreihungsplan enthält nach Funktionsbereichen und Besoldungsklassen geordnete Richtpositionen. Er ist Bestandteil dieser Verordnung (Anhang 1).
+2 Der Regierungsrat umschreibt die einzelnen Richtpositionen.
+3 Er passt diese Umschreibungen veränderten Verhältnissen an, insbesondere bei Änderungen der Berufs- oder Funktionsbilder. Er achtet auf die Gleichstellung der Geschlechter.
+§ 8
+Zuordnung der Stellen
+1 Die Zuordnung der Stellen zu Besoldungsklassen erfolgt nach den Grundsätzen der
+Arbeitsbewertung.
+2 Die Höher- oder Tieferzuordnung einer Stelle erfordert eine andere Funktion oder
+eine wesentliche Veränderung der Aufgaben und Anforderungen.
+§ 9
 Besoldungsklassen
-
-1) Jetzt Familienzulagen; SR 836.2.
-
-1/2012
-
-3
-
-177.22
-
-Anfangsbesoldung
-
-Generelle Besoldungsanpassung
-
-Besoldungsanpassung
-
-Besoldungsverordnung - GRV
-
+1 Es bestehen 27 Besoldungsklassen.
+2 Die Besoldungsansätze für die einzelnen Klassen werden in der Lohntabelle festgelegt. Sie ist Bestandteil dieser Verordnung (Anhang 2).
+3 Der Regierungsrat regelt die individuelle positive oder negative Besoldungsentwicklung innerhalb des Besoldungsrahmens.
+4 Er überprüft periodisch das staatliche Lohngefüge auf seine Marktkonformität und
+unterbreitet dem Grossen Rat Antrag auf Anpassung der Lohnkurve.
 § 10
-1
-Die Wahl- oder Anstellungsinstanz legt die Anfangsbesoldung unter
-Berücksichtigung von Ausbildung, Berufserfahrung, Lebenserfahrung,
-besonderen Kenntnissen der Stelleninhaberin oder des Stelleninhabers
-sowie aufgrund des verwaltungsinternen Quervergleiches fest. Ebenso
-sind Branchenüblichkeit und Marktbedingungen zu berücksichtigen.
-2
-Sie kann in begründeten Fällen für die Zeit der Einarbeitung eine
-Besoldung unter dem Minimum der vorgesehenen Besoldungsklasse festlegen.
-§ 10a 1)
-1
-Der Regierungsrat legt die Grundbesoldung gemäss § 6 dieser Verordnung in der Regel jährlich auf den 1. Januar neu fest. Im Vordergrund
-steht dabei die Erhaltung der Kaufkraft.
-2
-Die Festlegung erfolgt im Rahmen des Voranschlages. Massgebend sind
-insbesondere folgende Kriterien:
-1. Entwicklung der Lebenshaltungskosten;
-2. Finanzlage des Kantons;
-3. allgemeine Wirtschaftslage;
-4. Wettbewerbsfähigkeit des Kantons auf dem Arbeitsmarkt;
-5. allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und
-der Privatwirtschaft.
-§ 11
-1
-Der Regierungsrat beantragt dem Grossen Rat im Rahmen des Voranschlages den vorgesehenen prozentualen Anteil an der Gesamtlohnsumme
-für individuelle Besoldungsanpassungen. Massgebend sind insbesondere:
-1. allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und
-der Privatwirtschaft;
-2. Wettbewerbsfähigkeit des Kantons auf dem Arbeitsmarkt;
-3. Finanzlage des Kantons.
-2
-Für individuelle Besoldungsanpassungen steht jährlich mindestens 1 %
-der Gesamtlohnsumme zur Verfügung. Der Grosse Rat beschliesst im
-Rahmen des Voranschlages vor Ende November über einen allfällig
-höheren Prozentsatz.
+Anfangsbesoldung
+1 Die Wahl- oder Anstellungsinstanz legt die Anfangsbesoldung unter Berücksichtigung von Ausbildung, Berufserfahrung, Lebenserfahrung, besonderen Kenntnissen
+der Stelleninhaberin oder des Stelleninhabers sowie aufgrund des verwaltungsinternen Quervergleiches fest. Ebenso sind Branchenüblichkeit und Marktbedingungen
+zu berücksichtigen.
+2 Sie kann in begründeten Fällen für die Zeit der Einarbeitung eine Besoldung unter
+dem Minimum der vorgesehenen Besoldungsklasse festlegen.
+§ 10a * Generelle Besoldungsanpassung
+1 Der Regierungsrat legt die Grundbesoldung gemäss § 6 dieser Verordnung in der
+Regel jährlich auf den 1. Januar neu fest. Im Vordergrund steht dabei die Erhaltung
+der Kaufkraft.
 
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
-
-2004.
-
-4
-
-1/2012
-
-Besoldungsverordnung - GRV
+3
 
 177.22
 
-Der Regierungsrat erlässt jährlich Richtlinien, welche die Bandbreiten
-für die individuellen, leistungsbezogenen Besoldungsanpassungen innerhalb der finanziellen Vorgabe umschreiben.
-1)4 Er hört vor seinen Entscheiden den Dachverband der Personalverbände
-und die Personalkommission an.
-3
+Besoldungsverordnung (BesVO)
 
-§ 12 2)
-1
-Im Rahmen der vom Regierungsrat erlassenen Vorgaben sind die Leiterinnen und Leiter der Ämter und Anstalten, beziehungsweise der Departemente für die ihnen direkt unterstellten Mitarbeiterinnen und Mitarbeiter, für die Festlegung der individuellen Besoldungsanpassung zuständig.
+Die Festlegung erfolgt im Rahmen des Voranschlages. Massgebend sind insbesondere folgende Kriterien:
+1.
+Entwicklung der Lebenshaltungskosten;
+2.
+Finanzlage des Kantons;
+3.
+allgemeine Wirtschaftslage;
+4.
+Wettbewerbsfähigkeit des Kantons auf dem Arbeitsmarkt;
+5.
+allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und der Privatwirtschaft.
 2
-Grundlage für die Besoldungsanpassung ist die jährliche Mitarbeiterbeurteilung. Zudem sind die bisherige Lohnentwicklung und das Lohnniveau zu berücksichtigen.
-3
-Lohnerhöhungen setzen gute Leistungen voraus.
-4
-Bei mangelhaften Leistungen sind pro Jahr Lohnsenkungen bis zu 5 %
-des aktuellen Lohnes vorzusehen.
-§ 13
-1
-Der Regierungsrat setzt für Streitigkeiten um die Besoldungsanpassung
-eine paritätisch aus Personal- und Arbeitgebervertretungen zusammengesetzte Begutachtungskommission ein.
-2
-Diese überprüft nach einem internen Anhörungsverfahren auf Gesuch die
-Entscheidgrundlagen und unterbreitet dem vorgesetzten Departement eine
-Empfehlung.
-3
-Das Departement entscheidet abschliessend.
-§ 14
-Ausserordentliche Leistungen von Teams oder Einzelpersonen können mit
-Leistungsprämien honoriert werden. Diese werden nicht in die Grundbesoldung eingebaut.
 
-Individuelle
+§ 11
 Besoldungsanpassung
+1 Der Regierungsrat beantragt dem Grossen Rat im Rahmen des Voranschlages den
+vorgesehenen prozentualen Anteil an der Gesamtlohnsumme für individuelle Besoldungsanpassungen. Massgebend sind insbesondere:
+1.
+allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und der Privatwirtschaft;
+2.
+Wettbewerbsfähigkeit des Kantons auf dem Arbeitsmarkt;
+3.
+Finanzlage des Kantons.
+2 Für individuelle Besoldungsanpassungen steht jährlich mindestens 1 % der Gesamtlohnsumme zur Verfügung. Der Grosse Rat beschliesst im Rahmen des Voranschlages vor Ende November über einen allfällig höheren Prozentsatz.
+3 Der Regierungsrat erlässt jährlich Richtlinien, welche die Bandbreiten für die individuellen, leistungsbezogenen Besoldungsanpassungen innerhalb der finanziellen
+Vorgabe umschreiben.
+4 Er hört vor seinen Entscheiden den Dachverband der Personalverbände und die
+Personalkommission an. *
+§ 12 *
+Individuelle Besoldungsanpassung
+1 Im Rahmen der vom Regierungsrat erlassenen Vorgaben sind die Leiterinnen und
+Leiter der Ämter und Anstalten, beziehungsweise der Departemente für die ihnen direkt unterstellten Mitarbeiterinnen und Mitarbeiter, für die Festlegung der individuellen Besoldungsanpassung zuständig.
+2 Grundlage für die Besoldungsanpassung ist die jährliche Mitarbeiterbeurteilung.
+Zudem sind die bisherige Lohnentwicklung und das Lohnniveau zu berücksichtigen.
+3 Lohnerhöhungen setzen gute Leistungen voraus.
+4 Bei mangelhaften Leistungen sind pro Jahr Lohnsenkungen bis zu 5 % des aktuellen Lohnes vorzusehen.
 
+4
+
+Besoldungsverordnung (BesVO)
+
+177.22
+
+§ 13
 Streitigkeiten
-
+1 Der Regierungsrat setzt für Streitigkeiten um die Besoldungsanpassung eine paritätisch aus Personal- und Arbeitgebervertretungen zusammengesetzte Begutachtungskommission ein.
+2 Diese überprüft nach einem internen Anhörungsverfahren auf Gesuch die Entscheidgrundlagen und unterbreitet dem vorgesetzten Departement eine Empfehlung.
+3 Das Departement entscheidet abschliessend.
+§ 14
 Leistungsprämien
-
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni
-
-2004.
-
-2) In Kraft gesetzt auf den 1. Januar 1999 gemäss RRB vom 8. Dezember 1998.
-
-1/2012
+1 Ausserordentliche Leistungen von Teams oder Einzelpersonen können mit Leistungsprämien honoriert werden. Diese werden nicht in die Grundbesoldung eingebaut.
+§ 15
+Kompetenzzulage
+1 Der Regierungsrat kann zur Gewinnung oder zur Erhaltung besonders qualifizierter
+Mitarbeiterinnen und Mitarbeiter in Ausnahmefällen eine Besoldungszulage bis zu
+15 % des Maximums der betreffenden Besoldungsklasse gewähren.
+2 Die Budgetkommission des Grossen Rates ist über die Gewährung einer solchen
+Zulage zu informieren.
+§ 16
+Soziale Härtefälle
+1 Aus sozialen Gründen kann der Regierungsrat für Mitarbeiterinnen und Mitarbeiter, die den Anforderungen ihrer Stelle nicht mehr gewachsen sind, in Abweichung
+vom ordentlichen Besoldungssystem Sonderregelungen vorsehen.
+§ 17
+Dienstaltersgeschenk
+1 Bei Erfüllung des 10. Dienstjahres und danach aller weiteren fünf Dienstjahre erhalten die Mitarbeiterinnen und Mitarbeiter ein Dienstaltersgeschenk. Dieses entspricht der Abgeltung einer halben, für das 25. Dienstjahr einer vollen Monatsgrundbesoldung.
+2 Das Dienstaltersgeschenk kann ganz oder teilweise als bezahlter Urlaub bezogen,
+höchstens jedoch bis zur Hälfte ausbezahlt werden.
+3 Der Regierungsrat kann andere, gleichwertige Formen der Anerkennung der
+Diensttreue zur Auswahl anbieten.
 
 5
 
 177.22
 
-Kompetenzzulage
+Besoldungsverordnung (BesVO)
 
-Soziale Härtefälle
-
-Dienstaltersgeschenk
-
-Kinder- und
-Ausbildungszulagen
-
-Familienzulage
-
-Besoldungsverordnung - GRV
-
-§ 15
-1
-Der Regierungsrat kann zur Gewinnung oder zur Erhaltung besonders
-qualifizierter Mitarbeiterinnen und Mitarbeiter in Ausnahmefällen eine
-Besoldungszulage bis zu 15 % des Maximums der betreffenden Besoldungsklasse gewähren.
-2
-Die Budgetkommission des Grossen Rates ist über die Gewährung einer
-solchen Zulage zu informieren.
-§ 16
-Aus sozialen Gründen kann der Regierungsrat für Mitarbeiterinnen und
-Mitarbeiter, die den Anforderungen ihrer Stelle nicht mehr gewachsen
-sind, in Abweichung vom ordentlichen Besoldungssystem Sonderregelungen vorsehen.
-§ 17
-1
-Bei Erfüllung des 10. Dienstjahres und danach aller weiteren fünf
-Dienstjahre erhalten die Mitarbeiterinnen und Mitarbeiter ein Dienstaltersgeschenk. Dieses entspricht der Abgeltung einer halben, für das
-25. Dienstjahr einer vollen Monatsgrundbesoldung.
-2
-Das Dienstaltersgeschenk kann ganz oder teilweise als bezahlter Urlaub
-bezogen, höchstens jedoch bis zur Hälfte ausbezahlt werden.
-3
-Der Regierungsrat kann andere, gleichwertige Formen der Anerkennung
-der Diensttreue zur Auswahl anbieten.
 § 18
-Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Kinder- und
-Ausbildungszulagen. Diese richten sich nach dem Gesetz über die Kinderund Ausbildungszulagen 1).
-§ 19 2)
-1
-Mitarbeiterinnen und Mitarbeiter mit Anspruch auf eine Kinder- oder
-Ausbildungszulage erhalten eine Familienzulage von Fr. 225.– pro Monat.
-2
-Der Regierungsrat regelt die Einzelheiten.
+Kinder- und Ausbildungszulagen
+1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Kinder- und Ausbildungszulagen. Diese richten sich nach dem Gesetz über die Kinder- und Ausbildungszulagen1).
+§ 19 *
+Familienzulage
+1 Mitarbeiterinnen und Mitarbeiter mit Anspruch auf eine Kinder- oder Ausbildungszulage erhalten eine Familienzulage von Fr. 225.– pro Monat.
+2 Der Regierungsrat regelt die Einzelheiten.
 
-1) Jetzt Gesetz über die Familienzulagen; 836.1.
-2) Fassung gemäss GRV vom 13. September
+1.3. Besoldung unter besonderen Umständen
+§ 20
+Krankheit oder Unfall
+1 Bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls besteht ein Leistungsanspruch in zeitlicher Hinsicht. Während zwölf Monaten werden Leistungen in der
+Höhe von 100 % und anschliessend während zwölf Monaten in der Höhe von 80 %
+der bisherigen Besoldung ausgerichtet. *
+2 Vom Volk oder vom Grossen Rat gewählte Amtspersonen, die sich infolge von
+Krankheit oder Unfall nicht mehr zur Wiederwahl stellen können, haben unabhängig
+vom Ablauf der Amtsdauer Anspruch auf diese Leistungen.
+3 Der Regierungsrat regelt insbesondere: *
+1.
+Leistungsvoraussetzungen;
+2.
+Kürzung oder Aufhebung der Leistungen bei vorsätzlicher oder grobfahrlässiger Herbeiführung von Krankheit oder Unfall;
+3.
+Leistungsanspruch bei Wiedererlangung der Arbeitsfähigkeit;
+4.
+Sonderregelungen bei Berufskrankheit und -unfall sowie zur Vermeidung von
+Härtefällen;
+5.
+Leistungsanspruch von Mitarbeiterinnen und Mitarbeitern mit unregelmässigem Beschäftigungsgrad, die infolge Krankheit oder Unfalls arbeitsunfähig
+sind.
+§ 21 *
 
-1. Januar 2007.
+Anrechnung und Abtretung von Leistungen anderer Leistungserbringer,
+Übergang Schadenersatz
+1 Soweit die Besoldung durch andere Leistungserbringer, namentlich durch Sozialversicherer gedeckt wird, ist diese auf die Leistungen gemäss § 20 dieser Verordnung anzurechnen.
+
+1)
 
 6
 
-2006, in Kraft gesetzt auf den
+Jetzt Gesetz über die Familienzulagen; 836.1.
 
-1/2012
-
-Besoldungsverordnung - GRV
+Besoldungsverordnung (BesVO)
 
 177.22
 
-3. Besoldung unter besonderen Umständen
-§ 20
-1)1 Bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls besteht ein
-Leistungsanspruch in zeitlicher Hinsicht. Während zwölf Monaten werden
-Leistungen in der Höhe von 100 % und anschliessend während zwölf
-Monaten in der Höhe von 80 % der bisherigen Besoldung ausgerichtet.
+Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber anderen Leistungserbringern gehen im Umfang der während bestehender Arbeitsunfähigkeit erfolgten Zahlungen gemäss § 20 dieser Verordnung auf den Kanton über. Der
+Kanton kann verlangen, dass ihm diese direkt ausbezahlt werden.
+3 Ist eine Drittperson der Mitarbeiterin oder dem Mitarbeiter gegenüber für Krankheit oder Unfall schadenersatzpflichtig, gehen die Schadenersatzansprüche der Geschädigten oder des Geschädigten auf den Kanton über, soweit dieser Leistungen erbringt.
 2
-Vom Volk oder vom Grossen Rat gewählte Amtspersonen, die sich
-infolge von Krankheit oder Unfall nicht mehr zur Wiederwahl stellen
-können, haben unabhängig vom Ablauf der Amtsdauer Anspruch auf diese
-Leistungen.
-1)3 Der Regierungsrat regelt insbesondere:
-1. Leistungsvoraussetzungen;
-2. Kürzung oder Aufhebung der Leistungen bei vorsätzlicher oder
-grobfahrlässiger Herbeiführung von Krankheit oder Unfall;
-3. Leistungsanspruch bei Wiedererlangung der Arbeitsfähigkeit;
-4. Sonderregelungen bei Berufskrankheit und -unfall sowie zur Vermeidung von Härtefällen;
-5. Leistungsanspruch von Mitarbeiterinnen und Mitarbeitern mit unregelmässigem Beschäftigungsgrad, die infolge Krankheit oder
-Unfalls arbeitsunfähig sind.
-§ 21 2)
-1
-Soweit die Besoldung durch andere Leistungserbringer, namentlich
-durch Sozialversicherer gedeckt wird, ist diese auf die Leistungen gemäss
-§ 20 dieser Verordnung anzurechnen.
-2
-Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber anderen Leistungserbringern gehen im Umfang der während bestehender Arbeitsunfähigkeit erfolgten Zahlungen gemäss § 20 dieser Verordnung auf den Kanton über. Der Kanton kann verlangen, dass ihm diese
-direkt ausbezahlt werden.
 
-Krankheit
-oder Unfall
+§ 22 *
+Schwangerschaft und Mutterschaft
+1 Mitarbeiterinnen, welche die Voraussetzungen für die Mutterschaftsentschädigung
+gemäss dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz 1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss
+dem Beschäftigungsgrad vor der Niederkunft. *
+2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Nie derkunftstermin.
+3 … *
+4 Der Regierungsrat regelt insbesondere:
+1.
+den Anspruch auf Lohnfortzahlung bei schwangerschaftsbedingter Arbeitsunfähigkeit vor Beginn des Urlaubes;
+2.
+den Beginn des Urlaubes in besonderen Fällen, namentlich bei Niederkunft
+vor oder nach dem errechneten Termin;
+3.
+die Folgen der vorzeitigen Beendigung des Schwangerschafts- und Mutterschaftsurlaubes;
+4.
+die Anrechnung von Sozialversicherungsleistungen.
+§ 23
+Militärdienst
+1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die volle Besoldung
+während des obligatorischen Militärdienstes. Der Regierungsrat kann Fälle besonders regeln, in denen die Dauer der Abwesenheit im Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
+2 Der Zivilschutzdienst, der Zivildienst und der Militärische Frauendienst sind dem
+Militärdienst gleichgestellt.
+3 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungsdiensten, können die Bestimmungen sinngemäss angewendet werden.
 
-Anrechnung und
-Abtretung von
-Leistungen anderer Leistungserbringer,
-Übergang
-Schadenersatz
+1)
 
-1) Fassung
-
-gemäss GRV vom 13. September 2006, in Kraft gesetzt auf den
-1. Januar 2007.
-2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
-2004.
-
-1/2012
+SR 834.1
 
 7
 
 177.22
 
-Besoldungsverordnung - GRV
+Besoldungsverordnung (BesVO)
 
-3
-Ist eine Drittperson der Mitarbeiterin oder dem Mitarbeiter gegenüber
-für Krankheit oder Unfall schadenersatzpflichtig, gehen die Schadenersatzansprüche der Geschädigten oder des Geschädigten auf den Kanton
-über, soweit dieser Leistungen erbringt.
+§ 24
+Nichtwiederwahl durch das Volk oder den Grossen Rat
+1 Eine vom Volk oder vom Grossen Rat gewählte Amtsperson, die aus Gründen, für
+die sie nicht einzustehen hat, nicht wiedergewählt wird, erhält die bisherige Besoldung während längstens drei Monaten nach Ablauf der Amtsdauer, sofern das Rentenalter gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung noch
+nicht erreicht ist.
+2 Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an die Besoldung angerechnet.
+§ 25
+Besoldungsnachgenuss
+1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen,
+deren Versorgung der verstorbenen Person oblag, die Besoldung bis zum Ende des
+dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt.
+§ 26
+Personalhilfsfonds
+1 Der Kanton führt einen Personalhilfsfonds.
+2 Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur
+Deckung schwerwiegender materieller Schäden, die Mitarbeiterinnen und Mitarbeitern aus beruflicher Tätigkeit erwachsen, finanzielle Leistungen gewährt werden.
+3 Der Regierungsrat regelt die Einzelheiten.
 
-Schwangerschaft
-und Mutterschaft
-
-Militärdienst
-
-§ 22 1)
-2)1 Mitarbeiterinnen, welche die Voraussetzungen für die Mutterschaftsentschädigung gemäss dem Bundesgesetz über die Erwerbsersatzordnung
-für Dienstleistende in Armee, Zivildienst und Zivilschutz 3) erfüllen, haben
-Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs
-besteht ein Anspruch auf volle Besoldung gemäss dem Beschäftigungsgrad vor der Niederkunft.
-2
-Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin.
-2)3 ...
-4
-Der Regierungsrat regelt insbesondere:
-1. den Anspruch auf Lohnfortzahlung bei schwangerschaftsbedingter
-Arbeitsunfähigkeit vor Beginn des Urlaubes;
-2. den Beginn des Urlaubes in besonderen Fällen, namentlich bei
-Niederkunft vor oder nach dem errechneten Termin;
-3. die Folgen der vorzeitigen Beendigung des Schwangerschafts- und
-Mutterschaftsurlaubes;
-4. die Anrechnung von Sozialversicherungsleistungen.
-§ 23
-1
-Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die volle
-Besoldung während des obligatorischen Militärdienstes. Der Regierungsrat kann Fälle besonders regeln, in denen die Dauer der Abwesenheit im
-Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
-2
-Der Zivilschutzdienst, der Zivildienst und der Militärische Frauendienst
-sind dem Militärdienst gleichgestellt.
-3
-Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere
-bei Rettungsdiensten, können die Bestimmungen sinngemäss angewendet
-werden.
-
-1) Fassung gemäss GRV vom 22. Juni 2005.
-2) Fassung gemäss GRV vom 25. April 2007, in Kraft gesetzt auf den 1. Januar
-
-2007.
-
-3) SR 834.1
+1.4. Besoldungsadministration
+§ 27
+Auszahlung
+1 Ein Dreizehntel der jährlichen Besoldung (ausgenommen Sozialzulagen) wird monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausbezahlt. Der Regierungsrat regelt die Ausnahmen.
+2 Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, wird der
+13. Monatslohn im Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
+§ 28
+Verrechnung
+1 Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Vorsorgeeinrichtungen sowie weitere Sozialabgaben werden von der Besoldung abgezogen.
+2 Ansprüche des Kantons aus dem Dienstverhältnis können mit der Besoldung verrechnet werden.
 
 8
 
-1/2012
-
-Besoldungsverordnung - GRV
-
-§ 24
-1
-Eine vom Volk oder vom Grossen Rat gewählte Amtsperson, die aus
-Gründen, für die sie nicht einzustehen hat, nicht wiedergewählt wird,
-erhält die bisherige Besoldung während längstens drei Monaten nach
-Ablauf der Amtsdauer, sofern das Rentenalter gemäss Bundesgesetz über
-die Alters- und Hinterlassenenversicherung noch nicht erreicht ist.
-2
-Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an
-die Besoldung angerechnet.
-§ 25
-Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen, deren Versorgung der verstorbenen Person oblag, die Besoldung
-bis zum Ende des dritten Monats, der dem Sterbemonat folgt, weiter
-ausbezahlt.
-§ 26
-Der Kanton führt einen Personalhilfsfonds.
-2
-Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe
-oder zur Deckung schwerwiegender materieller Schäden, die Mitarbeiterinnen und Mitarbeitern aus beruflicher Tätigkeit erwachsen, finanzielle
-Leistungen gewährt werden.
-3
-Der Regierungsrat regelt die Einzelheiten.
-1
+Besoldungsverordnung (BesVO)
 
 177.22
 
-Nichtwiederwahl
-durch das Volk
-oder den Grossen
-Rat
+§ 29
+Ablieferung an den Kanton
+1 Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge
+vom Bund oder von Dritten fallen in die Staatskasse. Der Regierungsrat regelt die
+Ausnahmen.
 
-Besoldungsnachgenuss
+1.5. Mitwirkung weiterer Stellen
+§ 30
+Anhören der kantonalen Gerichte
+1 Vor dem Erlass von Ausführungsbestimmungen, welche die Gerichte betreffen,
+hört der Regierungsrat das Obergericht beziehungsweise das Verwaltungsgericht an.
+2 Die kantonalen Gerichte legen die Anstellungsbedingungen für ihr Personal im
+Rahmen dieser Verordnung im Einvernehmen mit dem zuständigen Departement
+fest. Vorbehalten bleibt die Zuständigkeit des Regierungsrates gemäss dieser Verordnung.
+§ 31
+Mitwirkung
+1 Das Personalamt sorgt nach den Weisungen des Regierungsrates für den Vollzug
+dieser Verordnung nach einheitlichen Grundsätzen.
+2 Der Regierungsrat wählt eine Personalkommission. Er legt ihre Aufgaben und Befugnisse fest.
+3 Der Dachverband der Personalverbände ist das Bindeglied zwischen den Personalverbänden und dem Regierungsrat und als solcher ständiger Verhandlungspartner.
+Er wird in grundlegenden Personalfragen und vor Änderungen personalrechtlicher
+Bestimmungen frühzeitig informiert und zur Vernehmlassung eingeladen. *
+4 Dem Dachverband nicht angeschlossene Personalverbände, die eine eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des betroffenen Personals
+vertreten, werden vor Änderungen der personalrechtlichen Bestimmungen, die ihre
+Mitglieder in wesentlichen Bereichen betreffen, zur Vernehmlassung eingeladen. *
 
-Personalhilfsfonds
-
-4. Besoldungsadministration
-§ 27
-1
-Ein Dreizehntel der jährlichen Besoldung (ausgenommen Sozialzulagen)
-wird monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausbezahlt. Der Regierungsrat regelt die Ausnahmen.
-2
-Beginnt oder endet das Dienstverhältnis während des Kalenderjahres,
-wird der 13. Monatslohn im Verhältnis zur Dienstdauer während des
-Kalenderjahres ausgerichtet.
-§ 28
-Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Vorsorgeeinrichtungen sowie weitere Sozialabgaben werden von der Besoldung
-abgezogen.
-
-1
-
-1/2012
-
-Auszahlung
-
-Verrechnung
+2. Besondere Bestimmungen
+2.1. Magistratspersonen
+§ 32
+Regierung, Staatskanzlei
+1 Es beziehen als Grundbesoldung in Prozenten des Maximums der obersten Besoldungsklasse:
+1.
+die Mitglieder des Regierungsrates
+130 %
 
 9
 
 177.22
 
-Besoldungsverordnung - GRV
+Besoldungsverordnung (BesVO)
 
-Ansprüche des Kantons aus dem Dienstverhältnis können mit der
-Besoldung verrechnet werden.
-2
-
-Ablieferung an
-den Kanton
-
-§ 29
-Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge vom Bund oder von Dritten fallen in die Staatskasse. Der
-Regierungsrat regelt die Ausnahmen.
-
-5. Mitwirkung weiterer Stellen
-Anhören der
-kantonalen
-Gerichte
-
-Mitwirkung
-
-§ 30
-1
-Vor dem Erlass von Ausführungsbestimmungen, welche die Gerichte
-betreffen, hört der Regierungsrat das Obergericht beziehungsweise das
-Verwaltungsgericht an.
-2
-Die kantonalen Gerichte legen die Anstellungsbedingungen für ihr
-Personal im Rahmen dieser Verordnung im Einvernehmen mit dem
-zuständigen Departement fest. Vorbehalten bleibt die Zuständigkeit des
-Regierungsrates gemäss dieser Verordnung.
-§ 31
-1
-Das Personalamt sorgt nach den Weisungen des Regierungsrates für den
-Vollzug dieser Verordnung nach einheitlichen Grundsätzen.
-2
-Der Regierungsrat wählt eine Personalkommission. Er legt ihre Aufgaben und Befugnisse fest.
-1)3 Der Dachverband der Personalverbände ist das Bindeglied zwischen
-den Personalverbänden und dem Regierungsrat und als solcher ständiger
-Verhandlungspartner. Er wird in grundlegenden Personalfragen und vor
-Änderungen personalrechtlicher Bestimmungen frühzeitig informiert und
-zur Vernehmlassung eingeladen.
-1)4 Dem Dachverband nicht angeschlossene Personalverbände, die eine
-eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des
-betroffenen Personals vertreten, werden vor Änderungen der personalrechtlichen Bestimmungen, die ihre Mitglieder in wesentlichen Bereichen
-betreffen, zur Vernehmlassung eingeladen.
-
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni
-
-2004.
-
-10
-
-1/2012
-
-Besoldungsverordnung - GRV
-
-177.22
-
-II. Besondere Bestimmungen
-1. Magistratspersonen
-§ 32
-1
-Es beziehen als Grundbesoldung in Prozenten des Maximums der
-obersten Besoldungsklasse:
-– die Mitglieder des Regierungsrates
-130 %
-– die Staatsschreiberin oder der Staatsschreiber
+2.
+die Staatsschreiberin oder der Staatsschreiber
 110 %
-2
-Die Präsidentin oder der Präsident des Regierungsrates erhält eine
-Zulage von 5 % der Grundbesoldung.
-3
-Die Mitglieder des Regierungsrates dürfen Verwaltungsorganen wirtschaftlicher oder gemeinnütziger Unternehmungen und Organisationen
-nur angehören, wenn eine Vertretung im Interesse des Kantons liegt. Im
-Rechenschaftsbericht ist aufzuführen, welchen Verwaltungsorganen die
-Mitglieder des Regierungsrates angehören. Die Einkünfte aus solchen
-Mandaten, abgesehen von ordentlichen Sitzungsgeldern und Spesenvergütungen, fallen in die Staatskasse.
-§ 33 1)
-Es beziehen als Grundbesoldung in Prozenten des Maximums der
-obersten Besoldungsklasse:
+2 Die Präsidentin oder der Präsident des Regierungsrates erhält eine Zulage von 5 %
+der Grundbesoldung.
+3 Die Mitglieder des Regierungsrates dürfen Verwaltungsorganen wirtschaftlicher
+oder gemeinnütziger Unternehmungen und Organisationen nur angehören, wenn
+eine Vertretung im Interesse des Kantons liegt. Im Rechenschaftsbericht ist aufzuführen, welchen Verwaltungsorganen die Mitglieder des Regierungsrates angehören.
+Die Einkünfte aus solchen Mandaten, abgesehen von ordentlichen Sitzungsgeldern
+und Spesenvergütungen, fallen in die Staatskasse.
+§ 33 *
+Kantonale Gerichte
+1 Es beziehen als Grundbesoldung in Prozenten des Maximums der obersten Besoldungsklasse:
+1.
 die Präsidentin oder der Präsident des Obergerichtes
 115 %
-die Vizepräsidentin oder der Vizepräsident des
-Obergerichtes
+2.
+die Vizepräsidentin oder der Vizepräsident des Obergerichtes
 110 %
+3.
 die übrigen vollamtlichen Mitglieder des Obergerichtes
 105 %
+4.
 die nebenamtlichen Mitglieder des Obergerichtes
 15 % bis 25 %
+5.
 die Präsidentin oder der Präsident des Verwaltungsgerichtes
 115 %
-die Vizepräsidentin oder der Vizepräsident des
-Verwaltungsgerichtes
-110 %
+6.
+die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichtes 110 %
+7.
 die übrigen Mitglieder des Verwaltungsgerichtes
 35 % bis 60 %
 
-Regierung,
-Staatskanzlei
+2.2. Zentrale Justizinstanzen, Rekurskommissionen, Bezirksgerichte,
+Kindes- und Erwachsenenschutzbehörden und Kreisämter *
+§ 34 *
+Grundbesoldungen
+1 Die Funktionen der zentralen Justizinstanzen, soweit es sich nicht um Magistratsfunktionen handelt, der Rekurskommissionen, der Bezirksgerichte, der Kindes- und
+Erwachsenenschutzbehörden und der Kreisämter werden einer Richtposition oder einer Richtpositionskette zugeordnet.
+2 Der Regierungsrat regelt die Besoldungen der Amtsinhaberinnen und Amtsinhaber
+entsprechend ihrer Beanspruchung unter Berücksichtigung der Geschäftslast oder
+nach festen Stundenansätzen. Für die Bezirksgerichte, die Kindes- und Erwachse nenschutzbehörden und das Zwangsmassnahmengericht sowie die Friedensrichterund Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen
+das Verwaltungsgericht.
+§ 35
+Besoldungshöhe
+1 Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
+Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
 
-Kantonale
-Gerichte
+10
 
-1) Fassung gemäss GRV vom 21. März 2007, in Kraft gesetzt auf den 1. Januar
+Besoldungsverordnung (BesVO)
 
-2008.
+177.22
 
-1/2012
+Die Besoldungsanpassung findet erfahrungsbezogen statt. Das Ausmass wird unter
+Berücksichtigung der jährlichen Richtlinien des Regierungsrates für das übrige
+Staatspersonal festgelegt.
+3 Funktionen mit erfahrungsbezogener Besoldungsanpassung dürfen 145 % des
+massgebenden Klassenminimums nicht überschreiten.
+4 Die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten, Mitglieder und Ersatzmitglieder der Bezirksgerichte, des Zwangsmassnahmengerichtes
+und der Rekurskommissionen sowie die Präsidentinnen und Präsidenten der Kindesund Erwachsenenschutzbehörden werden auf der Basis von 145 % des Minimums
+der massgebenden Besoldungsklasse entschädigt. *
+2
+
+§ 36
+Weiteres Personal
+1 Der Regierungsrat regelt unter Berücksichtigung der Geschäftslast den Anspruch
+auf weiteres Personal.
+2 Das weitere Personal der Gerichte und der Rekurskommissionen wird von der
+leitenden Amtsperson angestellt.
+3 Das weitere Personal wird nach den für das übrige Staatspersonal geltenden Vor schriften angestellt und besoldet.
+4 Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte, der Kindesund Erwachsenenschutzbehörden und des Zwangsmassnahmengerichtes werden mit
+Zustimmung des zuständigen Departementes festgelegt. *
+
+2.3. Ständeräte
+§ 37
+Entschädigungen
+1 Die Mitglieder des Ständerates beziehen die gleichen Entschädigungen wie die
+Mitglieder des Nationalrates.
+
+3. Übergangs- und Schlussbestimmungen
+§ 38
+Verfahren
+1 Der Regierungsrat regelt die Überführung der bisherigen Besoldung in das Besoldungssystem dieser Verordnung.
+2 Er kann den Besitzstand gewähren.
 
 11
 
 177.22
 
-Besoldungsverordnung - GRV
+Besoldungsverordnung (BesVO)
 
-2. Zentrale Justizinstanzen, Rekurskommissionen,
-Bezirksgerichte und Kreisämter 1)
-Grundbesoldungen
+§ 39 *
+Aufhebung bisherigen Rechtes
+1 Die Verordnung des Grossen Rates über den Teuerungsausgleich für das Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom 4. Juni 1993 wird
+aufgehoben.
+§ 39a *
 
-Besoldungshöhe
+...1)
 
-Weiteres Personal
+§ 39b * Übergangsrecht
+1 Im Zusammenhang mit dem Wechsel vom Teuerungsausgleich zur generellen Besoldungsanpassung gemäss § 10a dieser Verordnung werden die Grundbesoldung
+per 1. Januar 2004 zur anteiligen Ausgleichung des Rückstandes beim Teuerungsausgleich um 0.5 % und die Beträge der Lohnklassen um 1 % erhöht.
+2 Die als Inspektorinnen und Inspektoren angestellten Personen werden per 1. Januar
+2004 als Fachexpertinnen und Fachexperten des Funktionsbereiches Erziehung eingereiht. Die bisherige Grundbesoldung wird als Besitzstand per 1. Januar 2004
+gewährleistet. Die künftige Anpassung der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
+3 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
+dem 1. Juli 2005 antreten, richtet sich der Anspruch während der ganzen Dauer des
+Urlaubes nach bisherigem Recht.
+§ 40
+Inkrafttreten
+1 Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft2).
 
-§ 34 1)
-1
-Die Funktionen der zentralen Justizinstanzen, soweit es sich nicht um
-Magistratsfunktionen handelt, der Rekurskommissionen, der Bezirksgerichte und der Kreisämter werden einer Richtposition oder einer Richtpositionskette zugeordnet.
-2
-Der Regierungsrat regelt die Besoldungen der Amtsinhaberinnen und
-Amtsinhaber entsprechend ihrer Beanspruchung unter Berücksichtigung
-der Geschäftslast oder nach festen Stundenansätzen. Für die Bezirksgerichte und das Zwangsmassnahmengericht sowie die Friedensrichterund Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen das Verwaltungsgericht.
-§ 35
-1
-Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von
-Ausbildung, Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
-2
-Die Besoldungsanpassung findet erfahrungsbezogen statt. Das Ausmass
-wird unter Berücksichtigung der jährlichen Richtlinien des Regierungsrates für das übrige Staatspersonal festgelegt.
-3
-Funktionen mit erfahrungsbezogener Besoldungsanpassung dürfen
-145 % des massgebenden Klassenminimums nicht überschreiten.
-1)4 Die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten, Mitglieder und Ersatzmitglieder der Gerichte und der Rekurskommissionen werden auf der Basis von 145 % des Minimums der massgebenden Besoldungsklasse entschädigt.
-§ 36
-1
-Der Regierungsrat regelt unter Berücksichtigung der Geschäftslast den
-Anspruch auf weiteres Personal.
-2
-Das weitere Personal der Gerichte und der Rekurskommissionen wird
-von der leitenden Amtsperson angestellt.
-3
-Das weitere Personal wird nach den für das übrige Staatspersonal
-geltenden Vorschriften angestellt und besoldet.
-
-1) Fassung gemäss GRV vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar
-
-2011.
+1)
+2)
 
 12
 
-1/2012
-
-Besoldungsverordnung - GRV
+Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
+In Kraft gesetzt auf den 1. Januar 2000.
 
 177.22
 
-1)4 Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte
-und des Zwangsmassnahmengerichtes werden mit Zustimmung des
-zuständigen Departementes festgelegt.
+Besoldungsverordnung (BesVO)
 
-3. Ständeräte
-§ 37
-Die Mitglieder des Ständerates beziehen die gleichen Entschädigungen
-wie die Mitglieder des Nationalrates.
+Änderungstabelle - Nach Paragraph
+Element
+§1
+§ 2 Abs. 1, 2.
+§ 2 Abs. 1, 5.
+§ 3 Abs. 2
+§ 4 Abs. 2
+§ 6 Abs. 1, 1.
+§ 10a
+§ 11 Abs. 4
+§ 12
+§ 19
+§ 20 Abs. 1
+§ 20 Abs. 3
+§ 21
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 3
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 33
+§ 33
+Titel 2.2.
+Titel 2.2.
+§ 34
+§ 34
+§ 35 Abs. 4
+§ 35 Abs. 4
+§ 36 Abs. 4
+§ 36 Abs. 4
+§ 36 Abs. 4
+§ 39
+§ 39a
+§ 39b
+§ 39b
 
-Entschädigungen
+Beschluss
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+18.11.1998
+13.09.2006
+13.09.2006
+13.09.2006
+22.10.2003
+22.06.2005
+25.04.2007
+25.04.2007
+22.10.2003
+22.10.2003
+28.03.2001
+21.03.2007
+17.06.2009
+29.02.2012
+17.06.2009
+29.02.2012
+17.06.2009
+29.02.2012
+28.03.2001
+17.06.2009
+29.02.2012
+22.10.2003
+22.10.2003
+22.10.2003
+22.06.2005
 
-III. Übergangs- und Schlussbestimmungen
-§ 38
-1
-Der Regierungsrat regelt die Überführung der bisherigen Besoldung in
-das Besoldungssystem dieser Verordnung.
-2
-Er kann den Besitzstand gewähren.
-§ 39 2)
-Die Verordnung des Grossen Rates über den Teuerungsausgleich für das
-Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom
-4. Juni 1993 wird aufgehoben.
+Inkrafttreten
+01.06.2004
+01.06.2004
+01.06.2004
+01.06.2004
+01.06.2004
+01.01.2004
+01.01.2004
+01.06.2004
+01.01.1999
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2004
+01.07.2005
+01.01.2007
+01.01.2007
+01.06.2004
+01.06.2004
+01.05.2001
+01.01.2008
+01.01.2011
+30.06.2012
+01.01.2011
+30.06.2012
+01.01.2011
+30.06.2012
+01.05.2001
+01.01.2011
+30.06.2012
+01.01.2004
+01.01.2004
+01.01.2004
+01.07.2005
 
-Verfahren
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
-Aufhebung
-bisherigen
-Rechtes
-
-§ 39a 3)
-§ 39b 2)
-1
-Im Zusammenhang mit dem Wechsel vom Teuerungsausgleich zur
-generellen Besoldungsanpassung gemäss § 10a dieser Verordnung werden
-die Grundbesoldung per 1. Januar 2004 zur anteiligen Ausgleichung des
-Rückstandes beim Teuerungsausgleich um 0.5 % und die Beträge der
-Lohnklassen um 1 % erhöht.
-
-Übergangsrecht
-
-1) Fassung gemäss GRV vom 19. Juni 2009, in Kraft gesetzt auf den 1. Januar
-
-2011.
-
-2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
-
-2004.
-
-3) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
-
-2004; Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
-
-1/2012
+Amtsblatt
+43/2003
+43/2003
+43/2003
+43/2003
+43/2003
+43/2003
+43/2003
+43/2003
+47/1998
+38/2006
+38/2006
+38/2006
+43/2003
+25/2005
+18/2007
+18/2007
+43/2003
+43/2003
+14/2001
+13/2007
+26/2009
+10/2012
+26/2009
+10/2012
+26/2009
+10/2012
+14/2001
+26/2009
+10/2012
+43/2003
+43/2003
+43/2003
+25/2005
 
 13
 
 177.22
 
-Besoldungsverordnung - GRV
-
-2
-Die als Inspektorinnen und Inspektoren angestellten Personen werden
-per 1. Januar 2004 als Fachexpertinnen und Fachexperten des Funktionsbereiches Erziehung eingereiht. Die bisherige Grundbesoldung wird
-als Besitzstand per 1. Januar 2004 gewährleistet. Die künftige Anpassung
-der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
-1)3 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und
-Niederkunft vor dem 1. Juli 2005 antreten, richtet sich der Anspruch
-während der ganzen Dauer des Urlaubes nach bisherigem Recht.
-
-Inkrafttreten
-
-§ 40
-Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
-
-1) Fassung gemäss GRV vom 22. Juni 2005.
-
-14
-
-1/2012
-
-177.22
-
-Besoldungsverordnung - GRV
-
-Anhang 1
-
-1)
-
+Anhang 11):
 Einreihungsplan gemäss § 7 Absatz 1
 Administration
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
@@ -805,6 +729,15 @@ Technisches Hilfspersonal
 
 Handwerk und Hauswirtschaft
 Hauswirtschaftliche Betriebsleiter und Betriebsleiterinnen
+1)
+
+15–19
+
+Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni 2004.
+
+1
+
+177.22
 Meister und Meisterinnen
 Vorarbeiter und Vorarbeiterinnen
 Spezialhandwerker und Spezialhandwerkerinnen
@@ -814,7 +747,6 @@ angelernte Handwerker und Handwerkerinnen
 Betriebspersonal
 Hauspersonal
 
-15–19
 15–18
 13–16
 12–16
@@ -823,18 +755,6 @@ Hauspersonal
 5– 9
 1– 8
 1– 8
-
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni
-
-2004.
-
-1/2012
-
-15
-
-177.22
-
-Besoldungsverordnung - GRV
 
 Land- und Forstwirtschaft
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
@@ -878,6 +798,8 @@ Gruppenleiter und Gruppenleiterinnen
 Unterrichtsassistenten und Unterrichtsassistentinnen
 Hilfspersonal
 
+2
+
 22–27
 19–25
 15–19
@@ -886,6 +808,7 @@ Hilfspersonal
 13–16
 1– 8
 
+177.22
 Erziehung (ohne Lehrkräfte; vgl. § 3 LBV)
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
 Abteilungsleiter und Abteilungsleiterinnen
@@ -897,8 +820,6 @@ Ressortleiter und Ressortleiterinnen
 Sozialpädagogen und Sozialpädagoginnen
 Erziehungspersonal
 
-16
-
 22–27
 19–25
 19–23
@@ -909,16 +830,7 @@ Erziehungspersonal
 15–19
 12–15
 
-1/2012
-
-177.22
-
-Besoldungsverordnung - GRV
-
-Justiz und Polizei
-
-1)
-
+Justiz und Polizei1)
 Generalstaatsanwalt oder Generalstaatsanwältin
 Polizei-Kommandant (Oberst)
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
@@ -935,22 +847,11 @@ Stv. Polizeikommandant (Polizei-Oberstleutnant)
 Abteilungsleiter und Abteilungsleiterinnen
 Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
 Präsidenten und Präsidentinnen der Rekurskommissionen
+Präsidenten oder Präsidentinnen der Kindes- und Erwachsenenschutzbehörden
 Präsident oder Präsidentin der Enteignungskommission
 Jugendanwälte und Jugendanwältinnen
 Staatsanwälte und Staatsanwältinnen
-Polizei-Major
-Polizei-Hauptmann
-Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
-Mitglieder und Ersatzmitglieder der Rekurskommissionen
-Polizei-Oberleutnant
-Polizei-Leutnant
-Polizei-Adjutant
-Polizei-Feldweibel
-Polizei-Wachtmeister m.b.A.
-Polizei-Wachtmeister
-Polizei-Korporal
-Polizei-Gefreiter
-Polizei-Beamter oder Polizei-Beamtin
+1)
 
 26-27
 26-27
@@ -969,12 +870,38 @@ Polizei-Beamter oder Polizei-Beamtin
 19-25
 24(*)
 24(*)
-23-24
+24(*)
 20-24
+20-24
+
+Fassung gemäss GRV vom 29. Februar 2012, in Kraft gesetzt auf den 30. Juni 2012.
+
+3
+
+177.22
+Polizei-Major
+Polizei-Hauptmann
+Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirks¬gerichte
+Mitglieder und Ersatzmitglieder der Rekurskommissionen
+Mitglieder der Kindes- und Erwachsenenschutzbehörden
+Polizei-Oberleutnant
+Polizei-Leutnant
+Polizei-Adjutant
+Polizei-Feldweibel
+Polizei-Wachtmeister m.b.A.
+Polizei-Wachtmeister
+Polizei-Korporal
+Polizei-Gefreiter
+Polizei-Beamter oder Polizei-Beamtin
+(*)Feste Besoldung (145 % des Minimums)
+
+4
+
 22-23
 22-23
 22(*)
 22(*)
+22
 20-21
 20-21
 19
@@ -985,30 +912,9 @@ Polizei-Beamter oder Polizei-Beamtin
 14
 13
 
-(*)
-
-Feste Besoldung (145 % des Minimums)
-
-1) Fassung gemäss GRV vom 9. November 2011, in Kraft gesetzt auf den 1. Januar
-
-2012.
-
-1/2012
-
-17
-
 177.22
-
-Besoldungsverordnung - GRV
-
-Anhang 2
-Lohntabelle
+Anhang 2: Lohntabelle
 Lohnklasse
-
-Jahresgrundbesoldung inklusive 13. Monatslohn
-Minimum 1)
-Maximum 1)
-
 27
 26
 25
@@ -1037,66 +943,65 @@ Maximum 1)
 02
 01
 
+Jahresgrundbesoldung inklusive 13.Monatslohn1)
+Minimum
+Maximum
 128 297
-122 902
-115 739
-106 951
-097 201
-090 844
-084 981
-079 573
-074 594
-070 018
-065 806
-061 958
-058 552
-055 432
-052 559
-049 946
-047 593
-045 396
-043 420
-041 717
-040 131
-038 701
-037 440
-036 322
-035 334
-034 476
-033 774
-
 189 878
+122 902
 181 896
+115 739
 171 288
+106 951
 158 288
+97 201
 143 858
+90 844
 134 446
+84 981
 125 775
+79 573
 117 767
+74 594
 110 396
+70 018
 103 623
-097 396
-091 702
-086 658
-082 043
-077 792
-073 918
-070 434
-067 184
-064 259
-061 737
-059 397
-057 278
-055 406
-053 755
-052 299
-051 025
-049 985
+65 806
+97 396
+61 958
+91 702
+58 552
+86 658
+55 432
+82 043
+52 559
+77 792
+49 946
+73 918
+47 593
+70 434
+45 396
+67 184
+43 420
+64 259
+41 717
+61 737
+40 131
+59 397
+38 701
+57 278
+37 440
+55 406
+36 322
+53 755
+35 334
+52 299
+34 476
+51 025
+33 774
+49 985
 
 1) Diese Beträge basieren auf dem Indexstand von 101,8 Punkten (Basis 1993) und
-
 sind, teilbar durch 13, auf ganze Franken gerundet.
 
-18
-
-1/2012
+1
