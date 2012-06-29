@@ -3,237 +3,164 @@ jurisdiction: "AG"
 number: "661.131"
 title: "Verordnung über die Gebühren im Personenstandswesen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/575/de"
+version: "2012-06-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.131/versions/1449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/126"
-format: "pdf"
+format: "lexwork"
 ---
 
 661.131
 
-Verordnung
-über die Gebühren im Personenstandswesen
-Vom 6. Dezember 1995 (Stand 1. Januar 2006)
+Verordnung<br>über die Gebühren im Personenstandswesen
+
+Vom 06.12.1995 (Stand 30.06.2012)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 2 Abs. 1 und 2 des Dekretes über die durch den Staat zu beziehenden
-Gebühren vom 23. November 1977 1),
+
+gestützt auf § 2 Abs. 1 und 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^1],
+
 beschliesst:
-§ 1
-Behandlung von Gesuchen
-Die Gebühr für die Behandlung folgender Gesuche beträgt nach Bedeutung und
-Aufwand:
-a)
-Adoptionen
-Fr. 200.– bis Fr. 1'000.–
-b)
-Absehen von der Zustimmung eines Elternteils zur
-Adoption
-Fr. 200.– bis Fr. 1'000.–
-c)
-Namensänderungen aus wichtigen Gründen
-Fr. 100.– bis Fr. 1'000.–
-d) 2) ...
-e) 3) ...
-f) 4) ...
-g) 5) ...
-h) 6) Provisorische Pflegekinderbewilligungen
-Fr. 200.– bis Fr. 4'000.–
-1
 
-1)
-2)
+###### § 1 Behandlung von Gesuchen
 
-3)
+<sup>1</sup> Die Gebühr für die Behandlung folgender Gesuche beträgt nach Bedeutung und Aufwand:
 
-4)
+- a) \* Adoptionen
+- b) Absehen von der Zustimmung eines Elternteils zur Adoption
+- c) \* Namensänderungen
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* Eignungsbescheinigungen
+- i) \* Bewilligungen zur Aufnahme eines bestimmten Kindes
+- j) \* Massnahmen der Pflegekinderaufsicht
+- k) \* Widerruf von Eignungsbescheinigungen oder Bewilligungen zur Aufnahme eines bestimmten Kindes
+- l) \* Bewilligungen und Entscheide im Anwendungsbereich des Art. 2 HAÜ[^2] und des Art. 7 BG-HAÜ[^3]
+- m) \* Adoptionsbescheinigungen (Art. 12 BG-HAÜ)
+- n) \* Änderung, Ergänzung oder Erneuerung von Eignungsbescheinigungen oder Bewilligungen zur Aufnahme eines bestimmten Kindes
+- o) \* Suche nach leiblichen Angehörigen
+- p) \* Nachadoptionsberichte
 
-5)
+###### § 2 \* …
 
-6)
+###### § 3 \* …
 
-SAR 661.110
-Aufgehoben durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
+###### § 4 \* …
 
-AGS 1996 S. 33
+###### § 5 \* …
 
-1
+###### § 6 \* …
 
-661.131
-i) 1)
-j) 2)
-k) 3)
-l) 4)
+###### § 7 Gebührenzuschlag
 
-Definitive Pflegekinderbewilligungen
-Fr. 200.– bis Fr. 4'000.–
-Massnahmen der Pflegekinderaufsicht
-Fr. 200.– bis Fr. 4'000.–
-Widerruf von Pflegekinderbewilligungen
-Fr. 200.– bis Fr. 4'000.–
-Bewilligungen und Entscheide im Anwendungsbereich
-des Art. 2 HAÜ 5) und des Art. 7 BG-HAÜ 6)
-Fr. 200.– bis Fr. 4'000.–
-Fr. 50.– bis Fr. 200.–
-m) 7) Adoptionsbescheinigungen (Art. 12 BG-HAÜ)
-n) 8) Änderung, Ergänzung oder Verlängerung von
-Pflegekinderbewilligungen
-Fr. 50.– bis Fr. 200.–
-o) 9) Suche nach leiblichen Angehörigen
-Fr. 200.– bis Fr. 2'000.–
+<sup>1</sup> Für Amtshandlungen, die auf Ersuchen hin dringlich verrichtet werden oder ausserordentlich aufwendig sind, können Zuschläge bis zu 50 % der ordentlichen Gebühr erhoben werden. \*
 
-1)
+###### § 8 \* Gebührenermässigung oder -erlass
 
-2)
+<sup>1</sup> Wird ein Gesuch zurückgezogen oder gegenstandslos, so kann das Departement Volkswirtschaft und Inneres die Gebühr, wenn die Umstände es rechtfertigen, ermässigen oder erlassen.
 
-3)
+###### § 9 \* Auslagen
 
-4)
+<sup>1</sup> Auslagen für Abklärungen, Gutachten, Übersetzungen, Porti usw. werden separat nach effektivem Aufwand in Rechnung gestellt.
 
-5)
+###### § 10 Solidarhaftung
 
-6)
+<sup>1</sup> Sind für eine Amtshandlung mehrere Personen kostenpflichtig, so haften sie solidarisch.
 
-7)
+###### § 11 Vorschuss
 
-8)
+<sup>1</sup> Für die erwarteten Gebühren und Auslagen kann ein Vorschuss verlangt werden.
 
-9)
+###### § 12 Inkrafttreten, Aufhebung bisherigen Rechts
 
-2
+<sup>1</sup> Diese Verordnung ist nach der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement in der Gesetzessammlung zu publizieren. Sie tritt am 1. April 1996 in Kraft.
 
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Übereinkommen über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der
-internationalen Adoption (Haager Adoptionsübereinkommen, HAÜ) vom 29. Mai 1993
-(SR 0.211.221.311)
-Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz
-des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001 (SR 211.221.31)
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-Eingefügt durch § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-
-661.131
-§ 2 1)
-
-...
-
-§ 3 2)
-
-...
-
-§ 4 3)
-
-...
-
-§ 5 4)
-
-...
-
-§ 6 5)
-
-...
-
-§ 7
-Gebührenzuschlag
-1
-Für Amtshandlungen, die auf Ersuchen hin dringlich verrichtet werden, können
-Zuschläge bis zu 50 % der ordentlichen Gebühr erhoben werden.
-§ 8 6) Gebührenermässigung oder -erlass
-Wird ein Gesuch zurückgezogen oder gegenstandslos, so kann das Departement
-Volkswirtschaft und Inneres die Gebühr, wenn die Umstände es rechtfertigen,
-ermässigen oder erlassen.
-
-1
-
-§ 9 7) Auslagen
-1
-Auslagen für Abklärungen, Gutachten, Übersetzungen, Porti usw. werden separat
-nach effektivem Aufwand in Rechnung gestellt.
-§ 10
-Solidarhaftung
-Sind für eine Amtshandlung mehrere Personen kostenpflichtig, so haften sie
-solidarisch.
-
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Aufgehoben durch Verordnung vom 15. September 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 240).
-Fassung gemäss Ziffer 25 der Verordnung 2 über die Umsetzung der Regierungsreform
-vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 762).
-Fassung gemäss § 3 Abs. 3 der Verordnung über die Adoption (Adoptionsverordnung,
-AdV) vom 3. September 2003, in Kraft seit 1. November 2003 (AGS 2003 S. 240).
-
-3
-
-661.131
-§ 11
-Vorschuss
-1
-Für die erwarteten Gebühren und Auslagen kann ein Vorschuss verlangt werden.
-§ 12
-Inkrafttreten, Aufhebung bisherigen Rechts
-Diese Verordnung ist nach der Genehmigung durch das Eidgenössische Justiz- und
-Polizeidepartement in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
-1996 in Kraft.
-2
-Die Verordnung über die Gebühren im Personenstandswesen vom 17. Oktober
-1983 1) ist aufgehoben.
-1
+<sup>2</sup> Die Verordnung über die Gebühren im Personenstandswesen vom 17. Oktober 1983[^4] ist aufgehoben.
 
 Aarau, den 6. Dezember 1995
 
 Regierungsrat Aargau
+
 Landammann
-WERTLI
+
+Wertli
+
 Staatsschreiber
-GUT
 
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 30. Januar
-1996.
+Gut
 
-1)
+*Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 30. Januar 1996.*
 
-4
+1996 S. 33
 
-AGS Bd. 11 S. 75; Bd. 12 S. 509, 739
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 06.12.1995 | 01.04.1996 | Erlass | Erstfassung | 1996 S. 33 |
+| 15.09.1999 | 01.01.2000 | § 1 Abs. 1, lit. e) | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 1 Abs. 1, lit. f) | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 1 Abs. 1, lit. g) | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 2 | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 3 | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 4 | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 5 | aufgehoben | 1999 S. 240 |
+| 15.09.1999 | 01.01.2000 | § 6 | aufgehoben | 1999 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. d) | aufgehoben | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. h) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. i) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. j) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. k) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. l) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. m) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. n) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 1 Abs. 1, lit. o) | eingefügt | 2003 S. 240 |
+| 03.09.2003 | 01.11.2003 | § 9 | totalrevidiert | 2003 S. 240 |
+| 23.11.2005 | 01.01.2006 | § 8 | totalrevidiert | 2005 S. 762 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. a) | geändert | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. c) | geändert | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. h) | geändert | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. i) | geändert | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. k) | geändert | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. n) | geändert | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 1 Abs. 1, lit. p) | eingefügt | 2012/3-17 |
+| 09.05.2012 | 30.06.2012 | § 7 Abs. 1 | geändert | 2012/3-17 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.1995 | 01.04.1996 | Erstfassung | 1996 S. 33 |
+| § 1 Abs. 1, lit. a) | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 1 Abs. 1, lit. c) | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 1 Abs. 1, lit. d) | 03.09.2003 | 01.11.2003 | aufgehoben | 2003 S. 240 |
+| § 1 Abs. 1, lit. e) | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 1 Abs. 1, lit. f) | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 1 Abs. 1, lit. g) | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 1 Abs. 1, lit. h) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. h) | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 1 Abs. 1, lit. i) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. i) | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 1 Abs. 1, lit. j) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. k) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. k) | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 1 Abs. 1, lit. l) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. m) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. n) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. n) | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 1 Abs. 1, lit. o) | 03.09.2003 | 01.11.2003 | eingefügt | 2003 S. 240 |
+| § 1 Abs. 1, lit. p) | 09.05.2012 | 30.06.2012 | eingefügt | 2012/3-17 |
+| § 2 | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 3 | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 4 | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 5 | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 6 | 15.09.1999 | 01.01.2000 | aufgehoben | 1999 S. 240 |
+| § 7 Abs. 1 | 09.05.2012 | 30.06.2012 | geändert | 2012/3-17 |
+| § 8 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 762 |
+| § 9 | 03.09.2003 | 01.11.2003 | totalrevidiert | 2003 S. 240 |
+
+[^1]: SAR 661.110
+[^2]: Übereinkommen über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption (Haager Adoptionsübereinkommen, HAÜ) vom 29. Mai 1993 (SR 0.211.221.311)
+[^3]: Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001 (SR 211.221.31)
+[^4]: AGS Bd. 11 S. 75; Bd. 12 S. 509, 739
