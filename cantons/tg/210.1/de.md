@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/92959/de"
+version: "2012-06-30"
+source: "https://www.lexfind.ch/tolv/92961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Vormundschaftsbehörde
 
 Kraft gesetzt auf den 1. Januar 2000.
 
-1/2012
+2/2012
 
 1
 
@@ -105,7 +105,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 2
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -155,7 +155,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 Kraft gesetzt auf den 1. Oktober 2003.
 
-1/2012
+2/2012
 
 3
 
@@ -211,7 +211,7 @@ in Kraft gesetzt auf den 1. Januar 2011.
 
 4
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -263,7 +263,7 @@ in Kraft gesetzt auf den 1. Januar 2011.
 
 Kraft gesetzt auf den 1. Oktober 2003.
 
-1/2012
+2/2012
 
 5
 
@@ -317,7 +317,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 6
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -374,7 +374,7 @@ Sicherheit zuständig.
 6) SR 291
 5) Gemäss
 
-1/2012
+2/2012
 
 7
 
@@ -430,7 +430,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 8
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -484,7 +484,7 @@ Substituten
 
 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2012
+2/2012
 
 9
 
@@ -539,7 +539,7 @@ Kraft gesetzt auf den 1. Juni 2005.
 
 10
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -579,7 +579,7 @@ mitzuteilen. Ist der Beizug von Hilfspersonen oder Sachverständigen
 nötig, haben diese die Urkunde mitzuunterzeichnen und zu bestätigen,
 dass die Übermittlung des Inhaltes der Urkunde an den Behinderten sorgfältig und vollständig erfolgt ist.
 
-1/2012
+2/2012
 
 Vorverfahren
 
@@ -614,14 +614,13 @@ Versteht ein Beteiligter die deutsche Sprache nicht, muss übersetzt werden. Wir
 unterzeichnen und zu bestätigen, dass die Übersetzung des Inhaltes der
 Urkunde richtig erfolgt ist.
 § 29
+1
 Die Beurkundung erfolgt in der Regel ohne Unterbruch bei gleichzeitiger Anwesenheit der Beteiligten in den Amtsräumen der Urkundsperson.
 2
 Wird ausnahmsweise auf die gleichzeitige Anwesenheit verzichtet, ist
 das Hauptverfahren trotzdem mit allen Beteiligten durchzuführen. Die
 Beurkundung erfolgt erst nach der Unterzeichnung der Urkunde durch
 alle Beteiligten.
-1
-
 § 30
 Die Beurkundung eines Rechtsgeschäftes kann ausnahmsweise auch in
 derjenigen Form erfolgen, welche das Bundesrecht für die öffentliche
@@ -644,7 +643,7 @@ Durch die amtliche Beglaubigung wird mit einem entsprechenden Vermerk die Echthe
 Übereinstimmung einer Kopie, eines Auszuges oder einer Abschrift mit
 dem Original bescheinigt.
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -697,7 +696,7 @@ gemäss G über das Elektrizitätswerk des Kantons Thurgau vom
 3) SR 210
 2) Fassung
 
-1/2012
+2/2012
 
 13
 
@@ -721,6 +720,7 @@ beim Inkrafttreten dieses Gesetzes bereits bestehenden Körperschaften,
 Anstalten und Stiftungen im Sinne von § 37 werden als juristische
 Personen des kantonalen Rechtes anerkannt.
 § 39
+1
 Die Statuten müssen Bestimmungen enthalten über:
 1. Name und Sitz;
 2. Zweck und örtlichen Umfang;
@@ -732,8 +732,6 @@ Die Statuten müssen Bestimmungen enthalten über:
 8. Ermittlung und Verwendung des Liquidationsergebnisses.
 2
 Statuten bedürfen der Genehmigung durch den Regierungsrat.
-1
-
 § 40
 1
 Die Auflösung einer juristischen Person gemäss § 37 bedarf der Genehmigung durch den Regierungsrat.
@@ -750,7 +748,7 @@ Absatz 3 ZGB 1). Die Bestimmungen des Obligationenrechtes 2) sind sinngemäss an
 
 14
 
-1/2012
+2/2012
 
 210.1
 
@@ -794,7 +792,7 @@ Abfindungsvertrag
 
 1) SR 210
 
-1/2012
+2/2012
 
 15
 
@@ -847,7 +845,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 16
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -902,7 +900,7 @@ Ablehnungsgründe
 
 in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2012
+2/2012
 
 17
 
@@ -919,6 +917,7 @@ Haftung
 EG ZGB
 
 § 54
+1
 Die Vormundschafts- und Schlussrechnung (Artikel 413 Absatz 2 und
 Artikel 451 ZGB 1)) müssen über den Vermögensstatus, Veränderungen
 des Vermögens in Bestand und Anlage sowie über Einnahmen und
@@ -927,8 +926,6 @@ Ausgaben Auskunft erteilen. Die Belege sind beizufügen.
 Reicht der Vormund eine unzureichende Rechnung ein oder ist er
 säumig, kann die Vormundschaftsbehörde die Rechnung auf seine Kosten
 durch einen Dritten erstellen lassen.
-1
-
 § 55
 Der Vormund hat mit der Vormundschaftsrechnung einen Bericht über die
 persönlichen Verhältnisse und das Verhalten des Mündels während der
@@ -960,7 +957,7 @@ zugelassene Arzt zuständig.
 
 18
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -1017,7 +1014,7 @@ durch G betreffend die Änderung des Gesundheitsgesetzes vom
 in Kraft gesetzt auf den 1. Januar 2011.
 4) SR 210
 
-1/2012
+2/2012
 
 19
 
@@ -1080,7 +1077,7 @@ in Kraft gesetzt auf den 1. Januar 2011.
 
 20
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -1123,7 +1120,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 27. Januar 1994.
 2) Aufgehoben
 
-1/2012
+2/2012
 
 21
 
@@ -1179,7 +1176,7 @@ gemäss G vom 15. Dezember 1993, vom Bund genehmigt am
 
 22
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -1243,7 +1240,7 @@ durch G vom 15. Dezember 1993, vom Bund genehmigt am
 2) SR 210
 3) SR 211.432.1
 
-1/2012
+2/2012
 
 23
 
@@ -1299,7 +1296,7 @@ ihrer Durchführung öffentlich bekanntgemacht werden.
 
 24
 
-1/2012
+2/2012
 
 EG ZGB
 
@@ -1357,7 +1354,7 @@ und Notariate
 Seiten 2510-2513; RRB vom 4. Mai 2004, ABl. 2004, Seiten 1094-1097.
 5) 161.1
 
-1/2012
+2/2012
 
 25
 
@@ -1365,18 +1362,28 @@ Seiten 2510-2513; RRB vom 4. Mai 2004, ABl. 2004, Seiten 1094-1097.
 
 Zivilstandsämter
 
+Wahl der Kindesund Erwachsenenschutzbehörden, Übergangsmodalitäten
+
 EG ZGB
 
 § 83b 1)
+1
 Die Bildung der neuen Zivilstandsämter hat innert 30 Tagen nach
 Inkrafttreten dieses Gesetzes zu erfolgen.
 2
 Die Zivilstandsämter nach bisherigem Recht haben dem Amt für
 Handelsregister und Zivilstandswesen innert der Frist gemäss Absatz 1
 sämtliche Register und Belege abzuliefern.
+§ 84 2)
 1
-
-§§ 84 – 85 2)
+Die Wahl der Kindes- und Erwachsenenschutzbehörden erfolgt ein halbes Jahr vor dem Inkrafttreten der Änderung des Schweizerischen Zivilgesetzbuches vom 19. Dezember 2008.
+2
+Die Vormundschaftsbehörden sind verpflichtet, den neu zuständigen
+Kindes- und Erwachsenenschutzbehörden sämtliche Akten und Belege zu
+übergeben.
+3
+Der Regierungsrat regelt die Übergangsmodalitäten.
+§ 85 3)
 
 Inkrafttreten
 
@@ -1388,11 +1395,16 @@ vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
 
 Kraft gesetzt auf den 1. Juni 2005.
 
-2) Aufhebung und Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
+2) Fassung gemäss RRV betreffend Regelung der Übergangsmodalitäten im Be-
+
+reich des Vormundschafts- sowie des Pflegekinderwesens von den bisherigen
+auf die neu zuständigen Behörden (Übergangsverordnung) vom 26. Juni 2012,
+in Kraft getreten am 30. Juni 2012.
+3) Aufhebung und Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
 
 26
 
-1/2012
+2/2012
 
 210.1
 
@@ -1445,7 +1457,7 @@ Hohentannen
 
 in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2012
+2/2012
 
 27
 
@@ -1506,7 +1518,7 @@ Bussnang
 Wigoltingen
 Amlikon-Bissegg
 
-1/2012
+2/2012
 
 210.1
 
@@ -1558,7 +1570,7 @@ Homburg
 Berlingen
 Mammern
 
-1/2012
+2/2012
 
 29
 
@@ -1589,4 +1601,4 @@ Weinfelden
 
 Weinfelden
 
-1/2012
+2/2012
