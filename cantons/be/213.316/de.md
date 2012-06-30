@@ -1,538 +1,1291 @@
 ---
 jurisdiction: "BE"
 number: "213.316"
-title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
+title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121641/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/121650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
 
 213.316
-22. November 1989
+1. Februar 2012
 
-Gesetz
-über die fürsorgerische Freiheitsentziehung und andere Massnahmen
-der persönlichen Fürsorge
-(FFEG) [Titel Fassung vom 7. 2. 2000]
+Gesetz über den Kindes- und Erwachsenenschutz (KESG)
 Der Grosse Rat des Kantons Bern,
-in Ausführung der Änderung vom 6. Oktober 1978 des Schweizerischen Zivilgesetzbuches (ZGB [SR 210])
-und gestützt auf Artikel 52 Absatz 2 Schlusstitel des ZGB,
-auf Antrag des Regierungsrates,
+in Ausführung von Artikel 387, 404, 429, 437, 440 bis 443, 450f, 454 des Schweizerischen
+Zivilgesetzbuchs (ZGB) [SR 210] und Artikel 52 Absatz 1 Schlusstitel des ZGB sowie Artikel 9 und 10 des
+Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen
+(Sterilisationsgesetz) [SR 211.111.1],
+auf Antrag der Kommission,
 beschliesst:
-I. Zweck und Geltungsbereich
+1. Gegenstand
 Art. 1
-Zweck
-Dieses Gesetz bezweckt in Ergänzung der Sozialhilfegesetzgebung [Fassung vom 11. 6. 2001] und in
-Ausführung des Vormundschaftsrechts des ZGB [SR 210] die Sicherstellung der nötigen persönlichen
-Fürsorge für Personen, die sich oder andere wegen Geisteskrankheit, Geistesschwäche, Trunksucht,
-anderen Suchterkrankungen oder schwerer Verwahrlosung gefährden.
-Art. 2
-Geltungsbereich
-1 Dieses Gesetz gilt für Mündige und, mit Ausnahme von Abschnitt II, für Entmündigte.
-2 Die Bestimmungen über die Zuständigkeit zur Anordnung und Aufhebung der fürsorgerischen
+1 Dieses Gesetz regelt den Vollzug des Kindes- und Erwachsenenschutzrechts des ZGB und des
 
-Freiheitsentziehung, das diesbezügliche Verfahren und den Rechtsschutz finden im Rahmen des
-Kindesschutzes auf Unmündige sinngemässe Anwendung, soweit nicht besondere Vorschriften bestehen.
-II. Massnahmen ohne Freiheitsentziehung
-Art. 3
-Grundsatz
-1 Die Vormundschaftsbehörde sorgt dafür, dass Personen, die sich oder andere wegen Geisteskrankheit,
-
-Geistesschwäche, Trunksucht, anderen Suchterkrankungen oder wegen schwerer Verwahrlosung
-gefährden, die erforderliche persönliche Fürsorge zuteil wird.
-2 Die Vormundschaftsbehörde benachrichtigt die zuständige Behörde, falls sie nicht selbst für die
-
-Anordnung der erforderlichen Massnahme zuständig ist.
-Art. 4
-Betreuung
-1. Voraussetzungen, Inhalt, Dauer
-1 Die Vormundschaftsbehörde ordnet eine Betreuung an, wenn eine gefährdete Person einer persönlichen
-
-Fürsorge bedarf, die ihr mit den Massnahmen des Vormundschaftsrechts nicht erbracht werden kann.
-2 Die Betreuung besteht in Aussprache, Beratung und Hilfe nach anerkannten Grundsätzen der
-
-Sozialarbeit.
-3 Um eine fürsorgerische Freiheitsentziehung zu vermeiden, kann die Vormundschaftsbehörde der
-
-betreuten Person, in der Regel in Zusammenarbeit mit einer Fachstelle, Weisungen für ihr Verhalten
-erteilen (z. B. Aufnahme einer ambulanten Behandlung). Das Betreuungsorgan achtet auf die Einhaltung
-der Weisungen. Das Nichteinhalten von Weisungen ist der Vormundschaftsbehörde zu melden.
-4 Die Massnahme fällt spätestens nach Ablauf zweier Jahre dahin, sofern sie nicht erneuert wird.
-5 Die Bestimmungen über die Betreuung finden keine Anwendung, wenn die Sozialhilfebehörde bereits
-
-mit der gefährdeten Person befasst ist. [Fassung vom 11. 6. 2001]
-
-Art. 5
-2. Betreuungsorgan
-1 Die Betreuung wird einer geeigneten Person, Amts- oder Fachstelle übertragen. Für die Betreuung von
-
-Alkohol- oder anderen Suchtmittelkranken sind in der Regel Fachleute beizuziehen. Der zu betreuenden
-Person steht ein Vorschlagsrecht zu.
-2 Das Betreuungsorgan untersteht in Bezug auf Tatsachen, die es bei der Erfüllung seiner Aufgaben
-
-wahrnimmt, dem Amtsgeheimnis.
-3 Es erstattet der Vormundschaftsbehörde wenigstens einmal jährlich Bericht. Es beantragt weitere
-
-Massnahmen, soweit solche erforderlich sind.
-4 Das Betreuungsorgan hat gegenüber dem Gemeinwesen, das die Betreuung angeordnet hat, Anspruch
-
-auf Ersatz seiner Auslagen und auf eine angemessene Entschädigung, die von der
-Vormundschaftsbehörde festgesetzt wird.
-Art. 6
-Verwarnung
-1 Bei Nichteinhalten der Weisungen kann die wegen Verwahrlosung, Trunksucht oder anderer
-
-Suchterkrankung betreute Person von der Vormundschaftsbehörde verwarnt werden.
-2 In der Verwarnung sind die Massnahmen zu nennen, die angeordnet werden könnten, falls sie nicht
-
-beachtet wird.
-3 Die Verwarnung wird mündlich erteilt. Über die mündliche Verwarnung wird ein Protokoll aufgenommen,
-
-das von der verwarnten Person mitzuunterzeichnen ist.
-Art. 7
-Zuständige Vormundschaftsbehörde
-1 Die Betreuung und die Verwarnung werden von der Vormundschaftsbehörde am Wohnsitz der
-
-betroffenen Person angeordnet.
-2 Durch Gemeindereglement kann ein anderes geeignetes Gemeindeorgan zuständig erklärt werden. Die
-
-diesbezüglichen Reglemente unterliegen der Genehmigung durch die zuständige Stelle der Justiz-,
-Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] .
-3 Die Vormundschaftsbehörden der Burgergemeinden und burgerlichen Korporationen sind an Stelle der
-
-Vormundschaftsbehörden der Einwohnergemeinden zuständig für die Anordnung der Massnahmen
-gegenüber Burgern und Burgerinnen mit Wohnsitz im Kanton Bern.
-III. Fürsorgerische Freiheitsentziehung
-1. Anordnung
-Art. 8
-Voraussetzungen
-1 Eine mündige oder entmündigte Person darf wegen Geisteskrankheit, Geistesschwäche, Trunksucht,
-
-anderen Suchterkrankungen oder schwerer Verwahrlosung in einer geeigneten Anstalt (Psychiatrische
-Klinik, Therapie- oder Pflegeheim) untergebracht oder zurückbehalten werden, wenn ihr die nötige
-persönliche Fürsorge nicht anders erwiesen werden kann.
-2 Dabei ist auch die Belastung zu berücksichtigen, welche die Person für ihre Umgebung bedeutet.
-3 Eine fürsorgerische Freiheitsentziehung darf nur angeordnet werden, wenn weniger einschneidende
-
-Massnahmen wirkungslos geblieben sind oder wenn solche sich als unzureichend erweisen würden.
-Art. 9
-Zuständige Behörden und Stellen
-1. Regierungsstatthalter/in
-1 Der Regierungsstatthalter oder die Regierungsstatthalterin am Wohnsitz ist zuständig für die Anordnung
-
-der fürsorgerischen Freiheitsentziehung gegenüber mündigen oder entmündigten Personen.
-2 Für die Anordnung der Massnahme gegenüber Angehörigen der Burgergemeinde der Stadt Bern mit
-
-Wohnsitz in der Gemeinde Bern ist die Oberwaisenkammer zuständig.
-
-3 Liegt Gefahr im Verzug, kann die Massnahme auch vom Regierungsstatthalter oder von der
-
-Regierungsstatthalterin am Aufenthaltsort der betroffenen Person angeordnet werden.
-Art. 10
-2. Vormundschaftsbehörde
-1 Die Vormundschaftsbehörde am Wohnsitz ist zuständig für die Anordnung der fürsorgerischen
-
-Freiheitsentziehung gegenüber Unmündigen.
-2 Lebt das Kind bei Pflegeeltern oder sonst ausserhalb der häuslichen Gemeinschaft der Eltern oder liegt
-
-Gefahr im Verzug, ist auch die Vormundschaftsbehörde am Ort zuständig, wo sich das Kind aufhält.
-3 Die Zuständigkeit des Ehescheidungsrichters gemäss Artikel 315a ZGB [SR 210] bleibt vorbehalten.
-
-Art. 11
-3. Vormund/Vormündin
-Liegt Gefahr im Verzug, kann bei Bevormundeten auch der Vormund oder die Vormündin die
-fürsorgerische Freiheitsentziehung als vorsorgliche Massnahme anordnen.
-Art. 12
-4. Arzt/Ärztin
-Liegt Gefahr im Verzug, kann die fürsorgerische Freiheitsentziehung bei psychisch kranken oder
-suchtkranken Personen auch von Ärzten oder Ärztinnen, die im Kanton Bern zur Berufsausübung
-zugelassen sind, als vorsorgliche Massnahme angeordnet werden.
-2. Entlassung
-Art. 13
-Grundsatz
-1 Die betroffene Person muss entlassen werden, sobald ihr Zustand es erlaubt.
-2 Die Anstaltsleitung beantragt der zuständigen Behörde die Entlassung, falls sie diese nicht selbst
-
-anordnen kann.
-Art. 14
-Zuständigkeit
-1. Grundsatz
-Hat eine vormundschaftliche Behörde die Unterbringung oder Zurückbehaltung angeordnet, so befindet
-sie auch über die Entlassung; in den andern Fällen entscheidet darüber die Anstaltsleitung.
-Art. 15
-2. Übertragung der Befugnis zur Entlassung
-1 Die Behörde kann in ihrem Entscheid über die Freiheitsentziehung die Befugnis zur Entlassung einer
-
-psychisch kranken Person der Anstaltsleitung übertragen, sofern die Anstalt unter ärztlicher Leitung steht.
-2 Die Behörde kann die Übertragung der Befugnis widerrufen.
-
-Art. 16
-Vorbereitung
-1 Die für die Anordnung der Massnahmen ohne Freiheitsentziehung zuständige Vormundschaftsbehörde
-
-trifft im Hinblick auf die Entlassung die nötigen Vorkehren zur Erleichterung der Wiedereingliederung der
-betroffenen Person am Wohn- und Arbeitsort.
-2 Die für die Entlassung zuständige Behörde oder Anstalt gibt der Vormundschaftsbehörde und, bei
-
-Bevormundeten, dem Vormund oder der Vormündin rechtzeitig Kenntnis von der bevorstehenden
-Entlassung. Die Anstalt benachrichtigt ausserdem das Regierungsstatthalteramt, das die Unterbringung
-oder Zurückbehaltung angeordnet hat.
-3 Die Anstalt berät und unterstützt die Behörde bei der Vorbereitung der Entlassung.
-
-Art. 17
-
-Nach vorsorglicher Freiheitsentziehung
-1 Eine durch vorsorgliche Massnahme in einer Anstalt untergebrachte oder zurückbehaltene Person ist,
-
-sobald der Gefahrenzustand beendet ist, spätestens aber nach sechs Wochen zu entlassen, sofern nicht
-die zuständige Behörde innerhalb dieser Frist im ordentlichen Verfahren die fürsorgerische
-Freiheitsentziehung angeordnet hat.
-2 Die Benachrichtigung der Behörden gemäss Artikel 16 Absatz 2 kann unterbleiben, wenn die
-
-vorsorgliche Massnahme von einem Arzt oder von einer Ärztin angeordnet wurde.
-Art. 18
-Überprüfung der Notwendigkeit der weiteren Zurückbehaltung
-1. von Amtes wegen
-1 Die für die Entlassung zuständige Behörde oder Anstaltsleitung prüft wenigstens einmal jährlich förmlich,
-
-bei Unmündigen mindestens alle 6 Monate, ob die Zurückbehaltung weiterhin notwendig ist.
-2 Die für die Anordnung einer fürsorgerischen Freiheitsentziehung geltenden Verfahrensvorschriften
-
-finden Anwendung.
-Art. 19
-2. Auf Gesuch hin
-1 Die betroffene oder eine ihr nahestehende Person kann jederzeit bei der zuständigen Behörde oder
-
-Anstaltsleitung ein Entlassungsgesuch einreichen.
-2 Ein Gesuch, das bei einer unzuständigen Stelle eingereicht wurde, ist unverzüglich an die zuständige
-
-Behörde oder Anstaltsleitung weiterzuleiten.
-3 Erachtet die Anstaltsleitung ein Entlassungsgesuch als unbegründet, so überweist sie es mit ihrer
-
-ablehnenden Stellungnahme der zuständigen Behörde, auch wenn die Befugnis zur Entlassung bei der
-Anstaltsleitung liegt.
-4 Über das Entlassungsgesuch ist ohne Verzug zu befinden. Die für die Anordnung einer fürsorgerischen
-
-Freiheitsentziehung geltenden Verfahrensvorschriften finden Anwendung.
-3. Nachbetreuung
-Art. 20
-1 Wenn es nötig ist, weist die für die Entlassung zuständige Behörde die aus der Anstalt entlasssene
-
-Person an, sich einer ambulanten Nachkontrolle oder Nachbehandlung zu unterziehen. [Fassung vom 7. 2.
-2000]
-2 Die Vormundschaftsbehörde [Fassung vom 7. 2. 2000] ordnet nötigenfalls eine Massnahme ohne
-
-Freiheitsentziehung oder eine andere vormundschaftliche Massnahme an oder beantragt deren
-Anordnung beim zuständigen Regierungsstatthalteramt.
-IV. Verfahren und Rechtsschutz
-1. Gemeinsame Verfahrensbestimmungen
-Art. 21
-Gesetz über die Verwaltungsrechtspflege
-1 Für das Verfahren vor den vormundschaftlichen Behörden und der Rekurskommission gilt das Gesetz
-
-über die Verwaltungsrechtspflege [BSG 155.21], soweit das Schweizerische Zivilgesetzbuch [SR 210] oder
-dieses Gesetz keine Regelung enthalten.
-2 Die zuständige Behörde hört ausser dem Betroffenen, soweit erforderlich und tunlich, auch die ihm
-
-nahestehenden Personen sowie die Behörden, Stellen und Betreuer an, die sich mit ihm befasst haben.
-Art. 22
-Verfahrenskosten
-1 Das Verfahren vor den vormundschaftlichen Behörden und vor der Rekurskommission ist kostenfrei.
-2 Das sozialhilfepflichtige Gemeinwesen trägt die Kosten für Begutachtungen und Auslagen. Artikel 50
-
-Absatz 3 findet Anwendung. [Fassung vom 11. 6. 2001]
-
-Art. 23
-Eröffnung und Mitteilung an Dritte
-1 Verfügungen und Entscheide sind auch nahestehenden Personen zu eröffnen, soweit diese der
-
-Behörde bekannt sind und keine schutzwürdigen Interessen der betroffenen Person entgegenstehen.
-2 Betreuungsorgane und Behörden sind über die angeordneten Massnahmen in Kenntnis zu setzen,
-
-soweit die Betreuung oder die Wahrung schutzwürdiger öffentlicher oder privater Interessen es erfordert.
-Art. 24
-Entbindung vom Amts- oder Berufsgeheimnis
-Personen, die einer amtlichen oder beruflichen Schweigepflicht unterstehen, sind berechtigt, der
-zuständigen Behörde Personen zu melden, deren Zustand oder Verhalten Anlass zur Anwendung dieses
-Gesetzes geben könnte.
-2. Verfahren bei fürsorgerischer Freiheitsentziehung
-Art. 25
-Vorführung
-1 Leistet die betroffene Person ohne genügende Entschuldigung einer Vorladung keine Folge, so kann sie
-
-durch die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] vorgeführt werden.
-2 Die Vorführung wird durch den Regierungsstatthalter oder die Regierungsstatthalterin angeordnet. Die
-
-Bestimmungen des Gesetzes über das Strafverfahren sind sinngemäss anwendbar.
-Art. 26
-Abklärung durch Sachverständige
-1. Grundsatz
-1 Bedarf es näherer Abklärungen, ob die Voraussetzungen zur Unterbringung oder Zurückbehaltung einer
-
-Person in einer Anstalt vorliegen oder um die geeignete Anstalt zu bestimmen, ist eine Sachverständige
-oder ein Sachverständiger beizuziehen. [Fassung vom 7. 2. 2000]
-2 Über die Unterbringung oder Zurückbehaltung psychisch Kranker in einer Anstalt darf nur gestützt auf
-
-ein fachärztliches Gutachten entschieden werden. Artikel 29 bleibt vorbehalten.
-3 Die Behörde veranlasst in diesen Fällen die ambulante Abklärung.
-
-Art. 27
-2. Einweisung zur stationären Abklärung
-1 Kann die Abklärung nicht ambulant erfolgen, so weist die Behörde eine psychisch kranke oder
-
-suchtkranke Person nach den Verfahrensvorschriften für die vorsorgliche Massnahme (Art. 29) in eine
-geeignete Anstalt ein.
-2 Die Person darf nur solange zurückbehalten werden, als dies für die Abklärung unbedingt erforderlich
-
-ist, längstens jedoch sechs Wochen.
-Art. 28
-Versetzung in eine andere Anstalt
-Die in einer Anstalt untergebrachte oder zurückbehaltene Person kann nur durch neuen Entscheid in eine
-andere Anstalt versetzt werden.
-Art. 29
-Vorsorgliche Massnahme
-1. Beizug des Sachverständigen, Eröffnung der Anordnung
-1 Wird die fürsorgerische Freiheitsentziehung als vorsorgliche Massnahme angeordnet, weil Gefahr im
-
-Verzug liegt, so kann auf die Einholung eines Gutachtens verzichtet werden. Bei psychisch Kranken ist
-jedoch ein schriftliches ärztliches Zeugnis erforderlich.
-2 Die Anordnung der vorsorglichen Massnahme kann mündlich eröffnet werden. Sie ist jedoch innerhalb
-
-von 24 Stunden unter Angabe der Gründe und des Rechtsmittels auch schriftlich zu eröffnen. Ist dies nicht
-möglich, so ist die schriftliche Eröffnung nachzuholen, sobald es der Zustand der betroffenen Person
-erlaubt.
-
-3 Im übrigen gilt das ordentliche Verfahren, soweit es die Dringlichkeit zulässt.
-
-Art. 30
-2. Antrag der Anstaltsleitung
-Die Anstaltsleitung stellt der zuständigen vormundschaftlichen Behörde umgehend begründeten Antrag,
-wenn sie den weiteren Verbleib einer vorsorglich eingewiesenen oder zurückbehaltenen Person in der
-Anstalt als erforderlich erachtet.
-Art. 31
-Benachrichtigung der Sozialhilfebehörde [Fassung vom 11. 6. 2001]
-Die zuständige Sozialhilfebehörde [Fassung vom 11. 6. 2001] ist zu benachrichtigen, falls zu befürchten ist,
-dass durch die Freiheitsentziehung Personen, für die die betroffene Person zu sorgen hat, in Not geraten.
-Art. 32
-Beizug der Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007]
-1 Die betroffene Person wird nötigenfalls mit Hilfe der Polizeiorgane des Kantons und der Gemeinden
-
-[Fassung vom 11. 3. 2007] in die Anstalt verbracht.
-2 Der Beizug der Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] wird vom
-
-Regierungsstatthalter oder von der Regierungsstatthalterin angeordnet.
-3. Rechtsschutz bei Massnahmen ohne Freiheitsentziehung
-Art. 33
-1 Gegen Verfügungen der Vormundschaftsbehörde kann die betroffene oder eine ihr nahestehende
-
-Person innert zehn Tagen beim Regierungsstatthalter oder bei der Regierungsstatthalterin Beschwerde
-führen.
-2 Beschwerden [Fassung vom 29. 10. 2008] gegen Verfügungen der Vormundschaftsbehörden der
-
-Burgergemeinde Bern werden von der Oberwaisenkammer beurteilt.
-3 Beschwerdeentscheide des Regierungsstatthalters oder der Regierungsstatthalterin oder der
-
-Oberwaisenkammer können von der betroffenen oder einer ihr nahestehenden Person innert zehn Tagen
-an das Obergericht [Fassung vom 27. 10. 2010] weitergezogen werden. Für das Verfahren gilt Artikel 23a
-des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches [BSG
-211.1] sinngemäss. [Fassung vom 14. 3. 1995]
-4. Rechtsschutz bei fürsorgerischer Freiheitsentziehung
-4.1 Rekurs
-Art. 34
-Die betroffene oder eine ihr nahestehende Person kann gegen die Anordnung einer fürsorgerischen
-Freiheitsentziehung oder gegen die Abweisung eines Entlassungsgesuches innert zehn Tagen seit der
-Mitteilung bei der Rekurskommission für fürsorgerische Freiheitsentziehungen schriftlich Rekurs erheben.
-4.2 Rekurskommission für fürsorgerische Freiheitsentziehungen
-Art. 35
-Einsetzung
-Für die gerichtliche Beurteilung der Rekurse wird als einzige kantonale Gerichtsinstanz eine
-Rekurskommission eingesetzt.
-Art. 36
-Zusammensetzung, Wahl [Fassung vom 14. 3. 1995]
-1 Die Rekurskommission besteht aus der Präsidentin oder dem Präsidenten, vier Vizepräsidentinnen oder
-
-Vizepräsidenten [Fassung vom 22. 11. 2007] und 12 bis 15 Fachrichterinnen oder Fachrichtern. [Fassung
-vom 18. 4. 2003]
-2 Die Mitglieder der Rekurskommission sind nebenamtlich tätig.
-
-Art. 37
-Präsidium
-Das Obergericht bezeichnet aus seinen Mitgliedern und Ersatzmitgliedern den Präsidenten oder die
-Präsidentin und die Vizepräsidenten oder Vizepräsidentinnen der Rekurskommission.
-Art. 38
-... [Aufgehoben am 11. 6. 2009]
-Art. 39
-Wählbarkeit als Fachrichter oder Fachrichterin
-1 Wählbar als Fachrichter oder Fachrichterin sind die im Kantonsgebiet wohnhaften, stimmberechtigten
-
-Schweizerbürger und Schweizerbürgerinnen, die über eine hinreichende Ausbildung und über eine
-genügende Erfahrung in der Behandlung oder Betreuung Geisteskranker, Geistesschwacher,
-Suchtkranker, Verwahrloster oder verhaltensschwieriger Kinder und Jugendlicher verfügen.
-2 Die Mitglieder der Rekurskommission sollen sowohl die deutsche wie auch die französische Sprache
-
-kennen. Im Präsidium der Rekurskommission sind beide Sprachen als Muttersprache vertreten.
-Art. 40 bis Art. 42
-... [Aufgehoben am 11. 6. 2009]
-4.3 Verfahren vor der Rekurskommission
-Art. 43
-Dringliche Behandlung, Erledigung durch den Vorsitzenden oder die Vorsitzende
-1 Die Rekurse sind dringlich zu behandeln.
-2 Der oder die Vorsitzende erledigt als Einzelrichter oder als Einzelrichterin Rekurse, die zurückgezogen
-
-oder gegenstandslos werden oder auf die offensichtlich nicht eingetreten werden kann.
-Art. 44
-Mündliche Einvernahme
-1 Die Rekurskommission muss die betroffene Person mündlich einvernehmen.
-2 Aus Rücksicht auf den Zustand der betroffenen Person kann die Einvernahme ausserhalb des
-
-Gerichtssitzes stattfinden. Sie kann in diesem Fall durch den Vorsitzenden oder die Vorsitzende oder
-durch ein von ihm oder ihr bezeichnetes anderes Mitglied durchgeführt werden.
-Art. 45
-Verhandlung, Beratung und Abstimmung
-1 Die Verhandlungen vor der Rekurskommission sind nicht öffentlich.
-2 Der oder die Vorsitzende kann Personen, die schutzwürdige Interessen geltend machen können, den
-
-Zutritt gewähren.
-3 Die Beratung und die Abstimmung geschehen geheim.
-
-Art. 46
-Vertretung
-Der oder die Betroffene kann sich durch einen Anwalt oder eine Anwältin oder durch eine nahestehende
-Person vertreten lassen. Artikel 47 bleibt vorbehalten.
-Art. 47
-Beiordnung eines Rechtsbeistandes
-1 Die Rekurskommission oder deren Vorsitzender oder Vorsitzende ordnet der betroffenen Person von
-
-Amtes wegen oder auf Gesuch hin einen Anwalt oder eine Anwältin bei, wenn die Person unmündig oder
-nicht in der Lage ist, ihre Rechte zu wahren.
-2 Ein Rechtsbeistand wird nicht beigeordnet, wenn feststeht, dass die betroffene Person durch ihren
-
-gesetzlichen Vertreter oder ihre gesetzliche Vertreterin oder durch die von ihr zur Vertretung bestellte
-nahestehende Person genügend verbeiständet ist. Das gleiche gilt, wenn das Rechtsbegehren zum
-vornherein aussichtslos erscheint oder die verlangten Prozesshandlungen offensichtlich prozessual
-unzulässig sind.
-Art. 48
-Entschädigung des beigeordneten Rechtsbeistandes
-1 Die Entschädigung des beigeordneten Rechtsbeistandes wird durch die Bestimmungen des Kantonalen
-
-Anwaltsgesetzes vom 28. März 2006 (KAG) [BSG 168.11] über die amtlich bestellten Anwältinnen und
-Anwälte geregelt. [Fassung vom 28. 3. 2006]
-2 Die betroffene Person hat dem Staat im Falle ihres Unterliegens die dem Rechtsbeistand
-
-zugesprochene Entschädigung zurückzuerstatten, wenn ihr die Bestellung eines Rechtsbeistandes nach
-ihrem Einkommen und ihrem Vermögen zumutbar war sowie wenn sie innerhalb von zehn Jahren, von der
-Rechtskraft des Entscheides an gerechnet, zu hinreichendem Einkommen oder Vermögen gelangt. Die
-Bestimmungen über die amtliche Verteidigung des Gesetzes über das Strafverfahren sind im übrigen
-sinngemäss anwendbar.
-Art. 49
-Parteikosten
-Der Staat ersetzt einer Partei die Parteikosten, wenn sie obsiegt hat oder wenn besondere Umstände es
-rechtfertigen.
-V. Kosten des Vollzugs der Massnahmen
-Art. 50
-1 Die betroffene Person trägt die Kosten des Vollzugs der Massnahmen.
-2 Vermag sie für die Kosten nicht aufzukommen, so werden diese vom sozialhilfepflichtigen
-
-Gemeinwesen übernommen. [Fassung vom 11. 6. 2001]
-3 Die vom Gemeinwesen in Anwendung von Absatz 2 übernommenen Kosten gelten als wirtschaftliche
-
-Hilfe, welche dem Lastenausgleich nach Sozialhilfegesetzgebung unterliegt. [Fassung vom 11. 6. 2001]
-VI. Vollzug des Gesetzes
-Art. 51
-Ausführungsbestimmungen
-Der Regierungsrat kann weitere Bestimmungen zum Vollzug dieses Gesetzes erlassen.
-Art. 52
-Anstalten und Heime
-1 Der Staat und die Gemeinden sorgen dafür, dass die zum Vollzug der fürsorgerischen
-
-Freiheitsentziehungen erforderlichen Plätze in geeigneten Anstalten und Heimen zur Verfügung stehen.
-2 Mit Investitions- oder Betriebskostenbeiträgen an Anstalten und Heime im Sinne der Spital- und
-
-Sozialhilfegesetzgebung kann als Auflage die Verpflichtung zur Aufnahme von Personen verbunden
-werden, die nach den gesetzlichen Vorschriften über die fürsorgerische Freiheitsentziehung in einer
-geeigneten Anstalt unterzubringen sind. [Fassung vom 11. 6. 2001]
-3 Der Grosse Rat ist ermächtigt, mit anderen Kantonen Verträge über den Vollzug von fürsorgerischen
-
-Freiheitsentziehungen abzuschliessen. Der Regierungsrat kann mit Gemeinden, Gemeindeverbänden
-oder Privaten Verträge über die Aufnahme von Personen in Anstalten und Heimen abschliessen.
-VII. Übergangs- und Schlussbestimmungen
-Art. 53
-Übergangsbestimmungen
-1 Eine beim Inkrafttreten dieses Gesetzes bestehende Massnahme, die gestützt auf das bisherige Recht
-
-angeordnet wurde, behält ihre Geltung, sofern dieses Gesetz die Massnahme ebenfalls kennt.
-2 Änderung und Aufhebung der Massnahmen richten sich nach dem neuen Recht.
-
-Art. 54
-Änderung von Erlassen
-Es erhalten folgenden Wortlaut:
+Sterilisationsgesetzes, insbesondere
 a
 
-Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches
-[BSG 211.1]:
+die Organisation der Kindes- und Erwachsenenschutzbehörden,
 
 b
 
-Gesetz vom 3. Dezember 1961 über das Fürsorgewesen [Aufgehoben durch Sozialhilfegesetz vom
-11. 6. 2001; BSG 860.1]
+die Aufsicht über die Kindes- und Erwachsenenschutzbehörden,
+
+c
+
+die den Kantonen zur Regelung überlassenen Angelegenheiten auf dem Gebiet des Kindes und
+Erwachsenenschutzes,
+
+d
+
+das Verfahren vor den Kindes- und Erwachsenenschutzbehörden und dem Kindes- und
+Erwachsenenschutzgericht.
+
+2 Die Wahl der Mitglieder des Kindes- und Erwachsenenschutzgerichts sowie seine Organisation und
+
+Kompetenzen richten sich nach dem Gesetz vom 11. Juni 2009 über die Organisation der
+Gerichtsbehörden und der Staatsanwaltschaft (GSOG) [BSG 161.1].
+2. Kindes- und Erwachsenenschutzbehörde
+2.1 Organisation
+Art. 2
+Funktion und Zusammensetzung
+1 Die Kindes- und Erwachsenenschutzbehörde nimmt die ihr durch das ZGB, das Sterilisationsgesetz und
+
+dieses Gesetz zugewiesenen Aufgaben auf dem Gebiet des Kindes- und Erwachsenenschutzes wahr.
+2 Sie ist eine interdisziplinär zusammengesetzte Fachbehörde und besteht aus mindestens drei
+
+Mitgliedern und einem Behördensekretariat.
+3 Sie ist in ihrer Entscheidfindung unabhängig.
+
+Art. 3
+Kantonale Kindes- und Erwachsenenschutzbehörden
+1 Für das ganze Kantonsgebiet bestehen elf kantonale Kindes- und Erwachsenenschutzbehörden.
+2 Jeder Verwaltungskreis verfügt über eine Kindes- und Erwachsenenschutzbehörde. Von diesem
+
+Grundsatz bestehen folgende Ausnahmen:
+a
+
+Im Verwaltungskreis Bern-Mittelland bestehen drei Kindes- und Erwachsenenschutzbehörden,
+deren Zuständigkeitsgebiete den Wahlkreisen Mittelland-Nord, Bern und Mittelland-Süd gemäss
+Artikel 24b Absatz 1 des Gesetzes vom 5. Mai 1980 über die politischen Rechte (GPR) [BSG
+141.1] entsprechen.
+
+b
+
+Die Verwaltungskreise Obersimmental-Saanen und Frutigen-Niedersimmental verfügen über eine
+gemeinsame Kindes- und Erwachsenenschutzbehörde.
+
+3 In der Kindes- und Erwachsenenschutzbehörde des Verwaltungskreises Biel/Bienne müssen beide
+
+Amtssprachen angemessen vertreten sein.
+
+4 Der Regierungsrat legt den Sitz der kantonalen Kindes- und Erwachsenenschutzbehörden fest. Der
+
+Regierungsrat kann interkantonale Vereinbarungen abschliessen, um sicherzustellen, dass die Ausbildung
+und die Dienstleistungen der Kindes- und Erwachsenenschutzbehörden in der jeweiligen Amtssprache
+erfolgen, insbesondere auf Französisch in den Verwaltungskreisen Berner Jura und Biel/Bienne.
+Art. 4
+Burgerliche Kindes- und Erwachsenenschutzbehörde
+1 Für das ganze Kantonsgebiet besteht eine burgerliche Kindes- und Erwachsenenschutzbehörde. Sie ist
+
+für die Angehörigen jener Burgergemeinden sowie Gesellschaften und Zünfte von Bern
+(Burgergemeinden) zuständig, welche die burgerliche Sozialhilfe nach den Bestimmungen des Gesetzes
+vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) [BSG 860.1] ) gewähren.
+2 Der Regierungsrat legt den Sitz der burgerlichen Kindes- und Erwachsenenschutzbehörde auf
+
+Vorschlag der Burgergemeinden fest.
+2.2 Mitglieder der Kindes- und Erwachsenenschutzbehörde
+Art. 5
+Ernennung und personalrechtliche Stellung
+1. Kantonale Kindes- und Erwachsenenschutzbehörden
+1 Der Regierungsrat ernennt auf Antrag der Justiz-, Gemeinde- und Kirchendirektion die nötige Anzahl
+
+Mitglieder für jede Kindes- und Erwachsenenschutzbehörde. Er bezeichnet auf Antrag der Justiz-,
+Gemeinde- und Kirchendirektion aus dem Kreis der Mitglieder für jede Behörde
+a
+
+eine Präsidentin oder einen Präsidenten,
+
+b
+
+eine erste Vizepräsidentin oder einen ersten Vizepräsidenten,
+
+c
+
+eine zweite Vizepräsidentin oder einen zweiten Vizepräsidenten.
+
+2 Die Regierungsstatthalterin oder der Regierungsstatthalter am Sitz der Kindes- und
+
+Erwachsenenschutzbehörde des jeweiligen Verwaltungskreises ist berechtigt, dem Regierungsrat eine
+Person aus dem Regierungsstatthalteramt als Mitglied der Kindes- und Erwachsenenschutzbehörde
+vorzuschlagen.
+3 Die Mitglieder sind Angestellte im Sinne von Artikel 3 Absatz 2 des Personalgesetzes vom 16.
+
+September 2004 (PG) [BSG 153.01].
+4 Ihre Rechte und Pflichten richten sich nach der Personalgesetzgebung, soweit dieses Gesetz nichts
+
+anderes bestimmt.
+Art. 6
+2. Burgerliche Kindes- und Erwachsenenschutzbehörde
+1 Der Regierungsrat ernennt auf Vorschlag der Burgergemeinden die nötige Anzahl Mitglieder für die
+
+burgerliche Kindes- und Erwachsenenschutzbehörde. Er bezeichnet auf Vorschlag der Burgergemeinden
+aus dem Kreis der Mitglieder
+a
+
+eine Präsidentin oder einen Präsidenten,
+
+b
+
+eine erste Vizepräsidentin oder einen ersten Vizepräsidenten,
+
+c
+
+eine zweite Vizepräsidentin oder einen zweiten Vizepräsidenten.
+
+2 Die Rechte und Pflichten der Mitglieder richten sich nach den Vorschriften der Burgergemeinden, soweit
+
+dieses Gesetz nichts anderes bestimmt.
+Art. 7
+Präsidium
+1 Die Präsidentin oder der Präsident der Kindes- und Erwachsenenschutzbehörde führt den Vorsitz, sorgt
+
+für den ordnungsgemässen Geschäftsgang und vertritt die Behörde nach aussen.
+2 Sie oder er übt gegenüber den übrigen Mitgliedern die Vorgesetztenfunktion in personalrechtlichen
+
+Belangen aus.
+3 Im Verhinderungsfall wird sie oder er durch eine Vizepräsidentin oder einen Vizepräsidenten vertreten.
+
+Art. 8
+Anstellungsvoraussetzungen
+1 Die Präsidentinnen und Präsidenten verfügen über ein Anwaltspatent, das bernische Notariatspatent
+
+oder einen universitären Masterabschluss der Rechtswissenschaft.
+2 Die übrigen Mitglieder der Kindes- und Erwachsenenschutzbehörden verfügen über einen Universitäts-
+
+oder Fachhochschulabschluss in den Disziplinen Rechts- oder Wirtschaftswissenschaft, Soziale Arbeit,
+Pädagogik, Psychologie oder Medizin oder über eine vergleichbare Ausbildung.
+Art. 9
+Hauptberufliche Tätigkeit
+1 Die Mitglieder der kantonalen Kindes- und Erwachsenenschutzbehörden üben ihre Tätigkeit
+
+hauptberuflich (Voll- oder Teilzeitpensum) aus. Die Mitglieder der burgerlichen Kindes- und
+Erwachsenenschutzbehörde üben ihre Tätigkeit haupt- oder nebenberuflich aus.
+2 Teilzeitlich tätige Mitglieder arbeiten mit einem Beschäftigungsgrad von mindestens 50 Prozent.
+
+Art. 10
+Unvereinbarkeiten in der Person
+Ehegatten, eingetragene Partnerinnen oder Partner, Personen in faktischer Lebensgemeinschaft sowie
+Verwandte in gerader Linie und Geschwister dürfen nicht gleichzeitig Mitglieder derselben Kindes- und
+Erwachsenenschutzbehörde sein.
+Art. 11
+Wohnort
+Die Mitglieder der Kindes- und Erwachsenenschutzbehörden können ihren Wohnort frei wählen. Die
+Präsidentin oder der Präsident muss den Arbeitsort jedoch innert kurzer Zeit erreichen können.
+Art. 12
+Ergänzung der kantonalen Kindes- und Erwachsenenschutzbehörde
+1 Ist eine kantonale Kindes- und Erwachsenenschutzbehörde wegen Abwesenheit oder Befangenheit
+
+eines oder mehrerer ihrer Mitglieder nicht in der Lage, einen Entscheid in der gesetzlich vorgeschriebenen
+Besetzung zu fällen, so wird sie ergänzt durch ein Mitglied oder mehrere Mitglieder einer anderen
+kantonalen Kindes- und Erwachsenenschutzbehörde.
+2 Die Justiz-, Gemeinde- und Kirchendirektion kann auf Antrag der jeweiligen Kindes- und
+
+Erwachsenenschutzbehörde eine Person, welche die Anstellungsvoraussetzungen nach Artikel 8 Absatz 2
+erfüllt und in der Regel bereits in einem Arbeitsverhältnis mit dem Kanton steht, für eine befristete Zeit oder
+für ein einzelnes Geschäft als ausserordentliches Mitglied ernennen, sofern dies zur Gewährleistung eines
+ordnungsgemässen Betriebs notwendig ist.
+3 Der Regierungsrat regelt durch Verordnung
+
+a
+
+die Zuständigkeiten und das Verfahren bei einer Ergänzung der Kindes- und
+Erwachsenenschutzbehörde nach Absatz 1,
+
+b
+
+die Entschädigung eines ausserordentlichen Mitglieds nach Absatz 2, das nicht bereits in einem
+Arbeitsverhältnis mit dem Kanton steht.
+
+2.3 Behördensekretariat
+Art. 13
+Funktion
+1 Die Kindes- und Erwachsenenschutzbehörden verfügen je über ein eigenes Behördensekretariat.
+2 Das Behördensekretariat unterstützt die Kindes- und Erwachsenenschutzbehörde bei der
+
+Aufgabenerfüllung, namentlich in den Bereichen Abklärung und Beratung, Revisorat sowie Administration.
+3 Es befindet sich wenn möglich im Regierungsstatthalteramt.
+
+Art. 14
+Anstellungsbehörde
+
+1 Der Ausschuss der Geschäftsleitung der Kindes- und Erwachsenenschutzbehörden stellt auf Antrag der
+
+jeweiligen Kindes- und Erwachsenenschutzbehörde die Mitarbeiterinnen und Mitarbeiter des
+Behördensekretariats an. Der Regierungsrat regelt das Nähere durch Verordnung.
+2 Die Anstellung der Mitarbeiterinnen und Mitarbeiter des burgerlichen Behördensekretariats richtet sich
+
+nach den Vorschriften der Burgergemeinden.
+2.4 Geschäftsordnung
+Art. 15
+1 Die Kindes- und Erwachsenenschutzbehörden erlassen eine Geschäftsordnung. Sie regeln
+
+insbesondere
+a
+
+die Organisation des Behördensekretariats,
+
+b
+
+die Vertretungsbefugnisse und die Unterschriftsberechtigung,
+
+c
+
+die Information nach innen und aussen.
+
+2 Die Geschäftsordnung ist durch die Justiz-, Gemeinde- und Kirchendirektion zu genehmigen.
+
+3. Geschäftsleitung und Ausschuss
+Art. 16
+Geschäftsleitung
+1 Die Geschäftsleitung ist das gemeinsame Organ aller Kindes- und Erwachsenenschutzbehörden.
+2 Sie setzt sich zusammen aus den Präsidentinnen und Präsidenten der kantonalen Kindes- und
+
+Erwachsenenschutzbehörden sowie der Präsidentin oder dem Präsidenten der burgerlichen Kindes- und
+Erwachsenenschutzbehörde.
+3 Für die Behandlung von fachspezifischen Fragen zieht sie weitere Mitglieder der Kindes- und
+
+Erwachsenenschutzbehörden aus den jeweiligen Disziplinen bei.
+4 Sie ist zuständig für die Koordination der Aufgabenerfüllung und der Rechtsprechung sowie die
+
+Umsetzung der Leistungsvereinbarung.
+Art. 17
+Ausschuss
+1 Die Geschäftsleitung bestellt zur Vorbereitung ihrer Geschäfte und zur selbstständigen Erledigung
+
+einzelner Angelegenheiten einen Ausschuss von fünf Mitgliedern.
+2 Sie bestimmt ein Mitglied des Ausschusses, das den Vorsitz im Ausschuss und in der Geschäftsleitung
+
+führt.
+3 Die Amtsdauer der Mitglieder des Ausschusses und der oder des Vorsitzenden beträgt zwei Jahre.
+
+Wiederwahl ist zulässig.
+4 Ist die Präsidentin oder der Präsident der burgerlichen Kindes- und Erwachsenenschutzbehörde im
+
+Ausschuss nicht vertreten, so ist sie oder er beizuziehen, soweit Fragen behandelt werden, die spezifisch
+die Burgergemeinden betreffen.
+5 Der Ausschuss verfügt über ein ständiges Sekretariat.
+6 Der Regierungsrat regelt durch Verordnung
+
+a
+
+die Organisation der Geschäftsleitung und des Ausschusses,
+
+b
+
+die Geschäfte, die dem Ausschuss zur selbstständigen Erledigung übertragen sind und
+
+c
+
+die Personalbefugnisse des Ausschusses.
+
+4. Steuerung und Aufsicht
+Art. 18
+Grundsätze
+1 Die Justiz-, Gemeinde- und Kirchendirektion übt die Steuerung und die Aufsicht über die administrative
+
+und organisatorische Führung der Kindes- und Erwachsenenschutzbehörden aus. Vorbehalten bleibt die
+
+Aufsicht über die burgerliche Kindes- und Erwachsenenschutzbehörde in finanziellen und personellen
+Belangen, welche von den Burgergemeinden geregelt und ausgeübt wird.
+2 Die Justiz-, Gemeinde- und Kirchendirektion
+
+a
+
+steuert die Finanzen und Leistungen der kantonalen Kindes- und Erwachsenenschutzbehörden
+und schliesst zu diesem Zweck mit der Geschäftsleitung eine Leistungsvereinbarung ab,
+
+b
+
+kann der Geschäftsleitung und den einzelnen Kindes- und Erwachsenenschutzbehörden im
+administrativen Bereich verbindliche generelle Weisungen erteilen,
+
+c
+
+übt gegenüber den Präsidentinnen und Präsidenten der kantonalen Kindes- und
+Erwachsenenschutzbehörden die Vorgesetztenfunktion in personalrechtlichen Belangen aus.
+
+Art. 19
+Weiterbildung
+Die Justiz-, Gemeinde- und Kirchendirektion sorgt für eine angemessene Weiterbildung der Mitglieder der
+Kindes- und Erwachsenenschutzbehörden.
+Art. 20
+Zusammenarbeit mit dem Kindes- und Erwachsenenschutzgericht
+1 Die Justiz-, Gemeinde- und Kirchendirektion pflegt mit dem Kindes- und Erwachsenenschutzgericht
+
+einen regelmässigen Fachaustausch und zieht es bei der Erarbeitung der Leistungsvereinbarung bei.
+2 Sie hört das Kindes- und Erwachsenenschutzgericht an, bevor sie dem Regierungsrat Antrag für die
+
+Ernennung von Mitgliedern der Kindes- und Erwachsenenschutzbehörden stellt.
+Art. 21
+Berichterstattung
+1 Die Kindes- und Erwachsenenschutzbehörden erstellen jährlich einen Bericht über die wesentlichen
+
+Aspekte ihrer Tätigkeit zuhanden der Geschäftsleitung.
+2 Die Berichterstattung zuhanden der Justiz-, Gemeinde- und Kirchendirektion erfolgt durch die
+
+Geschäftsleitung.
+3 Der Regierungsrat kann in einer Verordnung vorsehen, dass die Kindes- und
+
+Erwachsenenschutzbehörden und das Kindes- und Erwachsenenschutzgericht der Justiz-, Gemeinde- und
+Kirchendirektion gewisse Entscheide mitteilen.
+5. Zusammenarbeit der Kindes- und Erwachsenenschutzbehörden mit Verwaltungsstellen und
+Trägern öffentlicher Aufgaben
+Art. 22
+Kommunale Dienste
+1 Die Kindes- und Erwachsenenschutzbehörden arbeiten mit den Sozial- und Abklärungsdiensten sowie
+
+den Berufsbeistandschaften zusammen.
+2 Die kommunalen Dienste sind auf Anordnung der Kindes- und Erwachsenenschutzbehörde verpflichtet,
+
+a
+
+Sachverhaltsabklärungen gemäss Artikel 446 Absatz 2 ZGB vorzunehmen,
+
+b
+
+Beistandschaften und Vormundschaften für Minderjährige sowie Beistandschaften für
+Erwachsene zu führen (Art. 35) und
+
+c
+
+andere Massnahmen des Kindes- und Erwachsenenschutzrechts zu vollziehen.
+
+3 Der Kanton gilt den Gemeinden die im Rahmen der Tätigkeiten nach Absatz 2 anfallenden Kosten ab.
+4 Der Regierungsrat regelt die Einzelheiten der Zusammenarbeit und der Abgeltung nach Absatz 3 durch
+
+Verordnung.
+Art. 23
+Regierungsstatthalterinnen und Regierungsstatthalter
+1 Wo es im Interesse eines wirtschaftlichen und sparsamen Mitteleinsatzes geboten erscheint, arbeiten
+
+die Kindes- und Erwachsenenschutzbehörden mit den Regierungsstatthalterinnen und
+
+Regierungsstatthaltern zusammen.
+2 In fachlicher Hinsicht besteht namentlich auf dem Gebiet der Bekämpfung der häuslichen Gewalt eine
+
+Pflicht zur Zusammenarbeit.
+3 Der Regierungsrat kann den Regierungsstatthalterinnen und Regierungsstatthaltern durch Verordnung
+
+bestimmte Aufgaben zur Erledigung übertragen, namentlich in den Bereichen Personaladministration
+sowie Finanz- und Rechnungswesen.
+Art. 24
+Polizei
+1 Die Kindes- und Erwachsenenschutzbehörden können die Unterstützung der Polizeiorgane des Kantons
+
+und der Gemeinden anfordern, namentlich zur Vorführung von betroffenen Personen oder zu deren
+Überführung in eine Einrichtung. Vorbehalten bleibt Artikel 33 Absatz 5.
+2 Die Datenbekanntgabe richtet sich nach der Datenschutzgesetzgebung. Zusätzlich können die
+
+Behörden nach Absatz 1 einander unaufgefordert und im Einzelfall Personendaten bekannt geben, wenn
+die Daten zur Erfüllung der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere
+Geheimhaltungspflichten bleiben vorbehalten.
+Art. 25
+Weitere Personen und Stellen
+1 Die Kindes- und Erwachsenenschutzbehörden arbeiten im Rahmen des Bundesrechts mit weiteren
+
+betroffenen Personen und Stellen zusammen, namentlich mit
+a
+
+Lehrkräften,
+
+b
+
+Schulbehörden sowie deren Gesundheits- und Beratungsdiensten,
+
+c
+
+Betreuungs- und Klinikeinrichtungen,
+
+d
+
+Gerichten sowie Straf- und Strafvollzugsbehörden.
+
+2 Die Datenbekanntgabe richtet sich nach der Datenschutzgesetzgebung. Zusätzlich können die
+
+Personen und Stellen nach Absatz 1 und die Kindes- und Erwachsenenschutzbehörden einander
+unaufgefordert und im Einzelfall Personendaten bekannt geben, wenn die Daten zur Erfüllung der
+jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben
+vorbehalten.
+Art. 26
+Private
+1 Die Kindes- und Erwachsenenschutzbehörden können im Rahmen ihrer Aufgabenerfüllung mit Privaten
+
+zusammenarbeiten, namentlich auf dem Gebiet der Betreuung.
+2 Werden Aufgaben dauerhaft an Private übertragen, so ist mit den Aufgabenträgern ein Leistungsvertrag
+
+abzuschliessen, in dem Art, Menge und Qualität der Leistungen, deren Abgeltung und die
+Qualitätssicherung geregelt werden. Der Leistungsvertrag bedarf der Zustimmung durch die
+Geschäftsleitung. Er ist der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu bringen.
+6. Fürsorgerische Unterbringung
+Art. 27
+Ärztliche Unterbringung
+1 Liegt Gefahr im Verzug, sind nebst den Kindes- und Erwachsenenschutzbehörden auch die in der
+
+Schweiz zur Berufsausübung zugelassenen Ärztinnen und Ärzte zur Anordnung einer fürsorgerischen
+Unterbringung befugt.
+2 Der ärztliche Unterbringungsentscheid ist der Kindes- und Erwachsenenschutzbehörde zur Kenntnis zu
+
+bringen.
+3 Die ärztliche Unterbringung dauert längstens sechs Wochen.
+
+Art. 28
+Unterbringungsentscheide nach den Artikeln 427 Absatz 2 und 449 ZGB
+1 Der Unterbringungsentscheid nach Artikel 427 Absatz 2 ZGB darf nicht durch Ärztinnen oder Ärzte
+
+getroffen werden, die während des vorangehenden Aufenthalts in der Einrichtung mit der Behandlung der
+betroffenen Person befasst waren.
+2 Die Einweisung zur Begutachtung nach Artikel 449 ZGB ist zeitlich zu befristen.
+
+Art. 29
+Informationspflicht
+1 Die Einrichtung hat bei einer Anfrage der Kindes- und Erwachsenenschutzbehörde oder der Ärztin oder
+
+des Arztes zu prüfen, ob die fürsorgerische Unterbringung einer bestimmten Person bei ihr möglich ist. Sie
+erstattet der Kindes- und Erwachsenenschutzbehörde Bericht.
+2 Soweit es die Prüfung erfordert, darf die Kindes- und Erwachsenenschutzbehörde der Einrichtung
+
+Personendaten bekannt geben. Die Einrichtung untersteht für den Umgang mit diesen Daten den gleichen
+Pflichten wie die Kindes- und Erwachsenenschutzbehörde.
+3 Soweit eine Stelle besteht, die mit der Koordination von Unterbringungen betraut ist, gilt Absatz 2 für sie
+
+sinngemäss.
+Art. 30
+Versetzung
+Die Versetzung in eine andere Einrichtung ist nur gestützt auf einen Unterbringungsentscheid zulässig.
+Art. 31
+Meldepflicht bei Entlassung
+Die für die Entlassung zuständige Einrichtung (Art. 428 Abs. 2 und Art. 429 Abs. 3 ZGB) hat die Kindesund Erwachsenenschutzbehörde und eine allfällige Beiständin oder einen allfälligen Beistand so
+rechtzeitig über die bevorstehende Entlassung zu orientieren, dass die Nachbetreuung sorgfältig
+organisiert werden kann.
+Art. 32
+Nachbetreuung
+1 Soweit es geboten ist, namentlich zur Stabilisierung des Gesundheitszustands oder zur Vermeidung
+
+eines Rückfalls, ordnet die Kindes- und Erwachsenenschutzbehörde bei der Entlassung aus der
+Einrichtung eine Nachbetreuung an.
+2 Ist die Kindes- und Erwachsenenschutzbehörde zuständig für die Entlassung, so holt sie die Meinung
+
+der behandelnden Ärztin oder des behandelnden Arztes oder der für die Betreuung verantwortlichen
+Person ein.
+3 Ist die Einrichtung zuständig für die Entlassung (Art. 428 Abs. 2 und 429 Abs. 3 ZGB), so trifft die
+
+Kindes- und Erwachsenenschutzbehörde die Anordnungen zur Nachbetreuung auf Antrag der Einrichtung.
+Art. 33
+Ambulante Massnahmen
+1 Die Kindes- und Erwachsenenschutzbehörde kann namentlich folgende ambulante Massnahmen
+
+anordnen:
+a
+
+Verhaltensweisungen,
+
+b
+
+Meldepflichten,
+
+c
+
+Nachkontrollen,
+
+d
+
+medizinisch indizierte Behandlungen, insbesondere kontrollierte Medikamentenabgaben.
+
+2 Ambulante Massnahmen gemäss Absatz 1 Buchstaben c und d dürfen nur gestützt auf den Bericht der
+
+behandelnden Ärztin oder des behandelnden Arztes angeordnet werden.
+3 Die Kindes- und Erwachsenenschutzbehörde überwacht die Einhaltung der angeordneten Massnahmen.
+
+Die mit dem Vollzug der Massnahmen betrauten Personen und Stellen sowie eine allfällige Beiständin
+oder ein allfälliger Beistand erstatten ihr darüber Bericht.
+4 Die ambulanten Massnahmen dauern längstens zwei Jahre. Eine erneute Anordnung ist zulässig.
+5 Eine zwangsweise Vollstreckung der ambulanten Massnahmen gegen den Willen der betroffenen
+
+Person ist nicht zulässig.
+
+Art. 34
+Minderjährige
+Die Artikel 27 bis 33 sind sinngemäss auf Minderjährige anwendbar.
+7. Führung der Beistandschaft
+Art. 35
+Ernennung der Beiständin oder des Beistands
+1 Die Kindes- und Erwachsenenschutzbehörde ernennt im Einzelfall eine geeignete Privatperson als
+
+Beiständin oder Beistand oder überträgt die Führung der Beistandschaft einer Berufsbeiständin oder
+einem Berufsbeistand.
+2 Der zuständige kommunale Dienst schlägt der Kindes- und Erwachsenenschutzbehörde eine geeignete
+
+Person als Beiständin oder Beistand vor.
+3 Die Berufsbeistandschaft wird durch eine Mitarbeiterin oder einen Mitarbeiter des für die betroffene
+
+Person zuständigen kommunalen Dienstes wahrgenommen. Die Burgergemeinden sind in der Wahl einer
+geeigneten Berufsbeiständin oder eines geeigneten Berufsbeistandes frei.
+4 Der Regierungsrat regelt die Zusammenarbeit zwischen der Kindes- und Erwachsenenschutzbehörde
+
+und den kommunalen Diensten bei der Rekrutierung und Eignungsabklärung von Privatpersonen durch
+Verordnung.
+Art. 36
+Entschädigung und Spesenersatz
+1 Die Kindes- und Erwachsenenschutzbehörde legt die Entschädigung und den Spesenersatz der
+
+Beiständin oder des Beistands in der Regel im Rahmen der periodischen Berichts- und Rechnungsprüfung
+fest.
+2 Der Regierungsrat regelt die Höhe der Entschädigung und des Spesenersatzes sowie die weiteren
+
+Einzelheiten durch Verordnung.
+3 Die Entschädigung einer als Verfahrensbeiständin beigeordneten Anwältin oder eines als
+
+Verfahrensbeistand beigeordneten Anwalts richtet sich nach den Bestimmungen des Kantonalen
+Anwaltsgesetzes vom 28. März 2006 (KAG) [BSG BSG 168.11].
+Art. 37
+Minderjährige
+Die Artikel 35 und 36 sind sinngemäss auf Minderjährige anwendbar.
+8. Sterilisation von Personen unter umfassender Beistandschaft und dauernd urteilsunfähiger
+Personen
+Art. 38
+Zuständigkeit
+1 Für die Aufgaben gemäss den Artikeln 6 bis 8 des Sterilisationsgesetzes ist die Kindes- und
+
+Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Artikel 442 Absatz 1 ZGB gilt
+sinngemäss.
+2 Für Angehörige der Burgergemeinden ist die burgerliche Kindes- und Erwachsenenschutzbehörde
+
+zuständig.
+Art. 39
+Meldung
+1 Meldungen nach Artikel 10 Absatz 1 des Sterilisationsgesetzes erfolgen an die kantonale Kindes- und
+
+Erwachsenenschutzbehörde am Ort, an dem der Eingriff nach Artikel 2 Absatz 2 des
+Sterilisationsgesetzes durchgeführt worden ist.
+2 Meldungen nach Artikel 10 Absatz 2 des Sterilisationsgesetzes erfolgen an die zuständige Stelle der
+
+Gesundheits- und Fürsorgedirektion.
+9. Kosten des Massnahmenvollzugs
+
+Art. 40
+Gegenstand
+Zu den Kosten des Massnahmenvollzugs gehören insbesondere
+a
+
+die Entschädigung und der Spesenersatz der Beiständin oder des Beistands,
+
+b
+
+die Kosten der fürsorgerischen Unterbringung,
+
+c
+
+die Kosten der Unterbringung während einer Begutachtung,
+
+d
+
+die Kosten ambulanter Massnahmen,
+
+e
+
+die Kosten von Kindesschutzmassnahmen.
+
+Art. 41
+Kostentragung
+1. Grundsatz
+1 Sind nicht Dritte zahlungspflichtig, werden die Kosten der Massnahmen gemäss Artikel 40 der
+
+betroffenen Person auferlegt, es sei denn, besondere Umstände rechtfertigten, von der Auferlegung der
+Kosten abzusehen.
+2 Bei Kindesschutzmassnahmen gelten die Eltern bzw. die Inhaberin oder der Inhaber der elterlichen
+
+Sorge als betroffene Person.
+3 Die Kindes- und Erwachsenenschutzbehörde klärt nach Eingang der Rechnung ab, ob die betroffene
+
+Person aufgrund ihrer Einkommens- und Vermögensverhältnisse in der Lage ist, für die Kosten
+aufzukommen oder ob diese im Sinne von Artikel 42 vorzufinanzieren sind.
+4 Sie eröffnet den Kostenentscheid durch Verfügung.
+
+Art. 42
+2. Vorfinanzierung
+1 Ist die betroffene Person aufgrund ihrer Einkommens- und Vermögensverhältnisse nicht in der Lage, für
+
+die ihr auferlegten Kosten aufzukommen, finanziert der Kanton oder die für die Sozialhilfe zuständige
+Burgergemeinde die Kosten vor.
+2 Werden die Kosten vorfinanziert, gehen allfällige Rechte der betroffenen Person gegenüber
+
+zahlungspflichtigen Dritten auf das vorläufig zahlungspflichtige Gemeinwesen über.
+3 Der Regierungsrat legt durch Verordnung Einkommens- und Vermögensgrenzwerte fest. Er regelt
+
+ferner, welche Dokumente die betroffene Person zur Darlegung ihrer Einkommens- und
+Vermögensverhältnisse einzureichen hat.
+Art. 43
+3. Nachzahlung
+1 Die betroffene Person ist zur Nachzahlung verpflichtet, wenn sich ihre wirtschaftlichen Verhältnisse
+
+wesentlich verbessert haben und ihr eine Nachzahlung zugemutet werden kann.
+2 Die Nachzahlung wird von der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion oder
+
+einer von der Burgergemeinde bezeichneten Stelle verfügt.
+3 Der Nachzahlungsanspruch verjährt mit Ablauf eines Jahres, seitdem die Behörde nach Absatz 2 von
+
+seiner Entstehung Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach seiner Entstehung.
+10. Verfahren vor der Kindes- und Erwachsenenschutzbehörde
+10.1 Befreiung von der Anzeigepflicht
+Art. 44
+Die Mitarbeiterinnen und Mitarbeiter der Kindes- und Erwachsenenschutzbehörden und die als
+Beiständinnen oder Beistände eingesetzten oder in anderer Weise beauftragten Personen sind von der
+Anzeigepflicht an die Staatsanwaltschaft für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel
+48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung (EG ZSJ) befreit, wenn
+a
+
+die Informationen vom Opfer stammen,
+
+b
+
+die Informationen von der Ehegattin oder vom Ehegatten, von der eingetragenen Partnerin oder
+vom eingetragenen Partner, von der Lebenspartnerin oder vom Lebenspartner, von einem
+Elternteil, Geschwister oder Kind des Opfers stammen oder
+
+c
+
+das Opfer Ehegattin oder Ehegatte, eingetragene Partnerin oder eingetragener Partner oder
+Lebenspartnerin oder Lebenspartner, Elternteil, Geschwister oder Kind der vermuteten
+Täterschaft ist.
+
+10.2 Rechtshängigkeit und Verfahrensleitung
+Art. 45
+Rechtshängigkeit
+1 Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird hängig
+
+a
+
+mit Einreichung eines Gesuchs,
+
+b
+
+mit Eingang einer Meldung, die nicht offensichtlich unbegründet ist,
+
+c
+
+durch Anrufung der Kindes- und Erwachsenenschutzbehörde in den vom ZGB bestimmten
+Fällen,
+
+d
+
+mit seiner Eröffnung von Amtes wegen.
+
+2 Das Verfahren gilt als von Amtes wegen eröffnet, wenn die Kindes- und Erwachsenenschutzbehörde
+
+den betroffenen Personen eine entsprechende Mitteilung macht oder andere Vorkehren trifft, die eine
+Aussenwirkung haben.
+3 Mit Eintritt der Rechtshängigkeit bleibt die Zuständigkeit bis zum Abschluss des Verfahrens erhalten.
+
+Art. 46
+Sprache
+1 Eingaben an die kantonalen Kindes- und Erwachsenenschutzbehörden sind in der Amtssprache des
+
+jeweiligen Verwaltungskreises einzureichen. Eingaben an die burgerliche Kindes- und
+Erwachsenenschutzbehörde sind in deutscher oder französischer Sprache einzureichen.
+2 Die Verfahren vor der kantonalen Kindes- und Erwachsenenschutzbehörde werden in der Amtssprache
+
+des jeweiligen Verwaltungskreises geführt. Im zweisprachigen Verwaltungskreis Biel/Bienne richtet sich
+die Verfahrenssprache nach Artikel 40 des Gesetzes vom 20. Juni 1995 über die Organisation des
+Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) [BSG 152.01]. Die burgerliche Kindesund Erwachsenenschutzbehörde führt das Verfahren in der in der Eingabe gewählten Amtssprache.
+Art. 47
+Verfahrensleitung und Instruktion
+1 Die Präsidentin oder der Präsident leitet das Verfahren bis zum Entscheid oder betraut ein anderes
+
+Mitglied der Kindes- und Erwachsenenschutzbehörde mit dieser Aufgabe.
+2 Das instruierende Mitglied kann die Durchführung von Sachverhaltsabklärungen den Mitarbeiterinnen
+
+und Mitarbeitern des Behördensekretariats oder anderen geeigneten Stellen übertragen. Die persönliche
+Anhörung richtet sich nach Artikel 51.
+10.3 Vertretung
+Art. 48
+Vertretung
+In den Verfahren vor der Kindes- und Erwachsenenschutzbehörde können sich die betroffenen Personen
+durch in fürsorgerischen und rechtlichen Fragen erfahrene Personen und Organisationen sowie durch
+nahestehende Personen verbeiständen oder, soweit nicht persönliches Handeln oder Erscheinen nötig ist,
+vertreten lassen.
+Art. 49
+Entschädigung des amtlich beigeordneten Verfahrensbeistands
+Die Entschädigung einer nach den Artikeln 314abis und 449a ZGB beigeordneten
+Verfahrensbeistandschaft richtet sich nach Artikel 36.
+
+10.4 Mitwirkungspflicht
+Art. 50
+1 Die Mitwirkungspflicht (Art. 448 ZGB) umfasst namentlich
+
+a
+
+die Erteilung der erforderlichen Auskünfte,
+
+b
+
+die Herausgabe von Urkunden,
+
+c
+
+die Duldung von ärztlichen Untersuchungen sowie von behördlichen Durchsuchungen und
+Augenscheinen.
+
+2 Verweigern die Verfahrensbeteiligten oder Dritte die Mitwirkung, so kann die Kindes- und
+
+Erwachsenenschutzbehörde unter Wahrung des Grundsatzes der Verhältnismässigkeit
+a
+
+die zwangsweise Durchsetzung der Mitwirkungspflicht anordnen,
+
+b
+
+polizeiliche Hilfe in Anspruch nehmen,
+
+c
+
+eine Ordnungsbusse bis 5000 Franken anordnen.
+
+10.5 Anhörung, Protokollierung und Akteneinsicht
+Art. 51
+Anhörung
+1 Die persönliche Anhörung der betroffenen Person (Art. 447 Abs. 1 ZGB) erfolgt grundsätzlich durch das
+
+instruierende Mitglied. Ist der persönliche Eindruck der betroffenen Person nicht von entscheidender
+Bedeutung, kann die Anhörung an eine andere geeignete Person übertragen werden.
+2 Im Fall einer fürsorgerischen Unterbringung hört die Kindes- und Erwachsenenschutzbehörde die
+
+betroffene Person in der Regel als Kollegium an (Art. 447 Abs. 2 ZGB).
+3 Die persönliche Anhörung des betroffenen Kindes richtet sich nach Artikel 314a ZGB.
+4 Soweit geboten, sind neben der betroffenen Person auch die ihr nahestehenden Personen sowie die
+
+Behörden und Stellen anzuhören, die sich mit ihr befasst haben.
+Art. 52
+Protokollierung
+1 Bei erwachsenen Personen ist der wesentliche Inhalt der Anhörung zu protokollieren.
+2 Bei Kindern sind nur die für den Entscheid wesentlichen Ergebnisse zu protokollieren (Art. 314a Abs. 2
+
+ZGB).
+Art. 53
+Aktenführung und -einsicht
+1 Für jedes Verfahren ist ein Aktendossier anzulegen. Rechtserhebliche Unterlagen sind systematisch zu
+
+erfassen.
+2 Über das Einsichtsrecht nach Artikel 449b ZGB entscheidet die Präsidentin oder der Präsident.
+3 Akten werden nur Anwältinnen und Anwälten herausgegeben. Besteht keine anwaltliche Vertretung,
+
+erfolgt die Einsichtnahme, wo nötig unter Aufsicht, in den Räumen der Kindes- und
+Erwachsenenschutzbehörde. Auf Verlangen können gegen Gebühr Kopien angefertigt werden.
+10.6 Spruchkörper
+Art. 54
+Zuständigkeit des Kollegiums
+1 Die Kindes- und Erwachsenenschutzbehörde fällt ihre Entscheide im Kollegium in Dreierbesetzung.
+
+Vorbehalten sind die Fälle nach den Artikeln 55 bis 59.
+2 Die Präsidentin oder der Präsident bezeichnet die mitwirkenden Mitglieder.
 
 Art. 55
-Aufhebung von Erlassen
-Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-–
+Zuständigkeit der Präsidentin oder des Präsidenten
 
-Gesetz vom 3. Oktober 1965 über Erziehungs- und Versorgungsmassnahmen;
+1. Im Allgemeinen
+In die Zuständigkeit der Präsidentin oder des Präsidenten fallen:
+a
 
-–
+Abschreibungsverfügungen,
 
-Verordnung vom 10. Dezember 1980 betreffend die Einführung des Bundesgesetzes vom 6.
-Oktober 1978 über die Änderung des Schweizerischen Zivilgesetzbuches (fürsorgerische
-Freiheitsentziehung).
+b
+
+Nichteintretensverfügungen,
+
+c
+
+Verfügungen über vorsorgliche Massnahmen (Art. 445 ZGB),
+
+d
+
+Vollstreckungsverfügungen,
+
+e
+
+Verfügungen in Anwendung des Datenschutzgesetzes vom 19. Februar 1986 (KDSG) [BSG
+152.04] und
+
+f
+
+sämtliche selbstständig anfechtbaren Zwischenverfügungen, einschliesslich solche betreffend die
+unentgeltliche Prozessführung.
 
 Art. 56
-Inkrafttreten
-Dieses Gesetz tritt nach seiner Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu
-bestimmenden Zeitpunkt in Kraft.
-Bern, 22. November 1989
-Im Namen des Grossen Rates
-Der Präsident: Krebs
-Der Staatsschreiber: Nuspliger
-Vom Bundesrat genehmigt am 25. Juni 1990
-RRB Nr. 3269 vom 12. September 1990:
-Inkraftsetzung auf den 1. Januar 1991
-Anhang
-22.11.1989 G
-GS 1990/79, in Kraft am 1. 1. 1991
-Änderungen
-10.11.1993 V
-GS 1993/696, in Kraft am 1. 1. 1994
-14.3.1995 G
-über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
-1. 1997
-29.10.1997 V
-BAG 97–96, in Kraft am 1. 1. 1998
-7.2.2000 G
-BAG 00–64, in Kraft am 1. 10. 2000
-11.6.2001 G
-über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
-18.4.2003 G
-BAG 04–8, in Kraft am 1. 3. 2004
-28.3.2006 G
-Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
-28.3.2006 G
-über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
-2010
+2. Auf dem Gebiet des Kindesschutzes
+Auf dem Gebiet des Kindesschutzes fallen in die Zuständigkeit der Präsidentin oder des Präsidenten:
+a
 
-11.3.2007 G
-Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
-22.11.2007 G
-BAG 08–48, in Kraft am 1. 7. 2008
-29.10.2008 V
-BAG 08–123, in Kraft am 1. 1. 2009
-11.6.2009 G
-über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
-am 1. 1. 2011
-27.10.2010 V
-BAG 10–109, in Kraft am 1. 1. 2011
+Antragstellung auf Neuregelung der Kinderbelange beim Scheidungs- oder Trennungsgericht
+sowie beim Eheschutzgericht (Art. 134 Abs. 1 ZGB),
+
+b
+
+Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der
+Eltern (Art. 134 Abs. 3 und 287 ZGB),
+
+c
+
+Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess
+(Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008
+[Zivilprozessordnung, ZPO] [SR 272 ]),
+
+d
+
+Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2
+ZGB),
+
+e
+
+Übertragung der elterlichen Sorge an den anderen Elternteil (Art. 298 Abs. 3 ZGB),
+
+f
+
+Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 ZGB),
+
+g
+
+Errichtung der Kollisionsbeistandschaft (Art. 306 Abs. 2 ZGB),
+
+h
+
+Errichtung der Beistandschaft zur Regelung des Unterhalts und der Vaterschaft (Art. 308 Abs. 2
+und 309 ZGB),
+
+i
+
+Erteilung der Bewilligung zur Aufnahme des Pflegekindes und Ausübung der
+Pflegekinderaufsicht (Art. 316 Abs. 1 ZGB),
+
+k
+
+Entgegennahme des Kindesvermögensinventars und Anordnung der periodischen
+Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322
+Abs. 2 ZGB),
+
+l
+
+Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB),
+
+m Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher
+Ansprüche (Art. 544 Abs. 1bis ZGB),
+n
+
+Berichtsprüfung, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt (Unterhaltsund Vaterschaftsregelung gemäss Art. 308 Abs. 2 und 309 ZGB).
+
+Art. 57
+3. Auf dem Gebiet des Erwachsenenschutzes
+Auf dem Gebiet des Erwachsenenschutzes fallen in die Zuständigkeit der Präsidentin oder des
+Präsidenten:
+a
+
+Auslegung und Ergänzung des Vorsorgeauftrags (Art. 364 ZGB),
+
+b
+
+Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen
+Vermögensverwaltung (Art. 374 Abs. 3 ZGB),
+
+c
+
+Aufnahme eines Inventars und Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405
+Abs. 2 und 3 ZGB),
+
+d
+
+Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB).
+
+Art. 58
+4. Überweisung an das Kollegium
+Die Präsidentin oder der Präsident kann die Angelegenheiten nach den Artikeln 55 bis 57 dem Kollegium
+zur Beurteilung überweisen, wenn die rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen.
+Art. 59
+Zuständigkeit des instruierenden Mitglieds
+1 In die Zuständigkeit jedes instruierenden Mitglieds fallen die nicht selbstständig anfechtbaren
+
+Zwischenverfügungen, insbesondere die verfahrensleitenden Anordnungen.
+2 Wo es die besonderen Verhältnisse rechtfertigen, kann die Präsidentin oder der Präsident eine
+
+Angelegenheit nach den Artikeln 55 bis 57 an ein anderes Mitglied der Kindes- und
+Erwachsenenschutzbehörde zur selbstständigen Erledigung übertragen. Artikel 58 gilt sinngemäss.
+Art. 60
+Aufnahme des Vermögensinventars
+Die Aufnahme des Vermögensinventars in Zusammenarbeit mit dem Beistand kann an das
+Behördensekretariat übertragen werden.
+10.7 Entscheidfindung und Öffentlichkeit
+Art. 61
+Entscheidfindung
+1 Soweit die Angelegenheit nicht in die Zuständigkeit des instruierenden Mitglieds fällt, stellt dieses nach
+
+der Ermittlung des Sachverhalts und der Erhebung der notwendigen Beweise den mitwirkenden
+Mitgliedern Antrag zum Entscheid.
+2 Wirkt die Präsidentin oder der Präsident an der Entscheidfindung nicht mit, so obliegt deren Leitung dem
+
+instruierenden Mitglied.
+3 Die Kindes- und Erwachsenenschutzbehörde kann ihren Entscheid bei Einstimmigkeit auf dem
+
+Zirkulationsweg treffen.
+4 In den übrigen Fällen berät sie den Entscheid mündlich.
+
+Art. 62
+Ausschluss der Öffentlichkeit
+Die Verfahren vor der Kindes- und Erwachsenenschutzbehörde sind nicht öffentlich.
+10.8 Kosten
+Art. 63
+Verfahrenskosten
+1 Die Verfahrenskosten werden der betroffenen Person auferlegt, es sei denn, die besonderen Umstände
+
+rechtfertigten eine andere Verlegung oder den Verzicht auf die Erhebung von Verfahrenskosten.
+2 Besondere Umstände, die den Verzicht auf die Erhebung von Verfahrenskosten rechtfertigen, können
+
+namentlich vorliegen, wenn von der Anordnung einer Massnahme abgesehen wird. Verfahrenskosten
+werden jedoch auch in diesem Fall ganz oder teilweise auferlegt
+a
+
+der betroffenen Person, sofern sie das Verfahren mutwillig oder leichtfertig veranlasst oder
+dessen Durchführung in rechtlich vorwerfbarer Weise erschwert hat,
+
+b
+
+der gesuchstellenden Person, sofern sie mutwillig oder leichtfertig gehandelt hat.
+
+3 Unter Vorbehalt von Absatz 4 werden keine Verfahrenskosten erhoben in Verfahren betreffend
+
+a
+
+die fürsorgerische Unterbringung,
+
+b
+
+die Sterilisation von Personen unter umfassender Beistandschaft oder dauernd urteilsunfähiger
+Personen,
+
+c
+
+die Errichtung einer umfassenden Beistandschaft wegen geistiger Behinderung,
+
+d
+
+Kindesschutzmassnahmen,
+
+e
+
+Artikel 419 ZGB, es sei denn, das Verfahren sei mutwillig oder leichtfertig veranlasst oder dessen
+Durchführung in rechtlich vorwerfbarer Weise erschwert worden.
+
+4 Die Kosten für besondere Untersuchungen und Gutachten können auch in den Fällen von Absatz 3
+
+Buchstaben a bis c der betroffenen Person auferlegt werden, wenn sie sich in günstigen Verhältnissen
+befindet. Der Regierungsrat legt durch Verordnung Einkommens- und Vermögensgrenzwerte fest und
+regelt, welche Dokumente die betroffene Person zur Darlegung ihrer Einkommens- und
+Vermögensverhältnisse einzureichen hat.
+Art. 64
+Parteikosten und Parteientschädigung
+1 Grundsätzlich besteht kein Anspruch auf Parteikostenersatz oder Parteientschädigung.
+2 Sieht die Kindes- und Erwachsenenschutzbehörde von der Anordnung einer Massnahme ab oder liegen
+
+andere besondere Umstände vor, so kann sie zusprechen
+a
+
+einen angemessenen Parteikostenersatz, sofern eine anwaltliche Vertretung besteht und diese
+aufgrund der tatsächlichen und rechtlichen Verhältnisse geboten ist,
+
+b
+
+eine angemessene Parteientschädigung und Auslagenersatz, sofern die betroffene Person in
+einem aufwendigen Verfahren ihre Rechte selbst wahrnimmt oder sich durch jemanden vertreten
+lässt, der nicht Anwältin oder Anwalt ist.
+
+11. Verfahren vor dem Kindes- und Erwachsenenschutzgericht
+Art. 65
+Gerichtliche Beschwerdeinstanz
+Das Kindes- und Erwachsenenschutzgericht der Zivilabteilung des Obergerichts ist die zuständige
+gerichtliche Beschwerdeinstanz.
+Art. 66
+Anfechtungsobjekt
+Das Kindes- und Erwachsenenschutzgericht beurteilt Beschwerden gegen Verfügungen und Entscheide
+a
+
+der Kindes- und Erwachsenenschutzbehörden,
+
+b
+
+der Ärztinnen und Ärzte sowie der Einrichtungen.
+
+Art. 67
+Instruktion
+Die Instruktion des Beschwerdeverfahrens richtet sich nach Artikel 450d ZGB und sinngemäss nach
+Artikel 47 Absatz 2.
+Art. 68
+Öffentlichkeit
+1 Das Verfahren vor dem Kindes- und Erwachsenenschutzgericht ist nicht öffentlich.
+2 Auf Antrag einer verfahrensbeteiligten Person ordnet das Kindes- und Erwachsenenschutzgericht die
+
+Durchführung einer öffentlichen Verhandlung an, sofern nicht überwiegende Interessen entgegenstehen.
+3 Die Urteilsberatungen finden unter Ausschluss der Verfahrensbeteiligten und der Öffentlichkeit statt.
+
+Art. 69
+Beschwerdegründe und -entscheid
+1 Die Überprüfungsbefugnis des Kindes- und Erwachsenenschutzgerichts richtet sich nach Artikel 450a
+
+ZGB.
+2 Das Kindes- und Erwachsenenschutzgericht ist nicht an die Begehren der Verfahrensbeteiligten
+
+gebunden. Hebt es die angefochtene Verfügung oder den angefochtenen Entscheid auf, so urteilt es in der
+Sache oder weist die Akten ausnahmsweise zu neuer Beurteilung an die Kindes- und
+Erwachsenenschutzbehörde zurück.
+
+Art. 70
+Kostenverlegung
+1 Die Kostenverlegung richtet sich grundsätzlich nach den Bestimmungen des Gesetzes vom 23. Mai
+
+1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
+2 In einem aufwendigen Verfahren kann das Kindes- und Erwachsenenschutzgericht der betroffenen
+
+Person, die ihre Rechte im Beschwerdeverfahren selbst wahrnimmt oder sich durch jemanden vertreten
+lässt, der nicht Anwältin oder Anwalt ist, eine angemessene Parteientschädigung und Auslagenersatz
+zusprechen.
+3 Keine Verfahrenskosten werden erhoben in Verfahren betreffend
+
+a
+
+die fürsorgerische Unterbringung,
+
+b
+
+die Sterilisation von Personen unter umfassender Beistandschaft oder dauernd urteilsunfähiger
+Personen,
+
+c
+
+die Errichtung einer umfassenden Beistandschaft wegen geistiger Behinderung,
+
+d
+
+Kindesschutzmassnahmen.
+
+4 Artikel 63 Absatz 4 betreffend die Kosten für besondere Untersuchungen und Gutachten gilt
+
+sinngemäss.
+5 Der Grosse Rat regelt die Verfahrenskosten durch Dekret.
+
+Art. 71
+Übrige Verfahrensbestimmungen
+Die folgenden Bestimmungen über das Verfahren vor der Kindes- und Erwachsenenschutzbehörde finden
+im Verfahren vor dem Kindes- und Erwachsenenschutzgericht sinngemäss Anwendung:
+a
+
+Vertretung (Art. 48 und 49),
+
+b
+
+Mitwirkungspflicht (Art. 50),
+
+c
+
+Protokollierung (Art. 52),
+
+d
+
+Aktenführung und -einsicht (Art. 53),
+
+e
+
+Entscheidfindung (Art. 61).
+
+12. Ergänzendes Recht
+Art. 72
+Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, richten sich die Verfahren vor der
+Kindes- und Erwachsenenschutzbehörde und dem Kindes- und Erwachsenenschutzgericht nach den
+Bestimmungen des VRPG.
+13. Haftung des Kantons
+Art. 73
+1 Ansprüche gegen den Kanton nach Artikel 454 ZGB sind mittels Klage beim Regionalgericht geltend zu
+
+machen. Das Gericht stellt den Sachverhalt von Amtes wegen fest. Im Übrigen richten sich die örtliche
+Zuständigkeit und das Verfahren nach ZPO.
+2 Ist der Schaden durch widerrechtliches Handeln oder Unterlassen einer Mitarbeiterin oder eines
+
+Mitarbeiters des Kantons oder einer Person ausserhalb der Kantonsverwaltung verursacht worden, so
+steht dem Kanton der Rückgriff auf die verantwortliche Person zu. Artikel 102 PG gilt sinngemäss.
+3 Ist der Schaden durch widerrechtliches Handeln oder Unterlassen einer von der Gemeinde angestellten
+
+oder beauftragten Person verursacht worden, so kann der Kanton Rückgriff auf die Gemeinde nehmen. In
+diesem Fall ersetzt die Gemeinde dem Kanton die aufgrund des Urteils geschuldeten Schadenersatz- und
+Genugtuungszahlungen sowie die dem Kanton auferlegten Gerichtskosten und die
+Parteientschädigungen. Ergibt sich die Zahlungspflicht des Kantons aus einem gerichtlichen oder
+vertraglichen Vergleich, so ist die Gemeinde nur dann zum Ersatz verpflichtet, wenn sie dem Vergleich
+zugestimmt hat.
+4 Über streitige Rückgriffsansprüche nach Absatz 2 erlässt die Justiz-, Gemeinde- und Kirchendirektion
+
+nach Rücksprache mit der Finanzdirektion eine Verfügung. Gegen die Verfügung kann beim
+Verwaltungsgericht Beschwerde nach den Vorschriften des VRPG geführt werden.
+14. Einrichtungen und Heime
+Art. 74
+1 Der Kanton sorgt in Zusammenarbeit mit den Gemeinden dafür, dass die zum Vollzug der
+
+fürsorgerischen Unterbringung erforderlichen Plätze in geeigneten Einrichtungen und Heimen zur
+Verfügung stehen. Die Gesundheits- und Fürsorgedirektion und die Justiz-, Gemeinde- und
+Kirchendirektion ziehen für die Bedarfserhebung die Geschäftsleitung der Kindes- und
+Erwachsenenschutzbehörden bei.
+2 Mit Investitions- oder Betriebskostenbeiträgen an Einrichtungen und Heime im Sinne der
+
+Spitalversorgungs- und Sozialhilfegesetzgebung kann als Auflage die Verpflichtung zur Aufnahme von
+Personen verbunden werden, für die eine fürsorgerische Unterbringung angeordnet worden ist.
+15. Ausführungsbestimmungen
+Art. 75
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen.
+16. Übergangs- und Schlussbestimmungen
+16.1 Übergangsbestimmungen
+Art. 76
+Vorzeitige Anstellung der Präsidentinnen und Präsidenten
+1 Die Justiz-, Gemeinde- und Kirchendirektion kann mit den vom Regierungsrat ernannten Präsidentinnen
+
+und Präsidenten vereinbaren, dass ihr Arbeitsverhältnis ganz oder teilweise bereits vor dem Inkrafttreten
+des neuen Rechts beginnt.
+2 Die Präsidentinnen und Präsidenten erfüllen während der Phase der vorzeitigen Anstellung die ihnen
+
+von der Justiz-, Gemeinde- und Kirchendirektion zugewiesenen Arbeiten auf dem Gebiet des Aufbaus der
+Kindes- und Erwachsenenschutzbehörden.
+3 Sie sind administrativ dem Kantonalen Jugendamt zugeordnet.
+
+Art. 77
+Erstmalige Anstellung
+1. Mitglieder von Kindes- und Erwachsenenschutzbehörden
+1 In Abweichung von Artikel 8 Absatz 2 können bei der erstmaligen Anstellung auch Personen ohne die
+
+erforderliche Fachausbildung als Mitglieder einer Kindes- und Erwachsenenschutzbehörde ernannt
+werden, wenn sie zum Zeitpunkt der Anstellung über eine mindestens fünfjährige Berufserfahrung auf dem
+Gebiet des Kindes- und Erwachsenenschutzes verfügen.
+2 In Abweichung von Artikel 20 Absatz 2 hört die Justiz-, Gemeinde- und Kirchendirektion vor der
+
+erstmaligen Bestellung der Behörden die Rekurskommission für fürsorgerische Freiheitsentziehungen an.
+Art. 78
+2. Mitarbeiterinnen und Mitarbeiter des Behördensekretariats
+1 Die erstmalige Anstellung der Mitarbeiterinnen und Mitarbeiter des Behördensekretariats erfolgt durch
+
+die Justiz-, Gemeinde- und Kirchendirektion, soweit der Ausschuss der Geschäftsleitung dazu noch nicht
+in der Lage ist.
+2 Die Justiz-, Gemeinde- und Kirchendirektion berücksichtigt soweit möglich und geboten in erster Linie
+
+Personen, die vor dem Inkrafttreten des Gesetzes hauptberuflich auf dem Gebiet des
+Vormundschaftswesens tätig waren und deren bisheriges Arbeitsverhältnis aufgrund der Reorganisation
+aufgelöst wird.
+Art. 79
+Massnahmekosten
+Die Finanzierung von Massnahmen, die vor dem Inkrafttreten dieses Gesetzes angeordnet worden sind
+und danach noch andauern, richtet sich bis zum Rechtswechsel nach bisherigem Recht.
+
+Art. 80
+Einsicht in altrechtliche Aktendossiers
+1 Über das Einsichtsrecht in altrechtliche Dossiers entscheidet die bisher zuständige Behörde.
+2 Besteht die Behörde nicht mehr, so entscheidet der Gemeinderat oder eine vom Gemeinderat
+
+bezeichnete andere Behörde über Gesuche, welche sich auf Akten einer vormaligen Gemeindebehörde
+beziehen.
+Art. 81
+Delegation von Ausgabenbefugnissen
+Soweit für die erstmalige Bereitstellung der räumlichen und technischen Infrastruktur der Kindes- und
+Erwachsenenschutzbehörden neue Ausgaben im Rahmen der verfassungsmässigen Ausgabenbefugnisse
+des Grossen Rates oder des Volkes beschlossen werden müssen, sind die Ausgabenbefugnisse an den
+Regierungsrat delegiert.
+Art. 82
+Ausgleich der Lastenverschiebungen
+1 Der Ausgleich der Lastenverschiebungen aufgrund der Wirkungen dieses Gesetzes erfolgt gemäss
+
+Artikel 29b des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) [BSG
+631.1].
+2 Massgebend sind die Lastenverschiebungen gemäss Voranschlag des Jahres des Inkrafttretens dieses
+
+Gesetzes. Der Regierungsrat legt nach Anhörung der Interessenverbände der Gemeinden den
+massgebenden Betrag kantonal letztinstanzlich bis Mitte des dem Inkrafttreten dieses Gesetzes
+vorangehenden Jahres fest.
+3 Der Regierungsrat kann kantonal letztinstanzlich nach Anhörung der Interessenverbände der
+
+Gemeinden innerhalb von drei Jahren seit dem Inkrafttreten dieses Gesetzes den massgebenden Betrag
+erhöhen oder senken und damit allfällige Differenzen korrigieren, die sich zwischen Voranschlag und
+Rechnung des Jahres des Inkrafttretens dieses Gesetzes ergeben haben.
+Art. 83
+Evaluation
+Die Justiz-, Gemeinde- und Kirchendirektion evaluiert dieses Gesetz innerhalb von vier Jahren ab
+Inkrafttreten ein erstes Mal und schlägt gegebenenfalls die nötigen Massnahmen vor.
+16.2 Schlussbestimmungen
+Art. 84
+Änderung von Erlassen
+Folgende Erlasse werden geändert:
+1. Gesetz vom 9. September 1996 über das Kantons- und Gemeindebürgerrecht (KBüG) [BSG
+121.1]:
+2. Gesetz vom 12. September 1985 über Niederlassung und Aufenthalt der Schweizer (GNA) [BSG
+122.11]:
+3. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR) [BSG 141.1]:
+4. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
+(Organisationsgesetz, OrG) [BSG 152.01]:
+5. Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) [BSG
+152.04]:
+6. Personalgesetz vom 16. September 2004 (PG) [BSG 153.01]:
+7. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21]:
+8. Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG) [BSG 161.1]:
+9. Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
+ZGB) [BSG 211.1]:
+
+10. Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
+[BSG 213.22]:
+11. Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1]:
+12. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug (SMVG) [BSG 341.1]:
+13. Gesetz vom 16. Juni 2011 über freiheitsbeschränkende Massnahmen im Vollzug von
+Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG) [BSG 341.13]:
+14. Volksschulgesetz vom 19. März 1992 (VSG) [BSG 432.210]:
+15. Mittelschulgesetz vom 27. März 2007 (MiSG) [BSG 433.12]:
+16. Gesetz vom 18. November 2004 über die Ausbildungsbeiträge (ABG) [BSG 438.31]:
+17. Polizeigesetz vom 8. Juni 1997 (PolG) [BSG 551.1] :
+18. Steuergesetz vom 21. Mai 2000 (StG) [BSG 661.11]:
+19. Gesundheitsgesetz vom 2. Dezember 1984 (GesG) [BSG 811.01]:
+20. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (SHG) [BSG 860.1], mit Änderungen
+vom 24. Januar 2011 und vom 1. Februar 2011:
+Art. 85
+Aufhebung eines Erlasses
+Das Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
+Massnahmen der persönlichen Fürsorge (FFEG) wird aufgehoben (BSG 213.316).
+Art. 86
+Inkrafttreten
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Bern, 1. Februar 2012
+Im Namen des Grossen Rates
+Der Präsident: Giauque
+Die Vizestaatsschreiberin: Aeschmann
+RRB Nr. 0985 vom 27. Juni 2012:
+Inkrafttreten
+1. Folgende Bestimmungen des Gesetzes vom 1. Februar 2012 über den Kindes- und
+Erwachsenenschutz (KESG) treten am 1. Juli 2012 in Kraft:
+–
+
+Artikel 3 Absatz 4, 4 Absatz 2, 5, 6, 8, 9, 10, 11, 14, 76, 77, 78, 81, 82,
+
+–
+
+Artikel 84 Ziffer 6 (Personalgesetz vom 16. September 2004 [PG]).
+
+2. Alle übrigen Bestimmungen des KESG treten am 1. Januar 2013 in Kraft.
+3. Ziffer 1 des Dekrets vom 1. Dezember 2011 über die Anpassung von Dekreten an das Gesetz
+über den Kindes- und Erwachsenenschutz (Änderung des Dekrets vom 8. September 2009 über
+die Besetzung von Richter- und Staatsanwaltsstellen [BRSD]) tritt am 1. Juli 2012 in Kraft.
+4. Alle übrigen Bestimmungen des Dekrets vom 1. Dezember 2011 über die Anpassung von
+Dekreten an das Gesetz über den Kindes- und Erwachsenenschutz treten am 1. Januar 2013 in
+Kraft.
+Anhang
+1.2.2012 G
+BAG 12–47, in Kraft am 1. 7. 2012 bzw. 1. 1. 2013
