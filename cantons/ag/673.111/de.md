@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.111"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.111/versions/769/show_as_json"
+version: "2012-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.111/versions/3771/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/964"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
 (GebVV)
 
-Vom 02.05.2007 (Stand 01.01.2008)
+Vom 02.05.2007 (Stand 01.07.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 8, 14 Abs. 1, 28 Abs. 5, 37 Abs. 3, 41, 48 und 49 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1],
+gestützt auf die §§ 8, 12 Abs. 5, 28 Abs. 5, 37 Abs. 3, 41, 48 und 49 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1], \*
 
 beschliesst:
 
@@ -58,15 +58,51 @@ beschliesst:
 
 <sup>4</sup> Liegt aus umgebungsbedingten Gründen kein Schadenbild gemäss Absatz 2 vor und können Messwerte gemäss Absatz 3 nicht auf das versicherte Objekt angewendet werden, kann die Gebäudeversicherung den Schaden vergüten, wenn aufgrund des Schadenbilds am versicherten Objekt davon ausgegangen werden muss, dass die Voraussetzungen gemäss Absatz 2 erfüllt gewesen wären.
 
-###### § 5 Schäden durch Hochwasser und Überschwemmung (§ 12 Abs. 1 lit. c GebVG)
+###### § 4a \* Hagel (§ 12 Abs. 1 lit. b GebVG)
+
+<sup>1</sup> Hagel ist ein wetterbedingter Niederschlag in Form von Eiskörnern, der an einem versicherten Objekt einen Schaden durch direkte oder indirekte Einwirkung verursacht.
+
+<sup>2</sup> Nicht gedeckt ist die Beschädigung von ständig der Witterung ausgesetzten Bauteilen, die aufgrund ihrer Beschaffenheit oder alterungsbedingt einen Hagelwiderstand von weniger als eins (HW < 1) aufweisen.
+
+###### § 4b \* Schäden durch Hochwasser, Überschwemmung (§ 12 Abs. 1 lit. c GebVG) und Grundwasser (§ 12 Abs. 2 lit. d GebVG)
 
 <sup>1</sup> Hochwasser ist ein deutlich über dem langjährigen Mittelwert oder über den festgelegten Pegeln oder Abflussmengen liegender Wasserstand oder -abfluss in einem stehenden oder fliessenden Gewässer, der durch Niederschläge oder Schmelzwasser ausgelöst wurde.
 
 <sup>2</sup> Überschwemmung ist die vorübergehende Bedeckung einer Landfläche mit Wasser, die direkt durch Niederschläge oder Schmelzwasser oder durch Hochwasser gemäss Absatz 1 ausgelöst wurde.
 
-###### § 6 Grundwasser (§ 12 Abs. 2 lit. d GebVG)
+<sup>3</sup> Gedeckt sind auch Hochwasser- und Überschwemmungsschäden an Gebäuden als Folge von Präventionsmassnahmen, insbesondere Seenabsenkungen, selbst wenn diese ausserkantonal erfolgten, und auch dann, wenn sich die massgebende Vorhersage nicht verwirklichte.
 
-<sup>1</sup> Unter Grundwasser wird alles Wasser verstanden, das sich unter der Erdoberfläche befindet, handle es sich um Wasser des Grundwasserstroms, um Hang- oder um Sickerwasser.
+<sup>4</sup> Unter Grundwasser wird alles Wasser verstanden, das sich unter der Erdoberfläche befindet, unabhängig davon, ob es sich um Wasser des Grundwasserstroms, um Hang- oder um Sickerwasser handelt.
+
+###### § 4c \* Schneerutsch (§ 12 Abs. 1 lit. d GebVG)
+
+<sup>1</sup> Schneerutsch ist das unvermittelte beschleunigte Abgleiten einer sich natürlich angesammelten Schnee- oder Eismasse im freien Gelände oder vom Dach.
+
+###### § 4d \* Schneedruck (§ 12 Abs. 1 lit. d GebVG)
+
+<sup>1</sup> Schneedruck ist die Einwirkung des Gewichts einer ruhenden Schnee- oder Eismasse, die sich auf natürliche Art angesammelt hat.
+
+<sup>2</sup> Nicht gedeckt sind Schäden an Gebäuden, deren Tragwerkkonstruktion die nach den Regeln der Baukunde erforderliche Widerstandskraft gegenüber Schneedruck um 50 % und mehr unterschreitet.
+
+###### § 4e \* Erdrutsch (§ 12 Abs. 1 lit. e GebVG)
+
+<sup>1</sup> Ein Erdrutsch im versicherungstechnischen Sinn liegt vor, wenn gewachsenes Erdreich auf natürliche Art und Weise unaufhaltsam ins Rutschen gerät.
+
+<sup>2</sup> Ein Erdrutsch wird vermutet, wenn in der Umgebung des versicherten Objekts zum Zeitpunkt des Schadeneintritts namentlich weitere Gebäude beschädigt wurden, Risse und Brüche im Erdreich entstanden sind oder Bäume, Masten oder Zäune schräg gestellt wurden.
+
+###### § 5 Schutzziele (§ 12 Abs. 5 GebVG) \*
+
+<sup>1</sup> Die versicherungsrechtlichen Schutzziele entsprechen den gemäss der Baugesetzgebung massgebenden Regeln der Baukunde. \*
+
+<sup>2</sup> Soweit für eine versicherte Naturgefahr keine massgebenden Regeln der Baukunde bestehen, gelten die folgenden versicherungsrechtlichen Schutzziele: \*
+
+- a) \* in der Hagelprävention für ständig der Witterung ausgesetzte Bauteile HW 3, sofern solche Bauteile erhältlich und keine Baumaterialien mit einem geringeren Hagelwiderstand rechtlich vorgeschrieben sind,
+- b) \* bei in einer Gefahrenzone gelegenen Gebäuden wirksame Präventionsmassnahmen entsprechend dem Schutzdefizit gemäss Gefahrenkarte,
+- c) \* bei bekannter Gefahrenexposition geeignete Massnahmen, die das Gebäude weitgehend vor drohenden Elementarschäden schützen.
+
+###### § 6 Richtlinien anerkannter Fachverbände (§ 12 Abs. 5 GebVG) \*
+
+<sup>1</sup> Für die Beurteilung der Eignung und Wirksamkeit sowie des Kosten-Nutzen-Verhältnisses von Präventionsmassnahmen sind die Wegleitungen[^2] «Objektschutz gegen gravitative Naturgefahren» (Fassung 2005) und «Objektschutz gegen meteorologische Naturgefahren» (Fassung 2007) der Vereinigung Kantonaler Feuerversicherungen anwendbar. \*
 
 ## 2.3. Gegenstand und Höhe der Versicherung
 
@@ -144,7 +180,11 @@ beschliesst:
 
 <sup>1</sup> Soweit nicht in Spezialerlassen die kostenlose Erbringung von Leistungen vorgesehen ist, haben Gebäudeversicherung und Zentralverwaltung sich die einander gegenseitig erbrachten Leistungen kostendeckend abzugelten.
 
-# 4. Schlussbestimmungen
+# 4. Übergangs- und Schlussbestimmungen \*
+
+###### § 19a \* Übergangsbestimmungen zur Änderung vom 30. Mai 2012
+
+<sup>1</sup> Für die Eigentümerinnen und Eigentümer bestehender Gebäude gelten die Schutzziele gemäss § 5 Abs. 2 lit. a–c erst verbindlich nach erfolgter Information seitens der AGV.
 
 ###### § 20 Publikation und Inkrafttreten
 
@@ -169,11 +209,44 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 02.05.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 176 |
+| 30.05.2012 | 01.07.2012 | Ingress | geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 4a | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 4b | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 4c | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 4d | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 4e | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 5 | Titel geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 5 Abs. 1 | geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 5 Abs. 2 | geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 5 Abs. 2, lit. a) | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 5 Abs. 2, lit. b) | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 5 Abs. 2, lit. c) | eingefügt | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 6 | Titel geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 6 Abs. 1 | geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | Titel 4. | geändert | 2012/3-21 |
+| 30.05.2012 | 01.07.2012 | § 19a | eingefügt | 2012/3-21 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2007 | 01.01.2008 | Erstfassung | 2007 S. 176 |
+| Ingress | 30.05.2012 | 01.07.2012 | geändert | 2012/3-21 |
+| § 4a | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 4b | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 4c | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 4d | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 4e | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 5 | 30.05.2012 | 01.07.2012 | Titel geändert | 2012/3-21 |
+| § 5 Abs. 1 | 30.05.2012 | 01.07.2012 | geändert | 2012/3-21 |
+| § 5 Abs. 2 | 30.05.2012 | 01.07.2012 | geändert | 2012/3-21 |
+| § 5 Abs. 2, lit. a) | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 5 Abs. 2, lit. b) | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 5 Abs. 2, lit. c) | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
+| § 6 | 30.05.2012 | 01.07.2012 | Titel geändert | 2012/3-21 |
+| § 6 Abs. 1 | 30.05.2012 | 01.07.2012 | geändert | 2012/3-21 |
+| Titel 4. | 30.05.2012 | 01.07.2012 | geändert | 2012/3-21 |
+| § 19a | 30.05.2012 | 01.07.2012 | eingefügt | 2012/3-21 |
 
 [^1]: SAR 673.100
+[^2]: Die Wegleitungen können bei der Vereinigung Kantonaler Feuerversicherungen (VKF), Bundesgasse 20, Postfach, 3001 Bern, bezogen werden (Homepage http://www.vkf.ch).
