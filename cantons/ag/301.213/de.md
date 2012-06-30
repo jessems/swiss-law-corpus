@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.213"
 title: "Verordnung über die Umsetzung des Bundesgesetzes über die Neuordnung der Pflegefinanzierung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5811/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/5812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1528"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Umsetzung des Bundesgesetzes über die
 Neuordnung der Pflegefinanzierung *
-Vom 8. Dezember 2010 (Stand 1. Januar 2012)
+Vom 8. Dezember 2010 (Stand 1. Juli 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 25a Abs. 2 und 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1), Art. 10 Abs. 2 lit. a des Bundesgesetzes über
@@ -69,8 +69,9 @@ Auf die Erhebung einer Patientenbeteiligung wird im Rahmen von Absatz 1 sowie
 Die Leistungserbringer sorgen für die technischen Voraussetzungen zur Erhebung
 von Patientenbeiträgen. *
 § 4a * Leistungserbringer mit Leistungsvereinbarungen
-Zur Sicherstellung des Mindestangebots für die Pflege zu Hause gemäss § 12 Abs.
-2 und 3 PflG schliessen die Gemeinden mit geeigneten Leistungserbringern Leistungsvereinbarungen ab.
+Zur Sicherstellung des Mindestangebots für die Pflege zu Hause gemäss § 12
+Abs. 2 und 3 PflG schliessen die Gemeinden mit geeigneten Leistungserbringern
+Leistungsvereinbarungen ab.
 2
 Die Leistungsvereinbarungen beinhalten den Tarif für die Restkosten sowie den
 Umfang und die Abgeltung der gemeinwirtschaftlichen Leistungen.
@@ -96,16 +97,17 @@ Anhang 1.
 3
 Die Restkosten in der Höhe des Pauschalbetrags gemäss Anhang 1 werden den
 Leistungserbringern auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet. *
+
+2
+
+301.213
+
 § 6
 Pflichten der stationären Leistungserbringer
 1
 Die stationären Pflegeeinrichtungen
 a) * sind verpflichtet, eine Kosten- und Leistungsrechnung gemäss Branchenverband zu führen sowie das Bedarfsabklärungssystem BESA (Version LK2005)
 oder RAI/RUG (Version RAI-Nursing Home Handbuch 2007) zu verwenden,
-
-2
-
-301.213
 b) * haben mindestens eine eingeschränkte Revision gemäss Obligationenrecht
 durchzuführen,
 c)
@@ -113,9 +115,24 @@ melden unaufgefordert alle für die Tätigkeit der kantonalen Clearingstelle
 massgebenden Änderungen.
 § 7
 Pflegekosten
+1
 An den Kosten der Pflege in stationären Pflegeeinrichtungen beteiligen sich die
 Bewohnerinnen und Bewohner in der Höhe des nach Bundesrecht maximal zulässigen Pflegebeitrags. Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 2 dieser Verordnung werden dem Leistungserbringer auf Rechnung hin direkt
 von der kantonalen Clearingstelle vergütet. *
+1bis
+Stationäre Pflegeeinrichtungen mit einem entsprechenden spezialisierten Angebot erhalten pro an Demenz erkrankter Person und pro Tag als Restkosten einen
+zusätzlichen Betrag von Fr. 20.–, wenn folgende Voraussetzungen erfüllt sind: *
+a)
+Vorliegen eines Fachkonzepts für die spezialisierte Pflege von an Demenz
+erkrankten Personen (separativ oder integrativ),
+b)
+Nachweis der Personalressourcen im Stellenplan im Umfang von 0.2 Stellen
+pro an Demenz erkrankter Person,
+c)
+angepasste Infrastruktur für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ),
+d)
+Nachweis der Entlastung der an Demenz erkrankten Person von Fr. 20.– pro
+Tag bei der Betreuungstaxe.
 2
 Personen mit zivilrechtlichem Wohnsitz im Kanton Aargau und Aufenthalt in einer
 ausserkantonalen stationären Pflegeeinrichtung benötigen eine Kostengutsprache der
@@ -131,10 +148,12 @@ Bei Schwerstpflegebedürftigkeit werden die ungedeckten Pflegekosten dem Leistun
 5
 Schwerstpflegebedürftigkeit liegt vor bei Patientinnen und Patienten, die nicht
 mehr selbstständig atmen können und permanent beatmet werden müssen.
-1
+3
 
+301.213
 § 8
 Übrige Kosten
+1
 Die übrigen Kosten des Aufenthalts in stationären Pflegeeinrichtungen, wie namentlich Pensions- und Betreuungskosten, werden durch eigene Mittel der Bewohnerinnen und Bewohner finanziert.
 2
 Bei Personen, welche diese Kosten sowie die Beteiligung gemäss § 8 Abs. 1 nicht
@@ -144,17 +163,7 @@ Ergänzungsleistungen.
 Die Tagestaxe gemäss § 2 Absatz 1 lit. a Ziff. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau
 (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007 1) umfasst nur die
 Kosten für Unterkunft, Verpflegung und Betreuung. Sie erhöht sich um die Patientenbeteiligung gemäss § 8 Abs. 1 sowie die jeweiligen Leistungen der Hilflosenentschädigung der AHV, IV, Militär- oder Unfallversicherung.
-1
-
-1)
-
-SAR 831.300
-
-3
-
-301.213
 § 8a * Massnahmen zur Umsetzung des Tarifschutzes
-1
 Die stationären Pflegeeinrichtungen sind verpflichtet, sich über die Rechtmässigkeit und Wirtschaftlichkeit der von ihnen im Jahr 2011 verrechneten Tarife und
 Taxen auszuweisen. Allfällige ungerechtfertigterweise erhobene Beträge müssen
 von den Institutionen zurückerstattet werden.
@@ -173,8 +182,19 @@ die Leistungsdaten gemäss Art. 22a KVG, wenn diese nicht direkt von den
 eidgenössischen oder kantonalen statistischen Ämtern erhältlich sind,
 b)
 die Kostenrechnungen gemäss den Vorgaben des Departements.
+1
+
+1)
+
+4
+
+SAR 831.300
+
+301.213
+
 § 9
 Kantonale Clearingstelle
+1
 Der Kanton führt eine Clearingstelle. Sie hat insbesondere folgende Aufgaben:
 a)
 Sicherstellung des Zahlungsverkehrs in den in der Verordnung genannten
@@ -184,10 +204,10 @@ Kontrolle der Rechnungen,
 c)
 Weiterverrechnung der Kosten an die zuständigen ausserkantonalen Stellen.
 2
-Die von der Clearingstelle gemäss § 7 Abs. 1 vergüteten Pflegekosten werden der
-zuständigen Gemeinde verrechnet. Die entsprechenden Gemeindebeiträge gelten als
-zusätzliche Finanzbedarfsgrösse im Sinne von § 2 des Dekrets über den Finanz- und
-Lastenausgleich (Finanzausgleichsdekret, FLAD) vom 29. Mai 1984 1). *
+Die von der Clearingstelle gemäss § 7 Abs. 1 und Abs. 1bis vergüteten Pflegekosten
+werden der zuständigen Gemeinde verrechnet. Die entsprechenden Gemeindebeiträge gelten als zusätzliche Finanzbedarfsgrösse im Sinne von § 2 des Dekrets über den
+Finanz- und Lastenausgleich (Finanzausgleichsdekret, FLAD) vom 29. Mai
+1984 1). *
 2bis
 Zuständig für die Übernahme der Restkosten ist diejenige Gemeinde, in der die
 anspruchsberechtigte Person vor dem Eintritt in die Pflegeeinrichtung Wohnsitz
@@ -199,18 +219,8 @@ a)
 ungedeckte Pflegekosten bei Schwerstpflegebedürftigen gemäss § 7 Abs. 4,
 b)
 Kosten des administrativen Betriebs der kantonalen Clearingstelle.
-1
-
-1)
-
-4
-
-SAR 615.110
-
-301.213
 § 10
 Akut- und Übergangspflege
-1
 Das Departement Gesundheit und Soziales erteilt geeigneten stationären Leistungserbringern einen Leistungsauftrag.
 2
 Die Akut- und Übergangspflege gemäss Art. 25a Abs. 2 KVG kann von der Spitalärztin bzw. dem Spitalarzt verordnet werden, wenn folgende Bedingungen kumulativ erfüllt sind:
@@ -233,7 +243,17 @@ vorhandenen Fähigkeiten und Möglichkeiten wieder in der gewohnten Umgebung nut
 g)
 es wird ein Pflegeplan mit den Massnahmen zur Erreichung der Ziele nach
 Litera f aufgestellt.
+1
+
+1)
+
+SAR 615.110
+
+5
+
+301.213
 3
+
 Soweit ebenfalls medizinische, therapeutische oder psychosoziale Betreuung oder
 Behandlung notwendig sind, können diese ambulant oder in einer stationären Pflegeeinrichtung als Einzelleistungen erbracht werden. Sie sind nicht Bestandteil der
 Akut- und Übergangspflege.
@@ -251,20 +271,11 @@ dem Träger der Restkosten richten sich nach den Bestimmungen des Bundesgesetzes
 2
 Bei Streitigkeiten zwischen einer stationären Pflegeeinrichtung beziehungsweise
 einer Gemeinde und der kantonalen Clearingstelle erlässt das zuständige Departement einen begründeten Entscheid.
-
-1)
-
-SR 830.1
-
-5
-
-301.213
 3
-
 Entscheide gemäss Absatz 2 können mit Beschwerde beim Regierungsrat angefochten werden. Dessen Entscheid kann an das Verwaltungsgericht weitergezogen
 werden. Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die
 Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
-2007 1).
+2007 2).
 § 11a * Übergangsrecht zur Änderung vom 14. Dezember 2011
 1
 Für zugelassene Organisationen der Hilfe und Pflege zu Hause, welche über keinen
@@ -273,14 +284,25 @@ folgenden Tarife:
 a)
 Pflegetarif Krankenversicherer: Art. 7a Abs. 1 KLV,
 b)
-Mittel- und Gegenstände gemäss Anhang 2 KLV: maximal MiGelHöchstbetrag minus 15%.
+Mittel- und Gegenstände gemäss Anhang 2 KLV: maximal MiGel-Höchstbetrag minus 15%.
+
+1)
+2)
+
+6
+
+SR 830.1
+SAR 271.200
+
+301.213
+
 § 12
 Publikation, Inkrafttreten und Gültigkeit
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt auf den 1.
-Januar 2011 in Kraft und gilt bis 31. Dezember 2012. *
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt auf den
+1. Januar 2011 in Kraft und gilt bis 31. Dezember 2012. *
 2
 …*
-1
 
 Aarau, 8. Dezember 2010
 
@@ -290,11 +312,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-6
-
-SAR 271.200
+7
 
 301.213
 
@@ -323,6 +341,10 @@ Beschluss
 14.12.2011
 14.12.2011
 09.05.2012
+09.05.2012
+09.05.2012
+
+8
 
 Inkrafttreten
 01.01.2012
@@ -347,6 +369,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2012
+01.07.2012
 01.01.2012
 
 Element
@@ -372,6 +396,8 @@ Erlasstitel
 § 11a
 § 12 Abs. 1
 § 12 Abs. 2
+§ 7 Abs. 1bis
+§ 9 Abs. 2
 § 9 Abs. 2
 
 Änderung
@@ -397,6 +423,8 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
+geändert
 geändert
 
 AGS Fundstelle
@@ -423,8 +451,8 @@ AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/3-14
-
-7
+AGS 2012/3-14
+AGS 2012/3-14
 
 301.213
 
@@ -445,16 +473,16 @@ Erlasstitel
 § 6 Abs. 1, lit. a)
 § 6 Abs. 1, lit. b)
 § 7 Abs. 1
+§ 7 Abs. 1bis
 § 7 Abs. 2
 § 8a
+§ 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 2bis
 § 11a
 § 12 Abs. 1
 § 12 Abs. 2
-
-8
 
 Beschluss
 14.12.2011
@@ -472,9 +500,11 @@ Beschluss
 14.12.2011
 14.12.2011
 14.12.2011
+09.05.2012
 14.12.2011
 14.12.2011
 14.12.2011
+09.05.2012
 09.05.2012
 14.12.2011
 14.12.2011
@@ -497,9 +527,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -522,8 +554,10 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -547,14 +581,18 @@ AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/1-3
+AGS 2012/3-14
 AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/1-3
+AGS 2012/3-14
 AGS 2012/3-14
 AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/1-3
 AGS 2012/1-3
+
+9
 
 301.213
 
