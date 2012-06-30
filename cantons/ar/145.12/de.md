@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.12"
 title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/471/show_as_json"
+version: "2012-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Besoldungsverordnung<br>für die gerichtlichen Organe
 
-vom 13.09.2010 (Stand 01.01.2011)
+vom 13.09.2010 (Stand 01.07.2012)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -35,11 +35,11 @@ beschliesst:
 
 ###### Art. 3 Vermittler und Vermittlerinnen
 
-<sup>1</sup> Die jährliche Grundentschädigung für den Vermittler oder die Vermittlerin beträgt Fr. 9 000.–. Diese deckt die ersten 50 anbegehrten Vermittlungen eines Kalenderjahres. Für jede weitere Vermittlung wird je nach Ausgang des Verfahrens eine Fallpauschale ausgerichtet:
+<sup>1</sup> Die jährliche Grundentschädigung für den Vermittler oder die Vermittlerin beträgt Fr. 18 000.–. Diese deckt die ersten 50 erledigten Vermittlungen eines Kalenderjahres. Für jede weitere Vermittlung wird eine Fallpauschale von Fr. 250.– ausgerichtet. \*
 
-- a) bei Urteilsvorschlägen/Entscheiden[^4]
-- b) bei Vergleichen, Klageanerkennungen, Klagerückzügen[^5]
-- c) übrige Vermittlungen[^6]
+<sup>1<sup>bis</sup></sup> \*
+
+Für Stellvertreterarbeiten ohne Verfahrensabschluss steht dem Vermittler oder der Vermittlerin eine Entschädigung von Fr. 45.– pro Stunde zu.
 
 <sup>2</sup> Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen werden am Jahresende ausbezahlt.
 
@@ -53,7 +53,7 @@ beschliesst:
 - d) nach zwölf Dienstjahren
 - e) nach sechzehn Dienstjahren
 
-des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung[^7].
+des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung[^4].
 
 <sup>2</sup> Der Präsident oder die Präsidentin bezieht zusätzlich eine jährliche Präsidialzulage von Fr. 5 000–.
 
@@ -67,7 +67,7 @@ des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung[^7]
 - d) nach zwölf Amtsjahren
 - e) nach sechzehn Amtsjahren
 
-des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^8].
+des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^5].
 
 <sup>2</sup> Die Jahresbesoldung der Vizepräsidenten und Vizepräsidentinnen des Obergerichtes beträgt bei vollem Pensum
 
@@ -77,7 +77,7 @@ des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^8]
 - d) nach zwölf Amtsjahren
 - e) nach sechzehn Amtsjahren
 
-des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^9].
+des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^6].
 
 ###### Art. 6 Frühere Tätigkeiten
 
@@ -126,17 +126,17 @@ des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^9]
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 12. Mai 2003 über die Anstellung und Besoldung von Gerichtspräsidentinnen und -präsidenten sowie über die Entschädigung an nebenamtliche Richterinnen und Richter[^10]wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 12. Mai 2003 über die Anstellung und Besoldung von Gerichtspräsidentinnen und -präsidenten sowie über die Entschädigung an nebenamtliche Richterinnen und Richter[^7]wird aufgehoben.
 
 ###### Art. 12 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 30. Oktober 2006 über die Pensionskasse von Appenzell Ausserrhoden[^11] wird wie folgt geändert:
+<sup>1</sup> Die Verordnung vom 30. Oktober 2006 über die Pensionskasse von Appenzell Ausserrhoden[^8] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### Art. 13 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^12]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^9]
 
 Lf. Nr. / Abl. 1174
 
@@ -145,22 +145,29 @@ Lf. Nr. / Abl. 1174
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 13.09.2010 | 01.01.2011 | Erlass | Erstfassung | 1174 |
+| 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1 | geändert | 1222 / 2012, S. 703 |
+| 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1, a) | aufgehoben | 1222 / 2012, S. 703 |
+| 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1, b) | aufgehoben | 1222 / 2012, S. 703 |
+| 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1, c) | aufgehoben | 1222 / 2012, S. 703 |
+| 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | 1222 / 2012, S. 703 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 13.09.2010 | 01.01.2011 | Erstfassung | 1174 |
+| Art. 3 Abs. 1 | 04.06.2012 | 01.07.2012 | geändert | 1222 / 2012, S. 703 |
+| Art. 3 Abs. 1, a) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
+| Art. 3 Abs. 1, b) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
+| Art. 3 Abs. 1, c) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
+| Art. 3 Abs. 1<sup>bis</sup> | 04.06.2012 | 01.07.2012 | eingefügt | 1222 / 2012, S. 703 |
 
 [^1]: KV (bGS 111.1)
 [^2]: PG (bGS 142.21)
 [^3]: REIS (bGS 142.211.1)
-[^4]: Art. 210 ff. Zivilprozessordnung (ZPO; SR 272)
-[^5]: Art. 208 Zivilprozessordnung (ZPO; SR 272)
-[^6]: Art. 209 Zivilprozessordnung (ZPO; SR 272)
-[^7]: BVO (bGS 142.211)
-[^8]: BVO (bGS 142.211)
-[^9]: BVO (bGS 142.211)
-[^10]: bGS 145.12; lf. Nr. 835; Abl. 2003, S. 586
-[^11]: bGS 142.213
-[^12]: 1. Januar 2011 (RRB vom 21. Dezember 2010; Abl. 2010, S. 1579)
+[^4]: BVO (bGS 142.211)
+[^5]: BVO (bGS 142.211)
+[^6]: BVO (bGS 142.211)
+[^7]: bGS 145.12; lf. Nr. 835; Abl. 2003, S. 586
+[^8]: bGS 142.213
+[^9]: 1. Januar 2011 (RRB vom 21. Dezember 2010; Abl. 2010, S. 1579)
