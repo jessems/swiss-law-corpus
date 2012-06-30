@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.200"
 title: "Verordnung über die vom Staat delegierten Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99245/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/99247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19418"
 format: "pdf"
 ---
@@ -45,14 +45,8 @@ Bereich der Pflegequalität und der Patientensicherheit, die der Staatsrat an
 öffentliche oder private Anstalten oder Institutionen delegieren sollte.
 2
 Sie regelt jene Tätigkeiten direkt, die vom Staat bereits an die kantonale
-Einheit
-für
-Infektionskrankheiten
-und
-an
-das
-Walliser
-Gesundheitsobservatorium delegiert worden sind.
+Einheit für übertragbare Krankheiten und an das Walliser
+Gesundheitsobservatorium delegiert worden sind. 1
 Art. 3
 Grundsatz
 Der Staatsrat kann im Rahmen der Gesundheitsplanung die Ausführung
@@ -106,45 +100,46 @@ werden vom Kanton übernommen.
 Das Departement legt den Betrag der Kostenübernahme durch den Kanton
 aufgrund des Budgets, des Rechnungsabschlusses und des jährlichen
 Tätigkeitsberichtes fest.
-Art. 6
-Delegierung an die kantonale Einheit für Infektionskrankheiten
+Art. 6 1
+
+Delegierung an die kantonale Einheit für übertragbare
+Krankheiten
 1
-Die Tätigkeiten, die vom Staat an die kantonale Einheit für
-Infektionskrankheiten delegiert werden, sind durch die Umsetzung der
+Die Tätigkeiten, die vom Staat an die kantonale Einheit für übertragbare
+Krankheiten delegiert werden, sind durch die Umsetzung der
 Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten
 auf der Ebene des Kantons vorgezeichnet.
 2
-Das Departement delegiert nach Artikel 4 der vorliegenden Verordnung auf
-dem Vereinbarungsweg die spezifischen operativen Aufgaben, die den
-kantonalen Gesundheitsbehörden, insbesondere dem Kantonsarzt zufallen,
-und die in den vorgenannten Gesetzesbestimungen, insbesondere in Artikel
-125 GG definiert sind, an die kantonale Einheit für Infektionskrankheiten.
+Das Departement delegiert auf dem Vereinbarungsweg nach Artikel 4 an die
+kantonale Einheit für übertragbare Krankheiten die spezifischen operativen
+Aufgaben, die den kantonalen Gesundheitsbehörden, insbesondere dem
+Kantonsarzt, zufallen und die in den vorgenannten Gesetzesbestimmungen,
+insbesondere in Artikel 125 GG, definiert sind.
 3
-Das Departement kann die kantonale Einheit für Infektionskrankheiten mit
-sonstigen Aufgaben betrauen, zum Beispiel mit epidemiologischen Studien
-und Präventionsmassnahmen im Bereich der ansteckenden Krankheiten wie
+Das Departement kann der kantonalen Einheit für übertragbare Krankheiten
+sonstigen Aufgaben übertragen, zum Beispiel epidemiologischen Studien und
+Präventionsmassnahmen im Bereich der ansteckenden Krankheiten wie
 beispielsweise die anonyme Erkennung der HIV-Infektion und die Impfung
-gewisser Risikogruppen. Überdies kann die kantonale Einheit für
-Infektionskrankheiten mit der Zustimmung des Departements sonstige
+gewisser Risikogruppen. Überdies kann die kantonale Einheit für übertragbare
 
 811.200
--3Aufgaben für das Gesundheitsnetz Wallis (GNW) sowie für andere Partner
-wahrnehmen.
+-3Krankheiten mit der Zustimmung des Departements sonstige Aufgaben für
+das Gesundheitsnetz Wallis (GNW) sowie für andere Partner wahrnehmen.
 4
-Die kantonale Einheit für Infektionskrankheiten ist eine selbständige
-Verwaltungseinheit, die innerhalb der Stiftung des Zentralinstituts der
-Walliser Spitäler (ZIWS) geschaffen wurde, um vom medizinischen und
-wissenschaftlichen Umfeld dieses Instituts zu profitieren.
+Die kantonale Einheit für übertragbare Krankheiten ist eine selbständige
+Verwaltungseinheit, die in der Abteilung für Infektionskrankheiten des
+Zentralinstituts der Walliser Spitäler (ZIWS) eingegliedert ist, um vom
+medizinischen und wissenschaftlichen Umfeld dieses Instituts zu profitieren.
 5
-Der Chefarzt der kantonalen Einheit für Infektionskrankheiten ist der vom
-Staatsrat ernannte Kantonsarzt. Die Erfüllung der Aufgaben, die an diese
-Einheit delegiert wurden, untersteht der Aufsicht und Verantwortlichkeit des
-Kantonsarztes.
+Der verantwortliche Arzt der kantonalen Einheit für übertragbare
+Krankheiten ist der vom Staatsrat ernannte Kantonsarzt. Die Erfüllung der
+Aufgaben, die an diese Einheit delegiert werden, untersteht der Aufsicht und
+Verantwortlichkeit des Kantonsarztes.
 6
 Der Staatsrat bezeichnet aus der Mitte der beim ZIWS angestellten Ärzte,
 welche die nötigen Ausbildungsanforderungen erfüllen, einen oder mehrere
-Kaderärzte der kantonalen Einheit für Infektionskrankheiten als
-stellvertretende Chefärzte des Kantonsarztes.
+Kaderärzte der kantonalen Einheit für übertragbare Krankheiten als
+stellvertretende verantwortliche Ärzte des Kantonsarztes.
 Art. 7
 Delegierung an das Walliser Gesundheitsobservatorium (WGO)
 1
@@ -183,8 +178,8 @@ Stiftung des Zentralinstituts der Walliser Spitäler (ZIWS) geschaffen wurde,
 um vom medizinischen und wisssenschaftlichen Umfeld dieses Instituts zu
 profitieren.
 5
-Das WGO untersteht der Aufsicht und Verantwortlichkeit des Chefs der
-Dienststelle für Gesundheitswesen.
+Das WGO untersteht der Aufsicht und Verantwortlichkeit des Departements,
+welches für das Gesundheitswesen zuständig ist. 1
 6
 Das WGO erlässt ein internes Reglement, das der Genehmigung durch das
 Departement unterliegt, und das insbesondere die Modalitäten der
@@ -215,13 +210,21 @@ Das Departement ist mit der Anwendung der vorliegenden Verordnung
 beauftragt.
 2
 Diese wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem
-Gesundheitsgesetz vom 14. Februar 2008 in Kraft.1
+Gesundheitsgesetz vom 14. Februar 2008 in Kraft.
 So angenommen im Staatsrat zu Sitten, den 4. März 2009.
 Der Präsident des Staatsrates: Jean-Michel Cina
 Der Staatskanzler: Henri v. Roten
-
+Titel und Änderungen
 1
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 1. Juli 2009
+Änderung vom 30.05.2012
+
+Veröffentlichung
+GS/VS 2009, 221
+Abl. Nr. 24/2012
+
+Inkrafftreten
+1.07.2009
+1.07.2012
