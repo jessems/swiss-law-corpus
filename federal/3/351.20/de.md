@@ -4,8 +4,8 @@ sr: "351.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2_2_2"
 title: "Bundesgesetz vom 21. Dezember 1995 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung schwerwiegender Verletzungen des humanitären Völkerrechts"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20090101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verletzungen des humanitären Völkerrechts1
 
 351.20
 
-vom 21. Dezember 1995 (Stand am 1. Januar 2009)
+vom 21. Dezember 1995 (Stand am 1. Juli 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten2,3
@@ -58,7 +58,8 @@ Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der Bundesverfassun
 18. April 1999 (SR 101).
 3
 Fassung gemäss Art. 59 Ziff. 2 des BG vom 22. Juni 2001 über die Zusammenarbeit
-mit dem Internationalen Strafgerichtshof, in Kraft seit 1. Juli 2002 (SR 351.6).
+mit dem Internationalen Strafgerichtshof, in Kraft seit 1. Juli 2002 (AS 2002 1493;
+BBl 2001 391).
 4
 BBl 1995 IV 1101
 5
@@ -132,6 +133,7 @@ Bundesbehörden
 Gerichte entgegen.
 
 6
+
 7
 8
 9
@@ -140,7 +142,7 @@ Gerichte entgegen.
 2
 
 Siehe die V vom 12. Febr. 2003 über die Ausdehnung auf den Spezialgerichtshof für
-Sierra Leone (SR 351.201.11).
+Sierra Leone (SR 351.201.11) und vom 8. Juni 2012 über die Ausdehnung auf den Internationalen Residualmechanismus für Ad-hoc-Strafgerichte (SR 351.201.12).
 SR 351.1
 SR 351.11
 SR 351.1
@@ -206,14 +208,14 @@ Parteien gebunden.16
 
 SR 351.1
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 172.021
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Heute: Art. 25 und 26.
 SR 351.1
 
@@ -411,19 +413,19 @@ Gericht herauszugeben sind.
 6
 
 Fassung des Satzes gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 15 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
+1. April 2004 (AS 2003 2133; BBl 2001 4202).
 SR 351.1
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 351.1
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung von
 schwerwiegenden Verletzungen des humanitären Völkerrechts
@@ -622,9 +624,9 @@ Die Beschwerdefrist gegen die Schlussverfügung beträgt 20 Tage, gegen eine Zwi
 44
 
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 351.1
 
 9
@@ -688,9 +690,9 @@ das Ersuchen des betroffenen Internationalen Gerichts.
 10
 
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 31 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Heute: Art. 94 Abs. 1 und 4.
 SR 351.1
 
@@ -737,15 +739,12 @@ und tritt einen Tag nach der Verabschiedung in Kraft.
 3 Er untersteht nach Artikel 89bis Absatz 2 der Bundesverfassung53 dem fakultativen
 
 Referendum und gilt bis zum 31. Dezember 2003.
-4 Die Geltungsdauer dieses Beschlusses wird bis zum 31. Dezember 2008 verlängert.54
-5 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2013 verlängert.55
+
 49
 50
 51
 52
 53
-54
-55
 
 SR 351.1
 SR 311.0
@@ -755,15 +754,24 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
 18. April 1999 (SR 101).
 Der genannten Bestimmungen entspricht heute Art. 141 der BV vom 18. April 1999
 (SR 101).
-Eingefügt durch Art. 59 Ziff. 2 des BG vom 22. Juni 2001 über die Zusammenarbeit
-mit dem Internationalen Strafgerichtshof, in Kraft seit 1. Juli 2002 (SR 351.6).
-Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4611; BBl 2007 7533).
 
 11
 
 351.20
 
+Rechtshilfe
+
+4 Die Geltungsdauer dieses Beschlusses wird bis zum 31. Dezember 2008 verlängert.54
+5 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2013 verlängert.55
+
+54
+
+55
+
 12
 
-Rechtshilfe
+Eingefügt durch Art. 59 Ziff. 2 des BG vom 22. Juni 2001 über die Zusammenarbeit
+mit dem Internationalen Strafgerichtshof, in Kraft seit 1. Juli 2002 (AS 2002 1493;
+BBl 2001 391).
+Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4611; BBl 2007 7533).
