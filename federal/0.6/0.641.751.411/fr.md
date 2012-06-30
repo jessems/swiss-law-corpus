@@ -4,8 +4,8 @@ sr: "0.641.751.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/83"
 title: "Accord du 29 janvier 2010 relatif au Traité entre la Confédération suisse et la Principauté de Liechtenstein concernant les taxes environnementales dans la Principauté de Liechtenstein (avec appendices)"
 lang: "fr"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20110414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-83-20110414-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-83-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu le 29 janvier 2010
 Appliqué à titre provisoire à partir du 1er février 2010
 Entré en vigueur le 14 avril 20112
 
-(Etat le 14 avril 2011)
+(Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse
 et
@@ -91,7 +91,9 @@ Accord sont poursuivies et jugées par les autorités compétentes de la Conféd
 suisse et de la Principauté selon la législation liechtensteinoise en la matière. Cellesci appliquent alors le droit de procédure suisse ou liechtensteinois déterminant. Les
 moyens de droit sont chaque fois ceux du droit respectif.
 
-Chapitre II Taxes environnementales (sans taxe sur le CO2)
+Chapitre II
+Taxes environnementales sans taxes pour la réduction des émissions
+de CO24
 Art. 3
 
 Indemnisation des prestations d’exécution
@@ -107,16 +109,21 @@ de financement
 1) Les recettes encaissées dans les territoires nationaux des deux Etats contractants
 et à la frontière en application de la perception des taxes environnementales de
 financement sont versées dans une caisse commune à instituer auprès du Département fédéral des finances.
-2) Chacun des Etats contractants reçoit de la caisse commune des compensations
-pour les prestations éligibles en vertu des dispositions de sa législation respective.
+
+4
 
 2
 
+Nouvelle teneur selon l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+
 Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
 
-Art. 5
-
 0.641.751.411
+
+2) Chacun des Etats contractants reçoit de la caisse commune des compensations
+pour les prestations éligibles en vertu des dispositions de sa législation respective.
+Art. 5
 
 Répartition des recettes provenant des taxes environnementales
 incitatives
@@ -132,7 +139,47 @@ nombre total des habitants des deux Etats après les derniers recensements respe
 des frais d’exploitation annuels de l’Administration fédérale des douanes et des
 autres autorités d’exécution.
 
-Chapitre III Dispositions particulières concernant la taxe sur le CO2
+Chapitre III
+Dispositions particulières concernant les taxes pour la réduction
+des émissions de CO25
+Art. 5a6
+
+Répartition des recettes encaissées en application de la sanction
+imposée pour limiter les émissions de CO2 des voitures de tourisme
+
+1) Les recettes dues dans les territoires nationaux des deux Etats contractants en
+application de la sanction imposée pour limiter les émissions de CO2 des voitures de
+tourisme sont versées dans une caisse commune créée par la Confédération suisse.
+2) La Principauté de Liechtenstein reçoit annuellement de la caisse commune la part
+résultant de la formule de calcul mentionnée à l’Appendice IV au présent Accord.
+Les corrections éventuelles qui devraient être apportées sur la base des décomptes
+finaux qui ne seraient disponibles qu’après la clôture des comptes de l’année de
+prélèvement seront comptabilisées avec la part de l’année suivante.
+Art. 5b7
+
+Champ d’application des dispositions relatives à la réduction
+des émissions de CO2 des voitures de tourisme
+
+Lors de l’application des dispositions suisses relatives à la réduction des émissions
+de CO2 des voitures de tourisme, l’importation au Liechtenstein est considérée
+5
+6
+7
+
+Nouvelle teneur selon l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+Introduit par l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+Introduit par l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+
+3
+
+0.641.751.411
+
+Impôts indirects
+
+comme importation en Suisse et l’immatriculation effectuée au Liechtenstein, comme immatriculation effectuée en Suisse.
 Art. 6
 
 Répartition des recettes provenant de la taxe sur le CO2
@@ -160,13 +207,7 @@ s’avère que le total des émissions produites pendant cette période par les 
 liechtensteinoises exemptées de la taxe sur le CO2 diffère des droits d’émission
 attribués à ces entreprises par la Suisse, les autorités liechtensteinoises et suisses
 compétentes procéderont à un échange compensatoire de droits nationaux d’émission (Assigned Amount Units, AAU).
-
-3
-
-0.641.751.411
 Art. 8
-
-Impôts indirects
 
 Exploitants d’installations au sens de la loi liechtensteinoise sur les
 échanges de droits d’émission
@@ -180,6 +221,12 @@ déjà perçues leur sont remboursées par l’Administration fédérale des dou
 moyennant présentation de preuves et d’une attestation de l’autorité liechtensteinoise
 compétente confirmant que leurs activités sont autorisées par ladite loi sur les
 échanges de droits d’émission.
+
+4
+
+Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
+
+0.641.751.411
 
 Chapitre IV Dispositions finales
 Art. 9
@@ -210,13 +257,6 @@ l’un des Etats contractants; pour ce faire, chaque Etat contractant désigne u
 comme président à désigner par les gouvernements des deux Etats contractants. Les
 membres arbitres des deux Etats contractants doivent être convoqués dans les trois
 mois après que l’un des Etats contractants ait communiqué à l’autre qu’il veut soumettre le problème litigieux à un tribunal arbitral.
-
-4
-
-Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
-
-0.641.751.411
-
 2) Si les délais mentionnés dans l’al. 1 ci-dessus ne sont pas respectés, chacun des
 Etats contractants peut, à défaut d’un accord, demander au président de la Cour
 européenne des Droits de l’homme de procéder aux nominations nécessaires. Si le
@@ -228,7 +268,15 @@ après le président ou le vice-président, qui n’est ni Suisse ni Liechtenste
 procéder aux nominations.
 3) Le Tribunal arbitral prend ses décisions à la majorité des voix, sur la base des
 traités existants entre les deux Etats et conformément au droit international public.
-Ses décisions sont sans appel. Chaque Etat contractant supporte les coûts occasionnés par son représentant; les honoraires du président et les autres coûts sont supportés à part égale par les deux Etats. Pour le reste, le Tribunal arbitral règle sa procédure lui-même.
+Ses décisions sont sans appel. Chaque Etat contractant supporte les coûts occasionnés par son représentant; les honoraires du président et les autres coûts sont suppor-
+
+5
+
+0.641.751.411
+
+Impôts indirects
+
+tés à part égale par les deux Etats. Pour le reste, le Tribunal arbitral règle sa procédure lui-même.
 Art. 12
 
 Entrée en vigueur et durée de validité
@@ -251,21 +299,21 @@ Paul Seger
 
 Hubert Büchel
 
-5
+6
+
+Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
 
 0.641.751.411
-
-Impôts indirects
-
-Appendice I
+Appendice I8
 (législation fédérale)
+
 Loi fédérale du 7 octobre 1983 sur la protection de l’environnement (loi sur la
 protection de l’environnement, LPE, RS 814.01), art. 32e, al. 1 et 2; art. 35a, al. 1 à
 8; art. 35b, al. 1 à 4; art. 35bbis, al. 1 à 5; art. 35c et 54; art. 61, al. 1, let. i, al. 2 et 3;
 art. 61a; art. 62, al. 2.
 Loi fédérale du 8 octobre 1999 sur la réduction des émissions de CO2 (loi sur le
 CO2, RS 641.71), art. 1; art. 2, al. 1, 2 et 7; art. 7, al. 1 à 3; art. 8 et 9; art. 10, al. 1, 2,
-4 et 5; art. 11 à 14.
+4 et 5; art. 11; art. 11d, al. 1; art. 11e à 11g; art. 12 à 14.
 Ordonnance du 26 septembre 2008 relative à la taxe sur les sites contaminés (OSites,
 RS 814.681), art. 1, let. a; art. 2; art. 3, al. 1, let. b et c, al. 2 et 3; art. 4 à 8; art. 17,
 al. 1.
@@ -282,14 +330,21 @@ art. 1 à 24, 26 à 29, 31 et 32; Appendice.
 Ordonnance du 22 juin 2005 régissant l’imputation des réductions d’émissions
 opérées à l’étranger (O sur l’imputation du CO2, RS 641.711.1), art. 2, 4; art. 5,
 al. 2; art. 6.
+Ordonnance du 16 décembre 2011 sur la réduction des émissions de CO2 des voitures de tourisme (RS 641.714), art. 1 et 2; art. 3, al. 1, 3 et 4; art. 4 à 25; art. 28,
+art. 30, al. 2, let. b et annexe 2.
 
-6
+8
 
-Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
+Mis à jour selon l’art. 2 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+
+7
 
 0.641.751.411
 
-Appendice II
+Impôts indirects
+
+Appendice II9
 (législation fédérale directement applicable)
 Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA,
 RS 172.021).
@@ -302,12 +357,20 @@ RS 814.318.142.1), art. 2, al. 1; art. 3, 4 et 6; Appendice 1, ch. 32.
 Ordonnance du DETEC du 27 septembre 2007 sur le registre national des échanges
 de quotas d’émission (RS 641.712.2).
 Ordonnance du 3 juin 2005 sur les émoluments de l’Office fédéral de l’environnement (OEmol-OFEV, RS 814.014), art. 1 à 9.
+Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT;
+RS 741.511).
+Ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative (RS 172.041.0), art. 13.
 
-7
+9
+
+8
+
+Mis à jour selon l’art. 2 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+
+Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
 
 0.641.751.411
-
-Impôts indirects
 
 Appendice III
 (formule de calcul concernant la taxe sur le CO2)
@@ -373,4 +436,120 @@ CO2, état le 1er juillet 2007 (RO 2007 2915)
 L’OFEV et l’AFU se communiquent les valeurs effectives de chaque année jusqu’au
 15 avril de l’année suivante.
 
-8
+9
+
+0.641.751.411
+
+Impôts indirects
+
+Appendice IV10
+(formule de calcul concernant les recettes dues en application de la sanction imposée
+pour limiter les émissions de CO2 des voitures de tourisme)
+La part de la caisse commune à laquelle la Principauté de Liechtenstein a droit en
+vertu de l’art. 5a, al. 1 de l’Accord résulte de la formule:
+XFL =
+
+XGFL + XDFL
+
+XGFL et XDFL résultant eux-mêmes des formules suivantes:
+Grands importateurs:
+
+XGFL 
+
+IGTFL * SGFL / CH VKGI  GI FL
+
+IGTFL / CH
+GI FL / CH
+
+Petits importateurs :
+XDFL 
+
+IDTFL * SDFL / CH VKFL / CH * IDTFL
+
+IDTFL / CH
+IDTFL / CH
+
+Explication des abréviations
+XFL
+
+= part liechtensteinoise complète de la caisse commune durant l’année
+civile comptabilisée, en francs suisses (art. 5a, al. 1)
+
+XGFL
+
+= part liechtensteinoise de la sanction appliquée aux grands importateurs durant l’année civile comptabilisée, en francs suisses
+
+XDFL
+
+= part liechtensteinoise de la sanction appliquée aux petits importateurs durant l’année civile comptabilisée, en francs suisses
+
+IGTFL/CH
+
+= nombre total des immatriculations de grands importateurs au Liechtenstein et en Suisse durant l’année civile comptabilisée
+
+IGTFL
+
+= nombre des immatriculations de grands importateurs au Liechtenstein durant l’année civile comptabilisée
+
+SGFL/CH
+
+= recettes encaissées en application de la sanction appliquée aux
+grands importateurs au Liechtenstein et en Suisse durant l’année
+civile comptabilisée
+
+VKGI
+
+= coûts administratifs totaux de l’Office fédéral de l’énergie (OFEN)
+pour le décompte des grands importateurs durant l’année civile
+comptabilisée
+
+GIFL
+
+= nombre de grands importateurs au Liechtenstein durant l’année
+civile comptabilisée
+
+10
+
+10
+
+Introduit par l’art. 2 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 4101).
+
+Taxes environnementales. Ac. relatif au Traité avec le Liechtenstein
+
+0.641.751.411
+
+GIFL/CH
+
+= nombre total de grands importateurs au Liechtenstein et en Suisse
+durant l’année civile comptabilisée
+
+IDTFL/CH
+
+= nombre total des immatriculations de petits importateurs au Liechtenstein et en Suisse durant l’année civile comptabilisée
+
+IDTFL
+
+= nombre total des immatriculations de petits importateurs au Liechtenstein durant l’année civile comptabilisée (évaluation OFROU:
+fiche d’homologation «X» et 1. IV FL, à l’exclusion des grands
+importateurs)
+
+SDFL/CH
+
+= recettes encaissées en application de la sanction appliquée aux petits
+importateurs au Liechtenstein et en Suisse durant l’année civile
+comptabilisée
+
+VKFL/CH
+
+= coûts administratifs totaux de l’Office fédéral des routes (OFROU)
+pour le traitement des voitures de tourisme de petits importateurs
+immatriculées au Liechtenstein durant l’année civile comptabilisée
+
+11
+
+0.641.751.411
+
+12
+
+Impôts indirects
