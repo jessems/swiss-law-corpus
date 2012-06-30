@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126264/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/126270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -37,7 +37,8 @@ und der Pädagogischen Hochschule.
 2 Vorbehalten bleiben abweichende Vorschriften der besonderen Gesetzgebung, insbesondere für
 
 Lehrkräfte, Geistliche, Mitarbeiterinnen und Mitarbeiter der Universität, der Berner Fachhochschule und
-der Pädagogischen Hochschule, Richterinnen und Richter, das Polizeikorps und die Spitalärzteschaft.
+der Pädagogischen Hochschule, Richterinnen und Richter, das Polizeikorps, die Spitalärzteschaft und
+Mitglieder der Kindes- und Erwachsenenschutzbehörden. [Fassung vom 1. 2. 2012]
 3 Für nebenamtlich tätige Personen gelten nur die Bestimmungen über die Amtsdauer, den generellen
 
 Gehaltsaufstieg, das Amtsgeheimnis, den Ausstand, die Annahme von Geschenken, die
@@ -69,7 +70,6 @@ werden.
 8 ... [Aufgehoben am 2. 4. 2008]
 
 1.2 Grundsätze der Personalpolitik
-
 Art. 4
 Grundlagen und Ziele
 Die Personalpolitik des Kantons
@@ -158,8 +158,8 @@ Sie fördern und überwachen insbesondere den zweckmässigen Personaleinsatz sow
 
 Personaleinsatz verantwortlich.
 Art. 7 [Fassung vom 11. 6. 2009]
-Steuerungsinstrumente
 
+Steuerungsinstrumente
 Der Regierungsrat und die Justizleitung schaffen Instrumente zur Überwachung und Steuerung der
 Personalkosten und der Stellenentwicklung und stimmen diese aufeinander ab.
 1.3 Mitwirkung und Sozialpartnerschaft
@@ -224,8 +224,8 @@ Umsetzung solcher Massnahmen mitzuhelfen.
 
 Gehaltszahlungspflicht.
 2. Begründung, Änderung und Beendigung des Arbeitsverhältnisses
-2.1 Allgemeine Bestimmungen
 
+2.1 Allgemeine Bestimmungen
 Art. 13
 Voraussetzungen für die Begründung eines Arbeitsverhältnisses
 1 Die Begründung eines Arbeitsverhältnisses setzt persönliche und fachliche Eignung voraus.
@@ -291,7 +291,6 @@ Befristung vorgesehen werden.
 
 werden. Ohne Unterbruch an-einandergereihte befristete Arbeitsverhältnisse, die zusammen über fünf
 Jahre dauern, gelten als ein unbefristetes Arbeitsverhältnis.
-
 Art. 17 [Fassung vom 2. 4. 2008]
 Abweichende Regelungen für Personalkategorien
 Der Regierungsrat kann in begründeten Fällen für bestimmte Personalkategorien von diesem Gesetz
@@ -350,10 +349,10 @@ Angestellten in der Regel auf Probe an. [Fassung vom 2. 4. 2008]
 
 gekündigt werden. Während des ersten Monats beträgt die Kündigungsfrist sieben Tage, während der
 weiteren Probezeit einen Monat.
+
 3 Die Probezeit dauert unter Vorbehalt von Absatz 4 höchstens sechs Monate. Erfolgt während der
 
 Probezeit keine Kündigung, wird das Arbeitsverhältnis definitiv.
-
 4 Verkürzt sich die Beurteilungszeit infolge Abwesenheit vom Arbeitsplatz, kann die Anstellungsbehörde
 
 [Fassung vom 2. 4. 2008] die Probezeit entsprechend verlängern.
@@ -420,9 +419,9 @@ werden.
 2 Abweichungen von diesem Gesetz sind zulässig betreffend Kündigungsfrist (Art. 25 Abs. 1) und
 
 Abgangsentschädigung (Art. 32), wobei die Abgangsentschädigung den gesetzlich vorgesehenen
+
 Maximalbetrag nicht überschreiten darf. Überdies können Beiträge an die Kosten einer externen
 Unterstützung bei der beruflichen Neuorientierung gewährt werden.
-
 3 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss der Austrittsvereinbarung
 
 zuständig ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle
@@ -502,7 +501,6 @@ wird und die oder der Angestellte nicht im Sinn von Artikel 23 versetzt werden k
 
 und Entlassungen infolge Aufhebung von Stellen nach Möglichkeit zu vermeiden oder durch Finanzierung
 von flankierenden Massnahmen sozial verträglich zu gestalten.
-
 Art. 31
 Zumutbarkeit
 1 Eine andere Stelle ist zumutbar, wenn folgende Voraussetzungen kumulativ erfüllt sind:
@@ -570,9 +568,9 @@ Art. 34
 Unverschuldete Entlassung
 Bei Kündigung des Arbeitsverhältnisses nach Artikel 30 gelten Personen als unverschuldet entlassen,
 wenn ihnen keine andere zumutbare Stelle im Sinn von Artikel 31 angeboten worden ist.
+
 Art. 35
 Vorsorgerechtliche Verschuldensfeststellung
-
 1 Kündigt die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis, wird festgestellt, ob die
 
 Entlassung im Sinn der Anspruchsvoraussetzungen für besondere vorsorgerechtliche Leistungen bzw. für
@@ -646,11 +644,11 @@ die durch die besondere Gesetzgebung bezeichneten Behörden.
 
 Art. 39
 Beendigung mit Ablauf der Amtsdauer
+
 1 Das Arbeitsverhältnis endet mit Ablauf der Amtsdauer.
 2 Wenn die Justizkommission gedenkt, dem Grossen Rat die Nichtwiederwahl eines hauptamtlichen
 
 Behördenmitglieds vorzuschlagen, setzt sie die davon betroffene Person vor Ablauf der Amtsdauer unter
-
 Angabe der Gründe in Kenntnis. [Fassung vom 11. 6. 2009]
 Art. 40
 Rücktritt während der Amtsdauer
@@ -712,6 +710,7 @@ Art. 44
 Art. 45
 Niederlassungsfreiheit
 1 Für die Mitarbeiterinnen und Mitarbeiter gilt die Niederlassungsfreiheit.
+
 2 Der Regierungsrat kann durch Verordnung für bestimmte Berufsgruppen eine grundsätzliche
 
 Wohnsitzpflicht festlegen, wenn überwiegende öffentliche Interessen es verlangen.
@@ -770,6 +769,7 @@ Arbeitstage pro Jahr in Anspruch genommen werden, ohne dass damit eine Gehaltsk�
 Abgabepflicht verbunden ist. Erfordert die Ausübung des Amtes eine weiter gehende Abwesenheit, ist der
 Regierungsrat zur Regelung des Einzelfalles ermächtigt. Er kann in diesem Fall eine angemessene
 Gehaltskürzung oder eine Abgabepflicht der für die Ausübung des öffentlichen Amtes bezogenen
+
 Entschädigung festlegen.
 3 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
@@ -828,6 +828,7 @@ vom 2. 4. 2008]
 4 Die Ermächtigung darf nur verweigert werden, wenn überwiegende öffentliche oder private Interessen es
 
 verlangen. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
+
 5 Die Mitteilungsrechte und -pflichten nach der besonderen Gesetzgebung bleiben vorbehalten. [Die
 
 Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
@@ -902,6 +903,7 @@ Regierungsrat festgesetzt.
 Art. 63
 Grundsatz
 Die zuständigen Behörden legen das Gehalt nach objektiven Kriterien fest. Sie berücksichtigen dabei
+
 a
 
 die an die Funktion gestellten Anforderungen und Belastungen,
@@ -976,6 +978,7 @@ Gehaltsbestandteil.
 
 Art. 69
 Gehaltsklassen
+
 1 Die Anzahl der Gehaltsklassen und die entsprechenden Grundgehälter werden im Anhang zu diesem
 
 Gesetz festgelegt.
@@ -1036,9 +1039,9 @@ Gehaltsaufstieg zur Verfügung steht.
 2 Er berichtet dem Grossen Rat periodisch über die Verwendung des Gehaltssummenanteils für den
 
 individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg.
+
 4.1.3 Besondere Entschädigungen
 Art. 76
-
 Auslagenersatz
 1 Den Mitarbeiterinnen und Mitarbeitern werden Auslagen ersetzt, die bei der Aufgabenerfüllung
 
@@ -1103,9 +1106,9 @@ Regierungsrat kann den Betrag der Teuerung anpassen.
 3 Im Übrigen findet die Spesenregelung für Mitglieder des Regierungsrates sinngemäss Anwendung.
 
 4.2 Zulagen
+
 4.2.1 Familienzulagen [Fassung vom 2. 4. 2008]
 Art. 83 [Fassung vom 2. 4. 2008]
-
 Kinder- und Ausbildungszulagen
 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Familienzulagen (Kinder- und
 Ausbildungszulagen) nach dem Bundesgesetz vom 24. März 2006 über die Familienzulagen
@@ -1173,10 +1176,10 @@ vornehmen, kann der Regierungsrat für die betroffenen Personen eine Zulage fest
 
 massgebenden Grundgehalts. Der Regierungsrat prüft periodisch, ob die Voraussetzungen für die
 Ausrichtung der Arbeitsmarktzulage weiterhin gegeben sind.
+
 3 Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere, ob die Zulage für die
 
 berufliche Vorsorge massgebend ist oder nicht.
-
 4.3 Prämien
 Art. 89
 Leistungsprämien
@@ -1291,10 +1294,10 @@ Tätigen in Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich zugefüg
 
 unverhältnismässig schwer betroffen sind und ihnen nicht zugemutet werden kann, den Schaden selber zu
 tragen.
+
 3 Für Verletzungen der körperlichen Integrität und schwere Persönlichkeitsverletzungen haben die
 
 Geschädigten Anspruch auf eine angemessene Genugtuung.
-
 Art. 101
 Haftung von Organisationen oder Personen ausserhalb der Kantonsverwaltung
 1 Öffentliche Organisationen des kantonalen Rechts und private Organisationen oder Personen, die
@@ -1354,11 +1357,11 @@ jeweilige Organisation oder Person zu richten. Diese erlässt eine Verfügung.
 
 geführt werden.
 Art. 104b [Eingefügt am 10. 4. 2008]
+
 3. bei Ansprüchen gegen den Kanton aus der Amtstätigkeit von hauptamtlichen Behördenmitgliedern
 1 Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung aus der Amtstätigkeit von
 
 Mitgliedern des Regierungsrates und von Behördenmitgliedern gemäss Artikel 38 Absatz 1 sind durch
-
 Klage beim Verwaltungsgericht geltend zu machen. Vorbehalten bleibt Absatz 2.
 2 Entsprechende Ansprüche aus der Amtstätigkeit von Mitgliedern des Verwaltungsgerichts sind durch
 
@@ -1418,10 +1421,10 @@ Verordnung des Regierungsrates
 2 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind, ganz oder teilweise an die
 
 zuständige Direktion oder die Staatskanzlei, an eine selbstständige öffentlich-rechtliche Anstalt, an das
+
 Obergericht oder an das Verwaltungsgericht übertragen, soweit die Kantonsverfassung und dieses Gesetz
 die Übertragung nicht ausschliessen.
 Art. 110
-
 Gesamtarbeitsvertrag
 1 Der Regierungsrat kann, statt eine Verordnung zu erlassen, einen öffentlich-rechtlichen
 
@@ -1483,11 +1486,11 @@ in der Volksabstimmung angenommen wird, tritt Artikel 72 mit folgendem Wortlaut 
 1 Der Aufstieg innerhalb einer Gehaltsklasse erfolgt durch Anrechnung von Gehaltsstufen. Der
 
 Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung fest.
+
 2 Der Aufstieg über die Gehaltsstufen ist von der Erfahrung und der individuellen Leistungsbeurteilung
 
 nach Artikel 48 abhängig. Überdies kann eine für die Ausübung der Funktion dienliche Fort- und
 Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
-
 3 Ausnahmsweise kann einzelnen Mitarbeiterinnen und Mitarbeitern oder einer Berufsgruppe ein
 
 ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es die besonderen Verhältnisse erfordern.
@@ -1542,9 +1545,9 @@ Staatsanwaltschaft; BSG 161.1]:
 7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]:
 8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung der Schiffe
 (Schifffahrtsgesetz): [BSG 767.1]
+
 9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG)
 [Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71] :
-
 10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
@@ -1723,9 +1726,9 @@ Vertrag ersetzt, wenn sie eine Änderung erfahren.
 1. Januar 2009 gegenüber der bisherigen Regelung für Kinder- und Betreuungszulage
 schlechtergestellt werden, haben für ihre vor dem 1. Januar 2009 geborenen Kinder Anspruch
 auf die Leistungen gemäss der bisherigen Regelung.
+
 3. Sie können die gesamthafte Differenz bei der zuständigen Stelle der Finanzdirektion nachfordern,
 sobald die Leistungspflicht des Kantons erlischt.
-
 4. Die Übergangsbestimmung betreffend Ziffern 2 und 3 gilt für zehn Jahre.
 Bereinigung von Gesetzen und Dekreten
 Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, die bloss die
@@ -1739,3 +1742,5 @@ Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
 am 1. 6. 2010 (Art. 19) bzw. 1. 1. 2011; RRB Nr. 591 vom 21. 4. 2010; BAG 10–44
 5.4.2011 G
 über die bernischen Landeskirchen, BAG 11–95 (II.), in Kraft am 1. 1. 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12–47 (Art. 84), in Kraft am 1. 7. 2012

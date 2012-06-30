@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126264/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/126270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -31,21 +31,22 @@ efficace des ressources en personnel.
 3 Elle régit en outre la responsabilité conformément à la législation cantonale.
 
 Art. 2
-Champ d’application
-1 La présente loi s’applique à tous les rapports de travail du canton, de l’Université, de la Haute école
+Champ d'application
+1 La présente loi s'applique à tous les rapports de travail du canton, de l'Université, de la Haute école
 
 spécialisée bernoise et de la Haute école pédagogique.
 2 Sont réservées les prescriptions dérogatoires de la législation spéciale concernant en particulier les
 
-membres du corps enseignant, les ecclésiastiques, les collaborateurs et les collaboratrices de l’Université,
+membres du corps enseignant, les ecclésiastiques, les collaborateurs et les collaboratrices de l'Université,
 de la Haute école spécialisée bernoise et de la Haute école pédagogique, les juges, les membres de la
-Police cantonale et les médecins hospitaliers.
+Police cantonale, les médecins hospitaliers et les membres des autorités de protection de l'enfant et de
+l'adulte. [Teneur du 1. 2. 2012]
 3 Seules les dispositions concernant la période de fonction, la progression générale des traitements, le
 
-secret de fonction, la récusation, l’interdiction d’accepter des dons, les activités annexes et la
-responsabilité s’appliquent aux prestataires de services à titre accessoire. Seules les dispositions
-concernant la responsabilité s’appliquent aux membres du Grand Conseil.
-4 Le Conseil-exécutif peut édicter d’autres prescriptions pour les prestataires de services à titre
+secret de fonction, la récusation, l'interdiction d'accepter des dons, les activités annexes et la
+responsabilité s'appliquent aux prestataires de services à titre accessoire. Seules les dispositions
+concernant la responsabilité s'appliquent aux membres du Grand Conseil.
+4 Le Conseil-exécutif peut édicter d'autres prescriptions pour les prestataires de services à titre
 
 accessoire.
 Art. 3
@@ -69,7 +70,6 @@ canton mais qui ne se trouvent pas dans des rapports de travail avec le canton.
 7 Les membres de commission sont des prestataires de services à titre accessoire qui ont été élus pour
 
 une période de fonction.
-
 8 ... [Abrogé le 2. 4. 2008]
 
 1.2 Principes régissant la politique du personnel
@@ -159,6 +159,7 @@ concerne les questions de personnel.
 exécutent dans leur domaine de compétence la politique du personnel édictée par le Conseil-exécutif. Ils
 appuient et surveillent en particulier l'emploi approprié du personnel ainsi que le perfectionnement de
 celui-ci. [Teneur du 11. 6. 2009]
+
 5 La hiérarchie a la responsabilité d'attribuer les tâches au personnel de façon appropriée, efficace et
 
 socialement admissible.
@@ -1778,3 +1779,5 @@ vigueur dès le 1. 6. 2010 ( art. 19, al. 1) et le 1. 1. 2011 [ACE no 591 du 21.
 5.4.2011 L
 ROB 11–95 (II.); L sur les Eglises nationales bernoises (L sur les Eglises, LEgl); en vigueur dès le 1. 1.
 2012
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 7. 2012
