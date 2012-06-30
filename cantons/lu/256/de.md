@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "256"
 title: "Verordnung über die öffentlichen Beurkundungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55731/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/55733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10498"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ Nr. 256
 Verordnung
 über die öffentlichen Beurkundungen
 (Beurkundungsverordnung)
-vom 24. November 1973* (Stand 1. Januar 2007)
+vom 24. November 1973* (Stand 1. Juli 2012)
 
 Das Obergericht des Kantons Luzern,
-in Vollziehung der §§ 7 Abs. 2, 8 Abs. 2, 15 Abs. 1, 31 Abs. 2, 53 Abs. 3, 54 Abs. 3, 60
-und 63 Abs. 1 des Gesetzes über die öffentlichen Beurkundungen (Beurkundungsgesetz)
-vom 18. September 1973 1,
+in Vollziehung der §§ 7 Abs. 2, 8 Abs. 2, 15 Abs. 1, 31 Abs. 2, 53 Abs. 3, 54 Abs. 3,
+60 und 63 Abs. 1 des Gesetzes über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 1,
 beschliesst:
 
 I. Besondere Vorschriften für Notare
@@ -53,9 +52,10 @@ SRL Nr. 255
 Nr. 256
 
 5
-Andere Beamte mit Gemeindeschreiberfunktionen haben darzutun, dass für die Zuerkennung der Beurkundungsbefugnis ein Bedürfnis besteht. Ferner haben sie dem Gesuch
-das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum
-Beamten mit Gemeindeschreiberfunktionen beizulegen.
+Andere Beamte mit Gemeindeschreiberfunktionen haben darzutun, dass für die
+Zuerkennung der Beurkundungsbefugnis ein Bedürfnis besteht. Ferner haben sie dem
+Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl
+zum Beamten mit Gemeindeschreiberfunktionen beizulegen.
 6
 
 Weitere Abklärungen bleiben vorbehalten.
@@ -64,9 +64,9 @@ Weitere Abklärungen bleiben vorbehalten.
 
 b. Beeidigung
 
+Sind die Voraussetzungen nach § 5 des Beurkundungsgesetzes 2 und § 1 der Beurkundungsverordnung erfüllt, so hat der Bewerber vor dem Obergericht den Eid oder das
+Gelübde abzulegen.
 1
-
-Sind die Voraussetzungen nach § 5 des Beurkundungsgesetzes 2 und § 1 der Beurkundungsverordnung erfüllt, so hat der Bewerber vor dem Obergericht den Eid oder das Gelübde abzulegen.
 
 2
 
@@ -98,7 +98,6 @@ d. Die «Besonderen Bedingungen» müssen folgenden Text enthalten: «Der Versic
 
 Das Vorhandensein dieser Voraussetzung ist mit einer Bescheinigung des Versicherers
 (Versicherungsnachweis) zu erbringen.
-
 2
 
 SRL Nr. 255. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -189,7 +188,9 @@ Die zur Aktensammlung gehörenden Schriftstücke sind mindestens dreissig Jahre 
 §7
 
 Erlöschen oder Suspendierung der Beurkundungsbefugnis
-Stirbt ein Notar oder erlischt seine Beurkundungsbefugnis, so verfügt die Aufsichtsbehörde die Ablieferung des Protokollbuches und der Aktensammlung an die Obergerichtskanzlei, sofern nicht Gewähr für anderweitige zweckmässige Aufbewahrung geboten ist.
+Stirbt ein Notar oder erlischt seine Beurkundungsbefugnis, so verfügt die Aufsichtsbehörde die Ablieferung des Protokollbuches und der Aktensammlung an die Obergerichtskanzlei, sofern nicht Gewähr für anderweitige zweckmässige Aufbewahrung
+geboten ist.
+
 1
 
 2
@@ -343,7 +344,8 @@ Streichungen, welche bloss der Unterdrückung überflüssiger Buchstaben, Ziffer
 Andere Missschreibungen sowie Auslassungen sind so zu verbessern, dass die Korrektur erkennbar ist.
 4
 
-Die Urkundsperson hat die nach Absatz 2 oder 3 vorgenommene Korrektur auf der öffentlichen Urkunde am Rande oder im Text oder in einem Nachtrag mit ihrer Unterschrift und dem Datum der Vornahme sowie mit Siegel oder Stempel zu bescheinigen.
+Die Urkundsperson hat die nach Absatz 2 oder 3 vorgenommene Korrektur auf der
+öffentlichen Urkunde am Rande oder im Text oder in einem Nachtrag mit ihrer Unterschrift und dem Datum der Vornahme sowie mit Siegel oder Stempel zu bescheinigen.
 10
 
 Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
@@ -355,10 +357,10 @@ Nr. 256
 7
 Mängel, die nicht Gültigkeitserfordernisse betreffen
 
-Fehlen nach vollzogener Beurkundung Angaben, die nach den Vorschriften des Zivilrechtes für die Gültigkeit nicht erforderlich sind (wie über Katasterschatzung, Brandversicherung 11, Dienstbarkeiten, Grundlasten, Grundpfandrechte, Vormerkungen, Anmerkungen), oder erweisen sich solche Angaben als unrichtig, so bedarf die Ergänzung oder
-Änderung einer schriftlichen Erklärung der betroffenen Partei, dass sie davon Kenntnis
-erhalten habe und, sofern die Eintragung in ein Register notwendig ist, dass sie dieser
-trotz der neuen Sachlage zustimme.
+Fehlen nach vollzogener Beurkundung Angaben, die nach den Vorschriften des Zivilrechtes für die Gültigkeit nicht erforderlich sind (wie über Katasterschatzung, Brandversicherung 11, Dienstbarkeiten, Grundlasten, Grundpfandrechte, Vormerkungen,
+Anmerkungen), oder erweisen sich solche Angaben als unrichtig, so bedarf die Ergänzung oder Änderung einer schriftlichen Erklärung der betroffenen Partei, dass sie davon
+Kenntnis erhalten habe und, sofern die Eintragung in ein Register notwendig ist, dass sie
+dieser trotz der neuen Sachlage zustimme.
 
 § 16
 
@@ -377,10 +379,9 @@ Grundstückverkehrs
 Veräusserungsvertrag 12
 
 1
-
-Das zu veräussernde Grundstück ist mit der Grundstücknummer sowie mit der Gemeinde zu bezeichnen, in der es liegt, in der Gemeinde Luzern überdies mit dem Ufer
-(r. U. oder l. U.). 13
-
+Das zu veräussernde Grundstück ist mit der Grundstücknummer sowie mit der
+Gemeinde zu bezeichnen, in der es liegt, in der Gemeinde Luzern überdies mit dem
+Ufer (r. U. oder l. U.). 13
 2
 Der Vertrag hat ferner zu enthalten:
 a. die Plannummer, die Ortsbezeichnung, die Fläche und die Beschreibung laut Hauptbuchblatt;
@@ -407,7 +408,8 @@ Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Janu
 
 Nr. 256
 
-d. die Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen und Anmerkungen laut Hauptbuchblatt;
+d. die Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen und
+Anmerkungen laut Hauptbuchblatt;
 e. die Vertragsbestimmungen, worunter den Zeitpunkt des Beginnes von Nutzen und
 Schaden, sowie, bei entgeltlichen Verträgen, den Preis und die Zahlungsweise.
 3
@@ -444,14 +446,16 @@ Im übrigen sind die Vorschriften über die Nachführung des Vermessungswerkes m
 
 Kleine Grundstücke
 Werden unter angrenzenden Grundstücken verschiedener Eigentümer Flächen von je
-nicht mehr als 500 m2 abgetauscht oder wird eine Fläche von gleichem Ausmass und einem Wert von nicht mehr als 2000 Franken erworben, so kann die Beurkundung auf
+nicht mehr als 500 m2 abgetauscht oder wird eine Fläche von gleichem Ausmass und
+einem Wert von nicht mehr als 2000 Franken erworben, so kann die Beurkundung auf
 Verlangen der Urkundsparteien im abgekürzten Verfahren erfolgen, sofern nicht gleichzeitig Dienstbarkeiten, Grundlasten oder Grundpfandrechte errichtet werden.
 1
 
 2
 
 Der Vertrag hat zu enthalten:
-a. die Grundstücknummer gemäss Plan, gegebenenfalls die Nummer des Grundstückes, von dem die Fläche abgetrennt, und diejenige des Grundstückes, dem sie zugeteilt wird;
+a. die Grundstücknummer gemäss Plan, gegebenenfalls die Nummer des Grundstückes, von dem die Fläche abgetrennt, und diejenige des Grundstückes, dem sie
+zugeteilt wird;
 16
 
 Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977
@@ -535,18 +539,21 @@ Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 200
 Nr. 256
 Sinngemässe Anwendung bei andern Rechtsgeschäften
 
+Werden Miteigentumsanteile an Grundstücken (Art. 646 ff., Art. 712a ff. ZGB 20)
+veräussert, soll der Vertrag auch die Angaben über das Grundstück selbst enthalten.
+
 1
 
-Werden Miteigentumsanteile an Grundstücken (Art. 646 ff., Art. 712a ff. ZGB 20) veräussert, soll der Vertrag auch die Angaben über das Grundstück selbst enthalten.
 2
 
-Werden in das Grundbuch aufgenommene selbständige und dauernde Rechte veräussert (Art. 779, 780 ZGB), soll der Vertrag auch die Angaben über das belastete Grundstück enthalten.
+Werden in das Grundbuch aufgenommene selbständige und dauernde Rechte veräussert (Art. 779, 780 ZGB), soll der Vertrag auch die Angaben über das belastete
+Grundstück enthalten.
 3
 
 Bildet bei der Errichtung einer Stiftung unter Lebenden ein Grundstück Gegenstand
-des der Stiftung zu widmenden Vermögens, so genügt die Angabe der Grundstücknummer, der Beschreibung und der Gesamtsumme der Grundpfandrechte. Wird damit die
-Errichtung oder Änderung beschränkter dinglicher Rechte verbunden, so sind auch die
-übrigen Vorschriften über die Übertragung von Grundeigentum sinngemäss anzuwenden.
+des der Stiftung zu widmenden Vermögens, so genügt die Angabe der Grundstücknummer, der Beschreibung und der Gesamtsumme der Grundpfandrechte. Wird damit
+die Errichtung oder Änderung beschränkter dinglicher Rechte verbunden, so sind auch
+die übrigen Vorschriften über die Übertragung von Grundeigentum sinngemäss anzuwenden.
 4
 Führt ein Ehevertrag (Art. 184 ZGB) oder ein Vermögensvertrag (Art. 25 PartG 21) zur
 Begründung oder Änderung dinglicher Rechte an einem Grundstück, so ist sinngemäss
@@ -567,7 +574,8 @@ c. die Erklärung der Miteigentümer über die Ausgestaltung ihrer Miteigentumsa
 zu Stockwerkeigentum (Art. 712e ZGB in Verbindung mit Art. 33b Abs. 1 GBV 25);
 d. gegebenenfalls die Einräumung des Vorkaufsrechtes nach Art. 712c Abs. 1 ZGB;
 e. gegebenenfalls die Einräumung des Einspracherechtes nach Art. 712c Abs. 2 ZGB;
-f. gegebenenfalls die Erklärung, das Stockwerkeigentum werde vor Erstellung des Gebäudes begründet (Art. 33c Abs. 2 GBV).
+f. gegebenenfalls die Erklärung, das Stockwerkeigentum werde vor Erstellung des
+Gebäudes begründet (Art. 33c Abs. 2 GBV).
 2
 
 Die öffentliche Urkunde über die Bildung von Stockwerkeigentum durch Begründungserklärung (Art. 712d Abs. 2 Ziff. 2 ZGB) hat zu enthalten:
@@ -584,7 +592,8 @@ Aufgehoben durch Änderung vom 23. August 1999, in Kraft seit dem 1. September 1
 24
 Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).
 25
-V betreffend das Grundbuch vom 22. Februar 1910 (SR 211.432.1). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+V betreffend das Grundbuch vom 22. Februar 1910 (SR 211.432.1). Auf diesen Erlass wird im
+Folgenden nicht mehr hingewiesen.
 21
 
 Nr. 256
@@ -609,7 +618,8 @@ c. die Vereinbarung über die Dauer des Baurechtes (Art. 779l ZGB);
 d. den Antrag auf Aufnahme in das Grundbuch als Dienstbarkeit, gegebenenfalls als
 Grundstück (Art. 779 ZGB, Art. 7 GBV);
 e. gegebenenfalls Vereinbarungen über die Höhe der Entschädigung beim Heimfall
-und das Verfahren zu ihrer Festsetzung sowie über die Aufhebung der Entschädigungspflicht und über die Wiederherstellung des ursprünglichen Zustandes der Liegenschaft (Art. 779e ZGB);
+und das Verfahren zu ihrer Festsetzung sowie über die Aufhebung der Entschädigungspflicht und über die Wiederherstellung des ursprünglichen Zustandes der
+Liegenschaft (Art. 779e ZGB);
 f. gegebenenfalls Vereinbarungen über die Aufhebung oder Abänderung des gesetzlichen Vorkaufsrechtes (Art. 682 Abs. 2 und 3 ZGB);
 g. gegebenenfalls die Errichtung eines Pfandrechtes des Grundeigentümers nach Art.
 779i ZGB.
@@ -626,23 +636,22 @@ Grundpfanderrichtungsvertrag
 1
 
 Die öffentliche Urkunde über die Errichtung eines Grundpfandes hat zu enthalten:
-a. die Grundpfandart (Grundpfandverschreibung, Schuldbrief, Gült), beim Schuldbrief
-und bei der Gült mit der Angabe, ob der Pfandtitel auf eine bestimmte Person oder
-auf den Inhaber lauten soll;
+a. die Grundpfandart (Grundpfandverschreibung, Schuldbrief) und beim Schuldbrief
+die Schuldbriefart (Register-Schuldbrief, Papier-Schuldbrief) sowie beim PapierSchuldbrief zusätzlich die Angabe, ob der Pfandtitel auf eine bestimmte Person oder
+auf den Inhaber lauten soll; 28
 b. bei der Kapitalhypothek den Forderungsbetrag in fester Summe (Pfandsumme) und
-den Zinsfuss; 28
+den Zinsfuss; 29
 c. bei der Maximalhypothek den Höchstbetrag der Pfandsumme;
-d. die Bezeichnung des Pfandgrundstückes mit Grundstück- und Plannummer sowie
-die Angabe der Gemeinde, in der es liegt, in der Gemeinde Luzern überdies mit dem
-Ufer (r. U. oder l. U.); 29
-e. die Fläche des Pfandgrundstückes;
+d. die Bezeichnung des Pfandgrundstückes mit Angabe der Grundstücks- und der
+Plannummer sowie die Angabe des Grundbuches, in welchem das Grundstück liegt;
+beim Grundbuch Luzern überdies mit dem Ufer (r. U. oder l. U.); 30
 26
 
 Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).
 Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).
-Fassung gemäss Änderung vom 3. Oktober 2002, in Kraft seit dem 1. April 2003 (G 2002 510).
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
 29
-Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).
+Fassung gemäss Änderung vom 3. Oktober 2002, in Kraft seit dem 1. April 2003 (G 2002 510).
 27
 28
 
@@ -650,23 +659,31 @@ Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 200
 
 Nr. 256
 
-f.
-
-die Katasterschatzung und gegebenenfalls die Brandversicherungssumme 30. Stehen
-sie aus, so ist dies zu erwähnen;
-g. gegebenenfalls die Schatzung nach LEG 31;
-h. die Pfandstelle und den Vorgang.
+e. die Fläche, die Ortsbezeichnung und die Kulturart des Pfandgrundstückes; 31
+f. die Katasterschatzung und die Gebäudeversicherungssumme; stehen sie aus, so ist
+dies zu erwähnen; 32
+g. der Erwerbsakt und das Erwerbsdatum; 33
+h. die Pfandstelle und den Vorgang;
+i. die Angabe und den Beschrieb allfälliger Stammliegenschaften 34.
 2
 
 Die Vorschriften nach Absatz 1 gelten sinngemäss für die Verpfändung eines Miteigentumsanteils und für die Beurkundung wesentlicher Änderungen des Pfandvertrages.
 
-§ 30 32
+§ 30 35
 
 V. Zusätzliche Vorschriften für weitere Gegenstände
+§ 30a 36
+
+Urkunde über eine andere Leistung
+
+Zuständige Urkundsperson gemäss Artikel 350 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 37 ist grundsätzlich die Urkundsperson, welche
+die Urkunde ausgefertigt hat und das Original aufbewahrt. Ist diese Urkundsperson
+abwesend, verhindert, nicht mehr tätig oder sprechen andere Gründe dagegen, kann die
+berechtigte Person den Antrag bei einer anderen Urkundsperson stellen.
+
 § 31
 
 Versammlungsbeschlüsse
-
 Wo es der Vorsitzende nicht von sich aus tut, soll der Notar darauf dringen, dass die
 Zahl der Versammlungsteilnehmer und der durch sie vertretenen Rechte einwandfrei
 ermittelt werden.
@@ -674,16 +691,39 @@ ermittelt werden.
 § 32
 
 Amtliche Beglaubigung einer Unterschrift
-
-1
-
 Bei der amtlichen Beglaubigung einer Unterschrift oder eines Handzeichens ist in der
 Bescheinigung der Urkundsperson festzuhalten, dass sie die betreffende Person kennt,
 bzw. wie sie sich von ihrer Identität überzeugt hat.
-2
+1
 
-Die amtliche Beglaubigung der Unterschrift einer nicht persönlich anwesenden Urkundspartei ist möglich, wenn diese der Urkundsperson persönlich bekannt ist. Zusätzlich ist in der Bescheinigung festzuhalten, dass die Urkundspartei die Unterschrift als die
-ihre anerkannt hat und wie diese Anerkennung erfolgt ist. 33
+30
+
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+32
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+33
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+34
+Eingefügt durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+35
+Aufgehoben durch Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006
+(G 2005 465).
+36
+Eingefügt durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+37
+SR 272
+31
+
+Nr. 256
+
+13
+
+2
+Die amtliche Beglaubigung der Unterschrift einer nicht persönlich anwesenden
+Urkundspartei ist möglich, wenn diese der Urkundsperson persönlich bekannt ist.
+Zusätzlich ist in der Bescheinigung festzuhalten, dass die Urkundspartei die Unterschrift
+als die ihre anerkannt hat und wie diese Anerkennung erfolgt ist. 38
 
 § 33
 
@@ -693,32 +733,15 @@ Bei der Abnahme des Eides und der Erklärung an Eidesstatt ist in der Bescheinig
 Notars festzuhalten, dass er die betreffende Person kennt bzw. wie er sich von ihrer
 Identität überzeugt hat.
 
-30
-
-Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977
-(SRL Nr. 750), ist der Ausdruck «Brandversicherungssumme» überholt; neue Bezeichnung: «Gebäudeversicherungssumme».
-31
-Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940
-(SR 211.412.12).
-32
-Aufgehoben durch Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006
-(G 2005 465).
-33
-Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
-
-Nr. 256
-
-13
-
-VI. Ausnahmen von der Vorlesungspflicht 34
-§ 33a 35
+VI. Ausnahmen von der Vorlesungspflicht 39
+§ 33a 40
 
 Mehrfachbeurkundungen
 
 Bei gleichzeitig oder unmittelbar nacheinander vorgenommenen Beurkundungen gleichartiger Rechtsgeschäfte zwischen den gleichen Urkundsparteien kann der Notar auf das
 wiederholte Vorlesen gleichlautender Vertragsteile verzichten.
 
-§ 33b 36
+§ 33b 41
 
 Rechtsgeschäfte des Grundstückverkehrs
 
@@ -730,26 +753,42 @@ c. die grundbuchtechnischen Registerdaten.
 
 VII. Ausfertigung und Registrierung der öffentlichen
 Urkunden
-§ 34 37
+§ 34 42
 1
 
 Ausfertigungen
 
 Der Vertrag ist beim Grundbuchamt in einfacher Ausfertigung einzureichen.
 
-2
+38
 
+Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
+Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
+Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX.
+40
+Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
+Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX.
+41
+Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
+Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX.
+42
+Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).
+39
+
+14
+
+Nr. 256
+
+2
 Die Inhaberobligation mit Grundpfandverschreibung darf nur in zwei Exemplaren
 (Grundbuchamt, Gläubiger) ausgefertigt werden.
 
 § 35
 
 Ordnungsnummer
-
-1
-
 Jede öffentliche Urkunde ist mit einer Ordnungsnummer zu versehen (fortlaufende
 Numerierung oder Jahreszahl und Nummer innerhalb des Jahres).
+1
 
 2
 
@@ -760,24 +799,8 @@ Mehrere gleichzeitig errichtete Ausfertigungen erhalten die gleiche Ordnungsnumm
 Die auf die öffentliche Urkunde hinweisende Ordnungsnummer ist auch auf den zur
 Aktensammlung gehörenden Schriftstücken anzubringen. Sie ist im Protokollbuch einzutragen.
 
-34
-
-Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
-Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX.
-Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
-Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX.
-36
-Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
-Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX.
-37
-Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).
-35
-
-14
-
 § 36
 
-Nr. 256
 Mehrere Bogen oder Blätter
 
 Umfasst eine öffentliche Urkunde mehrere Bogen oder Blätter, so sind diese entweder
@@ -789,11 +812,12 @@ VIII. Aufsichtsbehörde
 § 37
 
 Handeln von Amtes wegen
+Die Aufsichtsbehörde handelt von Amtes wegen, soweit nicht bloss über eine
+Beschwerde wegen Verletzung der Urkundspflicht (§ 20 Abs. 2 BeurkG) oder über
+streitige Vergütungen (§ 53 BeurkG) oder über das Zurückbehaltungsrecht (§ 54
+BeurkG) zu entscheiden ist.
 
 1
-
-Die Aufsichtsbehörde handelt von Amtes wegen, soweit nicht bloss über eine Beschwerde wegen Verletzung der Urkundspflicht (§ 20 Abs. 2 BeurkG) oder über streitige Vergütungen (§ 53 BeurkG) oder über das Zurückbehaltungsrecht (§ 54 BeurkG) zu
-entscheiden ist.
 
 2
 
@@ -814,6 +838,10 @@ Umstände rechtfertigen, zu mündlichen Verhandlungen vorladen.
 
 Beim schriftlichen Verfahren ordnet der Vorsitzende den erforderlichen Rechtsschriftenwechsel an und bestimmt die dafür geltenden Fristen.
 
+Nr. 256
+
+15
+
 3
 
 Rechtsschriften sind in genügender Zahl für die Aufsichtsbehörde und jede Gegenpartei, mindestens jedoch im Doppel einzureichen.
@@ -821,11 +849,10 @@ Rechtsschriften sind in genügender Zahl für die Aufsichtsbehörde und jede Geg
 § 39
 
 Verhandlungen
-
-1
-
 Zu den Verhandlungen haben Dritte nur Zutritt, soweit sie die Aufsichtsbehörde aus
 besonderen Gründen zulässt.
+1
+
 2
 
 Die Beratungen erfolgen unter Ausschluss der am Verfahren Beteiligten und Dritter.
@@ -836,27 +863,17 @@ Entscheid
 
 Der Entscheid wird schriftlich zugestellt. Er hat zu enthalten:
 a. entscheidende Behörde, die Namen der Mitwirkenden und des Aktuars;
+b. Parteien und Parteivertreter;
+c. Begründung (Darstellung des Sachverhaltes, Anträge der Parteien, Erwägungen);
+d. Rechtsspruch mit Kostenentscheidung;
+e. Unterschrift des Vorsitzenden und des Aktuars;
+f. Datum des Entscheides und des Versandes.
 
-Nr. 256
-b.
-c.
-d.
-e.
-f.
-
-15
-
-Parteien und Parteivertreter;
-Begründung (Darstellung des Sachverhaltes, Anträge der Parteien, Erwägungen);
-Rechtsspruch mit Kostenentscheidung;
-Unterschrift des Vorsitzenden und des Aktuars;
-Datum des Entscheides und des Versandes.
-
-§ 41
+§ 41 43
 
 Verfahrenskosten
 
-Für die Verfahrenskosten gelten sinngemäss die Vorschriften der Verordnung des Obergerichtes über die Kosten im Verfahren vor Gerichtsbehörden.
+Für die Verfahrenskosten gelten sinngemäss die Vorschriften der Verordnung des Obergerichts über die Verfahrens- und Verwaltungskosten vom 17. Dezember 2010 44.
 
 2. Erlöschen, Suspendierung und Wiedererteilung
 der Beurkundungs-, Beglaubigungs- und Protestbefugnis
@@ -866,20 +883,32 @@ Erlöschen und Suspendierung
 
 1
 
-Im Falle des dauernden Entzuges der Befugnis (§ 58 Abs. 2d BeurkG) oder des Entzuges für begrenzte Zeit (§ 58 Abs. 2c BeurkG) wird die Sache im Disziplinarverfahren erledigt.
+Im Falle des dauernden Entzuges der Befugnis (§ 58 Abs. 2d BeurkG) oder des Entzuges für begrenzte Zeit (§ 58 Abs. 2c BeurkG) wird die Sache im Disziplinarverfahren
+erledigt.
 2
 
 In den anderen Fällen erfolgt die Erledigung nach Abklärung des Sachverhaltes durch
-Feststellungsentscheid. Die Urkundsperson ist vor Erlass des Entscheides anzuhören, sofern nicht die Umstände eine Anhörung ausschliessen.
+Feststellungsentscheid. Die Urkundsperson ist vor Erlass des Entscheides anzuhören,
+sofern nicht die Umstände eine Anhörung ausschliessen.
 
 § 43
 
 Wiedererteilung
-Das Gesuch um Wiedererteilung der Befugnis ist bei der Aufsichtsbehörde schriftlich
-unter Darlegung der Gründe zu stellen.
+
 1
 
+Das Gesuch um Wiedererteilung der Befugnis ist bei der Aufsichtsbehörde schriftlich
+unter Darlegung der Gründe zu stellen.
+43
+44
+
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+SRL Nr. 265
+
+16
 2
+
+Nr. 256
 
 Die Aufsichtsbehörde entscheidet nach Abklärung des Sachverhaltes.
 
@@ -887,15 +916,7 @@ Die Aufsichtsbehörde entscheidet nach Abklärung des Sachverhaltes.
 
 Sinngemässe Anwendung des Verwaltungsrechtspflegegesetzes
 
-Im übrigen finden für das Verfahren betreffend Erlöschen, Suspendierung und Wiedererteilung der Befugnis die Vorschriften des Verwaltungsrechtspflegegesetzes 38 sinngemässe Anwendung.
-
-38
-
-SRL Nr. 40
-
-16
-
-Nr. 256
+Im übrigen finden für das Verfahren betreffend Erlöschen, Suspendierung und Wiedererteilung der Befugnis die Vorschriften des Verwaltungsrechtspflegegesetzes 45 sinngemässe Anwendung.
 
 3. Disziplinarsachen
 § 45
@@ -905,75 +926,58 @@ In Disziplinarsachen wird das Verfahren von Amtes wegen oder auf Anzeige oder au
 Beschwerde hin eingeleitet und von Amtes wegen fortgesetzt, ausgenommen in Fällen
 nach § 20 Abs. 2 des Beurkundungsgesetzes.
 2
+
 Anzeige und Beschwerde können schriftlich oder mündlich erfolgen. Erweisen sie sich
 nicht von vornherein als unbegründet, so ist die Urkundsperson anzuhören.
 3
-
 Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei beteiligt.
 4
+
 Beschwerdeführer ist, wer disziplinarische Massnahmen gegen eine Urkundsperson
 beantragt.
 5
-
-Das Verfahren richtet sich, soweit diese Verordnung nichts anderes vorsieht, sinngemäss nach den Vorschriften des Verwaltungsrechtspflegegesetzes 39.
+Das Verfahren richtet sich, soweit diese Verordnung nichts anderes vorsieht, sinngemäss nach den Vorschriften des Verwaltungsrechtspflegegesetzes 46.
 
 4. Streit über die Vergütung
 § 46
 
 Verfahrensgrundsätze
-
+Beim Streit über die Vergütung ist das Verfahren mit einem schriftlichen Rechtsbegehren bei der Aufsichtsbehörde anhängig zu machen. Die Gebührenrechnung sowie
+allfällige weitere Belege sind beizulegen.
 1
 
-Beim Streit über die Vergütung ist das Verfahren mit einem schriftlichen Rechtsbegehren bei der Aufsichtsbehörde anhängig zu machen. Die Gebührenrechnung sowie allfällige weitere Belege sind beizulegen.
 2
 
 Der Vorsitzende bestimmt, ob das Verfahren schriftlich oder mündlich fortgesetzt werden soll.
 3
+
 Die Parteien haben die erforderlichen tatsächlichen Behauptungen aufzustellen und die
 Beweismittel anzurufen, auf welche sie sich stützen wollen. Geschieht dies nicht bei der
-ersten prozessualen Gelegenheit, so können der säumigen Partei die Mehrkosten auferlegt werden.
 
-§ 47
+45
+46
 
-Beweismittel
-Beweismittel sind:
-a. Urkunden;
-b. Parteiverhör;
-c. Zeugen;
-d. Sachverständige (Gutachten);
-e. Augenschein.
-1
-
-39
-
+SRL Nr. 40
 SRL Nr. 40
 
 Nr. 256
 
 17
 
-2
+ersten prozessualen Gelegenheit, so können der säumigen Partei die Mehrkosten auferlegt werden.
 
-Das Parteiverhör kann auch von Amtes wegen durchgeführt werden. Die zu verhörende
-Partei wird wie ein Zeuge einvernommen. Sie ist zur Wahrheit zu ermahnen und auf die
-Straffolgen falscher Aussage aufmerksam zu machen.
-
-3
-
-Ein Obergutachten wird angeordnet, wenn die Aufsichtsbehörde es als nötig erachtet.
-
+§ 47 47
 § 48
 
 Sinngemässe Anwendung der Zivilprozessordnung
-Im übrigen finden auf den Streit über die Vergütung die Vorschriften der Zivilprozessordnung 40 sinngemässe Anwendung.
+
+Im übrigen finden auf den Streit über die Vergütung die Vorschriften der Zivilprozessordnung 48 sinngemässe Anwendung.
 
 5. Streit über das Zurückbehaltungsrecht
 § 49
 1
-
 Beim Streit über das Zurückbehaltungsrecht ist das Verfahren mit einem schriftlichen
 Rechtsbegehren bei der Aufsichtsbehörde anhängig zu machen.
-
 2
 
 Für die Fortsetzung des Verfahrens gelten sinngemäss die §§ 46–48.
@@ -981,10 +985,9 @@ Für die Fortsetzung des Verfahrens gelten sinngemäss die §§ 46–48.
 6. Entschädigung
 § 50
 1
-
-Präsident, Mitglieder und Ersatzleute erhalten für die Teilnahme an Sitzungen sowie
-für Aktenstudium und Berichterstattung die Entschädigung der Ersatzrichter des Obergerichtes 41. 42
-
+Der Präsident, die Mitglieder und die Ersatzleute erhalten für die Teilnahme an Sitzungen sowie für das Aktenstudium und die Berichterstattung die Entschädigung gemäss
+Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September
+2002 49. 50
 2
 
 Die Entschädigung für den Aktuar wird von der Aufsichtsbehörde festgesetzt.
@@ -996,15 +999,15 @@ Die Entschädigungen werden vierteljährlich ausbezahlt.
 7. Kanzlei- und Rechnungswesen
 § 51
 Das Kanzlei- und Rechnungswesen wird von der Obergerichtskanzlei besorgt.
-40
+47
 
+Aufgehoben durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
 SR 272
-SRL Nr. 115 (G 1980 97), aufgehoben durch Besoldungsverordnung für das Staatspersonal
-(SRL Nr. 73a), Änderung vom 12. Dezember 1989 (K 1989 2373).
-42
-Fassung gemäss Änderung vom 30. September 1987, in Kraft seit dem 1. Januar 1988
-(G 1987 275).
-41
+SRL Nr. 73a
+50
+Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+48
+49
 
 18
 
@@ -1018,8 +1021,8 @@ IX. Übergangs- und Schlussbestimmungen
 1
 
 Bisherige Urkundspersonen, welche von der Möglichkeit nach § 62 Abs. 1 und 2 des
-Beurkundungsgesetzes Gebrauch machen wollen, haben dem Obergericht bis am 31.
-März 1974 auf von der Obergerichtskanzlei zu beziehendem Formular Mitteilung zu
+Beurkundungsgesetzes Gebrauch machen wollen, haben dem Obergericht bis am
+31. März 1974 auf von der Obergerichtskanzlei zu beziehendem Formular Mitteilung zu
 machen und den Nachweis nach § 3 dieser Verordnung zu erbringen.
 2
 
@@ -1034,7 +1037,7 @@ Bereits bezogene Protokollbücher dürfen weiter verwendet werden.
 Aufhebung bisherigen Rechtes
 
 § 26 der Verordnung des Obergerichtes über die grundbuchlichen Verrichtungen unter
-dem Protokollsystem vom 4. Februar 1964 43 wird aufgehoben.
+dem Protokollsystem vom 4. Februar 1964 51 wird aufgehoben.
 
 § 54
 
@@ -1049,8 +1052,9 @@ Der Gerichtsschreiber: Lustenberger
 
 Übergangsbestimmung der Änderung vom 30. September 1987
 (G 1987 275)
-Die Notare haben die Haftpflichtversicherung entsprechend der neu verlangten minimalen Versicherungssumme (zwei Millionen Franken) bis spätestens 30. Juni 1988 anzupassen.
+Die Notare haben die Haftpflichtversicherung entsprechend der neu verlangten minimalen Versicherungssumme (zwei Millionen Franken) bis spätestens 30. Juni 1988
+anzupassen.
 
-43
+51
 
 V XVI 793
