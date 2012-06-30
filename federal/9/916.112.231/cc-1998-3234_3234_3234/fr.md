@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Ordonnance du DFE
 sur les régimes douaniers préférentiels,
 les valeurs de rendement et les recettes standard1
-du 7 décembre 1998 (Etat le 1er janvier 2012)
+du 7 décembre 1998 (Etat le 1er juillet 2012)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie (DFE),
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture2,
 vu les art. 6, al. 5, et 28, al. 3 et 4, de l’ordonnance du 26 octobre 2011 sur les importations agricoles3,4
 arrête:
@@ -119,7 +119,8 @@ Introduit par le ch. I de l’O du DFE du 9 juin 2006 (RO 2006 2523). Nouvelle t
 selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le 1er juillet 2009
 (RO 2008 3827). Voir aussi la disp. trans. de cette modification à la fin du présent texte.
 RS 632.10 annexe
-Nouvelle teneur selon le ch. I de l’O du DFE du 18 déc. 2002 (RO 2003 131).
+Nouvelle teneur selon le ch. I de l’O du DFE du 18 déc. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2003 131).
 RO 2008 3827
 
 916.112.231
@@ -887,12 +888,12 @@ pour usages techniques
 
 80
 
-1001.1930,
-9930
+1001.1939,
+9939
 
 80
 
-1002.9030
+1002.9039
 
 33
 
@@ -900,30 +901,28 @@ pour usages techniques
 
 80
 
-1003.9050
+1003.9059
 
 6213
 75
 
-1003.9050
-1003.9050
+1003.9059
+1003.9059
 
 5014
 60
 
-1004.9030
-1004.9030
+1004.9039
+1004.9039
 
-Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131), le ch. I de
-l’O du DFE du 17 mars 2006 (RO 2006 1137), le ch. II de l'O du 25 juin 2008
-(RO 2008 3827) et le ch. II de l’O du DFE du 26 oct. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6497).
+Mise à jour selon le ch. II de l’O du 25 juin 2008 (RO 2008 3827), le ch. II de l’O du DFE
+du 26 oct. 2011 (RO 2011 6497) et le ch. I de l’O du DFE du 14 juin 2012, en vigueur depuis le 1er juillet 2012 (RO 2012 3571).
 Si la quantité minimale selon l’art. 32, al. 2, de l’O du 26 oct. 2011 sur les importations
-agricoles (RS 916.01) est inférieure à 15 % le taux hors contingent prévu pour l’orge au
+agricoles (RS 916.01) est inférieure à 15 %, le taux hors contingent prévu pour l’orge au
 no 1003.9049 du tarif douanier devra être versé ultérieurement.
 Si la quantité minimale selon l’art. 32, al. 2, de l’O du 26 oct. 2011 sur les importations
-agricoles (RS 916.01) est inférieure à 15 % le taux hors contingent prévu pour l’avoine au
-no 1004.9029 du tarif douanier devra être versé ultérieurement.
+agricoles (RS 916.01) est inférieure à 15 %, le taux hors contingent prévu pour l’avoine
+au no 1004.9029 du tarif douanier devra être versé ultérieurement.
 
 916.112.231
 
@@ -1054,64 +1053,64 @@ rendement)
 5515
 80
 
-1005.9030
-1005.9030
+1005.9039
+1005.9039
 
 70
 
-1006.1020
+1006.1029
 
 76
 
-1006.2020
+1006.2029
 
 20
 80
 
-1007.9030
-1007.9030
+1007.9039
+1007.9039
 
 20
 80
 
-1008.1030
-1008.1030
+1008.1039
+1008.1039
 
 20
 80
 
 1104.2923
-1008.2930
+1008.2939
 
 20
 80
 
-1008.3030
-1008.3030
+1008.3039
+1008.3039
 
 20
 80
 
-1008.4030
-1008.4030
+1008.4039
+1008.4039
 
 20
 80
 
-1008.5030
-1008.5030
+1008.5039
+1008.5039
 
 20
 80
 
-1008.6040
-1008.6040
+1008.6049
+1008.6049
 
 20
 80
 
-1008.9030
-1008.9030
+1008.9037
+1008.9037
 
 28
 36
