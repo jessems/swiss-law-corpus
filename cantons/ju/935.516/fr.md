@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "935.516"
 title: "Règlement concernant la répartition du bénéfice de la Loterie de la Suisse romande"
 lang: "fr"
-version: "1988-04-15"
-source: "https://www.lexfind.ch/tolv/48688/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/48690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9191"
 format: "pdf"
 ---
@@ -22,24 +22,20 @@ les paris professionnels1),
 vu l'article 5, alinéa 5, de la 8ème convention relative à la Loterie de la
 Suisse romande,
 arrête :
+
 Article premier Le bénéfice de la Loterie romande revenant à la
 République et Canton du Jura est, après prélèvement des taxes prévues
 par le droit cantonal, réparti entre les institutions d'utilité publique et de
 bienfaisance par la Délégation jurassienne à la Loterie romande
 (dénommée ci-après : la "Délégation").
-Art. 2 1 La Délégation est nommée par le Gouvernement pour une
-période de quatre ans.
-2
-
-Ses membres sont rééligibles.
-
+Art. 2 1 La Délégation est nommée par le Gouvernement pour la
+législature.3)
+2 Ses membres sont rééligibles.
 3
 
 Les sociétaires jurassiens de la Loterie romande en sont membres
 d'office.
-4
-
-La Délégation s'organise elle-même.
+4 La Délégation s'organise elle-même.
 
 Art. 3 La Délégation a pour tâches :
 a) de gérer les fonds versés par la Société de la Loterie de la Suisse
@@ -59,9 +55,8 @@ au printemps et l'autre en automne.
 
 Les propositions de la Délégation sont soumises au Gouvernement
 pour approbation.
-3
+3 Les répartitions font l'objet d'une communication publique, mentionnant
 
-Les répartitions font l'objet d'une communication publique, mentionnant
 les sommes affectées à chaque catégorie de bénéficiaires, ainsi que les
 institutions ayant reçu les montants les plus importants.
 4
@@ -70,35 +65,19 @@ Demeurent réservées les directives concernant les répartitions
 intercantonales romandes.
 Art. 5 Les prestations financières de la Loterie romande seront versées
 à des institutions relevant des domaines suivants :
-a)
-b)
-c)
-d)
-e)
-f)
-
-l'entraide sociale;
-la santé;
-la culture;
-la conservation et la mise en valeur du patrimoine;
-la protection de la nature;
-le tourisme.
-
+a) l'entraide sociale;
+b) la santé;
+c) la culture;
+d) la conservation et la mise en valeur du patrimoine;
+e) la protection de la nature;
+f) le tourisme.
 Art. 6 1 Peuvent bénéficier des prestations financières de la Loterie
 romande les institutions présentant les caractéristiques suivantes :
-a)
-b)
-c)
-d)
-2
-
-être établies et exercer une activité sur le territoire cantonal;
-posséder des statuts et des organes de gestion;
-être d'utilité publique et n'avoir aucun but lucratif;
-être convenablement gérées.
-
-Les requérants devront prouver le besoin financier.
-
+a) être établies et exercer une activité sur le territoire cantonal;
+b) posséder des statuts et des organes de gestion;
+c) être d'utilité publique et n'avoir aucun but lucratif;
+d) être convenablement gérées.
+2 Les requérants devront prouver le besoin financier.
 3
 
 Aucun soutien financier n'est accordé pour la couverture des frais
@@ -110,19 +89,16 @@ pas leur siège dans le Canton, ou à des personnes n'ayant pas
 d'organisation basée sur des statuts.
 Art. 8 1 Les requêtes sont présentées par écrit et adressées à la
 Délégation.
-2
-
-Elles comprennent les éléments suivants :
+2 Elles comprennent les éléments suivants :
 
 a) l'exposé des motifs;
-b) les statuts;
-c) les derniers comptes et budget;
-d) le coût détaillé du projet et son financement.
 
 2
 
 935.516
-
+b) les statuts;
+c) les derniers comptes et budget;
+d) le coût détaillé du projet et son financement.
 Art. 9 Nul ne peut se prévaloir d'un droit à bénéficier des prestations
 financières de la Loterie romande.
 Art. 10 Les décisions de répartition et de refus ne sont sujettes ni a
@@ -148,8 +124,16 @@ Le chancelier : Joseph Boinay
 
 1)
 2)
+3)
 
 RS 935.51
 RSJU 173.11
+Nouvelle teneur selon le ch. XXXI de l'ordonnance du 29 mai 2012 modifiant les
+actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet
+2012
 
 3
+
+935.516
+
+4
