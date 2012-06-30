@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.110"
 title: "Verordnung über den Finanzhaushalt"
 lang: "de"
-version: "2004-06-16"
-source: "https://www.lexfind.ch/tolv/85234/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/85236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf-layout"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 
 # I. Geltungsbereich und Grundsätze
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Haushaltführung, insbesondere die Finanzplanung, den Voranschlag, die Jahresrechnung, die Kreditarten und die Finanzkontrolle.
+<sup>1</sup> Diese Verordnung regelt die Haushaltführung, insbesondere die Finanzplanung, den Voranschlag, die Jahresrechnung und die Kreditarten.
 
 <sup>2</sup> Sie gilt für die kantonale Verwaltung, die kantonalen Anstalten und die Verwaltung der Rechtspflege.
 
@@ -255,78 +255,21 @@ Die Departemente sind verantwortlich für:
 - c) die vorschriftsgemässe Führung der Verpflichtungs- und Voranschlagskreditkontrolle sowie der sonstigen Bücher und Inventare;
 - d) die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltführung.
 
-# VI. Finanzkontrolle
+## VI. …[^4]
 
-###### § 32 Grundsätze
-
-<sup>1</sup> Die Prüfung der Finanzen wird durch die Finanzkontrolle vorgenommen. Die Finanzkontrolle übt ihre Tätigkeit im Rahmen der gesetzlichen Vorschriften und nach anerkannten Revisionsgrundsätzen selbständig und unabhängig aus. Administrativ ist sie dem Finanzdepartement unterstellt.
-
-<sup>2</sup> Die Finanzkontrolle wird von einem Vorsteher geleitet, dessen Wahl von der Staatswirtschaftskommission zu bestätigen ist.
-
-<sup>3</sup> Die Finanzkontrolle steht in ihrer Eigenschaft als Fachorgan der Finanzaufsicht dem Kantonsrat bei der Ausübung seiner Oberaufsicht über die Verwaltung sowie dem Regierungsrat und dem Finanzdepartement für die laufende Verwaltungskontrolle zur Verfügung.
-
-<sup>4</sup> Erfordert eine Kontrollaufgabe besondere Fachkenntnisse, kann die Finanzkontrolle Sachverständige beiziehen.
-
-###### § 33 Zuständigkeit
-
-<sup>1</sup> Die Aufsicht der Finanzkontrolle erstreckt sich auf die gesamte kantonale Verwaltung, die Anstalten und die Verwaltung der Rechtspflege, soweit keine abweichenden gesetzlichen Bestimmungen bestehen.
-
-<sup>2</sup> Die Finanzkontrolle kann auch zur Prüfung von Einrichtungen und Unternehmungen eingesetzt werden, denen der Kanton öffentliche Aufgaben übertragen oder Finanzhilfe gewährt hat.
-
-###### § 34 Aufgaben
-
-<sup>1</sup> Der Finanzkontrolle obliegt namentlich:
-
-- a) die laufende Prüfung der Buchführung unter rechtlichen, buchhalterischen und wirtschaftlichen Gesichtspunkten;
-- b) die Prüfung der Bücher, welche durch die Departemente und Anstalten zu führen sind;
-- c) die Prüfung der Vermögenswerte und der Inventare;
-- d) die Prüfung der Bauabrechnungen;
-- e) die Überwachung der Kreditkontrollen;
-- f) die Koordination der Kontrolltätigkeiten;
-- g) die Mitarbeit beim Entwurf von Vorschriften über den Zahlungsdienst, die Inventarführung, die Kontrolle, die Revision und die Rechnungsführung;
-- h) die Prüfung der Organisation im Kassen- und Rechnungswesen hinsichtlich der Wirksamkeit vorbeugender Kontrollmassnahmen.
-
-<sup>2</sup> Der Finanzkontrolle dürfen Vollzugsaufgaben nur in begrenztem Umfang und mit Zustimmung der Staatswirtschaftskommission übertragen werden.
-
-###### § 35 Informationspflicht
-
-<sup>1</sup> Die Beschlüsse des Kantonsrates und des Regierungsrates sowie die Weisungen und Verfügungen der Departemente, welche die Haushaltführung betreffen, sind der Finanzkontrolle unaufgefordert zuzustellen.
-
-<sup>2</sup> Die der Aufsicht der Finanzkontrolle unterstellten Organe haben dieser auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
-
-###### § 36 Revisionsbemerkungen
-
-<sup>1</sup> Bei Beanstandungen von erheblicher Bedeutung unterrichtet die Finanzkontrolle das zuständige Departement und das Finanzdepartement. Die Finanzkontrolle kann in ihrem Bericht Anträge stellen.
-
-<sup>2</sup> Zu solchen Beanstandungen hat das betroffene Departement innert Monatsfrist Stellung zu nehmen.
-
-<sup>3</sup> Entdeckt die Finanzkontrolle eine strafbare Handlung, meldet sie diese dem zuständigen Departement und dem Finanzdepartement, welche sofort für die gebotenen Massnahmen sorgen.
-
-<sup>4</sup> Solange eine Untersuchung der Finanzkontrolle nicht abgeschlossen ist, haben Zahlungen zu unterbleiben und dürfen keine neuen Verpflichtungen mehr eingegangen werden, die Gegenstand des Verfahrens bilden.
-
-<sup>5</sup> Der Regierungsrat entscheidet auf Antrag des Finanzdepartements abschliessend über strittige Revisionsbemerkungen.
-
-###### § 37 Staatswirtschaftskommission
-
-<sup>1</sup> Die Finanzkontrolle steht in direktem Dienstverkehr mit der Staatswirtschaftskommission.
-
-<sup>2</sup> Die Staatswirtschaftskommission kann von der Finanzkontrolle alle für die Ausübung der Oberaufsicht durch den Kantonsrat dienlichen Auskünfte und Unterlagen direkt verlangen. Die Finanzkontrolle informiert die Staatswirtschaftskommission über wesentliche Feststellungen.
-
-<sup>3</sup> Die Finanzkontrolle bringt dem zuständigen Departement und dem Finanzdepartement Angelegenheiten zur Kenntnis, die sie der Staatswirtschaftskommission unterbreitet.
-
-<sup>4</sup> Der Vorsteher der Finanzkontrolle führt das Sekretariat und das Protokoll der Staatswirtschaftskommission.
+###### §§ 32 – 37[^5]
 
 # VII. Schlussbestimmungen
 
 ###### § 38 Änderung bisherigen Rechts
 
-Die Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^3] wird wie folgt geändert:
+Die Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^6] wird wie folgt geändert:
 
 § 13 Der Nettoertrag des Verkehrsamtes wird für den Bau und Unterhalt der Strassen verwendet.
 
 ###### § 39 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973[^4] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973[^7] aufgehoben.
 
 ###### § 40 Referendum, Vollzug, Inkraftsetzung
 
@@ -334,13 +277,13 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
-# VIII. Haushaltsicherung[^6]
+# VIII. Haushaltsicherung[^9]
 
-###### § 41[^7]
+###### § 41[^10]
 
-###### § 42[^8] Steuerverknüpfung
+###### § 42[^11] Steuerverknüpfung
 
 <sup>1</sup> Verursacht eine Vorlage, die dem Kantonsrat unterbreitet wird, eine einmalige Ausgabe von mehr als 10 Mio. Franken oder eine wiederkehrende Ausgabe von mehr als 2 Mio. Franken, hat der Regierungsrat darüber zu berichten, ob zur Finanzierung eine Steuererhöhung erforderlich ist und wie viele Prozent einer Steuereinheit dafür vorzusehen sind.
 
@@ -348,16 +291,19 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt
 
 <sup>3</sup> Von der Steuerverknüpfung ausgenommen sind Ausgaben im Rahmen einer Spezialfinanzierung.
 
-###### § 43[^9] Befristung
+###### § 43[^12] Befristung
 
 Die Verfahrensbestimmungen zur Haushaltsicherung nach §§ 41 und 42 sind bis 31. Dezember 2007 befristet.
 
-[^1]: GS 17-599 mit Änderungen vom 25. März 1993 (AbI 1993 403) und vom 27. November 2003 (Abl 2003 1929).
+[^1]: GS 17-599 mit Änderungen vom 25. März 1993 (GS 18-329), vom 27. November 2003 (GS 20-445) und vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a).
 [^2]: SRSZ 100.000.
-[^3]: SRSZ 782.310.
-[^4]: GS 16-233, 16-840.
-[^5]: 1. Januar 1987 (GS 17-606); Änderung vom 27. November 2003 ist am 1. Februar 2004 (AbI 2004 43) in Kraft getreten.
-[^6]: Neu eingefügt am 27. November 2003.
-[^7]: Aufgehoben durch Urteil des Bundesgerichts vom 16. Juni 2004.
-[^8]: Neu eingefügt am 27. November 2003.
+[^3]: Abs. 1 in der Fassung vom 25. April 2012.
+[^4]: Aufgehoben am 25. April 2012.
+[^5]: Aufgehoben am 25. April 2012.
+[^6]: SRSZ 782.310.
+[^7]: GS 16-233, 16-840.
+[^8]: 1. Januar 1987 (GS 17-606); Änderungen vom 27. November 2003 sind am 1. Februar 2004 (AbI 2004 43) und vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) in Kraft getreten.
 [^9]: Neu eingefügt am 27. November 2003.
+[^10]: Aufgehoben durch Urteil des Bundesgerichts vom 16. Juni 2004.
+[^11]: Neu eingefügt am 27. November 2003.
+[^12]: Neu eingefügt am 27. November 2003.
