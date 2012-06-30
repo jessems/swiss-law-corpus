@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/81169/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/81171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. März 2012)
+Vom 10. März 2010 (Stand 1. Juli 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -53,7 +53,7 @@ SR 312.0.
 SR 312.1.
 BGS 125.12.
 
-GS 105
+GS 105, 51
 
 1
 
@@ -173,13 +173,25 @@ mit der Information an die andere Behörde.*
 Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
 1quater
 
+§ 9bis*
+
+Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
+1
+Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung
+(Strafprozessordnung, StPO) vom 5. Oktober 2007 1).
+§ 9ter*
+
+Orientierung der Öffentlichkeit über Verfahren nach kantonalem
+Strafrecht
+1
+Die Strafbehörden haben in Meldungen über Verfahren nach dem Strafrecht des Kantons und der Gemeinden unter Vorbehalt des übergeordneten eidgenössischen und kantonalen Rechts die Nationalität oder die Herkunftsregion von Tätern und Tatverdächtigen zu nennen.
 § 10
 Zustellung durch Veröffentlichung (Art. 88 StPO)
 1
 Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt des Kantons
 Solothurn.
 § 11
-Datenbearbeitung gemäss ViCLAS-Konkordat1)
+Datenbearbeitung gemäss ViCLAS-Konkordat2)
 1
 Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche
 in der Strafsache als letzte Instanz entschieden hat.
@@ -199,7 +211,18 @@ Die Amteiärzte oder Amteiärztinnen nehmen die Funktion von ständig
 bestellten amtlichen Sachverständigen wahr, insbesondere im Rahmen der
 Leichenschau.
 
+1)
+2)
+
+4
+
+SR 312.0.
+BGS 511.515.
+
 1.6. Zwangsmassnahmen
+
+321.3
+
 § 14
 Anordnung (Art. 198 StPO)
 1
@@ -216,21 +239,12 @@ Vorbehalten bleiben die gesetzlichen Zuständigkeiten der Polizei.
 Belohnungen (Art. 211 StPO)
 1
 Die Verfahrensleitung kann Belohnungen für die Mithilfe der Öffentlichkeit bei der Fahndung aussetzen.
-
-1)
-
-4
-
-BGS 511.515.
-
-321.3
+2
 Im Vorverfahren bedarf ihre Aussetzung durch die Staatsanwaltschaft der
 Bewilligung der Oberstaatsanwältin oder des Oberstaatsanwalts, bei Beträgen über 10`000 Franken der Bewilligung durch den Regierungsrat. Im gerichtlichen Verfahren ist für das Aussetzen die Bewilligung der Gerichtsverwaltungskommission erforderlich.
 3
 Personen, welche Hinweise geben, die zur Aufklärung schwerer Straftaten führen, kann das Polizeikommando oder die Verfahrensleitung eine
 kleine Belohnung ausrichten.
-2
-
 § 16
 
 Vorgehen bei vorläufiger Festnahme wegen Übertretungen
@@ -258,7 +272,13 @@ Stellung von verdeckten Ermittlerinnen und Ermittlern
 1
 Der Regierungsrat kann die personalrechtliche Stellung von verdeckten
 Ermittlerinnen und Ermittlern regeln. Er kann dabei zum Schutz der verdeckten Ermittler und Ermittlerinnen vom allgemeinen Personalrecht abweichen.
+1)
 
+BGS 331.11.
+
+5
+
+321.3
 1.7. Vorverfahren
 § 20
 Anzeigepflichten und -rechte (Art. 253 und 302 StPO)
@@ -273,13 +293,6 @@ Die Anzeigepflicht von Gesundheitsfachpersonen, insbesondere bei aussergewöhnli
 3
 Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen
 von der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen Erlassen.
-1)
-
-BGS 331.11.
-
-5
-
-321.3
 § 21
 
 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei
@@ -312,7 +325,9 @@ Einlegung von Rechtsmitteln durch die Staatsanwaltschaft
 1
 Der Oberstaatsanwalt oder die Oberstaatsanwältin ist zum Einlegen der
 Rechtsmittel beim Obergericht und den eidgenössischen Rechtsmittelinstanzen befugt.
-2
+6
+
+321.3
 Dasselbe Recht steht bei Übertretungen nach eidgenössischem und
 kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu,
 welches Strafanzeige erstattet hat.
@@ -320,13 +335,9 @@ welches Strafanzeige erstattet hat.
 Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor
 dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO erklären und nach Artikel 231 Absatz 2 StPO dem
 erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.
-
-6
+2
 
 1.10. Kosten
-
-321.3
-
 § 25
 Gebührentarif, Kosten (Art. 424 StPO)
 1
@@ -363,11 +374,6 @@ Verwertung von Gegenständen und Vermögenswerten
 (Art. 374 StGB)
 1
 Der Regierungsrat erlässt eine Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände und Vermögenswerte.
-§ 30
-Amtliche Bekanntmachungen (Art. 444 StPO)
-1
-Amtliche Bekanntmachungen werden durch die Strafbehörde vorgenommen, deren Entscheid Anlass zur Bekanntmachung gab.
-
 1)
 2)
 
@@ -377,6 +383,11 @@ BGS 331.11.
 7
 
 321.3
+§ 30
+Amtliche Bekanntmachungen (Art. 444 StPO)
+1
+Amtliche Bekanntmachungen werden durch die Strafbehörde vorgenommen, deren Entscheid Anlass zur Bekanntmachung gab.
+
 1.12. Besondere Ausführungsbestimmungen zur
 Schweizerischen Jugendstrafprozessordnung
 1.12.1. Zuständigkeitskonflikte
@@ -416,21 +427,20 @@ in eine geschlossene Unterbringung;
 b)
 Widerruf eines bedingt ausgesprochenen Freiheitsentzugs von mehr
 als drei Monaten;
+8
+
+321.3
 c)
+
 Rückversetzung in den Strafvollzug nach bedingter Entlassung,
 wenn die Reststrafe mehr als drei Monate beträgt;
 d)
 Vollzug einer restlichen Freiheitsstrafe von über drei Monaten nach
 Abbruch der Unterbringung.
-
-8
-
-321.3
+3
 Das Jugendgericht führt in den Fällen von Absatz 2 eine Hauptverhandlung durch.
 4
 Ist der Jugendanwalt oder die Jugendanwältin zuständig, gelten die Verfahrensvorschriften des Strafbefehlsverfahrens sinngemäss.
-3
-
 § 35
 Sicherung des Massnahmenvollzugs
 1
@@ -471,21 +481,20 @@ a)
 dem Kantonsrat gegen Urteile, durch die eine zwei Jahre übersteigende Freiheitsstrafe ausgesprochen wurde;
 b)
 dem Regierungsrat in allen übrigen Fällen.
+
+9
+
+321.3
 § 39
 Legitimation
 1
 Das Begnadigungsgesuch kann von der verurteilten Person, von ihrer gesetzlichen Vertretung und, mit Einwilligung der verurteilten Person, von
 ihrer Verteidigung, ihrem Ehegatten, ihrer Ehegattin, ihrem eingetragenen
 Partner oder ihrer eingetragenen Partnerin gestellt werden.
-
-9
-
-321.3
+2
 Die Strafbehörde, welche das Strafurteil oder den Strafbefehl erlassen
 hat, kann ausnahmsweise die Begnadigung von sich aus empfehlen, wenn
 die aufgrund des Gesetzes ausgesprochene Strafe den Verurteilten besonderer Verhältnisse wegen aussergewöhnlich hart trifft.
-2
-
 § 40
 Gesuch
 1
@@ -530,10 +539,6 @@ Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsa
 Inkrafttreten
 1
 Der Regierungsrat bestimmt das Inkrafttreten.
-Dieser Beschluss unterliegt dem fakultativen Referendum.
-Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
-Inkrafttreten am 1. Januar 2011.
-Publiziert im Amtsblatt vom 5. November 2010.
 1)
 2)
 3)
@@ -545,23 +550,41 @@ GS 93, 120 (BGS 329.21).
 GS 93, 122 (BGS 329.22).
 
 321.3
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
+Inkrafttreten am 1. Januar 2011.
+Publiziert im Amtsblatt vom 5. November 2010.
+
+11
+
+321.3
 * Änderungstabelle - Nach Beschluss
 Beschluss
 09.11.2011
 09.11.2011
 09.11.2011
+11.03.2012
+11.03.2012
+
+12
 
 Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.07.2012
+01.07.2012
 
 Element
 § 9 Abs. 1bis
 § 9 Abs. 1ter
 § 9 Abs. 1quater
+§ 9bis
+§ 9ter
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -570,8 +593,8 @@ GS Fundstelle
 GS 2011, 28
 GS 2011, 28
 GS 2011, 28
-
-11
+GS 2012, 16
+GS 2012, 16
 
 321.3
 * Änderungstabelle - Nach Artikel
@@ -579,20 +602,26 @@ Element
 § 9 Abs. 1bis
 § 9 Abs. 1ter
 § 9 Abs. 1quater
-
-12
+§ 9bis
+§ 9ter
 
 Beschluss
 09.11.2011
 09.11.2011
 09.11.2011
+11.03.2012
+11.03.2012
 
 Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.07.2012
+01.07.2012
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -601,3 +630,7 @@ GS Fundstelle
 GS 2011, 28
 GS 2011, 28
 GS 2011, 28
+GS 2012, 16
+GS 2012, 16
+
+13
