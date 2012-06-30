@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° gennaio 2012)
+del 30 ottobre 2002 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -440,7 +440,143 @@ Agricoltura
 Allegato 19
 (art. 10)
 
-A. ...
+A. Organizzazione di categoria del Gruyère
+1. Marcatura
+In occasione della fabbricazione ogni forma di formaggio deve essere marchiata
+sullo scalzo (superficie laterale) con un marchio comprendente almeno il numero di
+ammissione del luogo di fabbricazione e le denominazioni «Gruyère» o «Gruyère
+d’alpage».
+2. Sistema di sanzioni
+2.1 I produttori di Gruyère DOC che non sono membri dell’organizzazione di
+categoria del Gruyère e non soddisfano le esigenze dell’elenco degli obblighi del
+Gruyère DOC per quanto concerne il tenore d’acqua, di materia grassa o la tassazione devono pagare i seguenti importi.
+fr./100 kg
+
+Tenore medio di acqua delle partite superiore al massimo
+(in g/kg di formaggio)
+370 g/kg–374 g/kg
+375 g/kg–379 g/kg
++379 g/kg
+
+25.–
+40.–
+70.–
+
+Tenore medio di materia grassa delle partite oltre il limite
+450 g/kg–464 g/kg
+465 g/kg–479 g/kg
+480 g/kg–489 g/kg
+
+60.–
+40.–
+20.–
+
+Tassazione
+17,5 punti
+17,0 punti
+16,5 punti
+
+75.–
+150.–
+225.–
+
+2.2 I produttori di Gruyère DOC che non sono membri dell’organizzazione di
+categoria del Gruyère e le cui partite, in base alle medie semestrali (media ponderata), non soddisfano le esigenze dell’elenco degli obblighi del Gruyère DOC per
+quanto concerne il tenore d’acqua, di materia grassa o di sale, devono pagare i
+seguenti importi.
+
+9
+
+8
+
+Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I dell’O del 31 ago.
+2011 (RU 2011 4347), dal n. II dell’O del 26 ott. 2011 (RU 2011 5481) e dal n. I dell’O
+del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3471).
+
+919.117.72
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+Criteri:
+a.
+
+tenore d’acqua inferiore a 345 g/kg
+
+b.
+
+tenore di materia grassa nella sostanza secca superiore a 530 g/kg
+
+c.
+
+tenore di sale inferiore a 11 g/kg
+
+d.
+
+tenore di sale superiore a 17 g/kg
+fr./100 kg
+sulla produzione
+del semestre
+
+Almeno un criterio di cui alle lettere a‒d è soddisfatto per due semestri
+consecutivi
+
+5.–
+
+Almeno un criterio di cui alle lettere a‒d è soddisfatto per tre semestri
+consecutivi
+
+10.–
+
+Almeno un criterio di cui alle lettere a‒d è soddisfatto per quattro
+semestri consecutivi.
+
+20.–
+
+2.3 L’organizzazione di categoria del Gruyère è incaricata di incassare gli importi.
+2.4 Dopo deduzione delle spese per l’incasso, gli importi sono versati alla Confederazione.
+3. Informazioni concernenti gli altri formaggi fabbricati nei caseifici
+che producono Gruyère
+In caso di procedimento legale, i produttori di Gruyère indicano, su richiesta,
+all’organizzazione di categoria del Gruyère i quantitativi di altro formaggio fabbricati, il nome dell’acquirente e la denominazione con la quale è venduto il prodotto.
+4. Trasmissione di dati
+4.1 Per ogni produttore di Gruyère DOC o di «altro formaggio a pasta dura, grasso»
+secondo la lista dei prodotti del Servizio di amministrazione degli aiuti nel settore
+lattiero la TSM Fiduciaria sagl (TSM) trasmette all’organizzazione di categoria del
+Gruyère, su richiesta, i seguenti dati:
+a.
+
+gli indirizzi dei produttori e, se disponibili, degli affinatori;
+
+b.
+
+il quantitativo di Gruyère DOC prodotto (peso dopo la pressatura) e il numero di forme;
+
+c.
+
+il quantitativo di latte trasformato in Gruyère DOC;
+
+d.
+
+il quantitativo di «altro formaggio a pasta dura, grasso», le cui forme hanno
+un peso di 15‒62 chilogrammi (peso dopo la pressatura) e il numero di forme;
+
+e.
+
+il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»,
+le cui forme hanno un peso di 15‒62 chilogrammi.
+
+9
+
+919.117.72
+
+Agricoltura
+
+4.2 L’organizzazione di categoria del Gruyère può trasmettere ai servizi regionali di
+consulenza in materia di economia lattiera nonché alla Stazione di ricerca Agroscope
+Liebefeld-Posieux i dati necessari e i risultati di analisi.
+5. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
+
 B. Organizzazione di categoria Interprofessione Latte
 1. Campo d’applicazione
 Le disposizioni concernenti i contratti standard si applicano ai produttori di latte, alle
@@ -469,13 +605,11 @@ Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4 dell’ord
 29 aprile 199812 sull’agricoltura (LAgr) stipulati dai produttori di latte con un valorizzatore di latte, un’organizzazione di produttori o una comunità di produttori
 devono:
 
-9
-
 10
 11
 12
 
-8
+10
 
 a.
 
@@ -495,10 +629,8 @@ A
 B
 
 – Latticini con valore aggiunto limitato o esposti a una concorrenza elevata (non protetti e non sostenuti, incluso il latte
+trasformato in formaggio per progetti speciali)
 
-Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I dell’O del 31 ago.
-2011 (RU 2011 4347) e dal n. II dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5481).
 RU 2004 4915, 2006 895, 2008 373
 RS 910.91
 RS 910.1
@@ -507,14 +639,13 @@ O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 Segmento
 
-919.117.72
-
 Latte destinato alla produzione di:
 
-trasformato in formaggio per progetti speciali)
 C
 
 – Prodotti di regolazione o di sgombero senza aiuto
+
+919.117.72
 
 3.2 I valorizzatori di latte devono concludere un contratto scritto con i commercianti
 di latte, le organizzazioni di produttori e le comunità di produttori. Il contratto deve:
@@ -562,7 +693,7 @@ segmenti e sui prodotti in cui è stato trasformato l’intero quantitativo di l
 fornito.
 6.3 Il rivenditore di latte deve informare su richiesta l’acquirente di latte sul quantitativo di latte da esso fornito, per ciascun segmento, ai diversi acquirenti di latte.
 
-9
+11
 
 919.117.72
 
@@ -608,7 +739,7 @@ terza diffida con termine di 30 giorni: 20 000 franchi e al massimo 20 centesimi
 L’obbligo per i non membri di rispettare le disposizioni è applicabile fino al
 30 aprile 2013.
 
-10
+12
 
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
@@ -664,12 +795,13 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
 13
 
-Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I delle O del 25 feb.
-2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011 (RU 2011
-2417), del 31 ago. 2011 (RU 2011 4347) e dal n. II dell’O del 26 ott. 2011, in vigore
-dal 1° gen. 2012 (RU 2011 5481).
+Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del
+25 feb. 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011
+(RU 2011 2417), del 31 ago. 2011 (RU 2011 4347), dal n. II dell’O del 26 ott. 2011
+(RU 2011 5481) e dal n. I dell’O del 23 mag. 2012, in vigore dal 1° lug. 2012
+(RU 2012 3471).
 
-11
+13
 
 919.117.72
 
@@ -721,7 +853,7 @@ razze ovaiole o 500 galline ovaiole soggiacciono all’obbligo contributivo.
 
 14
 
-12
+14
 
 [RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695
 art. 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello
@@ -785,7 +917,7 @@ b.
 
 i quantitativi di Emmentaler fabbricati (peso dopo la pressatura) e il numero
 di forme;
-13
+15
 
 919.117.72
 
@@ -846,7 +978,7 @@ fiere ed esposizioni.
 Per ogni produttore di Vacherin Fribourgeois o di «altro formaggio a pasta dura,
 grasso» (lettera d), giusta la lista dei prodotti SAAL, la TSM trasmette all’organizzazione di categoria del Vacherin Fribourgeois, su richiesta, i seguenti dati:
 
-14
+16
 
 a.
 
@@ -905,33 +1037,35 @@ L’obbligo contributivo per i non membri si applica fino al 30 aprile 2013.
 G. ...
 H. …
 
-15
+17
 
 919.117.72
 
 Agricoltura
 
-I. Organizzazione di categoria Interprofessione della vite
-e del vino svizzeri
+I. Organizzazione di categoria Interprofessione della vite e
+del vino svizzeri
 1. Importo dei contributi
 1.1 I produttori che non sono membri devono versare allʼInterprofessione della vite
 e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,455 centesimi per metro quadrato di superficie
-iscritta nel catasto viticolo. È determinante la superficie iscritta nel catasto viticolo
-nel 2009.
+iscritta nel catasto viticolo. A questo scopo è determinante la superficie iscritta nel
+catasto viticolo dell’anno che precede la riscossione.
 1.2 I vinificatori che non sono membri devono versare allʼInterprofessione della vite
-e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,55 centesimi per kilogrammo di uva incantinata.
-È determinante la dichiarazione di incantinamento presentata per il 2009 secondo
-l’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200715 sul vino.
-1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone, un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi d’incentivazione presso tutti gli attori e si prende a carico i contributi dei non membri.
+e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,55 centesimi per chilogrammo di uva incantinata.
+A questo scopo è determinante la dichiarazione di incantinamento di cui all’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200715 sul vino presentata
+nell’anno che precede la riscossione.
+1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone, un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi d’incentivazione in base alle proprie disposizioni presso tutti gli attori e si prende a carico i
+contributi dei non membri.
 1.4 Lʼorganizzazione di categoria Interprofessione della vite e del vino svizzeri può
 delegare la riscossione dei contributi alle organizzazioni di categoria cantonali o
-sovracantonali che non sono suoi membri.
-1.5 I produttori che gestiscono una superficie complessiva pari o inferiore a 400 m2
-e i vinificatori che trattano una quantità complessiva di uva pari o inferiore a 500 kg
-sono esentati dall’obbligo contributivo secondo i numeri 1.1 e 1.2.
+sovracantonali che sono suoi membri. Queste ultime possono delegare la riscossione
+dei contributi a un’organizzazione o a un fiduciario.
+1.5 Il contributo per i non membri non è riscosso qualora l’importo dovuto secondo
+i numeri 1.1 e 1.2 sia inferiore a dieci franchi.
 2. Misure di solidarietà
-Il contributo da versare secondo il numero 1 può essere impiegato solo per le campagne pubblicitarie del 2011 di promozione dei vini svizzeri. I fondi non utilizzati
-nel 2011 possono essere riportati a nuovo per finanziare le stesse misure.
+Il contributo da versare secondo il numero 1 può essere impiegato solo per le campagne pubblicitarie di promozione dei vini svizzeri degli anni 2012, 2013 e 2014. I
+fondi rimasti inutilizzati al termine di ogni anno possono essere riportati a nuovo per
+finanziare le stesse misure.
 3. Trasmissione di dati
 3.1 Su domanda, i servizi cantonali competenti della vitivinicoltura e del controllo
 della vendemmia trasmettono all’Interprofessione della vite e del vino svizzeri o alle
@@ -941,11 +1075,24 @@ sulle superfici e sulle quantità incantinate per produttore o per vinificatore.
 della vendemmia trasmettono all’Interprofessione della vite e del vino svizzeri o alle
 organizzazioni di categoria cantonali o sovracantonali che sono suoi membri gli
 indirizzi dei produttori e dei vinificatori.
-4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
 15
 
-16
+18
 
 RS 916.140
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
+4. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2014.
+
+19
+
+919.117.72
+
+20
+
+Agricoltura
