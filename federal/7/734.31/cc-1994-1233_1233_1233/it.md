@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Ordinanza del 30 marzo 1994 sulle linee elettriche (OLEl)"
 short: "OLEl"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20090901-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle linee elettriche
 734.31
 
 (OLEl1)
-del 30 marzo 1994 (Stato 1° settembre 2009)
+del 30 marzo 1994 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 24 giugno 19022 concernente gli impianti
@@ -82,18 +82,19 @@ motivata, autorizzare deroghe.
 4 Per i cavi a fibre ottiche trovano applicazione, per analogia, le disposizioni relative
 
 alle linee a corrente debole.
+5 La presente ordinanza non si applica agli impianti elettrici secondo l’articolo 42
+
+capoverso 1 dell’ordinanza del 23 novembre 19834 sulle ferrovie.5
 Art. 3
 
 Altre prescrizioni
 
 1 Per la costruzione, l’esercizio e la manutenzione delle linee elettriche valgono inol-
 
-tre le disposizioni dell’ordinanza del 30 marzo 19944 sugli impianti elettrici a corrente forte e dell’ordinanza del 30 marzo 19945 sugli impianti elettrici a corrente
+tre le disposizioni dell’ordinanza del 30 marzo 19946 sugli impianti elettrici a corrente forte e dell’ordinanza del 30 marzo 19947 sugli impianti elettrici a corrente
 debole.
-2 Per gli impianti elettrici delle ferrovie e delle funicolari come pure per gli impianti
+2 ...8
 
-e i veicoli di trolleybus valgono le disposizioni dell’ordinanza del 5 dicembre 19946
-sulle installazioni elettriche delle ferrovie.7
 Art. 4
 
 Definizioni
@@ -114,13 +115,11 @@ Regole della tecnica
 1 Laddove la presente ordinanza non contiene prescrizioni, valgono le regole ricono-
 
 sciute della tecnica.
-2 Per regole riconosciute della tecnica si intendono in particolare le norme della CEI8
+2 Per regole riconosciute della tecnica si intendono in particolare le norme della CEI9
 
-e del CENELEC9. In mancanza di norme armonizzate a livello internazionale si
-applicano le norme svizzere10.11
-3 Se non esistono norme tecniche specifiche, si prendono in considerazione le norme
+e del CENELEC10. In mancanza di norme armonizzate a livello internazionale si
+applicano le norme svizzere11.12
 
-applicabili per analogia o eventuali istruzioni tecniche.12
 4
 5
 6
@@ -133,22 +132,26 @@ applicabili per analogia o eventuali istruzioni tecniche.12
 
 2
 
+RS 742.141.1
+Introdotto dal n. II 4 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
 RS 734.2
 RS 734.1
-RS 734.42
-Nuovo testo giusta l’art. 59 cpv. 2 dell’O del 5 dic. 1994 sulle installazioni elettriche delle
-ferrovie (RS 734.42).
+Abrogato dal n. II 4 dell'annesso 2 all'O del 16 nov. 2011, con effetto dal 1° lug. 2012
+(RU 2011 6233).
 Commissione elettrotecnica internazionale.
 Comitato europeo di normalizzazione elettrotecnica.
 L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro
 informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
-Nuovo testo giusta il n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
 Nuovo testo giusta il n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
 
 734.31
 
 Linee elettriche
 
+3 Se non esistono norme tecniche specifiche, si prendono in considerazione le norme
+
+applicabili per analogia o eventuali istruzioni tecniche.13
 Art. 7
 
 Protezione dalle perturbazioni
@@ -170,7 +173,7 @@ Dipartimento. In precedenza, questi consulta gli organi di controllo interessati
 4 Per
 
 la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del
-9 aprile 199713 sulla compatibilità elettromagnetica.14
+9 aprile 199714 sulla compatibilità elettromagnetica.15
 
 Art. 8
 
@@ -198,19 +201,16 @@ Interrelazione con altre linee o infrastrutture
 1 Nella progettazione delle linee elettriche, l’esercente effettua un inventario delle
 
 linee e delle infrastrutture esistenti nella zona di influenza della linea progettata.
-2 Se in caso di incontro di linee elettriche con altre linee, impianti od oggetti può
 
-risultare una riduzione della sicurezza, l’esercente deve darne tempestiva conoscenza, per iscritto, all’organo di controllo, informandolo delle misure di protezione
-previste.
-3 L’organo di controllo decide in merito all’ammissibilità della disposizione prevista
-
-e delle misure di protezione.
 13
 14
+15
 
-RS 734.5
-Introdotto dal n. 4 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica.
-(RS 734.5).
+Nuovo testo giusta il n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
+[RU 1997 1008, 2000 I n. 6 3012 I art. 34 cpv. 3. RU 2011 6243 all. 3]. Vedi ora l'O del
+18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
+Introdotto dal n. 4 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica
+(RU 1997 1008).
 
 3
 
@@ -218,6 +218,13 @@ Introdotto dal n. 4 dell’all. all’O del 9 apr. 1997 sulla compatibilità ele
 
 Energia
 
+2 Se in caso di incontro di linee elettriche con altre linee, impianti od oggetti può
+
+risultare una riduzione della sicurezza, l’esercente deve darne tempestiva conoscenza, per iscritto, all’organo di controllo, informandolo delle misure di protezione
+previste.
+3 L’organo di controllo decide in merito all’ammissibilità della disposizione prevista
+
+e delle misure di protezione.
 4 L’organo di controllo può, nel caso di incontro di linee a corrente forte con altri
 
 impianti od oggetti, prescrivere misure protettive supplementari secondo l’appendice 2.
@@ -243,32 +250,23 @@ della natura, del paesaggio, dell’ambiente e delle acque.
 2 Le linee elettriche devono essere realizzate in modo che, tenuto debito conto di un
 approvvigionamento energetico sicuro ed economico e di una soluzione tecnicamente accettabile, deturpino il meno possibile il paesaggio, la natura e l’ambiente.
 
-Art. 11a15
+Art. 11a16
 
 Protezione dalle radiazioni non ionizzanti per le linee esistenti
 
 Prima di rilasciare un permesso di costruzione o approvare modifiche all’utilizzazione di fondi, l’autorità comunale o cantonale competente deve consultare il gestore
 di una linea ad alta tensione nel caso in cui:
+a.
 
-15
 16
+17
 
 4
 
-a.
-
 l’utilizzazione autorizzata di superfici in zone edificabili esistenti venga
-estesa o modificata in modo tale da rendere possibili nuovi luoghi a utilizzazione sensibile (art. 3 cpv. 3 lett. a e b dell’O del 23 dic. 199916 sulla protezione dalle radiazioni non ionizzanti, ORNI) nel perimetro di una linea ad alta tensione esistente nel quale è raggiunto o superato il valore limite
+estesa o modificata in modo tale da rendere possibili nuovi luoghi a utilizzazione sensibile (art. 3 cpv. 3 lett. a e b dell’O del 23 dic. 199917 sulla protezione dalle radiazioni non ionizzanti, ORNI) nel perimetro di una linea ad alta tensione esistente nel quale è raggiunto o superato il valore limite
 dell’impianto (all. 1 n. 14 ORNI) nello stato di esercizio determinante (all. 1
 n. 13 ORNI);
-
-b.
-
-vengano costruiti o modificati edifici in modo tale da creare nuovi luoghi a
-utilizzazione sensibile (art. 3 cpv. 3 lett. a e b ORNI) nel perimetro di una
-linea ad alta tensione esistente nel quale è raggiunto o superato il valore
-limite dell’impianto (all. 1 n. 14 ORNI) nello stato di esercizio determinante
-(all. 1 n. 13 ORNI).
 
 Introdotto dal n. II 2 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
 (RU 2009 3507).
@@ -278,9 +276,17 @@ RS 814.710
 
 Linee elettriche
 
+b.
+
+vengano costruiti o modificati edifici in modo tale da creare nuovi luoghi a
+utilizzazione sensibile (art. 3 cpv. 3 lett. a e b ORNI) nel perimetro di una
+linea ad alta tensione esistente nel quale è raggiunto o superato il valore
+limite dell’impianto (all. 1 n. 14 ORNI) nello stato di esercizio determinante
+(all. 1 n. 13 ORNI).
+
 Titolo 2: Prescrizioni costruttive
 Capitolo 1: Linee elettriche aeree
-Sezione 1: Linee aeree a corrente debole17
+Sezione 1: Linee aeree a corrente debole18
 Art. 12
 
 Tracciato
@@ -319,6 +325,17 @@ Distanza dagli alberi
 Gli alberi sotto o accanto alle linee vanno rimossi o potati qualora ciò sia necessario
 per la protezione delle persone occupate alla cura degli alberi stessi o per garantire la
 sicurezza d’esercizio della linea.
+
+18
+
+RU 1996 2376
+
+5
+
+734.31
+
+Energia
+
 Art. 16
 
 Distanza dalle acque
@@ -332,16 +349,6 @@ Conduttori ed elementi portanti dei cavi aerei
 1 La sollecitazione a cui sono sottoposti i conduttori e gli elementi portanti non deve
 
 superare la massima sollecitazione alla trazione ammissibile per i materiali impiegati.
-17
-
-RU 1996 2376
-
-5
-
-734.31
-
-Energia
-
 2 I conduttori e gli elementi portanti devono avere un carico di rottura almeno pari a
 
 1,25 kN.
@@ -398,6 +405,12 @@ Giunzioni dei conduttori
 1 Le giunzioni dei conduttori devono soddisfare alle stesse esigenze elettrotecniche
 
 del materiale dei conduttori.
+6
+
+734.31
+
+Linee elettriche
+
 2 Le giunzioni dei conduttori autoportanti o degli elementi portanti dei cavi aerei
 
 devono soddisfare le esigenze di cui all’articolo 17.
@@ -411,12 +424,6 @@ Isolatori
 
 degli isolatori rigidi a base, di materiali ceramici o di vetro, deve essere almeno pari
 a 2,8 volte la sollecitazione statica massima.
-6
-
-734.31
-
-Linee elettriche
-
 2 Gli isolatori compositi di materiale sintetico devono resistere alle intemperie ed
 
 all’azione dei raggi ultravioletti.
@@ -461,7 +468,13 @@ legno. I sostegni costituiti dai suddetti materiali devono essere dimensionati c
 ne è dimostrata l’idoneità, particolarmente per quanto concerne la resistenza e la
 durata. L’organo di controllo può esigere attestati di prova rilasciati da laboratori di
 prova riconosciuti oppure l’esecuzione di prove speciali.
+
+7
+
+734.31
 Art. 25
+
+Energia
 
 Fondazioni dei sostegni
 
@@ -478,14 +491,8 @@ tempo non superiore a tre anni.
 
 fondazioni speciali possono essere impiegati soltanto zoccoli resistenti
 all’azione del terreno. I pali di legno devono poter essere sostituiti e vanno fissati in
-
-7
-
-734.31
-
-Energia
-
 modo da risultare protetti dall’umidità del terreno e dal ristagno di acqua. La resistenza degli zoccoli deve essere almeno uguale a quella dei sostegni.
+
 5 Le fondazioni dei sostegni costituiti da materiali diversi dal legno devono essere
 
 dimensionate per le sollecitazioni massime presumibili, tenendo conto delle reazioni
@@ -528,6 +535,12 @@ e delle iniziali dell’esercente della linea (targa indicatrice).
 
 dal piede, l’anno di impregnazione e la designazione del fornitore.
 
+8
+
+734.31
+
+Linee elettriche
+
 Sezione 2: Linee aeree a corrente forte
 Art. 29
 
@@ -541,13 +554,6 @@ Protezione dei volatili
 1 Se le condizioni locali lo richiedono, vanno adottati provvedimenti sui sostegni a
 
 protezione degli uccelli, affinché questi non possano provocare messe a terra o cortocircuiti.
-
-8
-
-734.31
-
-Linee elettriche
-
 2 Le nuove linee attraverso regioni a forte densità di volatili vanno pianificate e
 
 costruite in modo che il rischio di collisione per gli uccelli sia il più basso possibile.
@@ -593,7 +599,13 @@ i cavi aerei e le funi di guardia.
 3 I cavi aerei ad alta tensione senza involucro metallico messo a terra sono conside-
 
 rati come conduttori nudi sotto tensione.
+
+9
+
+734.31
 Art. 34
+
+Energia
 
 Distanza dal suolo
 
@@ -610,13 +622,6 @@ ammonta a 0,01 m per ogni kV di tensione nominale, ma in ogni caso non inferiore
 
 gnate e di sentieri molto frequentati, occorre tener conto anche dell’altezza media
 della coltre nevosa.
-
-9
-
-734.31
-
-Energia
-
 4 In casi eccezionali motivati, l’autorità di controllo può autorizzare distanze più pic-
 
 cole. In tal caso, essa definisce le misure protettive da adottare.
@@ -660,6 +665,8 @@ Distanza delle linee a bassa tensione dai fabbricati
 valgono le distanze dai fabbricati di cui all’appendice 7.
 2 Gli ancoraggi alle facciate devono essere eseguiti in modo che:
 
+10
+
 a.
 
 non possano essere toccati da posti accessibili a tutti;
@@ -667,6 +674,10 @@ non possano essere toccati da posti accessibili a tutti;
 b.
 
 le linee aeree si accostino alle facciate, per quanto possibile, perpendicolarmente alle stesse.
+
+734.31
+
+Linee elettriche
 
 Art. 38
 
@@ -684,12 +695,6 @@ vento, almeno pari a 2,50 m + 0,01 m per ogni kV di tensione nominale.
 
 tale di 5 m deve essere aumentata di un valore uguale alla differenza di altezza della
 parte di fabbricato più vicina ai conduttori. Per i tetti con declività superiore a 45°, la
-10
-
-734.31
-
-Linee elettriche
-
 differenza di altezza si misura secondo l’appendice 8, figura 2. Una distanza orizzontale pari a 20 m è sufficiente in ogni caso.
 4 Se la linea aerea ad alta tensione sorpassa il fabbricato, la distanza orizzontale può
 
@@ -735,6 +740,12 @@ protettive.
 suolo, considerata la freccia assunta dai conduttori ad una temperatura di 40° C degli
 stessi, deve essere di almeno 15 m. Per i campi di giuoco di secondaria importanza,
 l’organo di controllo può eccezionalmente autorizzare distanze più piccole.
+11
+
+734.31
+
+Energia
+
 5 Per i campi di giuoco e gli impianti sportivi, la distanza verticale tra i conduttori od
 i cavi aerei e gli eventuali recinti, reti di protezione e simili, considerata la freccia
 assunta dai conduttori ad una temperatura di 40° C degli stessi, deve essere almeno
@@ -742,12 +753,7 @@ pari a 2,50 m + 0,01 m per ogni kV di tensione nominale.
 6 Per tribune, sedi di circoli, vestiari e simili appartenenti ad impianti sportivi e di
 giuoco, valgono le disposizioni applicabili ai fabbricati.
 
-11
-
-734.31
 Art. 40
-
-Energia
 
 Distanza dalle acque
 
@@ -810,6 +816,9 @@ Sorgenti luminose sui sostegni delle linee ad alta tensione
 1 Le sorgenti luminose possono essere fissate ai sostegni delle linee aeree ad alta
 
 tensione solo se:
+
+12
+
 a.
 
 linea e manutenzione dell’impianto di illuminazione dipendono dallo stesso
@@ -819,6 +828,10 @@ b.
 
 gli esercenti interessati hanno concordato per iscritto l’esercizio e la manutenzione dell’impianto di illuminazione.
 
+734.31
+
+Linee elettriche
+
 2 Le sorgenti luminose devono essere applicate sempre al disotto dei conduttori o dei
 
 cavi aerei ad alta tensione.
@@ -827,13 +840,6 @@ cavi aerei ad alta tensione.
 sorgenti luminose deve essere rispettata una distanza verticale pari a 1,5 m + 0,01 m
 per ogni kV di tensione nominale, mentre per le linee a grandi portate la distanza
 verticale è data da 2,5 m + 0,01 m per ogni kV di tensione nominale.
-
-12
-
-734.31
-
-Linee elettriche
-
 4 Le sorgenti luminose e le relative installazioni devono essere applicate ai sostegni e
 
 messe a terra in modo che, nel caso di cortocircuito nella rete ad alta tensione, non
@@ -880,19 +886,18 @@ Poligoni di tiro
 1 Le distanze tra le linee aeree e gli impianti di tiro per esercitazioni fuori servizio
 
 con munizioni di ordinanza vengono definite secondo l’appendice 10. Le distanze
-possono essere ridotte se le linee risultano protette da schermi o si trovano fuori della
-zona di tiro.
-2 Le distanze tra le linee aeree e gli impianti di tiro sportivi o di caccia sono fissate
-
-dall’organo di controllo. Quest’ultimo definisce inoltre le misure di protezione da
-adottare.
-
 13
 
 734.31
 
 Energia
 
+possono essere ridotte se le linee risultano protette da schermi o si trovano fuori della
+zona di tiro.
+2 Le distanze tra le linee aeree e gli impianti di tiro sportivi o di caccia sono fissate
+
+dall’organo di controllo. Quest’ultimo definisce inoltre le misure di protezione da
+adottare.
 3 L’organo di controllo decide se le linee aeree possono essere fatte passare sopra gli
 
 stand dei bersagli o gli impianti dei bersagli. Esso fissa le distanze dirette e le misure
@@ -944,6 +949,13 @@ assenza di vento.
 
 sovraccarichi maggiori, saranno queste ultime condizioni ad essere assunte quali
 ipotesi di calcolo.
+
+14
+
+734.31
+
+Linee elettriche
+
 3 Per i cavi aerei, le ipotesi relative alle temperature si riferiscono sempre agli ele-
 
 menti portanti. Il peso del cavo o i conduttori che non servono da elementi portanti
@@ -955,12 +967,6 @@ Freccia massima dei conduttori
 1 Per il calcolo della freccia massima presumibile di un conduttore, si assumono le
 
 seguenti ipotesi:
-14
-
-734.31
-
-Linee elettriche
-
 a.
 
 una temperatura del conduttore pari a 40° C;
@@ -1018,6 +1024,12 @@ non inferiore a 2,8, quando sollecitati dalle forze statiche massime.
 2 Gli isolatori a cappa e perno di materiali ceramici o di vetro devono presentare i
 
 seguenti fattori di sicurezza:
+15
+
+734.31
+
+Energia
+
 a.
 
 non inferiore a 1,25, riferito al carico minimo di rottura, quando sollecitati
@@ -1031,12 +1043,7 @@ non inferiore a 3,5, riferito al carico di rottura elettromeccanico, quando soll
 3 Gli isolatori compositi di materiale sintetico devono resistere alle intemperie ed
 
 all’azione dei raggi ultravioletti.
-15
-
-734.31
 Art. 51
-
-Energia
 
 Isolatori a catena multipla
 
@@ -1088,6 +1095,13 @@ Tipi di sostegni
 
 te medie fino a 225 m ed angoli di slineamento compresi tra 195 e 205 gon. Essi non
 devono mai essere dotati di catene di isolatori disposte in amarro.
+
+16
+
+734.31
+
+Linee elettriche
+
 2 I sostegni portanti sono ammessi per le tratte di amaraggio fino a 4 km ed angoli di
 
 slineamento compresi tra 180 e 220 gon. Essi non devono essere dotati di catene di
@@ -1100,12 +1114,6 @@ km. Essi sono ammessi per angoli di slineamento compresi tra 180 e 220 gon.
 sostegni di amarraggio sono necessari per angoli di slineamento inferiori a
 180 gon e superiori a 220 gon, o quando le differenze tra le portate sono grandi
 oppure per limitare le tratte di amarraggio.
-
-16
-
-734.31
-
-Linee elettriche
 
 5 I sostegni terminali sono necessari quando si passa dalla linea aerea alla linea in
 
@@ -1155,18 +1163,18 @@ a 10 mm, mentre per le corde d’acciaio è necessaria una sezione minima pari a
 3 Negli ancoraggi di materiale elettricamente conduttore di sostegni isolanti deve
 
 essere intercalato un pezzo isolante, posto ad almeno 1 m sotto la parte più bassa in
+17
+
+734.31
+
+Energia
+
 tensione e commisurato alla tensione nominale più elevata della linea. Dopo il punto
 di fissaggio, questi ancoraggi non devono più toccare parti del sostegno.
 4 Le paline devono essere protette contro la corrosione e dimensionate in modo da
 
 poter garantire il rispetto dei fattori di sicurezza secondo l’appendice 13 quando sollecitate dal carico statico massimo.
-
-17
-
-734.31
 Art. 59
-
-Energia
 
 Protezione dei sostegni
 
@@ -1214,6 +1222,12 @@ posto.
 a restare per un periodo superiore a tre anni, necessitano di fondazioni o zoccoli
 speciali.
 
+18
+
+734.31
+
+Linee elettriche
+
 Capitolo 2: Linee in cavo
 Sezione 1: Disposizioni generali
 Art. 62
@@ -1226,12 +1240,6 @@ cavo. Le linee devono poter essere localizzate in qualsiasi momento.
 2 La documentazione relativa alle linee in cavo deve essere conservata fino alla loro
 
 eliminazione. Questo vale anche per le linee non più utilizzate.
-18
-
-734.31
-
-Linee elettriche
-
 3 Su richiesta di terzi legittimati, gli esercenti rendono note la posizione e le modalità
 
 di posa delle linee in cavo.
@@ -1281,9 +1289,13 @@ Posa delle linee in cavo
 1 I cavi devono essere posati in modo da essere protetti da danneggiamenti in con-
 
 dizioni normali d’esercizio.
-2 Per quanto possibile, i cavi ad alta tensione vanno posati in modo da risultare sepa-
+19
 
-rati da quelli a bassa tensione e dai cavi di comando ed a corrente debole.
+734.31
+
+Energia
+
+2 Per quanto possibile, i cavi ad alta tensione vanno posati in modo da risultare separati da quelli a bassa tensione e dai cavi di comando ed a corrente debole.
 3 Per i cavi aerei valgono le disposizioni applicabili alle linee aeree.
 
 Art. 68
@@ -1294,12 +1306,6 @@ Interramento
 
 adattata alla natura del letto di posa.
 2 In assenza di tubo protettivo, la profondità di interramento deve essere:
-
-19
-
-734.31
-
-Energia
 
 a.
 
@@ -1353,6 +1359,13 @@ misure di sicurezza.
 5 Le gallerie ed i cunicoli devono essere suddivise in tronchi di lunghezza idonea
 
 mediante mezzi tagliafuoco.
+
+20
+
+734.31
+
+Linee elettriche
+
 Art. 71
 
 Posa in acqua
@@ -1367,13 +1380,6 @@ originati dalla navigazione.
 
 linee in cavo vanno contrassegnate in modo chiaro e indelebile all’intenzione della
 navigazione.
-
-20
-
-734.31
-
-Linee elettriche
-
 Art. 72
 
 Messa a terra
@@ -1390,10 +1396,10 @@ devono essere messi a terra.
 involucri metallici dei cavi messi a terra da un lato o in croce.
 4 Le terre delle linee a corrente debole in cavo devono rispondere alle disposizioni
 
-dell’ordinanza del 30 marzo 199418 sulla corrente debole.
+dell’ordinanza del 30 marzo 199419 sulla corrente debole.
 5 Le terre delle linee a corrente forte in cavo devono rispondere alle disposizioni
 
-dell’ordinanza del 30 marzo 199419 sulla corrente forte.
+dell’ordinanza del 30 marzo 199420 sulla corrente forte.
 
 Sezione 2: Disposizioni speciali per le linee ad alta tensione in cavo
 Art. 73
@@ -1411,7 +1417,19 @@ no avere involucri conduttori.
 
 comando all’interno dei cavi ad alta tensione è ammesso a condizione che essi presentino una isolazione sufficiente e non esercitino nessuna importante funzione di
 protezione o di sicurezza.
+
+19
+20
+
+RS 734.1
+RS 734.2
+
+21
+
+734.31
 Art. 74
+
+Energia
 
 Cavi di rete
 
@@ -1428,18 +1446,6 @@ Cavi di rete a bassa tensione
 
 Quale involucro di materiale conduttore dei cavi di rete a bassa tensione è ammesso
 anche un conduttore periferico disposto concentricamente. Nel caso di messa a terra
-18
-19
-
-RS 734.1
-RS 734.2
-
-21
-
-734.31
-
-Energia
-
 col neutro, è ammesso, quale conduttore periferico, solo il conduttore PEN e, in presenza di una terra di protezione, solo il conduttore di protezione PE.
 Art. 76
 
@@ -1463,7 +1469,7 @@ Ammissibilità e tracciato
 
 1 Vicinanze, parallelismi e incroci delle linee aeree tra loro su sostegni in comune
 
-sono ammessi solo se:20
+sono ammessi solo se:21
 a.
 
 tutte le linee sono sottoposte allo stesso esercente;
@@ -1473,13 +1479,25 @@ b.
 gli esercenti interessati hanno concordato per iscritto le modalità concernenti
 la costruzione, l’esercizio e la manutenzione.
 
-2 …21
+2 …22
 3 Le linee aeree devono essere progettate e costruite in modo da ridurre al minimo il
 
 numero degli incroci con altre linee aeree.
 4 Se gli incroci sono inevitabili, essi vanno disposti, per quanto possibile, in pros-
 
 simità del sostegno della linea sovrapassante.
+21
+22
+
+22
+
+Nuovo testo giusta il n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
+Abrogato dal n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
+
+734.31
+
+Linee elettriche
+
 Art. 79
 
 Disposizione delle linee aeree
@@ -1493,19 +1511,6 @@ bassa.
 od incrocio, sopra ai conduttori a tensione più alta, i primi devono soddisfare le
 disposizioni in materia di sicurezza meccanica vigenti per i conduttori di tensione più
 elevata. I conduttori superiori devono essere tenuti da fissaggi rigidi.
-
-20
-21
-
-22
-
-Nuovo testo giusta il n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
-Abrogato dal n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
-
-734.31
-
-Linee elettriche
-
 Art. 80
 
 Protezione meccanica dei conduttori portati verso il basso
@@ -1547,6 +1552,12 @@ Scalata dei sostegni
 Agli incroci, i conduttori sottopassanti non devono ostacolare o rendere pericolosa la
 scalata dei sostegni.
 
+23
+
+734.31
+
+Energia
+
 Sezione 2:
 Vicinanze, parallelismi ed incroci di linee aeree a corrente debole ed
 a corrente forte
@@ -1563,13 +1574,7 @@ collegamento elettrico tra i conduttori a corrente debole e quelli a bassa tensi
 
 sostegni devono essere protetti, a partire dal suolo e fino ad una altezza di 0,50 m al
 disopra del conduttore a corrente debole, contro i danni di origine meccanica.
-
-23
-
-734.31
 Art. 84
-
-Energia
 
 Linee a corrente debole e linee a bassa tensione in prossimità
 dei fabbricati
@@ -1582,7 +1587,7 @@ Art. 85
 Parallelismi di linee a corrente debole e linee ad alta tensione su
 sostegni in comune
 
-1 …22
+1 …23
 2 Lungo tutto il percorso del parallelismo, i conduttori nudi ad alta tensione devono
 
 essere dotati di fissaggi rigidi. I conduttori a corrente debole devono rispondere alle
@@ -1598,24 +1603,16 @@ Art. 86
 Incroci di linee a corrente debole e linee ad alta tensione su sostegni
 in comune
 
-1 …23
+1 …24
 2 Gli incroci delle linee a corrente debole con cavi aerei ad alta tensione su sostegni
 
 in comune sono ammessi.
 3 Le linee a corrente debole devono essere isolate per una tensione pari a 1,3 volte il
 
 valore più alto possibile del potenziale contro terra.
-Art. 87
 
-Incroci di linee a corrente debole e linee a corrente forte su sostegni
-separati
-
-Se una linea a corrente debole incrocia una linea a corrente forte in modo che, in
-seguito ad un eventuale sbalzo, un conduttore della linea a corrente debole possa
-avvicinarsi pericolosamente alla linea a corrente forte, si devono prendere appropriate misure di protezione.
-
-22
 23
+24
 
 24
 
@@ -1625,6 +1622,15 @@ Abrogato dal n. 5 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
 734.31
 
 Linee elettriche
+
+Art. 87
+
+Incroci di linee a corrente debole e linee a corrente forte su sostegni
+separati
+
+Se una linea a corrente debole incrocia una linea a corrente forte in modo che, in
+seguito ad un eventuale sbalzo, un conduttore della linea a corrente debole possa
+avvicinarsi pericolosamente alla linea a corrente forte, si devono prendere appropriate misure di protezione.
 
 Sezione 3:
 Vicinanze, parallelismi ed incroci delle linee aeree a corrente forte
@@ -1671,6 +1677,12 @@ essere disposti al disopra delle linee ordinarie.
 in casi eccezionali motivati. In questi casi, la linea ordinaria deve rispondere alle
 condizioni in materia di sicurezza imposte alle linee a lunga portata.
 
+25
+
+734.31
+
+Energia
+
 Sezione 4: Parallelismi ed incroci di linee in cavo
 Art. 92
 
@@ -1683,13 +1695,6 @@ evitare interferenze inammissibili o danni reciproci.
 
 sono venire in contatto tra loro soltanto se le linee sono collegate allo stesso sistema
 di messa a terra.
-
-25
-
-734.31
-
-Energia
-
 3 Nel terreno, le linee in cavo con le tensioni più basse devono essere disposte al
 
 disopra di quelle con le tensioni più elevate. Deroghe sono ammesse previo accordo
@@ -1736,6 +1741,12 @@ Distanze e schermature
 1 Tra le linee in cavo a corrente forte ed a corrente debole che si incrociano o che
 
 corrono parallele, devono essere rispettate le seguenti distanze minime:
+26
+
+Linee elettriche
+
+734.31
+
 a.
 
 nei fabbricati o nei canali per cavi: 0,005 m per ogni kV di tensione nominale, ma almeno pari orizzontalmente a 0,1 m, o verticalmente a 0,2 m;
@@ -1750,14 +1761,8 @@ linee in cavo occorre disporre schermature resistenti al fuoco ed elettricamente
 conduttrici.
 3 Se le linee in cavo sono sottoposte allo stesso esercente o se gli esercenti interessati
 si sono accordati per iscritto sulla costruzione, l’esercizio e la manutenzione dei cavi,
-
-26
-
-Linee elettriche
-
-734.31
-
 i parallelismi e gli incroci sono ammessi, senza schermature e senza le distanze minime prescritte:
+
 a.
 
 all’interno di costruzioni destinate esclusivamente all’esercizio di impianti
@@ -1805,16 +1810,17 @@ devono essere evitati o, per quanto possibile, limitati al minimo.
 
 essere disposti in modo che le linee e gli impianti non possano danneggiarsi o
 influenzarsi reciprocamente in maniera inammissibile.
-3 Le linee elettriche situate nel settore di influenza di altri impianti devono essere
-
-disposte in modo da non costituire ostacolo reciproco all’esercizio ed alla manutenzione delle linee e degli impianti.
-4 L’organo di controllo decide in merito alle misure supplementari di protezione.
 
 27
 
 734.31
 
 Energia
+
+3 Le linee elettriche situate nel settore di influenza di altri impianti devono essere
+
+disposte in modo da non costituire ostacolo reciproco all’esercizio ed alla manutenzione delle linee e degli impianti.
+4 L’organo di controllo decide in merito alle misure supplementari di protezione.
 
 Sezione 2:
 Vicinanze, parallelismi ed incroci delle linee elettriche con gli impianti
@@ -1871,12 +1877,16 @@ che non servono all’esercizio ferroviario devono essere posate all’esterno d
 ferroviaria e dei sostegni dei conduttori per l’alimentazione in energia della ferrovia.
 In tal caso, la distanza del cavo dalla rotaia più esterna deve essere ameno pari a
 1,3 m.
-5 Per quanto concerne le linee in cavo, gli organi di controllo possono autorizzare
-
-distanze minori o la posa tra la massicciata e le fondazioni dei sostegni quando:
 
 28
 
+734.31
+
+Linee elettriche
+
+5 Per quanto concerne le linee in cavo, gli organi di controllo possono autorizzare
+
+distanze minori o la posa tra la massicciata e le fondazioni dei sostegni quando:
 a.
 
 non ci sia da temere nessuna interferenza reciproca;
@@ -1889,10 +1899,6 @@ c.
 
 la ferrovia viaggia su sede propria, e gli esercenti interessati hanno dato il
 loro accordo.
-
-734.31
-
-Linee elettriche
 
 Art. 100
 
@@ -1911,9 +1917,9 @@ b.
 alle misure di protezione da adottare.
 
 3 Le sorgenti luminose ed i loro fili di alimentazione portati da sostegni indipendenti
+
 dall’impianto elettrico di trazione devono, nel settore di passaggio al disopra della
 linea di contatto:
-
 a.
 
 disporre di una isolazione rinforzata; e
@@ -1947,6 +1953,13 @@ conduttori sovrapassanti e la linea di contatto si determina conformemente all�
 conduttori sovrapassanti e la posizione più elevata dell’organo di presa di corrente.
 Se non può essere rispettata, occorre applicare misure atte a limitare l’escursione
 verso l’alto dell’organo di presa di corrente.
+
+29
+
+734.31
+
+Energia
+
 5 Quando la linea di contatto ha la forma di una rotaia posta in prossimità del suolo,
 
 la distanza tra i conduttori sovrapassanti e la testa della rotaia deve essere pari a 7 m
@@ -1955,13 +1968,6 @@ più 0,01 m per ogni kV di tensione nominale.
 
 mente alla sagoma di spazio libero) ha un altezza superiore a 4 m, la distanza minima
 secondo il capoverso 5 deve essere aumentata di questa differenza.
-
-29
-
-734.31
-
-Energia
-
 Art. 102
 
 Incroci con ferrovie senza linea di contatto
@@ -1992,7 +1998,7 @@ ad almeno 0,7 m per i binari posati su strada o su sede aperta al traffico.
 struttura ferroviaria.
 4 In prossimità dei binari, i mantelli protettivi metallici e le armature dei cavi devono
 
-soddisfare le disposizioni dell’ordinanza del 7 luglio 193324 sulla costruzione, l’esercizio e la manutenzione degli impianti elettrici delle ferrovie.
+soddisfare gli articoli 42‒46 dell’ordinanza del 23 novembre 198325 sulle ferrovie.26
 Art. 104
 
 Passaggi di linee aeree ad alta tensione sotto i ponti ferroviari
@@ -2015,23 +2021,26 @@ del vento.
 
 ed un sostegno della linea sottopassante è inferiore a 25 m, è necessario apporre una
 rete di protezione alta 1,8 m con cartelli d’avvertimento che accennano al pericolo di
+
+25
+26
+
+30
+
+RS 742.141.1
+Nuovo testo giusta il n. II 4 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° lug.
+2012 (RU 2011 6233).
+
+734.31
+
+Linee elettriche
+
 toccare parti sotto tensione. Detta rete deve estendersi per almeno 2 m da ambedue i
 lati della linea sottopassante, oltre la larghezza della stessa.
 3 I lavori di manutenzione, lo sgombero della neve e le riparazioni al e sul ponte non
 
 devono essere pregiudicati dalla presenza delle linee ad alta tensione. Essi devono
 essere oggetto di una convenzione scritta.
-
-24
-
-30
-
-[CS 4 880; RU 1957 635, 1994 1199 art. 85, 1989 1834 art. 42 n. 3. RU 1995 1024
-art. 58]. Ora: l’O del 5 dic. 1994 sulle installazioni elettriche delle ferrovie (RS 734.42).
-
-734.31
-
-Linee elettriche
 
 Sezione 3:
 Vicinanze, parallelismi ed incroci delle linee elettriche con le funivie e
@@ -2086,6 +2095,13 @@ Vicinanze e parallelismi
 
 dalla sagoma limite delle funivie (funi, cabine ed i carichi ad esse appesi), deve
 ammontare almeno a 1,5 m più 0,01 m per ogni kV di tensione nominale.
+
+31
+
+734.31
+
+Energia
+
 2 La distanza diretta non deve risultare diminuita nel caso di avvicinamenti:
 
 a.
@@ -2097,12 +2113,6 @@ b.
 
 dei conduttori della linea aerea deviati dalla spinta del vento, secondo
 l’appendice 6, alle parti non deviate della funivia.
-
-31
-
-734.31
-
-Energia
 
 3 La distanza diretta, pari a 0,01 m per ogni kV di tensione nominale, ma non infe-
 
@@ -2148,6 +2158,8 @@ della linea aerea. Detta distanza deve essere aumentata di 1,5 m al disopra dell
 accessibili dei sostegni della funivia.
 3 Le distanze vanno calcolate in base alle seguenti ipotesi:
 
+32
+
 a.
 
 una temperatura dei conduttori di 0° C con sovraccarico sulla linea aerea, ed
@@ -2160,6 +2172,10 @@ una temperatura dei conduttori della linea aerea di +40° C ed una freccia pari
 a 0,7 volte la freccia assunta dalle funi e di fili della funivia, in assenza di
 carico e alla temperatura di +15° C;
 
+734.31
+
+Linee elettriche
+
 c.
 
 gli spostamenti provocati dalla spinta del vento, secondo l’articolo 108 capoverso 2.
@@ -2168,12 +2184,6 @@ gli spostamenti provocati dalla spinta del vento, secondo l’articolo 108 capov
 
 riore a 1,5 m, non deve trovarsi diminuita in seguito ad abbassamento dei conduttori
 della linea aerea o a escursione rapida verso l’alto di funi o fili della funivia.
-32
-
-734.31
-
-Linee elettriche
-
 Art. 112
 
 Costruzioni protettive sopra le funivie
@@ -2231,18 +2241,18 @@ dizioni locali, tenendo conto in particolare dello spostamento trasversale della
 
 brusca), le funi della stessa possono eccezionalmente venire in contatto con la
 costruzione protettiva o poggiare sulla stessa, dette costruzioni protettive vanno
+33
+
+734.31
+
+Energia
+
 dimensionate in conseguenza e costruite in modo che le funi non possano subire
 danni.
 6 Quando i viaggiatori bloccati nelle cabine della funivia non possono essere portati
 
 al sicuro con un impianto di recupero, la costruzione protettiva va concepita in modo
 che sia possibile far scendere gli stessi mediante corde.
-
-33
-
-734.31
-
-Energia
 
 Sezione 4:
 Vicinanze, parallelismi ed incroci delle linee elettriche
@@ -2290,6 +2300,12 @@ l’induzione di potenziali longitudinali lungo gli impianti delle strade nazion
 aereo più vicino non deve scendere al disotto di 1 m.
 3 Se la vicinanza abbraccia una sola campata, essa è considerata un incrocio.
 
+34
+
+734.31
+
+Linee elettriche
+
 Art. 119
 
 Incroci
@@ -2300,13 +2316,6 @@ bassa tensione devono essere fatte passare sottoterra.
 2 Le linee aeree ad alta tensione devono essere installate in modo da ridurre al mini-
 
 mo il numero degli incroci con le strade nazionali e con le relative aree di ristoro.
-
-34
-
-734.31
-
-Linee elettriche
-
 3 Le distanze dal suolo delle linee di terra, dei conduttori e dei cavi aerei sono rego-
 
 late nell’appendice 3.
@@ -2359,15 +2368,15 @@ da non mettere in pericolo il traffico in caso di incendio dei cavi.
 2 I canali per cavi posati all’interno delle gallerie non devono contenere materiali che
 
 possono produrre grandi quantità di fumo.
-3 I passaggi di cavi nelle gallerie, posati tra la via di traffico e gli impianti elettrici e
-
-che possono propagare incendi, devono essere schermati con materiale ignifugo.
-
 35
 
 734.31
 
 Energia
+
+3 I passaggi di cavi nelle gallerie, posati tra la via di traffico e gli impianti elettrici e
+
+che possono propagare incendi, devono essere schermati con materiale ignifugo.
 
 Sezione 5:
 Vicinanze, parallelismi ed incroci delle linee elettriche
@@ -2378,7 +2387,7 @@ Parallelismi
 
 1 Nel caso di parallelismo tra linee aeree ed impianti di trasporto in condotta sotto-
 
-posti alla legge del 4 ottobre 196325 sugli impianti di trasporto in condotta occorre
+posti alla legge del 4 ottobre 196327 sugli impianti di trasporto in condotta occorre
 chiarire:
 a.
 
@@ -2419,6 +2428,10 @@ Distanza
 triche con impianti di trasporto in condotta sottoposti alla legge sugli impianti di trasporto in condotta sono fissate in base all’appendice 19.
 2 Gli organi di controllo possono autorizzare distanze più piccole se:
 
+27
+
+36
+
 a.
 
 la sicurezza è garantita grazie a misure di protezione supplementari;
@@ -2432,6 +2445,12 @@ c.
 
 il personale d’esercizio non è esposto a pericoli.
 
+RS 746.1
+
+734.31
+
+Linee elettriche
+
 Art. 125
 
 Condotte in superficie
@@ -2439,17 +2458,6 @@ Condotte in superficie
 Nei casi di vicinanza e di parallelismo delle linee aeree ad alta tensione con condotte
 in superficie isolate dal terreno, si rendono necessarie misure protettive qualora, nel
 toccare la condotta, possano prodursi correnti di scarica avvertibili.
-
-25
-
-36
-
-RS 746.1
-
-734.31
-
-Linee elettriche
-
 Art. 126
 
 Separazione galvanica
@@ -2500,6 +2508,12 @@ Distanze dagli impianti di cisterne allo scoperto
 
 1 La distanza orizzontale tra le linee aeree e gli impianti di cisterne allo scoperto:
 
+37
+
+734.31
+
+Energia
+
 a.
 
 non deve essere inferiore a 15 m quando, nella zona di avvicinamento, i conduttori si trovano alla stessa altezza o più in basso delle parti più elevate
@@ -2508,12 +2522,6 @@ dell’impianto di cisterna:
 b.
 
 non deve essere inferiore a 10 m quando nella zona di avvicinamento i conduttori sono situati più in alto.
-
-37
-
-734.31
-
-Energia
 
 2 La distanza diretta dei conduttori o dei cavi aerei dall’impianto di cisterne allo sco-
 
@@ -2565,9 +2573,6 @@ lose indotte dalle linee aeree ad alta tensione situate in prossimità.
 2 Non devono esservi collegamenti metallici tra gli impianti di cisterne e le parti
 
 messe a terra delle linee elettriche non appartenenti agli impianti.
-3 Gli impianti di cisterne non devono trovarsi all’interno della zona di influenza peri-
-
-colosa delle terre delle linee elettriche. L’organo di controllo può autorizzare eccezioni.
 
 38
 
@@ -2575,6 +2580,9 @@ colosa delle terre delle linee elettriche. L’organo di controllo può autorizz
 
 Linee elettriche
 
+3 Gli impianti di cisterne non devono trovarsi all’interno della zona di influenza peri-
+
+colosa delle terre delle linee elettriche. L’organo di controllo può autorizzare eccezioni.
 4 Nel caso di vicinanza nel terreno, la distanza diretta tra le parti collegate all’impianto di cisterne ed i conduttori di terra – o le parti messe a terra degli impianti elettrici a corrente forte di terzi – deve essere pari a 0,5 m per ogni kA di corrente di circuito a terra, ma non inferiore a 10 m.
 5 La distanza diretta di cui al capoverso 4 può essere ridotta quando le parti messe a
 
@@ -2636,7 +2644,7 @@ Energia
 Lavori alle linee a corrente forte
 
 Per i lavori alle linee a corrente forte valgono le disposizioni dell’ordinanza del
-30 marzo 199426 sugli impianti elettrici a corrente forte.
+30 marzo 199428 sugli impianti elettrici a corrente forte.
 Art. 140
 
 Lavori alle linee in cavo
@@ -2679,7 +2687,7 @@ dell’impianto ultimo venuto, su richiesta, deve essere presentata all’organo
 3 Gli esercenti devono istruire il loro personale sulla procedura da seguire e sulle
 misure da adottare nel caso di recupero in linea.
 
-26
+28
 
 40
 
@@ -2690,21 +2698,18 @@ RS 734.2
 Linee elettriche
 
 Titolo 4: Disposizioni finali
-Art. 14327
+Art. 14329
 Art. 144
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 luglio 193328 sui parallelismi e gli incroci delle linee elettriche tra
+L’ordinanza del 7 luglio 193330 sui parallelismi e gli incroci delle linee elettriche tra
 esse e con le ferrovie è abrogata.
 Art. 145
 
 Modificazione del diritto vigente
 
-L’ordinanza del 10 marzo 198629 sugli impianti di trasporto a fune è modificata
-come segue:
-Art. 5 cpv. 2
-…
+…31
 Art. 146
 
 Disposizione transitoria
@@ -2717,15 +2722,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1994.
 
-27
-28
 29
+30
+31
 
 Abrogato dal n. IV 25 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [CS 4 861]
-[RU 1986 632, 1991 1476 art. 34 n. 4, 1994 1233 art. 145, 1997 1008 all. n. 6,
-1999 754 all. n. 5, 2000 2103 all. n. II 3 2538 2777, 2005 4957. RU 2007 39 art. 70 lett. a]
+La mod. può essere consultata alla RU 1994 1233.
 
 41
 
@@ -2733,7 +2737,7 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Energia
 
-Appendice 1
+Appendice 132
 (art. 4)
 
 Definizioni
@@ -2750,9 +2754,9 @@ e la parte costruttiva localmente fissa.
 
 3
 
-Angolo di slineamento α: angolo misurabile in pianta nel punto di ubicazione di un sostegno e formato dal fascio di conduttori in arrivo (secondo
+Angolo di slineamento : angolo misurabile in pianta nel punto di ubicazione di un sostegno e formato dal fascio di conduttori in arrivo (secondo
 la numerazione dei sostegni) con quello in uscita. Per tracciati lineari,
-α = 200 gon. Se vi sono fasci un uscita con angoli diversi, per tutti questi
+ = 200 gon. Se vi sono fasci un uscita con angoli diversi, per tutti questi
 angoli si farà riferimento a un solo ed unico fascio.
 
 4
@@ -2787,21 +2791,28 @@ Campata ideale aid
 campata fittizia, definita analiticamente, tra due
 ancoraggi.
 
-ψ = angolo di inclinazione
+ = angolo di inclinazione
 6.3
+
+32
 
 42
 
-Campata virtuale aν: per campate con punti di sospensione a differente
+Campata virtuale a: per campate con punti di sospensione a differente
 altezza è la campata apparente formata dalla lunghezza della corda orizzontale compresa tra il
 punto di sospensione superiore ed il punto di incontro del prolungamento della catenaria passante per
 il punto di sospensione inferiore.
+
+Aggiornata dal n. II 4 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
 
 734.31
 
 Linee elettriche
 
-ψ = angolo di inclinazione
+
+
+ = angolo di inclinazione
 a = campata, in m
 c = parametro della catenaria, in m
 c = FH/q
@@ -2815,7 +2826,7 @@ q
 = peso della corda per unità di lunghezza, compresi
 eventuali sovraccarichi in N/m
 
-Δh = differenza di altezza tra i punti di sospensione, in m
+h = differenza di altezza tra i punti di sospensione, in m
 7
 
 Carico di rottura minimo degli isolatori: la forza statica massima che può
@@ -2900,9 +2911,8 @@ diverso.
 
 22
 
-Impianto di trazione elettrica: fili di contatto, cavi portanti, sostegni, sottostazioni di distribuzione e parti sotto tensione con U ≥ 2Ufilo di contatto ubicati sulla sede ferroviaria o nelle immediate vicinanze. La rotaia per
-l’alimentazione dei locomotori elettrici è considerata impianto di trazione
-elettrica.
+Impianto di trazione elettrica: impianto elettrico secondo l’allegato 4
+lettera c dell’ordinanza del 23 novembre 198333 sulle ferrovie.
 
 23
 
@@ -2955,7 +2965,11 @@ ferroviari.
 Sovraccarico: neve e/o manicotto di ghiaccio sui conduttori delle linee
 aeree e sui cavi aerei o sui conduttori e le strutture delle istallazioni elettriche all’aperto.
 
+33
+
 44
+
+RS 742.141.1
 
 Linee elettriche
 
@@ -3411,18 +3425,16 @@ Per le parti in legno sollecitate a compressione, con possibilità di inflession
 
 4.2
 
-La sollecitazione σk, in presenza di forze applicate centralmente o quasi
+La sollecitazione k, in presenza di forze applicate centralmente o quasi
 centralmente, non deve essere superiore a:
-σk = 13,2 – 0,092 · λ [N/mm2] per 13 ≤ λ ≤ 100
-σk =
-
-4 ⋅10 4
-[N/mm2] per λ > 100
-λ2
-
-λ=
-
+k = 13,2 – 0,092 ·  [N/mm2] per 13    100
+4  10 4
+k =
+[N/mm2] per   100
+2
+
 lk
+=
 i
 
 lk = lunghezza di inflessione in cm
@@ -3434,6 +3446,7 @@ meccanici di collegamento, si può assumere un valore pari a 0,8 la lunghezza de
 eccentricamente o quelle condizioni particolari di precompressione o di
 guida che possono influire in modo particolarmente sfavorevole sul grado
 di sicurezza all’inflessione.
+
 51
 
 734.31
@@ -3481,7 +3494,7 @@ di esercizio superiore a 100 kV
 
 *)
 
-30
+34
 
 52
 
@@ -3496,7 +3509,7 @@ locali e climatiche, i dettagli relativi alle misurazioni devono essere concorda
 3.
 
 Disposizione e metodi di misurazione sono regolati nella pubblicazione
-CISPR 1630, cifra 21.
+CISPR 1634, cifra 21.
 
 Comité International Spécial des Perturbations Radioélectriques.
 
@@ -3504,7 +3517,7 @@ Comité International Spécial des Perturbations Radioélectriques.
 
 Linee elettriche
 
-Appendice 631
+Appendice 635
 (art. 33, 89, 101, 108 e 113)
 
 Distanze dirette
@@ -3567,13 +3580,13 @@ Distanza diretta z tra due conduttori in campata aperta:
 
 z=k·
 
-f + l k + C1
+f  l k + C1
 
 – tra circuiti elettrici diversi:
 
 z=k·
 
-f + l k + C2
+f  l k + C2
 
 2.2.2
 
@@ -3589,7 +3602,7 @@ In presenza di conduttori di diversa sezione, di materiale diverso o aventi
 frecce diverse, la distanza deve essere calcolata separatamente per ogni
 conduttore; la distanza da adottare sarà la più grande tra quelle così calcolate.
 
-31
+35
 
 RU 1996 2376
 
@@ -3607,13 +3620,13 @@ deve scendere al disotto dei seguenti valori:
 
 z=k·
 
-df + C3 ≥ C1
+df + C3 C1
 
 – tra circuiti elettrici diversi:
 
 z=k·
 
-df + C4 ≥ C2
+df + C4 C2
 
 In ogni caso, la distanza non può essere inferiore a 0,90 m.
 2.3
@@ -3631,7 +3644,7 @@ Legenda e spiegazioni relativa alla tabella 2.4.1:
 
 – f
 
-= freccia del conduttore in m a 10 °C di temperatura
+= freccia del conduttore in m a 10 C di temperatura
 del conduttore
 
 – df
@@ -3906,7 +3919,7 @@ Fattore k
 60
 Angolo del sistema β [ ° ]
 
-0 < w ≤ 16,8
+0 < w  16,8
 
 Cu
 Ac
@@ -3916,23 +3929,23 @@ Al, Ad
 : A > 95 mm2
 : A > 600 mm2
 
-16,8 < w ≤ 28,5
+16,8 < w  28,5
 
 Cu
 Ac
 Al, Ad
 
-: 19,6 ≤ A ≤ 70 mm2
-: 50 ≤ A ≤ 95 mm2
-: 300 ≤ A ≤ 600 mm2
+: 19,6  A  70 mm2
+: 50  A  95 mm2
+: 300  A  600 mm2
 
-28,5 < w ≤ 42,8
+28,5 < w  42,8
 
 Ac
 Al, Ad
 
 : A < 50 mm2
-: 185 ≤ A < 300 mm2
+: 185  A < 300 mm2
 
 42,8 < w
 
@@ -3974,7 +3987,7 @@ Fattore k
 60
 Angolo del sistema β [ ° ]
 
-0 < w ≤ 12,9
+0 < w  12,9
 
 Cu
 Ac
@@ -3984,17 +3997,17 @@ Al, Ad
 : A > 150 mm2
 : A > 1000 mm2
 
-12,9 < w ≤ 22,0
+12,9 < w  22,0
 
 Cu
 Ac
 Al, Ad
 
-: 50 ≤ A ≤ 95 mm2
-: 70 ≤ A ≤ 150 mm2
-: 500 ≤ A ≤ 1000 mm2
+: 50  A  95 mm2
+: 70  A  150 mm2
+: 500  A  1000 mm2
 
-22,0 < w ≤ 33,0
+22,0 < w  33,0
 
 Cu
 Ac
@@ -4002,7 +4015,7 @@ Al, Ad
 
 : A < 50 mm2
 : A < 70 mm2
-: 240 ≤ A < 500 mm2
+: 240  A < 500 mm2
 
 33,0 < w
 
@@ -4023,19 +4036,19 @@ Al, Ad
 Energia
 
 Legenda relativa ai diagrammi 2.4.2 e 2.4.3 per la determinazione del fattore k in
-funzione dell’angolo del sistema β e dell’angolo di inclinazione ϕ sotto la spinta del
+funzione dell’angolo del sistema  e dell’angolo di inclinazione  sotto la spinta del
 vento
-– angolo del sistema β: angolo formato da un conduttore con la verticale passante per il
+– angolo del sistema : angolo formato da un conduttore con la verticale passante per il
 conduttore adiacente
 
-β1
+
 
 1
 
 2
 3
-β3
-– angolo di inclinazione ϕ:
+
+– angolo di inclinazione :
 – indice w:
 – pressione de vento p:
 
@@ -4055,20 +4068,20 @@ p1 pl = 500 N/m2
 p2 = 650 N/m2
 (diagramma 2.4.3)
 
-0° < ϕ ≤ 40°
-40° < ϕ ≤ 55°
-55° < ϕ ≤ 65°
-65° < ϕ
+0°    40°
+40°    55°
+55°    65°
+65°  
 
-0 < w ≤ 16,8
-16,8 < w ≤ 28,5
-28,5 < w ≤ 42,8
-42,8 < w
+0  w  16,8
+16,8  w  28,5
+28,5  w  42,8
+42,8  w
 
-0 < w ≤ 12,9
-12,9 < w ≤ 22,0
-22,0 < w ≤ 33,0
-33,0 < w
+0  w  12,9
+12,9  w  22,0
+22,0  w  33,0
+33,0  w
 
 58
 
@@ -4139,14 +4152,14 @@ Figura 1
 Il fabbricato è più basso del conduttore inferiore
 Zona di prossimità o sovrapassaggio
 
-⊗
+
 
 = retta per i punti di fissaggio delle catene di sospensione/amarraggio del sostegno più
 vicino al fabbricato
 f10 = freccia a + 10 °C nel luogo di avvicinamento al fabbricato
 lk = lunghezza della catena di isolatori (per le catene di amarraggio lk = 0, per le catene di
 sospensione unilaterali lk è ridotto nel rapporto delle campate parziali)
-ϕ
+
 = angolo compreso tra conduttore a riposo e conduttore inclinato
 s
 = 0,01 m per ogni kV di tensione nominale
@@ -4163,18 +4176,18 @@ Figura 2
 
 Il fabbricato supera in altezza il conduttore inferiore
 
-⊗
+
 
 = retta per i punti di fissaggio delle catene di sospensione/amarraggio del sostegno più
 vicino al fabbricato
 f10 = freccia a + 10 °C nel luogo di avvicinamento al fabbricato
 lk = lunghezza della catena di isolatori (per le catene di amarraggio lk = 0, per le catene
 di sospensione unilaterali lk è ridotto nel rapporto delle campate parziali)
-ϕ
+
 = angolo compreso tra conduttore a riposo e conduttore inclinato
 s
 = 0,01 m per ogni kV di tensione nominale
-Δh = altezza di superamento bordo del tetto – conduttore inferiore
+h = altezza di superamento bordo del tetto – conduttore inferiore
 
 61
 
@@ -4194,7 +4207,6 @@ suolo
 Sostegni con dispositivo fisso di scalata
 
 distanza dal suolo
-
 -·-·-·-·-··-·
 ············
 ····
@@ -4229,6 +4241,7 @@ Poligono di tiro da 25 m e 50 m (con munizioni di ordinanza)
 
 All’interno delle zone A e B non vi devono essere sostegni o parti di sostegni, conduttori o cavi aerei. Nella zona C sono ammessi sostegni o parti di
 sostegno di legno o sostegni rivestiti di legno.
+
 63
 
 734.31
@@ -4272,27 +4285,27 @@ Acciaio
 Condut- Sezione
 tore
 
+Peso specifico
+
+Modulo
+di elasticità
+
 [kg/mm3]
 
 CoeffiLimite Carico Solleciciente dila- di ela- di rot- tazione
 taz. termica sticità
 tura
-ammissi0,2%
-bile
+ammissibile
+0,2%
 2
 2
 2
 [kN/mm ] [l/°C]
 [N/mm ] [N/mm ] [N/mm2]
 
-Peso specifico
-
-Modulo
-di elasticità
-
 filo
 
-A ≤ 50 mm2
+A  50 mm2
 
 8,9 · 10–6
 
@@ -4306,7 +4319,7 @@ A ≤ 50 mm2
 
 filo
 
-A ≤ 50 mm2
+A  50 mm2
 
 8,9 · 10–6
 
@@ -4368,19 +4381,19 @@ fune
 
 filo
 
-A ≤ 50 mm2
+A  50 mm2
 
 fune
 
 filo
 fune
 
-A ≤ 50 mm2
+A  50 mm2
 
 200
 185
 
-Sollecitazione ammissibile per l’alluminio ≤ 130 N/mm2 nelle funi acciaio/alluminio
+Sollecitazione ammissibile per l’alluminio  130 N/mm2 nelle funi acciaio/alluminio
 Limite di elasticità 1 per cento
 
 734.31
@@ -4845,10 +4858,7 @@ Fune
 di rame
 
 Freccia in cm per portate in m
-
-Condiz.
-
-∅
+
 
 Sezione 20
 mm2
@@ -5055,6 +5065,8 @@ Z = sovraccarico 20 N/m
 
 66
 
+Condiz.
+
 Sollecitazione
 in N/mm2 per portate in m
 
@@ -5111,8 +5123,8 @@ Acciaio
 
 Le aste sollecitate a compressione semplice vanno dimensionate a inflessione laterale. Per le aste dei sostegni a traliccio, occorre rispettare i
 seguenti gradi di snellezza:
-– λk ≤ 200 per gli angolari e le diagonali
-– λk ≤ 250 per le altre parti costruttive (elementi secondari)
+– k  200 per gli angolari e le diagonali
+– k  250 per le altre parti costruttive (elementi secondari)
 
 1.2
 
@@ -5241,23 +5253,23 @@ delle fibre
 Taglio perpendicolare
 alla direzione delle fibre
 
-σb
-σz
-σd║,
+b
+z
+d║,
 
 45
 30
 30
 
-σd
+d
 
 11,5
 
-τ║,
+║,
 
 5,5
 
-τ
+
 
 9
 
@@ -5272,22 +5284,16 @@ Linee elettriche
 3.2
 
 Le sezioni di legno sollecitate centralmente a pressione non devono superare le tensioni limite di inflessione date dalle formule seguenti:
-– σk = 33–0,23 λ
-
-[N/mm2] per 13 ≤ λ ≤ 100
-
-– σk =
-
+– k = 33–0,23 
 10 5
-λ2
-
-[N/mm2] per λ > 100
-
-– λ=
-
+– k = 2
+
 lk
+– =
 i
 
+[N/mm2] per 13    100
+[N/mm2] per   100
 lk = lunghezza di inflessione; i = raggio d’inerzia
 
 3.3
@@ -5641,9 +5647,9 @@ Rapporto p
 
 Riduzione R [%]
 
-p≤2
-2<p≤5
-p>5
+p2
+2p5
+p5
 
 100
 30
@@ -5697,15 +5703,11 @@ Il carico della neve su un sostegno di una linea aerea è preso in considerazion
 Per quanto concerne i sostegni degli impianti all’aperto situati ad una
 altitudine non superiore a 2000 m s.l.m., si tiene conto del seguente carico
 della neve per m2 di superficie coperta in pianta:
-h + 200 ⎞
-z = 0,3 + ⎛⎜
-⎟
-⎝ 720 ⎠
-
 2
-
-≥ 0,7 kN/m2
-
+h  200 
+z = 0,3 + 
+  0,7 kN/m2
+ 720 
 Se l’impianto all’aperto è situato ad una altitudine superiore a 2000 m
 s.l.m., o le condizioni locali impongono carichi più elevati, i calcoli vanno
 eseguiti sulla base dei valori determinati separatamente.
@@ -5873,8 +5875,8 @@ cm
 19
 19
 
-D1 = ∅ 2 m dal piede del palo
-D2 = ∅ in cima
+D1 =  2 m dal piede del palo
+D2 =  in cima
 
 2
 
@@ -5917,905 +5919,640 @@ Nommogramma
 
 77
 
-H
-H
-
-N
-N
-
-H
-
-N
-
-nudo
-
-linea No a
-
-H
-
-H
-
-N
-N
-
-H
-
-N
-N
-N
-
-cavo
-
-N
-N
-N
-H
-
-N
-
-S
-S
-S
-S
-S
-
-nudo
-
-Linea No b
-
-78
-
-32
-
-RU 1996 2376
-
-H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
-
-disposizione delle linee
-
-Vicinanze e parallelismi su sostegni comuni
-
-N
-N
-H
-
-N
-
-N
-
-S
-S
-
-S
-
-cavo
-
-Distanze nei parallelismi e negli incroci di linee elettriche tra loro
-
 Energia
 
-y = distanza verticale
+734.31
+Appendice 1736
+(art. 81 e 89)
 
-y ≥ 0,5 m per linee ordinarie e a grandi campate
-y≥ 0,5 m per linee ordinarie
-y ≥ 1,0 m per linee a grandi campate
-z ≥. 1,5 m; y ≥ 1,5 m
-z ≥. 1,5 m; y ≥ 1,5 m
-z ≥ append. 6, ≥. 1,5 my ≥ 1,5 m, solo S proprie all’azienda
-y ≥ 0,5 m
-z ≥ append. 6, ≥. 1,5 m
-z ≥ append. 6, ≥. 1,5 m
-z ≥ append. 6, ≥. 1,5 m
-z ≥ append. 6, ≥. 1,5 m; y ≥ 1,5 m
-z ≥ append. 6, ≥. 1,5 m; y ≥ 1,5 m
-z ≥ append. 6, ≥. 1,5 m
-
-distanza
+Distanze nei parallelismi e negli incroci di linee elettriche tra loro
+Vicinanze e parallelismi su sostegni comuni
+disposizione delle linee
 
 Tabella 1
 
-Appendice 1732
-(art. 81 e 89)
-
-734.31
-
-N
-H
-H
-
-N
-H
-H
-N
-H
-H
-
-S
-S
-S
-S
-N
-N
-H
-
+linea No a
 nudo
-
-N
-
-nudo
-
-cavo
 
 Linea No b
+cavo
+N
+N
+N
 
-Linea No a
+N
+H
+H
+N
+N
+N
+N
 
-79
+S
+S
+S
+S
+S
+S
+
+78
+
+RU 1996 2376
+
+S
+S
+N
+
+N
+
+H
+
+N
+N
+N
+H
 
 H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
+36
 
-6
-
-disposizione delle linee
-
-Vicinanze e parallelismi su sostegni comuni
-
-Linee elettriche
-
+distanza
 cavo
-S
-S
-S
-S
+
+N
+H
+
+H
+H
+
+nudo
+
 N
 N
 H
 
 y = distanza verticale
 
-y ≥ 0,5 m
-y ≥ 1,5 m
-z ≥ append. 6 ,≥. 1,5 m, y ≥ 1,5 m, solo S proprie all’azienda
-y ≥ 1,5 m
-z ≥ append. 6, ≥. 1,5 m; y ≥ 1,5 m
-z ≥ append. 6, ≥. 1,5 m; y ≥ 1,5 m
-z ≥ append. 6, ≥. 1,5 m; y ≥ 1,5 m
+y  0,5 m per linee ordinarie e a grandi campate
+y 0,5 m per linee ordinarie
+y  1,0 m per linee a grandi campate
+z . 1,5 m; y  1,5 m
+z . 1,5 m; y  1,5 m
+z  append. 6, . 1,5 my  1,5 m, solo S proprie all’azienda
+y  0,5 m
+z  append. 6, . 1,5 m
+z  append. 6, . 1,5 m
+z  append. 6, . 1,5 m
+z  append. 6, . 1,5 m; y  1,5 m
+z  append. 6, . 1,5 m; y  1,5 m
+z  append. 6, . 1,5 m
 
-distanza
-
-Tabella 2
+Linee elettriche
 
 734.31
 
+Vicinanze e parallelismi su sostegni comuni
+disposizione delle linee
+
+Tabella 2
+
+Linea No a
+nudo
+
+6
+
+Linea No b
+cavo
+
+nudo
+
+cavo
+
+N
+
+S
+S
+S
+S
+N
+N
 H
-H
-H
-H
+
+S
+S
+S
+S
+N
+N
 H
 
 N
-N
-N
-
-N
-N
-N
-N
-N
-
 H
+N
 H
 H
 
+H
 N
-N
-N
-N
-N
+H
+H
+
+H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
+
+79
+
+distanza
+y = distanza verticale
+
+y  0,5 m
+y  1,5 m
+z  append. 6 ,. 1,5 m, y  1,5 m, solo S proprie all’azienda
+y  1,5 m
+z  append. 6, . 1,5 m; y  1,5 m
+z  append. 6, . 1,5 m; y  1,5 m
+z  append. 6, . 1,5 m; y  1,5 m
+
+Energia
+
+734.31
+
+Vicinanze e parallelismi su sostegni separati
+disposizione delle linee
 
 linea No a
 nudo cavo
+N
+N
+N
+N
+N
 
-z
-z
+Tabella 3.1
+campata
+ 60 m
 
-z
-z
+ 60 m
 
-z
-z
-z
-z
-z
+
+
 
-z
-z
+
 
-z
-z
+
+H
+H
+H
 
-z
+
+
+
+
+
+
+
 
-z
-z
-
-≤ 60 m
-
-z
-
-z
-z
-
-z
-z
-z
-z
-z
-z
-
-z
-
-z
-
-z
-
-> 60 m
+H
+H
+H
+H
+H
+N
+N
+N
+N
+N
 
 campata
 
-N
-N
-
-S
-S
-S
 S
 
-S
-S
-S
-S
-S
-S
-S
-S
+
 
-S
+
+
+
+
 
 N
 N
 N
-
-S
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
 
 linea No b
 nudo cavo
 
-80
+
+
+
+
+
+
+
+
+
+
+
+
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+N
+N
+N
+
+
+
+
+
+S
+S
+S
+
+N
+N
 
 H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
 
-disposizione delle linee
+80
 
-Vicinanze e parallelismi su sostegni separati
+ 60 m
 
-Energia
+
+
+
+
+
+
+
+
+
+
+
 
-z
-z
+
+
+
+
+
+
+
+
+
+
+
+
+
 
-z
+
+
+
 
-z
-z
-z
-z
-z
-z
+distanza
 
-z
-z
+60 m
 
-z
-z
-
-z
-
-z
-
-≤ 60 m
-
-z
-
-z
-z
-
-z
-z
-z
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-z
-z
-
->60 m
-
-campata
+
+
+
 
 a = campata massima in m
 x = distanza orizzontale
 z = distanza diretta
 
-x ≥ 1,0 m
-x ≥ 1,5 m
-x ≥ 1,5 m
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
+x  1,0 m
+x  2,0 m + 0,02 a
+x  2,0 m + 0,02 a
+x  2,0 m + 0,02 a
+x  2,0 m + 0,02 a
+x  2,0 m risp. 1,0 m se  h  1 m
+x  2 m + 0,02 a; z  append. 6
+x  2 m + 0,02 a; z  append. 6
+x  2,0 m risp. 1,0 m se  h  1 m
+x  2 m + 0,02 a; z  append. 6
+x  2 m + 0,02 a; z  append. 6
+x  10 m
+x  20 m, se parallelismo 300 m o in presenza di  v
+x  10 m, se parallelismo  300 m
+x  2,0 m + 0,02 a; z  append. (se parallelismo 60 m)
+x  2,0 m + 0,02 a; z  append. 6 (per S proprie all’azienda)
+x  1,0 m
+x  1,5 m
+x  1,5 m
+x  2,0 m
+x  2,0 m + 0,02 a; z  append. 6
 
-x ≥ 1,0 m
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m risp. 1,0 m se Δ h ≥ 1 m
-x ≥ 2 m + 0,02 a; z ≥ append. 6
-x ≥ 2 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m risp. 1,0 m se Δ h ≥ 1 m
-x ≥ 2 m + 0,02 a; z ≥ append. 6
-x ≥ 2 m + 0,02 a; z ≥ append. 6
-x ≥ 10 m
-x ≥ 20 m, se parallelismo >300 m o in presenza di Δ v
-x ≥ 10 m, se parallelismo ≤ 300 m
-x ≥ 2,0 m + 0,02 a; z ≥ append. (se parallelismo ≤60 m)
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6 (per S proprie all’azienda)
-
-distanza
-
-Tabella 3.1
+Linee elettriche
 
 734.31
 
-H
-H
-
-H
-H
-
-N
-N
-N
-N
-N
-N
-
-H
-H
-H
-H
-
-H
-H
-H
-H
-H
-H
-
-N
+Vicinanze e parallelismi su sostegni separati
+disposizione delle linee
 
 linea No a
 nudo cavo
 
-z
-z
-z
-
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-≤ 60 m
-
-z
-z
-z
-z
-z
-
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-
-> 60 m
-
+Tabella 3.2
 campata
+ 60 m
 
+
+
+N
+
+
+
+N
+N
+N
+N
+N
+N
+
+
+
+H
+H
+H
+H
+H
 H
 
 H
+H
+H
+H
+H
+H
+H
+H
 
-N
+ 60 m
 
-N
-N
-N
-
-N
-N
-N
-
-N
+
+
+
+
+
+
+
+
+
+
+
 
 nudo
-
-H
-
-H
-H
-H
-
 N
 
 N
 N
 N
 
+
+
+
+
+
 N
 N
 N
+N
+N
+N
+
+
+
+
+
+
+
+
+
+
+
+
 
 cavo
+
+N
+N
+N
+N
+N
+H
+H
+H
+H
+H
+H
+
+H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
 
 81
 
-H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
-
-disposizione delle linee
-
-Vicinanze e parallelismi su sostegni separati
-
-Linee elettriche
-
-z
-z
-z
-z
-
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-≤ 60 m
-
-z
-z
-z
-z
-z
-
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-
->60 m
-
 campata
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m
-x ≥2,0 m + 0,02 a; z ≥ append. 6
-x ≥2,0 m + 0,02 a; z ≥ append. 6
-x ≥ 2,0 m + 0,02 a; z ≥append. 6
-x ≥2,0 m + 0,02 a; z ≥ append. 6
-x ≥2,0 m + 0,02 a; z ≥ append. 6
+ 60 m
+
+60 m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 x = distanza orizzontale
 z = distanza diretta
 
-Tabella 3.2
-
-734.31
-
-H
-H
-H
-
-N
-N
-N
-
-H
-H
-H
-
-N
-N
-N
-N
-
-z
-
-z
-z
-
-z
-
-z
-
-z
-z
-
-z
-z
-
-≤ 60 m
-
-> 60 m
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-
-S
-
-S
-
-cavo
-
-nudo
-
-campata
-
-nudo
-
-cavo
-
-linea No b
-
-linea No a
-
-82
-
-H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
-
-disposizione delle linee
-
-Incroci di linee su sostegni separati
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z  append. 6
+x  2,0 m
+x 2,0 m + 0,02 a; z  append. 6
+x 2,0 m + 0,02 a; z  append. 6
+x  2,0 m + 0,02 a; z append. 6
+x 2,0 m + 0,02 a; z  append. 6
+x 2,0 m + 0,02 a; z  append. 6
 
 Energia
 
-z
-z
+734.31
 
-z
-z
-
-z
-z
-
-z
-z
-z
-
-≤ 60 m
-
-campata
-
-z
-
-z
-
-z
-
-z
-z
-
->60 m
-
-y = distanza verticale
-z = distanza diretta
-b = m/kV della tensione nominale più elevata
-r = distanza in m dal sostegno più vicino dal punto d’incrocio
-della linea 1
-s = distanza in m dal sostegno più vicino al punto d’incrocio
-della linea 2
-
-z ≥1,5 m
-z ≥1,0 m + 0,02 r, ≥. 1,5 m
-z ≥1,5 m + 0,01 r + 0,01 s
-z ≥1,5 m + 0,01 b
-z ≥1,0 m + 0,01 b + 0,02 r, ≥. 1,5 m
-z ≥1,5 m + 0,01 b + 0,01 r + 0,01 s
-
-z ≥ 0,5 m
-z ≥1,0 m
-z ≥1,0 m + 0,02 r
-z ≥1,0 m + 0,02 r
-z ≥1,5 m
-z ≥1,0 m + 0,02 r, ≥. 1,5 m
-z ≥1,5 m + 0,01 r + 0,01 s
-
-distanza
+Incroci di linee su sostegni separati
+disposizione delle linee
 
 Tabella 4.1
 
-734.31
-
-H
-H
-H
-
-N
-N
-N
-
-H
-H
-H
-
-N
-N
-N
-N
-
-z
-
-z
-z
-
-z
-
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-
-z
-z
-z
-z
-
-> 60 m
-
-≤ 60 m
-
-N
-N
-N
-N
-N
-N
-
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-
-N
-N
-N
-
-N
-
-cavo
-
-nudo
-
-campata
-
+linea No a
 nudo
 
 cavo
 
 linea No b
-
-linea No a
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-z
-
-≤ 60 m
-
-83
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
->60 m
-
 campata
+ 60 m
+
+N
+N
+N
+N
+N
+N
+N
 
 H
-z
-H
-z
-H
-z
-H
-z
-H
-z
-z
 H
 H
-H
-z
-H
-H
-z
-H
-H
-z
-H
-H
-z
-H
-H
-z
-z
-H
-H
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+
+
+
+
+
+S
+S
+S
+
+
+
+
+S
+S
+S
+S
+S
+S
+
+
+
+
 H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
 
-disposizione delle linee
+82
 
-Incroci di linee su sostegni separati
+campata
+ 60 m
 
-Linee elettriche
+S
 
-Tabella 4.2
+
+
+
+
+cavo
+
+ 60 m
+
+
+
+
+
+H
+H
+H
+
+nudo
+
+distanza
+
+60 m
+
+
+
+
+
+
+
+
+
+
+
 y = distanza verticale
 z = distanza diretta
 b = m/kV della tensione nominale più elevata
@@ -6824,118 +6561,289 @@ della linea 1
 s = distanza in m dal sostegno più vicino al punto d’incrocio
 della linea 2
 
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥. 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m + 0,01 b
-z ≥ 1,0 m + 0,01 b + 0,02 r, ≥. 1,5 m
-z ≥ 1,5 m + 0,01 b + 0,01 r + 0,01 s
+z  0,5 m
+z 1,0 m
+z 1,0 m + 0,02 r
+z 1,0 m + 0,02 r
+z 1,5 m
+z 1,0 m + 0,02 r, . 1,5 m
+z 1,5 m + 0,01 r + 0,01 s
+z 1,5 m
+z 1,0 m + 0,02 r, . 1,5 m
+z 1,5 m + 0,01 r + 0,01 s
+z 1,5 m + 0,01 b
+z 1,0 m + 0,01 b + 0,02 r, . 1,5 m
+z 1,5 m + 0,01 b + 0,01 r + 0,01 s
 
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥. 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m + 0,01 b
-z ≥ 1,0 m + 0,01 b + 0,02 r, ≥. 1,5 m
-z ≥ 1,5 m + 0,01 b + 0,01r + 0,01 s
-
-z ≥ 0,5 m
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥. 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥. 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-
-distanza
+Linee elettriche
 
 734.31
 
-N
+Incroci di linee su sostegni separati
+disposizione delle linee
 
-N
+Tabella 4.2
 
-≤ 60 m
-
-> 60 m
-
-H
-
-H
-
-S
-S
-
-N
-
-N
-
-S
-S
-
-S
-
-S
+linea No a
+nudo
 
 cavo
 
-nudo
+N
+N
+N
+N
+N
+N
+N
 
 campata
+ 60 m
 
+ 60 m
+
+
+
+
+
+
+
+
+
+
+H
+H
+H
+H
+H
+H
+
+linea No b
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nudo
+
+cavo
+
+distanza
+campata
+ 60 m
+
+60 m
+
+
+
+N
+N
+N
+N
+N
+N
+N
+
+
+
+
+
+N
+N
+N
+
+
+
+
+N
+N
+N
+N
+N
+N
+
+N
+N
+N
+N
+N
+N
+
+
+
+
+
+
+
+
+
+
+
+
+H
+
+H
+
+H
+
+H
+
+H
+
+
+H
+H
+H
+
+H
+H
+
+H
+H
+
+H
+H
+
+H
+H
+
+
+H
+H
+H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
+
+83
+
+
+
+
+
+
+
+y = distanza verticale
+z = distanza diretta
+b = m/kV della tensione nominale più elevata
+r = distanza in m dal sostegno più vicino dal punto d’incrocio
+della linea 1
+s = distanza in m dal sostegno più vicino al punto d’incrocio
+della linea 2
+
+z  0,5 m
+z  1,5 m
+z  1,0 m + 0,02 r, . 1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r, . 1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r, . 1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m + 0,01 b
+z  1,0 m + 0,01 b + 0,02 r, . 1,5 m
+z  1,5 m + 0,01 b + 0,01r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r, . 1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m + 0,01 b
+z  1,0 m + 0,01 b + 0,02 r, . 1,5 m
+z  1,5 m + 0,01 b + 0,01 r + 0,01 s
+
+Energia
+
+734.31
+
+Distanze verso sostegni estranei e fabbricati
+disposizione delle linee
+
+Tabella 5
+
+linea No a
 nudo
 
 cavo
 
 linea No b
-
-linea No a
-
-84
-
-H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
-
-disposizione delle linee
-
-Distanze verso sostegni estranei e fabbricati
-
-Energia
-
-z
-z
-z
-
-z
-z
-z
-
-z
-
->60 m
-
-≤ 60 m
-
 campata
+ 60 m
 
-x ≥ append. 6 ≥ 1,5 m + 0,01 b
+N
+N
 
-z ≥ 0,5 m
-z ≥ 1,5 m
+nudo
 
-Tabella 5
+cavo
 
-b = m/kV della tensione nominale della linea 2
-
-z = distanza diretta
+ 60 m
 
 x = distanza orizzontale
 
-x ≥ append. 6 ≥ 1,5 m
+campata
 
-x ≥ 1,5 m
+z = distanza diretta
+
+ 60 m
+
+60 m
+
+b = m/kV della tensione nominale della linea 2
+
+S
+
+S
+
+
+
+
+
+x  1,5 m
+
+N
+
+N
+
+
+
+
+
+x  append. 6  1,5 m
+
+H
+
+H
+
+
+
+
+
+x  append. 6  1,5 m + 0,01 b
+
+S
+S
+
+S
+S
+
+
+
+z  0,5 m
+z  1,5 m
+
+H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corrente debole
+
+84
 
 distanza
-
-734.31
 
 Linee elettriche
 
@@ -6945,22 +6853,21 @@ Appendice 18
 
 Sagoma per le ferrovie
 
-a≥
-b≥
-c≥
+a
+b
+c
 
 3 m + 0,01 m per ogni kV della tensione nominale più elevata
 3 m + 0,01 m per ogni kV della tensione nominale più elevata +0,02 m per
 ogni m di distanza dal più vicino sostegno della linea sovrapassante
 14 m per le ferrovie a scartamento normale alimentate a corrente alternata
-
 85
 
 734.31
 
 Energia
 
-Appendice 1933
+Appendice 1937
 (art. 124 e 133)
 
 Impianti di trasporto in condotta
@@ -7073,12 +6980,12 @@ con una condotta
 
 Se la linea in cavo dispone di una seconda isolazione, la distanza può essere ridotta a 0,5 m di
 spessore di terra. È fatto salvo l’articolo 11 OSITC.
-33
+37
 
 86
 
 Nuovo testo giusta l’art. 63 dell’O del 4 apr. 2007 sulle prescrizioni di sicurezza per gli
-impianti di trasporto in condotta (RS 746.12).
+impianti di trasporto in condotta (RU 2007 1823).
 
 734.31
 
@@ -7202,7 +7109,8 @@ Sostegni delle linee aeree a corrente debole
 
 5
 
-Protezione contro le perturbazioni elettromagnetiche dovute all’effetto corona
+Protezione contro le perturbazioni elettromagnetiche dovute all’effetto
+corona
 
 6
 
