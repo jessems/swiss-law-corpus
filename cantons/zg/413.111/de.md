@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2008-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/935/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/1009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung
 
-Vom 30. Mai 2008 (Stand 1. Juni 2008)
+Vom 5. Juni 2012 (Stand 1. Juli 2012)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
-gestützt auf § 2 Abs. 2 Bst. a – c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001[^1],
+gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001[^1],
 
 verfügt:
 
@@ -25,7 +25,7 @@ verfügt:
 
 <sup>1</sup> Der Kanton beteiligt sich an den Gemeinkosten für die Schaffung von Ausbildungsplätzen der nicht kommerziell ausgerichteten, im Kanton Zug ansässigen Lehrbetriebsverbunde.
 
-<sup>2</sup> Bezugsberechtigt sind Verbunde mit mindestens 5 selbstständigen Firmen, welche nicht der gleichen übergeordneten Unternehmung angehören.
+<sup>2</sup> Bezugsberechtigt sind Verbunde mit mindestens fünf selbstständigen Firmen, welche nicht der gleichen übergeordneten Unternehmung angehören.
 
 <sup>3</sup> Der Beitrag des Kantons wird für jeden bezugsberechtigten Verbund jährlich neu festgelegt. Er richtet sich nach einem durch das Amt für Berufsbildung (nachstehend Amt genannt) festgelegten Pauschalbeitrag pro Lernende bzw. Lernenden oder nach einem vom Amt genehmigten Budget des Verbunds, das die aktuelle Situation auf dem Lehrstellenmarkt für die vom Verbund geführten Lehrberufe berücksichtigt.
 
@@ -37,24 +37,29 @@ verfügt:
 
 <sup>2</sup> Der Kanton subventioniert die überbetrieblichen Kurse gemäss dem Reglement zur Subventionierung von überbetrieblichen Kursen der Schweizerischen Berufsbildungsämter-Konferenz. Dabei wird in der Regel die offizielle Pauschale pro ÜK-Tag und lernender Person ausbezahlt (Bundesanteil plus Kantonsteil 1).
 
-<sup>3</sup> Der Kanton kann in folgenden Fällen der ÜK-Kommission einen Kantonsteil 2 ausrichten oder diese mittels eines Globalbetrags unterstützen:
+<sup>3</sup> Der Kanton subventioniert alle ÜK-Kommissionen, welche Kurse im Kanton Zug durchführen, mit einem Kantonsanteil 2, welcher in Abhängigkeit des Kantonsanteils 1 festgelegt wird
+
+- a) in Form einer reduzierten Miete bei ÜK-Kursen an Kantonalen Schulen;
+- b) in der Höhe von 30–50 % des jeweiligen Kantonsanteils 1 bei allen anderen ÜK-Kursen.
+
+<sup>4</sup> Der Kanton kann in folgenden Fällen der ÜK-Kommission oder dem kantonalen oder regionalen Berufsverband einen zusätzlichen Kantonsteil 2 ausrichten oder diese/n mittels eines Globalbetrags unterstützen:
 
 - a) Aufbau einer neuen ÜK-Kommission;
 - b) ausserordentliche Investitionen;
-- c) kantonale Auflage zur Durchführung von ÜK’s mit unterbesetzten Klassen.
+- c) kantonale Auflage zur Durchführung von ÜKs mit unterbesetzten Klassen.
 
-<sup>4</sup> Bei interkantonalen überbetrieblichen Kursen entspricht der Subventionssatz der offiziellen ÜK-Pauschale gemäss SBBK.
+<sup>5</sup> Bei interkantonalen überbetrieblichen Kursen entspricht der Subventionssatz in der Regel der offiziellen ÜK-Pauschale gemäss SBBK.
 
-<sup>5</sup> Der Kanton kann die Subventionierung vom Abschluss einer Leistungsvereinbarung durch die ÜK-Kommission abhängig machen.
+<sup>6</sup> Der Kanton kann die Subventionierung vom Abschluss einer Leistungsvereinbarung durch die ÜK-Kommission abhängig machen.
 
-<sup>6</sup> Die ÜK-Pauschalen werden bei folgenden Formen der beruflichen Grundbildung ausgerichtet:
+<sup>7</sup> Die ÜK-Pauschalen werden bei folgenden Formen der beruflichen Grundbildung ausgerichtet:
 
 - a) betrieblich organisierte Grundbildung (Lehrbetrieb mit Lehrvertrag);
 - b) schulisch organisierte Grundbildung (Schulen mit Praktikum).
 
-<sup>7</sup> Die ÜK-Pauschalen werden auch an ÜK-befreite Lehrbetriebe ausgerichtet.
+<sup>8</sup> Die ÜK-Pauschalen werden auch an ÜK-befreite Lehrbetriebe ausgerichtet.
 
-<sup>8</sup> Die Abrechnung erfolgt am Ende des Kalenderjahrs. Der Kanton kann per Ende des 1. Quartals eine Vorauszahlung von maximal 70 % des erwarteten Kantonsbeitrags leisten.
+<sup>9</sup> Die Abrechnung erfolgt am Ende des Kalenderjahrs. Der Kanton kann per Ende des 1. Quartals eine Vorauszahlung von maximal 70 % des erwarteten Kantonsbeitrags leisten.
 
 ###### § 3 Bildungsbewilligung
 
@@ -82,44 +87,53 @@ verfügt:
 
 <sup>2</sup> Schülerinnen und Schüler, die aus einem anderen Schultyp der Sekundarstufe 2 in eine Berufslehre übertreten, werden prüfungsfrei in die lehrbegleitende Berufsmaturitätsschule aufgenommen, sofern das Aufnahmeverfahren dieses Schultyps mindestens den Limiten bzw. den Anforderungen des Aufnahmeverfahrens für die lehrbegleitenden Berufsmaturitätsschulen entspricht.
 
-<sup>3</sup> Schülerinnen und Schüler, welche die Bedingungen für den prüfungsfreien Eintritt an lehrbegleitende Berufsmaturitätsschulen nicht erfüllen, können eine Aufnahmeprüfung absolvieren. Die Aufnahmeprüfungen für die lehrbegleitenden Berufsmaturitätsschulen erfolgen – je nach Berufsmaturitätstypus – am Gewerblich-industriellen Bildungszentrum Zug (GIBZ) oder am Kaufmännischen Bildungszentrum Zug (KBZ).
+<sup>3</sup> Schülerinnen und Schüler, welche die Bedingungen für den prüfungsfreien Eintritt an lehrbegleitende Berufsmaturitätsschulen nicht erfüllen, können eine Aufnahmeprüfung absolvieren. Die Aufnahmeprüfungen für die lehrbegleitenden Berufsmaturitätsschulen erfolgen – je nach Berufsmaturitätstypus – am Gewerblich-industriellen Bildungszentrum Zug (GIBZ) oder am Kaufmännischen Bildungszentrum Zug (KBZ). Die Berufsmaturitätsschulen führen die Aufnahmeprüfungen durch und entscheiden über die Aufnahme.
 
 <sup>4</sup> Die Aufnahmeprüfungen erstrecken sich über den Schulstoff der ersten 5 Semester der Sekundarschule in den Fächern Mathematik, Deutsch, Französisch und Englisch.
 
-<sup>5</sup> Schülerinnen und Schüler mit ausserkantonalem Wohnsitz, aber mit Lehrort im Kanton Zug, haben den Nachweis über das bestandene Aufnahmeverfahren des Wohnortskantons beizubringen.
+<sup>5</sup> Schülerinnen und Schüler mit ausserkantonalem Wohnsitz, aber mit Lehrort im Kanton Zug, haben den Nachweis über das bestandene Aufnahmeverfahren des Wohnortkantons beizubringen.
 
-<sup>6</sup> Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt durch die Schülerin oder durch den Schüler an das Amt, das entsprechende Anmeldeformulare zu Verfügung stellt.
+<sup>6</sup> Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt durch die Schülerin oder durch den Schüler an das Amt, das entsprechende Anmeldeformulare zur Verfügung stellt.
 
-<sup>7</sup> Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren gemäss Abs. 3 und 4 in erwachsenengerechter Form sinngemäss zur Anwendung. Wesentlicher Bestandteil des Aufnahmeverfahrens ist ein individuelles Aufnahmegespräch mit Beratung durch die entsprechende Berufsmaturitätsschule.
+<sup>7</sup> Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren gemäss Abs. 3, 4 und 5 in erwachsenengerechter Form sinngemäss zur Anwendung.
 
-<sup>8</sup> Die Anmeldung für die berufsbegleitende Berufsmaturitätsschule erfolgt direkt an die entsprechende Berufsmaturitätsschule.
+<sup>8</sup> Die Anmeldung für die Vollzeit- oder berufsbegleitende Berufsmaturitätsschule erfolgt direkt an die entsprechende Berufsmaturitätsschule.
 
-<sup>9</sup> Mit Bezug auf den Eintritt in die berufsbegleitende Berufsmaturitätsschule entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der BBT-Normen erworben wurden.
+<sup>9</sup> Mit Bezug auf den Eintritt in die Vollzeit- oder berufsbegleitende Berufsmaturitätsschule entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der BBT-Normen erworben wurden.
 
 <sup>10</sup> In Grenz- und Spezialfällen entscheidet das Amt über die Aufnahme.
 
-###### § 8 Aufhebung bisherigen Rechts
+###### § 8 Kostenübernahme bei der Nachholbildung und der Validierung
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung vom 31. Dezember 2001[^3] aufgehoben.
+<sup>1</sup> Der aktuelle Wohnsitzkanton übernimmt die Kosten einer Nachholbildung oder Validierung von Bildungsleistungen gemäss Art. 31 und Art. 32 der Berufsbildungsverordnung[^3].
 
-###### § 9 Inkrafttreten
+###### § 9 Kostenübernahme beim Schulbesuch von Repetentinnen und Repenten ohne Lehrvertrag
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2008 in Kraft.
+<sup>1</sup> Die Kosten für den Schulbesuch von Repetentinnen und Repetenten ohne Lehrvertrag, welche die ursprüngliche Lehrzeit im Kanton Zug absolviert haben, werden vom Kanton Zug übernommen. Die Materialkosten für die Lehrabschlussprüfung gehen zu Lasten der Lernenden.
 
-GS 29, 759
+###### § 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung vom 30. Mai 2008[^4] aufgehoben.
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juli 2012 in Kraft.
+
+GS 31, 531
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 30.05.2008 | 01.06.2008 | Erlass | Erstfassung | GS 29, 759 |
+| 05.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 31, 531 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 30.05.2008 | 01.06.2008 | Erstfassung | GS 29, 759 |
+| Erlass | 05.06.2012 | 01.07.2012 | Erstfassung | GS 31, 531 |
 
 [^1]: BGS 413.11
 [^2]: BGS 412.113
-[^3]: GS 27, 32
+[^3]: SR 412.101
+[^4]: GS 29, 763
