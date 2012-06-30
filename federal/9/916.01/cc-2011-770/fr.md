@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120601-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juin 2012)
+du 26 octobre 2011 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1058,7 +1058,7 @@ ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1
 Ordonnance sur les importations agricoles
 
 Annexe 117
-(art. 1, 4, 5, 7, 10, 27, 32, 34 et 37)
+(art. 1, 4, 5, 7, 10, 27, 32, 34, 37)
 
 Liste des droits de douane applicables lors de l’importation
 des produits agricoles, avec indication du régime du PGI,
@@ -1114,8 +1114,8 @@ sur l’élevage (RS 916.310)
 
 17
 
-Mise à jour selon le ch. I de l’O du DFE du 20 fév. 2012, en vigueur depuis le
-1er mars 2012 (RO 2012 897).
+Mise à jour selon le ch. I de l’O du DFE du 19 juin 2012, en vigueur depuis le 1er juillet
+2012 (RO 2012 3565).
 
 17
 
@@ -3254,8 +3254,7 @@ Produits finis
 
 10. Marché des légumes frais
 L’importation des produits mentionnés ci-après requiert un PGI. L’importation à
-partir de zones franches conformément au règlement du 22 décembre 1933
-concernant les importations en Suisse des produits des zones franches
+partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches
 (RS 0.631.256.934.953) n’est pas soumise au régime du PGI. Les autres dérogations
 sont signalées dans les colonnes 3 et 5.
 Les importations des voyageurs sont réglées à l’art. 47 et dans l’annexe 5.
@@ -4343,8 +4342,7 @@ Agriculture
 
 12. Marché des fruits frais
 L’importation des produits mentionnés ci-après requiert un PGI. L’importation à
-partir de zones franches conformément au règlement du 22 décembre 1933
-concernant les importations en Suisse des produits des zones franches
+partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches
 (RS 0.631.256.934.953) n’est pas soumise au régime du PGI. Les autres dérogations
 sont signalées dans les colonnes 3 et 5.
 Les importations des voyageurs sont réglées à l’art. 47 et dans l’annexe 5.
@@ -7664,6 +7662,9 @@ Droit de douane par
 1209.2980
 1209.9100
 
+Nombre de kg brut non soumis au
+régime du PGI
+
 0.00
 0.00
 0.10
@@ -7679,9 +7680,6 @@ Droit de douane par
 0.00
 0.50
 0.00
-
-Nombre de kg brut non soumis au
-régime du PGI
 
 Informations
 complémentaires
@@ -7738,9 +7736,9 @@ Droit de douane par 100 kg brut
 18.70
 18.70
 0.00
-2.50
-3.40
-7.00
+3.20
+4.30
+9.00
 
 Informations complémentaires
 
@@ -7776,12 +7774,12 @@ Droit de douane par 100 kg brut
 1702.9034
 1702.9038
 
-5.90
-7.00
+6.10
+9.00
 0.00
 0.00
 0.00
-3.40
+4.30
 18.70
 18.70
 0.00
@@ -7806,8 +7804,7 @@ non soumis au régime du PGI
 
 19. Marché du vin, du jus de raisin et du moût de raisin
 L’importation des produits mentionnés ci-après requiert un PGI. L’importation à
-partir de zones franches conformément au règlement du 22 décembre 1933
-concernant les importations en Suisse des produits des zones franches
+partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches
 (RS 0.631.256.934.953) n’est pas soumise au régime du PGI. Les autres dérogations
 sont signalées dans la colonne 3.
 Les importations des voyageurs sont réglées à l’art. 47 et dans l’annexe 5.
@@ -8022,45 +8019,45 @@ douane par tarifaire
 
 6.00
 5.00
-1.00
+4.00 *
 4.85
-1.00
+4.00 *
 0.35
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-0.00
+3.00 *
 1.25
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-0.00
+3.00 *
 0.35
-0.10
+0.40 *
 0.00
 0.00
 2.00
 2.00
 5.00
 0.00
-5.00 *
-9.00 *
+10.00 *
+11.00 *
 28.35
 51.50
-2.05 *
-1.35 *
+2.30 *
+1.50 *
 45.90
 43.00
-9.00 *
-9.00 *
+11.00 *
+11.00 *
 0.00
 3.35
-9.00 *
-9.00 *
-9.00 *
-9.00 *
-9.00 *
-9.00 *
+11.00 *
+11.00 *
+11.00 *
+11.00 *
+11.00 *
+11.00 *
 28.35
 
 0508.0091
@@ -8113,21 +8110,21 @@ douane par tarifaire
 [1]
 
 6.00
-0.00
-0.10
-1.00
+3.00 *
+0.40 *
+4.00 *
 4.85
-0.00
+3.00 *
 1.25
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-0.00
+3.00 *
 1.25
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-1.00
+4.00 *
 0.35
 0.00
 0.00
@@ -8135,25 +8132,25 @@ douane par tarifaire
 0.00
 5.00
 11.90
-0.50 *
-5.00 *
-9.00 *
+1.00 *
+10.00 *
+11.00 *
 0.95
 51.00
 42.00
-9.00 *
+11.00 *
 0.85
-6.00 *
+8.00 *
 0.00
 3.35
-9.00 *
-2.00
+11.00 *
+3.00 *
 5.00
 0.00
 8.00
-5.00 *
-5.00 *
-9.00 *
+10.00 *
+10.00 *
+11.00 *
 
 0511.9110
 0709.9991
@@ -8205,22 +8202,22 @@ douane par tarifaire
 [1]
 
 0.00
-6.00 *
+8.00 *
 1.25
-0.10
-0.00
+0.40 *
+3.00 *
 4.85
-0.00
+3.00 *
 1.25
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-0.00
+3.00 *
 0.35
-0.00
-1.00
+0.30 *
+4.00 *
 4.85
-1.00
+4.00 *
 0.00
 0.00
 0.00
@@ -8228,24 +8225,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-0.50 *
-8.00 *
-4.50 *
-9.00 *
+1.00 *
+11.00 *
+5.00 *
+11.00 *
 0.95
 0.00
-1.50 *
-0.60 *
+2.00 *
+0.80 *
 0.95
-9.00 *
+11.00 *
 0.00
-0.05
+0.10 *
 0.15
 0.00
 0.25
-0.15 *
-0.15 *
-6.00 *
+0.30 *
+0.30 *
+11.00 *
 
 0511.9911
 0712.9070
@@ -8297,38 +8294,38 @@ douane par
 [1]
 
 5.00
-6.00 *
-1.00
+8.00 *
+4.00 *
 0.35
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-0.00
+3.00 *
 1.25
-0.00
-0.00
+0.30 *
+3.00 *
 4.85
-0.00
+3.00 *
 0.35
-0.10
-1.00
+0.40 *
+4.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 5.00
-9.00 *
+11.00 *
 28.35
 55.00
-0.80 *
-0.25 *
-9.00 *
+1.10 *
+0.30 *
+10.00 *
 0.00
 0.00
 45.90
 0.95
-9.00 *
+11.00 *
 0.00
 0.95
 0.95
@@ -8337,10 +8334,10 @@ douane par
 0.95
 0.95
 57.00
-0.60 *
+1.10 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 mai 2012, en vigueur depuis le
-1er juin 2012 (RO 2012 2909).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 juin 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3567).
 
 59
 
@@ -8414,8 +8411,8 @@ douane par tarifaire
 [1]
 
 0.95
-10.00 *
-13.00 *
+15.00 *
+16.00 *
 4.85
 4.85
 10.35
@@ -8527,113 +8524,59 @@ douane par tarifaire
 (CHF)
 [1]
 
-9.00 *
-7.00 *
-11.00 *
-10.00 *
-11.00 *
-9.00
-12.00 *
-14.00 *
-12.00
-17.00 *
-12.00
-9.00 *
-17.00 *
-4.00
-12.00
-0.00
-0.00
-10.35
-6.35
-6.35
-10.35
-24.35
-0.00
-43.75
-0.10
-0.10
-77.15
-0.10
-0.10
-45.75
-0.10
-0.10
-45.75
-0.10
-0.10
-49.55
-0.10
-0.10
-53.20
-0.10
-0.10
-57.15
-0.10
-0.10
-21.50
-0.10
-0.10
-64.65
-0.10
-0.10
-42.90
-0.10
-0.10
-
-1008.9037
-1102.2020
-1102.9052
-1103.1191
-1103.1911
-1103.1931
-1103.2011
-1103.2091
-1104.1911
-1104.1991
-1104.2310
-1104.2921
-1104.2991
-1104.3091
-1106.1010
-1107.1013
-1107.2013
-1108.1120
-1108.1320
-1108.1912
-1108.2020
-1201.9024
-1202.4110
-1202.4126
-1202.4223
-1203.0010
-1203.0026
-1204.0023
-1205.1010
-1205.1026
-1205.1053
-1205.9010
-1205.9026
-1205.9053
-1206.0010
-1206.0026
-1206.0053
-1207.1010
-1207.1026
-1207.2923
-1207.3010
-1207.3026
-1207.4023
-1207.5010
-1207.5026
-1207.6023
-1207.7010
-1207.7026
-1207.9114
-1207.9921
-1207.9925
-1207.9984
-1208.1010
+11.00 * 1008.9037
+12.00 * 1102.2020
+14.00 * 1102.9052
+15.00 * 1103.1191
+13.00 * 1103.1911
+9.00 1103.1931
+17.00 * 1103.2011
+17.00 * 1103.2091
+12.00 1104.1911
+18.00 * 1104.1991
+12.00 1104.2310
+14.00 * 1104.2921
+18.00 * 1104.2991
+4.00 1104.3091
+12.00 1106.1010
+0.00 1107.1013
+0.00 1107.2013
+10.35 1108.1120
+6.35 1108.1320
+6.35 1108.1912
+10.35 1108.2020
+24.35 1201.9024
+0.00 1202.4110
+43.75 1202.4126
+0.10 1202.4223
+0.10 1203.0010
+77.15 1203.0026
+0.10 1204.0023
+0.10 1205.1010
+45.75 1205.1026
+0.10 1205.1053
+0.10 1205.9010
+45.75 1205.9026
+0.10 1205.9053
+0.10 1206.0010
+49.55 1206.0026
+0.10 1206.0053
+0.10 1207.1010
+53.20 1207.1026
+0.10 1207.2923
+0.10 1207.3010
+57.15 1207.3026
+0.10 1207.4023
+0.10 1207.5010
+21.50 1207.5026
+0.10 1207.6023
+0.10 1207.7010
+64.65 1207.7026
+0.10 1207.9114
+0.10 1207.9921
+42.90 1207.9925
+0.10 1207.9984
+0.10 1208.1010
 
 Droit de Numéro
 douane par tarifaire
@@ -8641,8 +8584,8 @@ douane par tarifaire
 (CHF)
 [1]
 
-5.00 *
-8.00 *
+10.00 *
+10.00 *
 3.00
 38.00
 38.00
@@ -8655,7 +8598,7 @@ douane par tarifaire
 10.35
 10.35
 10.35
-4.00
+7.00 *
 3.00
 5.00
 0.00
@@ -8755,19 +8698,19 @@ douane par
 (CHF)
 [1]
 
-0.15 *
-9.00 *
-10.00 *
-10.00 *
+0.30 *
 14.00 *
+15.00 *
+15.00 *
+17.00 *
 1.00
-10.00 *
-12.00 *
-10.00 *
-16.00 *
+15.00 *
+17.00 *
+15.00 *
+21.00 *
 11.00
 2.00
-15.00 *
+20.00 *
 0.00
 1.00
 0.00
@@ -8888,8 +8831,8 @@ douane par tarifaire
 0.00
 4.00
 0.00
-3.85 *
-3.85 *
+5.80 *
+5.80 *
 0.00
 
 1209.2911
@@ -9012,7 +8955,7 @@ douane par tarifaire
 0.80
 4.00
 11.00
-5.00
+2.00 *
 0.00
 0.00
 0.00
@@ -9040,7 +8983,7 @@ douane par tarifaire
 0.00
 2.00
 10.00
-162.00 *
+162.25 *
 13.00
 0.00
 
@@ -9115,7 +9058,7 @@ douane par
 0.00
 4.00
 0.00
-3.85 *
+5.80 *
 19.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9135,18 +9078,21 @@ Contingents tarifaires et contingents tarifaires partiels
 Numéro du contingent tarifaire
 [1]
 
-Désignation de la marchandise
-[1]
-
 01
 
-Equidés
+Désignation de la marchandise
+[1]
 
 Contingent tarifaire
 (unités)
 [1]
 
+Equidés
+Augmentation temporaire du contingent tarifaire
+pour 201220
+
 3822
+400
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
@@ -9183,13 +9129,12 @@ Le contingent tarifaire no 04 est subdivisé comme suit:
 Animaux de l’espèce ovine
 Animaux de l’espèce caprine
 
-500
-100
-
 12
 
 Semences de taureaux (doses ou unités d’utilisation)
 
+500
+100
 800 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9204,24 +9149,25 @@ contingent tarifaire
 [1]
 
 05
-05.1
+
 19
+20
 
 62
+
+Animaux de boucherie, viande des espèces
+bovine, chevaline, ovine et caprine, nourris principalement à
+base de fourrages grossiers:
 
 Contingent tarifaire
 (en tonnes)
 [1]
 
-Animaux de boucherie, viande des espèces
-bovine, chevaline, ovine et caprine, nourris principalement à
-base de fourrages grossiers:
-Viande séchée à l’air
-Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012, en vigueur depuis le
-8 mai 2012 (RO 2012 2337).
-
 22 500
-187
+
+Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012 (RO 2012 2337) et le ch. I
+de l’O du 23 mai 2012, en vigueur depuis le 1er juillet 2012 (RO 2012 3437).
+applicable à partir du 1er juillet 2012
 
 Ordonnance sur les importations agricoles
 
@@ -9230,6 +9176,8 @@ Désignation de la marchandise
 contingent tarifaire
 [1]
 [1]
+
+05.1
 
 05.2
 05.3
@@ -9253,8 +9201,7 @@ contingent tarifaire
 06.2
 06.3
 
-06.4
-
+Viande séchée à l’air
 Compris dans le contingent préférentiel 102 de 200 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
 (RS 632.421.0)
@@ -9296,14 +9243,14 @@ Produits de charcuterie, y compris coppa, jambon en vessie
 et jambon saumoné
 Compris dans le contingent préférentiel 301 de 3715 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
-Autre viande d’animaux, nourris principalement
-à base d’aliments concentrés:
 
 916.01
 
 Contingent tarifaire
 (en tonnes)
 [1]
+
+187
 
 770
 295
@@ -9329,8 +9276,6 @@ Contingent tarifaire
 71
 3148
 
-50 698
-
 63
 
 916.01
@@ -9343,6 +9288,10 @@ contingent tarifaire
 [1]
 [1]
 
+06.4
+
+Autre viande d’animaux, nourris principalement
+à base d’aliments concentrés:
 de volaille, y compris volaille en conserves
 et abats de volaille
 de porc, y compris pâté, granulés pour la fabrication
@@ -9352,6 +9301,7 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
+50 698
 42 200
 [2]
 8498
@@ -9387,6 +9337,10 @@ Contingent tarifaire
 
 Lait provenant des zones franches
 
+62 128
+[3]
+(tonnes)
+
 07.2
 07.3
 07.4
@@ -9402,10 +9356,6 @@ Beurre et autres matières grasses du lait
 
 Autres produits laitiers
 Caséine
-
-62 128
-[3]
-(tonnes)
 
 300
 200
@@ -9505,14 +9455,12 @@ Pommes de terre, y compris pommes de terre de
 semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
-pour 201220
+pour 201221
 Produits à base de pommes de terre
 
 14.1
 14.1.1
 14.2
-
-20
 
 [1]
 
@@ -9525,28 +9473,19 @@ Contingent tarifaire
 3 000
 4 000
 
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
+L’importation à partir de zones franches conformément au règlement du
+22 décembre 1933 concernant les importations en Suisse des produits des zones
+franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
+21
+
 Avec effet depuis le 8 mai 2012.
 
 65
 
 916.01
 
-Numéro du contingent tarifaire
-[1]
-
 Agriculture
-
-Désignation de la marchandise
-[1]
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du
-22 décembre 1933 concernant les importations en Suisse des produits des zones
-franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 
 8. Marché des légumes frais
 Numéro du contingent tarifaire
@@ -9618,34 +9557,36 @@ L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
-
-66
-
-Ordonnance sur les importations agricoles
-
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
-
-916.01
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
 [3] Sans les produits destinés à une transformation industrielle
 
 11. Marché des fruits à cidre et des produits de fruits
 Numéro du contingent tarifaire
 [1]
 
-Désignation de la marchandise
+[1]
 
 20
 
 Fruits pour la cidrerie et la distillation
 
+66
+
+Désignation de la marchandise
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
 172
+
+Ordonnance sur les importations agricoles
+
+916.01
+
+Numéro du contingent tarifaire
+[1]
+
+Désignation de la marchandise
 
 21
 
@@ -9707,12 +9648,6 @@ L’importation à partir de zones franches conformément au règlement du
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
 
-67
-
-916.01
-
-Agriculture
-
 13. Marché du vin, du jus de raisin et du moût de raisin
 Numéro du contingent tarifaire
 
@@ -9740,11 +9675,11 @@ L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
 
-68
+67
 
 916.01
 
-Ordonnance sur les importations agricoles
+Agriculture
 
 Annexe 4
 (art. 31)
@@ -9764,11 +9699,11 @@ du 2 avril au 31 décembre
 du 2 juillet au 31 décembre
 du 1er octobre au 31 décembre
 
-69
+68
 
 916.01
 
-Agriculture
+Ordonnance sur les importations agricoles
 
 Annexe 5
 (art. 47)
@@ -9807,8 +9742,6 @@ Jus de pomme, de poire et de raisins, non fermenté,
 sans alcool, cidre et poiré
 Vin naturel rouge et blanc, importé par des
 personnes âgées d’au moins 17 ans
-
-70
 
 Quantité maximale
 non imputée au
@@ -9866,9 +9799,11 @@ illimitée
 
 en tout
 
+69
+
 916.01
 
-Ordonnance sur les importations agricoles
+Agriculture
 
 Annexe 6
 (art. 50)
@@ -9887,6 +9822,8 @@ f.
 g.
 
 h.
+
+70
 
 Fruits et légumes, y compris légumes congelés et oignons à planter
 Fruits pour la cidrerie et la distillation, y compris les produits de fruits
@@ -9915,20 +9852,23 @@ dédouané (CHF)
 5.–
 3.–
 
-71
+Ordonnance sur les importations agricoles
 
 916.01
-
-Agriculture
-
 Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
-...21
+...22
 
-21
+22
+
+Les mod. peuvent être consultées au RO 2011 5325.
+
+71
+
+916.01
 
 72
 
-Les mod. peuvent être consultées au RO 2011 5325.
+Agriculture
