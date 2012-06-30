@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.155"
 title: "Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung von Elementarschäden"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.155/versions/737/show_as_json"
+version: "2012-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.155/versions/1451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1311"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beitragsleistung aus dem Fonds zur Verhütung von Elemen
 
 (Elementarfondsverordnung, EFV)
 
-Vom 02.05.2007 (Stand 01.01.2008)
+Vom 02.05.2007 (Stand 01.07.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -65,8 +65,8 @@ gestützt auf §§ 37 Abs. 3 und 41 des Gesetzes über die Gebäudeversicherung 
 
 <sup>1</sup> Unterstützt werden Objektschutzmassnahmen,
 
-- a) für die aufgrund der Lage des zu schützenden Objektes ein erhöhter Bedarf besteht, insbesondere wenn aufgrund der Gefahrenkarte für das Objekt die Gefahrenstufe rot oder blau gilt,
-- b) die von der Gebäudeversicherung als technisch geeignet anerkannt sind, das Objekt weitgehend vor drohenden Elementarschäden zu schützen, insbesondere Massnahmen, die sich an der Wegleitung «Objektschutz gegen gravitative Naturgefahren» der Vereinigung Kantonaler Feuerversicherungen orientieren,
+- a) \* für die aufgrund der Lage der zu schützenden Objekte ein erhöhter Bedarf besteht,
+- b) \* die von der Gebäudeversicherung als technisch geeignet anerkannt sind, Objekte weitgehend vor drohenden Elementarschäden zu schützen, insbesondere Massnahmen, die sich an den Wegleitungen[^2] «Objektschutz gegen gravitative Naturgefahren» (Fassung 2005) oder «Objektschutz gegen meteorologische Naturgefahren» (Fassung 2007) der Vereinigung Kantonaler Feuerversicherungen orientieren,
 - c) die wirtschaftlich sind.
 
 ###### § 8 Ausschluss
@@ -74,26 +74,28 @@ gestützt auf §§ 37 Abs. 3 und 41 des Gesetzes über die Gebäudeversicherung 
 <sup>1</sup> Keine Beiträge werden ausgerichtet an Kosten für
 
 - a) Schutzmassnahmen des übergeordneten Elementarschadenschutzes, wie Rückhaltebecken und Bachverbauungen,
-- b) Objektschutz, wenn Massnahmen des übergeordneten Elementarschadenschutzes zweckmässiger wären,
+- b) \* Objektschutz beziehungsweise eine koordinierte Objektschutzmassnahme, wenn Massnahmen des übergeordneten Elementarschadenschutzes zweckmässiger sind beziehungsweise innert nützlicher Frist realisiert werden,
 - c) Unterhalt und Reparatur von Schutzmassnahmen.
 
 ###### § 9 Bemessung der Beiträge
 
 <sup>1</sup> Der Beitrag wird bemessen nach
 
-- a) der Gefährdung des Gebäudes,
-- b) dem Verhältnis der Kosten für die Schutzmassnahme zum Versicherungswert des Gebäudes,
+- a) \* dem Verhältnis der Kosten für die Schutzmassnahme zum Schadenrisiko,
+- b) \* …
 - c) der Höhe von Beiträgen Dritter.
 
 <sup>2</sup> Er darf 40 % der Kosten für die Schutzmassnahme nicht übersteigen.
+
+<sup>3</sup> In begründeten Fällen kann die Gebäudeversicherung einen höheren Beitrag ausrichten. \*
 
 ###### § 10 Gesuchsunterlagen
 
 <sup>1</sup> Das Beitragsgesuch muss enthalten:
 
-- a) Name der Gebäudeeigentümerin beziehungsweise des Gebäudeeigentümers und Bezeichnung des Gebäudes,
+- a) \* Name der Gebäudeeigentümerin beziehungsweise des Gebäudeeigentümers und Bezeichnung des Gebäudes beim Objektschutz beziehungsweise der betroffenen Gebäude bei einer koordinierten Objektschutzmassnahme,
 - b) Beschrieb der Schutzmassnahme mit Planunterlagen,
-- c) Kostenvoranschlag.
+- c) \* Kostenvoranschlag. Im Falle einer koordinierten Objektschutzmassnahme können zusätzlich Kostenvoranschläge der die einzelnen Gebäude betreffenden Objektschutzmassnahmen eingefordert werden.
 
 # 4. Schlussbestimmungen
 
@@ -120,11 +122,28 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 02.05.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 189 |
+| 09.05.2012 | 01.07.2012 | § 7 Abs. 1, lit. a) | geändert | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 7 Abs. 1, lit. b) | geändert | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 8 Abs. 1, lit. b) | geändert | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 9 Abs. 1, lit. a) | geändert | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 9 Abs. 1, lit. b) | aufgehoben | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 9 Abs. 3 | eingefügt | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 10 Abs. 1, lit. a) | geändert | 2012/3-19 |
+| 09.05.2012 | 01.07.2012 | § 10 Abs. 1, lit. c) | geändert | 2012/3-19 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2007 | 01.01.2008 | Erstfassung | 2007 S. 189 |
+| § 7 Abs. 1, lit. a) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 7 Abs. 1, lit. b) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 8 Abs. 1, lit. b) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 9 Abs. 1, lit. a) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 9 Abs. 1, lit. b) | 09.05.2012 | 01.07.2012 | aufgehoben | 2012/3-19 |
+| § 9 Abs. 3 | 09.05.2012 | 01.07.2012 | eingefügt | 2012/3-19 |
+| § 10 Abs. 1, lit. a) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 10 Abs. 1, lit. c) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
 
 [^1]: SAR 673.100
+[^2]: Die Wegleitungen können bezogen werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, Postfach, 3001 Bern oder auf der Homepage der Aargauischen Gebäudeversicherung http://www.agv-ag.ch/elementarschaden/dienstleistungen/wegleitungen-vkf/
