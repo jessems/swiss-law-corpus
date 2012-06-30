@@ -3,94 +3,68 @@ jurisdiction: "TI"
 number: "953.100"
 title: "Legge sull'esercizio delle professioni di fiduciario"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103353/it"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/103356/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19932"
 format: "pdf"
 ---
 
 11.1.4.1
 Legge
-sull'esercizio delle professioni di fiduciario
-(del 18 giugno 1984)
+sull'esercizio delle professioni di fiduciario (LFid)
+(del 1° dicembre 2009)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 8 marzo 1983 n. 2697 del Consiglio di Stato,
+–
+–
+–
+
+visto il messaggio 6 marzo 2007 n. 5896 del Consiglio di Stato;
+visto il messaggio aggiuntivo 3 giugno 2008 n. 5896A del Consiglio di Stato;
+visto il rapporto 18 novembre 2009 n. 5896/5896A R della Commissione della legislazione,
 d e c r e t a :
+Capitolo I
+Principio
+
 Autorizzazione
-a) principio
-1Le attività di ﬁduciario commercialista, di ﬁduciario immobiliare e di ﬁduciario
+1Le attività di ﬁduciario commercialista, ﬁduciario immobiliare e ﬁduciario
 Art. 1
-ﬁnanziario, svolte per conto di terzi a titolo professionale nel Cantone Ticino, sono soggette ad
+ﬁnanziario svolte per conto di terzi a titolo professionale nel Cantone Ticino sono soggette ad
 autorizzazione.
 2L'autorizzazione può essere rilasciata solo a persone fisiche e ha carattere personale.
-b) persone giuridiche, società
-di persone e succursali
-1Per le persone giuridiche e le società di persone occorre l'autorizzazione per le
+Albo
+1L'autorità di vigilanza dispone che le persone autorizzate ad esercitare la
 Art. 2
-persone ﬁsiche che nel loro ambito esplicano un'attività ai sensi della presente legge. A esse
-deve essere conferito il diritto di firma[1].
-2Il Consiglio di Stato stabilisce i requisiti per le succursali di persone giuridiche, società di
-persone o ditte individuali la cui sede principale si trova fuori Cantone.
-c) uso del termine fiduciario o simili
-1Il termine ﬁduciario o un termine similare o altri riferimenti ad un'attività ai sensi
-Art. 3
-dell'art. 1 cpv. 1 nella propria attività commerciale o nelle oﬀerte rivolte al pubblico può solo
-essere usato se le seguenti persone sono titolari di un'autorizzazione, esplicano
-effettivamente la loro attività professionale principale in tale azienda e hanno diritto di firma:
-a) in una ditta individuale il titolare;
-b) in una società in nome collettivo tutti i soci;
-c) in una società in accomandita i soci illimitatamente responsabili;
-d)[2] in una società anonima almeno un membro del Consiglio di amministrazione o, se la
-conduzione delle attività ﬁduciarie è interamente aﬃdata alla direzione, almeno un
-membro della stessa al quale dev'essere conferita la ﬁrma o individuale o collettiva con
-altro membro della direzione;
-e) in una società a responsabilità limitata i gerenti;
-f)[3] in una succursale o in un'agenzia, rappresentanze o simili il direttore rispettivamente il
-gerente o il rappresentante;
-g)[4] tutte le persone che esplicano un'attività ai sensi della presente legge, anche se non
-sono titolari dell'azienda o non fanno parte degli organi sociali.
-2In caso di diritto di ﬁrma collettiva a due almeno uno dei ﬁrmatari deve essere titolare di
-autorizzazione.
-3...[5]
-d) eccezioni
-1Non sono soggetti ad autorizzazioni:
-Art. 4
-a)[6]
-gli avvocati che possono esercitare la rappresentanza in giudizio nell'ambito del
-monopolio ai sensi della legge sull'avvocatura, limitatamente all'attività di ﬁduciario
-commercialista, ad esclusione della tenuta dei libri contabili;
-b)[7] collaboratori e persone con compiti gestionali di banche, casse di risparmio e società
-ﬁnanziarie se questi istituti sono interamente soggetti alla legge federale sulle banche e le
-casse di risparmio, per l'attività svolta nell'ambito degli stessi istituti;
-c)[8] collaboratori e persone con compiti gestionali di imprese soggette come gerenti di fondi
-d'investimento alla legge federale sui fondi d'investimento per l'attività svolta nell'ambito
-della legge stessa;
-d)[9] collaboratori e persone con compiti gestionali di imprese riconosciute come uﬃcio di
-revisione per le banche, i fondi d'investimento, le riduzioni di capitali o le casse di
-compensazione AVS, per l'attività svolta nell'ambito delle leggi rispettive.
-2Le persone non soggette ad autorizzazione sono considerate come autorizzate ai ﬁni
+professione vengano iscritte in un albo di cui è data pubblicazione annuale sul Foglio uﬃciale;
+essa può stabilire ulteriori forme di pubblicazione, riservata la legge sulla protezione dei dati
+personali.
+2I l ﬁduciario che, per un periodo di tempo determinato, intende rinunciare all'esercizio della
+professione, può chiedere all'autorità di vigilanza la sospensione volontaria dall'albo.
+3L a sospensione non ha alcun eﬀetto riguardo a procedimenti disciplinari pendenti o alla
+facoltà di applicare le relative sanzioni.
+4La decisione viene pubblicata sul Foglio ufficiale.
 
-dell'applicazione dell'art. 3 della presente legge.
-3Le persone non soggette ad autorizzazione ai sensi del cpv. 1 lett. a) sono sottoposte ai
-doveri della presente legge.
+Capitolo II
+Categorie di fiduciari
 Fiduciario commercialista
-Art. 5[10]
-È considerato ﬁduciario commercialista chi svolge un attività ﬁduciaria non
-occasionale nel campo dell'amministrazione e della contabilità, in particolare una o più delle
-seguenti attività:
-a) tenuta dei libri contabili:
-b) revisione dei libri contabili;
-c) consulenza e rappresentanza fiscale;
-d) consulenza e rappresentanza dei creditori, dei debitori e dei terzi nell'ambito della Legge
+Art. 3
+È considerato fiduciario commercialista chi svolge una o più tra le seguenti attività:
+a) tenuta dei libri contabili;
+b) consulenza e rappresentanza fiscale;
+c)
+consulenza e rappresentanza dei creditori, dei debitori e dei terzi nell'ambito della legge
 sulle esecuzioni e fallimenti, incasso dei crediti e risanamento di situazioni debitorie;
-e) consulenza aziendale;
+d) amministrazione di immobili e società immobiliari;
+e) costituzione, amministrazione e gestione di società a titolo fiduciario;
 f)
-amministrazione di patrimoni compresa l'amministrazione di immobili.
+intestazione e detenzione di partecipazioni o di altri averi a titolo fiduciario;
+g) consulenza aziendale;
+h) gestione e amministrazione di navi e di società marittime;
+i)
+amministrazione di patrimoni, esclusa la gestione.
 Fiduciario immobiliare
-Art. 6[11]
-È considerato ﬁduciario immobiliare chi svolge un'attività ﬁduciaria non
-occasionale nel campo immobiliare, in particolare una o più tra le seguenti attività:
+Art. 4
+È considerato fiduciario immobiliare chi svolge una o più tra le seguenti attività:
 a)
 mediazione nella compravendita e permuta di fondi giusta l'art. 655 cpv. 2 del Codice
 civile svizzero;
@@ -99,265 +73,366 @@ intermediazione nei negozi giuridici aventi per oggetto diritti immobiliari e di
 concernenti società immobiliari;
 c) locazione di stabili e appartamenti;
 d) amministrazione di immobili e di società immobiliari;
-e) la consulenza e conduzione di promozioni immobiliari.
+e) consulenza e conduzione di promozioni immobiliari.
 Fiduciario finanziario
-Art. 7[12]
-È considerato ﬁduciario ﬁnanziario chi svolge un'attività ﬁduciaria non
-occasionale nel campo finanziario, in particolare una o più tra le seguenti attività:
+1È considerato fiduciario finanziario chi svolge una o più tra le seguenti attività:
+Art. 5
 a) consulenza negli investimenti;
-b) gestione e amministrazione di patrimoni;
-c) intermediazione, commercio e amministrazione di titoli e quote di proprietà;
-d)
-intermediazione di investimenti in materie prime e metalli e pietre preziose, divise e
-valori segnatamente attraverso le borse operanti nei rispettivi rami;
+
+b) gestione e amministrazione di patrimoni e di portafogli;
+c) intermediazione, amministrazione e commercio di titoli, valori e quote di proprietà;
+d) intermediazione di investimenti a termine segnatamente attraverso le borse merci;
 e) operazioni di cambio eseguite a titolo principale;
 f)
-intermediazione e raccolta di fondi per investimenti in generale.
+intermediazione e raccolta di fondi per investimenti.
+2L'autorità di vigilanza può rilasciare autorizzazioni limitate, segnatamente per le attività di
+brokerage e di cambio; essa disciplina i dettagli nel regolamento.
+Capitolo III
+Autorizzazione
+Autorizzazione
+1Le persone giuridiche, le società di persone e le ditte individuali possono
+Art. 6
+esercitare le attività disciplinate dalla presente legge se al loro interno opera almeno un
+ﬁduciario autorizzato; egli deve svolgere l'attività professionale nell'azienda ed avere diritto di
+firma iscritto nel Registro di commercio.
+2Devono essere ricoperti da un fiduciario i seguenti ruoli:
+a) ditta individuale: il titolare;
+b) società in nome collettivo: tutti i soci;
+c) società in accomandita: i soci illimitatamente responsabili;
+d)
+società anonima: almeno un membro del Consiglio di amministrazione che abbia
+responsabilità di gestione o un membro della direzione;
+e) società a garanzia limitata: almeno un gerente;
+f)
+succursale, agenzia, rappresentanza o simile: il direttore rispettivamente il gerente o il
+rappresentante.
+3Il titolare di un'autorizzazione può essere responsabile di una sola persona giuridica, società
+di persone o ditta individuale attiva nel campo ﬁduciario salvo eccezioni pronunciate
+dall'autorità di vigilanza.
+4In caso di diritto di ﬁrma collettiva a due, almeno uno dei ﬁrmatari deve essere titolare
+dell'autorizzazione.
+Eccezioni
+Art. 7
+Non soggiacciono alla presente legge:
+a)
+collaboratori e persone con compiti gestionali di banche, casse di risparmio e società
+ﬁnanziarie, se questi istituti sono interamente soggetti alla legge federale sulle banche e
+le casse di risparmio, per l'attività svolta nell'ambito degli stessi istituti;
+b)
+collaboratori e persone con compiti gestionali di imprese soggette, quali gerenti di fondi
+d'investimento, alla legge federale sugli investimenti collettivi di capitale, per l'attività
+svolta nell'ambito della legge stessa;
+c) commercianti di valori mobiliari ai sensi della legge federale sulle borse ed il commercio di
+valori mobiliari, per l'attività svolta nell'ambito della legge stessa;
+d)
+avvocati che possono esercitare la rappresentanza in giudizio nell'ambito del monopolio
+ai sensi della legge sull'avvocatura, limitatamente alle attività elencate all'art. 3 lettere b),
+c), d), e), g), i).[1]
 Requisiti
-1L'autorizzazione è rilasciata dal Consiglio di Stato all'istante che adempie i
+1L'autorità di vigilanza rilascia l'autorizzazione all'istante che adempie i seguenti
 Art. 8
-seguenti requisiti:
-a) è domiciliato nel Ticino;
-b) ha l'esercizio dei diritti civili;
-c) gode di ottima reputazione e garantisce un'attività irreprensibile;
-d) non si trova in stato d'insolvenza comprovato da attestati di carenza beni;
-e) è in possesso di un titolo di studio riconosciuto e ha compiuto un periodo di pratica di due
-anni in Svizzera nel rispettivo ramo;
-f)
-ha una copertura (assicurazione, cauzione o altra) per la responsabilità civile, le cui
-prestazioni e modalità sono fissate dal Consiglio di Stato.
-2Non è considerato godere di ottima reputazione, rispettivamente garantire un'attività
-irreprensibile in particolare colui:
-a)
-a cui l'autorizzazione di esercitare la professione sia stata revocata dall'autorità
-competente di un altro Cantone o da un Tribunale;
-b) che sia stato condannato in Svizzera, negli ultimi cinque anni, per reati intenzionali o per
-atti contrari alla dignità professionale a pene detentive o a pene pecuniarie da autorità
-giudiziarie; per condanne subite all'estero, si considerano solo quelle possibili anche
-secondo il diritto svizzero;[13]
+requisiti:
+a) ha l'esercizio dei diritti civili;
+b) gode di ottima reputazione e garantisce un'attività irreprensibile;
 c)
-che è già stato coinvolto con colpa grave negli ultimi cinque anni in un dissesto
-finanziario.
-Ricorso
-Art. 8a[14]
-Contro le decisioni di riﬁuto o di revoca dell'autorizzazione dato ricorso al
-Tribunale cantonale amministrativo.
-Carenza di domicilio
+non si trova in stato d'insolvenza comprovato da attestati di carenza beni o in stato di
+fallimento;
+d) è in possesso di un titolo di studio riconosciuto ed ha compiuto un periodo di due anni di
+pratica in Svizzera nel ramo per il quale si domanda l'autorizzazione;
+e)
+dispone di una copertura per la responsabilità civile le cui prestazioni e modalità sono
+fissate dal Consiglio di Stato.
+2Non gode di ottima reputazione, rispettivamente non garantisce un'attività irreprensibile, in
+particolare chi è stato condannato in Svizzera per reati intenzionali contrari alla dignità
+professionale:
+a) negli ultimi dieci anni, ad una pena pecuniaria superiore a 180 aliquote giornaliere oppure
+ad una pena detentiva superiore a sei mesi;
+b)
+negli ultimi cinque anni, al massimo ad una pena pecuniaria ﬁno a 180 aliquote
+giornaliere oppure ad una pena detentiva fino a sei mesi.
+3Il capoverso precedente si applica per analogia nel caso di condanne subite all'estero per
+reati contemplati dal diritto svizzero.
+4
 
+4L'autorità di
+
+vigilanza ha la facoltà di sospendere l'esame dell'istanza di rilascio
+dell'autorizzazione, se nei confronti del richiedente è pendente un procedimento penale per
+reati intenzionali contrari alla dignità professionale.
+Richiedenti provenienti da un altro Cantone
 Art. 9
-Il Consiglio di Stato stabilisce a quali condizioni un ﬁduciario che non abita nel
-Ticino, ma che adempie gli altri requisiti posti dalla legge, può esercitare nel Cantone.
-Titoli di studio riconosciuti
+Per richiedenti provenienti da un altro Cantone rimane riservata la Legge federale
+sul mercato interno (LMI).
+Accertamento
 Art. 10
-Sono titoli di studio riconosciuti per l'ottenimento dell'autorizzazione ad esercitare
-l'attività di fiduciario commercialista:
-a) Fiduciario commercialista
-a)
-la licenza in scienze economiche o commerciali o in diritto rilasciata da un'università
-svizzera;
-b)
-il diploma rilasciato da una scuola superiore svizzera di economia e d'amministrazione
-(SSQUEA);
-c) il diploma federale di perito contabile o di perito fiscale;
-d) il titolo federale di contabile/controller diplomato;
-e) l'attestato professionale federale di contabile o di fiduciario;
-f)
-l'attestato di superamento dell'esame preliminare per l'ottenimento del diploma federale
-di perito contabile o di perito fiscale.
-b) Fiduciario immobiliare
+L'autorità di vigilanza può accertare, nei casi dubbi, se una determinata attività
+professionale soggiace alla presente legge.
+Titoli di studio
+1Sono titoli di studio riconosciuti per l'autorizzazione di fiduciario commercialista:
 Art. 11
-Sono titoli di studio riconosciuti per l'ottenimento dell'autorizzazione ad esercitare
-l'attività di fiduciario immobiliare:
-a)
-la licenza in scienze economiche o commerciali o in diritto rilasciata da un'università
-svizzera;
+a) la licenza, il bachelor o il master in scienze economiche o commerciali o in diritto rilasciati
+da un'università svizzera;
 b)
-il diploma rilasciato da una scuola superiore svizzera di economia e d'amministrazione
-(SSQUEA);
+i l diploma di economista aziendale rilasciato da una scuola universitaria professionale
+(SUP);
+c) i diplomi federali di esperto contabile, di esperto ﬁscale, di esperto ﬁduciario e di esperto
+in contabilità e controlling;
+d) l'attestato professionale in finanza e contabilità o di fiduciario.
+2Sono titoli di studio riconosciuti per l'autorizzazione di fiduciario immobiliare:
+a) la licenza, il bachelor o il master in scienze economiche o commerciali o in diritto rilasciati
+da un'università svizzera;
+b)
+i l diploma di economista aziendale rilasciato da una scuola universitaria professionale
+(SUP);
 c) il diploma federale di fiduciario immobiliare;
-d) il diploma federale di perito contabile o di perito fiscale;
-e) il titolo federale di contabile/controller diplomato;
+d) l'attestato professionale federale di amministratore di immobili;
+e) i diplomi federali di esperto contabile, di esperto ﬁscale, di esperto ﬁduciario e di esperto
+in contabilità e controlling;
 f)
-l'attestato professionale federale di contabile o di fiduciario;
-g) l'attestato di superamento dell'esame preliminare per l'ottenimento del diploma federale
-di perito contabile o di perito fiscale;
-h) I'iscrizione all'albo OTIA o al registro svizzero degli ingegneri e degli architetti (REG) nelle
-parti architettura, ingegneria civile o geometra.
-c) Fiduciario finanziario
-Art. 12
-Sono titoli riconosciuti per l'ottenimento dell'autorizzazione ad esercitare l'attività
-di fiduciario finanziario:
-a) la licenza in scienze economiche o commerciali rilasciata da un'università svizzera;
+l'attestato professionale in finanza e contabilità o di fiduciario;
+g) l'iscrizione all'albo OTIA o al registro svizzero degli ingegneri e degli architetti (REG) nella
+parte architettura.
+3Sono titoli di studio riconosciuti per l'autorizzazione di fiduciario finanziario:
+a)
+l a licenza, il bachelor o il master in scienze economiche o commerciali rilasciati da
+un'università svizzera;
 b)
-il diploma rilasciato da una scuola superiore svizzera di economia e d'amministrazione
-(SSQUEA);
-c)
-l'autorizzazione di esercitare come ﬁduciario commercialista a condizione di aver svolto
-con profitto per almeno due anni attività nel ramo finanziario.
-Titoli di studio esteri
-1Il Consiglio di Stato decide sul riconoscimento dei titoli di studio esteri.
-Art. 13
-2I certiﬁcati ed i titoli di studio esteri devono adempiere almeno gli stessi requisiti di quelli
-svizzeri. Il richiedente deve inoltre provare di avere buone conoscenze della legislazione
-commerciale, ﬁscale e amministrativa svizzera. Il Consiglio di Stato può prescrivere un esame
-in queste materie, stabilendone per regolamento l'organizzazione e la procedura.
-3In via eccezionale, se il titolo estero non corrisponde a nessun titolo svizzero, il Consiglio di
-Stato potrà comunque concedere l'autorizzazione se il titolo estero garantisce un'adeguata
-formazione professionale[15].
-Doveri
-a) generali
-1Il ﬁduciario deve esercitare la professione in modo coscienzioso e dimostrarsi
-Art. 14
-degno della considerazione che la professione e la sua funzione esigono.
-2Egli è tenuto a osservare il segreto su tutti i fatti venuti a sua conoscenza nell'esercizio della
-professione, riservato I'obbligo di deporre previsto dalla legge.
-b) particolari
-1Il ﬁduciario custodisce i valori aﬃdatigli in modo da poterli restituire in ogni
-Art. 15
-momento. Gli atti affidatigli sono restituiti all'avente diritto alla prima richiesta.
-2Gli averi e valori appartenenti a clienti devono essere custoditi e gestiti in conti o depositi
-separati da quelli di pertinenza del fiduciario.
-3Il ﬁduciario tiene le registrazioni necessarie per stabilire in ogni momento lo stato della
+i l diploma di economista aziendale rilasciato da una scuola universitaria professionale
+(SUP);
+c) il diploma federale di analista finanziario ed amministratore di patrimoni;
+d) il diploma federale d'esperto di finanza e investimenti per consulenti finanziari;
+e)
+i l certiﬁed international investements analyst (certiﬁcato di analista in investimenti
+internazionali CIIA);
+f)
+il diploma federale in economia bancaria e financial planning (pianificazione finanziaria).
+4L'autorità di vigilanza può riconoscere titoli di studio svizzeri introdotti dopo l'entrata in
+vigore della legge e che garantiscono un'adeguata formazione professionale.
+5L'autorità di vigilanza decide il riconoscimento di titoli di studio conseguiti all'estero che
+adempiono gli stessi requisiti di quelli svizzeri.
+6L'autorità di vigilanza può richiedere il superamento di una prova attitudinale se ritiene
+insuﬃciente in materia di diritto svizzero il percorso formativo del richiedente. Essa ne ﬁssa le
+relative modalità in un regolamento.
+7La prova attitudinale è sostenuta dinanzi a una commissione indipendente d'esame designata
+dall'autorità di vigilanza. La commissione esprime un preavviso all'attenzione dell'autorità di
+vigilanza, che emana la propria decisione.
+Tasse
+1L'autorità di vigilanza stabilisce la tassa per il rilascio dell'autorizzazione e la tassa
+Art. 12
+annuale di esercizio; essa può prelevare una tassa anche per le altre decisioni di sua
+competenza.
+2Le tasse possono raggiungere singolarmente l'importo massimo di fr. 1'000.--.
+3Per la tassa di rilascio dell'autorizzazione all'esercizio dell'attività di ﬁduciario e per quella
+relativa all'iscrizione all'albo cantonale dei ﬁduciari rimane riservata, per richiedenti
+provenienti da un altro Cantone, la Legge federale sul mercato interno (LMI).
+Capitolo IV
+Doveri del fiduciario, vigilanza e misure
 
-pratica e la distinta delle sue prestazioni.
-Consiglio di vigilanza
-1Un Consiglio di vigilanza vigila sull'attività del ﬁduciario e punisce le infrazioni dei
-Art. 16
-doveri con misure disciplinari.
-2Il Consiglio di vigilanza si compone di 5 membri e di 3 supplenti, designati dal Consiglio di
-Stato, per un periodo di 4 anni.
-3Il Presidente del Consiglio di vigilanza è un magistrato dell'ordine giudiziario.
-Misure disciplinari
-1Sono misure disciplinari:
-Art. 17
-a) l'ammonimento;
-b) la multa sino a fr. 10'000.--;
+Doveri generali
+Art. 13
+Il fiduciario è tenuto ai seguenti doveri:
+a)
+deve operare in modo coscienzioso e dimostrarsi degno della considerazione che la sua
+professione e la sua funzione esigono;
+b)
+deve osservare le direttive emanate dall'autorità di vigilanza nonché gli usi commerciali
+vigenti nel Cantone Ticino;
 c)
-la sospensione dall'esercizio della professione per la durata minima di due mesi e
-massima di un anno. La multa e la sospensione possono essere cumulate.
-2La sospensione deve essere pubblicata sul Foglio ufficiale.
-3Se vi è il sospetto di un illecito penale gli atti sono trasmessi a cura del Consiglio di vigilanza
-alla Procura pubblica.
-a) procedura
-1Il procedimento disciplinare è avviato d'uﬃcio o su segnalazione. Esso è retto
+deve gestire gli averi ed i valori appartenenti ai clienti in conti o depositi separati tra di
+loro e dai suoi personali;
+d)
+deve tenere le registrazioni per stabilire in ogni momento lo stato della pratica e la
+distinta delle sue prestazioni e deve poter restituire i valori aﬃdatigli entro i termini
+pattuiti.
+Doveri particolari nella gestione patrimoniale
+Art. 14
+Chi gestisce patrimoni è tenuto ai seguenti doveri:
+a) dovere di informazione: in particolare deve informare il cliente sui rischi inerenti al genere
+di investimento proposto.
+Per gli investimenti collettivi ne deve ottenere il consenso scritto;[2]
+b)
+dovere di diligenza: in particolare deve garantire la miglior esecuzione possibile degli
+ordini del cliente;
+c)
+dovere di lealtà: in particolare deve evitare che il suo cliente venga leso da conﬂitti di
+interesse;
+d)
+dovere di rendiconto: in particolare deve informare regolarmente il cliente sullo stato
+degli investimenti e dei beni in gestione.
+Doveri di informazione
+1Il ﬁduciario è tenuto a fornire all'autorità di vigilanza, in modo completo e
+Art. 15
+veritiero, ogni informazione e documentazione richiesta o necessaria per la vigilanza.
+2L'autorità di vigilanza, sentito l'interessato, può revocare l'autorizzazione nel caso non siano
+fornite le informazioni e la documentazione richiesta.
+Segreto professionale
+1Il ﬁduciario che rivela un segreto di cui ha avuto conoscenza nella sua funzione è
+Art. 16
+punito dall'autorità di vigilanza con la multa fino a fr. 50'000.--.
+2La rivelazione del segreto è punibile anche dopo la cessazione dell'attività.
+3Restano riservate le disposizioni federali e cantonali sull'obbligo di dare informazioni
+all'autorità oppure di testimoniare in giudizio.
+Revisione
+1Il ﬁduciario è tenuto a disporre di un revisore indipendente abilitato dall'Autorità
+Art. 17
+federale di sorveglianza dei revisori, il quale certiﬁca annualmente il rispetto dei doveri
+stabiliti dalla legge o da direttive dell'autorità di vigilanza.[3]
+2Copia del rapporto di revisione deve essere trasmesso all'autorità di vigilanza entro il 30
+giugno dell'anno successivo alla chiusura dell'esercizio contabile.
+3I l revisore che viene a conoscenza di un'infrazione grave deve informare immediatamente
+l'autorità di vigilanza.
+Autorità di vigilanza
+1Il Consiglio di Stato, avuto riguardo di un'equa rappresentanza delle categorie
 Art. 18
+professionali interessate, nomina per un periodo di 4 anni l'autorità di vigilanza, composta di 5
+membri e 3 supplenti, e ne designa il presidente ed il vicepresidente; il presidente dell'autorità
+di vigilanza è un magistrato, oppure un ex magistrato, dell'ordine giudiziario.
+2All'autorità di vigilanza compete autonomamente la sorveglianza dell'attività dei ﬁduciari;
+essa vigila sull'osservanza della legge e può compiere ispezioni.
+3Nelle sue decisioni l'autorità di vigilanza non è sottoposta alle istruzioni del Consiglio di Stato;
+essa è indipendente da ogni autorità amministrativa.
+4L'autorità di vigilanza presenta ogni anno un rapporto di gestione al Consiglio di Stato.
+5Il Controllo cantonale delle ﬁnanze funge da uﬃcio di revisione e svolge la revisione annuale
+dei conti.
+6I rapporti tra l'autorità di vigilanza ed il Consiglio di Stato sono disciplinati da una
+convenzione di risorse.
+Organizzazione dell'autorità di vigilanza
+1L'autorità di vigilanza è autonoma nella gestione delle proprie risorse ﬁnanziarie,
+Art. 19
+costituite dagli introiti delle tasse e delle multe, con le quali copre le proprie spese ordinarie e
+
+straordinarie.
+2Essa dispone di un segretariato permanente.
+3L'autorità di vigilanza assume per il tramite del Consiglio di Stato il personale del
+segretariato, il cui rapporto di lavoro è disciplinato dalla legislazione applicabile al personale
+dello Stato.
+4L'autorità di vigilanza adotta un regolamento sulla propria organizzazione e gestione; esso
+deve essere approvato dal Consiglio di Stato.
+5L'autorità di vigilanza può far capo a periti esterni.
+Revoca
+1L'autorità di vigilanza revoca il diritto di esercitare la professione se il ﬁduciario
+Art. 20
+non adempie più alle condizioni poste dalla legge per il rilascio dell'autorizzazione.
+2Le norme concernenti il procedimento disciplinare si applicano per analogia.
+3La revoca è pubblicata nel Foglio ufficiale.
+4Venuto
+a cadere il motivo di revoca, l'autorità di vigilanza può rilasciare una nuova
+autorizzazione se sono adempiuti tutti gli altri requisiti.
+Misure disciplinari
+1L'autorità di vigilanza punisce le infrazioni ai doveri con le misure disciplinari
+Art. 21
+seguenti:
+a) l'ammonimento;
+b) la multa sino a fr. 20'000.--;
+c)
+l a sospensione dall'esercizio della professione per la durata minima di due mesi e
+massima di un anno.
+2La multa e la sospensione possono essere cumulate.
+3La sospensione è pubblicata nel Foglio ufficiale.
+4Le
+spese del procedimento disciplinare e quelle derivanti da perizie possono essere
+addossate al fiduciario cui vengono inflitte sanzioni disciplinari.
+5Se vi è il sospetto di un illecito penale gli atti sono trasmessi al Ministero pubblico.
+Procedimento disciplinare
+1Il procedimento disciplinare è avviato d'uﬃcio o su segnalazione. Esso è retto
+Art. 22
 dalla legge di procedura per le cause amministrative.
 2All'interessato dev'essere data la facoltà di esprimersi sulle censure a suo carico e di
 consultare gli atti.
-3Il giudizio del Consiglio di vigilanza è impugnabile con ricorso al Tribunale cantonale
-amministrativo[16].
-4Al denunciante è trasmessa copia del dispositivo. egli non è tuttavia legittimato ad
-impugnare il giudizio del Consiglio di vigilanza.
-b) sospensione provvisionale
-5Se un ﬁduciario è soggetto ad un procedimento penale, oppure pende contro di lui un
-procedimento per la revoca dell'autorizzazione, il Consiglio di vigilanza può sospenderlo a
-titolo cautelare dall'esercizio della professione in attesa della decisione deﬁnitiva, ove
-comprovate circostanze consentono di concludere che il divieto di esercitare la professione
-non potrà essere evitato.
-Il Consiglio di vigilanza può prendere anche altre misure provvisionali per la tutela degli
-interessi dei clienti.
-I magistrati dell'Ordine penale comunicano d'uﬃcio al Consiglio di vigilanza l'apertura di un
-procedimento penale contro un fiduciario.
+3Al denunciante è trasmessa copia del dispositivo, egli non è tuttavia legittimato ad impugnare
+il giudizio dell'autorità di vigilanza.
 Esercizio abusivo
-1È punito con la multa sino a fr. 20'000.--:
-Art. 19
-a) chi senza autorizzazione esercita le professioni sottoposte alla presente legge;
-b)
-chi senza autorizzazione usa nella ragione sociale, nella designazione dello scopo
-dell'azienda o comunque nei contatti verso il pubblico espressioni come "ﬁduciario",
-"ﬁduciaria" o simili, tali da indurre in errore il pubblico sulla sussistenza
-dell'autorizzazione.
-2Se l'autore ha agito per negligenza è punito con la multa sino a franchi 5'000.--.
-3La decisione è pubblicata nel Foglio ufficiale.
-4La decisione è emessa dal Dipartimento competente con facoltà di ricorso al Tribunale di
-appello secondo la legge sulla procedura amministrativa.
-5In casi gravi o di recidiva la pena è la multa ﬁno a franchi 100'000.--; gli atti sono trasmessi
-d'ufficio al Ministero pubblico.[17]
-Revoca
-1Il diritto di esercitare la professione è revocato dal Consiglio di Stato su preavviso
-Art. 20
-del Consiglio di vigilanza, quando l'interessato non adempie più alle condizioni poste dalla
-legge per il rilascio dell'autorizzazione.
-2Le norme concernenti il procedimento disciplinare si applicano per analogia.
-3Venuto a cadere il motivo di revoca, l'interessato può chiedere il rilascio di una nuova
-autorizzazione.
-Altre misure
-Art. 20a[18]
-In caso di esercizio della professione di ﬁduciario senza autorizzazione, il
-Consiglio di Stato ordina tutte le misure atte a far cessare la situazione di fatto contraria alla
-legge, e segnatamente la cessazione dell'attività ﬁduciaria da parte dell'azienda; è applicabile
-
-l'art. 34 della Legge di procedura per le cause amministrative.
-Obbligo dell'autorità
-Art. 21
-Le autorità giudiziarie e amministrative informano il Consiglio di Stato riguardo alle
-circostanze rilevanti per la concessione o la revoca dell'autorizzazione, trasmettendo gli atti
-relativi. Informano, in particolare, riguardo alle decisioni di condanna per infrazioni di carattere
-penale o amministrativo pronunciate a carico di un fiduciario in Svizzera o all'estero.
-Albo
-1Il Consiglio di Stato dispone che le persone autorizzate a esercitare la professione
-Art. 22
-vengano iscritte in un albo di cui è data pubblicazione annuale sul Foglio ufficiale.
-2Esso stabilisce la tassa per l'autorizzazione. Questa può raggiungere il massimo di franchi
-1'000.--.
-
-Tassa di esercizio
-Art. 22a[19] Il Consiglio di Stato stabilisce la tassa annuale di esercizio, che può raggiungere
-il massimo di fr. 500.--.
-Norme transitorie
-1L'autorizzazione prevista dalla presente legge deve essere richiesta entro un
+1L'autorità di vigilanza punisce con la multa ﬁno a fr. 50'000.-- chi, senza essere
 Art. 23
-anno dalla sua entrata in vigore.
-2Le persone giuridiche e le società di persone devono adeguarsi entro due anni a quanto
-stabilito dall'art. 2.
-Lo stesso vale per l'uso del termine fiduciario o simili ai sensi dell'art. 3.
-3Le persone che all'entrata in vigore della legge esercitavano da almeno cinque anni e a titolo
-principale la professione di ﬁduciario commercialista, immobiliare o ﬁnanziario, possono
-richiedere al Consiglio di Stato l'autorizzazione che li abilita all'esercizio della professione. Il
-Consiglio di Stato decide dopo aver sentito il parere del Consiglio di vigilanza. Il richiedente
-deve adempiere alle condizioni di cui all'art. 8, cpv. 1, lett. a, b, c, d, f.
-4L'autorizzazione potrà essere concessa nei casi di rigore agli istanti che diano suﬃcienti
-garanzie di professionalità[20].
-b) nei casi particolari
-Art. 23a[21] Le persone non soggette ad autorizzazione a norma dell'art. 4 cpv. 1 lett. b), c)
-e d) possono chiedere in ogni tempo l'autorizzazione prevista dall'art. 23 cpv. 3 a condizione
-che al 1.1.1985 abbiano esercitato da almeno 5 anni e a titolo principale la professione di
-ﬁduciario per la quale chiedono l'autorizzazione e l'abbiano continuata senza interruzione ﬁno
-all'introduzione della domanda.
-Art. 23b[22] Le persone che sottostanno ad autorizzazione giusta l'art. 4 cpv. 1 lett. c) e d)
-dovranno inoltrare la relativa domanda entro un anno dall'entrata in vigore di queste nuove
-disposizioni.
-Entrata in vigore
+iscritto nell'albo delle professioni fiduciarie, esercita l'attività di fiduciario.
+2Se l'autore ha agito per negligenza è punito con la multa fino a fr. 20'000.--.
+3In casi gravi o di recidiva, la pena è la multa ﬁno a fr. 200'000.--; gli atti sono trasmessi
+d'ufficio al Ministero pubblico.
+4La decisione può essere pubblicata nel Foglio ufficiale.
+5I proﬁtti conseguiti con l'esercizio abusivo della professione sono conﬁscati dall'autorità
+competente ed incamerati dallo Stato.
+Sospensione cautelare
+1Se un ﬁduciario è soggetto ad un procedimento penale per reati intenzionali
 Art. 24
-Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
-pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in vigore il 1°
-gennaio 1985.
-Pubblicata nel BU 1984, 171.
+contrari alla dignità professionale, oppure se contro di lui è pendente un procedimento per la
+revoca dell'autorizzazione, l'autorità di vigilanza può sospenderlo a titolo cautelare
+dall'esercizio della professione, in attesa della decisione definitiva.
+2L'autorità di vigilanza può prendere anche altre misure provvisionali a tutela degli interessi
+dei clienti.
+3La sospensione è pubblicata nel Foglio ufficiale.
+4Il Ministero pubblico comunica d'uﬃcio all'autorità di vigilanza l'apertura di un procedimento
+penale contro un fiduciario.
+Provvedimenti interdettivi
+1In caso di esercizio della professione senza autorizzazione, l'autorità di vigilanza
+Art. 25
+ordina tutte le misure atte ad evitare abusi e segnatamente la cessazione dell'attività
+fiduciaria.
+2È applicabile l'art. 34 della legge di procedura per le cause amministrative.
+3La decisione può essere pubblicata nel Foglio ufficiale.
 
-[1] Cpv. modificato dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[2] Lett. modificata dalla L 10.2.1987; in vigore dal 27.3.1987 - BU 1987, 67.
-[3] Lett. modificata dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[4] Numerazione modificata dalla L 20.6.1988 - BU 1988, 213. (Corrisponde alla vecchia lett. f).
-[5] Cpv. abrogato dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[6] Lett. modiﬁcata dalla L 16.9.2002; in vigore dall'8.11.2002 - BU 2002, 375; precedente modiﬁca:
-BU 1988, 213.
-[7] Lett. modificata dalla L 10.2.1987; in vigore dal 27.3.1987 - BU 1987, 67.
-[8] Lett. modificata dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[9] Lett. modificata dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[10] Art. modificato dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
+Capitolo V
+Informazione e indagine
+Obbligo di informazione
+1Le autorità giudiziarie e amministrative informano l'autorità di vigilanza riguardo
+Art. 26
+alle circostanze rilevanti per la concessione e la revoca dell'autorizzazione, come pure per
+l'avvio di un procedimento per esercizio abusivo, e le trasmettono i relativi atti; in particolare,
+esse comunicano le decisioni di condanna a pene privative della libertà per infrazioni di
+carattere penale pronunciate a carico di un fiduciario in Svizzera o all'estero.
+2Gli uﬃci di esecuzione e fallimenti informano l'autorità di vigilanza riguardo agli attestati di
+carenza beni oppure ai fallimenti a carico di un fiduciario.
+Mezzi di indagine
+Art. 27
+Nei procedimenti relativi a:
+a) rilascio dell'autorizzazione;
+b) sospensione cautelare;
+c) revoca dell'autorizzazione;
+d) accertamento dell'attività;
+e) misure disciplinari;
+f)
+misure contravvenzionali,
+l'autorità di vigilanza può avvalersi, oltre che dei mezzi di prova previsti dalla Legge di
+procedura per le cause amministrative, anche delle facoltà di eseguire d'uﬃcio ispezioni e di
+chiedere agli uﬃci giudiziari e amministrativi e agli interessati i documenti e le informazioni
+necessarie.
+Capitolo VI
+Rimedi giuridici
+Ricorso
+Art. 28
+Contro le decisioni dell'autorità di vigilanza è dato ricorso al Tribunale cantonale
+amministrativo entro quindici giorni; sono fatte salve le decisioni in materia contravvenzionale
+pronunciate dall'autorità di vigilanza, le quali possono essere impugnate, entro quindici giorni,
+dinanzi alla Pretura penale.
+Capitolo VII
+Norme transitorie e finali
+Norma transitoria
+1Per i procedimenti pendenti all'entrata in vigore della presente legge, si applica la
+Art. 29
+nuova legge soltanto se essa è più favorevole all'interessato.
+2I procedimenti pendenti davanti al Consiglio di Stato o alle autorità subordinate al momento
+dell'entrata in vigore della presente legge sono deferiti all'autorità di vigilanza.
+3I ﬁduciari devono adeguarsi alle nuove disposizioni entro un anno dall'entrata in vigore della
+legge.
+4Chi è stato riammesso all'esercizio dell'attività di ﬁduciario secondo la precedente normativa
+non dovrà più essere oggetto di revoca con l'entrata in vigore della presente legge solo per il
+fatto che non sono ancora trascorsi 10 anni dalla condanna.
+Abrogazione
+Art. 30
 
-[11] Art. modificato dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[12] Art. modificato dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[13] Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
-[14] Numero dell'art. modiﬁcato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 373;
-precedente modifica: BU 1988, 213.
-[15] Cpv. introdotto dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[16] Cpv. modificato dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[17] Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
-[18] Art. introdotto dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 416.
-[19] Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 397.
-[20] Cpv. introdotto dalla L 20.6.1988; in vigore dal 5.8.1988 - BU 1988, 213.
-[21] Numero dell'art. modiﬁcato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 373;
-precedente modifica: BU 1988, 213.
-[22] Numero dell'art. modiﬁcato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 373;
-precedente modifica: BU 1988, 213.
+La legge sull'esercizio delle professioni di fiduciario del 18 giugno 1984 è abrogata.
+
+Entrata in vigore
+1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
+Art. 31
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
+IL CONSIGLIO DI STATO, visto l'art. 31 della legge che precede,
+o r d i n a :
+La legge sull'esercizio delle professioni di ﬁduciario del 1° dicembre 2009 entra in vigore il 1°
+luglio 2012.
+
+Pubblicata nel BU 2010, 199 e BU 2012, 203.
+
+[1] Lett. abrogata dalla L 30.5.2012 - BU 2012, 203.
+[2] Frase abrogata dalla L 30.5.2012 - BU 2012, 203.
+[3] Frase abrogata dalla L 30.5.2012 - BU 2012, 203.
