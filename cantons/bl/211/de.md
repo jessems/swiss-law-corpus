@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/10970/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/10972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2911"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ SR 211.231
 GS 37.256, SGS 221
 Fassung vom 23. September 2010 (GS 37.261), in Kraft seit 1. Januar 2011.
 
-89 - 1.9.2012
+90 - 1.1.2013
 
 2
 
@@ -98,551 +98,47 @@ A.
 
 Notarinnen und Notare, allgemein
 
-§6
+§ 61
 Notarinnen und Notare
 1
 Zur öffentlichen Beurkundung sind nur die Notarinnen und Notare ermächtigt,
 nämlich:
-a. die Notarinnen und Notare der Bezirksschreibereien,
-b. die Notarinnen und Notare der Gemeinden,
-c. die privaten Notarinnen und Notare.
+a. die Basellandschaftlichen Notarinnen und Notare,
+b. die Notarinnen und Notare der Gemeinden.
 2
 
-Für die Berufsausübung der privaten Notarinnen und Notare gilt das Notariatsgesetz1 . Zuständigkeit und Beurkundungsverfahren richten sich nach diesem
-Gesetz.
-§7
-Verantwortlichkeit
-Die Verantwortlichkeit der Notarinnen und Notare der Bezirksschreibereien und
-der Gemeinden richtet sich nach dem Haftungsgesetz vom 24. April 2008 2 .3
-2
-Für die privaten Notarinnen und Notare gilt das Notariatsgesetz4 .
-1
-
-1
-2
-3
-4
-
-GS 33.98, SGS 217
-GS 36.732, SGS 105
-Fassung vom 24. April 2008 (GS 36.738), in Kraft seit 1. September 2008.
-GS 33.98, SGS 217
-
-3
-
-211
-
-§8
-Disziplinarrecht
-Für die Notarinnen und Notare der Gemeinden ist der Regierungsrat Disziplinarbehörde. Es gilt das Disziplinarrecht für auf Amtsperiode Gewählte gemäss
-Gesetz vom 25. September 1997 1 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz).
-2
-Für die privaten Notarinnen und Notare gilt das Notariatsgesetz2 .
-
-1
-
-§9
-Aufsicht
-1
-Die Justiz-, Polizei- und Militärdirektion übt die Aufsicht über die Notarinnen und
-Notare aus. Sie erlässt W eisungen über die Amtsführung und führt periodisch
-Inspektionen durch.
-2
-Der Regierungsrat entscheidet über Beschwerden im Beurkundungswesen.
-
-4
-
-211
-
-Anspruch nach § 32 Absatz 3 Notariatsgesetz1 und erlischt nach Aufgabe der
-Anstellung als Notarin oder Notar der Bezirksschreibereien oder der Gemeinden.
-§ 13
-Bewilligungserteilung
-Der Regierungsrat erteilt die Notariatsbewilligung.
-2
-Die Bewilligungserteilung ist im Amtsblatt zu veröffentlichen.
-
-1
-
-§ 14
-Notariatsprüfung
-1
-Die Notariatsprüfung ist praxisbezogen auszugestalten.
-2
-Die Notariatsprüfung kann höchstens zwei Mal wiederholt werden.
-3
-Der Regierungsrat erlässt eine Prüfungsverordnung.
-§ 15
-Notariatsprüfungskommission
-Die Notariatsprüfungskommission gemäss Notariatsgesetz2 nimmt auch die
-Prüfungen der Notarinnen und Notare der Bezirksschreibereien sowie der Notarinnen und Notare der Gemeinden ab.
-2
-Die Notariatsprüfungskommission entscheidet über die Zulassung zur Prüfung.
-Ihr Entscheid kann an den Regierungsrat weiter gezogen werden.
-
-1
-
-B.
-
-Notarinnen und Notare der Bezirksschreibereien und der
-Gemeinden
-
-§ 10
-Notariatsbewilligung
-Die Notarinnen und Notare der Bezirksschreibereien und der Gemeinden bedürfen zur Ausübung des Notariatsberufs einer Bewilligung.
-§ 11
-Voraussetzungen der Notariatsbewilligung
-Voraussetzungen der Bewilligungserteilung sind:
-a. das Schweizer Bürgerrecht, vorbehalten bleiben Gegenrechtsvereinbarungen;
-b. die Handlungsfähigkeit;
-c. die Vertrauenswürdigkeit;
-d. die zur Berufsausübung notwendigen körperlichen und geistigen Eigenschaften;
-e. keine mit dem Notariatsberuf unvereinbare Tätigkeit;
-f. ein von der Notariatsprüfungskommission aufgrund bestandener Prüfung
-ausgestellter oder ein anderweitig erworbener und von ihr als gleichwertig
-anerkannter Fähigkeitsausweis.
-
-§ 16
-Voraussetzungen der Prüfungszulassung
-Voraussetzungen für die Zulassung zur Prüfung sind für Notarinnen und Notare
-der Bezirksschreibereien und der Gemeinden neben den in § 11 Buchstaben a d dieses Gesetzes genannten:
-a. ein juristisches Studium mit dem Abschluss als lic.iur. oder Master an einer
-schweizerischen Hochschule oder ein gleichwertiges Hochschuldiplom in
-einem anderen Staat, mit dem die Schweiz die gegenseitige Anerkennung
-vereinbart hat;
-b. ein Notariatspraktikum von mindestens 6 Monaten bei einer Bezirksschreiberei, einem Notariat der Gemeinde oder einem privaten Notariat.
-§ 17
-Erlöschen, Entzug der Notariatsbewilligung
-1
-Die Notariatsbewilligung erlischt mit:
-a. dem Verzicht auf die Notariatsbewilligung,
-b. der Aufgabe der Anstellung als Notarin oder Notar,
-c. dem Tod der Notarin oder des Notars.
-
-§ 12
-Anerkennung des ausserkantonalen Fähigkeitsausweises
-Die Anerkennung eines ausserkantonalen Fähigkeitsausweises nach § 11
-Buchstabe f dieses Gesetzes ist nur möglich hinsichtlich der Tätigkeit als Notarin
-oder Notar der Bezirksschreibereien oder der Gemeinden. Sie vermittelt keinen
-
-2
-
-1
-2
-
-1
-2
-
-GS 32.1008, SGS 150
-GS 33.98, SGS 217
-
-89 - 1.9.2012
-
-Die Notariatsbewilligung wird entzogen, wenn eine der Voraussetzungen für
-deren Erteilung weggefallen ist.
-
-GS 33.98, SGS 217
-GS 33.98, SGS 217
-
-5
-
-211
-
-§ 18
-Sistierung der Notariatsbewilligung
-Die Notariatsbewilligung wird sistiert:
-a. bei einer vorübergehenden Handlungsunfähigkeit,
-b. beim vorübergehenden W egfall der notwendigen körperlichen und geistigen
-Eigenschaften;
-c. bei einer vorübergehenden Einstellung in der Funktion als Notarin oder Notar
-durch die Anstellungs- oder Disziplinarbehörde.
-
-6
-
-211
-
-§ 21
-Örtliche Zuständigkeit für Grundstückgeschäfte
-Örtlich zuständig für alle Grundstückgeschäfte (inkl. Vorverträge zu Grundstückgeschäften und Grundstückgeschäfte im Rahmen von Rechtsgeschäften des
-freizügigen Notariates) sind:
-a. die Notarinnen und Notare der Bezirksschreibereien für den jeweiligen Bezirksschreibereikreis; die Notarinnen und Notare der verschiedenen Bezirksschreibereien können sich gegenseitig vertreten;
-b. die Notarinnen und Notare der Gemeinden für den Gemeindebann.
-
-1
-
-2
-
-§ 19
-Verfahren
-1
-Die Justiz-, Polizei- und Militärdirektion stellt das Erlöschen der Notariatsbewilligung fest und sistiert oder entzieht die Notariatsbewilligung.
-2
-Gegen diese Verfügung kann innert 10 Tagen beim Regierungsrat Beschwerde
-erhoben werden.
-3
-Bei Erlöschen oder Sistierung der Notariatsbewilligung trifft die Justiz-, Polizeiund Militärdirektion die notwendigen Massnahmen zum Abschluss der offenen
-Geschäfte. Sie errichtet ein Inventar, zieht Amtssiegel, Amtsstempel, Aktensammlung und Protokolle ein und archiviert sie.
-4
-Das Erlöschen oder die Sistierung der Notariatsbewilligung ist im Amtsblatt zu
-veröffentlichen.
-
-Rechtsgeschäfte über in verschiedenen Amtskreisen gelegene Grundstücke
-werden in erster Linie dort beurkundet, wo der flächengrössere Teil liegt, in
-zweiter Linie dort, wo der wertvollere Teil liegt.
-3
-Vorbehalten bleibt die Zuständigkeit der privaten Notarinnen und Notare für
-Vorverträge zu Grundstücksgeschäften sowie Eigentumsübertragungen im
-Rahmen des freizügigen Notariates gemäss § 20 Absatz 1 Buchstabe c dieses
-Gesetzes, die sich auf das ganze Kantonsgebiet erstreckt.
-
-D.
-
-Beurkundungsverfahren
-
-§ 22
-Beurkundungspflicht
-Die Notarin oder der Notar hat im Rahmen der Zuständigkeit jede öffentliche
-Beurkundung vorzunehmen.
-2
-Die Beurkundung von Rechtsgeschäften, die offensichtlich einen unmöglichen
-oder widerrechtlichen Inhalt haben oder gegen die guten Sitten verstossen, ist
-abzulehnen.
-1
-
-C.
-
-Zuständigkeiten der Notarinnen und Notare
-
-§ 20
+Die Basellandschaftlichen Notarinnen und Notare üben die Notariatstätigkeit als
+selbständig Erwerbende aus.
+§ 6a 2
 Sachliche Zuständigkeit
 Sachlich zuständig sind:
-a. die Notarinnen und Notare der Bezirksschreibereien für sämtliche öffentliche
-Beurkundungen. Ihre Zuständigkeit erstreckt sich mit Ausnahme der Grundstückgeschäfte auf das ganze Kantonsgebiet;
-b. wahlweise neben den Notarinnen und Notaren der Bezirksschreibereien die
+a. die Basellandschaftlichen Notarinnen und Notare für sämtliche öffentliche
+Beurkundungen;
+b. wahlweise neben den Basellandschaftlichen Notarinnen und Notaren die
 Notarinnen und Notare der Gemeinden für die Beurkundung von Kauf-,
-Tausch- und Schenkungsverträgen über Grundstücke im Gemeindebann;
-c. wahlweise neben den Notarinnen und Notaren der Bezirksschreibereien die
-privaten Notarinnen und Notare für die öffentlichen Beurkundungen im Rahmen des freizügigen Notariates (inkl. damit zusammenhängende Eigentumsübertragungen an Grundstücken) sowie von Vorverträgen zu Grundstücksgeschäften. Ihre Zuständigkeit erstreckt sich auf das ganze Kantonsgebiet.
+Tausch- und Schenkungsverträgen über Grundstücke.
 
 1
-
 2
 
-Der Regierungsrat kann Bestimmungen über die Aufnahme von W echselprotesten erlassen.
+Fassung vom 22. März 2012 (GS 37.1072), in Kraft seit 1. Juli 2012.
+Ergänzung vom 22. März 2012 (GS 37.1072), in Kraft seit 1. Juli 2012.
 
-89 - 1.9.2012
-
-§ 23
-Ausstandspflicht
-Die Notarin oder der Notar hat in den Ausstand zu treten, wenn das zu beurkundende Rechtsgeschäft:
-a. sie oder ihn selbst, die Ehegattin oder den Ehegatten, die Verlobte oder den
-Verlobten, die eingetragene Partnerin oder den eingetragenen Partner, die
-Lebenspartnerin oder den Lebenspartner, die Verwandten und Verschwägerten in auf- und absteigender Linie sowie in der Seitenlinie bis und mit drittem
-Grad betrifft;
-b. natürliche oder juristische Personen betrifft, deren gesetzliche Vertretung
-oder Organ sie oder er ist oder zu welchen sie oder er in einem Verhältnis
-steht, das sie oder ihn als befangen erscheinen lässt.
-
-1
-
-2
-
-Die Ausstandsgründe gelten auch für die Übersetzerinnen oder Übersetzer
-sowie für die Zeuginnen oder Zeugen, die an einer öffentlichen Beurkundung
-mitwirken.
-
-7
+3
 
 211
 
-§ 24
-Wahrheitspflicht
-Die Notarin oder der Notar darf nur Erklärungen und Tatsachen beurkunden, die
-sie oder er in eigener Wahrnehmung festgestellt hat.
-§ 25
-Rechtsbelehrung
-Die Notarin oder der Notar hat die Parteien über die rechtliche Tragweite und die
-Form des abzuschliessenden Rechtsgeschäftes aufzuklären und unparteiisch zu
-beraten.
-§ 26
-Schweigepflicht
-1
-Die Notarin oder der Notar wahrt Stillschweigen über Mitteilungen und Tatsachen, die ihr oder ihm infolge des Amtes anvertraut worden sind oder die sie oder
-er in Ausübung des Amtes wahrgenommen hat. Die Schweigepflicht erstreckt
-sich auch auf die Mitarbeiterinnen und Mitarbeiter.
-2
-Von der Schweigepflicht befreien können die oder der Berechtigte sowie die
-Aufsichtsbehörde auf Begehren der Notarin oder des Notars. Im Falle von Gesuchen von privaten Notarinnen und Notaren im Zusammenhang mit deren Gebührenforderungen ist die Entbindung in der Regel zu gewähren.
-3
-Vorbehalten bleibt § 38 Absatz 3 des Gesetzes vom 25. September 1997 1 über
-die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz).
-§ 27
-Vorverfahren
-1
-Im Vorverfahren überprüft die Notarin oder der Notar die örtliche und sachliche
-Zuständigkeit, die Identität handelnder Personen, deren Verfügungsrecht und, im
-Falle der Beurkundung von Willenserklärungen, deren Handlungs- bzw. Urteilsfähigkeit.
-2
-Hat die Notarin oder der Notar Zweifel an der Urteilsfähigkeit einer Partei,
-verweigert sie oder er die Beurkundung, sofern nicht die Partei das Gutachten
-einer sachverständigen Person über das Bestehen der Urteilsfähigkeit beibringt.
-3
-Im Falle der Beurkundung von W illenserklärungen ermittelt die Notarin oder der
-Notar den Parteiwillen. Dabei weist sie oder er auf W idersprüche zu gesetzlichen
-Vorschriften hin und nimmt allenfalls von den Parteien einen Revers entgegen.
-4
-Im Falle von Sachbeurkundungen hat sich die Notarin oder der Notar von den
-zu beurkundenden Tatsachen, Vorgängen oder Zuständen selbst zu überzeugen.
-
-8
-
-§ 29
-Sprache der Urkunde
-1
-Die öffentliche Urkunde ist in einer schweizerischen Amtssprache abzufassen.
-Sind nicht sämtliche Mitwirkende dieser Sprache mächtig, ist eine Übersetzerin
-oder ein Übersetzer beizuziehen, die oder der die gewissenhafte Übersetzung
-der Urkunde unterschriftlich zu bezeugen hat.
-2
-Die Notarin oder der Notar kann selber als Übersetzerin oder Übersetzer amten,
-wenn sie oder er der betreffenden Sprache mächtig ist.
-3
-Öffentliche Urkunden über Grundstückgeschäfte sind in deutscher Sprache zu
-errichten.
-§ 30
-Inhalt der Urkunde
-Die öffentliche Urkunde hat ausser den zu beurkundenden Erklärungen oder
-Verfügungen bzw. Tatsachen, Vorgängen oder Zuständen zu enthalten:
-a. die genaue Bezeichnung aller an der Beurkundung mitwirkenden Personen
-und ihrer allfälligen Vertretung mit Namen, Vornamen, Geburtsdatum, Heimatort bzw. Staatsangehörigkeit und W ohnort sowie die Angabe, ob die
-Person verheiratet oder nicht verheiratet oder in eingetragener oder aufgelöster Partnerschaft ist;
-b. die Feststellung, auf welche Weise sich die Notarin oder der Notar über
-Identität und Handlungsfähigkeit der an der Beurkundung mitwirkenden
-Personen Gewissheit verschafft hat, sofern sie oder er diese nicht persönlich
-kennt;
-c. die Feststellung, aufgrund welcher Unterlagen sich die Notarin oder der Notar
-von den zu beurkundenden Tatsachen, Vorgängen oder Zuständen überzeugt hat, unter einzelner Nennung der dieser Feststellung allenfalls zugrunde liegenden Dokumente oder Einsichtnahmen in Registereintragungen;
-d. Ort und Datum der Beurkundung;
-e. die eigenhändigen Unterschriften der an der Beurkundung mitwirkenden
-Personen;
-f. die Urkundsformel, welche den Ablauf des Beurkundungsaktes gemäss § 31
-Absatz 1 oder Absatz 5 bzw. § 32 dieses Gesetzes bescheinigt, mit der
-eigenhändigen Unterschrift der Notarin oder des Notars unter Beifügung des
-Notariatsstempels oder Notariatssiegels.
-§ 31
-Beurkundungsakt
-Die öffentliche Urkunde ist von den mitwirkenden Personen selbst zu lesen oder
-durch die Notarin oder den Notar vorzulesen und nach der Bestätigung, der
-Inhalt entspreche dem Parteiwillen, zu unterzeichnen. Anschliessend hat die
-Notarin oder der Notar festzustellen, dass dies so geschehen ist, unter Beifügung
-der eigenen Unterschrift nebst Notariatsstempel oder Notariatssiegel.
-2
-Die Beurkundung ist ohne Unterbrechung durchzuführen.
-
-1
-
-§ 28
-Abfassung der Urkunde
-Die Notarin oder der Notar hat bei der Abfassung der öffentlichen Urkunde den
-Parteiwillen bzw. die festgestellten Tatsachen, Vorgänge oder Zustände klar und
-vollständig zum Ausdruck zu bringen und die vorgeschriebene Form zu wahren.
-1
-
-GS 32.1008, SGS 150
-
-89 - 1.9.2012
-
-211
-
-9
-
-211
-
-3
-
-Vorbehalten bleiben die besonderen Formvorschriften des Schweizerischen
-Zivilgesetzbuches für die Beurkundung einzelner Rechtsgeschäfte.
-4
-Haben mehrere Personen die Urkunde zu unterschreiben, so muss die Unterzeichnung in der Regel gleichzeitig geschehen. Die Notarin oder der Notar kann
-Ausnahmen bewilligen. In diesem Falle erfolgt die Beurkundung durch die gleiche Notarin oder den gleichen Notar erst, nachdem alle Personen unterzeichnet
-haben.
-5
-Bei Sachbeurkundungen entfällt die Mitwirkung allenfalls handelnder Personen
-am Beurkundungsakt. Die Notarin oder der Notar bestätigt in solchen Fällen,
-dass sie oder er die zu beurkundenden Tatsachen, Vorgänge oder Zustände
-aufgrund eigener W ahrnehmung festgestellt hat und unterzeichnet die Urkunde
-unter Beifügung des Notariatsstempels oder des Notariatssiegels alleine.
-§ 32
-Besondere Beurkundungsakte
-1
-Ist eine mitwirkende Person nicht in der Lage, die Urkunde selbst zu lesen, hat
-ihr die Notarin oder der Notar die Urkunde vorzulesen.
-2
-Ist eine mitwirkende Person zudem gehörlos oder so stark hörbehindert, dass
-auch eine Vorlesung der Urkunde deren Inhalt nicht vermitteln kann, ist die
-Urkunde durch eine sachverständige Person deutlich zur Kenntnis zu geben. Die
-sachverständige Person hat mit ihrer Unterschrift zu bezeugen, dass sie den
-Inhalt der Urkunde der betroffenen Partei gewissenhaft zur Kenntnis gebracht hat
-und dass der Inhalt von ihr verstanden worden sei.
-3
-Ist eine mitwirkende Person nicht in der Lage, ihre Zustimmung zum Inhalt
-mündlich zu erklären, wird die Erklärung durch geeignete Zeichengebung und die
-Unterschrift der betroffenen Person auf der Urkunde ersetzt.
-4
-Ist eine mitwirkende Person nicht in der Lage, die Urkunde zu unterschreiben,
-so fügt sie ein Handzeichen bei, welches von der Notarin oder vom Notar als
-dasjenige der betroffenen Person zu beurkunden ist. Sofern auch die Beifügung
-eines Handzeichens nicht möglich ist, ersetzt die Notarin oder der Notar die
-Unterschrift gemäss Artikel 15 OR 1 durch die öffentliche Beurkundung.
-5
-Für erbrechtliche Beurkundungen bleiben die Vorschriften von Artikel 502 ZGB
-vorbehalten. Die Notarin oder der Notar ist zudem berechtigt, in jedem dieser
-Fälle die Formvorschrift des Artikels 502 ZGB analog anzuwenden und die
-Beurkundung unter Beizug zweier Zeuginnen oder Zeugen durchzuführen.
-6
-In allen Fällen, auch bei Häufung mehrerer spezieller Umstände, hat die Urkunde die Gründe für die Anwendung des besonderen Beurkundungsaktes sowie
-die Urkundsformel die Art und W eise der Durchführung auszuweisen.
-§ 33
-Kostenvorschuss
-1
-Die Notarin oder der Notar kann für Gebühren und Auslagen einen angemessenen Kostenvorschuss verlangen.
-1
-
-SR 220
-
-89 - 1.9.2012
-
-10
-
-211
-
-2
-
-W ird der Kostenvorschuss nicht geleistet, kann die Notarin oder der Notar die
-verlangte Beurkundung unter Vorbehalt der Absätze 3 und 4 ablehnen.
-3
-Fehlen der kostenvorschusspflichtigen Partei die nötigen Mittel und erscheint
-die verlangte Beurkundung als nötig, so kann der Kostenvorschuss den anderen
-Parteien überbunden werden. Für den Nachweis der Mittellosigkeit gelten die
-Bestimmungen des Verwaltungsverfahrensgesetzes 1 .
-4
-Fehlen allen Parteien die nötigen Mittel und erscheint die verlangte Beurkundung als nötig, so werden die Parteien von der Bezahlung des Kostenvorschusses, nicht hingegen der Gebühren befreit. Vorbehalten bleibt der Erlass der
-Gebühren. In diesem Fall ist die Notarin oder der Notar verpflichtet, die verlangte
-Beurkundung trotzdem vorzunehmen.
-§ 34
-Beurkundung von Grundpfandrechten
-Die öffentliche Beurkundung von Verträgen auf Errichtung eines Grundpfandrechtes kann in Anwesenheit der Schuldnerschaft allein geschehen. Die Mitwirkung der Gläubigerschaft wird durch deren schriftliche Erklärung ersetzt.
-§ 35
-Beurkundung von Abtretungen an Strassen
-Abtretungen an öffentliche Strassen können in vereinfachter Form auf dem
-Mutationsplan beurkundet werden.
-
-E.
-
-Amtsführung der Notarinnen und Notare
-
-§ 36
-Urkundengestaltung
-Die Urkunde ist auf solidem Papier mit dauerhafter und gut lesbarer Schrift zu
-erstellen. Im Text selbst dürfen keine umfangreichen Änderungen und Einschaltungen enthalten sein. W ichtige Daten und Zahlen sind wenigstens einmal in
-W orten auszuschreiben.
-2
-Das W egfallen einzelner W örter im Text und kurze Einschaltungen können am
-Rande vermerkt werden. Der Vermerk ist zu unterzeichnen, bei der Beurkundung
-von Willensäusserungen durch die Parteien und durch die Notarin oder den
-Notar, sofern durch den Vermerk eine inhaltliche Änderung der Urkunde eintritt.
-Bei der Beurkundung von Tatsachen, Vorgängen oder Zuständen sowie bei rein
-redaktionellen Anpassungen, z.B. der Berichtigung von Schreibfehlern oder
-blossen Rechnungsfehlern, unterzeichnet die Notarin oder der Notar den Vermerk alleine.
-3
-Umfangreiche Änderungen und Einschaltungen sind am Ende der Urkunde
-aufzuführen, unter gleichzeitiger Nennung der Textteile, die als ungültig wegfallen. Sie sind in gleicher W eise zu unterzeichnen wie die Urkunde.
-
-1
-
-1
-
-GS 29.677, SGS 175
-
-11
-
-211
-
-§ 37
-Mehrseitige Urkunde
-1
-Umfasst eine Urkunde mehrere Blätter, so sind diese auf geeignete W eise
-untrennbar miteinander zu verbinden. Die Justiz-, Polizei- und Militärdirektion
-bestimmt die Verfahren zur Heftung mehrseitiger Urkunden.
-2
-Übersetzungen der Urkunde und Vollmachten sind im Original oder in beglaubigter Abschrift der Urkunde beizuheften.
-3
-Beilagen, die zum Bestandteil der Urkunde erklärt werden, sind von den Parteien und der Notarin oder dem Notar zu unterzeichnen und mit dem Notariatsstempel zu versehen.
-4
-Mehrseitige Urkunden sind von der Notarin oder dem Notar und den Parteien zu
-paraphieren.
-§ 38
-Ausfertigungen der Urkunde
-W erden von einer Urkunde mehrere beurkundete Exemplare ausgefertigt, so ist
-in allen Exemplaren deren Anzahl anzugeben.
-§ 39
-Genehmigungen, Anzeigen, Mitteilungen
-1
-Die Notarin oder der Notar holt die für ein öffentlich beurkundetes Rechtsgeschäft erforderlichen Genehmigungen ein.
-2
-Die Notarin oder der Notar erlässt die für den Vollzug des Rechtsgeschäftes
-gesetzlich vorgeschriebenen Anzeigen und Mitteilungen.
-3
-Die Notarinnen und Notare der Bezirksschreibereien und der Gemeinden
-melden die von ihnen beurkundeten Grundstückgeschäfte zur Eintragung im
-Grundbuch an.
-§ 40
-Urkundenprotokolle
-1
-Die Notarin oder der Notar führt über die Ausfertigung folgender öffentlicher
-Urkunden Protokoll:
-a. alle Urkunden, die nicht grundbuchlich zu vollziehen sind;
-b. Bürgschaften;
-c. W echselproteste;
-d. Beglaubigungen.
-2
-
-Die Justiz-, Polizei- und Militärdirektion legt die Einzelheiten der Protokollführung fest.
-§ 41
-Jahresstatistik, Bericht
-Die Notarin oder der Notar legt der Justiz-, Polizei- und Militärdirektion am Ende
-des Kalenderjahres aufgrund der Protokolle eine Statistik vor und erstattet Bericht über besondere Vorfälle.
-
-89 - 1.9.2012
-
-12
-
-211
-
-§ 42
-Aufbewahrung der Protokolle und Akten
-Akten und Protokolle sind durch die Notarin oder den Notar auf dem Notariatsbüro sorgfältig und sicher aufzubewahren.
-§ 43
-Amtsaufnahme und Amtsniederlegung
-1
-Die Amtsaufnahme der Notarin oder des Notars ist der Justiz-, Polizei- und
-Militärdirektion und der Landeskanzlei unter Beilage der von ihr oder ihm verwendeten Unterschrift zu melden.
-2
-Die Amtsniederlegung ist der Justiz-, Polizei- und Militärdirekion rechtzeitig
-mitzuteilen.
-3
-Protokolle und Aktensammlung sind zu inventarisieren.
-
-F.
-
-Beglaubigung
-
-§ 44
-Beglaubigungspersonen
+§ 6b1
+Örtliche Zuständigkeit
+Örtlich zuständig sind:
+a. Die Basellandschaftlichen Notarinnen und Notare für das gesamte Kantonsgebiet;
+b. die Notarinnen und Notare der Gemeinden für den Gemeindebann.
+§ 6c2
+Zuständigkeit für Beglaubigungen
 Zuständig für die Beglaubigung von Handzeichen und Unterschriften sowie von
 Abschriften und Auszügen sind
-a. die Notarinnen und Notare der Bezirksschreibereien sowie weitere Angestellte der Bezirksschreibereien, denen die Befugnis von der Justiz-, Polizeiund Militärdirektion übertragen wurde;
-b. die privaten Notarinnen und Notare;
+a. die Basellandschaftlichen Notarinnen und Notare;
+b. Mitarbeitende der Zivilrechtsverwaltung, denen die Befugnis von der Sicherheitsdirektion übertragen wurde;
 c. die Landeskanzlei für Beglaubigungen, Überbeglaubigungen und Apostillen;
 d. die Notarinnen und Notare der Gemeinden, die Gemeindepräsidien, die
 Gemeindeverwalterinnen und Gemeindeverwalter, die Gemeindeschreiberinnen und Gemeindeschreiber sowie weitere Gemeindeangestellte, denen
@@ -652,40 +148,45 @@ die Befugnis vom Gemeinderat übertragen wurde.
 
 2
 
-Vorbehalten bleiben die besonderen Bestimmungen des Bundesrechts hinsichtlich der Führung öffentlicher Register.
-§ 45
-Voraussetzung der Beglaubigung
-Die Beglaubigung darf nur vorgenommen werden, wenn sich die Beglaubigungsperson von der Echtheit des Handzeichens oder der Unterschrift sowie von der
-Richtigkeit der Abschrift oder des Auszuges überzeugt hat.
-§ 46
-Inhalt der Unterschriftsbeglaubigung
-Die Unterschriftsbeglaubigung bezieht sich auf die Echtheit der Unterschrift und
-die Identität der unterzeichnenden Person. Sie enthält keine Aussage über die
-Handlungsfähigkeit der unterzeichnenden Person und über den Text, welcher der
-Unterschrift vorangestellt ist.
-
-13
-
-211
-
-§ 47
-Form der Beglaubigung
-1
-Die Beglaubigung von Handzeichen oder Unterschriften erfolgt durch die Feststellung, aufgrund welcher Tatsachen sich die Beglaubigungsperson von der
-Echtheit überzeugt hat, unter Beifügung des Ortes der Beglaubigung, des Datums sowie der Unterschrift und des Stempels der Beglaubigungsperson.
-2
-Die Beglaubigung von Abschriften und Auszügen erfolgt durch die Feststellung
-der Übereinstimmung mit dem Originaldokument und der Beifügung des Ortes,
-des Datums sowie der Unterschrift und des Stempels der Beglaubigungsperson.
+Vorbehalten bleiben die besonderen Bestimmungen des Bundesrechts hinsichtlich der Führung öffentlicher Register
 3
-Die für die öffentliche Beurkundung aufgestellten Bestimmungen gelten sinngemäss für die Beglaubigung.
 
-14
+§ 6d
+Notariatsgesetz
+Das Notariatsgesetz vom 22. März 2012 4 regelt das Beurkundungsverfahren und
+die Berufsausübung der Notarinnen und Notare, die Zulassung zum Notarenberuf
+und deren Voraussetzungen sowie die Verantwortlichkeit, das Disziplinarwesen
+und die Aufsicht.
+§§ 7 - 475
+
+4
 
 211
 
+§ 49
+Anzeige von Findelkindern
+Das Gemeindepräsidium ist zuständig für die Entgegennahme der Anzeige von
+Findelkindern.
+§ 50
+Zivilstandswesen
+1
+Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Aufsicht über das
+Zivilstandswesen (Artikel 45 Absatz 1 ZGB).
+2
+Das Dekret1 regelt die Einteilung der Zivilstandskreise, die Organisation und die
+Aufsicht über die Zivilstandsämter.
+§ 51
+Vereine
+Die Justiz-, Polizei- und Militärdirektion ist zuständig für das Erheben von Klagen
+auf Aufhebung eines Vereins (Artikel 78 ZGB).
+§ 522
+Aufsicht über die Stiftungen
+Der Gemeinderat am Sitz der Stiftung ist zuständig für die:
 a. Aufsicht über die Stiftungen der Gemeinden (Artikel 84 ZGB),
 b. Unwesentliche Änderungen der Stiftungsurkunde (Artikel 86b ZGB).
+
+1
+
 2
 
 Die BVG- und Stiftungsaufsicht beider Basel (BSABB) ist zuständig für die:
@@ -707,36 +208,19 @@ Namensänderungen (Artikel 30 Absätze 1 und 2 ZGB).
 Die Justiz, Polizei und Militärdirektion kann in Namensänderungsverfahren
 private Sachverständige in Sozialarbeit beiziehen. Für diese findet § 68 Absatz
 2 dieses Gesetzes Anwendung.
-§ 49
-Anzeige von Findelkindern
-Das Gemeindepräsidium ist zuständig für die Entgegennahme der Anzeige von
-Findelkindern.
-§ 50
-Zivilstandswesen
-Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Aufsicht über das
-Zivilstandswesen (Artikel 45 Absatz 1 ZGB).
-2
-Das Dekret1 regelt die Einteilung der Zivilstandskreise, die Organisation und die
-Aufsicht über die Zivilstandsämter.
-
-1
-
-§ 51
-Vereine
-Die Justiz-, Polizei- und Militärdirektion ist zuständig für das Erheben von Klagen
-auf Aufhebung eines Vereins (Artikel 78 ZGB).
-§ 522
-Aufsicht über die Stiftungen
-1
-Der Gemeinderat am Sitz der Stiftung ist zuständig für die:
-
 1
 2
+3
+4
+5
 
-GS 33.140, SGS 211.1A
-Fassung vom 17. November 2011 (GS 37.817), in Kraft seit 1. Januar 2012.
+Ergänzung vom 22. März 2012 (GS 37.1072), in Kraft seit 1. Juli 2012.
+Ergänzung vom 22. März 2012 (GS 37.1072), in Kraft seit 1. Juli 2012.
+Ergänzung vom 22. März 2012 (GS 37.1072), in Kraft seit 1. Juli 2012.
+GS 37.1057, SGS 217
+Aufgehoben am 22. März 2012 (GS 37.1072), mit Wirkung ab 1. Juli 2012.
 
-89 - 1.9.2012
+90 - 1.1.2013
 
 Der Regierungsrat ist zuständig für die:
 a. Oberaufsicht über die Stiftungen der Gemeinden (Artikel 84 ZGB),
@@ -750,6 +234,16 @@ an die BVG- und Stiftungsaufsicht beider Basel (BSABB) übertragen.
 § 53
 Genossenschaften des kantonalen Rechts
 Folgende Genossenschaften erlangen die juristische Persönlichkeit ohne Eintragung ins Handelsregister und unterstehen kantonalem Recht:
+1
+2
+
+GS 33.140, SGS 211.1A
+Fassung vom 17. November 2011 (GS 37.817), in Kraft seit 1. Januar 2012.
+
+5
+
+211
+
 a. die W asserversorgungsgenossenschaften gemäss § 2 Absatz 5 des Gesetzes vom 3. April 1967 1 über die W asserversorgung der basellandschaftlichen Gemeinden (W asserversorgungsgesetz) mit der Genehmigung der
 Statuten durch die zuständige Direktion;
 b. die Baulandumlegungsgenossenschaft gemäss § 61 Absatz 1 des
@@ -764,32 +258,39 @@ Anstalten und Körperschaften des kantonalen Rechts
 Folgende Anstalten und Körperschaften des kantonalen Rechts erlangen die
 juristische Persönlichkeit auf Grund besonderer kantonaler Erlasse und werden
 ins Handelsregister eingetragen:
-1
-2
-3
+a. die Basellandschaftliche Kantonalbank gemäss § 3 des Kantonalbankgesetzes vom 24. Juni 2004 4 ;
+b. die Basellandschaftliche Gebäudeversicherung gemäss § 2 des Gesetzes
+vom 12. Januar 1981 5 über die Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz);
+c. die Basellandschaftliche Pensionskasse gemäss § 1 des Dekrets vom
+22. April 20046 über die berufliche Vorsorge durch die Basellandschaftliche
+Pensionskasse (BLPK Dekret);
+d. die Sozialversicherungsanstalt des Kantons Basel-Landschaft gemäss § 1
+des Einführungsgesetzes vom 22. September 19947 zu den Bundesgesetzen
+über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG-BL).
+e.8 das Kantonsspital Baselland gemäss § 8 Absatz 1 des Spitalgesetzes vom
+17. November 2011 9 ;
+10
+f. die Psychiatrie Baselland gemäss § 8 Absatz 2 des Spitalgesetzes vom 17.
+November 2011 11 .
 
-GS 23.434, SGS 455
-GS 33.289, SGS 400
-GS 33.73, SGS 510
+1 GS 23.434, SGS 455
+2 GS 33.289, SGS 400
+3 GS 33.73, SGS 510
+4 GS 35.241, SGS 371
+5 GS 27.690, SGS 350
+6 GS 35.93, SGS 834.2
+7 GS 31.882, SGS 831
+8 Ergänzung vom 17. November 2011 (GS 37.877), in Kraft seit 1. Januar 2011.
+9 GS 37.867, SGS 930
+10 Ergänzung vom 17. November 2011 (GS 37.877), in Kraft seit 1. Januar 2011.
+11 GS 37.867, SGS 930
 
-15
+90 - 1.1.2013
+
+6
 
 211
 
-a. die Basellandschaftliche Kantonalbank gemäss § 3 des Kantonalbankgesetzes vom 24. Juni 2004 1 ;
-b. die Basellandschaftliche Gebäudeversicherung gemäss § 2 des Gesetzes
-vom 12. Januar 1981 2 über die Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz);
-c. die Basellandschaftliche Pensionskasse gemäss § 1 des Dekrets vom
-22. April 2004 3 über die berufliche Vorsorge durch die Basellandschaftliche
-Pensionskasse (BLPK Dekret);
-d. die Sozialversicherungsanstalt des Kantons Basel-Landschaft gemäss § 1
-des Einführungsgesetzes vom 22. September 19944 zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG-BL).
-e.5 das Kantonsspital Baselland gemäss § 8 Absatz 1 des Spitalgesetzes vom
-17. November 2011 6 ;
-7
-f. die Psychiatrie Baselland gemäss § 8 Absatz 2 des Spitalgesetzes vom 17.
-November 2011 8 .
 § 55
 Burgerkorporationen
 Die Burgerkorporationen des Verwaltungsbezirks Laufen gelten mit der Genehmigung ihrer Statuten durch den Regierungsrat als Körperschaften des öffentlichen Rechts.
@@ -799,17 +300,14 @@ A.
 
 Eherecht und Verwandtschaft
 
+§ 56
+
 Eheungültigkeit und Ungültigkeit einer eingetragenen
 Partnerschaft
 Die Justiz-, Polizei- und Militärdirektion ist zuständig für das Erheben von:
 a. Klagen auf Eheungültigkeit von Amtes wegen (Artikel 106 Absatz 1 ZGB);
 b. Klagen auf Ungültigkeit von eingetragenen Partnerschaften von Amtes wegen
 (Artikel 9 Absatz 2 PartG).
-
-16
-
-211
-
 § 57
 
 Inventare und Beurkundungen nach Eherecht und Partnerschaftsgesetz
@@ -839,31 +337,14 @@ Adoption und Aufsicht über Adoptionspflegeverhältnisse (Artikel 316 Absatz
 
 Die Justiz, Polizei und Militärdirektion kann in Adoptionsverfahren und im
 Bereich von Adoptionspflegeverhältnissen private Sachverständige in Sozialarbeit beiziehen. Für diese findet § 68 Absatz 2 dieses Gesetzes Anwendung.
+
+7
+
+211
+
 § 59
 Vorkehrungen bei Hausgenossen
 Der Gemeinderat ist zuständig für die Vorkehren bei geisteskranken und geistesschwachen Hausgenossinnen oder Hausgenossen (Artikel 333 ZGB).
-
-§ 56
-
-1
-2
-3
-4
-5
-6
-7
-8
-
-GS 35.241, SGS 371
-GS 27.690, SGS 350
-GS 35.93, SGS 834.2
-GS 31.882, SGS 831
-Ergänzung vom 17. November 2011 (GS 37.877), in Kraft seit 1. Januar 2011.
-GS 37.867, SGS 930
-Ergänzung vom 17. November 2011 (GS 37.877), in Kraft seit 1. Januar 2011.
-GS 37.867, SGS 930
-
-89 - 1.9.2012
 
 B.
 I.
@@ -879,11 +360,6 @@ a. die Vormundschaftsbehörden der Gemeinden;
 b. die Aufsichtsbehörde für Vormundschaftswesen als erste Aufsichtsbehörde;
 c. das Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) als zweite
 Aufsichtsbehörde.
-
-17
-
-211
-
 § 61
 Aufsichtsbehörde für Vormundschaftswesen, Organisation
 1
@@ -903,11 +379,31 @@ wählbar.
 5
 Die Mitglieder der Vormundschaftskommission können nicht zugleich Mitglied
 oder Mitarbeiterin oder Mitarbeiter des Kantonsgerichts, der Vormundschaftsbehörde, der Amtsvormundschaft, des Kantonalen Sozialamtes, der Sozialhilfebehörde oder Ärztin bzw. Arzt der Kantonalen Psychiatrischen Dienste sein.
+§ 62
+Vormundschaftsbehörde, Zuständigkeit
+Die Vormundschaftsbehörde ist zuständig für:
 
-18
+90 - 1.1.2013
+
+8
 
 211
 
+a. die ihr durch das ZGB und andere Gesetze zugewiesenen Aufgaben;
+b. die Entgegennahme von Anzeigen betreffend Eintritt von Bevormundungsfällen (Artikel 368 ZGB), Entmündigungsfällen (Artikel 369 - 372 ZGB), Beiratschaftsfällen (Artikel 395 ZGB) sowie von Fällen betreffend Entziehung der
+elterlichen Sorge (Artikel 311 ZGB);
+c. die Anfechtung der Kindesanerkennung (Artikel 259 Absatz 2 Ziffer 3, 260a
+Absatz 1 ZGB);
+d. die Vaterschaftsklage (Artikel 261 Absatz 2 ZGB);
+e. die Untersuchung in Adoptionsverfahren (Artikel 268a ZGB);
+f. die Anfechtung der Adoption (Artikel 269a Absatz 1 ZGB).
+§ 63
+Aufsichtsbehörde für Vormundschaftswesen, Zuständigkeit
+Die Aufsichtsbehörde für Vormundschaftswesen ist zuständig für:
+a. die Aufgaben, die das ZGB der vormundschaftlichen Aufsichtsbehörde zuweist und die ihr andere Gesetze zuweisen;
+b. die Aufsicht über die Vormundschaftsbehörden;
+c. die Beschwerden gegen die Entscheide der Vormundschaftsbehörden;
+d. die Anordnung und die Aufhebung der Entmündigung (Artikel 369 - 372 ZGB);
 e. die Anordnung und die Aufhebung der Beiratschaft (Artikel 395 ZGB);
 f. die Anordnung und die Aufhebung der fürsorgerischen Freiheitsentziehung
 (Artikel 397a ff. ZGB);
@@ -932,29 +428,14 @@ e. die Anordnung und die Aufhebung der fürsorgerischen Freiheitsentziehung
 Absatz 2 dieses Gesetzes.
 3
 
-§ 62
-Vormundschaftsbehörde, Zuständigkeit
-Die Vormundschaftsbehörde ist zuständig für:
-a. die ihr durch das ZGB und andere Gesetze zugewiesenen Aufgaben;
-b. die Entgegennahme von Anzeigen betreffend Eintritt von Bevormundungsfällen (Artikel 368 ZGB), Entmündigungsfällen (Artikel 369 - 372 ZGB), Beiratschaftsfällen (Artikel 395 ZGB) sowie von Fällen betreffend Entziehung der
-elterlichen Sorge (Artikel 311 ZGB);
-c. die Anfechtung der Kindesanerkennung (Artikel 259 Absatz 2 Ziffer 3, 260a
-Absatz 1 ZGB);
-d. die Vaterschaftsklage (Artikel 261 Absatz 2 ZGB);
-e. die Untersuchung in Adoptionsverfahren (Artikel 268a ZGB);
-f. die Anfechtung der Adoption (Artikel 269a Absatz 1 ZGB).
-§ 63
-Aufsichtsbehörde für Vormundschaftswesen, Zuständigkeit
-Die Aufsichtsbehörde für Vormundschaftswesen ist zuständig für:
-a. die Aufgaben, die das ZGB der vormundschaftlichen Aufsichtsbehörde zuweist und die ihr andere Gesetze zuweisen;
-b. die Aufsicht über die Vormundschaftsbehörden;
-c. die Beschwerden gegen die Entscheide der Vormundschaftsbehörden;
-d. die Anordnung und die Aufhebung der Entmündigung (Artikel 369 - 372 ZGB);
-89 - 1.9.2012
-
 Die präsidierende Person der Vormundschaftskommission ist zuständig für
 Zwischenverfügungen und verfahrensleitende Verfügungen in den Bereichen von
 Absatz 2.
+
+9
+
+211
+
 § 65
 Kantonsgericht
 Das Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) ist zuständig
@@ -974,15 +455,7 @@ In Verfahren bezüglich Massnahmen zum Schutze des Kindes oder des Kindesvermög
 Anhörung darf eine Massnahme angeordnet werden, wenn Gefahr im Verzuge
 liegt oder wenn Gefahr besteht, dass der Vollzug vereitelt oder wesentlich erschwert würde. Die Anhörung ist sobald als möglich nachzuholen. Vorbehalten
 bleibt Absatz 3.
-
-1
-
-19
-
-211
-
-20
-
+3
 In Verfahren bezüglich Massnahmen zum Schutze des Kindes oder des Kindesvermögens ist das Kind persönlich anzuhören, soweit nicht sein Alter oder
 andere wichtige Gründe dagegen sprechen.
 4
@@ -998,9 +471,25 @@ Sie teilt dem Vormundschaftsamt sämtliche Beschlüsse unverzüglich mit.
 8
 Im Übrigen gelten die Bestimmungen des Gemeindegesetzes 1 .
 
-III.
+10
 
-3
+211
+
+ergänzen, Erhebungen vornehmen und betroffene Personen oder Drittpersonen
+vorladen.
+5
+Die unmittelbar betroffenen Personen sind von der Vormundschaftskommission
+persönlich anzuhören.
+6
+Die Vormundschaftskommission fasst ihre Beschlüsse aufgrund der Akten.
+7
+Das Vormundschaftsamt führt das Sekretariat der Vormundschaftskommission.
+Es erlässt die schriftliche Begründung von deren Beschlüssen und vollzieht
+dieselben.
+8
+Im Übrigen gelten die Bestimmungen des Verwaltungsverfahrensgesetzes 1 .
+
+1
 
 § 67
 Vormundschaftskommission
@@ -1017,37 +506,22 @@ Sachverhalt von Amtes wegen ab und übermittelt dieser die Akten mit einem
 Antrag.
 4
 Die Vormundschaftskommission kann von sich aus oder auf Antrag die Akten
-ergänzen, Erhebungen vornehmen und betroffene Personen oder Drittpersonen
-vorladen.
-5
-Die unmittelbar betroffenen Personen sind von der Vormundschaftskommission
-persönlich anzuhören.
-6
-Die Vormundschaftskommission fasst ihre Beschlüsse aufgrund der Akten.
-7
-Das Vormundschaftsamt führt das Sekretariat der Vormundschaftskommission.
-Es erlässt die schriftliche Begründung von deren Beschlüssen und vollzieht
-dieselben.
-8
-Im Übrigen gelten die Bestimmungen des Verwaltungsverfahrensgesetzes 2 .
+1
+
+GS 24.293, SGS 180
+
+90 - 1.1.2013
+
 § 68
 Beizug von Sachverständigen
+1
 Die Vormundschaftsbehörde und die Aufsichtsbehörde für Vormundschaftswesen können Sachverständige beiziehen.
 2
 Private Sachverständige unterliegen derselben Pflicht zur Verschwiegenheit wie
 die Behörde, von der sie beigezogen werden.
 
-1
+III.
 
-1
-2
-
-GS 24.293, SGS 180
-GS 29.677, SGS 175
-
-89 - 1.9.2012
-
-211
 Entmündigung und Beiratschaft
 
 § 69
@@ -1063,6 +537,7 @@ Anhaltspunkte für das Vorliegen eines Entmündigungs oder Beiratschaftsgrundes
 bestehen, sind berechtigt, diese Fälle der Vormundschaftsbehörde anzuzeigen.
 § 70
 Entgegennahme von Anzeigen, Antragstellung
+1
 Die Vormundschaftsbehörde nimmt Anzeigen zur Einleitung eines Entmündigungs oder Beiratschaftsverfahrens entgegen.
 2
 Die Vormundschaftsbehörde hat dem Vormundschaftsamt unverzüglich Antrag
@@ -1070,7 +545,14 @@ zu stellen, wenn sie durch Anzeige oder durch eigene W ahrnehmung Kenntnis
 von einem Entmündigungs oder Beiratschaftsgrund erhält oder die betroffene
 Person das Begehren um Entmündigung bzw. Beiratschaft stellt. Der Antrag ist
 schriftlich begründet und unter Angabe der Beweismittel einzureichen.
+
 1
+
+GS 29.677, SGS 175
+
+11
+
+211
 
 § 71
 Untersuchung
@@ -1088,7 +570,6 @@ einer Begegnung über den Zustand der betroffenen Person ein Urteil zu bilden
 und über die W ahrnehmungen ein Protokoll zu führen.
 § 72
 Gutachten
-1
 Liegen Anhaltspunkte für eine psychische Störung oder für eine Suchterkrankung vor, kann das Vormundschaftsamt die Begutachtung der betroffenen Person durch Sachverständige anordnen.
 2
 Für die Begutachtung gelten die Bestimmungen über das Verfahren und die
@@ -1097,9 +578,7 @@ gerichtliche Beurteilung bei der Begutachtung im Falle fürsorgerischer Freiheit
 Verfügen die Kantonalen Krankenhäuser, insbesondere die Kantonalen Psychiatrischen Dienste, über Daten in psychiatrischen Vorakten über die zu begutachtende Person, so haben sie diese der mit der Begutachtung beauftragten
 Behörde oder Privatperson bekanntzugeben.
 
-21
-
-211
+1
 
 § 73
 Aktenübermittlung, Antragstellung
@@ -1117,7 +596,13 @@ b. die Ehegattin oder der Ehegatte, die eingetragene Partnerin oder der eingetra
 c. die Vormundschaftsbehörde, die den Antrag gestellt hat.
 § 75
 Kosten
-Die Kosten für Gutachten, Gangentschädigungen für Anhörungen, Übersetzungen, Publikationen usw. werden in Rechnung gestellt, sofern die Entmündigung oder die Beiratschaft angeordnet worden ist. Sie sind aus dem Vermögen
+Die Kosten für Gutachten, Gangentschädigungen für Anhörungen, Übersetzungen, Publikationen usw. werden in Rechnung gestellt, sofern die Entmündi90 - 1.1.2013
+
+12
+
+211
+
+gung oder die Beiratschaft angeordnet worden ist. Sie sind aus dem Vermögen
 der entmündigten oder verbeirateten Person zu bezahlen.
 § 76
 Aufhebung der Entmündigung und der Beiratschaft
@@ -1143,12 +628,6 @@ d. Beistandschaften, die Mündige betreffen.
 Die Vormundschaftsbehörden melden dem Vormundschaftsamt die vollziehbaren Entscheide über die Anordnung und Aufhebung von vorläufigen Entziehungen der Handlungsfähigkeit sowie von Beistandschaften, die Mündige betreffen.
 3
 Die Bezirksschreibereien haben einen elektronischen Zugriff auf diejenigen
-89 - 1.9.2012
-
-22
-
-211
-
 Daten des Vormundschaftsregisters, die sie zur Erfüllung ihrer gesetzlichen
 Aufgabe benötigen.
 4
@@ -1167,23 +646,26 @@ Führung der vormundschaftlichen Mandate
 
 § 78
 Inventaraufnahme
-Wo infolge Todesfalles ein Inventar durch die Bezirksschreiberei aufgenommen
+1
+W o infolge Todesfalles ein Inventar durch die Bezirksschreiberei aufgenommen
 wird, hat diese der Vormundschaftsbehörde zu Handen der Inhaberin oder des
 Inhabers des vormundschaftlichen Mandats eine Abschrift zuzustellen. Es ist in
+
+13
+
+211
+
 diesem Falle nur noch ein Inventar über diejenigen Vermögenswerte aufzunehmen (Artikel 398 Absatz 1 ZGB), die nicht im erbschaftsamtlichen Inventar
 aufgeführt sind.
 2
 Die Aufnahme eines Inventars im Sinne von Artikel 398 Absatz 3 ZGB erfolgt
 nach den Bestimmungen über das öffentliche Inventar des Erbrechts.
-
-1
-
 § 79
 Verwahrung von Wertsachen, Anlage von Bargeld
 1
 W ertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen sind unter
 der Aufsicht der Vormundschaftsbehörde bei einer Bank in Verwahrung zu
-geben, die dem Bundesgesetz über die Banken und Sparkassen1 unterstellt ist
+geben, die dem Bundesgesetz über die Banken und Sparkassen 1 unterstellt ist
 (Artikel 399 ZGB).
 2
 Bares Geld hat die Inhaberin oder der Inhaber des vormundschaftlichen Mandats zinstragend bei einer Bank anzulegen, die dem Bundesgesetz über die
@@ -1197,18 +679,6 @@ Rechnungsablage und Berichterstattung
 Inhalt der Rechnung
 1
 Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats legt alle zwei
-1
-2
-
-SR 952.0
-SR 952.0
-
-23
-
-211
-
-24
-
 Jahre nach Schluss des Kalenderjahres Rechnung ab. Die Rechnung enthält alle
 Einnahmen und Ausgaben der abgelaufenen zwei Jahre und eine Übersicht über
 den Bestand des Mündelvermögens. Alle Ausgaben sind zu belegen. Die Vormundschaftsbehörde kann, wenn sie es für notwendig erachtet, alljährliche
@@ -1221,10 +691,56 @@ Mandat stehenden Person, sofern diese gemäss Artikel 413 ZGB zur Rechnungsableg
 Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats hat bei der
 Rechnungsablegung der Vormundschaftsbehörde über die persönlichen Verhältnisse der unter dem vormundschaftlichen Mandat stehenden Person Bericht zu
 erstatten, auch dann, wenn keine Rechnung abzulegen ist.
+§ 81
+Prüfung und Genehmigung
+1
+Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats gibt die
+Rechnung spätestens Ende März der Vormundschaftsbehörde ab. Diese kann
+bei Vorliegen besonderer Gründe die Frist abkürzen oder verlängern.
+
+1
+2
+
+SR 952.0
+SR 952.0
+
+90 - 1.1.2013
+
+14
+
+211
+
+2
+
+Die Vormundschaftsbehörde prüft die Rechnung und fasst ihren Entscheid über
+deren Genehmigung bis spätestens Ende Juni.
+3
+Die Vormundschaftsbehörde kann in besonderen Fällen Private wie Buchhalterinnen oder Buchhalter, Treuhänderinnen oder Treuhänder usw. mit der Prüfung
+der Rechnung beauftragen. Für diese findet § 68 Absatz 2 dieses Gesetzes
+Anwendung.
+§ 82
+Schlussrechnung
+Die Schlussrechnung (Artikel 451 ZGB) ist innert 3 Monaten seit Beendigung
+des vormundschaftlichen Mandats abzulegen. Die Vormundschaftsbehörde kann
+diese Frist bei Vorliegen besonderer Gründe abkürzen oder verlängern.
+2
+Die Prüfung der Rechnung und der Entscheid über deren Genehmigung durch
+die Vormundschaftsbehörde erfolgen innert weiterer 3 Monate.
+
+1
+
+§ 83
+Beschwerde
+1
+Gegen den Entscheid der Vormundschaftsbehörde über die Genehmigung der
+Rechnung kann beim Vormundschaftsamt Beschwerde erhoben werden.
+2
+Zur Beschwerde sind berechtigt:
+a. die unter dem vormundschaftlichen Mandat stehende Person;
+b. nach deren Tod die Erben.
 
 C.
 
-211
 Kindesschutz
 
 § 84
@@ -1246,47 +762,20 @@ geeigneten Massnahmen zum Schutze des Kindes.
 2
 Liegt die Zuständigkeit für Kindes und Jugendschutzmassnahmen kraft Bundes
 oder kantonalem Recht bei einer anderen Behörde und ist diese zu einem rechtzeitigen Eingreifen nicht in der Lage, so sind die vormundschaftlichen Behörden
+
+1
+
+15
+
+211
+
+16
+
 befugt, sofort die nötigen vorsorglichen Massnahmen zu treffen. Sie sind verpflichtet, die getroffenen Massnahmen am nächstfolgenden Arbeitstag jener
 Behörde zu melden, die ordentlicherweise für vorsorgliche Massnahmen zuständig ist. Diese entscheidet nach Anhören der Parteien über den Fortbestand
 der Massnahmen.
 
-1
-
-§ 81
-Prüfung und Genehmigung
-1
-Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats gibt die
-Rechnung spätestens Ende März der Vormundschaftsbehörde ab. Diese kann
-bei Vorliegen besonderer Gründe die Frist abkürzen oder verlängern.
-2
-Die Vormundschaftsbehörde prüft die Rechnung und fasst ihren Entscheid über
-deren Genehmigung bis spätestens Ende Juni.
-3
-Die Vormundschaftsbehörde kann in besonderen Fällen Private wie Buchhalterinnen oder Buchhalter, Treuhänderinnen oder Treuhänder usw. mit der Prüfung
-der Rechnung beauftragen. Für diese findet § 68 Absatz 2 dieses Gesetzes
-Anwendung.
-§ 82
-Schlussrechnung
-Die Schlussrechnung (Artikel 451 ZGB) ist innert 3 Monaten seit Beendigung
-des vormundschaftlichen Mandats abzulegen. Die Vormundschaftsbehörde kann
-diese Frist bei Vorliegen besonderer Gründe abkürzen oder verlängern.
-2
-Die Prüfung der Rechnung und der Entscheid über deren Genehmigung durch
-die Vormundschaftsbehörde erfolgen innert weiterer 3 Monate.
-1
-
-§ 83
-Beschwerde
-Gegen den Entscheid der Vormundschaftsbehörde über die Genehmigung der
-Rechnung kann beim Vormundschaftsamt Beschwerde erhoben werden.
-2
-Zur Beschwerde sind berechtigt:
-a. die unter dem vormundschaftlichen Mandat stehende Person;
-b. nach deren Tod die Erben.
-
-1
-
-89 - 1.9.2012
+D.
 
 § 86
 
@@ -1308,13 +797,6 @@ Gegen die Entscheide des Vormundschaftsamtes über die Anordnung der
 Begutachtung und gegen die Entscheide der Vormundschaftskommission über
 die Entziehung der elterlichen Sorge kann beim Kantonsgericht (Abteilung
 Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
-
-25
-
-211
-
-§ 87
-
 Entziehung der elterlichen Sorge durch die
 Vormundschaftsbehörde
 1
@@ -1325,17 +807,8 @@ Gegen die Entscheide der Vormundschaftsbehörde kann beim Vormundschaftsamt Besc
 3
 Gegen die Entscheide des Vormundschaftsamtes kann beim Kantonsgericht
 (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
-§ 88
-Wiederherstellung der elterlichen Sorge
-Das Verfahren der Entziehung der elterlichen Sorge findet sinngemäss Anwendung für deren Wiederherstellung.
-§ 89
-Pflegekinderwesen
-W er ein Kind, welches das 18. Altersjahr noch nicht vollendet hat, zur Familienpflege im Sinne von Artikel 4 Absatz 1 der Bundesverordnung vom 19. Oktober
-1977 1 über die Aufnahme von Kindern zur Pflege und Adoption aufnimmt, bedarf
-der Bewilligung und untersteht der Aufsicht.
 
-D.
-
+211
 Fürsorgerische Freiheitsentziehung
 
 § 90
@@ -1354,7 +827,6 @@ diesen Entscheid aufzuheben.
 Die Aufsichtsbehörde für Vormundschaftswesen ist hinsichtlich der Einleitung
 und Durchführung des Verfahrens der fürsorgerischen Freiheitsentziehung nicht
 an Weisungen der vorgesetzten Behörden gebunden.
-
 1
 
 § 91
@@ -1362,17 +834,24 @@ Anzeige
 Personen, die einer amtlichen oder beruflichen Schweigepflicht unterstehen und
 die in ihrer amtlichen oder beruflichen Tätigkeit von Fällen Kenntnis erhalten, in
 denen sich eine fürsorgerische Freiheitsentziehung aufdrängt, sind berechtigt,
+diese Fälle der Vormundschaftsbehörde und der Aufsichtsbehörde für Vormundschaftswesen anzuzeigen.
+
+§ 87
+
+§ 88
+Wiederherstellung der elterlichen Sorge
+Das Verfahren der Entziehung der elterlichen Sorge findet sinngemäss Anwendung für deren Wiederherstellung.
+§ 89
+Pflegekinderwesen
+W er ein Kind, welches das 18. Altersjahr noch nicht vollendet hat, zur Familienpflege im Sinne von Artikel 4 Absatz 1 der Bundesverordnung vom 19. Oktober
+1977 1 über die Aufnahme von Kindern zur Pflege und Adoption aufnimmt, bedarf
+der Bewilligung und untersteht der Aufsicht.
 1
 
 SR 211.222.338
 
-89 - 1.9.2012
+90 - 1.1.2013
 
-26
-
-211
-
-diese Fälle der Vormundschaftsbehörde und der Aufsichtsbehörde für Vormundschaftswesen anzuzeigen.
 § 92
 
 Fürsorgerische Freiheitsentziehung im ordentlichen Verfahren,
@@ -1399,7 +878,13 @@ Das Vormundschaftsamt ordnet die Begutachtung an. Nötigenfalls weist es die
 betroffene Person hierzu aufgrund eines ärztlichen Einweisungszeugnisses in
 eine Klinik ein. In diesem Falle gelten die Bestimmungen über die vorsorgliche
 Anordnung der fürsorgerischen Freiheitsentziehung sinngemäss.
+
+17
+
+211
+
 3
+
 Verfügen die Kantonalen Krankenhäuser, insbesondere die Kantonalen Psychiatrischen Dienste, über Daten in psychiatrischen Vorakten über die zu begutachtende Person, so haben sie diese der mit der Begutachtung beauftragten
 Behörde oder Privatperson bekanntzugeben.
 § 94
@@ -1417,18 +902,15 @@ auf eine unmittelbar vorausgegangene Untersuchung stützt.
 3
 Die betroffene Person ist spätestens innert 24 Stunden seit der Unterbringung
 oder Zurückbehaltung in einer Anstalt von der Aufsichtsbehörde für Vormundschaftswesen persönlich anzuhören und sie ist mündlich und schriftlich darauf
-1
-
-27
-
-211
-
 hinzuweisen, dass sie beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erheben kann.
 4
 Verfügungen über die vorsorgliche fürsorgerische Freiheitsentziehung und über
 die Entlassung vorsorglich untergebrachter oder zurückbehaltener Personen
 können mündlich eröffnet und begründet werden. In diesen Fällen sind sie
 innerhalb der nächsten 48 Stunden schriftlich zu bestätigen und zu begründen.
+
+1
+
 § 96
 Vorsorgliche fürsorgerische Freiheitsentziehung, Dauer
 Die vorsorglich in einer Anstalt untergebrachte oder zurückbehaltene Person wird
@@ -1444,8 +926,15 @@ Entscheide nötigenfalls polizeiliche Hilfe beanspruchen.
 Entlassung
 1
 Das Vormundschaftsamt und jedes Mitglied der Vormundschaftskommission ist
-bei vorsorglicher fürsorgerischer Freiheitsentziehung zuständig für die Entlassung, ansonsten ist die Vormundschaftskommission zuständig.
-2
+bei vorsorglicher fürsorgerischer Freiheitsentziehung zuständig für die Entlas-
+
+90 - 1.1.2013
+
+18
+
+211
+
+sung, ansonsten ist die Vormundschaftskommission zuständig.
 Die Anstaltsleitung überprüft laufend, ob die Voraussetzungen für die fürsorgerische Freiheitsentziehung noch erfüllt sind. Ist dies nicht der Fall, so stellt sie der
 Aufsichtsbehörde für Vormundschaftswesen Antrag auf Entlassung.
 3
@@ -1459,6 +948,8 @@ zuständige Behörde weiter.
 5
 Über Entlassungsanträge und Entlassungsgesuche ist raschmöglichst zu
 entscheiden.
+2
+
 § 99
 Kosten
 1
@@ -1466,17 +957,11 @@ Die Kosten des Einweisungszeugnisses (§§ 93 Absatz 2, 95 Absatz 2 dieses
 Gesetzes) und der Begutachtung (§ 93 Absatz 1 dieses Gesetzes) sowie die
 Kosten für Gangentschädigungen für Anhörungen, Übersetzungen, polizeiliche
 Hilfe usw., die im Rahmen des Verfahrens der fürsorgerischen Freiheitsentziehung entstehen, werden der betroffenen Person überbunden. W ird das Verfahren
-eingestellt oder erweist sich aufgrund richterlicher Feststellung, dass die An89 - 1.9.2012
-
-28
-
-211
-
-ordnung der fürsorgerischen Freiheitsentziehung von Anfang an ungerechtfertigt
+eingestellt oder erweist sich aufgrund richterlicher Feststellung, dass die Anordnung der fürsorgerischen Freiheitsentziehung von Anfang an ungerechtfertigt
 war, werden die Kosten durch den Kanton übernommen.
 2
 Die Kosten des Anstaltsaufenthaltes im Rahmen des Vollzugs der fürsorgerischen Freiheitsentziehung gehen zulasten der betroffenen Person. Sie werden
-durch die Wohnsitzgemeinde der betroffenen Person oder, bei ausserkantonalem
+durch die W ohnsitzgemeinde der betroffenen Person oder, bei ausserkantonalem
 W ohnsitz, durch den Kanton übernommen, wenn sich aufgrund richterlicher
 Feststellung erweist, dass die Anordnung der fürsorgerischen Freiheitsentziehung ungerechtfertigt war.
 3
@@ -1493,7 +978,13 @@ erhoben werden.
 Ist die Freiheitsentziehung als vorsorgliche Massnahme gemäss § 95 dieses
 Gesetzes angeordnet worden, so ist die präsidierende Person des Kantonsgerichts (Abteilung Verfassungs und Verwaltungsrecht) zuständig.
 3
-Die Beschwerde hemmt die Vollstreckung des Entscheids nicht. Das Vormundschaftsamt kann ihr jedoch aufschiebende W irkung erteilen. Sobald die Beschwerde beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht)
+Die Beschwerde hemmt die Vollstreckung des Entscheids nicht. Das Vormund-
+
+19
+
+211
+
+schaftsamt kann ihr jedoch aufschiebende W irkung erteilen. Sobald die Beschwerde beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht)
 eingegangen ist, ist dessen präsidierende Person zur Erteilung der aufschiebenden W irkung zuständig. Sie kann andere vorsorgliche Massnahmen treffen.
 4
 Das Verfahren richtet sich nach Artikel 397e Ziffer 5 und Artikel 397f ZGB sowie
@@ -1512,11 +1003,6 @@ kann beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde
 Steht der Kostenentscheid im Zusammenhang mit einer vorsorglichen fürsorgerischen Freiheitsentziehung, ist die präsidierende Person des Kantonsgerichts (Abteilung Verfassungs und Verwaltungsrecht) zuständig.
 3
 Zur Beschwerde sind berechtigt:
-
-29
-
-211
-
 a. die betroffene Person;
 b. die Volkswirtschafts und Sanitätsdirektion;
 c. die W ohnsitzgemeinde der betroffenen Person.
@@ -1532,16 +1018,11 @@ W ohnsitz der betroffenen Person über den Zeitpunkt der Entlassung der Person,
 gegen die eine fürsorgerische Freiheitsentziehung im ordentlichen Verfahren
 angeordnet worden ist.
 
-1
+20
 
-E.
+211
 
-Verantwortlichkeit
-
-§ 103
-Verantwortlichkeit
-1
-W ird der Schaden, für den die Inhaberin oder der Inhaber eines vormundschaftlichen Mandats und die Mitglieder der Vormundschaftsbehörde verantwortlich sind, nicht gedeckt, so haftet für den Ausfall vorerst die beteiligte Einwohnergemeinde (Artikel 427 Absatz 2 ZGB).
+schaftlichen Mandats und die Mitglieder der Vormundschaftsbehörde verantwortlich sind, nicht gedeckt, so haftet für den Ausfall vorerst die beteiligte Einwohnergemeinde (Artikel 427 Absatz 2 ZGB).
 2
 Keine Haftbarkeit der Einwohnergemeinde besteht bei Einsetzung eines Familienrates (Artikel 362 - 366 ZGB).
 3
@@ -1561,16 +1042,22 @@ Zuständigkeiten
 § 104
 Gemeinderat
 Der Gemeinderat der Wohnsitzgemeinde ist zuständig für:
-89 - 1.9.2012
-
-30
-
-211
-
 a. das Erheben der Klage auf Vollziehung von Auflagen, welche die Gemeinde
 betreffen (Artikel 482 Absatz 1 ZGB);
 b. die Stellung des Begehrens um Verschollenerklärung (Artikel 550 Absatz 1
 ZGB).
+
+1
+
+E.
+
+Verantwortlichkeit
+
+§ 103
+Verantwortlichkeit
+1
+W ird der Schaden, für den die Inhaberin oder der Inhaber eines vormund90 - 1.1.2013
+
 § 105
 Bezirksschreiberei
 Die Bezirksschreiberei ist zuständig für:
@@ -1584,6 +1071,13 @@ der Erbschaftsverwaltung (Artikel 551 - 554 ZGB);
 f. den Erbenruf (Artikel 555 Absatz 1 ZGB);
 g. die Eröffnung von letztwilligen Verfügungen sowie von Ehe- und Erbverträgen
 (Artikel 556 - 558 ZGB);
+
+21
+
+211
+
+22
+
 h. die Ausstellung der Erbenbescheinigung (Artikel 559 Absatz 1 ZGB);
 i. die Entgegennahme von Erbschaftsausschlagungen und Anordnung weiterer
 Massnahmen (Artikel 570, 574 - 576 ZGB);
@@ -1603,9 +1097,7 @@ s. die Bestimmung des Anrechnungswertes bei Grundstücken in der Erbteilung
 t. die Aufbewahrung von Vermögensverträgen (Artikel 25 PartG);
 u. die Eröffnung von Vermögensverträgen (Artikel 25 PartG).
 
-31
-
-211
+B.
 
 § 106
 Justiz-, Polizei- und Militärdirektion
@@ -1621,14 +1113,41 @@ Regierungsrat
 Der Regierungsrat ist zuständig für die Beurteilung von Beschwerden gegen
 Verfügungen der Bezirksschreibereien im Erbschaftswesen.
 
-32
+90 - 1.1.2013
 
 211
+Massregeln zur Sicherung der Erbschaft
 
+§ 108
+Todesmeldung
+1
+Das Zivilstandsamt, das den Tod einer zuletzt im Kanton Basel-Landschaft
+wohnhaften Person verurkundet, teilt den Todesfall unverzüglich der zuständigen
+Bezirksschreiberei mit. Die gleiche Pflicht obliegt dem Zivilstandsamt, das die
+Verschollenerklärung einer zuletzt im Kanton Basel-Landschaft wohnhaften
+Person verurkundet. Das Zivilstandsamt ist zudem bei der Ermittlung der gesetzlichen Erbinnen und Erben behilflich, sofern es persönlichen Kontakt mit Angehörigen oder sonstigen Personen im Zusammenhang mit dem Todesfall hat.
+2
+Der Einwohnergemeinde des letzten W ohnsitzes einer verstorbenen Person
+obliegt die Meldepflicht gemäss Absatz 1, sofern der Tod von einem Zivilstandsamt ausserhalb des Kantons Basel-Landschaft verurkundet wurde.
+3
+Nimmt die Einwohnergemeinde des letzten W ohnsitzes einer verstorbenen
+Person die Anzeige eines Todesfalls entgegen, hat sie diesen unverzüglich der
+zuständigen Bezirksschreiberei zu melden. Sie ist zudem bei der Ermittlung der
+gesetzlichen Erbinnen und Erben behilflich.
+
+§ 109
+Siegelung und Vorgehen bei ausserordentlichen Todesfällen
+Eine Siegelung der Erbschaft ist ohne Verzug durch die Bezirksschreiberei
+vorzunehmen:
+a. wenn eine Erbin oder ein Erbe dauernd und ohne Vertretung abwesend ist,
+b. wenn eine Erbin oder ein Erbe die Siegelung der Erbschaft ausdrücklich
+verlangt,
 c. wenn die Erbschaftsgläubigerinnen oder Erbschaftsgläubiger es zur Sicherung ihrer Forderungen verlangen und sie die Gefahr der Benachteiligung
 glaubhaft machen.
-2
 
+1
+
+2
 Bei ausserordentlichen Todesfällen nimmt die Polizei Basel-Landschaft, die
 Untersuchungsrichterin oder der Untersuchungsrichter die Siegelung vor und
 erteilt den Auftrag, die Räumlichkeiten zu Lasten der Erbschaft zu reinigen.
@@ -1647,42 +1166,14 @@ c. einer ausserkantonalen Behörde.
 
 1
 
+23
+
+211
+
 4
 
-B.
-
-Massregeln zur Sicherung der Erbschaft
-
-§ 108
-Todesmeldung
-Das Zivilstandsamt, das den Tod einer zuletzt im Kanton Basel-Landschaft
-wohnhaften Person verurkundet, teilt den Todesfall unverzüglich der zuständigen
-Bezirksschreiberei mit. Die gleiche Pflicht obliegt dem Zivilstandsamt, das die
-Verschollenerklärung einer zuletzt im Kanton Basel-Landschaft wohnhaften
-Person verurkundet. Das Zivilstandsamt ist zudem bei der Ermittlung der gesetzlichen Erbinnen und Erben behilflich, sofern es persönlichen Kontakt mit Angehörigen oder sonstigen Personen im Zusammenhang mit dem Todesfall hat.
-2
-Der Einwohnergemeinde des letzten Wohnsitzes einer verstorbenen Person
-obliegt die Meldepflicht gemäss Absatz 1, sofern der Tod von einem Zivilstandsamt ausserhalb des Kantons Basel-Landschaft verurkundet wurde.
-3
-Nimmt die Einwohnergemeinde des letzten Wohnsitzes einer verstorbenen
-Person die Anzeige eines Todesfalls entgegen, hat sie diesen unverzüglich der
-zuständigen Bezirksschreiberei zu melden. Sie ist zudem bei der Ermittlung der
-gesetzlichen Erbinnen und Erben behilflich.
-1
-
-§ 109
-Siegelung und Vorgehen bei ausserordentlichen Todesfällen
-1
-Eine Siegelung der Erbschaft ist ohne Verzug durch die Bezirksschreiberei
-vorzunehmen:
-a. wenn eine Erbin oder ein Erbe dauernd und ohne Vertretung abwesend ist,
-b. wenn eine Erbin oder ein Erbe die Siegelung der Erbschaft ausdrücklich
-verlangt,
-
-89 - 1.9.2012
-
 Die Bezirksschreiberei nimmt das Inventar nach den in Artikel 581 ZGB für das
-öffentliche Inventar enthaltenen Vorschriften auf. Wenn nötig zieht sie weitere
+öffentliche Inventar enthaltenen Vorschriften auf. W enn nötig zieht sie weitere
 Sachverständige bei.
 5
 Die Inventaraufnahme ist den Erbinnen und Erben anzukündigen.
@@ -1693,49 +1184,13 @@ Alle Personen, die über die Vermögensverhältnisse der verstorbenen Person
 Auskunft geben können oder die deren Vermögensstücke besitzen (z.B. Erbin
 oder Erbe; Hausgenossinnen oder Hausgenossen der verstorbenen Person;
 Personen, die Vermögensstücke der verstorbenen Person verwalten oder verwahren), sind auf Anfrage der Bezirksschreiberei zur wahrheitsgemässen Auskunft und zur Ablieferung der Nachlassaktiven verpflichtet.
-§ 111
-Eröffnung von Ehe-, Erb- und Vermögensverträgen
-Behörden, die Ehe- und Erbverträge sowie Vermögensverträge nach PartG
-aufbewahren, haben diese beim Tod der Erblasserin oder des Erblassers unverzüglich der zuständigen Bezirksschreiberei einzuliefern.
-2
-Die Bezirksschreiberei eröffnet diejenigen Bestimmungen der Ehe- und Erbverträge sowie der Vermögensverträge nach PartG, die diesen Erbgang betreffen.
-1
 
-C.
-
-Öffentliches Inventar
-
-§ 112
-Verfahren
-Das Begehren um Aufnahme eines öffentlichen Inventars ist bei der Bezirksschreiberei mündlich oder schriftlich zu stellen.
-
-1
-
-33
+24
 
 211
 
-2
-
-Sofern in einem solchen Falle bereits ein Inventar nach § 110 dieses Gesetzes
-aufgenommen worden ist, so gilt dieses als öffentliches Inventar, andernfalls hat
-die Aufnahme des Inventars durch die Bezirksschreiberei sofort zu erfolgen.
-
-§ 113
-Vermögensverwaltung
-1
-Die Bezirksschreiberei oder die von ihr bestellte Erbschaftsverwaltung trifft die
-nötigen sichernden Massnahmen und hat die Verwaltung nach Massgabe des
-ZGB bis zur Entscheidung der Erbinnen und Erben über die Annahme der Erbschaft zu führen.
-2
-Fahrnisgegenstände, die leicht entwendet werden könnten, bares Geld und
-W ertpapiere sind nach ihrer Aufzeichnung im Inventar an sicherem Orte aufzubewahren. Grössere Barbeträge sind zu Gunsten der Erbmasse verzinslich
-anzulegen.
-3
-Fahrnisgegenstände, deren Aufbewahrung Kosten oder Schaden verursachen
-würde, oder die raschem Verderben oder der Entwertung ausgesetzt sein würden, sind öffentlich zu versteigern, sofern die Erbinnen oder Erben nicht anders
-verfügen.
 4
+
 Grundstücke können mit Einwilligung sämtlicher Erbinnen oder Erben sofort
 veräussert werden.
 5
@@ -1747,7 +1202,6 @@ Publikationsorganen aufzufordern, sich zu melden (Artikel 555 ZGB). Die Bezirkss
 Abklärungen vor.
 § 114
 Rechnungsruf
-1
 Die Bezirksschreiberei macht den Rechnungsruf (Artikel 582 ZGB) im Amtsblatt
 und nötigenfalls in weiteren Publikationsorganen bekannt.
 2
@@ -1756,16 +1210,54 @@ Publikation.
 3
 Jeder Ansprecherin oder jedem Ansprecher ist auf Verlangen und auf Kosten
 der Erbschaft eine Bescheinigung über die erfolgte Anmeldung auszuhändigen.
+
+1
+
+§ 111
+Eröffnung von Ehe-, Erb- und Vermögensverträgen
+Behörden, die Ehe- und Erbverträge sowie Vermögensverträge nach PartG
+aufbewahren, haben diese beim Tod der Erblasserin oder des Erblassers unverzüglich der zuständigen Bezirksschreiberei einzuliefern.
+2
+Die Bezirksschreiberei eröffnet diejenigen Bestimmungen der Ehe- und Erbverträge sowie der Vermögensverträge nach PartG, die diesen Erbgang betreffen.
+
+1
+
+C.
+
+Öffentliches Inventar
+
+§ 112
+Verfahren
+Das Begehren um Aufnahme eines öffentlichen Inventars ist bei der Bezirksschreiberei mündlich oder schriftlich zu stellen.
+2
+Sofern in einem solchen Falle bereits ein Inventar nach § 110 dieses Gesetzes
+aufgenommen worden ist, so gilt dieses als öffentliches Inventar, andernfalls hat
+die Aufnahme des Inventars durch die Bezirksschreiberei sofort zu erfolgen.
+
 § 115
 Fristverlängerung
 W ird die Frist für die Erklärung über den Erwerb der Erbschaft gemäss Artikel
 587 ZGB verlängert, kommt dies nicht den säumigen Gläubigerinnen oder Gläubigern zugute.
 
-89 - 1.9.2012
+1
 
-34
+§ 113
+Vermögensverwaltung
+Die Bezirksschreiberei oder die von ihr bestellte Erbschaftsverwaltung trifft die
+nötigen sichernden Massnahmen und hat die Verwaltung nach Massgabe des
+ZGB bis zur Entscheidung der Erbinnen und Erben über die Annahme der Erbschaft zu führen.
+2
+Fahrnisgegenstände, die leicht entwendet werden könnten, bares Geld und
+W ertpapiere sind nach ihrer Aufzeichnung im Inventar an sicherem Orte aufzubewahren. Grössere Barbeträge sind zu Gunsten der Erbmasse verzinslich
+anzulegen.
+3
+Fahrnisgegenstände, deren Aufbewahrung Kosten oder Schaden verursachen
+würde, oder die raschem Verderben oder der Entwertung ausgesetzt sein würden, sind öffentlich zu versteigern, sofern die Erbinnen oder Erben nicht anders
+verfügen.
 
-211
+1
+
+90 - 1.1.2013
 
 § 116
 Erwerb durch das Gemeinwesen
@@ -1783,22 +1275,43 @@ bei der Teilung mitzuwirken wenn:
 a. eine Erbin oder ein Erbe nicht handlungsfähig ist;
 b. eine Erbin oder ein Erbe unbekannt abwesend ist, ohne eine Vermögensverwaltung bestellt zu haben;
 c. eine Erbin oder ein Erbe die Mitwirkung der Bezirksschreiberei verlangt.
-
 § 118
 Zerstückelungsverbot für Grundstücke
-Für Grundstücke ausserhalb der Bauzonen sowie für W ald- und Rebgrundstücke
-gilt bei Erbteilungen das Zerstückelungsverbot von § 144 dieses Gesetzes.
+Für Grundstücke ausserhalb der Bauzonen sowie für Wald- und Rebgrundstücke
 
+25
+
+211
+
+gilt bei Erbteilungen das Zerstückelungsverbot von § 144 dieses Gesetzes.
 § 119
 Schätzung von Grundstücken
-1
 Die Bezirksschreiberei stellt bei Erbteilungen in Form einer anfechtbaren Verfügung den Anrechnungswert für Grundstücke fest (Artikel 618 ff. ZGB).
 2
 Gegen diese Schätzung kann innert zehn Tagen beim Regierungsrat Beschwerde erhoben werden.
 3
 Nötigenfalls können Sachverständige beigezogen werden.
 
+1
+
+26
+
+§ 124
+Justiz-, Polizei- und Militärdirektion
+1
+Die Justiz-, Polizei- und Militärdirektion ist zuständig für die:
+a. Verwahrung, Versteigerung und Verwertung von Fundgegenständen (Artikel
+721 ZGB),
+b. Bewilligung der öffentlichen Versteigerung von Fundgegenständen (Artikel
+721 Absatz 2 ZGB),
+c. die Überwachung der Auslosung von Anleihenstiteln (Artikel 882 ZGB),
+d. die Bewilligung zur Vornahme von Viehverpfändungen (Artikel 885 ZGB),
+e. die Bewilligung zum Betrieb eines Pfandleihgewerbes (Artikel 907 ZGB).
+2
+
 E.
+
+Das Nähere über das Fundwesen regelt der Regierungsrat.
 
 Erbschaftsanfall an Gemeinwesen
 
@@ -1808,12 +1321,10 @@ Hinterlässt die Erblasserin oder der Erblasser im Sinne von Artikel 466 ZGB
 keine erbberechtigten Personen, so fällt die Erbschaft zu 50% an die Einwohnergemeinde des letzten W ohnsitzes der Erblasserin oder des Erblassers und zu
 50% an den Kanton.
 
-35
-
-211
-
 Sechster Teil: Sachenrecht
 A.
+
+211
 
 Zuständigkeiten
 
@@ -1834,23 +1345,18 @@ d. die Vornahme von Viehverpfändungen (Artikel 885 Absatz 3 ZGB).
 
 1
 
-§ 124
-Justiz-, Polizei- und Militärdirektion
-Die Justiz-, Polizei- und Militärdirektion ist zuständig für die:
-a. Verwahrung, Versteigerung und Verwertung von Fundgegenständen (Artikel
-721 ZGB),
-b. Bewilligung der öffentlichen Versteigerung von Fundgegenständen (Artikel
-721 Absatz 2 ZGB),
-c. die Überwachung der Auslosung von Anleihenstiteln (Artikel 882 ZGB),
-d. die Bewilligung zur Vornahme von Viehverpfändungen (Artikel 885 ZGB),
-e. die Bewilligung zum Betrieb eines Pfandleihgewerbes (Artikel 907 ZGB).
+90 - 1.1.2013
 
-1
+B.
 
-36
+Bestandteile und Zugehör, herrenloses Land
 
-211
-
+§ 125
+Bestandteile
+Als Bestandteile einer unbeweglichen Sache im Sinne von Artikel 642 Absatz 2
+ZGB (Ortsgebrauch) sind zu betrachten:
+a. bei Grundstücken, die darauf wachsenden Pflanzen und deren Früchte,
+solange sie mit dem Grundstück verbunden bleiben;
 b. bei Gebäuden, was mit denselben niet- und nagelfest verbunden ist und von
 denselben ohne Beschädigung nicht abgetrennt werden kann, wie eingemauerte Schränke, mit dem Gebäude verbundene Einrichtungen von Triebwerken
 (W asserräder, Turbinen, Transmissionen), nicht transportable Pressen,
@@ -1859,7 +1365,6 @@ Feuermauer in feste Verbindung gebrachte Öfen und Herde, Ventilatoren,
 elektrische Leitungen, Gas- und W asserleitungen, Beleuchtungseinrichtungen usw.
 § 126
 Zugehör
-1
 Als Zugehör im Sinne von Artikel 644 und 645 ZGB (Ortsgebrauch) sind zu
 betrachten:
 a. bei Grundstücken, die auf denselben vorhandenen und für sie bestimmten
@@ -1871,6 +1376,13 @@ ausgehängt sind, Hausglocken, Storen, Vorhangstangen, angepasste Bodenbeläge, 
 oder mit einer Feuermauer in feste Verbindung gebrachte Öfen und Herde
 vorhanden sind, Waschmaschinen und W aschtröge, Fasslager und Gestelle
 in Kellern, vorrätige Ziegel usw.;
+
+1
+
+27
+
+211
+
 c. bei Fabriken und andern gewerblichen Betrieben, die darin befindlichen und
 ihrer Konstruktion nach für das W erk berechneten, wenn auch nicht damit
 verbundenen Vorrichtungen und die dazu gehörenden Gerätschaften und
@@ -1879,46 +1391,19 @@ W erkzeuge.
 
 Die Verfügung über eine Sache bezieht sich, wenn keine Ausnahme gemacht
 wird, auch auf ihre Zugehör.
-
-Das Nähere über das Fundwesen regelt der Regierungsrat.
-
 § 127
 Herrenloses Land
 Herrenloses Land fällt in das Eigentum der Einwohnergemeinde, wo es sich
 befindet (Artikel 664 Absatz 3 ZGB).
 
-B.
-
 C.
 
-2
-
-Bestandteile und Zugehör, herrenloses Land
-
-§ 125
-Bestandteile
-Als Bestandteile einer unbeweglichen Sache im Sinne von Artikel 642 Absatz 2
-ZGB (Ortsgebrauch) sind zu betrachten:
-a. bei Grundstücken, die darauf wachsenden Pflanzen und deren Früchte,
-solange sie mit dem Grundstück verbunden bleiben;
+Nachbarrecht
 
 § 128
 Grabungen und Bauten
 In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften des
 Raumplanungs- und Baugesetzes vom 8. Januar 1998 1 anzuwenden.
-
-1
-
-89 - 1.9.2012
-
-Nachbarrecht
-
-GS 33.289, SGS 400
-
-37
-
-211
-
 § 129
 Nachbarliche Zutrittsrechte
 Die Nachbarschaft hat das Betreten oder die vorübergehende Benützung ihres
@@ -1932,7 +1417,6 @@ benützt werden.
 3
 W er ein solches Recht ausüben will, muss der Nachbarschaft oder der Eigentümerschaft des Leitungsgeländes sein Vorhaben rechtzeitig und gehörig anzeigen
 und einen allfälligen Schaden ersetzen.
-
 1
 
 § 130
@@ -1942,15 +1426,27 @@ Grünhecken dürfen gegen den W illen der nachbarlichen Grundeigentümerschaft n
 dreifache Distanz von derselben gehalten werden.
 2
 Für andere Einfriedungen gelten die Bestimmungen des Raumplanungs- und
-Baugesetzes vom 8. Januar 1998 1 (RBG).
+Baugesetzes vom 8. Januar 1998 2 (RBG).
 § 131
 Pflanzen
 1
 Zwergobstbäume, andere Gartenbäume, Ziersträucher, kleine Zierbäume sowie
+1
+2
+
+GS 33.289, SGS 400
+GS 33.289, SGS 400
+
+90 - 1.1.2013
+
+28
+
+211
+
 Reben dürfen nicht näher als einen halben Meter von der Nachbargrenze entfernt
 gepflanzt werden.
 2
-Einzelne Waldbäume, grosse Zierbäume (wie Pappeln, Kastanienbäume und
+Einzelne W aldbäume, grosse Zierbäume (wie Pappeln, Kastanienbäume und
 dergleichen), sowie Nussbäume dürfen auf öffentlichen Plätzen und in privaten
 Gartenanlagen um W ohnhäuser nicht näher als sechs Meter von der Nachbargrenze entfernt gepflanzt werden.
 3
@@ -1963,24 +1459,11 @@ wird, zu dulden. Sie hat aber ein Recht auf die an den überragenden Ästen
 wachsenden Früchte (Anries).
 § 132
 Wald
+1
 Soweit W ald an W ald grenzt, ist die Marchlinie auf einen halben Meter nach
 jeder Seite hin offen zu halten. Dieser Abstand gilt auch für Neuanpflanzungen
 von W ald gegenüber bestehendem W ald einer anderen Eigentümerschaft.
-
-1
-
-1
-
-GS 33.289, SGS 400
-
-89 - 1.9.2012
-
-38
-
-211
-
 2
-
 Soweit W ald an Kulturland grenzt, ist für neue W aldanlagen auf bisher landwirtschaftlich genutztem Boden ein Abstand von sechs Metern von den Nachbargrundstücken, gegenüber Reben ein solcher von zehn Metern einzuhalten.
 § 133
 Abweichende Vereinbarungen, Klage auf Beseitigung
@@ -1994,6 +1477,7 @@ können nur während zehn Jahren seit der Pflanzung angehoben werden.
 
 § 134
 Bäume längs öffentlicher Strassen und Plätze
+1
 Gegenüber Kantons- und Gemeindestrassen soll die Entfernung der Bäume
 vier Meter vom Strassenrand betragen; Ausnahmen können durch die Bau- und
 Umweltschutzdirektion bzw. durch den Gemeinderat gestattet werden. Der
@@ -2003,10 +1487,14 @@ Kanton und Gemeinden sind berechtigt, öffentlichen Strassen und Plätzen
 entlang Bäume zu pflanzen, auch wenn die in § 131 und § 132 dieses Gesetzes
 vorgeschriebenen Abstände von den Nachbargrundstücken nicht vorhanden
 sind.
-1
+
+29
+
+211
 
 § 135
 Fahr- und Wenderecht für landwirtschaftliche Maschinen
+1
 Sofern es aufgrund der örtlichen Situation notwendig ist, ist es auf offenem Feld
 für die landwirtschaftliche Bewirtschaftung (pflügen, säen, ernten usw.) gestattet,
 das anstossende Grundstück auf der Längsseite mit landwirtschaftlichen Maschinen zu befahren und mit diesen an der Schmalseite des Nachbargrundstücks auf
@@ -2014,19 +1502,15 @@ einem Abschnitt bis zu dreieinhalb Meter zu wenden.
 2
 Dieses Fahr- und W enderecht ist in einer W eise und zu einer Zeit auszuüben,
 dass möglichst wenig Schaden entsteht.
-1
-
 § 136
 Winterweg
 1
-Das W interwegrecht besteht, wenn nicht besondere Verträge etwas Abweichendes festsetzen, von Mitte November bis Mitte März.
+Das Winterwegrecht besteht, wenn nicht besondere Verträge etwas Abweichendes festsetzen, von Mitte November bis Mitte März.
 2
 Es ist in einer W eise und zu einer Zeit auszuüben, dass möglichst wenig Schaden entsteht.
 
-39
 D.
 
-211
 Öffentlich-rechtliche Eigentumsbeschränkungen
 
 § 137
@@ -2037,11 +1521,27 @@ zu dulden, dass auf ihren Grundstücken oder an deren Grenzen Vermessungszeichen
 Die Kennzeichnung der Lagefixpunkte der Kategorie 1 und 2 ist auf Anmeldung
 der Vermessungsaufsicht im Grundbuch anzumerken.
 
-40
+30
 
 211
 
-gungen oder anderen Unternehmungen des allgemeinen W ohls besteht zugunsten von Gemeinden und Kanton das Recht auf Enteignung. Das Verfahren richtet
+verschlossen sind. Unter ständigen Einfriedigungen sind nur dauerhafte, speziell
+zur Abhaltung von Menschen bestimmte Einfriedigungen zu verstehen, nicht aber
+blosse Stangenzäune und einfache Drahtzäune, wie sie z.B. auf W eiden zur
+Zurückhaltung des Viehs dienen.
+§ 140
+Quellenrecht
+Die Fortleitung von Quell- oder Grundwasser über die Grenzen des Grundstückes hinaus, in welchem es aus dem Boden gewonnen wird, ist untersagt,
+wenn dadurch die öffentlichen W asserversorgungen im Kantonsgebiet benachteiligt werden.
+2
+Zur Fortleitung von Quell- oder Grundwasser aus dem Kantonsgebiet hinaus
+bedarf es der Bewilligung des Regierungsrates. Diese Bewilligung ist auf längstens zwanzig Jahre zu erteilen, kann aber erneuert werden.
+
+1
+
+§ 141
+Enteignung von Quellen
+Für den Anspruch auf Abtretung von Quellen und dergleichen zu W asserversorgungen oder anderen Unternehmungen des allgemeinen W ohls besteht zugunsten von Gemeinden und Kanton das Recht auf Enteignung. Das Verfahren richtet
 sich nach dem Gesetz vom 19. Juni 1950 1 über die Enteignung.
 
 1
@@ -2063,23 +1563,6 @@ Die Befugnis zum Betreten fremden Grundeigentums erstreckt sich jedoch nicht
 auf Grundstücke, welche in Verbindung mit Gebäuden stehen und mit diesen
 eingefriedet sind, ferner nicht auf Grundstücke, welche dem Eintritt fremder
 Personen überhaupt durch Mauern, Gitter oder andere ständige Einfriedigungen
-verschlossen sind. Unter ständigen Einfriedigungen sind nur dauerhafte, speziell
-zur Abhaltung von Menschen bestimmte Einfriedigungen zu verstehen, nicht aber
-blosse Stangenzäune und einfache Drahtzäune, wie sie z.B. auf W eiden zur
-Zurückhaltung des Viehs dienen.
-§ 140
-Quellenrecht
-Die Fortleitung von Quell- oder Grundwasser über die Grenzen des Grundstückes hinaus, in welchem es aus dem Boden gewonnen wird, ist untersagt,
-wenn dadurch die öffentlichen W asserversorgungen im Kantonsgebiet benachteiligt werden.
-2
-Zur Fortleitung von Quell- oder Grundwasser aus dem Kantonsgebiet hinaus
-bedarf es der Bewilligung des Regierungsrates. Diese Bewilligung ist auf längstens zwanzig Jahre zu erteilen, kann aber erneuert werden.
-
-1
-
-§ 141
-Enteignung von Quellen
-Für den Anspruch auf Abtretung von Quellen und dergleichen zu W asserversor-
 
 § 142
 Duldung notwendiger Arbeiten bei Bodenverbesserungen
@@ -2102,6 +1585,16 @@ Die Aufteilung von Grundstücken ausserhalb der Bauzonen und von Waldgrundstück
 ist untersagt (Zerstückelungsverbot).
 2
 Die Volkswirtschafts- und Sanitätsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen:
+1
+
+90 - 1.1.2013
+
+GS 20.169, SGS 410
+
+31
+
+211
+
 a. für Haus- und Hofplätze, Gärten, Baumgärten, Pflanzplätze und Rebgrundstücke;
 b. zum Zweck der Überbauung und zur Arrondierung von Nachbargrundstücken;
 c. wenn Zerstückelungen durch Expropriationen verursacht werden;
@@ -2119,17 +1612,7 @@ Fahrweg
 Es dürfen keine neuen Parzellen entstehen, die nicht an einen öffentlichen
 Fahrweg anstossen. Bei wichtigen Gründen kann die Volkswirtschafts- und
 Sanitätsdirektion Ausnahmen bewilligen.
-1
-
-89 - 1.9.2012
-
-GS 20.169, SGS 410
-
-41
 2
-
-211
-
 Der direkte Anstoss kann über ein Anmerkungsgrundstück erfolgen.
 
 E.
@@ -2139,6 +1622,40 @@ Grundpfandrecht
 § 146
 Zinse
 Die Berechnung besonderer Strafzinse bei Grundpfandforderungen ist unzulässig.
+
+32
+
+211
+
+d. die Beurkundungs- und Grundbuchgebühren für Grundstückgeschäfte sowie
+die Vermessungskosten für Kanton und Gemeinden;
+e.1 die Versicherungsprämien, die Brandschutzabgaben und die Schätzungskosten der Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes vom 12. Januar 1981 2 über die Versicherung von Gebäuden und
+Grundstücken (Sachversicherungsgesetz);
+f. für Kosten, Beiträge und Gebühren zugunsten des Kantons und der Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen gestützt
+auf die §§ 16, 19, 32 und 34 des Gesetzes vom 1. April 2004 3 über den
+W asserbau und die Nutzung der Gewässer;
+g. den W asser- und Abwasserzins, welchen eine Gemeinde von der Grundeigentümerschaft für das vergangene und für das laufende Jahr zu fordern
+hat;
+h. die an Kanton oder Gemeinden zu bezahlenden Beiträge an Wasserleitungen
+und Kanalisationen;
+i.4 die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des
+Gesetzes vom 19. Juni 1950 5 über die Enteignung;
+j. die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die
+Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes vom 8. Januar 1998 6 (RBG);
+k. die Restkosten bei Bodenverbesserungen zu Gunsten der durchführenden
+Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhaltsgenossenschaft.
+§ 149
+Gesetzliche Grundpfandrechte, Rangordnung, Verwertung
+Die gesetzlichen Grundpfandrechte stehen unter sich alle im gleichen Rang und
+gehen den anderen eingetragenen Belastungen vor. Ausgenommen von dieser
+Rangordnung bleibt das gesetzliche Grundpfandrecht gemäss § 23 des Gesetzes vom 7. Januar 1980 7 über die Erbschafts- und die Schenkungssteuer, das
+allen anderen auch gesetzlichen Pfandrechten vorgeht.
+2
+Soweit die gesetzlichen Grundpfandrechte verfallene Forderungen betreffen,
+werden diese gerechnet im Falle der Grundpfandverwertung von der Stellung des
+Verwertungsbegehrens, im Falle des Konkurses von der Konkurseröffnung.
+1
+
 § 147
 Einseitige Ablösung
 Die Vorschriften des Zivilgesetzbuches betreffend die einseitige Ablösung von
@@ -2152,58 +1669,37 @@ b. die Immobiliensteuern gemäss § 70 des Gesetzes vom 7. Februar 1974 1 über
 die Staats- und Gemeindesteuern (Steuergesetz);
 c. die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes vom
 7. Januar 19802 über die Erbschafts- und die Schenkungssteuer;
-d. die Beurkundungs- und Grundbuchgebühren für Grundstückgeschäfte sowie
-die Vermessungskosten für Kanton und Gemeinden;
-3
-e. die Versicherungsprämien, die Brandschutzabgaben und die Schätzungskosten der Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes vom 12. Januar 1981 4 über die Versicherung von Gebäuden und
-Grundstücken (Sachversicherungsgesetz);
-f. für Kosten, Beiträge und Gebühren zugunsten des Kantons und der Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen gestützt
-auf die §§ 16, 19, 32 und 34 des Gesetzes vom 1. April 2004 5 über den
-W asserbau und die Nutzung der Gewässer;
-g. den W asser- und Abwasserzins, welchen eine Gemeinde von der Grundeigentümerschaft für das vergangene und für das laufende Jahr zu fordern
-hat;
-h. die an Kanton oder Gemeinden zu bezahlenden Beiträge an W asserleitungen
-und Kanalisationen;
+1
+2
+
+GS 25.427, SGS 331
+GS 27.476, SGS 334
+
+90 - 1.1.2013
+
+§ 150
+Schuldbrief, amtliche Schätzung
+Für die Errichtung von Schuldbriefen im Sinne von Artikel 843 ZGB kann von der
 1
 2
 3
 4
 5
+6
+7
 
-GS 25.427, SGS 331
-GS 27.476, SGS 334
 Fassung vom 14. Oktober 2010 (GS 37.347), in Kraft seit 1. Januar 2011.
 GS 27.690, SGS 350
 GS 35.316, SGS 445
+Fassung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.
+GS 29.169, SGS 410
+GS 33.289, SGS 400
+GS 27.729, SGS 334
 
-89 - 1.9.2012
-
-42
+33
 
 211
 
-i.1 die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des
-Gesetzes vom 19. Juni 1950 2 über die Enteignung;
-j. die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die
-Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes vom 8. Januar 1998 3 (RBG);
-k. die Restkosten bei Bodenverbesserungen zu Gunsten der durchführenden
-Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhaltsgenossenschaft.
-§ 149
-Gesetzliche Grundpfandrechte, Rangordnung, Verwertung
-Die gesetzlichen Grundpfandrechte stehen unter sich alle im gleichen Rang und
-gehen den anderen eingetragenen Belastungen vor. Ausgenommen von dieser
-Rangordnung bleibt das gesetzliche Grundpfandrecht gemäss § 23 des Gesetzes vom 7. Januar 1980 4 über die Erbschafts- und die Schenkungssteuer, das
-allen anderen auch gesetzlichen Pfandrechten vorgeht.
-2
-Soweit die gesetzlichen Grundpfandrechte verfallene Forderungen betreffen,
-werden diese gerechnet im Falle der Grundpfandverwertung von der Stellung des
-Verwertungsbegehrens, im Falle des Konkurses von der Konkurseröffnung.
-
-1
-
-§ 150
-Schuldbrief, amtliche Schätzung
-Für die Errichtung von Schuldbriefen im Sinne von Artikel 843 ZGB kann von der
 Gläubigerin oder vom Gläubiger und von der Schuldnerin oder vom Schuldner
 auf die amtliche Schätzung abgestellt werden.
 § 151
@@ -2221,19 +1717,40 @@ Fahrnispfandrecht
 Viehverpfändung
 Jede Bezirksschreiberei führt für ihren Bezirksschreibereikreis ein Verschreibungsprotokoll für die Viehverpfändung.
 
-1
-2
-3
-4
-
-Fassung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.
-GS 29.169, SGS 410
-GS 33.289, SGS 400
-GS 27.729, SGS 334
-
-43
+34
 
 211
+
+3
+
+Gegen Verfügungen der Bezirksschreibereien im Grundbuchwesen kann innert
+30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+4
+Das Grundbuch wird mit elektronischer Datenverarbeitung geführt. Der Regierungsrat regelt das Nähere über das EDV-Grundbuch und den elektronischen
+Zugriff auf die Daten des Grundbuchs.
+5
+Die Justiz-, Polizei- und Militärdirektion kann überprüfen, ob die Benutzerkreise
+den elektronischen Zugriff auf die Daten des Grundbuchs ordnungsgemäss
+ausüben. Sie kann dafür auf deren Kosten externe Fachstellen beiziehen. Bei
+Missbrauch kann die Zugangsberechtigung aufgehoben werden.
+§ 155
+Liegenschaften des Kantons und der Gemeinden
+Die im Eigentum des Kantons und der Gemeinden stehenden, dem öffentlichen
+Gebrauch dienenden Grundstücke werden ebenfalls in das Grundbuch aufgenommen (Artikel 944 ZGB).
+§ 156
+Eigentumsübertragungen, Handänderungsanzeigen
+Die Angaben über Eigentumsübertragungen an Grundstücken werden mit
+Ausnahme des Erwerbs durch Erbgang im kantonalen Amtsblatt oder auf andere
+angemessene W eise veröffentlicht. Das Nähere regelt der Regierungsrat.
+2
+Von den Eigentumsübertragungen an Grundstücken erstattet die Bezirksschreiberei Handänderungsanzeige an:
+a. das Statistische Amt,
+b. die Steuerverwaltung,
+c. die Basellandschaftliche Gebäudeversicherung,
+d. die Gemeinden,
+e. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
+
+1
 
 § 153
 Pfandleihgewerbe
@@ -2269,35 +1786,15 @@ Als Grundbuchämter werden die Bezirksschreibereien bezeichnet. Sie führen
 das Grundbuch gemeindeweise.
 2
 Die Justiz-, Polizei- und Militärdirektion übt die Aufsicht über das Grundbuchwesen aus.
+
+1
+
+90 - 1.1.2013
+
 3
-Gegen Verfügungen der Bezirksschreibereien im Grundbuchwesen kann innert
-30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-4
-Das Grundbuch wird mit elektronischer Datenverarbeitung geführt. Der Regierungsrat regelt das Nähere über das EDV-Grundbuch und den elektronischen
-Zugriff auf die Daten des Grundbuchs.
-5
-Die Justiz-, Polizei- und Militärdirektion kann überprüfen, ob die Benutzerkreise
-den elektronischen Zugriff auf die Daten des Grundbuchs ordnungsgemäss
-ausüben. Sie kann dafür auf deren Kosten externe Fachstellen beiziehen. Bei
-Missbrauch kann die Zugangsberechtigung aufgehoben werden.
-
-44
-
-211
-
-Ausnahme des Erwerbs durch Erbgang im kantonalen Amtsblatt oder auf andere
-angemessene W eise veröffentlicht. Das Nähere regelt der Regierungsrat.
-2
-Von den Eigentumsübertragungen an Grundstücken erstattet die Bezirksschreiberei Handänderungsanzeige an:
-a. das Statistische Amt,
-b. die Steuerverwaltung,
-c. die Basellandschaftliche Gebäudeversicherung,
-d. die Gemeinden,
-e. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
-3
-
 Die Übermittlung der Handänderungsanzeigen kann auch in elektronischer
 Form erfolgen.
+
 § 157
 Katasterwesen
 1
@@ -2309,21 +1806,14 @@ Zugriff auf die Daten des Grundbuchs hat, soweit dies zur Erfüllung ihrer geset
 3
 Das Nähere regelt der Regierungsrat.
 
-1
+35
 
-§ 155
-Liegenschaften des Kantons und der Gemeinden
-Die im Eigentum des Kantons und der Gemeinden stehenden, dem öffentlichen
-Gebrauch dienenden Grundstücke werden ebenfalls in das Grundbuch aufgenommen (Artikel 944 ZGB).
-§ 156
-Eigentumsübertragungen, Handänderungsanzeigen
-1
-Die Angaben über Eigentumsübertragungen an Grundstücken werden mit
-89 - 1.9.2012
+211
 
 Siebter Teil: Gebühren und Entschädigungen
 § 158
 Gebühren und Entschädigungen
+1
 Für Verrichtungen und Verfügungen, wie sie im ZGB und in diesem Gesetz
 vorgesehen sind, werden Aufwandgebühren erhoben.
 2
@@ -2334,9 +1824,42 @@ Sinne von Artikel 416 ZGB.
 4
 Vorbehalten bleibt der Gebührentarif für die privaten Notarinnen und Notare.
 
+Achter Teil: Grundbuchanlegung und Amtliche Vermessung
+
+36
+
+211
+
+§ 162
+Eintragung im provisorischen Grundbuch und Auflage
+1
+Nach Bereinigung der Angaben werden diese für jedes Grundstück im provisorischen Grundbuch eingetragen, worauf dieses während zwei Monaten zur Einsicht aufgelegt wird.
+2
+Mit dieser Auflage erfolgt eine nochmalige öffentliche Aufforderung, dass die
+beteiligten Personen Einsprache gegen die Eintragung oder Nichteintragung
+innert eines Monats, von der Publikation an gerechnet, geltend machen müssen,
+bei Gefahr der Verwirkung ihrer Ansprüche gegenüber Dritten.
+3
+Bis zum Ablauf dieser Frist können die noch nicht angemeldeten dinglichen
+Ansprüche immer noch angemeldet werden; geschieht dies nicht, so gelten sie
+nach Ablauf von fünf Jahren gemäss Artikel 44 Absatz 2 Schlusstitel ZGB gegenüber jedermann als aufgehoben.
+§ 163
+Berücksichtigung nicht angemeldeter Rechte
+Eine Berücksichtigung der nicht angemeldeten Rechte kann gegenüber gutgläubigen Dritten nach der Anlage des Grundbuches nicht mehr stattfinden;
+dagegen ist es zulässig, dass eine spätere Eintragung eines früher nicht angemeldeten Rechtes immer noch erfolgt, wenn die ansprechende Person geltend
+machen kann, dass es ihr ohne ihr Verschulden nicht möglich gewesen sei, die
+Anmeldung rechtzeitig einzureichen. Dingliche Rechte, deren Bestand nach
+bisherigem Recht zwar nachweisbar, deren Anmeldung aber nicht erfolgt ist und
+deren Nichtanmeldung nicht entschuldigt werden kann, behalten also ihre W irkung unter den Parteien noch während einer Frist von fünf Jahren, können
+jedoch nicht mehr in das Grundbuch eingetragen werden, es sei denn auf Grund
+einer neuen Begründung.
+2
+Nichtangemeldete Rechte dagegen, deren Nichtanmeldung entschuldigt werden kann, können nachträglich, immerhin wiederum nur innert einer Frist von fünf
+Jahren, eingetragen werden; ihre W irkung besteht aber gutgläubigen Dritten
+gegenüber erst mit der Eintragung und sie erhalten auch nur das Datum dieser
+Eintragung.
 1
 
-Achter Teil: Grundbuchanlegung und Amtliche Vermessung
 A.
 
 Grundbuchanlegung
@@ -2345,11 +1868,6 @@ Grundbuchanlegung
 Zuständigkeit
 Das Grundbuchamt ist unter der Verfahrensleitung der Justiz-, Polizei- und
 Militärdirektion zuständig, um das Grundbuch anzulegen.
-
-45
-
-211
-
 § 160
 Ermittlung der dinglichen Rechte, Bekanntmachung
 1
@@ -2375,44 +1893,8 @@ Namen und W ohnort von Gläubigerschaft und Schuldnerschaft.
 Das Grundbuchamt hat die Eingaben zu prüfen und die nötigen Ergänzungen
 zu verlangen oder selbst für diese besorgt zu sein. Es hat alles zu tun, um den
 Bestand der dinglichen Rechte so klar als möglich darzustellen.
+90 - 1.1.2013
 
-§ 162
-Eintragung im provisorischen Grundbuch und Auflage
-Nach Bereinigung der Angaben werden diese für jedes Grundstück im provisorischen Grundbuch eingetragen, worauf dieses während zwei Monaten zur Einsicht aufgelegt wird.
-2
-Mit dieser Auflage erfolgt eine nochmalige öffentliche Aufforderung, dass die
-beteiligten Personen Einsprache gegen die Eintragung oder Nichteintragung
-innert eines Monats, von der Publikation an gerechnet, geltend machen müssen,
-bei Gefahr der Verwirkung ihrer Ansprüche gegenüber Dritten.
-3
-Bis zum Ablauf dieser Frist können die noch nicht angemeldeten dinglichen
-Ansprüche immer noch angemeldet werden; geschieht dies nicht, so gelten sie
-nach Ablauf von fünf Jahren gemäss Artikel 44 Absatz 2 Schlusstitel ZGB gegenüber jedermann als aufgehoben.
-
-1
-
-§ 163
-Berücksichtigung nicht angemeldeter Rechte
-1
-Eine Berücksichtigung der nicht angemeldeten Rechte kann gegenüber gutgläubigen Dritten nach der Anlage des Grundbuches nicht mehr stattfinden;
-dagegen ist es zulässig, dass eine spätere Eintragung eines früher nicht angemeldeten Rechtes immer noch erfolgt, wenn die ansprechende Person geltend
-machen kann, dass es ihr ohne ihr Verschulden nicht möglich gewesen sei, die
-Anmeldung rechtzeitig einzureichen. Dingliche Rechte, deren Bestand nach
-89 - 1.9.2012
-
-46
-
-211
-
-bisherigem Recht zwar nachweisbar, deren Anmeldung aber nicht erfolgt ist und
-deren Nichtanmeldung nicht entschuldigt werden kann, behalten also ihre W irkung unter den Parteien noch während einer Frist von fünf Jahren, können
-jedoch nicht mehr in das Grundbuch eingetragen werden, es sei denn auf Grund
-einer neuen Begründung.
-2
-Nichtangemeldete Rechte dagegen, deren Nichtanmeldung entschuldigt werden kann, können nachträglich, immerhin wiederum nur innert einer Frist von fünf
-Jahren, eingetragen werden; ihre W irkung besteht aber gutgläubigen Dritten
-gegenüber erst mit der Eintragung und sie erhalten auch nur das Datum dieser
-Eintragung.
 § 164
 Einsprachen
 Die Justiz-, Polizei- und Militärdirektion beurteilt die erhobenen Einsprachen.
@@ -2429,8 +1911,23 @@ Sicherung streitiger dinglicher Rechte
 1
 Die Eintragungen in das Grundbuch können stattfinden, bevor Beschwerden
 durch das Kantonsgericht erledigt sind.
+
+37
+
+211
+
 2
+
 Die Sicherung der streitigen dinglichen Rechte erfolgt während des Beschwerdeverfahrens durch eine vorläufige Eintragung.
+
+38
+2
+
+211
+
+Das Dekret regelt das Verhältnis der Beitragspflichten.
+
+§ 171
 § 166
 Anfertigung neuer Titel für Grundpfandrechte
 Für die nach § 161 dieses Gesetzes angemeldeten, noch zu Recht bestehenden
@@ -2448,15 +1945,8 @@ Amtliche Vermessung und Geografisches Informationssystem
 
 § 168
 Obligatorium der amtlichen Vermessung
-Alle Gemeinden, die noch nicht im Besitz einer anerkannten amtlichen Ver-
-
 1
-
-47
-
-211
-
-messung sind, sind nach den Vorschriften des Bundes und ergänzenden Erlassen des Kantons zu vermessen.
+Alle Gemeinden, die noch nicht im Besitz einer anerkannten amtlichen Vermessung sind, sind nach den Vorschriften des Bundes und ergänzenden Erlassen des Kantons zu vermessen.
 2
 Dieser Bestimmung unterliegen auch Gemeinden, deren anerkanntes Vermessungswerk den heutigen Anforderungen nicht mehr entspricht oder deren
 Grundbuch neu angelegt werden muss.
@@ -2475,12 +1965,10 @@ den beteiligten Grundeigentümern.
 Kosten der amtlichen Vermessung
 Die nach Abzug des Bundesbeitrages verbleibenden Restkosten eines Vermessungsoperates werden zwischen Kanton, Gemeinde und in bestimmten
 Fällen der Grundeigentümerschaft aufgeteilt.
-2
-Das Dekret regelt das Verhältnis der Beitragspflichten.
 
 1
 
-§ 171
+90 - 1.1.2013
 
 Kantonale Vermessungsaufsicht und Geografisches
 Informationssystem
@@ -2494,13 +1982,6 @@ c. die Koordination der flächendeckenden periodischen Nachführung der amtliche
 d. die Aufsicht und die Leitung betreffend das Geografische Informationssystem
 der kantonalen Verwaltung und die Koordination zwischen Bund, Kanton,
 Gemeinden und Privaten; sie koordiniert die Arbeiten betreffend die Geodaten und sorgt für deren Sicherheit.
-
-89 - 1.9.2012
-
-48
-
-211
-
 § 172
 Nachführung amtliche Vermessung
 Zuständig für die Nachführung der amtlichen Vermessung ist die Gemeinde. Sie
@@ -2509,7 +1990,6 @@ patentierten Ingenieur-Geometer und schliesst mit der entsprechenden Person
 einen Vertrag ab.
 2
 Der Regierungsrat regelt deren Rechte und Pflichten.
-
 1
 
 § 173
@@ -2524,14 +2004,18 @@ Der Regierungsrat erlässt für die Nachführung der amtlichen Vermessung einen
 Gebührentarif.
 § 175
 Zuständigkeit für Geodaten
+1
 Die Dienststellen der kantonalen Verwaltung und die Gemeinden sind zuständig
 für Erhebung, Unterhalt, Aktualisierung, Sicherung und Löschung ihrer Geodaten.
 2
 Sie besitzen die Datenherrschaft über ihre Geodaten.
-3
-Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
 
-1
+39
+3
+
+211
+
+Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
 
 § 176
 Nutzung von Geodaten
@@ -2551,69 +2035,12 @@ Kanton und Gemeinden verrechnen sich gegenseitig keine Benutzungsgebühren.
 5
 Der Regierungsrat regelt die Nutzung der Geodaten und die Zurverfügungstellung im öffentlichen Datennetz.
 
-49
+40
 
 211
 
-§ 177
-Datenschutz bei Geodatensammlungen
-W erden Personendaten bearbeitet, gelten die Vorschriften des Bundes und des
-Kantons über den Datenschutz. Die Inhaberin oder der Inhaber einer Datensammlung hat dafür Gewähr zu bieten, dass sie oder er die datenschutzrechtlichen Bestimmungen einhält.
-2
-Personendaten sind nur zu erfassen, soweit sie für die gesetzliche Aufgabenerfüllung erforderlich sind. W enn es der Zweck der Datenbearbeitung zulässt,
-sind sie so zu anonymisieren, dass die betroffenen Personen nicht bestimmbar
-sind.
-3
-W enn das öffentliche Interesse es gebietet oder die gesetzliche Aufgabenerfüllung es verlangt, können Personendaten mit raumbezogenen Daten verknüpft werden.
-4
-Ein ungeschützter Zugriff auf Personendaten oder auf Verknüpfungen von
-Geodaten mit Personendaten ist nicht zulässig. Vorbehalten bleiben anderweitige
-gesetzliche Regelungen.
-1
-
-50
-
-211
-
-§ 181
-
-Übergangsbestimmung betreffend Anstalten und
-Körperschaften des kantonalen Rechts
-Anstalten und Körperschaften des kantonalen Rechts haben sich innert eines
-Jahres nach Inkrafttreten dieses Gesetzes ins Handelsregister eintragen zu
-lassen.
-§ 182
-Übergangsbestimmung betreffend Vormundschaftskommission
-Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen der
-Vormundschaftskommission erhalten von Gesetzes wegen die Rechtsstellung
-von ordentlichen Mitgliedern der Vormund- schaftskommission.
-§ 183
-Bisheriger Grenzabstand betreffend Waldbäume
-Der bisherige Grenzabstand von drei Metern gemäss § 81 Absatz 2 des Gesetzes vom 30. Mai 1911 1 betreffend die Einführung des Zivilgesetzbuches (EG
-ZGB) für bestehende W aldbäume an öffentlichen Plätzen in Ortschaften und in
-Gartenanlagen um W ohnhäuser richtet sich weiterhin nach dem bisherigen
-Recht.
-
-Neunter Teil: Übergangs- und Schlussbestimmungen
-§ 184
-A.
-
-Strafbestimmung und Übergangsbestimmungen
-
-§ 178
-Strafbestimmung
-Private Sachverständige im Sinne der §§ 48 Absatz 2, 58 Absatz 2, 68 Absatz 1,
 81 Absatz 3 dieses Gesetzes, welche gegen die Verschwiegenheitspflicht gemäss § 68 Absatz 2 dieses Gesetzes verstossen, werden mit Haft oder Busse
 bis zu 10'000 Fr. bestraft.
-
-Übergangsbestimmung betreffend bisherige
-Kreisgeometerbüros
-Die gemäss § 150 des Gesetzes vom 30. Mai 1911 2 betreffend die Einführung
-des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind für die
-Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis
-spätestens 31. Dezember 2014 zuständig.
-
-B.
 § 179
 Bisherige Fähigkeitsausweise der Notarinnen und Notare
 Die gemäss den §§ 18 Absatz 2, 19 und 133 des Gesetzes vom 30. Mai 1911 1
@@ -2628,75 +2055,140 @@ Die gemäss § 29 Buchstabe a des Gesetzes vom 30. Mai 1911 2 betreffend die
 Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) entstandenen
 Viehversicherungskassen und Zuchtgenossenschaften bleiben weiterhin als dem
 kantonalen Recht unterstehende Genossenschaften bestehen.
+§ 181
 
+§ 177
+Datenschutz bei Geodatensammlungen
+1
+W erden Personendaten bearbeitet, gelten die Vorschriften des Bundes und des
+Kantons über den Datenschutz. Die Inhaberin oder der Inhaber einer Datensammlung hat dafür Gewähr zu bieten, dass sie oder er die datenschutzrechtlichen Bestimmungen einhält.
+2
+Personendaten sind nur zu erfassen, soweit sie für die gesetzliche Aufgabenerfüllung erforderlich sind. W enn es der Zweck der Datenbearbeitung zulässt,
+sind sie so zu anonymisieren, dass die betroffenen Personen nicht bestimmbar
+sind.
+3
+W enn das öffentliche Interesse es gebietet oder die gesetzliche Aufgabenerfüllung es verlangt, können Personendaten mit raumbezogenen Daten verknüpft werden.
+4
+Ein ungeschützter Zugriff auf Personendaten oder auf Verknüpfungen von
+Geodaten mit Personendaten ist nicht zulässig. Vorbehalten bleiben anderweitige
+gesetzliche Regelungen.
+
+Neunter Teil: Übergangs- und Schlussbestimmungen
+A.
+
+Strafbestimmung und Übergangsbestimmungen
+
+§ 178
+Strafbestimmung
+Private Sachverständige im Sinne der §§ 48 Absatz 2, 58 Absatz 2, 68 Absatz 1,
+
+90 - 1.1.2013
+
+Übergangsbestimmung betreffend Anstalten und
+Körperschaften des kantonalen Rechts
+Anstalten und Körperschaften des kantonalen Rechts haben sich innert eines
+Jahres nach Inkrafttreten dieses Gesetzes ins Handelsregister eintragen zu
+lassen.
+§ 182
+Übergangsbestimmung betreffend Vormundschaftskommission
+Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen der
+Vormundschaftskommission erhalten von Gesetzes wegen die Rechtsstellung
+von ordentlichen Mitgliedern der Vormund- schaftskommission.
+§ 183
+Bisheriger Grenzabstand betreffend Waldbäume
+Der bisherige Grenzabstand von drei Metern gemäss § 81 Absatz 2 des Gesetzes vom 30. Mai 1911 3 betreffend die Einführung des Zivilgesetzbuches (EG
+ZGB) für bestehende W aldbäume an öffentlichen Plätzen in Ortschaften und in
+Gartenanlagen um W ohnhäuser richtet sich weiterhin nach dem bisherigen
+Recht.
+§ 184
+
+Übergangsbestimmung betreffend bisherige
+Kreisgeometerbüros
+Die gemäss § 150 des Gesetzes vom 30. Mai 1911 4 betreffend die Einführung
 1
 2
+3
+4
 
 GS 16.104, SGS 211
 GS 16.104, SGS 211
+GS 16.104, SGS 211
+GS 16.104, SGS 211
 
-89 - 1.9.2012
+41
+
+211
+
+42
+
+211
+
+des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind für die
+Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis
+spätestens 31. Dezember 2014 zuständig.
+
+§ 191
+Änderung der Strafprozessordnung (StPO)
+Das Gesetz vom 3. Juni 1999 1 betreffend die Strafprozessordnung (StPO) wird
+wie folgt geändert: ...2
+
+B.
+
+§ 192
+Änderung des Steuergesetzes
+Das Gesetz vom 7. Februar 1974 3 über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...4
 
 Änderung bisherigen Rechts
 
 § 185
 Änderung des Personalgesetzes
-Das Gesetz vom 25. September 1997 3 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...4
+Das Gesetz vom 25. September 1997 1 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...2
 § 186
 Änderung des Verwaltungsverfahrensgesetzes
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 5 wird wie folgt geändert: ...6
-
-1
-2
-3
-4
-5
-6
-
-GS 16.104, SGS 211
-GS 16.104, SGS 211
-GS 32.1008, SGS 150
-GS 36.203
-GS 29.677, SGS 175
-GS 36.203
-
-51
-
-211
-
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 3 wird wie folgt geändert: ...4
 § 187
 Änderung des Zivilstandsdekrets
-Das Dekret vom 12. März 1998 1 über das Zivilstandswesen wird wie folgt geändert: ...2
+Das Dekret vom 12. März 19985 über das Zivilstandswesen wird wie folgt geändert: ...6
 § 188
 Änderung der Zivilprozessordnung
-Das Gesetz betreffend die Zivilprozessordnung (ZPO) vom 21. September 1961 3
-wird wie folgt geändert: ...4
+Das Gesetz betreffend die Zivilprozessordnung (ZPO) vom 21. September 1961 7
+wird wie folgt geändert: ...8
 § 189
 Änderung des Notariatsgesetzes
-Das Notariatsgesetz vom 28. September 1997 5 wird wie folgt geändert: ...6
+Das Notariatsgesetz vom 28. September 1997 9 wird wie folgt geändert: ...10
 § 190
 
 Änderung des Einführungsgesetzes zum Bundesgesetz über
 Schuldbetreibung und Konkurs (EG SchKG)
-Das Einführungsgesetz vom 19. September 1996 7 zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...8
-§ 191
-Änderung der Strafprozessordnung (StPO)
-Das Gesetz vom 3. Juni 1999 9 betreffend die Strafprozessordnung (StPO) wird
-wie folgt geändert: ...10
-§ 192
-Änderung des Steuergesetzes
-Das Gesetz vom 7. Februar 1974 11 über die Staats- und Gemeindesteuern
-(Steuergesetz) wird wie folgt geändert: ...12
+Das Einführungsgesetz vom 19. September 1996 11 zum Bundesgesetz über
+Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...12
 
-52
+1 GS 32.1008, SGS 150
+2 GS 36.203
+3 GS 29.677, SGS 175
+4 GS 36.203
+5 GS 33.140, SGS 211.1A
+6 GS 36.204
+7 GS 22.34, SGS 221
+8 GS 36.204
+9 GS 33.98, SGS 217
+10 GS 36.211
+11 GS 32.753, SGS 233
+12 GS 36.213
 
-211
+90 - 1.1.2013
 
-geändert: ...1
+§ 193
+Änderung des Steuerdekrets
+Das Dekret vom 19. September 1974 5 zum Steuer- und Finanzgesetz wird wie
+folgt geändert: ...6
+§ 194
+Änderung des Raumplanungs- und Baugesetzes
+Das Raumplanungs- und Baugesetz vom 8. Januar 19987 (RBG) wird wie folgt
+geändert: ...8
 § 195
 Änderung des Polizeigesetzes (PolG)
-Das Polizeigesetz vom 28. November 19962 (PolG) wird wie folgt geändert: ...3
+Das Polizeigesetz vom 28. November 19969 (PolG) wird wie folgt geändert: ...10
 
 C.
 
@@ -2705,62 +2197,37 @@ Aufhebung bisherigen Rechts und In-Kraft-Treten
 § 196
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
-a. das Gesetz vom 30. Mai 1911 4 über die Einführung des Zivilgesetzbuches
+a. das Gesetz vom 30. Mai 191111 über die Einführung des Zivilgesetzbuches
 (EG ZGB),
-b. das Dekret vom 22. Juni 19785 über die öffentliche Beurkundung,
-c. die Verordnung vom 9. Dezember 2002 6 betreffend Adoption und Pflegekinderwesen,
-d. das Dekret vom 11. November 1991 7 über das Zivilstandswesen.
+b. das Dekret vom 22. Juni 1978 12 über die öffentliche Beurkundung,
+c. die Verordnung vom 9. Dezember 2002 13 betreffend Adoption und Pflegekinderwesen,
+d. das Dekret vom 11. November 1991 14 über das Zivilstandswesen.
+1 GS 33.825, SGS 251
+2 GS 36.213
+3 GS 25.427, SGS 331
+4 GS 36.213
+5 GS 25.541, SGS 331.1
+6 GS 36.213
+7 GS 33.289, SGS 400
+8 GS 36.214
+9 GS 32.778, SGS 700
+10 GS 36.214
+11 GS 16.104, SGS 211
+12 GS 26.752, SGS 217.1
+13 GS 34.719, SGS 853.21
+14 GS 30.750, SGS 211.1
+
+43
 § 197
 In-Kraft-Treten
-1
 Der Regierungsrat beschliesst das In-Kraft-Treten.
 2
-Das Gesetz bedarf der Genehmigung des Bundes 8 .
+Das Gesetz bedarf der Genehmigung des Bundes 1 .
 
-§ 193
-Änderung des Steuerdekrets
-Das Dekret vom 19. September 1974 13 zum Steuer- und Finanzgesetz wird wie
-folgt geändert: ...14
-§ 194
-Änderung des Raumplanungs- und Baugesetzes
-Das Raumplanungs- und Baugesetz vom 8. Januar 1998 15 (RBG) wird wie folgt
-1 GS 33.140, SGS 211.1A
-2 GS 36.204
-3 GS 22.34, SGS 221
-4 GS 36.204
-5 GS 33.98, SGS 217
-6 GS 36.211
-7 GS 32.753, SGS 233
-8 GS 36.213
-9 GS 33.825, SGS 251
-10 GS 36.213
-11 GS 25.427, SGS 331
-12 GS 36.213
-13 GS 25.541, SGS 331.1
-14 GS 36.213
-15 GS 33.289, SGS 400
-
-89 - 1.9.2012
+211
+Vademekum
 
 1
-2
-3
-4
-5
-6
-7
-8
-
-GS 36.214
-GS 32.778, SGS 700
-GS 36.214
-GS 16.104, SGS 211
-GS 26.752, SGS 217.1
-GS 34.719, SGS 853.21
-GS 30.750, SGS 211.1
-Vom Bund genehmigt am 24. Januar 2007.
-
-Vademekum
 
 > Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
@@ -2785,6 +2252,13 @@ In Kraft seit
 1. August 2007
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+1
+
+Vom Bund genehmigt am 24. Januar 2007.
+
+90 - 1.1.2013
+
 Datum
 
 GS-Nr.
@@ -2792,6 +2266,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+22.03.2012
+
+37.1072
+
+01/07/2012
+
+wg. Entlastungspaket 12/15
 
 17.11.2011
 
