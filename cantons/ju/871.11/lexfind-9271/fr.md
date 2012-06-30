@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "871.11"
 title: "Ordonnance sur la protection contre les incendies et les dangers naturels et sur le ramonage"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49104/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/49105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9271"
 format: "pdf"
 ---
@@ -135,9 +135,9 @@ nettoyer les installations thermiques soumises au ramonage en vertu de
 l'annexe 2.
 4
 
-Le titulaire est nommé pour une période de quatre ans correspondant à la
-législature cantonale. Il peut être reconduit dans ses fonctions jusqu'à la fin de
-l'année civile au cours de laquelle il atteint l'âge de la retraite AVS.
+Le titulaire est nommé pour la législature. Il peut être reconduit dans ses
+fonctions jusqu'à la fin de l'année civile au cours de laquelle il atteint l'âge de
+la retraite AVS.6)
 5
 
 Après sa nomination, le maître ramoneur d'arrondissement doit faire la
@@ -1509,11 +1509,15 @@ décembre 2007 : 102.6 points (décembre 2005 = 100).
 4)
 5)
 
+6)
+
 RSJU 871.1
 RSJU 173.31
 RSJU 173.11
 RSJU 175.1
 Cette recommandation peut être consultée ou commandée auprès de l'ECA Jura, à
 Saignelégier
+Nouvelle teneur selon le ch. XXIV de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 
 18
