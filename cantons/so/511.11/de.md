@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/77280/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/77282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "pdf"
 ---
 
 511.11
 Gesetz über die Kantonspolizei
-Vom 23. September 1990 (Stand 1. Januar 2011)
+Vom 23. September 1990 (Stand 1. Juli 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 19, 21, 71, 86 litera b, 92 und 93 der Kantonsverfassung vom 8. Juni 1986
@@ -315,9 +315,16 @@ unverhältnismässige Folgen haben würde.
 V. Information der Bevölkerung
 1
 Die Kantonspolizei informiert im Rahmen ihrer Zuständigkeit die Bevölkerung, wenn öffentliche Interessen dies gebieten und nicht schützenswerte private Interessen entgegenstehen.
+1bis
+Die Kantonspolizei hat in Meldungen über sicherheitspolizeiliche und
+verwaltungspolizeiliche Tätigkeiten sowie über Tätigkeiten im Rahmen der
+Vollzugshilfe unter Vorbehalt des übergeordneten eidgenössischen und
+kantonalen Rechts die Nationalität oder die Herkunftsregion der Betroffenen zu nennen.*
 2
-Die Information über Strafverfahren richtet sich nach der Schweizerischen
-Strafprozessordnung.*
+Die Information über Strafverfahren richtet sich nach den §§ 9bis und 9ter
+des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur
+Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März
+20101).*
 
 5. Polizeiliche Massnahmen
 § 30
@@ -342,16 +349,20 @@ Personen, die aus einer Anstalt entwichen sind, in der sie sich aus
 strafrechtlichen oder fürsorgerischen Gründen aufzuhalten haben.
 d)*
 …
-2
+
+1)
+
+6
+
+BGS 321.3.
+
+511.11
 Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams
 anzugeben. Nach Wegfall dieses Grundes, spätestens nach 24 Stunden, ist
 die Person zu entlassen oder der erforderlichen Obhut zuzuführen. Ist bei
 Fremdgefährdung (Abs. 1 lit. a) anzunehmen, dass der Gewahrsam für die
 Sicherheit Dritter länger als 24 Stunden notwendig ist, beantragt die Polizei dem Haftrichter spätestens innert 24 Stunden nach dem Freiheitsentzug die Verlängerung des Gewahrsams.*
-
-6
-
-511.11
+3
 Der Haftrichter entscheidet so bald als möglich, spätestens innert 72 Stunden nach dem Freiheitsentzug in sinngemässer Anwendung von Artikel
 225 und 226 der Schweizerischen Strafprozessordnung über den Antrag
 auf Verlängerung des Gewahrsams. Er kann den Gewahrsam auf längstens
@@ -360,7 +371,7 @@ Vorbehalten bleiben vormundschaftliche Massnahmen.*
 4
 Für die Benachrichtigung der Angehörigen der in Gewahrsam genommenen Person sowie der Sozialbehörden ist Artikel 214 der Schweizerischen
 Strafprozessordnung sinngemäss anzuwenden.*
-3
+2
 
 § 31bis* Massnahmen gemäss Bundesgesetz zur Wahrung der inneren Sicherheit
 1
@@ -394,6 +405,10 @@ erfolgen in Absprache mit der zuständigen Verfahrensleitung.
 1
 Die Kantonspolizei führt Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entziehen, oder von einem ihnen
 zugewiesenen Pflegeplatz entweichen, auf Begehren Berechtigter dem Inhaber der elterlichen Gewalt oder der zuständigen Behörde zu.
+
+7
+
+511.11
 § 33
 3. Erkennungsdienstliche Behandlung
 1
@@ -401,10 +416,7 @@ Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme daktyloskopischer
 1bis
 Die erkennungsdienstliche Erfassung im Rahmen von Strafverfahren
 richtet sich nach Artikel 260-262 der Schweizerischen Strafprozessordnung.*
-
-7
-
-511.11
+2
 Die Kantonspolizei kann sodann solche Massnahmen vornehmen:*
 a)
 an Personen, deren Identität nicht festgestellt werden kann;
@@ -414,8 +426,6 @@ gegen die eine Einreisesperre besteht.
 3
 Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese zu vernichten. Der Betroffene kann beim Kommando die Vernichtung beantragen. Der Vollzug ist dem Betroffenen
 schriftlich zu bestätigen.
-2
-
 § 33bis* DNA-Profil
 1
 Die Kantonspolizei kann zur Abklärung von Verbrechen oder Vergehen
@@ -447,16 +457,17 @@ Die Kantonspolizei kann Personen und Räume durchsuchen, wenn die
 Umstände ein sofortiges Handeln nötig machen, um eine gegenwärtige
 und erhebliche Gefahr für Leib und Leben oder die Freiheit einer Person
 abzuwehren.
-2
+
+8
+
+511.11
 Die Kantonspolizei kann Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um eine Person zur Vor-, Zu- oder Rückführung in Gewahrsam zu nehmen und die begründete Annahme besteht,
 dass sie sich in den zu durchsuchenden Räumen befindet.
 3
 Durchsuchungen und Untersuchungen im Strafverfahren richten sich nach
 der Schweizerischen Strafprozessordnung.
+2
 
-8
-
-511.11
 § 35
 5. Befragung
 1
@@ -507,7 +518,6 @@ Polizei die Fernhaltung bis längstens einen Monat schriftlich verfügen.
 § 37ter Absatz 1, Absatz 2 Buchstabe a und Absatz 4 gelten sinngemäss. Be züglich Rechtsweg gilt § 50.*
 3
 Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fernhaltung von Tieren und Gegenständen.*
-
 1)
 
 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs
@@ -869,6 +879,8 @@ Titel 3.
 10.03.2010
 10.03.2010
 10.03.2010
+11.03.2012
+11.03.2012
 
 01.04.2008
 01.01.2011
@@ -885,6 +897,8 @@ Titel 3.
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2012
+01.07.2012
 
 § 36bis
 § 18ter Abs. 3
@@ -901,6 +915,8 @@ Titel 3.
 § 35 Abs. 2
 § 40 Abs. 2
 § 49
+§ 29 Abs. 1bis
+§ 29 Abs. 2
 
 14
 
@@ -951,9 +967,12 @@ eingefügt
 geändert
 eingefügt
 totalrevidiert
+eingefügt
+geändert
 
 GS Fundstelle
--
+GS 2012, 16
+GS 2012, 16
 
 511.11
 * Änderungstabelle - Nach Artikel
@@ -1018,6 +1037,8 @@ Inkrafttreten
 01.10.2007
 
 § 24 Abs. 2
+§ 29 Abs. 1bis
+§ 29 Abs. 2
 § 29 Abs. 2
 § 31 Abs. 1, d)
 § 31 Abs. 2
@@ -1038,7 +1059,9 @@ Inkrafttreten
 § 37bis
 
 15.05.2007
+11.03.2012
 10.03.2010
+11.03.2012
 10.03.2010
 10.03.2010
 10.03.2010
@@ -1058,7 +1081,9 @@ Inkrafttreten
 15.05.2007
 
 01.10.2007
+01.07.2012
 01.01.2011
+01.07.2012
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1122,6 +1147,8 @@ totalrevidiert
 Sachüberschrift
 geändert
 eingefügt
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -1150,6 +1177,8 @@ totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2012, 16
+GS 2012, 16
 -
 
 15
