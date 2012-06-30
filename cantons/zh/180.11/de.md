@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.11"
 title: "Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/180.11-075.html"
+version: "2012-07-01"
+source: "https://zh.odat.ch/cc/180.11-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23720"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,9 +88,9 @@ Der Bezirksrat entscheidet Streitigkeiten zwischen Kirchgemeinden oder anerkannt
 
 <sup>2</sup> Der Zugang der kantonalen kirchlichen Körperschaften zu den beim Kanton vorhandenen Unterlagen zu Kirchen und Pfarrhäusern ist gewährleistet. Die kantonalen kirchlichen Körperschaften haben Anspruch auf unentgeltliche Auszüge aus diesen Unterlagen.
 
-###### § 10 Gesetzessammlung und Amtsblatt
+###### § 10[^5] Gesetzessammlung und Amtsblatt
 
-Die Gesetzessammlung und das Amtsblatt, Textteil, stehen den kantonalen kirchlichen Körperschaften zur Veröffentlichung ihrer Erlasse und Anordnungen unentgeltlich zur Verfügung.
+Die Gesetzessammlung und die Rubrik «Rechtsetzung und politische Rechte» des Amtsblatts stehen den kantonalen kirchlichen Körperschaften zur Veröffentlichung ihrer Erlasse und Anordnungen unentgeltlich zur Verfügung.
 
 # 2. Abschnitt: Finanzen
 
@@ -122,7 +122,7 @@ Der Regierungsrat beaufsichtigt die Einhaltung der finanzrechtlichen Mindestanfo
 
 ###### § 15 Erhebung der Wohnbevölkerung
 
-Die Mitglieder der anspruchsberechtigten Körperschaften werden bei der Erhebung der Wohnbevölkerung gesondert gemäss Verordnung zum Finanzausgleichsgesetz vom 29. November 1978[^5] erfasst.
+Die Mitglieder der anspruchsberechtigten Körperschaften werden bei der Erhebung der Wohnbevölkerung gesondert gemäss Verordnung zum Finanzausgleichsgesetz vom 29. November 1978[^6] erfasst.
 
 ## B. Staatliche Leistungen
 
@@ -166,7 +166,7 @@ Die anspruchsberechtigten Körperschaften reichen ihre Tätigkeitsprogramme der 
 
 <sup>1</sup> Die Direktion legt jeweils bis Ende April die Anteile der anspruchsberechtigten Körperschaften am jährlichen Anteil des Rahmenkredits für das Folgejahr fest.
 
-<sup>2</sup> Die Anteile werden nach der Anzahl Mitglieder der anspruchsberechtigten Körperschaften bemessen. Massgebend ist die Zahl der Personen, die gemäss § 1 der Finanzausgleichsverordnung vom 17. August 2011[^5] zum Einwohnerbestand einer Gemeinde gehören und deren Zugehörigkeit zur betreffenden Körperschaft am Stichtag in den Einwohnerregistern erfasst ist.[^6]
+<sup>2</sup> Die Anteile werden nach der Anzahl Mitglieder der anspruchsberechtigten Körperschaften bemessen. Massgebend ist die Zahl der Personen, die gemäss § 1 der Finanzausgleichsverordnung vom 17. August 2011[^6] zum Einwohnerbestand einer Gemeinde gehören und deren Zugehörigkeit zur betreffenden Körperschaft am Stichtag in den Einwohnerregistern erfasst ist.[^7]
 
 <sup>3</sup> Die Tätigkeitsprogramme der anspruchsberechtigten Körperschaften werden bei der Festlegung der Anteile an den Kostenbeiträgen insbesondere berücksichtigt, wenn:
 
@@ -199,7 +199,7 @@ Die anspruchsberechtigten Körperschaften reichen ihre Tätigkeitsprogramme der 
 
 ###### § 26 Rückerstattung (§ 22 Abs. 3 KiG)
 
-Die Rückerstattung von Kostenbeiträgen richtet sich nach dem Staatsbeitragsgesetz vom 1. April 1990[^7].
+Die Rückerstattung von Kostenbeiträgen richtet sich nach dem Staatsbeitragsgesetz vom 1. April 1990[^8].
 
 ## C. Steuern natürlicher und juristischer Personen
 
@@ -270,6 +270,7 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 [^2]: LS 180.1.
 [^3]: LS 184.1.
 [^4]: LS 631.1.
-[^5]: LS 132.11.
-[^6]: Fassung gemäss RRB vom 17. August 2011 (OS 66, 786; ABl 2011, 2425). In Kraft seit 1. Januar 2012.
-[^7]: LS 132.2.
+[^5]: Fassung gemäss RRB vom 18. April 2012 (OS 67, 188; ABl 2012, 809). In Kraft seit 1. Juli 2012.
+[^6]: LS 132.11.
+[^7]: Fassung gemäss RRB vom 17. August 2011 (OS 66, 786; ABl 2011, 2425). In Kraft seit 1. Januar 2012.
+[^8]: LS 132.2.
