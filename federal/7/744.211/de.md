@@ -4,589 +4,302 @@ sr: "744.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/671_669_691"
 title: "Vollziehungsverordnung vom 6. Juli 1951 zum Bundesgesetz über die Trolleybusunternehmungen (Trolleybus-Verordnung)"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20050301-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20120701/de/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20120701-de-xml-2.xml"
+format: "akn"
 ---
 
-Vollziehungsverordnung
-zum Bundesgesetz
-über die Trolleybusunternehmungen
-
 744.211
+
+Vollziehungsverordnung <br>zum Bundesgesetz <br>über die Trolleybusunternehmungen
 
 (Trolleybus-Verordnung)
-vom 6. Juli 1951 (Stand am 8. März 2005)
+
+vom 6. Juli 1951 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 20 des Bundesgesetzes vom 29. März 19501 über die Trolleybusunternehmungen,
+
+gestützt auf Artikel 20 des Bundesgesetzes vom 29. März 1950[^1] über die Trolleybusunternehmungen,
+
 beschliesst:
 
-A. ...
-Art. 1 und 22
-
-B. Aufsicht
-Art. 33
-Das Bundesamt für Verkehr (Bundesamt) übt die Aufsicht über die
-Trolleybusunternehmungen aus. Die Zuständigkeit des Bundesamtes
-richtet sich nach den Bestimmungen des Bundesgesetzes vom
-29. März 19504 über die Trolleybusunternehmungen und nach der
-Gesetzgebung über Eisenbahnen und über elektrische Anlagen.
-
-C. Bau und Betrieb
-a. Feste Anlagen und Einrichtungen
-Art. 45
-Anwendbare
-Bestimmungen
-
-Für die Erstellung und die Instandhaltung von festen Anlagen der
-Trolleybusunternehmungen gelten sinngemäss die Bestimmungen der
-
-AS 1951 671
-1
-SR 744.21
-2
-Aufgehoben durch Art. 52 Abs. 2 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession (SR 744.11).
-3
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-4
-SR 744.21
-5
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-1
-
-744.211
-
-Automobilunternehmen und Trolleybusunternehmen
-
-Gesetzgebung über Eisenbahnen und jener über elektrische Anlagen,
-insbesondere die Verordnung vom 5. Dezember 19946 über elektrische
-Anlagen von Bahnen (VEAB).
-Art. 57
-Plangenehmigung
-
-1 Alle Pläne und Berechnungen zur Erstellung der festen Anlagen und
-
-Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz
-oder überwiegend dem Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), sowie jenes für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach den Bestimmungen des Eisenbahngesetzes vom 20. Dezember 19578 und der Verordnung vom
-2. Februar 20009 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
-Art. 6 - 710
-
-b. Trolleybusse und Trolleybusanhänger
-Art. 8
-Strassenfahrzeug11
+# A. …
 
-1 Der Bau der Fahrzeuge soll den Anforderungen sowohl des Verkehrs
+###### Art. 1 und 2[^2]
 
-auf der Strasse als des Betriebes auf den zu bedienenden Linien angepasst sein.
-2 Die technische Ausrüstung der Fahrzeuge hat sinngemäss den Vor-
+# B. Aufsicht
 
-schriften der Bundesgesetzgebung über den Motorfahrzeugverkehr zu
-entsprechen.
-3 Die
-
-Fahrzeuge müssen mindestens mit Heizung, elektrischer Beleuchtung und Lüftungseinrichtung versehen sein.12
-
-6
-7
-8
-9
-10
-11
-12
+###### Art. 3[^3]
 
-2
+Das Bundesamt für Verkehr (Bundesamt) übt die Aufsicht über die Trolleybusunternehmungen aus. Die Zuständigkeit des Bundesamtes richtet sich nach den Bestimmungen des Bundesgesetzes vom 29. März 1950[^4] über die Trolleybusunternehmungen und nach der Gesetzgebung über Eisenbahnen und über elektrische Anlagen.
 
-SR 734.42
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 742.101
-SR 742.142.1
-Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+# C. Bau und Betrieb
 
-744.211
+## a. Feste Anlagen und Einrichtungen
 
-Trolleybus–Verordnung
+### Anwendbare Bestimmungen
 
-Art. 913
-Elektrische
-Starkstromausrüstung
+###### Art. 4[^5]
 
-Für die Erstellung, den Betrieb und die Instandhaltung der elektrischen
-Einrichtungen der Fahrzeuge, insbesondere der galvanisch mit der
-Fahrleitung verbundenen Teile, gelten sinngemäss die Bestimmungen
-der Elektrizitätsgesetzgebung, insbesondere der VEAB14.
+Für die Erstellung und die Instandhaltung von festen Anlagen der Trolleybusunternehmungen gelten sinngemäss die Bestimmungen der Gesetzgebung über Eisenbahnen und jener über elektrische Anlagen, insbesondere die Eisenbahnverordnung vom 23. November 1983[^6].
 
-Plangenehmigung
-1. Planvorlagen
+### Plangenehmigung
 
-1 Für alle neuen Fahrzeuge sowie für alle nachträglichen wesentlichen
+###### Art. 5[^7]
 
-Art. 10
-Änderungen oder Umbauten von Fahrzeugen sind dem Bundesamt
-Pläne, Zeichnungen und Berechnungen einzureichen. Dies hat so
-rechtzeitig zu geschehen, dass Auflagen der Aufsichtsbehörde berücksichtigt werden können. Das Bundesamt prüft, ob die Vorschriften der
-massgeblichen Gesetzgebung eingehalten sind.15
-2 Es
+<sup>1</sup> Alle Pläne und Berechnungen zur Erstellung der festen Anlagen und Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz oder überwiegend dem Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), sowie jenes für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach den Bestimmungen des Eisenbahngesetzes vom 20. Dezember 1957[^8] und der Verordnung vom <br>2. Februar 2000[^9] über das Plangenehmigungsverfahren für Eisenbahnanlagen.
 
-sind nachstehende Unterlagen betreffend das Strassenfahrzeug
-einzureichen:16
-a.
+###### Art. 6 und 7[^10]
 
-Typenskizze (Längsansicht, Grundriss mit Anordnung des
-Wageninnern, Ansichten von vorn und hinten) mit näheren
-Angaben über:
-Hauptabmessungen,
-Gewichte: Tara und brutto,
-Platzzahl: Sitz- und Stehplätze,
-Bereifung,
-Bodenhöhe,
-Trittbretthöhe,
-den minimalen Abstand des tiefsten Punktes des beladenen
-Fahrzeuges vom Boden;
+## b. Trolleybusse und Trolleybusanhänger
 
-13
-14
-15
-16
+### Strassen-fahrzeug<sup>[^11]</sup>
 
-b.
+###### Art. 8
 
-Chassisplan;
+<sup>1</sup> Der Bau der Fahrzeuge soll den Anforderungen sowohl des Verkehrs auf der Strasse als des Betriebes auf den zu bedienenden Linien angepasst sein.
 
-c.
+<sup>2</sup> Die technische Ausrüstung der Fahrzeuge hat sinngemäss den Vorschriften der Bundesgesetzgebung über den Motorfahrzeugverkehr zu entsprechen.
 
-Bremsschema mit Bremsberechnung;
+<sup>3</sup> Die Fahrzeuge müssen mindestens mit Heizung, elektrischer Beleuchtung und Lüftungseinrichtung versehen sein.[^12]
 
-d.
+### Elektrische Starkstromausrüstung
 
-Belastungsplan mit Erstellergarantie;
+###### Art. 9[^13]
 
-e.
+Für die Erstellung, den Betrieb und die Instandhaltung der elektrischen Einrichtungen der Fahrzeuge, insbesondere der galvanisch mit der Fahrleitung verbundenen Teile, gilt die Eisenbahnverordnung vom 23. November 1983[^14].
 
-Lenkschema;
+### Plangenehmigung
 
-f.
+#### 1. Planvorlagen
 
-Zeichnung über Motoreinbau und Kraftübertragungsvorrichtung;
+###### Art. 10
 
-g.
+<sup>1</sup> Für alle neuen Fahrzeuge sowie für alle nachträglichen wesentlichen Änderungen oder Umbauten von Fahrzeugen sind dem Bundesamt Pläne, Zeichnungen und Berechnungen einzureichen. Dies hat so rechtzeitig zu geschehen, dass Auflagen der Aufsichtsbehörde berücksichtigt werden können. Das Bundesamt prüft, ob die Vorschriften der massgeblichen Gesetzgebung eingehalten sind.[^15]
 
-Zeichnung über neuartige Stromabnehmer;
+<sup>2</sup>
 
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 734.42
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Es sind nachstehende Unterlagen betreffend das Strassenfahrzeug einzureichen:[^16]
 
-3
+- a. Typenskizze (Längsansicht, Grundriss mit Anordnung des Wageninnern, Ansichten von vorn und hinten) mit näheren Angaben über:
+- Hauptabmessungen,
+- Gewichte: Tara und brutto,
+- Platzzahl: Sitz- und Stehplätze,
+- Bereifung,
+- Bodenhöhe,
+- Trittbretthöhe,
+- den minimalen Abstand des tiefsten Punktes des beladenen Fahrzeuges vom Boden;
+- b. Chassisplan;
+- c. Bremsschema mit Bremsberechnung;
+- d. Belastungsplan mit Erstellergarantie;
+- e. Lenkschema;
+- f. Zeichnung über Motoreinbau und Kraftübertragungsvorrichtung;
+- g. Zeichnung über neuartige Stromabnehmer;
+- h. Zeichnungen und Berechnung der Federn;
+- i. Luftleitungsschema mit Angaben über Luftdrücke und Inhalt der Druckluftbehälter sowie über Typ und Leistung des Kompressors;
+- k. Motorcharakteristik und Fahrzeugkurven (Fahr- und Bremskurven);
+- l. …[^17]
+- m. Schemata der Hilfs‑, Steuer‑, Heizungs‑, Beleuchtungs‑, Ventilations- und Signalstromkreise, mit Angabe der Leistungen und Spannungen.
 
-744.211
+<sup>3</sup>
 
-Automobilunternehmen und Trolleybusunternehmen
+Es sind nachstehende Unterlagen betreffend die elektrische Starkstromausrüstung einzureichen:
 
-h.
+- a. Schema der Hauptstromkreise mit Angaben über Netzschutz und Steuerung;
+- b. Schemata der ab Fahrleitung gespeisten Nebenstromkreise (z. B. Kompressormotor) und Heizungsstromkreise mit Angabe der Leistungen und Spannungen;
+- c. Angaben über die elektrische Isolation der ab Fahrleitung gespeisten Stromkreise und deren Prüfung.[^18]
 
-Zeichnungen und Berechnung der Federn;
+<sup>4</sup> Für Anhänger sind die in Absatz 2 Buchstaben a, b, c, d, e, h, i und m sowie die in Absatz 3 Buchstaben b und c erwähnten Unterlagen sowie Pläne über Kupplungseinrichtungen einzureichen.[^19]
 
-i.
+#### 2. Verfahren
 
-Luftleitungsschema mit Angaben über Luftdrücke und Inhalt
-der Druckluftbehälter sowie über Typ und Leistung des Kompressors;
+###### Art. 11
 
-k.
+<sup>1</sup> Das Bundesamt übermittelt der für den Motorfahrzeugverkehr zuständigen kantonalen Behörde über jeden neuen Fahrzeugtyp (Trolleybusse und Anhänger) die in Artikel 10 Absatz 2 unter den Buchstaben a–e erwähnten Unterlagen in einfacher Ausfertigung zur Vernehmlassung.
 
-Motorcharakteristik und Fahrzeugkurven (Fahr- und Bremskurven);
+<sup>2</sup> Übersteigen Abmessungen und Gewicht der Fahrzeuge die für Motorwagen geltenden Normen, so wird die Vorlage in jedem Fall der für den Motorfahrzeugverkehr zuständigen kantonalen Behörde unterbreitet. Die Genehmigung des Bundesamtes wird nur mit deren Zustimmung erteilt.
 
-l.
+<sup>3</sup> Die Genehmigung der Planvorlagen wird für ein bestimmtes Netz oder für genau zu bezeichnende Strecken erteilt und der Unternehmung sowie der zuständigen kantonalen Behörde, unter Beifügung der entsprechenden Pläne, mitgeteilt.
 
-...17
+<sup>4</sup> Vor Genehmigung der Vorlagen allfällig abgeschlossene Bau- und Lieferungsverträge haben keinen Anspruch auf Berücksichtigung.
 
-m. Schemata der Hilfs-, Steuer-, Heizungs-, Beleuchtungs-, Ventilations- und Signalstromkreise, mit Angabe der Leistungen
-und Spannungen.
-3 Es sind nachstehende Unterlagen betreffend die elektrische Stark-
+### Kennzeichen der Unternehmung. Numerierung der Fahrzeuge und Bezeichnung der Linien
 
-stromausrüstung einzureichen:
-a.
+###### Art. 12
 
-Schema der Hauptstromkreise mit Angaben über Netzschutz
-und Steuerung;
+<sup>1</sup> Auf beiden Längsseiten der Fahrzeuge ist in vollständiger Anschrift, in abgekürzter Form oder in sinnbildlicher Darstellung die Bezeichnung der betriebführenden Unternehmung anzubringen.
 
-b.
+<sup>2</sup> Alle zum Verkehr zugelassenen Fahrzeuge sind aussen mit einer gut sichtbaren Ordnungsnummer zu versehen, die mindestens eine Höhe von 10 cm aufweisen muss. Für die Trolleybusse ist sie vorne und hinten, für die Anhänger nur hinten anzubringen.[^20]
 
-Schemata der ab Fahrleitung gespeisten Nebenstromkreise
-(z. B. Kompressormotor) und Heizungsstromkreise mit Angabe der Leistungen und Spannungen;
+<sup>3</sup> Alle im Personenverkehr eingesetzten Trolleybusse sind mit einer Bezeichnung zu versehen, aus der die Fahrgäste die befahrene Strecke erkennen.
 
-c.
+### Betriebsmaterial, Unterhalt
 
-Angaben über die elektrische Isolation der ab Fahrleitung
-gespeisten Stromkreise und deren Prüfung.18
+###### Art. 13[^21]
 
-4 Für Anhänger sind die in Absatz 2 Buchstaben a, b, c, d, e, h, i und m
-sowie die in Absatz 3 Buchstaben b und c erwähnten Unterlagen sowie
-Pläne über Kupplungseinrichtungen einzureichen.19
+Die Unternehmung muss über die für einen störungsfreien Betrieb notwendigen Ersatzfahrzeuge oder Ersatzbestandteile verfügen. Sie sind periodisch gründlich zu untersuchen und instand zu stellen. Die elektrische Isolation ist laufend auf ihren Zustand zu prüfen.
 
-Art. 11
-2. Verfahren
+### Fahrzeugkontrolle
 
-1 Das
+###### Art. 14
 
-Bundesamt übermittelt der für den Motorfahrzeugverkehr
-zuständigen kantonalen Behörde über jeden neuen Fahrzeugtyp (Trolleybusse und Anhänger) die in Artikel 10 Absatz 2 unter den Buchstaben a–e erwähnten Unterlagen in einfacher Ausfertigung zur Vernehmlassung.
+Die Unternehmung hat über jeden Trolleybus und jeden Anhänger eine Kontrolle mit folgenden Aufzeichnungen zu führen:
 
-2 Übersteigen
+- a. die Nummer und Seriebezeichnung des Fahrzeuges;
+- b. die Namen der Ersteller sowie das Datum der Inbetriebsetzung des Fahrzeuges und seiner Hauptteile, wie Chassis, Karosserie, elektrische Ausrüstung;
+- c. die Art der Verwendung des Fahrzeuges und dessen Fahrleistungen;
+- d. das Datum, der Umfang und die Ergebnisse der Fahrzeugrevisionen;
+- e. das Datum und die Ergebnisse der Bremsproben sowie der Druckproben der Luftbehälter;
+- f. die am Fahrzeug vorgenommenen wichtigen Reparaturen und Änderungen, ferner Angaben über Ersatz oder Auswechslung mechanischer und elektrischer Teile, wie Lenkmechanismus, Bremsen, Motor, Anker, unter Beifügung des Datums;
+- g. die ausserordentlichen Vorkommnisse.
 
-Abmessungen und Gewicht der Fahrzeuge die für
-Motorwagen geltenden Normen, so wird die Vorlage in jedem Fall der
-für den Motorfahrzeugverkehr zuständigen kantonalen Behörde unterbreitet. Die Genehmigung des Bundesamtes wird nur mit deren
-Zustimmung erteilt.
+### Inverkehrsetzung und Prüfung der Fahrzeuge
 
-17
-18
-19
+###### Art. 15
 
-4
+<sup>1</sup> Neue, umgebaute oder von anderen Unternehmungen übernommene Fahrzeuge dürfen erst nach erteilter Bewilligung des Bundesamtes in Verkehr gesetzt werden.
 
-Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+<sup>2</sup> Diese Fahrzeuge sind dem Bundesamt rechtzeitig zu melden. Dieses setzt das Datum der amtlichen Prüfung fest, zu welcher die für den Motorfahrzeugverkehr zuständige kantonale Behörde eingeladen wird.
 
-744.211
+<sup>3</sup> Wird die Bewilligung auf Probefahrten beschränkt, so ist das Fahrzeug als Probewagen zu bezeichnen und darf nicht der Beförderung von Personen dienen.
 
-Trolleybus–Verordnung
+<sup>4</sup> Die Fahrzeuge werden periodisch durch das Bundesamt geprüft, welches jederzeit Nachprüfungen vornehmen kann. Nach einem Verkehrsunfall prüft der Sachverständige des Bundesamtes mit denjenigen der zuständigen kantonalen Behörde gemeinschaftlich das Fahrzeug.
 
-3 Die Genehmigung der Planvorlagen wird für ein bestimmtes Netz
+<sup>5</sup> Für Trolleybusse kann das Bundesamt die vorgeschriebenen Nachprüfungen Institutionen, Betrieben und Organisationen übertragen, welche für die vorschriftsgemässe Durchführung Gewähr bieten. Diese erstatten dem Bundesamt Bericht über die vorgenommenen Nachprüfungen.[^22]
 
-oder für genau zu bezeichnende Strecken erteilt und der Unternehmung sowie der zuständigen kantonalen Behörde, unter Beifügung der
-entsprechenden Pläne, mitgeteilt.
-4 Vor Genehmigung der Vorlagen allfällig abgeschlossene Bau- und
+### Verkehrsregeln
 
-Lieferungsverträge haben keinen Anspruch auf Berücksichtigung.
-Art. 12
-Kennzeichen der 1 Auf beiden Längsseiten der Fahrzeuge ist in vollständiger Anschrift,
-Unternehmung.
-Numerierung der in abgekürzter Form oder in sinnbildlicher Darstellung die BezeichFahrzeuge und
-nung der betriebführenden Unternehmung anzubringen.
-Bezeichnung der
-Linien
-2 Alle zum Verkehr zugelassenen Fahrzeuge sind aussen mit einer gut
+###### Art. 16
 
-sichtbaren Ordnungsnummer zu versehen, die mindestens eine Höhe
-von 10 cm aufweisen muss. Für die Trolleybusse ist sie vorne und
-hinten, für die Anhänger nur hinten anzubringen.20
-3 Alle im Personenverkehr eingesetzten Trolleybusse sind mit einer
+<sup>1</sup> Für den Verkehr der Trolleybusse auf der Strasse gelten die Vorschriften der Bundesgesetzgebung über den Motorfahrzeugverkehr.
 
-Bezeichnung zu versehen, aus der die Fahrgäste die befahrene Strecke
-erkennen.
-Art. 1321
-Betriebsmaterial,
-Unterhalt
+<sup>2</sup> Das Bundesamt kann im Rahmen der Motorfahrzeugverkehrsgesetzgebung je nach der Bauart der Fahrzeuge oder, wenn andere besondere Verhältnisse es rechtfertigen, maximale Fahrgeschwindigkeiten festsetzen.
 
-Die Unternehmung muss über die für einen störungsfreien Betrieb
-notwendigen Ersatzfahrzeuge oder Ersatzbestandteile verfügen. Sie
-sind periodisch gründlich zu untersuchen und instand zu stellen. Die
-elektrische Isolation ist laufend auf ihren Zustand zu prüfen (vgl.
-Art. 44 und 54 VEAB22).
-Art. 14
+## c. Trolleybusführer
 
-Fahrzeugkontrolle
+### Führerausweis
 
-20
-21
-22
+###### Art. 17
 
-Die Unternehmung hat über jeden Trolleybus und jeden Anhänger eine
-Kontrolle mit folgenden Aufzeichnungen zu führen:
-a.
+<sup>1</sup> Unter Vorbehalt der Bestimmungen dieser Verordnung gelten die Vorschriften der Motorfahrzeugverkehrsgesetzgebung über Führerausweise.
 
-die Nummer und Seriebezeichnung des Fahrzeuges;
+<sup>2</sup> Der Lernfahrausweis für Trolleybusse wird für die in Artikel 18 vorgesehenen Lernfahrten ausgestellt.
 
-b.
+<sup>3</sup> Der Führerausweis für Trolleybusse bildet eine eigene Kategorie des Führerausweises. Er darf nur Personen erteilt werden, die das 21. Lebensjahr vollendet haben und die den ärztlichen Minimalanforderungen zur Führung eines schweren Motorwagens zum Personentransport entsprechen.[^23] Der Bewerber hat ein Zeugnis eines durch die kantonale Behörde anerkannten Arztes, ein Leumundszeugnis und einen Strafregisterauszug beizubringen.
 
-die Namen der Ersteller sowie das Datum der Inbetriebsetzung
-des Fahrzeuges und seiner Hauptteile, wie Chassis, Karosserie,
-elektrische Ausrüstung;
+### Führerausbildung
 
-c.
+###### Art. 18[^24]
 
-die Art der Verwendung des Fahrzeuges und dessen Fahrleistungen;
+<sup>1</sup> Die Ausbildung der Führer obliegt den konzessionierten Trolleybusunternehmungen.
 
-d.
+<sup>2</sup> Die Fahrschüler sind zuerst über die Verkehrsregeln, die technische Beschaffenheit der Fahrzeuge und der elektrischen Anlagen sowie über die technischen Besonderheiten des Betriebes zu unterrichten.
 
-das Datum, der Umfang und die Ergebnisse der Fahrzeugrevisionen;
+<sup>3</sup> Für Bewerber, welche nicht im Besitze eines gültigen Führerausweises für schwere Motorwagen sind, beginnt die praktische Ausbildung mit der Führung eines schweren Lastwagens. Danach haben sie unter Aufsicht des kantonalen Motorfahrzeugsachverständigen den ersten Teil der Führerprüfung abzulegen (Art. 19 Abs. 4). Nach bestandener Prüfung wird die praktische Ausbildung auf Trolleybussen fortgesetzt.
 
-Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957 (AS 1957 834).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 734.42
+<sup>4</sup> Inhaber gültiger Führerausweise für schwere Motorwagen können die praktische Ausbildung direkt auf dem Trolleybus beginnen.
 
-5
+<sup>5</sup> Verfügt die konzessionierte Unternehmung über die zur Führung und zum Manövrieren der Fahrzeuge nötigen Anlagen für die vollständige Ausbildung der Führer, so kann das Bundesamt, nach Anhörung der zuständigen kantonalen Behörde, die Ausbildung ausschliesslich auf Trolleybussen bewilligen.
 
-744.211
+<sup>6</sup> Das Ausbildungsprogramm wird vom Bundesamt, im Einvernehmen mit der für den Motorfahrzeugverkehr zuständigen kantonalen Behörde, für jede Trolleybusunternehmung gesondert festgelegt. Die Zulassung zur Schlussprüfung setzt voraus, dass die Bewerber um den Führerausweis, mit Einschluss der Lehrzeit, während mindestens 60 Stunden einen Trolleybus oder einen schweren Motorwagen und einen Trolleybus geführt haben.
 
-Automobilunternehmen und Trolleybusunternehmen
+<sup>7</sup> Lernfahrten auf Trolleybussen sind nur in Begleitung einer Person, die den Führerausweis für diese Fahrzeugart besitzt, erlaubt.
 
-e.
+### Führerprüfung
 
-das Datum und die Ergebnisse der Bremsproben sowie der
-Druckproben der Luftbehälter;
+###### Art. 19
 
-f.
+<sup>1</sup>
 
-die am Fahrzeug vorgenommenen wichtigen Reparaturen und
-Änderungen, ferner Angaben über Ersatz oder Auswechslung
-mechanischer und elektrischer Teile, wie Lenkmechanismus,
-Bremsen, Motor, Anker, unter Beifügung des Datums;
+Für die Zulassung zur Führerprüfung gemäss Artikel 18 Absätze 4 und 5 oder zur zweiten Teilprüfung gemäss Artikel 18 Absatz 3 hat die Unternehmung beizubringen:
 
-g.
+- a. eine Bescheinigung, wonach der Bewerber die in Artikel 18 vorgeschriebene Ausbildung genossen hat;
+- b. einen Prüfungsbericht über gründliche Kenntnisse der technischen Beschaffenheit der Fahrzeuge und genügende Vertrautheit mit den Besonderheiten der elektrischen Einrichtungen.
 
-die ausserordentlichen Vorkommnisse.
+<sup>2</sup> Die Führerprüfung wird gemäss den Vorschriften dieser Verordnung von den kantonalen Motorfahrzeugsachverständigen durchgeführt.
 
-Art. 15
-Inverkehrsetzung und
-Prüfung der
-Fahrzeuge
+<sup>3</sup> Der Bewerber hat sich über die Kenntnis der Verkehrsvorschriften und der Funktionen der Lenkvorrichtung und der Bremsen des Trolleybusses auszuweisen. Er hat den Nachweis zu erbringen, dass er das Fahrzeug in jeder Lage beherrscht und es ohne Störung und Gefährdung des Verkehrs zu führen versteht.
 
-1 Neue, umgebaute oder von anderen Unternehmungen übernommene
+<sup>4</sup> Wird die Prüfung in zwei Teilprüfungen durchgeführt, so bezieht sich die erste auf die Kenntnis der Verkehrsvorschriften und die Befähigung, einen schweren Lastwagen zu lenken, die zweite auf die Führung eines Trolleybusses unter den im Absatz 3 erwähnten Bedingungen.
 
-Fahrzeuge dürfen erst nach erteilter Bewilligung des Bundesamtes in
-Verkehr gesetzt werden.
-2 Diese Fahrzeuge sind dem Bundesamt rechtzeitig zu melden. Dieses
+###### Art. 20[^25]
 
-setzt das Datum der amtlichen Prüfung fest, zu welcher die für den
-Motorfahrzeugverkehr zuständige kantonale Behörde eingeladen wird.
-3 Wird die Bewilligung auf Probefahrten beschränkt, so ist das Fahr-
+## d. Betrieb
 
-zeug als Probewagen zu bezeichnen und darf nicht der Beförderung
-von Personen dienen.
-4 Die Fahrzeuge werden periodisch durch das Bundesamt geprüft, wel-
+### Anwendbare Bestimmungen
 
-ches jederzeit Nachprüfungen vornehmen kann. Nach einem Verkehrsunfall prüft der Sachverständige des Bundesamtes mit denjenigen
-der zuständigen kantonalen Behörde gemeinschaftlich das Fahrzeug.
-5 Für Trolleybusse kann das Bundesamt die vorgeschriebenen Nach-
+###### Art. 21[^26]
 
-prüfungen Institutionen, Betrieben und Organisationen übertragen,
-welche für die vorschriftsgemässe Durchführung Gewähr bieten. Diese
-erstatten dem Bundesamt Bericht über die vorgenommenen Nachprüfungen.23
-Art. 16
-Verkehrsregeln
+Der Betrieb der Trolleybusunternehmungen ist nach den Bestimmungen der Konzession und den Vorschriften der Eisenbahn- und der Elektrizitätsgesetzgebung zu führen.
 
-1 Für den Verkehr der Trolleybusse auf der Strasse gelten die Vor-
+### Betriebsreglemente
 
-schriften der Bundesgesetzgebung über den Motorfahrzeugverkehr.
-2 Das Bundesamt kann im Rahmen der Motorfahrzeugverkehrsgesetz-
+###### Art. 22
 
-gebung je nach der Bauart der Fahrzeuge oder, wenn andere besondere
-Verhältnisse es rechtfertigen, maximale Fahrgeschwindigkeiten festsetzen.
+Betriebsreglemente der Trolleybusunternehmungen und dazu erlassene Ausführungsbestimmungen sowie deren Änderungen und Ergänzungen sind im Entwurf dem Bundesamt zur Genehmigung einzureichen. Das gleiche gilt für die Vorschriften über Bedienung und Unterhalt elektrischer Anlagen.
 
-23
+### Betriebseröffnung
 
-6
+###### Art. 23
 
-Eingefügt durch Anhang Ziff. II 6 der V vom 23. Febr. 2005 über die
-Fahrzeuge des Bundes und ihre Führer und Führerinnen (SR 514.31).
+<sup>1</sup> Die Eröffnung des Betriebes bedarf der Bewilligung des Bundesamtes. Diese wird nur erteilt, wenn die in Artikel 16 des Bundesgesetzes vom 29. März 1950 über die Trolleybusunternehmungen vorgeschriebene Haftpflichtversicherung abgeschlossen ist.
 
-Trolleybus–Verordnung
+<sup>2</sup> Vor Erteilung der Bewilligung zur Betriebseröffnung hat das Bundesamt die Anlagen, Einrichtungen und Fahrzeuge zu untersuchen und zu erproben. Dazu sind die beteiligten eidgenössischen und kantonalen Behörden einzuladen.
 
-744.211
+# D. …
 
-c. Trolleybusführer
-Art. 17
-Führerausweis
+###### Art. 24–25[^27]
 
-1 Unter Vorbehalt der Bestimmungen dieser Verordnung gelten die
+# D<sup>bis</sup>.[^28] Gebühren
 
-Vorschriften der Motorfahrzeugverkehrsgesetzgebung über Führerausweise.
-2 Der Lernfahrausweis für Trolleybusse wird für die in Artikel 18 vor-
+###### Art. 25a
 
-gesehenen Lernfahrten ausgestellt.
-3 Der Führerausweis für Trolleybusse bildet eine eigene Kategorie des
+Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^29].
 
-Führerausweises. Er darf nur Personen erteilt werden, die das
-21. Lebensjahr vollendet haben und die den ärztlichen Minimalanforderungen zur Führung eines schweren Motorwagens zum Personentransport entsprechen.24 Der Bewerber hat ein Zeugnis eines durch die
-kantonale Behörde anerkannten Arztes, ein Leumundszeugnis und
-einen Strafregisterauszug beizubringen.
-Art. 1825
-Führerausbildung
+# E. Übergangs- und Schlussbestimmungen
 
-1 Die Ausbildung der Führer obliegt den konzessionierten Trolleybus-
+## Übergangsbestimmungen
 
-unternehmungen.
-2 Die Fahrschüler sind zuerst über die Verkehrsregeln, die technische
+###### Art. 26
 
-Beschaffenheit der Fahrzeuge und der elektrischen Anlagen sowie
-über die technischen Besonderheiten des Betriebes zu unterrichten.
-3 Für Bewerber, welche nicht im Besitze eines gültigen Führerauswei-
+<sup>1</sup> Diese Verordnung findet auch Anwendung auf vor ihrem Inkrafttreten konzessionierte Trolleybusunternehmungen.
 
-ses für schwere Motorwagen sind, beginnt die praktische Ausbildung
-mit der Führung eines schweren Lastwagens. Danach haben sie unter
-Aufsicht des kantonalen Motorfahrzeugsachverständigen den ersten
-Teil der Führerprüfung abzulegen (Art. 19 Abs. 4). Nach bestandener
-Prüfung wird die praktische Ausbildung auf Trolleybussen fortgesetzt.
-4 Inhaber gültiger Führerausweise für schwere Motorwagen können
+<sup>2</sup> Die konzessionierten Unternehmungen melden dem Bundesamt innert eines Jahres nach der Inkraftsetzung dieser Verordnung die Numerierung ihrer Fahrzeuge.
 
-die praktische Ausbildung direkt auf dem Trolleybus beginnen.
-5 Verfügt die konzessionierte Unternehmung über die zur Führung und
+<sup>3</sup> Die Bewilligungen für die Inverkehrsetzung von Fahrzeugen und die Führerausweise, die vor Inkrafttreten des Gesetzes oder dieser Verordnung erteilt worden sind, bleiben weiterhin gültig. Bei nächster Gelegenheit sind jedoch die Führerausweise den neuen Bestimmungen anzupassen.
 
-zum Manövrieren der Fahrzeuge nötigen Anlagen für die vollständige
-Ausbildung der Führer, so kann das Bundesamt, nach Anhörung der
-zuständigen kantonalen Behörde, die Ausbildung ausschliesslich auf
-Trolleybussen bewilligen.
-6 Das Ausbildungsprogramm wird vom Bundesamt, im Einvernehmen
+## Inkrafttreten
 
-mit der für den Motorfahrzeugverkehr zuständigen kantonalen Behörde, für jede Trolleybusunternehmung gesondert festgelegt. Die Zulassung zur Schlussprüfung setzt voraus, dass die Bewerber um den
-24
-
-25
-
-Fassung der ersten zwei Sätze gemäss Art. 152 Ziff. 2 der V vom 27. Okt. 1976 über die
-Zulassung von Personen und Fahrzeugen zum Strassenverkehr, in Kraft seit 1. Jan. 1977
-(SR 741.51).
-Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957 (AS 1957 834).
-
-7
-
-744.211
-
-Automobilunternehmen und Trolleybusunternehmen
-
-Führerausweis, mit Einschluss der Lehrzeit, während mindestens
-60 Stunden einen Trolleybus oder einen schweren Motorwagen und
-einen Trolleybus geführt haben.
-7 Lernfahrten auf Trolleybussen sind nur in Begleitung einer Person,
-
-die den Führerausweis für diese Fahrzeugart besitzt, erlaubt.
-Art. 19
-Führerprüfung
-
-1 Für die Zulassung zur Führerprüfung gemäss Artikel 18 Absätze 4
-
-und 5 oder zur zweiten Teilprüfung gemäss Artikel 18 Absatz 3 hat die
-Unternehmung beizubringen:
-a.
-
-eine Bescheinigung, wonach der Bewerber die in Artikel 18
-vorgeschriebene Ausbildung genossen hat;
-
-b.
-
-einen Prüfungsbericht über gründliche Kenntnisse der technischen Beschaffenheit der Fahrzeuge und genügende Vertrautheit mit den Besonderheiten der elektrischen Einrichtungen.
-
-2 Die Führerprüfung wird gemäss den Vorschriften dieser Verordnung
-
-von den kantonalen Motorfahrzeugsachverständigen durchgeführt.
-3 Der Bewerber hat sich über die Kenntnis der Verkehrsvorschriften
-
-und der Funktionen der Lenkvorrichtung und der Bremsen des Trolleybusses auszuweisen. Er hat den Nachweis zu erbringen, dass er das
-Fahrzeug in jeder Lage beherrscht und es ohne Störung und Gefährdung des Verkehrs zu führen versteht.
-4 Wird die Prüfung in zwei Teilprüfungen durchgeführt, so bezieht
-
-sich die erste auf die Kenntnis der Verkehrsvorschriften und die Befähigung, einen schweren Lastwagen zu lenken, die zweite auf die Führung eines Trolleybusses unter den im Absatz 3 erwähnten Bedingungen.
-Art. 2026
-
-d. Betrieb
-Art. 2127
-Anwendbare
-Bestimmungen
-
-26
-27
-
-8
-
-Der Betrieb der Trolleybusunternehmungen ist nach den Bestimmungen der Konzession und den Vorschriften der Eisenbahn- und der
-Elektrizitätsgesetzgebung zu führen.
-
-Aufgehoben durch Art. 153 Bst. m der V vom 27. Okt. 1976 über die Zulassung von
-Personen und Fahrzeugen zum Strassenverkehr (SR 741.51).
-Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-Trolleybus–Verordnung
-
-744.211
-
-Art. 22
-Betriebsreglemente
-
-Betriebsreglemente der Trolleybusunternehmungen und dazu erlassene
-Ausführungsbestimmungen sowie deren Änderungen und Ergänzungen sind im Entwurf dem Bundesamt zur Genehmigung einzureichen.
-Das gleiche gilt für die Vorschriften über Bedienung und Unterhalt
-elektrischer Anlagen.
-Art. 23
-
-Betriebseröffnung
-
-1 Die Eröffnung des Betriebes bedarf der Bewilligung des Bundes-
-
-amtes. Diese wird nur erteilt, wenn die in Artikel 16 des Bundesgesetzes vom 29. März 1950 über die Trolleybusunternehmungen vorgeschriebene Haftpflichtversicherung abgeschlossen ist.
-2 Vor Erteilung der Bewilligung zur Betriebseröffnung hat das Bun-
-
-desamt die Anlagen, Einrichtungen und Fahrzeuge zu untersuchen und
-zu erproben. Dazu sind die beteiligten eidgenössischen und kantonalen
-Behörden einzuladen.
-
-D.28 ...
-Art. 24–25
-
-Dbis.29 Gebühren
-Art. 25a
-Die Gebühren richten sich nach der Gebührenverordnung BAV vom
-25. November 199830.
-
-E. Übergangs- und Schlussbestimmungen
-Art. 26
-Übergangsbestimmungen
-
-28
-29
-
-30
-
-1 Diese Verordnung findet auch Anwendung auf vor ihrem Inkraft-
-
-treten konzessionierte Trolleybusunternehmungen.
-
-Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Art. 52 Bst. c der Gebührenverordnung BAV vom 1. Juli 1987
-[AS 1987 1052]. Fassung gemäss Anhang Ziff. 6 der Gebührenverordnung BAV vom
-25. Nov. 1998, in Kraft seit 1. Jan. 1999 (SR 742.102).
-SR 742.102
-
-9
-
-744.211
-
-Automobilunternehmen und Trolleybusunternehmen
-
-2 Die
-
-konzessionierten Unternehmungen melden dem Bundesamt
-innert eines Jahres nach der Inkraftsetzung dieser Verordnung die
-Numerierung ihrer Fahrzeuge.
-
-3 Die Bewilligungen für die Inverkehrsetzung von Fahrzeugen und die
-
-Führerausweise, die vor Inkrafttreten des Gesetzes oder dieser Verordnung erteilt worden sind, bleiben weiterhin gültig. Bei nächster Gelegenheit sind jedoch die Führerausweise den neuen Bestimmungen
-anzupassen.
-Art. 27
-Inkrafttreten
-
-10
+###### Art. 27
 
 Diese Verordnung tritt am 20. Juli 1951 in Kraft.
+
+[^1]: SR 744.21
+[^2]: Aufgehoben durch Art. 52 Abs. 2 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession (AS 1999 721).
+[^3]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^4]: SR 744.21
+[^5]: Fassung gemäss Beilage 2 Ziff. II 5 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+[^6]: SR 742.141.1
+[^7]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^8]: SR 742.101
+[^9]: SR 742.142.1
+[^10]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^11]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^12]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^13]: Fassung gemäss Beilage 2 Ziff. II 5 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+[^14]: SR 742.141.1
+[^15]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^16]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^17]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^18]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^19]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^20]: Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957 (AS 1957 834).
+[^21]: Fassung gemäss Beilage 2 Ziff. II 5 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+[^22]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (AS 2005 1167).
+[^23]: Fassung der ersten zwei Sätze gemäss Art. 152 Ziff. 2 der V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, in Kraft seit 1. Jan. 1977 (AS 1976 2423).
+[^24]: Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957 (AS 1957 834).
+[^25]: Aufgehoben durch Art. 153 Bst. m der V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (AS 1976 2423).
+[^26]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^27]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^28]: Eingefügt durch Art. 52 Bst. c der Gebührenverordnung BAV vom 1. Juli 1987 (AS 1987 1052). Fassung gemäss Anhang Ziff. 6 der Gebührenverordnung BAV vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 754).
+[^29]: SR 742.102
