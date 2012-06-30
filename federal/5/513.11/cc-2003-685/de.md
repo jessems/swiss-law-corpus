@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20120101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 1. Januar 2012)
+vom 26. November 2003 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
@@ -92,9 +92,12 @@ Nicht in Formationen eingeteilte Angehörige der Armee
 MG gehören:
 a.
 
-Verwaltungsspezialisten: Militärdienstpflichtige, die aufgrund ihrer besonderen Kenntnisse regelmässig als Spezialisten in der Verwaltung des Departementsbereiches Verteidigung des VBS eingesetzt werden;
+…6
 
-b.6 Zugewiesene nach Artikel 6 MG;
+b.7
+
+Zugewiesene nach Artikel 6 MG;
+
 c.
 
 Auslandurlauber: Militärdienstpflichtige, die sich im bewilligten Auslandurlaub befinden;
@@ -106,7 +109,7 @@ Dispensierte: Militärdienstpflichtige, die vom Assistenz- oder vom Aktivdienst 
 e.
 
 Temporäre: Militärdienstpflichtige, deren persönliche Verhältnisse gemäss
-Artikel 66 der Verordnung vom 19. November 20037 über die Militärdienstpflicht nicht geordnet sind und die deshalb vorübergehend nicht in einer
+Artikel 66 der Verordnung vom 19. November 20038 über die Militärdienstpflicht nicht geordnet sind und die deshalb vorübergehend nicht in einer
 Funktion bei der Truppe verwendet werden können;
 
 f.
@@ -136,17 +139,19 @@ a.
 
 die Anzahl der Truppenkörper und Formationen;
 
-b.8 die Bezeichnung, die Verbandsnummer und die Unterstellung jedes Strukturelements;
-c.
+b.9 die Bezeichnung, die Verbandsnummer und die Unterstellung jedes Strukturelements;
+
 6
 7
 8
+9
 
 2
 
-die gesamthafte oder teilweise Zuordnung der Strukturelemente zur aktiven
-Armee oder zur Reserve.
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
+Aufgehoben durch Ziff. III der V vom 1. Juni 2012, mit Wirkung seit 1. Juli 2012
+(AS 2012 3415).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5047).
 SR 512.21
 Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6195).
@@ -155,14 +160,19 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 
 Verordnung
 
+c.
+
+die gesamthafte oder teilweise Zuordnung der Strukturelemente zur aktiven
+Armee oder zur Reserve.
+
 3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
 
 als Grosse Verbände; Militärpolizeiregionen als Truppenkörper und Detachemente
-als Truppeneinheiten.9
+als Truppeneinheiten.10
 4 Das VBS regelt die besonderen Unterstellungen von Truppenkörpern und Formati-
 
 onen in den Bereichen Ausbildung und personelle Angelegenheiten.
-Art. 510
+Art. 511
 Art. 6
 
 Gradbezeichnung nach der Entlassung aus der Militärdienstpflicht
@@ -176,12 +186,12 @@ führen.
 a.
 
 Angehörige der Armee die gestützt auf das MG oder das Militärstrafgesetz
-vom 13. Juni 192711 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
+vom 13. Juni 192712 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
 
 b.
 
 Militärisches Personal, dessen Arbeitsverhältnis beim VBS gestützt auf Artikel 12 Absätze 6 Buchstaben a–d oder 7 des Bundespersonalgesetzes vom
-24. März 200012 aufgelöst wurde.
+24. März 200013 aufgelöst wurde.
 
 Art. 7
 
@@ -194,26 +204,21 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
 
-die Verordnung vom 16. November 199413 über die Organisation der Armee;
-
-b.
-
-die Verordnung vom 22. Juni 199414 über den Armeestab.
-
-Art. 9
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-9
 10
 11
 12
 13
 14
+15
+
+a.
+
+die Verordnung vom 16. November 199414 über die Organisation der Armee;
+
+b.
+
+die Verordnung vom 22. Juni 199415 über den Armeestab.
 
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6499).
@@ -227,15 +232,32 @@ SR 172.220.1
 3
 
 513.11
+Art. 9
 
 Organisation der Armee
 
-Anhang15
-(Art. 4 Abs. 1)
+Inkrafttreten
 
-15
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 4
 
-Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe AS 2004
-5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195).
+Verordnung
+
+513.11
+Anhang16
+(Art. 4 Abs. 1)
+
+16
+
+Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
+(siehe AS 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101,
+2011 6195).
+
+5
+
+513.11
+
+6
+
+Organisation der Armee
