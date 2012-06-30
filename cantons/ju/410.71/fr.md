@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.71"
 title: "Ordonnance concernant le service de santé scolaire"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/50464/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/50466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9537"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ fonction et
 constitution
 
 Art. 916) 1 Les membres de la commission cantonale de santé scolaire sont
-nommés pour une période de quatre ans. Ceux qui sont nommés en cours de
-période le sont pour la fin de celle-ci.
+nommés pour la législature. Ceux qui sont nommés en cours de période le
+sont pour la fin de celle-ci.18)
 2
 
 Les membres de la commission sont rééligibles.
@@ -612,10 +612,17 @@ RSJU 410.111
 Texte inséré dans ladite ordonnance
 16)
 Nouvelle teneur selon l'art. 19 de l'ordonnance du 27 février 2007 concernant le service
-dentaire scolaire (RSJU 410.721), en vigueur depuis le 1er avril 2007
+dentaire scolaire, en vigueur depuis le 1er avril 2007 (RSJU 410.721)
 17)
 Introduit par l'art. 19 de l'ordonnance du 27 février 2007 concernant le service dentaire
-scolaire (RSJU 410.721), en vigueur depuis le 1er avril 2007
+scolaire, en vigueur depuis le 1er avril 2007 (RSJU 410.721)
+18)
+Nouvelle teneur selon le ch. V de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 2)
 
 11
+
+410.71
+
+12
