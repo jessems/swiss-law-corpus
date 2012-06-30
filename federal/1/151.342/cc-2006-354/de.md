@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/354"
 title: "Verordnung des UVEK vom 22. Mai 2006 über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs (VAböV)"
 short: "VAböV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/354/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-354-20100701-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/354/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-354-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über die technischen Anforderungen an die
 behindertengerechte Gestaltung des öffentlichen Verkehrs
 (VAböV)
-vom 22. Mai 2006 (Stand am 1. Juli 2010)
+vom 22. Mai 2006 (Stand am 1. Juli 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -61,8 +61,8 @@ SR 151.34
 2
 SR 151.3
 3
-Diese Norm kann bezogen werden beim Schweiz. Informationszentrum für technische
-Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon 052 224 54 54; www.snv.ch
+Diese Norm kann bezogen werden bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 4
 Fassung gemäss Ziff. I der V vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
 (AS 2010 1263).
@@ -154,10 +154,14 @@ des öffentlichen Verkehrs
 
 151.342
 
+1bis An den Haltepunkten mit bedeutendem Fahrgastwechsel muss für Hörbehinderte
+an entsprechend gekennzeichneten Stellen auf den Perrons und nötigenfalls an
+weiteren Standorten die Sprachverständlichkeit der akustischen Kundeninformation
+mindestens 0,7 STIMW – Stabw betragen.8
 2 In jeder Schalteranlage mit Gegensprecheinrichtungen ist mindestens ein Schalter
 
 mit einem Induktionsverstärker für Hörbehinderte zu versehen und entsprechend zu
-kennzeichnen.8
+kennzeichnen.9
 3 Generalanzeiger müssen die Voraussetzungen für eine akustische Abrufbarkeit der
 
 Informationen erfüllen, soweit dies technisch möglich ist.
@@ -173,7 +177,7 @@ behinderte störende Einflüsse zu vermeiden.
 staben sowie mit Unterlängen, aber ohne Serifen. Das Verhältnis der Klein- zu den
 Grossbuchstaben muss nach Möglichkeit 5 zu 7 betragen. Der Kontrastwert zum
 Hintergrund muss unter Berücksichtigung von Abdeckungen bei allen Lichtverhältnissen für Zeichen statischer Informationen und nicht selbstleuchtender Anzeigen
-mindestens 0,6 und für Zeichen selbstleuchtender Anzeigen mindestens 0,4 betragen.9
+mindestens 0,6 und für Zeichen selbstleuchtender Anzeigen mindestens 0,4 betragen.10
 3 Aushangfahrpläne und vergleichbare statische Informationen sind so anzubringen,
 dass sich die oberste Inhaltszeile höchstens auf 160 cm befindet. Die Grösse der
 Grossbuchstaben muss mindestens 4 mm (16 Punkt) betragen. Falls Monitore in
@@ -185,16 +189,15 @@ namen, muss pro Meter Lesedistanz die Grösse der Grossbuchstaben mindestens
 25 mm, die Grösse von Piktogrammen sowie von Gleis- und Sektorangaben mindestens 60 mm bei senkrechter Projektion zur Sehachse betragen; bei nicht senkrechter
 Projektion vergrössert sich diese Grösse entsprechend. Als Lesedistanz, gemessen
 auf dem Sehstrahl, gilt die grösstmögliche Annäherung bei einem Lesewinkel von
-maximal 45 Grad aus der Horizontalen bei einer Augenhöhe von 1,60 m.10
-5 Bei elektronischen Anzeigen, an die eine beliebige Annäherung möglich ist, muss
-
-die Grösse der Grossbuchstaben für Hauptinformationen mindestens 14 mm betragen. Ist keine beliebige Annäherung möglich, so muss pro Meter Lesedistanz die
-Grösse der Grossbuchstaben für Hauptinformationen mindestens 25 mm bei senkrechter Projektion zur Sehachse betragen; bei nicht senkrechter Projektion vergrössert sich diese Grösse entsprechend. Als Lesedistanz gilt die grösstmögliche Annäherung bei einem Lesewinkel von maximal 45 Grad aus der Horizontalen bei einer
+maximal 45 Grad aus der Horizontalen bei einer Augenhöhe von 1,60 m.11
 
 8
 9
 10
+11
 
+Eingefügt durch Ziff. I der V des UVEK vom 23. März 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3411).
 Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
 (AS 2010 1263).
 Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
@@ -208,13 +211,17 @@ Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 
 
 Grundrechte
 
+5 Bei elektronischen Anzeigen, an die eine beliebige Annäherung möglich ist, muss
+
+die Grösse der Grossbuchstaben für Hauptinformationen mindestens 14 mm betragen. Ist keine beliebige Annäherung möglich, so muss pro Meter Lesedistanz die
+Grösse der Grossbuchstaben für Hauptinformationen mindestens 25 mm bei senkrechter Projektion zur Sehachse betragen; bei nicht senkrechter Projektion vergrössert sich diese Grösse entsprechend. Als Lesedistanz gilt die grösstmögliche Annäherung bei einem Lesewinkel von maximal 45 Grad aus der Horizontalen bei einer
 Augenhöhe von 1,60 m. Abweichungen sind möglich bei Anzeigen, die mindestens
-über die nächsten zehn Verbindungen informieren.11
+über die nächsten zehn Verbindungen informieren.12
 6 Bei elektronischen Anzeigen ist Fettschrift zu verwenden; punktförmige Pixel-
 
 schriften sind in der Regel hell auf dunklem Grund zu halten. Bei Wechselanzeigen
 muss die Anzeigedauer mindestens 3 Sekunden pro maximal 20 Zeichen betragen.
-Laufschriften und rote Schriften sind zu vermeiden.12
+Laufschriften und rote Schriften sind zu vermeiden.13
 7 Monitore an für die Orientierung wichtigen Standorten sind in der Regel so anzu-
 
 bringen, dass sich die oberste Inhaltszeile höchstens auf 160 cm befindet. Befinden
@@ -234,28 +241,23 @@ ein taktiles Leitsystem und ein Treffpunkt einzurichten.
 
 sind mit blindengerechten Elementen wie einem Sockel oder einem Fusssteg zu
 versehen. Grosse Glasflächen sind nötigenfalls mit sehbehindertengerechten Markierungen zu versehen.
-4 Perronkanten müssen ausreichend beleuchtet sein.13
+4 Perronkanten müssen ausreichend beleuchtet sein.14
 
 Art. 8
 
 Besondere Informationen für Personen im Rollstuhl
 
-Die rollstuhlgängigen Zu- und Abgänge, die Standorte der mobilen Einstiegshilfen
+1 Die rollstuhlgängigen Zu- und Abgänge, die Standorte der mobilen Einstiegshilfen
+
 und die Einstiegsstellen auf den Perrons sind deutlich zu signalisieren, soweit dies
 betrieblich möglich ist.
-Art. 9
+2 Die Rollstuhlplätze in den Fahrzeugen sind mit einem mindestens 60 mm grossen,
 
-Billettautomaten und Entwerter
-
-1 Billettautomaten und Entwerter müssen grundsätzlich durch Behinderte bedient
-
-werden können. Ist dies für einzelne Behinderungsarten nicht gewährleistet, so
-müssen den betroffenen Personengruppen angemessene Ersatzlösungen angeboten
-werden.
-
-11
+in weiss auf blauem Grund gehaltenen Rollstuhlsymbol zu kennzeichnen.15
 12
 13
+14
+15
 
 4
 
@@ -265,21 +267,32 @@ Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 
 (AS 2010 1263).
 Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
 (AS 2010 1263).
+Eingefügt durch Ziff. I der V des UVEK vom 23. März 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3411).
 
 Technische Anforderungen an die behindertengerechte Gestaltung
 des öffentlichen Verkehrs
 
+Art. 9
+
 151.342
 
+Billettautomaten und Entwerter
+
+1 Billettautomaten und Entwerter müssen grundsätzlich durch Behinderte bedient
+
+werden können. Ist dies für einzelne Behinderungsarten nicht gewährleistet, so
+müssen den betroffenen Personengruppen angemessene Ersatzlösungen angeboten
+werden.
 2 Die Höhe der Bedienungselemente von Billettautomaten darf maximal 130 cm
 
 betragen. Der Münzeinwurf kann höher platziert werden, wenn sich höchstens auf
-der Maximalhöhe eine Vorrichtung für die bargeldlose Zahlung befindet.14
+der Maximalhöhe eine Vorrichtung für die bargeldlose Zahlung befindet.16
 3 Die
 
 Höhe des Entwerterschlitzes von Billettautomaten und Entwertern an den
 Haltepunkten und in den Fahrzeugen darf maximal 110 cm betragen. In den Fahrzeugen mit Billettautomaten oder Entwertern muss mindestens jeweils eines dieser
-Geräte im Rollstuhlbereich installiert sein.15
+Geräte im Rollstuhlbereich installiert sein.17
 
 Art. 10
 
@@ -287,8 +300,15 @@ Türöffnungstasten an Fahrzeugen
 
 1 Für die Allgemeinheit bestimmte Türöffnungstasten an Fahrzeugen (Türdrücker)
 
-sind mindestens 80 cm, höchstens 120 cm über dem jeweiligen Stehbereich anzubringen. Sie müssen mit minimalem Kraftaufwand und für Personen mit Handstumpf, Armstumpf oder Prothese bedienbar sein und sich vom Hintergrund mit
-einem Kontrastwert von 0,6 abheben.16
+sind mindestens 80 cm, höchstens 120 cm über dem jeweiligen Stehbereich anzubringen. Sie müssen mit einem Kraftaufwand von minimal 5 und maximal 15 N und
+für Personen mit Handstumpf, Armstumpf oder Prothese bedienbar sein und sich
+vom Hintergrund mit einem Kontrastwert von 0,6 abheben. Die Umrandung der
+Türdrücker ist gelb, grün, grau oder schwarz.18
+1bis Die Funktion der Türdrücker muss durch taktile Markierungen für Sehbehinderte
+und Blinde identifizierbar sein. Die Markierung besteht aus zwei Winkelsymbolen
+mit einer Höhe von mindestens 14 mm, einem Abstand zueinander von 4‒6 mm,
+einer Strichdicke von 1‒3 mm und einer Erhabenheit 1‒1,5 mm. Drücker auf Haltestangen müssen keine taktile Markierung aufweisen, wenn kein Türdrücker für
+Personen im Rollstuhl gemäss Absatz 5 auf dieser Stange vorhanden ist.19
 2 Türdrücker auf ebenen Flächen müssen mindestens 5 mm reliefartig erhöht sein.
 3 Kann der Wagenführer oder die Wagenführerin nicht an allen Haltepunkten alle
 
@@ -300,7 +320,27 @@ akustischen Findesignals auffinden oder die Türen mittels einer Fernbedienung
 
 a.
 
+16
+17
+18
+19
+
 müssen die Türöffnung beim nächsten Halt vormerken und auslösen;
+
+Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+Fassung gemäss Ziff. I der V des UVEK vom 23. März 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3411).
+Eingefügt durch Ziff. I der V des UVEK vom 23. März 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3411).
+
+5
+
+151.342
+
+Grundrechte
 
 b.
 
@@ -309,39 +349,19 @@ Fahrgastraum optisch und akustisch quittieren;
 
 c.
 
-sind auf vertikalen Haltestangen anzubringen; sie können auch auf oder
-unmittelbar neben den Türen sowie an geeigneten Stellen an den Fahrzeugwänden angebracht werden;
+sind auf vertikalen Haltestangen anzubringen; sie können auch auf oder unmittelbar neben den Türen sowie an geeigneten Stellen an den Fahrzeugwänden angebracht werden;
 
 d.
 
-müssen Sehbehinderten und Blinden die Funktion durch ein akustisches
-Zeichen oder einen Druckpunkt bestätigen.
+müssen Sehbehinderten und Blinden die Funktion durch ein akustisches Zeichen oder einen Druckpunkt bestätigen.
 
 5 Für die Türen mit Rollstuhlzugang müssen Türdrücker für Personen im Rollstuhl
 
 vorhanden sein. Sie sind innen und aussen am Fahrzeug an geeigneten Stellen mindestens 70 cm, höchstens 90 cm über dem jeweiligen Stehbereich anzubringen. Sie
 müssen ein Rollstuhlpiktogramm aufweisen und sich in Blau von den übrigen Türdrückern abheben. Nötigenfalls müssen sie eine längere Öffnungszeit bewirken.
 Falls eine Aktion des Fahrpersonals erforderlich ist, müssen sie ein geeignetes
-
-14
-15
-16
-
-Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-
-5
-
-151.342
-
-Grundrechte
-
 optisches und akustisches Signal beim Fahrpersonal und nötigenfalls im Türbereich
-auslösen.17
+auslösen.20
 
 3. Abschnitt:
 Besondere Anforderungen im Bus- und Trolleybusverkehr
@@ -372,7 +392,22 @@ Rollstuhleinfahrtsfläche
 
 Rollstuhleinfahrtsfläche umfasst den Bereich, den Personen im Rollstuhl
 benötigen, um in das Fahrzeug einsteigen zu können. Sie grenzt an die Aussenkante
-von fahrzeuggebundenen oder mobilen Rampen, Überbrückungsblechen oder mobilen Einstiegshilfen.18
+von fahrzeuggebundenen oder mobilen Rampen, Überbrückungsblechen oder mobilen Einstiegshilfen.21
+
+20
+21
+
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+
+Technische Anforderungen an die behindertengerechte Gestaltung
+des öffentlichen Verkehrs
+
+151.342
 
 2 Die Rollstuhleinfahrtsfläche darf keine Hindernisse aufweisen. Sie muss mindes-
 
@@ -387,24 +422,8 @@ Bodenmarkierungen
 Für Sehbehinderte und Blinde sind an der Haltestelle auf der Höhe der vordersten
 Fahrzeugtüre taktil und optisch erkennbare Markierungen von mindestens 90 cm
 Länge und Breite nach der Norm SN 640 852 «Taktil-visuelle Markierungen für
-
-17
-18
-
-6
-
-Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-
-Technische Anforderungen an die behindertengerechte Gestaltung
-des öffentlichen Verkehrs
-
-151.342
-
-blinde und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassenund Verkehrsfachleute VSS, Ausgabe Mai 200519, anzubringen.
-Art. 1420
+blinde und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassenund Verkehrsfachleute VSS, Ausgabe Mai 200522, anzubringen.
+Art. 1423
 
 Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
 
@@ -418,8 +437,7 @@ b.
 für Personen im Rollstuhl oder mit Rollator, indem zwischen dem Perron
 und dem Einstiegsbereich des Fahrgastraums:
 1. eine Niveaudifferenz und eine Spaltbreite von maximal je 5 cm erreichbar sind, oder
-2. eine Niveaudifferenz von maximal 3 cm und eine Spaltbreite von
-maximal 7 cm erreichbar sind.
+2. eine Niveaudifferenz von maximal 3 cm und eine Spaltbreite von maximal 7 cm erreichbar sind.
 
 Art. 15
 
@@ -427,74 +445,67 @@ Fahrzeuge und Fahrzeugausrüstungen
 
 1 Es sind Niederflurfahrzeuge einzusetzen. Ist es insbesondere aus topografischen
 
-Gründen erforderlich, so sind in begründeten Fällen Hochflurfahrzeuge zulässig.21
+Gründen erforderlich, so sind in begründeten Fällen Hochflurfahrzeuge zulässig.24
 2 Die
 
 Fahrzeuge müssen den Anforderungen des Anhangs VII der Richtlinie
-2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 200122
+2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 200125
 über besondere Vorschriften für Fahrzeuge zur Personenbeförderung mit mehr als
 acht Sitzplätzen ausser dem Fahrersitz und zur Änderung der Richtlinien
 70/156/EWG und 97/27/EG entsprechen. Vorbehalten sind folgende Abweichungen
 (Ziffern von Anhang VII in Klammern):
-a.
 
-Die Neigung von fahrzeuggebundenen oder mobilen Rampen darf maximal
-18 Prozent betragen, wenn das Personal beim Ein- und Aussteigen behilflich
-ist (3.11.4.1.3).
-
-abis.23 Die Behindertensitze müssen auch durch altersbedingt eingeschränkte Personen benützt werden können und sind entsprechend zu kennzeichnen
-(3.2.1).
-b.
-
-19
-20
-21
 22
 23
+24
+25
 
-In Fahrzeugen der Klassen M1 und M2:
-1. sind Behindertensitze fakultativ (3.2.1),
-2. sind Kommunikationseinrichtungen fakultativ (3.3),
-
-Diese Norm kann bezogen werden beim Schweiz. Informationszentrum für technische
-Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon 052 224 54 54; www.snv.ch
+Diese Norm kann bezogen werden bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
 (AS 2010 1263).
 Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
 (AS 2010 1263).
 ABl. L 042 vom 13.2.2002, S. 1
-Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
 
 7
 
 151.342
-3.
-4.
-5.
-c.
+a.
 
 Grundrechte
 
-ist eine Rampe an der Hecktüre zulässig, wenn das Personal beim Einund Aussteigen behilflich ist (3.6.2),
-ist die Hilfestellung durch das Personal auch für den Zugang zum Rollstuhlstellplatz zulässig (3.6.4),
-ist die Türbetätigung fakultativ (3.9).
+Die Neigung von fahrzeuggebundenen oder mobilen Rampen darf maximal
+18 Prozent betragen, wenn das Personal beim Ein- und Aussteigen behilflich
+ist (3.11.4.1.3).
+
+abis.26 Die Behindertensitze müssen auch durch altersbedingt eingeschränkte Personen benützt werden können und sind entsprechend zu kennzeichnen
+(3.2.1).
+b.
+
+In Fahrzeugen der Klassen M1 und M2:
+1. sind Behindertensitze fakultativ (3.2.1),
+2. sind Kommunikationseinrichtungen fakultativ (3.3),
+3. ist eine Rampe an der Hecktüre zulässig, wenn das Personal beim Einund Aussteigen behilflich ist (3.6.2),
+4. ist die Hilfestellung durch das Personal auch für den Zugang zum Rollstuhlstellplatz zulässig (3.6.4),
+5. ist die Türbetätigung fakultativ (3.9).
+
+c.
 
 In Fahrzeugen der Klasse M3 genügt ein Behindertensitz (3.2.1).
 
-cbis.24 Rollstühle sind durch einen Rollgurt zu sichern, der mit einem Haken an
+cbis.27 Rollstühle sind durch einen Rollgurt zu sichern, der mit einem Haken an
 einer geeigneten Stelle des Rollstuhls eingehängt wird.
 d.
 
 In Fahrzeugen der Klasse M3 von mehr als 12 m Länge, die mehrheitlich im
 Agglomerationsverkehr eingesetzt werden, müssen zwei Stellplätze für Rollstühle vorhanden sein.
 
-Art. 1625
+Art. 1628
 
 Erkennbarkeit von Türen
 
-Türen, die durch die Fahrgäste bedient werden, müssen auf der Fahrzeugaussenseite
-für Sehbehinderte erkennbar sein.
+Die Form der Türen, die durch die Fahrgäste bedient werden, muss auf der Fahrzeugaussenseite für Sehbehinderte erkennbar sein.
 
 4. Abschnitt: Besondere Anforderungen im Seilbahnverkehr
 Art. 17
@@ -509,7 +520,26 @@ beheizten oder gedeckten Rampen maximal 12 Prozent betragen.
 
 im Passagierbereich dürfen eine Maschenweite von maximal
 10×20 mm aufweisen.
+
+26
+27
+28
+
+8
+
+Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+Fassung gemäss Ziff. I der V des UVEK vom 23. März 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3411).
+
+Technische Anforderungen an die behindertengerechte Gestaltung
+des öffentlichen Verkehrs
+
 Art. 18
+
+151.342
 
 Fahrzeuge
 
@@ -521,23 +551,7 @@ aufweisen.
 2 Bei Standseil- und Pendelbahnen muss die Schliessung der Türen bei unbegleite-
 
 tem Betrieb für Hör- und Sehbehinderte optisch und akustisch erkennbar angekündigt werden.
-
-24
-25
-
-8
-
-Eingefügt durch Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-
-Technische Anforderungen an die behindertengerechte Gestaltung
-des öffentlichen Verkehrs
-
-Art. 1926
-
-151.342
+Art. 1929
 
 Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
 
@@ -566,6 +580,9 @@ Art. 20
 Kundeninformation und -kommunikation, Notrufsysteme
 
 Artikel 4 gilt nur:
+
+29
+
 a.
 
 beim unbegleiteten Betrieb: für Notrufsysteme;
@@ -574,6 +591,15 @@ b.
 
 beim unbegleiteten Betrieb von Standseil- und Pendelbahnen mit Zwischenstationen: für Anlagen zur Kundeninformation und -kommunikation und für
 Notrufsysteme.
+
+Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
+(AS 2010 1263).
+
+9
+
+151.342
+
+Grundrechte
 
 5. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -589,15 +615,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 2. Juli 2006 in Kraft.
 
-26
-
-Fassung gemäss Ziff. I der V des UVEK vom 26. Jan. 2010, in Kraft seit 1. Juli 2010
-(AS 2010 1263).
-
-9
-
-151.342
-
 10
-
-Grundrechte
