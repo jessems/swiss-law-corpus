@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110086/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/110092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -1111,7 +1111,7 @@ a
 
 7000 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung
 stehende Kind, für dessen Unterhalt die steuerpflichtige [Durch die Redaktionskommission am 7.
-Mai 2010 in Anwendung von Arti-kel 25 des Publikationsgesetzes berichtigt.] Person sorgt; werden die
+Mai 2010 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.] Person sorgt; werden die
 Eltern getrennt besteuert, so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter
 gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach Artikel 38 Absatz 1
 Buchstabe c für das Kind geltend gemacht werden, [Fassung vom 23. 3. 2010]
@@ -1225,23 +1225,23 @@ in Franken
 
 5,70 für die weiteren
 
-25 700
+39 700 [Berichtigt am 11. 5. 2012 ]
 
 5,85 für die weiteren
 
-25 700
+51 800 [Berichtigt am 11. 5. 2012 ]
 
 5,95 für die weiteren
 
-35 900
+51 800 [Berichtigt am 11. 5. 2012 ]
 
 6,20 für die weiteren
 
-82 900
+51 800 [Berichtigt am 11. 5. 2012 ]
 
 6,40 für die weiteren
 
-145 100
+134 700 [Berichtigt am 11. 5. 2012 ]
 
 6,50 für jedes weitere Einkommen
 2 Die Einkommenssteuer beträgt für die übrigen Steuerpflichtigen:
@@ -6174,3 +6174,5 @@ BAG 11–99, in Kraft am 1. 1. 2012
 16.6.2011 G
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
 2012
+11.5.2012 G
+BAG 12–43, in Kraft am 1. 7. 2012
