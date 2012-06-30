@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Reglement über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25303/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/25308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ format: "pdf"
 Reglement
 vom 20. Juni 2000
 
-über die Jagd sowie den Schutz wild lebender Säugetiere
+über die Jagd sowie den Schutz wildlebender Säugetiere
 und Vögel und ihrer Lebensräume (JaR)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
-Schutz wild lebender Säugetiere und Vögel sowie die dazugehörige
+Schutz wildlebender Säugetiere und Vögel sowie die dazugehörige
 Verordnung vom 29. Februar 1988 (Bundesverordnung);
 gestützt auf die Verordnung des Bundesrates vom 21. Januar 1991 über die
 Wasser- und Zugvogelreservate von internationaler und nationaler
@@ -28,16 +27,18 @@ die eidgenössischen Jagdbanngebiete;
 gestützt auf das Konkordat vom 22. Mai 1978 über die Ausübung und die
 Beaufsichtigung der Jagd;
 gestützt auf das Gesetz vom 14. November 1996 über die Jagd sowie den
-Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume (JaG);
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG);
 auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Zweck
+
 Dieses Reglement bezweckt, das Gesetz über die Jagd sowie den Schutz
-wild lebender Säugetiere und Vögel und ihrer Lebensräume, mit Ausnahme
+wildlebender Säugetiere und Vögel und ihrer Lebensräume, mit Ausnahme
 der Bestimmungen über die Ausübung der Jagd, auszuführen.
 
 1
@@ -49,7 +50,9 @@ Jagd – R
 2. KAPITEL
 Vollzugsbehörden
 Art. 2
+
 Amt für Wald, Wild und Fischerei (Art. 5 JaG)
+
 Zur Erfüllung der Aufgaben, die ihm die Jagdgesetzgebung überträgt,
 verfügt das Amt für Wald, Wild und Fischerei (das Amt) über
 wissenschaftliche
@@ -72,22 +75,22 @@ der Land- und Forstwirtschaft präsidiert.
 Art. 4
 
 b) Arbeitsweise (Art. 7 JaG)
-
-1 Die
-
 Kommission tagt mindestens einmal pro Jahr oder sooft es der
 Präsident für notwendig erachtet. Ferner können mindestens vier Mitglieder
 die Einberufung verlangen.
 2 Die Kommission kann Dritte beiziehen, um besondere Probleme zu
 behandeln.
+1 Die
+
 3 Das Amt führt das Sekretariat.
+
 3. KAPITEL
 Schutz des Wildes und der Lebensräume
 Art. 5
 Begriffe (Art. 9 und 10 JaG)
-Als Lebensräume gelten die natürlichen Lebensräume, die den wild
-lebenden Tieren die erforderlichen Lebensgrundlagen bieten.
-2 Unter Gleichgewicht der wild lebenden Tiere ist das Vorkommen und die
+Als Lebensräume gelten die natürlichen Lebensräume, die den
+wildlebenden Tieren die erforderlichen Lebensgrundlagen bieten.
+2 Unter Gleichgewicht der wildlebenden Tiere ist das Vorkommen und die
 Verteilung einer Art im Verhältnis zu anderen Arten oder im Verhältnis zu
 ihren Lebensräumen sowie das ausgewogene Verhältnis der Geschlechter
 und Altersklassen zu verstehen.
@@ -104,7 +107,7 @@ Art. 6
 Aufgaben des Staates
 a) Schutzpflicht (Art. 9 JaG)
 Die Dienststellen und Anstalten des Staates, deren Tätigkeit die
-Lebensräume der wild lebenden Tiere unmittelbar berührt, müssen bei der
+Lebensräume der wildlebenden Tiere unmittelbar berührt, müssen bei der
 Erfüllung
 ihrer
 Aufgaben
@@ -120,23 +123,24 @@ b) Besondere Massnahmen (Art. 10 und 39 JaG)
 
 1 Der Staat kann Massnahmen zur Schaffung, zur Wiederherstellung, zur
 
-Erweiterung oder zum Unterhalt der Lebensräume der wild lebenden Tiere
+Erweiterung oder zum Unterhalt der Lebensräume der wildlebenden Tiere
 fördern.
 2 Folgende Massnahmen können gefördert werden:
-a) die Anlage von Dauergrünland, das für die wild lebenden Tiere günstig
+
+a) die Anlage von Dauergrünland, das für die wildlebenden Tiere günstig
 ist, insbesondere von Buntbrachen, auf landwirtschaftlich genutzten
 Flächen;
 b) das Pflanzen von Hecken und Feldgehölzen auf landwirtschaftlich
 genutzten Flächen, sofern sie zur Vernetzung von Lebensräumen
 notwendig sind;
 c) die Schaffung von Feuchtgebieten oder Trockenstandorten, die für die
-wild lebenden Tiere besonders günstig sind;
+wildlebenden Tiere besonders günstig sind;
 d) die Vergrösserung der Äsungsflächen im Wald;
 e) die Anpassung von Gebäuden und Anlagen, so dass seltene Tierarten
 darin wohnen können;
 f) das Anbringen von Nisthilfen für seltene und bedrohte Vogelarten;
 g) die Aktionen zur Jungtierrettung;
-h) die Verhütung der durch wild lebende Tiere verursachten
+h) die Verhütung der durch wildlebende Tiere verursachten
 Verkehrsunfälle.
 3 Die Hilfe des Staates kann Gemeinden, anderen öffentlich-rechtlichen
 Körperschaften, Jägervereinigungen, Naturschutzorganisationen und
@@ -157,7 +161,9 @@ Jagd – R
 5 Sind Beiträge in Anwendung einer anderen Gesetzgebung möglich, so
 
 werden die Beiträge im Sinne dieses Artikels nur ergänzend ausgerichtet.
+
 6 Das Amt prüft die Beitragsgesuche, bestimmt je nach Zweckmässigkeit
+
 und Notwendigkeit der Massnahmen die Art und den Umfang der Hilfe und
 erlässt die entsprechenden Entscheide. Es schliesst wenn nötig mit den
 Begünstigten Verträge ab.
@@ -174,7 +180,7 @@ Art. 8
 
 Störung (Art. 10 JaG)
 a) Allgemeines
-1 Es ist verboten, wild lebende Tiere absichtlich auf irgendeine Art und
+1 Es ist verboten, wildlebende Tiere absichtlich auf irgendeine Art und
 Weise zu stören.
 2 Die land- und forstwirtschaftlichen Arbeiten, Notfälle und die vom Amt
 bewilligten Abschreckungsmassnahmen zur Verhütung von Wildschäden
@@ -183,9 +189,9 @@ aufgeschoben werden, wenn sie das Überleben seltener und bedrohter Arten
 gefährden.
 3 Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten,
 Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln mit dem
-Ziel, wild lebende Tiere in der Nacht aufzuspüren oder nach Wildspuren zu
+Ziel, wildlebende Tiere in der Nacht aufzuspüren oder nach Wildspuren zu
 suchen, ist verboten. Die Verwendung von künstlichen Lichtquellen mit
-einer Leistung von mehr als 2 W mit dem Ziel, wild lebende Tiere zu
+einer Leistung von mehr als 2 W mit dem Ziel, wildlebende Tiere zu
 beobachten, ist verboten.
 4 Die Einrichtung von Beobachtungsposten (Unterstände usw.) für
 Auerhuhn, Adler oder Uhu ist verboten.
@@ -199,10 +205,8 @@ b) Fotografieren und Filmen
 1 Das Fotografieren und Filmen darf das Leben der Tiere nicht gefährden
 
 und die Lebensräume nicht beeinträchtigen.
-Amt kann vorübergehend örtliche Einschränkungen oder Verbote
+2 Das Amt kann vorübergehend örtliche Einschränkungen oder Verbote
 erlassen.
-
-2 Das
 
 4
 
@@ -211,9 +215,7 @@ erlassen.
 Jagd – R
 
 Art. 10
-
 c) Jagdschiessen
-
 Die Durchführung eines «Jagdschiessens» ausserhalb eines ständigen
 Schiessstandes bedarf der Bewilligung des Oberamts; dieses holt die
 Stellungnahme des Amts ein.
@@ -221,27 +223,31 @@ Art. 11
 
 d) Markierung
 
-1 Das
-
-Markieren wild lebender Tiere und Vögel muss so durchgeführt
+Das Markieren wildlebender Tiere und Vögel muss so durchgeführt
 werden, dass die Tiere möglichst wenig gestört werden.
 2 Jede Person, die zur Markierung der Tiere befugt ist, muss sich zu Beginn
 der Markierungszeit beim Wildhüter-Fischereiaufseher der Region melden,
 in der sie tätig ist.
+1
+
 3 Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
+
 Art. 12
 
 e) Hunde
 ea) Allgemeines
 
 1–4 …
-5 Die Beamten der Wildhut können Hunde abschiessen, die sich nicht
+5 Die
+
+Beamten der Wildhut können Hunde abschiessen, die sich nicht
 einfangen lassen, wenn sie:
 a) deren Halter nicht kennen und feststellen, dass diese Hunde
-gewohnheitsmässig streunen, wild lebende Tiere aufstöbern oder
+gewohnheitsmässig streunen, wildlebende Tiere aufstöbern oder
 verfolgen oder wildern;
 b) sie weiterhin unbeaufsichtigt und in grosser Entfernung des Hauses des
 Halters antreffen, obwohl dieser verwarnt oder verzeigt wurde.
+
 6…
 
 Art. 13
@@ -261,7 +267,7 @@ Art. 14
 ec) Kynologische Veranstaltungen
 
 Kynologische Veranstaltungen, bei denen Hunde von der Leine gelassen
-werden und möglicherweise wild lebende Tiere aufspüren oder wildern
+werden und möglicherweise wildlebende Tiere aufspüren oder wildern
 könnten, bedürfen der Bewilligung des Amts.
 
 5
@@ -271,11 +277,8 @@ könnten, bedürfen der Bewilligung des Amts.
 Jagd – R
 
 Art. 15
-
 Anlässe (Art. 11 JaG)
-
 1 Wett- und Orientierungsläufe mit mehr als 1000 Teilnehmern und Rad-,
-
 Pferde-, Ski- und Schneeschuhrennen sowie andere Sportanlässe und Feste
 mit mehr als 300 Teilnehmern (in den eidgenössischen Jagdbanngebieten
 und den Wasser- und Zugvogelreservaten von internationaler und
@@ -285,8 +288,8 @@ Direktion der Institutionen und der Land- und Forstwirtschaft (die
 Direktion).
 2 Anlässe mit mehr als 100 Teilnehmern müssen der Forstkreisingenieurin
 oder dem Forstkreisingenieur gemeldet werden.
-3 Die Direktion bewilligt diese Veranstaltungen nur, wenn die wild
-lebenden Tiere voraussichtlich nicht erheblich gestört werden und wenn die
+3 Die Direktion bewilligt diese Veranstaltungen nur, wenn die wildlebenden
+Tiere voraussichtlich nicht erheblich gestört werden und wenn die
 Veranstaltungen nicht während der Aufzuchtzeit der in der betreffenden
 Region lebenden seltenen Arten stattfinden. Sie informiert die Gemeinden,
 auf deren Gebiet der Anlass geplant ist.
@@ -296,19 +299,22 @@ zuständige Behörde bindend ist.
 5 Die Direktion koordiniert ihre Entscheide mit den Entscheiden der für den
 Naturschutz und die forstlichen Belange zuständigen Behörden.
 Art. 16
+
 Projekte (Art. 11 JaG)
+
 1 Folgende Projekte bedürfen einer Stellungnahme des Amts:
+
 a) Bauten und Anlagen, die der Umweltverträglichkeitsprüfung
 unterliegen;
 b) Projekte für den Bau oder den erheblichen Ausbau von Werken und
-Anlagen, die Hindernisse für die Migration wild lebender Tiere
+Anlagen, die Hindernisse für die Migration wildlebender Tiere
 darstellen;
 c) die regionalen Waldwirtschaftspläne;
 d) Güterzusammenlegungen von mehr als 100 ha;
 e) Rodungen von mehr als 5000 m2;
 f) Anlagen von Luftseilbahnen und Skiliften von mehr als 500 m Länge;
 g) die Erstellung von Skipisten und Schlittelbahnen durch Gebiete, die für
-die wild lebenden Tiere heikel sind;
+die wildlebenden Tiere heikel sind;
 h) die ständigen Mountainbikestrecken;
 
 6
@@ -318,31 +324,25 @@ h) die ständigen Mountainbikestrecken;
 Jagd – R
 
 i) die generellen Netze für die Wald- und Alperschliessung, die Forst- und
-Alpstrassen und -wege sowie die Fusswege, die die für die wild
-lebenden Tiere heiklen Gebiete berühren;
+Alpstrassen und -wege sowie die Fusswege, die die für die
+wildlebenden Tiere heiklen Gebiete berühren;
 j) die Zonennutzungspläne und die Projekte in Bezug auf Bauten, Werke
-und Anlagen, die die Lebensräume von wild lebenden Tieren gefährden
+und Anlagen, die die Lebensräume von wildlebenden Tieren gefährden
 können und für die andere Dienststellen des Staates eine Stellungnahme
 des Amts verlangen.
 2 Ausserdem kann das Amt zu folgenden Projekten, sofern sie die
-Interessen der wild lebenden Tiere und ihre Lebensräume betreffen,
+Interessen der wildlebenden Tiere und ihre Lebensräume betreffen,
 Stellung nehmen:
 a) zu den kantonalen Sachplänen;
 b) zu den kantonalen Nutzungsplänen;
 c) zu den regionalen Richtplänen.
 Art. 17
-
 Anpassung von Werken (Art. 10 JaG)
-
 Die Direktion kann die Anpassung von Werken und Anlagen verlangen, die
-das Leben wild lebender Tiere in schwerwiegender Weise beeinträchtigen.
+das Leben wildlebender Tiere in schwerwiegender Weise beeinträchtigen.
 Art. 18
-
 Wildsektoren (Art. 10 JaG)
-
-1
-
-Um die Wildbewirtschaftung zu gewährleisten, wird der Kanton in
+1 Um die Wildbewirtschaftung zu gewährleisten, wird der Kanton in
 sogenannte «Wildsektoren» unterteilt.
 2 Die Direktion grenzt die Wildsektoren ab, und das Amt trägt sie auf der
 topografischen Karte, die es herausgibt, ein.
@@ -360,6 +360,7 @@ b) die vom Kanton ausgeschiedenen Wildschutzgebiete.
 die besonderen Bestimmungen für bestimmte Schutzgebiete werden in
 einem besonderen Beschluss geregelt.
 3 Die folgenden Bestimmungen gelten allgemein für die Schutzgebiete:
+
 a) Die Jagd ist ganz oder teilweise verboten.
 b) Es ist verboten, die Schutzgebiete ohne ausreichenden Grund mit einer
 Schusswaffe zu betreten.
@@ -382,20 +383,26 @@ Wiederansiedlung (Art. 13 JaG)
 1 Das Aussetzen von Tierarten, die nicht mehr im Kanton heimisch sind,
 
 bedarf einer Bewilligung der Direktion.
+
 2 Das Amt kann das Aussetzen einer bedrohten Tierart bewilligen, sofern:
+
 a) die Art nicht auf andere Weise erhalten werden kann;
 b) beim Aussetzen das natürliche Gleichgewicht berücksichtigt wird;
 c) die Lebensbedingungen der Art gesichert scheinen.
-3 Die genannten Behörden legen die Bedingungen für das Aussetzen,
+Die genannten Behörden legen die Bedingungen für das Aussetzen,
 insbesondere Umfang, Zeitpunkt und Ort, sowie die Massnahmen zum
 Schutz der betreffenden Arten fest.
+3
+
 4 Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
+
 Art. 21
 
 Fütterung (Art. 10 JaG)
 
-1 Die Fütterung von wild lebenden Säugetieren und die Einrichtung von
+1 Die
 
+Fütterung von wildlebenden Säugetieren und die Einrichtung von
 ständigen oder vorübergehenden Futterstellen, insbesondere Futterkrippen,
 Salzlecken oder Luderplätze, bedürfen der Bewilligung des Amts; ferner
 muss die Zustimmung des Grundeigentümers eingeholt werden, wenn
@@ -404,14 +411,13 @@ Schäden an Wald oder Kulturen möglich sind.
 gesetzlichen Bestimmungen über die Tierseuchen.
 Art. 22
 
-Wild lebende Tiere
+Wildlebende Tiere
 a) Einfangen, Halten und Züchten (Art. 14 JaG)
-1 Das
-Einfangen und Halten von wild lebenden Tieren zu
-wissenschaftlichen oder didaktischen Zwecken wird bewilligt, sofern das
-Gesuch von einer anerkannten Forschungs- oder Bildungsanstalt gestellt
-wird und es begründet ist und wenn das Überleben der Art in freier
-Wildbahn durch das Einfangen nicht gefährdet wird.
+1 Das Einfangen und Halten von wildlebenden Tieren zu wissenschaftlichen
+oder didaktischen Zwecken wird bewilligt, sofern das Gesuch von einer
+anerkannten Forschungs- oder Bildungsanstalt gestellt wird und es
+begründet ist und wenn das Überleben der Art in freier Wildbahn durch das
+Einfangen nicht gefährdet wird.
 2 Das Einfangen und Halten der folgenden Tierarten aus Gründen ihres
 Schutzes bedarf keiner Bewilligung: Steinmarder, verwilderte Hauskatze,
 Kolkrabe, Rabenkrähe, Elster, Eichelhäher, Haussperling, Feldsperling,
@@ -427,6 +433,7 @@ Jagd – R
 
 gegen Entrichtung einer Gebühr von 50 Franken pro Tierart erteilt, wenn:
 a) es sich um Vögel handelt, die in Gefangenschaft geboren wurden;
+
 b) sie mit einem Ring gekennzeichnet sind;
 c) eine Bestätigung einer anerkannten Gesellschaft für Vogelschutz,
 Vogelkunde oder Vogelaufzucht oder des zuständigen Dienstes eines
@@ -439,12 +446,12 @@ Art. 23
 
 b) Einfangen und Ausmerzen aus hygienischen Gründen
 (Art. 14 JaG)
-1 Das Einfangen und Ausmerzen von wild lebenden Tieren aus
-hygienischen Gründen kann in Notfällen direkt von den
-Wildhütern-Fischereiaufsehern mündlich bewilligt werden.
-2 Wird ein wild lebendes Tier einer bedrohten Art aus hygienischen
-Gründen eingefangen, so muss es grundsätzlich am Leben erhalten und an
-einem geeigneten Ort ausgesetzt werden.
+1 Das Einfangen und Ausmerzen von wildlebenden Tieren aus hygienischen
+Gründen kann in Notfällen direkt von den Wildhütern-Fischereiaufsehern
+mündlich bewilligt werden.
+2 Wird ein wildlebendes Tier einer bedrohten Art aus hygienischen Gründen
+eingefangen, so muss es grundsätzlich am Leben erhalten und an einem
+geeigneten Ort ausgesetzt werden.
 Art. 24
 
 c) Einfangen und Erlegen verletzter, geschwächter oder kranker
@@ -462,7 +469,7 @@ Art. 25
 
 d) Tot aufgefundene Tiere (Art. 5 und 15 JaG)
 
-1 Wer ein wild lebendes Tier oder einen Teil davon tot auffindet oder die
+1 Wer ein wildlebendes Tier oder einen Teil davon tot auffindet oder die
 
 Eier des Tieres findet, muss den nächsten Polizeiposten oder einen
 Wildhüter-Fischereiaufseher benachrichtigen oder das Tier dort abgeben
@@ -478,7 +485,9 @@ Jagd – R
 2 Wenn die Person sich das Tier aneignen möchte, wird es zu dem vom Amt
 
 erlassenen Tarif zugunsten des Fonds für das Wild verkauft.
+
 3 Ist das Tier oder ein Teil davon von wissenschaftlichem Interesse, so wird
+
 es grundsätzlich dem Naturhistorischen Museum übergeben. Das Amt kann
 es auch für seine eigenen Zwecke behalten oder im Einvernehmen mit dem
 Naturhistorischen Museum einer Forschungs- oder Bildungsanstalt
@@ -487,6 +496,7 @@ Naturhistorischen Museum einer Forschungs- oder Bildungsanstalt
 kann es der Person, die es aufgefunden hat, oder einer anderen
 interessierten Person unentgeltlich oder gegen Entgelt übergeben werden.
 5 Die Bestimmungen dieses Artikels gelten nicht für:
+
 a) folgende Säugetiere: Fuchs, Dachs, Steinmarder, Hermelin, Murmeltier,
 Eichhörnchen;
 b) folgende Vögel: Fasan, Kolkrabe, Rabenkrähe, Elster, Eichelhäher und
@@ -497,9 +507,7 @@ c) Hirsch- und Rehgeweihe und Gämskrickel; in den Wildschutzgebieten
 sind aber die Suche und das Sammeln der Hirschgeweihe vom 1. Januar
 bis 30. April verboten.
 Art. 26
-
 e) Beschlagnahmung (Art. 5 und 46 JaG)
-
 Tiere, die widerrechtlich getötet, gefangen, gehalten, behalten oder
 präpariert werden, werden vom Amt beschlagnahmt. Dasselbe gilt für Teile
 von Tieren, die widerrechtlich behalten oder präpariert werden.
@@ -520,31 +528,36 @@ und die Todesursache angeben.
 
 10
 
-Jagd – R
-
 922.11
+
+Jagd – R
 
 4. KAPITEL
 Jagdberechtigung
 Art. 28
+
 Begriffe (Art. 18 und 28 JaG)
-1 Wessen Handlung oder Verhalten das unmittelbare oder mittelbare
-Einfangen oder Erlegen eines wild lebenden Tiers zum Zweck hat, jagt oder
+
+Wessen Handlung oder Verhalten das unmittelbare oder mittelbare
+Einfangen oder Erlegen eines wildlebenden Tiers zum Zweck hat, jagt oder
 beteiligt sich aktiv an der Jagd.
 2 Als aktive Beteiligung an der Jagd gilt insbesondere, wenn eine Person
-wild lebende Tiere drückt oder treibt oder Hunde laufen lässt oder sie
+wildlebende Tiere drückt oder treibt oder Hunde laufen lässt oder sie
 anstiftet, um sie zum Jagen zu bringen, selbst wenn sie weder eine Waffe
 noch Hilfsmittel mit sich führt.
+1
+
 Art. 29
 
 Fähigkeitsprüfung (Art. 19 JaG)
 a) Allgemeines
+
 Von der Fähigkeitsprüfung ist befreit, wer:
 a) vor 1962 im Besitze eines freiburgischen Jagdpatentes war;
 b) die Bedingungen nach Artikel 19 Abs. 1 Bst. c JaG erfüllt.
 Art. 30
 b) Anerkennung einer anderen Prüfung
-um die Anerkennung einer in einem anderen Kanton abgelegten
+1 Wer um die Anerkennung einer in einem anderen Kanton abgelegten
 Fähigkeitsprüfung ersucht, muss dem Amt beweisen, dass er die Prüfung
 bestanden hat. Wurde die Fähigkeitsprüfung im Ausland abgelegt, so muss
 das Gesuch um Anerkennung mindestens vier Monate vor der
@@ -562,7 +575,6 @@ die Anerkennung einer im Ausland bestandenen Fähigkeitsprüfung.
 Fähigkeitsprüfung anerkannt wird, muss die betreffende Person zum
 Zeitpunkt des Bestehens der Prüfung im betreffenden Kanton oder Land
 wohnhaft gewesen sein.
-1 Wer
 
 11
 
@@ -571,11 +583,8 @@ wohnhaft gewesen sein.
 Jagd – R
 
 Art. 31
-
 Haftpflichtversicherung (Art. 19 JaG)
-
 1 Die minimale Deckungssumme der Haftpflicht von Jägern entspricht dem
-
 in der Bundesverordnung aufgeführten Betrag.
 2 Die Patentinhaber, die nicht nachweisen, dass sie über eine
 Haftpflichtversicherung für die Risiken der Jagd verfügen, müssen dem
@@ -596,23 +605,29 @@ schriftlichen Gesuchs oder eine schriftliche Anmeldung verlangt werden.
 eines Jagdpatents muss bei der Ausübung der Jagd einen amtlichen
 Identitätsausweis mit Foto auf sich tragen.
 6 Das Oberamt kümmert sich um die finanziellen Aspekte der Patente.
-7 Das 50. allgemeine Patent wird kostenlos erteilt, wenn mindestens 3
-Monate vor der Eröffnung der Jagd ein entsprechendes Gesuch an das Amt
-eingereicht wird; die Taxe nach Artikel 40 Bst. b des Gesetzes bleibt
-geschuldet.
+7 Das 40. allgemeine Jagdpatent, zusammen mit dem Spezialpatent A, B, C
+
+oder E, wird kostenlos erteilt, wenn mindestens 3 Monate vor der
+Eröffnung der Jagd ein entsprechendes Gesuch an das Amt eingereicht
+wird; die Taxe nach Art. 40a Bst. b JaG bleibt geschuldet.
 Art. 33
+
 b) Personen, die sich auf die Prüfung vorbereiten
+
 1 Personen, die für die Fähigkeitsprüfung für die Jagd angemeldet sind,
+
 dürfen sich unter den folgenden Bedingungen aktiv an der Jagd beteiligen:
 a) Sie müssen das 16. Altersjahr zurückgelegt haben und die Bedingungen
 nach Artikel 19 Abs. 1 Bst. b, e und f JaG erfüllen.
 b) Sie müssen von einem Inhaber eines Jagdpatentes für die laufende
 Saison begleitet werden.
+
 c) Sie dürfen keine Waffe tragen und keine Tiere erlegen.
 2 Sie weisen sich mit dem Kontrollformular über die Hegearbeit aus oder,
 wenn das Kontrollformular beim Amt abgegeben wurde, mit einer
 entsprechenden Bestätigung des Amts.
 3 Dieses Recht wird nur für vier Jagdsaisons gewährt.
+
 12
 
 922.11
@@ -620,11 +635,8 @@ entsprechenden Bestätigung des Amts.
 Jagd – R
 
 Art. 34
-
 c) Jagdgäste
-
 1 Das Amt kann Personen, die nicht im Kanton wohnhaft sind (Jagdgäste)
-
 und die Bedingungen nach Artikel 19 Abs. 1 JaG erfüllen, eine auf einige
 Tage beschränkte Jagdberechtigung erteilen.
 2 Das Gesuch ist unter Beilage der erforderlichen Unterlagen schriftlich
@@ -633,9 +645,9 @@ mindestens 1 Monat im Voraus beim Amt einzureichen.
 Ausnahme der drei ersten Tage der Jagdsaison für Gämse, Reh und Hirsch.
 4 Für Spezialjagden auf das Schalenwild werden keine solchen
 Jagdberechtigungen ausgestellt.
-5 Ein Jagdgast kann während der Jagdsaison für Gämse, Reh, Hirsch und
-Hase nur eine Bewilligung erhalten. Er kann für eine Jagdsaison höchstens
-drei Bewilligungen erlangen.
+5 Ein Jagdgast kann während der Jagdsaison für Gämse, Reh und Hirsch nur
+eine Bewilligung erhalten. Er kann für eine Jagdsaison höchstens drei
+Bewilligungen erlangen.
 6 Der Jagdgast muss von einem Jäger begleitet werden, der Inhaber eines
 Patentes für die Jagd ist, die er ausüben möchte.
 7 Der Jagdgast darf ein Tier, dessen Abschuss beschränkt ist, nur erlegen,
@@ -651,74 +663,57 @@ Art. 35
 
 Patentarten (Art. 21 JaG)
 
-1 Es gibt folgende allgemeine Jagdpatente:
+1 Das allgemeine Jagdpatent entspricht dem Grundpatent, das den Inhaber
 
-a) das Patent A, das den Inhaber berechtigt, im Herbst in den sogenannten
-Gebirgsgegenden (Gebirge) zu jagen;
-b) das Patent B, das den Inhaber berechtigt, im Herbst in den sogenannten
-Flachlandgegenden (Flachland) zu jagen;
-c) das Patent C, das den Inhaber berechtigt, im Herbst im Flachland
-Federwild und kleines Haarwild zu jagen;
-d) das Patent für die Hirschjagd, das den Inhaber berechtigt, dieses Tier zu
-jagen.
+berechtigt, in den sogenannten Flachlandgegenden (nachfolgend Flachland)
+und den sogenannten Gebirgsgegenden (nachfolgend Gebirge) zu jagen.
 2 Es gibt folgende Spezialpatente:
 
+a) das Patent A, das den Inhaber berechtigt, die Gämse im Gebirge zu
+jagen;
+b) das Patent B, das den Inhaber berechtigt, Rehwild im Flachland zu
+jagen;
+c) das Patent C, das den Inhaber berechtigt, Hirsche im Gebirge und im
+Flachland zu jagen;
+d) das Patent D, das den Inhaber berechtigt, Wildschweine im Gebirge und
+im Flachland zu jagen;
 13
-
-Jagd – R
 
 922.11
 
-a) das Patent D, das den Inhaber berechtigt, Haarraubwild, Krähenvögel
-und Schwarzwild zu jagen;
-b) ...
-c) das Patent E, das den Inhaber berechtigt, im Herbst und im Winter
-Wasser- und Krähenvögel an den Ufern der Seen, Teiche und
-Wasserläufe zu jagen; dieses Patent kann auch nur für den Abschuss
-von Kormoranen ausgestellt werden (Patent E Kormoran);
-d) das interkantonale Patent F, das den Inhaber berechtigt, gemäss dem
-entsprechenden Konkordat im Herbst und im Winter auf dem
-Neuenburgersee von einem Boot aus zu jagen;
-e) das interkantonale Patent G, das den Inhaber berechtigt, gemäss dem
-entsprechenden Konkordat im Herbst und im Winter auf dem
-Murtensee von einem Boot aus zu jagen;
-f) das Patent H, das den Inhaber berechtigt, im Herbst und im Winter auf
-dem Greyerzer-, dem Montsalvens- und dem Schiffenensee von einem
-Boot aus zu jagen;
-g) das Patent für die Spezialjagd auf die Gämse, das den Inhaber
+Jagd – R
+
+e) das Patent E, das den Inhaber berechtigt, die Waldschnepfe sowie an
+den Ufern der Seen, Teiche und Wasserläufe Wasservögel zu jagen;
+f) das interkantonale Patent F, das den Inhaber berechtigt, gemäss dem
+entsprechenden Konkordat auf dem Neuenburgersee von einem Boot
+aus zu jagen;
+g) das interkantonale Patent G, das den Inhaber berechtigt, gemäss dem
+entsprechenden Konkordat auf dem Murtensee von einem Boot aus zu
+jagen;
+h) das Patent für die Spezialjagd auf die Gämse, das den Inhaber
 berechtigt, an Spezialjagden oder zusätzlichen Jagden auf die Gämse
 teilzunehmen;
-h) das Patent für die Spezialjagd auf das Steinwild, das den Inhaber
+i) das Patent für die Spezialjagd auf das Steinwild, das den Inhaber
 berechtigt,
 an
 den
 entsprechenden
 Regulierungsabschüssen
 teilzunehmen.
-3 Die Spezialpatente werden mit Ausnahme der Patente F und G nur an
-Inhaber von allgemeinen Patenten für die laufende Saison abgegeben. Das
-Amt kann Ausnahmen vorsehen, wenn ein Jäger wegen Krankheit, Unfall
-oder Militärdienst kein allgemeines Patent lösen konnte.
 Art. 36
 
 Patent ohne Berechtigung zum Tragen einer Waffe
 (Art. 21 JaG)
-1 Die allgemeinen Jagdpatente B und C sowie das Spezialpatent D können
-auch als Patent ohne Berechtigung zum Tragen einer Waffe ausgestellt
-werden.
-2 Diese Patente übertragen den Inhabern dieselben Rechte und Pflichten wie
-die entsprechenden Patente, mit Ausnahme des Waffentragens und des
+1 Das allgemeine Jagdpatent kann auch als Patent ohne Berechtigung zum
+Tragen einer Waffe ausgestellt werden.
+2 Dieses Patent überträgt den Inhabern dieselben Rechte und Pflichten wie
+das allgemeine Jagdpatent, mit Ausnahme des Waffentragens und des
 Schiessens.
 Art. 37
 Rechte der Patentinhaber (Art. 21 JaG)
 Eine besondere Verordnung regelt im Einzelnen, welche Tierarten die
 Inhaber von allgemeinen Patenten und Spezialpatenten jagen dürfen, und
-14
-
-922.11
-
-Jagd – R
-
 legt gegebenenfalls die Gegenden, Sektoren und Orte fest, wo gejagt
 werden darf.
 Art. 38
@@ -736,15 +731,23 @@ die erforderlichen theoretischen und praktischen Kenntnisse in der Haltung
 von Greifvögeln und der Falknerei bestanden haben. Die Gesuch stellende
 Person muss zudem eine schriftliche Bescheinigung eines anerkannten
 Falkners vorweisen, bei dem sie ein Praktikum absolviert hat.
-3 Die Bewilligung wird für fünf Jahre erteilt. Wenn der Inhaber der
+14
+
+Jagd – R
+
+922.11
+
+Die Bewilligung wird für fünf Jahre erteilt. Wenn der Inhaber der
 Bewilligung die Bedingungen von Absatz 1 nicht mehr erfüllt oder die
 Falknerei nicht mehr fachgerecht ausübt, wird ihm die Bewilligung
 unverzüglich entzogen.
 4 Die Beamten der Wildhut können die Einrichtungen zur Haltung der
 Vögel jederzeit kontrollieren.
-5 Die Beizjagd darf nur auf wild lebende Tiere ausgeübt werden, die gejagt
+5 Die Beizjagd darf nur auf wildlebende Tiere ausgeübt werden, die gejagt
 werden dürfen oder Schaden verursachen. Die Bewilligung bezeichnet die
 Arten und legt alle weiteren Bedingungen fest.
+3
+
 5. KAPITEL
 Wildschaden
 Art. 39
@@ -762,18 +765,12 @@ b) in Regionen, wo Wildschweine leben: die Errichtung und der Unterhalt
 von elektrischen Zäunen und die Errichtung von angemessenen
 Abwehrmitteln um Maisfelder, Kartoffelfelder und Felder, wo im
 Vorjahr Mais angebaut wurde;
-15
-
-922.11
-
-Jagd – R
-
 c) der Einzelschutz von Obst- und Zierbäumen;
 d) die Haltung von Geflügel und anderen Kleintieren in Einrichtungen, die
 für Haarraubwild unzugänglich sind oder mit angemessenen
 Vorkehrungen zur Abschreckung von Raubvögeln versehen sind;
-e) die Haltung von Nutztieren einer in der Schweiz wild lebenden Art oder
-einer exotischen Art in Einrichtungen, die für wild lebende Tiere
+e) die Haltung von Nutztieren einer in der Schweiz wildlebenden Art oder
+einer exotischen Art in Einrichtungen, die für wildlebende Tiere
 unzugänglich sind;
 f) die in der Bundesverordnung vom 29. März 2000 über die
 Sömmerungsbeiträge vorgeschriebenen Massnahmen;
@@ -785,6 +782,13 @@ und
 die
 akustischen
 Vertreibungsmassnahmen in den Rebbergen;
+
+15
+
+922.11
+
+Jagd – R
+
 h) die Selbsthilfemassnahmen im Sinne von Artikel 32 JaG und von
 Artikel 41 dieses Reglements.
 2 Als erforderliche und zumutbare vorbeugende Massnahmen zum Schutze
@@ -795,7 +799,7 @@ chemische Einzelschutz von jungen Bäumen;
 b) die Verbesserung des Lebensraums durch die Schaffung und den
 Unterhalt von Nebenbeständen für das Äsen, von natürlichen stufigen
 Waldrändern und von Wiesen im Wald;
-c) die Massnahmen, um die wild lebenden Tiere im Wald und in der
+c) die Massnahmen, um die wildlebenden Tiere im Wald und in der
 Umgebung des Waldes vor Störung zu schützen.
 3 Die Umsetzung der in diesem Artikel aufgeführten vorbeugenden
 Massnahmen obliegt den Eigentümern und den übrigen Berechtigten.
@@ -810,19 +814,12 @@ können finanzielle Beiträge aus dem Fonds für das Wild bekommen.
 2 Diese Beiträge werden nur gewährt, wenn die Massnahmen unentbehrlich,
 rationell und den örtlichen Bedingungen angepasst sind.
 2bis Die Beiträge bestehen aus:
+
 a) 10 bis 50 % der Kosten für das Schutzmaterial;
 b) pauschalen Beträgen für die Errichtung und den Unterhalt von
 elektrischen Zäunen nach Artikel 39 Abs. 1 Bst. b dieses Reglements;
 diese Beträge werden vom Amt je nach Länge der Zäune festgesetzt.
-
-16
-
-922.11
-
-Jagd – R
-3 Für
-
-Kulturen werden nur Beiträge geleistet, wenn die Produkte nicht
+3 Für Kulturen werden nur Beiträge geleistet, wenn die Produkte nicht
 vorwiegend für den Eigenverbrauch bestimmt sind.
 4 Die Beiträge können an Auflagen geknüpft werden, die den Anspruch auf
 die Entschädigung zukünftiger Schäden einschränken.
@@ -836,25 +833,30 @@ die Massnahmen nach Artikel 39 dieses Reglements nicht aus, so kann das
 Amt im Interesse der Schadensverhütung die Regulierung der betreffenden
 Arten oder den Abschuss von einzelnen Tieren organisieren, die Schaden
 verursachen.
+
+16
+
+922.11
+
+Jagd – R
+
 2 Die Massnahmen nach Absatz 1 sind ebenfalls anwendbar, wenn Tiere
+
 ihren Lebensraum beeinträchtigen, die Artenvielfalt gefährden oder
 Tierseuchen verbreiten.
 3 Bei geschützten Tieren dürfen lediglich einzelne Tiere ausgemerzt
 werden. Die Tiere müssen eingefangen und an einem geeigneten Ort wieder
 ausgesetzt werden, sofern dies möglich ist und das angestrebte Ziel damit
 erreicht werden kann.
-4 Das Amt kann Tiere von in der Schweiz wild lebenden Arten, von Arten,
+4 Das Amt kann Tiere von in der Schweiz wildlebenden Arten, von Arten,
 die nicht ausgesetzt werden dürfen, und von nicht heimischen Arten erlegen
 oder einfangen, wenn sie aus Gehegen oder Käfigen entwichen sind und ihr
 Eigentümer sich nicht meldet. Der Erlös aus dem Verkauf dieser Tiere wird
 dem Fonds für das Wild überwiesen.
 5 Für die Durchführung dieser Massnahmen kann das Amt Jäger beiziehen.
+
 Art. 42
-
 c) Selbsthilfemassnahmen (Art. 32 JaG)
-
-1 Die
-
 jagdbaren Tierarten, gegen die mit einer Bewilligung des Amts
 Selbsthilfemassnahmen ergriffen werden dürfen, sind: Fuchs, Dachs,
 Steinmarder, Baummarder, Rabenkrähe, Elster, Eichelhäher, Türkentaube
@@ -869,40 +871,40 @@ Wildhüter-Fischereiaufseher der Region innert 48 Stunden gemeldet
 werden.
 4 Ausser wenn eine ausserordentliche Situation vorliegt, können in den
 folgenden Zeiträumen keine Selbsthilfemassnahmen bewilligt werden:
+1 Die
+
+a) Fuchs:
+
+vom 1. März bis 15. Juni;
+
+b) Dachs:
+
+vom 16. Januar bis 15. Juni;
+
+c) Baummarder:
+
+vom 16. Februar bis 31. August;
+
+d) Türkentaube:
+vom 16. Februar bis 31. Juli;
+e) Wacholderdrossel
+und Amsel:
+vom 1. April bis 15. Juni.
+5 Das Gesuch um Bewilligung von Selbsthilfemassnahmen ist schriftlich
+auf einem besonderen Formular beim Amt oder beim Oberamt
+
 17
 
 922.11
 
 Jagd – R
 
-a)
-b)
-c)
-d)
-e)
-
-Fuchs:
-vom 1. März bis 15. Juni;
-Dachs:
-vom 16. Januar bis 15. Juni;
-Baummarder: vom 16. Februar bis 31. August;
-Türkentaube:
-vom 16. Februar bis 31. Juli;
-Wacholderdrossel
-und Amsel:
-vom 1. April bis 15. Juni.
-5 Das Gesuch um Bewilligung von Selbsthilfemassnahmen ist schriftlich
-auf einem besonderen Formular beim Amt oder beim Oberamt
 einzureichen. In Notfällen kann bei einem Wildhüter-Fischereiaufseher ein
 mündliches Gesuch gestellt werden.
 Art. 43
-
 Schätzung (Art. 33 und 34 JaG)
-
 1 Wer um eine Entschädigung ersucht, muss nachweisen, dass der Schaden
-
-durch wild lebende Tiere verursacht wurde.
-
+durch wildlebende Tiere verursacht wurde.
 2 Die Schäden werden mittels eines Gutachtens geschätzt.
 3 Das
 
@@ -915,7 +917,7 @@ Entschädigung (Art. 33, 34 und 39 JaG)
 1 Die für den Schaden ausgerichtete Entschädigung entspricht grundsätzlich
 
 dem im Gutachten festgesetzten Betrag.
-2 Waldschäden können auch durch die Lieferung von jungen Bäumen
+Waldschäden können auch durch die Lieferung von jungen Bäumen
 behoben werden, sofern dies für die Verjüngung des betroffenen
 Waldbestandes unentbehrlich ist.
 3 Von Wildschweinen verursachte Schäden an Wiesen können auch an Ort
@@ -925,20 +927,17 @@ behoben werden.
 direkten Behebung des Schadens nach den Absätzen 2 und 3 Auflagen zur
 Schadensverhütung festsetzen, um neue Schäden auf denselben Parzellen
 zu vermeiden.
+2
+
 Art. 45
 
 Verweigerung oder Kürzung der Entschädigung
 (Art. 33 und 34 JaG)
+
 1 Die Schäden werden nicht entschädigt, wenn:
+
 a) der Schaden nicht mehr als 100 Franken beträgt;
 b) der Schaden nur Mehrarbeit bei der Ernte verursacht;
-
-18
-
-922.11
-
-Jagd – R
-
 c) es sich um Schäden an Kulturen in einer Entfernung von weniger als 5
 m von bestockten Flächen handelt;
 d) der Schaden durch Tiere verursacht wurde, gegen die Massnahmen im
@@ -949,11 +948,17 @@ insbesondere wenn die vorbeugenden Massnahmen nach den Artikeln
 wurden, obwohl das Schadensrisiko bekannt war;
 f) Ausmass und Ursache des Schadens nicht mehr festgestellt werden
 können;
+18
+
+922.11
+
+Jagd – R
+
 g) die Schäden in Gartenbaubetrieben, Obst- und Zierbaumschulen oder in
 Christbaumkulturen auftreten;
 h) die Schäden in Zuchteinrichtungen für Nutztiere einer in der Schweiz
-wild lebenden Art oder einer exotischen Art auftreten sowie die
-Schäden in Fischzuchtanlagen;
+wildlebenden Art oder einer exotischen Art auftreten sowie die Schäden
+in Fischzuchtanlagen;
 i) die natürliche Verjüngung zur Erhaltung des Waldes ausreicht;
 j) die Pflanzungen im Wald nicht mit standortgerechten Arten
 vorgenommen wurden;
@@ -964,9 +969,7 @@ Auskünfte nicht erteilt.
 2 Wenn die Umstände es rechtfertigen, kann die Entschädigung für die Fälle
 nach Absatz 1 Bst. d und e lediglich gekürzt werden.
 Art. 46
-
 Reglement (Art. 4 JaG)
-
 Die Direktion kann ein Reglement über die Verhütung und Entschädigung
 von Wildschäden erlassen.
 6. KAPITEL
@@ -975,32 +978,37 @@ Art. 47
 
 Beiträge (Art. 35, 36 und 37 JaG)
 
-1
-
 Der Staat kann den Gemeinden, den übrigen öffentlich-rechtlichen
 Körperschaften, den Organisationen des Privatrechts und Privaten Beiträge
 gewähren zur Unterstützung:
+1
+
 a) der Organisation von Ausbildungs- und Weiterbildungskursen;
-b) der Forschung über die wild lebenden Tiere und ihre Lebensräume.
-19
-
-922.11
-
-Jagd – R
-
+b) der Forschung über die wildlebenden Tiere und ihre Lebensräume.
 2 Die Hilfe kann in der Form von Beiträgen, der Bereitstellung von Personal
-
 oder Material oder in einer anderen geeigneten Form erfolgen.
-in Anwendung einer anderen Gesetzgebung Beiträge gewährt
+3 Können in Anwendung einer anderen Gesetzgebung Beiträge gewährt
 werden, so werden die Beiträge im Sinne dieses Artikels nur ergänzend
 ausgerichtet.
 4 Das Amt prüft die Gesuche um Beiträge, bestimmt je nach
 Zweckmässigkeit und Notwendigkeit der Projekte die Art und den Umfang
 des Beitrags und erlässt die entsprechenden Entscheide. Es schliesst wenn
 nötig Verträge mit den Empfängern ab; es kann weitere Dienststellen des
-Staates sowie Jägervereinigungen und Naturschutzorganisationen
+
+19
+
+922.11
+
+Jagd – R
+
+Staates sowie
 beiziehen.
-3 Können
+
+Jägervereinigungen
+
+und
+
+Naturschutzorganisationen
 
 Art. 48
 
@@ -1013,13 +1021,10 @@ werden, die von anderen Dienststellen, vom Bund, von anderen Kantonen,
 von Fachschulen oder von Organisationen des Privatrechts organisiert
 werden.
 2 Das Amt sorgt für die Ausbildung der übrigen Beamten der Wildhut.
+
 Art. 49
-
 b) Jäger
-
-1
-
-Die Grundausbildung der Jäger muss von den Jägervereinigungen
+1 Die Grundausbildung der Jäger muss von den Jägervereinigungen
 sichergestellt werden.
 2 Die Weiterbildung der Jäger kann mit Beiträgen aus dem Fonds für das
 Wild, durch die Bereitstellung von Personal oder Material oder in einer
@@ -1032,13 +1037,6 @@ Patentausstellung zu bezahlen ist.
 4 Jede Person, die ein Patent löst, kann auf die vorgenannten Zeitschriften
 verzichten; sie ist jedoch in diesem Fall nicht von den Abonnementskosten
 befreit.
-
-20
-
-922.11
-
-Jagd – R
-
 Art. 50
 
 Forschung (Art. 5 und 37 JaG)
@@ -1047,15 +1045,25 @@ Forschung (Art. 5 und 37 JaG)
 
 die Erfüllung seiner Aufgaben nach Artikel 5 Abs. 2 Bst. a, c, d und e JaG
 erforderlich sind.
-2 Die Förderung der Erforschung wild lebender Tiere und ihrer
-Lebensräume durch Drittpersonen beschränkt sich auf Arten, bei denen
+2 Die Förderung der Erforschung wildlebender Tiere und ihrer Lebensräume
+durch Drittpersonen beschränkt sich auf Arten, bei denen
 Bewirtschaftungsmassnahmen möglich sind, und auf Arten, die Beute oder
 Räuber solcher Arten sind.
+
+20
+
+922.11
+
+Jagd – R
+
 7. KAPITEL
 Fonds für das Wild
 Art. 51
+
 Unterstützung der Erhaltungsmassnahmen (Art. 39 JaG)
-1 Im Rahmen der Erhaltung der wild lebenden Tiere sowie der Erhaltung
+
+1 Im Rahmen der Erhaltung der wildlebenden Tiere sowie der Erhaltung
+
 und Schaffung von günstigen Lebensräumen übernimmt der Fonds für das
 Wild die Massnahmen nach den Artikeln 7, 20 und 50 dieses Reglements,
 die Bekämpfung von Tierseuchen und die Fütterung unter
@@ -1066,8 +1074,11 @@ die gemäss anderen Gesetzesbestimmungen von Bund und Kanton
 gewährte Hilfe beantragen. Der Fonds für das Wild richtet nur Beiträge aus,
 wenn diese Hilfen nicht ausreichen oder wenn es keine Hilfen gibt.
 Art. 52
+
 Beiträge zur Schadensverhütung (Art. 39 JaG)
+
 1 Die Beiträge nach Artikel 40 dieses Reglements an die Massnahmen zur
+
 Schadensverhütung werden auf der Grundlage der Kosten für den Erwerb
 des verwendeten Materials ausgerichtet. Das Material, das bereits im Besitz
 der Person ist, die die Verhütungsmassnahmen trifft, und die Arbeit für die
@@ -1077,33 +1088,28 @@ beilegen.
 2 Das Amt teilt dem Gesuchsteller seinen Grundsatzentscheid mit.
 3 Der Beitrag wird nach Vorlage der Belege ausgerichtet.
 4 Der Staat und seine Anstalten erhalten keine Beiträge im Sinne dieses
+
 Artikels.
 
+Art. 53
+Entschädigungen (Art. 39 JaG)
+Die Entlöhnung der Schadenschätzer und die Entschädigungen und direkte
+Behebung von Schäden nach den Artikeln 82 und 83 dieses Reglements
+werden vom Fonds für das Wild übernommen.
+Art. 54
+Bussenertrag (Art. 40 JaG)
+Die Gerichtsschreiber oder die Finanzdienste überweisen dem Fonds für
+das Wild laufend die von ihnen eingezogenen Bussenbeträge.
+Art. 55
+Verwaltung (Art. 41 JaG)
+Die Jahresrechnung und die Jahresbilanz werden vom Finanzinspektorat
+geprüft und der Kommission unterbreitet.
 21
 
 922.11
 
 Jagd – R
 
-Art. 53
-
-Entschädigungen (Art. 39 JaG)
-
-Die Entlöhnung der Schadenschätzer und die Entschädigungen und direkte
-Behebung von Schäden nach den Artikeln 82 und 83 dieses Reglements
-werden vom Fonds für das Wild übernommen.
-Art. 54
-
-Bussenertrag (Art. 40 JaG)
-
-Die Gerichtsschreiber oder die Finanzdienste überweisen dem Fonds für
-das Wild laufend die von ihnen eingezogenen Bussenbeträge.
-Art. 55
-
-Verwaltung (Art. 41 JaG)
-
-Die Jahresrechnung und die Jahresbilanz werden vom Finanzinspektorat
-geprüft und der Kommission unterbreitet.
 8. KAPITEL
 Schweisshunde
 Art. 56
@@ -1136,28 +1142,42 @@ Amt ist dafür zuständig, für den durch ein Vergehen oder eine
 2 Der für die verschiedenen Tierarten zu bezahlende Betrag entspricht dem
 im Konkordat über die Ausübung und die Beaufsichtigung der Jagd
 festgesetzten Betrag.
-
-22
-
-Jagd – R
-
-922.11
-
 10. KAPITEL
 Schlussbestimmungen
 Art. 59
+
 Aufhebung bisherigen Rechts
-Das Reglement vom 3. Juni 1998 über die Jagd sowie den Schutz wild
-lebender Säugetiere und Vögel und ihrer Lebensräume (SGF 922.11) wird
-aufgehoben.
+
+Das Reglement vom 3. Juni 1998 über die Jagd sowie den Schutz
+wildlebender Säugetiere und Vögel und ihrer Lebensräume (SGF 922.11)
+wird aufgehoben.
 Art. 60
+
 Vollzug, Inkrafttreten und Veröffentlichung
+
 1 Die Direktion der Institutionen und der Land- und Forstwirtschaft wird
+
 mit dem Vollzug dieses Reglements beauftragt.
+
 2 Dieses Reglement tritt am 1. August 2000 in Kraft.
-3 Es
-wird im Amtsblatt veröffentlicht und in die Amtliche
+
+22
+
+922.11
+
+Jagd – R
+
+Es wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
+3
+
+und
+
+in
+
+die
+
+Amtliche
 
 Genehmigung
 Die Artikel 8 bis 15, 19 Abs. 3 Bst. c und d und 42 sind vom
