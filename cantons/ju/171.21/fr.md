@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.21"
 title: "Loi d’organisation du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/47872/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/47874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9017"
 format: "pdf"
 ---
@@ -429,19 +429,27 @@ i) exerce toute autre attribution conférée par la législation.
 
 Sur proposition du Bureau, le Parlement élit, pour la législature, le Secrétaire
 du Parlement selon la procédure prévue par l'article 36 de la présente loi et
-l'article 66, alinéas 1 à 6, du règlement du Parlement. Le Secrétaire du
-Parlement est rééligible.8)
+l'article 66, alinéas 1 à 8, du règlement du Parlement14). Le Secrétaire du
+Parlement est rééligible.8)12)
+
+3bis
+
+La période de fonction du Secrétaire du Parlement débute le premier
+janvier de l'année qui suit l'élection et se termine le 31 décembre de la
+dernière année de la législature.13)
+3ter
+
+En cas de vacance, le poste est repourvu pour le reste de la période.13)
 
 4
 
 La législation sur le statut, le traitement et les rapports de service des
-magistrats, fonctionnaires et employés s'applique au personnel du Secrétariat
-du Parlement.
+employés de l'Etat s'applique au personnel du Secrétariat du Parlement.12)
 
 5
 
 Le personnel du Secrétariat du Parlement est géré administrativement par le
-Service du personnel de l'Etat.
+Service des ressources humaines de l'Etat.12)
 
 6
 
@@ -464,17 +472,17 @@ Gouvernement ou de douze députés.
 Le Gouvernement convoque la séance constitutive du Parlement en début
 de législature.
 
+8
+
+171.21
+
 Hôtes et
 observateurs
 
 Art. 225) Le Bureau peut inviter ses hôtes et des observateurs à assister aux
 séances du Parlement et à s'y exprimer.
-
-8
-
-171.21
-
 SECTION 3 : Initiative parlementaire
+
 Objet
 
 Art. 23 Tout député a le droit de proposer, par le dépôt d’une initiative
@@ -527,16 +535,16 @@ Postulat
 Art. 29 Le postulat invite le Gouvernement à faire une étude sur une question
 déterminée et à déposer un rapport et des propositions.
 
+9
+
+171.21
+
 Interpellation
 
 Art. 30
 L’interpellation est une demande d’explication adressée au
 Gouvernement sur n’importe quel objet ressortissant à la politique ou à
 l’administration du Canton.
-
-9
-
-171.21
 
 Question écrite
 
@@ -587,15 +595,14 @@ commissions ne sont valables que si la majorité des membres sont présents.
 
 Les décisions sont prises à la majorité absolue des votants.
 
-3
-
-Toutefois, elles sont prises à la majorité des deux tiers des soixante députés
-en application de l'article 123a de la Constitution cantonale1).10)
-
 10
 
 171.21
 
+3
+
+Toutefois, elles sont prises à la majorité des deux tiers des soixante députés
+en application de l'article 123a de la Constitution cantonale1).10)
 Elections
 
 Art. 36 Les élections ont lieu au scrutin secret selon le système majoritaire.
@@ -814,10 +821,10 @@ RSJU 101
 RSJU 161.1
 3)
 Nouvelle teneur selon l'article 23, alinéa 2, de la loi du 4 décembre 2002 sur l'information
-et l'accès aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
+et l'accès aux documents officiels, en vigueur depuis le 1er mars 2003 (RSJU 170.801)
 4)
 Abrogé par l'article 23, alinéa 2, de la loi du 4 décembre 2002 sur l'information et l'accès
-aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
+aux documents officiels, en vigueur depuis le 1er mars 2003 (RSJU 170.801)
 5)
 Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars
 2007
@@ -835,6 +842,13 @@ Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depui
 Introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 2011
 11)
 Introduit par le ch. l de la loi du 8 décembre 2010, en vigueur depuis le 1er août 2011
+12)
+Nouvelle teneur selon le ch. I de la loi du 28 mars 2012, en vigueur depuis le 1er juillet
+2012
+13)
+Introduit par le ch. I de la loi du 28 mars 2012, en vigueur depuis le 1er juillet 2012
+14)
+RSJU 171.211
 2)
 
 15
