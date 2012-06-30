@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120401-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro la concorrenza sleale
 241
 
 (LCSl)
-del 19 dicembre 1986 (Stato 1° aprile 2012)
+del 19 dicembre 1986 (Stato 1° luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1
@@ -332,26 +332,18 @@ aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
 
 Concorrenza sleale
 
-Art. 8
+Art. 820
 
 Utilizzazione di condizioni commerciali abusive
 
-Agisce in modo sleale, segnatamente, chiunque utilizza, a detrimento di una parte
-contraente, condizioni commerciali generali preformulate che, in modo fallace:
-a.
+Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali
+generali che, violando il principio della buona fede, comportano a detrimento dei
+consumatori un notevole e ingiustificato squilibrio tra i diritti e gli obblighi contrattuali.
 
-derogano notevolmente all’ordinamento legale applicabile direttamente o per
-analogia, o
-
-b.
-
-prevedono una ripartizione dei diritti e dei doveri notevolmente in contrasto
-con quella risultante dalla natura del contratto.
-
-Sezione 2: Disposizioni di procedura20
+Sezione 2: Disposizioni di procedura21
 Art. 9
 
-Legittimazione attiva21
+Legittimazione attiva22
 
 1 Chi è leso o minacciato da concorrenza sleale nella clientela, nel credito, nella
 
@@ -372,20 +364,20 @@ di accertare l’illiceità di una lesione che continua a produrre effetti moles
 2 Può in particolare chiedere che una rettificazione o la sentenza sia comunicata a
 
 terzi o pubblicata.
-3 Può inoltre, giusta il Codice delle obbligazioni22, proporre azioni di risarcimento
+3 Può inoltre, giusta il Codice delle obbligazioni23, proporre azioni di risarcimento
 
 del danno, di riparazione morale e di consegna dell’utile conformemente alle disposizioni sulla gestione d’affari senza mandato.
 Art. 10
 
 Legittimazione attiva di clienti e di organizzazioni, nonché della
-Confederazione23
+Confederazione24
 
 1 Le azioni previste nell’articolo 9 possono pure essere proposte da clienti minacciati
 
 o lesi da concorrenza sleale nei loro interessi economici.
 2 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte
 
-da:24
+da:25
 a.
 
 20
@@ -393,11 +385,14 @@ a.
 22
 23
 24
+25
 
 6
 
 associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
 
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012
+(RU 2011 4909; FF 2009 5337).
 Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
@@ -418,7 +413,7 @@ organizzazioni d’importanza nazionale o regionale che per statuto si dedicano 
 
 c.
 
-... 25
+... 26
 
 3 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche
 
@@ -430,16 +425,16 @@ a.
 b.
 
 sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti
-appartenenti a un determinato settore economico oppure altri interessi collettivi.26
+appartenenti a un determinato settore economico oppure altri interessi collettivi.27
 
 4 Qualora sia necessario per tutelare l’interesse pubblico, il Consiglio federale può
 informare l’opinione pubblica sui comportamenti sleali di determinate ditte citandole
 per nome. Quando l’interesse pubblico non sussiste più, le informazioni pubblicate
-sono cancellate.27
+sono cancellate.28
 5 In caso di azioni proposte dalla Confederazione, la presente legge è imperativa-
 
-mente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 198728
-sul diritto internazionale privato.29
+mente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 198729
+sul diritto internazionale privato.30
 Art. 11
 
 Azioni contro il datore di lavoro
@@ -447,12 +442,12 @@ Azioni contro il datore di lavoro
 Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario
 nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro.
 
-25
-
 26
+
 27
 28
 29
+30
 
 Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata
 dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009
@@ -471,9 +466,9 @@ FF 2009 5337).
 
 Concorrenza sleale
 
-… 30
-Art. 12 e 1331
-Art. 13a32
+… 31
+Art. 12 e 1332
+Art. 13a33
 
 Inversione dell’onere della prova
 
@@ -481,11 +476,11 @@ Inversione dell’onere della prova
 
 gazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
 dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
-2 … 33
+2 … 34
 
-Art. 14 e 1534
+Art. 14 e 1535
 
-Capitolo 3: Disposizioni di diritto amministrativo35
+Capitolo 3: Disposizioni di diritto amministrativo36
 Art. 16
 
 Obbligo d’indicare i prezzi
@@ -498,7 +493,7 @@ per le prestazioni di servizi designate dal Consiglio federale.
 2 Il Consiglio federale disciplina l’indicazione dei prezzi e delle mance.
 3 Ai beni e servizi misurabili sono inoltre applicabili le disposizioni dell’articolo 11
 
-della legge federale del 9 giugno 197736 sulla metrologia.
+della legge federale del 9 giugno 197737 sulla metrologia.
 Art. 17
 
 Indicazione dei prezzi nella pubblicità
@@ -506,13 +501,13 @@ Indicazione dei prezzi nella pubblicità
 Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indicazione
 è soggetta alle disposizioni emanate dal Consiglio federale.
 
-30
 31
 32
 33
 34
 35
 36
+37
 
 8
 
@@ -580,11 +575,11 @@ le organizzazioni d’importanza nazionale o regionale che per statuto si dedica
 3 L’obbligo
 
 d’informare decade se la deposizione può essere rifiutata giusta
-l’articolo 42 della legge del 4 dicembre 194737 di procedura civile federale.
+l’articolo 42 della legge del 4 dicembre 194738 di procedura civile federale.
 
 4 Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre
 
-200738 e le disposizioni cantonali di procedura amministrativa.39
+200739 e le disposizioni cantonali di procedura amministrativa.40
 Art. 20
 
 Esecuzione
@@ -592,7 +587,7 @@ Esecuzione
 1 L’esecuzione compete ai Cantoni, l’alta vigilanza alla Confederazione.
 2 Il Consiglio federale emana le disposizioni esecutive.
 
-Capitolo 3a: Collaborazione con le autorità estere di vigilanza40
+Capitolo 3a: Collaborazione con le autorità estere di vigilanza41
 Art. 21
 
 Collaborazione
@@ -602,10 +597,10 @@ Collaborazione
 rare con le autorità estere competenti e con organizzazioni o enti internazionali e, in
 particolare, coordinare le indagini, sempre che:
 
-37
 38
 39
 40
+41
 
 RS 273
 RS 312.0
@@ -661,30 +656,30 @@ il blocco di caselle postali.
 2 Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicu-
 
 rano di trattare i dati unicamente per combattere le pratiche d’affari sleali. È fatto
-salvo l’articolo 6 della legge federale del 19 giugno 199241 sulla protezione dei dati.
+salvo l’articolo 6 della legge federale del 19 giugno 199242 sulla protezione dei dati.
 3 Se il destinatario dei dati è un’organizzazione internazionale o un ente internazio-
 
 nale, i dati possono essere comunicati anche in assenza di reciprocità.
 
 Capitolo 4: Disposizioni penali
-Art. 2342
+Art. 2343
 
 Concorrenza sleale
 
 1 Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli
 
 articoli 3, 4, 4a, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre
-anni o con una pena pecuniaria.43
+anni o con una pena pecuniaria.44
 2 Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9
 
 e 10.
-3 La Confederazione ha i diritti procedurali di un accusatore privato.44
+3 La Confederazione ha i diritti procedurali di un accusatore privato.45
 
-41
 42
-
 43
+
 44
+45
 
 10
 
@@ -730,16 +725,16 @@ e.
 contravviene alle prescrizioni esecutive del Consiglio federale in merito
 all’indicazione dei prezzi (art. 16 e 20),
 
-è punito con una multa sino a 20 000 franchi.45
+è punito con una multa sino a 20 000 franchi.46
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
-Art. 2546
+Art. 2547
 Art. 26
 
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli
-6 e 7 della legge federale del 22 marzo 197447 sul diritto penale amministrativo.
+6 e 7 della legge federale del 22 marzo 197448 sul diritto penale amministrativo.
 Art. 27
 
 Perseguimento penale
@@ -747,12 +742,12 @@ Perseguimento penale
 1 Il perseguimento penale spetta ai Cantoni.
 2 Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al
 Dipartimento federale dell’economia, in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi
-procedere.48
+procedere.49
 
-45
 46
 47
 48
+49
 
 Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
 in vigore dal 1° gen. 2007 (RU 2006 3459).
@@ -772,7 +767,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-La legge federale del 30 settembre 194349 sulla concorrenza sleale è abrogata.
+La legge federale del 30 settembre 194350 sulla concorrenza sleale è abrogata.
 Art. 29
 
 Referendum ed entrata in vigore
@@ -780,10 +775,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198850
+Data dell’entrata in vigore: 1° marzo 198851
 
-49
 50
+51
 
 12
 
