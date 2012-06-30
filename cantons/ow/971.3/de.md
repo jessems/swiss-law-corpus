@@ -3,474 +3,287 @@ jurisdiction: "OW"
 number: "971.3"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67340/de"
+version: "2012-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.3/versions/889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13126"
-format: "pdf"
+format: "lexwork"
 ---
 
 971.3
-Tourismusgesetz
-vom 8. Juni 19971
 
-Das Volk des Kantons Obwalden,
-gestützt auf Artikel 35 der Kantonsverfassung vom 19. Mai 19682,
+Tourismusgesetz
+
+vom 03.05.2012 (Stand 01.07.2012)
+
+Der Kantonsrat des Kantons Obwalden,
+
+gestützt auf Artikel 35 und 60 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieses Gesetz regelt die Tourismusförderung und -abgaben.
-Art. 2
+<sup>1</sup> Dieses Gesetz regelt die Tourismusförderung und -abgaben.
 
-Zweck
+###### Art. 2 Zweck
 
-1
+<sup>1</sup> Der Kanton und die Gemeinden fördern den Tourismus sowie die Zusammenarbeit der Tourismusträger.
 
-Kanton und Gemeinden fördern den Tourismus sowie die Zusammenarbeit
-der Tourismusträger.
-2
+<sup>2</sup> Die kantonale Richtplanung[^2] und die Ziele der regionalen Entwicklungskonzepte bilden dabei die Grundlage und den Rahmen.
 
-Die kantonale Richtplanung3 und die Ziele der regionalen Entwicklungskonzepte bilden dabei die Grundlage und den Rahmen.
-Art. 3
+###### Art. 3 Aufgaben und Zuständigkeiten des Kantons a. Aufgaben
 
-Aufgaben und Zuständigkeiten des Kantons
-a. Aufgaben
+<sup>1</sup> Der Kanton fördert den Tourismus insbesondere durch Beitragsleistungen an schweizerische sowie an interkantonale, kantonale oder regionale Tourismusorganisationen. Vorausgesetzt wird, dass die Organisationen auf eine längerfristige Tätigkeit ausgerichtet sind und die Zusammenarbeit der am Tourismus Beteiligten fördern.
 
-1
+<sup>2</sup> Er berücksichtigt die Anliegen des Tourismus im Rahmen der kantonalen Richtplanung[^3].
 
-Der Kanton fördert den Tourismus insbesondere durch Beitragsleistungen
-an schweizerische und überkantonale Organisationen sowie an
-Destinationen. Vorausgesetzt wird, dass solche Organisationen auf eine
-längerfristige Tätigkeit ausgerichtet sind, die Zusammenarbeit der am
-Tourismus Beteiligten fördern und keine Gewinne ausschütten.4
-2
+###### Art. 4 b. Tourismusabgaben
 
-Er berücksichtigt die Anliegen des Tourismus im Rahmen der kantonalen
-Richtplanung5.
-Art. 4
+<sup>1</sup> Der Kanton erhebt eine Tourismusabgabe.
 
-b. Kantonsrat
+<sup>2</sup> Er kann Einwohnergemeinden mit eigener Destination ermächtigen, andere Abgaben wie eine Kurtaxe, eine Tourismusförderungsabgabe, eine Beherbergungsgebühr oder mehrere dieser Abgaben zu erheben.
 
-Über Beiträge an touristische Organisationen entscheidet der Kantonsrat
-abschliessend, soweit die Ausgabenbefugnis des Regierungsrates
-überschritten wird.
-Art. 5
+###### Art. 5 c. Kantonsrat
 
-c. Zuständiges Departement
+<sup>1</sup> Über Beiträge an Tourismusorganisationen entscheidet der Kantonsrat im Rahmen des ordentlichen Budgets abschliessend, soweit die Ausgabenbefugnis des Regierungsrats überschritten wird.
 
-Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das
-zuständige Departement die dem Kanton zufallenden Aufgaben. Das
-Departement ist insbesondere zuständig für die Genehmigung der öffentlichrechtlichen Verträge über die Erhebung und Verwendung der
-Tourismusabgaben sowie für den Erlass von Weisungen über die
-Meldepflicht.
-Art. 6
-1
+###### Art. 6 d. Regierungsrat
 
-Aufgaben und Organisation der Einwohnergemeinden
-a. allgemeine Aufgaben
+<sup>1</sup> Der Regierungsrat:
 
-Die Einwohnergemeinden fördern den Tourismus im Gemeindegebiet.
+- a. beschliesst über die Erhebung und die Verwendung des Ertrags aus den Tourismusabgaben nach Art. 4 Abs. 1 dieses Gesetzes;
+- b. kann die Erhebung und die Verwendung der Tourismusabgabe juristischen Personen des öffentlichen oder des privaten Rechts übertragen;
+- c. schliesst Leistungsvereinbarungen in der Regel auf eine Mindestdauer von vier Jahren mit interkantonalen, kantonalen oder regionalen Tourismusorganisationen ab;
+- d. entscheidet abschliessend über die Beteiligung an Tourismusorganisationen;
+- e. bewilligt den Einwohnergemeinden die Erhebung der gewählten Abgaben gemäss Art. 4 Abs. 2 dieses Gesetzes und genehmigt das entsprechende Reglement.
 
-2
-Sie arbeiten mit den lokalen und regionalen Tourismusorganisationen
-zusammen.
+###### Art. 7 e. Volkswirtschaftsdepartement
 
-Tourismusgesetz
+<sup>1</sup> Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das Volkswirtschaftsdepartement die dem Kanton zufallenden Aufgaben. Es ist insbesondere zuständig für die Aufsicht über die Erhebung und die Verwendung der Tourismusabgaben und für den Erlass von Weisungen über die Meldepflicht.
 
-971.3
+###### Art. 8 Aufgaben und Zuständigkeiten der Einwohnergemeinden a. Aufgaben
 
-3
+<sup>1</sup> Die Einwohnergemeinden fördern den Tourismus im Gemeindegebiet; sie arbeiten mit den Tourismusorganisationen zusammen und können Beiträge an Tourismusorganisationen leisten.
 
-Sie unterstützen den Tourismus durch angepasste Nutzungsordnungen im
-Sinne des Raumplanungsgesetzes6 und die Bereitstellung von öffentlichen
-Anlagen.
-4
+<sup>2</sup> Sie unterstützen den Tourismus durch angepasste Nutzungsordnungen im Sinne des Raumplanungsgesetzes[^4] und durch die Bereitstellung der öffentlichen Anlagen und der örtlichen Infrastruktur.
 
-Sie leisten Beiträge an lokale und innerkantonale Organisationen.7
+<sup>3</sup> Falls sie vom Regierungsrat ermächtigt werden, andere Abgaben gemäss Art. 4 Abs. 2 dieses Gesetzes zu erheben, erlassen sie ein Reglement über deren Erhebung; das Reglement bedarf der Genehmigung des Regierungsrats.
 
-Art. 7
+###### Art. 9 b. Einwohnergemeinderat
 
-b. Tourismusabgaben
+<sup>1</sup> Der Einwohnergemeinderat ist zuständig für:
 
-1
+- a. die abschliessende Beschlussfassung über die Beiträge an die Tourismusorganisationen gemäss Art. 8 Abs. 1 dieses Gesetzes;
+- b. den Abschluss von Verträgen mit Dritten über die Erbringung von Leistungen für den Tourismus;
+- c. die Aufsicht über die Erhebung und Verwendung der Abgaben gemäss Art. 4 Abs. 2 dieses Gesetzes.
 
-Die Einwohnergemeinden erheben folgende Tourismusabgaben:
-a. Kurtaxen und
-b. Beherbergungsabgaben.
-2
+###### Art. 10 Aufgabenübertragung an Dritte
 
-Die Einwohnergemeinden können anstelle der Beherbergungsabgabe eine
-Tourismusförderungsabgabe erheben.
-3
+<sup>1</sup> Der Kanton und die Einwohnergemeinden können, soweit sie dazu ermächtigt sind, durch öffentlich-rechtliche Verträge Aufgaben für den Vollzug dieses Gesetzes juristischen Personen des öffentlichen oder des privaten Rechts übertragen.
 
-Die Einwohnergemeinden regeln die Tourismusabgaben im Rahmen
-dieses Gesetzes durch Reglement.
-Art. 8
+<sup>2</sup> Der Kanton kann sich an solchen Organisationen beteiligen.
 
-c. Einwohnergemeinderat
+###### Art. 11 Gast
 
-Der Einwohnergemeinderat ist zuständig:
-a. für die abschliessende Beschlussfassung über Beiträge an
-Tourismusorganisationen und
-b. den Abschluss der Verträge über die Erhebung und Verwendung der
-Tourismusabgaben.
-Art. 9
+<sup>1</sup> Gast im Sinne dieses Gesetzes ist jede natürliche Person, die sich in der Gemeinde aufhält, ohne einen steuerrechtlichen Wohnsitz[^5] zu begründen.
 
-Aufgabenübertragung an Dritte
+<sup>2</sup> Kein Gast im Sinne dieses Gesetzes ist, wer sich in der Gemeinde aufhält:
 
-1
+- a. zur Ausübung einer militärischen, zivilschutzrechtlichen, zivildienstlichen oder polizeilichen Funktion;
+- b. zum Aufenthalt in einem Spital, einem Pflege- oder einem Altersheim;
+- c. zum Aufenthalt in einer Strafanstalt;
+- d. zum Besuch einer Schule oder eines Internats;
+- e. zur Erlernung eines Berufs;
+- f. als Wochenaufenthalter oder als Wochenaufenthalterin;
+- g. infolge einer kurzfristigen Erwerbstätigkeit.
 
-Durch öffentlich-rechtlichen Vertrag können die Erhebung und die
-Verwendung der Tourismusabgaben einer juristischen Person des
-öffentlichen oder des privaten Rechts übertragen werden.
-2
+###### Art. 12 Beherbergende
 
-Werden diese Aufgaben an Dritte übertragen, obliegt die Aufsicht über die
-Erhebung und die Verwendung der Tourismusabgaben dem Einwohnergemeinderat. Die Oberaufsicht steht dem zuständigen Departement zu.
-3
+<sup>1</sup> Beherberger oder Beherbergerin ist jede natürliche oder juristische Person, die Gästen gegen Entgelt eine eigene oder auf Dauer gemietete Unterkunftsmöglichkeit wie Zimmer, Ferienhäuser und -wohnungen, Mobil- und Wohnheime, Standplätze und dergleichen zur Verfügung stellt.
 
-Bestimmungen des Vertrages, die Dritte betreffen, müssen im Reglement
-über Tourismusabgaben vorgesehen sein.
-Art. 10
+# 2. Abgaben
 
-Gast
+## 2.1. Tourismusabgabe
 
-1
+###### Art. 13 Abgabepflicht a. Grundsatz
 
-Gast im Sinne dieses Gesetzes ist jede natürliche Person, die sich in der
-Gemeinde aufhält, ohne steuerrechtlichen Wohnsitz8 zu begründen.
-2
+<sup>1</sup> Eine Tourismusabgabe haben natürliche und juristische Personen zu entrichten, welche folgende Betriebe führen oder Übernachtungsmöglichkeiten anbieten:
 
-Kein Gast im Sinne dieses Gesetzes ist, wer sich in Ausübung einer
-beruflichen, amtlichen, militärischen, zivilschutzrechtlichen, zivildienstlichen
-oder polizeilichen Funktion oder zum Besuch einer Schule am Ort oder zur
-Erlernung eines Berufes in der Gemeinde aufhält. Teilnehmende an
-Veranstaltungen wie Kongresse, Seminare, Tagungen, Kurse usw. sind
-jedoch Gäste, auch wenn diese Veranstaltungen beruflichen Zwecken
-dienen.
-Art. 11
+- a. Hotelbetriebe (Hotels, Motels, Pensionen, Kurbetriebe, Herbergen, Berghäuser und dergleichen);
+- b. Campingplätze;
+- c. Parahotelleriebetriebe (Ferienhäuser, Ferienwohnungen und private Fremdenzimmer);
+- d. alle anderen entgeltlichen Übernachtungsmöglichkeiten (Gruppenunterkünfte, Massenlager, Barackenlager, Klubhäuser, Bauernhöfe, Berghütten und dergleichen);
+- e. Restaurations- und Cafébetriebe, Pubs und Bars;
+- f. Lokale wie Dancings, Cabarets, Discos und dergleichen;
+- g. Paragastronomiebetriebe (Kioske, Imbisse, Besenbeizen, Take-aways und dergleichen);
+- h. Betriebe mit gewinnorientierten touristischen Aktivitäten (Skischulen, Alpinschulen, Langlaufschulen, Gleitschirmflüge, Fischen, Trekking und dergleichen).
 
-Beherbergende
+<sup>2</sup> Der Abgabepflicht untersteht auch, wer sich zu Ferien- oder Erholungszwecken in eigenen oder dauernd gemieteten Gebäuden, Wohnungen oder Zimmern aufhält oder sich diese zur Verfügung hält und nicht im Kanton seinen steuerrechtlichen Wohnsitz hat.
 
-Beherberger oder Beherbergerin ist jede natürliche oder juristische Person,
-welche Drittpersonen als Gäste gegen Entgelt eine eigene oder auf Dauer
-gemietete Unterkunftsmöglichkeit, wie Zimmer, Ferienhäuser und wohnungen, Mobil- und Wohnheime, Standplätze und dergleichen, zur
-Verfügung stellt.
+<sup>3</sup> Abgabepflichtig sind im Weiteren auch die öffentlich zugänglichen Transportunternehmen, insbesondere Eisenbahn, Postauto- und Busbetriebe, Schifffahrtsbetriebe, Seil- und Bergbahnen.
 
-Tourismusgesetz
+<sup>4</sup> Die Einwohnergemeinden melden den zuständigen juristischen Personen die Abgabepflichtigen in ihrer Gemeinde. Diese stellen die Liste der Abgabepflichtigen den Einwohnergemeinden und dem Volkswirtschaftsdepartement für die kantonale Datenplattform elektronisch zur Verfügung.
 
-971.3
+###### Art. 14 b. Ausnahmen
 
-II. Tourismusabgaben
-A. Kurtaxe
-Art. 12
-1
+<sup>1</sup> Der Kantonsrat regelt die Ausnahmen von der Abgabepflicht durch Verordnung.
 
-Grundsatz
+###### Art. 15 Berechnungsgrundlage Unterkunft und Restaurationsbetriebe
 
-Jeder Gast, der im Kanton übernachtet, ist kurtaxenpflichtig.
+<sup>1</sup> Für regelmässig angebotene Unterkunftsmöglichkeiten wird eine jährliche Pauschale erhoben.
 
-2
+<sup>2</sup> Für Hotel-, Restaurations- und Cafébetriebe, Pubs und Bars und für Lokale wie Dancings, Cabarets, Discos und dergleichen wird jährlich eine Pauschale auf Grundlage der Sitzplätze erhoben.
 
-Der Beherberger oder die Beherbergerin ist zum Einzug und zur
-Ablieferung der Kurtaxen verpflichtet.
-3
-Werden Dritte mit der Vermittlung der Übernachtungsmöglichkeit und dem
-Inkasso beauftragt, sind diese zum Einzug und zur Ablieferung der Kurtaxen
-verpflichtet.
-4
+<sup>3</sup> Für Paragastronomiebetriebe wird jährlich eine Pauschale auf Grundlage der Betriebsgrösse erhoben.
 
-Der Kantonsrat regelt durch Verordnung die Ausnahmen von der
-Abgabepflicht.
-Art. 13
-1
+<sup>4</sup> Die Eigentümer und Eigentümerinnen von Zweitwohnungen, Ferienhäusern oder Ferienwohnungen sowie die Dauermieter und Dauermieterinnen, die einen Mietvertrag von mindestens zwölf Monaten Dauer abgeschlossen haben, bezahlen eine Jahrespauschale; als Stichtag gilt der 1. Januar des Kalenderjahres. Die Jahrespauschale wird nur einmal entrichtet; im Falle einer Dauervermietung ist diese vom Dauermieter oder der Dauermieterin geschuldet.
 
-Berechnungsgrundlage
+<sup>5</sup> Der Kantonsrat regelt die Höhe der Abgaben durch Verordnung.
 
-Die Kurtaxe wird je Übernachtung erhoben.
+###### Art. 16 Berechnungsgrundlage Transportunternehmen
 
-2
-Eigentümer, Nutzniesser und Dauermieter von Ferienunterkünften
-entrichten die Kurtaxe pauschal unabhängig von Dauer und Häufigkeit des
-Aufenthaltes.
-3
+<sup>1</sup> Die Abgaben der öffentlich zugänglichen Transportunternehmen setzen sich aus einem Grundbetrag und einem prozentualen Betrag zusammen, berechnet auf dem Ertrag aus den touristischen Verkehrsleistungen innerhalb des Kantons.
 
-Der Kantonsrat regelt durch Verordnung die Pauschalierungsgrundsätze;
-er kann vorsehen, dass die Einwohnergemeinden besonderen Verhältnissen
-in ihren Reglementen über Kurtaxen Rechnung tragen können.
-4
+<sup>2</sup> Der Kantonsrat regelt die Höhe der Abgaben durch Verordnung.
 
-Das von den Einwohnergemeinden zu erlassende Reglement über
-Kurtaxen bestimmt insbesondere die höchstzulässige Höhe, die Art der
-Erhebung, den Verwendungszweck und die entsprechende Kontrolle.
-Art. 14
+<sup>3</sup> Bei Transportunternehmen, welche Abgeltungen für die ungedeckten Kosten des bestellten Verkehrsangebotes erhalten, werden die Abgaben auf den touristischen Verkehrsleistungen erhoben.
 
-Verwendung
+<sup>4</sup> Die für die Erhebung der Tourismusabgaben nach Art. 6 Bst. b dieses Gesetzes zuständigen juristischen Personen legen den touristischen Anteil an der ganzen Verkehrsleistung fest.
 
-1
+###### Art. 17 Erhebung und Verwendung
 
-Der Ertrag der Kurtaxen ist zur Finanzierung von touristischen
-Einrichtungen, Veranstaltungen und Dienstleistungen, die überwiegend im
-Interesse der Gäste liegen, zu verwenden.
-2
+<sup>1</sup> Die Veranlagung, der Bezug und die Verwendung der Tourismusabgaben erfolgen durch die damit beauftragten juristischen Personen.
 
-Er kann insbesondere eingesetzt werden zur Finanzierung:
-a. der Erstellung und des Betriebs von Anlagen, die dem Tourismus, der
-Kultur und dem Sport dienen;
-b. des Betriebs von Informations- und Reservationsdiensten;
-c. der Animation in der Region.
-B. Beherbergungsabgabe
-Art. 15
+<sup>2</sup> Die Tourismusabgaben sind für Massnahmen zu verwenden, die überwiegend der Förderung des Tourismus dienen oder im Interesse der Abgabepflichtigen und der Gäste liegen.
 
-Grundsatz
+<sup>3</sup> Die Tourismusorganisationen, welche für die Region Obwalden tätig sind, leiten gesamthaft mindestens 20 Prozent der Tourismusabgaben an die betroffenen Einwohnergemeinden weiter. Die Zuteilung erfolgt aufgrund von Leistungsverträgen, welche die Tourismusorganisationen mit den Einwohnergemeinden oder mit den beauftragten juristischen Personen abschliessen.
 
-1
-Beherberger und Beherbergerinnen haben eine Beherbergungsabgabe zu
-entrichten.
-2
-Der Kantonsrat regelt durch Verordnung die Ausnahmen von der
-Abgabepflicht.
+## 2.2. Andere Abgaben
 
-Art. 16
+###### Art. 18 Kurtaxe
 
-Berechnungsgrundlage
+<sup>1</sup> Erhebt die Einwohnergemeinde eine Kurtaxe, so ist jeder Gast, der in der Gemeinde übernachtet, kurtaxenpflichtig.
 
-1
-Die
-Beherbergungsabgabe
-wird
-für
-regelmässig
-angebotene
-Unterkunftsmöglichkeiten als Pauschale, für die übrigen je entgeltlicher
-Übernachtung erhoben.
+<sup>2</sup> Der Beherberger oder die Beherbergerin ist verpflichtet die Kurtaxen einzuziehen und abzuliefern.
 
-Tourismusgesetz
+<sup>3</sup> Eigentümer und Eigentümerinnen, Dauermieter und Dauermieterinnen sowie Nutzniesser und Nutzniesserinnen von Zweitwohnungen und Ferienunterkünften entrichten die Kurtaxe pauschal, unabhängig von Dauer und Häufigkeit des Aufenthalts.
 
-971.3
+<sup>4</sup> Das von den Einwohnergemeinden gemäss Art. 8 Abs. 3 dieses Gesetzes zu erlassende Reglement regelt die Pauschalierungsgrundsätze und bestimmt insbesondere die maximale Höhe, die Art der Erhebung, den Verwendungszweck und die entsprechende Kontrolle.
 
-2
+###### Art. 19 Tourismusförderungsabgabe
 
-Der Kantonsrat regelt durch
-Pauschalierungsgrundsätze.
+<sup>1</sup> Erhebt die Einwohnergemeinde eine Tourismusförderungsabgabe, so wird diese von juristischen Personen und selbstständig erwerbenden natürlichen Personen geschuldet, deren Tätigkeit ganz oder teilweise, unmittelbar oder mittelbar mit dem Tourismus in der Gemeinde zusammenhängt.
 
-Verordnung
+<sup>2</sup> Für Ausnahmen von der Abgabepflicht gilt Art. 14 dieses Gesetzes sinngemäss.
 
-3
+<sup>3</sup> Die Abgabe bezieht sich auf jenen Teil des Betriebs, der ganz oder teilweise, unmittelbar oder mittelbar mit dem Tourismus in der Gemeinde zusammenhängt.
 
-werden
+<sup>4</sup> Die Einwohnergemeinden legen den Kreis der Abgabepflichtigen und die Berechnungsgrundlage durch ein Reglement fest; dabei ist den Vorteilen, welche die Abgabepflichtigen aus dem örtlichen Tourismus ziehen, Rechnung zu tragen.
 
-Die
-näheren
-Bestimmungen
-Einwohnergemeinde festgelegt.
-Art. 17
+###### Art. 20 Beherbergungsgebühr
 
-die
+<sup>1</sup> Erhebt eine Gemeinde eine Beherbergungsgebühr, so wird diese für die zur Verfügungstellung von Räumlichkeiten für die Übernachtung erhoben.
 
-durch
+<sup>2</sup> Der Abgabepflicht untersteht, wer die Übernachtungsmöglichkeiten zur Verfügung stellt oder diese selber nutzt und im Kanton keinen steuerrechtlichen Wohnsitz hat.
 
-Höhe
+<sup>3</sup> Die Berechnung erfolgt aufgrund der vorhandenen Kapazitäten. In besonderen Fällen kann eine pauschale Beherbergungsgebühr erhoben werden.
 
-und
+<sup>4</sup> Die Einwohnergemeinden legen den Kreis der Abgabepflichtigen und die Berechnungsgrundlage durch ein Reglement fest, wobei Pauschalierungsgrundsätze aufgenommen werden können.
 
-die
+###### Art. 21 Erhebung und Verwendung
 
-Reglement
+<sup>1</sup> Die Veranlagung, der Bezug und die Verwendung der Abgaben nach Art. 18 bis Art. 20 dieses Gesetzes erfolgen durch die Einwohnergemeinde. Diese kann die Veranlagung, den Bezug und die Verwendung der Abgaben nach Art. 18 bis Art. 20 dieses Gesetzes durch öffenlich-rechtliche Verträge juristischen Personen des privaten oder öffentlichen Rechts übertragen.
 
-der
+<sup>2</sup> Werden diese Aufgaben an Dritte übertragen, obliegt die Aufsicht über die Erhebung und die Verwendung der Abgaben dem Einwohnergemeinderat. Das Volkswirtschaftsdepartement hat die Oberaufsicht.
 
-Verwendung
+<sup>3</sup> Die Abgaben nach Art. 18 bis Art. 20 dieses Gesetzes sind für Massnahmen zu verwenden, die überwiegend der Förderung des Tourismus dienen oder im Interesse der Abgabepflichtigen und der Gäste liegen. Dazu gehören auch die Finanzierung von Marktbearbeitungen und Marktuntersuchungen.
 
-1
+<sup>4</sup> Der Ertrag aus den Abgaben nach Art. 18 bis Art. 20 dieses Gesetzes geht an die Tourismusorganisationen, die für das Gebiet der zur Erhebung der Abgaben ermächtigten Einwohnergemeinde tätig sind. Mindestens 20 Prozent der Abgaben sind an die Einwohnergemeinde weiterzuleiten.
 
-Die Beherbergungsabgabe ist für Massnahmen zu verwenden, die
-überwiegend im Interesse der Abgabepflichtigen liegen, wie die
-Finanzierung von Marktbearbeitungen und Marktuntersuchungen.
-2
+# 3. Weitere Bestimmungen
 
-Die Gemeinden leiten wenigstens die Hälfte des Ertrages aus der
-Beherbergungsabgabe an Tourismusorganisationen weiter, die das Gebiet
-der Subregionen Sarneraatal und Engelberg bearbeiten.9
-C. Tourismusförderungsabgabe
-Art. 18
+###### Art. 22 Auskunfts- und Meldepflicht
 
-Grundsatz
+<sup>1</sup> Über die übernachtenden Gäste ist zu sicherheitspolizeilichen Zwecken eine Kontrolle gemäss den Weisungen des Volkswirtschaftsdepartements zu führen. Die Unterlagen sind der Polizei zur Verfügung zu stellen.
 
-1
+<sup>2</sup> Die Beherberger oder die Beherbergerinnen sind zur Meldung der Übernachtungen von Gästen nach Beherbergungskategorie sowie nach deren Herkunftsland für statistische Zwecke verpflichtet. Die erforderlichen Angaben sind periodisch mitzuteilen, soweit die Angaben nicht bereits im Rahmen der Beherbergungsstatistik des Bundes gemacht werden. Das Volkswirtschaftsdepartement kann Mindestanforderungen für die Meldungen an den Kanton oder an den Bund festlegen.
 
-Erhebt die Einwohnergemeinde anstelle einer Beherbergungsabgabe eine
-Tourismusförderungsabgabe, so wird diese von juristischen Personen und
-selbständig erwerbenden natürlichen Personen geschuldet, die zu einer
-Gruppe gehören, deren Tätigkeit ganz oder teilweise, unmittelbar oder
-mittelbar mit dem Tourismus in der Gemeinde zusammenhängt.
-2
+<sup>3</sup> Die Abgabepflichtigen sind zur Auskunft über alle die Tourismusabgaben betreffenden Tatsachen verpflichtet. Sie liefern die für den Bezug erforderlichen Angaben an die mit der Erhebung der Tourismusabgabe beauftragten juristischen Personen weiter, gewähren Einsicht in die Belege und Aufzeichnungen und erteilen die notwendigen Auskünfte. Die mit der Erhebung der Tourismusabgabe beauftragten juristischen Personen können vor Ort Kontrollen durchführen.
 
-Keine Tourismusförderungsabgabe wird von Personen erhoben, die von
-der Entrichtung der Beherbergungsabgabe gemäss Verordnung10
-ausgenommen sind.
-Art. 19
+<sup>4</sup> Kommt ein Abgabepflichtiger seiner Mitwirkungspflicht nicht nach, können die mit der Erhebung der Tourismusabgabe beauftragten juristischen Personen eine Einschätzung der Abgaben vornehmen.
 
-Berechnungsgrundlagen
+###### Art. 23 Schweigepflicht
 
-1
+<sup>1</sup> Personen, die mit der Erhebung der Tourismusabgaben betraut sind, sind zur Verschwiegenheit über die Angaben der Beherberger oder Beherbergerinnen und der Gäste verpflichtet.
 
-Objekt der Abgabe ist jener Teil des Betriebes, der ganz oder teilweise,
-unmittelbar oder mittelbar mit dem Tourismus in der Gemeinde
-zusammenhängt.
-2
+###### Art. 24 Strafbestimmungen
 
-Die Einwohnergemeinden legen den Kreis der Abgabepflichtigen und die
-Berechnungsgrundlage durch Reglement fest, wobei den Vorteilen, welche
-die Abgabepflichtigen aus dem örtlichen Tourismus ziehen, Rechnung zu
-tragen ist.
-3
+<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit Busse bestraft. Strafbar ist insbesondere:
 
-Die Tourismusförderungsabgabe muss
-Kostendeckungsprinzip entsprechen.
-Art. 20
+- a. wer als Abgabepflichtiger oder als Gast unwahre Angaben über die Anzahl Unterkunftsmöglichkeiten, Übernachtungen und übernachtende Personen macht;
+- b. wer als Abgabepflichtiger der Meldepflicht nicht nachkommt.
 
-dem
+# 4. Übergangs- und Schlussbestimmungen
 
-Geringfügigkeits-
+###### Art. 25 Anpassung der Kurtaxenreglemente und Verträge
 
-und
+<sup>1</sup> Bestehende Kurtaxenreglemente und öffentlich-rechtliche Verträge über die Übertragung der Erhebung und Verwendung von Tourismusabgaben sind durch die zuständigen Instanzen innert Jahresfrist nach Inkrafttreten dieses Gesetzes anzupassen; sie verlieren nach Ablauf der Jahresfrist ihre Gültigkeit.
 
-Verwendung
+###### Art. 26 Vollziehungsverordnung
 
-1
+<sup>1</sup> Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften durch Verordnung.
 
-Die Tourismusförderungsabgabe ist für Massnahmen zu verwenden, die
-überwiegend im Interesse der Abgabepflichtigen liegen, wie die
-Finanzierung von Marktbearbeitungen und Marktuntersuchungen.
-2
-Die Gemeinden leiten wenigstens die Hälfte des Ertrages aus der
-Tourismusförderungsabgabe an Tourismusorganisationen weiter, die das
-Gebiet der Subregionen Sarneraatal und Engelberg bearbeiten.11
+###### Art. 27 Tourismusabgaben 2012
 
-III. Weitere Bestimmungen
-Art. 21
-1
+<sup>1</sup> Die Tourismusabgaben nach Art. 4 ff. dieses Gesetzes werden ab dem 1. Januar 2013 erhoben. Bis Ende 2012 sind die Kurtaxen und die Beherbergungsabgaben nach dem Tourismusgesetz vom 8. Juni 1997[^6], der Tourismusverordnung vom 3. Juli 1997[^7] und den geltenden Kurtaxenreglementen zu erheben.
 
-Auskunfts- und Meldepflicht
+###### Art. 28 Wirkungsprüfung
 
-Über die übernachtenden Gäste ist zu sicherheitspolizeilichen Zwecken
-eine Kontrolle gemäss den Weisungen des zuständigen Departements zu
-führen. Die Unterlagen sind der Polizei jederzeit zur Einsichtnahme zur
-Verfügung zu halten.
+<sup>1</sup> Der Regierungsrat überprüft spätestens vier Jahre nach der Einführung der Tourismusabgaben deren Erhebung und deren Verwendung und erstattet darüber dem Kantonsrat Bericht.
 
-Tourismusgesetz
+<sup>2</sup> Die Höhe der Tourismusabgaben gemäss Art. 3 ff. der Tourismusverordnung vom 3. Mai 2012[^8]; dürfen erst nach Vorliegen des Wirkungsberichts angepasst werden.
 
-971.3
+###### Art. 29 Aufhebung bisherigen Rechts
 
-2
+<sup>1</sup> Es werden aufgehoben:
 
-Die Beherberger oder die Beherbergerinnen sind zur Meldung der
-Übernachtungen Dritter verpflichtet. Die Form wird durch das Reglement der
-Gemeinden bestimmt. Das zuständige kantonale Departement kann
-Mindestanforderungen für die Meldungen an den Kanton oder den Bund
-festlegen.
-3
-Die Beherberger oder die Beherbergerinnen sind zur Auskunft über alle
-die Tourismusabgaben betreffenden Tatsachen verpflichtet. Die zuständigen
-Organe können Kontrollen anordnen.
+- a. das Tourismusgesetz vom 8. Juni 1997[^9];
+- b. die Tourismusverordnung vom 3. Juli 1997[^10].
 
-Art. 22
+###### Art. 30 Inkrafttreten
 
-Schweigepflicht
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^11] Es untersteht dem fakultativen Referendum.
 
-Personen, die mit der Erhebung der Tourismusabgaben betraut sind, sind
-zur Verschwiegenheit über die Angaben der Beherberger oder
-Beherbergerinnen und Gäste verpflichtet.
-Art. 23
+**Informationen zum Erlass**
 
-Vollstreckbarkeit
+Ursprüngliche Fundstelle: OGS 2012, 31 und 40
 
-Rechtskräftige Entscheide über Tourismusabgaben sind vollstreckbaren
-Urteilen gemäss Art. 80 des Bundesgesetzes über Schuldbetreibung und
-Konkurs12 gleichgestellt.
-Art. 24
+Aufgrund eines technischen Fehlers wurde per 1. Juli 2012 eine formell nicht bereinigte Fassung des Tourismusgesetzes vom 3. Mai 2012 in der GDB aufgenommen. Der Fehler wurde zwischenzeitlich (16. Oktober 2014) behoben. Massgebend ist gemäss Art. 6 des Publikationsgesetzes die im Amtsblatt vom 10. Mai 2012, S. 815 ff. (OGS 2012, 31), publizierte Fassung des Tourismusgesetzes, welche korrekt war.
 
-Strafbestimmungen
+OGS 2012, 31
 
-Vorsätzliche oder fahrlässige Widerhandlungen gegen Vorschriften dieses
-Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit
-Busse bestraft. Strafbar ist insbesondere:13
-a. wer als Beherberger oder Beherbergerin oder Gast unwahre Angaben
-über die Anzahl Unterkunftsmöglichkeiten, Übernachtungen und
-übernachtende Personen macht;
-b. wer als Beherberger oder Beherbergerin der Meldepflicht nicht
-nachkommt.
+# Änderungstabelle - Nach Beschluss
 
-IV. Übergangs- und Schlussbestimmungen
-Art. 25
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.05.2012 | 01.07.2012 | Erlass | Erstfassung | OGS 2012, 31 |
 
-Anpassung der Kurtaxenreglemente und Verträge
+# Änderungstabelle - Nach Artikel
 
-Bestehende Kurtaxenreglemente und öffentlich-rechtliche Verträge über die
-Übertragung der Erhebung und Verwendung von Tourismusabgaben
-behalten ihre Gültigkeit. Sie sind, soweit erforderlich, innert zwei Jahren
-nach Inkrafttreten dieses Gesetzes anzupassen.
-Art. 26
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.05.2012 | 01.07.2012 | Erstfassung | OGS 2012, 31 |
 
-Vollziehungsverordnung
-
-Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Vorschriften durch Verordnung.
-Art. 27
-
-Aufhebung bisherigen Rechts
-
-Art. 34a bis 36 des Gesetzes über das Gastgewerbe und den Handel mit
-geistigen Getränken (Gastwirtschaftsgesetz) vom 5. März 197214 werden
-aufgehoben.
-Art. 28
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.15
-
-Tourismusgesetz
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-971.3
-
-LB XXIV, 361; geändert durch Nachtrag vom 29. November 2001, in Kraft seit
-1. Januar 2002 (ABl 2001, 1460), und das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
-GDB 101
-Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB
-710.1)
-Geändert durch Nachtrag vom 29. November 2001
-Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB
-710.1)
-Art. 14 ff. Bundesgesetz über die Raumplanung (SR 700)
-Geändert durch Nachtrag vom 29. November 2001
-Art. 5 Steuergesetz (GDB 641.4)
-Geändert durch Nachtrag vom 29. November 2001
-Art. 5 Tourismusverordnung (GDB 971.31)
-Geändert durch Nachtrag vom 29. November 2001
-SR 281.1
-Einleitungssatz geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 17.)
-LB XIII, 373, XV, 165, und XIX, 336
-Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
+[^1]: GDB 101.0
+[^2]: Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB 710.1) und GDB 710.41
+[^3]: Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB 710.1) und GDB 710.41
+[^4]: Art. 14 ff. Bundesgesetz über die Raumplanung (SR 700)
+[^5]: Art. 5 Steuergesetz (GDB 641.4)
+[^6]: OGS 1997, 86, OGS 2001, 71, OGS 2005, 61
+[^7]: OGS 1997, 87, OGS 2007, 13
+[^8]: GDB 971.31
+[^9]: OGS 1997, 86, OGS 2001, 71, OGS 2005, 61
+[^10]: OGS 1997, 87, OGS 2007, 13
+[^11]: Vom Regierungsrat auf den 1. Juli 2012 in Kraft gesetzt (OGS 2012, 40)
