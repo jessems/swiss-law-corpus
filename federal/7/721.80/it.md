@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Legge federale del 22 dicembre 1916 sull'utilizzazione delle forze idriche (Legge sulle forze idriche, LUFI)"
 short: "LUFI"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20110101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione delle forze idriche1
 721.80
 
 (Legge sulle forze idriche, LUFI2)
-del 22 dicembre 1916 (Stato 1° gennaio 2011)
+del 22 dicembre 1916 (Stato 1° luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 in applicazione degli articoli 23 e 24bis della Costituzione federale3;
@@ -66,8 +66,8 @@ oppure concedere ad altri il diritto d’utilizzarla.
 RU 33 191 e CS 4 739
 1
 Nuovo tit. giusta il n. I della LF dell’8 ott. 1976, in vigore dal 1° gen. 1977
-(RU 1977 171; FF 1975 II 2083). Per questa modificazione alle locuzioni «forze
-idrauliche» e «forza idraulica» sono sostituite le locuzioni «forze idriche» e «forza idrica».
+(RU 1977 171; FF 1975 II 2083). Per questa mod. alle locuzioni «forze idrauliche» e
+«forza idraulica» sono sostituite le locuzioni «forze idriche» e «forza idrica».
 2
 Abbreviazione introdotta dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
@@ -218,8 +218,8 @@ Cantone esportatore.
 
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
@@ -282,9 +282,7 @@ sia mediante espropriazione, sia rivendicando per sé il diritto di riscatto o d
 
 acquistata, le è data facoltà di cedere nel frattempo a un terzo
 l’esercizio del diritto di utilizzazione.
-Art. 13
-b. Risarcimento
-alla comunità
+
 14
 15
 16
@@ -298,12 +296,16 @@ Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 199
 (RU 1997 991; FF 1995 IV 903).
 Nuovo testo giusta il n. I della LF del 21 giu. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1839; FF 1984 III 1401).
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997(RU 1997 991;
+FF 1995 IV 903).
 
 Utilizzazione. LF
 
 721.80
+
+Art. 13
+b. Risarcimento
+alla comunità
 
 1 Se la Confederazione si appropria una forza non ancora utilizzata,
 
@@ -350,14 +352,16 @@ Comuni, distretti o altre corporazioni che subiscono una perdita d’imposta.
 21
 22
 
-Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991, con effetto dal 1° gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
-Introdotto dal n. I della LF del 21 dic. 1967, in vigore dal 1° lug. 1968
-(RU 1968 757; FF 1967 I 701).
-Introdotto dal n. I della LF del 21 dic. 1967, in vigore dal 1° lug. 1968
-(RU 1968 757; FF 1967 I 701).
-Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Introdotto dal n. I della LF del 21 dic. 1967, in vigore dal 1° lug. 1968 (RU 1968 757;
+FF 1967 I 701).
+Introdotto dal n. I della LF del 21 dic. 1967, in vigore dal 1° lug. 1968 (RU 1968 757;
+FF 1967 I 701).
+Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991, con effetto dal 1° gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 
 5
 
@@ -419,7 +423,8 @@ Se il Cantone riscuote da impianti idraulici stabiliti in virtù di un diritto p
 tassa o imposta non deve superare il canone previsto dall’articolo 49
 per gli impianti che hanno ottenuto la concessione.
 
-Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991, con effetto dal 1o gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
 
@@ -471,17 +476,10 @@ impianti, fissando un adeguato termine per le opposizioni.
 3 Gli impianti idraulici da costruirsi su corsi d’acqua la cui correzione
 
 sia stata eseguita mediante sussidi federali devono essere prima approvati dal Dipartimento.27
-Art 22
-II. Bellezza del
-paesaggio
 
 25
 26
 27
-
-1 Le bellezze naturali devono esser possibilmente rispettate, e conser-
-
-vate intatte se l’interesse pubblico prevalente lo richieda.
 
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
@@ -496,6 +494,13 @@ Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 199
 
 Lavori pubblici
 
+Art 22
+II. Bellezza del
+paesaggio
+
+1 Le bellezze naturali devono esser possibilmente rispettate, e conser-
+
+vate intatte se l’interesse pubblico prevalente lo richieda.
 2 Gli impianti devono essere costruiti in modo da non guastare, o da
 
 guastare il meno possibile, il paesaggio.
@@ -516,6 +521,7 @@ III. Pesca
 I possessori degli impianti idraulici hanno l’obbligo di costruire opere
 adatte per la protezione dei pesci, di migliorarle all’occorrenza e di
 prendere in genere tutte le misure necessarie a questo scopo.
+Art. 2431
 
 IV. Protezione
 della
@@ -526,7 +532,6 @@ navigabili
 
 1 Sono navigabili, ai sensi della presente legge, il Reno a valle di
 
-Art. 2431
 Rheinfelden, con i principali siti portuali di Birsfelden, Birsfelden-Au,
 Basilea-St. Johann e Basilea-Kleinhüningen.
 2 È fatta salva la possibilità di rendere navigabili le seguenti sezioni di
@@ -616,14 +621,11 @@ V. Flottazione
 
 di eseguire le istallazioni necessarie alla flottazione e di provvedere al
 loro servizio, sempreché le relative spese siano proporzionate all’importanza della flottazione.
-2 Per gli impianti idraulici già esistenti, il possessore non può essere
 
-obbligato a costruire nuove istallazioni per la flottazione e a provvedere al loro servizio se non mediante un’equa indennità. ...36
 32
 33
 34
 35
-36
 
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
@@ -632,7 +634,6 @@ Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 199
 (RU 1997 991; FF 1995 IV 903).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
-Per. 2 abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 
 9
 
@@ -640,6 +641,9 @@ Per. 2 abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1
 
 Lavori pubblici
 
+2 Per gli impianti idraulici già esistenti, il possessore non può essere
+
+obbligato a costruire nuove istallazioni per la flottazione e a provvedere al loro servizio se non mediante un’equa indennità. ...36
 Art. 2937
 VI. Idrometria
 1. Raccolta di
@@ -686,37 +690,40 @@ promuovere la modernizzazione degli impianti esistenti.
 
 3 Essa rende disponibili i risultati in forma adeguata.
 
-Art. 30
-VII. Accesso
-delle autorità
-
+36
 37
 38
 39
 
 10
 
-I possessori d’impianti idraulici e i rivieraschi hanno l’obbligo di concedere libero accesso ai funzionari cantonali e federali cui è affidata la
-polizia delle acque, della pesca e della navigazione nonché il servizio
-idrometrico.
-
+Per. 2 abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991, con effetto dal 1o gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
 RS 814.20
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
 
 Utilizzazione. LF
 
 721.80
 
-Art. 31
+Art. 30
+VII. Accesso
+delle autorità
+
+I possessori d’impianti idraulici e i rivieraschi hanno l’obbligo di concedere libero accesso ai funzionari cantonali e federali cui è affidata la
+polizia delle acque, della pesca e della navigazione nonché il servizio
+idrometrico.
+
 VIII. Registro
 dei diritti
 d’acqua
 
 1I
 
+Art. 31
 Cantoni devono tenere un registro dei diritti esistenti su corsi
 d’acqua e delle istallazioni relative all’utilizzazione delle forze idriche.
 
@@ -745,6 +752,10 @@ Art. 33
 b. Obbligo di
 contributo
 
+40
+41
+42
+
 1 Se un possessore d’impianto idraulico ritrae permanentemente un
 
 utile importante da opere già costruite da altri a loro spese, può da
@@ -752,26 +763,12 @@ questi essere obbligato a concorrere con un contributo periodico o per
 una volta tanto nelle spese di costruzione e di mantenimento delle
 opere stesse, in quanto ne usi realmente e il contributo non superi il
 vantaggio.
-2 I contributi sono fissati dall’autorità competente del Cantone o, se si
-
-tratta d’impianti idraulici in diversi Cantoni, dal Dipartimento.43
-3 L’autorità competente può, quando le circostanze lo giustifichino,
-
-ordinare in ogni tempo la costituzione di una società cooperativa di
-tutti gl’interessati.
-
-40
-41
-42
-43
 
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
 Nuovo testo del per. giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
 
 11
@@ -780,6 +777,13 @@ Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 199
 
 Lavori pubblici
 
+2 I contributi sono fissati dall’autorità competente del Cantone o, se si
+
+tratta d’impianti idraulici in diversi Cantoni, dal Dipartimento.43
+3 L’autorità competente può, quando le circostanze lo giustifichino,
+
+ordinare in ogni tempo la costituzione di una società cooperativa di
+tutti gl’interessati.
 Art. 34
 II. Costituzione
 di società
@@ -788,13 +792,13 @@ a. Fondazione
 
 Gli utenti di un corso d’acqua o di una sezione di corso d’acqua possono costituirsi in società cooperativa per la costruzione di opere
 destinate a produrre o ad aumentare la forza.
-Art. 35
 
 b. Diritto
 all’ammissione
 
 1 Ogni utente che vi abbia interesse ha il diritto di essere ammesso
 
+Art. 35
 nella società.
 2 Se le parti non riescono a mettersi d’accordo circa l’ammissione di
 
@@ -824,18 +828,8 @@ idriche, a condizione che le spese delle opere della società non superino la ca
 dopo la costituzione della società, viene accordato un diritto
 d’utilizzazione, il nuovo utente può dall’autorità competente essere
 obbligato ad aderire alla società e a pagare una congrua tassa d’entrata.
-Art. 37
 
-b. Statuto
-
-1 Lo statuto stabilito da una società cooperativa obbligatoria dev’essere
-
-approvato dall’autorità competente; se i soci non riescono a mettersi
-d’accordo, lo statuto sarà stabilito dall’autorità.
-2 Esso deve contenere disposizioni sulla qualità di socio e sulla orga-
-
-nizzazione della società, sulla partecipazione dei soci ai vantaggi e agli
-
+43
 44
 45
 
@@ -845,11 +839,23 @@ Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 199
 (RU 1997 991; FF 1995 IV 903).
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
 
 Utilizzazione. LF
 
 721.80
 
+Art. 37
+b. Statuto
+
+1 Lo statuto stabilito da una società cooperativa obbligatoria dev’essere
+
+approvato dall’autorità competente; se i soci non riescono a mettersi
+d’accordo, lo statuto sarà stabilito dall’autorità.
+2 Esso deve contenere disposizioni sulla qualità di socio e sulla orga-
+
+nizzazione della società, sulla partecipazione dei soci ai vantaggi e agli
 oneri delle opere comuni, sulla modificazione dello statuto e sullo
 scioglimento della società.
 3 Ogni modificazione dello statuto dev’esser approvata dall’autorità
@@ -886,10 +892,24 @@ Art. 39
 B. Interesse
 pubblico
 
+46
+47
+
 Nella sua decisione l’autorità tien conto dell’utilità pubblica, della
 migliore utilizzazione del corso d’acqua e degli interessi esistenti.
-Art. 40
 
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+
+13
+
+721.80
+
+Lavori pubblici
+
+Art. 40
 C. Del
 concessionario
 I. In generale
@@ -899,22 +919,6 @@ I. In generale
 ad una comunità di persone.
 2 a 4 ...48
 
-46
-47
-48
-
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Abrogati dal n. I della LF del 13 dic. 1996 (RU 1997 991; FF 1995 IV 903).
-
-13
-
-721.80
-
-Lavori pubblici
-
 Art. 41
 II. In caso di più
 concorrenti
@@ -922,13 +926,13 @@ concorrenti
 Fra più concorrenti sarà data la preferenza a quello la cui impresa
 serve in più larga misura all’utilità pubblica e, se sono in ciò pari, a
 quello la cui impresa assicura meglio delle altre la migliore utilizzazione del corso d’acqua.
-Art. 42
 
 III.
 Trasferimento
 
 1 La concessione può essere trasferita solo col consenso dell’autorità
 
+Art. 42
 che l’ha data.
 2 L’autorità non può negare il consenso se il nuovo acquirente soddisfa
 
@@ -957,35 +961,39 @@ II. Perturbamenti
 cagionati da
 lavori pubblici
 
+48
+49
+50
+51
+
+14
+
 1 Se l’utilizzazione della forza idrica è pregiudicata in modo perma-
 
 nente da lavori pubblici che modificano il corso d’acqua, il concessionario ha diritto a un’indennità quando non gli sia possibile, senza spese
 eccessive, di adattare il suo impianto al corso d’acqua modificato.
 L’autorità che a eseguire i lavori stabilisce l’indennità fondandosi sulla
 pretesa del concessionario.51
+
+Abrogati dal n. I della LF del 13 dic. 1996, con effetto dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991, con effetto dal 1o gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+Nuovo testo giusta il n. 29 dell’all. alla LF del 4 ott. 1991, in vigore dal 1o gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+
+Utilizzazione. LF
+
+721.80
+
 2 Se la costruzione o l’esercizio di un impianto idraulico sono tempo-
 
 raneamente incagliati o interrotti da lavori di correzione o da altri
 lavori inerenti alla polizia delle acque, il concessionario non ha diritto
 al risarcimento dei danni, eccettoché i detti lavori non vengano ritardati senza necessità.
 3 ...52
-
-49
-50
-51
-52
-
-14
-
-Abrogato dal n. I della LF del 13 dic. 1996 (RU 1997 991; FF 1995 IV 903).
-Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Nuovo testo giusta il n. 29 dell’all. alla LF del 4 ott. 1991, in vigore dal 1o gen. 1994
-(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
-Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-
-Utilizzazione. LF
-
-721.80
 
 Art. 45
 III. Rapporti coi
@@ -994,6 +1002,7 @@ terzi
 
 La concessione non vulnera i diritti privati dei terzi né le concessioni
 anteriori.
+Art. 46
 
 2.
 Espropriazione
@@ -1003,7 +1012,6 @@ d’espropriazione
 
 1 Se motivi di pubblica utilità lo richiedono, l’autorità concedente deve
 
-Art. 46
 accordare al concessionario il diritto di acquistare in via di espropriazione i fondi e i diritti reali che gli occorrono per la costruzione, la trasformazione o l’ingrandimento del suo impianto, nonché i diritti
 d’utilizzazione opposti ai suoi.
 2 Le contestazioni circa l’obbligo di cessione sono decise dall’autorità
@@ -1018,6 +1026,32 @@ d’espropriazione è accordato dal Dipartimento.54
 
 diritto di espropriazione secondo la legge federale del 20 giugno
 193055 sull’espropriazione (LEspr).56
+
+52
+53
+54
+
+55
+56
+
+Abrogato dal n. 29 dell’all. alla LF del 4 ott. 1991, con effetto dal 1o gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+Nuovo testo giusta il n. I 6 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 1999 3071; FF 1998 2029).
+RS 711
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+
+15
+
+721.80
+
+Lavori pubblici
+
 Art. 4757
 b. Diritto
 applicabile
@@ -1033,43 +1067,12 @@ I. In forza della
 concessione
 1. In generale
 
-53
-54
-
-55
-56
-
-57
-
-58
-
 1 L’autorità concedente fissa, giusta il diritto cantonale, le prestazioni e
 
 condizioni cui deve soddisfare il concessionario per ottenere il diritto
 d’utilizzazione, come tasse, canone annuo, somministrazione d’acqua
 o d’energia, durata della concessione, disposizioni sui prezzi della corrente elettrica, partecipazione della comunità agli utili, riversibilità
 della concessione e riscatto.
-
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. I 6 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 1999 3071; FF 1998 2029).
-RS 711
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 1999 3071; FF 1998 2029).
-Nuovo tersto giusta il n. I 6 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 1999 3071; FF 1998 2029).
-RS 711
-
-15
-
-721.80
-
-Lavori pubblici
-
 2 Queste prestazioni nella loro totalità non devono ostacolare in modo
 
 essenziale l’utilizzazione delle forze idriche.
@@ -1094,6 +1097,31 @@ dell’articolo 22 capoversi 3–5.61 Nei rapporti internazionali, la Confederaz
 canone annuo sia oggetto di un accordo internazionale.
 1bis Il Consiglio federale sottopone tempestivamente all’Assemblea
 federale un disegno di atto legislativo per la determinazione
+
+57
+
+58
+59
+60
+61
+
+16
+
+Nuovo tersto giusta il n. I 6 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 1999 3071; FF 1998 2029).
+RS 711
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+Nuovo testo del primo e secondo per. giusta il n. I 1 della LF del 18 giu. 2010, in vigore
+dal 1° gen. 2011 (RU 2010 5061; FF 2009 969 995, 2010 305).
+
+Utilizzazione. LF
+
+721.80
+
 dell’aliquota massima del canone annuo applicabile a partire dal
 1° gennaio 2020.62
 2 Gli impianti idraulici al beneficio di una concessione e la forza da
@@ -1112,27 +1140,6 @@ per quella utilizzata nel Cantone stesso.
 pagamento del canone annuo. Per quelli con una potenza tra 1 e 2 MW
 è ammesso tutt’al più un aumento lineare sino all’aliquota massima
 fissata nel capoverso 1.
-
-59
-60
-61
-62
-
-16
-
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo del primo e secondo per. giusta il n. I 1 della LF del 18 giu. 2010, in vigore
-dal 1° gen. 2011 (RU 2010 5061; FF 2009 969 995, 2010 305).
-Introdotto dal n. I 1 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5061; FF 2009 969 995, 2010 305).
-
-Utilizzazione. LF
-
-721.80
-
 Art. 50
 b. Riduzione
 durante il
@@ -1173,11 +1180,25 @@ accordate dal
 Consiglio
 federale
 
+62
+63
+
 Se la concessione è data dal Dipartimento, questo fissa, dopo aver
 sentito i Cantoni interessati e tenendo equamente conto delle loro
 legislazioni, le prestazioni che sono loro dovute.
-Art. 52a64
 
+Introdotto dal n. I 1 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5061;
+FF 2009 969 995, 2010 305).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+
+17
+
+721.80
+
+Lavori pubblici
+
+Art. 52a64
 4. Emolumenti
 in caso di
 concessioni
@@ -1198,27 +1219,17 @@ idrica.
 2 Gli esercizi dei pompieri devono disturbare il meno possibile il fun-
 
 zionamento dell’impianto.
-
-63
-64
-
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-
-17
-
-721.80
-
-Lavori pubblici
-
 Art. 5465
 F. Contenuto
 della
 concessione
 I. Disposizioni
 obbligatorie
+
+64
+65
+
+18
 
 Ciascun atto di concessione deve indicare:
 a.
@@ -1269,6 +1280,15 @@ k.
 
 il futuro degli impianti al termine della concessione;
 
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+
+721.80
+
+Utilizzazione. LF
+
 l.
 
 il futuro di eventuali prestazioni d’indennità dovute ad altri
@@ -1277,10 +1297,6 @@ concessionari al termine della loro concessione.
 Art. 55
 II. Disposizioni
 facoltative
-
-65
-
-18
 
 Le concessioni possono contenere anche altre disposizioni oltre quelle
 prescritte per legge, in particolare:
@@ -1304,13 +1320,6 @@ sulle tariffe per la vendita della forza prodotta, sulla forza da
 cedersi gratuitamente o a prezzi di favore, sul ribasso dei prezzi della corrente in caso di aumento del reddito, sulla fornitura
 di forza pei bisogni di una regione;
 
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-
-721.80
-
-Utilizzazione. LF
-
 e.
 
 ...66
@@ -1332,11 +1341,22 @@ Art. 57
 IV. Concessione
 normale
 
+66
+
 Il Consiglio federale può, nei limiti della presente legge, stabilire per
 le concessioni o per certe categorie di esse, disposizioni normali che
 servano di regola all’autorità concedente.
-Art. 5867
 
+Abrogata dal n. I della LF del 13 dic. 1996, con effetto dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+
+19
+
+721.80
+
+Lavori pubblici
+
+Art. 5867
 G. Durata della
 concessione
 
@@ -1361,29 +1381,12 @@ zione al più tardi 5 anni dopo la data fissata per la scadenza della concession
 
 calcola a partire dal giorno dell’entrata in vigore convenuto con il concessionario. La concessione deve tuttavia entrare in vigore al più tardi
 25 anni dopo la decisione di rilascio.
-66
-67
-68
-
-Abrogata dal n. I della LF del 13 dic. 1996 (RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-
-19
-
-721.80
-
-Lavori pubblici
-
 Art. 59
 H. Inscrizione
 nel registro
 fondiario
 
 Le concessioni accordate per trent’anni almeno possono essere inscritte nel registro fondiario come diritti per sé stanti e permanenti.
-Art. 60
 
 J. Procedura di
 concessione
@@ -1392,6 +1395,7 @@ cantonali
 
 1 La procedura per la concessione da darsi dalle autorità cantonali è
 
+Art. 60
 regolata dai Cantoni, salve le disposizioni che seguono.
 2 Le domande di concessione saranno pubblicate, colla fissazione di un
 
@@ -1400,9 +1404,30 @@ di interessi pubblici o privati.
 3 Alla pubblicazione non può essere aggiunta la comminatoria della
 
 perenzione dei diritti che non fossero stati dichiarati in tempo utile.
+3bis La concessione può essere rilasciata senza pubblica gara. La pro-
+
+cedura di rilascio deve essere trasparente e non discriminatoria.69
 4 Il Consiglio federale può emanare altre disposizioni sulla procedura
 
 da seguirsi.
+
+67
+68
+69
+
+20
+
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Introdotto dal n. I 1 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229;
+FF 2011 2641 3551).
+
+Utilizzazione. LF
+
+721.80
+
 Art. 61
 II. Corsi d’acqua
 intercantonali
@@ -1410,9 +1435,9 @@ intercantonali
 1 Se la concessione interessa più Cantoni, si seguirà in ciascuno di essi
 
 la procedura che gli è propria.
-2 In caso di contestazione decide il Dipartimento.69
+2 In caso di contestazione decide il Dipartimento.70
 
-Art. 6270
+Art. 6271
 III. Concessioni
 federali
 1. Competenza
@@ -1423,7 +1448,8 @@ merito all’approvazione dei piani necessari per la costruzione o per la
 modifica di impianti.
 2 La procedura di concessione è retta dalle disposizioni della presente
 
-legge e, in subordine, da quelle della LEspr71.
+legge e, in subordine, da quelle della LEspr72.
+2bis La concessione può essere rilasciata senza pubblica gara. La procedura di rilascio deve essere trasparente e non discriminatoria.73
 3 Con la concessione sono rilasciate tutte le autorizzazioni necessarie
 
 secondo il diritto federale.
@@ -1431,13 +1457,30 @@ secondo il diritto federale.
 
 Va tenuto conto del diritto cantonale per quanto esso non limiti in
 modo sproporzionato l’adempimento dei compiti del concessionario.
+Art. 62a74
+2. Procedura
+ordinaria
+a. Introduzione
 
-69
+La domanda di approvazione dei piani va presentata con la documentazione necessaria all’Ufficio federale. Questo esamina se la documentazione è completa e, se del caso, chiede di completarla.
+Art. 62b75
+
+b. Picchettamento
+
 70
-
 71
 
-20
+72
+73
+74
+
+75
+
+1 Prima del deposito pubblico della domanda, il richiedente deve met-
+
+tere in evidenza, mediante picchettamento e, per gli edifici, mediante
+l’indicazione dei profili, le modifiche del terreno necessarie per l’opera
+progettata.
 
 Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
 (RU 1997 991; FF 1995 IV 903).
@@ -1445,32 +1488,27 @@ Nuovo testo giusta il n. I 6 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
 (RU 1999 3071; FF 1998 2029).
 RS 711
+Introdotto dal n. I 1 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229;
+FF 2011 2641 3551).
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
 
-Utilizzazione. LF
+21
 
 721.80
 
-Art. 62a72
-2. Procedura
-ordinaria
-a. Introduzione
+Lavori pubblici
 
-La domanda di approvazione dei piani va presentata con la documentazione necessaria all’Ufficio federale. Questo esamina se la documentazione è completa e, se del caso, chiede di completarla.
-Art. 62b73
-
-b. Picchettamento
-
-1 Prima del deposito pubblico della domanda, il richiedente deve met-
-
-tere in evidenza, mediante picchettamento e, per gli edifici, mediante
-l’indicazione dei profili, le modifiche del terreno necessarie per l’opera
-progettata.
 2 Le
 
 obiezioni contro il picchettamento o l’indicazione dei profili
 devono essere presentate subito, al più tardi però entro il termine di
 deposito dei piani, presso l’Ufficio federale.
-Art. 62c74
+Art. 62c76
 
 c. Consultazione, 1 L’Ufficio federale trasmette la domanda ai Cantoni interessati, invipubblicazione e
 tandoli a esprimere il loro parere entro tre mesi. In casi motivati tale
@@ -1483,54 +1521,22 @@ zione dei Cantoni e dei Comuni interessati e depositata pubblicamente
 durante 30 giorni.
 3 Il deposito pubblico ha per conseguenza il bando di espropriazione
 
-secondo gli articoli 42–44 LEspr75.
-Art. 62d76
+secondo gli articoli 42–44 LEspr77.
+Art. 62d78
 d. Avviso
 personale
 
-72
-
-73
-
-74
-
-75
-76
-
-77
-
 Al più tardi con il deposito pubblico della domanda il richiedente deve
-inviare agli aventi diritto all’indennità secondo l’articolo 31 LEspr77
+inviare agli aventi diritto all’indennità secondo l’articolo 31 LEspr79
 un avviso personale sui diritti da espropriare.
+Art. 62e80
 
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071; FF 1998
-2029).
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-RS 711
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-RS 711
-
-21
-
-721.80
-
-Lavori pubblici
-
-Art. 62e78
 e. Opposizione
 
 1 Chi
 
 ha qualità di parte secondo le prescrizioni della legge del
-20 dicembre 196879 sulla procedura amministrativa o della LEspr80
+20 dicembre 196881 sulla procedura amministrativa o della LEspr82
 può fare opposizione presso l’Ufficio federale durante il termine di
 deposito dei piani. Se non fa opposizione, è escluso dal seguito della
 procedura.
@@ -1540,36 +1546,54 @@ zioni relative al diritto d’espropriazione e vanno presentate tutte le
 domande di indennità o di prestazioni in natura. Successive opposizioni e domande secondo gli articoli 39–41 LEspr devono essere inoltrate all’Ufficio federale.
 3 I Comuni salvaguardano i loro interessi mediante opposizione.
 
-Art. 62f81
+76
+
+77
+78
+
+79
+80
+
+81
+82
+
+22
+
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+RS 711
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+RS 711
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+RS 172.021
+RS 711
+
+721.80
+
+Utilizzazione. LF
+
+Art. 62f83
 f. Eliminazione
 delle divergenze
 nell’Amministrazione federale
 
 La procedura di eliminazione delle divergenze nell’Amministrazione
 federale è disciplinata dall’articolo 62b della legge federale del
-20 marzo 199782 sull’organizzazione del Governo e dell’Amministrazione.
-Art. 62g83
+20 marzo 199784 sull’organizzazione del Governo e dell’Amministrazione.
+Art. 62g85
 
 3. Decisione
 
 Con il rilascio della concessione il Dipartimento decide simultaneamente anche circa le opposizioni relative al diritto di espropriazione.
-Art. 62h84
+Art. 62h86
 
 4. Procedura
 semplificata
-
-78
-
-79
-80
-81
-
-82
-83
-
-84
-
-22
 
 1 La procedura semplificata è applicata a:
 
@@ -1582,29 +1606,9 @@ b.
 
 impianti la cui modifica durante la validità della concessione
 non altera in maniera sostanziale l’aspetto esterno, non lede
-
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-RS 172.021
-RS 711
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-RS 172.010
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-
-721.80
-
-Utilizzazione. LF
-
 interessi degni di protezione di terzi e ha soltanto ripercussioni
 insignificanti sulla pianificazione del territorio e sull’ambiente;
+
 c.
 
 impianti che sono rimossi entro tre anni al più tardi.
@@ -1619,7 +1623,32 @@ Cantoni e Comuni. Impartisce un termine adeguato a tal fine.
 4 Per il rimanente si applicano le disposizioni della procedura ordina-
 
 ria. In caso di dubbio è eseguita la procedura ordinaria.
-Art. 62i85
+
+83
+
+84
+85
+
+86
+
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+RS 172.010
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+
+23
+
+721.80
+
+Lavori pubblici
+
+Art. 62i87
 5. Procedura di
 stima;
 immissione in
@@ -1629,7 +1658,7 @@ anticipata
 1 Dopo la conclusione della procedura di concessione è eseguita, se
 
 necessario, la procedura di stima davanti alla Commissione federale di
-stima (Commissione di stima), secondo le disposizioni della LEspr86.
+stima (Commissione di stima), secondo le disposizioni della LEspr88.
 Vengono discusse soltanto le pretese annunciate.
 2 L’Ufficio
 
@@ -1643,7 +1672,7 @@ sione esecutiva di concessione, autorizzare l’immissione in possesso
 anticipata. Si presume che, senza l’immissione in possesso anticipata,
 l’espropriante subirebbe un significativo pregiudizio. Per il rimanente
 si applica l’articolo 76 LEspr.
-Art. 62k87
+Art. 62k89
 6. Partecipazione 1 Se la costruzione di impianti, in particolare di gallerie e di scavi,
 dei Cantoni
 
@@ -1655,29 +1684,10 @@ interessati designano i siti necessari per la loro eliminazione.
 
 zione passata in giudicato del Cantone interessato, il Dipartimento può
 designare un sito per il deposito temporaneo e stabilire le condizioni e
-85
-
-86
-87
-
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-RS 711
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
-FF 1998 2029).
-
-23
-
-721.80
-
-Lavori pubblici
-
 gli oneri connessi al suo uso. In tal caso si applicano le disposizioni
 procedurali della presente legge. Il Cantone designa entro cinque anni i
 siti per l’eliminazione dei materiali.
-Art. 6388
+Art. 6390
 K. Fine della
 concessione
 I. In seguito a
@@ -1693,6 +1703,30 @@ prima.
 3 Se la concessione e il diritto cantonale in essa riservato non dispon-
 
 gono altrimenti, in caso di riscatto gli impianti di cui all’articolo 67
+
+87
+
+88
+89
+
+90
+
+24
+
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+RS 711
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+FF 1998 2029).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+
+721.80
+
+Utilizzazione. LF
+
 capoverso 1 spettano contro indennità totale all’ente pubblico che ha il
 diritto di disporre delle acque.
 4 L’articolo 67 capoverso 4 è applicabile per analogia.
@@ -1734,21 +1768,9 @@ IV. Conseguenze
 dell’estinzione
 1. In generale
 
-88
-
-24
-
 In quanto la concessione non disponga altrimenti, il concessionario i
 cui impianti cessano di essere utilizzati dopo l’estinzione o la decadenza della concessione, ha l’obbligo di procedere ai lavori di sicurezza che la cessazione dell’esercizio rendesse necessari.
 
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-
-721.80
-
-Utilizzazione. LF
-
-Art. 67
 2. In seguito a
 revisione
 a. Corsi d’acqua
@@ -1756,6 +1778,7 @@ cantonali
 
 1 In caso di riversione degli impianti, e sempreché l’atto di conces-
 
+Art. 67
 sione non disponga altrimenti, la comunità concedente ha il diritto:
 a.
 
@@ -1773,6 +1796,13 @@ produzione e la trasmissione della forza elettrica.
 
 servono alla produzione e al trasporto di forza elettrica, se essa può
 servirsene con vantaggio per l’ulteriore utilizzazione della forza.
+
+25
+
+721.80
+
+Lavori pubblici
+
 3 Il
 
 concessionario ha l’obbligo di mantenere in uno stato idoneo
@@ -1783,13 +1813,12 @@ all’esercizio le opere e istallazioni sottoposte al diritto di riversione.
 mento sono indennizzati al concessionario, se l’ente pubblico avente il
 diritto di riversione li ha approvati prima della loro attuazione. L’indennità corrisponde al massimo al valore residuo dell’investimento,
 tenendo conto dei tassi d’ammortamento usuali nel settore e del valore
-della moneta.89
+della moneta.91
 5 L’ente pubblico avente il diritto di riversione può, con il consenso del
 
 concessionario, conferire il valore del diritto di riversione come quota
 di partecipazione nell’impresa esistente. Può anche utilizzarlo in altro
-modo, nell’interesse pubblico.90
-
+modo, nell’interesse pubblico.92
 Art. 68
 b. Corsi d’acqua
 intercantonali
@@ -1800,25 +1829,7 @@ Cantoni, gli impianti idraulici sottoposti al diritto di riversione diventano co
 comproprietà è calcolata secondo la proporzione in cui esso contribuisce alla produzione della forza idrica.
 2 Se i Cantoni non riescono a mettersi d’accordo sull’utilizzazione
 
-ulteriore e sulla parte che spetta a ciascuno di essi, decide il Dipartimento (art. 6).91
-
-89
-90
-91
-
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-
-25
-
-721.80
-
-Lavori pubblici
-
+ulteriore e sulla parte che spetta a ciascuno di essi, decide il Dipartimento (art. 6).93
 Art. 69
 3. In seguito a
 scadenza del
@@ -1838,7 +1849,25 @@ la comunità concedente deve corrispondere al concessionario un’indennità da 
 
 diritto di acquistare l’impianto idraulico conformemente alle prescrizioni della concessione relative al riscatto o alla riversione, tenendo
 conto dell’esercizio anticipato di questi diritti.
-Art. 69a92
+
+91
+92
+93
+
+26
+
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+
+Utilizzazione. LF
+
+721.80
+
+Art. 69a94
 V. Lavori di
 trasformazione
 prima della
@@ -1872,21 +1901,7 @@ competente e in seconda istanza dal Tribunale federale come Corte di
 diritto pubblico.
 2 Se la concessione è stata accordata da più Cantoni, dal Consiglio
 
-federale o dal Dipartimento, quest’ultimo emana, in caso di controversia, una decisione formale. La decisione del Dipartimento è impugnabile mediante ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale. 93
-
-92
-93
-
-26
-
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Nuovo testo giusta il n. 67 dell’all. alla L del 17 giu. 2006 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-Utilizzazione. LF
-
-721.80
+federale o dal Dipartimento, quest’ultimo emana, in caso di controversia, una decisione formale. La decisione del Dipartimento è impugnabile mediante ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale. 95
 
 Capo IV. Disposizioni esecutive e transitorie
 Art. 72
@@ -1904,9 +1919,26 @@ legge; esso emana tutte le disposizioni esecutive spettanti alla Confederazione.
 designa, mediante ordinanza, le disposizioni della presente
 legge che non sono applicabili a piccoli impianti idraulici.
 
-3 ...94
+3 ...96
 
-Art. 7395
+94
+95
+96
+
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+Nuovo testo giusta il n. 67 dell’all. alla L del 17 giu. 2006 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Abrogato dal n. 67 dell’all. alla L del 17 giu. 2006 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+27
+
+721.80
+
+Lavori pubblici
+
+Art. 7397
 II. Commissione
 dell’economia
 idrica
@@ -1924,7 +1956,7 @@ retroattivo
 
 1 Gli articoli 7a, 8, 9, 12–16 e le disposizioni del capo II sono applica-
 
-bili a tutti i diritti d’acqua già esistenti.96
+bili a tutti i diritti d’acqua già esistenti.98
 2 Del capo III sono applicabili ai diritti d’acqua costituiti prima del
 
 25 ottobre 1908 le sole disposizioni concernenti il perturbamento
@@ -1935,39 +1967,13 @@ posteriormente a questa data, sono state concesse o saranno ancora
 concesse nuove forze d’acqua al possessore di un vecchio impianto, la
 presente legge è applicabile anche per quanto concerne le prestazioni
 periodiche da corrispondere per queste nuove forze.
-3 ...97
+3 ...99
 3bis L’articolo 49 capoverso 1 è applicabile nella misura in cui non leda
-i diritti acquisiti.98
-
-94
-95
-
-96
-97
-98
-
-Abrogato dal n. 67 dell’all. alla L del 17 giu. 2006 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
-di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187; FF 2001 3431).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
-(RU 1997 991; FF 1995 IV 903).
-Abrogato dal n. I della LF del 13 dic. 1996 (RU 1997 991; FF 1995 IV 903).
-Introdotto dal n. I della LF dell’8 ott. 1976 (RU 1977 171; FF 1975 II 2083). Nuovo testo
-giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991; FF 1995
-IV 903).
-
-27
-
-721.80
-
-Lavori pubblici
-
+i diritti acquisiti.100
 4 L’articolo 50 non è applicabile ai diritti d’acqua accordati dal 25 ot-
 
 tobre 1908 al giorno in cui la presente legge entrerà in vigore.
-5 ...99
+5 ...101
 
 Art. 75
 II. Misure
@@ -1983,7 +1989,29 @@ dei diritti d’acqua per il loro territorio.
 
 pubblico bando, al quale può essere. aggiunta la comminatoria che i
 diritti non prodotti cessano o si ritengono inesistenti.
-Art. 75a100
+97
+
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
+FF 2001 3431).
+98
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997
+(RU 1997 991; FF 1995 IV 903).
+99
+Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+100 Introdotto dal n. I della LF dell’8 ott. 1976 (RU 1977 171; FF 1975 II 2083). Nuovo
+testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991;
+FF 1995 IV 903).
+101 Disp. trans. priva d’oggetto.
+
+28
+
+721.80
+
+Utilizzazione. LF
+
+Art. 75a102
 III. Disposizioni
 transitorie
 relative alla
@@ -2012,15 +2040,19 @@ ai ricorsi pendenti.
 Art. 76
 Il Consiglio federale fissa il giorno in cui la presente legge entrerà in
 vigore.
-Data dell’entrata in vigore: 1° gennaio 1918101
+Data dell’entrata in vigore: 1° gennaio 1918103
 
-99
-100
+102
 
-Disp. trans. priva d’oggetto.
-Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
+Introdotto dal n. I 6 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 1999 3071;
 FF 1998 2029).
-101 DCF del 20 apr. 1917.
+103 DCF del 20 apr. 1917
 
-28
+29
+
+721.80
+
+30
+
+Lavori pubblici
