@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-07-13"
-source: "https://www.lexfind.ch/tolv/13589/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/13591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
 
-Verfassung
-
 111.100
 
+Verfassung
+
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 13. Juli 2006)
+Vom 23. März 2005 (Stand 1. Juli 2012)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
 Grenzen menschlicher Macht, gibt sich das Volk des Kantons BaselStadt die folgende Verfassung:
 
@@ -144,9 +144,9 @@ Lohn für gleichwertige Arbeit.
 
 2
 
-Verfassung
-
 111.100
+
+Verfassung
 
 Kanton und Gemeinden fördern die tatsächliche Gleichstellung von
 Frau und Mann in allen Lebensbereichen. Sie wirken darauf hin, dass
@@ -227,15 +227,13 @@ angeboten wird, die den Bedürfnissen der Kinder entspricht,
 3
 
 111.100
-
-Kantonsverfassung
-
 b)
-
-das Petitionsrecht unter Einschluss eines Anspruchs auf Beantwortung innerhalb einer angemessenen Frist.
 
 § 12.
 
+Kantonsverfassung
+
+das Petitionsrecht unter Einschluss eines Anspruchs auf Beantwortung innerhalb einer angemessenen Frist.
 Verfahrensgarantien
 
 Die allgemeinen und gerichtlichen Verfahrensgarantien sowie die
@@ -292,9 +290,9 @@ alle ihren Unterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können
 
 4
 
-Verfassung
-
 111.100
+
+Verfassung
 
 III. Staatsziele und Staatsaufgaben
 § 15.
@@ -337,8 +335,8 @@ und zu begleiten.
 
 § 18.
 
-Schulen, Kindergärten, Tagesbetreuungseinrichtungen und
-Heime
+Schulen, Kindergärten, Tagesbetreuungseinrichtungen
+und Heime
 
 Der Staat führt Kindergärten und Schulen. Er führt oder unterstützt
 Tagesbetreuungseinrichtungen, Sonderschulen und Heime.
@@ -436,11 +434,11 @@ Er achtet auf die Wahrung der Patientenrechte.
 
 6
 
+111.100
+
 Verfassung
 
 § 27.
-
-111.100
 
 Spitäler
 
@@ -584,9 +582,9 @@ Privatrechte bleiben vorbehalten.
 
 8
 
-Verfassung
-
 111.100
+
+Verfassung
 
 Der Kanton kann durch Gesetz im Rahmen der Wirtschaftsfreiheit
 weitere Monopole errichten.
@@ -720,9 +718,9 @@ Majorzwahlverfahren.
 
 10
 
-Verfassung
-
 111.100
+
+Verfassung
 
 IV.4. Volksinitiative
 § 47.
@@ -864,9 +862,9 @@ Resolutionen.
 
 12
 
-Verfassung
-
 111.100
+
+Verfassung
 
 IV.6. Mitwirkung
 § 53.
@@ -1001,11 +999,11 @@ Er gilt den Gemeinden die Erfüllung übertragener Aufgaben angemessen ab.
 
 14
 
+111.100
+
 Verfassung
 
 § 63.
-
-111.100
 
 Finanzausgleich
 
@@ -1131,11 +1129,11 @@ Das Gesetz regelt den Ausschluss von Verwandten und Angehörigen für die Zugeh�
 
 16
 
+111.100
+
 Verfassung
 
 § 73.
-
-111.100
 
 Amtsperiode
 
@@ -1275,9 +1273,9 @@ mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder beschliesst.
 
 18
 
-Verfassung
-
 111.100
+
+Verfassung
 
 Auch gegen dringliche Gesetze und Beschlüsse kann das Referendum ergriffen werden. Geschieht dies, so werden sie mit Wirkung für
 die Zukunft hinfällig, wenn
@@ -1379,9 +1377,7 @@ beschliesst über Amnestie und Begnadigungen,
 e)
 entscheidet über Grenzbereinigungen des Kantons- und
 Stadtgebietes,
-f)
-erteilt unter Vorbehalt der Kompetenz des Regierungsrates
-das Kantonsbürgerrecht,
+f) 3) …
 g)
 entscheidet über die Zulässigkeit von Volksinitiativen oder
 legt diese Frage direkt dem Appellationsgericht zum Entscheid vor,
@@ -1418,13 +1414,19 @@ Regierungsrates fällt, hat dieser den Auftrag zu prüfen und dazu dem
 Grossen Rat zu berichten.
 1
 
+3)
+
+§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in
+der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
 20
+
+111.100
 
 Verfassung
 
 § 94.
-
-111.100
 
 Präsidium
 
@@ -1570,9 +1572,9 @@ zu beschränken und ihren Rahmen festzulegen.
 
 22
 
-Verfassung
-
 111.100
+
+Verfassung
 
 Zur Einführung übergeordneten Rechts kann der Regierungsrat in
 Fällen zeitlicher Dringlichkeit und sofern der Grosse Rat nicht selbst
@@ -1654,8 +1656,7 @@ c)
 
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d)
-die Verleihung des Kantonsbürgerrechts an Personen mit Anspruch auf Einbürgerung,
+d) 4) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
@@ -1712,13 +1713,19 @@ werden, wie namentlich für die Jugendstrafgerichtsbarkeit.
 Durch Gesetz können Verwaltungsstrafbefugnisse auch auf die Verwaltungsbehörden des Kantons und der Gemeinden übertragen werden. Die richterliche Überprüfung bleibt vorbehalten.
 1
 
+4)
+
+§ 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
+der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
 24
+
+111.100
 
 Verfassung
 
 § 115.
-
-111.100
 
 Verwaltungsgerichtsbarkeit
 
@@ -1765,7 +1772,8 @@ Das Appellationsgericht wirkt als oberste kantonale Instanz in zivilrechtlichen,
 2
 Das Gesetz regelt Organisation, Zuständigkeiten und Verfahren der
 Gerichte. Die zuverlässige und speditive Abwicklung der Verfahren
-und die organisatorische Selbstständigkeit der Gerichte müssen gewährleistet sein.
+und die organisatorische Selbstständigkeit der Gerichte müssen
+gewährleistet sein.
 3
 Das Gesetz kann im Rahmen regionaler Vereinbarungen bestimmte
 Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
@@ -1847,11 +1855,11 @@ Abgaben, die Kanton, staatliche Körperschaften oder Anstalten des
 
 26
 
+111.100
+
 Verfassung
 
 § 123.
-
-111.100
 
 Grundsätze der Besteuerung
 
@@ -1970,9 +1978,9 @@ Mitglieder und ihre eigenen Körperschaften und Anstalten beim Appellationsgeric
 
 28
 
-Verfassung
-
 111.100
+
+Verfassung
 
 Das Gericht überprüft die Übereinstimmung des angefochtenen
 Akts mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner
@@ -2100,11 +2108,11 @@ kantonalen Rechts, die sich mit unmittelbar anwendbarem Recht dieser Verfassung 
 
 30
 
+111.100
+
 Verfassung
 
 § 142.
-
-111.100
 
 Erlass neuen Rechts
 
@@ -2158,7 +2166,8 @@ Recht abzulösen.
 
 § 147.
 
-Einzelrichter und Einzelrichterinnen in Bettingen und Riehen
+Einzelrichter und Einzelrichterinnen in Bettingen und
+Riehen
 
 Das Amt der Einzelrichter und Einzelrichterinnen in den Gemeinden Bettingen und Riehen endet mit dem Inkrafttreten dieser Verfassung. Zu diesem Zeitpunkt unerledigte Verfahren sind dem Zivilgericht zu übergeben.
 1
