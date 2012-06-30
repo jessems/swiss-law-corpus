@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e85493f7-31fe-4420-879a-3233786e4271/html"
+version: "2012-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/70021632-1530-46a2-847f-8122e14c9276/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
 format: "portal-html"
 ---
@@ -121,15 +121,15 @@ décrète
 
 ###### Art. 8 …[^15]
 
-###### Art. 9 Comité des visiteurs[^16]
+###### Art. 9 Commission des visiteurs[^16]
 
-<sup>1</sup> Le Comité des visiteurs, composé de députés nommés par le Grand Conseil et d'experts désignés par le Conseil d'Etat, inspecte tous les établissements dans lesquels sont placés les détenus dépendant des autorités vaudoises.
+<sup>1</sup> ...
 
-<sup>1bis</sup> Le Comité des visiteurs a accès au dossier personnel des personnes détenues qui font appel à ses services. La personne détenue en est informée au préalable et peut s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des données personnelles du 21 novembre 2008 est applicable.
+<sup>1bis</sup> La Commission des visiteurs a accès au dossier personnel des personnes détenues qui font appel à ses services. La personne détenue en est informée au préalable et peut s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des données personnelles du 21 novembre 2008 est applicable.
 
-<sup>2</sup> Il présente au Grand Conseil, une fois par année, un rapport qui est transmis au Conseil d'Etat.
+<sup>2</sup> ...
 
-<sup>3</sup> Un règlement[^14] précise son organisation et son fonctionnement.
+<sup>3</sup> ...
 
 ## Chapitre II Des conditions de détention
 
