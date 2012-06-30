@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département de l'économie publique"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/54812/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/54813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Département de l'économie
 
 Etat au
 er
-1 janvier 2012
+1 juillet 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -432,6 +432,10 @@ dans le canton.
 
 Il est l'organe cantonal de coordination des inspections dans les exploitations
 agricoles.
+3
+
+Il est l'autorité d'application du concordat latin sur la culture et le commerce du
+chanvre.
 
 CHAPITRE VI
 Secteur migrations
@@ -457,6 +461,17 @@ des législations fédérale et cantonale concernant l'intégration des étrange
 de la lutte contre le racisme, la xénophobie et les discriminations ainsi que de
 toute action favorisant la cohésion multiculturelle.
 
+17)
+
+Teneur selon A du 28 mars 2011 (FO 2011 N° 13) et A du 4 juillet 2012 (FO 2012 N° 27)
+er
+avec effet rétroactif au 1 juillet 2012
+18)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+
+6
+
+152.100.04
 CHAPITRE VII
 Dispositions finales
 Abrogation
@@ -464,17 +479,6 @@ Abrogation
 Art. 22 Le règlement d'organisation du Département de l'économie publique,
 du 13 février 200219), est abrogé.
 
-17)
-
-Teneur selon A du 28 mars 2011 (FO 2011 N° 13)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-19)
-FO 2002 N° 14
-18)
-
-6
-
-152.100.04
 Entrée en vigueur
 et publication
 
@@ -488,5 +492,9 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+19)
+
+FO 2002 N° 14
 
 7
