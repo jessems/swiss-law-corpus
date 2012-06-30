@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordinanza del DATEC dell' 11 giugno 2010 sulla messa in vigore del regolamento concernente il personale di navigazione sul Reno"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20111001-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulla messa in vigore del regolamento
 concernente il personale di navigazione sul Reno
-dell’11 giugno 2010 (Stato 1° ottobre 2011)
+dell’11 giugno 2010 (Stato 1° luglio 2012)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -46,7 +46,7 @@ RS 747.201
 2
 RS 747.224.121. Questo testo non è pubblicato né nella RU né nella RS. Ne possono
 essere richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna
-(RU 2011 3653 3655).
+(RU 2011 3653 3655, 2012 703).
 3
 [RU 2007 5045, 2008 4083, 2009 3561, 2010 589]
 4
