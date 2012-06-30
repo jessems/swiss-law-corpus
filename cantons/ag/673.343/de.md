@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.343"
 title: "Tarif für die Gebäudewasserversicherung der Aargauischen Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.343/versions/1241/show_as_json"
+version: "2012-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.343/versions/1443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1554"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Tarif für die Gebäudewasserversicherung der Aargauischen Gebäudeversicherung
 
 (Tarif Gebäudewasser)
 
-Vom 11.08.2011 (Stand 01.01.2012)
+Vom 11.08.2011 (Stand 01.07.2012)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 
-gestützt auf § 11 Abs. 2 der Verordnung für die Gebäudewasserversicherung (GebWVV) vom 13. November 1996[^1],
+gestützt auf § 15 Abs. 2 der Allgemeinen Versicherungsbedingungen für die Gebäudewasserversicherung (AVB Gebäudewasser) vom 27. April 2012[^1], \*
 
 beschliesst:
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>2</sup> Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für Gastwirtschaftsbetriebe, Hotels, Motels, Gasthäuser, Restaurants:
 
-| Versicherungswert in Fr. | Prämiensatz in o/oo | Minimalprämie Fr. |
+| Versicherungswert in Fr. | Prämiensatz in o/oo | Minimalprämie in Fr. |
 |---|---|---|
 | bis und mit 0.5 Mio. | 0.57 | 57.– |
 | über 0.5 Mio. | 0.52 | 285.– |
@@ -146,11 +146,13 @@ Troglia
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.08.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-12 |
+| 27.04.2012 | 01.07.2012 | Ingress | geändert | 2012/3-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.08.2011 | 01.01.2012 | Erstfassung | 2011/6-12 |
+| Ingress | 27.04.2012 | 01.07.2012 | geändert | 2012/3-12 |
 
-[^1]: SAR 673.151
+[^1]: SAR 673.325
