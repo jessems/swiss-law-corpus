@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.200"
 title: "Verordnung über die vom Staat delegierten Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99245/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/99247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19418"
 format: "pdf"
 ---
@@ -43,9 +43,9 @@ santé publique, par exemple en matière de qualité des soins et de sécurité 
 patients, que le Conseil d'Etat est amené à déléguer à des établissements et
 institutions publics ou privés.
 2
-Elle règle directement les activités de santé publique déjà déléguées par l'Etat
-à l'Unité cantonale des maladies infectieuses d'une part et à l'Observatoire
-Valaisan de la Santé d'autre part.
+Elle règle directement les activités de santé publique déjà déléguées par l’Etat
+à l’Unité cantonale des maladies transmissibles d’une part et à l’Observatoire
+Valaisan de la Santé d’autre part. 1
 Art. 3
 Principe
 Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut déléguer, de
@@ -89,41 +89,43 @@ prises en charge par le canton.
 3
 Le Département fixe le montant de la prise en charge par le canton sur la
 base du budget, des comptes et du rapport annuel d'activités.
-Art. 6
-Délégation à l'Unité cantonale des maladies infectieuses
+Art. 6 1
 1
-Les missions déléguées par l'Etat à l'Unité cantonale des maladies
-infectieuses sont dictées par la mise en oeuvre, au niveau du canton, de la
+
+Délégation à l’Unité cantonale des maladies transmissibles
+
+Les missions déléguées par l’Etat à l’Unité cantonale des maladies
+transmissibles sont dictées par la mise en oeuvre, au niveau du canton, de la
 législation fédérale sur la lutte contre les maladies transmissibles.
 2
-Le Département délègue, par voie de convention selon l'article 4, à l'Unité
-cantonale des maladies infectieuses les tâches opérationnelles spécifiques
+Le Département délègue, par voie de convention selon l’article 4, à l’Unité
+cantonale des maladies transmissibles les tâches opérationnelles spécifiques
 incombant aux autorités sanitaires cantonales, notamment au médecin
 cantonal, telles que définies dans les dispositions légales précitées, en
-particulier à l'article 125 LS.
+particulier à l’article 125 LS.
 3
-Le Département peut confier d'autres tâches à l'Unité cantonale des maladies
-infectieuses concernant, par exemple, des études épidémiologiques et des
+Le Département peut confier d’autres tâches à l’Unité cantonale des maladies
+transmissibles concernant, par exemple, des études épidémiologiques et des
 mesures préventives en matière de maladies transmissibles telles que le
-dépistage anonyme de l'infection VIH et la vaccination de certains groupes
-exposés. Par ailleurs, l'Unité cantonale des maladies infectieuses peut
-effectuer, avec l'accord du Département, d'autres tâches pour le Réseau Santé
-Valais (RSV) ainsi que pour d'autres partenaires.
+dépistage anonyme de l’infection VIH et la vaccination de certains groupes
+exposés. Par ailleurs, l’Unité cantonale des maladies transmissibles peut
+effectuer, avec l’accord du Département, d’autres tâches pour le Réseau Santé
+Valais (RSV) ainsi que pour d’autres partenaires.
 4
-L'Unité cantonale des maladies infectieuses est une unité de gestion
-autonome créée au sein de la fondation de l'Institut Central des Hôpitaux
-Valaisans (ICHV) afin de bénéficier de l'environnement médical et
-scientifique de cet institut.
+L’Unité cantonale des maladies transmissibles est une unité de gestion
+autonome intégrée au sein du service des maladies infectieuses de l’Institut
+Central des Hôpitaux Valaisans (ICHV) afin de bénéficier de l’environnement
+médical et scientifique de cet institut.
 5
-Le médecin-chef de l'Unité cantonale des maladies infectieuses est le
-médecin cantonal nommé par le Conseil d'Etat. L'exécution des tâches
+Le médecin responsable de l’Unité cantonale des maladies transmissibles est
+le médecin cantonal nommé par le Conseil d’Etat. L’exécution des tâches
 déléguées à cette unité est placée sous son autorité et sous sa responsabilité.
 
 811.200
--3Le Conseil d'Etat désigne en outre, parmi les médecins engagés par l'ICHV
+-3Le Conseil d’Etat désigne en outre, parmi les médecins engagés par l’ICHV
 qui remplissent les exigences de formation requises, un ou plusieurs
-médecins-cadres de l'Unité cantonale des maladies infectieuses comme
-médecins-chefs suppléants du médecin cantonal.
+médecins-cadres de l’Unité cantonale des maladies transmissibles comme
+médecins responsables suppléants du médecin cantonal.
 6
 
 Art. 7
@@ -153,8 +155,8 @@ L'OVS est une unité de gestion autonome créée au sein de la fondation de
 l'Institut Central des Hôpitaux Valaisans (ICHV) afin de bénéficier de
 l'environnement médical et scientifique de cet institut.
 5
-L'OVS est placé sous l'autorité et la responsabilité du chef du service de la
-santé publique.
+L’OVS est placé sous l’autorité et la responsabilité du département en charge
+de la santé. 1
 6
 L'OVS édicte un règlement interne, soumis à l'approbation du Département,
 précisant notamment les modalités de fonctionnement, d'utilisation et de
@@ -181,15 +183,24 @@ Le Département est chargé de l'application de la présente ordonnance.
 
 811.200
 -4Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même
-temps que la loi sur la santé du 14 février 2008.1
+temps que la loi sur la santé du 14 février 2008.
 2
 
 Ainsi adopté en Conseil d'Etat, à Sion, le 4 mars 2009.
 Le président du Conseil d'Etat: Jean-Michel Cina
 Le chancelier d'Etat: Henri v. Roten
-
+Intitulé et modifications
 1
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er juillet 2009
+Modification du 30.05.2012
+
+Publication
+RO 2009, 197
+BO No 24/2012
+
+Entrée en
+vigueur
+1.07.2009
+1.07.2012
