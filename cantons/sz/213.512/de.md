@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.512"
 title: "Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81648/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/81649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16564"
 format: "pdf"
 ---
@@ -20,9 +20,8 @@ beschliesst:
 
 I. Allgemeine Bestimmungen
 §14
-1
 Dieser Tarif regelt die Gebühren für alle Amtshandlungen, die von den Notariaten und Grundbuchverwaltern sowie den freiberuflichen Urkundspersonen vorgenommen werden. Es dürfen nur die in der Gebührenordnung für die Verwaltung
-und die Rechtspflege im Kanton Schwyz vom 20. Januar 19755 und die in
+und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975 5 und die in
 diesem Tarif vorgeschriebenen Gebühren bezogen werden.
 2
 Unter die gebührenpflichtigen Amtshandlungen fallen auch Nebenleistungen
@@ -32,6 +31,7 @@ Berufserfahrung erfolgen.
 3
 Für das Verhältnis zwischen freiberuflichen Urkundspersonen und ihrer Klientschaft sind Vereinbarungen über die Entschädigung für den Aufwand, der den
 Rahmen der Amtshandlungen überschreitet, vorbehalten.
+1
 
 §26
 Die Bezirke legen fest, ob die Gebühren den Notaren und Grundbuchverwaltern
@@ -45,12 +45,13 @@ diese zusätzlich in Rechnung gestellt.
 1
 
 §37
-1
 In Verfahren, die besonders viel Zeit und Arbeit in Anspruch nehmen, namentlich bei umfangreichem Aktenmaterial oder bei besonders verwickelten tatsächlichen und rechtlichen Verhältnissen, können die Gebühren dieses Tarifs bis
 höchstens auf das Doppelte des höchsten Ansatzes festgesetzt werden, ebenso,
 wenn eine Amtshandlung ausserhalb der üblichen Arbeitszeit vorzunehmen ist.
 
-SRSZ 1.2.2012
+1
+
+SRSZ 1.2.2013
 
 1
 
@@ -58,6 +59,7 @@ SRSZ 1.2.2012
 Kann neben der Gebühr auch der Zeitaufwand in Rechnung gestellt werden, so
 dürfen die Gebühren dieses Tarifs nur erhöht werden, wenn die Amtshandlung
 ausserhalb der üblichen Arbeitszeit vorzunehmen ist.
+
 2
 
 §4
@@ -243,7 +245,7 @@ gemäss Art. 11 ff. der Grundbuchverordnung
 
 7.-
 
-SRSZ 1.2.2012
+SRSZ 1.2.2013
 
 3
 
@@ -284,18 +286,19 @@ ohne Beglaubigung pro Grundstück
 
 50.30.-
 
-Zugriffe elektronisch über einen InternetgeoDatenserver (mit Passwort)
+Pauschale für Gebäude- und Kulturgrenzmutationen pro Grundstück
 Dauerbezug elektronischer Grundbuchauszüge pro Jahr und Grundbuchamt
 
 200.-
 
-5.500.- bis
+60.500.- bis
 
 10000.-
 
-2
 Auf jede Wertpauschale nach Nr. 1 und 2 sowie auf jede Amtshandlung nach
 Nr. 4 - 6 und 12 wird zusätzlich eine Grundbuchpauschale von Fr. 10.50 erhoben. Die Summe der Grundbuchpauschalen ist auf der Rechnung separat auszuweisen und beträgt pro Gebührenposition höchstens Fr. 3150.--. Die Grundbuchpauschalen stehen dem Träger der Kosten des Informatikgrundbuchs zu.
+
+2
 
 III. Schlussbestimmung
 §69
@@ -305,10 +308,10 @@ Grundstücken 10 wird wie folgt geändert:
 §4
 Wird aufgehoben.
 § 7 11
-1
 Dieser Tarif wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
 Er tritt mit der Veröffentlichung in Kraft. 12
+1
 
 4
 
@@ -317,7 +320,8 @@ Er tritt mit der Veröffentlichung in Kraft. 12
 GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66),
 vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember
 2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68), vom 7. Dezember 2010 (Umsetzung JV, GS
-22-129d) und vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23d).
+22-129d), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23d) und vom 19. Juni
+2012 (KVAV, GS 23-38c).
 2
 Titel in der Fassung vom 1. Juni 1999.
 3
@@ -331,9 +335,9 @@ Abs. 1 in der Fassung vom 1. Juni 1999. Abs. 2 neu eingefügt am 20. Dezember 20
 7
 Abs. 2 neu eingefügt am 7. August 1990.
 8
-Abs. 1 Nrn. 1, 2 und 13 und Abs. 2 in der Fassung vom 23. Juni 2009. Abs. 1 Nrn. 16 - 18 in
-der Fassung vom 20. Dezember 2005. Abs. 1 Nrn. 4 und 12 in der Fassung vom und Nrn. 4a
-und 4b neu eingefügt am 13. Dezember 2011.
+Abs. 1 Nrn. 1, 2 und 13 und Abs. 2 in der Fassung vom 23. Juni 2009. Abs. 1 Nrn. 16 und 18
+in der Fassung vom 20. Dezember 2005. Abs. 1 Nrn. 4 und 12 in der Fassung vom und Nrn. 4a
+und 4b neu eingefügt am 13. Dezember 2011, Abs. 1 Nr. 17 in der Fassung vom 19. Juni 2012.
 9
 Neu eingefügt am 1. Juni 1999.
 10
@@ -341,10 +345,11 @@ SRSZ 213.211.
 11
 In der Fassung vom 1. Juni 1999 wird der bisherige § 6 zu § 7.
 12
-31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20.
-Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009 (Abl
-2009 1466), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) und vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft gesetzt.
+31. Januar 1975; Änderungen vom 1. Juni 1999 sind am 1. Juli 1999 (Abl 1999 855), vom
+20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009
+(Abl 2009 1466), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719),vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) und vom 19. Juni 2012 am 1. Juli 2012
+(Abl 2012 1549) in Kraft getreten.
 
-SRSZ 1.2.2012
+SRSZ 1.2.2013
 
 5
