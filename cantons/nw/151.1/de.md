@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/68131/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/68133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "pdf"
 ---
@@ -162,7 +162,7 @@ Art. 14
 
 Aufgaben und Befugnisse
 
-1 Aufgaben und Befugnisse des Landrates richten sich nach der Kan-tonsverfassung 2 , der Spezialgesetzgebung
+1 Aufgaben und Befugnisse des Landrates richten sich nach der Kantonsverfassung 2 , der Spezialgesetzgebung
 
 sowie nach den folgenden Vorschriften.
 2 Dem Landrat obliegen insbesondere:
@@ -232,11 +232,11 @@ Landratsbüro und Landratspräsidium
 
 Art. 15
 
-Landratsbüro
+Landratsbüro 23
 1. Zusammensetzung
 
-Das Landratsbüro besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und
-drei weiteren Mitgliedern.
+Das Landratsbüro besteht aus dem Präsidium, einem ersten und zweiten Vizepräsidium sowie je einem Mitglied der im
+Landrat vertretenen Fraktionen.
 Art. 16
 
 2. Aufgaben und Befugnisse
@@ -380,7 +380,7 @@ die Redaktionskommission mit 5 Mitgliedern;
 die weiteren ständigen Kommissionen und Verwaltungsbehörden, deren Wahl durch die Gesetzgebung dem
 Landrat übertragen wird.
 
-2 Jedes Mitglied des Landrates ist in eine der Kommissionen gemäss Abs. 1 Ziff. 1-7 zu wählen, höchstens aber in
+2 Jedes Mitglied des Landrates ist in eine der Kommissionen gemäss Abs. 1 Ziff. 1–7 zu wählen, höchstens aber in
 zwei dieser Kommissionen.
 3 Der Landrat kann für bestimmte Aufgabenbereiche weitere ständige Kommissionen wählen.
 
@@ -689,7 +689,7 @@ angenommen.
 
 Art. 36
 
-Mitwirkung des Regierungsrates, übriger Verwaltungs-behörden und der Gerichte
+Mitwirkung des Regierungsrates, übriger Verwaltungsbehörden und der Gerichte
 
 1 Die Mitglieder des Regierungsrates nehmen an den Landratssitzungen teil.
 2 Die Präsidien von Verwaltungsbehörden nehmen an den Landratssitzungen teil, sofern von ihnen ausgehende
@@ -764,7 +764,7 @@ Besichtigungen durchführen;
 
 5.
 
-Gutachten bis zu einem Betrag von Fr. 10'000.- einholen;
+Gutachten bis zu einem Betrag von Fr. 10'000.– einholen;
 
 6.
 
@@ -820,7 +820,7 @@ Auskunftspflicht
 Untersuchungsgegenstandes, die sie in Ausübung ihres Dienstes gemacht haben und die ihre dienstlichen
 Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu erteilen sowie allfällige Akten zu nennen, die den Gegenstand
 der Untersuchung betreffen.
-2 Das Recht zur Zeugnisverweigerung richtet sich nach der Verwal-tungsrechtspflegeverordnung 8 .
+2 Das Recht zur Zeugnisverweigerung richtet sich nach der Verwaltungsrechtspflegeverordnung 8 .
 
 Art. 44
 
@@ -987,6 +987,12 @@ weitere Befugnisse und Aufgaben der ständigen Kommissionen;
 
 die ausnahmsweise Einsichtnahme in Kommissionsprotokolle durch Dritte.
 
+Art. 60a
+
+Übergangsbestimmungen zur Änderung vom 28. März 2012 23
+
+Die Konstituierung des Landrates gestützt auf die neue Organisation des Landratsbüros gemäss der Änderung des
+Landratsgesetzes vom 28. März 2012 erfolgt erstmals für das Amtsjahr 2012–2013.
 Art. 61
 
 Referendum und Inkrafttreten
@@ -994,8 +1000,8 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
 2 Es tritt auf den 1. Juli 1998 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 24. Juni
-1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung) 12 .
 
+1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung) 12 .
 Endnoten
 1
 
@@ -1071,7 +1077,7 @@ Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 982, 1311; in Kraft
 
 19
 
-Fassung gemäss Landratbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56; in Kraft seit 1. Juli 2004
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56; in Kraft seit 1. Juli 2004
 
 20
 
@@ -1084,3 +1090,7 @@ Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kra
 22
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+23
+
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 525, 996; in Kraft seit 1. Juli 2012
