@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.11"
 title: "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124082/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/124086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22302"
 format: "pdf"
 ---
@@ -45,10 +45,11 @@ Juges spécialisés dans les différents domaines
 1 Le Tribunal de commerce dispose au plus de 50 juges spécialisés commerciaux de langue allemande et
 
 de 20 juges spécialisés commerciaux de langue française.
-2 La Commission de recours en matière de privation de liberté à des fins d'assistance dispose au plus de
+2 Le Tribunal de la protection de l'enfant et de l'adulte dispose au plus de 25 juges spécialisés. L'élection
 
-15 juges spécialisés. En règle générale, ces juges spécialisés doivent être experts ou expertes des
-domaines médical ou social.
+de ces juges doit garantir une représentation appropriée des deux langues officielles. Les juges
+spécialisés doivent être experts ou expertes des domaines du travail social, de la pédagogie, de la
+psychologie ou de la médecine. [Teneur du 1. 12. 2011]
 2.2 Tribunal administratif
 Art. 4
 Juges du Tribunal administratif
@@ -59,8 +60,8 @@ manière appropriée.
 Art. 5
 Membres suppléants
 Le Tribunal administratif dispose au plus de trois membres suppléants de langue française.
-3. Autorités judiciaires compétentes au niveau cantonal
 
+3. Autorités judiciaires compétentes au niveau cantonal
 Art. 6
 Tribunal cantonal des mesures de contrainte
 Le Tribunal cantonal des mesures de contrainte dispose au plus de cinq postes de juges à temps complet.
@@ -118,10 +119,10 @@ Commission des améliorations foncières
 1 La Commission des améliorations foncières dispose d'un poste de président ou présidente et d'un poste
 
 de vice-président ou vice-présidente exerçant leur fonction à titre accessoire.
+
 2 Elle dispose de 17 juges spécialisés au plus, dont l'élection doit garantir une représentation appropriée
 
 de la langue française.
-
 3 Les juges spécialisés doivent être experts ou expertes des domaines de la sylviculture, de l'agriculture
 
 ou du génie rural.
@@ -131,10 +132,10 @@ Art. 13
 1 Les tribunaux régionaux disposent au plus et en tout de 70 postes de juges à titre principal à temps
 
 complet dont six au moins doivent être attribués à des personnes de langue française.
-2 Ils disposent en outre, au plus et en tout, de 120 juges non professionnels et de 34 juges spécialisés
+2 Ils disposent en outre, au plus et en tout, de 120 juges non professionnels et de 80 juges spécialisés
 
-dans les litiges relevant du droit du travail, dont l'élection doit garantir une représentation appropriée de la
-langue française.
+dans les litiges relevant du droit du travail [Teneur du 1. 12. 2011] , dont l'élection doit garantir une
+représentation appropriée de la langue française.
 3 La Cour suprême répartit les postes entre les tribunaux régionaux par voie de règlement.
 
 4.2 Autorités régionales de conciliation
@@ -142,7 +143,7 @@ Art. 14
 1 Les autorités régionales de conciliation disposent au plus de 14,5 postes de présidents et présidentes à
 
 temps complet; les titulaires doivent attester des compétences nécessaires en matière de conciliation.
-2 Elles disposent au plus et en tout de 80 juges spécialisés.
+2 Elles disposent au plus et en tout de 150 juges spécialisés [Teneur du 1. 12. 2011] .
 3 L'élection des juges spécialisés doit garantir une représentation appropriée de la langue française. Les
 
 autres conditions d'éligibilité des juges spécialisés sont régies par le code de procédure civile du 19
@@ -175,9 +176,9 @@ Le décret du 5 mai 1980 sur les droits politiques (DDP) [RSB 141.11] est modifi
 Art. 18
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
+
 1. décret du 16 mars 1995 sur l'organisation des autorités judiciaires et du Ministère public (RSB
 161.11),
-
 2. décret du 9 novembre 1992 sur le nombre des greffiers et greffières de chambre à la Cour
 suprême (RSB 162.21),
 3. décret du 20 novembre 2002 sur le nombre des postes de greffiers et de greffières de chambre
@@ -194,3 +195,7 @@ entrée en vigueur le 1er janvier 2011
 Appendice
 8.9.2009 D
 ROB 10–54; en vigueur dès le 1. 1. 2011
+Modification
+1.12.2011 D
+ROB 12–46; D sur l'adaptation de décrets à la loi sur la protection de l'enfant et de l'adulte; en vigueur dès
+le 1. 7. 2012
