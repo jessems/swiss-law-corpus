@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/680"
 title: "Ordonnance du 19 novembre 2003 concernant les obligations militaires (OOMi)"
 short: "OOMi"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20120101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les obligations militaires
 512.21
 
 (OOMi)
-du 19 novembre 2003 (Etat le 1er janvier 2012)
+du 19 novembre 2003 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire1
@@ -80,9 +80,11 @@ RS 513.1
 Nouvelle teneur du par. selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5971).
 4
-Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
+Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
 5
-Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
+Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
 
 1
 
@@ -96,7 +98,7 @@ les membres du service de la Croix-Rouge;
 
 f.
 
-les membres des états-majors du Conseil fédéral;
+les membres des Etats-majors du Conseil fédéral;
 
 g.
 
@@ -114,15 +116,14 @@ Termes et abréviations
 1 Les termes et les abréviations utilisés dans la présente ordonnance sont définis aux
 
 appendices 1 et 3.
-1bis L’état-major de conduite de l’armée nomme les services d’instruction.6
+1bis L’Etat-major de conduite de l’armée nomme les services d’instruction.6
 2 Lorsque, dans la présente ordonnance, des formulations telles que «le militaire»,
 
 «le candidat», «le commandant», «le supérieur», etc. sont utilisées, elles s’appliquent tant aux militaires masculins que féminins.
 
 Titre 2
-
-Durée de l’obligation d’accomplir du service militaire
-
+Durée des obligations militaires pour les spécialistes, le
+personnel militaire ainsi que les personnes attribuées et affectées7
 Art. 4
 
 Spécialistes
@@ -145,40 +146,7 @@ b.
 si le besoin ou l’aptitude pour l’incorporation en qualité de spécialiste
 n’existe plus.
 
-Art. 5
-
-Prolongation volontaire du service militaire
-
-1 En cas de besoin et d’un commun accord avec les personnes concernées, l’état-
-
-major de conduite de l’armée décide si la limite d’âge des spécialistes, des officiers
-et sous-officiers supérieurs peut être rehaussée.
-2 Les services responsables sollicitent par écrit l’accord des militaires dont le service
-
-doit être prolongé pendant le premier trimestre de l’année de leur libération ordinaire.
-3 Les militaires font part de leur décision par écrit.
-6
-
-2
-
-Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
-
-Obligations militaires
-
-512.21
-
-4 Ils sont libérés:
-
-a.
-
-lorsqu’ils demandent par écrit leur libération auprès du service responsable,
-ou
-
-b.
-
-lorsque leur maintien dans leur fonction ne correspond plus à un besoin militaire.
-
+Art. 5…8
 Art. 6
 
 Personnel militaire
@@ -186,6 +154,22 @@ Personnel militaire
 1 Le personnel militaire est soumis à la législation concernant les obligations militai-
 
 res pendant toute la durée du contrat de travail.
+6
+7
+8
+
+2
+
+Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5099).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Abrogé par le ch. I de l’O du 1er juin 2012, avec effet au 1er juillet 2012 (RO 2012 3415).
+
+Obligations militaires
+
+512.21
+
 2 A condition qu’ils aient accompli la durée ordinaire du service militaire, les mem-
 
 bres du personnel militaire sont libérés des obligations militaires lorsqu’ils cessent
@@ -205,12 +189,89 @@ b.
 
 lorsque leur maintien n’a plus lieu d’être.
 
-Art. 8
+Art. 89
+
+Montant de la libération
+
+1 Les libérations mentionnées dans ce titre ainsi qu’à l’art. 8c s’effectuent à la fin de
+
+l’année au cours de laquelle l’événement déterminant survient.
+2 Une fois l’événement déterminant survenu, les militaires ne peuvent plus être
+
+convoqués; la convocation au rapport annuel de la Grande Unité fait exception.
+3 L’Etat-major de conduite de l’armée veille à l’exécution. Il contrôle au moins tous
+
+les cinq ans que le besoin visé à l’art. 4, al. 3, let. b, à l’art. 7, let. b, ou à l’art. 8b,
+al. 2, let. a, existe encore.
+
+Titre 2a10
+
+Prolongation des obligations militaires
+
+Art. 8a
+
+Condition et durée
+
+1 Les obligations militaires des spécialistes visés à l’appendice 2, des sous-officiers
+
+et des officiers peuvent être prolongées avec leur accord et s’ils disposent des aptitudes appropriées, dans la mesure où la fonction pour laquelle ils sont prévus ne peut
+pas être assumée par d’autres militaires.
+2 La prolongation des obligations militaires dure au plus jusqu’à la fin de l’année au
+
+cours de laquelle le militaire concerné atteint l’âge de 65 ans; cette règle ne
+s’applique pas aux commissaires du tir hors du service.
+3 Les militaires ne peuvent pas être convoqués pour accomplir du service à partir de
+
+l’âge de 65 ans; la convocation au rapport annuel de la Grande Unité fait exception.
+
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012 (RO
+2012 3415).
+
+3
+
+512.21
+
+Instruction
+
+Art. 8b
+
+Demande
+
+1 La Grande Unité ou l’unité administrative auprès de laquelle le militaire concerné
+
+doit accomplir du service adresse la demande de prolongation des obligations militaires au chef du Personnel de l’armée avant la libération ordinaire.
+2 La demande doit comprendre:
+
+a.
+
+la justification du besoin;
+
+b.
+
+l’accord écrit du militaire concerné et de son employeur.
+
+3 Le chef du Personnel de l’armée ou son suppléant statue sur la demande et notifie
+
+la décision motivée par écrit à l’organe requérant. La compétence décisionnelle ne
+peut pas être déléguée.
+Art. 8c
 
 Libération
 
-Les libérations mentionnées dans ce titre s’effectuent au moment opportun le plus
-proche; l’état-major de conduite veille à l’exécution de la libération.
+Les militaires dont les obligations militaires ont été prolongées sont libérés:
+a.
+
+lorsqu’ils en font la demande par écrit auprès du chef du Personnel de
+l’armée;
+
+b.
+
+lorsque le besoin visé à l’art. 8b, al. 2, let. a, n’existe plus.
 
 Titre 3
 Chapitre 1
@@ -220,7 +281,7 @@ Portée
 
 Art. 9
 
-Nombre maximal de jours de service d’instruction
+Services d’instruction11
 
 1 Les militaires avec grades de troupe accomplissent, pendant la durée de l’obli-
 
@@ -236,21 +297,10 @@ b.
 2 S’ils accomplissent d’autres services, plus longs ou plus courts que ceux mention-
 
 nés à l’al. 1, la durée totale de leurs services obligatoires s’élève à 260 jours, et à
-285 jours pour les grenadiers.7
-7
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6183).
-
-3
-
-512.21
-
-Instruction
-
+285 jours pour les grenadiers.12
 3 La durée totale des services obligatoires des sous-officiers et sous-officiers supé-
 
-rieurs s’élève à:8
+rieurs s’élève à:13
 a.
 
 caporal: 260 jours;
@@ -259,7 +309,22 @@ b.
 
 sergent: 400 jours;
 
-bbis.9sergent-grenadier, sans sergent-éclaireur grenadier: 425 jours;
+bbis.14 sergent-grenadier, sans sergent-éclaireur grenadier: 425 jours;
+11
+12
+13
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6183).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+
+Obligations militaires
+
 c.
 
 sergent-chef: 430 jours;
@@ -276,8 +341,10 @@ f.
 
 adjudant sous-officier: 620 jours;
 
-g.10 adjudant d’état-major: 630 jours;
-h.11 adjudant-major et adjudant-chef: 730 jours.
+512.21
+
+g.15 adjudant d’Etat-major: 630 jours;
+h.16 adjudant-major et adjudant-chef: 730 jours.
 4 Les officiers subalternes accomplissent 600 jours de service d’instruction.
 5 Les exceptions ci-après s’appliquent aux militaires qui ont accompli leur école de
 recrues avant le 31 décembre 2003:
@@ -297,41 +364,18 @@ c.
 les fourriers, sergents-majors, sergents-majors chefs, adjudants sous-officiers
 et officiers subalternes accomplissent 200 jours au maximum dans des services de perfectionnement de la troupe; la durée totale des services d’instruction ne doit pas dépasser 570 jours pour les fourriers, 590 jours pour les
 sergents-majors, les sergents-majors chefs et les adjudants sous-officiers et
-770 jours pour les officiers subalternes.12
+770 jours pour les officiers subalternes.17
 
 5bis Les exceptions ci-après s’appliquent aux militaires qui été promus avant le
 1er janvier 2008:
 
 a.
 
-8
-9
-10
-11
-12
-
-4
-
-les adjudants d’état-major accomplissent 670 jours de service d’instruction;
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6183).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-
-Obligations militaires
+les adjudants d’Etat-major accomplissent 670 jours de service d’instruction;
 
 b.
 
-512.21
-
-les adjudants-majors et les adjudants-chefs accomplissent 770 jours de service d’instruction.13
+les adjudants-majors et les adjudants-chefs accomplissent 770 jours de service d’instruction.18
 
 6 La durée totale des services d’instruction des capitaines et des officiers supérieurs
 
@@ -340,16 +384,80 @@ dépend de la durée de la conduite d’un commandement ou de l’exercice d’u
 
 accomplissent, dans le cadre des services de perfectionnement de la troupe,
 300 jours de service d’instruction au maximum.
-8 Les militaires peuvent, dans le cadre des services de perfectionnement de la troupe,
+14
+15
+16
+17
+18
 
-être convoqués pour 60 jours de service d’instruction au maximum dans une unité de
-temps de deux années consécutives. Les jours de service peuvent être échelonnés de
-manière journalière.
-9 Dans le cadre des services de perfectionnement de la troupe, les militaires astreints
+Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6183).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
 
-des détachements d’exploitation et les militaires astreints qui ne sont pas incorporés
-dans des formations de l’armée conformément à l’art. 60 LAAM sont convoqués à
-un service annuel d’au moins 10 jours. La convocation dépend des besoins du service. Les jours de service peuvent être accomplis sous la forme de journées séparées.14
+5
+
+512.21
+
+Instruction
+
+8 …19
+9 …20
+
+Art. 9a21
+
+Services de perfectionnement de la troupe
+
+1 En l’espace de deux années consécutives, les militaires de l’armée active mention-
+
+nés ci-dessous peuvent être convoqués à des services de perfectionnement de la
+troupe comme suit:
+a.
+
+troupe et sous-officiers, 60 jours au plus;
+
+b.
+
+adjudants sous-officiers et officiers subalternes, 65 jours au plus;
+
+c.
+
+sous-officiers supérieurs des états-majors et capitaines, 70 jours au plus;
+
+d.
+
+officiers supérieurs, 75 jours au plus.
+
+2 Les convocations en vertu de l’art. 26, al. 3, let. b, sont réservées.
+3 Dans le cadre des services de perfectionnement de la troupe, les officiers de la
+
+réserve mentionnés ci-dessous peuvent être convoqués comme suit:
+a.
+
+officiers subalternes, deux jours au plus par année;
+
+b.
+
+capitaines et officiers supérieurs, cinq jours au plus par année;
+
+c.
+
+capitaines et officiers supérieurs dans les Etats-majors de brigade, au maximum 30 jours en l’espace de deux années consécutives;
+
+d.
+
+officiers d’Etat-major général, au maximum 40 jours en l’espace de deux
+années consécutives.
+
+4 Les services de perfectionnement de la troupe visés aux al. 1 et 3 peuvent aussi être
+accomplis à la journée.
+
 Art. 10
 
 Militaires en service long
@@ -361,12 +469,34 @@ a.
 
 militaires avec grades de la troupe pendant 300 jours consécutifs;
 
-b.15
+b.22
 
 sergents et sergents-chefs: pendant 430 jours consécutifs;
 
-c.16 sergent-majors, sergent-major chefs et fourriers: pendant 500 jours consécutifs;
-d.17 officiers subalternes: pendant 600 jours consécutifs.
+c.23 sergent-majors, sergent-major chefs et fourriers: pendant 500 jours consécutifs;
+19
+20
+21
+22
+23
+
+6
+
+Abrogé par le ch. I de l’O du 1er juin 2012, avec effet au 1er juillet 2012 (RO 2012 3415).
+Introduit par le ch. 1 de l’O du 19 août 2009 (RO 2009 4291 5887). Abrogé par le ch. I de
+l’O du 1er juin 2012, avec effet au 1er juillet 2012 (RO 2012 3415).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+
+Obligations militaires
+
+512.21
+
+d.24 officiers subalternes: pendant 600 jours consécutifs.
 Art. 11
 
 Durée totale du service d’instruction du personnel militaire
@@ -378,28 +508,7 @@ aucun service d’instruction des formations.
 2 Conformément à l’appendice 4, les services d’instruction de base sont imputables
 
 au même titre que les services d’instruction.
-13
-14
-15
-16
-17
-
-Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-
-5
-
-512.21
-
-Instruction
-
-Art. 1218
+Art. 1225
 
 Imputation des jours de services
 
@@ -428,7 +537,7 @@ jusqu’au jour de l’arrestation inclus sont imputés comme jours de service s
 durée totale des services d’instruction. Si la procédure est interrompue ou si
 l’inculpé est acquitté, les jours de détention jusqu’au jour du licenciement de sa
 troupe sont également imputés.
-Art. 1319
+Art. 1326
 
 Imputation de la fin de semaine entre deux services d’instruction
 
@@ -436,6 +545,11 @@ Imputation de la fin de semaine entre deux services d’instruction
 
 service d’instruction obligatoire lorsque ces deux services ne sont interrompus que
 par des jours de fin de semaine:
+
+24
+25
+26
+
 a.
 
 deux jours de service lors d’une fin de semaine normale;
@@ -449,22 +563,22 @@ c.
 
 quatre jours de service lorsque le jour qui précède et qui suit la fin de
 semaine est un jour férié au sens de l’art. 25a, al. 1.
-
-2 Si un jour de service n’est accompli que le vendredi, la fin de semaine et le jour
-
-férié qui suit éventuellement ne sont pas imputés.
-
-18
-19
-
-6
-
+Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
 
-Obligations militaires
+7
+
+512.21
+
+Instruction
+
+2 Si un jour de service n’est accompli que le vendredi, la fin de semaine et le jour
+
+férié qui suit éventuellement ne sont pas imputés.
 
 Chapitre 2
 Section 1
@@ -475,8 +589,6 @@ Dispositions générales
 Art. 14
 
 Genres de service d’instruction
-
-512.21
 
 Les services d’instruction comprennent les services d’instruction de base et les services de perfectionnement de la troupe. Les dénominations sont précisées dans
 l’appendice 3.
@@ -492,31 +604,15 @@ complémentaire à accomplir pendant la durée de l’obligation de servir sont 
 
 de répétition ainsi que d’autres services d’instruction en fonction de leur incorporation, de leur grade et de leur fonction, jusqu’à ce qu’ils aient accompli la durée totale
 des services obligatoires.
-3 Les capitaines et les officiers supérieurs de l’armée active accomplissent tous les
+3 Les capitaines et les officiers supérieurs de l’armée active ainsi que les officiers de
 
-services d’instruction de leurs formations.
-4 Les services d’instruction pour les officiers de la réserve durent: 20
-
-a.
-
-officiers subalternes: deux jours au plus par année;
-
-b.
-
-capitaines et officiers supérieurs: cinq jours au plus par année;
-
-c.21 capitaines et officiers supérieurs dans les états-majors de brigade: au maximum 30 jours dans un délai de deux ans;
-d.22 officiers d’état-major général dans les états-majors de brigade: au maximum
-40 jours dans un délai de deux ans.
+la réserve accomplissent tous les services d’instruction de leur formation, sous
+réserve de l’art. 9a.27
+4 …28
 5 Les militaires astreints au service peuvent être convoqués, pour sept jours de ser-
 
 vice supplémentaires au plus par année, à des services d’instruction des formations
 pour:
-
-20
-21
-22
-
 a.
 
 des travaux durant le cours préparatoire de cadres et des préparatifs;
@@ -529,20 +625,12 @@ c.
 
 assurer la disponibilité opérationnelle.
 
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Introduite par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Introduite par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-
-7
-
-512.21
-
-Instruction
-
 6 Durée des cours préparatoires de cadres:
+
+27
+28
+
+8
 
 a.
 
@@ -554,7 +642,15 @@ b.
 
 autres services d’instruction des formations: deux jours en semaine au plus;
 
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Abrogé par le ch. I de l’O du 1er juin 2012, avec effet au 1er juillet 2012 (RO 2012 3415).
+
+Obligations militaires
+
 c.
+
+512.21
 
 services d’instruction de base d’une durée supérieure à 26 jours: cinq jours
 en semaine au plus.
@@ -572,21 +668,29 @@ adjudants sous-officiers et officiers subalternes: quatre jours au plus;
 
 c.
 
-sous-officiers supérieurs des états-majors et capitaines: six jours au plus;
+sous-officiers supérieurs des Etats-majors et capitaines: six jours au plus;
 
 d.
 
 officiers supérieurs: sept jours au plus.
 
-Art 15a23
+8 Les membres des détachements d’exploitation astreints au service militaire ainsi
 
-Service dans l’administration militaire24
+que les militaires astreints qui ne sont pas incorporés dans des formations de l’armée
+au sens de l’art. 60 LAAM sont convoqués pour accomplir chaque année au moins
+dix jours de service dans le cadre de services de perfectionnement de la troupe. Sous
+réserve de l’art. 9a, la convocation est régie par les besoins du service. Les services
+d’instruction peuvent aussi être accomplis à la journée.29
+Art 15a30
 
-1 Pour la convocation des militaires à un service dans l’administration militaire ou
+Service dans l’administration militaire; conditions31
 
-ses exploitations est considérée:
-a.25 comme surcharge extraordinaire: une surcharge qui ne peut être maîtrisée à
-temps avec le personnel habituel;
+1 Pour la convocation des militaires à un service dans l’administration militaire est
+
+considérée:32
+a.33 comme surcharge extraordinaire: une surcharge qui ne peut être maîtrisée à
+temps avec le personnel habituel ou en prenant des mesures d’organisation
+ordinaires;
 b.
 
 comme compétence particulière: toute connaissance militaire, technique ou
@@ -600,29 +704,111 @@ informations, des matériaux ou des installations classifiés.
 
 2 Font partie de l’administration militaire au sens de l’art. 59, al. 2, LAAM:
 
-23
-24
-25
-26
-
-8
-
 a.
+
+29
+30
+31
+32
+33
 
 les unités administratives du Groupement Défense; et
 
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Introduit par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+
+9
+
+512.21
 b.
 
-les unités administratives des cantons chargées d’appliquer le droit fédéral
-militaire.26
+Instruction
 
-Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
+les unités administratives des cantons chargées d’appliquer le droit fédéral
+militaire.34
+
+3 Ne sont pas admis:
+
+a.
+
+les services accomplis par des employés de l’administration militaire pour
+achever leur travail quotidien;
+
+b.
+
+les services palliant les postes non autorisés;
+
+c.
+
+les services accomplis pour pourvoir des postes vacants;
+
+d.
+
+les services consécutifs sur une période prolongée, au même poste et dans le
+même but, indépendamment du fait que le même ou plusieurs militaires
+soient convoqués à cet effet;
+
+e.
+
+les services visant uniquement à empêcher que le militaire concerné soit au
+chômage ou à réduire la durée de son chômage.35
+
+4 Le service accompli par un militaire dans une formation militaire assumant des
+
+tâches de l’administration militaire lors d’un engagement de l’armée n’est pas considéré comme service dans l’administration militaire s’il est effectué à titre d’instruction ou d’engagement.36
+Art. 15b37
+
+Service dans l’administration militaire; procédure
+
+1 L’unité administrative au sein de l’administration militaire pour laquelle l’accom-
+
+plissement d’un service militaire répond à un besoin impératif adresse le plus rapidement possible une demande au chef du Personnel de l’armée.
+2 La demande doit comprendre:
+
+a.
+
+une justification démontrant dans quelle mesure les conditions posées à
+l’art. 15a, al. 1 et 2, sont remplies;
+
+b.
+
+la déclaration expresse de l’organe requérant qu’il ne s’agit pas d’un cas
+inadmissible au sens de l’art. 15a, al. 3.
+
+3 Le chef du Personnel de l’armée ou son suppléant statue sur la demande et notifie
+
+la décision motivée par écrit à l’organe requérant. La compétence décisionnelle ne
+peut pas être déléguée.
+4 L’organe chargé de convoquer ne peut pas émettre la convocation pour un service
+
+dans l’administration militaire tant que la décision visée à l’al. 3 n’est pas prise.
+5 Le chef de l’armée contrôle que la procédure est respectée et que les décisions
+
+prises en vertu de l’al. 3 sont exécutées correctement.
+
+34
+35
+36
+37
+
+10
+
 Introduit par le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5971).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
 
 Obligations militaires
 
@@ -661,9 +847,17 @@ e.
 décide de la réduction ou de la prolongation des services d’instruction en cas
 d’événements de force majeure.
 
+f.38 édicte des directives concernant:
+1. le service accompli dans des écoles et des cours ainsi que dans l’administration militaire;
+2. l’accomplissement des services d’instruction obligatoires lorsqu’il reste
+moins de 19 jours à accomplir (solde des jours de service);
 2 Outre les responsabilités mentionnées dans la présente ordonnance, le chef de
 
-l’armée a les responsabilités suivantes; il: 27
+l’armée a les responsabilités suivantes; il: 39
+
+38
+39
+
 a.
 
 édicte des directives concernant l’organisation et le déroulement des services
@@ -683,46 +877,33 @@ ou en cas de réorganisations;
 d.
 
 peut exempter, en partie ou en totalité, des officiers de la réserve de certains
-états-majors et certaines fonctions de l’obligation d’accomplir les services
+Etats-majors et certaines fonctions de l’obligation d’accomplir les services
 d’instruction;
 
 e.
 
 décide qui est compétent pour la direction d’une reconversion;
 
-f.28 édicte des directives concernant les services d’instruction requis pour une
+f.40
+
+édicte des directives concernant les services d’instruction requis pour une
 prise de fonction ou un avancement.
-3 Outre les responsabilités mentionnées dans la présente ordonnance, l’état-major de
 
-conduite de l’armée a les responsabilités suivantes; il: 29
-
-27
-28
-29
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
+Introduite par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
 
-9
+11
 
 512.21
 
 Instruction
 
-a.30 édicte des directives concernant les détails inhérents à l’administration et au
-service pour les services d’assistance à l’instruction;
-b.
+3 L’Etat-major de conduite de l’armée peut convoquer les militaires astreints au
 
-édicte des directives concernant les services d’instruction d’une durée inférieure à 19 jours en vue de l’accomplissement de la durée totale des services
-obligatoires (solde des jours de service);
-
-c.
-
-peut convoquer des militaires astreints en vue de l’accomplissement de services d’instruction en dehors de leur incorporation.
+service militaire à accomplir des services d’instruction en dehors de leur unité
+d’incorporation.41
 
 Section 2
 
@@ -777,25 +958,28 @@ nel.
 3 Les militaires astreints n’ayant pas encore reçu l’ordre de marche deux semaines
 
 avant le début du service en informent immédiatement le commandant de leur formation d’incorporation ou l’office qui leur a annoncé le service.
-
-30
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
-
-Obligations militaires
-
 Art. 20
-
-512.21
 
 Convocation spéciale
 
 1 Le service compétent ou le commandant procèdent aussitôt que possible à une
 
 convocation spéciale lorsque:
+
+40
+41
+
+12
+
+Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5099).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+
+Obligations militaires
+
+512.21
+
 a.
 
 la formation d’incorporation n’est pas mentionnée dans la mise sur pied
@@ -826,15 +1010,15 @@ le service d’instruction de la formation;
 f.
 
 le militaire est incorporé dans la réserve, dans des formations d’instruction et
-de support ou, selon l’art. 3 de l’ordonnance du 26 novembre 2003 sur l’organisation de l’armée (OOA)31, s’il n’est pas incorporé dans des formations
+de support ou, selon l’art. 3 de l’ordonnance du 26 novembre 2003 sur l’organisation de l’armée (OOA)42, s’il n’est pas incorporé dans des formations
 et doit accomplir du service;
 
-g.32 d’autres formations d’aide en cas de catastrophe doivent prêter main-forte
+g.43 d’autres formations d’aide en cas de catastrophe doivent prêter main-forte
 aux formations d’intervention en cas de catastrophe dans le pays.
 2 Les militaires dont le service d’instruction des formations figure sur le tableau
 
 militaire de convocation reçoivent un avis de service 20 semaines avant le début du
-service.33
+service.44
 Art. 21
 
 Convocation en cas de formation ultérieure
@@ -850,10 +1034,14 @@ Convocation au cours d’une procédure
 
 l’autorité militaire chargée de la poursuite qui décide quelle suite sera donnée à une
 convocation à des services d’instruction des formations.
+2 Les
 
-31
-32
-33
+personnes astreintes au service militaire contre lesquelles une procédure
+d’exclusion de l’armée selon l’art. 22, al. 1, LAAM ou une procédure de dégradation
+
+42
+43
+44
 
 RS 513.11
 Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
@@ -861,19 +1049,14 @@ Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5099).
 
-11
+13
 
 512.21
 
 Instruction
 
-2 Les
-
-personnes astreintes au service militaire contre lesquelles une procédure
-d’exclusion de l’armée selon l’art. 22, al. 1, LAAM ou une procédure de dégradation
 selon l’art 22a, LAAM a été introduite ne sont convoquées à aucun service tant que
-la procédure est en cours.34
-
+la procédure est en cours.45
 Art. 23
 
 Convocation des objecteurs de conscience
@@ -896,10 +1079,12 @@ tableau militaire de convocation.
 2 Les militaires sont convoqués annuellement à des services d’instruction des for-
 
 mations jusqu’à ce qu’ils aient accompli l’ensemble des services obligatoires.
-3 Les militaires qui accomplissent les services d’assistance à l’instruction sont con-
+3 Les
 
-voqués pour le même nombre de jours de service qu’ils auraient à effectuer au sein
-de leur formation.35
+militaires qui accomplissent les services d’assistance à l’instruction sont
+convoqués pour le même nombre de jours de service qu’ils auraient à effectuer au
+sein de leur formation.46
+
 4 Les services d’instruction peuvent être accomplis en plusieurs parties:
 
 a.
@@ -914,22 +1099,26 @@ l’emportent sur l’intérêt public.
 5 Les services d’instruction sont considérés comme accomplis lorsque la somme des
 
 jours isolés non imputables ne dépasse pas le 20 pour cent de la durée totale des
-services d’instruction. 36
+services d’instruction. 47
 6 Lors des services d’instruction de base et des services d’instruction des militaires
 
 en service long, une série ininterrompue de jours non imputables sur la durée des
 services d’instruction ne doit en outre pas dépasser le 10 pour cent de la durée totale
-du service d’instruction. 37
+du service d’instruction. 48
 7 Au cours de l’année durant laquelle ils atteignent l’âge de 34 ans, les militaires
 
 avec un grade de la troupe et les sous-officiers à l’exception des sous-officiers
 supérieurs sont uniquement convoqués:
-34
-35
-36
-37
+a.
 
-12
+45
+46
+47
+48
+
+14
+
+s’il s’agit d’un besoin militaire impératif;
 
 Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv.
 2011 (RO 2010 5971).
@@ -942,29 +1131,25 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1
 
 Obligations militaires
 
-a.
-
-s’il s’agit d’un besoin militaire impératif;
-
 b.
 
-si le militaire en fait la demande par écrit.38
+512.21
+
+si le militaire en fait la demande par écrit.49
 
 Art. 25
-
-512.21
 
 Licenciement pour des motifs particuliers
 
 1 Les personnes astreintes au service militaire sont licenciées des services d’instruc-
 
 tion quand, pour des motifs d’ordre personnel ou de service, l’intérêt du service
-l’exige, notamment:39
+l’exige, notamment:50
 a.
 
 lorsqu’un acte punissable relevant de la juridiction militaire ou civile est fortement soupçonné et que la présence du suspect à la troupe n’est plus tolérable;
 
-b.40 lorsque, pendant le service, une procédure de non-recrutement, d’exclusion
+b.51 lorsque, pendant le service, une procédure de non-recrutement, d’exclusion
 de l’armée, de dégradation ou de changement de fonction a été entamée
 selon les art. 21, 22, 22a ou 24 LAAM;
 c.
@@ -997,7 +1182,7 @@ b.
 
 dans les autres services d’instruction: le commandant du service d’instruction de base concerné.
 
-Art. 25a41
+Art. 25a52
 
 Début ou fin du service les jours fériés
 
@@ -1005,11 +1190,14 @@ Début ou fin du service les jours fériés
 
 officiels dans toute la Suisse et dans un nombre important de cantons qui ne tombent
 pas régulièrement sur un dimanche.
+2 Si le début ou la fin d’un service d’instruction tombe sur un jour férié, le chef de
 
-38
-39
-40
-41
+l’armée peut réduire ce service d’instruction d’une journée, respectivement de plusieurs journées, dans le tableau de convocation militaire. 53
+49
+50
+51
+52
+53
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
@@ -1019,22 +1207,21 @@ Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5971).
 Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
 
-13
+15
 
 512.21
 
 Instruction
 
-2 Si le début ou la fin d’un service d’instruction tombe sur un jour férié, le chef de
-
-l’armée peut réduire ce service d’instruction d’une journée, respectivement de plusieurs journées, dans le tableau de convocation militaire. 42
 3 Dans
 
 ce cas, le jour férié n’est pas imputé sur la durée totale des services
-d’instruction et ne donne droit à aucune solde ou compensation pour perte de gain. 43
+d’instruction et ne donne droit à aucune solde ou compensation pour perte de gain. 54
 
-4 ... 44
+4 ... 55
 
 Art. 26
 
@@ -1057,7 +1244,7 @@ besoin militaire;
 
 b.
 
-une convocation supplémentaire pour le rattrapage de 19 jours pour les militaires ayant plus de deux cours de répétition de retard dans l’accomplissement de leurs services d’instruction obligatoires.45
+une convocation supplémentaire pour le rattrapage de 19 jours pour les militaires ayant plus de deux cours de répétition de retard dans l’accomplissement de leurs services d’instruction obligatoires.56
 
 Art. 27
 
@@ -1066,35 +1253,34 @@ Période des écoles de recrues
 1 Les militaires astreints qui ont différé l’école de recrues jusqu’à l’examen de fin
 
 d’apprentissage, jusqu’au diplôme de fin d’études en institution de formation pédagogique ou au gymnase, accomplissent l’école de recrues qui suit l’examen, la fin
-des études ou leur interruption.46
+des études ou leur interruption.57
 2 Les personnes qui sont naturalisées l’année de leurs 20 ans ou plus tard et recru-
 
 tées, accomplissent l’école de recrues l’année qui suit celle de la naturalisation.
 3 Les personnes dont le recrutement a été anticipé peuvent accomplir l’école de
 
 recrues l’année de leurs 19 ans.
-4 L’état-major de conduite de l’armée autorise les personnes recrutées n’ayant pas
+4 L’Etat-major de conduite de l’armée autorise les personnes recrutées n’ayant pas
 
 encore accompli leur école de recrues à la fin de l’année où ils ont 26 ans révolus à
 un accomplissement ultérieur, pour autant que l’ensemble des services obligatoires
 puisse encore être accompli et que cela réponde à un besoin de l’armée.
-42
-43
-44
-45
-46
 
-14
+54
+55
+56
+57
 
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
+16
+
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
 Abrogé par le ch. I de l’O du 19 août 2009, avec effet au 1er janv. 2010 (RO 2009 4291
 5887).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
 
 Obligations militaires
 
@@ -1121,7 +1307,7 @@ b.
 CC 2 méd: dès la 4e année d’étude après avoir passé les examens requis,
 mais au plus tard au cours de l’année de l’examen fédéral.
 
-3 Le service pratique doit être accompli dans une école de recrues ou exceptionnellement: 47
+3 Le service pratique doit être accompli dans une école de recrues ou exceptionnellement: 58
 
 a.
 
@@ -1130,24 +1316,24 @@ dans un autre service d’instruction de base;
 b.
 
 dans des services d’instruction des formations en dehors de leur formation
-d’incorporation.48
+d’incorporation.59
 
-4 L’état-major de conduite de l’armée édicte des directives concernant les détails
+4 L’Etat-major de conduite de l’armée édicte des directives concernant les détails
 
 relatifs à l’accomplissement du service pratique d’entente avec les services responsables de l’instruction.
 5 Seuls les militaires ayant accompli le service pratique comme lieutenant peuvent
-être convoqués aux stages de formation d’état-major et aux stages de formation de
+être convoqués aux stages de formation d’Etat-major et aux stages de formation de
 commandement I.
-6 Seuls les sous-officiers et les officiers ayant accompli le stage de formation technique peuvent être convoqués aux stages de formation d’état-major I et II; le commandement de la Formation supérieure des cadres de l’armée décide des exceptions.49
+6 Seuls les sous-officiers et les officiers ayant accompli le stage de formation technique peuvent être convoqués aux stages de formation d’Etat-major I et II; le commandement de la Formation supérieure des cadres de l’armée décide des exceptions.60
 7 Les futurs commandants accomplissent le stage de formation technique au plus
 
-tard avant d’accomplir le service pratique qui s’y réfère. L’état-major de conduite de
-l’armée décide des exceptions dûment motivées. 50
+tard avant d’accomplir le service pratique qui s’y réfère. L’Etat-major de conduite de
+l’armée décide des exceptions dûment motivées. 61
 
-47
-48
-49
-50
+58
+59
+60
+61
 
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
@@ -1158,7 +1344,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
 
-15
+17
 
 512.21
 
@@ -1218,17 +1404,17 @@ cement de service pour des raisons personnelles.
 2 Les demandes ne peuvent être admises que lorsque l’intérêt privé du militaire
 
 astreint l’emporte sur l’intérêt public relatif à l’accomplissement du service
-d’instruction.51
+d’instruction.62
 3 Les demandes de déplacement de service ne peuvent être admises si les besoins
 
 invoqués par le requérant peuvent être satisfaits par l’octroi d’un congé personnel,
 par l’interruption du service ou par l’accomplissement d’un service fractionné.
-4 …52
+4 …63
 
-51
-52
+62
+63
 
-16
+18
 
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5099).
@@ -1238,8 +1424,8 @@ Obligations militaires
 
 512.21
 
-Art. 3153
-Art. 3254
+Art. 3164
+Art. 3265
 
 Forme de la demande
 
@@ -1268,19 +1454,19 @@ Effet de la demande et du déplacement de service
 service n’a pas été autorisé.
 1bis Les demandes insuffisantes dans leur forme ou leur contenu sont renvoyées aux
 demandeurs pour correction dans les dix jours. Les demandes insuffisantes pour la
-deuxième fois ne sont pas traitées.55
+deuxième fois ne sont pas traitées.66
 1ter Les demandes envoyées moins de quatorze jours avant le début du service sont
 
 remises directement par les unités administratives au commandant qui est le supérieur du demandeur pour le service à accomplir. Le commandant se prononce sur les
 demandes. Il peut autoriser un congé personnel, un service accompli partiellement,
 une suspension du service ou un licenciement. Des réglementations particulières
 sont réservées pour la convocation de sous-officiers supérieurs et d’officiers à des
-services d’instruction de base.56
+services d’instruction de base.67
 2 Si le motif pour lequel un déplacement de service a été autorisé devient caduc, le
 
 militaire astreint est tenu d’en informer immédiatement l’autorité de décision et
 d’entrer au service selon la convocation qu’il avait reçue.
-Art. 3457
+Art. 3468
 
 Compétences et procédures
 
@@ -1289,11 +1475,11 @@ Compétences et procédures
 dice 5.
 2 Le chef de l’armée fixe dans des dispositions:
 
-53
-54
-55
-56
-57
+64
+65
+66
+67
+68
 
 Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6751).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -1305,7 +1491,7 @@ Introduit par le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er jan
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
 
-17
+19
 
 512.21
 
@@ -1327,45 +1513,133 @@ Section 5
 
 Services volontaires
 
-Art. 35
+Art. 3569
 
 Principes
 
-1 Les militaires peuvent accomplir des services volontaires lorsque eux-mêmes et
+1 Les militaires peuvent accomplir un service volontaire:
 
-leur employeur ont donné leur consentement par écrit.
-2 Tant qu’il n’a pas été révoqué, le consentement des militaires est valable pour plu-
+a.
 
-sieurs services ou pour des services répétés.
-3 Les militaires qui n’ont pas encore accompli la durée totale de leurs services obli-
+lorsqu’eux-mêmes et leur employeur ou l’office régional de placement
+auprès duquel les militaires sans emploi se sont inscrits ont donné leur
+consentement par écrit; et
 
-gatoires peuvent être convoqués chaque année à un service volontaire d’une durée
-de 38 jours au maximum, services d’instruction de base non compris.
-4 Le fait d’accomplir du service volontaire ne fait bénéficier d’aucun avantage.
+b.
 
-Art. 36
+lorsqu’un besoin au sens de l’art. 35a existe.
 
-Demande et décision
+2 Ils peuvent être admis et convoqués chaque année à un service volontaire d’une
 
-1 Les demandes d’accomplir des services volontaires doivent être adressées par écrit
+durée de 38 jours au maximum. Fait exception l’accomplissement volontaire d’un
+service d’instruction de base selon l’art. 35a, al. 1, let. a.
+Art. 35a70
 
-à l’état-major de conduite de l’armée au plus tard deux mois avant le début du service en question.
-2 Les demandes doivent être motivées, accompagnées des moyens de preuve néces-
+Besoins de l’armée
 
-saires et signées par l’auteur de la demande ainsi que par son employeur.
-3 L’état-major de conduite de l’armée se prononce sur la demande et notifie sa déci-
+1 Les militaires aptes à occuper une fonction supérieure pour laquelle les candidats
 
-sion aux requérants par écrit; une décision négative doit être motivée avec indication
-d’une possibilité de réexamen unique.
-4 L’état-major de conduite de l’armée communique sa décision au commandant de la
+ne sont pas disponibles en nombre suffisant peuvent accomplir volontairement les
+services d’instruction de base requis pour cette fonction:
+a.
 
-formation d’incorporation.
+lorsqu’ils ont déjà accompli leur service d’instruction obligatoire avec le
+dernier grade obtenu;
+
+b.
+
+lorsqu’ils atteignent le terme de leur service d’instruction obligatoire durant
+le service d’instruction de base; ou
+
+c.
+
+lorsque la durée du service d’instruction obligatoire effectué avec le nouveau
+grade après l’instruction de base est inférieure à quatre cours de répétition.
+
+2 Les
+
+militaires peuvent accomplir volontairement des services d’instruction en
+exerçant leur fonction habituelle au sein de formations dans lesquelles ces fonctions
+affichent un manque d’effectif qui:
+a.
+
+rend l’organisation de tels services sensiblement plus difficile; et
+
+b.
+
+ne peut pas être comblé en prenant des mesures ordinaires.
+
+3 L’accomplissement
+
+de services volontaires dans l’administration militaire est
+
+uniquement autorisé:
+
+69
+70
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+
+Obligations militaires
+
+512.21
+
+a.
+
+pour effectuer des travaux nécessitant les connaissances techniques particulières visées à l’art. 15a, al. 1, let. b; et
+
+b.
+
+si aucun militaire approprié devant encore accomplir des services d’instruction n’est disponible.
+
+Art. 3671
+
+Procédure
+
+1 L’organe de l’armée ou de l’administration militaire pour lequel l’accomplissement
+
+d’un service volontaire répond à un besoin adresse le plus rapidement possible une
+demande au chef du Personnel de l’armée.
+2 La demande doit comprendre:
+
+a.
+
+les consentements prévus à l’art. 35, al. 1, let. a;
+
+b.
+
+la justification du besoin;
+
+c.
+
+la déclaration expresse de l’organe requérant qu’il ne s’agit pas d’un cas visé
+à l’art. 15a, al. 3.
+
+3 Le chef du Personnel de l’armée ou son suppléant statue sur la demande et notifie
+
+la décision motivée par écrit à l’organe requérant et au militaire concerné. La compétence décisionnelle ne peut pas être déléguée.
+4 L’Etat-major de conduite de l’armée communique la décision au commandant de la
+formation d’incorporation du militaire.
+5 L’organe chargé de convoquer ne peut pas émettre la convocation pour un service
+
+volontaire tant que la décision visée à l’al. 3 n’est pas prise.
+6 Le chef de l’armée contrôle que la procédure est respectée et que les décisions
+
+prises en vertu de l’al. 3 sont exécutées correctement.
+7 Les dossiers concernant ces procédures sont conservés durant cinq ans à compter
+
+de la fin du service.
 
 Section 6
 
 Congé
 
-Art. 3758
+Art. 3772
 
 Genres de congé
 
@@ -1375,23 +1649,39 @@ grande partie des participants à un service d’instruction.
 1bis On entend par congé général de plus longue durée un congé général de plus de
 
 trois jours pendant ou entre des services d’instruction de base. Le chef de l’armée
-58
+fixe la période et la durée des congés généraux de plus longue durée et édicte des
 
-18
+71
+72
 
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5099).
 
-Obligations militaires
+21
 
 512.21
 
-fixe la période et la durée des congés généraux de plus longue durée et édicte des
+Instruction
+
 directives concernant les détails administratifs des congés généraux de plus longue
-durée. 59
+durée. 73
 2 On entend par congé individuel le temps libre accordé par le commandant compé-
 
 tent sur présentation d’une demande personnelle.
+3 Un congé général ou un congé général de plus longue durée correspond à un congé
+
+individuel:
+a.
+
+lorsqu’il coïncide avec un congé individuel;
+
+b.
+
+lorsqu’il précède ou suit immédiatement un congé individuel et que le militaire ne rejoint pas la troupe entre le congé général ou le congé général de
+plus longue durée et le congé individuel.74
+
 Art. 38
 
 Demande de congé individuel
@@ -1409,54 +1699,53 @@ Octroi d’un congé individuel
 
 1 Le congé individuel est accordé:
 
-a.60 lorsque le motif invoqué justifierait un déplacement de service en vertu de
+a.75 lorsque le motif invoqué justifierait un déplacement de service en vertu de
 l’art. 30, al. 2, mais que la demande n’en a pas été faite ou lorsque le déplacement de service a été refusé en vertu de l’art. 30, al. 3;
-b.61 lorsque l’intérêt privé du militaire astreint à l’octroi du congé l’emporte sur
+b.76 lorsque l’intérêt privé du militaire astreint à l’octroi du congé l’emporte sur
 l’intérêt public à l’accomplissement des obligations militaires.
 2 Dans tous les autres cas, le commandant peut accorder des congés individuels pour
 
 autant que cela n’entrave pas la bonne marche du service et que les prestations
-militaires du requérant sont jugées suffisantes.62
+militaires du requérant sont jugées suffisantes.77
 3 La décision est communiquée par écrit aux requérants.
 4 Le chef de l’armée veille à une pratique homogène en matière d’octroi des congés.
 
-Art. 40
+73
+74
+75
+76
+77
 
-Imputation du congé63
-
-1 Les jours de congé général dans le cadre du congé de fin de semaine sont imputés
-
-sur la durée totale des services obligatoires.
-
-59
-60
-61
-62
-63
+22
 
 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5099).
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5099).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
 
-19
+Obligations militaires
+
+Art. 40
 
 512.21
 
-Instruction
+Imputation du congé78
 
+1 Les jours de congé général dans le cadre du congé de fin de semaine sont imputés
+
+sur la durée totale des services obligatoires.
 2 Les congés généraux de plus longue durée ordonnés pendant ou entre les services
 
-d’instruction de base ne sont pas imputés sur la durée totale des services d’instruction. 64
+d’instruction de base ne sont pas imputés sur la durée totale des services d’instruction. 79
 3 Lors d’un congé personnel, seuls les jours de voyage sont imputés sur la durée
 
-totale des services d’instruction. 65
+totale des services d’instruction. 80
 
 Titre 4
 Chapitre 1
@@ -1471,7 +1760,7 @@ Contenu
 1 La
 
 qualification évalue les compétences personnelles et sociales, l’aptitude à
-l’action et le savoir-faire technique des militaires.66
+l’action et le savoir-faire technique des militaires.81
 
 2 Elle renseigne également sur l’aptitude du militaire à exercer une nouvelle fonc-
 
@@ -1488,15 +1777,37 @@ a.
 les participants à des services d’instruction de base ayant accompli au moins
 12 jours de service imputables;
 
-b.67 les cadres qui, en une année, ont accompli au moins 19 jours de service
+b.82 les cadres qui, en une année, ont accompli au moins 19 jours de service
 imputables, dont cinq jours consécutifs au minimum, dans des services
 d’instruction des formations;
 c.
 
+78
+79
+80
+81
+82
+
 les candidats à l’instruction pour un grade supérieur ou pour une nouvelle
 fonction;
 
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5099).
+
+23
+
+512.21
 Art. 43
+
+Instruction
 
 Proposition
 
@@ -1507,41 +1818,21 @@ proposition.
 3 Elle est annulée si un candidat ne remplit plus les conditions en vue d’un avance-
 
 ment ou d’une prise de fonction.
-
-64
-65
-66
-67
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
-
-Obligations militaires
-
 Art. 44
-
-512.21
 
 Procédure
 
 1 Les qualifications sont notifiées oralement et par écrit après leur approbation par
 
 un organe supérieur. Si une approbation préalable est impossible, les éventuelles
-modifications devront faire l’objet d’une nouvelle notification.68
+modifications devront faire l’objet d’une nouvelle notification.83
 1bis Avant de remettre une proposition, le commandant compétent attendra que
 l’Etat-major de conduite de l’armée ait confirmé par écrit que toutes les conditions
 sont remplies sur la base des éclaircissements effectués conformément aux art. 46,
-57 et 66, al. 1.69
+57 et 66, al. 1.84
 2 Une qualification approuvée ne peut pas être modifiée ultérieurement; une proposi-
 
-tion peut cependant être annulée.70
+tion peut cependant être annulée.85
 3 Le chef de l’armée édicte des directives concernant les détails de la procédure en
 
 matière de qualification et de proposition en ce qui concerne les militaires et le personnel militaire.
@@ -1566,7 +1857,25 @@ l’effectif réglementaire (affectation).
 3 Les attributions et affectations sont décidées par le chef de l’armée, sur proposition
 
 du service compétent.
-Art. 4671
+
+83
+84
+85
+
+24
+
+Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+Introduit par le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+
+Obligations militaires
+
+Art. 4686
+
+512.21
 
 Incorporation
 
@@ -1576,28 +1885,9 @@ Incorporation
 vantes doivent être remplies:
 a.
 
-68
-69
-70
-71
-
 le besoin de l’armée est prouvé;
 
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-Introduit par le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5971).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-
-21
-
-512.21
-
-Instruction
-
-b.72 le militaire est apte et compétent pour l’exercice de cette fonction et a en
+b.87 le militaire est apte et compétent pour l’exercice de cette fonction et a en
 particulier les connaissances orales et écrites requises d’une deuxième langue officielle. Les supérieurs doivent pouvoir se faire comprendre dans les
 langues officielles des subordonnés.
 c.
@@ -1621,7 +1911,7 @@ tion de base ou qui ont suivi une telle instruction dans le cadre de leur activi
 5 Les services d’instruction selon l’appendice 4 sont également considérés comme
 
 étant accomplis si un autre service d’instruction ou une autre instruction au contenu
-identique ou très semblable ont été effectués. L’état-major de conduite de l’armée
+identique ou très semblable ont été effectués. L’Etat-major de conduite de l’armée
 décide sur ordre du supérieur compétent.
 6 Des sous-officiers ou des officiers peuvent exceptionnellement être incorporés
 
@@ -1631,20 +1921,33 @@ représentant ou ad intérim dans une fonction d’un grade plus élevé.
 7 L’incorporation des officiers généraux peut avoir lieu uniquement avec l’accord du
 
 chef du DDPS. Le chef de l’armée édicte des directives concernant les détails administratifs de la procédure d’incorporation.
-Art. 4773
+Art. 4788
 
 Cadres en instruction
 
-1 Jusqu’à l’achèvement de leur instruction, les sous-officiers supérieurs des états-
+1 Jusqu’à l’achèvement de leur instruction, les sous-officiers supérieurs des Etats-
 
 majors et les officiers sont incorporés en qualité de cadre en instruction; ils restent à
 disposition du corps de troupe ou de la Grande Unité où ils étaient incorporés.
+
+86
+87
+88
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+
+25
+
+512.21
+
+Instruction
+
 2 Demeurent réservés:
-
-72
-73
-
-22
 
 a.
 
@@ -1655,16 +1958,7 @@ b.
 le maintien volontaire dans un corps de troupe ou une Grande Unité où ils
 étaient incorporés.
 
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-
-Obligations militaires
-
 Art. 48
-
-512.21
 
 Exercice d’une fonction en remplacement
 
@@ -1689,7 +1983,7 @@ s’il donne son accord par écrit;
 
 b.
 
-s’il a accompli au moins la première partie du stage de formation d’étatmajor ou du stage de formation de commandement nécessaire pour l’avancement, et
+s’il a accompli au moins la première partie du stage de formation d’Etatmajor ou du stage de formation de commandement nécessaire pour l’avancement, et
 
 c
 
@@ -1699,7 +1993,7 @@ qui suivent la prise de fonction.
 
 2 Les sous-officiers et les officiers qui ne terminent pas leur instruction en l’espace
 
-de deux ans sont incorporés comme cadres en instruction par l’état-major de conduite de l’armée en qualité de cadre.
+de deux ans sont incorporés comme cadres en instruction par l’Etat-major de conduite de l’armée en qualité de cadre.
 3 Si un aide de commandement ayant le grade de capitaine prend en charge un com-
 
 mandement d’unité, tous les services d’avancement doivent alors impérativement
@@ -1709,30 +2003,32 @@ impossible.
 
 droit à une attribution définitive ou à une convocation au service d’instruction pour
 un grade plus élevé ou pour une nouvelle fonction.
-5 L’attribution de la fonction de sous-chef d’état-major ad interim aux officiers
+5 L’attribution de la fonction de sous-chef d’Etat-major ad interim aux officiers
 
-d’état-major général est possible aux conditions suivantes:
+d’Etat-major général est possible aux conditions suivantes:
+
+26
+
 a.
 
-les officiers d’état-major général qui ont accompli le stage de formation
-d’état-major général IV peuvent être incorporés comme sous-chefs d’étatmajor ad interim dans l’état-major d’une Grande Unité s’ils sont encore trop
+les officiers d’Etat-major général qui ont accompli le stage de formation
+d’Etat-major général IV peuvent être incorporés comme sous-chefs d’Etatmajor ad interim dans l’Etat-major d’une Grande Unité s’ils sont encore trop
 jeunes pour être promus;
 
 b.
 
-les officiers d’état-major général qui ont dirigé un bataillon ou un groupe
-pendant au moins trois ans peuvent être incorporés comme sous-chefs d’étatmajor ad interim dans l’état-major d’une Grande Unité pour autant qu’ils se
-soient engagés par écrit auprès du commandant de la Grande Unité ou du
+les officiers d’Etat-major général qui ont dirigé un bataillon ou un groupe
+pendant au moins trois ans peuvent être incorporés comme sous-chefs
 
-23
+Obligations militaires
 
 512.21
 
-Instruction
-
-supérieur de même niveau à accomplir le stage de formation d’état-major
-général IV dans un délai de deux ans à partir de l’attribution de la fonction.74
-Art. 5075
+d’Etat-major ad interim dans l’Etat-major d’une Grande Unité pour autant
+qu’ils se soient engagés par écrit auprès du commandant de la Grande Unité
+ou du supérieur de même niveau à accomplir le stage de formation d’Etatmajor général IV dans un délai de deux ans à partir de l’attribution de la
+fonction.89
+Art. 5090
 
 Durée de l’exercice d’une fonction
 
@@ -1774,7 +2070,7 @@ a.
 
 b.
 
-36 ans pour les adjudants d’état-major;
+36 ans pour les adjudants d’Etat-major;
 
 c.
 
@@ -1787,28 +2083,26 @@ d.
 4 L’exercice d’une fonction dans la réserve dure au moins quatre ans pour les capi-
 
 taines et les officiers supérieurs, sous réserve de l’atteinte de la limite d’âge selon
-l’art. 13 LAAM ou d’une réincorporation dans l’armée active. 76
-5 Les officiers incorporés dans la réserve peuvent être réincorporés dans l’armée
+l’art. 13 LAAM ou d’une réincorporation dans l’armée active. 91
 
-active seulement avec l’accord écrit de la personne concernée. 77
-74
-75
-76
-
-24
+89
+90
 
 Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
 
-Obligations militaires
+27
 
 512.21
 
-6 Le présent article ne s’applique pas aux officiers spécialistes. 78
+Instruction
+
+5 Les officiers incorporés dans la réserve peuvent être réincorporés dans l’armée
+
+active seulement avec l’accord écrit de la personne concernée. 92
+6 Le présent article ne s’applique pas aux officiers spécialistes. 93
 
 Section 2
 
@@ -1840,13 +2134,21 @@ fonction lors d’un cours de cinq jours au plus.
 2 Le cours d’introduction est organisé par les commandants des Grandes Unités res-
 
 ponsables des formations dans lesquelles les officiers spécialistes seront incorporés.
-Art. 5379
+Art. 5394
 
 Retrait de la fonction d’officier
 
 Si un officier spécialiste n’exerce plus la fonction d’officier, la nomination au rang
 d’officier spécialiste ne demeure pas acquise s’il a été promu sur la base d’une
 activité professionnelle qu’il n’exerce plus et:
+
+91
+92
+93
+94
+
+28
+
 a.
 
 qu’il a exercé la fonction d’officier pendant moins de six ans, ou
@@ -1855,37 +2157,30 @@ b.
 
 qu’il renonce volontairement à la fonction d’officier.
 
-Section 3
-
-Nomination à la fonction d’aumônier
-
-Art. 5480
-
-Conditions
-
-1 Les conditions suivantes doivent être remplies pour la nomination à la fonction
-
-d’aumônier:
-77
-78
-79
-80
-
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
 
-25
+Obligations militaires
+
+Section 3
+
+Nomination à la fonction d’aumônier
+
+Art. 5495
+
+Conditions
 
 512.21
 
-Instruction
+1 Les conditions suivantes doivent être remplies pour la nomination à la fonction
 
+d’aumônier:
 a.
 
 l’aptitude au service militaire;
@@ -1943,31 +2238,31 @@ Art. 56
 
 doivent accomplir un service probatoire en occupant la même fonction au sein d’une
 autre formation dans le délai d’une année.
+95
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+
+29
+
+512.21
+
+Instruction
+
 2 Le service compétent ordonne l’accomplissement du service probatoire; le militaire
 
 concerné et le commandant de l’autre formation sont clairement informés du statut
 du service probatoire.
 3 Si le service probatoire confirme l’incapacité ou si l’intérêt de la troupe impose un
 retrait immédiat de la fonction, le service compétent demande à l’Etat-major de
-conduite de l’armée de statuer sur l’attribution d’une nouvelle fonction.81
-81
-
-26
-
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-
-Obligations militaires
-
-512.21
-
-4 ... 82
+conduite de l’armée de statuer sur l’attribution d’une nouvelle fonction.96
+4 ... 97
 
 Chapitre 3
 
 Promotion
 
-Art. 5783
+Art. 5798
 
 Principes
 
@@ -1979,7 +2274,7 @@ a.
 
 le besoin de l’armée est prouvé;
 
-b.84 le militaire est apte et compétent pour l’exercice de la fonction en rapport
+b.99 le militaire est apte et compétent pour l’exercice de la fonction en rapport
 avec le grade supérieur et a en particulier les connaissances orales et écrites
 requises d’une deuxième langue officielle.
 c.
@@ -2004,8 +2299,29 @@ tion de base ou qui ont suivi une telle instruction dans le cadre de leur activi
 5 Les services d’instruction selon l’appendice 4 sont également considérés comme
 
 étant accomplis si un autre service d’instruction ou une autre instruction au contenu
-identique ou très semblable ont été effectués. L’état-major de conduite de l’armée
+identique ou très semblable ont été effectués. L’Etat-major de conduite de l’armée
 décide sur ordre du supérieur compétent.
+
+96
+97
+98
+99
+
+30
+
+Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+Abrogé par le ch. I 10 de l’O du 3 déc. 2010, avec effet au 1er janv. 2011
+(RO 2010 5971).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+
+Obligations militaires
+
+512.21
+
 6 Les promotions du personnel militaire sont régies par la fonction professionnelle
 
 indépendamment de la fonction de milice; le chef de l’armée décide au cas par cas
@@ -2017,27 +2333,9 @@ Promotions aux grades d’appointé et d’appointé-chef
 1 Les soldats dont les qualifications sont très bonnes ou excellentes peuvent être
 
 promus au grade d’appointé.
-
-82
-83
-84
-
-Abrogé par le ch. I 10 de l’O du 3 déc. 2010, avec effet au 1er janv. 2011
-(RO 2010 5971).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-
-27
-
-512.21
-
-Instruction
-
 2 Dans les services d’instruction des formations, les soldats ou appointés exerçant les
-fonctions suivantes et dont les qualifications sont très bonnes ou excellentes, peuvent être promus au grade d’appointé-chef:
 
+fonctions suivantes et dont les qualifications sont très bonnes ou excellentes, peuvent être promus au grade d’appointé-chef:
 a.
 
 spécialiste à l’échelon de l’unité (chef du matériel, des munitions, etc.);
@@ -2069,7 +2367,7 @@ Promotion au grade de sergent-chef
 
 1 Après avoir réussi l’avancement, les sergents qui ont obtenu de très bonnes ou
 
-d’excellentes qualifications peuvent être promus au grade de sergent-chef.85
+d’excellentes qualifications peuvent être promus au grade de sergent-chef.100
 2 Le nombre de sergents-chefs par formation ne doit pas dépasser l’effectif réel des
 
 chefs de section incorporés.
@@ -2085,32 +2383,27 @@ sous-officier
 
 d’adjudant sous-officier après avoir accompli le stage d’instruction de base de
 l’école des sous-officiers de carrière de l’armée.
-2 …86
+2 …101
 
-Art. 6187
+100
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+101 Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6751).
+
+31
+
+512.21
+
+Instruction
+
+Art. 61102
 
 Promotion au grade d’officier supérieur
 
 1 La promotion au grade d’officier supérieur n’est possible qu’après avoir revêtu un
 
 grade d’officier pendant huit ans au moins.
-
-85
-86
-87
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-
-Obligations militaires
-
-512.21
-
 2 Les anciens chefs de section de la logistique ne peuvent pas être promus au grade
 
 d’officier supérieur qu’après avoir revêtu un grade d’officier pendant cinq ans au
@@ -2134,13 +2427,13 @@ fonction, une promotion pour le grade immédiatement supérieur est possible au 
 tôt quatre ans après avoir revêtu le grade inférieur.
 2 Pour les fonctions d’aide au commandement, la promotion des capitaines et des
 
-officiers supérieurs est admise uniquement au grade immédiatement supérieur.88
+officiers supérieurs est admise uniquement au grade immédiatement supérieur.103
 3 Pour les promotions en vertu du présent article, l’assentiment écrit du militaire
 
-concerné est nécessaire avant l’octroi de la proposition.89
-4 Les officiers d’état-major général, les cadres en formation et les officiers spécia-
+concerné est nécessaire avant l’octroi de la proposition.104
+4 Les officiers d’Etat-major général, les cadres en formation et les officiers spécia-
 
-listes ne peuvent pas être promus ou nommés selon les termes du présent article.90
+listes ne peuvent pas être promus ou nommés selon les termes du présent article.105
 Art. 63
 
 Attribution du grade pour une durée limitée
@@ -2148,7 +2441,16 @@ Attribution du grade pour une durée limitée
 1 Le chef de l’armée peut attribuer, pour la durée d’un séjour à l’étranger dans le
 
 cadre d’un engagement, le grade nécessaire sauf le grade d’officier général aux
-personnes qui, sur mandat de la Confédération, exercent à l’étranger:91
+personnes qui, sur mandat de la Confédération, exercent à l’étranger:106
+
+102
+103
+104
+105
+106
+
+32
+
 a.
 
 une charge ou une fonction particulière en rapport avec la défense nationale;
@@ -2161,33 +2463,25 @@ c.
 
 un engagement dans le cadre d’une opération en faveur du maintien de la
 paix.
-
-2 Le Conseil fédéral peut attribuer à des officiers le grade d’officier général pour une
-
-durée limitée s’ils exercent une fonction particulière en Suisse et à l’étranger ou s’ils
-accomplissent une mission particulière sur mandat de la Confédération. 92
-
-88
-89
-90
-91
-92
-
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
 Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319). Nouvelle teneur selon le
 ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4291 5887).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
 
-29
+Obligations militaires
 
 512.21
 
-Instruction
+2 Le Conseil fédéral peut attribuer à des officiers le grade d’officier général pour une
 
+durée limitée s’ils exercent une fonction particulière en Suisse et à l’étranger ou s’ils
+accomplissent une mission particulière sur mandat de la Confédération. 107
 3 Les personnes concernées reprennent leur grade initial dès que leur engagement est
 
 terminé.
@@ -2224,7 +2518,7 @@ pour les grades d’officier de capitaine à colonel: le chef de l’armée;
 
 c.
 
-pour tous les autres grades: l’état-major de conduite de l’armée.
+pour tous les autres grades: l’Etat-major de conduite de l’armée.
 
 Titre 5
 
@@ -2236,8 +2530,8 @@ Principes
 
 1 Les militaires dont la situation personnelle est irrégulière ont besoin de l’autorisa-
 
-tion de l’Etat-major de conduite de l’armée pour:93
-a.94 accomplir un service d’instruction de base;
+tion de l’Etat-major de conduite de l’armée pour:108
+a.109 accomplir un service d’instruction de base;
 b.
 
 revêtir une nouvelle fonction;
@@ -2246,11 +2540,26 @@ c.
 
 être promu.
 
-2 L’état-major de conduite de l’armée peut en outre:
+2 L’Etat-major de conduite de l’armée peut en outre:
 
 a.
 
 ordonner un changement d’incorporation;
+
+107
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+108 Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+109 Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+
+33
+
+512.21
+
+Instruction
 
 b.
 
@@ -2262,22 +2571,8 @@ prendre des mesures préventives.
 
 3 Sont considérés comme situation personnelle irrégulière:
 
-93
-94
-
-30
-
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-
-Obligations militaires
-
-512.21
-
-a.95 une procédure pénale en cours concernant un crime ou un délit;
-b.96 une condamnation pour un crime ou un délit à une peine privative de liberté,
+a.110 une procédure pénale en cours concernant un crime ou un délit;
+b.111 une condamnation pour un crime ou un délit à une peine privative de liberté,
 à une peine pécuniaire, à un travail d’intérêt général ou à une mesure entraînant une privation de liberté;
 c.
 
@@ -2287,23 +2582,26 @@ d.
 
 une faillite en cours;
 
-dbis.97 les motifs d’empêchement de la remise de l’arme personnelle;
+dbis.112 les motifs d’empêchement de la remise de l’arme personnelle;
 e.
 
 autres circonstances remettant en question l’aptitude du militaire concerné à
 revêtir sa fonction actuelle ou une autre fonction prévue.
 
-4 L’état-major de conduite de l’armée est autorisé à rechercher des compléments
+4 L’Etat-major de conduite de l’armée est autorisé à rechercher des compléments
 
 d’information auprès de tiers. L’autorisation du militaire est requise dans les cas
 prévus à l’al. 3, let. e.
-Art. 6798
+Art. 67113
 
 Condamnation
 
 1 L’autorisation selon l’art. 66, al. 1, peut être délivrée à une personne condamnée
 
 par un jugement exécutoire à:
+
+110
+
 a.
 
 une peine pécuniaire allant jusqu’à 30 jours-amende ou à un travail d’intérêt
@@ -2322,44 +2620,36 @@ une peine pécuniaire ferme de plus de 30 jours-amende, à une peine privative d
 ou à une mesure entraînant une privation de liberté: au plus tôt cinq ans
 après l’exécution de la sanction;
 
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+111 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+112 Introduite par le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+113 Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+
+34
+
+Obligations militaires
+
 d.
 
+512.21
+
 des peines ou à des mesures relevant du droit pénal des mineurs du 20 juin
-200399: exceptionnellement après un examen au cas par cas.
+2003114: exceptionnellement après un examen au cas par cas.
 
 2 L’Etat-major de conduite de l’armée veille à une pratique uniforme en matière de
 
 décisions.
-
-95
-96
-97
-98
-99
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Introduite par le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO
-2010 5971).
-Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-RS 311.1
-
-31
-
-512.21
-
-Instruction
-
 Art. 68
 
 Promotion rétroactive
 
 1 Le candidat peut être promu rétroactivement à la date prévue initialement:
 
-a.100 lorsque la procédure pénale concernant un crime ou un délit est suspendue
+a.115 lorsque la procédure pénale concernant un crime ou un délit est suspendue
 ou qu’il y a acquittement;
 b.
 
@@ -2374,7 +2664,7 @@ lorsque la faillite a été révoquée.
 
 être promu au plus tôt qu’une fois la suspension prononcée.
 
-Titre 6101
+Titre 6116
 
 Non-recrutement, exclusion de l’armée, dégradation
 
@@ -2409,7 +2699,24 @@ conduite de l’armée se prononce également sur une dégradation éventuelle.
 3 Il veille à une pratique uniforme en matière de décisions.
 4 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative102.
+administrative117.
+
+114
+115
+
+RS 311.1
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+116 Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+117 RS 172.021
+
+35
+
+512.21
+
+Instruction
+
 Art. 69a
 
 Dégradation
@@ -2417,9 +2724,6 @@ Dégradation
 1 L’Etat-major de conduite de l’armée décide au cas par cas de l’étendue de la
 
 dégradation d’un militaire. Il se fonde notamment sur:
-
-100
-
 a.
 
 les actes, la réputation, le grade et la fonction de la personne concernée;
@@ -2427,18 +2731,6 @@ les actes, la réputation, le grade et la fonction de la personne concernée;
 b.
 
 les droits des tiers;
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-101 Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5971).
-102 RS 172.021
-
-32
-
-Obligations militaires
-
-512.21
 
 c.
 
@@ -2461,7 +2753,7 @@ l’armée sans les honneurs et après avoir été déchue de tout grade.
 décisions.
 5 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative103.
+administrative118.
 
 Titre 7
 Chapitre 1
@@ -2474,12 +2766,12 @@ Art. 70
 Demandes
 
 Les demandes d’exemption doivent être présentées par écrit, au moyen des formules
-prescrites, à l’état-major de conduite de l’armée.
+prescrites, à l’Etat-major de conduite de l’armée.
 Art. 71
 
 Changement d’activité
 
-1 Le service qui a traité la demande d’exemption doit annoncer à l’état-major de
+1 Le service qui a traité la demande d’exemption doit annoncer à l’Etat-major de
 
 conduite de l’armée, dans un délai de 14 jours, tout changement d’activité de la personne exemptée du service.
 2 Si la personne exemptée du service n’est pas réincorporée dans l’armée, elle est
@@ -2489,10 +2781,21 @@ Art. 72
 
 Compétences
 
-1 L’état-major de conduite de l’armée se prononce sur les demandes et fixe la date
+1 L’Etat-major de conduite de l’armée se prononce sur les demandes et fixe la date
 
 du début de l’exemption du service militaire.
 2 Il contrôle les personnes exemptées du service.
+
+118
+
+36
+
+RS 172.021
+
+Obligations militaires
+
+512.21
+
 3 Il peut faire édicter des actes relatifs à ces contrôles, procéder à des inspections et
 
 auditionner des témoins.
@@ -2501,18 +2804,7 @@ auditionner des témoins.
 du service n’est plus exercée.
 5 La procédure est définie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative104.
-103
-104
-
-RS 172.021
-RS 172.021
-
-33
-
-512.21
-
-Instruction
+administrative119.
 
 Chapitre 2
 
@@ -2520,7 +2812,7 @@ Membres de l’Assemblée fédérale selon l’art. 17 LAAM
 
 Art. 73
 Les membres de l’Assemblée fédérale astreints au service militaire qui n’accomplissent pas ou que partiellement un service d’instruction pour assister à une session
-ou à une séance l’annoncent par écrit, le plus tôt possible, à l’état-major de conduite
+ou à une séance l’annoncent par écrit, le plus tôt possible, à l’Etat-major de conduite
 de l’armée.
 
 Chapitre 3
@@ -2539,12 +2831,16 @@ est exercée en moyenne pendant 35 heures au moins par semaine.
 
 exercer l’activité indispensable en question, à l’exception de l’accomplissement de
 l’école de recrues de police et du cours d’introduction I des gardes-frontières.
-Art. 74a105
+Art. 74a120
 
 Accomplissement de l’école de recrues
 
 L’école de recrues est considérée comme accomplie en application de l’art. 18, al. 5,
 LAAM lorsque:
+
+119
+120
+
 a.
 
 les conditions de l’art. 24, al. 5, sont remplies, ou
@@ -2554,6 +2850,16 @@ b.
 qu’un avancement militaire a déjà débuté et que l’accomplissement de
 l’école de recrues peut être exclu avant l’âge de 26 ans révolus.
 
+RS 172.021
+Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+
+37
+
+512.21
+
+Instruction
+
 Art. 75
 
 Ecclésiastiques
@@ -2562,22 +2868,11 @@ Sont considérés comme ecclésiastiques au sens de l’art. 18, al. 1, let. b, 
 personnes qui:
 a.
 
-105
-
-34
-
 sont des théologiens protestants ou membres d’une Eglise évangélique libre,
 ordonnés ou consacrés, et qui, de par leur installation, revêtent un ministère
 ecclésiastique reconnu par la Fédération des Eglises protestantes de la Suisse, par une de ses Eglises membres ou par une des Eglises membres de la
 Fédération d’Eglises et oeuvres évangéliques en Suisse; les ecclésiastiques
 qui assument un enseignement ne sont pas exemptés;
-
-Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-
-Obligations militaires
-
-512.21
 
 b.
 
@@ -2614,35 +2909,31 @@ Santé publique
 
 considérées comme infrastructures médicales de la santé publique selon
 l’art. 18, al. 1, let. c, LAAM, les institutions mentionnées dans l’art. 39, al. 1, de la
-loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)106, ainsi que le service de transfusion sanguine de la Croix-Rouge suisse.
+loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)121, ainsi que le service de transfusion sanguine de la Croix-Rouge suisse.
 2 Sont considérés comme personnel indispensable pour assurer l’exploitation de ces
 
 institutions:
 a.
+121
+
+38
 
 les directeurs, les administrateurs d’hôpitaux et les chefs d’exploitation;
+RS 832.10
 
-b.107 les médecins-chefs et les médecins-adjoints (sans les chefs de clinique ni les
+Obligations militaires
+
+512.21
+
+b.122 les médecins-chefs et les médecins-adjoints (sans les chefs de clinique ni les
 médecins-assistants), les dentistes (pour autant qu’ils aient suivi une formation de chirurgien maxillo-facial) et les pharmaciens;
 c.
-
-106
-107
 
 les infirmiers et les infirmières titulaires d’un diplôme professionnel délivré
 ou reconnu par la Croix-Rouge suisse, par la Société suisse de psychiatrie ou
 par l’autorité cantonale de la santé publique;
 
-RS 832.10
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-
-35
-
-512.21
 d.
-
-Instruction
 
 les spécialistes en soins médicaux et les spécialistes médico-techniciens titulaires d’un diplôme universitaire ou d’un diplôme professionnel reconnu par
 l’autorité cantonale de la santé publique.
@@ -2656,7 +2947,7 @@ Sont exemptés du service militaire:
 a.
 
 les membres des services de sauvetage qui, conformément à l’art. 56 de
-l’ordonnance du 27 juin 1995 sur l’assurance maladie108 (OAMal), exercent
+l’ordonnance du 27 juin 1995 sur l’assurance maladie123 (OAMal), exercent
 une fonction au sens de l’art. 76 ou les sauveteurs titulaires d’un diplôme
 fédéral reconnu;
 
@@ -2692,6 +2983,18 @@ b.
 
 les personnes engagées dans les services de sécurité ou chargées de la surveillance directe des détenus.
 
+122
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+123 RS 832.102
+
+39
+
+512.21
+
+Instruction
+
 Art. 79
 
 Services postaux, entreprises de télécommunication et entreprises
@@ -2701,30 +3004,20 @@ de transport concessionnaires
 
 a.
 
-108
-
-36
-
 services postaux: les exploitations et l’administration postales de La Poste
 suisse;
 
-RS 832.102
-
-Obligations militaires
-
 b.
-
-512.21
 
 entreprise de télécommunication: Swisscom SA en tant que fournisseur principal;
 
-c.109 entreprises de transport concessionnaires de la Confédération: toutes les
+c.124 entreprises de transport concessionnaires de la Confédération: toutes les
 entreprises de transport concessionnaires telles que les entreprises de chemins de fer, de funiculaires, de trolleybus, d’autobus et de navigation ainsi
 que les entreprises de chemins de fer qui assurent régulièrement le transport
 de marchandises sur la base d’une autorisation d’accès au réseau suisse
 conformément à l’art. 9a de la loi du 20 décembre 1957 sur les chemins de
-fer110;
-d.111 employés indispensables pour la coopération nationale en matière de sécurité
+fer125;
+d.126 employés indispensables pour la coopération nationale en matière de sécurité
 dans des situations extraordinaires: les personnes qui assurent dans de telles
 situations le bon fonctionnement du service postal, de l’accès aux télécommunications et l’accomplissement des missions des entreprises de transport
 concessionnaires; le trafic d’excursion n’est pas pris en compte dans l’évaluation des prestations.
@@ -2734,13 +3027,28 @@ Poste suisse, Swisscom SA et le Département fédéral de l’environnement, des
 3 Les personnes indispensables des services postaux selon l’al. 1, let. a, sont exemp-
 
 tées du service au plus tôt l’année civile de leurs 31 ans.
-Art. 80112
+Art. 80127
+
+124
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+125 RS 742.101
+126 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+127 Abrogé par le ch. I de l’O du 9 nov. 2005, avec effet au 1er janv. 2006 (RO 2005 5099).
+
+40
+
+Obligations militaires
+
+512.21
 
 Chapitre 4
 Affectation à la protection civile ou à d’autres domaines de la
-coopération nationale en matière de sécurité113
+coopération nationale en matière de sécurité128
 Section 1
-Affectation selon l’art. 61 LAAM114
+Affectation selon l’art. 61 LAAM129
 Art. 81
 
 Principe
@@ -2751,31 +3059,9 @@ mises à la disposition de la protection civile, des organes civils de conduite 
 Confédération et des cantons, ainsi qu’à la disposition des bases de sapeurs-pompiers comme cadres ou comme spécialistes, lorsque:
 a.
 
-109
-110
-111
-112
-113
-114
-
 ces personnes sont âgées de 30 ans au moins;
 
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-RS 742.101
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-Abrogé par le ch. I de l’O du 9 nov. 2005, avec effet au 1er janv. 2006 (RO 2005 5099).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-
-37
-
-512.21
-
-Instruction
-
-b.115 l’effectif nécessaire de la fonction qu’ils exercent dans leur formation
+b.130 l’effectif nécessaire de la fonction qu’ils exercent dans leur formation
 d’incorporation est atteint;
 2 Ne sont pas disponibles:
 
@@ -2798,7 +3084,7 @@ a.
 
 dans la protection civile: les personnes astreintes à la protection civile selon
 l’art. 2 de l’ordonnance du 9 décembre 2003 concernant les fonctions, les
-grades et la solde dans la protection civile (OFS)116;
+grades et la solde dans la protection civile (OFS)131;
 
 b.
 
@@ -2811,7 +3097,23 @@ dans les bases de sapeurs-pompiers: les personnes exerçant une fonction
 mentionnée à l’art. 77, let. c, et accomplissant au moins 20 jours de service
 par année dans cette fonction.
 
-Section 2117
+128
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+129 Introduit par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+130 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4291 5887).
+131 RS 520.112
+
+41
+
+512.21
+
+Instruction
+
+Section 2132
 Dispense et mise en congé du service d’appui et du service actif selon
 l’art. 145 LAAM
 Art. 82a
@@ -2841,19 +3143,6 @@ si les besoins de l’armée le permettent.
 
 3 Une dispense est accordée seulement:
 
-115
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887).
-116 RS 520.112
-117 Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-
-38
-
-Obligations militaires
-
-512.21
-
 a.
 
 si la tâche importante doit être effectuée pendant toute la durée du service;
@@ -2874,6 +3163,11 @@ Art. 82b
 Tâches importantes
 
 Sont considérées comme tâches importantes les activités:
+
+132
+
+42
+
 a.
 
 pour lesquelles une exemption du service serait accordée en vertu de l’art. 18
@@ -2896,6 +3190,13 @@ des infrastructures médicales de la santé publique;
 e.
 
 des services de sauvetage des personnes;
+
+Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5319).
+
+Obligations militaires
+
+512.21
 
 f.
 
@@ -2936,13 +3237,8 @@ de l’armée.
 2 La demande de dispense doit être adressée le plus tôt possible, mais au plus tard
 
 sept jours après la convocation à un service d’appui ou à un service actif. La
-demande de congé doit être présentée dès que les raisons qui la motivent sont connues.
-39
-
-512.21
-
-Instruction
-
+demande de congé doit être présentée dès que les raisons qui la motivent sont
+connues.
 3 La convocation reste dans tous les cas valable jusqu’à ce que la demande fasse
 
 l’objet d’une décision exécutoire.
@@ -2971,6 +3267,12 @@ Exécution
 Art. 83
 Le DDPS édicte les actes d’exécution nécessaires et exécute la présente ordonnance.
 
+43
+
+512.21
+
+Instruction
+
 Chapitre 2
 
 Abrogation et modification du droit en vigueur
@@ -2980,55 +3282,76 @@ Art. 84
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-118
-119
-120
-121
-
-40
-
 a.
 
 l’ordonnance du 20 septembre 1999 concernant la durée du service militaire,
 les services d’instruction ainsi que l’avancement et les mutations dans
-l’armée118;
+l’armée133;
 
 b.
 
-l’ordonnance du 18 octobre 1995 concernant l’exemption du service militaire119;
+l’ordonnance du 18 octobre 1995 concernant l’exemption du service militaire134;
 
 c.
 
 l’ordonnance du 25 octobre 1995 concernant l’affectation de militaires dans
-des domaines civils de la défense générale120;
+des domaines civils de la défense générale135;
 
 d.
 
 l’ordonnance du 27 février 1985 concernant le cours d’introduction relatif au
-système de direction des feux de l’artillerie Fargo 83121.
-
-[RO 1999 2903, 2001 190 2197 annexe ch. II 7, 2002 723 appendice 2 ch. 4]
-[RO 1995 5302, 1997 2779 ch. II 31, 1999 1545]
-[RO 1995 5190]
-[RO 1985 283]
-
-Obligations militaires
+système de direction des feux de l’artillerie Fargo 83136.
 
 Art. 85
 
-512.21
-
 Modification du droit en vigueur
 
-…122
+…137
 
 Chapitre 3
 
 Dispositions transitoires
 
-Art. 86 à 88123
-Art. 88a124
+Art. 86138
+
+Service au sein de l’administration militaire
+
+Des services peuvent être accomplis en vertu de l’art. 15a, al. 3, entre l’entrée en
+vigueur de la modification du 1er juin 2012 et le 31 décembre 2013:
+
+133
+134
+135
+136
+137
+138
+
+44
+
+a.
+
+lorsque l’avis de service ou la convocation au service est antérieur à l’entrée
+en vigueur de la modification du 1er juin 2012; ou
+
+b.
+
+lorsqu’il n’est plus possible de renoncer à un service planifié avant l’entrée
+en vigueur de la modification du 1er juin 2012.
+
+[RO 1999 2903, 2001 190 2197 annexe ch. II 7, 2002 723 appendice 2 ch. 4]
+[RO 1995 5302, 1997 2779 ch. II 31, 1999 1545]
+[RO 1995 5190]
+[RO 1985 283]
+La mod. peut être consultée au RO 2003 4609.
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3415).
+
+Obligations militaires
+
+512.21
+
+Art. 87 à 88139
+Art. 88a140
 
 Art. 89
 
@@ -3044,22 +3367,20 @@ Entrée en vigueur
 Art. 90
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-122
-123
+139
 
-La modification peut être consultée au RO 2003 4609.
 Abrogés par le ch. I de l’O du 19 août 2009, avec effet au 1er janv. 2010
 (RO 2009 4291 5887).
-124 Introduit par le ch. I de l’O du 21 nov. 2007 (RO 2007 6751). Abrogé par le ch. I de l’O
+140 Introduit par le ch. I de l’O du 21 nov. 2007 (RO 2007 6751). Abrogé par le ch. I de l’O
 du 19 août 2009, avec effet au 1er janv. 2010 (RO 2009 4291 5887).
 
-41
+45
 
 512.21
 
 Instruction
 
-Appendice 1125
+Appendice 1141
 (art. 3)
 
 Définitions et abréviations
@@ -3076,10 +3397,10 @@ des médecins et du reste du personnel médical.
 Aides de commandement
 (aides cdmt)
 
-Of EMG incorporés dans des états-majors et
+Of EMG incorporés dans des Etats-majors et
 autres officiers chargés d’un domaine
 technique particulier (chefs de service), des
-sous-officiers supérieurs des états-majors
+sous-officiers supérieurs des Etats-majors
 (adjudant EM, adjudant-major et adjudantchef) ainsi que des officiers affectés.
 
 Cadres
@@ -3098,11 +3419,11 @@ Cours d’entraînement (C entr)
 
 Sert au maintien et à l’amélioration du savoirfaire dans certains domaines techniques.
 
-Cours d’état-major (C EM)
+Cours d’Etat-major (C EM)
 
 Sert à la préparation des services d’instruction
 des formations ainsi qu’à l’entraînement des
-états-majors des Grandes Unités.
+Etats-majors des Grandes Unités.
 
 Cours de base (CB)
 
@@ -3125,9 +3446,9 @@ Service d’instruction de base pour les cadres
 dans le domaine de la médecine, de la
 médecine dentaire et de la pharmacie.
 
-125
+141
 
-42
+46
 
 Nouvelle teneur selon le ch. II de l’O du 21 nov. 2007 (RO 2007 6751). Mise à jour selon
 le ch. II de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4291
@@ -3204,14 +3525,14 @@ L’école centrale fait partie de la formation
 supérieure des cadres de l’armée. L’instruction
 de base des cadres supérieurs de milice constitue la principale tâche de l’EC. Elle regroupe
 les écoles suivantes: stages de formation
-d’officiers, d’état-major, de
+d’officiers, d’Etat-major, de
 commandement et technique pour adjudants et
 officiers du renseignement. Elle est responsable respectivement partiellement responsable
 de la formation de conduite militaire des
 futures chefs de section et leurs remplaçants,
 des commandants d’unité et des aides de
 commandement.
-43
+47
 
 512.21
 
@@ -3232,13 +3553,13 @@ Service d’instruction de base pour dispenser au
 futur sous-officier l’instruction pour chef de
 groupe en fonction de l’arme.
 
-Ecole d’état-major général
+Ecole d’Etat-major général
 (E EMG)
 
 Service d’instruction de base (instruction de
 base: SFEM I-III; avancement: SFEM IV et V)
 d’officiers EMG et aides de commandements
-dans les états-majors des Grandes Unités et
+dans les Etats-majors des Grandes Unités et
 instruction collective et individuelle d’officiers
 EMG et aides de commandements des Grandes
 Unités.
@@ -3254,10 +3575,10 @@ Entraînement individuel (EI)
 Service spécial visant le maintien du niveau
 d’instruction.
 
-Exercice d’état-major (ex EM)
+Exercice d’Etat-major (ex EM)
 
 Exercice de formation à la collaboration entre
-les commandants et leurs états-majors.
+les commandants et leurs Etats-majors.
 
 Fonction-clé
 
@@ -3270,8 +3591,7 @@ de l’armée (FSCA)
 
 La FSCA comprend l’instruction centralisée
 (stages de formation d’officiers, de conduite,
-d’état-major et technique), l’école d’état-major
-général, l’Académie militaire à l’EPF de
+d’Etat-major et technique), l’école d’Etatmajor général, l’Académie militaire à l’EPF de
 Zurich, l’école de sous-officiers de carrière et
 le Centre d’entraînement tactique.
 
@@ -3294,7 +3614,7 @@ Transmission de fonctions d’officier à des
 militaires avec grades de la troupe et à des
 sous-officiers.
 
-44
+48
 
 512.21
 
@@ -3331,7 +3651,7 @@ Grande Unité ou service de même rang pour
 les services auxiliaires, chargé des affaires
 relatives au personnel et au contrôle de
 l’accomplissement de l’instruction.
-Les dispositions de l’état-major de conduite de
+Les dispositions de l’Etat-major de conduite de
 l’armée s’appliquent aux militaires qui ne sont
 pas incorporés dans des formations.
 
@@ -3340,7 +3660,7 @@ Service d’arbitrage
 
 Service accompli dans une direction
 d’exercice, destiné à observer et à évaluer les
-activités de la troupe et de l’état-major.
+activités de la troupe et de l’Etat-major.
 
 Service d’assistance à l’instruction
 (SAI)
@@ -3366,7 +3686,7 @@ d’instruction des formations (SIF), les services
 spéciaux (S spéc) et les services d’instruction
 complémentaire (SIC).
 
-45
+49
 
 512.21
 
@@ -3433,18 +3753,18 @@ cours technique.
 Services d’instruction
 des formations (SIF)
 
-Services accomplis dans le cadre d’un étatmajor ou d’une unité, y compris les travaux
+Services accomplis dans le cadre d’un Etatmajor ou d’une unité, y compris les travaux
 préparatoires et de licenciement, également en
 dehors de la troupe.
 
 Sous-officiers supérieurs des
-états-majors (sof sup EM)
+Etats-majors (sof sup EM)
 
 Sous-officiers supérieurs (adjudant EM,
 adjudant-major et adjudant-chef) incorporés
-dans des états-majors.
+dans des Etats-majors.
 
-46
+50
 
 512.21
 
@@ -3457,17 +3777,17 @@ futur sous-officier, sous-officier supérieur ou
 officier subalterne de consolider et d’approfondir dans la pratique, avant le service pratique (instruction en formation), le savoir-faire
 qu’il a acquis en matière de commandement.
 
-Stage de formation d’état-major
+Stage de formation d’Etat-major
 (SFEM)
 
 Service d’instruction de base pour les aides de
 commandement.
 
-Stage de formation d’état-major
+Stage de formation d’Etat-major
 général (SFEMG)
 
 Service d’instruction de base et d’avancement
-pour officiers d’état-major général.
+pour officiers d’Etat-major général.
 
 Stage de formation de commandement (SFC)
 
@@ -3524,28 +3844,28 @@ fém
 
 féminin
 
-Les abréviations figurant dans le règlement 52.2/II du 5 décembre 1997126 «Documents militaires – Abréviations» sont applicables pour le surplus.
+Les abréviations figurant dans le règlement 52.2/II du 5 décembre 1997142 «Documents militaires – Abréviations» sont applicables pour le surplus.
 
-126
+142
 
 Disponible auprès de l’Office fédéral des constructions et de la logistique, vente des
 publications fédérales, 3003 Berne.
 
-47
+51
 
 512.21
 
 Instruction
 
-Appendice 2127
+Appendice 2143
 (art. 4)
 
 Spécialistes
 Sont spécialistes:
 
-127
+143
 
-48
+52
 
 a.
 
@@ -3570,7 +3890,7 @@ tâches des organisations et des institutions susmentionnées;
 d.
 
 les personnes des fournisseurs de services de télécommunication et les personnes des exploitants de stations émettrices responsables de l’information
-au niveau national de la population par le biais de la radio, qui sont incorporées dans une fraction d’état-major de l’armée ou en qualité d’officier télécom;
+au niveau national de la population par le biais de la radio, qui sont incorporées dans une fraction d’Etat-major de l’armée ou en qualité d’officier télécom;
 
 e.
 
@@ -3592,7 +3912,7 @@ les personnes qui sont incorporées:
 1. comme officiers spécialistes,
 2. comme militaires avec un grade de troupe, de sous-officier, d’officier
 subalterne ou de capitaine de la justice militaire,
-3. dans des fonctions propres aux états-majors du Conseil fédéral ou du
+3. dans des fonctions propres aux Etats-majors du Conseil fédéral ou du
 quartier général de l’armée, à l’exception des fonctions des armes et des
 services auxiliaires,
 
@@ -3618,14 +3938,14 @@ une fonction similaire,
 i.
 
 les militaires engagés:
-1. dans l’état-major des Forces terrestres,
-2. dans des états-majors spécialistes des Forces terrestres,
-3. dans des états-majors spécialistes des Forces aériennes,
-4. dans les états-majors des ingénieurs,
+1. dans l’Etat-major des Forces terrestres,
+2. dans des Etats-majors spécialistes des Forces terrestres,
+3. dans des Etats-majors spécialistes des Forces aériennes,
+4. dans les Etats-majors des ingénieurs,
 5. dans l’Aumônerie de l’armée,
 6. dans le Service social de l’armée,
 7. comme juges ou juges suppléants du tribunal militaire,
-8. dans l’état-major spécialiste de l’instruction au management, à l’information et à la communication (MICA),
+8. dans l’Etat-major spécialiste de l’instruction au management, à l’information et à la communication (MICA),
 
 j.
 
@@ -3634,13 +3954,13 @@ ne peut pas être remplie correctement par des militaires astreints au service e
 qui ont donné leur accord pour prolonger volontairement la durée de leurs
 obligations militaires.
 
-49
+53
 
 512.21
 
 Instruction
 
-Appendice 3128
+Appendice 3144
 (art. 3 et 14)
 
 Aperçu des genres de services d’instruction
@@ -3668,19 +3988,19 @@ Stage de formation
 d’officiers (SFO)
 Cours de cadres médecine
 (CC méd)
-Stage de formation d’étatmajor (SFEM)
+Stage de formation d’Etatmajor (SFEM)
 Stage de formation de
 commandement (SFC)
 Stage de formation
 technique (SFT)
-Stage de formation d’étatmajor général (SFEMG)
+Stage de formation d’Etatmajor général (SFEMG)
 Stage pratique (stage prat)
 Service pratique (S prat)
 Cours technique (C tech)
 
-128
+144
 
-50
+54
 
 Services
 spéciaux (S spéc)
@@ -3729,19 +4049,19 @@ Visite et examen
 (SI mil SL)
 sanitaires (VES)
 Services d’assistance Audition pour contrôà l’instruction (SAI) le de sécurité élargi
-Cours d’état-major (ACS)
+Cours d’Etat-major (ACS)
 (C EM)
 Recrutement complémentaire (RC)
 
-Nouvelle teneur selon le ch. II de l'O du 21 nov. 2007 (RO 2007 6751). Mis à jour selon
-le ch. II de l'O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4291
+Nouvelle teneur selon le ch. II de l’O du 21 nov. 2007 (RO 2007 6751). Mis à jour selon
+le ch. II de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4291
 5887).
 
 512.21
 
 Obligations militaires
 
-Appendice 4129
+Appendice 4145
 (art. 11, 15, 46, 57, 58 et 59)
 
 Services d’instruction
@@ -3781,7 +4101,7 @@ Carrière réglementaire: formation des sergents-majors (sof tech)
 Formation des fourriers (fourriers d’unité)
 Formation des sergents-majors chefs (sergents-majors d’unité)
 Carrière réglementaire: formation des adjudants sous-officiers
-Carrière réglementaire: formation des adjudants d’état-major (aides de
+Carrière réglementaire: formation des adjudants d’Etat-major (aides de
 commandement à l’échelon bat/gr/esca)
 Carrière réglementaire: formation des adjudants-majors (aides de commandement à l’échelon br/FOAP, cdmt BA) et des adjudants-chefs (aides de
 commandement à l’échelon rég ter/EM eng)
@@ -3819,13 +4139,13 @@ Carrière réglementaire: cdt (col)
 Carrière réglementaire: rempl cdt GU (col)
 Carrière réglementaire: of gén (br, div ou cdt C)
 
-129
+145
 
 Nouvelle teneur selon le ch. II de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887). Mise à jour selon le ch. II de l’O du 30 nov. 2011, en vigueur
 depuis le 1er janv. 2012 (RO 2011 6183)
 
-51
+55
 
 512.21
 
@@ -3833,7 +4153,7 @@ Instruction
 
 5
 
-Formation des officiers d’état-major général (valable pour toutes
+Formation des officiers d’Etat-major général (valable pour toutes
 les fonctions selon les tableaux d’effectifs réglementaires)
 
 5.1
@@ -3901,7 +4221,7 @@ Fonctions de sous-officiers de carrière
 8.3.3 Fonctions de sous-officiers de carrière du groupe d’engagement E3 (adj EM)
 8.3.4 Fonctions de sous-officiers de carrière du groupe d’engagement E4 (adj maj)
 8.3.5 Fonctions de sous-officiers de carrière du groupe d’engagement E5 (adj chef)
-52
+56
 
 Obligations militaires
 
@@ -3957,7 +4277,7 @@ II
 Services de perfectionnement de la troupe (SP trp);
 sans rec/CC/CR/AUD et S spéc
 
-53
+57
 
 Instruction
 
@@ -3966,7 +4286,7 @@ Instruction
 Durée, participants ou candidats et responsabilité des services d’instruction
 Remarques fondamentales:
 Tous les détails concernant les diverses fonctions sont réglés dans les directives du chef de l’armée.
-Après discussion avec l’état-major de conduite de l’armée (J1), le supérieur chargé de traiter les questions liées au personnel peut, en fonction de l’instruction
+Après discussion avec l’Etat-major de conduite de l’armée (J1), le supérieur chargé de traiter les questions liées au personnel peut, en fonction de l’instruction
 antérieure et de la fonction future, ordonner un SFEM ou SFC, un autre SFEM ou SFC, un SFT ou un service d’instruction spécial.
 Les aides de cdmt avec un grade unique n’ayant aucun SFEM, SFC ou service d’instruction spécial à accomplir peuvent être promus au plus tôt après 3 cours de
 répétition (comme les promotions dans les fonctions de grade multiple).
@@ -3988,7 +4308,7 @@ aucune promotion n’est possible dans les formations suivantes (5 fonctions au 
 – Instr et support, EM Swiss Raid Commando
 – Instr et support, dét exploit Swiss Air Force Competition
 
-54
+58
 
 Obligations militaires
 
@@ -4018,7 +4338,7 @@ Exceptions:
 
 173
 
-55
+59
 
 Remarques
 
@@ -4095,7 +4415,7 @@ nomination au grade de cap aum et qui sont formés
 – Caporaux avec ER de 18 semaines
 Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la durée totale du service
 
-56
+60
 
 Responsable
 
@@ -4171,7 +4491,7 @@ max. 54 – Sgtm
 OF
 Autres conditions: min. 2 CR en qualité de cpl/sgt
 
-57
+61
 
 Cdmt FSCA
 OF/cdmt
@@ -4235,7 +4555,7 @@ Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la
 max. 46 – Sgt, sgtm, four, sgtm chef
 – Service pratique
 
-58
+62
 
 max. 89
 
@@ -4267,7 +4587,7 @@ Remarques
 
 Responsable
 
-2.5 Carrière réglementaire: formation des adjudants d’état-major (aides de commandement à l’échelon bat/gr/esca)
+2.5 Carrière réglementaire: formation des adjudants d’Etat-major (aides de commandement à l’échelon bat/gr/esca)
 OF
 – SFT pour adj EM
 19*
@@ -4312,7 +4632,7 @@ pratique
 178*
 185*
 
-59
+63
 
 OF
 – Recr grenadier avec ER de 25 semaines
@@ -4375,7 +4695,7 @@ Responsable
 
 – Service pratique y compris CC
 
-60
+64
 
 OF
 FOAP log
@@ -4446,7 +4766,7 @@ U)
 – Rempl cdt maj/lt col (ancien cdt U
 ou of spéc mont)
 
-61
+65
 
 Responsable
 
@@ -4497,7 +4817,7 @@ prévu pour devenir cdt GU)
 – Cdt lt col/col
 – La promotion au grade de commandant de corps n’est possible que pour les br et les div.
 
-62
+66
 
 Remarques
 
@@ -4537,7 +4857,7 @@ Remarques
 
 Responsable
 
-5 Formation des officiers d’état-major général (valable pour toutes les fonctions selon les tableaux d’effectifs réglementaires)
+5 Formation des officiers d’Etat-major général (valable pour toutes les fonctions selon les tableaux d’effectifs réglementaires)
 5.1 Formation de base of EMG (cap EMG, maj EMG ou lt col EMG)
 Cdmt FSCA
 – SFEMG I
@@ -4577,7 +4897,7 @@ OF
 – La promotion au grade de lt col EMG ne peut avoir lieu qu’au terme de la formation de base pour of EMG (SFEMG III).
 – Age minimum pour la promotion: 35 ans (art. 61)
 
-63
+67
 
 512.21
 
@@ -4618,7 +4938,7 @@ la promotion.
 – Seuls des anciens SCEM ayant accompli le SFEMG IV et SFEMG V peuvent être incorporés comme CEM.
 – Age minimum pour la promotion au grade de colonel EMG: 42 ans (voir art. 61).
 
-64
+68
 
 Obligations militaires
 
@@ -4683,7 +5003,7 @@ concernant les services d’instruction pour la prise
 de fonction ou la promotion.
 – SFEM II
 
-65
+69
 
 max. 31*
 
@@ -4744,7 +5064,7 @@ Expérience profession- – 2 ans comme sgt au sein du dét
 nelle:
 expl A
 
-66
+70
 
 Séc mil
 
@@ -4816,7 +5136,7 @@ Formation:
 Formation:
 Expérience professionnelle:
 
-67
+71
 
 Responsable
 
@@ -4881,7 +5201,7 @@ Expérience professionnelle:
 – SFEM I
 26
 
-68
+72
 
 – En deux parties
 
@@ -4963,7 +5283,7 @@ dans des fonctions du groupe eng 2
 – Age minimal: 35 ans
 – Procédure de sélection réussie
 
-69
+73
 
 512.21
 
@@ -4993,7 +5313,7 @@ Contingent:
 Formation:
 Expérience professionnelle:
 
-70
+74
 
 Responsable
 
@@ -5066,7 +5386,7 @@ Formation:
 61
 – Lt
 
-71
+75
 
 Séc mil
 
@@ -5125,7 +5445,7 @@ Formation:
 
 Expérience professionnelle:
 
-72
+76
 
 Séc mil
 
@@ -5202,7 +5522,7 @@ Selon chiffre 4 ou 6
 * Le CdA peut ordonner un service pratique de 26 jours au
 maximum pour certaines fonctions
 
-73
+77
 
 Responsable
 
@@ -5257,7 +5577,7 @@ Contingent:
 Formation:
 Expérience professionnelle:
 
-74
+78
 
 – Places libres selon planification des postes
 – SFS 1 ACAMIL
@@ -5319,7 +5639,7 @@ d’engagement E2
 – En règle générale, la formation à la fonction de cdt bat/gr devrait précéder la formation de base d’of EMG.
 – La promotion au grade de lt col EMG ne peut avoir lieu qu’au terme de la formation de base d’of EMG (SFEMG III).
 
-75
+79
 
 512.21
 
@@ -5372,7 +5692,7 @@ groupe d’engagement E4
 – Service pratique
 54
 
-76
+80
 
 – Sgt
 – Sgtm
@@ -5436,7 +5756,7 @@ FOAP
 pour candidats avec ER de 18 semaines
 – La formation à la fonction de cdt U ne peut être suivie qu’après un CR comme of sub ou 4 CR comme adj sof (chef sct log).
 
-77
+81
 
 Responsable
 
@@ -5463,7 +5783,7 @@ Remarques
 II. Cours de spécialistes, cours d’entraînement, cours de reconversion et cours d’introduction
 Selon les directives du chef de l’armée
 
-78
+82
 
 Responsable
 
@@ -5503,6 +5823,8 @@ Destinataire copie ou annonce Remarques
 protocolaire PISA sur décision
 «déplacement»
 
+7
+
 1.
 
 Recrutement
@@ -5515,16 +5837,14 @@ Services
 d’instruction de
 base
 
-79
-
 Commandement cdmt recrutement
 Autorités militaires du cdmt recrutement
 d’arrondissement
 canton de domicile
 du domicile
-recr, mil avec
 Autorités militaiEM cond A
 sdt, sof et of:
+recr, mil avec
 grades de la troupe, res du canton de
 cdt d’incorporation
 sof et sof sub (sauf domicile
@@ -5542,7 +5862,7 @@ sub incorporés a i
 dans une fonction de
 cap) et of EM
 
-7
+83
 
 512.21
 
@@ -5582,7 +5902,7 @@ mil avec grades de Autorités militaila troupe
 res du canton de
 domicile
 
-80
+84
 
 Service
 d’instruction des
@@ -5633,15 +5953,3 @@ capitaine) et of EM
 cdt supérieur p v h
 
 7
-
-Obligations militaires
-
-512.21
-
-81
-
-512.21
-
-82
-
-Instruction
