@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/3911/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/3974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Kantonspolizei
 
-Vom 23.09.1990 (Stand 01.01.2011)
+Vom 23.09.1990 (Stand 01.07.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -220,7 +220,9 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei informiert im Rahmen ihrer Zuständigkeit die Bevölkerung, wenn öffentliche Interessen dies gebieten und nicht schützenswerte private Interessen entgegenstehen.
 
-<sup>2</sup> Die Information über Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung.\*
+<sup>1<sup>bis</sup></sup> Die Kantonspolizei hat in Meldungen über sicherheitspolizeiliche und verwaltungspolizeiliche Tätigkeiten sowie über Tätigkeiten im Rahmen der Vollzugshilfe unter Vorbehalt des übergeordneten eidgenössischen und kantonalen Rechts die Nationalität oder die Herkunftsregion der Betroffenen zu nennen.\*
+
+<sup>2</sup> Die Information über Strafverfahren richtet sich nach den §§ 9<sup>bis</sup> und 9<sup>ter</sup> des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010[^4].\*
 
 # 5. Polizeiliche Massnahmen
 
@@ -320,7 +322,7 @@ beschliesst:
 
 ###### § 36<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^4] zuständig.
+<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^5] zuständig.
 
 ###### § 37 7. Wegweisung und Fernhaltung
 
@@ -440,7 +442,7 @@ beschliesst:
 
 ###### § 45 Bewilligungspflicht
 
-<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^5]:
+<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^6]:
 
 - a) der Schutz und die Überwachung von Personen;
 - b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
@@ -492,7 +494,7 @@ beschliesst:
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^6] ist aufgehoben.
+<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^7] ist aufgehoben.
 
 ###### § 53 Inkrafttreten
 
@@ -553,6 +555,8 @@ GS 91, 746
 | 10.03.2010 | 01.01.2011 | § 35 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 40 Abs. 2 | eingefügt | - |
 | 10.03.2010 | 01.01.2011 | § 49 | totalrevidiert | - |
+| 11.03.2012 | 01.07.2012 | § 29 Abs. 1<sup>bis</sup> | eingefügt | GS 2012, 16 |
+| 11.03.2012 | 01.07.2012 | § 29 Abs. 2 | geändert | GS 2012, 16 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -578,7 +582,9 @@ GS 91, 746
 | § 19 | 15.05.2007 | 01.10.2007 | totalrevidiert | - |
 | § 24 | 15.05.2007 | 01.10.2007 | Sachüberschrift geändert | - |
 | § 24 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 29 Abs. 1<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 29 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 29 Abs. 2 | 11.03.2012 | 01.07.2012 | geändert | GS 2012, 16 |
 | § 31 Abs. 1, d) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 31 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 31 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
@@ -607,6 +613,7 @@ GS 91, 746
 [^1]: KRV 1990 S. 29 und 140 sowie Beilage nach S.180.
 [^2]: SR 312.0.
 [^3]: BGS 511.513.
-[^4]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
-[^5]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
-[^6]: GS 82, 52.
+[^4]: BGS 321.3.
+[^5]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
+[^6]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
+[^7]: GS 82, 52.
