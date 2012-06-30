@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.221"
 title: "Ordonnance concernant les bibliothèques et la promotion de la lecture publique"
 lang: "fr"
-version: "2008-02-19"
-source: "https://www.lexfind.ch/tolv/46773/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/46776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8794"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ et les usagers des bibliothèques.18)
 4
 
 A l'exception des membres d'office, les membres de la commission sont
-désignés pour quatre ans et rééligibles deux fois consécutivement.
+désignés pour la législature et rééligibles deux fois consécutivement.20)
 4bis
 
 Sous réserve de l'alinéa 3, lettre a, ci-dessus, la commission se constitue
@@ -593,7 +593,7 @@ Le chancelier : Joseph Boinay
 1)
 
 Voir actuellement art. 64 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1er
-août 1991(RSJU 410.11)
+août 1991 (RSJU 410.11)
 2)
 RSJU 443.1
 3)
@@ -609,8 +609,8 @@ RSJU 410.316
 RSJU 410.316.1
 7)
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111). Il a été tenu compte de cette modification dans toute la présente ordonnance.
+l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991. Il a
+été tenu compte de cette modification dans toute la présente ordonnance (RSJU 172.111).
 8)
 Abrogé par le ch. I de l'ordonnance du 23 février 1999, en vigueur depuis le 1er mars 1999
 9)
@@ -623,9 +623,9 @@ Nouvelle teneur selon le ch. l de l'ordonnance du 16 septembre 2003, en vigueur 
 Introduit par le ch. l de l'ordonnance du 16 septembre 2003, en vigueur depuis le
 15 octobre 2003
 12)
-Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
-l’administration cantonale (RSJU 172.111) du 28 août 2002, en vigueur depuis le 1er
-janvier 2003
+Nouvelle dénomination selon la modification du décret d’organisation du Gouvernement et
+de l’administration cantonale du 28 août 2002, en vigueur depuis le 1er janvier 2003 (RSJU
+172.111)
 13)
 Abrogé(e) par le ch. l de l'ordonnance du 24 janvier 2006
 14)
@@ -640,5 +640,12 @@ Introduit dans le préambule par le ch. l de l'ordonnance du 19 février 2008
 Nouvelle teneur selon le ch. l de l'ordonnance du 19 février 2008
 19)
 Introduit par le ch. l de l'ordonnance du 19 février 2008
+20)
+Nouvelle teneur selon le ch. XI de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 
 11
+
+441.221
+
+12
