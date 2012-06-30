@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/740.11/versions/796/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/740.11/versions/975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Energiegesetz
 
-Vom 12. Juli 2005 (Stand 1. Januar 2009)
+Vom 12. Juli 2005 (Stand 1. Juli 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 # 1. Energieverwendung in Gebäuden, Bewilligungsverfahren und Gebäudeinformation
 
-###### § 1 \* Anforderung an den Wärmeschutz von Gebäuden und an haustechnische Anlagen
+###### § 1 \* Allgemeine Anforderungen an den Wärmeschutz von Gebäuden und an haustechnische Anlagen \*
 
 <sup>1</sup> Für Planung, Bau und Betrieb von Gebäuden, die beheizt oder gekühlt werden, sind die wärme- und haustechnisch anwendbaren Normen des Schweizerischen Ingenieur- und Architektenvereins SIA mit dem von der Baudirektion bezeichneten Ausgabedatum zugrunde zu legen, namentlich die SIA-Norm 380/1 «Thermische Energie im Hochbau», 380/4 «Elektrische Energie im Hochbau» sowie 382/1 «Lüftungs- und Klimaanlagen – allgemeine Grundlagen und Anforderungen».
 
@@ -35,6 +35,12 @@ beschliesst:
 - d) Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudebeheizung ist auf Notheizungen in Ausnahmefällen beschränkt.
 
 <sup>3</sup> Im Übrigen sind die bei der Baudirektion und bei den Gemeindekanzleien aufliegenden «Mustervorschriften der Kantone im Energiebereich» (MuKEn) wegleitend.
+
+###### § 1a \* Spezielle Anforderungen an den Wärmeschutz von Gebäuden und an haustechnische Anlagen bei Bebauungsplänen und Bewilligungen für Arealbebauungen
+
+<sup>1</sup> Neue Gebäude gemäss Bebauungsplänen und in Arealbebauungen müssen gegenüber den Anforderungen nach § 1 Abs. 1, soweit sie auf messbare Werte für den Energiebedarf bezogen sind, um 10 % bessere Werte erreichen.
+
+<sup>2</sup> Ergänzend gilt, dass bei Neubauten, Erweiterungen oder wesentlichen Umbauten von bestehenden Bauten der Anteil der nicht erneuerbaren Energie den zulässigen Wärmebedarf für Heizung und Warmwasser zu höchstens 60 % decken darf.
 
 ###### § 2 Heizungen im Freien
 
@@ -112,6 +118,8 @@ GS 28, 383
 | 11.11.2008 | 01.01.2009 | § 5 Abs. 2 | geändert | GS 29, 967 |
 | 11.11.2008 | 01.01.2009 | § 11 | totalrevidiert | GS 29, 967 |
 | 11.11.2008 | 01.01.2009 | § 12 | eingefügt | GS 29, 967 |
+| 19.06.2012 | 01.07.2012 | § 1 | Titel geändert | GS 29, 539 |
+| 19.06.2012 | 01.07.2012 | § 1a | eingefügt | GS 29, 539 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -119,6 +127,8 @@ GS 28, 383
 |---|---|---|---|---|
 | Erlass | 12.07.2005 | 23.07.2005 | Erstfassung | GS 28, 383 |
 | § 1 | 11.11.2008 | 01.01.2009 | totalrevidiert | GS 29, 967 |
+| § 1 | 19.06.2012 | 01.07.2012 | Titel geändert | GS 29, 539 |
+| § 1a | 19.06.2012 | 01.07.2012 | eingefügt | GS 29, 539 |
 | § 5 | 11.11.2008 | 01.01.2009 | Titel geändert | GS 29, 967 |
 | § 5 Abs. 2 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 967 |
 | § 11 | 11.11.2008 | 01.01.2009 | totalrevidiert | GS 29, 967 |
