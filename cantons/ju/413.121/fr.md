@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.121"
 title: "Ordonnance concernant le fonds pour le soutien aux formations professionnelles"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50743/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/50746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9592"
 format: "pdf"
 ---
@@ -55,9 +55,8 @@ fonds
 Art. 3 1 Les caisses transfèrent les montants perçus à l'administration du
 fonds dans le mois qui suit l'encaissement, déduction faite de l’indemnisation
 qui leur est allouée.
-2
+2 Elles remettent un décompte annuel à l’administration du fonds mentionnant
 
-Elles remettent un décompte annuel à l’administration du fonds mentionnant
 les montants facturés, encaissés, ouverts et en contentieux.
 Indemnisation
 
@@ -77,34 +76,26 @@ Contentieux
 
 Art. 5 1 Les caisses remettent semestriellement à l'administration du fonds la
 liste des entreprises en demeure faisant l'objet d'une poursuite.
-2
+2 Le fonds verse une indemnité aux caisses en fonction du nombre de cas
 
-Le fonds verse une indemnité aux caisses en fonction du nombre de cas
 annoncés conformément à l'alinéa 1. Le montant de l'indemnité est de six
 francs par cas annoncé semestriellement.
+3 Le fonds verse aux caisses une indemnité forfaitaire de cinq francs par acte
 
-3
-
-Le fonds verse aux caisses une indemnité forfaitaire de cinq francs par acte
 de défaut de biens, ainsi que l’indemnisation impayée.
-
 CHAPITRE III : Participation aux actions de formation
 Prestations du
 fonds
 
 Art. 6 1 Les prestations du fonds sont versées d'office ou sur requête
 adressée à l'administration du fonds.
-2
-
-Font l'objet d'un versement d'office les contributions :
+2 Font l'objet d'un versement d'office les contributions :
 
 a) aux cours interentreprises;
 b) aux frais pour les procédures de qualification reconnues;
 c) aux mesures d'encouragement aux entreprises formatrices;
 d) à l'organisation de cours pour formateurs en entreprise.
-3
-
-Font l'objet d'un versement sur requête :
+3 Font l'objet d'un versement sur requête :
 
 a) l'organisation et le développement de formations en réseau;
 b) les mesures d'encouragement à la formation professionnelle et continue
@@ -139,9 +130,8 @@ Décision
 
 Art. 9 1 Le conseil de direction du fonds statue sur la requête par écrit dans
 les deux mois dès son dépôt.
-2
+2 Sauf cas de refus, il arrête la promesse de participation du fonds à la mesure
 
-Sauf cas de refus, il arrête la promesse de participation du fonds à la mesure
 considérée.
 Prestations
 
@@ -161,13 +151,11 @@ prestation
 
 Art. 12 1 La prestation allouée est versée au bénéficiaire, après présentation
 des comptes et du rapport succinct.
-2
+2 Des versements par acomptes sont possibles, en particulier pour des actions
 
-Des versements par acomptes sont possibles, en particulier pour des actions
 durables.
-3
+3 S'il apparaît que l'action entreprise ne correspond pas entièrement à celle
 
-S'il apparaît que l'action entreprise ne correspond pas entièrement à celle
 pour laquelle la promesse de participation a été octroyée, le conseil de
 direction statue sur une éventuelle modification de la participation. En cas de
 différence importante, la participation peut être supprimée.
@@ -198,29 +186,23 @@ niveaux secondaire II et tertiaire;
 b) deux représentants des associations patronales proposés par ces
 dernières;
 c) deux représentants des syndicats proposés par ces derniers.
-2
+2 Le conseil de direction choisit son président et son vice-président parmi les
 
-Le conseil de direction choisit son président et son vice-président parmi les
 représentants issus de milieux différents.
-
 3
 
-Le président et le vice-président sont élus pour une période de quatre ans;
-ils sont rééligibles à la même fonction.
+Le président et le vice-président sont élus pour la législature; ils sont
+rééligibles à la même fonction.3)
 Durée
 
 Art. 16 1 Les membres sont nommés pour la période de la législature.
-2
+2 Ils sont rééligibles.
 
 Séances
 
-Ils sont rééligibles.
-
 Art. 17 1 Le conseil de direction se réunit aussi souvent que nécessaire, mais
 une fois au moins par trimestre.
-2
-
-Deux membres peuvent demander la convocation d'une séance.
+2 Deux membres peuvent demander la convocation d'une séance.
 
 Quorum
 
@@ -258,9 +240,7 @@ travail
 
 Art. 21 1 Le conseil de direction peut constituer des groupes de travail pour
 traiter de sujets particuliers.
-2
-
-Il peut faire appel à des experts.
+2 Il peut faire appel à des experts.
 
 Indemnités
 
@@ -277,11 +257,11 @@ CHAPITRE VI : Administration
 Administrateur
 
 Art. 24 1 L’administration du fonds est assumée par un administrateur.
-2
-
 L’administrateur est subordonné au conseil de direction. Il est rattaché
 administrativement au Service de la formation des niveaux secondaire II et
 tertiaire.
+2
+
 Compétences
 
 Art. 25 L’administrateur assure le lien avec les bénéficiaires potentiels. Il les
@@ -320,10 +300,7 @@ requête écrite dans ce sens au conseil de direction.
 Le conseil de direction instruit le dossier et transmet ce dernier au
 Département de la Formation, de la Culture et des Sports pour préavis à
 l'intention du Gouvernement.
-
-3
-
-Le Gouvernement statue sur la reconnaissance.
+3 Le Gouvernement statue sur la reconnaissance.
 
 CHAPITRE VIII : Disposition finale
 Entrée en
@@ -339,8 +316,11 @@ Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
 
 RSJU 413.12
 RS 831.10
+Nouvelle teneur selon le ch. VIII de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
 
 6
