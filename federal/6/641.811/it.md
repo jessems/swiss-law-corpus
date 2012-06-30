@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata alle prestazioni (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20120101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ commisurata alle prestazioni
 641.811
 
 (Ordinanza sul traffico pesante, OTTP)
-del 6 marzo 2000 (Stato 1° gennaio 2012)
+del 6 marzo 2000 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 viste la legge del 19 dicembre 19971 concernente una tassa sul traffico pesante
@@ -160,7 +160,8 @@ i.
 2
 
 i veicoli d’epoca designati come tali nella licenza di circolazione;
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027
 art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
 RS 741.11
@@ -549,27 +550,33 @@ zione, oppure il peso totale del convoglio (art. 67 ONC21), fa stato il peso pi�
 tuttavia esso può essere al massimo di 40 t.22
 Art. 14
 
-Tariffa
+Tariffa applicabile ai veicoli assoggettati alla tassa23
 
-1 Per chilometro percorso e per tonnellata determinante, la tassa ammonta a:
+1 Per i veicoli assoggettati, la tassa per chilometro percorso e per tonnellata determi-
 
+nante ammonta a:
 a.
 
-3,07 centesimi per la categoria di tassa 23 1;
+3,10 centesimi per la categoria di tassa 1;
 
 b.
 
-2,66 centesimi per la categoria di tassa 2;
+2,69 centesimi per la categoria di tassa 2;
 
 c.
 
-2,26 centesimi per la categoria di tassa 3.24
+2,28 centesimi per la categoria di tassa 3.24
 
 2 Per l’assegnazione alle categorie di tassa fa stato l’allegato 1. Se non può essere
 
-comprovata l’appartenenza d’un veicolo alla categoria di tassa 2 o 3, si applicherà la
-categoria di tassa 1.
-Art. 14a25
+comprovata l’appartenenza d’un veicolo alla categoria di tassa25 2 o 3, si applicherà
+la categoria di tassa 1.
+3 I veicoli assegnati alla categoria di tassa 3 rimangono classificati in questa catego-
+
+ria per almeno sette anni. Il termine decorre a contare dal momento in cui, conformemente agli allegati 2 e 5 OETV26 e all’ordinanza del 19 giugno 199527 concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi, la
+rispettiva categoria di norme sulle emissioni diventa obbligatoria per la prima messa
+in circolazione di veicoli nuovi.28
+Art. 14a29
 
 Sconto per i veicoli equipaggiati a posteriori con un sistema di filtro
 antiparticolato
@@ -577,21 +584,80 @@ antiparticolato
 1 Per gli autoveicoli pesanti e quelli leggeri delle categorie di norme sulle emissioni
 
 EURO II / EURO 2 ed EURO III / EURO 3, comprovatamente equipaggiati a posteriori con un sistema di filtro antiparticolato e che soddisfano inoltre i requisiti di cui
-all’allegato 1a, la tassa per chilometro percorso e per tonnellata determinante
-ammonta a:
+all’allegato 1a, la tassa per chilometro percorso e per tonnellata determinante ammonta a:
+
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
+8
+
 a.
 
-2,76 centesimi per i veicoli della categoria di norme EURO II / EURO 2
+2,79 centesimi per i veicoli della categoria di norme EURO II / EURO 2
 (categoria di tassa 1);
 
 b.
 
-2,39 centesimi per i veicoli della categoria di norme EURO III / EURO 3
-(categoria di tassa 2).
+2,42 centesimi per i veicoli della categoria di norme EURO III / EURO 3
+(categoria di tassa 2).30
+
+RS 741.11
+Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4525).
+Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012
+(RU 2012 3423).
+Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012
+(RU 2012 3423).
+Nuova espr. giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5947).
+RS 741.41
+RS 741.412
+Introdotto dal n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
+Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5947).
+Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012
+(RU 2012 3423).
+
+Traffico pesante. O
+
+641.811
 
 2 L’Amministrazione delle dogane può controllare il rispetto del valore limite di
 
 emissione di particolato nei veicoli di cui al capoverso 1.
+Art. 14b31
+
+Sconto per i veicoli della categoria di norme sulle emissioni
+EURO VI / EURO 6
+
+1 Per
+
+gli autoveicoli pesanti e quelli leggeri che comprovatamente soddisfano i
+criteri della categoria di norme sulle emissioni EURO VI / EURO 6 (categoria di
+tassa 3), la tassa per chilometro percorso e per tonnellata determinante ammonta a
+2,05 centesimi.
+
+2 La prova deve essere fornita mediante:
+
+a.
+
+un’iscrizione nella licenza di circolazione; oppure
+
+b.
+
+un’attestazione equivalente rilasciata dalle autorità nazionali per la messa in
+circolazione.
+
+3 L’Amministrazione delle dogane può controllare il rispetto del valore limite nei
+
+veicoli di cui al capoverso 1.
 
 Capitolo 4: Riscossione della tassa commisurata alle prestazioni
 Sezione 1: Veicoli svizzeri
@@ -602,33 +668,12 @@ Equipaggiamento
 1 La tassa è determinata con un apparecchio di misurazione elettronico riconosciuto
 
 dall’Amministrazione delle dogane. Esso è costituito da un tachigrafo o da un registratore di impulsi per il calcolo della distanza percorsa montato sul veicolo e da un
-21
-22
-23
-24
-25
-
-8
-
-RS 741.11
-Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4525).
-Nuova espressione giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5947). Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4695).
-Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5947).
-
-Traffico pesante. O
-
-641.811
-
 apparecchio di rilevazione che conteggia e registra il chilometraggio determinante.
 L’apparecchio di misurazione deve soddisfare i requisiti dell’ordinanza del
-15 febbraio 200626 sugli strumenti di misurazione.27
+15 febbraio 200632 sugli strumenti di misurazione.33
 2 Gli errori massimi tollerati per il tachigrafo sono definiti dalle disposizioni concer-
 
-nenti l’installazione di odocronografi (art. 100 cpv. 2 OETV28).
+nenti l’installazione di odocronografi (art. 100 cpv. 2 OETV34).
 3 Il detentore deve equipaggiare a sue spese i veicoli a motore qui appresso immatri-
 
 colati in Svizzera (veicoli svizzeri):
@@ -643,6 +688,23 @@ i trattori a sella leggeri autorizzati a trainare rimorchi di trasporto assogget
 4 I veicoli assoggettati alla tassa forfettaria sono esonerati dall’obbligo di montare
 
 l’apparecchio di rilevazione.
+31
+32
+33
+34
+
+Introdotto dal n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
+RS 941.210
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
+RS 741.41
+
+9
+
+641.811
+
+Imposte
+
 5 L’Amministrazione federale delle dogane può esonerare altri veicoli dall’obbligo
 
 di montare l’apparecchio di rilevazione.
@@ -653,7 +715,7 @@ devono essere equipaggiati con un dispositivo d’identificazione elettronico ri
 
 essere equipaggiati con un dispositivo d’identificazione elettronico. Il DFF può
 prescrivere il montaggio di mezzi d’identificazione per altre categorie di veicoli.
-Art. 15a29
+Art. 15a35
 
 Consegna gratuita dell’apparecchio di rilevazione
 
@@ -671,23 +733,7 @@ tore.
 4 In caso di sostituzione di apparecchi di rilevazione difettosi o non riparabili la
 
 Direzione generale delle dogane può partecipare alle spese d’officina insorte.
-
-26
-27
-28
-29
-
-RS 941.210
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-RS 741.41
-Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4525).
-
-9
-
-641.811
 Art. 16
-
-Imposte
 
 Montaggio, verifica e messa in funzione dell’apparecchio di misura
 
@@ -701,7 +747,7 @@ effettuati dalle officine di montaggio designate dall’Amministrazione delle do
 d’intesa con l’Ufficio federale di metrologia. Le officine di montaggio effettuano la
 verifica circa la conformità dell’intero apparecchio di misurazione all’atto della
 messa in funzione e delle verifiche ulteriori e rilasciano, contro versamento di una
-tassa, l’attestazione di conformità richiesta.30
+tassa, l’attestazione di conformità richiesta.36
 3 Il detentore del veicolo deve inizializzare o far inizializzare l’apparecchio di rile-
 
 vazione con una carta chip rilasciata dall’Amministrazione delle dogane.
@@ -709,13 +755,27 @@ vazione con una carta chip rilasciata dall’Amministrazione delle dogane.
 
 aziende o gli organismi abilitati a effettuare un controllo posticipato controllano il
 sensore-rimorchio dell’apparecchio di rilevazione.
+
+35
+36
+
+10
+
+Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4525).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
+
+Traffico pesante. O
+
+641.811
+
 L’autorità d’esecuzione cantonale rifiuta la messa in circolazione dell’autoveicolo
 assoggettato all’obbligo del montaggio d’un apparecchio di rilevazione che non è
 equipaggiato con un apparecchio del genere.
 
 5
 
-6 Le disposizioni penali della legge federale del 9 giugno 197731 sulla metrologia
+6 Le disposizioni penali della legge federale del 9 giugno 197737 sulla metrologia
 
 sono applicabili agli apparecchi di misura per la riscossione della tassa secondo
 l’articolo 15 capoverso 1.
@@ -744,25 +804,10 @@ Guasto dell’apparecchio di misura
 recchio di misurazione.
 2 In caso di funzionamento difettoso o di guasto il detentore del veicolo deve far
 
-riparare o sostituire senza indugio l’apparecchio da un’officina di montaggio.32
-
-30
-31
-32
-
-10
-
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-RS 941.20
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-
-Traffico pesante. O
-
-641.811
-
+riparare o sostituire senza indugio l’apparecchio da un’officina di montaggio.38
 3 Se si sospetta una disfunzione dell’apparecchio bisogna farlo verificare da un’of-
 
-ficina di montaggio. 33
+ficina di montaggio. 39
 4 Se l’apparecchio di misurazione difettoso non viene riparato entro il termine fissato
 
 dall’Amministrazione delle dogane, l’autorità d’esecuzione cantonale revoca la
@@ -777,6 +822,22 @@ Modulo di registrazione invece dell’apparecchio di rilevazione
 1 Oltre all’apparecchio di rilevazione montato sul veicolo, il conducente deve sem-
 
 pre avere con sé un modulo di registrazione da utilizzare in caso di guasto o disfunzione dell’apparecchio o se quest’ultimo emette messaggi d’errore. Il modulo è fornito dalle autorità esecutive.
+37
+38
+39
+
+RS 941.20
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
+
+11
+
+641.811
+
+Imposte
+
 2 Se l’autoveicolo traina un rimorchio, il modulo deve menzionare il peso totale di
 
 quest’ultimo.
@@ -819,16 +880,6 @@ Dichiarazione
 persona assoggettata al pagamento della tassa deve dichiarare all’Amministrazione delle dogane, entro 20 giorni dalla scadenza del periodo di tassazione, i
 dati necessari al calcolo della tassa.
 
-33
-
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-
-11
-
-641.811
-
-Imposte
-
 2 Per gli autoveicoli equipaggiati con un apparecchio di rilevazione fa stato il chilo-
 
 metraggio registrato da quest’ultimo. Se sono stati registrati messaggi d’errore o se
@@ -850,6 +901,13 @@ Tassazione
 
 dalla persona assoggettata al pagamento della tassa o alla sua dichiarazione scritta.
 2 L’Amministrazione delle dogane può esigere ulteriori mezzi probatori.
+
+12
+
+Traffico pesante. O
+
+641.811
+
 3 Se la dichiarazione viene omessa, se è lacunosa o contraddittoria oppure se l’Am-
 
 ministrazione delle dogane effettua accertamenti in contraddizione con la dichiarazione, essa procede alla tassazione d’ufficio.
@@ -862,14 +920,14 @@ Periodo di tassazione
 simo di tre mesi.
 2 Se un veicolo è posto in circolazione nel corso del mese, il periodo di tassazione
 
-termina alla fine del mese.34
+termina alla fine del mese.40
 3 Qualora il veicolo sia tolto dalla circolazione, il periodo di tassazione cessa il
 
 giorno dell’annullamento della licenza di circolazione.
 4 In casi particolari l’Amministrazione delle dogane può fissare un altro periodo di
 
 tassazione.
-Art. 2535
+Art. 2541
 
 Riscossione della tassa
 
@@ -881,25 +939,13 @@ assoggettata al pagamento della tassa.
 non può essere determinata definitivamente entro tale data, la persona assoggettata
 al pagamento della tassa riceve una decisione d’imposizione provvisoria che si basa
 sull’importo presumibilmente dovuto.
-34
-35
-
-12
-
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-
-Traffico pesante. O
-
-641.811
-
 3 L’importo definitivo o provvisorio della tassa dev’essere pagato entro 30 giorni
 
 dall’emanazione della decisione d’imposizione. Se il termine non è osservato oppure
 dalla decisione provvisoria risulta una differenza a favore o a sfavore della persona
 assoggettata al pagamento della tassa, sull’importo scoperto o pagato in eccesso è
 dovuto un interesse. Gli interessi sono computati secondo l’allegato all’ordinanza
-del 10 dicembre 199236 sulla scadenza e gli interessi nell’imposta federale diretta.
+del 10 dicembre 199242 sulla scadenza e gli interessi nell’imposta federale diretta.
 
 Sezione 2: Veicoli esteri
 Art. 26
@@ -912,6 +958,22 @@ sono essere equipaggiati con un apparecchio di rilevazione riconosciuto dall’A
 2 Il conducente del veicolo deve inizializzare o far inizializzare l’apparecchio di rile-
 
 vazione con una carta chip rilasciata dall’Amministrazione delle dogane subito dopo
+40
+41
+42
+
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 769).
+RS 642.124
+
+13
+
+641.811
+
+Imposte
+
 il ricevimento della stessa, ma al più tardi prima della successiva entrata in Svizzera.
 A richiesta, l’Amministrazione delle dogane può rilasciare una carta chip per il
 rimorchio.
@@ -944,19 +1006,7 @@ totale più elevato totalizzato dalla combinazione di veicoli durante la permane
 Svizzera.
 3 Se il rimorchio viene sganciato o accoppiato su un’area controllata ed è inoltre pre-
 
-sentata un’attestazione scritta, la tassa è computata secondo la prestazione chilome-
-
-36
-
-RS 642.124
-
-13
-
-641.811
-
-Imposte
-
-trica e il peso determinante. L’Amministrazione delle dogane designa i terreni considerati aree controllate e gli uffici abilitati a rilasciare le attestazioni.
+sentata un’attestazione scritta, la tassa è computata secondo la prestazione chilometrica e il peso determinante. L’Amministrazione delle dogane designa i terreni considerati aree controllate e gli uffici abilitati a rilasciare le attestazioni.
 Art. 29
 
 Riscossione della tassa
@@ -971,6 +1021,12 @@ L’Amministrazione delle dogane designa i mezzi di pagamento autorizzati e gli 
 
 di pagamento o altri termini di pagamento. Essa può vincolare la concessione delle
 suddette agevolazioni alla prestazione d’una garanzia.
+
+14
+
+Traffico pesante. O
+
+641.811
 
 Capitolo 5: Riscossione della tassa forfettaria
 Sezione 1: Veicoli svizzeri
@@ -1005,14 +1061,7 @@ Art. 32
 Restituzione in caso di messa fuori circolazione
 
 Gli importi sino a 50 franchi non devono essere restituiti.
-
-14
-
-Traffico pesante. O
-
 Art. 33
-
-641.811
 
 Restituzione per corse all’estero
 
@@ -1037,6 +1086,11 @@ pagata per:
 a.
 
 uno sino a 30 giorni consecutivi;
+15
+
+641.811
+
+Imposte
 
 b.
 
@@ -1084,16 +1138,10 @@ c.
 della scadenza del periodo di tassazione, v’è diritto ad una restituzione proporzionale della tassa.
 3 Gli importi sino a 50 franchi non sono restituiti.
 
-15
-
-641.811
-
-Imposte
-
 Capitolo 6: Responsabilità solidale
 Art. 36
 
-Persone solidalmente responsabili37
+Persone solidalmente responsabili43
 
 1 Oltre al detentore, sono solidalmente responsabili della tassa, di eventuali interessi
 
@@ -1103,13 +1151,26 @@ a.
 il detentore di un veicolo trattore, per un rimorchio trainato appartenente a
 terzi;
 
-b.38 il detentore di un rimorchio, per il peso totale del rimorchio e i chilometri
+b.44 il detentore di un rimorchio, per il peso totale del rimorchio e i chilometri
 percorsi con lo stesso, se il detentore del veicolo trattore è insolvibile o è
 stato invano diffidato;
 c.
 
+43
+44
+
+16
+
 i soci di una società semplice, di una società in nome collettivo o di una
 società in accomandita, nell’ambito della loro responsabilità civile;
+
+Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008
+(RU 2008 769).
+
+Traffico pesante. O
+
+641.811
 
 d.
 
@@ -1135,31 +1196,14 @@ detentore del veicolo trattore è insolvibile o è stato invano diffidato;
 b.
 
 il proprietario, il locatore o il fornitore del leasing di un rimorchio, per il peso totale del rimorchio e i chilometri percorsi con lo stesso, se il detentore
-del rimorchio è insolvibile o è stato invano diffidato.39
+del rimorchio è insolvibile o è stato invano diffidato.45
 
 2 Le persone soggette all’obbligo del pagamento e quelle solidalmente responsabili
 
 devono custodire tutti i documenti commerciali determinanti secondo l’articolo 962
-del Codice delle obbligazioni40. Se dopo la scadenza del termine di custodia il credito d’imposta non è ancora prescritto, gli atti devono essere custoditi sino al
+del Codice delle obbligazioni46. Se dopo la scadenza del termine di custodia il credito d’imposta non è ancora prescritto, gli atti devono essere custoditi sino al
 momento della prescrizione.
-
-37
-38
-39
-40
-
-16
-
-Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769).
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769).
-RS 220
-
-Traffico pesante. O
-
-Art. 36a41
-
-641.811
+Art. 36a47
 
 Richiesta alla Direzione generale delle dogane
 
@@ -1188,7 +1232,20 @@ una dichiarazione scritta della parte contraente, ed eventualmente del detentore
 
 diffidata, la Direzione generale delle dogane nella sua risposta avverte il richiedente
 sul fatto che questi, con la conclusione del contratto, diventa solidalmente responsabile delle tasse dovute da quel momento, nonché di eventuali interessi e altre prestazioni pecuniarie concernenti il veicolo.
-Art. 36b42
+45
+46
+47
+
+Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+RS 220
+Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+
+17
+
+641.811
+Art. 36b48
+
+Imposte
 
 Comunicazione successiva della Direzione generale delle dogane
 
@@ -1214,36 +1271,48 @@ Provento netto
 
 Il provento netto è il provento dopo deduzione delle spese secondo l’articolo 45
 capoverso 5, dei contributi ai controlli del traffico pesante secondo l’articolo 46 nonché delle restituzioni secondo gli articoli 8, 11, 32, 33 e 51.
-
-41
-42
-
-Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769).
-Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769).
-
-17
-
-641.811
 Art. 38
-
-Imposte
 
 Ripartizione della quota dei Cantoni
 
 1 Il 10 per cento della quota dei Cantoni è attribuito conformemente all’articolo 14
 
-capoverso 1 della legge del 6 ottobre 200643 sul fondo infrastrutturale.44
+capoverso 1 della legge del 6 ottobre 200649 sul fondo infrastrutturale.50
 2 Il 13,5 per cento della quota dei Cantoni è attribuito ai Cantoni con regioni di
 
 montagna e regioni periferiche, conformemente all’articolo 39. Fanno parte delle
-regioni di montagna e delle regioni periferiche le regioni elencate nell’allegato 2.45
+regioni di montagna e delle regioni periferiche le regioni elencate nell’allegato 2.51
 3 Il rimanente 76,5 per cento della quota dei Cantoni è ripartito tra tutti i Cantoni
-secondo la chiave di ripartizione di cui all’articolo 40.46
+secondo la chiave di ripartizione di cui all’articolo 40.52
 4 La ripartizione e l’impiego dei mezzi supplementari che spettano ai Cantoni in
 
 seguito all’aumento della tassa a partire dal 2008 avviene conformemente
-all’articolo 14 della legge del 6 ottobre 2006 sul fondo infrastrutturale.47
+all’articolo 14 della legge del 6 ottobre 2006 sul fondo infrastrutturale.53
+
+48
+49
+50
+51
+52
+53
+
+18
+
+Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+RS 725.13
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4333).
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4333).
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4333).
+Introdotto dal il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695).
+
+Traffico pesante. O
+
 Art. 39
+
+641.811
 
 Ripartizione tra i Cantoni con regioni di montagna
 e regioni periferiche
@@ -1266,44 +1335,20 @@ regioni periferiche.
 2 I tre summenzionati indicatori sono ponderati alla stessa stregua.
 3 Il calcolo è effettuato periodicamente, ma almeno ogni dieci anni, secondo il
 
-modello di cui all’allegato 3.48
+modello di cui all’allegato 3.54
 Art. 40
 
 Chiave di ripartizione per la quota rimanente
 
 1 Il saldo della quota dei Cantoni sul provento netto è ripartito come segue tra i
 
-Cantoni (cfr. allegato 4; modelli di calcolo):49
+Cantoni (cfr. allegato 4; modelli di calcolo):55
 a.
-
-43
-44
-45
-46
-47
-48
-49
-
-18
 
 il 20 per cento secondo la lunghezza della rete stradale:
 1. il 10 per cento secondo la lunghezza delle strade nazionali e delle strade
 principali,
 2. il 10 per cento secondo la lunghezza delle strade cantonali e delle rimanenti strade aperte al traffico motorizzato;
-RS 725.13
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4333).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4333).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4333).
-Introdotto dal il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4333).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4333).
-
-Traffico pesante. O
 
 b.
 
@@ -1317,9 +1362,12 @@ d.
 
 il 5 per cento secondo l’imposizione fiscale dei veicoli a motore.
 
-641.811
-
 2 Determinanti per la lunghezza delle strade sono i dati più recenti riguardanti:
+
+54
+55
+56
+57
 
 a.
 
@@ -1328,21 +1376,36 @@ sostituiscono strade principali;
 
 b.
 
-la rete delle strade principali giusta l’allegato 2 dell’ordinanza del 7 novembre 200750 concernente l’utilizzazione dell’imposta sugli oli minerali a
+la rete delle strade principali giusta l’allegato 2 dell’ordinanza del 7 novembre 200756 concernente l’utilizzazione dell’imposta sugli oli minerali a
 destinazione vincolata (OUMin);
 
 c.
 
-le strade cantonali, dedotte le strade principali e le strade nazionali pianificate che sostituiscono quelle principali, e le altre strade aperte al traffico motorizzato secondo i rilevamenti dell’Ufficio federale di statistica.51
+le strade cantonali, dedotte le strade principali e le strade nazionali pianificate che sostituiscono quelle principali, e le altre strade aperte al traffico motorizzato secondo i rilevamenti dell’Ufficio federale di statistica.57
 
-3 Riguardo agli oneri stradali si applica l’articolo 30 OUMin.52
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4333).
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4333).
+RS 725.116.21
+Nuovo testo giusta l’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione
+dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008
+(RU 2007 5987).
+
+19
+
+641.811
+
+Imposte
+
+3 Riguardo agli oneri stradali si applica l’articolo 30 OUMin.58
 4 Per la determinazione della popolazione residente fanno stato le cifre dell’ultimo
 
-accertamento sulla popolazione residente media.53
+accertamento sulla popolazione residente media.59
 5 Per l’imposizione fiscale del traffico motorizzato da parte dei Cantoni è determi-
 
 nante l’indice totale della tassa sui veicoli a motore. L’Amministrazione federale
-delle contribuzioni accerta annualmente tale indice.54
+delle contribuzioni accerta annualmente tale indice.60
 
 Capitolo 8: Controlli
 Art. 41
@@ -1358,33 +1421,6 @@ effettuati durante le ore d’ufficio.
 
 nei locali e fermare i veicoli. In caso di sospetto esse possono ordinare la verifica di
 apparecchi di misura.
-
-50
-51
-
-52
-
-53
-54
-
-RS 725.116.21
-Nuovo testo giusta l’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione
-dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008
-(RU 2007 5987).
-Nuovo testo giusta l’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione
-dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008
-(RU 2007 5987).
-Introdotto dall’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione dell’imposta
-sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
-Introdotto dall’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione dell’imposta
-sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
-
-19
-
-641.811
-
-Imposte
-
 3 Le persone controllate sono tenute a collaborare nel modo richiesto dalle autorità
 
 d’esecuzione. A richiesta dovranno essere fornite a queste ultime tutte le informazioni e presentati tutti i libri e i documenti commerciali. Esse possono inoltre consultare i dati elaborati elettronicamente, rilevanti ai fini dell’esecuzione della presente ordinanza.
@@ -1401,7 +1437,27 @@ Assunzione di prove
 
 Le autorità d’esecuzione trattengono a destinazione delle autorità incaricate
 dell’azione penale gli oggetti che possono servire da mezzo probatorio nella procedura penale.
+
+58
+
+59
+60
+
+20
+
+Nuovo testo giusta l’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione
+dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008
+(RU 2007 5987).
+Introdotto dall’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione dell’imposta
+sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
+Introdotto dall’art. 35 dell’ O del 7 nov. 2007 concernente l’utilizzazione dell’imposta
+sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
+
+Traffico pesante. O
+
 Art. 44
+
+641.811
 
 Esclusione dalla responsabilità
 
@@ -1437,13 +1493,6 @@ Contributi ai controlli del traffico pesante
 1 La Confederazione versa contributi ai Cantoni che effettuano maggiori controlli ai
 
 fini dell’applicazione della tassa e in particolare del trasferimento su ferrovia del
-
-20
-
-Traffico pesante. O
-
-641.811
-
 traffico merci pesante attraverso le Alpi giusta l’articolo 1 capoverso 1 della legge
 dell’8 ottobre 1999 sul trasferimento del traffico.
 2 Il calcolo e l’importo dei contributi sono fissati in accordi di prestazioni conclusi
@@ -1468,7 +1517,12 @@ alla tassazione di persone assoggettate subordinate a diverse autorità esecutiv
 2 Gli accordi concernenti veicoli svizzeri devono essere conclusi d’intesa con le
 competenti autorità cantonali, sempre che esse ne siano coinvolte.
 
+21
+
+641.811
 Art. 48
+
+Imposte
 
 Prestazione di garanzie
 
@@ -1487,7 +1541,7 @@ la persona assoggettata al pagamento della tassa è in ritardo con il pagamento.
 
 vedimento, l’importo da garantire e l’ufficio al quale va fornita la garanzia; esso
 costituisce un decreto di sequestro ai sensi dell’articolo 274 della legge federale
-dell’11 aprile 188955 sull’esecuzione e sul fallimento.
+dell’11 aprile 188961 sull’esecuzione e sul fallimento.
 3 Il ricorso contro le decisioni concernenti la richiesta di prestare garanzia è retto
 dall’articolo 23 LTTP. Esso non ha effetto sospensivo.
 
@@ -1508,16 +1562,6 @@ Mora nel pagamento
 1 Se la tassa per un veicolo svizzero non è pagata, al detentore del veicolo è intimata
 
 una diffida di pagamento; se la diffida di pagamento rimane infruttuosa,
-55
-
-RS 281.1
-
-21
-
-641.811
-
-Imposte
-
 l’Amministrazione delle dogane può, oltre alle misure previste dall’articolo 14a
 LTTP:
 a.
@@ -1526,13 +1570,13 @@ rifiutare il proseguimento del viaggio con il veicolo; o
 
 b.
 
-sequestrare il veicolo, sempre che le circostanze lo giustifichino.56
+sequestrare il veicolo, sempre che le circostanze lo giustifichino.62
 
 2 Se la tassa per un veicolo estero non è pagata, l’Amministrazione delle dogane
 
 rifiuta il proseguimento del viaggio. Essa può sequestrare il veicolo sempre che le
 circostanze lo giustifichino.
-Art. 50a57
+Art. 50a63
 
 Rifiuto e revoca della licenza di circolazione e delle targhe
 di controllo
@@ -1541,6 +1585,21 @@ di controllo
 
 ordinare alle autorità d’esecuzione cantonali di rifiutare o revocare la licenza di
 circolazione e le targhe di controllo.
+61
+62
+63
+
+22
+
+RS 281.1
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008
+(RU 2008 769).
+Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+
+Traffico pesante. O
+
+641.811
+
 2 Dopo una revoca della licenza di circolazione e delle targhe di controllo, le targhe
 trasferibili possono essere utilizzate ulteriormente per i veicoli non toccati dal provvedimento.
 3
@@ -1554,7 +1613,7 @@ Art. 51
 Revisione
 
 La revisione di decisioni e di decisioni su ricorso è retta dagli articoli 66–68 della
-legge del 20 dicembre 196858 sulla procedura amministrativa.
+legge del 20 dicembre 196864 sulla procedura amministrativa.
 Art. 52
 
 Condono della tassa
@@ -1580,22 +1639,8 @@ delle direzioni di circondario delle dogane per gli altri veicoli esteri.
 3 Possono essere condonati unicamente gli importi passati in giudicato fissati in
 
 modo giuridicamente vincolante.
-
-56
-57
-58
-
-22
-
-Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 769).
-Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769).
-RS 172.021
-
-Traffico pesante. O
-
-641.811
-
 4 Se insieme a una procedura di ricorso contro la determinazione della tassa viene
+
 formulata una domanda di condono, la procedura di ricorso è sospesa fino a decisione definitiva in merito alla domanda di condono.
 
 Sezione 3: Protezione dei dati
@@ -1614,7 +1659,16 @@ Art. 54
 Sicurezza dei dati
 
 Le autorità d’esecuzione proteggono efficacemente i dati dalla perdita, dalle modificazioni e dall’accesso di terzi non autorizzati.
+64
+
+RS 172.021
+
+23
+
+641.811
 Art. 55
+
+Imposte
 
 Trasmissione di dati
 
@@ -1647,12 +1701,6 @@ Accesso ai dati
 Il detentore ha accesso ai dati registrati dall’apparecchio di rilevazione, eccettuati
 quelli che servono alle autorità esecutive per la lotta contro la violazione della legislazione concernente la tassa sul traffico pesante.
 
-23
-
-641.811
-
-Imposte
-
 Sezione 4: Abrogazione e modifica del diritto previgente
 Art. 58
 
@@ -1661,19 +1709,33 @@ Abrogazione del diritto previgente
 Sono abrogate:
 a.
 
-l’ordinanza del 23 dicembre 199959 sul montaggio, nel corso del 2000, di
+l’ordinanza del 23 dicembre 199965 sul montaggio, nel corso del 2000, di
 apparecchi per l’esecuzione della legge sul traffico pesante;
 
 b.
 
-l’ordinanza del 25 giugno 199760 concernente le stazioni di trasbordo nel
+l’ordinanza del 25 giugno 199766 concernente le stazioni di trasbordo nel
 traffico combinato.
 
 Art. 59
 
 Modifica del diritto previgente
 
-…61
+…67
+
+65
+66
+67
+
+24
+
+[RU 2000 341 937]
+[RU 1997 1633, 1998 1648 2051]
+Le mod. possono essere consultate alla RU 2000 1170.
+
+Traffico pesante. O
+
+641.811
 
 Sezione 5: Disposizioni transitorie
 Art. 60
@@ -1685,44 +1747,21 @@ prestazioni nonché i veicoli esteri assoggettati alla tassa forfettaria sul tra
 pesante che si recano direttamente dall’estero nelle valli di Samnaun e Sampuoir,
 sono esentati dalla tassa sul traffico pesante sino all’apertura di un ufficio doganale
 in tali valli.
-Art. 6162
+Art. 6168
 
 Utilizzazione dell’apparecchio di rilevazione
 
 Gli apparecchi di rilevazione consegnati gratuitamente dalla Direzione generale
 delle dogane non possono essere donati, venduti, noleggiati né prestati. Le infrazioni
 sono punite con una multa sino a 5000 franchi.
-Art. 6263
-Art. 62a64
+Art. 6269
+Art. 62a70
 
 Veicoli della categoria di tassa 2
 
 Fino al 31 dicembre 2008 i veicoli della categoria di tassa 2 (EURO 3) sono tassati
 secondo l’aliquota della categoria di tassa 3.
-
-59
-60
-61
-62
-63
-64
-
-24
-
-[RU 2000 341 937]
-[RU 1997 1633, 1998 1648 2051]
-Le mod. possono essere consultate alla RU 2000 1170.
-Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4525).
-Abrogato dal n. I dell’O del 15 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4525).
-Introdotto dal il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695,
-2008 769).
-
-Traffico pesante. O
-
-Art. 62b65
-
-641.811
+Art. 62b71
 
 Responsabilità solidale
 
@@ -1734,9 +1773,17 @@ Sezione 6: Entrata in vigore
 Art. 63
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-65
+68
+69
+70
+71
 
-Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769 1653).
+Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4525).
+Abrogato dal n. I dell’O del 15 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4525).
+Introdotto dal il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695,
+2008 769).
+Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769 1653).
 
 25
 
@@ -1744,18 +1791,21 @@ Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 769 1653).
 
 Imposte
 
-Allegato 166
+Allegato 172
 (art. 14)
 
 Categorie di tassa
-Le prescrizioni internazionali si applicano nella versione vincolante secondo l’allegato 2 OETV67.
+I titoli e i riferimenti completi delle disposizioni legali dell’UE nonché i titoli dei
+regolamenti ECE e i loro complementi sono elencati nell’allegato 2 OETV73. I
+regolamenti ECE possono essere consultati e ottenuti presso gli uffici indicati
+all’articolo 3a capoverso 2 OETV.
 a. Autoveicoli pesanti (peso totale > 3,5 t)
 Categoria di tassa 1:
 EURO 1, EURO 0 o precedenti
 EURO II / EURO 2
 Prescrizioni sui gas di scarico
 
-– Norma A (OEA 268 dall’1.10.1993) con i seguenti valori limite:
+– Norma A (OEA 274 dall’1.10.1993) con i seguenti valori limite:
 CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh
 Particolato ≤ 0,15 / particolato ≤ 0,25 g/kWh
 per motori ≤ 0,7 l/cil. e > 3000/min
@@ -1767,14 +1817,14 @@ nella versione della direttiva 96/1/CE
 – Regolamento ECE n. 83, emendamento 04
 La categoria di tassa 1 è valida per i veicoli che non adempiono i criteri delle categorie di tassa 2 e 3.
 
-66
-67
-68
+72
+73
+74
 
 26
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5947).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 23 nov. 2011 (RU 2011 5947). Aggiornato dal
+n. II dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
 RS 741.41
 O del 22 ott. 1986 sui gas di scarico degli autoveicoli pesanti (RU 1986 1866, 1987 223,
 1989 496, 1993 240, 1994 167, 1995 4425).
@@ -1796,7 +1846,7 @@ alla riga A
 emendamento 04, valori limite fissati alla riga A (compresi motori a gas)
 – Regolamento ECE n. 83, emendamento 05, valori limite fissati alla riga A
 Categoria di tassa 3:
-EURO IV, V o successivi / EURO 4, 5 o successivi
+EURO IV, EURO V, EURO VI o successivi / EURO 4, EURO 5, EURO 6 o successivi
 Prescrizioni sui gas di scarico
 
 – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite
@@ -1804,12 +1854,25 @@ fissati alla riga B1 e seguenti o nella versione della direttiva 2001/27/CE, val
 limite fissati alla riga B1 (compresi motori a gas) e seguenti
 – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati
 alla riga B
-– Direttiva 2005/55/CE
+– Direttiva 2005/55/CE nella versione originale
+– Regolamento (CE) n. 595/2009 nella versione del regolamento (CE) n. 582/2011
+– Regolamento (CE) n. 715/2007 nella versione del regolamento (CE) n. 692/2008
 – Regolamento ECE n. 49, emendamento 03, valori limite fissati alla riga B1 e
-seguenti o emendamento 04, valori limite fissati alla riga B1 (compresi motori a
-gas) o emendamento 05, valori limite fissati alla riga B1
+seguenti o emendamento 04, valori limite fissati alla riga B1 (incl. motori a gas) o
+emendamento 05, valori limite fissati alla riga B1
+– Regolamento ECE n. 49, emendamento 06
 – Regolamento ECE n. 83, emendamento 05, valori limite fissati alla riga B
-– Regolamento (CE) n. 595/2009
+– Regolamento ECE n. 83, emendamento 06
+Rimangono classificate nella categoria di tassa 3:
+a.
+
+la categoria di norme sulle emissioni EURO IV / EURO 4: almeno fino a
+ottobre del 2013;
+
+b.
+
+la categoria di norme sulle emissioni EURO V / EURO 5: almeno fino a
+ottobre del 2016.
 
 27
 
@@ -1817,7 +1880,7 @@ gas) o emendamento 05, valori limite fissati alla riga B1
 
 Imposte
 
-b. Autoveicoli leggeri (peso totale  3,5 t)
+b. Autoveicoli leggeri (peso totale 3,5 t)
 Categoria di tassa 1:
 EURO 1, EURO 0 o precedenti
 EURO 2 / EURO II
@@ -1849,21 +1912,32 @@ Traffico pesante. O
 641.811
 
 Categoria di tassa 3:
-EURO 4, 5 o successivi / EURO IV, V o successivi
+EURO 4, EURO 5, EURO 6 o successivi / EURO IV, EURO V, EURO VI o successivi
 Prescrizioni sui gas di scarico
 
 – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati
 alla riga B
 – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite
-fissati alla riga B1 e seguenti o nella versione delle direttiva 2001/27/CE, valori
+fissati alla riga B1 e seguenti o nella versione della direttiva 2001/27/CE, valori
 limite fissati alla riga B1 e seguenti
-– Direttiva 2005/55/CE
+– Direttiva 2005/55/CE nella versione originale
+– Regolamento (CE) n. 715/2007 nella versione del regolamento (CE) n. 692/2008
+– Regolamento (CE) n. 595/2009 nella versione del regolamento (CE) n. 582/2011
 – Regolamento ECE n. 83, emendamento 05, valori limite fissati alla riga B
+– Regolamento ECE n. 83, emendamento 06
 – Regolamento ECE n. 49, emendamento 03, valori limite fissati alla riga B1 e
 seguenti o emendamento 04, valori limite fissati alla riga B1 e seguenti o emendamento 05, valori limite fissati alla riga B1
-– Regolamento ECE n. 83, emendamento 06
-– Regolamento (CE) n. 715/2007
-– Regolamento (CE) n. 595/2009
+– Regolamento ECE n. 49, emendamento 06
+Rimangono classificate nella categoria di tassa 3:
+a.
+
+la categoria di norme sulle emissioni EURO 4 / EURO IV: almeno fino a
+ottobre del 2013;
+
+b.
+
+la categoria di norme sulle emissioni EURO 5 / EURO V: almeno fino a
+ottobre del 2016.
 
 29
 
@@ -1871,7 +1945,7 @@ seguenti o emendamento 04, valori limite fissati alla riga B1 e seguenti o emend
 
 Imposte
 
-Allegato 1a69
+Allegato 1a75
 (art. 14a)
 
 Requisiti per gli autoveicoli equipaggiati a posteriori con un
@@ -1889,17 +1963,17 @@ negli autoveicoli svizzeri delle categorie di norme sulle emissioni EURO II /
 EURO 2 ed EURO III / EURO 3, il sistema di filtro antiparticolato montato
 a posteriori deve raggiungere almeno il valore limite per il particolato degli
 autoveicoli della categoria di norme EURO IV / EURO 4.
-Occorre inoltre tenere conto dell’elenco dei filtri70 dell’Ufficio federale
-dell’ambiente e del promemoria dell’Ufficio federale delle strade concernente l’equipaggiamento a posteriori di filtri antiparticolati71.
+Occorre inoltre tenere conto dell’elenco dei filtri76 dell’Ufficio federale
+dell’ambiente e del promemoria dell’Ufficio federale delle strade concernente l’equipaggiamento a posteriori di filtri antiparticolati77.
 Il sistema di filtro antiparticolato montato sugli autoveicoli esteri delle categorie di norme sulle emissioni EURO II / EURO 2 ed EURO III / EURO 3
 deve raggiungere lo stesso livello di riduzione delle emissioni di particolato
 degli autoveicoli svizzeri;
 
 c.
 
-69
-70
-71
+75
+76
+77
 
 30
 
@@ -1917,7 +1991,7 @@ Merkblatt betreffend den nachträglichen Einbau von Partikelfiltern del 4 apr. 2
 
 Traffico pesante. O
 
-Allegato 272
+Allegato 278
 (art. 38 cpv. 2)
 
 Appartenenza dei Comuni
@@ -2057,7 +2131,7 @@ Sarganserland
 3101–3105
 1608, 1618, 1624, 3291–3298, 3311, 3316
 
-72
+78
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4333).
@@ -2250,7 +2324,7 @@ Jura
 
 Traffico pesante. O
 
-Allegato 373
+Allegato 379
 (art. 39 cpv. 3)
 
 Quote cantonali della tassa sul traffico pesante commisurata
@@ -2381,7 +2455,7 @@ Totale
 55
 
 * Esempio di calcolo
-73
+79
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4333).
@@ -2392,7 +2466,7 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 19 ago. 2009, in vigore dal 1° 
 
 Imposte
 
-Allegato 474
+Allegato 480
 (art. 40 cpv. 1)
 
 Quote cantonali della tassa sul traffico pesante commisurata alle prestazioni*
@@ -2410,7 +2484,8 @@ GL
 ZG
 FR
 SO
-74
+
+80
 
 34
 
