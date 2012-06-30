@@ -4,8 +4,8 @@ sr: "916.151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/789"
 title: "Ordonnance du DEFR du 2 novembre 2006 sur la production et la mise en circulation de matériel de multiplication de la vigne (Ordonnance du DEFR sur les plants de vigne)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20070101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ de matériel de multiplication de la vigne
 916.151.3
 
 (Ordonnance du DFE sur les plants de vigne)
-du 2 novembre 2006 (Etat le 12 décembre 2006)
+du 2 novembre 2006 (Etat le 1er juillet 2012)
 
 Le Département fédéral de l’économie,
-vu les art. 9, al. 1 et 2, 11, al. 2, 12, al. 3, 13, 14, al. 2, 15, 17, al. 6, et 21, al. 1,
-de l’ordonnance du 7 décembre 1998 sur les semences1,
+vu les art. 9, al. 1 et 2, 11, al. 2, 12, al. 3, 13, 14, al. 2, 15, 17, al. 6, 20 et 21, al. 1,
+de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication1,2
 arrête:
 
 Section 1
@@ -66,6 +66,9 @@ les rameaux herbacés: rameaux non aoûtés;
 RO 2006 5193
 1
 RS 916.151
+2
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
 
 1
 
@@ -103,15 +106,15 @@ assemblées entre elles par le greffage, dont la partie souterraine est racinée
 
 Art. 4
 
-Culture, vignes-mères, pépinières
+Culture, vigne-mère, pépinière3
 
 1 Par culture, on entend une parcelle de multiplication, y compris le matériel de
 
 multiplication qui y croît.
-2 Par vigne-mère, on entend la culture de vignes destinées à la production de parties
+2 Par vigne-mère, on entend une culture de vignes destinée à la production de parties
 
-de vigne.
-3 Par pépinière, on entend la culture de vignes destinées à la production de plants.
+de vigne.4
+3 Par pépinière, on entend une culture de vignes destinée à la production de plants.5
 
 Art. 5
 
@@ -128,6 +131,10 @@ Matériel de multiplication certifié au sens large (s.l.)
 de base et le matériel certifié.
 2 Par matériel initial, on entend le matériel de multiplication:
 
+3
+4
+5
+
 2
 
 a.
@@ -137,8 +144,18 @@ conservatoire;
 
 b.
 
-produit par un organisme officiel selon des méthodes généralement reconnues en vue du maintien de l’identité de la variété et, le cas échéant, du
-clone, ainsi qu’en vue de la prévention des maladies;
+produit par un organisme officiel selon des méthodes généralement reconnues en vue du maintien de l’identité de la variété et, le cas échéant, du clone, ainsi qu’en vue de la prévention des maladies;
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+
+916.151.3
+
+Plants de vigne
 
 c.
 
@@ -151,10 +168,6 @@ répondant aux conditions fixées aux annexes 1 et 2 pour le matériel initial;
 e.
 
 produit et certifié (s.l.) selon les règles de la présente ordonnance.
-
-916.151.3
-
-Plants de vigne
 
 3 Par matériel de base, on entend le matériel de multiplication:
 
@@ -225,6 +238,12 @@ d.
 
 produit selon les règles de la présente ordonnance.
 
+3
+
+916.151.3
+
+Agriculture
+
 Section 3
 
 Liste des variétés
@@ -233,33 +252,26 @@ Art. 8
 
 Principe
 
-1 L’Office fédéral de l’agriculture (office) publie la liste des variétés dont le matériel
+1 L’Office fédéral de l’agriculture (OFAG) publie la liste des variétés dont le maté-
 
-est admis à la certification et de celles dont le matériel est admis à la production de
-matériel standard (liste des variétés).
+riel est admis à la certification et de celles dont le matériel est admis à la production
+de matériel standard (liste des variétés).6
 2 Les clones admis à la certification figurent dans la liste sous la variété concernée.
-
-3
-
-916.151.3
-
-Agriculture
-
-3 L’office tient, pour toutes les variétés mentionnées dans la liste des variétés, une
+3 L’OFAG7 tient, pour toutes les variétés mentionnées dans la liste des variétés, une
 
 liste des principales caractéristiques morphologiques et physiologiques distinctives.
 4 S’il est connu que le matériel de multiplication d’une variété est en circulation dans
 
 un autre pays sous une autre dénomination, celle-ci est ajoutée à la liste des variétés.
-5 La dénomination utilisée pour une variété doit répondre aux exigences fixées à
+5 La dénomination utilisée pour une variété doit répondre aux conditions fixées à
 
-l’art. 6 de la loi du 20 mars 1975 sur la protection des variétés2. Les variétés non
-protégées au moment de l’entrée en vigueur de la présente ordonnance sont désignées par la dénomination indiquée dans la liste des variétés.
+l’art. 12 de la loi du 20 mars 1975 sur la protection des obtentions végétales8. Les
+variétés non protégées à l’entrée en vigueur de la présente ordonnance sont désignées par la dénomination indiquée dans la liste des variétés.9
 Art. 9
 
 Conditions d’enregistrement
 
-1 Une variété est admise par l’office dans la liste comme variété «certifiable»:
+1 Une variété est admise par l’OFAG dans la liste comme variété «certifiable»:
 
 a.
 
@@ -273,19 +285,39 @@ de son représentant, et
 
 c.
 
-si l’office l’a examinée selon des méthodes reconnues au plan international,
+si l’OFAG l’a examinée selon des méthodes reconnues au plan international,
 en particulier selon les méthodes de l’Organisation européenne et méditerranéenne pour la protection des plantes (OEPP), quant à l’absence de contamination par des organismes nuisibles énumérés à l’annexe 1.
 
 2 Un clone est admis dans la liste des variétés selon l’al. 1 s’il remplit les exigences
 
 fixées à l’al. 1, let. b et c.
-3 L’office enregistre, dans la liste, les variétés ou les clones qui ont été examinés par
+3 L’OFAG enregistre, dans la liste, les variétés ou les clones qui ont été examinés
 
-un organisme officiel étranger quant à l’absence de contamination par des organismes nuisibles selon les méthodes mentionnées à l’al. 1, let. c, si leurs méthodes sont
-reconnues comme équivalentes.
-4 Une variété est enregistrée par l’office dans la liste comme variété admise à la
+par un organisme officiel étranger quant à l’absence de contamination par des organismes nuisibles selon les méthodes mentionnées à l’al. 1, let. c, si leurs méthodes
+sont reconnues comme équivalentes.
+4 Une variété est enregistrée par l’OFAG dans la liste comme variété admise à la
 
 production de matériel standard:
+
+6
+7
+8
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+Nouvelle expression selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441). Il est tenu compte de cette mod. dans tout le texte.
+RS 232.16
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+
+916.151.3
+
+Plants de vigne
+
 a.
 
 si elle a été examinée quant à sa distinction, sa stabilité et son homogénéité
@@ -298,24 +330,9 @@ de son représentant.
 
 5 L’examen des variétés quant à leur distinction, leur stabilité et leur homogénéité
 
-est effectué selon les dispositions de la directive 2004/29/CE de la Commission3.
+est effectué selon les dispositions de la directive 2004/29/CE de la Commission10.
 Pour les variétés déjà mises en circulation avant le 31 décembre 1971, la description
 officielle est celle qui figure dans les publications ampélographiques officielles.
-
-2
-3
-
-4
-
-RS 232.16
-Directive 2004/29/CE de la Commission du 4 mars 2004 concernant la fixation des
-caractères et des conditions minimales pour l’examen des variétés de vigne, JO de
-l’Union européenne, L 71 du 10.3.2004, p. 22.
-
-916.151.3
-
-Plants de vigne
-
 6 Une variété dont la description officielle est en préparation peut être enregistrée
 
 provisoirement dans la liste des variétés jusqu’à ce que la description soit terminée,
@@ -326,8 +343,8 @@ Sélection conservatrice
 
 1 La sélection conservatrice des variétés ou clones enregistrés dans la liste des varié-
 
-tés doit être garantie par une méthode reconnue par l’office. Elle doit pouvoir être
-contrôlée en tout temps par l’office.
+tés doit être garantie par une méthode reconnue par l’OFAG. Elle doit pouvoir être
+contrôlée en tout temps par l’OFAG.
 2 La sélection conservatrice peut être réalisée à l’étranger si le contrôle effectué
 
 là-bas est reconnu comme équivalent.
@@ -337,22 +354,24 @@ Demande d’enregistrement
 
 1 Les demandes d’enregistrement dans la liste des variétés doivent être envoyées à
 
-l’office par l’obtenteur ou son représentant. Les requérants qui n’ont ni domicile ni
-siège social en Suisse doivent avoir un représentant établi dans le pays.
-2 Les requérants doivent fournir un dossier conforme aux instructions de l’office.
+l’OFAG par l’obtenteur ou son représentant. Les requérants qui n’ont ni domicile ni
+siège social en Suisse doivent avoir un mandataire établi en Suisse.11
+2 Les requérants doivent fournir un dossier conforme aux instructions de l’OFAG.
 3 A la demande d’un groupe de producteurs ou d’une association professionnelle,
 
-l’office peut enregistrer une variété dans la liste, si celle-ci comporte un intérêt
+l’OFAG peut enregistrer une variété dans la liste, si celle-ci comporte un intérêt
 particulier pour la viticulture et n’est pas protégée par la loi du 20 mars 1975 sur la
-protection des variétés4.
+protection des variétés12.
 Art. 12
 
 Radiation de la liste
 
 Une variété ou un clone peuvent être radiés de la liste:
 
-4
-5
+10
+
+11
+12
 
 a.
 
@@ -362,6 +381,19 @@ b.
 
 si des indications fausses ou fallacieuses ont été fournies lors de la demande
 d’enregistrement ou de la procédure d’enregistrement;
+
+Directive 2004/29/CE de la Commission du 4 mars 2004 concernant la fixation des
+caractères et des conditions minimales pour l’examen des variétés de vigne, JO de
+l’Union européenne, L 71 du 10.3.2004, p. 22.
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+RS 232.16
+
+5
+
+916.151.3
+
+Agriculture
 
 c.
 
@@ -376,16 +408,7 @@ ou l’environnement;
 e.
 
 si les conditions sont réunies pour que les mesures de précaution prévues à
-l’art. 148a, al. 1, de la loi du 29 avril 1998 sur l'agriculture5 soient appliquées.
-
-RS 232.16
-RS 910.1
-
-5
-
-916.151.3
-
-Agriculture
+l’art. 148a, al. 1, de la loi du 29 avril 1998 sur l'agriculture13 soient appliquées.
 
 Section 4
 
@@ -395,19 +418,18 @@ Art. 13
 
 Certification de lots de matériel
 
-1 Un lot de matériel est certifié par l’office:
+1 Un lot de matériel est certifié (s.l.) par l’OFAG14:
 
-a.
-
-si la variété concernée figure dans la liste des variétés;
-
+a.15 si la variété concernée et, le cas échéant, son clone figurent dans la liste des
+variétés ou dans une autre liste officielle reconnue et qu’ ils y sont reconnus
+certifiables;
 b.
 
 si le matériel de multiplication a été produit par un producteur agréé;
 
 c.
 
-si la culture dont provient le matériel est enregistrée, et
+si la culture dont provient le matériel est enregistrée; et
 
 d.
 
@@ -416,23 +438,30 @@ si les exigences requises selon l’art. 15, al. 1, sont remplies.
 2 Pour
 
 pouvoir être certifiés (s.l.), les lots de matériel doivent être annoncés à
-l’office dans le délai imparti par celui-ci.
+l’OFAG dans le délai imparti par celui-ci.
 Art. 14
 
 Enregistrement des cultures
 
-1 Les cultures sont enregistrées par l’office si elles remplissent les exigences fixées à
+1 Les cultures sont enregistrées par l’OFAG si elles remplissent les exigences fixées
 
-l’annexe 1.
-2 Les demandes visant l’enregistrement des cultures doivent être envoyées à l’office
+à l’annexe 1.
+2 Les demandes visant l’enregistrement des cultures doivent être envoyées à l’OFAG
 
 dans le délai imparti par celui-ci.
-3 L’office fait effectuer les analyses prévues à l’annexe 1 par un laboratoire qu’il a
+3 L’OFAG fait effectuer les analyses prévues à l’annexe 1 par un laboratoire qu’il a
 
 agréé.
 4 Le matériel disponible dans le conservatoire doit être gardé dans des conditions
 
 qui:
+
+13
+14
+15
+
+6
+
 a.
 
 excluent une contamination par les organismes nuisibles mentionnés à
@@ -442,7 +471,17 @@ b.
 
 garantissent le maintien de la variété ou du clone par sélection conservatrice.
 
-5 L’office peut permettre, en dérogation à l’art. 6, al. 2, let. b, que du matériel initial
+RS 910.1
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+
+916.151.3
+
+Plants de vigne
+
+5 L’OFAG peut permettre, en dérogation à l’art. 6, al. 2, let. b, que du matériel initial
 
 soit produit par un producteur agréé; il décide des exigences liées à la production.
 Art. 15
@@ -454,15 +493,10 @@ Exigences relatives aux lots de matériel
 catégorie et de la même variété ou, le cas échéant, du même clone produit par un
 même producteur durant une seule année de récolte. Le matériel de multiplication
 doit remplir les exigences fixées à l’annexe 2.
-2 L’office peut autoriser la multiplication d’une étape supplémentaire du matériel de
+2 L’OFAG peut autoriser la multiplication d’une étape supplémentaire du matériel
 
-base, lorsque le matériel de multiplication disponible sur le marché n’est pas suffisant. Il décide des exigences liées à la production.
-
-6
-
-916.151.3
-
-Plants de vigne
+de base, lorsque le matériel de multiplication disponible sur le marché n’est pas
+suffisant. Il décide des exigences liées à la production.
 
 Section 5
 
@@ -470,10 +504,8 @@ Production de matériel standard
 
 Art. 16
 Ne peut être produit comme matériel standard que du matériel de multiplication:
-a.
-
-issu d’une variété qui figure dans la liste des variétés;
-
+a.16 issu d’une variété qui figure dans la liste des variétés ou dans une autre liste
+officielle reconnue;
 b.
 
 par un producteur agréé pour la production de matériel standard;
@@ -494,7 +526,7 @@ Art. 17
 
 Procédure d’agrément
 
-1 Les demandes d’agrément des producteurs doivent être adressées à l’office; celui-
+1 Les demandes d’agrément des producteurs doivent être adressées à l’OFAG; celui-
 
 ci délivre l’agrément et attribue un numéro à chaque producteur.
 2 Pour la production de matériel de multiplication certifié (s.l.) et de matériel stan-
@@ -502,26 +534,42 @@ ci délivre l’agrément et attribue un numéro à chaque producteur.
 dard, un agrément spécifique est requis. Les producteurs qui, au moment de l’entrée
 en vigueur de la présente ordonnance, sont déjà agréés dans le cadre du passeport
 phytosanitaire sont considérés comme des producteurs de matériel standard agréés.
-Art. 18
+Art. 1817
 
 Obligations des producteurs
 
-Les producteurs agréés sont tenus d’effectuer des contrôles visuels dans leurs parcelles de multiplication, afin d’identifier l’apparition organismes nuisibles répertoriés à
-l’annexe 1 et d’éliminer les plantes contaminées.
+1 Les producteurs agréés doivent s’assurer que le matériel de multiplication qu’ils
+
+mettent en circulation réponde aux prescriptions de la présente ordonnance.
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+
+7
+
+916.151.3
+
+Agriculture
+
+2 Ils sont tenus d’effectuer des contrôles visuels dans leurs parcelles de multiplica-
+
+tion, afin d’identifier l’apparition d’organismes nuisibles répertoriés à l’annexe 1,
+d’éliminer les plantes contaminées et d’en faire mention dans leurs relevés concernant les parcelles de multiplication.
 Art. 19
 
 Annulation de l’agrément
 
-L’office peut annuler, partiellement ou totalement, l’agrément d’un producteur s’il
+L’OFAG peut annuler, partiellement ou totalement, l’agrément d’un producteur s’il
 constate que:
-a.
-
-les cultures ne remplissent plus les exigences requises;
-
+a.18 les cultures et la documentation qui s’y rapporte ne répondent pas aux prescriptions de la présente ordonnance;
 b.
 
 la qualité du matériel de multiplication mis en circulation ne satisfait pas aux
-exigences de la présente ordonnance, ou que
+exigences de la présente ordonnance; ou que
 
 c.
 
@@ -537,13 +585,7 @@ Lots
 
 Lors de la production, de la récolte, du conditionnement, du stockage et du transport,
 le matériel de multiplication est gardé en lots séparés et marqués individuellement.
-
-7
-
-916.151.3
 Art. 21
-
-Agriculture
 
 Conditionnement, fermeture et étiquetage
 
@@ -552,16 +594,17 @@ Conditionnement, fermeture et étiquetage
 l’étiquetage soient corrects.
 2 Les emballages sont fermés à l’aide d’un dispositif de fermeture non réutilisable ou
 
-d’un dispositif englobant l’étiquette, de sorte que le système de fermeture ou l’étiquette soit détérioré lors de l’ouverture de l’emballage.
+d’un dispositif englobant l’étiquette, de sorte que le système de fermeture ou
+l’étiquette soit détérioré lors de l’ouverture de l’emballage.
 3 Les exigences relatives au conditionnement de matériel de multiplication sont
 
 définies à l’annexe 3.
 4 Les étiquettes pour le matériel certifié (s.l.) sont attribuées selon les instructions de
 
-l’office, en fonction du potentiel de production constaté lors du contrôle officiel.
-5 Les étiquettes sont fixées selon les instructions de l’office, sous la responsabilité du
+l’OFAG, en fonction du potentiel de production constaté lors du contrôle officiel.
+5 Les étiquettes sont fixées selon les instructions de l’OFAG, sous la responsabilité
 
-producteur; elles doivent être fixées par le dispositif de fermeture. Le producteur
+du producteur; elles doivent être fixées par le dispositif de fermeture. Le producteur
 tient à jour un registre sur le conditionnement et l’étiquetage.
 6 Les emballages sont munis, à l’extérieur, d’une étiquette officielle conforme aux
 
@@ -569,8 +612,17 @@ exigences définies à l’annexe 4.
 7 La couleur des étiquettes est:
 
 a.
+18
+
+8
 
 blanche avec une bande diagonale violette pour le matériel initial;
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
+
+916.151.3
+
+Plants de vigne
 
 b.
 
@@ -590,11 +642,12 @@ brune pour le matériel d’une catégorie dont les exigences sont moins sévèr
 
 8 Les étiquettes doivent être conservées par le destinataire du matériel de multiplica-
 
-tion pendant au moins une année; elles sont remises à l’office à sa demande.
-9 L’office peut permettre que plusieurs lots de greffés-soudés ou de racinés, dont les
+tion pendant au moins une année; elles sont remises à l’OFAG à sa demande.
+9 L’OFAG peut permettre que plusieurs lots de greffés-soudés ou de racinés, dont les
 
-caractéristiques sont identiques, soient mis en circulation munis d’une seule étiquette. Dans un tel cas, les lots doivent être liés de manière que lors d’une séparation, le lien soit détérioré et ne puisse plus être réutilisé. La fixation de l’étiquette est
-assurée par ce lien. Une refermeture est illicite.
+caractéristiques sont identiques, soient mis en circulation munis d’une seule étiquette. Dans un tel cas, les lots doivent être liés de manière que lors d’une séparation, le
+lien soit détérioré et ne puisse plus être réutilisé. La fixation de l’étiquette est assurée
+par ce lien. Une refermeture est illicite.
 
 Section 8
 
@@ -606,8 +659,6 @@ Généralités
 
 1 Le matériel de multiplication peut être mis en circulation seulement en tant que:
 
-8
-
 a.
 
 matériel initial, matériel de base ou matériel certifié, ou
@@ -616,18 +667,18 @@ b.
 
 matériel standard, pour autant qu’il ne soit pas destiné à servir de portegreffes.
 
-916.151.3
+1bis Le matériel de multiplication comportant une indication de clone ne peut être
+mis en circulation que s’il est reconnu comme matériel initial, matériel de base ou
+matériel certifié.19
+2 Lorsque la qualité phytosanitaire du matériel de multiplication l’exige, l’OFAG
 
-Plants de vigne
+peut ordonner qu’il soit traité au moyen de produits phytosanitaires ou d’un autre
+procédé efficace contre les maladies et les organismes nuisibles transmis par ce
+matériel.
+3 L’OFAG peut accorder une autorisation pour la mise en circulation de quantités
 
-2 Lorsque la qualité phytosanitaire du matériel de multiplication l’exige, l’office peut
-
-ordonner qu’il soit traité au moyen de produits phytosanitaires ou d’un autre procédé
-efficace contre les maladies et les organismes nuisibles transmis par ce matériel.
-3 L’office peut accorder une autorisation pour la mise en circulation de quantités
 appropriées de matériel de multiplication qui ne remplit pas les exigences prévues à
 l’al. 1, let. a, si le matériel est destiné à:
-
 a.
 
 des essais ou des fins scientifiques;
@@ -640,58 +691,29 @@ c.
 
 des mesures visant la préservation de la diversité génétique.
 
-4 L’office peut autoriser, en dérogation à l’al. 1, la mise en circulation de matériel de
+4 L’OFAG peut autoriser, en dérogation à l’al. 1, la mise en circulation de matériel
 
-multiplication produit par multiplication in vitro.
-5 L’office peut autoriser, en dérogation de l’art. 21, la mise en circulation de petites
+de multiplication produit par multiplication in vitro.
+5 L’OFAG peut autoriser, en dérogation de l’art. 21, la mise en circulation de petites
 
 quantités destinées à des utilisateurs finaux; il fixe les exigences requises.
-Art. 23
+19
 
-Matériel de multiplication étranger
+Introduit par le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3441).
 
-1 L’office édicte une liste des pays dont les exigences relatives à la production et à la
+9
 
-mise en circulation de matériel de multiplication certifié (s.l.) et de matériel standard
-sont reconnues comme équivalentes.
-2 Il peut admettre la mise en circulation de matériel des variétés figurant dans un
+916.151.3
 
-catalogue des variétés d’un pays répertorié dans la liste prévue à l’al. 1.
-3 Une autorisation est requise pour importer du matériel de multiplication provenant
+Agriculture
 
-de pays non répertoriés dans la liste prévue à l’al. 1. Pour cela, il convient de fournir
-à l’office les indications suivantes:
-a.
+Art. 2320
 
-espèce (nom botanique);
-
-b.
-
-variété et, le cas échéant, clone; pour ce qui est des greffés-soudés, ces indications concernent aussi bien les porte-greffes que les boutures-greffons;
-
-c.
-
-catégorie;
-
-d.
-
-type de matériel de multiplication;
-
-e.
-
-pays de production et service de contrôle officiel;
-
-f.
-
-pays d’envoi, s’il est différent du pays de production;
-
-g.
-
-importateur, et
-
-h.
-
-quantité de matériel de multiplication.
+Section 8a21 Procédure d’opposition
+Art. 23a
+Toute décision prise en vertu de la présente ordonnance peut faire l’objet d’un
+recours dans les dix jours auprès de l’OFAG.
 
 Section 9
 
@@ -701,55 +723,34 @@ Art. 24
 
 Exécution
 
-L’office est chargé de l’exécution de la présente ordonnance.
+L’OFAG est chargé de l’exécution de la présente ordonnance.
+Art. 2522
 
-9
-
-916.151.3
-Art. 25
-
-Agriculture
-
-Dispositions transitoires
-
-1 Le matériel de multiplication peut être mis en circulation selon l’ancien droit
-
-jusqu’au 31 juillet 2008.
-2 Les
-
-vignes-mères de porte-greffes aménagées avant l’entrée en vigueur de la
-présente ordonnance peuvent être admises pour la production de porte-greffes certifiés, si elles satisfont aux exigences figurant à l’annexe 1. Sur demande des producteurs, l’office évalue, avant le 31 décembre 2007, si les exigences requises sont
-remplies. Le matériel provenant de ces parcelles doit satisfaire aux exigences fixées
-à l’annexe 2 concernant le matériel certifié.
-
-3 Les vignes-mères destinées à la production de matériel de base et aménagées avant
-le 1er janvier 2005, de même que les vignes-mères destinées à la production de
-matériel certifié et aménagées avant le 1er janvier 2003, doivent être soumises à un
-contrôle selon l’annexe 1, ch. 2.2.1, en 2007.
-4 Les variétés, ainsi que leurs clones, qui au moment de l’entrée en vigueur de la
-
-présente ordonnance sont admis à la certification, sont inscrits par l’office sur la liste
-comme variétés dont le matériel est admis à la certification, selon l’art. 8. Les variétés qui au moment de l’entrée en vigueur de la présente ordonnance sont inscrites
-dans l’assortiment des cépages6 sont inscrites par l’office sur la liste comme variétés
-admises à la production de matériel standard, selon l’art. 8.
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-6
+20
+21
+22
 
 10
 
-Voir RS 916.143.5
+Abrogé par le ch. I de l’O du DFE du 23 mai 2012, avec effet au 1er juillet 2012
+(RO 2012 3441).
+Introduite par le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3441).
+Abrogé par le ch. I de l’O du DFE du 23 mai 2012, avec effet au 1er juillet 2012
+(RO 2012 3441).
 
 916.151.3
 
 Plants de vigne
 
-Annexe 1
-(art. 6, 7, 9, 13, 15, 16, 18, 25)
+Annexe 123
+(art. 6, 7, 14, 16 et 18)
 
 Exigences relatives à la culture
 1
@@ -761,16 +762,17 @@ Exigences relatives au sol
 a.
 
 Les parcelles destinées à la production de matériel initial et de matériel de
-base, ainsi que les vignes-mères destinées à la production de matériel certifié
-doivent être exemptes de népovirus ou de leurs vecteurs, en particulier les
-nématodes vecteurs de maladies virales. L’absence de contamination doit
-être contrôlée par un test de plantes piège ou par une analyse nématologique
-ou par l’observation et, le cas échéant, l’analyse de l’ancienne vigne, conformément aux prescriptions de l’office.
+base et les vignes-mères destinées à la production de matériel certifié doivent être exemptes de népovirus et de leurs vecteurs, en particulier les nématodes vecteurs de maladies virales. L’absence de contamination doit être
+contrôlée par un test de plantes piège, par une analyse nématologique ou par
+l’observation et, le cas échéant, l’analyse de l’ancienne vigne, conformément
+aux prescriptions de l’OFAG.
 
 b.
 
-Les pépinières destinées à la production de matériel certifié ne doivent pas
-avoir compris de cultures préalables désignées par l’office; sinon, elles doivent être analysées selon la procédure indiquée à la let. a.
+Les parcelles de pépinières destinées à la production de matériel certifié (s.l.)
+ne doivent pas avoir compris de cultures préalables désignées par l’OFAG;
+dans le cas contraire, elles doivent être analysées selon la procédure indiquée
+à la let. a.
 
 1.2
 
@@ -785,8 +787,9 @@ dans des vignes-mères. La distance minimale par rapport à ces vignes doit
 
 b.
 
-Le matériel de multiplication utilisé pour la production de boutures greffables de porte-greffes, de boutures-greffons, de boutures-pépinières, de racinés et de greffés-soudés doit être issu de cultures de vignes-mères contrôlées
-avec succès.
+Le matériel de multiplication utilisé pour la production de boutures greffables de porte-greffes, de boutures-greffons, de boutures-pépinières, de racinés et de greffés-soudés certifiés (s.l.) doit être reconnu dans la catégorie
+appropriée. Le matériel utilisé pour la production de matériel standard doit
+être du matériel certifié (s.l.) ou du matériel standard.
 
 2
 2.1
@@ -796,54 +799,96 @@ Exigences relatives à l’identité et à la pureté variétales
 
 Lors de l’inspection des cultures, l’état cultural de la parcelle de multiplication et
 l’état de développement de la culture doivent permettre des contrôles suffisants de
-l’identité et de la pureté variétale et, le cas échéant, clonales, ainsi que de l’état
+l’identité et de la pureté variétales et, le cas échéant, clonales, ainsi que de l’état
 sanitaire.
-La culture possède l’identité et la pureté variétales et, le cas échéant, clonale.
+
+23
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
 
 11
 
 916.151.3
 
-2.2
-
 Agriculture
+
+La culture doit posséder l’identité et la pureté variétales et, le cas échéant, clonales.
+
+2.2
 
 Exigences relatives aux organismes nuisibles
 
 La présence d’organismes nuisibles réduisant la valeur d’utilisation du matériel de
-multiplication n’est tolérée que dans la limite la plus faible possible.
+multiplication doit être limitée aux quantités les plus faibles possibles.
 Indépendamment du contrôle officiel, au moins une inspection officielle sur pied
-doit avoir lieu avant la première récolte; en cas de contestation, dont les causes
+doit avoir lieu avant la première récolte; en cas de contestation dont les causes
 peuvent être éliminées sans porter atteinte à la qualité du matériel de multiplication,
 des inspections supplémentaires sur pied sont effectuées.
 
 2.2.1
 
-Cultures de vignes-mères de matériel «certifié»
+Cultures de vignes-mères de matériel certifié (s.l.)
 
-Les cultures de vignes-mères, destinées à la production de matériel «certifié» doivent être exemptes des organismes nuisibles suivants:
+Les cultures de vignes-mères destinées à la production de matériel certifié (s.l.)
+doivent être exemptes des organismes nuisibles suivants:
+–
+
+agents pathogènes de la jaunisse de la vigne: Grapevine flavescence dorée
+phytoplasma, Grapevine bois noir phytoplasma;
+
+–
+
+complexe du virus du court-noué: Grapevine fanleaf virus (GFLV), Arabis
+mosaic virus (ArMV);
+
+–
+
+maladie de l’enroulement de la vigne: Grapevine leafroll-associated virus 1
+(GLRaV-1), Grapevine leafroll-associated virus 2 (GLRaV-2), Grapevine
+leafroll-associated virus 3 (GLRaV-3);
+
+–
+
+Grapevine fleck virus (GFkV, seulement pour les porte-greffes).
+
+Le régime des contrôles destiné à apporter la preuve de l’absence de contamination
+par la jaunisse de la vigne, est fixé lors de l’établissement du passeport phytosanitaire visé à l’art. 34 de l’ordonnance du 27 octobre 2010 sur la protection des végétaux24. Pour les autres organismes nuisibles, les contrôles sont effectués aux intervalles indiqués ci-dessous et selon la procédure établie par l’OFAG. Les plantes
+contaminées par les organismes nuisibles indiqués ci-dessus doivent être éliminées
+de la multiplication. Les causes des pieds manquants doivent être consignées dans le
+dossier où sont enregistrées les données concernant les vignes-mères, qu’elles soient
+imputables à la présence des organismes nuisibles indiqués ci-dessus ou à d’autres
+facteurs.
+
+24
+
+12
+
+RS 916.20
+
+916.151.3
+
+Plants de vigne
+
 Vignes-mères destinées à la production de:
-
-Organismes nuisibles1
-Maladie
-Virus
-du court- de l’enroulement
-noué2
-de la
-vigne3
 
 Matériel initial
 Matériel de base
 Matériel de multiplication certifié
 1
 
-2
-3
-4
-5
+Organismes nuisibles1
 
-GFkV4
-
+1er contrôle
+(nombre
+Virus
+Maladie GFkV4 d’années
+suivant
+du court- de l’enl’installanoué
+roulement
+tion)
+de la
+vigne
 a)
 
 b)
@@ -862,84 +907,104 @@ I
 –
 –
 
-1er contrôle
-(ans après
-l’installation)
+1
+33
+54
 
 Répétition
 du contrôle
-(après ans)
+(nombre
+d’années
+suivant le
+1e contrôle)
 
 Part max.
 de pieds
 manquants
 (en %)
 
-1
-3
-5
-
-55
+52
 6
 10
 
 –
 –
-5
+55
 
 Contrôle:
-I = Tests phytosanitaires par indexage portant sur toutes les plantes
-A = Tests phytosanitaires portant sur toutes les plantes effectués sur la base de méthodes
+I = tests phytosanitaires par indexage portant sur toutes les plantes
+A = tests phytosanitaires portant sur toutes les plantes effectués sur la base de méthodes
 d’analyse
-K = Tests phytosanitaires portant sur des échantillons effectués sur la base de procédures
+K = tests phytosanitaires portant sur des échantillons effectués sur la base de procédures
 de contrôle complétées par des méthodes d’analyse
-Complexe du virus du court-noué: Grapevine fanleaf virus (GFLV), Arabis mosaic virus
-(ArMV)
-Maladie de l’enroulement de la vigne: Grapevine leafroll-associated virus 1 (GLRaV-1) et
-Grapevine leafroll-associated virus 3 (GLRaV-3)
-Grapevine fleck virus (GFkV, seulement pour les porte-greffes)
-Lors de la répétition du contrôle, celui-ci porte uniquement sur les organismes nuisibles a)
-et b) effectué sur la base d’une méthode d’analyse
+Lors de la répétition du contrôle, seuls les organismes nuisibles a) et b) sont contrôlés au
+moyen de méthodes d’analyse
+Le premier contrôle est effectué au bout de six ans si une inspection visuelle de toutes les
+plantes a lieu chaque année après l’installation en vue de la détection du virus du courtnoué ou de la maladie de l’enroulement de la vigne
+Le premier contrôle est effectué au bout de dix ans si une inspection visuelle de toutes les
+plantes a lieu chaque année après l’installation en vue de la détection du virus du courtnoué ou de la maladie de l’enroulement de la vigne
+Causé par le virus du court-noué et par la maladie de l’enroulement de la vigne
 
-Les contrôles sont réalisés selon la fréquence indiquée ci-dessus conformément aux
-procédures fixées par l’office. Les plants contaminés doivent être éliminés. Les
-causes des pieds manquants, qu’elles soient imputables à la présence des organismes
-nuisibles indiqués ci-dessus ou à d’autres facteurs, doivent être consignées dans le
-dossier où sont enregistrées les données concernant les vignes-mères.
+2
+3
 
-12
+4
 
-916.151.3
-
-Plants de vigne
+5
 
 2.2.2
 
 Cultures de vignes-mères de matériel standard
 
-Concernant les cultures de vignes-mères destinées à la production de matériel standard, le pourcentage de pieds manquants dus au virus du court-noué et à la maladie
-de l’enroulement de la vigne ne doit pas dépasser 10 %. Les plants contaminés
-doivent être éliminés. Les causes des pieds manquants, qu’elles soient imputables à
-la présence des organismes nuisibles indiqués ci-dessus ou à d’autres facteurs,
-doivent être consignées dans le dossier où sont enregistrées les données concernant
-les vignes-mères.
+Les cultures de vignes-mères destinées à la production de matériel standard doivent
+être exemptes des organismes nuisibles suivants:
+–
 
-2.2.3
+agents pathogènes de la jaunisse de la vigne: Grapevine flavescence dorée
+phytoplasma, Grapevine bois noir phytoplasma;
 
-Pépinières
+–
 
-Une inspection officielle annuelle sur pied, basée sur des méthodes visuelles, corroborée, le cas échéant, par des essais appropriés ou une seconde inspection sur pied,
-atteste que les pépinières sont exemptes du virus du court-noué et de la maladie de
-l’enroulement de la vigne.
+complexe du virus du court-noué: Grapevine fanleaf virus (GFLV), Arabis
+mosaic virus (ArMV);
 
+–
+
+maladie de l’enroulement de la vigne: Grapevine leafroll-associated virus 1
+(GLRaV-1), Grapevine leafroll-associated virus 2 (GLRaV-2), Grapevine
+leafroll-associated virus 3 (GLRaV-3).
+
+Les cultures de vignes-mères sont soumises à des contrôles visuels destinés à apporter la preuve de l’absence de contamination conformément au régime de contrôle
+fixé lors de l’établissement du passeport phytosanitaire visé à l’art. 34 de l’ordonnance du 27 octobre 2010 sur la protection des végétaux. Les plantes contaminées
+par les organismes nuisibles indiqués ci-dessus doivent être éliminées de la multiplication. La part de pieds manquants résultant de l’élimination des plantes contaminées par le virus du court-noué ou par la maladie de l’enroulement de la vigne ne
+doit pas dépasser 10 %. Les causes des pieds manquants, doivent être consignées
+dans le dossier où sont enregistrées les données concernant les vignes-mères,
 13
 
 916.151.3
 
 Agriculture
 
-Annexe 2
-(art. 6, 7, 14, 16, 25)
+qu’elles soient imputables à la présence des organismes nuisibles indiqués ci-dessus
+ou à d’autres facteurs.
+
+2.2.3
+
+Pépinières
+
+Une inspection officielle annuelle sur pied, fondée sur des méthodes visuelles et
+corroborée, le cas échéant, par des essais appropriés ou une seconde inspection sur
+pied, atteste que les pépinières sont exemptes de la jaunisse de la vigne, du virus du
+court-noué et de la maladie de l’enroulement de la vigne.
+
+14
+
+916.151.3
+
+Plants de vigne
+
+Annexe 225
+(art. 6, 7, 15, 16 et 25)
 
 Exigences relatives au matériel de multiplication
 1
@@ -983,14 +1048,19 @@ multiplication sont classés dans cette catégorie. Les greffés-soudés issus d
 combinaison de différentes catégories de matériel de multiplication sont classés dans
 la catégorie inférieure des éléments qui la composent.
 
-14
+25
+
+Mise à jour selon le ch. II al. 2 de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er
+juillet 2012 (RO 2012 3441).
+
+15
 
 916.151.3
 
-Plants de vigne
-
 3
 3.1
+
+Agriculture
 
 Calibrage
 Boutures greffables de porte-greffes,
@@ -1038,13 +1108,13 @@ D. Talon
 Le talonnage doit être effectué sous le diaphragme, à une distance suffisante pour ne
 pas l’endommager, sans que celle-ci excède toutefois 1 cm.
 
-15
+16
 
 916.151.3
 
-3.3
+Plants de vigne
 
-Agriculture
+3.3
 
 Greffés-soudés
 
@@ -1060,11 +1130,11 @@ D. Talon
 Le talonnage doit être effectué sous le diaphragme, à une distance suffisante pour ne
 pas l’endommager, sans que celle-ci excède toutefois 1 cm.
 
-16
+17
 
 916.151.3
 
-Plants de vigne
+Agriculture
 
 Annexe 3
 (art. 21)
@@ -1133,14 +1203,13 @@ en pots, en caisses ou en cartons
 
 Le nombre d’unités et la quantité maximale ne s’appliquent pas.
 
-17
+18
+
+Plants de vigne
 
 916.151.3
-
-Agriculture
-
 Annexe 4
-(art. 21)
+(art. 21)26
 
 Exigences relatives à l’étiquetage
 A. L’étiquette doit comporter les indications suivantes:
@@ -1175,8 +1244,8 @@ catégorie;
 
 8.
 
-variété et, le cas échéant, clone; pour les greffés-soudés, cette indication
-s’applique au porte-greffes et au greffon;
+variété et, le cas échéant, pour le matériel certifié (s.l.), le clone; pour les
+greffés-soudés, cette indication s’applique au porte-greffes et au greffon;
 
 9.
 
@@ -1216,23 +1285,32 @@ b.
 
 une seule unité:
 les indications suivantes mentionnées à la partie A ne sont pas requises:
-– type de matériel de multiplication;
-– catégorie;
-– numéro du lot;
 
-18
+26
 
-Plants de vigne
+Mise à jour selon le ch. II al. 2 de l’O du DFE du 23 mai 2012, en vigueur depuis le
+1er juillet 2012 (RO 2012 3441).
 
-–
-–
-–
+19
 
 916.151.3
 
+Agriculture
+
+–
+–
+–
+–
+–
+
+type de matériel de multiplication;
+catégorie;
+numéro du lot;
 quantité;
 longueur – ne s’applique qu’aux aux boutures greffables de portegreffes;
 année de récolte.
+
+–
 
 D. Dérogation applicable aux plants de vigne en pots, en caisses ou en cartons
 Pour les plants de vigne enracinés dans un substrat quelconque, en pots, en caisses
@@ -1252,6 +1330,9 @@ le matériel de multiplication doit être assorti du document d’accompagnement
 
 E. Document d’accompagnement
 Le document d’accompagnement selon la partie D, let. c doit:
+
+20
+
 a.
 
 être établi en double exemplaire au moins (exemplaire de l’expéditeur et
@@ -1264,7 +1345,7 @@ lieu de destination;
 
 c.
 
-être conservé pendant au moins un an et tenu à la disposition de l’office à
+être conservé pendant au moins un an et tenu à la disposition de l’OFAG à
 des fins de contrôle;
 
 d.
@@ -1281,18 +1362,22 @@ contenir toutes les indications énumérées ci-dessous concernant les lots indi
 9. catégorie(s);
 10. variété(s) et, le cas échéant, clone(s); pour les greffés-soudés, cette
 indication s’applique au porte-greffes et au greffon;
-11. nombre d’unités par envoi;
-12. nombre total de lots;
-13. date de la livraison.
 
-19
+Plants de vigne
 
 916.151.3
 
-Agriculture
-
+11. nombre d’unités par envoi;
+12. nombre total de lots;
+13. date de la livraison.
 F. Indications complémentaires concernant le passeport phytosanitaire
 Sur l’étiquette destinée au marquage du matériel certifié et du matériel standard
 peuvent figurer les indications requises concernant le passeport phytosanitaire.
 
-20
+21
+
+916.151.3
+
+22
+
+Agriculture

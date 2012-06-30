@@ -4,8 +4,8 @@ sr: "916.151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/789"
 title: "Verordnung des WBF vom 2. November 2006 über die Produktion und das Inverkehrbringen von Vermehrungsmaterial von Reben (Rebenpflanzgutverordnung des WBF)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20070101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ von Vermehrungsmaterial von Reben
 916.151.3
 
 (Rebenpflanzgutverordnung des EVD)
-vom 2. November 2006 (Stand am 12. Dezember 2006)
+vom 2. November 2006 (Stand am 1. Juli 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 Absätze 1 und 2, 11 Absatz 2, 12 Absatz 3, 13,
-14 Absatz 2, 15, 17 Absatz 6 und 21 Absatz 1 der Saatgut-Verordnung
-vom 7. Dezember 19981,
+14 Absatz 2, 15, 17 Absatz 6, 20 und 21 Absatz 1
+der Vermehrungsmaterial-Verordnung vom 7. Dezember 19981,2
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -59,6 +59,9 @@ grüne Triebe: nicht verholzte Triebe;
 AS 2006 5193
 1
 SR 916.151
+2
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
 
 1
 
@@ -98,19 +101,17 @@ oder von grünen Trieben der Rebe, deren unterirdischer Teil bewurzelt ist.
 
 Art. 4
 
-Bestand, Mutterrebenbestände, Rebschulen
+Bestand, Mutterrebenbestand, Rebschule3
 
 1 Als Bestand gilt eine Vermehrungsparzelle und das darauf wachsende Vermeh-
 
 rungsmaterial.
-2 Als
+2 Als Mutterrebenbestand gilt ein Bestand von Reben, der zur Produktion von Teilen
 
-Mutterrebenbestände gelten Bestände von Reben, die zur Produktion von
-Teilen von Reben bestimmt sind.
+von Reben bestimmt ist.4
+3 Als Rebschule gilt ein Bestand von Reben, der zur Produktion von Pflanzgut
 
-3 Als Rebschulen gelten Bestände von Reben, die zur Produktion von Pflanzgut
-
-bestimmt sind.
+bestimmt ist.5
 Art. 5
 
 Nuklearstock
@@ -127,12 +128,27 @@ Anerkanntes Vermehrungsmaterial
 zertifiziertes Material.
 2 Als Vorstufenmaterial gilt Vermehrungsmaterial, das:
 
-2
-
 a.
+
+3
+4
+5
+
+2
 
 unmittelbar vegetativ aus im Nuklearstock vorhandenem Material gewonnen
 worden ist;
+
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+
+Rebenpflanzgutverordnung des EVD
+
+916.151.3
 
 b.
 
@@ -150,10 +166,6 @@ die Voraussetzungen der Anhänge 1 und 2 für Vorstufenmaterial erfüllt; und
 e.
 
 nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
-
-Rebenpflanzgutverordnung des EVD
-
-916.151.3
 
 3 Als Basismaterial gilt Vermehrungsmaterial, das:
 
@@ -222,44 +234,43 @@ d.
 
 nach den Regeln dieser Verordnung produziert worden ist.
 
-3. Abschnitt: Rebsortenliste
-Art. 8
-
-Grundsatz
-
-1 Das Bundesamt für Landwirtschaft (Bundesamt) erlässt die Liste der Rebsorten,
-
-deren Material zur Anerkennung zugelassen ist, und der Rebsorten, deren Material
-zur Produktion von Standardmaterial zugelassenen ist (Rebsortenliste).
-2 Die zur Anerkennung zugelassenen Klone werden in der Rebsortenliste unter der
-
-betreffenden Sorte aufgeführt.
-
 3
 
 916.151.3
 
 Landwirtschaft
 
-3 Das Bundesamt führt für alle in der Rebsortenliste aufgeführten Sorten ein Ver-
+3. Abschnitt: Rebsortenliste
+Art. 8
 
-zeichnis über die wichtigsten morphologischen und physiologischen Unterscheidungsmerkmale.
+Grundsatz
+
+1 Das Bundesamt für Landwirtschaft (BLW) erlässt die Liste der Rebsorten, deren
+
+Material zur Anerkennung zugelassen ist, und der Rebsorten, deren Material zur
+Produktion von Standardmaterial zugelassenen ist (Rebsortenliste).6
+2 Die zur Anerkennung zugelassenen Klone werden in der Rebsortenliste unter der
+
+betreffenden Sorte aufgeführt.
+3 Das BLW7 führt für alle in der Rebsortenliste aufgeführten Sorten ein Verzeichnis
+
+über die wichtigsten morphologischen und physiologischen Unterscheidungsmerkmale.
 4 Ist bekannt, dass Vermehrungsmaterial einer Sorte in einem anderen Land unter
 
 einer anderen Bezeichnung im Verkehr ist, so wird auch diese Bezeichnung in der
 Rebsortenliste angegeben.
-5 Die Bezeichnung einer Sorte muss den Anforderungen nach Artikel 6 des Sorten-
+5 Die Bezeichnung einer Sorte muss den Anforderungen nach Artikel 12 des Sorten-
 
-schutzgesetzes vom 20. März 19752 genügen. Die zum Zeitpunkt des Inkrafttretens
+schutzgesetzes vom 20. März 19758 genügen. Die zum Zeitpunkt des Inkrafttretens
 dieser Verordnung nicht geschützten Sorten werden mit der Bezeichnung benannt,
-die in der Rebsortenliste aufgeführt ist.
+die in der Rebsortenliste aufgeführt ist.9
 Art. 9
 
 Aufnahmebedingungen
 
-1 Eine Sorte wird vom Bundesamt als anerkennbare Sorte in die Rebsortenliste
+1 Eine Sorte wird vom BLW als anerkennbare Sorte in die Rebsortenliste aufge-
 
-aufgenommen, wenn:
+nommen, wenn:
 a.
 
 sie auf ihre Unterscheidbarkeit, Beständigkeit und Homogenität geprüft
@@ -274,19 +285,39 @@ c.
 
 sie gemäss international anerkannten Methoden, insbesondere jenen der
 Pflanzenschutzorganisation Europas und der Mittelmeerländer (EPPO), vom
-Bundesamt auf ihre Befallsfreiheit von den im Anhang 1 genannten Schadorganismen geprüft wurde.
+BLW auf ihre Befallsfreiheit von den im Anhang 1 genannten Schadorganismen geprüft wurde.
 
-2 Ein Klon einer nach Absatz 1 aufgenommenen Sorte wird vom Bundesamt in die
+2 Ein Klon einer nach Absatz 1 aufgenommenen Sorte wird vom BLW in die Reb-
 
-Rebsortenliste aufgenommen, wenn die Anforderungen nach Absatz 1 Buchstaben b
-und c erfüllt sind.
-3 Das Bundesamt nimmt Sorten oder Klone in die Rebsortenliste auf, deren Befalls-
+sortenliste aufgenommen, wenn die Anforderungen nach Absatz 1 Buchstaben b und
+c erfüllt sind.
 
-freiheit mit den Methoden nach Absatz 1 Buchstabe c von einer amtlichen ausländischen Stelle überprüft wurde, sofern deren Methoden als gleichwertig anerkannt
-sind.
-4 Eine Sorte wird vom Bundesamt als zur Produktion von Standardmaterial zugelas-
+6
+7
+8
+9
 
-sene Sorte in die Rebsortenliste aufgenommen, wenn:
+4
+
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Ausdruck gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 232.16
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+
+Rebenpflanzgutverordnung des EVD
+
+916.151.3
+
+3 Das BLW nimmt Sorten oder Klone in die Rebsortenliste auf, deren Befallsfreiheit
+
+mit den Methoden nach Absatz 1 Buchstabe c von einer amtlichen ausländischen
+Stelle überprüft wurde, sofern deren Methoden als gleichwertig anerkannt sind.
+4 Eine Sorte wird vom BLW als zur Produktion von Standardmaterial zugelassene
+
+Sorte in die Rebsortenliste aufgenommen, wenn:
 a.
 
 sie auf ihre Unterscheidbarkeit, Beständigkeit und Homogenität geprüft
@@ -299,22 +330,8 @@ Züchterin oder dessen oder deren Vertretung erfolgt.
 
 5 Die Prüfung der Rebsorten auf ihre Unterscheidbarkeit, Beständigkeit und Homo-
 
-genität wird nach den Bestimmungen der Richtlinie 2004/29/EG der Kommission3
-durchgeführt. Bei den bereits am 31. Dezember 1971 in Verkehr gebrachten Reb2
-3
-
-4
-
-SR 232.16
-Richtlinie 2004/29/EG der Kommission vom 4. März 2004 zur Festlegung von
-Merkmalen und Mindestanforderungen für die Prüfung von Rebsorten, ABl. L 71 vom
-10.3.2004, S. 22.
-
-Rebenpflanzgutverordnung des EVD
-
-916.151.3
-
-sorten gilt als offizielle Beschreibung die Beschreibung in den offiziellen rebsortenkundlichen Publikationen.
+genität wird nach den Bestimmungen der Richtlinie 2004/29/EG der Kommission10
+durchgeführt. Bei den bereits am 31. Dezember 1971 in Verkehr gebrachten Rebsorten gilt als offizielle Beschreibung die Beschreibung in den offiziellen rebsortenkundlichen Publikationen.
 6 Eine Sorte, deren offizielle Beschreibung in Vorbereitung ist, kann bis zum Abschluss der Beschreibung provisorisch in die Rebsortenliste aufgenommen werden,
 wenn sie die Bedingung nach Absatz 1 Buchstabe b erfüllt.
 
@@ -324,8 +341,8 @@ Erhaltungszüchtung
 
 1 Die Erhaltungszüchtung der in der Rebsortenliste aufgenommenen Sorten oder
 
-Klone muss durch eine vom Bundesamt anerkannte Methode sichergestellt sein. Sie
-muss jederzeit durch das Bundesamt kontrolliert werden können.
+Klone muss durch eine vom BLW anerkannte Methode sichergestellt sein. Sie muss
+jederzeit durch das BLW kontrolliert werden können.
 2 Die Erhaltungszüchtung darf im Ausland durchgeführt werden, wenn die dortige
 
 Kontrolle als gleichwertig anerkannt ist.
@@ -335,28 +352,41 @@ Aufnahmegesuch
 
 1 Gesuche um Aufnahme in die Rebsortenliste sind vom Züchter oder der Züchterin
 
-oder dessen oder deren Vertretung beim Bundesamt einzureichen. Gesuchsteller und
-Gesuchstellerinnen ohne Wohnsitz oder Sitz in der Schweiz müssen einen Vertreter
-oder eine Vertreterin in der Schweiz haben.
+oder dessen oder deren Vertretung beim BLW einzureichen. Gesuchsteller und
+Gesuchstellerinnen ohne Wohnsitz oder Sitz in der Schweiz müssen einen bevollmächtigten Verfahrensvertreter oder eine bevollmächtige Verfahrensvertreterin in
+der Schweiz haben.11
 2 Der Gesuchsteller oder die Gesuchstellerin hat ein Gesuchsdossier nach den An-
 
-weisungen des Bundesamtes einzureichen.
+weisungen des BLW einzureichen.
 3 Auf
 
 Gesuch einer Produzentengruppe oder einer Berufsorganisation kann das
-Bundesamt eine Sorte in die Rebsortenliste aufnehmen, wenn die Sorte für den
-Weinbau ein besonderes Interesse darstellt und nicht nach dem Sortenschutzgesetz
-vom 20. März 19754 geschützt ist.
+BLW eine Sorte in die Rebsortenliste aufnehmen, wenn die Sorte für den Weinbau
+ein besonderes Interesse darstellt und nicht nach dem Sortenschutzgesetz vom 20.
+März 197512 geschützt ist.
 
+10
+
+11
+12
+
+Richtlinie 2004/29/EG der Kommission vom 4. März 2004 zur Festlegung von
+Merkmalen und Mindestanforderungen für die Prüfung von Rebsorten, ABl. L 71 vom
+10.3.2004, S. 22.
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+SR 232.16
+
+5
+
+916.151.3
 Art. 12
+
+Landwirtschaft
 
 Streichung aus der Rebsortenliste
 
 Eine Sorte oder ein Klon kann aus der Rebsortenliste gestrichen werden, wenn:
-
-4
-5
-
 a.
 
 die in Artikel 9 festgelegten Bedingungen nicht mehr erfüllt sind;
@@ -377,29 +407,17 @@ hat;
 
 e.
 
-die Voraussetzungen für die Ergreifung der Vorsorgemassnahmen nach Artikel 148a Absatz 1 Landwirtschaftsgesetzes vom 29. April 19985 erfüllt
+die Voraussetzungen für die Ergreifung der Vorsorgemassnahmen nach Artikel 148a Absatz 1 Landwirtschaftsgesetzes vom 29. April 199813 erfüllt
 sind.
-
-SR 232.16
-SR 910.1
-
-5
-
-916.151.3
-
-Landwirtschaft
 
 4. Abschnitt: Anerkennung von Vermehrungsmaterial
 Art. 13
 
 Anerkennung von Materialposten
 
-1 Ein Materialposten wird durch das Bundesamt anerkannt, wenn:
+1 Ein Materialposten wird durch das BLW anerkannt, wenn:
 
-a.
-
-die betreffende Sorte in der Rebsortenliste aufgeführt ist;
-
+a.14 die betreffende Sorte und gegebenenfalls der betreffende Klon in der Rebsortenliste oder in einer als gleichwertig anerkannten Rebsortenliste als anerkennungsfähig aufgeführt ist;
 b.
 
 das Vermehrungsmaterial von einem zugelassenen Produzenten oder einer
@@ -413,22 +431,36 @@ d.
 
 die Anforderungen nach Artikel 15 Absatz 1 erfüllt sind.
 
-2 Materialposten müssen für die Anerkennung beim Bundesamt innerhalb der von
+2 Materialposten müssen für die Anerkennung beim BLW innerhalb der von ihm
 
-ihm festgelegten Frist angemeldet werden.
+festgelegten Frist angemeldet werden.
 Art. 14
 
 Registrierung von Beständen
 
-1 Bestände werden vom Bundesamt registriert, wenn die in Anhang 1 festgelegten
+1 Bestände werden vom BLW registriert, wenn die in Anhang 1 festgelegten Anfor-
 
-Anforderungen erfüllt sind.
-2 Gesuche um Registrierung von Beständen sind beim Bundesamt innerhalb der von
+derungen erfüllt sind.
+2 Gesuche um Registrierung von Beständen sind beim BLW innerhalb der von ihm
 
-ihm festgelegten Frist einzureichen.
-3 Das Bundesamt lässt die in Anhang 1 vorgesehenen Analysen von einem vom
+festgelegten Frist einzureichen.
+3 Das BLW lässt die in Anhang 1 vorgesehenen Analysen von einem vom BLW
 
-Bundesamt anerkannten Labor durchführen.
+anerkannten Labor durchführen.
+
+13
+14
+
+6
+
+SR 910.1
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+
+Rebenpflanzgutverordnung des EVD
+
+916.151.3
+
 4 Das
 
 im Nuklearstock vorhandene Material muss unter Bedingungen gehalten
@@ -442,10 +474,10 @@ b.
 
 den Fortbestand der Sorte oder des Klons durch Erhaltungszüchtung gewährleisten.
 
-5 Das Bundesamt kann in Abweichung von Artikel 6 Absatz 2 Buchstabe b erlauben,
-dass Vorstufenmaterial durch einen zugelassenen Produzenten produziert wird; das
-Bundesamt entscheidet über die Anforderungen bezüglich dieser Produktion.
+5 Das BLW kann in Abweichung von Artikel 6 Absatz 2 Buchstabe b erlauben, dass
 
+Vorstufenmaterial durch einen zugelassenen Produzenten produziert wird; das BLW
+entscheidet über die Anforderungen bezüglich dieser Produktion.
 Art. 15
 
 Anforderung an die Materialposten
@@ -456,23 +488,17 @@ Materialposten darf nur aus vom gleichen Produzenten oder der gleichen
 Produzentin erzeugtem Vermehrungsmaterial der gleichen Kategorie und der gleichen Sorte oder gegebenenfalls des gleichen Klons bestehen und von einem einzigen
 Erntejahr stammen. Das Vermehrungsmaterial muss die Anforderungen nach Anhang 2 erfüllen.
 
-2 Das Bundesamt kann die Vermehrung einer zusätzlichen Stufe von Basismaterial
+2 Das BLW kann die Vermehrung einer zusätzlichen Stufe von Basismaterial bewil-
 
-bewilligen, falls auf dem Markt nicht genügend Vermehrungsmaterial erhältlich ist.
-Es entscheidet über die entsprechenden Produktionsanforderungen.
-
-6
-
-Rebenpflanzgutverordnung des EVD
-
-916.151.3
+ligen, falls auf dem Markt nicht genügend Vermehrungsmaterial erhältlich ist. Es
+entscheidet über die entsprechenden Produktionsanforderungen.
 
 5. Abschnitt: Produktion von Standardmaterial
 Art. 16
 Als Standardmaterial produziert werden darf nur Vermehrungsmaterial:
-a.
+a.15 einer Sorte, die in der Rebsortenliste oder in einer als gleichwertig anerkannten Rebsortenliste eingetragen ist;
 
-einer Sorte, die in der Rebsortenliste eingetragen ist;
+15
 
 b.
 
@@ -487,34 +513,53 @@ d.
 
 das die Anforderungen nach Anhang 2 erfüllt.
 
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+
+7
+
+916.151.3
+
+Landwirtschaft
+
 6. Abschnitt: Zulassung von Produzenten und Produzentinnen
 Art. 17
 
 Zulassungsverfahren
 
-1 Gesuche um Zulassung als Produzent oder Produzentin sind an das Bundesamt zu
+1 Gesuche um Zulassung als Produzent oder Produzentin sind an das BLW zu rich-
 
-richten; dieses erteilt die Zulassung und teilt jedem Produzenten und jeder Produzentin eine Nummer zu.
+ten; dieses erteilt die Zulassung und teilt jedem Produzenten und jeder Produzentin
+eine Nummer zu.
 2 Für die Produktion von anerkanntem Vermehrungsmaterial und die Produktion von
 
 Standardmaterial ist eine gesonderte Zulassung erforderlich. Produzenten und Produzentinnen, welche im Zeitpunkt des Inkrafttretens dieser Verordnung bereits im
 Rahmen des Pflanzenpasses zugelassen sind, gelten als zugelassene Produzenten
 und Produzentinnen von Standardmaterial.
-Art. 18
+Art. 1816
 
 Pflichten der Produzenten und Produzentinnen
 
-Die zugelassenen Produzenten und Produzentinnen sind verpflichtet, in ihren Vermehrungsparzellen visuelle Kontrollen zur Feststellung der in Anhang 1 genannten
-Schadorganismen durchzuführen und befallene Pflanzen zu entfernen.
+1 Die zugelassenen Produzenten und Produzentinnen sind dafür verantwortlich, dass
+
+das von ihnen in den Verkehr gebrachte Material den Vorgaben dieser Verordnung
+entspricht.
+2 Sie sind verpflichtet, in ihren Vermehrungsparzellen visuelle Kontrollen zur Fest-
+
+stellung der in Anhang 1 genannten Schadorganismen durchzuführen, befallene
+Pflanzen zu entfernen und dies in ihren Aufzeichnungen über die Vermehrungsparzellen zu dokumentieren.
 Art. 19
 
 Aufhebung der Zulassung
 
-Das Bundesamt kann die Zulassung eines Produzenten oder einer Produzentin
-teilweise oder vollständig aufheben, wenn es feststellt, dass:
-a.
+Das BLW kann die Zulassung eines Produzenten oder einer Produzentin teilweise
+oder vollständig aufheben, wenn es feststellt, dass:
+a.17 die Bestände und die zugehörigen Dokumentationen nicht den Anforderungen dieser Verordnung entsprechend geführt werden;
 
-die Anforderungen an den Bestand nicht mehr erfüllt sind;
+16
+17
+
+8
 
 b.
 
@@ -524,11 +569,14 @@ c.
 
 die Pflichten nach Artikel 18 nicht erfüllt werden.
 
-7
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+
+Rebenpflanzgutverordnung des EVD
 
 916.151.3
-
-Landwirtschaft
 
 7. Abschnitt: Aufbereitung der Posten
 Art. 20
@@ -554,13 +602,13 @@ Anforderungen an die Verpackung von Vermehrungsmaterial sind in Anhang 3 definie
 4 Die
 
 Zuteilung der Etiketten für anerkanntes Material an die Produzenten und
-Produzentinnen erfolgt gemäss den Weisungen des Bundesamtes entsprechend dem
-Produktionspotenzial, das bei der offiziellen Kontrolle festgestellt wurde.
+Produzentinnen erfolgt gemäss den Weisungen des BLW entsprechend dem Produktionspotenzial, das bei der offiziellen Kontrolle festgestellt wurde.
 
-5 Die Befestigung der Etiketten erfolgt gemäss den Weisungen des Bundesamtes
-unter der Verantwortung des Produzenten oder der Produzentin; die Etikette muss
-durch das Verschlusssystem gesichert sein. Der Produzent oder der Produzentin
-muss über Verpackung und Etikettierung laufend Buch führen.
+5 Die Befestigung der Etiketten erfolgt gemäss den Weisungen des BLW unter der
+
+Verantwortung des Produzenten oder der Produzentin; die Etikette muss durch das
+Verschlusssystem gesichert sein. Der Produzent oder der Produzentin muss über
+Verpackung und Etikettierung laufend Buch führen.
 6 Die Verpackungen sind auf der Aussenseite mit einer den Anforderungen nach
 
 Anhang 4 entsprechenden offiziellen Etikette zu versehen.
@@ -588,21 +636,19 @@ braun für Material einer Kategorie mit weniger strengen Anforderungen.
 
 8 Die Etiketten müssen vom Empfänger oder der Empfängerin des Vermehrungs-
 
-materials während mindestens einem Jahr aufbewahrt und dem Bundesamt auf
-Verlangen zur Verfügung gestellt werden.
-9 Das
+materials während mindestens einem Jahr aufbewahrt und dem BLW auf Verlangen
+zur Verfügung gestellt werden.
+9 Das BLW kann genehmigen, dass mehrere Posten von Pfropfreben und Wurzelre-
 
-Bundesamt kann genehmigen, dass mehrere Posten von Pfropfreben und
-Wurzelreben gleicher Eigenschaften mit jeweils nur einer Etikette versehen in
-Verkehr gebracht werden können. In diesem Fall müssen diese Posten so miteinander verbunden sein, dass bei einer Trennung die Verbindung verletzt wird und nicht
-wieder verwendet werden kann. Die Befestigung der Etikette wird durch diese
-Verbindung gesichert. Eine Wiederverschliessung ist nicht zulässig.
+ben gleicher Eigenschaften mit jeweils nur einer Etikette versehen in Verkehr gebracht werden können. In diesem Fall müssen diese Posten so miteinander verbunden sein, dass bei einer Trennung die Verbindung verletzt wird und nicht wieder
+verwendet werden kann. Die Befestigung der Etikette wird durch diese Verbindung
+gesichert. Eine Wiederverschliessung ist nicht zulässig.
 
-8
-
-Rebenpflanzgutverordnung des EVD
+9
 
 916.151.3
+
+Landwirtschaft
 
 8. Abschnitt: Inverkehrbringen
 Art. 22
@@ -619,14 +665,17 @@ b.
 
 Standardmaterial, sofern es nicht zur Verwendung als Unterlagsreben bestimmt ist.
 
+1bis Es darf mit der Angabe eines Klons nur in Verkehr gebracht werden, wenn es als
+Vorstufenmaterial, Basismaterial oder zertifiziertes Material anerkannt wurde.18
 2 Sofern es die phytosanitäre Qualität des Vermehrungsmaterials erfordert, kann das
 
-Bundesamt die Behandlung mit Pflanzenschutzmitteln oder einem anderen wirksamen Verfahren gegen Krankheiten und Schädlinge verlangen, die durch dieses
-Material verbreitet werden.
-3 Das Bundesamt kann die Bewilligung erteilen, angemessene Mengen Vermeh-
+BLW die Behandlung mit Pflanzenschutzmitteln oder einem anderen wirksamen
+Verfahren gegen Krankheiten und Schädlinge verlangen, die durch dieses Material
+verbreitet werden.
+3 Das BLW kann die Bewilligung erteilen, angemessene Mengen Vermehrungsmate-
 
-rungsmaterial in den Verkehr zu bringen, welches die Anforderungen nach Absatz 1
-Buchstabe a nicht erfüllt, wenn das Material bestimmt ist für:
+rial in den Verkehr zu bringen, welches die Anforderungen nach Absatz 1 Buchstabe
+a nicht erfüllt, wenn das Material bestimmt ist für:
 a.
 
 Versuche oder wissenschaftliche Zwecke;
@@ -639,115 +688,64 @@ c.
 
 Massnahmen zur Erhaltung der genetischen Vielfalt.
 
-4 Das Bundesamt kann in Abweichung von Absatz 1 das Inverkehrbringen von
+4 Das BLW kann in Abweichung von Absatz 1 das Inverkehrbringen von Vermeh-
 
-Vermehrungsmaterial bewilligen, das mit In-vitro-Vermehrungsverfahren produziert
-worden ist.
-5 Das Bundesamt kann in Abweichung von Artikel 21 das Inverkehrbringen von
+rungsmaterial bewilligen, das mit In-vitro-Vermehrungsverfahren produziert worden
+ist.
+5 Das BLW kann in Abweichung von Artikel 21 das Inverkehrbringen von Klein-
 
-Kleinmengen zur Lieferung an den Endverbraucher oder die Endverbraucherin
-erlauben; es legt die entsprechenden Bestimmungen fest.
-Art. 23
+mengen zur Lieferung an den Endverbraucher oder die Endverbraucherin erlauben;
+es legt die entsprechenden Bestimmungen fest.
+Art. 2319
 
-Ausländisches Vermehrungsmaterial
+8a. Abschnitt:20 Einspracheverfahren
+Art. 23a
+Gegen Verfügungen, die gestützt auf diese Verordnung erlassen werden, kann innert
+zehn Tagen beim BLW Einsprache erhoben werden.
 
-1 Das Bundesamt erlässt eine Liste der Länder, deren Anforderungen an die Produk-
+18
+19
+20
 
-tion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und von
-Standardmaterial als gleichwertig anerkannt werden.
-2 Es kann zulassen, dass Material von Sorten, die in einem Sortenkatalog eines in der
+10
 
-Liste nach Absatz 1 aufgeführten Landes aufgenommen sind, in Verkehr gebracht
-wird.
-3 Für die Einfuhr von Vermehrungsmaterial aus Ländern, welche nicht in der Liste
+Eingefügt durch Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Aufgehoben durch Ziff. I der V des EVD vom 23. Mai 2012, mit Wirkung seit
+1. Juli 2012 (AS 2012 3441).
+Eingefügt durch Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
 
-nach Absatz 1 aufgeführt sind, ist eine Bewilligung erforderlich. Für die Bewilligung müssen dem Bundesamt folgende Angaben gemacht werden:
-a.
-
-Art (botanische Bezeichnung);
-
-b.
-
-Sorte und gegebenenfalls deren Klon; bei Pfropfreben beziehen sich diese
-Angaben sowohl auf die Unterlagen als auch auf die Edelreiser;
-
-c.
-
-Kategorie;
-
-d.
-
-Art des Vermehrungsmaterials;
-
-9
+Rebenpflanzgutverordnung des EVD
 
 916.151.3
-
-Landwirtschaft
-
-e.
-
-Erzeugerland und amtliche Kontrollstelle;
-
-f.
-
-Versandland, falls verschieden vom Erzeugerland;
-
-g.
-
-Importeur; und
-
-h.
-
-Menge des Vermehrungsmaterials.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 24
 
 Vollzug
 
-Das Bundesamt vollzieht diese Verordnung.
-Art. 25
-
-Übergangsbestimmungen
-
-1 Vermehrungsmaterial darf bis zum 31. Juli 2008 nach bisherigem Recht in Verkehr
-
-gebracht werden.
-2 Mutterrebenbestände von Unterlagsreben, welche vor Inkrafttreten dieser Verord-
-
-nung angelegt wurden, können zur Produktion von zertifizierten Unterlagen zugelassen werden, wenn sie den Anforderungen nach Anhang 1 genügen. Das Bundesamt
-prüft auf Gesuch des Produzenten oder der Produzentin bis zum 31. Dezember 2007,
-ob die Anforderungen eingehalten sind. Das Material aus diesen Parzellen muss den
-Anforderungen nach Anhang 2 an das zertifizierte Material entsprechen.
-3 Mutterrebenbestände zur Produktion von Basismaterial, welche vor dem 1. Januar
-
-2005 angelegt wurden, sowie Mutterrebenbestände zur Produktion von zertifiziertem
-Material, welche vor dem 1. Januar 2003 angelegt wurden, müssen im Jahr 2007
-einer Kontrolle nach Anhang 1 Ziffer 2.2.1 unterzogen werden.
-4 Rebsorten
-
-sowie deren Klone, welche zum Zeitpunkt des Inkrafttretens dieser
-Verordnung zur Anerkennung zugelassen sind, werden vom Bundesamt als anerkennbare Sorten nach Artikel 8 in die Rebsortenliste aufgenommen. Rebsorten,
-welche zum Zeitpunkt des Inkrafttretens dieser Verordnung im Rebsortenverzeichnis6 aufgeführt sind, werden vom Bundesamt als zur Produktion von Standardmaterial zugelassene Sorten nach Artikel 8 in die Rebsortenliste aufgenommen.
+Das BLW vollzieht diese Verordnung.
+Art. 2521
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-6
+21
 
-10
+Aufgehoben durch Ziff. I der V des EVD vom 23. Mai 2012, mit Wirkung seit
+1. Juli 2012 (AS 2012 3441).
 
-Siehe SR 916.143.5
+11
 
 916.151.3
 
-Rebenpflanzgutverordnung des EVD
+Landwirtschaft
 
-Anhang 1
-(Art. 6, 7, 9, 13, 15, 16, 18, 25)
+Anhang 122
+(Art. 6, 7, 14, 16 und 18)
 
 Anforderungen an den Bestand
 1
@@ -760,14 +758,13 @@ a.
 
 Die Parzellen zur Produktion von Vorstufen- und Basismaterial sowie Mutterrebenbestände zur Produktion von zertifiziertem Material müssen frei sein
 von Nepoviren oder deren Vektoren, insbesondere von virenübertragenden
-Nematoden. Die Befallsfreiheit ist mit einem Indikatortest oder einer nematologischen Untersuchung oder durch die Beobachtung und nötigenfalls Untersuchung der alten Rebbestände nach den Vorschriften des Bundesamtes
-zu überprüfen.
+Nematoden. Die Befallsfreiheit ist mit einem Indikatortest oder einer nematologischen Untersuchung oder durch die Beobachtung und nötigenfalls Untersuchung der alten Rebbestände nach den Vorschriften des BLW zu überprüfen.
 
 b.
 
-Rebschulparzellen zur Produktion von zertifiziertem Material dürfen keine
-vom Bundesamt festgelegten Vorkulturen enthalten, andernfalls werden sie
-nach dem unter Buchstabe a erwähnten Verfahren geprüft.
+Rebschulparzellen zur Produktion von anerkanntem Material dürfen keine
+vom BLW festgelegten Vorkulturen enthalten; andernfalls werden sie nach
+dem unter Buchstabe a erwähnten Verfahren geprüft.
 
 1.2
 
@@ -780,12 +777,24 @@ angelegt werden. Der Mindestabstand zu einem Ertragsweinberg oder Mutterrebenbes
 
 b.
 
-Das zur Produktion von veredelungsfähigen Unterlagsreben, Edelreisern,
-Blindholz, Wurzelreben und Pfropfreben verwendete Vermehrungsmaterial
-muss aus mit Erfolg kontrollierten Mutterrebenbeständen stammen.
+Das zur Produktion von anerkannten veredelungsfähigen Unterlagsreben,
+Edelreisern, Blindholz, Wurzelreben und Pfropfreben verwendete Vermehrungsmaterial muss in der entsprechenden Kategorie anerkannt sein. Das zur
+Produktion von Standardmaterial verwendete Material muss anerkanntes
+Material oder Standardmaterial sein.
+
+22
+
+12
+
+Fassung gemäss Ziff. II Abs. 1 der V des EVD vom 23. Mai 2012, in Kraft seit
+1. Juli 2012 (AS 2012 3441).
+
+Rebenpflanzgutverordnung des EVD
 
 2
 2.1
+
+916.151.3
 
 Anforderungen an die Kultur
 Anforderungen in Bezug auf die Sortenechtheit
@@ -798,13 +807,7 @@ des Gesundheitszustands des Bestandes gestatten.
 Der Bestand muss sortenecht und sortenrein sein und erforderlichenfalls dem Klon
 entsprechen.
 
-11
-
-916.151.3
-
 2.2
-
-Landwirtschaft
 
 Anforderungen in Bezug auf Schadorganismen
 
@@ -820,6 +823,40 @@ Mutterrebenbestände von anerkanntem Material
 
 Mutterrebenbestände zur Produktion von anerkanntem Material müssen frei sein von
 folgenden Schadorganismen:
+–
+
+Erreger der Vergilbungskrankheit der Weinrebe: Grapevine flavescence dorée phytoplasma, Grapevine bois noir phytoplasma;
+
+–
+
+Komplex der Reisigkrankheit: Grapevine fanleaf virus (GFLV), Arabis mosaic virus (ArMV);
+
+–
+
+Blattrollkrankheit: Grapevine leafroll-associated virus 1 (GLRaV-1), Grapevine leafroll-associated virus 2 (GLRaV-2), Grapevine leafroll-associated virus 3 (GLRaV-3);
+
+–
+
+Grapevine fleck virus (GFkV) (nur bei Unterlagsreben).
+
+Für den Nachweis der Befallsfreiheit der Mutterrebenbestände von der Vergilbungskrankheit der Weinrebe wird das Kontrollregime im Rahmen des Pflanzenpasses
+nach Artikel 34 der Pflanzenschutzverordnung vom 27. Oktober 201023 (PSV)
+festgelegt. Für die übrigen Schadorganismen werden die Kontrollen in den unten
+aufgeführten Intervallen und nach den vom BLW festgelegten Verfahren durchgeführt. Befallene Pflanzen müssen aus dem Bestand entfernt werden. Die Gründe für
+die Fehlstellen, die durch die vorgenannten Schadorganismen oder durch andere
+
+23
+
+SR 916.20
+
+13
+
+916.151.3
+
+Landwirtschaft
+
+Einwirkungen verursacht worden sind, müssen in den Aufzeichnungen über die
+Mutterrebenbestände aufgeführt werden.
 Mutterrebenbestand zur Produktion von:
 
 Vorstufenmaterial
@@ -827,19 +864,14 @@ Basismaterial
 Zertifiziertes Vermehrungsmaterial
 1
 
-2
-3
-4
-5
-
 Schadorganismen1
-Reisig- Blattrollkrankheit krankheit
+Reisigkrankheit
 
-GFkV4
-
-2
-
-3
+Erste
+Kontrolle
+Blattroll- GFkV (Jahre nach
+Installation)
+krankheit
 
 a)
 
@@ -859,10 +891,9 @@ I
 –
 –
 
-Erste
-Kontrolle
-(Jahre nach
-Installation)
+1
+33
+54
 
 Wiederholung der
 Kontrolle
@@ -873,50 +904,66 @@ Anteil
 Fehlstellen
 (in %)
 
-1
-3
-5
-
-55
+52
 6
 10
 
 –
 –
-5
+55
 
 Kontrolle:
 I = Pflanzengesundheitliche Tests aller Pflanzen mittels Indikatorverfahren
 A = Pflanzengesundheitliche Tests aller Pflanzen mittels Analysemethoden
 K = Pflanzengesundheitliche Tests durch stichprobenweise Prüfung mittels Kontrollverfahren ergänzt durch Analysemethoden
-Komplex der Reisigkrankheit: Grapevine fanleaf virus (GFLV), Arabis mosaic virus
-(ArMV)
-Blattrollkrankheit: Grapevine leafroll-associated virus 1 (GLRaV-1) und Grapevine
-leafroll-associated virus 3 (GLRaV-3)
-Grapevine fleck virus (GFkV) (nur bei Unterlagsreben)
-Bei der Wiederholung werden nur die Schadorganismen a) und b) mittels Analysemethode überprüft
+Bei der Wiederholung werden nur die Schadorganismen a) und b) mittels Analysemethoden überprüft
+Die erste Kontrolle findet nach 6 Jahren statt, sofern nach der Installation jährlich eine
+visuelle Inspektion aller Pflanzen auf das Vorhandensein der Reisigkrankheit und der
+Blattrollkrankheit erfolgt
+Die erste Kontrolle findet nach 10 Jahren statt, sofern nach der Installation jährlich eine
+visuelle Inspektion aller Pflanzen auf das Vorhandensein der Reisigkrankheit und der
+Blattrollkrankheit erfolgt
+Verursacht durch Reisig- und Blattrollkrankheit
 
-Die Kontrollen werden in den oben aufgeführten Kontrollintervallen und nach den
-vom Bundesamt festgelegten Kontrollverfahren durchgeführt. Befallene Pflanzen
-müssen entfernt werden. Die Gründe für die Fehlstellen, die durch die vorgenannten
-Schadorganismen oder andere Einwirkungen verursacht worden sind, müssen in den
-Aufzeichnungen über die Mutterrebenbestände aufgeführt werden.
+2
+3
+
+4
+
+5
 
 2.2.2
 
 Mutterrebenbestände von Standardmaterial
 
-Bei den für die Produktion von Standardmaterial bestimmten Mutterrebenbeständen
-darf der Anteil an Fehlstellen, die durch die Reisigkrankheit oder die Blattrollkrankheit verursacht worden sind, 10 % nicht überschreiten. Befallene Pflanzen müssen
-12
+Mutterrebenbestände zur Produktion von Standardmaterial müssen frei sein von
+folgenden Schadorganismen:
+–
+
+Erreger der Vergilbungskrankheit der Weinrebe: Grapevine flavescence dorée phytoplasma, Grapevine bois noir phytoplasma;
+
+–
+
+Komplex der Reisigkrankheit: Grapevine fanleaf virus (GFLV), Arabis mosaic virus (ArMV);
+
+–
+
+Blattrollkrankheit: Grapevine leafroll-associated virus 1 (GLRaV-1), Grapevine leafroll-associated virus 2 (GLRaV-2), Grapevine leafroll-associated virus 3 (GLRaV-3).
+
+Für den Nachweis der Befallsfreiheit werden die Mutterrebenbestände visuellen
+Kontrollen nach dem im Rahmen des Pflanzenpasses nach Artikel 34 PSV festgelegten Regime unterzogen. Die durch diese Schadorganismen befallenen Pflanzen
+müssen aus der Vermehrung entfernt werden. Der Anteil an den aus der Entfernung
+von Pflanzen wegen Befall durch die Reisigkrankheit oder die Blattrollkrankheit
+resultierenden Fehlstellen darf 10 Prozent nicht überschreiten. Die Gründe für die
+Fehlstellen, die durch die vorgenannten Schadorganismen oder durch andere Ein-
+
+14
 
 Rebenpflanzgutverordnung des EVD
 
 916.151.3
 
-aus der Vermehrung entfernt werden. Die Gründe für die Fehlstellen, die durch die
-vorgenannten Schadorganismen oder andere Einwirkungen verursacht worden sind,
-müssen in den Aufzeichnungen über die Mutterrebenbestände aufgeführt werden.
+wirkungen verursacht worden sind, müssen in den Aufzeichnungen über die Mutterrebenbestände aufgeführt werden.
 
 2.2.3
 
@@ -924,17 +971,17 @@ Rebschulen
 
 Die Rebschulen müssen durch eine jährliche amtliche Feldbesichtigung, die sich auf
 visuelle Methoden gründet und erforderlichenfalls durch geeignete Tests oder eine
-zweite Feldbesichtigung gestützt wird, als frei von der Reisigkrankheit und der
-Blattrollkrankheit befunden werden.
+zweite Feldbesichtigung gestützt wird, als frei von der Vergilbungskrankheit der
+Weinrebe, der Reisigkrankheit und der Blattrollkrankheit befunden werden.
 
-13
+15
 
 916.151.3
 
 Landwirtschaft
 
-Anhang 2
-(Art. 6, 7, 14, 16, 25)
+Anhang 224
+(Art. 6, 7, 15, 16 und 25)
 
 Anforderungen an das Vermehrungsmaterial
 1
@@ -973,7 +1020,12 @@ Besondere Anforderungen für Pfropfreben
 Pfropfreben, die aus einer Kombination derselben Kategorie von Vermehrungsmaterial bestehen, werden in diese Kategorie eingestuft. Pfropfreben, die aus einer Kombination verschiedener Kategorien von Vermehrungsmaterial bestehen, werden in
 die niedrigste Kategorie, der einer der beiden Pfropfpartner angehört, eingestuft.
 
-14
+24
+
+16
+
+Bereinigt gemäss Ziff. II Abs. 2 der V des EVD vom 23. Mai 2012, in Kraft seit
+1. Juli 2012 (AS 2012 3441).
 
 Rebenpflanzgutverordnung des EVD
 
@@ -1027,7 +1079,7 @@ D. Fuss
 Der Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht
 beschädigt wird, jedoch nicht mehr als 1 cm darunter.
 
-15
+17
 
 916.151.3
 
@@ -1049,7 +1101,7 @@ D. Fuss
 Der Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht
 beschädigt wird, jedoch nicht mehr als 1 cm darunter.
 
-16
+18
 
 Rebenpflanzgutverordnung des EVD
 
@@ -1121,13 +1173,13 @@ und Kartonagen
 
 Die Stückzahl und die Höchstmenge finden keine Anwendung.
 
-17
+19
 
 916.151.3
 
 Landwirtschaft
 
-Anhang 4
+Anhang 425
 (Art. 21)
 
 Anforderungen an die Etikettierung
@@ -1162,7 +1214,7 @@ Kategorie
 
 8.
 
-Sorte und gegebenenfalls Klon. Bei Pfropfreben ist diese Angabe für die Unterlage und das Edelreis erforderlich
+Sorte und bei anerkanntem Material gegebenenfalls der Klon. Bei Pfropfreben ist diese Angabe für die Unterlage und das Edelreis erforderlich
 
 9.
 
@@ -1195,27 +1247,27 @@ a.
 Mehr als ein Stück
 Die für die Etikette vorgeschriebenen Angaben nach Nummer 10 unter Abschnitt A lauten: «genaue Stückzahl je Posten»
 
+25
+
+20
+
+Bereinigt gemäss Ziff. II Abs. 2 der V des EVD vom 23. Mai 2012, in Kraft seit
+1. Juli 2012 (AS 2012 3441).
+
+Rebenpflanzgutverordnung des EVD
+
 b.
+
+916.151.3
 
 Nur ein Stück
 Folgende unter Abschnitt A genannten Angaben sind nicht erforderlich:
 – Art des Vermehrungsmaterials
 – Kategorie
 – Postennummer
-
-18
-
-Rebenpflanzgutverordnung des EVD
-
-–
-–
-–
-
-916.151.3
-
-Menge
-Länge bei veredelungsfähigen Unterlagsreben
-Erntejahr
+– Menge
+– Länge bei veredelungsfähigen Unterlagsreben
+– Erntejahr
 
 D. Ausnahme bei Reben in Töpfen, Kisten oder Kartonagen
 Bei Substrat durchwurzelnden Reben in Töpfen, Kisten oder Kartonagen gilt Folgendes, wenn die Verpackungen des Vermehrungsmaterials die Anforderungen an
@@ -1246,7 +1298,8 @@ Versenders bis zum Ort des Empfängers oder der Empfängerin begleiten;
 
 c.
 
-mindestens ein Jahr lang aufbewahrt und für eine Kontrolle durch das Bundesamt bereitgehalten werden;
+mindestens ein Jahr lang aufbewahrt und für eine Kontrolle durch das BLW
+bereitgehalten werden;
 
 d.
 
@@ -1261,20 +1314,20 @@ enthalten:
 7. Pflanzenart
 8. Art(en) des Vermehrungsmaterials
 9. Kategorie(n)
-10. Sorte(n) und gegebenenfalls Klon(e). Bei Pfropfreben ist diese Angabe
-für die Unterlage und das Edelreis erforderlich
-11. Anzahl der Einzelstücke je Lieferung
-12. Gesamtanzahl der Partien
-13. Lieferdatum
 
-19
+21
 
 916.151.3
 
 Landwirtschaft
 
+10. Sorte(n) und gegebenenfalls Klon(e). Bei Pfropfreben ist diese Angabe
+für die Unterlage und das Edelreis erforderlich
+11. Anzahl der Einzelstücke je Lieferung
+12. Gesamtanzahl der Partien
+13. Lieferdatum
 F. Zusätzliche Angaben zum Pflanzenpass
 Auf der Etikette für die Kennzeichnung von anerkanntem Material und von Standardmaterial können zusätzlich die erforderlichen Angaben bezüglich Pflanzenpass
 aufgeführt werden.
 
-20
+22
