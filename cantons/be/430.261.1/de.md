@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/116305/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/116309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -129,7 +129,10 @@ aktiven Angestellten und Lehrkräfte und der Rentnerinnen und Rentner ist anzust
 abgeben.
 4 Fallen die Wählbarkeitsvoraussetzungen während der Amtsdauer dahin, muss eine Ersatzwahl
 
-stattfinden.
+stattfinden. Vorbehalten bleibt Absatz 5. [Fassung vom 2. 5. 2012]
+5 Verschiebt eine delegierte Person ihren hauptsächlichen Arbeitsort in einen anderen Wahlkreis, kann sie
+
+die laufende Amtsdauer für den Wahlkreis beenden, in dem sie gewählt wurde. [Eingefügt am 2. 5. 2012]
 Art. 8
 Amtsdauer
 1 Die Amtsdauer der Delegierten (Artikel 29 Absatz 2 BLVKG [BSG 430.261]) beginnt jeweils am 1.
@@ -143,9 +146,9 @@ Zusammensetzung
 Jeder Wahlkreis verfügt über einen Vorstand, der aus der Präsidentin oder dem Präsidenten, der
 Vizepräsidentin oder dem Vizepräsidenten und der Sekretärin oder dem Sekretär besteht.
 Art. 10
+
 Wählbarkeit
 1 Wählbar in den Vorstand sind die Delegierten des Wahlkreises.
-
 2 Die Kandidatinnen und Kandidaten müssen ihr Einverständnis mit einer allfälligen Wahl schriftlich
 
 abgeben.
@@ -209,8 +212,8 @@ Art. 17
 Verletzung von Zuständigkeits- und Verfahrensvorschriften
 Stellt eine stimmberechtigte Person die Verletzung von Zuständigkeits- oder Verfahrensvorschriften fest,
 hat sie die Präsidentin oder den Präsidenten sofort auf diese hinzuweisen.
-Art. 18
 
+Art. 18
 Vorsitz
 Die Präsidentin oder der Präsident leitet die Wahlkreisversammlung.
 Art. 19
@@ -275,7 +278,6 @@ nur wählen, wer vorgeschlagen ist.
 5 Sie prüfen zusammen mit der Sekretärin oder dem Sekretär, ob sie nicht mehr Zettel eingesammelt
 
 haben als verteilt worden sind, scheiden ungültige Zettel von den gültigen und ermitteln das Ergebnis.
-
 Art. 26
 Ungültiger Wahlgang
 Die Präsidentin oder der Präsident lässt den Wahlgang wiederholen, wenn die Zahl der eingesammelten
@@ -334,8 +336,8 @@ Der Vorstand gibt die Ergebnisse der Wahlen im Amtlichen Schulblatt, auf der Web
 anderer geeigneter Form bekannt.
 3. Übergangs- und Schlussbestimmungen
 Art. 33
-Erstmalige Wahlkreisversammlungen
 
+Erstmalige Wahlkreisversammlungen
 1 Die ersten Wahlen gemäss dieser Verordnung werden von einem Interimsvorstand einberufen und
 
 durchgeführt.
@@ -1972,11 +1974,13 @@ Kraft am 1. 1. 2008
 über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
 Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 11.11.2009 V
-
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
+
 1.12.2010 V
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
 22.12.2010 V
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
 14.12.2011 V
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
+2.5.2012 V
+BAG 12–41, in Kraft am 1. 7. 2012
