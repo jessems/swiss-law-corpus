@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "726.01.1"
 title: "RÈGLEMENT d'application de la loi du 24 juin 1996 sur les marchés publics"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/92786/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/92790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18506"
 format: "pdf"
 ---
 
-Adopté le 07.07.2004, entrée en vigueur le 01.09.2004 - Etat au 01.01.2007 (en vigueur)
+Adopté le 07.07.2004, entrée en vigueur le 01.09.2004 - Etat au 01.07.2012 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 24 juin 1996 sur les marchés publics
@@ -140,43 +140,57 @@ Chapitre III
 Procédures particulières
 
 Art. 8
-Procédure de gré à gré selon conditions (LMP-VD art. 7, lettre c)
+Procédure de gré à gré selon conditions (LMP-VD art. 7, lettre c) 2
 1
 L'adjudicateur peut adjuger un marché directement sans lancer d'appel d'offres pour des marchés soumis aux procédures
 ouvertes et sélectives, si l'une des conditions suivantes est remplie :
-a. aucune offre n'est présentée dans le cadre de la procédure ouverte, sélective ou sur invitation ou aucun
-soumissionnaire ne répond aux critères de qualification;
-b. toutes les offres présentées dans le cadre de la procédure ouverte, sélective ou sur invitation ont été concertées
-ou ne satisfont pas aux exigences essentielles de l'appel d'offres;
-c. un seul soumissionnaire entre en considération en raison des particularités techniques ou artistiques du marché
+a.
+b.
+c.
+d.
+e.
+f.
+
+g.
+h.
+i.
+j.
+k.
+l.
+
+2
+
+aucune offre n'est présentée dans le cadre de la procédure ouverte, sélective ou sur invitation ou aucun
+soumissionnaire ne répond aux critères de qualification ;
+toutes les offres présentées dans le cadre de la procédure ouverte, sélective ou sur invitation ont été concertées
+ou ne satisfont pas aux exigences essentielles de l'appel d'offres ;
+un seul soumissionnaire entre en considération en raison des particularités techniques ou artistiques du marché
 ou pour des motifs relevant du droit de la propriété intellectuelle, et il n'existe pas de solution de rechange
-adéquate;
-d. les principes fondamentaux tels que la confidentialité, le secret professionnel ou la protection de la personnalité
-ne peuvent être garantis que de cette façon;
-e. en raison d'événements imprévisibles, l'urgence du marché est telle qu'il est impossible de suivre une procédure
-ouverte, sélective ou sur invitation;
-f. des événements imprévisibles font que des prestations supplémentaires sont nécessaires pour exécuter ou
+adéquate ;
+les principes fondamentaux tels que la confidentialité, le secret professionnel ou la protection de la personnalité
+ne peuvent être garantis que de cette façon ;
+en raison d'événements imprévisibles, l'urgence du marché est telle qu'il est impossible de suivre une procédure
+ouverte, sélective ou sur invitation ;
+des événements imprévisibles font que des prestations supplémentaires sont nécessaires pour exécuter ou
 compléter un marché de construction adjugé sous le régime de la libre concurrence et le fait de séparer ces
 prestations du marché initial pour des motifs techniques ou économiques entraîne pour l'adjudicateur des
 difficultés importantes. La valeur des marchés supplémentaires ne doit pas dépasser la moitié de la valeur du
-marché initial;
-g. les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent être
+marché initial ;
+les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent être
 achetées auprès du soumissionnaire initial étant donné que l'interchangeabilité avec du matériel ou des services
-existants ne peut être garantie que de cette façon;
-h. l'adjudicateur adjuge un nouveau marché de construction lié à un marché de base similaire adjugé selon la
+existants ne peut être garantie que de cette façon ;
+l'adjudicateur adjuge un nouveau marché de construction lié à un marché de base similaire adjugé selon la
 procédure ouverte, sélective ou sur invitation. Il a mentionné dans l'appel d'offres relatif au projet de base qu'il
-est possible de recourir à la procédure de gré à gré pour de tels marchés;
-i. l'adjudicateur achète des biens nouveaux (prototypes) ou des services d'un nouveau genre qui ont été produits
+est possible de recourir à la procédure de gré à gré pour de tels marchés ;
+l'adjudicateur achète des biens nouveaux (prototypes) ou des services d'un nouveau genre qui ont été produits
 ou mis au point à sa demande dans le cadre d'un marché de recherche, d'expérimentation, d'étude ou de
-développement original;
-j. l'adjudicateur adjuge le marché au lauréat d'un concours de projets ou portant sur les études et la réalisation, à
-condition que le concours ait été organisé conformément au présent règlement, notamment en ce qui concerne
-la publication, selon l'annexe 1, le jugement par un jury indépendant et que l'intention d'adjuger le marché au
-lauréat soit déclarée par avance;
-k. l'adjudicateur achète des biens sur un marché organisé (bourse notamment);
-l. l'adjudicateur peut acheter des biens à un prix nettement inférieur aux prix usuels à la faveur d'une offre
+développement original ;
+l'adjudicateur adjuge le marché au lauréat d'un concours ou d’un mandat d’études parallèles, à condition que la
+procédure suivie respecte les dispositions du présent règlement et que l’intention d’adjuger le marché au lauréat
+soit déclarée par avance ;
+l'adjudicateur achète des biens sur un marché organisé (bourse notamment) ;
+l'adjudicateur peut acheter des biens à un prix nettement inférieur aux prix usuels à la faveur d'une offre
 avantageuse limitée dans le temps (notamment dans le cas de liquidations).
-2
 
 L'adjudicateur rédige un rapport sur chaque marché adjugé de gré à gré aux conditions de cet article.
 
@@ -220,11 +234,14 @@ Chapitre IV
 Publication de l'appel d'offres
 
 Art. 11
-Forme (LMP-VD art. 8, lettre a)
+Forme (LMP-VD art. 8, lettre a) 2
 1
-Pour les procédures ouvertes ou sélectives, l'appel d'offres paraît au minimum dans la Feuille des avis officiels du Canton
-de Vaud, qui fait foi. Il est également publié sur le site internet commun à la Confédération, aux cantons et aux communes
-(www.simap.ch).
+Pour les procédures ouvertes ou sélectives, l’appel d’offres est publié sur le site internet commun à la Confédération, aux
+cantons et aux communes (www.simap.ch), qui fait foi.
+1bis
+
+Un résumé de cette publication qui contient les indications prévues par l’article 13, alinéa 1, lettres a, b, c, h, i et j, paraît
+simultanément dans la Feuille des avis officiels du Canton de Vaud.
 2
 
 Dans le cas des procédures sur invitation et de gré à gré, l'invitation à soumissionner se fait par communication directe.
@@ -234,31 +251,45 @@ Dans le cas des procédures sur invitation et de gré à gré, l'invitation à s
 La procédure de gré à gré n'est soumise à aucune prescription de forme.
 
 Art. 12
-Marchés groupés
+Marchés groupés 2
 1
 Les marchés groupés sont bien définis dans le temps et peuvent faire l'objet d'une seule publication. Elle contient au
 moins les indications fixées à l'article 13, l'obligation pour les soumissionnaires de faire part de leur intérêt ainsi que
 l'indication du lieu où des informations supplémentaires peuvent être obtenues.
+2
+
+L’article 11, alinéa 1bis, est applicable pour le surplus.
+
 Art. 13
-Indications
+Indications 2
 1
-La publication de l'appel d'offres contient au minimum les indications suivantes :
-a. le nom et l'adresse de l'adjudicateur;
-b. le type de procédure;
-c. l'objet et l'importance du marché, y compris les options concernant des marchés complémentaires;
-d. le calendrier prévu pour la publication des travaux accessoires;
-e. le délai d'exécution et de livraison;
-f. l'usage du français pour la demande de participation et la présentation de l'offre;
-g. les critères d'aptitudes et les garanties financières dans le cas où ils ne figurent pas dans les documents d'appels
-d'offres;
-h. le lieu où les documents peuvent être obtenus et leur prix;
-i. le lieu et le délai de remise d'une offre, ou d'une demande de participation à la procédure sélective;
-j. l'indication que le marché est soumis aux traités internationaux de l'OMC et de la Communauté européenne;
+La publication de l'appel d'offres sur le site internet simap (www.simap.ch) contient au minimum les indications
+suivantes :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+le nom et l'adresse de l'adjudicateur ;
+le type de procédure ;
+l'objet et l'importance du marché, y compris les options concernant des marchés complémentaires ;
+le calendrier prévu pour la publication des travaux accessoires ;
+le délai d'exécution et de livraison ;
+l'usage du français pour la demande de participation et la présentation de l'offre ;
+les critères d'aptitudes et les garanties financières dans le cas où ils ne figurent pas dans les documents d'appels
+d'offres ;
+h. le lieu où les documents peuvent être obtenus et leur prix ;
+i. le lieu et le délai de remise d'une offre, ou d'une demande de participation à la procédure sélective ;
+j. l'indication que le marché est soumis aux traités internationaux de l'OMC et de la Communauté européenne ;
 k. l'exclusion éventuelle des consortiums comme soumissionnaires;
 l. la méthode d'évaluation du critère prix et les autres critères d'adjudication par ordre d'importance ainsi que leur
-pondération, dans les cas où ils ne figurent pas dans les documents d'appel d'offres;
+pondération, dans les cas où ils ne figurent pas dans les documents d'appel d'offres ;
 m. la mention que des garanties d'exécution ou de bonne fin pourront être exigées, dans les cas où ils ne figurent
 pas dans les documents d'appel d'offres.
+
 Art. 14
 Langue (LMP-VD art. 8, lettre a - art. 13, litt. a A-IMP)
 1
@@ -266,9 +297,10 @@ Les appels d'offres ou en vue d'une préqualification, les documents de soumissi
 techniques, ainsi que les offres sont rédigés en français.
 
 726.01.1
-Chapitre V
 
 R. d'applic. LMP-VD
+
+Chapitre V
 
 Documents d'appel d'offres
 
@@ -343,7 +375,7 @@ L'adjudicateur ne peut faire usage ou transmettre ces documents à un tiers qu'a
 Les soumissionnaires conservent leurs droits d'auteur sur tous les documents, pièces ou supports qu'ils transmettent à
 l'adjudicateur.
 Art. 19
-Délais : Principe (LMP-VD art. 8, lettre c)
+Délais : Principe (LMP-VD art. 8, lettre c) 2
 1
 Tout délai est fixé de manière identique pour tous les soumissionnaires.
 2
@@ -352,16 +384,19 @@ Lors de la fixation des délais, on tient notamment compte de la complexité du 
 sous-traitance, ainsi que du temps nécessaire pour transmettre les demandes ou les offres.
 3
 
-La prolongation d'un délai vaut pour tous les soumissionnaires. Ils doivent être informés à temps et simultanément.
+La prolongation d’un délai vaut pour tous les soumissionnaires. Ils doivent en être informés à temps et simultanément.
 
 Art. 20
-Délais et exceptions (LMP-VD art. 8, lettre c - art. 13, litt. c A-IMP)
+Délais et exceptions (LMP-VD art. 8, lettre c - art. 13, litt. c A-IMP) 2
 1
-Les délais pour les marchés soumis aux traités internationaux ne peuvent être inférieurs à :
-a. 40 jours pour la présentation d'une offre depuis la publication de l'appel d'offres en procédure ouverte ou à
-compter de la date d'envoi des documents de soumissions en procédure sélective;
-b. 25 jours depuis la publication pour une demande de participation à une procédure sélective.
+Les délais pour les marchés soumis et non soumis aux traités internationaux ne peuvent être inférieurs à :
+a.
+b.
 2
+
+40 jours pour la présentation d'une offre depuis la publication de l'appel d'offres en procédure ouverte ou à
+compter de la date d'envoi des documents de soumissions en procédure sélective ;
+25 jours depuis la publication pour une demande de participation à une procédure sélective.
 
 Les délais ci-dessus, ainsi que tous les délais mentionnés dans le présent règlement, portent sur des jours calendaires.
 
@@ -382,40 +417,54 @@ c. dans des cas urgents ne permettant pas de respecter les délais, mais pas moi
 
 Chapitre VI
 
-Règles particulières applicables aux concours
+Règles particulières applicables aux concours et aux mandats d’études parallèles 2
 
 Art. 21
-Principes généraux
+Principes généraux 2
 1
-Les concours d'idées, de projets et les concours portant sur les études et la réalisation permettent à l'adjudicateur d'évaluer
-diverses solutions, notamment sous l'angle conceptuel, structurel, écologique, économique ou technique.
+Les concours et les mandats d’études parallèles permettent à l’adjudicateur d’évaluer diverses solutions, notamment sous
+l’angle conceptuel, structurel, écologique, économique ou technique.
 2
 
-On distingue les différentes formes de concours suivantes :
-a. Le concours d'idées permet d'obtenir des propositions qui contribuent à prendre des décisions d'ordre
-conceptuel ou qui résolvent des problèmes définis de manière générale et dont la réalisation ne peut pas être
-envisagée immédiatement sur la base d'un concours;
-b. Le concours de projets permet d'obtenir des propositions répondant à un programme clairement défini dont on
-envisage la réalisation et de trouver des professionnels qualifiés qui la concrétiseront;
-c. Le concours portant sur les études et la réalisation permet d'obtenir des propositions à des problèmes dont le
-cahier des charges est défini avec précision et lorsque l'adjudicateur souhaiter la collaboration de mandataires et
-d'entreprises.
+On distingue les différentes formes de concours et de mandats d’études parallèles suivantes :
+a.
+
+b.
+c.
+
+les concours ou les mandats d’idées permettent d’obtenir des propositions qui contribuent à prendre des
+décisions d’ordre conceptuel ou qui résolvent des problèmes définis de manière générale et dont la réalisation
+ne peut pas être envisagée immédiatement sur la base d’un concours ou d’un mandat de projets ou portant sur
+les études et la réalisation ;
+les concours ou les mandats de projets permettent d’obtenir des propositions répondant à un
+programme clairement défini dont on envisage la réalisation et de trouver des professionnels qualifiés qui la
+concrétiseront ;
+les concours ou les mandats portant sur les études et la réalisation permettent d’obtenir des propositions à des
+problèmes dont le cahier des charges est défini avec précision et lorsque l’adjudicateur souhaite la collaboration
+de mandataires et d’entreprises.
 
 Art. 22
-Procédures
+Formes de concurrence et procédures 2
 1
-L'adjudicateur fixe la procédure selon les cas. Il applique dans la règle les normes professionnelles, notamment le
-règlement SIA 142 et les principes généraux pour les concours d'arts plastiques.
-Art. 23
-Indemnisation et marché (Annexe 1 du règlement)
-1
-L'adjudicateur mentionne les modalités d'indemnisation dans le programme du concours. S'il applique des règlements
-professionnels, les modalités d'indemnisation prévues par ces règlements sont applicables.
+L’adjudicateur choisit la forme de concurrence et fixe la procédure selon les cas. Il applique dans la règle les
+normes professionnelles, notamment les règlements SIA 142 et 143, ainsi que les principes généraux pour les concours
+d’arts plastiques.
 2
 
-Le lauréat d'un concours d'idées n'a pas un droit de se voir adjuger un marché d'étude supplémentaire. Par contre, le
-lauréat d'un concours de projets ou d'un concours portant sur les études et la réalisation, que l'autorité publique décide de
-réaliser, a le droit de se voir adjuger le marché, sous réserve des dispositions de l'article 8, lettre j.
+Les concours sont évalués par un jury indépendant, les mandats d’études parallèles, par un collège d’experts.
+
+Art. 23
+Indemnisation et marché (Annexe 1 du règlement) 2
+1
+L’adjudicateur mentionne les modalités d’indemnisation dans le programme du concours ou du mandat d’études
+parallèles. S’il applique des règlements professionnels, les modalités d’indemnisation prévues par ces règlements sont
+applicables.
+2
+
+Le lauréat d’un concours ou d’un mandat d’idées n’a pas un droit de se voir adjuger un marché d’étude supplémentaire.
+Par contre, le lauréat d’un concours ou d’un mandat de projets ou portant sur les études et la réalisation, que l’autorité
+publique décide de réaliser, a le droit de se voir adjuger le marché, sous réserve des dispositions de l’article 8, alinéa 1,
+lettre j.
 
 Chapitre VII
 
@@ -453,16 +502,17 @@ adjudicateurs et soumissionnaires.
 
 Le fait de figurer sur une liste permanente ne donne pas le droit au soumissionnaire de présenter une offre ou d'obtenir un
 marché.
+
+726.01.1
+
+R. d'applic. LMP-VD
+
 b) inscription et exclusion (LMP-VD art. 8, lettre e)
 Art. 26
 1
 Un soumissionnaire peut demander à tout moment à être inscrit sur une liste. Sa demande doit être examinée dans un délai
 raisonnable.
-
-726.01.1
 2
-
-R. d'applic. LMP-VD
 
 Pour pouvoir être inscrit, le soumissionnaire doit au minimum :
 a. être inscrit au Registre du commerce, pour autant que cette inscription soit requise par la loi;
@@ -553,6 +603,11 @@ Indemnisation
 1
 L'élaboration d'une offre et d'une demande de participation à la procédure sélective ne donnent droit en principe à aucune
 indemnité.
+
+726.01.1
+
+Marchés publics
+
 Art. 31
 Ouverture des offres (LMP-VD art. 8, lettre c)
 1
@@ -563,10 +618,6 @@ indiqué dans les documents d'appel d'offres par au minimum deux représentants 
 Un procès-verbal est établi à l'ouverture des offres. Les noms des personnes présentes, les noms des soumissionnaires, les
 dates de réception et les prix des offres doivent y être au minimum contenus, ainsi que les éventuelles variantes et offres
 partielles.
-
-726.01.1
-
-Marchés publics
 3
 
 Les soumissionnaires et les associations professionnelles intéressées peuvent obtenir, sur demande, le procès-verbal.
@@ -645,6 +696,11 @@ Le marché est adjugé au soumissionnaire ayant présenté l'offre économiqueme
 peuvent notamment être pris en considération : le prix, les caractéristiques environnementales, la qualité, la convenance de
 la prestation, les délais, la valeur technique et culturelle, l'esthétique, les coûts d'exploitation, la créativité, le service
 après-vente, l'infrastructure nécessaire à la réalisation du marché.
+
+726.01.1
+
+R. d'applic. LMP-VD
+
 2
 
 L'engagement du soumissionnaire en faveur de la formation professionnelle et du perfectionnement professionnel, ainsi
@@ -662,20 +718,16 @@ Les méthodes d'évaluation de chaque critère retenu doivent être obligatoirem
 
 L'adjudication pour des biens largement standardisés peut également intervenir exclusivement selon le critère du prix le
 plus bas.
-
-726.01.1
-
-R. d'applic. LMP-VD
-
 Art. 38
 Division du marché
 1
 L'adjudicateur peut partager le marché par lot s'il l'a spécifié dans l'appel d'offres.
 Art. 39
-Publication de l'adjudication du marché
+Publication de l'adjudication du marché 2
 1
-Chaque adjudicateur publie, au plus tard dans les 72 jours après l'adjudication d'un marché, un communiqué qui paraît
-selon les mêmes exigences que pour l'appel d'offres.
+Chaque adjudicateur publie, au plus tard dans les 72 jours après l'adjudication d'un marché, un communiqué qui paraît sur
+le site internet simap (www.simap.ch) et dans la Feuille des avis officiels du Canton de Vaud, selon les mêmes exigences
+que pour l'appel d'offres.
 2
 
 Cette communication contient les indications suivantes :
@@ -710,11 +762,11 @@ e. le projet est modifié ou retardé de manière importante.
 L'interruption, la répétition ou le renouvellement de la procédure doivent être notifiées par écrit aux soumissionnaires.
 
 Art. 42
-Décisions de l'adjudicateur (LMP-VD art. 8, lettre g)
+Décisions de l'adjudicateur (LMP-VD art. 8, lettre g) 2
 1
 L'adjudicateur communique ses décisions par notification individuelle, sauf pour les avis d'appel d'offres. Toutefois,
-s'agissant d'adjudications de gré à gré aux conditions de l'article 8, il notifie ses décisions par publication dans la Feuille des
-avis officiels du Canton de Vaud.
+s'agissant d'adjudications de gré à gré aux conditions de l'article 8, il notifie ses décisions par publication sur le site internet
+simap (www.simap.ch), qui fait foi, et dans la Feuille des avis officiels du Canton de Vaud.
 2
 
 Les décisions de l'adjudicateur sont sommairement motivées et indiquent la voie de recours.
@@ -745,6 +797,10 @@ Surveillance des soumissionnaires
 Les adjudicateurs peuvent contrôler ou faire contrôler le respect des dispositions de la protection du travail, des conditions
 de travail et d'égalité de traitement des hommes et femmes. Sur demande, les soumissionnaires doivent en démontrer le
 respect.
+
+726.01.1
+
+Marchés publics
 2
 
 Certains contrôles peuvent être délégués par le Conseil d'Etat aux associations professionnelles intéressées.
@@ -758,10 +814,6 @@ Archivage (art 13, al.1, litt. j A-IMP)
 1
 Sauf dispositions contraires, les dossiers relatifs aux marchés publics doivent être conservés au minimum trois ans après la
 fin de la procédure.
-
-726.01.1
-
-Marchés publics
 2
 
 Les dossiers comprennent :
@@ -865,7 +917,7 @@ Tableau des modifications ( RLMP-VD )
 726.01.1
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.07.2012
 
 Règlement d'application de la loi du 24 juin 1996 sur les marchés
 publics (RLMP-VD)
@@ -895,11 +947,85 @@ Art.
 Alinéa(s)
 2-4
 
+726.01.1-02
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
+(RA/FAO 03.07.2012)
+
+historique
+
+ev le 01.07.2012
+
+(RA/FAO 03.07.2012)
+
+bloc le 27.06.2012
+Actes liés
+Art.
+C6
+8
+11
+11
+12
+13
+19
+20
+21
+22
+22
+23
+39
+42
+
+Alinéa(s)
+1j
+1
+1bis
+2
+1
+3
+1
+1
+2
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 
 726.01.1
@@ -918,20 +1044,20 @@ Comm. A : Accord du 15.04.1994 sur les marchés publics (RS 0.632.231.422)
 Comm. B : Accord du 21.06.1999 entre la Confédération suisse et la Communauté européenne sur
 certains aspects relatifs aux marchés publics (RS 0.172.052.68)
 Comm. C : Loi fédérale du 06.10.1995 sur le marché intérieur (RS 943.02)
-Comm. D : Accord intercantonal du 25.11.1994 sur les marchés publics ( RSV 726.91)
-Comm. E : Loi du 24.06.1996 sur les marchés publics ( RSV 726.01)
+Comm. D : Accord intercantonal du 25.11.1994 sur les marchés publics (RSV 726.91)
+Comm. E : Loi du 24.06.1996 sur les marchés publics (RSV 726.01)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Loi du 24.06.1996 sur les marchés publics ( RSV 726.01)
+Comm. A : Loi du 24.06.1996 sur les marchés publics (RSV 726.01)
 
 Art. 32
 
 lien vers article
 
-Comm. A : Loi du 24.06.1996 sur les marchés publics ( RSV 726.01)
+Comm. A : Loi du 24.06.1996 sur les marchés publics (RSV 726.01)
 
 Annexe 1
 Annonce de concours et contenu minimum du document de concours
