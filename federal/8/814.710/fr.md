@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)"
 short: "ORNI"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20090901-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection contre le rayonnement non ionisant
 (ORNI)
-du 23 décembre 1999 (Etat le 1er septembre 2009)
+du 23 décembre 1999 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 12, al. 2, 13, al. 1, 16, al. 2, 38, al. 3, et 39, al. 1, de la loi
@@ -85,7 +85,7 @@ RS 700
 
 814.710
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 3 Elle ne règle pas non plus la limitation des effets du rayonnement sur des appareils
 
@@ -158,8 +158,8 @@ dans un champ électrique ou magnétique.
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3565).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3565).
 
 Rayonnement non ionisant
 
@@ -207,10 +207,10 @@ lieu ces objets.
 5
 6
 
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3565).
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3565).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3565).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3565).
 
 3
 
@@ -218,7 +218,7 @@ Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis l
 
 Section 2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Prescriptions particulières aux nouvelles installations
 
@@ -345,17 +345,17 @@ base sur des données provenant de tiers. L’Office fédéral de l’environnem
 7
 8
 
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3565).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3565).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 
 5
 
 814.710
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 3 Si la valeur limite de l’installation, au sens de l’annexe 1, d’installations nouvelles
 
@@ -371,7 +371,7 @@ b.
 
 les prescriptions arrêtées sont appliquées.
 
-Section 3
+Chapitre 3
 
 Immissions
 
@@ -417,8 +417,8 @@ d’immissions de l’annexe 2.
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3565).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3565).
 
 Rayonnement non ionisant
 
@@ -476,14 +476,14 @@ l’ordonnance du 21 mai 2008 sur la géoinformation11.
 11
 
 Introduit par le ch. 12 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
-vigueur depuis le 1er juillet 2008 (RS 510.620).
+vigueur depuis le 1er juillet 2008 (RO 2008 2809).
 RS 510.620
 
 7
 
 814.710
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Section 2
 
@@ -507,8 +507,8 @@ La présente ordonnance entre en vigueur le 1er février 2000.
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3565).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3565).
 
 814.710
 
@@ -570,14 +570,15 @@ des phases optimisé.
 13
 
 Mise à jour selon le ch. IV 34 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral (RO 2007 4477) et le ch. II de l’O du 1er juillet 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 3565).
+du droit fédéral (RO 2007 4477), le ch. II de l’O du 1er juillet 2009 (RO 2009 3565) et le
+ch. II 6 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012
+(RO 2011 6233).
 
 9
 
 814.710
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 7 Le tracé de la ligne électrique est le domaine se situant sous une ligne électrique
 
@@ -705,7 +706,7 @@ Par mode d’exploitation déterminant, on entend l’exploitation à la puissan
 
 24
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Valeur limite de l’installation
 
@@ -838,7 +839,7 @@ RS 734.0
 5
 51
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Chemins de fer et trams
 Champ d’application
@@ -850,9 +851,10 @@ courant alternatif.
 
 Définitions
 
-1 Une installation comprend les installations de ligne de contact au sens de l’art. 3 de
-l’ordonnance du 5 décembre 1994 sur les installations électriques des chemins de
-fer16 ainsi que les conducteurs de retour du courant de traction.
+1 Une installation comprend les installations de ligne de contact, les installations de
+
+retour du courant de traction et de mise à la terre conformément à l’annexe 4 de
+l’ordonnance du 23 novembre 1983 sur les chemins de fer16.
 2 Par modification d’une installation, on entend une extension du nombre de voies.
 
 53
@@ -866,7 +868,7 @@ trains assurant le trafic voyageurs et le trafic marchandises.
 
 Valeur limite de l’installation
 
-La valeur limite de l’installation est de 1 μT pour la valeur efficace de la densité de
+La valeur limite de l’installation est de 1 T pour la valeur efficace de la densité de
 flux magnétique, mesuré en tant que moyenne sur 24 h.
 
 55
@@ -878,6 +880,7 @@ Nouvelles installations
 dans les lieux à utilisation sensible dans le mode d’exploitation déterminant.
 2 L’autorité accorde des dérogations lorsque le propriétaire de l’installation prouve:
 
+56
 16
 
 14
@@ -893,15 +896,12 @@ que toutes les autres mesures de limitation du rayonnement telles que changement
 vue de la technique et de l’exploitation et, économiquement supportables,
 ont été prises.
 
-RS 734.42
+Anciennes installations
+RS 742.141.1
 
 Rayonnement non ionisant
 
-56
-
 814.710
-
-Anciennes installations
 
 Lorsque le rayonnement émis par une ancienne installation dans son mode
 d’exploitation déterminant dépasse la valeur limite de l’installation dans les lieux à
@@ -958,17 +958,17 @@ construits ou modifiés.
 
 qu’au moins une antenne de chaque groupe se trouve dans le périmètre de l’autre
 groupe.
+4 Le périmètre d’un groupe d’antennes est une surface horizontale formée par les
+
+cercles de rayon r autour de chaque antenne du groupe d’antennes. La valeur du
+rayon r, exprimée en mètres, se calcule selon la formule: r  F ERP90
 
 15
 
 814.710
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
-4 Le périmètre d’un groupe d’antennes est une surface horizontale formée par les
-
-cercles de rayon r autour de chaque antenne du groupe d’antennes. La valeur du
-rayon r, exprimée en mètres, se calcule selon la formule: r = F ERP90
 Explication des symboles:
 a.
 
@@ -1035,15 +1035,15 @@ b.
 6,0 V/m pour les installations qui émettent exclusivement dans la gamme de
 fréquence autour de 1800 MHz ou dans des gammes de fréquence plus élevées;
 
-Rayonnement non ionisant
-
 c.
+
+5,0 V/m pour les installations qui émettent à la fois dans la gamme de fréquence selon la let. a et dans la gamme de fréquence selon la let. b.
+
+Rayonnement non ionisant
 
 65
 
 814.710
-
-5,0 V/m pour les installations qui émettent à la fois dans la gamme de fréquence selon la let. a et dans la gamme de fréquence selon la let. b.
 
 Nouvelles et anciennes installations
 
@@ -1106,18 +1106,18 @@ Mode d’exploitation déterminant
 Par mode d’exploitation déterminant, on entend le mode d’exploitation dans lequel
 la puissance émise est maximale.
 
-17
-
-814.710
-
 74
-
-Protection de l'équilibre écologique
 
 Valeur limite de l’installation
 
 La valeur limite de l’installation pour la valeur efficace de l’intensité de champ
 électrique est de:
+17
+
+814.710
+
+Protection de l’équilibre écologique
+
 a.
 
 8,5 V/m pour les émetteurs à ondes longues et à ondes moyennes;
@@ -1173,17 +1173,13 @@ Définitions
 conditions de proximité spatiale.
 2 Par modification d’une installation, on entend:
 
-a.
-
 18
+
+a.
 
 la modification de l’emplacement d’antennes émettrices;
 
-Rayonnement non ionisant
-
 b.
-
-814.710
 
 le remplacement d’antennes émettrices par d’autres ayant un diagramme
 d’antenne différent;
@@ -1195,6 +1191,10 @@ l’extension par ajout d’antennes émettrices;
 d.
 
 l’augmentation de l’ERP au-delà de la valeur maximale autorisée;
+
+Rayonnement non ionisant
+
+814.710
 
 e.
 
@@ -1251,7 +1251,7 @@ exigences de l’art. 9, al. 1, lorsque les conditions du ch. 85, al. 2, sont re
 
 814.710
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe 2
 (art. 5, 13, 14, 15 et 19)
@@ -1344,6 +1344,10 @@ d’appréciation
 
 –a
 
+40 000 / f
+
+–a
+
 100–150 kHz
 
 87
@@ -1412,13 +1416,9 @@ f
 
 0,0037 ·
 
-40 000 / f
-
 f
 
 0,0046 ·
-
-–a
 
 f
 
@@ -1540,7 +1540,7 @@ fréquence et sommées selon le ch. 22.
 
 22
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Prescriptions de sommation
 
@@ -1564,7 +1564,7 @@ de champ
 
 1MHz
 
-∑
+
 1Hz
 
 Intensité de
@@ -1576,7 +1576,7 @@ EG , f
 
 65kHz
 
-∑
+
 1Hz
 
 densité
@@ -1625,52 +1625,42 @@ magnétique
 courant
 induit
 
+225
+
+1 Hz–110 MHz
+
+courant de
+contact
+
+
+
+
+
 Hf
 H G, f
 
 65kHz
 
-∑
+
 
 10 MHz
-
-∑
-
-+
 
 Bf
 BG , f
 
-87
+
 
 10 MHz
 
-∑
+
 
-10 MHz
-
-∑
-
-> 65kHz
+ 65kHz
 
 –a
 
 Hf
 
-> 65kHz
-
-+
-
-–a
-
-Ef
-
->1MHz
-
-+
-
-Durée
-d’appréciation
+ 65kHz
 
 5
 
@@ -1679,7 +1669,31 @@ d’appréciation
 Bf
 6,25
 
+ Ef 
+
+ 1 MHz
+G, f 
+
 2
+
+6 minutes
+
+300GHz  H
+
+ Hf 
+f 
+2
+
+
+
+ 0,73   f 
+
+
+H
+G. f 
+
+100 kHz 
+1MHz 
 
 2
 
@@ -1687,129 +1701,90 @@ Bf
 
 2
 
-2
-
 6 minutes
 
-2
-
-6 minutes
-
-300 GHz ⎛ E
-⎞
-⎛ Ef ⎞
-f
-⎟⎟
-⎜
-⎟ ⋅ f + ∑ ⎜⎜
-∑
-> 1 MHz ⎝ E G , f ⎠
-100 kHz ⎝ 87 ⎠
 1 MHz
 
-300GHz ⎛ H
-⎞
-⎛ Hf ⎞
-f ⎟
+ Ef 
+
 2
-⎜
-⎟
-⎜
-⎜ 0,73 ⎟ ⋅ f +
-⎜ H G. f ⎟
-⎠
-100 kHz ⎝
->1MHz ⎝
-⎠
+
+300 GHz
+
+  87   f    E
+
+100 kHz
+
+2
+
 1MHz
 
-∑
+
 
 1 MHz
 
-⎛ B
+ B
 
-⎞
+
 
-∑
+
 
 2
 
-300 GHz ⎛
+300 GHz 
 
 B
 
-⎞
+
 
-> 1 MHz ⎝
+ 1 MHz 
 
-G. f ⎠
+G. f 
 
-∑ ⎜⎜ 0,92f ⎟⎟ ⋅ f 2 + ∑ ⎜⎜ B f ⎟⎟
+  0,92f   f 2    B f 
 
-100 kHz ⎝
+100 kHz 
 
-⎠
+
 
-⎛ Ef ⎞
-⎟⎟
+ Ef 
+
 10 MHz
-P, f ⎠
+P, f 
 
 2
 
-⎛ Hf ⎞
-⎟⎟
-10 MHz
-P, f ⎠
+ Hf 
+
+ 
+10 MHz  H P , f 
 
 2
 
-⎛ Bf ⎞
-⎟⎟
+ Bf 
+
 10 M Hz
-P, f ⎠
+P, f 
 
 2
 
-⎛ IK, f ⎞
+ IK, f 
+ 
+10 MHz  45 
 
 2
 
 300 GHz
 
-∑ ⎜⎜⎝ E
+  E
 
 300 GHz
 
-∑ ⎜⎜⎝ H
-
 300 GHz
 
-∑ ⎜⎜⎝ B
+  B
 
 110 MHz
-
-∑ ⎜⎝ 45 ⎟⎠
-
-Durée
-d’impulsion
-Durée
-d’impulsion
-
-Durée
-d’impulsion
-
-6 minutes
-
-10 MHz
-
-225
-
-1 Hz–110 MHz
-
-courant de
-contact
 
 110 MHz
 
@@ -1819,11 +1794,38 @@ I B, f
 
 B,G, f
 
-∑I
+I
 
 a La valeur efficace la plus élevée est déterminante (art. 14, al. 5)
 
 22
+
+87
+
+10 MHz
+
+
+
+–a
+
+Ef
+
+1MHz
+
+
+
+Durée
+d’appréciation
+
+Durée
+d’impulsion
+Durée
+d’impulsion
+
+Durée
+d’impulsion
+
+6 minutes
 
 –a
 
@@ -1874,4 +1876,4 @@ mA à la fréquence f selon le ch. 13
 
 24
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
