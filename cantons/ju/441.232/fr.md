@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.232"
 title: "Arrêté instituant la commission des musées"
 lang: "fr"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/49460/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/49464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9337"
 format: "pdf"
 ---
@@ -24,19 +24,19 @@ vu l'article 5 de l'ordonnance du 6 décembre 1978 sur la protection et la
 conservation des curiosités naturelles et des antiquités dans le canton du
 Jura3),
 arrête :
+
 Article premier 1 Sous la dénomination de "commission des musées", il
 est créé une commission cantonale chargée d'élaborer une politique
 générale des musées.
-2
+2 Par politique générale des musées, il faut entendre essentiellement la
 
-Par politique générale des musées, il faut entendre essentiellement la
 coordination de l'activité des musées suivants :
-−
-−
-−
-−
-−
-−
+
+
+
+
+
+
 
 le Musée jurassien d'art et d'histoire, Delémont;
 le Musée de Porrentruy;
@@ -54,22 +54,15 @@ Art. 2 1 La commission des musées se compose de sept membres.
 
 La commission comprend un représentant de chacun des musées
 suivants :
-−
-−
-−
-−
-−
-
-Musée jurassien d'art et d'histoire, Delémont;
-Musée de Porrentruy;
-Musée rural jurassien, Les Genevez;
-Musée lapidaire, Saint-Ursanne;
-Club jurassien des arts, Moutier.
+ Musée jurassien d'art et d'histoire, Delémont;
+ Musée de Porrentruy;
+ Musée rural jurassien, Les Genevez;
 
 1
 
 441.232
-
+ Musée lapidaire, Saint-Ursanne;
+ Club jurassien des arts, Moutier.
 3
 
 La commission comprend en outre un fonctionnaire ou employé de
@@ -82,14 +75,10 @@ Le Gouvernement nomme les membres mentionnés à l'alinéa 2 sur
 proposition des musées concernés et le représentant de l'Office du
 patrimoine historique sur proposition de cet office.
 Art. 3 1 Les membres de la commission qui représentent les musées
-selon l'article 2, alinéa 2, sont nommés pour quatre ans.
-2
+selon l'article 2, alinéa 2, sont nommés pour la législature.6)
+2 Ils sont rééligibles deux fois.
+3 Le membre qui n'exerce plus d'activité dans l'institution qu'il représente
 
-Ils sont rééligibles deux fois.
-
-3
-
-Le membre qui n'exerce plus d'activité dans l'institution qu'il représente
 ne peut plus être nommé pour une nouvelle période.
 Art. 4 Le conservateur des musées jurassiens participe aux séances de
 la commission avec voix consultative. Il assume le secrétariat de la
@@ -100,9 +89,8 @@ d'institutions similaires avec voix consultative.
 
 Dans l'accomplissement de son mandat, elle peut faire appel à des
 experts.
-3
+3 Elle peut demander au conservateur des musées d'exécuter des tâches
 
-Elle peut demander au conservateur des musées d'exécuter des tâches
 particulières ou lui confier des mandats spéciaux.
 Art. 6 Les tâches de la commission des musées sont les suivantes :
 a) proposer au Gouvernement une politique générale des musées dans
@@ -120,9 +108,9 @@ groupements.
 441.232
 
 Art. 7 1 La commission se réunit au moins deux fois par an.
-2
+2 En
 
-En outre, le président peut, de lui-même ou à la demande de deux
+outre, le président peut, de lui-même ou à la demande de deux
 membres au moins, convoquer la commission pour délibérer d'affaires
 urgentes.
 Art. 8 Les membres de la commission sont indemnisés conformément à
@@ -144,15 +132,22 @@ Le président : François Mertenat
 Le chancelier : Joseph Boinay
 
 1)
+2)
+3)
+4)
+5)
+6)
 
 RSJU 172.11
 RSJU 443.1
-3)
 RSJU 445.2
-4)
 RSJU 172.356
-5)
 RSJU 173.11
-2)
+Nouvelle teneur selon le ch. XII de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 
 3
+
+441.232
+
+4
