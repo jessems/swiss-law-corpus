@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20090101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.7
 
 (LApEl)
-du 23 mars 2007 (Etat le 1er janvier 2009)
+du 23 mars 2007 (Etat le 1er juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 89, 91, al. 1, 96 et 97, al. 1, de la Constitution1,
@@ -65,8 +65,9 @@ Coopération et subsidiarité
 
 les organisations concernées, notamment les organisations économiques, à la mise
 en œuvre de la présente loi.
+2 Avant d’édicter des dispositions d’exécution, ils examinent les mesures librement
 
-RO 2007 3425
+consenties prises par ces organisations. Dans la mesure où cela est possible et nécesRO 2007 3425
 1
 RS 101
 2
@@ -78,14 +79,24 @@ FF 2005 1493
 
 Energie
 
-2 Avant d’édicter des dispositions d’exécution, ils examinent les mesures librement
+saire, ils reprennent totalement ou partiellement les accords conclus par ces organisations dans les dispositions d’exécution.
+Art. 3a3
 
-consenties prises par ces organisations. Dans la mesure où cela est possible et nécessaire, ils reprennent totalement ou partiellement les accords conclus par ces organisations dans les dispositions d’exécution.
+Concessions cantonales et communales
+
+Les cantons et les communes peuvent octroyer les concessions en rapport avec le
+réseau de transport et le réseau de distribution, notamment le droit d’utiliser le
+domaine public, sans procéder à un appel d’offres. Ils garantissent une procédure
+transparente et non-discriminatoire.
 Art. 4
 
 Définitions
 
 1 Au sens de la présente loi, on entend par:
+
+3
+
+2
 
 a.
 
@@ -136,7 +147,14 @@ réseau de transport: le réseau électrique qui sert au transport d’électric
 de grandes distances à l’intérieur du pays ainsi qu’à l’interconnexion avec
 les réseaux étrangers; il est généralement exploité à 220/380 kV;
 
+Introduit par le ch. I 2 de la LF du 23 déc. 2011, en vigueur depuis le 1er juillet 2012
+(RO 2012 3229; FF 2011 2711 3659).
+
+Approvisionnement en électricité
+
 i.
+
+734.7
 
 réseau de distribution: le réseau électrique à haute, à moyenne ou à basse
 tension servant à l’alimentation de consommateurs finaux ou d’entreprises
@@ -146,10 +164,6 @@ d’approvisionnement en électricité.
 
 notions employées dans la présente loi et les adapter aux conditions techniques
 nouvelles.
-
-2
-
-Approvisionnement en électricité
 
 Chapitre 2
 Section 1
@@ -161,12 +175,10 @@ Art. 5
 
 Zones de desserte et garantie de raccordement
 
-734.7
-
 1 Les cantons désignent les zones de desserte des gestionnaires de réseau opérant sur
 
-leur territoire. L’attribution d’une zone de desserte doit se faire sans discrimination;
-elle peut être assortie d’un mandat de prestations au gestionnaire de réseau.
+leur territoire. L’attribution d’une zone de desserte doit se faire de manière transparente et non-discriminatoire; elle peut être liée à un contrat de prestation destiné au
+gestionnaire de réseau.4
 2 Dans leur zone de desserte, les gestionnaires de réseau sont tenus de raccorder au
 
 réseau électrique tous les consommateurs finaux se trouvant en zone à bâtir, les
@@ -197,6 +209,17 @@ Obligation de fourniture et tarification pour consommateurs captifs
 pouvoir fournir en tout temps aux consommateurs captifs et aux autres consommateurs finaux de leur zone de desserte qui ne font pas usage de leur droit d’accès au
 réseau la quantité d’électricité qu’ils désirent au niveau de qualité requis et à des
 tarifs équitables.
+4
+
+Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011, en vigueur depuis le 1er juillet
+2012 (RO 2012 3229; FF 2011 2711 3659).
+
+3
+
+734.7
+
+Energie
+
 2 Sont
 
 considérés comme consommateurs captifs au sens du présent article les
@@ -214,12 +237,6 @@ fournies à des collectivités publiques.
 
 mément aux art. 14 et 15. Pour la composante concernant la fourniture d’énergie, le
 gestionnaire du réseau doit tenir une comptabilité par unité d’imputation.
-3
-
-734.7
-
-Energie
-
 5 Les gestionnaires d’un réseau de distribution sont tenus de répercuter proportion-
 
 nellement sur les consommateurs captifs le bénéfice qu’ils tirent du libre accès au
@@ -261,10 +278,15 @@ Tâches des gestionnaires de réseau
 1 Les gestionnaires de réseau coordonnent leurs activités. Ils doivent en particulier:
 
 a.
+4
 
 pourvoir à un réseau sûr, performant et efficace;
 
+Approvisionnement en électricité
+
 b.
+
+734.7
 
 organiser l’utilisation du réseau et en assurer le réglage en tenant compte de
 l’interconnexion avec d’autres réseaux;
@@ -288,12 +310,6 @@ sécurité du réseau, sa performance et son efficacité.
 
 (ElCom) de l’exploitation et de la charge des réseaux ainsi que des événements
 extraordinaires.
-4
-
-Approvisionnement en électricité
-
-734.7
-
 4 Le Conseil fédéral peut prévoir des allègements pour les gestionnaires de réseau de
 
 distribution de moindre importance concernant les obligations selon les al. 2 et 3.
@@ -342,8 +358,12 @@ nationale affecte ces remboursements:
 a.
 
 à la réduction des coûts de transport des réseaux à haute tension;
+5
 
+734.7
 b.
+
+Energie
 
 au renforcement ou au développement des réseaux à haute tension.
 
@@ -361,13 +381,6 @@ Séparation des activités
 
 de l’exploitation du réseau. Les subventions croisées entre l’exploitation du réseau et
 les autres secteurs d’activité sont interdites.
-
-5
-
-734.7
-
-Energie
-
 2 Sous réserve des obligations de renseigner prévues par la loi, les informations
 
 économiques sensibles obtenues dans le cadre de l’exploitation des réseaux électriques doivent être traitées confidentiellement et ne pas être utilisées dans d’autres
@@ -405,6 +418,12 @@ consommateurs finaux doit être mentionnée séparément sur la facture.
 
 contrat, les gestionnaires de réseau ne peuvent pas facturer de coûts de transfert.
 
+6
+
+Approvisionnement en électricité
+
+734.7
+
 Section 2
 Accès au réseau et rémunération pour l’utilisation du réseau
 Art. 13
@@ -417,9 +436,6 @@ discriminatoire.
 2 L’accès au réseau peut être refusé, motivation écrite à l’appui, dans les dix jours
 
 ouvrables qui suivent le dépôt de la demande si le gestionnaire du réseau démontre:
-
-6
-
 a.
 
 que l’exploitation sûre du réseau de transport serait compromise;
@@ -427,10 +443,6 @@ que l’exploitation sûre du réseau de transport serait compromise;
 b.
 
 qu’il n’existe pas de capacités disponibles;
-
-Approvisionnement en électricité
-
-734.7
 
 c.
 
@@ -494,6 +506,12 @@ tenir compte d’une utilisation efficace de l’électricité.
 4 Les cantons prennent des mesures propres à réduire les différences disproportion-
 
 nées entre les tarifs d’utilisation du réseau pratiqués sur leur territoire. Si ces mesures ne suffisent pas, le Conseil fédéral en prend d’autres. Il peut en particulier prévoir l’institution d’un fonds de compensation auquel tous les gestionnaires de réseau
+7
+
+734.7
+
+Energie
+
 sont tenus de participer. L’efficacité de l’exploitation du réseau ne doit pas être
 compromise. Si des gestionnaires de réseau fusionnent, un délai transitoire de cinq
 ans est prévu pour adapter les tarifs.
@@ -509,12 +527,6 @@ Coûts de réseau imputables
 
 capital d’un réseau sûr, performant et efficace. Ils comprennent un bénéfice
 d’exploitation approprié.
-7
-
-734.7
-
-Energie
-
 2 On entend par coûts d’exploitation les coûts des prestations directement liées à
 
 l’exploitation des réseaux. Les coûts comprennent notamment les coûts des servicessystème et de l’entretien des réseaux.
@@ -563,7 +575,13 @@ nécessaires à l’exploitation sont soumises à un taux d’intérêt appropri
 3 Le Conseil fédéral peut fixer la durée d’amortissement ainsi qu’un taux d’intérêt
 approprié et désigner les valeurs patrimoniales nécessaires à l’exploitation.
 
+8
+
+Approvisionnement en électricité
+
 Art. 17
+
+734.7
 
 Accès au réseau en cas de congestion au niveau du réseau
 de transport transfrontalier
@@ -578,21 +596,14 @@ L’ElCom peut régler la procédure.
 les livraisons reposant sur des contrats d’achat et de fourniture internationaux
 conclus avant le 31 octobre 2002 ainsi que les livraisons au sens de l’art. 13, al. 3,
 ont la priorité.
-
-8
-
-Approvisionnement en électricité
-
-734.7
-
 3 L’utilisation d’une capacité attribuée ne peut être restreinte que si la sécurité du
 
 réseau de transport est compromise et que la société nationale du réseau de transport
 ne peut recourir à aucune autre mesure raisonnablement exigible et économiquement
 supportable pour équilibrer la charge du réseau.
-4 Une capacité attribuée qui n’est pas utilisée doit être réattribuée selon une procé-
+4 Une capacité attribuée qui n’est pas utilisée doit être réattribuée selon une procédu-
 
-dure axée sur les règles du marché.
+re axée sur les règles du marché.
 5 Les recettes provenant de procédures d’attribution axées sur les règles du marché
 
 doivent servir à:
@@ -624,9 +635,9 @@ Art. 18
 
 Société nationale du réseau de transport
 
-1 Le réseau de transport à l’échelon de la Suisse est exploité par une société natio-
+1 Le réseau de transport à l’échelon de la Suisse est exploité par une société nationa-
 
-nale du réseau de transport; celle-ci revêt la forme d’une société anonyme de droit
+le du réseau de transport; celle-ci revêt la forme d’une société anonyme de droit
 privé ayant son siège en Suisse.
 2 La société nationale doit être propriétaire du réseau qu’elle exploite.
 3 La société nationale veille à ce que son capital et les droits de vote en résultant
@@ -638,6 +649,11 @@ communes.
 cantons, les communes ainsi que les entreprises d’approvisionnement en
 électricité à majorité suisse disposent d’un droit de préemption sur les actions de la
 société nationale. Les statuts de celle-ci règlent les modalités.
+9
+
+734.7
+
+Energie
 
 5 Les parts de la société nationale ne peuvent être cotées en bourse.
 6 La société nationale ne peut ni exercer d’activités dans les secteurs de la produc-
@@ -649,12 +665,6 @@ admises.
 
 membres de la direction ne peuvent ni appartenir à des organes de personnes morales actives dans le secteur de la production ou du commerce d’électricité, ni être sous
 contrat de service avec de telles personnes morales.
-9
-
-734.7
-
-Energie
-
 8 Les statuts accordent aux cantons le droit de déléguer deux représentants au conseil
 d’administration. Les cantons veillent à cet égard à une représentation équilibrée des
 régions.
@@ -693,6 +703,8 @@ réseau de transport veille continuellement à ce que l’exploitation du résea
 discriminatoire, fiable et performante. Elle fixe les capacités de transport transfrontalier en coordination avec les gestionnaires de réseau des pays limitrophes.
 2 La société nationale a notamment les tâches suivantes:
 
+10
+
 a.
 
 elle exploite et surveille l’ensemble du réseau de transport de la Suisse et le
@@ -710,6 +722,10 @@ c.
 si la stabilité de l’exploitation du réseau est menacée, elle ordonne les mesures nécessaires; elle règle les modalités en collaboration avec les exploitants
 de centrales, les gestionnaires de réseau et les autres parties concernées;
 
+Approvisionnement en électricité
+
+734.7
+
 d.
 
 elle élabore des procédures transparentes et non discriminatoires pour remédier aux congestions du réseau;
@@ -723,17 +739,10 @@ représente les intérêts de la Suisse au sein des organes concernés.
 
 priorité de l’électricité issue d’énergies renouvelables, notamment de la force
 hydraulique, pour couvrir le besoin d’énergie de réglage.
-
-10
-
-Approvisionnement en électricité
-
-734.7
-
 4 Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer
 
 à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du
-20 juin 1930 sur l’expropriation3 ne sont pas applicables.
+20 juin 1930 sur l’expropriation5 ne sont pas applicables.
 
 Chapitre 4
 
@@ -773,16 +782,24 @@ et rend les décisions nécessaires à l’exécution de la présente loi et de 
 d’exécution.
 2 L’ElCom est notamment compétente pour:
 
-3
-
 a.
+
+5
 
 statuer, en cas de litige, sur l’accès au réseau, sur les conditions d’utilisation
 du réseau, sur les tarifs et la rémunération pour l’utilisation du réseau ainsi
 que sur les tarifs de l’électricité; les redevances et les prestations fournies à
+
+RS 711
+
+11
+
+734.7
+
+Energie
+
 des collectivités publiques sont réservées; elle peut accorder l’accès au
 réseau à titre provisionnel;
-
 b.
 
 vérifier d’office les tarifs et la rémunération pour l’utilisation du réseau ainsi
@@ -793,14 +810,6 @@ interdire une augmentation;
 c.
 
 statuer sur l’utilisation des recettes au sens de l’art. 17, al. 5.
-
-RS 711
-
-11
-
-734.7
-
-Energie
 
 3 L’ElCom
 
@@ -832,7 +841,7 @@ Chapitre 5
 Conventions internationales
 
 Art. 24
-Sous réserve de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration4, le Conseil fédéral peut conclure des conventions
+Sous réserve de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration6, le Conseil fédéral peut conclure des conventions
 internationales entrant dans le champ d’application de la présente loi.
 
 Chapitre 6
@@ -846,12 +855,8 @@ Obligation de renseigner et assistance administrative
 
 compétentes les informations nécessaires à l’exécution de la présente loi et de mettre
 à leur disposition les documents requis.
-2 Les services de la Confédération et des cantons sont tenus de participer aux inves-
 
-tigations de l’ElCom et de l’office et de mettre à leur disposition les documents
-requis.
-
-4
+6
 
 12
 
@@ -859,9 +864,13 @@ RS 172.010
 
 Approvisionnement en électricité
 
-Art. 26
-
 734.7
+
+2 Les services de la Confédération et des cantons sont tenus de participer aux inves-
+
+tigations de l’ElCom et de l’office et de mettre à leur disposition les documents
+requis.
+Art. 26
 
 Secret de fonction et secret d’affaires
 
@@ -925,16 +934,16 @@ f.
 refuse de fournir les informations demandées par les autorités compétentes
 ou fournit des informations inexactes (art. 25, al. 1);
 
-g.
-
-enfreint une disposition d’exécution dont la violation est déclarée punissable, ou contrevient à une décision qui lui a été signifiée sous la menace des
-sanctions pénales prévues par le présent article.
-
 13
 
 734.7
 
 Energie
+
+g.
+
+enfreint une disposition d’exécution dont la violation est déclarée punissable, ou contrevient à une décision qui lui a été signifiée sous la menace des
+sanctions pénales prévues par le présent article.
 
 2 Si
 
@@ -943,7 +952,7 @@ l’auteur de l’infraction agit par négligence, l’amende peut atteindre
 
 3 L’office poursuit et juge les infractions conformément à la loi fédérale du 22 mars
 
-1974 sur le droit pénal administratif5.
+1974 sur le droit pénal administratif7.
 
 Chapitre 8
 
@@ -987,11 +996,8 @@ touchant le réseau de transport des autres secteurs d’activité.
 
 de leurs réseaux. S’ils n’assument pas leurs tâches, la société nationale peut proposer
 à l’ElCom que les mesures nécessaires soient prises aux frais des propriétaires.
-3 La société nationale fixe contractuellement avec les propriétaires de réseau les
 
-droits de disposer des installations du réseau qui sont nécessaires à l’accomplissement de ses tâches. Ces accords sont soumis à l’approbation de l’ElCom.
-
-5
+7
 
 14
 
@@ -1001,6 +1007,9 @@ Approvisionnement en électricité
 
 734.7
 
+3 La société nationale fixe contractuellement avec les propriétaires de réseau les
+
+droits de disposer des installations du réseau qui sont nécessaires à l’accomplissement de ses tâches. Ces accords sont soumis à l’approbation de l’ElCom.
 4 Cinq ans au plus tard après l’entrée en vigueur de la présente loi, les entreprises
 d’approvisionnement en électricité transfèrent le réseau de transport à l’échelon de la
 Suisse à la société nationale. En contrepartie, elles se voient attribuer des actions de
@@ -1012,7 +1021,7 @@ nationale.
 les entreprises d’approvisionnement en électricité ne s’acquittent pas de
 l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires
 d’office ou sur proposition de la société nationale. Les règles de procédure de la loi
-fédérale du 20 juin 1930 sur l’expropriation6 ne sont pas applicables.
+fédérale du 20 juin 1930 sur l’expropriation8 ne sont pas applicables.
 
 6 Les restructurations requises en vertu des al. 1 et 4 ne sont assujetties à aucun
 
@@ -1027,27 +1036,20 @@ Référendum et entrée en vigueur
 abroge les art. 6, 13, al. 3, let. a, et 29, al. 1, let. a, cinq ans après l’entrée en vigueur
 de la présente loi.
 
-Date de l’entrée en vigueur7: 1er janv. 2008
-Art. 21 et 22: 15 juillet 20078
+Date de l’entrée en vigueur9: 1er janv. 2008
+Art. 21 et 22: 15 juillet 2007
 Ch. 2 de l’annexe (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur
-l’énergie): 1er avril 20089
+l’énergie): 1er avril 2008
 Ch. 2 de l’annexe (art. 7a, al. 2 et 3, de la modification de la loi sur l’énergie):
-1er mai 200810
-Les art. 13 al. 1, 2, et le ch. 2 de l’annexe (dispositions restantes): 1er janvier 200911
+1er mai 2008
+Les art. 13 al. 1, 2, et le ch. 2 de l’annexe (dispositions restantes): 1er janvier 2009
 
-6
-7
 8
 9
-10
-11
 
 RS 711
-O du 28 nov. 2007 (RO 2007 6827, 2008 45)
-RO 2007 3425 3439
-O du 14 mars 2008 (RO 2008 775)
-O du 14 mars 2008 (RO 2008 775)
-O du 14 mars 2008 (RO 2008 775)
+ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008
+(RO 2008 775)
 
 15
 
@@ -1060,89 +1062,10 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
+…10
 
-1. Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur
-ajoutée12
-Art. 27
-…
-
-2. Loi du 26 juin 1998 sur l’énergie13
-Art. 1, al. 3 à 5
-…
-Art. 5a
-…
-Art. 6a
-…
-Art. 7
-…
-Art. 7a
-…
-Art. 7b
-…
-Art. 8, al. 1, phrase introductive, et al. 3
-…
-12
-13
+10
 
 16
 
-RS 641.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 730.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Approvisionnement en électricité
-
-734.7
-
-Art. 9, al. 2 et 3
-…
-Art. 15a
-…
-Art. 15b
-…
-Titre précédant l’art. 15c
-…
-Art. 15c
-…
-Art. 19, al. 1, 1re phrase
-…
-Art. 20, al. 3
-…
-Art. 25, al. 1bis
-…
-
-Chapitre 8 …
-Art. 28a
-…
-
-3. Loi du 24 juin 1902 sur les installations électriques14
-Art. 15, al. 2
-…
-Art. 15a
-…
-14
-
-RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-17
-
-734.7
-Art. 19
-Abrogé
-Art. 44
-…
-Art. 55
-…
-
-4. Loi du 24 mars 1995 sur les bourses15
-Art. 2, let. b
-…
-Art. 2a
-…
-
-15
-
-18
-
-RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Energie
+Les mod. peuvent être consultées au RO 2007 3425.
