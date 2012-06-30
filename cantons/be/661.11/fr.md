@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110086/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/110092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -1247,23 +1247,23 @@ en francs
 
 5,70 pour les
 
-25 700 suivants
+39 700 suivants [Rectifié le 11. 5. 2012]
 
 5,85 pour les
 
-25 700 suivants
+51 800 suivants [Rectifié le 11. 5. 2012]
 
 5,95 pour les
 
-35 900 suivants
+51 800 suivants [Rectifié le 11. 5. 2012]
 
 6,20 pour les
 
-82 900 suivants
+51 800 suivants [Rectifié le 11. 5. 2012]
 
 6,40 pour les
 
-145 100 suivants
+134 700 suivants [Rectifié le 11. 5. 2012]
 
 6,50 pour le surplus
 2 Pour les autres contribuables, l'impôt sur le revenu s'élève à: [Teneur du 12. 9. 2011]
@@ -6217,3 +6217,5 @@ ROB 11–99; en vigueur dès le 1. 1. 2012
 16.6.2011 L
 
 ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
+11.5.2012 L
+ROB 12–43; en vigueur dès le 1. 7. 2012
