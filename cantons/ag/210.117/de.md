@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.117"
 title: "Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5838/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/5840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1537"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Übergangsverordnung zur BVG- und Stiftungsaufsicht im
 Kanton Aargau
-Vom 29. Juni 2011 (Stand 1. Januar 2012)
+Vom 29. Juni 2011 (Stand 1. Juli 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 61 des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG) vom 25. Juni 1982 1) und § 91 Abs. 2bis lit. b der
@@ -51,6 +51,7 @@ die Revisionsstelle.
 
 SR 831.40
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2011/4-5
 
 1
@@ -85,8 +86,8 @@ der Erlass eines Geschäftsreglements.
 Die Wahl der Revisionsstelle gemäss Absatz 3 lit. b bedarf der Zustimmung durch
 den Regierungsrat.
 5
-Die Entschädigung der Mitglieder des Verwaltungsrats wird vom Regierungsrat
-festgelegt.
+Die Entschädigung der Mitglieder des Verwaltungsrats wird vom Regierungsrat in
+einem Anhang festgelegt. *
 § 5
 Geschäftsleitung
 Die Geschäftsleiterin oder der Geschäftsleiter der BVSA
@@ -205,9 +206,9 @@ Die vom Amt für Berufliche Vorsorge und Stiftungsaufsicht bis am 31. Dezember
 Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Die §§ 3, 4, 5, 7, 9,
-11, 15 und 16 treten am 1. August 2011 in Kraft und gelten längstens bis zum 31.
-Juli 2013. Die übrigen Bestimmungen treten am 1. Januar 2012 in Kraft und gelten
-längstens bis zum 31. Juli 2013.
+11, 15 und 16 treten am 1. August 2011 in Kraft und gelten längstens bis zum
+31. Juli 2013. Die übrigen Bestimmungen treten am 1. Januar 2012 in Kraft und
+gelten längstens bis zum 31. Juli 2013.
 
 Aarau, 29. Juni 2011
 
@@ -224,3 +225,71 @@ DR. GRÜNENFELDER
 
 SAR 210.113
 SAR 833.311
+
+210.117
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.06.2012
+
+Inkrafttreten
+01.07.2012
+
+Element
+§ 4 Abs. 5
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/4-11
+
+5
+
+210.117
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 4 Abs. 5
+
+6
+
+Beschluss
+27.06.2012
+
+Inkrafttreten
+01.07.2012
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/4-11
+
+SAR 210.117
+Anhang 1 1 (Stand 1. Juli 2012)
+
+Entschädigungsregelung Verwaltungsrat BVG- und
+Stiftungsaufsicht Aargau (BVSA)
+1.
+Entschädigung des Präsidiums
+1
+Die Entschädigung der Präsidentin beziehungsweise des Präsidenten des
+Verwaltungsrats der BVG- und Stiftungsaufsicht Aargau (BVSA) beträgt
+pro Jahr pauschal Fr. 20'000.–.
+2
+Die Spesenpauschale beträgt pro Jahr Fr. 1'000.–.
+2.
+Entschädigung der Mitglieder
+Die Entschädigung der Mitglieder des Verwaltungsrats der BVG- und
+Stiftungsaufsicht Aargau (BVSA) beträgt pro Jahr pauschal Fr. 10'800.–.
+2
+Die Spesenpauschale beträgt pro Jahr Fr. 700.–.
+1
+
+1
+
+Anhang 1 zur Übergangsverordnung zur BVG- und Stiftungsaufsicht vom
+29. Juni 2011 (SAR 210.117)
+
+1
