@@ -1,186 +1,171 @@
 ---
 jurisdiction: "ZG"
 number: "932.13"
-title: "Reglement über die Jagdprüfung"
+title: "Reglement über die Jagdausbildung und -prüfung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.13/versions/314/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.13/versions/1010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20719"
 format: "lexwork"
 ---
 
 932.13
 
-Reglement<br>über die Jagdprüfung
+Reglement<br>über die Jagdausbildung und -prüfung
 
-Vom 9. Mai 2000 (Stand 1. Januar 2012)
+Vom 25. Juni 2012 (Stand 1. Juli 2012)
 
-Der Regierungsrat des Kantons Zug,
+Die Direktion des Innern des Kantons Zug,
 
-gestützt auf § 6 Abs. 1 und § 8 Abs. 2 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober1990[^1],
+gestützt auf § 6 Abs. 1 und § 8 Abs. 2 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^1] und § 4 Bst. b der Delegationsverordnung vom 23. November 1999[^2],
 
-beschliesst:
+verfügt:
 
-###### § 1 Prüfungspflicht
+###### § 1 Ausbildungs- und Prüfungspflicht
 
-<sup>1</sup> Die Erteilung eines Jagdpatentes ist vom Bestehen einer Jagdprüfung abhängig. Zur Prüfungsvorbereitung ist ein Jagdlehrgang zu absolvieren.
+<sup>1</sup> Die Erteilung eines Jagdpatentes ist vom Bestehen einer Jagdprüfung abhängig. Zur Prüfungsvorbereitung ist grundsätzlich ein Jagdlehrgang zu absolvieren.
 
-<sup>2</sup> Von der zugerischen Eignungsprüfung sind Patentbewerber befreit:
+<sup>2</sup> Der Jagdlehrgang und die Jagdprüfung müssen grundsätzlich im Wohnkanton absolviert werden (Wohnortsprinzip). In begründeten Ausnahmefällen kann die Direktion des Innern Ausnahmen vom Wohnortsprinzip gewähren.
 
-- a) die vor dem 1. März 1958 das zugerische Jagdpatent während mindestens zwei Jagdperioden besessen haben;
-- b) die in einem anderen Kanton der Schweiz die Eignungsprüfung bestanden haben.
-
-<sup>3</sup> Der Jagdlehrgang und die Jagdprüfung müssen grundsätzlich im Wohnkanton abgelegt werden.
+<sup>3</sup> Die Anerkennung von im In- oder Ausland erworbenen Jagdfähigkeitsausweisen richtet sich nach § 2<sup>bis</sup> der Jagdverordnung[^3].
 
 ###### § 2 Zulassungsbeschränkungen
 
-<sup>1</sup> Zur Jagdprüfung zugelassen werden Bewerberinnen und Bewerber, gegen die keine Ausschlussgründe vorliegen.
+<sup>1</sup> Zum Jagdlehrgang und zur Jagdprüfung zugelassen werden Bewerberinnen und Bewerber, gegen die keine Ausschlussgründe vorliegen.
 
 <sup>2</sup> Ausschlussgründe sind:
 
 - a) Die rechtskräftige Verurteilung wegen strafbaren, vorsätzlichen Handlungen gegen Leib und Leben, wegen verbotenen Handlungen an Tieren oder wegen Sachbeschädigung;
 - b) Die fehlende Berechtigung, Waffen und/oder Munition zu erwerben.
 
-###### § 3 Prüfungszweck
+###### § 3 Zweck
 
-<sup>1</sup> Die Jagdprüfung stellt sicher, dass Kandidatinnen und Kandidaten über ausreichende Fachkenntnisse und praktische Erfahrungen für die Ausübung der Jagd und über ein zeitgemässes Verständnis für die Gesamtzusammenhänge verfügen.
+<sup>1</sup> Der Jagdlehrgang und die Jagdprüfung stellen sicher, dass Kandidatinnen und Kandidaten über ausreichende Fachkenntnisse und praktische Erfahrung für die Ausübung der Jagd und über ein zeitgemässes Verständnis für die Gesamtzusammenhänge in Bezug auf die Jagd verfügen.
 
-###### § 4 Gegenstand
+###### § 4 Inhalt des Jagdlehrgangs und der Jagdprüfung
 
-<sup>1</sup> Die Jagdprüfung setzt sich zusammen aus:
+<sup>1</sup> Der Jagdlehrgang besteht aus Kursveranstaltungen, Hegeleistungen und der Teilnahme an der Jagd als Gast. Er dient dem Sammeln praktischer Erfahrung und der Prüfungsvorbereitung. Die Prüfungskommission regelt in Absprache mit der Präsidentin bzw. dem Präsidenten des Patenjägervereins Art und Umfang der Leistungen und definiert die Präsenz- und Teilnahmepflichten.
 
-- a) Der Schiessprüfung mit Jagdwaffen;
-- b) Fünf Fachprüfungen.
+<sup>2</sup> Die Jagdprüfung setzt sich zusammen aus der Schiessprüfung mit Jagdwaffen und fünf Fachprüfungen.
 
-<sup>2</sup> Die Fachprüfungen umfassen die Themen:
+<sup>3</sup> Die fünf Fachprüfungen sind:
 
 - a) Waffen, Munition und Optik;
-- b) Jagdrecht, Jagd und Öffentlichkeit;
+- b) Jagdrecht und Öffentlichkeitsarbeit;
 - c) Wildkunde und Wildkrankheiten;
 - d) Waldkunde und Ökologie;
 - e) Jagdkunde und Jagdhunde.
 
-<sup>3</sup> Die Fachprüfungen setzen sich jeweils aus einer mündlichen und einer schriftlichen Prüfung zusammen.
+<sup>4</sup> Die Prüfungskommission ordnet den Fachprüfungen die entsprechenden ausbildungsrelevanten Informationen und Wissensgebiete zu.
 
-###### § 5 Organisation
+<sup>5</sup> Die fünf Fachprüfungen beinhalten in der Regel jeweils eine mündlich-praktische und eine schriftliche Teilprüfung. Auf begründeten Antrag kann die schriftliche Prüfung einer Wiederholungsprüfung auch mündlich abgefragt und protokolliert werden.
 
-<sup>1</sup> Die Jagdprüfung erfolgt zeitlich gestaffelt in einzelnen Prüfungsteilen, wobei der erfolgreiche Abschluss des vorangehenden Prüfungsteils als Voraussetzung für die Teilnahme am nächst folgenden Prüfungsteil gilt.
+<sup>6</sup> Die Prüfungskommission organisiert in Absprache mit der Präsidentin bzw. dem Präsidenten des Patentjägervereins die Ausbildungen und/oder Prüfungen, welche gemäss § 2<sup>bis</sup> der Jagdverordnung[^4] zur Anerkennung von im In- oder Ausland erworbenen Jagdprüfungen erforderlich werden.
 
-<sup>2</sup> Der erste Prüfungsteil beinhaltet die Fachprüfung Waffen, Munition und Optik.
+###### § 5 Organisation des Jagdlehrgangs und der Jagdprüfung
 
-<sup>3</sup> Der zweite Prüfungsteil beinhaltet die Schiessprüfung mit Jagdwaffen.
+<sup>1</sup> Die Prüfungen erfolgen gestaffelt. Voraussetzung für die Teilnahme an der Schiessprüfung ist das vorgängige erfolgreiche Bestehen der Fachprüfung Waffen, Munition und Optik.
 
-<sup>4</sup> Der dritte Prüfungsteil umfasst die Fachprüfungen Jagdrecht, Jagd und Öffentlichkeit, Wildkunde und Wildkrankheiten, Waldkunde und Ökologie sowie Jagdkunde und Jagdhunde.
+<sup>2</sup> Die Prüfungskommission legt in Absprache mit der Präsidentin bzw. dem Präsidenten des Patentjägervereins den Ablauf, die Inhalte der Ausbildung und die Staffelung der Prüfungen vorgängig zum Start jedes Ausbildungsgangs fest.
+
+<sup>3</sup> Die Prüfungskommission legt in Absprache mit der Präsidentin bzw. dem Präsidenten des Patentjägervereins im Lehrgangsausweis die Mindestanforderungen für die Zulassung zu den einzelnen Prüfungsteilen fest und bezeichnet die für Eintragungen im Lehrgangsausweis unterschriftsberechtigten Personen.
+
+<sup>4</sup> Die Prüfungskommission kann in begründeten Einzelfällen eine andere Ausbildung als Vorbereitung auf die einzelnen Prüfungen anerkennen.
 
 ###### § 6 Bewertung
 
-<sup>1</sup> Die Schiessprüfung mit Jagdwaffen gilt als bestanden, wenn die von der Direktion des Innern festgelegten Mindestanforderungen erreicht wurden.
+<sup>1</sup> Die Prüfungskommission für Jägerinnen und Jäger legt die Mindestanforderungen für die Schiessprüfung fest. Die Schiessprüfung gilt als bestanden, wenn die Mindestanforderungen erreicht wurden.
 
-<sup>2</sup> Bei den Fachprüfungen werden die mündliche und die schriftliche Prüfung jeweils mit Noten bewertet. Die Notenskala umfasst die Bewertungen 6 (sehr gut), 5 (gut), 4 (genügend), 3 (mangelhaft) und 2 (ungenügend).
+<sup>2</sup> Die schriftlichen und die mündlich-praktischen Fachprüfungen werden benotet und die Noten zu gleichen Teilen gewertet. Aus dem ungerundeten Notenschnitt wird die Fachnote errechnet.
 
-<sup>3</sup> Die Noten für den mündlichen und den schriftlichen Teil jeder Fachprüfung werden zu gleichen Teilen gewertet und daraus die Fachnote (Notenschnitt) errechnet. Die errechnete Fachnote wird nicht gerundet.
+<sup>3</sup> Die mündlichen und die schriftlich-praktischen Fachprüfungen werden mit Viertelsnoten auf der Notenskala zwischen 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2 (mangelhaft) und 1 (sehr mangelhaft) bewertet.
 
-<sup>4</sup> Eine Fachprüfung gilt als bestanden, wenn mindestens die Note 4 (genügend) erreicht wurde.
+<sup>4</sup> Eine Fachprüfung gilt als bestanden, wenn als Fachnote mindestens die Note 4 (genügend) erreicht wurde. Fachnoten werden den Prüfungsteilnehmerinnen und -teilnehmern nur dann mitgeteilt, wenn eine Fachprüfung nicht bestanden wurde. Ansonsten wird als Resultat nur «bestanden» bekannt gegeben.
 
-<sup>5</sup> Die Kandidatinnen und Kandidaten werden schriftlich über das Resultat ihrer Prüfung informiert. Die einzelnen Fachnoten werden nur bekannt gegeben, wenn eine Prüfung nicht bestanden wurde.
+###### § 7 Rhythmus des Jagdlehrgangs und der Jagdprüfung
 
-###### § 7 Prüfungsrhythmus
+<sup>1</sup> Der Jagdlehrgang mit den einzelnen Prüfungsteilen wird grundsätzlich alle zwei Jahre durchgeführt. Der Lehrgangsstart erfolgt in der Regel in Jahren mit gerader Jahreszahl.
 
-<sup>1</sup> Die einzelnen Prüfungsteile werden alle zwei Jahre durchgeführt. Der erste und der zweite Prüfungsteil findet in Jahren mit ungerader Jahrzahl, der dritte Prüfungsteil in Jahren mit gerader Jahrzahl statt.
+###### § 8 Wiederholungsmöglichkeiten
 
-###### § 8 Wiederholung
+<sup>1</sup> Jede nicht bestandene Prüfung kann einmal wiederholt werden. Die Prüfungskommission kann bei der Schiessprüfung in jedem Lehrgangsjahr zwei Wiederholungsmöglichkeiten vorsehen.
 
-<sup>1</sup> Wird der erste Prüfungsteil resp. der zweite Prüfungsteil nicht bestanden, kann die betreffende Prüfung im Folgejahr wiederholt werden.
+<sup>2</sup> Wird die Prüfung in der angebotenen Wiederholung bzw. in den angebotenen Wiederholungen nicht erfolgreich bestanden, kann die Jagdprüfung im betreffenden Jagdlehrgang nicht abgeschlossen werden.
 
-<sup>2</sup> Wird im dritten Prüfungsteil eine einzige Fachprüfung nicht bestanden, kann diese im Folgejahr wiederholt werden.
+###### § 9 Gültigkeitsdauer von Leistungen
 
-<sup>3</sup> Werden im dritten Prüfungsteil jedoch zwei oder mehr Fachprüfungen nicht bestanden, muss der ganze dritte Prüfungsteil im ordentlichen Prüfungsrhythmus (gerade Jahrzahl) wiederholt werden.
+<sup>1</sup> Bestandene Prüfungen und geleistete, ordentlich testierte Lehrgangsteile erhalten ihre Gültigkeit für die Dauer des laufenden und des unmittelbar nachfolgenden Jagdlehrgangs.
 
-###### § 9 Gültigkeitsdauer bestandener Prüfungen
-
-<sup>1</sup> Bestandene Prüfungen erhalten ihre Gültigkeit für die Dauer:
-
-- a) Schiessprüfung: 31⁄2 Jahre;
-- b) Fachprüfung Waffen, Munition und Optik: 31⁄2 Jahre;
-- c) restliche Fachprüfungen: 21⁄2 Jahre (unter Vorbehalt von § 8 Abs. 3).
-
-<sup>2</sup> Werden während der Gültigkeitsdauer nicht alle Prüfungen erfolgreich abgeschlossen, muss die Jagdprüfung in allen Teilen wiederholt werden.
+<sup>2</sup> Alle Leistungen, die aus einem älteren als dem unmittelbar vorgängigen Jagdlehrgang stammen, verfallen in ihrer Gültigkeit und Anrechenbarkeit ersatzlos. Über begründete Ausnahmen entscheidet die Direktion des Innern im Einzelfall.
 
 ###### § 10 Jagdfähigkeitsausweis
 
-<sup>1</sup> Kandidatinnen und Kandidaten, welche alle Prüfungen erfolgreich abgeschlossen haben, erhalten einen Jagdfähigkeitsausweis.
+<sup>1</sup> Kandidatinnen und Kandidaten, welche alle Lehrgangs- und Prüfungsteile testiert und erfolgreich abgeschlossen haben, erhalten den Zuger Jagdfähigkeitsausweis.
 
-<sup>2</sup> Der Jagdfähigkeitsausweis verliert seine Gültigkeit, wenn die Inhaberin oder der Inhaber während zehn Jahren kein Jagdpatent oder keinen Jagdpass gelöst hat.
+<sup>2</sup> Der Jagdfähigkeitsausweis verliert seine Gültigkeit, wenn die Inhaberin oder der Inhaber während zehn aufeinanderfolgenden Jahren kein Jagdpatent oder keinen Jagdpass gelöst hat.
 
 ###### § 11 Gebühren
 
 <sup>1</sup> Als Anteil an die Verwaltungskosten werden Gebühren erhoben:
 
-- a) Einschreibegebühr: Fr. 150.–;
-- b) Prüfungsgebühr: Fr. 250.–;
-- c) Gebühr pro Wiederholung der Schiessprüfung und/oder einer einzelnen Fachprüfung: Fr. 100.–.
+- a) Anmeldegebühr zum Zuger Jagdlehrgang: Fr. 150.–;
+- b) Prüfungsgebühr für die Erstprüfungen (Schiessen plus Fachprüfungen): Fr. 250.–;
+- c) Gebühr pro Wiederholung der Schiessprüfung: Fr. 50.–
+- d) Gebühr pro Wiederholung einer Fachprüfung: Fr. 100.–
+- e) Gebühr pro Schiessprüfung zur Anerkennung einer Jagdprüfung: Fr. 100.–
+- f) Gebühr für den Test Kenntnisnachweis über die Zuger Jagd: Fr. 100.–.
 
-<sup>2</sup> Voraussetzung für die Teilnahme an Prüfungen und Wiederholungen von Prüfungen ist die fristgerechte Einzahlung der Prüfungsgebühr.
+<sup>2</sup> Voraussetzung für die Teilnahme an Prüfungen und Wiederholungen ist die fristgerechte Einzahlung der Prüfungsgebühren.
 
-<sup>3</sup> Die Gebühren werden vom Amt für Fischerei und Jagd eingezogen. Einbezahlte Gebühren werden grundsätzlich nicht zurück erstattet.
+<sup>3</sup> Die Gebühren werden vom Amt für Wald und Wild eingezogen. Einbezahlte Gebühren werden grundsätzlich nicht zurückerstattet.
 
-<sup>4</sup> In den Gebühren sind die Kosten für den Jagdlehrgang nicht enthalten.
+<sup>4</sup> In den Gebühren sind die Kosten für die Ausbildungskurse des Patentjägervereins nicht enthalten.
 
 ###### § 12 Anmeldung
 
-<sup>1</sup> Wer das 17. Altersjahr zurückgelegt hat, kann sich während der publizierten Frist beim Amt für Wald und Wild für die Jagdprüfung anmelden. \*
+<sup>1</sup> Wer keinen Zulassungsbeschränkungen nach § 2 dieses Reglements unterliegt und spätestens bis 31. Dezember des Startjahres eines Jagdlehrgangs das 18. Altersjahr zurückgelegt hat, kann sich während der publizierten Frist beim Amt für Wald und Wild für den Jagdlehrgang anmelden.
 
-<sup>2</sup> Die Anmeldung hat zu umfassen:
+<sup>2</sup> Die Anmeldung hat insbesondere zu umfassen:
 
 - a) Vollständig ausgefülltes Anmeldeformular;
-- b) Auszug aus dem Zentralstrafregister.
+- b) Auszug aus dem eidgenössischen Strafregister.
 
-###### § 13 Lehrgang und Lehrgangausweis
+###### § 13 Prüfungskommission
 
-<sup>1</sup> Der Jagdlehrgang dient der Vorbereitung der verschiedenen Prüfungsteile und soll neben der Vermittlung von theoretischen und praktischen Kenntnissen die Kandidatinnen und Kandidaten auch mit dem Wesen und den Eigenheiten der Zuger Jagd vertraut machen.
+<sup>1</sup> Die Prüfungskommission legt den Lehrgangs- und Prüfungsstoff fest und führt die Prüfungen durch. Die Auswahl der Kommissionsmitglieder orientiert sich an der Fach-, Methoden- und Sozialkompetenz für die Fach- resp. Prüfungsgebiete. Beide Geschlechter sind angemessen zu vertreten. Der Patentjägerverein kann Kandidatinnen- und Kandidatenvorschläge einbringen.
 
-<sup>2</sup> Die Direktion des Innern legt im Lehrgangausweis die Mindestanforderungen für die Zulassung zu den einzelnen Prüfungsteilen fest und bezeichnet die für die Eintragungen unterschriftsberechtigten Personen und Organisationen.
+<sup>2</sup> Die für das Jagdwesen verantwortliche Co-Leiterin resp. der verantwortliche Co-Leiter des Amtes für Wald und Wild präsidiert von Amtes wegen die Prüfungskommission.
 
-<sup>3</sup> Die Direktion des Innern kann im Einzelfall eine andere Art der Ausbildung als Vorbereitung auf die einzelnen Prüfungen anerkennen.
+###### § 14 Aufhebung bisherigen Rechts
 
-###### § 14 Prüfungskommission
+<sup>1</sup> Mit dem Inkrafttreten dieses Reglements wird das Reglement über die Jagdprüfung vom 9. Mai 2000[^5] aufgehoben.
 
-<sup>1</sup> Die Prüfungskommission legt den Prüfungsstoff fest und führt die Prüfungen durch.
+###### § 15 Übergangsbestimmungen
 
-<sup>2</sup> Die Leiterin oder der Leiter des Amtes für Wald und Wild ist von Amtes wegen Präsidentin/Präsident der Prüfungskommission und organisiert die Prüfungen. \*
+<sup>1</sup> Lehrgangskurse, Hegearbeiten, Schiess- und / oder Fachprüfungen, die vor Inkrafttreten dieses Reglements abgelegt wurden, behalten ihre Gültigkeit bis zum 30. Juni 2014 und werden auf Antrag für den Jagdlehrgang 2012 – 2014 angerechnet resp. testiert.
 
-###### § 15 Aufhebung bisherigen Rechts
+<sup>2</sup> Art und Zeitpunkt von allfälligen Wiederholungsprüfungen aus dem Jagdlehrgang 2010 – 2012 werden im Einzelfall zwischen der Präsidentin bzw. dem Präsidenten der Prüfungskommission und den Betroffenen vereinbart.
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Reglements wird das Reglement über die Eignungsprüfung für Jäger vom 30. Oktober 1979[^2] aufgehoben.
+###### § 16 Inkrafttreten
 
-###### § 16 Übergangsbestimmungen
+<sup>1</sup> Dieses Reglement tritt am 1. Juli 2012 in Kraft.
 
-<sup>1</sup> Schiessprüfungen, die vor Inkrafttreten dieses Reglements erfolgreich abgelegt wurden, behalten ihre Gültigkeit bis zum 30. Juni 2005.
-
-<sup>2</sup> Für den laufenden Jagdlehrgang 1998/2000 gelten bis zum 31. Juli 2000 die Bestimmungen im Reglement über die Eignungsprüfung für Jäger vom 30. Oktober 1979[^3].
-
-###### § 17 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. Juni 2000 nach Bekanntgabe im Amtsblatt in Kraft. Es ist in die amtliche Gesetzessammlung aufzunehmen.
-
-GS 26, 655
+GS 31, 557
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 09.05.2000 | 01.06.2000 | Erlass | Erstfassung | GS 26, 655 |
-| 08.03.2011 | 01.01.2012 | § 12 Abs. 1 | geändert | GS 31, 71 |
-| 08.03.2011 | 01.01.2012 | § 14 Abs. 2 | geändert | GS 31, 71 |
+| 25.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 31, 557 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 09.05.2000 | 01.06.2000 | Erstfassung | GS 26, 655 |
-| § 12 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
-| § 14 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| Erlass | 25.06.2012 | 01.07.2012 | Erstfassung | GS 31, 557 |
 
 [^1]: BGS 932.1
-[^2]: GS 21, 335
-[^3]: GS 21, 335
+[^2]: BGS 153.3
+[^3]: BGS 932.11
+[^4]: BGS 932.11
+[^5]: GS 26, 655
