@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Verordnung vom 30. März 1994 über elektrische Schwachstromanlagen (Schwachstromverordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20100101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 734.1
 
 (Schwachstromverordnung)
-vom 30. März 1994 (Stand am 1. Januar 2010)
+vom 30. März 1994 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Elektrizitätsgesetzes (EleG) vom 24. Juni 19021,2
@@ -44,22 +44,34 @@ c.
 sie für Mensch und Umwelt eine drohende Gefahr darstellen oder andere
 elektrische Anlagen in erheblichem Mass störend beeinflussen.
 
-2bis Sie gilt nicht für militärische Anlagen und Anlagen des Zivilschutzes.3
+2bis Sie gilt nicht für:
+
+a.
+
+militärische Anlagen und Anlagen des Zivilschutzes;
+
+b.
+
+elektrische Anlagen nach Artikel 42 Absatz 1 der Eisenbahnverordnung vom
+23. November 19833.4
+
 3 Können einzelne Bestimmungen dieser Verordnung nur unter ausserordentlichen
 
 Schwierigkeiten eingehalten werden oder erweisen sie sich für die technische Entwicklung oder den Schutz der Umwelt als hinderlich, so kann das Eidgenössische
-Departement für Umwelt, Verkehr, Energie und Kommunikation4 (Departement)
+Departement für Umwelt, Verkehr, Energie und Kommunikation5 (Departement)
 oder in weniger bedeutenden Fällen die zuständige Kontrollstelle (Art. 21 EleG) auf
 begründetes Gesuch hin Abweichungen bewilligen.
-
 AS 1994 1185
 1
 SR 734.0
 2
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 3
-Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
+SR 742.141.1
 4
+Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54). Fassung gemäss Beilage 2
+Ziff. II 1 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+5
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -75,22 +87,18 @@ Weitere Vorschriften
 Soweit diese Verordnung nichts anderes bestimmt, gelten:
 a.
 
-die Verordnung vom 30. März 19945 über elektrische Starkstromanlagen
+die Verordnung vom 30. März 19946 über elektrische Starkstromanlagen
 (Starkstromverordnung);
 
 b.
 
-die Verordnung vom 30. März 19946 über elektrische Leitungen (Leitungsverordnung);
+die Verordnung vom 30. März 19947 über elektrische Leitungen (Leitungsverordnung);
 
-c.
-
-die Verordnung vom 7. Juli 19337 über die Erstellung, den Betrieb und den
-Unterhalt der elektrischen Einrichtungen von Bahnen;
-
-d.8 die Verordnung vom 9. April 19979 über elektrische Niederspannungserzeugnisse (NEV);
+c.8 die Eisenbahnverordnung vom 23. November 19839;
+d.10 die Verordnung vom 9. April 199711 über elektrische Niederspannungserzeugnisse (NEV);
 e.
 
-die Verordnung vom 6. September 198910 über elektrische Niederspannungsinstallationen (NIV).
+die Verordnung vom 6. September 198912 über elektrische Niederspannungsinstallationen (NIV).
 
 Art. 3
 
@@ -98,12 +106,13 @@ Begriffe
 
 In dieser Verordnung bedeuten:
 
-5
 6
 7
 8
 9
 10
+11
+12
 
 2
 
@@ -139,15 +148,13 @@ Erdern führende Leiter;
 Hochspannungsanlage: Elektrische Anlage mit einer Nennspannung von
 mehr als 1000 V Wechselspannung oder 1500 V Gleichspannung;
 
-8.
-
-Hochspannungsbereich: Bereich, der aus Werk- und Übergangsbereich besteht;
-
 SR 734.2
 SR 734.31
-[BS 4 866; AS 1957 613; SR 734.2 Art. 85, 734.27 Art. 42 Ziff. 3. SR 734.42 Art. 58].
+Fassung gemäss Beilage 2 Ziff. II 1 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+SR 742.141.1
 Fassung gemäss Ziff. 2 des Anhanges der V über elektrische Niederspannungserzeugnisse
-vom 9. April 1997 (SR 734.26).
+vom 9. April 1997 (AS 1997 1016).
 SR 734.26
 [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
 Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
@@ -155,14 +162,18 @@ vom 7. Nov. 2001 (SR 734.27).
 
 Schwachstromverordnung
 
-9.
-
 734.1
+
+8.
+
+Hochspannungsbereich: Bereich, der aus Werk- und Übergangsbereich besteht;
+
+9.
 
 Niederspannungsanlage: elektrische Anlage mit einer Nennspannung von
 höchstens 1000 V Wechselspannung oder 1500 V Gleichspannung;
 
-10.11 Schwachstromanlage: Nach Artikel 2 Absatz 1 EleG eine elektrische Anlage, die normalerweise keine Ströme führt, welche Personen gefährden oder
+10.13 Schwachstromanlage: Nach Artikel 2 Absatz 1 EleG eine elektrische Anlage, die normalerweise keine Ströme führt, welche Personen gefährden oder
 Sachbeschädigungen verursachen können. Lichtwellenleiter mit elektrisch
 leitender Umhüllung gelten als Schwachstromanlagen.
 11. Starkstromanlage: Nach Artikel 2 Absatz 2 EleG eine elektrische Anlage zur
@@ -179,12 +190,12 @@ Sicherheit
 müssen nach den Vorschriften dieser Verordnung erstellt, geändert, instand gehalten
 und kontrolliert werden. Wo diese Verordnung keine Vorschriften enthält, gelten die
 anerkannten Regeln der Technik.
-2 Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC12 und
+2 Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC14 und
 
-CENELEC13. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen14.15
+CENELEC15. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen16.17
 3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
 
-Normen oder allfällige technische Weisungen der Kontrollstellen zu berücksichtigen.16
+Normen oder allfällige technische Weisungen der Kontrollstellen zu berücksichtigen.18
 Art. 5
 
 Störschutz
@@ -197,20 +208,18 @@ Einrichtungen nicht in unzumutbarer Weise stören.
 
 dürfen, soweit dies ohne aussergewöhnlichen Aufwand möglich ist, in ihrem bestimmungsgemässen Gebrauch in allen Betriebszuständen nicht durch andere elektrische Anlagen und Einrichtungen in unzumutbarer Weise gestört werden.
 
-11
-12
 13
 14
-
 15
 16
+17
+18
 
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 International Electrotechnical Commission
 Comité Européen de Normalisation ELECtrotechnique
-Die Liste der Titel der Normen sowie deren Texte können beim Schweizerischen
-Informationszentrum für technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich,
-bezogen werden.
+Die Liste der Titel der Normen sowie deren Texte können bezogen werden bei der SNV
+Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 
@@ -231,7 +240,7 @@ Beteiligten zu verständigen. Kommt keine Einigung zustande, so entscheidet das
 Departement. Es hört zuvor die zuständigen Kontrollstellen an.
 5 Für die elektromagnetische Verträglichkeit gelten die Bestimmungen der Verord-
 
-nung vom 18. November 200917 über die elektromagnetische Verträglichkeit.18
+nung vom 18. November 200919 über die elektromagnetische Verträglichkeit.20
 Art. 6
 
 Brandschutz
@@ -258,8 +267,8 @@ Brände wirksam bekämpft werden können.
 
 2 Massgebend sind die Brandschutznormen der Vereinigung Kantonaler Feuerversi-
 
-cherungen19.
-Art. 6a20
+cherungen21.
+Art. 6a22
 
 Korrosionsschutz
 
@@ -273,34 +282,33 @@ Landschafts- und Umweltschutz
 
 Landschafts-, Umwelt- und Gewässerschutz sind bei Planung, Erstellung, Betrieb
 und Instandhaltung von Schwachstromanlagen zu beachten.
+2 Enthalten elektrische Einrichtungen wassergefährdende Flüssigkeiten, so sind die
 
-17
-18
+Regeln der Technik zu befolgen, insbesondere die technischen Empfehlungen des
 
 19
 20
 
+21
+22
+
 4
 
 SR 734.5
-Eingefügt durch Ziff. 1 des Anhanges der V vom 9. April 1997 über die
-elektromagnetische Verträglichkeit [AS 1997 1008]. Fassung gemäss Anhang 3 Ziff. II 2
-der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit
-1. Jan. 2010 (SR 734.5).
+Eingefügt durch Ziff. 1 des Anhanges der V vom 9. April 1997 über die elektromagnetische Verträglichkeit (AS 1997 1008). Fassung gemäss Anhang 3 Ziff. II 2 der V vom
+18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010
+(AS 2009 6243).
 Zu beziehen bei: Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20,
-3011 Bern
+3001 Bern; www.vkf.ch
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 
 Schwachstromverordnung
 
 734.1
 
-2 Enthalten elektrische Einrichtungen wassergefährdende Flüssigkeiten, so sind die
-
-Regeln der Technik zu befolgen, insbesondere die technischen Empfehlungen des
 Verbandes Schweizerischer Elektrizitätswerke (VSE) über den Schutz der Gewässer
-beim Bau und Betrieb von elektrischen Anlagen21.
-Art. 822
+beim Bau und Betrieb von elektrischen Anlagen23.
+Art. 824
 
 Übersichtspläne und Auskunftspflicht
 
@@ -319,18 +327,13 @@ wiesenem Interesse zugänglich zu machen.
 auch für Anlagen, die nicht mehr in Betrieb sind.
 5 Die Kontrollstelle erlässt für die Erstellung der Übersichtspläne Richtlinien.
 
-Art. 8a23
+Art. 8a25
 
 Genehmigungspflicht
 
 1 Vor der Erstellung der Anlage sind die Planunterlagen der Kontrollstelle zur Ge-
 
 nehmigung einzureichen für:
-
-21
-22
-23
-
 a.
 
 Schwachstromanlagen, bei denen die nach Artikel 10 zulässigen Spannungen
@@ -353,12 +356,20 @@ e.
 
 Schwachstromanlagen, die in explosionsgefährdeten Bereichen erstellt werden;
 
-Zu beziehen bei: Verband Schweizerischer Elektrizitätswerke (VSE), Postfach 6140,
-8023 Zürich
+f.26 Schwachstromanlagen, soweit es sich um Anlagen in Schutzgebieten nach
+eidgenössischem oder kantonalem Recht handelt.
+23
+24
+25
+26
+
+Zu beziehen bei: Verband Schweizerischer Elektrizitätsunternehmen (VSE), Postfach
+5001 Aarau; www.strom.ch
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 54). Siehe auch die SchlB
 dieser Änd. am Ende der vorliegenden V.
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54). Siehe auch die SchlB
 dieser Änd. am Ende der vorliegenden V.
+Eingefügt durch Art. 19 Ziff. 1 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA) (AS 2000 734).
 
 5
 
@@ -366,9 +377,7 @@ dieser Änd. am Ende der vorliegenden V.
 
 Energie
 
-f.24 Schwachstromanlagen, soweit es sich um Anlagen in Schutzgebieten nach
-eidgenössischem oder kantonalem Recht handelt.
-2 Das Genehmigungsverfahren richtet sich nach der Verordnung vom 26. Juni 199125
+2 Das Genehmigungsverfahren richtet sich nach der Verordnung vom 26. Juni 199127
 über das Plangenehmigungsverfahren für Starkstromanlagen.
 3 Die Betreiber von Starkstromanlagen sind verpflichtet, die Informationen unent-
 
@@ -420,25 +429,23 @@ Zulässige Beeinflussungsspannungen
 1 Für die der Berührung zugänglichen Teile einer Schwachstromanlage dürfen die
 
 Spannungsgrenzwerte nach Artikel 54 der Starkstromverordnung vom 30. März
-199426 nicht überschritten werden.
-24
-25
-26
+199428 nicht überschritten werden.
+2 Die Spannung zwischen Erdung und gegen Berührung gesicherten Teilen einer
+
+Schwachstromanlage darf bei einem einpoligen Erdschluss in einer Hochspannungsanlage oder auf einer Hochspannungsleitung 500 Veff nicht überschreiten.
+27
+28
 
 6
 
-Eingefügt durch Art. 19 Ziff. 1 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA) (SR 734.25).
-[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4,
-1998 54, Anhang Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
+[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54, Anhang
+Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
 SR 734.2
 
 Schwachstromverordnung
 
 734.1
 
-2 Die Spannung zwischen Erdung und gegen Berührung gesicherten Teilen einer
-
-Schwachstromanlage darf bei einem einpoligen Erdschluss in einer Hochspannungsanlage oder auf einer Hochspannungsleitung 500 Veff nicht überschreiten.
 3 Bei Langzeitbeeinflussung beträgt der zulässige Grenzwert für diese Beeinflus-
 
 sungsspannungen 60 Veff.
@@ -455,7 +462,7 @@ höchstmöglichen auftretenden Spannung.
 
 nen in Gebäuden zusammen, so gelten für die elektrische Sicherheit die technischen
 Vorschriften nach Artikel 5 der Niederspannungs-Installationsverordnung vom
-6. September 198927.28
+6. September 198929.30
 Art. 12
 
 Massnahmen im Bereich von Hochspannungsanlagen
@@ -485,10 +492,12 @@ Massnahmen gegen atmosphärische Überspannungen
 1 Der Schutz von Schwachstromanlagen und -leitungen gegen atmosphärische Ein-
 
 wirkungen nach Artikel 9 ist durch Potentialausgleich mit festen galvanischen Verbindungen bzw. mit Überspannungsschutzelementen zu bewerkstelligen.
+2 Die Schutzeinrichtungen müssen so beschaffen oder angebracht sein, dass sie Per-
 
-27
+sonen und Sachen soweit wie möglich schützen und beim Ansprechen nicht gefährden. Die Montage muss so erfolgen, dass eine Brandgefährdung möglichst ausgeschlossen werden kann.
+29
 
-28
+30
 
 [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
 Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
@@ -501,16 +510,12 @@ Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 
 Energie
 
-2 Die Schutzeinrichtungen müssen so beschaffen oder angebracht sein, dass sie Per-
-
-sonen und Sachen soweit wie möglich schützen und beim Ansprechen nicht gefährden. Die Montage muss so erfolgen, dass eine Brandgefährdung möglichst ausgeschlossen werden kann.
-
 3. Abschnitt: Unfallverhütung
 Art. 14
 
 Grundsatz
 
-Soweit dieser Abschnitt keine abweichenden Bestimmungen enthält, gilt die Verordnung vom 19. Dezember 198329 über die Verhütung von Unfällen und Berufskrankheiten.
+Soweit dieser Abschnitt keine abweichenden Bestimmungen enthält, gilt die Verordnung vom 19. Dezember 198331 über die Verhütung von Unfällen und Berufskrankheiten.
 Art. 15
 
 Schutz vor Berührung
@@ -545,8 +550,16 @@ Erden von Überspannungsschutz-Einrichtungen
 1 Überspannungsschutz-Einrichtungen von Gebäudeeinführungen müssen auf kürze-
 
 stem Weg geerdet und mit dem Potentialausgleich verbunden werden, um Spannungsdifferenzen zwischen berührbaren metallenen Teilen möglichst niedrig zu halten.
+2 Bei oberirdischen Gebäudeeinführungen erfolgt das Erden an metallene Wasser-
 
-29
+oder Heizleitungen. Wo diese fehlen, sind spezielle Erdungsleiter zu verlegen. Leitungen und Erdungsleiter müssen Bestandteil des Potentialausgleichs sein. Der
+Erdungsleiter muss mindestens einem Kupferquerschnitt von 6 mm2 entsprechen.
+3 Beim
+
+Übergang von oberirdischen Leitungen auf Erdkabel müssen Überspannungsschutz-Einrichtungen über möglichst kurze Verbindungen zwischen Leiter und
+metallenen Kabelhüllen geschaltet werden. Sind die metallenen Kabelhüllen vom
+
+31
 
 8
 
@@ -556,16 +569,7 @@ Schwachstromverordnung
 
 734.1
 
-2 Bei oberirdischen Gebäudeeinführungen erfolgt das Erden an metallene Wasser-
-
-oder Heizleitungen. Wo diese fehlen, sind spezielle Erdungsleiter zu verlegen. Leitungen und Erdungsleiter müssen Bestandteil des Potentialausgleichs sein. Der
-Erdungsleiter muss mindestens einem Kupferquerschnitt von 6 mm2 entsprechen.
-3 Beim
-
-Übergang von oberirdischen Leitungen auf Erdkabel müssen Überspannungsschutz-Einrichtungen über möglichst kurze Verbindungen zwischen Leiter und
-metallenen Kabelhüllen geschaltet werden. Sind die metallenen Kabelhüllen vom
 Erdboden isoliert, so müssen Bänder oder metallene Kabelkanäle als Erder verwendet werden. Der unterirdisch verlegte Erdungsleiter muss mindestens einem Kupferquerschnitt von 16 mm2 entsprechen.
-
 4 Bei unterirdischen Gebäudeeinführungen erfolgt das Erden der Überspannungs-
 
 schutz-Einrichtungen analog Absatz 3 am Potentialausgleich und der metallenen
@@ -584,8 +588,8 @@ Fundamenterder verwendet. Sie sind mit dem Potentialausgleich zu verbinden.
 2 Sind keine Erder nach Absatz 1 vorhanden, so ist ein Band oder Runddraht von 10–
 
 15 m Länge zu verlegen. Diese müssen mindestens 70 cm tief, gestreckt und wenn
-möglich in dauernd feuchtes Erdreich verlegt werden. Sie sind mit dem Potentialausgleich zu verbinden. Im Übrigen gelten die Leitsätze des SEV über Blitzschutzanlagen30.
-3 ...31
+möglich in dauernd feuchtes Erdreich verlegt werden. Sie sind mit dem Potentialausgleich zu verbinden. Im Übrigen gelten die Leitsätze des SEV über Blitzschutzanlagen32.
+3 ...33
 
 Art. 20
 
@@ -602,11 +606,14 @@ Anforderungen und möglichen Ausgleichströmen im Gebäude Rechnung tragen.
 
 anlage angeschlossen werden. Sie kann jedoch an Leiter (z. B. Wasser- und Heizungsleitungen) angeschlossen werden, wenn diese mit dem Potentialausgleich des
 Gebäudes verbunden sind.
+Art. 2134
 
-30
-31
+32
+33
+34
 
-Zu beziehen bei: Schweizerischer Elektrotechnischer Verein (SEV), 8320 Fehraltorf
+Zu beziehen bei: Verband für Elektro-, Energie- und Informationstechnik (SEV), Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
+Aufgehoben durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 Aufgehoben durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 
 9
@@ -614,8 +621,6 @@ Aufgehoben durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
 734.1
 
 Energie
-
-Art. 2132
 
 5. Abschnitt: Kontrolle und Instandhaltung
 Art. 22
@@ -649,7 +654,7 @@ nachgeführt sind.
 3 Beschädigungen und Mängel sind situationsgerecht zu beheben. Bei unmittelbarer
 
 Gefahr müssen Sofortmassnahmen ergriffen werden.
-Art. 22a33
+Art. 22a35
 
 Kontrollen
 
@@ -683,29 +688,26 @@ Art. 23
 
 Kontrollperioden
 
-1 Die
+1 Die Betriebsinhaber bestimmen für jeden Anlageteil die Kontrollperiode. Sie be-
 
-Betriebsinhaber bestimmen für jeden Anlageteil die Kontrollperiode. Sie
-berücksichtigen dabei die äusseren Einflüsse, die Art der Anlage und die elektrische
+rücksichtigen dabei die äusseren Einflüsse, die Art der Anlage und die elektrische
 Beanspruchung.
-
-32
-33
-
-10
-
-Aufgehoben durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
-Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
-
-Schwachstromverordnung
-
-734.1
-
 2 Die Kontrollperioden dürfen zehn Jahre nicht überschreiten. Ausnahmsweise kön-
 
 nen die Kontrollstellen für einzelne Anlageteile eine längere Kontrollperiode bewilligen, wenn der Stand der Technik das zulässt und die Sicherheit nicht beeinträchtigt
 wird.
+
+35
+
+10
+
+Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 54).
+
+Schwachstromverordnung
+
 Art. 24
+
+734.1
 
 Kontrollberichte
 
@@ -717,18 +719,18 @@ behoben werden.
 
 auf Verlangen der Kontrollstelle vorzuweisen.
 
-6. Abschnitt:34 Gebühren
+6. Abschnitt:36 Gebühren
 Art. 24a
 1 Die Kontrollstellen erheben für die Genehmigung von Schwachstromanlagen sowie
 
 für die Tätigkeit im Rahmen der Kontrolle der Schwachstromanlage Gebühren.
 2 Die Gebühren bemessen sich nach dem 2. Abschnitt der Verordnung vom 7. De-
 
-zember 199235 über das Eidgenössische Starkstrominspektorat und nach der Gebührenverordnung BAV vom 1. Juli 198736.
+zember 199237 über das Eidgenössische Starkstrominspektorat und nach der Gebührenverordnung BAV vom 1. Juli 198738.
 
-34
-35
 36
+37
+38
 
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 ( AS 1998 54).
 SR 734.24
@@ -740,7 +742,7 @@ SR 734.24
 
 Energie
 
-7. Abschnitt:37 Schlussbestimmungen
+7. Abschnitt:39 Schlussbestimmungen
 Art. 25
 
 Aufhebung bisherigen Rechts
@@ -748,11 +750,11 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Schwachstromverordnung vom 5. April 197838;
+die Schwachstromverordnung vom 5. April 197840;
 
 b.
 
-die Verordnung vom 1. Mai 197939 über den Schutz gegen elektromagnetische Störungen (Störschutzverordnung).
+die Verordnung vom 1. Mai 197941 über den Schutz gegen elektromagnetische Störungen (Störschutzverordnung).
 
 Art. 26
 
@@ -760,12 +762,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 1994 in Kraft.
 
-Schlussbestimmungen der Änderung vom 8. Dezember 199740
+Schlussbestimmungen der Änderung vom 8. Dezember 199742
 
-37
-38
 39
 40
+41
+42
 
 12
 
