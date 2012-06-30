@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.171"
 title: "Vereinbarung über die Nordwestschweizer Regierungskonferenz"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/78400/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/254515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15728"
 format: "pdf"
 ---
@@ -13,15 +13,16 @@ format: "pdf"
 Vereinbarung über die
 Nordwestschweizer
 Regierungskonferenz
-Vom 11. Juni 2004 (Stand 1. Juli 2004)
+Vom 11. Juni 2004 (Stand 1. Juli 2012)
 
-Die Regierungen der Kantone Bern, Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura
+Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft,
+Aargau und Jura*
 schliessen folgende Vereinbarung ab:
 § 1
 1
-Die Regierungen der Kantone Bern, Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura bilden eine ständige Regionalkonferenz mit der
-Bezeichnung Nordwestschweizer Regierungskonferenz. Der Kanton Zürich
-ist assoziiertes Mitglied der Nordwestschweizer Regierungskonferenz.
+Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft,
+Aargau und Jura bilden eine ständige Regionalkonferenz mit der Bezeichnung Nordwestschweizer Regierungskonferenz. Die Kantone Zürich und
+Bern sind assoziierte Mitglieder der Nordwestschweizer Regierungskonferenz.*
 § 2
 1
 Die Nordwestschweizer Regierungskonferenz bezweckt:
@@ -36,8 +37,9 @@ Anliegen und Positionen in den Medien;
 d)
 eine verstärkte Zusammenarbeit in vereinbarten Sachgebieten nach
 dem Prinzip der variablen Geometrie;
-e)
-die Bündelung des Auftritts im Rahmen der Zusammenarbeit mit anderen europäischen Grossregionen;
+e)*
+die Bündelung des Auftritts im Rahmen der grenzüberschreitenden
+und europäischen Zusammenarbeit;
 f)
 die Entwicklung gemeinsamer Positionen bei der Vorbereitung von
 Geschäften der Konferenz der Kantonsregierungen;
@@ -50,17 +52,15 @@ die Förderung der Kollegialität unter den Mitgliedern der nordwestschweizerisc
 1
 Zusammenarbeitsprojekte gemäss § 2 Buchstabe d gelten als Projekte der
 Nordwestschweizer Regierungskonferenz, wenn mindestens drei Kantone
-Interesse zeigen; von diesen Dreien müssen zwei dem inneren Kreis angehören (d.h. Aargau, Basel-Landschaft, Basel-Stadt, Solothurn).
-
+Interesse zeigen.*
+§ 4
 GS 99, 166
 
 1
 
 122.171
-§ 4
-1
-Die Regierungen treffen sich einmal pro Jahr zu einer gemeinsamen Sitzung (Plenarkonferenz). Eine Vertretung des Kantons Zürich nimmt an der
-Plenarkonferenz ohne Stimmrecht teil.
+Die Regierungen treffen sich einmal pro Jahr zu einer gemeinsamen Sitzung (Plenarkonferenz). Eine Vertretung der Kantone Zürich und Bern
+nimmt an der Plenarkonferenz ohne Stimmrecht teil.*
 2
 Die Plenarkonferenz
 a)
@@ -75,16 +75,18 @@ Umweltschutzkommission Nordwestschweiz, eingesetzter Arbeitsgruppen, beauftragte
 d)
 initiiert gemeinsame Lösungen wichtiger interkantonaler und grenzüberschreitender Probleme;
 e)
-ist Plattform für persönliche, kollegiale Aussprache sowie für den offenen Austausch von Meinungen und Informationen unter den Regierungsmitgliedern zu aktuellen, künftig aktuellen und übergeordneten politischen Fragen
+ist Plattform für persönliche, kollegiale Aussprache sowie für den offenen Austausch von Meinungen und Informationen unter den Regierungsmitgliedern zu aktuellen, künftig aktuellen und übergeordneten politischen Fragen.
 3
 Die Behandlung von dringenden Fragen erfolgt im Rahmen des Arbeitsausschusses.
+1
+
 § 5
 1
-Die Plenarkonferenz wählt in wechselnder Reihenfolge ein Regierungsmitglied als Vorsitzenden oder als Vorsitzende.
+Die Plenarkonferenz wählt im Turnus unter den Kantonen Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura ein Regierungsmitglied als
+Vorsitzenden oder als Vorsitzende. Der stellvertretende Vorsitz wird durch
+den nachfolgenden Vorsitzkanton wahrgenommen.*
 2
-Grundsätzlich sind Regierungsmitglieder derjenigen Kantone wählbar,
-die nicht in einer anderen Regionalkonferenz Mitglied sind, d.h. Regierungsmitglieder aus den Kantonen Aargau, Basel-Landschaft, Basel-Stadt
-und Solothurn.
+…*
 3
 Die Amtsdauer beträgt in der Regel zwei Jahre.
 4
@@ -102,18 +104,17 @@ Die Plenarkonferenz setzt einen Arbeitsausschuss ein, welcher die laufenden Gesc
 unterbreitet und die Plenarkonferenz vorbereitet.
 2
 Der Arbeitsausschuss tagt nach Bedarf, in der Regel quartalsweise.
-
+3
+Zur Geschäftsvorbereitung steht dem Arbeitsausschuss eine ständige interkantonale Arbeitsgruppe von Vertreterinnen und Vertretern der kantonalen Verwaltungen unter der Leitung des Sekretärs oder der Sekretärin
+der Nordwestschweizer Regierungskonferenz sowie das Konferenzsekretariat zur Verfügung.
 2
 
 122.171
-Zur Geschäftsvorbereitung steht dem Arbeitsausschuss eine ständige interkantonale Arbeitsgruppe von Vertreterinnen und Vertretern der kantonalen Verwaltungen unter der Leitung des Sekretärs oder der Sekretärin
-der Nordwestschweizer Regierungskonferenz sowie das Konferenzsekretariat zur Verfügung.
-4
 Zur Behandlung einzelner Geschäfte kann der Arbeitsausschuss Arbeitsgruppen oder Beauftragte einsetzen.
 5
-Ein Mitglied des Arbeitsausschusses aus den Kantonen Aargau, BaselLandschaft, Basel-Stadt oder Solothurn wird jeweils für maximal vier Jahre
-in den Leitenden Ausschuss der Konferenz der Kantonsregierungen delegiert.
-3
+Der Vorsitzende wird in den Leitenden Ausschuss der Konferenz der
+Kantonsregierungen delegiert.*
+4
 
 § 8
 1
@@ -144,7 +145,8 @@ Interparlamentarische Konferenz der Nordwestschweiz vom 7. Dezember 1978.
 1
 Das Sekretariat der Nordwestschweizer Regierungskonferenz wird durch
 die Landeskanzlei des Kantons Basel-Landschaft in deutscher Sprache geführt. Französischsprachige Mitglieder der Konferenz bedienen sich der
-französischen Sprache.
+französischen Sprache. Die Konferenzdokumentation wird in den entscheid relevanten Bereichen von Ausschuss und Plenarversammlung und im
+Aussenauftritt generell zweisprachig und in den weiteren Konferenzgeschäften im Bedarfsfall zweisprachig geführt.*
 § 10
 1
 Die Vereinbarung vom 21. Januar 1972 über die gegenseitige Information
@@ -152,4 +154,167 @@ und Zusammenarbeit der nordwestschweizerischen Kantone und das Reglement vom 9. 
 2
 Diese Vereinbarung tritt am 1. Juli 2004 in Kraft.
 Vom Regierungsrat des Kantons Solothurn genehmigt am 6. Juli 2004.
+
 3
+
+122.171
+* Änderungstabelle - Nach Beschluss
+Beschluss
+08.06.2007
+08.06.2007
+08.06.2012
+
+Inkrafttreten
+01.07.2007
+01.07.2007
+01.07.2012
+
+Element
+§ 3 Abs. 1
+§ 5 Abs. 2
+Ingress
+
+Änderung
+geändert
+aufgehoben
+geändert
+
+08.06.2012
+
+01.07.2012
+
+§ 1 Abs. 1
+
+geändert
+
+08.06.2012
+
+01.07.2012
+
+§ 2 Abs. 1, e)
+
+geändert
+
+08.06.2012
+
+01.07.2012
+
+§ 4 Abs. 1
+
+geändert
+
+08.06.2012
+
+01.07.2012
+
+§ 5 Abs. 1
+
+geändert
+
+08.06.2012
+
+01.07.2012
+
+§ 7 Abs. 5
+
+geändert
+
+08.06.2012
+
+01.07.2012
+
+§ 9 Abs. 1
+
+geändert
+
+4
+
+GS Fundstelle
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+
+122.171
+* Änderungstabelle - Nach Artikel
+Element
+Ingress
+
+Beschluss
+08.06.2012
+
+Inkrafttreten
+01.07.2012
+
+Änderung
+geändert
+
+§ 1 Abs. 1
+
+08.06.2012
+
+01.07.2012
+
+geändert
+
+§ 2 Abs. 1, e)
+
+08.06.2012
+
+01.07.2012
+
+geändert
+
+§ 3 Abs. 1
+§ 4 Abs. 1
+
+08.06.2007
+08.06.2012
+
+01.07.2007
+01.07.2012
+
+geändert
+geändert
+
+§ 5 Abs. 1
+
+08.06.2012
+
+01.07.2012
+
+geändert
+
+§ 5 Abs. 2
+§ 7 Abs. 5
+
+08.06.2007
+08.06.2012
+
+01.07.2007
+01.07.2012
+
+aufgehoben
+geändert
+
+§ 9 Abs. 1
+
+08.06.2012
+
+01.07.2012
+
+geändert
+
+GS Fundstelle
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+Ohne Amtsblattpublikation
+
+5
