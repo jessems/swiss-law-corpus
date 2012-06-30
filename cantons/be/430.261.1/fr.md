@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/116305/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/116309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -120,14 +120,17 @@ cas d’égalité du nombre d’électeurs et d’électrices non pris en consid
 tirage au sort.
 Art. 7
 Eligibilité
-1 Peuvent se présenter à l’élection des délégués, les électeurs et les électrices du cercle électoral.
+1 Peuvent se présenter à l'élection des délégués, les électeurs et les électrices du cercle électoral.
 2 Une représentation appropriée des hommes et des femmes ainsi que des employés et des enseignants
 
 en activité et des bénéficiaires de rentes doit être visée.
-3 Les candidats et les candidates doivent attester par écrit qu’ils acceptent une éventuelle élection.
-4 Si les conditions d’éligibilité cessent d’être réunies pendant la période de fonction, une élection
+3 Les candidats et les candidates doivent attester par écrit qu'ils acceptent une éventuelle élection.
+4 Si les conditions d'éligibilité cessent d'être réunies pendant la période de fonction, une élection
 
-complémentaire doit avoir lieu.
+complémentaire doit avoir lieu. L'alinéa 5 est réservé. [Teneur du 2. 5. 2012]
+5 Toute personne déléguée qui transfère son lieu de travail principal dans un autre cercle électoral peut
+
+terminer son mandat dans le cercle électoral pour lequel elle a été élue. [Introduit le 2. 5. 2012]
 Art. 8
 Période de fonction
 1 La période de fonction des délégués (art. 29, alinéa 2 LCACEB [RSB 430.261]) commence le 1er août.
@@ -139,9 +142,9 @@ Composition
 Chaque cercle électoral dispose d’un comité directeur composé du président ou de la présidente, du viceprésident ou de la vice-présidente et du ou de la secrétaire.
 Art. 10
 Eligibilité
+
 1 Sont éligibles au comité directeur les délégués du cercle électoral.
 2 Les candidats et les candidates doivent attester par écrit qu’ils acceptent une éventuelle élection.
-
 3 Si les conditions d’éligibilité cessent d’être réunies pendant la période de fonction, une élection
 
 complémentaire doit avoir lieu.
@@ -203,9 +206,9 @@ Art. 17
 Violation de prescriptions relatives aux compétences et à la procédure
 Si une personne ayant le droit de vote constate la violation de prescriptions relatives aux compétences ou
 à la procédure, elle doit en informer immédiatement le président ou la présidente.
+
 Art. 18
 Présidence
-
 Le président ou la présidente dirige l’assemblée de cercle électoral.
 Art. 19
 Ouverture
@@ -267,10 +270,10 @@ secrétaire ou à la secrétaire.
 
 ne peuvent élire que des personnes figurant parmi les candidats et les candidates.
 4 Les scrutateurs et les scrutatrices collectent les bulletins électoraux remplis.
+
 5 Ils vérifient avec le ou la secrétaire qu’ils n’ont pas recueilli plus de bulletins qu’ils n’en ont distribués,
 
 séparent les bulletins valables des bulletins nuls et établissent le résultat.
-
 Art. 26
 Invalidité du scrutin
 Le président ou le présidente organise un deuxième tour de scrutin si le nombre de bulletins recueillis
@@ -330,9 +333,9 @@ Art. 32
 Publication des résultats
 Le comité directeur publie les résultats des élections dans la Feuille officielle scolaire, sur le site Internet
 de la CACEB ou sous une autre forme appropriée.
+
 3. Dispositions transitoires et dispositions finales
 Art. 33
-
 Premières assemblées de cercle électoral
 1 Les premières élections conformes à la présente ordonnance sont convoquées et conduites par un
 
@@ -411,9 +414,9 @@ L’ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE) 
 suit: [Abrogée par O du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
 Art. 36
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er juin 2005.
 Berne, le 24 août 2005
-
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
@@ -1962,10 +1965,10 @@ cercles pour la nomination des agents et des agentes de poursuites; en vigueur d
 ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2008
 15.10.2008 O
+
 ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
 2010
-
 11.11.2009 O
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
 1.12.2010 O
@@ -1974,3 +1977,5 @@ ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le
 ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
 14.12.2011 O
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
+2.5.2012 O
+ROB 12–41; en vigueur dès le 1. 7. 2012
