@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.12"
 title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8728/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/8729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 für die gerichtlichen Organe
-vom 13. September 2010 (Stand 1. Januar 2011)
+vom 13. September 2010 (Stand 1. Juli 2012)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 94 Abs. 3 der Verfassung des Kantons Appenzell A.Rh.
@@ -30,7 +30,7 @@ Anstellungsbedingungen
 1
 
 Soweit die Anwendung die richterliche Unabhängigkeit nicht beeinträchtigt
-und diese Verordnung keine Ausnahmen vorsieht, gilt das Personalgesetz 2)
+und diese Verordnung keine Ausnahmen vorsieht, gilt das Personalgesetz2)
 mit seinen Ausführungsbestimmungen sinngemäss.
 Art. 2
 
@@ -46,9 +46,9 @@ KV (bGS 111.1)
 PG (bGS 142.21)
 3)
 REIS (bGS 142.211.1)
-2)
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 1174
+2)
 
 1
 
@@ -66,20 +66,13 @@ Vermittler und Vermittlerinnen
 1
 
 Die jährliche Grundentschädigung für den Vermittler oder die Vermittlerin
-beträgt Fr. 9 000.–. Diese deckt die ersten 50 anbegehrten Vermittlungen eines Kalenderjahres. Für jede weitere Vermittlung wird je nach Ausgang des
-Verfahrens eine Fallpauschale ausgerichtet:
-a)
-b)
-c)
-
-bei Urteilsvorschlägen/Entscheiden1)
-bei Vergleichen, Klageanerkennungen, Klagerückzügen2)
-übrige Vermittlungen3)
-
-Fr. 180.–;
-Fr. 150.–;
-Fr. 120.–.
-
+beträgt Fr. 18 000.–. Diese deckt die ersten 50 erledigten Vermittlungen eines Kalenderjahres. Für jede weitere Vermittlung wird eine Fallpauschale
+von Fr. 250.– ausgerichtet. *
+a) * …
+b) * …
+c) * …
+Für Stellvertreterarbeiten ohne Verfahrensabschluss steht dem Vermittler
+oder der Vermittlerin eine Entschädigung von Fr. 45.– pro Stunde zu.
 2
 
 Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen
@@ -109,22 +102,16 @@ nach sechzehn Dienstjahren
 103%,
 106%
 
-des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung4).
+des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung1).
 2
 
 Der Präsident oder die Präsidentin bezieht zusätzlich eine jährliche Präsidialzulage von Fr. 5 000–.
 
 1)
 
-Art. 210 ff. Zivilprozessordnung (ZPO; SR 272)
-Art. 208 Zivilprozessordnung (ZPO; SR 272)
-3)
-Art. 209 Zivilprozessordnung (ZPO; SR 272)
-4)
-BVO (bGS 142.211)
-2)
-
 2
+
+BVO (bGS 142.211)
 
 Ausserrhodische Gesetzessammlung
 
@@ -333,3 +320,117 @@ bGS 142.213
 3)
 
 5
+
+145.12
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+04.06.2012
+
+Inkrafttreten
+01.07.2012
+
+Element
+Art. 3 Abs. 1
+
+04.06.2012
+
+01.07.2012
+
+Art. 3 Abs. 1, a) aufgehoben
+
+04.06.2012
+
+01.07.2012
+
+Art. 3 Abs. 1, b) aufgehoben
+
+04.06.2012
+
+01.07.2012
+
+Art. 3 Abs. 1, c) aufgehoben
+
+04.06.2012
+
+01.07.2012
+
+Art. 3 Abs. 1bis
+
+6
+
+Änderung
+geändert
+
+eingefügt
+
+Lf. Nr. / Abl.
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+
+Ausserrhodische Gesetzessammlung
+
+145.12
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3 Abs. 1
+
+Beschluss
+04.06.2012
+
+Inkrafttreten
+01.07.2012
+
+Änderung
+geändert
+
+Art. 3 Abs. 1, a) 04.06.2012
+
+01.07.2012
+
+aufgehoben
+
+Art. 3 Abs. 1, b) 04.06.2012
+
+01.07.2012
+
+aufgehoben
+
+Art. 3 Abs. 1, c) 04.06.2012
+
+01.07.2012
+
+aufgehoben
+
+Art. 3 Abs. 1bis
+
+01.07.2012
+
+eingefügt
+
+04.06.2012
+
+Lf. Nr. / Abl.
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+1222 / 2012, S.
+703
+
+7
