@@ -1,0 +1,536 @@
+---
+jurisdiction: "BL"
+number: "151.11"
+title: "Verordnung über den Sozialplan"
+lang: "de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/16770/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3876"
+format: "pdf"
+---
+
+Erlasstitel
+
+Verordnung
+über den Sozialplan
+
+1
+
+SGS-Nr.
+
+151.11
+
+GS-Nr.
+
+37.0974
+
+Verordnung
+über den Sozialplan
+
+Erlass-Datum
+
+19. Juni 2012
+
+In Kraft seit
+
+1. Juli 2012
+
+Inkrafttreten der
+letzten Änderung
+
+--
+
+151.11
+
+Vom 19. Juni 2012
+
+GS 37.0974
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
+Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841 und § 25 des
+Gesetzes vom 25. September 1997 2 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) beschliesst:
+A.
+
+Geltungsbereich und Grundsätze
+
+§1
+Zweck und Geltungsbereich
+1
+W enn Umstrukturierungen einen Stellenabbau mit Abfederungsmassnahmen
+für die Kündigung von Mitarbeitenden gemäss § 1 des Personalgesetzes 3 vorsehen, soll
+a. in erster Priorität die W iederbeschäftigung der Mitarbeitenden beim Kanton
+Basel-Landschaft ermöglicht werden,
+b. in zweiter Priorität den Mitarbeitenden bei der externen Stellensuche Unterstützung geleistet werden, und nur,
+c. wenn die Wiederbeschäftigung beim Kanton und die Suche auf dem externen
+Arbeitsmarkt nicht angezeigt sind, können eine vorzeitige Pensionierung oder
+andere Massnahmen erwogen werden.
+2
+
+Mitarbeitende, denen gemäss § 19 Absatz 3 Buchstabe b des Personalgesetzes 4 ein zumutbarer Aufgabenbereich zugewiesen wurde, oder denen gemäss
+§ 50a Absatz 1 des Dekrets vom 8. Juni 20005 zum Personalgesetz (Personaldekret) eine Einmaleinlage in die Pensionskasse ausgerichtet wird, fallen nicht
+unter den Geltungsbereich.
+§2
+Grundsätze
+1
+Die hier beschriebenen Massnahmen können ausschliesslich von Entlastungs1
+2
+3
+4
+5
+
+GS 29.276, SGS 100
+GS 32.1008, SGS 150
+GS 32.1008, SGS 150
+GS 32.1008, SGS 150
+GS 33.1248, SGS 150.1
+
+89 - 1.9.2012
+
+2
+
+151.11
+
+3
+
+programmen und Umstrukturierungen direkt betroffenen Mitarbeitenden in Anspruch genommen werden.
+2
+Es werden keine Unterschiede nach Funktion, Alter, Geschlecht, Familienstand,
+privaten und sozialen Verpflichtungen der betroffenen Mitarbeitenden gemacht.
+3
+Alle Massnahmen basieren auf einer individuellen Vereinbarung zwischen der
+Anstellungsbehörde und den betroffenen Mitarbeitenden.
+
+4
+
+§3
+Rollen
+1
+Die Federführung für die Umsetzung der Massnahmen gemäss dieser Verordnung liegt bei der zuständigen Anstellungsbehörde.
+2
+Alle Anstellungsbehörden sind verpflichtet, die anderen Anstellungsbehörden
+bei der Umsetzung der Abfederungsmassnahmen, insbesondere im Rahmen von
+Versetzungen und Neuplatzierungen von betroffenen Mitarbeitenden, zu unterstützen. Im Bildungsbereich tritt an die Stelle der Anstellungsbehörde die
+Bildungs-, Kultur- und Sportdirektion.
+3
+Das Personalamt begleitet die jeweiligen Vereinbarungen zwischen den Betroffenen und den Anstellungsbehörden, steht beratend zur Verfügung und stellt
+Hilfsmittel bereit.
+4
+Die Umsetzung der Abfederungsmassnahmen wird von einer paritätisch zusammengesetzten Sozialplan-Kommission begleitet, die Empfehlungen abgibt
+und über Härtefallmassnahmen befindet.
+
+151.11
+
+Die Vereinbarungen werden der paritätischen Sozialplan-Kommission, gescheiterte Vereinbarungen darüber hinaus dem Regierungsrat zur Kenntnis
+gebracht.
+§6
+Form und Gegenstand der Vereinbarung
+Die Vereinbarung erfolgt schriftlich. Sie umfasst:
+a. die geplanten Massnahmen,
+b. den Umfang der Massnahmen,
+c. den Zeitpunkt des Beginns der Massnahmen,
+d. die Fristen für die Umsetzung der Massnahmen,
+e. die allfälligen Rückerstattungsverpflichtungen,
+f. die Verantwortlichkeiten,
+g. wann der Einsatz an der bisherigen Stelle spätestens endet,
+h. allfällig verkürzte Fristen für die einvernehmliche Auflösung des Arbeitsverhältnisses zu Gunsten der betroffenen Mitarbeitenden,
+i. auf welchen Zeitpunkt die formelle Auflösung des Arbeitsverhältnisses erfolgt,
+j. die Bestätigung der Kenntnisnahme der betroffenen Mitarbeitenden von den
+Sozialplanregelungen.
+
+§7
+Wirkung der Vereinbarung
+Mit der Vereinbarung sind alle Ansprüche der betroffenen Mitarbeitenden aus
+dem Geltungsbereich dieser Verordnung abgedeckt; vorbehalten bleiben Härtefallmassnahmen.
+2
+Die vereinbarten Leistungen enden, sobald die Vereinbarung ausläuft oder
+nach einem Stellenantritt.
+3
+In der Regel behalten die Mitarbeitenden bis zur Beendigung des Arbeitsverhältnisses ihren bisherigen Stellenauftrag und bleiben an ihrem Arbeitsplatz.
+4
+Kommt keine Vereinbarung zustande, so können die betreffenden Mitarbeitenden keine Forderungen für Leistungen aus dieser Verordnung geltend machen.
+1
+
+§4
+Abfederungsmassnahmen
+1
+Es stehen drei verschiedene Gruppen von Abfederungsmassnahmen zur
+Milderung der Folgen des Stellenabbaus zur Verfügung:
+a. Unterstützung bei der internen W iederbeschäftigung,
+b. Unterstützung bei der externen Stellensuche und
+c. vorzeitige Pensionierungen oder andere Massnahmen, die die Folgen des
+Stellenverlusts abfedern.
+2
+
+Es steht für jeden Fall nur eine Massnahmengruppe zur Verfügung. Eine Kumulation von Massnahmen - auch nacheinander - ist ausgeschlossen.
+§5
+Vereinbarung
+1
+Nach der individuellen Mitteilung über die Stellenaufhebung treffen die Anstellungsbehörde und die betroffenen Mitarbeitenden in Zusammenarbeit mit
+dem Personalamt eine Vereinbarung über die weiteren Massnahmen.
+2
+Auf Basis einer individuellen Standortbestimmung und einer Evaluation der
+Abfederungsmassnahmen wird die geeignete Gruppe von Abfederungsmassnahmen ausgewählt.
+3
+Beide Parteien können zum Schluss kommen, dass die Gespräche über die
+Vereinbarung gescheitert sind und keine Vereinbarung zustande kommt.
+
+§8
+Änderung der Vereinbarung
+1
+Die Vereinbarung kann nachträglich nicht mehr geändert werden.
+2
+Liegen schwerwiegende Gründe vor, dass der Vollzug der Vereinbarung nicht
+mehr möglich wird oder nicht mehr sinnvoll ist, so kann eine neue Vereinbarung
+nur mit dem Einverständnis der Sozialplan-Kommission erfolgen.
+§9
+Fristen für die Vereinbarung
+1
+Die Mitarbeitenden werden schnellstmöglich von der Aufhebung ihrer Stelle in
+Kenntnis gesetzt.
+2
+Die Vereinbarung wird möglichst schnell nach der Mitteilung über die Stellen89 - 1.9.2012
+
+4
+
+151.11
+
+aufhebung getroffen, spätestens aber sechs Monate vor Beendigung des Arbeitsverhältnisses.
+3
+Spätestens zwei W ochen nach der Mitteilung über die Stellenaufhebung soll
+den Betroffenen ein Zwischenzeugnis ausgestellt werden.
+4
+W enn Mitarbeitende vor dem Ablauf der Kündigungsfrist eine neue Stelle
+finden, wird, sofern betrieblich möglich, die Kündigungsfrist auf W unsch der
+Mitarbeitenden verkürzt.
+B.
+
+Abfederungsmassnahmen
+
+§ 10
+Elemente der Massnahme interne Wiederbeschäftigung
+Die Massnahme setzt sich zusammen aus:
+a. Bestimmung einer Betreuungsstelle oder -person,
+b. prioritäre Berücksichtigung bei internen Vakanzen (Stellenpool),
+c. Aus- oder W eiterbildungsmassnahmen,
+d. Verlängerung des Anstellungsverhältnisses,
+e. befristete Lohnzulage.
+
+5
+
+151.11
+
+§ 13
+Stellenpool für die interne Wiederbeschäftigung
+Der Kanton Basel-Landschaft führt permanent einen internen Mitarbeitendenund Stellenpool für von Stellenaufhebungen betroffene Mitarbeitende.
+2
+Sämtliche Vakanzen werden sofort im internen Stellenpool aufgenommen.
+3
+Von Stellenaufhebungen betroffene Mitarbeitende haben im Bewerbungsverfahren Vorrang.
+
+1
+
+§ 14
+Unterstützung bei der externen Stellensuche
+Die Massnahme setzt sich zusammen aus:
+a. Neben der ordentlichen Kündigungsfrist eine zusätzliche Verlängerung des
+Arbeitsverhältnisses um maximal drei Monate,
+b. eine individuelle berufliche Standortbestimmung,
+c. Bewerbungstraining,
+d. individuelle Betreuung bei der Stellensuche und Bewerbung.
+
+1
+
+2
+
+Die Leistung für die betroffenen Mitarbeitenden können durch eine interne
+Stelle oder durch einen externen Dienstleister erbracht werden.
+§ 15
+
+§ 11
+
+Ausgestaltung der Massnahmen für die interne
+Wiederbeschäftigung
+1
+Kann eine Stellenbesetzung unter der Bedingung erfolgen, dass noch eine Ausoder W eiterbildung erfolgt, wird diese zu Lasten des Projektkredits des Entlastungsprogramms bzw. der Umstrukturierung vom Kanton Basel-Landschaft
+getragen. Darüber hinaus gelten die ordentlichen Bestimmungen für die Finanzierung von Aus- und W eiterbildungen.
+2
+Es kann eine Verlängerung des Anstellungsverhältnisses um maximal sechs
+Monate vereinbart werden.
+3
+Nach erfolgreicher Stellenvermittlung oder nach zwei durch die internen Stellensuchenden abgelehnten Stellenangeboten oder nach der Beendigung des Arbeitsverhältnisses endet diese Massnahme.
+4
+Führt eine neue Stelle zu einem tieferen Lohn, wird ab Stellenantritt während
+zwölf Monaten zu Lasten des Projektkredits des Entlastungsprogramms bzw. der
+Umstrukturierung die Lohndifferenz als Zulage bezahlt.
+§ 12
+Ablehnung von Stellenangeboten oder von Stellensuchenden
+1
+Ablehnungen von Stellensuchenden durch die Anstellungsbehörde sind zu
+Handen der Stellensuchenden und der zuständigen Betreuungsperson zu begründen.
+2
+Ablehnungen von Stellenangeboten durch die Stellensuchenden sind zu Handen der zuständigen Betreuungsperson und der Anstellungsbehörde mit der
+Vakanz zu begründen.
+
+Vorzeitige Pensionierung und andere
+Abfederungsmassnahmen
+W enn eine interne Wiederbeschäftigung oder die Vermittlung einer externen
+Erwerbstätigkeit nicht sinnvoll ist, können folgende Massnahmen zur Abfederung
+vereinbart werden:
+a. Eine erleichterte vorzeitige Pensionierung oder
+b. eine finanzielle Abfindung oder
+c. die Finanzierung einer Aus- oder W eiterbildung.
+§ 16
+Vorzeitige Pensionierung
+Endet das Arbeitsverhältnis sechs Monate oder weniger vor dem frühest möglichen Zeitpunkt für eine vorzeitige Pensionierung, kann das Arbeitsverhältnis bis
+zu diesem Zeitpunkt verlängert werden.
+2
+Der maximale Beitrag an den Auskauf der Rentenkürzung gemäss Dekrets vom
+22. April 2004 über die berufliche Vorsorge durch die Basellandschaftliche
+Pensionskasse (BLPK Dekret) wird wie folgt in Bruttomonatslöhnen berechnet:
+Dienstjahre
+3. - 9.
+10. - 14.
+15. - 19.
+20. - 24.
+Ab 25
+Beitrag
+3
+6
+8
+10
+12
+1
+
+3
+
+Der Beitrag wird entsprechend reduziert, wenn er höher als der maximal mögliche Auskauf ist.
+4
+Als Dienstjahre zählen die zum Zeitpunkt des Kündigungstermins vollendeten
+Dienstjahre.
+
+89 - 1.9.2012
+
+6
+
+151.11
+
+5
+
+Als Bruttomonatslohn gilt der zum Zeitpunkt des Kündigungstermins gültige
+Lohnsatz gemäss Lohntabelle im Personaldekret1 .
+§ 17
+Finanzielle Abfindungen
+1
+Die finanzielle Abfindung wird wie folgt in Bruttomonatslöhnen berechnet:
+Dienstjahr
+3. - 9. 10. - 14. 15. - 19. 20. - 24.
+Ab 25
+vollendetes Altersjahr
+36. bis und mit 40.
+2
+3
+4
+5
+5
+41. bis und mit 50.
+3
+4
+5
+7
+9
+ab 51.
+5
+6
+7
+8
+10
+2
+
+Die finanzielle Abfindung wird in der Regel auf den Zeitpunkt des von der
+Anstellungsbehörde ausgesprochenen Kündigungstermins ausgerichtet.
+3
+Der Zeitpunkt der Ausrichtung der finanziellen Abfindung wird in der Vereinbarung festgehalten.
+4
+Die finanzielle Abfindung entfällt, wenn die betroffenen Mitarbeitenden, vor dem
+von der Anstellungsbehörde ausgesprochenen Kündigungstermin, selbst künden.
+§ 18
+Finanzierung einer Aus- oder Weiterbildung
+Die Vereinbarung über die Finanzierung einer Aus- oder W eiterbildung kann die
+ganze oder teilweise Übernahme der Aus- oder W eiterbildungskosten und eine
+Lohnfortzahlung bis maximal sechs Monate umfassen.
+C.
+
+Allgemeine Bestimmungen
+
+§ 19
+Maximaler Leistungsumfang
+1
+Die Kosten für die erbrachten Leistungen dürfen den in § 25 des Personalgesetzes 2 festgelegten Rahmen nicht überschreiten.
+2
+Die Höhe bzw. der Umfang der Leistungen bemisst sich am Beschäftigungsgrad.
+3
+Der massgebende Beschäftigungsgrad errechnet sich aus dem Durchschnitt
+der letzten zwölf Monate.
+§ 20
+Aufhebung von Teilzeitstellen
+Die organisatorischen Massnahmen werden so ausgestaltet, dass in der Regel
+nur ganze Stellen aufgehoben werden.
+2
+Wird aufgrund von Stellenaufhebungen nicht die ganze Anstellung beim Kanton
+gekündigt, sondern nur ein Teil davon, bemessen sich die Leistungen an der
+Reduktion des Beschäftigungsgrades.
+1
+
+1
+2
+
+GS 33.1248, SGS 150.1
+GS 32.1008, SGS 150
+
+7
+
+151.11
+
+§ 21
+Generelle Ansprüche
+Die Mitarbeitenden haben unabhängig von den gewählten Abfederungsmassnahmen
+a. Anspruch auf den Bezug des Ferienguthabens
+b. Anspruch auf ein Arbeitszeugnis
+
+1
+
+2
+
+W ird kein neuer Arbeitsvertrag abgeschlossen, besteht ein Anspruch
+a. auf die Auszahlung eines nicht bezogenen Ferienguthabens,
+b. auf die Auszahlung eines nichtkompensierten Überzeitguthabens,
+c. pro rata temporis auf die Treueprämie.
+§ 22
+Durchhalteprämien
+W enn sich von einem Personalabbau betroffene Mitarbeitende zur Aufrechterhaltung des Arbeitsverhältnisses bis zu einem festgelegten Zeitpunkt bereit
+erklären, kann im Rahmen der Vereinbarung zusätzlich eine Durchhalteprämie
+vereinbart werden.
+2
+Die Durchhalteprämie wird in Form einer Leistungsprämie gemäss § 25 des
+Personaldekrets 1 auf den festgelegten Zeitpunkt hin ausgerichtet.
+
+1
+
+§ 23
+Härtefallmassnahmen
+Hat der Stellenabbau für einen Mitarbeitenden bzw. eine Mitarbeitende unverschuldet unzumutbare Folgen, so können die Betroffenen oder die Anstellungsbehörden bei der paritätischen Sozialplan-Kommission einen Antrag für eine
+einmalige Härtefallleistung stellen.
+2
+Die Härtefallleistung kann bestehen aus:
+a. einer finanziellen Leistung,
+b. der Finanzierung einer Aus- oder Weiterbildungsmassnahme oder
+c. dem Beitrag zu einer Sozialversicherung.
+
+1
+
+§ 24
+Vorzeitige Beendigung von Massnahmen
+1
+Endet das Arbeitsverhältnis der Mitarbeitenden vor dem von der Anstellungsbehörde festgelegten Kündigungstermin, so enden auch die Leistungen des
+Sozialplans auf das Ende des Arbeitsverhältnisses.
+2
+Beteiligen sich Mitarbeitende nicht aktiv an der Umsetzung der vereinbarten
+Massnahmen, kann die Anstellungsbehörde dem Regierungsrat beantragen, die
+Massnahme vorzeitig zu beenden.
+§ 25
+Rückzahlungsverpflichtung
+Mitarbeitende, die sich nach dem Abschluss der Vereinbarung vorzeitig pensio-
+
+1
+
+1
+
+GS 33.1248, SGS 150.1
+
+89 - 1.9.2012
+
+8
+
+151.11
+
+nieren lassen und eine Einmaleinlage in die Pensionskasse gemäss § 50a
+Absatz 1 des Personaldekrets 1 beanspruchen, müssen die im Rahmen der
+Vereinbarung bereits erbrachten geldwerten Leistungen bis maximal zur Höhe
+der Einmaleinlage zurückerstatten.
+2
+Die Rückerstattungspflicht bildet Teil der Vereinbarung.
+§ 26
+Besondere Stellen
+Bei grösseren Abbaumassnahmen kann eine besondere Stelle eingerichtet
+werden, die die Massnahmen koordiniert und begleitet.
+
+9
+
+151.11
+
+a. Sie beurteilt die einzelnen Vereinbarungen im Rahmen dieser Verordnung.
+b. Bei gescheiterten Vereinbarungen prüft sie, ob sie dem Regierungsrat einen
+Antrag zur Verbesserung der Situation stellen will.
+c. Die paritätische Sozialplan-Kommission gibt dem Regierungsrat eine Empfehlung ab, wenn eine Anstellungsbehörde die vorzeitige Beendigung von
+Massnahmen beantragt.
+d. Sie genehmigt die Änderung von Vereinbarungen, deren Umsetzung nicht
+mehr möglich ist.
+e. Sie beschliesst über beantragte Härtefallleistungen.
+2
+
+§ 27
+
+Dienstleister für die Unterstützung bei der externen
+Stellensuche
+Der Regierungsrat wählt den allfälligen externen Dienstleister für die Unterstützung bei der externen Stellensuche entsprechend den Submissionsbestimmungen.
+§ 28
+Finanzierung
+1
+Die Kosten für die Abfederungsmassnahmen für die Entlastungsprogramme
+bzw. die Umstrukturierungen sind in einem entsprechenden Kredit vorzusehen.
+2
+Im Kredit werden auch die Kosten allfälliger Härtefallmassnahmen vorgesehen.
+3
+Der Kredit wird von der zuständigen Direktion verwaltet.
+
+Darüber hinaus evaluiert sie zusammen mit dem Personalamt die Umsetzung
+dieser Verordnung.
+§ 32
+Richtlinien
+Das Personalamt erlässt Richtlinien zur einheitlichen Umsetzung dieser Verordnung.
+2
+Die Richtlinien des Personalamtes sind verbindlich.
+
+1
+
+§ 33
+Schlussbestimmung
+Diese Verordnung tritt am 1. Juli 2012 in Kraft.
+
+§ 29
+Wahl der paritätischen Sozialplan-Kommission
+1
+Die Mitglieder und die Vorsitzende bzw. der Vorsitzende werden vom Regierungsrat gewählt.
+2
+Sie setzt sich aus zwei Arbeitnehmenden- und zwei Arbeitgebendenvertretern
+aus dem Kreis der Mitarbeitenden des Kantons Basel-Landschaft zusammen.
+3
+Für die Arbeitnehmendenvertretung können die Arbeitsgemeinschaft Basellandschaftlicher Personalverbände, die Personalverbände oder die Mitarbeitenden
+W ahlvorschläge einbringen.
+§ 30
+Organisation der paritätischen Sozialplan-Kommission
+1
+Jedes Mitglied und die Vorsitzende bzw. der Vorsitzende hat eine Stimme. Bei
+Stimmengleichheit entscheidet die Vorsitzende bzw. der Vorsitzende.
+2
+Die Mitarbeit in der Kommission gilt als Arbeitszeit. Die Kommissionsmitglieder
+werden von ihren Anstellungsbehörden für die Kommissionsarbeit freigestellt.
+§ 31
+Aufgaben der paritätischen Sozialplan-Kommission
+1
+Die paritätische Sozialplan-Kommission hat folgende Aufgaben:
+1
+
+GS 33.1248, SGS 150.1
+
+89 - 1.9.2012
