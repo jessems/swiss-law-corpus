@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "118.400"
 title: "Vereinbarung über die Nordwestschweizer Regierungskonferenz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/118.400/versions/3162/show_as_json"
+version: "2012-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/118.400/versions/6612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3137"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Vereinbarung über die Nordwestschweizer Regierungskonferenz
 
-Vom 11. Juni 2004 (Stand 1. Juli 2007)
+Vom 11. Juni 2004 (Stand 1. Juli 2012)
 
-Die Regierungen der Kantone Bern, Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura
+Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura
 
 schliessen folgende Vereinbarung ab:
 
 ###### § 1
 
-<sup>1</sup> Die Regierungen der Kantone Bern, Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura bilden eine ständige Regionalkonferenz mit der Bezeichnung Nordwestschweizer Regierungskonferenz. Der Kanton Zürich ist assoziiertes Mitglied der Nordwestschweizer Regierungskonferenz.
+<sup>1</sup> Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura bilden eine ständige Regionalkonferenz mit der Bezeichnung Nordwestschweizer Regierungskonferenz. Die Kantone Zürich und Bern sind assoziierte Mitglieder der Nordwestschweizer Regierungskonferenz. \*
 
 ###### § 2
 
@@ -31,7 +31,7 @@ schliessen folgende Vereinbarung ab:
 - b) eine wirkungsvolle Vertretung vereinbarter nordwestschweizerischer Interessen gegenüber dem Bund und den anderen Kantonen;
 - c) die gemeinsame Darstellung vereinbarter nordwestschweizerischer Anliegen und Positionen in den Medien;
 - d) eine verstärkte Zusammenarbeit in vereinbarten Sachgebieten nach dem Prinzip der variablen Geometrie;
-- e) die Bündelung des Auftritts im Rahmen der Zusammenarbeit mit anderen europäischen Grossregionen;
+- e) \* die Bündelung des Auftritts im Rahmen der grenzüberschreitenden und europäischen Zusammenarbeit;
 - f) die Entwicklung gemeinsamer Positionen bei der Vorbereitung von Geschäften der Konferenz der Kantonsregierungen;
 - g) die Koordination der interkantonalen Gremien wie regionale Direktoren- und Fachstellenleiterkonferenzen sowie Arbeitsgruppen und weiterer Beauftragter;
 - h) die Förderung der Kollegialität unter den Mitgliedern der nordwestschweizerischen Regierungen.
@@ -42,7 +42,7 @@ schliessen folgende Vereinbarung ab:
 
 ###### § 4
 
-<sup>1</sup> Die Regierungen treffen sich einmal pro Jahr zu einer gemeinsamen Sitzung (Plenarkonferenz). Eine Vertretung des Kantons Zürich nimmt an der Plenarkonferenz ohne Stimmrecht teil.
+<sup>1</sup> Die Regierungen treffen sich einmal pro Jahr zu einer gemeinsamen Sitzung (Plenarkonferenz). Eine Vertretung der Kantone Zürich und Bern nimmt an der Plenarkonferenz ohne Stimmrecht teil. \*
 
 <sup>2</sup> Die Plenarkonferenz
 
@@ -56,7 +56,7 @@ schliessen folgende Vereinbarung ab:
 
 ###### § 5
 
-<sup>1</sup> Die Plenarkonferenz wählt in wechselnder Reihenfolge ein Regierungsmitglied als Vorsitzenden oder als Vorsitzende.
+<sup>1</sup> Die Plenarkonferenz wählt im Turnus unter den Kantonen Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura ein Regierungsmitglied als Vorsitzenden oder als Vorsitzende. Der stellvertretende Vorsitz wird durch den nachfolgenden Vorsitzkanton wahrgenommen. \*
 
 <sup>2</sup> … \*
 
@@ -80,7 +80,7 @@ schliessen folgende Vereinbarung ab:
 
 <sup>4</sup> Zur Behandlung einzelner Geschäfte kann der Arbeitsausschuss Arbeitsgruppen oder Beauftragte einsetzen.
 
-<sup>5</sup> Ein Mitglied des Arbeitsausschusses wird jeweils für maximal vier Jahre in den Leitenden Ausschuss der Konferenz der Kantonsregierungen delegiert. \*
+<sup>5</sup> Der Vorsitzende wird in den Leitenden Ausschuss der Konferenz der Kantonsregierungen delegiert. \*
 
 ###### § 8
 
@@ -94,11 +94,11 @@ schliessen folgende Vereinbarung ab:
 - f) Aufbau und Pflege eines Beziehungsnetzes zu eidgenössischen Parlamentarierinnen und Parlamentariern, zu Stellen der Bundesverwaltung sowie zu anderen Grossregionen;
 - g) Nomination von Mitgliedern der Nordwestschweizer Regierungskonferenz für Organe der Konferenz der Kantonsregierungen;
 - h) Einsetzung von weiteren Arbeitsgruppen und von Beauftragten;
-- i) Regelung von finanziellen Abgeltungen bei ordentlichen und ausserordentlichen Aufwendungen gemäss der Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz vom 7. Dezember 1978.
+- i) Regelung von finanziellen Abgeltungen bei ordentlichen und ausserordentlichen Aufwendungen gemäss der Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz vom 14. Juni 2022.
 
 ###### § 9
 
-<sup>1</sup> Das Sekretariat der Nordwestschweizer Regierungskonferenz wird durch die Landeskanzlei des Kantons Basel-Landschaft in deutscher Sprache geführt. Französischsprachige Mitglieder der Konferenz bedienen sich der französischen Sprache.
+<sup>1</sup> Das Sekretariat der Nordwestschweizer Regierungskonferenz wird durch die Landeskanzlei des Kantons Basel-Landschaft in deutscher Sprache geführt. Französischsprachige Mitglieder der Konferenz bedienen sich der französischen Sprache. Die Konferenzdokumentation wird in den entscheidrelevanten Bereichen von Ausschuss und Plenarversammlung und im Aussenauftritt generell zweisprachig und in den weiteren Konferenzgeschäften im Bedarfsfall zweisprachig geführt. \*
 
 ###### § 10
 
@@ -178,12 +178,24 @@ KB 09.02.2005
 | 08.06.2007 | 01.07.2007 | § 3 | totalrevidiert | - |
 | 08.06.2007 | 01.07.2007 | § 5 Abs. 2 | aufgehoben | - |
 | 08.06.2007 | 01.07.2007 | § 7 Abs. 5 | geändert | - |
+| 08.06.2012 | 01.07.2012 | § 1 Abs. 1 | geändert | Ohne Publikation im Kantonsblatt |
+| 08.06.2012 | 01.07.2012 | § 2 Abs. 1, lit. e) | geändert | Ohne Publikation im Kantonsblatt |
+| 08.06.2012 | 01.07.2012 | § 4 Abs. 1 | geändert | Ohne Publikation im Kantonsblatt |
+| 08.06.2012 | 01.07.2012 | § 5 Abs. 1 | geändert | Ohne Publikation im Kantonsblatt |
+| 08.06.2012 | 01.07.2012 | § 7 Abs. 5 | geändert | Ohne Publikation im Kantonsblatt |
+| 08.06.2012 | 01.07.2012 | § 9 Abs. 1 | geändert | Ohne Publikation im Kantonsblatt |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.06.2004 | 01.07.2004 | Erstfassung | KB 09.02.2005 |
+| § 1 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
+| § 2 Abs. 1, lit. e) | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
 | § 3 | 08.06.2007 | 01.07.2007 | totalrevidiert | - |
+| § 4 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
+| § 5 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
 | § 5 Abs. 2 | 08.06.2007 | 01.07.2007 | aufgehoben | - |
 | § 7 Abs. 5 | 08.06.2007 | 01.07.2007 | geändert | - |
+| § 7 Abs. 5 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
+| § 9 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
