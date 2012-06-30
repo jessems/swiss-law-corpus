@@ -1,130 +1,134 @@
 ---
 jurisdiction: "ZG"
 number: "153.721"
-title: "Verfügung über die Delegation der Zeichnungsberechtigung und von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur"
+title: "Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.721/versions/749/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.721/versions/981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21103"
 format: "lexwork"
 ---
 
 153.721
 
-Verfügung über die Delegation von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur
+Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur
 
-Vom 29. Februar 2008 (Stand 1. Januar 2012)
+Vom 20. Juni 2012 (Stand 1. Juli 2012)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
-gestützt auf die §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)[^1], § 2 der Delegationsverordnung vom 23. Dezember 1999 (DelV)[^2], § 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG) vom 1. September 1994[^3],
+gestützt auf die §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)[^1], § 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994 (Personalgesetz; PG)[^2], § 3a Abs. 2 der Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals vom 12. Dezember 1994 (Personalverordnung; PV)[^3], § 2 der Delegationsverordnung vom 23. Dezember 1999 (DelV)[^4],
 
 verfügt:
 
-###### § 1 Geltungsbereich
+# 1. Allgemeine Bestimmungen
 
-<sup>1</sup> Diese Verfügung bezweckt, Entscheidungsbefugnisse in einzelnen genau bezeichneten Fällen an die Amtsleiterinnen und Amtsleiter sowie an einzelne Mitarbeiterinnen und Mitarbeiter der Direktion für Bildung und Kultur zu delegieren. Eine Subdelegation der Entscheidungskompetenzen ist ausgeschlossen.
+###### § 1 Zweck
 
-###### § 2 Personalgeschäfte
+<sup>1</sup> Diese Verfügung bezweckt, Entscheidbefugnisse in einzelnen genau bezeichneten Fällen von der Direktion für Bildung und Kultur des Kantons Zug an die Amtsleiterinnen und Amtsleiter sowie an einzelne Mitarbeiterinnen und Mitarbeiter zu delegieren.
 
-<sup>1</sup> Die Leiterinnen und Leiter der Ämter bzw. die Abteilungsleiterinnen und Abteilungsleiter des Amts für Mittelschulen entscheiden vorbehältlich der Bestimmungen des Finanzhaushaltgesetzes und unter Zustellung dieser Entscheide an die Direktionsvorsteherin oder den Direktionsvorsteher über folgende Personalgeschäfte: \*
+<sup>2</sup> Eine Subdelegation der Entscheidbefugnisse ist ausgeschlossen.
 
-- a) Begründung, Änderung und Auflösung von öffentlichrechtlichen oder privatrechtlichen Arbeitsverhältnissen (befristet oder unbefristet) gemäss §§ 8, 9, 10 Abs. 1 und 3 (Kündigung / Kürzung der Kündigungsfrist), 19 (einvernehmliche Auflösung), 32 (Funktionsänderung), 47 (Besoldungseinreihung), 48 (Beförderung) und 50 PG (Gehaltskürzung), § 9 Abs. 2 Personalverordnung PV[^4] (Arbeitszeugnisse) mit Ausnahme der Arbeitsverhältnisse mit den stellvertretenden Amtsleiterinnen bzw. Amtsleitern, den Rektorinnen und Rektoren der Kantonsschule Zug, den Prorektorinnen und Prorektoren der weiteren kantonalen Schulen, den Abteilungsleiterinnen und Abteilungsleitern sowie den Bereichsleiterinnen und Bereichsleitern (§ 1 Abs. 3 PG).
-- b) \* Anordnung von Massnahmen gemäss § 10 Abs. 4 und 5 PG;
-- c) Bewilligung zur Ausübung einer Nebenerwerbstätigkeit (§ 35 PG, § 15 Abs. 1 PV) und eines öffentlichen Nebenamtes (§ 34 PG, § 15 Abs. 1 PV);
-- d) Vergütung der Überstundenarbeit (§ 31 Abs. 2 PG);
-- e) Anordnung und Bewilligung von Weiter- und Zusatzbildungen (§ 37 PG; § 2 Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals; Weiterbildungsreglement) und Ausrichtung von Kantonsbeiträgen an diese Kurse; davon ausgenommen ist die Bewilligung von Studienurlauben für die Lehrpersonen der kantonalen Schulen, über diese entscheidet die Leiterin bzw. der Leiter des Amtes für Mittelschulen;
-- f) Ausrichtung des Dienstaltersgeschenkes (§ 54 PG);
-- g) Bewilligung von Urlaub und Anrechnung an die Ferien (§ 63 PG);
-- h) Bewilligung zur Benützung eines privaten Motorfahrzeuges statt des öffentlichen Verkehrsmittels im Einzelfall.
+# 2. Entscheide im Personalwesen
 
-<sup>2</sup> Die Kompetenzdelegation zur Änderung und Auflösung der Arbeitsverhältnisse sowie zur Anordnung von Massnahmen setzt voraus, dass die Anstellung durch das Amt beziehungsweise bei den kantonalen Schulen durch die Abteilung erfolgte oder früher gemäss dieser Delegationsverfügung hätte erfolgen können.
+###### § 2 Generelles zu Personalentscheiden
 
-<sup>3</sup> Die Kompetenzdelegationen zur Funktionsänderung gemäss §§ 10 Abs. 4 und 32 PG sowie zur einvernehmlichen Auflösung des Arbeitsverhältnisses gemäss § 19 PG setzen zudem voraus, dass keine Leistungen ausgerichtet werden, die über die ordentliche Besoldung gemäss § 40 PG in der neuen Funktion hinausgehen bzw. dass keine Leistungen ausgerichtet werden, die über die Besoldung gemäss § 40 PG während der Dauer des Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen gemäss §§ 24 – 26 PG hinausgehen.
+<sup>1</sup> Entscheide in Personalsachen betreffen sowohl öffentlich-rechtliche, als auch privatrechtliche Arbeitsverhältnisse, welche befristet oder unbefristet abgeschlossen werden.
 
-<sup>4</sup> Die Begründung bzw. Änderung eines Arbeitsverhältnisses bedarf mit Ausnahme der Arbeitsverhältnisse für Stellvertreterinnen und Stellvertretern von Lehrpersonen bis zur Anstellungsdauer von einem halben Jahr der vorgängigen Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers. Die Auflösung eines Arbeitsverhältnisses bedarf der vorgängigen Rücksprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher. \*
+<sup>2</sup> Sie bedürfen gemäss § 3a Abs. 2 Personalverordnung der vorgängigen Rücksprache mit dem Personalamt.
 
-<sup>5</sup> Die in diesem Paragraphen erwähnten Geschäfte bedürfen der vorgängigen Rücksprache gemäss § 3a Abs. 2 PV mit dem Personalamt.
+<sup>3</sup> Sie sind der Direktionsvorsteherin bzw. dem Direktionsvorsteher zuzustellen.
 
-###### § 3 Kantonsbeiträge zur Kulturförderung
+###### § 3 Zuständigkeiten
 
-<sup>1</sup> Die Leiterin bzw. der Leiter des Amts für Kultur entscheidet erstinstanzlich über Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 5000.– nicht übersteigen (§ 4 Abs. 1 des Gesetzes über die Förderung des kulturellen Lebens vom 25. März 1965[^5], § 9 Abs. 2 des Finanzhaushaltgesetzes vom 31. August 2006[^6], § 27<sup>bis</sup> Abs. 3 des Gesetzes über Lotterien und gewerbsmässige Wetten [Lotteriegesetz] vom 6. Juli 1978[^7]. \*
+<sup>1</sup> Leiterinnen und Leiter der Ämter bzw. die Leiterinnen und Leiter der Abteilungen beim Amt für Mittelschulen entscheiden vorbehältlich der Bestimmungen des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden vom 31. August 2006 (Finanzhaushaltgesetz, FHG)[^5] über die in dieser Delegationsverfügung aufgeführten Personalgeschäfte.
 
-###### § 4 Entscheide gemäss Schulgesetz
+<sup>2</sup> Die Delegation zur Änderung (§§ 32 und 48 PG) und Auflösung der Arbeitsverhältnisse (§§ 8, 9, 10 Abs. 1 und 3, 19 PG) sowie die Anordnung von Massnahmen (§ 10 Abs. 4 und 5 PG) setzt voraus, dass die Anstellung durch das Amt bzw. bei den kantonalen Schulen durch die Abteilung erfolgte oder gestützt auf die Delegationsverfügung hätte erfolgen können.
 
-<sup>1</sup> Die Leiterin bzw. der Leiter des Amts für gemeindliche Schulen entscheidet über
+<sup>3</sup> Die Delegation zur Funktionsänderung (§§ 10 Abs. 4 und 32 PG) sowie zur einvernehmlichen Auflösung des Arbeitsverhältnisses (§ 19 PG) setzen voraus, dass keine Leistungen ausgerichtet werden, die über die ordentliche Besoldung gemäss § 40 PG in der neuen Funktion hinausgehen bzw. über die Besoldung gemäss § 40 PG während der Dauer des Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen gemäss §§ 24 – 26 PG hinausgehen.
 
-- a) \* die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag zwischen Fr. 20 000.– und Fr. 100 000.– liegt (§ 34 Abs. 4 und § 37 Abs. 1 des Schulgesetzes vom 27. September 1990 [SchulG][^8]);
-- b) Gesuche für befristete Lehrbewilligungen (§ 45 Abs. 1 Bst. c SchulG und § 66 Abs. 3 Bst. h SchulG);
-- c) die Einsetzung von Kommissionen zur Begutachtung von Spezialfragen im Bereich der Schulentwicklung (§ 66 Abs. 4 SchulG);
-- d) die Führung von kantonalen Schulentwicklungsprojekten (§ 66 Abs. 3 Bst. d SchulG);
-- e) \* die Lehrmittel und die dazugehörigen Unterrichtshilfen für die obligatorische Schulzeit der gemeindlichen Schulen (§ 66 Abs. 3 Bst. g SchulG);
-- f) \* die Mitfinanzierung der Schulgeldkosten betreffend Talentförderung in Kunst und Sport (§ 37<sup>bis</sup> Abs. 2 SchulG).
+###### § 4 Einbezug der Direktionsvorsteherin bzw. des Direktionsvorstehers
 
-<sup>2</sup> Die Leiterin bzw. der Leiter des Amts für Mittelschulen entscheidet über die Lehrmittel und die dazugehörigen Unterrichtshilfen für die obligatorische Schulzeit des Gymnasiums (§ 66 Abs. 3 Bst. g SchulG). \*
+<sup>1</sup> Vor der Begründung (§§ 4 – 6 PG) bzw. Änderung eines Arbeitsverhältnisses (§§ 32 und 48 PG) ist die Zustimmung der Direktionsvorsteherin bzw. des Direktionsvorstehers einzuholen. Ausgenommen hiervon sind Arbeitsverhältnisse für Stellvertreterinnen und Stellvertreter von Lehrpersonen bis zur Anstellungsdauer von einem halben Jahr.
 
-<sup>3</sup> Die Leiterin bzw. der Leiter der Abteilung Sonderpädagogik entscheidet über die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag Fr. 20 000.– nicht übersteigt (§ 34 Abs. 3 und § 37 Abs. 3 SchulG). \*
+<sup>2</sup> Vor der Auflösung eines Arbeitsverhältnisses (§§ 10 Abs. 1 und 3, 19 PG) ist mit der Direktionsvorsteherin bzw. mit dem Direktionsvorsteher Rücksprache zu nehmen.
 
-###### § 5 Verwaltungs- und Beschwerdeverfahren
+###### § 5 Delegierte Personalgeschäfte
 
-<sup>1</sup> Führt die Direktion für Bildung und Kultur ein Verwaltungs- oder Beschwerdeverfahren, trifft das Direktionssekretariat die verfahrensleitenden Verfügungen.
+<sup>1</sup> Folgende Personalgeschäfte sind delegiert:
 
-###### § 6 Aufsichtsrecht
+- a) Begründung von öffentlich-rechtlichen oder privatrechtlichen Arbeitsverhältnissen, welche befristet oder unbefristet abgeschlossen werden (§ 4 – 6 PG);
+- b) Änderung von Arbeitsverhältnissen, namentlich die Funktionsänderung (§ 32 PG) und die Beförderung (§ 48 PG);
+- c) Besoldung, namentlich die Einreihung (§ 48 PG), die Gehaltskürzung (§ 50 PG) und die Vergütung von Überstundenarbeit (§ 31 Abs. 2 PG);
+- d) Bewilligung zur Ausübung von Nebenerwerbstätigkeiten und öffentlichen Nebenämtern (§ 34 und 35 PG; § 15 Abs. 1 PV);
+- e) Bewilligung und Anordnung von Weiter- und Zusatzausbildungen inkl. Ausrichtung von Kantonsbeiträgen an diese Kurse (§ 37 PG, § 2 Weiterbildungsreglement); über Bewilligungen von Studienurlauben für die Lehrpersonen der kantonalen Schulen entscheidet die Leiterin bzw. der Leiter des Amtes für Mittelschulen;
+- f) Ausrichtung von Dienstaltersgeschenken (§ 54 PG);
+- g) Bewilligung von Urlaub und Anrechenbarkeit an Ferien (§ 63 PG);
+- h) Auflösung von Arbeitsverhältnissen, namentlich die Kündigung seitens der Mitarbeiterin bzw. des Mitarbeiters (§§ 8 – 9 PG), die Kündigung seitens des Kantons (§ 10 Abs. 1 und Abs. 3 PG) und die einvernehmliche Auflösung des Arbeitsverhältnisses (§ 19 PG);
+- i) Anordnung von weniger weit als die Kündigung reichenden Massnahmen (§ 10 Abs. 4 und 5 PG);
+- j) Ausstellung von Arbeitszeugnissen (§ 9 Abs. 2 PV).
 
-<sup>1</sup> Das Aufsichtsrecht der Direktion für Bildung und Kultur gemäss § 3 Abs. 3 OG wie auch generelle Weisungen bezüglich der delegierten Kompetenzen bleiben vorbehalten.
+<sup>2</sup> Ausgenommen von der Delegation gemäss Abs. 1 sind die Personalgeschäfte gemäss Bst. a, b, c und h, wenn stellvertretende Leiterinnen und Leiter von Ämtern, Leiterinnen und Leiter von Abteilungen, Leiterinnen und Leiter von Bereichen, Rektorinnen und Rektoren der Kantonsschule Zug sowie Prorektorinnen und Prorektoren der weiteren kantonalen Schulen betroffen sind (§ 1 Abs. 4 PG).
 
-###### § 7 Aufhebung bisherigen Rechts
+# 3. Weitere Entscheide
 
-<sup>1</sup> Die Verfügung über die Delegation der Zeichnungsberechtigung und von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur vom 26. Februar 2007[^9] wird aufgehoben.
+###### § 6 Entscheide über Kantonsbeiträge zur Kulturförderung
 
-###### § 8 Inkrafttreten
+<sup>1</sup> Die Leiterin bzw. der Leiter des Amtes für Kultur entscheidet erstinstanzlich über Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 5’000.– nicht übersteigen (§ 4 Abs. 1 Kulturförderungsgesetz[^6], § 9 Abs. 2 Finanzhaushaltgesetz[^7], § 27<sup>bis</sup> Abs. 3 Lotteriegesetz[^8].
 
-<sup>1</sup> Diese Verfügung tritt am 1. März 2008 in Kraft.
+###### § 7 Entscheide gemäss Schulgesetz[^9]
 
-GS 29, 685
+<sup>1</sup> Die Leiterin bzw. der Leiter des Amts für gemeindliche Schulen entscheidet in folgenden Fällen:
+
+- a) die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag zwischen Fr. 20’000.– und Fr. 100’000.– liegt (§ 34 Abs. 3 und § 37 Abs. 3 SchulG);
+- b) Gesuche für befristete Lehrbewilligungen von Lehrpersonen der gemeindlichen Schulen (§ 45 Abs. 1 Bst. c und § 66 Abs. 3 Bst. h SchulG);
+- c) Gesuche um Ausnahmen vom Erfordernis eines von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren oder eines von ihr anerkannten Diploms von Lehrpersonen an anerkannten Privatschulen (§ 75 Abs. 4 SchulG);
+- d) die Einsetzung von Kommissionen zur Begutachtung von Spezialfragen im Bereich der Schulentwicklung (§ 66 Abs. 4 SchulG);
+- e) die Führung von kantonalen Schulentwicklungsprojekten (§ 66 Abs. 3 Bst. d SchulG);
+- f) die Lehrmittel und die dazugehörigen Unterrichtshilfen für die obligatorische Schulzeit der gemeindlichen Schulen (§ 66 Abs. 3 Bst. g SchulG);
+- g) die Mitfinanzierung der Schulgeldkosten betreffend Talentförderung in Kunst und Sport (§ 37<sup>bis</sup> Abs. 2 SchulG).
+
+<sup>2</sup> Die Leiterin bzw. der Leiter des Amtes für Mittelschulen entscheidet über die Lehrmittel und die dazugehörigen Unterrichtshilfen für den Teil der obligatorischen Schulzeit, welche an einem Gymnasium absolviert wird (§ 66 Abs. 3 Bst. g SchulG).
+
+<sup>3</sup> Die Leiterin bzw. der Leiter der Abteilung Sonderpädagogik entscheidet über die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag Fr. 20’000.– nicht übersteigt (§ 34 Abs. 3 und § 37 Abs. 3 SchulG).
+
+###### § 8 Verfahrensleitende Verfügungen
+
+<sup>1</sup> Das Direktionssekretariat der Direktion für Bildung und Kultur trifft in Verwaltungs- und Beschwerdeverfahren die verfahrensleitenden Verfügungen.
+
+# 4. Aufsicht
+
+###### § 9 Aufsichtsrecht
+
+<sup>1</sup> Das Oberaufsichtsrecht der Direktion für Bildung und Kultur gemäss § 3 Abs. 3 OG wie auch generelle Weisungen bezüglich der delegierten Kompetenzen bleiben vorbehalten.
+
+# 5. Schlussbestimmungen
+
+###### § 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Delegationsverfügung vom 29. Februar 2008[^10] wird aufgehoben.
+
+GS 31, 551
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 29.02.2008 | 01.03.2008 | Erlass | Erstfassung | GS 29, 685 |
-| 01.06.2008 | 01.06.2008 | § 3 Abs. 1 | geändert | GS 29, 795 |
-| 15.07.2008 | 01.08.2008 | § 4 Abs. 1, a) | geändert | GS 29, 875 |
-| 15.07.2008 | 01.08.2008 | § 4 Abs. 2 | geändert | GS 29, 875 |
-| 14.06.2010 | 01.08.2010 | § 4 Abs. 1, e) | geändert | GS 30, 711 |
-| 14.06.2010 | 01.08.2010 | § 4 Abs. 2 | geändert | GS 30, 711 |
-| 14.06.2010 | 01.08.2010 | § 4 Abs. 3 | eingefügt | GS 30, 711 |
-| 30.11.2010 | 01.12.2010 | § 2 Abs. 1 | geändert | GS 30, 789 |
-| 30.11.2010 | 01.12.2010 | § 4 Abs. 1, f) | eingefügt | GS 30, 789 |
-| 20.07.2011 | 01.08.2011 | § 2 Abs. 1 | geändert | GS 31, 209 |
-| 20.07.2011 | 01.08.2011 | § 2 Abs. 1, b) | geändert | GS 31, 209 |
-| 20.07.2011 | 01.08.2011 | § 2 Abs. 4 | geändert | GS 31, 209 |
-| 30.11.2011 | 01.01.2012 | § 4 Abs. 3 | geändert | GS 31, 313 |
+| 20.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 31, 551 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 29.02.2008 | 01.03.2008 | Erstfassung | GS 29, 685 |
-| § 2 Abs. 1 | 30.11.2010 | 01.12.2010 | geändert | GS 30, 789 |
-| § 2 Abs. 1 | 20.07.2011 | 01.08.2011 | geändert | GS 31, 209 |
-| § 2 Abs. 1, b) | 20.07.2011 | 01.08.2011 | geändert | GS 31, 209 |
-| § 2 Abs. 4 | 20.07.2011 | 01.08.2011 | geändert | GS 31, 209 |
-| § 3 Abs. 1 | 01.06.2008 | 01.06.2008 | geändert | GS 29, 795 |
-| § 4 Abs. 1, a) | 15.07.2008 | 01.08.2008 | geändert | GS 29, 875 |
-| § 4 Abs. 1, e) | 14.06.2010 | 01.08.2010 | geändert | GS 30, 711 |
-| § 4 Abs. 1, f) | 30.11.2010 | 01.12.2010 | eingefügt | GS 30, 789 |
-| § 4 Abs. 2 | 15.07.2008 | 01.08.2008 | geändert | GS 29, 875 |
-| § 4 Abs. 2 | 14.06.2010 | 01.08.2010 | geändert | GS 30, 711 |
-| § 4 Abs. 3 | 14.06.2010 | 01.08.2010 | eingefügt | GS 30, 711 |
-| § 4 Abs. 3 | 30.11.2011 | 01.01.2012 | geändert | GS 31, 313 |
+| Erlass | 20.06.2012 | 01.07.2012 | Erstfassung | GS 31, 551 |
 
 [^1]: BGS 153.1
-[^2]: BGS 153.3
-[^3]: BGS 154.21
-[^4]: BGS 154.211
-[^5]: BGS 421.1
-[^6]: BGS 611.1
-[^7]: BGS 942.41
-[^8]: BGS 412.11
-[^9]: GS 28, 181
+[^2]: BGS 154.21
+[^3]: BGS 154.211
+[^4]: BGS 153.3
+[^5]: BGS 611.1
+[^6]: BGS 421.1
+[^7]: BGS 611.1
+[^8]: BGS 942.41
+[^9]: BGS 412.11
+[^10]: GS 29, 685 (BGS 153.721)
