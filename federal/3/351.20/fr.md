@@ -4,8 +4,8 @@ sr: "351.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2_2_2"
 title: "Loi fédérale du 21 décembre 1995 relative à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20090101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ graves du droit international humanitaire1
 
 351.20
 
-du 21 décembre 1995 (Etat le 1er janvier 2009)
+du 21 décembre 1995 (Etat le 1er juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière d’affaires étrangères2,3
@@ -55,15 +55,15 @@ RO 1996 2
 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 4611; FF 2007 7099).
 2
-Cette compétence correspond à l’art. 54, al. 1, de la Constitution du 18 avril 1999
-(RS 101).
+Cette compétence correspond à l’art. 54, al. 1, de la Cst. (RS 101).
 3
 Nouvelle teneur selon l’art. 59 ch. 2 de la LF du 22 juin 2001 sur la coopération avec la
-cour pénale internationale, en vigueur depuis le 1er juillet 2002 (RS 351.6).
+cour pénale internationale, en vigueur depuis le 1er juillet 2002 (AS 2002 1493; FF 2001
+359).
 4
 FF 1995 IV 1065
 5
-Devenu loi fédérale (art. 163, al. 1, Cst. – RS 101); valable pour l’ensemble du texte.
+Devenu LF (art. 163, al. 1, Cst. – RS 101); valable pour l’ensemble du texte.
 6
 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 4611; FF 2007 7099).
@@ -121,14 +121,16 @@ internationaux (chap. 4).
 pas applicables.
 
 7
+
 8
 9
 10
 
 2
 
-Voir l’O du 12 fév. 2003 sur l’extension au Tribunal spécial pour la Sierra Leone
-(RS 351.201.11).
+Voir les O du 12 fév. 2003 sur l’extension au Tribunal spécial pour la Sierra Leone
+(RS 351.201.11) et du 8 juin 2012 sur l’extension au Mécanisme international chargé
+d’exercer les fonctions résiduelles des Tribunaux pénaux (RS 351.201.12).
 RS 351.1
 RS 351.11
 RS 351.1
@@ -195,13 +197,10 @@ concernant les féries n’est pas applicable.16
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 351.1
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 172.021
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 3
 
@@ -273,8 +272,7 @@ domaine personnel secret.
 
 4
 
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 351.1. Actuellement «art. 25 et 26».
 RS 351.1
 
@@ -404,19 +402,17 @@ Tribunal pénal fédéral.29
 
 RS 351.1
 Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avril 2004 (RS 173.71).
 RS 351.1
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogé par le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 351.1
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogé par le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er
+janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Violations graves du droit international humanitaire. Coopération avec les tribunaux
 
@@ -625,10 +621,8 @@ l’abus du pouvoir d’appréciation.
 40
 41
 
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 351.1
 
 9
@@ -691,9 +685,9 @@ internationale45 ne sont pas applicables.
 10
 
 Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Actuellement «art. 94, al. 1 et 4».
 RS 351.1
 
@@ -781,6 +775,6 @@ Entraide judiciaire
 
 Actuellement «art. 141 de la Constitution du 18 avril 1999» (RS 101).
 Introduit par l’art. 59 ch. 2 de la LF du 22 juin 2001 sur la coopération avec la cour pénale
-internationale, en vigueur depuis le 1er juillet 2002 (RS 351.6).
+internationale, en vigueur depuis le 1er juillet 2002 (AS 2002 1493; FF 2001 359).
 Introduit par le ch. I de la LF du 13 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4611; FF 2007 7099).
