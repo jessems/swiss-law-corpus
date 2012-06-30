@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.210"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85543/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/85545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17394"
 format: "pdf-layout"
 ---
@@ -108,11 +108,7 @@ Der Regierungsrat kann mit der Erteilung des Leistungsauftrages eigene Kompetenz
 
 <sup>1</sup> Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten sind für das Controlling verantwortlich und besorgen das Berichtswesen.
 
-<sup>2</sup> Der Regierungsrat evaluiert die Wirkungen der mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten regelmässig und gewährleistet die Information der Staatswirtschaftskommission und des Kantonsrates über die Ausführung der Leistungsaufträge und die Einhaltung des Globalbudgets.
-
-<sup>3</sup> Die Finanzkontrolle prüft die Ordnungsmässigkeit der Daten über die Ausführung der Leistungsaufträge und die Einhaltung des Globalbudgets.
-
-<sup>4</sup> Die Staatswirtschaftskommission beurteilt im Rahmen der parlamentarischen Oberaufsicht die Ausführung des Leistungsauftrages.
+<sup>2</sup> Die Staatswirtschaftskommission beurteilt im Rahmen der parlamentarischen Oberaufsicht die Ausführung des Leistungsauftrages.
 
 # III. Finanzhaushalt
 
@@ -156,7 +152,7 @@ Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsvero
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 19.384 mit Änderungen vom 25. April 2007 (GS 21-125a) und vom 12. Dezember 2007 (GS 21-162).
+[^1]: GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS 21-162) und vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 in der Fassung vom 25. April 2007.
 [^4]: Abs. 1 in der Fassung vom 12. Dezember 2007.
@@ -165,7 +161,7 @@ Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsvero
 [^7]: Abs. 4 aufgehoben am 12. Dezember 2007.
 [^8]: Bst. b aufgehoben am 12. Dezember 2007.
 [^9]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 12. Dezember 2007. Bisheriger Abs. 2 wird neu zu Abs. 3
-[^10]: Überschrift, Abs. 2, 3 und 4 (neu) in der Fassung vom 12. Dezember 2007.
+[^10]: Abs. 2 und 3 aufgehoben am 25. April 2012; bisheriger Abs. 4 wird zu Abs. 2.
 [^11]: Aufgehoben am 12. Dezember 2007.
 [^12]: Fassung vom 12. Dezember 2007.
 [^13]: Aufgehoben am 12. Dezember 2007.
@@ -173,4 +169,4 @@ Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsvero
 [^15]: Aufgehoben am 12. Dezember 2007.
 [^16]: Aufgehoben am 25. April 2007.
 [^17]: SRSZ 430.110.
-[^18]: 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2298) und vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2).
+[^18]: 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2) und vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539).
