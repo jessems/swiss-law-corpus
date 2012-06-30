@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er janvier 2012)
+du 30 octobre 2002 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -446,7 +446,141 @@ Interprofessions et organisations de producteurs
 Annexe 19
 (art. 10)
 
-A. ...
+A. Interprofession du Gruyère
+1. Marquage
+Lors de la fabrication, le numéro d’agrément du site de fabrication et les termes
+«Gruyère» ou «Gruyère d’alpage» doivent être marqués sur le pourtour (talon) de
+chaque meule de fromage.
+2. Catalogue des sanctions
+2.1 Les fabricants de Gruyère AOC qui ne sont pas affiliés à l’interprofession du
+Gruyère et qui ne remplissent pas les exigences du cahier des charges du Gruyère
+AOC en ce qui concerne la teneur en eau, en matière grasse ou la taxation doivent
+acquitte les montants mentionnés dans la grille ci-dessous.
+fr./100 kg
+
+Teneur moyenne en eau des lots supérieure au maximum (en g/kg fromage)
+De 370 à 374 g/kg
+25.–
+De 375 à 379 g/kg
+40.–
+Plus de 379 g/kg
+70.–
+Teneur moyenne en matière grasse des lots en dehors de la limite
+De 450 à 464 g/kg
+De 465 à 479 g/kg
+De 480à 489 g/kg
+
+60.–
+40.–
+20.–
+
+Taxation
+17,5 points
+17,0 points
+16,5 points
+
+75.–
+150.–
+225.–
+
+2.2 Les fabricants de Gruyère AOC qui ne sont pas affiliés à l’interprofession du
+Gruyère et dont les lots, sur la base des résultats moyens par semestre (moyenne
+pondérée), ne remplissent pas les exigences du cahier des charges du Gruyère AOC
+en ce qui concerne la teneur en eau, en matière grasse ou en sel, doivent acquitter les
+montants mentionnés dans la grille ci-dessous.
+Critères d’évaluation:
+
+9
+
+a.
+
+teneur en eau inférieure à 345 g/kg;
+
+b.
+
+teneur en matière grasse dans l’extrait sec supérieure à 530 g/kg;
+
+Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I de l’O du
+du 31 août 2011 (RO 2011 4347), le ch. II de l’O du 26 oct. 2011 (RO 2011 5481) et le
+ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er juillet 2012 (RO 2012 3471).
+
+7
+
+919.117.72
+c.
+
+teneur en sel inférieure à 11 g/kg;
+
+d.
+
+teneur en sel supérieure à 17 g/kg.
+
+Agriculture
+
+fr./100 kg sur
+la production
+du semestre
+
+Le fabricant remplit un ou plusieurs critères visés aux let. a à d pendant
+deux semestres consécutifs
+
+5.–
+
+Le fabricant remplit un ou plusieurs critères visés aux let. a à d pendant
+trois semestres consécutifs
+
+10.–
+
+Le fabricant remplit un ou plusieurs critères visés aux let. a à d pendant
+quatre semestres consécutifs
+
+20.–
+
+2.3 L’interprofession du Gruyère encaisse les montants.
+2.4 Les montants sont versés à la Confédération après déduction des frais d’encaissement.
+3. Informations concernant les autres fromages fabriqués dans les fromageries
+produisant du Gruyère AOC
+En cas de procédure juridique, les fabricants de Gruyère communiquent sur
+demande à l’interprofession du Gruyère les quantités d’autres fromages produits, le
+nom de l’acheteur et la dénomination sous laquelle le produit est vendu.
+4. Transmission de données
+4.1 La TSM Fiduciaire Sàrl transmet sur demande à l’interprofession du Gruyère les
+données suivantes par fabricant produisant du Gruyère AOC ou «d’autres fromages
+à pâte dure, gras», selon la liste des produits du Service administratif chargé des
+aides dans le secteur laitier:
+a.
+
+les adresses des fabricants et, le cas échéant, celles des affineurs;
+
+b.
+
+les quantités de Gruyère AOC fabriquées (poids du fromage en blanc) et le
+nombre de meules;
+
+c.
+
+la quantité de lait transformée en Gruyère AOC;
+
+d.
+
+la quantité «d’autres fromages à pâte dure, gras», d’un poids de meule compris entre 15 et 62 kilos (poids du fromage en blanc) et le nombre de meules;
+
+e.
+
+la quantité de lait transformée en «autres fromages à pâte dure, gras», d’un
+poids de meule compris entre 15 et 62 kilos.
+
+4.2 L’interprofession du Gruyère peut transmettre aux services régionaux de conseil
+en matière d’économie laitière et à Agroscope Liebefeld-Posieux les données nécessaires et les résultats d’analyses.
+5. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+31 décembre 2015.
+8
+
+Interprofessions et organisations de producteurs
+
+919.117.72
+
 B. Interprofession du lait
 1. Champ d’application
 Les dispositions concernant les contrats-types s’appliquent aux producteurs de lait,
@@ -477,13 +611,6 @@ Utilisateur de lait: Utilisateur de lait au sens de l’art. 4 de l’ordonnance
 3.1 Les contrats d’achat de lait au sens de l’art. 36b, al. 2 de la loi du 29 avril 1998
 sur l’agriculture (LAgr)10 conclus par les producteurs de lait avec un utilisateur de
 lait, une organisation de producteurs ou un groupement de producteurs doivent:
-
-9
-
-2
-3
-10
-
 a.
 
 être validés sous forme écrite; et
@@ -509,21 +636,13 @@ C
 
 – Produits de régulation ou produits de dégagement sans soutien
 
-Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I de l’O du
-du 31 août 2011 (RO 2011 4347) et le ch. II de l’O du 26 oct. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5481).
-RO 2004 4915, 2006 895, 2008 373
-RS 910.91
-RS 910.1
-
-7
-
-919.117.72
-
-Agriculture
-
 3.2 Les utilisateurs de lait doivent passer un contrat sous forme écrite avec les
 marchands de lait, les organisations de producteurs et les groupements de producteurs. Le contrat doit:
+
+2
+3
+10
+
 a.
 
 contenir une clause sur la quantité de lait et les prix du lait, et
@@ -531,6 +650,17 @@ contenir une clause sur la quantité de lait et les prix du lait, et
 b.
 
 segmenter la quantité de lait selon la clé suivante:
+
+RO 2004 4915, 2006 895, 2008 373
+RS 910.91
+RS 910.1
+
+9
+
+919.117.72
+
+Agriculture
+
 Segment
 
 Valorisation du lait
@@ -569,19 +699,18 @@ de lait livrée aux différents acheteurs de lait, par segment de valorisation.
 7. Application
 Les dispositions sur les contrats d’achat de lait doivent être appliquées immédiatement dans les contrats nouvellement passés et au prochain délai de résiliation dans
 les contrats en cours.
-8
-
-Interprofessions et organisations de producteurs
-
-919.117.72
-
 8. Catalogue des sanctions
 8.1 Les parties contractantes qui ne remplissent pas leur obligation d’annoncer visée
 au ch. 5 sont enjoints, par avertissement écrit et pour chaque annonce omise, à
 régulariser leur situation et à verser le montant ci-après dans le délai suivant:
 a.
+10
 
 premier avertissement: délai de 30 jours et 200 francs;
+
+Interprofessions et organisations de producteurs
+
+919.117.72
 
 b.
 
@@ -615,7 +744,7 @@ troisième avertissement: délai de 30 jours, 20 000 francs et au maximum
 L’obligation des non-membres de respecter les dispositions est applicable jusqu’au
 30 avril 2013.
 
-9
+11
 
 919.117.72
 
@@ -673,12 +802,13 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 
 11
 
-10
+12
 
 Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I des O du 25
 fév. 2009 (RO 2009 883), du 18 nov. 2009 (RO 2009 5883), du 25 mai 2011
-(RO 2011 2417), du 31 août 2011 (RO 2011 4347) et le ch. II de l’O du 26 oct. 2011, en
-vigueur depuis le 1er janv. 2012 (RO 2011 5481).
+(RO 2011 2417), du 31 août 2011 (RO 2011 4347), le ch. II de l’O du 26 oct. 2011
+(RO 2011 5481) et le ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3471).
 
 Interprofessions et organisations de producteurs
 
@@ -738,7 +868,7 @@ des contributions.
 art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits
 agricoles (RS 916.010).
 
-11
+13
 
 919.117.72
 
@@ -790,7 +920,7 @@ La TSM transmet sur demande à ES les données suivantes par fabricant produisan
 de l’Emmentaler ou «d’autres fromages à pâte dure, gras» (let. d), selon la liste des
 produits SAAL:
 
-12
+14
 
 a.
 
@@ -871,7 +1001,7 @@ blanc) et le nombre de meules;
 c.
 
 la quantité de lait transformée en Vacherin fribourgeois;
-13
+15
 
 919.117.72
 
@@ -918,52 +1048,51 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 G. ...
 H. ...
 
-14
+16
 
 Interprofessions et organisations de producteurs
 
 919.117.72
 
-I. Interprofession de la vigne et des vins suisses IVVS
+I. Interprofession de la vigne et des vins suisses
 1. Montant des contributions
 1.1 Les producteurs non-membres versent, par mètre carré de surface inscrit au
-cadastre viticole, une contribution annuelle de 0.455 centime à l’Interprofession de
-la vigne et des vins suisses IVVS en tant qu’interprofession au sens de l’art. 2, al. 2.
-Est déterminante la surface de l’année 2009 inscrite au cadastre viticole.
+cadastre viticole, une contribution annuelle de 0,455 centime à l’interprofession de
+la vigne et des vins suisses (IVVS) en tant qu’interprofession au sens de l’art. 2,
+al. 2. La surface inscrite au cadastre viticole de l’année qui précède l’encaissement
+est déterminante.
 1.2 Les encaveurs non-membres versent, par kilogramme de raisin encavé, une
-contribution annuelle de 0.55 centime à l’IVVS en tant qu’interprofession au sens de
-l’art. 2, al. 2. Est déterminante la déclaration d’encavage de l’année 2009 selon
-l’art. 29, al. 6, de l’ordonnance du 14 novembre 2007 sur le vin13.
+contribution annuelle de 0,55 centime à l’IVVS en tant qu’interprofession au sens de
+l’art. 2, al. 2. La déclaration d’encavage selon l’art. 29, al. 6, de l’ordonnance du
+14 novembre 2007 sur le vin13 de l’année qui précède l’encaissement est déterminante.
 1.3 Les non-membres sont libérés de l’obligation de payer la contribution lorsque le
 canton, une interprofession ou une organisation cantonale perçoit des contributions
-en faveur de la promotion auprès de tous les acteurs et prend à sa charge la contribution requise des non-membres.
-1.4 L’IVVS peut déléguer la perception de la cotisation aux interprofessions cantonales et supra-cantonales membres de l’IVVS.
-1.5 Les producteurs qui cultivent une surface totale égale ou inférieur à 400 m2 et
-les encaveurs qui transforment un volume de raisin total inférieur ou égal à 500 kg
-sont exemptés du versement de la contribution selon les points 1.1 et 1.2.
+en faveur de la promotion selon ses propres dispositions auprès de tous les acteurs et
+prend à sa charge la contribution requise des non-membres.
+1.4 L’IVVS peut déléguer la perception de la cotisation aux interprofessions cantonales et supracantonales membres de l’IVVS. Celles-ci peuvent charger une organisation ou une fiduciaire de procéder à l’encaissement.
+1.5 Aucune cotisation n’est perçue auprès des non-membres lorsque le montant total
+des contributions visées aux ch. 1.1 et 1.2 est inférieur à dix francs.
 2. Mesure d’entraide
-La contribution requise conformément au ch. 1 ne peut être utilisée que pour la
-campagne de promotion des vins suisses 2011. Les moyens non utilisés au terme de
-l’année 2011 peuvent être reportés à compte nouveau pour financer les mêmes
-mesures.
+La contribution visée au ch. 1 ne peut être utilisée que pour la campagne de promotion des vins suisses des années 2012, 2013 et 2014. Les moyens non utilisés au
+terme de chaque année peuvent être reportés sur les comptes de l’année suivante
+pour financer les mêmes mesures.
 3. Transmission des données
 3.1 Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange transmettent sur demande à l’IVVS ou aux interprofessions cantonales ou
-supra-cantonales membres de l’IVVS, les données concernant les surfaces et la
-quantité d’encavage par producteur ou par encaveur.
+supracantonales membres de l’IVVS les données concernant les surfaces et la quantité d’encavage par producteur ou par encaveur.
 3.2 Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange transmettent sur demande à l’IVVS ou aux interprofessions cantonales ou
-supra-cantonales membres de l’IVVS, les adresses des producteurs et encaveurs.
+supracantonales membres de l’IVVS les adresses des producteurs et encaveurs.
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2011.
+31 décembre 2014.
 
 13
 
 RS 916.140
 
-15
+17
 
 919.117.72
 
-16
+18
 
 Agriculture
