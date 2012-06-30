@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/71701/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/71702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "pdf"
 ---
@@ -447,23 +447,23 @@ hat auf Verlangen der zuständigen Stelle des Kantons in einem Bericht
 darzulegen, welche zumutbaren eigenen Anstrengungen sie unternimmt, um
 die künftige Steuerbelastung zu senken.
 Übergangsbestimmung
-Art. 45.
-1 Für das erste Jahr des Vollzugs gelten für die Antragstellung nach Art. 21
-dieses Erlasses abweichende Fristen.
+Art. 45.13
+1
+Das Departement des Innern kann die Frist für die Antragstellung auf
+Beiträge aus dem individuellen Sonderlastenausgleich für das Jahr 2013
+abweichend von Art. 21 Abs. 1 dieses Erlasses festlegen.
 Änderungen bisherigen Rechts
 a) Haushaltverordnung
 Art. 46.
-Die Haushaltverordnung vom 12. Oktober 1981 13 wird wie folgt geändert:
+Die Haushaltverordnung vom 12. Oktober 1981 14 wird wie folgt geändert:
 
 b) Strassenverordnung
-
 Art. 47.
-Die Strassenverordnung vom 22. November 1988 14 wird wie folgt geändert:
+Die Strassenverordnung vom 22. November 1988 15 wird wie folgt geändert:
 Berechnung der Pauschalbeiträge
 
-Art. 9.15
-1
-Die Pauschalbeiträge werden je Kilometer mit folgenden
+Art. 9.16
+1 Die Pauschalbeiträge werden je Kilometer mit folgenden
 Kostenansätzen berechnet für:
 a)die Unterhaltskosten des Betriebs der Beleuchtung an
 Kantonsstrassen zweiter Klasse innerhalb der Bauzonen
@@ -475,13 +475,14 @@ zweiter Klasse innerhalb der Bauzonen Fr. 4300.-.
 2 Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss
 des Kantonsrates im Rahmen des Strassenbauprogramms wird
 für die allgemeinen Auswirkungen des Strassenverkehrs
-innerhalb der Bauzonen16 anteilmässig je Kilometer an die
+innerhalb der Bauzonen17 anteilmässig je Kilometer an die
 politischen Gemeinden ausgerichtet.
 Art. 10 wird aufgehoben.
 Kontrolle
 
-Art. 11.17
-1 Das Baudepartement überprüft:
+Art. 11.18
+1
+Das Baudepartement überprüft:
 a)die Längen der Kantonsstrassen zweiter Klasse innerhalb der
 Bauzonen;
 b)die Längen der Geh- und Radwege entlang den
@@ -490,7 +491,7 @@ Aufhebung bisherigen Rechts
 Art. 48.
 1
 Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober
-198518 wird aufgehoben.
+198519 wird aufgehoben.
 Vollzugsbeginn
 Art. 49.
 1
@@ -502,7 +503,7 @@ lic. iur. Martin Gehrer
 
 1 Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in
 Vollzug ab 1. Januar2008. Geändert durch Nachtrag vom 6. Oktober 2009,
-nGS 44-122.
+nGS 44-122; II. Nachtrag vom 3. Juli 2012, nGS 47-109.
 2 sGS 813.1.
 3 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
 4 sGS 813.1.
@@ -514,9 +515,10 @@ nGS 44-122.
 10 sGS 811.1.
 11 Fassung gemäss Nachtrag.
 12 SR 901.1.
-13 sGS 151.53.
-14 sGS 732.11.
-15 Geändert durch VV zum Finanzausgleichsgesetz.
-16 Art. 87 Abs. 1 Bst. d StrG, sGS 732.1.
-17 Geändert durch VV zum Finanzausgleichsgesetz.
-18 nGS 41-34 (sGS 813.11).
+13 Fassung gemäss II. Nachtrag.
+14 sGS 151.53.
+15 sGS 732.11.
+16 Geändert durch VV zum Finanzausgleichsgesetz.
+17 Art. 87 Abs. 1 Bst. d StrG, sGS 732.1.
+18 Geändert durch VV zum Finanzausgleichsgesetz.
+19 nGS 41-34 (sGS 813.11).
