@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18344/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/18345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -493,6 +493,8 @@ auf Kosten des Kaminfegers von einem Dritten ausführen lassen.
 4 Sie kann der zuständigen Behörde vorschlagen, eine Verwarnung
 auszusprechen oder die Konzession zu entziehen.
 5. KAPITEL
+Feuerbekämpfung
+1. ABSCHNITT
 Feuerbekämpfungsdienst
 Art. 33
 Organisation
@@ -526,26 +528,32 @@ bei
 Verunreinigungen durch Kohlenwasserstoffe oder andere Stoffe.
 3 Der Staatsrat kann einigen oder allen Stützpunkten weitere Aufgaben
 übertragen.
-Art. 35a b) Organisation und Arbeitsweise
-1 Der Staatsrat bezeichnet auf Stellungnahme der Gebäudeversicherung hin
-die Feuerwehrkorps, denen die Aufgaben eines Stützpunktes übertragen
-werden.
 
 10
 
 Feuerpolizei – G
 
+Art. 35a
+
 731.0.1
 
-2
+b) Organisation und Arbeitsweise
 
-Er regelt auf dem Verordnungsweg Organisation, Ausrüstung und
+1 Der Staatsrat bezeichnet auf Stellungnahme der Gebäudeversicherung hin
+
+die Feuerwehrkorps, denen die Aufgaben eines Stützpunktes übertragen
+werden.
+2 Er regelt auf dem Verordnungsweg Organisation, Ausrüstung und
 Arbeitsweise der Stützpunkte.
 3 Er kann der Gebäudeversicherung die Kompetenz erteilen, den Einsatz
 der Stützpunkte und die Ausbildung der ihnen zugeteilten Feuerwehrleute
 in Richtlinien zu regeln.
-Art. 35b c) Finanzierung
+Art. 35b
+
+c) Finanzierung
+
 1
+
 Die Gebäudeversicherung übernimmt die Investitions- und
 Betriebskosten, die den Sitzgemeinden aus der Erfüllung der
 Stützpunktaufgaben erwachsen.
@@ -572,53 +580,48 @@ Feuerbekämpfungsdienst.
 2 Dieses Reglement wird dem Oberamtmann zur Genehmigung unterbreitet,
 der die Stellungnahme der Gebäudeversicherung einholt.
 Art. 37
-Ausrüstung - Material - Wasserreserven
+
+Ausrüstung und Material
+
 1 Die Gemeinden besorgen die Ausrüstungen der Feuerwehrmänner, das
+
 Material, die Geräte und die nötigen Räumlichkeiten.
-2
-Sie beschaffen und unterhalten ihre Wasserreserven und
-Wasserbezugsstellen entsprechend den zu schützenden Objekten. Zudem
-sind von den Gemeinden die erforderlichen Massnahmen zu ergreifen, um
-den Feuerlöschdienst auf dem ganzen Gemeindegebiet sicherzustellen.
+2…
 Art. 38
+
 Spezialmassnahmen in Risikobetrieben
+
 1 Die Ausführungsverordnung legt die Massnahmen fest, die Inhaber von
+
 Risikobetrieben im personellen Bereich zur Gewährleistung ausreichender
 Brandsicherheit zu treffen haben, wenn Brandgefahren, Personenbelegung
 oder Grösse des Betriebes es erfordern.
 2 Der Oberamtmann kann von diesen Betrieben die Bildung von
 Löschgruppen oder, wenn es die Verhältnisse erfordern, von
 Betriebsfeuerwehren verlangen; er holt vorgängig die Stellungnahmen der
+11
+
+Feuerpolizei – G
+
+731.0.1
+
 Gemeindebehörde
 und
 der
 Gebäudeversicherung
 ein.
 Die
-11
-
-731.0.1
-
-Feuerpolizei – G
-
-Gebäudeversicherung kann Betriebe,
+Gebäudeversicherung kann Betriebe, von denen eine besondere
 Brandgefahr
 ausgeht,
 ebenfalls
-Brandverhütungsdienst anzuschliessen.
-Art. 39
-
-von denen
 verpflichten,
-
-eine besondere
 sich
 einem
-
+Brandverhütungsdienst anzuschliessen.
+Art. 39
 Wachtdienst
-
 1
-
 Der Gemeinderat kann Wachtdienste organisieren, namentlich
 Pikettdienste bei Sturmwetter, grossen Trockenheiten, öffentlichen
 Veranstaltungen oder wenn besondere Umstände es erfordern.
@@ -766,21 +769,44 @@ bezüglich der Tätigkeit der Feuerwehrkorps, der ersten freiwilligen Helfer
 und der erforderlichen Zivilpersonen, sofern diese Haftpflicht durch die
 Gemeinde nicht oder nur ungenügend gedeckt ist.
 4 Die privaten Anstalten versichern ihre eigenen Feuerwehren selbst.
-5bis. KAPITEL
-Rechtsmittel
+2. ABSCHNITT
+Feuerbekämpfungsinfrastrukturen
 Art. 49a
+
+Trinkwasserinfrastrukturen und Wasserreserven
+
 1
 
-Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
-Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
-anfechtbar.
-2 Die Artikel 24 Abs. 2 und 32 Abs. 2 bleiben vorbehalten.
+Die Gemeinden sind verpflichtet, die erforderlichen infrastrukturellen
+Massnahmen zu ergreifen, um die Feuerbekämpfung auf dem ganzen
+Gemeindegebiet sicherzustellen, insbesondere:
+a) durch die Trinkwasserinfrastrukturen;
+b) durch die Bildung und den Unterhalt von Wasserreserven und
+-bezugsstellen entsprechend den zu schützenden Objekten.
 
 14
 
 Feuerpolizei – G
 
 731.0.1
+
+2
+
+Wenn Arbeiten an diesen Infrastrukturen nötig sind, passen sie ihre
+bestehenden
+Trinkwasserinfrastrukturen
+soweit
+möglich
+den
+Anforderungen der Feuerbekämpfung an.
+5bis. KAPITEL
+Rechtsmittel
+Art. 49b
+Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
+Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
+anfechtbar.
+2 Die Artikel 24 Abs. 2 und 32 Abs. 2 bleiben vorbehalten.
+1
 
 6. KAPITEL
 Strafbestimmungen
@@ -805,10 +831,10 @@ Verfahren
 
 Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 Art. 52
-…
 
 Bussenverteilung
 
+…
 7. KAPITEL
 Schluss- und Übergangsbestimmungen
 Art. 53
@@ -816,14 +842,25 @@ Aufhebung von Vorschriften
 Mit Inkrafttreten dieses Gesetzes sind sämtliche entgegenstehenden
 Bestimmungen aufgehoben, insbesondere das Gesetz vom 22. November
 1945 betreffend die Feuer- und Baupolizei.
+15
+
+Feuerpolizei – G
+
 Art. 54
+
+731.0.1
 
 Übergangsrecht
 a) Bauarbeiten
 
 ...
-Art. 54a b) Kaminfegerkreise
-1 Die Kaminfegermeister, die bei Inkrafttreten des Gesetzes vom
+Art. 54a
+
+b) Kaminfegerkreise
+
+1
+
+Die Kaminfegermeister, die bei Inkrafttreten des Gesetzes vom
 2. Dezember 2003 zur Änderung von verschiedenen Bestimmungen im
 Bereich der Feuerpolizei (Kaminfegerdienst) und der Gebäudeversicherung
 bereits Inhaber eines Patentes sind oder denen ein Kreis zugeteilt ist,
@@ -831,23 +868,9 @@ werden als Konzessionsinhaber im Sinne von Artikel 29 betrachtet.
 2 Der Staatsrat legt innerhalb eines Jahres seit dem Inkrafttreten des
 Gesetzes vom 2. Dezember 2003 zur Änderung von verschiedenen
 Bestimmungen im Bereich der Feuerpolizei (Kaminfegerdienst) und der
-15
-
-731.0.1
-
-Feuerpolizei – G
-
-Gebäudeversicherung die Anzahl
+Gebäudeversicherung die Anzahl und die Ausdehnung der
 Kaminfegerkreise nach Artikel 28 fest.
 Art. 55
-
-und
-
-die
-
-Ausdehnung
-
-der
 
 Inkrafttreten
 
