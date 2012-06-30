@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/47145/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/47150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -3419,7 +3419,7 @@ dix classes.
 Le collège des enseignants du cercle scolaire ou, le cas échéant, de
 l'établissement ou du bâtiment, désigne ses représentants à la commission
 d'école. Le règlement scolaire local précise la durée du mandat qui est d'une
-année au moins et de quatre ans au plus.
+année au moins et de cinq ans au plus.50)
 b) Occasionnelle
 
 Art. 235 La commission d'école entend tout enseignant personnellement
@@ -4431,7 +4431,7 @@ Nouvelle teneur du titre selon le ch. l de l'ordonnance du 7 mars 2006, en vigue
 1er août 2006
 37)
 Nouvelle teneur selon l'article 10 de l'ordonnance du 24 octobre 2006 fixant les conditions
-cadres pour les transports scolaires (RSJU 410.113), en vigueur depuis le 1er janvier 2007
+cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJU 410.113)
 38)
 Nouvelle teneur selon le ch. l de l'ordonnance du 17 juin 2008, en vigueur depuis le
 1er août 2008
@@ -4470,6 +4470,9 @@ Nouvelle teneur selon l'article 178 de l'ordonnance du 29 novembre 2011 sur le p
 de l'Etat, en vigueur depuis le 1er janvier 2012 (RSJU 173.111)
 49)
 RSJU 173.461.111
+50)
+Nouvelle teneur selon le ch. III de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 
 74
 
