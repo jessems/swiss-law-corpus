@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120601-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juni 2012)
+vom 4. April 2007 (Stand am 1. Juli 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -723,8 +723,8 @@ EFD vom 26. Okt. 2011 (AS 2011 5017), vom 28. Nov. 2011 (AS 2011 5917), der V de
 OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349), vom 30.
 Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 (AS 2012 1603), vom 25. April 2012 (AS 2012 2395), der V des EFD vom 27. April 2012
-(AS 2012 2581) und der V der OZD vom 29. Mai 2012, in Kraft seit 1. Juni 2012
-(AS 2012 3135).
+(AS 2012 2581), der V der OZD vom 29. Mai 2012 (AS 2012 3135) und vom 26. Juni
+2012, in Kraft seit 1. Juli 2012 (AS 2012 3779).
 SR 632.10 Anhang
 
 631.012
@@ -1019,7 +1019,8 @@ Hartweizen
 19 39 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflich10 00
+und gemäss Verwendungsverpflichtung verwendet werden.
+10 00
 20 90
 90 10
 90 29
@@ -1077,10 +1078,18 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
 1001.
 
-tung verwendet werden.
 Weichweizen
+
+zur Herstellung von
+Quellmehl
+zur Herstellung von
+Kaffeesurrogaten
+zur Herstellung von
+Stärke
 
 1001.
 
@@ -1107,12 +1116,12 @@ Weichweizen
 1003.
 1004.
 1005.
-1007.
+1007
 1008.
 1008.
 1008.
 1008.
-1008.
+1008
 
 14
 
@@ -1141,15 +1150,6 @@ Buchweizen
 Hirse
 Kanariensaat
 Fonio (Digitaria spp.)
-
-Verwendung
-
-zur Herstellung von
-Quellmehl
-zur Herstellung von
-Kaffeesurrogaten
-zur Herstellung von
-Stärke
 
 Zollansatz
 Fr. je 100 kg
@@ -1205,12 +1205,12 @@ frei
 1.85
 ––.10
 —.50
-1.––
+1.50
 ––.60
 2.50
 frei
 4.––
-2.50
+5.––
 
 631.012
 
@@ -1222,7 +1222,7 @@ Warenbezeichnung
 
 Verwendung
 
-1008.
+1008
 
 Quinoa (Chenopodium quinoa)
 
@@ -1245,8 +1245,8 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 
-1008.
-1008.
+1008
+1008
 1102.
 1102.
 1102.
@@ -1312,9 +1312,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-2.50
-3.––
-2.50
+5.––
+5.50
+5.––
 20.—
 20.—
 20.—
@@ -1529,7 +1529,7 @@ Zwecken
 40.—
 10.—
 1.—
-10.20
+10.80
 10.—
 10.—
 10.—
@@ -2301,8 +2301,9 @@ Warenbezeichnung
 1512.
 
 Sonnenblumenöl, Safloröl oder
-19 98 Baumwollsamenöl und ihre Fraktio29 91 nen, auch raffiniert, aber nicht chemisch
-modifiziert
+19 98 Baumwollsamenöl und ihre
+29 91 Fraktionen, auch raffiniert, aber nicht
+chemisch modifiziert
 
 1512.
 
@@ -2890,7 +2891,7 @@ frei
 zu technischen
 Zwecken
 
-1.30
+1.60
 
 als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer
@@ -3369,8 +3370,8 @@ einem Quadratmetergewicht von 115 g
 oder mehr und einer minimalen
 Berstfestigkeit nach Mullen entsprechend den Werten in der Übersicht in
 UnternummernAnmerkung 1 zu Kapitel 48
-Kraftpapier und Kraftpappe
 4804.
+Kraftpapier und Kraftpappe
 11 00
 4804.
 
@@ -3398,16 +3399,18 @@ Karton aus Zellulose, in Rollen,
 von mehr als 150 g
 4810.
 
+4810.
+
+34
+
 Papier, glatt, unbedruckt, gebleicht,
 13 10 ohne mechanisch aufbereitete Fasern,
 14 10 einseitig mit Kaolin bestrichen, in
 19 00 Rollen oder Bogen, mit einem Quadratmetergewicht von mehr als 150 g
 
-4810.
+39 10
 
 Kraftpappe, einseitig gestrichen
-
-34
 
 Verwendung
 
@@ -3449,6 +3452,7 @@ den Displaymarkt oder
 als Standbaumaterial
 für Messen
 zur Herstellung von
+Verpackungen
 
 6.—
 
@@ -3464,7 +3468,6 @@ Tarifnummer
 
 Warenbezeichnung
 
-39 10
 5007.
 
 Gewebe aus Seide oder aus Abfällen
@@ -3516,7 +3519,6 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-Verpackungen
 gewerbsmässige
 Stickerei
 
@@ -3596,8 +3598,6 @@ Stickerei
 22 00
 23 00
 
-5208
-
 Batist-, Calicot-, Cambric-, Mousseli11 00/ ne-, Nansooc-, Percal- und Voilege19 00 webe aus Baumwolle, roh, mit einem
 Quadratmetergewicht von mehr als 60
 g, jedoch nicht mehr als 120 g
@@ -3631,7 +3631,7 @@ Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
-5402.
+5208
 
 Cordura, texturierte Garne aus
 31 00 Polyamid, mit einem Titer von
@@ -3640,7 +3640,9 @@ Cordura, texturierte Garne aus
 Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
 5402.
 Synthetische Filamentgarne (Elasto44 00 merfäden) aus Polyurethan, roh,
-49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Auf-
+49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Aufmachung für den Einzelverkauf
+
+5402.
 
 36
 
@@ -3690,10 +3692,45 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
 5402.
 
-machung für den Einzelverkauf
 Synthetische Filamentgarne
+
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zum Umspinnen oder
+Umzwirnen
+
+––.10
+
+zur Herstellung von Bürsten- und Pinselwaren,
+Besen und Staubwischern
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+gewerbsmässige
+Stickerei
+
+30.—
 
 5403.
 
@@ -3742,47 +3779,13 @@ Gewebe aus synthetischen
 91 00
 92 00
 
-Verwendung
-
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zum Umspinnen oder
-Umzwirnen
-zur Herstellung von Bürsten- und Pinselwaren,
-Besen und Staubwischern
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zur Konfektion von
-Bettdecken (andere als
-solche mit elektrischer
-Heizvorrichtung) der
-Tarifnummer 6301 oder
-von Bettwäsche der
-Tarifnummer 6302
-gewerbsmässige
-Stickerei
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
 ––.10
 
-––.10
-
 10.—
-30.—
 
 ––.50
 ––.10
