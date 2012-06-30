@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.343"
 title: "Tarif für die Gebäudewasserversicherung der Aargauischen Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5914/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/5917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1554"
 format: "pdf"
 ---
@@ -14,15 +14,16 @@ format: "pdf"
 Tarif für die Gebäudewasserversicherung der
 Aargauischen Gebäudeversicherung
 (Tarif Gebäudewasser)
-Vom 11. August 2011 (Stand 1. Januar 2012)
+Vom 11. August 2011 (Stand 1. Juli 2012)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
-gestützt auf § 11 Abs. 2 der Verordnung für die Gebäudewasserversicherung
-(GebWVV) vom 13. November 1996 1),
+gestützt auf § 15 Abs. 2 der Allgemeinen Versicherungsbedingungen für die Gebäudewasserversicherung (AVB Gebäudewasser) vom 27. April 2012 1), *
 beschliesst:
 § 1
-1
 Der vorliegende Tarif regelt die Zusammensetzung der Prämie und Abgabe (Beitrag) sowie die Bemessung der Prämie.
+
+1
+
 § 2
 Der Beitrag setzt sich zusammen aus
 a)
@@ -38,20 +39,21 @@ Multiplikation von Gebäudeversicherungswert und Prämiensatz. Der Prämiensatz
 wird durch die Unterzeichnung des Antrages anerkannt.
 1
 
-§ 4
-1
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
-Wohngebäude (inkl. Ferienhäuser):
-
 1)
 
-SAR 673.151
+SAR 673.325
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2011/6-12
 
 1
 
 673.343
+
+§ 4
+1
+Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
+Wohngebäude (inkl. Ferienhäuser):
 Versicherungswert in Fr.
 
 Prämiensatz in o/oo
@@ -114,7 +116,7 @@ Versicherungswert in Fr.
 
 Prämiensatz in o/oo
 
-Minimalprämie Fr.
+Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
@@ -337,3 +339,43 @@ Protokollführerin:
 TROGLIA
 
 5
+
+673.343
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.04.2012
+
+6
+
+Inkrafttreten
+01.07.2012
+
+Element
+Ingress
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/3-12
+
+673.343
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+
+Beschluss
+27.04.2012
+
+Inkrafttreten
+01.07.2012
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/3-12
+
+7
