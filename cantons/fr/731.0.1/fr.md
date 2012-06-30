@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18344/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/18345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -462,6 +462,8 @@ ramoneur ou l’exécution du travail par un tiers, aux frais du ramoneur.
 4 Il peut proposer à l’autorité compétente de décider d’un avertissement ou
 du retrait de la concession.
 CHAPITRE V
+Défense contre l’incendie
+SECTION 1
 Service de défense contre l’incendie
 Art. 33
 Organisation
@@ -469,19 +471,20 @@ Organisation
 ses frais, un service de défense contre l’incendie.
 2 Ce service doit pouvoir assurer, en tout temps, une intervention rapide et
 efficace en cas de sinistre.
+
+9
+
+Police du feu – L
+
 Art. 34
+
+731.0.1
 
 Groupement de communes
 
 Sur préavis de l’Etablissement, le préfet peut, sous certaines conditions,
 autoriser ou obliger plusieurs communes à organiser en commun le service
 de défense contre l’incendie.
-9
-
-Police du feu – L
-
-731.0.1
-
 Art. 35
 
 Centres de renfort
@@ -497,12 +500,8 @@ d) l’intervention lors de sinistres spéciaux, notamment en cas de pollution
 par des hydrocarbures ou d’autres produits.
 3 Le Conseil d’Etat peut attribuer d’autres tâches aux centres de renfort ou à
 certains d’entre eux.
-Art. 35a
-
-b) Organisation et fonctionnement
-
+Art. 35a b) Organisation et fonctionnement
 1 Le Conseil d’Etat désigne, sur le préavis de l’Etablissement, les corps de
-
 sapeurs-pompiers qui sont chargés de remplir les tâches d’un centre de
 renfort.
 2 Il règle par voie d’ordonnance l’organisation, l’équipement et le
@@ -510,8 +509,12 @@ fonctionnement des centres de renfort.
 3 Il peut déléguer à l’Etablissement la compétence de régler, par des
 directives, l’engagement des centres de renfort ainsi que l’instruction des
 sapeurs-pompiers qui leur sont attribués.
-Art. 35b c) Financement
+Art. 35b
+
+c) Financement
+
 1 L’Etablissement prend en charge les frais d’investissement et les frais de
+
 fonctionnement qui résultent, pour les communes-siège, de
 l’accomplissement des tâches de centre de renfort.
 2 Les communes-siège participent à ces frais, dans la mesure où leurs corps
@@ -520,35 +523,30 @@ l’accomplissement de leurs tâches locales. Le Conseil d’Etat règle par voi
 d’ordonnance l’application de cette disposition.
 3 Sont réservées les dispositions particulières prévoyant la prise en charge
 de frais par l’Etat, par les communes ou par des tiers.
+10
+
+Police du feu – L
+
 Art. 36
+
+731.0.1
 
 Règlement communal
 
 1 Les communes établissent un règlement sur le service de défense contre
 
 l’incendie.
-
-10
-
-Police du feu – L
-
-731.0.1
-
 2 Ce règlement est soumis à l’approbation du préfet qui demande le préavis
-
 de l’Etablissement.
 Art. 37
 
-Equipement – Matériel – Réserves d’eau
+Equipement et matériel
 
 1
 
 Les communes fournissent l’équipement des sapeurs-pompiers, le
 matériel, les engins et les locaux nécessaires.
-2 Elles créent et entretiennent des réserves et des prises d’eau en rapport
-avec les objets à défendre. Elles prennent les mesures nécessaires pour
-assurer la défense contre l’incendie de l’ensemble du territoire de la
-commune.
+2…
 Art. 38
 
 Mesures spéciales dans établissements à risque
@@ -566,11 +564,8 @@ L’établissement peut aussi obliger les établissements dont l’exploitation
 présente des dangers d’incendie spéciaux à s’affilier à un service de
 prévention contre l’incendie.
 Art. 39
-
 Service de garde
-
 1 Le conseil communal peut organiser des services de surveillance, tels que
-
 piquets en temps d’orage, lors de grandes sécheresses, lors de
 manifestations publiques, ou lorsque des circonstances spéciales l’exigent.
 2 Le préfet peut ordonner ce service de garde durant une période
@@ -587,16 +582,15 @@ Instruction des sapeurs-pompiers
 1 L’instruction des sapeurs-pompiers incombe :
 
 a) aux commandants et aux cadres des corps de sapeurs-pompiers ;
-b) à l’Etablissement, avec la collaboration des instructeurs sapeurspompiers.
+
 11
 
 Police du feu – L
 
 731.0.1
 
-2
-
-Le commandant du corps de sapeurs-pompiers est responsable de
+b) à l’Etablissement, avec la collaboration des instructeurs sapeurspompiers.
+2 Le commandant du corps de sapeurs-pompiers est responsable de
 l’instruction. Il établit le programme des exercices et fait suivre aux
 sapeurs-pompiers les cours de formation qui leur sont destinés.
 3 L’Etablissement dirige l’instruction sur le plan cantonal. Il a pour tâches,
@@ -711,14 +705,29 @@ résultant de l’activité de leur corps de sapeurs-pompiers, des premiers
 intervenants bénévoles et des civils requis, en tant que cette responsabilité
 n’est pas ou n’est qu’insuffisamment couverte par la commune.
 4 Les établissements privés assurent eux-mêmes leurs corps de sapeurspompiers.
+SECTION 2
+Infrastructures de défense contre l’incendie
+Art. 49a
+
+Infrastructures d’eau potable et réserves d’eau
+
+1 Les communes ont l’obligation de prendre les mesures infrastructurelles
+
+nécessaires pour assurer leur défense contre l’incendie sur l’ensemble de
+leur territoire, à savoir :
+a) par les infrastructures d’eau potable ;
+b) par la création et l’entretien de réserves et de prises d’eau en rapport
+avec les objets à défendre.
+2 Elles adaptent autant que possible leurs infrastructures d’eau potable
+existantes aux exigences en matière de défense contre l’incendie lorsque
+des interventions s’imposent sur ces infrastructures.
 CHAPITRE Vbis
 Voies de droit
-Art. 49a
+Art. 49b
 1 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 Les articles 24 al. 2 et 32 al. 2 sont réservés.
-
 CHAPITRE VI
 Dispositions pénales
 Art. 50
@@ -727,7 +736,15 @@ Contraventions
 prescriptions de la présente loi ou des dispositions d’exécution.
 2 Est puni d’une amende de 50 à 500 francs celui qui refuse de servir dans
 un corps de sapeurs-pompiers.
-3 L’instigateur et le complice sont punissables comme l’auteur de
+14
+
+Police du feu – L
+
+731.0.1
+
+3
+
+L’instigateur et le complice sont punissables comme l’auteur de
 l’infraction.
 4…
 Art. 51
@@ -739,12 +756,6 @@ Art. 52
 ...
 
 Répartition de l’amende
-
-14
-
-Police du feu – L
-
-731.0.1
 
 CHAPITRE VII
 Dispositions finales et transitoires
@@ -778,14 +789,14 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi, dont il f
 date d’entrée en vigueur. 1)
 1) Promulgation par arrêté du 29.12.1964.
 
-Approbation
-La modification du 8.9.2011 a été approuvée par le Département fédéral de
-justice et police le 21.12.2011.
-
 15
 
 Police du feu – L
 
 731.0.1
+
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 16
