@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.11"
 title: "Reglement über die Geschäftsordnung des Landrates"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/68109/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/68111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13281"
 format: "pdf"
 ---
@@ -106,12 +106,13 @@ Landratsbüro und Landratspräsidium
 
 § 8
 
-Wahl des Landratsbüros
+Wahl des Landratsbüros 9
 
-1 In der konstituierenden Sitzung erfolgt die Wahl des Landratsbüros im Anschluss an die Inpflichtnahme; für die
-während der Legislaturperiode erfolgenden Wahlen bleiben die bisherigen Stimmenzählenden bis nach der Neuwahl des
-Landratsbüros im Amt.
-2 Das neu gewählte Landratspräsidium übernimmt nach der Wahl die weitere Verhandlungsleitung.
+1 In der konstituierenden Sitzung erfolgt die Wahl des Landratsbüros im Anschluss an die Inpflichtnahme.
+2 Während der Legislaturperiode erfolgt die Wahl des Landratsbüros am Ende der letzten Sitzung vor der
+Sommerpause.
+3 Die Wahl des Präsidiums und der Vizepräsidien hat derart zu erfolgen, dass alle Fraktionen entsprechend ihrer
+Grösse innerhalb von zwei Legislaturperioden für das Präsidium berücksichtigt werden.
 
 § 9
 
@@ -139,12 +140,11 @@ oder an eine Kommission überwiesen worden sind.
 
 § 10
 
-2. Stellvertretung
+2. Stellvertretung 9
 
-1 Bei Verhinderung vertritt die Landratsvizepräsidentin beziehungsweise der Landratsvizepräsident das Präsidium.
-2 Bei deren Verhinderung nimmt das in der Wahl nächstfolgende Mitglied des Landratsbüros die Aufgaben des
-Präsidiums wahr.
-3 Dasselbe gilt, wenn sich das Landratspräsidium an der Beratung beteiligen will.
+1 Ist das Landratspräsidium verhindert, wird es durch das erste Vizepräsidium und bei dessen Verhinderung durch das
+zweite Vizepräsidium vertreten.
+2 Dasselbe gilt, wenn sich das Landratspräsidium an der Beratung beteiligen will.
 
 § 11
 
@@ -152,9 +152,12 @@ Stimmenzählende
 
 1 Die Stimmenzählenden ermitteln das Ergebnis der Abstimmungen und Wahlen; das Präsidium gibt das
 Gesamtergebnis bekannt.
-2 Bei Verhinderung oder Ausstand einer Stimmenzählerin beziehungsweise eines Stimmenzählers amtet die
-Stellvertretung; im Bedarfsfall bezeichnet das Präsidium Ersatzpersonen.
+2 Als Stimmenzählende amtieren die Mitglieder des Landratsbüros, die diesem nicht als Präsidium oder Vizepräsidium
 
+angehören. 9
+3 Das Landratspräsidium bezeichnet aus deren Mitte zwei Stimmenzählende für die Dauer eines Jahres sowie den
+
+Ersatz bei Verhinderung oder Ausstand einer Stimmenzählerin oder eines Stimmenzählers. 9
 B.
 § 12
 
@@ -190,7 +193,6 @@ generelle Weisungen über den Vollzug bestimmter Erlasse.
 
 2 Die Mitglieder des Landrates und des Regierungsrates sind berechtigt, Protokolle und Akten der landrätlichen
 Kommissionen einzusehen, soweit diese Vorlagen des Landrates betreffen.
-
 3 Vom Einsichtsrecht ausgeschlossen sind Akten, aus denen die persönliche Stellungnahme einzelner Mitglieder des
 Regierungsrates zu einem bestimmten Geschäft unmittelbar hervorgeht.
 4 Bestehen über den Umfang des Akteneinsichtsrechts Meinungsverschiedenheiten, entscheidet das Landratsbüro
@@ -287,7 +289,6 @@ Kommissionen.
 
 Für die Administration des Landratssekretariats steht der Landratssekretärin beziehungsweise dem Landratssekretär
 innerhalb der Staatskanzlei das erforderliche Personal zur Verfügung.
-
 § 19
 
 Weibeldienst
@@ -374,9 +375,11 @@ Für besonders aufwendige Aktenstücke kann ein die Selbstkosten deckender Zusch
 3 Verweigert das Landratssekretariat die Herausgabe von Akten, entscheidet das Landratsbüro endgültig.
 
 B.
-§ 29
 
 Eingaben
+
+§ 29
+
 Begnadigungsgesuche
 1. Begutachtung
 
@@ -454,7 +457,7 @@ Das Landratssekretariat beruft den Landrat nach dessen Neuwahl zur konstituieren
 Eröffnung
 
 1 Das älteste Landratsmitglied eröffnet die Sitzung und leitet sie bis nach der Wahl des Landratspräsidiums.
-2 Es bezeichnet zwei Stimmenzählende, die bis nach der Wahl des Landratsbüros amten.
+2 Es bezeichnet zwei Stimmenzählende für die Dauer der konstituierenden Sitzung. 9
 
 D.
 
@@ -533,8 +536,8 @@ und Beschlussfassung über den Ordnungsantrag wieder aufgenommen.
 1 Das Landratspräsidium hat in allen Fällen den Abschluss der Diskussion festzustellen; nachher darf niemand mehr
 das Wort über den in Beratung stehenden Gegenstand ergreifen.
 2 Wird Abbruch der Diskussion beantragt und beschlossen, wird die Diskussion sofort abgebrochen; nach Abbruch der
-Diskussion dürfen Anträge noch gestellt, jedoch nicht mehr begründet werden.
 
+Diskussion dürfen Anträge noch gestellt, jedoch nicht mehr begründet werden.
 2.
 
 Vorlagen
@@ -611,11 +614,12 @@ geändert werden soll.
 Erledigung
 
 Eine Vorlage wird durch Beratung und Beschlussfassung oder durch Nichteintreten erledigt.
+
 § 52
 
 Zweimalige Beratung
-
 1. erste Lesung
+
 1 Verfassungsvorlagen und Gesetze werden gemäss Art. 35 des Landratsgesetzes 2 in zwei Lesungen beraten,
 sofern der Landrat nichts anderes beschliesst.
 2 Bei den übrigen Geschäften kann der Landrat nach Abschluss der ersten Beratung beschliessen, eine zweite
@@ -1276,14 +1280,14 @@ Einsetzung
 
 2.
 2 Die Einsetzung einer Untersuchungskommission hindert die Durchführung von Verfahren betreffend die
-disziplinarische, vermögensrechtliche oder strafrechtliche Verantwortlichkeit oder interne Verfahren gemäss Art. 18-21
+disziplinarische, vermögensrechtliche oder strafrechtliche Verantwortlichkeit oder interne Verfahren gemäss Art. 18–21
 des Personalgesetzes 5 nicht.
 
 § 99
 
 Untersuchungsverfahren
 
-1 Das Untersuchungsverfahren richtet sich nach Art. 42-47 des Landratsgesetzes 2 .
+1 Das Untersuchungsverfahren richtet sich nach Art. 42–47 des Landratsgesetzes 2 .
 2 Für die Einvernahme von Zeuginnen und Zeugen, die Aussagepflicht, das Recht zur Zeugnisverweigerung und die
 Beweiserhebung gelten sinngemäss die einschlägigen Bestimmungen der Gesetzgebung über die
 Verwaltungsrechtspflege 6 . Geht aus dem Auftrag oder aus der Entwicklung der Ermittlung eindeutig hervor, dass sich
@@ -1565,3 +1569,7 @@ Fassung gemäss Landratsbeschluss vom 22. Mai 2002, A 2002, 821; in Kraft seit 1
 8
 
 Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1475; in Kraft seit 1. Juli 2004
+
+9
+
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 527; in Kraft seit 1. Juli 2012
