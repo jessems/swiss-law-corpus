@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/12117/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/12122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+Vom 21. Dezember 2010 (Stand 1. Juli 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen
 Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober
@@ -48,32 +48,32 @@ Die Staatsanwaltschaft, die Kantonspolizei und die Verwaltungsbehörden mit Ermi
 werden von der Kantonspolizei verfolgt.
 3
 Die Vorsteherinnen und die Vorsteher der Departemente legen in
-einem Reglement fest, welche Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen.
+einem Reglement 3) fest, welche Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen.
 1
 
+1)
+2)
+3)
+
+SR 312.0.
+SG 257.100.
+§ 2 Abs. 3: Reglement über die Zuständigkeit der Bereiche Recht, Bevölkerungsdienste und Migration sowie Rettung zur Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen vom 18. 2. 2014. Dieses Reglement kann unter http://www.jsd.bs.ch/dokumente.htm eingesehen werden.
+
+1
+
+257.110
 § 3.
+
+Strafprozess / Rechtshilfe / Opferhilfe
 
 Kompetenzen der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis
 
 Die Verwaltungsbehörden mit Ermittlungsbefugnis führen das polizeiliche Ermittlungsverfahren nach den Bestimmungen der Art. 306
 und 307 StPO.
-1
-
-1)
-2)
-
-SR 312.0.
-SG 257.100.
-
-1
-
-257.110
-
-Strafprozess / Rechtshilfe / Opferhilfe
-
+2
 Die Mitarbeitenden der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis haben die Kompetenz, beschuldigte Personen und Auskunftspersonen einzuvernehmen. Sie sind ausserdem
 befugt, Zeuginnen und Zeugen einzuvernehmen, sofern sie im Einzelfall über eine Ermächtigung einer Staatsanwältin oder eines Staatsanwaltes beziehungsweise einer Jugendanwältin oder eines Jugendanwaltes verfügen.
-2
+1
 
 § 4.
 
@@ -115,22 +115,28 @@ Die Überweisung mit Antrag ist der beschuldigten Person durch die
 überweisende Strafverfolgungsbehörde anzukündigen.
 1
 
+2
+
+Ermittlungsverfahren: Verordnung
+
+257.110
+
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember
 1997 aufgehoben.
 
-2
+3
+
+Ermittlungsverfahren: Verordnung
 
 Anhang 1
-
-Ermittlungsverfahren. V
 
 257.110
 
 Anhang 1
 
-Zuständigkeit der Kantonspolizei zur Durchführung des
-polizeilichen Ermittlungsverfahrens bei Vergehen
+Zuständigkeit der Kantonspolizei zur Durchführung des polizeilichen
+Ermittlungsverfahrens bei Vergehen
 Erlass
 
 Artikel
@@ -192,7 +198,7 @@ Sprengstoffgesetz (SR 941.41)
 
 1
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Anhang 2
 
@@ -297,18 +303,6 @@ BZG (SR 520.1)
 
 JSD
 
-1
-
-257.110 Anhang 2
-
-Strafprozess Rechtshilfe Opferhilfe
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
 Alkoholgesetz (SR 680)
 
 57 Abs. 3
@@ -321,6 +315,17 @@ rige Verordnungen (SR 741.11
 ff.)
 91
 GWK, EZV
+1
+
+257.110 Anhang 2
+Erlass
+
+Strafprozess Rechtshilfe Opferhilfe
+
+Artikel / §
+
+Zuständige Behörde
+
 96 Ziff. 1 Abs. GWK, EZV
 3 i.V.m. 67
 VRV
@@ -364,8 +369,8 @@ FMedG (SR 810.11)
 
 GD
 
-Transplantationsgesetz (SR
-810.21)
+Transplantationsgesetz
+(SR 810.21)
 
 70
 
@@ -400,7 +405,7 @@ GD
 
 2
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Erlass
 
@@ -467,8 +472,8 @@ AZG (SR 822.21)
 
 WSU
 
-BG über die Heimarbeit (SR
-822.31)
+BG über die Heimarbeit
+(SR 822.31)
 
 12
 
@@ -573,8 +578,8 @@ Fischereigesetz
 
 WSU
 
-BG über das Messwesen (SR
-941.20
+BG über das Messwesen
+(SR 941.20)
 
 21 und 22
 
@@ -588,7 +593,7 @@ PD
 
 4
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Erlass
 
@@ -604,7 +609,7 @@ Zuständige Behörde
 
 JSD
 
-Kantonale Erlasse
+Kantonale Erlasse 1)
 Gesetz betreffend das
 Aufenthaltswesen
 (SG 122.200)
@@ -624,7 +629,7 @@ Baselstädtische OrdEinrichtungen
 nungsbussenverordnung vom 6. Dezember 21 (*) Betreten
 verbotener Orte
 2005 (SG 257.115)
-sind ihre Dienstuni22 (*) Strassenanschläform tragenden Angege
+sind die ihre Dienstuni22 (*,x) Strassenanform tragenden Angeschläge
 hörigen der Kantonspolizei berechtigt, für die 22a Plakatwerbung
 mit einem Stern (*)
 für Alkohol und Tabak
@@ -632,8 +637,22 @@ bezeichneten Übertre- auf privatem Grund
 tungen Bussen bis
 23 (*) Strassenverkehr
 CHF 300 direkt zu
-verhängen und einzu- 24 Unterhalt der Erkassieren.
-schliessungsanlagen
+verhängen und einzu- 24 Unterhalt der Erkassieren. Dasselbe gilt schliessungsanlagen
+für Mitarbeitende des
+x
+Amts für Umwelt und 25 (*, ) Kehrichtabfuhr
+Energie, die durch ihre 26 (*) Verrichten
+Kleidung als solche
+der Notdurft
+gekennzeichnet sind,
+X
+)
+bezeichfür die mit (
+27 (*) öffentliches
+neten Übertretungen.
+Baden
+
+1)
 
 JSD
 JSD
@@ -641,26 +660,17 @@ JSD
 JSD
 JSD, BVD
 JSD
-JSD
+JSD, WSU
 GD
 
 JSD
 BVD
-
-25 Kehrichtabfuhr
-
-WSU
-
-26 (*) Verrichten
-der Notdurft
-
+JSD, WSU
+JSD
 JSD
 
-27 (*) öffentliches
-Baden
-
-JSD
-
+Abschn. „Kantonale Erlasse“ geändert durch RRB vom 31. 1. 2012 (wirksam seit
+1. 7. 2012).
 5
 
 257.110 Anhang 2
@@ -733,7 +743,7 @@ und Demonstrationen
 
 JSD
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Erlass
 
@@ -804,10 +814,19 @@ FD
 
 WSU
 
-54b Umweltschutz
+54b Abs. 2-7 und 9-13
+Umweltschutz
 
-WSU, GD (§ 54b
-Abs. 1 und 14)
+WSU
+
+54b Abs. 8 Umweltschutz (*,x)
+
+JSD, WSU
+
+54b Abs. 1 und 14
+Umweltschutz
+
+GD
 
 7
 
@@ -873,13 +892,13 @@ und Notariat
 JSD, Appellationsgericht (Verfolgung
 durch Aufsichtskommission)
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Erlass
 
-Anhang 2
-
 Artikel / §
+
+Anhang 2
 
 257.110
 
@@ -924,11 +943,11 @@ Wertgegenständen
 
 JSD
 
-76Wertpapierhandel
+76 Wertpapierhandel
 
 WSU
 
-77Wach- und
+77 Wach- und
 Schliessgeschäfte
 
 JSD
@@ -997,9 +1016,9 @@ Hunden
 
 JSD, GD
 
-90 Fischerei
+90 (*,x) Fischerei
 
-WSU
+JSD, WSU
 
 91 Natur- und Landschaftsschutz; Schädlingsbekämpfung
 
@@ -1023,7 +1042,7 @@ Feuerpolizei
 Gebäudeversicherung /
 Abteilung Feuerpolizei
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Erlass
 
@@ -1036,7 +1055,7 @@ Artikel / §
 Zuständige Behörde
 
 Nicht-ärztliche Medizinalberufe- 28
-Verordnung
+Verordnung 2)
 (SG 310.150)
 
 GD
@@ -1047,15 +1066,14 @@ vertretung und Assistenz von
 
 GD
 
-Verordnung betreffend die
-Zahnärzte (SG 310.240)
+Verordnung betreffend die Zahnärzte 3) (SG 310.240)
 
 15
 
 GD
 
 Verordnung betreffend die selbständige Berufsausübung der
-Psychotherapeuten
+Psychotherapeuten 4)
 (SG 310.400)
 
 14 Abs. 2
@@ -1083,7 +1101,7 @@ Chemikalienverordnung
 
 GD
 
-Apothekenverordnung
+Apothekenverordnung 5)
 (SG 349.100)
 
 30
@@ -1121,6 +1139,16 @@ Viehversicherungsgesetz
 
 GD
 
+2)
+
+Diese Verordnung ist aufgehoben.
+Diese Verordnung ist aufgehoben.
+Diese Verordnung ist aufgehoben.
+5)
+Diese Verordnung ist aufgehoben.
+3)
+4)
+
 11
 
 257.110 Anhang 2
@@ -1140,7 +1168,7 @@ Hundegesetz (SG 365.100)
 BVD, JSD, GD, Gemeinden Bettingen
 und Riehen
 
-Tierschutzverordnung
+Tierschutzverordnung 6)
 (SG 365.500)
 
 20
@@ -1177,7 +1205,7 @@ Absenzen- und Disziplinarverordnung der Berufsschulen (SG
 
 ED
 
-Kollektiergesetz
+Kollektiergesetz 7)
 (SG 561.800)
 
 8
@@ -1193,8 +1221,8 @@ Basel (SG 562.320)
 PD
 
 Gesetz über das Hausierwesen, 43
-die Wanderlager, den zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellungen sowie das Trödelund Pfandleihgewerbe (SG
-562.520) 1
+die Wanderlager, den zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellungen sowie das Trödelund Pfandleihgewerbe 8) (SG
+562.520)
 
 JSD
 
@@ -1220,13 +1248,18 @@ Taxigesetz (SG 563.200)
 
 JSD
 
-1
+6)
 
+Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Tierschutzverordnung
+vom 7. 2. 2012.
 Dieses Gesetz ist aufgehoben.
+8)
+Dieses Gesetz ist aufgehoben.
+7)
 
 12
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Anhang 2
 
@@ -1396,7 +1429,7 @@ Gemeinde Riehen
 
 14
 
-Ermittlungsverfahren. V
+Ermittlungsverfahren: Verordnung
 
 Erlass
 
