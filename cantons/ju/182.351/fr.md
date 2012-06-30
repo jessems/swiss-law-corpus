@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "182.351"
 title: "Ordonnance concernant les commissions de conciliation en matière de bail et la consignation du loyer"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/48859/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/48860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9219"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 182.351
 
 Ordonnance
-concernant les commissions de conciliation en matière de
-bail et la consignation du loyer
+concernant les commissions de conciliation en matière
+de bail et la consignation du loyer
 du 9 juillet 1991
 
 Le Gouvernement de la République et Canton du Jura,
-vu la loi fédérale du 15 décembre 1989 modifiant le Code des obligations
-(bail à loyer et bail à ferme)1),
+vu la loi fédérale du 15 décembre 1989 modifiant le Code des
+obligations (bail à loyer et bail à ferme)1),
 vu l'ordonnance fédérale du 9 mai 1990 sur le bail à loyer et le bail à
 ferme d'habitations et de locaux commerciaux (OBLF)2),
 vu l'article 90, alinéa 2, de la Constitution cantonale3),
@@ -39,14 +39,16 @@ commissions
 
 de
 
-Article premier 1 Toutes les communes de la République et Canton du
-Jura doivent disposer d'une commission de conciliation en matière de
-bail (dénommée ci-après "commission de conciliation").
+Article premier 1 Toutes les communes de la République et Canton
+du Jura doivent disposer d'une commission de conciliation en matière
+de bail (dénommée ci-après "commission de conciliation").
 2
 
-Plusieurs communes peuvent se réunir pour former une commission de
-conciliation; une ou plusieurs communes peuvent également se joindre à
-une commission existante, avec l'accord des autorités concernées.
+Plusieurs communes peuvent se réunir pour former une commission
+de conciliation; une ou plusieurs communes peuvent également se
+joindre à une commission existante,
+avec l'accord des autorités
+concernées.
 3
 
 Il est loisible à une commune, en cas de réunion, de renoncer à la
@@ -114,14 +116,15 @@ communes de l'arrondissement en question, les conditions d'éligibilité
 fixées à l'article 6, alinéa 2 ou 4, de la loi sur les droits politiques5).
 Incompatibilité
 
-Art. 6 Les fonctions d'assesseur au Tribunal des baux à loyer et à ferme
-et de membre d'une commission de conciliation sont incompatibles.
+Art. 6 Les fonctions d'assesseur au Tribunal des baux à loyer et à
+ferme et de membre d'une commission de conciliation sont
+incompatibles.
 
 Durée des
 fonctions
 
 Art. 7 1 Les membres et le secrétaire de la commission sont nommés
-pour une durée de quatre ans; ils sont rééligibles.
+pour la législature; ils sont rééligibles.10)
 
 2
 
@@ -129,16 +132,16 @@ pour une durée de quatre ans; ils sont rééligibles.
 
 2
 
-La période de fonctions coïncide avec celle des membres des tribunaux
-des baux à loyer et à ferme.
+La période de fonctions coïncide avec celle des membres des
+tribunaux des baux à loyer et à ferme.
 Fonctions
 obligatoires et
 promesse
 solennelle
 
 Art. 8 1 Pour l'obligation d'assumer la tâche de membre d'une
-commission de conciliation et le refus de nomination, les dispositions de
-la loi sur les communes6) font règle.
+commission de conciliation et le refus de nomination, les dispositions
+de la loi sur les communes6) font règle.
 2
 
 Les membres des commissions de conciliation font la promesse
@@ -152,39 +155,29 @@ sont communiquées au Département de la Justice.
 Publication
 
 Art. 10 Le Département de la Justice publie dans le Journal officiel, au
-début de chaque année, la composition des commissions de conciliation,
-ainsi que leur compétence à raison du lieu.
+début de chaque année, la composition des commissions de
+conciliation, ainsi que leur compétence à raison du lieu.
 
 Surveillance
 
 Art. 11 1 Les commissions de conciliation sont placées sous la
-surveillance de la Cour civile du Tribunal cantonal à laquelle elles font un
-rapport chaque année. Le rapport est également remis au Département
-de la Justice.
+surveillance de la Cour civile du Tribunal cantonal à laquelle elles font
+un rapport chaque année. Le rapport est également remis au
+Département de la Justice.
 2
 
 Semestriellement, les commissions de conciliation établissent, a
 l'intention du Département de la Justice, une statistique des cas qui leur
 sont soumis, en indiquant les motifs invoqués et le sort de chaque
 affaire.
-SECTION 2 : Compétences
+SECTION 2 : Compétences et devoirs des commissions de
 conciliation
 Compétences
 a) Principe
 
-et
-
-devoirs
-
-des
-
-commissions
-
-de
-
 Art. 12 1 Les commissions de conciliation connaissent de toutes les
-contestations entre bailleurs et locataires ou fermiers relatives au contrat
-de bail portant sur une chose immobilière non agricole et ses
+contestations entre bailleurs et locataires ou fermiers relatives au
+contrat de bail portant sur une chose immobilière non agricole et ses
 accessoires.
 2
 
@@ -206,11 +199,11 @@ procédure civile de la République et Canton du Jura8);
 b) pour statuer sur les infractions pénales liées à un litige de sa
 compétence et pour trancher les prétentions civiles qui en découlent
 et font l'objet d'une action civile adhésive;
-c) dans toutes les affaires qui doivent se dérouler selon les règles de la
-procédure sommaire en vertu des articles 327 et suivants du Code de
-procédure civile8) ou de l'article 29, alinéa 2, de la loi instituant le
-Tribunal des baux à loyer et à ferme (requête à fin d'expulsion de
-locataires ou de fermiers);
+c) dans toutes les affaires qui doivent se dérouler selon les règles de
+la procédure sommaire en vertu des articles 327 et suivants du
+Code de procédure civile8) ou de l'article 29, alinéa 2, de la loi
+instituant le Tribunal des baux à loyer et à ferme (requête à fin
+d'expulsion de locataires ou de fermiers);
 d) pour connaître des litiges relatifs aux baux à ferme agricoles.
 
 Transmission du
@@ -232,9 +225,9 @@ chaque partie.
 
 Les commissions de conciliation ont l'obligation de renseigner
 locataires et bailleurs, même indépendamment d'une procédure de
-contestation, en particulier avant la conclusion d'un contrat de bail. Elles
-doivent notamment aider locataires et bailleurs à déterminer si un loyer
-est abusif ou non.
+contestation, en particulier avant la conclusion d'un contrat de bail.
+Elles doivent notamment aider locataires et bailleurs à déterminer si un
+loyer est abusif ou non.
 3
 
 Elles peuvent confier à certains membres ou au secrétaire le soin de
@@ -247,8 +240,8 @@ SECTION 3 : Procédure
 Requête
 
 Art. 16 1 Dans les cas prévus à l'article 12, la procédure est introduite
-par une requête écrite, sommairement motivée, auprès de la commission
-de conciliation.
+par une requête écrite, sommairement motivée, auprès de la
+commission de conciliation.
 
 4
 
@@ -258,15 +251,13 @@ de conciliation.
 
 Les demandes de renseignements (art. 15, al. 2) peuvent être
 adressées soit par écrit, soit verbalement, au secrétaire de la
-commission ou aux membres auxquels la commission a confié le soin de
-donner des renseignements (art. 15, al. 3).
-
+commission ou aux membres auxquels la commission a confié le soin
+de donner des renseignements (art. 15, al. 3).
 3
 
 Les parties peuvent renoncer, par une convention écrite, à porter le
-litige devant la commission de conciliation si le droit fédéral n'impose pas
-une telle procédure.
-
+litige devant la commission de conciliation si le droit fédéral n'impose
+pas une telle procédure.
 Débats
 
 Art. 17 Pour les débats et les délibérations de la commission de
@@ -276,11 +267,13 @@ locataires, ainsi que du secrétaire est nécessaire.
 
 Procès-verbal
 
-Art. 18 Le secrétaire de la commission de conciliation dresse le procèsverbal de l'audience; il y consigne le lieu, la date et l'heure de la séance,
-le nom du président, du secrétaire et des assesseurs présents, les noms
-des parties et les personnes présentes (art. 26, al. 2), les conclusions
-des parties et leur argumentation, ainsi que le résultat de la séance. A la
-demande des parties, il leur est remis une copie du procès-verbal.
+Art. 18 Le secrétaire de la commission de conciliation dresse le
+procès-verbal de l'audience; il y consigne le lieu, la date et l'heure de la
+séance, le nom du président, du secrétaire et des assesseurs présents,
+les noms des parties et les personnes présentes (art. 26, al. 2), les
+conclusions des parties et leur argumentation, ainsi que le résultat de la
+séance. A la demande des parties, il leur est remis une copie du
+procès-verbal.
 
 Conciliation
 
@@ -302,35 +295,36 @@ Une copie de l'accord est remise à chaque partie.
 L'accord vaut transaction judiciaire.
 
 Art. 20 1 En cas d'échec de la conciliation dans un litige portant sur la
-consignation du loyer (art. 259i et 288 CO) ou en matière de congé et de
-prolongation de bail (art. 273 et 300 CO), la commission de conciliation
-rend une décision sur les prétentions des parties.
+consignation du loyer (art. 259i et 288 CO) ou en matière de congé et
+de prolongation de bail (art. 273 et 300 CO), la commission de
+conciliation rend une décision sur les prétentions des parties.
 2
 
 Sa décision rappelle aux parties qu’elles ont le droit de porter le litige
-devant le Tribunal des baux à loyer et à ferme dans un délai de 30 jours.
-3
-
-Le dispositif de la décision est remis par écrit aux parties séance
-tenante.
+devant le Tribunal des baux à loyer et à ferme dans un délai de 30
+jours.
 
 5
 
 182.351
 
+3
+
+Le dispositif de la décision est remis par écrit aux parties séance
+tenante.
 4
 
-Lorsque la commission de conciliation rejette une requête en annulation
-du congé introduite par le locataire, elle se prononce d'office sur la
-prolongation de bail (art. 274e, al. 3, CO).
+Lorsque la commission de conciliation rejette une requête en
+annulation du congé introduite par le locataire, elle se prononce d'office
+sur la prolongation de bail (art. 274e, al. 3, CO).
 Echec de la
 conciliation dans
 les autres cas
 
 Art. 21 En cas d'échec de la conciliation dans les cas autres que ceux
-prévus à l'article 20, la commission de conciliation le constate et rappelle
-à la partie qui persiste dans sa demande qu'elle doit saisir le Tribunal des
-baux à loyer et à ferme dans les 30 jours.
+prévus à l'article 20, la commission de conciliation le constate et
+rappelle à la partie qui persiste dans sa demande qu'elle doit saisir le
+Tribunal des baux à loyer et à ferme dans les 30 jours.
 
 Acquiescement
 ou désistement
@@ -348,20 +342,19 @@ toutes les pièces nécessaires à l'appréciation du litige.
 Pour le surplus, la procédure doit être aussi simple que possible; les
 preuves seront admises dans la mesure où elles sont compatibles avec
 la nécessité de vider rapidement le litige.
-
 Délais
 
 Art. 24 1 La procédure de conciliation doit être menée rapidement.
 2
 
-La séance de conciliation doit avoir lieu dans les 30 jours dès réception
-de la requête.
+La séance de conciliation doit avoir lieu dans les 30 jours dès
+réception de la requête.
 Convocation des
 parties
 
-Art. 25 1 Les parties sont convoquées par lettre recommandée énonçant
-le but de la citation et l'invitation à produire toutes les pièces permettant
-d'apprécier le litige.
+Art. 25 1 Les parties sont convoquées par lettre recommandée
+énonçant le but de la citation et l'invitation à produire toutes les pièces
+permettant d'apprécier le litige.
 2
 
 Lorsque la chose louée sert de logement à la famille et que la
@@ -372,8 +365,8 @@ Comparution
 personnelle et
 représentation
 
-Art. 26 1 En principe, les parties agissent et comparaissent en personne
-devant la commission de conciliation.
+Art. 26 1 En principe, les parties agissent et comparaissent en
+personne devant la commission de conciliation.
 
 6
 
@@ -394,8 +387,8 @@ Défaut du
 requérant
 
 Art. 28 1 Lorsque le requérant fait défaut, une nouvelle audience doit
-être fixée. S'il fait défaut une seconde fois, le requérant est réputé retirer
-sa requête et sera condamné à payer les frais et dépens.
+être fixée. S'il fait défaut une seconde fois, le requérant est réputé
+retirer sa requête et sera condamné à payer les frais et dépens.
 2
 
 Lorsque le requérant comparaît à la seconde audience, la commission
@@ -411,7 +404,6 @@ requérant ne demande un second essai de conciliation.
 A cette seconde audience, la commission de conciliation décide si le
 requis doit être condamné à payer les frais et dépens relatifs à la
 première audience parce que son défaut n'était pas justifié.
-
 SECTION 5 : Frais et dépens; financement
 Gratuité
 
@@ -422,11 +414,9 @@ dépens.
 
 Financement
 
-1
-Art. 31
-L'indemnisation des membres et du secrétaire de la
-commission de conciliation et les autres frais sont pris en charge à parts
-égales par le Canton et la commune concernée.
+Art. 31 1 L'indemnisation des membres et du secrétaire de la
+commission de conciliation et les autres frais sont pris en charge à
+parts égales par le Canton et la commune concernée.
 2
 
 Lorsque plusieurs communes ont créé ensemble une commission de
@@ -434,8 +424,9 @@ conciliation, les frais qui en résultent sont répartis conformément au
 règlement.
 Locaux
 
-Art. 32 Les communes sont tenues de mettre gratuitement à disposition
-les locaux appropriés pour tenir les séances.
+Art. 32
+Les communes sont tenues de mettre gratuitement à
+disposition les locaux appropriés pour tenir les séances.
 
 7
 
@@ -467,10 +458,9 @@ e) la part du loyer que le locataire entend consigner.
 2
 
 La Recette et Administration de district conserve le document ainsi
-établi; elle en remet une copie au locataire qui la joindra à la requête qu'il
-doit adresser à la commission de conciliation pour faire valoir ses droits
-conformément à l'article 259h du Code des obligations.
-
+établi; elle en remet une copie au locataire qui la joindra à la requête
+qu'il doit adresser à la commission de conciliation pour faire valoir ses
+droits conformément à l'article 259h du Code des obligations.
 Versements
 
 Art. 35 1 Le premier loyer consigné est versé à la Recette et
@@ -484,18 +474,18 @@ Communications
 
 Art. 36 La Recette et Administration de district avise le bailleur ou son
 mandataire de chaque versement et communique en tout temps, sur
-demande, au locataire, à la commission de conciliation et au tribunal les
-informations en sa possession relatives à la consignation opérée par le
-locataire.
+demande, au locataire, à la commission de conciliation et au tribunal
+les informations en sa possession relatives à la consignation opérée
+par le locataire.
 
 Sort des loyers
 consignés
 
-Art. 37 1 Lorsque, conformément à l'article 259h, alinéa 2, du Code des
-obligations, les loyers consignés sont acquis au bailleur, la Recette et
-Administration de district les lui verse, sur présentation d'une attestation
-de la commission de conciliation certifiant que le locataire n'a pas
-présenté sa requête en temps utile ou qu'il l'a retirée.
+Art. 37 1 Lorsque, conformément à l'article 259h, alinéa 2, du Code
+des obligations, les loyers consignés sont acquis au bailleur, la Recette
+et Administration de district les lui verse, sur présentation d'une
+attestation de la commission de conciliation certifiant que le locataire
+n'a pas présenté sa requête en temps utile ou qu'il l'a retirée.
 
 8
 
@@ -507,13 +497,12 @@ En cas de transaction ou de décision définitive et exécutoire de la
 commission de conciliation ou du tribunal, les fonds consignés sont
 répartis entre les parties dans les proportions fixées dans la transaction
 ou dans la décision.
-
 CHAPITRE III : Dispositions finales
 Abrogation du
 droit en vigueur
 
-Art. 38 L'ordonnance du 8 octobre 1985 concernant les commissions de
-conciliation et la consignation du loyer est abrogée.
+Art. 38 L'ordonnance du 8 octobre 1985 concernant les commissions
+de conciliation et la consignation du loyer est abrogée.
 
 Entrée en
 vigueur
@@ -527,23 +516,30 @@ Le président : Gaston Brahier
 Le chancelier : Joseph Boinay
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RO 1990 802; RS 220 (art. 253 ss.)
 RO 1990 835; RS 221.213.11
+3)
 RSJU 101
+4)
 RSJU 182.35
+5)
 RSJU 161.1
+6)
 RSJU 190.11
+7)
 RS 220
+8)
 RSJU 271.1
+9)
 Abrogé par le ch. l de l'ordonnance du 1er juillet 2003
+10)
+Nouvelle teneur selon le ch. II de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+2)
 
 9
+
+182.351
+
+10
