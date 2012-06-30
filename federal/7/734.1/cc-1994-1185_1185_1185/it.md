@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Ordinanza del 30 marzo 1994 concernente gli impianti elettrici a corrente debole (Ordinanza sulla corrente debole)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20100101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente gli impianti elettrici a corrente debole
 734.1
 
 (Ordinanza sulla corrente debole)
-del 30 marzo 1994 (Stato 1° gennaio 2010)
+del 30 marzo 1994 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge del 24 giugno 19021 concernente gli impianti elettrici
@@ -47,22 +47,34 @@ c.
 rappresentano un pericolo incombente per l’uomo e l’ambiente oppure
 disturbano in misura notevole altri apparecchi elettrici.
 
-2bis Non si applicano agli impianti militari né agli impianti della protezione civile.3
+2bis Non si applicano:
+
+a.
+
+agli impianti militari e agli impianti della protezione civile;
+
+b.
+
+agli impianti elettrici secondo l’articolo 42 capoverso 1 dell’ordinanza del
+23 novembre 19833 sulle ferrovie.4
+
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
-zioni4 (Dipartimento) o, in casi di minore importanza, l’istanza di controllo (art. 21
+zioni5 (Dipartimento) o, in casi di minore importanza, l’istanza di controllo (art. 21
 LIE) può, su richiesta motivata, autorizzare deroghe a singole disposizioni della
 presente ordinanza, che possono essere osservate solo con grande difficoltà oppure
 ostacolano lo sviluppo tecnico o la protezione dell’ambiente.
-
 RU 1994 1185
 1
 RS 734.0
 2
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 3
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+RS 742.141.1
 4
+Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54). Nuovo testo giusta il n. II 1
+dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+5
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
@@ -78,22 +90,21 @@ Altre prescrizioni
 Salvo disposizioni contrarie della presente ordinanza, sono applicabili:
 a.
 
-l’ordinanza del 30 marzo 19945 sugli impianti elettrici a corrente forte;
+l’ordinanza del 30 marzo 19946 sugli impianti elettrici a corrente forte;
 
 b.
 
-l’ordinanza del 30 marzo 19946 sulle linee elettriche;
+l’ordinanza del 30 marzo 19947 sulle linee elettriche;
 
-c.
+c.8
 
-l’ordinanza del 7 luglio 19337 su l’impianto, l’esercizio e la manutenzione
-delle installazioni elettriche delle ferrovie;
+l’ordinanza del 23 novembre 19839 sulle ferrovie;
 
-d.8 l’ordinanza del 9 aprile 19979 sui prodotti elettrici a bassa tensione (OPBT);
-e.
-
-l’ordinanza del 6 settembre 198910 concernente gli impianti elettrici a bassa
+d.10 l’ordinanza del 9 aprile 199711 sui prodotti elettrici a bassa tensione (OPBT);
+l’ordinanza del 6 settembre 198912 concernente gli impianti elettrici a bassa
 tensione (OIBT);
+
+e.
 
 Art. 3
 
@@ -123,21 +134,23 @@ sizione.
 
 1000 V tensione alternata o i 1500 V tensione continua.
 
-5
 6
 7
 8
 9
 10
+11
+12
 
 2
 
 RS 734.2
 RS 734.31
-[CS 4 880; RU 1957 635, 1989 1834 art. 42 n. 3, 1994 1199 art. 85. RU 1995 1024
-art. 58]
+Nuovo testo giusta il n. II 1 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal
+1° lug. 2012 (RU 2011 6233).
+RS 742.141.1
 Nuovo testo giusta il n. 2 dell’all. all’O del 9 apr. 1997 sui prodotti elettrici a bassa
-tensione (RS 734.26).
+tensione (RU 1997 1016).
 RS 734.26
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4,
 1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
@@ -151,7 +164,7 @@ Corrente debole
 
 capoverso 1 della LIE, normalmente non produce correnti pericolose per le persone o
 per le cose. I cavi a fibre ottiche con guaine conduttrici di elettricità sono considerati
-impianti elettrici a corrente debole.11
+impianti elettrici a corrente debole.13
 11 Impianto elettrico a corrente forte: impianto elettrico per la produzione, la trasformazione, la conversione, il trasporto, la distribuzione e l’utilizzazione dell’elettricità che, secondo l’articolo 2 capoverso 2 della LIE, è alimentato da correnti o nel
 quale si verificano, in caso di perturbazioni prevedibili, correnti che possono mettere
 in pericolo le persone o provocano danni alle cose.
@@ -168,11 +181,11 @@ l’ordinanza non contiene disposizioni si applicano le regole riconosciute dell
 tecnica.
 2 Per regole riconosciute della tecnica si intendono in particolare le norme della
 
-CEI12 e del CENELEC13. In mancanza di norme armonizzate a livello internazionale
-si applicano le norme svizzere14.15
+CEI14 e del CENELEC15. In mancanza di norme armonizzate a livello internazionale
+si applicano le norme svizzere16.17
 3 Se non esistono norme tecniche specifiche, si considerano norme applicabili per
 
-analogia o eventuali istruzioni tecniche delle istanze di controllo.16
+analogia o eventuali istruzioni tecniche delle istanze di controllo.18
 Art. 5
 
 Protezione contro le perturbazioni
@@ -191,18 +204,20 @@ potrebbero perturbare o mettere in pericolo altri impianti elettrici deve inform
 tempo e per iscritto i detentori degli altri impianti, affinché possano essere adottate le
 misure di protezione necessarie.
 
-11
-12
 13
 14
 15
 16
 
+17
+18
+
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 Commissione elettrotecnica internazionale.
 Comitato europeo di normalizzazione elettrotecnica.
 L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro
-informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
+informativo svizzero per norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur
+(www.snv.ch).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 
@@ -218,7 +233,7 @@ perturbazioni inammissibili che si possono eliminare solo con un onere elevato, 
 interessati cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento. Esso consulta prima le istanze di controllo interessate.
 5 Per la compatibilità elettromagnetica si applicano le disposizioni dell’ordinanza del
 
-18 novembre 200917 sulla compatibilità elettromagnetica.18
+18 novembre 200919 sulla compatibilità elettromagnetica.20
 Art. 6
 
 Protezione contro gli incendi
@@ -245,8 +260,8 @@ sia possibile lottare efficacemente contro gli incendi.
 
 2 Sono determinanti le norme dell’Associazione delle assicurazioni cantonali contro
 
-gli incendi19.
-Art. 6a20
+gli incendi21.
+Art. 6a22
 
 Protezione contro la corrosione
 
@@ -265,31 +280,32 @@ dell’ambiente e del paesaggio.
 
 devono osservare le regole della tecnica in particolare le raccomandazioni tecniche
 dell’Unione delle centrali svizzere di elettricità (UCS) sulla protezione delle acque
-durante la costruzione e l’esercizio di impianti elettrici21.
-
-17
-18
+durante la costruzione e l’esercizio di impianti elettrici23.
 
 19
 20
+
 21
+22
+23
 
 4
 
 RS 734.5
 Introdotto dal n. 1 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica
-[RU 1997 1008]. Nuovo testo giusta il n. II 2 dell'all. 3 all'O del 18 nov. 2009 sulla
-compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
+(RU 1997 1008). Nuovo testo giusta il n. II 2 dell'all. 3 all'O del 18 nov. 2009 sulla
+compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 Ottenibili presso: Associazione delle assicurazioni cantonali contro gli incendi,
-Bundesgasse 20, 3011 Berna.
+Bundesgasse 20, 3001 Berna (www.vkf.ch).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-Ottenibili presso: Unione delle centrali svizzere di elettricità (UCS), Zurigo
+Ottenibili presso: Unione delle centrali svizzere di elettricità (UCS), Hirschengraben 33,
+6002 Luzern (www.strom.ch).
 
 734.1
 
 Corrente debole
 
-Art. 822
+Art. 824
 
 Piani generali e obbligo di informazione
 
@@ -307,7 +323,7 @@ avere un interesse motivato.
 vale anche per gli impianti che cessano l’esercizio.
 5 L’istanza di controllo emana direttive per l’allestimento dei piani generali.
 
-Art. 8a23
+Art. 8a25
 
 Obbligo d’approvazione
 
@@ -340,22 +356,22 @@ e.
 
 impianti elettrici a corrente debole stabiliti in zone con pericolo di esplosione;
 
-f.24 impianti elettrici a corrente debole, sempreché si tratti di impianti situati in
+f.26 impianti elettrici a corrente debole, sempreché si tratti di impianti situati in
 zone potette secondo il diritto federale o cantonale.
-2 La procedura d’approvazione è retta dall’ordinanza del 26 giugno 199125 sulla
+2 La procedura d’approvazione è retta dall’ordinanza del 26 giugno 199127 sulla
 procedura d’approvazione dei progetti d’impianti a corrente forte.
 
-22
-23
 24
 25
+26
+27
 
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di
-detta modificazione alla fine del presente testo.
+detta mod. alla fine del presente testo.
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di detta
-modificazione alla fine del presente testo.
+mod. alla fine del presente testo.
 Introdotta dall’art. 19 n. 1 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei piani
-di impianti elettrici (RS 734.25).
+di impianti elettrici (RU 2000 734).
 [RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
 1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]. Vedi ora l’O del 2 feb. 2000
 (RS 734.25).
@@ -419,7 +435,7 @@ Tensioni perturbatrici ammesse
 
 1 Per le parti di un impianto elettrico a corrente debole esposte ai contatti, i valori
 
-limite per le tensioni secondo l’articolo 54 dell’ordinanza del 30 marzo 199426 sugli
+limite per le tensioni secondo l’articolo 54 dell’ordinanza del 30 marzo 199428 sugli
 impianti a corrente forte non devono essere superati.
 2 La tensione fra la terra e le parti di un impianto elettrico a corrente debole protette
 
@@ -429,7 +445,7 @@ unipolare in un impianto ad alta tensione o su un elettrodo d’alta tensione.
 
 batrici è di 60 V effettivi.
 
-26
+28
 
 6
 
@@ -449,8 +465,8 @@ nica fra gli impianti a bassa tensione e gli impianti elettrici a corrente debol
 corrispondere alle regole riconosciute della tecnica, ma almeno a 1, 3 volte la tensione massima possibile.
 2 Se gli impianti elettrici a corrente debole incontrano impianti elettrici a bassa
 tensione negli edifici, la sicurezza elettrica è disciplinata dalle prescrizioni tecniche
-di cui all’articolo 5 dell’ordinanza del 6 settembre 198927 concernente gli impianti
-elettrici a bassa tensione.28
+di cui all’articolo 5 dell’ordinanza del 6 settembre 198929 concernente gli impianti
+elettrici a bassa tensione.30
 
 Art. 12
 
@@ -488,9 +504,9 @@ contro le sovratensioni.
 
 proteggere nel miglior modo possibile le persone e le cose e da non metterle in pericolo quando essi entrano in funzione. Essi devono essere montati in modo che i
 rischi d’incendio siano nei limiti del possibile esclusi.
-27
+29
 
-28
+30
 
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4,
 1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
@@ -509,7 +525,7 @@ Art. 14
 Principio
 
 Salvo disposizioni contrarie della presente sezione, è applicabile l’ordinanza del
-19 dicembre 198329 sulla prevenzione degli infortuni e delle malattie professionali.
+19 dicembre 198331 sulla prevenzione degli infortuni e delle malattie professionali.
 Art. 15
 
 Protezione contro i contatti
@@ -549,7 +565,7 @@ metalliche che si possono toccare.
 mezzo di condutture metalliche dell’acqua o del riscaldamento. Quando queste mancano bisogna posare conduttori di terra speciali. Le linee e i conduttori di terra devono essere parte integrante del collegamento equipotenziale. Il conduttore di terra
 deve avere almeno una sezione di 6 mm2 di un conduttore di rame.
 
-29
+31
 
 8
 
@@ -585,8 +601,8 @@ che dell’acqua risp. la messa a terra di fondazione. Gli elettrodi di terra de
 filo tondo lungo da 10 a 15 m. Essi devono essere posati a una profondità di almeno
 70 cm e, per quanto possibile, in un terreno permanentemente umido; inoltre devono
 essere connessi a un collegamento equipotenziale. Per il resto sono applicabili le
-direttive ASE sugli impianti di parafulmini30.
-3 ...31
+direttive ASE sugli impianti di parafulmini32.
+3 ...33
 
 Art. 20
 
@@ -606,10 +622,11 @@ dell’edificio.
 esterno di parafulmini. Essa può però essere allacciata ai conduttori (p. es. condutture
 dell’acqua e del riscaldamento) se questi sono connessi al collegamento equipotenziale dell’edificio.
 
-30
-31
+32
+33
 
-Ottenibili presso: Associazione svizzera degli elettricisti (ASE), 8320 Fehraltorf
+Ottenibili presso: Associazione svizzera degli elettricisti (ASE), Hintere Bahnhofstrasse
+10, casella postale, 5001 Aarau (www.strom.ch).
 Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 
 9
@@ -618,7 +635,7 @@ Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 
 Energia
 
-Art. 2132
+Art. 2134
 
 Sezione 5: Controllo e manutenzione
 Art. 22
@@ -651,7 +668,7 @@ aggiornati.
 3 I danni e i difetti devono essere eliminati conformemente alla situazione. In caso di
 
 pericolo imminente si devono adottare provvedimenti immediati.
-Art. 22a33
+Art. 22a35
 
 Controlli
 
@@ -689,8 +706,8 @@ Controlli periodici
 
 gono conto delle condizioni esterne, del tipo d’impianto e della sollecitazione elettrica.
 
-32
-33
+34
+35
 
 10
 
@@ -717,7 +734,7 @@ quale data i difetti devono essere eliminati.
 
 tarli su richiesta all’ufficio di controllo.
 
-Sezione 6:34 Emolumenti
+Sezione 6:36 Emolumenti
 Art. 24a
 1 Le
 
@@ -727,30 +744,30 @@ impianti elettrici a corrente debole.
 
 2 Gli emolumenti sono fissati sulla base della sezione 2 dell’ordinanza del 7 dicem-
 
-bre 199235 sull’Ispettorato federale degli impianti a corrente forte e dell’ordinanza
-del 1° luglio 198736 sugli emolumenti dell’UFT.
+bre 199237 sull’Ispettorato federale degli impianti a corrente forte e dell’ordinanza
+del 1° luglio 198738 sugli emolumenti dell’UFT.
 
-Sezione 7:37 Disposizioni finali
+Sezione 7:39 Disposizioni finali
 Art. 25
 
 Abrogazione del diritto previgente
 
 Sono abrogate:
 
-34
-35
 36
 37
 38
 39
+40
+41
 
 a.
 
-l’ordinanza del 5 aprile 197838 sulla corrente debole;
+l’ordinanza del 5 aprile 197840 sulla corrente debole;
 
 b.
 
-l’ordinanza del 1° maggio 197939 relativa alla protezione contro le perturbazioni elettromagnetiche.
+l’ordinanza del 1° maggio 197941 relativa alla protezione contro le perturbazioni elettromagnetiche.
 
 Introdotta dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 RS 734.24
@@ -771,9 +788,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1994.
 
-Disposizioni finali della modificazione dell’8 dicembre 199740
+Disposizioni finali della modificazione dell’8 dicembre 199742
 
-40
+42
 
 12
 
