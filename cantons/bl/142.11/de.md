@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/12825/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/12827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Dezember 2010
+1. Juli 2012
 
 142.11
 
@@ -84,45 +84,24 @@ Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006
 Ergänzung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 
-86 - 1.1.2011
+89 - 1.9.2012
 
 2
 
 142.11
 
-2. Umsetzung der Gleichstellung in der Direktion sowie Beratung und Unterstützung dazu in der übrigen kantonalen Verwaltung und gegenüber
-Dritten,
-e.1 im Bereich der Informatik:
-1. Erarbeitung der Grundsätze für den Einsatz der Informatik,
-2. Koordination des Einsatzes und der Beschaffung der Informatik-Mittel,
-3. Koordination der Informatik-Ausbildung,
-4. Erbringen von Querschnittsdienstleistungen in Zusammenarbeit mit den
-Direktionen (insbesondere Betrieb des Kantonsnetzes, des Mailsystems
-usw.)
-f. im Bereich des Gemeindewesens:
-1. Erarbeitung der Grundsätze für das Verhältnis zu den Gemeinden,
-2. Aufsicht über die Gemeinden,
-3. Durchführung des Finanzausgleichs unter den Gemeinden,
-g.2 im Bereich der Statistik:
-1. Vollzug der kantonalen Statistikaufgaben,
-2. Vollzug von Bundesstatistiken,
-h.3 im Bereich der Sozialhilfe:
-1. Erarbeitung der Grundsätze für die Sozialhilfepolitik,
-2. Aufsicht über die kommunalen Sozialhilfebehörden,
-3. Vollzug der kantonalen Sozialhilfeaufgaben.
-i. im Bereich des Kirchenwesens:
-1. W ahrnehmung der rechtlichen und repräsentativen Aufgaben bei den
-Kirchen,
-2. Ausrichtung der Kirchensteuern und der Beiträge an die Landeskirchen,
-3. Vermittlung zwischen den Landeskirchen,
-4. Mitwirkung bei der Verwaltung der Stiftung "Kirchen- und Schulgut".
-k. ...4
-l.5 im Bereich der Medienpolitik:
-1. Erarbeitung der Grundsätze für die Medienpolitik
-2. Koordination und Unterstützung der Medienpolitik,
-m.6 im Bereich des Luftverkehrs:
-1. Erarbeitung, Koordination und Umsetzung der Luftverkehrspolitik,
-2. Vertretung des Kantons im Flughafen Basel-Mülhausen.
+e.4
+
+f.
+
+g.5
+
+h.6
+
+i.
+
+k.
+l.8
 
 1
 2
@@ -130,49 +109,110 @@ m.6 im Bereich des Luftverkehrs:
 4
 5
 6
+7
+8
 
+2.5 Beratung und Unterstützung der Direktionen, der Gerichte und Dritten
+beim Vollzug
+3.2 Koordination und Monitoring,
+4.3 Entwicklung von Programmen und Massnahmen zur Förderung der
+Gleichstellung durch Dritte.
+im Bereich der Informatik:
+1. Erarbeitung der Grundsätze für den Einsatz der Informatik,
+2. Koordination des Einsatzes und der Beschaffung der Informatik-Mittel,
+3. Koordination der Informatik-Ausbildung,
+4. Erbringen von Querschnittsdienstleistungen in Zusammenarbeit mit den
+Direktionen (insbesondere Betrieb des Kantonsnetzes, des Mailsystems
+usw.)
+im Bereich des Gemeindewesens:
+1. Erarbeitung der Grundsätze für das Verhältnis zu den Gemeinden,
+2. Aufsicht über die Gemeinden,
+3. Durchführung des Finanzausgleichs unter den Gemeinden,
+im Bereich der Statistik:
+1. Vollzug der kantonalen Statistikaufgaben,
+2. Vollzug von Bundesstatistiken,
+im Bereich der Sozialhilfe:
+1. Erarbeitung der Grundsätze für die Sozialhilfepolitik,
+2. Aufsicht über die kommunalen Sozialhilfebehörden,
+3. Vollzug der kantonalen Sozialhilfeaufgaben.
+im Bereich des Kirchenwesens:
+1. W ahrnehmung der rechtlichen und repräsentativen Aufgaben bei den
+Kirchen,
+2. Ausrichtung der Kirchensteuern und der Beiträge an die Landeskirchen,
+3. Vermittlung zwischen den Landeskirchen,
+4. Mitwirkung bei der Verwaltung der Stiftung "Kirchen- und Schulgut".
+...7
+im Bereich der Medienpolitik:
+1. Erarbeitung der Grundsätze für die Medienpolitik
+2. Koordination und Unterstützung der Medienpolitik,
+
+Fassung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+Ergänzung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+Ergänzung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Fassung vom 17. Juni 2008 (GS 36.693), in Kraft seit 1. September 2008.
 Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
 Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
-Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 
 3
 
 142.11
 
-n.7 im Bereich der Beteiligungen
+m. ...9
+n.2 im Bereich der Beteiligungen
 1. Steuerung und Koordination des Beteiligungsportfolio,
 2. Beratung und Unterstützung des Regierungsrates und der Fachdirektionen.
-o.2 im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
+3
+o. im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
 Bewilligungen, Aufsicht und Vollzug.
+p.4 im Bereich des Registerwesens:
+1. Aufsicht über die Einwohnerregister,
+2. Betrieb des kantonalen Personenregisters.
 §2
 Gliederung
 1
 Die Direktion umfasst folgende Dienststellen:
-a.3 Generalsekretariat
+a.5 Generalsekretariat
 b. Finanzverwaltung
 c. Steuerverwaltung
 d. Personalamt
-e. ...4
+e. ...6
 f. Statistisches Amt
-g. Kantonales Sozialamt5
-2 6
+g. Kantonales Sozialamt7
+2 8
 
 Die Direktion umfasst folgende Fachstellen:
 a. Die Fachstelle für Gleichstellung von Frau und Mann
-b. ...7
-3 8
+b. ...9
+3
 
-Der Direktion ist administrativ die Finanzkontrolle zugeordnet.
+...10
 Der Direktion sind zugeordnet:
 a. die Sozialversicherungsanstalt Basel-Landschaft
 b. die Basellandschaftliche Pensionskasse
 c. die Basellandschaftliche Gebäudeversicherung
 d. die Basellandschaftliche Kantonalbank
 
-4 9
+4 11
+
+1 Aufgehoben am 19. Juni 2012 (GS 37.969), mit Wirkung ab 1. Juli 2012.
+2 Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
+3 Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
+4 Ergänzung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+5 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+6 Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
+7 Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
+8 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+9 Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
+10 Aufgehoben am 19. Juni 2012 (GS 37.969), mit Wirkung ab 1. Juli 2012.
+11 Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+
+89 - 1.9.2012
+
+4
+
+142.11
 
 §3
 Führung
@@ -183,33 +223,7 @@ Hilfe von Leistungsaufträgen.
 Sie bzw. er kann Pflichtenhefte für die Dienstellenleiterinnen und Dienststellenleiter erlassen und den Aufgabenkreis der Dienststellen umschreiben.
 3
 Die Dienststellenleiterinnen und Dienststellenleiter können Pflichtenhefte für die
-Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der Ein1
-2
-3
-4
-5
-6
-7
-8
-9
-
-Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
-Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
-Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
-Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
-Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-
-86 - 1.1.2011
-
-4
-
-142.11
-
-heiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises
+Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der Einheiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises
 bedürfen der Genehmigung der Direktion.
 4
 Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
@@ -217,13 +231,34 @@ Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär1
 wahrgenommen.
 §4
 Verfügungskompetenz
-1
 Die Dienstellenleiterin oder der Dienststellenleiter ist zur Unterzeichnung der
 Verfügungen zuständig, die im Rahmen des Aufgabenbereichs der Dienststelle
 zu erlassen sind.
 2
 Sie bzw. er kann in bestimmten Aufgabenbereichen die Verfügungskompetenz
 an Einheiten delegieren. Die Delegation bedarf der Genehmigung der Direktion.
+
+5
+
+142.11
+
+d. für die Mitarbeitenden an geschützten Arbeitsplätzen: die Dienststellenleiterin
+oder der Dienststellenleiter des Personalamtes und die Leiterin oder der
+Leiter des Aufgabenbereichs geschützte Arbeitsplätze;
+e. für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbeiterin oder ein Mitarbeiter des Aufgabenbereichs Berufsbildung im Generalsekretariat;
+f. für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben
+b und c.
+2
+Zur zweiten Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer
+Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist.1
+2 bis
+Anträge der Anstellungsbehörde an den Regierungsrat stellt die Direktionsvorsteherin oder der Direktionsvorsteher.2
+3
+Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder den
+Mitarbeiter unterzeichnet.
+
+1
+
 § 52
 Grundsätze zur Einnahmen- und Ausgabenkompetenz
 Die Kostenstellen- resp. Projektverantwortlichen sind für die in ihrem Bereich
@@ -234,16 +269,27 @@ Die Direktionsvorsteherin bzw. der Direktionsvorsteher regelt die Kompetenzen
 beim Abschluss von Verträgen.
 1
 
-5
+§6
+Anstellungsbehörden3
+Anstellungsbehörden sind:
+a. für die Mitarbeitenden der zweiten Führungsstufe: die Generalsekretärin oder
+der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
+b. für die Mitarbeitenden des Generalsekretariats: die Direktionsvorsteherin oder
+der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretär;
+c. für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter oder eine von ihr
+bzw. ihm bestimmte Person der zweiten Führungsstufe der Dienststelle;
 
-142.11
+1 4
 
-Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist.1
-2 bis
-Anträge der Anstellungsbehörde an den Regierungsrat stellt die Direktionsvorsteherin oder der Direktionsvorsteher.2
+1
+2
 3
-Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder den
-Mitarbeiter unterzeichnet.
+4
+
+Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
+Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
+Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
+Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
 
 B.
 
@@ -259,84 +305,56 @@ c. ...5
 d. Steuererlass
 e. Stabsstelle Gemeinden
 f.6 Zentrale Informatikdienste
-g.7 Finanz- und Volkswirtschaft
+g. ...7
 2
 
-§6
-Anstellungsbehörden3
-1 4
-Anstellungsbehörden sind:
-a. für die Mitarbeitenden der zweiten Führungsstufe: die Generalsekretärin oder
-der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
-b. für die Mitarbeitenden des Generalsekretariats: die Direktionsvorsteherin oder
-der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretär;
-c. für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter oder eine von ihr
-bzw. ihm bestimmte Person der zweiten Führungsstufe der Dienststelle;
-d. für die Mitarbeitenden an geschützten Arbeitsplätzen: die Dienststellenleiterin
-oder der Dienststellenleiter des Personalamtes und die Leiterin oder der
-Leiter des Aufgabenbereichs geschützte Arbeitsplätze;
-e. für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbeiterin oder ein Mitarbeiter des Aufgabenbereichs Berufsbildung im Generalsekretariat;
-f. für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben
-b und c.
-2
+...8
 
-1
-2
-3
-4
-
-Zur zweiten Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer
-Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
-Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
-Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
-Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
-
-Dem Generalsekretariat8 ist administrativ die Fachstelle für Gleichstellung von
-Frau und Mann unterstellt. Die Aufgaben der Fachstelle richten sich nach der
-Verordnung vom 22. November 1988 9 über das Büro für die Gleichstellung von
-Frau und Mann.
-§ 810
-Finanzverwaltung
-Die Finanzverwaltung ist wie folgt gegliedert:
-a. Zentrales Finanz- und Rechnungswesen
-b. Finanzplanung und Controlling
-
-1
-
-2
-
-Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen
-aus.11
-§9
-1 12
-
-Steuerverwaltung
-Die Steuerverwaltung ist wie folgt gegliedert:
-
+§ 7a9
+Fachstelle für Gleichstellung von Frau und Mann
+Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat
+administrativ unterstellt. Die Aufgaben der Fachstelle richten sich nach dem
+Einführungsgesetz vom 27. November 199710 zum Gleichstellungsgesetz (EG
+GlG) sowie nach den dazugehörigen Verordnungen.
 1 Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
 2 Ergänzung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
 3 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
 4 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
 5 Aufgehoben am 23. September 2008 (GS 36.781), rückwirkend ab 1. Juli 2008.
 6 Ergänzung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-7 Ergänzung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
-8 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-9 GS 29.748, SGS 142.53
-10 Fassung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
-11 Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
-12 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+7 Aufgehoben am 19. Juni 2012 (GS 37.969), mit Wirkung ab 1. Juli 2012.
+8 Aufgehoben am 19. Juni 2012 (GS 37.969), mit Wirkung ab 1. Juli 2012.
+9 Ergänzung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+10 GS 33.91, SGS 108
 
-86 - 1.1.2011
+89 - 1.9.2012
 
 6
 
 142.11
 
+§ 81
+Finanzverwaltung
+1
+Die Finanzverwaltung ist wie folgt gegliedert:
+a. Zentrales Finanz- und Rechnungswesen
+b. Finanzplanung und Controlling
+c.2 Finanz- und Volkswirtschaft
+2
+Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen
+aus.3
+
+§9
+Steuerverwaltung
+1 4
+Die Steuerverwaltung ist wie folgt gegliedert:
 a. Natürliche Personen 1:
 1. Selbständigerwerbende I
 2. Selbständigerwerbende II
 3. Unselbständigerwerbende
-b. Natürliche Personen 2
+4.5 Unselbständigerwerbende/Selbständigerwerbende
+6
+b. Natürliche Personen 2 (inkl. Verrechnungssteuer)
 c. Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern)
 d. Juristische Personen
 e. Revisorat
@@ -346,48 +364,28 @@ f. Logistik:
 3. Registraturen
 4. Informatik
 g. Spezialsteuern
-h.1 Steuerbezug
+h.7 Steuerbezug
 1. Service Center
 2. Inkasso
 3. Buchhaltung
 4. Verlustscheinbewirtschaftung
 i. Quellensteuer
-2
-3
-
-Der Steuerverwaltung ist als Stabsstelle ein Rechtsdienst zugeordnet.
-...2
-
-§ 10 3
-Personalamt
-Das Personalamt ist wie folgt gegliedert:4
-a. Personalentwicklung und Lehrlingswesen
-b. Lohnwesen, Anwendung und Controlling
-c. Personalrecht
-d. Administration: Insertionen und Kurswesen
-e. Geschützte Arbeitsplätze und Rechnungswesen
-f.5 Lohnbüro
-§ 116
-
-1
-2
-3
-4
-5
-6
-
-Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
-Aufgehoben am 2. November 2010 (GS 37.238), mit Wirkung ab 1. Dezember 2010.
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
 
 7
+3
 
 142.11
+...1
 
-§ 12 1
+§ 10 2
+Personalamt
+Das Personalamt ist wie folgt gegliedert:
+a. Personalmanagement
+b. Personalsysteme und Lohnverarbeitung
+c. Personalhonorierung
+d. Personalrecht
+§ 113
+§ 12 4
 Statistisches Amt
 Das Statistische Amt ist wie folgt gegliedert:
 a. Statistik:
@@ -399,30 +397,37 @@ b. Gemeindefinanzen:
 1. Passation von Voranschlägen und Rechnungen,
 2. Berechnung und Durchführung des Finanzausgleichs,
 3. Vollzug des Ausgleichsfonds.
-§ 13 2
+c. Registerwesen: Fachstelle kantonales Personenregister
+§ 13 5
 Kantonales Sozialamt
 Das Kantonale Sozialamt ist in folgende Abteilungen gegliedert:
-a.3 Sozialhilfe,
-b.4 Unterhaltsbeiträge,
+a.6 Sozialhilfe,
+b.7 Unterhaltsbeiträge,
 c. Koordination Asyl,
 d. Rechtsdienst,
 e. Finanz- und Rechnungswesen.
 
-C.
+2
 
-Schlussbestimmungen
+Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst
+als Stabsstellen unterstellt.8
+1
+2
+3
+4
+5
+6
+7
+8
 
-§ 14
-Änderung bisherigen Rechts
-Die Verordnung vom 17. Januar 1989 5 über die verfahrensleitenden Instanzen im
-Beschwerdeverfahren wird wie folgt geändert: ...6
-§ 15
-Aufhebung bisherigen Rechts
-Die Dienstordnung vom 23. Oktober 1984 7 der Finanz- und Kirchendirektion wird
-aufgehoben.
-§ 16
-Inkrafttreten
-Diese Dienstordnung tritt am 1. Januar 2000 in Kraft.
+Fassung vom 23. September 2008 (GS 36.781), rückwirkend in Kraft seit 1. Juli 2008.
+Ergänzung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+Ergänzung vom 2. Juni 2009 (GS 36.1140), in Kraft seit 1. Juli 2009.
+Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+Ergänzung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+Fassung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
+Fassung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
 
 1
 2
@@ -432,12 +437,38 @@ Diese Dienstordnung tritt am 1. Januar 2000 in Kraft.
 6
 7
 
+Aufgehoben am 2. November 2010 (GS 37.238), mit Wirkung ab 1. Dezember 2010.
+Fassung vom 19. Juni 2012 (GS 37.969), in Kraft seit 1. Juli 2012.
+Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
 Fassung vom 17. Juni 2008 (GS 36.693), in Kraft seit 1. September 2008.
 Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
 Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
 Fassung vom 2. November 2010 (GS 37.238), in Kraft seit 1. Dezember 2010.
+
+89 - 1.9.2012
+
+8
+C.
+
+142.11
+Schlussbestimmungen
+
+§ 14
+Änderung bisherigen Rechts
+Die Verordnung vom 17. Januar 1989 1 über die verfahrensleitenden Instanzen im
+Beschwerdeverfahren wird wie folgt geändert: ...2
+§ 15
+Aufhebung bisherigen Rechts
+Die Dienstordnung vom 23. Oktober 1984 3 der Finanz- und Kirchendirektion wird
+aufgehoben.
+§ 16
+Inkrafttreten
+Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
+
+1
+2
+3
+
 GS 30.6, SGS 175.15
 GS 33.1001
 GS 28.718, SGS 142.11
-
-86 - 1.1.2011
