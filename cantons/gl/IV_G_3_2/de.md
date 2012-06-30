@@ -1,275 +1,614 @@
 ---
 jurisdiction: "GL"
 number: "IV G/3/2"
-title: "Vollziehungsgesetz zum eidgenössischen Tierschutzgesetz"
+title: "Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37505/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/37507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7419"
 format: "pdf"
 ---
 
 IV G/3/2
-Vollziehungsgesetz zum eidgenössischen
-Tierschutzgesetz
-(Vom 5. Mai 1985)
-(Genehmigt vom BR am 11. Juli 1985)
+Einführungsgesetz zum Tierschutzgesetz und zum
+Tierseuchengesetz
+(Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG)
+Vom 6. Mai 2012 (Stand 1. Juli 2012)
 
-Die Landsgemeinde,
-gestützt auf Artikel 36 des Tierschutzgesetzes vom 9. März 1978 (TSchG),
-beschliesst:
+(Erlassen von der Landsgemeinde am 6. Mai 2012)
 
-I. Organisation
+1. Allgemeine Bestimmungen
 Art. 1
-Vollzugsorgane
-Das Tierschutzgesetz vom 9. März 1978 (TSchG) und die Tierschutzverordnung vom 27. Mai 1981 (TSchV) werden durch folgende Organe vollzogen:
-1. den Regierungsrat
-2. das Departement für Volkswirtschaft und Inneres, das Departement für
-Finanzen und Gesundheit, das Departement für Sicherheit und Justiz und
-das Departement für Bau und Umwelt
-3. den Kantonstierarzt
-4. die Kantons-, Jagd- und Fischereipolizei
-5. die Aufsichtskommission für Tierversuche
-6. die Bezirkstierärzte
-7. die Fleischkontrolleure
-8. die Gemeinderäte, bzw. die von ihnen beauftragten Organe.
+
+Zweck und Geltungsbereich
+
+1
+
+Dieses Gesetz bezweckt den Schutz der Gesundheit von Mensch und Tier
+sowie die Wahrung der Würde des Tieres.
+2
+Es regelt namentlich den Vollzug der eidgenössischen Tierschutz- und der
+eidgenössischen Tierseuchengesetzgebung sowie die Ausübung von Tiergesundheitsberufen. Es enthält zudem Bestimmungen über die Hundehaltung, die auch dem Schutz vor gefährlichen Hunden dienen.
 Art. 2
-Oberaufsicht, Aufsichtskommission
+
+Vorbehaltene Gesetzgebungen
+
 1
 
-Der Regierungsrat hat die Oberaufsicht über den Vollzug im Kanton.
-Er wählt im Bedarfsfall eine Aufsichtskommission für Tierversuche und legt
-deren Aufgaben fest.
-2
+Vorbehalten bleiben namentlich die Gesetzgebungen betreffend der Jagd
+und der Fischerei, des Naturschutzes sowie der Lebensmittelsicherheit.
 
+2. Organisation
 Art. 3
-Aufsicht
-Die Departemente gemäss Artikel 1 Ziffer 2 üben die unmittelbare Aufsicht
-über die kantonalen Vollzugsorgane aus.
+
+Aufgaben von Kanton und Gemeinden
+
+1
+
+Die sich aus diesem Gesetz ergebenden Aufgaben obliegen grundsätzlich
+dem Kanton.
+2
+Die Gemeinden erfüllen die ihnen durch Gesetz und Verordnung im Einzelnen zugewiesenen Aufgaben.
+3
+Die kantonalen Vollzugsorgane können bei der Erfüllung der eigenen Aufgaben in aussergewöhnlichen Fällen die Gemeinden zur Unterstützung beiziehen. Ihr Aufwand wird entschädigt. Der Regierungsrat regelt die Einzelheiten.
 Art. 4
-Kantonstierarzt
-Der Kantonstierarzt vollzieht die Tierschutzgesetzgebung und erteilt Bewilligungen, soweit nichts anderes bestimmt ist.
-7. 5. 2006 – 30/31
+
+Kantonale Vollzugsorgane
+
+1
+
+Kantonale Vollzugsorgane sind namentlich:
+a.
+der Regierungsrat;
+b.
+das zuständige Departement;
+c.
+der Kantonstierarzt oder die Kantonstierärztin.
+2
+Die weiteren Vollzugsorgane werden durch spezielle Bestimmungen dieses
+Gesetzes sowie durch die Vollzugsbestimmungen bezeichnet.
+
+SBE XII/4 289
 
 1
 
 IV G/3/2
-
-Eidg. Tierschutzgesetz – VG
-
 Art. 5
-Departement für Volkswirtschaft und Inneres
+
+Regierungsrat
+
 1
 
-Das Departement für Volkswirtschaft und Inneres vollzieht die Artikel
-12 – 26 TSchV (Haustiere). Überdies ist es zuständig für die Genehmigung
-der Zeitpläne gemäss Artikel 73 Absatz 2 TSchV und überwacht die Durchführung der notwendigen Anpassungen gemäss Artikel 73 und 76 Absatz 2
-TSchV hinsichtlich der landwirtschaftlichen Nutztierhaltung.
-2 Gesuche um Bewilligung des Verkaufs von serienmässig hergestellten Aufstallungssystemen und Stalleinrichtungen sind an das Bundesamt für Veterinärwesen zu richten (Art. 27 und 28 TSchV).
+Dem Regierungsrat obliegt die Oberaufsicht über den Vollzug. Er erlässt
+die notwendigen Vollzugsbestimmungen zum eidgenössischen Recht und
+zu diesem Gesetz.
 Art. 6
-Jagd- und Fischereipolizei
-Die kantonale Jagd- und Fischereipolizei vollzieht die Vorschriften der Tierschutzgesetzgebung, welche die Jagd und Fischerei betreffen.
-Art. 7
-Kantonspolizei
-Die Kantonspolizei überprüft, insbesondere durch die Organe der Verkehrspolizei, Transportmittel und Transportbehälter, welche für die Beförderung
-von Tieren verwendet werden, auf ihre Übereinstimmung mit den Vorschriften des Tierschutz- und Strassenverkehrsrechtes.
-Art. 8
-Aufsichtskommission für Tierversuche
-1 Die Aufsichtskommission für Tierversuche überprüft Versuchstierhaltungen
-und die Durchführung von Tierversuchen selbstständig oder auf Antrag des
-Kantonstierarztes.
-2
-Sie berät den Kantonstierarzt in den mit Tierversuchen zusammenhängenden Fragen.
 
-Art. 9
-Bezirkstierärzte
-Die Bezirkstierärzte unterstützen die übrigen Vollzugsorgane.
-Art. 10
-Fleischkontrolleure
-Die Fleischkontrolleure überprüfen in der Regel den Zustand der Tiere beim
-Eintreffen im Schlachtbetrieb und überwachen den Auslad, die Haltung, das
-Treiben, die Betäubung und das Entbluten der Tiere.
-2
+Zuständiges Departement
 
-Eidg. Tierschutzgesetz – VG
-
-IV G/3/2
-
-Art. 11
-Gemeinderäte
-Die Gemeinderäte oder die von ihnen beauftragten Organe überwachen die
-Haustierhaltung, schreiten ein bei starker Vernachlässigung oder völlig
-unrichtiger Haltung von Haustieren und genehmigen den Zeitplan für Anpassungen (Art. 73 Abs. 2 TSchV), soweit für diese Aufgaben nicht das Departement für Volkswirtschaft und Inneres zuständig ist. Überdies unterstützen
-sie die übrigen Vollzugsorgane bei ihren Aufgaben.
-Art. 12
-Meldepflicht
-Alle Vollzugsorgane melden den zuständigen Stellen auch Vorfälle und Feststellungen, welche nicht in den eigenen Bereich fallen.
-
-II. Tierpfleger
-Art. 13
-1 Der Kantonstierarzt überwacht Ausbildung und Ausübung des Tierpflegerberufs. Er entscheidet auch über Gesuche um Anerkennung als Ausbildungsbetrieb und von Ausbildungskursen für Tierpfleger. Zudem kann er
-geeigneten Personen die Bewilligung zur ausnahmsweisen Ausübung der
-einem Tierpfleger vorbehaltenen Tätigkeit erteilen.
-2 Das Departement für Volkswirtschaft und Inneres erteilt den Fähigkeitsausweis für Tierpfleger.
-
-III. Ausbildung von Jagdhunden
-Art. 14
-Die kantonale Jagdpolizei vollzieht die Vorschriften über die Ausbildung von
-Jagdhunden. Sie bewilligt die Kunstbaue zum Abrichten und Prüfen von
-Bodenhunden.
-
-IV. Bewilligung von Wildtierhaltungen
-Art. 15
-1 Gesuche für die Bewilligung von gewerbsmässigen und privaten Wildtierhaltungen sind beim Kantonstierarzt einzureichen. Dieser erteilt die Bewilligung nach Artikel 43 TSchV im Einvernehmen mit dem Departement für Bau
-und Umwelt und dem Departement für Sicherheit und Justiz sowie dem zuständigen Gemeinderat.
-2 Wesentliche Änderungen am Tierbestand oder an Bauten sind dem Kantonstierarzt im Voraus zu melden.
-3
-Er entscheidet, ob eine neue Bewilligung erforderlich ist.
-
-7. 5. 2006 – 30/31
-
-3
-
-IV G/3/2
-
-Eidg. Tierschutzgesetz – VG
-
-4 Der
-
-Kantonstierarzt überprüft die gewerbsmässigen Wildtierhaltungen
-mindestens einmal jährlich.
-
-V. Tierbestandeskontrollen
-Art. 16
-Grundsatz
 1
 
-Für Wildtierhaltungen, Tierhandlungen und Versuchstierhaltungen sind Tierbestandeskontrollen zu führen. Diese haben Angaben zu enthalten über:
-1. Art und Anzahl der gehaltenen Tiere mit Ausnahme von Süsswasserfischen und Futtertieren;
-2. Datum des Erwerbes oder der Geburt der Tiere;
-3. Datum der Abgabe oder des Todes der Tiere;
-4. Herkunft und Abnehmer der Tiere;
-5. Todesursache, soweit bekannt.
-2 Die Tierbestandeskontrolle ist zwei Jahre über das Datum der Abgabe
-oder des Todes der darin aufgeführten Tiere aufzubewahren und auf Verlangen vorzuweisen.
+Das zuständige Departement übt die unmittelbare Aufsicht über den Vollzug aus. Es ist zudem nach Massgabe dieses Gesetzes und der Vollzugsbestimmungen selber im Vollzug tätig.
+Art. 7
+
+Kantonstierarzt oder Kantonstierärztin
+
+1
+
+Der Kantonstierarzt oder die Kantonstierärztin vollzieht die Tierschutz- und
+Tierseuchengesetzgebung sowie die weiteren Vorschriften dieses Gesetzes,
+soweit das Bundesrecht oder dieses Gesetz und seine Vollzugsbestimmungen keine andere Zuständigkeit vorsehen.
+Art. 8
+
+Datenaustausch
+
+1
+
+Die Organe zum Vollzug der Landwirtschaftsgesetzgebung und die Organe
+zum Vollzug der Tierschutzgesetzgebung und der Tierseuchengesetzgebung
+sind berechtigt, die bei ihnen vorhandenen Daten betreffend Landwirtschaftsbetriebe, Tierschutz und Tiergesundheit gegenseitig auszutauschen.
+Die Daten können mittels Abrufverfahren zugänglich gemacht werden.
+
+3. Tierschutz
+Art. 9
+
+Kantonale Fachstelle
+
+1
+
+Der Kanton führt die Fachstelle für Tierschutz unter der Verantwortung des
+Kantonstierarztes oder der Kantonstierärztin gemäss der eidgenössischen
+Tierschutzgesetzgebung.
+Art. 10
+1
+
+Kommission für Tierversuche
+
+Der Regierungsrat bestellt im Bedarfsfall die kantonale Kommission für
+Tierversuche. Er kann stattdessen mit anderen Kantonen die Führung einer
+gemeinsamen Kommission vereinbaren.
+2
+Die Kommission für Tierversuche erfüllt die in der eidgenössischen Tierschutzgesetzgebung bestimmten Aufgaben und berät die Fachstelle bei
+Fragen im Zusammenhang mit Tierversuchen.
+
+2
+
+IV G/3/2
+Art. 11
+
+Tierschutzaufgaben der Gemeinden
+
+1
+
+Das Vorgehen der Gemeinden bei der Behandlung von Baugesuchen für
+Tierunterkünfte und Tiergehege, bei welchen Anforderungen der eidgenössischen Tierschutzgesetzgebung zu berücksichtigen sind, richtet sich nach
+der Raumentwicklungsgesetzgebung.
+Art. 12
+
+Umgang mit Tieren
+
+1
+
+Die Anforderungen an den Umgang mit Tieren richten sich nach der eidge nössischen Tierschutzgesetzgebung.
+Art. 13
+
+Wildtierhaltung und Handel mit Tieren
+
+1
+
+Die Bewilligung für gewerbsmässige Wildtierhaltungen und für den
+gewerbsmässigen Handel mit Tieren kann nach Massgabe der eidgenössischen Tierschutzverordnung von der Entrichtung einer Kaution abhängig gemacht werden. Der Regierungsrat regelt die Einzelheiten.
+Art. 14
+
+Massnahmen bei Weidezäunen
+
+1
+
+Ausserhalb der Weidesaison müssen Stacheldraht abgelegt und Elektronetze entfernt werden.
+2
+Während der Weidesaison sind Elektronetze fachmännisch zu unterhalten
+und bei Nichtgebrauch zu entfernen.
+3
+Bei Festzäunen um unbenützte Weiden müssen während der Winterzeit
+Wilddurchgänge geschaffen werden.
+Art. 15
+
+Meldepflicht beim Tierschutz
+
+1
+
+Die kantonalen Vollzugsorgane im Anwendungsbereich dieses Gesetzes,
+die Kantonspolizei, die Gemeinden sowie die Tierärzte und Tierärztinnen
+sind verpflichtet, der Kantonalen Fachstelle alle für den Tierschutz bedeutsamen Feststellungen und Vorfälle zu melden. Vorbehalten bleiben die Meldepflichten nach eidgenössischem Recht.
+
+4. Tierseuchen
+Art. 16
+
+Kantonaler Veterinärdienst
+
+1
+
+Der Kanton führt den Veterinärdienst unter der Verantwortung des
+Kantonstierarztes oder der Kantonstierärztin gemäss der eidgenössischen
+Tierseuchengesetzgebung.
+
+3
+
+IV G/3/2
 Art. 17
-a. bei Tierhandlungen
-Bei Tierhandlungen beschränkt sich die Tierbestandeskontrolle auf:
-1. Wildtiere, die nach Artikel 39 und 40 TSchV nur mit Bewilligung gehalten
-werden dürfen;
-2. Hunde und Katzen;
-3. Papageien und Sittiche.
+
+Tierseuchenaufgaben der Gemeinden
+
+1
+
+Den Gemeinden obliegen folgende Aufgaben:
+a.
+die Sammlung und Entsorgung der auf ihrem Gebiet anfallenden Tierkörper;
+b.
+die Errichtung und der Betrieb von Tierkörpersammelstellen alleine
+oder im Gemeindeverbund;
+c.
+die Ausscheidung von Wasenplätzen für ausserordentliche Fälle;
+d.
+die Bezeichnung der Wasenmeisterinnen oder Wasenmeister sowie
+deren Stellvertretung;
+2
+Der Regierungsrat kann den Gemeinden in den Vollzugsbestimmungen Obliegenheiten zuweisen, wenn sich bei neuen Aufgaben die kommunale Vollzugsebene aufdrängt.
 Art. 18
-b. bei Versuchstierhaltungen
-Bei Versuchstierhaltungen sind in der Tierbestandeskontrolle neben den
-Angaben gemäss Artikel 16 die Art des Versuches sowie die Verwendung
-der Tiere nach einem Versuch aufzuführen.
 
-VI. Handel und Werbung mit Tieren
+Viehhandel
+
+1
+
+Der Regierungsrat kann zum Vollzug der in der eidgenössischen Tierseuchengesetzgebung vorgesehenen Patentpflicht für den Viehhandel Vereinbarungen mit anderen Kantonen oder Organisationen abschliessen.
 Art. 19
-Handel und Werbung mit Tieren bedarf einer Bewilligung durch den Kantonstierarzt. Gesuche sind schriftlich an ihn zu richten.
 
-VII. Tierversuche
+Hausierhandel mit Tieren
+
+1
+
+Der Hausierhandel mit Tieren ist verboten. Der Regierungsrat regelt, welche Tätigkeiten unter den Begriff des Hausierhandels fallen.
 Art. 20
-Meldepflicht
-1 Alle beabsichtigten Tierversuche sind dem Kantonstierarzt zu melden.
+
+Entsorgung von tierischen Nebenprodukten
+
+1
+
+Der Regierungsrat stellt im Rahmen der eidgenössischen Tierseuchengesetzgebung die Entsorgung der tierischen Nebenprodukte sicher.
+2
+Er ist befugt, die Gemeinden zur Benützung von bestimmten Entsorgungsbetrieben zu verpflichten.
+3
+Die Kosten für die Entsorgung durch die Entsorgungsbetriebe werden
+durch die Verursacher und den Kanton gedeckt. Der Anteil des Kantons beträgt mindestens ein Viertel. Der Regierungsrat regelt die Einzelheiten.
+Art. 21
+1
+
+Meldepflicht bei Tierseuchen; Verhaltenspflichten
+
+Wer Tiere hält, betreut oder behandelt, ist verpflichtet, den Ausbruch einer
+Seuche und jede verdächtige Erscheinung, die den Ausbruch einer solchen
+befürchten lässt, unverzüglich dem kantonalen Veterinärdienst zu melden.
+2
+Der Meldepflicht unterstehen zudem die Kantonspolizei, die Wasenmeister,
+die Fleischfachpersonen und die Viehhändler.
+3
+Der Regierungsrat regelt die Verhaltenspflichten von Tierärzten, Ärzten sowie Tierpflegern bei Ausbruch oder Verdacht einer Tierseuche.
 
 4
 
-Eidg. Tierschutzgesetz – VG
-
 IV G/3/2
-
-2 Er erteilt die Bewilligung (Art. 13 TSchG), wenn die Anforderungen nach
-
-Artikel 14 und 15 TSchG sowie Artikel 61 TSchV erfüllt sind. Bestehen Zweifel
-über die Erfüllung dieser Voraussetzungen, die Notwendigkeit des Versuches, die Zweckmässigkeit der Versuchsanordnung oder das Versuchsziel,
-legt der Kantonstierarzt das Gesuch der Aufsichtskommission zur Begutachtung vor.
-Art. 21
-Absprache mit der Aufsichtskommission
-Überprüft der Kantonstierarzt selbst Versuchstierhaltungen oder die Durchführung von Tierversuchen, so spricht er sich zuvor mit der Aufsichtskommission ab.
 Art. 22
-Kontrollen
-Bei den Kontrollen ist insbesondere zu überprüfen, ob
-1. die Versuchstiere gemäss den Vorschriften der Tierschutzgesetzgebung
-gehalten werden;
-2. die Tierversuche entsprechend der Bewilligung durchgeführt werden;
-3. die Tierversuche vom Versuchsleiter vorschriftsgemäss überwacht werden;
-4. die Tierbestandeskontrolle und die Protokolle über die Tierversuche vorschriftsmässig geführt werden.
+
+Bekämpfung von Tierseuchen und von weiteren Tierkrankheiten
+
+1
+
+Der Kanton führt die Massnahmen zur Bekämpfung von Tierseuchen nach
+Massgabe der eidgenössischen Gesetzgebung durch.
+2
+Für die Bekämpfung weiterer Tierkrankheiten durch die Tierhalter kann der
+Regierungsrat Beiträge vorsehen.
+3
+Der Regierungsrat kann Massnahmen zur Bekämpfung von Tierkrankheiten
+gemäss Absatz 2 verbindlich vorschreiben, wenn dies dem Wohl des Tieres
+dient und verhältnismässig ist.
 Art. 23
-Weisungen
-Der Kantonstierarzt kann Weisungen für die Durchführung der Tierbestandeskontrolle erteilen. Er kann insbesondere anordnen, dass Tiere markiert
-und die Kennzeichen in der Bestandeskontrolle aufgeführt werden.
+
+Kosten der Bekämpfungsmassnahmen
+
+1
+
+Der Kanton übernimmt die Kosten für die aufgrund der Tierseuchengesetzgebung amtlich angeordneten Bekämpfungsmassnahmen, soweit sie nicht
+Sache des Bundes sind. Vorbehalten bleiben bundesrechtliche Vorschriften,
+welche die Kostentragung ausschliessen.
+2
+Die indirekten Kosten verbleiben dem Tierhalter.
+3
+Der Regierungsrat regelt die Einzelheiten.
 Art. 24
-Amtsverschwiegenheit
-Die Mitglieder der Aufsichtskommission sind gegenüber Dritten zur Verschwiegenheit verpflichtet über Angelegenheiten, die sie bei der Ausübung
-der ihnen übertragenen Aufgaben erfahren.
 
-VIII. Kaution und Gebühren
+Entschädigung von Tierverlusten
+
+1
+
+Der Kanton leistet Entschädigungen für Tierverluste im Zusammenhang mit
+Tierseuchen; vorbehalten bleiben die bundsrechtlichen Ausnahmen und
+Einschränkungen.
+2
+Die Entschädigung beträgt unter Anrechnung des Verwertungserlöses
+grundsätzlich 90 Prozent des Schatzungswertes.
+3
+Der Schatzungswert wird in der Regel durch eine amtliche Schatzung bestimmt. Der Regierungsrat bestellt eine Schatzungskommission. In besonderen Fällen können unabhängige Schätzungsexpertinnen oder -experten
+eingesetzt werden.
 Art. 25
-1 Der Regierungsrat kann Bewilligungen für gewerbsmässige Wildtierhaltungen und für den gewerbsmässigen Handel mit Tieren von einer Kaution abhängig machen. Der Betrag richtet sich nach Art und Zahl der Tiere. Mit der
 
-7. 5. 2006 – 30/31
+Abgabe auf Nutztierhaltung
 
+1
+
+Der Kanton erhebt von den Nutztierhaltern eine Abgabe, die zur Deckung
+der Kosten der Tierseuchenvorbeugung und der Tierseuchenbekämpfung
+dient (Viehsteuer). Massgebend sind die Zahl der gehaltenen Tiere sowie der
+wirtschaftliche Wert je Tierart.
+2
+Der Regierungsrat regelt die Einzelheiten.
+Art. 26
+
+Tierseuchenfonds
+
+1
+
+Der Kanton führt einen Tierseuchenfonds, dessen Mittel namentlich wie
+folgt eingesetzt werden:
+a.
+für die Mitfinanzierung der seuchenpolizeilichen Infrastrukturen
+(Art. 20 Abs. 3);
+b.
+zur Deckung der vom Kanton zu tragenden Kosten der Tierseuchenbekämpfung (Art. 22);
 5
 
 IV G/3/2
+c.
+für Entschädigungszahlungen an Tierverluste (Art. 24);
+2
+In den Tierseuchenfonds fliessen:
+a.
+ein vom Regierungsrat zu bestimmender Anteil der von den Tierhaltern
+zu entrichtenden Abgaben (Art. 25 und 33 Abs. 4)
+b.
+nach Massgabe der regierungsrätlichen Vollzugsbestimmungen Einnahmen aus dem Vollzug der Tierseuchengesetzgebung;
+c.
+die Zinsen des Fonds;
+d.
+Beiträge des Kantons, sobald der Fondsbestand unter 1 Million Franken fällt.
 
-Eidg. Tierschutzgesetz – VG
-
-Kaution können Kosten für Massnahmen gedeckt werden, die der Kanton
-nach Artikel 25 des Bundesgesetzes treffen muss.
-2 Die Vollzugsorgane können für Bewilligungen, Kontrollen und andere
-Bemühungen eine dem Aufwand entsprechende Gebühr erheben.
-3 Der Regierungsrat erlässt eine Gebührenordnung.
-
-IX. Rechtsschutz
-Art. 26 *
-1 Beschwerdeinstanz für Verfügungen der Vollzugsorgane ist grundsätzlich
-
-das Departement für Volkswirtschaft und Inneres. Das Departement für
-Finanzen und Gesundheit beurteilt Beschwerden gegen Verfügungen der ihm
-unterstehenden Vollzugsorgane. Das Departement für Sicherheit und Justiz
-beurteilt Beschwerden gegen Verfügungen der Kantonspolizei. Das Departement für Bau und Umwelt beurteilt Beschwerden gegen Verfügungen der
-kantonalen Jagd- und Fischereipolizei.
-2 Gegen erstinstanzliche Verfügungen der Departemente kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-3
-Beschwerdeentscheide der Departemente und des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das Verwaltungsgericht.
-
-X. Strafbestimmung
+5. Hundehaltung
 Art. 27
-Zuwiderhandlungen gegen dieses Vollziehungsgesetz werden mit Haft oder
-Busse bestraft; vorbehalten bleiben weitergehende Strafbestimmungen des
-Bundes.
 
-XI. Schlussbestimmungen
+Bewilligungspflicht
+
+1
+
+Die Haltung eines Hundes mit erhöhtem Gefährdungspotenzial und von
+mehr als einem Hund pro Haushalt bedarf der Bewilligung des Kantonstier arztes.
+2
+Zur Durchsetzung der Bewilligungspflicht können die Massnahmen gemäss Artikel 32 Absatz 1 Buchstaben c, e und f angeordnet werden. Artikel 32 Absatz 3 ist anwendbar.
+3
+Der Regierungsrat regelt die Einzelheiten. Er bezeichnet namentlich die
+Hundetypen mit erhöhtem Gefährdungspotenzial sowie die Bewilligungsvoraussetzungen.
 Art. 28
-Aufsichtskommission für Tierversuche
-Sofern keine kantonale Aufsichtskommission für Tierversuche konstituiert
-wird, können deren Funktionen auch der eidgenössischen Kommission für
-Tierversuche oder der Kommission für Tierversuche eines andern Kantons
-übertragen werden.
+
+Kennzeichnung und Registrierung
+
+1
+
+Der Regierungsrat erlässt die Vollzugsbestimmungen zu der in der eidgenössischen Tierschutzgesetzgebung vorgesehenen Kennzeichnung und Registrierung von Hunden. Er regelt namentlich den Zugang zu den Daten und
+die allfällige Erfassung weiterer, vom Bundesrecht nicht vorgeschriebener
+Informationen.
+2
+Er kann mit der Registrierung Organisationen oder Personen des öffentlichen oder privaten Rechts beauftragen.
 Art. 29
-Inkrafttreten
-Dieses Vollziehungsgesetz tritt auf den 1. Juli 1985 in Kraft.
-1)
+1
+
+Versicherungspflicht
+
+Wer einen Hund hält, muss für diesen über eine gültige Haftpflichtversicherung mit einer ausreichenden Deckungssumme verfügen.
+2
+Der Kantonstierarzt sorgt für die Einhaltung der Versicherungspflicht. Er
+kann gegenüber säumigen Hundehaltern die Massnahmen gemäss Artikel 32 Absatz 1 Buchstaben c–f anordnen. Artikel 32 Absatz 3 ist anwendbar.
 
 6
 
-GS III G/1
+IV G/3/2
+Art. 30
 
-Eidg. Tierschutzgesetz – VG
+Kontrolle der Sachkundenachweise und der Versicherungspflicht
+
+1
+
+Die Gemeinden kontrollieren die Einhaltung der eidgenössischen Vorschriften über den Sachkundenachweis und bei gleichem Anlass auch die Einhaltung der Versicherungspflicht gemäss Artikel 29.
+2
+Sie melden säumige Tierhalter dem Kantonstierarzt.
+Art. 31
+
+Leinenpflicht; Maulkorbpflicht
+
+1
+
+Hunde müssen an der Leine geführt werden:
+a.
+in öffentlich zugänglichen Gebäuden;
+b.
+an verkehrsreichen Strassen, namentlich Kantons- und Hauptstrassen;
+c.
+in öffentlichen Verkehrsmitteln, an Haltestellen und auf Bahnhöfen;
+d.
+auf Pausenplätzen von Schulanlagen und auf Spiel- und Sportplätzen;
+e.
+an Orten, die von den Gemeinden entsprechend signalisiert werden.
+2
+Für Hunde mit erhöhtem Gefährdungspotenzial, die der Bewilligungspflicht
+gemäss Artikel 27 wegen auswärtigen Wohnsitzes des Hundehalters nicht
+unterstehen, gilt im öffentlich zugänglichen Raum eine generelle Leinen- und
+Maulkorbpflicht.
+3
+Die Gemeinde kann die Übertretung der Leinen- und der Maulkorbpflicht
+mit einer Ordnungsbusse nach Artikel 89 Absatz 2 Gemeindegesetz bestrafen.
+Art. 32
+
+Massnahmen bei verhaltensauffälligen Hunden
+
+1
+
+Der Kantonstierarzt ordnet bei verhaltensauffälligen Hunden die notwendigen Massnahmen an. Als Massnahmen fallen je nach Grad der Gefährdung
+von Menschen und Tieren namentlich in Betracht:
+a.
+Verpflichtung der Hundehalter zum Besuch weiterer Kurse;
+b.
+generelle Leinenpflicht und/oder Maulkorbpflicht;
+c.
+einstweilige Verbringung des Hundes in ein Tierheim oder eine andere
+geeignete Haltung;
+d.
+entschädigungslose Kastration des Rüden bzw. Sterilisation der Hündin;
+e.
+entschädigungslose Enteignung des Tieres;
+f.
+entschädigungslose Tötung des Tieres.
+2
+Der Kantonstierarzt kann zusätzlich ein befristetes oder unbefristetes Verbot der Hundehaltung anordnen.
+3
+Die Kosten der Massnahmen gehen zu Lasten der Hundehalter.
+Art. 33
+
+Abgabe auf Hundehaltung
+
+1
+
+Der Kanton erhebt von den Hundehaltern eine Abgabe pro Tier, welche zur
+Deckung der Kosten für die Tierseuchenvorbeugung und Tierseuchenbekämpfung bei Hunden dient (Hundetaxe).
+7
 
 IV G/3/2
+2
 
-Änderungen des Gesetzes:
-LG 3. Mai 1987
-(SBE 3. Bd. Heft 3 S. 240)
-Art. 26 in Kraft ab 1. Oktober 1987 (Genehm. BR 17. November 1987)
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 1 Ziff. 2 und 7, 3, 5 Abs. 1, 10, 11, 13 Abs. 2, 15 Abs. 1, 26 in Kraft ab LG
-2006 (sowie Änderung der Ordnungsnummer: IV G/3/2 statt bisher VI E/22/7)
+Die Gemeinden können einen Zuschlag zur Hundetaxe erheben, welcher
+der Deckung der mit der Hundehaltung verbundenen Gemeindeaufwendungen dient. Der Zuschlag darf höchstens das Dreifache der kantonalen Taxe
+betragen.
+3
+Die Gemeinden besorgen den Einzug der Hundetaxen.
+4
+Der Regierungsrat bestimmt das Nähere. Er regelt namentlich die Taxpflicht und die Taxhöhe im Einzelnen.
 
-7. 5. 2006 – 30/31
+6. Berufe der Tiergesundheitspflege
+Art. 34
 
-7
+Berufsausübung; Bewilligungspflicht im Allgemeinen
+
+1
+
+Die dem vorliegenden Gesetz unterstellten Berufe sind:
+a.
+der Tierarztberuf;
+b.
+alle andern Berufe der Tiergesundheitspflege.
+2
+Bei den bewilligungspflichtigen Berufen entscheidet das Departement über
+die Bewilligungserteilung. Die allgemeinen Bewilligungsvoraussetzungen gemäss Artikel 27 des Gesundheitsgesetzes gelten sinngemäss und für die
+Tierärzte und Tierärztinnen zusätzlich die Bewilligungsvoraussetzungen bei
+universitären Medizinalberufen gemäss Artikel 28 des Gesundheitsgesetzes
+sowie die Bestimmungen über die Abgabe von Arzneimitteln gemäss Artikel 54 des Gesundheitsgesetzes.
+Art. 35
+
+Bewilligungspflichtige Tiergesundheitsberufe; besondere Bewilligungsvoraussetzungen
+
+1
+
+Bewilligungspflichtig ist die Ausübung des Tierarztberufes. Im Übrigen erlässt der Regierungsrat ein Verzeichnis der unter die Bewilligungspflicht gemäss diesem Gesetz fallenden Berufe der Tiergesundheitspflege und legt
+die besonderen Bedingungen fest, unter denen sie ausgeübt werden dürfen.
+Er umschreibt insbesondere die für die Berufsausübung erforderlichen Fähigkeitsausweise und Ausbildungsgänge.
+2
+Er kann Regelungen schweizerischer oder kantonaler Behörden und Fachorganisationen allgemeinverbindlich erklären.
+3
+Er legt bei Neuunterstellungen unter die Bewilligungspflicht eine angemessene Übergangsordnung fest, welche namentlich die berufliche Erfahrung
+berücksichtigt.
+Art. 36
+1
+
+Beaufsichtigung der gewerblichen Tätigkeiten im Tiergesundheitsbereich
+
+Die zuständige kantonale Behörde beaufsichtigt die gewerblichen Tätigkeiten im Tiergesundheitsbereich.
+2
+Sie trifft bei Missständen die erforderlichen Massnahmen. Sie kann nötigenfalls Berufsausübungsbewilligungen entziehen oder eine nicht bewilligungspflichtige Tätigkeit untersagen.
+8
+
+IV G/3/2
+3
+
+Der Regierungsrat regelt die Einzelheiten.
+
+Art. 37
+
+Notfalldienst
+
+1
+
+Die im Kanton tätigen Tierärztinnen und Tierärzte sind grundsätzlich zum
+Notfalldienst verpflichtet.
+2
+Die Pflichtigen sorgen gemeinsam für eine zweckmässige Organisation des
+Notfalldienstes; sie können Ausnahmen von der Notfalldienstpflicht vorsehen.
+3
+Nötigenfalls trifft das Departement Massnahmen zur Sicherstellung des
+Notfalldienstes.
+4
+Die im Kanton tätigen Tierärztinnen und Tierärzte können in aussergewöhnlichen Fällen bei der Erfüllung der kantonalen Aufgaben zur Unterstützung beigezogen werden. Der Regierungsrat regelt die Einzelheiten.
+
+7. Gebühren, Rechtsschutz- und Strafbestimmungen
+Art. 38
+
+Gebühren
+
+1
+
+Für Verfügungen und Entscheide im Anwendungsbereich dieses Gesetzes
+werden nach Massgabe der Verwaltungsrechtspflegegesetzgebung Gebühren erhoben.
+2
+Im Übrigen können für Kontrollen, die zu Beanstandungen geführt haben
+und für Dienstleistungen, die mit einem über die übliche Amtstätigkeit hinausgehenden Aufwand verbunden sind, Gebühren erhoben werden. Der Regierungsrat regelt die Einzelheiten.
+3
+Vorbehalten bleiben bundesrechtliche Gebührenvorschriften.
+Art. 39
+
+Rechtsschutz
+
+1
+
+Der Rechtsschutz gegen Verfügungen, die gestützt auf dieses Gesetz und
+seine Ausführungsbestimmungen erlassen werden, richtet sich unter Vorbehalt der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz.
+2
+Verfügungen betreffend Massnahmen gemäss den Artikeln 27 Absatz 2,
+29 Absatz 2 und 32 unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht. Die Beschwerdefrist beträgt zehn Tage. Das Verwaltungsgericht kann auch die Angemessenheit überprüfen.
+3
+Beschwerden gegen die Anordnung der generellen Leinenpflicht und/oder
+Maulkorbpflicht (Art. 32 Abs. 1 Bst. b) und gegen die einstweilige Verbringung des Hundes in ein Tierheim oder eine andere geeignete Haltung
+(Art. 32 Abs. 1 Bst. c) kommt keine aufschiebende Wirkung zu; vorbehalten
+bleibt die Gewährung der aufschiebenden Wirkung durch das Verwaltungsgericht.
+4
+Der Regierungsrat kann für Abgaben nach diesem Gesetz vorsehen, dass
+die Rechnungen als mit Einsprache anfechtbare Verfügungen ausgestaltet
+werden.
+9
+
+IV G/3/2
+Art. 40
+
+Strafbestimmungen
+
+1
+
+Wer den Artikeln 14, 19, 27 Absatz 1, 29 Absatz 1, 31 Absätze 1 und 2,
+32 Absatz 1 Buchstaben a und b und Absatz 2, 34 Absatz 2, 36 Absatz 2
+oder 41 dieses Gesetzes zuwiderhandelt, wird mit Busse bis 10 000 Franken
+bestraft.
+2
+Bezüglich Verjährung gilt die entsprechende Regelung des Schweizerischen Strafgesetzbuches für Übertretungen sinngemäss.
+3
+Vorbehalten bleiben die Strafbestimmungen des Bundes, namentlich des
+eidgenössischen Tierschutzgesetzes und des eidgenössischen Tierseuchengesetzes.
+
+8. Schlussbestimmungen
+Art. 41
+
+Übergangsbestimmungen
+
+1
+
+Für Hunde, deren Haltung gemäss dem neuen Recht bewilligungspflichtig
+ist (Art. 27 Abs. 2), muss innert drei Monaten seit Inkrafttreten dieses Gesetzes bzw. der regierungsrätlichen Ausführungsverordnung ein Bewilligungsgesuch gestellt werden. Kann eine ordentliche Bewilligung nicht erteilt werden, entscheidet der Kantonstierarzt im Einzelfall, ob die Verweigerung der
+weiteren Haltung unter den konkreten Umständen gerechtfertigt ist; andernfalls erteilt er eine Übergangsbewilligung mit den erforderlichen Auflagen
+zum Schutz der Allgemeinheit.
+2
+Die Halter von Hunden haben innert drei Monaten seit Inkrafttreten dieses
+Gesetzes eine Haftpflichtversicherung gemäss Artikel 29 abzuschliessen.
+Art. 42
+
+Aufhebung bisherigen Rechts
+
+1
+
+Mit dem Inkrafttreten dieses Gesetzes werden das Vollziehungsgesetz vom
+5. Mai 1985 zum eidgenössischen Tierschutzgesetz und der Beschluss der
+Landsgemeinde vom 7. Mai 1967 betreffend den Vollzug des Bundesgesetzes vom 1. Juli 1966 über die Bekämpfung von Tierseuchen aufgehoben.
+2
+Die bisherigen Erlasse des Landrates und des Regierungsrates betreffend
+den Tierschutz und die Tierseuchenbekämpfung bleiben bis zu ihrer Aufhebung durch sie ändernde oder ablösende Bestimmungen in Kraft. Der Regierungsrat wird ermächtigt, den Zeitpunkt der Aufhebung von Bestimmungen der landrätlichen Verordnung zum eidgenössischen Tierseuchengesetz
+vom 25. September 1996 zu bestimmen.
+Art. 43
+1
+
+Inkrafttreten
+
+Dieses Gesetz tritt am 1. Juli 2012 in Kraft.
+
+10
