@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/662"
 title: "Ordonnance du 29 septembre 2006 sur les fonds propres et la répartition des risques des banques et des négociants en valeurs mobilières (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20110101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 29 septembre 2006 (Etat le 1er janvier 2011)
+du 29 septembre 2006 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 3g, 4, al. 2 et 4, 4bis, al. 2 et 56 de la loi du
@@ -59,26 +59,26 @@ c.
 
 la répartition des risques, notamment les limites applicables aux gros risques, et le traitement des positions internes du groupe.
 
+RO 2006 4307
+1
+RS 952.0
+2
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+
+1
+
+952.03
 Art. 3
+
+Banques et caisses d’épargne
 
 Champ d’application
 
 La présente ordonnance s’applique aux banques selon la loi du 8 novembre 1934 sur
 les banques et aux négociants en valeurs mobilières selon la loi du 24 mars 1995 sur
 les bourses3 (ci-après banques).
-RO 2006 4307
-1
-RS 952.0
-2
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-1
-
-952.03
 Art. 4
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Définitions
 
@@ -154,7 +154,7 @@ négoce ou qui servent à couvrir d’autres positions.
 
 a.
 
-dont la négociabilité n’est pas limitée par des accords contractuels, ou
+dont la négociabilité n’est pas limitée par des accords contractuels; ou
 
 b.
 
@@ -168,7 +168,7 @@ de détenir les positions à court terme;
 
 b.
 
-de profiter des fluctuations à court terme des prix du marché, ou
+de profiter des fluctuations à court terme des prix du marché; ou
 
 c.
 
@@ -206,7 +206,7 @@ des participations dans le domaine de l’assurance qui ne sont consolidées,
 sous réserve de l’art. 11, que dans le cadre des prescriptions relatives à la
 répartition des risques;
 
-Introduite par le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+Introduite par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5429). La note relative aux standards minimaux de Bâle a été supprimée dans
 toutes les autres dispositions.
 Les standards minimaux de Bâle actuels peuvent être consultés à l’adresse Internet
@@ -219,7 +219,7 @@ RS 952.02
 952.03
 b.
 
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Banques et caisses d’épargne
 
 de la gestion des placements collectifs de capitaux pour le compte d’investisseurs ou de la détention du capital de fondation de sociétés de placement, qui
 n’entraînent pas d’obligation de consolidation des placements collectifs.
@@ -299,7 +299,7 @@ de l’ordonnance du 17 mai 1972 sur les banques8 sont remplies.
 a.
 
 la consolidation proportionnelle de participations minoritaires selon l’art. 7,
-al. 2, et
+al. 2; et
 
 b.
 
@@ -327,7 +327,7 @@ FINMA peut, dans certains cas, exonérer un sous-groupe financier de
 l’obligation de consolidation, notamment:
 a.
 
-lorsque les sociétés du groupe sont actives exclusivement en Suisse, et
+lorsque les sociétés du groupe sont actives exclusivement en Suisse; et
 
 b.
 
@@ -352,7 +352,7 @@ RS 952.02
 
 952.03
 
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Banques et caisses d’épargne
 
 Art. 12
 
@@ -369,7 +369,7 @@ cadre d’un assainissement ou du sauvetage d’une entreprise;
 b.
 
 lorsque des valeurs mobilières ont été reprises pour la durée normale d’une
-opération d’émission, ou
+opération d’émission; ou
 
 c.
 
@@ -420,7 +420,7 @@ si elles peuvent ainsi éviter des coûts disproportionnés;
 
 b.
 
-si elles garantissent que la gestion des risques est adaptée à leur activité opérationnelle, et
+si elles garantissent que la gestion des risques est adaptée à leur activité opérationnelle; et
 
 c.
 
@@ -499,14 +499,14 @@ a.
 9
 
 le capital libéré (capital-actions, capital social, capital de dotation ou capitalparticipation, ainsi que le montant de la commandite pour les banquiers privés);
-Abrogé par le ch. I de l'O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6101).
+Abrogé par le ch. I de l’O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6101).
 
 7
 
 952.03
 b.
 
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Banques et caisses d’épargne
 
 les réserves apparentes (réserves pour risques bancaires généraux, réserve
 légale générale, réserve pour propres titres de participation, autres réserves);
@@ -655,7 +655,7 @@ débit du compte de résultat, et
 
 952.03
 
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Banques et caisses d’épargne
 
 2.
 
@@ -769,24 +769,23 @@ L’art. 27 est applicable par analogie aux banques cantonales si, par une renon
 du créancier ou de toute autre manière, les prêts de rang subordonné accordés à la
 banque ne sont pas couverts par une garantie de l’Etat.
 
-Section 3
-
-Fonds propres supplémentaires («tier 3»)
-
-Art. 29
-Sont considérés comme fonds propres supplémentaires les engagements de la banque qui:
-
 12
 
-Nouvelle teneur selon le ch. I de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6101).
 
 11
 
 952.03
 
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Banques et caisses d’épargne
 
+Section 3
+
+Fonds propres supplémentaires («tier 3»)
+
+Art. 29
+Sont considérés comme fonds propres supplémentaires les engagements de la banque qui:
 a.
 
 remplissent les exigences fixées à l’art. 16;
@@ -850,15 +849,15 @@ b.
 
 les positions nettes longues, calculées sur une base individuelle, en participations dans des sociétés du secteur financier, à consolider ou non, et en créances de rang subordonné sur celles-ci;
 
+Ordonnance sur les fonds propres
+
+952.03
+
 c.
 
 les positions nettes longues, calculées sur une base consolidée, selon l’art.
 39, en participations dans des sociétés du secteur financier qui ne doivent
 pas être consolidées et en créances de rang subordonné sur celles-ci;
-
-Ordonnance sur les fonds propres
-
-952.03
 
 d.
 
@@ -919,7 +918,12 @@ c.
 des fonds propres nécessaires pour couvrir les risques de marché (art. 68 à
 76);
 
+13
+
+952.03
 d.
+
+Banques et caisses d’épargne
 
 des fonds propres nécessaires pour couvrir les risques opérationnels (art. 77
 à 82).
@@ -928,16 +932,6 @@ des fonds propres nécessaires pour couvrir les risques opérationnels (art. 77
 4 La banque qui ne remplit pas les exigences minimales de fonds propres doit infor-
 
 mer sans délai la FINMA et la société d’audit.
-13
-
-Abrogé par le ch. I de l'O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6101).
-
-13
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 Art. 34
 
 Fonds propres additionnels (pilier 2)
@@ -956,7 +950,49 @@ contrôle de la situation en matière de fonds propres et de risques.
 propres additionnels, notamment lorsque les fonds propres nécessaires ne garantissent plus une sécurité suffisante par rapport aux risques pris, à la stratégie d’affaires,
 à la qualité de la gestion des risques ou du niveau de développement des techniques
 utilisées.
+Art. 34a14
+
+Volant anticyclique
+
+1 La Banque nationale suisse peut demander au Conseil fédéral de contraindre les
+
+banques à conserver également, sous forme de fonds propres additionnels, un volant
+anticyclique correspondant, au plus, à 2,5 % des positions pondérées en Suisse afin:
+a.
+
+de renforcer la résistance du secteur bancaire face aux risques d’une croissance excessive du crédit; ou
+
+b.
+
+de lutter contre les risques d’une croissance excessive du crédit.
+
+2 Elle consulte la FINMA avant de remettre sa demande et informe dans le même
+
+temps le Département fédéral des finances. Si le Conseil fédéral approuve la demande, il modifie, en annexe, la présente ordonnance dans le sens de la demande.
+3 Le volant anticyclique peut se limiter à certaines positions de crédit. Il est sup-
+
+primé ou adapté aux nouvelles circonstances si les critères déterminants pour
+l’ordonner ne sont plus remplis. La procédure est régie par les al. 1 et 2.
+4 Les banques dont le volant anticyclique est temporairement inférieur aux exigences
+
+en raison de circonstances particulières imprévisibles comme une crise du système
+financier suisse ou international n’enfreignent pas les exigences relatives aux fonds
+propres. Lorsque le volant anticyclique est inférieur aux exigences, la FINMA fixe
+un délai pour remédier à cette situation.
+13
+14
+
+14
+
+Abrogé par le ch. I de l’O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6101).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3539).
+
+Ordonnance sur les fonds propres
+
 Art. 35
+
+952.03
 
 Publication (pilier 3)
 
@@ -996,13 +1032,6 @@ Positions à pondérer en fonction du risque
 
 risque de crédit et qu’aucune déduction des fonds propres n’est prévue par les
 art. 23, 31 et 32.
-
-14
-
-Ordonnance sur les fonds propres
-
-952.03
-
 2 Le terme positions désigne:
 
 a.
@@ -1036,6 +1065,13 @@ les positions nettes en propres titres et en participations qualifiées du porte
 
 répartie en fonction des diverses contreparties, doit être pondérée avec le facteur le
 plus élevé applicable aux diverses contreparties liées.
+
+15
+
+952.03
+
+Banques et caisses d’épargne
+
 Art. 38
 
 Approches
@@ -1082,11 +1118,6 @@ achats au comptant et à terme non exécutés (y compris les «financial futures
 ./.
 
 ventes au comptant et à terme non exécutées (y compris les «financial futures» et les «swaps»)
-15
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 +
 
@@ -1117,7 +1148,14 @@ doivent être déduits de la position nette.
 
 gues» et les sommes absolues des positions nettes négatives par «positions nettes
 courtes».
+
+16
+
+Ordonnance sur les fonds propres
+
 Art. 40
+
+952.03
 
 Positions résultant des opérations hors bilan
 
@@ -1164,12 +1202,6 @@ des modèles EPE).
 2 L’utilisation de la méthode des modèles EPE requiert l’autorisation de la FINMA.
 
 Cette dernière définit les conditions d’autorisation.
-16
-
-Ordonnance sur les fonds propres
-
-952.03
-
 3 L’équivalent-crédit peut être égal à zéro lorsque les conditions d’une pondération-
 
 risque de 0 %, selon l’art. 56, al. 2 et 3, sont remplies pour les risques de crédit.
@@ -1186,7 +1218,13 @@ de la valeur de remplacement actuelle et de la majoration de sécurité («add-o
 2 La FINMA définit les bases sur lesquelles les majorations respectives des diffé-
 
 rents types d’instruments doivent être déterminées ainsi que le niveau de ces majorations.
+
+17
+
+952.03
 Art. 44
+
+Banques et caisses d’épargne
 
 Méthode standard
 
@@ -1239,15 +1277,9 @@ b.
 
 les garanties;
 
-17
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 c.
 
-les dérivés de crédit, et
+les dérivés de crédit; et
 
 d.
 
@@ -1265,6 +1297,9 @@ Transactions adossées à des sûretés
 1 Une banque peut prendre en compte les sûretés selon l’art. 47, al. 1, let. d, à sa
 
 libre appréciation selon:
+
+18
+
 a.
 
 l’approche simple (approche de substitution); ou
@@ -1272,6 +1307,10 @@ l’approche simple (approche de substitution); ou
 b.
 
 l’approche globale.
+
+Ordonnance sur les fonds propres
+
+952.03
 
 2 Dans l’approche simple, les parts des positions adossées aux sûretés sont attribuées
 
@@ -1322,9 +1361,6 @@ les entreprises.
 3 Les classes de positions suivantes ne peuvent pas être pondérées au moyen des
 
 notations externes:
-
-18
-
 1.
 
 les personnes physiques et les petites entreprises (positions «retail»);
@@ -1332,10 +1368,6 @@ les personnes physiques et les petites entreprises (positions «retail»);
 2.
 
 les lettres de gage suisses;
-
-Ordonnance sur les fonds propres
-
-952.03
 
 3.
 
@@ -1368,6 +1400,12 @@ par la FINMA.
 2 La FINMA attribue les notations des agences reconnues aux diverses classes de
 
 notation et détermine la pondération-risque qui leur est applicable.
+19
+
+952.03
+
+Banques et caisses d’épargne
+
 3 L’utilisation des notations externes doit être appliquée de façon cohérente par les
 
 établissements selon un concept précis et spécifique.
@@ -1420,13 +1458,6 @@ f.
 elle est crédible, tout comme ses notations.
 
 2 Elle publie une liste des agences de notation reconnues.
-
-19
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 3 Elle révoque la reconnaissance lorsqu’elle constate qu’une agence de notation
 agréée ne remplit plus les conditions requises.
 
@@ -1446,6 +1477,13 @@ pondérées selon l’annexe 5.
 4 Les positions nettes en instruments de taux d’intérêt selon l’art. 46 sont attribuées à
 
 la classe de positions de l’émetteur et pondérées en conséquence.
+
+20
+
+Ordonnance sur les fonds propres
+
+952.03
+
 5 Les positions nettes longues en instruments de taux d’intérêt subordonnées, déte-
 
 nues de manière directe ou indirecte, sont pondérées à 1250 % dans l’AS-CH lorsque ces titres:
@@ -1455,14 +1493,14 @@ ont été émis par la banque elle-même;
 
 b.
 
-sont détenus dans le portefeuille de négoce, et
+sont détenus dans le portefeuille de négoce; et
 
 c.
 
 sont pris en compte en qualité de fonds propres complémentaires inférieurs
 ou de fonds propres supplémentaires, selon les art. 27 à 29.
 
-Art. 5414
+Art. 5415
 
 Positions en monnaie locale sur des gouvernements centraux
 ou des banques centrales
@@ -1482,19 +1520,7 @@ que s’ils sont soumis à une surveillance comparable à celle des banques.
 2 Les positions compensées provenant d’opérations hors bilan sont attribuées à la
 
 tranche d’échéances la plus courte des positions compensées.
-
-14
-
-20
-
-Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-
-Ordonnance sur les fonds propres
-
 Art. 56
-
-952.03
 
 Bourses et chambres de compensation
 
@@ -1510,6 +1536,8 @@ couverture des risques complet et approprié assure la bonne exécution grâce �
 contrepartie centrale.
 3 Ce système de couverture est particulièrement approprié et complet lorsque:
 
+15
+
 a.
 
 les contrats sont évalués quotidiennement au prix du marché et les marges
@@ -1518,13 +1546,20 @@ sont adaptées chaque jour;
 b.
 
 les modifications de valeur attendues pour la journée suivante sont en outre
-couvertes en permanence, avec un niveau de confiance élevé, et
+couvertes en permanence, avec un niveau de confiance élevé; et
 
 c.
 
 les pertes imprévues sont de surcroît couvertes.
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
+21
+
+952.03
 Art. 57
+
+Banques et caisses d’épargne
 
 Positions sur les entreprises sans notation
 
@@ -1548,35 +1583,63 @@ pondération-risque de 35 % n’est applicable aux objets d’habitation sis à
 l’étranger que si une gestion des risques appropriée et similaire à celle applicable
 aux objets d’habitation situés en Suisse est assurée.
 
-4 La pondération-risque de 35 % est également applicable aux avoirs de prévoyance
+4 Les avoirs de prévoyance nantis et les prétentions de prestations de prévoyance
 
-nantis et aux prétentions de prestations de prévoyance nanties selon l’art. 30b de la
-loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants
-et invalidité15 et l’art. 4 de l’ordonnance du 13 novembre 1985 sur les déductions
-admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance16:
-
-15
-16
-
-RS 831.40
-RS 831.461.3
-
-21
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
+nanties selon l’art. 30b de la loi fédérale du 25 juin 1982 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité16 et l’art. 4 de l’ordonnance du
+13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance17 sont pris en considération comme
+fonds propres du créancier lors du calcul de la position déterminante pour la pondération des risques selon l’annexe 4:
 a.
 
 si la mise en gage est effectuée à titre de couverture supplémentaire d’une
-créance garantie par gage immobilier, et
+créance garantie par gage immobilier;
 
 b.
 
-s’il s’agit d’un objet d’habitation affecté à l’usage propre du preneur de crédit.
+s’il s’agit d’un objet d’habitation affecté à l’usage propre du preneur de
+crédit; et
+
+c.
+
+si les exigences minimales selon l’al. 5 sont remplis.18
+
+5 La pondération-risque de positions garanties par des gages immobiliers au sens de
+
+l’annexe 4 est de 100 % si le crédit ne répond pas aux exigences minimales d’une
+autorégulation à laquelle la FINMA reconnaît une valeur de standard minimal en
+vertu de l’art. 7, al. 3 de la loi du 22 juin 2007 sur la surveillance des marchés financiers19. Ces exigences minimales doivent prévoir:
+
+16
+17
+18
+19
+20
+
+22
+
+a.
+
+une part minimale adéquate de fonds propres apportés par le preneur de
+crédit qui ne doivent pas provenir d’une mise en gage ou d’un versement
+anticipé en vertu des art. 30b et 30c LPP;
+
+b.
+
+un amortissement du crédit approprié en termes de délais et de montants.20
+
+RS 831.40
+RS 831.461.3
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3539).
+RS 956.1
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+(RO 2012 3539).
+
+Ordonnance sur les fonds propres
 
 Art. 59
+
+952.03
 
 Titres de participation
 
@@ -1585,7 +1648,7 @@ doivent être pondérées selon l’annexe 5:
 a.
 
 si elles ne sont pas déductibles des fonds propres de base ajustés et des fonds
-propres complémentaires selon l’art. 31, ou
+propres complémentaires selon l’art. 31; ou
 
 b.
 
@@ -1610,7 +1673,7 @@ a.
 est garanti par un portefeuille diversifié, composé de valeurs patrimoniales
 mobilières usuelles négociées dans une bourse régulée ou sur un marché
 représentatif, de dépôts de fonds ou de placements fiduciaires ainsi que de
-polices d’assurance-vie non liées comportant une valeur de rachat, et
+polices d’assurance-vie non liées comportant une valeur de rachat; et
 
 b.
 
@@ -1632,19 +1695,13 @@ classes de positions correspondantes des diverses positions.
 lières résultant des opérations de prêt, de mise en pension et des opérations similaires doit être couverte par des fonds propres:
 a.
 
-22
-
 si la garantie est constituée par le nantissement, ou par une autre forme de
 sûreté de qualité au moins équivalente, de dépôts de fonds, de valeurs mobilières ou de matières premières négociées auprès d’une bourse régulée ou sur
 un marché représentatif;
 
-952.03
-
-Ordonnance sur les fonds propres
-
 b.
 
-si la garantie ainsi que la position en valeurs mobilières ou en matières premières font l’objet d’une évaluation quotidienne aux cours du marché, et
+si la garantie ainsi que la position en valeurs mobilières ou en matières premières font l’objet d’une évaluation quotidienne aux cours du marché; et
 
 c.
 
@@ -1652,6 +1709,11 @@ si d’éventuels excédents ou insuffisances de couverture par rapport à la
 garantie convenue initialement sont rectifiés quotidiennement par des adaptations de la marge ou des garanties déposées et les opérations sont liquidées
 dans les délais usuels prévus par les bourses d’options et de «futures» si la
 demande de versement supplémentaire n’est pas honorée.
+23
+
+952.03
+
+Banques et caisses d’épargne
 
 Art. 62
 
@@ -1666,7 +1728,7 @@ des positions soumises à des exigences de fonds propres.
 bilan:
 a.
 
-les réserves latentes prises en compte selon l’art. 24, et
+les réserves latentes prises en compte selon l’art. 24; et
 
 b.
 
@@ -1710,12 +1772,8 @@ a.
 la banque qui a procédé au règlement de sa prestation traite l’opération
 comme un crédit jusqu’à l’obtention de la contreprestation. Lorsque les positions ne sont pas matérielles, il est possible d’avoir recours à une pondération-risque de 100 % en lieu et place de la pondération-risque découlant
 d’une notation;
-23
 
-952.03
 b.
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 lorsque la contreprestation n’a pas été obtenue dans les cinq jours ouvrables
 qui suivent la date de règlement convenue, la valeur livrée et une éventuelle
@@ -1725,7 +1783,14 @@ de base et pour l’autre moitié des fonds propres complémentaires.
 3 Les mises et prises en pension ainsi que les emprunts et prêts de titres sont traités
 
 exclusivement selon l’art. 61.
+
+24
+
+Ordonnance sur les fonds propres
+
 Art. 64
+
+952.03
 
 Multiplicateurs dans l’AS-BRI
 
@@ -1750,11 +1815,11 @@ du risque et déterminer les fonds propres nécessaires pour couvrir les risques
 crédit ont le choix entre:
 a.
 
-l’IRB simple (F-IRB17), ou
+l’IRB simple (F-IRB21); ou
 
 b.
 
-l’IRB avancée (A-IRB18).
+l’IRB avancée (A-IRB22).
 
 2 La FINMA précise le calcul. Elle se fonde à cet égard sur les standards minimaux
 
@@ -1775,24 +1840,14 @@ Définition
 La notion de risques sans contrepartie désigne un risque de perte provenant de
 changements de valeurs ou de la liquidation d’actifs non liés à des contreparties tels
 que des immeubles, des participations à des sociétés immobilières et d’autres immobilisations corporelles.
-
-17
-18
-
-24
-
-Soit la «foundation IRB»
-Soit l’«advanced IRB»
-
-Ordonnance sur les fonds propres
-
 Art. 67
-
-952.03
 
 Pondération
 
 1 Selon l’AS-CH, les risques sans contrepartie doivent être pondérés comme suit:
+
+21
+22
 
 a.
 
@@ -1802,6 +1857,15 @@ b.
 
 à 250 %, les immeubles à l’usage de la banque et les participations à des
 sociétés immobilières détenant de tels immeubles;
+
+Soit la «foundation IRB»
+Soit l’«advanced IRB»
+
+25
+
+952.03
+
+Banques et caisses d’épargne
 
 c.
 
@@ -1854,7 +1918,7 @@ l’approche «de minimis»;
 
 b.
 
-l’approche standard relative aux risques de marché, ou
+l’approche standard relative aux risques de marché; ou
 
 c.
 
@@ -1865,20 +1929,22 @@ l’approche des modèles relative aux risques de marché.
 propres correspondent à la somme des fonds propres calculés selon les approches
 utilisées.
 
-25
-
-952.03
-
 Section 2
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Approche «de minimis»
 
 Art. 71
 1 Les banques qui ne dépassent pas les valeurs-limites définies peuvent calculer les
 
-fonds propres requis pour les instruments de taux d’intérêt et les titres de participation du portefeuille de négoce selon les art. 53 à 64. Elles appliquent, ce faisant, les
+fonds propres requis pour les instruments de taux d’intérêt et les titres de participa-
+
+26
+
+Ordonnance sur les fonds propres
+
+952.03
+
+tion du portefeuille de négoce selon les art. 53 à 64. Elles appliquent, ce faisant, les
 dispositions régissant l’approche choisie pour couvrir les risques de crédit.
 2 La FINMA fixe les valeurs-limites.
 
@@ -1894,7 +1960,7 @@ taux d’intérêt sont déterminés en multipliant la position nette de chaque 
 les taux mentionnés à l’annexe 6.
 1bis La FINMA édicte les dispositions techniques applicables au calcul des fonds
 propres nécessaires pour couvrir le risque spécifique des instruments de taux
-d’intérêt découlant de titrisations et répartis en tranches en fonction des risques.19
+d’intérêt découlant de titrisations et répartis en tranches en fonction des risques.23
 2 Les fonds propres nécessaires pour couvrir le risque général de marché des instru-
 
 ments de taux d’intérêt correspondent à la somme des valeurs déterminées par
@@ -1906,7 +1972,7 @@ Instruments sur actions du portefeuille de négoce
 1 Les fonds propres nécessaires pour couvrir le risque spécifique des instruments sur
 
 actions s’élèvent à 8 % de la somme des positions nettes de chaque émetteur.
-2 …20
+2 …24
 3 Les fonds propres nécessaires pour couvrir le risque général de marché des instru-
 
 ments sur actions s’élèvent à 8 % de la somme des positions nettes de chaque marché national.
@@ -1917,22 +1983,7 @@ Positions en devises
 Les fonds propres nécessaires pour couvrir le risque de marché des positions en
 devises s’élèvent à 10 % de la somme des positions nettes longues ou de la somme
 des positions nettes courtes. La somme la plus élevée est déterminante.
-
-19
-20
-
-26
-
-Introduit par le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-Abrogé par le ch. I de l'O du 10 nov. 2010, avec effet au 1er janv. 2011
-(RO 2010 5429).
-
-Ordonnance sur les fonds propres
-
 Art. 75
-
-952.03
 
 Positions en or et matières premières
 
@@ -1943,16 +1994,30 @@ la position nette.
 
 res premières sont nécessaires pour couvrir les risques sur matières premières. Des
 fonds propres supplémentaires se montant à 3 % des positions brutes de tous les
+23
+24
+
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+Abrogé par le ch. I de l’O du 10 nov. 2010, avec effet au 1er janv. 2011
+(RO 2010 5429).
+
+27
+
+952.03
+
+Banques et caisses d’épargne
+
 groupes de matières premières (somme des valeurs absolues des positions longues et
 des positions courtes) sont nécessaires pour couvrir le risque de base, le risque de
 variation des taux, ainsi que le risque de variation des prix à terme lié à d’autres
-raisons qu’un mouvement des taux d’intérêt («forward gap risk»). 21
+raisons qu’un mouvement des taux d’intérêt («forward gap risk»). 25
 
 Section 4
 
 Approche des modèles relative aux risques de marché
 
-Art. 7622
+Art. 7626
 
 Calcul
 
@@ -1986,21 +2051,6 @@ On entend par risques opérationnels le risque de perte lié à l’inadéquatio
 défaillance de procédures internes, aux personnes ou aux systèmes ou encore à des
 facteurs externes. Sont compris les risques juridiques, contrairement aux risques
 stratégiques et de réputation.
-
-21
-22
-
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-27
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 Art. 78
 
 Approches de calcul
@@ -2008,17 +2058,34 @@ Approches de calcul
 1 Les banques peuvent déterminer les fonds propres nécessaires pour couvrir les
 
 risques opérationnels selon:
+
+25
+26
+27
+
+28
+
 a.
 
 l’approche de l’indicateur de base;
 
 b.
 
-l’approche standard, ou
+l’approche standard; ou
 
 c.
 
-les approches spécifiques aux établissements (AMA23).
+les approches spécifiques aux établissements (AMA27).
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+Soit les «Advanced Measurement Approaches».
+
+Ordonnance sur les fonds propres
+
+952.03
 
 2 L’utilisation d’une approche spécifique à l’établissement requiert l’autorisation de
 
@@ -2050,7 +2117,7 @@ le résultat des opérations de négoce;
 
 d.
 
-le résultat des participations non consolidées, et
+le résultat des participations non consolidées; et
 
 e.
 
@@ -2067,16 +2134,6 @@ l’externalisation est effectuée au sein même du groupe financier et qu’ell
 4 Les banques peuvent, avec l’assentiment de la FINMA, déterminer l’indicateur des
 
 revenus sur la base des prescriptions internationales reconnues régissant l’établissement des comptes en lieu et place des prescriptions suisses applicables en la matière.
-
-23
-
-28
-
-Soit les «Advanced Measurement Approaches».
-
-952.03
-
-Ordonnance sur les fonds propres
 
 Section 2
 
@@ -2100,6 +2157,13 @@ Approche standard
 1 Les fonds propres nécessaires pour couvrir les risques opérationnels sont calculés
 
 comme suit:
+
+29
+
+952.03
+
+Banques et caisses d’épargne
+
 a.
 
 un indicateur des revenus est calculé et multiplié par le taux figurant à l’al. 2
@@ -2179,17 +2243,15 @@ Approches spécifiques aux établissements (AMA)
 
 opérationnels au moyen d’une approche spécifique à l’établissement.
 
-29
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 2 La FINMA octroie l’autorisation requise lorsque la banque dispose d’un modèle lui
 
 permettant de quantifier les risques opérationnels par l’utilisation de données des
 pertes internes et externes, d’analyses de scénarios et des facteurs déterminants de
 l’environnement des affaires et du système de contrôle interne.
+
+30
+
+Ordonnance sur les fonds propres
 
 Titre 4
 Chapitre 1
@@ -2202,6 +2264,8 @@ Objet
 Art. 83
 
 Gros risque
+
+952.03
 
 1 Un gros risque apparait lorsque la position globale envers une contrepartie ou un
 
@@ -2242,24 +2306,22 @@ te.
 des gros risques:
 a.
 
-30
-
 en cas d’utilisation de l’approche suisse:
 1. les positions sur la BRI, le FMI et les banques multilatérales de développement désignées par la FINMA,
 2. les positions d’une durée résiduelle de trois mois au plus sur les banques ainsi que sur les négociants en valeurs mobilières qui sont soumis
 à une surveillance comparable à celles des banques,
+3. les positions sur les établissements créés en commun par les banques et
+reconnus par la FINMA,
+4. les positions sur l’Association de garantie des dépôts,
 
-Ordonnance sur les fonds propres
-
-3.
-4.
-5.
+31
 
 952.03
 
-les positions sur les établissements créés en commun par les banques et
-reconnus par la FINMA,
-les positions sur l’Association de garantie des dépôts,
+Banques et caisses d’épargne
+
+5.
+
 les positions sur les bourses régulées lorsque les contrats et la couverture sont soumis quotidiennement à une évaluation aux cours du marché
 ainsi qu’à des appels de marge;
 
@@ -2301,7 +2363,7 @@ Dépassements de la limite maximale
 des gros risques ne peuvent être dépassées que:
 a.
 
-si le montant excédentaire est couvert par des fonds propres librement disponibles, ou
+si le montant excédentaire est couvert par des fonds propres librement disponibles; ou
 
 b.
 
@@ -2316,13 +2378,13 @@ gros risque, cela doit ressortir de l’état des fonds propres selon l’art. 1
 
 le délai de deux ans après l’accomplissement juridique du rapprochement.
 
-31
+32
 
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Ordonnance sur les fonds propres
 
 Art. 89
+
+952.03
 
 Positions internes du groupe
 
@@ -2334,7 +2396,7 @@ les sociétés concernées sont incluses intégralement dans la consolidation de
 propres et de la répartition des risques (consolidation intégrale) et:
 a.
 
-si elles sont soumises individuellement à une surveillance appropriée, ou
+si elles sont soumises individuellement à une surveillance appropriée; ou
 
 b.
 
@@ -2387,13 +2449,13 @@ Lorsque la banque constate qu’un gros risque dépasse la limite maximale, sans
 s’agisse d’une exception selon l’art. 88, al. 1, elle doit en informer immédiatement la
 société d’audit et la FINMA.
 
-32
-
-Ordonnance sur les fonds propres
-
-Art. 92
+33
 
 952.03
+
+Banques et caisses d’épargne
+
+Art. 92
 
 Annonce de positions internes du groupe
 
@@ -2452,13 +2514,13 @@ fonds propres de base (art. 23, al. 2), des fonds propres de base ajustés et de
 propres complémentaires (art. 31) ou qui sont déduits des fonds propres ou pondérés
 à 1250 % selon l’art. 53, al. 3 et 5, ne doivent pas être pris en compte lors du calcul
 de la position globale.
-33
+34
 
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
+Ordonnance sur les fonds propres
 
 Art. 96
+
+952.03
 
 Correctifs de valeurs individuels et provisions individuelles
 
@@ -2508,7 +2570,7 @@ autres connaîtraient des difficultés de paiement;
 c.
 
 lorsqu’elles sont détenues à titre de participation ou dominées par la même
-personne, ou
+personne; ou
 
 d.
 
@@ -2518,23 +2580,20 @@ lorsqu’elles forment un consortium.
 
 elles en cas d’identité d’un ou de tous les consorts; de même, les autres positions sur
 les consorts individuels ne doivent pas être additionnées.
+
+35
+
+952.03
+
+Banques et caisses d’épargne
+
 4 Des
 
 entreprises juridiquement indépendantes en mains publiques ne sont pas
 considérées comme formant entre elles ou avec la collectivité de droit public qui les
 domine des contreparties liées:
-
-34
-
-Ordonnance sur les fonds propres
-
-952.03
-
-a.
-
-si la collectivité de droit public n’est pas tenue légalement de répondre des
-engagements de l’entreprise, ou
-
+de droit public n’est pas tenue légalement de répondre des engagements de
+l’entreprise; ou
 b.
 
 s’il s’agit d’une banque.
@@ -2572,6 +2631,8 @@ Art. 103
 renforcements.
 2 Elle peut notamment:
 
+36
+
 a.
 
 imposer des limites d’annonce ou des limites maximales plus faibles pour
@@ -2594,6 +2655,10 @@ maximale pour certaines ou la totalité des sociétés du groupe ou l’étendre
 certaines sociétés du groupe qui ne remplissent pas les conditions de
 l’art. 89, al. 1;
 
+Ordonnance sur les fonds propres
+
+952.03
+
 e.
 
 libérer des sociétés du groupe non actives dans le domaine financier de
@@ -2603,11 +2668,6 @@ f.
 
 libérer des participations non englobées dans la consolidation, selon l’art. 8,
 al. 1, let. a, de l’intégration dans la position agrégée selon l’art. 89, al. 2;
-35
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 g.
 
@@ -2641,7 +2701,7 @@ les opérations hors bilan converties en leurs équivalents-crédits et pondér�
 c.
 
 les positions résultant des opérations de prêt, de mise en pension ou autres
-opérations similaires portant sur des valeurs mobilières (art. 111), et
+opérations similaires portant sur des valeurs mobilières (art. 111); et
 
 d.
 
@@ -2678,25 +2738,24 @@ des limites internes relatives aux risques de contreparties des transactions de
 mise et prise en pension ainsi que de prêt et emprunt de titres («securities
 lending and borrowing», SLB).
 
+37
+
+952.03
+
+Banques et caisses d’épargne
+
 2 La prise en compte de l’utilisation effective est admise pour les positions internes
 
 du groupe:
-
-36
-
 a.
 
 si les limites octroyées sont révocables;
 
 b.
 
-s’il n’existe aucune prétention juridiquement fondée à la prestation, et
-
-Ordonnance sur les fonds propres
+s’il n’existe aucune prétention juridiquement fondée à la prestation; et
 
 c.
-
-952.03
 
 si l’utilisation des limites est surveillée quotidiennement afin de garantir le
 respect permanent des prescriptions en matière de répartition des risques.
@@ -2739,7 +2798,7 @@ la solvabilité a été prise en compte lors de la décision d’octroi de créd
 garantie à son gré:
 a.
 
-comme une position directe sur le tiers, ou
+comme une position directe sur le tiers; ou
 
 b.
 
@@ -2754,41 +2813,41 @@ Crédits lombards
 
 tement avec l’approche forfaitaire (art. 60), peuvent pondérer à 50 % les crédits
 lombards qui remplissent les conditions relatives à l’approche forfaitaire (art. 60,
-al. 2). 24
+al. 2). 28
+
+28
+
+38
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+
+Ordonnance sur les fonds propres
+
+952.03
+
 2 La banque doit traiter les crédits lombards qui ne remplissent pas les conditions
 
 relatives à l’approche forfaitaire comme suit:
-
-24
-
 a.
 
 inclure la position spécifique dans la position globale de la contrepartie en
-faisant abstraction de la garantie, ou
+faisant abstraction de la garantie; ou
 
 b.
 
 répartir la garantie dans les diverses positions et les attribuer aux positions
 globales correspondantes.
 
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-37
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 3 Les banques appliquant l’approche simple, seule ou conjointement avec l’approche
 
 globale (art. 48, al. 1, let. b), doivent traiter les positions calculées selon l’approche
 simple selon l’al. 2 et les positions calculées selon l’approche globale d’après
-l’art. 118, al. 2. 25
+l’art. 118, al. 2. 29
 4 La procédure définie à l’art. 118, al. 2 ne peut être utilisée que lorsque les risques
 
 de concentration y relatifs sont limités et surveillés de manière adéquate. Dans le cas
-contraire, il y a lieu d’appliquer la procédure définie à l’al. 2, let. a ou b. 26
+contraire, il y a lieu d’appliquer la procédure définie à l’al. 2, let. a ou b. 30
 Art. 108
 
 Opérations hors bilan
@@ -2822,25 +2881,26 @@ Dérivés
 
 déduire la marge de couverture lorsqu’elle est constituée par le nantissement, ou une
 autre forme de sûreté au moins équivalente, de dépôts de fonds ou de valeurs mobilières, de métaux précieux ou de marchandises négociés auprès d’une bourse régulée
+
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+
+39
+
+952.03
+
+Banques et caisses d’épargne
+
 ou d’un marché représentatif et dans la mesure où une évaluation a lieu quotidiennement aux cours du marché.
 3 Les prescriptions de l’art. 97 sont applicables lorsqu’une opération n’est pas
 dénouée à l’échéance.
 
-25
-26
-
-38
-
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-Introduit par le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-Ordonnance sur les fonds propres
-
 Art. 111
-
-952.03
 
 Opérations de prêt, de mise en pension et opérations similaires
 portant sur des valeurs mobilières
@@ -2894,15 +2954,25 @@ les positions nettes longues en valeurs mobilières (art. 123).
 
 2 Lors du calcul de la position globale, il y a lieu d’inclure au moins les limites de
 
-crédit irrévocables communiquées à la contrepartie. 27
+crédit irrévocables communiquées à la contrepartie. 31
+
+31
+
+40
+
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+
+Ordonnance sur les fonds propres
+
 Art. 114
+
+952.03
 
 Exclusions de la position globale
 
 Les positions ci-après sont exclues du calcul de la position globale d’une contrepartie:
 a.
-
-27
 
 les positions sur:
 1. les banques centrales et les gouvernements centraux qui sont pondérées
@@ -2910,20 +2980,12 @@ les positions sur:
 2. la BRI, le FMI et certaines banques multilatérales de développement
 désignées comme telles par la FINMA;
 
-Introduit par le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-39
-
-952.03
 b.
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 les positions bénéficiant d’une garantie explicite de contreparties selon la let.
 a;
 
-c. et d. … 28
+c. et d. … 32
 e.
 
 les positions couvertes par le nantissement, ou une autre forme de sûreté de
@@ -2953,11 +3015,11 @@ Art. 115
 Pondération-risque
 
 1 Les positions sur une contrepartie sont pondérées en principe à 100 %.
-2 … 29
+2 … 33
 3 Les positions sur les corporations de droit public des classes de notations 1 et 2
 
 sont soumises à un taux de pondération de 20 %.
-Art. 115a30
+Art. 115a34
 
 Limites maximales applicables aux gros risques envers les banques
 et les négociants en valeurs mobilières
@@ -2966,10 +3028,25 @@ En dérogation à l’art. 86, la limite maximale applicable aux gros risques en
 chaque banque et négociant en valeurs mobilières s’élève à:
 a.
 
+32
+33
+34
+
 100 % des fonds propres pris en compte, dans la mesure où ceux-ci sont
 inférieurs à 250 millions de francs suisses;
+Abrogées par le ch. I de l’O du 10 nov. 2010, avec effet au 1er janv. 2011
+(RO 2010 5429).
+Abrogé par le ch. I de l’O du 10 nov. 2010, avec effet au 1er janv. 2011
+(RO 2010 5429).
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
 
+41
+
+952.03
 b.
+
+Banques et caisses d’épargne
 
 250 millions de francs suisses, dans la mesure où le montant des fonds propres pris en compte se situe entre 250 et 1000 millions de francs suisses.
 
@@ -2980,27 +3057,7 @@ Positions adossées à des sûretés
 1 Une banque peut attribuer la partie couverte des positions garanties à la position
 
 globale de la partie tierce ou à celle de la contrepartie lorsque la position est garantie
-par l’un des instruments suivants et que les conditions de l’art. 47 sont remplies:31
-28
-29
-30
-31
-
-40
-
-Abrogées par le ch. I de l'O du 10 nov. 2010, avec effet au 1er janv. 2011
-(RO 2010 5429).
-Abrogé par le ch. I de l'O du 10 nov. 2010, avec effet au 1er janv. 2011
-(RO 2010 5429).
-Introduit par le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-Ordonnance sur les fonds propres
-
-952.03
-
+par l’un des instruments suivants et que les conditions de l’art. 47 sont remplies:35
 a.
 
 des titres de dette ou de participation émis par des tiers et des parts de placements collectifs de capitaux;
@@ -3016,9 +3073,9 @@ des garanties de tiers.
 2 Lorsque la garantie est constituée par des titres de dette ou de participation émis
 
 par des tiers, par des parts de placements collectifs de capitaux ou par des placements fiduciaires effectués auprès de tiers, la banque peut également calculer les
-diverses positions selon l’art. 118. 32
-Art. 11733
-Art. 11834
+diverses positions selon l’art. 118. 36
+Art. 11737
+Art. 11838
 
 Prise en compte des sûretés
 
@@ -3047,6 +3104,26 @@ exigences de fonds propres.
 4 Les sûretés peuvent être prises en compte selon la procédure décrite aux al. 2 ou 3
 
 lorsque les risques de concentration qui en résultent sont limités et surveillés de
+35
+36
+37
+38
+
+42
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+Abrogé par le ch. I de l’O du 10 nov. 2010, avec effet au 1er janv. 2011
+(RO 2010 5429).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+
+Ordonnance sur les fonds propres
+
+952.03
+
 manière adéquate. Dans le cas contraire, il y a lieu d’appliquer la procédure définie à
 l’art. 116, al. 1.
 Art. 119
@@ -3056,24 +3133,6 @@ Opérations hors bilan
 Les opérations hors bilan doivent être converties en leur équivalent-crédit selon les
 art. 120 et 121 et pondérées avec les taux applicables à la contrepartie selon
 l’art. 115.
-
-32
-33
-34
-
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-Abrogé par le ch. I de l'O du 10 nov. 2010, avec effet au 1er janv. 2011
-(RO 2010 5429).
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-41
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 Art. 120
 
 Engagements conditionnels et engagements irrévocables
@@ -3127,7 +3186,14 @@ Dérivés
 2 Les règles de l’art. 97 sont applicables lorsqu’une opération sur dérivés n’est pas
 
 exécutée à l’échéance.
-Art. 12235
+
+43
+
+952.03
+
+Banques et caisses d’épargne
+
+Art. 12239
 
 Opérations de prêt, de mise en pension et opérations similaires
 portant sur des valeurs mobilières
@@ -3141,18 +3207,6 @@ Position globale inhérente à l’émetteur
 Sous réserve des exceptions de l’art. 114, les positions nettes longues de chaque
 émetteur se calculent séparément pour les titres de dette et de participation, du
 portefeuille de négoce et du portefeuille de banque, selon l’art. 39, mais les engagements fermes de reprise résultant d’émission peuvent être traités selon l’art. 94. La
-
-35
-
-42
-
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5429).
-
-Ordonnance sur les fonds propres
-
-952.03
-
 somme des diverses positions nettes longues correspond à la position globale inhérente à l’émetteur.
 
 Titre 5
@@ -3180,13 +3234,19 @@ lors du calcul selon l’ancien droit, les fonds propres nécessaires pour couvr
 les risques de marché selon l’art. 12, al. 5, de l’ordonnance du 17 mai 1972
 sur les banques ainsi que les déductions imputées sur les fonds propres selon
 l’art. 11d de l’ordonnance du 17 mai 1972 sur les banques doivent être ajoutés au 8 % des positions pondérées en fonction du risque selon l’art. 12, al. 2,
-de l’ordonnance du 17 mai 1972 sur les banques36.
+de l’ordonnance du 17 mai 1972 sur les banques40.
 
 2 La FINMA peut admettre d’autres adaptations des fonds propres selon l’al. 1.
 3 Les fonds propres selon l’al. 1, let. a, doivent correspondre au minimum aux pour-
 
 centages ci-après appliqués aux fonds propres selon l’al. 1, let. b, sous réserve des
 adaptations supplémentaires effectuées en application de l’al. 2:
+
+39
+40
+
+44
+
 a.
 
 95 % pour l’année 2007;
@@ -3198,6 +3258,13 @@ b.
 c.
 
 80 % pour l’année 2009.
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5429).
+RO 1995 253, 1998 16
+
+Ordonnance sur les fonds propres
+
+952.03
 
 4 Les fonds propres nécessaires selon l’art. 33, al. 1, doivent être augmentés dans
 
@@ -3210,19 +3277,8 @@ identique.
 
 appliquent pour la première fois l’IRB ou une approche spécifique à l’établissement
 après le 1er janvier 2008.
-
-36
-
-RO 1995 253, 1998 16
-
-43
-
-952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
-Art. 12537
-Art. 125a38
+Art. 12541
+Art. 125a42
 
 Dispositions transitoires de la modification du 11 novembre 2009
 
@@ -3231,7 +3287,7 @@ Dispositions transitoires de la modification du 11 novembre 2009
 de fonds propres complémentaires inférieurs additionnels 33,4 % de la somme de
 l’engagement de versement supplémentaire par sociétaire en 2010, et 16,7 % en
 2011, s’il existe un engagement écrit irrévocable du sociétaire conformément à
-l’art. 840, al. 2, CO39.
+l’art. 840, al. 2, CO43.
 2 Pour les banques cantonales qui appliquent l’AS-CH et dont tous les engagements
 
 de rang non subordonné sont garantis par le canton, la somme des fonds propres
@@ -3239,7 +3295,7 @@ exigibles d’après l’art. 33, al. 2, est réduite à concurrence de 8,4 % au
 2010, et de 4,2 % au maximum en 2011, si les fonds propres exigibles ne sont pas
 contrebalancés par des engagements de rang subordonné pris en compte selon
 l’art. 28.
-Art. 125b40
+Art. 125b44
 
 Disposition transitoire de la modification du 10 novembre 2010.
 
@@ -3258,170 +3314,192 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-37
-38
-39
-40
-
+41
+42
+43
 44
 
-Abrogé par le ch. I de l'O du 10 nov. 2010, avec effet au 1er janv. 2011
+Abrogé par le ch. I de l’O du 10 nov. 2010, avec effet au 1er janv. 2011
 (RO 2010 5429).
-Introduit par le ch. I de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6101).
 RS 220
-Introduit par le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5429).
-
-Prestations de garantie qui se liquident d’elles-mêmes dans le cadre de transactions sur marchandises
-
-Prestations de garanties qui se liquident d’elles-mêmes dans le cadre de transactions sur marchandises
-
-3.
-
-3.1
 
 45
 
-pour l’exécution d’ouvrages à l’étranger
+952.03
 
-2.2
-
-qui peuvent être dénoncés en tout temps et sans condition ou qui deviennent automatiquement caducs
-en cas de détérioration de la solvabilité du débiteur
-
-1.3
-
-Garanties des défauts de l’ouvrage
-
-comportant un engagement ferme d’une durée résiduelle excédant une année dans l’AS-CH
-ou d’une durée contractuelle initiale excédant une année dans l’AS-BRI
-
-1.2
-
-pour l’exécution d’ouvrages en Suisse
-
-comportant un engagement ferme d’une durée résiduelle n’excédant pas une année dans l’AS-CH
-ou d’une durée contractuelle initiale d’une année dans l’AS-BRI
-
-1.1
-
-2.1
-
-Engagements de crédit
-
-1.
-
-2.
-
-Engagements conditionnels et engagements irrévocables
-
-Chiffre
+Banques et caisses d’épargne
 
 Annexe 1
 (art. 41, al. 1)
 
-952.03
+Facteurs de conversion en équivalent-crédit en cas d’application de l’AS-CH et de l’AS-BRI
+Chiffre
 
-0,25
+Engagements conditionnels et engagements irrévocables
 
-0,25
-
-0,25
-
+facteurs de conversion en équivalent-crédit
 AS-CH
-
-0,50
-
-0,00
-
-0,50
-
-0,20
-
-0,50
-
-0,20
 
 AS-BRI
 
-facteurs de conversion en équivalent-crédit
+0,25
 
-Facteurs de conversion en équivalent-crédit en cas d’application de l’AS-CH et de l’AS-BRI
+0,20
+
+1.
+
+Engagements de crédit
+
+1.1
+
+comportant un engagement ferme d’une durée résiduelle n’excédant pas une année dans l’AS-CH
+ou d’une durée contractuelle initiale d’une année dans l’AS-BRI
+
+1.2
+
+comportant un engagement ferme d’une durée résiduelle excédant une année dans l’AS-CH
+ou d’une durée contractuelle initiale excédant une année dans l’AS-BRI
+
+0,50
+
+1.3
+
+qui peuvent être dénoncés en tout temps et sans condition ou qui deviennent automatiquement caducs
+en cas de détérioration de la solvabilité du débiteur
+
+0,00
+
+2.
+
+Garanties des défauts de l’ouvrage
+
+2.1
+
+pour l’exécution d’ouvrages en Suisse
+
+2.2
+
+pour l’exécution d’ouvrages à l’étranger
+
+3.
+
+Prestations de garantie qui se liquident d’elles-mêmes dans le cadre de transactions sur marchandises
+
+3.1
+
+Prestations de garanties qui se liquident d’elles-mêmes dans le cadre de transactions sur marchandises
+
+46
+
+0,25
+
+0,50
+0,50
+
+0,25
+
+0,20
+
+952.03
 
 Ordonnance sur les fonds propres
 
+Chiffre
+
+Engagements conditionnels et engagements irrévocables
+
+facteurs de conversion en équivalent-crédit
+AS-CH
+
+AS-BRI
+
+1,25
+
+1,00
+
+4.
+
 Engagements de libérer et de faire des versements supplémentaires
+
+4.1
 
 sur les titres de participation non comptabilisés sous les participations
 
+4.2
+
 sur les titres de participation lorsqu’il s’agit de participations qui ne doivent pas être consolidés
+
+2,50
+
+1,00
+
+4.3
 
 sur les titres de participation lorsqu’il s’agit de participations à consolider ou de participations
 dans le secteur des assurances
 
-Prestations de garantie
+6,25
 
-qui n’assurent pas le risque de recouvrement
-
-qui assurent le risque de recouvrement
-
-Autres engagements conditionnels
-
-Autres engagements conditionnels
-
-4.
-
-4.1
-
-4.2
-
-4.3
+1,00
 
 5.
 
+Prestations de garantie
+
 5.1
+
+qui n’assurent pas le risque de recouvrement
 
 5.2
 
+qui assurent le risque de recouvrement
+
 6.
+
+Autres engagements conditionnels
 
 6.1
 
-46
+Autres engagements conditionnels
 
-Engagements conditionnels et engagements irrévocables
+47
 
-Chiffre
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
-1,00
-
-6,25
-
-2,50
-
-1,25
-
-AS-CH
-
+0,50
 1,00
 
 0,50
-0,50
 
 1,00
-
-1,00
-
-1,00
-
-AS-BRI
-
-facteurs de conversion en équivalent-crédit
 
 952.03
+
+Banques et caisses d’épargne
+
+Annexe 2
+(art. 53, al. 1)
+
+Classe de positions de l’AS-CH lors de l’utilisation des notations externes et des pondérations y relatives
+Chiffre
+
+Classes de positions (AS-CH) avec possibilité d’utiliser les notations
+externes
+
+1.
+1.1
+1.2
+
+Gouvernements centraux et banques centrales
+Gouvernements centraux et banques centrales
+Confédération, Banque nationale suisse, Banque centrale
+européenne, Union européenne
+
+2.
+2.1
+2.2
 
 Corporations de droit public
 Corporations de droit public
@@ -3431,15 +3509,12 @@ garantis intégralement et de manière illimitée par une
 communauté publique
 Cantons sans notations
 
-2.
-2.1
-2.2
-
-47
-
+2.3
 3.
 3.1
 3.2
+
+48
 
 BRI, FMI et banques multilatérales de développement
 Banques multilatérales de développement
@@ -3448,150 +3523,141 @@ Fonds Monétaire International (FMI), certaines banques
 multilatérales de développement désignées par l’autorité
 de surveillance
 
-Gouvernements centraux et banques centrales
-Gouvernements centraux et banques centrales
-Confédération, Banque nationale suisse, Banque centrale
-européenne, Union européenne
-
-1.
-1.1
-1.2
-
-2.3
-
-Classes de positions (AS-CH) avec possibilité d’utiliser les notations
-externes
-
-Chiffre
-
-25 %
-–
-
-–
-
-25 %
-–
-
-0%
-–
-
+Classes de notations
 1
-
-25 %
-–
-
-–
-
-25 %
-–
-
-0%
-–
 
 2
 
-50 %
-–
-
-–
-
-50 %
-–
-
-25 %
-–
-
 3
 
-50 %
-–
-
-–
-
-100 %
-–
-
-100 %
-–
-
-–
-
-100 %
-–
-
-100 %
-–
+4
 
 5
 
 6
 
-100 %
-–
-
-–
-
-150 %
-–
-
-100 %
-–
-
-Classes de notations
-
-50 %
-–
-
-4
-
-150 %
-–
-
-–
-
-150 %
-–
-
-150 %
-–
-
 7
-
-100 %
-–
-
-100 %
-–
 
 sans
 notations
 
+fixe
+
+0%
+–
+
+0%
+–
+
+25 %
+–
+
 50 %
 –
 
+100 %
 –
 
-952.03
-
+100 %
 –
-25 %
 
-25 %
-
+150 %
 –
-50 %
+
+100 %
+–
 
 –
 0%
 
-fixe
+25 %
+–
 
-Annexe 2
-(art. 53, al. 1)
+25 %
+–
 
-Classe de positions de l’AS-CH lors de l’utilisation des notations externes et des pondérations y relatives
+50 %
+–
+
+100 %
+–
+
+100 %
+–
+
+150 %
+–
+
+150 %
+–
+
+100 %
+–
+
+–
+50 %
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+25 %
+
+25 %
+–
+
+25 %
+–
+
+50 %
+–
+
+50 %
+–
+
+100 %
+–
+
+100 %
+–
+
+150 %
+–
+
+50 %
+–
+
+–
+25 %
+
+952.03
 
 Ordonnance sur les fonds propres
+
+Chiffre
+
+4.
+4.1
+4.2
+4.3
+5.
+5.1
+5.2
+
+Classes de positions (AS-CH) avec possibilité d’utiliser les notations
+externes
 
 Banques et négociants en valeurs mobilières
 Banques et négociants en valeurs mobilières,
@@ -3600,12 +3666,15 @@ Banques et négociants en valeurs mobilières,
 durée résiduelle de la créance > 3 mois, < 3 ans
 Banques et négociants en valeurs mobilières,
 durée résiduelle de la créance > 3 ans
-
 Etablissements créés en commun
 Etablissements créés en commun par les banques,
 reconnus par la FINMA
 Engagements de versement à l’égard de l’Association
 de garantie des dépôts
+
+6.
+6.1
+6.2
 
 Bourses et chambres de compensation
 Bourses et chambres de compensation
@@ -3614,175 +3683,146 @@ découlent directement de contrats traités en bourse ou hors
 bourse par le biais d’une contrepartie centrale qui garantit
 l’exécution des transactions
 
-Entreprises
-Entreprises
-
-4.
-4.1
-
-5.
-5.1
-
-6.
-6.1
-6.2
-
 7.
 7.1
 
-48
+Entreprises
+Entreprises
 
-5.2
+49
 
-4.3
-
-4.2
-
-Classes de positions (AS-CH) avec possibilité d’utiliser les notations
-externes
-
-Chiffre
+Classes de notations
 1
-
-25 %
-
-25 %
-
-25 %
-–
-
-–
-
-–
-
-25 %
-–
-
-–
-
-25 %
-
-25 %
-
-25 %
 
 2
 
-–
-
-25 %
-
-25 %
-
-25 %
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
-50 %
-
-50 %
-–
-
-–
-
-–
-
-50 %
-
-50 %
-
-25 %
-
 3
 
-100 %
-
-100 %
-–
-
-–
-
-–
-
-50 %
-
-50 %
-
-100 %
-
-100 %
-–
-
-–
-
-–
-
-100 %
-
-100 %
-
-50 %
+4
 
 5
 
 6
 
-150 %
-
-150 %
-–
-
-–
-
-–
-
-100 %
-
-100 %
-
-50 %
-
-Classes de notations
-
-25 %
-
-4
-
-150 %
-
-150 %
-–
-
-–
-
-–
-
-150 %
-
-150 %
-
-150 %
-
 7
-
-100 %
-
-100 %
-–
-
-–
-
-–
-
-75 %
-
-50 %
-
-25 %
 
 sans
 notations
 
+fixe
+
+25 %
+
+25 %
+
+25 %
+
+25 %
+
+50 %
+
+50 %
+
+150 %
+
+25 %
+
+–
+
+25 %
+
+25 %
+
+50 %
+
+50 %
+
+100 %
+
+100 %
+
+150 %
+
+50 %
+
+–
+
+25 %
+
+25 %
+
+50 %
+
+50 %
+
+100 %
+
+100 %
+
+150 %
+
+75 %
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+25 %
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+25 %
+
+25 %
+–
+
+25 %
+–
+
+50 %
+–
+
+100 %
+–
+
+100 %
+–
+
+150 %
+–
+
+150 %
+–
+
+100 %
 –
 
 –
@@ -3792,15 +3832,45 @@ notations
 
 25 %
 
-–
+50 %
+
+100 %
+
+100 %
+
+150 %
+
+150 %
+
+100 %
 
 –
-
-–
-
-fixe
 
 952.03
+
+Banques et caisses d’épargne
+
+Annexe 3
+(art. 53, al. 1)
+
+Classe de positions de l’AS-BRI lors de l’utilisation des notations externes et des pondérations y relatives
+Chiffre
+
+Classes de positions (AS-BRI) avec possibilité d’utiliser les notations
+externes
+
+1.
+1.1
+1.2
+
+Gouvernement centraux et banques centrales
+Gouvernements centraux et banques centrales
+Confédération, Banque nationale suisse, Banque centrale
+européenne, Union européenne
+
+2.
+2.1
+2.2
 
 Corporations de droit public
 Corporations de droit public
@@ -3810,15 +3880,12 @@ garantis intégralement et de manière illimitée par une
 communauté publique
 Cantons sans notation
 
-2.
-2.1
-2.2
-
-49
-
+2.3
 3.
 3.1
 3.2
+
+50
 
 BRI, FMI et banques multilatérales de développement
 Banques multilatérales de développement
@@ -3827,162 +3894,155 @@ Monétaire International (FMI), certaines banques
 multilatérales de développement désignées par l’autorité
 de surveillance
 
-Gouvernement centraux et banques centrales
-Gouvernements centraux et banques centrales
-Confédération, Banque nationale suisse, Banque centrale
-européenne, Union européenne
-
-1.
-1.1
-1.2
-
-2.3
-
-Classes de positions (AS-BRI) avec possibilité d’utiliser les notations
-externes
-
-Chiffre
-
-20 %
-–
-
-–
-
-20 %
-–
-
-0%
-–
-
+Classes de notations
 1
-
-20 %
-–
-
-–
-
-20 %
-–
-
-0%
-–
 
 2
 
-50 %
-–
-
-–
-
-50 %
-–
-
-20 %
-–
-
 3
 
-50 %
-–
-
-–
-
-100 %
-–
-
-100 %
-–
-
-–
-
-100 %
-–
-
-100 %
-–
+4
 
 5
 
 6
 
-100 %
-–
-
-–
-
-150 %
-–
-
-100 %
-–
-
-Classes de notations
-
-50 %
-–
-
-4
-
-150 %
-–
-
-–
-
-150 %
-–
-
-150 %
-–
-
 7
-
-100 %
-–
-
-100 %
-–
 
 sans
 notations
 
+fixe
+
+0%
+–
+
+0%
+–
+
+20 %
+–
+
 50 %
 –
 
+100 %
 –
 
-952.03
+100 %
+–
+
+150 %
+–
+
+100 %
+–
 
 –
 0%
 
 20 %
+–
+
+20 %
+–
+
+50 %
+–
+
+100 %
+–
+
+100 %
+–
+
+150 %
+–
+
+150 %
+–
+
+100 %
+–
 
 –
 50 %
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+20 %
+
+20 %
+–
+
+20 %
+–
+
+50 %
+–
+
+50 %
+–
+
+100 %
+–
+
+100 %
+–
+
+150 %
+–
+
+50 %
+–
+
+–
 0%
 
-fixe
-
-Annexe 3
-(art. 53, al. 1)
-
-Classe de positions de l’AS-BRI lors de l’utilisation des notations externes et des pondérations y relatives
+952.03
 
 Ordonnance sur les fonds propres
+
+Chiffre
+
+4.
+4.1
+4.2
+5.
+5.1
+5.2
+
+Classes de positions (AS-BRI) avec possibilité d’utiliser les notations
+externes
 
 Banques et négociants en valeurs mobilières
 Banques et négociants en valeurs mobilières,
 durée initiale de la créance < 3 mois
 Banques et négociants en valeurs mobilières,
 durée initiale > 3 mois
-
 Etablissements créés en commun
 Etablissements créés en commun par les banques,
 reconnus par la FINMA
 Engagements de versement à l’égard de l’Association
 de garantie des dépôts
+
+6.
+6.1
+6.2
 
 Bourses et chambres de compensation
 Bourses et chambres de compensation
@@ -3991,157 +4051,128 @@ crédit découlent directement de contrats traités en bourse ou
 hors bourse par le biais d’une contrepartie centrale qui
 garantit l’exécution des transactions
 
-Entreprises
-Entreprises
-
-4.
-4.1
-
-5.
-5.1
-
-6.
-6.1
-6.2
-
 7.
 7.1
 
-50
+Entreprises
+Entreprises
 
-5.2
+51
 
-4.2
-
-Classes de positions (AS-BRI) avec possibilité d’utiliser les notations
-externes
-
-Chiffre
+Classes de notations
 1
-
-20 %
-
-20 %
-–
-
-–
-
-20 %
-
-20 %
-
-20 %
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
-20 %
-
-20 %
-–
-
-–
-
-20 %
-
-20 %
-
-20 %
 
 2
 
-50 %
-
-50 %
-–
-
-–
-
-50 %
-
-50 %
-
-20 %
-
 3
 
-100 %
-
-100 %
-–
-
-–
-
-100 %
-
-50 %
-
-100 %
-
-100 %
-–
-
-–
-
-100 %
-
-100 %
-
-50 %
+4
 
 5
 
 6
 
-150 %
-
-150 %
-–
-
-–
-
-150 %
-
-100 %
-
-50 %
-
-Classes de notations
-
-20 %
-
-4
-
-150 %
-
-150 %
-–
-
-–
-
-150 %
-
-150 %
-
-150 %
-
 7
-
-100 %
-
-100 %
-–
-
-–
-
-100 %
-
-50 %
-
-20 %
 
 sans
 notations
 
+fixe
+
+20 %
+
+20 %
+
+20 %
+
+20 %
+
+50 %
+
+50 %
+
+150 %
+
+20 %
+
+–
+
+20 %
+
+20 %
+
+50 %
+
+50 %
+
+100 %
+
+100 %
+
+150 %
+
+50 %
+
+–
+
+20 %
+
+20 %
+
+50 %
+
+100 %
+
+100 %
+
+150 %
+
+150 %
+
+100 %
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+20 %
+
+20 %
+–
+
+20 %
+–
+
+50 %
+–
+
+100 %
+–
+
+100 %
+–
+
+150 %
+–
+
+150 %
+–
+
+100 %
 –
 
 –
@@ -4149,47 +4180,61 @@ notations
 
 20 %
 
-–
+20 %
+
+50 %
+
+100 %
+
+100 %
+
+150 %
+
+150 %
+
+100 %
 
 –
-
-–
-
-fixe
 
 952.03
 
+Banques et caisses d’épargne
+
+Annexe 4
+(art. 53, al. 2)
+
+Classes de positions de l’AS-CH et de l’AS-BRI sans utilisation des notations externes et des pondérations
+y relatives
+Chiffre
+
+Classes de positions (AS-CH et AS-BRI) sans notations externes
+
+Pondérations-risque
+AS-CH
+
+1.
+
 Personnes physiques et petites entreprises («retail»)
+
+1.1
+1.2
 
 Positions sur la clientèle de détail pour autant que la valeur totale des positions sur une contrepartie
 selon l’art. 37, al. 1, non couvertes par des gages immobiliers, n’excède pas 1,5 million de francs
 et 1 % de toutes les positions sur cette clientèle
 Autres positions sur la clientèle de détail
 
-Lettres de gage
-
-Lettres de gage suisses
-
-Positions garanties directement ou indirectement par des gages immobiliers
-
-Objets d’habitation situés en Suisse et à l’étranger, jusqu’à deux tiers de la valeur vénale
-Objets d’habitation situés en Suisse et à l’étranger, au delà de deux tiers de la valeur vénale
-Immeubles agricoles situés en Suisse, jusqu’à deux tiers de la valeur vénale
-Immeubles agricoles situés en Suisse, au delà de deux tiers de la valeur vénale
-Immeubles commerciaux et objets artisanaux polyvalents, jusqu’à la moitié de la valeur vénale
-Grands objets artisanaux et industriels, jusqu’à un tiers de la valeur vénale
-
-1.
-
-1.1
-
-1.2
-
 2.
+
+Lettres de gage
 
 2.1
 
+Lettres de gage suisses
+
 3.
+
+Positions garanties directement ou indirectement par des gages immobiliers
 
 3.1
 3.2
@@ -4197,50 +4242,65 @@ Grands objets artisanaux et industriels, jusqu’à un tiers de la valeur vénal
 3.4
 3.5
 3.6
+3.7.
 
-51
+Objets d’habitation situés en Suisse et à l’étranger, jusqu’à deux tiers de la valeur vénale
+Objets d’habitation situés en Suisse et à l’étranger, au delà de deux tiers de la valeur vénale
+Immeubles agricoles situés en Suisse, jusqu’à deux tiers de la valeur vénale
+Immeubles agricoles situés en Suisse, au delà de deux tiers de la valeur vénale
+Immeubles commerciaux et objets artisanaux polyvalents, jusqu’à la moitié de la valeur vénale
+Grands objets artisanaux et industriels, jusqu’à un tiers de la valeur vénale
+Autres immeubles
 
-Classes de positions (AS-CH et AS-BRI) sans notations externes
-
-Chiffre
-
-75 %
-50 %
-75 %
-75 %
-75 %
-
-25 %
-
-35 %
-
-100 %
-
-75 %
-
-50 %
-100 %
-100 %
-100 %
-100 %
-
-20 %
+52
 
 AS-BRI
 
-Pondérations-risque
-AS-CH
+75 %
+100 %
+
+25 %
+
+20 %
+
+35 %
+75 %
+50 %
+75 %
+75 %
+75 %
+
+50 %
+100 %
+100 %
+100 %
+100 %
+100 %
 
 952.03
-Annexe 4
-(art. 53, al. 2)
-
-Classes de positions de l’AS-CH et de l’AS-BRI sans utilisation des notations externes et des pondérations
-y relatives
 
 Ordonnance sur les fonds propres
 
+Chiffre
+
+Classes de positions (AS-CH et AS-BRI) sans notations externes
+
+4.
+
+Positions subordonnées
+
+4.1
+4.2
+
+Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2
+(AS-CH) ou 3 (AS-BRI) ne dépasse pas 50 %
+Autres positions subordonnées
+
+5.
+
 Positions en souffrance
+
+5.1
 
 Positions selon ch. 3.1, ajustées à concurrence des correctifs de valeurs individuels. Les positions garanties
 par des gages immobiliers selon ch. 3.2 à 3.7 sont réputées non couvertes
@@ -4249,111 +4309,102 @@ dans la mesure où ceux-ci représentent au moins 20 % de l’encours
 Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels,
 dans la mesure où ceux-ci représentent moins de 20 % de l’encours
 
-Autres positions
-
-Liquidités
-Equivalents-crédit résultant des engagements de libérer et de faire des versements supplémentaires
-Autres positions (y.c. les délimitations comptables transitoires)
-
-4.2
-
-5.
-
-5.1
+5.2
+5.3
 
 6.
+
+Autres positions
 
 6.1
 6.2
 6.3
 
-52
+Liquidités
+Equivalents-crédit résultant des engagements de libérer et de faire des versements supplémentaires
+Autres positions (y.c. les délimitations comptables transitoires)
 
-5.3
+53
 
-5.2
+Pondérations-risque
+AS-CH
 
-Positions subordonnées
-
-Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2
-(AS-CH) ou 3 (AS-BRI) ne dépasse pas 50 %
-Autres positions subordonnées
-
-4.1
-
-Autres immeubles
-
-3.7.
-
-4.
-
-Classes de positions (AS-CH et AS-BRI) sans notations externes
-
-Chiffre
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
-250 %
+AS-BRI
 
 50 %
-
-0%
-100 %
-100 %
-
-150 %
-
-100 %
-
-100 %
 
 à traiter
 comme des
 positions non
 subordonnées
 
+250 %
+
+100 %
+100 %
+150 %
+
+0%
+100 %
 100 %
 
-AS-BRI
+952.03
+
+Banques et caisses d’épargne
+
+Annexe 5
+(art. 53, al. 3)
+
+Pondération-risque des titres de participation et parts de placements collectifs de capitaux dans l’AS-CH
+et l’AS-BRI
+Classe de positions «titres de participation et parts de placements collectifs de capitaux»
 
 Pondérations-risque
 AS-CH
 
-952.03
-
-53
-
-43
-
-42
-
-41
-
-1.1
-non
-
-oui
-
-oui
-non
-oui
-non
+AS-BRI
 
 500 %
 500 %
 125 %
 250 %
 
-AS-CH
-
-100 %42
-150 %43
+100 %46
+150 %47
 100 %
 150 %
 
-AS-BRI
+Position nette des titres de participation détenus Traités dans une bourse régulée
+dans le portefeuille de la banque et dans de le
+portefeuille négoce (cas échéant après prise en
+compte des titres détenus indirectement par le
+biais de parts à des placements collectifs de
+capitaux) représentant une participation qualifiée
+au sens de l’art. 3, al. 2, let. cbis, de la loi du
+8 nov. 1934 sur les banques45
 
-Pondérations-risque
+1.1
+
+45
+
+46
+47
+
+54
+
+Titres de participations détenus dans
+les immobilisations financières ou dans
+le portefeuille de négoce lorsque la
+banque applique l’approche
+«de minimis».
+
+oui
+non
+
+oui
+non
+oui
+non
 
 Tous les titres de participation dans le portefeuille de négoce et le portefeuille de banque doivent être pris en considération afin de déterminer la qualification de
 la participation selon l’art. 3, al. 2, let. cbis. Il y a lieu de prendre en compte également les titres de participation qui sont détenus indirectement par le biais des
@@ -4363,114 +4414,99 @@ lorsqu’il s’agit de participations à des entreprises actives dans le domain
 Les prescription relatives aux déductions à apporter aux fonds propres de base ajustés et aux fonds propres complémentaires (art. 31) doivent être observées
 lorsqu’il s’agit de participations à des entreprises actives dans le domaine financier.
 
-Titres de participations détenus dans
-les immobilisations financières ou dans
-le portefeuille de négoce lorsque la
-banque applique l’approche
-«de minimis».
-
-Position nette des titres de participation détenus Traités dans une bourse régulée
-dans le portefeuille de la banque et dans de le
-portefeuille négoce (cas échéant après prise en
-compte des titres détenus indirectement par le
-biais de parts à des placements collectifs de
-capitaux) représentant une participation qualifiée
-au sens de l’art. 3, al. 2, let. cbis, de la loi du
-8 nov. 1934 sur les banques41
-
-Classe de positions «titres de participation et parts de placements collectifs de capitaux»
-
 952.03
-Annexe 5
-(art. 53, al. 3)
-
-Pondération-risque des titres de participation et parts de placements collectifs de capitaux dans l’AS-CH
-et l’AS-BRI
 
 Ordonnance sur les fonds propres
 
-Parts de fonds de placement immobiliers
+Classe de positions «titres de participation et parts de placements collectifs de capitaux»
 
-Participations en-dehors du domaine
-bancaire, financier et des assurances
+1.2
 
-1.4
+Titres de participation dans le portefeuille de négoce qui représentent une participation qualifiée au sens de l’art. 3, al.
+2, let. cbis, de la loi fédérale du
+8 nov. 1934 sur les banques
 
-1.5
+Pondérations-risque
+AS-CH
 
-54
+AS-BRI
 
-45
-46
+250 %
+250 %
 
-44
+–48
+–49
 
-1.6
+125 %
+250 %
+250 %
 
-Parts de placements collectifs de capitaux
+100 %
+150 %
+150 %
 
-1.3
+125 %
+250 %
 
-oui
-–
-non
-
-traitées dans une bourse régulée
-
-oui
-non
-
-traitées dans une bourse régulée
-
-oui
-non
-–
-
-Parts de placements collectifs de capitaux qui ont Parts de placements collectifs de capitaux dont le
-reçu l’autorisation d’être distribuées en Suisse
-règlement
-contient un engagement de rachat quotidien des parts
-
-oui
-non
-
-Il s’agit d’une participation qualifiée dans le domaine financier
+100 %
+150 %
 
 500 %
 500 %
 1250 %
 
-125 %
-250 %
-
-125 %
-250 %
-250 %
-
-250 %
-250 %
-
-AS-CH
-
 100 %
 150 %
-–46
+–50
 
-100 %
-150 %
+Il s’agit d’une participation qualifiée dans le domaine financier
 
-100 %
-150 %
-150 %
+oui
+non
+Parts de placements collectifs de capitaux qui ont Parts de placements collectifs de capitaux dont le
+reçu l’autorisation d’être distribuées en Suisse
+règlement
+contient un engagement de rachat quotidien des parts
 
-–44
-–45
+1.3
 
-AS-BRI
+Parts de placements collectifs de capitaux
 
-Pondérations-risque
+oui
+–
+non
 
-952.03
+oui
+non
+–
+traitées dans une bourse régulée
+
+1.4
+
+Parts de fonds de placement immobiliers
+
+1.5
+
+Participations en-dehors du domaine
+bancaire, financier et des assurances
+
+oui
+non
+traitées dans une bourse régulée
+
+1.6
+
+48
+
+49
+50
+
+55
+
+oui
+non
+Positions nettes longues en propres titres de participation ou instruments de capital innovateurs détenues directement
+ou indirectement dans le portefeuille de négoce
 
 Les prescriptions en matière de risques de marché (art. 68 ss) et les prescriptions relatives aux déductions apportées aux fonds propres de base ajustés et aux
 fonds propres complémentaires (art. 31) doivent être prises en considération. Cela signifie que la part inférieure à 10 % doit être assujettie aux fonds propres
@@ -4479,24 +4515,9 @@ n’apparaît qu’en raison du mécanisme d’agrégation des titres détenus d
 Les prescriptions en matière de risques de marché doivent être observées (art. 68 ss.)
 Les prescriptions relatives aux déductions affectant les fonds propres de base ajustés (art. 23) doivent être prises en considération.
 
-oui
-non
-Positions nettes longues en propres titres de participation ou instruments de capital innovateurs détenues directement
-ou indirectement dans le portefeuille de négoce
-
-Titres de participation dans le portefeuille de négoce qui représentent une participation qualifiée au sens de l’art. 3, al.
-2, let. cbis, de la loi fédérale du
-8 nov. 1934 sur les banques
-
-1.2
-
-Classe de positions «titres de participation et parts de placements collectifs de capitaux»
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 952.03
 
-Ordonnance sur les fonds propres
+Banques et caisses d’épargne
 
 Annexe 6
 (art. 72, al. 1)
@@ -4522,6 +4543,8 @@ qualifiés
 (art. 4, let. e)
 Autres
 
+56
+
 Taux
 
 0.00 %
@@ -4544,21 +4567,24 @@ sans notations
 12.00 %
 8.00 %
 
-55
+Ordonnance sur les fonds propres
 
 952.03
-
-Surveillance des banques, des caisses d’épargne et des fonds de placement
-
 Annexe 7
 (art. 126)
 
 Modification du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
-…47
+…51
 
-47
-
-56
+51
 
 Les modifications peuvent être consultées au RO 2006 4307.
+
+57
+
+952.03
+
+58
+
+Banques et caisses d’épargne
