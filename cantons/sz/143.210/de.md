@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.210"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85543/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/85545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17394"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die wirkungsorientierte Verwaltungsführung (WOV)
 (Vom 17. März 1999)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 der Kantonsverfassung,2 nach Einsicht in Bericht und Vorlage
+gestützt auf § 40 der Kantonsverfassung, 2 nach Einsicht in Bericht und Vorlage
 des Regierungsrates,
 
 beschliesst:
@@ -65,7 +65,7 @@ a) Begriff
 
 Der Leistungsauftrag für eine Verwaltungseinheit enthält mindestens:
 
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 1
 
@@ -150,12 +150,12 @@ d) die Vergebung von Aufträgen, Arbeiten und Lieferungen.
 
 3. Kreditkontrolle und Kostenrechnung
 
-1
 Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten überwachen die Einhaltung des Globalbudgets.
 2
 Sie können zu diesem Zweck eine Kostenrechnung führen.
 3
 Der Regierungsrat sorgt für die Abstimmung zwischen Finanz- und Betriebsbuchhaltung.
+1
 
 § 13 10
 
@@ -164,12 +164,6 @@ Der Regierungsrat sorgt für die Abstimmung zwischen Finanz- und Betriebsbuchhal
 Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten sind für
 das Controlling verantwortlich und besorgen das Berichtswesen.
 2
-Der Regierungsrat evaluiert die Wirkungen der mit einem Leistungsauftrag
-ausgestatteten Verwaltungseinheiten regelmässig und gewährleistet die Information der Staatswirtschaftskommission und des Kantonsrates über die Ausführung
-der Leistungsaufträge und die Einhaltung des Globalbudgets.
-3
-Die Finanzkontrolle prüft die Ordnungsmässigkeit der Daten über die Ausführung der Leistungsaufträge und die Einhaltung des Globalbudgets.
-4
 Die Staatswirtschaftskommission beurteilt im Rahmen der parlamentarischen
 Oberaufsicht die Ausführung des Leistungsauftrages.
 1
@@ -183,11 +177,6 @@ III. Finanzhaushalt
 Das Globalbudget ist der geplante Nettoaufwand der Laufenden Rechnung einer
 Verwaltungseinheit, die mit einem Leistungsauftrag ausgestattet ist. Es umfasst
 eine Leistungsperiode und hat die Wirkung eines Voranschlagskredites.
-SRSZ 1.2.2009
-
-3
-
-143.210
 § 16 13
 § 17 14
 
@@ -195,11 +184,15 @@ SRSZ 1.2.2009
 
 Verwaltungseinheiten, die mit einem Globalbudget ausgestattet werden, sind von
 der qualitativen und quantitativen Bindung von Voranschlagskrediten befreit.
+SRSZ 1.2.2013
+
+3
+
+143.210
 § 18
 
 5. Investitionsausgaben
 
-1
 Investitionsausgaben können nicht in Globalkredite und Globalbudgets eingestellt werden.
 2
 Wird das Strassenwesen mit einem Leistungsauftrag ausgestattet, sind nur
@@ -207,6 +200,7 @@ noch für den Neubau und für bedeutende Ausbauten von Kantonsstrassen beim
 Kantonsrat Verpflichtungskredite einzuholen, die für den Kanton einmalige neue
 Ausgaben von mehr als zwei Millionen Franken zur Folge haben und die dem
 fakultativen Referendum unterliegen.
+1
 
 IV. 15
 §§ 19 - 22 16
@@ -216,7 +210,7 @@ V. Schlussbestimmungen
 
 1. Änderung bisherigen Rechts
 
-Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung)17 vom 6. Februar 1976 wird wie folgt geändert:
+Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung) 17 vom 6. Februar 1976 wird wie folgt geändert:
 
 § 22 Abs. 2
 2
@@ -237,12 +231,9 @@ Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens.
 1
 
-4
-
-143.210
 1
-GS 19.384 mit Änderungen vom 25. April 2007 (GS 21-125a) und vom 12. Dezember 2007
-(GS 21-162).
+GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS
+21-162) und vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b).
 2
 SRSZ 100.000.
 3
@@ -257,11 +248,15 @@ Abs. 1 und 2 (neu) in der Fassung vom 12. Dezember 2007.
 Abs. 4 aufgehoben am 12. Dezember 2007.
 8
 Bst. b aufgehoben am 12. Dezember 2007.
+
+4
+
+143.210
 9
 Überschrift sowie Abs. 1 und 2 in der Fassung vom 12. Dezember 2007. Bisheriger Abs. 2 wird
 neu zu Abs. 3
 10
-Überschrift, Abs. 2, 3 und 4 (neu) in der Fassung vom 12. Dezember 2007.
+Abs. 2 und 3 aufgehoben am 25. April 2012; bisheriger Abs. 4 wird zu Abs. 2.
 11
 Aufgehoben am 12. Dezember 2007.
 12
@@ -278,8 +273,9 @@ Aufgehoben am 25. April 2007.
 SRSZ 430.110.
 18
 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1.
-Januar 2008 (Abl 2007 2298) und vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2).
+Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2) und
+vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539).
 
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 5
