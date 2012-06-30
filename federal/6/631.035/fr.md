@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20090501-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des douanes
 
 631.035
 
-du 4 avril 2007 (Etat le 1er mai 2009)
+du 4 avril 2007 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -149,7 +149,6 @@ e scellés ou de marques douanières, lorsque leur nombre
 dépasse 20 pièces par envoi;
 par quart d’heure et par employé:
 a. durant les heures d’ouverture
-b. en dehors des heures d’ouverture
 
 22 fr.
 27 fr.
@@ -161,11 +160,11 @@ b. en dehors des heures d’ouverture
 13.50 fr.
 
 11 fr.
-13.50 fr.
 
-Mise à jour Salon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583), le ch. I de l’O du
-21 mai 2008 (RO 2008 2627) et le ch. III de l’O du 8 avril 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1569).
+Mise à jour selon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583), le ch. I de l’O du
+21 mai 2008 (RO 2008 2627), le ch. III de l’O du 8 avril 2009 (RO 2009 1569), et le ch. 2
+de l’annexe à l’O du 23 mai 2012 sur la délivrance des preuves d’origine, en vigueur
+depuis le 1er juillet 2012 (RO 2012 3477).
 
 3
 
@@ -202,6 +201,7 @@ Chiffre
 
 Emolument
 
+b. en dehors des heures d’ouverture
 Aucun émolument n’est perçu:
 pour les opérations officielles imputables à une erreur
 de l’administration des douanes;
@@ -250,6 +250,8 @@ des heures d’ouverture du bureau de douane
 Aucun émolument n’est perçu:
 pour les marchandises dans le trafic touristique et le courrier
 diplomatique ou consulaire;
+
+13.50 fr.
 
 30 fr. par taxation
 
@@ -750,9 +752,9 @@ Chiffre
 9.12
 9.13
 9.14
-
 8
 9
+
 10
 
 10
@@ -803,16 +805,18 @@ de justificatifs de paiement pour la redevance sur le trafic
 des poids lourds liée aux prestations
 pour l’établissement d’autres attestations et authentifications
 
-RS 641.51
-RS 641.20
-RS 641.61
-
 40 fr. par certificat
 20 fr. par form.
 10 fr. par
 justificatif
 25 fr. par
 document
+
+RS 641.51
+[RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
+annexe ch. 2, 2006 2197 annexe ch. 52, 2006 2673 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis
+le 1er janv. 2010 (RS 641.20).
+RS 641.61
 
 631.035
 
@@ -945,9 +949,9 @@ Emolument
 Convention ATA du 6 décembre 196112; Convention
 du 26 juin 1990 relative à l’admission temporaire13
 Un émolument est perçu pour la régularisation des carnets
-ATA des redevances d’entrée
-Accords de libre-échange: ordonnance du 28 mai 1997
-sur l’établissement des preuves d’origine14
+ATA
+Accords de libre-échange: ordonnance du 23 mai 2012
+sur la délivrance des preuves d’origine14
 Un émolument est perçu:
 pour l’examen préalable du certificat de circulation des
 marchandises (CCM)
@@ -968,7 +972,7 @@ pour la répartition de CCM
 
 pour l’établissement de duplicata de CCM
 Système généralisé de préférences (SGP): ordonnance
-du 17 avril 1996 relative aux règles d’origine15
+du 30 mars 2011 relative aux règles d’origine15
 Un émolument est perçu:
 pour l’établissement subséquent de CO
 pour la répartition de CO
