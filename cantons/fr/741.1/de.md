@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/20430/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/20432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -397,24 +397,21 @@ höhenungleiche Kreuzungen sowie die Anschlüsse von Strassen.
 2 Die Kosten für den Bau neuer Kreuzungen fallen zu Lasten der neuen
 Strasse, inbegriffen die erforderlichen Anpassungen der bestehenden
 Strasse oder Strassen.
-3 Unter Vorbehalt von Artikel 50a werden die Sanierungskosten von
-Kreuzungen im Verhältnis des Verkehrs jedes Armes sowie der jedem Arm
-zugute kommenden erhöhten Sicherheit und Verbesserung auf die
+3 Die Kosten für die Sanierung von Kreuzungen werden der
+Strasseneinteilung und Kreuzungskategorie entsprechend auf die
 zuführenden Strassen aufgeteilt. Das Ausführungsreglement legt die
+Kriterien für die Kostenverteilung fest.
 8
 
 Strassengesetz
 
 741.1
 
-Kriterien für die Sanierung und Kostenverteilung sowie für den Unterhalt
-fest.
 4 Die Beteiligten können eine andere Kostenverteilung vereinbaren.
 5 Bei Streitfällen entscheidet die Direktion über die Verteilung.
+
 Art. 26
-
 Brücken
-
 Beim Bau oder bei der Wiederherstellung von Brücken oder Durchlässen
 fallen die Mehrkosten für die Verbesserung des Wasserlaufes zu Lasten
 dieser Gewässerkorrektion.
@@ -430,12 +427,8 @@ wird eine angemessene Entschädigung ausbezahlt. Kommt keine Einigung
 zustande, so wird die Entschädigung durch den Enteignungsrichter
 festgesetzt.
 Art. 28
-
 Verkehrsumleitung
-
-1
-
-Bei Verkehrsstörungen sind die Anstösser gehalten, ihren Grund
+1 Bei Verkehrsstörungen sind die Anstösser gehalten, ihren Grund
 vorübergehend für die Aufrechterhaltung des Verkehrs gegen eine
 Entschädigung zur Verfügung zu stellen. Kommt über die Entschädigung
 keine Einigung zustande, so wird sie vom Enteignungsrichter festgesetzt.
@@ -445,9 +438,7 @@ eigentlichen Sicherheitsmassnahmen für die Verkehrsumleitung und die
 Kosten, welche aus dieser Benützung für den Eigentümer der Strasse
 entstehen, fallen zu Lasten desjenigen, der die Umleitung verursacht.
 Art. 29
-
 Übergabe an den Verkehr
-
 Die öffentlichen Strassen dürfen dem Verkehr erst dann übergeben werden,
 wenn
 der
@@ -460,18 +451,21 @@ getroffenen
 Sicherheitsmassnahmen dies erlauben.
 B. Vorbereitungsarbeiten und vorsorgliche Massnahmen
 Art. 30
+
 Vermessung, Sondierung und Verpflockung
+
 1 Personen, die beauftragt sind, ein Projekt für den Bau, die Korrektion
+
 oder den Unterhalt einer Kantons- oder Gemeindestrasse auszuarbeiten,
 sind berechtigt, die benötigten Grundstücke zu betreten, daselbst
+Verpflockungen anzubringen, Vermessungen und Sondierungen und alle
+übrigen zweckdienlichen Vorbereitungsarbeiten vorzunehmen. Die
 9
 
 Strassengesetz
 
 741.1
 
-Verpflockungen anzubringen, Vermessungen und Sondierungen und alle
-übrigen zweckdienlichen Vorbereitungsarbeiten vorzunehmen. Die
 interessierten Personen werden vorher durch öffentliche Bekanntmachung
 oder, sofern sie nicht zu zahlreich sind, durch persönliche Anzeige über
 dieses Vorhaben in Kenntnis gesetzt.
@@ -482,12 +476,8 @@ setzt der Enteignungsrichter diese Entschädigung fest.
 Der Verstoss gegen dieses Verbot wird nach Artikel 133 strafrechtlich
 geahndet.
 Art. 31
-
 Zeitliches Bauverbot
-
-1
-
-Die Direktion ist berechtigt, sich allen Neu- und Umbauarbeiten an
+1 Die Direktion ist berechtigt, sich allen Neu- und Umbauarbeiten an
 Häusern, Tiefbauwerken und Anpflanzungen zu widersetzen, sofern
 vorauszusehen ist, dass diese Arbeiten den Bau oder die Korrektion einer
 Kantonsstrasse erheblich erschweren würden.
@@ -504,29 +494,25 @@ c) die Pläne des Ausführungsprojekts.
 2 Der Baugrenzenplan und der Plan des Ausführungsprojekts können aus
 ein und demselben Plan bestehen.
 Art. 33
-
 Pläne von belegten Zonen
-
 1 Um die freie Verfügung über den benötigten Boden für den Bau von
-
 Kantons- und Gemeindestrassen zu sichern, kann der Staat, bzw. die
 Gemeinde, Pläne mit belegten Zonen erstellen.
 2 Die Festlegung der belegten Zonen wird in den Gemeinden durch
 Veröffentlichung im Amtsblatt, durch öffentlichen Anschlag und durch
 Auflegung der Pläne auf der Gemeindeschreiberei bekannt gegeben.
-
+3 Die bereinigten Pläne dieser belegten Zonen liegen auf der
+Gemeindeschreiberei auf, wo sie eingesehen werden können.
 10
 
 Strassengesetz
 
 741.1
 
-3
-
-Die bereinigten Pläne dieser belegten Zonen liegen auf der
-Gemeindeschreiberei auf, wo sie eingesehen werden können.
 4 Die Festlegung der belegten Zonen tritt nach ihrer Veröffentlichung in
+
 Kraft.
+
 Art. 34
 
 Wirkungen
@@ -561,7 +547,9 @@ Art, die Masse und den Standort des Werkes und dessen Nebenanlagen,
 über die entsprechenden Sicherheitsmassnahmen sowie die Einzelheiten
 technischer Natur.
 Art. 37
+
 Genehmigungsverfahren
+
 Für die Genehmigung, die Änderung und die Aufhebung der
 Baugrenzenpläne und der Pläne des Ausführungsprojekts gelten
 sinngemäss:
@@ -573,6 +561,7 @@ Art. 38
 Ergänzung und Änderungen an einem Baulinienplan
 
 …
+
 11
 
 Strassengesetz
