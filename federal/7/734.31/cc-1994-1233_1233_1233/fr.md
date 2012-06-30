@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Ordonnance du 30 mars 1994 sur les lignes électriques (OLEI)"
 short: "OLEl"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20090901-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les lignes électriques
 734.31
 
 (OLEl)
-du 30 mars 1994 (Etat le 1er septembre 2009)
+du 30 mars 1994 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 24 juin 1902 concernant les installations
@@ -83,19 +83,19 @@ moindre importance, l’organe de contrôle compétent (art. 21 de la loi sur le
 4 Les dispositions sur les lignes à courant faible sont applicables aux conducteurs à
 
 fibres optiques.
+5 La présente ordonnance n’est pas applicable aux installations électriques visées à
+
+l’art. 42, al. 1, de l’ordonnance du 23 novembre 1983 sur les chemins de fer3.4
 Art. 3
 
 Autres dispositions
 
-1 Les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort3 et celles de
+1 Les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort5 et celles de
 
-l’ordonnance du 30 mars 1994 sur le courant faible4 sont également valables pour
+l’ordonnance du 30 mars 1994 sur le courant faible6 sont également valables pour
 l’établissement, l’exploitation et l’entretien des lignes électriques.
-2 Les dispositions de l’ordonnance du 5 décembre 1994 sur les installations électri-
+2 ...7
 
-ques des chemins de fer5 sont valables pour les équipements électriques des chemins
-de fer et des funiculaires, les installations ainsi que les véhicules des funiculaires et
-des trolleybus.6
 Art. 4
 
 Définitions
@@ -121,8 +121,8 @@ Règles techniques
 ques reconnues.
 2 Sont réputées règles techniques reconnues en particulier les normes internationales
 
-harmonisées de la CEI7 et du CENELEC8. A défaut, on s’en tiendra aux normes
-suisses9.10
+harmonisées de la CEI8 et du CENELEC9. A défaut, on s’en tiendra aux normes
+suisses10.11
 
 2
 3
@@ -133,15 +133,18 @@ suisses9.10
 8
 9
 10
+11
 
 2
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+RS 742.141.1
+Introduit par le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
+1er juillet 2012 (RO 2011 6233).
 RS 734.2
 RS 734.1
-RS 734.42
-Nouvelle teneur selon l’art. 59 al. 2 de l’O du 5 déc. 1994 sur les installations électriques
-des chemins de fer (RS 734.42).
+Abrogé par le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, avec effet au 1er juillet 2012
+(RO 2011 6233).
 Commission Electrotechnique Internationale
 Comité Electrotechnique Internationale
 La liste des titres des normes ainsi que les textes s’obtiennent au Centre suisse
@@ -152,7 +155,7 @@ Lignes électriques
 
 734.31
 
-3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.11
+3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.12
 
 Art. 7
 
@@ -174,7 +177,7 @@ elles ne puissent être perturbées de manière inadmissible par d’autres inst
 
 le respect des règles techniques reconnues, les intéressés cherchent à s’entendre.
 S’ils n’y parviennent pas, le département tranche. Il consulte au préalable les organes de contrôle compétents.
-4 Les dispositions de l’ordonnance du 9 avril 199712 sur la compatibilité électromagnétique sont applicables.13
+4 Les dispositions de l’ordonnance du 9 avril 199713 sur la compatibilité électromagnétique sont applicables.14
 
 Art. 8
 
@@ -196,13 +199,15 @@ câbles ni dans les tuyaux de protection.
 être prises et que les exploitants n’arrivent pas à s’entendre sur la répartition des
 coûts, l’Office fédéral de l’énergie tranche (art. 17 LIE).
 
-11
 12
 13
+14
 
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-RS 734.5
-Introduit par le ch. 4 de l’annexe à l’O du 9 avril 1997 sur la compatibilité électromagnétique (RS 734.5).
+[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3. RO 2009 6243 annexe 3 ch. I].
+Voir actuellement l'O du 18 nov. 2009 (RS 734.5).
+Introduit par le ch. 4 de l’annexe à l’O du 9 avril 1997 sur la compatibilité
+électromagnétique (RO 1997 1008).
 
 3
 
@@ -253,7 +258,7 @@ sites, du paysage, de l’environnement et des eaux.
 2 L’établissement des lignes électriques doit affecter le moins possible le paysage, la
 
 nature et l’environnement, compte tenu de la nécessité de garantir l’approvisionnement en énergie rentable et de trouver une solution technique acceptable.
-Art. 11a14
+Art. 11a15
 
 Protection contre le rayonnement non ionisant de lignes existantes
 
@@ -262,15 +267,15 @@ l’exploitant de la ligne à haute tension avant de délivrer le permis de cons
 d’approuver le changement d’affectation si:
 a.
 
-14
 15
+16
 
 4
 
 l’affectation autorisée de surfaces à l’intérieur de zones à bâtir existantes se
 trouve élargie ou modifiée de telle manière qu’il peut en résulter de nouveaux lieux à utilisation sensible (art. 3, al. 3, let. a et b, de l’O du 23 déc.
-1999 sur la protection contre le rayonnement ionisant, ORNI15) dans l’aire
-Introduit par le ch. II 2 de l'O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
+1999 sur la protection contre le rayonnement ionisant, ORNI16) dans l’aire
+Introduit par le ch. II 2 de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 3507).
 RS 814.710
 
@@ -366,11 +371,11 @@ Contrainte maximale à la traction des conducteurs
 partir des hypothèses suivantes:
 a.
 
-une température du conducteur de –20° C, sans surcharge;
+une température du conducteur de –20 C, sans surcharge;
 
 b.
 
-une température du conducteur de 0° C et une surcharge uniformément
+une température du conducteur de 0 C et une surcharge uniformément
 répartie d’au moins 8N/m sans vent.
 
 2 Si les conditions locales montrent que des températures plus basses ou des sur-
@@ -389,11 +394,11 @@ Flèche maximale des conducteurs
 ses suivantes:
 a.
 
-une température du conducteur de 40° C;
+une température du conducteur de 40 C;
 
 b.
 
-une température du conducteur de 0° C et une surcharge uniformément
+une température du conducteur de 0 C et une surcharge uniformément
 répartie d’au moins 8 N/m sans vent.
 
 2 Si les conditions locales montrent que des températures plus élevées ou des sur-
@@ -460,7 +465,7 @@ tutifs doivent être dimensionnés et construits de façon à résister aux char
 les efforts qui agissent sur un support ou sur un de ses éléments. Il faut considérer:
 a.
 
-les efforts dus aux conducteurs à 0° C et une surcharge uniformément répartie d’au moins 8 N/m par conducteur ou câble aérien;
+les efforts dus aux conducteurs à 0 C et une surcharge uniformément répartie d’au moins 8 N/m par conducteur ou câble aérien;
 
 b.
 
@@ -758,13 +763,13 @@ Energie
 4 Au-dessus d’un terrain de football, la distance au sol des conducteurs et des câbles
 
 aériens doit atteindre au moins 15 m pour la flèche du conducteur à une température
-de 40° C. L’organe de contrôle peut autoriser, à titre exceptionnel, des distances
+de 40 C. L’organe de contrôle peut autoriser, à titre exceptionnel, des distances
 inférieures pour des terrains d’importance secondaire.
 5 Au-dessus des places de jeux ou de sport, la distance verticale entre les conduc-
 
 teurs ou les câbles aériens et tous les types de clôtures, treillis de protection, etc., ne
 doit pas être inférieure à 2,5 m + 0,01 m par kV de tension nominale pour la flèche
-du conducteur à une température de 40° C.
+du conducteur à une température de 40 C.
 6 Les tribunes, locaux des clubs, vestiaires et autres équipements similaires des pla-
 
 ces de jeux ou de sport sont considérés comme des bâtiments.
@@ -822,20 +827,20 @@ nécessaire, on placera des signaux de navigation ou de mise en garde.
 
 tée pour la flèche maximale des conducteurs et le niveau des hautes eaux, doit être
 au minimum de 4 m plus 0,01 m par kV de tension nominale.
+
+12
+
+Lignes électriques
+
 Art. 41
+
+734.31
 
 Luminaires sur les supports d’une ligne à haute tension
 
 1 Les luminaires peuvent être montés sur des supports de lignes aériennes à haute
 
 tension:
-
-12
-
-Lignes électriques
-
-734.31
-
 a.
 
 si la ligne et l’entretien de l’installation d’éclairage sont sous la responsabilité du même exploitant;
@@ -888,17 +893,18 @@ Panneaux de signalisation et parois de protection
 1 Les distances valables pour les panneaux de signalisation et les parois de protec-
 
 tion permanentes sont les mêmes que pour les candélabres.
-2 Les travaux d’entretien des panneaux de signalisation, des parois de protection ou
-
-objets similaires ne doivent pas être entravés par des lignes aériennes proches; le
-personnel doit pouvoir travailler sans danger.
 
 13
 
 734.31
-Art. 44
 
 Energie
+
+2 Les travaux d’entretien des panneaux de signalisation, des parois de protection ou
+
+objets similaires ne doivent pas être entravés par des lignes aériennes proches; le
+personnel doit pouvoir travailler sans danger.
+Art. 44
 
 Places de tir
 
@@ -945,22 +951,20 @@ Contrainte maximale à la traction des conducteurs
 1 La contrainte maximale à la traction d’un conducteur se calcule à partir des hypo-
 
 thèses suivantes:
-
+a.
 14
 
-a.
-
-une température du conducteur de –20° C, sans surcharge;
-
-b.
-
-une température du conducteur de 0° C et une surcharge uniformément
-répartie d’au moins 20 N/m sur chaque conducteur ou conducteur partiel,
-sans vent.
+une température du conducteur de –20 C, sans surcharge;
 
 Lignes électriques
 
+b.
+
 734.31
+
+une température du conducteur de 0 C et une surcharge uniformément
+répartie d’au moins 20 N/m sur chaque conducteur ou conducteur partiel,
+sans vent.
 
 2 Si les conditions locales montrent que des températures plus basses ou des surchar-
 
@@ -977,11 +981,11 @@ Flèche maximale des conducteurs
 
 a.
 
-une température du conducteur de 40° C;
+une température du conducteur de 40 C;
 
 b.
 
-une température du conducteur de 0° C et une surcharge uniformément répartie d’au moins 20 N/m sur chaque conducteur ou conducteur partiel, sans
+une température du conducteur de 0 C et une surcharge uniformément répartie d’au moins 20 N/m sur chaque conducteur ou conducteur partiel, sans
 vent.
 
 2 Si les conditions locales montrent que des températures plus élevées ou des sur-
@@ -1024,16 +1028,14 @@ a.
 
 au minimum 1,25 en cas de sollicitations par les forces électrodynamiques
 du conducteur résultant de courants de courts-circuits;
-
-b.
-
-au minimum 2,8 en cas de sollicitations par les charges statiques maximales.
-
 15
 
 734.31
+b.
 
 Energie
+
+au minimum 2,8 en cas de sollicitations par les charges statiques maximales.
 
 2 Les isolateurs en céramique ou en verre à capots et tiges doivent présenter les coef-
 
@@ -1413,10 +1415,10 @@ les gaines doivent être respectées pour les câbles dont les gaines métalliqu
 mises à la terre à l’une des extrémités ou aux deux extrémités en croisant les câbles.
 4 La mise à terre des lignes en câbles à courant faible doit correspondre aux disposi-
 
-tions de l’ordonnance du 30 mars 1994 sur le courant faible16.
+tions de l’ordonnance du 30 mars 1994 sur le courant faible17.
 5 La mise à la terre des lignes en câbles à courant fort doit correspondre aux dispo-
 
-sitions de l’ordonnance du 30 mars 1994 sur le courant fort17.
+sitions de l’ordonnance du 30 mars 1994 sur le courant fort18.
 
 Section 2
 Dispositions particulières pour les lignes en câbles à courant fort
@@ -1427,8 +1429,8 @@ Types de câbles
 1 On utilisera des câbles de réseau pour le transport de l’énergie électrique. Des
 
 exceptions seront admises si la ligne traverse uniquement la propriété de l’exploitant.
-16
 17
+18
 
 RS 734.1
 RS 734.2
@@ -1491,8 +1493,8 @@ Tracé des lignes aériennes
 
 1 Les rapprochements, les parallélismes et les croisements de lignes aériennes entre
 
-elles sur des supports communs ne sont admis que:18
-18
+elles sur des supports communs ne sont admis que:19
+19
 
 22
 
@@ -1510,7 +1512,7 @@ b.
 
 si l’établissement, l’exploitation et l’entretien sont réglés par des conventions écrites entre les exploitants concernés.
 
-2 …19
+2 ...20
 3 Les lignes aériennes doivent être planifiées et disposées de manière qu’elles se
 
 croisent le moins possible.
@@ -1553,9 +1555,9 @@ de sécurité n’est prescrite pour les rapprochements, les parallélismes et l
 
 a.
 
-19
+20
 
-pour le conducteur supérieur: une température du conducteur de 0° C avec
+pour le conducteur supérieur: une température du conducteur de 0 C avec
 surcharge en tenant compte d’une augmentation possible de la flèche en présence de fixations à glissement limité ou de suspensions mobiles;
 
 Abrogé par le ch. 5 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
@@ -1567,7 +1569,7 @@ b.
 
 Energie
 
-pour le conducteur inférieur: une température du conducteur de 0° C sans
+pour le conducteur inférieur: une température du conducteur de 0 C sans
 surcharge.
 
 4 Les exploitants sont tenus de se fournir mutuellement les données nécessaires au
@@ -1607,7 +1609,7 @@ Art. 85
 Parallélismes de lignes à courant faible et de lignes à haute tension
 sur des supports communs
 
-1 ...20
+1 ...21
 2 Les conducteurs nus à haute tension doivent être équipés de fixations rigides sur
 
 toute la longueur du parallélisme. Les conducteurs à courant faible doivent satisfaire
@@ -1619,7 +1621,7 @@ des supports communs sont admis.
 
 1,3 fois la valeur de la tension de terre maximale susceptible d’apparaître.
 
-20
+21
 
 24
 
@@ -1634,7 +1636,7 @@ Art. 86
 Croisements de lignes à courant faible et de lignes à haute tension
 sur des supports communs
 
-1 ...21
+1 ...22
 2 Les croisements de lignes à courant faible avec des câbles aériens à haute tension
 
 sur des supports communs sont admis.
@@ -1669,8 +1671,8 @@ En cas de parallélismes de lignes aériennes à courant fort sur des supports d
 les distances directes peuvent se calculer selon l’annexe 6 et non plus selon l’annexe 17:
 a.
 
-si le conducteur inférieur d’une ligne à 0° C avec surcharge se trouve au
-moins 1 m plus haut que le conducteur supérieur de l’autre ligne à 0° C sans
+si le conducteur inférieur d’une ligne à 0 C avec surcharge se trouve au
+moins 1 m plus haut que le conducteur supérieur de l’autre ligne à 0 C sans
 surcharge; et
 
 b.
@@ -1684,7 +1686,7 @@ Croisements ultérieurs
 Lorsque un croisement de lignes aériennes à courant fort doit être effectué exceptionnellement après coup sur un support commun non initialement prévu à cet effet,
 la résistance mécanique du support et de sa fondation doit satisfaire aux nouvelles
 charges.
-21
+22
 
 Abrogé par le ch. 5 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
 
@@ -2032,8 +2034,8 @@ Lignes électriques
 
 4 Les revêtements de protection métalliques et les armatures métalliques de câbles au
 
-voisinage des voies sont soumis aux dispositions de l’ordonnance du 7 juillet 193322
-sur l’établissement, l’exploitation et l’entretien des installations électriques des chemins de fer.
+voisinage des voies sont soumis aux art. 42 à 46 de l’ordonnance du 23 novembre
+1983 sur les chemins de fer23.24
 Art. 104
 
 Passage des lignes aériennes à haute tension sous les ponts
@@ -2046,7 +2048,7 @@ aériens et les éléments de construction ou les installations d’exploitation
 a.
 
 une distance directe minimale de 2,5 m + 0,01 m par kV de tension nominale
-pour une température de 0° C sans surcharge;
+pour une température de 0 C sans surcharge;
 
 b.
 
@@ -2085,11 +2087,13 @@ Mises à la terre
 1 Les pylônes d’un téléphérique qui sont situés dans le voisinage immédiat de rap-
 
 prochements ou de croisements, mais aussi les stations du téléphérique et les éventuelles constructions protectrices doivent être mis à la terre.
-22
 
-[RS 4 903; RO 1957 617, 1994 1199 art. 85, 1989 1834 art. 42 ch. 3. RO 1995 1024
-art. 58]. Actuellement «O du 5 déc. 1994 sur les installation électriques des chemins de
-fer» (RS 734.42).
+23
+24
+
+RS 742.141.1
+Nouvelle teneur selon le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
+1er juillet 2012 (RO 2011 6233).
 
 31
 
@@ -2194,14 +2198,14 @@ parties accessibles des pylônes.
 
 a.
 
-une température du conducteur de 0° C, avec surcharge sur la ligne aérienne
+une température du conducteur de 0 C, avec surcharge sur la ligne aérienne
 et 0,7 fois la flèche considérée pour les câbles et fils de téléphériques non
-chargés à une température de 0° C;
+chargés à une température de 0 C;
 
 b.
 
-une température du conducteur de 40° C et 0,7 fois la flèche considérée pour
-les câbles et fils de téléphériques à 15° C non chargés;
+une température du conducteur de 40 C et 0,7 fois la flèche considérée pour
+les câbles et fils de téléphériques à 15 C non chargés;
 
 c.
 
@@ -2371,7 +2375,7 @@ d’exploitation du pont:
 a.
 
 une distance directe minimale de 2,5 m + 0,01 m par kV de tension nominale
-pour une température du conducteur de 0° C sans surcharge;
+pour une température du conducteur de 0 C sans surcharge;
 
 b.
 
@@ -2434,7 +2438,7 @@ Parallélismes
 
 1 En cas de parallélisme de lignes aériennes avec des conduites soumises à la loi du
 
-4 octobre 1963 sur les installations de transport par conduites23, on examinera:
+4 octobre 1963 sur les installations de transport par conduites25, on examinera:
 a.
 
 si des couplages inductifs peuvent causer des tensions électriques élevées
@@ -2476,7 +2480,7 @@ ou de croisement de lignes électriques avec des conduites soumises à la loi su
 installations de transport par conduites.
 2 Les organes de contrôle peuvent autoriser des distances inférieures:
 
-23
+25
 
 a.
 
@@ -2709,7 +2713,7 @@ Art. 139
 
 Travaux sur les lignes à courant fort
 
-Les travaux sur les lignes à courant fort sont régis par les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort24.
+Les travaux sur les lignes à courant fort sont régis par les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort26.
 Art. 140
 
 Travaux sur les lignes en câbles
@@ -2748,7 +2752,7 @@ téléphérique, les exploitants des deux installations doivent établir une con
 écrite sur la façon de procéder et sur le déclenchement immédiat de la ligne en cas
 d’urgence.
 
-24
+26
 
 RS 734.2
 
@@ -2769,20 +2773,18 @@ Titre 4
 
 Dispositions finales
 
-Art. 14325
+Art. 14327
 Art. 144
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 juillet 1933 sur les parallélismes et les croisements de lignes
-électriques entre elles et avec les chemins de fer26 est abrogée.
+électriques entre elles et avec les chemins de fer28 est abrogée.
 Art. 145
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 mars 1986 sur les installations de transport à câbles27 est modifiée comme il suit:
-Art. 5, al. 2
-…
+...29
 Art. 146
 
 Dispositions transitoires
@@ -2796,22 +2798,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 1994.
 
-25
-26
 27
+28
+29
 
 42
 
 Abrogé par le ch. IV 25 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RS 4 884]
-[RO 1986 632, 1991 1476 art. 34 ch. 4, 1997 1008 annexe ch. 6, 1999 754 annexe ch. 5,
-2000 2103 annexe ch. II 3 2538 2777, 2005 4957. RO 2007 39 art. 70 let. a]
+La mod. peut être consultée au RO 1994 1233.
 
 Lignes électriques
 
 734.31
-Annexe 1
+Annexe 130
 (art. 4)
 
 Définitions
@@ -2829,8 +2830,8 @@ construction fixe (19).
 
 3
 
-Angle de ligne α: angle sur le plan horizontal à la hauteur d’un support
-entre l’arrivée d’un tronçon de ligne et le départ (dans le sens de la numérotation des supports). Pour les tracés de ligne rectilignes, α = 200 g.
+Angle de ligne : angle sur le plan horizontal à la hauteur d’un support
+entre l’arrivée d’un tronçon de ligne et le départ (dans le sens de la numérotation des supports). Pour les tracés de ligne rectilignes,  = 200 g.
 Lorsqu’il existe plusieurs départs, il faut rapporter tous les angles de lignes
 à la même origine (22).
 
@@ -2881,15 +2882,20 @@ Conducteur de terre: conducteur mis à la terre pour l’écoulement des courant
 
 Corde: conducteur constitué de fils toronnés (29).
 
-14
+30
 
-Corde compound: conducteur constitué de fils torsadés de différents matériaux (35).
+Mise à jour selon le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er
+juillet 2012 (RO 2011 6233).
 
 43
 
 734.31
 
 Energie
+
+14
+
+Corde compound: conducteur constitué de fils torsadés de différents matériaux (35).
 
 15
 
@@ -2931,11 +2937,9 @@ l’augmentation unilatérale de la flèche en cas de fortes tractions non prév
 
 22
 
-Installation de ligne de contact: fils de contact, câbles porteurs, supports,
-postes de couplage et parties sous tension (avec U ≥ 2 Ufil de contact) sur la
-plate-forme de la voie ou dans son voisinage immédiat. Les rails de contact
-d’alimentation des véhicules moteurs sont également considérés comme
-des installations de ligne de contact (6).
+Installation de ligne de contact: installation électrique conformément à
+l’annexe 4, let. c, de l’ordonnance du 23 novembre 1983 sur les chemins de
+fer31.
 
 23
 
@@ -2966,16 +2970,20 @@ d’armatures et d’accessoires de câbles (15).
 
 Ligne ordinaire: ligne aérienne dont les points d’appui voisins sont éloignés les uns des autres de 60 m au maximum (28).
 
-29
-
-Plate-forme indépendante: plate-forme où il n’est possible de circuler
-qu’avec des véhicules sur rails (34).
+31
 
 44
+
+RS 742.141.1
 
 Lignes électriques
 
 734.31
+
+29
+
+Plate-forme indépendante: plate-forme où il n’est possible de circuler
+qu’avec des véhicules sur rails (34).
 
 30
 
@@ -3002,15 +3010,20 @@ support (30.1).
 Portée équivalente (aid): portée de substitution fictive, calculée pour un
 tronçon situé entre deux points d’ancrage (30.2).
 
-ψk = angle d’inclinaison de la droite reliant les points de suspension de la
+
+
+k = angle d’inclinaison de la droite reliant les points de suspension de la
 portée ak.
+
 32.3
 
 Portée virtuelle (av): portée apparente en cas de hauteurs différentes des
 points de suspension du conducteur, établie par la longueur de la corde
 horizontale passant entre le point de suspension supérieur et le point d’intersection avec la chaînette prolongée au-delà du point de suspension inférieur (30.3).
 
-ψ = angle d’inclinaison
+
+
+ = angle d’inclinaison
 c=FH: q
 a =
 c =
@@ -3022,7 +3035,7 @@ paramètre de la chaînette [m]
 traction horizontale [N]
 poids de la corde par unité de longueur, y compris une surcharge éventuelle
 [N/m]
-Δh = différence de hauteur des points de suspension [m].
+h = différence de hauteur des points de suspension [m].
 
 45
 
@@ -3477,18 +3490,21 @@ Il y a lieu de vérifier la résistance au flambage des éléments de constructi
 4.2
 
 Pour un effort de compression dirigé dans l’axe ou quasi parallèlement à
-celui-ci, la contrainte σk ne devra pas dépasser les valeurs suivantes:
-σk = 13,2 – 0,092 · λ [N/mm2] pour 13 ≤ λ ≤ 100
-σk =
+celui-ci, la contrainte k ne devra pas dépasser les valeurs suivantes:
 
-4 ⋅ 10 4
-[N/mm2] pour λ > 100
-λ2
+
 
-avec λ =
-
-lk
+k = 13,2 – 0,092 ·  [N/mm2] pour 13    100
+4  10 4
+k =
+[N/mm2] pour   100
+2
+l
+avec  = k
 i
+
+
+
 
 lk: longueur de flambage [cm]
 i: rayon de giration [cm]
@@ -3553,7 +3569,7 @@ Lignes à haute tension exploitées
 
 1)
 
-28
+32
 
 54
 
@@ -3570,7 +3586,7 @@ après entente entre les intéressés et la Direction générale des PTT Telecom
 3.
 
 Les directives et méthodes de mesures s’inspirent de la publication du
-CISPR28 no 16, ch. 21.
+CISPR32 no 16, ch. 21.
 
 Comité International Spécial des Perturbations Radioélectriques.
 
@@ -3647,13 +3663,13 @@ inférieure aux valeurs suivantes (tableau 2.4.1):
 
 z=k·
 
-f + l k + C1
+f  l k + C1
 
 – circuits différents:
 
 z=k·
 
-f + l k + C2
+f  l k + C2
 
 Les distances C3 et C4 constituent des minima pour des conducteurs déviés
 par le vent. En conséquence, la déviation des conducteurs doit être déterminée avec des différences de pression du vent allant jusqu’à 40 %.
@@ -3680,13 +3696,13 @@ doit pas être inférieure aux valeurs suivantes (tableau 2.4.1):
 
 z=k·
 
-df + C3 ≥ C1
+df + C3 C1
 
 – circuits différents:
 
 z=k·
 
-df + C4 ≥ C2
+df + C4 C2
 
 Une distance minimale de 0,9 m est toutefois requise dans tous les cas.
 2.3
@@ -3956,7 +3972,7 @@ Energie
 
 Diagramme 2.4.2
 
-Facteur k en fonction de l’angle du système β, de la section des conducteurs et de
+Facteur k en fonction de l’angle du système , de la section des conducteurs et de
 leur matériau, ainsi que de la pression du vent.
 
 Facteur k Pression du vent 500 N/m2
@@ -3982,7 +3998,7 @@ Facteur k
 60
 angle du système β [ ° ]
 
-0 < w ≤ 16,8
+0 < w  16,8
 
 Cu
 Ac
@@ -3992,23 +4008,23 @@ Al, Ad
 : A > 95 mm2
 : A > 600 mm2
 
-16,8 < w ≤ 28,5
+16,8 < w  28,5
 
 Cu
 Ac
 Al, Ad
 
-: 19,6 ≤ A ≤ 70 mm2
-: 50 ≤ A ≤ 95 mm2
-: 300 ≤ A ≤ 600 mm2
+: 19,6  A  70 mm2
+: 50  A  95 mm2
+: 300  A  600 mm2
 
-28,5 < w ≤ 42,8
+28,5 < w  42,8
 
 Ac
 Al, Ad
 
 : A < 50 mm2
-: 185 ≤ A < 300 mm2
+: 185  A < 300 mm2
 
 42,8 < w
 
@@ -4022,7 +4038,7 @@ Al, Ad
 
 90
 
-Pour d’autres matériaux, le facteur k se détermine à l’aide de l’angle d’oscillation ϕ.
+Pour d’autres matériaux, le facteur k se détermine à l’aide de l’angle d’oscillation .
 
 58
 
@@ -4032,7 +4048,7 @@ Lignes électriques
 
 Diagramme 2.4.3
 
-Facteur k en fonction de l’angle du système β, de la section des conducteurs et de
+Facteur k en fonction de l’angle du système , de la section des conducteurs et de
 leur matériau, ainsi que de la pression du vent.
 
 Facteur k Pression du vent 650 N/m2
@@ -4058,7 +4074,7 @@ Facteur k
 60
 angle du système β [ ° ]
 
-0 < w ≤ 12,9
+0 < w  12,9
 
 Cu
 Ac
@@ -4068,17 +4084,17 @@ Al, Ad
 : A > 150 mm2
 : A > 1000 mm2
 
-12,9 < w ≤ 22,0
+12,9 < w  22,0
 
 Cu
 Ac
 Al, Ad
 
-: 50 ≤ A ≤ 95 mm2
-: 70 ≤ A ≤ 150 mm2
-: 500 ≤ A ≤ 1000 mm2
+: 50  A  95 mm2
+: 70  A  150 mm2
+: 500  A  1000 mm2
 
-22,0 < w ≤ 33,0
+22,0 < w  33,0
 
 Cu
 Ac
@@ -4086,7 +4102,7 @@ Al, Ad
 
 : A < 50 mm2
 : A < 70 mm2
-: 240 ≤ A < 500 mm2
+: 240  A < 500 mm2
 
 33,0 < w
 
@@ -4100,7 +4116,7 @@ Al, Ad
 
 90
 
-Pour d’autres matériaux, le facteur k se détermine à l’aide de l’angle d’oscillation ϕ.
+Pour d’autres matériaux, le facteur k se détermine à l’aide de l’angle d’oscillation .
 
 59
 
@@ -4108,20 +4124,20 @@ Pour d’autres matériaux, le facteur k se détermine à l’aide de l’angle 
 
 Energie
 
-Détermination du facteur k en fonction de l’angle du système β et de l’angle
-d’oscillation ϕ dû à la pression du vent
-– Angle du système β:
+Détermination du facteur k en fonction de l’angle du système  et de l’angle
+d’oscillation  dû à la pression du vent
+– Angle du système :
 
 angle d’un conducteur rapporté à la verticale du conducteur voisin
 
-β1
+
 
 1
 
 2
 3
-β3
-– Angle d’oscillation ϕ: arc tg (p · d/q · 10–4)
+
+– Angle d’oscillation : arc tg (p · d/q · 10–4)
 – indice w:
 w = d/q
 d: diamètre du conducteur ou de la corde [mm]
@@ -4130,7 +4146,7 @@ q: poids du conducteur ou de la corde [kg/m]
 p1 = 500 N/m2
 p2 = 650 N/m2
 – Facteur k:
-Angle d’oscillation ϕ [°]
+Angle d’oscillation  [°]
 
 P = 500 N/m2
 Diagramme 2.4.2
@@ -4138,20 +4154,20 @@ Diagramme 2.4.2
 P = 650 N/m2
 Diagramme 2.4.3
 
-0° < ϕ ≤ 40°
-40° < ϕ ≤ 55°
-55° < ϕ ≤ 65°
-65° < ϕ
+0°    40°
+40°    55°
+55°    65°
+65°  
 
-0 < w ≤ 16,8
-16,8 < w ≤ 28,5
-28,5 < w ≤ 42,8
-42,8 < w
+0  w  16,8
+16,8  w  28,5
+28,5  w  42,8
+42,8  w
 
-0 < w ≤ 12,9
-12,9 < w ≤ 22,0
-22,0 < w ≤ 33,0
-33,0 < w
+0  w  12,9
+12,9  w  22,0
+22,0  w  33,0
+33,0  w
 
 60
 
@@ -4224,7 +4240,7 @@ Figure 1
 Le bâtiment est plus bas que le conducteur inférieur
 Zone de rapprochement ou de survol
 
-⊗:
+
 
 Droite reliant entre eux les points de fixation des chaînes d’ancrage ou de suspension de
 la portée concernée par le rapprochement
@@ -4234,7 +4250,7 @@ lk: Longueur de la chaîne de suspension
 lk = 0
 – chaîne de suspension unilatérale:
 lk réduit dans le rapport des portées partielles
-ϕ: Angle d’oscillation en cas de déviation du conducteur due au vent
+: Angle d’oscillation en cas de déviation du conducteur due au vent
 s: 0,01 m par kV de tension nominale.
 
 62
@@ -4249,19 +4265,19 @@ Figure 2
 
 Le bâtiment est plus élevé que le conducteur inférieur
 
-⊗:
+
 
 Droite reliant entre eux les points de fixation des chaînes d’ancrage ou de suspension de
 la portée concernée par le rapprochement
 f10: Flèche du conducteur à 10 °C à l’endroit du rapprochement
 lk: Longueur de la chaîne de suspension
-– chaîne d’ancrage:
 lk = 0
-lk réduit dans le rapport des portées partielles
+– chaîne d’ancrage:
 – chaîne de suspension unilatérale:
-ϕ: Angle d’oscillation en cas de déviation du conducteur due au vent
+lk réduit dans le rapport des portées partielles
+: Angle d’oscillation en cas de déviation du conducteur due au vent
 s: 0,01 m par kV de tension nominale.
-Δh: Hauteur du dépassement entre le conducteur inférieur et le bord du toit.
+h: Hauteur du dépassement entre le conducteur inférieur et le bord du toit.
 
 63
 
@@ -4370,7 +4386,7 @@ rupture sible
 
 Fil
 
-A ≤ 50 mm2
+A  50 mm2
 
 8,9 · 10–6
 
@@ -4384,7 +4400,7 @@ A ≤ 50 mm2
 
 Fil
 
-A ≤ 50 mm2
+A  50 mm2
 
 8,9 · 10–6
 
@@ -4437,7 +4453,7 @@ Corde
 190
 
 Fil
-A ≤ 50 mm2
+A  50 mm2
 Corde
 
 7,8 · 10–6
@@ -4455,7 +4471,7 @@ teur
 
 Fil
 
-A ≤ 50 mm2
+A  50 mm2
 
 Poids
 spécifique
@@ -4463,7 +4479,7 @@ spécifique
 200
 185
 
-Pour les cordes en aluminium à âme d’acier, la contrainte admissible est ≤ 130 N/mm2.
+Pour les cordes en aluminium à âme d’acier, la contrainte admissible est  130 N/mm2.
 Limite d’élasticité: 1 %.
 
 734.31
@@ -4934,7 +4950,7 @@ pour portées [m]
 
 Etat
 
-∅
+
 
 Section 20
 [mm2]
@@ -5200,9 +5216,9 @@ Acier
 
 1.1
 
-Les barres sollicitées à la compression pure doivent être calculées au flambage. L’élancement λ des barres des supports en treillis ne doit pas dépasser les valeurs suivantes:
-– λk ≤ 200 pour les montants et les diagonales;
-– λk ≤ 250 pour les autres pièces de construction (éléments secondaires).
+Les barres sollicitées à la compression pure doivent être calculées au flambage. L’élancement  des barres des supports en treillis ne doit pas dépasser les valeurs suivantes:
+– k  200 pour les montants et les diagonales;
+– k  250 pour les autres pièces de construction (éléments secondaires).
 
 1.2
 
@@ -5226,9 +5242,9 @@ montants encastrés à l’une des extrémités dans la fondation.
 
 1.6
 
-Il faut respecter une distance minimale de 1,2× le diamètre du boulon entre
+Il faut respecter une distance minimale de 1,2 le diamètre du boulon entre
 l’axe du trou et le bord de la pièce pour les assemblages boulonnés.
-L’entraxe des boulons doit être au minimum de 2,2× le diamètre des boulons.
+L’entraxe des boulons doit être au minimum de 2,2 le diamètre des boulons.
 
 1.7
 
@@ -5327,12 +5343,12 @@ compression perpendiculaire au sens des fibres
 cisaillement parallèle au sens des fibres
 cisaillement perpendiculaire au sens des fibres
 
-σb
-σz
-σd║,
-σd
-τ║,
-τ
+b
+z
+d║,
+d
+║,
+
 
 45
 30
@@ -5352,22 +5368,22 @@ Lorsque l’effort de compression agit dans l’axe de la section de bois massif
 
 Lignes électriques
 
-– σk = 33–0,23 · λ
-– σk =
+– k = 33–0,23 · 
+– k =
 
 10 5
-λ2
+2
 
-– λ=
+– =
 
 lk
 i
 
-[N/mm2] pour 13 ≤ λ ≤ 100
-[N/mm2] pour λ > 100
+[N/mm2] pour 13    100
+[N/mm2] pour   100
+lk: longueur de flambage [cm]
+i: rayon de giration [cm]
 
-– lk: longueur de flambage [cm]
-– i: rayon de giration [cm]
 3.3
 
 Le facteur de sécurité relatif aux contraintes limites est de 3.
@@ -5381,7 +5397,7 @@ indépendamment des haubans éventuels.
 3.5
 
 Pour les mâts jumelés sollicités à la flexion dans la direction du plan des
-deux axes des mâts, il faut calculer avec un coefficient n = 3 (3 × le mouvement de résistance d’un seul mât), lorsque le mode d’assemblage des
+deux axes des mâts, il faut calculer avec un coefficient n = 3 (3  le mouvement de résistance d’un seul mât), lorsque le mode d’assemblage des
 mâts répond aux conditions suivantes:
 – la distance entre les boulons ne doit pas dépasser 1,80 m;
 – les trous des boulons ne doivent pas provoquer d’affaiblissement dans
@@ -5703,9 +5719,9 @@ Rapport p
 
 Réduction R [%]
 
-p≤2
-2<p≤5
-p>5
+p2
+2p5
+p5
 
 100
 30
@@ -5756,19 +5772,16 @@ prise en considération que si les conditions locales d’exposition l’exigent
 Pour les charpentes d’installations en plein air jusqu’à une altitude de 2000
 m, il faut tenir compte des charges suivantes dues à la neige, par m2 de
 surface horizontale couverte:
-h + 200 ⎞
-Z = 0,3 + ⎛⎜
-⎟
-⎝ 720 ⎠
-
 2
-
-≥ 0,7 kN/m2
-
+h  200 
+z = 0,3 + 
+  0,7 kN/m2
+ 720 
 Lorsque l’installation se situe à une altitude supérieure à 2000 m ou que les
 conditions climatiques régionales imposent des charges de neige plus
 importantes, ces valeurs doivent être déterminées séparément et introduite
 dans le calcul.
+
 3
 
 Facteurs de réduction
@@ -5926,8 +5939,8 @@ D2
 19
 19
 
-D1 = ∅ à 2 m au-dessus du pied
-D2 = ∅ au sommet.
+D1 =  à 2 m au-dessus du pied
+D2 =  au sommet.
 
 2
 
@@ -5963,1036 +5976,939 @@ Pour les lignes à deux termes, la somme des diamètres de tous les conducteurs 
 
 Energie
 
-H
-H
+Lignes électriques
 
-N
-N
-
-H
-
-N
-
-H
-
-H
-
-N
-N
-
-H
-
-N
-N
-N
-H
-
-N
-
-S
-S
-S
-S
-S
-
-nue
-
-N
-N
-N
-
-Ligne no b
-
-nue
-
-câble
-
-Ligne no a
-
-79
-
-H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
-
-Disposition de la ligne
-
-Rapprochements et parallélismes sur supports communs
-
-N
-N
-H
-
-N
-
-N
-
-S
-S
-
-S
-
-câble
-
-y = distance verticale
-
-Tableau 1
-
+734.31
 Annexe 17
 (art. 81 et 89)
 
-734.31
-
-y ≥ 0,5 m pour lignes ordinaires et à grandes portées
-y ≥ 0,5 m pour lignes ordinaires
-y ≥ 1,0 m pour lignes à grandes portées
-z ≥ 1,5 m; y ≥ 1,5 m
-z ≥ 1,5 m; y ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m, y ≥ 1,5 m pour S d’entreprise seulement
-y ≥ 0,5 m
-z ≥ annexe 6, ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m; y ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m; y ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m
-
-Distances
-
 Distances en cas de parallélismes et de croisements de lignes électriques entre elles
-
-Lignes électriques
-
-6
-
-N
-H
-H
-
-N
-H
-
-nue
+Rapprochements et parallélismes sur supports communs
+Disposition de la ligne
 
 Ligne no a
-
-H
-N
-H
-H
-
-N
-
-câble
-S
-S
-S
-S
-N
-N
-H
-
 nue
 
 Ligne no b
+câble
 
-80
+N
+N
+N
+N
+H
+H
+N
+N
+N
+N
+
+nue
+
+S
+S
+S
+S
+S
+S
+
+S
+S
+N
+
+N
+
+H
+
+N
+N
+N
+H
 
 H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
 
-Disposition de la ligne
+79
 
-Croisements sur supports communs
-
-Energie
-
+Distances
 câble
-S
-S
-S
-S
+
+N
+H
+
+H
+H
+
+Tableau 1
+
 N
 N
 H
 
 y = distance verticale
 
-y ≥M 0,5 m
-y≥ M 1,5 m
-z ≥ annexe 6 ,≥ 1,5 m, y ≥ 1,5 m pour S d’entreprise seulement
-y ≥ 1,5 m
-z ≥ annexe 6 ,≥ 1,5 m; y ≥ 1,5 m
-z ≥ annexe 6, ≥ 1,5 m; y ≥ 1,5 m
-z ≥ annexe 6 ≥ 1,5 m; y ≥ 1,5 m
+y  0,5 m pour lignes ordinaires et à grandes portées
+y  0,5 m pour lignes ordinaires
+y  1,0 m pour lignes à grandes portées
+z  1,5 m; y  1,5 m
+z  1,5 m; y  1,5 m
+z  annexe 6,  1,5 m, y  1,5 m pour S d’entreprise seulement
+y  0,5 m
+z  annexe 6,  1,5 m
+z  annexe 6,  1,5 m
+z  annexe 6,  1,5 m
+z  annexe 6,  1,5 m; y  1,5 m
+z  annexe 6,  1,5 m; y  1,5 m
+z  annexe 6,  1,5 m
 
-Distances
-
-Tableau 2
+Energie
 
 734.31
 
-H
-H
-H
-H
-H
+Croisements sur supports communs
 
-N
-N
-N
-
-N
-N
-N
-N
-N
-
-H
-H
-H
-
-z
-z
-
-z
-z
-
-z
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-
-z
-
-z
-z
-
-N
-N
-N
-N
-N
-
-z
-
-z
-z
-
-z
-z
-z
-z
-z
-z
-
-z
-
-z
-
-z
-
-> 60 m
-
-N
-N
-
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-S
-S
-
-S
-
-N
-N
-N
-
-S
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-
-câble
-
-nue
-
-Portée
-
-≤ 60 m
-
-câble
-
-nue
-
-81
-
-H = Ligne à haute tension - N = Ligne à basse tension - S = Ligne à courant faible
+Tableau 2
+Ligne no a
 
 Disposition de la ligne
 
+nue
+6
+
 Ligne no b
+câble
 
-Ligne no a
+nue
 
-Rapprochements et parallélismes sur supports distincts
+câble
+
+N
+
+S
+S
+S
+S
+N
+N
+H
+
+S
+S
+S
+S
+N
+N
+H
+
+N
+H
+N
+H
+H
+
+H
+N
+H
+H
+
+H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
+
+80
+
+Distances
+y = distance verticale
+
+y M 0,5 m
+y M 1,5 m
+z  annexe 6 , 1,5 m, y  1,5 m pour S d’entreprise seulement
+y  1,5 m
+z  annexe 6 , 1,5 m; y  1,5 m
+z  annexe 6,  1,5 m; y  1,5 m
+z  annexe 6  1,5 m; y  1,5 m
 
 Lignes électriques
 
-z
-z
+734.31
 
-z
+Rapprochements et parallélismes sur supports distincts
+Disposition de la ligne
 
-z
-z
-z
-z
-z
-z
+Ligne no a
+nue
 
-z
-z
+câble
 
-z
-z
-
-z
-
-z
+N
+N
+N
+N
+N
 
 Portée
 
-≤ 60 m
+ 60 m
 
-z
+ 60 m
 
-z
-z
+
+
 
-z
-z
-z
-z
-z
-z
-z
+
 
-z
-z
+
+H
+H
+H
 
-z
-z
-z
-z
+
+
+
+
+
+
+
 
->60 m
+H
+H
+H
+H
+H
+N
+N
+N
+N
+N
+
+nue
+
+câble
+
+S
+
+S
+S
+S
+
+
+
+
+
+
+N
+N
+N
+
+Tableau 3.1
+Ligne no b
+
+
+
+
+
+
+
+
+
+
+
+
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+N
+N
+N
+
+
+
+
+
+S
+S
+S
+S
+S
+S
+S
+
+N
+N
+
+H = Ligne à haute tension - N = Ligne à basse tension - S = Ligne à courant faible
+
+81
+
+Distances
+Portée
+
+ 60 m
+
+60 m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 a= plus grande portée [m]
 x = distance horizontale
 
-x ≥ 1,0 m
-x ≥ 1,5 m
-x ≥ 1,5 m
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-
-x ≥ 1,0 m
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m + 0,02 a
-x ≥ 2,0 m resp. 1,0 m lorsque Δh ≥ 1,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m resp. 1,0 m lorsque Δ h ≥ 1,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 10 m
-x ≥ 20 m, lorsque parallélisme > 300 m ou Δ v existant
-x ≥ 10 m, lorsque parallélisme ≤ 300 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6 (lorsque parallélisme ≤ 60 m)
-x ≥ 2,0 m+0,02 a; z ≥ annexe 6 (pour S d’entreprise seulement)
-
-Distances
-
-Tableau 3.1
-
-734.31
-
-H
-H
-
-H
-H
-
-N
-N
-N
-N
-N
-N
-
-H
-H
-H
-H
-
-H
-H
-H
-H
-H
-H
-
-N
-
-z
-z
-z
-
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-z
-z
-z
-
-z
-z
-
-Portée
-
-≤ 60 m
-
-z
-z
-z
-z
-z
-
-z
-z
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-
-> 60 m
-
-H
-
-H
-
-N
-
-N
-N
-N
-
-N
-N
-N
-
-N
-
-H
-
-H
-H
-H
-
-N
-
-N
-N
-N
-
-N
-N
-N
-
-câble
-
-nue
-
-câble
-
-nue
-
-82
-
-H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
-
-Disposition de la ligne
-
-Ligne no b
-
-Ligne no a
-
-Rapprochements et parallélismes sur supports distincts
+x  1,0 m
+x  2,0 m + 0,02 a
+x  2,0 m + 0,02 a
+x  2,0 m + 0,02 a
+x  2,0 m + 0,02 a
+x  2,0 m resp. 1,0 m lorsque h  1,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m resp. 1,0 m lorsque  h  1,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  10 m
+x  20 m, lorsque parallélisme  300 m ou  v existant
+x  10 m, lorsque parallélisme  300 m
+x  2,0 m + 0,02 a; z  annexe 6 (lorsque parallélisme  60 m)
+x  2,0 m+0,02 a; z  annexe 6 (pour S d’entreprise seulement)
+x  1,0 m
+x  1,5 m
+x  1,5 m
+x  2,0 m
+x  2,0 m + 0,02 a; z  annexe 6
 
 Energie
 
-z
-z
-z
-z
+734.31
 
-z
-z
-z
-z
+Rapprochements et parallélismes sur supports distincts
+Disposition de la ligne
 
-z
-z
+Ligne no a
+nue
 
-z
-z
-
-z
-z
-
-z
-z
+câble
 
 Portée
 
-≤ 60 m
+ 60 m
 
-z
-z
-z
-z
-z
+
+
 
-z
-z
-z
-z
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
 
-z
-z
+ 60 m
 
-z
-z
+
 
-z
-z
+N
+N
+N
+N
+N
+N
+N
 
-z
+Tableau 3.2
+Ligne no b
 
->60 m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
-x ≥ 2,0 m + 0,02 a; z ≥ annexe 6
+nue
+
+N
+N
+N
+N
+
+
+
+
+
+
+N
+N
+N
+N
+N
+N
+
+
+
+
+
+
+
+
+
+
+
+
+
+câble
+
+N
+N
+N
+N
+N
+H
+H
+H
+H
+H
+H
+
+H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
+
+82
 
 Distances
+Portée
+
+ 60 m
+
+60 m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
+x  2,0 m + 0,02 a; z  annexe 6
 
 a= plus grande portée [m]
 x = distance horizontale
 z = distance directe
 
-Tableau 3.2
+Lignes électriques
 
 734.31
 
-> 60 m
+Croisements sur supports distincts
+Disposition de la ligne
 
-H
-H
-H
+Tableau 4.1
 
-N
-N
-N
-
-H
-H
-H
-
-N
-N
-N
-N
-
-z
-
-z
-z
-
-z
-
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-
-S
-
-S
-
-câble
-
-nue
-
-Portée
-≤ 60 m
-
+Ligne no a
 nue
 
 câble
 
 Ligne no b
+Portée
+ 60 m
 
-Ligne no a
+N
+N
+N
+N
+N
+N
+N
 
-83
+H
+H
+H
+
+
+
+
+
+
+
+H
+H
+H
+
+nue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+
+
+
+
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+S
+
+
+
+
+S
 
 H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
 
-Disposition de la ligne
-
-Croisements sur supports distincts
-
-Lignes électriques
+83
 
 Portée
+ 60 m
 
-z
-z
+S
 
-z
-z
+
+
+
 
-z
-z
+câble
 
-z
-z
-z
+ 60 m
 
-≤ 60 m
-
-z
-
-z
-
-z
-
-z
-z
-
->60 m
+Distances
 
 b= plus grande tension nominale comptée en [m] par [kV]
 y = = distance verticale
 s = distance au support de croisement le plus proche de la ligne a [m]
 z = distance directe
 
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m + 0,01 b
-z ≥1,0 m + 0,01 b + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 b + 0,01 r + 0,01 s
+60 m
 
-z≥ M 0,5 m
-z ≥ 1,0 m
-z ≥ 1,0 m + 0,02 r
-z ≥ 1,0 m + 0,02 r
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r,. ≥ 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
+
+
 
-Distances
+
 
-Tableau 4.1
+
+
+
+
 
-734.31
-
-H
-H
-H
-
-H
-H
-H
-
-N
-N
-N
-
-H
-H
-H
-H
-H
-H
-
-H
-H
-H
-
-N
-N
-N
-N
-
-z
-
-z
-z
-
-z
-
-z
-
-z
-z
-
-z
-
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-z
-
-z
-
-z
-z
-z
-z
-
-> 60 m
-
-H
-H
-H
-
-N
-N
-N
-N
-N
-N
-
-N
-N
-N
-N
-N
-N
-
-H
-H
-H
-H
-H
-H
-
-N
-N
-N
-N
-N
-N
-
-N
-N
-N
-
-N
-
-câble
-
-nue
-
-Portée
-≤ 60 m
-
-nue
-
-câble
-
-Ligne no b
-
-Ligne no a
-
-84
-
-H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
-
-Disposition de la ligne
-
-Croisements sur supports distincts
+z M 0,5 m
+z  1,0 m
+z  1,0 m + 0,02 r
+z  1,0 m + 0,02 r
+z  1,5 m
+z  1,0 m + 0,02 r,.  1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r,  1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m + 0,01 b
+z 1,0 m + 0,01 b + 0,02 r,  1,5 m
+z  1,5 m + 0,01 b + 0,01 r + 0,01 s
 
 Energie
 
+734.31
+
+Croisements sur supports distincts
+Disposition de la ligne
+
+Tableau 4.2
+
+Ligne no a
+nue
+
+câble
+
+N
+N
+N
+N
+N
+N
+N
+
 Portée
 
-z
-z
+H
+H
+H
 
-z
-z
+ 60 m
 
-z
-z
+
+
 
-z
-z
+
 
-z
-z
+
+
 
-z
-z
-z
+
+
+
+
 
-≤ 60 m
+
+
+
+
 
-z
+H
+H
+H
+H
+H
+H
 
-z
+nue
 
-z
+ 60 m
 
-z
+
+H
+H
+H
 
-z
+H
+H
+H
 
-z
+Ligne no b
 
-z
+
+
+
+
 
->60 m
+
+
+
+
+
+
+
+
+N
+N
+N
+
+
+
+
+N
+N
+N
+N
+N
+N
+
+N
+N
+N
+N
+N
+N
+
+
+
+
+
+
+
+H
+H
+H
+
+H
+H
+H
+H
+H
+H
+
+
+
+H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
+
+84
+
+60 m
+
+N
+
+
+
+
+
+
+Portée
+ 60 m
+
+N
+N
+N
+N
+N
+N
+
+
+
+
+
+câble
+
+Distances
+
+
+
+
+
+
+
+
+
+
+
+
 
 b= plus grande tension nominale comptée en [m] par [kV]
 y = distance verticale
 r = distance au support de croisement le plus proche de la ligne a [m]
 s = distance au support de croisement le plus proche de la ligne b [m]
 
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m + 0,01 b
-z ≥ 1,0 m + 0,01 b + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 b + 0,01 r + 0,01 s
-
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m + 0,01 b
-z ≥ 1,0 m + 0,01 b + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 b + 0,01r + 0,01 s
-
-z ≥ 0,5 m
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-z ≥ 1,5 m
-z ≥ 1,0 m + 0,02 r, ≥ 1,5 m
-z ≥ 1,5 m + 0,01 r + 0,01 s
-
-Distances
-
-Tableau 4.2
-
-734.31
-
-N
-
-N
-
-> 60 m
-
-H
-
-H
-
-S
-S
-
-N
-
-N
-
-S
-S
-
-S
-
-S
-
-câble
-
-nue
-
-≤ 60 m
-
-Portée
-
-nue
-
-câble
-
-Ligne no b
-
-Support / Ligne no a
-
-85
-
-H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
-
-Disposition de la ligne
-
-Distance entre les lignes et les supports étrangers ou les bâtiments
+z  0,5 m
+z  1,5 m
+z  1,0 m + 0,02 r,  1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r,  1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r,  1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m + 0,01 b
+z  1,0 m + 0,01 b + 0,02 r,  1,5 m
+z  1,5 m + 0,01 b + 0,01r + 0,01 s
+z  1,5 m
+z  1,0 m + 0,02 r,  1,5 m
+z  1,5 m + 0,01 r + 0,01 s
+z  1,5 m + 0,01 b
+z  1,0 m + 0,01 b + 0,02 r,  1,5 m
+z  1,5 m + 0,01 b + 0,01 r + 0,01 s
 
 Lignes électriques
 
->60 m
+734.31
 
-z
-z
-z
+Distance entre les lignes et les supports étrangers ou les bâtiments
+Disposition de la ligne
 
-≤ 60 m
+Support / Ligne no a
+nue
 
-z
-z
-z
+câble
+
+N
+N
+
+Ligne no b
 
 Portée
+ 60 m
 
-x = distance horizontale
+nue
 
-b= tension nominale de la ligne b comptée en [m] par [kV]
+câble
 
-z ≥ 0,5 m
-z ≥ 1,5 m
-
-x ≥ annexe 6, ≥ 1,5 m + 0,01 b
-
-z ≥ annexe 6, ≥ 1,5 m
-
-z ≥ 1,5 m
+ 60 m
 
 Distances
+Portée
+
+b= tension nominale de la ligne b comptée en [m] par [kV]
+x = distance horizontale
+
+ 60 m
+
+60 m
+
+S
+
+S
+
+
+
+
+
+z  1,5 m
+
+N
+
+N
+
+
+
+
+
+z  annexe 6,  1,5 m
+
+H
+
+H
+
+
+
+
+
+x  annexe 6,  1,5 m + 0,01 b
+
+S
+S
+
+S
+S
+
+H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à courant faible
+
+85
 
 Tableau 5
 
-734.31
+z  0,5 m
+z  1,5 m
 
 734.31
 
@@ -7003,9 +6919,9 @@ Annexe 18
 
 Profil du chemin de fer
 
-a≥
-b≥
-c≥
+a
+b
+c
 
 86
 
@@ -7018,7 +6934,7 @@ distance au support le plus proche de la ligne supérieure.
 
 Lignes électriques
 
-Annexe 1929
+Annexe 1933
 (art. 124 et 133)
 
 Installations de transport par conduites
@@ -7082,7 +6998,7 @@ mise à la terre:
 jusqu’à 50 kV
 supérieures à 50 kV
 
-29
+33
 
 3m
 3 m + 0,5 m/kA
@@ -7103,7 +7019,7 @@ de courant de
 défaut à la terre
 
 Nouvelle teneur selon l’art. 63 de l’O du 4 avril 2007 concernant les prescriptions de
-sécurité pour les installations de transport par conduites (RS 746.12).
+sécurité pour les installations de transport par conduites (RO 2007 1823).
 
 87
 
