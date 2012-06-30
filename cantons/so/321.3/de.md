@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3927/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.03.2012)
+Vom 10.03.2010 (Stand 01.07.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -101,11 +101,19 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
 
+###### § 9<sup>bis</sup>\* Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
+
+<sup>1</sup> Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^7].
+
+###### § 9<sup>ter</sup>\* Orientierung der Öffentlichkeit über Verfahren nach kantonalem Strafrecht
+
+<sup>1</sup> Die Strafbehörden haben in Meldungen über Verfahren nach dem Strafrecht des Kantons und der Gemeinden unter Vorbehalt des übergeordneten eidgenössischen und kantonalen Rechts die Nationalität oder die Herkunftsregion von Tätern und Tatverdächtigen zu nennen.
+
 ###### § 10 Zustellung durch Veröffentlichung (Art. 88 StPO)
 
 <sup>1</sup> Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt des Kantons Solothurn.
 
-###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^7]
+###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^8]
 
 <sup>1</sup> Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche in der Strafsache als letzte Instanz entschieden hat.
 
@@ -145,7 +153,7 @@ beschliesst:
 
 ###### § 17 Rechte und Pflichten der Inhaftierten (Art. 235 StPO)
 
-<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO geregelt ist, richten sich die Rechte und Pflichten der Inhaftierten nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung[^8].
+<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO geregelt ist, richten sich die Rechte und Pflichten der Inhaftierten nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung[^9].
 
 ###### § 18 Aussonderung zum Schutz von Berufsgeheimnissen (Art. 271 Abs. 1 StPO)
 
@@ -193,7 +201,7 @@ beschliesst:
 
 ###### § 25 Gebührentarif, Kosten (Art. 424 StPO)
 
-<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^9], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^10], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
 
 ###### § 26 Entschädigung von Privatpersonen
 
@@ -205,7 +213,7 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug von Freiheitsstrafen, von gemeinnütziger Arbeit und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.
 
-<sup>2</sup> Der Vollzug richtet sich nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung[^10].
+<sup>2</sup> Der Vollzug richtet sich nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung[^11].
 
 <sup>3</sup> Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde vorbehalten werden.
 
@@ -319,12 +327,12 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^11];
-- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^12].
+- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^12];
+- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^13].
 
 <sup>2</sup> Folgender Erlass wird aus der Gesetzessammlung entfernt:
 
-- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^13].
+- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^14].
 
 ###### § 43 Inkrafttreten
 
@@ -348,6 +356,8 @@ GS 105, 51
 | 09.11.2011 | 01.03.2012 | § 9 Abs. 1<sup>bis</sup> | eingefügt | GS 2011, 28 |
 | 09.11.2011 | 01.03.2012 | § 9 Abs. 1<sup>ter</sup> | eingefügt | GS 2011, 28 |
 | 09.11.2011 | 01.03.2012 | § 9 Abs. 1<sup>quater</sup> | eingefügt | GS 2011, 28 |
+| 11.03.2012 | 01.07.2012 | § 9<sup>bis</sup> | eingefügt | GS 2012, 16 |
+| 11.03.2012 | 01.07.2012 | § 9<sup>ter</sup> | eingefügt | GS 2012, 16 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -357,6 +367,8 @@ GS 105, 51
 | § 9 Abs. 1<sup>bis</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>ter</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>quater</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
+| § 9<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
+| § 9<sup>ter</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 
 [^1]: SR 312.0.
 [^2]: BGS 111.1.
@@ -364,10 +376,11 @@ GS 105, 51
 [^4]: SR 312.1.
 [^5]: BGS 125.12.
 [^6]: BGS 511.515.
-[^7]: BGS 511.515.
-[^8]: BGS 331.11.
-[^9]: BGS 615.11.
-[^10]: BGS 331.11.
-[^11]: GS 85, 73 (BGS 321.1).
-[^12]: GS 93, 120 (BGS 329.21).
-[^13]: GS 93, 122 (BGS 329.22).
+[^7]: SR 312.0.
+[^8]: BGS 511.515.
+[^9]: BGS 331.11.
+[^10]: BGS 615.11.
+[^11]: BGS 331.11.
+[^12]: GS 85, 73 (BGS 321.1).
+[^13]: GS 93, 120 (BGS 329.21).
+[^14]: GS 93, 122 (BGS 329.22).
