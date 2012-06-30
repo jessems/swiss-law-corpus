@@ -3,692 +3,726 @@ jurisdiction: "BL"
 number: "217.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/10634/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/10644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2855"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Notariatsverordnung
-
-SGS-Nr.
-
-217.11
-
-GS-Nr.
-
-33.0110
-
-Erlass-Datum
-
-7. April 1998
-
-In Kraft seit
-
-1. Juli 1998
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2012
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
 1
 
 217.11
 
-Notariatsverordnung1
-Vom 7. April 1998
-
-GS 33.0110
+Notariatsverordnung (NotV)
+Vom 19. Juni 2012 (Stand 1. Juli 2012)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-Kantonsverfassung vom 17. Mai 1984 2 , beschliesst:3
-A.
+Kantonsverfassung vom 17. Mai 19841), sowie auf §§ 4, 9, 11, 27, 39, 45, 49
+und 60 des Notariatsgesetzes vom 22. März 20122) beschliesst:
 
-Geltungsbereich, Notariatsprüfung, Fähigkeitsausw eis und
-Notariatsbew illigung 4
-
-§ 15
-Geltungsbereich
-Die Verordnung regelt die Notariatsprüfung, die Erteilung des Fähigkeitsausweises und der Notariatsbewilligung sowie die Einzelheiten der Berufsausübung.
-§2
-Notariatsprüfungskommission
-1
-Der Notariatsprüfungskommission gehören an:6
-a.7 fünf Personen der Verwaltung und der Gerichte mit abgeschlossener juristischer Hochschulbildung, wovon mindestens drei Notarinnen oder Notare der
-Bezirksschreibereien;
-8
-b. vier private Notarinnen oder Notare;
-c.9 zwei Dozentinnen oder Dozenten einer Hochschule.
-2
-
-Die Sicherheitsdirektion bezeichnet das Präsidium und besorgt das Aktuariat.10
-3
-...11
-4
-Die Kommission gibt sich eine Geschäftsordnung. Sie fasst ihre Beschlüsse in
-der Regel auf dem schriftlichen W eg.12
-
-1 Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-2 GS 29.276, SGS 100
-3 Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-4 Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-5 Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-6 Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-7 Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-8 Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-9 Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-10 Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-11 Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-12 Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-
-88 - 1.1.2012
-
-2
-
-217.11
-
-3
-
-§3
-Notariatspraktikum
-1
-Die Bezirksschreibereien bieten Notariatspraktikumsstellen an. Die vor Inkrafttreten des Notariatsgesetzes bei den Bezirksschreibereien absolvierten juristischen Volontariate werden ganz als Notariatspraktika angerechnet.
-2
-Ein beim Handelsregisteramt absolviertes juristisches Volontariat wird in der
-Regel zur Hälfte als Notariatspraktikum angerechnet.1
-3
-Für die Anstellungsbedingungen betreffend Notariatspraktikum gelten die
-jeweiligen Vorschriften über die juristischen Volontariate.
-4
-Das Praktikum in einem privaten Advokatur- und Notariatsbüro wird in der Regel
-zur Hälfte als Notariatspraktikum angerechnet.
-
-2
-
-§4
-Zulassung zur Notariatsprüfung
-1
-Gesuche um Zulassung zur Notariatsprüfung sind der Sicherheitsdirektion
-schriftlich einzureichen.2
-2
-Die Zulassungsvoraussetzungen sind durch folgende Belege nachzuweisen:
-a. Schweizer Bürgerrecht durch Beibringung eines zivilstandsamtlichen Personenstandsausweises;
-b. Handlungsfähigkeit durch Beibringung eines Handlungsfähigkeitszeugnisses;
-c. Vertrauenswürdigkeit durch Beibringung eines Auszuges aus dem Strafregister und dem Betreibungsregister;
-d. Notariatspraktikum bei einer Bezirksschreiberei bzw. einer der Bezirksschreiberei vergleichbaren ausserkantonalen Amtsstelle oder bei einem
-privaten Notariatsbüro durch Beibringung einer Praktikumsbestätigung;3
-e. und f. ...4
-g.5 Bestätigung über das juristische Studium mit Abschluss als lic.iur. oder
-Master.
-3
-
-...6
-Über die Zulassung entscheidet die Notariatsprüfungskommission. Gegen den
-Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben
-werden.
-4
-
-§5
-Anmeldetermin und Dauer der Notariatsprüfung
-1
-Die Notariatsprüfungen finden zweimal jährlich statt, nämlich in den Zeitperioden Januar bis Juni und Juli bis Dezember. Sie müssen bis Ende der jeweiligen
-Zeitperiode abgeschlossen sein.
-1
-2
-3
-4
-5
-6
-
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-
-217.11
-
-Die Anmeldungen für die im ersten Halbjahr stattfindenden Notariatsprüfungen
-haben bis 30. November des Vorjahres, für die im zweiten Halbjahr stattfindenden Notariatsprüfungen bis 31. Mai des laufenden Jahres zu erfolgen.
-§ 61
-§ 72
-Notariatsprüfung
-1
-Die Notariatsprüfung umfasst zwei Klausuren mit einer Prüfungsdauer von fünf
-Stunden.
-2
-Es sind öffentliche Urkunden im freizügigen Notariat und damit verbundene
-Eigentumsübertragungen auszufertigen.
-§ 83
-Beurteilung der Klausurarbeit
-Die Klausurarbeiten werden nach folgender Notenskala, die keine halben Noten
-beinhaltet, bewertet:
-Note 6: sehr gut,
-Note 5: gut,
-Note 4: genügend,
-Note 3: ungenügend,
-Note 2: schlecht,
-Note 1: sehr schlecht.
-§ 94
-§ 105
-Gestaltung der Notariatsprüfung
-Das Präsidium der Notariatsprüfungskommission legt die Prüfungstermine fest
-und bestimmt die Examinatorin oder den Examinator.
-2
-Die Examinatorin oder der Examinator bezeichnet die zulässigen Hilfsmittel und
-übergibt den Kandidatinnen und Kandidaten die für die Ausarbeitung der öffentlichen Urkunden notwendigen Angaben.
-3
-Die Kandidatinnen und Kandidaten versprechen, dass sie keine anderen als die
-erlaubten Hilfsmittel gebrauchen.
-4
-Die Examinatorinnen und Examinatoren geben eine schriftliche Beurteilung der
-Prüfung ab.
-1
-
-1
-2
-3
-4
-5
-
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-
-88 - 1.1.2012
-
-4
-
-217.11
-
-5
-
-§ 11
-Entscheid über Notariatsprüfung
-1
-Die Notariatsprüfung ist bestanden, wenn beide Klausurarbeiten mindestens mit
-der Note 4 bewertet werden.1
-2-4
-...2
-5
-Die Notariatsprüfungskommission teilt den Entscheid schriftlich mit. W er die
-Prüfung nicht bestanden hat, kann den Entscheid innert 10 Tagen beim Regierungsrat mit Beschwerde anfechten.
-
-3
-
-§ 12
-Fähigkeitsausweise
-1
-Die Notariatsprüfungskommission stellt Fähigkeitsausweise aus aufgrund
-a. der bestandenen Notariatsprüfung;
-b. des Fähigkeitsausweises als Urkundsperson der Bezirksschreibereien gemäss § 32 Absatz 3 Notariatsgesetz;
-c. ...3
-2
-
-...4
-...5
-4
-Gegen die Verweigerung des Fähigkeitsausweises kann innert 10 Tagen beim
-Regierungsrat Beschwerde erhoben werden.
-5
-Die Erteilung des Fähigkeitsausweises ist im Amtsblatt des Kantons BaselLandschaft zu veröffentlichen.
-3
-
-§ 13
-Wiederholung der Notariatsprüfung
-1
-Kandidatinnen und Kandidaten, welche die Prüfung dreimal nicht bestanden
-haben, werden zur Notariatsprüfung nicht mehr zugelassen.
-2
-...6
-§ 13a 7
-Zusatzprüfung für bisherige Notarinnen und Notare
-1
-Die Zusatzprüfung gemäss § 26a Notariatsgesetz8 betreffend Eigentumsübertragung von Grundstücken im Sinne von § 20 Absatz 1 Buchstabe c EG ZGB
-vom 16. November 2006 9 für die bisherigen Notarinnen und Notare umfasst die
-Erstellung einer in Verbindung mit dem freizügigen Notariat stehenden Eigentumsübertragung von Grundstücken in einer Klausur mit einer Prüfungsdauer von
-drei Stunden.
-2
-Die Zusatzprüfung ist bestanden, wenn die Klausurarbeit mit der Note 4 bewertet wird.
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-Aufgehoben am 12. September 2000 (GS 33.1355), mit Wirkung ab 1. Oktober 2000.
-Aufgehoben am 12. September 2000 (GS 33.1355), mit Wirkung ab 1. Oktober 2000.
-Aufgehoben am 12. September 2000 (GS 33.1355), mit Wirkung ab 1. Oktober 2000.
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-GS 33.98, SGS 217
-GS 35.153, SGS 211
-
-217.11
-
-Die Zusatzprüfung kann zwei Mal wiederholt werden.
-Nach bestandener Zusatzprüfung wird zum bestehenden Fähigkeitsausweis ein
-zusätzlicher Fähigkeitsausweis ausgestellt.
-5
-Private Notarinnen und Notare, die den Fähigkeitsausweis gemäss § 32 Absatz 3 Notariatsgesetz1 aufgrund einer basellandschaftlichen Prüfung als Notarin
-oder Notar der Bezirksschreibereien prüfungsfrei erhalten haben, wird der zusätzliche Fähigkeitsausweis prüfungsfrei verliehen.
-6
-Die Gebühr für die Zusatzprüfung beträgt 300 Fr. und für die prüfungsfreie
-Zusatzbestätigung 100 Fr.
-4
-
-§ 14
+1 Notariatsbewilligung
+§ 1
 Notariatsbewilligung
 1
-Gesuche um Erteilung der Notariatsbewilligung sind bei der Sicherheitsdirektion
-schriftlich einzureichen.2
+Gesuche um Bewilligung zur Ausübung des Notariatsberufs sind beim Aktuariat der Notariatskommission zuhanden des Regierungsrats einzureichen.
 2
-Die Zulassungsvoraussetzungen sind durch folgende Belege nachzuweisen:
-a. Geschäftssitz durch Beibringung einer Bestätigung der Gemeinde betreffend
-Geschäftsdomizil;
-b. eigene Büroräumlichkeiten,
-c. Fähigkeitsausweis durch Beibringung einer beglaubigten Kopie des Fähigkeitsausweises gemäss § 12 hievor;
-d. Nachweis einer Haftpflichtversicherung durch Beibringung eines Versicherungsnachweises mit einer Deckung von mindestens einer Million Franken;
-e. Vorlage der im Beruf verwendeten Unterschrift;
-f. Vorlage des Amtssiegels und Amtsstempels.
-3
-
-Erteilung und Erlöschen der Notariatsbewilligung sind im Amtsblatt des Kantons
-Basel-Landschaft zu veröffentlichen.
-§ 15
-Prüfungs- und Bewilligungsgebühren3
-Es werden folgende Gebühren erhoben:
-a. ...4
-b. bei Ablegung der schriftlichen Fähigkeitsprüfung 600 Fr;
-c. bei W iederholung einer Teilprüfung 600 Fr;
-d. für den Fähigkeitsausweis aufgrund von § 32 Absatz 3 Notariatsgesetz
-300 Fr.;5
-e. für die Erteilung der Notariatsbewilligung 300 Fr.
-f. für die Zulassung zur Prüfung 200 Fr;6
-
-1
-2
-3
-4
-5
-6
-
-GS 33.98, SGS 217
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Aufgehoben am 26. Juni 2007 (GS 36.220), mit Wirkung ab 1. August 2007.
-Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-
-88 - 1.1.2012
-
-6
+Dem Gesuch sind beizulegen:
+a.
+aktuelles Handlungsfähigkeitszeugnisses der Wohnsitzgemeinde;
+b.
+aktueller Auszug aus dem Strafregister;
+c.
+aktueller Auszug aus dem Betreibungsregister der Wohnsitzgemeinde;
+d.
+Bestätigung der Gemeinde betreffend Geschäftsdomizil;
+e.
+Unterlagen über die eigenen Büroräumlichkeiten mit selbständiger Infrastruktur;
+f.
+beglaubigte Kopie des basellandschaftlichen Fähigkeitsausweises;
 g.
+Nachweis über die abgeschlossene Berufshaftpflichtversicherung;
+h.
+Vorlage der im Beruf verwendeten Unterschrift;
+i.
+Personalangaben für den Amtsstempel und gegebenenfalls das Amtssiegel.
+3
+Gegen eine Notarin oder einen Notar darf kein Verlustsschein bestehen und
+es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit
+der Ausübung des Notariatsberufs nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen.
+§ 2
+Begutachtung des Gesuchs
+1
+Der Regierungsrat lädt vor dem Entscheid die Notariatskommission zur Begutachtung des Gesuchs ein.
+2
+Diese erstattet dem Regierungsrat innert 30 Tagen Bericht und nimmt Stellung bezüglich Erteilung oder Nichterteilung der Notariatsbewilligung.
+1) GS 29.276, SGS 100
+2) GS 37.1057, SGS 217
 
-B.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+2
 
 217.11
-für Inspektionen 200 - 2000 Fr.7
 
-Bestimmungen zur Berufsausübung 2
+§ 3
+Veröffentlichung
+1
+Erteilung, Erlöschen und Sistierung der Notariatsbewilligung sind im Notariatsregister einzutragen und im Amtsblatt des Kantons Basel-Landschaft zu veröffentlichen.
+§ 4
+Berufshaftpflichtversicherung
+1
+Die Berufshaftpflichtversicherung ist bei einer Versicherungsgesellschaft mit
+Sitz in der Schweiz abzuschliessen.
+2
+Diese muss aufweisen:
+a.
+die von der Sicherheitsdirektion festgelegte Mindestversicherungssumme;
+b.
+einen Selbstbehalt, der nicht mehr als 10'000 Fr. beträgt;
+c.
+einen Versicherungsschutz, der während der Dauer der Berufsausübung
+verursachte Schäden abdeckt, die innert 10 Jahren nach deren Beendigung geltend gemacht werden.
+3
+Die Versicherungsgesellschaft muss sich gegenüber der Notariatskommission
+verpflichten, das Erlöschen der Versicherung oder Änderungen der gemeldeten
+Versicherungspolice von sich aus anzuzeigen.
+§ 5
+Unterschrift der Notarin bzw. des Notars
+1
+Die Notariatskommission leitet die Notarunterschrift der Landeskanzlei weiter.
+2
+Ändert sich die Notarunterschrift, ist ein Muster der neuen Notarunterschrift
+der Notariatskommission zuzustellen.
 
-§ 16 3
+2 Notariatsregister
+§ 6
+Zuständigkeit und Inhalt
+1
+Die Notariatskommission führt ein Notariatsregister.
+2
+Das Notariatsregister enthält:
+a.
+die Registernummer;
+b.
+den Namen, die Vornamen, das Geburtsdatum, den Heimatort oder die
+Staatsangehörigkeit und akademische Titel der Notarin oder des Notars;
+c.
+das Datum des Fähigkeitsausweises;
+d.
+das Datum der Eintragung und der Erlöschung der Notariatsbewilligung;
+e.
+den Namen und die Adresse des Notariatsbüros sowie des oder der
+Zweigbüros;
+f.
+Angaben über die Berufshaftpflichtversicherung;
+g.
+die Anzahl der abgegebenen Amtsstempel und Amtssiegel;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+3
+
+217.11
+
+h.
+
+Angaben zur Art, zur Dauer bzw. Höhe sowie zum Grund von Disziplinarmassnahmen;
+i.
+das Datum, die Dauer und den Grund eines Entzugs oder einer Sistierung
+der Notariatsbewilligung;
+k.
+die Mutationen.
+3
+Die Notarin oder der Notar meldet der Notariatskommission umgehend alle
+Änderungen einer Voraussetzung für die Notariatsbewilligung.
+4
+Die Angaben zu den Disziplinarmassnahmen gemäss Buchstabe h werden
+nach Ablauf von fünf Jahren seit ihrem Eintrag aus dem Notariatsregister gelöscht.
+5
+Sistierungen und Entzüge der Notariatsbewilligung ohne Zusammenhang mit
+einem Disziplinarverfahren (§ 55 Absätze 1 und 2, § 56 Absatz 1 Buchstaben a, b, d und e des Notariatsgesetzes) werden mit dem Wegfall ihres Grundes aus dem Notariatsregister gelöscht, disziplinarische Entzüge oder Sisitierungen nach Ablauf von zehn Jahren seit ihrem Eintrag.
+§ 7
+Einsicht in das Notariatsregister
+1
+Name und Vorname der Notarin oder des Notars sowie der Name und die
+Adresse des Notariatsbüros und allfälliger Zweigbüros werden veröffentlicht.
+2
+Weitergehende Auskünfte erteilt die Notariatskommission nur gegenüber
+Strafverfolgungsbehörden oder auf gerichtliche Anordnung hin.
+3
+Die Erteilung von Auskünften gemäss Absatz 2 erfolgt gestützt auf ein schriftliches Auskunftsbegehren, in dem der Grund des Gesuchs, seine gesetzliche
+Grundlage, die Angaben, zu denen Auskunft verlangt wird und der für die erhaltenen Auskünfte vorgesehene Verwendungszweck aufgeführt sind.
+
+3 Notariatskommission
+§ 8
+Aufgaben
+1
+Die Notariatskommission übt die Aufsicht über das Notariatswesen insbesondere aus durch:
+a.
+die Zulassung zur Notariatsprüfung und deren Durchführung;
+b.
+die Ausstellung des Fähigkeitsausweises;
+c.
+die Führung des Notariatsregisters und das Erteilen von Registerauskünften;
+d.
+die Befreiung der Notarin oder des Notars vom Berufsgeheimnis;
+e.
+die Durchführung von Inspektionen;
+f.
+den Erlass von Weisungen.
+g.
+die Behandlung von Disziplinarfällen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+217.11
+
+4
+h.
+
+Löschung, Entzug oder Sistierung der Notariatsbewilligung.
+
+§ 9
+Wahl der Notariatskommission
+1
+Der Basellandschaftliche Notariatsverband schlägt dem Regierungsrat die
+Personen vor, welche als Vertretung des Notariats Einsitz nehmen sollen.
+2
+Diese müssen praktizierende Basellandschaftliche Notarinnen und Notare
+sein; eine Mitgliedschaft im Basellandschaftlichen Notariatsverband ist nicht erforderlich.
+3
+Die Einsitznahme in der Notariatskommission ist ausgeschlossen für Personen, gegen die in den letzten fünf Jahren vor einer allfälligen Wahl eine Disziplinarmassnahme angeordnet worden ist.
+§ 10
+Konstituierung, Ausschüsse, Verfahren
+1
+Die Notariatskommission konstituiert sich nach Massgabe des Gesetzes
+selbst.
+2
+Sie kann neben dem Prüfungsausschuss weitere Ausschüsse bilden und diesen allgemeine oder besondere Aufgaben übertragen.
+3
+Das Verfahren und die Beschlussfassung richtet sich nach den Grundsätzen
+des Verwaltungsverfahrensgesetzes Basel-Landschaft 1). Beschlüsse können
+auch im Zirkularverfahren gefasst werden.
+4
+Die Notariatskommission kann sich ein Geschäftsreglement geben, welches
+vom Regierungsrat zu genehmigen ist.
+
+4 Notariatsprüfung
+§ 11
+Notariatsprüfung
+1
+Die Notariatsprüfung findet einmal jährlich im Herbst statt. Die Termine werden vom Prüfungsausschuss festgelegt.
+§ 12
+Zulassung zur Notariatsprüfung
+1
+Gesuche um Zulassung zur Notariatsprüfung sind der Notariatskommission
+schriftlich bis zum 30 Juni einzureichen.
+2
+Dem Gesuch sind beizulegen:
+a.
+ein zivilstandsamtlicher Personenstandsausweis;
+b.
+ein aktuelles Handlungsfähigkeitszeugnis;
+c
+ein aktueller Auszug aus dem Strafregister;
+d.
+ein aktueller Auszug aus dem Betreibungsregister der Wohnsitzgemeinde;
+1) GS 29.677, SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+5
+
+217.11
+
+e.
+
+eine Bestätigung über das juristische Studium mit Abschluss als lic. iur.
+oder Master oder über ein gleichwertiges Hochschuldiplom in einem anderen Staat, mit dem die Schweiz die gegenseitige Anerkennung vereinbart hat;
+f.
+eine Bestätigung über das Notariatspraktikum.
+3
+Über die Zulassung entscheidet der Prüfungsausschuss der Notariatskommission.
+4
+Gegen den Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde
+erhoben werden.
+§ 13
+Notariatspraktikum
+1
+Das Notariatspraktikum beträgt vollzeitlich mindestens sechs Monate, wovon
+mindestens die Hälfte im Kanton Baselland zu absolvieren ist. Teilzeitbeschäftigung wird entsprechend angerechnet.
+2
+In den Praktikumsbestätigungen sind die Präsenzzeit und die Dauer von allfälligen Unterbrechungen anzugeben.
+§ 14
+Gestaltung der Notariatsprüfung
+1
+Die Notariatsprüfung umfasst
+a.
+zwei Klausuren mit einer Prüfungsdauer von je fünf Stunden mit Schwerpunkt bei Gegenständen des nicht grundbuchbezogenen Notariats;
+b.
+eine Klausur mit Schwerpunkt im Grundbuch- und Sachenrecht und einer
+Prüfungsdauer von zehn Stunden;
+c.
+eine mündliche Prüfung mit einer Dauer von höchstens 30 Minuten.
+2
+Die fünfstündigen Klausuren werden in der Regel am selben Tag durchgeführt.
+3
+Die schriftlichen Prüfungen sind praxisbezogen auszugestalten und finden unter Aufsicht statt.
+4
+Die Examinatorin oder der Examinator bestimmt die zulässigen Hilfsmittel.
+5
+Die Kandidatinnen und Kandidaten haben vor Beginn der Prüfung eine schriftliche Erklärung abzugeben, keine anderen als die erlaubten Hilfsmittel zu gebrauchen und keine fremde Hilfe in Anspruch zu nehmen.
+6
+Bei Zuwiderhandlung gilt die Notariatsprüfung als nicht bestanden.
+7
+Die mündliche Prüfung wird von einer Examinatorin oder einem Examinator
+abgenommen. Eine Beisitzerin oder ein Beisitzer mit juristischem Hochschulabschluss erstellt ein Protokoll der Prüfung.
+§ 15
+Bewertung
+1
+Die Prüfungen werden nach folgender Notenskala bewertet, die keine halben
+Noten beinhaltet:
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+217.11
+
+6
+
+Note 6: sehr gut
+Note 5: gut
+Note 4: genügend
+Note 3: ungenügend
+Note 2: schlecht
+Note 1: sehr schlecht.
+2
+Die Prüfung ist bestanden, wenn der Durchschnitt aller Noten genügend und
+nicht mehr als eine Note ungenügend ist.
+3
+Die Noten werden auf Vorschlag der Examinatoren durch den Prüfungsausschuss festgesetzt.
+§ 16
+Abbruch der Prüfung
+1
+Der Abbruch oder das Fernbleiben von einer Prüfung nach erfolgter Zulassung ohne wichtigen Grund wird dem Nichtbestehen der Notariatsprüfung
+gleichgestellt.
+2
+Wichtige Gründe stellen namentlich Krankheit oder ein Unfall, dessen Folgen
+die Ablegung einer Prüfung objektiv verunmöglichen, sowie der Todesfall einer
+nahe stehenden Person dar.
+3
+Sie sind unverzüglich zu melden und durch ein Arztzeugnis oder andere
+sachdienliche Unterlagen zu belegen.
+4
+Über das Vorliegen wichtiger Gründe entscheidet der Prüfungsausschuss.
+5
+Bei begründetem Abbruch oder Fernbleiben von einer Prüfung ist diese anlässlich des nächsten Prüfungstermins nachzuholen. Diese Nachprüfung gilt
+nicht als Wiederholung gemäss § 12 des Notariatsgesetzes.
+§ 17
+Entscheid über Notariatsprüfung
+1
+Der Prüfungsausschuss teilt den Entscheid mit Bekanntgabe der Noten in
+Form einer Verfügung mit Rechtsmittelbelehrung mit.
+2
+Der Entscheid kann innert 10 Tagen beim Regierungsrat mit Beschwerde angefochten werden.
+§ 18
+Fähigkeitsausweis
+1
+Die Notariatskommission stellt aufgrund der bestandenen Prüfung den Fähigkeitsausweis aus.
+2
+Die Erteilung des Fähigkeitsausweises wird im Amtsblatt des Kantons BaselLandschaft veröffentlicht.
+§ 19
+
+Wiederholung der Notariatsprüfung
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+7
+
+217.11
+
+1
+
+Wird die Prüfung am nächsten ordentlichen Prüfungstermin wiederholt, sind
+nur jene Teile der Prüfung erneut zu absolvieren, welche in der ersten Prüfung
+mit weniger als der Note 4 bewertet worden sind.
+§ 20
+Prüfung der Notarinnen und Notare der Gemeinden
+1
+Die Prüfung der Gemeindenotarinnen und Gemeindenotare umfasst
+a.
+eine Klausur im Grundbuch- und Sachenrecht, mit Schwerpunkt auf
+Handänderungen an Grundstücken mit einer Prüfungsdauer von fünf
+Stunden;
+b.
+eine mündliche Prüfung mit einer Dauer von höchstens 30 Minuten.
+2
+Die Prüfung ist bestanden, wenn beide Noten mindestens mit genügend bewertet worden sind.
+3
+Im Übrigen gelten die Bestimmungen über die Notariatsprüfung sinngemäss.
+
+5 Bestimmungen zur Berufsausübung
+§ 21
 Notariatsbüro, Erreichbarkeit
 1
-Die Notarin bzw. der Notar verfügt am Geschäftsdomizil über eigene Büroräumlichkeiten mit entsprechender Büroinfrastruktur. Diese müssen für eine unabhängige und einwandfreie Berufsausübung geeignet sein.
+Die Notarin bzw. der Notar verfügt am Geschäftsdomizil über eigene Büroräumlichkeiten, die nach Lage, Zustand und Infrastruktur Gewähr für eine selb ständige, unabhängige und einwandfreie Berufsausübung bieten.
 2
-Der Beurkundungsraum muss so beschaffen sein, dass das Notariatsgeheimnis
-gewahrt bleibt.
+Das Notariatsbüro verfügt über abgetrennte Räumlichkeiten mit unabhängigem Zugang; es bietet Gewähr für die Wahrung der Vertraulichkeit und der Geheimhaltungspflicht sowie für eine zweckmässige Archivierung der Akten.
 3
-Das Notariatsbüro ist in der Regel zu den üblichen Bürozeiten offen zu halten.
+Das Notariatsbüro darf nur für die berufliche und eine mit ihr vereinbare weitere Tätigkeit verwendet werden. Als unvereinbar gelten insbesondere Tätigkeiten, die Verletzungen des notariellen Berufsgeheimnisses mit sich bringen können.
 4
-Die Notarin bzw. der Notar hat ihre bzw. seine Erreichbarkeit zu gewährleisten.
-§ 17 4
+Die Notarin oder der Notar gewährleistet ihre bzw. seine Erreichbarkeit zu
+den üblichen Bürozeiten.
+§ 22
 Reklame
 1
-In allen Hinweisen auf die Notariatstätigkeit (Auskündigungen, Korrespondenz,
-Büroschilder usw.) enthält sich die Notarin bzw. der Notar aufdringlicher Reklame.
+In allen Hinweisen auf die Notariatstätigkeit (Auskündigungen, Korrespondenz, Büroschilder usw.) enthält sich die Notarin oder der Notar aufdringlicher
+Reklame.
 2
 Zulässig sind die üblichen Bekanntmachungen von Büroeröffnungen, Adressänderungen usw.
-§ 185
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+8
+
+217.11
+
+§ 23
 Urkundengestaltung
 1
-Die Urkunden können original in mehreren Ausfertigungen erstellt werden. Im
-Übrigen können durch Fotokopieverfahren weitere beglaubigte Exemplare hergestellt werden. In jeder Urkunde sind die Anzahl und die Art der Ausfertigung zu
-erwähnen.
+Für Originalurkunden ist als Urkundenpapier ein gut beschreibbares, haltbares Papier in guter Qualität in Format A4 zu verwenden.
 2
-Für die Originalurkunden ist als Urkundenpapier ein gut beschreibbares, haltbares Papier in guter Qualität in Format A4 zu verwenden.
+Die Urkunden sind in gut lesbarer Handschrift, in dokumentenechter Schreibmaschinenschrift oder durch ein Druckverfahren herzustellen, das in einer üblichen Art der Aufbewahrung die Haltbarkeit der Schrift gewährleistet.
 3
-Die Urkunden sind in gut lesbarer Handschrift, in dokumentenechter Schreibmaschinenschrift oder durch ein Druckverfahren herzustellen, das in einer üblichen Art der Aufbewahrung die Haltbarkeit der Schrift gewährleistet (Tintenstrahldrucker, Nadeldrucker, Laserdrucker).
+Die Urkunden sind mit der Protokollnummer des Urkundenprotokolls zu versehen.
 4
+Im Übrigen können durch Fotokopieverfahren weitere beglaubigte Exemplare
+hergestellt werden.
+5
 Für Dokumenten- und Unterschriftsbeglaubigungen darf ein Stempel mit dem
 Beglaubigungstext verwendet werden.
-5
-Die Urkunden sind mit der Protokollnummer des Urkundenprotokolls zu versehen.
-6
-Mehrseitige Urkunden sind mit Schnur und Amtssiegel zu verbinden. Zulässig
-1
-2
-3
-4
-5
-
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-
-7
-
-217.11
-
-ist auch die Verbindung durch Ösen oder durch Aktenband mit Bostitch mit
-Anbringung des Amtsstempels auf jeder Seite. Bei mehrseitigen Verträgen sind
-die einzelnen Seiten zu paraphieren.
-7
-Die Verwendung eines Amtsprägestempels ist zulässig.1
-§ 192
-Unterschriftsbeglaubigungen auf Grundbuchbelegen
-W enn die Notarin bzw. der Notar einfach-schriftliche Grundbuchbelege verfasst
-(z.B. Dienstbarkeitsverträge, Erbteilungsverträge, Grundbuchanmeldungen),
-beglaubigt sie bzw. er die Unterschriften auf diesen Grundbuchbelegen.
-§ 203
+§ 24
 Amtsstempel und Amtssiegel
 1
-Amtsstempel und Amtssiegel haben folgende Anforderungen zu erfüllen:
-a. rund mit Durchmesser von 33 mm;
-b. Name, Vorname und allfällige akademische Titel der Notarin bzw. des Notars;
-c. die Angabe basellandschaftliche Notarin bzw. basellandschaftlicher Notar;
-d. im Zentrum das Kantonswappen;
-e. ein weiterer individualisierender Zusatz, wenn zwei Notare oder Notarinnen
-den gleichen Namen haben.
+Amtsstempel und Amtssiegel sind ausschliesslich über die Notariatskommission zu beziehen.
 2
-
+Sie haben folgende Anforderungen zu erfüllen:
+a.
+rund mit Durchmesser von 33 mm;
+b.
+Name, Vorname und allfällige akademische Titel der Notarin oder des Notars;
+c.
+die Angabe Basellandschaftliche Notarin oder Basellandschaftlicher Notar;
+d.
+im Zentrum das Kantonswappen;
+e.
+ein weiterer individualisierender Zusatz, wenn zwei Notare oder Notarinnen den gleichen Namen haben.
+3
 Das Amtssiegel kann in Form eines Prägestempels oder eines Papiersiegels
 verwendet werden.
-3
+4
 Die Personalangaben für Amtsstempel und Amtssiegel sind im Gesuch um
-Erteilung der Notariatsbewilligung zu nennen. Die Sicherheitsdirektion genehmigt
-diese, lässt bei der Schul- und Büromaterialverwaltung eine Vorlage erstellen und
-gibt die Herstellung des Amtsstempels und Amtssiegels in einem Exemplar in
-Auftrag.4
-4
-Amtsstempel und Amtssiegel werden erst nach Erteilung der Notariatsbewilligung ausgehändigt.
-§ 21 5
-Unterschrift der Notarin bzw. des Notars
-Die Notarunterschrift ist mit dem Gesuch um Erteilung der Notariatsbewilligung
-der Sicherheitsdirektion zuzustellen.6
-2
-Nach Erteilung der Notariatsbewilligung ist die Notarunterschrift zudem der
-Landeskanzlei zuzustellen.
-3
-Ändert sich die Notarunterschrift, ist ein Muster der neuen Notarunterschrift der
-Sicherheitsdirektion und der Landeskanzlei zuzustellen.7
-
-1
-
-1
-2
-3
-4
+Erteilung der Notariatsbewilligung zu nennen. Die Notariatskommission lässt
+nach deren Genehmigung bei der Schul- und Büromaterialverwaltung eine Vorlage erstellen und gibt die Herstellung des Amtsstempels und Amtssiegels in
+einem Exemplar in Auftrag.
 5
-6
-7
-
-Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-
-88 - 1.1.2012
-
-8
-
-217.11
-
-§ 22 1
-Urkundenprotokolle
+Amtsstempel und Amtssiegel werden erst nach Erteilung der Notariatsbewilligung anlässlich der Anfangsinspektion des Notariatsbüros ausgehändigt.
+§ 25
+Jährliche Beurkundungsstatistik
 1
-In das Protokoll sind folgende Urkunden aufzunehmen:
-a. alle nicht grundbuchbezogenen Urkunden, mit Ausnahme der Beglaubigungen,
-b. die Bürgschaften,
-c. die W echselproteste,
-d.2 Beglaubigungen.
-2
+Nach Abschluss des Kalenderjahrs ist der Notariatskommission die Beurkundungsstatistik einzureichen, gegliedert nach Geschäften in folgenden Rechtsgebieten:
+a.
+Stiftungsrecht;
+b.
+Güter- und Erbrecht, Vermögensverträge nach PartG;
+* Änderungstabellen am Schluss des Erlasses
 
-Das Protokoll enthält folgende Angaben:
-a. Protokollnummer, bestehend aus dem Jahr und einer fortlaufender Nummer;
-b. Datum der Errichtung der Urkunde;
-c. Name der Urkundsparteien;
-d. Art des beurkundeten Geschäfts;
-e. Datum der Aushändigung;
-f. Adressaten der Aushändigung.
-§ 233
-Aktensammlung und Buchhaltung
-Die Notarin bzw. der Notar führt für die Notariatsgeschäfte eine von den anderen
-Geschäften separate Aktensammlung und eine separate Buchhaltung oder separate Konten für Gebühreneinnahmen und Kundengelder.
-§ 244
-Notariatsgebühren
-Für das Notariatsgeschäft und die damit verbundene Rechtsberatung sind die
-Gebühren gemäss der Verordnung über die Gebühren der privaten Notariate zu
-erheben.
-§ 255
-Kundengelder
-1
-Die Kundengelder sind der Kundschaft abzuliefern oder bei einer Schweizer
-Bank in der Regel in Schweizer Franken auf den Namen der Kundschaft anzulegen, sofern und soweit sie nicht auf kurze Frist zu Zahlungen bereitgehalten
-werden müssen.
-2
-Die Notarin bzw. der Notar muss jederzeit bereit sein, alle anvertrauten Vermögenswerte den Berechtigten auszuhändigen.
-3
-Bei Vermögensverwaltungen und anderen Aufträgen, deren Durchführung
-längere Zeit in Anspruch nimmt, sind der Kundschaft periodisch, jährlich mindestens einmal, Rechnungsauszüge zuzustellen und durch sie anerkennen zu
-lassen.
-
-1
-2
-3
-4
-5
-
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Fassung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
+GS 37.1088
 
 9
 
 217.11
 
-§ 26 1
-Jährliche Beurkundungstatistik
-Nach Abschluss des Kalenderjahrs ist der Sicherheitsdirektion die Beurkundungsstatistik nach folgenden Kriterien zu melden:2
-a. Stiftungen (Begründung, Änderung);
-b.3 Ehe- und Erbverträge sowie Vermögensverträge nach PartG 4 (Begründung,
-Änderung, Aufhebung);
-c. Öffentliche letztwillige Verfügungen;
-d. Bürgschaften;
-e. Beurkundungen im Gesellschaftsrecht (Gesellschaftsgründungen, Generalversammlungsbeschlüsse);
-f. W echselproteste;
-g. sonstige öffentliche Beurkundungen.
-h.5 Beglaubigungen.
-
-1
-
+c.
+Gesellschaftsrecht;
+d.
+Sachenrecht;
+e.
+Bürgschaftsrecht;
+f.
+sonstige öffentliche Beurkundungen;
+g.
+Beglaubigungen.
 2
+Der Statistik ist ein Bericht über allfällige besondere Vorfälle beizulegen.
 
-Allenfalls ist ein Bericht über besondere Vorfälle beizulegen.
-
-C. 6
-
-Inspektion der Notariatsbüros
-
-§ 26a 7
-Zweck und Umfang der Inspektion
+6 Aufsicht, Inspektion
+§ 26
+Weisungen
 1
-Die Inspektion der Notariatsbüros bezweckt die Überprüfung der Geschäfts- und
-der Buchführung.
+Weisungen der Notariatskommission, welche das Verhältnis zu Behörden berühren, sind mit diesen vorgängig abzusprechen.
 2
+Weisungen genereller Natur sind den Notarinnen und den Notaren bekannt
+zu machen.
+§ 27
+Befreiung vom Berufsgeheimnis
+1
+Gesuche um Befreiung vom Berufsgeheimnis sind bei der Notariatskommission einzureichen. Das Verfahren ist kostenlos.
+2
+Gegen den ablehnenden Entscheid kann innert 10 Tagen beim Regierungsrat
+Beschwerde erhoben werden.
+§ 28
+Inspektion, Umfang
+1
 Die Inspektion bezieht sich namentlich auf:
-a. den Nachweis der Haftpflichtversicherung mit genügender Deckung (§ 3
-Buchstabe h Notariatsgesetz8 );
-b. das Fehlen unvereinbarer Tätigkeiten (§ 9 Notariatsgesetz); dieses wird in
-der Regel durch Abgabe einer entsprechenden Erklärung des Notars oder
-der Notarin bestätigt;
-c. die Büroinfrastruktur und die Erreichbarkeit (§ 16 Notariatsverordnung);
-d. die Urkundenprotokolle und die Belegsammlung, namentlich im Hinblick auf
-die Urkundengestaltung (§ 18 Notariatsverordnung, § 16 ff. Dekret über die
-öffentliche Beurkundung 9 );
-e. die Buchhaltung (§§ 7 Absatz 2 Notariatsgesetz, 23 Absatz 2 Notariatsgesetz);
-
+a.
+das Fehlen unvereinbarer Tätigkeiten; dieses wird in der Regel durch Abgabe einer entsprechenden Erklärung des Notars oder der Notarin bestätigt;
+b.
+das Vorhandensein eigener Büroräumlichkeiten und selbständiger Infrastruktur;
+c.
+die Urkundenprotokolle und die Belegsammlung, namentlich im Hinblick
+auf die Urkundengestaltung;
+d.
+den Nachweis über das Führen einer ordnungsgemässen Buchhaltung
+und die Verwaltung von Kundenvermögen.
+§ 29
+Durchführung der Inspektionen
 1
-2
-3
-4
-5
-6
-7
-8
-9
+Die Inspektion wird von der Notariatskommission angeordnet und von zwei
+Mitgliedern der Notariatskommission in Anwesenheit der Notarin oder des Notars durchgeführt.
 
-Ergänzung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-SR 211.231
-Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
-Ergänzung vom 18. Dezember 2001 (GS 34.386), in Kraft seit 1. Januar 2002.
-Ergänzung vom 18. Dezember 2001 (GS 34.386), in Kraft seit 1. Januar 2002.
-GS 33.98, SGS 217
-GS 26.752, SGS 217.1
+* Änderungstabellen am Schluss des Erlasses
 
-88 - 1.1.2012
+GS 37.1088
 
 10
 
 217.11
 
-f.
-
-die Anlage der Kundengelder (§ 7 Absatz 3 Notariatsgesetz, § 25 Notariatsverordnung).
-
-§ 26b 1
-Durchführung der Inspektionen
-Die Bereichsleitung Zivilrecht führt nach einer ersten Inspektion periodisch
-ordentliche Inspektionen durch, in der Regel alle 4 Jahre.2
 2
-Bei Eröffnung, Aufgabe und Übergang des Notariatsbüros sowie bei Beschwerden oder Anzeigen können ausserordentliche Inspektionen durchgeführt werden.
-3
-Die Inspektionen erfolgen in der Regel nach Voranzeige und in Anwesenheit der
-Notarin und des Notars.
-4
-W erden Mängel festgestellt, so können Nach- und Zwischeninspektionen
-durchgeführt werden.
-1
 
-§ 26c 3
-Buchhaltung
+Bei Eröffnung des Notariatsbüros wird eine Inspektion durchgeführt, die die
+Räume des Notariatsbüros in Augenschein nimmt und deren Eignung feststellt.
+Bei Mängeln wird eine Nachfrist zu deren Behebung angesetzt.
+3
+Ordentliche Inspektionen werden in der Regel alle 4 Jahre durchgeführt.
+4
+Bei Aufgabe und Übergang des Notariatsbüros sowie bei Beschwerden oder
+Anzeigen können ausserordentliche Inspektionen durchgeführt werden.
+5
+Werden Mängel festgestellt, so können Nach- und Zwischeninspektionen
+durchgeführt werden.
+§ 30
+Prüfung der Buchhaltung
 1
 Hat die Notarin oder der Notar die Revision der Buchhaltung einer externen
-Fachstelle übertragen, so legt sie oder er deren Revisionsbericht der Bereichsleitung Zivilrecht vor (§ 23 Absatz 3 Notariatsgesetz4 ).5
+Fachstelle übertragen, so legt sie oder er deren Revisionsbericht der Notariatskommission vor.
 2
-Besteht kein Revisionsbericht einer externen Fachstelle, so legt die Notarin oder
-der Notar Auszüge der separaten Konten für Notariatsgebühreneinnahmen und
-für Notariatskundengelder vor.
+Besteht kein Revisionsbericht einer externen Fachstelle, so legt die Notarin
+oder der Notar Auszüge der separaten Konten für Notariatsgebühreneinnahmen und für Notariatskundengelder vor.
 3
-In Problemfällen kann die Bereichsleitung Zivilrecht auf Kosten der Notarin oder
-des Notars eine externe Fachstelle beiziehen.6
+Lassen sich aus den vorgelegten Unterlagen die nötigen Erkenntnisse bezüglich der Ordnungsgemässheit der Buchführung nicht erlangen, zieht die Notariatskommission auf Kosten der Notarin oder des Notars eine externe Revisionsstelle bei.
 4
-Die externe Fachstelle unterliegt der Schweigepflicht. Bei deren Verletzung wird
-sie der Notarin oder dem Notar verantwortlich.
+Die externe Fachstelle unterliegt der Schweigepflicht. Bei deren Verletzung
+wird sie der Notarin oder dem Notar verantwortlich.
+§ 31
+Auskunftspflicht des Notars oder der Notarin
+1
+Die Notarin oder der Notar ist verpflichtet, der Notariatskommission und der
+externen Fachstelle allen Aufschluss zu geben, damit die ordnungsgemässe
+Amtsführung überprüft werden kann.
+§ 32
+Inspektionsprotokoll und Inspektionsbericht
+1
+Über vorgenommene Inspektionen wird ein Protokoll und allenfalls ein zusätzlicher Bericht erstellt.
+2
+Protokoll und Bericht werden im Doppel von der bzw. dem Vorsitzenden der
+Notariatskommission und von der Notarin oder vom Notar unterzeichnet.
+§ 33
+Verfahren bei Mängeln
+1
+Wenn erhebliche Mängel festgestellt werden, werden Revisionsbericht und Inspektionsbericht der Notarin oder dem Notar zur Vernehmlassung zugestellt.
+2
+Zur Behebung der gerügten erheblichen Mängel setzt die Notariatskommission Fristen.
+3
+Bei untergeordneten Mängeln ist die Angelegenheit mit der Notarin oder dem
+Notar zu besprechen und im Inspektionsprotokoll festzuhalten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
 
 11
 
-§ 26f1
-Verfahren bei Mängeln
-1
-W enn erhebliche Mängel festgestellt werden, werden Revisionsbericht und
-Inspektionsbericht der Notarin oder dem Notar zur Vernehmlassung zugestellt.
-2
-Bei schweren Mängeln, die zu einem Disziplinartatbestand führen können,
-informiert die Bereichsleitung Zivilrecht die Notariatsdisziplinarkommission.2
-3
-Zur Behebung der gerügten erheblichen Mängel setzt die Bereichsleitung
-Zivilrecht Fristen.3
-4
-Bei untergeordneten Mängeln ist die Angelegenheit mit der Notarin oder dem
-Notar zu besprechen und im Inspektionsprotokoll festzuhalten.
-§ 274
-Inkrafttreten
-Die Verordnung tritt am 1. Juli 1998 in Kraft.
-§ 285
-Übergangsbestimmung zur Änderung vom 26. Juni 2007
-Für die im zweiten Halbjahr 2007 stattfindenden Notariatsprüfungen sind die
-neuen Bestimmungen anwendbar.
+217.11
 
-§ 26d 7
-Auskunftspflicht des Notars oder der Notarin
-Die Notarin oder der Notar ist verpflichtet, der Bereichsleitung Zivilrecht und der
-externen Fachstelle allen Aufschluss zu geben, damit die ordnungsgemässe
-Geschäfts- und Buchführung überprüft werden kann.
-§ 26e8
-Inspektionsprotokoll und Inspektionsbericht
-1
-Über vorgenommene Prüfungen wird ein Inspektionsprotokoll und allenfalls ein
-zusätzlicher Inspektionsbericht erstellt.
-2
-Protokoll und Bericht werden im Doppel von der Bereichsleitung Zivilrecht und
-von der Notarin oder vom Notar unterzeichnet.9
-1
-2
-3
 4
-5
-6
-7
-8
-9
 
-Ergänzung vom 18. Dezember 2001 (GS 34.387), in Kraft seit 1. Januar 2002.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Ergänzung vom 18. Dezember 2001 (GS 34.387), in Kraft seit 1. Januar 2002.
-GS 33.98, SGS 217
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Ergänzung vom 18. Dezember 2001 (GS 34.387), in Kraft seit 1. Januar 2002.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
+Bei Vorliegen von schweren Mängeln bleibt die Eröffnung eines Disziplinarverfahrens vorbehalten.
+
+7 Gebühren
+§ 34
+Prüfungs- und Bewilligungsgebühren
+1
+Es werden folgende Gebühren erhoben:
+a.
+für die Erteilung der Notariatsbewilligung (inkl. Eintrag in das Notariatsregister und Publikation im Amtsblatt) 750 Fr.
+b.
+für Änderungen, Löschungen und Wiedereintrag im Notariatsregister (inkl.
+Publikation im Amtsblatt, wo erforderlich): 50 - 400 Fr.
+c.
+für die Zulassung zur Notariatsprüfung: 200 Fr.
+d.
+für die Notariatsprüfung: 3'000 Fr.
+e.
+für die Prüfung der Notarinnen und Notare der Gemeinde: 1'800 Fr.
+f.
+für die Wiederholung der Notariatsprüfung: 300 - 1'200 Fr.
+2
+Diese Gebühren sind im Voraus geschuldet.
+3
+Bei einem Rückzug nach erfolgter Zulassung zur Prüfung wird die Hälfte der
+Gebühr zurückerstattet.
+§ 35
+Inspektionsgebühren
+1
+Für die Durchführung einer Inspektion wird eine Gebühr von 500 - 2'000 Fr.
+erhoben.
+
+8 Übergangs- und Schlussbestimmungen
+§ 36
+Erneuerung der Notariatsbewilligung
+1
+Bestehende Notariatsbewilligungen sind innert sechs Monaten seit Inkrafttreten dieser Verordnung zu erneuern. § 2 ist sinngemäss anwendbar.
+2
+Die Einreichung der Unterlagen gemäss § 2 Absatz 1 Buchstaben f, h und i
+kann bei einem Erneuerungsgesuch unterbleiben.
+§ 37
+Nachweis der Berufshaftpflichtversicherung
+1
+Mit dem Gesuch um Erneuerung der Notariatsbewilligung ist insbesondere
+der Nachweis einer Berufshaftpflichtversicherung einzureichen, die den Bedingungen von § 3 entspricht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
 
 217.11
 
+12
+
+§ 38
+Notariatsbüro
 1
+Bestehende Notariatsbüros sind bis zum 31. Dezember 2013 den Anforderungen von § 20 anzupassen, sofern der entsprechende Nachweis nicht bereits
+mit dem Erneuerungsgesuch erbracht wird.
 2
-3
-4
-5
+Die Notariatskommission überprüft die Einhaltung dieser Massgaben und
+setzt bei Mängeln eine Frist zur Nachbesserung an.
+§ 39
+Gebühr für die Erneuerung
+1
+Für die Erneuerung der Notariatsbewilligung wird eine Gebühr von 100 Fr. erhoben.
+§ 40
+Notariatsprüfung
+1
+Für die nach Inkrafttreten dieser Verordnung stattfindenden Notariatsprüfungen sind die Bestimmungen gemäss § 12 ff. anwendbar. § 63 des Notariatsgesetzes bleibt vorbehalten.
+§ 41
+Änderung bisherigen Rechts
+1
+Die Verordnung vom 23. März 2010 1) über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen
+Arbeitsgruppen wird wie folgt geändert: ...2)
+§ 42
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a.
+Notariatsverordnung vom 7. April 1998 3);
+b.
+Verordnung vom 21. Dezember 1999 über die Notariatsprüfung für Notarinnen und Notare der Bezirksschreibereien und der Gemeinden 4)
+§ 43
+Inkrafttreten
+1
+Die Verordnung tritt am 1. Juli 2012 in Kraft.
 
-Ergänzung vom 18. Dezember 2001 (GS 34.387), in Kraft seit 1. Januar 2002.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
-Fassung vom 12. September 2000 (GS 33.1355), in Kraft seit 1. Oktober 2000.
-Ergänzung vom 26. Juni 2007 (GS 36.220), in Kraft seit 1. August 2007.
+1)
+2)
+3)
+4)
 
-88 - 1.1.2012
+GS 37.44, SGS 158.12
+GS 37.1098
+GS 33.110, SGS 217.11
+GS 33.965, SGS 217.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+217.11
+
+13
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.06.2012
+
+01.07.2012
+
+Erlass
+
+Erstfassung
+
+GS 37.1088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
+
+217.11
+
+14
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+19.06.2012
+
+01.07.2012
+
+Erstfassung
+
+GS 37.1088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1088
