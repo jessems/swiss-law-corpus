@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/12121/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/12124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ In der Volksabstimmung vom 23. November 1997 angenommen
 GS 29.276, SGS 100
 Fassung vom6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.
 
-86 - 1.1.2011
+89 - 1.9.2012
 
 Der Regierungsrat schafft die notwendigen Instrumente zur Verwirklichung der
 Personalpolitik.
@@ -220,7 +220,7 @@ Befristete Anstellungen von bis zu zwölf Monaten Dauer müssen nicht ausgeschri
 Voraussetzung der Anstellung
 1
 Für die Ausübung hoheitlicher Funktionen ist in der Regel das Schweizer Bürgerrecht erforderlich.
-86 - 1.1.2011
+89 - 1.9.2012
 
 Beendigung
 
@@ -305,7 +305,7 @@ und d kann nur ausgesprochen werden, wenn der Mitarbeiterin oder dem Mitarbeiter
 5
 Die Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde ist
 unzulässig, wenn sie im Zusammenhang steht:
-86 - 1.1.2011
+89 - 1.9.2012
 
 § 20
 Fristlose Auflösung
@@ -324,20 +324,13 @@ gleichwertigen Arbeitsplatz.
 Arbeitsunfähigkeit infolge von Invalidität
 Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. Bei der
 Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis neu abzuschliessen.
-§ 22
-Versetzung in den Ruhestand
-Die Anstellungsbehörde kann das Arbeitsverhältnis kündigen, wenn die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine volle Vorpension gemäss den
-Bestimmungen der Vorsorgeeinrichtung hat.
-2
-Die Kündigung aus diesem Grund ist nicht möglich, wenn die Rente der Vorsorgeeinrichtung einer Kürzung unterliegt, die nicht im Zusammenhang mit dem
-Kapitalvorbezug oder der Verpfändung für den Erwerb von W ohneigentum steht.
-1
-
+§ 221
 § 23
 Erreichen der Altersgrenze
+1
 Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem
 die Mitarbeiterinnen und Mitarbeiter das vierundsechzigste Altersjahr vollendet
-haben.1
+haben.2
 2
 Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis zum Ende des laufenden Kalender- oder Schuljahres verlängert werden.
 3
@@ -345,23 +338,26 @@ Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das
 Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen.
 4
 Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
-1
+§ 24
+Beendigung im gegenseitigen Einvernehmen
+Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen beendigt werden.
+§ 25
+Abgangsentschädigung
+Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungs-
 
 1
 
+1
+2
+
+Aufgehoben am 9. Februar 2012 (GS 37.887), mit Wirkung ab 1. Juli 2012.
 Fassung vom 24. Februar 2000 (GS 33.1280), in Kraft seit 1. Juli 2000.
 
 7
 
 150
 
-§ 24
-Beendigung im gegenseitigen Einvernehmen
-Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen beendigt werden.
-§ 25
-Abgangsentschädigung
-1
-Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungsbehörde eine Abgangsentschädigung zusprechen:1
+behörde eine Abgangsentschädigung zusprechen:1
 a. in Ausnahmefällen und soweit es im Interesse des Kantons liegt, wenn ein
 Arbeitsverhältnis im gegenseitigen Einvernehmen beendet wird;
 b. wenn die Zuweisung eines anderen Arbeitsbereiches gemäss § 19 Absatz 3
@@ -371,14 +367,13 @@ Buchstabe b nicht möglich ist.
 Die Abgangsentschädigung beträgt höchstens einen Jahreslohn.
 
 § 25a 2
-Abfindung
+§ 25b3
+Härtefallmassnahmen
 1
-Der Regierungsrat und das Kantonsgericht können bei einer Kündigung des
-Arbeitsverhältnisses gemäss § 19 Absatz 3 Buchstabe b infolge einer Stellenaufhebung im Rahmen des Projektes Generelle Aufgabenüberprüfung auf Antrag
-der Anstellungsbehörde eine Abfindung von höchstens 15 Monatslöhnen zusprechen.
+Die Anstellungsbehörde kann Mitarbeitenden, die aufgrund einer Kündigung
+nach § 19 Absatz 3 Buchstabe b dieses Gesetzes unverschuldet unzumutbare
+Folgen erleiden, einmalig eine Härtefallleistung gewähren.
 2
-Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungsbehörde weitere Leistungen im Zusammenhang mit der Auflösung des Arbeitsverhältnisses zusprechen.
-3
 Das Nähere regelt die Verordnung.
 § 26
 Kündigung zur Unzeit
@@ -388,34 +383,11 @@ Krankheit oder unverschuldeten Unfalls beträgt die Sperrfrist jedoch im ersten
 Anstellungsjahr 90 Tage, danach 180 Tage.
 
 C.
-I.
-
-Rechte und Pflichten der M itarbeiterinnen und M itarbeiter
-Rechte
-
-§ 27
-Schutz der Persönlichkeit
-1
-Der Kanton achtet und schützt die W ürde und Persönlichkeit der Mitarbeiterinnen und Mitarbeiter.
-2
-Er schützt Mitarbeiterinnen und Mitarbeiter vor Angriffen, die im Zusammenhang
-mit ihrer Aufgabenerfüllung stehen.
-1
-2
-
-Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-Ergänzung vom 23. Juni 2005 (GS 35.648), in Kraft seit 1. Juli 2005.
-
-86 - 1.1.2011
 
 8
 
 150
 
-§ 28
-Gesundheitsschutz
-Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich
-und den betrieblichen Verhältnissen angemessen sind.
 § 29
 Lohngleichheit
 Mitarbeiterinnen und Mitarbeiter haben bei vergleichbarer Ausbildung und Erfahrung Anspruch auf gleichen Lohn für gleiche oder gleichwertige Arbeit.
@@ -436,7 +408,35 @@ Die Verordnung regelt:
 a. den Ersatz der den Mitarbeiterinnen und Mitarbeitern mit der Ausübung der
 Tätigkeit entstehenden Auslagen;
 b. den Ersatz von Schaden, den Mitarbeiterinnen und Mitarbeiter im Zusammenhang mit der Ausübung der Tätigkeit erleiden.
+
+Rechte und Pflichten der M itarbeiterinnen und M itarbeiter
 § 32
+
+I.
+
+Rechte
+
+§ 27
+Schutz der Persönlichkeit
+1
+Der Kanton achtet und schützt die W ürde und Persönlichkeit der Mitarbeiterinnen und Mitarbeiter.
+2
+Er schützt Mitarbeiterinnen und Mitarbeiter vor Angriffen, die im Zusammenhang
+mit ihrer Aufgabenerfüllung stehen.
+§ 28
+Gesundheitsschutz
+Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich
+und den betrieblichen Verhältnissen angemessen sind.
+
+1
+2
+3
+
+Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+Aufgehoben am 9. Februar 2012 (GS 37.887), mit Wirkung ab 1. Juli 2012.
+Ergänzung vom 9. Februar 2012 (GS 37.887), in Kraft seit 1. Juli 2012.
+
+89 - 1.9.2012
 
 Ferien, Urlaub, Schwangerschaft, Mutterschaft, Vaterschaft,
 Adoption, Öffentlichkeitsdienst, Krankheit, Unfall1
@@ -450,30 +450,7 @@ Aufgaben und bei humanitären Einsätzen;
 b. den Anspruch der Mitarbeiterinnen auf bezahlten Urlaub vor und nach der
 Geburt;
 c. den Anspruch auf bezahlten und unbezahlten Urlaub;
-1
-
-Fassung vom 17. Oktober 2002 (GS 34.1065), rückwirkendin Kraft seit 1. April 2002.
-
-9
-d.
-
-150
-die Anzahl der einzelnen freien Arbeitstage.
-
-10
-
-150
-
-§ 37
-Ablehnung von Vorteilen
-Mitarbeiterinnen und Mitarbeitern ist es verboten, Geschenke oder andere
-Vorteile, die im Zusammenhang mit dem Arbeitsverhältnis stehen, für sich oder
-für andere zu fordern, anzunehmen oder sich versprechen zu lassen.
-2
-Von diesem Verbot ausgenommen ist die Annahme von Geschenken von geringem W ert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
-
-1
-
+d. die Anzahl der einzelnen freien Arbeitstage.
 § 33
 Wohnsitzfreiheit
 1
@@ -481,21 +458,35 @@ Die Mitarbeiterinnen und Mitarbeiter können ihren Wohnsitz frei wählen.
 2
 W enn die Tätigkeit es erfordert, kann die Anstellungsbehörde Mitarbeiterinnen
 oder Mitarbeitern für die Dauer des Arbeitsverhältnisses:
-a. zur W ohnsitznahme an einem bestimmten Ort oder in einem bestimmten
+1
+
+Fassung vom 17. Oktober 2002 (GS 34.1065), rückwirkendin Kraft seit 1. April 2002.
+
+9
+
+150
+
+a.
+
+zur W ohnsitznahme an einem bestimmten Ort oder in einem bestimmten
 Gebiet oder
-b. zum Bezug einer Dienstwohnung verpflichten.
+zum Bezug einer Dienstwohnung verpflichten.
+
+b.
+
 § 34
 Arbeitszeugnis
-1
 Die Mitarbeiterinnen und Mitarbeiter erhalten auf Verlangen ein Zwischenzeugnis.
 2
 Sie haben Anspruch auf ein Austrittzeugnis, das sich über die Art und Dauer
 des Arbeitsverhältnisses sowie über ihre Leistung und ihr Verhalten ausspricht.
 Auf W unsch der Mitarbeiterin oder des Mitarbeiters hat sich das Zeugnis auf
 Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
+
+1
+
 § 35
 Schutz vor ungerechtfertigten Angriffen, Kostenersatz
-1
 Der Kanton gewährt Mitarbeiterinnen und Mitarbeitern Rechtsschutz, wenn
 gegen sie von Dritten im Zusammenhang mit ihrer Tätigkeit für den Kanton ein
 gerichtliches Verfahren angehoben wird.
@@ -507,6 +498,8 @@ Der Regierungsrat entscheidet über Art und Umfang des Rechtsschutzes.
 4
 Der Kanton kann von den betroffenen Mitarbeiterinnen und Mitarbeitern je nach
 Ergebnis des gerichtlichen Verfahrens voll oder teilweise Ersatz für seine Leistungen fordern bzw. die Kosten nachträglich voll, teilweise oder nicht übernehmen.
+
+1
 
 II.
 
@@ -520,8 +513,20 @@ verpflichtet.
 2
 Sie haben die ihnen übertragenen Aufgaben freundlich, gewissenhaft und
 wirtschaftlich auszuführen und dabei die Interessen des Kantons zu wahren.
+§ 37
+Ablehnung von Vorteilen
+1
+Mitarbeiterinnen und Mitarbeitern ist es verboten, Geschenke oder andere
+Vorteile, die im Zusammenhang mit dem Arbeitsverhältnis stehen, für sich oder
+für andere zu fordern, anzunehmen oder sich versprechen zu lassen.
+2
+Von diesem Verbot ausgenommen ist die Annahme von Geschenken von geringem W ert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
 
-86 - 1.1.2011
+89 - 1.9.2012
+
+10
+
+150
 
 § 38
 Pflicht zur Verschwiegenheit
@@ -534,6 +539,7 @@ Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung die
 Aussage- oder Publikationspflicht vorsieht.
 4
 Die Verordnung kann Ausnahmen im Zusammenhang mit dem Informationsanspruch der Öffentlichkeit vorsehen.
+
 1
 
 § 39
@@ -565,15 +571,8 @@ Führt eine vorübergehende Verlegung des Arbeitsortes zu Mehraufwendungen,
 so haben die Mitarbeiterinnen oder Mitarbeiter Anspruch auf Ausgleich.
 § 41
 Nebenbeschäftigungen
-1
 Nebenbeschäftigungen dürfen die Aufgabenerfüllung nicht nachteilig beeinflussen.
-
-11
-
-150
-
 2
-
 Die Ausübung einer entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung.
 Die Inhaberinnen und Inhaber der kantonalen Nebenämter unterliegen dieser
 Bewilligungspflicht nicht.
@@ -581,28 +580,29 @@ Bewilligungspflicht nicht.
 Die Bewilligung darf nur verweigert werden:
 a. wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben;
 b. wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt;
-c. wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt
+1
+
+11
+
+150
+
+c.
+
+wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt
 konkurrenziert.
-4
 
 12
 
 150
 
-§ 46
-Fortbildung
-1
-Fortbildung ist die berufsbegleitende Fortsetzung der Ausbildung.
-2
-Sie soll die Mitarbeiterinnen und Mitarbeiter befähigen, den ständig wechselnden Anforderungen, die an ihre Arbeit gestellt werden, zu genügen. Sie schafft
-keinen Anspruch auf Beförderung.
 3
+
+Das Nähere regelt die Verordnung.
+
 Die Mitarbeiterinnen und Mitarbeiter sind zur Fortbildung verpflichtet. Diese
 kann von der vorgesetzten Stelle auch angeordnet werden.
 4
 Der Kanton fördert die Fortbildung.
-
-Das Nähere regelt die Verordnung.
 
 § 42
 Öffentliche Ämter
@@ -614,6 +614,18 @@ Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit
 oder zur Abgabe von Nebeneinnahmen verbunden werden.
 3
 Das Nähere regelt die Verordnung.
+
+§ 47
+Weiterbildung
+1
+Unter Weiterbildung sind alle Massnahmen zu verstehen, die eine Mitarbeiterin
+oder einen Mitarbeiter befähigen, künftig eine neue Funktion oder einen neuen
+Beruf auszuüben.
+2
+Die W eiterbildung schafft keinen Anspruch auf Änderung des Arbeitsvertrages.
+3
+Der Kanton fördert die W eiterbildung im Rahmen seiner Bedürfnisse.
+
 § 43
 Vertrauensärztliche Untersuchung
 1
@@ -621,36 +633,23 @@ Mitarbeiterinnen und Mitarbeiter können in begründeten Fällen verpflichtet
 werden, sich einer vertrauensärztlichen Untersuchung zu unterziehen.
 2
 Vorbehalten bleiben die Bestimmungen der Vorsorgeeinrichtung.
+
+§ 48
+Arbeitsverpflichtung und Kostentragung
+Mit der Bewilligung von Aus- und W eiterbildungsmassnahmen können wahlweise
+oder kumulativ eine befristete Verpflichtung zur Fortsetzung des Arbeitsverhältnisses und die Pflicht zur Kostentragung verbunden werden.
+
+4
+
 § 44
 Ausstandspflicht
+1
 Mitarbeiterinnen und Mitarbeiter, die eine Verfügung oder einen Entscheid zu
 treffen oder vorzubereiten oder als Mitglied einer Behörde zu amten haben, treten
 in den Ausstand:
 a. wenn sie in der Sache ein persönliches Interesse haben;
 b. wenn sie aus andern von der Verordnung bezeichneten Gründen, namentlich
 wegen Verwandtschaft, in der Sache befangen sein könnten.
-
-§ 47
-Weiterbildung
-1
-Unter W eiterbildung sind alle Massnahmen zu verstehen, die eine Mitarbeiterin
-oder einen Mitarbeiter befähigen, künftig eine neue Funktion oder einen neuen
-Beruf auszuüben.
-2
-Die W eiterbildung schafft keinen Anspruch auf Änderung des Arbeitsvertrages.
-3
-Der Kanton fördert die W eiterbildung im Rahmen seiner Bedürfnisse.
-§ 48
-Arbeitsverpflichtung und Kostentragung
-Mit der Bewilligung von Aus- und W eiterbildungsmassnahmen können wahlweise
-oder kumulativ eine befristete Verpflichtung zur Fortsetzung des Arbeitsverhältnisses und die Pflicht zur Kostentragung verbunden werden.
-
-D.
-
-M itspracherecht
-
-1
-
 2
 3
 
@@ -658,20 +657,6 @@ Sie überweisen in diesen Fällen die Angelegenheiten ihren Vorgesetzten.
 In Zweifelsfällen ist der Entscheid der Vorgesetzten einzuholen.
 
 III.
-
-§ 49
-Grundsatz
-Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in allen sie
-betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände,
-durch Betriebskommissionen und persönlich wahr.
-2
-Jede Mitarbeiterin und jeder Mitarbeiter hat das Recht, zu Fragen der Gestaltung ihrer bzw. seiner Tätigkeit und des Arbeitsplatzes Stellung zu nehmen.
-3
-Zur Wahrung ihrer Rechtsansprüche gegenüber dem Kanton können sich die
-Mitarbeiterinnen und Mitarbeiter vertreten lassen.
-4
-Das Petitionsrecht der Mitarbeiterinnen und Mitarbeiter sowie der Personalverbände ist gewährleistet.
-1
 
 Aus-, Fort- und Weiterbildung
 
@@ -684,34 +669,65 @@ Berufes im Rahmen einer Tätigkeit beim Kanton.
 Der Regierungsrat kann Ausbildungslehrgänge schaffen.
 3
 Der Kanton stellt Ausbildungsplätze zur Verfügung.
-86 - 1.1.2011
+§ 46
+Fortbildung
+1
+Fortbildung ist die berufsbegleitende Fortsetzung der Ausbildung.
+2
+Sie soll die Mitarbeiterinnen und Mitarbeiter befähigen, den ständig wechselnden Anforderungen, die an ihre Arbeit gestellt werden, zu genügen. Sie schafft
+keinen Anspruch auf Beförderung.
+89 - 1.9.2012
 
+D.
+
+M itspracherecht
+
+§ 49
+Grundsatz
+1
+Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in allen sie
+betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände,
+durch Betriebskommissionen und persönlich wahr.
+2
+Jede Mitarbeiterin und jeder Mitarbeiter hat das Recht, zu Fragen der Gestaltung ihrer bzw. seiner Tätigkeit und des Arbeitsplatzes Stellung zu nehmen.
+3
+Zur Wahrung ihrer Rechtsansprüche gegenüber dem Kanton können sich die
+Mitarbeiterinnen und Mitarbeiter vertreten lassen.
+4
+Das Petitionsrecht der Mitarbeiterinnen und Mitarbeiter sowie der Personalverbände ist gewährleistet.
 § 50
 Personalverbände
 Die Personalverbände mit mindestens 250 diesem Gesetz unterstellten Mitgliedern bilden eine Arbeitsgemeinschaft, die sich selbst konstituiert.
 2
 Die Arbeitsgemeinschaft ist Bindeglied zwischen den Personalverbänden und
 dem Regierungsrat.
-
+3
+Die Arbeitsgemeinschaft hat das Recht, zu allen Entwürfen personalrechtlicher
+Erlasse Stellung zu nehmen.
+4
+Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass
+und Vollzug solcher Bestimmungen zu stellen.
 1
 
 13
 
 150
 
-3
-
-Die Arbeitsgemeinschaft hat das Recht, zu allen Entwürfen personalrechtlicher
-Erlasse Stellung zu nehmen.
-4
-Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass
-und Vollzug solcher Bestimmungen zu stellen.
 § 51
 Betriebskommission
 Der Regierungsrat kann für bestimmte Organisationsbereiche Betriebskommissionen schaffen, welche die Interessen der Mitarbeiterinnen und Mitarbeiter in
 betrieblichen und organisatorischen Fragen wahren.
+
+14
+3
+
+Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton
+richtet sich nach den §§ 71 und 72 dieses Gesetzes.
+
+F.
 § 52
 Mitarbeit
+1
 Soweit es die betrieblichen Verhältnisse erlauben, können die Mitarbeiterinnen
 und Mitarbeiter während der Arbeitszeit in den Betriebskommissionen, in der
 Arbeitsgemeinschaft oder den Personalverbänden mitarbeiten.
@@ -719,8 +735,6 @@ Arbeitsgemeinschaft oder den Personalverbänden mitarbeiten.
 Einer Mitarbeiterin oder einem Mitarbeiter darf infolge einer Tätigkeit in einer
 Betriebskommission, in der Arbeitsgemeinschaft oder in einem Personalverband
 kein Nachteil erwachsen.
-
-1
 
 E.
 
@@ -739,24 +753,21 @@ Der Regierungsrat kann zur Absicherung der Folgen von Krankheit und Unfall
 Kollektivversicherungen abschliessen.
 § 54
 Andere Versicherungen
-1
 Die Verordnung legt die Personalkategorien fest, für welche eine Berufshaftpflichtversicherung und für welche eine Kautionsversicherung abzuschliessen ist.
 2
 Der Kanton kann eine kollektive Kautions- und Haftpflichtversicherung abschliessen.
 
-14
+1
 
-150
-
-Bestimmungen der Kantonsverfassung 1 und des Haftungsgesetzes vom 24. April
-20082 .
+§ 551
+Haftung
+Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den
+Bestimmungen der Kantonsverfassung 2 und des Haftungsgesetzes vom 24. April
+20083 .
 2
 Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern nach den Bestimmungen der Kantonsverfassung und des Haftungsgesetzes.
-3
-Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton
-richtet sich nach den §§ 71 und 72 dieses Gesetzes.
 
-F.
+150
 
 Bestimmungen für auf Amtsperiode Gew ählte
 
@@ -764,7 +775,7 @@ Bestimmungen für auf Amtsperiode Gew ählte
 Dauer des Arbeitsverhältnisses
 Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen
 und Mitarbeiter entspricht die Dauer des Arbeitsverhältnisses der Dauer der
-jeweiligen Amtsperiode.3
+jeweiligen Amtsperiode.1
 2
 Das Arbeitsverhältnis der auf Amtsperiode Gewählten endet mit dem Tage des
 Ablaufes der Amtsperiode.
@@ -773,7 +784,6 @@ Ablaufes der Amtsperiode.
 
 § 57
 Auflösung des Arbeitsverhältnisses
-1
 Die auf Amtsperiode Gewählten können auf ihr Gesuch hin auch während der
 Amtsperiode mit einer Frist von sechs Monaten auf das Ende eines Monats
 entlassen werden.
@@ -785,6 +795,8 @@ Gewählten Mitarbeiterinnen und Mitarbeitern kann im Falle der Nichtwiederwahl
 eine Abgangsentschädigung ausgerichtet werden.
 4
 Das Nähere regelt das Dekret.
+1
+
 § 58
 Kündigung durch den Kanton
 Der Kanton kann das Arbeitsverhältnis mit einer auf Amtsperiode gewählten
@@ -802,24 +814,29 @@ Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerdere
 
 3
 
-§ 551
-Haftung
-Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den
-
 1
-
-1
-
-Fassung vom 24. April 2008 (GS 36.737), in Kraft seit 1. September 2008.
-
-86 - 1.1.2011
 
 1
 2
 3
 
+Fassung vom 24. April 2008 (GS 36.737), in Kraft seit 1. September 2008.
 SGS 100
 GS 36.732, SGS 105
+
+89 - 1.9.2012
+
+§ 59
+Disziplinarverfahren
+Besteht gegenüber einer auf Amtsperiode gewählten Person oder der Inhaberin
+bzw. dem Inhaber eines Nebenamtes des Kantons der Verdacht eines Disziplinartatbestandes, so hat die Disziplinarbehörde von Amtes wegen ein Disziplinarverfahren zu eröffnen.
+2
+Die Disziplinarbehörde kann ein Disziplinarverfahren auch auf Antrag der auf
+
+1
+
+1
+
 Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 15
@@ -828,13 +845,6 @@ Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 16
 
-§ 59
-Disziplinarverfahren
-1
-Besteht gegenüber einer auf Amtsperiode gewählten Person oder der Inhaberin
-bzw. dem Inhaber eines Nebenamtes des Kantons der Verdacht eines Disziplinartatbestandes, so hat die Disziplinarbehörde von Amtes wegen ein Disziplinarverfahren zu eröffnen.
-2
-Die Disziplinarbehörde kann ein Disziplinarverfahren auch auf Antrag der auf
 Amtsperiode gewählten Person bzw. der Inhaberin oder des Inhabers eines
 Nebenamtes eröffnen.
 3
@@ -843,11 +853,11 @@ eingeleitet werden.
 4
 Das Nähere regelt das Dekret.
 
-a.
-b.
+G.
 
 § 60
 Disziplinarbehörden
+1 1
 Disziplinarbehörden sind:
 a. der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission zur Beaufsichtigung der Staatsanwaltschaft, der Ersten Staatsanwältin
 oder dem Ersten Staatsanwalt, den Leitenden Staatsanwältinnen und
@@ -859,41 +869,6 @@ und den Friedensrichterinnen und Friedensrichtern;
 c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden
 sowie gegenüber allen anderen nicht in den Buchstaben a - c genannten
 Inhaberinnen und Inhabern von Nebenämtern des Kantons.
-
-150
-schriftlicher Verweis;
-Amtsenthebung.
-
-G.
-
-Bestimmungen über die kantonalen Nebenämter
-
-§ 63
-Ausschreibung
-Nebenämter können ohne Ausschreibung besetzt werden.
-§ 64
-Wahl
-Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder
-Regierungsrat auf Amtsperiode gewählt.
-
-1 1
-
-§ 65 1
-Vergütung, Auslagen, Schadenersatz
-1
-Das Dekret regelt die Vergütung.
-2
-Die Verordnung regelt den Auslagen- und den Schadenersatz.
-§ 662
-Übrige Leistungen
-Die Leistungen des Kantons bei Ferien, Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst, Krankheit und Unfall sind mit der Vergütung abgegolten. Vorbehalten bleibt Absatz 2.
-2
-Für Richterinnen und Richter regelt die Verordnung die Leistungen des Kantons
-bei Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst,
-Krankheit und Unfall. Kein Leistungsanspruch besteht bei Krankheit, Unfall oder
-Öffentlichkeitsdienst von weniger als 30 Tagen.
-1
-
 2
 
 Ersatzpersonen der in Absatz 1 genannten Amtsinhaberinnen und Amtsinhaber
@@ -910,11 +885,40 @@ ausser Amt.
 § 62
 Disziplinarmassnahmen
 Die Disziplinarmassnahmen sind:
+a. schriftlicher Verweis;
+b. Amtsenthebung.
+
 1
 
 Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
-86 - 1.1.2011
+89 - 1.9.2012
+
+150
+Bestimmungen über die kantonalen Nebenämter
+
+§ 63
+Ausschreibung
+Nebenämter können ohne Ausschreibung besetzt werden.
+§ 64
+Wahl
+Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder
+Regierungsrat auf Amtsperiode gewählt.
+§ 65 1
+Vergütung, Auslagen, Schadenersatz
+1
+Das Dekret regelt die Vergütung.
+2
+Die Verordnung regelt den Auslagen- und den Schadenersatz.
+§ 662
+Übrige Leistungen
+Die Leistungen des Kantons bei Ferien, Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst, Krankheit und Unfall sind mit der Vergütung abgegolten. Vorbehalten bleibt Absatz 2.
+2
+Für Richterinnen und Richter regelt die Verordnung die Leistungen des Kantons
+bei Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst,
+Krankheit und Unfall. Kein Leistungsanspruch besteht bei Krankheit, Unfall oder
+Öffentlichkeitsdienst von weniger als 30 Tagen.
+1
 
 § 67
 Rücktritt und Altergrenze
@@ -933,6 +937,12 @@ der Amtsperiode entlassen:
 a. wenn vorgeschriebene W ählbarkeitserfordernisse nicht mehr erfüllt sind;
 b. wenn die Amtsinhaberin oder der Amtsinhaber längerfristig oder dauernd an
 der Ausübung des Amtes verhindert ist;
+c. wenn das Amt aufgehoben wird.
+2
+
+Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe
+oder Verlust des Gemeindeamtes.
+
 1
 2
 3
@@ -942,23 +952,10 @@ Fassung vom 17. Oktober 2002 (GS 34.1065), rückwirkendin Kraft seit 1. April 20
 Aufgehoben am 24. September 2009 (GS 36.1192), mit Wirkung ab 24. September 2009.
 
 17
-c.
 
 150
-wenn das Amt aufgehoben wird.
-
-2
-
-Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe
-oder Verlust des Gemeindeamtes.
 
 18
-
-150
-
-3
-
-Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)1 sinngemäss anwendbar.2
 
 § 69
 Ansprüche bei Ausscheiden aus dem Amt
@@ -971,7 +968,7 @@ H.
 
 § 74
 Disziplinarwesen
-Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 5. Juni 1978 3 abzuschliessen.
+Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 5. Juni 1978 1 abzuschliessen.
 
 Rechtspflege
 
@@ -984,20 +981,6 @@ Verfügung anzuhören.
 W enn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist, kann er
 vorläufig gefällt werden. Die Anhörung ist sobald wie möglich nachzuholen.
 
-§ 73
-Amtsperiode
-Die neue vierjährige Amtsperiode beginnt am 1. April 1998.
-
-K.
-§ 75
-
-§ 711
-Beschwerde gegen Verfügungen der Anstellungsbehörde
-1
-Innert 10 Tagen kann Beschwerde erhoben werden
-a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Absatz 2;
-b. beim Ausschuss des Kantonsgerichts gegen Verfügungen der gerichtlichen
-Anstellungsbehörde sowie des Ombudsman.
 2
 
 Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)2 .
@@ -1013,12 +996,67 @@ Beschwerdeinstanz ist der Ausschuss des Kantonsgerichts. Er beurteilt:
 a. Disziplinarentscheide des Landrates und des Regierungsrates;
 b. Disziplinarentscheide der Geschäftsleitung des Kantonsgerichts.
 
+Übergangsbestimmungen
+
+§ 73
+Amtsperiode
+Die neue vierjährige Amtsperiode beginnt am 1. April 1998.
+
+K.
+§ 75
+
+§ 711
+Beschwerde gegen Verfügungen der Anstellungsbehörde
+1
+Innert 10 Tagen kann Beschwerde erhoben werden
+a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Absatz 2;
+b. beim Ausschuss des Kantonsgerichts gegen Verfügungen der gerichtlichen
+Anstellungsbehörde sowie des Ombudsman.
+
+150
+
+Änderungsbestimmungen
+Änderung bisherigen Rechts
+
+I. Gesetz über die Einführung des Zivilgesetzbuches
+Das Gesetz vom 30. Mai 1911 2 über die Einführung des Zivilgesetzbuches wird
+wie folgt geändert: ...3
+II. Gesetz betreffend die Amtsvormundschaft
+Das Gesetz vom 19. Juni 19614 betreffend die Amtsvormundschaft wird wie folgt
+geändert: ...5
+III. Gesetz über die Jugendstrafrechtspflege
+Das Gesetz vom 1. Dezember 19806 über die Jugendstrafrechtspflege wird wie
+folgt geändert: ...7
+IV. Gesetz über die Verfassungs- und Verwaltungsprozessordnung
+Das Gesetz vom 16. Dezember 19938 über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...9
+
+3
+
+V. Polizeigesetz
+Das Polizeigesetz vom 28. November 1996 10 wird wie folgt geändert: ...11
+
 1
 2
 3
 4
 5
 6
+7
+8
+
+1 GS 26.784, SGS 150
+2 GS 16.104, SGS 211
+3 GS 32.1024
+4 GS 21.746, SGS 214
+5 GS 32.1024
+6 GS 27.672, SGS 242
+7 GS 32.1024
+8 GS 31.847, SGS 271
+9 GS 32.1025
+10 GS 32.778, SGS 700
+11 GS 32.1025
+
+Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)7 sinngemäss anwendbar.8
 
 Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 GS 31.847, SGS 271
@@ -1026,115 +1064,71 @@ GS 29.677, SGS 175
 Ergänzung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+GS 31.847, SGS 271
+Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 
-86 - 1.1.2011
-
-Übergangsbestimmungen
-
-Änderungsbestimmungen
-Änderung bisherigen Rechts
-
-I. Gesetz über die Einführung des Zivilgesetzbuches
-Das Gesetz vom 30. Mai 1911 4 über die Einführung des Zivilgesetzbuches wird
-wie folgt geändert: ...5
-II. Gesetz betreffend die Amtsvormundschaft
-Das Gesetz vom 19. Juni 1961 6 betreffend die Amtsvormundschaft wird wie folgt
-geändert: ...7
-III. Gesetz über die Jugendstrafrechtspflege
-Das Gesetz vom 1. Dezember 19808 über die Jugendstrafrechtspflege wird wie
-folgt geändert: ...9
-IV. Gesetz über die Verfassungs- und Verwaltungsprozessordnung
-Das Gesetz vom 16. Dezember 199310 über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...11
-1 GS 31.847, SGS 271
-2 Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-3 GS 26.784, SGS 150
-4 GS 16.104, SGS 211
-5 GS 32.1024
-6 GS 21.746, SGS 214
-7 GS 32.1024
-8 GS 27.672, SGS 242
-9 GS 32.1024
-10 GS 31.847, SGS 271
-11 GS 32.1025
+89 - 1.9.2012
 
 19
 
 150
 
-V. Polizeigesetz
-Das Polizeigesetz vom 28. November 1996 1 wird wie folgt geändert: ...2
 VI. Schulgesetz
-Das Schulgesetz vom 26. April 1979 3 wird wie folgt geändert: ...4
-VII. Gesetz über die Berufsbildung
-Das Gesetz vom 10. Juni 1985 5 über die Berufsbildung wird wie folgt geändert:
-...6
-VIII. Gesetz über die Kinder- und Erziehungsheime
-Das Gesetz vom 24. September 1951 7 über die Kinder- und Erziehungsheime
-wird wie folgt geändert: ...8
-IX. Spitalgesetz vom 24. Juni 1976
-Das Spitalgesetz vom 24. Juni 1976 9 wird wie folgt geändert: ...10
-X. Gesetz betreffend die Organisation der richterlichen Behörden
-(Gerichtsverfassungsgesetz)
-Das Gesetz vom 30. Oktober 1941 11 betreffend die Organisation der richterlichen
-Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...12
+Das Schulgesetz vom 26. April 1979 1 wird wie folgt geändert: ...2
 
 20
+
+§ 77
+Inkrafttreten
+Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regierungsrates in Kraft1 .
+
+VII. Gesetz über die Berufsbildung
+Das Gesetz vom 10. Juni 1985 3 über die Berufsbildung wird wie folgt geändert:
+...4
+VIII. Gesetz über die Kinder- und Erziehungsheime
+Das Gesetz vom 24. September 1951 5 über die Kinder- und Erziehungsheime
+wird wie folgt geändert: ...6
+IX. Spitalgesetz vom 24. Juni 1976
+Das Spitalgesetz vom 24. Juni 1976 7 wird wie folgt geändert: ...8
+X. Gesetz betreffend die Organisation der richterlichen Behörden
+(Gerichtsverfassungsgesetz)
+Das Gesetz vom 30. Oktober 1941 9 betreffend die Organisation der richterlichen
+Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...10
+Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz)
+Das Gesetz vom 7. März 1991 11 über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...12
+
 L.
 
-150
 Schlussbestimmungen
 
 § 76
 Aufhebung bisherigen Rechts
-Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978 1
+Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978 13
 wird aufgehoben.
-§ 76a 2
-Geltungsdauer Abfindung
-1
-Die Bestimmung von § 25a ist unter Vorbehalt von Absatz 2 bis zum 31. Dezember 2007 befristet. Sie kommt zur Anwendung, wenn das Arbeitsverhältnis
-vor dem bzw. per 31. Dezember 2007 beendet wird.
-2
-Für Lehrpersonen ist die Bestimmung von § 25a bis zum 31. Januar 2008
-befristet. Sie kommt zur Anwendung, wenn das Arbeitsverhältnis vor dem bzw.
-per 31. Januar 2008 beendet wird.
-3
-Der Regierungsrat kann die Fristen gemäss Absatz 1 und 2 um maximal 1 Jahr
-verlängern.
-§ 77
-Inkrafttreten
-Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regierungsrates in Kraft3 .
+§ 76a 14
 
-Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz)
-Das Gesetz vom 7. März 199113 über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...14
-
-1 GS 32.778, SGS 700
+1 GS 27.169, SGS 640
 2 GS 32.1025
-3 GS 27.169, SGS 640
-4 GS 32.1025
-5 GS 29.124, SGS 681
+3 GS 29.124, SGS 681
+4 GS 32.1028
+5 GS 20.352, SGS 855
 6 GS 32.1028
-7 GS 20.352, SGS 855
-8 GS 32.1028
-9 GS 26.187, SGS 930
-10 GS 32.1029
-11 GS 18.672, SGS 170
-12 GS 32.1030
-13 GS 30.625, SGS 162
-14 GS 32.1031
+7 GS 26.187, SGS 930
+8 GS 32.1029
+9 GS 18.672, SGS 170
+10 GS 32.1030
+11 GS 30.625, SGS 162
+12 GS 32.1031
+13 GS 26.784, SGS 150
+14 Aufgehoben am 9. Februar 2012 (GS 37.887), mit Wirkung ab 1. Juli 2012.
 
-86 - 1.1.2011
-
-1
-2
-3
-
-GS 26.784, SGS 150
-Ergänzung vom 23. Juni 2005 (GS 35.648), in Kraft seit 1. Juli 2005.
-Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
-
-21
+89 - 1.9.2012
 
 150
+
+1
+
+Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
 
 Vademekum
 Erlasstitel
@@ -1167,6 +1161,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+09.02.2012
+
+37.887
+
+01.07.2012
+
+LRV 2011/293
 
 12.03.2009
 
@@ -1245,5 +1247,3 @@ LRV 2000/090
 01.07.2000
 
 LRV 1999/275
-
-86 - 1.1.2011
