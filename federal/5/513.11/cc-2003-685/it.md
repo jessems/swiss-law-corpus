@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20120101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 26 novembre 2003 (Stato 1° gennaio 2012)
+del 26 novembre 2003 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 3 e 150 capoverso 1 della legge militare del
@@ -95,9 +95,12 @@ Militari non incorporati in una formazione
 LM:
 a.
 
-gli specialisti amministrativi: persone soggette all’obbligo di prestare servizio militare le quali, in base alle loro particolari conoscenze, sono regolarmente impiegate come specialisti nell’amministrazione del settore dipartimentale Difesa del DDPS;
+...6
 
-b.6 gli assegnati conformemente all’articolo 6 LM;
+b.7
+
+gli assegnati conformemente all’articolo 6 LM;
+
 c.
 
 i beneficiari di un congedo per l’estero: persone soggette all’obbligo di prestare servizio militare beneficiarie di un congedo per l’estero e soggiornanti
@@ -110,7 +113,7 @@ i dispensati: persone soggette all’obbligo di prestare servizio militare dispe
 e.
 
 i temporanei: persone soggette all’obbligo di prestare servizio militare la cui
-situazione personale, ai sensi dell’articolo 66 dell’ordinanza del 19 novembre 20037 concernente l’obbligo di prestare servizio militare, non è ordinata
+situazione personale, ai sensi dell’articolo 66 dell’ordinanza del 19 novembre 20038 concernente l’obbligo di prestare servizio militare, non è ordinata
 e che per tale ragione non possono, provvisoriamente, essere impiegate in
 una funzione presso la truppa;
 
@@ -133,12 +136,15 @@ zio militare di cui al capoverso 1 lettera e unicamente per servizi nell’ammin
 5
 6
 7
+8
 
 2
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2012
 (RU 2010 6101).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5047).
+Abrogata dal n. III dell’O del 1° giu. 2012, con effetto dal 1° lug. 2012 (RU 2012 3415).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5047).
 RS 512.21
 
 513.11
@@ -158,7 +164,7 @@ a.
 
 il numero dei corpi di truppa e delle formazioni;
 
-b.8 la designazione, il numero della formazione e la subordinazione di ogni elemento della struttura;
+b.9 la designazione, il numero della formazione e la subordinazione di ogni elemento della struttura;
 c.
 
 l’attribuzione completa o parziale degli elementi della struttura all’esercito
@@ -167,11 +173,11 @@ attivo o alla riserva.
 3 Le brigate, le regioni territoriali, le formazioni d’addestramento e la Sicurezza
 
 militare sono Grandi Unità; le regioni della polizia militare sono corpi di truppa e i
-distaccamenti sono unità di truppa.9
+distaccamenti sono unità di truppa.10
 4 Il DDPS disciplina le subordinazioni particolari dei corpi di truppa e delle forma-
 
 zioni nei settori dell’istruzione e degli affari concernenti il personale.
-Art. 510
+Art. 511
 Art. 6
 
 Designazione del grado dopo il proscioglimento dagli obblighi
@@ -184,13 +190,13 @@ l’ultimo grado rivestito accompagnandolo con l’indicazione «prosciolto dagl
 a.
 
 i militari che sono stati esclusi dal servizio militare o dall’esercito in virtù
-della legge militare o del codice penale militare del 13 giugno 192711;
+della legge militare o del codice penale militare del 13 giugno 192712;
 
 b.
 
 il personale militare il cui rapporto di lavoro presso il DDPS è stato disdetto
 in virtù dell’articolo 12 capoversi 6 lettere a–d o 7 della legge del 24 marzo
-200012 sul personale federale.
+200013 sul personale federale.
 
 Art. 7
 
@@ -199,15 +205,15 @@ Esecuzione
 Il DDPS emana le disposizioni esecutive necessarie ed è incaricato dell’esecuzione
 della presente ordinanza.
 
-8
 9
 10
 11
 12
+13
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen 2012
 (RU 2011 6195).
-Abrogato dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6499).
+Abrogato dal n. I dell’O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6499).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6101).
 RS 321.0
@@ -226,11 +232,11 @@ Diritto vigente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 16 novembre 199413 sull’organizzazione dell’esercito;
+l’ordinanza del 16 novembre 199414 sull’organizzazione dell’esercito;
 
 b.
 
-l’ordinanza del 22 giugno 199414 sullo stato maggiore dell’esercito.
+l’ordinanza del 22 giugno 199415 sullo stato maggiore dell’esercito.
 
 Art. 9
 
@@ -238,8 +244,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-13
 14
+15
 
 4
 
@@ -250,13 +256,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 Ordinanza
 
 513.11
-Appendice15
+Appendice16
 (art. 4 cpv. 1)
 
-15
+16
 
-La presente appendice, e le sue modifiche, non sono pubblicate nella RU (vedi RU 2004
-5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195).
+La presente appendice, e le sue mod., non sono pubblicate nella RU (vedi RU 2004 5047,
+2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195).
 
 5
 
