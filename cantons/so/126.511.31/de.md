@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/79618/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/79621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,10 +12,11 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. April 2011)
+Vom 23. September 2002 (Stand 1. Juli 2012)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
+gestützt auf § 45 Absatz 1 und 2 des Gesetzes über das Staatspersonal vom
+27. September 19921)*
 beschliesst:
 § 1
 Geltungsbereich
@@ -243,30 +244,35 @@ Beschluss
 27.01.2009
 08.03.2010
 08.03.2010
+29.05.2012
 
 Inkrafttreten
 01.04.2009
 01.09.2010
 01.09.2010
+01.07.2012
 
 Element
 § 10 Abs. 1
 § 1 Abs. 2
 §8
+Ingress
 
 Änderung
 geändert
 aufgehoben
 totalrevidiert
+geändert
 
 GS Fundstelle
--
+GS 2012, 32
 
 5
 
 126.511.31
 * Änderungstabelle - Nach Artikel
 Element
+Ingress
 § 1 Abs. 2
 §8
 § 10 Abs. 1
@@ -274,21 +280,25 @@ Element
 6
 
 Beschluss
+29.05.2012
 08.03.2010
 08.03.2010
 27.01.2009
 
 Inkrafttreten
+01.07.2012
 01.09.2010
 01.09.2010
 01.04.2009
 
 Änderung
+geändert
 aufgehoben
 totalrevidiert
 geändert
 
 GS Fundstelle
+GS 2012, 32
 -
 
 126.511.31
@@ -529,7 +539,7 @@ Anhang 2
 zur Verordnung über die Sitzungsgelder und die
 Sitzungspauschalen
 Festsetzung der Sitzungspauschalen nach § 9 der Verordnung
-
+Franken
 Bau- und Justizdepartement
 ...1)
 ...2)
@@ -544,12 +554,9 @@ Bau- und Justizdepartement
 ...11)
 Flurnamenkommission
 Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Pauschale pro Halbtag
-
-Franken
+...12)
 
 100
-
-...12)
 
 1
 
@@ -590,12 +597,12 @@ am 27. Januar 2009.
 1
 
 126.511.31
+Franken
 Departement für Bildung und Kultur
 Kaufmännische und gewerblich-industrielle Lehrabschlussprüfungen1)
 Experten oder Expertinnen: pro Stunde,
 im Maximum pro Tag
 
-Franken
 30
 250
 
@@ -620,6 +627,23 @@ Schulrat der Pädagogischen Fachhochschule
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 pauschal jährlich
 
+10‘000
+
+Finanzdepartement
+Pensionskasse
+Präsident oder Präsidentin der Verwaltungskommission: jährlich
+Präsident oder Präsidentin des Anlageausschusses: jährlich
+Vizepräsident oder Vizepräsidentin des Anlageausschusses: jährlich
+Mitglieder des Anlageausschusses; jährlich
+Präsident oder Präsidentin des Liegenschaftenausschusses: jährlich
+Vizepräsident oder Vizepräsidentin des Liegenschaftenausschusses:
+jährlich
+Mitglieder des Liegenschaftenausschusses; jährlich
+Präsident oder Präsidentin der Delegiertenversammlung: jährlich
+Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
+Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
+Mitglieder: für die Vorbereitung der mündlichen Prüfung
+
 1
 
 )
@@ -628,62 +652,24 @@ pauschal jährlich
 
 Fassung vom 30. August 2005.
 
-10‘000
+1'500
+11'500
+6'500
+5'500
+11'500
+6'500
+5'500
+500
+
+320
+75
 
 126.511.31
 Franken
-Finanzdepartement
-Pensionskasse
-Präsident oder Präsidentin der Verwaltungskommission: jährlich
-
-1'500
-
-Präsident oder Präsidentin des Anlageausschusses: jährlich
-
-11'500
-
-Vizepräsident oder Vizepräsidentin des Anlageausschusses: jährlich
-
-6'500
-
-Mitglieder des Anlageausschusses; jährlich
-
-5'500
-
-Präsident oder Präsidentin des Liegenschaftenausschusses: jährlich
-
-11'500
-
-Vizepräsident oder Vizepräsidentin des Liegenschaftenausschusses:
-jährlich
-
-6'500
-
-Mitglieder des Liegenschaftenausschusses; jährlich
-
-5'500
-
-Präsident oder Präsidentin der Delegiertenversammlung: jährlich
-
-500
-
-Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
-Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
-
-320
-
-Mitglieder: für die Vorbereitung der mündlichen Prüfung
-
-75
-
-3
-
-126.511.31
 Departement des Innern
 Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 Mitglieder: für das Aktenstudium, pro Sitzung
 
-Franken
 200
 
 Mietschlichtungsstelle
@@ -701,7 +687,9 @@ Mitglieder: für das Aktenstudium; pro Sitzung
 
 130
 
-...1)
+1
+
+... )
 
 Volkswirtschaftsdepartement
 Verwaltungskommission der Solothurnischen Gebäudeversicherung
@@ -714,16 +702,15 @@ Mitglieder: für das Aktenstudium, pro Jahr
 Nebenamtliche Schätzer oder Schätzerinnen der Schätzungskommission der Solothurnischen Gebäudeversicherung
 pro Halbtag
 
-155
+2002)
 
-Fachkommission Bürgerrecht2)
+Fachkommission Bürgerrecht3)
 Mitglieder: für Zirkularbeschlüsse pro Sendung
 
 100
 
-Verwaltungsrat der Ausgleichskasse des Kantons
-Solothurn und der Invalidenversicherungs-Stelle
-des Kantons Solothurn3)
+Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
+und der Invalidenversicherungs-Stelle des Kantons Solothurn4)
 Präsident oder Präsidentin: für das Aktenstudium,
 pro Jahr (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
@@ -733,54 +720,54 @@ Mitglieder: für das Aktenstudium, pro Jahr
 )
 )
 )
-
+4
+)
 2
 3
-
-4
-
-Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
-Abschnitt angefügt am 12. Juli 2005.
-Abschnitt angefügt am 20. April 2010.
 
 5'000
 3‘000
 
+Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
+Fassung vom 29. Mai 2012.
+Abschnitt angefügt am 12. Juli 2005.
+Abschnitt angefügt am 20. April 2010.
+
+3
+
 126.511.31
+Franken
 Staatskanzlei1)
 Anwaltskammer
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
 jährlich
 Mitglieder und Ersatzmitglieder: für das Aktenstudium, pro Sitzung,
 unabhängig von der Dauer und der Anzahl Fälle sowie für Zirkulationsbeschlüsse
-Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom Präsident oder von der Präsidentin zugesprochen; pro Referat
+Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom Präsident oder von der Präsidentin zugesprochen; pro
+Referat
 Mitglieder und Ersatzmitglieder: für die Übernahme eines besonders
 aufwändigen Referates; vom Präsident oder von der Präsidentin zugesprochen; pro Referat
-
-Franken
-1'500
-130
-
-350
-
-bis 700
-
 Juristische Prüfungskommission
 Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
 Aufgabe; pro Aufgabe
 Referent oder Referentin: für die Korrektur der Lösung einer schriftlichen Aufgabe, pro Aufgabenlösung
 Andere Mitglieder: für die Korrektur der Lösung einer schriftlichen
 Aufgabe, pro Aufgabenlösung
-Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen
-Prüfung, pro Prüfungstag
-Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang
-mit Beschwerden gegen Entscheide der Kommission; pro Stunde
+Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
+Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerden gegen Entscheide der Kommission; pro Stunde
+
+1'500
+
+130
+
+350
+
+bis 700
 
 250
 70
 40
 105
-
 180
 
 Gerichte
@@ -797,29 +784,28 @@ den Präsidenten oder die Präsidentin des Verwaltungs-, bzw. Versicherungsgeric
 
 )
 
+4
+
+Abschnitt Staatskanzlei eingefügt am 28. September 2010.
+
 130
 
 bis 700
 
-Abschnitt Staatskanzlei eingefügt am 28. eptember 2010.
-
-5
-
 126.511.31
+Franken
 Amtsgericht
 Amtsrichter oder Amtsrichterin und Ersatzrichter oder Ersatzrichterin:
 für das Aktenstudium; pro Sitzung, unabhängig von der Anzahl Fälle
 Sofern das Aktenstudium besonders zeitraubend ist, kann der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin diese Entschädigung angemessen erhöhen
 Für Sitzungen sowie deren Vor- und Nachbereitung, pro Stunde
 
-Franken
 200
 
 bis 700
 70
 
 ...1)
-
 Jugendgericht
 Jugendrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
@@ -827,12 +813,6 @@ Steuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
 Vizepräsident oder Vizepräsidentin: für Arbeiten ausserhalb der Sitzungen bei Übernahme des Vorsitzes bei Sitzungen, pauschal jährlich
-
-200
-
-25‘000
-
-1‘000
 Vizepräsident oder Vizepräsidentin, Mitglieder, Ersatzrichter oder
 Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für das Aktenstudium; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
 Präsident oder Präsidentin, Vizepräsident oder Vizepräsidentin, Mitglieder und Ersatzrichter oder Ersatzrichterin: bei Übernahme von
@@ -846,15 +826,21 @@ für die Formulierung der an der Sitzung gefällten Urteile; pro Sitzung, unabh�
 
 )
 
-6
+200
 
-Abschnitt Arbeitsgerichte aufgehoben am 9.November 2010.
+25‘000
+1‘000
 
 130
 
 450
 
+Abschnitt Arbeitsgerichte aufgehoben am 9. November 2010.
+
+5
+
 126.511.31
+Franken
 Kantonale Schätzungskommission
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 pauschal jährlich
@@ -875,7 +861,8 @@ Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
 von deren Dauer und der Anzahl Fälle
 Selbständigerwerbende: pro Sitzung zusätzlich
 
-Franken
+6
+
 10‘000
 4‘000
 2'000
@@ -889,5 +876,3 @@ Franken
 
 130
 35
-
-7
