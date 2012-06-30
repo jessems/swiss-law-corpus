@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20120101-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 1er janvier 2012)
+du 22 septembre 1997 (Etat le 1er juillet 2012)
 
 Le Département fédéral de l’économie (DFE)1,
 vu les art. 11, al. 2, 12, al. 2, 13, al. 3bis, 15, al. 2, 16a, al. 1 et 2, 16h, 16k, al. 1,
@@ -54,7 +54,8 @@ Introduit par le ch. I de l’O du DFE du 7 nov. 2001, en vigueur depuis le 1er 
 Nouvelle teneur selon le ch. I de l’O du DFE du 25 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4292).
 6
-Nouvelle expression selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322).
+Nouvelle expression selon le ch. I de l’O du DFE du 13 mars 2001, en vigueur depuis le
+1er avril 2001 (RO 2001 1322).
 Il a été tenu compte de cette mod. dans tout le texte.
 
 1
@@ -575,15 +576,21 @@ d’origine pour les importations effectuées selon les art. 23a et 24 de l’or
 certificat de contrôle:
 a.
 
+avoir vérifié tous les documents de contrôle pertinents ainsi que les documents de transport et papiers commerciaux relatifs au produit considéré;
+
+b.28 avoir examiné des marchandises faisant partie de l’envoi concerné ou avoir
+reçu de l’exportateur une déclaration explicite selon laquelle l’envoi concerné a été produit et préparé conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) no 834/2007 du
+
 26
 27
-
-avoir vérifié tous les documents de contrôle pertinents ainsi que les documents de transport et papiers commerciaux relatifs au produit considéré;
+28
 
 Introduite par le ch. I de l’O du DFE du 25 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4292).
 Nouvelle teneur selon le ch. I de l’O du DFE du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6337).
+Nouvelle teneur selon le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2577).
 
 9
 
@@ -591,8 +598,6 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 18 nov. 2009, en vigueur depui
 
 Agriculture
 
-b.28 avoir examiné des marchandises faisant partie de l’envoi concerné ou avoir
-reçu de l’exportateur une déclaration explicite selon laquelle l’envoi concerné a été produit et préparé conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) no 834/2007 du
 Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage
 des produits biologiques29 et abrogeant le règlement (CEE) no 2092/91.
 3 L’autorité ou l’organisme confirme par la déclaration faite sous la rubrique 15 du
@@ -623,13 +628,6 @@ l’Office fédéral de l’agriculture a transmis directement à l’organisme 
 
 3 Le justificatif mentionné à l’al. 2, let. b, doit contenir les indications suivantes:
 
-28
-29
-30
-31
-
-10
-
 a.
 
 numéro de l’autorisation individuelle d’importer et échéance de cette autorisation;
@@ -650,20 +648,7 @@ e.
 
 désignation des produits concernés.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2577).
-JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du
-Conseil du 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
-Nouvelle teneur selon le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2577).
-Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4895).
-
-Agriculture biologique. O du DFE
-
 Art. 16c
-
-910.181
 
 Exigences relatives au certificat de contrôle
 
@@ -671,7 +656,26 @@ Exigences relatives au certificat de contrôle
 
 selon le modèle à l’annexe V du règlement (CE) no 1235/2008 de la Commission du
 8 décembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du
-Conseil32 en rapport avec la réglementation sur l’ importation de produits biologiques en provenance de pays tiers. Il doit être rédigé en allemand, en français, en
+Conseil32 en rapport avec la réglementation sur l’ importation de produits biologi29
+30
+31
+32
+
+10
+
+JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du
+Conseil du 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
+Nouvelle teneur selon le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2577).
+Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4895).
+JO L 334 du 12.12.2008, p. 25.
+
+Agriculture biologique. O du DFE
+
+910.181
+
+ques en provenance de pays tiers. Il doit être rédigé en allemand, en français, en
 italien ou en anglais. 33
 2 Les modifications apportées après coup doivent être authentifiées par l’autorité ou
 
@@ -716,12 +720,15 @@ certification pour chaque lot issu de cette subdivision.
 3 Le certificat de contrôle partiel doit être établi conformément aux indications à
 
 l’annexe 9, partie B.
-32
+4 L’organisme de certification de l’importateur confirme, par la déclaration faite
+
+sous la rubrique 14, que le certificat de contrôle partiel se rapporte au certificat de
+contrôle mentionné sous la rubrique 3.
+
 33
 34
 35
 
-JO L 334 du 12.12.2008, p. 25.
 Nouvelle teneur selon le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le
 1er juillet 2009 (RO 2009 2577).
 Nouvelle teneur selon l’art. 6 ch. 1 de l’O du DFE du 16 mai 2007 sur les contrôles OITE,
@@ -735,10 +742,6 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 25 mai 2011, en vigueur depuis
 
 Agriculture
 
-4 L’organisme de certification de l’importateur confirme, par la déclaration faite
-
-sous la rubrique 14, que le certificat de contrôle partiel se rapporte au certificat de
-contrôle mentionné sous la rubrique 3.
 5 Une
 
 copie de chaque certificat de contrôle partiel doit être conservée par
@@ -790,11 +793,18 @@ lorsqu’une des variétés enregistrées n’est plus disponible.
 3 L’exploitant du système d’information peut radier un enregistrement si l’offreur ne
 
 remplit pas les conditions prévues à l’al. 2.
+Art. 16h
 
+Informations enregistrées
+
+Chaque enregistrement doit contenir au moins les indications suivantes:
+a.
 36
 37
 
 12
+
+le nom scientifique de l’espèce et la désignation de la variété;
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 25 mai 2011, en vigueur depuis le
 1er juillet 2011 (RO 2011 2369).
@@ -803,16 +813,7 @@ Introduite par le ch. I de l’O du DFE du 26 nov. 2003, en vigueur depuis le 1e
 
 Agriculture biologique. O du DFE
 
-Art. 16h
-
 910.181
-
-Informations enregistrées
-
-Chaque enregistrement doit contenir au moins les indications suivantes:
-a.
-
-le nom scientifique de l’espèce et la désignation de la variété;
 
 b.
 
@@ -875,18 +876,19 @@ c.
 la quantité totale de semences et de matériel de multiplication végétatif non
 biologiques ayant été utilisée par les titulaires d’une attestation;
 
-13
-
-910.181
 d.
-
-Agriculture
 
 les traitements chimiques prescrits pour des raisons tenant à la santé des
 plantes conformément à l’art. 13a, al. 6, de l’ordonnance sur l’agriculture
 biologique.
 
+13
+
+910.181
+
 Section 338
+
+Agriculture
 
 Dispositions finales
 
@@ -2257,8 +2259,9 @@ le ch. II al. 1 des O du DFE du 26 nov. 2003 (RO 2003 5357), du 10 nov. 2004,
 (RO 2004 4895) le ch. I des O du DFE du 9 juin 2006 (RO 2006 2491), du 2 nov. 2006
 (RO 2006 5165) ), du 26 mai 2008 (RO 2008 2907) le ch. II de l’O du DFE du
 1er mai 2009 (RO 2009 2577), le ch. II al. 2 de l’O du DFE du 18 nov. 2009
-(RO 2009 6337), le ch. II de l’O du DFE du 25 mai 2011 (RO 2011 2369) et le ch. III de
-l’O du DFE du 1er déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5975).
+(RO 2009 6337), le ch. II de l’O du DFE du 25 mai 2011 (RO 2011 2369), le ch. III de
+l’O du DFE du 1er déc. 2011 (RO 2011 5975) et le ch. I de l’O du DFE du 23 mai 2012,
+en vigueur depuis le 1er juillet 2012 (RO 2012 3427).
 
 31
 
@@ -2337,6 +2340,11 @@ Organismes de certification:
 – Control Union Certifications, www.cuperu.com
 – Eco-LOGICA, www.eco-logica.com
 – Mayacert, www.mayacert.com
+– Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganaderia, www.protecnet.go.cr/SFE/Organica.htm
+
+Agriculture biologique. O du DFE
+
+910.181
 
 6.
 
@@ -2346,10 +2354,6 @@ Ganadería.
 7.
 
 Admission valable jusqu’au 30 juin 2013.
-
-Agriculture biologique. O du DFE
-
-910.181
 
 Etats membres de l’UE
 
@@ -2404,14 +2408,13 @@ Certificat de contrôle: Aucun certificat de contrôle n’est requis.
 
 Admission valable jusqu’au 30 juin 2013.
 
-Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production
-biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE)
-no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le règlement (CE)
+R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production
+biologique et à l’étiquetage des produits biologiques et abrogeant le R (CEE)
+no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le R (CE)
 no 967/2008 du Conseil du 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
-Règlement (CE) no 1235/2008 de la Commission du 8 déc. 2008 portant modalités
-d’application du règlement (CE) no 834/2007 du Conseil en ce qui concerne le régime
-d’importation de produits biologiques en provenance des pays tiers, JO L 334 du
-12.12.2008, p. 25.
+R (CE) no 1235/2008 de la Commission du 8 déc. 2008 portant modalités d’application du
+R (CE) no 834/2007 du Conseil en ce qui concerne le régime d’importation de produits
+biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25.
 
 33
 
@@ -2499,7 +2502,7 @@ au sens de l’art. 1, al. 1, let. b, de l’ordonnance sur l’agriculture biol
 Provenance: les produits visés au ch. 1, let. a, et les composants, issus de la
 culture biologique, des denrées alimentaires visées au ch. 1, let. b, contenant
 pour l’essentiel ces produits, doivent avoir été produits en Israël ou importés:
-a. de Suisse, ou
+a. de Suisse; ou
 b. d’un pays tiers reconnu conformément à la présente annexe.
 
 3.
@@ -2517,8 +2520,9 @@ www.ppis.moag.gov.il
 Organismes de certification:
 – Agrior Ltd.-Organic Inspection & Certification, www.agrior.co.il
 – IQC Institute of Quality & Control, www.iqc.co.il
+– LAB-PATH Ltd., www.lab-path.co.il
 – Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
-– Skal Israel Inspection & Certification, www.skal.co.il
+– Secal Israel Inspection & Certification, www.skal.co.il
 
 6.
 
@@ -2527,6 +2531,88 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7.
 
 Admission valable jusqu’au 30 juin 2013.
+
+Japon
+1.
+
+Produits:
+a. produits végétaux non transformés, matériel de reproduction végétative
+et semences utilisées à des fins de culture;
+b. produits agricoles transformés destinés à l’alimentation humaine, composés essentiellement d’un ou de plusieurs ingrédients d’origine végétale.
+
+2.
+
+Origine: les produits visés au ch. 1, let. a, et les ingrédients obtenus selon le
+mode de production biologique entrant dans la composition des produits
+visés au ch. 1, let. b, qui ont été cultivés au Japon.
+
+3.
+
+Prescriptions de production: Japanese Agricultural Standard for Organic
+Plants (Notification No. 1605 du MAFF du 27 octobre, 2005) et Japanese
+Agricultural Standard for Organic Processed Foods (Notification No. 1606
+du MAFF du 27 octobre 27, 2005).
+
+35
+
+910.181
+
+36
+
+Agriculture
+
+4.
+
+Autorités compétentes: Labelling and Standards Division, Food Safety and
+Consumer Affairs Bureau, Ministry of Agriculture, Forestry and Fisheries,
+www.maff.go.jp/j/jas/index.html et Food and Agricultural Materials Inspection Center (FAMIC), www.famic.go.jp.
+
+5.
+
+Organismes de certification:
+– AFAS Certification Center Co. Ltd., www.afasseq.com
+– AINOU, www.ainou.or.jp/ainohtm/disclosure/nintei-kouhyou.htm
+– ASAC Axis’ System for Auditing and Certification and Association for
+Sustainable Agricultural Certification, www.axis-asac.net
+– Assistant Center of Certification and Inspection for Sustainability,
+www.accis.jp
+– Center for Eco-design Certification Co. Ltd,
+www.eco-de.co.jp/list.html
+– Center of Japan Organic Farmers Group, www.yu-ki.or.jp
+– Ecocert-QAI Japan Ltd., http://ecocert.qai.jp
+– Ehime Organic Agricultural Association,
+www12.ocn.ne.jp/~aiyuken/ninntei20110201.html
+– Environmentally Friendly Rice Network, www.epfnetwork.org/okome
+– Hiroshima Environment & Health Association,
+www.kanhokyo.or.jp/jigyo/jigyo_05A.html
+– Hyogo prefectural Organic Agriculture Society (HOAS),
+www.hyoyuken .org
+– Japan Certification Services, Inc., www.pure-foods.co.jp
+– Japan Eco-system Farming Association, www.npo-jefa.com
+– Japan Organic and Natural Foods Association,
+http://jona-japan.org/organic
+– NPO Kagoshima Organic Agriculture Association, www.koaa.or.jp
+– OCIA Japan, www.ocia-jp.com
+– Ooita Prefecture Organic Agricultural Research Center,
+www.d-b.ne.jp/oitayuki
+– Organic Certification Association, www.yuukinin.jimdo.com
+– Organic Certification Organization Co. Ltd, www.oco45.net
+– Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
+– Overseas Merchandise Inspection Co. Ltd.,
+www.omicnet.com/index.html.en
+– SGS Japan Incorporation., www.jp.sgs.com/ja/home_jp_v2.htm
+
+6.
+
+Autorité délivrant le certificat de contrôle: comme au ch. 5.
+
+7.
+
+Admission valable jusqu’au 30 juin 2013.
+
+Agriculture biologique. O du DFE
+
+910.181
 
 Nouvelle-Zélande
 1.
@@ -2547,16 +2633,8 @@ de leur transformation.
 Provenance: les produits visés au ch. 1, let. a, et les ingrédients biologiques
 des produits visés au ch. 1, let. b, doivent avoir été produits en NouvelleZélande ou importés en Nouvelle-Zélande:
 a. de Suisse, ou
-35
-
-910.181
-b.
-c.
-
-Agriculture
-
-d’un pays tiers reconnu conformément à la présente annexe, ou
-d’un pays tiers dont les prescriptions relatives à la production et au
+b. d’un pays tiers reconnu conformément à la présente annexe, ou
+c. d’un pays tiers dont les prescriptions relatives à la production et au
 contrôle ont été reconnues équivalentes à celles du programme MAF
 «Food Official Organic Assurance Programme» sur la base des garanties et informations fournies par l’autorité compétente conformément
 aux prescriptions édictées par le MAF; à cet égard, seuls peuvent être
@@ -2590,15 +2668,22 @@ Forestry (MAF)
 Admission valable jusqu’au 30 juin 2013.
 
 Tunisie
-
-36
-
 1.
 
 Produits:
 a. produits végétaux non transformés, matériel de reproduction végétative
 et semences utilisées à des fins de culture;
-b. produits agricoles transformés destinés à l’alimentation humaine, composés essentiellement d’un ou de plusieurs ingrédients d’origine végétale.
+
+37
+
+910.181
+b.
+
+38
+
+Agriculture
+
+produits agricoles transformés destinés à l’alimentation humaine, composés essentiellement d’un ou de plusieurs ingrédients d’origine végétale.
 
 2.
 
@@ -2621,18 +2706,12 @@ Autorité compétente: Direction générale de l’Agriculture Biologique (Minis
 Organismes de certification:
 – BCS, www.bcs-oeko.com
 – Ecocert S.A. en Tunisie, www.ecocert.com
-
-Agriculture biologique. O du DFE
-
-–
-–
-–
-
-910.181
-
-Istituto per la certificazione etica e ambientale (ICEA), www.icea.info
-Istituto Mediterraneo di Certificazione IMC, www.imcert.it
-Lacon, www.lacon-institute.com
+– Institut National de la Normalisation et de la Propriété Intellectuelle
+(INNORPI), www.innorpi.tn
+– Istituto per la certificazione etica e ambientale (ICEA), www.icea.info
+– Istituto Mediterraneo di Certificazione IMC, www.imcert.it
+– Lacon, www.lacon-institute.com
+– Suolo e Salute, newsuoloesalute.it
 
 6.
 
@@ -2640,13 +2719,11 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 7.
 
-Admission valable jusqu’au 30 juin 2012.
-
-37
+Admission valable jusqu’au 30 juin 2013.
 
 910.181
 
-Agriculture
+Agriculture biologique. O du DFE
 
 Annexe 556
 (art. 4a, al. 1)
@@ -2708,13 +2785,13 @@ RS 910.132.4
 
 57
 
-38
+39
 
-Agriculture biologique. O du DFE
+910.181
 
 13
 
-910.181
+Agriculture
 
 Volaille
 
@@ -2780,13 +2857,13 @@ un lac lorsque les conditions météorologiques le permettent.
 Les volailles doivent pouvoir accéder aux parcours durant un tiers de leur vie
 au moins, pour autant que les conditions météorologiques le permettent.
 
-39
+40
 
-910.181
+Agriculture biologique. O du DFE
 
 2
 
-Agriculture
+910.181
 
 Alimentation
 
@@ -2833,11 +2910,11 @@ pour animaux et certains produits destinés à l’alimentation des animaux ne
 doivent pas avoir été obtenus par l’utilisation d’organismes génétiquement
 modifiés ou de leurs dérivés ou contenir de tels produits.
 
-40
+41
 
 910.181
 
-Agriculture biologique. O du DFE
+Agriculture
 
 Annexe 658
 (art. 4a, al. 2)
@@ -2884,16 +2961,16 @@ Les exigences fixées à l’annexe 2 de l’ordonnance du 25 juin 2008 sur les 
 
 59
 
+42
+
 Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Nouvelle teneur
 selon le ch. I 2 de l’O du DFE du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5829).
 RS 910.132.4
 
-41
-
 910.181
 
-Agriculture
+Agriculture biologique. O du DFE
 
 Annexe 760
 (art. 4b)
@@ -2955,8 +3032,6 @@ d’aliments pour volailles.
 61
 62
 
-42
-
 Cf. restrictions sous ch. 34
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à jour
@@ -2966,9 +3041,11 @@ depuis le 1er janv. 2012 (RO 2011 5975). Voir aussi les disp. trans. de cette mo
 RS 916.307.1
 RS 817.022.51
 
+43
+
 910.181
 
-Agriculture biologique. O du DFE
+Agriculture
 
 13
 
@@ -3027,16 +3104,16 @@ l’histomonose
 Pas d’enzymes ni mélanges
 d’enzymes
 
+44
+
 A l’exception du lait et des sousproduits laitiers ainsi que des poissons et des autres animaux marins,
 de leurs produits et sous-produits
 
 Interdits
 
-43
+Agriculture biologique. O du DFE
 
 910.181
-
-Agriculture
 
 3
 
@@ -3122,14 +3199,14 @@ Pas de composés avec des matières
 premières et aliments simples non
 autorisés.
 
-44
-
 Doit être autorisée par l’organe de
 contrôle.
 
+45
+
 910.181
 
-Agriculture biologique. O du DFE
+Agriculture
 
 416
 
@@ -3236,12 +3313,11 @@ coagulants
 
 Sources naturelles uniquement
 
-45
+46
+
+Agriculture biologique. O du DFE
 
 910.181
-
-Agriculture
-
 Annexe 863
 (art. 4c)
 
@@ -3319,8 +3395,6 @@ chaux
 
 64
 
-46
-
 –
 
 les produits à base de iode pour la désinfection des trayons
@@ -3336,9 +3410,11 @@ La liste des substances actives notifiées peut être obtenue, contre facture, a
 l’Organe de réception des notifications des produits chimiques, 3003 Berne, ou consultée
 gratuitement à l’adresse Internet www.cheminfo.ch.
 
+47
+
 910.181
 
-Agriculture biologique. O du DFE
+Agriculture
 
 Annexe 965
 (art. 16c et 16f)
@@ -3396,6 +3472,8 @@ douanier
 
 65
 
+48
+
 14. Quantité déclarée
 en unités pertinentes
 (kilogrammes, litres,
@@ -3409,11 +3487,9 @@ du DFE du 1er mai 2009 (RO 2009 2577), le ch. II al. 2 de l’O du DFE du 18 nov
 (RO 2009 6337) et le ch. II de l’O du DFE du 25 mai 2011, en vigueur depuis le
 1er juillet 2011 (RO 2011 2369).
 
-47
-
 910.181
 
-Agriculture
+Agriculture biologique. O du DFE
 
 15. Déclaration de l’autorité ou de l’organisme mentionnés sous la rubrique 1
 Il est confirmé que les produits mentionnés sous la rubrique 12 ont été obtenus dans le
@@ -3448,16 +3524,16 @@ Nom et signature de la personne autorisée
 
 66
 
-48
-
 R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à
 l’étiquetage des produits biologiques et abrogeant le R (CEE) no 2092/91, JO L 189 du
 20.7.2007 p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du Conseil du
 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
 
+49
+
 910.181
 
-Agriculture biologique. O du DFE
+Agriculture
 
 Partie B: Certificat de contrôle partiel
 Confédération suisse
@@ -3517,7 +3593,9 @@ Date:
 Nom et signature de la personne autorisée
 Timbre de l’organisme compétent
 
-49
+50
+
+Agriculture biologique. O du DFE
 
 910.181
 
@@ -3528,13 +3606,11 @@ Nom de l’entreprise
 Date:
 Nom et signature de la personne autorisée
 
-50
-
-Agriculture
+51
 
 910.181
 
-Agriculture biologique. O du DFE
+Agriculture
 
 Annexe 1067
 (art. 16i)
@@ -3544,21 +3620,26 @@ Pas d’enregistrement pour le moment
 
 67
 
+52
+
 Introduite par le ch. II al. 3 de l’O du DFE du 26 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5357).
 
-51
+Agriculture biologique. O du DFE
 
 910.181
-
-Agriculture
-
 Annexe 1168
 
 68
 
-52
-
 Introduite par le ch. II al. 3 de l’O du DFE du 18 nov. 2009 (RO 2009 6337). Abrogée par
 le ch. II al. 2 de l’O du DFE du 27 oct. 2010, avec effet au 1er janv. 2011
 (RO 2010 5863).
+
+53
+
+910.181
+
+54
+
+Agriculture
