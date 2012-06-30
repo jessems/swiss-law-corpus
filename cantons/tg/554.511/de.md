@@ -3,644 +3,352 @@ jurisdiction: "TG"
 number: "554.511"
 title: "Verordnung des Regierungsrates zum Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2011-12-31"
-source: "https://www.lexfind.ch/tolv/87026/de"
+version: "2012-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/554.511/versions/2171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17669"
-format: "pdf"
+format: "lexwork"
 ---
 
 554.511
 
-Verordnung des Regierungsrates zum Gesetz über
-das Gastgewerbe und den Handel mit alkoholhaltigen Getränken
+Verordnung des Regierungsrates zum Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken
+
 (Gastgewerbeverordnung)
-vom 26. November 1996
-
-I. Zuständigkeit, Patente und Bewilligungen
-§ 1
-1
-Das Departement für Justiz und Sicherheit ist zuständiges Departement
-im Sinne des Gesetzes 1).
-2)2 ...
-§ 2
-Gesuche um Erteilung von Patenten und Bewilligungen sind mindestens
-zwei Monate vor der geplanten Eröffnung bei der zuständigen Stelle
-einzureichen.
-§ 3
-1
-Im Gesuch sind mindestens anzugeben:
-1. Personalien der gesuchstellenden Person;
-2. Räume und Plätze, in denen der Betrieb geführt werden soll;
-3. Betriebsart;
-4. Öffnungszeiten;
-5. Platzangebot für Gäste;
-6. Anzahl der dem Betrieb zur Verfügung stehenden Abstellplätze für
-Fahrzeuge.
-
-Zuständigkeit
-
-Gesuche
-
-Abgaben und
-Unterlagen
-
-1) 554.51
-2) Fassung gemäss RRV zur Umweltschutzgesetzgebung vom 4. Oktober 2011,
-
-vom Bund genehmigt am 25. November 2011, in Kraft getreten am 31. Dezember 2011.
-
-1/2012
-
-1
-
-554.511
-
-Gastgewerbeverordnung - RRV
-
-2
-Dem Gesuch sind beizulegen:
-1. Handlungsfähigkeitszeugnis;
-2. Auszug aus dem Zentralstrafregister;
-3. Nachweis über das Bestehen einer ausreichenden Haftpflichtversicherung;
-4. Pacht-, Geranten- oder Anstellungsvertrag;
-5. Ausweis über die erfolgreiche Absolvierung der kantonalen Prüfung
-oder gleichwertiger Ausweis eines anderen Kantons oder einer anerkannten Fachschule, sofern gesetzlich gefordert.
-3
-Gesuche um Erteilung von Patenten für den Handel mit alkoholhaltigen
-Getränken haben die Angaben gemäss Absatz 1 Ziffern 1 bis 4 und die
-Beilagen gemäss Absatz 2 Ziffern 1 und 2 zu enthalten.
-1)4 Vorbehalten bleiben die besonderen Verfahrensvorschriften für die
-Bewilligung von regelmässigen Verlängerungen, regelmässigen Tanzveranstaltungen oder Schaudarbietungen oder regelmässigen Freinächten.
-
-Amtsberichte
-
-Mitteilung
-
-§ 4
-Die zuständige Behörde kann Berichte der Polizei, des kantonalen Laboratoriums und gegebenenfalls weiterer Amtsstellen einholen.
-§ 5
-1
-Patent- und Bewilligungserteilungen sind der Eidgenössischen Alkoholverwaltung, dem Departement, dem kantonalen Laboratorium und dem
-Bezirksamt laufend mitzuteilen.
-2
-Die zuständige Behörde und das kantonale Laboratorium teilen sich
-gegenseitig Beanstandungen in lebensmittelpolizeilicher Hinsicht mit.
-
-II. Anerkennung von Ausweisen, Prüfungserlass
-Ausweise von
-Fachschulen
-
-§ 6
-Das Departement entscheidet über die Anerkennung von Ausweisen von
-Fachschulen. Es kann für einzelne Fachbereiche eine Ergänzungsprüfung
-verlangen.
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2
-
-1/2012
-
-Gastgewerbeverordnung - RRV
-
-§ 7
-1
-Ausländische Ausweise werden anerkannt, sofern sie auf Grund eines
-mit der kantonalen Prüfung vergleichbaren Ausbildungsganges erworben
-werden.
-2
-Für einzelne Fachbereiche kann das Departement eine Ergänzungsprüfung verlangen.
-§ 8 1)
-1
-Personen, welche während mindestens drei Jahren einen Gastgewerbebetrieb geleitet haben oder einen Fähigkeitsausweis über eine abgeschlossene Berufslehre auf den Gebieten Nahrung oder Gastgewerbe
-besitzen und in diesem Bereich über eine mindestens dreijährige Berufserfahrung in leitender Funktion verfügen, wird die Prüfung erlassen,
-sofern sie für eine einwandfreie Betriebsführung Gewähr bieten.
-2
-Für einzelne Fachbereiche kann das Departement eine Ergänzungsprüfung verlangen.
-
-554.511
-
-Ausländische
-Ausweise
-
-Prüfungserlass
-
-III. Räumlich-technische Voraussetzungen
-§ 9
-1
-Bei Buffetanlagen und Bartheken ist als Gläserspüleinrichtung mindestens ein doppelteiliger Spültrog mit fliessendem kaltem und warmem
-Wasser sowie siphoniertem Ablauf oder ein einteiliger Spültrog kombiniert mit einer Gläserspülmaschine einzurichten.
-2
-Auf den Einbau dieser Spüleinrichtungen kann nur verzichtet werden,
-sofern solche in unmittelbarer Nähe der Ausschankstelle vorhanden sind
-und das Buffet oder die Bar über fliessendes kaltes und warmes Wasser
-verfügt.
-§ 10
-1
-Die Küche ist mit zweckmässigen und leicht zu reinigenden Bauelementen und Einrichtungen zu versehen. Sie hat ausserhalb des Immissionsbereiches von Toiletten, Klärgruben, Stallungen und Garagen zu
-liegen.
-
-Buffetanlagen
-und Bartheken
-
-Küche
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-1/2012
-
-3
-
-554.511
-
-Gastgewerbeverordnung - RRV
-
-2
-Die Küche ist in der Regel von den übrigen Räumen zu trennen.
-Ausnahmsweise kann davon abgesehen werden, sofern für Küche und
-Gasträume einwandfreie Lüftungsverhältnisse geschaffen werden.
-3
-Als Spüleinrichtung muss mindestens ein doppelteiliger Geschirrspültrog
-mit Kalt- und Warmwasserbeschickung und siphoniertem Ablauf oder ein
-einteiliger Spültrog kombiniert mit einer Geschirrwaschmaschine eingebaut werden.
-4
-Die Küche muss mechanisch entlüftet und allenfalls belüftet werden
-können.
-
-Vorrats-, Kühlund Kellerräume
-
-Sanitäre Anlagen
-
-Ausnahmen
-
-4
-
-§ 11
-1
-Die Vorrats-, Kühl- und Kellerräume sind gegen Wärmeeinflüsse ausreichend zu isolieren und müssen von privaten Räumen und Anlagen
-getrennt sein.
-2
-Sie dürfen nicht durch Immissionen von Toiletten, Klärgruben, Abwasser- und Fäkalienableitungen, Stallungen, Garagen und Autoabstellplätzen beeinträchtigt werden.
-3
-Die Fussböden sind mit staubfreien Belägen oder Anstrichen zu versehen. Davon ausgenommen sind reine Getränke-, Obst- oder Gemüsekeller. Die Wände und Decken müssen leicht gereinigt werden können.
-§ 12
-1
-Jeder Gastgewerbebetrieb muss seiner Grösse entsprechend über die
-nötige Anzahl nach Geschlechtern getrennte Toiletten verfügen. Sie sind
-mit Wasserspülung, Handwaschgelegenheiten, Seifen und Einweghandtüchern oder Händetrocknern zu versehen und haben den gesundheitlichen
-und schicklichen Anforderungen zu genügen.
-2
-Toiletten ohne Fenster sind mechanisch zu entlüften.
-§ 13
-Für Gastgewerbebetriebe ohne eigene Küche sowie Kioskwirtschaften,
-Imbissstände, Gelegenheitswirtschaften und Jugendlokale kann die
-Gemeinde Ausnahmen von den §§ 9 bis 12 bewilligen.
-
-1/2012
-
-Gastgewerbeverordnung - RRV
-
-§ 13a 1)
-Die Person, die das Patent oder die Bewilligung besitzt, hat dafür zu
-sorgen, dass die räumlichen Verhältnisse, die technischen Einrichtungen
-und die betrieblichen Abläufe den bundesrechtlichen Vorschriften an die
-Arbeitssicherheit und an den Gesundheitsschutz genügen.
-
-554.511
-
-Arbeitssicherheit
-und Gesundheitsschutz
-
-IV. Wirtschaftspolizeiliche Vorschriften
-A. Allgemeine Bestimmungen
-§ 14
-Die Person, die das Patent oder die Bewilligung besitzt, hat das Personal
-über die wesentlichen Bestimmungen des Gastgewerberechts zu orientieren.
-§ 15
-1
-In Betrieben, in denen eine Beherbergungskontrolle zu führen ist, muss
-der Anmeldeschein im Doppel durch die Logiergäste ausgefüllt werden.
-2
-Ausnahmsweise kann der Anmeldeschein von der betriebsführenden
-Person selber ausgefüllt werden. Namenslisten von Gruppen und
-Seminarien, aus denen der Organisator des Anlasses hervorgeht, können
-als ausreichende pauschale Beherbergungskontrolle verwendet werden.
-3
-Das Original des Anmeldescheines wird durch die Kantonspolizei eingezogen.
-§ 15a 1)
-1
-Gelegenheitswirtschaften im Sinne von § 12 des Gesetzes 2) dürfen pro
-Woche während längstens vier Tagen und für höchstens 28 Stunden
-geöffnet sein.
-2
-Bei Saisonbetrieben beträgt die maximale Öffnungszeit sieben Monate
-pro Jahr.
-
-Orientierung
-des Personals
-
-Beherbergungskontrolle
-
-Öffnungszeiten
-von Gelegenheitswirtschaften
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-1/2012
-
-5
-
-554.511
-
-Abgabeverbot
-bei alkoholischen
-Mischgetränken
-
-Gastgewerbeverordnung - RRV
-
-§ 15b 1)
-Bei alkoholischen Mischgetränken richten sich die Alterslimiten für das
-Abgabeverbot gemäss § 26 Absätze 1 und 2 des Gesetzes 2) nach der Art
-des beigemischten Alkohols.
-
-B. Besondere Veranstaltungen
-Regelmässigkeit
-
-Schaudarbietungen
-
-Tanzkurse
-
-Besonderes
-Unterhaltungsangebot
-
-Formular und
-Unterlagen
-
-§ 16
-1)1 Regelmässige Verlängerungen oder regelmässige Freinächte liegen vor,
-wenn der Betrieb wiederkehrend mehr als dreimal pro Monat über die
-ordentliche Schliessstunde geöffnet ist.
-2
-Regelmässige Tanzveranstaltungen oder Schaudarbietungen liegen vor,
-wenn mehr als dreimal pro Monat Tanzveranstaltungen oder Schaudarbietungen durchgeführt werden.
-§ 17
-Als Schaudarbietungen im Sinne des Gesetzes 2) gelten Stripteasevorführungen, theatralische, musikalische oder andere Aufführungen, die der
-Unterhaltung der Gäste dienen.
-§ 18
-Das Abhalten von Tanzkursen in Gastgewerbebetrieben ist ohne Bewilligung gestattet, sofern die Teilnehmenden eine geschlossene Gruppe
-bilden.
-§ 18a 1)
-Als Gastgewerbebetriebe mit einem besonderen Unterhaltungsangebot im
-Sinne von § 34a des Gesetzes 2) gelten insbesondere Dancing- und Diskothekenbetriebe.
-§ 19
-1)1 Das Gesuch für die Erteilung von regelmässigen Verlängerungen,
-regelmässigen Tanzveranstaltungen oder Schaudarbietungen oder regelmässigen Freinächten ist auf entsprechendem Formular in dreifacher
-Ausfertigung bei der Gemeinde einzureichen.
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-6
-
-1/2012
-
-Gastgewerbeverordnung - RRV
-
-554.511
-
-Dem Gesuch sind beizulegen:
-1. Situationsplan (Katasterplan) mit den eingetragenen Massen der
-Bauten und Anlagen sowie allen Grenzabständen, Zufahrten und
-Parkflächen;
-2. Grundrisse der Gastgewerberäume und -plätze;
-3. Umgebungsgestaltung einschliesslich Parkplätze, Wege, Gartenwirtschafts-Sitzplätze usw.
-3
-Die Gemeinde kann die Anforderungen an die Unterlagen reduzieren
-oder zusätzliche Unterlagen verlangen.
-2
-
-§ 20
-1)1 Verfügt die gesuchstellende Person noch über kein Patent oder keine
-Bewilligung gemäss § 8 oder § 10 des Gesetzes 2), ist das hierfür erforderliche Gesuch mit den notwendigen Unterlagen separat bei der Gemeinde
-einzureichen. In solchen Fällen entscheidet die Gemeinde zuerst über
-dieses Gesuch, bevor die Bewilligung gemäss § 31 oder § 34a des
-Gesetzes erteilt werden kann.
-2
-Wird der Betrieb Änderungen unterzogen, welche eine Baubewilligung
-erfordern, ist zunächst das Baubewilligungsverfahren durchzuführen.
-§ 21 1)
-Gastgewerbebetriebe mit einer Bewilligung für regelmässige Verlängerungen, regelmässige Tanzveranstaltungen oder Schaudarbietungen oder
-regelmässige Freinächte dürfen nicht in einer Wohnzone gemäss Zonenplan oder in einem überwiegend dem Wohnen dienenden Gebiet liegen.
-§ 22 1)
-In Gastgewerbebetrieben mit einer Bewilligung für regelmässige Verlängerungen, regelmässige Tanzveranstaltungen oder Schaudarbietungen
-oder regelmässige Freinächte müssen geeignete Lärmschutzeinrichtungen
-oder -massnahmen vorgekehrt werden, insbesondere Doppelverglasung
-der Fenster, Schleusenvorrichtung bei den Eingängen und ausreichende
-Be- und Entlüftungsanlagen.
-
-Weitere Verfahren
-
-Lage
-
-Lärmschutz
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-1/2012
-
-7
-
-554.511
-
-Schauräume
-
-Dekorationen
-
-Ungültigkeit
-der Zusatzbewilligungen
-
-Gastgewerbeverordnung - RRV
-
-§ 23
-Räume, in denen regelmässige Schaudarbietungen stattfinden, müssen
-für die Künstler und Künstlerinnen über genügend Garderobenräume mit
-sanitären Einrichtungen verfügen.
-2
-Es muss eine Bühne vorhanden sein mit der Möglichkeit des direkten
-Abganges der Künstler und Künstlerinnen in die Garderobenräume.
-1
-
-§ 24
-1
-Fasnachtsdekorationen sind während höchstens sechs Wochen vom
-2. Januar bis zwei Wochen vor Ostern zulässig.
-2
-Die Dekorationen müssen derart beschaffen sein, dass die Sicherheit für
-Leben und Gesundheit gewährleistet ist und keine Belästigungen der
-Nachbarschaft durch Lärm, Gerüche, Licht- oder Laserstrahleneffekte
-auftritt. Sie dürfen nicht aus leicht brennbarem Material hergestellt sein.
-§ 25 1)
-Am Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-,
-Buss- und Bettag und am Weihnachtstag sowie an deren Vortagen haben
-die Bewilligungen für regelmässige Verlängerungen, regelmässige Tanzveranstaltungen oder Schaudarbietungen oder regelmässige Freinächte
-keine Gültigkeit.
-
-V. Gebühren 1)
-Abweisung eines
-Gesuches
-
-Überweisung des
-Gebührenanteils
-
-§ 26
-Wird das Gesuch um Erteilung eines Patentes oder einer Bewilligung
-abgewiesen, sind keine einmaligen Gebühren nach § 37 des Gesetzes 2),
-sondern Gebühren im Sinne von § 38 des Gesetzes zu erheben.
-§ 27 1)
-Der Kantonsanteil der eingehenden Gebühren ist jährlich bis 31. August
-nach den Weisungen der Finanzverwaltung zu überweisen.
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-8
-
-1/2012
-
-Gastgewerbeverordnung - RRV
-
-554.511
-
-VI. Abgaben auf gebrannten Wassern
-§ 27a 1)
-Als gebrannte Wasser im Sinne von § 39 des Gesetzes 2) gelten alkoholische Getränke mit einem Alkoholgehalt von über 15 Volumenprozent
-und Getränke, die solche Bestandteile enthalten.
-§ 28 1)
-Die Abgabe bemisst sich nach der Anzahl Liter der in einem
-Kalenderjahr umgesetzten Menge an gebrannten Wassern.
-2
-Bis zu einem Umsatz von 2000 Litern beträgt die Abgabe Fr. 1.– pro
-Liter, im Minimum Fr. 50.–. Wird ein Umsatz von über 2000 Litern
-erzielt, beträgt die Abgabe für jeden weiteren Liter Fr. 2.– bis zu einem
-Maximalbetrag von Fr. 4000.–.
-1
-
-§ 29 1)
-1
-Die Person, die das Patent oder die Bewilligung besitzt, ist verpflichtet,
-der Gemeinde alle vier Jahre auf entsprechende Aufforderung hin die
-Literzahl der jeweils im Vorjahr umgesetzten Menge an gebrannten
-Wassern mitzuteilen.
-2
-Gestützt auf diese Mitteilung setzt die Gemeinde bis zum 31. Mai die für
-das laufende und die drei folgenden Jahre zu entrichtende Abgabe fest.
-3
-Unterbleibt die geforderte Mitteilung oder werden die verlangten Belege
-nicht eingereicht, wird nach Ermessen bis zur Maximalabgabe veranlagt.
-4
-Die Abgaben für Patente gemäss § 36 des Gesetzes 2) werden durch das
-Departement festgesetzt. Die Absätze 1 bis 3 finden sinngemäss Anwendung.
-§ 30 1)
-Entfällt bei Gelegenheitswirtschaften die Möglichkeit zur jährlichen
-Bemessung der Abgabe nach § 28 Absatz 1, wird sie nach Erlöschen der
-Bewilligung festgesetzt.
-
-Gebrannte Wasser
-
-Bemessung
-
-Veranlagung
-
-Bemessung und
-Veranlagung bei
-Gelegenheitswirtschaften
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-1/2012
-
-9
-
-554.511
-
-Änderung der
-Verhältnisse
-
-Eröffnung eines
-neuen Betriebes
-
-Neuerteilung
-eines Patentes
-oder einer
-Bewilligung
-
-Gastgewerbeverordnung - RRV
-
-§ 31 1)
-Ändern sich die Verhältnisse in einem Betrieb während der vierjährigen
-Veranlagungsperiode wesentlich, kann die Gemeinde oder in den Fällen
-von § 36 des Gesetzes 2) das Departement die Abgabe für den Rest der
-laufenden Veranlagungsperiode bis zum kommenden 31. Mai neu festsetzen.
-2
-Eine wesentliche Änderung der Verhältnisse liegt vor, wenn die im
-Vorjahr effektiv umgesetzte Menge an gebrannten Wassern im Verhältnis
-zur Literzahl gemäss Veranlagung zu einer Abgabendifferenz von
-mindestens Fr. 100.– führen würde.
-3
-Liegt die Änderung in einem Wechsel der abgabepflichtigen Person
-begründet, wird die angegebene Literzahl der umgesetzten Menge an
-gebrannten Wassern des Vorjahres auf ein ganzes Jahr berechnet, sofern es
-sich dabei nicht um ein volles Kalenderjahr handelt.
-1
-
-§ 32 1)
-1
-Bei Eröffnung eines neuen Betriebes hat die Person, der das Patent oder
-die Bewilligung erteilt wird, für das laufende Jahr die Minimalabgabe von
-Fr. 50.– zu entrichten.
-2
-Für das folgende Jahr wird die Höhe der Abgabe durch die Gemeinde
-oder in den Fällen von § 36 des Gesetzes 2) durch das Departement bis
-zum Ende der laufenden Veranlagungsperiode nach § 29 festgesetzt. § 31
-Absatz 3 findet sinngemäss Anwendung.
-§ 33 1)
-Wird für einen bestehenden Betrieb einer neuen Person das Patent oder
-die Bewilligung erteilt, richtet sich die von ihr zu entrichtende Abgabe
-während der laufenden Veranlagungsperiode nach der für ihren Vorgänger
-oder ihre Vorgängerin festgesetzten Betrag. Vorbehalten bleibt § 31.
-2
-Für das laufende Kalenderjahr ist die Abgabe anteilsmässig zu entrichten.
-1
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-10
-
-1/2012
-
-Gastgewerbeverordnung - RRV
-
-§ 34 1)
-Die Abgabe wird mit der Festsetzung fällig. Der jährliche Betrag ist innert
-30 Tagen zu begleichen.
-
-554.511
-
-Fälligkeit
-
-§ 34a 2)
-
-VI. 1)
-§ 35 1)
-1
-Wird auf das Patent oder die Bewilligung im Verlaufe des Jahres verzichtet, kann der Inhaber oder die Inhaberin innert 30 Tagen seit
-Erlöschen des Patentes oder der Bewilligung die anteilsmässige Rückerstattung verlangen.
-2
-Nach Ablauf dieser Frist erlischt der Rückerstattungsanspruch.
-§ 36 1)
-1
-Die Einnahmen aus Betrieben mit einer Abgabenhöhe bis und mit
-Fr. 200.– verbleiben bei der Gemeinde.
-2
-Die Einnahmen aus den übrigen Betrieben sind nach Abzug des der
-Gemeinde zufallenden Viertels bis 31. August nach den Weisungen der
-Finanzverwaltung an den Kanton abzuliefern. Später eingegangene Abgaben sind bis zum 31. Dezember zu überweisen.
-
-Rückerstattung
-
-Ablieferung
-
-VII. Übergangs- und Schlussbestimmungen 1)
-§ 37 1)
-1
-Für alle im Zeitpunkt des Inkrafttretens der Verordnung bestehenden
-patent- oder bewilligungspflichtigen Betriebe, welche gebrannte Wasser
-verkaufen, vermitteln oder ausschenken, ist die Abgabe gemäss §§ 28 und
-29 zu erheben.
-2
-§ 31 Absatz 3 findet sinngemäss Anwendung.
-
-Erstmalige
-Abgabenerhebung
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) Fassung gemäss RRV vom 18. Dezember 1998, aufgehoben auf den 1. Januar
-
-2003.
-
-1/2012
-
-11
-
-554.511
-
-Umwandlung
-bestehender
-Gelegenheitswirtschaften
-
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
-Gastgewerbeverordnung - RRV
-
-§ 37a 1)
-Für Gelegenheitswirtschaften, die den zeitlichen Vorgaben an die
-Öffnungszeiten nach § 15a nicht entsprechen, sind innerhalb eines Jahres
-nach Inkrafttreten der Verordnung neue Bewilligungen zu erteilen.
-2
-Die Gemeinden haben die betroffenen Bewilligungsinhaber und -inhaberinnen innerhalb von drei Monaten nach Inkrafttreten der Verordnung
-entsprechend zu orientieren und zur Einreichung eines neuen Gesuches
-aufzufordern.
-3
-Für die neuen Bewilligungen werden keine einmaligen Gebühren im
-Sinne von § 37 Absatz 1 Ziffer 4 des Gesetzes 2) erhoben.
-1
-
-§ 38
-Die Verordnung des Regierungsrates über das Gastgewerbe und den
-Handel mit alkoholhaltigen Getränken vom 21. Oktober 1980 wird aufgehoben.
-§ 39
-Das Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen
-Getränken vom 26. Juni 1996 und diese Verordnung treten am 1. Januar
-1997 in Kraft.
-
-1) Fassung gemäss RRV vom 29. Oktober 2002, in Kraft gesetzt auf den 1. Januar
-
-2003.
-
-2) 554.51
-
-12
-
-1/2012
+
+vom 26.11.1996 (Stand 01.07.2012)
+
+# 1. Zuständigkeit, Patente und Bewilligungen
+
+###### § 1 Zuständigkeit
+
+<sup>1</sup> Das Departement für Justiz und Sicherheit ist zuständiges Departement im Sinne des Gesetzes[^1].
+
+<sup>2</sup> … \*
+
+###### § 2 Gesuche
+
+<sup>1</sup> Gesuche um Erteilung von Patenten und Bewilligungen sind mindestens zwei Monate vor der geplanten Eröffnung bei der zuständigen Stelle einzureichen.
+
+###### § 3 Abgaben und Unterlagen
+
+<sup>1</sup> Im Gesuch sind mindestens anzugeben:
+
+- 1. Personalien der gesuchstellenden Person;
+- 2. Räume und Plätze, in denen der Betrieb geführt werden soll;
+- 3. Betriebsart;
+- 4. Öffnungszeiten;
+- 5. Platzangebot für Gäste;
+- 6. Anzahl der dem Betrieb zur Verfügung stehenden Abstellplätze für Fahrzeuge.
+
+<sup>2</sup> Dem Gesuch sind beizulegen:
+
+- 1. Handlungsfähigkeitszeugnis;
+- 2. Auszug aus dem Zentralstrafregister;
+- 3. Nachweis über das Bestehen einer ausreichenden Haftpflichtversicherung;
+- 4. Pacht-, Geranten- oder Anstellungsvertrag;
+- 5. Ausweis über die erfolgreiche Absolvierung der kantonalen Prüfung oder gleichwertiger Ausweis eines anderen Kantons oder einer anerkannten Fachschule, sofern gesetzlich gefordert.
+
+<sup>3</sup> Gesuche um Erteilung von Patenten für den Handel mit alkoholhaltigen Getränken haben die Angaben gemäss Abs. 1 Ziff. 1 bis Ziff. 4 und die Beilagen gemäss Abs. 2 Ziff. 1 und Ziff. 2 zu enthalten.
+
+<sup>4</sup> Vorbehalten bleiben die besonderen Verfahrensvorschriften für die Bewilligung von regelmässigen Verlängerungen, regelmässigen Tanzveranstaltungen oder Schaudarbietungen oder regelmässigen Freinächten. \*
+
+###### § 4 Amtsberichte
+
+<sup>1</sup> Die zuständige Behörde kann Berichte der Polizei, des kantonalen Laboratoriums und gegebenenfalls weiterer Amtsstellen einholen.
+
+###### § 5 Mitteilung
+
+<sup>1</sup> Patent- und Bewilligungserteilungen sind der Eidgenössischen Alkoholverwaltung, dem Departement und dem kantonalen Laboratorium mitzuteilen. \*
+
+<sup>2</sup> Die zuständige Behörde und das kantonale Laboratorium teilen sich gegenseitig Beanstandungen in lebensmittelpolizeilicher Hinsicht mit.
+
+# 2. Anerkennung von Ausweisen, Prüfungserlass
+
+###### § 6 Ausweise von Fachschulen
+
+<sup>1</sup> Das Departement entscheidet über die Anerkennung von Ausweisen von Fachschulen. Es kann für einzelne Fachbereiche eine Ergänzungsprüfung verlangen.
+
+###### § 7 Ausländische Ausweise
+
+<sup>1</sup> Ausländische Ausweise werden anerkannt, sofern sie auf Grund eines mit der kantonalen Prüfung vergleichbaren Ausbildungsganges erworben werden.
+
+<sup>2</sup> Für einzelne Fachbereiche kann das Departement eine Ergänzungsprüfung verlangen.
+
+###### § 8 \* Prüfungserlass
+
+<sup>1</sup> Personen, welche während mindestens drei Jahren einen Gastgewerbebetrieb geleitet haben oder einen Fähigkeitsausweis über eine abgeschlossene Berufslehre auf den Gebieten Nahrung oder Gastgewerbe besitzen und in diesem Bereich über eine mindestens dreijährige Berufserfahrung in leitender Funktion verfügen, wird die Prüfung erlassen, sofern sie für eine einwandfreie Betriebsführung Gewähr bieten.
+
+<sup>2</sup> Für einzelne Fachbereiche kann das Departement eine Ergänzungsprüfung verlangen.
+
+# 3. Räumlich-technische Voraussetzungen
+
+###### § 9 Buffetanlagen und Bartheken
+
+<sup>1</sup> Bei Buffetanlagen und Bartheken ist als Gläserspüleinrichtung mindestens ein doppelteiliger Spültrog mit fliessendem kaltem und warmem Wasser sowie siphoniertem Ablauf oder ein einteiliger Spültrog kombiniert mit einer Gläserspülmaschine einzurichten.
+
+<sup>2</sup> Auf den Einbau dieser Spüleinrichtungen kann nur verzichtet werden, sofern solche in unmittelbarer Nähe der Ausschankstelle vorhanden sind und das Buffet oder die Bar über fliessendes kaltes und warmes Wasser verfügt.
+
+###### § 10 Küche
+
+<sup>1</sup> Die Küche ist mit zweckmässigen und leicht zu reinigenden Bauelementen und Einrichtungen zu versehen. Sie hat ausserhalb des Immissionsbereiches von Toiletten, Klärgruben, Stallungen und Garagen zu liegen.
+
+<sup>2</sup> Die Küche ist in der Regel von den übrigen Räumen zu trennen. Ausnahmsweise kann davon abgesehen werden, sofern für Küche und Gasträume einwandfreie Lüftungsverhältnisse geschaffen werden.
+
+<sup>3</sup> Als Spüleinrichtung muss mindestens ein doppelteiliger Geschirrspültrog mit Kalt- und Warmwasserbeschickung und siphoniertem Ablauf oder ein einteiliger Spültrog kombiniert mit einer Geschirrwaschmaschine eingebaut werden.
+
+<sup>4</sup> Die Küche muss mechanisch entlüftet und allenfalls belüftet werden können.
+
+###### § 11 Vorrats-, Kühl- und Kellerräume
+
+<sup>1</sup> Die Vorrats-, Kühl- und Kellerräume sind gegen Wärmeeinflüsse ausreichend zu isolieren und müssen von privaten Räumen und Anlagen getrennt sein.
+
+<sup>2</sup> Sie dürfen nicht durch Immissionen von Toiletten, Klärgruben, Abwasser- und Fäkalienableitungen, Stallungen, Garagen und Autoabstellplätzen beeinträchtigt werden.
+
+<sup>3</sup> Die Fussböden sind mit staubfreien Belägen oder Anstrichen zu versehen. Davon ausgenommen sind reine Getränke-, Obst- oder Gemüsekeller. Die Wände und Decken müssen leicht gereinigt werden können.
+
+###### § 12 Sanitäre Anlagen
+
+<sup>1</sup> Jeder Gastgewerbebetrieb muss seiner Grösse entsprechend über die nötige Anzahl nach Geschlechtern getrennte Toiletten verfügen. Sie sind mit Wasserspülung, Handwaschgelegenheiten, Seifen und Einweghandtüchern oder Händetrocknern zu versehen und haben den gesundheitlichen und schicklichen Anforderungen zu genügen.
+
+<sup>2</sup> Toiletten ohne Fenster sind mechanisch zu entlüften.
+
+###### § 13 Ausnahmen
+
+<sup>1</sup> Für Gastgewerbebetriebe ohne eigene Küche sowie Kioskwirtschaften, Imbissstände, Gelegenheitswirtschaften und Jugendlokale kann die Gemeinde Ausnahmen von § 9 bis § 12 bewilligen.
+
+###### § 13a \* Arbeitssicherheit und Gesundheitsschutz
+
+<sup>1</sup> Die Person, die das Patent oder die Bewilligung besitzt, hat dafür zu sorgen, dass die räumlichen Verhältnisse, die technischen Einrichtungen und die betrieblichen Abläufe den bundesrechtlichen Vorschriften an die Arbeitssicherheit und an den Gesundheitsschutz genügen.
+
+# 4. Wirtschaftspolizeiliche Vorschriften
+
+## 4.1. Allgemeine Bestimmungen
+
+###### § 14 Orientierung des Personals
+
+<sup>1</sup> Die Person, die das Patent oder die Bewilligung besitzt, hat das Personal über die wesentlichen Bestimmungen des Gastgewerberechts zu orientieren.
+
+###### § 15 Beherbergungskontrolle
+
+<sup>1</sup> In Betrieben, in denen eine Beherbergungskontrolle zu führen ist, muss der Anmeldeschein im Doppel durch die Logiergäste ausgefüllt werden.
+
+<sup>2</sup> Ausnahmsweise kann der Anmeldeschein von der betriebsführenden Person selber ausgefüllt werden. Namenslisten von Gruppen und Seminarien, aus denen der Organisator des Anlasses hervorgeht, können als ausreichende pauschale Beherbergungskontrolle verwendet werden.
+
+<sup>3</sup> Das Original des Anmeldescheines wird durch die Kantonspolizei eingezogen.
+
+###### § 15a \* Öffnungszeiten von Gelegenheitswirtschaften
+
+<sup>1</sup> Gelegenheitswirtschaften im Sinne von § 12 des Gesetzes[^2] dürfen pro Woche während längstens vier Tagen und für höchstens 28 Stunden geöffnet sein.
+
+<sup>2</sup> Bei Saisonbetrieben beträgt die maximale Öffnungszeit sieben Monate pro Jahr.
+
+###### § 15b \* Abgabeverbot bei alkoholischen Mischgetränken
+
+<sup>1</sup> Bei alkoholischen Mischgetränken richten sich die Alterslimiten für das Abgabeverbot gemäss § 26 Abs. 1 und Abs. 2 des Gesetzes nach der Art des beigemischten Alkohols.
+
+## 4.2. Besondere Veranstaltungen
+
+###### § 16 Regelmässigkeit
+
+<sup>1</sup> Regelmässige Verlängerungen oder regelmässige Freinächte liegen vor, wenn der Betrieb wiederkehrend mehr als dreimal pro Monat über die ordentliche Schliessstunde geöffnet ist. \*
+
+<sup>2</sup> Regelmässige Tanzveranstaltungen oder Schaudarbietungen liegen vor, wenn mehr als dreimal pro Monat Tanzveranstaltungen oder Schaudarbietungen durchgeführt werden.
+
+###### § 17 Schaudarbietungen
+
+<sup>1</sup> Als Schaudarbietungen im Sinne des Gesetzes gelten Stripteasevorführungen, theatralische, musikalische oder andere Aufführungen, die der Unterhaltung der Gäste dienen.
+
+###### § 18 Tanzkurse
+
+<sup>1</sup> Das Abhalten von Tanzkursen in Gastgewerbebetrieben ist ohne Bewilligung gestattet, sofern die Teilnehmenden eine geschlossene Gruppe bilden.
+
+###### § 18a \* Besonderes Unterhaltungsangebot
+
+<sup>1</sup> Als Gastgewerbebetriebe mit einem besonderen Unterhaltungsangebot im Sinne von § 34a des Gesetzes gelten insbesondere Dancing- und Diskothekenbetriebe.
+
+###### § 19 Formular und Unterlagen
+
+<sup>1</sup> Das Gesuch für die Erteilung von regelmässigen Verlängerungen, regelmässigen Tanzveranstaltungen oder Schaudarbietungen oder regelmässigen Freinächten ist auf entsprechendem Formular in dreifacher Ausfertigung bei der Gemeinde einzureichen. \*
+
+<sup>2</sup> Dem Gesuch sind beizulegen:
+
+- 1. Situationsplan (Katasterplan) mit den eingetragenen Massen der Bauten und Anlagen sowie allen Grenzabständen, Zufahrten und Parkflächen;
+- 2. Grundrisse der Gastgewerberäume und -plätze;
+- 3. Umgebungsgestaltung einschliesslich Parkplätze, Wege, Gartenwirtschafts-Sitzplätze usw.
+
+<sup>3</sup> Die Gemeinde kann die Anforderungen an die Unterlagen reduzieren oder zusätzliche Unterlagen verlangen.
+
+###### § 20 Weitere Verfahren
+
+<sup>1</sup> Verfügt die gesuchstellende Person noch über kein Patent oder keine Bewilligung gemäss § 8 oder § 10 des Gesetzes[^3], ist das hierfür erforderliche Gesuch mit den notwendigen Unterlagen separat bei der Gemeinde einzureichen. In solchen Fällen entscheidet die Gemeinde zuerst über dieses Gesuch, bevor die Bewilligung gemäss § 31 oder § 34a des Gesetzes erteilt werden kann. \*
+
+<sup>2</sup> Wird der Betrieb Änderungen unterzogen, welche eine Baubewilligung erfordern, ist zunächst das Baubewilligungsverfahren durchzuführen.
+
+###### § 21 \* Lage
+
+<sup>1</sup> Gastgewerbebetriebe mit einer Bewilligung für regelmässige Verlängerungen, regelmässige Tanzveranstaltungen oder Schaudarbietungen oder regelmässige Freinächte dürfen nicht in einer Wohnzone gemäss Zonenplan oder in einem überwiegend dem Wohnen dienenden Gebiet liegen.
+
+###### § 22 \* Lärmschutz
+
+<sup>1</sup> In Gastgewerbebetrieben mit einer Bewilligung für regelmässige Verlängerungen, regelmässige Tanzveranstaltungen oder Schaudarbietungen oder regelmässige Freinächte müssen geeignete Lärmschutzeinrichtungen oder -massnahmen vorgekehrt werden, insbesondere Doppelverglasung der Fenster, Schleusenvorrichtung bei den Eingängen und ausreichende Be- und Entlüftungsanlagen.
+
+###### § 23 Schauräume
+
+<sup>1</sup> Räume, in denen regelmässige Schaudarbietungen stattfinden, müssen für die Künstler und Künstlerinnen über genügend Garderobenräume mit sanitären Einrichtungen verfügen.
+
+<sup>2</sup> Es muss eine Bühne vorhanden sein mit der Möglichkeit des direkten Abganges der Künstler und Künstlerinnen in die Garderobenräume.
+
+###### § 24 Dekorationen
+
+<sup>1</sup> Fasnachtsdekorationen sind während höchstens sechs Wochen vom 2. Januar bis zwei Wochen vor Ostern zulässig.
+
+<sup>2</sup> Die Dekorationen müssen derart beschaffen sein, dass die Sicherheit für Leben und Gesundheit gewährleistet ist und keine Belästigungen der Nachbarschaft durch Lärm, Gerüche, Licht- oder Laserstrahleneffekte auftritt. Sie dürfen nicht aus leicht brennbarem Material hergestellt sein.
+
+###### § 25 \* Ungültigkeit der Zusatzbewilligungen
+
+<sup>1</sup> Am Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-, Buss- und Bettag und am Weihnachtstag sowie an deren Vortagen haben die Bewilligungen für regelmässige Verlängerungen, regelmässige Tanzveranstaltungen oder Schaudarbietungen oder regelmässige Freinächte keine Gültigkeit.
+
+# 5. Gebühren \*
+
+###### § 26 Abweisung eines Gesuches
+
+<sup>1</sup> Wird das Gesuch um Erteilung eines Patentes oder einer Bewilligung abgewiesen, sind keine einmaligen Gebühren nach § 37 des Gesetzes[^4], sondern Gebühren im Sinne von § 38 des Gesetzes zu erheben.
+
+###### § 27 \* Überweisung des Gebührenanteils
+
+<sup>1</sup> Der Kantonsanteil der eingehenden Gebühren ist jährlich bis 31. August nach den Weisungen der Finanzverwaltung zu überweisen.
+
+# 6. Abgaben auf gebrannten Wassern \*
+
+###### § 27a \* Gebrannte Wasser
+
+<sup>1</sup> Als gebrannte Wasser im Sinne von § 39 des Gesetzes gelten alkoholische Getränke mit einem Alkoholgehalt von über 15 Volumenprozent und Getränke, die solche Bestandteile enthalten.
+
+###### § 28 \* Bemessung
+
+<sup>1</sup> Die Abgabe bemisst sich nach der Anzahl Liter der in einem Kalenderjahr umgesetzten Menge an gebrannten Wassern.
+
+<sup>2</sup> Bis zu einem Umsatz von 2000 Litern beträgt die Abgabe Fr. 1 pro Liter, im Minimum Fr. 50. Wird ein Umsatz von über 2000 Litern erzielt, beträgt die Abgabe für jeden weiteren Liter Fr. 2 bis zu einem Maximalbetrag von Fr. 4'000.
+
+###### § 29 \* Veranlagung
+
+<sup>1</sup> Die Person, die das Patent oder die Bewilligung besitzt, ist verpflichtet, der Gemeinde alle vier Jahre auf entsprechende Aufforderung hin die Literzahl der jeweils im Vorjahr umgesetzten Menge an gebrannten Wassern mitzuteilen.
+
+<sup>2</sup> Gestützt auf diese Mitteilung setzt die Gemeinde bis zum 31. Mai die für das laufende und die drei folgenden Jahre zu entrichtende Abgabe fest.
+
+<sup>3</sup> Unterbleibt die geforderte Mitteilung oder werden die verlangten Belege nicht eingereicht, wird nach Ermessen bis zur Maximalabgabe veranlagt.
+
+<sup>4</sup> Die Abgaben für Patente gemäss § 36 des Gesetzes[^5] werden durch das Departement festgesetzt. Abs. 1 bis Abs. 3 finden sinngemäss Anwendung.
+
+###### § 30 \* Bemessung und Veranlagung bei Gelegenheitswirtschaften
+
+<sup>1</sup> Entfällt bei Gelegenheitswirtschaften die Möglichkeit zur jährlichen Bemessung der Abgabe nach § 28 Abs. 1, wird sie nach Erlöschen der Bewilligung festgesetzt.
+
+###### § 31 \* Änderung der Verhältnisse
+
+<sup>1</sup> Ändern sich die Verhältnisse in einem Betrieb während der vierjährigen Veranlagungsperiode wesentlich, kann die Gemeinde oder in den Fällen von § 36 des Gesetzes das Departement die Abgabe für den Rest der laufenden Veranlagungsperiode bis zum kommenden 31. Mai neu festsetzen.
+
+<sup>2</sup> Eine wesentliche Änderung der Verhältnisse liegt vor, wenn die im Vorjahr effektiv umgesetzte Menge an gebrannten Wassern im Verhältnis zur Literzahl gemäss Veranlagung zu einer Abgabendifferenz von mindestens Fr. 100 führen würde.
+
+<sup>3</sup> Liegt die Änderung in einem Wechsel der abgabepflichtigen Person begründet, wird die angegebene Literzahl der umgesetzten Menge an gebrannten Wassern des Vorjahres auf ein ganzes Jahr berechnet, sofern es sich dabei nicht um ein volles Kalenderjahr handelt.
+
+###### § 32 \* Eröffnung eines neuen Betriebes
+
+<sup>1</sup> Bei Eröffnung eines neuen Betriebes hat die Person, der das Patent oder die Bewilligung erteilt wird, für das laufende Jahr die Minimalabgabe von Fr. 50 zu entrichten.
+
+<sup>2</sup> Für das folgende Jahr wird die Höhe der Abgabe durch die Gemeinde oder in den Fällen von § 36 des Gesetzes durch das Departement bis zum Ende der laufenden Veranlagungsperiode nach § 29 festgesetzt. § 31 Abs. 3 findet sinngemäss Anwendung.
+
+###### § 33 \* Neuerteilung eines Patentes oder einer Bewilligung
+
+<sup>1</sup> Wird für einen bestehenden Betrieb einer neuen Person das Patent oder die Bewilligung erteilt, richtet sich die von ihr zu entrichtende Abgabe während der laufenden Veranlagungsperiode nach der für ihren Vorgänger oder ihre Vorgängerin festgesetzten Betrag. Vorbehalten bleibt § 31.
+
+<sup>2</sup> Für das laufende Kalenderjahr ist die Abgabe anteilsmässig zu entrichten.
+
+###### § 34 \* Fälligkeit
+
+<sup>1</sup> Die Abgabe wird mit der Festsetzung fällig. Der jährliche Betrag ist innert 30 Tagen zu begleichen.
+
+###### § 34a \* …
+
+###### § 35 \* Rückerstattung
+
+<sup>1</sup> Wird auf das Patent oder die Bewilligung im Verlaufe des Jahres verzichtet, kann der Inhaber oder die Inhaberin innert 30 Tagen seit Erlöschen des Patentes oder der Bewilligung die anteilsmässige Rückerstattung verlangen.
+
+<sup>2</sup> Nach Ablauf dieser Frist erlischt der Rückerstattungsanspruch.
+
+###### § 36 \* Ablieferung
+
+<sup>1</sup> Die Einnahmen aus Betrieben mit einer Abgabenhöhe bis und mit Fr. 200 verbleiben bei der Gemeinde.
+
+<sup>2</sup> Die Einnahmen aus den übrigen Betrieben sind nach Abzug des der Gemeinde zufallenden Viertels bis 31. August nach den Weisungen der Finanzverwaltung an den Kanton abzuliefern. Später eingegangene Abgaben sind bis zum 31. Dezember zu überweisen.
+
+# 7. Übergangs- und Schlussbestimmungen \*
+
+###### § 37 \* Erstmalige Abgabenerhebung
+
+<sup>1</sup> Für alle im Zeitpunkt des Inkrafttretens der Verordnung bestehenden patent- oder bewilligungspflichtigen Betriebe, welche gebrannte Wasser verkaufen, vermitteln oder ausschenken, ist die Abgabe gemäss § 28 und § 29 zu erheben.
+
+<sup>2</sup> § 31 Abs. 3 findet sinngemäss Anwendung.
+
+###### § 37a \* Umwandlung bestehender Gelegenheitswirtschaften
+
+<sup>1</sup> Für Gelegenheitswirtschaften, die den zeitlichen Vorgaben an die Öffnungszeiten nach § 15a nicht entsprechen, sind innerhalb eines Jahres nach Inkrafttreten der Verordnung neue Bewilligungen zu erteilen.
+
+<sup>2</sup> Die Gemeinden haben die betroffenen Bewilligungsinhaber und -inhaberinnen innerhalb von drei Monaten nach Inkrafttreten der Verordnung entsprechend zu orientieren und zur Einreichung eines neuen Gesuches aufzufordern.
+
+<sup>3</sup> Für die neuen Bewilligungen werden keine einmaligen Gebühren im Sinne von § 37 Abs. 1 Ziff. 4 des Gesetzes[^6] erhoben.
+
+###### § 38 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken vom 21. Oktober 1980 wird aufgehoben.
+
+###### § 39 Inkrafttreten
+
+<sup>1</sup> Das Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken vom 26. Juni 1996 und diese Verordnung treten am 1. Januar 1997 in Kraft.
+
+ABl. 50/1996
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 26.11.1996 | 01.01.1997 | Erstfassung | ABl. 50/1996 |
+| § 1 Abs. 2 | 04.10.2011 | 31.12.2011 | aufgehoben | 52/2011 |
+| § 3 Abs. 4 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 5 Abs. 1 | 19.06.2012 | 01.07.2012 | geändert | 25/2012 |
+| § 8 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 13a | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 15a | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 15b | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 16 Abs. 1 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 18a | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 19 Abs. 1 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 20 Abs. 1 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 21 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 22 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 25 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| Titel 5. | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 27 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| Titel 6. | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 27a | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 28 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 29 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 30 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 31 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 32 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 33 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 34 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 34a | 18.12.1998 | 01.01.2003 | eingefügt | 50/1998 |
+| § 34a | 29.10.2002 | 01.01.2003 | aufgehoben | 44/2002 |
+| § 35 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 36 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| Titel 7. | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+| § 37 | 29.10.2002 | 01.01.2003 | geändert | 44/2002 |
+| § 37a | 29.10.2002 | 01.01.2003 | eingefügt | 44/2002 |
+
+[^1]: RB 554.51
+[^2]: RB 554.51
+[^3]: RB 554.51
+[^4]: RB 554.51
+[^5]: RB 554.51
+[^6]: RB 554.51
