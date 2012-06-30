@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.11"
 title: "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124082/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/124086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22302"
 format: "pdf"
 ---
@@ -44,10 +44,11 @@ Fachrichterinnen und Fachrichter in den Spezialgebieten
 1 Das Handelsgericht verfügt über höchstens 50 deutschsprachige kaufmännische Fachrichterinnen und
 
 Fachrichter sowie über 20 französischsprachige kaufmännische Fachrichterinnen und Fachrichter.
-2 Die Rekurskommission für fürsorgerische Freiheitsentziehung verfügt über höchstens 15
+2 Das Kindes- und Erwachsenenschutzgericht verfügt über höchstens 25 Fachrichterinnen und
 
-Fachrichterinnen und Fachrichter. Diese sind in der Regel Sachverständige im medizinischen oder
-sozialen Fachbereich.
+Fachrichter. Bei deren Wahl ist dafür zu sorgen, dass beide Amtssprachen angemessen vertreten sind.
+Die Fachrichterinnen und Fachrichter sind Sachverständige im Bereich der Sozialen Arbeit, der
+Pädagogik, der Psychologie oder der Medizin. [Fassung vom 1. 12. 2011]
 2.2 Verwaltungsgericht
 Art. 4
 Verwaltungsrichterinnen und Verwaltungsrichter
@@ -137,8 +138,8 @@ Richterinnen und Richter, wovon mindestens sechs durch französischsprachige Per
 sind.
 2 Sie verfügen weiter über insgesamt höchstens 120 Laienrichterinnen und Laienrichter sowie über
 
-höchstens 34 Fachrichterinnen und Fachrichter in arbeitsrechtlichen Streitigkeiten. Bei deren Wahl ist auf
-eine angemessene Vertretung der französischen Sprache zu achten.
+höchstens 80 Fachrichterinnen und Fachrichter in arbeitsrechtlichen Streitigkeiten [Fassung vom 1. 12.
+2011]. Bei deren Wahl ist auf eine angemessene Vertretung der französischen Sprache zu achten.
 3 Die Zuteilung der einzelnen Stellen auf die Regionalgerichte erfolgt durch Reglement des Obergerichts.
 
 4.2 Regionale Schlichtungsbehörden
@@ -146,7 +147,7 @@ Art. 14
 1 Die regionalen Schlichtungsbehörden verfügen über höchstens 14,5 Vollzeitstellen für Vorsitzende.
 
 Diese müssen sich über die nötige Schlichtungskompetenz ausweisen können.
-2 Sie verfügen über insgesamt höchstens 80 Fachrichterinnen und Fachrichter.
+2 Sie verfügen über insgesamt höchstens 150 Fachrichterinnen und Fachrichter. [Fassung vom 1. 12. 2011]
 3 Bei der Wahl der Fachrichterinnen und Fachrichter ist auf eine angemessene Vertretung der
 
 französischen Sprache zu achten. Die weiteren Voraussetzungen für die Wahl der Fachrichterinnen und
@@ -199,3 +200,6 @@ Inkraftsetzung auf den 1. Januar 2011
 Anhang
 8.9.2009 D
 BAG 10–54, in Kraft am 1. 1. 2011
+Änderungen
+1.12.2011 D
+BAG 12–46, in Kraft am 1. 7. 2012
