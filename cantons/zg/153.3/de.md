@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/645/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 1. März 2012)
+Vom 23. November 1999 (Stand 1. Juli 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -159,9 +159,9 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Baudirektion entscheidet erstinstanzlich über folgende Geschäfte:
 
-- a) \* Fortschreibung bzw. Anpassung des kantonalen Richtplanes aufgrund übergeordneter Beschlüsse des Kantonsrates (kleine Änderungen gemäss § 3 Abs. 1 Bst. a PBG; BGS 721.11);
+- a) \* …
 - b) \* Auflage der bereinigten Entwürfe von kantonalen Zonen und Sondernutzungsplänen, bzw. Verzicht auf die Auflage (§ 38 Abs. 1 und 3 des Planungs- und Baugesetzes vom 26. November 1998, BGS 721.11);
-- c) \* Beschlussfassung über kantonale Baulinien und Strassenpläne, Gewässerlinienpläne sowie Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungs-, Baulinien, Strassen- und Gewässerlinienplänen (§ 3 Abs. 1 Bst. b und § 3 Abs. 3 PBG, BGS 721.11; § 14 GewG, BGS 731.1); Diese Delegation entfällt, wenn
+- c) \* Beschlussfassung über kantonale Erschliessungs-, Baulinien und Strassenpläne, Gewässerlinienpläne sowie Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen sowie Gewässerlinienplänen (§ 3 Abs. 1 Bst. b und § 3 Abs. 3 PBG, BGS 721.11; § 14 GewG, BGS 731.1); Diese Delegation entfällt, wenn
   -  im kantonalen Verfahren eine Einsprache durch Sachentscheid zu beurteilen ist, oder
   -  im gemeindlichen Verfahren eine Einwendung nicht hat gütlich beigelegt werden können, oder wenn die Direktion erwägt, eine Genehmigung zu verweigern, sie nur teilweise auszusprechen oder mit Auflagen und Bedingungen zu versehen.
   -  Die Delegation entfällt auch im Falle einer Koordination eines Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42 Abs. 2 PBG.
@@ -492,6 +492,8 @@ GS 26, 471
 | 24.01.2012 | 01.03.2012 | § 6 Abs. 1, zp) | eingefügt | GS 31, 395 |
 | 24.01.2012 | 01.03.2012 | § 6 Abs. 1, zq) | eingefügt | GS 31, 395 |
 | 24.01.2012 | 01.03.2012 | § 18 | Titel geändert | GS 31, 395 |
+| 19.06.2012 | 01.07.2012 | § 7 Abs. 1, a) | aufgehoben | GS 31, 539 |
+| 19.06.2012 | 01.07.2012 | § 7 Abs. 1, c) | geändert | GS 31, 539 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -630,11 +632,13 @@ GS 26, 471
 | § 6 Abs. 1, zq) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
 | § 7 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 7 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 7 Abs. 1, a) | 19.06.2012 | 01.07.2012 | aufgehoben | GS 31, 539 |
 | § 7 Abs. 1, b) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 7 Abs. 1, b) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 7 Abs. 1, b) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, c) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, c) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
+| § 7 Abs. 1, c) | 19.06.2012 | 01.07.2012 | geändert | GS 31, 539 |
 | § 7 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, e) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
 | § 7 Abs. 1, e) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
