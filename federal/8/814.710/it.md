@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI)"
 short: "ORNI"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20090901-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dalle radiazioni non ionizzanti
 814.710
 
 (ORNI)
-del 23 dicembre 1999 (Stato 1° settembre 2009)
+del 23 dicembre 1999 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12 capoverso 2, 13 capoverso 1, 16 capoverso 2, 38 capoverso 3 e
@@ -171,9 +171,9 @@ un oggetto conduttore non collegato alla sorgente di tensione, il quale si caric
 
 una persona situata in un campo elettrico, senza che vi sia contatto con un oggetto
 conduttore.
-9 La ERP è la potenza immessa in un’antenna, moltiplicata per il fattore di guadagno
+9 La potenza equivalente irradiata (ERP) è la potenza immessa in un’antenna, molti-
 
-dell’antenna nella direzione principale d’irradiazione, riferito al dipolo semionda.
+plicata per il fattore di guadagno dell’antenna nella direzione principale d’irradiazione, riferito al dipolo semionda.
 
 Capitolo 2
 Sezione 1
@@ -354,7 +354,7 @@ Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 1° set. 2009
 (RU 2009 3565).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+mod. è tenuto conto in tutto il presente testo.
 
 5
 
@@ -481,7 +481,7 @@ sostituiti, trasferiti in un altro sito oppure modificati ai sensi dell’allega
 11
 
 Introdotto dal n. 12 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal
-1° lug. 2008 (RS 510.620).
+1° lug. 2008 (RU 2008 2809).
 RS 510.620
 Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 1° set. 2009
 (RU 2009 3565).
@@ -558,8 +558,8 @@ di cavi interrati. Esso è delimitato lateralmente dai conduttori di fase più e
 12
 
 Aggiornato dal n. IV 34 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale (RU 2007 4477) e dal n. II dell'O del 1° lug. 2009, in vigore dal
-1° set. 2009 (RU 2009 3565).
+diritto federale (RU 2007 4477), dal n. II dell'O del 1° lug. 2009 (RU 2009 3565) e dal n.
+II 6 dell'annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
 
 9
 
@@ -784,6 +784,10 @@ degli apparecchi allacciati in modo fisso come pure di quelli fissi inseriti.
 Nuovi impianti
 
 Le nuove installazioni domestiche devono essere eseguite secondo lo stato della tecnica riconosciuto. Segnatamente devono essere adottate le seguenti misure:
+
+5
+51
+
 a.
 
 le linee d’alimentazione che partono dai quadri di distribuzione devono possibilmente essere disposte a stella;
@@ -796,9 +800,6 @@ c.
 
 i quadri di distribuzione principali non devono essere collocati nelle immediate vicinanze delle camere da letto.
 
-5
-51
-
 Ferrovie e tram
 Campo d’applicazione
 
@@ -808,18 +809,17 @@ Le disposizioni del presente numero si applicano alle ferrovie e ai tram che fun
 
 Definizioni
 
-1 Un
+1 Un impianto comprende l’impianto della linea di contatto e l’impianto di corrente
 
-impianto comprende l’impianto della linea di contatto giusta l’articolo 3
-dell’ordinanza del 5 dicembre 199415 sulle installazioni elettriche della ferrovia,
-nonché i conduttori di ritorno della corrente di trazione.
-2 È considerato una modifica di un impianto l’aumento del numero di binari.
+di ritorno e di messa a terra conformemente all’allegato 4 dell’ordinanza del
+23 novembre 198315 sulle ferrovie.
+2 È considerato modifica di un impianto l’aumento del numero di binari.
 
 14
 15
 
 RS 734.0
-RS 734.42
+RS 742.141.1
 
 13
 
@@ -839,7 +839,7 @@ passeggeri e treni merci.
 Valore limite dell’impianto
 
 Il valore limite dell’impianto per il valore efficace della densità del flusso magnetico
-è di 1 μT, misurato come valore medio durante 24 ore.
+è di 1 T, misurato come valore medio durante 24 ore.
 
 55
 
@@ -927,7 +927,7 @@ gruppo di antenne.
 4 Il perimetro di un gruppo di antenne è la superficie orizzontale formata dai cerchi
 
 di raggio r intorno a ogni antenna di trasmissione del gruppo di antenne. Il raggio r
-in metri è pari a: r = F ERP90 .
+in metri è pari a: r  F ERP90 .
 Spiegazione dei simboli:
 a.
 
@@ -1562,7 +1562,7 @@ il corpo
 corrente
 di contatto
 
-∑
+
 1Hz
 
 10 MHz
@@ -1570,26 +1570,24 @@ di contatto
 Ef
 EG , f
 
-∑
+
 1Hz
 
-∑
+
 1Hz
 
 1 MHz
 
-∑
+
 
-> 65kHz
+ 65kHz
 10 MHz
 
-∑
+
 
-+
+
 
-> 65kHz
-
-⎛ Ef ⎞
+ 65kHz
 
 –a
 
@@ -1601,14 +1599,26 @@ Hf
 Bf
 6,25
 
+ Ef 
+
 2
 
 300 GHz
 
-⎛ Ef ⎞
-⎟⎟
-> 1 MHz
-G, f ⎠
+ Ef 
+
+ 1 MHz
+G, f 
+
+2
+
+6 minuti
+
+H
+
+2
+
+300GHz 
 
 2
 
@@ -1616,92 +1626,82 @@ G, f ⎠
 
 2
 
-300GHz ⎛
-
-2
-
 6 minuti
 
-2
-
-6 minuti
-
-∑ ⎜⎝ 87 ⎟⎠ ⋅ f + ∑ ⎜⎜⎝ E
+  87   f    E
 
 100 kHz
 
 1MHz
 
-⎛H
-
-⎞
+
 
 H
 
-⎞
+
 
-∑ ⎜⎜⎝ 0,73f ⎟⎟⎠ ⋅ f 2 + ∑ ⎜⎜ H Gf. f ⎟⎟
->1MHz ⎝
+  0,73f   f 2    H Gf. f 
+1MHz 
 
 100 kHz
 
 1 MHz
 
-⎛ B
+ B
 
-⎞
+
 
 2
 
-⎠
+
 
-300 GHz ⎛
+300 GHz 
 
 B
 
-⎞
+
 
-> 1 MHz ⎝
+ 1 MHz 
 
-G. f ⎠
+G. f 
 
-∑ ⎜⎜ 0,92f ⎟⎟ ⋅ f 2 + ∑ ⎜⎜ B f ⎟⎟
+  0,92f   f 2    B f 
 
-100 kHz ⎝
+100 kHz 
 
-⎠
+
 
-⎛ Ef ⎞
-⎟⎟
+ Ef 
+
 10 MHz
-P, f ⎠
+P, f 
 
 2
 
 durata
 dell’impulso
 
-⎛ Hf ⎞
-⎟⎟
-∑ ⎜⎜
-10 MHz ⎝ H P , f ⎠
+ Hf 
+
+ 
+10 MHz  H P , f 
 
 2
 
 durata
 dell’impulso
 
-⎛ Bf ⎞
-⎟⎟
+ Bf 
+
 10 M Hz
-P, f ⎠
+P, f 
 
 2
 
 durata
 dell’impulso
 
-⎛ IK, f ⎞
+ IK, f 
 
 2
 
@@ -1709,23 +1709,23 @@ dell’impulso
 
 300 GHz
 
-∑ ⎜⎜⎝ E
+  E
 
 300 GHz
 
 300 GHz
 
-∑ ⎜⎜⎝ B
+  B
 
 110 MHz
 
-∑ ⎜⎝ 45 ⎟⎠
+  45 
 
 10 MHz
 
 110 MHz
 
-∑
+
 1Hz
 
 I B, f
@@ -1739,7 +1739,7 @@ a Sono determinanti i valori efficaci più elevati (art. 14 cpv. 5).
 
 10 MHz
 
-+
+
 
 H G, f
 
@@ -1747,15 +1747,15 @@ BG , f
 
 Ef
 
->1MHz
+1MHz
 
 Hf
 
 Bf
 
-∑
+
 
-+
+
 
 –a
 
