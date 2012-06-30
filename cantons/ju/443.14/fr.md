@@ -3,183 +3,107 @@ jurisdiction: "JU"
 number: "443.14"
 title: "Ordonnance concernant l'encouragement de la création audiovisuelle"
 lang: "fr"
-version: "1991-01-15"
-source: "https://www.lexfind.ch/tolv/46441/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/46445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8705"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-443.14
+Ordonnance concernant l'encouragement de la création audiovisuelle
 
-Ordonnance
-concernant l'encouragement de la création audiovisuelle
 du 23 octobre 1990
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 42 de la Constitution cantonale1),
-vu l'article 4, lettre b, de la loi du 9 novembre 1978 sur l'encouragement
-des activités culturelles2),
+
+vu l'article 42 de la Constitution cantonale[^1],
+
+vu l'article 4, lettre b, de la loi du 9 novembre 1978 sur l'encouragement des activités culturelles[^2],
+
 arrête :
-But
 
-Article premier L'Etat encourage la création audiovisuelle.
+###### Article premier But
 
-Autorités
+L'Etat encourage la création audiovisuelle.
 
-Art. 2 1 Les affaires relatives à l'encouragement de la création
-audiovisuelle sont du ressort du Département de l'Education3).
-2
+###### Art. 2 Autorités
 
-Celui-ci est secondé, à titre consultatif, par la commission pour
-l'encouragement de la création audiovisuelle, qui lui soumet ses
-propositions et le conseille sur les objets d'une certaine importance
-(subventions, diffusions, etc.).
-3
+<sup>1</sup> Les affaires relatives à l'encouragement de la création audiovisuelle sont du ressort du Département de l'Education[^3].
 
-Les compétences financières du Parlement et du Gouvernement sont
-réservées. Les prestations sont accordées dans les limites des crédits
-accordés par le Parlement ou d'autres moyens financiers disponibles
-(produits de fonds, fondation, etc.).
-Commission
+<sup>2</sup> Celui-ci est secondé, à titre consultatif, par la commission pour l'encouragement de la création audiovisuelle, qui lui soumet ses propositions et le conseille sur les objets d'une certaine importance (subventions, diffusions, etc.).
 
-1
-Art. 3
-La commission pour l'encouragement de la création
-audiovisuelle se compose de sept membres nommés par le
-Gouvernement, dont :
+<sup>3</sup> Les compétences financières du Parlement et du Gouvernement sont réservées. Les prestations sont accordées dans les limites des crédits accordés par le Parlement ou d'autres moyens financiers disponibles (produits de fonds, fondation, etc.).
 
-a) un représentant du Département de l'Education3);
-b) un représentant de la SRT-JU;
-c) un représentant du Conseil consultatif des Jurassiens de l'extérieur;
-d) un représentant de l'Association jurassienne d'animation culturelle.
-2
+###### Art. 3 Commission
 
-Le président de la commission est désigné par le Gouvernement.
+<sup>1</sup> La commission pour l'encouragement de la création audiovisuelle se compose de sept membres nommés par le Gouvernement, dont :
 
-3
+- a) un représentant du Département de l'Education[^3];
+- b) un représentant de la SRT-JU;
+- c) un représentant du Conseil consultatif des Jurassiens de l'extérieur;
+- d) un représentant de l'Association jurassienne d'animation culturelle.
 
-Elle délibère valablement quand quatre de ses membres au moins sont
-présents.
-4
+<sup>2</sup> Le président de la commission est désigné par le Gouvernement.
 
-Ses décisions sont prises à la majorité des voix; le président vote et, en
-cas d'égalité des voix, départage.
+<sup>3</sup> Elle délibère valablement quand quatre de ses membres au moins sont présents.
 
-1
+<sup>4</sup> Ses décisions sont prises à la majorité des voix; le président vote et, en cas d'égalité des voix, départage.
 
-443.14
+<sup>5</sup> La commission se réunit en séance ordinaire au moins deux fois durant l'exercice annuel.
 
-5
+###### Art. 4 Durée des fonctions
 
-La commission se réunit en séance ordinaire au moins deux fois durant
-l'exercice annuel.
-Durée des
-fonctions
+<sup>1</sup> La durée des fonctions des membres de la commission correspond à celle de la législature.[^4]
 
-Art. 4 1 La durée des fonctions des membres de la commission est de
-quatre ans.
-2
+<sup>2</sup> Un membre qui a accompli deux périodes complètes est tenu de se retirer sauf s'il s'agit de représentants de l'Etat.
 
-Un membre qui a accompli deux périodes complètes est tenu de se
-retirer sauf s'il s'agit de représentants de l'Etat.
-3
+<sup>3</sup> Le secrétariat de la commission est assuré par le délégué aux affaires culturelles.
 
-Le secrétariat de la commission est assuré par le délégué aux affaires
-culturelles.
-Tâches de la
-commission
+###### Art. 5 Tâches de la commission
 
-Art. 5 1 La commission a notamment pour tâches d'encourager l'activité
-créatrice dans le domaine de l'audiovisuel et de soutenir la diffusion de la
-production jurassienne en matière d'audiovisuel.
-2
+<sup>1</sup> La commission a notamment pour tâches d'encourager l'activité créatrice dans le domaine de l'audiovisuel et de soutenir la diffusion de la production jurassienne en matière d'audiovisuel.
 
-Elle préavise de même à l'intention du Gouvernement les demandes de
-subventions pour la création, l'édition et la réédition d'oeuvres musicales.
-3
+<sup>2</sup> Elle préavise de même à l'intention du Gouvernement les demandes de subventions pour la création, l'édition et la réédition d'oeuvres musicales.
 
-Elle est également chargée de faire ses propositions au Gouvernement
-en vue de l'attribution du prix de la meilleure émission.
-4
+<sup>3</sup> Elle est également chargée de faire ses propositions au Gouvernement en vue de l'attribution du prix de la meilleure émission.
 
-Lorsque les circonstances s'y prêtent, la commission collabore avec les
-associations ou organes ayant des buts et des tâches similaires.
-Prix de la
-meilleure
-émission
+<sup>4</sup> Lorsque les circonstances s'y prêtent, la commission collabore avec les associations ou organes ayant des buts et des tâches similaires.
 
-Art. 6 1 Le prix de la meilleure émission est décerné au moins une fois
-par législature. Il a pour but de récompenser, dans les domaines de la
-fiction et du documentaire, une émission de radio, de télévision, un film
-cinématographique, en première diffusion, digne d'intérêt et qui constitue
-une création permettant de contribuer à l'illustration du Jura historique.
-2
+###### Art. 6 Prix de la meilleure émission
 
-Le prix consiste en l'attribution d'une distinction et d'une prime d'un
-montant d'au moins 2 000 francs.
-Règlement
+<sup>1</sup> Le prix de la meilleure émission est décerné au moins une fois par législature. Il a pour but de récompenser, dans les domaines de la fiction et du documentaire, une émission de radio, de télévision, un film cinématographique, en première diffusion, digne d'intérêt et qui constitue une création permettant de contribuer à l'illustration du Jura historique.
 
-Art. 7 1 Le règlement du prix de la meilleure émission, élaboré par la
-commission, est soumis au Gouvernement pour approbation.
-2
+<sup>2</sup> Le prix consiste en l'attribution d'une distinction et d'une prime d'un montant d'au moins 2 000 francs.
 
-Il définit les conditions d'attribution du prix en fonction, notamment, des
-critères suivants :
-−
-−
-−
-−
+###### Art. 7 Règlement
 
-esthétique (forme);
-qualité informative (fonds);
-originalité (choix du sujet et façon de le traiter);
-contribution à la compréhension des problèmes propres au Jura
-historique.
+<sup>1</sup> Le règlement du prix de la meilleure émission, élaboré par la commission, est soumis au Gouvernement pour approbation.
 
-2
+<sup>2</sup> Il définit les conditions d'attribution du prix en fonction, notamment, des critères suivants :
 
-443.14
+-  esthétique (forme);
+-  qualité informative (fonds);
+-  originalité (choix du sujet et façon de le traiter);
+-  contribution à la compréhension des problèmes propres au Jura historique.
 
-Indemnités
+###### Art. 8 Indemnités
 
-Art. 8 Les membres de la commission sont indemnisés conformément à
-l'ordonnance du 11 novembre 1980 concernant les indemnités
-journalières et de déplacement des membres de commissions
-cantonales4).
+Les membres de la commission sont indemnisés conformément à l'ordonnance du 11 novembre 1980 concernant les indemnités journalières et de déplacement des membres de commissions cantonales[^5].
 
-Secret de
-fonction
+###### Art. 9 Secret de fonction
 
-Art. 9 Les membres de la commission sont soumis au secret de fonction
-tel que défini par l'article 25 de la loi du 26 octobre 1978 sur le statut des
-magistrats, fonctionnaires et employés de la République et Canton du
-Jura5).
+Les membres de la commission sont soumis au secret de fonction tel que défini par l'article 25 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura[^6].
 
-Entrée en
-vigueur
+###### Art. 10 Entrée en vigueur
 
-Art. 10 La présente ordonnance entre en vigueur le vigueur 1er
-décembre 1990.
+La présente ordonnance entre en vigueur le 1er décembre 1990.
+
 Delémont, le 23 octobre 1990
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier : Joseph Boinay
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : François Mertenat Le chancelier : Joseph Boinay
 
-1)
-2)
-3)
-
-4)
-5)
-
-RSJU 101
-RSJU 443.1
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
-(RSJU 172.111)
-RSJU 172.356
-RSJU 173.11
-
-3
+[^1]: RSJU 101
+[^2]: RSJU 443.1
+[^3]: Nouvelle dénomination selon le décret d'organisation du Gouvernement et de l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU 172.111)
+[^4]: Nouvelle teneur selon le ch. XV de l'ordonnance du 29 mai 2012 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+[^5]: RSJU 172.356
+[^6]: RSJU 173.11
