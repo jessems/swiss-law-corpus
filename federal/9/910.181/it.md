@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20120101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° gennaio 2012)
+del 22 settembre 1997 (Stato 1° luglio 2012)
 
 Il Dipartimento federale dell’economia1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -65,8 +65,8 @@ Introdotto dal n. I dell’O del DFE del 7 nov. 2001, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4292).
 6
-Nuova espressione giusta il n. I dell’O del DFE del 13 mar. 2001 (RU 2001 1322).
-Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del DFE del 13 mar. 2001, in vigore dal 1° apr. 2001
+(RU 2001 1322). Di detta mod. è tenuto conto in tutto il presente testo.
 7
 Nuovo testo giusta il n. I dell'O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6337).
@@ -203,8 +203,8 @@ Art. 4d15
 
 Introdotto dal n. I dell’O del DFE del 23 ago. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2508).
-Introdotto dal n. I dell’O del DFE del 23 ago. 2000 (RU 2000 2508 ).Nuovo testo giusta il
-n. I dell'O del DFE del 1° dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 5975).
+Introdotto dal n. I dell’O del DFE del 23 ago. 2000 (RU 2000 2508 ). Nuovo testo giusta
+il n. I dell'O del DFE del 1° dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 5975).
 RS 916.307.1
 Applicabile fino al 31 dic. 2012.
 Introdotto dal n. I dell’O del DFE del 23 ago. 2000, in vigore dal 1° gen. 2001
@@ -2236,8 +2236,9 @@ delle O del DFE del 26 nov. 2003 (RU 2003 5357), del 10 nov. 2004 (RU 2004 4895)
 dai n. I delle O del DFE del 9 giu. 2006 (RU 2006 2491), del 2 nov. 2006 (RU 2006
 5165), del 26 mag. 2008 (RU 2008 2907), dal n. II dell’O del DFE del 1° mag. 2009
 (RU 2009 2577), dal n. II cpv. 2 dell'O del DFE del 18 nov. 2009 (RU 2009 6337), dal n.
-II dell'O del DFE del 25 mag. 2011 (RU 2011 2369) e dal n. III dell'O del DFE del
-1° dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 5975).
+II dell'O del DFE del 25 mag. 2011 (RU 2011 2369), dal n. III dell'O del DFE del
+1° dic. 2011 (RU 2011 5975) e dal n. I dell'O del DFE del 23 mag. 2012, in vigore dal
+1° lug. 2012 (RU 2012 3427).
 
 31
 
@@ -2318,21 +2319,112 @@ Enti di certificazione:
 – Control Union Certifications, www.cuperu.com
 – Eco-LOGICA, www.eco-logica.com
 – Mayacert, www.mayacert.com
+– Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganaderia, www.protecnet.go.cr/SFE/Organica.htm
+
+Agricoltura biologica. O del DFE
+
+910.181
 
 6.
 
 Ente che rilascia il certificato di controllo: Ministerio de Agricultura y
 Ganadería.
 
-Agricoltura biologica. O del DFE
-
 7.
 
+Data di scadenza dell’inclusione: 30 giugno 2013.
+
+Giappone
+1.
+
+Prodotti:
+a. prodotti vegetali non trasformati, materiale vegetativo di moltiplicazione e sementi per la coltura;
+b. prodotti agricoli trasformati destinati all’uso alimentare composti
+essenzialmente di uno o più ingredienti di origine vegetale.
+
+2.
+
+Provenienza: i prodotti di cui al punto 1 lettera a e gli ingredienti ottenuti
+secondo i metodi di produzione biologica secondo il punto 1 lettera b devono
+provenire dal Giappone.
+
+3.
+
+Prescrizioni in materia di produzione: Japanese Agricultural Standard for
+Organic Plants (Notification No. 1605 of the MAFF of October 27, 2005) e
+Japanese Agricultural Standard for Organic Processed Foods (Notification
+No. 1606 of MAFF of October 27, 2005).
+
+4.
+
+Autorità competenti: Labelling and Standards Division, Food Safety and
+Consumer Affairs Bureau, Ministry of Agriculture, Forestry and Fisheries,
+www.maff.go.jp/j/jas/index.html sowie Food and Agricultural Materials
+Inspection Center (FAMIC), www.famic.go.jp.
+
+5.
+
+Enti di certificazione:
+– AFAS Certification Center Co. Ltd., www.afasseq.com
+– AINOU, www.ainou.or.jp/ainohtm/disclosure/nintei-kouhyou.htm
+– ASAC Axis’ System for Auditing and Certification and Association for
+Sustainable Agricultural Certification, www.axis-asac.net
+– Assistant Center of Certification and Inspection for Sustainability,
+www.accis.jp
+– Center for Eco-design Certification Co. Ltd,
+www.eco-de.co.jp/list.html
+– Center of Japan Organic Farmers Group, www.yu-ki.or.jp
+– Ecocert-QAI Japan Ltd., http://ecocert.qai.jp
+– Ehime Organic Agricultural Association,
+www12.ocn.ne.jp/~aiyuken/ninntei20110201.html
+– Environmentally Friendly Rice Network, www.epfnetwork.org/okome
+– Hiroshima Environment & Health Association,
+www.kanhokyo.or.jp/jigyo/jigyo_05A.html
+– Hyogo prefectural Organic Agriculture Society (HOAS),
+www.hyoyuken .org
+– Japan Certification Services, Inc.., www.pure-foods.co.jp
+– Japan Eco-system Farming Association, www.npo-jefa.com
+
+33
+
 910.181
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Agricoltura
+
+Japan Organic and Natural Foods Association,
+http://jona-japan.org/organic
+NPO Kagoshima Organic Agriculture Association, www.koaa.or.jp
+OCIA Japan, www.ocia-jp.com
+Ooita Prefecture Organic Agricultural Research Center,
+www.d-b.ne.jp/oitayuki
+Organic Certification Association, www.yuukinin.jimdo.com
+Organic Certification Organization Co. Ltd, www.oco45.net
+Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
+Overseas Merchandise Inspection Co. Ltd.,
+www.omicnet.com/index.html.en
+SGS Japan Incorporation., www.jp.sgs.com/ja/home_jp_v2.htm
+
+6.
+
+Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
+
+7.
 
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
 India
+
+34
+
 1.
 
 Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente
@@ -2371,17 +2463,30 @@ Enti di certificazione:
 www.iscoporganiccertification.com
 – Lacon Quality Certification Pvt. Ltd., www.laconindia.com
 – Natural Organic Certification Association, www.nocaindia.com
-– OneCert Asia Agri Certification Pvt. Ltd., www.onecertasia.in
-– Rajasthan Organic Certification Agency (ROCA),
+
+Agricoltura biologica. O del DFE
+
+–
+–
+–
+–
+–
+–
+–
+
+910.181
+
+OneCert Asia Agri Certification Pvt. Ltd., www.onecertasia.in
+Rajasthan Organic Certification Agency (ROCA),
 www.rajasthankrishi.gov.in/Departments/SeedCert/index_eng.asp
-– SGS India Pvt. Ltd., www.in.sgs.com
-– Tamil Nadu Organic Certification Department (TNOCD),
+SGS India Pvt. Ltd., www.in.sgs.com
+Tamil Nadu Organic Certification Department (TNOCD),
 www.tnocd.net
-– TUV India Pvt. Ltd.,
+TUV India Pvt. Ltd.,
 www.tuvindia.co.in/0_mngmt_sys_cert/orgcert.htm
-– Uttaranchal State Organic Certification Agency (USOCA),
+Uttaranchal State Organic Certification Agency (USOCA),
 www.organicuttarakhand.org/products_certification.htm
-– Vedic Organic Certification Agency, www.vediccertification.com
+Vedic Organic Certification Agency, www.vediccertification.com
 
 6.
 
@@ -2390,11 +2495,6 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 7.
 
 Data di scadenza dell’inclusione: 30 giugno 2014.
-33
-
-910.181
-
-Agricoltura
 
 Israele
 1.
@@ -2429,6 +2529,7 @@ www.ppis.moag.gov.il
 Enti di certificazione:
 – Agrior Ltd.-Organic Inspection & Certification, www.agrior.co.il
 – IQC Institute of Quality & Control, www.iqc.co.il
+– LAB-PATH Ltd., www.lab-path.co.il
 – Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
 – Secal Israel Inspection & Certification, www.skal.co.il
 
@@ -2439,11 +2540,13 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 7.
 
 Data di scadenza dell’inclusione: 30 giugno 2013.
+35
+
+910.181
+
+Agricoltura
 
 Nuova Zelanda
-
-34
-
 1.
 
 Prodotti:
@@ -2457,13 +2560,7 @@ conversione all’agricoltura biologica e i prodotti derivanti dalla loro trasfo
 2.
 
 Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti ottenuti
-secondo i metodi di produzione biologica dei prodotti di cui al numero 1 let-
-
-Agricoltura biologica. O del DFE
-
-910.181
-
-tera b devono essere prodotti in Nuova Zelanda o essere importati in Nuova
+secondo i metodi di produzione biologica dei prodotti di cui al numero 1 lettera b devono essere prodotti in Nuova Zelanda o essere importati in Nuova
 Zelanda:
 a. dalla Svizzera; o
 b. da un Paese terzo riconosciuto in virtù del presente allegato; o
@@ -2473,6 +2570,7 @@ alle informazioni fornite dall’autorità competente conformemente alle
 prescrizioni emanate dal MAF; a tale proposito possono essere importati soltanto gli ingredienti provenienti dall’agricoltura biologica, destinati a essere incorporati, nella misura del 5 % al massimo, nei prodotti
 di origine agricola che entrano a loro volta nella composizione dei prodotti della categoria definita al punto 1 lettera b preparati in Nuova
 Zelanda.
+
 3.
 
 Prescrizioni in materia di produzione: MAF Official Organic Assurance
@@ -2501,12 +2599,23 @@ Data di scadenza dell’inclusione: 30 giugno 2013.
 Stati membri della CE
 1.
 
+36
+
 Prodotti:
-a. prodotti agricoli vegetali e animali non trasformati nonché animali da
+
+Agricoltura biologica. O del DFE
+
+a.
+
+b.
+
+910.181
+
+prodotti agricoli vegetali e animali non trasformati nonché animali da
 reddito ai sensi dell’articolo 1 capoverso 1 lettera a dell’ordinanza
 sull’agricoltura biologica, esclusi i conigli e i prodotti non trasformati di
 conigli;
-b. prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza
+prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza
 sull’agricoltura biologica, esclusi i prodotti che contengono, nei loro ingredienti ottenuti secondo metodi di produzione biologica, prodotti di
 conigli prodotti nella CE.
 
@@ -2515,20 +2624,10 @@ conigli prodotti nella CE.
 Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti ottenuti
 secondo i metodi di produzione biologica dei prodotti di cui al numero 1 lettera b devono essere prodotti nella CE o essere importati nella CE:
 a. dalla Svizzera; o
-
-35
-
-910.181
-b.
-
-c.
-
-Agricoltura
-
-da un Paese terzo riconosciuto in virtù degli articoli 33 capoverso 2, 38
+b. da un Paese terzo riconosciuto in virtù degli articoli 33 capoverso 2, 38
 lettera d e 40 del regolamento (CE) n. 834/200755, in combinato disposto con l’allegato III del regolamento (CE) n. 1235/200856, a condizione
 che il riconoscimento valga per il pertinente prodotto; o
-da un Paese terzo, se un Paese membro della CE ha autorizzato la
+c. da un Paese terzo, se un Paese membro della CE ha autorizzato la
 commercializzazione del pertinente prodotto in virtù dell’articolo 19 del
 regolamento (CE) n. 1235/2008.
 
@@ -2556,19 +2655,32 @@ Certificato di controllo: non è necessario alcun certificato di controllo.
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
 Tunisia
+1.
 
 55
 
 56
 
-36
-
-1.
-
 Prodotti:
 a. prodotti vegetali non trasformati, materiale vegetativo di moltiplicazione e sementi per la coltura;
 b. prodotti agricoli trasformati destinati all’uso alimentare composti
 essenzialmente di uno o più ingredienti di origine vegetale.
+
+R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
+all’etichettatura dei prodotti biologici e che abroga il R (CEE) n. 2092/91, GU L 189 del
+20.7.2007 pag. 1; modificato da ultimo dal R (CE) n. 967/2008 del Consiglio del 29 sett.
+2008, GU L 264 del 3.10.2008, pag.1.
+R (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di applicazione
+del R n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti
+biologici dai paesi terzi, GU L 334 del 12.12.2008, pag. 25.
+
+37
+
+910.181
+
+38
+
+Agricoltura
 
 2.
 
@@ -2591,25 +2703,12 @@ Autorità competente: Direction générale de l’Agriculture Biologique (Minist
 Enti di certificazione:
 – BCS, www.bcs-oeko.com
 – Ecocert S.A. en Tunisie, www.ecocert.com
+– Institut National de la Normalisation et de la Propriété Intellectuelle
+(INNORPI), www.innorpi.tn
 – Istituto per la certificazione etica e ambientale (ICEA), www.icea.info
-
-R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
-all’etichettatura dei prodotti biologici e che abroga il R (CEE) n. 2092/91, GU L 189 del
-20.7.2007 pag. 1; modificato da ultimo dal R (CE) n. 967/2008 del Consiglio del 29 sett.
-2008, GU L 264 del 3.10.2008, pag.1.
-R (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di applicazione
-del R n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti
-biologici dai paesi terzi, GU L 334 del 12.12.2008, pag. 25.
-
-Agricoltura biologica. O del DFE
-
-–
-–
-
-910.181
-
-Istituto Mediterraneo di Certificazione IMC, www.imcert.it
-Lacon, www.lacon-institute.com
+– Istituto Mediterraneo di Certificazione IMC, www.imcert.it
+– Lacon, www.lacon-institute.com
+– Suolo e Salute, newsuoloesalute.it
 
 6.
 
@@ -2617,13 +2716,11 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2012
-
-37
+Data di scadenza dell’inclusione: 30 giugno 2013.
 
 910.181
 
-Agricoltura
+Agricoltura biologica. O del DFE
 
 Allegato 557
 (art. 4a cpv. 1)
@@ -2686,13 +2783,13 @@ RS 910.132.4
 
 58
 
-38
+39
 
-Agricoltura biologica. O del DFE
+910.181
 
 13
 
-910.181
+Agricoltura
 
 Pollame
 
@@ -2760,13 +2857,13 @@ Gli uccelli acquatici devono poter costantemente accedere a un corso d’acqua, 
 Il pollame deve avere accesso, per almeno un terzo della sua vita, ad aree
 d’uscita, per quanto le condizioni atmosferiche lo permettano.
 
-39
+40
 
-910.181
+Agricoltura biologica. O del DFE
 
 2
 
-Agricoltura
+910.181
 
 Alimentazione
 
@@ -2812,11 +2909,11 @@ sostanze ausiliarie per la lavorazione che servono alla fabbricazione degli
 alimenti per animali e certi prodotti usati nell’alimentazione animale non
 devono essere stati prodotti con l’impiego di organismi geneticamente modificati o di prodotti da essi derivati né contenere siffatti prodotti.
 
-40
+41
 
 910.181
 
-Agricoltura biologica. O del DFE
+Agricoltura
 
 Allegato 659
 (art. 4a cpv. 2)
@@ -2862,15 +2959,15 @@ Devono essere soddisfatte le esigenze di cui all’allegato 2 dell’ordinanza d
 59
 60
 
+42
+
 Introdotto dal n. II dell’O del DFE del 23 ago. 2000 (RU 2000 2508). Nuovo testo giusta
 n. I 2 dell’O del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5829).
 RS 910.132.4
 
-41
-
 910.181
 
-Agricoltura
+Agricoltura biologica. O del DFE
 
 Allegato 761
 (art. 4b)
@@ -2931,8 +3028,6 @@ per volatili
 62
 63
 
-42
-
 Vedi restrizioni al punto 34
 
 Introdotto dal n. II dell’O del DFE del 23 ago. 2000 (RU 2000 2508). Aggiornato dal n. II
@@ -2942,9 +3037,11 @@ dell’O del DFE del 7 nov. 2001, (RU 2002 228), dal n. I dell’O del DFE del 2
 RS 916.307.1
 RS 817.022.51
 
+43
+
 910.181
 
-Agricoltura biologica. O del DFE
+Agricoltura
 
 13
 
@@ -3034,13 +3131,13 @@ lattico, acido acetico, acido
 formico e acido priopionico sono
 autorizzati
 
-Vietate
+44
 
-43
+Vietate
 
 910.181
 
-Agricoltura
+Agricoltura biologica. O del DFE
 
 Deve essere autorizzata dall’organo
 di controllo
@@ -3136,13 +3233,13 @@ Vietati
 
 44
 
-44
-
 Vietati
 
-Agricoltura biologica. O del DFE
+45
 
 910.181
+
+Agricoltura
 
 5
 
@@ -3212,12 +3309,11 @@ coagulanti
 
 Autorizzate solo fonti naturali
 
-45
+46
+
+Agricoltura biologica. O del DFE
 
 910.181
-
-Agricoltura
-
 Allegato 864
 (art. 4c)
 
@@ -3295,8 +3391,6 @@ calce.
 64
 65
 
-46
-
 –
 
 prodotti a base di iodio per la disinfezione dei capezzoli;
@@ -3310,9 +3404,11 @@ L’elenco dei principi attivi notificati è ottenibile contro pagamento presso 
 notifica per i prodotti chimici, 3003 Berna, oppure può essere consultato gratuitamente
 all’indirizzo Internet www.cheminfo.ch
 
+47
+
 910.181
 
-Agricoltura biologica. O del DFE
+Agricoltura
 
 Allegato 966
 (art. 16b cpv. 1 e 16e)
@@ -3364,6 +3460,8 @@ commerciale del prodotto
 
 66
 
+48
+
 14. Quantitativo
 dichiarato nell’unità
 appropriata (chilogrammi, litri, ecc.)
@@ -3376,11 +3474,9 @@ mag. 2008 (RU 2008 2907), dal n. II dell’O del DFE del 1° mag. 2009 (RU 2009 
 dal n. II cpv. 2 dell’O del DFE del 18 nov. 2009 (RU 2009 6337) e dal n. II dell’O del
 DFE del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2369).
 
-47
-
 910.181
 
-Agricoltura
+Agricoltura biologica. O del DFE
 
 15. Dichiarazione dell’ente o dell’autorità di cui alla casella 1
 Si certifica che i prodotti indicati nella casella 12 sono stati ottenuti conformemente alle
@@ -3415,16 +3511,16 @@ Nome e firma del responsabile
 
 67
 
-48
-
 R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
 all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91,
 GU L 189 del 20.7.2007 pag. 1; modificato da ultimo dal R (CE) n. 967/2008 del
 Consiglio del 29 sett. 2008, GU L 264 del 3.10.2008, pag. 1.
 
+49
+
 910.181
 
-Agricoltura biologica. O del DFE
+Agricoltura
 
 Parte B: Estratto del certificato di controllo
 Confederazione Svizzera
@@ -3488,7 +3584,9 @@ Data:
 Nome e firma del responsabile
 Timbro dell’ente competente
 
-49
+50
+
+Agricoltura biologica. O del DFE
 
 910.181
 
@@ -3499,13 +3597,12 @@ Nome dell’impresa
 Data:
 Nome e firma del responsabile
 
-50
+51
+
+910.181
 
 Agricoltura
 
-Agricoltura biologica. O del DFE
-
-910.181
 Allegato 1068
 (art. 16i)
 
@@ -3514,21 +3611,26 @@ Nessuna registrazione per il momento
 
 68
 
+52
+
 Introdotto dal n. II cpv. 3 dell’O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5357).
 
-51
+Agricoltura biologica. O del DFE
 
 910.181
-
-Agricoltura
-
 Allegato 1169
 (art. 4d)
 
 69
 
-52
-
 Introdotto dal n. II cpv. 3 dell’O del DFE del 18 nov. 2009 (RU 2009 6337). Abrogato dal
 n. II cpv. 2 dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
+
+53
+
+910.181
+
+54
+
+Agricoltura

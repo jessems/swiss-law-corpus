@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20120101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EVD
 
 910.181
 
-vom 22. September 1997 (Stand am 1. Januar 2012)
+vom 22. September 1997 (Stand am 1. Juli 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 13 Absatz 3bis, 15 Absatz 2,
@@ -66,8 +66,8 @@ Eingefügt durch Ziff. I der V des EVD vom 7. Nov. 2001, in Kraft seit 1. Jan. 2
 Fassung gemäss Ziff. I der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4292).
 5
-Ausdruck gemäss Ziff. I der V des EVD vom 13. März 2001 (AS 2001 1322). Diese Änd.
-ist im gesamten Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V des EVD vom 13. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1322). Diese Änd. ist im gesamten Erlass berücksichtigt.
 6
 Fassung gemäss Ziff. I der V des EVD vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6337).
@@ -2172,8 +2172,9 @@ der V des EVD vom 25. Nov. 2002 (AS 2002 4292), Ziff. I der V des EVD vom 18. Ju
 vom 10. Nov. 2004 (AS 2004 4895), Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006
 2491), vom 2. Nov. 2006 (AS 2006 5165), vom 26. Mai 2008 (AS 2008 2907), Ziff. II der
 V des EVD vom 1. Mai 2009 (AS 2009 2577), Ziff. II Abs. 2 der V des EVD vom 18.
-Nov. 2009 (AS 2009 6337), Ziff. II der V des EVD vom 25. Mai 2011 (AS 2011 2369)
-und Ziff. III der V des EVD vom 1. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5975).
+Nov. 2009 (AS 2009 6337), Ziff. II der V des EVD vom 25. Mai 2011 (AS 2011 2369),
+Ziff. III der V des EVD vom 1. Dez. 2011 (AS 2011 5975) und Ziff. I der V des EVD
+vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3427).
 
 29
 
@@ -2250,6 +2251,11 @@ Zertifizierungsstellen:
 – Control Union Certifications, www.cuperu.com
 – Eco-LOGICA, www.eco-logica.com
 – Mayacert, www.mayacert.com
+– Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganaderia, www.protecnet.go.cr/SFE/Organica.htm
+
+Biologische Landwirtschaft. V des EVD
+
+910.181
 
 6.
 
@@ -2258,10 +2264,6 @@ Kontrollbescheinigungserteilende Stelle: Ministerio de Agricultura y Ganadería.
 7.
 
 Befristung der Aufnahme: bis zum 30. Juni 2013.
-
-Biologische Landwirtschaft. V des EVD
-
-910.181
 
 EG-Mitgliedstaaten
 
@@ -2306,14 +2308,6 @@ Zuständige Behörde: European Commission, Agriculture Directorate-General, Unit
 Zertifizierungsstellen:
 Nach Artikel 27 der Verordnung (EG) Nr. 834/2007 vorgesehene Kontrollstellen und -behörden
 
-6.
-
-Kontrollbescheinigung: Es ist keine Kontrollbescheinigung notwendig.
-
-7.
-
-Befristung der Aufnahme: Bis zum 30. Juni 2013.
-
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 967/2008 des Rates vom
@@ -2327,6 +2321,14 @@ Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 
 910.181
 
 Landwirtschaft
+
+6.
+
+Kontrollbescheinigung: Es ist keine Kontrollbescheinigung notwendig.
+
+7.
+
+Befristung der Aufnahme: Bis zum 30. Juni 2013.
 
 Indien
 
@@ -2422,6 +2424,7 @@ www.ppis.moag.gov.il
 Zertifizierungsstellen:
 – Agrior Ltd.-Organic Inspection & Certification, www.agrior.co.il
 – IQC Institute of Quality & Control, www.iqc.co.il
+– LAB-PATH Ltd., www.lab-path.co.il
 – Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
 – Secal Israel Inspection & Certification, www.skal.co.il
 
@@ -2432,6 +2435,86 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 7.
 
 Befristung der Aufnahme: Bis zum 30. Juni 2013.
+
+Japan
+1.
+
+Produkte:
+a. unverarbeitete pflanzliche Erzeugnisse und vegetatives Vermehrungsmaterial und Saatgut für den Anbau;
+b. für die Verwendung als Lebensmittel bestimmte verarbeitete landwirtschaftliche Erzeugnisse, die im Wesentlichen aus einer oder mehreren
+Zutaten pflanzlichen Ursprungs bestehen.
+
+2.
+
+Herkunft: Die Erzeugnisse unter Punkt 1 Buchstabe a und die aus biologischer Produktion stammenden Zutaten der Erzeugnisse unter Punkt 1 Buchstabe b müssen in Japan erzeugt worden sein.
+
+3.
+
+Produktionsvorschriften: Japanese Agricultural Standard for Organic Plants
+(Notification No. 1605 of the MAFF of October 27, 2005) sowie Japanese
+Agricultural Standard for Organic Processed Foods (Notification No. 1606
+of MAFF of October 27, 2005).
+33
+
+910.181
+
+34
+
+Landwirtschaft
+
+4.
+
+Zuständige Behörden: Labelling and Standards Division, Food Safety and
+Consumer Affairs Bureau, Ministry of Agriculture, Forestry and Fisheries,
+www.maff.go.jp/j/jas/index.html sowie Food and Agricultural Materials
+Inspection Center (FAMIC), www.famic.go.jp.
+
+5.
+
+Zertifizierungsstellen:
+– AFAS Certification Center Co. Ltd., www.afasseq.com
+– AINOU, www.ainou.or.jp/ainohtm/disclosure/nintei-kouhyou.htm
+– ASAC Axis’ System for Auditing and Certification and Association for
+Sustainable Agricultural Certification, www.axis-asac.net
+– Assistant Center of Certification and Inspection for Sustainability,
+www.accis.jp
+– Center for Eco-design Certification Co. Ltd,
+www.eco-de.co.jp/list.html
+– Center of Japan Organic Farmers Group, www.yu-ki.or.jp
+– Ecocert-QAI Japan Ltd., http://ecocert.qai.jp
+– Ehime Organic Agricultural Association,
+www12.ocn.ne.jp/~aiyuken/ninntei20110201.html
+– Environmentally Friendly Rice Network, www.epfnetwork.org/okome
+– Hiroshima Environment & Health Association,
+www.kanhokyo.or.jp/jigyo/jigyo_05A.html
+– Hyogo prefectural Organic Agriculture Society (HOAS),
+www.hyoyuken .org
+– Japan Certification Services, Inc.., www.pure-foods.co.jp
+– Japan Eco-system Farming Association, www.npo-jefa.com
+– Japan Organic and Natural Foods Association,
+http://jona-japan.org/organic
+– NPO Kagoshima Organic Agriculture Association, www.koaa.or.jp
+– OCIA Japan, www.ocia-jp.com
+– Ooita Prefecture Organic Agricultural Research Center,
+www.d-b.ne.jp/oitayuki
+– Organic Certification Association, www.yuukinin.jimdo.com
+– Organic Certification Organization Co. Ltd, www.oco45.net
+– Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
+– Overseas Merchandise Inspection Co. Ltd.,
+www.omicnet.com/index.html.en
+– SGS Japan Incorporation., www.jp.sgs.com/ja/home_jp_v2.htm
+
+6.
+
+Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
+
+7.
+
+Befristung der Aufnahme: bis zum 30. Juni 2013.
+
+Biologische Landwirtschaft. V des EVD
+
+910.181
 
 Neuseeland
 1.
@@ -2447,13 +2530,6 @@ oder tragen sollen, respektive deren Verarbeitungsprodukte.
 2.
 
 Herkunft: Die Erzeugnisse unter Punkt 1 Buchstabe a und die aus ökologischem Landbau stammenden Bestandteile der Erzeugnisse unter Punkt 1
-
-33
-
-910.181
-
-Landwirtschaft
-
 Buchstabe b müssen in Neuseeland erzeugt oder nach Neuseeland eingeführt
 worden sein:
 a. aus der Schweiz; oder
@@ -2462,6 +2538,7 @@ c. aus einem Drittland, dessen Produktions- und Kontrollvorschriften auf
 der Grundlage der Garantien und Informationen, die von der zuständigen Behörde des betreffenden Landes gemäss den vom MAF aufgestellten Vorschriften geliefert wurden, als dem MAF-Programm «Food
 Official Organic Assurance Programme» gleichwertig anerkannt worden sind. Nur die aus ökologischem Landbau stammenden Zutaten, die
 dazu bestimmt sind, mit einem Höchstanteil von 5 Prozent an den Erzeugnissen landwirtschaftlichen Ursprungs in den in Neuseeland aufbereiteten Erzeugnissen der Kategorie unter Punkt 1 Buchstabe b enthalten zu sein, dürfen eingeführt werden.
+
 3.
 
 Produktionsvorschriften: MAF Official Organic Assurance Programme
@@ -2487,9 +2564,15 @@ Forestry (MAF)
 
 Befristung der Aufnahme: bis zum 30. Juni 2013.
 
+35
+
+910.181
+
+Landwirtschaft
+
 Tunesien
 
-34
+36
 
 1.
 
@@ -2513,18 +2596,17 @@ le mode biologique.
 Zuständige Behörde: Direction générale de l’Agriculture Biologique
 (Ministère de l’Agriculture et de l’Environnement), www.agriportail.tn
 
-Biologische Landwirtschaft. V des EVD
-
-910.181
-
 5.
 
 Zertifizierungsstellen:
 – BCS, www.bcs-oeko.com
 – Ecocert S.A. en Tunisie, www.ecocert.com
+– Institut National de la Normalisation et de la Propriété Intellectuelle
+(INNORPI), www.innorpi.tn
 – Istituto per la certificazione etica e ambientale (ICEA), www.icea.info
 – Istituto Mediterraneo di Certificazione IMC, www.imcert.it
 – Lacon, www.lacon-institute.com
+– Suolo e Salute, newsuoloesalute.it
 
 6.
 
@@ -2532,14 +2614,11 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
 7.
 
-Befristung der Aufnahme: bis zum 30. Juni 2012.
+Befristung der Aufnahme: bis zum 30. Juni 2013.
 
-35
+Biologische Landwirtschaft. V des EVD
 
 910.181
-
-Landwirtschaft
-
 Anhang 556
 (Art. 4a Abs. 1)
 
@@ -2603,13 +2682,13 @@ SR 910.132.4
 
 57
 
-36
+37
 
-Biologische Landwirtschaft. V des EVD
+910.181
 
 13
 
-910.181
+Landwirtschaft
 
 Geflügel
 
@@ -2674,13 +2753,13 @@ Teich oder einem See, wenn die klimatischen Bedingungen dies gestatten.
 Geflügel muss während mindestens einem Drittel seines Lebens Zugang zu
 den Auslaufflächen haben, soweit die Witterungsbedingungen dies erlauben.
 
-37
+38
 
-910.181
+Biologische Landwirtschaft. V des EVD
 
 2
 
-Landwirtschaft
+910.181
 
 Fütterung
 
@@ -2721,11 +2800,11 @@ die vorgenannten Kategorien genannten Zwecke verwendet werden.
 Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung
 und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
 
-38
+39
 
 910.181
 
-Biologische Landwirtschaft. V des EVD
+Landwirtschaft
 
 Anhang 658
 (Art. 4a Abs. 2)
@@ -2773,16 +2852,16 @@ Die Anforderungen nach Anhang 2 der Ethoprogrammverordnung vom 25. Juni
 
 59
 
+40
+
 Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000 (AS 2000 2508). Fassung
 gemäss Ziff. I 2 der V des EVD vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5829).
 SR 910.132.4
 
-39
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des EVD
 
 Anhang 760
 (Art. 4b)
@@ -2841,8 +2920,6 @@ Keine tierischen Futterkomponenten
 61
 62
 
-40
-
 Definition nach der Verordnung des EDI
 vom 23. November 200562 über gentechnisch veränderte Lebensmittel
 
@@ -2856,9 +2933,11 @@ hiervor.
 SR 916.307.1
 SR 817.022.51
 
+41
+
 910.181
 
-Biologische Landwirtschaft. V des EVD
+Landwirtschaft
 
 2
 
@@ -2934,13 +3013,13 @@ qualitäten, ist der Einsatz von
 Ameisen-, Essig-, Propion- und
 Milchsäure erlaubt
 
-Verboten
+42
 
-41
+Verboten
 
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des EVD
 
 4
 
@@ -3041,11 +3120,11 @@ anregende Stoffe
 
 Nur natürliche Quellen erlaubt
 
-42
+43
 
 910.181
 
-Biologische Landwirtschaft. V des EVD
+Landwirtschaft
 
 53
 
@@ -3095,12 +3174,11 @@ und Gerinnungshilfsstoffe
 
 Nur natürliche Quellen erlaubt
 
-43
+44
+
+Biologische Landwirtschaft. V des EVD
 
 910.181
-
-Landwirtschaft
-
 Anhang 863
 (Art. 4c)
 
@@ -3178,8 +3256,6 @@ Kalk
 
 64
 
-44
-
 –
 
 Produkte auf Jodbasis als Zitzendesinfektionsmittel
@@ -3196,9 +3272,11 @@ Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikali
 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse
 www.cheminfo.ch abgerufen werden.
 
+45
+
 910.181
 
-Biologische Landwirtschaft. V des EVD
+Landwirtschaft
 
 Anhang 965
 (Art. 16c und 16f)
@@ -3253,6 +3331,8 @@ Verkehrsbezeichnung der Ware
 
 65
 
+46
+
 14. gemeldete Menge
 in entsprechenden
 Einheiten (Kilogramm, Liter usw.)
@@ -3264,11 +3344,9 @@ EVD vom 1. Mai 2009 (AS 2009 2577), Ziff. II Abs. 2 der V des EVD vom 18. Nov.
 2009 (AS 2009 6337) und Ziff. II der V des EVD vom 25. Mai 2011, in Kraft seit 1. Juli
 2011 (AS 2011 2369).
 
-45
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des EVD
 
 15. Erklärung der in Feld 1 angegebenen Stelle oder Behörde
 Hiermit wird bestätigt, dass die Produkte nach Feld 12 gemäss den Bestimmungen der
@@ -3301,16 +3379,16 @@ Name und Unterschrift der bevollmächtigten Person
 
 66
 
-46
-
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
 20.7.2007 S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 967/2008 des Rates vom
 29. Sept. 2008, ABl. L 264 vom 3.10.2008, S. 1.
 
+47
+
 910.181
 
-Biologische Landwirtschaft. V des EVD
+Landwirtschaft
 
 Teil B: Teilkontrollbescheinigung
 Schweizerische Eidgenossenschaft
@@ -3378,11 +3456,11 @@ Datum:
 Name und Unterschrift der bevollmächtigten Person
 Stempel der zuständigen Stelle
 
-47
+48
+
+Biologische Landwirtschaft. V des EVD
 
 910.181
-
-Landwirtschaft
 
 15. Erklärung des Empfängers der Partie
 Hiermit wird bestätigt, dass die Annahme der Partie gemäss Anhang 1 Ziffer 8.5
@@ -3391,11 +3469,11 @@ Name des Unternehmens
 Datum:
 Name und Unterschrift der bevollmächtigten Person
 
-48
+49
 
 910.181
 
-Biologische Landwirtschaft. V des EVD
+Landwirtschaft
 
 Anhang 1067
 (Art. 16i)
@@ -3405,21 +3483,26 @@ zur Zeit noch kein Eintrag
 
 67
 
+50
+
 Eingefügt durch Ziff. II Abs. 3 der V des EVD vom 26. Okt. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 5357).
 
-49
+Biologische Landwirtschaft. V des EVD
 
 910.181
-
-Landwirtschaft
-
 Anhang 1168
 
 68
 
-50
-
 Eingefügt durch Ziff. II Abs. 3 der V des EVD vom 18. Nov. 2009 (AS 2009 6337).
 Aufgehoben durch Ziff. II Abs. 2 der V des EVD vom 27. Nov. 2010, mit Wirkung seit
 1. Jan. 2011 (AS 2010 5863).
+
+51
+
+910.181
+
+52
+
+Landwirtschaft
