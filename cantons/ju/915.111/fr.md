@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "915.111"
 title: "Ordonnance sur la formation professionnelle en agriculture et en économie familiale"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/47735/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/47738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8988"
 format: "pdf"
 ---
@@ -62,9 +62,7 @@ Art. 4 1 Le Service de l'économie rurale surveille les activités des organisme
 chargés de la formation professionnelle agricole ou en économie familiale et
 des tâches de vulgarisation en agriculture ainsi que les activités de la
 commission de la formation professionnelle agricole et en économie familiale.
-2
-
-A cet effet :
+2 A cet effet :
 
 a) il préavise le budget des organismes chargés de la formation
 professionnelle et des tâches de vulgarisation en agriculture, dans les
@@ -93,40 +91,31 @@ de l'agriculture;
 e) des représentants des organes de la formation professionnelle d'autres
 cantons, en fonction des accords de collaboration à conclure avec ces
 derniers.
-2
+2 Les membres au sens de l'alinéa 1, lettres a, b et d, sont nommés par le
 
-Les membres au sens de l'alinéa 1, lettres a, b et d, sont nommés par le
-Gouvernement pour une durée de quatre ans.
-3
-
-La commission désigne son président et son vice-président.
-
+Gouvernement pour la législature.3)
+3 La commission désigne son président et son vice-président.
 4
 
 Les membres de la commission représentant l'économie familiale et
 l'agriculture doivent être titulaires d'un CFC ou d'une formation équivalente dans
 ces domaines.
-
 b) Fonctionnement
 
 Art. 6 1 La commission se réunit aussi souvent que les affaires l'exigent, mais
 au moins trois fois par année.
-2
+2 Elle est convoquée par le président ou à la demande de trois membres au
 
-Elle est convoquée par le président ou à la demande de trois membres au
 moins de la commission.
 
 2
 
 915.111
-3
+3 Les décisions sont prises à la majorité des votants; en cas d'égalité, la voix
 
-Les décisions sont prises à la majorité des votants; en cas d'égalité, la voix
 du président est prépondérante.
+4 Le secrétariat de la commission est assumé par les organismes chargés de la
 
-4
-
-Le secrétariat de la commission est assumé par les organismes chargés de la
 formation professionnelle agricole ou en économie familiale.
 c) Tâches
 
@@ -143,9 +132,8 @@ consultation des parties au contrat;
 d) elle statue sur l'imputation des stages;
 e) elle surveille les examens dans le cadre de la formation de base;
 f) elle désigne les experts aux examens.
-2
+2 Dans l'accomplissement de ses tâches, la commission peut faire appel aux
 
-Dans l'accomplissement de ses tâches, la commission peut faire appel aux
 services des organismes chargés de la formation professionnelle ou en
 économie familiale.
 CHAPITRE III : Voies de droit
@@ -177,8 +165,11 @@ Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
 
 RSJU 915.11
 RSJU 175.1
+Nouvelle teneur selon le ch. XXV de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 
 4
