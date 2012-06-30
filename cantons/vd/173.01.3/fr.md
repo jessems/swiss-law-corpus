@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/120460/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/120469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.05.2011 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 d'administration de l'ordre judiciaire
@@ -312,7 +312,7 @@ b) En matière de LP
 Art. 26
 1
 La Cour administrative décide de l'ouverture d'une enquête et prononce les peines disciplinaires envers les préposés et
-autres collaborateurs des offices des poursuites et faillites (art. 14 LP A et 9 LVLP B).
+autres collaborateurs des offices des poursuites et faillites (art. 14 LP Aet 9 LVLP B).
 Art. 27 2
 1
 
@@ -377,8 +377,8 @@ Examens professionnels
 La Cour administrative nomme, sur proposition des présidents des commissions concernées, les membres des
 commissions d'examens pour l'obtention des brevets d'avocat (art. 27, al. 1 LPAv A) , d'agent d'affaires breveté
 (art. 16 LPAg B) et de préposé aux poursuites et faillites (art. 10 LVLP C), ainsi que de l'autorisation de représenter ou
-d'assister professionnellement les parties conformément à l'article 27, alinéa 2 LP D (art. 5 du règlement sur les
-représentants professionnels autorisés E).
+d'assister professionnellement les parties conformément à l'article 27, alinéa 2 LP D(art. 5 du règlement sur les représentants
+professionnels autorisés E).
 2
 
 Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets ou l'autorisation mentionnés à
@@ -400,7 +400,7 @@ i.
 
 statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17ss LPAv A), au tableau des agents
 d'affaires brevetés (art. 22 LPAg B) et au tableau des représentants autorisés conformément à l'article 27,
-alinéa 2 LP C (art. 7 du règlement sur les représentants professionnels autorisés) ;
+alinéa 2 LP C(art. 7 du règlement sur les représentants professionnels autorisés) ;
 accorde l'autorisation préalable concernant les modalités du stage (art. 21, al. 2 LPAv) et statue sur les
 demandes d'admission aux examens (art. 26, al. 2bis à 4 LPAv) ;
 dresse la liste des organisations reconnues d'utilité publique (art. 31, al.2 LPAv) ;
@@ -426,7 +426,7 @@ b.
 
 des avocats stagiaires (art. 20 LPAv A) ;
 des agents d'affaires brevetés (art. 24 LPAg B) et des représentants autorisés conformément à l'article 27,
-alinéa 2 LP C (art. 6 du règlement sur les représentants professionnels autorisés D).
+alinéa 2 LP C(art. 6 du règlement sur les représentants professionnels autorisés D).
 
 Art. 38 2
 1
@@ -837,24 +837,24 @@ d'arrondissement ;
 les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil
 d'Etat et des associations du personnel (art. 15, al. 6 LPers-VD A).
 
-Art. 75
-Consultations préalables 1
+Art. 75 1, 4
 1
-Les vice-présidents des tribunaux d'arrondissement sont nommés sur préavis du premier président.
+
+Les vice-présidents et juges des tribunaux d'arrondissement sont nommés sur préavis du premier président.
+
 2
 
-Les juges des tribunaux d'arrondissement sont nommés sur préavis du premier président, après consultation du préfet et
-des députés de l'arrondissement par l'intermédiaire d'un représentant de chaque groupe du Grand Conseil.
+…
+
+Art. 76 4
+1
+
+Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix.
 
 173.01.3
 
 Organisation judiciaire
 
-Art. 76
-1
-
-Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix, après consultation du préfet et des
-députés du district par l'intermédiaire d'un représentant de chaque groupe du Grand Conseil.
 Art. 77 3
 1
 
@@ -937,7 +937,6 @@ Les chefs d'office adressent au secrétaire général pour le 15 janvier les tab
 
 Ils adressent à la Cour administrative pour le 25 janvier leur rapport annuel.
 
-173.01.3
 Art. 89
 Activités accessoires et charges publiques (art. 28 et 55)
 1
@@ -948,6 +947,8 @@ incompatible avec la fonction.
 
 La Cour administrative, respectivement le secrétaire général, peuvent interdire l'activité accessoire si elle est incompatible
 avec la fonction du collaborateur ou la subordonner à certaines conditions conformément à l'article 127 RLPers-VD A.
+
+173.01.3
 3
 
 Les collaborateurs de l'ordre judiciaire doivent obtenir l'autorisation de la Cour administrative, respectivement du
@@ -1035,11 +1036,6 @@ Art. 96a
 Siège du Tribunal des baux 2
 1
 Le Tribunal des baux a son siège à Lausanne (art. 3, al. 1 LJB A).
-
-173.01.3
-
-Organisation judiciaire
-
 Art. 96b
 Greffiers 2
 1
@@ -1051,6 +1047,10 @@ c.
 de veiller à la bonne tenue des procès-verbaux d'audience ;
 de viser et signer, cas échéant, les actes de procédure, pièces ou expédition de jugements ;
 de rédiger les jugements.
+
+173.01.3
+
+Organisation judiciaire
 
 Chapitre V
 
@@ -1070,7 +1070,7 @@ Tableau des modifications ( RAOJ )
 173.01.3
 
 en vigueur
-Etat au 01.05.2011
+Etat au 01.01.2013
 
 Règlement d'administration de l'ordre judiciaire (RAOJ)
 
@@ -1235,14 +1235,55 @@ Alinéa(s)
 2
 1
 
+173.01.3-05
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Abrogation
 Modification
 
+(RA/FAO 14.12.2012)
+
 historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 14.12.2012)
+
+bloc le 20.11.2012
+Actes liés
+Art.
+9
+36
+
+Alinéa(s)
+3
+1 a,d,e,g,h
+
+En vigueur le
+
+Etat
+Abrogation
+Modification
+
+historique
+historique
+
+36
+61
+
+1 f,i
+1f
+
+Abrogation
+Modification
+
 historique
 historique
 
