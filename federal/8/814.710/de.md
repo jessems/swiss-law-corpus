@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV)"
 short: "NISV"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20090901-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.710
 
 (NISV)
-vom 23. Dezember 1999 (Stand am 1. September 2009)
+vom 23. Dezember 1999 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12 Absatz 2, 13 Absatz 1, 16 Absatz 2, 38 Absatz 3 und
@@ -65,10 +65,6 @@ c.
 von militärischen Anlagen, soweit die Strahlung auf Angehörige der Armee
 einwirkt;
 
-d.
-
-von elektrischen Geräten wie Mikrowellenöfen, Kochherden, Elektrowerkzeugen oder Mobiltelefonen.
-
 AS 2000 213
 1
 SR 814.01
@@ -81,8 +77,11 @@ die V vom 17. Okt. 2001 (SR 812.213).
 1
 
 814.710
+d.
 
 Schutz des ökologischen Gleichgewichts
+
+von elektrischen Geräten wie Mikrowellenöfen, Kochherden, Elektrowerkzeugen oder Mobiltelefonen.
 
 3 Sie regelt auch nicht die Begrenzung der Einwirkungen von Strahlung auf elektri-
 
@@ -145,9 +144,6 @@ erzeugte Strahlung.
 
 mit einer Spannungsquelle verbundenes, leitfähiges Objekt berührt, das durch ein
 elektrisches oder magnetisches Feld aufgeladen wird.
-8 Induzierter Körperableitstrom ist der elektrische Strom, der von einem in einem
-
-elektrischen Feld stehenden Menschen gegen die Erde abfliesst, ohne dass ein leitfähiges Objekt berührt wird.
 
 4
 
@@ -156,10 +152,13 @@ elektrischen Feld stehenden Menschen gegen die Erde abfliesst, ohne dass ein lei
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 3565).
 
-Nichtionisierender Strahlung
+Nichtionisierende Strahlung
 
 814.710
 
+8 Induzierter Körperableitstrom ist der elektrische Strom, der von einem in einem
+
+elektrischen Feld stehenden Menschen gegen die Erde abfliesst, ohne dass ein leitfähiges Objekt berührt wird.
 9 Die äquivalente Strahlungsleistung (ERP) ist die einer Antenne zugeführte Sende-
 
 leistung, multipliziert mit dem Antennengewinn in Hauptstrahlrichtung, bezogen auf
@@ -200,6 +199,12 @@ Art. 6
 Wird eine neue Anlage nach ihrer Inbetriebnahme im Sinne von Anhang 1 geändert,
 so gelten die Vorschriften über die Emissionsbegrenzung bei neuen Anlagen.
 
+3
+
+814.710
+
+Schutz des ökologischen Gleichgewichts
+
 3. Abschnitt: Besondere Vorschriften für alte Anlagen
 Art. 7
 
@@ -208,13 +213,6 @@ Sanierungspflicht
 1 Die Behörde sorgt dafür, dass alte Anlagen, die den Anforderungen der Artikel 4
 
 und 5 nicht entsprechen, saniert werden.
-
-3
-
-814.710
-
-Schutz des ökologischen Gleichgewichts
-
 2 Sie erlässt die erforderlichen Verfügungen und legt darin die Sanierungsfrist nach
 
 Artikel 8 fest. Notfalls verfügt sie für die Dauer der Sanierung Betriebseinschränkungen oder die Stilllegung der Anlage.
@@ -262,7 +260,14 @@ Der Inhaber einer Anlage ist verpflichtet, der Behörde auf Verlangen die für d
 Vollzug erforderlichen Auskünfte, namentlich Angaben nach Artikel 11 Absatz 2, zu
 erteilen. Nötigenfalls hat er Messungen oder andere Abklärungen durchzuführen
 oder zu dulden.
+
+4
+
+Nichtionisierende Strahlung
+
 Art. 11
+
+814.710
 
 Meldepflicht
 
@@ -270,13 +275,6 @@ Meldepflicht
 
 der für die Bewilligung zuständigen Behörde ein Standortdatenblatt einreichen,
 bevor die Anlage neu erstellt, an einen andern Standort verlegt, am bestehenden
-
-4
-
-Nichtionisierender Strahlung
-
-814.710
-
 Standort ersetzt oder im Sinne von Anhang 1 geändert wird. Ausgenommen sind
 elektrische Hausinstallationen (Anh. 1 Ziff. 4).5
 2 Das Standortdatenblatt muss enthalten:
@@ -317,6 +315,10 @@ Mess- und Berechnungsmethoden.
 
 oder geänderten Anlagen überschritten, so misst die Behörde periodisch die von diesen Anlagen erzeugte Strahlung oder lässt diese messen. Sie kontrolliert innert sechs
 Monaten nach der Inbetriebnahme, ob:
+
+5
+6
+
 a.
 
 die der Verfügung zugrunde liegenden Angaben über den Betrieb zutreffen;
@@ -325,18 +327,6 @@ und
 b.
 
 die verfügten Anordnungen befolgt werden.
-
-3. Kapitel: Immissionen
-Art. 13
-
-Geltung der Immissionsgrenzwerte
-
-1 Die Immissionsgrenzwerte nach Anhang 2 müssen überall eingehalten sein, wo
-
-sich Menschen aufhalten können.
-
-5
-6
 
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 3565).
@@ -350,6 +340,14 @@ wurde im ganzen Text vorgenommen.
 
 Schutz des ökologischen Gleichgewichts
 
+3. Kapitel: Immissionen
+Art. 13
+
+Geltung der Immissionsgrenzwerte
+
+1 Die Immissionsgrenzwerte nach Anhang 2 müssen überall eingehalten sein, wo
+
+sich Menschen aufhalten können.
 2 Sie gelten nur für Strahlung, die gleichmässig auf den ganzen menschlichen Körper
 
 einwirkt.
@@ -388,6 +386,12 @@ Bauzonen dürfen nur dort ausgeschieden werden, wo die Anlagegrenzwerte nach
 Anhang 1 von bestehenden und raumplanungsrechtlich festgesetzten geplanten
 Anlagen eingehalten sind oder mit planerischen oder baulichen Massnahmen eingehalten werden können.
 
+6
+
+Nichtionisierende Strahlung
+
+814.710
+
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 17
@@ -400,12 +404,6 @@ Art. 18
 Vollzug durch den Bund
 
 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
-6
-
-Nichtionisierender Strahlung
-
-814.710
-
 sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der Kantone
 gilt Artikel 41 Absätze 2 und 4 des Gesetzes; gesetzliche Geheimhaltungspflichten
 bleiben vorbehalten.
@@ -437,18 +435,13 @@ Art. 209
 Anlagen, die vor Inkrafttreten der Änderung vom 1. Juli 2009 rechtskräftig bewilligt
 waren und den Anforderungen nach Artikel 4 und 5 entsprachen, müssen die Bestimmungen nach Anhang 1 einhalten, sobald sie ersetzt, an einen andern Standort
 verlegt oder im Sinne von Anhang 1 geändert werden.
-Art. 21
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Februar 2000 in Kraft.
 
 7
 8
 9
 
 Eingefügt durch Anhang 2 Ziff. 12 der V vom 21. Mai 2008 über Geoinformation,
-in Kraft seit 1. Juli 2008 (SR 510.620).
+in Kraft seit 1. Juli 2008 (AS 2008 2809).
 SR 510.620
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 3565).
@@ -456,8 +449,19 @@ Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
 7
 
 814.710
+Art. 21
 
 Schutz des ökologischen Gleichgewichts
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Februar 2000 in Kraft.
+
+8
+
+814.710
+
+Nichtionisierende Strahlung
 
 Anhang 110
 (Art. 4, 6, 8 Abs. 1, 9, 11, 12 und 16)
@@ -505,6 +509,18 @@ Nahbereiche berühren oder überlappen.
 
 erzeugte magnetische Flussdichte den Anlagegrenzwert überschreitet. Massgebend
 sind die Ströme nach Ziffer 13 Absätze 2 und 3 und die optimierte Phasenbelegung.
+
+10
+
+Bereinigt gemäss Ziff. IV 34 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts (AS 2007 4477), Ziff. I der V vom 1. Juli 2009 (AS 2009 3565) und Beilage 2 Ziff. II 6 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+
+9
+
+814.710
+
+Schutz des ökologischen Gleichgewichts
+
 7 Das Leitungstrassee ist der Bereich unter einer Freileitung oder über einer erdver-
 
 legten Kabelleitung. Es wird seitlich durch die äussersten Phasenleiter begrenzt.
@@ -512,19 +528,7 @@ legten Kabelleitung. Es wird seitlich durch die äussersten Phasenleiter begrenz
 
 Leiteranordnung, der Phasenbelegung oder des massgebenden Betriebszustandes.
 
-10
-
-8
-
-Bereinigt gemäss Ziff. IV 34 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts (AS 2007 4477) und Ziff. I der V vom 1. Juli 2009, in Kraft seit
-1. Sept. 2009 (AS 2009 3565).
-
-Nichtionisierender Strahlung
-
 13
-
-814.710
 
 Massgebender Betriebszustand
 
@@ -535,8 +539,7 @@ stränge mit den massgebenden Strömen in der am häufigsten vorkommenden Kombin
 
 a.
 
-für Freileitungen: der nach dem Stand der Technik berechnete maximal
-zulässige Dauerstrom bei 40 °C Umgebungstemperatur und 0.5 m/s Windgeschwindigkeit;
+für Freileitungen: der nach dem Stand der Technik berechnete maximal zulässige Dauerstrom bei 40 °C Umgebungstemperatur und 0.5 m/s Windgeschwindigkeit;
 
 b.
 
@@ -564,7 +567,9 @@ Neue Anlagen
 licher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
 
-16
+11
+
+10
 
 a.
 
@@ -577,23 +582,21 @@ alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
 Standort, eine andere Leiteranordnung, die Verkabelung oder Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar sind,
 getroffen wurden.
 
+International Standard IEC 60287, Electric cables – Calculation of the current rating.
+Bezugsquelle: Electrosuisse (www.electrosuisse.ch)
+
+Nichtionisierende Strahlung
+
+16
+
+814.710
+
 Alte Anlagen
 
 1 Überschreitet die von einer alten Anlage erzeugte Strahlung im massgebenden
 
 Betriebszustand an Orten mit empfindlicher Nutzung den Anlagegrenzwert, so ist
 die Phasenbelegung, soweit dies technisch und betrieblich möglich ist, so zu optimieren, dass die magnetische Flussdichte an diesen Orten minimiert wird.
-11
-
-International Standard IEC 60287, Electric cables – Calculation of the current rating.
-Bezugsquelle: Electrosuisse (www.electrosuisse.ch)
-
-9
-
-814.710
-
-Schutz des ökologischen Gleichgewichts
-
 2 Die Sanierungsfrist nach Artikel 8 Absatz 1 beträgt höchstens drei Jahre.
 
 17
@@ -641,19 +644,20 @@ Neue und alte Anlagen
 1 Neue und alte Anlagen müssen im massgebenden Betriebszustand an Orten mit
 
 empfindlicher Nutzung den Anlagegrenzwert einhalten.
+
+11
+
+814.710
+
+Schutz des ökologischen Gleichgewichts
+
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass
 
 alle Massnahmen zur Begrenzung der Strahlung, wie ein anderer Standort oder
 Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar
 sind, getroffen wurden.
 
-10
-
-Nichtionisierender Strahlung
-
 26
-
-814.710
 
 Änderung alter Anlagen
 
@@ -703,16 +707,17 @@ empfindlicher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass
 
 alle Massnahmen zur Begrenzung der Strahlung, wie ein anderer Standort oder
-Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar
-sind, getroffen wurden.
 
-11
+12
+
+Nichtionisierende Strahlung
 
 814.710
 
-36
+Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar
+sind, getroffen wurden.
 
-Schutz des ökologischen Gleichgewichts
+36
 
 Änderung alter Anlagen
 
@@ -736,6 +741,10 @@ Neue Anlagen
 
 Neue Hausinstallationen sind nach dem anerkannten Stand der Technik auszuführen.
 Insbesondere müssen folgende Massnahmen ergriffen werden:
+
+5
+51
+
 a.
 
 Speiseleitungen ab Verteiltafeln sind möglichst sternförmig anzuordnen.
@@ -748,9 +757,6 @@ c.
 
 Hauptverteilsysteme dürfen nicht in der Nähe des Schlafbereichs eingerichtet werden.
 
-5
-51
-
 Eisenbahnen und Strassenbahnen
 Geltungsbereich
 
@@ -761,24 +767,24 @@ Wechselstrom betrieben werden.
 
 Begriffe
 
-1 Eine Anlage umfasst die Fahrleitungsanlage nach Artikel 3 der Verordnung vom
+1 Eine Anlage umfasst die Fahrleitungsanlage sowie die Bahnrückstrom- und Er-
 
-5. Dezember 199413 über elektrische Anlagen von Bahnen sowie die Traktionsstromrückleiter.
+dungsanlage nach Anhang 4 der Eisenbahnverordnung vom 23. November 198313.
 2 Als Änderung einer Anlage gilt der Ausbau auf mehr Spuren.
 
 12
 13
 
-12
-
 SR 734.0
-SR 734.42
+SR 742.141.1
 
-Nichtionisierender Strahlung
+13
+
+814.710
 
 53
 
-814.710
+Schutz des ökologischen Gleichgewichts
 
 Massgebender Betriebszustand
 
@@ -789,7 +795,7 @@ Als massgebender Betriebszustand gilt der fahrplanmässige Betrieb mit Personenu
 Anlagegrenzwert
 
 Der Anlagegrenzwert für den Effektivwert der magnetischen Flussdichte beträgt
-1 μT, gemessen als Mittelwert während 24 Stunden.
+1 T, gemessen als Mittelwert während 24 Stunden.
 
 55
 
@@ -799,6 +805,8 @@ Neue Anlagen
 
 licher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
+
+56
 
 a.
 
@@ -810,8 +818,6 @@ b.
 alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
 Standort oder Abschirmungen, die technisch und betrieblich möglich und
 wirtschaftlich tragbar sind, getroffen wurden.
-
-56
 
 Alte Anlagen
 
@@ -828,35 +834,35 @@ Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzungen nach Ziffer 55
 Absatz 2 erfüllt sind.
 
 6
+61
 
 Sendeanlagen für Mobilfunk und drahtlose
 Teilnehmeranschlüsse
 Geltungsbereich
 
-61
-
 1 Die Bestimmungen dieser Ziffer gelten für Sendeanlagen für zellularen Mobilfunk
 
 und Sendeanlagen für drahtlose Teilnehmeranschlüsse; ausgenommen sind:
+
+14
+
+Nichtionisierende Strahlung
+
+814.710
+
 a.
 
 Richtfunkantennen;
 
-13
-
-814.710
-
-Schutz des ökologischen Gleichgewichts
-
 b.
 
 Sendeantennen, die im massgebenden Betriebszustand nach Ziffer 63 eine
-äquivalente ERP von 6 W oder weniger aufweisen, im Inneren eines Gebäudes angebracht sind und ausschliesslich dessen Versorgung dienen;
+ERP von 6 W oder weniger aufweisen, im Inneren eines Gebäudes angebracht sind und ausschliesslich dessen Versorgung dienen;
 
 c.
 
 Sendeantennen, die im massgebenden Betriebszustand nach Ziffer 63 eine
-äquivalente ERP von 6 W oder weniger aufweisen, und:
+ERP von 6 W oder weniger aufweisen, und:
 1. mindestens 5 m von anderen Sendeantennen entfernt sind, oder
 2. weniger als 5 m von anderen Sendeantennen entfernt sind, sofern sie
 mit diesen zusammen eine ERP von höchstens 6 W aufweisen.
@@ -880,7 +886,7 @@ Perimeter der anderen Antennengruppe befindet.
 
 4 Der Perimeter einer Antennengruppe ist die horizontale Fläche aus Kreisen mit
 
-Radius r um jede Sendeantenne der Antennengruppe. Der Radius r in Metern beträgt: r = F ERP90 ; dabei bedeutet:
+Radius r um jede Sendeantenne der Antennengruppe. Der Radius r in Metern beträgt: r  F ERP90 ; dabei bedeutet:
 a.
 
 F den Frequenzfaktor. Dieser beträgt:
@@ -896,8 +902,6 @@ ERP90 die kumulierte ERP in W, die durch die Sendeantennen einer Antennengruppe 
 Azimutsektor mit der höchsten kumulierten ERP.
 
 5 Als Änderung einer Anlage gilt:
-
-14
 
 a.
 
@@ -918,12 +922,13 @@ die Erhöhung der ERP über den bewilligten Höchstwert hinaus; oder
 e.
 
 die Änderung von Senderichtungen über den bewilligten Winkelbereich hinaus.
+15
 
-Nichtionisierender Strahlung
+814.710
 
 63
 
-814.710
+Schutz des ökologischen Gleichgewichts
 
 Massgebender Betriebszustand
 
@@ -967,7 +972,7 @@ Geltungsbereich
 
 1 Die Bestimmungen dieser Ziffer gelten für Sendeanlagen des Rundfunks und übri-
 
-ger Funkanwendungen, die im massgebenden Betriebszustand nach Ziffer 73 insgesamt eine äquivalente ERP von mehr als 6 W aufweisen und die während mindestens 800 Stunden pro Jahr am gleichen Standort senden.
+ger Funkanwendungen, die im massgebenden Betriebszustand nach Ziffer 73 insgesamt eine ERP von mehr als 6 W aufweisen und die während mindestens 800 Stunden pro Jahr am gleichen Standort senden.
 2 Sie gelten nicht für Funkdienste nach Ziffer 6 und für Richtfunkanlagen.
 
 72
@@ -978,6 +983,8 @@ Begriffe
 
 die aus einem engen räumlichen Zusammenhang senden.
 2 Als Änderung einer Anlage gilt:
+
+16
 
 a.
 
@@ -991,11 +998,9 @@ c.
 
 die Erweiterung mit zusätzlichen Sendeantennen;
 
-15
+Nichtionisierende Strahlung
 
 814.710
-
-Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -1058,16 +1063,16 @@ Radaranlagen
 Geltungsbereich
 
 Die Bestimmungen dieser Ziffer gelten für Radarsendeanlagen, die im massgebenden Betriebszustand nach Ziffer 83 insgesamt eine über den Abtastzyklus gemittelte
-äquivalente ERP von mehr als 6 W aufweisen und die während mindestens
-800 Stunden pro Jahr am gleichen Standort senden.
+ERP von mehr als 6 W aufweisen und die während mindestens 800 Stunden pro Jahr
+am gleichen Standort senden.
 
-16
+17
 
-Nichtionisierender Strahlung
+814.710
 
 82
 
-814.710
+Schutz des ökologischen Gleichgewichts
 
 Begriffe
 
@@ -1122,6 +1127,8 @@ Neue und alte Anlagen
 empfindlicher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
 
+18
+
 a.
 
 die Anlage mit der niedrigsten Sendeleistung betrieben wird, die für die Erfüllung des vorgesehenen Zwecks der Anlage notwendig ist; und
@@ -1132,13 +1139,11 @@ alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
 Standort oder Abschirmungen, die technisch und betrieblich möglich und
 wirtschaftlich tragbar sind, getroffen wurden.
 
-17
-
-814.710
+Nichtionisierende Strahlung
 
 86
 
-Schutz des ökologischen Gleichgewichts
+814.710
 
 Änderung alter Anlagen
 
@@ -1146,11 +1151,11 @@ Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
 Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzungen nach Ziffer 85
 Absatz 2 erfüllt sind.
 
-18
+19
 
 814.710
 
-Nichtionisierender Strahlung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2
 (Art. 5, 13, 14, 15, 19)
@@ -1324,11 +1329,11 @@ f
 Dabei bedeutet f die Frequenz in der in der ersten Tabellenspalte angegebenen Einheit.
 a Massgebend ist der höchste Effektivwert (Art. 14 Abs. 5).
 
-19
+20
 
 814.710
 
-Schutz des ökologischen Gleichgewichts
+Nichtionisierende Strahlung
 
 2 Zusätzlich zu Absatz 1 gelten bei gepulsten Immissionen für den während der Puls-
 
@@ -1433,13 +1438,13 @@ für jede Frequenz einzeln ermittelt.
 gen Faktor gewichtet und summiert.
 3 Der Immissionsgrenzwert für jede der nach Ziffer 22 berechneten Summen beträgt 1.
 
-20
+21
 
 814.710
 
-Nichtionisierender Strahlung
-
 22
+
+Schutz des ökologischen Gleichgewichts
 
 Summierungsvorschriften
 
@@ -1457,7 +1462,7 @@ Feldstärke
 
 1MHz
 
-∑
+
 1Hz
 
 magnetische
@@ -1467,13 +1472,13 @@ EG , f
 
 65kHz
 
-∑
+
 1Hz
 
 magnetische
 Flussdichte
 
-∑
+
 
 elektrische
 Feldstärke
@@ -1486,30 +1491,40 @@ BG , f
 
 10 MHz
 
-∑
+
 
-+
+
 
 10 MHz
 
-∑
+
 
-> 65kHz
-
-⎛ Ef ⎞
+ 65kHz
 
 5
 
 6,25
 
+ Ef 
+
 2
 
 300 GHz
 
-⎛ Ef ⎞
-⎟⎟
-> 1 MHz
-G, f ⎠
+ Ef 
+
+ 1 MHz
+G, f 
+
+2
+
+6 Minuten
+
+H
+
+2
+
+300GHz 
 
 2
 
@@ -1517,23 +1532,13 @@ G, f ⎠
 
 2
 
-300GHz ⎛
-
-2
-
 6 Minuten
 
-2
-
-6 Minuten
-
-∑ ⎜⎝ 87 ⎟⎠ ⋅ f + ∑ ⎜⎜⎝ E
+  87   f    E
 
 1MHz
 
-⎛H
-
-⎞
+
 
 223 Zusätzlich bei
 gepulsten
@@ -1556,12 +1561,100 @@ Körperableitstrom
 
 Berührungsstrom
 
+1 MHz
+
+
+
+1MHz 
+
+ B
+
+
+
+2
+
+
+
+300 GHz 
+
+B
+
+
+
+ 1 MHz 
+
+G. f 
+
+  0,92f   f 2    B f 
+
+100 kHz 
+
+
+
+ Ef 
+
+10 MHz
+P, f 
+
+2
+
+Pulsdauer
+
+ Hf 
+
+ 
+10 MHz  H P , f 
+
+2
+
+Pulsdauer
+
+ Bf 
+
+10 M Hz
+P, f 
+
+2
+
+Pulsdauer
+
+ IK, f 
+
+
+
+10 MHz  45 
+
+2
+
+6 Minuten
+
+300 GHz
+
+  E
+
+300 GHz
+
+300 GHz
+
+  B
+
+110 MHz
+
+110 MHz
+
+
+1Hz
+
+I B, f
+I B ,G , f
+
+a Massgebend sind die höchsten Effektivwerte (Art. 14 Abs. 5).
+
+22
+
 H
 
-⎞
-
-∑ ⎜⎜⎝ 0,73f ⎟⎟⎠ ⋅ f 2 + ∑ ⎜⎜ H Gf. f ⎟⎟
->1MHz ⎝
+  0,73f   f 2    H Gf. f 
 
 100 kHz
 
@@ -1581,22 +1674,22 @@ Feldstärke
 
 Hf
 
-> 65kHz
+ 65kHz
 
-+
+
 
 –a
 
 Ef
 
->1MHz
+1MHz
 
 H G, f
 Bf
 
-∑
+
 
-+
+
 
 Hf
 
@@ -1612,99 +1705,11 @@ Ef
 
 Mittelungsdauer
 
-1 MHz
-
-⎛ B
-
-⎞
-
-2
-
-⎠
-
-300 GHz ⎛
-
-B
-
-⎞
-
-> 1 MHz ⎝
-
-G. f ⎠
-
-∑ ⎜⎜ 0,92f ⎟⎟ ⋅ f 2 + ∑ ⎜⎜ B f ⎟⎟
-
-100 kHz ⎝
-
-⎠
-
-⎛ Ef ⎞
-⎟⎟
-10 MHz
-P, f ⎠
-
-2
-
-Pulsdauer
-
-⎛ Hf ⎞
-⎟⎟
-∑ ⎜⎜
-10 MHz ⎝ H P , f ⎠
-
-2
-
-Pulsdauer
-
-⎛ Bf ⎞
-⎟⎟
-10 M Hz
-P, f ⎠
-
-2
-
-Pulsdauer
-
-⎛ IK, f ⎞
-⎜
-⎟
-∑
-10 MHz ⎝ 45 ⎠
-
-2
-
-6 Minuten
-
-300 GHz
-
-∑ ⎜⎜⎝ E
-
-300 GHz
-
-300 GHz
-
-∑ ⎜⎜⎝ B
-
-110 MHz
-
-110 MHz
-
-∑
-1Hz
-
-I B, f
-
 –a
 
-I B ,G , f
-
-a Massgebend sind die höchsten Effektivwerte (Art. 14 Abs. 5).
-
-21
+Nichtionisierende Strahlung
 
 814.710
-
-Schutz des ökologischen Gleichgewichts
 
 Die Summierung erfolgt jeweils innerhalb des beim Summenzeichen angegebenen
 Frequenzbereichs über alle Frequenzen f, bei denen Immissionen gleichzeitig vorhanden sind.
@@ -1769,4 +1774,10 @@ IB,G,f
 Immissionsgrenzwert für den Effektivwert des Berührungsstroms in mA
 bei der Frequenz f nach Ziffer 13
 
-22
+23
+
+814.710
+
+24
+
+Schutz des ökologischen Gleichgewichts
