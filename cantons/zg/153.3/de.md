@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/102249/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/102254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -12,613 +12,3067 @@ format: "pdf"
 153.3
 
 Delegationsverordnung
-vom 23. November 19991)
+Vom 23. November 1999 (Stand 1. Juli 2012)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 19982),
+gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 19981),
 beschliesst:
-§1
+§ 1
 Zweck
-Die Verordnung bezweckt, Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen vom Regierungsrat an die Direktionen oder an die Staatskanzlei zu delegieren.
-§ 23)
+1
+Die Verordnung bezweckt, Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen vom Regierungsrat
+an die Direktionen oder an die Staatskanzlei zu delegieren.
+§ 2*
 Personalgeschäfte
 1
-Die Direktionen und die Staatskanzlei entscheiden über individuelle
-Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter
-inklusive kantonale Schulen gestützt auf das Personalgesetz4) und die Personalverordnung5). Vorbehalten bleiben Absätze 2 und 3.
+Die Direktionen und die Staatskanzlei entscheiden über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter inklusive kantonale Schulen gestützt auf das Personalgesetz 2) und die Personalverordnung3). Vorbehalten bleiben Absätze 2 und 3.
 2
-Der Regierungsrat entscheidet bei den Mitarbeiterinnen und Mitarbeitern gemäss Abs.1 über ausserordentliche Gehaltserhöhungen und über
-ausserordentliche Zuwendungen, jedoch ohne Beförderungen im Rahmen der
-Richtlinien des Regierungsrates.
+Der Regierungsrat entscheidet bei den Mitarbeiterinnen und Mitarbeitern
+gemäss Abs.1 über ausserordentliche Gehaltserhöhungen und über ausserordentliche Zuwendungen, jedoch ohne Beförderungen im Rahmen der Richtlinien des Regierungsrates.
+3
+Der Regierungsrat entscheidet über individuelle Personalgeschäfte der folgenden Personenkategorien: *
+a) * der Landschreiberin oder des Landschreibers (ohne Wahl);
+b) * der stellvertretenden Landschreiberin oder des stellvertretenden Landschreibers (vorbehältlich Mitwirkungsrecht des Büros des Kantonsrates bei der Anstellung gemäss § 4bis Abs. 1 des OG; BGS 153.1);
 
-GS 26, 471
-BGS 153.1
-3)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-4)
-BGS 154.21
-5)
-BGS 154.211
 1)
 2)
+3)
+
+BGS 153.1
+BGS 154.21
+BGS 154.211
+
+GS 26, 471
 
 1
-2. A. – 1. 4. 2012 – 16
 
 153.3
-3
-Der Regierungsrat entscheidet über individuelle Personalgeschäfte der
-folgenden Personenkategorien:
-– der Landschreiberin oder des Landschreibers (ohne Wahl);
-– der stellvertretenden Landschreiberin oder des stellvertretenden Landschreibers (vorbehältlich Mitwirkungsrecht des Büros des Kantonsrates
-bei der Anstellung gemäss § 4bis Abs. 1 des OG; BGS 153.1);
-– der oder des Datenschutzbeauftragten (vorbehältlich der gesetzlichen Unabhängigkeit gemäss Datenschutzgesetz; BGS 157.1);
-– der oder des Kommunikationsbeauftragten des Regierungsrates;
-– Amtsleiterinnen und Amtsleiter;
-– der Direktorin bzw. des Direktors der Kantonsschule sowie der Rektorinnen und der Rektoren der weiteren Schulen, die der Direktion für Bildung
-und Kultur unterstellt sind.
+c) * der oder des Datenschutzbeauftragten (vorbehältlich der gesetzlichen
+Unabhängigkeit gemäss Datenschutzgesetz; BGS 157.1);
+d) * der oder des Kommunikationsbeauftragten des Regierungsrates;
+e) * Amtsleiterinnen und Amtsleiter;
+f) * der Direktorin bzw. des Direktors der Kantonsschule sowie der Rektorinnen und der Rektoren der weiteren Schulen, die der Direktion für
+Bildung und Kultur unterstellt sind.
 Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des
 Regierungsrates sowie Entscheide betreffend die Fort-, Zusatzbildung sowie
-den Studienurlaub der Amtsleiterinnen und Amtsleiter fallen in die Zuständigkeit der Direktionen und der Staatskanzlei.1)
+den Studienurlaub der Amtsleiterinnen und Amtsleiter fallen in die Zuständigkeit der Direktionen und der Staatskanzlei.
 4
 Die Finanzdirektion ist für die Ausgestaltung des verwaltungsinternen
 Weiterbildungsprogrammes sowie für den Abschluss der Versicherungsverträge bezüglich Unfallversicherung zuständig.
-
-§3
+§ 3
 Geschäfte der Direktionen und der Staatskanzlei
 1
-Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über
-folgende Geschäfte:
-a) Einholung von Sachverständigengutachten bis zum Betrage von Fr.
-50’000.– (§ 34 GO RR, BGS 151.1);2)
-b) Genehmigung von Gemeindeordnungen, Satzungen, allgemeinverbindlichen Gemeindereglementen, Beschlüssen, Verbandsordnungen und
-Reglementen von Zweckverbänden sowie Verträgen usw., (§ 36 Abs. 1
-des Gemeindegesetzes vom 4. September 1980, GG, BGS 171.1).3)
-Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft
-schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder
-teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen.
-c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern sofort
-gehandelt werden muss und der Entscheid des Regierungsrates nicht abFassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-Fassung gemäss Änderung vom 24. Jan. 2012 (GS 31, 395); in Kraft am 1. März 2012.
-3)
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-1)
-2)
+Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über folgende Geschäfte:
+a) * Einholung von Sachverständigengutachten bis zum Betrage von
+Fr. 50'000.– (§ 34 GO RR, BGS 151.1);
+b) * Genehmigung von Gemeindeordnungen, Satzungen, allgemeinverbindlichen Gemeindereglementen, Beschlüssen, Verbandsordnungen
+und Reglementen von Zweckverbänden sowie Verträgen usw.,
+(§ 36 Abs. 1 des Gemeindegesetzes vom 4. September 1980, GG,
+BGS 171.1). Zuständig ist diejenige Direktion, in deren Fachbereich
+das Geschäft schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung
+mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum
+Entscheid vorzulegen.
+c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern
+sofort gehandelt werden muss und der Entscheid des Regierungsrates
+nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu unterbreiten;
+d) * Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 10'000.–
+nicht übersteigen (§ 9 Abs. 2 FHG; BGS 611.1 und § 27bis Lotteriegesetz; BGS 942.41);
 
 2
 
 153.3
-gewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat
-zum Entscheid zu unterbreiten;
-d) Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle
-Zwecke, sofern sie im Einzelfall den Betrag von Fr. 10’000.– nicht übersteigen (§ 9 Abs. 2 FHG; BGS 611.1 und § 27bis Lotteriegesetz; BGS 942.41);1)
-e) Untergeordnete Änderungen oder Ergänzungen von Leistungsvereinbarungen mit einer Vergütung über Fr. 100’000.–, sofern damit keine zusätzlichen Kosten für den Kanton entstehen; werden mit mehreren solchen
-Änderungen oder Ergänzungen wesentliche Vereinbarungsbestandteile
-geändert, ist die Zustimmung des Regierungsrats einzuholen;2)
-f) Abschluss von Leistungsvereinbarungen des Kantons mit privaten Dritten
-betreffend die Übertragung öffentlicher Aufgaben des Kantons bis zu
-einer Vergütung von Fr. 100’000.–. Eine Delegation im Sinne von § 6
-Abs. 2 des Organisationsgesetzes ist ausgeschlossen.2)
+e) * Untergeordnete Änderungen oder Ergänzungen von Leistungsvereinbarungen mit einer Vergütung über Fr. 100'000.–, sofern damit keine
+zusätzlichen Kosten für den Kanton entstehen; werden mit mehreren
+solchen Änderungen oder Ergänzungen wesentliche Vereinbarungsbestandteile geändert, ist die Zustimmung des Regierungsrats einzuholen;
+f) * Abschluss von Leistungsvereinbarungen des Kantons mit privaten
+Dritten betreffend die Übertragung öffentlicher Aufgaben des Kantons
+bis zu einer Vergütung von Fr. 100'000.–. Eine Delegation im Sinne
+von § 6 Abs. 2 des Organisationsgesetzes ist ausgeschlossen.
 2
-Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Verfügungen, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann
-im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden.3)
+Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren
+und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Verfügungen, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie
+kann im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden. *
 3
-Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben.4)
+Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben. *
 4
-Die zuständige Direktion kann in folgenden Fällen über Einsprachen
-gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19985), Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden,
-die an den Regierungsrat gerichtet sind, entscheiden:4)
+Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19981), Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden,
+die an den Regierungsrat gerichtet sind, entscheiden: *
 a) Der Regierungsrat ist offensichtlich nicht zuständig.
-b) Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
-nicht zur Beschwerde legitimiert.3)
-c) Die Frist wurde offensichtlich nicht eingehalten.
-d) Die Beschwerde wird vollumfänglich zurückgezogen.
-e) Die angefochtene Verfügung wird in Wiedererwägung gezogen und vollumfänglich aufgehoben.
-f) Die Verfügung wird durch Vergleich im angefochtenen Teil aufgehoben.
-g) Der verlangte Kostenvorschuss oder die für die unentgeltliche Rechtspflege notwendigen Formulare oder Unterlagen werden innert der angesetzten Frist weder geleistet noch eingereicht.3)
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-Fassung gemäss Änderung vom 14. Juni 2011 (GS 31, 153); in Kraft am 1. Juli 2011.
-3)
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-4)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-5)
-BGS 721.11
+b) * Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
+nicht zur Beschwerde legitimiert.
+c) * Die Frist wurde offensichtlich nicht eingehalten.
+d) * Die Beschwerde wird vollumfänglich zurückgezogen.
+e) * Die angefochtene Verfügung wird in Wiedererwägung gezogen und
+vollumfänglich aufgehoben.
+f) * Die Verfügung wird durch Vergleich im angefochtenen Teil aufgehoben.
+g) * Der verlangte Kostenvorschuss oder die für die unentgeltliche Rechtspflege notwendigen Formulare oder Unterlagen werden innert der angesetzten Frist weder geleistet noch eingereicht.
+
 1)
-2)
+
+BGS 721.11
 
 3
-2. A. – 1. 4. 2012 – 16
 
 153.3
 5
-In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid
-ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen
-ist, wird darüber im Abschreibungsentscheid entschieden.1)
-6
-Wird gegen einen Beschwerdeentscheid des Regierungsrats ein Rechtsmittel ergriffen, erstellt die instruierende Direktion die eingeforderte Vernehmlassung und stellt diese dem Gericht zu.2)
 
-§4
+In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid
+ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden. *
+6
+Wird gegen einen Beschwerdeentscheid des Regierungsrats ein Rechtsmittel ergriffen, erstellt die instruierende Direktion die eingeforderte Vernehmlassung und stellt diese dem Gericht zu. *
+§ 4
 Direktion des Innern
+1
 Die Direktion des Innern entscheidet erstinstanzlich über folgende Geschäfte:
 a) Beistandspflicht gegenüber den Gemeinden (§ 35 GG, BGS 171.1);
-b) Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung der
-Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung und
-Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie § 26 des Jagdgesetzes vom 25. Oktober 1999, BGS 932.1);3)
-c) Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung;2)
-Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche
-erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr.200’000.– nicht übersteigen wird und die
-Standortgemeinde damit einverstanden ist (§§ 10 Abs. 1 Bst. a, b und d,
-25 Abs. 1 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11);
-d) Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB4) sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu genehmigen
-oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat (§ 1 Abs. 2 und 45 Abs. 3 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);
-e) Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§29 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);5)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-3)
-Fassung gemäss Änderung vom 24. Jan. 2012 (GS 31, 395); in Kraft am 1. März 2012.
-4)
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-5)
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-1)
-2)
+b) * Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung
+der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung
+und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie § 26
+des Jagdgesetzes vom 25. Oktober 1999, BGS 932.1);
+c) * Beschluss über die Unterschutzstellung von nicht kantonseigenen
+Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung
+von kantonalen Beiträgen an die Restaurierung; Diese Zuständigkeit
+betrifft nur Denkmäler, bei denen der mutmassliche erstmalige
+Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung
+den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§§ 10 Abs. 1 Bst. a, b und d,
+25 Abs. 1 des Denkmalschutzgesetzes vom 26. April 1990,
+BGS 423.11);
+d) * Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen
+kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu
+genehmigen oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat (§ 1 Abs. 2 und 45 Abs. 3 der Verordnung
+über das Vormundschaftswesen vom 20. November 1943,
+BGS 213.2);
+e) * Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§ 29 der Verordnung über das Vormundschaftswesen
+vom 20. November 1943, BGS 213.2);
 
 4
 
 153.3
-f) Ablehnung oder Anfechtung der Wahl des Vormundes, Beirates oder Beistandes (Art. 388 Abs. 3 ZGB);1)
-g) Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen
-oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 200000.– nicht übersteigt (§ 28 Bst. d des Einführungsgesetzes zum Bundesgesetz über den Wald vom 17. Dezember
-1998, BGS 931.1);2)
-h) Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr.200000.– nicht
-übersteigt (§ 28 Bst. e des Einführungsgesetzes zum Bundesgesetz über
-den Wald vom 17. Dezember 1998, BGS 931.1);2)
-i) Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 200 000.– nicht übersteigt (§ 28 Bst. f des Einführungsgesetzes zum Bundesgesetz über den
-Wald vom 17. Dezember 1998, BGS 931.1);2)
-k) Bewilligung der unentgeltlichen Rechtspflege und des unentgeltlichen
-Rechtsbeistandes in Vormundschaftsfällen sowie des unentgeltlichen Rechtsbeistandes in Kindesschutzfällen, sofern diese vorbehaltlos erfolgen kann
-(§ 27 Abs. 1 VRG, BGS 162.1). Andernfalls entscheidet der Regierungsrat;3)
-l) …4)
-m) Beschränkung der Zahl der Jagdpatente (§ 7 Gesetz über die Jagd und den
-Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS
-932.1);1)
-n) Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2
-Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel
-vom 25. Oktober 1990, BGS 932.1);2)
-o) Anerkennung von Institutionen (Art. 4 IFEG; SR 831.26);3)
-p) Genehmigung von Rechtshandlungen altrechtlicher Fideikommisse. Das
-Geschäft ist dem Regierungsrat vorzulegen, sofern die Direktion erwägt,
-das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden.1)
-q) Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke an kantonal tätige Institutionen und Gruppen, die Kinderund Jugendprobleme zu lösen suchen oder Kindern und Jugendlichen
-eine sinnvolle Freizeitgestaltung ermöglichen, sofern sie im Einzelfall
-den Betrag von Fr. 20’000.– und insgesamt pro Jahr Fr. 200’000.– nicht
-übersteigen (§ 34 Abs. 3 SHG, BGS 861.4; § 9 Abs. 2 FHG, BGS 611.1;
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-3)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-4)
-Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-1)
-2)
+f) * Ablehnung oder Anfechtung der Wahl des Vormundes, Beirates oder
+Beistandes (Art. 388 Abs. 3 ZGB);
+g) * Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen
+oder erheblichen Sachwerten vor Naturereignissen, sofern der
+Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt
+(§ 28 Bst. d des Einführungsgesetzes zum Bundesgesetz über den
+Wald vom 17. Dezember 1998, BGS 931.1);
+h) * Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von
+Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.–
+nicht übersteigt (§ 28 Bst. e des Einführungsgesetzes zum Bundesgesetz über den Wald vom 17. Dezember 1998, BGS 931.1);
+i) * Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der
+Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von
+Fr. 200'000.– nicht übersteigt (§ 28 Bst. f des Einführungsgesetzes
+zum Bundesgesetz über den Wald vom 17. Dezember 1998,
+BGS 931.1);
+k) * Bewilligung der unentgeltlichen Rechtspflege und des unentgeltlichen
+Rechtsbeistandes in Vormundschaftsfällen sowie des unentgeltlichen
+Rechtsbeistandes in Kindesschutzfällen, sofern diese vorbehaltlos erfolgen kann (§ 27 Abs. 1 VRG, BGS 162.1). Andernfalls entscheidet
+der Regierungsrat;
+l) * …
+m) * Beschränkung der Zahl der Jagdpatente (§ 7 Gesetz über die Jagd und
+den Schutz wildlebender Säugetiere und Vögel vom 25. Oktober
+1990, BGS 932.1);
+n) * Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2
+Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS 932.1);
+o) * Anerkennung von Institutionen (Art. 4 IFEG; SR 831.26);
+p) * Genehmigung von Rechtshandlungen altrechtlicher Fideikommisse.
+Das Geschäft ist dem Regierungsrat vorzulegen, sofern die Direktion
+erwägt, das Geschäft ganz oder teilweise nicht zu genehmigen oder
+die Genehmigung mit Auflagen zu verbinden;
 
 5
-2. A. – 1. 4. 2012 – 16
 
 153.3
-§ 27bis Abs. 3 LotterieG, BGS 942.41). Die Direktion des Innern entscheidet aufgrund der Anträge einer vom Regierungsrat gewählten Fachkommission;1)
-r) Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12
-des Bundesgesetzes über internationale Kindesentführungen und die
-Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom
-21. Dezember 2007 [BG-KKE]; SR 211.222.32);2)
-s) Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich
-der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im Einzelfall
-Fr. 10’000.– und insgesamt pro Jahr Fr. 200’000.– nicht übersteigen
-(§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);2)
-t) Bewilligungen von gemeindlichen Einbürgerungsreglementen (§ 15 Abs.
-2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.2)
-§5
+q) * Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke an kantonal tätige Institutionen und Gruppen, die Kinder- und Jugendprobleme zu lösen suchen oder Kindern und Jugendlichen eine sinnvolle Freizeitgestaltung ermöglichen, sofern sie im Einzelfall den Betrag von Fr. 20'000.– und insgesamt pro Jahr
+Fr. 200'000.– nicht übersteigen (§ 34 Abs. 3 SHG, BGS 861.4;
+§ 9 Abs. 2 FHG, BGS 611.1; § 27bis Abs. 3 LotterieG, BGS 942.41).
+Die Direktion des Innern entscheidet aufgrund der Anträge einer vom
+Regierungsrat gewählten Fachkommission;
+r) * Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und
+als Vollzugsbehörde für Rückführungen bei Kindesentführungen
+(Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und
+Erwachsenen vom 21. Dezember 2007 [BG-KKE]; SR 211.222.32);
+s) * Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die
+sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im
+Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht
+übersteigen (§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);
+t) * Bewilligungen von gemeindlichen Einbürgerungsreglementen
+(§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
+§ 5
 Direktion für Bildung und Kultur
+1
 Die Direktion für Bildung und Kultur entscheidet erstinstanzlich über folgende Geschäfte:
 a) Bewilligung von Schulversuchen (§ 15 Abs. 1 des Schulgesetzes vom
 27. September 1990, SchulG, BGS 412.11);
-b) …3)
-c) …4)
-d) Genehmigung der Schlussabrechnungen von gemeindlichen Schulanlagen und Auszahlung des Restbetrages, sofern die Schlussabrechnung einen Kantonsbeitrag bis zu einem Betrag von Fr. 200’000.– vorsieht oder
-den vom Regierungsrat zugesicherten Beitrag nicht um mehr als 10 %
-übersteigt (§ 89bis SchulG; BGS 412.11);5)
-e) Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über
-die kantonalen Schulen vom 27. September 1990, BGS 414.11);
-f) Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für
-wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-3)
-Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-4)
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
-5)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-1)
-2)
-
+b) * …
+c) * …
+d) * Genehmigung der Schlussabrechnungen von gemeindlichen Schulanlagen und Auszahlung des Restbetrages, sofern die Schlussabrechnung
+einen Kantonsbeitrag bis zu einem Betrag von Fr. 200'000.– vorsieht
+oder den vom Regierungsrat zugesicherten Beitrag nicht um mehr als
+10 % übersteigt (§ 89bis SchulG; BGS 412.11);
+e) * Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale
+Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über die kantonalen Schulen vom 27. September 1990,
+BGS 414.11);
 6
 
 153.3
-den Betrag von Fr. 20’000.– nicht übersteigen (§ 4 Abs. 1 G über die Förderung des kulturellen Lebens; BGS 421.1, § 9 Abs. 2 FHG, BGS 611.1
-und § 27bis Lotteriegesetz, BGS 942.41);1)
-g) Gewährung von Schulgeldern für weiterführende Schulen in besonderen
-Fällen (§ 72 Abs. 3 SchulG; BGS 412.11).1)
-h) …2)
-§6
+f) * Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds
+für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im
+Einzelfall den Betrag von Fr. 20'000.– nicht übersteigen (§ 4 Abs. 1 G
+über die Förderung des kulturellen Lebens; BGS 421.1, § 9 Abs. 2
+FHG, BGS 611.1 und § 27bis Lotteriegesetz, BGS 942.41);
+g) * Gewährung von Schulgeldern für weiterführende Schulen in besonderen Fällen (§ 72 Abs. 3 SchulG; BGS 412.11).
+h) * …
+§ 6
 Volkswirtschaftsdirektion
+1
 Die Volkswirtschaftsdirektion entscheidet erstinstanzlich über folgende
 Geschäfte:
 a) Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 8 des
 Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom
 1. September 1988, BGS 826.25);
-b) Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt
-(§ 5 Abs. 2 Bst. d EG OR; BGS 216.1 und § 2 Abs. 1 Bst. e EG Landwirtschaft; BGS 921.1);1)
-c) Erlass und Änderung der Schulreglemente der Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG zu den
-BG über die Berufsbildung und die Fachhochschulen vom 30. August
-2001; BGS 413.11);3)
-d) …4)
-e) Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die
-obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-vom 29. August 1996, BGS 845.5)5);
-f) Organisation der Kontroll- und Beratungsdienste im Bereich Landwirtschaft inkl. Qualitätsmanagement (§ 19 EG Landwirtschaft vom 29. Juni
-2000, BGS 921.1);
-g) Genehmigung der Rechnung der Zuger Techniker- und Informatikschule
-(§ 2 Abs. 1 Bst. f EG zu den Bundesgesetzen über die Berufsbildung und
-die Fachhochschulen vom 30. August 2001, BGS 413.11);
-h) …6)
-i) …6)
-k) Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 27 GO RR);
-l) Erlass von Belegungsvorschriften (§ 6 Abs. 3 des Kantonsratsbeschlusses
-betreffend Wohnbauförderung vom 26. März 1992, BGS 851.211);
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
-3)
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-4)
-Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
-5)
-Fassung gemäss Änderung vom 13. Dez. 2011 (GS 31, 345); in Kraft am 17. Dez. 2011.
-6)
-Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
+b) * Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt (§ 5 Abs. 2 Bst. d EG OR; BGS 216.1 und § 2 Abs. 1 Bst. e
+EG Landwirtschaft; BGS 921.1);
+c) * Erlass und Änderung der Schulreglemente der Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG
+zu den BG über die Berufsbildung und die Fachhochschulen vom
+30. August 2001; BGS 413.11);
+d) … 1)
+e) * Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996, BGS 845.5);
+f) * Organisation der Kontroll- und Beratungsdienste im Bereich Landwirtschaft inkl. Qualitätsmanagement (§ 19 EG Landwirtschaft vom
+29. Juni 2000, BGS 921.1);
+g) * Genehmigung der Rechnung der Zuger Techniker- und Informatikschule (§ 2 Abs. 1 Bst. f EG zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001,
+BGS 413.11);
+h) * …
+i) * …
+k) Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 27
+GO RR);
 1)
-2)
+
+Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
 
 7
-2. A. – 1. 4. 2012 – 16
 
 153.3
-m) …1)
-n) …2)
-o) …3)
-p) …4)
-q) Festsetzung der Vergütung der kantonalen Familienausgleichskasse an die
-kantonale AHV-Ausgleichskasse für Verwaltungskosten (§§ 11 Abs. 3 und
-17 Abs. 2 EG FamZG, BGS 844.4).5)
-r) Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs
-des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 20 EG
-Landwirtschaft vom 29. Juni 2000, BGS 921.1);6)
-s) …7)
-t) Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§1
-des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);8)
-u) …9)
-v) …10)
-w) Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe, die
-der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c EG Berufbildung, BGS 413.11);11)
-x) Entscheid über die Angebotsbereiche und die Rahmenbedingungen der
-vom Kanton geführten oder unterstützten Berufsschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung,
-BGS 413.11);11)
-y) Entscheid über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte, soweit
-keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g EG Berufsbildung, BGS 413.11);11)
-za) Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung,
-der tertiären Bildung und der berufsorientierten Weiterbildung an private
-Bildungsanbietende (§ 2 Abs. 1 Bst. h EG Berufsbildung, BGS 413.11);6)
-Aufgehoben durch Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
-3)
-Aufgehoben durch Änderung vom 31. Jan. 2012 (GS 31, 411); in Kraft am 11. Febr. 2012.
-4)
-Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-5)
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-6)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-7)
-Aufgehoben durch Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-8)
-Fassung gemäss Änderung vom 3. Okt. 2005 (GS 26, 731); in Kraft am 14. Okt. 2006.
-9)
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-10)
-Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
-11)
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-1)
-2)
+l)
 
+Erlass von Belegungsvorschriften (§ 6 Abs. 3 des Kantonsratsbeschlusses betreffend Wohnbauförderung vom 26. März 1992,
+BGS 851.211);
+m) * …
+n) * …
+o) * …
+p) * …
+q) * Festsetzung der Vergütung der kantonalen Familienausgleichskasse an
+die kantonale AHV-Ausgleichskasse für Verwaltungskosten
+(§§ 11 Abs. 3 und 17 Abs. 2 EG FamZG, BGS 844.4).
+r) * Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs des Landwirtschaftlichen Bildungs- und Beratungszentrums
+(§ 20 EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
+s) * …
+t) * Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für
+Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 1 des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);
+u) * …
+v) * …
+w) * Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe,
+die der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c
+EG Berufsbildung, BGS 413.11);
+x) * Entscheid über die Angebotsbereiche und die Rahmenbedingungen
+der vom Kanton geführten oder unterstützten Berufsschulen, Höheren
+Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung, BGS 413.11);
+y) * Entscheid über die Delegation der Angebotsplanung von Höheren
+Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte,
+soweit keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g
+EG Berufsbildung, BGS 413.11);
+za) * Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung
+an private Bildungsanbietende (§ 2 Abs. 1 Bst. h EG Berufsbildung,
+BGS 413.11);
+zb) * Gewährung von Beiträgen an Lernende für den ausserkantonalen
+Schulbesuch; (§ 2 Abs. 1 Bst. i, zweiter Satzteil, EG Berufsbildung;
+BGS 413.11);
+zc) * Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung
+bis Fr. 50'000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil, EG Berufsbildung, BGS 413.11);
 8
 
 153.3
-zb) Gewährung von Beiträgen an Lernende für den ausserkantonalen Schulbesuch; (§ 2 Abs. 1 Bst. i, zweiter Satzteil, EG Berufsbildung; BGS
-413.11);1)
-zc) Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung
-bis Fr. 50 000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil, EG Berufsbildung, BGS 413.11);1)
-zd) Abhängigmachung von staatlichen Beiträgen an Weiterbildungsanbietende oder der Zusammenarbeit mit diesen von einer Akkreditierung bzw.
-Zertifizierung (§ 2 Abs. 1 Bst. j EG Berufsbildung, BGS 413.11);2)
-ze) Genehmigung der Statuten von Bodenverbesserungsgenossenschaften
-und Regelung des Verfahrens von Bodenverbesserungsmassnahmen (§ 2
-Abs. 1 Bst. d EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);2)
-zf) Stellungnahmen im Rahmen von Anhörungen gemäss Art. 25 Abs. 2 des
-Bundesgesetzes über Radio und Fernsehen vom 24. März 2006 (SR
-784.40);3)
-zg) …4)
-zh) Festsetzung der Beiträge der Familienausgleichskassen und der befreiten
-Arbeitgebenden (§ 19 des Gesetzes über die Kinderzulagen vom 16. Dez.
-1982, BGS 844.4);2)
-zi) Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
-Handel vom 13. März 1964 (SR 822.11).2)
-zk) Festlegung der Tätigkeit des Kontrollorgans gemäss Art. 4 Abs. 1 des
+zd) * Abhängigmachung von staatlichen Beiträgen an Weiterbildungsanbietende oder der Zusammenarbeit mit diesen von einer Akkreditierung
+bzw.
+Zertifizierung
+(§ 2 Abs. 1 Bst. j
+EG
+Berufsbildung,
+BGS 413.11);
+ze) * Genehmigung der Statuten von Bodenverbesserungsgenossenschaften
+und Regelung des Verfahrens von Bodenverbesserungsmassnahmen
+(§ 2 Abs. 1 Bst. d EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
+zf) * Stellungnahmen im Rahmen von Anhörungen gemäss Art. 25 Abs. 2
+des Bundesgesetzes über Radio und Fernsehen vom 24. März 2006
+(SR 784.40);
+zg) * …
+zh) * Festsetzung der Beiträge der Familienausgleichskassen und der befreiten Arbeitgebenden (§ 19 des Gesetzes über die Kinderzulagen vom
+16. Dez. 1982, BGS 844.4);
+zi) * Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe
+und Handel vom 13. März 1964 (SR 822.11).
+zk) * Festlegung der Tätigkeit des Kontrollorgans gemäss Art. 4 Abs. 1 des
 Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit
-vom 17. Juni 2005 (BGSA; SR 822.41); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an
-Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (SR 822.411);5)
-zl) Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IVStelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1);5)
-zm)Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB
+vom 17. Juni 2005 (BGSA; SR 822.41); Aussprechen von Sanktionen
+gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen
+zur Bekämpfung der Schwarzarbeit (SR 822.411);
+zl) * Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IVStelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1);
+zm) *Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB
 betr. Vergabe von Innovationspreisen im Wirtschaftsbereich vom
-23. März 2000);3)
-zn) Wahl der Vertretung des Kantons Zug im Stiftungsrat der Stiftung Ferienhaus Valle;3)
-zo) Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 Entsendegesetz vom 8. Oktober 1999 (SR 823.20).6)
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-3)
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
-4)
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-5)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-6)
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-1)
-2)
-
+23. März 2000);
+zn) * Wahl der Vertretung des Kantons Zug im Stiftungsrat der Stiftung Ferienhaus Valle;
+zo) * Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3
+Entsendegesetz vom 8. Oktober 1999 (SR 823.20);
+zp) * Erlass und Änderung des Reglements Brückenangebote (§ 2 Bst. d des
+Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS
+414.11);
+zq) * Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes
+über den öffentlichen Verkehr vom 22. Februar 2007, BGS 751.31).
+§ 7
+Baudirektion
+1
+Die Baudirektion entscheidet erstinstanzlich über folgende Geschäfte:
+a) * …
 9
-2. A. – 1. 4. 2012 – 16
 
 153.3
-zp) Erlass und Änderung des Reglements Brückenangebote (§ 2 Bst. d des
-Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS
-414.11);1)
-zq) Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über
-den öffentlichen Verkehr vom 22. Februar 2007, BGS 751.31).1)
-§7
-Baudirektion
-Die Baudirektion entscheidet erstinstanzlich über folgende Geschäfte:
-a) Fortschreibung bzw. Anpassung des kantonalen Richtplanes aufgrund
-übergeordneter Beschlüsse des Kantonsrates (kleine Änderungen gemäss
-§ 3 Abs. 1 Bst. a PBG; BGS 721.11);2)
-b) Auflage der bereinigten Entwürfe von kantonalen Zonen und Sondernutzungsplänen, bzw. Verzicht auf die Auflage (§ 38 Abs. 1 und 3 des Planungs- und Baugesetzes vom 26. November 1998, BGS 721.11);
-c) Beschlussfassung über kantonale Baulinien und Strassenpläne, Gewässerlinienpläne sowie Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungs-, Baulinien, Strassen- und Gewässerlinienplänen (§ 3
-Abs. 1 Bst. b und § 3 Abs. 3 PBG, BGS 721.11; § 14 GewG, BGS 731.1);3)
-Diese Delegation entfällt, wenn
-– im kantonalen Verfahren eine Einsprache durch Sachentscheid zu beurteilen ist, oder
-– im gemeindlichen Verfahren eine Einwendung nicht hat gütlich beigelegt
-werden können, oder wenn die Direktion erwägt, eine Genehmigung zu
-verweigern, sie nur teilweise auszusprechen oder mit Auflagen und Bedingungen zu versehen.
-Die Delegation entfällt auch im Falle einer Koordination eines Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42
-Abs. 2 PBG.
-d) Kreditfreigabe (§ 3 Abs. 2 KRB über das Strassenbauprogramm, BGS
-751.12); Vorprojekte für Strassenbauvorhaben, die mutmassliche Baukosten ab Fr. 500000.– auslösen, sind dem Regierungsrat zur Genehmigung
-einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten besteht, ist die Gesamtsumme massgebend.
-e) Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche Zwecke
-dienen (Finanzvermögen) bis zum Betrag von Fr. 500’000.– (§ 35 Abs. 2
-Bst. b FHG, BGS 611.1);3)
-Fassung gemäss Änderung vom 24. Jan. 2012 (GS 31, 395); in Kraft am 1. März 2012.
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-3)
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-1)
-2)
+b) * Auflage der bereinigten Entwürfe von kantonalen Zonen und Sondernutzungsplänen, bzw. Verzicht auf die Auflage (§ 38 Abs. 1 und 3 des
+Planungs- und Baugesetzes vom 26. November 1998, BGS 721.11);
+c) * Beschlussfassung über kantonale Erschliessungs-, Baulinien und
+Strassenpläne, Gewässerlinienpläne sowie Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen sowie
+Gewässerlinienplänen (§ 3 Abs. 1 Bst. b und § 3 Abs. 3 PBG, BGS
+721.11; § 14 GewG, BGS 731.1); Diese Delegation entfällt, wenn
+1.
+im kantonalen Verfahren eine Einsprache durch Sachentscheid
+zu beurteilen ist, oder
+2.
+im gemeindlichen Verfahren eine Einwendung nicht hat gütlich
+beigelegt werden können, oder wenn die Direktion erwägt, eine
+Genehmigung zu verweigern, sie nur teilweise auszusprechen
+oder mit Auflagen und Bedingungen zu versehen.
+3.
+Die Delegation entfällt auch im Falle einer Koordination eines
+Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42 Abs. 2 PBG.
+d) * Kreditfreigabe (§ 3 Abs. 2 KRB über das Strassenbauprogramm,
+BGS 751.12); Vorprojekte für Strassenbauvorhaben, die mutmassliche
+Baukosten ab Fr. 500'000.– auslösen, sind dem Regierungsrat zur Genehmigung einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten besteht, ist die Gesamtsumme massgebend.
+e) * Erwerb und Veräusserung von Grundstücken sowie entsprechende
+Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche
+Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr. 500'000.–
+(§ 35 Abs. 2 Bst. b FHG, BGS 611.1);
+f) * Erwerb und Veräusserung von Grundstücken sowie entsprechende
+Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgabenbeschluss des Kantonsrats bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 3
+FHG, BGS 611.1);
+g) * Entscheid über die Öffentlichkeit von Strassen und Wegen (§ 4 Abs. 2
+des Gesetzes über Strassen und Wege vom 30. Mai 1996,
+BGS 751.14);
+h) * Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200'000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004, BGS 740.1);
+i) * Nachführung der Anhänge I, II und III mit den Verzeichnissen der öffentlichen Strassen und Wege (§ 43 Abs. 1 des Gesetzes über Strassen
+und Wege vom 30. Mai 1996, BGS 751.14);
 
 10
 
 153.3
-f) Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen
-(Verwaltungsvermögen) gestützt auf einen Ausgabenbeschluss des Kantonsrats bis zum Betrag von Fr. 500’000.– (§ 35 Abs. 3 FHG, BGS 611.1);1)
-g) Entscheid über die Öffentlichkeit von Strassen und Wegen (§ 4 Abs. 2 des
-Gesetzes über Strassen und Wege vom 30. Mai 1996, BGS 751.14);
-h) Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200 000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004, BGS 740.1);2)
-i) Nachführung der Anhänge I, II und III mit den Verzeichnissen der öffentlichen Strassen und Wege (§ 43 Abs. 1 des Gesetzes über Strassen und
-Wege vom 30. Mai 1996, BGS 751.14);3)
-k) Vollzug des Konkordates über die nichteidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951 (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966, BGS 752.5).4)
-l) Genehmigung von Bauabrechnungen bis zum Betrage von 1 Million Franken, sofern keine Kostenüberschreitungen vorliegen und der Kantonsrat
-für die Genehmigung der Schlussabrechnung nicht zuständig ist.5)
-m) Unterhalt von Verwaltungsliegenschaften, sofern die damit verbundenen
-baulichen Massnahmen für Hochbauten den Betrag von Fr. 500’000.–
-nicht übersteigen (§ 35 Abs. 2 Bst. c FHG; BGS 611.1);6)
-n) Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG zum
-Bundesgesetz über den Umweltschutz vom 29. Jan. 1998, BGS 811.1).3)
-o) Entscheid über die Öffentlichkeit von Gewässern und Nachführung des
-Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov. 1999;
-BGS 731.1);7)
-p) Erlass von Gewässerlinien an öffentlichen Gewässern (§ 14 Abs. 1 GewG
-vom 25. Nov. 1999; BGS 731.1).7)
-§8
+k) * Vollzug des Konkordates über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951 (§ 2 Abs. 2 des
+Kantonsratsbeschlusses über den Beitritt zum Konkordat über die
+nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom
+12. Mai 1966, BGS 752.5).
+l) * Genehmigung von Bauabrechnungen bis zum Betrage von 1 Million
+Franken, sofern keine Kostenüberschreitungen vorliegen und der
+Kantonsrat für die Genehmigung der Schlussabrechnung nicht zuständig ist.
+m) * Unterhalt von Verwaltungsliegenschaften, sofern die damit verbundenen baulichen Massnahmen für Hochbauten den Betrag von
+Fr. 500'000.– nicht übersteigen (§ 35 Abs. 2 Bst. c FHG; BGS 611.1);
+n) * Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG
+zum Bundesgesetz über den Umweltschutz vom 29. Jan. 1998,
+BGS 811.1).
+o) * Entscheid über die Öffentlichkeit von Gewässern und Nachführung
+des Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov.
+1999; BGS 731.1);
+p) * Erlass von Gewässerlinien an öffentlichen Gewässern (§ 14 Abs. 1
+GewG vom 25. Nov. 1999; BGS 731.1).
+§ 8
 Sicherheitsdirektion
+1
 Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-Fassung gemäss Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
-3)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-4)
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-5)
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-6)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-7)
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+a) * Abgabe von Stellungnahmen zur Weiterentwicklung von SchengenRecht, wenn diese zeitlich nicht vom Regierungsrat ausgehen können;
+die Mitglieder des Regierungsrats und die Datenschutzstelle sind umgehend zu informieren;
+b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und
+anderen geschlossenen Gesellschaften unter die Vorschriften über die
+Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli
+1972, BGS 422.1);
+c) * …
+d) * …
+e) ...1)
+f) * …
+g) * Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung
+über den zugerischen Winkelriedfonds vom 6. Dezember 1993,
+BGS 521.811);
 1)
-2)
+
+Diese Bestimmung ist im Fachreglement aufgenommen.
 
 11
-2. A. – 1. 4. 2012 – 16
 
 153.3
-a) Abgabe von Stellungnahmen zur Weiterentwicklung von SchengenRecht, wenn diese zeitlich nicht vom Regierungsrat ausgehen können; die
-Mitglieder des Regierungsrats und die Datenschutzstelle sind umgehend
-zu informieren;1)
-b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und
-anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS
-422.1);
-c) …2)
-d) …3)
-e) …3)
-f) …2)
-g) Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über
-den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
-h) Wahl der Verwaltungskommission des zugerischen Winkelriedfonds (§ 9
-Abs. 1 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
-i) Oberaufsicht über Zeltplätze (§ 7 Abs. 3 der Verordnung über die Errichtung und den Betrieb von Zeltplätzen vom 10. April 1962, BGS 943.15);
-k) Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen Rechts
-(§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige Wetten vom
-6. Juli 1978, BGS 942.41).4)
-§ 91)
+h) * Wahl der Verwaltungskommission des zugerischen Winkelriedfonds
+(§ 9 Abs. 1 der Verordnung über den zugerischen Winkelriedfonds
+vom 6. Dezember 1993, BGS 521.811);
+i) * Oberaufsicht über Zeltplätze (§ 7 Abs. 3 der Verordnung über die Errichtung und den Betrieb von Zeltplätzen vom 10. April 1962,
+BGS 943.15);
+k) * Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen
+Rechts (§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige
+Wetten vom 6. Juli 1978, BGS 942.41).
+§ 9
 Gesundheitsdirektion
+1
 Die Gesundheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
-a) Teiländerungen von bestehenden Verträgen mit ausserkantonalen Leistungserbringern im Gesundheitswesen, sofern die Änderung nicht den
-Kerngehalt berührt (§ 27 Abs. 1 GO RR);
-b) …5)
-c) Wahl der Stellvertretung der Kantonsärztin bzw. des Kantonsarztes;
-d) Wahl der Stellvertretung der Kantonstierärztin bzw. des Kantonstierarztes;
-e) Wahl von nebenamtlichen Arztpersonen für Legalinspektionen;
-f) Wahl der Stellvertretung der Kantonschemikerin bzw. des Kantonschemikers.
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Aufgehoben durch Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
-3)
-Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
-4)
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-5)
-Hinfällig durch GesG § 61 Abs. 2 (BGS 821.1).
-1)
-2)
+a) * Teiländerungen von bestehenden Verträgen mit ausserkantonalen
+Leistungserbringern im Gesundheitswesen, sofern die Änderung nicht
+den Kerngehalt berührt (§ 27 Abs. 1 GO RR);
+b) * …
+c) * Wahl der Stellvertretung der Kantonsärztin bzw. des Kantonsarztes;
+d) * Wahl der Stellvertretung der Kantonstierärztin bzw. des Kantonstierarztes;
+e) * Wahl von nebenamtlichen Arztpersonen für Legalinspektionen;
+f) * Wahl der Stellvertretung der Kantonschemikerin bzw. des Kantonschemikers.
+§ 10
+Finanzdirektion
+1
+Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
+a) Abschluss von Versicherungsverträgen (§ 27 Abs. 1 GO RR);
+b) * Erlass von Vorschriften zum Finanz- und Rechnungswesen (§ 59 GO
+RR; § 38 Bst. a und b FHG; BGS 611.1);
+c) * Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal
+zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate
+und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG;
+BGS 611.1);
+d) * Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für
+eine bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes
+vom 31. August 2006, BGS 611.1).
 
 12
 
 153.3
-§ 101)
-Finanzdirektion
-Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
-a) Abschluss von Versicherungsverträgen (§ 27 Abs. 1 GO RR);
-b) Erlass von Vorschriften zum Finanz- und Rechnungswesen (§ 59 GO RR;
-§ 38 Bst. a und b FHG; BGS 611.1);
-c) Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal
-zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate
-und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG; BGS 611.1);
-d) Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für eine
-bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes vom 31.
-August 2006, BGS 611.1).
 § 11
 Staatskanzlei
+1
 Die Staatskanzlei entscheidet erstinstanzlich über die Gratisabgabe der
 Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amtsblattes (§ 12 des Gesetzes über die Veröffentlichung der Gesetze und das
 Amtsblatt des Kantons Zug vom 29. Januar 1981, BGS 152.3).
 § 12
 Wahl von Kommissionen
+1
 Die Direktionen wählen folgende Kommissionen selber:
+1.
 Direktion des Innern:
-a) Kommission für die Prüfung der Gemeindeschreiber und deren Stellvertreter im Beurkundungsrecht
-b) …2)
+a) Kommission für die Prüfung der Gemeindeschreiber und deren
+Stellvertreter im Beurkundungsrecht
+b) * …
 c) Jagdkommission
 d) Prüfungskommission für Jäger
 e) Fischereikommission
-2
+2.
 Direktion für Bildung und Kultur:
 a) Kommission für Jugend und Sport
 b) Sport-Toto-Kommission
-c) Erwachsenenbildungskommission3)
-1
-
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-3)
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-1)
-2)
-
+c) * Erwachsenenbildungskommission
+3. * Volkswirtschaftsdirektion
+a) * Schulkommission Berufsbildung
+b) * …
+c) * …
+d) * …
+e) * Kommission Höhere Fachschule für Technik und Gestaltung
+(HFTG)
+f) * HFW-Kommission (Höhere Fachschule fürWirtschaft)
+g) * Kommission für Wirtschafts- und Konjunkturfragen
+h) * …
+i) * …
+k) * …
+l) * …
+4.
+Baudirektion:
+a) Kommission für Belange des behinderten- und betagtengerechten Bauens
+5.
+Gesundheitsdirektion:
+a) * Kommission für Tierversuche
+b) * Stiftungsrat Wohnheim Eichholz
+c) * Viehschätzungskommission
+d) * Kommission für Suchtprobleme
 13
-2. A. – 1. 4. 2012 – 16
 
 153.3
-Volkswirtschaftsdirektion1)
-a) Schulkommission Berufsbildung2)
-b) …3)
-c) …3)
-d) …3)
-e) Kommission Höhere Fachschule für Technik und Gestaltung (HFTG)2)
-f) HFW-Kommission (Höhere Fachschule für Wirtschaft)
-g) Kommission für Wirtschafts- und Konjunkturfragen
-h) …3)
-i) …3)
-k) …3)
-l) …3)
-4
-Baudirektion:
-Kommission für Belange des behinderten- und betagtengerechten Bauens
-5
-Gesundheitsdirektion:4)
-a) Kommission für Tierversuche
-b) Stiftungsrat Wohnheim Eichholz
-c) Viehschätzungskommission
-d) Kommission für Suchtprobleme
-3
-
 § 13
 Sammlung von Regierungsratsbeschlüssen
+1
 Die Staatskanzlei führt eine Sammlung der wichtigsten direktionsübergreifenden Regierungsratsbeschlüsse. Sie stellt diese Sammlung allen Direktionen zu und aktualisiert sie.
-14
-Änderung bisherigen Rechts
-Die Personalverordnung vom 12. Dezember 19945) wird wie folgt ergänzt:
+§ 14
 
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-3)
-Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-4)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-5)
-GS 24, 591 (BGS 154.211); die Änderung ist in die Personalverordnung aufgenommen und wird hier nicht
-abgedruckt.
-1)
-2)
+Änderung bisherigen Rechts1)
 
-14
-
-153.3
 § 15
 Aufhebung bisherigen Rechts
+1
 Die Verordnung über die Zuteilung der verwaltungsrechtlichen Befugnisse
-der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben1).
+der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben2).
 § 16
 Übergangsbestimmung
+1
 Geschäfte, die zum Zeitpunkt des Inkrafttretens dieser Verordnung beim
 Regierungsrat hängig sind, neu jedoch in die Zuständigkeit der Direktionen
 oder der Staatskanzlei fallen, werden vom Regierungsrat erstinstanzlich entschieden.
 § 17
 Redaktionelle Anpassungen
+1
 Die Staatskanzlei wird ermächtigt, die in dieser Verordnung aufgeführten
 Erlasse redaktionell an diese Verordnung anzupassen.
 § 18
-In-Kraft-Treten
+In-Kraft-Treten *
+1
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 1)
+2)
 
+14
+
+Die Änderung ist im betreffenden Erlass aufgenommen und wird hier nicht abgedruckt.
 GS 14, 345
 
+153.3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+03.10.2000
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+
+Inkrafttreten
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+14.10.2000
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+
+Element
+§ 3 Abs. 1, d)
+§ 3 Abs. 2
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, e)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, i)
+§ 4 Abs. 1, k)
+§ 6 Abs. 1, n)
+§ 6 Abs. 1, t)
+§ 6 Abs. 1, u)
+§ 6 Abs. 1, v)
+§ 7 Abs. 1, h)
+§ 8 Abs. 1, i)
+§ 9 Abs. 1, d)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, f)
+§ 4 Abs. 1, d)
+§ 6 Abs. 1, w)
+§ 6 Abs. 1, x)
+§ 6 Abs. 1, y)
+§ 6 Abs. 1, za)
+§ 6 Abs. 1, zb)
+§ 6 Abs. 1, zc)
+§ 6 Abs. 1, zd)
+§ 6 Abs. 1, ze)
+§ 6 Abs. 1, zf)
+§ 6 Abs. 1, zg)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, k)
+§ 7 Abs. 1, l)
+§ 12 Abs. 1, 2.,
+c)
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 26, 731
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+
 15
-2. A. – 1. 4. 2012 – 16
+
+153.3
+Beschluss
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+
+16
+
+Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Element
+§2
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 3
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, i)
+§ 4 Abs. 1, k)
+§ 4 Abs. 1, l)
+§ 4 Abs. 1, m)
+§ 4 Abs. 1, n)
+§ 4 Abs. 1, o)
+§ 4 Abs. 1, p)
+§ 5 Abs. 1, e)
+§ 5 Abs. 1, g)
+§ 5 Abs. 1, h)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
+§ 6 Abs. 1, o)
+§ 6 Abs. 1, p)
+§ 6 Abs. 1, r)
+§ 6 Abs. 1, u)
+§ 6 Abs. 1, ze)
+§ 6 Abs. 1, zf)
+§ 6 Abs. 1, zg)
+§ 6 Abs. 1, zh)
+§ 6 Abs. 1, zi)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, g)
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, m)
+§ 8 Abs. 1, f)
+§ 8 Abs. 1, g)
+§ 8 Abs. 1, h)
+
+Änderung
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+
+153.3
+Beschluss
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+06.01.2004
+31.05.2005
+31.05.2005
+31.05.2005
+31.05.2005
+31.05.2005
+14.10.2005
+11.12.2007
+11.12.2007
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+
+Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+11.06.2005
+11.06.2005
+11.06.2005
+11.06.2005
+11.06.2005
+01.01.2006
+01.01.2008
+01.01.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+
+Element
+§ 8 Abs. 1, i)
+§ 8 Abs. 1, k)
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, c)
+§ 12 Abs. 1, 3.
+§ 4 Abs. 1, o)
+§ 6 Abs. 1, v)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, g)
+§ 8 Abs. 1, d)
+§ 5 Abs. 1, g)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, f)
+§ 2 Abs. 3
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 4 Abs. 1, k)
+§ 4 Abs. 1, o)
+§ 4 Abs. 1, q)
+§ 5 Abs. 1, c)
+§ 5 Abs. 1, d)
+§ 5 Abs. 1, f)
+§ 5 Abs. 1, h)
+§ 6 Abs. 1, n)
+§ 6 Abs. 1, t)
+§ 6 Abs. 1, u)
+§ 6 Abs. 1, zg)
+§ 6 Abs. 1, zk)
+§ 6 Abs. 1, zl)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, e)
+
+Änderung
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 359
+GS 28, 359
+GS 28, 359
+GS 28, 359
+GS 28, 359
+GS 28, 497
+GS 29, 557
+GS 29, 557
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+
+17
+
+153.3
+
+18
+
+Beschluss
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+
+Inkrafttreten
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+Element
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, g)
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, i)
+§ 7 Abs. 1, k)
+§ 7 Abs. 1, l)
+§ 7 Abs. 1, m)
+§ 7 Abs. 1, n)
+§ 7 Abs. 1, p)
+§ 8 Abs. 1, a)
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, c)
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, e)
+§ 9 Abs. 1, f)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
+§ 12 Abs. 1, 3.,
+d)
+§ 12 Abs. 1, 3.,
+e)
+§ 12 Abs. 1, 3.,
+f)
+§ 12 Abs. 1, 3.,
+g)
+§ 12 Abs. 1, 3.,
+h)
+§ 12 Abs. 1, 3.,
+i)
+§ 12 Abs. 1, 3.,
+k)
+§ 12 Abs. 1, 3.,
+l)
+§ 12 Abs. 1, 5.,
+a)
+§ 12 Abs. 1, 5.,
+b)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+wieder in Kraft
+wieder in Kraft
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+eingefügt
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+153.3
+Beschluss
+27.05.2008
+
+Inkrafttreten
+01.06.2008
+
+27.05.2008
+
+01.06.2008
+
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+
+Element
+§ 12 Abs. 1, 5.,
+c)
+§ 12 Abs. 1, 5.,
+d)
+§ 3 Abs. 2
+§ 3 Abs. 4, b)
+§ 3 Abs. 4, c)
+§ 3 Abs. 4, d)
+§ 3 Abs. 4, e)
+§ 3 Abs. 4, f)
+§ 3 Abs. 4, g)
+§ 3 Abs. 5
+§ 3 Abs. 6
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, r)
+§ 4 Abs. 1, s)
+§ 4 Abs. 1, t)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, m)
+§ 6 Abs. 1, s)
+§ 6 Abs. 1, zf)
+§ 6 Abs. 1, zm)
+§ 6 Abs. 1, zn)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, o)
+§ 7 Abs. 1, p)
+§ 2 Abs. 3, a)
+§ 2 Abs. 3, b)
+§ 2 Abs. 3, c)
+§ 2 Abs. 3, d)
+§ 2 Abs. 3, e)
+§ 2 Abs. 3, f)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 4 Abs. 1, l)
+§ 4 Abs. 1, q)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, f)
+§ 5 Abs. 1, g)
+§ 6 Abs. 1, b)
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 29, 749
+
+geändert
+
+GS 29, 749
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+
+19
+
+153.3
+
+20
+
+Beschluss
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+
+Inkrafttreten
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+22.02.2011
+
+01.03.2011
+
+14.06.2011
+14.06.2011
+13.12.2011
+24.01.2012
+24.01.2012
+24.01.2012
+24.01.2012
+24.01.2012
+24.01.2012
+24.01.2012
+24.01.2012
+24.01.2012
+
+01.07.2011
+01.07.2011
+17.12.2011
+01.03.2012
+01.03.2012
+01.03.2012
+01.03.2012
+01.03.2012
+01.03.2012
+01.03.2012
+01.03.2012
+01.03.2012
+
+Element
+§ 6 Abs. 1, h)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1, p)
+§ 6 Abs. 1, q)
+§ 6 Abs. 1, zo)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 12 Abs. 1, 1.,
+b)
+§ 12 Abs. 1, 3.,
+a)
+§ 12 Abs. 1, 3.,
+b)
+§ 12 Abs. 1, 3.,
+c)
+§ 12 Abs. 1, 3.,
+d)
+§ 12 Abs. 1, 3.,
+e)
+§ 12 Abs. 1, 3.,
+h)
+§ 12 Abs. 1, 3.,
+i)
+§ 12 Abs. 1, 3.,
+k)
+§ 12 Abs. 1, 3.,
+l)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, f)
+§ 6 Abs. 1, e)
+§ 3 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, p)
+§ 6 Abs. 1, o)
+§ 6 Abs. 1, zo)
+§ 6 Abs. 1, zp)
+§ 6 Abs. 1, zq)
+§ 18
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+
+geändert
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+geändert
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+aufgehoben
+
+GS 31, 57
+
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+
+GS 31, 153
+GS 31, 153
+GS 31, 345
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 31, 395
+
+153.3
+Beschluss
+19.06.2012
+19.06.2012
+
+Inkrafttreten
+01.07.2012
+01.07.2012
+
+Element
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, c)
+
+Änderung
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 31, 539
+GS 31, 539
+
+21
+
+153.3
+
+Änderungstabelle - Nach Artikel
+Element
+§2
+§ 2 Abs. 3
+§ 2 Abs. 3, a)
+§ 2 Abs. 3, b)
+§ 2 Abs. 3, c)
+§ 2 Abs. 3, d)
+§ 2 Abs. 3, e)
+§ 2 Abs. 3, f)
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, f)
+§ 3 Abs. 1, f)
+§ 3 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 4, b)
+§ 3 Abs. 4, c)
+§ 3 Abs. 4, d)
+§ 3 Abs. 4, e)
+§ 3 Abs. 4, f)
+§ 3 Abs. 4, g)
+§ 3 Abs. 5
+§ 3 Abs. 5
+
+22
+
+Beschluss
+06.01.2004
+27.05.2008
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+27.05.2008
+24.01.2012
+18.12.2001
+03.10.2000
+06.01.2004
+27.05.2008
+22.02.2011
+18.12.2001
+06.01.2004
+27.05.2008
+22.02.2011
+14.06.2011
+18.12.2001
+14.06.2011
+03.10.2000
+27.05.2008
+07.07.2009
+06.01.2004
+27.05.2008
+27.05.2008
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+27.05.2008
+07.07.2009
+
+Inkrafttreten
+01.01.2004
+01.06.2008
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.06.2008
+01.03.2012
+01.01.2002
+14.10.2000
+01.01.2004
+01.06.2008
+01.03.2011
+01.01.2002
+01.01.2004
+01.06.2008
+01.03.2011
+01.07.2011
+01.01.2002
+01.07.2011
+14.10.2000
+01.06.2008
+01.07.2009
+01.01.2004
+01.06.2008
+01.06.2008
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.06.2008
+01.07.2009
+
+Änderung
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 28, 7
+GS 29, 749
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 29, 749
+GS 31, 395
+GS 27, 293
+GS 26, 731
+GS 28, 7
+GS 29, 749
+GS 31, 57
+GS 27, 293
+GS 28, 7
+GS 29, 749
+GS 31, 57
+GS 31, 153
+GS 27, 293
+GS 31, 153
+GS 26, 731
+GS 29, 749
+GS 30, 225
+GS 28, 7
+GS 29, 749
+GS 29, 749
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 29, 749
+GS 30, 225
+
+153.3
+Element
+§ 3 Abs. 6
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, e)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, i)
+§ 4 Abs. 1, i)
+§ 4 Abs. 1, k)
+§ 4 Abs. 1, k)
+§ 4 Abs. 1, k)
+§ 4 Abs. 1, l)
+§ 4 Abs. 1, l)
+§ 4 Abs. 1, m)
+§ 4 Abs. 1, n)
+§ 4 Abs. 1, o)
+§ 4 Abs. 1, o)
+§ 4 Abs. 1, o)
+§ 4 Abs. 1, p)
+§ 4 Abs. 1, p)
+§ 4 Abs. 1, q)
+§ 4 Abs. 1, q)
+§ 4 Abs. 1, r)
+§ 4 Abs. 1, s)
+§ 4 Abs. 1, t)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
+§ 5 Abs. 1, d)
+§ 5 Abs. 1, e)
+§ 5 Abs. 1, f)
+§ 5 Abs. 1, f)
+§ 5 Abs. 1, g)
+
+Beschluss
+07.07.2009
+24.01.2012
+07.07.2009
+24.01.2012
+03.10.2000
+18.12.2001
+06.01.2004
+03.10.2000
+03.10.2000
+06.01.2004
+03.10.2000
+06.01.2004
+03.10.2000
+06.01.2004
+03.10.2000
+06.01.2004
+03.10.2000
+06.01.2004
+27.05.2008
+06.01.2004
+22.02.2011
+06.01.2004
+06.01.2004
+06.01.2004
+31.05.2005
+27.05.2008
+06.01.2004
+24.01.2012
+27.05.2008
+22.02.2011
+07.07.2009
+07.07.2009
+07.07.2009
+22.02.2011
+27.05.2008
+27.05.2008
+06.01.2004
+27.05.2008
+22.02.2011
+06.01.2004
+
+Inkrafttreten
+01.07.2009
+01.03.2012
+01.07.2009
+01.03.2012
+14.10.2000
+01.01.2002
+01.01.2004
+14.10.2000
+14.10.2000
+01.01.2004
+14.10.2000
+01.01.2004
+14.10.2000
+01.01.2004
+14.10.2000
+01.01.2004
+14.10.2000
+01.01.2004
+01.06.2008
+01.01.2004
+01.03.2011
+01.01.2004
+01.01.2004
+01.01.2004
+11.06.2005
+01.06.2008
+01.01.2004
+01.03.2012
+01.06.2008
+01.03.2011
+01.07.2009
+01.07.2009
+01.07.2009
+01.03.2011
+01.06.2008
+01.06.2008
+01.01.2004
+01.06.2008
+01.03.2011
+01.01.2004
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 30, 225
+GS 31, 395
+GS 30, 225
+GS 31, 395
+GS 26, 731
+GS 27, 293
+GS 28, 7
+GS 26, 731
+GS 26, 731
+GS 28, 7
+GS 26, 731
+GS 28, 7
+GS 26, 731
+GS 28, 7
+GS 26, 731
+GS 28, 7
+GS 26, 731
+GS 28, 7
+GS 29, 749
+GS 28, 7
+GS 31, 57
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 28, 359
+GS 29, 749
+GS 28, 7
+GS 31, 395
+GS 29, 749
+GS 31, 57
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 31, 57
+GS 29, 749
+GS 29, 749
+GS 28, 7
+GS 29, 749
+GS 31, 57
+GS 28, 7
+
+23
+
+153.3
+Element
+§ 5 Abs. 1, g)
+§ 5 Abs. 1, g)
+§ 5 Abs. 1, h)
+§ 5 Abs. 1, h)
+§ 6 Abs. 1, b)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
+§ 6 Abs. 1, h)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1, m)
+§ 6 Abs. 1, n)
+§ 6 Abs. 1, n)
+§ 6 Abs. 1, o)
+§ 6 Abs. 1, o)
+§ 6 Abs. 1, p)
+§ 6 Abs. 1, p)
+§ 6 Abs. 1, q)
+§ 6 Abs. 1, r)
+§ 6 Abs. 1, s)
+§ 6 Abs. 1, t)
+§ 6 Abs. 1, t)
+§ 6 Abs. 1, u)
+§ 6 Abs. 1, u)
+§ 6 Abs. 1, u)
+§ 6 Abs. 1, v)
+§ 6 Abs. 1, v)
+§ 6 Abs. 1, w)
+§ 6 Abs. 1, x)
+§ 6 Abs. 1, y)
+§ 6 Abs. 1, za)
+§ 6 Abs. 1, zb)
+§ 6 Abs. 1, zc)
+§ 6 Abs. 1, zd)
+§ 6 Abs. 1, ze)
+§ 6 Abs. 1, ze)
+§ 6 Abs. 1, zf)
+§ 6 Abs. 1, zf)
+
+24
+
+Beschluss
+14.10.2005
+22.02.2011
+06.01.2004
+27.05.2008
+22.02.2011
+06.01.2004
+07.07.2009
+13.12.2011
+06.01.2004
+06.01.2004
+22.02.2011
+22.02.2011
+07.07.2009
+03.10.2000
+27.05.2008
+06.01.2004
+24.01.2012
+06.01.2004
+22.02.2011
+22.02.2011
+06.01.2004
+07.07.2009
+03.10.2000
+27.05.2008
+03.10.2000
+06.01.2004
+27.05.2008
+03.10.2000
+31.05.2005
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+06.01.2004
+18.12.2001
+06.01.2004
+
+Inkrafttreten
+01.01.2006
+01.03.2011
+01.01.2004
+01.06.2008
+01.03.2011
+01.01.2004
+01.07.2009
+17.12.2011
+01.01.2004
+01.01.2004
+01.03.2011
+01.03.2011
+01.07.2009
+14.10.2000
+01.06.2008
+01.01.2004
+01.03.2012
+01.01.2004
+01.03.2011
+01.03.2011
+01.01.2004
+01.07.2009
+14.10.2000
+01.06.2008
+14.10.2000
+01.01.2004
+01.06.2008
+14.10.2000
+11.06.2005
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2004
+01.01.2002
+01.01.2004
+
+Änderung
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 28, 497
+GS 31, 57
+GS 28, 7
+GS 29, 749
+GS 31, 57
+GS 28, 7
+GS 30, 225
+GS 31, 345
+GS 28, 7
+GS 28, 7
+GS 31, 57
+GS 31, 57
+GS 30, 225
+GS 26, 731
+GS 29, 749
+GS 28, 7
+GS 31, 395
+GS 28, 7
+GS 31, 57
+GS 31, 57
+GS 28, 7
+GS 30, 225
+GS 26, 731
+GS 29, 749
+GS 26, 731
+GS 28, 7
+GS 29, 749
+GS 26, 731
+GS 28, 359
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 28, 7
+GS 27, 293
+GS 28, 7
+
+153.3
+Element
+§ 6 Abs. 1, zf)
+§ 6 Abs. 1, zg)
+§ 6 Abs. 1, zg)
+§ 6 Abs. 1, zg)
+§ 6 Abs. 1, zh)
+§ 6 Abs. 1, zi)
+§ 6 Abs. 1, zk)
+§ 6 Abs. 1, zl)
+§ 6 Abs. 1, zm)
+§ 6 Abs. 1, zn)
+§ 6 Abs. 1, zo)
+§ 6 Abs. 1, zo)
+§ 6 Abs. 1, zp)
+§ 6 Abs. 1, zq)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, g)
+§ 7 Abs. 1, g)
+§ 7 Abs. 1, g)
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, i)
+
+Beschluss
+07.07.2009
+18.12.2001
+06.01.2004
+27.05.2008
+06.01.2004
+06.01.2004
+27.05.2008
+27.05.2008
+07.07.2009
+07.07.2009
+22.02.2011
+24.01.2012
+24.01.2012
+24.01.2012
+18.12.2001
+27.05.2008
+19.06.2012
+18.12.2001
+06.01.2004
+27.05.2008
+27.05.2008
+22.02.2011
+19.06.2012
+27.05.2008
+06.01.2004
+06.01.2004
+31.05.2005
+27.05.2008
+22.02.2011
+06.01.2004
+27.05.2008
+07.07.2009
+22.02.2011
+06.01.2004
+31.05.2005
+27.05.2008
+03.10.2000
+06.01.2004
+27.05.2008
+27.05.2008
+
+Inkrafttreten
+01.07.2009
+01.01.2002
+01.01.2004
+01.06.2008
+01.01.2004
+01.01.2004
+01.06.2008
+01.06.2008
+01.07.2009
+01.07.2009
+01.03.2011
+01.03.2012
+01.03.2012
+01.03.2012
+01.01.2002
+01.06.2008
+01.07.2012
+01.01.2002
+01.01.2004
+01.06.2008
+01.06.2008
+01.03.2011
+01.07.2012
+01.06.2008
+01.01.2004
+01.01.2004
+11.06.2005
+01.06.2008
+01.03.2011
+01.01.2004
+01.06.2008
+01.07.2009
+01.03.2011
+01.01.2004
+11.06.2005
+01.06.2008
+14.10.2000
+01.01.2004
+01.06.2008
+01.06.2008
+
+Änderung
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
+GS 30, 225
+GS 27, 293
+GS 28, 7
+GS 29, 749
+GS 28, 7
+GS 28, 7
+GS 29, 749
+GS 29, 749
+GS 30, 225
+GS 30, 225
+GS 31, 57
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 27, 293
+GS 29, 749
+GS 31, 539
+GS 27, 293
+GS 28, 7
+GS 29, 749
+GS 29, 749
+GS 31, 57
+GS 31, 539
+GS 29, 749
+GS 28, 7
+GS 28, 7
+GS 28, 359
+GS 29, 749
+GS 31, 57
+GS 28, 7
+GS 29, 749
+GS 30, 225
+GS 31, 57
+GS 28, 7
+GS 28, 359
+GS 29, 749
+GS 26, 731
+GS 28, 7
+GS 29, 749
+GS 29, 749
+
+25
+
+153.3
+Element
+§ 7 Abs. 1, k)
+§ 7 Abs. 1, k)
+§ 7 Abs. 1, l)
+§ 7 Abs. 1, l)
+§ 7 Abs. 1, m)
+§ 7 Abs. 1, m)
+§ 7 Abs. 1, n)
+§ 7 Abs. 1, o)
+§ 7 Abs. 1, p)
+§ 7 Abs. 1, p)
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, f)
+§ 8 Abs. 1, f)
+§ 8 Abs. 1, g)
+§ 8 Abs. 1, h)
+§ 8 Abs. 1, i)
+§ 8 Abs. 1, i)
+§ 8 Abs. 1, k)
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, c)
+§ 9 Abs. 1, c)
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, e)
+§ 9 Abs. 1, f)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
+§ 12 Abs. 1, 1.,
+b)
+§ 12 Abs. 1, 2.,
+c)
+§ 12 Abs. 1, 3.
+§ 12 Abs. 1, 3.,
+a)
+
+26
+
+Beschluss
+18.12.2001
+27.05.2008
+18.12.2001
+27.05.2008
+06.01.2004
+27.05.2008
+27.05.2008
+07.07.2009
+27.05.2008
+07.07.2009
+27.05.2008
+11.12.2007
+31.05.2005
+06.01.2004
+11.12.2007
+06.01.2004
+06.01.2004
+03.10.2000
+06.01.2004
+06.01.2004
+06.01.2004
+27.05.2008
+06.01.2004
+27.05.2008
+06.01.2004
+27.05.2008
+03.10.2000
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+22.02.2011
+
+Inkrafttreten
+01.01.2002
+01.06.2008
+01.01.2002
+01.06.2008
+01.01.2004
+01.06.2008
+01.06.2008
+01.07.2009
+01.06.2008
+01.07.2009
+01.06.2008
+01.01.2008
+11.06.2005
+01.01.2004
+01.01.2008
+01.01.2004
+01.01.2004
+14.10.2000
+01.01.2004
+01.01.2004
+01.01.2004
+01.06.2008
+01.01.2004
+01.06.2008
+01.01.2004
+01.06.2008
+14.10.2000
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.03.2011
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+wieder in Kraft
+aufgehoben
+wieder in Kraft
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+
+GS Fundstelle
+GS 27, 293
+GS 29, 749
+GS 27, 293
+GS 29, 749
+GS 28, 7
+GS 29, 749
+GS 29, 749
+GS 30, 225
+GS 29, 749
+GS 30, 225
+GS 29, 749
+GS 29, 557
+GS 28, 359
+GS 28, 7
+GS 29, 557
+GS 28, 7
+GS 28, 7
+GS 26, 731
+GS 28, 7
+GS 28, 7
+GS 28, 7
+GS 29, 749
+GS 28, 7
+GS 29, 749
+GS 28, 7
+GS 29, 749
+GS 26, 731
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 31, 57
+
+18.12.2001
+
+01.01.2002
+
+eingefügt
+
+GS 27, 293
+
+06.01.2004
+22.02.2011
+
+01.01.2004
+01.03.2011
+
+geändert
+geändert
+
+GS 28, 7
+GS 31, 57
+
+153.3
+Element
+§ 12 Abs. 1, 3.,
+b)
+§ 12 Abs. 1, 3.,
+c)
+§ 12 Abs. 1, 3.,
+d)
+§ 12 Abs. 1, 3.,
+d)
+§ 12 Abs. 1, 3.,
+e)
+§ 12 Abs. 1, 3.,
+e)
+§ 12 Abs. 1, 3.,
+f)
+§ 12 Abs. 1, 3.,
+g)
+§ 12 Abs. 1, 3.,
+h)
+§ 12 Abs. 1, 3.,
+h)
+§ 12 Abs. 1, 3.,
+i)
+§ 12 Abs. 1, 3.,
+i)
+§ 12 Abs. 1, 3.,
+k)
+§ 12 Abs. 1, 3.,
+k)
+§ 12 Abs. 1, 3.,
+l)
+§ 12 Abs. 1, 3.,
+l)
+§ 12 Abs. 1, 5.,
+a)
+§ 12 Abs. 1, 5.,
+b)
+§ 12 Abs. 1, 5.,
+c)
+§ 12 Abs. 1, 5.,
+d)
+
+Beschluss
+22.02.2011
+
+Inkrafttreten
+01.03.2011
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+GS 31, 57
+
+22.02.2011
+
+01.03.2011
+
+aufgehoben
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+22.02.2011
+
+01.03.2011
+
+aufgehoben
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+22.02.2011
+
+01.03.2011
+
+geändert
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+22.02.2011
+
+01.03.2011
+
+aufgehoben
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+22.02.2011
+
+01.03.2011
+
+aufgehoben
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+22.02.2011
+
+01.03.2011
+
+aufgehoben
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+eingefügt
+
+GS 29, 749
+
+22.02.2011
+
+01.03.2011
+
+aufgehoben
+
+GS 31, 57
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+27.05.2008
+
+01.06.2008
+
+geändert
+
+GS 29, 749
+
+27
+
+153.3
+Element
+§ 18
+
+28
+
+Beschluss
+24.01.2012
+
+Inkrafttreten
+01.03.2012
+
+Änderung
+Titel geändert
+
+GS Fundstelle
+GS 31, 395
