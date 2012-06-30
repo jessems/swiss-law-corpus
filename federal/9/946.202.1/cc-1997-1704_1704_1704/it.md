@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120501-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° maggio 2012)
+del 25 giugno 1997 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -350,6 +350,7 @@ Rifiuto del permesso generale d’esportazione
 1 Il PGO e il PGS sono rifiutati se:
 
 a.
+
 16
 17
 18
@@ -357,6 +358,7 @@ a.
 20
 
 vi è un motivo di rifiuto secondo l’articolo 6; o
+
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -440,7 +442,7 @@ dal 1° feb. 2005 (RU 2005 601).
 RS 514.51
 RS 946.201
 RS 732.1
-Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
+Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 349).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -718,7 +720,7 @@ beni sono destinati a un Paese menzionato nell’allegato 4.47
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
 dal 1° mag. 2007 (RU 2007 1469).
-Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
+Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -815,11 +817,11 @@ e.
 l’ordinanza del DMF del 28 giugno 199356 concernente gli agenti biologici
 sottoposti ad autorizzazione.
 
-Art. 2957
+Art. 29
 
 Modifica del diritto vigente
 
-…58
+…57
 Art. 30
 
 Entrata in vigore
@@ -832,7 +834,6 @@ La presente ordinanza entra in vigore il 1° ottobre 1997.
 55
 56
 57
-58
 
 12
 
@@ -841,25 +842,23 @@ La presente ordinanza entra in vigore il 1° ottobre 1997.
 [RU 1983 361, 1994 1328 art. 13 n. 1, 1995 5650]
 [RU 1992 213, 1997 17 art. 38 n. 1]
 [RU 1993 2268]
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 349).
-Le mod. possono essere consultate alla RU 1997 1704.
+Le mod. possono essere consultate alla RU 1997 1704 e 2002 349.
 
 Ordinanza sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegati 1 – 359
+Allegati 1 – 358
 (art. 3 cpv. 1)
 
-59
+58
 
 I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2009 6371,
-2012 1773). Sono disponibili su Internet al seguente indirizzo: www.seco.admin.ch > Temi
-> Politica economica esterna > Controlli delle esportazioni > Prodotti industriali (dual use)
-e beni militari speciali (licensing) > Legge e elenchi dei beni. Estratti possono essere chiesti
-alla Segreteria di Stato dell’economia, Settore Controlli all’esportazione/Prodotti
-industriali, Holzikofenweg 36, 3003 Berna, oppure consultati presso tale sede durante gli
-orari di lavoro usuali.
+2012 1773 3249). Possono essere consultati in Internet all’indirizzo www.seco.admin.ch >
+Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali
+(dual use) e beni militari speciali (licensing) > Legge e elenchi dei beni, ed è ottenibile
+presso la Segreteria di Stato dell’economia, Settore Controlli all’esportazione/Prodotti
+industriali, Holzikofenweg 36, 3003 Berna, o consultabile presso tale sede durante gli orari
+d’ufficio usuali.
 
 13
 
@@ -867,7 +866,7 @@ orari di lavoro usuali.
 
 Commercio
 
-Allegato 460
+Allegato 459
 (art. 8 e 13)
 
 Elenco degli Stati di cui agli articoli 8 e 13
@@ -901,7 +900,7 @@ Turchia
 Ucraina
 Ungheria
 
-60
+59
 
 14
 
@@ -911,15 +910,15 @@ Nuovo testo giusta il n. I dell’O del DFE del 1° lug. 2005, in vigore dal 1°
 Ordinanza sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegato 561
+Allegato 560
 (art. 3 cpv. 1)
 
 Beni non soggetti ai controlli delle esportazioni concordati
 a livello internazionale
 
+60
 61
 62
-63
 
 1.
 
@@ -928,11 +927,11 @@ munizioni conformemente alla legge del 20 giugno 1997 sulle armi che non
 sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3
 della presente ordinanza. Fanno eccezione, nel commercio non professionale,
 pugnali e coltelli conformemente all’articolo 7 capoverso 2 dell’ordinanza del
-21 settembre 199862 sulle armi.
+21 settembre 199861 sulle armi.
 
 2.
 
-Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197763
+Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197762
 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e
 agli allegati 2 e 3 della presente ordinanza.
 
@@ -952,49 +951,49 @@ RS 941.41
 
 Commercio
 
-Allegato 664
+Allegato 663
 (art. 13 cpv. 4)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
+63
 64
 65
 66
 67
 68
-69
 
 16
 
 a.
 
-l’Accordo del 26 ottobre 200465 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200464 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200466 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+l’Accordo del 26 ottobre 200465 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200467 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200466 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata
 in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200568 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200567 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis
 di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la
 Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200869 tra la Confederazione Svizzera, l’Unione
+il Protocollo del 28 febbraio 200868 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della

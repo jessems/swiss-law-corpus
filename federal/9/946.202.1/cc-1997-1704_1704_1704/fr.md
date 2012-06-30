@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120501-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er mai 2012)
+du 25 juin 1997 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
@@ -910,9 +910,8 @@ Annexes 1 à 358
 14
 
 Ces annexes et leurs mod. ne sont publiées ni au RO ni au RS (voir RO 2009 6371 et
-2012 1773). Les annexes sont disponibles sous www.seco.admin.ch > Thèmes > Politique
-économique extérieure > Contrôles à l’exportation Produits industriels. Des tirés à part
-peuvent être obtenus au SECO, secteur contrôles à l’exportation/produits industriels.
+2012 1773 3249). Les annexes sont disponibles sous www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à l’exportation Produits industriels. Des tirés à
+part peuvent être obtenus au SECO, secteur contrôles à l’exportation/produits industriels.
 
 Ordonnance sur le contrôle des biens
 
