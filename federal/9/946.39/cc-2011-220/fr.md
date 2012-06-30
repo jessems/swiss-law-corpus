@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/220"
 title: "Ordonnance du 30 mars 2011 relative aux règles d'origine régissant l'octroi de préférences tarifaires aux pays en développement (Ordonnance relative aux règles d'origine, OROPD)"
 short: "OROPD"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20110501-fr-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20120701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ préférences tarifaires aux pays en développement
 946.39
 
 (Ordonnance relative aux règles d’origine, OROPD)
-du 30 mars 2011 (Etat le 1er mai 2011)
+du 30 mars 2011 (Etat le 1er juillet 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -46,7 +46,7 @@ que les conditions territoriales (chap. 3) sont remplies;
 
 c.
 
-que les preuves de l’origine (chap. 4) sont présentées lors de l’importation,
+que les preuves de l’origine (chap. 4) sont présentées lors de l’importation;
 et
 
 d.
@@ -84,7 +84,7 @@ La présente ordonnance est applicable:
 a.
 
 en Suisse et dans les régions incluses dans son territoire douanier, c’est-àdire la Principauté de Liechtenstein4 et la commune allemande de Büsingen
-am Hochrhein5, et
+am Hochrhein5; et
 
 b.
 
@@ -514,7 +514,7 @@ en demande la délivrance. Sur demande des autorités douanières suisses, le b�
 sation visée à l’al. 1. Elles peuvent retirer l’autorisation si le bénéficiaire:
 a.
 
-en fait un usage abusif, de quelque façon que ce soit, ou
+en fait un usage abusif, de quelque façon que ce soit; ou
 
 b.
 
@@ -595,7 +595,7 @@ a.
 
 que la valeur ajoutée dans ce pays soit supérieure à la valeur en douane la
 plus élevée des produits utilisés originaires d’un autre pays membre du
-groupement régional, et
+groupement régional; et
 
 b.
 
@@ -801,7 +801,7 @@ fournie par la présentation des documents suivants aux autorités douanières c
 a.
 
 un titre justificatif du transport unique établi dans le pays bénéficiaire, sous
-le couvert duquel s’est effectué le transport à travers le pays de transit, ou
+le couvert duquel s’est effectué le transport à travers le pays de transit; ou
 
 b.
 
@@ -812,7 +812,7 @@ contenant les renseignements suivants:
 embarquement et de leur débarquement, avec indication des navires ou
 autres moyens de transport utilisés,
 3. certification des conditions dans lesquelles s’est effectué le séjour des
-produits dans le pays de transit, ou
+produits dans le pays de transit; ou
 
 c.
 
@@ -844,7 +844,7 @@ que l’exportateur a vendu ou cédé les produits à un destinataire en Suisse;
 c.
 
 que les produits ont été expédiés en Suisse dans l’état où ils ont été expédiés
-en vue de l’exposition, et
+en vue de l’exposition; et
 11
 
 946.39
@@ -886,7 +886,7 @@ b.
 un certificat d’origine de remplacement (formule A), établi par les autorités
 douanières de la Norvège, de la Turquie ou d’un Etat membre de l’Union
 européenne sur la base d’un certificat d’origine (formule A), délivré par
-l’autorité gouvernementale compétente du pays bénéficiaire, ou
+l’autorité gouvernementale compétente du pays bénéficiaire; ou
 
 c.
 
@@ -1024,7 +1024,7 @@ des produits et l’exactitude des indications portées sur le formulaire;
 
 c.
 
-que l’exportation des produits originaires est effectivement réalisée ou assurée, et
+que l’exportation des produits originaires est effectivement réalisée ou assurée; et
 
 d.
 
@@ -1043,7 +1043,7 @@ après expiration du délai:
 a.
 
 lorsque ce délai n’a pas pu être respecté pour des raisons de force majeure
-ou compte tenu de circonstances exceptionnelles, ou
+ou compte tenu de circonstances exceptionnelles; ou
 
 b.
 
@@ -1115,7 +1115,7 @@ moment par un ou plusieurs autres certificats d’origine (formule A):
 a.
 
 lorsque les produits concernés par les documents de référence de base sont
-sous surveillance douanière, et
+sous surveillance douanière; et
 
 b.
 
@@ -1207,14 +1207,8 @@ Déclaration sur facture
 Art. 35
 1 Une déclaration sur facture peut être établie:
 
-a.
-
-par un exportateur agréé en Suisse, autorisé par la Direction générale des
-douanes à délivrer des preuves d’origine en vertu de la procédure simplifiée
-lors de l’exportation vers un pays bénéficiaire; la procédure est conforme
-aux dispositions de l’Accord du 22 juillet 1972 entre la Suisse et la
-Communauté économique européenne12;
-
+a.12 par un exportateur agréé en Suisse, conformément aux dispositions de
+l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine;
 b.
 
 par tout exportateur dont les envois de produits originaires ne dépassent pas
@@ -1260,14 +1254,15 @@ aux autorités douanières ou aux autres autorités gouvernementales du pays imp
 a.
 
 d’un certificat d’origine (formule A) délivré par les autorités douanières ou
-d’autres autorités gouvernementales du pays bénéficiaire, ou
+d’autres autorités gouvernementales du pays bénéficiaire; ou
 
 b.
 
 d’une déclaration sur facture établie dans le pays bénéficiaire aux termes de
 l’art. 35.
 
-RS 0.632.401
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 23 mai 2012 sur la délivrance des
+preuves d’origine, en vigueur depuis le 1er juillet 2012 (RO 2012 3477).
 
 17
 
@@ -1287,7 +1282,7 @@ aux autorités douanières suisses par la présentation:
 a.
 
 d’un certificat d’origine (formule A) délivré par les autorités douanières ou
-d’autres autorités gouvernementales du pays bénéficiaire, ou
+d’autres autorités gouvernementales du pays bénéficiaire; ou
 
 b.
 
