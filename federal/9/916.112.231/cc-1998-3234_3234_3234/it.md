@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Ordinanza del DFE
 concernente le agevolazioni doganali, i valori di resa e le
 ricette standard1
-del 7 dicembre 1998
+del 7 dicembre 1998 (Stato 1° luglio 2012)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19982 sull’agricoltura;
 visti gli articoli 6 capoverso 5 e 28 capoversi 3 e 4 dell’ordinanza del
 26 ottobre 20113 sulle importazioni agricole,4
@@ -108,29 +108,38 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-Disposizione transitoria relativa alla modifica del 25 giugno 200810
-Le aliquote di dazio calcolate secondo l’articolo 2a sono aumentate di 1 franco il
-quintale dal 1° luglio 2009 fino al 30 giugno 2011.
-
 7
 
 8
 9
-10
 
 2
 
 Introdotto dal n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523). Nuovo testo giusta il
 n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827). Vedi
-anche la disp. trans. della modifica del 25 giu. 2008 alla fine del presente testo.
+anche la disp. trans. della mod. del 25 giu. 2008 alla fine del presente testo.
 RS 632.10, all.
-Nuovo testo giusta il n. I dell’O del DFE del 18 dic. 2002 (RU 2003 131).
-RU 2008 3827
-
-916.112.231
+Nuovo testo giusta il n. I dell’O del DFE del 18 dic. 2002, in vigore dal 1° gen. 2003
+(RU 2003 131).
 
 Agevolazioni doganali applicabili agli alimenti per animali
 e ai semi oleosi
+
+916.112.231
+
+Disposizione transitoria relativa alla modifica del 25 giugno 200810
+Le aliquote di dazio calcolate secondo l’articolo 2a sono aumentate di 1 franco il
+quintale dal 1° luglio 2009 fino al 30 giugno 2011.
+
+10
+
+RU 2008 3827
+
+3
+
+916.112.231
+
+Agricoltura
 
 Allegato 111
 (art. 2)
@@ -171,7 +180,10 @@ Base: raffinati
 4224
 4226
 4227
+
 11
+
+4
 
 Altre frutta a guscio, fresche o secche, anche
 sgusciate o decorticate:
@@ -248,14 +260,13 @@ oleosi/estrazione
 Aggiornato dal n. I delle O del DFE del 2 mag. 2005 (RU 2005 2153), del 18 nov. 2009
 (RU 2009 6359) e dal n. II del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 6497).
 
-3
-
 916.112.231
+
+Agevolazioni doganali applicabili agli alimenti per animali
+e ai semi oleosi
 
 Voce
 di tariffa
-
-Agricoltura
 
 Designazione della merce
 
@@ -295,8 +306,6 @@ Base: raffinati
 9024
 9026
 9027
-
-4
 
 Copra:
 per la fabbricazione dell’olio:
@@ -359,7 +368,6 @@ altri:
 tramite estrazione
 tramite pressatura
 semi di colza:
-per la fabbricazione dell’olio:
 
 Panelli e grumi
 oleosi/estrazione
@@ -392,13 +400,14 @@ oleosi/estrazione
 58
 63
 
-916.112.231
+5
 
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
+916.112.231
 
 Voce
 di tariffa
+
+Agricoltura
 
 Designazione della merce
 
@@ -441,6 +450,9 @@ Base: raffinati
 3021
 3023
 
+6
+
+per la fabbricazione dell’olio:
 per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
 tramite estrazione
@@ -545,9 +557,10 @@ oleosi/estrazione
 
 50
 
-5
-
 916.112.231
+
+Agevolazioni doganali applicabili agli alimenti per animali
+e ai semi oleosi
 
 Voce
 di tariffa
@@ -583,11 +596,6 @@ Designazione della merce
 9116
 9117
 9922
-9923
-
-6
-
-Agricoltura
 
 tramite pressatura
 altri:
@@ -641,7 +649,6 @@ Semi di karité:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
-tramite estrazione
 
 Onere all’importazione
 Resa per 100 kg di merce grezza
@@ -704,20 +711,16 @@ oleosi/estrazione
 60
 65
 
-35
-
-60
+7
 
 916.112.231
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
 
 Voce
 di tariffa
 
 Designazione della merce
 
+9923
 9924
 9925
 9926
@@ -728,6 +731,11 @@ Designazione della merce
 9986
 9987
 
+8
+
+Agricoltura
+
+tramite estrazione
 tramite pressatura
 altri:
 tramite estrazione
@@ -753,8 +761,10 @@ Base: raffinati
 Panelli e grumi
 oleosi/estrazione
 
+35
 30
 
+60
 65
 60
 65
@@ -768,11 +778,10 @@ oleosi/estrazione
 45
 50
 
-7
-
 916.112.231
 
-Agricoltura
+Agevolazioni doganali applicabili agli alimenti per animali
+e ai semi oleosi
 
 Allegato 212
 
@@ -788,13 +797,10 @@ non lavorati:
 per usi tecnici
 10
 per la fabbricazione di derrate 5
-alimentari:
+alimentari
 
 1012, 1019
 2012, 2019
-
-1001.
-
 3112, 3119
 3212, 3219
 3312, 3319
@@ -805,14 +811,16 @@ alimentari:
 5013, 5019
 6012, 6019
 9022, 9029
+1001.
 1940, 9940
-
 1002.
 1003.
 
 9040
 9020
 9030
+9041
+9060
 
 1004.
 
@@ -822,10 +830,6 @@ alimentari:
 
 14
 
-8
-
-9041
-9060
 9021
 9040
 
@@ -834,23 +838,6 @@ all’importazione
 in % dell’aliquota di dazio
 per l’alimentazione degli
 animali
-
-Frumento (grano) e frumento
-segalato:
-per usi tecnici
-10
-Segale:
-per usi tecnici
-Orzo:
-malto poco germogliato o
-per la fabbricazione di malto
-per la fabbricazione di
-succedanei del caffè
-per l’alimentazione umana
-per usi tecnici
-Avena:
-per l’alimentazione umana
-per usi tecnici
 
 Smercio minimo
 in kg per 100 kg
@@ -884,14 +871,14 @@ voce di tariffa
 
 80
 
-1001.1930,
-9930
+1001.1939,
+9939
 
 10
 
 80
 
-1002.9030
+1002.9039
 
 50
 
@@ -903,7 +890,7 @@ voce di tariffa
 
 80
 
-1003.9050
+1003.9059
 
 23
 15
@@ -912,8 +899,8 @@ voce di tariffa
 
 75
 
-1003.9050
-1003.9050
+1003.9059
+1003.9059
 
 18
 25
@@ -921,25 +908,43 @@ voce di tariffa
 5014
 60
 
-1004.9030
-1004.9030
+1004.9039
+1004.9039
 
-Aggiornato dal n. II delle O del DFE del 18 dic. 2002 (RU 2003 131), dal n. I del 17 mar.
-2006 (RU 2006 1137), dal n. II del 25 giu. 2008 (RU 2008 3827) e dal n. II del 26 ott.
-2011, in vigore dal 1° gen. 2012 (RU 2011 6497).
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante
-di cui all’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01)
-dev’essere versata posticipatamente l’aliquota di dazio fuori contingente per l’orzo della
-voce di tariffa 1003.9049.
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante
-di cui all’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01)
-dev’essere versata posticipatamente l’aliquota di dazio fuori contingente per l’avena della
-voce di tariffa 1004.9029.
+Frumento (grano) e frumento
+segalato:
+per usi tecnici
+10
+Segale:
+per usi tecnici
+Orzo:
+malto poco germogliato o
+per la fabbricazione di malto
+per la fabbricazione di
+succedanei del caffè
+per l’alimentazione umana
+per usi tecnici
+Avena:
+per l’alimentazione umana
+per usi tecnici
+
+Aggiornato dal n. II delle O del DFE del 25 giu. 2008 (RU 2008 3827), del 26 ott. 2011
+(RU 2011 6497) e dal I dell'O del DFE del 14 giu.2012, in vigore dal 1° lug. 2012
+(RU 2012 3571).
+In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
+l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata
+posticipatamente l’aliquota di dazio fuori del contingente per l’orzo della voce di tariffa
+1003.9049.
+In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
+l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata
+posticipatamente l’aliquota di dazio fuori del contingente per l’avena della voce di tariffa
+1004.9029.
+
+9
 
 916.112.231
 
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
+Agricoltura
 
 Voce di tariffa
 
@@ -987,8 +992,8 @@ per l’alimentazione umana
 50
 per usi tecnici
 3
-Quinoa (Chenopodium
-quinoa):
+Quinoa
+(Chenopodium quinoa):
 per l’alimentazione umana
 50
 per usi tecnici
@@ -1011,6 +1016,7 @@ di avena:
 di miglio:
 di orzo:
 60
+Malto, anche torrefatto:
 
 1006.
 
@@ -1037,16 +1043,17 @@ di orzo:
 5040
 6039
 6050
-
-1104.
-
 9027
 9040
+
+1104.
 2220
 2922
 2932
-
+1107.
 15
+
+10
 
 Onere
 all’importazione
@@ -1071,64 +1078,64 @@ voce di tariffa
 5515
 80
 
-1005.9030
-1005.9030
+1005.9039
+1005.9039
 
 70
 
-1006.1020
+1006.1029
 
 76
 
-1006.2020
+1006.2029
 
 20
 80
 
-1007.9030
-1007.9030
+1007.9039
+1007.9039
 
 20
 80
 
-1008.1030
-1008.1030
+1008.1039
+1008.1039
 
 20
 80
 
 1104.2923
-1008.2930
+1008.2939
 
 20
 80
 
-1008.3030
-1008.3030
+1008.3039
+1008.3039
 
 20
 80
 
-1008.4030
-1008.4030
+1008.4039
+1008.4039
 
 20
 80
 
-1008.5030
-1008.5030
+1008.5039
+1008.5039
 
 20
 80
 
-1008.6040
-1008.6040
+1008.6049
+1008.6049
 
 20
 80
 
-1008.9030
-1008.9030
+1008.9037
+1008.9037
 
 28
 36
@@ -1138,33 +1145,26 @@ voce di tariffa
 1104.2923
 1104.2933
 
-In caso di uno smercio minimo inferiore al 45 per cento, per la quantità mancante
-di cui all’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01)
-dev’essere versata posticipatamente l’aliquota di dazio fuori contingente per il granoturco
-della voce di tariffa 1005.9029.
-
-9
+In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
+l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata
+posticipatamente l’aliquota di dazio fuori del contingente per il granoturco della voce di
+tariffa 1005.9029.
 
 916.112.231
 
-Agricoltura
+Agevolazioni doganali applicabili agli alimenti per animali
+e ai semi oleosi
 
 Voce di tariffa
 
-Designazione della merce
-
-1107.
-
-Malto, anche torrefatto:
-per l’alimentazione umana
-
 1012, 2012
-
 1201.
 9091
 1209.
 2912
 9912
+
+Designazione della merce
 
 Onere
 all’importazione
@@ -1185,6 +1185,8 @@ raggiungimento
 gravato con
 l’aliquota della
 voce di tariffa
+
+per l’alimentazione umana
 
 53
 
@@ -1217,35 +1219,13 @@ semi di tamarindo
 2 Valori di resa dei cereali per l’alimentazione umana
 Voce di tariffa
 
-1101. 0043
-0048
-1102. 2010
-9011
-9044
-9051
-9061
-1103. 1119
-1199
-1390
-1919
-1929
-1939
-1992
-1999
-2019
-2029
-2099
-1104. 1290
-1919
-1929
-
-10
-
 Designazione della merce
 
 Onere all’importazione in per cento
 per 100 kg di
 merce grezza
+
+1929
 
 Farina:
 di spelta
@@ -1296,12 +1276,39 @@ triticale
 di orzo
 70.0
 
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
+1992
+
+di frumento (grano, spelta compresa), di segale, di frumento
+
+1101. 0043
+0048
+1102. 2010
+9011
+9044
+9051
+9061
+1103. 1119
+1199
+1390
+1919
+1929
+1939
+1992
+1999
+2019
+2029
+2099
+1104. 1290
+1919
+
+75.0
+
+11
+
+916.112.231
 
 Voce di tariffa
 
-1992
 1999
 2220
 2390
@@ -1320,15 +1327,12 @@ Voce di tariffa
 2093
 2099
 
-916.112.231
+12
+
+Agricoltura
 
 Designazione della merce
 
-Onere all’importazione in per cento
-per 100 kg di
-merce grezza
-
-di frumento (grano, spelta compresa), di segale, di frumento
 segalato o di triticale
 di altri cereali
 Cereali altrimenti lavorati (p. es. mondati, perlati, tagliati o
@@ -1336,9 +1340,6 @@ spezzati):
 di avena
 di granoturco
 di spelta
-
-75.0
-
 di frumento (grano), di segale, di frumento segalato o
 di triticale
 di miglio
@@ -1359,6 +1360,10 @@ segalato o di triticale
 torrefatto
 altro
 
+Onere all’importazione in per cento
+per 100 kg di
+merce grezza
+
 75.0
 65.0
 36.0
@@ -1377,11 +1382,10 @@ altro
 75.0
 75.0
 
-11
-
 916.112.231
 
-Agricoltura
+Agevolazioni doganali applicabili agli alimenti per animali
+e ai semi oleosi
 
 Allegato 316
 (art. 2a cpv. 1 e 2)
@@ -1449,18 +1453,17 @@ Totale
 
 16
 
-12
-
 100.00
 
 Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523, 2010 509). Aggiornato
 dal n. I delle O del DFE del 16 nov. 2009 (RU 2009 5881) e dal n. II del 26 ott. 2011, in
 vigore dal 1° gen. 2012 (RU 2011 6497).
 
+13
+
 916.112.231
 
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
+Agricoltura
 
 Ricetta standard degli alimenti preparati per animali
 della voce di tariffa 2309.9081
@@ -1511,12 +1514,6 @@ Premiscele
 
 Totale
 
-100.0
-
-13
-
-916.112.231
-
 14
 
-Agricoltura
+100.0
