@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/29991/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/29993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6259"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 3 octobre 2006
 
 sur l’agriculture (LAgri)
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l’agriculture (LAgr) ;
 Vu la Constitution du canton de Fribourg du 16 mai 2004 ;
@@ -25,10 +24,15 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Objet
+
 1 La présente loi fixe les buts et les mesures de soutien et de développement
+
 durable de l’agriculture sur les plans économique, écologique et social.
+
 2 Elle comprend les dispositions d’application de la législation fédérale sur
+
 l’agriculture et celles qui se rapportent aux mesures propres au canton de
 Fribourg.
 Art. 2
@@ -85,12 +89,15 @@ Champ d’application
 1 Le champ d’application de la présente loi correspond à celui de la loi
 
 fédérale sur l’agriculture.
+
 2 La loi sur les améliorations foncières est réservée.
 
 CHAPITRE II
 Organisation
 Art. 5
+
 Conseil d’Etat
+
 Le Conseil d’Etat a les attributions suivantes :
 a) il fixe, pour chaque période de quatre ans, les objectifs généraux de
 politique agricole, en particulier de promotion de produits agricoles,
@@ -98,37 +105,24 @@ politique agricole, en particulier de promotion de produits agricoles,
 
 Agriculture – L
 
-b)
-c)
-
-d)
-
-e)
-f)
-
 910.1
 
 détermine les priorités, assure les moyens et les ressources prévisibles
 pour la mise en œuvre des mesures légales et livre pour chaque période
 un rapport de situation ;
-il statue sur les aides financières qui relèvent de sa compétence ;
-il se détermine sur les questions de la politique agricole qui ont une
+b) il statue sur les aides financières qui relèvent de sa compétence ;
+c) il se détermine sur les questions de la politique agricole qui ont une
 portée générale, notamment lors des procédures de consultation de la
 Confédération ;
-il favorise la collaboration intercantonale, approuve les accords conclus
+d) il favorise la collaboration intercantonale, approuve les accords conclus
 avec les tiers en vue de l’application de la présente loi et conclut les
 conventions intercantonales, sous réserve des droits du Grand Conseil ;
-il nomme les membres des commissions désignées ci-après ;
-il remplit les autres tâches qui lui sont expressément attribuées par la
+e) il nomme les membres des commissions désignées ci-après ;
+f) il remplit les autres tâches qui lui sont expressément attribuées par la
 loi.
-
 Art. 6
-
 Direction
-
-1
-
-La Direction chargée des affaires agricoles 1) (ci-après : la Direction)
+1 La Direction chargée des affaires agricoles 1) (ci-après : la Direction)
 exerce la surveillance de l'application de la présente loi et toutes les
 compétences qui ne sont pas attribuées à une autre autorité ou unité
 administrative.
@@ -154,7 +148,6 @@ Institut agricole de l’Etat de Fribourg
 1 L’Institut agricole de l’Etat de Fribourg assure la formation
 professionnelle initiale, supérieure et continue dans les domaines qui sont
 notamment :
-
 3
 
 Agriculture – L
@@ -173,27 +166,28 @@ et alimentaire ainsi que l'agro-commerce.
 de nature technique relevant de ces mêmes domaines et de celles qui lui
 sont confiées par la législation spéciale.
 Art. 9
-
 Préposés locaux à l’agriculture
-
 1 Des préposés locaux chargés de collaborer à l’exécution, au niveau local,
-
 des tâches administratives dans les différents domaines de l’agriculture sont
 institués.
 2
+
 Les cercles d’activité des préposés locaux sont définis par la Direction.
+
 3 Leur statut et leurs tâches sont fixés par la Direction.
+
 Art. 10
 
 Commissaires viticoles
-
-1
 
 Un commissaire viticole est désigné pour chacun des vignobles
 fribourgeois du Vully et de Cheyres/Font.
 2 Ils sont chargés de collaborer à l’exécution, au niveau local, des tâches
 inhérentes à l’Etat dans les différents domaines de la viticulture.
+1
+
 3 Leur statut et leurs tâches sont fixés par la Direction.
+
 Art. 11
 
 Commission de l’agriculture
@@ -213,27 +207,19 @@ l’agriculture.
 
 Agriculture – L
 
-Art. 12
-
 910.1
 
+Art. 12
 Commission pour l’amélioration des structures en agriculture
-
-1
-
-Il est institué une Commission composée de neuf membres au plus,
+1 Il est institué une Commission composée de neuf membres au plus,
 chargée d’examiner et de préaviser les requêtes importantes d’aide en
 matière d’améliorations des structures et d’aide aux exploitations
 paysannes.
 2 Le Conseil d’Etat fixe les montants des aides à partir desquels le préavis
 de la Commission est requis ainsi que son mode de fonctionnement.
 Art. 13
-
 Tiers
-
-1
-
-L’Etat peut, par voie contractuelle, confier à des tiers (organisations
+1 L’Etat peut, par voie contractuelle, confier à des tiers (organisations
 professionnelles et interprofessionnelles, privées et autres) des tâches
 d’exécution de la présente loi.
 2 Il peut reconnaître officiellement des organisations qui remplissent des
@@ -245,19 +231,16 @@ Gestion des propriétés agricoles et viticoles
 1 La gestion des domaines agricoles et viticoles, propriété de l’Etat, relève
 
 de la Direction dont ils dépendent administrativement.
-La Direction assure la coordination des principales activités et
+2 La Direction assure la coordination des principales activités et
 investissements effectués par l’Etat.
 3 Les propriétés de l’Etat sont gérées selon les principes usuels d’économie
 d’entreprise. Elles peuvent toutefois être aussi utilisées à des fins de
 recherche ou à d’autres fins d’utilité publique.
-2
-
 CHAPITRE III
 Formation professionnelle, vulgarisation et conseil, recherche
 appliquée, essais et prestations de service
 Art. 15
 1 Les activités et les mesures en faveur de la formation professionnelle, de
-
 la vulgarisation, du conseil, de la recherche appliquée, d’essais ou de
 services sont régies par la loi sur l’Institut agricole de l’Etat de Fribourg.
 2 La législation sur la formation professionnelle initiale et continue est
@@ -272,8 +255,11 @@ Agriculture – L
 CHAPITRE IV
 Fonds rural
 Art. 16
+
 Formes et buts
+
 1 L’Etat alloue à titre subsidiaire et, le cas échéant, en complément des
+
 mesures fédérales des prêts à intérêt réduit ou sans intérêt pour :
 a) la construction ou la rénovation de bâtiments ou d’installations liés à
 une exploitation agricole, y compris l’habitation ;
@@ -338,7 +324,9 @@ agricoles de la région concernée ;
 g) les producteurs concernés participent à titre prépondérant aux
 entreprises bénéficiaires des prêts.
 2
+
 Le Conseil d’Etat fixe au surplus les conditions des prêts.
+
 Art. 20
 
 Infrastructures d’intérêt régional
@@ -350,7 +338,6 @@ Art. 21 Montant maximal
 
 total, après déduction des éventuelles autres aides publiques.
 2 Ce taux peut atteindre au plus 60 % pour des projets communautaires et
-
 70 % au plus pour des projets réalisés en région de montagne.
 Art. 22
 Garantie et procédure
@@ -366,8 +353,10 @@ Agriculture – L
 CHAPITRE V
 Production, élevage, promotion, commercialisation et sélection
 Art. 23
+
 Principes
-1 L’Etat, dans les limites des crédits alloués, peut contribuer au
+
+L’Etat, dans les limites des crédits alloués, peut contribuer au
 développement de la capacité concurrentielle de l’agriculture
 fribourgeoise :
 a) en favorisant les activités des différentes branches de production, en
@@ -375,6 +364,8 @@ particulier la promotion de l’élevage ;
 b) en encourageant les efforts visant à renforcer la qualité et la protection
 des produits agricoles, leur identification, leur sélection et leur mise en
 valeur ;
+1
+
 c) en soutenant la promotion des ventes ;
 d) en favorisant des mesures ou projets intersectoriels, en particulier en
 matière de développement de l’espace rural.
@@ -392,6 +383,7 @@ Cercle des activités
 1 Les mesures de soutien s’appliquent aux activités définies à l’article 3 de
 
 la loi fédérale du 29 avril 1998 sur l’agriculture.
+
 2 Les activités du tourisme rural bénéficient de prestations identiques.
 
 Art. 25
@@ -417,10 +409,9 @@ Agriculture – L
 2 La Direction fixe le degré de couverture du financement des activités de
 
 service (let. a).
+
 Art. 26
-
 Priorité et importance
-
 La priorité et l’importance des prestations sont fixées selon le poids
 économique de la branche de production, en particulier de l’élevage, leur
 intérêt économique général, l’urgence et la situation financière de l’Etat.
@@ -453,9 +444,7 @@ Une aide cantonale sous forme de contribution d’estivage est allouée, en
 vue d’encourager la mise en valeur de la production fromagère dans la
 région d’estivage.
 Art. 31
-
 b) Forfait
-
 Le montant global annuel de cette contribution est fixé par voie budgétaire
 dans le cadre du programme de politique agricole, conformément à l’article
 5 let. b.
@@ -466,17 +455,14 @@ c) Bénéficiaires
 Le montant des contributions est réparti entre les exploitants d’estivage,
 selon le volume des productions engendré sur les sites d’estivage et destiné
 à la commercialisation.
-
 9
 
 Agriculture – L
 
-Art. 33
-
 910.1
 
+Art. 33
 d) Autres conditions et procédure
-
 Le Conseil d’Etat fixe les critères, les modalités administratives et la
 procédure d’octroi de ces contributions.
 Art. 34
@@ -494,6 +480,7 @@ appel à des experts.
 3 Les montants affectés à ce prix sont fixés annuellement par voie
 budgétaire, en tenant compte du programme selon l’article 5 let. a.
 4 La décision du jury est définitive.
+
 Art. 35
 
 Méthodes et techniques culturales
@@ -503,12 +490,15 @@ l’Etat encourage l’application de méthodes et techniques culturales
 préservant le sol agricole.
 2 Le Conseil d’Etat fixe les mesures y relatives qui peuvent être
 encouragées.
+
 Art. 36
 b) Bénéficiaires
 Les contributions peuvent être octroyées aux exploitations qui s’engagent à
 pratiquer les méthodes concernées pour une durée minimale de cinq ans.
 Art. 37
+
 c) Montants des contributions
+
 Les contributions s’élèvent annuellement au plus à 600 francs par hectare.
 Art. 38
 
@@ -525,7 +515,6 @@ Aides aux exploitations paysannes en difficulté
 collaboration des organisations professionnelles, un plan de mesures
 d’assainissement, de conseil ou de suivi, adapté aux circonstances, pour les
 exploitations en difficulté. La Direction intervient d’office si les
-
 10
 
 Agriculture – L
@@ -540,10 +529,26 @@ des exploitations agricoles, pour autant que ces difficultés ne leur sont pas
 imputables.
 3 Elle dispose à cet effet des fonds mis à disposition par la Confédération et
 du crédit budgétaire affecté à cet effet.
+Art. 39a
+
+Apiculture
+a) Protection des colonies d’abeilles
+L’Etat peut soutenir les activités dont le but est la sauvegarde, le maintien
+ou la promotion des colonies d’abeilles.
+Art. 39b b) Sélection zootechnique
+1 L’Etat veille à l’établissement de conditions optimales pour la sélection
+zootechnique des abeilles, dans le but principal d’éviter des contaminations
+génétiques.
+2 La Direction définit les stations de fécondation et les périmètres protégés
+où le séjour et la transhumance des colonies d’abeilles sont interdits.
 CHAPITRE VII
 Frais de procédure et voies de droit
 Art. 40
+
 Frais de procédure
+
+1
+
 Les frais de procédure liés à l’application de la présente loi peuvent être
 mis partiellement à la charge du requérant. Sont réservées les prescriptions
 spéciales en la matière.
@@ -551,19 +556,23 @@ spéciales en la matière.
 d’un gage immobilier servant à garantir les crédits d’investissements
 fédéraux, les prêts du Fonds rural et les prêts au titre de l’aide aux
 exploitations paysannes sont exonérés des droits sur les gages immobiliers.
-1
-
 Art. 41
 Voies de droit
-Les décisions prises en application de la présente loi sont sujettes à
+1 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 Toutefois, les décisions relatives aux demandes d’aides financières
 rendues par le Service sont sujettes à réclamation auprès de celui-ci, dans
 les dix jours dès leur communication.
+11
+
+Agriculture – L
+
+910.1
+
 3 La réclamation est écrite ; elle contient une brève indication des motifs et
+
 des conclusions.
-1
 
 CHAPITRE VIII
 Dispositions finales
@@ -574,17 +583,12 @@ a) Reprise de contrats
 1 L’ensemble des prêts conclus au nom de la Caisse autonome
 d’amortissement de la dette agricole ou de l’Office cantonal du crédit
 agricole est repris par l’Etat dès l’entrée en vigueur de la présente loi.
-11
-
-Agriculture – L
-
-910.1
-
 2 Le Conseil d’Etat fixe les modalités de cette reprise.
 3 Les contrats de conversion conclus en application du décret du 26 juin
 
 2003 sur l’application de méthodes culturales préservant le sol agricole sont
 maintenus dans les termes convenus.
+
 Art. 43
 
 b) Transfert du Fonds rural
@@ -612,6 +616,12 @@ foncier rural (LALDFR ; RSF 214.2.1) est modifiée comme il suit :
 3. Bail à ferme agricole
 La loi du 24 février 1987 d’application de la loi fédérale sur le bail à ferme
 agricole (RSF 222.4.3) est modifiée comme il suit :
+12
+
+Agriculture – L
+
+910.1
+
 …
 4. Améliorations foncières
 La loi du 30 mai 1990 sur les améliorations foncières (RSF 917.1) est
@@ -624,12 +634,6 @@ Abrogations
 Sont abrogés :
 a) la loi du 7 février 1996 instituant des préposés locaux de l’agriculture
 (RSF 910.3) ;
-12
-
-Agriculture – L
-
-910.1
-
 b) le décret du 27 mai 1994 portant création d’un Fonds rural cantonal
 (RSF 910.4) ;
 c) la loi du 21 novembre 1997 sur la promotion des produits agricoles
@@ -657,3 +661,9 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1) Date d’entrée en vigueur : 1er mars 2007 (ACE 28.11.2006).
 
 13
+
+Agriculture – L
+
+910.1
+
+14
