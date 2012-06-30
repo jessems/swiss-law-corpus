@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20090501-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 631.035
 
-vom 4. April 2007 (Stand am 1. Mai 2009)
+vom 4. April 2007 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 89 Absätze 2 und 3 des Zollgesetzes vom 18. März 20051 (ZG),
@@ -106,9 +106,6 @@ Ziffer
 
 1.23
 
-1.3
-1.31
-
 5
 
 Gebühr
@@ -146,9 +143,6 @@ Zollsicherheit oder der Identität der Waren – von Zollverschlüssen und Zollz
 je Viertelstunde und für jeden Angestellten:
 a. während der Öffnungszeiten der Zollstelle
 b. ausserhalb der Öffnungszeiten der Zollstelle
-Keine Gebühr wird erhoben:
-für Amtshandlungen, die wegen eines Fehlers der EZV
-notwendig sind
 
 Fr. 22.–
 Fr. 27.–
@@ -163,9 +157,9 @@ Fr. 11.–
 Fr. 13.50
 
 Bereinigt gemäss Ziff. III 1 der V vom 30. Jan. 2008 (AS 2008 583), Ziff. I der V vom
-21. Mai 2008 (AS 2008 2627) und Ziff. III der V vom 8. April 2009 über die Ein- und
-Druchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr, in Kraft seit 1. Mai 2009
-(AS 2009 1569).
+21. Mai 2008 (AS 2008 2627), Ziff. III der V vom 8. April 2009 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (AS 2009 1569) und Anhang
+Ziff. 2 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft
+seit 1. Juli 2012 (AS 2012 3477).
 
 3
 
@@ -175,6 +169,8 @@ Zollordnung im Allgemeinen
 
 Ziffer
 
+1.3
+1.31
 1.32
 1.321
 1.322
@@ -197,13 +193,14 @@ Ziffer
 2.2
 2.21
 2.22
-2.23
-2.24
 
 4
 
 Gebühr
 
+Keine Gebühr wird erhoben:
+für Amtshandlungen, die wegen eines Fehlers der EZV
+notwendig sind
 für die Veranlagung mit e-dec-Import-System
 für die Berichtigung von Zollanmeldungen, die als
 «gesperrt» oder «frei/mit» selektioniert wurden, vor deren
@@ -246,8 +243,6 @@ Keine Gebühr wird erhoben:
 für Waren des Reiseverkehrs und diplomatisches oder
 konsularisches Kuriergepäck
 im Durchgangs- und Zwischenauslandsverkehr
-für den direkten Transit im Bahn- und Schiffsverkehr
-für den internationalen Transit mit Carnets ATA
 
 Fr. 30.–
 je Veranlagung
@@ -258,6 +253,8 @@ Gebühren der Zollverwaltung
 
 Ziffer
 
+2.23
+2.24
 2.25
 2.26
 2.27
@@ -275,6 +272,8 @@ Ziffer
 
 Gebühr
 
+für den direkten Transit im Bahn- und Schiffsverkehr
+für den internationalen Transit mit Carnets ATA
 für die Ein- und Ausfuhr von Zeitungen und Zeitschriften
 für die Bestätigung wiederholter Grenzübertritte mit Zollanmeldungen für die vorübergehende Verwendung (ZavV)
 im Bahn- und Schiffsverkehr, sofern nicht zusätzliches
@@ -725,6 +724,7 @@ Ziffer
 
 8
 9
+
 10
 
 10
@@ -774,10 +774,6 @@ aus der Schweiz
 das Ausstellen anderer Bescheinigungen sowie von
 Beglaubigungen
 
-SR 641.51
-SR 641.20
-SR 641.61
-
 Fr. 40.–
 je Dokument
 Fr. 20.– je
@@ -786,6 +782,12 @@ Fr. 10.– je
 Zahlungsnachweis
 Fr. 25.–
 je Dokument
+
+SR 641.51
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute: das BG vom 12. Juni 2009 (SR 641.20).
+SR 641.61
 
 631.035
 
@@ -910,8 +912,8 @@ ATA
 10.311
 10.312
 
-Freihandelsabkommen: Verordnung vom 28. Mai 199714
-über die Ausstellung von Ursprungsnachweisen
+Freihandelsabkommen: Verordnung vom 23. Mai 201214
+über das Ausstellen von Ursprungsnachweisen
 Eine Gebühr wird erhoben für:
 die Vorprüfung der Warenverkehrsbescheinigung (WVB)
 die Nachprüfung bei Unrichtigkeit
@@ -930,7 +932,7 @@ die Ausstellung von Duplikaten von WVB
 
 10.412
 
-Allgemeines Präferenzensystem (APS): Ursprungsregelnverordnung vom 17. April 199615
+Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 30. März 201115
 Eine Gebühr wird erhoben für:
 die nachträgliche Ausstellung von Ursprungszeugnissen
 (UZ)
@@ -1034,9 +1036,8 @@ LSVA-Kontos bzw. eines ZAZ-Kontos
 12
 
 nach Ziff. 6
-nach Ziff. 8.13,
-unter Berücksichtigung von
-Ziff. 8.34
+nach Ziff. 8.13, unter Berücksichtigung von Ziff.
+8.34
 
 Keine Gebühr wird erhoben für:
 LSVA:

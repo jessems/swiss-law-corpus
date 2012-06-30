@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordinanza del 4 aprile 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20090501-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle dogane
 
 631.035
 
-del 4 aprile 2007 (Stato 1° maggio 2009)
+del 4 aprile 2007 (Stato 1° luglio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 89 capoversi 2 e 3 della legge del 18 marzo 20051 sulle dogane (LD),
@@ -95,19 +95,19 @@ Appendice5
 Tariffa degli emolumenti
 Cifra
 
+Tassa
+
 1
 1.1
 
 1.2
-1.21
+10.21
 
 1.22
 
 1.23
 
 5
-
-Tassa
 
 Emolumenti calcolati secondo la tariffa oraria
 Un emolumento è riscosso per:
@@ -128,10 +128,9 @@ b. fuori dell’orario d’apertura degli uffici
 La frazione di un quarto d’ora conta come un quarto d’ora
 intero.
 Un emolumento ridotto è riscosso per:
-la sorveglianza o la scorta simultanea di diversi invii,
-l’insieme dell’invio, per ogni impiegato e per quarto d’ora:
-a. durante l’orario d’apertura degli uffici
-b. fuori dell’orario d’apertura degli uffici
+Un emolumento è riscosso per la regolarizzazione di libretti
+A.T.A
+
 il controllo, fuori dell’area ufficiale, di bestiame da pascolo
 al confine
 per ogni impiegato e per quarto d’ora:
@@ -148,8 +147,12 @@ b. fuori dell’orario d’apertura degli uffici
 fr. 22.–
 fr. 27.–
 
-fr. 22.–
-fr. 27.–
+5 % dei
+tributi d’entrata
+al minimo
+fr. 20.–
+al massimo
+fr. 100.–
 
 fr. 11.–
 fr. 13.50
@@ -158,8 +161,9 @@ fr. 11.–
 fr. 13.50
 
 Aggiornato dal n. III 1 dell’O del 30 gen. 2008 (RU 2008 583), dal n. I dell’O del
-21 mag. 2008 (RU 2008 2627) e dal n. III dell'O dell’8 apr. 2009, in vigore
-dal 1° mag. 2009 (RU 2009 1569).
+21 mag. 2008 (RU 2008 2627), dal n. III dell'O dell’8 apr. 2009 (RU 2009 1569) e n. 2
+dell’all. all’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug.
+2012 (RU 2012 3477).
 
 3
 
@@ -734,9 +738,9 @@ Cifra
 9.12
 9.13
 9.14
-
 8
 9
+
 10
 
 10
@@ -788,16 +792,19 @@ prove del pagamento concernenti la tassa sul traffico pesante
 commisurata alle prestazioni
 la stesura di altre attestazioni e autenticazioni
 
-RS 641.51
-RS 641.20
-RS 641.61
-
 fr. 40.–
 per certificato
 fr. 20.– per mod.
 fr. 10.– per prova
 fr. 25.–
 per documento
+
+RS 641.51
+[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
+2006 2197 all. n. 52, 2006 2673 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
+all. n. II 5 6827. RU 2009 2503 art. 110]. Vedi ora la LF del 12 giu. 2009, in vigore dal 1°
+gen. 2010 (RS 641.20).
+RS 641.61
 
 631.035
 
@@ -935,8 +942,8 @@ A.T.A dei tributi d’entrata
 
 10.312
 
-Accordi di libero scambio: ordinanza del 28 maggio
-199714 sull’approntamento delle prove d’origine
+Accordi di libero scambio: ordinanza del 23 maggio
+201214 sul rilascio di prove dell’origine
 Un emolumento è riscosso per:
 l’esame preliminare dei certificati di circolazione delle merci
 (CCM),
@@ -958,7 +965,7 @@ il rilascio di duplicati di CCM
 10.412
 
 Sistema generale di preferenze (SGP): ordinanza
-del 17 aprile 199615 sulle regole d’origine
+del 30 marzo 201115 sulle regole d’origine
 Un emolumento è riscosso per:
 il rilascio posticipato di CO
 la ripartizione di CO
