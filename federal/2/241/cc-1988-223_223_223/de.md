@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120401-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gegen den unlauteren Wettbewerb
 241
 
 (UWG)
-vom 19. Dezember 1986 (Stand am 1. April 2012)
+vom 19. Dezember 1986 (Stand am 1. Juli 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 96, 97 Absätze 1 und 2 und 122 Absatz 1
@@ -318,25 +318,19 @@ Nichteinhaltung von Arbeitsbedingungen
 
 Unlauter handelt insbesondere, wer Arbeitsbedingungen nicht einhält, die durch
 Rechtssatz oder Vertrag auch dem Mitbewerber auferlegt, oder berufs- oder ortsüblich sind.
-Art. 8
+Art. 820
 
 Verwendung missbräuchlicher Geschäftsbedingungen
 
-Unlauter handelt insbesondere, wer vorformulierte allgemeine Geschäftsbedingungen verwendet, die in irreführender Weise zum Nachteil einer Vertragspartei:
-a.
+Unlauter handelt insbesondere, wer allgemeine Geschäftsbedingungen verwendet,
+die in Treu und Glauben verletzender Weise zum Nachteil der Konsumentinnen und
+Konsumenten ein erhebliches und ungerechtfertigtes Missverhältnis zwischen den
+vertraglichen Rechten und den vertraglichen Pflichten vorsehen.
 
-von der unmittelbar oder sinngemäss anwendbaren gesetzlichen Ordnung
-erheblich abweichen oder
-
-b.
-
-eine der Vertragsnatur erheblich widersprechende Verteilung von Rechten
-und Pflichten vorsehen.
-
-2. Abschnitt: Prozessrechtliche Bestimmungen20
+2. Abschnitt: Prozessrechtliche Bestimmungen21
 Art. 9
 
-Klageberechtigung21
+Klageberechtigung22
 
 1 Wer durch unlauteren Wettbewerb in seiner Kundschaft, seinem Kredit oder beruf-
 
@@ -357,16 +351,19 @@ die Widerrechtlichkeit einer Verletzung festzustellen, wenn sich diese weiterhin
 2 Er kann insbesondere verlangen, dass eine Berichtigung oder das Urteil Dritten
 
 mitgeteilt oder veröffentlicht wird.
-3 Er kann ausserdem nach Massgabe des Obligationenrechts22 auf Schadenersatz und
+3 Er kann ausserdem nach Massgabe des Obligationenrechts23 auf Schadenersatz und
 
 Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen.
 
 20
 21
 22
+23
 
 6
 
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Juli 2012
+(AS 2011 4909; BBl 2009 6151).
 Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in
 Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in
@@ -380,7 +377,7 @@ UWG
 Art. 10
 
 Klageberechtigung von Kunden und Organisationen sowie
-des Bundes23
+des Bundes24
 
 1 Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren
 
@@ -399,7 +396,7 @@ sich statutengemäss dem Konsumentenschutz widmen;
 
 c.
 
-…24
+…25
 
 3 Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum
 
@@ -412,16 +409,16 @@ sind; oder
 b.
 
 die Interessen mehrerer Personen oder einer Gruppe von Angehörigen einer
-Branche oder andere Kollektivinteressen bedroht oder verletzt sind.25
+Branche oder andere Kollektivinteressen bedroht oder verletzt sind.26
 
 4 Sofern der Schutz des öffentlichen Interesses es erfordert, kann der Bundesrat unter
 
 Nennung der entsprechenden Firmen die Öffentlichkeit über unlautere Verhaltensweisen informieren. Bei Wegfall des öffentlichen Interesses werden entsprechende
-Publikationen gelöscht.26
+Publikationen gelöscht.27
 5 Bei Klagen des Bundes ist dieses Gesetz im Sinne von Artikel 18 des Bundes-
 
-gesetzes vom 18. Dezember 198727 über das internationale Privatrecht zwingend
-anzuwenden.28
+gesetzes vom 18. Dezember 198728 über das internationale Privatrecht zwingend
+anzuwenden.29
 Art. 11
 
 Klagen gegen den Geschäftsherrn
@@ -430,13 +427,13 @@ Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei
 dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch
 gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden.
 
-23
 24
-
 25
+
 26
 27
 28
+29
 
 Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in
 Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
@@ -457,20 +454,20 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 
 Unlauterer Wettbewerb
 
-…29
-Art. 12 und 1330
-Art. 13a31
+…30
+Art. 12 und 1331
+Art. 13a32
 
 Beweislastumkehr
 
 1 Der Richter kann vom Werbenden den Beweis für die Richtigkeit von in der Wer-
 
 bung enthaltenen Tatsachenbehauptungen verlangen, wenn dies unter Berücksichtigung der berechtigten Interessen des Werbenden und anderer am Verfahren beteiligter Personen im Einzelfall angemessen erscheint.
-2 …32
+2 …33
 
-Art. 14 und 1533
+Art. 14 und 1534
 
-3. Kapitel: Verwaltungsrechtliche Bestimmungen34
+3. Kapitel: Verwaltungsrechtliche Bestimmungen35
 Art. 16
 
 Pflicht zur Preisbekanntgabe
@@ -483,7 +480,7 @@ zulässig. Dieselbe Pflicht besteht für die vom Bundesrat bezeichneten Dienstle
 2 Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
 3 Für messbare Güter und Leistungen gelten zudem die Bestimmungen von Arti-
 
-kel 11 des Bundesgesetzes vom 9. Juni 197735 über das Messwesen.
+kel 11 des Bundesgesetzes vom 9. Juni 197736 über das Messwesen.
 Art. 17
 
 Preisbekanntgabe in der Werbung
@@ -491,13 +488,13 @@ Preisbekanntgabe in der Werbung
 Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren
 Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
 
-29
 30
 31
 32
 33
 34
 35
+36
 
 8
 
@@ -565,9 +562,9 @@ sich statutengemäss dem Konsumentenschutz widmen.
 
 3 Die Auskunftspflicht entfällt, wenn nach Artikel 42 des Bundesgesetzes über den
 
-Bundeszivilprozess36 die Aussage verweigert werden kann.
-4 Die Bestimmungen der Strafprozessordnung vom 5. Oktober 200737 sowie die
-Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.38
+Bundeszivilprozess37 die Aussage verweigert werden kann.
+4 Die Bestimmungen der Strafprozessordnung vom 5. Oktober 200738 sowie die
+Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.39
 
 Art. 20
 
@@ -576,7 +573,7 @@ Vollzug
 1 Der Vollzug obliegt den Kantonen, die Oberaufsicht dem Bund.
 2 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-3a. Kapitel:39 Zusammenarbeit mit ausländischen Aufsichtsbehörden
+3a. Kapitel:40 Zusammenarbeit mit ausländischen Aufsichtsbehörden
 Art. 21
 
 Zusammenarbeit
@@ -586,10 +583,10 @@ Zusammenarbeit
 zuständigen ausländischen Behörden sowie mit internationalen Organisationen oder
 Gremien zusammenarbeiten und insbesondere Erhebungen koordinieren, sofern:
 
-36
 37
 38
 39
+40
 
 SR 273
 SR 312.0
@@ -644,7 +641,7 @@ die Sperrung von Postfächern.
 2 Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie
 
 Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens
-bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 199240 über den Datenschutz
+bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 199241 über den Datenschutz
 bleibt vorbehalten.
 3 Handelt es sich beim Datenempfänger um eine internationale Organisation oder ein
 
@@ -652,22 +649,22 @@ internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt
 geben.
 
 4. Kapitel: Strafbestimmungen
-Art. 2341
+Art. 2342
 
 Unlauterer Wettbewerb
 
 1 Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 4a, 5 oder 6 begeht,
 
-wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.42
+wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.43
 2 Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt
 
 ist.
-3 Der Bund hat im Verfahren die Rechte eines Privatklägers.43
-40
+3 Der Bund hat im Verfahren die Rechte eines Privatklägers.44
 41
-
 42
+
 43
+44
 
 10
 
@@ -712,16 +709,16 @@ e.
 den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe
 (Art. 16 und 20) zuwiderhandelt,
 
-wird mit Busse bis zu 20 000 Franken bestraft.44
+wird mit Busse bis zu 20 000 Franken bestraft.45
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-Art. 2545
+Art. 2546
 Art. 26
 
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197446 anwendbar.
+die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197447 anwendbar.
 Art. 27
 
 Strafverfolgung
@@ -730,21 +727,21 @@ Strafverfolgung
 2 Die
 
 kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der
-Bundesanwaltschaft und dem Eidgenössischen Volkswirtschaftsdepartement mit.47
+Bundesanwaltschaft und dem Eidgenössischen Volkswirtschaftsdepartement mit.48
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. September 194348 über den unlauteren Wettbewerb wird
+Das Bundesgesetz vom 30. September 194349 über den unlauteren Wettbewerb wird
 aufgehoben.
 
-44
 45
 46
 47
 48
+49
 
 Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
@@ -767,9 +764,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198849
+Datum des Inkrafttretens: 1. März 198850
 
-49
+50
 
 12
 
