@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/20430/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/20432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -405,24 +405,20 @@ niveau ou dénivelés et les jonctions entre routes.
 2 Les frais de construction de croisements nouveaux sont à charge de la
 nouvelle route, y compris les adaptations nécessaires de la ou des routes
 existantes.
-3 Sous réserve des dispositions de l’article 50a, les frais d’assainissement
-des croisements sont répartis entre les routes y accédant, en proportion du
-trafic de chaque branche ainsi que de l’augmentation de la sécurité et de
-l’amélioration dont chacune profite. Le règlement d’exécution précise les
+3 Les frais d’assainissement des croisements sont répartis entre les routes y
+accédant, en fonction du classement de ces dernières et du statut des
+croisements. Le règlement d’exécution précise les critères de répartition de
+ces frais.
 8
 
 741.1
 
 Routes – L
-
-critères d’assainissement et de répartition des frais, y compris ceux de
-l’entretien.
 4 Les intéressés peuvent convenir d’une autre répartition des frais.
 5 En cas de contestation, la Direction décide de la répartition.
+
 Art. 26
-
 Ponts
-
 En cas de construction ou de reconstruction de ponts et d’aqueducs, les
 frais supplémentaires exigés pour l’amélioration du cours d’eau sont portés
 au compte de la correction de ce dernier.
@@ -437,8 +433,11 @@ informés préalablement de la pose de ces installations. Une indemnité
 convenable est versée pour le dommage qui en résulte. A défaut d’entente,
 l’indemnité est fixée par le juge de l’expropriation.
 Art. 28
+
 Déviation de circulation
+
 1 En cas de perturbation du trafic, les propriétaires riverains doivent tolérer
+
 que leurs terrains soient utilisés temporairement pour maintenir la
 circulation, moyennant indemnisation. A défaut d’entente, l’indemnité est
 fixée par le juge de l’expropriation.
@@ -448,7 +447,9 @@ sécurité propres à assurer le trafic sur la déviation et les frais résultan
 cette utilisation, pour le propriétaire de la route, sont à la charge de celui
 qui provoque la déviation.
 Art. 29
+
 Ouverture à la circulation
+
 Les routes publiques ne sont ouvertes à la circulation qu’au moment où
 l’état des travaux et les mesures de sécurité prises le permettent.
 B. Travaux préparatoires et mesures conservatoires
@@ -458,26 +459,24 @@ Mesurages, sondages et piquetages
 ou d’entretien d’une route cantonale ou communale sont autorisées à
 parcourir les terrains nécessaires et à y effectuer les piquetages, mesurages
 et sondages ainsi que tous autres travaux préparatoires utiles. Les intéressés
+sont préalablement informés de ces opérations par publication officielle ou
+par avis personnel s’ils sont peu nombreux.
 
 9
 
 741.1
 
 Routes – L
+2
 
-sont préalablement informés de ces opérations par publication officielle ou
-par avis personnel s’ils sont peu nombreux.
-2 La Direction, respectivement la commune, fixe, d’entente avec les
+La Direction, respectivement la commune, fixe, d’entente avec les
 propriétaires, les indemnités dues pour les dommages causés. A défaut
 d’entente, ces indemnités sont fixées par le juge de l’expropriation.
 3 L’enlèvement des piquets, points de repère, etc., est interdit. La violation
 de cette interdiction entraîne la sanction pénale prévue à l’article 133.
 Art. 31
-
 Interdiction temporaire de bâtir
-
 1 La Direction a le droit de s’opposer à tous travaux de construction ou de
-
 transformations de bâtiments et d’ouvrages de génie civil, ainsi qu’aux
 plantations, s’il est à présumer que ces travaux seraient de nature à entraver
 ou rendre plus onéreuse la construction ou la correction d’une route
@@ -496,8 +495,12 @@ c) les plans du projet définitif.
 2 Le plan des limites de construction et le plan du projet définitif peuvent
 faire l’objet d’un seul et même document.
 Art. 33
+
 Plans de zones réservées
-1 En vue d’assurer la libre disposition des terrains nécessaires à la
+
+1
+
+En vue d’assurer la libre disposition des terrains nécessaires à la
 construction de routes cantonales et communales, l’Etat, respectivement la
 commune, peut établir des plans de zones réservées.
 2 La fixation des zones réservées est rendue publique dans les communes
@@ -505,16 +508,21 @@ par publication dans la Feuille officielle, annonce au pilier public et dépôt
 des plans au secrétariat communal.
 3 Les plans de zones réservées restent déposés, après mise au point, au
 secrétariat communal où ils peuvent être consultés.
+4 La fixation des zones réservées entre en force dès sa publication.
+
 10
 
 741.1
 
 Routes – L
-4 La fixation des zones réservées entre en force dès sa publication.
 
 Art. 34
+
 Effets
-1 Dans les zones réservées, aucune construction nouvelle, aucune
+
+1
+
+Dans les zones réservées, aucune construction nouvelle, aucune
 transformation augmentant la valeur des bâtiments ou des fonds ne peut
 être faite sans l’autorisation de la Direction, s’il s’agit d’une route
 cantonale ou du conseil communal, s’il s’agit d’une route communale.
@@ -525,12 +533,17 @@ pas à la fixation des limites de construction.
 limites de construction ou d’exécution et, au plus tard, huit ans après avoir
 été créées.
 Art. 35
+
 Plan des limites de construction
+
 Le contenu du plan des limites de construction est fixé par les dispositions
 spéciales de la présente loi concernant les limites de construction.
 Art. 36
+
 Plan du projet définitif
+
 1 La construction et la reconstruction d’une route cantonale ou communale
+
 doivent faire l’objet d’un plan du projet définitif qui comprend, entre autres
 éléments, le plan des emprises.
 2 Le plan du projet définitif contient les indications nécessaires sur le genre,
@@ -548,16 +561,13 @@ a) de l’article 22 LATeC, s’il s’agit de routes cantonales ;
 b) des articles 83 à 89 LATeC, s’il s’agit de routes communales ou
 d’objets édilitaires sur routes cantonales.
 Art. 38
-...
 
 Compléments et modifications à un plan d’alignement
 
+...
 Art. 39
-
 Dispense d’enquête publique
-
 1 Les travaux de peu d’importance et ceux dont la réalisation est urgente
-
 peuvent être dispensés de l’enquête publique. Il en va de même lorsqu’un
 
 11
