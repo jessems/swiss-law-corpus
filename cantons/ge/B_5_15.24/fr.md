@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.24"
 title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "2011-06-30"
-source: "https://www.lexfind.ch/tolv/170134/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/170135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
@@ -50,140 +50,21 @@ du prix du billet de chemin de fer demi-tarif ou d'une carte d'abonnement journa
 d'un billet CFF de 1re classe; les autres membres du personnel sont remboursés sur la base du prix d'un billet de 2 e classe.(1)
 6 Lorsque l'usage des transports publics n'est pas approprié, eu égard au lieu de destination ou à l'activité professionnelle déployée, ou que l'usage d'un véhicule privé s'avère
 financièrement plus avantageux, les membres du personnel peuvent, avec l'accord de leur département ou de la chancellerie d'Etat, utiliser leur voiture automobile ou motocycle
-particulier et ont droit à une indemnité kilométrique fixée par application des articles 3 à 8 du présent règlement.
+particulier et ont droit à une indemnité kilométrique fixée par application de l'article 3. Sont exclus les trajets entre le domicile et le lieu de travail. (6)
 7 Les frais de déplacement par avion sont remboursés sur la base d'un billet en classe économique. Exceptionnellement, des dérogations peuvent être admises. Elles requièrent
 l'autorisation préalable du département ou de la chancellerie d'Etat.
 8 Les émissions de gaz à effet de serre dues au déplacement par avion sont compensées par l’achat de crédits carbone proposés par les compagnies aériennes. (5)
-Art. 3 Usage occasionnel d'un véhicule privé
-1 Les membres du personnel qui font un usage occasionnel de leur voiture automobile ou de leur motocycle à des fins professionnelles, au sens de l'article 2, alinéa 6, reçoivent une
-indemnité correspondant à :
+Art. 3 Usage d'un véhicule privé (6)
+1 Les membres du personnel qui font usage de leur voiture automobile ou de leur motocycle à des fins professionnelles, au sens de l'article 2, alinéa 6, reçoivent une indemnité
+correspondant à :
 a) 0,70 F par kilomètre parcouru pour une voiture automobile;
-b) 0,40 F par kilomètre parcouru pour un motocycle. (2)
-2 L'usage occasionnel d'un vélomoteur ne donne droit à aucune indemnité.
-3 Les collaborateurs concernés fournissent à la fin de chaque mois à leur département ou à la chancellerie d'Etat le détail du nombre de kilomètres parcourus au service de l'Etat, avec
-la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant.
-4 Les frais de parking ne sont pas pris en charge, sauf en cas de déplacement de plusieurs collaborateurs dans un même véhicule hors canton. Des demandes d'exception motivées,
-préavisées par la personne responsable du service, doivent être transmises au département ou à la chancellerie d'Etat pour validation.
-Art. 4 Usage régulier d'un véhicule privé
-1 Au début de chaque année civile et après examen des justificatifs, les départements ou la chancellerie d'Etat déterminent la liste des membres de leur personnel qui peuvent
-bénéficier d'une indemnité forfaitaire annuelle au sens du présent règlement.
-2 Seul l'usage professionnel du véhicule entre en ligne de compte dans le calcul de l'indemnité forfaitaire annuelle; sont notamment exclus les trajets entre le domicile et le lieu de
-travail. Les déplacements hors du canton de Genève n'entrent pas en ligne de compte : ils font l'objet d'une facturation conforme aux articles 2, alinéa 6, et 3.
-3 Les intéressés doivent être constamment en mesure de justifier à l'égard de leur département ou de la chancellerie d'Etat du nombre de kilomètres parcourus au service de l'Etat.
-4 Tout changement de fonction ou modification déterminante de cahier des charges doit donner lieu à une nouvelle évaluation.
-Art. 5 Indemnité forfaitaire annuelle
-1 Lorsque l'usage régulier d'une voiture automobile ou d'un motocycle à des fins professionnelles correspond au moins à 2 000 km par an, le membre du personnel reçoit une indemnité
-annuelle forfaitaire fixée selon le barème suivant :
-Indemnité annuelle
-Nombre de kilomètres Voiture automobile Motocycle
-F
-
-F
-
-2 000 à 2 499
-
-1 750
-
-875
-
-2 500 à 2 999
-
-2 100
-
-1 050
-
-3 000 à 3 499
-
-2 450
-
-1 225
-
-3 500 à 3 999
-
-2 800
-
-1 400
-
-4 000 à 4 499
-
-3 150
-
-1 575
-
-4 500 à 4 999
-
-3 500
-
-1 750
-
-5 000 à 5 499
-
-3 850
-
-1 925
-
-5 500 à 5 999
-
-4 200
-
-2 100
-
-6 000 à 6 499
-
-4 550
-
-2 275
-
-6 500 à 6 999
-
-4 900
-
-2 450
-
-7 000 à 7 499
-
-5 250
-
-2 625
-
-7 500 à 7 999
-
-5 600
-
-2 800
-
-8 000 à 8 499
-
-5 950
-
-—
-
-8 500 à 8 999
-
-6 300
-
-—
-
-9 000 à 9 499
-
-6 650
-
-—
-
-9 500 à 10 000
-
-7 000
-
-—(2)
-
-2 Au-delà de 10 000 km par an pour un véhicule automobile et de 7 500 km par an pour un motocycle, l'indemnité est fixée d'entente entre le département intéressé ou la chancellerie
-d'Etat et l'office du personnel de l’Etat.
-3 L'usage quotidien d'un vélomoteur pour les besoins du service donne droit à une indemnité forfaitaire mensuelle de 80 F. (2)
-4 En cas d'accident, la prise en charge des dégâts matériels, au sens de l'article 6, n'entrera en considération que pour les seuls types de véhicules donnant lieu à indemnisation,
-conformément au présent article.
-5 Les frais de parking sont inclus dans l’indemnité kilométrique.
-6 Pour les cadres supérieurs de l'administration cantonale, le département intéressé ou la chancellerie d'Etat peuventfixer une indemnité forfaitaire annuelle supérieure à celles figurant
-à l'alinéa 1, pour tenir compte de contraintes particulières inhérentes à la fonction.(1)
+b) 0,40 F par kilomètre parcouru pour un motocycle. (6)
+2 Les collaborateurs concernés fournissent à la fin de chaque mois à leur département ou à la chancellerie d'Etat le détail du nombre de kilomètres parcourus au service de l'Etat, avec
+la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant. (6)
+3 Les frais de parking ne sont pas pris en charge, sauf en cas de déplacement de plusieurs collaborateurs dans un même véhicule hors canton. Des demandes d'exception motivées,
+préavisées par la personne responsable du service, doivent être transmises au secrétaire général pour les collaborateurs directement sous sa responsabilité et aux directeurs généraux
+pour les autres membres du personnel. (6)
+[Art. 4, 5] (6)
 Art. 6 Garantie en cas de dégâts matériels
 1 Si le véhicule utilisé lors d'un déplacement professionnel est endommagé par suite d'accident de la circulation, sans qu'un tiers en soit responsable, les frais de réparation sont
 remboursés sous déduction d'une franchise de :
@@ -202,9 +83,7 @@ au maximum, sous déduction de la franchise prévue à l'alinéa précédent.
 4 Sont réservés les dommages dus à une faute grave du conducteur.
 5 Tout accident pour lequel une indemnité est demandée doit faire l'objet d'une déclaration de l'intéressé au service des assurances de l'Etat, dûment visée par le supérieur
 hiérarchique.
-Art. 7 Réduction
-L'indemnité annuelle prévue à l'article 5 est réduite proportionnellement en cas d'absence de plus de 2 mois du collaborateur (congés annuels exceptés) ou d'immobilisation prolongée
-de son véhicule.
+[Art. 7] (6)
 Art. 8 Dispositions spéciales
 Demeurent réservées les dispositions spéciales relatives aux voitures automobiles des fonctionnaires de police.
 
@@ -214,6 +93,7 @@ Art. 9 Frais de repas et d'hébergement consécutifs à un déplacement
 ses frais effectifs sont remboursés à concurrence d'un montant maximal de 35 F, sur présentation des justificatifs détaillés.(3)
 2 Le remboursement du repas du soir n'est possible, selon les mêmes modalités, qu'en cas de retour après 20 heures (arrivée en gare de Genève).
 3 De manière générale, le prix des alcools forts, les articles de tabac ainsi que les pourboires ne sont pas pris en charge par l’Etat.
+
 4 Les frais d'hébergement remboursés comprennent le prix de la nuit et du petit déjeuner dans un hôtel de catégorie moyenne, sur la base des justificatifs détaillés.
 5 Aucune indemnité n'est due lorsque les frais de repas ou de logement sont pris en charge forfaitairement dans le cadre d'un séminaire ou d'un perfectionnement professionnel.
 6 Toute autre indemnité ou vacation est exclue. La pratique de l'horaire avec pause réduite à midi ne donne notamment droit à aucune indemnité.
@@ -242,7 +122,6 @@ Art. 15 Attentions faites à des membres du personnel
 2 Le département ou la chancellerie d'Etat prend en charge une couronne mortuaire lors du décès d'un membre du personnel en activité, de son conjoint ou d'un de ses enfants.
 
 Chapitre IV Modalités de remboursement
-
 Art. 16 Modalités de remboursement
 1 Les indemnités sont payées par l'office du personnel de l'Etat, au cours du mois qui suit celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le collaborateur.
 Les indemnités annuelles forfaitaires sont versées à raison de 12 mensualités dans le courant de l'année civile.
@@ -289,9 +168,11 @@ personnel de l’administration cantonale
 
 01.06.2011
 22.06.2011
+18.04.2012
 
 09.06.2011
 30.06.2011
+01.07.2012
 
 Modifications :
 1. n. : 5/6, 11/3; n.t. : 1/1, 2/3, 2/5, 13
@@ -300,3 +181,5 @@ Modifications :
 n.t. : 1/3, 2/1, 9/1, 10/2, 11/2, 12/2, 13, 14 (note), 14/2, 14/3, 16/2, 16/3, 16/4, 16/5, 16/6
 4. n.t. : 12/1, 13, 14
 5. n. : 2/8; n.t. : 2/3
+6. n.t. : 2/6, 3 (note), 3/1, 3/3;
+a. : 3/2 (d. : 3/3-4 >> 3/2-3), 4, 5, 7
