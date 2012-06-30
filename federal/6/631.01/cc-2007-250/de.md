@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Zollverordnung vom 1. November 2006 (ZV)"
 short: "ZV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20120101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung
 631.01
 
 (ZV)
-vom 1. November 2006 (Stand am 1. Januar 2012)
+vom 1. November 2006 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Zollgesetz vom 18. März 20051 (ZG)
@@ -1870,8 +1870,8 @@ Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1661).
 SR 632.421.0
 SR 632.319
-[AS 1996 1540, 1998 2035, 2004 1451, 2008 1833 Anhang Ziff. 4. AS 2011 1415 Art.
-48]. Siehe heute: die V vom 30. März 2011 (SR 946.39).
+[AS 1996 1540, 1998 2035, 2004 1451, 2008 1833 Anhang Ziff. 4. AS 2011 1415
+Art. 48]. Siehe heute: die V vom 30. März 2011 (SR 946.39).
 
 25
 
@@ -2356,11 +2356,15 @@ b.
 Daten und Dokumente im Zusammenhang mit Waren des Reiseverkehrs:
 während mindestens eines Jahres;
 
-c.
+c.40 Belege zu Ursprungsnachweisen: während mindestens drei Jahren;
+d.41 Daten und Dokumente in den übrigen Fällen, namentlich die Warenbuchhaltung sowie die Fabrikationsunterlagen über den Veredelungsverkehr und
+40
+41
 
-Daten und Dokumente in den übrigen Fällen, namentlich die Warenbuchhaltung sowie die Fabrikationsunterlagen über den Veredelungsverkehr und
-über Waren mit Zollerleichterungen je nach Verwendungszweck sowie Belege zu Ursprungsnachweisen und -zeugnissen: während mindestens fünf
-Jahren.
+Fassung gemäss Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von
+Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
+Eingefügt durch Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von
+Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
 
 31
 
@@ -2368,6 +2372,8 @@ Jahren.
 
 Zollordnung im Allgemeinen
 
+über Waren mit Zollerleichterungen je nach Verwendungszweck: während
+mindestens fünf Jahren.
 Art. 97
 
 Aufbewahrungsform
@@ -2410,7 +2416,7 @@ die Datenträger regelmässig auf ihre Unversehrtheit und Lesbarkeit prüfen.
 2 Der Zugriff, die Lesbarmachung und die Auswertung der Daten und Dokumente
 
 im Zollgebiet oder im schweizerischen Zollausschlussgebiet müssen jederzeit gewährleistet bleiben.
-3 Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 200240 gelten
+3 Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 200242 gelten
 
 sinngemäss.
 Art. 99
@@ -2422,25 +2428,24 @@ Führt die Zollverwaltung während der Aufbewahrungsdauer (Art. 96) eine Kontrol
 durch, so kann sie die Veranlagungsverfügung entsprechend dem zum Zeitpunkt der
 damaligen Veranlagung höchsten Zollansatz, der nach der Art der betroffenen Ware
 anwendbar ist, korrigieren und die Zollabgaben nachfordern, wenn:
+a.
 
-40
+42
 
 32
 
-a.
-
 die aufbewahrungspflichtige Person nicht in der Lage ist, die erforderlichen
 Daten und Dokumente, die eine Zollermässigung, Zollbefreiung oder Zollerleichterung nachweisen, in der verlangten Weise vorzulegen; und
-
-b.
-
-aus den gesamten Umständen geschlossen werden muss, dass die Veranlagung falsch ist, und dies zum Zeitpunkt der Veranlagung nicht ohne Weiteres erkennbar war.
 
 SR 221.431
 
 631.01
 
 Zollverordnung
+
+b.
+
+aus den gesamten Umständen geschlossen werden muss, dass die Veranlagung falsch ist, und dies zum Zeitpunkt der Veranlagung nicht ohne Weiteres erkennbar war.
 
 3. Kapitel: Besondere Verfahrensbestimmungen
 1. Abschnitt: Vereinfachtes Verfahren für Versand und Empfang
@@ -2500,6 +2505,12 @@ c.
 
 Die Person leistet eine Sicherheit zur Sicherstellung der Abgaben.
 
+33
+
+631.01
+
+Zollordnung im Allgemeinen
+
 d.
 
 Die Person organisiert Verwaltung und Betrieb so, dass der Lauf einer Sendung und der Zollstatus der Waren jederzeit lückenlos nachgeprüft werden
@@ -2509,12 +2520,6 @@ e.
 
 Das Domizil der Person und die Orte, die zugelassen werden sollen, befinden sich im Zollgebiet und so nahe bei einer Zollstelle, dass Kontrollen mit
 einem verhältnismässigen Verwaltungsaufwand möglich sind.
-
-33
-
-631.01
-
-Zollordnung im Allgemeinen
 
 2 In
 
@@ -2571,6 +2576,12 @@ Zu- oder Abladen an zugelassenen Orten
 Das Zu- oder Abladen an zugelassenen Orten ist nur statthaft, wenn die Identität der
 Waren im Transitverfahren nicht durch Verschluss gesichert wird.
 
+34
+
+631.01
+
+Zollverordnung
+
 2. Abschnitt: Besondere Bestimmungen für den zugelassenen Versand
 Art. 107
 
@@ -2578,9 +2589,6 @@ Anwendungsbereich
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
 Das Verfahren des zugelassenen Versands findet Anwendung auf:
-
-34
-
 a.
 
 Waren des zollrechtlich freien Verkehrs, die zur Ausfuhr bestimmt sind und
@@ -2589,10 +2597,6 @@ für welche die zugelassene Versenderin oder der zugelassene Versender anmeldepf
 b.
 
 Waren, die unter Zollüberwachung stehen.
-
-631.01
-
-Zollverordnung
 
 Art. 108
 
@@ -2638,6 +2642,12 @@ Interventionszeit möglich ist.
 
 die zugelassene Empfängerin oder der zugelassene Empfänger allenfalls vorhandene
 Zollverschlüsse entfernen und die Waren ausladen.
+35
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 111
 
 Prüfung der Waren
@@ -2652,13 +2662,6 @@ Ergebnis schriftlich festzuhalten und ihr oder ihm zur Aufbewahrung zu übermitt
 
 schungen oder Beschädigungen der Kontrollzollstelle unverzüglich in Papierform
 oder elektronisch mit. Die Kontrollzollstelle entscheidet über das weitere Vorgehen.
-
-35
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 112
 
 Intervention bei angemeldeten Waren
@@ -2677,7 +2680,7 @@ vor Ablauf der Interventionszeit möglich ist.
 
 die Waren als freigegeben.
 
-3a. Abschnitt:41 Bestimmungen über zugelassene Wirtschaftsbeteiligte
+3a. Abschnitt:43 Bestimmungen über zugelassene Wirtschaftsbeteiligte
 Art. 112a
 
 Zugelassene Wirtschaftsbeteiligte
@@ -2697,6 +2700,10 @@ Formelle Voraussetzungen
 
 1 Personen können den AEO-Status beantragen, sofern sie eingetragen sind:
 
+43
+
+36
+
 a.
 
 im schweizerischen Handelsregister; oder
@@ -2704,6 +2711,13 @@ im schweizerischen Handelsregister; oder
 b.
 
 im liechtensteinischen Öffentlichkeitsregister.
+
+Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6233).
+
+631.01
+
+Zollverordnung
 
 2 Der Antrag darf frühestens drei Jahre nach einem Widerruf des AEO-Status ge-
 
@@ -2716,18 +2730,6 @@ Materielle Voraussetzungen
 
 Personen erhalten den AEO-Status, wenn sie die Kriterien nach den Artikeln 1–5
 von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit erfüllen. Die Kriterien umfassen:
-
-41
-
-36
-
-Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6233).
-
-631.01
-
-Zollverordnung
-
 a.
 
 die bisherige Einhaltung der Zollvorschriften (Art. 1 Abs. 1 Bst. a und Art. 2
@@ -2764,8 +2766,20 @@ Das System zur Führung der Geschäftsbücher und gegebenenfalls der Beförderun
 antragstellende Person:
 a.
 
+44
+45
+
 die Geschäftsbücher nach den anerkannten kaufmännischen Grundsätzen
-gemäss den Artikeln 662–670 und 957–963 des Obligationenrechts42 beziehungsweise nach der Geschäftsbücherverordnung vom 24. April 200243 ordnungsgemäss führt;
+gemäss den Artikeln 662–670 und 957–963 des Obligationenrechts44 beziehungsweise nach der Geschäftsbücherverordnung vom 24. April 200245 ordnungsgemäss führt;
+
+SR 220
+SR 221.431
+
+37
+
+631.01
+
+Zollordnung im Allgemeinen
 
 b.
 
@@ -2784,19 +2798,6 @@ Zahlungsfähigkeit
 (Art. 2 Abs. 2 ZG)
 
 Die Zahlungsfähigkeit gilt als nachgewiesen, wenn die antragstellende Person:
-
-42
-43
-
-SR 220
-SR 221.431
-
-37
-
-631.01
-
-Zollordnung im Allgemeinen
-
 a.
 
 für die drei Jahre vor der Antragstellung eine gesicherte finanzielle Lage belegen kann, die es ihr unter Berücksichtigung der Art der Geschäftstätigkeit
@@ -2804,7 +2805,7 @@ ermöglicht, die übernommenen Pflichten zu erfüllen;
 
 b.
 
-während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April 188944
+während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April 188946
 über Schuldbetreibung und Konkurs (SchKG) gestellt hat und wenn gegen
 sie keine Konkursbegehren im Sinne der Artikel 166 und 190–193 SchKG
 gestellt worden sind.
@@ -2836,6 +2837,10 @@ Verfahren
 der Zollverwaltung eingereicht werden.
 2 Dem Antrag müssen folgende Dokumente beigelegt werden:
 
+46
+
+38
+
 a.
 
 der vollständig ausgefüllte Fragebogen der Zollverwaltung;
@@ -2844,6 +2849,12 @@ b.
 
 weitere Unterlagen, welche die Zollverwaltung für die Prüfung des Antrags
 als notwendig erachtet.
+
+SR 281.1
+
+631.01
+
+Zollverordnung
 
 3 Die Zollverwaltung veröffentlicht die Liste der erforderlichen Unterlagen nach
 
@@ -2860,23 +2871,12 @@ verwaltung ihr dies mit einem Nichteintretensentscheid.
 3 Gegen den Nichteintretensentscheid kann Beschwerde nach Artikel 116 ZG ge-
 
 führt werden.
-44
-
-38
-
-SR 281.1
-
-631.01
-
-Zollverordnung
-
 Art. 112k
 
 Materielle Prüfung des Antrags
 (Art. 2 Abs. 2 ZG)
 
 1 Die Zollverwaltung prüft die Einhaltung der Kriterien nach den Artikeln 112c–
-
 112h. Die Prüfung erfolgt aufgrund der eingereichten Unterlagen sowie von Kontrollen am Domizil der antragstellenden Person.
 2 Die Zollverwaltung berücksichtigt dabei die besonderen Merkmale des Geschäfts-
 
@@ -2915,7 +2915,12 @@ d.
 
 ein auf der Grundlage einer europäischen Norm der Europäischen Normenorganisation ausgestelltes Zertifikat;
 
+39
+
+631.01
 e.
+
+Zollordnung im Allgemeinen
 
 ein auf der Grundlage einer anderen anerkannten Norm ausgestelltes Zertifikat.
 
@@ -2930,12 +2935,6 @@ Verfügung des AEO-Status wird zehn Arbeitstage nach ihrer Eröffnung
 rechtskräftig.
 
 2 Die Geltungsdauer des AEO-Status ist nicht befristet.
-
-39
-
-631.01
-
-Zollordnung im Allgemeinen
 
 Art. 112n
 
@@ -2991,6 +2990,11 @@ Kriterien nicht mehr erfüllt.
 
 den Artikeln 7 und 8 von Anhang II des Abkommens über Zollerleichterungen und
 Zollsicherheit vorgesehen sind, und nach dem dort vorgesehenen Verfahren.
+40
+
+631.01
+
+Zollverordnung
 
 4. Abschnitt: Reiseverkehr
 Art. 113
@@ -3002,13 +3006,7 @@ Form der Zollanmeldung
 
 a.
 
-40
-
 mündlich; oder
-
-631.01
-
-Zollverordnung
 
 b.
 
@@ -3064,6 +3062,12 @@ für die Zollkontingente bestehen.
 4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss der Zollverwaltung
 
 für die voraussichtlich je Abrechnungsperiode geschuldeten Abgaben eine Sicherheit leisten.
+41
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 117
 
 Entzug der Bewilligung
@@ -3074,12 +3078,6 @@ der Bewilligungsinhaber:
 a.
 
 die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt;
-
-41
-
-631.01
-
-Zollordnung im Allgemeinen
 
 b.
 
@@ -3119,7 +3117,7 @@ der einzelnen Kulturen.
 Erzeugnisse und Mengen gültig.
 4 Die bewirtschaftende Person muss jede Einfuhr von Waren in der von der Zoll-
 
-verwaltung vorgeschriebenen Form anmelden.45
+verwaltung vorgeschriebenen Form anmelden.47
 Art. 119
 
 Landwirtschaftliche Produktionsmittel
@@ -3134,16 +3132,8 @@ Verwendung angemeldet werden.
 3 Die Zollstelle kann Verfahrenserleichterungen vorsehen und auf die Sicherstellung
 
 der Abgaben verzichten.
-Art. 120
 
-Von der Zollgrenze durchschnittene Grundstücke
-(Art. 43 Abs. 4 ZG)
-
-1 Die Zollverwaltung kann die Zollüberwachung der Bewirtschaftung von Grundstü-
-
-cken, die von der Zollgrenze durchschnitten werden, erleichtern.
-
-45
+47
 
 42
 
@@ -3154,6 +3144,14 @@ Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 
 Zollverordnung
 
+Art. 120
+
+Von der Zollgrenze durchschnittene Grundstücke
+(Art. 43 Abs. 4 ZG)
+
+1 Die Zollverwaltung kann die Zollüberwachung der Bewirtschaftung von Grundstü-
+
+cken, die von der Zollgrenze durchschnitten werden, erleichtern.
 2 Landwirtschaftliche Produktionsmittel zur Bewirtschaftung von Grundstücken, die
 
 von der Zollgrenze durchschnitten werden, können formlos aus- und wiedereingeführt werden.
@@ -3204,18 +3202,19 @@ Güterverkehr
 
 aus dem Zollgebiet verbracht werden, summarisch auf dem elektronischen System
 der Infrastrukturbetreiberin anmelden.
-2 Es muss die Daten unentgeltlich in der von der Infrastrukturbetreiberin publizierten
 
-Form (Netzzugangsbedingungen) übermitteln.
-3 Die Infrastrukturbetreiberin muss die summarische Anmeldung in der festgelegten
-
-Form umgehend an die Zollverwaltung weiterleiten.
 43
 
 631.01
 
 Zollordnung im Allgemeinen
 
+2 Es muss die Daten unentgeltlich in der von der Infrastrukturbetreiberin publizierten
+
+Form (Netzzugangsbedingungen) übermitteln.
+3 Die Infrastrukturbetreiberin muss die summarische Anmeldung in der festgelegten
+
+Form umgehend an die Zollverwaltung weiterleiten.
 4 Eisenbahnverkehrsunternehmen, die Strecken mit Schmalspur benützen, sind von
 
 der summarischen Anmeldung befreit.
@@ -3265,7 +3264,6 @@ Geltungsbereich
 
 Dieser Abschnitt gilt für alle Schiffe, die zu Wasser aus dem Zollausland kommen
 oder ins Zollausland fahren.
-
 44
 
 631.01
@@ -3490,7 +3488,7 @@ Transitverfahren
 (Art. 44 Abs. 1 ZG)
 
 Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf
-Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 198746
+Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 198748
 über ein gemeinsames Versandverfahren erfolgen.
 
 11. Abschnitt: Postverkehr
@@ -3503,7 +3501,7 @@ Dieser Abschnitt gilt für Briefpostsendungen und Pakete, die befördert werden:
 a.
 
 von der Schweizerischen Post (Post) im Rahmen des Universaldienstes
-(Art. 3 und 4 des Postgesetzes vom 30. April 199747, PG);
+(Art. 3 und 4 des Postgesetzes vom 30. April 199749, PG);
 
 b.
 
@@ -3537,8 +3535,8 @@ Form der Zollanmeldung
 
 Die Zollanmeldung erfolgt:
 
-46
-47
+48
+49
 
 48
 
@@ -4256,9 +4254,9 @@ l.
 vorangegangener Ursprungsnachweis;
 
 m. gegebenenfalls Gemeinschaftscharakter T-2 im Sinne des Übereinkommens
-vom 20. Mai 198748 über ein gemeinsames Versandverfahren;
+vom 20. Mai 198750 über ein gemeinsames Versandverfahren;
 
-48
+50
 
 58
 
@@ -4395,7 +4393,7 @@ Art. 189
 
 Massgebendes Recht
 
-Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 200649.
+Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 200651.
 Art. 190
 
 Barhinterlage
@@ -4406,7 +4404,7 @@ Barhinterlage
 
 Zollverwaltung kann ausländische Währungen als Barhinterlage entgegennehmen. Sie legt die Voraussetzungen dafür fest.
 
-49
+51
 
 60
 
@@ -4503,7 +4501,7 @@ Verzicht auf Sicherstellung
 
 Sicherheitsleistung ist erforderlich im Verfahren der vorübergehenden
 Verwendung nach Artikel 34 Absatz 2bis, im Nichterhebungsverfahren im Verfahren
-der aktiven Veredelung und im Verfahren der passiven Veredelung.50
+der aktiven Veredelung und im Verfahren der passiven Veredelung.52
 
 2 Die Zollverwaltung entscheidet, ob in weiteren Fällen auf die Sicherstellung ver-
 
@@ -4534,7 +4532,7 @@ General- und Einzelbürgschaft
 
 a.
 
-eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht51 stehende
+eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht53 stehende
 Bank mit Sitz in der Schweiz; oder
 
 b.
@@ -4557,8 +4555,8 @@ Festsetzung der Bürgschaftssumme
 
 Die Zollverwaltung setzt den Höchstbetrag der Haftung (Bürgschaftssumme) fest.
 
-50
-51
+52
+53
 
 62
 
@@ -4828,7 +4826,7 @@ für die Entgegennahme der Sicherheit zuständige Stelle;
 i.
 
 Hinweis, dass sich die Voraussetzungen der Schadenersatzpflicht der Zollverwaltung nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 195852 richten;
+14. März 195854 richten;
 
 j.
 
@@ -4853,7 +4851,7 @@ das für den Vollzug des Arrestbefehls zuständige Betreibungsamt am Arrestort.
 3 Die Zollverwaltung stellt innerhalb von zehn Tagen nach Zustellung der Arrest-
 
 urkunde beim zuständigen Betreibungsamt am Arrestort ein Betreibungsbegehren.
-4 Die entsprechenden Bestimmungen des SchKG53 sind anwendbar.
+4 Die entsprechenden Bestimmungen des SchKG55 sind anwendbar.
 5 In besonderen Fällen kann auf die Verarrestierung von Vermögenswerten verzich-
 
 tet werden. Die Absätze 1 Buchstabe b, 3 und 4 sowie Artikel 209 Buchstaben f und
@@ -4871,8 +4869,8 @@ auf, wenn die erforderliche Sicherheit geleistet worden ist. Sie informiert das 
 
 sen, so fallen Arrest und Betreibung dahin.
 
-52
-53
+54
+55
 
 66
 
@@ -5051,7 +5049,7 @@ Artikel 200 genannte Reihenfolge angewendet. Ein allfälliger Überschuss des Er
 Wertpapieren.
 
 4. Titel: Zollverwaltung
-Art. 221a54
+Art. 221a56
 
 Zollkreise, Grenzwachtregionen sowie Funktionen und
 Grade des Grenzwachtkorps
@@ -5062,7 +5060,7 @@ Grade des Grenzwachtkorps
 
 3 Es regelt die Funktionen und Grade des Grenzwachtkorps.
 
-54
+56
 
 Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für das eidgenössische
 Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 635).
@@ -5186,13 +5184,13 @@ Daten festhalten oder ergänzen:
 a.
 
 in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch Finger- und Handballenabdrücke: die Bearbeitung der Daten richtet sich nach
-der Verordnung vom 21. November 200155 über die Bearbeitung erkennungsdienstlicher Daten;
+der Verordnung vom 21. November 200157 über die Bearbeitung erkennungsdienstlicher Daten;
 
 b.
 
 in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch:
-1. ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 200356,
-2.57 Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 200758.
+1. ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 200358,
+2.59 Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 200760.
 
 4 Sie muss die erhobenen Daten löschen, sobald:
 
@@ -5216,10 +5214,10 @@ Waffen und andere Selbstverteidigungs- und Zwangsmittel
 1 Beim Waffengebrauch nach Artikel 106 ZG oder bei der Anwendung polizeilichen
 
 Zwangs dürfen als Waffen eingesetzt werden:
-55
-56
 57
 58
+59
+60
 
 SR 361.3
 SR 363
@@ -5245,7 +5243,7 @@ c.
 
 Schusswaffen;
 
-d.59 nicht tödlich wirkende Destabilisierungsgeräte.
+d.61 nicht tödlich wirkende Destabilisierungsgeräte.
 2 Als Selbstverteidigungs- und Zwangsmittel dürfen namentlich eingesetzt werden:
 
 a.
@@ -5311,7 +5309,7 @@ einem Missverhältnis dazu stehen.
 
 2 Grausame, erniedrigende oder beleidigende Behandlungen sind verboten.
 
-59
+61
 
 72
 
@@ -5454,7 +5452,7 @@ Höhere Berufsbildung
 1 Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal der Zoll-
 
 verwaltung als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des
-Berufsbildungsgesetzes vom 13. Dezember 200260.
+Berufsbildungsgesetzes vom 13. Dezember 200262.
 2 Sie ist zuständig für den Erlass entsprechender Bestimmungen und regelt nament-
 
 lich hinsichtlich der eidgenössischen Berufsprüfungen und der eidgenössischen
@@ -5467,7 +5465,7 @@ Fotografier- und Filmverbot
 Das Fotografieren oder Filmen des Personals der Zollverwaltung während der Ausübung seiner Tätigkeit ist ohne Bewilligung verboten. Die Nichteinhaltung dieses
 Verbots stellt eine Ordnungswidrigkeit nach Artikel 127 Absatz 2 ZG dar.
 
-60
+62
 
 74
 
@@ -5494,7 +5492,7 @@ Verfügung über die Leistungspflicht
 1 Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach
 
 nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer
-Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 197461 über
+Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 197463 über
 das Verwaltungsstrafrecht (VStrR) verfügt.
 2 Der oder dem Beschuldigten wird die Verfügung über die Leistungspflicht in der
 
@@ -5506,7 +5504,7 @@ Feststellungsverfügung
 
 1 Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze
 
-1 und 2 VStrR62 erklärt worden oder anerkennt er oder sie im Falle von blossem
+1 und 2 VStrR64 erklärt worden oder anerkennt er oder sie im Falle von blossem
 Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er
 innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
 2 Fällt eine solidarische Leistungspflicht der oder des Beschuldigten nach Artikel 12
@@ -5522,8 +5520,8 @@ Wird der Bannbruch nach der Zollveranlagung der Ware festgestellt und wird diese
 auf behördliche Anordnung zurückgewiesen oder vernichtet, so werden die bereits
 bezahlten Zollabgaben zurückerstattet.
 
-61
-62
+63
+64
 
 SR 313.0
 SR 313.0
@@ -5539,52 +5537,50 @@ Art. 241
 
 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher
 Verträge
-(Art. 48a Abs. 1 RVOG63)
+(Art. 48a Abs. 1 RVOG65)
 
 Das EFD ist ermächtigt, die Änderungen bestehender Anhänge, Anlagen und Beilagen folgender völkerrechtlicher Verträge zu genehmigen:
 1.
 
-Internationales Übereinkommen vom 21. Oktober 198264 zur Harmonisierung der Warenkontrollen an den Grenzen;
+Internationales Übereinkommen vom 21. Oktober 198266 zur Harmonisierung der Warenkontrollen an den Grenzen;
 
 2.
 
-Internationales Übereinkommen vom 18. Mai 197365 zur Vereinfachung und
+Internationales Übereinkommen vom 18. Mai 197367 zur Vereinfachung und
 Harmonisierung der Zollverfahren;
 
 3.
 
-Übereinkommen vom 26. Juni 199066 über die vorübergehende Verwendung;
+Übereinkommen vom 26. Juni 199068 über die vorübergehende Verwendung;
 
 4.
 
-Zollabkommen vom 6. Dezember 196167 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
+Zollabkommen vom 6. Dezember 196169 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
 
 5.
 
-Zollabkommen vom 2. Dezember 197268 über Behälter von 1972;
+Zollabkommen vom 2. Dezember 197270 über Behälter von 1972;
 
 6.
 
-Zollabkommen vom 4. Juni 195469 über die vorübergehende Einfuhr privater Strassenfahrzeuge;
+Zollabkommen vom 4. Juni 195471 über die vorübergehende Einfuhr privater Strassenfahrzeuge;
 
 7.
 
-Zollabkommen vom 18. Mai 195670 über die vorübergehende Einfuhr von
+Zollabkommen vom 18. Mai 195672 über die vorübergehende Einfuhr von
 Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
 
 8.
 
-Zollabkommen vom 14. November 197571 über den internationalen Warentransport mit Carnets TIR;
+Zollabkommen vom 14. November 197573 über den internationalen Warentransport mit Carnets TIR;
 
 9.
 
-Zollabkommen vom 18. Mai 195672 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
+Zollabkommen vom 18. Mai 195674 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
 
-10. Protokoll vom 26. Juni 199973 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der
+10. Protokoll vom 26. Juni 199975 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der
 Zollverfahren.
 
-63
-64
 65
 66
 67
@@ -5594,6 +5590,8 @@ Zollverfahren.
 71
 72
 73
+74
+75
 
 76
 
@@ -5617,29 +5615,29 @@ Art. 242
 
 Genehmigung von Vereinbarungen über nebeneinander liegende
 Grenzabfertigungsstellen
-(Art. 48a Abs. 1 RVOG74)
+(Art. 48a Abs. 1 RVOG76)
 
 Das EFD ist ermächtigt, Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen gestützt auf die folgenden völkerrechtlichen Verträge zu genehmigen:
 1.
 
-Abkommen vom 1. Juni 196175 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+Abkommen vom 1. Juni 196177 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
 
 2.
 
-Abkommen vom 2. September 196376 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander
+Abkommen vom 2. September 196378 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander
 liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
 
 3.
 
-Abkommen vom 28. September 196077 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die
+Abkommen vom 28. September 196079 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die
 Grenzabfertigung während der Fahrt;
 
 4.
 
-Abkommen vom 11. März 196178 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden
+Abkommen vom 11. März 196180 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden
 Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
 
-Art. 242a79
+Art. 242a81
 
 Vollzugsbestimmungen
 (Art. 130 ZG)
@@ -5660,12 +5658,12 @@ Aufhebung und Änderung bisherigen Rechts
 1 Die Aufhebung bisherigen Rechts wird in Anhang 3 geregelt.
 2 Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
 
-74
-75
 76
 77
 78
 79
+80
+81
 
 SR 172.010
 SR 0.631.252.913.690
@@ -5689,7 +5687,7 @@ landwirtschaftlichen Erzeugnissen und Grundstoffen
 1 Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7
 
 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und
-Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 199880.
+Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 199882.
 2 Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den
 
 betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die
@@ -5699,19 +5697,19 @@ Art. 246
 
 Übergangsbestimmung für die Schweizerische Post
 
-In Abweichung der Artikel 145–150 sind für reservierte und nicht reservierte Postsendungen nach den Artikeln 3 und 4 PG81, die von der Schweizerischen Post im
-Rahmen des Universaldienstes befördert werden, die Artikel 2–19 der Postzollordnung vom 2. Februar 197282 längstens bis zum 31. Dezember 2008 anwendbar.
+In Abweichung der Artikel 145–150 sind für reservierte und nicht reservierte Postsendungen nach den Artikeln 3 und 4 PG83, die von der Schweizerischen Post im
+Rahmen des Universaldienstes befördert werden, die Artikel 2–19 der Postzollordnung vom 2. Februar 197284 längstens bis zum 31. Dezember 2008 anwendbar.
 Art. 247
 
 Inkrafttreten
 
 Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in
-Kraft.83
+Kraft.85
 
-80
-81
 82
 83
+84
+85
 
 78
 
@@ -5808,36 +5806,36 @@ Anhang 2
 Sensible Waren
 Als sensible Waren gelten:
 
-84
-85
-
 86
 87
+
 88
 89
 90
+91
+92
 
 1.
 
-Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 198784 über ein gemeinsames
+Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 198786 über ein gemeinsames
 Versandverfahren
 
 2.
 
-Tiere, Pflanzen und Waren nach Artikel 1 Absätze 1 und 2 der Artenschutzverordnung vom 19. August 198185
+Tiere, Pflanzen und Waren nach Artikel 1 Absätze 1 und 2 der Artenschutzverordnung vom 19. August 198187
 
 3.
 
-Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 199686
+Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 199688
 
 4.
 
 Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes
-vom 20. Juni 199787
+vom 20. Juni 199789
 
 5.
 
-folgende Waren im Sinne des ZTG88:
+folgende Waren im Sinne des ZTG90:
 – Banknoten und Wertpapiere der Tarifnummer 4907
 – Münzen der Tarifnummer 7118
 – Perlen, Diamanten, Edelsteine, Schmucksteine, Edelmetalle und Edelmetallplattierungen sowie Waren daraus (ex Zolltarifkapitel 71)
@@ -5853,11 +5851,11 @@ Zur Ausfuhr veranlagte Waren nach Artikel 65 Absatz 2 ZG
 7.
 
 Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i
-des Kernenergiegesetzes vom 21. März 200389
+des Kernenergiegesetzes vom 21. März 200391
 
 8.
 
-Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 195190
+Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 195192
 
 SR 0.631.242.04
 [AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
@@ -5878,31 +5876,32 @@ SR 812.121
 Zollordnung im Allgemeinen
 
 Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2
-der Vorläuferverordnung Swissmedic vom 8. November 199691
+der Vorläuferverordnung Swissmedic vom 8. November 199693
 
 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes
-vom 15. Dezember 200092
+vom 15. Dezember 200094
 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver
 nach den Artikeln 5, 6, 7 und 7a des Sprengstoffgesetzes vom 25. März
-197793
-12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 199794
+197795
+12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 199796
 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz
-3 der Bundesverfassung95 und nach Artikel 2 des Embargogesetzes vom
-22. März 200296 erlassen hat
+3 der Bundesverfassung97 und nach Artikel 2 des Embargogesetzes vom
+22. März 200298 erlassen hat
 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom
-20. Juni 200397
+20. Juni 200399
 
-91
-92
 93
 94
 95
 96
 97
+98
+99
 
 82
 
-SR 812.121.31
+[AS 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. AS 2011 2561 Art. 86]. Siehe
+heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
 SR 812.21
 SR 941.41
 SR 946.202.1
@@ -5920,51 +5919,49 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 10. Juli 192698 zum Zollgesetz
+Verordnung vom 10. Juli 1926100 zum Zollgesetz
 
 2.
 
-Verordnung vom 3. Februar 199999 über die Zollabfertigung mit elektronischer Datenübermittlung
+Verordnung vom 3. Februar 1999101 über die Zollabfertigung mit elektronischer Datenübermittlung
 
 3.
 
-Bundesratsbeschlüsse vom 29. April 1892100, 15. Juni 1892101 und 3. März
-1911102 über den Ausschluss von Samnaun und Sampuoir aus der Zollinie
+Bundesratsbeschlüsse vom 29. April 1892102, 15. Juni 1892103 und 3. März
+1911104 über den Ausschluss von Samnaun und Sampuoir aus der Zollinie
 
 4.
 
-Bundesratsbeschluss vom 21. Juli 1942103 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
+Bundesratsbeschluss vom 21. Juli 1942105 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
 Ansätze für gewisse Waren
 
 5.
 
-Verordnung vom 13. Januar 1993104 über das Zollverfahren für zugelassene
+Verordnung vom 13. Januar 1993106 über das Zollverfahren für zugelassene
 Versender und Empfänger
 
 6.
 
-Verordnung vom 17. Mai 1995105 über das Zollverfahren für offene Zolllager
+Verordnung vom 17. Mai 1995107 über das Zollverfahren für offene Zolllager
 
 7.
 
-Verordnung vom 30. Januar 2002106 über Abgabenerleichterungen im Reisendenverkehr
+Verordnung vom 30. Januar 2002108 über Abgabenerleichterungen im Reisendenverkehr
 
 8.
 
-Verordnung vom 19. Juli 1960107 über die Zwischenabfertigung von Strassenfahrzeugen
+Verordnung vom 19. Juli 1960109 über die Zwischenabfertigung von Strassenfahrzeugen
 
 9.
 
-Eisenbahnzollordnung vom 6. Dezember 1926108
+Eisenbahnzollordnung vom 6. Dezember 1926110
 
-10. Schiffszollordnung vom 1. November 1940109
-11. Luftzollordnung vom 7. Juli 1950110
-12. Postzollordnung vom 2. Februar 1972111
+10. Schiffszollordnung vom 1. November 1940111
+11. Luftzollordnung vom 7. Juli 1950112
+12. Postzollordnung vom 2. Februar 1972113
 
-98
-
-99
 100
+
 101
 102
 103
@@ -5976,6 +5973,8 @@ Eisenbahnzollordnung vom 6. Dezember 1926108
 109
 110
 111
+112
+113
 
 [BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651,
 1974 1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15,
@@ -6000,20 +5999,20 @@ In der AS nicht veröffentlicht.
 
 Zollordnung im Allgemeinen
 
-13. Bundesratsbeschluss vom 28. September 1962112 über Zollerleichterungen
+13. Bundesratsbeschluss vom 28. September 1962114 über Zollerleichterungen
 für frische Milch aus der ausländischen Wirtschaftszone
-14. Bundesratsbeschluss vom 26. August 1958113 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
-15. Bundesratsbeschluss vom 21. Februar 1968114 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
-16. Verordnung vom 9. Mai 1990115 über Vereinfachungen im Zollverfahren
-17. Verordnung vom 18. Mai 2005116 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
-18. Bundesratsbeschluss vom 31. Mai 1966117 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
+14. Bundesratsbeschluss vom 26. August 1958115 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
+15. Bundesratsbeschluss vom 21. Februar 1968116 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
+16. Verordnung vom 9. Mai 1990117 über Vereinfachungen im Zollverfahren
+17. Verordnung vom 18. Mai 2005118 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
+18. Bundesratsbeschluss vom 31. Mai 1966119 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
 
-112
-113
 114
 115
 116
 117
+118
+119
 
 84
 
@@ -6032,9 +6031,9 @@ Anhang 4
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…118
+…120
 
-118
+120
 
 Die Änderungen können unter AS 2007 1469 konsultiert werden.
 
@@ -6044,7 +6043,7 @@ Die Änderungen können unter AS 2007 1469 konsultiert werden.
 
 Zollordnung im Allgemeinen
 
-Anhang 5119
+Anhang 5121
 (Art. 112h Abs. 2)
 
 Entsprechung von Bestimmungen des schweizerischen und
@@ -6053,28 +6052,26 @@ schweizerisches Recht
 
 liechtensteinisches Recht
 
-Art. 662–670 Obligationenrecht120
+Art. 662–670 Obligationenrecht122
 
 Art. 1048–1121 Personen- und
-Gesellschaftsrecht121
+Gesellschaftsrecht123
 Art. 1045–1062a Personen- und
 Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht123
-Art. 6–9 Konkursordnung125
-Art. 1–3 Nachlassvertragsgesetz126
-Art. 2a Kundmachungsgesetz127 i. V. m.
+Gesellschaftsrecht125
+Art. 6–9 Konkursordnung127
+Art. 1–3 Nachlassvertragsgesetz128
+Art. 2a Kundmachungsgesetz129 i. V. m.
 Art. 96–98 ZV
 
 Art. 957–963 Obligationenrecht
 Geschäftsbücherverordnung
-vom 24. April 2002122
-Art. 166 und 190–193 SchKG124
+vom 24. April 2002124
+Art. 166 und 190–193 SchKG126
 Art. 293 SchKG
 Art. 96–98 ZV
 
-119
-120
 121
 122
 123
@@ -6082,6 +6079,8 @@ Art. 96–98 ZV
 125
 126
 127
+128
+129
 
 86
 
