@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.011"
 title: "Ordonnance sur l'organisation de l'enseignement et de la formation des niveaux secondaire II et tertiaire"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/50773/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/50776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9599"
 format: "pdf"
 ---
@@ -41,9 +41,8 @@ formation des niveaux secondaire II et tertiaire, le Centre jurassien
 d'enseignement et de formation et le Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire assurent la coordination dans la
 définition, la planification et la mise en œuvre de la politique de la formation.
-2
+2 Ils veillent à une transition harmonieuse entre la scolarité obligatoire et le
 
-Ils veillent à une transition harmonieuse entre la scolarité obligatoire et le
 degré secondaire II. Ils proposent et mettent en œuvre les mesures
 nécessaires à cet effet.
 SECTION 2 : Centre jurassien d'enseignement et de formation
@@ -59,24 +58,20 @@ conduisent.
 
 412.011
 
-2
+2 La filière s'entend d'un parcours de formation élaboré sur la base d'un plan
 
-La filière s'entend d'un parcours de formation élaboré sur la base d'un plan
 d'études, conduisant à l'obtention d'une certification et dont l'enseignement
 est organisé par année scolaire.
-3
+3 Une ou plusieurs filières identifiées au sein d'une même division peuvent se
 
-Une ou plusieurs filières identifiées au sein d'une même division peuvent se
 voir attribuer une dénomination particulière par le Département.
-
 Lieux
 d'enseignement
 
 Art. 4 1 Le Centre dispense son enseignement à Delémont et à Porrentruy,
 conformément à la répartition arrêtée par le Gouvernement.
-2
+2 Le directeur général du Centre peut procéder à des regroupements ou à des
 
-Le directeur général du Centre peut procéder à des regroupements ou à des
 dédoublements de classes engendrant des modifications du lieu
 d'enseignement, lorsque cela est justifié par des fluctuations des effectifs des
 élèves. L'accord du Département est nécessaire si la modification touche à
@@ -90,35 +85,26 @@ continue
 Art. 5 1 Le Centre dispense ses prestations en matière de formation continue
 par l'intermédiaire d'une unité spécifique fonctionnant de manière transversale
 entre les divisions.
-2
+2 Le Département arrête la dénomination de l'unité de formation continue.
+3 Le Département désigne le responsable de cette unité et en arrête le cahier
 
-Le Département arrête la dénomination de l'unité de formation continue.
-
-3
-
-Le Département désigne le responsable de cette unité et en arrête le cahier
 des charges. Les dispositions sur les missions particulières s'appliquent à
 cette fonction.
 4
 
 Le responsable de l'unité de formation continue est placé sous la
 responsabilité directe du directeur général du Centre.
+5 L'unité de formation continue tient une comptabilité propre. Dans les limites
 
-5
-
-L'unité de formation continue tient une comptabilité propre. Dans les limites
 budgétaires octroyées, elle gère ses ressources humaines, financières et
 matérielles de manière autonome.
-
 6
 
 L'unité de formation continue s'appuie sur les compétences et les
 infrastructures des divisions du Centre afin de planifier, d'organiser et de
 réaliser les prestations de formation continue.
+7 Les programmes de formation offerts par l'unité de formation continue sont
 
-7
-
-Les programmes de formation offerts par l'unité de formation continue sont
 soumis au préavis du comité de direction du Centre.
 
 2
@@ -160,17 +146,14 @@ associations des parents d'élèves;
 m) il accomplit toute autre tâche incombant au Centre qui n'est pas
 expressément attribuée à un autre organe ou qui lui est confiée par le
 Gouvernement ou le Département.
-2
+2 Sous la responsabilité du Département, il participe en étroite collaboration
 
-Sous la responsabilité du Département, il participe en étroite collaboration
 avec les responsables du Service de la formation des niveaux secondaire II et
 tertiaire, du Service de l'enseignement de la préscolarité et de la scolarité
 obligatoire et du Centre d'orientation scolaire et professionnelle et de
 psychologie scolaire, à la planification et à la coordination de la politique de
 formation.
-3
-
-Le Département arrête le cahier des charges du directeur général du Centre.
+3 Le Département arrête le cahier des charges du directeur général du Centre.
 
 3
 
@@ -181,52 +164,39 @@ direction
 
 Art. 7 1 Le comité de direction du Centre est composé du directeur général et
 des directeurs de division.
-2
+2 Il est présidé par le directeur général du Centre.
+3 Le
 
-Il est présidé par le directeur général du Centre.
-
-3
-
-Le comité de direction siège régulièrement, en fonction des besoins, sur
+comité de direction siège régulièrement, en fonction des besoins, sur
 convocation du directeur général du Centre ou à la demande de l'un de ses
 membres.
-
 4
 
 Le comité de direction traite des affaires qui intéressent l'ensemble du
 Centre et des objets importants de ses divisions. Il propose la nomination du
 personnel enseignant permanent.
-
 5
 
 Les membres du comité de direction participent personnellement aux
 séances. A titre exceptionnel, ils peuvent se faire représenter, avec l'accord
 du directeur général.
-6
+6 Selon les objets traités, à la demande du directeur général du Centre, le chef
 
-Selon les objets traités, à la demande du directeur général du Centre, le chef
 du Service de la formation des niveaux secondaire II et tertiaire participe aux
 séances du comité de direction. En fonction des besoins, le comité de
 direction peut inviter d'autres personnes.
+7 Les décisions appartiennent au directeur général après que les membres du
 
-7
-
-Les décisions appartiennent au directeur général après que les membres du
 comité de direction en ont débattu et se sont prononcés à leur sujet.
+8 Un procès-verbal de décision est établi pour chaque séance du comité de
 
-8
-
-Un procès-verbal de décision est établi pour chaque séance du comité de
 direction. Il est réservé à l'usage exclusif des membres du comité de direction.
 Il est transmis au Département et au Service de la formation des niveaux
 secondaire II et tertiaire.
-
-9
+9 Le directeur général fait exécuter les décisions prises en comité de direction.
 
 Directeurs de
 division
-
-Le directeur général fait exécuter les décisions prises en comité de direction.
 
 Art. 8 1 Les directeurs de division ont notamment pour tâches :
 a) d'assumer la responsabilité pédagogique de leur division et d'assurer la
@@ -249,20 +219,16 @@ intercantonaux et aux conférences de directeurs d'établissement;
 h) de dispenser les périodes d'enseignement qui leur incombent; le directeur
 général en arrête le nombre qui doit en principe être supérieur à trois;
 i) de représenter leur division au comité de direction du Centre.
-2
+2 Le Département arrête le cahier des charges des directeurs de division.
 
 Directeursadjoints
-
-Le Département arrête le cahier des charges des directeurs de division.
 
 Art. 9 1 Selon les besoins et la complexité de la division considérée, un ou
 plusieurs directeurs-adjoints peuvent être désignés par le Département, sur
 proposition du directeur général du Centre, parmi les enseignants de ce
 dernier, pour assister le directeur de division. Le directeur général du Centre
 prend le préavis du directeur de la division concernée.
-2
-
-Les directeurs-adjoints ont notamment pour tâches :
+2 Les directeurs-adjoints ont notamment pour tâches :
 
 a) d'assister le directeur de division dans ses missions de gestion
 pédagogique et d'administration, en assumant des responsabilités
@@ -276,13 +242,11 @@ d) d'assurer la suppléance du directeur de division.
 Pour l'exercice de leurs tâches, les directeurs-adjoints bénéficient d'un
 allégement de leurs périodes d'enseignement, arrêté par le Département en
 fonction de l'importance et de la complexité de leur mission.
-4
+4 Le
 
-Le directeur général du Centre arrête le cahier des charges de chaque
+directeur général du Centre arrête le cahier des charges de chaque
 directeur-adjoint.
-5
-
-Le Département fixe la durée pour laquelle le directeur-adjoint est désigné.
+5 Le Département fixe la durée pour laquelle le directeur-adjoint est désigné.
 
 Missions
 particulières
@@ -308,12 +272,10 @@ division
 Art. 12 1 Les commissions de division sont consultées sur l'aménagement et
 le développement des filières de formation et de la formation continue. Leurs
 avis sont portés à la connaissance de l'autorité compétente.
-2
+2 Elles assurent la veille pédagogique et vérifient l'adéquation des filières de
 
-Elles assurent la veille pédagogique et vérifient l'adéquation des filières de
 formation du Centre aux besoins des professions et des exigences des
 niveaux de formation subséquents.
-
 3
 
 Elles peuvent, de leur propre initiative, formuler des propositions ou des
@@ -332,15 +294,14 @@ procédé par voie d'appel.
 
 Le président de chaque commission de division est désigné par le
 Gouvernement. Pour le surplus, les commissions se constituent elles-mêmes.
-
 3. Période de
 fonction
 
-Art. 14 Les membres des commissions de division sont nommés pour une
-période de quatre ans. Les membres nommés en cours de période le sont
-pour la fin de celle-ci. Les dispositions de l'ordonnance concernant la durée
-des mandats et les indemnités journalières et de déplacement des membres
-de commissions cantonales2) sont applicables.
+Art. 143) Les membres des commissions de division sont nommés pour la
+législature. Les membres nommés en cours de période le sont pour la fin de
+celle-ci. Les dispositions de l'ordonnance concernant la durée des mandats et
+les indemnités journalières et de déplacement des membres de commissions
+cantonales2) sont applicables.
 
 4. Séances
 
@@ -353,10 +314,8 @@ concernée le demandent.
 Le directeur général du Centre et le directeur de la division concernée
 participent aux séances des commissions de division avec voix consultative.
 Les commissions de division peuvent inviter d'autres tiers à leurs séances.
+3 Les séances des commissions de division font l'objet d'un procès-verbal qui
 
-3
-
-Les séances des commissions de division font l'objet d'un procès-verbal qui
 est distribué à ses membres, au directeur général du Centre et au directeur
 de la division concernée, ainsi qu'au Département et au Service de la
 formation des niveaux secondaire II et tertiaire.
@@ -388,9 +347,7 @@ attributions
 Art. 18 1 Le Conseil de la formation est l'organe consultatif du Département
 pour les questions importantes relatives à la formation et à l'enseignement
 des niveaux secondaire II et tertiaire.
-2
-
-Il est consulté sur :
+2 Il est consulté sur :
 
 a) l'élaboration de la législation relative à l'éducation, à l'instruction et à la
 formation;
@@ -402,9 +359,8 @@ e) les mesures permettant de favoriser la transition entre la scolarité
 obligatoire et le niveau secondaire II;
 f) les questions importantes qui concernent la formation en général et la
 formation continue.
-3
+3 De sa propre initiative, le Conseil de la formation peut faire des propositions
 
-De sa propre initiative, le Conseil de la formation peut faire des propositions
 au Département ou demander à ce dernier de faire procéder à des études et
 à des rapports.
 Composition
@@ -422,9 +378,8 @@ d) les cinq présidents des commissions de division;
 412.011
 e) trois représentants des institutions de formations subséquentes;
 f) le président du Conseil scolaire.
-2
+2 Le chef du Département, le chef du Service de la formation des niveaux
 
-Le chef du Département, le chef du Service de la formation des niveaux
 secondaire II et tertiaire et le directeur général du Centre participent aux
 séances avec voix consultative.
 3
@@ -432,27 +387,23 @@ séances avec voix consultative.
 A la demande du Conseil de la formation ou de son président, et avec
 l'accord du chef du Département, des fonctionnaires, des experts ou d'autres
 tiers peuvent être invités aux séances.
-
 Nomination
 
 Art. 20 1 Les membres du Conseil de la formation sont nommés par le
 Gouvernement sur proposition des milieux intéressés ou par voie d'appel.
-2
+2 Ils
 
-Ils sont nommés pour une période de quatre ans. Les membres nommés en
-cours de période le sont pour la fin de celle-ci. Les dispositions de
-l'ordonnance concernant la durée des mandats et les indemnités journalières
-et de déplacement des membres de commissions cantonales2) sont
-applicables.
+sont nommés pour la législature. Les membres nommés en cours de
+période le sont pour la fin de celle-ci. Les dispositions de l'ordonnance
+concernant la durée des mandats et les indemnités journalières et de
+déplacement des membres de commissions cantonales2) sont applicables.3)
 Organisation
 
 Art. 21 1 Le Gouvernement nomme le président du Conseil de la formation.
 Pour le surplus, ce dernier se constitue lui-même.
-2
+2 Le Service de la formation des niveaux secondaire II et tertiaire assure le
 
-Le Service de la formation des niveaux secondaire II et tertiaire assure le
 secrétariat du Conseil de la formation.
-
 Fonctionnement
 
 Art. 22 Le Conseil de la formation se réunit au moins deux fois par année et
@@ -487,8 +438,15 @@ Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
 
 RSJU 412.01
 RSJU 172.356
+Nouvelle teneur selon le ch. VII de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
 
 9
+
+412.011
+
+10
