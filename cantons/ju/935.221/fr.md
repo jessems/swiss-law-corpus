@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "935.221"
 title: "Ordonnance concernant l’enseignement du ski dans le canton du Jura"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48672/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/48675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9188"
 format: "pdf"
 ---
@@ -36,9 +36,8 @@ Quiconque n'est pas en possession de ce titre ne peut s'intituler
 moniteur ou monitrice de ski, se faire engager en cette qualité et
 enseigner le ski contre rémunération ou encore dispenser un
 enseignement des sports de même discipline.
-3
+3 Sont toutefois exemptés de l'obligation d'avoir une patente les chefs de
 
-Sont toutefois exemptés de l'obligation d'avoir une patente les chefs de
 cours de ski organisés par des clubs de ski, pour autant que ces chefs
 n'exercent pas la profession de moniteur de ski à titre professionnel.
 Patente de
@@ -93,9 +92,9 @@ pour enseigner le ski;
 reconnus par le Département et réussi l'examen complémentaire;
 8. être assuré contre les accidents de la même manière que les
 moniteurs de ski (art. 13).
-2
+2 Le
 
-Le Département peut autoriser des exceptions à ces exigences, sur
+Département peut autoriser des exceptions à ces exigences, sur
 proposition de la commission.
 Durée du cours,
 matières
@@ -133,9 +132,8 @@ Les moniteurs de ski et les moniteurs-assistants qui, sans raison
 impérieuse, n'ont pas accompli leur cours de répétition annuel, se verront
 suspendre leur patente ou leur attestation. Sur proposition de la
 commission, le Département peut autoriser des exceptions.
-3
+3 Les patentes et attestations qui avaient été suspendues retrouveront
 
-Les patentes et attestations qui avaient été suspendues retrouveront
 leur validité dès que leurs titulaires auront accompli leur cours de
 répétition.
 Durée, indemnité
@@ -157,9 +155,8 @@ Art. 9 1 La patente contient le signalement précis du titulaire, avec sa
 photographie et sa signature. Elle est délivrée au moniteur de ski par le
 Service des arts et métiers et du travail, à qui elle doit être présentée
 chaque année avant le 20 décembre pour examen et renouvellement.
-2
+2 La patente ne peut être renouvelée que si le moniteur de ski a satisfait
 
-La patente ne peut être renouvelée que si le moniteur de ski a satisfait
 à ses obligations quant au cours de répétition et à l'assurance; la
 fréquentation du cours de répétition est attestée dans le livret de patente
 par le chef du cours. Pour la délivrance de la patente, il est perçu un
@@ -171,21 +168,17 @@ Art. 10 1 Sur proposition du Service des arts et métiers et du travail ou
 de la commission, le Département peut retirer, pour une durée
 indéterminée ou à titre définitif, la patente au moniteur de ski ou
 l'attestation au moniteur-assistant :
-a) lorsque l'intéressé ne remplit plus les conditions posées à l'article 5
-ou 21, alinéa 3;
 
 3
 
 935.221
+a) lorsque l'intéressé ne remplit plus les conditions posées à l'article 5
+ou 21, alinéa 3;
 b) s'il a manqué à ses devoirs d'une manière telle qu'il ne paraît plus
 digne d'exercer la profession de moniteur de ski ou de moniteurassistant.
-2
+2 Sont réservées les dispositions pénales de l'article 44.
+3 L'intéressé peut recourir à la Cour administrative contre la décision du
 
-Sont réservées les dispositions pénales de l'article 44.
-
-3
-
-L'intéressé peut recourir à la Cour administrative contre la décision du
 Département.
 Enseignement
 
@@ -202,17 +195,16 @@ Assurance
 Art. 13 1 Les moniteurs de ski et les moniteurs assistants sont tenus de
 contracter, pour la durée de l'exercice de leur profession, une assurance
 comportant au minimum les montants suivants :
-cas de décès
-invalidité
-frais de guérison
+ cas de décès
+ invalidité
+ frais de guérison
 
 30 000 francs;
 60 000 francs;
 illimités pendant cinq ans.
 
-2
+2 Tout moniteur de ski est tenu de conclure, pour la durée de l'exercice
 
-Tout moniteur de ski est tenu de conclure, pour la durée de l'exercice
 de sa profession, une assurance-responsabilité civile avec une somme
 de couverture de 500 000 francs au moins.
 Patente
@@ -229,18 +221,16 @@ obligations, d'utiliser judicieusement le temps des leçons, de se
 comporter d'une manière exemplaire, de mettre en garde ses élèves
 contre les dangers et de les en préserver. Il est responsable des objets
 qui lui sont confiés.
-2
-
-Tarif
-
-Il doit remplir personnellement les engagements qu'il a pris.
-
-Art. 16 Le moniteur de ski est tenu d'observer le tarif des moniteurs de
-ski.
+2 Il doit remplir personnellement les engagements qu'il a pris.
 
 4
 
 935.221
+
+Tarif
+
+Art. 16 Le moniteur de ski est tenu d'observer le tarif des moniteurs de
+ski.
 
 Opération de
 sauvetage
@@ -285,18 +275,19 @@ préparatoire
 
 Art. 21 1 La commission organise au besoin un cours préparatoire d'une
 durée d'au moins deux semaines. Ce cours est suivi d'un examen.
-2
+2 Le cours sera publié dans le Journal officiel de la République et Canton
 
-Le cours sera publié dans le Journal officiel de la République et Canton
 du Jura et dans la Feuille d'Avis, deux mois avant son ouverture. Les
 candidats s'annoncent par écrit au secrétariat de la commission.
-3
-
-Pour être admis au cours préparatoire, le candidat doit établir :
+3 Pour être admis au cours préparatoire, le candidat doit établir :
 
 1. qu'il a dix-huit ans au moins et qu'il n'a pas dépassé l'âge de trente
 ans;
 2. qu'il est de bonne réputation (certificat de moralité);
+
+5
+
+935.221
 3. qu'il possède, tant physiquement que moralement, les aptitudes
 qu'exige la profession de moniteur-assistant (certificat médical);
 4. qu'il a suivi un cours de samaritains;
@@ -304,14 +295,8 @@ qu'exige la profession de moniteur-assistant (certificat médical);
 allemand, français et anglais;
 6. qu'il est assuré contre les accidents de la même manière que les
 moniteurs de ski (art. 13).
+4 Le Département peut, sur proposition de la commission, autoriser des
 
-5
-
-935.221
-
-4
-
-Le Département peut, sur proposition de la commission, autoriser des
 exceptions à ces exigences
 Examen
 
@@ -342,9 +327,8 @@ répétition
 
 Art. 25 1 Pour les moniteurs-assistants, le cours de répétition est
 obligatoire comme pour les moniteurs de ski.
-2
+2 La fréquentation du cours de répétition est consignée par le chef du
 
-La fréquentation du cours de répétition est consignée par le chef du
 cours dans l'attestation de moniteur-assistant.
 Cours en vue de
 l'obtention de la
@@ -353,27 +337,26 @@ patente
 Art. 26 1 Pour être admis au cours en vue de l'obtention de la patente, le
 candidat doit subir un examen complémentaire à la fin du cours
 préparatoire accompli avec succès.
-2
 
-Le cours pour l'obtention de la patente doit être accompli dans les deux
+6
+
+935.221
+
+2 Le cours pour l'obtention de la patente doit être accompli dans les deux
+
 ans dès la fin du cours préparatoire. Le droit de s'inscrire à un tel cours
 expire après ce délai. Pour être admis plus tard à suivre un cours pour
 l'obtention de la patente, il faut répéter le cours préparatoire et l'examen.
-3
+3 Le Département peut, sur proposition de la commission, autoriser des
 
-Le Département peut, sur proposition de la commission, autoriser des
 exceptions à ces exigences.
 Obligation de la
 profession
 
 Art. 27 Le moniteur-assistant ne doit pas se faire passer pour un
 moniteur de ski.
-
-6
-
-935.221
-
 SECTION 3 : Experts
+
 Experts
 
 Art. 28 Le Département est autorisé à nommer les moniteurs de ski en
@@ -389,13 +372,9 @@ Art. 29 1 Une autorisation du Département est nécessaire pour tenir une
 tarifs de l'école doivent être approuvés. L'autorisation sera demandée
 chaque année, en indiquant le nom du directeur de l'école et les tarifs
 appliqués.
-2
+2 Une école de ski peut au besoin se subdiviser en sections.
+3 Pour l'autorisation, il est perçu un émolument dont le montant est fixé
 
-Une école de ski peut au besoin se subdiviser en sections.
-
-3
-
-Pour l'autorisation, il est perçu un émolument dont le montant est fixé
 dans un décret3) du Parlement.
 Patente
 
@@ -403,6 +382,10 @@ Art. 30 Le directeur d'une école de ski doit prouver qu'outre la patente
 cantonale de moniteur de ski et le brevet d'instructeur de l'InterAssociation de ski, il possède la patente de directeur d'école délivrée par
 l'Association suisse des écoles de ski. Sur proposition de la commission,
 le Département peut autoriser des exceptions.
+
+7
+
+935.221
 
 Assistants
 
@@ -423,10 +406,6 @@ Nombre d'élèves
 Art. 32 Une classe ne doit pas compter en moyenne plus de dix élèves.
 Si, pour l'enseignement, des courses sont faites en haute montagne, on
 fera appel à des guides patentés pour diriger ces courses.
-
-7
-
-935.221
 
 Enseignement
 
@@ -459,9 +438,13 @@ Assurances
 Art. 36 1 Les écoles de ski doivent contracter, pour la durée de l'exercice
 de leur activité, une assurance-responsabilité civile avec une somme de
 couverture de 500 000 francs au moins.
-2
 
-Les écoles de ski qui engagent des moniteurs-assistants et d'autres
+8
+
+935.221
+
+2 Les écoles de ski qui engagent des moniteurs-assistants et d'autres
+
 assistants doivent s'assurer qu'ils sont suffisamment assurés contre les
 accidents (art. 13).
 SECTION 5 : Autorités de surveillance
@@ -481,13 +464,8 @@ membre de la Fédération suisse de ski, un guide jurassien, un moniteur
 de ski jurassien et un membre choisi dans les milieux du tourisme.
 2
 
-La commission se constitue elle-même. Elle est nommée pour quatre
-ans.
-
-8
-
-935.221
-
+La commission se constitue elle-même. Elle est nommée pour la
+législature.7)
 Tâches
 
 Art. 39 La commission a les attributions suivantes :
@@ -508,11 +486,13 @@ Convocation
 Art. 40 1 La commission est convoquée suivant les besoins par son
 président. Elle peut traiter les affaires par voie de circulation des
 dossiers.
-2
+2 Elle doit être réunie en séance si trois membres en font la demande.
+
+9
+
+935.221
 
 Indemnité
-
-Elle doit être réunie en séance si trois membres en font la demande.
 
 Art. 41 Les membres de la commission touchent pour les séances et les
 déplacements que nécessite l'exercice de leurs fonctions une indemnité
@@ -527,9 +507,8 @@ administration
 Art. 42 1 Il existe auprès du Département une caisse des moniteurs de
 ski destinée en premier lieu à soutenir les moniteurs de ski tombés sans
 leur faute dans la gêne, ainsi que leurs familles.
-2
+2 Cette caisse est administrée par la commission sous la surveillance du
 
-Cette caisse est administrée par la commission sous la surveillance du
 Département.
 Ressources
 financières
@@ -539,14 +518,8 @@ Art. 43 1 La caisse des moniteurs de ski est alimentée :
 présente ordonnance;
 2. par l'intérêt de son capital;
 3. par des contributions volontaires.
+2 Le Service des arts et métiers et du travail doit, jusqu'au 31 mai de
 
-9
-
-935.221
-
-2
-
-Le Service des arts et métiers et du travail doit, jusqu'au 31 mai de
 chaque année, rendre compte à la commission du montant des
 émoluments perçus et verser ce montant à la caisse des moniteurs de
 ski.
@@ -557,16 +530,20 @@ pénales
 Art. 44 1 Celui qui, sans être au bénéfice de la patente prévue dans la
 présente ordonnance, exerce la profession de moniteur de ski dans le
 canton du Jura ou se fait passer pour tel est passible d'une amende.6)
-2
+2 Les infractions aux autres prescriptions de la présente ordonnance et
 
-Les infractions aux autres prescriptions de la présente ordonnance et
 du tarif en vigueur sont punies d'amende jusqu'à 200 francs,
 indépendamment du retrait de la patente et de l'attestation prévu à
 l'article 10.
+
+10
+
+935.221
+
 Entrée en
 vigueur
 
-Art. 45 Le Gouvernement fixe la date de l'entrée en vigueur5) de la
+Art. 45 Le Gouvernement fixe la date de l'entrée en vigueur 5) de la
 présente ordonnance.
 Delémont, le 6 décembre 1978
 
@@ -583,6 +560,8 @@ Le secrétaire général : Joseph Boinay
 5)
 6)
 
+7)
+
 Ordonnance du 27 novembre 1973 concernant l'enseignement du ski dans le canton
 de Berne (RSB 935.222)
 RSJU 930.1
@@ -590,7 +569,14 @@ Voir le décret fixant les émoluments de l'administration cantonale (RSJU 176.2
 RSJU 172.356
 1er janvier 1979
 Nouvelle teneur selon le ch. XlV de l'ordonnance du 6 mars 2007 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier
 2007
+Nouvelle teneur selon le ch. XXX de l'ordonnance du 29 mai 2012 modifiant les
+actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet
+2012
 
-10
+11
+
+935.221
+
+12
