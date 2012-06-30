@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.111.1"
 title: "Ordonnance sur les forêts"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/47688/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/47694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8977"
 format: "pdf"
 ---
@@ -40,9 +40,7 @@ alimentation
 
 Art. 3 1 Conformément à l’article 12, alinéa 2, de la loi sur les forêts, il est
 créé le fonds cantonal de conservation de la forêt.
-2
-
-Le fonds est alimenté par :
+2 Le fonds est alimenté par :
 
 a) les taxes de compensation prélevées en vertu de l’article 10 de la loi
 sur les forêts;
@@ -90,11 +88,11 @@ forestier, accompagnée d’un devis et de tous documents utiles (plans,
 relevés, etc.). Si la demande émane de l’Association cantonale des
 propriétaires de forêts (art. 4, lettre a), celle-ci adresse sa requête
 directement à l'Office de l'environnement.
-2
-
 L’arrondissement forestier examine le dossier de requête, le fait
 compléter au besoin, puis le transmet à l'Office de l'environnement10) avec
 un bref rapport.
+2
+
 3
 
 L'Office de l'environnement gère le fonds. A ce titre, il évalue la
@@ -106,18 +104,17 @@ l’Environnement et de l’Equipement.
 
 921.111.1
 
-4
+4 Le
 
-Le Département de l'Environnement et de l'Equipement statue sur les
+Département de l'Environnement et de l'Equipement statue sur les
 requêtes. Il tient compte de l’intérêt public des mesures de conservation,
 de la durabilité des effets recherchés, ainsi que de la part prise par le
 requérant et par des tiers éventuels aux frais des mesures. Il peut assortir
 l’octroi d’un soutien du fonds de conditions particulières visant à garantir
 l’affectation conforme et durable des ressources du fonds. Il traite les
 demandes selon l’ordre défini à l’article 4 (ordre de priorité).
-5
+5 Sur la base de la décision du Département, un contrat est conclu entre
 
-Sur la base de la décision du Département, un contrat est conclu entre
 l'Office de l'environnement et le requérant.
 Taux maximum
 
@@ -133,9 +130,8 @@ d'octroi
 Art. 7 1 Si les aides financières du fonds sont combinées avec d’autres
 aides du Canton et de la Confédération, le cumul ne peut dépasser les
 taux fixés à l’article 6.
-2
+2 Il n’existe aucun droit direct à l’octroi d’un soutien du fonds. Un tel droit
 
-Il n’existe aucun droit direct à l’octroi d’un soutien du fonds. Un tel droit
 naît seulement au moment où la décision d’octroi est prise.
 CHAPITRE III : Dispositions financières relatives aux propriétaires de
 forêts publiques
@@ -144,14 +140,13 @@ Principes, buts
 
 Art. 8 1 Les propriétaires de forêts publiques tiennent une comptabilité
 forestière (art. 38, al. 1, LFOR).
-2
+2 Le
 
-Le compte forestier a pour but de permettre le contrôle de la gestion
+compte forestier a pour but de permettre le contrôle de la gestion
 forestière et l’efficacité de celle-ci par les organes de gestion et par les
 autorités communales. Il sert de base à la statistique forestière officielle.
-3
+3 Le rendement des forêts est affecté en priorité aux soins culturaux et à
 
-Le rendement des forêts est affecté en priorité aux soins culturaux et à
 l’amélioration des structures de l’exploitation forestière (art. 38, al. 2,
 LFOR).
 
@@ -176,12 +171,12 @@ exemplaire du compte forestier ou un extrait de celui-ci, notamment dans
 le cadre de l’examen d’une demande de prélèvement aux fonds de réserve
 forestiers, d’une demande de subvention ou d’une demande de crédit
 d’investissement.
-2
-
 S’il constate des erreurs de comptabilisation, il peut en exiger la
 correction. Il en informe le Service des communes qui en tiendra compte
 lors du prochain apurement du compte forestier. Les dispositions des
 articles 53 et suivants de la loi sur les communes4) demeurent réservées.
+2
+
 SECTION 2 : Fonds de réserve forestiers
 Fonds à
 constituer
@@ -195,10 +190,10 @@ Art. 12 1 L'Office de l'environnement peut, sur demande, dispenser les
 propriétaires de forêts publiques peu étendues de l’obligation de constituer
 des fonds de réserve (art. 39, al. 2, LFOR), notamment lorsque la forêt ne
 permet de réaliser qu’occasionnellement une recette.
-2
-
 La renonciation à constituer l’un ou l’autre fonds ne dispense pas de
 l’obligation de tenir un compte forestier et d’établir un plan de gestion.
+2
+
 Base des fonds
 
 Art. 13 La base permettant d’alimenter les fonds de réserve est le compte
@@ -219,10 +214,10 @@ nécessaires à la gestion, ainsi que des engins d’exploitation et des
 
 b) Affectation
 
-2
-
 Les ressources du fonds d’exploitation sont affectées aux usages
 suivants :
+2
+
 a) réalisation de travaux importants pour lesquels la recette annuelle
 provenant de l’entreprise forestière ne suffit pas, tels que voies de
 desserte, reconstitution de forêts, hangars et bâtiments d’exploitation,
@@ -234,7 +229,6 @@ fonds d’anticipation ne suffit pas à cet effet;
 d) participation à des mesures d’entraide extraordinaires (acquisition
 d’engins ou d’installations communautaires, participation au capital de
 sociétés ou de coopératives liées à l’économie forestière, etc.).
-
 c) Alimentation
 
 Art. 15 1 Sont versés au fonds d’exploitation :
@@ -242,17 +236,16 @@ a) les 10 % du produit annuel net de l’exploitation ordinaire selon le
 compte forestier, sous déduction des éventuels impôts sur le revenu et
 la fortune (bourgeoisies, sections de commune);
 b) les intérêts du fonds.
-2
+2 En présence de circonstances particulières, l'Office de l'environnement
 
-En présence de circonstances particulières, l'Office de l'environnement
 peut, sur demande, libérer entièrement ou partiellement un propriétaire de
 forêt de l’obligation d’effectuer un ou plusieurs versements annuels.
-3
-
 Le fonds d’exploitation sera alimenté régulièrement jusqu’à ce qu’il
 atteigne le montant minimal fixé dans le plan de gestion. Le montant
 minimal est égal, en règle générale, au double de la recette annuelle brute
 des ventes de bois correspondant à la quotité normale.
+3
+
 Fonds
 d'anticipation
 a) But
@@ -279,20 +272,20 @@ d) financer des mesures forestières d’intérêt public (art. 12, al. 3, LFOR)
 
 921.111.1
 
-3
-
 C) Utilisation à
 des fins non
 forestières
 
-L’utilisation des ressources à des fins non forestières n’est autorisée que
-si les améliorations prévues dans le plan de gestion n’en sont pas
-compromises. S’il s’agit de construction, l’utilisation du bois comme
-matériau ou comme source d'énergie peut constituer une condition.
+3 L’utilisation des ressources à des fins non forestières n’est autorisée que
 
 d) Alimentation
 
 Art. 17 Sont versés au fonds d’anticipation :
+
+si les améliorations prévues dans le plan de gestion n’en sont pas
+compromises. S’il s’agit de construction, l’utilisation du bois comme
+matériau ou comme source d'énergie peut constituer une condition.
+
 a) le produit net global provenant de surexploitations, calculé selon
 l’article 15, alinéa 1, lettre a, au prorata du volume;
 b) les indemnités versées par des tiers pour des atteintes qui entraînent
@@ -301,21 +294,19 @@ c) la part de la collectivité concernée à la contribution de plus-value, au
 sens de l’article 11 de la loi sur les forêts;
 d) le produit net de la vente de parcelles faisant partie du patrimoine
 forestier.
-
 Administration
 des fonds
 
 Art. 18 1 L’état des fonds de réserve sera mentionné chaque année, à
 l’occasion de la présentation du compte forestier.
-2
-
 Les fonds de réserve sont subordonnés au contrôle et à l’apurement
 ordinaires des comptes. Les prescriptions de la législation sur les
 communes s’appliquent au placement des ressources provenant des fonds
 de réserve.
-3
+2
 
-Si, en vertu d’une décision de l'Office de l'environnement, on a renoncé
+3 Si, en vertu d’une décision de l'Office de l'environnement, on a renoncé
+
 entièrement ou partiellement à un versement annuel dans le fonds
 d’exploitation, la décision sera jointe au compte annuel.
 Compétences
@@ -348,9 +339,8 @@ Art. 218) 1 Les exigences minimales relatives à la formation des ouvriers
 forestiers qui exécutent des coupes pour des tiers ont pour but d’assurer la
 sécurité et la qualité du travail, ainsi que de préserver le peuplement et le
 sol forestier (art. 40 LFOR).
-2
+2 Pour toutes coupes exécutées pour des tiers et contre rémunération, les
 
-Pour toutes coupes exécutées pour des tiers et contre rémunération, les
 ouvriers forestiers sont astreints à une formation minimale validée par une
 attestation cantonale. La notion de coupe comprend :
 a) les travaux de bûcheronnage (abattage, ébranchage ou débitage à
@@ -369,15 +359,13 @@ effectuant des coupes de bois dans leurs propres forêts, ni de celles
 disposant d'un certificat fédéral de capacité (CFC) de forestier-bûcheron
 ou d'une attestation fédérale de praticien forestier, ou qui effectuent un
 stage de formation dans une entreprise forestière.
-5
+5 En cas de catastrophe forestière, l'Office de l'Environnement examinera
 
-En cas de catastrophe forestière, l'Office de l'Environnement examinera
 avec les milieux concernés et avec la Caisse nationale suisse d’assurance
 en cas d’accidents (SUVA) les précautions à prendre dans l’engagement
 des renforts.
-6
+6 En collaboration avec les associations et organisations professionnelles,
 
-En collaboration avec les associations et organisations professionnelles,
 l'Office de l'environnement veille à l'organisation de cours pour ouvriers
 forestiers. Il veille également à inciter toute personne façonnant du bois
 pour son propre usage à se former de manière volontaire.
@@ -387,9 +375,8 @@ minimale
 Art. 228) 1 La formation minimale dans le domaine du bûcheronnage dure
 au minimum 10 jours. Elle est constituée de deux modules. Le second
 module doit être effectué dans les 5 ans qui suivent le premier module.
-2
+2 Lorsque les abattages ne concernent que des arbres droits, sains, en
 
-Lorsque les abattages ne concernent que des arbres droits, sains, en
 terrain accessible et d'un diamètre inférieur à 30 cm (sarclage), la
 formation minimale est constituée d'un module de 5 jours.
 7
@@ -413,23 +400,20 @@ attestation
 Art. 248) 1 Pour les travaux entrant dans le champ d'application de l'article
 21, l'ouvrier forestier doit solliciter auprès de l'Office de l'environnement
 une autorisation provisoire ou une attestation cantonale.
-2
+2 Une attestation cantonale d'ouvrier forestier ou d'ouvrier débardeur est
 
-Une attestation cantonale d'ouvrier forestier ou d'ouvrier débardeur est
 délivrée à la personne ayant subi avec succès la formation minimale en
 bûcheronnage ou débardage.
-3
+3 Une autorisation provisoire de travail en forêt est délivrées à la personne
 
-Une autorisation provisoire de travail en forêt est délivrées à la personne
 ayant suivi avec succès le premier module de formation minimale. Elle
 permet à la personne titulaire d'effectuer des travaux pour des tiers sous la
 direction et la surveillance d'une personne titulaire d'un CFC de forestierbûcheron ou d'une personne titulaire d'une attestation cantonale depuis au
 moins 3 années. Elle est valable au maximum 5 ans à partir de la date du
 premier module. Elle comprend une attestation cantonale non limitée dans
 le temps pour les sarclages (art. 22, al. 2).
-4
+4 La délivrance d'une autorisation provisoire ou d'une attestation cantonale
 
-La délivrance d'une autorisation provisoire ou d'une attestation cantonale
 est subordonnée au fait que les cours ou modules aient été dispensés
 selon le programme fédéral de formation pour les ouvriers forestiers et par
 des prestataires contrôlés et accrédités.
@@ -485,9 +469,9 @@ professionnelle.
 L'Office de l'environnement soutient le Service de la formation des
 niveaux secondaire II et tertiaire, notamment pour l'organisation des cours
 et la mise sur pied des examens de fin d'apprentissage.
-3
+3 Une
 
-Une commission intercantonale d'examens et de cours pour apprentis
+commission intercantonale d'examens et de cours pour apprentis
 forestiers-bûcherons peut être mise sur pied afin d'assurer la supervision
 de ces activités et de conseiller les services précités. Le Département de
 la Formation, de la Culture et des Sports est compétent pour prendre les
@@ -507,15 +491,13 @@ publiques propriétaires de forêts revient à l’autorité exécutive de la
 commune (conseil communal, conseil de bourgeoisie). L’arrondissement
 forestier est associé aux démarches, notamment dans le but d’assurer une
 répartition équilibrée des triages.
-2
+2 Les relations entre les partenaires publics du triage sont réglées par une
 
-Les relations entre les partenaires publics du triage sont réglées par une
 convention. Des propriétaires privés (fondations, sociétés, particuliers)
 peuvent adhérer à la convention, avec les mêmes droits et obligations,
 notamment financières, que les partenaires publics.
-3
+3 L’adhésion d’une commune à un triage forestier est décidée par l’autorité
 
-L’adhésion d’une commune à un triage forestier est décidée par l’autorité
 législative (assemblée communale, conseil général, assemblée de
 bourgeoisie).
 Modification des
@@ -570,18 +552,16 @@ b) Composition
 Art. 42 1 La commission se compose des représentants des collectivités
 publiques, des propriétaires qui ont signé la convention et des propriétaires
 privés.
-2
+2 Le nombre de représentants est fixé dans la convention en tenant compte
 
-Le nombre de représentants est fixé dans la convention en tenant compte
 de la surface boisée et de la participation aux frais.
 c) Nomination
 des représentants
 
 Art. 43 1 Les représentants des collectivités publiques sont nommés par
 les autorités exécutives.
-2
+2 Les représentants des propriétaires privés sont nommés par l’assemblée
 
-Les représentants des propriétaires privés sont nommés par l’assemblée
 des propriétaires privés du triage, convoquée dix jours à l’avance par le
 secrétariat du triage, par un avis dans le Journal officiel et par affichage
 public dans les communes concernées. L’assemblée est présidée par le
@@ -597,9 +577,8 @@ et présidée par l’ingénieur forestier d’arrondissement.
 
 La commission nomme parmi ses membres le président, le viceprésident, le caissier et le secrétaire. Les fonctions de secrétaire et de
 caissier peuvent être cumulées.
-3
+3 La fonction de caissier peut être confiée à une personne ne faisant pas
 
-La fonction de caissier peut être confiée à une personne ne faisant pas
 partie de la commission.
 
 11
@@ -612,37 +591,32 @@ quorum
 Art. 45 1 Chaque membre de la commission dispose d’un suffrage. Pour
 les décisions qui engagent financièrement les signataires de la convention,
 les représentants des propriétaires privés ont seulement voix consultative.
-2
+2 Le président participe au vote. En cas d’égalité de suffrages, il a voix
 
-Le président participe au vote. En cas d’égalité de suffrages, il a voix
 prépondérante.
-3
+3 La commission est habilitée à prendre des décisions valables lorsque la
 
-La commission est habilitée à prendre des décisions valables lorsque la
 moitié des membres participant au vote sont présents.
 f) Convocation
 
 Art. 46 1 La commission est convoquée par le président ou si deux
 membres de la commission ou l’ingénieur forestier d’arrondissement en
 font la demande.
-2
+2 L’invitation aux séances se fait par écrit avec indication de l’ordre du jour.
 
-L’invitation aux séances se fait par écrit avec indication de l’ordre du jour.
 Un procès-verbal est établi pour chaque séance.
-3
+3 L’ingénieur forestier d’arrondissement est invité à toutes les séances. Il a
 
-L’ingénieur forestier d’arrondissement est invité à toutes les séances. Il a
 voix consultative. Exceptionnellement, il peut se faire remplacer par un
 collaborateur.
-4
+4 Le garde forestier de triage est également invité à toutes les séances. Il a
 
-Le garde forestier de triage est également invité à toutes les séances. Il a
 voix consultative. Lors de délibérations qui le concernent personnellement,
 le président peut l'inviter à se retirer.
 Durée du mandat
 
-Art. 47 1 Les membres de la commission sont nommés pour une période
-de quatre ans correspondant à la législature communale.
+Art. 47 1 Les membres de la commission sont nommés pour la
+législature.12)
 2
 
 Les membres
@@ -660,9 +634,8 @@ nouvelles
 
 périodes
 
-3
+3 Si un membre a été nommé dans la commission en tant que représentant
 
-Si un membre a été nommé dans la commission en tant que représentant
 d’une autorité ou en raison de sa fonction, son mandat prend fin lorsqu'il
 n'appartient plus à cette autorité ou n'exerce plus sa fonction.
 
@@ -707,9 +680,8 @@ a) une mise en commun de l'exploitation et de la gestion financière des
 forêts;
 b) une coordination accrue des travaux forestiers;
 c) la mise sur pied d'outils de gestion, tels une comptabilité analytique.
-2
+2 Le Département de l'Environnement et de l'Equipement définit et adapte
 
-Le Département de l'Environnement et de l'Equipement définit et adapte
 les conditions d'octroi et les modalités de calcul des aides financières, ainsi
 que la manière de les demander.
 3
@@ -729,14 +701,12 @@ versement
 Art. 51 1 Le cumul des contributions prévues aux articles 48 à 50 ne peut
 dépasser le tiers du traitement brut moyen des gardes forestiers augmenté
 des charges sociales obligatoires des employeurs (art. 15, al. 5, DFOR).
-2
+2 Les contributions dues conformément aux articles 48 et 49 ne peuvent
 
-Les contributions dues conformément aux articles 48 et 49 ne peuvent
 dépasser le quart du traitement brut moyen des gardes forestiers
 augmenté des charges sociales obligatoires des employeurs.
-3
+3 Le versement de la contribution de l’Etat est conditionné au respect des
 
-Le versement de la contribution de l’Etat est conditionné au respect des
 exigences formulées par l'Office de l'environnement, dans le cadre de la
 surveillance des triages.
 CHAPITRE VII : Crédits d'investissement
@@ -779,21 +749,21 @@ Art. 559)
 Abrogation
 
 Art. 56 Sont abrogées :
-l’ordonnance du 24 octobre 1995 sur la définition et la constatation de la
+ l’ordonnance du 24 octobre 1995 sur la définition et la constatation de la
 forêt, ainsi que sur les crédits d’investissement en faveur de l’économie
 forestière;
-l’ordonnance du 6 décembre 1978 concernant les constructions à
+ l’ordonnance du 6 décembre 1978 concernant les constructions à
 proximité de la forêt;
-l’ordonnance du 6 décembre 1978 sur les contrats de gestion de la forêt;
-l’ordonnance du 6 décembre 1978 concernant les fonds de réserve
+ l’ordonnance du 6 décembre 1978 sur les contrats de gestion de la forêt;
+ l’ordonnance du 6 décembre 1978 concernant les fonds de réserve
 forestiers;
-l’ordonnance du 6 décembre 1978 concernant l’organisation du Service
+ l’ordonnance du 6 décembre 1978 concernant l’organisation du Service
 des forêts dans la République et Canton du Jura;
-l’ordonnance du 6 décembre 1978 sur l’organisation et les attributions de
+ l’ordonnance du 6 décembre 1978 sur l’organisation et les attributions de
 la commission de triage forestier;
-l’ordonnance du 6 décembre 1978 sur la répartition des frais entre les
+ l’ordonnance du 6 décembre 1978 sur la répartition des frais entre les
 propriétaires de forêt et l’Etat;
-l’ordonnance du 5 février 1980 concernant l’apprentissage professionnel
+ l’ordonnance du 5 février 1980 concernant l’apprentissage professionnel
 des forestiers-bûcherons.
 
 Entrée en
@@ -801,9 +771,8 @@ vigueur
 
 Art. 57 1 A l’exception des articles 48 à 51, la présente ordonnance entre
 en vigueur le 1er août 2000.
-2
+2 Les dispositions des articles 48 à 51 entrent en vigueur le 1 er janvier 2002
 
-Les dispositions des articles 48 à 51 entrent en vigueur le 1er janvier 2002
 (art. 28, al. 2, DFOR).
 Delémont, le 4 juillet 2000
 
@@ -820,31 +789,23 @@ Le chancelier : Sigismond Jacquod
 
 RSJU 921.11
 RSJU 921.111
-3)
-RSJU 190.611
-4)
-RSJU 190.11
-5)
-RSJU 413.241
-6)
-RSJU 413.241.1
-7)
-Nouvelle teneur selon le ch. l de l’ordonnance du 20 juin 2006, en vigueur depuis le
+3) RSJU 190.611
+4) RSJU 190.11
+5) RSJU 413.241
+6) RSJU 413.241.1
+7) Nouvelle teneur selon le ch. l de l’ordonnance du 20 juin 2006, en vigueur depuis le
 1er septembre 2006
-8)
-Nouvelle teneur selon le ch. l de l’ordonnance du 24 août 2010, en vigueur depuis le
+8) Nouvelle teneur selon le ch. l de l’ordonnance du 24 août 2010, en vigueur depuis le
 1er janvier 2011
-9)
-Abrogé(s) par le ch. l de l’ordonnance du 24 août 2010, en vigueur depuis le 1er janvier
+9) Abrogé(s) par le ch. l de l’ordonnance du 24 août 2010, en vigueur depuis le 1er janvier
 2011
-10)
-Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+10) Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
 Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
-1er janvier 2008 (RSJU 172.111). Il a été tenu compte de cette modification dans toute
-la présente ordonnance
-11)
-Nouvelle teneur selon le ch. I de l'ordonnance du 27 septembre 2011, en vigueur
+1er janvier 2008 (RSJU 172.111).
+11) Nouvelle teneur selon le ch. I de l'ordonnance du 27 septembre 2011, en vigueur
 depuis le 1er janvier 2012
+12) Nouvelle teneur selon le ch. XXVIII de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
 2)
 
 16
