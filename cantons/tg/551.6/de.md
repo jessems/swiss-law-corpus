@@ -1,192 +1,245 @@
 ---
 jurisdiction: "TG"
 number: "551.6"
-title: "Verordnung des Regierungsrates über die elektronische Datenverarbeitung bei der Kriminalpolizei"
+title: "Verordnung des Regierungsrates über die Datenbearbeitung durch die Kantonspolizei"
 lang: "de"
-version: "1988-03-26"
-source: "https://www.lexfind.ch/tolv/88521/de"
+version: "2012-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.6/versions/2776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17920"
-format: "pdf"
+format: "lexwork"
 ---
 
 551.6
 
-Verordnung des Regierungsrates über die
-elektronische Datenverarbeitung bei der
-Kriminalpolizei
-vom 22. März 1988
+Verordnung des Regierungsrates über die Datenbearbeitung durch die Kantonspolizei
 
-I. Allgemeine Bestimmungen
-§ 1
-1 Diese Verordnung regelt die Aufnahme, Berichtigung und Löschung
-von Daten in elektronisch geführten Registraturen der Kriminalpolizei.
-2 Soweit diese Verordnung keine spezielle Regelung enthält, gelten für
-die Bearbeitung von Daten durch die Kriminalpolizei die Bestimmungen
-des Gesetzes über den Datenschutz 1).
-§ 2
-Das Polizeikommando ist die zuständige Amtsstelle gemäss § 22 Absatz
-1 des Polizeigesetzes 2).
+vom 19.06.2012 (Stand 01.07.2012)
 
-Geltungsbereich
+# 1. Datenaufnahme und -löschung
 
-Zuständigkeit
+###### § 1 Allgemeines
 
-II. Aufnahme von Daten
-§ 3
-Die Datensammlung der Kriminalpolizei umfasst folgende personen- und
-fallbezogenen Daten:
-1. Grunddaten;
-2. erkennungsdienstliche Daten;
-3. Haftdaten;
-4. Fahndungsdaten;
-5. fallbezogene Daten;
-6. Beherbergungskontrolle.
+<sup>1</sup> Die Kantonspolizei erhebt im Rahmen der gesetzlichen Bestimmungen die zur Erfüllung ihrer Aufgaben und ihrer Verwaltungstätigkeit erforderlichen Daten.
 
-Arten
+###### § 2 Datenarten
 
-1)
-170.7
-2)
+<sup>1</sup> Die Datensammlung der Kantonspolizei umfasst folgende Daten:
 
-551.1
+- 1. Grunddaten
+- 2. erkennungsdienstliche Daten
+- 3. Haftdaten
+- 4. Fahndungsdaten
+- 5. Falldaten
+- 6. Asservatsdaten
+- 7. Waffendaten
+- 8. Verkehrsunfalldaten
+- 9. Journaldaten
+- 10. Beherbergungsdaten
+- 11. Daten abgelegter Akten
 
-1/1999
+###### § 3 Grunddaten
 
-1
+<sup>1</sup> Die Kantonspolizei kann Grunddaten zu natürlichen und juristischen Personen erfassen, wenn über diese erkennungsdienstliche Daten, Haftdaten, Fahndungsdaten, Falldaten, Waffendaten, Verkehrsunfalldaten oder Daten abgelegter Akten vorliegen.
 
-551.6
+<sup>2</sup> Als Grunddaten einer natürlichen Person werden erfasst:
 
-Grunddaten
+- 1. Namen, Vornamen und Aliasnamen
+- 2. Geburtsdatum und -ort
+- 3. Heimatort beziehungsweise Heimatland und Aufenthaltsstatus
+- 4. Geschlecht
+- 5. Wohn- oder Aufenthaltsort
+- 6. Kommunikationsmittel
+- 7. Namen und Vornamen der Eltern
+- 8. Zivilstand sowie Namen und Vornamen des Ehegatten oder des eingetragenen Partners
+- 9. Beruf
+- 10. Beteiligungsart am Geschehen
+- 11. Verbindungen sowie Personen- und Fahndungshinweise
 
-Erkennungsdienstliche Daten
+<sup>3</sup> Die Grunddaten juristischer Personen umfassen:
 
-Haftdaten
+- 1. Firma
+- 2. Branche und Zweck
+- 3. Sitz und Adresse
+- 4. Organe
+- 5. Beteiligungsart am Geschehen
+- 6. Verbindungen
 
-2
+<sup>4</sup> Die Grunddaten werden innert sechs Monaten nach der Erhebung gelöscht, wenn keine Verbindung zu einer anderen Datenart mehr vorliegt.
 
-Elektronische Datenverarbeitung bei der Kriminalpolizei – RRV
+###### § 4 Erkennungsdienstliche Daten
 
-§ 4
-1 Grunddaten dürfen nur im Zusammenhang mit erkennungsdienstlichen
-Daten, Haftdaten, Fahndungsdaten und fallbezogenen Daten gespeichert
-werden.
-2 Als Grunddaten werden erfasst:
-01. Namen und Vornamen;
-02. Genannt- und Spitznamen;
-03. Geburtsdatum und Geburtsort;
-04. Heimatort oder Heimatland;
-05. Ausländerstatus;
-06. Geschlecht;
-07. Wohn- oder Aufenthaltsort;
-08. Namen und Vornamen der Eltern;
-09. Zivilstand sowie Namen und Vornamen des Ehegatten;
-10. Beruf;
-11. Militärische Einteilung;
-12. Verbindungen;
-13. Personen- und Fahndungshinweise.
-§ 5
-1 Erkennungsdienstliche Daten enthalten Angaben über die erkennungsdienstliche Behandlung.
-2 Als erkennungsdienstliche Daten werden erfasst:
-1. Behandlungsstelle und Behandlungsgrund;
-2. Fotonummer und Aufnahmedatum;
-3. Signalement und besondere Merkmale;
-4. Hinweise auf Fingerabdrücke, Schriftproben und Spurenvergleiche.
-§ 6
-1 Haftdaten sind Angaben über Personen, die verhaftet oder vorläufig
-festgenommen sind oder sich in einer kantonalen Vollzugsanstalt befinden.
-2 Als Haftdaten werden erfasst:
-1. Eintrittsort und Eintrittsdatum;
-2. Eintrittsgrund;
-3. Ausweis;
-4. Austrittsdatum und Austrittsgrund;
-5. Zuständige Behörde;
-6. Anstalt oder Heim;
-7. Inhaftierungsart;
-8. Urlaubs- und Entweichungsdaten.
+<sup>1</sup> Die Kantonspolizei kann im Rahmen der erkennungsdienstlichen Behandlung Daten erfassen.
 
-1/1999
+<sup>2</sup> Diese Daten beinhalten:
 
-Elektronische Datenverarbeitung bei der Kriminalpolizei – RRV
+- 1. Abnahmestelle, -datum und -grund
+- 2. Ausweisdaten
+- 3. Audio- und Videodaten
+- 4. Signalement und besondere Merkmale
+- 5. Hinweise auf Schriftproben und Spurenvergleiche
+- 6. Hinweise und administrative Angaben zu daktyloskopischen Daten und DNA-Profilen
 
-§ 7
-1 Fahndungsdaten sind Angaben über Personen, die zur Fahndung ausgeschrieben sind.
-2 Als Fahndungsdaten werden erfasst:
-1. Fahndungsgrund;
-2. Publikationsart und Ausschreibungsnummer;
-3. antragstellende Behörde;
-4. Ausschreibungen, Verfall und Revokationen.
-§ 8
-1 Fallbezogene Daten sind Angaben über den Inhalt von Strafanzeigen
-und Rapporten der Polizei.
-2 Als fallbezogene Daten werden gespeichert:
-1. Art des Falles;
-2. Ort und Zeit;
-3. Vorgehen;
-4. Spuren;
-5. Deliktsgut und Sachschaden;
-6. Hinweise auf die Täterschaft;
-7. Ausschreibungen, Verfall und Revokationen.
-§ 9
-Im Rahmen der Beherbergungskontrolle werden folgende Daten erfasst:
-1. Name, Vorname, Geburtsdatum, Nationalität und Wohnort des
-Gastes;
-2. Name und Ortschaft des Beherbergungsbetriebes;
-3. Übernachtungsdatum.
+<sup>3</sup> Die erkennungsdienstlichen Daten werden 20 Jahre nach der Erhebung gelöscht. Wenn zu diesem Zeitpunkt noch Haftdaten, Fahndungsdaten oder Falldaten vorhanden sind, verlängert sich die Aufbewahrungszeit bis zu der Löschung dieser Daten.
 
-551.6
+###### § 5 Haftdaten
 
-Fahndungsdaten
+<sup>1</sup> Die Kantonspolizei kann im Rahmen der vorläufigen Festnahme und des polizeilichen Gewahrsams sowie bei der im Auftrag der Staatsanwaltschaft vorgenommenen Inhaftierung Haftdaten erfassen.
 
-Fallbezogene
-Daten
+<sup>2</sup> Die Haftdaten beinhalten:
 
-Beherbergungskontrolle
+- 1. Eintrittsdaten
+- 2. Festnahme-, Gewahrsams- und Inhaftierungsort
+- 3. Festnahme-, Gewahrsams- und Inhaftierungsgrund
+- 4. Entlassungsdaten
+- 5. Entweichungsdaten
+- 6. zuständige Stelle
+- 7. Transporte
+- 8. administrative Hinweise
 
-III. Löschung, Einsicht und Berichtigung
-§ 10
-1 Grunddaten werden gelöscht, wenn sie innert 20 Jahren keine neuen
-Verbindungen zu erkennungsdienstlichen Daten, Haft- und Fahndungsdaten oder Strafanzeigen aufweisen.
-2 In allen übrigen Fällen erfolgt die Löschung nach 10 Jahren.
-§ 11
-Fallbezogene Daten, die nicht in Verbindung zu Grunddaten stehen,
-werden mit dem Eintritt der Verfolgungsverjährung gelöscht.
+<sup>3</sup> Die Haftdaten werden zehn Jahre nach Entlassung der betroffenen Person gelöscht.
 
-1/1999
+###### § 6 Fahndungsdaten
 
-Grunddaten
+<sup>1</sup> Die Kantonspolizei kann im Rahmen von Fahndungen oder Ausschreibungen Fahndungsdaten erfassen.
 
-Fallbezogene
-Daten
+<sup>2</sup> Die Fahndungsdaten beinhalten:
 
-3
+- 1. Fahndungsauftrag und -grund
+- 2. Fahndungshinweise
+- 3. auftraggebende Stelle
+- 4. Ausschreibungs-, Verfall- und Widerrufdaten
 
-551.6
+<sup>3</sup> Die Fahndungsdaten werden zehn Jahre nach Verfall oder Widerruf der Ausschreibung, spätestens mit Eintritt der Verfolgungsverjährung gelöscht.
 
-Beherbergungskontrolle
+###### § 7 Falldaten
 
-Einsicht,
-Berichtigung
+<sup>1</sup> Die Kantonspolizei kann im Rahmen von polizeirelevanten Ereignissen Falldaten erfassen.
 
-Elektronische Datenverarbeitung bei der Kriminalpolizei – RRV
+<sup>2</sup> Die Falldaten beinhalten:
 
-§ 12
-Beherbergungsdaten werden nach 5 Jahren gelöscht.
-§ 13
-Für das Recht auf Einsicht in Daten und den Anspruch auf Berichtigung
-von Daten in elektronisch geführten Registraturen der Kriminalpolizei
-gelten die Bestimmungen des Gesetzes über den Datenschutz 1).
+- 1. Art des Ereignisses
+- 2. Örtlichkeit und Ereigniszeit
+- 3. beteiligte Personen und Art der Beteiligung
+- 4. Tatvorgehen und -mittel
+- 5. kriminaltechnische Daten
+- 6. Audio- und Videodaten
+- 7. Schädigungsgrad der verletzten Personen
+- 8. Delikts- und Fundsachen
+- 9. Hinweise auf tatverdächtige Personen und deren Art der Beteiligung
+- 10. Verbindungen zu anderen Ereignissen
+- 11. Ausschreibungen
+- 12. Strafanzeigen und -anträge
 
-IV. Schlussbestimmungen
+<sup>3</sup> Angaben betreffend Übertretungen wegen Fahrens in nicht fahrfähigem Zustand werden nicht erhoben.
 
-Inkrafttreten
+<sup>4</sup> Die Falldaten werden bei geklärten Delikten mit Eintritt der Vollstreckungsverjährung und bei ungeklärten Delikten mit Eintritt der Verfolgungsverjährung gelöscht.
 
-§ 14
-Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
+<sup>5</sup> Falldaten über Delikts- und Fundsachen können solange aufbewahrt bleiben, als ein polizeiliches Interesse daran besteht.
 
-1)
+###### § 8 Asservatsdaten
 
-4
+<sup>1</sup> Die Kantonspolizei kann über Spuren und sichergestellte Sachen Asservatsdaten erfassen.
 
-170.7
+<sup>2</sup> Sie werden zusammen mit den jeweiligen Falldaten oder 20 Jahre nach der Erhebung gelöscht.
 
-1/1999
+<sup>3</sup> Vorbehalten bleibt die vorzeitige Löschung aufgrund übergeordneter Bestimmungen oder der Weisung der zuständigen Strafbehörde.
+
+###### § 9 Waffendaten
+
+<sup>1</sup> Die Kantonspolizei kann im Rahmen der gesetzlichen Aufgaben Waffendaten erfassen.
+
+<sup>2</sup> Die Waffendaten beinhalten:
+
+- 1. waffentechnische Angaben
+- 2. Herkunft, Hersteller und Lieferant der Waffe
+- 3. Angaben zur Sicherstellung und Beschlagnahmung
+- 4. Angaben zur Waffenerwerberin oder zum Waffenerwerber
+- 5. Angaben zur Waffenbesitzerin oder zum Waffenbesitzer
+- 6. Angaben zur Inhaberin oder zum Inhaber der Waffenbewilligung
+- 7. administrative Hinweise zum Waffenbewilligungsverfahren
+
+<sup>3</sup> Die Waffendaten werden gelöscht, wenn kein polizeiliches Interesse mehr daran besteht, spätestens nach 90 Jahren.
+
+###### § 10 Verkehrsunfalldaten
+
+<sup>1</sup> Die Kantonspolizei kann im Rahmen ihrer polizeilichen Tätigkeit bei Strassenverkehrs- und Schifffahrtsunfällen Verkehrsunfalldaten erfassen.
+
+<sup>2</sup> Die Verkehrsunfalldaten beinhalten:
+
+- 1. Angaben zum Unfall oder Ereignis
+- 2. Örtlichkeit und Unfall- oder Ereigniszeit
+- 3. beteiligte Personen und Art der Beteiligung
+- 4. Schädigungsgrad der verletzten Personen
+- 5. Fahrzeughalterin oder Fahrzeughalter
+- 6. Fahrzeuglenkerin oder Fahrzeuglenker
+- 7. fahrzeugtechnische Angaben
+- 8. Spuren
+- 9. Audio- und Videodaten
+
+<sup>3</sup> Die Verkehrsunfalldaten werden bei Ereignissen mit Todesfolge mit Eintritt der Verfolgungsverjährung und in allen übrigen Fällen nach zehn Jahren gelöscht.
+
+###### § 11 Journaldaten
+
+<sup>1</sup> Die Kantonspolizei kann im Rahmen der polizeilichen Tätigkeit und der Ereignisbewältigung Journaldaten erfassen.
+
+<sup>2</sup> Die Journaldaten beinhalten:
+
+- 1. Angaben zur Person, welche die Meldung macht oder Anzeige erstattet
+- 2. Angaben zum Melde- oder Anzeigeeingang
+- 3. Angaben zum Ereignis
+- 4. Örtlichkeit und Ereigniszeit
+- 5. beteiligte Personen und Art der Beteiligung
+- 6. beteiligte Fahrzeuge
+- 7. Hinweise auf Straftaten sowie Delikts- oder Fundgut
+
+<sup>3</sup> Die Journaldaten werden zehn Jahre nach der Erfassung gelöscht.
+
+###### § 12 Beherbergungsdaten
+
+<sup>1</sup> Die Kantonspolizei kann im Rahmen der Beherbergungskontrolle die Beherbergungsdaten erfassen.
+
+<sup>2</sup> Die Beherbergungsdaten beinhalten:
+
+- 1. Namen, Vornamen, Geburtsdatum, Nationalität und Wohnort des Gastes
+- 2. Name und Adresse des Beherbergungsbetriebes
+- 3. An- und Abreisedatum
+
+<sup>3</sup> Die Beherbergungsdaten werden fünf Jahre nach dem Abreisedatum gelöscht.
+
+###### § 13 Daten abgelegter Akten
+
+<sup>1</sup> Die Kantonspolizei kann zur Bewirtschaftung der im Rahmen der Verwaltungstätigkeit zu erstellenden Akten Daten erfassen. Diese Daten werden zehn Jahre nach der Ablage der Akten gelöscht.
+
+###### § 14 Archivierung
+
+<sup>1</sup> Die gemäss § 3 bis § 13 zu löschenden Daten sind vor deren Vernichtung dem Staatsarchiv anzubieten. Vom Staatsarchiv übernommene Daten bleiben bis nach Ablauf einer erhöhten Schutzfrist von 100 Jahren jeglicher Benutzung entzogen.
+
+# 2. Rechte der Betroffenen
+
+###### § 15 Allgemeines
+
+<sup>1</sup> Die Rechte der betroffenen Personen, namentlich das Recht auf Einsicht und Berichtigung der gesammelten Daten, richten sich nach den Bestimmungen des Gesetzes über den Datenschutz (TG DSG)[^1].
+
+###### § 16 Einschränkungen
+
+<sup>1</sup> Das Einsichtsrecht kann aufgeschoben oder verweigert werden, wenn dies zum Schutz von Leib und Leben Dritter erforderlich ist, oder der notwendige Schutz anderer wesentlicher Rechtsgüter höher zu gewichten ist.
+
+# 3. Schlussbestimmungen
+
+###### § 17 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates über die elektronische Datenverarbeitung bei der Kriminalpolizei vom 22. März 1988 wird aufgehoben.
+
+###### § 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2012 in Kraft.
+
+25/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 19.06.2012 | 01.07.2012 | Erstfassung | 25/2012 |
+
+[^1]: RB 170.7
