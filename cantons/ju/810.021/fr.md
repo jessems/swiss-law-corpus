@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.021"
 title: "Ordonnance concernant les droits des patients"
 lang: "fr"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/50708/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/50710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9582"
 format: "pdf"
 ---
@@ -46,8 +46,7 @@ Désignation du
 médiateur et d'un
 suppléant
 
-Art. 4 1 Le médiateur est désigné par le Gouvernement pour une période de
-quatre ans.
+Art. 4 1 Le médiateur est désigné par le Gouvernement pour la législature.6)
 2
 
 Le Gouvernement nomme également un suppléant au médiateur qui
@@ -56,6 +55,7 @@ remplace ce dernier lorsqu'il est empêché.
 1
 
 810.021
+
 3
 
 Le médiateur et le suppléant doivent disposer de la formation, de
@@ -174,10 +174,9 @@ Le Service de la santé assume le secrétariat de la commission.
 Période de
 fonction
 
-Art. 12 Les membres de la commission de surveillance des droits des
-patients sont nommés par le Gouvernement pour une période de quatre ans.
-Les membres nommés en cours de période le sont pour la fin de celle-ci. Ils
-sont rééligibles.
+Art. 126) Les membres de la commission de surveillance des droits des
+patients sont nommés par le Gouvernement pour la législature. Les membres
+nommés en cours de période le sont pour la fin de celle-ci. Ils sont rééligibles.
 
 Séances
 
@@ -346,11 +345,18 @@ Le chancelier : Sigismond Jacquod
 3)
 4)
 5)
+6)
 
 RSJU 213.32
 RSJU 810.01
 RSJU 175.1
 RSJU 173.11
 RSJU 172.356
+Nouvelle teneur selon le ch. XXII de l'ordonnance du 29 mai 2012 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 
 7
+
+810.021
+
+8
