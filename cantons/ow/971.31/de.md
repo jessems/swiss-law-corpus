@@ -3,188 +3,280 @@ jurisdiction: "OW"
 number: "971.31"
 title: "Tourismusverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/64953/de"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/64957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12559"
 format: "pdf"
 ---
 
 971.31
 Tourismusverordnung
-vom 3. Juli 19971
-
+vom 3. Mai 2012 (Stand 1. Juli 2012)
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 12 Absatz 4, Artikel 13 Absatz 3, Artikel 15 Absatz 2,
-Artikel 16 Absatz 2 und Artikel 26 des Tourismusgesetzes vom 8. Juni
-19972,
+gestützt auf Artikel 14, Artikel 15 Absatz 5, Artikel 16 Absatz 2 und
+Artikel 26 des Tourismusgesetzes vom 3. Mai 20121),
 beschliesst:
-
-I. Kurtaxen
+1. Tourismusabgaben
 Art. 1
-
-Ausnahmen
-
-1
-
-Keine Kurtaxen sind zu entrichten für Übernachtungen von:
-a. Kindern unter zwölf Jahren;
-b. Personen, die unentgeltlich im Haushalt von Personen übernachten, die
-in der Gemeinde steuerrechtlichen Wohnsitz haben;
-c. Patientinnen und Patienten von Spitälern und Einrichtungen der
-Gesundheitspflege sowie Insassen von Anstalten, sofern sie die
-touristischen Einrichtungen nicht benützen können.
-2
-
-Die Einwohnergemeinden können im Reglement weitere teilweise oder
-vollständige Befreiungen von der Taxpflicht vorsehen.
-Art. 2
-
-Ferienunterkünfte
-
-Als Ferienunterkünfte, für die Eigentümer, Nutzniesser oder Dauermieter
-eine Kurtaxenpauschale zu bezahlen haben, gelten insbesondere:
-Ferienhäuser,
-Ferienwohnungen,
-Privatzimmer,
-Wohnräume
-in
-Bauernhäusern sowie Standplätze für Camping oder Caravaning.
-Art. 3
-
-Pauschalierung
-
-1
-
-Die Pauschale wird als Jahrespauschale erhoben und bemisst sich nach
-der Anzahl der Familienangehörigen oder nach der Wohnungsgrösse, der
-Anzahl Zimmer oder Betten.
-2
-
-Zur Familie gehören die Ehepartner und alle ständig im Haushalt des
-Eigentümers, Nutzniessers oder Dauermieters lebenden Personen.
-3
-Die Pflicht zur Entrichtung der Pauschale entfällt, wenn die taxpflichtige
-Person und ihre Familie während des ganzen Erhebungszeitraumes,
-insbesondere infolge Auslandaufenthaltes, langandauernder Krankheit oder
-Dauervermietung, ausserstande war, die Ferienunterkunft aufzusuchen. Die
-taxpflichtige Person ist hiefür beweispflichtig.
-4
-
-Die Jahrespauschale beträgt höchstens das vierzigfache der ordentlichen
-Taxe. Der Multiplikator wird durch das Reglement unter Beachtung des
-durchschnittlichen Belegungsgrades der entsprechenden Beherbergungsform festgelegt.
-
-II. Beherbergungsabgaben
-Art. 4
 
 Grundsatz
 
-Die Pauschale wird je Liegestelle bzw. Standplatz erhoben.
+1
 
-Tourismusverordnung
+Die Pauschale für die Beherbergung wird erhoben:
+a.
+bei Hotels, Beherbergungsbetrieben, Zweitwohnungen
+Ferienunterkünften je Zimmer;
+b.
+bei Jugendherbergen je Bett;
+c.
+bei Gruppenunterkünften je Schlafplatz;
+d.
+bei Campingplätzen je Standplatz.
+Art. 2
 
-Art. 5
-
-971.31
+und
 
 Ausnahmen
 
 1
 
-Von der Abgabepflicht sind ausgenommen:
-a. juristische Personen, die steuerbefreit3 sind und die ohne Gewinnabsicht
-Spitäler, Heilstätten oder Altersheime führen;
-b. Sport- und Jugendvereinigungen, soweit sie ihre Unterkünfte selber
-belegen.
-2
-Keine Abgaben werden für Übernachtungen von Personen erhoben, die
-nicht der Kurtaxenpflicht unterliegen.
-
-Art. 6
-
-Höhe
-
+Von der Abgabepflicht ausgenommen sind Schulen, Internate, Spitäler,
+Heilstätten oder Alters- und Pflegeheime, die den Restaurationsbetrieb
+ausschliesslich für eigene Bedürfnisse führen.
+Art. 3
 1
 
-Die Beherbergungsabgabe beträgt
-Unterkunftsmöglichkeiten im Jahr:
+Höhe der Tourismusabgaben
+
+Die
+jährliche
+Pauschale
+für
+regelmässig
+angebotene
+Unterkunftsmöglichkeiten, Zweitwohnungen und Ferienunterkünfte beträgt
+(Beträge in Fr.):
 a.
+in Hotelbetrieben je Zimmer
+400.–
 b.
+auf Campingplätzen für Dauermieter je Standplatz
+150.–
 c.
+auf Campingplätzen für Passantenplätze je Standplatz
+170.–
+1
+
+GDB 971.3
+
+OGS 2012, 32
+
+971.31
 d.
 e.
+f.
+g.
 
-für
-
-regelmässig
-
-Fr.
-50.–
-35.–
-30.–
-15.–
-20.–
-
-in Hotels je Bett
+in Parahotelleriebetrieben je Zimmer
+in Zweitwohnungen je Zimmer
+in entgeltlichen Übernachtungsmöglichkeiten je Schlafplatz
 in Jugendherbergen je Bett
-in Ferienwohnungen und -zimmern je Bett
-in Gruppenunterkünften je Bett
-je Standplatz
+
+200.–
+200.–
+10.–
+10.–
 
 2
 
-Die Beherbergungsabgabe beträgt
-möglichkeiten Fr. –.40 je Übernachtung.
+Werden Zweitwohnungen auch als Ferienwohnungen an Dritte
+vermietet, wird vom Eigentümer oder Dauermieter bzw. Eigentümerin
+oder Dauermieterin insgesamt nur eine Abgabe erhoben.
+3
 
-für
+Bei Zweitwohnungen und Parahotelleriebetrieben werden halbe Zimmer
+nicht berechnet; Küchen, Badezimmer, Toiletten, Veranden, Galerien und
+dergleichen gelten nicht als Zimmer.
+4
 
-angebotene
+Bei Hotel-, Restaurations- und Cafébetrieben sowie Pubs und Bars
+beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und
+Aussensitzplätzen):
+Anzahl Sitzplätze
+1 bis 100
+mehr als 100
+
+Fr.
+300.–
+500.–
+
+Bei Hotelbetrieben, welche eine Tourismusabgabe je Zimmer leisten,
+halbiert sich die Abgabe für den Restaurationsbetrieb. Bei
+Transportunternehmen, die auch Übernachtungsmöglichkeiten anbieten,
+entfällt diese Abgabe für den Restaurationsbetrieb.
+5
+
+Bei Lokalen wie Dancings, Cabarets, Discos und dergleichen beträgt die
+Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und
+Aussensitzplätzen):
+Anzahl Sitzplätze
+1 bis 100
+mehr als 100
+
+Fr.
+500.–
+800.–
+
+6
+
+Bei Paragastronomiebetrieben (Kioske, Imbisse, Besenbeizen und
+dergleichen) und bei Betrieben mit gewinnorientierten touristischen
+Aktivitäten (Beträge in Fr.):
+a.
+Paragastronomiebetriebe je nach Betriebsgrösse
+100.– bis 500.–
+b.
+Betriebe mit gewinnorientierten touristischen Aktivitäten100.– bis
+1 000.–
+Der Regierungsrat legt die
+Ausführungsbestimmungen fest.
+7
+
+Kriterien
+
+und
 
 die
 
-übrigen
+Ansätze
 
-Unterkunfts-
+in
 
-III. Schlussbestimmungen
-Art. 7
+Ausnahmen für Saisonbetriebe und Kleinhotels regelt der Regierungsrat
+in Ausführungsbestimmungen.
+
+2
+
+971.31
+Art. 4
+
+Transportunternehmen
+
+1
+
+Die Abgaben setzen sich zusammen aus:
+a.
+einem Grundbeitrag von Fr. 200.–;
+b.
+zuzüglich zwei Promille des Ertrags aus touristischer
+Verkehrsleistung bis eine Million Franken;
+c.
+zuzüglich ein Promill des Ertrags aus touristischer Verkehrsleistung
+über eine Million Franken.
+2. Schlussbestimmungen
+Art. 5
+
+Buchführung
+
+1
+
+Die juristischen Personen, denen die Veranlagung und der Bezug oder
+die Verwendung der Abgaben übertragen wurden, haben darüber
+gesondert Buch zu führen.
+2
+
+Sie
+haben
+jeweils
+bis
+zum
+15.
+Februar
+dem
+Volkswirtschaftsdepartement eine Abrechnung des vorangegangenen
+Jahres vorzulegen.
+Art. 6
 
 Rechtsschutz
 
 1
+
 Gegen Verfügungen oder Entscheide der mit der Erhebung der
-Tourismusabgaben beauftragten Organe kann innert 20 Tagen schriftlich
-und begründet beim Einwohnergemeinderat Beschwerde erhoben werden.
+Tourismusabgaben beauftragten juristischen Personen kann innert 20
+Tagen schriftlich und begründet beim Volkswirtschaftsdepartement
+Beschwerde erhoben werden.
 2
 
-...4
-
-Art. 8
-
-Aufhebung bisherigen Rechts
-
-Art. 16a bis 16f der Vollziehungsverordnung zum Gastwirtschaftsgesetz vom
-27. Oktober 19715 werden aufgehoben.
-Art. 9
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.6 Sie
-unterliegt dem fakultativen Referendum.
-
+Im Falle einer Ermächtigung gemäss Art. 4 Abs. 2 des
+Tourismusgesetzes kann gegen Verfügungen oder Entscheide der mit der
+Erhebung der Abgaben beauftragten juristischen Personen innert
+20 Tagen schriftlich und begründet beim Einwohnergemeinderat
+Beschwerde erhoben werden.
+Art. 7
 1
 
 2
-3
-4
-5
-6
 
-LB XXIV, 369; geändert durch das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
-GDB 971.3
-Art. 76 Steuergesetz (GDB 641.4)
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 47.)
-LB XIII, 399, XV, 169, und XIX, 345
-Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
+Inkrafttreten
+
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 2)
+
+Vom Regierungsrat auf den 1. Juli 2012 in Kraft gesetzt
+3
+
+971.31
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2012, 32 und 41
+
+4
+
+971.31
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.05.2012
+
+01.07.2012
+
+Erlass
+
+Erstfassung
+
+OGS 2012, 32
+
+5
+
+971.31
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.05.2012
+
+01.07.2012
+
+Erstfassung
+
+OGS 2012, 32
+
+6
