@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.16"
 title: "Gesetz über den Entschädigungsfonds für Tierverluste"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/925.16/versions/850/show_as_json"
+version: "2012-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/925.16/versions/978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20940"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Entschädigungsfonds für Tierverluste \*
 
-Vom 2. Juli 1998 (Stand 1. Januar 2009)
+Vom 2. Juli 1998 (Stand 1. Juli 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -31,7 +31,7 @@ beschliesst:
 - b) der Entschädigung von Tierverlusten, die auf die Anordnung einer Massnahme durch den Kanton zur Verhütung und Bekämpfung einer vom Bundesrecht nicht erfassten Tierkrankheit zurückzuführen sind;
 - c) der Leistung von Beiträgen an die Kosten der Bekämpfungs- und Prophylaxemassnahmen gegen Tierseuchen;
 - d) der Leistung von Beiträgen an Tiergesundheitsdienste gemäss § 4;
-- e) \* der Entschädigung gemäss Gesetz betreffend Entschädigung für ungeniessbares Fleisch bei Rindviehhaltung[^3].
+- e) \* der Entschädigung von Tierverlusten und Aborten sowie tierärztlich zu behandelnden Sofortreaktionen, die auf eine behördlich angeordnete Präventionsmassnahme zurückzuführen sind;
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
@@ -46,6 +46,7 @@ beschliesst:
 - e) durch Grundtaxen und Umsatzgebühren für den Viehhandel;
 - f) durch Zinsen des Fondsvermögens;
 - g) durch allfällige Bundesbeiträge.
+- h) \* durch einen jährlichen Kantonsbeitrag von Fr. 180’000.–, der indexiert ist und auf dem Landesindex der Konsumentenpreise von 100.7 Punkten (Stand März 2011, Basis Dezember 2010) basiert. Der Beitrag wird jährlich der Teuerung angepasst nach Massgabe des Indexstandes per Dezember des Vorjahres.
 
 <sup>2</sup> Lässt es der Fondsbestand zu, kann der Regierungsrat auf die Erhebung von Tiereigentümerbeiträgen verzichten. \*
 
@@ -71,7 +72,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden beteiligen sich an den verbleibenden Sanierungskosten nach Anzahl Einwohnerinnen und Einwohner (50 %) und Anzahl Grossvieheinheiten (50 %).
 
-###### § 6 Aufhebung bisherigen Rechts[^4]
+###### § 6 Aufhebung bisherigen Rechts[^3]
 
 ###### § 7 Inkrafttreten
 
@@ -95,6 +96,8 @@ GS 26, 111
 | 02.06.2005 | 01.01.2006 | § 3 Abs. 2 | geändert | GS 28, 415 |
 | 02.06.2005 | 01.01.2006 | § 5 | aufgehoben | GS 28, 415 |
 | 26.02.2009 | 01.01.2009 | § 5 | wieder in Kraft | GS 30, 121 |
+| 29.03.2012 | 01.07.2012 | § 1 Abs. 2, e) | geändert | GS 31, 525 |
+| 29.03.2012 | 01.07.2012 | § 2 Abs. 1, h) | eingefügt | GS 31, 525 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -104,9 +107,11 @@ GS 26, 111
 | Erlasstitel | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
 | § 1 Abs. 1 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
 | § 1 Abs. 2, e) | 02.06.2005 | 01.01.2006 | eingefügt | GS 28, 415 |
+| § 1 Abs. 2, e) | 29.03.2012 | 01.07.2012 | geändert | GS 31, 525 |
 | § 2 Abs. 1 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
 | § 2 Abs. 1, a) | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
 | § 2 Abs. 1, d) | 02.06.2005 | 01.01.2006 | aufgehoben | GS 28, 415 |
+| § 2 Abs. 1, h) | 29.03.2012 | 01.07.2012 | eingefügt | GS 31, 525 |
 | § 2 Abs. 2 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
 | § 3 Abs. 1 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
 | § 3 Abs. 2 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
@@ -115,5 +120,4 @@ GS 26, 111
 
 [^1]: SR 916.40
 [^2]: BGS 111.1
-[^3]: BGS 925.12
-[^4]: hinfällig
+[^3]: hinfällig
