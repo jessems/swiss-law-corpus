@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "726.01"
 title: "LOI sur les marchés publics"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118574/fr"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/118600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21509"
 format: "pdf"
 ---
 
-Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.01.2009 (en vigueur)
+Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.07.2012 (en vigueur)
 
 LOI
 sur les marchés publics
@@ -27,22 +27,18 @@ décrète
 TITRE I
 
 DISPOSITIONS GÉNÉRALES
-1
-
 Art. 1
-But
+But 1
 1
 La présente loi régit les marchés publics :
 a. du canton, des communes et des associations intercommunales;
-b. des autres collectivités, notamment les caisses de pension, assumant des tâches cantonales ou communales dans
-la mesure où elles n'ont pas de caractère commercial ou industriel;
+b. des autres collectivités, notamment les caisses de pension, assumant des tâches cantonales ou communales dans la
+mesure où elles n'ont pas de caractère commercial ou industriel;
 c. subventionnés à plus de 50 % du coût total par des fonds des entités définies sous lettres a et b.
 2
-
 Les dispositions du droit fédéral, des accords internationaux auxquels la Confédération a adhéré et des accords
 intercantonaux conclus par le canton demeurent réservées.
 3
-
 Elle vise à l'harmonisation des règles à l'intérieur du canton et à leur cohérence avec celles de la Confédération, des
 accords internationaux et intercantonaux, en vue de créer un marché cantonal homogène pour les marchés publics.
 Art. 2 1
@@ -64,20 +60,17 @@ Champs d'application - Délimitation 1
 Il y a lieu de faire une distinction entre les marchés publics soumis aux traités internationaux et les marchés publics non
 soumis aux traités internationaux.
 2
-
 Les dispositions des marchés publics soumis aux traités internationaux transposent les accords internationaux dans le droit
 cantonal.
 3
-
 Les dispositions des marchés publics non soumis aux traités internationaux harmonisent les règles cantonales.
-
 Art. 4
 Types de marchés 1
 1
 La loi régit les marchés suivants :
 a. marchés de construction (réalisation de travaux de construction de bâtiments ou de génie civil);
-b. marchés de fournitures (acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail ou
-leasing, de bail à loyer, de bail à ferme ou de location-vente);
+b. marchés de fournitures (acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail ou leasing, de
+bail à loyer, de bail à ferme ou de location-vente);
 c. marchés de service.
 Art. 5
 Seuils 1
@@ -85,10 +78,8 @@ Seuils 1
 Les seuils des marchés publics sont mentionnés aux annexes 1a), 1b) et 2 de l'accord intercantonal sur les marchés publics
 (AIMP) A.
 2
-3
-
 La taxe sur la valeur ajoutée n'est pas prise en considération pour l'estimation de la valeur du marché.
-
+3
 Si un adjudicateur adjuge plusieurs marchés de construction pour la réalisation d'un ouvrage, la valeur totale des travaux
 de bâtiment et de génie civil est déterminante quant à la soumission aux traités internationaux.
 
@@ -102,7 +93,6 @@ Les marchés de construction soumis aux traités internationaux qui n'atteignent
 de francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur totale de l'ouvrage, sont passés selon les
 dispositions applicables aux marchés publics non soumis aux traités internationaux (clause de minimis).
 5
-
 Le Département des infrastructures publie chaque année une liste des seuils applicables aux différents types de marché.
 
 TITRE II
@@ -147,11 +137,8 @@ au moins doit être extérieur à la commune du lieu d'exécution;
 c. la procédure de gré à gré: l'adjudicateur adjuge le marché directement à
 un soumissionnaire, sans procéder à un appel d'offres.
 2
-
 …
-
 3
-
 Pour les concours d'études ou les concours portant sur les études et la réalisation, le règlement peut se référer à des règles
 établies par des organisations professionnelles concernées.
 Art. 7a
@@ -161,53 +148,47 @@ Les marchés soumis aux traités internationaux peuvent être passés selon les 
 l'annexe 1 de l'AIMP A. Dans des cas particuliers déterminés par les traités eux-mêmes, ils peuvent être passés selon la
 procédure de gré à gré, aux conditions définies dans un règlement du Conseil d'Etat B.
 2
-
 Les marchés publics non soumis aux traités internationaux peuvent être passés selon les procédures ouverte, sélective, sur
 invitation ou de gré à gré selon les seuils définis dans l'annexe 2 de l'AIMP.
 3
-
 Au surplus, les conditions de choix de la procédure sont fixées dans un règlement du Conseil d'Etat.
-
 Art. 8
-Dispositions d'exécution 1
+Dispositions d'exécution 1, 2
 1
 Le Conseil d'Etat fixe par voie de règlement Ales dispositions cantonales d'exécution, des accords intercantonaux et de la
 présente loi.
+2
+Elles régleront notamment :
+a. la forme des publications obligatoires en matière de marchés publics ;
+b. le recours à des spécifications techniques non discriminatoires ;
+c. les délais minima pour la remise des offres ;
+d. la procédure d'examen des aptitudes des soumissionnaires ;
 
 726.01
 
 Marchés publics
-2
 
-Elles régleront notamment:
-a. la forme de sa publication qui devra au moins être faite dans la Feuille des avis officiels du Canton de Vaud;
-b. le recours à des spécifications techniques non discriminatoires;
-c. les délais minima pour la remise des offres;
-d. la procédure d'examen des aptitudes des soumissionnaires;
-e. les critères d'inscription sur des listes permanentes des soumissionnaires qualifiés;
-f. les critères d'attribution propres à adjuger le marché à l'offre économiquement la plus avantageuse;
-g. la forme et la motivation sommaire des décisions d'adjudication;
-h. la possibilité d'interrompre, ou le cas échéant de répéter ou renouveler, la procédure de passation en cas de
-justes motifs uniquement;
-i. l'archivage;
+e. les critères d'inscription sur des listes permanentes des soumissionnaires qualifiés ;
+f. les critères d'attribution propres à adjuger le marché à l'offre économiquement la plus avantageuse ;
+g. la forme et la motivation sommaire des décisions d'adjudication ;
+h. la possibilité d'interrompre, ou le cas échéant de répéter ou renouveler, la procédure de passation en cas de justes
+motifs uniquement ;
+i. l'archivage ;
 j. la surveillance et l'information des adjudicateurs soumis à la présente loi.
-
 Art. 9
 Conclusion du contrat
 1
 Le contrat ne peut être conclu avec l'adjudicataire qu'après l'écoulement du délai de recours et, en cas de recours, que si
 l'autorité juridictionnelle cantonale n'a pas accordé au recours un effet suspensif.
 2
-
 Si une procédure de recours est en cours sans que l'effet suspensif ait été prononcé, l'adjudicateur informe immédiatement
 l'autorité juridictionnelle de la conclusion du contrat.
 
 TITRE III
 
 PROTECTION JURIDIQUE
-
 Art. 10
-Droit et délai de recours 1, 3, 5
+Droit et délai de recours 1
 1
 Les décisions suivantes peuvent faire l'objet d'un recours dans les dix jours dès leur notification ou leur publication :
 a. l'appel d'offres ;
@@ -220,10 +201,8 @@ g. le refus ou la radiation de l'inscription sur une liste permanente de soumiss
 2
 Les féries judiciaires ne s'appliquent pas.
 3
-
 La loi sur la procédure administrative Aest applicable pour le surplus.
-
-Art. 11 1, 5
+Art. 11 1
 
 …
 
@@ -232,25 +211,20 @@ Effet suspensif 1
 1
 Le recours n'a pas d'effet suspensif.
 2
-
 Toutefois, l'autorité de recours peut, d'office ou sur demande, accorder l'effet suspensif à un recours pour autant que
 celui-ci paraisse suffisamment fondé et qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
 3
-
 Si l'effet suspensif est octroyé sur demande du recourant et qu'il est de nature à causer un préjudice important, le recourant
 peut être astreint à fournir, dans un délai convenable, des sûretés pour les frais de procédure et une éventuelle indemnité de
 dépens. A défaut de versement dans le délai fixé par le juge, la décision accordant l'effet suspensif devient caduque.
 4
-
 Le recourant est tenu de réparer le préjudice causé par l'effet suspensif s'il a agi par dol ou par négligence grave.
-
 Art. 13
 Décision sur recours
 1
 Si le contrat n'est pas encore conclu, l'autorité de recours peut, soit statuer au fond, soit renvoyer la cause au pouvoir
 adjudicateur dont elle annule la décision, au besoin avec des instructions impératives.
 2
-
 Si le contrat est déjà conclu et que le recours soit jugé bien fondé, l'autorité de recours constate le caractère illicite de la
 décision.
 
@@ -263,11 +237,9 @@ Autorité cantonale et intercantonale de surveillance 1
 1
 Les autorités déléguées dans l'accord intercantonal Aassurent la surveillance de la bonne exécution de l'accord.
 2
-
 Le Département des infrastructures est l'autorité cantonale de surveillance pour l'application de la présente loi.
-
 Art. 14a
-Sanctions 1, 4
+Sanctions 1
 1
 Les violations, intentionnelles ou par négligence, des règles régissant les marchés publics par un soumissionnaire pendant
 la procédure d'adjudication ou l'exécution du contrat peuvent selon leur gravité être sanctionnées par l'adjudicateur par
@@ -285,9 +257,7 @@ des soumissionnaires qualifiés. Il est également l'autorité compétente pour 
 au sens de l'article 13 de la loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir
 (LTN) A.
 3
-
 Les sanctions n'excluent pas d'autres poursuites judiciaires à l'encontre du soumissionnaire fautif.
-
 Art. 15 1
 
 TITRE V
@@ -307,12 +277,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.12.1997
 
+en vigueur
+Etat au 01.07.2012
+
 Tableau des modifications ( LMP-VD )
 
 726.01
-
-en vigueur
-Etat au 01.01.2009
 
 Loi sur les marchés publics (LMP-VD)
 du 24.06.1996
@@ -337,16 +307,12 @@ EMPL :
 726.01-01
 
 modif. en
+bloc le 10.02.2004
 
 (RA/FAO 2004 129)
 
 ev le 01.09.2004
 
-(RA/FAO inconnu)
-
-(RA/FAO 2004 129)
-
-bloc le 10.02.2004
 EMPL :
 27.01.2004 pm 7120
 
@@ -359,106 +325,180 @@ EMPL :
 
 Art.
 1
-2
-3a
-3
-4
-6
-6
-7
-7
-7a
-7
-8
-8
-10
-11
-12
-14a
-14
-15
-16
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Abrogation
-Introduction
+
+historique
+
 Abrogation
-Modification
+
+historique
+
+3a
+
 Introduction
-Abrogation
+
+historique
+
+4
+
 Modification
-Introduction
-Introduction
-Abrogation
+
+historique
+
+5
+
 Modification
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Abrogation
-Modification
+
+historique
 
 Alinéa(s)
 
-1c
-1 fbis, fter
-1b
-1 bbis
 2
+3
+
+1c
+
+(RA/FAO inconnu)
+
+(RA/FAO 2004 129)
+
+6
+
+1 fbis, fter
+
+Introduction
+
+historique
+
+6
+
+1b
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+7
+7
+
+1 bbis
+
+Introduction
+
+historique
+
+7
+
+2
+
+Abrogation
+
+historique
+
+7a
+
+Introduction
+
+historique
+
+8
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+8
+
 2 a, c, h, i, j
+
+10
+11
+
 3
+
+Abrogation
+
+historique
+
+12
+
 3
+
+Modification
+
+historique
+
+14
+
+Modification
+
+historique
+
+14a
+
+Introduction
+
+historique
+
+15
+
+Abrogation
+
+historique
+
+16
+
+Modification
+
+historique
 
 726.01-02
 
 modif. en
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-(RA/FAO 22.11.2005)
-
 bloc le 01.11.2005
+
 EMPL :
 25.10.2005 pm 4407
-
-2ème débat :
-01.11.2005 am 4751
-
-Modification en suspens.
 Art.
-Alinéa(s)
-1,a
 8
 
-En vigueur le
+Alinéa(s)
+1,a
 
 726.01-03
 
+(RA/FAO 22.11.2005)
+
+ev le 01.07.2012
+
+(RA/FAO 03.07.2012)
+
+2ème débat :
+01.11.2005 am 4751
+En vigueur le
+
 modif. en
+bloc le 12.06.2007
 
 Etat
 Modification
@@ -470,20 +510,20 @@ historique
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
 Actes liés
+
 Art.
 10
+
+726.01-04
 
 Alinéa(s)
 1
 
-726.01-04
-
 En vigueur le
 
 modif. en
+bloc le 01.07.2008
 
 Etat
 Modification
@@ -496,52 +536,79 @@ ev le 01.11.2008
 
 (RA/FAO 31.10.2008)
 
-bloc le 01.07.2008
-Actes liés
+EMPL :
+Législature 2007-2012,
+TOME 5 Conseil d'Etat 152
+
+1er débat :
+TOME 5 Grand Conseil 559
+
+2ème débat :
+TOME 5 Grand Conseil 671
+
 Art.
 14a
-
-Alinéa(s)
-2
 
 En vigueur le
 
 Etat
 Modification
+
+Alinéa(s)
+2
+
+Actes liés
 
 historique
 
 726.01-05
 
 modif. en
+bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-ev le 01.01.2009
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
 
-(RA/FAO 30.12.2008)
+1er débat :
+TOME 6 Grand Conseil 356
 
-bloc le 28.10.2008
-Actes liés
+2ème débat :
+TOME 6 Grand Conseil 499
+
 Art.
 10
-10
-11
 
 Alinéa(s)
 1
-3
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+10
+
+3
+
 Introduction
+
+historique
+
 Abrogation
 
 historique
-historique
-historique
+
+11
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+Actes liés
 
 726.01
 
@@ -553,6 +620,7 @@ lien vers acte en vigueur
 
 Loi sur les marchés publics (LMP-VD)
 du 24.06.1996
+
 Art. 5
 
 lien vers article
@@ -560,7 +628,7 @@ lien vers article
 Comm. A : Voir Régime tarifaire GATT/OMC (RS 632.2)
 
 Art. 7a lien vers article
-Comm. A : Accord intercantonal du 25.11.1994 sur les marchés publics ( RSV 726.91)
+Comm. A : Accord intercantonal du 25.11.1994 sur les marchés publics (RSV 726.91)
 Comm. B : Règlement du 07.07.2004 d'application de la loi du 24.06.1996 sur les marchés publics (
 RSV 726.01.1)
 
@@ -569,13 +637,13 @@ Art. 8
 lien vers article
 
 Comm. A : Voir art. 11 ss règlement du 07.07.2004 d'application de la loi du 24.06.1996 sur les marchés
-publics ( RSV 726.01.1)
+publics (RSV 726.01.1)
 
 Art. 10 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 14 lien vers article
-Comm. A : Accord intercantonal du 25.11.1994 sur les marchés publics ( RSV 726.91)
+Comm. A : Accord intercantonal du 25.11.1994 sur les marchés publics (RSV 726.91)
 
 Art. 14a lien vers article
 Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
