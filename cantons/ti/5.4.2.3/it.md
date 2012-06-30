@@ -3,13 +3,11 @@ jurisdiction: "TI"
 number: "5.4.2.3"
 title: "Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato"
 lang: "it"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/119556/it"
+version: "2012-07-01"
+source: "https://www.lexfind.ch/tolv/119563/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21678"
 format: "pdf"
 ---
-
-5.4.2.3: R per l’uso degli spazi scolastici e degli impianti sportivi dello Stato - 16 giugno 2009
 
 5.4.2.3
 Regolamento
@@ -19,38 +17,41 @@ sportivi dello Stato
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 
-d e c r e t a :
+decreta:
 Capitolo primo
 Disposizioni generali
 Scopo
-Art. 1
-Il Regolamento disciplina la messa a disposizione a pagamento degli spazi scolastici e degli
-impianti sportivi dello Stato (palestre, piscine e infrastrutture sportive all’aperto). Locatore è la Repubblica e
-Cantone del Ticino per il tramite dell’Istituto scolastico o del Servizio competente (in seguito locatore).
-Criteri
 1
-Art. 2
-La scuola ha la priorità d’uso su tutti gli spazi scolastici e gli impianti sportivi (in seguito
-impianti).
+Art. 1
+Il regolamento disciplina l’uso degli spazi scolastici esterni e interni, nonché la messa a
+disposizione a pagamento degli spazi scolastici e degli impianti sportivi dello Stato (palestre,
+piscine e infrastrutture sportive all’aperto). Locatore è la Repubblica e Cantone Ticino per il tramite
+dell’Istituto scolastico o del Servizio competente (in seguito locatore).
+Ordine e sicurezza
 2
-Seguono in ordine di priorità le esigenze dell’Uﬃcio dell’educazione ﬁsica scolastica, dell’Uﬃcio gioventù e
-sport, le attività giovanili nell’ambito dei programmi Gioventù e sport e le attività sportive in ambito
-federativo. Per le attività in ambito federativo la priorità è riconosciuta unicamente qualora gli impianti siano
-utilizzati in stretta relazione con la disciplina esercitata.
+Art. 1a
+La Direzione scolastica può emanare direttive per assicurare l’ordine e la sicurezza
+degli spazi scolastici esterni e interni.
 3
-Gli impianti sono messi a disposizione a pagamento, all’infuori dell’orario scolastico, di associazioni,
-società o altre organizzazioni. I servizi dello Stato, nell’ambito della loro attività istituzionale, sono esentati
-dal pagamento della tassa d’uso.
-4
-In casi eccezionali gli impianti sono messi a disposizione anche per scopi commerciali.
-5
-Condizioni d’uso particolari possono essere considerate. In questo caso si tiene conto, nel limite del
-possibile, del numero d’utenti per rapporto alla specificità della disciplina sportiva praticata.
+
+Criteri per la messa a disposizione
+1La scuola ha la priorità d’uso su tutti gli spazi scolastici e gli impianti sportivi (in
+Art. 2
+seguito impianti).
+2Seguono in ordine di priorità le esigenze dell’Ufficio dell’educazione fisica scolastica, dell’Ufficio
+gioventù e sport, le attività giovanili nell’ambito dei programmi Gioventù e sport e le attività
+sportive in ambito federativo. Per le attività in ambito federativo la priorità è riconosciuta
+unicamente qualora gli impianti siano utilizzati in stretta relazione con la disciplina esercitata.
+3Gli impianti sono messi a disposizione a pagamento, all’infuori dell’orario scolastico, di
+associazioni, società o altre organizzazioni. I servizi dello Stato, nell’ambito della loro attività
+istituzionale, sono esentati dal pagamento della tassa d’uso.
+4In casi eccezionali gli impianti sono messi a disposizione anche per scopi commerciali.
+5Condizioni d’uso particolari possono essere considerate. In questo caso si tiene conto, nel limite
+del possibile, del numero d’utenti per rapporto alla specificità della disciplina sportiva praticata.
 Uso regolare
 Art. 3
-
-Una regolare utilizzazione può creare un diritto di precedenza rispetto ad altri richiedenti.
-
+Una regolare utilizzazione può creare un diritto di precedenza rispetto ad altri
+richiedenti.
 Subaffitto
 Art. 4
 
@@ -62,191 +63,175 @@ Richieste d’uso
 Art. 5
 Le richieste devono essere presentate per iscritto al locatore.
 Convenzioni d’uso
-1
+1Le convenzioni d’uso (in seguito convenzioni) possono essere stipulate per ogni
 Art. 6
-Le convenzioni d’uso (in seguito convenzioni) possono essere stipulate per ogni singola
-manifestazione o per un determinato periodo tramite i formulari uﬃciali, sui quali il locatario deve in
-particolare indicare il nominativo del responsabile nei confronti del locatore.
-2
-Le convenzioni di lunga durata sono di regola stipulate per un intero anno scolastico.
-3
-Una copia della convenzione, corredata del documento attestante l’avvenuto pagamento della tassa d’uso,
-deve essere trasmessa alla Sezione amministrativa del DECS al più tardi entro la ﬁne dell’anno scolastico
-di competenza.
-4
-La rinuncia ad un uso regolare dell’impianto deve essere tempestivamente segnalata al locatore.
-Incasso tasse d’uso
+singola manifestazione o per un determinato periodo tramite i formulari ufficiali, sui quali il locatario
+deve in particolare indicare il nominativo del responsabile nei confronti del locatore.
+2Le convenzioni di lunga durata sono di regola stipulate per un intero anno scolastico.
 1
-Art. 7
-Le tasse d’uso sono calcolate in base all’occupazione e riscosse anticipatamente dal locatore.
-2
-Salvo casi eccezionali e motivati non sono ammessi rimborsi per gli impianti aﬃttati e non utilizzati e in
-caso di rescissione anticipata della convenzione d’uso per i motivi previsti dalla lett. a) dell’art. 8 e dall’art.
 
-16.
+Art. modificato dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
+Art. introdotto dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
+3
+Nota marginale modificata dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
+2
+
+1
+
+3Una copia della convenzione, corredata del documento attestante l’avvenuto pagamento della
+
+tassa d’uso, deve essere trasmessa alla Sezione amministrativa del DECS al più tardi entro la fine
+dell’anno scolastico di competenza.
+4La rinuncia ad un uso regolare dell’impianto deve essere tempestivamente segnalata al locatore.
+Incasso tasse d’uso
+1Le tasse d’uso sono calcolate in base all’occupazione e riscosse anticipatamente dal
+Art. 7
+locatore.
+2Salvo casi eccezionali e motivati non sono ammessi rimborsi per gli impianti affittati e non
+utilizzati e in caso di rescissione anticipata della convenzione d’uso per i motivi previsti dalla lett.
+a) dell’art. 8 e dall’art. 16.
 Rescissione anticipata della convenzione d’uso
 Art. 8
-La convezione d’uso stipulata per un determinato periodo può essere rescissa anticipatamente:
+La convezione d’uso stipulata per un determinato periodo può essere rescissa
+anticipatamente:
 a) quando non sono rispettate le condizioni previste dal Regolamento;
-b)
-quando gli impianti riservati - senza preventiva e giustiﬁcata segnalazione al locatore - non sono
-utilizzati;
+b) quando gli impianti riservati - senza preventiva e giustificata segnalazione al locatore - non
+sono utilizzati;
 c) in caso di necessità scolastiche.
 Capitolo terzo
 Utilizzazione degli impianti
 Utilizzazione
 Impianti
-1
+1Nella convenzione sono compresi l’uso delle attrezzature sportive fisse e mobili (ad
 Art. 9
-Nella convenzione sono compresi l’uso delle attrezzature sportive ﬁsse e mobili (ad eccezione
-del piccolo materiale), gli spogliatoi, le docce, come pure gli impianti esterni; il locatore può inoltre mettere a
-disposizione il suo materiale.
-2
-L’uso delle apparecchiature tecniche è disciplinato direttamente dal locatore nella convenzione.
+eccezione del piccolo materiale), gli spogliatoi, le docce, come pure gli impianti esterni; il locatore
+può inoltre mettere a disposizione il suo materiale.
+2L’uso delle apparecchiature tecniche è disciplinato direttamente dal locatore nella convenzione.
 Sostituzioni
 Art. 10
-Quando un determinato impianto non è disponibile per lavori di manutenzione e/o altre esigenze
-particolari, il locatore può mettere a disposizione altri impianti analoghi. Se la messa a disposizione di un
-altro impianto non fosse possibile, il locatario non può rivendicare alcun indennizzo.
+Quando un determinato impianto non è disponibile per lavori di manutenzione e/o altre
+esigenze particolari, il locatore può mettere a disposizione altri impianti analoghi. Se la messa a
+disposizione di un altro impianto non fosse possibile, il locatario non può rivendicare alcun
+indennizzo.
 Orari d’uso
 Principio
-1
+1Gli impianti sono disponibili da lunedì a venerdì dalle 17.30 alle 22.00, fino alle 20.30
 Art. 11
-Gli impianti sono disponibili da lunedì a venerdì dalle 17.30 alle 22.00, ﬁno alle 20.30 per le
-piscine. Se le attività scolastiche lo permettono, gli impianti possono essere messi a disposizione anche
-prima, in particolare il mercoledì pomeriggio.
-2
-Nell’attribuzione delle unità didattiche le attività giovanili hanno la priorità di scelta della fascia oraria.
-3
-Nei fine settimana gli orari sono definiti nelle singole convenzioni.
+per le piscine. Se le attività scolastiche lo permettono, gli impianti possono essere messi a
+disposizione anche prima, in particolare il mercoledì pomeriggio.
+2Nell’attribuzione delle unità didattiche le attività giovanili hanno la priorità di scelta della fascia
+oraria.
+3Nei fine settimana gli orari sono definiti nelle singole convenzioni.
 Orari autorizzati
-1
+1L’orario d’uso è indicato nella convenzione; gli impianti attribuiti possono essere
 Art. 12
-L’orario d’uso è indicato nella convenzione; gli impianti attribuiti possono essere utilizzati
-esclusivamente negli orari stabiliti.
-2
-In casi eccezionali il locatore può, su richiesta scritta, autorizzare l’uso degli impianti anche fuori dagli orari
-stabiliti dall’art. 11.
-3
-Per gli impianti di tipo sportivo, l’uso può essere concesso, salvo casi particolari, al massimo per 1 ora e 30
-minuti (unità didattica) al giorno per ogni sua singola sezione.
+utilizzati esclusivamente negli orari stabiliti.
+2In casi eccezionali il locatore può, su richiesta scritta, autorizzare l’uso degli impianti anche fuori
+dagli orari stabiliti dall’art. 11.
+3Per gli impianti di tipo sportivo, l’uso può essere concesso, salvo casi particolari, al massimo per
+1 ora e 30 minuti (unità didattica) al giorno per ogni sua singola sezione.
 Vacanze scolastiche
 Art. 13
-Gli impianti sono aperti tutto l’anno ad eccezione delle vacanze scolastiche. Durante le vacanze
-scolastiche gli impianti sono, nel limite del possibile, messi a disposizione e le relative spese di sorveglianza
-e di pulizia sono a carico del locatario.
+Gli impianti sono aperti tutto l’anno ad eccezione delle vacanze scolastiche. Durante le
+vacanze scolastiche gli impianti sono, nel limite del possibile, messi a disposizione e le relative
+spese di sorveglianza e di pulizia sono a carico del locatario.
 Capitolo quarto
 Amministrazione degli impianti
+
+2
+
 Controllo, ritiro e consegna dell’impianto
-1
+1Il locatario è responsabile dell’impianto durante il tempo d’uso. Gli impianti sono aperti,
 Art. 14
-Il locatario è responsabile dell’impianto durante il tempo d’uso. Gli impianti sono aperti,
-controllati e chiusi dal responsabile designato dal locatario. Il locatore dell’impianto ha in ogni caso un diritto
-di sorveglianza nei confronti del locatario.
-2
-Per il ritiro e la consegna dell’impianto fanno stato le direttive specifiche di ogni singolo impianto.
+controllati e chiusi dal responsabile designato dal locatario. Il locatore dell’impianto ha in ogni caso
+un diritto di sorveglianza nei confronti del locatario.
+2Per il ritiro e la consegna dell’impianto fanno stato le direttive specifiche di ogni singolo impianto.
 Annunci
-1
+1Se durante l’uso si verifica un danno al mobilio, alle apparecchiature tecniche,
 Art. 15
-Se durante l’uso si veriﬁca un danno al mobilio, alle apparecchiature tecniche, all’arredo o alle
-infrastrutture ﬁsse dell’impianto, il locatario è tenuto a notiﬁcarlo immediatamente al locatore mediante
-l’apposito formulario (allegato alla convezione d’uso).
-2
-Parimenti devono essere segnalati manchevolezze, danneggiamenti e sporcizia.
+all’arredo o alle infrastrutture fisse dell’impianto, il locatario è tenuto a notificarlo immediatamente
+al locatore mediante l’apposito formulario (allegato alla convezione d’uso).
+2Parimenti devono essere segnalati manchevolezze, danneggiamenti e sporcizia.
 Infrazioni
-1
-
-1
-
+1Se il locatario non mantiene l’ordine nell’impianto compresi i locali annessi e/o
 Art. 16
-Se il locatario non mantiene l’ordine nell’impianto compresi i locali annessi e/o contravviene in
-altro modo alle disposizioni in vigore, lo stesso viene ammonito dal locatore.
-2
-In caso di ripetuta infrazione la convenzione é rescissa.
+contravviene in altro modo alle disposizioni in vigore, lo stesso viene ammonito dal locatore.
+2In caso di ripetuta infrazione la convenzione é rescissa.
 Capitolo quinto
 Obblighi del locatario
 Infrastrutture
-1
+1Tutte le infrastrutture devono essere trattate con la massima cura e attenzione.
 Art. 17
-Tutte le infrastrutture devono essere trattate con la massima cura e attenzione.
-2
-Agli impianti non possono in nessun caso essere apportate delle modiﬁche. Le attrezzature devono essere
-utilizzate unicamente allo scopo per cui sono state concepite. Le riparazioni possono essere ordinate
-esclusivamente dal locatore.
+2Agli impianti non possono in nessun caso essere apportate delle modifiche. Le attrezzature
+devono essere utilizzate unicamente allo scopo per cui sono state concepite. Le riparazioni
+possono essere ordinate esclusivamente dal locatore.
 Materiale sportivo privato
 Art. 18
-Qualora ci fosse suﬃciente spazio, il deposito di materiale sportivo privato è possibile nei posti
-debitamente attribuiti.
+Qualora ci fosse sufficiente spazio, il deposito di materiale sportivo privato è possibile
+nei posti debitamente attribuiti.
 Attrezzi
 Art. 19
 
 Gli attrezzi della palestra non possono essere portati all’esterno.
 
 Ordine e pulizia
-1
+1Le palestre sono accessibili unicamente calzando scarpette con suola bianca
 Art. 20
-Le palestre sono accessibili unicamente calzando scarpette con suola bianca destinate
-esclusivamente per l’interno. Le scarpette utilizzate per gli impianti all’aperto devono essere tolte prima di
-accedere all’interno.
-2Il locatario che sporca in modo eccessivo, in particolare con magnesia, resina o altre sostanze collanti,
-deve provvedere alla ﬁne dell’attività alla pulizia degli attrezzi e degli impianti. Qualora il locatario non
-procedesse alla necessaria pulizia, allo stesso saranno fatturate separatamente le conseguenti spese.
+destinate esclusivamente per l’interno. Le scarpette utilizzate per gli impianti all’aperto devono
+essere tolte prima di accedere all’interno.
+2Il locatario che sporca in modo eccessivo, in particolare con magnesia, resina o altre sostanze
+collanti, deve provvedere alla fine dell’attività alla pulizia degli attrezzi e degli impianti. Qualora il
+locatario non procedesse alla necessaria pulizia, allo stesso saranno fatturate separatamente le
+conseguenti spese.
 Impianti all’aperto
-1
+1Il locatore decide sull’utilizzazione dei campi in erba in caso di tempo incerto e/o
 Art. 21
-Il locatore decide sull’utilizzazione dei campi in erba in caso di tempo incerto e/o terreno molle.
-2
-L’utilizzo di scarpe con tacchetti fissi o intercambiabili è in generale vietato.
-3
-Quando due o più utilizzatori sono attivi contemporaneamente nelle palestre di un istituto, gli stessi devono
-accordarsi circa l’uso degli impianti esterni, a meno che non esistano disposizioni specifiche.
+terreno molle.
+2L’utilizzo di scarpe con tacchetti fissi o intercambiabili è in generale vietato.
+3Quando due o più utilizzatori sono attivi contemporaneamente nelle palestre di un istituto, gli
+stessi devono accordarsi circa l’uso degli impianti esterni, a meno che non esistano disposizioni
+specifiche.
 Responsabilità e materiale sanitario
 Art. 22
-Ogni locatario deve provvedere al necessario materiale sanitario in relazione alle sue speciﬁche
-esigenze e normative.
+Ogni locatario deve provvedere al necessario materiale sanitario in relazione alle sue
+specifiche esigenze e normative.
 Pubblicità
 Art. 23
-Negli impianti è vietata l’esposizione di materiali pubblicitari o simili che possono generare
-dipendenza.
+Negli impianti è vietata l’esposizione di materiali pubblicitari o simili che possono
+generare dipendenza.
 Cibo, bevande e fumo
-1
-Art. 24
-Negli impianti è proibito portare e consumare cibo: le bevande possono essere trasportate solo
-negli appositi contenitori (vetro escluso).
-2
-Negli impianti è vietato fumare.
-Responsabilità e assicurazioni
-1
-Art. 25
-Il locatario è responsabile nei confronti dello Stato per eventuali danni agli stabili e agli impianti
-causati volontariamente o per negligenza e/o per i danneggiamenti da lui causati che non rientrano nella
-normale usura.
-2
-Il locatario è responsabile per l’uso inappropriato delle attrezzature sportive fisse e mobili.
+
 3
-Il locatario e i suoi membri devono assumersi privatamente i rischi derivanti da infortuni, incidenti e/o da
-eventuali danni da loro causati. A tale scopo il locatario deve stipulare un’assicurazione Responsabilità
-Civile.
-4
-Il locatore non si assume alcuna responsabilità per infortuni, incidenti e danni derivanti dall’utilizzazione
-degli impianti.
+
+1Negli impianti è proibito portare e consumare cibo: le bevande possono essere
+Art. 24
+trasportate solo negli appositi contenitori (vetro escluso).
+2Negli impianti è vietato fumare.
+
+Responsabilità e assicurazioni
+1Il locatario è responsabile nei confronti dello Stato per eventuali danni agli stabili e agli
+Art. 25
+impianti causati volontariamente o per negligenza e/o per i danneggiamenti da lui causati che non
+rientrano nella normale usura.
+2Il locatario è responsabile per l’uso inappropriato delle attrezzature sportive fisse e mobili.
+3Il locatario e i suoi membri devono assumersi privatamente i rischi derivanti da infortuni, incidenti
+e/o da eventuali danni da loro causati. A tale scopo il locatario deve stipulare un’assicurazione
+Responsabilità Civile.
+4Il locatore non si assume alcuna responsabilità per infortuni, incidenti e danni derivanti
+dall’utilizzazione degli impianti.
 Capitolo sesto
 Tasse e spese
-
 Principio e definizioni
-1
+1Le tasse d’uso e le spese sono riscosse anticipatamente dal locatore. Può inoltre
 Art. 26
-Le tasse d’uso e le spese sono riscosse anticipatamente dal locatore. Può inoltre essere
-richiesta una cauzione adeguata, quando vi è rischio accresciuto o vi sono stati precedenti casi di danni.
-2
-Per le attività previste sull’arco di una intera giornata, la tassa d’uso deve essere almeno pari a tre volte la
-tassa d’uso per unità didattica di cui all’art. 27, fatte salve le spese di pulizia e di sorveglianza previste
-dall’art. 29.
-3
-Per le manifestazioni commerciali la tassa d’uso e le spese di pulizia e sorveglianza sono ﬁssate di volta in
-volta dal locatore.
-4
-L’unità didattica ha una durata di 1 ora e 30 minuti.
+essere richiesta una cauzione adeguata, quando vi è rischio accresciuto o vi sono stati precedenti
+casi di danni.
+2Per le attività previste sull’arco di una intera giornata, la tassa d’uso deve essere almeno pari a
+tre volte la tassa d’uso per unità didattica di cui all’art. 27, fatte salve le spese di pulizia e di
+sorveglianza previste dall’art. 29.
+3Per le manifestazioni commerciali la tassa d’uso e le spese di pulizia e sorveglianza sono fissate
+di volta in volta dal locatore.
+4L’unità didattica ha una durata di 1 ora e 30 minuti.
 Tasse d’uso impianti
 Art. 27
 -
@@ -260,44 +245,46 @@ fr. 20.-piscine coperte
 fr. 30.--
 
 Esenzioni e riduzioni
-1
+1Le attività organizzate nell’ambito dei programmi Gioventù e sport, quelle assimilabili ad
 Art. 28
-Le attività organizzate nell’ambito dei programmi Gioventù e sport, quelle assimilabili ad attività
-Gioventù e sport, nonché quelle promosse in ambito federativo con giovani di età inferiore ai 20 anni, sono
-esentate dal pagamento della tassa d’uso per le palestre e le piscine.
-2
-Per le attività sportive non contemplate al cpv. 1, l’importo della tassa d’uso per unità didattica è ridotto del
-20% se l’uso dell’impianto è superiore ai quattro mesi consecutivi. Per le aule scolastiche questa riduzione
-è pari al 50%.
-3
-Le corporazioni di diritto pubblico (comuni, patriziati, parrocchie, consorzi) sono esentate dal pagamento
-delle tasse d’uso delle aule magne per l’organizzazione di manifestazione di interesse generale.
+attività Gioventù e sport, nonché quelle promosse in ambito federativo con giovani di età inferiore ai
+20 anni, sono esentate dal pagamento della tassa d’uso per le palestre e le piscine.
+2Per le attività sportive non contemplate al cpv. 1, l’importo della tassa d’uso per unità didattica è
+ridotto del 20% se l’uso dell’impianto è superiore ai quattro mesi consecutivi. Per le aule
+scolastiche questa riduzione è pari al 50%.
+3Le corporazioni di diritto pubblico (comuni, patriziati, parrocchie, consorzi) sono esentate dal
+pagamento delle tasse d’uso delle aule magne per l’organizzazione di manifestazione di interesse
+generale.
 Spese di pulizia e di sorveglianza
-1
+1Per l’utilizzo durante le vacanze scolastiche, nei giorni festivi infrasettimanali e di fine
 Art. 29
-Per l’utilizzo durante le vacanze scolastiche, nei giorni festivi infrasettimanali e di ﬁne settimana
-(sabato e domenica) a tutti gli utenti è richiesto il pagamento, in aggiunta di quanto stabilito all’art. 27, delle
-spese supplementari di pulizia e di sorveglianza, così stabilite:
-Piscine CP Trevano, Liceo di Lugano 1
-fr. 270.-- nei giorni festivi
+settimana (sabato e domenica) a tutti gli utenti è richiesto il pagamento, in aggiunta di quanto
+stabilito all’art. 27, delle spese supplementari di pulizia e di sorveglianza, così stabilite:
+Piscine CP Trevano, Liceo di Lugano 1 fr. 270.-- nei giorni festivi
 fr. 180.-- nei giorni feriali
 Piscine altre sedi
 fr. 85.-Palestre - per unità di campo
-fr. 55.-2
-Le spese per la pulizia giornaliera sono indipendenti dalle ore di utilizzo dell’impianto. Le stesse saranno
-proporzionalmente ripartite nel caso in cui l’impianto fosse usato, nello stesso giorno, da più locatari.
-3
-Se necessario, a giudizio della Direzione scolastica, possono essere aggiunte le spese di sorveglianza
-eseguite da terzi.
+fr. 55.-2Le spese per la pulizia giornaliera sono indipendenti dalle ore di utilizzo dell’impianto. Le stesse
+saranno proporzionalmente ripartite nel caso in cui l’impianto fosse usato, nello stesso giorno, da
+più locatari.
+
+4
+
+3Se
+
+necessario, a giudizio della Direzione scolastica, possono essere aggiunte le spese di
+sorveglianza eseguite da terzi.
 Capitolo settimo
 Disposizioni finali e transitorie
 Abrogazione diritto vigente
 Art. 30
-È abrogato il Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato del
-5 agosto 1997.
+È abrogato il Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello
+Stato del 5 agosto 1997.
 Entrata in vigore
 Art. 31
-Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
-Cantone Ticino ed entra in vigore il 1° luglio 2009.
+Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi del Cantone Ticino ed entra in vigore il 1° luglio 2009.
 
 Pubblicato nel BU 2009, 255.
+
+5
