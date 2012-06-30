@@ -4,8 +4,8 @@ sr: "351.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2_2_2"
 title: "Legge federale del 21 dicembre 1995 concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20090101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Legge federale
 concernente la cooperazione con i tribunali internazionali
 incaricati del perseguimento penale delle violazioni gravi del
 diritto internazionale umanitario1
-del 21 dicembre 1995 (Stato 1° gennaio 2009)
+del 21 dicembre 1995 (Stato 1° luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 vista la competenza della Confederazione in materia di relazioni esterne2;3
@@ -59,7 +59,7 @@ Questa attribuzione di competenza corrisponde all’art. 54 cpv. 1 della Cost. f
 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta l’art. 59 n. 2 della LF del 22 giu. 2001 sulla cooperazione con la Corte
-penale internazionale, in vigore dal 1° lug. 2002 (RS 351.6).
+penale internazionale, in vigore dal 1° lug. 2002 (RU 2002 1493; FF 2001 311).
 4
 FF 1995 IV 1001
 5
@@ -126,8 +126,8 @@ internazionali.
 2 Tratta le domande di consegna delle persone perseguite e trasmette per esecuzione
 
 alle autorità competenti le domande concernenti gli altri atti di assistenza e l’esecuzione delle pene privative della libertà personale, fatto salvo l’articolo 18 capoverso 2.
-
 6
+
 7
 8
 9
@@ -135,8 +135,10 @@ alle autorità competenti le domande concernenti gli altri atti di assistenza e 
 
 2
 
-Vedi l’O del 12 feb. 2003 che estende al Tribunale speciale per la Sierra Leone il campo
-d’applicazione (RS 351.201.11).
+Vedi le O del 12 feb. 2003 che estende al Tribunale speciale per la Sierra Leone il campo
+d’applicazione (RS 351.201.11) e dell’8 giu. 2012 sull’estensione del campo
+d’applicazione al Meccanismo internazionale incaricato di esercitare le funzioni residuali
+dei tribunali penali (RS 351.201.12).
 RS 351.1
 RS 351.11
 RS 351.1
@@ -207,14 +209,14 @@ proteggere interessi giuridici minacciati o di preservare mezzi di prova.
 
 RS 351.1
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 172.021
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Ora: art. 25 e 26.
 RS 351.1
 
@@ -351,10 +353,10 @@ penale si applicano per analogia.24
 
 RS 351.1
 Nuovo testo del per. giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 312.0
 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
+in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
 
 5
 
@@ -417,14 +419,14 @@ autorizzare il transito di un detenuto senza procedere all’audizione.
 
 RS 351.1
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Abrogato dal n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 351.1
 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
+in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
 Abrogato dal n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Cooperazione con i tribunali internazionali incaricati del perseguimento penale
 delle violazioni gravi del diritto internazionale umanitario
@@ -627,12 +629,12 @@ siasi altra decisione che autorizzi la trasmissione al Tribunale internazionale 
 45
 
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 351.1
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 9
 
@@ -688,7 +690,7 @@ e ne informa il Tribunale internazionale.
 10
 
 Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Ora: art. 94 cpv. 1 e 4.
 RS 351.1
 RS 351.1
@@ -739,14 +741,14 @@ della Costituzione federale53 e ha effetto fino al 31 dicembre 2003.
 RS 311.0
 Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4611; FF 2007 6831).
-[CS 1 3; RU 1949 1544]. A questa disposizione corrisponde ora l’art. 165 della Cost.
-federale del 18 apr. 1999 (RS 101).
-A questa disposizione corrisponde ora l’art. 141 della Cost. federale del 18 apr. 1999
+[CS 1 3; RU 1949 1544]. A questa disp. corrisponde ora l’art. 165 della Cost. federale del
+18 apr. 1999 (RS 101).
+A questa disp. corrisponde ora l’art. 141 della Cost. federale del 18 apr. 1999
 (RS 101).
 Introdotto dall’art. 59 n. 2 della LF del 22 giu. 2001 sulla cooperazione con la Corte
-penale internazionale, in vigore dal 1° lug. 2002 (RS 351.6).
-Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4611; FF 2007 6831).
+penale internazionale, in vigore dal 1° lug. 2002 (RU 2002 1493; FF 2001 311).
+Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 4611;
+FF 2007 6831).
 
 11
 
