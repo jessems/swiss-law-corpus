@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120601-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2012)
+del 4 aprile 2007 (Stato 1° luglio 2012)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -744,8 +744,8 @@ dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei
 26 ott. 2011 (RU 2011 5017), del 28 nov. 2011 (RU 2011 5917), delle O della DGD del
 28 nov. 2011 (RU 2011 5921), del 21 dic. 2011 (RU 2012 349), del 30 gen. 2012 (RU
 2012 701), del 29 feb. 2012 (RU 2012 953), del 27 mar. 2012 (RU 2012 1603), del
-25 apr. 2012(RU 2012 2395), del DFF del 27 apr. 2012 (RU 2012 2581) e della DGD del
-29 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 3135).
+25 apr. 2012(RU 2012 2395), del DFF del 27 apr. 2012 (RU 2012 2581), della DGD del
+29 mag. 2012 (RU 2012 3135) e del 26 giu. 2012, in vigore 1° lug. 2012 (RU 2012 3779).
 RS 632.10 all.
 
 11
@@ -1155,7 +1155,7 @@ Frumento (grano) tenero
 1003.
 1004.
 1005.
-1007.
+1007
 
 1008.
 
@@ -1242,7 +1242,7 @@ esenti
 1.85
 ––.10
 —.50
-1.––
+1.50
 
 —.60
 
@@ -1300,13 +1300,13 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 
-1008.
+1008
 
-1008.
+1008
 
-1008.
+1008
 
-1008.
+1008
 
 1008.
 
@@ -1374,13 +1374,13 @@ peso lordo
 
 4.––
 
-2.50
+5.––
 
-2.50
+5.––
 
-3.––
+5.50
 
-2.50
+5.––
 
 4.50
 
@@ -1615,7 +1615,7 @@ l’alimentazione umana
 ––.20
 
 10.—
-10.20
+10.80
 
 10.—
 10.—
@@ -1848,12 +1848,6 @@ Grassi di animali della specie bovina,
 Stearina solare, olio di strutto, oleostea00 91 rina, oleomargarina e olio di sevo, non
 00 99 emulsionati, non mescolati né altrimenti
 preparati
-1504.
-Grassi e oli e loro frazioni, di pesci o di
-10 98 mammiferi marini, anche raffinati, ma
-10 99 non modificati chimicamente
-20 91
-20 99
 
 20
 
@@ -1884,10 +1878,6 @@ per usi tecnici
 
 1.—
 
-per usi tecnici
-
-1.—
-
 1.—
 
 631.012
@@ -1898,17 +1888,16 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
+1504.
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
+Grassi e oli e loro frazioni, di pesci o di
+10 98 mammiferi marini, anche raffinati, ma
+10 99 non modificati chimicamente
+20 91
+20 99
 30 91
 30 99
 1506.
-
 Altri grassi e oli animali e loro frazioni,
 00 91 anche raffinati, ma non modificati
 00 99 chimicamente
@@ -1936,11 +1925,16 @@ Frazioni dell’olio di soia, anche raffina90 19 ti, non modificate chimicamente
 un punto di fusione più elevato di quello
 dell’olio di soia
 
-1507.
+Impiego
 
-Frazioni dell’olio di soia, non modifica90 18 te chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di
-soia, raffinati
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+per usi tecnici
+
+1.—
 
 per usi tecnici
 
@@ -1977,17 +1971,12 @@ della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
-per la fabbricazione
-di grassi o di oli
-commestibili
 
 140.20
 
 139.75
 
 140.90
-
-144.90
 
 21
 
@@ -1999,6 +1988,11 @@ Ordinamento generale
 
 Designazione della merce
 
+1507.
+
+Frazioni dell’olio di soia, non modifica90 18 te chimicamente, aventi un punto di
+fusione più elevato di quello dell’olio di
+soia, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un procedimento di fabbricazione per effetto
@@ -2042,6 +2036,12 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+144.90
 
 per la fabbricazione
 di grassi o di oli
@@ -2913,8 +2913,7 @@ Zuccheri greggi, allo stato solido,
 13 00 aromatizzanti o di coloranti
 14 00
 1702.
-Glucosio, allo stato solido,
-30 29 chimicamente puro o no
+Glucosio, allo stato solido, chimica30 29 mente puro o no
 30 38
 
 Impiego
@@ -2964,7 +2963,7 @@ esente
 
 per usi tecnici
 
-1.30
+1.60
 
 31
 
