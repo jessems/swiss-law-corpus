@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2011-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/654a03ad-6c5f-4191-8ca5-a997bfff2570/html"
+version: "2012-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8c7f3b4a-a098-473b-9242-07d358c9e87c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "portal-html"
 ---
@@ -536,15 +536,15 @@ arrête
 - d. le président du Tribunal de prud'hommes de l'Administration cantonale, après avis aux présidents des tribunaux d'arrondissement ;
 - e. les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil d'Etat et des associations du personnel (art. 15, al. 6 LPers-VD[^33] ).
 
-###### Art. 75 Consultations préalables[^44]
+###### Art. 75[^44]
 
-<sup>1</sup> Les vice-présidents des tribunaux d'arrondissement sont nommés sur préavis du premier président.
+<sup>1</sup> Les vice-présidents et juges des tribunaux d'arrondissement sont nommés sur préavis du premier président.
 
-<sup>2</sup> Les juges des tribunaux d'arrondissement sont nommés sur préavis du premier président, après consultation du préfet et des députés de l'arrondissement par l'intermédiaire d'un représentant de chaque groupe du Grand Conseil.
+<sup>2</sup> …
 
 ###### Art. 76[^45]
 
-<sup>1</sup> Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix, après consultation du préfet et des députés du district par l'intermédiaire d'un représentant de chaque groupe du Grand Conseil.
+<sup>1</sup> Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix.
 
 ###### Art. 77[^46]
 
