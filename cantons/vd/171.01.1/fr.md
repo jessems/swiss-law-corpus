@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01.1"
 title: "RÈGLEMENT d'application de la loi du 8 mai 2007 sur le Grand Conseil"
 lang: "fr"
-version: "2011-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ac4ce637-32c5-47f0-93ec-0adc356993fe/html"
+version: "2012-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c1d5d4a3-c74f-4452-8e36-d53467beda94/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21159"
 format: "portal-html"
 ---
@@ -227,7 +227,7 @@ arrête
 
 ###### Art. 33 (art. 41 de la loi)[^9]
 
-<sup>1</sup> En cas de vacance d'un siège au sein d'une commission de surveillance, d'une commission thématique, d'une commission d'enquête parlementaire ou de la Commission de présentation, le groupe politique auquel appartient le démissionnaire présente, à bref délai, la candidature d'un remplaçant au Bureau du Grand Conseil. Celui-ci statue sur la candidature lors de sa prochaine séance et, si la candidature est rejetée, en informe le candidat et son groupe, en indiquant les motifs du rejet.
+<sup>1</sup> En cas de vacance d'un siège au sein d'une commission de surveillance, d'une commission thématique, d'une commission d'enquête parlementaire, de la Commission de présentation ou de la Commission des visiteurs, le groupe politique auquel appartient le démissionnaire présente, à bref délai, la candidature d'un remplaçant au Bureau du Grand Conseil. Celui-ci statue sur la candidature lors de sa prochaine séance et, si la candidature est rejetée, en informe le candidat et son groupe, en indiquant les motifs du rejet.
 
 <sup>2</sup> Au sein des commissions thématiques et des commissions ad hoc, les députés désignés par le Bureau peuvent être remplacés par d'autres députés, moyennant communication préalable du remplacement au Secrétariat général du Grand Conseil, qui en informe le président du Grand Conseil, le président de la commission et le président du groupe concerné.
 
