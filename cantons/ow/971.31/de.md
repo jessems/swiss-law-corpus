@@ -3,188 +3,123 @@ jurisdiction: "OW"
 number: "971.31"
 title: "Tourismusverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/64953/de"
+version: "2012-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.31/versions/102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12559"
-format: "pdf"
+format: "lexwork"
 ---
 
 971.31
+
 Tourismusverordnung
-vom 3. Juli 19971
+
+vom 03.05.2012 (Stand 01.07.2012)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 12 Absatz 4, Artikel 13 Absatz 3, Artikel 15 Absatz 2,
-Artikel 16 Absatz 2 und Artikel 26 des Tourismusgesetzes vom 8. Juni
-19972,
+
+gestützt auf Artikel 14, Artikel 15 Absatz 5, Artikel 16 Absatz 2 und Artikel 26 des Tourismusgesetzes vom 3. Mai 2012[^1],
+
 beschliesst:
 
-I. Kurtaxen
-Art. 1
+# 1. Tourismusabgaben
 
-Ausnahmen
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Die Pauschale für die Beherbergung wird erhoben:
 
-Keine Kurtaxen sind zu entrichten für Übernachtungen von:
-a. Kindern unter zwölf Jahren;
-b. Personen, die unentgeltlich im Haushalt von Personen übernachten, die
-in der Gemeinde steuerrechtlichen Wohnsitz haben;
-c. Patientinnen und Patienten von Spitälern und Einrichtungen der
-Gesundheitspflege sowie Insassen von Anstalten, sofern sie die
-touristischen Einrichtungen nicht benützen können.
-2
+- a. bei Hotels, Beherbergungsbetrieben, Zweitwohnungen und Ferienunterkünften je Zimmer;
+- b. bei Jugendherbergen je Bett;
+- c. bei Gruppenunterkünften je Schlafplatz;
+- d. bei Campingplätzen je Standplatz.
 
-Die Einwohnergemeinden können im Reglement weitere teilweise oder
-vollständige Befreiungen von der Taxpflicht vorsehen.
-Art. 2
+###### Art. 2 Ausnahmen
 
-Ferienunterkünfte
+<sup>1</sup> Von der Abgabepflicht ausgenommen sind Schulen, Internate, Spitäler, Heilstätten oder Alters- und Pflegeheime, die den Restaurationsbetrieb ausschliesslich für eigene Bedürfnisse führen.
 
-Als Ferienunterkünfte, für die Eigentümer, Nutzniesser oder Dauermieter
-eine Kurtaxenpauschale zu bezahlen haben, gelten insbesondere:
-Ferienhäuser,
-Ferienwohnungen,
-Privatzimmer,
-Wohnräume
-in
-Bauernhäusern sowie Standplätze für Camping oder Caravaning.
-Art. 3
+###### Art. 3 Höhe der Tourismusabgaben
 
-Pauschalierung
+<sup>1</sup> Die jährliche Pauschale für regelmässig angebotene Unterkunftsmöglichkeiten, Zweitwohnungen und Ferienunterkünfte beträgt (Beträge in Fr.):
 
-1
+- a. in Hotelbetrieben je Zimmer
+- b. auf Campingplätzen für Dauermieter je Standplatz
+- c. auf Campingplätzen für Passantenplätze je Standplatz
+- d. in Parahotelleriebetrieben je Zimmer
+- e. in Zweitwohnungen je Zimmer
+- f. in entgeltlichen Übernachtungsmöglichkeiten je Schlafplatz
+- g. in Jugendherbergen je Bett
 
-Die Pauschale wird als Jahrespauschale erhoben und bemisst sich nach
-der Anzahl der Familienangehörigen oder nach der Wohnungsgrösse, der
-Anzahl Zimmer oder Betten.
-2
+<sup>2</sup> Werden Zweitwohnungen auch als Ferienwohnungen an Dritte vermietet, wird vom Eigentümer oder Dauermieter bzw. Eigentümerin oder Dauermieterin insgesamt nur eine Abgabe erhoben.
 
-Zur Familie gehören die Ehepartner und alle ständig im Haushalt des
-Eigentümers, Nutzniessers oder Dauermieters lebenden Personen.
-3
-Die Pflicht zur Entrichtung der Pauschale entfällt, wenn die taxpflichtige
-Person und ihre Familie während des ganzen Erhebungszeitraumes,
-insbesondere infolge Auslandaufenthaltes, langandauernder Krankheit oder
-Dauervermietung, ausserstande war, die Ferienunterkunft aufzusuchen. Die
-taxpflichtige Person ist hiefür beweispflichtig.
-4
+<sup>3</sup> Bei Zweitwohnungen und Parahotelleriebetrieben werden halbe Zimmer nicht berechnet; Küchen, Badezimmer, Toiletten, Veranden, Galerien und dergleichen gelten nicht als Zimmer.
 
-Die Jahrespauschale beträgt höchstens das vierzigfache der ordentlichen
-Taxe. Der Multiplikator wird durch das Reglement unter Beachtung des
-durchschnittlichen Belegungsgrades der entsprechenden Beherbergungsform festgelegt.
+<sup>4</sup> Bei Hotel-, Restaurations- und Cafébetrieben sowie Pubs und Bars beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und Aussensitzplätzen):
 
-II. Beherbergungsabgaben
-Art. 4
+| Anzahl Sitzplätze | Fr. |
+|---|---|
+| 1 bis 100 | 300.– |
+| mehr als 100 | 500.– |
 
-Grundsatz
+Bei Hotelbetrieben, welche eine Tourismusabgabe je Zimmer leisten, halbiert sich die Abgabe für den Restaurationsbetrieb. Bei Transportunternehmen, die auch Übernachtungsmöglichkeiten anbieten, entfällt diese Abgabe für den Restaurationsbetrieb.
 
-Die Pauschale wird je Liegestelle bzw. Standplatz erhoben.
+<sup>5</sup> Bei Lokalen wie Dancings, Cabarets, Discos und dergleichen beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und Aussensitzplätzen):
 
-Tourismusverordnung
+| Anzahl Sitzplätze | Fr. |
+|---|---|
+| 1 bis 100 | 500.– |
+| mehr als 100 | 800.– |
 
-Art. 5
+<sup>6</sup> Bei Paragastronomiebetrieben (Kioske, Imbisse, Besenbeizen und dergleichen) und bei Betrieben mit gewinnorientierten touristischen Aktivitäten (Beträge in Fr.):
 
-971.31
+- a. Paragastronomiebetriebe je nach Betriebsgrösse
+- b. Betriebe mit gewinnorientierten touristischen Aktivitäten
 
-Ausnahmen
+Der Regierungsrat legt die Kriterien und die Ansätze in Ausführungsbestimmungen fest.
 
-1
+<sup>7</sup> Ausnahmen für Saisonbetriebe und Kleinhotels regelt der Regierungsrat in Ausführungsbestimmungen.
 
-Von der Abgabepflicht sind ausgenommen:
-a. juristische Personen, die steuerbefreit3 sind und die ohne Gewinnabsicht
-Spitäler, Heilstätten oder Altersheime führen;
-b. Sport- und Jugendvereinigungen, soweit sie ihre Unterkünfte selber
-belegen.
-2
-Keine Abgaben werden für Übernachtungen von Personen erhoben, die
-nicht der Kurtaxenpflicht unterliegen.
+###### Art. 4 Transportunternehmen
 
-Art. 6
+<sup>1</sup> Die Abgaben setzen sich zusammen aus:
 
-Höhe
+- a. einem Grundbeitrag von Fr. 200.–;
+- b. zuzüglich zwei Promille des Ertrags aus touristischer Verkehrsleistung bis eine Million Franken;
+- c. zuzüglich ein Promill des Ertrags aus touristischer Verkehrsleistung über eine Million Franken.
 
-1
+# 2. Schlussbestimmungen
 
-Die Beherbergungsabgabe beträgt
-Unterkunftsmöglichkeiten im Jahr:
-a.
-b.
-c.
-d.
-e.
+###### Art. 5 Buchführung
 
-für
+<sup>1</sup> Die juristischen Personen, denen die Veranlagung und der Bezug oder die Verwendung der Abgaben übertragen wurden, haben darüber gesondert Buch zu führen.
 
-regelmässig
+<sup>2</sup> Sie haben jeweils bis zum 15. Februar dem Volkswirtschaftsdepartement eine Abrechnung des vorangegangenen Jahres vorzulegen.
 
-Fr.
-50.–
-35.–
-30.–
-15.–
-20.–
+###### Art. 6 Rechtsschutz
 
-in Hotels je Bett
-in Jugendherbergen je Bett
-in Ferienwohnungen und -zimmern je Bett
-in Gruppenunterkünften je Bett
-je Standplatz
+<sup>1</sup> Gegen Verfügungen oder Entscheide der mit der Erhebung der Tourismusabgaben beauftragten juristischen Personen kann innert 20 Tagen schriftlich und begründet beim Volkswirtschaftsdepartement Beschwerde erhoben werden.
 
-2
+<sup>2</sup> Im Falle einer Ermächtigung gemäss Art. 4 Abs. 2 des Tourismusgesetzes kann gegen Verfügungen oder Entscheide der mit der Erhebung der Abgaben beauftragten juristischen Personen innert 20 Tagen schriftlich und begründet beim Einwohnergemeinderat Beschwerde erhoben werden.
 
-Die Beherbergungsabgabe beträgt
-möglichkeiten Fr. –.40 je Übernachtung.
+###### Art. 7 Inkrafttreten
 
-für
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^2]
 
-angebotene
+**Informationen zum Erlass**
 
-die
+Ursprüngliche Fundstelle: OGS 2012, 32 und 41
 
-übrigen
+OGS 2012, 32
 
-Unterkunfts-
+# Änderungstabelle - Nach Beschluss
 
-III. Schlussbestimmungen
-Art. 7
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.05.2012 | 01.07.2012 | Erlass | Erstfassung | OGS 2012, 32 |
 
-Rechtsschutz
+# Änderungstabelle - Nach Artikel
 
-1
-Gegen Verfügungen oder Entscheide der mit der Erhebung der
-Tourismusabgaben beauftragten Organe kann innert 20 Tagen schriftlich
-und begründet beim Einwohnergemeinderat Beschwerde erhoben werden.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.05.2012 | 01.07.2012 | Erstfassung | OGS 2012, 32 |
 
-...4
-
-Art. 8
-
-Aufhebung bisherigen Rechts
-
-Art. 16a bis 16f der Vollziehungsverordnung zum Gastwirtschaftsgesetz vom
-27. Oktober 19715 werden aufgehoben.
-Art. 9
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.6 Sie
-unterliegt dem fakultativen Referendum.
-
-1
-
-2
-3
-4
-5
-6
-
-LB XXIV, 369; geändert durch das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
-GDB 971.3
-Art. 76 Steuergesetz (GDB 641.4)
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 47.)
-LB XIII, 399, XV, 169, und XIX, 345
-Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
+[^1]: GDB 971.3
+[^2]: Vom Regierungsrat auf den 1. Juli 2012 in Kraft gesetzt
