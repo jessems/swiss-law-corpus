@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Legge sull'energia del 26 giugno 1998 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20110101-it-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20120701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’energia
 730.0
 
 (LEne)
-del 26 giugno 1998 (Stato 1° gennaio 2011)
+del 26 giugno 1998 (Stato 1° luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24octies della Costituzione federale1;
@@ -399,58 +399,60 @@ i pagamenti sostitutivi, qualora le quantità aggiuntive non possano essere
 raggiunte o i certificati non possano essere esibiti.
 
 Capitolo 3: Impiego parsimonioso e razionale dell’energia
-Art. 8
+Art. 813
 
 Impianti, veicoli e apparecchi prodotti in serie
 
-1 Il Consiglio federale emana prescrizioni concernenti:13
+1 Il Consiglio federale emana prescrizioni concernenti:
 
 a.
 
-la formulazione uniforme e comparabile di indicazioni relative al consumo
-energetico specifico di determinati impianti, veicoli e apparecchi prodotti in
-serie;
+indicazioni uniformi e comparabili relative al consumo energetico specifico di
+impianti, veicoli e apparecchi prodotti in serie;
 
 b.
 
 la procedura di omologazione energetica per impianti, veicoli e apparecchi
-prodotti in serie.
+prodotti in serie;
 
-2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
+c.
 
-zioni (Dipartimento) può convenire valori mirati di consumo con i produttori o gli
-importatori allo scopo di ridurre il consumo energetico specifico di impianti, veicoli e
-apparecchi prodotti in serie il cui consumo di energia non è trascurabile.
-3 Se non è stata adottata alcuna convenzione o i valori mirati di consumo convenuti
+le esigenze relative alla commercializzazione di impianti, veicoli e apparecchi
+prodotti in serie; per gli apparecchi elettrici, tali esigenze comprendono anche
+il consumo in modalità di attesa (standby).
 
-non sono rispettati, il Consiglio federale può prescrivere le esigenze applicabili alla
-commercializzazione di tali impianti, veicoli e apparecchi. Esso emana simili esigenze per gli apparecchi dal consumo elettrico considerevole, ampiamente diffusi e
-tecnicamente aggiornati, nonché per il consumo standby.14
-4 Al posto delle esigenze relative alla commercializzazione, il Consiglio federale può
+2 Anziché stabilire esigenze per la commercializzazione, il Consiglio federale può:
+
+a.
+
+incaricare il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
+delle comunicazioni (Dipartimento) di convenire con i produttori o gli
+importatori valori mirati di consumo allo scopo di ridurre il consumo energetico specifico di impianti, veicoli e apparecchi prodotti in serie;
+
+b.
 
 introdurre strumenti economici.
-5 Il Consiglio federale tiene conto delle norme internazionali e delle raccomandazioni
 
-di organizzazioni specializzate riconosciute. Le esigenze relative alla commercializzazione e gli obiettivi degli strumenti economici devono essere adeguati secondo
-lo stato della tecnica e gli sviluppi internazionali.
+3 Il Consiglio federale si basa sull’economicità e sulle migliori tecnologie disponibili
+
+e tiene conto delle norme internazionali e delle raccomandazioni di organizzazioni
+specializzate riconosciute. Le esigenze relative alla commercializzazione e gli obiettivi degli strumenti economici devono essere adeguati allo stato della tecnica e agli
+sviluppi internazionali.
+4 Il Consiglio federale può disporre che le esigenze relative alla commercializzazione
+
+di impianti, veicoli e apparecchi prodotti in serie si applichino anche all’uso proprio.
+
 13
-14
 
 6
 
-Nuovo testo giusta il n. 2 dell’all. alla L sull’approvvigionamento elettrico del
-23 mar. 2007, in vigore dal 1° apr. 2008 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
-Nuovo testo giusta il n. 2 dell’all. alla L sull’approvvigionamento elettrico del
-23 mar. 2007, in vigore dal 1° apr. 2008 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
+Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
+(RU 2012 3231; FF 2011 2215).
 
 730.0
 
 Legge
 
-6 Tutti i provvedimenti che il Consiglio federale prende in virtù dei capoversi 1–5
-
-devono rispettare le prescrizioni della presente legge concernenti la collaborazione
-con l’economia.
 Art. 9
 
 Edifici
@@ -462,7 +464,7 @@ revoli all’impiego parsimonioso e razionale dell’energia e all’impiego di 
 
 nelle nuove costruzioni e negli edifici esistenti e sostengono l’attuazione dei pertinenti
 standard di consumo. A tal fine tengono conto del livello della tecnica ed evitano
-ingiustificati ostacoli tecnici al commercio.15
+ingiustificati ostacoli tecnici al commercio.14
 3 I Cantoni emanano in particolare disposizioni concernenti:
 
 a.
@@ -481,13 +483,13 @@ le convenzioni sugli obiettivi concluse con i grandi consumatori;
 d.
 
 il conteggio individuale delle spese di riscaldamento e di acqua calda nelle
-nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti.16
+nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti.15
 
 4 I Cantoni emanano prescrizioni uniformi sull’indicazione del consumo energetico
 
 degli edifici (certificato energetico degli edifici). Possono dichiarare obbligatorio tale
 certificato per il loro territorio cantonale; se prevedono tale obbligo, ne definiscono il
-campo d’applicazione.17
+campo d’applicazione.16
 
 Capitolo 4: Promozione
 Sezione 1: Provvedimenti
@@ -501,9 +503,14 @@ gliano l’opinione pubblica e le autorità sulle condizioni per un approvvigion
 energetico economico e compatibile con le esigenze della protezione dell’ambiente,
 sulle possibilità di un impiego parsimonioso e razionale dell’energia nonché sull’impiego di energie rinnovabili. Coordinano le loro attività. All’Ufficio federale compete
 prevalentemente l’informazione, ai Cantoni principalmente la consulenza.
+2 Nell’ambito dei propri compiti e in collaborazione con privati, la Confederazione e i
+
+Cantoni possono istituire organizzazioni di informazione e consulenza al pubblico. La
+Confederazione può sostenere i Cantoni e le organizzazioni private nelle loro attività
+di informazione e di consulenza.
+14
 15
 16
-17
 
 Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
@@ -515,15 +522,9 @@ FF 2009 4623).
 7
 
 730.0
+Art. 11
 
 Energia
-
-2 Nell’ambito dei propri compiti e in collaborazione con privati, la Confederazione e i
-
-Cantoni possono istituire organizzazioni di informazione e consulenza al pubblico. La
-Confederazione può sostenere i Cantoni e le organizzazioni private nelle loro attività
-di informazione e di consulenza.
-Art. 11
 
 Formazione e perfezionamento
 
@@ -586,6 +587,10 @@ accordati solo a titolo eccezionale. Sono esclusi aiuti retroattivi.
 
 tabili. Qualora sia conseguito un utile, gli aiuti finanziari devono essere rimborsati
 secondo i profitti conseguiti.
+3 Per gli aiuti finanziari di cui agli articoli 12 capoverso 2 e 13 sono considerati costi
+
+computabili i maggiori costi non ammortizzabili rispetto ai costi delle tecniche
+convenzionali e, per i risanamenti energetici degli edifici, gli investimenti supple-
 
 8
 
@@ -593,19 +598,16 @@ secondo i profitti conseguiti.
 
 Legge
 
-3 Per gli aiuti finanziari di cui agli articoli 12 capoverso 2 e 13 sono considerati costi
-
-computabili i maggiori costi non ammortizzabili rispetto ai costi delle tecniche
-convenzionali e, per i risanamenti energetici degli edifici, gli investimenti supplementari rispetto ai costi delle tecniche convenzionali.18 Per gli altri aiuti finanziari
+mentari rispetto ai costi delle tecniche convenzionali.17 Per gli altri aiuti finanziari
 sono computabili le spese effettive assolutamente necessarie all’adempimento del
 compito.
 4 Eccezionalmente, gli aiuti finanziari di cui al capoverso 2 possono essere aumentati
 al 60 per cento dei costi computabili. L’eccezione è determinata dalla qualità del
 progetto, dall’interesse particolare della Confederazione e dalla situazione finanziaria
 del beneficiario dell’aiuto.
-5 ...19
+5 ...18
 
-Art. 14a20
+Art. 14a19
 
 Contributi globali per i programmi di cui agli articoli 10 e 11
 
@@ -625,7 +627,7 @@ le condizioni e i criteri per il versamento dei contributi globali.
 
 Art. 15
 
-Contributi globali per i programmi di cui all’articolo 1321
+Contributi globali per i programmi di cui all’articolo 1320
 
 1 Per influire sull’impiego dell’energia e promuovere il recupero del calore residuo
 
@@ -645,10 +647,13 @@ tale credito e l’efficacia del programma promozionale del Cantone.
 
 cia e le ripercussioni del programma realizzato come pure l’impiego dei mezzi
 finanziari messi loro a disposizione.
+5 I mezzi finanziari non utilizzati nel corso dell’anno devono essere rimborsati alla
+Confederazione. Invece del rimborso, l’Ufficio federale può autorizzarne il riporto sul
+programma da realizzare nell’anno successivo.
+17
 18
 19
 20
-21
 
 Nuovo testo giusta il n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5065; FF 2009 4623).
@@ -665,11 +670,7 @@ Nuovo testo giusta il n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011
 
 Energia
 
-5 I mezzi finanziari non utilizzati nel corso dell’anno devono essere rimborsati alla
-Confederazione. Invece del rimborso, l’Ufficio federale può autorizzarne il riporto sul
-programma da realizzare nell’anno successivo.
-
-Art. 15a22
+Art. 15a21
 
 Garanzie contro i rischi
 
@@ -681,24 +682,24 @@ lo sfruttamento della geotermia.
 2 Il Consiglio disciplina i dettagli. Può segnatamente imporre esigenze minime agli
 
 impianti per lo sfruttamento della geotermia secondo il capoverso 1.
-Art. 15abis23
+Art. 15abis22
 
 Indennizzo del concessionario
 
 1 D’intesa con l’Ufficio federale dell’ambiente e il Cantone interessato e sentito il
 
-concessionario, la società nazionale di rete rimborsa a quest’ultimo i costi dei provvedimenti di cui all’articolo 83a della legge federale del 24 gennaio 199124 sulla
-protezione delle acque o all’articolo 10 della legge federale del 21 giugno 199125 sulla
+concessionario, la società nazionale di rete rimborsa a quest’ultimo i costi dei provvedimenti di cui all’articolo 83a della legge federale del 24 gennaio 199123 sulla
+protezione delle acque o all’articolo 10 della legge federale del 21 giugno 199124 sulla
 pesca.
 2 Il Consiglio federale disciplina i dettagli.
 
-Art.15b26
+Art.15b25
 
 Supplementi sui costi di trasporto delle reti ad alta tensione
 
 1 La società nazionale di rete riscuote un supplemento sui costi di trasporto delle reti
 
-ad alta tensione per finanziare:27
+ad alta tensione per finanziare:26
 a.
 
 i costi, non coperti dai prezzi di mercato, dei gestori di rete per il ritiro di
@@ -712,18 +713,23 @@ c.
 
 le perdite da fideiussione secondo l’articolo 15a capoverso 1;
 
-d.28 l’indennizzo del concessionario secondo l’articolo 15abis.
+d.27 l’indennizzo del concessionario secondo l’articolo 15abis.
 2 La società di rete può traslare il supplemento sui gestori delle reti subalterne. Questi
 
 possono a loro volta traslarlo sui consumatori finali.
+3 Per i consumatori finali i cui costi per l’elettricità superano il 10 per cento del plus-
 
+valore lordo, il supplemento 1 può ammontare al massimo al 3 per cento dei costi
+dell’elettricità. Nei casi di rigore, il Consiglio federale può prevedere una percentuale
+massima anche per altri consumatori finali che a causa del supplemento risultassero
+considerevolmente menomati nella loro competitività.
+21
 22
 23
 24
 25
 26
 27
-28
 
 10
 
@@ -744,25 +750,19 @@ Introdotta dal n. II 2 della LF dell'11 dic. 2009 (Rinaturazione), in vigore dal
 
 Legge
 
-3 Per i consumatori finali i cui costi per l’elettricità superano il 10 per cento del plus-
-
-valore lordo, il supplemento 1 può ammontare al massimo al 3 per cento dei costi
-dell’elettricità. Nei casi di rigore, il Consiglio federale può prevedere una percentuale
-massima anche per altri consumatori finali che a causa del supplemento risultassero
-considerevolmente menomati nella loro competitività.
 4 La somma dei supplementi non può superare 1 centesimo per kWh sul consumo
 finale per anno; al massimo 0,1 centesimi di tale somma sono riservati all’indennizzo
 del concessionario secondo l’articolo 15abis. La somma delle fideiussioni in corso e
 delle perdite da fideiussione traslate sui costi di trasporto delle reti ad alta tensione
 non può superare i 150 milioni di franchi. Il Consiglio federale fissa il supplemento in
-modo graduale tenendo conto dell’economicità e del potenziale delle tecnologie.29
+modo graduale tenendo conto dell’economicità e del potenziale delle tecnologie.28
 5 Con i supplementi la società di rete può istituire un fondo alimentato in funzione dei
 
 bisogni.
 
-Capitolo 4a:30 Convenzioni internazionali
+Capitolo 4a:29 Convenzioni internazionali
 Art. 15c
-Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 1997 31
+Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 1997 30
 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
 concludere convenzioni internazionali che rientrano nel campo d’applicazione della
 presente legge.
@@ -786,9 +786,18 @@ Compiti affidati a organizzazioni dell’economia
 
 seguenti compiti:
 
+28
 29
 30
-31
+
+a.
+
+convenire indicazioni uniformi e comparabili del consumo energetico di
+impianti, veicoli e apparecchi prodotti in serie (art. 8 cpv. 1 lett. a);
+
+b.
+
+convenire procedure di omologazione energetica (art. 8 cpv. 1 lett. b);
 
 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5061; FF 2009 969 995, 2010 305). Vedi l'art. 28c della presente L.
@@ -802,23 +811,8 @@ RS 172.010
 
 Energia
 
-a.
-
-convenire indicazioni uniformi e comparabili del consumo energetico di
-impianti, veicoli e apparecchi prodotti in serie (art. 8 cpv. 1 lett. a);
-
-b.
-
-convenire procedure di omologazione energetica (art. 8 cpv. 1 lett. b);
-
-c.
-
-convenire valori mirati di consumo per ridurre il consumo energetico specifico di impianti, veicoli e apparecchi prodotti in serie (art. 8 cpv. 1);
-
-d.
-
-attuare strumenti economici (art. 8 cpv. 4);
-
+c.31 convenire valori mirati di consumo per ridurre il consumo energetico specifico di impianti, veicoli e apparecchi prodotti in serie (art. 8 cpv. 2 lett. a);
+d.32 attuare strumenti economici (art. 8 cpv. 2 lett. b);
 e.
 
 convenire e realizzare programmi per promuovere l’impiego parsimonioso e
@@ -871,16 +865,23 @@ Esecuzione da parte dei Cantoni
 
 1 I Cantoni eseguono i provvedimenti di cui agli articoli 6 e 9; a tal fine sono sostenuti
 
-dalla Confederazione. 32 Se una legge federale attribuisce a un’autorità federale
+dalla Confederazione. 33 Se una legge federale attribuisce a un’autorità federale
 l’esecuzione in un ambito specifico, questa autorità esegue anche le corrispondenti
 disposizioni della presente legge.
 2 I Cantoni informano regolarmente il Dipartimento sui loro provvedimenti d’ese-
 
 cuzione.
+
+31
 32
+33
 
 12
 
+Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
+(RU 2012 3231; FF 2011 2215).
+Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
+(RU 2012 3231; FF 2011 2215).
 Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 
@@ -901,7 +902,7 @@ sente legge hanno contribuito a raggiungere gli obiettivi menzionati nell’arti
 sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungimento degli
 obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
 essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
-necessari.33
+necessari.34
 Art. 21
 
 Obbligo di informare
@@ -946,7 +947,7 @@ una tassa. Il Consiglio federale ne determina l’ammontare.
 
 capoverso 1 sono esenti da tasse.
 
-33
+34
 
 Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
@@ -964,9 +965,9 @@ Protezione giuridica
 
 1 La procedura di ricorso e la protezione giuridica sono rette dalle disposizioni gene-
 
-rali sull’amministrazione della giustizia federale.34
+rali sull’amministrazione della giustizia federale.35
 1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a) sono
-giudicate dalla Commissione dell’energia elettrica.35
+giudicate dalla Commissione dell’energia elettrica.36
 2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
 
 (art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
@@ -988,7 +989,7 @@ della geotermia o degli idrocarburi o al recupero del calore residuo, i Cantoni 
 procedere a espropriazioni o delegare questo diritto a terzi.
 2 Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale
 
-del 20 giugno 193036 sull’espropriazione. Essi prevedono che:
+del 20 giugno 193037 sull’espropriazione. Essi prevedono che:
 a.
 
 il Governo cantonale decide in merito a opposizioni rimaste controverse;
@@ -1002,9 +1003,9 @@ dall’espropriazione.
 
 Cantoni è applicabile la legislazione federale in materia di espropriazione.
 
-34
 35
 36
+37
 
 14
 
@@ -1018,7 +1019,7 @@ RS 711
 
 Legge
 
-Capitolo 7:37 Disposizione penale
+Capitolo 7:38 Disposizione penale
 Art. 28
 1 Chiunque, intenzionalmente:
 
@@ -1026,7 +1027,7 @@ a.
 
 viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 8);
 
-abis. 38 viola le prescrizioni concernenti la caratterizzazione dell’elettricità
+abis. 39 viola le prescrizioni concernenti la caratterizzazione dell’elettricità
 (art. 5bis);
 b.
 
@@ -1042,18 +1043,18 @@ dichiarata punibile oppure contravviene a una decisione che gli è stata notific
 2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
 3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
 
-alla legge federale del 22 marzo 197439 sul diritto penale amministrativo. L’autorità
+alla legge federale del 22 marzo 197440 sul diritto penale amministrativo. L’autorità
 competente è l’Ufficio federale.
 
 Capitolo 8: Disposizioni finali
-Art. 28a40
+Art. 28a41
 
 Disposizioni transitorie della modifica del 23 marzo 2007
 
 1 Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per
 
 il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili, le
-condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199841 si
+condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199842 si
 applicano alle centrali idroelettriche sino al 31 dicembre 2035 e a tutti gli altri
 impianti sino al 31 dicembre 2025.
 2 Per quanto concerne i contratti secondo il capoverso 1 che regolano il ritiro di elet-
@@ -1062,12 +1063,12 @@ tricità proveniente da centrali idroelettriche, la Commissione dell’energia e
 può, nel singolo caso, ridurre adeguatamente la rimunerazione se tra il prezzo di
 ripresa e i costi di produzione vi è una sproporzione evidente.
 
-37
-
 38
+
 39
 40
 41
+42
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
 chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della
@@ -1082,7 +1083,7 @@ RU 1999 197
 15
 
 730.0
-Art. 28b42
+Art. 28b43
 
 Energia
 
@@ -1090,28 +1091,28 @@ Disposizioni transitorie della modifica del 18 giugno 2010
 
 1 Fino alla fine del 2012, la somma dei supplementi secondo l’articolo 15b capoverso
 
-4 ammonta al massimo a 0,7 centesimi per kWh.43
+4 ammonta al massimo a 0,7 centesimi per kWh.44
 2 Il Consiglio federale sottopone all’Assemblea federale entro il 30 giugno 2012 un
 
 rapporto sul potenziale raggiunto e futuro dei singoli settori della produzione di
 elettricità da energie rinnovabili.
-Art. 28c44
+Art. 28c45
 
 Coordinamento con la modifica dell’11 dicembre 2009
 della legge federale del 24 gennaio 1991 sulla protezione delle acque
 (cifra II n. 2)
 
 Indipendentemente dal fatto che entri prima in vigore la modifica dell’11 dicembre
-200945 della legge federale del 24 gennaio 199146 sulla protezione delle acque (cifra
+200946 della legge federale del 24 gennaio 199147 sulla protezione delle acque (cifra
 II n. 2) o la presente modifica, alla seconda di queste entrate in vigore o in caso di
 entrata in vigore simultanea delle due leggi gli articoli qui appresso avranno il
 seguente tenore:
-...47
+...48
 Art. 29
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 14 dicembre 199048 sull’impiego parsimonioso e razionale
+Il decreto federale del 14 dicembre 199049 sull’impiego parsimonioso e razionale
 dell’energia è abrogato.
 Art. 30
 
@@ -1120,10 +1121,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:49 1° gennaio 1999
+Data dell’entrata in vigore:50 1° gennaio 1999
 L’art. 15 entra in vigore il 1° gennaio 2000.
 
-42
 43
 44
 45
@@ -1131,6 +1131,7 @@ L’art. 15 entra in vigore il 1° gennaio 2000.
 47
 48
 49
+50
 
 16
 
@@ -1143,4 +1144,4 @@ RU 2010 4285
 RS 814.20
 La mod. può essere consultata alla RU 2010 5061 n. I 2.
 [RU 1991 1018]
-DCF del 7 dic. 1998.
+DCF del 7 dic. 1998
