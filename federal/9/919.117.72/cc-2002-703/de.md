@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120101-de-pdf-a.pdf"
+version: "2012-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Januar 2012)
+vom 30. Oktober 2002 (Stand am 1. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -435,7 +435,137 @@ Landwirtschaft
 Anhang 110
 (Art. 10)
 
-A. …
+A. Branchenorganisation Interprofession du Gruyère
+1. Markierung
+Anlässlich der Produktion muss jeder Käselaib auf seinem Umfang (järbseitig) mit
+einer Markierung versehen werden, bestehend mindestens aus der Zulassungsnummer des Produktionsstandortes sowie aus der Bezeichnung «Gruyère» oder «Gruyère
+d’alpage».
+2. Sanktionssystem
+2.1 Hersteller von Gruyère AOC, die Nichtmitglieder der Interprofession du Gruyère sind und die Anforderungen des Pflichtenheftes des Gruyère AOC in Bezug auf
+Wassergehalt, Fettgehalt oder Taxation nicht erfüllen, haben Beträge gemäss der
+nachfolgenden Tabelle zu bezahlen.
+Fr./100 kg
+
+Mittlerer Wassergehalt der Posten über dem Maximum (in g/kg Käse)
+370 g/kg–374 g/kg
+375 g/kg–379 g/kg
++379 g/kg
+
+25.–
+40.–
+70.–
+
+Mittlerer Fettgehalt der Posten ausserhalb der Grenze
+450 g/kg–464 g/kg
+465 g/kg–479 g/kg
+480 g/kg–489 g/kg
+
+60.–
+40.–
+20.–
+
+Taxation
+17.5 Punkte
+17.0 Punkte
+16.5 Punkte
+
+75.–
+150.–
+225.–
+
+2.2 Hersteller von Gruyère AOC, die Nichtmitglieder der Interprofession du Gruyère sind und deren Posten die Anforderungen des Pflichtenheftes des Gruyère AOC
+im Durchschnitt eines Halbjahres (gewichteter Durchschnitt) in Bezug auf Wassergehalt, Fettgehalt oder Salzgehalt nicht erfüllen, haben Beträge gemäss der nachfolgenden Tabelle zu bezahlen.
+Kriterien:
+
+10
+
+8
+
+a.
+
+Wassergehalt unter 345 g/kg
+
+b.
+
+Fettgehalt in der Trockenmasse über 530 g/kg
+
+Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
+31. Aug. 2011 (AS 2011 4347), Ziff. II der V vom 26. Okt. 2011 (AS 2011 5481) und
+Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3471).
+
+Branchen- und Produzentenorganisationen
+
+c.
+
+Salzgehalt unter 11 g/kg
+
+d.
+
+Salzgehalt über 17 g/kg
+
+919.117.72
+
+Fr./100 kg
+auf der Produktion
+des Semesters
+
+In zwei aufeinander folgenden Semestern ist mindestens ein Kriterium
+nach den Buchstaben a–d erfüllt
+
+5.–
+
+In drei aufeinander folgenden Semestern ist mindestens ein Kriterium
+nach den Buchstaben a–d erfüllt
+
+10.–
+
+In vier aufeinander folgenden Semestern ist mindestens ein Kriterium
+nach den Buchstaben a–d erfüllt.
+
+20.–
+
+2.3 Die Beträge sind von der Interprofession du Gruyère einzuziehen.
+2.4 Nach Abzug der Kosten für das Inkasso sind die Beträge dem Bund zu überweisen.
+3. Informationen über den in Gruyère-Käsereien hergestellten anderen Käse
+Im Fall eines Rechtsverfahrens melden die Gruyère-Hersteller der Interprofession du
+Gruyère auf Anfrage die Mengen an anderem hergestelltem Käse, den Namen des
+Käufers und die Bezeichnung des Produkts.
+4. Weitergabe von Daten
+4.1 Die TSM Treuhand GmbH übermittelt der Interprofession du Gruyère auf
+Anfrage folgende Daten von jedem Betrieb, der Gruyère AOC oder «übrige Hartkäse vollfett» gemäss Produkteliste der Administrationsstelle Milchbeihilfen herstellt:
+a.
+
+die Adressen der Hersteller und, falls vorhanden, der Affineure;
+
+b.
+
+die hergestellte Menge Gruyère AOC (Grüngewicht) und Anzahl Laibe;
+
+c.
+
+die zu Gruyère AOC verarbeitete Milchmenge;
+
+d.
+
+die hergestellte Menge «übrige Hartkäse vollfett» mit einem Laibgewicht
+von 15–62 Kilogramm (Grüngewicht) und Anzahl Laibe;
+
+e.
+
+die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von 15–62 Kilogramm verarbeitete Milchmenge.
+
+4.2 Die Interprofession du Gruyère kann den regionalen milchwirtschaftlichen
+Beratungsdiensten und der Agroscope Liebefeld-Posieux die nötigen Daten und
+Ergebnisse von Analysen weiterleiten.
+5. Geltungsdauer
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
+
+9
+
+919.117.72
+
+Landwirtschaft
+
 B. Branchenorganisation Milch
 1. Geltungsbereich
 Die Bestimmungen über Standardverträge gelten für Milchproduzentinnen, Milchproduzenten, Produzentenorganisationen, Produzentengemeinschaften, Milchhändler
@@ -469,28 +599,9 @@ vom 29. April 199813 (LwG) der Milchproduzentinnen und Milchproduzenten mit
 einem Milchverwerter, einer Produzentenorganisation oder einer Produzentengemeinschaft müssen:
 a.
 
-10
-
-11
-12
-13
-
-8
-
 schriftlich abgeschlossen werden; und
 
-Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
-31. Aug. 2011 (AS 2011 4347) und Ziff. II der V vom 26. Okt. 2011, in Kraft seit
-1. Jan. 2012 (AS 2011 5481).
-[AS 2004 4915, 2006 895, 2008 373]
-SR 910.91
-SR 910.1
-
-Branchen- und Produzentenorganisationen
-
 b.
-
-919.117.72
 
 die Milchmenge in die folgenden Segmente unterteilen:
 Segment
@@ -513,6 +624,21 @@ C
 3.2 Milchverwerter müssen mit den Milchhändlern, Produzentenorganisationen und
 Produzentengemeinschaften einen schriftlichen Vertrag abschliessen. Der Vertrag
 muss:
+
+11
+12
+13
+
+10
+
+[AS 2004 4915, 2006 895, 2008 373]
+SR 910.91
+SR 910.1
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
+
 a.
 
 eine Vereinbarung über Milchmenge und Milchpreise enthalten; und
@@ -549,13 +675,6 @@ Jede Vertragspartei mit einer jährlich vereinbarten Milchmenge von mehr als
 des folgenden ersten Quartalsmonats, die für die einzelnen Segmente vertraglich
 vereinbarten Milchmengen melden. Die Bestimmungen von Artikel 43 Absatz 3
 LwG bleiben vorbehalten.
-
-9
-
-919.117.72
-
-Landwirtschaft
-
 6. Informationspflichten
 6.1 Der Milchverwerter muss den Milchverkäufer auf Anfrage darüber informieren,
 in welchen Segmenten und zu welchen Produkten seine gelieferte Milch verarbeitet
@@ -567,6 +686,13 @@ wie viel Milch er je Segment an die verschiedenen Milchkäufer geliefert hat.
 7. Umsetzung
 Die Bestimmungen über Milchkaufverträge müssen bei neuen Verträgen umgehend
 und bei bestehenden Verträgen auf den nächstmöglichen Kündigungstermin umgesetzt werden.
+
+11
+
+919.117.72
+
+Landwirtschaft
+
 8. Sanktionssystem
 8.1 Vertragsparteien, welche die Meldepflicht nach Ziffer 5 nicht einhalten, werden
 je ausgebliebene Meldung mit einer schriftlichen Mahnung aufgefordert, der Meldepflicht innerhalb folgender Fristen nachzukommen und folgende Beträge zu bezahlen:
@@ -604,7 +730,7 @@ pro Kilogramm Milch bezogen auf die betroffene Menge.
 Die Pflicht zur Einhaltung der Bestimmungen für Nichtmitglieder gilt bis zum
 30. April 2013.
 
-10
+12
 
 Branchen- und Produzentenorganisationen
 
@@ -662,10 +788,11 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
 Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
 25. Febr. 2009 (AS 2009 883), vom 18. Nov. 2009 (AS 2009 5883), vom 25. Mai 2011
-(AS 2011 2417), vom 31. Aug. 2011 (AS 2011 4347) und Ziff. II der V vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5481).
+(AS 2011 2417), vom 31. Aug. 2011 (AS 2011 4347), Ziff. II der V vom 26. Okt. 2011
+(AS 2011 5481) und Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3471).
 
-11
+13
 
 919.117.72
 
@@ -719,7 +846,7 @@ Schweizer Ei gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsv
 
 15
 
-12
+14
 
 [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
 Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
@@ -789,7 +916,7 @@ e.
 die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von mehr als
 70 Kilogramm verarbeitete Milchmenge;
 
-13
+15
 
 919.117.72
 
@@ -857,7 +984,7 @@ die zu «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
-14
+16
 
 Branchen- und Produzentenorganisationen
 
@@ -886,29 +1013,30 @@ H. …
 I. Branchenverband Schweizer Reben und Weine
 1. Höhe der Beiträge
 1.1 Produzenten, die Nichtmitglieder sind, müssen pro Quadratmeter im Rebbaukataster eingetragener Fläche einen Jahresbeitrag von 0,455 Rappen an den Branchenverband Schweizer Reben und Weine als Branchenorganisation nach Artikel 2
-Absatz 2 leisten. Massgebend ist die im Jahr 2009 im Rebbaukataster eingetragene
-Fläche.
+Absatz 2 leisten. Der Einzug des Jahresbeitrags basiert auf die im Rebbaukataster
+eingetragene Fläche des dem Einzug vorangehenden Jahres.
 1.2 Einkellerer, die Nichtmitglieder sind, müssen pro Kilogramm eingekellerter
 Trauben einen Jahresbeitrag von 0,55 Rappen an den Branchenverband Schweizer
-Reben und Weine als Branchenorganisation nach Artikel 2 Absatz 2 leisten. Mass-
-
-15
+Reben und Weine als Branchenorganisation nach Artikel 2 Absatz 2 leisten. Der
+Einzug des Jahresbeitrags basiert auf der nach Artikel 29 Absatz 6 der Weinverord17
 
 919.117.72
 
 Landwirtschaft
 
-gebend ist die für das Jahr 2009 eingereichte Einkellerungsmeldung gemäss Artikel 29 Absatz 6 der Weinverordnung vom 14. November 200716.
+nung vom 14. November 200716 eingereichten Einkellerungsmeldung des dem
+Einzug vorangehenden Jahres.
 1.3 Die Nichtmitglieder sind von der Beitragspflicht befreit, wenn der Kanton, eine
-Branchenorganisation oder eine kantonale Organisation bei allen Akteuren Förderbeiträge erhebt und die Beiträge der Nichtmitglieder selber leistet.
+Branchenorganisation oder eine kantonale Organisation bei allen Akteuren Förderbeiträge gemäss seinen eigenen Bestimmungen erhebt und die Beiträge der Nichtmitglieder selber leistet.
 1.4 Der Branchenverband Schweizer Reben und Weine kann die Beitragserhebung
-an die kantonalen oder überkantonalen Branchenorganisationen, die dem Branchenverband Schweizer Reben und Weine angeschlossen sind, delegieren.
-1.5 Produzenten, die eine Gesamtfläche von 400 m2 oder weniger bewirtschaften,
-und Einkellerer, die eine Gesamttraubenmenge von 500 kg oder weniger verarbeiten, sind von der Beitragszahlungspflicht nach den Ziffern 1.1 und 1.2 befreit.
+an die kantonalen oder überkantonalen Branchenorganisationen, die dem Branchenverband Schweizer Reben und Weine angeschlossen sind, delegieren. Diese können
+eine Organisation oder einen Treuhänder mit der Beitragserhebung beauftragen.
+1.5 Sofern der Jahresbeitrag nach den Ziffern 1.1 und 1.2 weniger als 10 Franken
+beträgt, wird auf die Beitragserhebung bei Nichtmitgliedern verzichtet.
 2. Selbsthilfemassnahme
-Der gemäss Ziffer 1 zu leistende Beitrag darf nur für die Werbekampagne des Jahres
-2011 zur Förderung von Schweizer Wein eingesetzt werden. Die nach Ablauf des
-Jahres 2011 nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf neue Rechnung vorgetragen werden.
+Der nach Ziffer 1 zu leistende Beitrag darf nur für die Werbekampagne der Jahre
+2012, 2013 und 2014 zur Förderung von Schweizer Wein eingesetzt werden. Die
+nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf neue Rechnung vorgetragen werden.
 3. Weitergabe von Daten
 3.1 Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen
 Stellen übermitteln dem Branchenverband Schweizer Reben und Weine oder den
@@ -921,10 +1049,10 @@ kantonalen oder überkantonalen Branchenverbänden, die dem Branchenverband
 Schweizer Reben und Weine angeschlossen sind, auf Anfrage die Adressen der
 Produzenten und Einkellerer.
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2014.
 
 16
 
-16
+18
 
 SR 916.140
