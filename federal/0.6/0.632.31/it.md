@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2012-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120322/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120322-it-pdf-a.pdf"
+version: "2012-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120702/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120702-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20013
 Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 Entrata in vigore 1° giugno 2002
 
-(Stato 22 marzo 2012)
+(Stato 2 luglio 2012)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
@@ -1696,7 +1696,8 @@ Cioccolata e altre preparazioni alimentari contenenti cacao
 Nuovo testo giusta la Dec. del Consiglio n. 4/2011 del 7 giu. 2011, entrata
 in vigore per la Svizzera il 7 giu. 2011 (RU 2012 1235).
 Nota relativa alle voci del SA 0711, 2001, 2004: il granturco dolce menzionato sotto
-queste voci nella parte I dell’allegato C non include i miscugli di granturco con altri prodotti delle stesse voci. Tali miscugli sono elencati nella parte III dell’allegato C.
+queste voci nella parte I dell’all. C non include i miscugli di granturco con altri prodotti
+delle stesse voci. Tali miscugli sono elencati nella parte III dell’all. C.
 
 0.632.31
 
@@ -4373,83 +4374,444 @@ certificati, autorizzazioni e marchi rilasciati da organismi di valutazione dell
 
 Ordinamento tariffale AELS
 
-Allegato E – Appendice 1
+Allegato E – Appendice 125
 
 Legislazione
 Sezione 1 (riconoscimento della conformità delle legislazioni)
 A. Atti legislativi applicabili agli Stati dell’AELS parti allo SEE:
 Disposizioni nazionali adottate in conformità ai testi legislativi sottoelencati, come
-integrati nell’Accordo SEE25:
+integrati nell’Accordo SEE:
 1. Testi di base
-–
-
-Direttiva 66/402/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di cereali (GU L 125 dell’11.7.1966,
-pag. 2309/66), modificata da ultimo dalla direttiva 96/72/CE (GU L 304 del
-27.11.1996, pag. 10).
-
-–
-
-Direttiva 70/457/CEE del Consiglio, del 29 settembre 1970, relativa al catalogo comune delle varietà delle specie di piante agricole (GU L 225 del
-12.10.1970, pag. 1), modificata da ultimo dall’Atto di adesione del 1994.
-
-2. Testi di applicazione26
 
 25
-26
 
 60
 
 –
 
-Direttiva 72/180/CEE della Commissione, del 14 aprile 1972, concernente la
-fissazione dei caratteri e delle condizioni minime per l’esame delle varietà
-delle specie delle piante agricole (GU L 108 dell’8.5.1972, pag. 8).
+Direttiva 66/402/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di cereali (GU L 125 dell’11.7.1966, pag.
+2309/66), modificata da ultimo dalla direttiva 2009/74/CE (GU L 166 del
+27.6.2009, pag. 40–70 corretta dalla GU L 154 del 19.6.2010, pag. 31).
 
 –
 
-Direttiva 74/268/CEE della Commissione, del 2 maggio 1974, che fissa le
-condizioni particolari sulla presenza di Avena fatua nelle sementi di piante
-foraggere e di cereali (GU L 141 del 24.5.1974, pag. 19), modificata da ultimo dalla direttiva 78/511/CEE della Commissione (GU L 157 del
-15.6.1978, pag. 34).
+Direttiva 2002/53/CE del Consiglio, del 13 giugno 2002, relativa al catalogo
+comune delle varietà delle specie di piante agricole (GU L 193 del
+20.7.2002, pag. 1–11), modificata da ultimo dalla decisione 2007/329/CE
+(GU L 122 dell’11.5.2007, pag. 59).
 
 –
 
-Decisione 80/755/CEE della Commissione, del 17 luglio 1980, che autorizza
-l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-cereali (GU L 207 del 9.8.1980, pag. 37), modificata da ultimo dalla decisione 81/109/CEE della Commissione (GU L 64 dell’11.3.1981, pag. 13).
+Direttiva 2002/54/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di barbabietole (GU L 193 del 20.7.2002,
+pag. 12–32), modificata da ultimo dalla direttiva 2004/117/CE (GU L 14 del
+18.1.2005, pag. 18–33).
 
 –
 
-Decisione 81/675/CEE della Commissione, del 28 luglio 1981, che constata
-che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai
-sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e
-70/458/CEE (GU L 246 del 29.8.1981, pag. 26), modificata da ultimo dalla
-decisione 86/563/CEE (GU L 327 del 22.11.1986, pag. 50).
+Direttiva 2002/55/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di ortaggi (GU L 193 del 20.7.2002, pag. 33–
+59), modificata da ultimo dalla direttiva 2009/74/CE (GU L 166 del
+27.6.2009, pag. 40–70 corretta dalla GU L 154 del 19.6.2010, pag. 31).
 
-FF 1992 IV 481
-Se del caso, solo per quanto riguarda le sementi di cereali.
+–
+
+Direttiva 2002/57/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di piante oleaginose e da fibra (GU L 193 del
+20.7.2002, pag. 74–97), modificata dalla direttiva 2009/74/CE (GU L 166
+del 27.6.2009, pag. 40–70 corretta dalla GU L 154 del 19.6.2010, pag. 31).
+
+–
+
+Direttiva 2003/90/CE della Commissione, del 6 ottobre 2003, che stabilisce
+modalità di applicazione dell’articolo 7 della direttiva 2002/53/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e
+le condizioni minime per l’esame di alcune varietà delle specie di piante
+agricole (GU L 254 dell’8.10.2003, pag. 7–10), modificata da ultimo dalla
+direttiva 2010/46/UE (GU L 169 del 3.7.2010, pag. 7–12).
+
+–
+
+Direttiva 2003/91/CE della Commissione, del 6 ottobre 2003, che stabilisce
+modalità di applicazione dell’articolo 7 della direttiva 2002/55/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e
+Nuovo testo giusta la Dec. n. 3/2012 del Consiglio del 2 lug. 2012, in vigore per la
+Svizzera dal 2 lug. 2012 (RU 2012 4873).
 
 AELS. Conv.
 
 0.632.31
 
-B. Atti legislativi applicabili alla Svizzera:27
-–
+le condizioni minime per l’esame di alcune varietà delle specie di ortaggi
+(GU L 254 dell’8.10.2003, pag. 11–13), modificata da ultimo dalla direttiva
+2010/46/UE (GU L 169 del 3.7.2010, pag. 7–12).
+2. Testi di applicazione26
 
-Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
-
-–
-
-Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (RU 1999 420).
+26
 
 –
 
-Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi
-(RU 1999 781).
+Decisione n. 80/755/CEE della Commissione, del 17 luglio 1980, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi
+di cereali (GU L 207 del 9.8.1980, pag. 37), modificata da ultimo dalla decisione n. 81/109/CEE della Commissione (GU L 64 dell’11.3.1981, pag. 13).
 
 –
 
-Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere e canapa (RU 1999 429).28
+Decisione n. 81/675/CEE della Commissione, del 28 luglio 1981, che constata che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE,
+69/208/CEE e 70/458/CEE (GU L 246 del 29.8.1981, pag. 26‒27), modificata da ultimo dalla decisione n. 86/563/CEE (GU L 327 del 22.11.1986,
+pag. 50).
+
+–
+
+Direttiva 89/14/CEE della Commissione, del 15 dicembre 1988, che determina i gruppi di varietà di bietole da coste e bietole da orto cui si riferiscono
+le condizioni previste in materia di isolamento delle colture dell’allegato I
+della direttiva 70/458/CEE, relativa alla commercializzazione delle sementi
+di ortaggi (GU L 8 dell’11.1.1989, pag. 9–10).
+
+–
+
+Decisione n. 89/374/CEE della Commissione, del 2 giugno 1989, concernente l’organizzazione di un esperimento temporaneo nel quadro della direttiva 66/402/CEE del Consiglio relativa alla commercializzazione delle
+sementi di cereali, al fine di stabilire le condizioni cui devono rispondere le
+colture e le sementi degli ibridi di segala (GU L 166 del 16.6.1989, pag. 66–
+67), modificata da ultimo dalla decisione n. 92/520/CEE (GU L 325
+dell’11.11.1992, pag. 25).
+
+–
+
+Decisione n. 89/540/CEE della Commissione, del 22 settembre 1989, relativa all’organizzazione di un esperimento temporaneo in materia di commercializzazione delle sementi e dei materiali di moltiplicazione (GU L 286 del
+4.10.1989, pag. 24–26).
+
+–
+
+Decisione n. 90/639/CEE della Commissione, del 12 novembre 1990, che
+stabilisce le denominazioni delle varietà derivate da varietà di specie di
+ortaggi elencate nella decisione 89/7/CEE della Commissione (GU L 348 del
+12.12.1990, pag. 1–59).
+
+–
+
+Decisione 2000/165/CE della Commissione, del 15 febbraio 2000, recante
+disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di taluni vegetali a norma
+delle direttive 66/401/CEE, 66/402/CEE, 66/403/CEE e 69/208/CEE del
+Consiglio (GU L 52 del 25.2.2000, pag. 41–43).
+
+–
+
+Decisione 2002/98/CE della Commissione, del 28 gennaio 2002, che prevede la commercializzazione temporanea delle sementi di talune specie che
+
+Se del caso, solo per quanto riguarda le sementi di cereali.
+
+61
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+non soddisfano i requisiti della direttiva 69/208/CEE del Consiglio (GU L 37
+del 7.2.2002, pag. 14–15).
+
+62
+
+–
+
+Regolamento (CE) n. 637/2009 della Commissione, del 22 luglio 2009, che
+stabilisce le modalità di applicazione per quanto riguarda l’ammissibilità
+delle denominazioni varietali delle specie di piante agricole e delle specie di
+ortaggi (GU L 191 del 23.7.2009, pag. 10–14).
+
+–
+
+Decisione 2001/897/CE della Commissione, del 12 dicembre 2001, recante
+disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di taluni vegetali a norma
+delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 66/403/CEE,
+68/193/CEE, 69/208/CEE, 70/458/CEE e 92/33/CEE del Consiglio (GU L
+331 del 15.12.2001, pag. 97–100).
+
+–
+
+Decisione 2002/756/CE della Commissione, del 16 settembre 2002, recante
+disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di taluni vegetali a norma
+delle direttive 66/401/CEE, 66/402/CEE, 68/193/CEE, 92/33/CEE,
+2002/54/CE, 2002/55/CE, 2002/56/CE e 2002/57/CE del Consiglio (GU L
+252 del 20.9.2002, pag. 33–36).
+
+–
+
+Decisione 2002/984/CE della Commissione, del 16 dicembre 2002, relativa
+al proseguimento di prove ed analisi comparative comunitarie sulle sementi
+e sui materiali di moltiplicazione di graminacee, Triticum aestivum, Vitis vinifera, Brassica napus e Allium ascalonicum a norma delle direttive
+66/401/CEE, 66/402/CEE, 68/193/CEE, 92/33/CEE, 2002/54/CE,
+2002/55/CE, 2002/56/CE e 2002/57/CE del Consiglio (GU L 341 del
+17.12.2002, pag. 70).
+
+–
+
+Decisione 2003/210/CE della Commissione, del 25 marzo 2003, che prevede
+la commercializzazione temporanea delle sementi di talune specie che non
+soddisfano i requisiti della direttiva 66/401/CEE del Consiglio (GU L 80 del
+27.3.2003, pag. 25–26).
+
+–
+
+Decisione 2003/244/CE della Commissione, del 4 aprile 2003, che prevede
+la commercializzazione temporanea delle sementi di Triticum aestivum che
+non soddisfano i requisiti della direttiva 66/402/CEE del Consiglio (GU L 89
+del 5.4.2003, pag. 39–40).
+
+–
+
+Decisione 2003/307/CE della Commissione, del 2 maggio 2003, che prevede
+la commercializzazione temporanea delle sementi di Lupinus angustifolius e
+Linum usitatissimum che non soddisfano i requisiti delle direttive
+66/401/CEE e 2002/57/CE del Consiglio (GU L 113 del 7.5.2003, pag. 5–7).
+
+–
+
+Decisione 2003/756/CE della Commissione, del 23 ottobre 2003, che prevede la commercializzazione temporanea di talune sementi delle specie Secale
+cereale e Triticum durum che non soddisfano i requisiti della direttiva
+66/402/CEE del Consiglio (GU L 275 del 25.10.2003, pag. 47–48).
+
+–
+
+Decisione 2003/795/CE della Commissione, del 10 novembre 2003, che
+prevede la commercializzazione temporanea delle sementi di Vicia faba L.
+
+AELS. Conv.
+
+0.632.31
+
+che non soddisfano i requisiti della direttiva 66/401/CEE del Consiglio (GU
+L 296 del 14.11.2003, pag. 32–33).
+–
+
+Decisione 2004/11/CE della Commissione, del 18 dicembre 2003, recante
+disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di talune piante agricole e
+ortaggi e della vite a norma delle direttive 66/401/CEE, 66/402/CEE,
+68/193/CEE, 92/33/CEE, 2002/54/CE, 2002/55/CE, 2002/56/CE e
+2002/57/CE del Consiglio negli anni 2004 e 2005 (GU L 3 del 7.1.2004,
+pag. 38–42).
+
+–
+
+Decisione 2004/57/CE della Commissione, del 23 dicembre 2003, relativa al
+proseguimento nel 2004 di prove ed analisi comparative comunitarie iniziate
+nel 2003 sulle sementi e sui materiali di moltiplicazione di graminacee, Triticum aestivum, Brassica napus e Allium ascalonicum a norma delle direttive 66/401/CEE, 66/402/CEE, 68/193/CEE, 92/33/CEE, 2002/54/CE,
+2002/55/CE, 2002/56/CE e 2002/57/CE del Consiglio (GU L 12 del
+17.1.2004, pag. 49).
+
+–
+
+Decisione 2004/287/CE della Commissione, del 24 marzo 2004, che prevede
+la commercializzazione temporanea di talune sementi delle specie Vicia faba
+e Glycine max L. che non soddisfano i requisiti, rispettivamente, delle direttive 66/401/CEE o 2002/57/CE del Consiglio (GU L 91 del 30.3.2004,
+pag. 56–57).
+
+–
+
+Decisione 2004/329/CE della Commissione, del 6 aprile 2004, che prevede
+la commercializzazione temporanea di talune sementi della specie Glycine
+max che non soddisfano i requisiti della direttiva 2002/57/CE del Consiglio
+(GU L 104 dell’8.4.2004, pag. 133–134).
+
+–
+
+Decisione 2004/130/CE della Commissione, del 30 gennaio 2004, che prevede la commercializzazione temporanea delle sementi di Vicia faba L. che
+non soddisfano i requisiti della direttiva 66/401/CEE del Consiglio (GU L 37
+del 10.2.2004, pag. 32–33), modificata da ultimo dalla decisione
+2004/164/CE (GU L 52 del 21.2.2004, pag. 77).
+
+–
+
+Decisione 2004/297/CE della Commissione, del 29 marzo 2004, che autorizza la Repubblica ceca, l’Estonia, la Lituania, l’Ungheria, la Polonia e la
+Slovacchia a differire l’applicazione di talune disposizioni delle direttive
+2002/53/CE e 2002/55/CE del Consiglio per quanto riguarda la commercializzazione delle sementi di determinate varietà (GU L 97 del 1.4.2004,
+pag. 66–67).
+
+–
+
+Decisione 2004/371/CE della Commissione, del 20 aprile 2004, relativa alle
+condizioni per l’immissione sul mercato di miscugli di sementi destinati ad
+essere utilizzati come piante foraggere (GU L 116 del 22.4.2004, pag. 39).
+
+–
+
+Decisione 2004/842/CE della Commissione, del 1° dicembre 2004, relativa
+alle norme di applicazione con cui gli Stati membri possono autorizzare la
+commercializzazione di sementi appartenenti a varietà per le quali sia stata
+presentata una domanda di iscrizione nel catalogo nazionale delle varietà
+
+63
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+delle specie di piante agricole o delle specie di ortaggi (GU L 362 del
+9.12.2004, pag. 21–27).
+
+64
+
+–
+
+Decisione 2004/893/CE della Commissione, del 20 dicembre 2004, che prevede la commercializzazione temporanea di talune sementi della specie
+Secale cereale che non soddisfano i requisiti della direttiva 66/402/CEE del
+Consiglio (GU L 375 del 23.12.2004, pag. 31–32).
+
+–
+
+Decisione 2004/894/CE della Commissione, del 20 dicembre 2004, che prevede la commercializzazione temporanea delle sementi della specie Triticum
+aestivum che non soddisfano i requisiti della direttiva 66/402/CEE del Consiglio (GU L 375 del 23.12.2004, pag. 33–34).
+
+–
+
+Decisione 2005/5/CE della Commissione, del 27 dicembre 2004, recante
+disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di alcune specie di piante
+agricole e di ortaggi nonché della vite a norma delle direttive 66/401/CEE,
+66/402/CEE, 68/193/CEE, 92/33/CEE, 2002/54/CE, 2002/55/CE,
+2002/56/CE e 2002/57/CE del Consiglio per gli anni 2005–2009 (GU L 2 del
+5.1.2005, pag. 12–16), modificata da ultimo dalla decisione 2007/852/CE
+(GU L 335 del 20.12.2007, pag. 57).
+
+–
+
+Decisione 2005/114/CE della Commissione, del 7 febbraio 2005, relativa al
+proseguimento nel 2005 delle prove ed analisi comparative comunitarie sulle
+sementi e sui materiali di moltiplicazione di graminacee, Medicago sativa L.
+e Beta a norma delle direttive 66/401/CEE e 2002/54/CE del Consiglio, iniziate nel 2004 (GU L 36 del 9.2.2005, pag. 8).
+
+–
+
+Decisione 2005/310/CE della Commissione, del 15 aprile 2005, che prevede
+la commercializzazione temporanea di determinate sementi della specie
+Glycine max che non soddisfano le condizioni poste dalla direttiva
+2002/57/CE del Consiglio (GU L 99 del 19.4.2005, pag. 13–14).
+
+–
+
+Decisione 2005/435/CE della Commissione, del 9 giugno 2005, che prevede
+la commercializzazione temporanea di talune sementi delle specie Pisum
+sativum, Vicia faba e Linum usitatissimum che non soddisfano i requisiti,
+rispettivamente, delle direttive 66/401/CEE del Consiglio o 2002/57/CE del
+Consiglio (GU L 151 del 14.6.2005, pag. 23–25).
+
+–
+
+Decisione 2005/841/CE della Commissione, del 28 novembre 2005, che
+prevede la commercializzazione temporanea di talune sementi di Triticum
+durum che non soddisfano i requisiti della direttiva 66/402/CEE del Consiglio (GU L 312 del 29.11.2005, pag. 65–66).
+
+–
+
+Decisione 2005/947/CE della Commissione, del 23 dicembre 2005, relativa
+alla prosecuzione nel 2006 delle prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di Agrostis spp., D. glomerata L., Festuca spp., Lolium spp., Phleum spp., Poa spp., comprese le
+miscele, e di Asparagus officinalis a norma delle direttive del Consiglio
+66/401/CEE e 2002/55/CE iniziate nel 2005 (GU L 342 del 24.12.2005,
+pag. 103).
+
+AELS. Conv.
+
+0.632.31
+
+–
+
+Direttiva 2006/47/CE della Commissione, del 23 maggio 2006, che fissa le
+condizioni particolari sulla presenza di Avena fatua nelle sementi di cereali
+(GU L 136 del 24.5.2006, pag. 18–20).
+
+–
+
+Decisione 2006/335/CE della Commissione, dell’8 maggio 2006, che autorizza la Repubblica di Polonia a vietare nel suo territorio l’impiego di sedici
+varietà di mais geneticamente modificato MON 810 elencate nel catalogo
+comune delle varietà delle specie di piante agricole, a norma della direttiva
+2002/53/CE del Consiglio (GU L 124 dell’11.5.2006, pag. 26–28).
+
+–
+
+Decisione 2006/338/CE della Commissione, dell’8 maggio 2006, che autorizza la Repubblica di Polonia a vietare sul proprio territorio l’impiego di
+alcune varietà di granturco iscritte al catalogo comune delle varietà delle
+specie di piante agricole in conformità della direttiva 2002/53/CE del Consiglio (GU L 125 del 12.5.2006, pag. 31–37).
+
+–
+
+Decisione 2006/934/CE della Commissione, del 14 dicembre 2006, relativa
+alla prosecuzione nel 2007 delle prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di Asparagus officinalis L. a
+norma della direttiva 2002/55/CE del Consiglio iniziate nel 2005 (GU L 355
+del 15.12.2006, pag. 104).
+
+–
+
+Decisione 2007/66/CE della Commissione, del 18 dicembre 2006, relativa
+all’organizzazione di un esperimento temporaneo riguardante l’aumento del
+peso massimo ammesso per un lotto di alcune sementi di piante foraggere a
+norma della direttiva 66/401/CEE del Consiglio (GU L 32 del 6.2.2007, pag.
+161‒163), modificata da ultimo dalla decisione 2010/667/UE (GU L 288 del
+5.11.2010, pag. 23).
+
+–
+
+Decisione 2007/853/CE della Commissione, del 13 dicembre 2007, relativa
+alla prosecuzione nel 2008 delle prove ed analisi comparative comunitarie
+sulle sementi e sui materiali di moltiplicazione di Asparagus officinalis a
+norma della direttiva 2002/55/CE del Consiglio iniziate nel 2005 (GU L 335
+del 20.12.2007, pag. 59).
+
+–
+
+Direttiva 2008/124/CE della Commissione, del 18 dicembre 2008, che limita
+la commercializzazione delle sementi di talune specie di piante foraggere,
+oleaginose e da fibra alle sementi ufficialmente certificate «sementi di base»
+o «sementi certificate» (GU L 340 del 19.12.2008, pag. 73–75).
+
+–
+
+Decisione 2009/109/CE della Commissione, del 9 febbraio 2009, riguardante
+l’organizzazione di un esperimento temporaneo che prevede alcune deroghe
+per la commercializzazione di miscugli di sementi destinati ad essere
+utilizzati come piante foraggere a norma della direttiva 66/401/CEE del
+Consiglio al fine di determinare se talune specie non elencate nelle direttive
+66/401/CEE, 66/402/CEE, 2002/55/CE o 2002/57/CE del Consiglio soddisfino i requisiti per essere incluse nell’articolo 2, paragrafo 1, punto A della
+direttiva 66/401/CEE (GU L 40 dell’11.2.2009, pag. 26–30).
+
+–
+
+Decisione 2010/468/CE della Commissione, del 27 agosto 2010, che prevede la commercializzazione temporanea di varietà di Avena strigosa
+Schreb. non incluse nel catalogo comune delle varietà delle specie di piante
+65
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+agricole o nei cataloghi nazionali delle varietà degli Stati membri (GU L 226
+del 28.8.2010, pag. 46–47), modificata da ultimo dalla decisione
+2011/43/UE (GU L 19 del 22.1.2011, pag. 19).
+–
+
+Decisione 2011/180/UE della Commissione, del 23 marzo 2011, che stabilisce le modalità d’applicazione della direttiva 2002/55/CE del Consiglio per
+quanto riguarda le condizioni alle quali è autorizzata la commercializzazione
+di piccoli imballaggi di miscugli di sementi standard di più varietà della stessa specie (GU L 78 del 24.3.2011, pag. 55–56).
+
+B. Atti legislativi applicabili alla Svizzera27:
+–
+
+Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il
+9 novembre 2011 (RU 2011 5227).
+
+–
+
+Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione, modificata da ultimo il
+25 maggio 2011 (RU 2011 2399).
+
+–
+
+Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU 2010 2763).
+
+–
+
+Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle
+varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012 (RU 2012
+2835).28
 
 Sezione 2 (riconoscimento reciproco dei certificati)
 A. Atti legislativi applicabili agli Stati dell’AELS parti allo SEE:
@@ -4458,154 +4820,227 @@ integrati nell’Accordo SEE:
 1. Testi di base
 –
 
-Direttiva 66/400/CEE, del 14 giugno 1966, relativa alla commercializzazione delle sementi di barbabietole (GU L 125 dell’11.7.1966, pag. 2290/66),
-modificata da ultimo dalla direttiva 96/72/CE del Consiglio (GU L 304 del
-27.11.1996, pag. 10).
-
-–
-
 Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU L 125
-dell’11.7.1966, pag. 2298/66), modificata da ultimo dalla direttiva del Consiglio 96/72/CE (GU L 304 del 27.11.1996, pag. 10).
+dell’11.7.1966, pag. 2298/2308), modificata da ultimo dalla direttiva della
+Commissione 2009/74/CE (GU L 166 del 27.6.2009, pag. 40–70 corretta
+dalla GU L 154 del 19.6.2010, pag. 31).
 
+2. Testi di applicazione29
 –
-
-Direttiva 69/208/CEE del Consiglio, del 30 giugno 1969, relativa alla commercializzazione delle sementi di piante oleaginose e da fibra (GU L 169 del
-10.7.1969, pag. 3), modificata da ultimo dalla direttiva del Consiglio
-96/72/CE (GU L 304 del 27.11.1996, pag. 10).
-
-2. Testi di applicazione 29
 
 27
 28
 29
 
-–
+66
 
-Direttiva 75/502/CEE della Commissione, del 25 luglio 1975, che limita la
-commercializzazione delle sementi di fienarola dei prati (Poa pratensis L.)
-alle sementi che sono state ufficialmente certificate «sementi di base» o
-«sementi certificate» (GU L 228 del 29.8.1975, pag. 26).
-
-–
-
-Decisione 81/675/CEE della Commissione, del 28 luglio 1981, che constata
-che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai
-sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e
-70/458/CEE del Consiglio (GU L 246 del 29.8.1981, pag. 26), modificata da
+Decisione n. 81/675/CEE della Commissione, del 28 luglio 1981, che constata che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE,
 Restano escluse le sementi delle varietà locali la cui commercializzazione è autorizzata in
 Svizzera.
-Se del caso, solo per quanto riguarda i cereali.
+Se del caso, solo per quanto riguarda le sementi di cereali.
 Se del caso, con l’esclusione delle sementi di cereali.
 
-61
+AELS. Conv.
 
 0.632.31
 
-Ordinamento tariffale AELS
-
-ultimo dalla decisione 86/563/CEE della Commissione (GU L 327 del
-22.11.1986, pag. 50).
+69/208/CEE e 70/458/CEE (GU L 246 del 29.8.1981, pag. 26‒27), modificata da ultimo dalla decisione n. 86/563/CEE (GU L 327 del 22.11.1986,
+pag. 50).
 –
 
 Direttiva 86/109/CEE della Commissione, del 27 febbraio 1986, che limita
 la commercializzazione delle sementi di talune specie di piante foraggere,
 oleaginose e da fibra alle sementi ufficialmente certificate «sementi di base»
-o «sementi certificate» (GU L 93 dell’8.4.1986, pag. 21), modificata da ultimo dalla direttiva 91/376/CEE della Commissione (GU L 203 del
-26.7.1991, pag. 108).
+o «sementi certificate» (GU L 93 dell’8.4.1986, pag. 21‒22), modificata da
+ultimo dalla direttiva 91/376/CEE (GU L 203 del 26.7.1991, pag. 108).
 
 –
 
-Decisione 87/309/CEE della Commissione, del 2 giugno 1987, che autorizza
-l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-alcune specie di piante foraggere (GU L 155 del 16.6.1987, pag. 26), modificata da ultimo dalla decisione 97/125/CE della Commissione (GU L 48 del
-19.2.1997, pag. 35).
+Decisione n. 87/309/CEE della Commissione, del 2 giugno 1987, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi
+di alcune specie di piante foraggere (GU L 155 del 16.6.1987, pag. 26),
+modificata da ultimo dalla decisione n. 97/125/CE (GU L 48 del 19.2.1997,
+pag. 35‒36).
 
 –
 
-Decisione 92/195/CEE della Commissione, del 17 marzo 1992, che organizza, in virtù della direttiva 66/401/CEE del Consiglio, relativa alla commercializzazione delle sementi di piante foraggere, un esperimento temporaneo
-riguardante l’aumento del peso massimo ammesso per partita (GU L 88 del
-3.4.1992, pag. 59), modificata da ultimo dalla decisione 96/203/CE della
-Commissione (GU L 65 del 15.3.1996, pag. 41).
-
-B. Atti legislativi applicabili alla Svizzera:
-–
-
-Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
+Decisione n. 92/195/CEE della Commissione, del 17 marzo 1992, che organizza, in virtù della direttiva 66/401/CEE, relativa alla commercializzazione
+delle sementi di piante foraggere, un esperimento temporaneo riguardante
+l’aumento del peso massimo ammesso per partita (GU L 88 del 3.4.1992,
+pag. 59‒60), modificata da ultimo dalla decisione n. 96/203/CE (GU L 65
+del 15.3.1996, pag. 41).
 
 –
 
-Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (RU 1999 420).
+Decisione n. 93/213/CEE della Commissione, del 18 marzo 1993, concernente l’organizzazione di un esperimento temporaneo sul tenore massimo di
+materia inerte nelle sementi di soia (GU L 91 del 15.4.1993, pag. 27–28).
 
 –
 
-Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi
-(RU 1999 781).
+Decisione n. 94/650/CE della Commissione, del 9 settembre 1994, che organizza un esperimento temporaneo per la vendita al consumatore finale di sementi alla rinfusa (GU L 252 del 28.9.1994, pag. 15–16), modificata da
+ultimo dalla decisione n. 98/174/CE (GU L 63 del 4.3.1998, pag. 31).
 
 –
 
-Libro delle sementi del DFE del 6 giugno 1974 (RU 1974 1145), ultima modifica il 7 dicembre 1998 (RU 1999 408).
+Decisione n. 95/232/CE della Commissione, del 27 giugno 1995, concernente l’organizzazione di un esperimento temporaneo a norma della direttiva
+69/208/CEE del Consiglio, inteso alla determinazione delle condizioni cui
+devono soddisfare le sementi di ibridi e di associazioni varietali di colza e di
+ravizzone (GU L 154 del 5.7.1995, pag. 22–25), modificata da ultimo dalla
+decisione 2001/18/CE (GU L 4 del 9.1.2001, pag. 36).
 
-C. Certificati richiesti all’atto delle importazioni:
 –
 
-62
+Decisione n. 97/125/CE della Commissione, del 24 gennaio 1997, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi
+di piante oleaginose e da fibra e recante modifica della decisione
+n. 87/309/CEE che autorizza l’apposizione delle indicazioni prescritte sugli
+imballaggi delle sementi di alcune specie di piante foraggere (GU L 48 del
+19.2.1997, pag. 35–36).
 
-Le etichette ufficiali di imballaggio CE o OCSE rilasciate dagli organismi
-elencati all’appendice 2 del presente allegato nonché, per ciascuna partita di
-sementi, i bollettini arancioni o verdi dell’ISTA o un certificato di analisi
-equivalente.
+–
 
-0.632.31
-
-AELS. Conv.
-
-Allegato E - Appendice 2
-
-Organismi di controllo e di certificazione delle sementi
-Islanda
-
-Ministry of Agriculture
-Sölvhólsgötu 7, 4th floor
-150 Reykjavík
-
-Liechtenstein
-
-Service des Semences et Plants
-RAC Changins
-Nyon
-Dienst für Saat- und Pflanzgut
-FAL Reckenholz
-Zürich.
-
-Norvegia
-
-Norwegian Agricultural Inspection Service
-Moerveien 12
-1430 Ås
-
-Svizzera
-
-Service des Semences et Plants
-RAC Changins
-Nyon
-Dienst für Saat- und Pflanzgut
-FAL Reckenholz
-Zürich
-
-63
+Decisione n. 98/320/CE della Commissione, del 27 aprile 1998, relativa
+all’organizzazione di un esperimento temporaneo di campionamento e controllo delle sementi in base alle direttive 66/400/CEE, 66/401/ CEE, 66/402/
+CEE e 69/208/ CEE del Consiglio (GU L 140 del 12.5.1998, pag. 14–16),
+modificata da ultimo dalla decisione 2004/626/CE (GU L 99 del 3.4.2004,
+pag. 3).
+67
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato E – Appendice 3
+–
+
+Decisione 2002/454/CE della Commissione, del 12 giugno 2002, che organizza un esperimento temporaneo riguardante l’aumento del peso massimo
+ammesso per un lotto di talune sementi di piante foraggere a norma della
+direttiva 66/401/CEE del Consiglio (GU L 155 del 14.6.2002, pag. 57–58).
+
+–
+
+Decisione 2004/266/CE della Commissione, del 17 marzo 2004, che autorizza l’apposizione indelebile delle indicazioni prescritte sugli imballaggi
+delle sementi di piante foraggere (GU L 83 del 20.3.2004, pag. 23–25).
+
+–
+
+Regolamento (CE) n. 217/2006 della Commissione dell’8 febbraio 2006 che
+stabilisce norme per l’applicazione delle direttive del Consiglio 66/401/CEE,
+66/402/CEE, 2002/54/CE, 2002/55/CE e 2002/57/CE per quanto riguarda
+l’autorizzazione agli Stati membri di permettere la commercializzazione
+temporanea delle sementi non conformi alle prescrizioni relative alla facoltà
+germinativa minima (GU L 38 del 9.2.2006, pag. 17–18).
+
+–
+
+Direttiva 2008/62/CE della Commissione, del 20 giugno 2008, recante
+deroghe per l’ammissione di ecotipi e varietà agricole naturalmente adattate
+alle condizioni locali e regionali e minacciate di erosione genetica, nonché
+per la commercializzazione di sementi e di tuberi di patata a semina di tali
+ecotipi e varietà (GU L 162 del 21.6.2008, pag. 13–19).
+
+–
+
+Direttiva 2009/145/CE della Commissione, del 26 novembre 2009, che prevede talune deroghe per l’ammissione di ecotipi e varietà vegetali tradizionalmente coltivati in particolari località e regioni e minacciati dall’erosione
+genetica, nonché di varietà vegetali prive di valore intrinseco per la produzione vegetale a fini commerciali ma sviluppate per la coltivazione in
+condizioni particolari e per la commercializzazione di sementi di tali ecotipi
+e varietà (GU L 312 del 27.11.2009, pag. 44–54).
+
+B. Atti legislativi applicabili alla Svizzera:
+
+30
+
+68
+
+–
+
+Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il
+9 novembre 2011 (RU 2011 5227).
+
+–
+
+Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione, modificata da ultimo il
+25 maggio 2011 (RU 2011 2399).
+
+–
+
+Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU 2010 2763).
+
+–
+
+Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle
+varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012, (RU 2012
+2835).30
+
+Se del caso, solo per quanto riguarda le sementi di cereali.
+
+AELS. Conv.
+
+0.632.31
+
+C. Certificati richiesti all’atto delle importazioni:
+Le etichette ufficiali di imballaggio CE o OCSE rilasciate dagli organismi elencati
+all’appendice 2 del presente allegato nonché, per ciascuna partita di sementi, i bollettini arancioni o verdi dell’ISTA o un certificato di analisi equivalente.
+
+69
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Allegato E - Appendice 231
+
+Autorità nazionali responsabili
+del recepimento della legislazione
+Islanda
+
+Ministry of Fisheries and Agriculture
+Skulagata 4
+IS-150 Reykjavík
+Telefono: +354 545 8300
+Fax: +354 552 1160
+
+Liechtenstein
+
+Ufficio federale dell’agricoltura
+Servizio sementi e piante
+CH-3003 Berna
+Telefono: +41 31 322 25 50
+Fax: +41 31 322 26 34
+
+Norvegia
+
+Norwegian Food Safety Authority
+Felles postmottak
+Postboks 383
+N-2381 Brumunddal
+Telefono: +47 23 21 68 00
+Fax: +47 23 21 68 01
+
+Svizzera
+
+Ufficio federale dell’agricoltura
+Servizio sementi e piante
+CH-3003 Berna
+Telefono: +41 31 322 25 50
+Fax: +41 31 322 26 34
+
+31
+
+70
+
+Nuovo testo giusta la Dec. n. 3/2012 del Consiglio del 2 lug. 2012, in vigore per la
+Svizzera dal 2 lug. 2012 (RU 2012 4873).
+
+AELS. Conv.
+
+0.632.31
+Allegato E – Appendice 332
 
 Elenco dei Paesi terzi
 Il riconoscimento si basa, per quanto riguarda l’ispezione in campo delle colture di
-sementi e le sementi prodotte, sulla decisione 95/514/CE del Consiglio (GU L 296
-del 9.12.1995, pag. 34), modificata da ultimo dalla decisione 98/162/CE (GU L 53
-del 24.2.1998, pag. 21) e, per quanto riguarda il controllo della selezione conservatrice delle varietà, sulla decisione 97/788/CEE del Consiglio (GU L 322 del
-25.11.1998, pag. 39).
+sementi e le sementi prodotte, sulla decisione n. 95/514/CE del Consiglio (GU L 296
+del 9.12.1995, pag. 34), modificata da ultimo dalla decisione n. 98/162/CE del
+Consiglio (GU L 53 del 24.2.1998, pag. 21) e, per quanto riguarda il controllo della
+selezione conservatrice delle varietà, sulla decisione n. 97/788/CEE del Consiglio
+(GU L 322 del 25.11.1998, pag. 39).
 Argentina
 Australia
 Austria
@@ -4613,8 +5048,10 @@ Belgio
 Bulgaria
 Canada
 Cile
+Cipro
 Croazia
 Danimarca
+Estonia
 Finlandia
 Francia
 Germania
@@ -4622,23 +5059,27 @@ Grecia
 Irlanda
 Israele
 Italia
+Lettonia
+Lituania
 Lussemburgo
+Malta
 Marocco
 Nuova Zelanda
-Paesi Bassi
+32
+
+Nuovo testo giusta la Dec. n. 3/2012 del Consiglio del 2 lug. 2012, in vigore per la
+Svizzera dal 2 lug. 2012 (RU 2012 4873).
+
+71
+
+0.632.31
+Paesi bassi
 Polonia
 Portogallo
-Regno Unito
+Regno unito
 Repubblica Ceca
 Romania
 Slovacchia
-
-64
-
-AELS. Conv.
-
-0.632.31
-
 Slovenia
 Spagna
 Stati Uniti d’America
@@ -4648,11 +5089,13 @@ Turchia
 Ungheria
 Uruguay
 
-65
+72
+
+Ordinamento tariffale AELS
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato F
 
@@ -4697,13 +5140,12 @@ membro di cui all’appendice 1.
 marchi nazionali rispettivi utilizzati per i prodotti biologici in relazione a tutti i
 prodotti previsti dall’articolo 2, conformi agli atti normativi di un altro Stato membro di cui all’appendice 1.
 
-66
+73
 
 0.632.31
-
-AELS. Conv.
-
 Art. 5
+
+Ordinamento tariffale AELS
 
 Etichettatura
 
@@ -4751,24 +5193,24 @@ degli Stati membri nei settori contemplati dal presente allegato. In particolare
 esso compete:
 (a) verificare l’equivalenza degli atti normativi degli Stati membri in vista del
 loro inserimento nell’appendice 1;
-67
+74
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 (b) raccomandare al Consiglio, se necessario, l’introduzione nell’appendice 2
 del presente allegato delle norme necessarie a garantire un’attuazione coerente degli atti normativi contemplati dal presente allegato nei rispettivi territori degli Stati membri;
 (c) raccomandare al Consiglio l’estensione del campo d’applicazione del presente allegato ad altri prodotti, oltre a quelli di cui all’articolo 2 paragrafo 1;
 (d) raccomandare al Consiglio la modifica delle prescrizioni delle appendici.
 
-68
-
-AELS. Conv.
+75
 
 0.632.31
-Allegato F – Appendice 1
 
+Ordinamento tariffale AELS
+
+Allegato F – Appendice 1
 Disposizioni regolamentari applicabili negli Stati dell’AELS parti all’Accordo SEE
 Disposizioni regolamentari nazionali adottate in applicazione dei seguenti atti della
 CE, come sono stati integrati nell’Accordo SEE:
@@ -4799,41 +5241,41 @@ Esclusione dal regime di equivalenza
 Prodotti svizzeri a base di componenti prodotte nel quadro della riconversione
 all’agricoltura biologica.
 
-69
+76
+
+AELS. Conv.
+
+0.632.31
+Allegato F – Appendice 2
+
+Modalità d’applicazione
+–
+
+nessuna
+
+77
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato F – Appendice 2
-Modalità d’applicazione
-–
-
-70
-
-nessuna
-
-AELS. Conv.
-
-0.632.31
 Allegato G
 
 Misure sanitarie e fitosanitarie
 (art. 12 della Convenzione)
 Per quanto riguarda le misure sanitarie e fitosanitarie, i diritti e gli obblighi degli
 Stati membri sono disciplinati dall’Accordo sulle misure sanitarie e fitosanitarie
-dell’OMC30.
+dell’OMC33.
 
-30
+33
+
+78
 
 RS 0.632.20 All. 1A.4
 
-71
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato H
 
 Procedura di notifica
@@ -4885,11 +5327,11 @@ concernente il suo ciclo di vita dopo la commercializzazione, quali le sue condi
 di utilizzazione, di riciclaggio, di reimpiego o di eliminazione qualora tali condizioni
 possano influenzare in modo significativo la composizione o la natura del prodotto o
 la sua commercializzazione.
-72
-
-AELS. Conv.
+79
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 5. «Regola relativa ai servizi»: un requisito di natura generale relativo all’accesso
 alle attività di servizio di cui al numero 2 e al loro esercizio, in particolare le disposizioni relative al prestatore di servizi, ai servizi e al destinatario di servizi, ad esclusione delle regole che non riguardino specificamente i servizi ivi definiti.
@@ -4942,11 +5384,11 @@ stessi in uno Stato membro o in una parte importante di esso, nonché, fatte sal
 quelle di cui all’articolo 4, le disposizioni legislative, regolamentari e amministrative
 degli Stati membri che vietano la fabbricazione, l’importazione, la commercializza-
 
-73
+80
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 zione o l’utilizzo di un prodotto oppure la prestazione o l’utilizzo di un servizio o lo
 stabilimento come fornitore di servizi.
@@ -4988,11 +5430,11 @@ semplice informazione sulla norma stessa. Essi comunicano al Consiglio anche i
 motivi che rendono necessario adottare una simile regola tecnica, a meno che i
 motivi non risultino già dal progetto:
 
-74
-
-AELS. Conv.
+81
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 (a) alla comunicazione va annesso il testo integrale del progetto di prescrizione
 tecnica redatto in lingua originale e una traduzione completa o un riassunto
@@ -5022,11 +5464,11 @@ quanto possibile, nella stesura definitiva della regola tecnica.
 regola tecnica.
 4. Le informazioni fornite ai sensi del presente articolo non sono considerate riservate, a meno che lo Stato membro autore della notifica ne presenti richiesta esplicita.
 Qualsiasi richiesta in tal senso deve essere motivata. In caso di una simile richiesta,
-75
+82
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 il comitato e le amministrazioni nazionali, prese le debite precauzioni, hanno la
 facoltà di consultare persone fisiche o morali che possono appartenere al settore
@@ -5067,11 +5509,11 @@ brevissimi regole tecniche da adottare e mettere in vigore con effetto immediato
 tutela dei depositanti, degli investitori e degli assicurati, si trovi nella necessità di adottare e mettere in vigore in tempi brevissimi regole relative ai servizi finanziari.
 7. Lo Stato membro indica, nella comunicazione di cui all’articolo 2, i motivi che
 giustificano l’urgenza delle misure in questione. Questa giustificazione, che deve
-76
-
-AELS. Conv.
+83
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 essere dettagliata e spiegata in modo chiaro, è intesa a sottolineare in particolare
 l’imprevedibilità e la gravità del pericolo che le autorità in questione devono affrontare, come pure l’assoluta necessità di prendere misure immediate per porvi rimedio.
@@ -5093,13 +5535,13 @@ Art. 5
 4. Il comitato si riunisce in una composizione specifica per esaminare le questioni
 relative ai servizi della società dell’informazione.
 
-77
+84
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
-Allegato I31
+Allegato I34
 
 Riconoscimento reciproco in materia di valutazione
 della conformità
@@ -5132,9 +5574,7 @@ Definizioni
 
 1. Ai fini del presente allegato:
 
-31
-
-78
+34
 
 –
 
@@ -5152,9 +5592,11 @@ Nuovo testo giusta il n. 2 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009,
 (RU 2010 4063). Aggiornato dal n. 1 della Dec. n. 1/2011 del Consiglio del 31 mar. 2011,
 in vigore per la Svizzera dal 31 mar. 2011 (RU 2011 2983).
 
+85
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 –
 
@@ -5177,7 +5619,7 @@ Campo d’applicazione e oggetto
 
 1. Il campo d’applicazione del presente allegato è identico a quello dell’Accordo tra
 la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in
-materia di valutazione della conformità32 nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2009 del 21 dicembre 200933.
+materia di valutazione della conformità35 nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2009 del 21 dicembre 200936.
 2. Qualora l’oggetto dell’Accordo tra la Confederazione Svizzera e la Comunità
 europea sul reciproco riconoscimento in materia di valutazione della conformità
 dovesse essere emendato, le Parti alla presente Convenzione provvedono a emendare
@@ -5192,30 +5634,31 @@ valutazione della conformità.
 amministrative pertinenti coperte dal presente allegato sono contenute nell’Accordo
 sullo Spazio economico europeo.
 3. Se la Svizzera e la Comunità europea convengono che la loro rispettiva legislazione è equivalente, la legislazione svizzera viene pure ritenuta equivalente alla
-legislazione SEE34.
-Art. 535
+legislazione SEE37.
+Art. 538
 
 Origine
 
 Le disposizioni dell’allegato si applicano ai prodotti coperti dal presente allegato,
 indipendentemente dalla loro origine.
-32
-33
-34
 35
+36
+37
+38
+
+86
 
 RS 0.946.526.81; GU L 114 del 30.4.2002, pag. 369.
 RU 2010 4003; GU L 147 del 12.6.2010, pag. 11.
 A tale proposito si rimanda al par. 2 dell’art. 1 del MRA Svizzera-CE.
-Emendato mediante la dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi
-dell’allegato I.
-
-79
+Emendato mediante la Dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi
+dell’all. I.
 
 0.632.31
-Art. 6
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 6
 
 Organismi di valutazione della conformità riconosciuti
 
@@ -5223,7 +5666,7 @@ Gli organismi di valutazione della conformità che sono notificati o accettati s
 l’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco
 riconoscimento in materia di valutazione della conformità o sotto l’Accordo sullo
 Spazio economico europeo, sono riconosciuti sotto il presente allegato. Le informazioni su tali organismi di valutazione della conformità devono essere rese accessibili
-sul sito Internet del segretariato dell’AELS36.
+sul sito Internet del segretariato dell’AELS39.
 Art. 7
 
 Autorità designatrici
@@ -5258,15 +5701,15 @@ presente allegato.
 2. Le autorità designatrici accertano con mezzi adeguati se gli organismi di verifica
 della conformità soggetti alla loro giurisdizione osservano i principi generali di
 designazione in conformità alle disposizioni applicabili di cui all’articolo 4.
-36
+39
 
-80
+www.efta.int/mra/recognised-cabs
 
-http://www.efta.int/mra/recognised-cabs
+87
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 3. Le autorità designatrici chiedono agli organismi di valutazione della conformità
 riconosciuti di collaborare in modo adeguato al fine di garantire che le procedure di
@@ -5310,11 +5753,11 @@ Art. 12
 Composizione delle controversie
 
 Ciascuno Stato membro può sottoporre qualsiasi controversia risultante dall’interpretazione o dall’applicazione del presente allegato al Comitato di cui all’articolo 10. Al Comitato, che si sforza di comporre la controversia, devono essere
-fornite tutte le informazioni utili per consentire un esame approfondito della situa81
+fornite tutte le informazioni utili per consentire un esame approfondito della situa88
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 zione al fine di trovare una soluzione accettabile. A tale scopo, il Comitato prende in
 considerazione tutti i metodi possibili per garantire il funzionamento corretto del
@@ -5346,14 +5789,15 @@ marchi di conformità e le dichiarazioni di conformità dei fabbricanti rilascia
 notifica di sospensione del presente allegato o di denuncia della Convenzione; e
 (b) i rapporti, i certificati, le autorizzazioni, i marchi di conformità e le dichiarazioni di conformità dei fabbricanti siano stati rilasciati prima che la sospensione o la denuncia abbia avuto effetto.
 
-82
-
-AELS. Conv.
+89
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Appendice 1
 
-Autorità designatrici37
+Autorità designatrici40
 La presente appendice elenca le autorità designatrici degli Stati membri per i
 seguenti settori di prodotti:
 1.
@@ -5402,15 +5846,15 @@ dei medicinali
 16. Prodotti per costruzioni
 17. Ascensori
 
-37
+40
+
+90
 
 Il Governo del Liechtenstein è autorizzato a designare a una data ulteriore organi nazionali appropriati dell’amministrazione quali organismi di valutazione della conformità.
 
-83
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 1. Macchine
 Stati AELS parti allo SEE
@@ -5470,11 +5914,11 @@ Svizzera:
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 
-84
+91
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 5. Apparecchi a gas e caldaie
 Disposizioni di cui all’articolo 1 paragrafo 1 (caldaie ad acqua calda)
@@ -5537,11 +5981,11 @@ Svizzera:
 
 Segreteria di Stato dell’economia (SECO)
 
-85
+92
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 7. Apparecchiature radio e apparecchiature terminali
 di telecomunicazione
@@ -5581,8 +6025,6 @@ Norvegia:
 
 Svizzera:
 
-86
-
 Ministry of Business Affairs
 Ministry of Transport and Communication
 Governo del Liechtenstein
@@ -5595,9 +6037,11 @@ Ufficio federale della comunicazione (UFCOM) (per aspetti
 di compatibilità elettromagnetica relativi alle apparecchiature
 radio e alle apparecchiature terminali di telecomunicazione)
 
+93
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 10. Macchine e materiali per cantieri
 Stati AELS parti allo SEE
@@ -5656,11 +6100,11 @@ Svizzera:
 
 Ufficio federale delle strade (USTRA)
 
-87
+94
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 13. Trattori agricoli e forestali
 Stati AELS parti allo SEE
@@ -5717,11 +6161,11 @@ prodotti immunologici per uso veterinario)
 Istituto di virologia e d’immunoprofilassi (per i prodotti
 immunobiologici per uso veterinario)
 
-88
+95
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 16. Prodotti per costruzioni
 Stati AELS parti allo SEE
@@ -5751,11 +6195,11 @@ Svizzera:
 
 Segreteria di Stato dell’economia (SECO)
 
-89
+96
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato J
 
@@ -5777,22 +6221,22 @@ Convenzioni internazionali
 incombono loro in virtù degli accordi internazionali dei quali sono parte, e segnatamente le convenzioni multilaterali seguenti:
 –
 
-l’Accordo dell’OMC del 15 aprile 199438 sugli aspetti dei diritti di proprietà
+l’Accordo dell’OMC del 15 aprile 199441 sugli aspetti dei diritti di proprietà
 intellettuale attinenti al commercio (Accordo TRIPS);
 
 –
 
 la Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà
-industriale (Atto di Stoccolma, 196739);
+industriale (Atto di Stoccolma, 196742);
 
 –
 
 la Convenzione di Berna del 9 settembre 1886 per la protezione delle opere
-letterarie e artistiche (Atto di Parigi, 197140); e
+letterarie e artistiche (Atto di Parigi, 197143); e
 
 –
 
-la Convenzione internazionale del 26 ottobre 196141 sui diritti degli artisti
+la Convenzione internazionale del 26 ottobre 196144 sui diritti degli artisti
 interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di
 Roma).
 
@@ -5800,7 +6244,7 @@ Roma).
 s’impegnano ad aderirvi prima del 1°° gennaio 2005:
 –
 
-l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali42;
+l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali45;
 
 –
 
@@ -5814,13 +6258,11 @@ il Trattato dell’OMPI sulle interpretazioni ed esecuzioni e sui fonogrammi
 3. Gli Stati membri, su richiesta di uno di essi, convengono di avviare rapidamente
 le consultazioni di esperti in merito alle attività relative alle convenzioni internazionali summenzionate o alle convenzioni future che concernono l’armonizzazione,
 l’amministrazione e il rispetto dei diritti di proprietà intellettuale, nonché alle attività
-38
-39
-40
 41
 42
-
-90
+43
+44
+45
 
 RS 0.632.20, All. 1C
 RS 0.232.04
@@ -5828,9 +6270,11 @@ RS 0.231.15
 RS 0.231.171
 RS 0.232.121.4
 
+97
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 delle organizzazioni internazionali, quali l’OMC e l’Organizzazione mondiale della
 proprietà intellettuale (OMPI), e alle relazioni degli Stati membri con Stati terzi
@@ -5843,7 +6287,7 @@ Gli Stati membri assicurano nelle loro leggi nazionali almeno ciò che segue:
 a)
 
 la protezione adeguata e effettiva dei brevetti d’invenzione in tutti i settori
-tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 197343
+tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 197346
 sul brevetto europeo, come applicata nel diritto nazionale. Per l’Islanda e la
 Norvegia, significa protezione a un livello corrispondente a quello previsto
 nell’Accordo del 2 maggio 1992 sullo Spazio economico europeo, come applicato nel diritto nazionale;
@@ -5877,16 +6321,17 @@ Gli Stati membri assicurano nelle loro leggi nazionali i mezzi adeguati e effett
 la protezione delle indicazioni geografiche, ivi comprese le denominazioni d’origine,
 in relazione a tutti i prodotti e servizi.
 
-43
+46
+
+98
 
 RS 0.232.142.2
 
-91
-
 0.632.31
-Art. 6
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 6
 
 Acquisizione e mantenimento dei diritti di proprietà intellettuale
 
@@ -5902,13 +6347,13 @@ Gli Stati membri fanno in modo che le loro leggi nazionali contengano disposizio
 di tutela dei diritti di proprietà intellettuale di un livello identico a quello previsto
 dall’Accordo TRIPS, segnatamente agli articoli 41–61.
 
-92
+99
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
-Allegato K44
+Allegato K47
 
 Libera circolazione delle persone
 (Capitolo VIII della Convenzione)
@@ -5957,18 +6402,19 @@ Diritto di soggiorno e di accesso a un’attività economica
 Il diritto di soggiorno e di accesso a un’attività economica è garantito fatte salve le
 disposizioni dell’articolo 10 e conformemente alle disposizioni dell’appendice 1.
 
-44
+47
 
-Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
+100
+
+Aggiornato dalle mod. adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
 (RU 2007 4553, 2012 2373) ed il 27 nov. 2007, in vigore per la Svizzera dal 1° gen. 2008
 (RU 2009 605).
 
-93
-
 0.632.31
-Art. 5
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 5
 
 Prestazione di servizi
 
@@ -6007,9 +6453,6 @@ Altri diritti
 
 Conformemente all’appendice 1, gli Stati membri disciplinano in particolare i diritti
 elencati qui di seguito legati alla libera circolazione delle persone:
-
-94
-
 a)
 
 il diritto alla parità di trattamento con i cittadini nazionali per quanto riguarda l’accesso a un’attività economica e il suo esercizio, nonché le condizioni
@@ -6030,9 +6473,11 @@ d)
 
 il diritto di soggiorno dei membri della famiglia, qualunque sia la loro nazionalità;
 
+101
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 e)
 
@@ -6091,20 +6536,20 @@ Art. 10
 
 Disposizioni transitorie ed evoluzione dell’allegato
 
-1. Durante i cinque45 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
+1. Durante i cinque48 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
 
-45
+48
+
+102
 
 Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispondente
 nell’Acc. tra la Svizzera e la CE.
 
-95
+AELS. Conv.
 
 0.632.31
 
-Ordinamento tariffale AELS
-
-dall’altra, sulla libera circolazione delle persone46 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
+dall’altra, sulla libera circolazione delle persone49 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
 per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie
 di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata
 uguale o superiore a un anno. I soggiorni di durata inferiore a quattro mesi non sono
@@ -6135,15 +6580,15 @@ senza che possa essere contestato loro l’esaurimento dei contingenti. I titola
 carta di soggiorno di durata uguale o superiore a un anno hanno automaticamente
 diritto alla proroga della propria carta di soggiorno. Di conseguenza, a decorrere
 dall’entrata in vigore dell’allegato questi lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone specificati nelle disposizioni di base del presente allegato, in particolare all’articolo 7.
-46
-
-96
+49
 
 RS 0.142.112.681
 
+103
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 6. La Svizzera comunica regolarmente e tempestivamente al Consiglio le statistiche
 e le informazioni utili, comprese le misure d’applicazione delle disposizioni del
@@ -6194,11 +6639,11 @@ In caso di gravi difficoltà di ordine economico o sociale, il Comitato si riuni
 richiesta di uno Stato membro, al fine di esaminare le misure adeguate per porre
 rimedio alla situazione. Il Consiglio può decidere le misure da adottare entro
 60 giorni dalla data della richiesta. Tale termine può essere prorogato dal Consiglio.
-97
+104
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 La portata e la durata delle misure si limitano a quanto strettamente indispensabile
 per porre rimedio alla situazione. Le misure scelte devono perturbare il meno possibile il funzionamento del presente allegato.
@@ -6245,11 +6690,11 @@ luogo di residenza.
 3. Nessun elemento del presente allegato vieta agli Stati membri di adottare o di
 applicare misure volte a garantire l’imposizione, il pagamento o il recupero effettivo
 delle imposte o a prevenire l’evasione fiscale conformemente alle disposizioni della
-98
+105
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 normativa tributaria nazionale o agli accordi volti a evitare la doppia imposizione tra
 gli Stati membri, oppure altre intese fiscali.
@@ -6270,11 +6715,11 @@ Diritti acquisiti
 In caso di denuncia o di mancato rinnovo, i diritti acquisiti dai privati restano immutati. Gli Stati membri decideranno di comune accordo sul seguito da dare ai diritti in
 fase di acquisizione.
 
-99
+106
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato K – Appendice 1
 
@@ -6317,11 +6762,11 @@ I cittadini degli Stati membri hanno altresì il diritto di recarsi in un altro 
 un impiego e soggiornarvi per un periodo ragionevole, che può essere di sei mesi,
 che consenta loro di informarsi in merito alle offerte di lavoro corrispondenti alle
 loro qualifiche professionali e di prendere, all’occorrenza, le misure necessarie per
-100
+107
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 essere assunti. Coloro che cercano un impiego hanno il diritto di ricevere, sul territorio dello Stato membro interessato, la stessa assistenza prestata dagli uffici di collocamento di tale Stato ai propri cittadini nazionali. Essi possono essere esclusi
 dall’assistenza sociale durante tale soggiorno.
@@ -6379,11 +6824,11 @@ per le persone a carico, un documento rilasciato dall’autorità competente
 dello Stato d’origine o di provenienza, da cui risulti che sono a carico della
 persona di cui al paragrafo 1 o che convivono con essa in detto Stato.
 
-101
+108
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 4. La carta di soggiorno rilasciata a un membro della famiglia ha la medesima
 validità di quella rilasciata alla persona da cui dipende.
@@ -6404,7 +6849,7 @@ economica.
 2. Conformemente all’articolo 16 dell’allegato, si fa riferimento al regolamento
 (CEE) n. 1251/70 (GU L 142 del 1970, pag. 24) e alla direttiva 75/34/CEE (GU L 14
 del 1975, pag. 10), come incorporati nell’Accordo SEE e nell’Accordo Svizzera-CE
-sulla libera circolazione delle persone e in vigore il 21 giugno 199947.
+sulla libera circolazione delle persone e in vigore il 21 giugno 199950.
 Art. 5
 
 Ordine pubblico
@@ -6427,15 +6872,15 @@ Disciplina del soggiorno
 lavoratore dipendente) che occupa un impiego di durata uguale o superiore a un
 anno al servizio di un datore di lavoro dello Stato ospitante riceve una carta di soggiorno della durata di almeno cinque anni a decorrere dalla data del rilascio, automaticamente rinnovabile per almeno cinque anni. In occasione del primo rinnovo, la
 validità della carta di soggiorno può essere limitata, per un periodo non inferiore a
-47
-
-102
+50
 
 RS 0.142.112.681
 
+109
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 un anno, qualora il possessore si trovi in una situazione di disoccupazione involontaria da oltre 12 mesi consecutivi.
 2. Il lavoratore dipendente che occupa un impiego di durata superiore a tre mesi e
@@ -6486,11 +6931,11 @@ Mobilità professionale e geografica
 1. I lavoratori dipendenti hanno diritto alla mobilità professionale e geografica su
 tutto il territorio dello Stato ospitante.
 
-103
+110
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 2. La mobilità professionale comprende il cambiamento di datore di lavoro, di
 impiego, di professione e il passaggio da un’attività dipendente a un’attività autonoma. La mobilità geografica comprende il cambiamento di luogo di lavoro e di
@@ -6527,11 +6972,11 @@ cui necessita.
 Nella regione in cui è occupato detto lavoratore può iscriversi, allo stesso titolo dei
 cittadini nazionali, negli elenchi dei richiedenti alloggio delle località ove tali elenchi esistono e gode dei vantaggi e delle precedenze che ne derivano.
 
-104
+111
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 La sua famiglia, rimasta nello Stato di provenienza, è considerata a tal fine come se
 fosse residente nella predetta regione, nei limiti in cui un’analoga presunzione valga
@@ -6583,11 +7028,11 @@ di un altro Stato membro e ritorna al luogo del proprio domicilio di norma ogni
 giorno o almeno una volta alla settimana.
 2. I frontalieri autonomi non hanno bisogno di una carta di soggiorno.
 
-105
+112
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Tuttavia, l’autorità competente dello Stato interessato può concedere al lavoratore
 autonomo frontaliero una carta speciale della durata di almeno cinque anni, purché
@@ -6637,12 +7082,11 @@ ii) i lavoratori dipendenti, a prescindere dalla nazionalità, di un prestatore
 di servizi integrati nel mercato regolare del lavoro di uno Stato membro
 che sono distaccati per la prestazione di un servizio sul territorio di un
 altro Stato membro, fatte salve le disposizioni dell’articolo 1.
-
-106
-
-AELS. Conv.
+113
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Art. 17
 Le disposizioni di cui all’articolo 16 della presente appendice si applicano a società
@@ -6684,11 +7128,11 @@ Art. 21
 alle attività legate anche occasionalmente all’esercizio della pubblica autorità nello
 Stato membro interessato.
 
-107
+114
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 2. Le disposizioni degli articoli 16 e 18 della presente appendice nonché le misure
 adottate ai sensi di tali disposizioni, non pregiudicano l’applicabilità delle disposizioni legislative, regolamentari e amministrative che prevedono l’applicazione di
@@ -6734,18 +7178,17 @@ di almeno cinque anni, purché dimostri alle autorità nazionali competenti di d
 per sé e per i membri della propria famiglia:
 a)
 
-108
-
 di mezzi finanziari sufficienti per non dover ricorrere all’assistenza sociale
 durante il soggiorno;
 
-AELS. Conv.
-
-b)
+115
 
 0.632.31
+b)
 
-di un’assicurazione malattia che copra tutti i rischi48.
+Ordinamento tariffale AELS
+
+di un’assicurazione malattia che copra tutti i rischi51.
 
 Qualora lo ritengano necessario, gli Stati membri possono esigere che la validità
 della carta di soggiorno sia riconfermata al termine dei primi due anni di soggiorno.
@@ -6781,16 +7224,16 @@ motivate dall’assolvimento di obblighi militari non infirmano la validità del
 8. Il diritto di soggiorno sussiste finché i beneficiari del medesimo soddisfano le
 condizioni di cui al paragrafo 1.
 
-48
+51
+
+116
 
 In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il
 domicilio nel Paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
 
-109
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 VI. Acquisto di immobili
 Art. 24
@@ -6834,11 +7277,11 @@ esercitare un’attività economica. Una nuova carta di soggiorno viene rilascia
 purché il lavoratore dipendente dimostri di poter esercitare un’attività economica e
 che i limiti quantitativi previsti all’articolo 10 dell’allegato non siano raggiunti.
 
-110
+117
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Conformemente all’articolo 23 della presente appendice, non vi è alcun obbligo di
 lasciare il Paese tra un contratto di lavoro e l’altro.
@@ -6847,7 +7290,7 @@ membro può esigere, per rilasciare una carta di soggiorno iniziale, un contratt
 scritto o una proposta di contratto.
 3. a)
 
-Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata49, senza che
+Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata52, senza che
 possa essere contestato loro l’eventuale esaurimento del numero garantito
 delle carte di soggiorno.
 
@@ -6884,16 +7327,16 @@ di un controllo delle condizioni di retribuzione e di lavoro qualora si tratti d
 dipendente, nei due anni successivi all’entrata in vigore dell’allegato, e purché
 dimostri alle autorità nazionali competenti di poter esercitare un’attività economica.
 
-49
+52
+
+118
 
 Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al
 controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
 
-111
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 3. I giovani che hanno lasciato il territorio di uno Stato membro dopo avervi soggiornato per almeno cinque anni prima di compiere 21 anni potranno ritornarvi entro
 quattro anni ed esercitare un’attività economica.
@@ -6938,13 +7381,12 @@ un’attività indipendente. Tale periodo di sei mesi può essere prorogato, all
 richiesta.
 3. La carta speciale è valida per tutta la zona frontaliera dello Stato che l’ha rilasciata.
 
-112
+119
 
 0.632.31
-
-AELS. Conv.
-
 Art. 32
+
+Ordinamento tariffale AELS
 
 Diritto al ritorno dei lavoratori autonomi
 
@@ -6965,11 +7407,11 @@ Mobilità geografica e professionale dei lavoratori autonomi
 Le carte speciali rilasciate ai lavoratori frontalieri autonomi danno diritto alla mobilità professionale e geografica all’interno delle zone frontaliere della Svizzera o
 degli Stati limitrofi. Le carte di soggiorno (per i frontalieri: le carte speciali) preliminari della durata di sei mesi danno diritto soltanto alla mobilità geografica.
 
-113
+120
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato K – Appendice 2
 
@@ -6978,7 +7420,7 @@ Coordinamento dei sistemi di sicurezza sociale
 Art. 1
 1. Gli Stati membri convengono di applicare fra di loro, nell’ambito del coordinamento dei sistemi di sicurezza sociale, gli atti comunitari cui è fatto riferimento,
 nella versione integrata nell’Accordo SEE e nell’Accordo sulla libera circolazione
-delle persone tra la Svizzera e la CE, nella versione in vigore il 21 giugno 199950 e
+delle persone tra la Svizzera e la CE, nella versione in vigore il 21 giugno 199953 e
 nella versione modificata dalla sezione A della presente appendice, o norme ad essi
 equivalenti.
 2. Per «Stato(i) membro(i)» di cui agli atti cui è fatto riferimento nella sezione A
@@ -7002,18 +7444,18 @@ salve le condizioni previste dal protocollo 2 alla presente appendice.
 3. Le sezioni A e B si applicano alle relazioni fra la Norvegia e la Svizzera, fatte
 salve le condizioni previste dal protocollo 3 alla presente appendice.
 
-50
-
-114
+53
 
 RS 0.142.112.681
 
-AELS. Conv.
+121
 
 0.632.31
 
+Ordinamento tariffale AELS
+
 Sezione A: Atti ai quali è fatto riferimento
-1. 371 R 140851: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971,
+1. 371 R 140854: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971,
 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai
 lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità,
 modificato e aggiornato da:
@@ -7030,7 +7472,9 @@ autonomi e ai loro familiari che si spostano all’interno della Comunità, e il
 398 R 1223: Regolamento (CE) n. 1223/98 del Consiglio, del 4 giugno 1998 (GU
 L 168 del 13.6.1998, pag. 1), che modifica il regolamento (CEE) n. 1408/71 relativo
 all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
-51
+54
+
+122
 
 I principi relativi alla totalizzazione dei diritti alle indennità di disoccupazione e alla loro
 realizzazione nello Stato dell’ultima occupazione si applicano a prescindere dalla durata
@@ -7063,11 +7507,9 @@ opportunità di reinserimento professionale, nello Stato dell’ultima occupazio
 Maturano i diritti alle indennità di disoccupazione nello Stato in cui si mettono a
 disposizione del mercato del lavoro.
 
-115
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 autonomi e ai loro familiari che si spostano all’interno della Comunità, e il regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
 (CEE) n. 1408/71;
@@ -7105,11 +7547,11 @@ fatti salvi i seguenti adeguamenti:
 4. l’articolo 95b non è applicabile;
 5. l’articolo 96 non è applicabile;
 6. l’allegato I parte I è completato nel modo seguente:
-116
-
-AELS. Conv.
+123
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 «ZA. Islanda
 Sono considerati lavoratori subordinati o lavoratori autonomi ai sensi dell’articolo 1
@@ -7126,7 +7568,7 @@ conformemente al titolo III capitolo 1 del regolamento:
 (a) è considerato lavoratore subordinato ai sensi dell’articolo 1 lettera a) punto
 ii) del regolamento qualsiasi persona che è considerata lavoratore dipendente
 conformemente alla legge federale sull’assicurazione per la vecchiaia e per i
-superstiti52;
+superstiti55;
 (b) è considerato lavoratore autonomo ai sensi dell’articolo 1 lettera a) punto ii)
 del regolamento qualsiasi persona che è considerata lavoratore indipendente
 conformemente alla legge federale sull’assicurazione per le vecchiaia e per i
@@ -7144,15 +7586,15 @@ ZC. Norvegia
 Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
 al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un
 figlio a carico di meno di 25 anni.
-52
+55
+
+124
 
 RS 831.10
 
-117
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 ZD. Svizzera
 Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
@@ -7186,11 +7628,11 @@ Lucerna, Neuchâtel, Sciaffusa, Svitto, Soletta, Uri, Vallese, Vaud).»
 10. l’allegato II parte III è completato nel modo seguente:
 «ZA. Islanda
 Nulla.
-118
-
-AELS. Conv.
+125
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 ZB. Liechtenstein
 Nulla.
@@ -7221,21 +7663,21 @@ e 3-22 della legge n. 19 del 28 febbraio 1997 sul regime nazionale di sicurezza 
 (c) Gli assegni familiari e scolastici erogati ai congiunti superstiti conformemente alle disposizioni dell’articolo 17-9 della legge n. 19 del 28 febbraio
 1997 sul regime nazionale di sicurezza sociale.
 
-119
+126
+
+AELS. Conv.
 
 0.632.31
 
-Ordinamento tariffale AELS
-
 ZD. Svizzera
-(a) Le prestazioni complementari (legge federale del 19 marzo 196553 sulle prestazioni complementari) e le prestazioni analoghe previste dalle legislazioni
+(a) Le prestazioni complementari (legge federale del 19 marzo 196556 sulle prestazioni complementari) e le prestazioni analoghe previste dalle legislazioni
 cantonali.
-(a1) L’assegno per grandi invalidi (legge federale del 19 giugno 195954
-sull’assicurazione invalidità [LAI] e legge federale del 20 dicembre 194655
+(a1) L’assegno per grandi invalidi (legge federale del 19 giugno 195957
+sull’assicurazione invalidità [LAI] e legge federale del 20 dicembre 194658
 sull’assicurazione vecchiaia e superstiti [LAVS] nelle versioni rivedute
 dell’8 ottobre 1999).
 (b) Le rendite per casi di rigore dell’assicurazione invalidità (art. 28 cpv. 1bis
-della legge federale del 19 giugno 195956 sull’assicurazione per l’invalidità,
+della legge federale del 19 giugno 195959 sull’assicurazione per l’invalidità,
 nella versione riveduta del 7 ottobre 1994).
 (c) Le prestazioni non contributive di tipo misto in caso di disoccupazione
 previste dalle legislazioni cantonali.»
@@ -7249,20 +7691,18 @@ Senza oggetto.
 109. Liechtenstein–Norvegia
 Senza oggetto.
 110. Liechtenstein–Svizzera
-(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198957 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199658 e n. 2
-del 29 novembre 200059 per quanto concerne il versamento di prestazioni in
+(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198960 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199661 e n. 2
+del 29 novembre 200062 per quanto concerne il versamento di prestazioni in
 denaro a persone residenti in uno Stato terzo.
 L’articolo 14 paragrafo 1 della convenzione summenzionata, con la seguente
-riserva: i provvedimenti di integrazione accordati conformemente alla legi53
+riserva: i provvedimenti di integrazione accordati conformemente alla legi56
 
-54
-55
-56
 57
 58
 59
-
-120
+60
+61
+62
 
 [RU 1965 535, 1972 2314 n. III, 1974 1589 n. II, 1978 n. II 2, 1985 2017, 1986 699, 1996
 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all.
@@ -7275,9 +7715,11 @@ RS 0.831.109.514.1
 RS 0.831.109.514.11
 RS 0.831.109.514.13
 
-AELS. Conv.
+127
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 slazione dello Stato dell’ultima occupazione sono concesse per soli tre anni.
 In seguito, l’assicurazione dello Stato di residenza applica i provvedimenti
@@ -7285,9 +7727,9 @@ come se il relativo diritto fosse sorto conformemente alla sua normativa.
 L’articolo 14 paragrafi 3 e 4 e gli articoli 20–22 delle convenzioni summenzionate.
 Il numero 20 del protocollo finale alla convenzione summenzionata e
 l’articolo 3 paragrafo 3 della convenzione complementare n. 2 summenzionata.
-(b) L’articolo 6 della convenzione del 15 gennaio 197960 sull’assicurazione contro la disoccupazione.
+(b) L’articolo 6 della convenzione del 15 gennaio 197963 sull’assicurazione contro la disoccupazione.
 111. Norvegia–Svizzera
-L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 197961.»
+L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 197964.»
 13. l’allegato III parte B è completato nel modo seguente:
 «106. Islanda–Liechtenstein
 Senza oggetto.
@@ -7298,19 +7740,21 @@ Senza oggetto.
 109. Liechtenstein–Norvegia
 Senza oggetto.
 110. Liechtenstein–Svizzera
-(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198962 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199663 e n. 2
-del 29 novembre 200064 per quanto concerne il versamento di prestazioni in
+(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198965 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199666 e n. 2
+del 29 novembre 200067 per quanto concerne il versamento di prestazioni in
 denaro a persone residenti in uno Stato terzo.
 (b) L’articolo 6 della convenzione sull’assicurazione contro la disoccupazione
-del 15 gennaio 197965.
+del 15 gennaio 197968.
 111. Norvegia–Svizzera
 L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 1979.»
-60
-61
-62
 63
 64
 65
+66
+67
+68
+
+128
 
 RS 0.837.951.4
 RS 0.831.109.598.1
@@ -7319,11 +7763,9 @@ RS 0.831.109.514.11
 RS 0.831.109.514.13
 RS 0.837.951.4
 
-121
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 14. l’allegato IV parte A è completato nel modo seguente:
 «ZA. Islanda
@@ -7355,11 +7797,11 @@ ZC. Norvegia
 Tutte le domande di pensioni di vecchiaia, fatte salve le pensioni menzionate
 dall’allegato IV parte D.
 
-122
-
-AELS. Conv.
+129
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 ZD. Svizzera
 Tutte le domande di rendite di vecchiaia, per superstiti e invalidità del regime di
@@ -7370,7 +7812,7 @@ qualora sia raggiunta l’età di ammissione alla pensione di vecchiaia e tutte 
 pensioni (per superstiti e di vecchiaia) fondate sui redditi della pensione di
 una persona deceduta.
 (h) Le rendite svizzere per i superstiti e di invalidità conformemente alla legge
-federale del 25 giugno 198266 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.»
+federale del 25 giugno 198269 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.»
 18. l’allegato VI è completato nel modo seguente:
 «ZA. Islanda
 1. Se un lavoratore subordinato o autonomo che ha un impiego in Islanda ha terminato la sua attività e il rischio si verifica durante l’esercizio di un lavoro subordinato
@@ -7398,15 +7840,15 @@ sono coperte dal regime di sicurezza sociale islandese. L’assicurazione dello 
 dall’Islanda a un altro Stato cui si applica il presente regolamento o di impiego attivo
 in tale Stato, lo studente non è più coperto dall’assicurazione.
 
-66
+69
+
+130
 
 RS 831.40
 
-123
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 ZB. Liechtenstein
 Per l’applicazione del titolo III capitolo 3 del regolamento, qualsiasi lavoratore
@@ -7441,11 +7883,11 @@ che assiste persone assicurate anziane, disabili o ammalate beneficia, alle cond
 previste e durante il periodo in cui presta tale assistenza, di un accredito di punti per
 il computo della pensione. Analogamente, una persona che assiste bambini in tenera
 età beneficia di un accredito di punti per il computo della pensione se soggiorna in
-124
-
-AELS. Conv.
+131
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 uno Stato, diverso dalla Norvegia, al quale si applica il presente regolamento, a
 condizione che fruisca di un congedo parentale previsto dalla legge norvegese sul
@@ -7463,7 +7905,7 @@ studente deve altresì essere iscritto nel registro norvegese della popolazione.
 L’assicurazione dello studente non dipende della durata degli studi. In caso di impiego attivo in un altro Stato al quale si applica il presente regolamento, lo studente
 non è più coperto dall’assicurazione.
 ZD. Svizzera
-1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti67 e l’articolo 1 della legge federale sull’assicurazione per l’invalidità68 – che
+1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti70 e l’articolo 1 della legge federale sull’assicurazione per l’invalidità71 – che
 disciplinano l’assicurazione facoltativa nei rispettivi settori – si applicano ai cittadini
 degli altri Stati membri che risiedono al di fuori della Svizzera, sul territorio degli
 altri Stati membri o sul territorio degli Stati membri della Comunità europea allorché
@@ -7481,17 +7923,17 @@ mentre esercita un’attività lucrativa sul territorio di uno Stato membro, lo
 stesso vale per il coniuge o i figli che soggiornano con essa sul territorio di
 tale Stato e che non esercitano un’attività lucrativa.
 
-67
-68
+70
+71
+
+132
 
 RS 831.10
 RS 831.20
 
-125
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 (b) Se, conformemente alla lettera a), le disposizioni legali svizzere sono applicabili ai coniugi e ai figli, questi sono assicurati nell’assicurazione per la
 vecchiaia, i superstiti e l’invalidità.
@@ -7529,11 +7971,11 @@ regolamento.
 14. Esercizio di un’attività autonoma nel Liechtenstein e di un’attività subordinata
 in qualsiasi altro Stato cui si applica il presente regolamento.
 
-126
-
-AELS. Conv.
+133
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 15. Esercizio, da parte di una persona residente in Norvegia, di un’attività autonoma
 in Norvegia e di un’attività subordinata in qualsiasi altro Stato cui si applica il presente regolamento.
@@ -7569,11 +8011,11 @@ all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai
 autonomi e ai loro familiari che si spostano all’interno della Comunità e il regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
 (CEE) n. 1408/71;
 
-127
+134
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 398 R 1606: Regolamento (CE) n. 1606/98 del Consiglio, del 29 giugno 1998 (GU
 L 209 del 25.7.1998, pag. 1), che modifica il regolamento (CEE) n. 1408/71 relativo
@@ -7611,11 +8053,11 @@ Comunità.
 32004 R 0631: Regolamento (CE) n. 631/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 (GU L 100, 6.4.2004, pag. 1) che modifica il regolamento
 del Consiglio (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
 sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-128
-
-AELS. Conv.
+135
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 spostano all’interno della Comunità e il regolamento del Consiglio (CEE) n. 574/72
 che stabilisce le modalità d’applicazione del regolamento (CEE) n. 1408/71, in
@@ -7649,11 +8091,11 @@ Labour, Berne).»
 1. Malattia e maternità:
 (a) Malattia:
 
-129
+136
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
 sociali), Reykjavík
@@ -7695,12 +8137,11 @@ cassa di assicurazione malattia riconosciuta presso il quale l’interessato è 
 –
 
 Amt für Gesundheit (Ufficio della sanità)
-
-130
-
-AELS. Conv.
+137
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 2. Invalidità:
 (a) Assicurazione invalidità:
@@ -7742,11 +8183,11 @@ all’estero), Oslo
 4. Regime di assicurazione pensione per i marittimi:
 Pensjonstrygden for sjømenn (Assicurazione pensione per i marittimi), Oslo
 
-131
+138
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 5. Legge del 16 giugno 1989 sull’assicurazione infortuni sul lavoro
 (lov av 16. juni 1989 om yrkesskadeforsikring):
@@ -7763,7 +8204,7 @@ Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese).
 ZD. Svizzera
 1. Malattia e maternità:
 Versicherer – Assureur – Assicuratore secondo la legge federale sull’assicurazione
-malattie69, presso cui è assicurato l’interessato.
+malattie72, presso cui è assicurato l’interessato.
 2. Invalidità:
 (a) Assicurazione invalidità:
 (i) Persone residenti in Svizzera:
@@ -7780,15 +8221,15 @@ alla quale sono stati pagati gli ultimi contributi.
 (ii) Persone residenti fuori della Svizzera:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
 
-69
-
-132
+72
 
 RS 832.10
 
-AELS. Conv.
+139
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 (b) Previdenza professionale:
 Cassa pensione alla quale è affiliato l’ultimo datore di lavoro.
@@ -7823,11 +8264,11 @@ professionali:
 Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni sociali),
 Reykjavík
 
-133
+140
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 2. Prestazioni di disoccupazione:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
@@ -7861,11 +8302,11 @@ Stiftungsrat der Pensionskasse für das Staatspersonal (Consiglio di fondazione 
 Liechtensteinische Familienausgleichskasse (Cassa di compensazione familiare del
 Liechtenstein)
 
-134
-
-AELS. Conv.
+141
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 5. Disoccupazione:
 Amt für Volkswirtschaft (Ufficio degli affari economici)
@@ -7901,11 +8342,11 @@ Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
 
-135
+142
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 (b) Previdenza professionale:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
@@ -7936,11 +8377,11 @@ ZB. Liechtenstein
 1. Malattia, maternità, infortuni sul lavoro e malattie professionali:
 Amt für Gesundheit (Ufficio della sanità)
 
-136
-
-AELS. Conv.
+143
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 2. Vecchiaia e morte:
 (a) Assicurazione vecchiaia e superstiti:
@@ -7976,11 +8417,11 @@ Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese)
 2. In tutti gli altri casi:
 Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo.
 
-137
+144
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 ZD. Svizzera
 1. Malattia e maternità:
@@ -8015,11 +8456,11 @@ Articolo 23 della convezione nordica di sicurezza sociale del 15 giugno 1992. Ac
 3, all’articolo 63 paragrafo 3 e all’articolo 70 paragrafo 3 del regolamento (spese per
 prestazioni in natura erogate in caso di malattia, maternità, infortunio sul lavoro e
 
-138
-
-AELS. Conv.
+145
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 malattia professionale) e di cui all’articolo 105 paragrafo 2 del regolamento di
 applicazione (spese risultanti da controlli amministrativi e medici).
@@ -8050,11 +8491,11 @@ Sparebanken NOR (Unione di banche di Norvegia), Oslo.
 ZD. Svizzera
 UBS S.A., Genf – Genève – Ginevra – Geneva.»
 
-139
+146
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 8. l’allegato 8 è completato nel modo seguente, alla fine della lettera A (a):
 «tra l’Islanda e il Liechtenstein
@@ -8077,7 +8518,7 @@ ecc.
 ZD. Svizzera
 Il costo medio annuo delle prestazioni in natura è calcolato tenendo conto delle
 prestazioni erogate dagli assicuratori conformemente alle disposizioni della legge
-federale sull’assicurazione malattie70.»
+federale sull’assicurazione malattie73.»
 10. l’allegato 10 è completato nel modo seguente:
 «ZA. Islanda
 1. Ai fini dell’applicazione degli articoli 13 paragrafo 2 punto d), 14 paragrafo 1
@@ -8095,15 +8536,15 @@ dell’Amministrazione nazionale delle assicurazioni sociali), Reykjavík.
 2. Ai fini dell’applicazione dell’articolo 17 del regolamento:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
 
-70
-
-140
+73
 
 RS 832.10
 
-AELS. Conv.
+147
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 3. Ai fini dell’applicazione del titolo III capitoli 1, 2, 3, 4, 5 e 8 del regolamento e
 delle pertinenti disposizioni del regolamento d’applicazione:
@@ -8138,11 +8579,11 @@ Gemeindeverwaltung (Amministrazione comunale) del luogo di residenza.
 regolamento d’applicazione:
 Amt für Gesundheit (Ufficio della sanità)
 
-141
+148
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 6. Per l’applicazione dell’articolo 102 paragrafo 2 del regolamento d’applicazione
 in relazione agli articoli 36, 63 e 70 del regolamento:
@@ -8180,11 +8621,11 @@ non ha una sede sociale in Norvegia;
 (ii) Persone che lavorano in Norvegia per un datore di lavoro che ha la sede
 sociale a Stavanger.
 
-142
-
-AELS. Conv.
+149
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 8. Per l’applicazione degli articoli 36, 63 e 87 del regolamento e degli articoli 102
 paragrafo 2 e 105 paragrafo 1 del regolamento d’applicazione:
@@ -8218,11 +8659,11 @@ competente;
 (b) in relazione all’articolo 17 del regolamento:
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 
-143
+150
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 2. Per l’applicazione dell’articolo 11a paragrafo 1 del regolamento d’applicazione:
 (a) in relazione all’articolo 14a paragrafo 1 e all’articolo 14b paragrafo 2 del
@@ -8259,11 +8700,11 @@ d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di a
 (c) in relazione all’articolo 70 del regolamento:
 Staatssekretariat für Wirtschaft, Direktion für Arbeit – Secrétariat d’Etat à
 l’économie, Direction du travail – Segretariato di Stato dell’economia, Direzione del lavoro (State Secretariat for Economic Affairs, Directorate of Labour, Berne).
-144
-
-AELS. Conv.
+151
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 8. Per l’applicazione dell’articolo 113 paragrafo 2 del regolamento d’applicazione:
 (a) In relazione all’articolo 20 paragrafo 1 del regolamento d’applicazione: Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal, Soleure – Istituzione comune LAMal, Soletta.
@@ -8306,11 +8747,11 @@ d’invalidità (GU C 75 del 19.9.1973, pag. 5).
 n. 574/72 circa le modalità di applicazione delle clausole di riduzione o di
 sospensione (GU C 75 del 19.9.1973, pag. 8).
 
-145
+152
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 4.4
 
@@ -8365,11 +8806,11 @@ revisione dei diritti alle prestazioni in applicazione dell’articolo 49,
 paragrafo 2, del regolamento (CEE) n. 1408/71 del Consiglio (GU C 126 del
 17.10.1974, pag. 23).
 
-146
-
-AELS. Conv.
+153
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 4.13 375 Y 0705(02): Decisione n. 99, del 13 marzo 1975, relativa all’interpretazione dell’articolo 107, paragrafo 1, del regolamento (CEE) n. 574/72,
 per quanto riguarda il nuovo calcolo delle prestazioni correnti (GU C 150 del
@@ -8406,11 +8847,11 @@ Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.»
 4.19 ...
 
-147
+154
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 4.20 383 Y 1102 (03): Decisione n. 119, del 24 febbraio 1983, concernente
 l’interpretazione degli articoli 76 e 79, paragrafo 3, del regolamento (CEE)
@@ -8446,14 +8887,14 @@ L’articolo 2 numero 2 è completato come segue:
 «– CHF 800 per l’istituzione di residenza svizzera;
 –
 
-148
-
 Euro 500 per l’istituzione di residenza in Islanda, nel Liechtenstein e
 in Norvegia.»
 
-AELS. Conv.
+155
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 4.27 388 Y 0309(01): Decisione n. 136, del 1° luglio 1987, relativa all’interpretazione dell’articolo 45, paragrafi da 1 a 3 del regolamento (CEE)
 n. 1408/71 del Consiglio, concernente la presa in considerazione dei periodi di
@@ -8490,11 +8931,11 @@ retribuzione dallo stesso percepita nello Stato competente (GU C 94 del
 12.4.1990, pag. 4).
 4.32 ...
 
-149
+156
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 4.33 390Y 0330(01): Decisione n. 142, del 13 febbraio 1990, relativa all’applicazione degli articoli 73, 74 e 75 del regolamento (CEE) n. 1408/71
 (GU C 80 del 30.3.1990, pag. 7).
@@ -8531,11 +8972,11 @@ familiare del Liechtenstein)
 Liechtensteinische Alters- und Hinterlassenenversicherung (Assicurazione
 vecchiaia e superstiti del Liechtenstein).
 
-150
+157
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 ZC. Norvegia
 Folketrygdkontoret for Utenlandssaker (Ufficio nazionale delle assicurazioni
@@ -8580,11 +9021,11 @@ Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève 
 (b) Previdenza professionale:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 
-151
+158
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 2. Disoccupazione
 Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat
@@ -8624,11 +9065,11 @@ che, durante la loro ultima occupazione, risiedevano in uno Stato membro
 diverso dallo Stato competente (GU C 49 del 28.2.1996, pag. 31).
 4.46 a 4.48 ...
 
-152
-
-AELS. Conv.
+159
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 4.49 397 D 0533: Decisione n. 164, del 27 novembre 1996, relativa ai modelli di
 formulari necessari per l’applicazione dei regolamenti del Consiglio (CEE)
@@ -8671,11 +9112,11 @@ istituzioni a seguito del passaggio all’euro (GU C 27 del 29.1.2000, pag. 21).
 4.59 32000 D 0141: Decisione n. 174, del 20 aprile 1999, relativa all’interpretazione dell’articolo 22bis del regolamento (CEE) n. 1408/71 (GU L 47 del
 19.2.2000, pag. 30).
 
-153
+160
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 4.60 32000 D 0142: Decisione no 175, del 23 giugno 1999, relativa all’interpretazione della nozione di prestazioni in natura dell’assicurazione malattiamaternità di cui agli articoli 19, paragrafi 1 e 2, 22, 22bis e 22ter, 25,
 paragrafi 1, 3 e 4, 26, 28, paragrafo 1, 28bis, 29, 31, 34bis e 34ter del
@@ -8714,11 +9155,11 @@ realizzazione di un quadro comune per la raccolta dei dati relativi alla
 liquidazione delle domande di pensione (GU L 230 del 28.8.2001, pag. 20).
 4.68 ...
 
-154
-
-AELS. Conv.
+161
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 4.69 32002 D 0864: Decisione n. 184 del 10 dicembre 2001 relativa ai modelli di
 formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e
@@ -8760,11 +9201,11 @@ di applicazione dell’articolo 50 paragrafo 1 punto b del regolamento (CEE) n.
 Ai fini della presente Convenzione la decisione si intende
 adattata come in appresso:
 
-155
+162
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Al punto 2.4 è aggiunto quanto segue:
 «Islanda
@@ -8800,11 +9241,11 @@ L 343, 19.11.2004, pag. 28)
 soppressione dei modelli di formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e 574/72 del Consiglio (E110, E111, E111B, E113,
 E114, E119, E128, E128B) (GU L 259, 5.8.2004, pag. 1).
 
-156
-
-AELS. Conv.
+163
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Sezione C: Atti di cui gli Stati membri prendono atto
 Gli Stati membri prendono atto del tenore dei seguenti atti:
@@ -8876,11 +9317,11 @@ all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati e a
 loro familiari che si spostano all’interno della Comunità (GU C 143 del
 13.6.1981, pag. 1).
 
-157
+164
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 6.1
 
@@ -8929,20 +9370,20 @@ che beneficiano di un titolo di soggiorno di una durata inferiore all’anno si 
 seguente regime:
 1.1 Soltanto i lavoratori che hanno versato i contributi in Svizzera per il periodo
 minimo prescritto dalla legge federale sull’assicurazione obbligatoria contro la
-disoccupazione e l’indennità per insolvenza (LADI)71 e che soddisfano le altre
+disoccupazione e l’indennità per insolvenza (LADI)74 e che soddisfano le altre
 condizioni relative all’indennità di disoccupazione hanno diritto alle prestazioni
 dell’assicurazione disoccupazione alle condizioni previste dalla legge.
 1.2 Una parte del prodotto dei contributi ricevuti per i lavoratori che hanno versato
 contributi per un periodo troppo breve per avere diritto all’indennità di disoccupazione in Svizzera conformemente al punto 1.1 è retrocessa al loro Stato d’origine
-secondo le modalità previste dal punto 1.3 a titolo di contributo ai costi delle presta71
-
-158
+secondo le modalità previste dal punto 1.3 a titolo di contributo ai costi delle presta74
 
 RS 837.0. Attualmente 6 mesi, 12 mesi in caso di disoccupazione ripetuta.
 
-AELS. Conv.
+165
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 zioni versate a tali lavoratori in caso di disoccupazione completa; di conseguenza i
 lavoratori non hanno diritto alle prestazioni dell’assicurazione disoccupazione in
@@ -8956,13 +9397,13 @@ annualmente secondo le disposizioni legali menzionate qui di seguito:
 (a) Il prodotto dei contributi di questi lavoratori è calcolato, per Paese, sulla base del numero annuale dei lavoratori occupati e della media dei contributi
 annuali versati per ogni lavoratore (contributi del datore di lavoro e del lavoratore).
 (b) Sulla base dell’importo così calcolato, una parte corrispondente alla percentuale delle indennità di disoccupazione rispetto a tutti gli altri tipi di indennità menzionate al punto 1.2 sarà rimborsata agli Stati di origine dei lavoratori
-e una riserva per le prestazioni ulteriori verrà mantenuta dalla Svizzera72.
+e una riserva per le prestazioni ulteriori verrà mantenuta dalla Svizzera75.
 (c) La Svizzera trasmette ogni anno il conteggio dei contributi retrocessi. Essa
 indica agli Stati d’origine, se questi ne fanno richiesta, le basi di calcolo e
 l’importo delle retrocessioni. Gli Stati d’origine comunicano ogni anno alla
 Svizzera il numero dei beneficiari di prestazioni di disoccupazione conformemente al punto 1.2.
 1.4 Il primo periodo del punto 1.2 e il punto 1.3 non si applicano al Liechtenstein.
-2. L’articolo 9 dell’Accordo d’assicurazione disoccupazione del 15 gennaio 197973
+2. L’articolo 9 dell’Accordo d’assicurazione disoccupazione del 15 gennaio 197976
 tra la Confederazione Svizzera e il Principato del Liechtenstein continua ad essere
 applicabile.
 3. I regimi di cui ai numeri 1 e 2 sono applicabili per un periodo di sette anni a
@@ -8972,32 +9413,32 @@ Svizzera con il sistema della totalizzazione, il gruppo di lavoro sul coordiname
 dei sistemi di sicurezza sociale di cui all’articolo 14 dell’allegato può essere adito da
 uno Stato membro.
 
-72
+75
 
-73
+76
+
+166
 
 Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
 contro la disoccupazione in Svizzera dopo aver versato contribuzioni per un periodo di
 almeno 6 mesi – durante soggiorni ripetuti – nello spazio di due anni.
 RS 0.837.951.4
 
-159
+AELS. Conv.
 
 0.632.31
 
-Ordinamento tariffale AELS
-
 Assegni per grandi invalidi
 Gli assegni per grandi invalidi previsti dalla legge federale sull’assicurazione per la
-vecchiaia e per i superstiti74 e dalla legge federale sull’assicurazione per
-l’invalidità75 saranno iscritti nell’appendice 2 all’allegato sulla libera circolazione
+vecchiaia e per i superstiti77 e dalla legge federale sull’assicurazione per
+l’invalidità78 saranno iscritti nell’appendice 2 all’allegato sulla libera circolazione
 delle persone, nell’allegato IIa del regolamento (CEE) n. 1408/71, con decisione del
 Consiglio, a decorrere dall’entrata in vigore della revisione di tali leggi secondo cui
 tali prestazioni sono esclusivamente finanziate dai poteri pubblici.
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 Fatto salvo l’articolo 10 paragrafo 2 del regolamento (CEE) n. 1408/71, la prestazione di uscita prevista dalla legge federale svizzera sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità del 17 dicembre
-199376 sarà versata su richiesta a un lavoratore dipendente o indipendente che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione
+199379 sarà versata su richiesta a un lavoratore dipendente o indipendente che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione
 svizzera secondo le disposizioni del titolo II del regolamento, a condizione che detta
 persona lasci la Svizzera entro cinque anni dall’entrata in vigore della presente
 appendice.
@@ -9018,19 +9459,19 @@ Stati;
 disposizioni concernenti l’assicurazione malattie obbligatoria di uno dei due
 Stati.
 
-74
-75
-76
-
-160
+77
+78
+79
 
 RS 831.10
 RS 831.20
 RS 831.42
 
-AELS. Conv.
+167
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 1.2 L’assoggettamento all’assicurazione per indennità giornaliere è disciplinato
 conformemente alla legislazione applicabile alla persona interessata in base alla sua
@@ -9054,11 +9495,11 @@ Un lavoratore subordinato o autonomo in disoccupazione completa che soddisfa,
 conformemente all’articolo 69 paragrafo 1 del regolamento, le condizioni per accedere al diritto alle prestazioni secondo la legislazione di uno Stato e che si reca
 nell’altro Stato per cercare un impiego riceve, in deroga al primo periodo dell’articolo 70 del paragrafo 1 del regolamento, prestazioni dalla competente istituzione del primo Stato e deve assoggettarsi alle relative prescrizioni di controllo.
 
-161
+168
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Protocollo 3 all’appendice 2
 Le sezioni A e B dell’appendice 2 si applicano alle relazioni fra la Norvegia e la
@@ -9072,11 +9513,11 @@ infortuni o malattie professionali se il lavoratore subordinato o autonomo
 deceduto è stato assoggettato unicamente alla legislazione della Norvegia e
 della Svizzera.
 
-162
+169
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato K – Appendice 3
 
@@ -9086,7 +9527,7 @@ Reciproco riconoscimento delle qualifiche professionali
 1. Gli Stati membri convengono di applicare fra di loro, nel campo del reciproco
 riconoscimento delle qualifiche professionali, gli atti comunitari ai quali è fatto
 riferimento, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla
-libera circolazione delle persone77, entrati in vigore il 21 giugno 1999 e modificati
+libera circolazione delle persone80, entrati in vigore il 21 giugno 1999 e modificati
 dalla sezione A della presente appendice, o norme ad essi equivalenti.
 2. Ai fini dell’applicazione della presente appendice, gli Stati membri prendono atto
 degli atti comunitari ai quali è fatto riferimento nella sezione B della presente appendice, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla libera
@@ -9116,17 +9557,17 @@ un secondo sistema generale di riconoscimento della formazione professionale, ch
 integra la direttiva 89/48/CEE (GU L 209 del 24.7.1992, pag. 25), modificata da:
 –
 
-77
+80
+
+170
 
 394 L 0038: Direttiva 94/38/CE della Commissione, del 26 luglio 1994, che
 modifica gli allegati C e D della direttiva 92/51/CEE del Consiglio, relativa
 RS 0.142.112.681
 
-163
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 ad un secondo sistema generale di riconoscimento della formazione professionale, che integra la direttiva 89/48/CEE (GU L 217 del 13.8.1994, pag. 8).
 –
@@ -9175,11 +9616,11 @@ Corsi di formazione per:
 Tali formazioni hanno una durata di almeno 14 anni, di cui almeno cinque di
 formazione nell’ambito di corsi strutturati suddivisi in un tirocinio di almeno
 tre anni, compiuto in parte in un’impresa e in parte in un istituto di formazione professionale, e in uno stage professionale con formazione pratica, che
-164
-
-AELS. Conv.
+171
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 si conclude con un esame di maestria riguardante le competenze artigianali e
 dà diritto al titolo di «Mester».»
@@ -9220,11 +9661,11 @@ Corsi di formazione per:
 il che rappresenta una formazione di nove anni di insegnamento primario, seguito da un corso di base di due anni completato da due anni di
 formazione professionale specializzata.»
 
-165
+172
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 (ii) Nel sottotitolo «(b) Pesca marittima»:
 «In Islanda
@@ -9259,13 +9700,13 @@ di tirocinio, mentre le conoscenze professionali teoriche e la cultura generale 
 di conseguire il Certificato federale di impiegato di commercio.
 Dopo tre anni di esperienza pratica in un’azienda con un perfezionamento di quattro anni compiuto parallelamente all’esercizio di un’attività professionale, l’esame professionale consente di conseguire il brevetto federale di fiduciario.
 
-166
+173
 
 0.632.31
 
-AELS. Conv.
-
 –
+
+Ordinamento tariffale AELS
 
 In generale, la durata complessiva di tale formazione è compresa fra 16
 e 19 anni.
@@ -9307,11 +9748,11 @@ di servizi negli Stati AELS da parte delle seguenti persone fisiche e società (
 seguito denominate «beneficiari») nei settori di attività di cui all’allegato A:
 Per quanto riguarda la prestazione di servizi:
 
-167
+174
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 cittadini degli Stati membri della CE e degli Stati AELS stabiliti all’interno dello
 Spazio economico europeo,
@@ -9357,11 +9798,11 @@ Regno, pag. 160),
 all’adesione di nuovi Stati membri all’Unione europea (GU L 1 del 1.1.1995,
 pag. 1).
 
-168
-
-AELS. Conv.
+175
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Ai fini del presente Accordo, la direttiva è adeguata come segue:
 All’articolo 1, il paragrafo 2 è completato dal testo seguente:
@@ -9413,11 +9854,12 @@ ed altri titoli (GU L 253 del 15.9.1998, pag. 24).
 
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
-169
+
+176
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
@@ -9490,11 +9932,11 @@ l’intérieur
 (II) I titoli di diplomi, certificati e altri titoli di medico specialista nei Paesi
 dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato B della direttiva:
 
-170
+177
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Paese
 
@@ -9560,15 +10002,14 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Anestesiologia
 Durata minima della formazione: 3 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
+
+178
 
 Svæfinga- og gjörgæslulæknisfræði
 Anästhesiologie
@@ -9577,13 +10018,14 @@ Anestesiologia
 Anästhesiologie
 Anesthésiologie
 
-171
+Organismo che
+rilascia il diploma
 
 0.632.31
 
-Paese
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Paese
 
 Titolo del diploma
 
@@ -9650,14 +10092,15 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Medicina interna
 Durata minima della specializzazione: 5 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
-
-172
 
 Lyflækningar
 Innere Medizin
@@ -9666,14 +10109,13 @@ Medicina interna
 Innere Medizin
 Médecine interne
 
-Organismo che
-rilascia il diploma
+179
 
 0.632.31
 
-AELS. Conv.
-
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -9740,15 +10182,14 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Pneumologia
 Durata minima della specializzazione: 4 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
+
+180
 
 Lungnalækningar
 Pneumologie
@@ -9757,13 +10198,14 @@ Pneumologia
 Pneumologie
 Pneumologie
 
-173
+Organismo che
+rilascia il diploma
 
 0.632.31
 
-Paese
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Paese
 
 Titolo del diploma
 
@@ -9810,14 +10252,15 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Anatomia patologia
 Durata minima della specializzazione: 4 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
-
-174
 
 Vefjameinafræði
 Pathologie
@@ -9826,14 +10269,13 @@ Patologia
 Pathologie
 Pathologie
 
-Organismo che
-rilascia il diploma
+181
 
 0.632.31
 
-AELS. Conv.
-
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -9900,9 +10342,6 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Radioterapia
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -9910,18 +10349,21 @@ Liechtenstein
 Norvegia
 Svizzera
 
+182
+
 Medizinische Radiologie/Radio-Onkologie
 Radio-oncologia/radioterapia
 Radio-Onkologie/Strahlentherapie
 Radio-oncologie/radiothérapie
 
-175
+Organismo che
+rilascia il diploma
 
 0.632.31
 
-Paese
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Paese
 
 Titolo del diploma
 
@@ -9978,14 +10420,15 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Chirurgia plastica
 Durata minima della specializzazione: 5 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
-
-176
 
 Lýtalækningar
 Plastische- und Wiederherstellungschirurgie
@@ -9994,14 +10437,13 @@ Chirurgia plastica, ricostruttiva ed estetica
 Plastische, rekonstruktive und ästhetische Chirurgie
 Chirurgie plastique, reconstructive et esthétique
 
-Organismo che
-rilascia il diploma
+183
 
 0.632.31
 
-AELS. Conv.
-
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10065,15 +10507,14 @@ Titolo del diploma
 
 Karkirurgi
 
-Organismo che
-rilascia il diploma
-
 Cardiologia
 Durata minima della specializzazione: 4 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
+
+184
 
 Hjartalækningar
 Kardiologie
@@ -10082,13 +10523,14 @@ Cardiologia
 Kardiologie
 Cardiologie
 
-177
+Organismo che
+rilascia il diploma
 
 0.632.31
 
-Paese
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Paese
 
 Titolo del diploma
 
@@ -10155,14 +10597,15 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Endocrinologia
 Durata minima della specializzazione: 3 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
-
-178
 
 Efnaskipta- og innkirtlalækningar
 Endokrinologie-Diabetologie
@@ -10171,14 +10614,13 @@ Endocrinologia-diabetologia
 Endokrinologie-Diabetologie
 Endocrinologie-diabétologie
 
-Organismo che
-rilascia il diploma
+185
 
 0.632.31
 
-AELS. Conv.
-
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10240,9 +10682,6 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Medicina tropicale
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10250,18 +10689,21 @@ Liechtenstein
 Norvegia
 Svizzera
 
+186
+
 Tropenmedizin
 Medicina tropicale e medicina di viaggio
 Tropen- und Reisemedizin
 Médecine tropicale et médecine des voyages
 
-179
+Organismo che
+rilascia il diploma
 
 0.632.31
 
-Paese
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Paese
 
 Titolo del diploma
 
@@ -10325,6 +10767,9 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Malattie infettive
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10332,20 +10777,17 @@ Liechtenstein
 Norvegia
 Svizzera
 
-180
-
 Smitsjúkdómar
 Infektiologie
 Infeksjonssykdommer
 
-Organismo che
-rilascia il diploma
+187
 
 0.632.31
 
-AELS. Conv.
-
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10412,9 +10854,6 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Allergologia
 Durata minima della specializzazione: 3 anni
 Islanda
@@ -10422,19 +10861,22 @@ Liechtenstein
 Norvegia
 Svizzera
 
+188
+
 Ofnæmislækningar
 Allergologie und klinische Immunologie
 Allergologia e immunologia clinica
 Allergologie und klinische Immunologie
 Allergologie et immunologie clinique
 
-181
+Organismo che
+rilascia il diploma
 
 0.632.31
 
-Paese
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Paese
 
 Titolo del diploma
 
@@ -10492,6 +10934,9 @@ Klinisk nevrofysiologi
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Chirurgia maxillo-facciale
 (formazione di base di medico e di dentista)
 Durata minima della specializzazione: 4 anni
@@ -10500,20 +10945,17 @@ Liechtenstein
 Norvegia
 Svizzera
 
-182
-
 Kiefer- und Gesichtschirurgie
 Kjevekirurgi og munnhulesykdommer
 Chirurgia maxillo-facciale
 Kiefer- und Gesichtschirurgie
 Chirurgie maxillo-faciale
 
-Organismo che
-rilascia il diploma
-
-AELS. Conv.
+189
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Infermieri
 6. 377 L 0452: Direttiva 77/452/CEE del Consiglio, del 27 giugno 1977, concernente il reciproco riconoscimento dei diplomi, certificati e altri titoli di infermiere
@@ -10572,11 +11014,12 @@ Ai fini del presente Accordo, la direttiva è adattata come segue:
 «infirmière, infirmier»,
 «Krankenschwester, Krankenpfleger»,
 «infermiera, infermiere».»
-183
+
+190
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 (b) I titoli di diplomi, certificati e altri titoli di infermiere responsabile
 dell’assistenza generale nei Paesi dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato della direttiva:
@@ -10654,11 +11097,11 @@ Dentisti
 8. 378 L 0686: Direttiva 78/686/CEE del Consiglio, del 25 luglio 1978, concernente
 il reciproco riconoscimento dei diplomi, certificati ed altri titoli di dentista e comportante misure destinate ad agevolare l’esercizio effettivo del diritto di stabilimento
 e di libera prestazione dei servizi (GU L 233 del 24.8.1978, pag. 1), modificata da:
-184
-
-AELS. Conv.
+191
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 –
 
@@ -10710,11 +11153,11 @@ Ai fini del presente Accordo, la direttiva è adeguata come segue:
 (b) I titoli di diplomi, certificati e altri titoli di dentista nei Paesi dell’AELS
 elencati nella seguente tabella sono aggiunti nell’allegato A della direttiva:
 
-185
+192
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Paese
 
@@ -10800,6 +11243,10 @@ Département fédéral de
 l’intérieur et Société
 Suisse d’Odonto-stomatologie
 
+Certificato che
+accompagna il
+diploma
+
 Islanda
 Liechtenstein
 
@@ -10807,15 +11254,11 @@ Diplom für Kieferorthopädie
 
 Diplôme fédéral d’orthodontiste
 
-186
-
-Certificato che
-accompagna il
-diploma
+193
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 2. Chirurgia odontostomatologica
 Paese
@@ -10876,14 +11319,14 @@ stabilimento e di libera prestazione dei servizi (GU L 362 del 23.12.1978, pag. 
 modificata da:
 –
 
+194
+
 1 79 H: Atto relativo alle condizioni di adesione e agli adattamenti dei trattati - Adesione alle Comunità europee della Repubblica ellenica (GU L 291
 del 19.11.1979, pag. 91),
 
-187
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 –
 
@@ -10923,6 +11366,9 @@ Paese
 
 Titolo del diploma
 
+Organismo che rilascia il
+diploma
+
 Islanda
 
 The diplomas, certificates and other
@@ -10953,18 +11399,15 @@ Diploma federale di veterinario
 Dipartimento federale
 dell’interno
 
-188
-
-Organismo che rilascia il
-diploma
-
 Certificato che
 accompagna il
 diploma
 
+195
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Eidgenössisches Tierarztdiplom
 Diplôme fédéral de vétérinaire
@@ -11026,11 +11469,12 @@ pag. 1).
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-189
+
+196
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
@@ -11104,11 +11548,11 @@ diploma
 relative all’accesso alle attività dell’ostetrica e al loro esercizio (GU L 33
 dell’11.2.1980, pag. 8), modificata da:
 
-190
-
-AELS. Conv.
+197
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 –
 
@@ -11163,11 +11607,11 @@ professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concer-
 
-191
+198
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 nenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
@@ -11244,12 +11688,11 @@ all’adesione di nuovi Stati membri all’Unione europea (GU L 1 dell’1.1.199
 
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
-
-192
-
-AELS. Conv.
+199
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
@@ -11287,11 +11730,11 @@ settembre 2002 (GU C 214, 10.9.2002, pag. 9), con rettifica pubblicata nella GU 
 80, 3.4.2003, pag. 18), e del 4 dicembre 2003 (GU 294, 4.12.2003, pag. 2), con
 rettifica pubblicata nella GU C 297, 9.12.2003, pag. 27.
 
-193
+200
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Ai fini del presente Accordo il testo seguente è aggiunto all’aggiornamento
 del 4 dicembre 2003 (GU C 294, 4.12.2003, pag. 2), con rettifica pubblicata
@@ -11318,30 +11761,30 @@ l’allegato è completato dal testo seguente:
 «Nel Liechtenstein:
 1. Benzene e tetracloruro di carbonio (ordinanza n. 23 del 1° giugno
 1964);
-2. Tutte le sostanze tossiche e tutti i prodotti di cui all’articolo 2 della legge del 21 marzo 196978 sui veleni e in particolare quelli figuranti
+2. Tutte le sostanze tossiche e tutti i prodotti di cui all’articolo 2 della legge del 21 marzo 196981 sui veleni e in particolare quelli figuranti
 nell’elenco delle sostanze e dei prodotti tossici delle classi 1, 2 e 3, a
-norma dell’articolo 3 del regolamento sulle sostanze tossiche79 (applicabile secondo Customs Treaty, Public Notice n. 47 del 28 agosto
+norma dell’articolo 3 del regolamento sulle sostanze tossiche82 (applicabile secondo Customs Treaty, Public Notice n. 47 del 28 agosto
 1979).
 In Norvegia:
 1. Pesticidi che rientrano nell’atto concernente i pesticidi del 5 aprile 1963
 e nelle relative ordinanze;
 
-78
+81
 
-79
-
-194
+82
 
 [RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
 1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004
 4763 all. n. I). Vedi ora la LF del 15 dic. 2000 sui prodotti chimici (RS 813.1).]
 [RU 1983 1387 1516, 1986 1254 art. 70 n. I, 1987 1026, 1992 1175, 1997 697 n. II 2,
 1999 56 1362 2036,2001 522 all. n. 1 3294 n. II 5, 2002 1406 1517, 2003 5421 n. II 1.
-RU 2005 2695 n. I 3]. Vedi ora l'O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
+RU 2005 2695 n. I 3]. Vedi ora l’O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
+
+201
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 2.
 
@@ -11352,8 +11795,8 @@ dei prodotti chimici.
 
 In Svizzera:
 Tutti i prodotti e le sostanze tossiche di cui all’articolo 2 della legge del 21
-marzo 196980 sui veleni e in particolare quelli figuranti nell’elenco delle sostanze e dei prodotti tossici delle classi 1, 2 e 3, a norma dell’articolo 3
-dell’ordinanza del 19 settembre 198381 sui veleni.»
+marzo 196983 sui veleni e in particolare quelli figuranti nell’elenco delle sostanze e dei prodotti tossici delle classi 1, 2 e 3, a norma dell’articolo 3
+dell’ordinanza del 19 settembre 198384 sui veleni.»
 Agenti commerciali indipendenti
 19. 386 L 0653: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986, relativa
 al coordinamento dei diritti degli Stati membri concernenti gli agenti commerciali
@@ -11376,22 +11819,22 @@ direttiva 89/48/CEE del Consiglio, del 21 dicembre 1988, relativa ad un sistema
 generale di riconoscimento dei diplomi di istruzione superiore che sanzionano formazioni professionali di una durata minima di tre anni (GU L 19 del 24.1.1989,
 pag. 23).
 
-80
+83
 
-81
+84
+
+202
 
 [RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
 1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004
 4763 all. n. I]. Vedi ora la LF del 15 dic. 2000 sui prodotti chimici (RS 813.1).
 [RU 1983 1387 1516, 1986 1254 art. 70 n. I, 1987 1026, 1992 1175, 1997 697 n. II 2,
 1999 56 1362 2036,2001 522 all. n. 1 3294 n. II 5, 2002 1406 1517, 2003 5421 n. II 1.
-RU 2005 2695 n. I 3]. Vedi ora l'O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
+RU 2005 2695 n. I 3]. Vedi ora l’O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
 
-195
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Medici
 24. 375 X 0366: Raccomandazione 73/366/CEE del Consiglio, del 16 giugno 1975,
@@ -11427,11 +11870,11 @@ Architettura
 riguardante i titolari di un diploma nel settore dell’architettura rilasciato in un paese
 terzo (GU L 223 del 21.8.1985, pag. 28).
 
-196
-
-AELS. Conv.
+203
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Protocollo
 concernente la libera circolazione delle persone
@@ -11473,11 +11916,11 @@ del Liechtenstein e della Svizzera in vista della revisione della Convenzione
 AELS,
 hanno convenuto quanto segue:
 
-197
+204
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 A) In relazione al punto 29 (Circolazione delle persone) e all’allegato
 VIII dell’Accordo di emendamento della Convenzione istitutiva
@@ -11514,11 +11957,11 @@ misure di compensazione adeguate indispensabili alla soppressione dello squilibr
 Conviene adottare prima di tutto misure suscettibili di perturbare il meno possibile
 l’applicazione del presente accordo.
 
-198
-
-AELS. Conv.
+205
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 2. Applicazione
 2.1. Un anno dopo l’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il Liechtenstein applicherà la parità di trattamento tra i cittadini svizzeri già residenti nel Liechtenstein e i
@@ -11550,11 +11993,11 @@ Sono applicabili le disposizioni dell’allegato VIII (allegato K, versione cons
 della Convenzione AELS) e dell’appendice 3 dell’allegato VIII (allegato K, versione
 consolidata della Convenzione AELS) dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio tra la Svizzera e il
 
-199
+206
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Liechtenstein conformemente alle prescrizioni sulla circolazione delle persone
 convenute tra le Parti.
@@ -11595,70 +12038,71 @@ Pascal Couchepin
 
 Ernst Walch
 
-200
+207
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
-Allegato L82
+Allegato L85
 
 Riserve dell’Islanda relative agli investimenti e ai servizi
 
-82
+85
+
+208
 
 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
 di estratto, presso la SECO, 3003 Berna.
 
-201
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
-Allegato M83
+Allegato M86
 
 Riserve del Liechtenstein relative agli investimenti e ai servizi
 
-83
-
-202
+86
 
 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
 sotto forma di estratto, presso la SECO, 3003 Berna.
 
-AELS. Conv.
-
-0.632.31
-Allegato N84
-
-Riserve della Norvegia relative agli investimenti e ai servizi
-
-84
-
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
-di estratto, presso la SECO, 3003 Berna.
-
-203
+209
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato O85
+Allegato N87
 
-Riserve della Svizzera relative agli investimenti e ai servizi
+Riserve della Norvegia relative agli investimenti e ai servizi
 
-85
+87
 
-204
+210
 
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
+di estratto, presso la SECO, 3003 Berna.
 
 0.632.31
 
 AELS. Conv.
+
+Allegato O88
+
+Riserve della Svizzera relative agli investimenti e ai servizi
+
+88
+
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+
+211
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 Allegato P
 
@@ -11680,7 +12124,7 @@ di trasporto.
 dell’applicazione del presente allegato.
 4. L’applicazione del presente allegato è parimenti fondata, entro i limiti delle
 competenze degli Stati membri, sui princìpi e sugli obiettivi di una mobilità sostenibile e di una politica dei trasporti coordinata nelle regioni alpine così come menzionati nel capitolo 4 dell’Accordo del 21 giugno 1999 sui trasporti terrestri fra la
-Svizzera e la CE86 (di seguito Accordo Svizzera-CE).
+Svizzera e la CE89 (di seguito Accordo Svizzera-CE).
 Art. 2
 
 Campo d’applicazione
@@ -11694,16 +12138,17 @@ urbani, extraurbani o regionali.
 3. Il presente allegato si applica alle operazioni di trasporto effettuate da imprese di
 trasporto su strada o da imprese ferroviarie con sede in uno degli Stati membri.
 
-86
+89
+
+212
 
 RS 0.740.72
 
-205
-
 0.632.31
-Art. 3
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 3
 
 Definizioni
 
@@ -11766,14 +12211,13 @@ legislazione dello Stato membro;
 Ai fini del presente allegato si intende per:
 –
 
-206
-
 impresa ferroviaria: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per
 ferrovia e che garantisca obbligatoriamente la trazione;
+213
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 –
 
@@ -11840,11 +12284,11 @@ cabotaggio, il transito e i trasporti triangolari.
 3. Gli accordi citati nel paragrafo 1 sono menzionati nell’appendice 9 del presente
 allegato.
 
-207
+214
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Titolo II: Trasporti stradali internazionali
 A. Disposizioni comuni
@@ -11899,11 +12343,11 @@ una tariffa per l’uso dell’infrastruttura, secondo le modalità previste ai 
 2. L’Islanda riceve un contingente di 4 autorizzazioni, il Liechtenstein un contingente di 4000 autorizzazioni e la Norvegia un contingente di 900 autorizzazioni sia
 per il 2001 che per il 2002.
 
-208
+215
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 3. L’Islanda riceve un contingente di 7 autorizzazioni, il Liechtenstein un contingente di 5000 autorizzazioni e la Norvegia un contingente di 1200 autorizzazioni sia
 per il 2003 che per il 2004.
@@ -11947,11 +12391,11 @@ comune accordo dopo la conclusione dell’accordo necessario fra uno qualsiasi d
 Stati membri ed il Paese terzo interessato. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori degli Stati membri relativamente a tale tipo di
 trasporti.
 
-209
+216
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 2. In attesa della conclusione di accordi fra gli Stati membri e i Paesi terzi interessati, il presente allegato non modifica le disposizioni relative ai trasporti triangolari
 contenute negli accordi bilaterali conclusi fra gli Stati membri riguardo al trasporto
@@ -12002,11 +12446,11 @@ Accesso al mercato
 1. I servizi occasionali definiti nell’articolo 1 numero 2.1 dell’appendice 7 sono
 esentati da qualsiasi autorizzazione.
 
-210
+217
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 2. I servizi regolari specializzati, definiti nell’articolo 1 numero 1.2 dell’appendice 7
 sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio degli
@@ -12050,12 +12494,13 @@ Procedure
 Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le
 procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’appendice 7 del presente allegato.
 
-211
+218
 
 0.632.31
-Art.18
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art.18
 
 Disposizione transitoria
 
@@ -12104,11 +12549,11 @@ ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di
 cui è stabilita. Gli Stati membri non rilasciano licenze né prorogano la loro validità
 nei casi in cui non siano riuniti i requisiti fissati dal presente allegato.
 
-212
+219
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 3. Le licenze sono rilasciate dall’autorità responsabile e appositamente designata,
 alle imprese esistenti ed ad imprese nuove, sotto la responsabilità degli Stati membri.
@@ -12156,11 +12601,11 @@ altri organismi corrispondenti interessati. Questi ultimi adottano una decisione
 tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun
 organismo di ripartizione può respingere una domanda. L’organismo di ripartizione
 cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri
-213
+220
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 organismi corrispondenti interessati, al più tardi entro due mesi dalla data di presentazione di tutte le informazioni necessarie. Le procedure per il trattamento di una
 domanda di capacità di infrastruttura sono disciplinate dalle disposizioni figuranti
@@ -12201,13 +12646,12 @@ consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natur
 6. Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai
 raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi
 di cui all’articolo 20 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
-214
+221
 
 0.632.31
-
-AELS. Conv.
-
 Art. 25
+
+Ordinamento tariffale AELS
 
 Ricorso
 
@@ -12257,13 +12701,13 @@ Comitato
 3. Può raccomandare in particolare al Consiglio di modificare le disposizioni delle
 appendici 1 e 3–9 del presente allegato.
 
-215
+222
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
-Allegato P – Appendice 187
+Allegato P – Appendice 190
 
 Disposizioni applicabili
 Per conseguire gli obiettivi del presente allegato e in base alle scadenze stabilite
@@ -12300,16 +12744,16 @@ come segue:
 Il punto 1 (Dati visibili) del capitolo IV dell’allegato I B, relativo al lato
 anteriore della carta del conducente è modificato come segue:
 
-87
-
-216
+90
 
 Aggiornato dal n. 1 della Dec. n. 3/2010 del Consiglio del 20 set. 2010, in vigore per la
 Svizzera dal 20 set. 2010 (RU 2011 1551)
 
+223
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 i)
 
@@ -12368,14 +12812,14 @@ che abroga la direttiva 88/599/CEE del Consiglio (GU L 102,
 dei conducenti di taluni veicoli stradali adibiti al trasporto di merci
 o passeggeri, che modifica il regolamento (CEE) 3820/85 del Con-
 
-217
+224
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 siglio e la direttiva 91/439/CEE del Consiglio e che abroga la
 direttiva 76/914/CEE del Consiglio (GU L 226, 10.9.2003, p. 4).
+
 Ai fini della Convenzione, le disposizioni della direttiva sono modificate
 come segue:
 (a) All’articolo 9 va aggiunto il seguente paragrafo:
@@ -12411,11 +12855,11 @@ aggiunto il seguente paragrafo:
 «Ogni riferimento alla lingua norvegese va inteso come riferimento sia al norvegese standard (‹yrkessjåførbevis›) sia al nuovo
 norvegese (‹yrkessjåførprov›).»
 
-218
-
-AELS. Conv.
+225
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Sezione 3:
 –
@@ -12434,6 +12878,8 @@ Sezione 3:
 
 –
 –
+
+226
 
 Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998,
 relativo al riconoscimento intracomunitario del segno distintivo dello
@@ -12472,14 +12918,19 @@ ravvicinamento delle legislazioni degli Stati membri relative all’uso
 obbligatorio delle cinture di sicurezza sugli autoveicoli di peso inferiore
 a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
 
-219
-
-0.632.31
-
-Ordinamento tariffale AELS
+AELS. Conv.
 
 –
 
+–
+
+–
+
+–
+
+–
+
+0.632.31
 Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua
 al progresso tecnico la direttiva 2000/30/CE del Parlamento europeo e
 del Consiglio relativamente ai limitatori di velocità e alle emissioni di
@@ -12500,14 +12951,6 @@ Direttiva 2000/18/CE del Parlamento europeo e del Consiglio, del
 consulente per la sicurezza dei trasporti su strada, per ferrovia e per via
 navigabile di merci pericolose (GU L 118, 19.5.2000, pag. 41).
 
-–
-
-–
-
-–
-
-–
-
 Sezione 4:
 –
 
@@ -12526,16 +12969,16 @@ Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo d
 Sezione 5:
 –
 
-220
-
 Direttiva 96/49/CE del Consiglio del 23 luglio 1996 per il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci
 pericolose per ferrovia (GU L 235, 17.9.1996, pag. 25), modificata da
 ultimo dalla direttiva 2006/90/CE della Commissione del 3 novembre
 2006 (GU L 305, 4.11.2006, pag. 6).
 
+227
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato P – Appendice 2
 
@@ -12550,11 +12993,11 @@ supera 40 t e che percorrono una distanza di 300 km attraverso la catena alpina,
 di 300 CHF per un veicolo che non soddisfa le norme EURO, 240 CHF per un
 veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo che rispetta almeno la norma EURO II.
 
-221
+228
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato P – Appendice 3
 
@@ -12564,7 +13007,7 @@ Modello d’autorizzazione
 (Testo redatto nella lingua ufficiale o in una delle lingue ufficiali dello Stato AELS
 che rilascia l’autorizzazione)
 Stato che rilascia l’autorizzazione
-Sigla distintiva dello Stato88
+Sigla distintiva dello Stato91
 
 Denominazione dell’autorità o
 dell’organismo competente
@@ -12576,9 +13019,9 @@ La presente autorizzazione permette a
 ......................................................................................................................................
 ......................................................................................................................................
 di effettuare, su tutte le relazioni di traffico, per i tragitti o parti di tragitti effettuati
-sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia89 trasporti internazionali di merci su strada per conto terzi secondo la definizione
+sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia92 trasporti internazionali di merci su strada per conto terzi secondo la definizione
 del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli
-obiettivi dell’Accordo sullo Spazio economico europeo90 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
+obiettivi dell’Accordo sullo Spazio economico europeo93 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
 Osservazioni particolari:
 ......................................................................................................................................
 ......................................................................................................................................
@@ -12586,23 +13029,23 @@ Osservazioni particolari:
 ......................................................................................................................................
 La presente autorizzazione è valida dal ...................................... al ............................
 Rilasciata a......................................................................., il .......................................
-.................................................................................................................................. 91
+.................................................................................................................................. 94
 
-88
-89
-90
 91
-
-222
+92
+93
+94
 
 Sigla distintiva del Paese: IS (Islanda), FL (Liechtenstein), N (Norvegia).
 Designati di seguito «Stati dell’AELS».
 FF 1992 IV 481
 Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
 
-AELS. Conv.
+229
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 (Seconda pagina dell’autorizzazione)
 La presente autorizzazione è rilasciata a norma del regolamento (CEE) n. 881/92 del
@@ -12643,7 +13086,7 @@ abbia omesso di osservare tutte le condizioni cui è soggetto l’uso dell’aut
 abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo dell’autorizzazione.
 
 L’originale dell’autorizzazione deve essere conservato dall’impresa di trasporto.
-Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo92.
+Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo95.
 Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si
 riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio
 non siano immatricolati o ammessi alla circolazione a nome del titolare dell’autorizzazione stessa o siano immatricolati o ammessi alla circolazione in un altro Stato
@@ -12651,27 +13094,27 @@ membro della CE o dell’AELS.
 L’autorizzazione deve essere esibita ogniqualvolta gli agenti preposti al controllo ne
 facciano richiesta.
 
-92
+95
+
+230
 
 Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro
 dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in
 uno Stato membro dell’AELS, adibiti esclusivamente al trasporto merci.
 
-223
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Il titolare è tenuto a rispettare sul territorio di ogni Stato membro della CE o
 dell’AELS le disposizioni legislative, regolamentari e amministrative in vigore in
 tale Stato, in particolare quelle in materia di trasporto e di circolazione.
 
-224
+231
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato P – Appendice 4
 
@@ -12714,12 +13157,11 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-225
+232
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato P – Appendice 5
 
 Elenco delle disposizioni contenute negli accordi bilaterali
@@ -12727,19 +13169,19 @@ stradali conclusi fra i diversi Stati membri relativi al trasporto di
 merci nel traffico triangolare:
 –
 
-Accordo del 26 maggio 199893 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 199896 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 Art. 4: trasporti di merci
 
-93
-
-226
+96
 
 RS 0.741.619.598
 
+233
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato P – Appendice 6
 
@@ -12797,30 +13239,29 @@ notte e, per motivi fondati, di domenica, vale a dire
 civile;
 – suini e pollame destinati alla macellazione;
 – latte fresco e prodotti lattiero-caseari deperibili;
-227
 
-0.632.31
+234
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 –
+–
 
+0.632.31
 materiale da circo, strumenti musicali di orchestre, accessori di teatro
 ecc.;
 quotidiani con articoli redazionali e invii postali spediti nel quadro del
 mandato legale di prestazione di servizi.
 
-–
-
 Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizzazioni valide per un periodo massimo di 12 mesi per un numero indeterminato di viaggi, a condizione che questi siano della stessa natura.
 4. Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse pagando
 un importo destinato a coprire i costi amministrativi.
 
-228
+235
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato P – Appendice 7
 
@@ -12866,11 +13307,11 @@ la procedura di cui alla sezione I.
 agiscono per conto del medesimo committente. I nomi dei trasportatori, nonché, se
 del caso, i punti in cui si effettuano le coincidenze durante il percorso, sono comunicati alle autorità competenti degli Stati membri secondo modalità da definirsi ad
 opera del Comitato.
-229
+236
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 3. Trasporto per conto proprio
 Per trasporti per conto proprio si intendono i trasporti effettuati da una persona fisica
@@ -12927,11 +13368,11 @@ riguardo ai documenti di trasporto dei viaggiatori mediante autobus (GU L 268 de
 5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
 sul territorio degli Stati membri.
 
-230
+237
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 6. L’impresa che gestisce un servizio regolare può utilizzare veicoli di rinforzo per
 far fronte a situazioni temporanee ed eccezionali. In tal caso, il trasportatore deve
@@ -12958,7 +13399,7 @@ Stati membri all’infuori della Svizzera è effettuata conformemente alle dispo
 dell’articolo 6 del regolamento (CEE) n. 684/92, modificato dal regolamento (CE)
 n. 11/98 e integrato nell’Accordo SEE e nell’Accordo Svizzera-CE sui trasporti
 terrestri, e la presentazione delle domande di autorizzazione da parte degli operatori
-svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199894 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
+svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199897 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
 esonerati da autorizzazione in uno Stato membro ma soggetti ad autorizzazione in un
 altro Stato membro, la presentazione delle domande di autorizzazione da parte degli
 operatori svizzeri sarà effettuata presso le autorità competenti dello Stato in cui
@@ -12982,16 +13423,16 @@ L’autorità di rilascio inoltra a queste ultime – nonché alle autorità com
 Stati membri il cui territorio è attraversato senza che siano presi a bordo o deposti
 viaggiatori – una copia della domanda e di ogni altra documentazione utile, insieme
 con la propria valutazione.
-94
+97
+
+238
 
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027
-art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
+art. 82 n. 1]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
 
-231
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 2. Le autorità competenti degli Stati membri cui è stato chiesto l’accordo notificano
 entro due mesi la loro decisione alle autorità di rilascio. Tale termine decorre dalla
@@ -13041,11 +13482,11 @@ compatibili con il presente allegato.
 6. Se la procedura per il raggiungimento dell’accordo di cui al paragrafo 1 non ha
 esito positivo, si può adire il Comitato.
 
-232
+239
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 7. Il Comitato adotta quanto prima una decisione, che entra in vigore entro 30 giorni
 dalla sua notifica agli Stati membri interessati.
@@ -13090,11 +13531,11 @@ a tali informazioni.
 d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di
 un servizio regolare.
 
-233
+240
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Sezione II:
 Servizi occasionali e altri servizi non soggetti ad autorizzazione
@@ -13152,11 +13593,11 @@ esibita agli agenti preposti al controllo che ne facciano richiesta, l’attesta
 una copia conforme di essa). Nel caso dei servizi di cui all’articolo 14 paragrafo 2
 dell’allegato, il contratto, o una copia autenticata di esso, funge da documento di
 controllo.
-234
+241
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 2. I trasportatori che effettuano trasporti internazionali di viaggiatori con autobus
 autorizzano i controlli intesi a garantire che i servizi siano effettuati correttamente,
@@ -13199,11 +13640,11 @@ Tali sanzioni sono determinate in funzione della gravità dell’infrazione comm
 dal titolare della licenza rilasciata da uno Stato membro, e del numero totale delle
 copie conformi di cui egli dispone per il suo traffico internazionale.
 
-235
+242
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato P – Appendice 8
 
@@ -13212,7 +13653,7 @@ bilaterali conclusi fra gli Stati membri relative al rilascio di
 autorizzazioni al trasporto di viaggiatori nel traffico triangolare:
 –
 
-Accordo del 4 marzo 199995 fra il Consiglio federale svizzero e il Governo
+Accordo del 4 marzo 199998 fra il Consiglio federale svizzero e il Governo
 del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
 di viaggiatori
 Art. 3: trasporti occasionali di viaggiatori
@@ -13221,76 +13662,75 @@ Art. 5: trasporti interni
 
 –
 
-Accordo del 26 maggio 199896 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 199899 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 Art. 3: trasporti di persone
 Art. 6: divieto di trasporti all’interno del Paese
 
-95
-96
-
-236
-
-RS 0.741.619.514.1
-RS 0.741.619.598
-
-AELS. Conv.
-
-0.632.31
-Allegato P – Appendice 9
-
-Elenco degli accordi bilaterali conclusi fra gli Stati membri
-e interamente o parzialmente relativi al campo di applicazione
-materiale dell’allegato:
-
-97
 98
 99
 
-–
-
-Accordo del 26 maggio 199897 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
-di merci su strada
-
-–
-
-Trattato del 29 marzo 192398 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
-
-–
-
-Accordo del 4 marzo 199999 fra il Consiglio federale svizzero e il Governo
-del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
-di viaggiatori
-
-RS 0.741.619.598
-RS 0.631.112.514
 RS 0.741.619.514.1
+RS 0.741.619.598
 
-237
+243
 
 0.632.31
 
 Ordinamento tariffale AELS
 
+Allegato P – Appendice 9
+
+Elenco degli accordi bilaterali conclusi fra gli Stati membri
+e interamente o parzialmente relativi al campo di applicazione
+materiale dell’allegato:
+–
+
+Accordo del 26 maggio 1998100 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+di merci su strada
+
+–
+
+Trattato del 29 marzo 1923101 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
+
+–
+
+Accordo del 4 marzo 1999102 fra il Consiglio federale svizzero e il Governo
+del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
+di viaggiatori
+
+100
+101
+102
+
+244
+
+RS 0.741.619.598
+RS 0.631.112.514
+RS 0.741.619.514.1
+
+AELS. Conv.
+
+0.632.31
 Allegato P – Appendice 10
 
 Zona di frontiera della Svizzera
 La zona di frontiera è definita nell’allegato 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il 2 aprile
 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a
-partire dall’ufficio doganale100.
+partire dall’ufficio doganale103.
 
-100
-
-238
+103
 
 Questo documento può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato
 membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
 
+245
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
-Allegato Q101
+Allegato Q104
 
 Trasporto aereo
 (art. 29 della Convenzione)
@@ -13330,19 +13770,20 @@ Società
 comprese le società cooperative, e le altre persone giuridiche contemplate dal diritto
 pubblico o privato, a eccezione delle società che non si prefiggono scopi di lucro.
 
-101
+104
+
+246
 
 Aggiornato dalle Dec. del Consiglio n. 3/2004 del 5 nov. 2004 (RU 2005 1639 2201), n.
 1/2006 del 3 feb. 2006 (RU 2009 297), n. 5/2007 del 13 dic. 2007 (RU 2009 299), n.
 4/2009 del 19 nov. 2009 (RU 2012 627), n. 7/2011 del 4 ott. 2011 (RU 2012 907) e n.
 1/2012 del 22 mar. 2012, in vigore per la Svizzera dal 22 mar. 2012 (RU 2012 2897).
 
-239
-
 0.632.31
-Art. 5
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 5
 
 Eccezioni
 
@@ -13397,13 +13838,12 @@ delle disposizioni dell’articolo 6 e, se necessario, può presentare osservazi
 che sia assunta una decisione definitiva. Su richiesta di uno Stato membro, il Consiglio esamina qualsiasi misura opportuna che si renda necessaria ai fini e per gli
 effetti del presente allegato.
 
-240
+247
 
 0.632.31
-
-AELS. Conv.
-
 Art. 8
+
+Ordinamento tariffale AELS
 
 Accordi bilaterali esistenti
 
@@ -13433,13 +13873,13 @@ della stagione aeronautica in corso a tali date.
 presente allegato e delle norme del regolamento (CEE) n. 2407/92 del Consiglio
 richiamate dall’appendice al presente allegato.
 
-241
+248
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato Q – Appendice
+
 Ai fini della presente appendice:
 –
 
@@ -13481,11 +13921,11 @@ n. 2000/79
 Direttiva del Consiglio, del 27 novembre 2000, relativa all’attuazione dell’accordo
 europeo sull’organizzazione dell’orario di lavoro del personale di volo
 
-242
-
-AELS. Conv.
+249
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 nell’aviazione civile concluso da Association of European Airlines (AEA), European
 Transport Workers’ Federation (ETF), European Cockpit Association (ECA), European Regions Airline Association (ERA) e International Air Carrier Association
@@ -13521,11 +13961,11 @@ n. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo
 in caso di incidenti
 
-243
+250
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 (Art. 1–8)
 n. 889/2002
@@ -13560,11 +14000,11 @@ aeromobili.
 n. 859/2008
 Regolamento della Commissione del 20 agosto 2008 recante modifica del regolamento (CEE) n. 3922/91 per quanto riguarda i requisiti tecnici comuni e le procedure
 amministrative applicabili al trasporto commerciale mediante aeromobili.
-244
-
-AELS. Conv.
+251
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 3. Sicurezza aerea
 n. 94/56
@@ -13607,11 +14047,11 @@ Gulfstream G-V
 – A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – tipo Gulfstream G-IV
 – A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – tipo MD 900.
 
-245
+252
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 n. 1643/2003
 Regolamento del Parlamento europeo e del Consiglio del 22 luglio 2003 che modifica il regolamento (CE) n. 1592/2002 recante regole comuni nel settore
@@ -13648,11 +14088,11 @@ progettazione e di produzione.
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
 Per quanto riguarda la Svizzera, la data ‹28 settembre 2003› alla quale si fa riferimento nell’articolo 2 paragrafi 3, 4, 6, 8, 10, 11, 13 e 14 è sostituita dalla data ‹1°
 dicembre 2006›.
-246
-
-AELS. Conv.
+253
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 n. 381/2005
 Regolamento della Commissione, del 7 marzo 2005, che modifica il regolamento
@@ -13685,11 +14125,11 @@ Direttiva del Parlamento europeo e del Consiglio, del 13 giugno 2003 relativa al
 segnalazione di taluni eventi nel settore dell’aviazione civile. (Art. 1–12)
 n. 2111/2005
 Regolamento del Parlamento europeo e del Consiglio del 14 dicembre 2005 relativo
-all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del traspor247
+all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del traspor254
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 to aereo sull’identità del vettore aereo effettivo e che abroga l’articolo 9 della direttiva 2004/36/CE.
 N. 473/2006
@@ -13723,11 +14163,11 @@ definizione delle priorità per le ispezioni a terra degli aeromobili che utiliz
 aeroporti comunitari.
 n. 1056/2008
 Regolamento della Commissione del 27 ottobre 2008 recante modifica del regolamento (CE) n. 2042/2003 sul mantenimento della navigabilità di aeromobili e di
-248
-
-AELS. Conv.
+255
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del
 personale autorizzato a tali mansioni.
@@ -13758,11 +14198,11 @@ Regolamento di esecuzione della Commissione, del 19 aprile 2010, recante modific
 del regolamento (CE) n. 474/2006 che istituisce un elenco comunitario dei vettori
 aerei soggetti a un divieto operativo all’interno della Comunità.
 
-249
+256
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 4. Protezione della navigazione aerea
 n. 300/2008
@@ -13796,11 +14236,11 @@ Regolamento della Commissione del 23 aprile 2010 recante modifica del regolament
 per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
 civile.
 
-250
-
-AELS. Conv.
+257
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 n. 358/2010
 Regolamento della Commissione del 23 aprile 2010 recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate
@@ -13832,11 +14272,11 @@ particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicur
 dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
 regolamento (CE) n. 300/2008.
 
-251
+258
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 n. 9139/2010
 Decisione della Commissione, del 20 dicembre 2010 che modifica la decisione
@@ -13864,7 +14304,7 @@ b)
 
 Per quanto concerne l’Islanda, l’ultimo periodo dell’articolo 14 si intende
 modificato come segue:
-‹Questo sistema è compatibile con l’articolo 15 della Convenzione internazionale per l’aviazione civile di Chicago102 del 1944 relativa all’aviazione
+‹Questo sistema è compatibile con l’articolo 15 della Convenzione internazionale per l’aviazione civile di Chicago105 del 1944 relativa all’aviazione
 civile internazionale e con il sistema di tasse di Eurocontrol relativo alle tasse di rotta o agli accordi di finanziamento congiunto amministrati dall’ICAO
 per la regione nord-atlantica.›
 
@@ -13883,15 +14323,15 @@ Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004,
 sull’organizzazione e l’uso dello spazio aereo nel cielo unico europeo (‹regolamento
 sullo spazio aereo›).
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-102
-
-252
+105
 
 RS 0.748.0
 
-AELS. Conv.
+259
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Questo regolamento non si applica al Liechtenstein.
 n. 552/2004
@@ -13935,11 +14375,11 @@ l’applicazione di un protocollo per il trasferimento di messaggi di volo ai fi
 notifica, del coordinamento e del trasferimento dei voli tra gli enti di controllo del
 traffico aereo.
 
-253
+260
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 n. 1265/2007
 Regolamento della Commissione del 26 ottobre 2007 che stabilisce le prescrizioni
@@ -13975,11 +14415,11 @@ n. 1794/2006
 Regolamento della Commissione del 6 dicembre 2006 che istituisce un sistema di
 tariffazione comune per i servizi di navigazione aerea (applicabile in Svizzera con
 
-254
-
-AELS. Conv.
+261
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 l’entrata in vigore della legislazione svizzera in materia, al più tardi il 1° gennaio
 2012).
@@ -14016,11 +14456,11 @@ aereo.
 n. 437/2003
 Regolamento del Parlamento europeo e del Consiglio del 27 febbraio 2003 relativo
 alle statistiche sui trasporti aerei di passeggeri, merci e posta.
-255
+262
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
 essere lette con l’adattamento seguente:
@@ -14069,9 +14509,6 @@ Bakki
 1
 
 Norvegia: Elenco degli aeroporti comunitari
-
-256
-
 Codice ICAO dell’aeroporto
 
 Denominazione dell’aeroporto
@@ -14125,10 +14562,13 @@ Hammerfest
 3
 2
 1
+263
 
 0.632.31
 
-AELS. Conv.
+264
+
+Ordinamento tariffale AELS
 
 Codice ICAO dell’aeroporto
 
@@ -14220,11 +14660,9 @@ Stavanger Sola
 1
 3
 
-257
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R
 
@@ -14258,11 +14696,9 @@ servizio al pubblico nel campo della produzione, del trasporto o della
 distribuzione di gas o di calore o l’approvvigionamento di queste reti in
 gas o calore,
 (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione
-di petrolio, gas, carbone o altri combustibili solidi103;
+di petrolio, gas, carbone o altri combustibili solidi106;
 
-103
-
-258
+106
 
 In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un
 servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che
@@ -14276,11 +14712,13 @@ sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanc
 Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del
 Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
 
+265
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
-(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP104, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
+(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP107, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
 uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate
 ai punti da (i) a (v) qui di seguito:
 (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un
@@ -14320,16 +14758,17 @@ Servizi
 Per quanto concerne i servizi, compresi quelli di costruzione, il presente allegato si
 applica a quelli enumerati alle appendici 10 e 11 del presente allegato.
 
-104
+107
+
+266
 
 RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
 
-259
-
 0.632.31
-Art. 5
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 5
 
 Valori soglia
 
@@ -14357,7 +14796,7 @@ Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti a
 sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri
 Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della
 Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo
-sviluppo del mercato interno svizzero105 o altri provvedimenti notificati dagli Stati
+sviluppo del mercato interno svizzero108 o altri provvedimenti notificati dagli Stati
 membri e che figurano nell’appendice 12 del presente allegato.
 Art. 8
 
@@ -14372,20 +14811,19 @@ Gli Stati membri assicurano che le procedure di aggiudicazione e di contestazion
 siano non discriminatorie e trasparenti. Le procedure di aggiudicazione e di contestazione specificate nell’appendice 14 sono applicabili agli enti previsti dal presente
 allegato.
 
-105
-
-260
+108
 
 Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del
 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori
 soglia (RS 943.02). La legge tratta dello sviluppo del mercato interno svizzero tenendo
 conto della struttura federale della Svizzera.
 
+267
+
 0.632.31
-
-AELS. Conv.
-
 Art. 10
+
+Ordinamento tariffale AELS
 
 Scambio d’informazioni
 
@@ -14402,11 +14840,11 @@ allegato.
 allegato e delle appendici.
 3. Il Consiglio può modificare l’articolo 5 e le appendici del presente allegato.
 
-261
+268
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 1
 
@@ -14425,11 +14863,11 @@ Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti opera
 conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-262
+269
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 2
 
@@ -14450,16 +14888,18 @@ jf. kap. V (LOV 1917-12-14 16, kap. 1), oppure
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oppure Energiloven (LOV 199006-29 50).
 Svizzera
 Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il
-diritto di esproprio a norma della legge federale del 24 giugno 1902106 concernente
+diritto di esproprio a norma della legge federale del 24 giugno 1902109 concernente
 gli impianti elettrici a corrente forte e a corrente debole.
 Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre
-1916107 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
-1959108 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+1916110 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
+1959111 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
 Ad esempio: CKW, ATEL, EGL.
 
-106
-107
-108
+109
+110
+111
+
+270
 
 RS 734.0
 RS 721.80
@@ -14467,11 +14907,9 @@ RS 721.80
 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
 Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
 
-263
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 3
 
@@ -14487,21 +14925,22 @@ Enti che trasportano o distribuiscono il calore secondo la Lov om produksjon, om
 (Energiloven).
 Svizzera
 Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a
-norma dell’articolo 2 della legge federale del 4 ottobre 1963109 sugli impianti di
+norma dell’articolo 2 della legge federale del 4 ottobre 1963112 sugli impianti di
 trasporto in condotta di combustibili e carburanti liquidi o gassosi.
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
 Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-109
-
-264
+112
 
 RS 746.1
 
-AELS. Conv.
+271
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato R – Appendice 4
 
 Prospezione ed estrazione di petrolio o gas
@@ -14516,21 +14955,20 @@ undersøkelse etter og utvinning av petroleum i grunnen under norsk landomrade
 (LOV 1973-05-04 21).
 Svizzera
 Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in
-conformità del Concordato del 24 settembre 1955110 concernente la ricerca e lo
+conformità del Concordato del 24 settembre 1955113 concernente la ricerca e lo
 sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo,
 Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
 Ad esempio : Seag AG.
 
-110
+113
+
+272
 
 RU 1957 169
 
-265
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato R – Appendice 5
 
 Prospezione ed estrazione di carbone e di altri combustibili
@@ -14544,11 +14982,11 @@ Norvegia
 Svizzera
 –
 
-266
+273
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 6
 
@@ -14564,21 +15002,21 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 Svizzera
 Ferrovie federali svizzere (FFS)
 Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge
-federale del 20 dicembre 1957111 sulle ferrovie, nella misura in cui gestiscano servizi
-di trasporto pubblico per ferrovia a scartamento normale e ridotto.112
+federale del 20 dicembre 1957114 sulle ferrovie, nella misura in cui gestiscano servizi
+di trasporto pubblico per ferrovia a scartamento normale e ridotto.115
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
-111
-112
+114
+115
+
+274
 
 RS 742.101
 Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
 
-267
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 7
 
@@ -14597,33 +15035,33 @@ av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11
 100) (Jernbaneloven).
 Svizzera
 Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della
-legge federale del 20 dicembre 1957113 sulle ferrovie.
+legge federale del 20 dicembre 1957116 sulle ferrovie.
 Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1
-della legge federale del 29 marzo 1950114 sulle imprese filoviarie.
+della legge federale del 29 marzo 1950117 sulle imprese filoviarie.
 Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri
 secondo un orario in forza di una concessione a norma dell’articolo 4 della legge
-federale del 18 giugno 1993115 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995116
+federale del 18 giugno 1993118 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995119
 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale
 sulle ferrovie.
 
-113
-114
-115
+116
+117
+118
 
 RS 742.101
 RS 744.21
 [RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2. RU
 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
 (RS 745.1).
-116 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
-l'O del 4 nov. 2009 sulle concessioni e sul finanziamentodell’infrastruttura ferroviaria
+119 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
+l’O del 4 nov. 2009 sulle concessioni e sul finanziamentodell’infrastruttura ferroviaria
 (RS 742.120).
 
-268
+275
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 8
 
@@ -14637,19 +15075,18 @@ Enti attivi nel campo degli impianti aeroportuali secondo la Luftfartsloven (LOV
 1993-06-11 101).
 Svizzera
 Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37
-capoverso 1 della legge federale del 21 dicembre 1948117 sulla navigazione aerea.
+capoverso 1 della legge federale del 21 dicembre 1948120 sulla navigazione aerea.
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-117
+120
+
+276
 
 RS 748.0
 
-269
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato R – Appendice 9
 
 Enti contraenti nel campo degli impianti portuali marittimi
@@ -14665,11 +15102,11 @@ Enti secondo la Havneloven (LOV 1984-06-08 51).
 Svizzera
 –
 
-270
+277
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 10
 
@@ -14684,7 +15121,7 @@ Servizi di manutenzione e riparazione
 
 6112, 6122, 633, 886
 
-Servizi di trasporto terrestre118, compresi quelli
+Servizi di trasporto terrestre121, compresi quelli
 effettuati con veicoli blindati e i servizi di corriere,
 ma esclusi i trasporti di posta
 
@@ -14703,7 +15140,7 @@ di trasporti per ferrovia) e per via aerea
 
 Servizi di telecomunicazione
 
-752119
+752122
 
 Servizi finanziari:
 
@@ -14715,7 +15152,7 @@ servizi assicurativi
 
 b)
 
-servizi bancari e d’investimento120
+servizi bancari e d’investimento123
 
 812, 814
 
@@ -14735,7 +15172,7 @@ Servizi di studio di mercato e di sondaggio
 Servizi di consulenza nel campo della gestione e
 servizi connessi
 
-865, 866121
+865, 866124
 
 867
 Servizi d’architettura; servizi d’ingegneria,
@@ -14744,26 +15181,26 @@ del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi 
 e di analisi tecnica
 Servizi pubblicitari
 
-871
+121
+122
 
-118
-119
+871
 
 Esclusi i servizi di trasporto per ferrovia.
 Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di
 telecomunicazione via satellite.
-120 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
+123 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
 trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle
 banche centrali.
-121 Esclusi i servizi d’arbitraggio e di conciliazione.
+124 Esclusi i servizi d’arbitraggio e di conciliazione.
 
-271
+278
 
 0.632.31
 
-Oggetto
+AELS. Conv.
 
-Ordinamento tariffale AELS
+Oggetto
 
 Numeri di riferimento CPC (classifica
 centrale dei prodotti)
@@ -14780,12 +15217,16 @@ rifiuti: servizi di risanamento e servizi affini
 Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato,
 compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
 negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi122.
+dell’Accordo generale sugli scambi di servizi125.
 Il presente allegato non si applica:
+
+125
+126
+
 1.
 
 agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3
-dell’AAP123 in base a un diritto esclusivo, di cui tale ente beneficia in forza
+dell’AAP126 in base a un diritto esclusivo, di cui tale ente beneficia in forza
 di disposizioni legislative, regolamentari o amministrative pubblicate;
 
 2.
@@ -14811,17 +15252,14 @@ all’appalto di manodopera;
 agli appalti riguardanti l’acquisto, lo sviluppo, la produzione o la coproduzione di elementi di programmi da parte di organismi radiotelevisivi e agli
 appalti relativi alle fasce orarie per le trasmissioni.
 
-122
-123
-
-272
-
 RS 0.632.20 All. 1B
 RS 0.632.231.422
 
+279
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 11
 
@@ -14866,37 +15304,37 @@ Altri servizi
 
 Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli
 elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi124 (GATS).
+dell’Accordo generale sugli scambi di servizi127 (GATS).
 
-124
+127
+
+280
 
 RS 0.632.20 All. 1B
 
-273
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato R – Appendice 12
 
 Provvedimenti notificati dagli Stati membri
 Provvedimenti notificati dalla Svizzera:
 –
 
-125
-
-274
+128
 
 I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e
 nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale
-sul mercato interno del 6 ottobre 1995125.
+sul mercato interno del 6 ottobre 1995128.
 
 RS 943.02
 
-AELS. Conv.
+281
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato R – Appendice 13
 
 Eccezioni
@@ -14932,11 +15370,11 @@ attribuiscono per fini diversi dal perseguimento delle loro attività di cui all
 dell’allegato, ovvero per perseguire le proprie attività al di fuori di ciascuno Stato
 membro, non utilizzando la rete o l’area geografica di tale Stato membro.
 
-275
+282
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
 
 Rivendita o affitto a terzi
 Le disposizioni dell’allegato non si applicano agli appalti aggiudicati a fini di rivendita o di affitto a terzi, quando l’ente aggiudicatore non goda di diritti speciali o
@@ -14968,16 +15406,16 @@ agli acquisti che esercitano un’attività ai sensi dell’articolo 2(a) dell�
 questi contratti hanno per oggetto il rifinanziamento secondo il modello «sale and
 lease back» di un appalto aggiudicato conformemente alle regole dell’allegato.
 
-276
+283
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 14
 
 Procedure di aggiudicazione e di contestazione
-Le seguenti disposizioni dell’AAP126 sono applicabili all’allegato:
+Le seguenti disposizioni dell’AAP129 sono applicabili all’allegato:
 Articolo II
 
 Valutazione degli appalti
@@ -15051,33 +15489,32 @@ Articolo XXIV (6) (a & b)
 
 Disposizioni finali (Rettifiche o modifiche)
 
-126
+129
+
+284
 
 RS 0.632.231.422
 
-277
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato S
 
 Organi, comitati e altri organismi istituiti dal Consiglio
 (art. 43 par. 3 della Convenzione)
 Comitati
-1. ...127
-2. Comitato degli esperti in materia di ostacoli tecnici agli scambi128
-3. Comitato degli esperti in materia di origine e dogana129
-4. ...130
-5. Comitato economico131
-6. ...132
-7. Comitato di parlamentari133
-8. Comitato consultivo134
-9. Comitato del bilancio135
-10. Commissione di revisione dei conti136
-11. ...137
-12. Comitato per le relazioni con i Paesi terzi138
+1. ...130
+2. Comitato degli esperti in materia di ostacoli tecnici agli scambi131
+3. Comitato degli esperti in materia di origine e dogana132
+4. ...133
+5. Comitato economico134
+6. ...135
+7. Comitato di parlamentari136
+8. Comitato consultivo137
+9. Comitato del bilancio138
+10. Commissione di revisione dei conti139
+11. ...140
+12. Comitato per le relazioni con i Paesi terzi141
 13. Comitato in materia di sementi (allegato E)
 14. Comitato in materia di agricoltura biologica (allegato F)
 15. Comitato istituito nell’allegato I
@@ -15085,10 +15522,7 @@ Comitati
 17. Comitato in materia di trasporti terrestri (allegato P)
 18. Comitato in materia di trasporto aereo (allegato Q)
 19. Comitato in materia di appalti pubblici (allegato R)
-20. Comitato di facilitazione del commercio139
-127
-128
-129
+20. Comitato di facilitazione del commercio142
 130
 131
 132
@@ -15099,8 +15533,9 @@ Comitati
 137
 138
 139
-
-278
+140
+141
+142
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
@@ -15118,22 +15553,23 @@ Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 2/96.
 Dec. del Consiglio n. 1/2010 (RU 2010 3989).
 
-AELS. Conv.
+285
 
 0.632.31
-
 Gruppo di esperti
-1. a 6. ...140
+1. a 6. ...143
 
-140
+143
+
+286
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 
-279
+Ordinamento tariffale AELS
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato T
 
@@ -15176,11 +15612,11 @@ formulare proposte orali.
 del tribunale arbitrale. Con l’accordo delle parti della controversia, è possibile prorogare questo termine di tre mesi.
 10. Le parti della controversia si assumono in misura uguale le spese del tribunale
 arbitrale, compresi gli onorari dei suoi membri. Gli onorari e le spese dovuti ai
-280
+287
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 membri del tribunale arbitrale fissati in virtù dei presenti articoli sottostanno alle
 tariffe stabilite dal Consiglio e in vigore al momento della costituzione del tribunale
@@ -15228,12 +15664,11 @@ un effetto equivalente al pregiudizio subìto.
 giorni dalla data della richiesta di cui al paragrafo 2 o entro un altro termine pattuito
 dalle parti della controversia.
 
-281
+288
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato U
 
 Applicazione territoriale
@@ -15243,11 +15678,11 @@ dell’AELS del 21 giugno 2001, il Regno di Norvegia può esentare il territorio
 Svalbard dall’applicazione della Convenzione, eccetto nell’ambito degli scambi di
 merci.
 
-282
+289
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Atto finale
 Concluso a Vaduz il 21 giugno 2001
@@ -15281,6 +15716,8 @@ Allegato VI
 Allegato VII
 Allegato VIII
 
+290
+
 Allegato Dbis della Convenzione – Elenco delle concessioni
 tariffali relative ai prodotti agricoli
 Allegato J della Convenzione – Sementi
@@ -15305,22 +15742,11 @@ Protocollo 3
 Appendice 3 Riconoscimento reciproco delle qualifiche
 professionali (diplomi, certificati e altri titoli)
 
-283
+AELS. Conv.
 
 0.632.31
 
 Annexe IX
-Allegato X
-Allegato XI
-Allegato XII
-Allegato XIII
-
-Allegato XIV
-Allegato XV
-
-284
-
-Ordinamento tariffale AELS
 
 Allegato P della Convenzione – Riserve dell’Islanda relative agli
 investimenti e ai servizi
@@ -15368,9 +15794,19 @@ Appendice 7 Enti preposti agli acquisti nel campo dei trasporti
 urbani su rotaia, delle tramvie, delle filovie o delle
 linee d’autobus
 
+Allegato X
+Allegato XI
+Allegato XII
+Allegato XIII
+
+Allegato XIV
+Allegato XV
+
+291
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Appendice 8
 
@@ -15434,11 +15870,11 @@ della Norvegia e della Svizzera relativa al protocollo 1, appendice 2 dell’all
 I plenipotenziari degli Stati dell’AELS hanno infine preso atto dell’errata corrige
 allegata al presente Atto finale.
 
-285
+292
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Fatto a Vaduz, il 21 giugno 2001, in un solo esemplare in inglese, facente fede, che
 sarà depositato presso il Governo di Norvegia.
@@ -15459,8 +15895,6 @@ Svizzera
 8 marzo
 12 aprile
 
-286
-
 Entrata in vigore
 
 2002
@@ -15478,33 +15912,35 @@ Entrata in vigore
 2002
 2002
 
-AELS. Conv.
-
-0.632.31
-Dichiarazione comune
-
-Evoluzione del diritto
-Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
-da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo141 e agli
-Accordi bilaterali del 21 giugno 1999142 tra la Confederazione Svizzera, da una
-parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
-dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
-conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
-CE.
-
-141
-142
-
-FF 1992 IV 481
-RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
-0.946.526.81
-
-287
+293
 
 0.632.31
 
 Ordinamento tariffale AELS
 
+Dichiarazione comune
+
+Evoluzione del diritto
+Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
+da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo144 e agli
+Accordi bilaterali del 21 giugno 1999145 tra la Confederazione Svizzera, da una
+parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
+dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
+conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
+CE.
+
+144
+145
+
+294
+
+FF 1992 IV 481
+RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
+0.946.526.81
+
+AELS. Conv.
+
+0.632.31
 Dichiarazione comune
 
 Concorrenza
@@ -15518,11 +15954,11 @@ particolare le notifiche, le consultazioni e gli scambi di informazioni, allo sc
 facilitare un’applicazione efficace dell’articolo 18 (ex art. 15). Gli Stati membri
 concludono accordi di cooperazione qualora lo ritengano auspicabile.
 
-288
+295
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Dichiarazione comune
 
@@ -15533,12 +15969,11 @@ reciproco riconoscimento in materia di valutazione della conformità a condizion
 che le modalità previste agli articoli 53 e 59 della Convenzione (versione consolidata) e all’articolo 10 dell’allegato I non ostacolino il buon funzionamento della cooperazione in questo ambito, anche nei confronti della Comunità europea. Gli Stati
 membri riesaminano tali modalità se necessario.
 
-289
+296
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Dichiarazione comune
 
 Applicazione parallela dell’Allegato I (versione consolidata)
@@ -15546,21 +15981,21 @@ sul reciproco riconoscimento in materia di valutazione
 della conformità e dell’Accordo sul reciproco riconoscimento
 tra la Svizzera e la CE
 Gli Stati membri convengono che l’allegato deve essere applicato parallelamente
-all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità143.
+all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità146.
 Gli Stati membri si impegnano ad aggiornare le appendici dell’allegato I (versione
 consolidata) al più tardi un mese dopo l’entrata in vigore di quest’ultimo.
 Per evitare ogni dubbio gli Stati membri confermano che, ai sensi dell’allegato, i
 rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati da organismi riconosciuti in virtù dell’ARR tra la Svizzera e la CE sono accettati.
 
-143
-
-290
+146
 
 RS 0.946.526.81
 
+297
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Dichiarazione comune
 
@@ -15578,12 +16013,11 @@ delle sperimentazioni cliniche nella Comunità europea, il reciproco riconoscime
 del controllo ufficiale di dette sperimentazioni dovrà essere esaminato dettagliatamente in un futuro prossimo e le modalità pratiche dovranno essere fissate in un
 capitolo distinto.
 
-291
+298
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Dichiarazione comune
 
 Contingenti per i veicoli pesanti
@@ -15591,11 +16025,11 @@ Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui tr
 terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
 l’utilizzazione dei contingenti per i veicoli pesanti.
 
-292
+299
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Dichiarazione comune
 
@@ -15603,12 +16037,11 @@ Protezione degli investimenti in relazione con Stati terzi
 Gli Stati membri intendono convenire linee direttive comuni per proteggere gli
 investimenti dei loro rispettivi investitori in Stati terzi.
 
-293
+300
+
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Dichiarazione
 
 Dichiarazione della Norvegia e della Svizzera
@@ -15619,4 +16052,10 @@ disoccupazione, le disposizioni di cui ai paragrafi 1.2 e 1.3 del protocollo 1, 
 mercato del lavoro di Norvegia e Svizzera prima dell’entrata in vigore dell’Accordo
 di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001.
 
-294
+301
+
+0.632.31
+
+302
+
+Ordinamento tariffale AELS
