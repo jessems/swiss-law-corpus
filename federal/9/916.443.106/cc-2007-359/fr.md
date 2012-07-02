@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120625-fr-pdf-a.pdf"
+version: "2012-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 25 juin 2012)
+du 16 mai 2007 (Etat le 3 juillet 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -221,7 +221,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 1112/2011, JO L 287 du 4.11.2011, p. 32.
+no 497/2012, JO L 152 du 13.6.2012, p. 1.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -248,6 +248,7 @@ d’estomacs, vessies et boyaux traités destinés à la consommation humaine en
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par le règlement d’exécution
 (UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
+Décision 2007/453/CE de la Commission du 29 juin 2007
 
 17
 
@@ -263,8 +264,8 @@ nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2
 461), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 28 fév. 2012 (RO 2012 961), du
 29 mars 2012 (RO 2012 1607), du 5 avril 2012 (RO 2012 1771), du 26 avril 2012 (RO
-2012 2413), du 16 mai 2012 (RO 2012 2857), du 21 mai 2012 (RO 2012 2913), le ch. I de
-l’O du DFE du 29 mars 2012 (RO 2012 1607) et de l’O de l’OVF du 11 juin 2012, en vigueur depuis le 25 juin 2012 (RO 2012 3469).
+2012 2413), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469) et du 19
+juin 2012, en vigueur depuis le 3 juillet 2012 (RO 2012 3575).
 
 Ordonnance sur les contrôles OITE
 
@@ -274,7 +275,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
@@ -866,7 +866,7 @@ Directive 2004/68/CE du Conseil du 26 avril 2004 établissant
 les règles de police sanitaire relatives à l’importation et
 au transit, dans la Communauté, de certains ongulés vivants,
 modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant la directive 72/462/CEE, version du JO L 139 du
-30.4.2004, p. 320, rectifiée au JO L 226 du 25.6.2004, p. 128;
+30.4.2004, p. 320, JO L 226 du 25.6.2004, p. 128;
 modifiée en dernier lieu par la décision d’exécution
 2012/253/UE, JO L 125 du 12.5.2012, p. 51.
 Règlement (UE) no 206/2010 de la Commission du
@@ -877,7 +877,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 1112/2011, JO L 287 du 4.11.2011, p. 32.
+no 497/2012, JO L 152 du 13.6.2012, p. 1.
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention,
 le contrôle et l’éradication de certaines encéphalopathies
