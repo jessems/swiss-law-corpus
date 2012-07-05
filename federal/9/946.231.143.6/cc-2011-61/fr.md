@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2012-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20120516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20120516-fr-pdf-a.pdf"
+version: "2012-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20120706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20120706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 16 mai 2012)
+du 19 janvier 2011 (Etat le 6 juillet 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -42,31 +42,31 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des fonds, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
-c.
-
-transfert de fonds: toute opération effectuée par voie électronique pour le
-compte d’un donneur d’ordre par l’intermédiaire d’un prestataire de services
-de paiement en vue de mettre des fonds à la disposition d’un bénéficiaire
-auprès d’un prestataire de services de paiement, le donneur d’ordre et le
+c.2 transfert de fonds: toute opération effectuée par des moyens non électroniques, tels que le numéraire ou les chèques, ou par voie électronique, pour
+le compte d’un donneur d’ordre par l’intermédiaire d’un prestataire de services de paiement, en vue de mettre des fonds à la disposition d’un bénéficiaire auprès d’un prestataire de services de paiement, le donneur d’ordre et le
 bénéficiaire pouvant être ou non la même personne;
-
 d.
 
 banque iranienne:
 1. une banque ayant son siège en République islamique d’Iran (Iran), y
 compris la Banque centrale d’Iran,
-2. les succursales et filiales d’une banque ayant son siège en Iran,
 
 RO 2011 383
 1
 RS 946.231
+2
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
 
 1
 
 946.231.143.6
+2.
 3.
 
 Commerce extérieur
+
+les succursales et filiales d’une banque ayant son siège en Iran,
 
 une banque n’ayant pas son siège en Iran, mais qui est contrôlée par
 des personnes ou des entités ayant leur siège en Iran;
@@ -135,10 +135,10 @@ c.
 946.231.143.6
 
 aux biens destinés à être utilisés en Iran en raison d’obligations incombant à
-la Suisse au titre de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)2.
+la Suisse au titre de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)3.
 
 5 Dans le cadre de la procédure prévue à l’art. 16 de l’ordonnance du 25 juin 1997
-sur le contrôle des biens (OCB)3 et en conformité avec les décisions du Conseil de
+sur le contrôle des biens (OCB)4 et en conformité avec les décisions du Conseil de
 sécurité de l’ONU, ou du comité compétent en matière de sanctions, le Secrétariat
 d’Etat à l’économie (SECO) peut autoriser des dérogations aux interdictions prévues
 aux al. 1 à 3.
@@ -195,8 +195,8 @@ sorte, y compris d’armes et de munitions, de véhicules et d’équipements mi
 de matériels paramilitaires, de même que de leurs accessoires et pièces de rechange,
 à des personnes ou des entités iraniennes ou à des fins d’utilisation en Iran sont
 interdits.
-2
 3
+4
 
 RS 0.515.08
 RS 946.202.1
@@ -236,9 +236,45 @@ b.
 
 des armes de chasse et de sport, ainsi que leurs munitions, accessoires et pièces de rechange.
 
+Art. 5a5
+
+Interdictions concernant les équipements, technologies et logiciels
+destinés à être utilisés pour la surveillance
+
+1 La vente, la livraison, l’exportation et le transit des équipements, technologies et
+
+logiciels cités à l’annexe 3a, et pouvant servir à la surveillance ou à l’interception
+des communications téléphoniques ou Internet, à destination de personnes ou
+d’entités iraniennes ou destinés à un usage en Iran sont interdits.
+2 Il est interdit de fournir une assistance technique, des services de courtage ou un
+
+financement en rapport avec la vente, la fourniture, l’exportation, le transit, la mise à
+disposition, la fabrication, l’entretien ou l’utilisation des biens visés à l’al. 1.
+3 Il est interdit de fournir des services de surveillance ou d’interception des commu-
+
+nications téléphoniques ou Internet au gouvernement iranien, à des organismes,
+entreprises et agences publics d’Iran, ou à des personnes ou entités agissant pour
+leur compte ou selon leurs instructions.
+4 Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
+
+des dérogations aux interdictions prévues aux al. 1 et 2, dans la mesure où
+5
+
+4
+
+Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
+3869).
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+les biens et services concernés ne servent pas à la surveillance ou à
+l’interception de communications téléphoniques ou Internet.
 Art. 6
 
-Interdiction de livrer des biens à l’industrie du pétrole et du gaz
+Interdiction de livrer des biens utilisés dans l’industrie du pétrole et
+du gaz et l’industrie pétrochimique6
 
 1 La vente, la livraison, l’exportation et le transit des biens, technologies et logiciels
 
@@ -249,9 +285,89 @@ un usage en Iran sont interdits.
 tage et la formation technique, l’octroi de moyens financiers et les investissements
 liés à la vente, à la livraison, à l’exportation, au transit, au développement, à la
 fabrication ou à l’utilisation des biens cités à l’annexe 4 sont interdits.
-3 Les interdictions prévues aux al. 1 et 2 ne sont pas applicables aux transactions au
+3 Les interdictions visées aux al. 1 et 2 ne s’appliquent pas aux transactions portant
 
-titre de contrats conclus avant l’entrée en vigueur de la présente ordonnance.
+sur les biens, les technologies et les logiciels:
+a.
+
+visés à l’annexe 4, parties A et B, pour les contrats conclus avant le
+20 janvier 2011;
+
+b.
+
+visés à l’annexe 4, partie C, pour les contrats conclus avant le 6 juillet 2012.7
+
+Art. 6a8
+
+Déclaration obligatoire concernant le pétrole, les produits pétroliers
+et les produits pétrochimiques
+
+1 Doivent être déclarés sans délai au SECO:
+
+a.
+
+l’achat, la vente, l’importation ou le transport de pétrole ou de produits
+pétroliers cités à l’annexe 4a et de produits pétrochimiques cités à
+l’annexe 4b si ceux-ci se trouvent en Iran, en sont originaires ou en ont été
+exportés;
+
+b.
+
+la fourniture, directe ou indirecte, d’un financement, de services financiers
+ou d’un autre type d’aide financière, y compris de produits financiers dérivés, ainsi que de produits d’assurance et de réassurance, en relation avec les
+activités visées à la let. a.
+
+2 Les
+
+déclarations doivent contenir des indications détaillées sur les parties à
+l’opération, son objet et sa valeur.
+
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
+3869).
+
+5
+
+946.231.143.6
+Art. 6b9
+
+Commerce extérieur
+
+Interdictions concernant les métaux précieux et les diamants
+
+1 Il est interdit:
+
+a.
+
+de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des métaux précieux et des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à
+toute personne ou entité agissant pour leur compte, selon leurs instructions,
+ou contrôlée par eux;
+
+b.
+
+d’acheter, d’importer ou de transporter, directement ou indirectement, des
+métaux précieux et des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à toute personne ou entité agissant pour leur compte, selon leurs instructions, ou
+contrôlée par eux;
+
+c.
+
+de fournir des services de courtage ou un financement pour les activités
+visées aux let. a et b.
+
+Art. 6c10
+
+Déclaration obligatoire concernant les pièces et les billets
+
+La livraison, la vente ou la mise à disposition sous une autre forme, à la Banque
+centrale d’Iran, de pièces et de billets neufs libellés en monnaie iranienne, frappées
+ou imprimés en Suisse, doivent être déclarées sans délai au SECO.
 Art. 7
 
 Restrictions au soutien financier des échanges commerciaux
@@ -263,16 +379,24 @@ l’Iran.
 2 L’ASRE fait preuve de retenue lorsqu’elle prend de nouveaux engagements à court
 
 terme pour couvrir des opérations avec l’Iran.
-4
-
-Mesures à l’encontre de la République islamique d’Iran
-
-946.231.143.6
-
 3 Les vivres, les prestations médicales et l’équipement médical, ainsi que les échan-
 
 ges commerciaux à des fins humanitaires ne sont pas concernés par les restrictions
 au soutien financier des échanges commerciaux citées aux al. 1 et 2.
+
+9
+10
+
+6
+
+Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
+3869).
+Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
+3869).
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
 
 Section 3
 
@@ -280,12 +404,14 @@ Restrictions au financement et à la prise de participation
 
 Art. 8
 
-Restrictions au financement dans le domaine du pétrole et du gaz
+Restrictions au financement dans le domaine du pétrole, du gaz et
+de la pétrochimie11
 
-1 Il est interdit d’octroyer un prêt ou un crédit à des personnes ou des entités iranien-
+1 Il est interdit d’octroyer un prêt ou un crédit à des personnes ou entités iraniennes
 
-nes se livrant à l’exploration ou à la production de pétrole brut et de gaz naturel, au
-raffinage de combustibles ou à la liquéfaction du gaz naturel.
+se livrant à l’exploration ou à la production de pétrole brut et de gaz naturel, au
+raffinage de combustibles, à la liquéfaction du gaz naturel, ou à des activités dans le
+secteur pétrochimique.12
 2 Il est interdit d’acquérir ou d’augmenter une participation dans toute personne ou
 
 toute entité iranienne exerçant des activités mentionnées à l’al. 1 et de créer une
@@ -303,9 +429,18 @@ la coopération directe en vue d’investir dans des installations de liquéfact
 du gaz naturel en Iran ou dans des installations de liquéfaction du gaz naturel
 directement connectées au territoire de l’Iran.
 
-4 Les interdictions prévues aux al. 1 et 2 ne sont pas applicables aux transactions au
+4 Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas:
 
-titre de contrats conclus avant l’entrée en vigueur de la présente ordonnance.
+a.
+
+aux contrats relatifs au pétrole et au gaz naturel conclus avant le 20 janvier
+2011;
+
+b.
+
+aux contrats relatifs à l’industrie pétrochimique conclus avant le 6 juillet
+2012.13
+
 Art. 9
 
 Interdiction de participation
@@ -314,8 +449,10 @@ Interdiction de participation
 
 dans toute entreprise ou de créer une coentreprise avec une entreprise qui:
 
-4
-5
+11
+12
+13
+14
 
 a.
 
@@ -329,15 +466,18 @@ c.
 
 développe ou fabrique les biens, technologies ou logiciels suivants:
 1. matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire4,
-2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB5,
+2004 sur l’énergie nucléaire14,
+2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB15,
 
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
 RS 732.11
-RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels > Bases légales/Liste des biens.
 
-5
+7
 
 946.231.143.6
 3.
@@ -349,7 +489,7 @@ Commerce extérieur
 systèmes complets de fusées et de véhicules aériens sans pilote, y compris les sous-systèmes complets, ainsi que les biens, technologies ou
 logiciels susceptibles d’être utilisés avec les biens cités, et qui sont cités
 à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de
-l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)6,
+l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)16,
 biens cités à l’annexe 2, partie 2, OCB avec numéros de liste portant les
 codes du régime de contrôle 101 à 299.
 
@@ -368,24 +508,64 @@ Gel des avoirs et des ressources économiques
 
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
-sonnes physiques, entreprises et entités citées aux annexes 5 et 6 sont gelés.
-2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
+sonnes physiques, entreprises et entités citées aux annexes 5, 6 et 7 sont gelés.17
+2 Il est interdit:
 
-visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
-
-comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
 a.
 
-d’éviter les cas de rigueur;
+de fournir des avoirs aux personnes physiques, entreprises et entités visées à
+l’al. 1 ou de mettre à leur disposition, directement ou indirectement, des
+avoirs ou des ressources économiques;
 
 b.
 
-d’honorer des contrats existants, ou
+de fournir aux personnes physiques, entreprises et entités visées à l’al. 1 des
+services spécialisés de paiement utilisés pour échanger des données financières.18
+
+3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
+
+comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
+
+15
+
+16
+17
+18
+
+8
+
+a.
+
+d’éviter des cas de rigueur;
+
+b.
+
+d’honorer des contrats existants;
 
 c.
 
-de sauvegarder les intérêts de la Suisse.
+d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale;
+
+d.
+
+de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires iraniennes; ou
+
+RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels > Bases légales/Liste des biens.
+RS 514.511
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran
+
+e.
+
+946.231.143.6
+
+de sauvegarder des intérêts suisses.19
 
 4 Le SECO autorise les dérogations visées à l’al. 3 après avoir consulté les services
 
@@ -403,16 +583,6 @@ SECO.
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 fonds et des ressources économiques.
-
-6
-
-6
-
-RS 514.511
-
-Mesures à l’encontre de la République islamique d’Iran
-
-946.231.143.6
 
 Section 5
 
@@ -433,8 +603,8 @@ SECO dans les cinq jours ouvrables suivant l’exécution ou la réception.
 dont une personne ou une entité iranienne est le bénéficiaire ou le donneur d’ordre, il
 faut obtenir du SECO une autorisation en réponse à une demande écrite. Le SECO
 octroie l’autorisation si le transfert de fonds n’enfreint pas la présente ordonnance, la
-loi du 13 décembre 1996 sur le contrôle des biens (LCB)7 ou la loi fédérale du
-13 décembre 1996 sur le matériel de guerre (LFMG)8.
+loi du 13 décembre 1996 sur le contrôle des biens (LCB)20 ou la loi fédérale du
+13 décembre 1996 sur le matériel de guerre (LFMG)21.
 3 Les al. 1 et 2 sont applicables même si le transfert de fonds est exécuté en plusieurs
 
 opérations connexes.
@@ -447,7 +617,22 @@ humanitaires sont exemptés du régime de l’autorisation selon l’al. 2.
 
 transferts si l’autorisation d’un transfert a été accordée au titre des art. 2, al. 5, 4, 5,
 al. 6, ou 10, al. 3.
+
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+RS 946.202
+RS 514.51
+
+9
+
+946.231.143.6
 Art. 13
+
+Commerce extérieur
 
 Relations bancaires interdites avec l’Iran
 
@@ -483,26 +668,15 @@ d’acquérir une participation ou toute autre part de capital dans une banque.
 
 de l’Autorité fédérale de surveillance des marchés financiers (FINMA), autoriser des
 dérogations aux interdictions prévues aux al. 1 et 2.
-
-7
-8
-
-RS 946.202
-RS 514.51
-
-7
-
-946.231.143.6
 Art. 14
-
-Commerce extérieur
 
 Devoir de vigilance des banques dans leurs relations avec
 des banques iraniennes
 
-Dans le cadre de leurs activités avec des banques iraniennes, les banques se conforment aux principes de vigilance suivants, afin d’éviter que leurs activités concourent
-à des activités nucléaires posant un risque de prolifération ou à la mise au point de
-vecteurs d’armes nucléaires:
+Dans le cadre de leurs activités avec des banques et des bureaux de change iraniens,
+les banques se conforment aux obligations de diligence suivantes, afin d’éviter que
+leurs activités concourent à des activités nucléaires posant un risque de prolifération
+ou à la mise au point de vecteurs d’armes nucléaires:22
 a.
 
 elles font constamment preuve de vigilance à l’égard de l’activité des comptes, notamment au moyen de leurs programmes de mesures de vigilance à
@@ -530,8 +704,18 @@ l’Etat émises après l’entrée en vigueur de la présente ordonnance, direc
 indirectement à:
 a.
 
+22
+
+10
+
 l’Iran ou son gouvernement, et ses organismes, entreprises et agences
 publics;
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
 
 b.
 
@@ -556,20 +740,14 @@ ou à une entité visée à l’al. 1.
 
 d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre
 service relatif à celles-ci.
-
-8
-
-Mesures à l’encontre de la République islamique d’Iran
-
 Art. 16
-
-946.231.143.6
 
 Interdictions relatives aux produits d’assurance ou de réassurance
 
-1 Il est interdit de conclure, de prolonger ou de reconduire des conventions d’assu-
+1 Il est interdit de proposer des services de courtage relatifs à des contrats d’assu-
 
-rance ou de réassurance avec:
+rance ou de réassurance et de conclure, de prolonger ou de reconduire des contrats
+d’assurance ou de réassurance avec:23
 a.
 
 l’Iran ou son gouvernement, et ses organismes, entreprises et agences
@@ -587,18 +765,36 @@ ou b.
 
 2 L’al. 1, let. a et b, ne s’applique pas à la livraison de services d’assurance obliga-
 
-toire ou de responsabilité civile aux personnes et entités iraniennes établies en
-Suisse.
-3 L’al. 1, let. c, ne s’applique pas à la livraison de services d’assurance à des particu-
+toire ou de responsabilité civile aux personnes et entités iraniennes établies en Suisse
+ou aux représentations diplomatiques ou consulaires iraniennes en Suisse.24
+3 L’al. 1, let. c Interdiction de livrer des biens utilisés dans l’industrie du pétrole et
 
-liers, ni aux services de réassurance connexes.
+du gaz et l’industrie pétrochimique, ne s’applique pas à la livraison de services
+d’assurance à des particuliers, ni aux services de réassurance connexes.
 4 L’al. 1, let. c, ne s’applique pas à la livraison de services d’assurance ou de réassu-
 
 rance au propriétaire d’un navire, d’un aéronef ou d’un véhicule affrété par une
 personne ou une entité visée à l’al. 1, let. a ou b.
-5 Les contrats d’assurance ou de réassurance conclus avant l’entrée en vigueur de la
+5 Les contrats d’assurance et de réassurance conclus avant le 20 janvier 2011 peu-
 
-présente ordonnance peuvent être honorés.
+vent être honorés.25
+
+23
+24
+25
+
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+11
+
+946.231.143.6
+
+Commerce extérieur
 
 Section 6
 
@@ -630,13 +826,6 @@ Interdiction de séjour et de transit
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 5 et 6.
-
-9
-
-946.231.143.6
-
-Commerce extérieur
-
 2 L’Office fédéral des migrations (ODM) peut accorder des dérogations en confor-
 
 mité avec les décisions du comité compétent du Conseil de sécurité des Nations
@@ -663,16 +852,30 @@ Interdiction d’honorer certaines créances
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
 l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou par l’ordonnance du 14 février 2007
-instituant des mesures à l’encontre de la République islamique d’Iran9:
+instituant des mesures à l’encontre de la République islamique d’Iran26:
+
+26
+27
+
+12
+
 a.
 
 les personnes ou entités iraniennes;
 
-b.
+b.27
 
-les personnes physiques, entreprises et entités citées aux annexes 5 et 6;
+les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
+
+[RO 2007 403, 2008 1821 4101, 2010 2879 3569]
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran
 
 c.
+
+946.231.143.6
 
 les personnes physiques, entreprises et entités agissant selon les instructions
 ou pour le compte des personnes physiques ou entités visées aux let. a et b.
@@ -699,23 +902,14 @@ Art. 21
 
 Dispositions pénales
 
-1 Quiconque enfreint les dispositions des art. 2 à 10, 12, al. 2, ou 13 à 19 est puni
+1 Quiconque enfreint les dispositions des art. 2 à 6, 6b, 7 à 10, 12, al. 2, ou 13 à 19
 
-conformément à l’art. 9 LEmb.
+est puni conformément à l’art. 9 LEmb.28
+2 Quiconque
 
-9
+enfreint les dispositions des art. 6a, 6c, 11 ou 12, al. 1, est puni
+conformément à l’art. 10 LEmb.29
 
-10
-
-[RO 2007 403, 2008 1821 4101, 2010 2879 3569
-
-Mesures à l’encontre de la République islamique d’Iran
-
-946.231.143.6
-
-2 Quiconque enfreint les dispositions des art. 11 ou 12, al. 1, est puni conformément
-
-à l’art. 10 LEmb.
 3 Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner
 
 des saisies ou des confiscations.
@@ -728,24 +922,30 @@ Art. 22
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran10 est abrogée.
+L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran30 est abrogée.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2011.
 
-10
+28
+29
+30
 
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
 [RO 2007 403, 2008 1821 4101, 2010 2879 3569]
 
-11
+13
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 1
+Annexe 131
 (art. 2, al. 1 et 2, et art. 3)
 
 Biens, technologies et logiciels visés par les interdictions prévues
@@ -753,29 +953,29 @@ aux art. 2 et 3
 A. Biens, technologies et logiciels
 1.
 
-Les biens, technologies et logiciels cités à l’annexe 2 OCB11. Sont exclus les
-biens, technologies et logiciels de la catégorie 5 portant les codes du régime
-de contrôle 001–099;
+Biens, technologies et logiciels cités à l’annexe 2 OCB32. Sont exclus les
+biens, technologies et logiciels de la catégorie 5 portant les numéros de liste
+5A002, 5D002, 5E002.
 
 2.
 
-Les matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire12.
+Matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre 2004
+sur l’énergie nucléaire33.
 
 B. Autres biens
-Numéro de
-l’UE
+N° de l’UE
 
 Désignation
 
-Article connexe de
-l’annexe 2 OCB
+N° de référence
+dans l’annexe 2
+OCB
 
 A0. Matières, installations et équipements nucléaires
 II.A0.001 Lampes à cathode creuse comme suit:
 a. Lampes à iode cathodiques creuses à fenêtres
-en silicium pur ou quartz
-b. Lampes à cathode creuse d’uranium
+en silicium pur ou quartz;
+b. Lampes à cathode creuse d’uranium.
 II.A0.002 Isolateurs Faraday dans la gamme de longueurs d’onde
 500 nm–650 nm.
 II.A0.003 Réseaux optiques dans la gamme de longueurs d’onde
@@ -785,18 +985,16 @@ II.A0.004 Fibres optiques dans la gamme de longueurs d’onde
 dans la gamme de longueurs d’onde 500 nm–650 nm et
 ayant une âme d’un diamètre supérieur à 0,4 mm mais
 n’excédant pas 2 mm.
-II.A0.005 Composants et équipements d’essai pour cuve de
-réacteur nucléaire, autres que ceux visés sous 0A001,
-comme suit:
 
-11
+31
+32
 
-12
+33
 
-12
+14
 
-0A001
-
+Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet
+2012 (RO 2012 3869).
 RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
 www.seco.admin.ch >Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales/Liste des biens.
@@ -806,20 +1004,34 @@ Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-1. joints
-2. composants internes
-3. équipements d’étanchéité, de test et de mesure
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+II.A0.005 Composants et équipements d’essai pour cuve de
+réacteur nucléaire, autres que ceux visés sous 0A001,
+comme suit:
+
+0A001
+
+1. joints;
+2. composants internes;
+3. équipements d’étanchéité, de test et de mesure.
 II.A0.006 Systèmes de détection nucléaire pour la détection,
 l’identification ou la quantification des substances
 radioactives et des radiations nucléaires et leurs composants spécialement conçus, autres que ceux visés sous
-0A001.j ou 1A004.c.
+0A001j ou 1A004c.
 
 0A001j
 
 II.A0.007 Vannes à soufflets d’étanchéité en alliage d’aluminium
 ou acier inoxydable type 304, 304L ou 316 L.
 Note: Ce numéro ne couvre pas les valves désignées
-sous 0B001.c.6 et sous 2A226.
+sous 0B001c6 et sous 2A226.
 
 0B001c6
 
@@ -827,29 +1039,58 @@ sous 0B001.c.6 et sous 2A226.
 
 2A226
 
-0B001g5,
+0B001g5
 II.A0.008 Miroirs pour lasers, autres que ceux indiqués sous
+6A005e, composés de substrats ayant un coefficient
 6A005e
-6A005.e, composés de substrats ayant un coefficient
-de dilatation thermique inférieur ou égal à 10- 6 K- 1 à
+de dilatation thermique inférieur ou égal à 10-6 K-1 à
 20 °C (p. ex. silice ou saphir fondus).
 Note: Ce numéro ne couvre pas les systèmes optiques
 spécialement conçus pour des applications astronomiques,
 sauf si les miroirs contiennent de la silice fondue.
 II.A0.009 Lentilles pour lasers, autres que celles indiquées sous
-6A005.e.2, composées de substrats ayant un coefficient
+6A005e2, composées de substrats ayant un coefficient
 de dilatation thermique inférieur ou égal à 10-6K-1 à
 20 °C (p. ex. silice fondue).
 
-0B001g,
-6A005e2
+0B001g
 
 II.A0.010 Tuyaux, tuyauteries, brides, raccords en nickel ou en
-2B350
 alliage de nickel ou revêtus de nickel ou d’alliage de
 nickel à plus de 40 % de nickel en poids, autres que
-ceux visés sous 2B350.h.1., en ce qui concerne les tuyaux
-d’un diamètre intérieur inférieur à 100 mm.
+ceux visés sous 2B350h1.
+
+2B350
+
+II.A0.011 Pompes à vide autres que celles visées sous 0B002f2
+ou 2B231, comme suit:
+
+0B002f2
+
+6A005e2
+
+2B231
+
+pompes turbomoléculaires à débit égal ou supérieur
+à 400 l/s;
+pompes à vide de type Roots ayant une aspiration
+volumétrique supérieure à 200 m3/h;
+15
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
+compresseurs à sec, à vis, à soufflet d’étanchéité et
+pompes à vide à sec, à vis, à soufflet d’étanchéité.
 II.A0.012 Enceintes blindées pour la manipulation et le stockage
 de substances radioactives (cellules chaudes).
 
@@ -860,92 +1101,127 @@ II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
 sous la forme d’un métal, d’un alliage, d’un composé
 chimique ou d’un concentré et toute autre matière contenant une ou plusieurs des substances qui précèdent, autres
 que ceux visés sous 0C001.
-II.A0.014 Chambres d’explosion ayant un pouvoir d’absorption de
-l’explosion supérieur à 2,5 kg d’équivalent TNT.
+II.A0.014 Chambres d’explosion ayant un pouvoir d’absorption
+de l’explosion supérieur à 2,5 kg d’équivalent TNT.
 A1. Matériaux, produits chimiques, «micro-organismes» et «toxines»
 II.A1.001 Solvant à base d’acide bis (2-éthylhexyl)phosphorique
 (HDEHP ou D2HPA) CAS 298-07-7 dans n’importe
 quelle quantité, d’une pureté de 90 % au moins.
-
-13
-
-946.231.143.6
-
-Commerce extérieur
-
-II.A1.002 Fluor gazeux (n o CAS: 7782-41-4), d’une pureté de 95 %
+II.A1.002 Fluor gazeux (no CAS: 7782-41-4), d’une pureté de 95 %
 au moins.
 II.A1.005 Cellules électrolytiques pour la production de fluor, dont 1B225
 la capacité de production dépasse 100 g de fluor par heure.
 Note: Ce numéro ne couvre pas les cellules électrolytiques
 désignées sous 1B225.
-1B231,
 II.A1.006 Catalyseurs, autres que ceux interdits par 1A225,
-1A225
 contenant du platine, du palladium ou du rhodium,
 utilisables pour provoquer la réaction d’échange des
-isotopes d’hydrogène entre l’hydrogène et l’eau en vue de
-la récupération du tritium de l’eau lourde ou de la production d’eau lourde.
+isotopes d’hydrogène entre l’hydrogène et l’eau en
+vue de la récupération du tritium de l’eau lourde ou
+de la production d’eau lourde.
+
+1B231
+
 II.A1.007 Aluminium et alliages, autres que ceux visés sous
-1C002b4,
-1C002.b.4 ou 1C202.a, sous forme brute ou de demi1C202a
-produits présentant l’une des caractéristiques suivantes:
-a. ayant une résistance maximale à la traction égale ou
-supérieure à 460 MPa à 293 K (20 °C); ou
+1C002b4 ou 1C202a, sous forme brute ou de demiproduits présentant l’une des caractéristiques suivantes:
+
+1C002b4
+
+1A225
+
+1C202a
+
+a. ayant une résistance maximale à la traction égale
+ou supérieure à 460 MPa à 293 K (20 °C); ou
 b. ayant une résistance à la traction égale ou supérieure
 à 415 MPa à 298 K (25 °C).
-II.A1.008 Métaux magnétiques, de tous types et sous toutes formes, 1C003a
-présentant une perméabilité relative initiale égale ou
-supérieure à 120 000 et une épaisseur comprise entre 0,05
-et 0,1 mm.
-1C010a
-II.A1.009 «Matériaux fibreux ou filamenteux» ou préimprégnés,
-comme suit:
-1C010b
-a. «matériaux fibreux ou filamenteux» à base de
-1C210a
-carbone ou d’aramide, présentant l’une des
-1C210b
-caractéristiques suivantes:
-1. un «module spécifique» supérieur à 10 × 10 6 m;
-ou
-2. une «résistance spécifique à la traction» supérieure
-à 17 × 10 4 m;
-b. «matériaux fibreux ou filamenteux» à base de verre,
-présentant l’une des caractéristiques suivantes:
-1. un «module spécifique» supérieur à 3,18 × 10 6 m;
-ou
-2. une «résistance spécifique à la traction» supérieure
-à 76,2 × 10 3 m;
-c. «torons», «nappes», «mèches» ou «bandes» continus
-imprégnés de résine thermodurcie dont la largeur est
-égale ou inférieure à 15 mm (une fois préimprégnés),
-fabriqués en «matériaux fibreux ou filamenteux» à
-base de carbone ou de verre autres que ceux visés
-sous II.A1.010.a. ou b. Note: Ce numéro ne couvre
-14
+1C003a
+II.A1.008 Métaux magnétiques, de tous types et sous toutes
+formes, présentant une perméabilité relative initiale égale
+ou supérieure à 120 000 et une épaisseur comprise
+entre 0,05 et 0,1 mm.
+
+16
 
 Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-pas les «matériaux fibreux ou filamenteux» désignés
-sous 1C010.a, 1C010.b, 1C210.a et 1C210.b.
-II.A1.010 Fibres imprégnées de résine ou de brai (préimprégnées), 1C010e
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+II.A1.009 «Matériaux fibreux ou filamenteux» ou préimprégnés,
+comme suit:
+
+1C010a
+1C010b
+
+N.B. VOIR EGALEMENT II.A1.019.a.
+
+1C210a
+
+a. «matériaux fibreux ou filamenteux» à base de
+carbone ou d’aramide, présentant l’une des
+caractéristiques suivantes:
+1. un «module spécifique» supérieur à 10 × 106 m; ou
+2. une «résistance spécifique à la traction» supérieure
+à 17 × 104 m;
+
+1C210b
+
+b. «matériaux fibreux ou filamenteux» à base de verre,
+présentant l’une des caractéristiques suivantes:
+1. un «module spécifique» supérieur à 3,18 × 106 m; ou
+2. une «résistance spécifique à la traction» supérieure
+à 76,2 × 103 m;
+c. «torons», «nappes», «mèches» ou «bandes» continus
+imprégnés de résine thermodurcie dont la largeur est
+égale ou inférieure à 15 mm (une fois préimprégnés),
+fabriqués en «matériaux fibreux ou filamenteux» à base
+de carbone ou de verre autres que ceux visés sous
+II.A1.010.a ou b.
+Note: Ce numéro ne couvre pas les «matériaux fibreux ou
+filamenteux» désignés sous 1C010a, 1C010b, 1C210a et
+1C210b.
+II.A1.010 Fibres imprégnées de résine ou de brai (préimprégnées),
 fibres revêtues de métal ou de carbone (préformées),
-1C210
 ou «préformes de fibre de carbone», comme suit:
+
+1C010e
+1C210
+
 a. constituées de «matériaux fibreux ou filamenteux»
 visés sous II.A1.009 ci- dessus;
 b. les «matériaux fibreux ou filamenteux» à base de
-carbone imprégnés de résines époxydes (préimprégnés) visés sous 1C010.a, 1C010.b ou 1C010.c, servant à réparer les structures d’aéronefs ou les laminés, dont les dimensions ne dépassent pas 50 × 90 cm
-par feuille;
-c. les préimprégnés visés sous 1C010.a, 1C010.b ou
-1C010.c, lorsqu’ils sont imprégnés de résines phénoliques ou époxydes ayant une température de transition vitreuse (Tg) inférieure à 433 K (160 °C) et une
-température de cuisson inférieure à la température de
-transition vitreuse.
-Note: Ce numéro ne couvre pas les «matériaux fibreux ou
-filamenteux» désignés sous 1C010.e.
+carbone imprégnés de résines époxydes (préimprégnés)
+visés sous 1C010a, 1C010b ou 1C010c, servant à
+réparer les structures d’aéronefs ou les laminés,
+dont les dimensions ne dépassent pas 50 × 90 cm par
+feuille;
+c. les préimprégnés visés sous 1C010a, 1C010b ou
+1C010c, lorsqu’ils sont imprégnés de résines phénoliques ou époxydes ayant une température de transition
+vitreuse (Tg) inférieure à 433 K (160 °C) et une tempé17
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
+rature de cuisson inférieure à la température de transition vitreuse.
+Note: Ce numéro ne couvre pas les «matériaux fibreux
+ou filamenteux» désignés sous 1C010e.
 II.A1.011 Matériaux composites céramiques au carbure de
 silicium utilisables dans les têtes de rentrée, les
 véhicules de rentrée, les volets de chaleur, utilisables
@@ -954,79 +1230,78 @@ dans les «missiles», autres que ceux visés sous 1C107.
 1C107
 
 II.A1.012 Aciers maraging, autres que ceux visés sous 1C116 ou
-1C216, «ayant» une résistance maximale à la traction
-égale ou supérieure à 2050 MPa à 293 K (20 °C).
-Note technique: L’expression «aciers maraging ayant»
-couvre les aciers maraging, avant ou après traitement
-thermique.
+1C216, ‹adaptés à› une résistance maximale à la traction
+supérieure ou égale à 2050 MPa à 293 K (20 °C).
 
 1C216
 
+Note technique: L’expression ‹aciers maraging adaptés à›
+couvre les aciers maraging, avant ou après traitement
+thermique.
 II.A1.013 Tungstène, tantale, carbure de tungstène, carbure de
-1C226
 tantale et alliages, présentant les deux caractéristiques
 suivantes:
-a. en formes ayant une cylindricosymétrie creuse ou
-une symétrie sphérique creuse (y compris des segments de cylindre) avec un diamètre intérieur entre
-50 mm et 300 mm; et
+a. en formes ayant une cylindricosymétrie creuse ou une
+symétrie sphérique creuse (y compris des segments de
+cylindre) avec un diamètre intérieur entre 50 mm et
+300 mm; et
 b. une masse supérieure à 5 kg.
-Note: Ce numéro ne couvre pas le tungstène, le carbure de
-tungstène et alliages désignés sous 1C226.
-
-15
-
-946.231.143.6
-
-Commerce extérieur
-
+Note: Ce numéro ne couvre pas le tungstène, le carbure
+de tungstène et alliages désignés sous 1C226.
 II.A1.014 Poudres élémentaires de cobalt, de néodyme ou de samarium ou d’alliages ou de mélanges de ces éléments, contenant au moins 20 % en poids de cobalt, de néodyme ou de
 samarium, de granulométrie inférieure à 200 μm.
-II.A1.015 Phosphate de tributyle pur [n o CAS 126-73-8] ou tout
-mélange contenant au moins 5 % en poids de phosphate de
-tributyle.
+II.A1.015 Phosphate de tributyle pur [n° CAS 126-73-8] ou tout
+mélange contenant au moins 5 % en poids de phosphate
+de tributyle.
 II.A1.016 Aciers maraging, autres que ceux interdits par 1C116,
 1C216 ou II.A1.012.
-Note technique: Les aciers maraging sont des alliages de
-fer généralement caractérisés par une haute teneur en
+Note technique: Les aciers maraging sont des alliages
+de fer généralement caractérisés par une haute teneur en
 nickel, une très faible teneur en carbone et l’emploi
 d’éléments de substitution ou de précipités pour renforcer
 l’alliage et produire son durcissement par vieillissement.
-II.A1.017 Métaux, poudres métalliques et matériaux suivants:
-a. Tungstène et ses alliages, autres que ceux interdits
-par 1C117, sous forme de particules sphériques ou
-atomisées uniformes d’un diamètre inférieur ou égal
-à 500 μm, contenant au moins 97 % en poids de
-tungstène;
-b. Molybdène et ses alliages, autres que ceux interdits
-par 1C117, sous forme de particules sphériques ou
-atomisées uniformes d’un diamètre inférieur ou égal
-à 500 μm, contenant au moins 97 % en poids de
-molybdène;
-c. Matériaux en tungstène sous forme solide, autres que
-ceux interdits par 1C226, ou II.A1.013, composés
-des matériaux suivants:
-1. Tungstène et ses alliages, contenant au moins
-97 % en poids de tungstène;
-2. Tungstène infiltré avec du cuivre, contenant au
-moins 80 % en poids de tungstène; ou
-3. Tungstène infiltré avec de l’argent, contenant au
-moins 80 % en poids de tungstène.
-II.A1.018 Alliages magnétiques tendres ayant la composition chimique suivante:
-a. Teneur en fer comprise entre 30 % et 60 % et
-b. Teneur en cobalt comprise entre 40 % et 60 %.
-II.A1.019 «Matériaux fibreux ou filamenteux» ou préimprégnés, non
-interdits par l’annexe I ou par l’annexe II (II.A1.009,
-II.A1.010) du présent règlement, ou non visés par l’annexe
-I du règlement (CE) no 428/2009, comme suit:
 
-16
+18
+
+1C226
 
 Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-a. «matériaux fibreux ou filamenteux» à base de
-carbone;
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+II.A1.017 Métaux, poudres métalliques et matériaux suivants:
+a. tungstène et ses alliages, autres que ceux interdits par
+1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
+μm, contenant au moins 97 % en poids de tungstène;
+b. molybdène et ses alliages, autres que ceux interdits par
+1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
+μm, contenant au moins 97 % en poids de molybdène;
+c. matériaux en tungstène sous forme solide, autres que
+ceux interdits par 1C226, ou II.A1.013, composés des
+matériaux suivants:
+1. tungstène et ses alliages, contenant au moins 97 %
+en poids de tungstène;
+2. tungstène infiltré avec du cuivre, contenant au
+moins 80 % en poids de tungstène; ou
+3. tungstène infiltré avec de l’argent, contenant au
+moins 80 % en poids de tungstène.
+II.A1.018 Alliages magnétiques tendres ayant la composition
+chimique suivante:
+a. teneur en fer comprise entre 30 % et 60 % et
+b. teneur en cobalt comprise entre 40 % et 60 %.
+II.A1.019 «Matériaux fibreux ou filamenteux» ou préimprégnés,
+non interdits par l’annexe 1 ou par l’annexe 2 (II.A1.009,
+II.A1.010) de la présente ordonnance, ou non visés par
+l’annexe 2 OCB, comme suit:
+a. «matériaux fibreux ou filamenteux» à base de carbone;
 Note: Le numéro II.A1.019.a ne couvre pas les tissus.
 b. «torons», «nappes», «mèches» ou «bandes» continus
 imprégnés de résine thermodurcie, fabriqués en «matériaux fibreux ou filamenteux» à base de carbone;
@@ -1035,123 +1310,165 @@ en polyacrylonitrile.
 A2. Traitement des matériaux
 II.A2.001 Systèmes et équipements d’essais aux vibrations et leurs 2B116
 composants, autres que ceux visés sous 2B116:
-a. systèmes d’essais aux vibrations utilisant des techniques d’asservissement et incorporant une commande
-numérique, capable d’assurer la vibration d’un système à une accélération égale ou supérieure à 0,1g
-eff. (rms) entre 0,1 Hz et 2 kHz et communiquant des
-forces égales ou supérieures à 50 kN, mesurées
-«table nue»;
-b. commandes numériques, associées avec les «logiciels» d’essais spécialement conçus, avec une bande
-passante temps réel supérieure à 5 kHz et conçues
-pour l’utilisation avec les systèmes d’essais aux
-vibrations visés sous a.;
-c. pots vibrants, avec ou sans amplificateurs associés,
-capables de communiquer une force égale ou supérieure à 50 kN, mesurée «table nue», utilisables dans
-les systèmes d’essais aux vibrations visés sous a.;
-d. structures support des pièces à tester et équipements
-électroniques conçus pour combiner plusieurs pots
-vibrants en un système vibrant complet capable de
-fournir une force combinée effective égale ou supérieure à 50 kN, mesurée «table nue», utilisables dans
-les systèmes d’essais aux vibrations visés sous a.
-Note technique: L’expression «table nue» désigne une
-table plate ou une surface sans installation ni équipement.
-2B201b
-II.A2.002 Machines-outils et composants et commandes
-2B001c
-numériques pour machines- outils, comme suit:
-a. Machines-outils de rectification avec des précisions
-de positionnement, avec «toutes les corrections disponibles», égales ou inférieures à (meilleures que)
-15 μm le long de l’un quelconque des axes linéaires
-selon la norme ISO 230/2 (1988) (1) ou des normes
-nationales équivalentes;
-
-17
+a. systèmes d’essais aux vibrations utilisant des techni19
 
 946.231.143.6
 
+N° de l’UE
+
 Commerce extérieur
 
-Note: Ce numéro ne couvre pas les machines-outils de
-rectification désignées sous 2B201.b et 2B001.c.
-b. Composants et commandes numériques, spécialement conçus pour les machines-outils visées sous
-2B001, 2B201 ou sous a. Unternummer a
-2B119
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
+ques d’asservissement et incorporant une commande
+numérique, capable d’assurer la vibration d’un système
+à une accélération égale ou supérieure à 0,1g eff. (rms)
+entre 0,1 Hz et 2 kHz et communiquant des forces égales ou supérieures à 50 kN, mesurées «table nue»;
+b. commandes numériques, associées avec les «logiciels»
+d’essais spécialement conçus, avec une bande passante
+temps réel supérieure à 5 kHz et conçues pour
+l’utilisation avec les systèmes d’essais aux vibrations
+visés sous a;
+c. pots vibrants, avec ou sans amplificateurs associés,
+capables de communiquer une force égale ou supérieure
+à 50 kN, mesurée «table nue», utilisables dans les systèmes d’essais aux vibrations visés sous a;
+d. structures support des pièces à tester et équipements
+électroniques conçus pour combiner plusieurs pots
+vibrants en un système vibrant complet capable de
+fournir une force combinée effective égale ou supé
+rieure à 50 kN, mesurée «table nue», utilisables dans
+les systèmes d’essais aux vibrations visés sous a.
+Note technique: L’expression «table nue» désigne une
+table plate ou une surface sans installation ni équipement.
+II.A2.002 Machines-outils et composants et commandes
+numériques pour machines- outils, comme suit:
+
+2B201b
+2B001c
+
+a. Machines-outils de rectification avec des précisions
+de positionnement, avec «toutes les corrections disponibles», égales ou inférieures à (meilleures que) 15 μm
+le long de l’un quelconque des axes linéaires selon la
+norme ISO 230/2 (1988) (1) ou des normes nationales
+équivalentes;
+Note: Ce numéro ne couvre pas les machines-outils
+de rectification désignées sous 2B201b et 2B001c.
+b. Composants et commandes numériques, spécialement
+conçus pour les machines-outils visées sous 2B001,
+2B201 ou sous a.
 II.A2.003 Machines d’équilibrage et équipements connexes,
 comme suit:
 a. machines d’équilibrage conçues ou
 modifiées pour des équipements dentaires ou autres
-équipements médicaux, présentant toutes les caractéristiques suivantes:
+équipements médicaux, présentant toutes les caractéris20
+
+2B119
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+tiques suivantes:
 1. ne pouvant pas équilibrer des rotors/ensembles
 d’une masse supérieure à 3 kg;
-2. capables d’équilibrer des rotors/ensembles à des
-vitesses supérieures à 12 500 tours/min;
+2. capables d’équilibrer des rotors/ensembles à
+des vitesses supérieures à 12 500 tours/min;
 3. capables d’effectuer des corrections d’équilibrage
 selon deux plans ou plus; et
-4. capables de réaliser l’équilibrage jusqu’à un
-balourd résiduel de 0,2 g × mm par kg de masse du
-rotor;
-b. têtes indicatrices conçues ou modifiées pour être utilisées avec les machines visées sous a. ci-dessus.
+4. capables de réaliser l’équilibrage jusqu’à un balourd
+résiduel de 0,2 g × mm par kg de masse du rotor;
+b. têtes indicatrices conçues ou modifiées pour être
+utilisées avec les machines visées sous a. ci-dessus.
 Note technique: Les têtes indicatrices sont parfois connues
 comme instruments d’équilibrage.
 2B225
 II.A2.004 Manipulateurs à distance pouvant être utilisés pour
 agir à distance dans des opérations de séparation radiochimique ou des cellules chaudes, autres que ceux visés
 sous 2B225, présentant l’une des caractéristiques suivantes:
-a. la capacité de pénétrer une paroi de cellule chaude
-égale ou supérieure à 0,3 m (pénétration de la paroi);
-ou
-b. la capacité de franchir le sommet d’une paroi de cellule chaude d’une épaisseur égale ou supérieure à 0,3
-m (franchissement de la paroi).
-II.A2.006 Fours d’oxydation capables de fonctionner à des
+a. la capacité de pénétrer une paroi de cellule chaude égale
+ou supérieure à 0,3 m (pénétration de la paroi); ou
+b. la capacité de franchir le sommet d’une paroi de cellule
+chaude d’une épaisseur égale ou supérieure à 0,3 m
+(franchissement de la paroi).
+II.A2.006 Fours capables de fonctionner à des températures supérieures à 400 °C, comme suit:
+
 2B226
-températures supérieures à 400 °C.
 2B227
+
+a. fours d’oxydation;
+b. fours de traitement thermique sous atmosphère contrôlée.
 Note: Ce numéro ne couvre pas les fours à tunnel à
 transport par rouleaux ou wagonnets, les fours à tunnel à
 transporteur à bande, les fours poussoir ou les fours à sole
 mobile, spécialement conçus pour la production de verre,
-de vaisselle en céramique ou de céramique de structure
+de vaisselle en céramique ou de céramique de structure.
+II.A2.007 «Capteurs de pression», autres que ceux visés sous
+2B230, capables de mesurer des pressions absolues
+en tout point dans une plage allant de 0 à 200 kPa, et
+présentant les deux caractéristiques suivantes:
 
-18
+2B230
 
-Mesures à l’encontre de la République islamique d’Iran
+a. éléments sensibles constitués ou revêtus de «matériaux
+résistant à la corrosion par l’hexafluorure d’uranium
+(UF 6 )»; et
+21
 
 946.231.143.6
 
-II.A2.007 «Capteurs de pression», autres que ceux visés sous 2B230, 2B230
-capables de mesurer des pressions absolues en tout point
-dans une plage allant de 0 à 200 kPa, et présentant les
-deux caractéristiques suivantes:
-a. éléments sensibles constitués ou revêtus de «matériaux résistant à la corrosion par l’hexafluorure
-d’uranium (UF 6 )»; et
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
 b. présentant l’une des caractéristiques suivantes:
 1. une pleine échelle inférieure à 200 kPa et une
-«précision» meilleure que ± 1 % de la pleine
-échelle; ou
+«précision» meilleure que ± 1 % de la pleine échelle;
+ou
 2. une pleine échelle égale ou supérieure à 200 kPa
 et une «précision» meilleure que 2 kPa.
 II.A2.011 Séparateurs centrifuges utilisables pour la séparation
-2B352c
 en continu sans propagation d’aérosols et fabriqués à
 partir de:
+
+2B352c
+
 1. alliages contenant plus de 25 % en poids de nickel et
 20 % en poids de chrome;
 2. fluoropolymères;
 3. verre (y compris revêtement vitrifié, émaillé ou en
 verre);
-4. nickel ou alliages contenant plus de 40 % en poids de
-nickel;
+4. nickel ou alliages contenant plus de 40 % en poids
+de nickel;
 5. tantale ou alliages de tantale;
 6. titane ou alliages de titane; ou
 7. zirconium ou alliages de zirconium.
 Note: Ce numéro ne vise pas les séparateurs centrifuges
-désignés sous 2B352.c.
-II.A2.012 Filtres en métal fritté constitué de nickel ou alliage de
-nickel à plus de 40 % de nickel en poids.
-Note: Ce numéro ne couvre pas les filtres désignés sous
-2B352.d.
+désignés sous 2B352c.
+II.A2.012 Filtres en métal fritté constitué de nickel ou alliage
+de nickel à plus de 40 % de nickel en poids.
 
 2B352d
 
+Note: Ce numéro ne couvre pas les filtres désignés
+sous 2B352d.
 II.A2.013 Machines de tournage centrifuge et machines de fluotournage, autres que celles visées sous 2B009, 2B109 ou
 2B209, ayant une force de roulage de plus de 60 kN et les
 composants spécialement conçus pour lesdites machines.
@@ -1159,26 +1476,151 @@ Note technique: Aux fins du numéro II.A2.013, les
 machines combinant les fonctions de tournage centrifuge
 et de fluotournage sont assimilées à des machines de
 fluotournage.
+2B350e
+II.A2.014 Contacteurs liquide-liquide (mélangeurs-décanteurs,
+colonnes d’échange pulsées et contacteurs centrifuges);
+et distributeurs de liquide, distributeurs de vapeur ou
+collecteurs de liquide conçus pour ces équipements, dans
+22
 
-19
+Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+lesquels toutes les surfaces venant en contact direct avec
+les substances chimiques traitées sont obtenues de l’une
+des manières suivantes:
+N.B. VOIR EGALEMENT ANNEXE 2, CH. III.A2.008.
+a. obtenues à partir de l’un des matériaux suivants:
+1. alliages contenant plus de 25 % en poids de nickel
+et 20 % en poids de chrome;
+2. fluoropolymères;
+3. verre (y compris revêtement vitrifié, émaillé ou en
+verre);
+4. graphite ou ‹carbone-graphite›;
+5. nickel ou alliages contenant plus de 40 % en poids
+de nickel;
+6. tantale ou alliages de tantale;
+7. titane ou alliages de titane; ou
+8. zirconium ou alliages de zirconium; ou
+b. obtenues à partir d’acier inoxydable et d’un ou plusieurs des matériaux visés sous II.A2.014.a.
+Note technique: Le ‹carbone-graphite› est un composé de
+carbone et de graphite amorphes dont la teneur en graphite
+est égale ou supérieure à 8 % en poids.
+II.A2.015 Equipements industriels et leurs composants, autres que
+ceux visés sous 2B350d, comme suit:
+
+2B350d
+
+N.B. VOIR EGALEMENT ANNEXE 2, CH. III.A2.009.
+échangeurs de chaleur ou condenseurs avec une surface
+de transfert de chaleur supérieure à 0,05 m2 et inférieure à
+30 m2; et les tuyaux, plaques, serpentins ou blocs conçus
+pour ces échangeurs de chaleur ou condenseurs, dans
+lesquels toutes les surfaces venant en contact direct avec
+le(s) fluide(s) sont obtenues de l’une des manières suivantes:
+a. obtenues à partir de l’un des matériaux suivants:
+1. alliages contenant plus de 25 % en poids de nickel
+et 20 % en poids de chrome;
+2. fluoropolymères;
+3. verre (y compris revêtement vitrifié, émaillé
+ou en verre);
+4. graphite ou ‹carbone-graphite›;
+5. nickel ou alliages contenant plus de 40 % en poids
+de nickel;
+6. tantale ou alliages de tantale;
+23
+
+946.231.143.6
+
+N° de l’UE
+
 Commerce extérieur
 
+Désignation
+
+7. titane ou alliages de titane;
+8. zirconium ou alliages de zirconium;
+9. carbure de silicium; ou
+10. carbure de titane; ou
+b. obtenues à partir d’acier inoxydable et d’un ou plusieurs des matériaux visés sous II.A2.015.a.
+Note: Ce numéro ne couvre pas les radiateurs pour véhicules.
+Note technique: Les matériaux utilisés pour les joints et
+d’autres applications d’étanchéité ne déterminent pas le
+statut de l’échangeur de chaleur au regard du contrôle.
+II.A2.016 Pompes à joints d’étanchéité multiples et pompes totalement étanches, autres que celles visées sous 2B350i,
+convenant aux fluides corrosifs, avec un débit maximal
+spécifié par le constructeur supérieur à 0,6 m3/h, ou pompes à vide avec un débit maximal spécifié par le constructeur supérieur à 5 m3/h (sous les conditions de température
+[273 K, ou 0 °C] et de pression [101,3 kPa] standard); et
+les boîtiers (corps de pompe), revêtements de boîtiers
+préformés, roues mobiles, rotors ou gicleurs conçus pour
+ces pompes, dans lesquels les surfaces venant en contact
+direct avec les substances chimiques traitées sont obtenues
+de l’une des manières suivantes:
+N.B. VOIR EGALEMENT ANNEXE 2, CH. III.A2.010.
+a. obtenues à partir de l’un des matériaux suivants:
+1. alliages contenant plus de 25 % en poids de nickel et
+20 % en poids de chrome;
+2. céramiques;
+3. ferrosilicium;
+4. fluoropolymères;
+5. verre (y compris revêtement vitrifié, émaillé ou
+en verre);
+6. graphite ou ‹carbone-graphite›;
+7. nickel ou alliages contenant plus de 40 % en poids
+de nickel;
+8. tantale ou alliages de tantale;
+9. titane ou alliages de titane;
+10. zirconium ou alliages de zirconium;
+11. niobium (columbium) ou alliages de niobium; ou
+12. alliages d’aluminium; ou
+b. obtenues à partir d’acier inoxydable et d’un ou plusieurs des matériaux visés sous II.A2.016.a.
+24
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+Note technique: Les matériaux utilisés pour les joints et
+d’autres applications d’étanchéité ne déterminent pas le
+statut de l’échangeur de chaleur au regard du contrôle de
+la pompe.
 A3. Electronique
-3A227
 II.A3.001 Alimentations en courant continu à haute tension,
 présentant les deux caractéristiques suivantes:
+
+3A227
+
 a. capables de produire de façon continue, pendant une
-période de 8 heures, 10 kV ou plus, avec une puissance de sortie supérieure ou égale à 5 kW, avec ou
-sans balayage; et
+période de 8 heures, 10 kV ou plus, avec une puissance
+de sortie supérieure ou égale à 5 kW, avec ou sans
+balayage; et
 b. une stabilité de l’intensité ou de la tension meilleure
 que 0,1 % pendant une période de 4 heures.
-Note: Ce numéro ne couvre pas les alimentations désignées sous 0B001.j.5 et sous 3A227.
+Note: Ce numéro ne couvre pas les alimentations désignées sous 0B001j5 et sous 3A227.
 3A233
 II.A3.002 Spectromètres de masse, autres que ceux visés sous
-3A233 ou 0B002.g, capables de mesurer des ions de
+3A233 ou 0B002g, capables de mesurer des ions de
 200unités de masse atomique ou davantage et d’avoir une
 résolution meilleure que 2 parties pour 200, comme suit,
 et leurs sources d’ions:
@@ -1190,134 +1632,168 @@ c. spectromètres de masse à ionisation thermique;
 d. spectromètres de masse à bombardement d’électrons
 ayant une chambre source construite en «matériaux
 résistant à la corrosion par l’hexafluorure d’uranium
-(UF 6 )» ou pourvue d’une doublure ou d’un placage
+(UF6)» ou pourvue d’une doublure ou d’un placage
 de tels matériaux;
 e. spectromètres de masse à faisceau moléculaire présentant l’une des deux caractéristiques suivantes:
 1. possédant une chambre source construite à partir,
 doublée ou plaquée, d’acier inoxydable ou de molybdène, ainsi qu’un piège cryogénique capable de
-refroidir à 193 K (– 80 °C) ou moins; ou
+refroidir à 193 K (–80 °C) ou moins; ou
 2. possédant une chambre source construite à partir,
 doublée ou plaquée, de «matériaux résistant à la
-corrosion par l’hexafluorure d’uranium (UF 6 )»;
-f. spectromètres de masse équipés d’une source d’ions
-à microfluoration conçue pour les actinides ou les
-fluorures d’actinide.
+corrosion par l’hexafluorure d’uranium (UF6)»;
+25
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
+f. spectromètres de masse équipés d’une source d’ions à
+microfluoration conçue pour les actinides ou les fluorures d’actinide.
 II.A3.003 Changeurs de fréquence ou générateurs, autres que ceux
 interdits en vertu des numéros 0B001 ou 3A225, possédant toutes les caractéristiques suivantes, ainsi que les
 composants et logiciels spécialement conçus à cet effet:
 a. une sortie polyphasée pouvant fournir une puissance
 égale ou supérieure à 40 W;
-20
-
-Mesures à l’encontre de la République islamique d’Iran
-
-946.231.143.6
-
 b. capables de fonctionner dans la gamme de fréquences
 comprises entre 600 et 2000 Hz; et
-c. une précision de réglage de la fréquence meilleure
-que (inférieure à) 0,1 %.
+c. une précision de réglage de la fréquence meilleure que
+(inférieure à) 0,1 %.
 Note technique: Les changeurs de fréquence visés sous
 II.A3.003 sont également appelés convertisseurs ou inverseurs.
 A6. Capteurs et lasers
-II.A6.001 Barreaux en grenat d’yttrium aluminium (YAG)
+II.A6.001 Barreaux en grenat d’yttrium aluminium (YAG).
 II.A6.002 Equipements optiques et leurs composants, autres que
-ceux visés sous 6A002 et 6A004.b, comme suit:
+ceux visés sous 6A002 et 6A004b, comme suit:
 
 6A002
 6A004b
 
 Optiques infrarouges dans la gamme de longueurs
-d’onde 9000 nm–17 000 nm et leurs composants, y compris les composants en tellurure de cadmium (CdTe).
+d’onde 9000 nm–17000 nm et leurs composants,
+y compris les composants en tellurure de cadmium
+(CdTe).
 II.A6.003 Systèmes de correction de front d’onde destinés à
 6A003
 être utilisés avec un faisceau laser d’un diamètre
 supérieur à 4 mm et leurs composants spécialement
 conçus, y compris les systèmes de commande, détecteurs
-de front de phase et «miroirs déformables», y compris les
-miroirs bimorphes.
-Note: Ce numéro ne couvre pas les miroirs désignés sous
-6A004.a, 6A005.e et 6A005.f.
+de front de phase et «miroirs déformables», y compris
+les miroirs bimorphes.
+Note: Ce numéro ne couvre pas les miroirs désignés
+sous 6A004a, 6A005e et 6A005f.
 II.A6.004 «Lasers» à argon ionisé d’une puissance de sortie
 moyenne égale ou supérieure à 5 W.
 Note: Ce numéro ne couvre pas les «lasers» à argon
-ionisé désignés sous 0B001.g.5, 6A005 et 6A205.a.
+ionisé désignés sous 0B001g5, 6A005 et 6A205a.
+
+26
 
 6A005a6
 6A205a
 
-II.A6.005 «Lasers» à semi-conducteurs et leurs composants, comme 6A005b
-suit:
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+II.A6.005 «Lasers» à semi-conducteurs et leurs composants,
+comme suit:
+
+6A005b
+
 a. «lasers» à semi-conducteurs individuels ayant une
-puissance de sortie supérieure à 200 mW chacun, en
-nombre supérieur à 100;
+puissance de sortie supérieure à 200 mW chacun,
+en nombre supérieur à 100;
 b. réseaux de «lasers» à semi-conducteurs ayant une
 puissance de sortie supérieure à 20 W.
 Notes:
 1. Les «lasers» à semi-conducteurs sont communément
 appelés diodes «lasers».
 2. Ce numéro ne couvre pas les «lasers» désignés sous
-0B001.g.5, 0B001.h.6 et 6A005.b.
+0B001g5, 0B001h6 et 6A005b.
 3. Ce numéro ne couvre pas les diodes «lasers» dans la
-gamme de longueurs d’onde 1200 nm–2000 nm
-
-21
-
-946.231.143.6
-
-Commerce extérieur
-
+gamme de longueurs d’onde 1200 nm–2000 nm.
 6A005b
-II.A6.006 «Lasers» à semi-conducteurs accordables et réseaux de
-«lasers» à semi-conducteurs accordables, d’une longueur
-d’onde comprise entre 9 μm et 17 μm, et empilements de
-réseaux de «lasers» à semi conducteurs comportant au
-moins un réseau «laser» à semiconducteur accordable de
-cette longueur d’onde.
+II.A6.006 «Lasers» à semi-conducteurs accordables et réseaux
+de «lasers» à semi-conducteurs accordables, d’une longueur d’onde comprise entre 9 μm et 17 μm, et empilements de réseaux de «lasers» à semi conducteurs
+comportant au moins un réseau «laser» à semi-conducteur
+accordable de cette longueur d’onde.
 Notes:
 1. Les «lasers» à semi-conducteurs sont communément
 appelés diodes «lasers».
-2. Ce numéro ne couvre pas les «lasers» à semiconducteurs désignés sous 0B001.h.6 et 6A005.b.
-II.A6.007 «Lasers» «accordables» solides et leurs composants spé- 6A005c1
-cialement conçus, comme suit:
+2. Ce numéro ne couvre pas les «lasers» à semiconducteurs désignés sous 0B001h6 et 6A005b.
+II.A6.007 «Lasers» «accordables» solides et leurs composants
+spécialement conçus, comme suit:
+
+6A005c1
+
 a. lasers à saphir-titane,
 b. lasers à alexandrite.
-Note: Ce numéro ne couvre pas les lasers à saphir-titane et
-à alexandrite désignés sous 0B001.g.5, 0B001.h.6 et
-6A005.c.1.
+Note: Ce numéro ne couvre pas les lasers à saphir-titane
+et à alexandrite désignés sous 0B001g5, 0B001h6 et
+6A005c1.
 II.A6.008 «Lasers» (autres qu’en verre) dopés au néodyme, ayant 6A005c2
 une longueur d’onde de sortie supérieure à 1000 nm mais
-non supérieure à 1 100 nm et une puissance de sortie
+non supérieure à 1100 nm et une puissance de sortie
 supérieure à 10 J par impulsion.
 Note: Ce numéro ne couvre pas les «lasers» (autres qu’en
-verre) dopés au néodyme désignés sous 6A005.c.2.b.
+verre) dopés au néodyme désignés sous 6A005c2b.
+27
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
 II.A6.009 Composants acousto-optiques, comme suit:
+
+N° de référence
+dans l’annexe 2
+OCB
+
 6A203b4c
+
 a. tubes à image intégrale et dispositifs d’imagerie fixes
-ayant une fréquence de récurrence égale ou supérieure à 1 kHz;
+ayant une fréquence de récurrence égale ou supérieure
+à 1 kHz;
 b. accessoires pour la fréquence de récurrence;
 c. cellules de Pockels.
 II.A6.010 Caméras résistant aux rayonnements ou objectifs
-6A203c
-correspondants, autres que celles visées sous 6A203.c.,
+correspondants, autres que celles visées sous 6A203c,
 spécialement conçues pour ou pouvant nominalement
 résister à une dose de rayonnement totale de plus de
-50 × 10 3 Gy (silicium) [5 × 10 6 rad (silicium)] sans que
+50 × 103 Gy (silicium) (5 × 106 rad [silicium]) sans que
 leur fonctionnement soit altéré.
+
+6A203c
+
 Note technique: Le terme Gy (silicium) désigne l’énergie
-en Joules par kilogramme absorbée par un échantillon de
+en joules par kilogramme absorbée par un échantillon de
 silicium non blindé lorsqu’il est exposé à un rayonnement
 ionisant.
 II.A6.011 Amplificateurs et oscillateurs de laser à colorant, à
 impulsions et accordables, présentant toutes les
 caractéristiques suivantes:
-22
 
 6A205c
-
-Mesures à l’encontre de la République islamique d’Iran
-
-946.231.143.6
 
 1. fonctionnant sur une longueur d’onde comprise entre
 300 et 800 nm;
@@ -1327,30 +1803,66 @@ sans dépasser 30 W;
 4. une durée d’impulsion inférieure à 100 ns.
 Notes:
 1. Ce numéro ne couvre pas les oscillateurs monomodes.
-2. Ce numéro ne couvre pas les amplificateurs et oscillateurs de lasers à colorant, à impulsions et accordables désignés sous 6A205.c, 0B001.g.5 et 6A005.
-II.A6.012 «lasers» à dioxyde de carbone à impulsions présentant
-6A205d
+2. Ce numéro ne couvre pas les amplificateurs et oscillateurs de lasers à colorant, à impulsions et accordables
+désignés sous 6A205c, 0B001g5 et 6A005.
+II.A6.012 «Lasers» à dioxyde de carbone à impulsions présentant
 toutes les caractéristiques suivantes:
 1. fonctionnant sur une longueur d’onde comprise entre
-9000 et 11 000 nm;
+9000 et 11000 nm;
 2. une fréquence de répétition supérieure à 250 Hz;
 3. une puissance de sortie moyenne supérieure à 100 W
 sans dépasser 500 W; et
+28
+
+6A205d
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
 4. une durée d’impulsion inférieure à 200 ns.
 Note: Ce numéro ne couvre pas les amplificateurs et
 oscillateurs de lasers à dioxyde de carbone à impulsions
-désignés sous 6A205.d., 0B001.h.6. et 6A005.d.
-A7. Navigation et avionique
-II.A7.001
+désignés sous 6A205d., 0B001h6 et 6A005d.
+II.A6.013 «Lasers» à vapeur de cuivre présentant les deux
+caractéristiques suivantes:
 
-Systèmes de navigation à inertie (INS) et leurs
+6A005b
+
+1. fonctionnant sur une longueur d’onde comprise entre
+500 et 600 nm; et
+2. une puissance de sortie moyenne égale ou supérieure
+à 15 W.
+II.A6.014 «Lasers» à monoxyde de carbone à impulsions présentant
+toutes les caractéristiques suivantes:
+1. fonctionnant sur une longueur d’onde comprise entre
+5000 et 6000 nm;
+2. une fréquence de répétition supérieure à 250 Hz;
+3. une puissance de sortie moyenne supérieure à 100 W; et
+4. une durée d’impulsion inférieure à 200 ns.
+Note: Ce numéro ne couvre pas les lasers à monoxyde de
+carbone industriels de puissance élevée (généralement de
+1 à 5 kW), utilisés dans des applications telles que la
+découpe et le soudage, qui sont soit des lasers à ondes
+entretenues, soit des lasers à impulsions dont la durée
+d’impulsion est supérieure à 200 ns.
+A7. Navigation et avionique
+II.A7.001 Systèmes de navigation à inertie (INS) et leurs
 composants spécialement conçus, comme suit:
 
 7A003
 7A103
 
 I. systèmes de navigation inertiels qui sont homologués
-pour une utilisation sur «aéronefs civils» par les autorités civiles d’un Etat participant à l’arrangement de
+pour une utilisation sur «aéronefs civils» par les autorités civiles d’un Etat participant à l’Arrangement de
 Wassenaar et leurs composants spécialement conçus,
 comme suit:
 a. systèmes de navigation à inertie (INS) (à cardan et
@@ -1358,69 +1870,84 @@ liés) et équipements à inertie conçus pour «aéronefs»,
 véhicules terrestres, navires (de surface ou sousmarins) et «véhicules spatiaux» pour l’assiette, le
 guidage ou le contrôle, présentant l’une des caractéristiques suivantes, et leurs composants spécialement
 conçus:
-1. erreur de navigation (inertielle indépendante) après
-un alignement normal de 0,8 mille nautique par
-heure (mn/h) «erreur circulaire probable» (ECP)
-ou moins (meilleure); ou
-
-23
+29
 
 946.231.143.6
 
+N° de l’UE
+
 Commerce extérieur
 
+Désignation
+
+1. erreur de navigation (inertielle indépendante) après
+un alignement normal de 0,8 mille nautique par
+heure (mn/h) ‹erreur circulaire probable› (ECP)
+ou moins (meilleure); ou
 2. spécifiés pour fonctionner à des niveaux
 d’accélération linéaire supérieurs à 10 g;
 b. systèmes de navigation à inertie hybrides dans lesquels sont intégrés un ou plusieurs systèmes de navigation globale par satellite (GNSS) ou un ou plusieurs «systèmes de navigation référencée par base de
 données» («DBRN») pour l’assiette, le guidage ou le
 contrôle après un alignement normal, ayant une précision de position de navigation INS, après la perte
 du GNSS ou de la «DBRN» pendant une période
-pouvant atteindre jusqu’à quatre minutes, inférieure à
-(meilleure que) 10 mètres «erreur circulaire probable» (ECP);
+pouvant atteindre jusqu’à 4 minutes, inférieure à
+(meilleure que) 10 mètres ‹erreur circulaire probable›
+(ECP);
 c. équipements à inertie pour l’azimut, le cap ou
-l’indication du Nord présentant l’une des caractéristiques suivantes, et leurs composants spécialement
+l’indication du nord présentant l’une des caractéristiques suivantes, et leurs composants spécialement
 conçus:
 1. pour offrir une précision d’azimut, de cap ou
-d’indication du Nord égale ou inférieure à (meilleure que) 6 arcs/minute (valeur efficace) à une
-latitude de 45 degrés; ou
+d’indication du Nord égale ou inférieure à
+(meilleure que) 6 arcs/minute (valeur efficace)
+à une latitude de 45 degrés; ou
 2. pour présenter un niveau de choc non opérationnel
-d’au moins 900 g pendant une durée d’au moins 1
-milliseconde.
-Note: Les paramètres visés aux points I.a. et I.b. sont
-applicables dans chacune des conditions environnementales suivantes:
+d’au moins 900 g pendant une durée d’au moins
+1 milliseconde.
+Note: Les paramètres visés aux points I.a et I.b sont applicables dans chacune des conditions environnementales
+suivantes:
 1. vibration aléatoire d’entrée ayant une magnitude globale de 7,7 g (valeur efficace) dans la première demiheure et une durée d’essai totale d’une heure et demie
 par axe dans chacun des trois axes perpendiculaires,
 lorsque la vibration aléatoire répond aux conditions
 suivantes:
 a. une densité spectrale de puissance (DSP) constante
-de 0,04 g 2 /Hz sur un intervalle de fréquence de
+de 0,04 g2/Hz sur un intervalle de fréquence de
 15 à 1000 Hz; et
-b. la DSP s’atténue avec une fréquence de 0,04 g
-2 /Hz à 0,01 g 2 /Hz sur un intervalle de fréquence
-de 1000 à 2000 Hz;
-2. vitesse de roulis et de lacet égale ou supérieure
-à + 2,62 radian/seconde (150 degrés/seconde); ou
-3. conformément aux normes nationales équivalant aux
-points 1 ou 2 ci-dessus.
+b. la DSP s’atténue avec une fréquence de 0,04 g2/Hz
+à 0,01 g2/Hz sur un intervalle de fréquence de
+1000 à 2000 Hz;
+30
 
-24
+N° de référence
+dans l’annexe 2
+OCB
 
 Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+2. vitesse de roulis et de lacet égale ou supérieure
+à +2,62 radian/seconde (150 degrés/seconde); ou
+3. conformément aux normes nationales équivalant
+aux points 1 ou 2 ci-dessus.
 Notes techniques:
-1. Le point I.b. vise des systèmes dans lesquels un INS
+1. Le point I.b vise des systèmes dans lesquels un INS
 et d’autres aides à la navigation indépendante sont
 intégrés dans un seul élément (embarqué) aux fins
 d’amélioration des performances.
 2. «Erreur circulaire probable» (ECP) – Dans une distribution circulaire normale, le rayon du cercle
-contenant 50 pour cent des mesures individuelles
-effectuées, ou le rayon du cercle dans lequel se situe
-une probabilité de 50 pour cent de présence.
+contenant 50 % des mesures individuelles effectuées,
+ou le rayon du cercle dans lequel se situe une probabilité de 50 % de présence.
 II. Théodolites comprenant un équipement inertiel spécialement conçu à des fins géodésiques civiles et pour
 offrir une précision d’azimut, de cap ou d’indication du
-Nord égale ou inférieure à (meilleure que) 6 arcs minute
+Nord égale ou inférieure à (meilleure que) 6 arcs/minute
 (valeur efficace) à une latitude de 45 degrés, et leurs
 composants spécialement conçus.
 III. Equipement inertiel ou autre contenant des accéléromètres désignés sous 7A001 ou 7A101, lorsque ceux-ci
@@ -1430,234 +1957,475 @@ A9. Aérospatiale et propulsion
 II.A9.001 Boulons explosifs.
 
 C. Autres technologies et logiciels
-Numéro de
-l’UE
+N° de l’UE
 
 Désignation
 
 II.B.001
 
-Technologies requises pour la mise au point, la production
-ou l’utilisation des articles de la partie II.A. (Biens)
-ci-dessus.
+Technologies et logiciels requis pour la mise au point,
+la production ou l’utilisation des articles énumérés dans
+la présente annexe.
 
 II.B.002
 
-Technologies requises pour la mise au point ou la production des articles de la partie IV A. (Biens) de l’annexe IV.
-Note technique: La notion de «technologies» inclut les
-logiciels.
+Technologies et logiciels requis pour la mise au point
+ou la production des articles énumérés à l’annexe 2.
 
-Article connexe de
-l’annexe 2 OCB
+N° de référence
+dans l’annexe 2
+OCB
 
-25
+31
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 2
+Annexe 234
 (art. 4, al. 1)
 
 Biens, technologies et logiciels soumis au régime de l’autorisation
 prévu à l’art. 4
 A. Biens
-Numéro de
-l’UE
+de l’UE
 
 Désignation
 
-Article connexe de
-l’annexe 2 OCB
+N° de référence
+dans l’annexe 2
+OCB
 
 A0. Matières, installations et équipements nucléaires
-IV.A0.010 Tuyaux, tuyauteries, brides, raccords en nickel ou en
-2B350
-alliage de nickel ou revêtus de nickel ou d’alliage de
-nickel à plus de 40 % de nickel en poids, autres que ceux
-visés sous 2B350.h.1, en ce qui concerne les tuyaux ayant
-un diamètre intérieur supérieur à 100 mm.
-IV.A0.011 Pompes à vide autres que celles visées sous 0B002.f.2
-ou 2B231, comme suit:
-pompes turbomoléculaires à débit égal ou supérieur à
-400 l/s;
-pompes à vide de type Roots ayant une aspiration volumétrique supérieure à 200 m3/h.
-Compresseurs à sec, à vis, à soufflet d’étanchéité et
-pompes à vide à sec, à vis, à soufflet d’étanchéité.
+III.A0.015 ‹Boîtes à gants› spécialement conçues pour les isotopes 0B006
+radioactifs, les sources radioactives ou les radionucléides.
+Note technique: Le terme ‹boîte à gants› désigne un dispositif qui offre une protection à l’utilisateur contre des
+vapeurs, particules ou rayonnements dangereux, les matériaux situés à l’intérieur du dispositif étant manipulés
+ou traités par une personne se trouvant à l’extérieur de
+celui-ci au moyen de manipulateurs ou de gants intégrés
+au dispositif.
+III.A0.016 Systèmes d’identification de gaz toxiques conçus pour
+0A001
+fonctionner en permanence et pouvoir détecter le sulfure 0B001c
+d’hydrogène, et détecteurs spécialement conçus à cet effet.
+III.A0.017 Détecteurs de fuites d’hélium.
+
+0A001
+0B001c
+
 A1. Matériaux, produits chimiques, «micro-organismes» et «toxines»
-IV.A1.003 Joints annulaires d’un diamètre intérieur inférieur ou égal
+III.A1.003 Joints annulaires d’un diamètre intérieur inférieur ou égal
 à 400 mm, constitués de l’un des matériaux suivants:
-a. copolymères de fluorure de vinylidène ayant une
-structure cristalline bêta de 75 % ou plus sans étirage;
-b. polyimides fluorés, contenant au moins 10 % en
-poids de fluor combiné;
-c. élastomères en phosphazène fluoré, contenant au
-moins 30 % en poids de fluor combiné;
+a. copolymères de fluorure de vinylidène ayant une structure cristalline bêta de 75 % ou plus sans étirage;
+b. polyimides fluorés, contenant au moins 10 % en poids
+de fluor combiné;
+c. élastomères en phosphazène fluoré, contenant au moins
+30 % en poids de fluor combiné;
 d. polychlorotrifluoroéthylène (PCTFE), par exemple
 Kel-F ®;
-e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
-f. polytétrafluoroéthylène (PTFE).
 
-26
+34
 
-0B002f2,
-2B231
+32
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet
+2012 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
-946.231.143.6
-
-Numéro de
-l’UE
-
-Article connexe de
-l’annexe 2 OCB
+de l’UE
 
 Désignation
 
+946.231.143.6
+
+N° de référence
+dans l’annexe 2
+OCB
+
+e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
+f. polytétrafluoroéthylène (PTFE).
+III.A1.004 Equipement individuel pour détecter les rayonnements
 1A004c
-IV.A1.004 Equipement individuel pour détecter les rayonnements
 d’origine nucléaire, y compris les dosimètres personnels.
-Note: ce numéro ne couvre pas les systèmes de détection
-nucléaire désignés sous 1A004.c.
-A2. Traitement des matériaux
-IV.A2.005 Fours de traitement thermique sous atmosphère
-contrôlée, présentant la caractéristique suivante:
+Note: Ce numéro ne couvre pas les systèmes de détection
+nucléaire désignés sous 1A004c.
+III.A1.020 Alliages d’acier sous forme de feuilles ou de plaques,
+présentant l’une des caractéristiques suivantes:
 
-2B226
-2B227
+1C116
+1C216
 
-fours capables de fonctionner à des températures supérieures à 400 °C.
-2B350e
-IV.A2.008 Contacteurs liquide-liquide (mélangeurs-décanteurs,
-colonnes d’échange pulsées et contacteurs centrifuges); et
-distributeurs de liquide, distributeurs de vapeur ou collecteurs de liquide conçus pour ces équipements, dans lesquels toutes les surfaces venant en contact direct avec les
-substances chimiques traitées sont constituées de l’un des
-matériaux suivants:
-1. alliages contenant plus de 25 % en poids de nickel et
-20 % en poids de chrome;
-2. fluoropolymères;
-3. verre (y compris revêtement vitrifié, émaillé ou en
-verre);
-4. graphite ou «carbone-graphite»;
-5. nickel ou alliages contenant plus de 40 % en poids de
-nickel;
-6. tantale ou alliages de tantale;
-7. titane ou alliages de titane;
-8. zirconium ou alliages de zirconium; ou
-9. acier inoxydable.
-Note technique: Le «carbone-graphite» est un composé de
-carbone et de graphite amorphes dont la teneur en graphite
-est égale ou supérieure à 8 % en poids.
-IV.A2.009 Equipements industriels et leurs composants, autres
-que ceux visés sous 2B350.d, comme suit:
+a) alliages d’acier ‹ayant› une résistance maximale à
+la traction égale ou supérieure à 1200 Mpa, à 293 K
+(20 °C); ou
+b) acier inoxydable duplex stabilisé à l’azote.
+Note: L’expression alliages ‹ayant› couvre les alliages
+avant ou après traitement thermique.
+Note technique: L’‹acier inoxydable duplex stabilisé à
+l’azote› possède une microstructure biphase, de l’azote
+étant ajouté aux grains d’acier ferritique et austénitique
+pour stabiliser la microstructure.
+III.A1.021 Matériau composite carbone/carbone.
 
-2B350d
+1A002b1
 
-échangeurs de chaleur ou condenseurs avec une surface de
-transfert de chaleur supérieure à 0,05 m2 et inférieure à
-30 m2; et les tuyaux, plaques, serpentins ou blocs conçus
-pour ces échangeurs de chaleur ou condenseurs, dans
-lesquels toutes les surfaces venant en contact direct avec
-le(s) fluide(s) sont constituées de l’un des matériaux
-suivants:
-27
+III.A1.022 Alliages de nickel sous forme brute ou de demi-produits, 1C002c1a
+contenant au moins 60 % en poids de nickel.
+III.A1.023 Alliages de titane sous forme de feuilles ou de plaques
+‹ayant› une résistance maximale à la traction égale ou
+supérieure à 900 MPa, à 293 K (20 °C).
+
+1C002b3
+
+Note: l’expression «alliages ‹ayant›» couvre les alliages
+avant ou après traitement thermique.
+III.A1.024 Propergols et leurs composants chimiques, comme suit:
+
+1C111
+
+a) diisocyanate de toluène (TDI);
+b)diisocyanate de méthylènediphényle (MDI);
+c) diisocyanante d’isophorone (IPDI);
+d) perchlorate de sodium;
+e) xylidine;
+f) polyéther à terminaison hydroxyle (HTPE);
+g) éther caprolactone à terminaison hydroxyle (HTCE).
+Note technique: Ce numéro vise la substance pure ainsi
+33
 
 946.231.143.6
 
-Numéro de
-l’UE
+de l’UE
 
 Commerce extérieur
 
 Désignation
 
-Article connexe de
-l’annexe 2 OCB
+N° de référence
+dans l’annexe 2
+OCB
 
-1. alliages contenant plus de 25 % en poids de nickel et
-20 % en poids de chrome;
-2. fluoropolymères;
-3. verre (y compris revêtement vitrifié, émaillé ou en
-verre);
-4. graphite ou «carbone-graphite»;
-5. nickel ou alliages contenant plus de 40 % en poids de
-nickel;
-6. tantale ou alliages de tantale;
-7. titane ou alliages de titane;
-8. zirconium ou alliages de zirconium;
-9. carbure de silicium;
-10. carbure de titane; ou
-11. acier inoxydable.
-Note: ce numéro ne couvre pas les radiateurs pour véhicules.
+que tout mélange contenant au moins 50 % de l’un des
+produits chimiques mentionnés ci-dessus.
+III.A1.025 ‹Substances lubrifiantes› contenant comme ingrédient
+
+1C006
+
+principal l’un des produits suivants:
+a) perfluoroalkyléther (no CAS: 60164-51-4);
+b) perfluoropolyalkyléther (PFPE) (no CAS: 6991-67-9).
+On entend par ‹substances lubrifiantes› des huiles et des
+fluides.
+1C002b
+III.A1.026 Alliages de béryllium-cuivre ou de cuivre-béryllium
+sous forme de plaques, de feuilles, de bandes ou de barres,
+dont le principal élément en poids est le cuivre et qui sont
+également composés d’autres éléments contenant moins
+de 2 % de béryllium en poids.
+A2. Traitement des matériaux
+2B350e
+III.A2.008 Contacteurs liquide-liquide (mélangeurs-décanteurs,
+colonnes d’échange pulsées et contacteurs centrifuges); et
+distributeurs de liquide, distributeurs de vapeur ou collecteurs de liquide conçus pour ces équipements, dans lesquels toutes les surfaces venant en contact direct avec les
+substances chimiques traitées sont constituées des matériaux suivants:
+N.B. VOIR EGALEMENT ANNEXE 1, CH. II.A2.014.
+1. acier inoxydable.
+Note: Pour l’acier inoxydable contenant plus de 25 %
+de nickel et 20 % de chrome en poids, voir le numéro
+II.A2.014.a.
+III.A2.009 Equipements industriels et leurs composants, autres que
+ceux visés sous 2B350d, comme suit:
+N.B. VOIR EGALEMENT ANNEXE 1, CH. II.A2.015.
+échangeurs de chaleur ou condenseurs avec une surface
+de transfert de chaleur supérieure à 0,05 m2 et inférieure à
+30 m2; et les tuyaux, plaques, serpentins ou blocs conçus
+pour ces échangeurs de chaleur ou condenseurs, dans
+lesquels toutes les surfaces venant en contact direct avec
+le(s) fluide(s) sont constituées de l’un des matériaux
+suivants:
+1. acier inoxydable.
+34
+
+2B350d
+
+Mesures à l’encontre de la République islamique d’Iran
+
+de l’UE
+
+Désignation
+
+946.231.143.6
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Note 1: Pour l’acier inoxydable contenant plus de 25 %
+de nickel et 20 % de chrome en poids, voir le numéro
+II.A2.015.a.
+Note 2: Ce numéro ne couvre pas les radiateurs pour
+véhicules.
 Note technique: Les matériaux utilisés pour les joints et
 d’autres applications d’étanchéité ne déterminent pas le
 statut de l’échangeur de chaleur au regard du contrôle.
-IV.A2.010 Pompes à joints d’étanchéité multiples et pompes totale- 2B350d
-ment étanches, autres que celles visées sous 2B350.i,
+III.A2.010 Pompes à joints d’étanchéité multiples et pompes totale- 2B350d
+ment étanches, autres que celles visées sous 2B350i,
 convenant aux fluides corrosifs, avec un débit maximal
-spécifié par le constructeur supérieur à 0,6 m3/h, ou pompes à vide avec un débit maximal spécifié par le constructeur supérieur à 5 m3/h [sous les conditions de température
-(273 K, ou 0 °C) et de pression (101,3 kPa) standard]; et
+spécifié par le constructeur supérieur à 0,6 m3/h, ou pompes à vide avec un débit maximal spécifié par le constructeur supérieur à 5 m3/h (sous les conditions de température
+[273 K, ou 0 °C] et de pression [101,3 kPa] standard); et
 les boîtiers (corps de pompe), revêtements de boîtiers
 préformés, roues mobiles, rotors ou gicleurs conçus pour
 ces pompes, dans lesquels les surfaces venant en contact
 direct avec les substances chimiques traitées sont constituées de l’un des matériaux suivants:
-1. alliages contenant plus de 25 % en poids de nickel et
-20 % en poids de chrome;
-2. céramiques;
-3. ferrosilicium,
-4. fluoropolymères;
-5. verre (y compris revêtement vitrifié, émaillé ou en
-verre);
-6. graphite ou «carbone-graphite»;
-7. nickel ou alliages contenant plus de 40 % en poids de
-nickel;
-28
-
-Mesures à l’encontre de la République islamique d’Iran
-
-946.231.143.6
-
-Numéro de
-l’UE
-
-Article connexe de
-l’annexe 2 OCB
-
-Désignation
-
-8. tantale ou alliages de tantale;
-9. titane ou alliages de titane;
-10. zirconium ou alliages de zirconium;
-11. niobium (columbium) ou alliages de niobium;
-12. acier inoxydable; ou
-13. alliages d’aluminium.
+N.B. VOIR EGALEMENT ANNEXE 1, CH. II.A2.016.
+1. acier inoxydable.
+Note: Pour l’acier inoxydable contenant plus de 25 %
+de nickel et 20 % de chrome en poids, voir le numéro
+II.A2.016.a.
 Note technique: Les matériaux utilisés pour les joints et
 d’autres applications d’étanchéité ne déterminent pas le
 statut de l’échangeur de chaleur au regard du contrôle.
-A3. Electronique
-IV.A3.004 Spectromètres ou diffractomètres destinés aux essais
-indicatifs ou à l’analyse quantitative de la composition
-élémentaire des métaux ou alliages sans décomposition
-chimique du matériau.
+III.A2.017 Machines d’électroérosion (EDM) destinées à enlever
+ou à découper des métaux, de la céramique ou des
+«composites», comme suit, et électrodes spécialement
+conçues pour l’électroérosion par enfonçage ou par fil:
 
-B. Technologies
-Numéro de
-l’UE
+2B001d
+
+a) machines d’électroérosion par enfonçage;
+b) machines d’électroérosion par fil.
+Note: Les machines d’électroérosion sont également
+appelées «machines d’usinage par étincelage».
+III.A2.018 Machines de mesure à coordonnées (CMM) à
+2B006a
+commande par calculateur ou à «commande numérique», 2B206a
+ou machines de contrôle dimensionnel, présentant, à
+35
+
+946.231.143.6
+
+de l’UE
+
+Commerce extérieur
 
 Désignation
 
-IV.B.001 Technologies requises pour l’utilisation des articles de
-la partie IV.A. (Biens) ci-dessus.
-Note technique: La notion de «technologies» inclut les
-logiciels.
+N° de référence
+dans l’annexe 2
+OCB
 
-Article connexe de
-l’annexe 2 OCB
+tout point situé dans la plage de fonctionnement de la
+machine (c’est-à-dire à l’intérieur de la longueur des axes)
+une erreur maximale admissible (MPPE) d’indication de la
+longueur à trois dimensions (volumétrique) égale ou
+inférieure à (meilleure que) (3 + L/1000) μm (L représentant la longueur mesurée, exprimée en millimètres), testée
+conformément à la norme ISO 10360-2(2001), et sondes
+de mesure conçues à cet effet.
+III.A2.019 Machines de soudage par bombardement électronique, à 2B001e1b
+commande par calculateur ou à «commande numérique»,
+ainsi que leurs composants spécialement conçus.
+III.A2.020 Machines de soudage par laser et de découpe au laser, à 2B001e1c
+commande par calculateur ou à «commande numérique»,
+ainsi que leurs composants spécialement conçus.
+III.A2.021 Machines de découpe au plasma, à commande par
+calculateur ou à «commande numérique», ainsi que
+leurs composants spécialement conçus.
+
+2B001e1
+
+III.A2.022 Appareil de surveillance des vibrations spécialement
+2B116
+conçu pour les rotors ou le matériel et les machines rotatifs, capable de mesurer n’importe quelle fréquence comprise entre 600 et 2000 Hz.
+III.A2.023 Pompes à vide à anneau liquide, ainsi que leurs composants spécialement conçus.
+
+2B231
+
+III.A2.024 Pompes à vide à palettes, ainsi que leurs composants
+spécialement conçus.
+
+2B231
+
+Note 1: Le numéro III.A2.024 ne vise pas les pompes à
+vide à palettes qui sont spécialement conçues pour
+d’autres équipements spécifiques.
+
+2B350i
+2B235i
+0B002f
+
+Note 2: Le statut de contrôle des pompes à vide à palettes
+qui sont spécialement conçues pour d’autres équipements
+spécifiques est déterminé par le statut de contrôle de ces
+derniers.
+III.A2.025 Filtres à air, comme suit, dont une ou plusieurs des
+dimensions physiques sont supérieures à 1000 mm:
+a) filtres HEPA (High Efficiency Particulate Air);
+b) filtres ULPA (Ultra-Low Penetration Air).
+Note: Le numéro III.A2.025 ne vise pas les filtres à air
+spécialement conçus pour les équipements médicaux.
+
+36
+
+2B352d
+
+Mesures à l’encontre de la République islamique d’Iran
+
+de l’UE
+
+Désignation
+
+946.231.143.6
+
+N° de référence
+dans l’annexe 2
+OCB
+
+A3. Electronique
+III.A3.004 Spectromètres ou diffractomètres destinés aux essais
+indicatifs ou à l’analyse quantitative de la composition
+élémentaire des métaux ou alliages sans décomposition
+chimique du matériau.
+III.A3.005 ‹Changeurs de fréquence›, générateurs de fréquence et
+variateurs de vitesse électriques, présentant toutes les
+caractéristiques suivantes:
+
+3A225
+0B001b13
+
+a) une puissance de sortie polyphasée égale ou supérieure
+à 10 W;
+b) une capacité de fonctionner à une fréquence égale ou
+supérieure à 600 Hz; et
+c) une précision de réglage de la fréquence meilleure que
+(inférieure à) 0,2 %.
+Note technique: Les ‹changeurs de fréquence› englobent
+les convertisseurs de fréquence et les inverseurs de fréquence.
+Notes:
+1. Le numéro III.A3.005 ne vise pas les changeurs de
+fréquence comprenant des protocoles ou interfaces de
+communication destinés à des machines industrielles
+spécifiques (telles que machines-outils, machines de
+filature, machines à circuits imprimés) de sorte que les
+changeurs de fréquence ne peuvent être utilisés à
+d’autres fins s’ils répondent aux caractéristiques de
+performances ci-dessus.
+2. Le numéro III.A3.005 ne couvre pas les changeurs de
+fréquence spécialement conçus pour les véhicules et qui
+fonctionnent selon une séquence de contrôle communiquée mutuellement entre le changeur de fréquence et
+l’unité de contrôle du véhicule.
+A6. Capteurs et lasers
+III.A6.012 ‹Manomètres jauges à vide›, alimentés électriquement et
+ayant une précision de mesure égale à 5 % ou moins
+(mieux).
+
+0B001b
+
+Note: Les ‹manomètres jauges à vide› englobent les jauges
+37
+
+946.231.143.6
+
+de l’UE
+
+Commerce extérieur
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
+de Pirani, les jauges de Penning et les manomètres à capacitance.
+III.A6.013 Microscopes et matériel connexe et détecteurs, comme
+suit:
+
+6B
+
+a) microscopes électroniques à balayage;
+b) microscopes Auger à balayage;
+c) microscopes électroniques à transmission;
+d) microscopes à force atomique;
+e) microscopes à balayage à force atomique;
+f) matériels et détecteurs, spécialement conçus pour être
+utilisés avec les microscopes visés aux points III.A6.013
+a à e ci-dessus, utilisant l’une des techniques d’analyse
+de matériaux suivantes:
+1. spectroscopie photoélectronique par rayons X (XPS);
+2. spectroscopie X à dispersion d’énergie (EDX, EDS);
+ou
+3. spectroscopie électronique pour analyse chimique
+(ESCA).
+A7. Navigation et avionique
+III.A7.002 Accéléromètres contenant un transducteur céramique
+piézoélectrique, ayant une sensibilité de 1000 mV/g ou
+mieux (supérieure).
+
+7A001
+
+A9. Aérospatiale et propulsion
+III.A9.002 ‹Dynamomètres› capables de mesurer la poussée de
+moteurs de fusée d’une capacité supérieure à 30 kN.
+
+9B117
+
+Note technique: Par ‹dynamomètres›, on entend les
+appareils et transducteurs destinés à la mesure de forces
+tant en tension qu’en compression.
+Note: Le numéro III.A9.002 ne couvre pas les matériels,
+appareils ou transducteurs spécialement conçus pour la
+mesure du poids de véhicules, tels que les ponts de pesage.
+III.A9.003 Turbines à gaz pour la génération de puissance électrique, 9A001
+composants et matériel connexe, comme suit:
+9A002
+a) turbines à gaz spécialement conçues pour la génération 9A003
+de puissance électrique, ayant une puissance de sortie
+9B001
+supérieure à 200 MW;
+9B003
+b) aubes, stators, chambres de combustion et injecteurs
+de carburant, spécialement conçus pour les turbines à
+38
+
+Mesures à l’encontre de la République islamique d’Iran
+
+de l’UE
+
+Désignation
+
+gaz pour la génération de puissance électrique visées
+sous le numéro III.A9.003.a;
+
+946.231.143.6
+
+N° de référence
+dans l’annexe 2
+OCB
+
+9B004
+
+c) matériel spécialement conçu pour le «développement»
+et la «production» de turbines à gaz pour la génération
+de puissance électrique visées sous le numéro III.
+A9.003.a.
+
+B. Technologies
+N° de l’UE
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
+III.B.001
+
+Technologies et logiciels requis pour l’utilisation
+des articles de la partie A (Biens) ci-dessus.
 
 1B225
 
-29
+39
 
 946.231.143.6
 
@@ -1669,8 +2437,8 @@ Annexe 3
 Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
-Bombes et grenades autres que celles citées dans l’annexe 1 OMG13 et dans
-l’annexe 3 OCB14.
+Bombes et grenades autres que celles citées dans l’annexe 1 OMG35 et dans
+l’annexe 3 OCB36.
 
 2
 
@@ -1715,15 +2483,15 @@ d. pentaérythritol tétranitrate (PETN);
 e. chlorure de picryle;
 f. 2,4,6-trinitrotoluène (TNT).
 
-13
-14
+35
+36
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
 Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits
 industriels> Bases légales/listes des biens.
 
-30
+40
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -1797,7 +2565,7 @@ modifiées de façon à provoquer une douleur physique ou des
 souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
-31
+41
 
 946.231.143.6
 
@@ -1837,16 +2605,184 @@ la présente liste.
 Technologies spécifiques requises pour la mise au point, la production ou
 l’utilisation des biens cités dans la présente liste.
 
-32
+42
 
 Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
-Annexe 4
+Annexe 3a37
+(art. 5a, al. 1)
+
+Equipements, technologies et logiciels destinés à être utilisés
+pour la surveillance
+Note générale
+Nonobstant son contenu, la présente annexe ne s’applique pas:
+a)
+
+aux logiciels qui sont conçus pour être installés par l’utilisateur sans assistance ultérieure importante de la part du fournisseur et qui sont couramment
+à la disposition du public en étant vendus directement sur stock à des points
+de vente au détail, sans restriction, que cette vente soit effectuée:
+i) en magasin,
+ii) par correspondance,
+iii) par transaction électronique, ou
+iv) par téléphone, ni
+
+b)
+
+aux logiciels qui se trouvent dans le domaine public.
+
+Les «équipements, technologies et logiciels» visés à l’art. 5a sont les suivants:
+
+A. Liste des équipements
+
+37
+
+–
+
+Equipements d’inspection approfondie des paquets.
+
+–
+
+Equipements d’interception des réseaux, y compris les équipements de gestion des interceptions (IMS) et les équipements de conservation des données.
+
+–
+
+Equipements de surveillance des radiofréquences.
+
+–
+
+Equipements de brouillage des réseaux et des satellites.
+
+–
+
+Equipements d’infection à distance.
+
+–
+
+Equipements de reconnaissance et de traitement de la voix.
+
+Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+43
+
+946.231.143.6
+
+38
+
+39
+
+40
+
+41
+
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+
+44
+
+Commerce extérieur
+
+–
+
+Equipements d’interception et de surveillance IMSI38, MSISDN39, IMEI40 et
+TMSI41.
+
+–
+
+Equipements tactiques d’interception et de surveillance
+SMS42/GSM43/GPS44/GPRS45/UMTS46/CDMA47/PSTN48.
+
+–
+
+Equipements d’interception et de surveillance de données DHCP49/SMTP50
+et GTP51.
+
+–
+
+Equipements de reconnaissance et de profilage de formes.
+
+–
+
+Equipements de criminalistique.
+
+–
+
+Equipements de traitement sémantique.
+
+–
+
+Equipements de violation de codes WEP et WPA.
+
+–
+
+Equipements d’interception pour les protocoles VoIP propriétaires ou standard.
+
+IMSI est le sigle de «International Mobile Subscriber Identity» (identité internationale
+d’abonné mobile). C’est le code d’identification unique de chaque appareil téléphonique
+mobile, qui est intégré dans la carte SIM et permet d’identifier celle-ci via les réseaux
+GSM et UMTS.
+MSISDN est le sigle de «Mobile Subscriber Integrated Services Digital Network Number» (numéro de réseau numérique à intégration de services de l’abonné mobile). C’est un
+numéro identifiant de façon unique un abonnement à un réseau mobile GSM ou UMTS.
+Pour simplifier, c’est le numéro de téléphone attribué à la carte SIM d’un téléphone mobile, qui identifie donc un abonné mobile aussi bien que l’IMSI, mais dont le but est de
+permettre l’acheminement des appels.
+IMEI est le sigle de «International Mobile Equipment Identity» (identité internationale de
+l’équipement mobile). C’est un numéro, d’ordinaire unique, permettant d’identifier les
+téléphones mobiles GSM, WCDMA et IDEN, ainsi que certains téléphones satellitaires. Il
+est généralement imprimé à l’intérieur du compartiment de la batterie du téléphone.
+L’interception (écoute téléphonique) peut être spécifiée au moyen du numéro IMEI, ainsi
+que par l’IMSI et le MSISDN.
+TMSI est le sigle de «Temporary Mobile Subscriber Identity» (identité temporaire
+d’abonné mobile). C’est l’identité qui est la plus communément transmise entre le
+téléphone mobile et le réseau.
+SMS est le sigle de «Short Message System» (service de messages courts).
+GSM est le sigle de «Global System for Mobile Communications» (système mondial de
+communications mobiles).
+GPS est le sigle de «Global Positioning System» (système de positionnement à capacité
+globale).
+GPRS est le sigle de «General Package Radio Service» (service général de radiocommunication par paquets).
+UMTS est le sigle de «Universal Mobile Telecommunication System» (système universel
+de télécommunications mobiles).
+CDMA est le sigle de «Code Division Multiple Access» (accès multiple par différence de
+code).
+PSTN est le sigle de «Public Switch Telephone Network» (réseau téléphonique public
+commuté).
+DHCP est le sigle de «Dynamic Host Configuration Protocol» (protocole de configuration dynamique d’hôte).
+SMTP est le sigle de «Simple Mail Transfer Protocol» (protocole de transfert de courrier
+simple).
+GTP est le sigle de «GPRS Tunneling Protocol» (protocole tunnel GPRS).
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+B. Logiciels pour le développement, la production ou l’utilisation
+des équipements spécifiés au point A.
+C. Technologies pour le développement, la production ou l’utilisation
+l’utilisation des équipements spécifiés au point A.
+Les équipements, technologies et logiciels figurant dans ces catégories entrent dans
+le champ d’application de la présente annexe uniquement s’ils sont couverts par la
+description générale des «systèmes d’interception et de surveillance des communications téléphoniques, satellitaires et par internet».
+
+45
+
+946.231.143.6
+
+Commerce extérieur
+
+Annexe 452
 (art. 6, al. 1 et 2)
 
 Biens, technologies et logiciels utilisés dans l’industrie du pétrole
-et du gaz
+et du gaz et l’industrie pétrochimique
 A. Exploration et production de pétrole brut et de gaz naturel
 1.A Equipements
 1
@@ -1890,14 +2826,20 @@ c. Aux fins de la présente rubrique, les «spécifications API et ISO»
 concernées sont les spécifications 6A, 16A, 17D et 11IW de
 l’American Petroleum Institute et/ou les spécifications 10423 et 13533
 de l’Organisation internationale de normalisation concernant les blocs
-obturateurs de puits, les têtes de puits et les arbres de Noël destinés à
-équiper les puits de pétrole et/ou de gaz.
-33
+
+52
+
+46
+
+Mise à jour par le ch. II al. 2 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-Commerce extérieur
-
+obturateurs de puits, les têtes de puits et les arbres de Noël destinés à
+équiper les puits de pétrole et/ou de gaz.
 6
 
 Plateformes de forage et de production de pétrole brut et de gaz naturel.
@@ -1959,16 +2901,15 @@ rocheuse et de la couche pétrolifère.
 1.C Matériaux
 1
 
-34
-
 Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
 pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir
-les équipements de forage dans le puits.
-
-Mesures à l’encontre de la République islamique d’Iran
+47
 
 946.231.143.6
 
+Commerce extérieur
+
+les équipements de forage dans le puits.
 2
 
 Ciments et autres matériaux répondant aux «spécifications API et ISO» et
@@ -2020,14 +2961,14 @@ b. échangeurs de chaleur à serpentin spécialement conçus pour la liquéfacti
 2
 
 Pompes cryogéniques pour le transport de matières à une température inférieure à –120 °C présentant une capacité de transport supérieure à 500 m3/h,
-ainsi que leurs composants spécialement conçus.
 
-35
+48
+
+Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-Commerce extérieur
-
+ainsi que leurs composants spécialement conçus.
 3
 
 «Boîte froide» et équipements de «boîte froide» non compris au point 2.A1.
@@ -2097,14 +3038,13 @@ b. aciers inoxydables et alliages de nickel présentant un «indice PRE de
 résistance à la corrosion par piqûres» supérieur à 33.
 Note technique: L’indice PRE («Pitting Resistance Equivalent») de résistance à la corrosion par piqûres caractérise la résistance des aciers inoxydables
 et des alliages du nickel à la corrosion par piqûration ou à la corrosion
-caverneuse. La résistance à la corrosion des aciers inoxydables et des alliages de nickel est déterminée en premier lieu par leur composition, à savoir:
-
-36
-
-Mesures à l’encontre de la République islamique d’Iran
+49
 
 946.231.143.6
 
+Commerce extérieur
+
+caverneuse. La résistance à la corrosion des aciers inoxydables et des alliages de nickel est déterminée en premier lieu par leur composition, à savoir:
 chrome, molybdène et azote. La formule mathématique de l’indice PRE est
 la suivante: PRE = Cr + 3.3 % Mo + 30 % N
 14
@@ -2174,14 +3114,14 @@ Catalyseurs de craquage et de conversion d’hydrocarbures, comme suit:
 a. métal unique (groupe du platine) sur support de type alumine ou zéolithe, spécialement conçu pour le procédé de reformage catalytique;
 b. espèce métallique mixte (platine combiné à d’autres métaux nobles) sur
 support de type alumine ou zéolithe, spécialement conçue pour le procédé de reformage catalytique; FR L 281/50 Journal officiel de l’Union
-européenne 27.10.2010
 
-37
+50
+
+Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-Commerce extérieur
-
+européenne 27.10.2010
 c. catalyseurs au cobalt ou au nickel dopé au molybdène sur support de
 type alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration catalytique;
 d. catalyseurs au palladium, au nickel, au chrome et au tungstène sur support de type alumine ou zéolithe, spécialement conçus pour le procédé
@@ -2240,7 +3180,457 @@ Technologies de reformage catalytique et d’isomérisation;
 6.3
 Technologies de craquage catalytique et thermique.
 
-38
+C. Industrie pétrochimique
+3.A Equipements
+1
+
+Réacteurs:
+a) spécialement conçus pour la production de phosgène (CAS 506-77-4), et
+51
+
+946.231.143.6
+
+Commerce extérieur
+
+leurs composants spécialement conçus;
+b) de phosgénation spécialement conçus pour la production de HDI, TDI et
+MDI, et leurs composants spécialement conçus, à l’exception des réacteurs
+secondaires;
+c) spécialement conçus pour la polymérisation de l’éthylène et du propylène
+à basse pression (maximum de 40 bars), et leurs composants spécialement
+conçus;
+d) spécialement conçus pour le craquage thermique de l’EDC (dichlorure
+d’éthylène), et leurs composants spécialement conçus, à l’exception des
+réacteurs secondaires;
+e) spécialement conçus pour la chloration et l’oxychloration lors de la production de chlorure de vinyle, et leurs composants spécialement conçus,
+à l’exception des réacteurs secondaires.
+2
+
+Evaporateurs à couche mince et évaporateurs à film tombant composés de
+matériaux résistants à l’acide acétique concentré à chaud, et leurs composants spécialement conçus, et les logiciels appropriés créés à cet effet.
+
+3
+
+Installations destinées à la séparation d’acide chlorhydrique par électrolyse,
+et leurs composants spécialement conçus, et les logiciels appropriés créés
+à cet effet.
+
+4
+
+Colonnes ayant un diamètre supérieur à 5000 mm, et leurs composants
+spécialement conçus.
+
+5
+
+Robinets à tournant sphérique, conique ou cylindrique en céramique, d’un
+diamètre nominal de 10 mm ou plus, et leurs composants spécialement
+conçus.
+
+6
+
+Compresseur centrifuge et/ou alternatif ayant une puissance installée supérieure à 2 MW et respectant la norme API610.
+
+3.B Equipements d’essai et d’inspection
+3.C Matériaux
+1
+
+Catalyseurs intervenant dans les processus de production du trinitrotoluène et
+du nitrate d’ammonium et dans d’autres processus chimiques et pétrochimiques utilisés dans la fabrication des explosifs, et les logiciels appropriés créés
+à cet effet.
+
+2
+
+Catalyseurs utilisés dans la production de monomères tels que l’éthylène et le
+propylène (unités de vapocraquage et/ou unités de transformation du gaz en
+produits pétrochimiques [GTP]), et les logiciels appropriés créés à cet effet.
+
+3.D Logiciels
+1
+
+Logiciels spécialement conçus pour le développement, la production ou
+l’utilisation des équipements visés au point 3.A.
+
+2
+
+Logiciels spécialement conçus pour l’utilisation dans les usines de méthanol
+
+52
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+3.E Technologies
+1
+
+Technologies destinées au développement, à la production ou à l’utilisation
+de processus ou d’unités de liquéfaction de gaz (GTL) ou de transformation
+du gaz en produits pétrochimiques (GTP).
+
+2
+
+Technologies «nécessaires» au développement, à la production ou à
+l’«utilisation» des équipements conçus pour produire de l’ammoniaque et des
+usines de méthanol.
+
+3
+
+Technologies pour la production de MEG (monoéthylèneglycol), OE (oxyde
+d’éthylène)/EG (éthylène-glycol).
+Remarque: Par «technologies», on entend les connaissances spécifiques
+requises pour le «développement», la «production» ou l’«utilisation» d’un
+bien. Ces connaissances se transemettent par la voie de la «documentation
+technique» ou de l’«assistance technique».
+
+53
+
+946.231.143.6
+
+Commerce extérieur
+
+Annexe 4a53
+(art. 6a, al. 1)
+
+Pétrole et produits pétroliers
+N° du tarif
+
+Désignation
+
+2709
+
+Huiles brutes de pétrole ou de minéraux bitumineux
+
+2710
+
+Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
+brutes; préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
+bitumineux et dont ces huiles constituent l’élément de base;
+déchets d’huiles
+
+2712
+
+Vaseline; paraffine, cire de pétrole microcristalline, slack wax,
+ozokérite, cire de lignite, cire de tourbe, autres cires minérales et
+produits similaires obtenus par synthèse ou par d’autres procédés,
+même colorés
+
+2713
+
+Coke de pétrole, bitume de pétrole et autres résidus des huiles
+de pétrole ou de minéraux bitumineux
+
+2714
+
+Bitumes et asphaltes, naturels; schistes et sables bitumineux;
+asphaltites et roches asphaltiques
+
+2715.0000
+
+Mélanges bitumineux à base d’asphalte ou de bitume naturels,
+de bitume de pétrole, de goudron minéral ou de brai de goudron
+minéral (mastics bitumineux, cut-backs, p. ex.)
+
+53
+
+54
+
+Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+Annexe 4b54
+(art. 6a, al. 1)
+
+Produits prétrochimiques
+N° du tarif
+
+Désignation
+
+2812.1094
+
+Phosgène (chlorure de carbonyle)
+
+2814
+
+Ammoniac anhydre ou en solution aqueuse (ammoniaque)
+
+3102.30
+
+Nitrate d’ammonium, même en solution aqueuse
+
+2901.2100
+
+Ethylène
+
+2901.2200
+
+Propène (propylène)
+
+2902.2000
+
+Benzène
+
+2902.3000
+
+Toluène
+
+2902.4100
+
+o-xylène
+
+2902.4200
+
+m-xylène
+
+2902.4300
+
+p-xylène
+
+2902.4400
+
+Mélange d’isomères de xylène
+
+2902.5000
+
+Styrène
+
+2902.6000
+
+Ethylbenzène
+
+2902.7000
+
+Cumène
+
+2903.1100
+
+Chlorométhane (chlorure de méthyle) et chloroéthane (chlorure
+d’éthyle)
+
+2903.2900
+
+Autres dérivés chlorés non saturés des hydrocarbures acycliques
+
+2903.8100
+
+1,2,3,4,5,6-hexachlorocyclohexane (HCH [ISO]), y compris lindane
+(ISO, DCI)
+
+2903.8200
+
+Aldrine (ISO), chlordane (ISO) et heptachlore (ISO)
+
+2903.8990
+
+Autres dérivés halogénés des hydrocarbures
+
+2903.9100
+
+Chlorobenzène, o-dichlorobenzène et p-dichlorobenzène
+
+2903.9200
+
+Hexachlorobenzène (ISO) et DDT (ISO) (clofénotane [DCI],
+1,1,1-trichloro-2,2- bis[p-chlorophényl]éthane)
+
+2903.9990
+
+Autres dérivés halogénés des hydrocarbures aromatiques
+
+2909
+
+Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés,
+
+54
+
+Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+55
+
+946.231.143.6
+
+N° du tarif
+
+Commerce extérieur
+
+Désignation
+
+nitrés ou nitrosés
+2909.41
+
+2,2’-oxydiéthanol (diéthylène-glycol)
+
+2909.43
+
+Ethers monobutyliques de l’éthylène-glycol ou du diéthylène-glycol
+
+2909.44
+
+Autres éthers monoalkyliques de l’éthylène-glycol ou du diéthylèneglycol
+
+2909.49
+
+Autres éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
+peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de
+constitution chimique définie ou non), et leurs dérivés halogénés,
+sulfonés, nitrés ou nitrosés
+
+2905.1100
+
+Méthanol (alcool méthylique)
+
+2905.1200
+
+Propane-1-ol (alcool propylique) et propan-2-ol (alcool isopropylique)
+
+2905.1300
+
+Butane-1-ol (alcool n-butylique)
+
+2905.3100
+
+Ethylène-glycol (éthanediol)
+
+2907.11 à
+2907.19
+
+Phénols
+
+2910.1000
+
+Oxiranne (oxyde d’éthylène)
+
+2910.2000
+
+Méthyloxirane (oxyde de propylène)
+
+2914.1100
+
+Acétone
+
+2917.1400
+
+Anhydride maléique (MA)
+
+2917.3500
+
+Anydride phtalique (PA)
+
+2917.3600
+
+Acide téréphtalique et ses sels
+
+2917.3700
+
+Téréphtalate de diméthyle (DMT)
+
+2926.1000
+
+Acrylonitrile
+
+ex 2929.10 Diisocyanate de méthylènediphényle (MDI)
+ex 2929.10 Diisocyanate d’hexaméthylène (HDI)
+ex 2929.10 Diisocyanate de toluène (TDI)
+3901
+
+Polymères de l’éthylène, sous formes primaires
+
+2707.10
+
+Benzols (benzènes)
+Tous les codes
+
+2707.20
+
+Toluols (toluènes)
+Tous les codes
+
+2707.30
+
+Xylols (xylènes)
+Tous les codes
+
+2707.40
+
+Naphtalène
+Tous les codes
+
+56
+
+Mesures à l’encontre de la République islamique d’Iran
+
+N° du tarif
+
+Désignation
+
+2707.9980
+
+Phénols
+
+2711.1400
+
+Ethylène, propylène, butylène et butadiène
+
+946.231.143.6
+
+57
+
+946.231.143.6
+
+Commerce extérieur
+
+Annexe 4c55
+(art. 6b, al. 1)
+
+Métaux précieux et diamants
+N° du tarif
+
+Désignation
+
+7102
+
+Diamants, même travaillés, mais non montés ni sertis
+
+7106
+
+Argent (y compris l’argent doré ou vermeil et l’argent platiné),
+sous formes brutes ou mi-ouvrées, ou en poudre
+
+7108
+
+Or (y compris l’or platiné), sous formes brutes ou mi-ouvrées,
+ou en poudre
+
+7109
+
+Plaqué ou doublé d’or sur métaux communs ou sur argent,
+sous formes brutes ou mi-ouvrées
+
+7110
+
+Platine, sous formes brutes ou mi-ouvrées, ou en poudre
+
+7111
+
+Plaqué ou doublé de platine sur métaux communs, sur argent
+ou sur or, sous formes brutes ou mi-ouvrées
+
+7112
+
+Déchets et débris de métaux précieux ou de plaqué ou doublé de
+métaux précieux; autres déchets et débris contenant des métaux
+précieux ou des composés de métaux précieux du type de ceux
+utilisés principalement pour la récupération des métaux précieux
+
+55
+
+58
+
+Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -2313,7 +3703,7 @@ Location: Sepah Islam Road, Karaj
 Special Road Km 10, Iran; Pasdaran
 Ave., P.O. Box 19585/777, Tehran, Iran
 
-39
+59
 
 946.231.143.6
 
@@ -2398,7 +3788,7 @@ Centre (NFRPC)
 
 E.03.III.4. Ettehad Technical Group
 
-40
+60
 
 AIO front-company, involved in the
 ballistic missile programme
@@ -2477,7 +3867,7 @@ E.29.II.5. Hara Company
 Hara Company is owned or controlled by
 Ghorb Nooh (E.29.II.4.).
 
-41
+61
 
 946.231.143.6
 
@@ -2556,7 +3946,7 @@ Kaveh Cutting Tools Company is owned
 or controlled by, or acts on behalf of, the
 DIO (E.37.A.6.).
 
-42
+62
 
 Kaveh Cutting Tools
 Company
@@ -2634,7 +4024,7 @@ inspectors have not been allowed to
 
 Malek Ashtar University
 
-43
+63
 
 946.231.143.6
 
@@ -2710,7 +4100,7 @@ programme.
 aka
 Pars Novin
 
-44
+64
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -2796,7 +4186,7 @@ Rah Sahel is owned or controlled by or
 acting on behalf of Khatam al-Anbiya
 (E.29.II.7.).
 
-45
+65
 
 946.231.143.6
 
@@ -2885,7 +4275,7 @@ aka
 Shahid Sattari Group
 Equipment Industries
 
-46
+66
 
 Shahid Sattari Industries is owned or
 controlled by, or acts on behalf of, SBIG
@@ -2959,7 +4349,7 @@ on behalf of SHIG.
 Location: Damavand Tehran Highway,
 Tehran, Iran
 
-47
+67
 
 946.231.143.6
 
@@ -3080,7 +4470,7 @@ Morteza
 Head of Finance & Budget Dept,
 AIO
 
-48
+68
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -3207,7 +4597,7 @@ Ali Hajinia
 Director General of Mesbah Energy
 Company
 
-49
+69
 
 946.231.143.6
 
@@ -3324,7 +4714,7 @@ Procurement Company, which is
 involved in enrichment-related
 activities
 
-50
+70
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -3447,7 +4837,7 @@ MohammadBaqer
 General, IRGC officer, Deputy
 Interior Minister for Security Affairs
 
-51
+71
 
 946.231.143.6
 Abréviations:
@@ -3466,7 +4856,7 @@ SHIG
 UCF
 aka
 
-52
+72
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -3490,7 +4880,7 @@ Mesures à l’encontre de la République islamique d’Iran
 
 946.231.143.6
 
-Annexe 615
+Annexe 656
 (art. 10, al. 1, 18, al. 1 et 3, et 19, let. b)
 
 Personnes physiques, entreprises et entités visées
@@ -3533,7 +4923,7 @@ Iran Centrifuge Technology Company.
 
 4.
 
-15
+56
 
 Aria Nikan
 a.k.a.
@@ -3555,7 +4945,7 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 4 avril 2012 (RO 2012 1945). M
 selon le ch. I de l’O du DFE du 14 mai 2012, en vigueur depuis le 16 mai 2012 (RO 2012
 2883).
 
-53
+73
 
 946.231.143.6
 
@@ -3628,7 +5018,7 @@ P.O. Box 24, Yerevan 0010, Republic of
 Armenia.
 100 % owned by Bank Mellat.
 
-54
+74
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -3704,7 +5094,7 @@ Assa Corporation
 
 ASSA CORP, 650 (or 500) Fifth
 Avenue, New York, USA; Tax ID
-55
+75
 
 946.231.143.6
 
@@ -3780,7 +5170,7 @@ Registration Number 382231
 Designated by the United States for
 being owned or controlled by Bank
 
-56
+76
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -3869,7 +5259,7 @@ P.O. Box 181878, Dubai, United Arab
 Melli Investment Holding
 International
 
-57
+77
 
 946.231.143.6
 
@@ -3941,7 +5331,7 @@ Bargh Azaraksh
 a.k.a.
 Barghe Azerakhsh Sakht
 
-58
+78
 
 No 599, Stage 3, Ata Al Malek Blvd,
 Emam Khomeini Street, Esfahan.
@@ -4026,7 +5416,7 @@ EIH has played a key role in assisting a
 number of Iranian banks with alternative
 options for completing transactions
 disrupted by EU sanctions targeting Iran.
-EIH has been noted acting as the advis59
+EIH has been noted acting as the advis79
 
 946.231.143.6
 
@@ -4081,7 +5471,7 @@ UN-designated entities to circumvent and
 breach sanctions. It provides financial
 services to MODAFL-subordinate enti-
 
-60
+80
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -4145,7 +5535,7 @@ C.P. 1060, Venezuela
 Banco Internacional de Desarrollo C.A.
 is owned by the Export Development
 Bank of Iran.
-61
+81
 
 946.231.143.6
 
@@ -4222,7 +5612,7 @@ Registration 2k Document: 54514-1
 (Bahrain) expires 9 Jun 2009; Trade
 License No 13388 (Bahrain)
 
-62
+82
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -4298,7 +5688,7 @@ Iran Aircraft Industries (IACI)
 A subsidiary of the IAIO within
 MODAFL. Manufactures, repairs, and
 conducts overhauls of airplanes and
-63
+83
 
 946.231.143.6
 
@@ -4377,7 +5767,7 @@ Tehran
 Iran Communications Industries, a subsidiary of Iran Electronics Industries,
 produces various items including communication systems, avionics, optics and
 
-64
+84
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -4455,7 +5845,7 @@ Iran Insurance Company has insured the
 purchase of various items that can be
 used in programmes that are sanctioned
 by UNSCR 1737. Purchased items insured include helicopter spare parts,
-65
+85
 
 946.231.143.6
 
@@ -4525,7 +5915,7 @@ have no use outside the nuclear industry.
 Has links to companies involved in Iran’s
 nuclear programme.
 
-66
+86
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -4604,7 +5994,7 @@ Pasdaran Av., PO Box 19585/ 777,
 Tehran
 A subsidiary of the DIO.
 
-67
+87
 
 946.231.143.6
 
@@ -4705,7 +6095,7 @@ Emirates
 Involved in procurement of components
 for Iranian nuclear programme.
 
-68
+88
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -4788,7 +6178,7 @@ mining, milling, conversion and nuclear
 waste management. The NFPC is the
 successor to the NFPD, the subsidiary
 company under the AEOI that runs
-69
+89
 
 946.231.143.6
 
@@ -4871,7 +6261,7 @@ in laser welding.
 
 a.k.a.
 Paya Partov
-70
+90
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -4937,7 +6327,7 @@ Pouya Control
 
 No 2, Sharif Alley, Shariati Street,
 Tehran
-71
+91
 
 946.231.143.6
 
@@ -5011,7 +6401,7 @@ Research Institute
 Safa Nicu
 a.k.a.
 
-72
+92
 
 AEOI, PO Box 14395-836, Tehran
 Subordinate to the AEOI and continuing
@@ -5108,7 +6498,7 @@ Schiller Novin
 
 Gheytariyeh Avenue – no 153 – 3rd
 Floor – PO BOX 17665/153 6 19389
-73
+93
 
 946.231.143.6
 
@@ -5193,7 +6583,7 @@ Shomali, Tehran; Persian Gulf Boulevard, KM 20 SW, Ispahan.
 Affiliate of the UN-sanctioned Atomic
 Energy Organization of Iran (AEOI).
 
-74
+94
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -5281,7 +6671,7 @@ equipment and materials which have
 direct applications in the Iranian nuclear
 programme.
 
-75
+95
 
 946.231.143.6
 
@@ -5357,7 +6747,7 @@ Yasa Part
 and subsidiaries
 
 103.a Arfa Paint Company
-76
+96
 
 No. 101, West Zardosht Street, 3rd Floor,
 14157 Tehran; No. 139 Hoveyzeh Street,
@@ -5444,7 +6834,7 @@ Development Bank of Iran (EDBI) in the
 past few years, Bank Tejarat has also
 supported the activities of subsidiaries
 and subordinates of the Iran Revolutionary Guard Corps, UN designated Defense
-77
+97
 
 946.231.143.6
 
@@ -5523,7 +6913,7 @@ a.k.a.
 Ansar Finance and Credit Fund
 a.k.a.
 
-78
+98
 
 Responsible for Iran’s nuclear programme. Has operational control for
 Iran’s ballistic missile programme. Has
@@ -5615,7 +7005,7 @@ Command is a specific element within
 the IRGC Air Force that has been working with SBIG (designated under
 UNSCR 1737) with the FATEH 110,
 short range ballistic missile as well as the
-79
+99
 
 946.231.143.6
 
@@ -5676,7 +7066,7 @@ Mehr Interest-Free Bank
 
 111.
 
-80
+100
 
 Naserin Vahid
 
@@ -5752,7 +7142,7 @@ Limited
 
 Address: 284 Makarios III avenue,
 Fortuna Court, 3105 Limassol; IMO
-81
+101
 
 946.231.143.6
 
@@ -5820,7 +7210,7 @@ affiliate.
 
 119.
 
-82
+102
 
 Atlantic Intermodal
 
@@ -5906,7 +7296,7 @@ Registered in the Marshall Islands in
 August 2011 under the number 46270.
 IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
-83
+103
 
 946.231.143.6
 
@@ -5988,7 +7378,7 @@ IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
 IRISL affiliate.
 
-84
+104
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -6065,7 +7455,7 @@ Delta Kara Navigation Ltd
 IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
 IRISL affiliate.
-85
+105
 
 946.231.143.6
 
@@ -6135,7 +7525,7 @@ Holding company owned or controlled
 by IRISL covering a group of IRISL
 front companies located in the Isle of
 
-86
+106
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -6218,7 +7608,7 @@ Fairway Shipping
 
 83 Victoria Street, London, SW1H OHW
 IRISL front company owned or controlled by IRISL or an IRISL affiliate.
-87
+107
 
 946.231.143.6
 
@@ -6298,7 +7688,7 @@ behalf of IRISL IRISL front company. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
-88
+108
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -6369,7 +7759,7 @@ United Arab Emirates. Set up in June
 2011 as a result of sanctions, to replace
 Great Ocean Shipping Services and
 Pacific Shipping.
-89
+109
 
 946.231.143.6
 
@@ -6447,7 +7837,7 @@ Hafize Darya Shipping Lines
 a.k.a.
 HDS Lines
 
-90
+110
 
 No 35 Ehteshamieh SQ. Neyestan 7,
 Pasdaran, Tehran, Iran P.O. Box:
@@ -6533,7 +7923,7 @@ Dieudonnee No1., Triq Tumas Fenech,
 Qormi, 19635-1114 Malta – Registration
 number C 45618; IMO number of the
 vessel: 9346548
-91
+111
 
 946.231.143.6
 
@@ -6610,7 +8000,7 @@ Irano Misr Shipping Company
 a.k.a.
 Nefertiti Shipping
 
-92
+112
 
 No 41, 3rd Floor, Corner of 6th Alley,
 Sunaei Street, Karim Khan Zand Ave,
@@ -6695,7 +8085,7 @@ a.k.a.
 Qeshm Ramouz Gostar
 
 Owned by IRISL. Provides fuel, bunkers,
-93
+113
 
 946.231.143.6
 
@@ -6761,7 +8151,7 @@ IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
-94
+114
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -6838,7 +8228,7 @@ ISIM Taj Mahal Ltd
 147/1 Ste Lucia Street, 1185, Valetta –
 Registration number C 37437; IMO
 number of the vessel: 9274941
-IRISL front company, owned or con95
+IRISL front company, owned or con115
 
 946.231.143.6
 
@@ -6922,7 +8312,7 @@ Front company for sanctioned HTTS.
 IRISL front company in Panama, owned
 or controlled by IRISL or an IRISL
 affiliate.
-96
+116
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -7002,7 +8392,7 @@ behalf of IRISL IRISL front company. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
-97
+117
 
 946.231.143.6
 
@@ -7078,7 +8468,7 @@ Asia Marine Network Pte Ltd
 a.k.a.
 IRISL Asia Pte Ltd
 
-98
+118
 
 200 Middle Road #14-01 Prime Centre
 Singapore 188980 (alt. 199090)
@@ -7149,7 +8539,7 @@ and operated by IRISL.
 15th Floor, Tower One, Lippo Centre, 89
 Queensway, Hong Kong; IMO number:
 9209336
-99
+119
 
 946.231.143.6
 
@@ -7225,7 +8615,7 @@ Kong; IMO number of the vessel:
 8320133
 Owned or controlled by or acting on
 
-100
+120
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -7296,7 +8686,7 @@ The Hong Kong Companies are: Advance Novel, Alpha Effort Ltd, Best
 Precise Ltd, Concept Giant Ltd and Great
 Method Ltd.
 
-101
+121
 
 946.231.143.6
 
@@ -7360,7 +8750,7 @@ Payam Darya Shipping Lines (SAPID)
 that took over IRISL’s bulk services and
 routes and uses vessels previously owned
 
-102
+122
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -7439,7 +8829,7 @@ Narmada Shipping
 
 Aghadir Building, room 306, Dubai,
 UAE
-IRISL front company, owned or con103
+IRISL front company, owned or con123
 
 946.231.143.6
 
@@ -7515,7 +8905,7 @@ GmbH & Co. KG. Ocean Capital Administration and Nari Shipping and
 Chartering also share the same address in
 Germany as IRISL Europe GmbH.
 
-104
+124
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -7590,7 +8980,7 @@ GMBH
 
 Owned or controlled by IRISL
 
-105
+125
 
 946.231.143.6
 
@@ -7657,7 +9047,7 @@ Owned or controlled by IRISL
 238.a Fifth Ocean GMBH & CO.
 KG
 
-106
+126
 
 c/o Hafiz Darya Shipping Co, No 60,
 Ehteshamiyeh Square, 7th Neyestan
@@ -7733,7 +9123,7 @@ Telephone: 00982120100488; Fax:
 00982120100486; IMO number:
 9165786
 Owned or controlled by IRISL
-107
+127
 
 946.231.143.6
 
@@ -7805,7 +9195,7 @@ GmbH
 
 243.a Tenth Ocean GmbH & CO. KG
 
-108
+128
 
 Schottweg 5, Hamburg 22087, Germany
 Owned or controlled by IRISL
@@ -7879,7 +9269,7 @@ Business Registration Document #
 HRA102506 (Germany) issued 25 August 2005; Email Address info@
 hdslines.com; Website
 www.hdslines.com; Telephone:
-109
+129
 
 946.231.143.6
 
@@ -7952,7 +9342,7 @@ P.O. Box 19395-1311, Tehran, Iran;
 Business Registration Document #
 HRA104175 (Germany) issued 12 July
 2006; Email Address smd@irisl.net;
-110
+130
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8024,7 +9414,7 @@ Dieudonnee No 1., Triq Tumas Fenech,
 Qormi, 19635-1114 Malta – Registration
 number C 38783; IMO number of the
 vessel: 9405942
-IRISL front company, owned or con111
+IRISL front company, owned or con131
 
 946.231.143.6
 
@@ -8099,7 +9489,7 @@ number C 38782; IMO number of the
 vessel: 9405978
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 
-112
+132
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8179,7 +9569,7 @@ Lines (SAPID) that took over IRISL’s
 bulk services and routes and uses vessels
 previously owned by IRISL.
 One shareholder is Mohammed Mehdi
-113
+133
 
 946.231.143.6
 
@@ -8243,7 +9633,7 @@ Queensway, Hong Kong; IMO number:
 True Honour Holdings Ltd is a Hong
 Kong based company, owned by Shallon
 
-114
+134
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8334,7 +9724,7 @@ Rabbaran Omid Darya Ship
 Acts on behalf of IRISL. A Tehran-based
 ship management company acts as technical manager for many of SAPID’s
 vessels
-115
+135
 
 946.231.143.6
 
@@ -8406,7 +9796,7 @@ Queensway, Hong Kong; IMO numbers:
 New Synergy Ltd is a Hong Kong based
 company, owned by Springthorpe Lim-
 
-116
+136
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8468,7 +9858,7 @@ Queensway, Hong Kong; IMO number:
 Sino Access Holdings is a Hong Kong
 based company, owned by Springthorpe
 Limited, whose ships are operated by
-117
+137
 
 946.231.143.6
 
@@ -8551,7 +9941,7 @@ issued false transport document in the
 name of a front company owned or
 controlled by IRISL, handled transactions on behalf of IRISL.
 
-118
+138
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8625,7 +10015,7 @@ Malta. C39912 issued 2006
 Woking Shipping Investments Ltd is an
 IRISL subsidiary that owns Shere Shipping Company Limited, Tongham Shipping Co. Ltd., Uppercourt Shipping
 Company Limited, Vobster Shipping
-119
+139
 
 946.231.143.6
 
@@ -8703,7 +10093,7 @@ pany
 a.k.a.
 Khazar Shipping Co.
 
-120
+140
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8798,7 +10188,7 @@ Ahmad
 
 Dr; Deputy Chairman and Managing
 Director of designated Melli Bank PLC.
-121
+141
 
 946.231.143.6
 
@@ -8893,7 +10283,7 @@ Sarzamin Asatir Ship Management Co.
 (SAPID), and Hafiz Darya Shipping Co.
 (HDS), known IRISL affiliates.
 
-122
+142
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -8997,7 +10387,7 @@ Seyyed Mahdi
 
 IRGC Brigadier-General; Managing
 Director of the Defence Industries Organisation (DIO) which is designated under
-123
+143
 
 946.231.143.6
 
@@ -9097,7 +10487,7 @@ Milad
 Date of birth 20.9.74; An Iranian national
 supplying goods, mostly metals, to UNdesignated SHIG front companies. Deliv-
 
-124
+144
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -9213,7 +10603,7 @@ Mahmoudian
 Fereydoun
 
 Born on 7/11/1943 in Iran. Passport no
-125
+145
 
 946.231.143.6
 
@@ -9316,7 +10706,7 @@ M T Khabbazi
 
 45.
 
-126
+146
 
 Naccache
 
@@ -9436,7 +10826,7 @@ AEOI oversees Iran’s nuclear programme
 and is designated under UNSCR 1737
 (2006).
 
-127
+147
 
 946.231.143.6
 
@@ -9471,7 +10861,7 @@ IRGC.
 
 57.
 
-Salehi16
+Salehi57
 
 Ali Akbar
 
@@ -9548,11 +10938,11 @@ Deputy Head of the AEOI. The AEOI
 oversees Iran’s nuclear programme and is
 designated under UNSCR 1737 (2006).
 
-16
+57
 
 L’interdiction d’entrée et de transit prévue à l’art. 18, al. 1, ne s’applique pas.
 
-128
+148
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -9678,7 +11068,7 @@ Saeedi
 
 Hojjat- al-Eslam
 Ali
-129
+149
 
 946.231.143.6
 
@@ -9725,7 +11115,7 @@ SHIG
 UCF
 UNSCR
 
-130
+150
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -9744,3 +11134,1367 @@ Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 United Nations Security Council Resolution
+
+946.231.143.6
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Annexe 758
+(art. 10, al. 1, et art. 19, let. b)
+
+Personnes physiques visées par les mesures prévues
+aux art. 10 et 19
+Nom
+
+Prénom
+
+AhmadiMoqaddam
+
+Esmail
+
+2.
+
+Allahkaram
+
+Hossein
+
+Ansar-e Hezbollah Chief and Colonel in
+the IRGC. He co-founded Ansar-e Hezbollah. This paramilitary force was responsible for extreme violence during
+crackdown against students and universities in 1999, 2002 and 2009.
+
+3.
+
+Araghi
+
+Abdollah
+
+Deputy Head of IRGC’s Ground Forces.
+He had a direct and personal responsibility in the crackdown of protests all through
+the Summer of 2009.
+
+1.
+
+Information d’identification
+
+POB: Tehran (Iran) – DOB: 1961
+Chief of Iran’s National Police. Forces
+under his command led brutal attacks on
+peaceful protests, and a violent night time
+attack on the dormitories of Tehran University on June 15, 2009.
+
+a.k.a.
+Eraghi
+4.
+
+Fazli
+
+Ali
+
+Deputy Commander of the Basij, former
+Head of the IRGC’s Seyyed al-Shohada
+Corps, Tehran Province (until February
+2010). The Seyyed al- Shohada Corps is
+in charge of security in Tehran province
+and played a key role in brutal repression
+of protesters in 2009.
+
+5.
+
+Hamedani
+
+Hossein
+
+Head of the IRGC’s Rassoulollah Corps
+in charge of Greater Tehran since November 2009. The Rassoulollah Corps is
+in charge of security in greater Tehran,
+and played a key role in violent suppression of protesters in 2009. Responsible for
+the crackdown of protests through Ashura
+events (December 2009) and since.
+
+6.
+
+Jafari
+
+Mohammad-Ali
+
+POB: Yazd (Iran) – DOB: 1.9.1957
+
+a.k.a.
+58
+
+General Commander of the IRGC. IRGC
+
+Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+(RO 2012 3869).
+
+151
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Prénom
+
+Information d’identification
+
+and the Sarollah Base commanded by
+General Aziz Jafari has played a key role
+in illegally interfering with the 2009
+Presidential Elections, arresting and
+detaining political activists, as well as
+clashing with protestors in the streets.
+
+Aziz Jafari
+
+7.
+
+Khalili
+
+Ali
+
+IRGC General, Head of the Medical Unit
+of Sarollah Base. He signed a letter sent to
+the Ministry of Health June 26 2009
+forbidding the submission of documents
+or medical records to anyone injured or
+hospitalized during post-elections events.
+
+8.
+
+Motlagh
+
+Bahram Hosseini Head of the IRGC’s Seyyed al-Shohada
+Corps, Tehran Province. The Seyyed
+al-Shohada Corps played a key role in
+organising the repression of protests.
+
+9.
+
+Naqdi
+
+Mohammad-Reza POB: Najaf (Iraq) – DOB: Circa 1952
+Commander of the Basij. As commander
+of the IRGC’s Basij Forces, Naqdi was
+responsible for or complicit in Basij
+abuses occurring in late 2009, including
+the violent response to the December
+2009 Ashura Day protests, which resulted
+in up to 15 deaths and the arrests of hundreds of protesters. Prior to his appointment as commander of the Basij in October 2009, Naqdi was the head of the
+intelligence unit of the Basij responsible
+for interrogating those arrested during the
+post- election crackdown.
+
+10.
+
+Radan
+
+Ahmad-Reza
+
+POB: Isfahan (Iran) – DOB:1963
+Deputy Chief of Iran’s National Police.
+As Deputy Chief of National Police since
+2008, Radan was responsible for beatings,
+murder, and arbitrary arrests and detentions against protestors that were committed by the police forces.
+
+11.
+
+152
+
+Rajabzadeh
+
+Azizollah
+
+Former Head of Tehran Police (until
+January 2010). As Commander of the Law
+Enforcement Forces in the Greater
+Tehran, Azizollah Rajabzadeh is the
+highest ranking accused in the case of
+abuses in Kahrizak Detention Center.
+
+Mesures à l’encontre de la République islamique d’Iran
+
+946.231.143.6
+
+Nom
+
+Prénom
+
+Information d’identification
+
+12.
+
+Sajedi-Nia
+
+Hossein
+
+Head of Tehran Police, former Deputy
+Chief of Iran’s National Police responsible for Police Operations. He is in charge
+of coordinating, for the Ministry of Interior, repression operations in the Iranian
+capital.
+
+13.
+
+Taeb
+
+Hossein
+
+POB: Tehran – DOB: 1963
+Former Commander of the Basij (until
+October 2009). Currently deputy IRGC
+commander for intelligence. Forces under
+his command participated in mass beatings, murders, detentions and tortures of
+peaceful protestors.
+
+14.
+
+Shariati
+
+Seyeed Hassan
+
+15.
+
+DorriNadjafabadi
+
+Ghorban-Ali
+
+Haddad
+
+Hassan
+
+16.
+
+a.k.a.
+Zareh Dehnavi
+
+Head of Mashhad Judiciary. Trials under
+his supervision have been conducted
+summarily and inside closed sessions,
+without adherence to basic rights of the
+accused, and with reliance on confessions
+extracted under pressure and torture. As
+execution rulings were issued en masse,
+death sentences were issued without
+proper observance of fair hearing procedures.
+POB: Najafabad (Iran) – DOB: 1945
+Former Prosecutor General of Iran until
+September 2009 (former Intelligence
+minister under Khatami presidency). As
+Prosecutor General of Iran, he ordered and
+supervised the show trials following the
+first post-election protests, where the
+accused were denied their rights, an
+attorney. He also carries responsibility for
+the Kahrizak abuses.
+Judge, Tehran Revolutionary Court,
+branch 26. He was charge of the detainee
+cases related to the post election crises
+and regularly threatened families of detainees in order to silence them. He has been
+instrumental in issuing detention orders to
+the Kahrizak Detention Centre.
+153
+
+946.231.143.6
+
+Commerce extérieur
+
+Nom
+
+Prénom
+
+17.
+
+Soltani
+
+Hodjatoleslam
+Judge, Mashhad Revolutionary Court.
+Seyed Mohammad Trials under his jurisdiction have been
+conducted summarily and inside closed
+session, without adherence to basic rights
+of the accused. As execution rulings were
+issued en masse, death sentences were
+issued without proper observance of fair
+hearing procedures.
+
+18.
+
+Heydarifar
+
+Ali-Akbar
+
+Judge, Tehran Revolutionary Court.
+He participated in protesters trial. He was
+questioned by the Judiciary about Kahrizak exactions. He was instrumental in
+issuing detention orders to consign detainees to Kahrizak Detention Centre
+
+19.
+
+JafariDolatabadi
+
+Abbas
+
+Prosecutor general of Tehran since August
+2009. Dolatabadi’s office indicted a large
+number of protesters, including individuals who took part in the December 2009
+Ashura Day protests. He ordered the
+closure of Karroubi’s office in September
+2009 and the arrest of several reformist
+politicians, and he banned two reformist
+political parties in June 2010. His office
+charged protesters with the charge of
+Muharebeh, or enmity against God, which
+carries a death sentence, and denied due
+process to those facing the death sentence.
+His office has also targeted and arrested
+reformists, human rights activists, and
+members of the media, as part of a broad
+crackdown on the political opposition.
+
+Moghisseh
+
+Mohammad
+
+Judge, Head of Tehran Revolutionary
+Court, branch 28. He is in charge of postelection cases. He issued long prison
+sentences during unfair trials for social,
+political activists and journalists and
+several death sentences for protesters and
+social and political activists.
+
+20.
+
+a.k.a.
+Nasserian
+
+21.
+
+Mohseni-Ejei
+
+Information d’identification
+
+Gholam-Hossein POB: Ejiyeh – DOB: circa 1956
+Prosecutor General of Iran since Septem-
+
+154
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Nom
+
+Prénom
+
+946.231.143.6
+
+Information d’identification
+
+ber 2009 and spokesman of the Judiciary
+(former Intelligence minister during the
+2009 elections). While he was Intelligence
+minister during the election, intelligence
+agents under his command were responsible for detention, torture and extraction of
+false confessions under pressure from
+hundreds of activists, journalists, dissidents, and reformist politicians. In addition, political figures were coerced into
+making false confessions under unbearable interrogations, which included torture,
+abuse, blackmail, and the threatening of
+family members.
+22.
+
+Mortazavi
+
+Said
+
+POB: Meybod, Yazd (Iran) – DOB: 1967
+Head of Iran’s Anti-smuggling Task
+Force, former Prosecutor general of
+Tehran until August 2009. As Tehran
+Prosecutor General, he issued a blanket
+order used for detention of hundreds of
+activists, journalists and students. He was
+suspended from office in August 2010
+after an investigation by the Iranian judiciary of his role in the deaths of three men
+detained on his orders following the
+election.
+
+23.
+
+Pir-Abassi
+
+Abbas
+
+Tehran Revolutionary Court, branches 26
+and 28. He is in charge of post-election
+cases, he issued long prison sentences
+during unfair trials against human rights
+activists and has issued several death
+sentences for protesters.
+
+24.
+
+Mortazavi
+
+Amir
+
+Deputy Prosecutor of Mashhad. Trials
+under his prosecution have been conducted summarily and inside closed session,
+without adherence to basic rights of the
+accused. As execution rulings were issued
+en masse, death sentences were issued
+without proper observance of fair hearing
+procedures.
+
+25.
+
+Salavati
+
+Abdolghassem
+
+Judge, Head of Tehran Revolutionary
+Court, branch 15. In charge of the postelection cases, he was the Judge presiding
+the «show trials» in summer 2009, he
+155
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Prénom
+
+Information d’identification
+
+condemned to death two monarchists that
+appeared in the show trials. He has sentenced more than a hundred political
+prisoners, human rights activists and
+demonstrators to lengthy prison sentences.
+26.
+
+Sharifi
+
+Malek Adjar
+
+Head of East Azerbaidjan Judiciary. He
+was responsible for Sakineh MohammadiAshtiani’s trial.
+
+27.
+
+Zargar
+
+Ahmad
+
+Judge, Tehran Appeals Court, branch 36.
+He confirmed long-term jail warrants and
+death warrants against protesters.
+
+28.
+
+Yasaghi
+
+Ali-Akbar
+
+Judge, Mashhad Revolutionary Court.
+Trials under his jurisdiction have been
+conducted summarily and inside closed
+session, without adherence to basic rights
+of the accused. As execution rulings were
+issued en masse, death sentences were
+issued without proper observance of fair
+hearing procedures.
+
+29.
+
+Bozorgnia
+
+Mostafa
+
+Head of ward 350 of Evin Prison. He
+unleashed on a number of occasions
+disproportionate violence upon prisoners.
+
+30.
+
+Esmaili
+
+Gholam-Hossein Head of Iran’s Prisons Organisation.
+In this capacity, he was complicit to the
+massive detention of political protesters
+and covering up abuses performed in the
+jailing system.
+
+31.
+
+Sedaqat
+
+Farajollah
+
+Assistant Secretary of the General Prison
+Administration in Tehran – Former Head
+of Evin’s prison, Tehran until October
+2010 during which time torture took
+place. He was warden and threatened and
+exerted pressure on prisoners numerous
+times.
+
+32.
+
+Zanjirei
+
+Mohammad-Ali
+
+As Deputy Head of Iran’s Prisons Organisation, responsible for abuses and deprivation of rights in detention center. He
+ordered the transfer of many inmates into
+solitary confinement.
+
+33.
+
+AbbaszadehMeshkini
+
+Mahmoud
+
+Interior Ministry’s political director. As
+Head of the Article 10 Committee of the
+Law on Activities of Political Parties and
+
+156
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Nom
+
+Prénom
+
+946.231.143.6
+
+Information d’identification
+
+Groups he is in charge of authorising
+demonstrations and other public events
+and registering political parties In 2010,
+he suspended the activities of two reformist political parties linked to Mousavi –
+the Islamic Iran Participation Front and
+the Islamic Revolution Mujahedeen
+Organization. From 2009 onwards he has
+consistently and continuously refused all
+non-governmental gatherings, therefore
+denying a constitutional right to protest
+and leading to many arrests of peaceful
+demonstrators in contravention of the
+right to freedom of assembly. He also
+denied in 2009 the opposition a permit for
+a ceremony to mourn people killed in
+protests over the Presidential elections.
+34.
+
+Akbarshahi
+
+Ali-Reza
+
+Commander of Tehran Police. His police
+force is responsible for use of extrajudicial violence of suspects during arrest and
+pre-court detention, as reported by witnesses to the post-election crackdown to
+Human Rights Watch (HRW). Tehran
+police were implicated in raids on Tehran
+university dorms in June 2009, when
+according to an Iranian Majlis commission, more than 100 students were injured
+by the police and Basiji.
+
+35.
+
+Akharian
+
+Hassan
+
+Keeper of Ward 1 of Radjaishahr prison,
+Karadj. Several former detainees have
+denounced the use of torture by him, as
+well as orders he gave to prevent inmates
+receiving medical assistance. According
+to a transcript of one reported detainee in
+the Radjaishahr prison, wardens all beat
+him severely, with Akharian’s full knowledge. There is also at least one reported
+case of the death of a detainee, Mohsen
+Beikvand, under Akharian’s wardenship.
+
+36.
+
+Avaee
+
+Seyyed Ali-Reza President of Tehran Judiciary. As President of Tehran Judiciary he has been
+responsible for human rights violations,
+Seyyed Alireza
+arbitrary arrests, denials of prisoners’
+rights and increase of executions.
+a.k.a.
+
+157
+
+946.231.143.6
+
+37.
+
+38.
+
+Commerce extérieur
+
+Nom
+
+Prénom
+
+Information d’identification
+
+Baneshi
+
+Jaber
+
+Prosecutor of Shiraz. He is responsible for
+the excessive and increasing use of the
+death penalty through having handed
+down dozens of death sentences. Prosecutor during the Shiraz bombing case in
+2008,which was used by the regime to
+convict to death several opponents of the
+regime.
+
+Firuzabadi
+
+Maj- Gen Dr
+Seyyed Hasan
+
+POB: Mashad. DOB: 3.2.1951
+
+a.k.a.
+Firouzabadi
+
+a.k.a.
+Maj- Gen Dr
+Seyed Hassan
+
+Chief of Staff of Iran’s Joined Armed
+Forces. Also member of the Supreme
+National Security Council (SNSC). The
+highest military command responsible for
+directing all military divisions and policies, including the Islamic Revolutionary
+Guards Corps (IRGC) and police. Forces
+under his formal chain of command
+carried out brutal repression of peaceful
+protestors as well as mass detentions.
+
+39.
+
+Ganji
+
+Mostafa Barzegar Prosecutor-General of Qom. He is responsible for the arbitrary detention and maltreatment of dozens of offenders in Qom.
+He is complicit in a grave violation of the
+right to due process contributing to the
+excessive and increasing use of the death
+penalty leading to a sharp increase in
+executions since the beginning of the year.
+
+40.
+
+Habibi
+
+Mohammad Reza Deputy Prosecutor of Isfahan. Complicit
+in proceedings denying defendants fair
+trial – such as Abdollah Fathi executed in
+May 2011 after his right to be heard and
+mental health issues were ignored by
+Habibi during his trial in March 2010. He
+is, therefore, complicit in a grave violation
+of the right to due process contributing to
+the excessive and increasing use of the
+death penalty leading to a sharp increase
+in executions since the beginning of the
+year.
+
+158
+
+Mesures à l’encontre de la République islamique d’Iran
+
+41.
+
+Nom
+
+Prénom
+
+Hejazi
+
+Mohammad
+
+946.231.143.6
+
+Information d’identification
+
+POB: Isfahan DOB: 1956
+Head of the IRGC’s Sarollah Corps in
+Tehran, former Head of the Basij Forces.
+The Sarollah Corps played a central role
+in the postelection crackdown. Mohammad hejazi was the author of a letter sent
+to the Ministry of Health on 26 June 2009
+forbidding the disclosure of documents or
+medical records of anyone injured or
+hospitalized during post-elections events,
+implying a cover up.
+
+42.
+
+Heydari
+
+Nabiollah
+
+Head of the Iranian Airport Police Authority. He has been instrumental, since June
+2009, in arresting at Imam Khomeini
+International Airport Iranian protesters
+who were trying to leave the country after
+the crackdown started – including inside
+the international zone.
+
+43.
+
+Javani
+
+Yadollah
+
+IRGC Political Bureau Chief. He was one
+of the first high ranking officials to ask for
+Moussavi, Karroubi and Khatami’s arrest.
+He has repeatedly supported the use of
+violence and harsh interrogation tactics
+against post-election protesters (justifying
+TV-recorded confessions) including
+instructing extrajudicial maltreatment of
+dissidents through publications circulated
+to the IRGC and Basij.
+
+44.
+
+Jazayeri
+
+Massoud
+
+Deputy Chief of Staff of Iran’s Joint
+Armed Forces, in charge of cultural affairs
+(aka State Defence Publicity HQ). He
+actively collaborated in repression as
+deputy chief of staff. He warned in a
+Kayhan interview that many protesters
+inside and outside Iran have been identified and will be dealt with at the right
+time. He has openly called for repression
+of foreign mass media outlets and Iranian
+opposition. In 2010, he asked the govern159
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Prénom
+
+Information d’identification
+
+ment to pass tougher laws against Iranians
+who cooperate with foreign media sources.
+45.
+
+Jokar
+
+Mohammad Saleh Commander of Student Basij Forces. In
+this capacity he was actively involved in
+suppressing protests in schools and universities and extra-judicial detention of
+activists and journalists.
+
+46.
+
+Kamalian
+
+Behrouz
+
+POB: Tehran DOB: 1983
+Head of the IRGC- linked «Ashiyaneh»
+cyber group. The «Ashiyaneh» Digital
+Security, founded by Behrouz Kamalian is
+responsible for an intensive cyber- crackdown both against domestic opponents
+and reformists and foreign institutions.
+On 21 June 2009, the internet site of the
+Revolutionary Guard’s Cyber Defence
+Command posted still images of the faces
+of people, allegedly taken during postelection demonstrations. Attached was an
+appeal to Iranians to «identify the rioters».
+
+47.
+
+Khalilollahi
+
+Moussa
+a.k.a.
+Mousa
+
+48.
+
+Mahsouli
+
+Sadeq
+
+a.k.a.
+
+160
+
+Maleki
+
+POB: Oroumieh (Iran) DOB: 1959/60
+Former Minister of Interior until August
+2009. As Interior Minister, Mahsouli had
+authority over all police forces, interior
+ministry security agents, and plainclothes
+agents. The forces under his direction
+were responsible for attacks on the dormitories of Tehran University on 14 June
+2009 and the torture of students in the
+basement of the Ministry (notorious
+basement level 4). Other protestors were
+severely abused at the Kahrizak Detention
+Center, which was operated by police
+under Mahsouli’s control.
+
+Mahsuli
+
+49.
+
+Prosecutor of Tabriz. He is involved in
+Sakineh Mohammadi-Ashtiani’s case and
+has opposed her release on several occasions and is complicit in grave violations
+of the right to due process.
+
+Mojtaba
+
+Prosecutor of Kermanshah. Responsible
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Nom
+
+Prénom
+
+946.231.143.6
+
+Information d’identification
+
+for a dramatic increase in death sentences
+including seven in one day on 3 January
+2010 hanged in Kermanshah’s central
+prison, following Judge Maleki’s indictment. He is, therefore, responsible for
+excessive and increasing use of the death
+penalty.
+50.
+
+Omidi
+
+Mehrdad
+
+Head of the Computer Crimes Unit of the
+Iranian Police. He is responsible for
+thousands of investigations and indictments of reformists and political opponents using the Internet. He is thus responsible for directing grave human rights
+violations in the repression of persons
+who speak up in defence of their legitimate rights, including freedom of expression.
+
+51.
+
+Salarkia
+
+Mahmoud
+
+Deputy to the Prosecutor General of
+Tehran for Prison Affairs. Directly responsible for many of the arrest warrants
+against innocent, peaceful protesters and
+activists. Many reports from human rights
+defenders show that virtually all of those
+arrested are, on his instruction, held
+incommunicado without access to their
+lawyer or families, and without charge,
+for varying lengths of time, often in
+conditions amounting to enforced disappearance. Their families are often not
+notified of the arrest.
+
+52.
+
+Souri
+
+Hojatollah
+
+As head of Evin prison, he bears responsibility for severe human rights abuses
+ongoing in this prison, such as beatings,
+mental and sexual abuses. According to
+consistent information from different
+sources, torture is a common practice in
+Evin prison. In Ward 209, many activists
+are being held for their peaceful activities
+in opposition to the ruling government.
+
+53.
+
+Tala
+
+Hossein
+
+Head of the Iranian Tobacco Company.
+
+a.k.a.
+
+Deputy Governor General («Farmandar»)
+of Tehran Province until September 2010,
+in particular responsible for the intervention of police forces and therefore for the
+repression of demonstrations. He received
+
+Hosseyn
+
+161
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Prénom
+
+Information d’identification
+
+a prize in December 2010 for his role in
+the post-election repression.
+
+54.
+
+Tamaddon
+
+Morteza
+
+a.k.a.
+
+POB: Shahr Kord-Isfahan DOB: 1959
+IRGC Governor General of Tehran Province, head of Tehran provincial Public
+Security Council. In his capacity as
+governor and head of Tehran provincial
+Public Security Council, he holds an
+overall responsibility for all repression
+activities, including cracking down on
+political protests since June 2009. He is
+known for being personally involved in
+the harassing of opposition leaders Karroubi and Moussavi.
+
+Tamadon
+
+55.
+
+Zebhi
+
+Hossein
+
+Deputy to the Prosecutor General of Iran.
+He is in charge of several judicial cases
+linked to the post- elections protests.
+
+56.
+
+Bahrami
+
+MohammadKazem
+
+Head of the judiciary branch of the armed
+forces. He is complicit in the repression of
+peaceful demonstrators.
+
+57.
+
+Hajmohammadi Aziz
+
+Former judge at the first chamber of the
+Evin Court, and now judge at branch 71 of
+the Tehran Provincial Criminal Court. He
+has conducted several trials of demonstrators, inter alia that of Abdol-Reza Ghanbari, a teacher arrested in January 2010
+and sentenced to death for his political
+activities. The Evin court of first instance
+had recently been established within the
+walls of Evin prison, a fact welcomed by
+Jafari Dolatabadi in March 2010. In this
+prison some accused persons are confined,
+mistreated and forced to make false statements.
+
+58.
+
+Bagheri
+
+Vice-chairman of the judiciary administration of South Khorasan province, in
+charge of crime prevention. In addition to
+his acknowledging, in June 2011, 140
+executions for capital offences between
+March 2010 and March 2011, about 100
+
+162
+
+MohammadBagher
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Nom
+
+Prénom
+
+946.231.143.6
+
+Information d’identification
+
+other executions are reported to have
+taken place in the same period and in the
+same province of South Khorasan without
+either the families or the lawyers being
+notified. He is, therefore, complicit in a
+grave violation of the right to due process
+contributing to the excessive and increasing use of the death penalty.
+59.
+
+Bakhtiari
+
+Seyyed Morteza
+
+POB: Mashad (Iran) DOB: 1952
+Minister of Justice, former Isfahan governor general and director of the State
+Prisons Organization (until June 2004).
+As Minister of Justice, he has played a
+key role in threatening and harassing the
+Iranian diaspora by announcing the establishment of a special court to deal specifically with Iranians who live outside of
+the country. With the Tehran Prosecutor’s
+efforts, two branches of the first and
+appeals courts and several branches of the
+magistrate courts will be assigned to deal
+with expatriates affairs.
+
+60.
+
+Hosseini
+
+Dr Mohammad
+
+POB: Rafsanjan, Kerman DOB: 1961
+
+a.k.a.
+
+Minister of Culture and Islamic Guidance
+since September 2009. Ex-IRGC, he is
+complicit in the repression of journalists.
+
+Dr Seyyed Mohammad
+a.k.a.
+Seyed, Sayyed and
+Sayyid
+61.
+
+Moslehi
+
+Heydar
+a.k.a.
+Heidar
+a.k.a.
+Haidar
+
+Minister of Intelligence. Under his leadership, the Ministry of Intelligence has
+continued the practices of widespread
+arbitrary detention and persecution of
+protestors and dissidents. The Ministry of
+Intelligence continues to run Ward 209 of
+Evin Prison, where many activists are
+being held for their peaceful activities in
+opposition to the ruling government.
+Interrogators from the Ministry of Intelligence have subjected prisoners in Ward
+209 to beatings and mental and sexual
+abuses. As the Minister of Intelligence,
+163
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Prénom
+
+Information d’identification
+
+Moslehi bears responsibility for ongoing
+abuses.
+
+62.
+
+Zarghami
+
+Ezzatollah
+
+As Head of Islamic Republic of Iran
+Broadcasting (IRIB), he is responsible for
+all programming decisions. IRIB has
+broadcast forced confessions of detainees
+and a series of «show trials» in August
+2009 and December 2011. These constitute a clear violation of international provisions on fair trial and the right to due
+process.
+
+63.
+
+Taghipour
+
+Reza
+
+POB: Maragheh (Iran) DOB: 1957
+Minister for Information and Communications. As Minister for Information, he is
+one of the top officials in charge of censorship and control of internet activities
+and also all types of communications
+(notably mobile phones). During interrogations of political detainees, the interrogators make use of the detainees’ personal
+data, mail and communications. On several occasions following the last presidential election and during street demonstrations, mobile lines and text messaging
+were blocked, satellite TV channels were
+jammed and the internet locally suspended
+or at least slowed down.
+
+64.
+
+Kazemi
+
+Toraj
+
+Colonel of the technology and communications police, he recently announced a
+campaign for the recruitment of government hackers in order to achieve better
+control of information on the internet and
+attack «dangerous» sites.
+
+65.
+
+Larijani
+
+Sadeq
+
+POB: Najaf (Iraq) DOB: 1960 or August
+1961
+Head of the Judiciary. The Head of the
+Judiciary is required to consent to and
+sign off every qisas (retribution), hodoud
+(crimes against God) and ta’zirat (crimes
+against the state) punishment. This inclu-
+
+164
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Nom
+
+Prénom
+
+946.231.143.6
+
+Information d’identification
+
+des sentences attracting the death penalty,
+floggings and amputations. In this regard,
+he has personally signed off numerous
+death penalty sentences, contravening
+international standards, including stoning
+(16 people are currently under stoning
+sentence), executions by suspension
+strangulation, execution of juveniles, and
+public executions such as those where
+prisoners have been hung from bridges in
+front of crowds of thousands. He has also
+permitted corporal punishment sentences
+such as amputations and the dripping of
+acid into the eyes of the convicted. Since
+Sadeq Larijani took office, arbitrary
+arrests of political prisoners, human rights
+defenders and minorities have increased
+markedly. Executions have also increased
+sharply since 2009. Sadeq Larijani also
+bears responsibility for systemic failures
+in the Iranian judicial process to respect
+the right to a fair trial.
+66.
+
+Mirhejazi
+
+Ali
+
+Deputy Chief of the Supreme Leader’s
+Office and Head of Security. Part of the
+Supreme Leader’s inner circle, responsible for planning the suppression of protests which has been implemented since
+2009.
+
+67.
+
+Saeedi
+
+Ali
+
+Representative of the Guide for the Pasdaran since 1995 after spending his whole
+career within the institution of the military, and specifically in the Pasdaran intelligence service. This official role makes
+him the key figure in the transmission of
+orders emanating from the Office of the
+Guide to the Pasdaran’s repression apparatus.
+
+68.
+
+Ramin
+
+Mohammad-Ali
+
+POB: Dezful (Iran) DOB: 1954
+Main figure responsible for censorship as
+Vice- Minister in charge of the Press up to
+December 2010, he was directly responsible for the closure of many reforming
+newspapers (Etemad, Etemad- e Melli,
+Shargh, etc), closure of the Independent
+165
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Prénom
+
+Information d’identification
+
+Press Syndicate and the intimidation and
+arrest of journalists.
+
+69.
+
+Mortazavi
+
+Seyyed Solat
+
+POB: Meibod (Iran) DOB: 1967
+Deputy Interior Minister for Political
+Affairs. Responsible for directing repression of persons who speak up in defence
+of their legitimate rights, including freedom of expression.
+
+70.
+
+Rezvani
+
+Gholomani
+
+Deputy Governor of Rasht. Responsible
+for grave violations of the right to due
+process.
+
+71.
+
+Sharifi
+
+Malek Ajdar
+
+Head of the judiciary in East Azerbaijan.
+Responsible for grave violations of the
+right to due process.
+
+72.
+
+Elahi
+
+Mousa Khalil
+
+Prosecutor of Tabriz. Responsible for
+directing grave human rights violations
+of the right to due process.
+
+73.
+
+Fahradi
+
+Ali
+
+Prosecutor of Karaj. Responsible for
+grave violation of human rights in demanding the death sentence for a juvenile.
+
+74.
+
+Rezvanmanesh Ali
+
+Prosecutor. Responsible for grave violation of human rights in demanding the
+death sentence for a juvenile.
+
+75.
+
+Ramezani
+
+Gholamhosein
+
+Commander of IRGC Intelligence. Responsible for grave human rights violation
+of persons who speak up in defence of
+their legitimate rights, including freedom
+of expression. Heads Department responsible for the arrest and torture of bloggers/journalists.
+
+76.
+
+Sadeghi
+
+Mohamed
+
+Colonel and Deputy of IRGC technical
+and cyber intelligence. Responsible for
+the arrests and torture of bloggers/journalists.
+
+77.
+
+Jafari
+
+Reza
+
+Head of special prosecution of cyber
+crime. In charge of arrests, detentions and
+prosecutions of bloggers and journalists.
+
+78.
+
+Reshte-Ahmadi Bahram
+
+166
+
+Deputy Prosecutor in Tehran. Runs Evin
+
+Mesures à l’encontre de la République islamique d’Iran
+
+Nom
+
+Prénom
+
+946.231.143.6
+
+Information d’identification
+
+prosecution centre. Responsible for the
+denial of rights, including visits and other
+prisoner’s rights, to human rights defenders and political prisoners.
+Abréviations:
+a.k.a.
+
+also known as
+
+DOB
+
+date of birth
+
+IRGC
+
+Islamic Revolutionary Guard Corps
+
+IRIB
+
+Islamic Republic of Iran Broadcasting
+
+POB
+
+place of birth
+
+167
+
+946.231.143.6
+
+168
+
+Commerce extérieur
