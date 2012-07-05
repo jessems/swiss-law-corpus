@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.106"
 title: "Reglement über die Verleihung des Berufsausweises für Baumaschinenführer"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/95754/de"
+version: "2012-07-06"
+source: "https://www.lexfind.ch/tolv/95756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18925"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ eingesehen Artikel 57 Absatz 1 der Verfassung des Kantons Wallis;
 eingesehen Artikel 5 des kantonalen Arbeitsgesetzes vom 16. November
 1966;
 auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
-beschliesst: 1
+beschliesst:
 
 1. Abschnitt:
 
@@ -35,13 +35,13 @@ Geräte und Maschinen, wie unter Artikel 2 des vorliegenden Reglements
 beschrieben, wird auf Grund der Gefahr, die sie für die Benützer und deren
 Umgebung auf dem Arbeitsplatz darstellen, ein Führerausweis verlangt.
 2
-Das Fahren der Arbeitsmaschinen auf öffentlichen Strassen untersteht dem
-Strassenverkehrsgesetz
-(SVG)
-und
-seinen
-entsprechenden
-Vollzugsverordnungen.
+Das Wartungspersonal für die in Artikel 2 aufgeführten Maschinen
+unterliegt, im Rahmen seiner Funktion, nicht dem vorliegenden Reglement.
+Dies gilt ebenso für die Vorgänge der Bewegung, Beladung und Entladung
+der Baumaschinen auf Fahrzeuge und Transportanhänger. Für diese
+Interventionen, wie auch für die auf öffentlichen Strassen durchgeführte
+Wartung wird auf das Strassenverkehrsgesetz (SVG) so wie auf die
+entsprechenden Vollzugsverordnungen verwiesen. 1
 3
 Die Verleihung des Führerausweises für Baumaschinenführer hängt vom
 Bestehen theoretischer und praktischer Prüfungen für die entsprechenden
@@ -61,19 +61,23 @@ M5 Belagseinbaumaschinen
 M6 Walzen-Einbaumaschinen über 5 t
 M7 Spezialmaschinen (gemäss der von der Kurs- und Prüfungskommission
 zu erstellenden Liste)
-Art. 3
-1
-
-Provisorischer Ausweis
-
-Abl. Nr. 35/2008
 
 822.106
--2Nach absolviertem Grundkurs wird dem Kandidaten, der die folgenden
+-2Art. 3
+Provisorischer Ausweis
+1
+Nach absolviertem Grundkurs wird dem Kandidaten, der die folgenden
 Bedingungen erfüllt, der provisorische Ausweis ausgehändigt:
 a) das 18. Altersjahr vollendet haben
 b) in einem Arbeitsverhältnis stehen
-c) fähig sein, die erforderliche Ausbildung zu erhalten
+c) das 16. Altersjahr vollendet haben, im Besitz eines Führerausweises
+Kategorie F und eines Ausbildungsvertrages zur Erlangung eines EFZ für
+einen Beruf, der die häufige Nutzung einer Baumaschine für
+Erdbewegungsarbeiten erfordert, sein. Diese Abweichung von Artikel 3
+Absatz 1 Buchstabe a erlaubt, unter der Voraussetzung, dass alle anderen
+oben beschriebenen Bedingungen erfüllt sind, einzig die Erlangung des
+provisorischen Ausweises der Kategorie M1 wie beschrieben in Artikel 2
+des vorliegenden Reglements; 1
 d) bei guter Gesundheit sein (ein ärztliches Zeugnis kann verlangt werden)
 e) im Besitz des Führerausweises gemäss Strassenverkehrsgesetz (SVG) sein.
 Erfüllt der Kandidat diese letzte Bedingung nicht, ist er nicht ermächtigt,
@@ -100,8 +104,6 @@ Im Falle triftiger Gründe, die in der Person des Ausweisbegünstigten liegen
 ein Kurs oder eine Prüfung aus anderen Gründen nicht durchgeführt werden
 können, ist die Prüfungs- und Kurskommission befugt, ausnahmsweise die
 Gültigkeit des Ausweises zu verlängern.
-1
-
 Art. 4
 Definitiver Ausweis
 1
@@ -116,6 +118,9 @@ Der Ausweis wird durch das Kommissionssekretariat ausgestellt und
 gemeinsam mit der Dienststelle für Arbeitnehmerschutz und
 Arbeitsverhältnisse sowie der Dienststelle für Berufsbildung unterzeichnet.
 
+822.106
+-3-
+
 2. Abschnitt:
 
 Ausbildung
@@ -128,16 +133,13 @@ a) einen Grundkurs von viereinhalb Tagen (8 Lektionen pro Tag) besuchen
 b) einen Weiterbildungskurs von acht Tagen (8 Lektionen pro Tag)
 absolvieren und im Anschluss daran eine theoretische Prüfung ablegen.
 Für Kategorie M1 ist nur ein Grundkurs erforderlich.
-
-822.106
--3Die Inhaber einer unter Artikel 2 (ausser M1) dieses Reglements genannten
+2
+Die Inhaber einer unter Artikel 2 (ausser M1) dieses Reglements genannten
 Ausweiskategorie, die einen anderen Ausweis erhalten wollen, sind von
 theoretischen Kursen und Prüfungen befreit.
 3
 Die Kursprogramme werden in Zusammenarbeit mit der Dienststelle für
 Berufsbildung vorbereitet.
-2
-
 Art. 6
 Praktische Ausbildung
 1
@@ -182,7 +184,9 @@ c) einem Vertreter der Walliser Kantonspolizei;
 d) einem Vertreter der SUVA;
 e) zwei Vertretern des Arbeitgeberverbandes des Bauhauptgewerbes;
 f) zwei Vertretern der Arbeitnehmerverbände des Baugewerbes.
-Zur Vervollständigung der Kommission können weitere Vertreter ohne
+
+822.106
+-4Zur Vervollständigung der Kommission können weitere Vertreter ohne
 Stimmrecht eingeladen werden.
 3
 Der Walliser Baumeisterverband führt das Sekretariat der Kommission und
@@ -193,9 +197,7 @@ Aufgaben und Zuständigkeit der Kommission
 1
 Die Kommission ist verantwortlich für die Organisation der Kurse und
 Prüfungen für die Verleihung der verschiedenen Maschinistenausweise. Bei
-
-822.106
--4Bedarf kann sie die Mitarbeit der Dienststelle für Berufsbildung beantragen.
+Bedarf kann sie die Mitarbeit der Dienststelle für Berufsbildung beantragen.
 2
 Sie legt die Prüfungsanforderungen auf Grund der auf diesem Gebiet
 anwendbaren Reglemente und Richtlinien fest, namentlich gestützt auf das
@@ -254,7 +256,9 @@ Einschreibungsgebühr
 1
 Die Einschreibungsgebühren für Kurse und Prüfungen zum Erhalt der
 provisorischen und definitiven Ausweise sind wie folgt:
-Ausbildung
+
+822.106
+-5Ausbildung
 Grundkurs, inbegriffen der provisorische Ausweis
 Fr. 1600.-Weiterbildungskurs, inbegriffen der definitive Ausweis
 Fr. 1200.-Ergänzungen
@@ -262,10 +266,7 @@ Provisorischer Ausweis
 Fr. 120.-Verlängerung des provisorischen Ausweises
 Fr. 120.-Praktische Prüfung für Kategorien M1, M2, M3, M4, M6
 Fr. 100.-Praktische Prüfung für Kategorien M5, M7
-Fr. 400.--
-
-822.106
--5Neue definitive Ausweise
+Fr. 400.-Neue definitive Ausweise
 Fr. 70.-Duplikata
 Fr. 20.-2
 Bei Nichtbezahlung dieser Beträge kann der Kandidat nicht an den
@@ -313,7 +314,9 @@ Die vom Entzug des Ausweises betroffene Person kann innert dreissig Tagen
 nach Zustellung des entsprechenden Entscheids beim Staatsrat Beschwerde
 einreichen. In besonders schwerwiegenden Fällen hat die Beschwerde keine
 aufschiebende Wirkung. Im Übrigen sind die Bestimmungen des Gesetzes
-über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
+
+822.106
+-6über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 Art. 15
 Zuwiderhandlungen
 1
@@ -324,9 +327,7 @@ Bestimmungen anwendbar sind.
 2
 Gegen den Bussenentscheid der Dienststelle kann Einsprache erhoben und
 anschliessend Berufung bei einem Richter des Kantonsgerichts eingereicht
-
-822.106
--6werden (Art. 194bis StPO).
+werden (Art. 194bis StPO).
 Art. 16
 Schlussbestimmungen
 1
@@ -338,5 +339,17 @@ Baumaschinenführer vom 19. September 2001 wird aufgehoben.
 So beschlossen im Staatsrat zu Sitten, den 12. August 2009.
 Der Präsident des Staatsrats: Claude Roch
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+1
 
 Powered by TCPDF (www.tcpdf.org)
+
+Änderung vom 20.06.2012
+
+Veröffentlichung
+Abl. Nr. 35/2008
+Abl. Nr. 27/2012
+
+Inkrafftreten
+1.09.2009
+6.07.2012
