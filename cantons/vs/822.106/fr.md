@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.106"
 title: "Reglement über die Verleihung des Berufsausweises für Baumaschinenführer"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/95754/fr"
+version: "2012-07-06"
+source: "https://www.lexfind.ch/tolv/95756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18925"
 format: "pdf"
 ---
@@ -28,16 +28,20 @@ Section 1:
 Permis professionnels
 
 Art. 1
-Principe
+Principes
 1
 Les engins et machines utilisés sur les chantiers ou autres lieux de travail tels
 que définis à l'article 2 du présent règlement sont, en raison du danger qu'ils
 peuvent présenter pour leurs utilisateurs ainsi que leur entourage sur la place
 de travail, soumis à permis.
 2
-La circulation avec des machines de travail sur la voie publique relève de la
-loi fédérale sur la circulation routière (LCR) et des ordonnances d'application
-y relatives.
+Le personnel de maintenance des machines énumérées à l’article 2 n’est pas,
+dans le cadre de sa fonction, soumis au présent règlement. Il en va de même
+pour les opérations de déplacement, chargement et déchargement des
+machines de chantiers sur des véhicules et remorques de transport. Pour ces
+interventions ainsi que pour la maintenance opérées sur la voie publique, on se
+référera à la loi fédérale sur la circulation routière (LCR) ainsi qu’aux
+ordonnances d’application y relatives. 1
 3
 L'octroi du permis pour les conducteurs de machines de travail dépend de la
 réussite des examens théoriques et pratiques pour les catégories concernées.
@@ -57,16 +61,22 @@ M5 Répandeuse, finisseuse
 M6 Rouleaux compresseurs poids sup. à 5 T
 M7 Engins spéciaux (à définir selon liste de la commission de cours et
 d'examens).
-Art. 3
+
+822.106
+-2Art. 3
 Permis provisoire
 1
 Après avoir suivi un cours de formation de base, un permis provisoire d'élève
 conducteur est délivré au candidat qui remplit les conditions suivantes:
-
-822.106
--2a) avoir atteint l'âge de 18 ans révolus;
+a) avoir atteint l'âge de 18 ans révolus;
 b) être sous contrat de travail;
-c) être en mesure de recevoir la formation requise;
+c) avoir atteint l’âge de 16 ans révolus, être au bénéfice d’un permis de
+conduire catégorie F et d’un contrat d’apprentissage en vue d’obtenir un
+CFC d’une profession nécessitant l’utilisation fréquente d’engins de
+terrassement. Cette dérogation à l’article 3 alinéa 1 lettre a permet
+uniquement, et pour autant que toutes les autres conditions décrites
+ci-dessus soient remplies, l’obtention du permis provisoire de la catégorie
+M1 telle que définie à l’article 2 du présent règlement; 1
 d) être en bonne santé (sur demande un certificat médical pourra être exigé);
 e) être en possession du permis de conduire exigé par la loi fédérale sur la
 circulation routière (LCR); le candidat qui ne remplit pas cette dernière
@@ -105,6 +115,9 @@ Le permis est établi par le secrétariat de la commission et signé
 conjointement par le Service de protection des travailleurs et des relations du
 travail et le Service de la formation professionnelle.
 
+822.106
+-3-
+
 Section 2:
 
 Formation
@@ -123,12 +136,9 @@ Pour la catégorie M1 seul le cours de base est exigé.
 Les titulaires de permis énumérés à l'article 2 ci-dessus (à l'exception des
 M1) qui souhaitent obtenir une autre catégorie de permis sont libérés des
 cours et examens théoriques.
-
-822.106
--3Les programmes des cours sont établis en collaboration avec le Service de la
-formation professionnelle.
 3
-
+Les programmes des cours sont établis en collaboration avec le Service de la
+formation professionnelle.
 Art. 6
 Formation pratique
 1
@@ -172,7 +182,9 @@ c) un représentant de la police cantonale valaisanne;
 d) un représentant de la SUVA;
 e) deux représentants de l'association patronale du secteur principal de la
 construction;
-f) deux représentants des associations des travailleurs du secteur de la
+
+822.106
+-4f) deux représentants des associations des travailleurs du secteur de la
 construction.
 D'autres représentants, sans droit de vote, peuvent être appelés à compléter la
 commission.
@@ -186,17 +198,14 @@ Tâches et compétences de la commission
 La commission est responsable de l'organisation des cours et examens
 afférant à l'obtention des différents permis machinistes. Au besoin, elle
 demande la collaboration du Service de la formation professionnelle.
-
-822.106
--4Elle fixe les exigences des examens en se basant sur les règlements et
+2
+Elle fixe les exigences des examens en se basant sur les règlements et
 directives applicables en la matière, notamment le règlement d'examen et le
 guide de la Société suisse des entrepreneurs (SSE).
 3
 D'une manière générale, elle exerce toutes les compétences nécessaires à
 l'application du présent règlement qui ne sont pas expressément dévolues à
 une autre autorité.
-2
-
 Art. 10
 Résultat des examens
 1
@@ -234,7 +243,10 @@ Les finances d'inscription aux cours et examens pour l'obtention des permis
 provisoires et définitifs sont fixés comme suit:
 Formation
 Cours de base y compris le permis provisoire
-Fr. 1600.-Cours de perfectionnement y compris le permis définitif
+Fr. 1600.--
+
+822.106
+-5Cours de perfectionnement y compris le permis définitif
 Fr. 1200.-Compléments
 Permis provisoire
 Fr. 120.-Prolongation du permis provisoire
@@ -245,12 +257,10 @@ Fr. 70.-Duplicata
 Fr. 20.-2
 En cas de non-paiement de ces sommes, le candidat ne peut se présenter aux
 cours dispensés et aux examens afférents.
-
-822.106
--5Ces taxes seront régulièrement adaptées, en tenant compte des subventions
+3
+Ces taxes seront régulièrement adaptées, en tenant compte des subventions
 accordées, aux coûts effectifs nécessaires à l'organisation des cours et
 examens et à la délivrance des permis y relatifs.
-3
 
 Section 4:
 
@@ -292,9 +302,12 @@ Infractions
 Celui qui contrevient aux dispositions et aux décisions prises en vertu du
 présent règlement est passible d'une amende pouvant aller jusqu'à 10'000
 francs, à moins que les dispositions fédérales ne soient applicables.
-2
-Le prononcé d'amende rendu par le Service est susceptible de réclamation,
+
+822.106
+-6Le prononcé d'amende rendu par le Service est susceptible de réclamation,
 puis d'appel auprès d'un juge du tribunal cantonal (art. 194bis CPP).
+2
+
 Art.16
 Dispositions finales
 1
@@ -306,5 +319,18 @@ conducteurs de machines de travail du 19 septembre 2001.
 Ainsi arrêté en Conseil d'Etat à Sion, le 12 août 2009.
 Le président du Conseil d'Etat: Claude Roch
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
+1
 
 Powered by TCPDF (www.tcpdf.org)
+
+Modification du 20.06.2012
+
+Publication
+BO No 35/2008
+BO No 27/2012
+
+Entrée en
+vigueur
+1.09.2009
+6.07.2012
