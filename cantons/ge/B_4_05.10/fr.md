@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/169776/fr"
+version: "2012-07-07"
+source: "https://www.lexfind.ch/tolv/169777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -24,13 +24,13 @@ vu les articles 118 et 119 de la constitution de la République et canton de Gen
 vu la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993;
 vu l’article 7C de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956,
 arrête :
-Art. 1 Départements
+Art. 1 (16) Départements
 L’administration cantonale comprend la chancellerie d’Etat et les sept départements suivants :
 a) finances;
 b) instruction publique, culture et sport;
-c) sécurité, police et environnement;
-d) constructions et technologies de l’information;
-e) intérieur et mobilité;
+c) sécurité;
+d) urbanisme;
+e) intérieur, mobilité et environnement;
 f) solidarité et emploi;
 g) affaires régionales, économie et santé.
 Art. 2 (3) Chancellerie d’Etat (CHA)
@@ -69,7 +69,8 @@ b) la direction générale des finances de l'Etat, qui comprend :
 1° la direction finance et comptabilité de l'Etat de Genève,
 2° la direction de la trésorerie générale de l'Etat de Genève,
 3° la direction du budget de l'Etat de Genève,
-4° la direction de la centrale commune d'achats; (4)
+4° la direction de la centrale commune d'achats, (4)
+5° la direction des investissements; (16)
 c) la direction générale de l'administration fiscale cantonale, qui comprend :
 1° la direction des personnes morales, des titres et de l'immobilier,
 2° la direction des personnes physiques,
@@ -92,12 +93,12 @@ g) l'office des faillites, qui comprend :
 2 Les organismes suivants sont rattachés administrativement au département, soit pour lui au secrétariat général :
 a) l'inspection cantonale des finances;
 b) (1)
-c) le service de surveillance des fondations et des institutions de prévoyance.
+c) (16)
 3 Les organismes suivants sont placés sous la surveillance du département :
-a) soit pour lui du service de surveillance des fondations et des institutions de prévoyance :
-– les Rentes genevoises – Assurance pour la vieillesse;
-b) soit pour lui de l'office du personnel de l'Etat :
-– les caisses publiques de prévoyance professionnelle.
+a) l’autorité cantonale de surveillance des fondations et des institutions de prévoyance;
+b) les Rentes genevoises – Assurance pour la vieillesse;
+c) les caisses publiques de prévoyance professionnelle;
+d) la caisse publique de prêts sur gages. (16)
 4 L'office du personnel gère administrativement :
 a) le personnel du secrétariat général du Grand Conseil sur délégation du bureau du Grand Conseil;
 b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir judiciaire;
@@ -105,9 +106,9 @@ c) les magistrats et le personnel de la Cour des comptes sur délégation de la 
 Art. 4 Instruction publique, culture et sport (DIP)
 1 Le département de l'instruction publique, de la culture et du sport comprend :
 a) l'unité de l'enseignement supérieur confié à l'Université de Genève, à l'Institut de hautes études internationales et du développement (IHEID) et à la HES-SO Genève, qui
+
 dépend directement du conseiller d'Etat chargé du département;
 b) le secrétariat général, qui comprend :
-
 1° le contrôle interne,
 2° les finances,
 3° les ressources humaines,
@@ -134,7 +135,7 @@ d) la direction générale de l’office médico-pédagogique
 2° dont dépend :
 – l’unité d’enseignement et de recherche;
 e) la direction générale de l'enseignement primaire, qui comprend :
-– les 90 établissements scolaires;
+– les 79 établissements scolaires; (16)
 f) la direction générale du cycle d'orientation (secondaire I), qui comprend :
 – les 20 établissements scolaires; (2)
 g) la direction générale de l'enseignement post-obligatoire (secondaire II et tertiaire non HES), qui comprend :
@@ -161,8 +162,8 @@ a) soit pour lui du secrétariat général :
 b) soit pour lui de l'office de la jeunesse :
 1° la Fondation genevoise pour l'animation socioculturelle,
 2° la Fondation officielle de la jeunesse.
-Art. 5 Sécurité, police et environnement (DSPE)
-1 Le département de la sécurité, de la police et de l’environnement comprend :
+Art. 5 Sécurité (DS) (16)
+1 Le département de la sécurité comprend : (16)
 a) le secrétariat général, qui comprend :
 1° les ressources humaines,
 2° les finances,
@@ -192,14 +193,7 @@ e) l'office cantonal de la population, qui comprend :
 3° la direction cantonale de l'état civil,
 4° le service cantonal des naturalisations;
 f) le service cantonal des objets trouvés;
-g) l’office de l’environnement, qui comprend : (3)
-1° le service d'étude de l'impact sur l'environnement,
-2° le service de géologie, sols et déchets,
-3° le service de protection de l'air,
-4° le service de protection contre le bruit et les rayonnements non ionisants,
-5° le service de l'énergie,
-6° le service de l'environnement des entreprises, (5)
-7° le service de toxicologie de l'environnement bâti; (6)
+g) le service de l’énergie;(16)
 h) l'office des droits humains, qui comprend :
 1° le service pour la promotion de l'égalité entre homme et femme,
 2° le bureau de l'intégration des étrangers,
@@ -207,14 +201,16 @@ h) l'office des droits humains, qui comprend :
 4° le bureau du délégué aux violences domestiques;
 i) le bureau du délégué aux relations de la Genève internationale;
 j) les Archives d'Etat;
-k) le service des affaires militaires.
+k) le service des affaires militaires;
+l) la direction générale des systèmes d’information; (16)
+m) le service de la sécurité civile. (16)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Services industriels de Genève (SIG);
 b) (1)
 c) (1)
-
 d) les offices de l'état civil;
 e) l'état-major civil cantonal de la défense;
+
 f) le centre d'accueil pour la Genève internationale;
 g) le Club suisse de la presse;
 h) les corps de musique d'Elite et de Landwehr;
@@ -223,8 +219,8 @@ i) (1)
 4 Le département assure le secrétariat des organismes suivants :
 a) la commission d'évaluation de la dangerosité;
 b) (1)
-Art. 6 Constructions et technologies de l’information (DCTI)
-1 Le département des constructions et des technologies de l'information comprend :
+Art. 6 Urbanisme (DU) (16)
+1 Le département de l’urbanisme comprend : (16)
 a) le secrétariat général, qui comprend :
 1° les finances,
 2° les ressources humaines,
@@ -241,10 +237,13 @@ c) l’office du logement, qui comprend :
 1° le service immobilier,
 2° le service des locataires,
 3° le service information et logistique; (3)
-d) l'office des bâtiments, qui comprend :
-1° la direction des investissements, du patrimoine et des actifs,
-2° la direction de la gestion et de l'exploitation,
-3° la direction des opérations foncières;
+d) l’office des bâtiments, qui comprend :
+1° la direction planification opérationnelle,
+2° la direction études et constructions,
+3° la direction études et rénovations,
+4° la direction conseils en ingénierie,
+5° la direction gérance et valorisation,
+6° la direction support et contrôle interne; (16)
 e) l'office du patrimoine et des sites,
 1° qui comprend :
 – le service de l'inventaire des monuments d'art et d'histoire,
@@ -252,67 +251,70 @@ e) l'office du patrimoine et des sites,
 – le service des monuments et des sites,
 2° dont dépend :
 – le fonds cantonal des monuments, de la nature et des sites;
-f) l'office du génie civil, qui comprend :
-1° la direction opérationnelle et des grands projets, (3)
-2° la direction des ponts et chaussées, (3)
-3° la direction de la voirie cantonale;
-g) la direction générale des investissements, qui comprend :
-1° la direction de la comptabilité des investissements et des immobilisations,
-2° la direction de la planification, du budget et du contrôle financier des investissements; (6)
-h) le centre des technologies de l'information, qui comprend :
-1° la direction pôle client,
-2° la direction du centre de solutions,
-3° la direction des services,
-4° la direction des infrastructures;
+f) (16)
+g) (16)
+h) (16)
 i) le registre foncier.
 2 (1)
-3 Sont placées sous la surveillance du département :
+3 Les organismes suivants sont placés sous la surveillance du département : (16)
 a) les fondations immobilières;
-b) la Fondation des immeubles pour les organisations internationales (FIPOI).
-Art. 7 Intérieur et mobilité (DIM)
-1 Le département de l’intérieur et de la mobilité comprend :
+b) la Fondation des immeubles pour les organisations internationales (FIPOI);
+c) la Fondation du Centre international de Genève. (16)
+Art. 7 Intérieur, mobilité et environnement (DIME) (16)
+1 Le département de l’intérieur, de la mobilité et de l’environnement comprend :
 a) le secrétariat général, qui comprend :
 1° le contrôle interne,
 2° la logistique,
 3° les ressources humaines et gestion,
 4° les finances,
-5° l'organisation et les systèmes d'information;
+5° les systèmes d’information et de géomatique;
 b) la direction générale de l'intérieur, qui comprend :
 1° le service de surveillance des communes,
 2° le service de l'information et de la communication,
-3° le service de la mensuration officielle,
-4° le service de la sécurité civile; (3)
-c) la direction générale de l'agriculture, qui comprend :
-1° le service de l'espace rural,
-2° le service de la production et du développement agricoles,
-3° le service des contributions et des structures;
-d) la direction générale de la nature et du paysage, qui comprend :
-1° la direction de la biodiversité,
-2° la direction des espaces naturels,
-3° la direction du paysage; (11)
-e) la direction générale de la mobilité, qui comprend :
+3° le service de la mensuration officielle;
+c) la direction générale de la mobilité, qui comprend :
 1° la direction des services généraux,
 2° la direction de la planification,
 3° la direction des transports collectifs,
 4° la direction régionale Lac-Rhône,
 5° la direction régionale Rhône-Arve,
 6° la direction régionale Arve-Lac,
-7° le service de la signalisation et des marquages; (13)
+7° le service de la signalisation et des marquages;
+d) la direction générale du génie civil, qui comprend :
+1° la direction opérationnelle et des grands projets,
+2° la direction des ponts et chaussées,
+3° la direction de la voirie cantonale;
+e) la direction générale de l’environnement, qui comprend :
+1° le service d'étude de l'impact sur l'environnement,
+2° le service de géologie, sols et déchets,
+3° le service de protection de l'air,
+4° le service de protection contre le bruit et les rayonnements non ionisants,
+5° le service de l'environnement des entreprises,
+6° le service de toxicologie de l'environnement bâti;
 f) la direction générale de l'eau, qui comprend :
 1° le service de la planification de l'eau,
 2° le service de l'écologie de l'eau,
-3° le service de la renaturation des cours d'eau.
+3° le service de la renaturation des cours d'eau;
+g) la direction générale de la nature et du paysage, qui comprend :
+1° la direction de la biodiversité,
+2° la direction des espaces naturels,
+3° la direction du paysage;
+h) la direction générale de l'agriculture, qui comprend :
+1° le service de l'espace rural,
+2° le service de la production et du développement agricoles,
+3° le service des contributions et des structures. (16)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
-c) l'office de promotion des produits agricoles de Genève (OPAGE).
+c) l'office de promotion des produits agricoles de Genève (OPAGE);
+d) la Fondation pour les zones agricoles spéciales. (16)
 Art. 8 Solidarité et emploi (DSE)
+
 1 Le département de la solidarité et de l'emploi comprend :
 a) le secrétariat général, qui comprend :
 1° le contrôle interne,
 2° les finances,
 3° les ressources humaines,
-
 4° les systèmes d’information, (3)
 5° la logistique;
 b) la direction générale de l'action sociale, qui comprend :
@@ -368,7 +370,7 @@ c) la direction générale de la santé, qui comprend :
 4° le service du réseau de soins. (3)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) la Fondation pour le tourisme;
-b) Genève Tourisme & Bureau des congrès;
+b) Genève Tourisme & Congrès; (16)
 c) la Fondation d'aide aux entreprises (FAE);
 d) la Fondation pour les terrains industriels de Genève (FTI);
 e) l'Office pour la promotion de l'industrie et des technologies (OPI);
@@ -424,6 +426,7 @@ Entrée en vigueur
 30.11.2011
 18.01.2012
 01.06.2012
+29.06.2012
 
 09.12.2010
 16.12.2010
@@ -437,6 +440,7 @@ Entrée en vigueur
 01.06.2012
 25.01.2012
 01.06.2012
+07.07.2012
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -457,3 +461,6 @@ a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
 13. n.t. : 7/1e
 14. n.t. : 2/1f
 15. n.t. : rectification selon 7C/1, B 2 05 (4/1h 5°)
+16. n. : 3/1b 5°, 5/1l, 5/1m, 6/3c, 7/2d;
+n.t. : 1, 3/3, 4/1e, 5 (note), 5/1 phr. 1, 5/1g, 6 (note), 6/1 phr. 1, 6/1d, 6/3 phr. 1, 7 (note), 7/1, 9/2b;
+a. : 3/2c, 6/1f, 6/1g, 6/1h
