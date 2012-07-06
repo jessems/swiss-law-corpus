@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/179750/fr"
+version: "2012-07-07"
+source: "https://www.lexfind.ch/tolv/179751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -65,8 +65,8 @@ w) la commission de l'éducation spécialisée;
 x) la commission consultative du Fonds cantonal d'art contemporain;
 y) la commission consultative de soutien scolaire aux élèves en difficultés; (4)
 z) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle (EQIP). (10)
-Art. 4 Département de la sécurité, de la police et de l’environnement
-Dépendent du département de la sécurité, de la police et de l’environnement :
+Art. 4 Département de la sécurité(11)
+Dépendent du département de la sécurité : (11)
 a) la commission consultative de l'intégration;
 b) la commission consultative sur les relations avec la Genève internationale;
 c) la commission consultative de l'égalité entre homme et femme;
@@ -90,29 +90,29 @@ t) la commission de surveillance des agents en fonds de commerce;
 u) la commission de taxation des agents intermédiaires;
 v) (7)
 w) (8)
-x) la commission de suivi des projets d'assainissement du bruit des routes;
-y) la commission cantonale de protection contre le bruit;
-z) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
-aa) la commission de gestion globale des déchets;
+x) (11)
+y) (11)
+z) (11)
+aa) (11)
 bb) la commission du standard énergétique;
 cc) la commission consultative sur les questions énergétiques;
 dd) la commission consultative des fonds pour le développement des énergies renouvelables et les économies d’énergie;
 ee) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers.
-Art. 5 Département des constructions et des technologies de l’information
-Dépendent du département des constructions et des technologies de l’information :
+Art. 5 Département de l’urbanisme (11)
+Dépendent du département de l’urbanisme : (11)
 a) la commission consultative cantonale pour l'aménagement du territoire;
 b) la commission d'urbanisme;
 c) la commission d'architecture;
 d) la commission des monuments, de la nature et des sites;
 e) le conseil consultatif du fonds cantonal des monuments, de la nature et des sites;
 f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
+
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la chambre des architectes et des ingénieurs;
 i) la commission consultative pour la mise en soumission et l'adjudication des mandats liés à la construction;
-
 j) la commission consultative instituée par le règlement sur la passation des marchés publics.
-Art. 6 Département de l’intérieur et de la mobilité
-Dépendent du département de l’intérieur et de la mobilité :
+Art. 6 Département de l’intérieur, de la mobilité et de l’environnement (11)
+Dépendent du département de l’intérieur, de la mobilité et de l’environnement : (11)
 a) la commission technique et financière concernant le service du feu;
 b) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers;
 c) la commission de l'équipement et du matériel des sapeurs-pompiers;
@@ -134,7 +134,11 @@ r) la commission de dégustation des AOC; (3)
 s) la commission constitutionnelle prévue par l'article 178A de la constitution de la République et canton de Genève; (3)
 t) la commission de la pêche; (3)
 u) la commission consultative en vertu de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique; (3)
-v) la commission consultative de la diversité biologique. (3)
+v) la commission consultative de la diversité biologique; (3)
+w) la commission de suivi des projets d'assainissement du bruit des routes; (11)
+x) la commission cantonale de protection contre le bruit; (11)
+y) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers; (11)
+z) la commission de gestion globale des déchets. (11)
 Art. 7 Département de la solidarité et de l’emploi
 Dépendent du département de la solidarité et de l’emploi :
 a) le conseil de surveillance du marché de l'emploi;
@@ -192,13 +196,13 @@ Art. 11 Compétences du Conseil d’Etat
 Chapitre III Organisation et fonctionnement
 Art. 12 Rattachement
 1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie.
+
 2 Le rattachement de la commission doit apparaître dans la correspondance.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
-
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
@@ -272,6 +276,7 @@ Art. 28 Remboursement de frais
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 6.
+
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
@@ -280,7 +285,6 @@ indemnités et les aides financières, du 15 décembre 2005, pour autant que l�
 100 000 F.
 
 Chapitre V Information du public
-
 Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
@@ -338,6 +342,7 @@ Entrée en vigueur
 22.02.2012
 28.03.2012
 09.05.2012
+29.06.2012
 
 20.01.2011
 14.04.2011
@@ -346,6 +351,7 @@ Entrée en vigueur
 29.02.2012
 04.04.2012
 15.05.2012
+07.07.2012
 
 Modifications :
 1. n. : 7/k
@@ -359,3 +365,6 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 8. a. : 4/w
 9. n. : (d. : 24/6 >> 24/7) 24/6
 10. n. : 3/z
+11. n. : 6/w, 6/x, 6/y, 6/z;
+n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1, 6 (note), 6 phr. 1;
+a. : 4/x, 4/y, 4/z, 4/aa
