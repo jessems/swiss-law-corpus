@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Änderungsurkunde vom 24. November 2006 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 und Marrakesch 2002 geänderten Konvention der Internationalen Fernmeldeunion (mit Anlage)"
 lang: "de"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20100728-de-pdf-a.pdf"
+version: "2012-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20120711/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20120711-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Antalya am 24. November 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Mai 2008
 In Kraft getreten für die Schweiz am 13. Mai 2008
 
-(Stand am 28. Juli 2010)
+(Stand am 11. Juli 2012)
 
 (Konsolidierte Fassung)3
 
@@ -3640,45 +3640,55 @@ Auftrag der Union im Aussendienst erfüllen.
 Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
-Geltungsbereich am 28. Juli 20106
+Geltungsbereich am 11. Juli 20126
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
+Argentinien*
 Australien
 Bahrain*
 Belarus*
 Bulgarien*
 Dänemark* **
+Deutschland
 Estland
+Finnland* **
 Frankreich* **
-Indonesien*
+Grenada
+Indonesien
 Japan
+Kanada*
 Katar
 Kongo (Kinshasa)
 Korea (Süd-)
+Kuba*
 Libanon*
 Liberia
 Liechtenstein* **
+Litauen
 Malta* **
+Mexiko*
 Moldau
+Monaco*
+Montenegro*
 Myanmar
 Neuseeland*
 Niederlande* **
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Oman
 Österreich*
-Rumänien* **
-Saudi-Arabien*
-Schweiz*
-Slowakei
-Slowenien*
-Spanien*
-Vatikanstadt*
+Ruanda
 
+6. Oktober
+2010
 17. April
 2008
 7. Mai
@@ -3688,28 +3698,43 @@ Vatikanstadt*
 7. Juli
 2008
 5. November 2008
+22. September 2010
 23. April
 2009
+14. Dezember 2010
 10. Oktober
 2008
+11. Oktober
+2010
 18. Mai
 2010
 24. Juni
 2008
+12. August
+2010
 4. Oktober
 2007
 25. März
 2009
 30. April
 2010
+25. Januar
+2012
 3. März
 2009
 8. Oktober
 2008
 20. November 2009
+27. September 2010
 4. August
 2009
+9. Januar
+2012
 15. Februar
+2010
+11. Mai
+2011
+26. Juli
 2010
 25. März
 2008
@@ -3721,25 +3746,9 @@ Vatikanstadt*
 2010
 26. Mai
 2010
-3. Juli
-2009
-7. Mai
-2010
-17. Juli
-2008
-5. August
-2009
-13. Mai
-2008
-11. März
-2008
-26. August
-2009
-5. Mai
-2009
-22. Juli
-2009
 
+6. Oktober
+2010
 17. April
 2008
 7. Mai
@@ -3749,28 +3758,43 @@ Vatikanstadt*
 7. Juli
 2008
 5. November 2008
+22. September 2010
 23. April
 2009
+14. Dezember 2010
 10. Oktober
 2008
+11. Oktober
+2010
 18. Mai
 2010
 24. Juni
 2008
+12. August
+2010
 1. Januar
 2008
 25. März
 2009
 30. April
 2010
+25. Januar
+2012
 3. März
 2009
 8. Oktober
 2008
 20. November 2009
+27. September 2010
 4. August
 2009
+9. Januar
+2012
 15. Februar
+2010
+11. Mai
+2011
+26. Juli
 2010
 25. März
 2008
@@ -3782,30 +3806,36 @@ Vatikanstadt*
 2010
 26. Mai
 2010
+
+26. Mai
+26. Mai
 3. Juli
-2009
 7. Mai
-2010
-17. Juli
-2008
-5. August
-2009
-13. Mai
-2008
-11. März
-2008
-26. August
-2009
-5. Mai
-2009
-22. Juli
-2009
+1. Oktober
+
+26. Mai
+26. Mai
+3. Juli
+7. Mai
+1. Oktober
 
 6
 
-AS 2008 3421, 2009 3929 und 2010 3535.
+2010
+2010
+2009
+2010
+2010
+
+2010
+2010
+2009
+2010
+2010
+
+AS 2008 3421, 2009 3929, 2010 3535 und 2012 4083
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 57
 
@@ -3816,31 +3846,96 @@ Fernmeldeverkehr
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
+Inkrafttreten
+
+Rumänien* **
+Russland
+San Marino*
+Saudi-Arabien*
+Schweiz*
+Serbien
+Sierra Leone
+Slowakei
+Slowenien*
+Spanien*
+Südsudan
+Timor-Leste
+Usbekistan
+Vatikanstadt*
 Vereinigte Staaten*
 Vietnam*
 
+17. Juli
+2008
+6. Juli
+2010
+2. November 2010
+5. August
+2009
+13. Mai
+2008
+1. September 2010
+26. Oktober
+2010 B
+11. März
+2008
+26. August
+2009
+5. Mai
+2009
+3. Oktober
+2011 B
+24. August
+2010 B
+23. Januar
+2012
+22. Juli
+2009
 16. Januar
+2009
 16. August
+2007
+
+17. Juli
+2008
+6. Juli
+2010
+2. November 2010
+5. August
+2009
+13. Mai
+2008
+1. September 2010
+26. Oktober
+2010
+11. März
+2008
+26. August
+2009
+5. Mai
+2009
+3. Oktober
+2011
+24. August
+2010
+23. Januar
+2012
+22. Juli
+2009
+16. Januar
+2009
+16. August
+2007
 
 *
 **
 
 58
 
-Inkrafttreten
-
-2009
-2007
-
-16. Januar
-16. August
-
-2009
-2007
-
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen zum Abschluss der Zusätzlichen Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen,
 deutschen und englischen Texte können bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
