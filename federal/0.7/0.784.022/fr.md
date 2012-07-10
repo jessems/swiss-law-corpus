@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Instrument d'amendement du 24 novembre 2006 à la Convention de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20100728-fr-pdf-a.pdf"
+version: "2012-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20120711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20120711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 28
+(Etat le 11
 
-juillet 2010)
+juillet 2012)
 
 (Version consolidée)2
 
@@ -45,30 +45,28 @@ La Conférence de plénipotentiaires
 
 1. 1)
 
-La Conférence de plénipotentiaires se réunit conformément aux dispositions pertinentes de l’art. 8 de la
-Constitution de l’Union internationale des télécommunications3 (ci-après désignée «la Constitution»).
+La Conférence de plénipotentiaires se réunit conformément aux
+dispositions pertinentes de l’art. 8 de la Constitution de l’Union internationale des télécommunications3 (ci-après désignée «la Constitution»).
 
 2)
 
-Si cela est pratiquement possible, le lieu précis et les
-dates exactes d’une Conférence de plénipotentiaires
-sont fixés par la Conférence de plénipotentiaires précédente; dans le cas contraire, ce lieu et ces dates sont
-déterminés par le Conseil avec l’accord de la majorité
-des Etats Membres.
+Si cela est pratiquement possible, le lieu précis et les dates exactes
+d’une Conférence de plénipotentiaires sont fixés par la Conférence
+de plénipotentiaires précédente; dans le cas contraire, ce lieu et ces
+dates sont déterminés par le Conseil avec l’accord de la majorité des
+Etats Membres.
 
 2. 1)
 
-Le lieu précis et les dates exactes de la prochaine
-Conférence de plénipotentiaires, ou l’un des deux seulement, peuvent être changés:
-a) à la demande d’au moins un quart des Etats
-Membres, adressée individuellement au Secrétaire
-général;
+Le lieu précis et les dates exactes de la prochaine Conférence de
+plénipotentiaires, ou l’un des deux seulement, peuvent être changés:
+a) à la demande d’au moins un quart des Etats Membres, adressée
+individuellement au Secrétaire général;
 b) sur proposition du Conseil.
 
 2)
 
-Ces changements exigent l’accord de la majorité des
-Etats Membres.
+Ces changements exigent l’accord de la majorité des Etats Membres.
 
 4
 PP-98
@@ -98,34 +96,29 @@ Elections et questions connexes
 
 Le Conseil
 7
-1. Sauf en cas de vacance se produisant dans les conditions
-PP-98 spécifiées aux numéros 10 à 12 ci-dessous, les Etats Membres
-élus au Conseil remplissent leur mandat jusqu’à la date à
-laquelle un nouveau Conseil est élu. Ils sont rééligibles.
+1. Sauf en cas de vacance se produisant dans les conditions spécifiées aux
+PP-98 numéros 10 à 12 ci-dessous, les Etats Membres élus au Conseil remplissent
+leur mandat jusqu’à la date à laquelle un nouveau Conseil est élu. Ils sont
+rééligibles.
 8
 2. 1)
 PP-98
 
-Si, entre deux Conférences de plénipotentiaires, une
-vacance se produit au sein du Conseil, le siège revient
-de droit à l’Etat Membre qui a obtenu, lors du dernier
-scrutin, le plus grand nombre de suffrages parmi les
-Etats Membres qui font partie de la même région et
+Si, entre deux Conférences de plénipotentiaires, une vacance se
+produit au sein du Conseil, le siège revient de droit à l’Etat Membre
+qui a obtenu, lors du dernier scrutin, le plus grand nombre de suffrages parmi les Etats Membres qui font partie de la même région et
 dont la candidature n’a pas été retenue.
 
 9
 PP-98
 
-Quand, pour une raison quelconque, un siège vacant ne
-peut être pourvu en respectant la procédure indiquée au
-numéro 8 ci-dessus, le président du Conseil invite les
-autres Etats Membres de la région à poser leur candidature dans le délai d’un mois à compter de la date d’appel
-à candidature. A la fin de cette période, le président du
-Conseil invite les Etats Membres à élire le nouvel Etat
-Membre du Conseil. L’élection a lieu à bulletin secret
-par correspondance. La même majorité que celle indiquée ci-dessus est requise. Le nouvel Etat Membre du
-Conseil conserve son poste jusqu’à l’élection du nouveau Conseil par la Conférence de plénipotentiaires
-compétente suivante.
+Quand, pour une raison quelconque, un siège vacant ne peut être pourvu en respectant la procédure indiquée au numéro 8 ci-dessus, le président du Conseil invite les autres Etats Membres de la région à poser
+leur candidature dans le délai d’un mois à compter de la date d’appel à
+candidature. A la fin de cette période, le président du Conseil invite les
+Etats Membres à élire le nouvel Etat Membre du Conseil. L’élection a
+lieu à bulletin secret par correspondance. La même majorité que celle
+indiquée ci-dessus est requise. Le nouvel Etat Membre du Conseil
+conserve son poste jusqu’à l’élection du nouveau Conseil par la Conférence de plénipotentiaires compétente suivante.
 
 10
 
@@ -138,146 +131,128 @@ PP-02
 
 a)
 
-lorsqu’un Etat Membre du Conseil ne s’est pas fait représenter à deux sessions ordinaires consécutives du
-Conseil;
+lorsqu’un Etat Membre du Conseil ne s’est pas fait représenter à
+deux sessions ordinaires consécutives du Conseil;
 
 12
 PP-98
 
 b)
 
-lorsqu’un Etat Membre se démet de ses fonctions
-d’Etat Membre du Conseil.
+lorsqu’un Etat Membre se démet de ses fonctions d’Etat Membre du
+Conseil.
 
 Fonctionnaires élus
 13
-1. Le Secrétaire général, le Vice-Secrétaire général et les
-PP-06 directeurs des Bureaux prennent leurs fonctions à la date fixée
-par la Conférence de plénipotentiaires au moment de leur
-élection. Ils restent normalement en fonction jusqu’à la date
-fixée par la Conférence de plénipotentiaires suivante et ne sont
-rééligibles qu’une fois au même emploi. Le terme rééligible
-signifie qu’il n’est possible d’effectuer qu’un second mandat,
-que celui-ci soit consécutif ou non au premier.
+1. Le Secrétaire général, le Vice-Secrétaire général et les directeurs des
+PP-06 Bureaux prennent leurs fonctions à la date fixée par la Conférence de plénipotentiaires au moment de leur élection. Ils restent normalement en fonction
+jusqu’à la date fixée par la Conférence de plénipotentiaires suivante et ne
+sont rééligibles qu’une fois au même emploi. Le terme rééligible signifie
+qu’il n’est possible d’effectuer qu’un second mandat, que celui-ci soit
+consécutif ou non au premier.
+14
 
 2
+
+2. Si l’emploi de Secrétaire général devient vacant, le Vice-Secrétaire
+général succède au Secrétaire général dans son emploi, qu’il conserve jusqu’à la date fixée par la Conférence de plénipotentiaires au cours de sa
+réunion suivante. Lorsque, dans ces conditions, le Vice-Secrétaire général
+succède au Secrétaire général dans son emploi, le poste de Vice-Secrétaire
+général est considéré comme étant devenu vacant à la même date et les
+dispositions du numéro 15 ci-dessous s’appliquent.
 
 Convention modifiée de l’Union internationale des télécommunications.
 Antalya 2006
 
-14
-
-2. Si l’emploi de Secrétaire général devient vacant, le ViceSecrétaire général succède au Secrétaire général dans son
-emploi, qu’il conserve jusqu’à la date fixée par la Conférence
-de plénipotentiaires au cours de sa réunion suivante. Lorsque,
-dans
-ces
-conditions,
-le
-Vice-Secrétaire
-général
-succède au Secrétaire général dans son emploi, le poste de
-Vice-Secrétaire général est considéré comme étant devenu
-vacant à la même date et les dispositions du numéro 15 cidessous s’appliquent.
+0.784.022
 
 15
 
-3. Si l’emploi de Vice-Secrétaire général devient vacant à une
-date antérieure de plus de 180 jours à celle qui a été fixée pour
-le commencement de la prochaine Conférence de plénipotentiaires, le Conseil nomme un successeur pour la durée du
-mandat restant à courir.
+3. Si l’emploi de Vice-Secrétaire général devient vacant à une date antérieure de plus de 180 jours à celle qui a été fixée pour le commencement de la
+prochaine Conférence de plénipotentiaires, le Conseil nomme un successeur
+pour la durée du mandat restant à courir.
 
 16
 
-4. Si les emplois de Secrétaire général et de Vice-Secrétaire
-général deviennent vacants simultanément, le directeur qui a
-été le plus longtemps en service exerce les fonctions de Secrétaire général pendant une durée ne dépassant pas 90 jours. Le
-Conseil nomme un Secrétaire général et, si les emplois sont
-devenus vacants à une date antérieure de plus de 180 jours à
-celle qui a été fixée pour le commencement de la prochaine
-Conférence de plénipotentiaires, il nomme également un ViceSecrétaire général. Un fonctionnaire ainsi nommé par le
-Conseil reste en service pour la durée restant à courir du mandat de son prédécesseur.
+4. Si les emplois de Secrétaire général et de Vice-Secrétaire général deviennent vacants simultanément, le directeur qui a été le plus longtemps en
+service exerce les fonctions de Secrétaire général pendant une durée ne
+dépassant pas 90 jours. Le Conseil nomme un Secrétaire général et, si les
+emplois sont devenus vacants à une date antérieure de plus de 180 jours à
+celle qui a été fixée pour le commencement de la prochaine Conférence de
+plénipotentiaires, il nomme également un Vice-Secrétaire général. Un fonctionnaire ainsi nommé par le Conseil reste en service pour la durée restant à
+courir du mandat de son prédécesseur.
 
 17
 
-5. Si le poste d’un directeur se trouve inopinément vacant, le
-Secrétaire général prend les mesures nécessaires pour que les
-fonctions du directeur soient assurées en attendant que le
-Conseil désigne un nouveau directeur à sa prochaine session
-ordinaire tenue après la date à laquelle la vacance s’est produite. Un directeur ainsi nommé reste en fonction jusqu’à la date
-fixée par la Conférence de plénipotentiaires suivante.
+5. Si le poste d’un directeur se trouve inopinément vacant, le Secrétaire
+général prend les mesures nécessaires pour que les fonctions du directeur
+soient assurées en attendant que le Conseil désigne un nouveau directeur à sa
+prochaine session ordinaire tenue après la date à laquelle la vacance s’est
+produite. Un directeur ainsi nommé reste en fonction jusqu’à la date fixée
+par la Conférence de plénipotentiaires suivante.
 
 18
 
-6. Le Conseil procède à la désignation d’un titulaire au poste
-devenu vacant de Secrétaire général ou de Vice-Secrétaire
-général, sous réserve des dispositions pertinentes énoncées à
-l’art. 27 de la Constitution, dans la situation visée aux dispositions pertinentes du présent article et cela au cours d’une de
-ses sessions ordinaires si la vacance s’est produite dans les 90
-jours qui précèdent cette session, ou bien au cours d’une
-session convoquée par son président dans les périodes prévues
-dans ces dispositions.
+6. Le Conseil procède à la désignation d’un titulaire au poste devenu vacant
+de Secrétaire général ou de Vice-Secrétaire général, sous réserve des dispositions pertinentes énoncées à l’art. 27 de la Constitution, dans la situation
+visée aux dispositions pertinentes du présent article et cela au cours d’une de
+ses sessions ordinaires si la vacance s’est produite dans les 90 jours qui
+précèdent cette session, ou bien au cours d’une session convoquée par son
+président dans les périodes prévues dans ces dispositions.
 
 19
 
-7. La période de service d’un fonctionnaire qui a été nommé à
-un poste de fonctionnaire élu conformément aux conditions
-prescrites aux numéros 14 à 18 ci-dessus n’empêche pas ledit
+7. La période de service d’un fonctionnaire qui a été nommé à un poste de
+fonctionnaire élu conformément aux conditions prescrites aux numéros 14
+à 18 ci-dessus n’empêche pas ledit fonctionnaire de faire acte de candidature
+à l’élection ou à la réélection à ce poste.
+Membres du Comité du Règlement des radiocommunications
 
-0.784.022
-
-3
+20
+1. Les membres du Comité du Règlement des radiocommunications prenPP-06 nent leurs fonctions aux dates fixées par la Conférence de plénipotentiaires
+au moment de leur élection. Ils restent en fonction jusqu’aux dates fixées par
+la Conférence de plénipotentiaires suivante, et ne sont rééligibles qu’une
+fois. Le terme rééligible signifie qu’il n’est possible d’effectuer qu’un second mandat, que celui-ci soit consécutif ou non au premier.
+21
+2. Si, dans l’intervalle qui sépare deux Conférences de plénipotentiaires, un
+PP-02 membre du Comité démissionne ou vient à être empêché d’exercer ses
+fonctions, le Secrétaire général, après consultation du directeur du Bureau
+des radiocommunications, invite les Etats Membres qui font partie de la
+région intéressée à proposer des candidats pour l’élection d’un remplaçant
+par le Conseil lors de sa session suivante. Cependant, si la vacance se pro3
 
 0.784.022
 
 Télécommunications
 
-fonctionnaire de faire acte de candidature à l’élection ou à la
-réélection à ce poste.
-Membres du Comité du Règlement des radiocommunications
-20
-1. Les membres du Comité du Règlement des radiocommuniPP-06 cations prennent leurs fonctions aux dates fixées par la Conférence de plénipotentiaires au moment de leur élection. Ils
-restent en fonction jusqu’aux dates fixées par la Conférence de
-plénipotentiaires suivante, et ne sont rééligibles qu’une fois.
-Le terme rééligible signifie qu’il n’est possible d’effectuer
-qu’un second mandat, que celui-ci soit consécutif ou non au
-premier.
-21
-2. Si, dans l’intervalle qui sépare deux Conférences de pléniPP-02 potentiaires, un membre du Comité démissionne ou vient à
-être empêché d’exercer ses fonctions, le Secrétaire général,
-après consultation du directeur du Bureau des radiocommunications, invite les Etats Membres qui font partie de la région
-intéressée à proposer des candidats pour l’élection d’un remplaçant par le Conseil lors de sa session suivante. Cependant,
-si la vacance se produit plus de 90 jours avant une session du
-Conseil ou après la session du Conseil qui précède la Conférence de plénipotentiaires suivante, l’Etat Membre concerné
-désigne, aussitôt que possible et dans les 90 jours, un autre
-ressortissant comme remplaçant, lequel restera en fonction,
-selon le cas, jusqu’à l’entrée en fonction du nouveau membre
-élu par le Conseil ou jusqu’à l’entrée en fonction des nouveaux
-membres du Comité élus par la Conférence de plénipotentiaires suivante. Le remplaçant pourra être présenté comme candidat à l’élection par le Conseil ou par la Conférence de plénipotentiaires, selon le cas.
+duit plus de 90 jours avant une session du Conseil ou après la session du
+Conseil qui précède la Conférence de plénipotentiaires suivante, l’Etat
+Membre concerné désigne, aussitôt que possible et dans les 90 jours, un
+autre ressortissant comme remplaçant, lequel restera en fonction, selon le
+cas, jusqu’à l’entrée en fonction du nouveau membre élu par le Conseil ou
+jusqu’à l’entrée en fonction des nouveaux membres du Comité élus par la
+Conférence de plénipotentiaires suivante. Le remplaçant pourra être présenté
+comme candidat à l’élection par le Conseil ou par la Conférence de plénipotentiaires, selon le cas.
 22
-3. Un membre du Comité du Règlement des radiocommunicaPP-02 tions est réputé ne plus être en mesure d’exercer ses fonctions
-lorsqu’il a été absent trois fois consécutives des réunions du
-Comité. Le Secrétaire général, après consultation du président
-du Comité, du membre du Comité et de l’Etat Membre
-concerné, déclare qu’un poste se trouve vacant au Comité et
-prend les dispositions prévues au numéro 21 ci-dessus.
+3. Un membre du Comité du Règlement des radiocommunications est
+PP-02 réputé ne plus être en mesure d’exercer ses fonctions lorsqu’il a été absent
+trois fois consécutives des réunions du Comité. Le Secrétaire général, après
+consultation du président du Comité, du membre du Comité et de l’Etat
+Membre concerné, déclare qu’un poste se trouve vacant au Comité et prend
+les dispositions prévues au numéro 21 ci-dessus.
 PP-98 Art. 3
 
 Autres conférences et assemblées
 
 23
-1. Conformément aux dispositions pertinentes de la ConstituPP-98 tion, les conférences et assemblées mondiales de l’Union ciaprès sont normalement convoquées dans l’intervalle qui
-sépare deux Conférences de plénipotentiaires:
+1. Conformément aux dispositions pertinentes de la Constitution, les conféPP-98 rences et assemblées mondiales de l’Union ci-après sont normalement
+convoquées dans l’intervalle qui sépare deux Conférences de plénipotentiaires:
 24
 PP-98
-4
 
 a)
 
 une ou deux conférences mondiales des radiocommunications;
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
 
 25
 PP-98
@@ -301,8 +276,8 @@ une ou deux assemblées des radiocommunications.
 
 28
 
-2. A titre exceptionnel dans la période comprise entre deux
-Conférences de plénipotentiaires:
+2. A titre exceptionnel dans la période comprise entre deux Conférences de
+plénipotentiaires:
 
 29
 PP-98
@@ -316,11 +291,10 @@ PP-98
 
 –
 
-une assemblée mondiale de normalisation des télécommunications additionnelle peut être convoquée.
+une assemblée mondiale de normalisation des télécommunications
+additionnelle peut être convoquée.
 
 31
-
-0.784.022
 
 3. Ces mesures sont prises:
 
@@ -335,20 +309,23 @@ PP-98
 
 b)
 
-sur recommandation de la conférence ou assemblée
-mondiale précédente du Secteur concerné, sous réserve
-d’approbation par le Conseil; dans le cas de
-l’assemblée des radiocommunications, la recommandation de l’assemblée est transmise à la conférence
-mondiale des radiocommunications suivante pour
-commentaires à l’intention du Conseil.
+sur recommandation de la conférence ou assemblée mondiale précédente du Secteur concerné, sous réserve d’approbation par le
+Conseil; dans le cas de l’assemblée des radiocommunications, la recommandation de l’assemblée est transmise à la conférence mondiale des radiocommunications suivante pour commentaires à
 
+4
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
+l’intention du Conseil.
 34
 PP-98
 
 c)
 
-à la demande d’au moins un quart des Etats Membres,
-adressée individuellement au Secrétaire général;
+à la demande d’au moins un quart des Etats Membres, adressée individuellement au Secrétaire général;
 
 35
 
@@ -358,8 +335,7 @@ ou sur proposition du Conseil.
 
 36
 
-4. Une conférence régionale des radiocommunications est
-convoquée:
+4. Une conférence régionale des radiocommunications est convoquée:
 
 37
 
@@ -371,17 +347,17 @@ sur décision d’une Conférence de plénipotentiaires;
 
 b)
 
-sur recommandation d’une conférence mondiale ou
-régionale des radiocommunications précédente, sous
-réserve d’approbation par le Conseil;
+sur recommandation d’une conférence mondiale ou régionale des
+radiocommunications précédente, sous réserve d’approbation par le
+Conseil;
 
 39
 PP-98
 
 c)
 
-à la demande d’au moins un quart des Etats Membres
-appartenant à la région intéressée, adressée individuellement au Secrétaire général;
+à la demande d’au moins un quart des Etats Membres appartenant à
+la région intéressée, adressée individuellement au Secrétaire général;
 
 40
 
@@ -393,50 +369,39 @@ ou sur proposition du Conseil.
 5. 1)
 PP-98
 
-Le lieu précis et les dates exactes d’une conférence
-mondiale ou régionale ou d’une assemblée d’un Secteur peuvent être fixés par une Conférence de plénipotentiaires.
-
-5
-
-0.784.022
+Le lieu précis et les dates exactes d’une conférence mondiale ou
+régionale ou d’une assemblée d’un Secteur peuvent être fixés par
+une Conférence de plénipotentiaires.
 
 42
 PP-98
 
-43
-
-Télécommunications
-
 2)
 
-En l’absence de décision sur ce sujet, le lieu précis et
-les dates exactes sont déterminés par le Conseil avec
-l’accord de la majorité des Etats Membres s’il s’agit
-d’une conférence mondiale ou d’une assemblée d’un
-Secteur, et de la majorité des Etats Membres appartenant à la région intéressée s’il s’agit d’une conférence
-régionale; dans les deux cas, les dispositions du numéro 47 ci-dessous s’appliquent.
+En l’absence de décision sur ce sujet, le lieu précis et les dates exactes sont déterminés par le Conseil avec l’accord de la majorité des
+Etats Membres s’il s’agit d’une conférence mondiale ou d’une assemblée d’un Secteur, et de la majorité des Etats Membres appartenant à la région intéressée s’il s’agit d’une conférence régionale;
+dans les deux cas, les dispositions du numéro 47 ci-dessous
+s’appliquent.
 
 6. 1)
 
-Le lieu précis et les dates exactes d’une conférence ou
-d’une assemblée peuvent être changés:
-a) à la demande d’au moins un quart des Etats
-Membres s’il s’agit d’une conférence mondiale ou
-d’une assemblée d’un Secteur, ou d’un quart des
-Etats Membres appartenant à la région intéressée
-s’il s’agit d’une conférence régionale. Les demandes sont adressées individuellement au Secrétaire général qui en saisit le Conseil aux fins
-d’approbation;
+Le lieu précis et les dates exactes d’une conférence ou d’une assemblée peuvent être changés:
+a) à la demande d’au moins un quart des Etats Membres s’il s’agit
+d’une conférence mondiale ou d’une assemblée d’un Secteur,
+ou d’un quart des Etats Membres appartenant à la région intéressée s’il s’agit d’une conférence régionale. Les demandes sont
+adressées individuellement au Secrétaire général qui en saisit le
+Conseil aux fins d’approbation;
 b) ou sur proposition du Conseil.
 
 2)
 
-Dans les cas visés aux numéros 44 et 45 ci-dessus, les
-modifications proposées ne sont définitivement adoptées qu’avec l’accord de la majorité des Etats Membres
-s’il s’agit d’une conférence mondiale ou d’une assemblée d’un Secteur, ou de la majorité des Etats Membres
-appartenant à la région considérée s’il s’agit d’une
-conférence régionale, sous réserve des dispositions du
-numéro 47 ci-dessous.
+Dans les cas visés aux numéros 44 et 45 ci-dessus, les modifications
+proposées ne sont définitivement adoptées qu’avec l’accord de la
+majorité des Etats Membres s’il s’agit d’une conférence mondiale ou
+d’une assemblée d’un Secteur, ou de la majorité des Etats Membres
+appartenant à la région considérée s’il s’agit d’une conférence régionale, sous réserve des dispositions du numéro 47 ci-dessous.
 
+43
 44
 PP-98
 
@@ -445,39 +410,31 @@ PP-98
 PP-98
 
 47
-7. Dans les consultations visées aux numéros 42, 46, 118, 123
-PP-98 et 138 de la présente Convention et aux numéros 26, 28, 29, 31
-PP-02 et 36 des Règles générales régissant les conférences, assemblées et réunions de l’Union, les Etats Membres qui n’ont pas
-répondu dans le délai fixé par le Conseil sont considérés
-comme n’ayant pas participé à ces consultations et en conséquence ne sont pas pris en considération dans le calcul de la
-majorité. Si le nombre des réponses reçues ne dépasse pas la
-moitié du nombre des Etats Membres consultés, on procède à
-une nouvelle consultation dont le résultat est déterminant quel
-que soit le nombre de suffrages exprimés.
+7. Dans les consultations visées aux numéros 42, 46, 118, 123 et 138 de la
+PP-98 présente Convention et aux numéros 26, 28, 29, 31 et 36 des Règles généraPP-02 les régissant les conférences, assemblées et réunions de l’Union, les Etats
+Membres qui n’ont pas répondu dans le délai fixé par le Conseil sont consi5
+
+0.784.022
+
+Télécommunications
+
+dérés comme n’ayant pas participé à ces consultations et en conséquence ne
+sont pas pris en considération dans le calcul de la majorité. Si le nombre des
+réponses reçues ne dépasse pas la moitié du nombre des Etats Membres
+consultés, on procède à une nouvelle consultation dont le résultat est déterminant quel que soit le nombre de suffrages exprimés.
 48
 
 8. 1)
 
-Les conférences mondiales des télécommunications
-internationales sont convoquées sur décision de la
-Conférence de plénipotentiaires.
+Les conférences mondiales des télécommunications internationales
+sont convoquées sur décision de la Conférence de plénipotentiaires.
 
 49
 
 2)
 
-Les dispositions concernant la convocation d’une
-conférence mondiale des radiocommunications,
-l’adoption de son ordre du jour et les conditions de
-
-6
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
-
-participation s’appliquent également, selon qu’il
+Les dispositions concernant la convocation d’une conférence mondiale des radiocommunications, l’adoption de son ordre du jour et les
+conditions de participation s’appliquent également, selon qu’il
 convient, aux conférences mondiales des télécommunications internationales.
 
 Section 2
@@ -540,21 +497,21 @@ rééligibles. Le vice-président remplace le président en l’absence de ce de
 56
 5. Dans la mesure du possible, la personne désignée par un Etat Membre du
 PP-98 Conseil pour siéger au Conseil est un fonctionnaire de son administration
-des télécommunications ou est directement responsable devant cette administration ou en son nom; cette personne doit être qualifiée en raison de son
+des télécommunications ou est directement responsable devant cette admi6
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
+nistration ou en son nom; cette personne doit être qualifiée en raison de son
 expérience des services de télécommunication.
 57
 6. Seuls les frais de voyage, de subsistance et d’assurance engagés par le
 PP-98 représentant de chacun des Etats Membres du Conseil appartenant à la
 PP-02 catégorie des pays en développement, dont la liste est établie par le Programme des Nations Unies pour le développement, pour exercer ses fonctions aux sessions du Conseil, sont à la charge de l’Union.
 58
-
 Abrogé
-7
-
-0.784.022
-
-Télécommunications
-
 PP-06
 59
 
@@ -592,15 +549,26 @@ Membres des Secteurs en conséquence.
 PP-02
 62
 
-11. Le Conseil supervise, dans l’intervalle qui sépare les Conférences de
-plénipotentiaires, la gestion et l’administration globales de l’Union. Le
-Conseil, en particulier:
-
 62A
 PP-02
 
+11. Le Conseil supervise, dans l’intervalle qui sépare les Conférences de
+plénipotentiaires, la gestion et l’administration globales de l’Union. Le
+Conseil, en particulier:
 1)
 
+reçoit et examine les données concrètes pour la planification stratégique qui sont fournies par le Secrétaire général comme indiqué au
+numéro 74A de la Constitution et, au cours de l’avant-dernière session ordinaire du Conseil avant la Conférence de plénipotentiaires
+suivante, commence l’élaboration d’un projet de nouveau plan stratégique pour l’Union, en s’appuyant sur les contributions des Etats
+Membres et des Membres des Secteurs, ainsi que celles des groupes
+7
+
+0.784.022
+
+Télécommunications
+
+consultatifs des Secteurs, et établit un projet de nouveau plan stratégique coordonné quatre mois au plus tard avant la Conférence de
+plénipotentiaires;
 62B
 PP-02
 
@@ -610,24 +578,10 @@ PP-02
 
 1ter) approuve et révise le Statut du personnel et le Règlement financier
 de l’Union et les autres règlements qu’il juge nécessaires en tenant
-
-8
-
-reçoit et examine les données concrètes pour la planification stratégique qui sont fournies par le Secrétaire général comme indiqué au
-numéro 74A de la Constitution et, au cours de l’avant-dernière session ordinaire du Conseil avant la Conférence de plénipotentiaires
-suivante, commence l’élaboration d’un projet de nouveau plan stratégique pour l’Union, en s’appuyant sur les contributions des Etats
-Membres et des Membres des Secteurs, ainsi que celles des groupes
-consultatifs des Secteurs, et établit un projet de nouveau plan stratégique coordonné quatre mois au plus tard avant la Conférence de
-plénipotentiaires;
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
-
 compte de la pratique courante de l’Organisation des Nations Unies
 et des institutions spécialisées qui appliquent le régime commun des
 traitements, indemnités et pensions;
+
 64
 
 2)
@@ -673,17 +627,6 @@ examine et arrête les plans pluriannuels relatifs aux postes de travail
 et au personnel ainsi qu’aux programmes de développement des ressources humaines de l’Union et fournit des orientations en ce qui
 concerne les effectifs de l’Union, qu’il s’agisse du niveau ou de la
 structure de ces effectifs, en tenant compte des directives générales
-de la Conférence de plénipotentiaires et des dispositions pertinentes
-de l’art. 27 de la Constitution;
-
-72
-
-6)
-
-ajuste, s’il est nécessaire, les contributions de l’Union et du personnel à la Caisse commune des pensions du personnel des Nations
-Unies conformément aux Statut et Règlement de cette Caisse ainsi
-que les indemnités de cherté de vie à accorder aux bénéficiaires de la
-Caisse d’assurance du personnel de l’Union, selon la pratique de celle-ci;
 
 65
 
@@ -693,11 +636,23 @@ Caisse d’assurance du personnel de l’Union, selon la pratique de celle-ci;
 
 68
 
-9
+8
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 0.784.022
 
-Télécommunications
+de la Conférence de plénipotentiaires et des dispositions pertinentes
+de l’art. 27 de la Constitution;
+72
+
+6)
+
+ajuste, s’il est nécessaire, les contributions de l’Union et du personnel à la Caisse commune des pensions du personnel des Nations
+Unies conformément aux Statut et Règlement de cette Caisse ainsi
+que les indemnités de cherté de vie à accorder aux bénéficiaires de la
+Caisse d’assurance du personnel de l’Union, selon la pratique de celle-ci;
 
 73
 PP-98
@@ -753,21 +708,19 @@ conférences et qui ont des répercussions financières;
 78
 
 12) dans les limites prescrites par la Constitution, la présente Convention
-et les Règlements administratifs, prend toutes les autres mesures jugées nécessaires au bon fonctionnement de l’Union;
+9
 
+0.784.022
+
+Télécommunications
+
+et les Règlements administratifs, prend toutes les autres mesures jugées nécessaires au bon fonctionnement de l’Union;
 79
 PP-98
 PP-02
 
 13) prend toutes les dispositions nécessaires, après accord de la majorité
 des Etats Membres, pour résoudre à titre provisoire les cas non prévus dans la Constitution, dans la présente Convention et dans les Règlements administratifs, pour la solution desquels il n’est plus possible d’attendre la conférence compétente suivante;
-
-10
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
 
 80
 PP-94
@@ -825,6 +778,13 @@ au Conseil un rapport faisant état de l’évolution de l’environnement
 des télécommunications depuis la dernière Conférence de plénipotentiaires et contenant des recommandations relatives à la politique et à la stratégie futures de l’Union, ainsi qu’une évaluation de
 leurs répercussions financières;
 
+10
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 86A
 PP-98
 
@@ -834,14 +794,6 @@ en œuvre pour examen par le Conseil.
 87
 
 d)
-
-organise le travail du Secrétariat général et nomme le personnel de
-ce Secrétariat, en se conformant aux directives données par la Conférence de plénipotentiaires et aux règlements établis par le Conseil;
-11
-
-0.784.022
-
-Télécommunications
 
 87A
 PP-98
@@ -911,8 +863,17 @@ l)
 
 assure le travail de secrétariat approprié qui précède et qui suit les
 conférences de l’Union, en tenant compte des responsabilités de
-chaque Secteur;
 
+organise le travail du Secrétariat général et nomme le personnel de
+ce Secrétariat, en se conformant aux directives données par la Conférence de plénipotentiaires et aux règlements établis par le Conseil;
+
+11
+
+0.784.022
+
+Télécommunications
+
+chaque Secteur;
 96
 PP-06
 
@@ -920,13 +881,6 @@ m) prépare des recommandations pour la première réunion des chefs de
 délégation mentionnée au numéro 49 des Règles générales régissant
 les conférences, assemblées et réunions de l’Union, en tenant compte
 des résultats des consultations régionales éventuelles;
-
-12
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
 
 97
 
@@ -982,6 +936,13 @@ gestion financière conformément aux dispositions du Règlement financier et le
 un compte récapitulatif sont établis et soumis à la Conférence de
 plénipotentiaires suivante aux fins d’examen et d’approbation définitive;
 
+12
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 102
 PP-98
 
@@ -991,14 +952,8 @@ avec l’aide du Comité de coordination, établit un rapport annuel sur
 l’activité de l’Union transmis, après approbation du Conseil, à tous
 les Etats Membres;
 
-13
-
-0.784.022
-
 102A
 PP-98
-
-Télécommunications
 
 sbis) gère les arrangements spéciaux mentionnés au numéro 76A de la
 Constitution, le coût de cette gestion devant être supporté par les signataires de ces arrangements d’une manière établie par accord entre
@@ -1063,16 +1018,17 @@ l’examen du Conseil à sa session suivante.
 
 3. Le président convoque le Comité au moins une fois par mois; le Comité
 peut également se réunir en cas de besoin, à la demande de deux de ses
-membres.
+13
 
+0.784.022
+
+Télécommunications
+
+membres.
 111
 4. Un rapport sur les travaux du Comité de coordination est établi et mis à la
 PP-02 disposition des Etats Membres.
 PP-06
-14
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
 
 Section 5
 
@@ -1081,8 +1037,6 @@ Secteur des radiocommunications
 Art. 7
 
 Conférences mondiales des radiocommunications
-
-0.784.022
 
 112
 
@@ -1134,9 +1088,6 @@ b) ou sur proposition du Conseil.
 2)
 
 Les projets de modification de l’ordre du jour d’une conférence
-mondiale des radiocommunications ne sont définitivement adoptés
-qu’avec l’accord de la majorité des Etats Membres, sous réserve des
-dispositions du numéro 47 de la présente Convention.
 
 114
 115
@@ -1148,16 +1099,21 @@ PP-98
 PP-98
 122
 123
+14
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
 PP-98
 
 124
 
-4. En outre, la conférence:
-15
-
 0.784.022
 
-Télécommunications
+mondiale des radiocommunications ne sont définitivement adoptés
+qu’avec l’accord de la majorité des Etats Membres, sous réserve des
+dispositions du numéro 47 de la présente Convention.
+4. En outre, la conférence:
 
 125
 
@@ -1233,17 +1189,15 @@ mener à bien;
 3)
 
 décide, au vu du programme de travail approuvé dont il est question
-au numéro 132 ci-dessus, s’il y a lieu de maintenir ou de dissoudre
-les commissions d’études ou d’en créer de nouvelles, et attribue à
-chacune les questions à étudier;
-
-16
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+15
 
 0.784.022
 
+Télécommunications
+
+au numéro 132 ci-dessus, s’il y a lieu de maintenir ou de dissoudre
+les commissions d’études ou d’en créer de nouvelles, et attribue à
+chacune les questions à étudier;
 134
 
 4)
@@ -1305,22 +1259,22 @@ que ces directives ne soient pas contraires aux intérêts d’autres régions.
 Seules les questions inscrites à son ordre du jour peuvent y être débattues.
 Les dispositions des numéros 118 à 123 de la présente Convention s’appliquent aux conférences régionales des radiocommunications, mais uniquement en ce qui concerne les Etats Membres de la région concernée.
 Art. 10
-
-Comité du Règlement des radiocommunications
-
 139
 Abrogé
 PP-98
-140
-2. Outre les fonctions énoncées à l’art. 14 de la Constitution, le Comité:
-PP-02
 
-17
+16
+
+Comité du Règlement des radiocommunications
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 0.784.022
 
-Télécommunications
-
+140
+2. Outre les fonctions énoncées à l’art. 14 de la Constitution, le Comité:
+PP-02
 1)
 
 examine les rapports du Directeur du Bureau des radiocommunications concernant l’étude, à la demande d’une ou de plusieurs des
@@ -1373,17 +1327,15 @@ PP-02
 2)
 
 Le Comité tient normalement quatre réunions par an au plus, d’une
-durée de cinq jours au plus, généralement au siège de l’Union, réunions au cours desquelles au moins les deux tiers de ses membres
-doivent être présents. Il peut s’acquitter de ses tâches à l’aide de
-moyens modernes de communication. S’il le juge nécessaire et selon
-
-18
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+durée de cinq jours au plus, généralement au siège de l’Union, ré17
 
 0.784.022
 
+Télécommunications
+
+unions au cours desquelles au moins les deux tiers de ses membres
+doivent être présents. Il peut s’acquitter de ses tâches à l’aide de
+moyens modernes de communication. S’il le juge nécessaire et selon
 les questions à examiner, le Comité peut tenir davantage de réunions
 et, à titre exceptionnel, les réunions peuvent durer jusqu’à deux semaines.
 146
@@ -1449,7 +1401,6 @@ détresse et à la sécurité.
 En règle générale, ces études ne portent pas sur des questions d’ordre
 économique, mais dans les cas où elles supposent des comparaisons
 entre plusieurs solutions techniques ou opérationnelles, les facteurs
-économiques peuvent être pris en considération.
 
 152
 153
@@ -1457,12 +1408,14 @@ entre plusieurs solutions techniques ou opérationnelles, les facteurs
 155
 PP-98
 
-19
+18
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 0.784.022
 
-Télécommunications
-
+économiques peuvent être pris en considération.
 156
 
 3. Les commissions d’études des radiocommunications effectuent aussi les
@@ -1513,15 +1466,14 @@ PP-98 Art. 11A
 
 Groupe consultatif des radiocommunications
 
-160A 1. Le Groupe consultatif des radiocommunications est ouvert à la participaPP-98 tion des représentants des administrations des Etats Membres et des repréPP-02 sentants des Membres du Secteur ainsi que des présidents des commissions
-d’études et autres groupes; il agit par l’intermédiaire du directeur.
-20
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+160A 1. Le Groupe consultatif des radiocommunications est ouvert à la participaPP-98 tion des représentants des administrations des Etats Membres et des repré19
 
 0.784.022
 
+Télécommunications
+
+PP-02 sentants des Membres du Secteur ainsi que des présidents des commissions
+d’études et autres groupes; il agit par l’intermédiaire du directeur.
 160B 2. Le Groupe consultatif des radiocommunications:
 PP-98
 160C
@@ -1605,16 +1557,14 @@ sont complétées par les fonctions spécifiées dans des dispositions du Règle
 2. En particulier, le directeur,
 
 163
+20
 
 1)
 
 s’agissant des conférences des radiocommunications:
 
-21
-
-0.784.022
-
-Télécommunications
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 164
 PP-98
@@ -1644,9 +1594,9 @@ PP-02
 
 172
 
-22
-
 2)
+
+0.784.022
 
 coordonne les travaux préparatoires des commissions d’études
 et autres groupes et du Bureau, communique aux Etats Membres et aux Membres du Secteur les résultats de ces travaux, recueille leurs commentaires et soumet un rapport de synthèse à
@@ -1680,10 +1630,11 @@ méthodiques des assignations de fréquence et, le cas échéant,
 des caractéristiques orbitales associées et tient à jour le Fichier
 de référence international des fréquences; révise les inscriptions
 contenues dans ce Fichier, en vue de modifier ou d’éliminer,
-selon le cas, les inscriptions qui ne reflètent pas l’utilisation ré-
+selon le cas, les inscriptions qui ne reflètent pas l’utilisation ré21
 
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+0.784.022
+
+Télécommunications
 
 173
 
@@ -1692,8 +1643,6 @@ f)
 174
 
 g)
-
-0.784.022
 
 elle du spectre des fréquences, en accord avec l’administration
 concernée;
@@ -1738,6 +1687,8 @@ PP-06
 PP-98
 PP-02
 
+22
+
 coordonne les travaux des commissions d’études des radiocommunications et autres groupes et est responsable de l’organisation de
 ces travaux;
 
@@ -1764,11 +1715,8 @@ Secteur pendant la période suivant la précédente conférence est
 soumis au Conseil et, pour information, aux Etats Membres et
 aux Membres du Secteur;
 
-23
-
-0.784.022
-
-Télécommunications
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 181
 
@@ -1779,6 +1727,8 @@ PP-98
 PP-02
 
 f)
+
+0.784.022
 
 établit un budget estimatif fondé sur les coûts correspondant
 aux besoins du Secteur des radiocommunications et le transmet
@@ -1825,21 +1775,22 @@ une autre conférence ou par le Conseil.
 PP-98 l’assemblée:
 187
 PP-98
-PP-02
-24
 
 a)
 
 examine les rapports établis par les commissions d’études conformément aux dispositions du numéro 194 de la présente Convention,
-approuve, modifie ou rejette les projets de recommandation que
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+23
 
 0.784.022
 
+Télécommunications
+
+PP-02
+
+approuve, modifie ou rejette les projets de recommandation que
 contiennent ces rapports et examine les rapports établis par le Groupe consultatif de la normalisation des télécommunications conformément aux dispositions des numéros 197H et 197I de la présente
 Convention;
+
 188
 
 b)
@@ -1899,32 +1850,37 @@ PP-02 a lieu ou, lorsque cette réunion se tient au siège de l’Union, par un 
 élu par l’assemblée elle-même; le président est assisté de vice-présidents
 élus par l’assemblée.
 Art. 14
+
+Commissions d’études de la normalisation
+des télécommunications
+
 192
 1. 1)
 PP-98
 
-Commissions d’études de la normalisation
-des télécommunications
 Les commissions d’études de la normalisation des télécommunications étudient des Questions adoptées conformément à une procédure établie par l’assemblée mondiale de normalisation des télécommunications et rédigent des projets de recommandation qui
 doivent être adoptés conformément à la procédure énoncée aux numéros 246A à 247 de la présente Convention.
-25
-
-0.784.022
-
-Télécommunications
 
 193
 
+Sous réserve des dispositions du numéro 195 ci-dessous, les com-
+
+24
+
 2)
 
-Sous réserve des dispositions du numéro 195 ci-dessous, les commissions d’études étudient les questions techniques, d’exploitation et
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
+missions d’études étudient les questions techniques, d’exploitation et
 de tarification et rédigent des recommandations à ce sujet en vue de
 la normalisation universelle des télécommunications, notamment des
 recommandations sur l’interconnexion des systèmes radioélectriques
 dans les réseaux de télécommunication publics et sur la qualité requise de ces interconnexions. Les questions techniques ou
 d’exploitation qui se rapportent spécifiquement aux radiocommunications et qui sont énoncées aux numéros 151 à 154 de la présente
 Convention relèvent du Secteur des radiocommunications.
-
 194
 PP-98
 
@@ -1965,14 +1921,13 @@ de normalisation, avec le Secteur des radiocommunications et avec le Secteur du 
 normalisation des télécommunications arrête les obligations spécifiques, les
 conditions de participation et les règles d’application de ces mesures.
 
-26
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-PP-98 Art. 14
+25
 
 0.784.022
+
+Télécommunications
+
+PP-98 Art. 14
 
 A Groupe consultatif de la normalisation
 des télécommunications
@@ -2059,11 +2014,13 @@ organise et coordonne les travaux du Secteur de la normalisation des télécommu
 199
 
 2. En particulier, le directeur:
-27
+
+26
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 0.784.022
-
-Télécommunications
 
 200
 PP-98
@@ -2140,12 +2097,11 @@ couvre l’année suivante et les trois années d’après, assorti des incidenc
 aider le Secteur dans son ensemble; ce plan opérationnel de quatre
 ans est examiné par le Groupe consultatif de la normalisation des télécommunications conformément à l’art. 14A de la présente Convention et est examiné et approuvé, chaque année, par le Conseil;
 
-28
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+27
 
 0.784.022
+
+Télécommunications
 
 205B
 PP-98
@@ -2198,14 +2154,6 @@ PP-06
 
 a)
 
-les conférences mondiales de développement des télécommunications établissent des programmes de travail et des directives afin
-de définir les questions et priorités relatives au développement des
-télécommunications et donnent des orientations au Secteur du développement des télécommunications pour son programme de travail.
-Elles décident, au vu des programmes de travail mentionnés
-ci-dessus, s’il y a lieu de maintenir ou de dissoudre les commissions
-d’études existantes ou d’en créer de nouvelles et attribuent à chacune
-d’elles les questions à étudier;
-
 209A
 PP-02
 
@@ -2218,11 +2166,20 @@ PP-02
 ater) établit le mandat des groupes dont il est question au numéro 209A
 ci-dessus, lesquels n’adoptent ni questions ni recommandations.
 
-29
+28
+
+les conférences mondiales de développement des télécommunications établissent des programmes de travail et des directives afin
+de définir les questions et priorités relatives au développement des
+télécommunications et donnent des orientations au Secteur du développement des télécommunications pour son programme de travail.
+Elles décident, au vu des programmes de travail mentionnés
+ci-dessus, s’il y a lieu de maintenir ou de dissoudre les commissions
+d’études existantes ou d’en créer de nouvelles et attribuent à chacune
+d’elles les questions à étudier;
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 0.784.022
-
-Télécommunications
 
 210
 PP-02
@@ -2267,8 +2224,6 @@ les mesures recommandées concernant ces questions.
 Art. 17
 214
 
-30
-
 Commissions d’études du développement
 des télécommunications
 
@@ -2277,13 +2232,13 @@ des télécommunications
 questions mentionnées au numéro 211 de la présente Convention, qui intéressent les pays en développement. Ces commissions d’études sont en nombre restreint et sont créées pour une période limitée compte tenu des ressources disponibles. Elles ont des mandats spécifiques, traitent de questions et de
 problèmes présentant un intérêt prioritaire pour les pays en développement
 et elles sont axées sur les tâches.
+29
 
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+0.784.022
 
 215
 
-0.784.022
+Télécommunications
 
 2. Compte tenu des dispositions du numéro 119 de la Constitution, le Secteur des radiocommunications, le Secteur de la normalisation des télécommunications et le Secteur du développement des télécommunications revoient en permanence les questions étudiées en vue de se mettre d’accord
 sur la répartition du travail, d’harmoniser les efforts et d’améliorer la coordination. Ces Secteurs adoptent des procédures qui permettent de procéder à
@@ -2318,8 +2273,6 @@ PP-98
 
 1)
 
-étudie les priorités, les programmes, les opérations, les questions financières et les stratégies applicables aux activités du Secteur du développement des télécommunications;
-
 215EA
 PP-02
 
@@ -2344,12 +2297,6 @@ PP-98
 fournit des lignes directrices relatives aux travaux des commissions
 d’études;
 
-31
-
-0.784.022
-
-Télécommunications
-
 215H
 PP-98
 
@@ -2357,9 +2304,18 @@ PP-98
 
 recommande des mesures visant notamment à encourager la coopération et la coordination avec le Secteur des radiocommunications, le
 Secteur de la normalisation des télécommunications et le Secrétariat
+
+30
+
+étudie les priorités, les programmes, les opérations, les questions financières et les stratégies applicables aux activités du Secteur du développement des télécommunications;
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 général ainsi qu’avec d’autres institutions de développement et de
 financement compétentes;
-
 215I
 PP-98
 
@@ -2424,17 +2380,15 @@ c)
 échange avec les membres des données sous une forme accessible en
 lecture automatique et sous d’autres formes, établit et, au besoin,
 tient à jour les documents et les bases de données du Secteur du développement des télécommunications et prend les mesures voulues
-
-32
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
-
 avec le Secrétaire général, le cas échéant, pour qu’ils soient publiés
 dans les langues de l’Union, conformément au numéro 172 de la
 Constitution;
+31
+
+0.784.022
+
+Télécommunications
+
 221
 
 d)
@@ -2497,23 +2451,24 @@ PP-98 concours des directeurs des autres Bureaux et, le cas échéant, du Secré
 général, fait des études et donne des conseils sur des questions relatives aux
 télécommunications nationales de ces Etats. Dans les cas où cette étude
 implique la comparaison de plusieurs solutions techniques possibles, des
-33
-
-0.784.022
-
-Télécommunications
-
 facteurs économiques peuvent être pris en considération.
 226
 
+32
+
 5. Le directeur choisit le personnel technique et administratif du Bureau de
 développement des télécommunications dans le cadre du budget approuvé
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 par le Conseil. La nomination de ce personnel est arrêtée par le Secrétaire
 général, en accord avec le directeur. La décision définitive de nomination ou
 de licenciement appartient au Secrétaire général.
-
-Abrogé
 227
+Abrogé
 PP-98
 
 228
@@ -2570,15 +2525,14 @@ PP-98 d’une des entités visées au numéro 229 ou 230 ci-dessus peut égaleme
 envoyée directement au Secrétaire général. Les Etats Membres qui autorisent ces entités à envoyer directement une demande au Secrétaire général
 doivent en informer ce dernier. Les entités dont l’Etat Membre n’a pas
 informé le Secrétaire général n’ont pas la possibilité de s’adresser directement à celui-ci. Le Secrétaire général doit périodiquement mettre à jour et
-34
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+publier la liste des Etats Membres qui ont autorisé des entités relevant de
+leur compétence ou de leur souveraineté à s’adresser directement à lui.
+33
 
 0.784.022
 
-publier la liste des Etats Membres qui ont autorisé des entités relevant de
-leur compétence ou de leur souveraineté à s’adresser directement à lui.
+Télécommunications
+
 234B 4ter. Lorsqu’il reçoit directement d’une entité une demande conforme au
 PP-98 numéro 234A ci-dessus, le Secrétaire général veille, compte tenu des critères
 définis par le Conseil, à ce que la fonction et les objectifs du candidat soient
@@ -2619,18 +2573,18 @@ de la Constitution ne leur sont pas applicables.
 239
 9. Un Membre de Secteur peut agir au nom de l’Etat Membre qui l’a apPP-94 prouvé, si celui-ci fait savoir au directeur du Bureau concerné qu’il l’a
 PP-98 autorisé à cet effet.
-
-35
-
-0.784.022
-
-Télécommunications
-
 240
 10. Tout Membre d’un Secteur a le droit de dénoncer sa participation par
 PP-98 une notification adressée au Secrétaire général. Cette participation peut
 PP-06 également être dénoncée, le cas échéant, par l’Etat Membre concerné ou,
 dans le cas du Membre de Secteur approuvé conformément au numéro 234C
+34
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 ci-dessus, selon les critères et les procédures arrêtés par le Conseil. Cette
 dénonciation prend effet à l’expiration d’une période de six mois à partir du
 jour de réception de la notification par le Secrétaire général.
@@ -2693,21 +2647,19 @@ critères de compétence et de l’exigence d’une répartition géographique
 PP-98 la conférence nomme autant de vice-présidents qu’elle l’estime nécessaire.
 244
 
-36
-
 3. Si, dans l’intervalle entre deux assemblées ou conférences du Secteur
 concerné, le président d’une commission d’études n’est pas en mesure
 d’exercer ses fonctions et s’il n’a été nommé qu’un seul vice-président,
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
-
 celui-ci prend la place du président. Dans le cas d’une commission d’études
 où plusieurs vice-présidents ont été nommés, la commission d’études, au
 cours de sa réunion suivante, élit parmi eux son nouveau président et, si
 nécessaire, un nouveau vice-président parmi ses membres. Elle élit de même
+35
+
+0.784.022
+
+Télécommunications
+
 un nouveau vice-président au cas où l’un de ses vice-présidents serait empêché d’exercer ses fonctions au cours de la période concernée.
 245
 
@@ -2760,6 +2712,7 @@ numérotage et d’adressage;
 c) Questions et recommandations approuvées par le Secteur du
 développement des télécommunications et qui concernent des
 questions réglementaires, politiques ou financières;
+d) Questions et recommandations pour lesquelles il existe des incertitudes quant à leur champ d’application.
 
 246E
 PP-98
@@ -2768,23 +2721,19 @@ PP-98
 PP-98
 246G
 PP-98
-
-37
-
-0.784.022
-
 246H
 PP-98
-
-Télécommunications
-
-d)
-
-Questions et recommandations pour lesquelles il existe des incertitudes quant à leur champ d’application.
 
 247
 6. Les commissions d’études peuvent prendre des mesures en vue d’obtenir
 PP-98 de la part des Etats Membres l’approbation des recommandations mises au
+36
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 point entre deux assemblées ou conférences. Les procédures à appliquer
 pour obtenir cette approbation sont celles approuvées par l’assemblée ou la
 conférence compétente, selon le cas.
@@ -2828,28 +2777,24 @@ recommandations relevant de son domaine de compétence.
 2. Ces recommandations sont adressées en temps utile au Secrétaire général
 PP-06 en vue d’être rassemblées, coordonnées et communiquées dans les conditions prévues au numéro 44 des Règles générales régissant les conférences,
 assemblées et réunions de l’Union.
-
-38
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
 Art. 22
-
-0.784.022
+252
 
 Relations des Secteurs entre eux et avec des organisations
 internationales
-
-252
 
 1. Les directeurs des Bureaux peuvent décider, après avoir effectué les
 consultations appropriées et après coordination comme prescrit dans la
 Constitution, la Convention et dans les décisions des conférences ou assemblées compétentes, d’organiser des réunions mixtes de commissions d’études
 de deux ou trois Secteurs, en vue d’effectuer des études et de préparer des
+37
+
+0.784.022
+
+Télécommunications
+
 projets de recommandations sur des questions d’intérêt commun. Ces projets
 de recommandations sont soumis aux conférences ou assemblées compétentes des Secteurs concernés.
-
 253
 
 2. Aux conférences ou réunions d’un Secteur peuvent assister, à titre
@@ -2877,8 +2822,8 @@ Admission aux Conférences de plénipotentiaires
 266
 Abrogés
 PP-02
-1. Sont admis aux Conférences de plénipotentiaires:
 267
+1. Sont admis aux Conférences de plénipotentiaires:
 PP-02
 268
 
@@ -2904,19 +2849,13 @@ au numéro 141A de la présente Convention, à titre consultatif;
 269
 PP-94
 PP-02
+PP-06
 
 d)
 
 les observateurs des organisations, institutions et entités suivantes,
 qui peuvent participer à titre consultatif:
 
-39
-
-0.784.022
-
-Télécommunications
-
-PP-06
 269A
 PP-02
 
@@ -2937,15 +2876,21 @@ PP-02
 
 iii) les organisations intergouvernementales exploitant des systèmes à satellites,
 
-269D
-PP-02
+38
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
 
 iv) les institutions spécialisées des Nations Unies ainsi que
 l’Agence internationale de l’énergie atomique;
 
+269D
+PP-02
 269E
 PP-02
 PP-06
+
+0.784.022
 
 e)
 
@@ -3017,15 +2962,8 @@ f)
 à titre consultatif, les fonctionnaires élus, lorsque la conférence traite
 des affaires qui relèvent de leur compétence, et les membres du Comité du Règlement des radiocommunications.
 
-40
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
 PP-98 Art. 25
 PP-02
-
-0.784.022
 
 Admission aux assemblées des radiocommunications,
 aux assemblées mondiales de normalisation des
@@ -3036,6 +2974,12 @@ des télécommunications
 294
 Abrogés
 PP-02
+39
+
+0.784.022
+
+Télécommunications
+
 295
 1. Sont admis à l’assemblée ou à la conférence:
 PP-02
@@ -3061,8 +3005,8 @@ i) des organisations et des institutions visées aux numéros 269A
 PP-02
 à 269D de la présente Convention,
 PP-06
-298
 Abrogé
+298
 PP-06
 298A Abrogé
 PP-06
@@ -3082,13 +3026,6 @@ consultatif. Deux membres du Comité du Règlement des radiocommunications, dés
 aux assemblées des radiocommunications.
 PP-02 Art. 26 à 30
 Abrogés
-
-41
-
-0.784.022
-
-Télécommunications
-
 Art. 31
 
 Pouvoirs aux conférences
@@ -3109,13 +3046,22 @@ Les délégations aux Conférences de plénipotentiaires sont accréditées par 
 2)
 
 Les délégations aux autres conférences visées au numéro 324
+
+40
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 ci-dessus sont accréditées par des actes signés par le chef de l’Etat,
 ou par le chef du gouvernement, ou par le ministre des Affaires
 étrangères, ou par le ministre compétent pour les questions traitées
 au cours de la conférence.
-
 327
 PP-98
+
+328
 
 3)
 
@@ -3126,8 +3072,6 @@ de la mission diplomatique de l’Etat Membre concerné auprès du
 gouvernement hôte ou, si la conférence a lieu dans la Confédération
 suisse, par le chef de la délégation permanente de l’Etat Membre
 concerné auprès de l’Office des Nations Unies à Genève.
-
-328
 
 3. Les pouvoirs sont acceptés s’ils sont signés par l’une des autorités compétentes énumérées aux numéros 325 à 327 ci-dessus et s’ils répondent à
 l’un des critères suivants:
@@ -3171,13 +3115,6 @@ séance plénière n’est pas habilitée à exercer le droit de vote ni à sign
 PP-98 possible; à cet effet, les Etats Membres devraient envoyer leurs pouvoirs
 PP-02 avant la date d’ouverture de la conférence au Secrétaire général qui les
 transmet au secrétariat de la conférence dès que celui-ci est établi. La commission prévue au numéro 68 des Règles générales régissant les conférences,
-42
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
-
 assemblées et réunions de l’Union est chargée de les vérifier; elle présente à
 la séance plénière un rapport sur ses conclusions dans le délai fixé par celleci. En attendant la décision de la séance plénière à ce sujet, toute délégation
 est habilitée à participer aux travaux et à exercer le droit de vote de l’Etat
@@ -3189,6 +3126,12 @@ exceptionnelles un Etat Membre ne peut pas envoyer sa propre délégation, il
 peut donner à la délégation d’un autre Etat Membre le pouvoir de voter et de
 signer en son nom. Ce transfert de pouvoir doit faire l’objet d’un acte signé
 par l’une des autorités citées aux numéros 325 ou 326 ci-dessus.
+41
+
+0.784.022
+
+Télécommunications
+
 336
 
 7. Une délégation ayant le droit de vote peut donner mandat à une autre délégation ayant le droit de vote d’exercer ce droit au cours d’une ou de plusieurs
@@ -3224,14 +3167,7 @@ vigueur des amendements sont contenues dans lesdites Règles.
 2. Les Règles générales régissant les conférences, assemblées et réunions de
 PP-98 l’Union sont applicables sans préjudice des dispositions relatives à la procéPP-02 dure d’amendement contenue dans l’art. 55 de la Constitution et l’art. 42 de
 la présente Convention.
-
-43
-
-0.784.022
-
 PP-98 Art. 32A
-
-Télécommunications
 
 Droit de vote
 
@@ -3241,6 +3177,13 @@ PP-98 délégation d’un Etat Membre, dûment accréditée par ce dernier pour 
 340C 3. Lorsqu’un Etat Membre n’est pas représenté par une administration à une
 PP-98 assemblée des radiocommunications, à une assemblée mondiale de normalisation des télécommunications ou à une conférence de développement des
 télécommunications, les représentants des exploitations reconnues de l’Etat
+42
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 Membre concerné ont, ensemble et quel que soit leur nombre, droit à une
 seule voix, sous réserve des dispositions du numéro 239 de la présente
 Convention. Les dispositions des numéros 335 à 338 de la présente Convention relatives aux procurations s’appliquent aux conférences et assemblées
@@ -3271,12 +3214,6 @@ conférence à la fin de laquelle il a formulé ladite réserve.
 341 à Abrogés
 467
 PP-98
-44
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
 
 Chapitre IV Autres dispositions
 Art. 33
@@ -3292,6 +3229,12 @@ de contribution, conformément aux dispositions pertinentes de l’art.
 classe de 40 unités
 
 classe de 8 unités
+
+43
+
+0.784.022
+
+Télécommunications
 
 classe de 35 unités
 
@@ -3374,12 +3317,6 @@ qui ne sont pas représentés à la Conférence de plénipotentiaires la
 décision de chaque Etat Membre quant à la classe de la contribution
 que ce dernier aura choisie.
 
-45
-
-0.784.022
-
-Télécommunications
-
 471
 Abrogé
 PP-98
@@ -3397,10 +3334,17 @@ PP-98
 
 Si un Etat Membre dénonce la Constitution et la présente Convention ou si un Membre de Secteur dénonce sa participation aux travaux d’un Secteur, sa contribution doit être acquittée jusqu’au dernier jour du mois où la dénonciation prend effet conformément au
 numéro 237 de la Constitution ou au numéro 240 de la présente
-Convention selon le cas.
+
+44
 
 2)
 
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
+Convention selon le cas.
 474
 3. Les sommes dues portent intérêt à partir du début du quatrième mois de
 PP-98 chaque année financière de l’Union. Cet intérêt est fixé au taux de 3 % (trois
@@ -3446,19 +3390,11 @@ PP-98
 PP-94
 PP-98
 
-46
-
 5)
 
 Le montant de la contribution par unité aux dépenses de chaque Secteur concerné est fixé à 1/5 de l’unité contributive des Etats Membres. Ces contributions sont considérées comme des recettes de
-l’Union. Elles portent intérêt conformément aux dispositions du nu-
+l’Union. Elles portent intérêt conformément aux dispositions du numéro 474 ci-dessus.
 
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
-
-méro 474 ci-dessus.
 480A
 PP-98
 PP-06
@@ -3478,6 +3414,12 @@ maintenir sa contribution dans la classe initialement choisie.
 481 à
 483
 Abrogé
+45
+
+0.784.022
+
+Télécommunications
+
 PP-98
 483A 4bis Les Associés, au sens du numéro 241A de la présente Convention,
 PP-98 contribuent aux dépenses du Secteur, de la commission d’études et des
@@ -3516,21 +3458,17 @@ de ces contributions et la suite qui leur a été donnée.
 2)
 
 Art. 34
-488
 
 Responsabilités financières des conférences
+
+488
 
 1. Avant d’adopter des propositions ou avant de prendre des décisions ayant
 des incidences financières, les conférences de l’Union tiennent compte de
 toutes les prévisions budgétaires de l’Union en vue d’assurer qu’elles
 n’entraînent pas de dépenses supérieures aux crédits que le Conseil est
-47
-
-0.784.022
-
-Télécommunications
-
 habilité à autoriser.
+
 489
 
 2. Il n’est donné suite à aucune décision d’une conférence ayant pour
@@ -3543,18 +3481,27 @@ Art. 35
 PP-98
 491
 PP-98
-
-492
-PP-98
+46
 
 Langues
 Des langues autres que celles indiquées dans les dispositions pertinentes de l’art. 29 de la Constitution peuvent être employées:
 a) s’il est demandé au Secrétaire général d’assurer l’utilisation
 orale ou écrite d’une ou de plusieurs langues supplémentaires,
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+492
+PP-98
+
+b)
+
+0.784.022
+
 de façon permanente ou sur une base ad hoc, sous réserve que
 les dépenses supplémentaires encourues de ce fait soient supportées par les Etats Membres qui ont fait cette demande ou qui
 l’ont appuyée;
-b) si, lors de conférences ou réunions de l’Union, après en avoir
+si, lors de conférences ou réunions de l’Union, après en avoir
 informé le Secrétaire général ou le directeur du Bureau intéressé, une délégation prend elle-même des dispositions pour assurer à ses propres frais la traduction orale de sa propre langue
 dans l’une des langues indiquées dans la disposition pertinente
 de l’art. 29 de la Constitution.
@@ -3588,19 +3535,11 @@ de télécommunication
 Art. 36
 496
 
-48
-
 Taxes et franchise
 
 Les dispositions relatives aux taxes des télécommunications et les divers cas
 dans lesquels la franchise est accordée sont fixés dans les Règlements administratifs.
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
 Art. 37
-
-0.784.022
 
 Etablissement et règlement des comptes
 
@@ -3614,7 +3553,13 @@ effectués conformément aux dispositions des Règlements administratifs.
 2. Les administrations des Etats Membres et les Membres des Secteurs qui
 PP-98 exploitent des services internationaux de télécommunication doivent se
 mettre d’accord sur le montant de leurs débits et crédits.
+47
+
+0.784.022
+
 499
+
+Télécommunications
 
 3. Les comptes afférents aux débits et crédits visés au numéro 498 ci-dessus
 sont établis conformément aux dispositions des Règlements administratifs, à
@@ -3656,10 +3601,6 @@ que cette incapacité soit due à la nature spécifique de ce système et qu’e
 ne soit pas l’effet de dispositifs adoptés uniquement en vue d’empêcher
 l’intercommunication.
 
-49
-
-0.784.022
-
 503
 
 3. Nonobstant les dispositions du numéro 501 ci-dessus, une station peut
@@ -3668,8 +3609,6 @@ déterminé par le but de ce service ou par d’autres circonstances indépendan
 Art. 40
 
 504
-
-Télécommunications
 
 Langage secret
 
@@ -3684,6 +3623,13 @@ cette catégorie de correspondance.
 506
 3. Les Etats Membres qui n’admettent pas les télégrammes privés en langaPP-98 ge secret en provenance ou à destination de leur propre territoire doivent les
 accepter en transit, sauf dans le cas de suspension de service prévu à l’art. 35
+48
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 de la Constitution.
 
 Chapitre VI Arbitrage et amendement
@@ -3711,22 +3657,15 @@ est confié à des gouvernements.
 ressortissants d’un Etat partie au différend, ni avoir leur domicile dans un de
 ces Etats, ni être à leur service.
 
-4. Si l’arbitrage est confié à des gouvernements ou à des administrations de
 510
+4. Si l’arbitrage est confié à des gouvernements ou à des administrations de
 PP-98 ces gouvernements, ceux-ci doivent être choisis parmi les Etats Membres qui
 ne sont pas impliqués dans le différend, mais qui sont parties à l’accord dont
 l’application a provoqué le différend.
 511
 
-50
-
 5. Dans le délai de trois mois à compter de la date de réception de la notification de la demande d’arbitrage, chacune des deux parties en cause désigne
 un arbitre.
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-0.784.022
 
 512
 
@@ -3754,6 +3693,11 @@ un tirage au sort pour désigner l’arbitre unique.
 
 9. Le ou les arbitres décident librement du lieu de l’arbitrage et des règles
 de procédure à appliquer pour cet arbitrage.
+49
+
+0.784.022
+
+Télécommunications
 
 516
 
@@ -3785,13 +3729,6 @@ possible et au plus tard six mois avant cette dernière date, une telle proposit
 520
 2. Toute proposition de modification d’un amendement proposé conforméPP-98 ment au numéro 519 ci-dessus peut, cependant, être soumise à tout moment
 par un Etat Membre ou par sa délégation à la Conférence de plénipotentiaires.
-
-51
-
-0.784.022
-
-Télécommunications
-
 521
 
 3. Le quorum requis à toute séance plénière de la Conférence de plénipotentiaires pour l’examen de toute proposition pour amender la présente Convention ou de toute modification d’une telle proposition est constitué par plus de
@@ -3813,6 +3750,13 @@ PP-02 article, qui prévalent, n’en disposent autrement.
 6. Tous les amendements à la présente Convention adoptés par une ConféPP-98 rence de plénipotentiaires entrent en vigueur, à une date fixée par la Conférence, dans leur totalité et sous la forme d’un instrument d’amendement
 unique, entre les Etats Membres qui ont déposé avant cette date leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion à la présente Convention et à l’instrument d’amendement. La ratification, l’acceptation,
 l’approbation ou l’adhésion à une partie seulement de cet instrument
+50
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
 d’amendement est exclue.
 525
 
@@ -3838,14 +3782,13 @@ Unies4. Le numéro 241 de la Constitution s’applique également à tout instru
 
 4
 
-52
-
 RS 0.120
 
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
+51
 
 0.784.022
+
+Télécommunications
 
 Annexe
 
@@ -3904,6 +3847,8 @@ l’espace sans guide artificiel.
 
 1006
 
+52
+
 Télécommunication de service: Télécommunication relative aux télécommunications publiques internationales et échangée parmi:
 –
 
@@ -3913,220 +3858,328 @@ les administrations,
 
 les exploitations reconnues,
 
+–
+
+le président du Conseil, le Secrétaire général, le Vice-Secrétaire général, les directeurs des Bureaux, les membres du Comité du Règlement des radiocommunications ou d’autres représentants ou fonctionnaires autorisés de l’Union, y compris ceux chargés de fonctions
+officielles hors du siège de l’Union.
+
+Convention modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.022
+
+Champ d’application le 11 juillet 20125
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Allemagne
+Arabie Saoudite*
+Argentine*
+Australie
+Autriche*
+Bahreïn*
+Bélarus*
+Bulgarie*
+Canada*
+Cité du Vatican*
+Congo (Kinshasa)
+Corée (Sud)
+Cuba*
+Danemark* **
+Espagne*
+Estonie
+Etats-Unis*
+Finlande* **
+France* **
+Grenade
+Indonésie
+Japon
+Liban*
+Libéria
+Liechtenstein* **
+Lituanie
+Malte* **
+Mexique*
+Moldova
+Monaco*
+Monténégro*
+Myanmar
+Nouvelle-Zélande*
+Oman
+Ouzbékistan
+Pays-Bas* **
+Aruba
+
+22 septembre
+5 août
+6 octobre
+17 avril
+7 mai
+7 mai
+28 juin
+7 juillet
+12 août
+22 juillet
+25 mars
+30 avril
+25 janvier
+5 novembre
+5 mai
+23 avril
+16 janvier
+14 décembre
+10 octobre
+11 octobre
+18 mai
+24 juin
+3 mars
+8 octobre
+20 novembre
+27 septembre
+4 août
+9 janvier
+15 février
+11 mai
+26 juillet
+25 mars
+17 août
+3 juillet
+23 janvier
+26 mai
+26 mai
+
+5
+
+Entrée en vigueur
+
+2010
+2009
+2010
+2008
+2010
+2009
+2007
+2008
+2010
+2009
+2009
+2010
+2012
+2008
+2009
+2009
+2009
+2010
+2008
+2010
+2010
+2008
+2009
+2008
+2009
+2010
+2009
+2012
+2010
+2011
+2010
+2008
+2009
+2009
+2012
+2010
+2010
+
+22 septembre
+5 août
+6 octobre
+17 avril
+7 mai
+7 mai
+1er janvier
+7 juillet
+12 août
+22 juillet
+25 mars
+30 avril
+25 janvier
+5 novembre
+5 mai
+23 avril
+16 janvier
+14 décembre
+10 octobre
+11 octobre
+18 mai
+24 juin
+3 mars
+8 octobre
+20 novembre
+27 septembre
+4 août
+9 janvier
+15 février
+11 mai
+26 juillet
+25 mars
+17 août
+3 juillet
+23 janvier
+26 mai
+26 mai
+
+2010
+2009
+2010
+2008
+2010
+2009
+2008
+2008
+2010
+2009
+2009
+2010
+2012
+2008
+2009
+2009
+2009
+2010
+2008
+2010
+2010
+2008
+2009
+2008
+2009
+2010
+2009
+2012
+2010
+2011
+2010
+2008
+2009
+2009
+2012
+2010
+2010
+
+La présente publication complète celles qui figurent au RO 2008 3365, 2009 3929, 2010
+3535 et 2012 4083.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
 53
 
 0.784.022
 
 Télécommunications
 
-–
-
-le président du Conseil, le Secrétaire général, le Vice-Secrétaire général, les directeurs des Bureaux, les membres du Comité du Règlement des radiocommunications ou d’autres représentants ou fonctionnaires autorisés de l’Union, y compris ceux chargés de fonctions
-officielles hors du siège de l’Union.
-
-Champ d’application le 28 juillet 20105
 Etats parties
 
 Ratification
+Adhésion (A)
 
-Arabie Saoudite*
-Australie
-Autriche*
-Bahreïn*
-Bélarus*
-Bulgarie*
-Cité du Vatican*
-Congo (Kinshasa)
-Corée (Sud)
-Danemark* **
-Espagne*
-Estonie
-Etats-Unis*
-France* **
-Indonésie*
-Japon
-Liban*
-Libéria
-Liechtenstein* **
-Malte* **
-Moldova
-Myanmar
-Nouvelle-Zélande*
-Oman
-Pays-Bas* **
-Antilles néerlandaises
-Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Qatar
 Roumanie* **
+Russie
+Rwanda
+Saint-Marin*
+Serbie
+Sierra Leone
 Slovaquie
+Slovénie*
+Soudan du Sud
+Suisse*
+Timor-Leste
+Vietnam*
 
-5 août
-17 avril
-7 mai
-7 mai
-28 juin
-7 juillet
-22 juillet
-25 mars
-30 avril
-5 novembre
-5 mai
-23 avril
-16 janvier
-10 octobre
-18 mai
-24 juin
-3 mars
-8 octobre
-20 novembre
-4 août
-15 février
-25 mars
-17 août
-3 juillet
 26 mai
+
+2010
+
+26 mai
+
+2010
+
 26 mai
 26 mai
 4 octobre
 17 juillet
+6 juillet
+1er octobre
+2 novembre
+1er septembre
+26 octobre
 11 mars
+26 août
+3 octobre
+13 mai
+24 août
+16 août
 
-5
-
-54
-
-Entrée en vigueur
-
-2009
-2008
-2010
-2009
-2007
-2008
-2009
-2009
-2010
-2008
-2009
-2009
-2009
-2008
-2010
-2008
-2009
-2008
-2009
-2009
-2010
-2008
-2009
-2009
-2010
 2010
 2010
 2007
 2008
+2010
+2010
+2010
+2010
+2010 A
 2008
+2009
+2011 A
+2008
+2010 A
+2007
 
-5 août
-17 avril
-7 mai
-7 mai
-1er janvier
-7 juillet
-22 juillet
-25 mars
-30 avril
-5 novembre
-5 mai
-23 avril
-16 janvier
-10 octobre
-18 mai
-24 juin
-3 mars
-8 octobre
-20 novembre
-4 août
-15 février
-25 mars
-17 août
-3 juillet
-26 mai
 26 mai
 26 mai
 1er janvier
 17 juillet
+6 juillet
+1er octobre
+2 novembre
+1er septembre
+26 octobre
 11 mars
-
-2009
-2008
-2010
-2009
-2008
-2008
-2009
-2009
-2010
-2008
-2009
-2009
-2009
-2008
-2010
-2008
-2009
-2008
-2009
-2009
-2010
-2008
-2009
-2009
-2010
-2010
-2010
-2008
-2008
-2008
-
-RO 2008 3418, 2009 3929 et 2010 3535.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Convention modifiée de l’Union internationale des télécommunications.
-Antalya 2006
-
-Etats parties
-
-Ratification
-
-Slovénie*
-Suisse*
-Vietnam*
-
 26 août
+3 octobre
 13 mai
+24 août
 16 août
+
+2010
+2010
+2008
+2008
+2010
+2010
+2010
+2010
+2010
+2008
+2009
+2011
+2008
+2010
+2007
 
 *
 **
 
-0.784.022
+54
 
 Entrée en vigueur
-
-2009
-2008
-2007
-
-26 août
-13 mai
-16 août
-
-2009
-2008
-2007
 
 Réserves et déclarations.
 Objections.
@@ -4135,11 +4188,3 @@ plénipotentiaires additionnelle de l’Union internationale des télécommunica
 partie des Actes finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en
 français, en allemand et en anglais pourront être obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-55
-
-0.784.022
-
-56
-
-Télécommunications

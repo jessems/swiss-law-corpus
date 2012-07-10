@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Strumento di emendamento del 24 novembre 2006 alla Convenzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20100728-it-pdf-a.pdf"
+version: "2012-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20120711/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20120711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 28 luglio 2010)
+(Stato 11 luglio 2012)
 
 (Versione consolidata)3
 
@@ -865,12 +865,6 @@ adotta, di comune accordo con il direttore dell’Ufficio interessato, le
 disposizioni amministrative e finanziarie necessarie in vista delle
 conferenze e delle riunioni di ciascun Settore;
 
-95
-
-l)
-
-fornisce i servizi di segretariato appropriati che precedono e seguono
-
 organizza il lavoro del Segretariato generale e nomina il personale di
 questo Segretariato, in conformità con le direttive impartite dalla
 Conferenza di plenipotenziari ed i regolamenti stabiliti dal Consiglio;
@@ -881,8 +875,10 @@ Conferenza di plenipotenziari ed i regolamenti stabiliti dal Consiglio;
 
 Telecomunicazioni
 
-le conferenze dell’Unione, in considerazione delle responsabilità di
-ciascun Settore;
+95
+
+l)
+
 96
 PP-06
 
@@ -935,22 +931,26 @@ o uguale ai limiti stabiliti dalla Conferenza di plenipotenziari dopo
 eventuali prelievi sul conto di riserva. La risoluzione concernente il
 bilancio preventivo, dopo approvazione da parte del Consiglio, è trasmessa a titolo informativo a tutti gli Stati membri;
 
-101
-
-r)
-
-con l’aiuto del Comitato di coordinamento, elabora un rapporto
-annuale sulla gestione finanziaria secondo le disposizioni del Regolamento finanziario e lo sottopone al Consiglio. Il rapporto di gestione finanziaria ed il conto riepilogativo sono stabiliti e sottoposti alla
-
 12
+
+fornisce i servizi di segretariato appropriati che precedono e seguono
+le conferenze dell’Unione, in considerazione delle responsabilità di
+ciascun Settore;
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
 0.784.022
 
+101
+
+r)
+
+con l’aiuto del Comitato di coordinamento, elabora un rapporto
+annuale sulla gestione finanziaria secondo le disposizioni del Regolamento finanziario e lo sottopone al Consiglio. Il rapporto di gestione finanziaria ed il conto riepilogativo sono stabiliti e sottoposti alla
 successiva Conferenza di plenipotenziari per fini di esame e di
 approvazione definitiva;
+
 102
 PP-98
 
@@ -1019,17 +1019,17 @@ presidente può, in circostanze eccezionali, adottare decisioni sotto la sua
 responsabilità, qualora ritenga che la soluzione dei problemi in oggetto sia
 urgente e che non si possa attendere la successiva sessione del Consiglio. In
 tali circostanze, egli fa rapporto sollecitamente e per scritto agli Stati membri del Consiglio su tali problemi, indicando le ragioni che lo hanno indotto
-a prendere dette decisioni e comunicando loro, al contempo, le opinioni
-espresse per scritto dagli altri membri del Comitato. Se i problemi esaminati
-in tali circostanze non sono urgenti ma sono tuttavia importanti, essi saranno
-presentati al Consiglio per esame nella sua successiva sessione.
 13
 
 0.784.022
 
-110
-
 Telecomunicazioni
+
+a prendere dette decisioni e comunicando loro, al contempo, le opinioni
+espresse per scritto dagli altri membri del Comitato. Se i problemi esaminati
+in tali circostanze non sono urgenti ma sono tuttavia importanti, essi saranno
+presentati al Consiglio per esame nella sua successiva sessione.
+110
 
 3. Il presidente convoca il Comitato almeno una volta al mese; il Comitato
 può altresì riunirsi, in caso di necessità, su richiesta di due dei suoi membri.
@@ -1085,10 +1085,6 @@ disposizioni di cui al numero 126 della presente Convenzione.
 Tale ordine del giorno comporta ogni argomento la cui inclusione è
 stata decisa da una Conferenza di plenipotenziari.
 
-120
-
-3. 1)
-
 114
 115
 116
@@ -1098,36 +1094,33 @@ PP-98
 
 14
 
-Tale ordine del giorno può essere modificato:
-
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
+120
+
+3. 1)
+
+Tale ordine del giorno può essere modificato:
+a) su richiesta di almeno un quarto degli Stati membri, indirizzata
+individualmente al Segretario generale che ne informa il Consiglio per approvazione; oppure
+b) su proposta del Consiglio.
+
+2)
+
+I progetti di modifica dell’ordine del giorno di una conferenza mondiale delle radiocomunicazioni sono adottati in via definitiva solo
+con l’accordo della maggioranza degli Stati membri, fatte salve le
+disposizioni del numero 47 della presente Convenzione.
+
 121
 PP-98
-
-a)
-
 122
-
-b)
-
 123
 PP-98
 
 124
 
-2)
-
 0.784.022
-
-su richiesta di almeno un quarto degli Stati membri, indirizzata
-individualmente al Segretario generale che ne informa il Consiglio per approvazione; oppure
-su proposta del Consiglio.
-
-I progetti di modifica dell’ordine del giorno di una conferenza mondiale delle radiocomunicazioni sono adottati in via definitiva solo
-con l’accordo della maggioranza degli Stati membri, fatte salve le
-disposizioni del numero 47 della presente Convenzione.
 
 4. Inoltre la conferenza:
 
@@ -1173,12 +1166,10 @@ conferenza, dal Consiglio o dal Comitato del Regolamento delle radiocomunicazion
 PP-02 di lavoro e di procedura applicabili alla gestione delle attività del Settore,
 conformemente al numero 145A della Costituzione.
 130
-
-2. Per quanto concerne il numero 129 di cui sopra, l’assemblea delle radiocomunicazioni:
-
 131
 PP-98
 
+2. Per quanto concerne il numero 129 di cui sopra, l’assemblea delle radiocomunicazioni:
 1)
 
 esamina i rapporti delle commissioni di studio elaborati secondo le
@@ -1187,20 +1178,21 @@ modifica o respinge i progetti di raccomandazione contenuti in tali
 rapporti ed esamina i rapporti del Gruppo consultivo sulle radiocomunicazioni elaborati conformemente alle disposizioni di cui al
 numero 160H della presente Convenzione;
 
+15
+
+0.784.022
+
+Telecomunicazioni
+
 132
 
 2)
 
 tenendo presente la necessità di limitare ad un minimo gli oneri che
 gravano sull’Unione, approva il programma di lavoro derivante
-dall’esame dei problemi esistenti e di nuove questioni, valuta il gra15
-
-0.784.022
-
-Telecomunicazioni
-
-do di priorità e d’urgenza di tali questioni nonché l’incidenza finanziaria della procedura per esaminarle e stabilisce il termine per la
+dall’esame dei problemi esistenti e di nuove questioni, valuta il grado di priorità e d’urgenza di tali questioni nonché l’incidenza finanziaria della procedura per esaminarle e stabilisce il termine per la
 relativa attuazione;
+
 133
 
 3)
@@ -1269,17 +1261,16 @@ carattere regionale, comprese le direttive destinate al Comitato del Regolamento
 relative alle loro attività che interessano la regione di cui si tratta, a condizione che tali direttive non siano contrarie agli interessi di altre regioni.
 Possono essere dibattuti solo gli argomenti iscritti all’ordine del giorno. Le
 disposizioni dei numeri 118–123 della presente Convenzione si applicano
-alle conferenze regionali delle radiocomunicazioni, ma unicamente per
-quanto concerne gli Stati membri della regione interessata.
-
 16
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
-Art. 10
-
 0.784.022
+
+alle conferenze regionali delle radiocomunicazioni, ma unicamente per
+quanto concerne gli Stati membri della regione interessata.
+Art. 10
 
 Comitato del Regolamento delle radiocomunicazioni
 
@@ -1616,8 +1607,6 @@ dalle amministrazioni e le sottopone al Comitato;
 c) tratta le informazioni comunicate dalle amministrazioni in conformità con le disposizioni pertinenti del Regolamento delle
 radiocomunicazioni, degli accordi regionali e delle regole di
 procedura correlate e le prepara, se del caso, per la pubblicazione sotto forma appropriata;
-d) applica le regole procedurali approvate dal Comitato, elabora e
-pubblica conclusioni in base a tali regole e fornisce al Comitato il riesame di ogni conclusione richiesto da un’ammi-
 
 165
 PP-02
@@ -1632,13 +1621,15 @@ PP-02
 170
 PP-02
 
-171
-
 21
 
 0.784.022
 
 Telecomunicazioni
+
+171
+
+d)
 
 172
 
@@ -1652,7 +1643,8 @@ f)
 
 g)
 
-nistrazione e che non può essere attuato per via di tali regole di
+applica le regole procedurali approvate dal Comitato, elabora e
+pubblica conclusioni in base a tali regole e fornisce al Comitato il riesame di ogni conclusione richiesto da un’amministrazione e che non può essere attuato per via di tali regole di
 procedura;
 procede metodicamente, in conformità con le disposizioni pertinenti del Regolamento delle radiocomunicazioni, all’iscrizione
 ed alla registrazione delle assegnazioni di frequenza e se del
@@ -1695,7 +1687,6 @@ PP-98
 PP-98
 PP-06
 
-179
 22
 
 coordina i lavori delle commissioni di studio delle radiocomunicazioni e di altri gruppi ed è responsabile dell’organizzazione di tali
@@ -1712,17 +1703,16 @@ b) ha, con gli Stati membri e i Membri del Settore, scambi di dati
 in forma accessibile mediante lettura automatica e sotto altre
 forme, elabora e aggiorna i documenti e le banche dati del Settore delle radiocomunicazioni e adotta, insieme al Segretario
 generale, ogni misura utile, come necessario, affinché siano
-pubblicati nelle lingue dell’Unione secondo il numero 172 della
-Costituzione;
-c) tiene aggiornate le pratiche necessarie;
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
+179
 180
 PP-98
 PP-02
 
+c)
 d)
 
 181
@@ -1737,6 +1727,9 @@ f)
 
 0.784.022
 
+pubblicati nelle lingue dell’Unione secondo il numero 172 della
+Costituzione;
+tiene aggiornate le pratiche necessarie;
 rende conto, in un rapporto presentato alla conferenza mondiale
 delle radiocomunicazioni, dell’attività del Settore a decorrere
 dalla precedente conferenza; se non è prevista nessuna conferenza mondiale delle radiocomunicazioni, il rapporto sull’attività del Settore nel periodo successivo la precedente conferenza
@@ -1780,7 +1773,6 @@ delle telecomunicazioni.
 PP-02 è abilitata ad adottare i metodi di lavoro e di procedura applicabili alla
 gestione delle attività del Settore, conformemente al numero 145A della
 Costituzione.
-
 23
 
 0.784.022
@@ -2091,6 +2083,7 @@ elabora un bilancio preventivo basato sui costi corrispondenti alle
 esigenze del Settore di normalizzazione delle telecomunicazioni e lo
 trasmette al Segretario generale per esame da parte del Comitato di
 coordinamento e affinché sia incorporato nel bilancio dell’Unione;
+
 27
 
 0.784.022
@@ -3424,8 +3417,8 @@ Consiglio.
 5. Il Consiglio determina i criteri d’applicazione della copertura dei costi di
 PP-94 alcuni prodotti e servizi.
 PP-98
-485
 6. L’Unione mantiene un fondo di riserva che costituisce un capitale di
+485
 PP-94 rotazione tale da consentire di far fronte alle spese essenziali e di mantenere
 riserve in contanti sufficienti per evitare, nella misura del possibile, di dover
 ricorrere a prestiti. Il Consiglio stabilisce annualmente l’importo dei fondi di
@@ -3577,30 +3570,28 @@ come definiti nei Regolamenti amministrativi. Le modalità di applicazione
 sono stabilite nell’appendice 1 del Regolamento delle telecomunicazioni
 internazionali.
 Art. 39
+501
+
+48
 
 Intercomunicazione
-
-501
 
 1. Le stazioni che assicurano le radiocomunicazioni nel servizio mobile
 sono tenute, entro i limiti della loro normale destinazione, a scambiarsi
 reciprocamente le radiocomunicazioni a prescindere dal sistema radioelettrico che esse adottano.
-
-502
-
-2. Tuttavia, in vista di non intralciare i progressi scientifici, le disposizioni
-del numero 501 di cui sopra non impediscono l’utilizzo di un sistema radioe-
-
-48
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
 0.784.022
 
-lettrico inabilitato a comunicare con altri sistemi, a condizione che tale
+502
+
+2. Tuttavia, in vista di non intralciare i progressi scientifici, le disposizioni
+del numero 501 di cui sopra non impediscono l’utilizzo di un sistema radioelettrico inabilitato a comunicare con altri sistemi, a condizione che tale
 inabilità sia dovuta alla natura specifica di tale sistema e che non sia l’effetto
 di dispositivi adottati per il solo fine di impedire l’intercomunicazione.
+
 503
 
 3. Nonostante le disposizioni del numero 501 di cui sopra, una stazione può
@@ -3653,16 +3644,17 @@ questi Stati o essere al loro servizio.
 PP-98 essi devono essere scelti tra gli Stati membri che non sono implicati nella
 controversia, ma che sono parti all’accordo la cui attuazione ha dato luogo
 alla controversia.
-511
-
-5. Entro un termine di tre mesi a decorrere dalla data di ricevimento della
-notifica, ciascuna delle due parti in causa nomina un arbitro.
 
 49
 
 0.784.022
 
 Telecomunicazioni
+
+511
+
+5. Entro un termine di tre mesi a decorrere dalla data di ricevimento della
+notifica, ciascuna delle due parti in causa nomina un arbitro.
 
 512
 
@@ -3721,10 +3713,6 @@ generale al più tardi otto mesi prima della data di apertura stabilita per la
 Conferenza di plenipotenziari. Il Segretario generale trasmette tale proposta
 a tutti gli Stati membri, il prima possibile e al più tardi sei mesi prima della
 data di cui sopra.
-520
-2. Ogni proposta di modifica di un emendamento proposto in conformità
-PP-98 con il numero 519 può tuttavia essere sottoposta in qualunque momento, da
-uno Stato membro o dalla sua delegazione, alla Conferenza di plenipotenziari.
 
 50
 
@@ -3733,6 +3721,10 @@ Antalya 2006
 
 0.784.022
 
+520
+2. Ogni proposta di modifica di un emendamento proposto in conformità
+PP-98 con il numero 519 può tuttavia essere sottoposta in qualunque momento, da
+uno Stato membro o dalla sua delegazione, alla Conferenza di plenipotenziari.
 521
 
 3. Il quorum necessario in ogni seduta plenaria della Conferenza di plenipotenziari per l’esame di qualunque proposta volta ad emendare detta Convenzione o di qualunque modifica di detta proposta è costituito da oltre la metà
@@ -3873,185 +3865,316 @@ autorizzati dell’Unione, compresi quelli incaricati di funzioni ufficiali fuor
 
 Telecomunicazioni
 
-Campo d'applicazione il 28 luglio 20106
+Campo d'applicazione l’11 luglio 20126
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Arabia Saudita*
+Argentina*
 Australia
 Austria*
 Bahrein*
 Belarus*
 Bulgaria*
+Canada*
 Città del Vaticano*
 Congo (Kinshasa)
 Corea (Sud)
+Cuba*
 Danimarca* **
 Estonia
+Finlandia* **
 Francia* **
+Germania
 Giappone
-Indonesia*
+Grenada
+Indonesia
 Libano*
 Liberia
 Liechtenstein*
+Lituania
 Malta*
+Messico*
 Moldova
+Monaco*
+Montenegro*
 Myanmar
 Nuova Zelanda*
 Oman
 Paesi Bassi* **
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Qatar
 Romania* **
-Slovacchia
-Slovenia*
-Spagna*
-Stati Uniti*
-Svizzera*
-Vietnam*
 
 5 agosto
+6 ottobre
 17 aprile
 7 maggio
 7 maggio
 28 giugno
 7 luglio
+12 agosto
 22 luglio
 25 marzo
 30 aprile
+25 gennaio
 5 novembre
 23 aprile
+14 dicembre
 10 ottobre
+22 settembre
 24 giugno
+11 ottobre
 18 maggio
 3 marzo
 8 ottobre
 20 novembre
+27 settembre
 4 agosto
+9 gennaio
 15 febbraio
+11 maggio
+26 luglio
 25 marzo
 17 agosto
 3 luglio
 26 maggio
 26 maggio
 26 maggio
-4 ottobre
-17 luglio
-11 marzo
-26 agosto
-5 maggio
-16 gennaio
-13 maggio
-16 agosto
-
-Entrata in vigore
 
 2009
+2010
 2008
 2010
 2009
 2007
 2008
+2010
 2009
 2009
 2010
+2012
 2008
-2009
-2008
-2008
-2010
-2009
-2008
-2009
 2009
 2010
 2008
+2010
+2008
+2010
+2010
+2009
+2008
+2009
+2010
+2009
+2012
+2010
+2011
+2010
+2008
 2009
 2009
 2010
 2010
 2010
-2007
-2008
-2008
-2009
-2009
-2009
-2008
-2007
 
 5 agosto
+6 ottobre
 17 aprile
 7 maggio
 7 maggio
 1° gennaio
 7 luglio
+12 agosto
 22 luglio
 25 marzo
 30 aprile
+25 gennaio
 5 novembre
 23 aprile
+14 dicembre
 10 ottobre
+22 settembre
 24 giugno
+11 ottobre
 18 maggio
 3 marzo
 8 ottobre
 20 novembre
+27 settembre
 4 agosto
+9 gennaio
 15 febbraio
+11 maggio
+26 luglio
 25 marzo
 17 agosto
 3 luglio
 26 maggio
 26 maggio
 26 maggio
+
+2009
+2010
+2008
+2010
+2009
+2008
+2008
+2010
+2009
+2009
+2010
+2012
+2008
+2009
+2010
+2008
+2010
+2008
+2010
+2010
+2009
+2008
+2009
+2010
+2009
+2012
+2010
+2011
+2010
+2008
+2009
+2009
+2010
+2010
+2010
+
+26 maggio
+26 maggio
+4 ottobre
+17 luglio
+
+2010
+2010
+2007
+2008
+
+26 maggio
+26 maggio
 1° gennaio
 17 luglio
+
+2010
+2010
+2008
+2008
+
+6
+
+54
+
+Entrata in vigore
+
+RU 2008 3365, 2009 3929, 2010 3535 e 2012 4083.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ruanda
+Russia
+San Marino*
+Serbia
+Sierra Leone
+Slovacchia
+Slovenia*
+Spagna*
+Stati Uniti*
+Sudan del Sud
+Svizzera*
+Timor Est
+Uzbekistan
+Vietnam*
+
+1° ottobre
+6 luglio
+2 novembre
+1° settembre
+26 ottobre
 11 marzo
 26 agosto
 5 maggio
 16 gennaio
+3 ottobre
 13 maggio
+24 agosto
+23 gennaio
 16 agosto
-
-2009
-2008
-2010
-2009
-2008
-2008
-2009
-2009
-2010
-2008
-2009
-2008
-2008
-2010
-2009
-2008
-2009
-2009
-2010
-2008
-2009
-2009
-2010
-2010
-2010
-2008
-2008
-2008
-2009
-2009
-2009
-2008
-2007
 
 *
 **
+
+0.784.022
+
+Entrata in vigore
+
+2010
+2010
+2010
+2010
+2010 A
+2008
+2009
+2009
+2009
+2011 A
+2008
+2010 A
+2012
+2007
+
+1° ottobre
+6 luglio
+2 novembre
+1° settembre
+26 ottobre
+11 marzo
+26 agosto
+5 maggio
+16 gennaio
+3 ottobre
+13 maggio
+24 agosto
+23 gennaio
+16 agosto
+
+2010
+2010
+2010
+2010
+2010
+2008
+2009
+2009
+2009
+2011
+2008
+2010
+2012
+2007
 
 Riserve e dichiarazioni.
 Obiezioni.
@@ -4061,10 +4184,10 @@ degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo,
 tedesco e inglese, può essere ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-6
+55
 
-RU 2008 3417, 2009 3929 e 2010 3535.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+0.784.022
 
-54
+56
+
+Telecomunicazioni
