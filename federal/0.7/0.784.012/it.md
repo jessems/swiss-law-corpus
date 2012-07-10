@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Strumento di emendamento del 24 novembre 2006 alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100728-it-pdf-a.pdf"
+version: "2012-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120711/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 28 luglio 2010)
+(Stato 11 luglio 2012)
 
 (Versione consolidata)3
 Preambolo
@@ -2090,18 +2090,19 @@ Relazioni con le altre organizzazioni internazionali
 Al fine di dare un aiuto alla realizzazione di un completo coordinamento
 PP-02 internazionale nel settore delle telecomunicazioni, l’Unione dovrebbe collaborare con le organizzazioni internazionali che hanno interessi ed attività
 connesse.
-Art. 51
-207
 
-Relazioni con Stati non-membri
-
-Tutti gli Stati membri riservano, a sé stessi e alle gestioni riconosciute, la
 27
 
 0.784.012
 
 Telecomunicazioni
 
+Art. 51
+
+Relazioni con Stati non-membri
+
+207
+Tutti gli Stati membri riservano, a sé stessi e alle gestioni riconosciute, la
 PP-98 facoltà di stabilire le condizioni alle quali vengono ammessi gli scambi di
 telecomunicazioni con uno Stato che non è Membro dell’Unione. Se una
 telecomunicazione proveniente da tale Stato è accettata da uno Stato membro, essa dovrà essere trasmessa e, nella misura in cui utilizza i canali di
@@ -2142,13 +2143,21 @@ pregiudicati.
 
 211
 
+28
+
 2)
 
 3. Dopo l’entrata in vigore della presente Costituzione e della Convenzione
 secondo l’articolo 58 della presente Costituzione, lo strumento di ratifica, di
 accettazione o di approvazione ha effetto alla data di deposito presso il
 Segretario generale.
+
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 Art. 53
+
+0.784.012
 
 Adesione
 
@@ -2157,13 +2166,6 @@ Adesione
 PP-98 Convenzione o, fatte salve le disposizioni dell’articolo 2 della presente
 Costituzione, ogni altro Stato menzionato in tale articolo, può aderire in
 qualsiasi momento alla presente Costituzione e alla Convenzione.
-28
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.012
-
 Quest’adesione avviene contestualmente mediante uno strumento unico che
 include sia la Costituzione sia la Convenzione.
 213
@@ -2204,6 +2206,13 @@ Regolamenti amministrativi entra in vigore dalla data o dalle date che vi
 sono menzionate solo per gli Stati membri che hanno notificato al Segretario
 generale, prima di questa data o di queste date, il loro consenso ad essere
 vincolati da tale modifica.
+
+29
+
+0.784.012
+
+Telecomunicazioni
+
 217
 Abrogato
 PP-98
@@ -2214,12 +2223,6 @@ d’approvazione di tale modifica oppure di adesione alla stessa oppure notifica
 vincolato dalla modifica.
 217B 3ter. Ogni Stato membro può anche notificare al Segretario generale che la
 PP-98 ratifica, l’accettazione, l’approvazione di emendamento o l’adesione a
-29
-
-0.784.012
-
-Telecomunicazioni
-
 emendamenti alla presente Costituzione o alla Convenzione conformemente
 all’articolo 55 della Costituzione o 42 della Convenzione, equivale al suo
 consenso ad essere vincolato da una qualsiasi revisione, parziale o totale, dei
@@ -2252,6 +2255,13 @@ conto delle riserve che lo Stato membro potrebbe aver formulato al momento
 della firma della revisione. Ogni consenso ad essere vincolato ai sensi dei
 numeri 216A, 217A, 217B e 218 s’intende tenendo conto delle riserve che lo
 Stato membro in questione potrebbe aver formulato al momento della firma
+30
+
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.012
+
 dei Regolamenti amministrativi e di una qualsiasi revisione che vi è stata
 fatta, a condizione che questo Stato membro mantenga la riserva quando
 notifica al Segretario generale il suo consenso ad essere vincolato.
@@ -2261,15 +2271,7 @@ PP-98
 223
 7. Il Segretario generale informa sollecitamente gli Stati membri di ogni
 PP-98 notifica ricevuta ai sensi del presente articolo.
-
-30
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
 Art. 55
-
-0.784.012
 
 Disposizioni per emendare la presente Costituzione
 
@@ -2306,6 +2308,13 @@ l’accettazione, l’approvazione o l’adesione relativa a una sola parte di t
 strumento di emendamento.
 230
 7. Il Segretario generale notifica a tutti gli Stati membri il deposito di ciaPP-98 scuno strumento di ratifica, di accettazione, di approvazione o di adesione.
+
+31
+
+0.784.012
+
+Telecomunicazioni
+
 231
 
 8. Dopo l’entrata in vigore di ogni strumento di emendamento, si applicano
@@ -2316,12 +2325,6 @@ l’adesione, secondo gli articoli 52 e 53 della presente Costituzione.
 
 9. Dopo che tale strumento di emendamento è entrato in vigore, il Segretario generale lo registra presso il Segretariato dell’Organizzazione delle
 Nazioni Unite, secondo le disposizioni dell’articolo 102 della Carta delle
-31
-
-0.784.012
-
-Telecomunicazioni
-
 Nazioni Unite5. Il numero 241 della presente Costituzione si applica inoltre
 ad ogni strumento di emendamento.
 Art. 56
@@ -2362,6 +2365,18 @@ Entrata in vigore e questioni connesse
 PP-02 plenipotenziari addizionale (Ginevra, 1992) entreranno in vigore il 1° luglio
 1994 tra gli Stati membri che avranno depositato prima di questa data lo
 strumento di ratifica, di accettazione, di approvazione o di adesione.
+
+5
+
+32
+
+RS 0.120
+
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.012
+
 239
 
 2. Alla data di entrata in vigore specificata al numero 238 di cui sopra, la
@@ -2373,22 +2388,9 @@ parti, la Convenzione internazionale delle telecomunicazioni di Nairobi
 
 3. In conformità con le disposizioni dell’articolo 102 della Carta delle
 Nazioni Unite6, il Segretario generale dell’Unione registrerà la presente
-
-5
-6
-
-32
-
-RS 0.120
-RS 0.120
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.012
-
 Costituzione e la Convenzione presso il Segretariato dell’Organizzazione
 delle Nazioni Unite.
+
 241
 4. L’originale della presente Costituzione e della Convenzione redatto in
 PP-98 lingua araba, cinese, francese, inglese, russa e spagnola rimarrà depositato
@@ -2396,7 +2398,11 @@ negli archivi dell’Unione. Il Segretario generale invierà nelle lingue richie
 una copia certificata conforme a ciascuno Stato membro firmatario.
 242
 
+6
+
 5. In caso di divergenze tra i testi della presente Costituzione e della Convenzione nelle diverse lingue, fa fede il testo francese.
+
+RS 0.120
 
 33
 
@@ -2551,184 +2557,219 @@ Antalya 2006
 
 0.784.012
 
-Campo d’applicazione il 28 luglio 20107
+Campo d’applicazione l’11 luglio 20127
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Arabia Saudita*
+Argentina*
 Australia
 Austria* **
 Bahrein*
 Belarus*
 Bulgaria*
+Canada* **
 Congo (Kinshasa)
 Corea del Sud
+Cuba*
 Danimarca* **
 Estonia
+Finlandia* **
 Francia* **
+Germania
 Giappone
+Grenada
 Indonesia
 Kuwait*
 Libano*
 Liberia
 Liechtenstein* **
+Lituania
 Malta* **
+Messico*
 Moldova
+Monaco*
+Montenegro*
 Myanmar*
 Nuova Zelanda* **
 Oman
 Paesi Bassi* **
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Qatar
-Romania* **
-Slovacchia
-Slovenia*
-Spagna*
-Stati Uniti*
-Svizzera*
 
 5 agosto
+6 ottobre
 17 aprile
 7 maggio
 7 maggio
 28 giugno
 7 luglio
+12 agosto
 25 marzo
 30 aprile
+25 gennaio
 5 novembre
 23 aprile
+14 dicembre
 10 ottobre
+22 settembre
 24 giugno
+11 ottobre
 18 maggio
 4 ottobre
 3 marzo
 8 ottobre
 20 novembre
+27 settembre
 4 agosto
+9 gennaio
 15 febbraio
+11 maggio
+26 luglio
 25 marzo
 17 agosto
 3 luglio
 26 maggio
 26 maggio
 26 maggio
-4 ottobre
-17 luglio
-11 marzo
-26 agosto
-5 maggio
-16 gennaio
-13 maggio
-
-7
-
-Entrata in vigore
 
 2009
+2010
 2008
 2010
 2009
 2007
 2008
+2010
 2009 A
 2010
+2012
 2008
-2009
-2008
-2008
-2010
-2007
-2009
-2008
-2009
 2009
 2010
-2009
-2009
-2009
+2008
 2010
+2008
 2010
 2010
 2007
+2009
 2008
-2008
+2009
+2010
+2009
+2012
+2010
+2011
+2010
 2009
 2009
 2009
-2008
+2010
+2010
+2010
 
 5 agosto
+6 ottobre
 17 aprile
 7 maggio
 7 maggio
 1° gennaio
 7 luglio
+12 agosto
 25 marzo
 30 aprile
+25 gennaio
 5 novembre
 23 aprile
+14 dicembre
 10 ottobre
+22 settembre
 24 giugno
+11 ottobre
 18 maggio
 1° gennaio
 3 marzo
 8 ottobre
 20 novembre
+27 settembre
 4 agosto
+9 gennaio
 15 febbraio
+11 maggio
+26 luglio
 25 marzo
 17 agosto
 3 luglio
 26 maggio
 26 maggio
 26 maggio
+
+2009
+2010
+2008
+2010
+2009
+2008
+2008
+2010
+2009
+2010
+2012
+2008
+2009
+2010
+2008
+2010
+2008
+2010
+2010
+2008
+2009
+2008
+2009
+2010
+2009
+2012
+2010
+2011
+2010
+2009
+2009
+2009
+2010
+2010
+2010
+
+26 maggio
+26 maggio
+4 ottobre
+
+2010
+2010
+2007
+
+26 maggio
+26 maggio
 1° gennaio
-17 luglio
-11 marzo
-26 agosto
-5 maggio
-16 gennaio
-13 maggio
 
-2009
-2008
-2010
-2009
-2008
-2008
-2009
-2010
-2008
-2009
-2008
-2008
-2010
-2008
-2009
-2008
-2009
-2009
-2010
-2009
-2009
-2009
 2010
 2010
-2010
-2008
-2008
-2008
-2009
-2009
-2009
 2008
 
-RU 2008 3361, 2009 3927, 2010 2153 e 3533.
+7
+
+Entrata in vigore
+
+RU 2008 3327, 2009 3927, 2010 2153, 3533 e 2012 4081.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 37
 
@@ -2741,9 +2782,37 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Romania* **
+Ruanda
+Russia
+San Marino*
+Serbia
+Sierra Leone
+Slovacchia
+Slovenia*
+Spagna*
+Stati Uniti*
+Sudan del Sud
+Svizzera*
+Timor Est
+Uzbekistan
 Vaticano, Città del*
 Vietnam*
 
+17 luglio
+1° ottobre
+6 luglio
+2 novembre
+1° settembre
+26 novembre
+11 marzo
+26 agosto
+5 maggio
+16 gennaio
+3 ottobre
+13 maggio
+24 agosto
+9 gennaio
 22 luglio
 16 agosto
 
@@ -2754,18 +2823,61 @@ Vietnam*
 
 Entrata in vigore
 
+2008
+2010
+2010
+2010
+2010
+2010 A
+2008
+2009
+2009
+2009
+2011 A
+2008
+2010 A
+2012
 2009
 2007
 
+17 luglio
+1° ottobre
+6 luglio
+2 novembre
+1° settembre
+26 novembre
+11 marzo
+26 agosto
+5 maggio
+16 gennaio
+3 ottobre
+13 maggio
+24 agosto
+9 gennaio
 22 luglio
 1° gennaio
 
+2008
+2010
+2010
+2010
+2010
+2010
+2008
+2009
+2009
+2009
+2011
+2008
+2010
+2012
 2009
 2008
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni, fatte al termine della Conferenza addizionale
-dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte
-integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo,
-in francese, tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, le dichiarazioni e le obiezioni fatte al termine della Conferenza addizionale dei
+plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante
+degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, in francese,
+tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
