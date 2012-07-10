@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Instrument d'amendement du 24 novembre 2006 à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100728-fr-pdf-a.pdf"
+version: "2012-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 28 juillet 2010)
+(Etat le 11 juillet 2012)
 
 (Version consolidée)2
 Préambule
@@ -2622,183 +2622,215 @@ Antalya 2006
 
 0.784.012
 
-Champ d’application le 28 juillet 20106
+Champ d’application le 11 juillet 20126
 Etats parties
 
 Ratification
+Adhésion (A)
 
+Allemagne
 Arabie Saoudite*
+Argentine*
 Australie
 Autriche* **
 Bahreïn*
 Bélarus*
 Bulgarie*
+Canada* **
 Cité du Vatican*
 Congo (Kinshasa)
 Corée (Sud)
+Cuba*
 Danemark* **
 Espagne*
 Estonie
 Etats-Unis*
+Finlande* **
 France* **
+Grenade
 Indonésie
 Japon
 Koweït*
 Liban*
 Libéria
 Liechtenstein* **
+Lituanie
 Malte* **
+Mexique*
 Moldova
+Monaco*
+Monténégro*
 Myanmar*
 Nouvelle-Zélande* **
 Oman
+Ouzbékistan
 Pays-Bas* **
-Antilles néerlandaises
 Aruba
-Qatar
-Roumanie* **
-Slovaquie
-Slovénie*
 
+22 septembre
 5 août
+6 octobre
 17 avril
 7 mai
 7 mai
 28 juin
 7 juillet
+12 août
 22 juillet
 25 mars
 30 avril
+25 janvier
 5 novembre
 5 mai
 23 avril
 16 janvier
+14 décembre
 10 octobre
+11 octobre
 18 mai
 24 juin
 4 octobre
 3 mars
 8 octobre
 20 novembre
+27 septembre
 4 août
+9 janvier
 15 février
+11 mai
+26 juillet
 25 mars
 17 août
 3 juillet
+9 janvier
 26 mai
 26 mai
-26 mai
-4 octobre
-17 juillet
-11 mars
-26 août
 
 6
 
 Entrée en vigueur
 
+2010
 2009
+2010
 2008
 2010
 2009
 2007
 2008
+2010
 2009
 2009 A
 2010
+2012
 2008
 2009
 2009
 2009
+2010
 2008
+2010
 2010
 2008
 2007
 2009
 2008
 2009
+2010
 2009
+2012
+2010
+2011
 2010
 2009
 2009
 2009
+2012
 2010
 2010
-2010
-2007
-2008
-2008
-2009
 
+22 septembre
 5 août
+6 octobre
 17 avril
 7 mai
 7 mai
 1er janvier
 7 juillet
+12 août
 22 juillet
 25 mars
 30 avril
+25 janvier
 5 novembre
 5 mai
 23 avril
 16 janvier
+14 décembre
 10 octobre
+11 octobre
 18 mai
 24 juin
 1er janvier
 3 mars
 8 octobre
 20 novembre
+27 septembre
 4 août
+9 janvier
 15 février
+11 mai
+26 juillet
 25 mars
 17 août
 3 juillet
+9 janvier
 26 mai
 26 mai
-26 mai
-1er janvier
-17 juillet
-11 mars
-26 août
 
+2010
 2009
+2010
 2008
 2010
 2009
 2008
 2008
+2010
+2009
+2009
+2010
+2012
+2008
+2009
 2009
 2009
 2010
 2008
-2009
-2009
-2009
-2008
-2010
-2008
-2008
-2009
-2008
-2009
-2009
-2010
-2009
-2009
-2009
-2010
 2010
 2010
 2008
 2008
+2009
 2008
 2009
+2010
+2009
+2012
+2010
+2011
+2010
+2009
+2009
+2009
+2012
+2010
+2010
 
-RO 2008 3362, 2009 3927, 2010 2153 et 3533.
+La présente publication complète celles qui figurent au RO 2008 3327, 2009 3927,
+2010 2153 3533 et 2012 4081.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 37
 
@@ -2809,12 +2841,97 @@ Télécommunications
 Etats parties
 
 Ratification
+Adhésion (A)
 
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Qatar
+Roumanie* **
+Russie
+Rwanda
+Saint Marin*
+Serbie
+Sierra Leone
+Slovaquie
+Slovénie*
+Soudan du Sud
 Suisse*
+Timor-Leste
 Vietnam*
 
+26 mai
+
+2010
+
+26 mai
+
+2010
+
+26 mai
+26 mai
+4 octobre
+17 juillet
+6 juillet
+1er octobre
+2 novembre
+1er septembre
+26 novembre
+11 mars
+26 août
+3 octobre
 13 mai
+24 août
 16 août
+
+2010
+2010
+2007
+2008
+2010
+2010
+2010
+2010
+2010 A
+2008
+2009
+2011 A
+2008
+2010 A
+2007
+
+26 mai
+26 mai
+1er janvier
+17 juillet
+6 juillet
+1er octobre
+2 novembre
+1er septembre
+26 novembre
+11 mars
+26 août
+3 octobre
+13 mai
+24 août
+1er janvier
+
+2010
+2010
+2008
+2008
+2010
+2010
+2010
+2010
+2010
+2008
+2009
+2011
+2008
+2010
+2008
 
 *
 **
@@ -2822,15 +2939,6 @@ Vietnam*
 38
 
 Entrée en vigueur
-
-2008
-2007
-
-13 mai
-1er janvier
-
-2008
-2008
 
 Réserves et déclarations.
 Objections.
