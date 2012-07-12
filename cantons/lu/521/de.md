@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/52892/de"
+version: "2012-07-13"
+source: "https://www.lexfind.ch/tolv/52893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Aufnahme- und Prüfungsordnung
 für die Ausbildung an der Hochschule Luzern
 (FH Zentralschweiz)
-vom 2. September 2011* (Stand 1. September 2011)
+vom 2. September 2011* (Stand 13. Juli 2012)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf Artikel 11 Unterabsatz e des Zentralschweizer Fachhochschul-Konkordats
@@ -23,7 +23,7 @@ beschliesst:
 I. Allgemeine Bestimmungen
 Art. 1
 
-Grundsatz
+Zweck 2
 
 1
 
@@ -42,6 +42,8 @@ Anrechnung von Studienleistungen, die Module der Hochschule Luzern und die Absch
 * G 2011 238
 1
 SRL Nr. 520
+2
+Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 2
 
@@ -166,6 +168,7 @@ c. entscheidet sie oder er über die Erteilung der Bachelor- und Master-Diplome 
 d. sorgt sie oder er für eine hochstehende Qualität der Ausbildungen, für die Festlegung des Anspruchsniveaus jeder Ausbildung, für die Koordination der Module innerhalb einer Ausbildung und die Koordination von departementsübergreifenden
 Angeboten.
 2
+
 Die Direktorin oder der Direktor legt im Studienreglement die operativen Zuständigkeiten innerhalb des Departementes entsprechend der jeweiligen Organisationsstruktur
 fest.
 
@@ -222,9 +225,12 @@ fachlichen Inhalt, die Lehr- und Lernformen, die Modalitäten der Leistungsnachw
 Für die Teilnahme an einem Modul ist eine Anmeldung erforderlich. Wer ein Modul
 beginnt, ist verpflichtet, das ganze Modul zu absolvieren.
 
-Art. 11 Studienleistungen
+Art. 11
+
+Studienleistungen
 Studienleistungen sind die während des Studiums in verschiedenen Bereichen zu erbringenden Leistungen wie Arbeiten, Prüfungen, Unterrichtspräsenz, Praxisübungen, Projekte und Praxiseinsätze. Die Departemente können solche Leistungen als Voraussetzung für das Erbringen eines Leistungsnachweises oder zum Nachweis einer Leistung
 bezeichnen.
+
 Art. 12
 1
 
@@ -318,11 +324,10 @@ c. Diplomzusatz.
 
 2
 
-Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder MasterStudium und wird vom Fachhochschulrat ausgestellt sowie von der Rektorin oder dem
-Rektor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet. Bei Kooperations-Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen
-gemeinsame Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel
-richtet sich nach der Verordnung über Aufbau und Führung von Fachhochschulen
-(Fachhochschulverordnung, FHSV) 2 des Bundes.
+Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder MasterStudium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem
+Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls
+weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet. Bei Kooperations-Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen gemeinsame Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel richtet sich nach der Verordnung über Aufbau und Führung von Fachhochschulen
+(Fachhochschulverordnung, FHSV) 3 des Bundes. 4
 
 3
 
@@ -332,22 +337,29 @@ alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder Ma
 
 Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über
 akademische und berufliche Qualifikationen.
+5
 
-B. Bachelor-Ausbildung
-Art. 16
-1
+Die Bestimmungen betreffend das Diplom für die Lehrbefähigung an Maturitätsschulen bleiben vorbehalten. 5
 
-Studium
-
-Die Bachelor-Ausbildung umfasst Studienleistungen im Umfang von 180 ECTSCredits. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von drei Jahren.
-
-2
+3
+4
+5
 
 SR 414.711
+Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 8
 
 Nr. 521
+
+B. Bachelor-Ausbildung
+Art. 16
+
+Studium
+Die Bachelor-Ausbildung umfasst Studienleistungen im Umfang von 180 ECTSCredits. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von drei Jahren.
+
+1
 
 2
 Berufsbegleitenden Studierenden können einschlägige Berufstätigkeiten während des
@@ -356,6 +368,7 @@ festlegen, welche Leistungsnachweise im Rahmen der Berufstätigkeit zu erbringen
 Praktika, Berufstätigkeit mit besonderer Begleitung oder Berufstätigkeit, in deren Rahmen besondere Leistungsnachweise erbracht werden müssen, sind nicht einschlägige
 Berufstätigkeiten im Sinne dieser Bestimmung.
 3
+
 Die Struktur der Studiengänge wie auch die Möglichkeiten des berufsbegleitenden
 und/oder teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen.
 
@@ -372,7 +385,6 @@ Prüfungsordnung geregelt.
 Wer an einer anderen Fachhochschule wegen Nichterbringens von Leistungsnachweisen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden
 ist, wird in einem gleichartigen Studiengang nicht zum Studium zugelassen.
 3
-
 Die Departemente können im Studienreglement Artikel 13 Absatz 4 bezüglich des Zulassungsentscheids als analog anwendbar erklären.
 
 Art. 18
@@ -408,6 +420,7 @@ Art. 20
 
 Ausbildung
 Die Master-Ausbildung an der Hochschule Luzern umfasst Studienleistungen im Umfang von mindestens 90 und maximal 120 ECTS-Credits.
+
 1
 
 2
@@ -432,11 +445,14 @@ sind ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss.
 Die Departemente können in den Studienreglementen zusätzliche Aufnahmekriterien
 wie zum Beispiel eine Aufnahmeprüfung oder eine Eignungsabklärung festlegen.
 
-Art. 22 Studienabschluss
+Art. 22
+
+Studienabschluss
 Die Master-Ausbildung ist abgeschlossen, wenn
 a. die hierfür erforderlichen ECTS-Punkte erfolgreich erworben,
 b. die erforderlichen Pflichtmodule erfolgreich absolviert und
 c. die Master-Thesis angenommen bzw. mindestens mit dem Grade «E» bewertet wurden.
+
 Art. 23
 
 Titel
@@ -445,20 +461,98 @@ Die verliehenen Titel lauten
 a. «Master of Science Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MSc Hochschule Luzern/FHZ) oder
 b. «Master of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MA Hochschule Luzern/FHZ).
 
-IV. Schlussbestimmungen
-Art. 24
-1
-
-Unredlichkeiten
-
-Die für das Erbringen der Studienleistungen und der Leistungsnachweise vorgesehenen
-Hilfsmittel werden im Voraus schriftlich bekannt gegeben.
-
 10
 
 Nr. 521
 
+D. Lehrdiplom-Ausbildung für Maturitätsschulen 6
+Art. 23a 7
+
+Ausbildung
+Die Lehrdiplom-Ausbildung für Maturitätsschulen an der Hochschule Luzern umfasst
+fachdidaktische, erziehungswissenschaftliche und berufspraktische Ausbildungsinhalte
+im Umfang von 60 ECTS-Credits.
+
+1
+
 2
+Die Inhalte, das heisst die Struktur der Studiengänge, die konkret erforderliche Anzahl
+ECTS-Credits pro Modul wie auch die Möglichkeiten des teilzeitlichen Studiums regeln
+die Departemente in ihren Studienreglementen und ihren Studienführern.
+3
+
+Die Departemente regeln die Studiengänge, die in Zusammenarbeit mit einer oder
+mehreren anderen Hochschulen durchgeführt werden, in separaten Vereinbarungen.
+
+Art. 23b 8
+
+Zulassung
+
+1
+
+Voraussetzung für die Zulassung zur Lehrdiplom-Ausbildung für Maturitätsschulen an
+der Hochschule Luzern ist ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss.
+2
+
+Die Departemente können in den Studienreglementen zusätzliche Aufnahmekriterien,
+wie zum Beispiel eine Aufnahmeprüfung oder eine Eignungsabklärung, festlegen.
+
+Art. 23c 9
+
+Lehrbefähigung/Berufsqualifikation
+
+1
+
+Die erfolgreich absolvierte Lehrdiplom-Ausbildung führt erst in Kombination mit einer
+erfolgreich absolvierten fachwissenschaftlichen Ausbildung auf Masterstufe zur Lehrbefähigung an Maturitätsschulen.
+
+2
+
+Die Berufsqualifikation setzt sowohl den Erwerb eines Lehr- wie auch eines MasterDiploms voraus, wobei der Masterabschluss zuvor oder gleichzeitig mit der LehrdiplomAusbildung absolviert werden muss.
+
+Art. 23d 10 Studienabschluss
+Die Lehrdiplom-Ausbildung für Maturitätsschulen ist abgeschlossen, wenn
+a. die hierfür erforderlichen ECTS-Punkte erfolgreich erworben und
+b. die erforderlichen Pflichtmodule allesamt erfolgreich absolviert wurden.
+
+6
+
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+9
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+10
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+7
+8
+
+Nr. 521
+
+11
+
+Art. 23e 11 Titel und Lehrdiplom
+1
+
+Die Diplomurkunde sowie der mit dem Diplom verliehene Titel richten sich nach dem
+Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni
+1998 12 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+2
+
+Die Modalitäten für die Erteilung des Lehrdiploms werden in den Studienreglementen
+geregelt.
+
+IV. Schlussbestimmungen
+Art. 24
+
+Unredlichkeiten
+
+1
+
+Die für das Erbringen der Studienleistungen und der Leistungsnachweise vorgesehenen
+Hilfsmittel werden im Voraus schriftlich bekannt gegeben.
+2
+
 Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel
 mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, wie
 namentlich unerlaubte Kommunikation mit Dritten während eines Leistungsnachweises,
@@ -482,13 +576,21 @@ vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehe
 informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die
 Studienreglemente der Departemente.
 2
-
 Von der Leitung Bachelor- bzw. Master-Ausbildung bzw. der Studiengangleitung sowie von Dozierenden gesetzte Termine und Fristen im Zusammenhang mit der gesamten
 Ausbildung oder Teilen davon sind verbindlich. Das Nähere, insbesondere die Zuständigkeiten und die Folgen der Nichteinhaltung von Terminen und Fristen, ist in den Studienreglementen der Departemente geregelt.
+
+11
+12
+
+Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+Ziffer 4.2.2.1. der Erlasssammlung der EDK
+
+12
 
 Art. 26
 1
 
+Nr. 521
 Abbruch des Studiums
 
 Das Studium kann vorzeitig abgebrochen werden.
@@ -498,11 +600,15 @@ Das Studium kann vorzeitig abgebrochen werden.
 Die Studierenden müssen einen Studienabbruch so bald wie möglich der Leitung Bachelor- bzw. Master-Ausbildung oder der Studiengangleitung mitteilen.
 
 3
+
 Für nicht vollständig absolvierte Semester sind die vollen Semestergebühren geschuldet.
 
 Art. 27
 
 Ausschluss
+
+1
+
 Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Bachelor- oder Master-Studium ausschliessen, bei denen sich im Rahmen des Studiums
 oder in der Praxisausbildung herausstellt, dass
 a. die persönliche Eignung für das Studium oder für die Berufsausübung offensichtlich
@@ -510,24 +616,20 @@ nicht genügt,
 b. sie ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind oder
 c. sie in schwerwiegender Weise gegen die Ordnung der Hochschule Luzern und ihrer
 Departemente verstossen haben.
-1
-
-Nr. 521
-
-11
-
 2
+
 Der Ausschluss ist mündlich zu eröffnen und zu begründen und als Entscheid schriftlich zu bestätigen.
 
 Art. 28
 
 Verwaltungsbeschwerde
+
+1
+
 Gegen Entscheide, die gestützt auf diese Aufnahme- und Prüfungsordnung erlassen
 werden, kann beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich
 und begründet Verwaltungsbeschwerde nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 3 geführt werden.
-1
-
+Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 13 geführt werden.
 2
 
 Die Beschwerdefrist beträgt 30 Tage.
@@ -535,44 +637,41 @@ Die Beschwerdefrist beträgt 30 Tage.
 Art. 29
 
 Übergangsbestimmungen
-Die für das Departement Soziale Arbeit massgebenden Übergangsbestimmungen für
-die Bachelor-Ausbildung werden im Anhang 3 zu dieser Aufnahme- und Prüfungsordnung geregelt.
+
 1
 
+Die für das Departement Soziale Arbeit massgebenden Übergangsbestimmungen für
+die Bachelor-Ausbildung werden im Anhang 3 zu dieser Aufnahme- und Prüfungsordnung geregelt.
 2
 
 Studierende, die ihr Studium gestützt auf die Aufnahme- und Prüfungsordnung für das
-Studium an der Hochschule Luzern vom 24. Juni 2005 4 begonnen haben, schliessen dieses nach den Bestimmungen der vorliegenden Aufnahme- und Prüfungsordnung ab.
+Studium an der Hochschule Luzern vom 24. Juni 2005 14 begonnen haben, schliessen
+dieses nach den Bestimmungen der vorliegenden Aufnahme- und Prüfungsordnung ab.
+
+13
+14
+
+SRL Nr. 40
+G 2005 223 (SRL Nr. 521)
+
+Nr. 521
 
 Art. 30
 
+13
 Aufhebung bisherigen Rechts
 
 1
 
 Die Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern vom
-24. Juni 2005 5 wird aufgehoben.
+24. Juni 2005 15 wird aufgehoben.
 2
 
 Die Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern vom
-2. November 2001 6 wird aufgehoben, soweit sie nicht die Nachdiplomstudien und
-Nachdiplomkurse betrifft. Für die bisherigen Diplomstudiengänge gilt sie unter Vorbehalt der Übergangsregelung in Anhang 3 bis zu deren Abschluss weiter.
-
-3
-
-SRL Nr. 40
-G 2005 223 (SRL Nr. 521)
-G 2005 223 (SRL Nr. 521)
-6
-G 2001 337 (SRL Nr. 526)
-4
-5
-
-12
+2. November 2001 16 wird aufgehoben.
 
 Art. 31
 
-Nr. 521
 Inkrafttreten
 
 Die Aufnahme- und Prüfungsordnung tritt rückwirkend auf den 1. September 2011 in
@@ -583,9 +682,15 @@ Im Namen des Fachhochschulrates
 Der Präsident: Anton Lauber
 Der Sekretär: Josef Baumann
 
-Nr. 521
+15
+16
 
-13
+G 2005 223 (SRL Nr. 521)
+G 2001 337 (SRL Nr. 526)
+
+14
+
+Nr. 521
 Anhang 1
 
 Aufnahme- und Prüfungsordnung
@@ -602,9 +707,9 @@ e. eine andere gleichwertige, d.h. mindestens dreijährige Ausbildung auf Sekund
 und erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern –
 Technik & Architektur; dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
 
-14
-
 Nr. 521
+
+15
 Anhang 2
 
 Aufnahme- und Prüfungsordnung
@@ -628,14 +733,13 @@ der Sekundarstufe II verfügen und eine mindestens einjährige geregelte Arbeits
 nach Bestehen einer Aufnahmeprüfung aufgenommen. Die Aufnahmeprüfung hat das
 Niveau einer Berufsmaturitätsprüfung. Es besteht kein Rechtsanspruch auf die Durchführung von Aufnahmeprüfungen.
 
-Nr. 521
+16
 
-15
+Nr. 521
 Anhang 3
 
-Aufnahme- und Prüfungsordnung
-für die Bachelor-Ausbildung an der Hochschule
-Luzern – Soziale Arbeit: Zulassungsvoraussetzungen und Übergangsbestimmungen
+Aufnahme- und Prüfungsordnung für die BachelorAusbildung an der Hochschule Luzern – Soziale
+Arbeit: Zulassungsvoraussetzungen 17
 I. Zulassungsvoraussetzungen
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine anerkannte Berufsmaturität,
@@ -653,16 +757,13 @@ Die Aufnahme ist bei Vorliegen der formalen Voraussetzungen insbesondere beschr�
 durch die Anzahl der zur Verfügung stehenden Studienplätze und durch das relative
 Verhältnis des Ergebnisses der Eignungsabklärung zu den Ergebnissen anderer Bewerberinnen und Bewerber.
 
-16
+II. ... 18
 
-Nr. 521
+17
+18
 
-II. Übergangsbestimmungen
-Studierende, welche ihr Studium an der Hochschule Luzern – Soziale Arbeit vor dem
-Wintersemester 2005/06 aufgenommen haben, können den Fachhochschulabschluss
-nach der bis anhin geltenden Aufnahme- und Prüfungsordnung erwerben. Studierenden,
-welche Qualifikationsschritte nach der alten Aufnahme- und Prüfungsordnung begonnen, aber nicht abgeschlossen haben oder einen Ausweis einer andern Fachhochschule
-vorlegen, anerkennt die zuständige Stelle auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen des Bachelor-Studiums.
+Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+Aufgehoben durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 Nr. 521
 
@@ -689,16 +790,14 @@ Zusätzlich zu den Zulassungsvoraussetzungen gemäss Absatz 1 ist entweder:
 a. der Nachweis einer mindestens einjährigen einschlägigen gestalterischen Arbeitspraxis zu erbringen oder
 b. der Besuch des einjährigen gestalterischen Vorkurses an der Hochschule Luzern –
 Design & Kunst oder einer gleichwertigen Vorbildung zu absolvieren.
+
 3
 In jedem Fall muss zusätzlich eine künstlerisch-gestalterische Eignungsprüfung an der
 Hochschule Luzern – Design & Kunst bestanden werden.
 
-Ziffer II
-
-Bachelor-Studienrichtung Design Management International
+Ziffer II Bachelor-Studienrichtung Design Management International
 Für diese Studienrichtung entfällt die Voraussetzung einer gestalterischen Vorbildung.
 Das Verständnis für Kunst und Design wird im Rahmen der Eignungsabklärung geprüft.
-
 Ziffer III
 
 Besondere Begabung
