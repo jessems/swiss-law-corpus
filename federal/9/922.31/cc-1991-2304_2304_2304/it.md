@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20100801-it-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20120715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 1° agosto 2010)
+del 30 settembre 1991 (Stato 15 luglio 2012)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -138,16 +138,17 @@ d.
 
 è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni possono consentire eccezioni per persone che abitano all’interno della bandita e
 per zone parzialmente protette. Le persone legittimate alla caccia o i militari
-hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
 
 [RU 1987 600. RU 2004 4929 art. 20]. Vedi ora la LF del 18 giu. 2004 sulle raccolte del
 diritto federale e sul Foglio federale (RS 170.512).
-Nuovo testo giusta il n. I dell’O del 18 feb. 2004 (RU 2004 1265).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004
+(RU 2004 1265).
 
 922.31
 
 Bandite federali
 
+hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
 tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I
 guardiacaccia sono legittimati ad adoperare armi e trappole;
 e.
@@ -200,7 +201,6 @@ delle bandite.
 3 Nelle bandite va rivolta particolare attenzione alla conservazione dei biotopi a
 
 tenore dell’articolo 18 capoverso 1bis LPNP, segnatamente come spazi vitali dei
-
 6
 7
 8
@@ -209,7 +209,8 @@ La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 RS 172.010
 Introdotto dal n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
 
 3
 
@@ -249,6 +250,8 @@ una patente di caccia.
 3 Alle entrate principali delle bandite e nel caso di biotopi particolarmente degni di
 
 protezione, all’interno di tali zone, si debbono collocare cartelli che forniscano indicazioni in merito alla zona protetta, allo scopo protettivo ed ai principali provvedimenti protettivi.
+4 L’Ufficio federale di topografia iscrive nelle carte nazionali per attività sulla neve
+le bandite federali di caccia nonché i percorsi utilizzabili al loro interno.9
 
 Sezione 3: Prevenzione dei danni arrecati dalla selvaggina
 Art. 8
@@ -267,6 +270,16 @@ l’esodo di cinghiali.
 
 dalla selvaggina.
 
+9
+
+4
+
+Introdotto dal n. II 1 dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+
+922.31
+
+Bandite federali
+
 Sezione 4: Provvedimenti venatori
 Art. 9
 
@@ -275,12 +288,6 @@ Regolazione degli effettivi
 1 I Cantoni provvedono affinché gli effettivi di ungulati cacciabili che vivono nelle
 
 bandite siano adeguati di continuo alle condizioni locali, e che vi sia una struttura
-4
-
-922.31
-
-Bandite federali
-
 naturale delle classi d’età e di sesso. Essi tengono conto, al riguardo, delle necessità
 dell’agricoltura, della protezione della natura, e del paesaggio e della conservazione
 della foresta.
@@ -298,7 +305,7 @@ possono essere regolati o ridotti periodicamente (zone parzialmente protette).
 
 3 Prima di prendere provvedimenti di regolazione nelle zone integralmente protette
 
-dev’essere chiesto il parere dell’Ufficio federale9.
+dev’essere chiesto il parere dell’Ufficio federale10.
 4 Per
 
 le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento
@@ -330,18 +337,11 @@ Statuto e nomina
 diritti di polizia giudiziaria come all’articolo 26 della legge sulla caccia.
 2 I guardiacaccia delle bandite sono funzionari cantonali.
 3 Sono subordinati al servizio cantonale competente.
-4 Sono nominati dal Cantone. La documentazione inerente alle nomine previste va
 
-sottoposta per parere all’Ufficio federale.
-5 Se le bandite sono in prossimità delle frontiere nazionali, i compiti di polizia della
+10
 
-caccia vanno affidati anche alle guardie di confine.
-
-9
-
-Nuova espressione giusta il n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
+Nuova espr. giusta il n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1°
+mar. 2000 (RU 2000 703).
 
 5
 
@@ -349,6 +349,12 @@ coordinamento e la semplificazione delle procedure d’approvazione dei piani
 
 Caccia
 
+4 Sono nominati dal Cantone. La documentazione inerente alle nomine previste va
+
+sottoposta per parere all’Ufficio federale.
+5 Se le bandite sono in prossimità delle frontiere nazionali, i compiti di polizia della
+
+caccia vanno affidati anche alle guardie di confine.
 Art. 12
 
 Compiti
@@ -424,14 +430,13 @@ Formazione
 2 L’Ufficio federale indice corsi di perfezionamento per le esigenze particolari delle
 
 bandite.
-
 6
 
 922.31
 
 Bandite federali
 
-Sezione 6:10 Indennità
+Sezione 6:11 Indennità
 Art. 14
 
 Sorveglianza
@@ -495,15 +500,8 @@ sato.
 
 Art. 16
 Abrogato
-Art. 17
 
-Competenza e procedura
-
-1 L’Ufficio federale stipula l’accordo programmatico con l’autorità cantonale compe-
-
-tente.
-
-10
+11
 
 Nuovo testo giusta il n. I 22 dell’O del 7 nov. 2007 sulla Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
@@ -512,9 +510,15 @@ vigore dal 1° gen. 2008 (RU 2007 5823).
 7
 
 922.31
+Art. 17
 
 Caccia
 
+Competenza e procedura
+
+1 L’Ufficio federale stipula l’accordo programmatico con l’autorità cantonale compe-
+
+tente.
 2 L’Ufficio federale emana direttive relative alla procedura in materia di accordi
 
 programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto
@@ -523,22 +527,22 @@ dell’accordo programmatico.
 
 il pagamento del sussidio, la rendicontazione e il controllo, nonché per
 l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
-199111 sulla protezione della natura e del paesaggio.
+199112 sulla protezione della natura e del paesaggio.
 
 Sezione 7: Disposizioni finali
 Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 agosto 198112 sulle bandite federali è abrogata.
+L’ordinanza del 19 agosto 198113 sulle bandite federali è abrogata.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1992.
 
-11
 12
+13
 
 8
 
@@ -548,7 +552,7 @@ RS 451.1
 Bandite federali
 
 922.31
-Appendice 113
+Appendice 114
 (art. 2 cpv. 1)
 
 Bandite federali
@@ -581,9 +585,9 @@ Bandite federali
 27. Creux-du-Van NE
 28. Grand Muveran VD
 29. Les Bimis-Ciernes Picat VD
-13
+14
 
-Aggiornato dal n. I dell’O del 18 feb. 2004 (RU 2004 1265).
+Aggiornato dal n. I dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2004 1265).
 
 9
 
@@ -612,15 +616,15 @@ Appendice 2
 (art. 2 cpv. 2 e 3)
 
 Bandite federali
-Inventario federale delle bandite federali14
+Inventario federale delle bandite federali15
 
-14
+15
 
-L’inventario, e relative sue modifiche, non é pubblicato nella RU. Fanno accezione a ciò
-le modifiche del 18 feb. 2004, apparse nella RU del 9 mar. 2004 (RU 2004 1265). Il testo
-può essere richiesto separatamente presso l’Ufficio dell’ambiente UFAM, 3003 Berna,
-http://www.bafu.admin.ch/publikationen/index.html?lang=it (vedi RU 1994 1902, 2000
-2119, 2002 4340 4341, 2003 863, 2010 3329).
+L’inventario, e le sue mod., non é pubblicato nella RU (vedi RU 1994 1902, 2000 2119,
+2002 4340 4341, 2003 863, 2010 3329). Fanno eccezione le mod. del 18 feb. 2004,
+apparse nella RU del 9 mar. 2004 (RU 2004 1265). Il testo può essere richiesto presso
+l’Ufficio dell’ambiente, UFAM, 3003 Berna o all'indirizzo Internet seguente:
+www.bafu.admin.ch/publikationen/index.html?lang=it
 
 11
 
