@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Verordnung vom 10. Juni 1985 zum Forschungs- und Innovationsförderungsgesetz (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20120101-de-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20120715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20120715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Forschungs- und Innovationsförderungsgesetz
 420.11
 
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)1
-vom 10. Juni 1985 (Stand am 1. Januar 2012)
+vom 10. Juni 1985 (Stand am 15. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16b Absatz 1 Buchstabe d und 32 des Forschungs- und
@@ -33,7 +33,8 @@ Anerkennung
 Als neue Institutionen der Forschungsförderung können wissenschaftliche Institutionen anerkannt werden, die
 a.
 
-Aufgaben nach den Artikeln 7 und 9 FIFG erfüllen, an denen ein bedeutendes öffentliches Interesse besteht und die nicht von bereits anerkannten Institutionen wahrgenommen werden, und
+Aufgaben nach den Artikeln 7 und 9 FIFG erfüllen, an denen ein
+bedeutendes öffentliches Interesse besteht und die nicht von bereits anerkannten Institutionen wahrgenommen werden, und
 
 b.
 
@@ -189,16 +190,6 @@ Prüfung und Wahl der Programme
 
 Staatssekretariat veranlasst die Prüfung der Programmskizzen. Zu diesem
 Zweck:
-
-6
-7
-
-8
-9
-10
-11
-12
-
 a.
 
 beauftragt es den Steuerungsausschuss Bildung, Forschung und Technologie,
@@ -208,6 +199,18 @@ b.
 
 klärt es bei der Anwenderseite den erwarteten Nutzen der gemäss Programmskizzen in Aussicht gestellten Forschungsergebnisse ab und holt hierfür die
 Stellungnahme interessierter Kreise aus Politik und Gesellschaft ein.12
+
+2 Das Staatssekretariat trifft in Kenntnis der Konsultationsergebnisse nach Absatz 1
+periodisch eine Auswahl von Vorschlägen für neue Programme und unterbreitet
+
+6
+7
+
+8
+9
+10
+11
+12
 
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
@@ -231,8 +234,6 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
 
 Förderung der Forschung und Innovation
 
-2 Das Staatssekretariat trifft in Kenntnis der Konsultationsergebnisse nach Absatz 1
-periodisch eine Auswahl von Vorschlägen für neue Programme und unterbreitet
 diese dem EDI.13 Es kann sich dabei auf die Stellungnahme des Schweizerischen
 Wissenschafts- und Technologierates abstützen.
 3 Das EDI beantragt dem Bundesrat periodisch die Durchführung von ein bis drei
@@ -275,6 +276,10 @@ Berichterstattung, Auswertung und Wirkungsprüfung17
 
 1 Der Schweizerische Nationalfonds informiert die Öffentlichkeit und die Interessierten regelmässig über den Stand und den Fortgang der Arbeiten in den Nationalen
 Forschungsprogrammen.18
+2 Nach Abschluss eines Programms erstellt er einen Schlussbericht, der den Interes-
+
+sierten eine Auswertung und Verwendung der Ergebnisse ermöglicht und in welchem dargelegt wird, inwieweit die im Ausführungsplan vorgegebenen Ziele erreicht
+worden sind.
 
 13
 14
@@ -302,17 +307,14 @@ Forschungs- und Innovationsförderungsverordnung
 
 420.11
 
-2 Nach Abschluss eines Programms erstellt er einen Schlussbericht, der den Interes-
-
-sierten eine Auswertung und Verwendung der Ergebnisse ermöglicht und in welchem dargelegt wird, inwieweit die im Ausführungsplan vorgegebenen Ziele erreicht
-worden sind.
 3 Bei der Erfüllung ihrer Aufgaben berücksichtigt die Bundesverwaltung die Ergeb-
 
 nisse der Nationalen Forschungsprogramme; sie unterstützt deren Umsetzung ausserhalb der Verwaltung.
 4 Ein abgeschlossenes Nationales Forschungsprogramm wird nach Bedarf einer ein-
 
-maligen Wirkungsprüfung unterzogen. Das Staatssekretariat19 entscheidet in Absprache mit dem Schweizerischen Nationalfonds über die Modalitäten und erteilt die
-entsprechenden Aufträge.20
+maligen Wirkungsprüfung unterzogen. Das Staatssekretariat19 entscheidet in
+Absprache mit dem Schweizerischen Nationalfonds über die Modalitäten und erteilt
+die entsprechenden Aufträge.20
 Art. 8a21
 
 Richtlinien
@@ -331,14 +333,6 @@ Zweck und Inhalt
 1 Mit der Errichtung von Nationalen Forschungsschwerpunkten werden namentlich
 
 die folgenden Ziele angestrebt:
-
-19
-
-20
-21
-22
-23
-
 a.
 
 die Erhaltung und nachhaltige Stärkung der Position der Schweiz in strategisch wichtigen Forschungsbereichen durch Förderung der Forschung von
@@ -346,7 +340,23 @@ höchster Qualität;
 
 b.
 
-die nachhaltige Erneuerung und Optimierung der schweizerischen Forschungsstrukturen durch Förderung der Arbeitsteilung und Koordination unter den Forschungsinstitutionen sowie deren internationale Vernetzung;
+die nachhaltige Erneuerung und Optimierung der schweizerischen Forschungsstrukturen durch Förderung der Arbeitsteilung und Koordination
+unter den Forschungsinstitutionen sowie deren internationale Vernetzung;
+
+c.
+
+die verbesserte Abstimmung von Fördermassnahmen hinsichtlich der Grundlagenforschung, des Wissens- und Technologietransfers sowie der Ausbildung des wissenschaftlichen Nachwuchses durch eine entsprechend orientierte und kohärente Förderungsstrategie.
+
+2 Ein
+
+Nationaler Forschungsschwerpunkt ist ein institutionell abgestütztes Forschungsvorhaben von gesamtschweizerischer Bedeutung. Er besteht aus einem Kompetenzzentrum (Leading House) und einem damit verbundenen Netz von Partnern
+
+19
+
+20
+21
+22
+23
 
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
 ganzen Text vorgenommen.
@@ -362,19 +372,12 @@ Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 5
 
 420.11
-c.
 
 Förderung der Forschung und Innovation
 
-die verbesserte Abstimmung von Fördermassnahmen hinsichtlich der Grundlagenforschung, des Wissens- und Technologietransfers sowie der Ausbildung des wissenschaftlichen Nachwuchses durch eine entsprechend orientierte und kohärente Förderungsstrategie.
-
-2 Ein
-
-Nationaler Forschungsschwerpunkt ist ein institutionell abgestütztes Forschungsvorhaben von gesamtschweizerischer Bedeutung. Er besteht aus einem Kompetenzzentrum (Leading House) und einem damit verbundenen Netz von Partnern
 und Partnerinstitutionen aus dem Hochschulbereich oder ausserhalb des Hochschulbereiches, ist einem klar bezeichneten und thematisch abgegrenzten Forschungsgebiet zugeordnet und verfügt über eine angemessene personelle und materielle
 Unterstützung durch die Institution, an welcher sein Kompetenzzentrum errichtet
 wird.
-
 3 Ein Nationaler Forschungsschwerpunkt hat eine Laufdauer von maximal zwölf
 
 Jahren. Es gelten die folgenden Grundsätze:
@@ -407,11 +410,6 @@ die operative Steuerung und Kontrolle der Finanzmittel des Nationalen Forschungs
 5 Ein Kompetenzzentrum (Leading House) nach den Absätzen 2 und 4 kann an fol-
 
 genden Institutionen errichtet werden:
-
-24
-
-6
-
 a.
 
 an Organen der Hochschulforschung nach Artikel 5 Buchstabe b FIFG;
@@ -435,13 +433,7 @@ e.
 an weiteren Forschungsstätten, sofern diese einen wesentlichen Beitrag zur
 Erreichung der Ziele nach Absatz 1 garantieren können.
 
-SR 414.71
-
-Forschungs- und Innovationsförderungsverordnung
-
 Art. 8c
-
-420.11
 
 Allgemeine Zuständigkeiten im Auswahl- und
 Entscheidverfahren
@@ -451,6 +443,17 @@ Entscheidverfahren
 Programmes der Nationalen Forschungsschwerpunkte durch. Im Rahmen eines
 zweistufigen Auswahl- und Entscheidverfahrens (Skizzen und Anträge) ist er für die
 wissenschaftliche Beurteilung der Vorhaben verantwortlich. Dabei:
+
+24
+
+6
+
+SR 414.71
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
+
 a.
 
 beurteilt und prüft er unter Beizug ausländischer Experten oder Expertinnen
@@ -458,7 +461,8 @@ die wissenschaftlichen Aspekte der Skizzen und Anträge für Nationale Forschung
 
 b.
 
-empfiehlt er eine Auswahl wissenschaftlich hoch bewerteter Anträge für Nationale Forschungsschwerpunkte zur Durchführung.
+empfiehlt er eine Auswahl wissenschaftlich hoch bewerteter Anträge für
+Nationale Forschungsschwerpunkte zur Durchführung.
 
 2 Das Staatssekretariat ist für die forschungs- und hochschulpolitische Beurteilung
 
@@ -504,6 +508,10 @@ zur Errichtung bestimmten Nationalen Forschungsschwerpunkte.
 
 Forschungsschwerpunkt beteiligten Stellen den vom EDI gesetzten Finanzrahmen
 und die für die Umsetzung gemachten Auflagen. Er beachtet den Grundsatz, dass die
+im Rahmen von Nationalen Forschungsschwerpunkten erarbeiteten Forschungsresultate nach den Artikeln 7 Absatz 1 und 28 Absatz 1 FIFG öffentlich sind.
+3 Er konsultiert das Staatssekretariat für die vorgesehene Regelung nach Absatz 2.
+
+Vertragliche Regelungen zwischen dem Schweizerischen Nationalfonds und den
 
 7
 
@@ -511,10 +519,6 @@ und die für die Umsetzung gemachten Auflagen. Er beachtet den Grundsatz, dass d
 
 Förderung der Forschung und Innovation
 
-im Rahmen von Nationalen Forschungsschwerpunkten erarbeiteten Forschungsresultate nach den Artikeln 7 Absatz 1 und 28 Absatz 1 FIFG öffentlich sind.
-3 Er konsultiert das Staatssekretariat für die vorgesehene Regelung nach Absatz 2.
-
-Vertragliche Regelungen zwischen dem Schweizerischen Nationalfonds und den
 beteiligten Institutionen sind nur rechtskräftig, wenn sie das Staatssekretariat bezüglich der Vorgaben des EDI gemäss Artikel 8c Absatz 3 genehmigt hat.25
 Art. 8f
 
@@ -753,17 +757,20 @@ Die Beiträge werden an Institutionen entrichtet, welche im Rahmen entsprechende
 
 c.
 
-Die Höhe der Beiträge muss in einem angemessenen Verhältnis zu den Eigenleistungen der begünstigten Institutionen zu Gunsten der Valorisierung
+Die Höhe der Beiträge muss in einem angemessenen Verhältnis zu den
+Eigenleistungen der begünstigten Institutionen zu Gunsten der Valorisierung
 des Wissens sowie des Technologie- und Wissenstransfers stehen.
 
 d.32 Das zuständige Departement schliesst mit der begünstigten Institution eine
 Leistungsvereinbarung ab. Das EDI kann diese Kompetenz an das Staatssekretariat delegieren (Art. 31a FIFG).
+e.
 
 29
 30
 31
 32
 
+Die Bundesstellen koordinieren ihre Fördermassnahmen; sie stellen namentlich sicher, dass die Leistungsvereinbarungen hinsichtlich Höhe der Beiträge,
 Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1861). Fassung gemäss Ziff. I
@@ -776,14 +783,11 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 11
 
 420.11
-e.
 
 Förderung der Forschung und Innovation
 
-Die Bundesstellen koordinieren ihre Fördermassnahmen; sie stellen namentlich sicher, dass die Leistungsvereinbarungen hinsichtlich Höhe der Beiträge,
 Aufgabenzuweisung und Kontrollverfahren ausreichend aufeinander abgestimmt sind. Im Rahmen der Gesuchsprüfung können sie zu diesem Zweck
 gemeinsam beauftragte Fachleute beiziehen.33
-
 Art. 10a34
 
 Gemeinsame Absichtserklärungen auf dem Gebiete von COST
@@ -804,7 +808,8 @@ der Nuklearenergie-Agentur (NEA)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation ist befugt, den Abschluss von Vollzugsübereinkommen sowie die Beteiligung an
 darin vorgesehenen neuen Projekten zur Zusammenarbeit in der Energieforschung
-im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zu beschliessen. Es kann diese Kompetenz dem Bundesamt für Energie und dem Eidgenössischen Nuklearsicherheitsinspektorat übertragen.
+im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zu beschliessen. Es kann diese Kompetenz dem Bundesamt für
+Energie und dem Eidgenössischen Nuklearsicherheitsinspektorat übertragen.
 Art. 10d38
 
 Vollzugsübereinkommen im Rahmen der Europäischen
@@ -813,6 +818,8 @@ Atomgemeinschaft (EURATOM)
 1 Das EDI ist befugt, die Erneuerung von Vollzugsübereinkommen im Rahmen des
 
 Abkommens vom 14. September 197839 über die Zusammenarbeit zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft auf
+dem Gebiet der kontrollierten Kernfusion und der Plasmaphysik zu beschliessen.
 
 33
 34
@@ -841,8 +848,6 @@ Forschungs- und Innovationsförderungsverordnung
 
 420.11
 
-Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft auf
-dem Gebiet der kontrollierten Kernfusion und der Plasmaphysik zu beschliessen.
 2 Für Verlängerungen im Rahmen geltender Vollzugsübereinkommen ist das Staats-
 
 sekretariat zuständig.
@@ -899,7 +904,9 @@ Beiträge.
 
 wird umgesetzt über gemeinsame Forschungsprogramme, die gemeinsame Nutzung
 von Laboratorien, die Verleihung von gemeinsamen Hochschulabschlüssen, die
-
+Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden
+sowie durch punktuelle Projekte.
+3 Projekte werden unterstützt, wenn die Partnerländer die Reziprozität gewährleisten.
 40
 41
 
@@ -914,9 +921,6 @@ Eingefügt durch Ziff. I der V vom 27. Febr. 2008 , in Kraft seit 1. April 2008
 
 Förderung der Forschung und Innovation
 
-Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden
-sowie durch punktuelle Projekte.
-3 Projekte werden unterstützt, wenn die Partnerländer die Reziprozität gewährleisten.
 4 Wenn das wissenschaftspolitische Interesse für die Schweiz und die wissenschaft-
 
 liche Exzellenz eines Projekts dies rechtfertigen, kann das Staatssekretariat vom
@@ -945,7 +949,8 @@ Schwerpunktländern während der vierjährigen Beitragsperiode zugesprochen werd
 kann.
 2 Das Staatssekretariat schliesst mit jedem Leading House einen Leistungsvertrag ab,
 
-der die Ziele der bilateralen wissenschaftlichen Zusammenarbeit aufgrund des genehmigten Zusammenarbeitsplans, die vom Leading House zu erbringenden Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling) festlegt.
+der die Ziele der bilateralen wissenschaftlichen Zusammenarbeit aufgrund des
+genehmigten Zusammenarbeitsplans, die vom Leading House zu erbringenden Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling) festlegt.
 Art. 10i
 
 Nationaler Steuerungsausschuss
@@ -976,14 +981,7 @@ des Leading House.
 3 Vertreterinnen und Vertreter weiterer Institutionen können mit beratender Stimme
 
 zu den Sitzungen eingeladen werden.
-
-14
-
-Forschungs- und Innovationsförderungsverordnung
-
 Art. 10j
-
-420.11
 
 Gemischte Arbeitsgruppen
 
@@ -991,6 +989,12 @@ Gemischte Arbeitsgruppen
 
 setzen die Schweiz und das betreffende Partnerland eine aus Vertretungen beider
 Länder zusammengesetzte Arbeitsgruppe ein.
+14
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
+
 2 Die Schweizer Vertretung in der Arbeitsgruppe setzt sich zusammen aus je einer
 
 Vertreterin oder einem Vertreter:
@@ -1054,6 +1058,16 @@ bilateralen Arbeitsgruppen weitergeleitet, die die Projekte aufgrund der Grunds�
 in den bilateralen Abkommen, der Prioritäten der bilateralen wissenschaftlichen
 Zusammenarbeit und der von beiden Seiten zur Verfügung gestellten Mittel prüfen.
 
+3
+
+Die von den bilateralen Arbeitsgruppen ausgewählten Projekte werden in einem
+Leistungsvertrag zwischen dem Staatssekretariat und dem Leading House festgehalten. Der Leistungsvertrag vermerkt für jedes Projekt den Inhalt, die Dauer, die
+Finanzierungsmodalitäten und Beträge, die Beteiligung Dritter und das Reporting.
+
+4
+
+Das Staatssekretariat teilt den Projektverantwortlichen die Entscheide mit.
+
 42
 
 Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
@@ -1064,16 +1078,6 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 420.11
 
 Förderung der Forschung und Innovation
-
-3
-
-Die von den bilateralen Arbeitsgruppen ausgewählten Projekte werden in einem
-Leistungsvertrag zwischen dem Staatssekretariat und dem Leading House festgehalten. Der Leistungsvertrag vermerkt für jedes Projekt den Inhalt, die Dauer, die
-Finanzierungsmodalitäten und Beträge, die Beteiligung Dritter und das Reporting.
-
-4
-
-Das Staatssekretariat teilt den Projektverantwortlichen die Entscheide mit.
 
 3. Abschnittter:43 Förderung der Innovation
 (Art. 16a–16i FIFG)
@@ -1128,16 +1132,10 @@ und Entwicklung
 lung mit Beiträgen nur dann, wenn die Umsetzungspartner aufzeigen, dass eine
 wirkungsvolle Umsetzung der Forschungsergebnisse des Projekts am Markt erwartet
 werden kann. Dabei sind zu berücksichtigen:
+
 43
 
 16
-
-Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
 
 a.
 
@@ -1152,13 +1150,18 @@ c.
 
 der beim Umsetzungspartner voraussichtlich resultierende wirtschaftliche
 Nutzen.
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
 
 2 Die KTI unterstützt ein Projekt höchstens bis zum Nachweis der Marktfähigkeit der
 
 Produkte oder Verfahren.
 3 Direkte Beiträge an die Umsetzungspartner sind ausgeschlossen.
 
-Art. 10obis 44
 Art. 10p
 
 Beitragsberechtigte Forschungsinstitutionen
@@ -1173,11 +1176,11 @@ des ETH-Bereichs;
 
 b.
 
-die nach dem Universitätsförderungsgesetz vom 8. Oktober 199945 beitragsberechtigten Universitäten und Universitätsinstitutionen;
+die nach dem Universitätsförderungsgesetz vom 8. Oktober 199944 beitragsberechtigten Universitäten und Universitätsinstitutionen;
 
 c.
 
-die nach dem Fachhochschulgesetz vom 6. Oktober 199546 genehmigten
+die nach dem Fachhochschulgesetz vom 6. Oktober 199545 genehmigten
 Fachhochschulen;
 
 d.
@@ -1187,11 +1190,6 @@ die nach kantonalem Recht anerkannten pädagogischen Hochschulen.
 2 Die KTI beurteilt, ob eine Forschungsstätte beitragsberechtigt ist, nach den folgen-
 
 den Kriterien:
-
-44
-45
-46
-
 a.
 
 Die Forschungstätigkeit ist als Zweck der Forschungsstätte festgelegt;
@@ -1210,17 +1208,6 @@ d.
 Die Forschungsstätte arbeitet regelmässig mit Hochschulen nach Absatz 1
 zusammen.
 
-Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
-31. Dez. 2011 (AS 2011 4541).
-SR 414.20
-SR 414.71
-
-17
-
-420.11
-
-Förderung der Forschung und Innovation
-
 Art. 10q
 
 Beteiligung der Umsetzungspartner
@@ -1234,14 +1221,28 @@ Barzahlung an die beitragsberechtigte Institution erbringen.
 
 a.
 
-…47
+einen Satz unter 10 Prozent festlegen, wenn die wirtschaftliche Leistungsfähigkeit des Umsetzungspartners nicht ausreicht;
 
-abis.48 einen Satz unter 10 Prozent festlegen oder gänzlich auf die Barzahlung verzichten, wenn die wirtschaftliche Leistungsfähigkeit des Umsetzungspartners
-nicht ausreicht;
+abis.46 ...
 b.
+
+44
+45
+46
 
 einen Satz über 10 Prozent festlegen, wenn die durch die beitragsberechtigte
 Forschungsinstitution zu leistende Forschung einen ausgeprägten Dienstleistungscharakter aufweist.
+
+SR 414.20
+SR 414.71
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2012 (AS 2011 3151).
+
+17
+
+420.11
+
+Förderung der Forschung und Innovation
 
 3 Die KTI kann die Beteiligung des Umsetzungspartners an den gesamten Projekt-
 
@@ -1269,12 +1270,6 @@ Vorhaben ohne Umsetzungspartner
 
 mit bedeutendem Innovationspotenzial ohne Umsetzungspartner unterstützen, wenn
 diese Vorprojekte:
-
-47
-48
-
-18
-
 a.
 
 Ergebnisse namentlich in der Form von Computersimulationen, Modellrechnungen, experimentell gewonnenen Messergebnissen, statistischen Erhebungen sowie Berichten über präklinische und klinische Studien liefern;
@@ -1287,14 +1282,6 @@ von Forschungsresultaten sowie der damit verbundenen Risiken dienen; und
 c.
 
 in einer frühen Entwicklungsphase durchgeführt werden mit dem Ziel, potenzielle Umsetzungspartner von der Attraktivität einer wirtschaftlichen Nutzung der Forschungsresultate zu überzeugen.
-Suspendiert bis zum 14. Juli 2012 durch Ziff. II der V vom 22. Juni 2011, mit Wirkung
-seit 15. Juli 2011 (AS 2011 3151).
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2012 (AS 2011 3151).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
 
 2 Sie
 
@@ -1310,6 +1297,8 @@ Forschung und Entwicklung
 sowie die Beteiligung der Umsetzungspartner werden auf der Grundlage der anrechenbaren Gesamtprojektkosten bemessen.
 2 Die anrechenbaren Gesamtprojektkosten sind:
 
+18
+
 a.
 
 die Personalkosten für Projektmitarbeiterinnen und -mitarbeiter sowie das
@@ -1323,6 +1312,10 @@ c.
 
 die Kosten für die Nutzung von Apparaten und Produktionsanlagen sowie
 weitere projektbezogene Kosten namentlich für Infrastruktur und Reisespesen.
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
 
 3 Nicht zu den anrechenbaren Gesamtprojektkosten zählen namentlich die Kosten
 
@@ -1346,27 +1339,11 @@ Absatz 2 Buchstabe b.
 5 Sie decken in jedem Fall höchstens die Hälfte der anrechenbaren Gesamtprojekt-
 
 kosten. Vorbehalten bleiben höhere KTI-Beiträge für Projekte nach den Artikeln 10q
-Absatz 3 Buchstaben a und b sowie 10r.49
-5bis …50
+Absatz 3 Buchstaben a und b sowie 10r.
 6 Beiträge für indirekte Projektkosten (Overhead) können nur Fachhochschulen mit
 
-Vollkostenrechnung gewährt werden. Sie werden in die Beiträge für die Personalkosten eingerechnet.51
+Vollkostenrechnung gewährt werden. Sie werden in die Beiträge für die Personalkosten eingerechnet.47
 7 Die Einzelheiten der Beitragsbemessung sind im Anhang geregelt.
-
-49
-50
-51
-
-Siehe auch die UeB Änd. 12.10.2011 hiernach.
-Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
-31. Dez. 2011 (AS 2011 4541).
-Siehe auch die UeB Änd. 24.11.2010 hiernach.
-
-19
-
-420.11
-
-Förderung der Forschung und Innovation
 
 Art. 10t
 
@@ -1380,10 +1357,13 @@ Gutschrift beantragen (Innovationsscheck).
 2 Das Unternehmen schliesst mit einer Forschungsinstitution nach Artikel 10p eine
 
 Zusammenarbeitsvereinbarung ab. Die Institution kann den Innovationsscheck im
-Rahmen eines Vertrags nach Artikel 10y Absatz 1 bei der KTI einlösen. Die Zusammenarbeitsvereinbarung ist Gegenstand dieses Vertrags.
-3 Die einheitliche Beitragshöhe pro Scheck sowie der zur Verfügung stehende Ge-
+Rahmen eines Vertrags nach Artikel 10y Absatz 1 bei der KTI einlösen. Die
+Zusammenarbeitsvereinbarung ist Gegenstand dieses Vertrags.
+3 Die
 
-samtbetrag richten sich nach dem Finanzbeschluss des Parlaments.
+einheitliche Beitragshöhe pro Scheck sowie der zur Verfügung stehende
+Gesamtbetrag richten sich nach dem Finanzbeschluss des Parlaments.
+
 4 Ein Unternehmen kann alle vier Jahre höchstens einen Innovationsscheck erhalten.
 
 Art. 10u
@@ -1399,15 +1379,26 @@ Jungunternehmern vor und nach der Unternehmensgründung unterstützen.
 
 a.
 
+47
+
 Die Instruktorinnen und Instruktoren können eine erfolgreiche praktische
 Geschäftserfahrung nachweisen. Auf dieses Erfordernis kann ausnahmsweise
-verzichtet werden bei Instruktorinnen und Instruktoren, die ein sehr spezifisches Fachgebiet unterrichten;
 
+Siehe auch die UeB Änd. 24.11.2010 hiernach.
+
+19
+
+420.11
+
+Förderung der Forschung und Innovation
+
+verzichtet werden bei Instruktorinnen und Instruktoren, die ein sehr spezifisches Fachgebiet unterrichten;
 b.
 
 Die Anbieterin oder der Anbieter des Programms legt klare Kriterien fest,
 nach denen die Teilnehmerinnen und Teilnehmer selektioniert werden. Dazu
-gehören namentlich das Engagement der Teilnehmenden und die Qualität ihrer Geschäftsidee.
+gehören namentlich das Engagement der Teilnehmenden und die Qualität
+ihrer Geschäftsidee.
 
 3 Die KTI vereinbart mit der Anbieterin oder dem Anbieter eines Programms, das sie
 unterstützen will, ein Kostendach im Rahmen der verfügbaren Mittel.
@@ -1420,9 +1411,6 @@ Gründung und Aufbau wissenschaftsbasierter Unternehmen
 1 Jungunternehmerinnen und Jungunternehmer können sich von der KTI begleiten,
 
 beraten und coachen lassen, wenn die folgenden Voraussetzungen erfüllt sind:
-
-20
-
 a.
 
 Der Sitz des Unternehmens ist in der Schweiz oder das Unternehmen soll in
@@ -1434,11 +1422,7 @@ Das Produkt, der Prozess oder das Geschäftsmodell:
 1. ist innovativ und wissenschaftsbasiert; und
 2. hat ein bedeutendes Marktpotenzial.
 
-Forschungs- und Innovationsförderungsverordnung
-
 c.
-
-420.11
 
 Das Gründungsteam zeigt ein grosses Engagement für das Projekt und hat
 die nötigen Kompetenzen für die Umsetzung.
@@ -1457,9 +1441,10 @@ den Forschungsinstitutionen und der Wirtschaft
 
 zur Förderung des Informationsaustauschs zwischen den Forschungsinstitutionen
 und der Wirtschaft Beiträge gewähren.
-2 Sie vereinbart mit solchen Organisationen in einem Vertrag nach Artikel 10y Absatz 1 ein jährliches Kostendach im Rahmen der verfügbaren Mittel. Sie berücksichtigt dabei andere Mittelzuflüsse der öffentlichen Hand und Dritter an die Organisation sowie andere regionale Massnahmen im Bereich des Wissens- und
-Technologietransfers.
+2 Sie
 
+vereinbart mit solchen Organisationen in einem Vertrag nach Artikel 10y
+Absatz 1 ein jährliches Kostendach im Rahmen der verfügbaren Mittel. Sie berücksichtigt dabei andere Mittelzuflüsse der öffentlichen Hand und Dritter an die Organisation sowie andere regionale Massnahmen im Bereich des Wissens- und Technologietransfers.
 Art. 10x
 
 Gesuch um Beiträge für Projekte der anwendungsorientierten
@@ -1472,6 +1457,12 @@ Gesuch um Beiträge für ein Projekt der anwendungsorientierten Forschung und
 Entwicklung gemeinsam ein.
 
 2 Das Gesuch muss umfassen:
+
+20
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
 
 a.
 
@@ -1511,12 +1502,6 @@ d.
 
 die Kompetenzen der Gesuchstellerinnen und Gesuchsteller, die zur erfolgreichen Durchführung des Projekts erforderlich sind.
 
-21
-
-420.11
-
-Förderung der Forschung und Innovation
-
 4 Ist die beteiligte Forschungsinstitution noch nicht bekannt, so kann ein Umset-
 
 zungspartner vorerst ein Gesuch um eine Kostengutsprache einreichen. Das Gesuch
@@ -1537,11 +1522,11 @@ die beantragte Kostengutsprache;
 
 d.
 
-die voraussichtlichen Eigenleistungen der Umsetzungspartner.52
+die voraussichtlichen Eigenleistungen der Umsetzungspartner.48
 
 Art. 10y
 
-Gewährung von Fördermassnahmen53
+Gewährung von Fördermassnahmen49
 (Art. 16f Abs. 1 und 28a Abs. 1 Bst. c FIFG)
 
 1 Heisst die KTI ein Gesuch um Beiträge oder andere Fördermassnahmen gut, so
@@ -1559,7 +1544,21 @@ die Pflichten der Gesuchstellerinnen und Gesuchsteller.
 2 Knüpft die KTI die Gewährung von Beiträgen an die Bedingung, dass die For-
 
 schungs- und die Umsetzungspartner eine Vereinbarung über das geistige Eigentum
-und die Nutzungsrechte vorlegen, oder reichen die Forschungs- und die Umsetzungspartner eine solche Vereinbarung vor dem Abschluss des Vertrags nach Absatz
+und die Nutzungsrechte vorlegen, oder reichen die Forschungs- und die Umset48
+49
+
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+
+21
+
+420.11
+
+Förderung der Forschung und Innovation
+
+zungspartner eine solche Vereinbarung vor dem Abschluss des Vertrags nach Absatz
 1 der KTI ein, so muss diese Vereinbarung namentlich festlegen:
 a.
 
@@ -1587,24 +1586,10 @@ Patentanmeldung zu informieren.
 5 Heisst die KTI ein Gesuch um Kostengutsprache nach Artikel 10x Absatz 4 gut, so
 
 sichert sie mit Verfügung einen entsprechenden Höchstbetrag zu und legt die Frist
-52
-53
-
-22
-
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
 fest, innert welcher ein Gesuch nach Artikel 10x Absätze 1–3 eingereicht werden
 muss. Sie kann die Verfügung mit weiteren Bedingungen und Auflagen versehen.
 Der für die Kostengutsprache zur Verfügung stehende Gesamtbetrag richtet sich
-nach den vom Parlament bewilligten Krediten.54
+nach den vom Parlament bewilligten Krediten.50
 Art. 10z
 
 Internationale Programme und Projekte
@@ -1631,13 +1616,23 @@ Es fördert die Information über internationale Programme.
 Aufgaben:
 a.
 
+50
+
+22
+
 Sie wirkt in internationalen Gremien mit bei der Konzipierung, Planung und
 Durchführung von Förderaktivitäten und bei der Evaluation internationaler
 Projekte, soweit in den völkerrechtlichen Verträgen keine andere Zuständigkeit vorgesehen ist. Sie evaluiert solche Projekte, gibt Empfehlungen ab und
 entscheidet über die Gewährung von KTI-Beiträgen an die schweizerischen
 Forschungspartner;
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+
+Forschungs- und Innovationsförderungsverordnung
 
 b.
+
+420.11
 
 Sie fördert die Information über Programme, soweit in den völkerrechtlichen
 Verträgen keine andere Zuständigkeit vorgesehen ist.
@@ -1652,28 +1647,11 @@ Ziele für eine schweizerische Forschungspolitik
 1 Das EDI setzt dem Schweizerischen Wissenschafts- und Technologierat eine Frist,
 
 in der er seine Vorschläge zu den Zielen für eine schweizerische Forschungspolitik
-einzureichen hat.55
+einzureichen hat.51
 2 Das EDI und das EVD führen in ihrem jeweiligen Zuständigkeitsbereich die Kon-
 
-sultation nach Artikel 22 Absatz 2 FIFG durch.56
-
-54
-55
-56
-
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-
-23
-
-420.11
+sultation nach Artikel 22 Absatz 2 FIFG durch.52
 Art. 12
-
-Förderung der Forschung und Innovation
 
 Mehrjahresprogramme
 
@@ -1699,10 +1677,10 @@ welche personellen und finanziellen Auswirkungen zu erwarten sind.
 
 2 Das Staatssekretariat setzt den Institutionen der Forschungsförderung und das BBT
 
-der KTI eine Frist, in der sie ihre Mehrjahresprogramme einzureichen haben.57
+der KTI eine Frist, in der sie ihre Mehrjahresprogramme einzureichen haben.53
 3 Die Eidgenössischen Technischen Hochschulen und ihre Annexanstalten koordi-
 
-nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199958.59
+nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199954.55
 Art. 13
 
 Überprüfung der Mehrjahresprogramme
@@ -1710,9 +1688,31 @@ Art. 13
 1 Bei der Erstellung der Jahresplanung nach Artikel 27 FIFG überprüft jedes For-
 
 schungsorgan sein Mehrjahresprogramm auf dessen Gültigkeit.
+51
+52
+53
+54
+55
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+SR 414.20
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+
+23
+
+420.11
+
+Förderung der Forschung und Innovation
+
 2 Das Forschungsorgan, mit Ausnahme der KTI, teilt dem EDI und die KTI dem
 
-EVD gegebenenfalls mit, aus welchen Gründen Änderungen erforderlich sind.60
+EVD gegebenenfalls mit, aus welchen Gründen Änderungen erforderlich sind.56
 Art. 14
 
 Verteilungsplan der Institutionen der Forschungsförderung
@@ -1722,41 +1722,22 @@ sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum
 Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die
 geplante Verteilung ist zu begründen.
 
-57
-58
-59
-60
-
-24
-
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-SR 414.20
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
 5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
-(Art. 28a, 31 und 31a FIFG)61
+(Art. 28a, 31 und 31a FIFG)57
 
 Art. 15
 
-Berichterstattung62
+Berichterstattung58
 
 1 Die Institutionen der Forschungsförderung und die Schweizerische Universitäts-
 
 konferenz berichten dem EDI summarisch zuhanden den Geschäftsbericht über ihre
-Tätigkeit.63
+Tätigkeit.59
 2 Über
 
 die in den vier vorangegangenen Jahren mit Bundesmitteln finanzierten
 Tätigkeiten berichten die Institutionen der Forschungsförderung in den Mehrjahresprogrammen.
-Art. 15a64
+Art. 15a60
 
 Geistiges Eigentum
 
@@ -1765,11 +1746,13 @@ Geistiges Eigentum
 rung der Verwertung von Forschungsergebnissen, so umfassen diese Bedingungen
 insbesondere folgende Punkte:
 
-61
-62
-63
-64
-65
+56
+57
+58
+59
+60
+
+24
 
 a.
 
@@ -1783,38 +1766,37 @@ Forschungsresultate erzeugt, hat die arbeitgebende Institution zu informieren;
 
 c.
 
-Der oder die Forschende und seine oder ihre arbeitgebende Institution verpflichten sich, die Verwertung von Immaterialgüterrechten an Forschungsresultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise zu
-beeinträchtigen;
+Der oder die Forschende und seine oder ihre arbeitgebende Institution verpflichten sich, die Verwertung von Immaterialgüterrechten an ForschungsreFassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
 
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
+
+sultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise zu
+beeinträchtigen;
 d.
 
 Verwertet die arbeitgebende Institution Immaterialgüterrechte an Forschungsresultaten, so leistet sie dem oder der Forschenden eine angemessene
-Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts65;
+Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts61;
 
 e.
 
 Verwertet die arbeitgebende Institution die Immaterialgüterrechte an den
-Forschungsresultaten nicht innerhalb von sechs Monaten nach erfolgter Information durch den oder die Forschende, kann der oder die Forschende die
-Rückübertragung der Immaterialgüterrechte verlangen;
+Forschungsresultaten nicht innerhalb von sechs Monaten nach erfolgter
+Information durch den oder die Forschende, kann der oder die Forschende
+die Rückübertragung der Immaterialgüterrechte verlangen;
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-SR 220
-
-25
-
-420.11
-
-Förderung der Forschung und Innovation
-
-f.66 Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis
-der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Ausgenommen sind Projekte
+f.62 Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate
+erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Ausgenommen sind Projekte
 der anwendungsorientierten Forschung und Entwicklung nach Artikel 10o.
 Die Bestimmungen der Buchstaben b–e kommen sinngemäss zur Anwendung.
 2 Kommt eine arbeitgebende Institution ihrer an die Gewährung von Bundesmitteln
@@ -1825,8 +1807,13 @@ geknüpften Verpflichtungen nicht nach, kann der Bund die ausgerichteten Subvent
 Art. 16
 Diese Verordnung tritt am 1. Juli 1985 in Kraft.
 
-Übergangsbestimmungen zur Änderung vom 26. September 200867
+Übergangsbestimmungen zur Änderung vom 26. September 200863
 Für das Jahr 2009 gilt Folgendes:
+
+61
+62
+63
+
 a.
 
 Die Overheadbeiträge werden aufgrund von im Jahre 2009 bewilligten Projektbeiträgen ausgerichtet;
@@ -1835,34 +1822,35 @@ b.
 
 Die Auszahlung der Beiträge erfolgt einmalig spätestens Ende Jahr.
 
-Übergangsbestimmung zur Änderung vom 24. November 201068
+SR 220
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+AS 2008 4617
+
+25
+
+420.11
+
+Förderung der Forschung und Innovation
+
+Übergangsbestimmung zur Änderung vom 24. November 201064
 Overheadbeiträge können, abweichend von Artikel 10s Absatz 6, bis zum
 31. Dezember 2013 auch weiteren Forschungsinstitutionen nach Artikel 10p gewährt
 werden, wenn sie eine Vollkostenrechnung aufweisen und vor dem Inkrafttreten der
 Änderung vom 24. November 2010 dieser Verordnung von der KTI Beiträge für
 Overhead erhalten haben.
 
-Übergangsbestimmung zur Änderung vom 12. Oktober 201169
-Artikel 10s Absatz 5 sowie Ziffer 3 des Anhangs werden für die Zeit der Geltung der
-Änderung vom 12. Oktober 2011 dieser Verordnung suspendiert.
-66
-67
-68
-69
+64
 
 26
 
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-AS 2008 4617
 AS 2010 5461
-AS 2011 4541
 
 420.11
 
 Forschungs- und Innovationsförderungsverordnung
 
-Anhang70
+Anhang65
 (Art. 10s Abs. 7)
 
 Bemessung der KTI-Beiträge für Projekte
@@ -1944,28 +1932,24 @@ Tarif A: Er wird für Fachhochschulen mit analytischer Buchhaltung/Vollkostenrec
 und projektbedingte Gemeinkosten (Overhead) ein. Vorbehalten bleibt die
 Übergangsbestimmung zur Änderung vom 24. November 2010.
 Tarif B: Er wird für Hochschulen, die nicht unter den Tarif A fallen, sowie
-für nicht-gewinnorientierte Forschungsstätten angewendet und schliesst Sozialzulagen des Arbeitgebers ein. Vorbehalten bleibt die Übergangsbestimmung zur Änderung vom 24. November 2010.
+für nicht-gewinnorientierte Forschungsstätten angewendet und schliesst
+Sozialzulagen des Arbeitgebers ein. Vorbehalten bleibt die Übergangsbestimmung zur Änderung vom 24. November 2010.
 
-70
+65
 
-Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5461). Siehe auch die UeB
-Änd. 12.10.2011 hiervor.
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
 
 27
 
 420.11
+4.
+
+28
 
 Förderung der Forschung und Innovation
-
-3bis.
-
-…
-
-4.
 
 Die maximal anrechenbare Anzahl Arbeitsstunden sind:
 a.
 152 Arbeitsstunden pro Person und Monat;
 b. 1824 Arbeitsstunden pro Person und Jahr.
-
-28
