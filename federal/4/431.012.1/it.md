@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20120101-it-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20120715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ sull’esecuzione di rilevazioni statistiche federali
 431.012.1
 
 (Ordinanza sulle rilevazioni statistiche)1
-del 30 giugno 1993 (Stato 1° gennaio 2012)
+del 30 giugno 1993 (Stato 15 luglio 2012)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 1, 6 capoverso 1 e 10 capoverso 3quinquies della legge
-del 9 ottobre 19922 sulla statistica federale (LStat);3
-visti gli articoli 14 capoverso 1 e 15 capoverso 2 della legge del 23 giugno 20064
-sull’armonizzazione dei registri (LArRa),5
+visti gli articoli 5 capoverso 1, 6 capoverso 4 e 10 capoverso 3quinquies della legge
+del 9 ottobre 19922 sulla statistica federale (LStat);
+visti gli articoli 14 capoverso 1 e 15 capoverso 2 della legge del 23 giugno 20063
+sull’armonizzazione dei registri (LArRa),4
 ordina:
 
-Sezione 1: Disposizioni generali6
+Sezione 1: Disposizioni generali5
 Art. 1
 
 Scopo e campo d’applicazione
@@ -36,7 +36,7 @@ tali rilevazioni, precisandone le condizioni di realizzazione.
 2 Essa si applica alle rilevazioni totali, parziali e campionarie della Confederazione
 
 con o senza questionari nonché all’utilizzazione di dati amministrativi.
-Art. 27
+Art. 26
 
 Organi di rilevazione
 
@@ -51,20 +51,17 @@ rilevazioni; essi elaborano, previa consultazione degli ambienti interessati, i 
 
 RU 1993 2100
 1
-Introdotto dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
+Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 2
 RS 431.01
 3
-Nuovo testo giusta il n. I dell’O del 16 gen. 2008 (RU 2008 315).
-4
 RS 431.02
+4
+Nuovo testo giusta il n. I dell'O del 23 mag. 2012, in vigore dal 15 lug. 2012
+(RU 2012 3133).
 5
-Comma introdotto dal n. 5 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei
-registri (RU 2007 6719). Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore
-dal 1° ott. 2010 (RU 2010 3875).
+Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 6
-Introdotto dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
-7
 Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
 
@@ -111,7 +108,7 @@ al termine dell’incarico, restituire agli organi di rilevazione tutti i dati e
 
 3 Gli organi di rilevazione si accertano che le organizzazioni e gli istituti di sondag-
 
-gio privati abbiano preso le necessarie misure tecniche e organizzative per l’elaborazione di questi dati conformemente all’ordinanza del 14 giugno 19938 sulla
+gio privati abbiano preso le necessarie misure tecniche e organizzative per l’elaborazione di questi dati conformemente all’ordinanza del 14 giugno 19937 sulla
 protezione dei dati riguardo al trattamento dei dati affidato a terzi.
 Art. 6
 
@@ -132,7 +129,7 @@ gli interessi della persona rappresentata. Per coloro che si trovano in istituti
 simili economie domestiche collettive e non sono in grado di rispondere essi stessi,
 l’intervista con i loro rappresentanti avviene d’intesa con la direzione.
 
-8
+7
 
 2
 
@@ -163,7 +160,7 @@ Utilizzazione dei dati
 1 I dati delle rilevazioni possono essere utilizzati solo per scopi statistici. Le ecce-
 
 zioni sono indicate nell’allegato.
-2 I dati che, secondo l’ordinanza del 30 giugno 19939 sul registro delle imprese e
+2 I dati che, secondo l’ordinanza del 30 giugno 19938 sul registro delle imprese e
 
 degli stabilimenti, sono necessari per l’aggiornamento di tale registro possono essere
 desunti dalle rilevazioni presso le imprese e gli stabilimenti, purché essi ne siano
@@ -190,15 +187,15 @@ vengano prese le misure di sicurezza necessarie.
 
 1bis Per la comunicazione di dati individuali nel quadro dell’accordo del 26 ottobre
 
-200410 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel
+20049 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel
 settore statistico sono applicabili:
 a.
 
+8
 9
 10
-11
 
-le disposizioni del regolamento (CE) n. 322/97 del Consiglio, del 17 febbraio 199711, relativo alle statistiche comunitarie nella versione del 31 ottobre 2003;
+le disposizioni del regolamento (CE) n. 322/97 del Consiglio, del 17 febbraio 199710, relativo alle statistiche comunitarie nella versione del 31 ottobre 2003;
 
 RS 431.903
 RS 0.431.026.81
@@ -215,9 +212,9 @@ b.
 Statistica
 
 le disposizioni del regolamento (CE) n. 831/2002 della Commissione, del
-17 maggio 200212, recante attuazione del regolamento (CE) n. 322/97 del
+17 maggio 200211, recante attuazione del regolamento (CE) n. 322/97 del
 Consiglio relativo alle statistiche comunitarie, per quanto riguarda l’accesso
-ai dati riservati ai fini scientifici, nella versione del 19 luglio 2006.13
+ai dati riservati ai fini scientifici, nella versione del 19 luglio 2006.12
 
 2 Agli organi di rilevazione è consentito trasmettere ai servizi statistici della Con-
 
@@ -254,7 +251,7 @@ risultati. I Cantoni e i Comuni assumono i costi derivanti dalla loro partecipaz
 2 I Cantoni e i Comuni assumono i maggiori costi derivanti dalle rilevazioni supple-
 
 mentari secondo l’articolo 4. Le deroghe a tale disposizione sono indicate nell’allegato.
-Art. 1314
+Art. 1313
 
 Tasse postali per i censimenti federali
 
@@ -263,10 +260,10 @@ Tasse postali per i censimenti federali
 federali:
 a.
 
-12
+11
 
+12
 13
-14
 
 4
 
@@ -293,8 +290,8 @@ invii fino a 5 kg nel traffico tra autorità, servizi comunali e tra le commissi
 
 nute per i censimenti federali.
 
-Sezione 2:15 Registro di campionamento
-Art. 13a16
+Sezione 2:14 Registro di campionamento
+Art. 13a15
 
 Registro di campionamento
 
@@ -315,13 +312,13 @@ c.
 
 i dati sui clienti della telefonia fissa in Svizzera.
 
-Art. 13b17
+Art. 13b16
 
 Regolamento per il trattamento dei dati
 
 L’UST emana un regolamento concernente il trattamento interno dei dati del registro
 di campionamento.
-Art. 13c18
+Art. 13c17
 
 Trasmissione di campioni a terzi
 
@@ -332,11 +329,11 @@ a terzi.
 
 necessari all’indagine possono essere trasmessi solo per:
 
+14
 15
 16
 17
 18
-19
 
 a.
 
@@ -349,12 +346,12 @@ le rilevazioni ordinate singolarmente dal Consiglio federale;
 c.
 
 i progetti di ricerca realizzati da unità amministrative dell’Amministrazione
-federale centrale di cui all’allegato dell’ordinanza del 25 novembre 199819
+federale centrale di cui all’allegato dell’ordinanza del 25 novembre 199818
 sull’organizzazione del Governo e dell’Amministrazione nonché da centri di
 ricerca federali e considerati d’importanza nazionale ai sensi dell’articolo 3
 capoverso 2 lettera c LStat;
 
-Introdotta dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
+Introdotta dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
 Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
@@ -390,7 +387,7 @@ b.
 
 ordinate singolarmente dal Consiglio federale.
 
-Art. 13d20
+Art. 13d19
 
 Dati sui clienti della telefonia fissa
 
@@ -411,7 +408,7 @@ d.
 
 lingua per la corrispondenza, se del caso.
 
-Art. 13e21
+Art. 13e20
 
 Invio dei dati sui clienti
 
@@ -427,7 +424,7 @@ inviare direttamente la lingua per la corrispondenza.
 notifica le lacune rilevate al fornitore corrispondente. Questi gli invia
 direttamente i dati corretti entro cinque giorni lavorativi.
 
-Art. 13f22
+Art. 13f21
 
 Scadenze e forma degli invii
 
@@ -439,9 +436,9 @@ lavorativi dopo l’ultimo sabato dei mesi di marzo, giugno, settembre e dicembr
 
 universale, i fornitori ne informano senza indugio l’UST.
 
+19
 20
 21
-22
 
 6
 
@@ -454,7 +451,7 @@ Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 
 Esecuzione di rilevazioni statistiche federali
 
-Art. 13g23
+Art. 13g22
 
 431.012.1
 
@@ -467,7 +464,7 @@ degli invii di dati, tuttavia con un importo non superiore a 8000 franchi all’
 
 corrispondenza, tuttavia con un importo non superiore a 2000 franchi all’anno.
 
-Sezione 3: Disposizioni finali24
+Sezione 3: Disposizioni finali23
 Art. 14
 
 Abrogazione del diritto vigente
@@ -475,49 +472,50 @@ Abrogazione del diritto vigente
 Sono abrogati:
 1.
 
-l’ordinanza del 25 giugno 198625 sulla statistica dei movimenti demografici
+l’ordinanza del 25 giugno 198624 sulla statistica dei movimenti demografici
 naturali;
 
 2.
 
-l’ordinanza del 5 novembre 198026 concernente la statistica federale sullo
+l’ordinanza del 5 novembre 198025 concernente la statistica federale sullo
 stato annuale della popolazione;
 
 3.
 
-l’ordinanza del 27 novembre 198527 su rilevazioni a mezzo di sondaggi
+l’ordinanza del 27 novembre 198526 su rilevazioni a mezzo di sondaggi
 presso la popolazione;
 
 4.
 
-l’ordinanza del 12 marzo 199028 concernente la rilevazione statistica della
+l’ordinanza del 12 marzo 199027 concernente la rilevazione statistica della
 forza di lavoro in Svizzera;
 
 5.
 
-l’ordinanza del 18 aprile 198429 sul censimento federale delle aziende 1985;
+l’ordinanza del 18 aprile 198428 sul censimento federale delle aziende 1985;
 
 6.
 
-l’ordinanza n. 3 del 21 novembre 189330 per l’attuazione della legge federale
+l’ordinanza n. 3 del 21 novembre 189329 per l’attuazione della legge federale
 sulle esecuzioni per debiti e sul fallimento (DCF concernente la statistica
 delle esecuzioni e dei fallimenti);
 
 7.
 
-gli articoli 5–12 e l’allegato dell’ordinanza del 25 agosto 198231 su l’osservazione della congiuntura e le indagini congiunturali;
+gli articoli 5–12 e l’allegato dell’ordinanza del 25 agosto 198230 su l’osservazione della congiuntura e le indagini congiunturali;
 
 8.
 
-l’ordinanza del 28 giugno 198932 concernente il rilevamento statistico del
+l’ordinanza del 28 giugno 198931 concernente il rilevamento statistico del
 consumo nel 1990;
 
 9.
 
-l’ordinanza del 5 ottobre 199233 sul censimento federale del bestiame 1993;
+l’ordinanza del 5 ottobre 199232 sul censimento federale del bestiame 1993;
 
-10. l’ordinanza del 7 settembre 198834 sul censimento federale dei suini;
-11. l’ordinanza dell’11 marzo 199135 sul censimento degli alberi da frutta;
+10. l’ordinanza del 7 settembre 198833 sul censimento federale dei suini;
+11. l’ordinanza dell’11 marzo 199134 sul censimento degli alberi da frutta;
+22
 23
 24
 25
@@ -530,10 +528,9 @@ l’ordinanza del 5 ottobre 199233 sul censimento federale del bestiame 1993;
 32
 33
 34
-35
 
 Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
-Introdotto dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
+Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 [RU 1986 1362]
 [RU 1980 1699]
 [RU 1985 1866]
@@ -552,33 +549,34 @@ RS 951.951
 
 Statistica
 
-12. l’ordinanza del 17 ottobre 193336 circa l’esecuzione d’una statistica svizzera
+12. l’ordinanza del 17 ottobre 193335 circa l’esecuzione d’una statistica svizzera
 del turismo;
-13. l’ordinanza del 16 novembre 197837 concernente la statistica del turismo
+13. l’ordinanza del 16 novembre 197836 concernente la statistica del turismo
 paraalberghiero;
-14. l’ordinanza del 17 febbraio 198838 sulle indagini statistiche nella previdenza
+14. l’ordinanza del 17 febbraio 198837 sulle indagini statistiche nella previdenza
 professionale;
-15. l’ordinanza del 16 ottobre 199139 concernente l’inchiesta sulla salute in
+15. l’ordinanza del 16 ottobre 199138 concernente l’inchiesta sulla salute in
 Svizzera;
-16. l’ordinanza del 9 giugno 197540 concernente l’esecuzione di una statistica
+16. l’ordinanza del 9 giugno 197539 concernente l’esecuzione di una statistica
 scolastica;
-17. l’ordinanza del 5 ottobre 199241 concernente i rilevamenti statistici in campo
+17. l’ordinanza del 5 ottobre 199240 concernente i rilevamenti statistici in campo
 universitario e in quello della ricerca;
-18. l’ordinanza del 25 maggio 198842 sulla statistica penitenziaria;
-19. l’ordinanza del 16 ottobre 199043 concernente il catalogo degli stabilimenti
+18. l’ordinanza del 25 maggio 198841 sulla statistica penitenziaria;
+19. l’ordinanza del 16 ottobre 199042 concernente il catalogo degli stabilimenti
 per l’esecuzione di pene, misure e carcere preventivo;
 20. la decisione del Dipartimento federale dell’interno sull’esecuzione di
-un’analisi della recidiva44;
-21. l’ordinanza del 26 giugno 199145 concernente l’inchiesta 1991 sulla lavorazione del legname;
-22. l’ordinanza del 1° marzo 198446 sulle statistiche dell’assicurazione contro gli
+un’analisi della recidiva43;
+21. l’ordinanza del 26 giugno 199144 concernente l’inchiesta 1991 sulla lavorazione del legname;
+22. l’ordinanza del 1° marzo 198445 sulle statistiche dell’assicurazione contro gli
 infortuni;
-23. l’ordinanza del 19 dicembre 197947 sullo studio delle ripercussioni della galleria stradale del San Gottardo sul trasporto di merci.
+23. l’ordinanza del 19 dicembre 197946 sullo studio delle ripercussioni della galleria stradale del San Gottardo sul trasporto di merci.
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
+35
 36
 37
 38
@@ -590,7 +588,6 @@ La presente ordinanza entra in vigore il 1° agosto 1993.
 44
 45
 46
-47
 
 8
 
@@ -611,7 +608,7 @@ Non pubblicata nella RU.
 
 Esecuzione di rilevazioni statistiche federali
 
-Allegato48
+Allegato47
 (art. 1 cpv. 1, art. 2 e 3 cpv. 3)
 
 Elenco delle rilevazioni statistiche
@@ -660,12 +657,13 @@ Disposizioni speciali:
 
 –
 
-48
+47
 
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 3967). Aggiornato dal n. I dell'O del 14 apr. 2010 (RU 2010 1647), dal n. II
 dell'O del 18 ago. 2010 (RU 2010 3875), dai n. I delle O del 24 ago. 2011 (RU 2011
-4035) e del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4921).
+4035), del 12 ott. 2011 (RU 2011 4921) e dal n. II dell'O del 23 mag. 2012, in vigore dal
+15 lug. 2012 (RU 2012 3133).
 
 9
 
@@ -1378,31 +1376,29 @@ Ufficio federale di statistica
 
 Oggetto della rilevazione:
 
-Statuto sul mercato del lavoro,
-indicatori sulla situazione lavorativa, ricerca di lavoro, perfezionamento professionale, lavoro non
-remunerato, migrazione e altre
-caratteristiche sociodemografiche
-ed economiche atte a determinare
-le condizioni di vita della persona
-interrogata e dei membri della sua
+Statuto sul mercato del lavoro, indicatori
+sulla situazione lavorativa, ricerca di lavoro,
+perfezionamento professionale, lavoro non
+remunerato, migrazione e altre caratteristiche sociodemografiche ed economiche atte a
+determinare le condizioni di vita della
+persona interrogata e dei membri della sua
 economia domestica
 
 Tipo e metodo di rilevazione:
 
 Campione rappresentativo di
-economie domestiche, compreso
-un campione di persone estratto dal
-Sistema d’informazione centrale
-sulla migrazione (SIMIC), sondaggio telefonico
+economie domestiche, compreso un campione di persone estratto dal Sistema
+d’informazione centrale sulla migrazione
+(SIMIC), sondaggio telefonico
 
 Fonte dei dati:
 
-Persone viventi in un’economia
-domestica privata
+Persone viventi in un’economia domestica
+privata
 
 Obbligo d’informare:
 
-Informazione obbligatoria
+Informazione facoltativa
 
 Data della rilevazione:
 
@@ -1418,11 +1414,9 @@ Istituti di sondaggio
 
 Disposizioni speciali:
 
-Le persone sono interrogate in
-quattro interviste successive; è
-consentito riutilizzare designazioni
-di persone e risposte fornite nel
-quadro delle interviste precedenti.
+Le persone sono interrogate in quattro
+interviste successive; è consentito riutilizzare designazioni di persone e risposte
+fornite nel quadro delle interviste precedenti.
 
 24
 
