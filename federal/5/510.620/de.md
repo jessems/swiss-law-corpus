@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120501-de-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Mai 2012)
+vom 21. Mai 2008 (Stand am 15. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -1510,8 +1510,9 @@ X
 
 9
 
-Fasung gemäss Ziff. II der V vom 28. März 2012, in Kraft seit 1. Mai 2012
-(AS 2012 1791).
+Fasung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss
+Fassung gemäss Ziff. II 2 der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683).
 
 19
 
@@ -3856,6 +3857,7 @@ X
 169
 
 BAFU
+[Kantone]
 
 A
 
@@ -3920,6 +3922,7 @@ Steinbockkolonien
 
 Bundesinventar der
 Eidg. Jagdbanngebiete
+(inkl. Routennetz)
 Bundesinventar der
 Wasser- und Zugvogelreservate von internationaler und nationaler
 Bedeutung
@@ -3944,9 +3947,9 @@ SR 814.41
 für militärische Waffen-,
 Art. 37, 45
 Schiess- und Übungsplätze SR 814.01 Art. 44
-SR 732.2
-Zonenpläne für die NotArt. 1 ff.
-fallplanung in der Umgebung der Kernanlagen
+Zonenpläne für die NotSR 732.2
+fallplanung in der UmgeArt. 1 ff.
+bung der Kernanlagen
 
 32
 
@@ -3972,9 +3975,10 @@ SR 922.0 Art. 7
 Abs. 3
 SR 922.27
 Art. 1, 2
-SR 922.0 Art. 11
+SR 922.0
+Art. 11
 SR 922.31
-Art. 1 ff.
+Art. 1 ff
 SR 922.0 Art. 11
 SR 922.32
 Art. 1 ff.
@@ -4222,10 +4226,22 @@ X
 
 194
 
+Kantone
+[BAFU]
+
+A
+
+X
+
+195
+
 Stauanlagen unter Bundesaufsicht
 
 Stauanlagen unter
 kantonaler Aufsicht
+
+Ruhezonen für Wildtiere
+(inkl. Routennetz)
 
 34
 
@@ -4244,6 +4260,8 @@ SR 721.10
 Art. 3bis
 SR 721.102
 Art. 1, 21
+SR 922.01
+Art. 4bis
 
 Download-Dienst
 

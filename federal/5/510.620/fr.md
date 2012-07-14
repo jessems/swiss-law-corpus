@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120501-fr-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er mai 2012)
+du 21 mai 2008 (Etat le 15 juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3 al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -1568,8 +1568,8 @@ X
 
 9
 
-Nouvelle teneur selon le ch. II de l’O du 28 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1791).
+Nouvelle teneur selon le ch. II de l’O du 28 mars 2012 (RO 2012 1791). Mise à jour selon
+le ch. II de l’O du 27 juin 2012, en vigueur depuis le 15 juillet 2012 (RO 2012 3683).
 
 19
 
@@ -3979,10 +3979,13 @@ al. 3
 RS 922.27
 art. 1 et 2
 Inventaire fédéral des
-RS 922.0 art. 11
+RS 922.0
 districts francs fédéraux
+Art. 11
+(y compris réseau
 RS 922.31
-art. 1 ss.
+d’itinéraires)
+Art. 1 ss
 Inventaire fédéral des
 RS 922.0 art.11
 réserves d’oiseaux d’eau et RS 922.32
@@ -3993,10 +3996,6 @@ Réserves d’oiseaux
 RS 922.0 art. 11,
 cantonales
 al. 4
-RS 923 art. 4,
-Zones de protection pour
-al. 3
-la pêche
 
 32
 
@@ -4078,6 +4077,7 @@ X
 169
 
 OFEV
+[cantons]
 
 A
 
@@ -4095,8 +4095,6 @@ X
 
 Cantons
 [OFEV]
-Cantons
-[OFEV]
 
 A
 
@@ -4104,19 +4102,21 @@ X
 
 172
 
-A
-
-X
-
-174
-
 510.620
 
 Ordonnance sur la géoinformation
 
 Identificateur
 
+Cantons
+[OFEV]
 OFPP
+
+A
+
+X
+
+174
 
 C
 
@@ -4173,6 +4173,8 @@ Cadastre RDPPF
 
 Service de téléchargement
 
+RS 923 art. 4,
+al. 3
 RS 520.19
 art. 4
 RS 814.41
@@ -4184,8 +4186,8 @@ les places d’armes, de tir et art. 37, 45
 d’exercice militaires
 RS 814.01 art. 44
 Plans des zones d’urgence RS 732.2
-au voisinage des installaart. 1 ss.
-tions nucléaires
+art. 1 ss.
+au voisinage des installations nucléaires
 Convention pour la protec- RS 0.451.41
 tion du patrimoine mondial culturel et naturel
 (UNESCO sites culturels)
@@ -4226,11 +4228,6 @@ art. 1 ss.
 Parcs d’importance natio- RS 451.
 nale
 art. 23e–23h
-Inventaire cantonal des
-RS 520.31 art. 3
-biens culturels
-d’importance régionale et
-locale
 
 Service
 compétent
@@ -4243,6 +4240,8 @@ Confédération]
 Niveau d’autorisation
 d’accès
 
+Zones de protection pour
+la pêche
 Structures du réseau
 POLYCOM
 Cadastres de bruit pour
@@ -4287,16 +4286,8 @@ A
 
 Cantons
 [OFEV]
-Cantons
-[OFPP]
 
 A
-
-187
-
-A
-
-188
 
 185
 
@@ -4304,27 +4295,18 @@ X
 
 186
 
+187
+
 33
 
 510.620
 
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
+Organisation et administration
 
-Service de téléchargement
+Cantons
+[OFPP]
 
-Identificateur
-
-Inventaire cantonal des
-prairies et pâturages secs
-d’importance nationale,
-régionale et locale
-Espace réservé aux eaux
+A
 
 RS 451
 art. 18a, 18b
@@ -4360,6 +4342,8 @@ RS 721.10
 art. 3bis
 RS 721.102
 art. 1, 21
+RS 922.01
+Art. 4bis
 
 Cantons
 [OFEV]
@@ -4401,6 +4385,15 @@ X
 
 194
 
+Cantons
+[OFEV]
+
+A
+
+X
+
+195
+
 Planification de la revitalisation des eaux
 
 Planification et rapport de
@@ -4413,7 +4406,39 @@ de la Confédération
 Barrages sous surveillance
 des cantons
 
+Zones de tranquillité pour
+la faune sauvage (y
+compris réseau
+d’itinéraires)
+
 34
+
+Identificateur
+
+RS 520.31 art. 3
+
+Service de téléchargement
+
+Inventaire cantonal des
+biens culturels
+d’importance régionale et
+locale
+Inventaire cantonal des
+prairies et pâturages secs
+d’importance nationale,
+régionale et locale
+Espace réservé aux eaux
+
+Niveau d’autorisation
+d’accès
+
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
 
 Cadastre RDPPF
 
@@ -4424,10 +4449,7 @@ de référence
 
 Désignation
 
-Niveau d’autorisation
-d’accès
-
-Organisation et administration
+188
 
 192
 
