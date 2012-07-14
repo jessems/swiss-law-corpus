@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Ordonnance de l'OFAG du 25 février 2004 sur les mesures phytosanitaires à caractère temporaire (OMPT)"
 short: "OMPT"
 lang: "fr"
-version: "2012-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20120103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20120103-fr-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20120715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20120715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance de l’OFAG
 sur les mesures phytosanitaires à caractère temporaire
 (OMPT)
-du 25 février 2004 (Etat le 3 janvier 2012)
+du 25 février 2004 (Etat le 15 juillet 2012)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 4, al. 2, et 41, al. 6, de l’ordonnance du 28 février 2001
@@ -94,8 +94,7 @@ Pursh., Aesculus californica (Spach) Nutt., Lithocarpus densiflorus (Hook.
 
 Nouvelle teneur selon le ch. I let. a de l’O de l’OFAG du 1er oct. 2008 (RO 2008 4521).
 Mise à jour selon le ch. I des O de l’OFAG du 3 fév. 2010 (RO 2010 537), du
-23 déc. 2010 (RO 2011 25) et du 19 déc. 2011, en vigueur depuis le 3 janv. 2012
-(RO 2011 6505).
+23 déc. 2010 (RO 2011 25), du 19 déc. 2011 (RO 2011 6505) et du 20 juin 2012, en vigueur depuis le 15 juillet 2012 (RO 2012 3669).
 
 Mesures phytosanitaires à caractère temporaire
 
@@ -1062,45 +1061,53 @@ I
 Dans le présent chapitre, on entend par:
 a.
 
-végétaux spécifiés: les végétaux destinés à la plantation, autres que les semences, appartenant à Acer spp., Aesculus hippocastanum, Alnus spp., Betula spp., Carpinus spp., Citrus spp., Corylus spp., Fagus spp., Lagerstroemia
-spp., Malus spp., Platanus spp., Populus spp., Prunus spp., Pyrus spp., Salix
-spp. et Ulmus spp;
+végétaux spécifiés: les végétaux destinés à la plantation, dont le tronc ou le
+collet de racine mesure au moins 1 cm de diamètre en son point le plus large,
+autres que les semences, appartenant à Acer spp., Aesculus hippocastanum,
+Alnus spp., Betula spp., Carpinus spp., Citrus spp., Cornus spp., Corylus
+spp., Cotoneaster spp., Crataegus spp., Fagus spp., Lagerstroemia spp.,
+Malus spp., Platanus spp., Populus spp., Prunus laurocerasus, Pyrus spp.,
+Rosa spp., Salix spp. et Ulmus spp.;
 
 b.
 
-lieu de production: le lieu de production tel qu’il est défini dans la norme
-internationale pour les mesures phytosanitaires no 58, à savoir tout lieu ou
-ensemble de champs exploités comme une seule unité de production de végétaux (un lieu de production peut comprendre des sites de production gérés
-séparément pour des raisons phytosanitaires);
+lieu de production: le lieu de production tel que défini dans la norme internationale pour les mesures phytosanitaires no 58 (NIMP n° 5);
 
 c.
 
-UE: les Etats membres de l’Union européenne, à l’exclusion de leurs territoires d’outre-mer;
+A. chinensis: Anoplophora chinensis (Forster)
 
 d.
 
-pays tiers: les pays autres que les Etats membres de l’UE, y compris les territoires d’outre-mer d’Etats membres de l’UE.
+UE: les Etats membres de l’Union européenne, à l’exclusion de leurs territoires d’outre-mer;
+
+e
+
+pays tiers: les pays autres que les Etats membres de l’UE, y compris les territoires d’outre-mer d’Etats membres de l’UE ;
+
+f.
+
+SPF: Service phytosanitaire fédéral tel que défini à l’art. 54 OPV.
 
 II
 Sans préjudice des dispositions visées aux art. 9, al. 1 et 4, et 16, al. 1, OPV, les
 végétaux spécifiés importés de pays tiers autres que la Chine, où la présence
-d’Anoplophora chinensis (Forster) est connue ne peuvent être introduits en Suisse
-que:
+d’A. chinensis est connue, ne peuvent être introduits en Suisse que:
 
 8
 
 a.
 
-s’ils respectent les exigences particulières à l’importation définies à la section I, partie A, ch. 1, de l’appendice au présent chapitre, et
+s’ils remplissent les exigences particulières à l’importation définies à la section I, partie A, ch. 1, de l’appendice au présent chapitre; et
 
 b.
 
-si, lors de l’importation un contrôle phytosanitaire officiel visant à détecter
-la présence d’Anoplophora chinensis (Forster), conformément à la section I,
-partie A, ch. 2, de l’appendice au présent chapitre a été effectué et qu’aucun
-signe dudit organisme n’a été observé.
+si, lors de l’importation, un contrôle phytosanitaire officiel visant à détecter
+la présence d’A. chinensis, conformément à la section I, partie A, ch. 2, de
+l’appendice a été effectué et qu’aucun signe de ce ravageur n’a été observé.
 
-NIMP no 5: Glossaire des termes phytosanitaires, FAO.
+NIMP no 5: Glossaire des termes phytosanitaires, FAO. La norme peut être consultée sur
+internet sous www.ippc.int > Français > Activités principales > Normes adoptées.
 
 29
 
@@ -1114,107 +1121,129 @@ III
 végétaux spécifiés en provenance de Chine ne peuvent être introduits en Suisse que:
 a.
 
-s’ils respectent les exigences particulières à l’importation définies à la section 1, partie B, ch. 1, de l’appendice au présent chapitre;
+s’ils remplissent les exigences particulières à l’importation définies à la section I, partie B, ch. 1, de l’appendice au présent chapitre;
 
 b.
 
-s’ils font l’objet, au moment de leur importation, d’une inspection visant à
-détecter la présence d’Anoplophora chinensis (Forster), réalisée par l’organisme officiel responsable conformément à l’annexe I, section I, partie B,
-ch. 2, de la présente décision, laquelle n’a révélé aucun signe de cet organisme;
+si, lors de l’importation, un contrôle phytosanitaire officiel visant à détecter
+la présence d’A. chinensis, conformément à la section I, partie B, ch. 2, de
+l’appendice a été effectué et qu’aucun signe de ce ravageur n’a été observé;
 
 c.
 
-s’ils proviennent d’un lieu de production désigné par un numéro d’enregistrement unique attribué par l’organisation nationale chinoise de la protection
-des végétaux figurant dans la dernière version du registre selon la décision
-2008/840/CE de la Commission du 7 novembre 20089, modifiée en dernier
-lieu par la décision 2010/380/EU de la Commission du 7 juillet 201010, relative à des mesures d’urgence destinées à éviter l’introduction et la propagation dans l’UE d’Anoplophora chinensis (Forster), et qui a satisfait à toutes
-conditions visées dans ladite décision.
+si le lieu de production desdits végétaux:
+i) est désigné par un numéro d’enregistrement unique attribué par l’organisation nationale chinoise de la protection des végétaux,
+ii) figure dans la dernière version du registre tenu par le SPF en application de l’al. 2,
+iii) n’a pas, durant les deux années écoulées, fait l’objet d’une contestation
+de la part du SPF ou d’un Etat membre de l’UE du fait que la présence
+d’A. chinensis a été décelée sur des végétaux spécifiés provenant de ce
+lieu de production,
+iv) n’a pas, durant les deux années écoulées, fait l’objet d’une communication du SPF ou de la Commission européenne en application de l’al. 3.
 
-2 Les végétaux spécifiés originaire de Chine ne peuvent pas être introduits en Suisse:
+2 Le
 
-a.
+SPF examine le registre des lieux de production en Chine établi par
+l’organisation nationale chinoise de la protection des végétaux conformément à la
+section I, partie B, ch. 1, de l’appendice et publie celui-ci sur son site Internet.
 
-s’il s’agit de plantes appartenant au genre Acer L., ou
+3 Lorsque le SPF dispose de preuves, autres que celles visées à l’al. 1, let. c, qu’un
 
-b.
-
-s’ils sont originaires d’un lieu de production visé à l’al. 1, let. c, au sujet duquel la Suisse possède des informations, selon lesquelles ce lieu de production ne remplit plus les exigences particulières visées à la section II, partie B,
-ch. 1, let. b, de l’appendice au présent chapitre ou que la présence
-d’Anoplophora chinensis (Forster) a été détectée sur des végétaux spécifiés
-originaires du lieu de production.
-
+lieu de production figurant dans le registre ne remplit plus les exigences visées à la
+section I, partie B, ch. 1, let. b, de l’appendice, ou que A. chinensis a été découvert
+sur des végétaux spécifiés importés dudit lieu, le SPF le radie du registre et communique l’information à l’organisation nationale chinoise de la protection des végétaux.
 IV
-En cas d’importation des végétaux spécifiés de l’UE, il y a lieu de s’enquérir s’ils
-sont originaires de zones délimitées où la présence d’Anoplophora chinensis (Forster) est connue. Dans l’affirmative, les végétaux spécifiés ne peuvent être introduits
-que:
+1 Les végétaux spécifiés originaires de zones délimitées en Suisse ou dans l’UE
 
-9
-10
-11
-12
+conformément au par. VI ne peuvent être mis en circulation que s’ils remplissent les
+conditions énoncées la section II, ch. 1, de l’appendice au présent chapitre.
+2 Les végétaux spécifiés qui n’ont pas été cultivés dans des zones délimitées mais
+
+qui sont introduits dans de telles zones ne peuvent être mis en circulation que s’ils
+remplissent les conditions énoncées à la section II, ch. 2, de l’appendice.
+3 Les végétaux spécifiés importés, conformément aux par. II et III, de pays tiers où
+
+la présence d’A. chinensis est connue ne peuvent être mis en circulation que s’ils
+remplissent les conditions énoncées à la section II, ch. 3, de l’appendice.
 
 30
-
-a.
-
-s’ils proviennent de zones délimitées établies conformément à la décision
-2008/840/CE de la Commission11, modifiée en dernier lieu par la décision
-2010/380/EU de la Commission12,
-
-b.
-
-s’ils remplissent les conditions mentionnées à la section II, ch. 1, de
-l’appendice au présent chapitre.
-
-JO L 300 du 11 novembre 2008, p. 36.
-JO L 174 du 9 juillet 2010, p. 46.
-JO L 300 du 11 novembre 2008, p. 36.
-JO L 174 du 9 juillet 2010, p. 46.
 
 Mesures phytosanitaires à caractère temporaire
 
 916.202.1
 
 V
-Les végétaux spécifiés originaires de zones délimitées en Suisse établies conformément au par. VI ne peuvent être mis en circulation que s’ils remplissent les conditions mentionnées à la section II, ch. 1, de l’appendice au présent chapitre.
+1 Les cantons procèdent chaque année à des enquêtes officielles visant à détecter la
+
+présence d’A. chinensis et à déceler d’éventuelles preuves d’infestation des plantes
+hôtes par ce ravageur sur leur territoire; ils communiquent les résultats de ces enquêtes au SPF au plus tard le 15 avril de l’année suivante.
+2 Les cantons annoncent sans délai au SPF la présence d’A. chinensis dans une zone
+
+où cette présence était précédemment inconnue ou dans laquelle le ravageur était
+réputé éradiqué, ou encore dans laquelle l’infestation a été constatée sur une espèce
+végétale précédemment non connue en tant que plante hôte.
 VI
-1 Sur instruction de l’OFAG, les cantons concernés procèdent à des enquêtes offi-
+1 Lorsque les résultats des enquêtes visées au par. V, al. 1, confirment la présence
 
-cielles visant à déceler la présence d’Anoplophora chinensis (Forster) et à trouver
-des preuves d’une infestation de plantes hôtes par cet organisme sur leur territoire.
-Toute présence, même soupçonnée, d’Anoplophora chinensis (Forster) est immédiatement annoncée à l’OFAG.
-2 En cas de présence avérée, le service cantonal compétent:
+d’A. chinensis dans une zone ou lorsque sa présence est établie par d’autres preuves,
+les cantons concernés établissent sans délai une zone délimitée qui se compose
+d’une zone infestée et d’une zone tampon, conformément à la section III, partie A,
+de l’appendice au présent chapitre.
+2 Si les conditions énoncées à la section III, partie B, ch. 1, de l’appendice, sont
 
+remplies, il n’est pas nécessaire d’établir des zones délimitées comme le prévoit
+l’al. 1; en pareil cas, les cantons prennent les mesures prévues à section III, partie B,
+ch. 2, de l’appendice.
+3 Dans les zones délimitées, les cantons prennent les mesures décrites à la sec-
+
+tion III, partie C, de l’appendice; ils définissent un calendrier pour la mise en œuvre
+des mesures prévues aux al. 1 et 2.
+VII
+1 Dans les 14 jours suivant l’annonce visée au par. V, al. 2, les cantons transmettent
+
+un rapport au SPF sur les mesures qu’ils ont prises ou ont l’intention de prendre en
+application du par. VI; le rapport comporte notamment:
 a.
 
-définit des zones délimitées, qui se composent d’une zone contaminée et
-d’une zone tampon, conformément à la section III, ch. 1, de l’appendice au
-présent chapitre,
+une description de la zone délimitée – pour autant qu’elle ait été établie – et
+des informations sur son emplacement accompagnées d’une carte indiquant
+le tracé;
 
 b.
 
-prend, dans les zones délimitées, les mesures officielles prévues à la section III, ch. 2, de l’appendice au présent chapitre.
+des informations sur la situation phytosanitaire et les mesures prises pour se
+conformer aux exigences en matière de mise en circulation de végétaux spécifiés énoncées au par. IV;
 
-VII
-1 Les végétaux spécifiés originaires de zones délimitées dans l’UE définies confor-
+c.
 
-mément au par. IV, let. a, et les végétaux spécifiés cultivés dans des zones délimitées en Suisse définies conformément au par. VI, al. 2, let. a, ne peuvent être mis en
-circulation que s’ils remplissent les conditions mentionnées à la section II, ch. 1, de
-l’appendice au présent chapitre.
-2 Les végétaux spécifiés importés de pays tiers conformément au par. II ou de Chine
+les données factuelles et les critères sur lesquels les mesures sont basées.
 
-conformément au par. III, où la présence d’Anoplophora chinensis (Forster) est
-connue, ne peuvent être remis en circulation que s’ils remplissent les conditions
-mentionnées à la section II, ch. 2, de l’appendice au présent chapitre.
-VIII
-Les mesures arrêtées dans le présent chapitre sont réexaminées au plus tard le
-30 avril 2012.
+2 Lorsqu’un canton décide de ne pas établir de zone délimitée en vertu du par. VI,
+
+al. 2, le rapport fournit les données et les motifs justifiant cette décision.
+3 Au plus tard le 15 avril de chaque année, les cantons font parvenir au SPF un
+
+rapport contenant une liste actualisée de toutes les zones délimitées établies en
+application du par. VI, décrivant ces zones et précisant leur emplacement au moyen
 
 31
 
 916.202.1
 
 Agriculture
+
+de cartes indiquant leur tracé, et mentionnant les mesures qu’ils ont prises ou ont
+l’intention de prendre.
+VIII
+Les cantons prennent toutes les mesures nécessaires pour se conformer aux dispositions du présent chapitre.
+IX
+Les mesures arrêtées dans le présent chapitre sont réexaminées au plus tard le
+30 juin 2013.
+
+32
+
+Mesures phytosanitaires à caractère temporaire
+
+916.202.1
 
 Appendice ad chap. 8
 I.
@@ -1226,90 +1255,38 @@ Partie A
 Importations de pays tiers autres que la Chine
 1.
 
+9
+
 Sans préjudice des dispositions de l’annexe 3, partie A, ch. 9, 9.2 et 18,
 OPV, et de l’annexe 4, partie A, chap. I, ch. 14, 15, 17, 18, 19.2, 20, 22.1,
-22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 et 46 OPV, les végétaux spécifiés originaires de pays tiers où la présence d’Anoplophora chinensis (Forster) est connue doivent être accompagnés du certificat visé à
-l’art. 9, al. 1, OPV. A la rubrique «Déclaration supplémentaire» du certificat
-il est mentionné que:
+22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 et 46, OPV, les végétaux spécifiés originaires de pays tiers où la présence d’A. chinensis est
+connue doivent être accompagnés du certificat visé à l’art. 9, al. 1, OPV. A
+la rubrique «déclaration supplémentaire» du certificat il est mentionné que:
 a. les végétaux ont été cultivés en permanence dans un lieu de production
-situé dans une zone indemne d’Anoplophora chinensis (Forster), zone
-établie par l’organisation nationale de la protection des végétaux du
-pays d’origine conformément aux normes internationales pour les mesures phytosanitaires concernées13; le nom de cette zone indemne est
-indiqué sous la rubrique «lieu d’origine», ou que
+enregistré et contrôlé par l’organisation nationale de protection des
+végétaux du pays d’origine et situé dans une zone indemne d’A. chinensis, zone établie par cette organisation conformément aux normes internationales applicables pour les mesures phytosanitaires9; le nom de la
+zone indemne doit être indiqué sous la rubrique «lieu d’origine», ou que
 b. les végétaux ont, pendant une période minimale de deux ans avant
 l’exportation, été cultivés dans un lieu de production déclaré indemne
-d’Anoplophora chinensis (Forster) conformément aux normes internationales pour les mesures phytosanitaires concernées14,:
+d’A. chinensis conformément aux normes internationales pour les
+mesures phytosanitaires:
 i) qui est enregistré et contrôlé par l’organisation nationale de la protection des végétaux du pays d’origine, et
-ii) qui a été soumis, chaque année, à deux inspections officielles visant à détecter tout signe d’Anoplophora chinensis (Forster), effectuées à des moments opportuns, lesquelles n’ont révélé aucun signe de cet organisme, et
-iii) où les végétaux ont été cultivés sur un site:
+ii) qui a été soumis, chaque année, à au moins deux inspections officielles méticuleuses visant à détecter tout signe d’A. chinensis,
+effectuées à des moments opportuns, lesquelles n’ont révélé aucun
+signe du ravageur, et
+iii) où les végétaux ont été cultivés dans un site:
 – avec protection physique complète contre l’introduction
-d’Anoplophora chinensis (Forster) ou
+d’A. chinensis, ou
 – dans lequel sont appliqués les traitements préventifs appropriés et qui est entouré d’une zone tampon d’un rayon minimal de 2 km où des enquêtes officielles visant à détecter la
-présence ou des signes d’Anoplophora chinensis (Forster)
-sont réalisées chaque année à des moments opportuns; en cas
-de découverte de signes d’Anoplophora chinensis (Forster),
-des mesures d’éradication sont immédiatement prises en vue
-de faire en sorte que la zone tampon soit à nouveau indemne,
-et
-
-13
-
+présence ou des signes d’A. chinensis sont réalisées chaque
+année à des moments opportuns; en cas de découverte de
+signes d’A. chinensis, des mesures d’éradication sont immédiatement prises en vue de faire en sorte que la zone tampon
+redevienne indemne de l’organisme, et
+iv) où les envois de végétaux ont été soumis à une inspection officielle méticuleuse juste avant l’exportation en vue de détecter la présence d’A. chinensis, en particulier dans les racines et les troncs
 NIMP no 4: Exigences pour l’établissement de zones indemnes; NIMP no 10: Exigences
-pour l’établissement de lieux et sites de production exempts d’organismes nuisibles, FAO.
-NIMP no 4: Exigences pour l’établissement de zones indemnes; NIMP no 10: Exigences
-pour l’établissement de lieux et sites de production exempts d’organismes nuisibles, FAO.
-
-14
-
-32
-
-Mesures phytosanitaires à caractère temporaire
-
-916.202.1
-
-iv) où les envois de végétaux ont été soumis à une inspection officielle méticuleuse juste avant l’exportation en vue de détecter la
-présence d’Anoplophora chinensis (Forster), en particulier dans les
-racines et les troncs des végétaux; cette inspection comprend un
-échantillonnage destructif sur chaque lot; la taille de l’échantillon
-aux fins de l’inspection doit être telle qu’elle permette au moins la
-détection d’un niveau d’infestation de 1 % avec un degré de fiabilité de 99 %.
-2.
-
-Les végétaux spécifiés importés conformément au ch. 1 sont méticuleusement inspectés au lieu d’importation visé à l’art. 16 OPV ou, en vertu de
-l’art. 18, al. 3 OPV, à un autre endroit approprié pour ce faire. Les méthodes
-d’inspection utilisées doivent garantir la détection de tout signe d’Anoplophora chinensis (Forster), en particulier dans les racines et les troncs des végétaux. L’inspection doit comprendre un échantillonnage destructif ciblé sur
-chaque lot. La taille de l’échantillon aux fins de l’inspection doit être telle
-qu’elle permette au moins la détection d’un niveau d’infestation de 1 % avec
-un degré de fiabilité de 99 %. Si les végétaux spécifiés satisfont aux conditions relatives à l’importation, l’OFAG établit un passeport phytosanitaire
-conformément à l’art. 35, al. 1, OPV.
-
-Partie B
-Importations de Chine
-1.
-
-Sans préjudice des dispositions de l’annexe 3, partie A, ch. 9, 9.2 et 18,
-OPV, et de l’annexe 4, partie A, chap. I, ch. 14, 15, 17, 18, 19.2, 20, 22.1,
-22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 et 46, OPV, les végétaux spécifiés originaires de Chine doivent être accompagnés du certificat
-visé à l’art. 9, al. 1, OPV. A la rubrique «Déclaration supplémentaire» du
-certificat il est mentionné que:
-a. les végétaux ont été cultivés en permanence dans un lieu de production
-enregistré et contrôlé par l’organisation nationale chinoise de la protection des végétaux et situé dans une zone indemne d’Anoplophora chinensis (Forster), zone établie par cette organisation conformément aux
-normes internationales pour les mesures phytosanitaires concernées15;
-le nom de cette zone indemne est indiqué sous la rubrique «lieu
-d’origine», ou que
-b. les végétaux ont, pendant une période minimale de deux ans avant
-l’exportation, été cultivés dans un lieu de production déclaré indemne
-d’Anoplophora chinensis (Forster) conformément aux normes internationales pour les mesures phytosanitaires concernées16:
-i) qui est enregistré et contrôlé par l’organisation nationale de la protection des végétaux du pays d’origine, et
-
-15
-
-NIMP no 4: Exigences pour l’établissement de zones indemnes; NIMP no 10: Exigences
-pour l’établissement de lieux et sites de production exempts d’organismes nuisibles, FAO.
-NIMP no 4: Exigences pour l’établissement de zones indemnes; NIMP no 10: Exigences
-pour l’établissement de lieux et sites de production exempts d’organismes nuisibles, FAO.
-
-16
+pour l’établissement de lieux et sites de production exempts d’organismes nuisibles,
+FAO. La norme peut être consultée sur internet sous www.ippc.int > Français >
+Activités principales > Normes adoptées.
 
 33
 
@@ -1317,37 +1294,86 @@ pour l’établissement de lieux et sites de production exempts d’organismes n
 
 Agriculture
 
-ii)
-
 c.
+
+des végétaux; cette inspection comprend un échantillonnage destructif ciblé; la taille de l’échantillon prélevé aux fins de l’inspection doit être telle qu’elle permet au moins la détection d’un
+niveau d’infestation de 1 % avec un degré de fiabilité de 99 %, ou
+que les végétaux ont été cultivés à partir de porte-greffes répondant aux
+exigences de la let. b, par l’implantation de greffons qui:
+i) au moment de l’exportation, avaient un diamètre inférieur ou égal
+à 1 cm en leur point le plus large, et
+ii) avaient fait l’objet d’une inspection conforme aux exigences de la
+let. b, ch. iv.
+
 2.
 
-qui a été soumis, chaque année, à deux inspections officielles visant à détecter tout signe d’Anoplophora chinensis (Forster), effectuées à des moments opportuns, lesquelles n’ont révélé aucun signe de cet organisme, et
-iii) où les végétaux ont été cultivés sur un site:
-– avec protection physique complète contre l’introduction
-d’Anoplophora chinensis (Forster), ou
-– dans lequel sont appliqués les traitements préventifs appropriés et qui est entouré d’une zone tampon d’un rayon minimal de 2 km où des enquêtes officielles visant à détecter la
-présence ou des signes d’Anoplophora chinensis (Forster)
-sont réalisées chaque année à des moments opportuns; en cas
-de découverte de signes d’Anoplophora chinensis (Forster),
-des mesures d’éradication sont immédiatement prises en vue
-de faire en sorte que la zone tampon soit à nouveau indemne,
-et
-iv) où les envois de végétaux ont été soumis à une inspection officielle méticuleuse juste avant l’exportation, inspection comprenant
-un échantillonnage destructif ciblé sur chaque lot, en vue de détecter la présence d’Anoplophora chinensis (Forster), en particulier
-dans les racines et les troncs des végétaux; la taille de l’échantillon
-aux fins de l’inspection doit être telle qu’elle permette au moins la
-détection d’un niveau d’infestation de 1 % avec un degré de fiabilité de 99 %;
-le numéro d’enregsitrement du lieu de production.
+Les végétaux spécifiés importés conformément au ch. 1 sont méticuleusement inspectés au point d’entrée ou à un autre endroit approprié conformément à l’art. 15 OPV. Les méthodes d’inspection utilisées garantissent la
+détection de tout signe d’A. chinensis, en particulier dans les racines et les
+troncs des végétaux. Cette inspection comprend un échantillonnage destructif ciblé. La taille de l’échantillon prélevé aux fins de l’inspection doit être
+telle qu’elle permet au moins la détection d’un niveau d’infestation de 1 %
+avec un degré de fiabilité de 99 %.
 
-Les végétaux spécifiés importés conformément au ch. 1 sont méticuleusement inspectés au lieu d’importation visé à l’art. 16 OPV ou, en vertu de
-l’art. 18, al. 3, OPV, à un autre endroit approprié pour ce faire. Les méthodes
-d’inspection utilisées, parmi lesquelles l’échantillonnage destructif ciblé sur
-chaque lot, garantissent la détection de tout signe d’Anoplophora chinensis
-(Forster), en particulier dans les racines et les troncs des végétaux. La taille
-de l’échantillon aux fins de l’inspection doit être telle qu’elle permette au
-moins la détection d’un niveau d’infestation de 1 % avec un degré de fiabilité de 99 %.
-L’échantillonnage destructif susvisé est effectué au taux prévu dans le tableau ci-après:
+Partie B
+Importations de Chine
+1.
+
+34
+
+Sans préjudice des dispositions de l’annexe 3, partie A, ch. 9, 9.2 et 18 et de
+l’annexe 4, partie A, chap. I, ch. 14, 15, 17, 18, 19.2, 20, 22.1, 22.2, 23.1,
+23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 et 46, OPV, les végétaux spécifiés originaires de Chine doivent être accompagnés du certificat visé à
+l’art. 9, al. 1, OPV. A la rubrique «déclaration supplémentaire» du certificat
+il est mentionné que:
+a. que les végétaux ont été cultivés en permanence dans un lieu de production enregistré et contrôlé par l’organisation nationale chinoise de protection des végétaux et situé dans une zone indemne d’A. chinensis,
+zone établie par cette organisation conformément aux normes internationales pour les mesures phytosanitaires; le nom de la zone indemne
+doit être indiqué sous la rubrique «lieu d’origine»; ou
+b. que les végétaux ont, pendant une période minimale de deux ans avant
+l’exportation, été cultivés dans un lieu de production déclaré indemne
+d’A. chinensis conformément aux normes internationales pour les
+mesures phytosanitaires:
+i) qui est enregistré et contrôlé par l’organisation nationale chinoise
+de protection des végétaux, et
+ii) qui a été soumis, chaque année, à au moins deux inspections officielles visant à détecter tout signe d’A. chinensis, effectuées à des
+moments opportuns, lesquelles n’ont révélé aucun signe du ravageur, et
+iii) où les végétaux ont été cultivés dans un site:
+– avec protection physique complète contre l’introduction
+d’A. chinensis, ou
+
+916.202.1
+
+Mesures phytosanitaires à caractère temporaire
+
+–
+
+c.
+
+d.
+2.
+
+dans lequel sont appliqués les traitements préventifs appropriés et qui est entouré d’une zone tampon d’un rayon minimal de 2 km où des enquêtes officielles visant à détecter la
+présence ou des signes d’A. chinensis sont réalisées chaque
+année à des moments opportuns; en cas de découverte de
+signes d’A. chinensis, des mesures d’éradication sont immédiatement prises en vue de faire en sorte que la zone tampon
+redevienne indemne, et
+iv) où les envois de végétaux ont été soumis à une inspection officielle méticuleuse juste avant l’exportation, inspection comprenant
+un échantillonnage destructif ciblé sur chaque lot, en vue de détecter la présence d’A. chinensis, en particulier dans les racines et les
+troncs des végétaux; la taille de l’échantillon prélevé aux fins de
+l’inspection doit être telle qu’elle permet au moins la détection
+d’un niveau d’infestation de 1 % avec un degré de fiabilité de
+99 %; ou
+que les végétaux ont été cultivés à partir de porte-greffes répondant aux
+exigences de la let. b, par l’implantation de greffons qui:
+i) au moment de l’exportation, avaient un diamètre inférieur ou égal
+à 1 cm en leur point le plus large, et
+ii) avaient fait l’objet d’une inspection conforme à la let. b, ch. iv;
+le numéro d’enregistrement du lieu de production.
+
+Les végétaux spécifiés importés conformément au ch. 1 sont méticuleusement inspectés au point d’entrée ou à un autre endroit approprié conformément à l’art. 15 OPV. Les méthodes d’inspection utilisées, dont l’échantillonnage destructif ciblé sur chaque lot, garantissent la détection de tout
+signe d’A. chinensis, en particulier dans les racines et les troncs des végétaux. La taille de l’échantillon prélevé aux fins de l’inspection doit être telle
+qu’elle permet au moins la détection d’un niveau d’infestation de 1 % avec
+un degré de fiabilité de 99 %.
+L’échantillonnage destructif susvisé est effectué au taux prévu dans le
+tableau ci-après:
 Nombre de végétaux dans le lot
 
 Taux d’échantillonnage destructif
@@ -1361,15 +1387,11 @@ Taux d’échantillonnage destructif
 
 450
 
-Si les végétaux spécifiés satisfont aux conditions relatives à l’importation,
-l’OFAG établit un passeport phytosanitaire conformément à l’art. 35, al. 1,
-OPV.
-
-34
-
-Mesures phytosanitaires à caractère temporaire
+35
 
 916.202.1
+
+Agriculture
 
 II.
 
@@ -1377,98 +1399,332 @@ Conditions pour la mise en circulation de végétaux spécifiés
 
 1.
 
-Les végétaux spécifiés, originaires de zones délimitées dans l’UE au sens du
-par. IV ou de zones délimitées en Suisse au sens du par. VI, al. 2, ne peuvent
-être mis en circulation que:
+Les végétaux spécifiés, originaires de zones délimitées en Suisse ou dans
+l’UE, ne peuvent être mis en circulation que:
 a. s’ils sont accompagnés:
-i) d’un passeport phytosanitaire CE établi et délivré conformément
-aux dispositions de la directive 92/105/CEE de la Commission du
-3 décembre 199217 lorsqu’il s’agit de végétaux importés de l’UE,
-ou
-ii) qu’ils sont accompagnés d’un passeport phytosanitaire suisse établi et délivré conformément aux dispositions de l’art. 34 OPV
-lorsqu’il s’agit de végétaux cultivés en Suisse, et
-b. qu’ils ont été cultivés, pendant une période minimale de deux ans avant
-le mouvement, dans un lieu de production:
-i) qui est enregistré conformément à la directive 92/90/CEE de la
-Commission du 3 novembre 199218 ou à l’art. 29 OPV, et
-ii) qui a été soumis, chaque année, à deux inspections officielles méticuleuses visant à détecter tout signe d’Anoplophora chinensis
-(Forster), effectuées à des moments opportuns, lesquelles n’ont révélé aucun signe de cet organisme; s’il y a lieu, ces inspections
-comprendront un échantillonnage destructif, et
-iii) où les végétaux étaient placés dans un site:
+i) d’un passeport phytosanitaire suisse établi et délivré conformément à l’art. 34 OPV lorsqu’il s’agit de végétaux cultivés en
+Suisse, ou
+ii) d’un passeport phytosanitaire CE établi et délivré conformément
+aux dispositions de la directive 92/105/CEE10 lorsqu’il s’agit de
+végétaux importés de l’UE, et
+b. si, préalablement à leur mise en circulation, ils ont été cultivés, pendant
+une période minimale de deux ans, dans un lieu de production:
+i) qui est enregistré conformément à l’art. 29 OPV ou aux dispositions de la directive 92/90/CEE11, et
+ii) qui a été soumis chaque année à au moins deux inspections officielles méticuleuses visant à détecter tout signe d’A. chinensis,
+effectuées à des moments opportuns, lesquelles n’ont révélé aucun
+signe de ce ravageur; s’il y a lieu, ces inspections comprennent un
+échantillonnage destructif ciblé des racines et des troncs des végétaux; la taille de l’échantillon prélevé aux fins de l’inspection doit
+être telle qu’elle permet au moins la détection d’un niveau
+d’infestation de 1 % avec un degré de fiabilité de 99 %, et
+iii) qui se trouve dans une zone délimitée où les végétaux ont été
+cultivés dans un site:
 – avec protection physique complète contre l’introduction
-d’Anoplophora chinensis (Forster), ou
-– avec application de traitements préventifs appropriés et entouré d’une zone tampon d’un rayon minimal de 2 km au-delà de
-la limite de la zone contaminée, où des enquêtes officielles
-visant à détecter la présence ou des signes d’Anoplophora
-chinensis (Forster) sont réalisées chaque année à des moments opportuns; en cas de découverte de signes d’Anoplophora chinensis (Forster), des mesures d’éradication sont
-immédiatement prises en vue de faire en sorte que la zone
-tampon soit à nouveau indemne.
+d’A. chinensis, ou
+– avec application de traitements préventifs appropriés ou dans
+lequel chaque lot de végétaux spécifiés est soumis avant tout
+mouvement à un échantillonnage destructif ciblé au niveau
+indiqué dans le tableau de la section I, partie B, ch. 2, et, en
+tout état de cause, où des enquêtes officielles visant à détecter
+la présence ou des signes d’A. chinensis sont réalisées chaque
+année à des moments opportuns dans un rayon minimal de
+1 km autour du site sans révéler la présence ou des signes de
+ce ravageur, ou
 
-2.
+10
 
-Les végétaux spécifiés importés de pays tiers où la présence d’Anoplophora
-chinensis (Forster) est connue ne peuvent être remis en circulation que s’ils
-sont accompagnés du passeport phytosanitaire visé à la section I, partie A
-ch. 2, ou à la section I, partie B, ch. 2, du présent appendice.
+Directive 92/105/CEE de la Commission, du 3 déc. 1992, établissant une certaine normalisation des passeports phytosanitaires à utiliser pour les mouvements de certains végétaux, produits végétaux ou autres objets à l’intérieur de la Communauté et fixant les modalités relatives à la délivrance de tels passeports phytosanitaires, ainsi que les conditions
+et modalités de leur remplacement, JO L 4 du 8.1.1993, p. 22; modifiée en dernier lieu par
+la directive 2005/17/CE, JO L 57 du 3.3.2005, p. 23.
+Directive 92/90/CEE de la Commission, du 3 nov. 1992, établissant certaines obligations
+auxquelles sont soumis les producteurs et importateurs de végétaux, produits végétaux
+ou autres objets ainsi que les modalités de leur immatriculation, JO L 344 du 26.11.1992,
+p. 38.
 
-17
-18
-
-JO L 4 du 8 janvier 1993, page 22.
-JO L 344 du 26 novembre 1992, page 38.
-
-35
-
-916.202.1
-
-Agriculture
-
-III.
-
-Etablissement de zones délimitées et mesures officielles
-
-1.
-
-Etablissement de zones délimitées:
-a. les zones délimitées visées au par. VI, al. 2, let. a, se composent des
-parties suivantes:
-i) une zone contaminée, dans laquelle la présence d’Anoplophora
-chinensis (Forster) a été confirmée, incluant tous les végétaux sensibles présentant des symptômes causés par cet organisme et, le
-cas échéant, tous les végétaux appartenant au même lot au moment
-de la plantation,
-ii) une zone tampon d’un rayon minimal de 2 km au-delà de la limite
-de la zone contaminée;
-b. la délimitation exacte des zones visées à la let. a, est fondée sur des
-principes scientifiques solides, sur la biologie d’Anoplophora chinensis
-(Forster), sur le niveau d’infestation, sur la période de l’année et sur la
-répartition spécifique des végétaux sensibles dans la zone concernée et
-sur les preuves de l’établissement de l’organisme nuisible; en cas de
-première détection de cet organisme dans une zone, et après une enquête de délimitation, le rayon de la zone tampon peut être réduit, sans toutefois être inférieur à 1 km au-delà de la limite de la zone contaminée;
-c. si la présence d’Anoplophora chinensis (Forster) est confirmée en dehors de la zone contaminée, la délimitation des zones est modifiée en
-conséquence ou des mesures d’éradication sont immédiatement prises
-en vue de faire en sorte que la zone tampon soit à nouveau indemne;
-d. si, sur la base des enquêtes annuelles visées au ch. 2, let. b, ci-après,
-Anoplophora chinensis (Forster) n’est pas détecté dans une zone délimitée pendant une période de quatre ans, cette délimitation est supprimée et les mesures visées au ch. 2 cessent d’être applicables.
-
-2.
-
-Mesures officielles
-Les mesures officielles à prendre dans les zones délimitées conformément au
-par. VI, al. 2, let. b, comprennent au moins:
-a. dans la zone contaminée, des mesures adéquates visant à éradiquer
-Anoplophora chinensis (Forster), parmi lesquelles l’abattage et la destruction des végétaux infestés et des végétaux présentant des signes
-d’Anoplophora chinensis (Forster), racines comprises, avant le 30 avril
-de chaque année;
-b. dans la zone contaminée et la zone tampon, une surveillance intensive
-de la présence d’Anoplophora chinensis (Forster) par des inspections
-des plantes hôtes de l’organisme effectuées chaque année, à des moments opportuns.
+11
 
 36
 
 Mesures phytosanitaires à caractère temporaire
 
+c.
+
 916.202.1
-Annexe 219
+
+si les végétaux sont constitués de porte-greffes qui satisfont aux exigences des let. a et b et qui ont reçu des greffons qui n’ont pas été cultivés
+dans ces conditions si ceux-ci ne mesurent pas plus de 1 cm de diamètre
+en leur point le plus large.
+
+2.
+
+Les végétaux spécifiés qui ne sont pas originaires de zones délimitées, mais
+qui sont introduits dans un lieu de production situé dans une telle zone, ne
+peuvent être mis en circulation que si ce lieu de production est conforme aux
+exigences énoncées au ch. 1, let. b, ch. iii, et s’ils sont accompagnés d’un
+passeport phytosanitaire établi et délivré conformément à l’art. 34 OPV ou
+aux dispositions de la directive 92/105/CEE12.
+
+3.
+
+Les végétaux spécifiés importés de pays tiers où la présence d’A. chinensis
+est connue, conformément aux exigences de la section I du présent appendice, ne peuvent être mis en circulation que s’ils sont accompagnés d’un
+passeport phytosanitaire visé au ch. 1, let. a.
+
+III.
+
+Etablissement de zones délimitées et mesures officielles
+
+Partie A
+Etablissement de zones délimitées
+1.
+
+Les zones délimitées se composent des parties suivantes:
+a. une zone infestée, dans laquelle la présence d’A. chinensis a été confirmée, incluant tous les végétaux présentant des symptômes causés par ce
+ravageur et, le cas échéant, tous les végétaux appartenant au même lot
+au moment de la plantation, et
+b. une zone tampon d’un rayon minimal de 2 km au-delà des limites de la
+zone infestée.
+
+2.
+
+La délimitation exacte des zones est fondée sur des principes scientifiques
+solides, sur la biologie d’A. chinensis, sur le niveau d’infestation, sur la
+répartition spécifique des plantes hôtes dans la zone concernée et sur les
+preuves de l’établissement du ravageur. Dans les cas où l’organisme officiel
+responsable conclut que l’éradication d’A. chinensis est possible compte
+tenu des circonstances d’apparition du foyer, des résultats d’une enquête
+spécifique ou de l’application immédiate de mesures d’éradication, le rayon
+de la zone tampon peut être réduit à une distance minimale de 1 km au-delà
+de la zone infestée. Dans les cas où l’éradication d’A. chinensis n’est plus
+possible, ce rayon ne peut être ramené à moins de 2 km.
+
+3.
+
+Si la présence d’A. chinensis est confirmée en dehors de la zone infestée, la
+délimitation de la zone infestée et de la zone tampon est réexaminée et modifiée en conséquence.
+
+4.
+
+Lorsque, dans une zone délimitée, les enquêtes visées au par. V, al. 1, et le
+suivi visé dans la partie C, ch. 1, let. h, de la présente section n’ont pas
+
+12
+
+Cf. note 7.
+
+37
+
+916.202.1
+
+Agriculture
+
+révélé la présence d’A. chinensis pendant une période couvrant au moins un
+cycle de vie plus une année supplémentaire, mais en tout état de cause non
+inférieure à quatre années consécutives, la délimitation peut être levée. La
+durée exacte du cycle de vie dépend des données disponibles pour la zone
+concernée ou des zones climatiques similaires. La délimitation peut également être levée dans les cas où, sur la base d’une enquête approfondie, il est
+constaté que les conditions énoncées dans la partie B, ch. 1 sont remplies.
+Partie B
+Conditions dans lesquelles une zone délimitée n’est pas nécessaire
+1.
+
+Conformément au par. VI, al. 2, il n’est pas nécessaire d’établir une zone
+délimitée au sens du par. VI, al. 1, lorsque les conditions suivantes sont
+remplies:
+a. il existe des preuves indiquant qu’A. chinensis a été introduit dans la
+zone avec les végétaux sur lesquels il a été découvert et que ces végétaux étaient infestés avant leur introduction dans la zone concernée, ou
+qu’il s’agit d’un constat isolée, directement lié à un végétal spécifique
+ou non, qui ne devrait pas entraîner l’établissement du ravageur; et
+b. il est vérifié qu’il n’y a pas d’établissement d’A. chinensis et que la
+propagation et la reproduction viable du ravageur sont impossibles en
+raison de sa biologie et compte tenu des résultats d’une enquête spécifique et de mesures d’éradication pouvant consister dans l’abattage
+préventif et l’élimination des végétaux, racines comprises, après leur
+examen.
+
+2.
+
+Lorsque les conditions énoncées au ch. 1 sont remplies, il n’est pas nécessaire d’établir des zones délimitées, à condition que le canton prenne les
+mesures suivantes :
+a. mesures immédiates visant à assurer l’éradication rapide d’A. chinensis
+et à exclure toute possibilité qu’il se propage;
+b. suivi sur une période d’au moins quatre années consécutives couvrant
+au moins un cycle de vie d’A. chinensis plus une année supplémentaire,
+dans un rayon d’au moins 1 km autour des végétaux infestés ou du lieu
+où le ravageur a été découvert; pendant la première année au moins, ce
+suivi doit être régulier et intensif;
+c. destruction de tout matériel végétal infesté;
+d. identification de l’origine de l’infestation et, dans la mesure du possible, des végétaux en rapport avec le cas d’infestation concerné, lesquels
+sont soumis à un examen visant à rechercher des signes d’infestation;
+cet examen comprend un échantillonnage destructif ciblé;
+e. activités de sensibilisation du public à la menace que représente A. chinensis;
+
+38
+
+Mesures phytosanitaires à caractère temporaire
+
+f.
+
+916.202.1
+
+toute autre mesure susceptible de contribuer à l’éradication d’A. chinensis, dans le respect de la NIMP no 913 et selon une approche intégrée
+conforme aux principes établis par la NIMP no 1414.
+
+Les mesures visées aux let. a à f, sont décrites dans le rapport visé au
+par. VII.
+Partie C
+Mesures officielles dans les zones délimitées
+1.
+
+Dans les zones délimitées les mesures suivantes doivent être prises pour
+éradiquer A. chinensis:
+a. l’abattage immédiat des végétaux infestés et des végétaux présentant
+des symptômes causés par A. chinensis, et leur déracinement complet;
+dans les cas où les végétaux infestés ont été découverts en dehors de la
+période de vol d’A. chinensis, l’abattage et l’enlèvement sont effectués
+avant le début de la période de vol suivante; lorsque, dans des cas
+exceptionnels, l’organisme officiel responsable décide qu’un tel abattage n’est pas indiqué, une autre mesure d’éradication assurant le même
+niveau de protection contre la propagation d’A. chinensis peut être
+appliquée; les motifs d’une telle décision et la description de la mesure
+appliquée sont consignées dans le rapport visé au par. VII;
+b. l’abattage de tous les végétaux spécifiés dans un rayon de 100 m autour
+des végétaux infestés et leur examen en vue de la recherche de signes
+d’infestation; lorsque, dans des cas exceptionnels, l’organisme officiel
+responsable décide qu’un tel abattage n’est pas indiqué, un examen
+individuel détaillé de tous les végétaux spécifiés non destinés à l’abattage qui se trouvent dans ce rayon en vue de détecter des signes
+d’infestation, et, le cas échéant, l’application de mesures visant à prévenir une éventuelle propagation d’A. chinensis à partir de ces végétaux;
+c. l’enlèvement, l’examen et l’élimination des végétaux abattus conformément aux let. a et b et de leurs racines; la prise de toutes les précautions nécessaires pour éviter la propagation d’A. chinensis pendant et
+après l’abattage;
+d. la prévention de tout mouvement de matériel potentiellement infesté
+hors de la zone délimitée;
+e. la détermination de l’origine de l’infestation et, dans la mesure du possible, l’identification des végétaux en rapport avec le cas d’infestation
+concerné, lesquels sont soumis à un examen en vue de la recherche de
+signes d’infestation; cet examen comprend un échantillonnage destructif ciblé;
+
+13
+
+NIMP no 9 Directives pour les programmes d’éradication des organismes nuisibles,
+FAO. La norme peut être consultée sur internet sous www.ippc.int > Français > Activités
+principales > Normes adoptées].
+NIMP no 14 L’utilisation de mesures intégrées dans une approche systémique de gestion
+du risque phytosanitaire, FAO. La norme peut être consultée sur internet sous
+www.ippc.int > Français > Activités principales > Normes adoptées.
+
+14
+
+39
+
+916.202.1
+
+Agriculture
+
+f.
+
+le cas échéant, le remplacement des végétaux spécifiés par d’autres
+végétaux;
+l’interdiction de planter de nouveaux végétaux spécifiés en plein air
+dans une zone visée à la section III, partie C ch. 1, let. b, du présent
+appendice, à l’exception des lieux de production visés à la section II,
+ch. 2;
+un contrôle intensif de la présence d’A. chinensis au moyen d’inspections annuelles des plantes hôtes réalisées à des moments opportuns, en
+particulier dans la zone tampon, et comprenant, le cas échéant, un
+échantillonnage destructif ciblé; le nombre des échantillons est indiqué
+dans le rapport visé au par. VII;
+des activités de sensibilisation du public à la menace représentée par
+A. chinensis et aux mesures adoptées pour prévenir son introduction et
+sa propagation, y compris aux conditions applicables à la mise en circulation de végétaux spécifiés en provenance de la zone délimitée établie
+en vertu du par. VI;
+s’il y a lieu, des mesures spécifiques axées sur toute particularité ou
+complication raisonnablement envisageable, susceptible d’empêcher,
+d’entraver ou de retarder l’éradication, notamment en ce qui concerne
+l’accessibilité et l’éradication appropriée de tous les végétaux infestés
+ou soupçonnés de l’être, indépendamment de leur localisation, de la
+nature publique ou privée de la propriété ou de la personne ou entité qui
+en a la responsabilité;
+toute autre mesure susceptible de contribuer à l’éradication d’A. chinensis, dans le respect de la NIMP no 9 et selon une approche intégrée
+conforme aux principes établis par la NIMP no 14.
+
+g.
+
+h.
+
+i.
+
+j.
+
+k.
+
+Les mesures visées aux let. a à k sont décrites dans le rapport visé au
+par. VII.
+2.
+
+40
+
+Si les résultats des enquêtes visées au par. V confirment, pendant plus de
+quatre années consécutives, la présence d’A. chinensis dans une zone et s’il
+apparaît que le ravageur ne peut plus être éradiqué, l’organisme officiel responsable, en accord avec le SPF peut se limiter à des mesures visant à
+enrayer A. chinensis dans cette zone; ces mesures comprennent au minimum:
+a. l’abattage des végétaux infestés et des végétaux présentant des symptômes causés par A. chinensis, et leur déracinement complet; les mesures d’abattage doivent commencer immédiatement, mais dans les cas où
+les végétaux infestés ont été découverts en dehors de la période de vol
+d’A. chinensis, l’abattage et l’enlèvement sont effectués avant le début
+de la saison de vol suivante; lorsque, dans des cas exceptionnels, un
+organisme officiel responsable conclut qu’un tel abattage n’est pas
+indiqué, une autre mesure d’éradication assurant le même niveau de
+protection contre la propagation d’A. chinensis peut être appliquée; les
+motifs d’une telle décision et la description de la mesure appliquée sont
+consignés dans le rapport visé au par. VII;
+
+Mesures phytosanitaires à caractère temporaire
+
+b.
+c.
+d.
+e.
+
+f.
+
+g.
+
+h.
+
+i.
+
+916.202.1
+
+l’enlèvement, l’examen et l’élimination des végétaux abattus et de leurs
+racines; la prise des précautions nécessaires pour éviter la propagation
+d’A. chinensis après l’abattage;
+la prévention de tout mouvement de matériel potentiellement infesté
+hors de la zone délimitée;
+le cas échéant, le remplacement des végétaux spécifiés par d’autres
+végétaux;
+l’interdiction de planter de nouveaux végétaux spécifiés en plein air
+dans une zone infestée visée à la section III, partie A, ch. 1, let. a du
+présent appendice, à l’exception des lieux de production visés à la section II, ch. 2;
+un suivi intensif de la présence d’A. chinensis au moyen d’inspections
+annuelles des plantes hôtes réalisées à des moments opportuns et comprenant, le cas échéant, un échantillonnage destructif ciblé; le nombre
+des échantillons est indiqué dans le rapport visé au par. VII;
+des activités de sensibilisation du public à la menace représentée par
+A. chinensis et aux mesures adoptées pour prévenir son introduction et
+sa propagation, y compris aux conditions pour la mise en circulation de
+végétaux spécifiés en provenance de la zone délimitée établie en vertu
+du par. VI;
+s’il y a lieu, des mesures spécifiques axées sur toute particularité ou
+complication raisonnablement envisageable, susceptible d’empêcher,
+d’entraver ou de retarder l’enrayement, notamment en ce qui concerne
+l’accessibilité à tous les végétaux infestés ou soupçonnés de l’être,
+indépendamment de leur localisation, de la nature publique ou privée de
+la propriété, ou de la personne ou entité qui en a la responsabilité;
+toute autre mesure susceptible de contribuer à l’enrayement d’A. chinensis.
+
+Les mesures visées aux let. a à i sont décrites dans le rapport visé au
+par. VII.
+
+41
+
+916.202.1
+
+Agriculture
+
+Annexe 215
 (art. 2)
 
 Chapitre 1
@@ -1507,18 +1763,18 @@ du 1er janvier 2011 jusqu’au 31 décembre 2020
 IV
 Les présentes dispositions sont réexaminées au plus tard le 30 novembre 2020.
 
-19
+15
+
+42
 
 Mise à jour selon le ch. I de l’O de l’OFAG du 10 fév. 2005 (RO 2005 1121),
 le ch. I let. b de l’O de l'OFAG du 1er oct. 2008 (RO 2008 4521), le ch. I des O de
 l’OFAG du 3 fév. 2010 (RO 2010 537), du 23 déc. 2010 (RO 2011 25) et du
 19 déc. 2011, en vigueur depuis le 3 janv. 2012 (RO 2011 6505).
 
-37
+Mesures phytosanitaires à caractère temporaire
 
 916.202.1
-
-Agriculture
 
 Appendice ad chap. 1
 Conditions spécifiques s’appliquant aux végétaux originaires du Japon,
@@ -1559,11 +1815,11 @@ ont été cultivés dans les pépinières pour végétaux à la croissance natur
 de celles-ci ont été soumis, au moins six fois par an et à des intervalles appropriés, à un contrôle officiel visant à détecter la présence des organismes
 nuisibles en cause.
 
-38
-
-Mesures phytosanitaires à caractère temporaire
+43
 
 916.202.1
+
+Agriculture
 
 Les organismes nuisibles en cause sont les suivants:
 a. pour les végétaux de Juniperus:
@@ -1608,13 +1864,16 @@ soit sur des rayonnages situés à au moins 50 centimètres du sol soit sur
 un revêtement en béton imperméable aux nématodes, correctement entretenu et exempt de débris;
 b. se sont révélés exempts, lors des contrôles visés au point 4, des organismes nuisibles en cause spécifiés au point 4 et n’ont pas fait l’objet des
 mesures visées au point 5;
-39
 
-916.202.1
+44
 
-Agriculture
+Mesures phytosanitaires à caractère temporaire
 
 c.
+
+d.
+
+916.202.1
 
 s’ils appartiennent au genre Pinus L. et qu’ils sont greffés ’sur un sujet
 d’une espèce de Pinus autre que Pinus parviflora Sieb. & Zucc., utilisent un porte-greffe provenant de sources officiellement reconnues
@@ -1622,8 +1881,6 @@ comme du matériel sain;
 sont identifiés par une marque distinctive pour chaque végétal, notifiée
 au service officiel de la protection des végétaux du Japon, permettant
 d’identifier la pépinière enregistrée et de connaître l’année de l’empotage.
-
-d.
 
 7.
 
@@ -1636,246 +1893,6 @@ Les végétaux et le milieu de culture adhérent ou associé (ci-après dénomm�
 «le matériel») sont accompagnés d’un certificat phytosanitaire selon l’art. 8
 OPV, délivré au Japon et attestant que les conditions assortissant l’importation visées à l’art. 5 de ladite ordonnance, en particulier l’absence des organismes nuisibles en cause, ainsi que les exigences visées aux points 1 à 7
 sont remplies.
-Le certificat indique:
-a. le nom ou les noms de la ou des pépinières enregistrées;
-b. les marques visées au point 6, dans la mesure où elles permettent
-d’identifier la pépinière enregistrée et l’année de l’empotage;
-c. les modalités du dernier traitement appliqué avant l’expédition;
-d. sous la rubrique «Déclaration supplémentaire», la mention «Le présent
-lot est conforme aux conditions définies à l’annexe 2, chap. I, de
-l’ordonnance de l’OFAG du 25 février 2004».
-
-9.
-
-Les demandes d’autorisation d’importer doivent être adressées à l’OFAG au
-moins 30 jours avant l’introduction du matériel en Suisse, avec indication:
-a. du type de matériel;
-b. de la quantité;
-c. de la date prévue de l’importation;
-d. du lieu officiellement agréé où les végétaux seront gardés lors de la
-quarantaine à l’importation visée au point 10.
-Lors de l’octroi de l’autorisation d’importer, les importateurs sont informés
-officiellement des conditions définies aux points 1 à 12.
-
-10.
-
-40
-
-Avant d’être mis en circulation, le matériel est soumis à une quarantaine
-officielle à l’importation d’une durée non inférieure à trois mois de végétation réelle au cours de laquelle il s’est révélé exempt de tout organisme nuisible en cause; dans le cas des végétaux de Juniperus, cette période doit inclure la saison de végétation active du 1er avril au 30 juin. Une attention
-particulière est accordée à la préservation, pour chaque végétal, de la marque
-visée au point 6, let. d.
-
-Mesures phytosanitaires à caractère temporaire
-
-916.202.1
-
-11.
-
-La quarantaine à l’importation visée au point 10 est:
-a. surveillée par le Service phytosanitaire fédéral;
-b. effectuée dans un lieu officiellement agréé, équipé d’installations appropriées et suffisantes pour maîtriser les organismes nuisibles et pour
-traiter le matériel de manière à éliminer tout risque de propagation
-d’organismes nuisibles;
-c. effectuée sur chaque unité du matériel:
-i) par examen visuel réalisé à l’arrivée puis à intervalles réguliers
-compte tenu du type de matériel et de son stade de développement
-atteint durant la quarantaine, et portant sur la présence d’organismes nuisibles ou de symptômes causés par de tels organismes;
-ii) par test approprié concernant tout symptôme observé lors de
-l’examen visuel, en vue d’identifier les organismes nuisibles qui
-ont causé ces symptômes.
-
-12.
-
-Tout lot dont le matériel ne s’est pas révélé exempt, lors de la quarantaine à
-l’importation visée au point 10, des organismes nuisibles en cause est immédiatement détruit sous surveillance officielle.
-
-13.
-
-Toute contamination par les organismes nuisibles en cause qui a été confirmée lors de la quarantaine à l’importation visée au point 10 a comme conséquence pour la pépinière japonaise concernée la perte du statut visé au
-point 3. L’OFAG en informe immédiatement le Japon.
-
-14.
-
-Tout matériel soumis à la quarantaine à l’importation visée au point 10 qui
-s’est révélé exempt, pendant ladite quarantaine, des organismes nuisibles en
-cause et qui a été maintenu dans des conditions appropriées, ne peut être remis en circulation que lorsque le passeport phytosanitaire visé aux art. 21 et
-22 OPV a été délivré, conformément aux dispositions pertinentes de ladite
-ordonnance, et fixé au matériel, à son emballage ou au véhicule transportant
-le matériel. Le passeport phytosanitaire comporte l’indication du nom du
-pays d’origine.
-
-41
-
-916.202.1
-
-Agriculture
-
-Chapitre 2
-Importation de végétaux de Chamaecyparis Spach, Juniperus L.
-et Pinus L. originaires de la République de Corée et dont la croissance
-est inhibée naturellement ou artificiellement
-I
-L’importation des végétaux de Chamaecyparis Spach, Juniperus L. et Pinus L., à
-l’exception des fruits et des semences, qui sont originaires de la République de
-Corée est soumise à autorisation. L’OFAG délivre l’autorisation sur présentation
-d’une demande si le requérant dispose d’un local approprié pour la quarantaine à
-l’importation visée au ch. 10 de l’appendice au présent chapitre.
-II
-Lesdits végétaux, outre les exigences établies aux annexes 1, 2 et 4, partie A, chap. I,
-ch. 43, de l’OPV, ou par dérogation à ces exigences, remplissent les conditions
-spécifiques énoncées dans l’appendice au présent chapitre.
-III
-Le régime d’autorisation est applicable durant les périodes suivantes:
-Plants
-
-Périodes
-
-Chamaecyparis
-
-du 1er janvier 2011 jusqu’au 31 décembre 2020
-
-Juniperus
-
-du 1er novembre au 31 mars de chaque année
-jusqu’au 31 décembre 2020
-
-Pinus
-
-du 1er janvier 2011 jusqu’au 31 décembre 2020
-
-IV
-Les présentes dispositions sont réexaminées au plus tard le 30 novembre 2020.
-
-42
-
-Mesures phytosanitaires à caractère temporaire
-
-916.202.1
-
-Appendice ad chap. 2
-Conditions spécifiques s’appliquant aux végétaux originaires de la République
-de Corée, bénéficiant de l’autorisation prévue au par. I du présent chapitre
-1.
-
-Les végétaux sont des végétaux à la croissance naturellement ou artificiellement inhibée du genre Chamaecyparis Spach, Juniperus L. et Pinus L.,
-auquel cas il s’agit soit de végétaux appartenant entièrement à l’espèce Pinus
-parviflora Sieb. & Zucc. (Pinus pentaphylla Mayr), soit de végétaux de cette
-espèce greffés sur un sujet d’une espèce de Pinus autre que Pinus parviflora
-Sieb. & Zucc. Dans ce dernier cas, le porte-greffe ne doit porter aucune
-pousse.
-
-2.
-
-Le nombre total de végétaux n’excède pas les quantités qui ont été fixées par
-le Service phytosanitaire fédéral compte tenu des moyens disponibles pour
-la quarantaine.
-
-3.
-
-Avant d’être exportés vers la Suisse, les végétaux ont été mis en culture,
-conservés et élevés pendant deux années consécutives au moins dans des pépinières enregistrées officiellement et soumises à un régime de contrôle faisant l’objet d’une supervision officielle. Les listes annuelles des pépinières
-enregistrées sont à mettre à la disposition de l’OFAG au plus tard le
-31 octobre de chaque année. Elles mentionnent le nombre de végétaux cultivés dans chacune des pépinières, dans la mesure où ceux-ci sont jugés propres à être expédiés en Suisse dans le respect des conditions définies dans le
-présent chapitre.
-
-4.
-
-En ce qui concerne les végétaux de Juniperus, les végétaux des genres
-Chaenomeles Lindl., Crataegus L., Cydonia Mill., Juniperus L., Malus
-Mill., Photinia Ldl. et Pyrus L. qui ont été cultivés pendant les deux années
-précédant leur expédition dans les pépinières pour végétaux à la croissance
-naturellement ou artificiellement inhibée susmentionnées ou à proximité
-immédiate de celles-ci ont été soumis, au moins six fois par an et à des intervalles appropriés, à un contrôle officiel visant à détecter la présence des
-organismes nuisibles en cause. En ce qui concerne les végétaux de Chamaecyparis et de Pinus, les végétaux de Chamaecyparis Spach et de Pinus L. qui
-ont été cultivés dans les pépinières pour végétaux à la croissance naturellement ou artificiellement inhibée susmentionnées ou à proximité immédiate
-de celles-ci ont été soumis, au moins six fois par an et à des intervalles appropriés, à un contrôle officiel visant à détecter la présence des organismes
-nuisibles en cause.
-Les organismes nuisibles en cause sont les suivants:
-a. pour les végétaux de Juniperus:
-i) Aschistonyx eppoi Inouye;
-ii) Gymnosporangium asiaticum Miyabe ex Yamada et
-Gymnosporangium yamadae Miyabe ex Yamada;
-iii) Oligonychus perditus Pritchard et Baker;
-
-43
-
-916.202.1
-
-b.
-
-c.
-
-Agriculture
-
-iv) Popillia japonica Newman;
-v) tout autre organisme nuisible dont la présence n’est pas connue en
-Suisse;
-pour les végétaux de Chamaecyparis:
-i) Popillia japonica Newman;
-ii) tout autre organisme nuisible dont la présence n’est pas connue en
-Suisse;
-pour les végétaux de Pinus:
-i) Bursaphelenchus xylophilus (Steiner & Buehrer) Nickle et al.;
-ii) Cercoseptoria pini-densiflorae (Hori & Nambu) Deighton;
-iii) Coleosporium phellodendri Komr;
-iv) Coleosporium asterum (Dietel) Sydow;
-v) Coleosporium eupatorii Arthur;
-vi) Cronartium quercuum (Berk.) Miyabe ex Shirai;
-vii) Dendrolimus spectabilis Butler;
-viii) Monochamus spp. (non européen);
-ix) Popillia japonica Newman;
-x) Thecodiplosis japonensis Uchida & Inouye;
-xi) tout autre organisme nuisible dont la présence n’est pas connue en
-Suisse.
-
-Il doit ressortir de ces contrôles que les végétaux sont exempts des organismes nuisibles susmentionnés. Les végétaux infestés sont à éliminer. Les végétaux restants doivent faire l’objet d’un traitement efficace.
-5.
-
-La détection des organismes nuisibles en cause, visés au point 4, à l’occasion des contrôles effectués conformément au point 4, fait l’objet d’un enregistrement officiel, le registre devant être mis à la disposition de l’OFAG, à
-sa demande. La détection d’un des organismes nuisibles spécifiés au point 4
-entraîne pour la pépinière la perte du statut visé au point 3. L’OFAG en est
-informé immédiatement. Dans ce cas, l’enregistrement ne peut être renouvelé que l’année suivante.
-
-6.
-
-Les végétaux destinés à l’exportation vers la Suisse, en tout cas au cours de
-la période mentionnée au point 3:
-a. sont empotés, au moins pendant la même période, dans des pots placés
-soit sur des rayonnages situés à au moins 50 centimètres du sol, soit sur
-un revêtement en béton imperméable aux nématodes, correctement entretenu et exempt de débris;
-b. se sont révélés exempts, lors des contrôles visés au point 4, des organismes nuisibles en cause spécifiés au point 4 et n’ont pas fait l’objet
-des mesures visées au point 5;
-c. s’ils appartiennent au genre Pinus L. et qu’ils sont greffés sur un sujet
-d’une espèce de Pinus autre que Pinus parviflora Sieb. & Zucc., utilisent un porte-greffe provenant de sources officiellement reconnues
-comme du matériel sain;
-
-44
-
-Mesures phytosanitaires à caractère temporaire
-
-d.
-
-916.202.1
-
-sont identifiés par une marque distinctive pour chaque végétal, notifiée
-au service officiel de la protection des végétaux de la République de
-Corée, permettant d’identifier la pépinière enregistrée et de connaître
-l’année de l’empotage.
-
-7.
-
-Le service officiel de la protection des végétaux de la République de Corée
-garantit la possibilité d’identifier les végétaux à partir du moment où ceux-ci
-quittent la pépinière jusqu’au moment du chargement pour l’exportation, par
-le scellement des véhicules de transport ou par d’autres mesures appropriées.
-
-8.
-
-Les végétaux et le milieu de culture adhérent ou associé (ci-après dénommés
-«le matériel») sont accompagnés d’un certificat phytosanitaire délivré en
-République de Corée conformément à l’art. 8 OPV et attestant que les conditions assortissant l’importation visées à l’art. 5 de ladite ordonnance, en particulier l’absence des organismes nuisibles en cause, ainsi que les exigences
-visées aux points 1 à 7 sont remplies.
 Le certificat indique:
 a. le nom ou les noms de la ou des pépinières enregistrées;
 b. les marques visées au point 6, dans la mesure où elles permettent
@@ -1932,6 +1949,246 @@ l’importation visée au point 10, des organismes nuisibles en cause est imméd
 
 13.
 
+Toute contamination par les organismes nuisibles en cause qui a été confirmée lors de la quarantaine à l’importation visée au point 10 a comme conséquence pour la pépinière japonaise concernée la perte du statut visé au
+point 3. L’OFAG en informe immédiatement le Japon.
+
+14.
+
+Tout matériel soumis à la quarantaine à l’importation visée au point 10 qui
+s’est révélé exempt, pendant ladite quarantaine, des organismes nuisibles en
+cause et qui a été maintenu dans des conditions appropriées, ne peut être remis en circulation que lorsque le passeport phytosanitaire visé aux art. 21 et
+22 OPV a été délivré, conformément aux dispositions pertinentes de ladite
+ordonnance, et fixé au matériel, à son emballage ou au véhicule transportant
+le matériel. Le passeport phytosanitaire comporte l’indication du nom du
+pays d’origine.
+
+46
+
+Mesures phytosanitaires à caractère temporaire
+
+916.202.1
+
+Chapitre 2
+Importation de végétaux de Chamaecyparis Spach, Juniperus L.
+et Pinus L. originaires de la République de Corée et dont la croissance
+est inhibée naturellement ou artificiellement
+I
+L’importation des végétaux de Chamaecyparis Spach, Juniperus L. et Pinus L., à
+l’exception des fruits et des semences, qui sont originaires de la République de
+Corée est soumise à autorisation. L’OFAG délivre l’autorisation sur présentation
+d’une demande si le requérant dispose d’un local approprié pour la quarantaine à
+l’importation visée au ch. 10 de l’appendice au présent chapitre.
+II
+Lesdits végétaux, outre les exigences établies aux annexes 1, 2 et 4, partie A, chap. I,
+ch. 43, de l’OPV, ou par dérogation à ces exigences, remplissent les conditions
+spécifiques énoncées dans l’appendice au présent chapitre.
+III
+Le régime d’autorisation est applicable durant les périodes suivantes:
+Plants
+
+Périodes
+
+Chamaecyparis
+
+du 1er janvier 2011 jusqu’au 31 décembre 2020
+
+Juniperus
+
+du 1er novembre au 31 mars de chaque année
+jusqu’au 31 décembre 2020
+
+Pinus
+
+du 1er janvier 2011 jusqu’au 31 décembre 2020
+
+IV
+Les présentes dispositions sont réexaminées au plus tard le 30 novembre 2020.
+
+47
+
+916.202.1
+
+Agriculture
+
+Appendice ad chap. 2
+Conditions spécifiques s’appliquant aux végétaux originaires de la République
+de Corée, bénéficiant de l’autorisation prévue au par. I du présent chapitre
+1.
+
+Les végétaux sont des végétaux à la croissance naturellement ou artificiellement inhibée du genre Chamaecyparis Spach, Juniperus L. et Pinus L.,
+auquel cas il s’agit soit de végétaux appartenant entièrement à l’espèce Pinus
+parviflora Sieb. & Zucc. (Pinus pentaphylla Mayr), soit de végétaux de cette
+espèce greffés sur un sujet d’une espèce de Pinus autre que Pinus parviflora
+Sieb. & Zucc. Dans ce dernier cas, le porte-greffe ne doit porter aucune
+pousse.
+
+2.
+
+Le nombre total de végétaux n’excède pas les quantités qui ont été fixées par
+le Service phytosanitaire fédéral compte tenu des moyens disponibles pour
+la quarantaine.
+
+3.
+
+Avant d’être exportés vers la Suisse, les végétaux ont été mis en culture,
+conservés et élevés pendant deux années consécutives au moins dans des pépinières enregistrées officiellement et soumises à un régime de contrôle faisant l’objet d’une supervision officielle. Les listes annuelles des pépinières
+enregistrées sont à mettre à la disposition de l’OFAG au plus tard le
+31 octobre de chaque année. Elles mentionnent le nombre de végétaux cultivés dans chacune des pépinières, dans la mesure où ceux-ci sont jugés propres à être expédiés en Suisse dans le respect des conditions définies dans le
+présent chapitre.
+
+4.
+
+En ce qui concerne les végétaux de Juniperus, les végétaux des genres
+Chaenomeles Lindl., Crataegus L., Cydonia Mill., Juniperus L., Malus
+Mill., Photinia Ldl. et Pyrus L. qui ont été cultivés pendant les deux années
+précédant leur expédition dans les pépinières pour végétaux à la croissance
+naturellement ou artificiellement inhibée susmentionnées ou à proximité
+immédiate de celles-ci ont été soumis, au moins six fois par an et à des intervalles appropriés, à un contrôle officiel visant à détecter la présence des
+organismes nuisibles en cause. En ce qui concerne les végétaux de Chamaecyparis et de Pinus, les végétaux de Chamaecyparis Spach et de Pinus L. qui
+ont été cultivés dans les pépinières pour végétaux à la croissance naturellement ou artificiellement inhibée susmentionnées ou à proximité immédiate
+de celles-ci ont été soumis, au moins six fois par an et à des intervalles appropriés, à un contrôle officiel visant à détecter la présence des organismes
+nuisibles en cause.
+Les organismes nuisibles en cause sont les suivants:
+a. pour les végétaux de Juniperus:
+i) Aschistonyx eppoi Inouye;
+ii) Gymnosporangium asiaticum Miyabe ex Yamada et
+Gymnosporangium yamadae Miyabe ex Yamada;
+iii) Oligonychus perditus Pritchard et Baker;
+
+48
+
+Mesures phytosanitaires à caractère temporaire
+
+b.
+
+c.
+
+916.202.1
+
+iv) Popillia japonica Newman;
+v) tout autre organisme nuisible dont la présence n’est pas connue en
+Suisse;
+pour les végétaux de Chamaecyparis:
+i) Popillia japonica Newman;
+ii) tout autre organisme nuisible dont la présence n’est pas connue en
+Suisse;
+pour les végétaux de Pinus:
+i) Bursaphelenchus xylophilus (Steiner & Buehrer) Nickle et al.;
+ii) Cercoseptoria pini-densiflorae (Hori & Nambu) Deighton;
+iii) Coleosporium phellodendri Komr;
+iv) Coleosporium asterum (Dietel) Sydow;
+v) Coleosporium eupatorii Arthur;
+vi) Cronartium quercuum (Berk.) Miyabe ex Shirai;
+vii) Dendrolimus spectabilis Butler;
+viii) Monochamus spp. (non européen);
+ix) Popillia japonica Newman;
+x) Thecodiplosis japonensis Uchida & Inouye;
+xi) tout autre organisme nuisible dont la présence n’est pas connue en
+Suisse.
+
+Il doit ressortir de ces contrôles que les végétaux sont exempts des organismes nuisibles susmentionnés. Les végétaux infestés sont à éliminer. Les végétaux restants doivent faire l’objet d’un traitement efficace.
+5.
+
+La détection des organismes nuisibles en cause, visés au point 4, à l’occasion des contrôles effectués conformément au point 4, fait l’objet d’un enregistrement officiel, le registre devant être mis à la disposition de l’OFAG, à
+sa demande. La détection d’un des organismes nuisibles spécifiés au point 4
+entraîne pour la pépinière la perte du statut visé au point 3. L’OFAG en est
+informé immédiatement. Dans ce cas, l’enregistrement ne peut être renouvelé que l’année suivante.
+
+6.
+
+Les végétaux destinés à l’exportation vers la Suisse, en tout cas au cours de
+la période mentionnée au point 3:
+a. sont empotés, au moins pendant la même période, dans des pots placés
+soit sur des rayonnages situés à au moins 50 centimètres du sol, soit sur
+un revêtement en béton imperméable aux nématodes, correctement entretenu et exempt de débris;
+b. se sont révélés exempts, lors des contrôles visés au point 4, des organismes nuisibles en cause spécifiés au point 4 et n’ont pas fait l’objet
+des mesures visées au point 5;
+c. s’ils appartiennent au genre Pinus L. et qu’ils sont greffés sur un sujet
+d’une espèce de Pinus autre que Pinus parviflora Sieb. & Zucc., utilisent un porte-greffe provenant de sources officiellement reconnues
+comme du matériel sain;
+
+49
+
+916.202.1
+
+Agriculture
+
+d.
+
+sont identifiés par une marque distinctive pour chaque végétal, notifiée
+au service officiel de la protection des végétaux de la République de
+Corée, permettant d’identifier la pépinière enregistrée et de connaître
+l’année de l’empotage.
+
+7.
+
+Le service officiel de la protection des végétaux de la République de Corée
+garantit la possibilité d’identifier les végétaux à partir du moment où ceux-ci
+quittent la pépinière jusqu’au moment du chargement pour l’exportation, par
+le scellement des véhicules de transport ou par d’autres mesures appropriées.
+
+8.
+
+Les végétaux et le milieu de culture adhérent ou associé (ci-après dénommés
+«le matériel») sont accompagnés d’un certificat phytosanitaire délivré en
+République de Corée conformément à l’art. 8 OPV et attestant que les conditions assortissant l’importation visées à l’art. 5 de ladite ordonnance, en particulier l’absence des organismes nuisibles en cause, ainsi que les exigences
+visées aux points 1 à 7 sont remplies.
+Le certificat indique:
+a. le nom ou les noms de la ou des pépinières enregistrées;
+b. les marques visées au point 6, dans la mesure où elles permettent
+d’identifier la pépinière enregistrée et l’année de l’empotage;
+c. les modalités du dernier traitement appliqué avant l’expédition;
+d. sous la rubrique «Déclaration supplémentaire», la mention «Le présent
+lot est conforme aux conditions définies à l’annexe 2, chap. I, de
+l’ordonnance de l’OFAG du 25 février 2004».
+
+9.
+
+Les demandes d’autorisation d’importer doivent être adressées à l’OFAG au
+moins 30 jours avant l’introduction du matériel en Suisse, avec indication:
+a. du type de matériel;
+b. de la quantité;
+c. de la date prévue de l’importation;
+d. du lieu officiellement agréé où les végétaux seront gardés lors de la
+quarantaine à l’importation visée au point 10.
+Lors de l’octroi de l’autorisation d’importer, les importateurs sont informés
+officiellement des conditions définies aux points 1 à 12.
+
+10.
+
+50
+
+Avant d’être mis en circulation, le matériel est soumis à une quarantaine
+officielle à l’importation d’une durée non inférieure à trois mois de végétation réelle au cours de laquelle il s’est révélé exempt de tout organisme nuisible en cause; dans le cas des végétaux de Juniperus, cette période doit inclure la saison de végétation active du 1er avril au 30 juin. Une attention
+particulière est accordée à la préservation, pour chaque végétal, de la marque
+visée au point 6, let. d.
+
+Mesures phytosanitaires à caractère temporaire
+
+916.202.1
+
+11.
+
+La quarantaine à l’importation visée au point 10 est:
+a. surveillée par le Service phytosanitaire fédéral;
+b. effectuée dans un lieu officiellement agréé, équipé d’installations appropriées et suffisantes pour maîtriser les organismes nuisibles et pour
+traiter le matériel de manière à éliminer tout risque de propagation
+d’organismes nuisibles;
+c. effectuée sur chaque unité du matériel:
+i) par examen visuel réalisé à l’arrivée puis à intervalles réguliers
+compte tenu du type de matériel et de son stade de développement
+atteint durant la quarantaine, et portant sur la présence d’organismes nuisibles ou de symptômes causés par de tels organismes;
+ii) par test approprié concernant tout symptôme observé lors de
+l’examen visuel, en vue d’identifier les organismes nuisibles qui
+ont causé ces symptômes.
+
+12.
+
+Tout lot dont le matériel ne s’est pas révélé exempt, lors de la quarantaine à
+l’importation visée au point 10, des organismes nuisibles en cause est immédiatement détruit sous surveillance officielle.
+
+13.
+
 Toute contamination par les organismes nuisibles en cause qui a été confirmée lors de la quarantaine à l’importation visée au point 10 a comme conséquence pour la pépinière coréenne concernée la perte du statut visé au point
 3. L’OFAG en informe immédiatement la République de Corée.
 
@@ -1945,11 +2202,11 @@ ordonnance, et fixé au matériel, à son emballage ou au véhicule transportant
 le matériel. Le passeport phytosanitaire comporte l’indication du nom du
 pays d’origine.
 
-46
-
-Mesures phytosanitaires à caractère temporaire
+51
 
 916.202.1
+
+Agriculture
 
 Chapitre 3
 Importation de pommes de terre destinées à la consommation et
@@ -1970,12 +2227,12 @@ c.
 décision d’exécution 2011/787/UE: la décision d’exécution 2011/787/UE de
 la Commission du 29 novembre 2011 autorisant les Etats membres à prendre
 provisoirement des mesures d’urgence en vue de se protéger contre la propagation de Ralstonia solanacearum (Smith) Yabuuchi et al. en provenance
-d’Egypte20;
+d’Egypte16;
 
 d.
 
 directive 98/57/CE: la directive 98/57/CE du Conseil du 20 juillet 1998
-concernant la lutte contre Ralstonia solanacearum (Smith) Yabuuchi et al.21;
+concernant la lutte contre Ralstonia solanacearum (Smith) Yabuuchi et al.17;
 
 e.
 
@@ -1984,15 +2241,17 @@ UE: le territoire des Etats membres de l’Union européenne;
 f.
 
 zone indemne: une zone exempte de contamination de Ralstonia au sens de
-la norme internationale pour les mesures phytosanitaires no 422.
+la norme internationale pour les mesures phytosanitaires no 418.
 
 II
 1 L’importation de pommes de terre originaires d’Egypte est soumise à autorisation.
 2 L’OFAG délivre l’autorisation sur présentation d’une demande uniquement
 
-20
-21
-22
+16
+17
+18
+
+52
 
 a.
 
@@ -2014,11 +2273,9 @@ JOCE no L 319 de l’Union européenne du 2 déc. 2011, p. 112 à 115.
 JOCE no L 235 de l’Union européenne du 21 août 1998, p. 1 à 39.
 NIMP no 4: Exigences pour l’établissement de zones indemnes, FAO.
 
-47
+Mesures phytosanitaires à caractère temporaire
 
 916.202.1
-
-Agriculture
 
 III
 1 Seuls les envois peuvent être libérés pour l’utilisation prévue au par. I, let. a:
@@ -2046,11 +2303,11 @@ des zones indemnes fournie par l’Egypte.
 V
 Les présentes dispositions sont réexaminées au plus tard le 30 novembre 2012.
 
-48
-
-Mesures phytosanitaires à caractère temporaire
+53
 
 916.202.1
+
+Agriculture
 
 Appendice ad chapitre 3
 Conditions s’appliquant aux pommes de terre originaires d’Egypte autorisées
@@ -2095,11 +2352,11 @@ d’Egypte et la quantité qu’il comporte doivent être communiquées à
 l’avance à l’OFAG et aux organismes mandatés pour la réalisation du
 contrôle phytosanitaire approfondi visé au par. III, al. 1, let. b.
 
-49
+54
+
+Mesures phytosanitaires à caractère temporaire
 
 916.202.1
-
-Agriculture
 
 4.
 
@@ -2118,7 +2375,7 @@ ni infirmée dans le lot en question.
 c. Dans les cas où des symptômes typiques ou suspects de Ralstonia sont
 détectés au cours d’un examen, la présence de Ralstonia est confirmée
 ou infirmée par des tests de dépistage effectués selon la procédure de
-test prévue par la directive 98/57/CE23.
+test prévue par la directive 98/57/CE19.
 d. Si la présence de Ralstonia est confirmée, le lot sur lequel l’échantillon
 a été prélevé est détruit; tous les lots restants de l’envoi en provenance
 de la même zone font l’objet des tests prévus au point 5.
@@ -2140,25 +2397,29 @@ cours des tests.
 c. Si la présence de Ralstonia est confirmée, le lot sur lequel l’échantillon
 a été prélevé est détruit.
 
-23
-
-50
-
-Voir note relative au chap. 3, ch. I.
-
-Mesures phytosanitaires à caractère temporaire
-
-916.202.1
-
 6.
 
 Exigences relatives aux notifications
+
+19
+
+Voir note relative au chap. 3, ch. I.
+
+55
+
+916.202.1
+
+Agriculture
+
 Si la présence de Ralstonia est suspectée ou confirmée, l’information est
 notifiée immédiatement à l’Egypte et à la Commission européenne. La notification d’un cas suspect est effectuée sur la base d’un résultat positif du ou
-des tests rapides de dépistage prévus à l’annexe II, section I, point 1, et section II de la directive 98/57/CE24 ou du ou des tests de dépistage prévus à
+des tests rapides de dépistage prévus à l’annexe II, section I, point 1, et section II de la directive 98/57/CE20 ou du ou des tests de dépistage prévus à
 l’annexe II, section I, point 2, et section III de la directive 98/57/CE.
-
 7.
+
+20
+
+56
 
 Exigences en matière d’étiquetage et d’élimination de déchets
 Lors de la délivrance d’autorisations visées au par. II, al. 2, l’OFAG
@@ -2168,14 +2429,4 @@ prescriptions en matière d’élimination des déchets après le conditionnemen
 ou la transformation des pommes de terre, afin d’éviter toute propagation de
 Ralstonia à la suite d’une infection latente.
 
-24
-
 Voir note relative au chap. 3, ch. I.
-
-51
-
-916.202.1
-
-52
-
-Agriculture
