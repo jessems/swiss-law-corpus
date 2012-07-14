@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20100801-fr-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20120715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20120715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 1er août 2010)
+du 30 septembre 1991 (Etat le 15 juillet 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (loi sur la chasse)1,
@@ -145,14 +145,16 @@ obligations militaires (service, tir et inspection obligatoire). L’utilisation
 d’armes et de pièges est autorisée pour le personnel de surveillance de la
 faune;
 
-e.
-
-il est interdit de camper librement. L’utilisation de places de camping officielles est réservée. Les cantons peuvent accorder des dérogations;
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004 (RO 2004 1265).
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 1265).
 
 Districts francs fédéraux
 
 922.31
+
+e.
+
+il est interdit de camper librement. L’utilisation de places de camping officielles est réservée. Les cantons peuvent accorder des dérogations;
 
 f.
 
@@ -203,10 +205,22 @@ directeurs et de plans d’affectation.
 des biotopes au sens de l’art. 18, al. 1bis, LPN, notamment comme milieux vitaux des
 mammifères et des oiseaux sauvages indigènes et migrateurs. Les cantons veillent
 notamment à ce que de tels biotopes:
-
 5
 6
 7
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+RS 172.010
+Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+
+3
+
+922.31
+
+Chasse
 
 a.
 
@@ -216,18 +230,7 @@ b.
 
 ne soient pas fragmentés;
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-RS 172.010
-Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-
-3
-
-922.31
 c.
-
-Chasse
 
 bénéficient d’une offre suffisante en matière de pâture.
 
@@ -250,6 +253,9 @@ soient informés sur les districts francs.
 la protection est particulièrement importante, à l’intérieur de ces zones, il y a lieu de
 placer des panneaux comportant des indications sur la zone protégée, sur le but visé
 par la protection et sur les principales mesures de protection.
+4 L’Office fédéral de la topographie indique les districts francs fédéraux ainsi que les
+
+itinéraires autorisés sur les cartes nationales avec activités sportives de neige.8
 
 Section 3
 
@@ -270,6 +276,15 @@ manentes sont interdits. Le nourrissage dissuasif des sangliers est réservé.
 
 causés par la faune sauvage sont applicables.
 
+8
+
+4
+
+Introduit par le ch. II 1 de l’O du 27 juin 2012, en vigueur depuis le 15 juillet 2012
+(RO 2012 3683).
+
+Districts francs fédéraux
+
 Section 4
 
 Mesures cynégétiques
@@ -278,18 +293,14 @@ Art. 9
 
 Régulation des populations
 
+922.31
+
 1 Les cantons veillent à ce que, dans les districts francs, les populations d’ongulés
 
 pouvant être chassés soient en tout temps adaptées aux conditions locales et aient une
 pyramide naturelle des classes d’âge et de sexe. Ce faisant, ils tiennent compte des
 intérêts liés à l’agriculture, à la protection de la nature et du paysage et à la conservation des forêts.
 2 A cette fin, on délimite:
-
-4
-
-Districts francs fédéraux
-
-922.31
 
 a.
 
@@ -336,6 +347,13 @@ Statut et nomination
 leur confèrent les droits de la police judiciaire selon l’art. 26 de la loi sur la chasse.
 2 Les gardes-chasse des districts francs sont des fonctionnaires cantonaux.
 3 Ils sont subordonnés au service cantonal compétent.
+
+5
+
+922.31
+
+Chasse
+
 4 Ils sont nommés par le canton. Les dossiers de nomination doivent être soumis à
 l’office fédéral.
 5 Lorsque les districts francs sont proches de frontières nationales, les gardes fron-
@@ -351,11 +369,6 @@ tâches suivantes:
 a.
 
 police de la chasse, en vertu de la loi sur la chasse;
-5
-
-922.31
-
-Chasse
 
 b.
 
@@ -415,23 +428,24 @@ Art. 13
 Formation
 
 1 Les cantons assurent la formation de base des gardes-chasse.
-2 L’office fédéral organise des cours de perfectionnement sur les problèmes relatifs
-
-aux districts francs.
 
 6
 
 Districts francs fédéraux
 
-Section 68
+922.31
+
+2 L’office fédéral organise des cours de perfectionnement sur les problèmes relatifs
+
+aux districts francs.
+
+Section 69
 
 Indemnités
 
 Art. 14
 
 Surveillance
-
-922.31
 
 1 Le montant des indemnités globales allouées pour les frais de surveillance dans les
 
@@ -488,15 +502,8 @@ la prévention de tels dégâts.
 été prises.
 Art. 16
 Abrogé
-Art. 17
 
-Compétence et procédure
-
-1 L’office fédéral conclut la convention-programme avec l’autorité cantonale compé-
-
-tente.
-
-8
+9
 
 Nouvelle teneur selon le ch. I 22 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -505,16 +512,21 @@ depuis le 1er janv. 2008 (RO 2007 5823).
 7
 
 922.31
+Art. 17
 
 Chasse
 
+Compétence et procédure
+
+1 L’office fédéral conclut la convention-programme avec l’autorité cantonale compé-
+
+tente.
 2 Il édicte des directives sur la procédure à suivre dans le cadre des conventions-
 
 programmes et sur les informations et documents relatifs aux objets de celles-ci.
 3 Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et
 
-du paysage9 s’appliquent par analogie au versement, au compte rendu et au contrôle,
-ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
+du paysage10 s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
 présenter un compte rendu et de fournir une prestation.
 
 Section 7
@@ -525,15 +537,15 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 1981 concernant les districts francs fédéraux10 est abrogée.
+L’ordonnance du 19 août 1981 concernant les districts francs fédéraux11 est abrogée.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1992.
 
-9
 10
+11
 
 8
 
@@ -543,7 +555,7 @@ RS 451.1
 Districts francs fédéraux
 
 922.31
-Annexe 111
+Annexe 112
 (art. 2, al. 1)
 
 Districts francs fédéraux
@@ -655,19 +667,20 @@ Hochmatt-Motélon, canton de Fribourg
 
 Creux-du-Van, canton de Neuchâtel
 
-28.
+12
 
-Grand Muveran, canton de Vaud
-
-11
-
-Mise à jour selon le ch. I de l’O du 18 fév. 2004 (RO 2004 1265).
+Mise à jour selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 1265).
 
 9
 
 922.31
 
 Chasse
+
+28.
+
+Grand Muveran, canton de Vaud
 
 29.
 
@@ -730,14 +743,14 @@ Annexe 2
 (art. 2, al. 2 et 3)
 
 Districts francs fédéraux
-Inventaire fédéral des districts francs fédéraux12
+Inventaire fédéral des districts francs fédéraux13
 
-12
+13
 
-N’étant pas publiés au RO, cet inventaire et ses modifications, à l’exception de la modification parue au RO 2004 1265, ne figurent pas dans le présent recueil. Le texte peut être
-obtenu, sous forme de tiré à part, auprès de l’Office fédéral de l’environnement,
-3003 Berne, http://www.bafu.admin.ch/publikationen/index.html?lang=fr
-(voir RO 1994 1902, 2000 2119, 2002 4340 4341, 2003 863, 2010 3329).
+N’étant pas publiés au RO, cet inventaire et ses modifications, à l’exception de la modification parue au RO 2004 1265, ne figurent pas dans le présent recueil (voir RO 1994
+1902, 2000 2119, 2002 4340 4341, 2003 863, 2010 3329). Le texte peut être obtenu, sous
+forme de tiré à part, auprès de l’Office fédéral de l’environnement,
+3003 Berne, www.bafu.admin.ch/publikationen/index.html?lang=fr
 
 11
 
