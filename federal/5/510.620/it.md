@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120501-it-pdf-a.pdf"
+version: "2012-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° maggio 2012)
+del 21 maggio 2008 (Stato 15 luglio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
@@ -1505,8 +1505,8 @@ all’accesso
 
 Catalogo dei geodati di base del diritto federale
 
-Nuovo testo giusta il n. II dell’O del 28 mar. 2012, in vigore dal 1° mag. 2012
-(RU 2012 1791).
+Nuovo testo giusta il n. II dell’O del 28 mar. 2012 (RU 2012 1791). Aggiornato dal n. II 2
+dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
 19
 
@@ -4101,17 +4101,13 @@ cpv. 3
 RS 922.27
 art. 1, 2
 Inventario federale delle
-RS 922.0 art. 11
+RS 922.0
 bandite di caccia federali
+art. 11
+(compresa la rete di
 RS 922.31
+percorsi)
 art. 1 segg.
-RS 922.0 art. 11
-Inventario federale delle
-riserve d’importanza
-RS 922.32
-internazionale e nazionale art. 1 segg.
-d’uccelli acquatici e
-migratori
 
 34
 
@@ -4193,20 +4189,13 @@ X
 169
 
 UFAM
+[Cantoni]
 
 A
 
 X
 
 170
-
-UFAM
-
-A
-
-X
-
-171
 
 510.620
 
@@ -4222,9 +4211,26 @@ Servizio di telecaricamento
 
 Identificatore
 
+Inventario federale delle
+riserve d’importanza
+internazionale e nazionale
+d’uccelli acquatici e
+migratori
 Riserve d’uccelli
 (cantonali)
 Zone di protezione ittica
+
+RS 922.0 art. 11
+RS 922.32
+art. 1 segg.
+
+UFAM
+
+A
+
+X
+
+171
 
 RS 922.0 art. 11
 cpv. 4
@@ -4314,23 +4320,10 @@ swisstopo
 
 A
 
-RS 814.501
-art. 118a
-RS 734.7
-art. 5 cpv. 1
-
 Cantoni
 [UFSP]
-Cantoni
-[ElCom]
 
 B
-
-RS 741.11
-art. 78 segg.
-
-Cantoni
-[USTRA]
 
 Strutture della rete
 POLYCOM
@@ -4359,10 +4352,9 @@ località con il numero
 postale d’avviamento e il
 perimetro
 Banca dati sul radon
-Sicurezza dell’approvvigionamento elettrico:
-comprensori di rete
-Itinerari cantonali dei
-trasporti speciali
+
+RS 814.501
+art. 118a
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -4386,28 +4378,64 @@ X
 
 182
 
+35
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Sicurezza dell’approvvigionamento elettrico:
+comprensori di rete
+Itinerari cantonali dei
+trasporti speciali
+Dissodamenti e rimboschimento compensativo
+
+RS 734.7
+art. 5 cpv. 1
+
+Cantoni
+[ElCom]
+
 A
 
 X
 
 183
 
+RS 741.11
+art. 78 segg.
+RS 921.0
+art. 5, 7
+RS 921.01
+art. 7, 8
+RS 451
+art. 18a
+RS 451.37
+art. 1 segg.
+RS 451
+art. 23e–23h
+RS 520.31 art. 3
+
+Cantoni
+[USTRA]
+Cantoni
+[UFAM]
+
 A
 
 X
 
 184
-
-35
-
-510.620
-
-Organizzazione e amministrazione
-
-Cantoni
-[UFAM]
-
-A
 
 UFAM
 
@@ -4470,43 +4498,8 @@ art. 3bis
 federale
 RS 721.102
 art. 1, 21
-Impianti di accumulazione RS 721.10
-sottoposti a vigilanza
-art. 3bis
-cantonale
-RS 721.102
-art. 1, 21
 
 36
-
-Identificatore
-
-RS 921.0
-art. 5, 7
-RS 921.01
-art. 7, 8
-RS 451
-art. 18a
-RS 451.37
-art. 1 segg.
-RS 451
-art. 23e–23h
-RS 520.31 art. 3
-
-Servizio di telecaricamento
-
-Dissodamenti e rimboschimento compensativo
-
-Livello di autorizzazione
-all’accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -4516,6 +4509,13 @@ Base giuridica
 Geodati di riferimento
 
 Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Organizzazione e amministrazione
+
+A
 
 185
 
@@ -4559,9 +4559,41 @@ UFE
 
 A
 
+192
+
 X
 
 193
+
+510.620
+
+Servizio di telecaricamento
+
+Identificatore
+
+Impianti di accumulazione RS 721.10
+sottoposti a vigilanza
+art. 3bis
+cantonale
+RS 721.102
+art. 1, 21
+Zone di tranquillità per la RS 922.01
+selvaggina (compresa la
+art. 4bis
+rete di percorsi)
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all’accesso
+
+Base giuridica
 
 Cantoni
 [UFE]
@@ -4572,11 +4604,30 @@ X
 
 194
 
-192
+Cantoni
+[UFAM]
+
+A
+
+X
+
+195
+
+Geodati di riferimento
+
+Denominazione
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
 
 Geoinformazione. O
 
+37
+
 510.620
+
+Organizzazione e amministrazione
+
 Allegato 2
 (art. 52)
 
@@ -4586,12 +4637,6 @@ Le seguenti ordinanze sono modificate come segue:
 
 27
 
-Le mod. possono essere consultate alla RU 2008 2809.
-
-37
-
-510.620
-
 38
 
-Organizzazione e amministrazione
+Le mod. possono essere consultate alla RU 2008 2809.
