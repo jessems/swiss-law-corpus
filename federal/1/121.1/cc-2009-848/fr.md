@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération (OSRC)"
 short: "OSRC"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20110401-fr-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20120716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ sur le Service de renseignement de la Confédération
 121.1
 
 (OSRC)
-du 4 décembre 2009 (Etat le 1er avril 2011)
+du 4 décembre 2009 (Etat le 16 juillet 2012)
 
 Le Conseil fédéral suisse,
-vu les art. 5, al. 2, 11, al. 1, 17, al. 1, 26, al. 3 et 30 de la loi fédérale du 21 mars
-1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)1,
-vu les art. 3, al. 4, 4, al. 2, 5, al. 2 et 4 ainsi que l’art. 7 de la loi fédérale du 3 octobre
-2008 sur le renseignement civil (LFRC)2,
+vu les art. 5, al. 2, 5a, al. 1, 11, al. 1 et 6, 13a, al. 3, 17, al. 1, 26, al. 3, et 30 de la
+loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la
+sûreté intérieure (LMSI)1,
+vu les art. 3, al. 4, 4, al. 2, 5, al. 2 et 4, ainsi que art. 7 de la loi fédérale
+du 3 octobre 2008 sur le renseignement civil (LFRC)2,3
 arrête:
 
 Section 1
@@ -72,6 +73,9 @@ RO 2009 6937
 RS 120
 2
 RS 121
+3
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3767).
 
 1
 
@@ -122,8 +126,31 @@ il assure un transfert d’informations sûr entre les partenaires de communicat
 2 Le Conseil fédéral confie périodiquement, mais au moins tous les quatre ans, une
 
 mission de base au SRC. Cette mission est classifiée conformément aux dispositions
-de l’ordonnance du 4 juillet 2007 concernant la protection des informations3.
+de l’ordonnance du 4 juillet 2007 concernant la protection des informations4.
 3 Le SRC renseigne le Conseil fédéral chaque année au sujet de son activité.
+
+Section 2a5
+Contrôle et suppression de l’interdiction d’excercer une activité
+Art. 2a
+1 Lorsque le Conseil fédéral, se fondant sur les dispositions de l’art. 9, al. 1, LMSI,
+interdit à une personne physique, à une organisation ou à un groupement d’exercer
+une activité, le département fédéral requérant examine tous les six mois si les conditions d’application de l’interdiction sont encore remplies.
+4
+5
+
+2
+
+RS 510.411
+Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
+2012 3767).
+
+Service de renseignement de la Confédération
+
+121.1
+
+2 Si le département fédéral réquérant constate que les conditions requises ne sont
+
+plus remplies, il demande au Conseil fédéral de lever immédiatement l’interdiction.
 
 Section 3
 Répartition des tâches et collaboration du SRC
@@ -135,18 +162,7 @@ Information du Conseil fédéral
 Le Département fédéral de la défense de la protection de la population et des sports
 (DDPS) informe le Conseil fédéral eu égard aux tâches de direction définies à
 l’art. 5, al. 1, let. a et c, LMSI.
-
-3
-
-2
-
-RS 510.411
-
-Service de renseignement de la Confédération
-
 Art. 4
-
-121.1
 
 Obligation d’informer
 
@@ -167,7 +183,7 @@ en faisant régner la peur et la terreur;
 c.
 
 service de renseignement prohibé au sens des art. 272 à 274 et 301 du code
-pénal4;
+pénal6;
 
 d.
 
@@ -187,17 +203,31 @@ l’étranger, menaçant la sûreté intérieure ou extérieure de la Suisse.
 2 Les autorités fédérales et cantonales communiquent en outre spontanément et sans
 
 délai au SRC:
+
+6
+7
+
 a.
 
 les faits et les constatations énumérés dans la liste confidentielle du DDPS
-visée à l’art. 11, al. 2, let. a, LMSI, dans la mesure où cette liste est communiquée à ces autorités;
+visée à l’art. 11, al. 2, LMSI;7
 
 b.
 
 toutes les constatations sur les organisations et groupements qui sont mentionnées dans la liste d’observation confidentielle du DDPS visée à l’art. 11,
-al. 2, let. b, LMSI, ou qui font l’objet d’une procédure d’examen selon
-l’art. 25 de la présente ordonnance;
 
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3767).
+
+3
+
+121.1
+
+Sécurité de la Confédération
+
+al. 3, LMSI ou qui font l’objet d’une procédure d’examen selon l’art. 25 de
+la présente ordonnance;8
 c.
 
 les informations nécessaires à l’exécution d’opérations préventives et de programmes préventifs de recherches;
@@ -206,6 +236,10 @@ d.
 
 les constatations énumérées à l’annexe 1.
 
+3 Les organisations de droit public et de droit privé qui sont tenues d’informer le
+
+SRC en vertu de l’obligation spéciale de renseigner des autorités fixée à l’art. 13a,
+al. 3, LMSI sont mentionnées à l’annexe 5.9
 Art. 5
 
 Collaboration du SRC avec d’autres services et personnes
@@ -213,9 +247,6 @@ Collaboration du SRC avec d’autres services et personnes
 1 Dans le cadre de la législation et de la mission de base qui lui a été confiée, le SRC
 
 peut collaborer :
-
-4
-
 a.
 
 avec d’autres services de la Confédération;
@@ -228,13 +259,6 @@ c.
 
 avec des particuliers, des entreprises et des organisations qui sont domiciliés
 en Suisse.
-RS 311.0
-
-3
-
-121.1
-
-Sécurité de la Confédération
 
 2 La collaboration du SRC avec les services et les personnes mentionnés à l’al. 1
 
@@ -269,8 +293,25 @@ Collaboration du SRC avec le Service de renseignement de l’armée
 1 Le SRC et le Service de renseignement de l’armée (SRA) collaborent étroitement
 
 dans les domaines de collaboration thématiques visés aux art. 1 LFRC et 99, al. 1, de
-la loi du 3 février 1995 sur l’armée et l’organisation militaire (LAAM)5. A cet effet,
+la loi du 3 février 1995 sur l’armée et l’organisation militaire (LAAM)10. A cet effet,
 ils entretiennent un échange d’information régulier.
+
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3767).
+Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
+2012 3767).
+RS 510.10
+
+Service de renseignement de la Confédération
+
+121.1
+
 2 Ils
 
 s’épaulent mutuellement dans l’accomplissement des tâches qui leurs sont
@@ -309,23 +350,13 @@ services.
 
 tâches LMSI, le SRC assume la responsabilité en matière de renseignement à l’égard
 de la direction de l’engagement. Les dispositions de la LMSI s’appliquent.
-5
-
-4
-
-RS 510.10
-
-Service de renseignement de la Confédération
-
 Art. 8
-
-121.1
 
 Collaboration du SRC avec les organes de la sécurité militaire
 
 1 Le SRC et les organes de la sécurité militaire se prêtent mutuellement assistance
 
-dans l’accomplissement de leurs tâches. L’art. 67 LAAM6 demeure réservé.
+dans l’accomplissement de leurs tâches. L’art. 67 LAAM11 demeure réservé.
 2 Dans la perspective d’un service actif de l’armée, le DDPS peut ordonner une
 
 collaboration en vue de l’application de mesures de protection préventives. Dans ce
@@ -343,6 +374,9 @@ leurs tâches légales.
 
 ont besoin l’un et l’autre pour accomplir les tâches qui leur sont dévolues par la loi,
 en particulier dans les domaines suivants:
+
+11
+
 a.
 
 analyse et relevé de la situation sur le plan de la sécurité et de la menace;
@@ -354,6 +388,13 @@ protection des personnes, des autorités et des bâtiments de la Confédération
 c.
 
 enquêtes de police judiciaire;
+RS 510.10
+
+5
+
+121.1
+
+Sécurité de la Confédération
 
 d.
 
@@ -361,7 +402,7 @@ tâches préventives;
 
 e.
 
-mesures d’éloignement selon les art. 67 et 68 de la loi fédérale du 16 décembre 2005 sur les étrangers7;
+mesures d’éloignement selon les art. 67 et 68 de la loi fédérale du 16 décembre 2005 sur les étrangers12;
 
 f.
 
@@ -388,19 +429,6 @@ Principes
 gers ainsi qu’avec d’autres services étrangers qui accomplissent des tâches au sens
 de la LMSI et de la LFRC.
 2 Il représente la Suisse dans les instances de renseignements internationaux.
-
-6
-7
-
-RS 510.10
-RS 142.20
-
-5
-
-121.1
-
-Sécurité de la Confédération
-
 3 Il est compétent pour toutes les relations des services administratifs du DDPS avec:
 
 a.
@@ -441,7 +469,18 @@ réaliser des projets.
 2 L’entretien de contacts réguliers avec les services de renseignement étrangers est
 
 soumis à l’approbation du Conseil fédéral.
+
+12
+
+6
+
+RS 142.20
+
+Service de renseignement de la Confédération
+
 Art. 13
+
+121.1
 
 Echange international d’informations
 
@@ -454,8 +493,9 @@ sécurité de la Confédération.
 res, y compris au moyen d’installations communes de transmission.
 3 Dans ses rapports avec les autorités de poursuite pénale, il respecte les principes de
 
-la loi du 20 mars 1981 sur l’entraide internationale8.
+la loi du 20 mars 1981 sur l’entraide internationale13.
 4 En cas de communication de données personnelles, il renseigne le destinataire sur
+
 la fiabilité et l’actualité des données.
 5 Il avise le destinataire:
 
@@ -472,22 +512,111 @@ qu’il se réserve le droit d’exiger des renseignements sur l’utilisation q
 6 Il enregistre la transmission des informations, ainsi que le destinataire, l’objet et le
 
 motif.
-
-8
-
-6
-
-RS 351.1
-
-Service de renseignement de la Confédération
-
 Art. 14
-
-121.1
 
 Informations du SRC fournies par les cantons
 
 Les cantons informent le SRC au sujet de leur collaboration avec des services étrangers lorsqu’elle concerne des tâches relevant de la LMSI et de la LFRC.
+
+Section 4a14 Armement
+Art. 14a
+
+Autorisation de port d’une arme de service
+
+1 Est autorisé à porter une arme de service tout membre du personnel du SRC:
+
+a.
+
+qui est chargé de la recherche d’informations dans l’exercice de ses fonctions; et
+
+b.
+
+pour lequel le directeur du SRC a donné son aval au port d’une arme de service.
+
+2 Sont réputées armes de service
+
+a.
+
+les substances irritantes;
+
+b.
+
+les armes à feu.
+
+3 Le directeur du SRC délivre l’autorisation:
+
+13
+14
+
+RS 351.1
+Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
+2012 3767).
+
+7
+
+121.1
+
+Sécurité de la Confédération
+
+a.
+
+lorsque le danger individuel encouru par le collaborateur considéré le commande; et
+
+b.
+
+que son supérieur hiérarchique, ou le responsable des armes et du tir, ne
+voient aucune objection à ce que ce collaborateur porte une arme de service;
+il y a notamment motif d’empêchement en cas de menace potentielle que le
+collaborateur porte atteinte à sa propre vie ou à celle de tiers.
+
+4 Quiconque est autorisé à porter une arme de service doit:
+
+a.
+
+être titulaire d’un brevet fédéral de policier délivré par l’Office fédéral de la
+formation professionnelle et de la technologie ou bénéficier d’une formation
+équivalente;
+
+b.
+
+accomplir une formation de tir selon les directives de l’Institut suisse de
+police et réussir chaque année le test de tir.
+
+Art. 14b
+
+Conservation d’armes de service et de munitions
+
+1 Le SRC veille à ce que les armes de service soient conservées en lieu sûr.
+2 Les collaborateurs autorisés à porter une arme à feu peuvent utiliser les munitions
+
+suivantes:
+a.
+
+projectiles chemisés;
+
+b.
+
+projectiles à expansion contrôlée;
+
+c.
+
+munitions d’entraînement.
+
+Art. 14c
+
+Formation de tir
+
+L’organisation et la surveillance de la formation de tir incombent au responsable des
+armes et du tir. Ce dernier peut collaborer avec d’autres services pour l’accomplissement de ses tâches.
+Art. 14d
+
+Retrait de l’arme de service
+
+Si le responsable des armes et du tir constate chez une personne des motifs
+d’empêchement au port d’une arme de service, il la lui retire. Le directeur du SRC
+décide, après avoir entendu tous les participants et éventuellement fait appel à
+d’autres experts, si la personne concernée pourra ou non récupérer son arme de
+service.
 
 Section 5
 
@@ -498,7 +627,14 @@ Art. 15
 Acquisition distincte des informations
 
 L’acquisition des informations en vertu de l’art. 1, let. a et b, LFRC se fait séparément au sein d’organisations propres du SRC.
+
+8
+
+Service de renseignement de la Confédération
+
 Art. 16
+
+121.1
 
 Acquisition des informations importantes en matière de politique
 de sécurité
@@ -553,12 +689,6 @@ publics et librement accessibles, ainsi que d’enregistrer la surveillance sur 
 
 de police et de sûreté peuvent être remis au SRC s’ils peuvent être utiles à
 l’accomplissement des tâches définies à la section 3 de la LMSI.
-7
-
-121.1
-
-Sécurité de la Confédération
-
 5 Les dispositions de la section 6 de la présente ordonnance s’appliquent au traite-
 
 ment des enregistrements d’images et de sons effectués sur mandat du SRC ou remis
@@ -573,6 +703,13 @@ Exploration radio
 
 et analyser des rayonnements électromagnétiques émanant d’installations techniques
 ou de systèmes de télécommunication à l’étranger.
+
+9
+
+121.1
+
+Sécurité de la Confédération
+
 2 Les rayonnements électromagnétiques émanant du territoire suisse ne peuvent être
 
 répertoriés et analysés que s’ils ne sont pas soumis au secret des télécommunications.
@@ -582,7 +719,7 @@ les mandater à cet effet. A ce sujet, il peut appliquer des moyens et des méth
 renseignements définies à l’art. 16, al. 1, de la présente ordonnance.
 4 Les dispositions de l’ordonnance du 15 octobre 2003 sur la conduite de la guerre
 
-électronique9 s’appliquent aux activités et aux mandats ayant trait à l’exploration
+électronique15 s’appliquent aux activités et aux mandats ayant trait à l’exploration
 radio permanente, ainsi qu’aux contrôles qui y sont liés.
 
 Section 6
@@ -613,11 +750,6 @@ détruit les informations ou les renvoie à l’expéditeur, qu’il aura consul
 3 En fonction de leur lien topique avec la Suisse, les données sont traitées dans deux
 
 bases de données distinctes:
-
-9
-
-8
-
 a.
 
 dans le Système d’information sécurité extérieure (ISAS), ou
@@ -626,18 +758,25 @@ b.
 
 dans le Système d’information sécurité intérieure (ISIS).
 
-RS 510.292
-
-Service de renseignement de la Confédération
-
-121.1
-
 4 Le SRC édicte une liste de critères visant à préciser le lien topique avec la Suisse
 en vertu de l’al. 3 ci-dessus.
 5 Les dispositions de l’ordonnance du 4 décembre 2009 sur les systèmes d’informa-
 
-tion du Service de renseignement de la Confédération10 règlent la saisie et le traitement des informations dans les systèmes ISAS et ISIS.
+tion du Service de renseignement de la Confédération16 règlent la saisie et le traitement des informations dans les systèmes ISAS et ISIS.
+
+15
+16
+
+10
+
+RS 510.292
+RS 121.2
+
+Service de renseignement de la Confédération
+
 Art. 20
+
+121.1
 
 Traitement de données personnelles liées à des événements
 survenant à l’étranger
@@ -690,17 +829,6 @@ et que les conditions citées soient remplies.
 
 l’actualité des données.
 3 La communication, son destinataire, son objet et son motif sont enregistrés.
-
-10
-
-RS 121.2
-
-9
-
-121.1
-
-Sécurité de la Confédération
-
 4 Les membres des organes de sûreté cantonaux peuvent transmettre les données
 
 personnelles qu’ils ont reçues de la Confédération:
@@ -716,6 +844,11 @@ motivée et en respectant la classification:
 2. aux organes de sûreté d’autres cantons,
 3. à d’autres autorités et services du même canton ou d’un autre canton,
 4. à des particuliers;
+11
+
+121.1
+
+Sécurité de la Confédération
 
 c.
 
@@ -759,13 +892,6 @@ soutien des organes de police, de sécurité et de poursuites pénales de la Con
 
 préventifs, il fixe par écrit le but, la durée et les moyens à engager, ainsi que la
 périodicité et la forme des comptes rendus.
-
-10
-
-Service de renseignement de la Confédération
-
-121.1
-
 5 Il évalue périodiquement, mais au moins une fois par année, dans quelle mesure la
 
 poursuite des opérations et de programmes de recherche préventifs s’impose. Il
@@ -781,6 +907,13 @@ procédure d’examen s’il y a présomption, sur la base d’indices concrets,
 ressortissants suisses, des personnes domiciliées en Suisse ou des organisations et
 des groupements actifs en Suisse déploient systématiquement des activités relevant
 des domaines énumérés à l’art. 4.
+
+12
+
+Service de renseignement de la Confédération
+
+121.1
+
 2 La procédure sert à recueillir et à exploiter toutes les informations concernant les
 
 personnes, organisations ou groupements visés, pour d’obtenir des renseignements
@@ -831,29 +964,30 @@ suspend les procédures d’examen lorsque les organisations ou groupements
 concernés sont intégrés dans la liste d’observation visée à l’art. 27 ou qu’il est établi
 que les personnes visées sont membres d’une organisation ou d’un groupement
 figurant sur cette liste d’observation.
-
-11
-
-121.1
 Art. 27
-
-Sécurité de la Confédération
 
 Liste d’observation
 
-1 Le DDPS tient une liste confidentielle selon l’art. 11, al. 2, let. b, LMSI (liste
+1 Le DDPS intègre dans la liste d’observation visée à l’art. 11, al. 3, LMSI les orga-
 
-d’observation). Dans cette liste d’observation, il énumère les organisations et groupements dont on peut soupçonner, sur la base d’éléments concrets, qu’ils représentent une menace pour la sûreté intérieure ou extérieure de la Suisse. Ce soupçon est
-notamment justifié:
+nisations et les groupements pour lesquels il existe des indices concrets donnant lieu
+de soupçonner qu’ils menacent la sûreté intérieure ou extérieure de la Suisse. Il y a
+notamment soupçon:
 a.
 
-dans le cas des organisations terroristes et des services d’espionnage opérant
-au niveau international, ou
+pour les organisations terroristes et les services de renseignement opérant à
+l’échelon international; ou
+
+13
+
+121.1
+
+Sécurité de la Confédération
 
 b.
 
-lorsqu’une procédure d’examen fait apparaître des activités menaçant la
-sûreté.
+pour les activités menaçant la sécurité de la Suisse qui sont mises à jour lors
+de la procédure d’examen visée à l’art. 25.17
 
 2 Le SRC acquiert et traite toutes les informations sur ces organisations et groupe-
 
@@ -883,6 +1017,17 @@ lorsqu’il résulte de l’appréciation globale qu’aucune information nouvel
 dénotant une mise en danger de la sécurité de la Suisse n’est apparue au
 cours des quatre dernières années.
 
+5 Sont considérées comme organisations internationales ou communautés suprana-
+
+tionales au sens de l’art. 11, al . 6, LMSI:
+a.
+
+l’Organisation des Nations Unies;
+
+b.
+
+l’Union européenne.18
+
 Art. 28
 
 Archivage
@@ -900,11 +1045,41 @@ d’entente avec les Archives fédérales, puis les détruit au bout de 45 ans.
 valeur archivistique. Demeurent réservées les autres dispositions légales relatives à
 la destruction des données.
 
-12
+17
+18
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3767).
+Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
+2012 3767).
 
 Service de renseignement de la Confédération
 
 121.1
+
+Section 6a19 Droit d’être informé
+Art. 28a
+1 Toute personne voulant savoir si des données la concernant sont traitées dans les
+
+systèmes d’information du SRC doit justifier de son identité et adresser une
+demande écrite au SRC. En cas de représentation, le requérant doit joindre une
+procuration écrite.
+2 Le SRC doit indiquer au requérant, dans un délai de 30 jours à compter de la
+
+réception de la demande:
+a.
+
+si des données le concernant sont traitées; ou
+
+b.
+
+si la réponse est différée.
+
+3 Les cantons transmettent au SRC les demandes ayant trait à des dossiers de la
+
+Confédération.
 
 Section 7
 
@@ -936,6 +1111,9 @@ l’exploration radio.
 3 Les principes suivants doivent être respectés lors de la pesée des intérêts selon
 
 l’al. 1:
+
+19
+
 a.
 
 l’identité des personnes et de leurs proches qui seraient exposés à un grave
@@ -954,11 +1132,19 @@ c.
 
 en ce qui concerne l’exploration radio, toutes les informations relatives à
 l’infrastructure, aux moyens techniques engagés et aux méthodes opératives
-sont tenues secrètes, sauf si leur divulgation ne met pas en péril l’accomplissement de la mission du SRC.
+Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
+2012 3767).
 
+15
+
+121.1
+
+Sécurité de la Confédération
+
+sont tenues secrètes, sauf si leur divulgation ne met pas en péril l’accomplissement de la mission du SRC.
 4 En cas de litige, le DDPS rend une décision sujette à recours. Le droit d’évocation
 
-du Conseil fédéral est réservé.11
+du Conseil fédéral est réservé.20
 5 Les droits d’accès des autorités de surveillance du SRC sont garantis.
 
 Art. 30
@@ -968,9 +1154,6 @@ Autres mesures de protection
 1 Le SRC peut acquérir, traiter et utiliser des informations sur des personnes et leurs
 
 activités ainsi que sur des objets pour:
-
-11
-
 a.
 
 protéger son personnel, ses sites, ses infrastructures et ses sources contre des
@@ -984,14 +1167,6 @@ mission;
 c.
 
 identifier et apprécier les risques de sécurité au sein du SRC.
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3865).
-
-13
-
-121.1
-
-Sécurité de la Confédération
 
 2 Dans ses domaines d’activités, il peut prendre des mesures de protection et de
 
@@ -1024,7 +1199,19 @@ sein du DDPS.
 
 du SRC. Ce faisant, il tient compte des priorités fixées par le besoin de collecte de
 renseignements des instances politiques.
+
+20
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3865).
+
+Service de renseignement de la Confédération
+
 Art. 33
+
+121.1
 
 Droit d’être informé et droit de regard de la Surveillance
 des services de renseignement
@@ -1052,20 +1239,13 @@ Plan de contrôle et établissement de rapports
 contrôle. Le chef du DDPS doit l’approuver.
 2 Le plan de contrôle est harmonisé avec la surveillance parlementaire.
 3 Le chef du DDPS peut autoriser des contrôles en dehors du plan de contrôle.
-
-14
-
-Service de renseignement de la Confédération
-
-121.1
-
 4 Chaque année, la Surveillance des services de renseignement rédige un rapport au
 
 sujet des contrôles effectués et l’adresse au chef du DDPS.
 5 Le chef du DDPS renseigne une fois par an le Conseil fédéral et la surveillance
 
 parlementaire.
-Art. 3512
+Art. 3521
 
 Contrôle dans les cantons
 
@@ -1077,6 +1257,8 @@ renforcer leur surveillance, ces organismes peuvent engager, sous leur responsab
 
 mis en place.
 3 L’autorité cantonale de surveillance vérifie:
+
+21
 
 a.
 
@@ -1092,16 +1274,28 @@ c.
 
 sur la base d’une liste des mandats confiés par la Confédération:
 1. comment l’organe d’exécution cantonal remplit ceux-ci,
-2. où et de quelle manière l’organe d’exécution cantonal recherche les
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3865).
+
+17
+
+121.1
+
+Sécurité de la Confédération
+
+2.
+3.
+
+où et de quelle manière l’organe d’exécution cantonal recherche les
 informations,
-3. si l’organe d’exécution cantonal respecte les exigences posées en matière de droit de la protection des données (sécurité des données, protection de la personnalité).
+si l’organe d’exécution cantonal respecte les exigences posées en matière de droit de la protection des données (sécurité des données, protection de la personnalité).
 
 4 Le SRC et la Surveillance des services de renseignement du DDPS peuvent assister
 l’autorité cantonale de surveillance dans l’accomplissement de ses tâches.
 5 La Surveillance des services de renseignement du DDPS peut contrôler que les
 
 organismes cantonaux et le SRC collaborent pour l’exécution de la LMSI.
-Art. 35a13
+Art. 35a22
 
 Consultation des données
 
@@ -1113,21 +1307,6 @@ consultation.
 
 sujet, l’événement, l’organisation ou la personne visés.
 3 En cas de contestation, le DDPS tranche.
-
-12
-13
-
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3865).
-Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3865).
-
-15
-
-121.1
-
-Sécurité de la Confédération
-
 4 Le DDPS refuse la consultation notamment lorsque des intérêts cruciaux en matiè-
 
 re de sûreté l’exigent.
@@ -1147,13 +1326,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-16
+22
+
+18
+
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3865).
 
 121.1
 
 Service de renseignement de la Confédération
 
-Annexe 1
+Annexe 123
 (art. 4, al. 2, let. d)
 
 Constatations que les autorités fédérales et cantonales doivent
@@ -1209,13 +1393,16 @@ les demandes d’accréditation ou d’octroi d’autorisations d’établisseme
 2.6
 
 les demandes devant être transmises au SRC pour consultation conformément à l’art. 32, al. 1, de l’ordonnance du 22 octobre 2008 sur l’entrée et
-l’octroi des visas14.
+l’octroi des visas24.
 
-14
+23
+24
 
+Mise à jour selon le ch. II 1 de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3767).
 RS 142.204
 
-17
+19
 
 121.1
 
@@ -1231,7 +1418,7 @@ Office fédéral de la santé publique:
 
 3.1.1
 
-les violations de la loi du 22 mars 1991 sur la radioprotection15 qui représentent potentiellement une menace à l’échelon national;
+les violations de la loi du 22 mars 1991 sur la radioprotection25 qui représentent potentiellement une menace à l’échelon national;
 
 3.1.2
 
@@ -1259,12 +1446,12 @@ Office fédéral des migrations:
 4.2.1
 
 les demandes de naturalisation pour consultation au sens de l’art. 14, let. d,
-de la loi du 29 septembre 1952 sur la nationalité 16;
+de la loi du 29 septembre 1952 sur la nationalité 26;
 
 4.2.2
 
 les demandes devant être transmises au SRC pour consultation conformément à l’art. 32, al. 1, de l’ordonnance du 22 octobre 2008 sur l’entrée et
-l’octroi de visas17;
+l’octroi de visas27;
 
 4.2.3
 
@@ -1278,42 +1465,11 @@ pays;
 4.2.5
 
 les demandes d’asile, à fin de consultation, conformément aux art. 53 et 73
-de la loi du 26 juin 1998 sur l’asile18, limitées aux pays de provenance désignés par le SRC;
+de la loi du 26 juin 1998 sur l’asile28, limitées aux pays de provenance désignés par le SRC;
 
 4.3
 
-Ministère public de la Confédération:
-
-4.3.1
-
-les jugements et les décisions de non-lieu dans les affaires pénales où la
-poursuite et le jugement relèvent de la juridiction fédérale, et les affaires
-devant être communiquées à cette autorité en vertu de l’ordonnance du
-1er décembre 1999 sur la communication19, pour autant qu’elles relèvent du
-champ d’application de la LMSI et la LFRC;
-
-4.3.2
-
-l’importation, l’exportation et le transit illégaux de biens soumis à la législation sur le matériel de guerre, l’énergie atomique et le contrôle des biens;
-
-15
-16
-17
-18
-19
-
-18
-
-RS 814.50
-RS 141.0
-RS 142.204
-RS 142.31
-[RO 2000 2 2103 annexe ch. II 1, 2001 3294 ch. II 2]. Voir actuellement l'O du
-10 nov. 2004 (RS 312.3).
-
-Service de renseignement de la Confédération
-
-121.1
+…
 
 4.4
 
@@ -1335,6 +1491,22 @@ une importance sur le plan opérationnel;
 
 les constatations du SCOCI en relation avec la sécurité intérieure et les
 infrastructures critiques de la Suisse;
+
+25
+26
+27
+28
+
+20
+
+RS 814.50
+RS 141.0
+RS 142.204
+RS 142.31
+
+Service de renseignement de la Confédération
+
+121.1
 
 4.4.4
 
@@ -1395,12 +1567,6 @@ d’engagement de l’armée à l’étranger;
 les informations, les renseignements et les rapports relatifs à la politique de
 la maîtrise des armements et du désarmement;
 
-19
-
-121.1
-
-Sécurité de la Confédération
-
 5.1.3
 
 les mesures prises dans le domaine de la sécurité ABC;
@@ -1413,15 +1579,25 @@ agents pathogènes et substances chimiques en circulation;
 5.1.5
 
 les renseignements acquis en application de l’ordonnance du 20 janvier 1999
-sur les contrôles de sécurité relatifs aux personnes20 qui peuvent avoir une
+sur les contrôles de sécurité relatifs aux personnes29 qui peuvent avoir une
 importance pour la sûreté intérieure et extérieure de la Suisse;
 
 5.1.6
 
 les atteintes à la sécurité de systèmes et de banques de données informatiques de la Confédération par des actes dont les auteurs pourraient être liés à
+
+29
+
+[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l’O du 4 mars 2011 (RS 120.4).
+
+21
+
+121.1
+
+Sécurité de la Confédération
+
 des activités de terrorisme, de service de renseignements ou d’extrémisme
 violent;
-
 5.2
 
 Secrétariat général: les informations, les renseignements et les analyses
@@ -1486,16 +1662,6 @@ personnes désignés par le SRC qui proviennent de certains Etats;
 l’entrée en Suisse d’un nombre inhabituellement élevé de personnes en
 provenance de certains Etats désignés par le SRC;
 
-20
-
-20
-
-[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l'O du 4 mars 2011 (RS 120.4).
-
-Service de renseignement de la Confédération
-
-121.1
-
 6.2.3
 
 les informations sur les personnes qui importent ou exportent du matériel de
@@ -1512,6 +1678,12 @@ contre des personnes ou des objets;
 
 Office fédéral de l’informatique et de la télécommunication: les atteintes à la
 sécurité de systèmes et de banques de données informatiques de la Confédération par des actes dont les auteurs pourraient être liés à des activités de terrorisme, de service de renseignements ou d’extrémisme violent.
+
+22
+
+Service de renseignement de la Confédération
+
+121.1
 
 7.
 
@@ -1578,28 +1750,46 @@ les renseignements et les rapports sur la situation de la menace;
 
 8.2.2
 
-les violations de la loi du 22 mars 1991 sur la radioprotection21 dans le
+les violations de la loi du 22 mars 1991 sur la radioprotection30 dans le
 domaine des installations nucléaires;
 
 8.2.3
 
 les mesures prises dans le domaine de la sûreté nucléaire;
 
-21
+8.3
+
+Office fédéral de l’environnement: les accidents majeurs ayant un potentiel
+de danger national, conformément à l’ordonnance du 27 février 1991 sur les
+accidents majeurs31.
+
+30
+31
 
 RS 814.50
+RS 814.012
 
-21
+23
 
 121.1
 
 Sécurité de la Confédération
 
-8.3
+8a.
 
-Office fédéral de l’environnement: les accidents majeurs ayant un potentiel
-de danger national, conformément à l’ordonnance du 27 février 1991 sur les
-accidents majeurs22.
+Ministère public de la Confédération
+
+8a.1
+
+les jugements et les décisions de non-lieu dans les affaires pénales où la
+poursuite et le jugement relèvent de la juridiction fédérale, et les affaires
+devant être communiquées à cette autorité en vertu de l’ordonnance du
+1er décembre 1999 sur la communication32, pour autant qu’elles relèvent du
+champ d’application de la LMSI et la LFRC;
+
+8a.2
+
+l’importation, l’exportation et le transit illégaux de biens soumis à la législation sur le matériel de guerre, l’énergie atomique et le contrôle des biens.
 
 9.
 
@@ -1632,32 +1822,33 @@ la découverte de propagande à contenu raciste ou de violence extrémiste;
 les saisies de matériel qui peut servir à des fins de propagande et dont le
 contenu incite, d’une manière concrète et sérieuse, à faire usage de la violence contre des personnes ou des objets.
 
-22
+32
 
-22
+24
 
-RS 814.012
+[RO 2000 2 2103 annexe ch. II 1, 2001 3294 ch. II 2]. Voir actuellement l’O du
+10 nov. 2004 (RS 312.3).
 
 121.1
 
 Service de renseignement de la Confédération
 
-Annexe 223
+Annexe 233
 (art. 16, al. 2 et 17, al. 5)
 
 Moyens, méthodes et mesures de protection
 
-23
+33
 
-La présente annexe et ses modifications ne sont pas publiés dans le RO.
+La présente annexe et ses mod. ne sont pas publiés dans le RO.
 
-23
+25
 
 121.1
 
 Sécurité de la Confédération
 
-Annexe 324
+Annexe 334
 (art. 22, al. 1)
 
 Autorités et offices auxquels des données personnelles peuvent
@@ -1733,12 +1924,11 @@ sécurité de la Suisse,
 pour l’analyse de la situation en vue de projet de développement et
 d’encouragement ainsi que d’initiative de politique extérieure;
 
-24
+34
 
-24
+26
 
-Mise à jour selon le ch. 1 de l'annexe 3 de l'O du 4 mars 2011 sur les contrôles de sécurité
-relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
+Mise à jour selon le ch. 1 de l’annexe 3 de l’O du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
 
 Service de renseignement de la Confédération
 
@@ -1790,7 +1980,7 @@ pour la préparation ou l’exécution de procédures d’enquête de police jud
 8.3.2
 
 pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre
-1994 sur les Offices centraux de police criminelle de la Confédération 25;
+1994 sur les Offices centraux de police criminelle de la Confédération 35;
 
 8.3.3
 
@@ -1827,11 +2017,11 @@ valeurs en Suisse et à l’étranger;
 8.3.11 pour ordonner des mesures d’éloignement et d’expulsion,
 8.3.12 pour le séquestre de matériel de propagande;
 
-25
+35
 
 RS 360
 
-25
+27
 
 121.1
 
@@ -1904,7 +2094,7 @@ Office fédéral de la protection de la population:
 
 Centrale nationale d’alarme: dans la perspective de l’obtention, de l’analyse
 et de la communication d’informations conformément à l’ordonnance du
-17 octobre 2007 sur la Centrale nationale d’alarme26;
+17 octobre 2007 sur la Centrale nationale d’alarme36;
 
 9.4.2
 
@@ -1915,9 +2105,9 @@ Laboratoire de Spiez: en corrélation avec des informations, des renseignements 
 Service spécialisé chargé des contrôles de sécurité relatifs aux personnes:
 pour l’exécution des contrôles;
 
-26
+36
 
-26
+28
 
 RS 520.18
 
@@ -1957,7 +2147,7 @@ Département fédéral de l’économie:
 Secrétariat d’Etat à l’économie (SECO):
 
 11.1.1 pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel de
-guerre27 et de la loi du 13 décembre 1996 sur le contrôle des biens28,
+guerre37 et de la loi du 13 décembre 1996 sur le contrôle des biens38,
 11.1.2 pour la prise de mesures dans le domaine du droit du commerce extérieur,
 11.1.3 pour la préparation ou l’exécution de procédures d’enquête de police judiciaire,
 11.1.4 pour l’appréciation de la situation économique et de politique d’économie
@@ -1973,13 +2163,13 @@ Office fédéral de l’agriculture et Office vétérinaire fédéral: dans le c
 l’exécution de la législation sur la radioprotection et la protection de
 l’environnement;
 
-27
-28
+37
+38
 
 RS 514.51
 RS 946.202
 
-27
+29
 
 121.1
 
@@ -2006,7 +2196,7 @@ extérieur;
 12.3
 
 Inspection fédérale de la sécurité nucléaire: dans le cadre de l’exécution de
-ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire29;
+ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire39;
 
 12.4
 
@@ -2016,9 +2206,9 @@ Office fédéral de l’environnement: dans le cadre de l’exécution de la lé
 
 autorité compétente concernée: lorsqu’il y a une nécessité pour sa sécurité.
 
-29
+39
 
-28
+30
 
 RS 732.2
 
@@ -2034,31 +2224,70 @@ Les ordonnances suivantes sont abrogées:
 a.
 
 ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté
-intérieure (OMSI)30;
+intérieure (OMSI)40;
 
 b.
 
 ordonnance du 26 septembre 2003 sur l’organisation des services de renseignements au sein du Département fédéral de la défense, de la protection de
 la population et des sports (Ordonnance sur les services de renseignements
-au DDPS, Orens)31.
+au DDPS, Orens)41.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...32
+...42
 
-30
-31
-32
+40
+41
+42
 
 [RO 2001 1829, 2003 3971 art. 20, 2004 4813 annexe ch. I, 2005 5601, 2006 919 3711,
 2008 4943 ch. I 1 5441 art. 56 5747 annexe ch. 1 6305 annexe ch. 2, 2009 5093]
 [RO 2003 4001; 2007 4307]
-Les modifications peuvent être consultées au RO 2009 6937.
+Les mod. peuvent être consultées au RO 2009 6937.
 
-29
+31
 
 121.1
 
-30
-
 Sécurité de la Confédération
+
+Annexe 543
+(art. 4, al. 3)
+Liste des organisations de droit public ou de droit privé tenues d’informer le SRC en
+vertu de l’obligation spéciale de renseigner des autorités qui leur est imposée:
+
+43
+
+32
+
+1.
+
+Commission de la concurrence (COMCO)
+
+2.
+
+Fonds national suisse (FNS)
+
+3.
+
+Inspection fédérale des installations à courant fort (ESTI)
+
+4.
+
+Chemins de fer fédéraux (CFF)
+
+5.
+
+CFF Cargo
+
+6.
+
+La Poste Suisse (Poste)
+
+7.
+
+Organe suisse de perception des redevances de réception des programmes de
+radio et de télévision
+
+Introduite par le ch. II 2 de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
+2012 3767).

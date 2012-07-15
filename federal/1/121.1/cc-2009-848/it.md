@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Ordinanza del 4 dicembre 2009 sul Servizio delle attività informative della Confederazione (O-SIC)"
 short: "O-SIC"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20110401-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ format: "pdf"
 Ordinanza
 sul Servizio delle attività informative della Confederazione
 (O-SIC)
-del 4 dicembre 2009 (Stato 1° aprile 2011)
+del 4 dicembre 2009 (Stato 16 luglio 2012)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 2, 11 capoverso 1, 17 capoverso 1, 26 capoverso 3 e 30
-della legge federale del 21 marzo 19971 sulle misure per la salvaguardia della
-sicurezza interna (LMSI);
-visti gli articoli 3 capoverso 4, 4 capoverso 2, 5 capoversi 2 e 4, nonché articolo 7
-della legge federale del 3 ottobre 20082 sul servizio informazioni civile (LSIC),
+visti gli articoli 5 capoverso 2, 5a capoverso 1, 11 capoversi 1 e 6, 13a capoverso 3,
+17 capoverso 1, 26 capoverso 3 e 30 della legge federale del 21 marzo 19971 sulle
+misure per la salvaguardia della sicurezza interna (LMSI);
+visti gli articoli 3 capoverso 4, 4 capoverso 2, 5 capoversi 2 e 4, nonché l’articolo 7
+della legge federale del 3 ottobre 20082 sul servizio informazioni civile (LSIC),3
 ordina:
 
 Sezione 1: Oggetto
@@ -64,6 +64,9 @@ RU 2009 6937
 RS 120
 2
 RS 121
+3
+Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
 
 121.1
 
@@ -114,8 +117,29 @@ provvede a uno scambio sicuro di informazioni tra i partner della comunicazione 
 2 Il Consiglio federale assegna periodicamente al SIC, ma almeno ogni quattro anni,
 
 un mandato fondamentale. Tale mandato è classificato secondo l’ordinanza del
-4 luglio 20073 sulla protezione delle informazioni.
+4 luglio 20074 sulla protezione delle informazioni.
 3 Il SIC informa annualmente il Consiglio federale sulla propria attività.
+
+Sezione 2a:5 Controllo e revoca del divieto di svolgere un’attività
+Art. 2a
+1 Se sulla base dell’articolo 9 capoverso 1 LMSI il Consiglio federale vieta a una
+
+persona fisica, a un’organizzazione o a un gruppo di svolgere un’attività, il dipartimento richiedente verifica ogni sei mesi se i presupposti per disporre il divieto sono
+ancora adempiuti.
+2 Se il dipartimento richiedente constata che i presupposti non sono più adempiuti,
+
+chiede immediatamente al Consiglio federale la revoca del divieto.
+4
+5
+
+2
+
+RS 510.411
+Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+Servizio delle attività informative della Confederazione
+
+121.1
 
 Sezione 3:
 Ripartizione dei compiti e collaborazione del SIC con servizi svizzeri
@@ -126,18 +150,7 @@ Informazione del Consiglio federale
 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
 (DDPS) informa il Consiglio federale riguardo ai suoi incarichi direttivi ai sensi
 dell’articolo 5 capoverso 1 lettere a e c LMSI.
-
-3
-
-2
-
-RS 510.411
-
-Servizio delle attività informative della Confederazione
-
 Art. 4
-
-121.1
 
 Obbligo dei servizi di informare
 
@@ -157,7 +170,7 @@ nonché propagando paura e timore;
 
 c.
 
-spionaggio ai sensi degli articoli 272–274 e 301 del Codice penale4;
+spionaggio ai sensi degli articoli 272–274 e 301 del Codice penale6;
 
 d.
 
@@ -176,18 +189,15 @@ compromettono la sicurezza interna della Svizzera.
 2 Inoltre le autorità federali e cantonali sono tenute ad annunciare spontaneamente e
 
 senza indugio al SIC:
-a.
+a.7 i fatti menzionati nella lista confidenziale del DDPS secondo l’articolo 11
+capoverso 2 LMSI;
+b.8 tutte le constatazioni in merito a organizzazioni e gruppi menzionati nella
+lista confidenziale del DDPS di cui all’articolo 11 capoverso 3 LMSI o
+nell’ambito di una procedura di controllo secondo l’articolo 25 della presente ordinanza;
 
-i fatti e le constatazioni menzionati nella lista confidenziale del DDPS
-secondo l’articolo 11 capoverso 2 lettera a LMSI, nella misura in cui la lista
-viene resa nota alle autorità;
-
-b.
-
-tutte le constatazioni in merito a organizzazioni e gruppi menzionati nella
-lista confidenziale del DDPS di cui all’articolo 11 capoverso 2 lettera b
-LMSI o nell’ambito di una procedura di controllo secondo l’articolo 25 della
-presente ordinanza;
+6
+7
+8
 
 c.
 
@@ -197,6 +207,21 @@ d.
 
 i fatti e le constatazioni di cui all’allegato 1.
 
+RS 311.0
+Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
+Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
+
+3
+
+121.1
+
+Sicurezza della Confederazione
+
+3 Le organizzazioni di diritto pubblico e privato che secondo l’articolo 13a capoverso 3 LMSI sono tenute a fornire informazioni al SIC nel quadro dell’obbligo
+d’informazione speciale delle autorità sono elencate nell’allegato 5.9
+
 Art. 5
 
 Collaborazione del SIC con altri organi e persone
@@ -204,9 +229,6 @@ Collaborazione del SIC con altri organi e persone
 1 Nel quadro della legislazione e del mandato fondamentale che gli è assegnato, il
 
 SIC può collaborare con gli organi seguenti:
-
-4
-
 a.
 
 altri servizi della Confederazione;
@@ -218,14 +240,6 @@ servizi dei Cantoni;
 c.
 
 privati, imprese e organizzazioni residenti in Svizzera.
-
-RS 311.0
-
-3
-
-121.1
-
-Sicurezza della Confederazione
 
 2 Il SIC può collaborare con i servizi, le organizzazioni e le persone di cui al capo-
 
@@ -259,11 +273,17 @@ Collaborazione del SIC con il Servizio informazioni dell’esercito
 1 Il SIC e il Servizio informazioni dell’esercito (SIEs) collaborano strettamente in
 
 particolare negli ambiti tematici secondo l’articolo 1 LSIC e l’articolo 99 capoverso
-1 della legge militare del 3 febbraio 19955 (LM). Al riguardo, curano uno scambio
+1 della legge militare del 3 febbraio 199510 (LM). Al riguardo, curano uno scambio
 regolare di informazioni.
 2 Si sostengono reciprocamente nell’adempimento dei rispettivi compiti. Il sostegno
 
 si concretizza segnatamente:
+
+9
+10
+
+4
+
 a.
 
 mediante uno scambio regolare di informazioni negli ambiti nei quali i compiti secondo gli articoli 1 LSIC e 99 capoverso 1 LM si sovrappongono;
@@ -285,6 +305,13 @@ e.
 nell’ambito dell’utilizzazione di sistemi di condotta dell’esercito in materia
 di attività informative.
 
+Introdotto dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+RS 510.10
+
+Servizio delle attività informative della Confederazione
+
+121.1
+
 3 In ogni momento possono rivolgersi reciprocamente richieste di informazioni. Il
 servizio ricevente decide come soddisfare il bisogno di informazioni.
 4 Gestiscono un centro di situazione comune per la presentazione e la valutazione
@@ -295,24 +322,14 @@ possibile rinunciare a tale separazione.
 relazione con compiti LMSI, il SIC assume la responsabilità in materia di attività
 informative nei confronti della direzione dell’intervento. Sono applicabili le disposizioni della LMSI.
 
-5
-
-4
-
-RS 510.10
-
-Servizio delle attività informative della Confederazione
-
 Art. 8
-
-121.1
 
 Collaborazione del SIC con organi della Sicurezza militare
 
 1 Il
 
 SIC e gli organi della Sicurezza militare si sostengono reciprocamente
-nell’adempimento dei loro compiti. È fatto salvo l’articolo 67 LM6.
+nell’adempimento dei loro compiti. È fatto salvo l’articolo 67 LM11.
 
 2 In previsione di un servizio attivo dell’esercito, il DDPS può ordinare la collabora-
 
@@ -348,7 +365,7 @@ compiti preventivi;
 e.
 
 misure di respingimento secondo gli articoli 67 e 68 della legge federale del
-16 dicembre 20057 sugli stranieri;
+16 dicembre 200512 sugli stranieri;
 
 f.
 
@@ -360,6 +377,17 @@ Art. 10
 Collaborazione del SIC con il DFAE
 
 Il SIC e il DFAE si sostengono reciprocamente nell’adempimento dei loro compiti.
+11
+12
+
+RS 510.10
+RS 142.20
+
+5
+
+121.1
+
+Sicurezza della Confederazione
 
 Sezione 4: Collaborazione del SIC con servizi esteri
 Art. 11
@@ -372,9 +400,6 @@ piti ai sensi della LMSI e della LSIC.
 2 Rappresenta la Svizzera in organismi informativi internazionali.
 3 È competente per tutte le relazioni di organi amministrativi del DDPS con:
 
-6
-7
-
 a.
 
 servizi informazioni esteri, compresi i servizi informazioni militari;
@@ -382,15 +407,6 @@ servizi informazioni esteri, compresi i servizi informazioni militari;
 b.
 
 altri servizi esteri che adempiono compiti ai sensi della LMSI e della LSIC.
-
-RS 510.10
-RS 142.20
-
-5
-
-121.1
-
-Sicurezza della Confederazione
 
 4 Coordina tutti i contatti. Al riguardo, definisce una politica comune in materia di
 
@@ -433,7 +449,7 @@ legge o da un trattato internazionale oppure necessario per la sicurezza della C
 di trasmissione comuni
 3 Per quanto concerne i rapporti con le autorità di perseguimento penale, esso deve
 
-osservare i principi della legge federale del 20 marzo 19818 sull’assistenza internazionale in materia penale.
+osservare i principi della legge federale del 20 marzo 198113 sull’assistenza internazionale in materia penale.
 4 In
 
 occasione della comunicazione di dati personali, informa il destinatario
@@ -443,9 +459,19 @@ sull’affidabilità e l’attualità degli stessi.
 
 a.
 
+13
+
+6
+
 allo scopo esclusivo per il quale può utilizzare i dati;
 
+RS 351.1
+
+Servizio delle attività informative della Confederazione
+
 b.
+
+121.1
 
 sul fatto che si riserva il diritto di esigere informazioni sull’utilizzazione che
 ne è stata fatta.
@@ -459,15 +485,102 @@ Informazione del SIC da parte dei Cantoni
 I Cantoni informano il SIC in merito alla loro collaborazione con servizi esteri
 attuata per adempiere compiti ai sensi della LMSI e della LSIC.
 
-8
+Sezione 4a:14 Armamento
+Art. 14a
 
-6
+Autorizzazione al porto di armi di servizio
 
-RS 351.1
+1 Sono autorizzati a portare un’arma di servizio i collaboratori del SIC:
 
-Servizio delle attività informative della Confederazione
+a.
+
+che nel quadro della propria funzione di servizio si occupano della ricerca di
+informazioni; e
+
+b.
+
+ai quali il direttore del SIC ha rilasciato la pertinente autorizzazione.
+
+2 Sono considerate armi di servizio:
+
+a.
+
+sostanze irritanti;
+
+b.
+
+armi da fuoco.
+
+3 L’autorizzazione è rilasciata dal direttore del SIC se:
+
+a.
+
+la situazione di pericolo individuale lo richiede; e
+
+b.
+
+il superiore del collaboratore interessato oppure il responsabile delle armi e
+del tiro non fa valere alcun motivo d’impedimento per il porto di un’arma di
+servizio. Sono considerati motivi d’impedimento segnatamente gli indizi che
+lasciano supporre che il collaboratore possa mettere in pericolo se stesso o
+terzi.
+
+4 Chi è autorizzato al porto di armi di servizio deve:
+
+a.
+
+disporre dell’attestato di agente di polizia rilasciato dall’Ufficio federale
+della formazione professionale e della tecnologia oppure di una formazione
+equivalente;
+
+b.
+
+assolvere l’istruzione al tiro in conformità alle direttive dell’Istituto svizzero
+di polizia e superare il test di tiro annuale.
+
+Art. 14b
+
+Custodia di armi di servizio; munizioni
+
+1 Il SIC provvede alla custodia sicura delle armi di servizio.
+2 Chi è autorizzato al porto di un’arma da fuoco può utilizzare le seguenti munizioni:
+
+14
+
+Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+7
 
 121.1
+
+Sicurezza della Confederazione
+
+a.
+
+proiettili camiciati;
+
+b.
+
+proiettili a espansione controllata;
+
+c.
+
+munizioni d’allenamento.
+
+Art. 14c
+
+Istruzione al tiro
+
+L’organizzazione dell’istruzione al tiro e la relativa vigilanza spettano al responsabile delle armi e del tiro. Egli può collaborare con altri servizi per quanto riguarda
+l’adempimento dei propri compiti.
+Art. 14d
+
+Ritiro dell’arma di servizio
+
+Se riguardo a una persona il responsabile delle armi e del tiro constata motivi
+d’impedimento per il porto di un’arma di servizio, gliela ritira. Il direttore del SIC,
+dopo aver sentito tutti gli interessati ed eventualmente aver consultato altri esperti,
+decide se la persona interessata riottiene l’arma.
 
 Sezione 5: Ricerca di informazioni
 Art. 15
@@ -511,7 +624,13 @@ disciplinati nell’allegato 2.
 collaboratori del SIC rimane protetta anche in Svizzera.
 4 È proibito l’impiego della violenza nei confronti di persone.
 
+8
+
+Servizio delle attività informative della Confederazione
+
 Art. 17
+
+121.1
 
 Ricerca attiva di informazioni nell’ambito di compiti LMSI
 
@@ -535,13 +654,6 @@ della LMSI.
 gli sono stati consegnati, sono applicabili le disposizioni della sezione 6. È fatta
 salva la conservazione dei documenti a fini di documentazione, purché non possano
 essere utilizzati per identificare persone.
-
-7
-
-121.1
-
-Sicurezza della Confederazione
-
 Art. 18
 
 Esplorazione radio
@@ -558,7 +670,7 @@ incaricare terzi. In tale ambito può impiegare mezzi e metodi specifici ai serv
 informazioni secondo l’articolo 16 capoverso 1.
 4 Le attività e i mandati nel quadro dell’esplorazione radio permanente nonché il
 
-loro controllo sono effettuati conformemente all’ordinanza del 15 ottobre 20039
+loro controllo sono effettuati conformemente all’ordinanza del 15 ottobre 200315
 concernente la guerra elettronica.
 
 Sezione 6:
@@ -571,8 +683,16 @@ Arrivo delle informazioni e loro archiviazione
 
 delle vie seguenti:
 a.
+15
 
 mediante ricerca mascherata o non mascherata;
+RS 510.292
+
+9
+
+121.1
+
+Sicurezza della Confederazione
 
 b.
 
@@ -602,20 +722,9 @@ nel sistema d’informazione Sicurezza interna (ISIS).
 4 Il SIC emana un elenco dei criteri per precisare la nozione di relazione con la
 
 Svizzera secondo il capoverso 3.
-
-9
-
-8
-
-RS 510.292
-
-Servizio delle attività informative della Confederazione
-
-121.1
-
 5 Per l’immissione e il trattamento delle informazioni nell’ISAS e nell’ISIS sono
 
-applicabili le prescrizioni dell’ordinanza del 4 dicembre 200910 sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
+applicabili le prescrizioni dell’ordinanza del 4 dicembre 200916 sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
 Art. 20
 
 Trattamento di dati personali relativi a informazioni concernenti
@@ -644,6 +753,11 @@ compromettere la sicurezza del Paese con il loro comportamento.
 
 dell’articolo 3 LMSI, se informazioni preesistenti inducono a presumere che tali dati
 siano in relazione alla preparazione o all’esecuzione di:
+
+16
+
+10
+
 a.
 
 attività terroristiche, di spionaggio o di estremismo violento;
@@ -652,12 +766,16 @@ b.
 
 commercio illecito di materiali radioattivi e trasferimento illegale di tecnologia; oppure
 
+RS 121.2
+
+Servizio delle attività informative della Confederazione
+
 c.
-
-attività che siano da attribuire alla criminalità organizzata.
-
 Art. 22
 
+121.1
+
+attività che siano da attribuire alla criminalità organizzata.
 Comunicazione di dati personali
 
 1 Possono essere comunicati dati personali alle autorità e agli uffici menzionati
@@ -671,17 +789,6 @@ dabilità e l’attualità dei dati.
 4 I membri degli organi di sicurezza dei Cantoni possono comunicare i dati personali
 
 che hanno ricevuto dalla Confederazione:
-
-10
-
-RS 121.2
-
-9
-
-121.1
-
-Sicurezza della Confederazione
-
 a.
 
 ai loro superiori;
@@ -726,6 +833,13 @@ Operazioni preventive e programmi di ricerca
 
 trattare un singolo caso concreto o una determinata serie di casi che, per importanza,
 portata, dispendio o segretezza, superano i limiti delle normali indagini di spionaggio.
+
+11
+
+121.1
+
+Sicurezza della Confederazione
+
 2 Per accertare fatti di rilievo in materia di sicurezza in un determinato settore, esso
 
 può condurre operazioni di ampia portata sotto forma di programmi di ricerca preventivi.
@@ -742,13 +856,7 @@ rapporto.
 seguimento delle singole operazioni preventive e dei programmi di ricerca. La
 valutazione è registrata in un rapporto scritto all’attenzione del capo del DDPS e
 degli organi di vigilanza del SIC.
-10
-
-Servizio delle attività informative della Confederazione
-
 Art. 25
-
-121.1
 
 Procedura di controllo
 
@@ -778,6 +886,9 @@ e della procedura di controllo
 1 Il SIC sospende le operazioni preventive, i programmi di ricerca e la procedura di
 
 controllo se:
+
+12
+
 a.
 
 contro le persone, le organizzazioni o i gruppi in questione è avviata un’altra
@@ -793,7 +904,11 @@ c.
 entro due anni non sono state raccolte ulteriori informazioni rilevanti in
 materia di sicurezza; oppure
 
+Servizio delle attività informative della Confederazione
+
 d.
+
+121.1
 
 una nuova valutazione della situazione indica che le attività delle persone,
 delle organizzazioni o dei gruppi in questione non costituiscono più un pericolo per la sicurezza interna.
@@ -807,18 +922,10 @@ Art. 27
 
 Lista d’osservazione
 
-1 Il DDPS allestisce una lista confidenziale di organizzazioni e gruppi di cui all’arti-
+1 Il DDPS inserisce nella lista d’osservazione secondo l’articolo 11 capoverso 3
 
-colo 11 capoverso 2 lettera b LMSI (lista d’osservazione). Inserisce nella lista
-d’osservazione organizzazioni e gruppi se indizi concreti inducono a sospettare con
-fondatezza che dette organizzazioni o detti gruppi mettono in pericolo la sicurezza
-della Svizzera. Il sospetto è fondato in particolare:
-11
-
-121.1
-
-Sicurezza della Confederazione
-
+LMSI organizzazioni e gruppi in merito a cui, sulla base di indizi concreti, sussiste il
+sospetto che mettono in pericolo la sicurezza interna o esterna della Svizzera. Sussiste sospetto in particolare:
 a.
 
 nel caso di organizzazioni terroristiche e servizi informazioni attivi a livello
@@ -826,7 +933,8 @@ internazionale; oppure
 
 b.
 
-qualora nel corso di una procedura di controllo risulti che sono in corso attività che mettono in pericolo la sicurezza.
+qualora nel corso di una procedura di controllo secondo l’articolo 25 risulti
+che sono in corso attività che mettano in pericolo la sicurezza.17
 
 2 Il SIC raccoglie e tratta tutte le informazioni su tali organizzazioni e gruppi nonché
 
@@ -852,6 +960,31 @@ la valutazione complessiva indica che negli ultimi quattro anni non sono
 emerse informazioni di sostanziale rilievo circa un pericolo per la sicurezza
 della Svizzera.
 
+5 Sono considerate organizzazioni internazionali e comunità sovranazionali secondo
+
+l’articolo 11 capoverso 6 LMSI:
+
+17
+18
+
+a.
+
+l’Organizzazione delle Nazioni Unite;
+
+b.
+
+l’Unione europea.18
+
+Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
+Introdotto dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+13
+
+121.1
+
+Sicurezza della Confederazione
+
 Art. 28
 
 Archiviazione
@@ -868,6 +1001,27 @@ distrugge dopo 45 anni.
 relativi documenti. Sono fatte salve altre disposizioni legali in materia di distruzione
 di dati.
 
+Sezione 6a:19 Diritto di informazione
+Art. 28a
+1 Qualora una persona richieda se nei sistemi d’informazione del SIC siano trattati
+
+dati che la concernono, deve farlo per scritto e dimostrare la propria identità. In caso
+di rappresentanza deve essere allegata una relativa procura.
+2 Il SIC deve informare il richiedente entro 30 giorni lavorativi dal ricevimento della
+
+richiesta se:
+a.
+
+sono trattati dati che lo concernono; oppure
+
+b.
+
+la risposta è differita.
+
+3 I Cantoni trasmettono al SIC le richieste relative a documenti della Confedera-
+
+zione.
+
 Sezione 7: Protezione delle fonti e altre misure di protezione
 Art. 29
 
@@ -881,11 +1035,7 @@ dell’organo che richiede le informazioni.
 
 a.
 
-12
-
 le persone che comunicano al SIC informazioni rilevanti in materia di protezione dello Stato o informazioni sensibili di altro genere;
-
-Servizio delle attività informative della Confederazione
 
 b.
 
@@ -895,11 +1045,19 @@ c.
 
 l’esplorazione radio.
 
-121.1
-
 3 Nel provvedere alla ponderazione degli interessi nel singolo caso secondo il capo-
 
 verso 1, devono essere osservati i principi seguenti:
+19
+
+14
+
+Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+Servizio delle attività informative della Confederazione
+
+121.1
+
 a.
 
 l’identità delle persone la cui integrità fisica o psichica, oppure quella dei
@@ -960,16 +1118,17 @@ Principi
 
 il disbrigo dei mandati da parte degli organi cantonali incaricati
 dell’esecuzione dei compiti LMSI.
-13
-
-121.1
-
-Sicurezza della Confederazione
 
 3 Il controllo amministrativo secondo l’articolo 8 LSIC incombe alla Vigilanza sulle
 
 attività informative.
+
+15
+
+121.1
 Art. 32
+
+Sicurezza della Confederazione
 
 Vigilanza sulle attività informative
 
@@ -1015,7 +1174,7 @@ rapporto sui controlli eseguiti.
 5 Il capo del DDPS informa annualmente il Consiglio federale e la vigilanza parla-
 
 mentare.
-Art. 3511
+Art. 3520
 
 Controlli nei Cantoni
 
@@ -1024,9 +1183,14 @@ Controlli nei Cantoni
 rispettivo organo esecutivo cantonale. A sostegno dell’autorità di vigilanza, questi
 ultimi possono ricorrere a un organo di controllo separato dall’organo esecutivo
 cantonale e responsabile nei confronti degli organi preposti.
-11
+2 I Cantoni designano detti organi nonché gli organi di controllo e li annunciano alla
 
-14
+Confederazione.
+3 L’autorità cantonale di vigilanza verifica:
+
+20
+
+16
 
 Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3865).
@@ -1034,11 +1198,6 @@ Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 Servizio delle attività informative della Confederazione
 
 121.1
-
-2 I Cantoni designano detti organi nonché gli organi di controllo e li annunciano alla
-
-Confederazione.
-3 L’autorità cantonale di vigilanza verifica:
 
 a.
 
@@ -1065,7 +1224,7 @@ l’autorità cantonale di vigilanza nell’adempimento del suo compito.
 5 La Vigilanza sulle attività informative del DDPS può verificare la collaborazione
 
 degli organi cantonali con il SIC in vista dell’esecuzione della LMSI.
-Art. 35a12
+Art. 35a21
 
 Consultazione dei dati
 
@@ -1092,17 +1251,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-12
+21
 
 Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3865).
 
-15
+17
 
 121.1
 
 Sicurezza della Confederazione
 
-Allegato 1
+Allegato 122
 (art. 4 cpv. 2 lett. d)
 
 Elenco delle constatazioni che le autorità federali
@@ -1164,12 +1323,15 @@ cittadini di Stati esteri o di membri delle organizzazioni internazionali,
 
 2.6
 
-richieste del visto che devono essere sottoposte per parere al SIC conformemente all’articolo 32 capoverso 1 dell’ordinanza del 22 ottobre 200813 concernente l’entrata e il rilascio del visto.
+richieste del visto che devono essere sottoposte per parere al SIC conformemente all’articolo 32 capoverso 1 dell’ordinanza del 22 ottobre 200823 concernente l’entrata e il rilascio del visto.
 
-13
+22
+23
 
-16
+18
 
+Aggiornato dal n. II 1 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
 RS 142.204
 
 Servizio delle attività informative della Confederazione
@@ -1186,7 +1348,7 @@ Ufficio federale della sanità pubblica:
 
 3.1.1
 
-infrazioni contro la legge del 22 marzo 199114 sulla radioprotezione con un
+infrazioni contro la legge del 22 marzo 199124 sulla radioprotezione con un
 potenziale di messa in pericolo a livello nazionale,
 
 3.1.2
@@ -1216,12 +1378,12 @@ Ufficio federale della migrazione:
 4.2.1
 
 domande di naturalizzazione per parere conformemente all’articolo 14
-lettera d della legge del 29 settembre 195215 sulla cittadinanza,
+lettera d della legge del 29 settembre 195225 sulla cittadinanza,
 
 4.2.2
 
 richieste da sottoporre per parere al SIC conformemente all’articolo 32
-capoverso 1 dell’ordinanza del 22 ottobre 200816 concernente l’entrata e il
+capoverso 1 dell’ordinanza del 22 ottobre 200826 concernente l’entrata e il
 rilascio del visto,
 
 4.2.3
@@ -1235,42 +1397,12 @@ rapporti concernenti Paesi e situazioni nonché valutazioni della situazione,
 4.2.5
 
 domande d’asilo per parere secondo gli articoli 53 e 73 della legge del
-26 giugno 199817 sull’asilo, limitatamente ai Paesi d’origine indicati dal
+26 giugno 199827 sull’asilo, limitatamente ai Paesi d’origine indicati dal
 SIC;
 
 4.3
 
-Ministero pubblico della Confederazione:
-
-4.3.1
-
-comunicazione di decisioni penali e di decreti d’abbandono concernenti
-cause penali il cui perseguimento e giudizio soggiacciono alla giurisdizione
-federale o che devono essergli comunicati in applicazione dell’ordinanza del
-1° dicembre 199918 sulla comunicazione in quanto sono inerenti ai compiti
-previsti dalla LMSI o dalla LSIC,
-
-4.3.2
-
-importazione ed esportazione nonché transito illegali di merci che soggiacciono alla legislazione sul materiale bellico, sull’energia nucleare e sul controllo dei beni a duplice impiego;
-
-14
-15
-16
-17
-18
-
-RS 814.50
-RS 141.0
-RS 142.204
-RS 142.31
-[RU 2000 2 2103 all. n. II 1, 2001 3294 n. II 2]. Vedi ora l'O del 10 nov. 2004 (RS 312.3).
-
-17
-
-121.1
-
-Sicurezza della Confederazione
+...
 
 4.4
 
@@ -1295,6 +1427,22 @@ critiche della Svizzera,
 4.4.4
 
 fatti presso SCOCI relativi a casi avviati tramite il SIC,
+
+24
+25
+26
+27
+
+RS 814.50
+RS 141.0
+RS 142.204
+RS 142.31
+
+19
+
+121.1
+
+Sicurezza della Confederazione
 
 4.4.5
 
@@ -1352,12 +1500,6 @@ disarmo,
 
 misure adottate nel settore della sicurezza NBC,
 
-18
-
-Servizio delle attività informative della Confederazione
-
-121.1
-
 5.1.4
 
 informazioni su pandemie nonché su agenti patogeni e sostanze chimiche
@@ -1366,12 +1508,22 @@ messi in circolazione,
 5.1.5
 
 informazioni acquisite nell’ambito dell’esecuzione dell’ordinanza del
-20 gennaio 199919 sui controlli di sicurezza relativi alle persone e che
+20 gennaio 199928 sui controlli di sicurezza relativi alle persone e che
 possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 
 5.1.6
 
 pregiudizi per la sicurezza di sistemi di EED e banche di dati della Confederazione causati da influenze per le quali non è possibile escludere una relazione con il terrorismo, lo spionaggio o l’estremismo violento;
+
+28
+
+20
+
+[RU 1999 655. RU 2002 377 art. 28]. Vedi ora l'O del 4 mar. 2011 (RS 120.4).
+
+Servizio delle attività informative della Confederazione
+
+121.1
 
 5.2
 
@@ -1441,16 +1593,6 @@ informazioni su persone che importano o esportano materiale di propaganda
 dal contenuto estremistico violento o di natura razzista, su siffatto materiale
 nonché sui destinatari dei relativi invii,
 
-19
-
-[RU 1999 655. RU 2002 377 art. 28]. Vedi ora l'O del 4 mar. 2011 (RS 120.4).
-
-19
-
-121.1
-
-Sicurezza della Confederazione
-
 6.2.4
 
 messa al sicuro di materiale che può servire a scopi propagandistici e il cui
@@ -1470,6 +1612,12 @@ Dipartimento federale dell’economia
 7.1
 
 Segreteria di Stato dell’economia (SECO)
+
+21
+
+121.1
+
+Sicurezza della Confederazione
 
 7.1.1
 
@@ -1529,7 +1677,7 @@ informazioni e rapporti sulla situazione di minaccia,
 
 8.2.2
 
-violazioni della legge del 22 marzo 199120 sulla radioprotezione nell’ambito
+violazioni della legge del 22 marzo 199129 sulla radioprotezione nell’ambito
 degli impianti nucleari,
 
 8.2.3
@@ -1539,16 +1687,34 @@ misure adottate nell’ambito della sicurezza nucleare,
 8.3
 
 Ufficio federale dell’ambiente: incidenti secondo l’ordinanza del 27 febbraio
-199121 sulla protezione contro gli incidenti rilevanti con un potenziale di
+199130 sulla protezione contro gli incidenti rilevanti con un potenziale di
 messa in pericolo a livello nazionale.
 
-20
-21
+8a
 
-20
+Ministero pubblico della Confederazione:
+
+8a .1
+
+comunicazione di decisioni penali e di decreti d’abbandono concernenti
+cause penali il cui perseguimento e giudizio soggiacciono alla giurisdizione
+federale o che devono essergli comunicati in applicazione dell’ordinanza del
+1° dicembre 199931 sulla comunicazione in quanto sono inerenti ai compiti
+previsti dalla LMSI o dalla LSIC,
+
+8a .2
+
+importazione ed esportazione nonché transito illegali di merci che soggiacciono alla legislazione sul materiale bellico, sull’energia nucleare e sul controllo dei beni a duplice impiego.
+
+29
+30
+31
+
+22
 
 RS 814.50
 RS 814.012
+[RU 2000 2 2103 all. n. II 1, 2001 3294 n. II 2]. Vedi ora l'O del 10 nov. 2004 (RS 312.3).
 
 Servizio delle attività informative della Confederazione
 
@@ -1588,28 +1754,28 @@ messa al sicuro di materiale che può servire a scopi propagandistici e il cui
 contenuto incita concretamente e seriamente a utilizzare la violenza contro
 persone o beni.
 
-21
+23
 
 121.1
 
 Sicurezza della Confederazione
 
-Allegato 222
+Allegato 232
 (art. 16 cpv. 2 e 17 cpv. 5)
 
 Mezzi, metodi e misure di protezione per i collaboratori del SIC
 
-22
+32
 
-22
+24
 
-Il presente all., e le sue modifiche, non sono pubblicati nella RU.
+Il presente all., e le sue mod., non sono pubblicati nella RU.
 
 121.1
 
 Servizio delle attività informative della Confederazione
 
-Allegato 323
+Allegato 333
 (art. 22 cpv. 1)
 
 Elenco delle autorità e degli uffici ai quali possono essere
@@ -1685,12 +1851,12 @@ materia di politica di sicurezza,
 per l’accertamento del contesto di programmi di sviluppo e di promozione
 nonché di iniziative in materia di politica estera;
 
-23
+33
 
 Aggiornato dal n. 1 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle
 persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 
-23
+25
 
 121.1
 
@@ -1743,7 +1909,7 @@ per preparare o attuare indagini di polizia giudiziaria,
 8.3.2
 
 per il disbrigo di compiti in conformità della legge federale del 7 ottobre
-199424 sugli Uffici centrali di polizia giudiziaria della Confederazione,
+199434 sugli Uffici centrali di polizia giudiziaria della Confederazione,
 
 8.3.3
 
@@ -1788,9 +1954,9 @@ sport
 
 Stati maggiori dell’esercito:
 
-24
+34
 
-24
+26
 
 RS 360
 
@@ -1851,7 +2017,7 @@ Ufficio federale della protezione della popolazione:
 9.4.1
 
 la Centrale nazionale d’allarme in vista di ottenere, analizzare e diffondere le
-informazioni secondo l’ordinanza del 17 ottobre 200725 sulla Centrale
+informazioni secondo l’ordinanza del 17 ottobre 200735 sulla Centrale
 nazionale d’allarme,
 
 9.4.2
@@ -1881,11 +2047,11 @@ Organi delle guardie di confine e delle dogane
 
 10.2.1 per accertare il soggiorno delle persone,
 10.2.2 per operare controlli di polizia di frontiera e controlli doganali nonché eseguire procedure penali amministrative;
-25
+35
 
 RS 520.18
 
-25
+27
 
 121.1
 
@@ -1906,8 +2072,8 @@ Dipartimento federale dell’economia:
 
 Segreteria di Stato dell’economia (SECO):
 
-11.1.1 per l’esecuzione della legge del 13 dicembre 199626 sul materiale bellico e
-della legge del 13 dicembre 199627 sul controllo dei beni a duplice impiego,
+11.1.1 per l’esecuzione della legge del 13 dicembre 199636 sul materiale bellico e
+della legge del 13 dicembre 199637 sul controllo dei beni a duplice impiego,
 11.1.2 per adottare misure nel settore del diritto riguardante l’economia esterna,
 11.1.3 per preparare o attuare un’indagine di polizia giudiziaria,
 11.1.4 per valutare la situazione economica e in materia di politica economica nelle
@@ -1942,7 +2108,7 @@ Ufficio federale dell’energia:
 12.3
 
 Ispettorato federale della sicurezza nucleare: per l’esecuzione dei compiti di
-cui all’articolo 2 capoverso 1 della legge federale del 22 giugno 200728
+cui all’articolo 2 capoverso 1 della legge federale del 22 giugno 200738
 sull’Ispettorato federale della sicurezza nucleare;
 
 12.4
@@ -1954,11 +2120,11 @@ sulla radioprotezione e sulla protezione dell’ambiente;
 
 Uffici interessati: per garantire la loro sicurezza.
 
-26
-27
-28
+36
+37
+38
 
-26
+28
 
 RS 514.51
 RS 946.202
@@ -1975,29 +2141,66 @@ I
 Le seguenti ordinanze sono abrogate:
 a.
 
-ordinanza del 27 giugno 200129 sulle misure per la salvaguardia della sicurezza interna;
+ordinanza del 27 giugno 200139 sulle misure per la salvaguardia della sicurezza interna;
 
 b.
 
-ordinanza del 26 settembre 200330 sui servizi d’informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport.
+ordinanza del 26 settembre 200340 sui servizi d’informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-...31
+...41
 
-29
-30
-31
+39
+40
+41
 
 [RU 2001 1829, 2003 3971 art. 20, 2004 4813 all. n. 1, 2005 5601, 2006 919 3711, 2008
 4943 n. I 1 5441 art. 56 5747 all. n. I 6305 all. n. 2, 2009 5093]
 [RU 2003 4001, 2007 4307]
-Le modifiche possono essere consultate alla RU 2009 6937.
+Le mod. possono essere consultate alla RU 2009 6937.
 
-27
+29
 
 121.1
 
-28
-
 Sicurezza della Confederazione
+
+Allegato 542
+(art. 4 cpv. 3)
+Le seguenti organizzazioni di diritto pubblico e privato sono tenute a fornire informazioni al SIC nel quadro dell’obbligo d’informazione speciale delle autorità:
+
+42
+
+30
+
+1.
+
+Commissione della concorrenza (COMCO)
+
+2.
+
+Fondo nazionale svizzero (FNS)
+
+3.
+
+Ispettorato federale degli impianti a corrente forte (ESTI)
+
+4.
+
+Ferrovie federali svizzere (FFS)
+
+5.
+
+FFS Cargo
+
+6.
+
+La Posta Svizzera (Posta)
+
+7.
+
+Ufficio svizzero di riscossione dei canoni radiotelevisivi (Billag)
+
+Aggiornato dal n. II 2 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
