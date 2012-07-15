@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Legge federale del 6 ottobre 2000 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT)"
 short: "LSCPT"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20110101-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.1
 
 (LSCPT)
-del 6 ottobre 2000 (Stato 1° gennaio 2011)
+del 6 ottobre 2000 (Stato 16 luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 92 e 123 della Costituzione federale1;
@@ -120,15 +120,15 @@ Art. 4 a 1010
 
 2
 
-Nuovo testo giusta il n. II 14 dell'all. alla L del 19 mar. 2010 sull’organizzazione delle
+Nuovo testo giusta il n. II 14 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-Nuovo testo giusta il n. II 14 dell'all. alla L del 19 mar. 2010 sull’organizzazione delle
+Nuovo testo giusta il n. II 14 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 RS 312.0
 Introdotto dal n. 3 dell’all. alla LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883).
-Abrogato dal n. II 26 dell'all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto
+Abrogato dal n. II 26 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto
 dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Abrogati dal n. II 26 dell'all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto
+Abrogati dal n. II 26 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto
 dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 Corrispondenza postale e traffico delle telecomunicazioni. LF
@@ -287,9 +287,9 @@ d.
 
 valutazione (selezione) del traffico delle telecomunicazioni registrato;
 
-Nuovo testo giusta il n. II 26 dell'all. 1 al Codice di procedura penale del 5 ott. 2007, in
+Nuovo testo giusta il n. II 26 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in
 vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Nuovo testo giusta il n. II 26 dell'all. 1 al Codice di procedura penale del 5 ott. 2007, in
+Nuovo testo giusta il n. II 26 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in
 vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 Corrispondenza postale e traffico delle telecomunicazioni. LF
@@ -341,6 +341,9 @@ c.
 
 autorità federali e cantonali, allo scopo di trattare cause penali amministrative.
 
+2bis Il servizio fornisce al Servizio delle attività informative della Confederazione le
+informazioni di cui al capoverso 1 necessarie per l’esecuzione della legge federale
+del 21 marzo 199715 sulle misure per la salvaguardia della sicurezza interna.16
 3 Il Consiglio federale disciplina la forma delle richieste e la loro conservazione. Può
 
 consentire alle autorità di cui al capoverso 2 di accedere a elenchi non pubblici.
@@ -358,13 +361,14 @@ pure i dati d’identificazione degli utenti e quelli relativi al traffico e all
 Sono parimenti tenuti a fornire le informazioni necessarie all’attuazione della sorveglianza.
 2 Se più offerenti partecipano alla fornitura della prestazione di telecomunicazione
 da sorvegliare, il servizio incarica della sorveglianza l’offerente cui compete la
-gestione del numero o quello che può attuare la sorveglianza con il minor onere tecnico possibile. Tutti gli offerenti interessati sono tenuti a fornire all’offerente incaricato della sorveglianza i dati di cui dispongono. L’indennità di cui all’articolo 16
-capoverso 1 è corrisposta all’offerente incaricato della sorveglianza. La ripartizione
-dell’indennità tra gli interessati spetta agli offerenti.
-
 14
+15
+16
 
 RS 784.10
+RS 120
+Introdotto dal n. 7 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923)
 
 5
 
@@ -372,6 +376,9 @@ RS 784.10
 
 Misure di sorveglianza
 
+gestione del numero o quello che può attuare la sorveglianza con il minor onere tecnico possibile. Tutti gli offerenti interessati sono tenuti a fornire all’offerente incaricato della sorveglianza i dati di cui dispongono. L’indennità di cui all’articolo 16
+capoverso 1 è corrisposta all’offerente incaricato della sorveglianza. La ripartizione
+dell’indennità tra gli interessati spetta agli offerenti.
 3 Sono tenuti a conservare, per sei mesi, i dati necessari all’identificazione degli
 
 utenti come anche i dati relativi al traffico e alla fatturazione.
@@ -383,14 +390,14 @@ codificazioni da loro introdotte.
 
 dati possono essere resi accessibili al servizio anche mediante procedura di richiamo.
 5bis Durante almeno due anni dopo l’inizio della relazione commerciale con il cliente, gli offerenti devono altresì poter fornire le informazioni di cui all’articolo 14
-anche relativamente a persone che si sono allacciate alla telefonia mobile senza sottoscrivere un abbonamento.15
+anche relativamente a persone che si sono allacciate alla telefonia mobile senza sottoscrivere un abbonamento.17
 6 Il Consiglio federale disciplina i dettagli. Se necessario, può prevedere che la
 
 comunicazione sia gratuita e abbia luogo 24 ore su 24.
 7 Il fatto stesso della sorveglianza e tutte le informazioni che la concernono soggiac-
 
 ciono, nei confronti di terzi, al segreto postale e delle telecomunicazioni (art. 321ter
-CP16).
+CP18).
 8 I proprietari di reti interne alle aziende e i centralini privati debbono garantire l’ac-
 
 cesso alle persone incaricate dal servizio e rilasciare loro le necessarie informazioni.
@@ -405,15 +412,8 @@ spese.
 
 del servizio.
 
-Sezione 6: Disposizioni finali
-Art. 17
-
-Esecuzione
-
-Il Consiglio federale emana le prescrizioni esecutive.
-
-15
-16
+17
+18
 
 6
 
@@ -423,9 +423,15 @@ RS 311.0
 
 Corrispondenza postale e traffico delle telecomunicazioni. LF
 
-Art. 18
-
 780.1
+
+Sezione 6: Disposizioni finali
+Art. 17
+
+Esecuzione
+
+Il Consiglio federale emana le prescrizioni esecutive.
+Art. 18
 
 Disposizione transitoria
 
@@ -437,8 +443,8 @@ legge.
 2 I Cantoni designano le autorità competenti ai sensi dell’articolo 6 lettera d al più
 
 tardi un anno dopo l’entrata in vigore della modifica della presente legge del
-24 marzo 200617. Fintanto che tali autorità non sono designate, la sorveglianza può
-essere ordinata da un’autorità ai sensi dell’articolo 6 lettera a numero 4.18
+24 marzo 200619. Fintanto che tali autorità non sono designate, la sorveglianza può
+essere ordinata da un’autorità ai sensi dell’articolo 6 lettera a numero 4.20
 Art. 19
 
 Referendum ed entrata in vigore
@@ -446,11 +452,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200219
+Data dell’entrata in vigore: 1° gennaio 200221
 
-17
-18
 19
+20
+21
 
 RU 2007 941. Entra in vigore il 1° apr. 2007.
 Introdotto dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
@@ -467,10 +473,10 @@ Allegato
 
 Modifica del diritto vigente
 Gli atti legislativi seguenti sono modificati come segue:
-…20
+…22
 
-20
+22
 
 8
 
-Le modifiche possono essere consultate alla RU 2001 3096.
+Le mod. possono essere consultate alla RU 2001 3096.
