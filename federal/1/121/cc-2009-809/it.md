@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
 title: "Legge federale del 3 ottobre 2008 sul servizio informazioni civile (LSIC)"
 short: "LSIC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/809/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-809-20100101-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/809/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-809-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio informazioni civile
 121
 
 (LSIC)
-del 3 ottobre 2008 (Stato 1° gennaio 2010)
+del 3 ottobre 2008 (Stato 16 luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 54 capoverso 1 e 173 capoverso 2 della Costituzione federale1;
@@ -144,16 +144,20 @@ dati personali che le unità del servizio informazioni civile hanno raccolto in 
 della LMSI nell’adempimento dei loro compiti.
 Art. 7
 
-Protezione delle fonti
+Protezione delle fonti, indennità e ricompense6
 
-Il Consiglio federale disciplina la protezione delle fonti tenendo conto delle esigenze
-di protezione delle singole fonti. Vanno in ogni caso protette le persone che sono
-esposte a pericolo a causa della loro attività informativa sull’estero.
+1 Il Consiglio federale disciplina la protezione delle fonti tenendo conto delle esi-
+
+genze di protezione delle singole fonti. Vanno in ogni caso protette le persone che
+sono esposte a pericolo a causa della loro attività informativa sull’estero.
+2 Alle indennità e ricompense versate agli informatori per la raccolta di informazioni
+
+di cui all’articolo 1 lettera a si applica l’articolo 14a capoversi 2 e 3 LMSI7.8
 Art. 8
 
 Controllo
 
-Gli articoli 25 e 26 capoversi 1 e 2 LMSI6 sono applicabili a tutte le unità del servizio informazioni civile.
+Gli articoli 25 e 26 capoversi 1 e 2 LMSI9 sono applicabili a tutte le unità del servizio informazioni civile.
 Art. 9
 
 Modifica del diritto vigente
@@ -166,19 +170,23 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2010
-Le seguenti modifiche (n. 1 dell’allegato qui appresso), non sono messe in vigore:
-a. sostituzione di un’espressione;
-b. articolo 5 capoversi 2 e 3;
-c. articolo 7 capoverso 1.7
+Data dell’entrata in vigore: 1° gennaio 201010
 
 5
 6
 7
+8
+9
+10
 
 RS 120
+Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
 RS 120
-DCF del 4 dic. 2009 (RU 2009 6568)
+Introdotto dal n. 1 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+RS 120
+DCF del 4 dic. 2009
 
 3
 
@@ -191,26 +199,10 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
+...11
 
-1. Legge federale del 21 marzo 19978 sulle misure per la salvaguardia
-della sicurezza interna
-Sostituzione di un’espressione
-...
-Art. 5 cpv. 2 e 3
-...
-Art. 7 cpv. 1
-...
-Art. 17 cpv. 7
-Abrogato
-
-2. Legge militare del 3 febbraio 19959
-Art. 99 cpv. 1, 2bis, 3 lett. c, 4 e 5
-…
-
-8
-9
+11
 
 4
 
-RS 120
-RS 510.10
+Le mod. possono essere consultate alla RU 2009 6565.
