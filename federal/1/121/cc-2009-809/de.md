@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
 title: "Bundesgesetz vom 3. Oktober 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes (ZNDG)"
 short: "ZNDG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/809/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-809-20100101-de-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/809/20120716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-809-20120716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des zivilen Nachrichtendienstes
 121
 
 (ZNDG)
-vom 3. Oktober 2008 (Stand am 1. Januar 2010)
+vom 3. Oktober 2008 (Stand am 16. Juli 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 54 Absatz 1 und 173 Absatz 2 der Bundesverfassung1,
@@ -152,16 +152,21 @@ Für die Bearbeitung und für die Weitergabe von Personendaten, welche die Diens
 das BWIS5 beschafft haben, sind die Vorschriften des BWIS anwendbar.
 Art. 7
 
-Quellenschutz
+Quellenschutz, Entschädigungen und Prämien6
 
-Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der
+1 Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der
+
 verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das
-Ausland gefährdet sind, sind in jedem Fall zu schützen.
+Ausland gefährdet sind, sind in jedem Fall zu schützen.7
+2 Entschädigungen und Prämien von Informantinnen und Informanten im Zusam-
+
+menhang mit der Informationsbeschaffung nach Artikel 1 Buchstabe a richten sich
+nach Artikel 14a Absätze 2 und 3 BWIS8.
 Art. 8
 
 Kontrolle
 
-Die Bestimmungen der Artikel 25 sowie 26 Absätze 1 und 2 BWIS6 sind auf alle
+Die Bestimmungen der Artikel 25 sowie 26 Absätze 1 und 2 BWIS9 sind auf alle
 zivilen Dienststellen anwendbar, die nachrichtendienstliche Aufgaben erfüllen.
 Art. 9
 
@@ -175,19 +180,23 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2010
-Folgende Änderungen gemäss Anhang Ziffer 1 werden nicht in Kraft gesetzt:
-a. Ersatz eines Ausdrucks;
-b. Artikel 5 Absätze 2 und 3;
-c. Artikel 7 Absatz 1.7
+Datum des Inkrafttretens: 1. Januar 201010
 
 5
 6
 7
+8
+9
+10
 
 SR 120
+Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Eingefügt durch Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
 SR 120
-BRB vom 4. Dez. 2009 (AS 2009 6568).
+SR 120
+BRB vom 4. Dez. 2009
 
 3
 
@@ -200,29 +209,10 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+...11
 
-1. Bundesgesetz vom 21. März 19978 über Massnahmen
-zur Wahrung der inneren Sicherheit
-Ersatz eines Ausdrucks
-...
-Art. 5 Abs. 2 und 3
-2 ...
-3 Aufgehoben
-
-Art. 7 Abs. 1
-1 ...
-
-Art. 17 Abs. 7
-Aufgehoben
-
-2. Militärgesetz vom 3. Februar 19959
-Art. 99 Abs. 1, 2bis, 3 Bst. c, 4 und 5
-…
-
-8
-9
+11
 
 4
 
-SR 120
-SR 510.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2009 6565 konsultiert werden.
