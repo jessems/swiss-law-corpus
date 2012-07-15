@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120705/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120705-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 5 luglio 2012)
+del 16 maggio 2007 (Stato 16 luglio 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -219,7 +219,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 497/2012, GU L 152 del 13.6.2012, pag. 1.
+n. 546/2012, GU L 165 del 26.6.2012, pag. 25.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -261,8 +261,8 @@ del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011 (RU 2011 4597), del 10 nov. 20
 n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 28
 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del 26 apr. 2012
 (RU 2012 2413), del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469),
-del 27 giu. 2012 (RU 2012 3795) e del 4 lug. 2012, in vigore dal 5 lug. 2012
-(RU 2012 3801).
+del 27 giu. 2012 (RU 2012 3795), del 4 lug. 2012(RU 2012 3801) e del 2 lug. 2012, in
+vigore dal 16 lug. 2012 (RU 2012 3803).
 
 916.443.106
 
@@ -809,7 +809,7 @@ Categoria
 Testo normativo dell’UE
 
 1. artiodattili, perissodattili
-(senza equidae) e proboscidati; carni fresche di animali
+(senza equidae) e proboscidati, carni fresche di animali
 dell’ordine artiodattili,
 perissodattili, proboscidati e
 della famiglia equidae; api e
@@ -819,8 +819,8 @@ Direttiva 2004/68/CE del Consiglio, del 26 aprile 2004, che
 stabilisce norme di polizia sanitaria per le importazioni e il
 transito nella Comunità di determinati ungulati vivi, che
 modifica le direttive 90/426/CEE e 92/65/CEE e che abroga
-la direttiva 72/462/CEE, versione della GU L 139 del
-30.4.2004, pag. 321, GU L 226 del 25.6.2004, pag. 128;
+la direttiva 72/462/CEE, GU L 139 del 30.4.2004, pag. 321,
+rettificata nella GU L 226 del 25.6.2004, pag. 128;
 modificata in ultimo dalla decisione di esecuzione
 2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
 Regolamento (UE) n. 206/2010 della Commissione, del
@@ -828,7 +828,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 497/2012, GU L 152 del 13.6.2012, pag. 1.
+n. 546/2012, GU L 165 del 26.6.2012, pag. 25.
 Regolamento (CE) n. 999/2001 del Parlamento europeo e del
 Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie
 spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
