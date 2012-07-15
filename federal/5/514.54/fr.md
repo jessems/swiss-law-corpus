@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Loi fédérale du 20 juin 1997 sur les armes, les accessoires d'armes et les munitions (Loi sur les armes, LArm)"
 short: "LArm"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20101201-fr-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20120716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les armes, les accessoires d’armes et les munitions
 (Loi sur les armes, LArm)
-du 20 juin 1997 (Etat le 1er décembre 2010)
+du 20 juin 1997 (Etat le 16 juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 107, al. 1, et 118, al. 2, let. a, de la Constitution1,2
@@ -54,9 +54,9 @@ Art. 25
 
 Champ d’application
 
-1 La présente loi ne s’applique ni à l’armée, ni aux administrations militaires, ni aux
+1 La présente loi ne s’applique ni à l’armée, ni au Service de renseignement de la
 
-autorités douanières et policières.
+Confédération, ni aux autorités douanières et policières. Elle ne s’applique pas non
 
 RO 1998 2535
 1
@@ -79,6 +79,8 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12
 
 Equipement
 
+plus aux administrations militaires, sauf dans les cas visés aux art. 32abis, 32c et
+32j.6
 2 Les armes anciennes sont régies uniquement par les art. 27 et 28 et par les disposi-
 
 tions pénales pertinentes de la présente loi. Par armes anciennes, on entend les armes
@@ -93,7 +95,7 @@ Droit d’acquérir, de posséder et de porter des armes
 
 Le droit d’acquérir, de posséder et de porter des armes est garanti dans le cadre de la
 présente loi.
-Art. 46
+Art. 47
 
 Définitions
 
@@ -107,10 +109,9 @@ objets susceptibles d’être transformés en de tels engins (armes à feu);
 
 b.
 
-les engins conçus pour porter durablement atteinte à la santé de l’être
-humain par pulvérisation ou par vaporisation de substances;
+les engins conçus pour porter durablement atteinte à la santé de l’être humain par pulvérisation ou par vaporisation de substances;
 
-c.7 les couteaux dont la lame est libérée par un mécanisme d’ouverture automatique pouvant être actionné d’une seule main, les couteaux papillon, les couteaux à lancer et les poignards à lame symétrique;
+c.8 les couteaux dont la lame est libérée par un mécanisme d’ouverture automatique pouvant être actionné d’une seule main, les couteaux papillon, les couteaux à lancer et les poignards à lame symétrique;
 d.
 
 les engins conçus pour blesser des êtres humains, notamment les coups de
@@ -133,20 +134,14 @@ g.
 les armes factices, les armes d’alarme et les armes soft air, lorsqu’elles peuvent être confondues avec de véritables armes à feu du fait de leur apparence.
 
 2 Par accessoires d’armes, on entend:
-
 6
 7
+8
 
 2
 
-a.
-
-les silencieux et leurs composants spécialement conçus;
-
-b.
-
-les dispositifs de visée laser ou de visée nocturne et leurs composants spécialement conçus;
-
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
+16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre
@@ -157,6 +152,14 @@ FF 2009 3181).
 
 Loi sur les armes
 
+a.
+
+les silencieux et leurs composants spécialement conçus;
+
+b.
+
+les dispositifs de visée laser ou de visée nocturne et leurs composants spécialement conçus;
+
 c.
 
 les lance-grenades conçus pour servir de dispositif d’appoint à une arme à
@@ -164,9 +167,8 @@ feu.
 
 2bis Par Etat Schengen, on entend un Etat lié par un des accords d’association à
 
-Schengen. Les accords d’association à Schengen sont mentionnés en annexe.8
+Schengen. Les accords d’association à Schengen sont mentionnés en annexe.9
 3 Le Conseil fédéral détermine les objets qu’il y a lieu de considérer comme des
-
 éléments essentiels ou comme des composants spécialement conçus d’armes ou
 d’accessoires d’armes en vertu de la présente loi.
 4 Le Conseil fédéral détermine les armes à air comprimé, les armes au CO , les
@@ -187,7 +189,7 @@ Section 2
 
 Interdictions et restrictions de portée générale
 
-Art. 59
+Art. 510
 
 Interdictions applicables aux armes, aux éléments essentiels d’armes,
 aux composants d’armes spécialement conçus ainsi qu’aux
@@ -198,8 +200,8 @@ accessoires d’armes
 interdits l’aliénation, l’acquisition, le courtage pour des destinataires en
 Suisse et l’introduction sur le territoire suisse:
 
-8
 9
+10
 
 a.
 
@@ -209,8 +211,7 @@ spécialement conçus de ces armes;
 
 b.
 
-de lanceurs militaires de munitions, de projectiles ou de missiles à effet
-explosif et d’éléments essentiels de ces lanceurs;
+de lanceurs militaires de munitions, de projectiles ou de missiles à effet explosif et d’éléments essentiels de ces lanceurs;
 
 c.
 
@@ -223,15 +224,6 @@ des engins visés à l’art. 4, al. 1, let. d, à l’exception des matraques;
 e.
 
 des appareils à électrochocs visés à l’art. 4, al. 1, let. e;
-
-f.
-
-d’armes imitant un objet d’usage courant et d’éléments essentiels de ces armes;
-
-g.
-
-d’accessoires d’armes.
-
 Introduit par le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre de l’acquis
 de Schengen), en vigueur depuis le 28 juillet 2010 (RO 2010 2823; FF 2009 3181).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
@@ -243,12 +235,19 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12
 
 Equipement
 
+f.
+
+d’armes imitant un objet d’usage courant et d’éléments essentiels de ces armes;
+
+g.
+
+d’accessoires d’armes.
+
 2 Est interdite la possession:
 
 a.
 
-d’armes à feu automatiques, des lanceurs visés à l’al. 1, let. b, et des éléments essentiels ainsi que des composants spécialement conçus de ces
-armes;
+d’armes à feu automatiques, des lanceurs visés à l’al. 1, let. b, et des éléments essentiels ainsi que des composants spécialement conçus de ces armes;
 
 b.
 
@@ -283,7 +282,7 @@ des objets visés à l’al. 1 sur le territoire suisse.
 6 Les armes à feu automatiques d’ordonnance suisses transformées en armes à feu
 
 semi-automatiques ne sont pas assimilées aux armes visées à l’al. 1, let. a.
-Art. 610
+Art. 611
 
 Interdictions et restrictions applicables à certaines munitions
 
@@ -296,24 +295,21 @@ blessures graves.
 2 Les munitions et les éléments de munitions utilisés lors de manifestations de tir
 
 ordinaires ou pour la chasse font exception à cette règle.
-Art. 6a11
+Art. 6a12
 
 Dévolution successorale
 
 1 Toute personne qui acquiert par dévolution successorale des armes, des éléments
 
 essentiels d’armes, des composants d’armes spécialement conçus ou des accessoires
-d’armes soumis à une interdiction relevant de l’art. 5, al. 1, doit demander une
-autorisation exceptionnelle dans les six mois.
-
-10
 11
+12
 
 4
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin
 (RO 2008 447; FF 2004 5593). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en
 vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
@@ -322,6 +318,8 @@ vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 
 Loi sur les armes
 
+d’armes soumis à une interdiction relevant de l’art. 5, al. 1, doit demander une
+autorisation exceptionnelle dans les six mois.
 2 Une autorisation exceptionnelle ne peut être délivrée à un ressortissant étranger
 
 domicilié en Suisse non titulaire d’un permis d’établissement pour l’acquisition
@@ -329,7 +327,7 @@ d’une arme, d’un élément essentiel d’arme, d’un composant d’arme sp�
 conçu ou d’un accessoire d’arme relevant de l’art. 5, al. 1, que si cette personne
 présente une attestation officielle de son pays d’origine l’habilitant à acquérir un tel
 objet.
-Art. 6b12
+Art. 6b13
 
 Attestation officielle
 
@@ -337,11 +335,11 @@ Attestation officielle
 
 l’étranger pour l’acquisition d’une arme, d’un élément essentiel d’arme, d’un composant d’arme spécialement conçu ou d’un accessoire d’arme relevant de l’art. 5,
 al. 1, que si cette personne présente une attestation officielle de son Etat de domicile
-l’habilitant à acquérir un tel objet. 13
+l’habilitant à acquérir un tel objet.14
 2 En cas de doute sur l’authenticité de l’attestation ou d’impossibilité d’obtenir cette
 
 dernière, le canton transmet le dossier à l’office central. Celui-ci contrôle l’attestation ou l’octroie le cas échéant.
-Art. 714
+Art. 715
 
 Interdiction applicable aux ressortissants de certains Etats
 
@@ -359,25 +357,23 @@ afin de tenir compte des décisions de la communauté internationale ou des
 principes relevant de la politique extérieure de la Suisse.
 
 2 Les cantons peuvent autoriser exceptionnellement les personnes visées à l’al. 1 qui
-prennent part à des parties de chasse ou à des manifestations sportives, ou qui
-accomplissent des tâches de protection de personnes ou de biens, à acquérir, posséder ou porter des armes ou à tirer.
+prennent part à des parties de chasse ou à des manifestations sportives, ou qui accomplissent des tâches de protection de personnes ou de biens, à acquérir, posséder
+ou porter des armes ou à tirer.
 
-Art. 7a15
+Art. 7a16
 
 Exécution
 
 1 Les personnes qui font l’objet d’une interdiction relevant de l’art. 7, al. 1, sont
 
 tenues de déclarer à l’autorité compétente de leur canton de domicile, dans les deux
-mois qui suivent l’entrée en vigueur de cette interdiction, les armes, les éléments
-
-12
-
 13
+
 14
 15
+16
 
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
@@ -393,6 +389,7 @@ Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2
 
 Equipement
 
+mois qui suivent l’entrée en vigueur de cette interdiction, les armes, les éléments
 essentiels d’armes, les composants d’armes spécialement conçus, les accessoires
 d’armes, les munitions et les éléments de munitions sur lesquels porte l’interdiction.
 2 Elles peuvent déposer une demande d’autorisation exceptionnelle dans un délai de
@@ -403,7 +400,7 @@ six mois à compter de la date d’entrée en vigueur de l’interdiction. Si el
 
 vent être aliénés à une personne ayant le droit de les posséder dans les quatre mois
 qui suivent ce rejet, sous peine d’être mis sous séquestre.
-Art. 7b16
+Art. 7b17
 
 Formes d’offre prohibées
 
@@ -418,41 +415,41 @@ personnes dûment annoncées qui proposent ces objets lors de bourses d’armes
 publiques autorisées par les autorités compétentes font exception à cette règle.
 
 Chapitre 2
-Acquisition et possession d’armes et d’éléments essentiels d’armes17
+Acquisition et possession d’armes et d’éléments essentiels d’armes18
 Section 1
-Acquisition d’armes et d’éléments essentiels d’armes18
+Acquisition d’armes et d’éléments essentiels d’armes19
 Art. 8
 
-Obligation d’être titulaire d’un permis d’acquisition d’armes19
+Obligation d’être titulaire d’un permis d’acquisition d’armes20
 
 1 Toute personne qui acquiert une arme ou un élément essentiel d’arme doit être
 
-titulaire d’un permis d’acquisition d’armes. 20
+titulaire d’un permis d’acquisition d’armes.21
 
-16
 17
-
 18
 
 19
 
 20
 
+21
+
 6
 
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d) ; FF 2006 2643.
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 
 514.54
@@ -460,7 +457,7 @@ en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593
 Loi sur les armes
 
 1bis Toute personne qui demande un permis d’acquisition pour une arme à feu dans
-un but autre que le sport, la chasse ou une collection doit motiver sa demande. 21
+un but autre que le sport, la chasse ou une collection doit motiver sa demande.22
 2 Aucun permis d’acquisition d’armes n’est délivré aux personnes:
 
 a.
@@ -484,10 +481,10 @@ tant que l’inscription n’est pas radiée.
 2bis Toute personne qui acquiert une arme à feu ou un élément essentiel d’arme
 par dévolution successorale doit demander un permis d’acquisition d’armes dans les
 six mois, sauf si, pendant ce délai, elle aliène l’objet en question à une personne
-autorisée. 22
-3 à 5 ... 23
+autorisée.23
+3 à 5 …24
 
-Art. 924
+Art. 925
 
 Compétence
 
@@ -497,9 +494,9 @@ domicile ou, pour les personnes domiciliées à l’étranger, par l’autorité
 du canton dans lequel l’arme est acquise.
 2 L’autorité compétente requiert préalablement l’avis de l’autorité cantonale visée à
 l’art. 6 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien
-de la sûreté intérieure25.
+de la sûreté intérieure26.
 
-Art. 9a26
+Art. 9a27
 
 Attestation officielle
 
@@ -507,29 +504,29 @@ Attestation officielle
 
 compétente une attestation officielle de leur Etat de domicile les autorisant à acquérir une arme ou un élément essentiel d’arme.
 
-21
-
 22
 
 23
 
 24
+
 25
 26
+27
 
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
-Abrogés par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Abrogés par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, avec effet
 au 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 RS 120
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 
@@ -542,11 +539,11 @@ Equipement
 1bis Les ressortissants étrangers domiciliés en Suisse non titulaires d’un permis
 d’établissement doivent présenter à l’autorité cantonale compétente une attestation
 officielle de leur pays d’origine les habilitant à acquérir une arme ou un élément
-essentiel d’arme. 27
+essentiel d’arme.28
 2 En cas de doute sur l’authenticité de l’attestation ou d’impossibilité d’obtenir cette
 
 dernière, le canton transmet le dossier à l’office central. Celui-ci contrôle l’attestation ou l’octroie le cas échéant.
-Art. 9b28
+Art. 9b29
 
 Validité du permis d’acquisition d’armes
 
@@ -559,13 +556,13 @@ essentiels d’une arme légalement acquise, d’acquisition de plusieurs armes 
 3 Le permis d’acquisition d’armes est valable six mois. L’autorité compétente peut
 
 prolonger la validité de trois mois au plus.
-Art. 9c29
+Art. 9c30
 
 Devoir d’annoncer de l’aliénateur
 
 Toute personne qui aliène une arme ou un élément essentiel d’arme doit, dans les
 30 jours qui suivent la conclusion du contrat, fournir une copie du permis d’acquisition d’armes de l’acquéreur à l’autorité désignée à l’art. 9.
-Art. 1030
+Art. 1031
 
 Exceptions à l’obligation d’être titulaire d’un permis d’acquisition
 d’armes
@@ -575,12 +572,12 @@ d’armes
 permis d’acquisition d’armes:
 a.
 
-27
 28
-
 29
 
 30
+
+31
 
 8
 
@@ -589,14 +586,14 @@ coup se chargeant par la bouche;
 
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 
 514.54
@@ -606,7 +603,7 @@ Loi sur les armes
 b.
 
 les fusils à répétition manuelle désignés par le Conseil fédéral, utilisés habituellement pour le tir hors du service et le tir sportif organisés par les sociétés de tir reconnues au sens de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire31 ainsi que pour la chasse à l’intérieur du pays;
+l’administration militaire32 ainsi que pour la chasse à l’intérieur du pays;
 
 c.
 
@@ -621,14 +618,14 @@ feu du fait de leur apparence;
 e.
 
 les armes factices, armes d’alarme et armes soft air lorsqu’elles peuvent être
-confondues avec de véritables armes à feu du fait de leur apparence. 32
+confondues avec de véritables armes à feu du fait de leur apparence. 33
 
 2 Le
 
 Conseil fédéral peut prévoir d’autres exceptions ou restreindre le champ
 d’application de l’al. 1 pour les ressortissants étrangers non titulaires d’un permis
 d’établissement en Suisse.
-Art. 10a33
+Art. 10a34
 
 Vérification par l’aliénateur
 
@@ -642,8 +639,8 @@ en droit d’admettre, au vu des circonstances, qu’aucun des motifs d’exclus
 4 L’aliénateur peut s’enquérir auprès de l’autorité compétente du canton de domicile
 
 de l’acquéreur de l’existence de motifs s’opposant à l’acquisition. Il doit disposer
-pour ce faire de l’accord écrit de l’acquéreur. 34
-Art. 1135
+pour ce faire de l’accord écrit de l’acquéreur.35
+Art. 1136
 
 Contrat écrit
 
@@ -652,23 +649,23 @@ Contrat écrit
 permis d’acquisition d’armes (art. 10) doit être consignée dans un contrat écrit. Ce
 contrat doit être conservé par chaque partie pendant au moins dix ans.
 
-31
 32
 33
-
 34
+
 35
+36
 
 RS 510.10
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 
 9
@@ -689,34 +686,34 @@ b.
 le nom, les prénoms, la date de naissance, l’adresse ainsi que la signature de
 la personne qui acquiert l’arme ou l’élément essentiel d’arme;
 
-c. 36 le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi
+c.37 le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi
 que la date et le lieu de l’aliénation;
-d. 37 la nature et le numéro de la pièce de légitimation officielle de la personne
+d.38 la nature et le numéro de la pièce de légitimation officielle de la personne
 qui acquiert l’arme ou l’élément essentiel d’arme;
-e. 38 en cas d’aliénation d’armes à feu, les informations sur le traitement de données personnelles en relation avec le contrat, selon les dispositions fédérales
+e.39 en cas d’aliénation d’armes à feu, les informations sur le traitement de données personnelles en relation avec le contrat, selon les dispositions fédérales
 ou cantonales de protection des données.
-3 En cas d’aliénation d’une arme à feu relevant de l’art. 10, al. 1 et 339, l’aliénateur
+3 En cas d’aliénation d’une arme à feu relevant de l’art. 10, al. 1 et 340, l’aliénateur
 
 doit fournir, dans les 30 jours qui suivent la conclusion du contrat, une copie de
 celui-ci au service d’enregistrement (art. 31b). Les cantons peuvent prévoir d’autres
-formes de communication appropriées. 40
+formes de communication appropriées.41
 4 Toute personne qui acquiert par dévolution successorale une arme à feu ou un
 
 élément essentiel d’arme relevant de l’art. 10 doit transmettre au service d’enregistrement les indications mentionnées à l’al. 2, let. a à d, dans les six mois qui
 suivent la dévolution successorale, sauf si, pendant ce délai, elle cède l’objet en
-question à une personne ayant le droit de la posséder. 41
+question à une personne ayant le droit de la posséder.42
 5 Le service de communication du canton de domicile de l’acquéreur ou, pour les
 
 personnes domiciliées à l’étranger, celui du canton dans lequel l’arme a été acquise
 est compétent.
 
-36
 37
 38
-
 39
+
 40
 41
+42
 
 10
 
@@ -724,11 +721,11 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Introduite par le ch. I de la LF du 22 juin 2007 (RO 2008 5499 5405 art. 2 let. d;
+Introduite par le ch. I de la LF du 22 juin 2007 (RO 2008 5499 art. 2 let. d;
 FF 2006 2643). Nouvelle teneur selon le ch. 6 de la LF du 19 mars 2010 portant mise en
 œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère
 personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale,
-en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3417; FF 2009 6091).
 Actuellement art. 10 al. 1 et 2.
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
@@ -739,7 +736,7 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12
 
 Loi sur les armes
 
-Art. 11a42
+Art. 11a43
 
 Prêt d’armes de sport à des mineurs
 
@@ -755,19 +752,19 @@ l’arme à la disposition du mineur.
 3 Le Conseil fédéral règle les modalités.
 
 Section 2
-Possession d’armes et d’éléments essentiels d’armes43
-Art. 1244
+Possession d’armes et d’éléments essentiels d’armes44
+Art. 1245
 
 Conditions
 
 Toute personne ayant acquis légalement une arme, un élément essentiel d’arme, un
 composant d’arme spécialement conçu ou un accessoire d’arme est autorisée à
 posséder l’objet ainsi acquis.
-Art. 13 et 1445
+Art. 13 et 1446
 
 Chapitre 3
-Acquisition et possession de munitions et d’éléments de munitions46
-Art. 1547
+Acquisition et possession de munitions et d’éléments de munitions47
+Art. 1548
 
 Acquisition de munitions et d’éléments de munitions
 
@@ -775,31 +772,31 @@ Acquisition de munitions et d’éléments de munitions
 
 et des éléments de munitions pour cette arme.
 
-42
 43
-
 44
-45
 
+45
 46
 
 47
 
+48
+
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Abrogés par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Abrogés par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, avec effet
 au 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 
 11
@@ -817,13 +814,13 @@ Acquisition lors de manifestations de tir
 
 1 Toute personne qui participe à des manifestations de tir organisées par des sociétés
 
-de tir peut acquérir librement les munitions nécessaires. La société de tir organisatrice exerce un contrôle approprié sur la remise des munitions. 48
+de tir peut acquérir librement les munitions nécessaires. La société de tir organisatrice exerce un contrôle approprié sur la remise des munitions.49
 2 Les personnes qui n’ont pas 18 ans révolus peuvent acquérir librement des muni-
 
 tions, à condition de les tirer immédiatement et sous contrôle.
 3 Les dispositions concernant le tir hors du service sont réservées.
 
-Art. 16a49
+Art. 16a50
 
 Autorisation de possession
 
@@ -836,7 +833,7 @@ Section 1
 Commerce d’armes et fabrication d’armes
 Commerce d’armes
 
-Art. 1750
+Art. 1751
 1 Toute personne qui, à titre professionnel, acquiert, offre ou remet à des tiers des
 
 armes, des éléments essentiels d’armes, des composants d’armes spécialement
@@ -844,11 +841,11 @@ conçus, des accessoires d’armes, des munitions ou des éléments de munitions
 fait le courtage, doit être titulaire d’une patente de commerce d’armes.
 2 Une patente de commerce d’armes est délivrée à toute personne:
 
-48
-
 49
 
 50
+
+51
 
 12
 
@@ -873,9 +870,9 @@ des accessoires d’armes, des munitions et des éléments de munitions peuvent
 être conservés en toute sécurité;
 
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
@@ -914,14 +911,14 @@ Section 2
 
 Fabrication d’armes
 
-Art. 1851
+Art. 1852
 
 Fabrication, réparation et transformation à titre professionnel
 
 Toute personne qui effectue l’une des opérations suivantes à titre professionnel doit
 être titulaire d’une patente de commerce d’armes:
 
-51
+52
 
 a.
 
@@ -941,14 +938,14 @@ composants spécialement conçus de ces armes, ainsi que d’accessoires
 d’armes, de munitions ou d’éléments de munitions.
 
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
 13
 
 514.54
-Art. 18a52
+Art. 18a53
 
 Equipement
 
@@ -958,7 +955,7 @@ Marquage des armes à feu
 
 marquer chacun de ces objets de manière distincte à des fins d’identification et de
 traçabilité. Pour les armes à feu assemblées, le marquage d’un élément essentiel
-suffit. 53
+suffit.54
 2 Une marque distincte doit être apposée sur chaque arme à feu, élément essentiel
 
 d’arme à feu et accessoire d’arme à feu introduit sur le territoire suisse.
@@ -968,7 +965,7 @@ sans recours à des moyens mécaniques.
 4 Le Conseil fédéral peut prévoir que des armes à feu non marquées pourront être
 
 introduites sur le territoire suisse pour une durée maximale d’un an.
-Art. 18b54
+Art. 18b55
 
 Marquage des munitions
 
@@ -980,7 +977,7 @@ d’emballage de munitions à des fins d’identification et de traçabilité.
 2 Une marque doit être apposée sur chacune des plus petites unités d’emballage de
 
 munitions introduites sur le territoire suisse.
-Art. 1955
+Art. 1956
 
 Fabrication et transformation à titre non professionnel
 
@@ -988,39 +985,39 @@ Fabrication et transformation à titre non professionnel
 
 tiels d’armes, des composants d’armes spécialement conçus, des accessoires
 d’armes, des munitions ou des éléments de munitions et de transformer à titre non
-professionnel des armes en armes visées à l’art. 5, al. 1. 56
+professionnel des armes en armes visées à l’art. 5, al. 1.57
 2 Les cantons peuvent autoriser des exceptions. Le Conseil fédéral précise les condi-
 
 tions d’octroi d’une autorisation exceptionnelle.
 3 La recharge de munitions destinées à un usage personnel est autorisée.
-
-52
 
 53
 
 54
 
 55
+
 56
+57
 
 14
 
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin
 (RO 2008 447; FF 2004 5593). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en
 vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -1028,7 +1025,7 @@ oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise d
 
 Loi sur les armes
 
-Art. 2057
+Art. 2058
 
 Modifications interdites
 
@@ -1044,7 +1041,7 @@ Section 3
 
 Inventaire comptable et obligation de renseigner
 
-Art. 2158
+Art. 2159
 
 Inventaire comptable
 
@@ -1082,13 +1079,13 @@ Obligation de renseigner
 Le titulaire d’une patente de commerce d’armes et son personnel sont tenus de fournir aux autorités de surveillance tous les renseignements nécessaires à un contrôle
 approprié.
 
-57
 58
+59
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -1100,9 +1097,9 @@ Equipement
 
 Chapitre 5
 
-Opérations avec l’étranger59
+Opérations avec l’étranger60
 
-Art. 22a60
+Art. 22a61
 
 Exportation, transit, courtage et commerce
 
@@ -1119,9 +1116,9 @@ b.
 
 par la législation sur le contrôle des biens si les biens ne sont pas aussi soumis à la législation sur le matériel de guerre.
 
-2 Les art. 22b, 23, 25a et 25b sont réservés. 61
+2 Les art. 22b, 23, 25a et 25b sont réservés.62
 
-Art. 22b62
+Art. 22b63
 
 Document de suivi
 
@@ -1145,13 +1142,13 @@ exporter, ainsi que les données nécessaires à l’identification des personne
 des Etats concernés par l’exportation des armes à feu, des éléments essentiels
 d’armes à feu ou des munitions.
 
-59
-
 60
 
 61
 
 62
+
+63
 
 16
 
@@ -1163,9 +1160,9 @@ Introduit par le ch. I 1 de la LF du 22 juin 2001 relative à la coordination de
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
 vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 Nouvelle teneur selon l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise
-en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e); FF 2004 5593).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin
 (RO 2008 447; FF 2004 5593). Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009
 (Adaptation de la mise en œuvre de l’acquis de Schengen), en vigueur depuis le
@@ -1175,7 +1172,7 @@ des accords bilatéraux d’association à l’Espace Schengen et à l’Espace 
 
 Loi sur les armes
 
-Art. 22c63
+Art. 22c64
 
 Contrôle du document par l’Administration fédérale
 des douanes
@@ -1183,16 +1180,16 @@ des douanes
 L’Administration fédérale des douanes vérifie par sondage si les informations figurant dans le document de suivi correspondent aux armes à feu destinées à l’exportation, à leurs éléments essentiels ou aux munitions.
 Art. 23
 
-Obligation de déclarer64
+Obligation de déclarer65
 
 1 Les armes, les éléments essentiels d’armes, les composants d’armes spécialement
 
 conçus, les accessoires d’armes, les munitions et les éléments de munitions doivent
 être annoncés, lors de leur introduction sur le territoire suisse, conformément aux
-dispositions de la loi fédérale du 18 mars 2005 sur les douanes65.66
+dispositions de la loi fédérale du 18 mars 2005 sur les douanes66.67
 2 Le Conseil fédéral fixe les dérogations.
 
-Art. 2467
+Art. 2468
 
 Introduction sur le territoire suisse à titre professionnel
 
@@ -1210,7 +1207,7 @@ risation pour l’introduction de couteaux sur le territoire suisse à titre pro
 patente sur les armes, les éléments essentiels d’armes, les composants d’armes
 spécialement conçus, les munitions et les éléments de munitions qui sont introduits
 sur le territoire suisse.
-Art. 24a68
+Art. 24a69
 
 Autorisation unique
 
@@ -1218,15 +1215,15 @@ Autorisation unique
 
 son unique d’armes, d’éléments essentiels d’armes, de munitions ou d’éléments de
 munitions doit être titulaire d’une autorisation unique; les objets doivent être désignés précisément.
-63
-
 64
+
 65
 66
 67
 68
+69
 
-Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
@@ -1250,7 +1247,7 @@ Equipement
 
 rapport avec l’activité visée à l’al. 1 pendant un an, il peut demander que cette
 autorisation soit transformée en autorisation générale au sens des art. 24b ou 24c.
-Art. 24b69
+Art. 24b70
 
 Autorisation générale pour les armes autres que des armes à feu
 
@@ -1258,17 +1255,17 @@ Toute personne qui, à titre professionnel, introduit régulièrement sur le ter
 suisse des armes autres que des armes à feu ou des munitions et des éléments de
 munitions doit être titulaire d’une autorisation générale pour l’introduction d’armes
 autres que des armes à feu.
-Art. 24c70
+Art. 24c71
 
 Autorisation générale pour les armes, les éléments essentiels d’armes
-et les munitions71
+et les munitions72
 
 Toute personne qui, à titre professionnel, introduit régulièrement sur le territoire
 suisse des armes, des éléments essentiels d’armes, des munitions ou des éléments de
 munitions doit être titulaire d’une autorisation générale pour l’importation d’armes,
 d’éléments essentiels d’armes, de composants d’armes spécialement conçus et de
 munitions.
-Art. 2572
+Art. 2573
 
 Introduction sur le territoire suisse à titre non professionnel
 
@@ -1278,18 +1275,18 @@ armes, des éléments essentiels d’armes, des munitions ou des éléments de m
 doit être titulaire d’une autorisation. Celle-ci est délivrée si le requérant est autorisé à
 acquérir un tel objet.
 2 L’autorisation est délivrée par l’office central, qui en limite la durée de validité.
-Elle permet l’introduction simultanée sur le territoire suisse de trois armes ou éléments essentiels d’armes au plus.73
+Elle permet l’introduction simultanée sur le territoire suisse de trois armes ou éléments essentiels d’armes au plus.74
 2bis Le Conseil fédéral définit sous quelle forme la demande d’autorisation doit être
 
-déposée et quelles annexes elle doit comporter; il fixe la durée de validité de l’autorisation. 74
+déposée et quelles annexes elle doit comporter; il fixe la durée de validité de l’autorisation.75
 
-69
 70
 71
 72
 73
-
 74
+
+75
 
 18
 
@@ -1312,26 +1309,25 @@ Loi sur les armes
 
 3 Le Conseil fédéral peut prévoir des exceptions à l’obligation de détenir une autori-
 
-sation pour l’introduction provisoire d’armes autres que des armes à feu sur le territoire suisse. 75
+sation pour l’introduction provisoire d’armes autres que des armes à feu sur le territoire suisse.76
 4 L’office central informe l’autorité compétente du canton de domicile du titulaire de
 
 l’autorisation sur les armes, les éléments essentiels d’armes, les composants d’armes
 spécialement conçus, les munitions et les éléments de munitions introduits à titre
 non professionnel sur le territoire suisse.
-Art. 25a76
+Art. 25a77
 
-Introduction provisoire d’armes à feu dans le trafic des voyageurs77
+Introduction provisoire d’armes à feu dans le trafic des voyageurs78
 
 1 Toute personne qui, dans le trafic des voyageurs, introduit provisoirement sur le
 
 territoire suisse des armes à feu et les munitions correspondantes doit être titulaire de
 l’autorisation visée à l’art. 25. Celle-ci est délivrée pour un an au plus et pour un ou
 plusieurs voyages. L’autorisation peut être prolongée plusieurs fois d’un an au
-plus.78
+plus.79
 2 Une autorisation n’est accordée pour les armes transportées à partir d’un Etat
 
-Schengen que si elles figurent sur la carte européenne d’armes à feu.79
-L’autorisation doit être inscrite sur cette carte.
+Schengen que si elles figurent sur la carte européenne d’armes à feu.80 L’autorisation doit être inscrite sur cette carte.
 3 Le Conseil fédéral peut prévoir des dérogations au régime de l’autorisation pour:
 
 a.
@@ -1341,8 +1337,7 @@ les chasseurs et les tireurs sportifs;
 b.
 
 les membres étrangers du personnel des représentations diplomatiques et
-consulaires ainsi que des missions permanentes auprès des organisations
-internationales et des missions spéciales;
+consulaires ainsi que des missions permanentes auprès des organisations internationales et des missions spéciales;
 
 c.
 
@@ -1351,26 +1346,26 @@ les membres des forces armées étrangères dans le cadre de missions internatio
 d.
 
 les agents de sécurité mandatés par la Confédération ou un Etat étranger
-dans le cadre de visites officielles annoncées. 80
+dans le cadre de visites officielles annoncées.81
 
 4 Le voyageur doit porter la carte européenne d’armes à feu sur lui durant tout son
 
 séjour en Suisse et la présenter aux autorités sur demande.
 
-75
-
 76
 
 77
+
 78
 79
-
 80
+
+81
 
 Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre
 de l’acquis de Schengen), en vigueur depuis le 28 juillet 2010 (RO 2010 2823;
 FF 2009 3181).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
@@ -1389,14 +1384,14 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12
 
 Equipement
 
-Art. 25b81
+Art. 25b82
 
 Exportation provisoire d’armes à feu dans le trafic des voyageurs
 
 1 Toute personne qui, dans le trafic des voyageurs, exporte provisoirement des armes
 
 à feu et les munitions correspondantes vers un Etat Schengen doit demander une
-carte européenne d’armes à feu à l’autorité compétente de son canton de domicile. 82
+carte européenne d’armes à feu à l’autorité compétente de son canton de domicile.83
 2 La carte européenne d’armes à feu est délivrée lorsque le requérant rend vraisem-
 
 blable qu’il est autorisé à posséder l’arme. La carte européenne est valable pour cinq
@@ -1405,7 +1400,7 @@ ans.
 
 Chapitre 6
 Conservation, port et transport d’armes et de munitions, port abusif
-d’objets dangereux83
+d’objets dangereux84
 Art. 26
 
 Conservation
@@ -1415,7 +1410,7 @@ Conservation
 et les éléments de munitions doivent être conservés avec prudence et ne pas être accessibles à des tiers non autorisés.
 2 La perte d’une arme doit être immédiatement annoncée à la police.
 
-Art. 2784
+Art. 2785
 
 Port d’armes
 
@@ -1428,12 +1423,12 @@ ou des douanes. L’art. 28, al. 1, est réservé.
 
 suivantes:
 
-81
-
 82
 
 83
+
 84
+85
 
 20
 
@@ -1452,7 +1447,7 @@ elle a passé un examen attestant qu’elle est capable de manier une arme et
 qu’elle connaît les dispositions légales en matière d’utilisation d’armes; le
 Département fédéral de justice et police édicte un règlement d’examen.
 
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre
@@ -1495,10 +1490,10 @@ d.
 les agents de sécurité étrangers qui exercent leurs fonctions dans le périmètre
 des aéroports suisses, pour autant que l’autorité étrangère chargée de la sécurité aérienne dispose d’une autorisation générale au sens de l’art. 27a.
 
-5 Le Conseil fédéral règle les modalités de l’octroi du permis de port d’armes,
+5 Le Conseil fédéral règle les modalités de l’octroi du permis de port d’armes, no-
 
-notamment celles qui s’appliquent aux membres étrangers du personnel des représentations diplomatiques et consulaires, des missions permanentes auprès des organisations internationales et des missions spéciales.
-Art. 27a85
+tamment celles qui s’appliquent aux membres étrangers du personnel des représentations diplomatiques et consulaires, des missions permanentes auprès des organisations internationales et des missions spéciales.
+Art. 27a86
 
 Autorisation générale pour le périmètre des aéroports
 
@@ -1524,7 +1519,7 @@ est formée de façon appropriée.
 
 tion avec les autorités locales et l’étendue des fonctions de sécurité.
 
-85
+86
 
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
@@ -1535,7 +1530,7 @@ Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2
 
 Equipement
 
-Art. 2886
+Art. 2887
 
 Transport d’armes
 
@@ -1566,7 +1561,7 @@ lors d’un changement de domicile.
 
 2 Durant le transport d’armes à feu, les armes et les munitions doivent être séparées.
 
-Art. 28a87
+Art. 28a88
 
 Port d’objets dangereux
 
@@ -1583,18 +1578,18 @@ il y a lieu de penser que les objets en question seront utilisés de manière ab
 
 Chapitre 7
 Autorisations exceptionnelles, contrôle, sanctions administratives
-et émoluments88
-Art. 28b89
+et émoluments89
+Art. 28b90
 
 Autorisations exceptionnelles
 
 Les autorisations exceptionnelles prévues par la présente loi ne peuvent être délivrées qu’aux conditions suivantes:
 a.
 
-86
 87
 88
 89
+90
 
 22
 
@@ -1624,7 +1619,7 @@ c.
 
 les autres conditions particulières prévues par la loi sont remplies.
 
-Art. 2990
+Art. 2991
 
 Contrôle
 
@@ -1658,9 +1653,9 @@ b.
 
 les obligations liées à l’autorisation ne sont plus respectées.
 
-2 ...91
+2 …92
 
-Art. 30a92
+Art. 30a93
 
 Notification du refus de délivrer une autorisation ou de la révocation
 d’une autorisation
@@ -1671,17 +1666,17 @@ motif du refus à l’office central.
 2 L’autorité qui révoque une autorisation communique cette révocation à l’autorité
 
 qui a délivré l’autorisation et à l’office central.
-Art. 30b93
+Art. 30b94
 
 Droit de communiquer
 
 Les personnes astreintes au secret de fonction ou au secret professionnel sont autorisées à communiquer aux autorités cantonales et fédérales de police et de justice
 compétentes l’identité des personnes:
 
-90
 91
 92
 93
+94
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
@@ -1705,10 +1700,9 @@ d’armes;
 
 b.
 
-qui menacent d’utiliser des armes contre leur propre personne ou contre
-autrui.
+qui menacent d’utiliser des armes contre leur propre personne ou contre autrui.
 
-Art. 3194
+Art. 3195
 
 Mise sous séquestre et confiscation
 
@@ -1728,12 +1722,12 @@ c.
 
 les objets dangereux portés de manière abusive;
 
-d.95
+d.96
 
 les armes à feu, leurs éléments essentiels ou leurs accessoires qui ne sont pas
 marqués conformément à l’art. 18a;
 
-e.96 les plus petites unités d’emballage des munitions qui ne sont pas marquées
+e.97 les plus petites unités d’emballage des munitions qui ne sont pas marquées
 conformément à l’art. 18b.
 2 Si l’autorité a saisi des armes, des éléments essentiels d’armes, des composants
 
@@ -1750,32 +1744,32 @@ ont été menacées ou blessées au moyen de ces objets;
 b.
 
 s’ils ont été mis sous séquestre en vertu de l’al. 1, let. d et e, et qu’ils ont été
-fabriqués ou importés en Suisse après le 28 juillet 2010. 97
+fabriqués ou importés en Suisse après le 28 juillet 2010.98
 
 4 L’autorité communique la confiscation définitive d’armes à l’office central en
 
 désignant précisément les armes confisquées.
-94
 95
-
 96
 
 97
+
+98
 
 24
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Introduite par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+Introduite par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-Introduite par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+Introduite par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -1786,7 +1780,7 @@ Loi sur les armes
 5 Le Conseil fédéral règle la procédure à suivre dans les cas où une restitution
 
 s’avère impossible.
-Art. 31a98
+Art. 31a99
 
 Reprise d’armes par les cantons
 
@@ -1795,7 +1789,7 @@ composants d’armes spécialement conçus, les accessoires d’armes, les munit
 les éléments de munitions sans prélever d’émoluments. Un émolument peut toutefois
 être prélevé auprès des titulaires d’une patente de commerce d’armes pour la reprise
 des objets.
-Art. 31b99
+Art. 31b100
 
 Service d’enregistrement
 
@@ -1807,7 +1801,7 @@ tâches à des organisations d’importance nationale actives dans le secteur de
 
 art. 11, al. 3 et 4, 32k et 42a. Il fournit aux autorités de poursuite pénale des cantons
 et de la Confédération les informations qu’elles requièrent.
-Art. 31c100
+Art. 31c101
 
 Office central
 
@@ -1837,8 +1831,7 @@ visés à la let. c;
 
 e.
 
-il élabore des recommandations en vue d’une application uniforme de la
-législation sur les armes et l’octroi d’autorisations exceptionnelles;
+il élabore des recommandations en vue d’une application uniforme de la législation sur les armes et l’octroi d’autorisations exceptionnelles;
 
 f.
 
@@ -1846,14 +1839,13 @@ il peut octroyer des autorisations générales aux compagnies aériennes étrang
 
 3 Le Conseil fédéral règle les modalités de l’activité de l’office central.
 
-98
+99
 
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-99
-Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
-(RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 100 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
+(RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
+101 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 
 25
@@ -1862,7 +1854,7 @@ Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2
 
 Equipement
 
-Art. 31d101
+Art. 31d102
 
 Service national de coordination de l’exploitation des traces d’armes
 
@@ -1872,7 +1864,7 @@ tion qui centralise l’exploitation des traces laissées par des armes visées 
 al. 1, let. a et f.
 2 Ce service est dirigé par l’office central.
 
-Art. 32102
+Art. 32103
 
 Emoluments
 
@@ -1885,20 +1877,20 @@ b.
 
 pour la conservation des armes mises sous séquestre.
 
-Chapitre 7a103 Traitement et protection des données
-Section 1104 Traitement des données
+Chapitre 7a104 Traitement et protection des données
+Section 1105 Traitement des données
 Art. 32a
 
-Systèmes d'information105
+Systèmes d’information106
 
 1 L’office central gère les fichiers suivants:
 
-101
 102
 103
-
 104
+
 105
+106
 
 26
 
@@ -1929,13 +1921,13 @@ Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -1946,20 +1938,19 @@ Loi sur les armes
 f.
 
 les fichiers destinés à l’exploitation des traces laissées par des armes et des
-munitions, en particulier des munitions utilisées pour la commission de
-délits, et par des personnes impliquées dans des délits ou concernées par des
+munitions, en particulier des munitions utilisées pour la commission de délits, et par des personnes impliquées dans des délits ou concernées par des
 délits (ASWA).
 
 2 Les cantons gèrent un système d’information électronique relatif à l’acquisition
 
-d’armes à feu. 106
+d’armes à feu.107
 Art. 32b
 
-Contenu des systèmes d'information107
+Contenu des systèmes d’information108
 
 1 Les fichiers DEWA et DEWS contiennent les données suivantes:
 
-a.108 l’identité et le numéro d’enregistrement de l’acquéreur;
+a.109 l’identité et le numéro d’enregistrement de l’acquéreur;
 b.
 
 le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi
@@ -1971,7 +1962,7 @@ la date de la saisie dans le fichier.
 
 2 Le fichier DEBBWA contient les données suivantes:
 
-a.109 l’identité et le numéro d’enregistrement des personnes dont les armes ont été
+a.110 l’identité et le numéro d’enregistrement des personnes dont les armes ont été
 mises sous séquestre ou qui se sont vu refuser ou retirer une autorisation;
 b.
 
@@ -1993,22 +1984,22 @@ f.
 
 la date de la saisie des données.
 
-106
+107
 
-Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-107 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
-2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
-(RO 2010 2899; FF 2009 3181).
 108 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 109 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
+(RO 2010 2899; FF 2009 3181).
+110 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -2020,7 +2011,7 @@ Equipement
 
 3 Le fichier DAWA contient les données suivantes:
 
-a.110 l’identité et le numéro d’enregistrement des personnes qui se sont vu remettre une arme en propriété lorsqu’elles ont été libérées de leurs obligations
+a.111 l’identité et le numéro d’enregistrement des personnes qui se sont vu remettre une arme en propriété lorsqu’elles ont été libérées de leurs obligations
 militaires;
 b.
 
@@ -2074,7 +2065,7 @@ l’identité et le numéro d’enregistrement de l’acquéreur et de l’alié
 b.
 
 le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi
-que la date de l’aliénation. 111
+que la date de l’aliénation.112
 
 Art. 32c
 
@@ -2084,7 +2075,7 @@ Communication de données
 
 muniquées pour l’accomplissement de leurs tâches légales:
 
-110
+111
 
 a.
 
@@ -2101,10 +2092,10 @@ aux autorités étrangères de police, de poursuite pénale et de sécurité et 
 services d’EUROPOL et d’INTERPOL.
 
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-111 Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+112 Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
@@ -2126,7 +2117,7 @@ de l’Etat de domicile de la personne concernée.
 
 vent être communiquées aux autorités de poursuite pénale et aux autorités judiciaires
 des cantons et de la Confédération qui en font la demande pour accomplir leurs
-tâches légales. 112
+tâches légales.113
 4 Le Conseil fédéral définit les données communiquées aux autorités de la Confédé-
 
 ration et des cantons et règle leur contrôle, leur conservation, leur rectification et
@@ -2134,8 +2125,8 @@ leur effacement.
 
 Section 2
 Traitement et protection des données dans le cadre des accords
-d’association à Schengen113
-Art. 32d114
+d’association à Schengen114
+Art. 32d115
 
 Communication de données personnelles à un Etat Schengen
 
@@ -2163,15 +2154,15 @@ b.
 
 si la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée, ou
 
-112
+113
 
-Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+Introduit par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-113 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
+114 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-114 Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre
+115 Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre
 de l’acquis de Schengen), en vigueur depuis le 28 juillet 2010 (RO 2010 2823;
 FF 2009 3181).
 
@@ -2192,17 +2183,17 @@ l’al. 2 lorsque des garanties suffisantes permettent d’assurer, dans des cas
 4 Le Conseil fédéral fixe l’étendue des garanties à fournir et les modalités selon
 
 lesquelles elles doivent être fournies.
-Art. 32f115
+Art. 32f116
 Art. 32g
 
 Droit d’accès
 
 Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection
-des données.116 En outre, le maître du fichier fournit les informations dont il dispose
+des données.117 En outre, le maître du fichier fournit les informations dont il dispose
 concernant l’origine des données.
-Art. 32h et 32i117
+Art. 32h et 32i118
 
-Section 3118 Obligation de communiquer
+Section 3119 Obligation de communiquer
 Art. 32j
 
 Communication d’informations relevant du domaine
@@ -2217,20 +2208,20 @@ d’une arme à feu et qui sont astreintes ou pourraient être astreintes au ser
 services compétents de l’administration militaire communiquent à l’office
 central:
 
-115
+116
 
 Abrogé par le ch. 6 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
 cadre de la coopération policière et judiciaire en matière pénale, avec effet au
 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-116 Nouvelle teneur selon le ch. 6 de la LF du 19 mars 2010 portant mise en œuvre de la
+117 Nouvelle teneur selon le ch. 6 de la LF du 19 mars 2010 portant mise en œuvre de la
 décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
 traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-117 Abrogés par le ch. 6 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+118 Abrogés par le ch. 6 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
 cadre de la coopération policière et judiciaire en matière pénale, avec effet au
 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-118 Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
+119 Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 
 30
@@ -2263,8 +2254,8 @@ d’arme spécialement conçu;
 
 b.
 
-l’identité des personnes domiciliées dans un autre Etat Schengen qui ont
-acquis en Suisse une arme à feu, un élément essentiel d’arme ou un composant d’arme spécialement conçu;
+l’identité des personnes domiciliées dans un autre Etat Schengen qui ont acquis en Suisse une arme à feu, un élément essentiel d’arme ou un composant
+d’arme spécialement conçu;
 
 c.
 
@@ -2274,28 +2265,28 @@ Chapitre 8
 
 Dispositions pénales
 
-Art. 33119
+Art. 33120
 
-Délits et crimes120
+Délits et crimes121
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire quiconque, intentionnellement:
-a.121 sans droit, offre, aliène, acquiert, possède, fabrique, modifie, transforme,
+a.122 sans droit, offre, aliène, acquiert, possède, fabrique, modifie, transforme,
 porte, exporte vers un Etat Schengen ou introduit sur le territoire suisse des
 armes, des éléments essentiels d’armes, des composants d’armes spécialement conçus, des accessoires d’armes, des munitions ou des éléments de
 munitions, ou en fait le courtage;
 
-119
+120
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-120 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+121 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-121 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+122 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -2310,8 +2301,7 @@ b.
 en sa qualité de titulaire d’une patente de commerce d’armes, introduit sur le
 territoire suisse des armes, des éléments essentiels d’armes, des composants
 d’armes spécialement conçus, des accessoires d’armes, des munitions ou des
-éléments de munitions, sans avoir annoncé ou déclaré correctement ces
-objets;
+éléments de munitions, sans avoir annoncé ou déclaré correctement ces objets;
 
 c.
 
@@ -2330,7 +2320,7 @@ d’armes spécialement conçus, des accessoires d’armes, des munitions ou des
 éléments de munitions avec les garanties de sécurité requises (art. 17, al. 2,
 let. d);
 
-f.122 en sa qualité de titulaire d’une patente de commerce d’armes:
+f.123 en sa qualité de titulaire d’une patente de commerce d’armes:
 1. fabrique ou introduit sur le territoire suisse des armes à feu, des éléments essentiels de ces armes, des accessoires d’armes ou des munitions sans les marquer conformément aux art. 18a ou 18b,
 2. offre, acquiert ou aliène des armes à feu, des éléments essentiels
 d’armes, des accessoires d’armes ou des munitions qui n’ont pas été
@@ -2354,12 +2344,12 @@ gravité, le juge peut exempter l’auteur de toute peine.
 
 niaire quiconque, à titre professionnel, intentionnellement et sans droit:
 
-122
+123
 
 32
 
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -2367,17 +2357,17 @@ oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise d
 
 Loi sur les armes
 
-a.123 offre, aliène, fabrique, répare, modifie, transforme, exporte vers un Etat
+a.124 offre, aliène, fabrique, répare, modifie, transforme, exporte vers un Etat
 Schengen ou introduit sur le territoire suisse des armes, des éléments essentiels d’armes, des composants d’armes spécialement conçus, des accessoires
 d’armes, des munitions ou des éléments de munitions, ou en fait le courtage;
 b.
 
-... 124
+…125
 
-c.125 offre, acquiert ou aliène des armes à feu, des éléments essentiels d’armes,
+c.126 offre, acquiert ou aliène des armes à feu, des éléments essentiels d’armes,
 des composants spécialement conçus, des accessoires d’armes ou des munitions qui n’ont pas été marqués conformément à l’art. 18a ou 18b ou qui ont
 été introduits de manière illicite sur le territoire suisse, ou en fait le courtage.
-Art. 34126
+Art. 34127
 
 Contraventions
 
@@ -2415,21 +2405,21 @@ accessoires d’armes, des munitions ou des éléments de munitions, sans avoir
 annoncé ou déclaré correctement ces objets ou n’annonce pas ces objets lors
 du transit dans le trafic des voyageurs;
 
-123
+124
 
 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-124 Abrogée par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+125 Abrogée par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, avec effet au 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-125 Introduite par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre de
+126 Introduite par l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre de
 l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
-126 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
+127 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008
 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
 
 33
@@ -2461,8 +2451,8 @@ k.
 
 utilise des formes d’offre interdites (art. 7b);
 
-l.127 obtient frauduleusement un document de suivi au moyen d’indications fausses ou incomplètes;
-lbis.128 exporte vers un Etat Schengen des armes à feu, des éléments essentiels
+l.128 obtient frauduleusement un document de suivi au moyen d’indications fausses ou incomplètes;
+lbis.129 exporte vers un Etat Schengen des armes à feu, des éléments essentiels
 d’armes à feu ou des munitions (art. 22b, al. 1) sans joindre le document de
 suivi à la livraison;
 m. lors d’un voyage en provenance d’un Etat Schengen, transporte des armes à
@@ -2486,7 +2476,7 @@ Art. 35
 
 Infractions commises dans une entreprise
 
-Les articles 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif129 sont applicables.
+Les articles 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif130 sont applicables.
 Art. 36
 
 Poursuite pénale
@@ -2495,15 +2485,15 @@ Poursuite pénale
 
 soutient la coordination de la poursuite pénale entre les cantons.
 
-127
+128
 
 Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre
 de l’acquis de Schengen), en vigueur depuis le 28 juillet 2010 (RO 2010 2823;
 FF 2009 3181).
-128 Introduite par le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre de
+129 Introduite par le ch. I de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre de
 l’acquis de Schengen), en vigueur depuis le 28 juillet 2010 (RO 2010 2823;
 FF 2009 3181).
-129 RS 313.0
+130 RS 313.0
 
 34
 
@@ -2514,13 +2504,13 @@ Loi sur les armes
 2 L’administration des douanes enquête et statue sur les contraventions à la présente
 
 loi si celles-ci sont commises lors de l’importation d’armes ou du transit en trafic
-touristique.130
+touristique.131
 3 Lorsqu’une contravention au sens de l’al. 2 constitue en même temps une infrac-
 
 tion à la législation sur les douanes ou à la législation relative à la taxe sur la valeur
 ajoutée, la sanction prévue à l’égard de l’infraction la plus grave est applicable; elle
 peut être aggravée de façon appropriée.
-Art. 37131
+Art. 37132
 
 Chapitre 9
 
@@ -2536,7 +2526,7 @@ lève pas de la Confédération.
 2 Les cantons édictent les dispositions relatives aux tâches cantonales d’exécution et
 
 les communiquent aux autorités fédérales.
-Art. 39132
+Art. 39133
 Art. 40
 
 Dispositions d’exécution du Conseil fédéral
@@ -2545,19 +2535,19 @@ Dispositions d’exécution du Conseil fédéral
 2 Il arrête notamment la forme et le contenu des autorisations.
 3 Il désigne les autorités qui peuvent enregistrer directement des données dans les
 
-banques de données de la Confédération. 133
+banques de données de la Confédération.134
 4 Il peut déléguer des tâches d’exécution à l’administration des douanes.
 
-130
+131
 
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-131 Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 12 déc. 2008 (RO 2008 5499
-5405 art. 2 let. d; FF 2006 2643).
 132 Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 12 déc. 2008 (RO 2008 5499
 5405 art. 2 let. d; FF 2006 2643).
-133 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
-oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+133 Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 12 déc. 2008 (RO 2008 5499
+5405 art. 2 let. d; FF 2006 2643).
+134 Nouvelle teneur selon l’art. 2 de l’AF du 11 déc. 2009 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 2008/51/CE modifiant la directive relative aux armes, en vigueur depuis le 28 juillet 2010
 (RO 2010 2899; FF 2009 3181).
 
@@ -2567,7 +2557,7 @@ oeuvre de l’échange de notes entre la Suisse et la CE concernant la reprise d
 
 Equipement
 
-Art. 41134
+Art. 41135
 Art. 42
 
 Disposition transitoire
@@ -2581,19 +2571,19 @@ demande d’autorisation prévue à cet effet.
 décision.
 3 Les autorisations d’importation, d’exportation et de transit délivrées en vertu de la
 
-loi fédérale du 30 juin 1972135 et du 13 décembre 1996136 sur le matériel de guerre
+loi fédérale du 30 juin 1972136 et du 13 décembre 1996137 sur le matériel de guerre
 conservent leur validité.
 4 Toute personne qui est titulaire d’une autorisation d’importation, d’exportation ou
 
 de transit, à titre professionnel, d’armes, d’éléments essentiels d’armes, de munitions
 et d’éléments de munitions délivrée en vertu du droit en vigueur, peut continuer
 d’introduire sur le territoire suisse et d’exporter lesdits objets sur la base de cette
-autorisation.137
+autorisation.138
 5 Toute personne qui est déjà en possession d’armes, d’éléments essentiels d’armes
 
 ou de composants d’armes spécialement conçus visés à l’art. 5, al. 2, ou encore
 d’accessoires d’armes visés à l’art. 5, al. 1, let. g, doit les déclarer dans les trois mois
-qui suivent la date d’entrée en vigueur de la présente disposition aux autorités cantonales chargées de délivrer les autorisations exceptionnelles. 138
+qui suivent la date d’entrée en vigueur de la présente disposition aux autorités cantonales chargées de délivrer les autorisations exceptionnelles.139
 6 Une autorisation exceptionnelle peut être demandée dans un délai de six mois à
 
 compter de la date d’entrée en vigueur de l’interdiction visée à l’art. 5, al. 2. Les
@@ -2601,19 +2591,19 @@ personnes qui sont déjà titulaires d’une autorisation exceptionnelle d’acq
 d’armes valable ne sont pas concernées par la présente disposition. Les personnes
 qui ne souhaitent pas déposer de demande doivent aliéner les objets concernés, dans
 les six mois qui suivent l’entrée en vigueur de l’interdiction, à une personne ayant le
-droit de les posséder. 139
+droit de les posséder.140
 7 Si la demande d’autorisation exceptionnelle est rejetée, les objets concernés doi-
 
 vent être aliénés, dans un délai de quatre mois à compter de la décision de rejet, à
-une personne ayant le droit de les posséder. 140
+une personne ayant le droit de les posséder.141
 
-134
 135
 136
 137
 138
 139
 140
+141
 
 36
 
@@ -2634,7 +2624,7 @@ Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2
 
 Loi sur les armes
 
-Art. 42a141
+Art. 42a142
 
 Disposition transitoire concernant la modification
 du 17 décembre 2004
@@ -2662,14 +2652,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1999142
+Date de l’entrée en vigueur: 1er janvier 1999143
 
-141
+142
 
-Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+Introduit par l’art. 3 ch. 6 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
-142 ACF du 21 sept. 1998
+143 ACF du 21 sept. 1998
 
 37
 
@@ -2677,19 +2667,19 @@ depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. e; FF 2004 5593).
 
 Equipement
 
-Annexe143
+Annexe144
 (art. 4, al. 2bis)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-143
-
 144
+
 145
 146
 147
 148
+149
 
 38
 
@@ -2697,13 +2687,13 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen144;
+Schengen145;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs145;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs146;
 
 c.
 
@@ -2711,22 +2701,20 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège146;
+d’asile introduite en Suisse, en Islande ou en Norvège147;
 
 d.
 
-Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
-Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne147;
+Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne148;
 
 e.
 
-Protocole du 28 février 2008 entre l’Union européenne, la Communauté
-européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhésion
-de la Principauté du Liechtenstein à l’accord entre la Confédération suisse,
+Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhésion de
+la Principauté du Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
 Confédération suisse à la mise en œuvre, à l’application et au développement
-de l’acquis de Schengen148.
+de l’acquis de Schengen149.
 
 Introduite par le ch. II de la LF du 11 déc. 2009 (Adaptation de la mise en œuvre de
 l’acquis de Schengen), en vigueur depuis le 28 juillet 2010 (RO 2010 2823;
@@ -2735,4 +2723,4 @@ RS 0.362.31
 RS 0.362.1
 RS 0.362.32
 RS 0.362.33
-RS 0.362.311; pas encore publié.
+RS 0.362.311

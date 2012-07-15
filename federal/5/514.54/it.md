@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Legge federale del 20 giugno 1997 sulle armi, gli accessori di armi e le munizioni (Legge sulle armi, LArm)"
 short: "LArm"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20101201-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.54
 
 (Legge sulle armi, LArm)
-del 20 giugno 1997 (Stato 1° dicembre 2010)
+del 20 giugno 1997 (Stato 16 luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 107 capoverso 1 e 118 capoverso 2 lettera a della Costituzione
@@ -71,15 +71,17 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 1
 
 514.54
-Art. 28
 
 Equipaggiamento
 
+Art. 28
+
 Campo d’applicazione
 
-1 La presente legge non si applica all’esercito, alle amministrazioni militari, nonché
+1 La presente legge non si applica né all’esercito, né al Servizio delle attività infor-
 
-alle autorità di dogana e di polizia.
+mative della Confederazione, né alle autorità doganali e di polizia. Ad eccezione
+degli articoli 32abis, 32c e 32j, non si applica neppure alle amministrazioni militari.9
 2 Alle armi antiche si applicano unicamente gli articoli 27 e 28, nonché le relative
 
 disposizioni penali della presente legge. Per armi antiche s’intendono le armi da
@@ -94,7 +96,7 @@ Diritto di acquisto, possesso e porto di armi
 
 Il diritto di acquisto, possesso e porto di armi è garantito nell’ambito della presente
 legge.
-Art. 49
+Art. 410
 
 Definizioni
 
@@ -102,8 +104,7 @@ Definizioni
 
 a.
 
-dispositivi che permettono di lanciare proiettili mediante una carica propulsiva e che possono essere portati e utilizzati da una sola persona oppure
-oggetti che possono essere modificati in tali dispositivi (armi da fuoco);
+dispositivi che permettono di lanciare proiettili mediante una carica propulsiva e che possono essere portati e utilizzati da una sola persona oppure oggetti che possono essere modificati in tali dispositivi (armi da fuoco);
 
 b.
 
@@ -112,8 +113,7 @@ nuocere durevolmente alla salute delle persone;
 
 c.
 
-coltelli la cui lama può essere liberata con un meccanismo automatico di
-apertura, azionabile con una sola mano, coltelli a farfalla, coltelli da lancio e
+coltelli la cui lama può essere liberata con un meccanismo automatico di apertura, azionabile con una sola mano, coltelli a farfalla, coltelli da lancio e
 pugnali a lama simmetrica;
 
 d.
@@ -126,8 +126,7 @@ dispositivi che producono un elettrochoc e che riducono la capacità di resisten
 
 f.
 
-armi ad aria compressa o a CO2 che sviluppano un’energia alla bocca di
-almeno 7,5 joule o che per il loro aspetto possono essere scambiate per armi
+armi ad aria compressa o a CO2 che sviluppano un’energia alla bocca di almeno 7,5 joule o che per il loro aspetto possono essere scambiate per armi
 da fuoco vere;
 
 g.
@@ -137,23 +136,26 @@ essere scambiate per armi vere.
 
 2 Per accessori di armi s’intendono:
 
-a.
-
 8
 9
+10
 
 2
 
-silenziatori e loro parti costruite appositamente;
-
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+Nuovo testo giusta il n. 6 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 
 Armi, accessori di armi e munizioni. LF
 
 514.54
+
+a.
+
+silenziatori e loro parti costruite appositamente;
 
 b.
 
@@ -166,7 +168,7 @@ lanciagranate costruiti come parte supplementare di un’arma da fuoco.
 2bis Per Stato Schengen si intende uno Stato vincolato da un accordo di associazione
 
 alla normativa di Schengen. Gli accordi di associazione alla normativa di Schengen
-sono elencati nell’allegato.10
+sono elencati nell’allegato.11
 3 Il Consiglio federale determina quali oggetti sono contemplati dalla presente legge
 
 come parti di armi, essenziali o costruite appositamente, o come accessori di armi.
@@ -185,7 +187,7 @@ sportivi che sono adatti a minacciare o a ferire persone. Coltelli da tasca, com
 esempio il coltello tascabile dell’esercito svizzero e prodotti analoghi, non sono considerati oggetti pericolosi.
 
 Sezione 2: Divieti e restrizioni generali
-Art. 511
+Art. 512
 
 Divieti relativi ad armi, parti di armi e accessori di armi
 
@@ -193,18 +195,16 @@ Divieti relativi ad armi, parti di armi e accessori di armi
 
 l’introduzione sul territorio svizzero di:
 
-10
 11
+12
 
 a.
 
-armi da fuoco per il tiro a raffica e armi da fuoco per il tiro a raffica modificate in armi da fuoco semiautomatiche, nonché loro parti essenziali o
-costruite appositamente;
+armi da fuoco per il tiro a raffica e armi da fuoco per il tiro a raffica modificate in armi da fuoco semiautomatiche, nonché loro parti essenziali o costruite appositamente;
 
 b.
 
-ordigni militari per il lancio di munizioni, proiettili o missili con effetto
-dirompente e loro parti essenziali;
+ordigni militari per il lancio di munizioni, proiettili o missili con effetto dirompente e loro parti essenziali;
 
 c.
 
@@ -223,11 +223,6 @@ lettera e;
 f.
 
 armi che simulano oggetti d’uso corrente, nonché loro parti essenziali;
-
-g.
-
-accessori di armi.
-
 Introdotto dal n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
 dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
@@ -236,8 +231,11 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 3
 
 514.54
+g.
 
 Equipaggiamento
+
+accessori di armi.
 
 2 È vietato il possesso di:
 
@@ -267,8 +265,7 @@ l’articolo 4 capoverso 2 lettera c;
 c.
 
 armi da fuoco in luoghi accessibili al pubblico al di fuori degli impianti di
-tiro autorizzati o al di fuori di piazze di tiro; rimane consentito il tiro in
-luoghi non accessibili al pubblico e il tiro venatorio.
+tiro autorizzati o al di fuori di piazze di tiro; rimane consentito il tiro in luoghi non accessibili al pubblico e il tiro venatorio.
 
 4 I Cantoni possono autorizzare eccezioni.
 5 L’Ufficio centrale (art. 31c) può autorizzare eccezioni al divieto d’introduzione sul
@@ -276,7 +273,7 @@ territorio svizzero.
 6 L’arma da fuoco di ordinanza svizzera per il tiro a raffica modificata in arma da
 
 fuoco semiautomatica non è considerata arma ai sensi del capoverso 1 lettera a.
-Art. 612
+Art. 613
 
 Divieti e restrizioni relativi a munizioni
 
@@ -287,7 +284,7 @@ elementi di munizioni che presentano un comprovato alto potenziale di ferimento.
 2 Sono fatte salve le munizioni e gli elementi di munizioni utilizzati in occasione
 
 delle consuete manifestazioni di tiro o per la caccia.
-Art. 6a13
+Art. 6a14
 
 Successione ereditaria
 
@@ -298,9 +295,8 @@ sussiste un divieto secondo l’articolo 5 capoverso 1 devono chiedere, entro se
 un’autorizzazione eccezionale.
 2 I cittadini stranieri che non hanno un permesso di domicilio ma risiedono in Svizzera possono ottenere l’autorizzazione eccezionale per l’acquisto di un’arma, di una
 parte di arma, essenziale o costruita appositamente, o di un accessorio di un’arma
-
-12
 13
+14
 
 4
 
@@ -317,7 +313,7 @@ Armi, accessori di armi e munizioni. LF
 
 secondo l’articolo 5 capoverso 1 soltanto se esibiscono un’attestazione ufficiale del
 loro Stato d’origine in base alla quale sono legittimati a un tale acquisto.
-Art. 6b14
+Art. 6b15
 
 Attestazione ufficiale
 
@@ -325,12 +321,12 @@ Attestazione ufficiale
 
 un’arma, di una parte di arma, essenziale o costruita appositamente, o di un accessorio di un’arma secondo l’articolo 5 capoverso 1 può essere rilasciata soltanto se esse
 presentano un’attestazione ufficiale dello Stato di domicilio in base alla quale sono
-legittimate all’acquisto dell’oggetto in questione.15
+legittimate all’acquisto dell’oggetto in questione.16
 2 Se l’autenticità dell’attestazione è dubbia o se l’attestazione non può essere pro-
 
 dotta, il Cantone trasmette i documenti all’Ufficio centrale. Quest’ultimo verifica
 l’attestazione o può eventualmente rilasciarne una.
-Art. 716
+Art. 717
 
 Procedura per i cittadini di determinati Stati
 
@@ -353,7 +349,7 @@ principi della politica estera svizzera.
 armi e il tiro alle persone di cui al capoverso 1 che partecipano a battute di caccia o
 manifestazioni sportive oppure che assumono compiti di protezione di persone o
 beni.
-Art. 7a17
+Art. 7a18
 
 Esecuzione
 
@@ -364,11 +360,11 @@ dall’entrata in vigore del divieto, le armi, le parti di armi, essenziali o co
 appositamente, gli accessori di armi, le munizioni o gli elementi di munizioni di cui
 sono in possesso.
 
-14
-
 15
+
 16
 17
+18
 
 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa
@@ -387,16 +383,15 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 
 Equipaggiamento
 
-2 Esse
+2 Esse possono inoltrare, entro sei mesi dall’entrata in vigore del divieto, una do-
 
-possono inoltrare, entro sei mesi dall’entrata in vigore del divieto, una
-domanda per il rilascio di un’autorizzazione eccezionale. In caso contrario gli oggetti devono essere alienati entro detto termine a una persona legittimata all’acquisto.
-
+manda per il rilascio di un’autorizzazione eccezionale. In caso contrario gli oggetti
+devono essere alienati entro detto termine a una persona legittimata all’acquisto.
 3 Se la domanda è respinta, gli oggetti devono essere alienati, entro quattro mesi dalla
 reiezione della domanda, a una persona legittimata all’acquisto; in caso contrario sono
 sequestrati.
 
-Art. 7b18
+Art. 7b19
 
 Forme di offerta vietate
 
@@ -408,24 +403,24 @@ zioni o elementi di munizioni non possono essere offerti se per le autorità com
 accessori di armi, munizioni o elementi di munizioni in occasione di esposizioni o
 mercati accessibili al pubblico. Il divieto non si applica agli offerenti iscritti ai mercati pubblici di armi autorizzati dalle autorità competenti.
 
-Capitolo 2: Acquisto e possesso di armi e di parti essenziali di armi19
-Sezione 1: Acquisto di armi e di parti essenziali di armi20
+Capitolo 2: Acquisto e possesso di armi e di parti essenziali di armi20
+Sezione 1: Acquisto di armi e di parti essenziali di armi21
 Art. 8
 
-Obbligo del permesso d’acquisto di armi21
+Obbligo del permesso d’acquisto di armi22
 
 1 Chiunque intende acquistare un’arma o una parte essenziale di arma necessita di un
 
-permesso d’acquisto di armi.22
+permesso d’acquisto di armi.23
 
-18
 19
-
 20
 
 21
 
 22
+
+23
 
 6
 
@@ -433,20 +428,20 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 5405 art. 2 lett. d; FF 2006 2531).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 
 Armi, accessori di armi e munizioni. LF
 
@@ -454,7 +449,7 @@ Armi, accessori di armi e munizioni. LF
 
 1bis La persona che chiede un tale permesso per acquistare un’arma da fuoco per
 scopi che non siano lo sport, la caccia o una collezione deve indicare il motivo
-dell’acquisto.23
+dell’acquisto.24
 2 Il permesso d’acquisto di armi non è rilasciato alle persone che:
 
 a.
@@ -476,10 +471,10 @@ in ragione di una condanna per reati che denotano carattere violento o pericolos
 2bis Le persone che, mediante acquisto per successione ereditaria, entrano in possesso
 di armi da fuoco o di parti essenziali di armi devono chiedere, entro sei mesi, un
 permesso d’acquisto di armi, eccetto che, entro tale termine, gli oggetti vengano
-alienati a un avente diritto.24
-3 a 5 ...25
+alienati a un avente diritto.25
+3 a 5 …26
 
-Art. 926
+Art. 927
 
 Competenza
 
@@ -487,17 +482,17 @@ Competenza
 
 domicilio o, per le persone domiciliate all’estero, dall’autorità competente del Cantone in cui l’arma è acquistata.
 2 L’autorità chiede previamente il parere dell’autorità cantonale di cui all’articolo 6
-della legge federale del 21 marzo 199727 sulle misure per la salvaguardia della
+della legge federale del 21 marzo 199728 sulle misure per la salvaguardia della
 sicurezza interna.
-
-23
 
 24
 
 25
 
 26
+
 27
+28
 
 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
@@ -518,7 +513,7 @@ RS 120
 7
 
 514.54
-Art. 9a28
+Art. 9a29
 
 Equipaggiamento
 
@@ -530,12 +525,12 @@ tonale un’attestazione ufficiale del loro Stato di domicilio, in base alla qua
 legittimate all’acquisto dell’arma o della parte essenziale di arma.
 1bis I cittadini stranieri che non hanno un permesso di domicilio ma risiedono in
 Svizzera devono presentare alla competente autorità cantonale un’attestazione ufficiale del loro Stato d’origine, in base alla quale in detto Stato sono legittimati
-all’acquisto dell’arma o della parte essenziale dell’arma.29
+all’acquisto dell’arma o della parte essenziale dell’arma.30
 2 Se l’autenticità dell’attestazione è dubbia o se l’attestazione non può essere pro-
 
 dotta, il Cantone trasmette i documenti all’Ufficio centrale. Quest’ultimo verifica
 l’attestazione o può eventualmente rilasciarne una.
-Art. 9b30
+Art. 9b31
 
 Validità del permesso d’acquisto di armi
 
@@ -548,7 +543,7 @@ un’arma acquistata legalmente, d’acquisto di più armi o parti essenziali di
 presso la stessa persona o d’acquisto per successione ereditaria.
 3 Il permesso d’acquisto di armi è valido sei mesi. L’autorità competente può prorogarne la validità di tre mesi al massimo.
 
-Art. 9c31
+Art. 9c32
 
 Annuncio dell’alienante
 
@@ -556,12 +551,12 @@ Chi aliena un’arma o una parte essenziale di arma deve inviare, entro 30 giorn
 stipulazione del contratto, una copia del permesso d’acquisto di armi dell’acquirente
 all’autorità competente per il rilascio di permessi d’acquisto di armi secondo l’articolo 9.
 
-28
-
 29
-30
 
+30
 31
+
+32
 
 8
 
@@ -582,7 +577,7 @@ FF 2004 5273).
 
 Armi, accessori di armi e munizioni. LF
 
-Art. 1032
+Art. 1033
 
 514.54
 
@@ -593,13 +588,12 @@ Eccezioni all’obbligo del permesso d’acquisto di armi
 messo d’acquisto di armi:
 a.
 
-fucili da caccia a colpo singolo o a più canne, nonché repliche di armi ad
-avancarica a colpo singolo;
+fucili da caccia a colpo singolo o a più canne, nonché repliche di armi ad avancarica a colpo singolo;
 
 b.
 
 fucili a ripetizione portatili, designati dal Consiglio federale, del tipo utilizzato normalmente per il tiro sportivo e fuori servizio organizzato da società
-di tiro riconosciute secondo la legge militare del 3 febbraio 199533 o per la
+di tiro riconosciute secondo la legge militare del 3 febbraio 199534 o per la
 caccia in Svizzera;
 
 c.
@@ -608,19 +602,18 @@ armi tipo Flobert a colpo singolo;
 
 d.
 
-armi ad aria compressa o a CO2 che sviluppano un’energia alla bocca di
-almeno 7,5 joule o che per il loro aspetto possono essere scambiate per armi
+armi ad aria compressa o a CO2 che sviluppano un’energia alla bocca di almeno 7,5 joule o che per il loro aspetto possono essere scambiate per armi
 da fuoco vere;
 
 e.
 
 imitazioni di armi, scacciacani e armi soft air che per il loro aspetto possono
-essere scambiate per armi vere.34
+essere scambiate per armi vere.35
 
 2 Il Consiglio federale può prevedere altre eccezioni o restringere il campo d’appli-
 
 cazione del capoverso 1 per cittadini stranieri senza permesso di domicilio in Svizzera.
-Art. 10a35
+Art. 10a36
 
 Verifica da parte dell’alienante
 
@@ -635,20 +628,20 @@ in grado di ritenere, secondo le circostanze, che non sussiste alcun motivo d’
 4 L’alienante può informarsi presso l’autorità competente del Cantone di domicilio
 
 dell’acquirente sull’esistenza di un motivo d’impedimento all’acquisto. È necessario
-l’accordo scritto dell’acquirente.36
-
-32
+l’accordo scritto dell’acquirente.37
 
 33
+
 34
 35
-
 36
+
+37
 
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 RS 510.10
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
@@ -665,7 +658,7 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 
 Equipaggiamento
 
-Art. 1137
+Art. 1138
 
 Contratto scritto
 
@@ -685,51 +678,50 @@ b.
 cognome, nome, data di nascita, indirizzo e firma della persona che acquista
 l’arma o la parte essenziale di arma;
 
-c.38 tipo, fabbricante, designazione, calibro, numero dell’arma, nonché data e
+c.39 tipo, fabbricante, designazione, calibro, numero dell’arma, nonché data e
 luogo dell’alienazione;
-d.39 tipo e numero del documento ufficiale di legittimazione dell’acquirente
+d.40 tipo e numero del documento ufficiale di legittimazione dell’acquirente
 dell’arma o della parte essenziale di arma;
-e.40 un’indicazione sul trattamento di dati personali in relazione con il contratto
+e.41 un’indicazione sul trattamento di dati personali in relazione con il contratto
 secondo le disposizioni federali o cantonali in materia di protezione dei dati,
 se sono alienate armi da fuoco.
-3 Chiunque aliena un’arma da fuoco ai sensi dell’articolo 10 capoversi 1 e 341 deve
+3 Chiunque aliena un’arma da fuoco ai sensi dell’articolo 10 capoversi 1 e 342 deve
 
 inviare, entro 30 giorni dalla conclusione del contratto, una copia del contratto al
-servizio di comunicazione (art. 31b). I Cantoni possono prevedere altre forme
-appropriate di comunicazione.42
+servizio di comunicazione (art. 31b). I Cantoni possono prevedere altre forme appropriate di comunicazione.43
 4 Chiunque entra in possesso di un’arma da fuoco o di una parte essenziale di arma
 
 ai sensi dell’articolo 10 mediante acquisto per successione ereditaria deve trasmettere, entro sei mesi, le indicazioni di cui al capoverso 2 lettere a–d al servizio di
 comunicazione, eccetto che, entro tale termine, gli oggetti vengano alienati a una
-persona legittimata all’acquisto.43
+persona legittimata all’acquisto.44
 5 È competente il servizio di comunicazione del Cantone di domicilio dell’acquirente
 o, per le persone domiciliate all’estero, il servizio di comunicazione del Cantone in
 cui l’arma da fuoco è stata acquistata.
-37
-
 38
+
 39
 40
-
 41
+
 42
 43
+44
 
 10
 
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Introdotta dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531). Nuovo testo giusta il n. 6 della LF del 19 mar. 2010 che
-traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati
-personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale,
-in vigore dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
+Introdotta dal n. I della LF del 22 giu. 2007 (RU 2008 5499 5405 art. 2 lett. d; FF 2006
+2531). Nuovo testo giusta il n. 6 della LF del 19 mar. 2010 che traspone nel diritto
+svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati
+nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1°
+dic. 2010 (RU 2010 3387 3417; FF 2009 5873).
 Ora: ai sensi dell’art. 10 cpv. 1 e 2.
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
@@ -738,7 +730,7 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 
 Armi, accessori di armi e munizioni. LF
 
-Art. 11a44
+Art. 11a45
 
 514.54
 
@@ -755,17 +747,17 @@ dell’arma da sport. Previa informazione del rappresentante legale, la comunica
 può essere effettuata anche dalla società che mette a disposizione l’arma.
 3 Il Consiglio federale disciplina i particolari.
 
-Sezione 2: Possesso di armi e di parti essenziali di armi45
-Art. 1246
+Sezione 2: Possesso di armi e di parti essenziali di armi46
+Art. 1247
 
 Condizioni
 
 È legittimato al possesso di un’arma, di una parte di arma, essenziale o costruita
 appositamente, o di un accessorio di un’arma chi ha acquistato legalmente l’oggetto.
-Art. 13 e 1447
+Art. 13 e 1448
 
-Capitolo 3: Acquisto e possesso di munizioni ed elementi di munizioni48
-Art. 1549
+Capitolo 3: Acquisto e possesso di munizioni ed elementi di munizioni49
+Art. 1550
 
 Acquisto di munizioni ed elementi di munizioni
 
@@ -773,34 +765,34 @@ Acquisto di munizioni ed elementi di munizioni
 
 sone che sono legittimate all’acquisto dell’arma corrispondente.
 
-44
 45
-
 46
-47
 
+47
 48
 
 49
+
+50
 
 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 Abrogati dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, con effetto dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
 FF 2004 5273).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 
 11
 
@@ -818,13 +810,13 @@ Acquisto in occasione di manifestazioni di tiro
 1 Chi partecipa a una manifestazione di una società di tiro può acquistare liberamen-
 
 te le munizioni necessarie. La società organizzatrice provvede al controllo adeguato
-della consegna delle munizioni.50
+della consegna delle munizioni.51
 2 Il partecipante che non ha ancora compiuto 18 anni può acquistare liberamente le
 
 munizioni, a condizione di utilizzarle immediatamente e sotto vigilanza.
 3 Sono fatte salve le disposizioni relative al tiro fuori del servizio.
 
-Art. 16a51
+Art. 16a52
 
 Legittimazione al possesso
 
@@ -833,27 +825,21 @@ legalmente gli oggetti.
 
 Capitolo 4: Commercio e fabbricazione di armi
 Sezione 1: Commercio di armi
-Art. 1752
-1 Chiunque,
-
-a titolo professionale, acquista, offre, rimette ad altri o procura per
-mediazione armi, parti di armi, essenziali o costruite appositamente, accessori di armi,
-munizioni o elementi di munizioni necessita di una patente di commercio di armi.
-
+Art. 1753
+1 Chiunque, a titolo professionale, acquista, offre, rimette ad altri o procura per mediazione armi, parti di armi, essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni necessita di una patente di commercio di armi.
 2 Ottengono una patente di commercio di armi le persone:
-
-50
 
 51
 
 52
 
+53
+
 12
 
 a.
 
-per le quali non sussistono motivi d’impedimento ai sensi dell’articolo 8
-capoverso 2;
+per le quali non sussistono motivi d’impedimento ai sensi dell’articolo 8 capoverso 2;
 
 b.
 
@@ -863,15 +849,10 @@ c.
 
 che hanno superato un esame nel quale hanno dato prova di possedere conoscenze sufficienti sui tipi di armi e di munizioni, come pure sulle disposizioni legali in materia;
 
-d.
-
-che dispongono di locali commerciali particolari nei quali possono essere
-custoditi in modo sicuro armi, parti di armi, essenziali o costruite appositamente, accessori di armi, munizioni ed elementi di munizioni;
-
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
 Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
@@ -881,9 +862,14 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 
 Armi, accessori di armi e munizioni. LF
 
-e.
-
 514.54
+
+d.
+
+che dispongono di locali commerciali particolari nei quali possono essere
+custoditi in modo sicuro armi, parti di armi, essenziali o costruite appositamente, accessori di armi, munizioni ed elementi di munizioni;
+
+e.
 
 che offrono garanzia per una gestione regolare degli affari.
 
@@ -907,13 +893,13 @@ Cantone di domicilio entro 30 giorni dalla conclusione del contratto di alienazi
 comunicando in particolare il tipo e la quantità degli oggetti alienati.
 
 Sezione 2: Fabbricazione di armi
-Art. 1853
+Art. 1854
 
 Fabbricazione, riparazione e modifica a titolo professionale
 
 Necessita di una patente di commercio di armi chiunque, a titolo professionale:
 
-53
+54
 
 a.
 
@@ -929,7 +915,7 @@ c.
 
 ripara o trasforma armi da fuoco, loro parti essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni.
 
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -937,7 +923,7 @@ direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug.
 13
 
 514.54
-Art. 18a54
+Art. 18a55
 
 Equipaggiamento
 
@@ -946,8 +932,7 @@ Contrassegno di armi da fuoco
 1 I fabbricanti di armi da fuoco, di loro parti essenziali o di loro accessori devono
 
 contrassegnare singolarmente e distintamente tali oggetti, affinché sia gli stessi sia i
-proprietari siano sempre identificabili. Per quel che concerne le armi da fuoco
-assemblate, è sufficiente contrassegnarne una parte essenziale.55
+proprietari siano sempre identificabili. Per quel che concerne le armi da fuoco assemblate, è sufficiente contrassegnarne una parte essenziale.56
 2 Le armi da fuoco, le loro parti essenziali e i loro accessori introdotti sul territorio
 svizzero devono essere muniti ciascuno di un proprio contrassegno.
 3 Il contrassegno deve essere apposto in modo tale da non poter essere né rimosso né
@@ -956,7 +941,7 @@ modificato senza mezzi meccanici.
 4 Il Consiglio federale può disporre che armi da fuoco non contrassegnate possano
 
 essere introdotte sul territorio svizzero al massimo per un anno.
-Art. 18b56
+Art. 18b57
 
 Contrassegno di munizioni
 
@@ -967,7 +952,7 @@ identificabili.
 2 Ogni unità elementare d’imballaggio delle munizioni introdotte sul territorio sviz-
 
 zero deve essere munita di un contrassegno.
-Art. 1957
+Art. 1958
 
 Fabbricazione e modifica a titolo non professionale
 
@@ -975,19 +960,19 @@ Fabbricazione e modifica a titolo non professionale
 
 costruite appositamente, accessori di armi, munizioni ed elementi di munizioni,
 nonché modificare a titolo non professionale armi in armi soggette a divieto secondo
-l’articolo 5 capoverso 1.58
+l’articolo 5 capoverso 1.59
 2 I Cantoni possono autorizzare eccezioni. Il Consiglio federale fissa dettagliata-
 
 mente le condizioni.
 3 È permessa la ricarica di munizioni per uso proprio.
-54
-
 55
 
 56
 
 57
+
 58
+59
 
 14
 
@@ -996,24 +981,24 @@ svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla
 di Schengen e Dublino (RU 2008 447; FF 2004 5273). Nuovo testo giusta il n. I della LF
 del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d;
 FF 2006 2531).
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-Introdotto dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+Introdotto dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
 
 Armi, accessori di armi e munizioni. LF
 
-Art. 2059
+Art. 2060
 
 514.54
 
@@ -1028,7 +1013,7 @@ armi da fuoco portatili.
 mente le condizioni.
 
 Sezione 3: Contabilità e obbligo d’informare
-Art. 2160
+Art. 2161
 
 Contabilità
 
@@ -1066,12 +1051,12 @@ Obbligo d’informare
 I titolari di patenti di commercio di armi e il loro personale sono tenuti a fornire alle
 autorità di controllo tutte le indicazioni necessarie per una verifica appropriata.
 
-59
 60
+61
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -1082,8 +1067,8 @@ direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug.
 
 Equipaggiamento
 
-Capitolo 5: Operazioni con l’estero61
-Art. 22a62
+Capitolo 5: Operazioni con l’estero62
+Art. 22a63
 
 Esportazione e transito, mediazione e commercio
 
@@ -1100,9 +1085,9 @@ b.
 
 legislazione sul controllo dei beni a duplice impiego, se il bene non è contemplato anche dalla legislazione sul materiale bellico.
 
-2 Sono fatti salvi gli articoli 22b, 23, 25a e 25b.63
+2 Sono fatti salvi gli articoli 22b, 23, 25a e 25b.64
 
-Art. 22b64
+Art. 22b65
 
 Bolletta di scorta
 
@@ -1125,13 +1110,13 @@ nonché i dati necessari all’identificazione delle persone coinvolte. Essa dev
 degli Stati coinvolti nell’esportazione delle armi da fuoco, delle loro parti essenziali
 o delle munizioni.
 
-61
-
 62
 
 63
 
 64
+
+65
 
 16
 
@@ -1143,8 +1128,8 @@ Introdotto dal n. I 1 della LF del 22 giu. 2001 concernente il coordinamento del
 civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 Nuovo testo giusta l’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
-FF 2004 5273).
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e; FF 2004
+5273).
 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa
 di Schengen e Dublino (RU 2008 447; FF 2004 5273). Nuovo testo giusta il n. I della LF
@@ -1153,7 +1138,7 @@ dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
 
 Armi, accessori di armi e munizioni. LF
 
-Art. 22c65
+Art. 22c66
 
 514.54
 
@@ -1163,16 +1148,16 @@ L’Amministrazione federale delle dogane effettua controlli a campione per veri
 armi da fuoco, le loro parti essenziali o le munizioni destinate all’esportazione.
 Art. 23
 
-Obbligo di dichiarazione66
+Obbligo di dichiarazione67
 
 1 Armi, parti di armi, essenziali o costruite appositamente, accessori di armi, muni-
 
 zioni ed elementi di munizioni sono denunziati in occasione dell’introduzione sul
 territorio svizzero conformemente alle disposizioni della legge federale del 18 marzo
-200567 sulle dogane.68
+200568 sulle dogane.69
 2 Il Consiglio federale stabilisce le eccezioni.
 
-Art. 2469
+Art. 2470
 
 Introduzione a titolo professionale sul territorio svizzero
 
@@ -1192,7 +1177,7 @@ commerciale del titolare dell’autorizzazione in merito alle armi, alle parti d
 essenziali o costruite appositamente, alle munizioni e agli elementi di munizioni
 introdotti a titolo professionale sul territorio svizzero.
 
-Art. 24a70
+Art. 24a71
 
 Autorizzazione specifica
 
@@ -1201,15 +1186,15 @@ Autorizzazione specifica
 fornitura specificatamente definita di armi, parti essenziali di armi, munizioni o elementi di munizioni, necessita di un’autorizzazione specifica.
 2 I titolari di un’autorizzazione specifica ai sensi del presente articolo che nell’arco
 
-di un anno non hanno dato adito ad alcuna contestazione in relazione all’introdu65
+di un anno non hanno dato adito ad alcuna contestazione in relazione all’introdu66
 
-66
 67
 68
 69
 70
+71
 
-Introdotto dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+Introdotto dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -1230,18 +1215,18 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 Equipaggiamento
 
 zione sul territorio svizzero, possono chiederne la commutazione in un’autorizzazione generale ai sensi degli articoli 24b o 24c.
-Art. 24b71
+Art. 24b72
 
 Autorizzazione generale per armi bianche
 
 Chiunque intende introdurre regolarmente e a titolo professionale sul territorio svizzero armi bianche o munizioni ed elementi di munizioni necessita di un’autorizzazione generale per armi bianche.
-Art. 24c72
+Art. 24c73
 
 Autorizzazione generale per armi, parti di armi e munizioni
 
 Chiunque intende introdurre regolarmente e a titolo professionale sul territorio svizzero armi, parti essenziali di armi, munizioni o elementi di munizioni necessita di
 un’autorizzazione generale per armi, parti di armi e munizioni.
-Art. 2573
+Art. 2574
 
 Introduzione sul territorio svizzero a titolo non professionale
 
@@ -1250,23 +1235,23 @@ Introduzione sul territorio svizzero a titolo non professionale
 parti essenziali di armi, munizioni o elementi di munizioni necessita di un’autorizzazione. L’autorizzazione è rilasciata ove il richiedente sia autorizzato all’acquisto
 del relativo oggetto.
 2 L’Ufficio centrale rilascia l’autorizzazione e ne stabilisce la durata. L’autorizzazione consente l’introduzione simultanea sul territorio svizzero di tre armi o parti
-essenziali di armi al massimo.74
-2bis Il Consiglio federale stabilisce la forma e gli allegati della domanda di autorizzazione; definisce la durata di validità dell’autorizzazione.75
+essenziali di armi al massimo.75
+2bis Il Consiglio federale stabilisce la forma e gli allegati della domanda di autorizzazione; definisce la durata di validità dell’autorizzazione.76
 3 Il Consiglio federale può prevedere eccezioni all’obbligo di autorizzazione per
 
-l’introduzione temporanea di armi bianche sul territorio svizzero.76
+l’introduzione temporanea di armi bianche sul territorio svizzero.77
 4 L’Ufficio
 
 centrale informa l’autorità competente del Cantone di domicilio del
 titolare dell’autorizzazione in merito alle armi, le parti di armi, essenziali o costruite
 appositamente, le munizioni e gli elementi di munizioni introdotti a titolo non professionale sul territorio svizzero.
 
-71
 72
 73
 74
 75
 76
+77
 
 18
 
@@ -1285,21 +1270,21 @@ dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 30
 
 Armi, accessori di armi e munizioni. LF
 
-Art. 25a77
+Art. 25a78
 
 514.54
 
-Introduzione temporanea di armi da fuoco nel traffico passeggeri78
+Introduzione temporanea di armi da fuoco nel traffico passeggeri79
 
 1 Chiunque, nel traffico passeggeri, intende introdurre temporaneamente sul territo-
 
 rio svizzero armi da fuoco e le relative munizioni necessita di un’autorizzazione ai
 sensi dell’articolo 25. L’autorizzazione può essere rilasciata per un anno al massimo
 e per uno o più viaggi. È rinnovabile, ma di volta in volta per una durata massima di
-un anno.79
+un anno.80
 2 A chi trasporta armi con sé, provenendo da uno Stato Schengen, l’autorizzazione è
 
-rilasciata soltanto se le armi sono registrate nella carta europea d’arma da fuoco.80
+rilasciata soltanto se le armi sono registrate nella carta europea d’arma da fuoco.81
 L’autorizzazione è iscritta nella carta europea d’arma da fuoco.
 3 Il Consiglio federale può prevedere eccezioni all’obbligo di autorizzazione per:
 
@@ -1318,32 +1303,32 @@ internazionali;
 
 d.
 
-agenti di sicurezza con mandato statale, nell’ambito di visite ufficiali annunciate.81
+agenti di sicurezza con mandato statale, nell’ambito di visite ufficiali annunciate.82
 
 4 Durante il soggiorno in Svizzera, la carta europea d’arma da fuoco deve essere
 
 sempre portata con sé e, su richiesta, presentata alle autorità.
-Art. 25b82
+Art. 25b83
 
 Esportazione temporanea di armi da fuoco nel traffico passeggeri
 
 1 Chi, nel traffico passeggeri, intende esportare temporaneamente armi da fuoco e le
 
 relative munizioni verso uno Stato Schengen deve chiedere alla competente autorità
-del Cantone di domicilio una carta europea d’arma da fuoco.83
+del Cantone di domicilio una carta europea d’arma da fuoco.84
 2 La carta europea d’arma da fuoco è rilasciata per le armi che il richiedente può ren-
 
 dere credibile di essere legittimato a possedere. La carta europea d’arma da fuoco è
 
-77
-
 78
+
 79
 80
 81
 82
-
 83
+
+84
 
 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
@@ -1375,7 +1360,7 @@ due anni.
 
 Capitolo 6:
 Custodia, porto e trasporto di armi e munizioni, porto abusivo
-di oggetti pericolosi84
+di oggetti pericolosi85
 Art. 26
 
 Custodia
@@ -1386,7 +1371,7 @@ zioni devono essere custoditi con diligenza e non devono essere accessibili a te
 non autorizzati.
 2 Ogni perdita di armi dev’essere segnalata immediatamente alla polizia.
 
-Art. 2785
+Art. 2786
 
 Porto di armi
 
@@ -1399,8 +1384,7 @@ capoverso 1.
 
 a.
 
-per le quali non sussistono motivi d’impedimento ai sensi dell’articolo 8
-capoverso 2;
+per le quali non sussistono motivi d’impedimento ai sensi dell’articolo 8 capoverso 2;
 
 b.
 
@@ -1418,8 +1402,8 @@ il territorio svizzero e può essere gravato da oneri. Le persone domiciliate al
 ottengono il permesso dall’autorità competente del Cantone d’entrata.
 4 Sono dispensati dal permesso:
 
-84
 85
+86
 
 20
 
@@ -1458,7 +1442,7 @@ un’autorizzazione quadro secondo l’articolo 27a.
 in particolare ai membri stranieri del personale delle missioni diplomatiche, delle
 missioni permanenti presso le organizzazioni internazionali, dei posti consolari e
 delle missioni speciali.
-Art. 27a86
+Art. 27a87
 
 Autorizzazione quadro nelle aree degli aeroporti svizzeri
 
@@ -1483,7 +1467,7 @@ b.
 4 L’autorizzazione quadro disciplina i luoghi d’impiego, il genere di armi, la colla-
 
 borazione con le autorità locali e l’entità delle funzioni di sicurezza.
-Art. 2887
+Art. 2888
 
 Trasporto di armi
 
@@ -1501,8 +1485,7 @@ all’arsenale o in provenienza dallo stesso;
 
 c.
 
-a un titolare di una patente di commercio di armi o in provenienza dallo
-stesso;
+a un titolare di una patente di commercio di armi o in provenienza dallo stesso;
 
 d.
 
@@ -1514,8 +1497,8 @@ in relazione a un cambiamento di domicilio.
 
 2 Durante il trasporto di armi da fuoco, armi e munizioni sono tenute separate.
 
-86
 87
+88
 
 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
@@ -1528,7 +1511,7 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 
 Equipaggiamento
 
-Art. 28a88
+Art. 28a89
 
 Porto abusivo di oggetti pericolosi
 
@@ -1546,8 +1529,8 @@ particolare per intimidire, minacciare o ferire persone.
 
 Capitolo 7:
 Autorizzazioni eccezionali, controllo, sanzioni amministrative ed
-emolumenti89
-Art. 28b90
+emolumenti90
+Art. 28b91
 
 Autorizzazioni eccezionali
 
@@ -1569,7 +1552,7 @@ c.
 
 le condizioni specifiche previste dalla legge sono adempite.
 
-Art. 2991
+Art. 2992
 Controllo
 1 Gli organi d’esecuzione cantonali sono autorizzati, in presenza del titolare di
 un’autorizzazione ai sensi della presente legge o del suo rappresentante, a:
@@ -1585,10 +1568,10 @@ dei documenti pertinenti.
 
 2 Gli organi d’esecuzione procedono al sequestro del materiale probatorio.
 
-88
 89
 90
 91
+92
 
 22
 
@@ -1622,9 +1605,9 @@ b.
 
 gli oneri del rilascio non siano più rispettati.
 
-2 ...92
+2 …93
 
-Art. 30a93
+Art. 30a94
 
 Comunicazione di autorizzazioni revocate e rifiutate
 
@@ -1634,7 +1617,7 @@ centrale indicandone i motivi.
 2 L’autorità che revoca un’autorizzazione comunica la decisione di revoca all’auto-
 
 rità che ha rilasciato l’autorizzazione e all’Ufficio centrale.
-Art. 30b94
+Art. 30b95
 
 Diritto di segnalazione
 
@@ -1648,17 +1631,17 @@ b.
 
 facendo uso di armi minaccia sé stesso o terzi.
 
-Art. 3195
+Art. 3196
 
 Sequestro e confisca
 
 1 L’autorità competente procede al sequestro di:
 
-92
 93
 94
 95
 96
+97
 
 a.
 
@@ -1671,7 +1654,7 @@ munizioni ed elementi di munizioni in possesso di persone per le quali sussiste 
 
 c.
 
-oggetti pericolosi portati abusivamente; 96
+oggetti pericolosi portati abusivamente;97
 
 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
@@ -1681,7 +1664,7 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 5405 art. 2 lett. d; FF 2006 2531).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Introdotto dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+Introdotto dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -1692,9 +1675,9 @@ lo scambio di note tra la Svizzera e la CE relativo al recepimento della diretti
 
 Equipaggiamento
 
-d.97 armi da fuoco, loro parti essenziali o relativi accessori, non contrassegnati
+d.98 armi da fuoco, loro parti essenziali o relativi accessori, non contrassegnati
 conformemente all’articolo 18a;
-e.98 unità elementari d’imballaggio delle munizioni, non contrassegnate conformemente all’articolo 18b.
+e.99 unità elementari d’imballaggio delle munizioni, non contrassegnate conformemente all’articolo 18b.
 2 Se sequestra armi, parti di armi, essenziali o costruite appositamente, accessori di
 
 armi, munizioni o elementi di munizioni, nonché oggetti pericolosi a una persona
@@ -1711,7 +1694,7 @@ minacciate o ferite con tali oggetti; o
 b.
 
 si tratta di oggetti di cui al capoverso 1 lettere d ed e che sono stati fabbricati
-o introdotti sul territorio svizzero dopo il 28 luglio 2010.99
+o introdotti sul territorio svizzero dopo il 28 luglio 2010.100
 
 4 L’autorità competente comunica all’Ufficio centrale la confisca definitiva di armi,
 
@@ -1719,7 +1702,7 @@ unitamente alla designazione esatta delle armi.
 5 Il Consiglio federale disciplina la procedura per i casi in cui la restituzione non è
 
 possibile.
-Art. 31a100
+Art. 31a101
 
 Presa in consegna di armi da parte dei Cantoni
 
@@ -1727,7 +1710,7 @@ I Cantoni sono tenuti a prendere in consegna gratuitamente armi, parti di armi,
 essenziali o costruite appositamente, accessori di armi, munizioni ed elementi di
 munizioni. Dai titolari di una patente di commercio di armi possono esigere un
 emolumento per la presa in consegna.
-Art. 31b101
+Art. 31b102
 
 Servizio di comunicazione
 
@@ -1735,25 +1718,24 @@ Servizio di comunicazione
 
 organizzazioni d’importanza nazionale attive nel settore delle armi.
 
-97
-
-Introdotta dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
-lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
-2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
 98
-Introdotta dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+
+Introdotta dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
 99
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Introdotta dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
+lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
+2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+100 Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-100 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
 101 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+102 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
 
 24
@@ -1766,7 +1748,7 @@ Armi, accessori di armi e munizioni. LF
 capoversi 3 e 4, 32k e 42a. Su richiesta, fornisce alle autorità di perseguimento
 penale cantonali e federali le necessarie informazioni.
 
-Art. 31c102
+Art. 31c103
 
 Ufficio centrale
 
@@ -1804,7 +1786,7 @@ per svolgere funzioni di sicurezza secondo l’articolo 27a.
 
 3 Il Consiglio federale disciplina i dettagli dell’attività dell’Ufficio centrale.
 
-Art. 31d103
+Art. 31d104
 
 Servizio nazionale di coordinamento per la valutazione delle
 tracce di armi da fuoco
@@ -1815,7 +1797,7 @@ mento per la valutazione centrale delle tracce di armi da fuoco secondo l’arti
 capoverso 1 lettere a e f.
 2 Esso è diretto dall’Ufficio centrale.
 
-Art. 32104
+Art. 32105
 
 Emolumenti
 
@@ -1828,13 +1810,13 @@ b.
 
 la custodia delle armi sequestrate.
 
-102
+103
 
 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
-103 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+104 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
-104 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+105 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 
 25
@@ -1843,11 +1825,11 @@ Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 20
 
 Equipaggiamento
 
-Capitolo 7a:105 Trattamento e protezione dei dati
-Sezione 1:106 Trattamento dei dati
+Capitolo 7a:106 Trattamento e protezione dei dati
+Sezione 1:107 Trattamento dei dati
 Art. 32a
 
-Sistemi d’informazione107
+Sistemi d’informazione108
 
 1 L’Ufficio centrale gestisce le seguenti banche dati:
 
@@ -1882,21 +1864,21 @@ nella commissione di reati o vittime di reati (ASWA).
 
 2 I Cantoni gestiscono un sistema d’informazione elettronico relativo all’acquisto di
 
-armi da fuoco.108
+armi da fuoco.109
 Art. 32b
 
-Contenuti dei sistemi d’informazione109
+Contenuti dei sistemi d’informazione110
 
 1 La DEWA e la DEWS contengono i dati seguenti:
 
-105
-
 106
-107
 
+107
 108
 
 109
+
+110
 
 26
 
@@ -1918,15 +1900,15 @@ Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
 FF 2004 5273).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-Introdotto dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+Introdotto dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -1970,8 +1952,7 @@ generalità e numero di registro delle persone che al proscioglimento dall’obb
 
 b.
 
-generalità e numero di registro delle persone cui in base alla legislazione
-militare è stata ritirata l’arma personale o l’arma personale in prestito;
+generalità e numero di registro delle persone cui in base alla legislazione militare è stata ritirata l’arma personale o l’arma personale in prestito;
 
 c.
 
@@ -2001,8 +1982,7 @@ genere di munizioni;
 
 c.
 
-generalità di vittime, autori di reati o possessori di armi, in relazione con
-reati;
+generalità di vittime, autori di reati o possessori di armi, in relazione con reati;
 
 d.
 
@@ -2018,7 +1998,7 @@ generalità e numero di registro dell’acquirente e dell’alienante;
 b.
 
 tipo, fabbricante, designazione, calibro e numero dell’arma, nonché data
-dell’alienazione.110
+dell’alienazione.111
 
 Art 32c
 
@@ -2028,10 +2008,10 @@ Comunicazione di dati
 
 cati alle seguenti autorità per l’adempimento dei loro compiti legali:
 a.
-110
+111
 
 autorità competenti dello Stato di domicilio o d’origine;
-Introdotto dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+Introdotto dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -2062,7 +2042,7 @@ lio della persona interessata.
 
 possono essere comunicati, su richiesta, alle autorità di perseguimento penale e alle
 autorità giudiziarie dei Cantoni e della Confederazione per l’adempimento dei loro
-compiti legali.111
+compiti legali.112
 4 Il Consiglio federale disciplina in quale misura devono essere comunicati i dati alle
 
 autorità federali e cantonali, nonché il controllo, la conservazione, la rettifica e la
@@ -2070,8 +2050,8 @@ cancellazione dei dati.
 
 Sezione 2:
 Trattamento e protezione dei dati nell’ambito degli accordi
-di associazione alla normativa di Schengen112
-Art. 32d113
+di associazione alla normativa di Schengen113
+Art. 32d114
 
 Comunicazione di dati personali a uno Stato Schengen
 
@@ -2089,17 +2069,17 @@ garantiscono un adeguato livello di protezione.
 nel caso specifico, essere comunicati dati personali se:
 a.
 
-111
+112
 
 la persona interessata ha, senza ombra di dubbio, dato il suo consenso; trattandosi di dati personali degni di particolare protezione o di profili della personalità, il consenso deve essere esplicito;
 
-Introdotto dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+Introdotto dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-112 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+113 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-113 Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
+114 Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
 dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
 
 28
@@ -2124,16 +2104,16 @@ adeguata della persona interessata.
 4 Il Consiglio federale definisce la portata delle garanzie da prestare e le relative
 
 modalità.
-Art. 32f114
+Art. 32f115
 Art. 32g
 
 Diritto d’accesso
 
-Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.115 Il detentore della collezione di dati fornisce inoltre le informazioni
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.116 Il detentore della collezione di dati fornisce inoltre le informazioni
 di cui dispone sull’origine dei dati.
-Art. 32h e 32i116
+Art. 32h e 32i117
 
-Sezione 3:117 Obblighi di comunicazione
+Sezione 3:118 Obblighi di comunicazione
 Art. 32j
 
 Comunicazioni nell’ambito dell’amministrazione militare
@@ -2150,18 +2130,18 @@ l’identità delle persone che, al proscioglimento dall’obbligo militare o al
 cessazione dell’attività in seno al Corpo delle guardie di confine, ricevono in
 proprietà un’arma, indicando il genere e il numero dell’arma;
 
-114
+115
 
 Abrogato dal n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
 quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010
-3387 3418; FF 2009 5873).
-115 Nuovo testo giusta il n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
-decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU
-2010 3387 3418; FF 2009 5873).
-116 Abrogati dal n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
+3387 3417; FF 2009 5873).
+116 Nuovo testo giusta il n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
+decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
+(RU 2010 3387 3417; FF 2009 5873).
+117 Abrogati dal n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
 quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010
-(RU 2010 3387 3418; FF 2009 5873).
-117 Introdotta dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+(RU 2010 3387 3417; FF 2009 5873).
+118 Introdotta dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
 
 29
@@ -2198,17 +2178,17 @@ c.
 l’acquisto di armi o parti di armi, essenziali o costruite appositamente.
 
 Capitolo 8: Disposizioni penali
-Art. 33118
+Art. 33119
 
-Delitti e crimini119
+Delitti e crimini120
 
 1 È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque
 
 intenzionalmente:
-a.120 senza diritto offre, aliena, procura per mediazione, acquista, possiede, fabbrica, modifica, trasforma, porta, esporta in uno Stato Schengen o introduce
+a.121 senza diritto offre, aliena, procura per mediazione, acquista, possiede, fabbrica, modifica, trasforma, porta, esporta in uno Stato Schengen o introduce
 sul territorio svizzero armi, parti di armi essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni;
 
-118
+119
 
 b.
 
@@ -2227,11 +2207,11 @@ viola gli obblighi di cui all’articolo 21;
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-119 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+120 Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-120 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+121 Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -2247,19 +2227,15 @@ e.
 in qualità di titolare di una patente di commercio di armi non custodisce in
 modo sicuro armi, parti di armi, essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni (art. 17 cpv. 2 lett. d).
 
-f.121 in qualità di titolare di una patente di commercio di armi:
-1. fabbrica o introduce sul territorio svizzero armi da fuoco, loro parti
-essenziali, accessori di armi o munizioni senza munirli di un contrassegno conformemente all’articolo 18a o 18b,
-2. offre, acquista, aliena o procura per mediazione armi da fuoco, loro
-parti essenziali, accessori di armi o munizioni non contrassegnati conformemente all’articolo 18a o 18b,
-3. offre, acquista, aliena o procura per mediazione armi da fuoco, loro
-parti essenziali o costruite appositamente, accessori di armi o munizioni
-introdotti illecitamente sul territorio svizzero.
+f.122 in qualità di titolare di una patente di commercio di armi:
+1. fabbrica o introduce sul territorio svizzero armi da fuoco, loro parti essenziali, accessori di armi o munizioni senza munirli di un contrassegno
+conformemente all’articolo 18a o 18b,
+2. offre, acquista, aliena o procura per mediazione armi da fuoco, loro parti essenziali, accessori di armi o munizioni non contrassegnati conformemente all’articolo 18a o 18b,
+3. offre, acquista, aliena o procura per mediazione armi da fuoco, loro parti essenziali o costruite appositamente, accessori di armi o munizioni introdotti illecitamente sul territorio svizzero.
 g.
 
-offre, aliena o procura per mediazione armi, parti di armi, essenziali o
-costruite appositamente, accessori di armi, munizioni o elementi di munizioni a persone ai sensi dell’articolo 7 capoverso 1 che non sono in grado di
-presentare un’autorizzazione eccezionale ai sensi dell’articolo 7 capoverso 2.
+offre, aliena o procura per mediazione armi, parti di armi, essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni a
+persone ai sensi dell’articolo 7 capoverso 1 che non sono in grado di presentare un’autorizzazione eccezionale ai sensi dell’articolo 7 capoverso 2.
 
 2 Chi ha agito per negligenza è punito con la multa. Nei casi di poca gravità si può
 
@@ -2267,32 +2243,31 @@ prescindere da ogni pena.
 3 È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria chi-
 
 unque senza diritto, intenzionalmente e per mestiere:
-a.122 offre, aliena, procura per mediazione, fabbrica, ripara, modifica, trasforma,
+a.123 offre, aliena, procura per mediazione, fabbrica, ripara, modifica, trasforma,
 esporta in uno Stato Schengen o introduce sul territorio svizzero armi, parti
 di armi, essenziali o costruite appositamente, accessori di armi, munizioni o
 elementi di munizioni;
 b.
 
-... 123
+…124
 
-c.124 offre, acquista, aliena o procura per mediazione armi da fuoco, loro parti
-essenziali o costruite appositamente, accessori di armi o munizioni non contrassegnati conformemente all’articolo 18a o 18b o introdotti illecitamente
+c.125 offre, acquista, aliena o procura per mediazione armi da fuoco, loro parti essenziali o costruite appositamente, accessori di armi o munizioni non contrassegnati conformemente all’articolo 18a o 18b o introdotti illecitamente
 sul territorio svizzero.
-121
+122
 
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-122 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+123 Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
-123 Abrogata dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero lo
+124 Abrogata dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero lo
 scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva 2008/51/CE
-che modifica la direttiva sulle armi, con effetto dal 28 lug. 2010 (RU 2010 2899;
-FF 2009 3051).
-124 Introdotta dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+che modifica la direttiva sulle armi, con effetto dal 28 lug. 2010 (RU 2010 2899; FF 2009
+3051).
+125 Introdotta dall’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero
 lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -2303,7 +2278,7 @@ lo scambio di note tra la Svizzera e la CE relativo al recepimento della diretti
 
 Equipaggiamento
 
-Art. 34125
+Art. 34126
 
 Contravvenzioni
 
@@ -2326,8 +2301,7 @@ viola il dovere di diligenza nell’alienare armi, parti di armi, essenziali o c
 
 d.
 
-non adempie gli obblighi secondo l’articolo 11 capoversi 1 e 2 o iscrive
-indicazioni false o incomplete nel contratto;
+non adempie gli obblighi secondo l’articolo 11 capoversi 1 e 2 o iscrive indicazioni false o incomplete nel contratto;
 
 e.
 
@@ -2361,25 +2335,25 @@ k.
 
 ricorre a forme di offerta vietate (art. 7b);
 
-l.126 l. ottiene fraudolentemente la bolletta di scorta grazie a indicazioni false o
+l.127 l. ottiene fraudolentemente la bolletta di scorta grazie a indicazioni false o
 incomplete;
-lbis.127 esporta armi da fuoco, loro parti essenziali o munizioni (art. 22b cpv. 1) in
+lbis.128 esporta armi da fuoco, loro parti essenziali o munizioni (art. 22b cpv. 1) in
 uno Stato Schengen senza allegare la bolletta di scorta alla spedizione;
 m. in occasione dell’entrata in provenienza da uno Stato Schengen porta con sé
 armi da fuoco, parti di armi, essenziali o costruite appositamente, oppure
 munizioni senza la carta europea d’armi da fuoco (art. 25a cpv. 4);
 n.
 
-125
+126
 
 trasporta un’arma da fuoco senza tenere separate arma e munizioni (art. 28
 cpv. 2);
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-126 Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
+127 Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
 dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
-127 Introdotta dal n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
+128 Introdotta dal n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
 dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
 
 32
@@ -2390,9 +2364,7 @@ o.
 
 514.54
 
-in altro modo contravviene intenzionalmente a una disposizione della
-presente legge la cui violazione è dichiarata punibile dal Consiglio federale
-nelle disposizioni esecutive.
+in altro modo contravviene intenzionalmente a una disposizione della presente legge la cui violazione è dichiarata punibile dal Consiglio federale nelle disposizioni esecutive.
 
 2 Nei casi di poca gravità si può prescindere da ogni pena.
 
@@ -2401,7 +2373,7 @@ Art. 35
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
-federale del 22 marzo 1974128 sul diritto penale amministrativo.
+federale del 22 marzo 1974129 sul diritto penale amministrativo.
 Art. 36
 
 Perseguimento penale
@@ -2412,12 +2384,12 @@ sostiene il coordinamento del procedimento tra i Cantoni.
 2 L’Amministrazione delle dogane è competente per il procedimento e il giudizio
 
 delle contravvenzioni alla presente legge in materia di transito nel traffico turistico e
-d’importazione di armi.129
+d’importazione di armi.130
 3 Se una contravvenzione secondo il capoverso 2 è parimenti un’infrazione contro la
 
 legislazione sulle dogane o la legislazione relativa all’imposta sul valore aggiunto, la
 pena è quella prevista per l’infrazione più grave; può essere aumentata in modo appropriato.
-Art. 37130
+Art. 37131
 
 Capitolo 9: Disposizioni finali
 Art. 38
@@ -2430,24 +2402,25 @@ competente la Confederazione.
 2 Essi emanano le disposizioni per l’esecuzione cantonale e le comunicano alle auto-
 
 rità federali.
+Art. 39132
 
-128
 129
+130
 
 RS 313.0
 Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-130 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
+131 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+132 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
 
 33
 
 514.54
+Art. 40
 
 Equipaggiamento
-
-Art. 39131
-Art. 40
 
 Disposizioni d’esecuzione del Consiglio federale
 
@@ -2459,10 +2432,10 @@ legge.
 2 Disciplina segnatamente forma e contenuto delle autorizzazioni.
 3 Designa le autorità che immettono direttamente i dati nelle banche dati della Con-
 
-federazione.132
+federazione.133
 4 Può deferire compiti d’esecuzione all’Amministrazione delle dogane.
 
-Art. 41133
+Art. 41134
 Art. 42
 
 Disposizione transitoria
@@ -2474,30 +2447,32 @@ d’autorizzazione entro il termine di un anno a partire dall’entrata in vigor
 2 I diritti acquisiti sono garantiti fino alla decisione in merito alla domanda.
 3 Restano valide le autorizzazioni d’importazione, esportazione e transito rilasciate
 
-secondo la legge federale del 30 giugno 1972134 e del 13 dicembre 1996135 sul materiale bellico.
+secondo la legge federale del 30 giugno 1972135 e del 13 dicembre 1996136 sul materiale bellico.
 4 Chiunque in base al diritto previgente è già in possesso di un’autorizzazione d’im-
 
 portazione, d’esportazione e di transito a titolo professionale di armi, parti essenziali
-di armi, munizioni ed elementi di munizione può continuare a introdurre sul territorio svizzero e a esportare questi oggetti sulla base di tale autorizzazione.136
+di armi, munizioni ed elementi di munizione può continuare a introdurre sul territorio svizzero e a esportare questi oggetti sulla base di tale autorizzazione.137
 5 Chiunque è già in possesso di armi, parti di armi, essenziali o costruite apposita-
 
 mente secondo l’articolo 5 capoverso 2, oppure accessori di armi secondo l’articolo 5 capoverso 1 lettera g deve notificarlo alle autorità cantonali competenti per il
 rilascio delle autorizzazioni eccezionali entro tre mesi dall’entrata in vigore della
-presente disposizione. 137
-131
-132
+presente disposizione.138
+6 Entro sei mesi dall’entrata in vigore del divieto ai sensi dell’articolo 5 capoverso 2
 
+può essere presentata una domanda di autorizzazione eccezionale. La presente
+disposizione non si applica a chi è già in possesso di un’autorizzazione eccezionale
+per l’acquisto di un’arma. Chi non intende presentare tale domanda deve, entro sei
 133
+
 134
 135
 136
 137
+138
 
 34
 
-Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
 direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
 (RU 2010 2899; FF 2009 3051).
@@ -2514,16 +2489,11 @@ Armi, accessori di armi e munizioni. LF
 
 514.54
 
-6 Entro sei mesi dall’entrata in vigore del divieto ai sensi dell’articolo 5 capoverso 2
-
-può essere presentata una domanda di autorizzazione eccezionale. La presente
-disposizione non si applica a chi è già in possesso di un’autorizzazione eccezionale
-per l’acquisto di un’arma. Chi non intende presentare tale domanda deve, entro sei
-mesi dall’entrata in vigore del divieto, alienare gli oggetti a una persona legittimata.138
+mesi dall’entrata in vigore del divieto, alienare gli oggetti a una persona legittimata.139
 7 Se la domanda di autorizzazione eccezionale è respinta, gli oggetti in questione
 
-devono essere alienati a una persona legittimata entro quattro mesi dalla reiezione.139
-Art. 42a140
+devono essere alienati a una persona legittimata entro quattro mesi dalla reiezione.140
+Art. 42a141
 
 Disposizione transitoria della modifica del 17 dicembre 2004
 
@@ -2549,19 +2519,19 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1999141
+Data dell’entrata in vigore: 1° gennaio 1999142
 
-138
+139
 
 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
-139 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+140 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
 5405 art. 2 lett. d; FF 2006 2531).
-140 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
+141 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
 Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
 FF 2004 5273).
-141 DCF del 21 set. 1998
+142 DCF del 21 set. 1998
 
 35
 
@@ -2569,47 +2539,46 @@ FF 2004 5273).
 
 Equipaggiamento
 
-Allegato142
+Allegato143
 (art. 4 cpv. 2bis)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen sono:
 
-142
 143
 144
 145
 146
 147
+148
 
 36
 
 a.
 
-l’Accordo del 26 ottobre 2004143 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 2004144 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-l’Accordo del 26 ottobre 2004144 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+l’Accordo del 26 ottobre 2004145 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 2004145 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+l’Accordo del 17 dicembre 2004146 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 2005146 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 2005147 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 2008147 tra la Confederazione Svizzera,
+il Protocollo del 28 febbraio 2008148 tra la Confederazione Svizzera,
 l’Unione europea, la Comunità europea e il Principato del Liechtenstein
 sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante
 l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
@@ -2621,4 +2590,4 @@ RS 0.362.31
 RS 0.362.1
 RS 0.362.32
 RS 0.362.33
-RS 0.362.311; non ancora pubblicato.
+RS 0.362.311
