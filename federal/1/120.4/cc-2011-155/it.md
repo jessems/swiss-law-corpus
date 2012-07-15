@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120401-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 4 marzo 2011 (Stato 1° aprile 2012)
+del 4 marzo 2011 (Stato 16 luglio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 1, 3 e 4, 21 capoversi 1, 4 e 5 nonché 30 della legge
@@ -101,9 +101,7 @@ i dati ai sensi dell’articolo 20 capoverso 2 lettere a–d LMSI. Per la verifi
 necessari ai controlli di sicurezza relativi alle persone, il servizio specializzato
 CSP CaF ha un accesso diretto mediante procedura di richiamo ai registri e alle
 banche dati di cui all’articolo 19 capoverso 1. Al riguardo esso può rivolgersi direttamente anche alle autorità di sicurezza della Confederazione e dei Cantoni.
-4 Nell’adempimento dei rispettivi compiti le autorità di controllo non sono vincolate
-
-da istruzioni.
+4 ...6
 
 Capitolo 2: Modalità del controllo di sicurezza relativo alle persone
 Sezione 1: Persone sottoposte al controllo
@@ -116,7 +114,7 @@ Agenti della Confederazione
 sottoposte a un controllo di sicurezza relativo alle persone.
 2 Sono fatte salve le disposizioni dei trattati internazionali.
 
-Art. 56
+Art. 57
 
 Persone soggette all’obbligo di leva, militari e militi della protezione
 civile
@@ -127,12 +125,14 @@ sente ordinanza:
 a.
 
 6
+7
 
 2
 
 le persone soggette all’obbligo di leva e i militari previsti per assumere una
 delle funzioni di cui all’allegato 2;
 
+Abrogato dal n. I dell'O del 15 giu. 2012, con effetto dal 16 lug. 2012 (RU 2012 3765).
 Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1153).
 
@@ -210,7 +210,7 @@ Verifica preliminare
 
 richiedente può rinunciare al controllo di sicurezza se constata nel
 Sistema informatizzato per i controlli di sicurezza relativi alle persone (SIBAD) di
-cui agli articoli 144–149 della legge federale del 3 ottobre 20087 sui sistemi
+cui agli articoli 144–149 della legge federale del 3 ottobre 20088 sui sistemi
 d’informazione militari che la persona da controllare è già stata sottoposta a un
 controllo di sicurezza nel corso dei cinque anni precedenti la verifica preliminare.
 2 L’autorità richiedente avvia un controllo di sicurezza relativo alle persone se nel
@@ -252,11 +252,11 @@ a.
 
 gli agenti della Confederazione e gli impiegati dei Cantoni che hanno regolarmente accesso a informazioni o materiale classificati CONFIDENZIALE;
 
-b.8 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
+b.9 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
 informazioni o materiale classificati CONFIDENZIALE;
 
-7
 8
+9
 
 4
 
@@ -272,24 +272,17 @@ e.
 
 le persone che, in virtù di trattati internazionali, hanno accesso a informazioni o materiale classificati CONFIDENZIALE;
 
-f.9
-
-in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
-
 RS 510.91
 Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
 
 Controlli di sicurezza relativi alle persone
 
-1.
-2.
-
 120.4
 
-a informazioni o materiale classificati CONFIDENZIALE,
-alla zona protetta 2 di un impianto militare.
-
+f.10 in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
+1. a informazioni o materiale classificati CONFIDENZIALE,
+2. alla zona protetta 2 di un impianto militare.
 3 L’autorità di controllo rileva i dati ai sensi dell’articolo 20 capoverso 2 lettere a e d
 
 LMSI.
@@ -325,11 +318,11 @@ a.
 
 gli agenti della Confederazione e gli impiegati dei Cantoni che hanno regolarmente accesso a informazioni o materiale classificati SEGRETO;
 
-b.10 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
+b.11 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
 informazioni o materiale classificati SEGRETO;
 
-9
 10
+11
 
 c.
 
@@ -351,11 +344,6 @@ giustizia o polizia rilevanti per la sicurezza interna o esterna e che in tale
 ambito hanno regolarmente accesso a dati personali degni di particolare protezione, la cui divulgazione può pregiudicare gravemente i diritti individuali
 delle persone interessate;
 
-g.
-
-in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
-1. a informazioni o materiale classificati SEGRETO,
-
 Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
 Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
@@ -367,18 +355,20 @@ Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen.
 
 Sicurezza della Confederazione
 
-2.
+g.
 
-alla zona protetta 3 di un impianto militare.
+in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
+1. a informazioni o materiale classificati SEGRETO,
+2. alla zona protetta 3 di un impianto militare.
 
 3 L’autorità di controllo rileva i dati ai sensi dell’articolo 20 capoverso 2 lettere a, b
 
 e d LMSI nonché i dati del Registro nazionale di polizia secondo l’ordinanza del
-15 ottobre 200811 sul Registro nazionale di polizia.12
+15 ottobre 200812 sul Registro nazionale di polizia.13
 4 Può inoltre rilevare i dati ai sensi dell’articolo 20 capoverso 2 lettere c, e ed f
 
 LMSI e chiedere alla persona interessata di compilare il modulo «Ulteriori dati
-personali» se:13
+personali» se:14
 a.
 
 la persona interessata figura in uno dei registri di cui all’articolo 20 capoverso 2 LMSI;
@@ -432,7 +422,6 @@ trasparenza.
 con audizione le persone che:
 a.
 
-11
 12
 13
 14
@@ -441,22 +430,22 @@ a.
 
 sono nominate dal Consiglio federale, eccettuati:
 1. i vicecancellieri della Confederazione,
-2. l’incaricato federale della protezione dei dati e della trasparenza,
-3.14 i membri delle commissioni extraparlamentari; se tuttavia i membri
-delle commissioni extraparlamentari soddisfano i criteri di cui al capoRS 361.4
+
+RS 361.4
 Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1153).
 Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1153).
-RU 2012 397
 
 Controlli di sicurezza relativi alle persone
 
 120.4
 
-verso 1 lettere a o b, il controllo di sicurezza ampliato con audizione
+2. l’incaricato federale della protezione dei dati e della trasparenza,
+3.15 i membri delle commissioni extraparlamentari; se tuttavia i membri
+delle commissioni extraparlamentari soddisfano i criteri di cui al capoverso 1 lettere a o b, il controllo di sicurezza ampliato con audizione
 viene eseguito dal servizio specializzato CSP CaF,
-4.15 i presidenti, i giudici e i giudici supplenti dei tribunali militari e dei tribunali militari d’appello;
+4.16 i presidenti, i giudici e i giudici supplenti dei tribunali militari e dei tribunali militari d’appello;
 b.
 
 appartengono alla Protezione delle informazioni e delle opere del DDPS;
@@ -499,21 +488,14 @@ Avvio
 1 L’autorità competente per l’avvio di un controllo di sicurezza relativo alle persone
 
 (autorità richiedente) è:
+a.
 
 15
-
-a.
+16
 
 per gli agenti della Confederazione: l’autorità competente per la preparazione dell’assunzione o per l’attribuzione dei compiti;
 
-b.
-
-per le persone soggette all’obbligo di leva e i militari: lo Stato maggiore di
-condotta dell’esercito (SMCOEs) in seno all’Aggruppamento Difesa del
-DDPS; possono richiedere allo SMCOEs l’avvio del controllo di sicurezza
-anche le seguenti persone: i comandanti di Grandi Unità, degli stati maggiori
-di comando, dei corpi di truppa, dei centri di competenza, dei settori «Istru-
-
+RU 2012 397
 Introdotto dal n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 
 7
@@ -522,10 +504,17 @@ Introdotto dal n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012
 
 Sicurezza della Confederazione
 
-zione e supporto», dei servizi di perfezionamento della truppa o dei servizi
+b.
+
+per le persone soggette all’obbligo di leva e i militari: lo Stato maggiore di
+condotta dell’esercito (SMCOEs) in seno all’Aggruppamento Difesa del
+DDPS; possono richiedere allo SMCOEs l’avvio del controllo di sicurezza
+anche le seguenti persone: i comandanti di Grandi Unità, degli stati maggiori
+di comando, dei corpi di truppa, dei centri di competenza, dei settori «Istruzione e supporto», dei servizi di perfezionamento della truppa o dei servizi
 d’istruzione di base nonché i comandanti o i capi del quartiere generale
 dell’esercito e degli stati maggiori del Consiglio federale;
-bbis.16 per i militi della protezione civile: l’ufficio cantonale responsabile della
+
+bbis.17 per i militi della protezione civile: l’ufficio cantonale responsabile della
 protezione civile;
 c.
 
@@ -571,11 +560,7 @@ essa ne informa per scritto l’autorità di controllo competente.
 3 Le autorità di controllo possono richiedere gli originali dei moduli relativi ai con-
 
 trolli di sicurezza ed eseguire pertinenti verifiche.
-4 Gli originali dei moduli relativi ai controlli di sicurezza sono conservati dall’auto-
-
-rità richiedente.
-
-16
+17
 
 8
 
@@ -583,9 +568,12 @@ Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (
 
 Controlli di sicurezza relativi alle persone
 
-Art. 16
-
 120.4
+
+4 Gli originali dei moduli relativi ai controlli di sicurezza sono conservati dall’auto-
+
+rità richiedente.
+Art. 16
 
 Revoca
 
@@ -615,15 +603,19 @@ Art. 18
 
 Ripetizione
 
-1 Il controllo di sicurezza relativo alle persone è ripetuto almeno ogni cinque anni:
+1 Il controllo di sicurezza relativo alle persone è ripetuto dopo:
 
 a.
 
-nel caso delle persone di cui all’articolo 11 capoverso 2 lettere a–f;
+otto anni nel caso delle persone di cui all’articolo 10 capoverso 2 lettere a–e;
 
 b.
 
-nel caso delle persone di cui all’articolo 12 capoverso 1 lettere a–e e capoverso 2 lettere a–c.
+sei anni nel caso delle persone di cui all’articolo 11 capoverso 2 lettere a–f;
+
+c.
+
+cinque anni nel caso delle persone di cui all’articolo 12 capoverso 1 lettere a–e e capoverso 2 lettere a–c.18
 
 2 Se l’autorità richiedente ha motivo di ritenere che dall’ultimo controllo sono
 emersi nuovi rischi o è a conoscenza di un procedimento penale contro la persona
@@ -638,6 +630,18 @@ personale soggetto all’obbligo di trasferimento e impiegato all’estero.
 6 La procedura si fonda sul livello di controllo determinante al momento dell’avvio
 
 del controllo.
+
+18
+
+Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3765).
+
+9
+
+120.4
+
+Sicurezza della Confederazione
+
 Art. 19
 
 Raccolta dei dati
@@ -646,27 +650,20 @@ Raccolta dei dati
 
 tamente accesso mediante una procedura di richiamo, nella misura stabilita dalle
 pertinenti ordinanze concernenti i registri, ai registri e alle banche dati seguenti:
-
-9
-
-120.4
-
-Sicurezza della Confederazione
-
 a.
 
 casellario giudiziale informatizzato secondo l’ordinanza VOSTRA del
-29 settembre 200617;
+29 settembre 200619;
 
 b.
 
-registro nazionale di polizia secondo l’ordinanza del 15 ottobre 200818 sul
+registro nazionale di polizia secondo l’ordinanza del 15 ottobre 200820 sul
 Registro nazionale di polizia;
 
 c.
 
 Sistema d’informazione Sicurezza interna (ISIS) secondo l’ordinanza del
-4 dicembre 200919 sui sistemi d’informazione del Servizio delle attività
+4 dicembre 200921 sui sistemi d’informazione del Servizio delle attività
 informative della Confederazione.
 
 2 Il servizio specializzato CSP DDPS può richiedere, per il tramite degli organi di
@@ -706,10 +703,9 @@ pratica è urgente, prima di concludere il controllo di sicurezza può informare
 scritto l’autorità decisionale, il capo del dipartimento competente o il cancelliere
 della Confederazione e la persona interessata in merito alle informazioni raccolte
 fino a quel momento nel quadro del controllo.
-
-17
-18
 19
+20
+21
 
 10
 
@@ -731,9 +727,9 @@ Diritto d’essere sentiti
 capoverso 1 lettera a, l’autorità di controllo offre alla persona interessata l’opportunità di pronunciarsi per scritto sull’esito degli accertamenti.
 2 La persona interessata può visionare in qualsiasi momento il fascicolo relativo al
 
-controllo; sono fatti salvi l’articolo 9 della legge federale del 19 giugno 199220 sulla
+controllo; sono fatti salvi l’articolo 9 della legge federale del 19 giugno 199222 sulla
 protezione dei dati nonché gli articoli 27 e 28 della legge federale del 20 dicembre
-196821 sulla procedura amministrativa.
+196823 sulla procedura amministrativa.
 Art. 22
 
 Decisione
@@ -776,8 +772,8 @@ relativo alle persone in relazione con un’altra funzione o attività, l’auto
 
 giudicato nei casi in cui ha emanato una decisione secondo l’articolo 22 capoverso 1
 lettere b–d.
-20
-21
+22
+23
 
 RS 235.1
 RS 172.021
@@ -797,7 +793,7 @@ personale dell’esercito.
 5 Gli uffici cantonali responsabili della protezione civile garantiscono l’iscrizione
 
 della dichiarazione di sicurezza dei militi della protezione civile e del relativo livello
-di controllo nel sistema cantonale di controllo.22
+di controllo nel sistema cantonale di controllo.24
 
 Capitolo 3: Compiti dell’autorità decisionale
 Art. 24
@@ -830,14 +826,14 @@ ne. I terzi sono informati in merito alla decisione dal rispettivo datore di lav
 l’autorità di controllo emana una dichiarazione di sicurezza e l’autorità decisionale
 assegna la funzione o l’attività, nel caso di militari, militi della protezione civile e
 terzi nonché in caso di ripetizioni del controllo di sicurezza l’informazione alla
-persona interessata può essere omessa.23
+persona interessata può essere omessa.25
 2 Se l’autorità di controllo ha emanato una decisione secondo l’articolo 22 capo-
 
 verso 1 lettere b–d, l’autorità decisionale informa per scritto detta autorità in merito
 alla sua decisione.
 
-22
-23
+24
+25
 
 12
 
@@ -923,7 +919,7 @@ Art. 31
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 19 dicembre 200124 sui controlli di sicurezza relativi alle persone
+1 L’ordinanza del 19 dicembre 200126 sui controlli di sicurezza relativi alle persone
 
 è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 3.
@@ -952,7 +948,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2011.
 
-24
+26
 
 14
 
@@ -963,7 +959,7 @@ La presente ordinanza entra in vigore il 1° aprile 2011.
 
 Controlli di sicurezza relativi alle persone
 
-Allegato 125
+Allegato 127
 (art. 4 cpv. 1)
 
 Funzioni dell’Amministrazione federale per le quali è necessario
@@ -990,7 +986,7 @@ Membri dell’Organo direttivo in materia di sicurezza e loro supplenti permanen
 Direttori degli aggruppamenti e degli Uffici nonché loro supplenti
 Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
-25
+27
 
 Aggiornato n. II dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 
@@ -1745,7 +1741,7 @@ della sicurezza nucleare
 
 Tutte
 
-3. Funzioni in seno ai Servizi del Parlamento26
+3. Funzioni in seno ai Servizi del Parlamento28
 Unità amministrative
 
 Funzioni
@@ -1766,7 +1762,7 @@ della gestione e della Delegazione
 delle Commissioni della gestione
 Controllo parlamentare
 dell’amministrazione
-26
+28
 
 Tutte
 
@@ -1843,14 +1839,14 @@ Apprendisti
 
 Tutte
 
-4. Funzioni in seno al Tribunale penale federale27
+4. Funzioni in seno al Tribunale penale federale29
 Tutte, eccettuati i giudici
 
-5. Funzioni in seno al Ministero pubblico della Confederazione28
+5. Funzioni in seno al Ministero pubblico della Confederazione30
 Tutte, eccettuato il procuratore generale della Confederazione e il sostituto procuratore generale della Confederazione
 
-27
-28
+29
+30
 
 26
 
@@ -1874,7 +1870,7 @@ all’estero, a informazioni classificate o a zone militari vietate.
 
 Sicurezza della Confederazione
 
-Allegato 229
+Allegato 231
 (art. 5 cpv. 1)
 
 Funzioni dell’esercito per le quali deve essere eseguito
@@ -1933,7 +1929,7 @@ Cp SM gran, cp gran, cp espl gran
 
 Tutte
 
-29
+31
 
 28
 
@@ -2045,7 +2041,7 @@ Tutte
 11. Giustizia militare (GM)
 Formazioni
 
-Funzioni30
+Funzioni32
 
 SM UUC
 
@@ -2082,7 +2078,7 @@ Dist eser BLEs, dist eser esercizi BLEs
 Tutte; il DDPS può
 prevedere eccezioni
 
-30
+32
 
 30
 
@@ -2131,9 +2127,9 @@ Allegato 3
 (art. 31 cpv. 2)
 
 Modifica del diritto vigente
-…31
+…33
 
-31
+33
 
 32
 

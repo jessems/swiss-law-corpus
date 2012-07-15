@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120401-fr-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 4 mars 2011 (Etat le 1er avril 2012)
+du 4 mars 2011 (Etat le 16 juillet 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 1, 3 et 4, 21, al. 1, 4 et 5, et 30, de la loi fédérale du 21 mars 1997
@@ -105,9 +105,7 @@ l’art. 12, al. 2, avec le soutien du Service spécialisé CSP DDPS.
 directement, par une procédure d’appel, aux registres et aux banques de données
 visés à l’art. 19, al. 1, pour vérifier les données nécessaires à la procédure de
 contrôle. Il peut également, à ce propos, s’adresser directement aux autorités chargées de la sécurité de la Confédération et des cantons.
-4 L’autorité chargée du contrôle s’acquitte de ses tâches sans être liée par des ins-
-
-tructions.
+4 ...6
 
 Chapitre 2
 Section 1
@@ -124,13 +122,14 @@ Personnes au service de la Confédération
 contrôle de sécurité.
 2 Les dispositions des conventions internationales sont réservées.
 
-Art. 56
+Art. 57
 
 Conscrits, militaires et membres de la protection civile
 
 1 Font l’objet d’un contrôle de sécurité en vertu de la présente ordonnance:
 
 6
+7
 
 2
 
@@ -144,6 +143,7 @@ b.
 les membres de la protection civile qui ont accès à des informations ou à du
 matériel classifiés CONFIDENTIEL ou SECRET ou à la zone de protection 2 ou 3 d’une installation militaire.
 
+Abrogé par le ch. I de l’O du 15 juin 2012, avec effet au 16 juillet 2012 (RO 2012 3765).
 Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
 (RO 2012 1153).
 
@@ -213,9 +213,9 @@ Vérification préalable
 
 système d’information du contrôle de sécurité relatif aux personnes (SICSP) visé par
 les art. 144 à 149 de la loi fédérale du 3 octobre 2008 sur les systèmes d’information
-de l’armée7, que la personne à contrôler a déjà fait l’objet d’un contrôle de sécurité
+de l’armée8, que la personne à contrôler a déjà fait l’objet d’un contrôle de sécurité
 au cours des cinq dernières années.
-7
+8
 
 RS 510.91
 
@@ -262,7 +262,7 @@ a.
 
 les personnes au service de la Confédération ou des cantons ayant régulièrement accès à des informations ou du matériel classifiés CONFIDENTIEL;
 
-b.8 les militaires, les membres de la protection civile et les tiers ayant accès à
+b.9 les militaires, les membres de la protection civile et les tiers ayant accès à
 des informations ou du matériel classifiés CONFIDENTIEL;
 c.
 
@@ -278,19 +278,16 @@ e.
 les personnes qui, en raison d’un accord international, se voient conférer un
 accès à des informations ou du matériel classifiés CONFIDENTIEL;
 
-f.9
-
-lors du recrutement, les conscrits appelés à exercer une fonction donnant
+f.10 lors du recrutement, les conscrits appelés à exercer une fonction donnant
 accès à:
 1. des informations ou à du matériel classifiés CONFIDENTIEL,
 2. la zone de protection 2 d’une installation militaire.
-
 3 L’autorité chargée du contrôle recueille les données conformément à l’art. 20, al. 2,
 
 let. a et d, LMSI.
 
-8
 9
+10
 
 4
 
@@ -306,7 +303,7 @@ Contrôles de sécurité relatifs aux personnes
 4 Elle peut également recueillir les données conformément à l’art. 20, al. 2, let. b, c,
 
 e et f, LMSI, et demander à la personne concernée de remplir le formulaire «Autres
-informations sur la personne»:10
+informations sur la personne»:11
 a.
 
 si la personne concernée est inscrite dans l’un des registres visés à l’art. 20,
@@ -336,11 +333,11 @@ a.
 
 les personnes au service de la Confédération ou des cantons ayant régulièrement accès à des informations ou du matériel classifiés SECRET;
 
-b.11 les militaires, les membres de la protection civile et les tiers ayant accès à
+b.12 les militaires, les membres de la protection civile et les tiers ayant accès à
 des informations ou à du matériel classifiés SECRET;
 
-10
 11
+12
 
 c.
 
@@ -384,11 +381,11 @@ Sécurité de la Confédération
 3 L’autorité chargée du contrôle recueille les données conformément à l’art. 20, al. 2,
 
 let. a, b et d, LMSI et les données figurant dans l’index national de police en vertu
-de l’ordonnance du 15 octobre 2008 sur l’index national de police12.13
+de l’ordonnance du 15 octobre 2008 sur l’index national de police13.14
 4 Elle peut également recueillir les données conformément à l’art. 20, al. 2, let. c, e
 
 et f, LMSI, et demander à la personne concernée de remplir le formulaire «Autres
-informations sur la personne»:14
+informations sur la personne»:15
 a.
 
 si la personne concernée est inscrite dans l’un des registres visés à l’art. 20,
@@ -442,9 +439,9 @@ la transparence.
 tion pour les personnes:
 a.
 
-12
 13
 14
+15
 
 6
 
@@ -464,7 +461,7 @@ Contrôles de sécurité relatifs aux personnes
 
 120.4
 
-4.15 des présidents, des juges et des juges suppléants des tribunaux militaires et des tribunaux militaires d’appel;
+4.16 des présidents, des juges et des juges suppléants des tribunaux militaires et des tribunaux militaires d’appel;
 b.
 
 appartenant à la Direction de la protection des informations et des objets;
@@ -513,7 +510,7 @@ Introduction
 
 (autorités requérantes) sont les suivants:
 
-15
+16
 
 a.
 
@@ -538,7 +535,7 @@ Sécurité de la Confédération
 
 la troupe, les services d’instruction de base, les commandants et les chefs du
 quartier général et des états-majors du Conseil fédéral;
-bbis.16 pour les membres de la protection civile: l’autorité cantonale compétente
+bbis.17 pour les membres de la protection civile: l’autorité cantonale compétente
 en matière de protection civile;
 c.
 
@@ -586,7 +583,7 @@ fait part, par écrit, à l’autorité chargée du contrôle.
 contrôle et procéder à une vérification appropriée de ce dernier.
 4 L’autorité requérante conserve l’original du formulaire de contrôle.
 
-16
+17
 
 8
 
@@ -626,15 +623,20 @@ Art. 18
 
 Répétition du contrôle de sécurité
 
-1 Le contrôle de sécurité est répété au moins tous les cinq ans:
+1 Le contrôle de sécurité relatif aux personnes est répété au bout de:
 
 a.
 
-pour les personnes visées à l’art. 11, al. 2, let. a à f;
+huit ans pour les personnes visées à l’art. 10, al.2, let. a à e;
 
 b.
 
-pour les personnes visées à l’art. 12, al. 1, let. a à e, et 2, let. a à c.
+six ans pour les personnes visées à l’art. 11, al. 2, let. a à f;
+
+c.
+
+cinq ans pour les personnes visées à l’art. 12, al. 1, let. a à e, et al. 2, let. a
+à c.18
 
 2 L’autorité
 
@@ -656,6 +658,18 @@ vés.
 
 procédure est déterminée en fonction du degré de contrôle applicable au
 moment où elle est entamée.
+
+18
+
+Nouvelle teneur selon le ch. I du l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3765).
+
+9
+
+120.4
+
+Sécurité de la Confédération
+
 Art. 19
 
 Récolte des données
@@ -664,25 +678,18 @@ Récolte des données
 
 en ligne direct aux registres et aux bases de données ci-après, dans la limite prescrite
 par les ordonnances édictées à cet effet:
-
-9
-
-120.4
-
-Sécurité de la Confédération
-
 a.
 
-le casier judiciaire informatisé, conformément à l’ordonnance du 29 septembre 2006 sur le casier judiciaire17;
+le casier judiciaire informatisé, conformément à l’ordonnance du 29 septembre 2006 sur le casier judiciaire19;
 
 b.
 
 l’index national de police, conformément à l’ordonnance du 15 octobre 2008
-sur l’index national de police18;
+sur l’index national de police20;
 
 c.
 
-le système d’information sécurité intérieure (ISIS), conformément à l’ordonnance du 4 décembre 2009 sur les systèmes d’information du Service de renseignement de la Confédération19.
+le système d’information sécurité intérieure (ISIS), conformément à l’ordonnance du 4 décembre 2009 sur les systèmes d’information du Service de renseignement de la Confédération21.
 
 2 S’il a besoin de données supplémentaires pour lesquelles il ne dispose pas d’un
 
@@ -722,12 +729,10 @@ Information avant la clôture du contrôle de sécurité
 
 Si l’autorité chargée du contrôle émet une réserve fondée pour cause de sécurité, elle
 peut, en cas d’urgence, informer par écrit l’autorité décisionnelle, le chef de département compétent, respectivement le chancelier de la Confédération, et la personne
-concernée, des conclusions obtenues au cours du contrôle de sécurité, avant même
-que cette procédure ait été achevée.
 
-17
-18
 19
+20
+21
 
 10
 
@@ -737,6 +742,11 @@ RS 121.2
 
 Contrôles de sécurité relatifs aux personnes
 
+120.4
+
+concernée, des conclusions obtenues au cours du contrôle de sécurité, avant même
+que cette procédure ait été achevée.
+
 Section 4
 
 Clôture du contrôle de sécurité
@@ -745,8 +755,6 @@ Art. 21
 
 Droit d’être entendu
 
-120.4
-
 1 Lorsque l’autorité chargée du contrôle envisage de ne pas prononcer la décision
 
 visée à l’art. 22, al. 1, let. a, elle accorde à la personne concernée le droit d’être
@@ -754,8 +762,8 @@ entendue en lui donnant la possibilité de prendre position par écrit sur le r�
 investigations.
 2 La personne concernée peut, en tout temps, consulter les documents produits lors
 
-du contrôle, sous réserve de l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données20, et des art. 27 et 28 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative21.
+du contrôle, sous réserve de l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données22, et des art. 27 et 28 de la loi fédérale du 20 décembre 1968 sur la
+procédure administrative23.
 Art. 22
 
 Décision
@@ -800,12 +808,8 @@ contrôle de sécurité.
 2 Lorsque l’autorité chargée du contrôle délivre une déclaration de risque ou une
 
 déclaration de sécurité assortie de réserves alors que la personne concernée fait
-l’objet d’un contrôle de sécurité en rapport avec une autre fonction ou activité,
-l’autorité chargée du contrôle peut informer l’autorité décisionnelle compétente pour
-le transfert dans l’autre fonction ou activité des résultats de la procédure de contrôle.
-
-20
-21
+22
+23
 
 RS 235.1
 RS 172.021
@@ -816,6 +820,9 @@ RS 172.021
 
 Sécurité de la Confédération
 
+l’objet d’un contrôle de sécurité en rapport avec une autre fonction ou activité,
+l’autorité chargée du contrôle peut informer l’autorité décisionnelle compétente pour
+le transfert dans l’autre fonction ou activité des résultats de la procédure de contrôle.
 3 L’autorité chargée du contrôle informe l’autorité décisionnelle de l’entrée en force
 
 de sa décision concernant les cas pour lesquels l’une des décisions visées à l’art. 22,
@@ -827,7 +834,7 @@ d’information sur le personnel de l’armée.
 5 Concernant les membres de la protection civile, les autorités cantonales compéten-
 
 tes en matière de protection civile s’assurent que la déclaration de sécurité a été
-enregistrée avec le degré de contrôle dans le système cantonal de contrôle.22
+enregistrée avec le degré de contrôle dans le système cantonal de contrôle.24
 
 Chapitre 3
 
@@ -866,14 +873,10 @@ de tiers, c’est l’employeur qui les en informe. Si l’autorité chargée du
 délivre une déclaration de sécurité et si l’autorité décisionnelle procède au transfert
 de la fonction ou de l’activité, l’information peut ne pas être transmise à la personne
 concernée dans le cas des militaires, des membres de la protection civile et des tiers,
-et en cas de répétition du contrôle de sécurité.23
-2 Si l’autorité chargée du contrôle délivre une des décisions visées à l’art. 22, al. 1,
+et en cas de répétition du contrôle de sécurité.25
 
-let. b à d, l’autorité décisionnelle informe par écrit l’autorité chargée du contrôle de
-sa propre décision.
-
-22
-23
+24
+25
 
 12
 
@@ -884,6 +887,13 @@ Nouvelle teneur selon le ch. III 1 de l’O du 30 nov. 2011, en vigueur depuis l
 
 Contrôles de sécurité relatifs aux personnes
 
+120.4
+
+2 Si l’autorité chargée du contrôle délivre une des décisions visées à l’art. 22, al. 1,
+
+let. b à d, l’autorité décisionnelle informe par écrit l’autorité chargée du contrôle de
+sa propre décision.
+
 Chapitre 4
 
 Documents produits pour le contrôle
@@ -891,8 +901,6 @@ Documents produits pour le contrôle
 Art. 26
 
 Consultation
-
-120.4
 
 L’autorité décisionnelle – ou, pour les tiers, l’entreprise ou l’organisation – peut
 prendre connaissance, après la clôture du contrôle de sécurité, des pièces produites
@@ -945,7 +953,6 @@ personnes dont la candidature n’a pas été retenue.
 4 L’autorité chargée du contrôle détruit les documents que les Archives fédérales
 
 jugent sans valeur archivistique.
-
 13
 
 120.4
@@ -968,7 +975,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux per-
 
-sonnes24 est abrogée.
+sonnes26 est abrogée.
 2 La modification du droit en vigueur est réglée à l’annexe 3.
 
 Art. 32
@@ -995,7 +1002,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2011.
 
-24
+26
 
 14
 
@@ -1006,7 +1013,7 @@ annexe ch. 2, 2009 6937 annexe 4 ch. II 2]
 
 Contrôles de sécurité relatifs aux personnes
 
-Annexe 125
+Annexe 127
 (art. 4, al. 1)
 
 Fonctions de l’administration fédérale nécessitant un contrôle
@@ -1033,7 +1040,7 @@ Membres de l’Organe de direction pour la sécurité et leurs suppléants perma
 Directeurs de groupement ou d’office et leurs suppléants
 Gestionnaires des risques des départements et de la Chancellerie fédérale
 
-25
+27
 
 Mise à jour selon le ch. II du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
 (RO 2012 1153).
@@ -1782,7 +1789,7 @@ de la sécurité nucléaire
 
 toutes
 
-3. Fonctions au sein des Services du Parlement26
+3. Fonctions au sein des Services du Parlement28
 Unité administrative
 
 Fonctions
@@ -1828,7 +1835,7 @@ de la politique de sécurité
 
 toutes
 
-26
+28
 
 Liste conforme aux renseignements communiqués par les Services du Parlement.
 
@@ -1875,10 +1882,10 @@ Apprentis
 
 toutes
 
-4. Fonctions au sein du Tribunal pénal fédéral27
+4. Fonctions au sein du Tribunal pénal fédéral29
 Toutes, à l’exception des juges
 
-5. Fonctions au sein du Ministère public de la Confédération28
+5. Fonctions au sein du Ministère public de la Confédération30
 Toutes, à l’exception du procureur général de la Confédération et du procureur
 général suppléant de la Confédération
 
@@ -1889,8 +1896,8 @@ des informations ou d’autres accords internationaux le prévoient. Tel peut ê
 lorsque la personne concernée doit pouvoir accéder à des informations classifiées ou
 à des zones d’exclusion militaires à l’étranger.
 
-27
-28
+29
+30
 
 26
 
@@ -1901,7 +1908,7 @@ Liste conforme aux renseignements communiqués par le Ministère public de la Co
 
 Contrôles de sécurité relatifs aux personnes
 
-Annexe 229
+Annexe 231
 (art. 5, al. 1)
 
 Fonctions de l’armée nécessitant un contrôle de sécurité
@@ -1950,7 +1957,7 @@ Etats-majors des rég ter, des br et des FOAP
 Tous les sousofficiers supérieurs et
 les officiers
 
-29
+31
 
 Mise à jour selon le ch. III 1 de l’O du 30 nov. 2011 (RO 2011 5903) et le ch. II du l’O du
 9 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 1153).
@@ -2076,7 +2083,7 @@ toutes
 11. Justice militaire (JM)
 Formations
 
-Fonctions30
+Fonctions32
 
 EM OAC
 
@@ -2094,7 +2101,7 @@ Trib mil
 
 toutes
 
-30
+32
 
 La fonction de juge pour la troupe ne relève pas de la justice militaire.
 
@@ -2163,9 +2170,9 @@ Annexe 3
 (art. 31, al. 2)
 
 Modification du droit en vigueur
-…31
+…33
 
-31
+33
 
 Les mod. peuvent être consultées au RO 2011 1031.
 
