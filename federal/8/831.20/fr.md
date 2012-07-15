@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)"
 short: "LAI"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20120101-fr-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20120716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-invalidité
 831.20
 
 (LAI)1
-du 19 juin 1959 (Etat le 1er janvier 2012)
+du 19 juin 1959 (Etat le 16 juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112, al. 1, et 112b, al. 1, de la Constitution2,3
@@ -3158,7 +3158,7 @@ assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 
 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
 depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
-Abrogé par le ch. I de la LF du 22 mars 1991 (3e révision de l’AI) , avec effet au 1er janv.
+Abrogé par le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), avec effet au 1er janv.
 1992 (RO 1991 2377; FF 1988 II 1293).
 Anciennement let. D.
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
@@ -3241,16 +3241,19 @@ Assurance-vieillesse et survivants, assurance-invalidité
 
 aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe
 d’exemption de l’obligation de servir302, conformément à l’art. 24 de ladite
-loi.
+loi;
 
-2 Au surplus, l’art. 50a LAVS303, y compris ses dérogations à la LPGA, est applica-
+c.303 au SRC ou aux organes de sûreté cantonaux à l’intention du SRC lorsque les
+conditions visées à l’art. 13a de la loi fédérale du 21 mars 1997 instituant
+des mesures visant au maintien de la sûreté intérieure304 sont remplies.
+2 Au surplus, l’art. 50a LAVS305, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
-Art. 66b304
+Art. 66b306
 
 Procédure d’appel
 
-1 La Centrale de compensation (art. 71 LAVS305) tient un registre central des bénéfi-
+1 La Centrale de compensation (art. 71 LAVS307) tient un registre central des bénéfi-
 
 ciaires de prestations en nature ainsi qu’une liste des factures relatives à ces prestations. Le registre et la liste servent à la prise en charge du coût de ces prestations.
 2 Les offices AI, les caisses de compensation et l’office fédéral compétent peuvent
@@ -3259,25 +3262,23 @@ accéder par procédure d’appel à ce registre et à cette liste, pour les don
 3 Le Conseil fédéral règle la responsabilité de la protection des données, les données
 
 à saisir et leur durée de conservation, l’accès aux données, la collaboration entre utilisateurs et la sécurité des données.
-Art. 66c306
+Art. 66c308
 
-Capacité à conduire un véhicule motorisé307
+Capacité à conduire un véhicule motorisé309
 
 1 En cas de doutes sur les capacités physiques ou psychiques de l’assuré à conduire
 
 un véhicule motorisé en toute sécurité, l’office AI peut signaler l’assuré à l’autorité
-cantonale compétente (art. 22 LCR308).
+cantonale compétente (art. 22 LCR310).
 2 L’office AI informe l’assuré du fait qu’elle l’a signalé à l’autorité compétente.
 3 L’office AI remet, au cas par cas et sur demande, les documents correspondants à
 
 l’autorité cantonale.
-Art. 67309
+Art. 67311
 
 Remboursement des frais
 
 1 L’assurance rembourse les frais suivants:
-
-a.
 
 302
 303
@@ -3287,14 +3288,15 @@ a.
 307
 308
 309
+310
+311
 
 46
 
-les frais d’exploitation occasionnés par l’application de la présente loi aux
-offices AI, y compris aux services médicaux régionaux, dans le cadre d’une
-gestion rationnelle; ces frais peuvent être remboursés en fonction des prestations fournies et des résultats obtenus;
-
 RS 661
+Introduite par le ch. 9 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
+16 juillet 2012 (RO 2012 3745; FF 2007 4473 2010 7147).
+RS 120
 RS 831.10
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2685; FF 2000 219).
@@ -3310,6 +3312,12 @@ LAI
 
 831.20
 
+a.
+
+les frais d’exploitation occasionnés par l’application de la présente loi aux
+offices AI, y compris aux services médicaux régionaux, dans le cadre d’une
+gestion rationnelle; ces frais peuvent être remboursés en fonction des prestations fournies et des résultats obtenus;
+
 b.
 
 les frais de l’office pour les tâches d’exécution qui lui sont déléguées par le
@@ -3318,7 +3326,7 @@ Conseil fédéral en vertu de l’art. 53 et pour ses tâches de surveillance.
 2 Le Département fédéral de l’intérieur détermine les frais de l’office qui peuvent
 
 être pris en compte.
-Art. 68310
+Art. 68312
 
 Etudes scientifiques
 
@@ -3344,7 +3352,7 @@ proposer les modifications utiles.
 2 L’assurance rembourse à la Confédération les frais résultant de l’accomplissement
 
 des tâches citées à l’al. 1.
-Art. 68bis 311
+Art. 68bis 313
 
 Collaboration interinstitutionnelle
 
@@ -3361,12 +3369,12 @@ les assureurs et les organes d’exécution des assurances sociales;
 b.
 
 les institutions d’assurance privées soumises à la loi du 17 décembre 2004
-sur la surveillance des assurances312;
+sur la surveillance des assurances314;
 
 c.
 
 les institutions de prévoyance professionnelle soumises à la loi du
-17 décembre 1993 sur le libre passage313;
+17 décembre 1993 sur le libre passage315;
 
 d.
 
@@ -3376,31 +3384,30 @@ e.
 
 les organes d’exécution des lois cantonales relatives à l’aide sociale;
 
-f.
-
-d’autres institutions publiques ou privées importantes pour la réadaptation
-des assurés.
-
-310
+312
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
 depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-311 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
+313 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
 FF 2001 3045). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI),
 en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-312 RS 961.01
-313 RS 831.42
+314 RS 961.01
+315 RS 831.42
 
 47
 
 831.20
+f.
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+d’autres institutions publiques ou privées importantes pour la réadaptation
+des assurés.
 
 2 Les offices AI ainsi que les assureurs et les organes d’application des assurances
 
 sociales sont mutuellement déliés de l’obligation de garder le secret (art. 33
-LPGA314), aux conditions suivantes:
+LPGA316), aux conditions suivantes:
 a.
 
 la loi applicable prévoit une base légale déliant les assureurs et les organes
@@ -3421,7 +3428,7 @@ les renseignements et documents transmis servent:
 tions de l’al. 2, let. b et c, à l’égard des institutions et des organes d’exécution visés à
 l’al. 1, let. b à f, pour autant que la loi applicable prévoie une base légale déliant les
 institutions et organes d’exécution de cette obligation et qu’ils accordent la réciprocité aux offices AI.
-4 En dérogation à l’art. 32 LPGA et à l’art. 50a, al. 1, LAVS315, l’échange de don-
+4 En dérogation à l’art. 32 LPGA et à l’art. 50a, al. 1, LAVS317, l’échange de don-
 
 nées au sens des al. 2 et 3 peut aussi se faire oralement selon les cas. La personne
 concernée doit être informée subséquemment de l’échange de données et de son
@@ -3430,7 +3437,7 @@ contenu.
 
 institution ou d’un organe d’exécution visés à l’al. 1, let. b à f, il est tenu de leur
 remettre une copie de la décision.
-Art. 68ter 316
+Art. 68ter 318
 
 Information à l’échelle nationale sur les prestations de l’assurance
 
@@ -3440,30 +3447,27 @@ rés sur les prestations de l’assurance. Le Conseil fédéral règle les modal
 2 L’assurance rembourse à la Confédération les frais résultant de l’accomplissement
 
 des tâches citées à l’al. 1.
-Art. 68quater 317 Projets pilotes
-1 L’office peut autoriser des projets pilotes de durée limitée dérogeant ou non à la loi
 
-dans la mesure où ils poursuivent un objectif de réadaptation. L’office consulte
-préalablement la Commission fédérale de l’AVS/AI.
-
-314
-315
 316
+317
+318
+
+48
 
 RS 830.1
 RS 831.10
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-317 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
-FF 2001 3045). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI),
-en vigueur depuis le 1er juillet 2007 (RO 2007 5129; FF 2005 4215).
-
-48
 
 831.20
 
 LAI
 
+Art. 68quater 319 Projets pilotes
+1 L’office peut autoriser des projets pilotes de durée limitée dérogeant ou non à la loi
+
+dans la mesure où ils poursuivent un objectif de réadaptation. L’office consulte
+préalablement la Commission fédérale de l’AVS/AI.
 2 L’office peut prolonger pour une durée maximale de quatre ans les projets pilotes
 
 dont l’efficacité est avérée.
@@ -3471,12 +3475,12 @@ dont l’efficacité est avérée.
 
 financement de ces projets peut être assuré par des fonds provenant de
 l’assurance.
-Art. 68quinquies 318 Responsabilité pour les dommages causés durant
+Art. 68quinquies 320 Responsabilité pour les dommages causés durant
 un placement à l’essai
 
 1 L’assurance répond des dommages causés par l’assuré à l’entreprise durant un
 
-placement à l’essai au sens de l’art. 18a si l’entreprise a droit à des dommagesintérêts en vertu de l’art. 321e CO319, qui s’applique par analogie.
+placement à l’essai au sens de l’art. 18a si l’entreprise a droit à des dommagesintérêts en vertu de l’art. 321e CO321, qui s’applique par analogie.
 2 L’entreprise répond des dommages causés par l’assuré à des tiers durant un place-
 
 ment à l’essai de la même manière qu’elle répond du comportement de ses
@@ -3498,66 +3502,74 @@ b.
 sur les actions récursoires de l’assurance contre l’assuré.
 
 Chapitre V Contentieux et dispositions pénales
-Art. 69320
+Art. 69322
 
 Particularités du contentieux
 
-1 En dérogation aux art. 52 et 58 LPGA321,
+1 En dérogation aux art. 52 et 58 LPGA323,
 
-a.
+319
 
-les décisions des offices AI cantonaux peuvent directement faire l’objet d’un
-recours devant le tribunal des assurances du domicile de l’office concerné;
+320
+321
+322
 
-318
+323
 
+Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
+FF 2001 3045). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI),
+en vigueur depuis le 1er juillet 2007 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 18 mars 2011 (6e révision AI, premier volet), en vigueur
 depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-319 RS 220
-320 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+RS 220
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
 droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
-321 RS 830.1
+RS 830.1
 
 49
 
 831.20
+a.
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-b.322 les décisions de l’office AI pour les assurés résidant à l’étranger peuvent
-directement faire l’objet d’un recours devant le Tribunal administratif fédéral.323
+les décisions des offices AI cantonaux peuvent directement faire l’objet d’un
+recours devant le tribunal des assurances du domicile de l’office concerné;
+
+b.324 les décisions de l’office AI pour les assurés résidant à l’étranger peuvent
+directement faire l’objet d’un recours devant le Tribunal administratif fédéral.325
 1bis En dérogation à l’art. 61, let. a, LPGA, la procédure de recours en matière de
 contestations portant sur l’octroi ou le refus de prestations de l’AI devant le tribunal
 cantonal des assurances est soumise à des frais de justice. Le montant des frais est
 fixé en fonction de la charge liée à la procédure, indépendamment de la valeur
-litigieuse, et doit se situer entre 200 et 1000 francs.324
-2 L’al. 1bis et l’art. 85bis, al. 3, LAVS325 s’appliquent par analogie à la procédure
-devant le Tribunal administratif fédéral.326
+litigieuse, et doit se situer entre 200 et 1000 francs.326
+2 L’al. 1bis et l’art. 85bis, al. 3, LAVS327 s’appliquent par analogie à la procédure
+devant le Tribunal administratif fédéral.328
 3 Les jugements des tribunaux arbitraux cantonaux rendus en vertu de l’art. 27bis
 peuvent faire l’objet d’un recours auprès du Tribunal fédéral, conformément à la loi
-du 17 juin 2005 sur le Tribunal fédéral327.328
+du 17 juin 2005 sur le Tribunal fédéral329.330
 
 Art. 70
 
 Dispositions pénales
 
-Les art. 87 à 91 de la LAVS329 sont applicables aux personnes qui violent les dispositions de la présente loi d’une manière qualifiée dans les articles précités.
+Les art. 87 à 91 de la LAVS331 sont applicables aux personnes qui violent les dispositions de la présente loi d’une manière qualifiée dans les articles précités.
 
 Deuxième partie. L’encouragement de l’aide aux invalides
 I. …
-Art. 71330
+Art. 71332
 
-322
-323
 324
 325
 326
 327
 328
-
 329
 330
+
+331
+332
 
 50
 
@@ -3584,16 +3596,16 @@ l’AI) (RO 1991 2377; FF 1988 II 1293).
 LAI
 
 II. Les subventions aux institutions
-Art. 72331
-Art. 73332
+Art. 72333
+Art. 73334
 Art. 74
 
-Organisations d’aide aux invalides333
+Organisations d’aide aux invalides335
 
 1 L’assurance alloue des subventions aux organisations faitières de l’aide privée aux
 
 invalides – aide spécialisée et entraide – actives à l’échelle nationale ou dans une
-région linguistique, en particulier pour l’exercice des activités suivantes:334
+région linguistique, en particulier pour l’exercice des activités suivantes:336
 a.
 
 conseiller et aider les invalides;
@@ -3608,34 +3620,34 @@ favoriser et développer l’habileté des invalides en organisant des cours sp�
 
 d.
 
-…335
+…337
 
 2 Les
 
 subventions continuent à être versées lorsque les invalides concernés ont
-atteint l’âge ouvrant le droit à la rente de vieillesse de l’AVS.336
+atteint l’âge ouvrant le droit à la rente de vieillesse de l’AVS.338
 Art. 75
 
 Dispositions communes
 
-1 Le Conseil fédéral fixe le plafond des subventions prévues à l’art. 74.337 Il peut en
+1 Le Conseil fédéral fixe le plafond des subventions prévues à l’art. 74.339 Il peut en
 
 subordonner l’octroi à d’autres conditions ou à l’accomplissement de certaines
-obligations. L’office règle le calcul des subventions et les conditions d’octroi.338
+obligations. L’office règle le calcul des subventions et les conditions d’octroi.340
 2 Les subventions de l’assurance ne sont allouées que dans la mesure où les dépenses
 prévues à l’art. 74 ne sont pas l’objet de subventions accordées en vertu d’autres lois
-fédérales.339
-
-331
-332
+fédérales.341
 
 333
 334
+
 335
 336
 337
 338
 339
+340
+341
 
 Abrogé par le ch. I de la LF du 9 oct. 1986, avec effet au 1er janv. 1988 (RO 1987 447;
 FF 1985 I 21).
@@ -3663,16 +3675,16 @@ financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Art. 75bis 340
+Art. 75bis 342
 
 III. …
-Art. 76341
+Art. 76343
 
 Troisième partie. Le financement
-Chapitre I Provenance des ressources342
+Chapitre I Provenance des ressources344
 Art. 77
 
-Principe343
+Principe345
 
 1 Les prestations prévues par la présente loi sont couvertes par:
 
@@ -3680,27 +3692,27 @@ a.
 
 les cotisations des assurés et des employeurs, conformément aux art. 2 et 3;
 
-b.344 les contributions de la Confédération;
-bbis.345 les recettes qui résultent du relèvement, effectué pour l’assurance, des taux
+b.346 les contributions de la Confédération;
+bbis.347 les recettes qui résultent du relèvement, effectué pour l’assurance, des taux
 de la taxe sur la valeur ajoutée;
-c.346 les intérêts du Fonds de compensation de l’AI, conformément à la loi fédérale du 13 juin 2008 sur l’assainissement de l’assurance-invalidité347;
-d.348 les recettes provenant des actions récursoires contre le tiers responsable.
+c.348 les intérêts du Fonds de compensation de l’AI, conformément à la loi fédérale du 13 juin 2008 sur l’assainissement de l’assurance-invalidité349;
+d.350 les recettes provenant des actions récursoires contre le tiers responsable.
 2 L’allocation pour impotent et les rentes extraordinaires sont financées exclusive-
 
-ment par la Confédération.349
+ment par la Confédération.351
 
-340
-
-341
 342
+
 343
 344
 345
 346
-
 347
 348
+
 349
+350
+351
 
 52
 
@@ -3734,27 +3746,27 @@ LAI
 
 Art. 78
 
-Contribution de la Confédération350
+Contribution de la Confédération352
 
 1 La contribution de la Confédération s’élève à 37,7 % des dépenses annuelles de
 
 l’assurance; la contribution à l’allocation pour impotent et aux rentes extraordinaires
-visée à l’art. 77, al. 2, en est déduite.351 352
-2 L’art. 104 LAVS353 est applicable par analogie.
+visée à l’art. 77, al. 2, en est déduite.353 354
+2 L’art. 104 LAVS355 est applicable par analogie.
 3 La Confédération verse mensuellement sa contribution au Fonds de compensation
 
-de l’AI.354
-Art. 78bis355
+de l’AI.356
+Art. 78bis 357
 
-Chapitre II Le Fonds de compensation de l’assurance-invalidité356
-Art. 79357
+Chapitre II Le Fonds de compensation de l’assurance-invalidité358
+Art. 79359
 
 Tenue des comptes
 
 1 Les recettes prévues à l’art. 77 sont créditées au Fonds de compensation de l’AI;
 
 les dépenses découlant des art. 4 à 51, 66 à 68quater et 73 à 75, ainsi que les dépenses
-liées au recours prévu aux art. 72 à 75 LPGA358 en sont débitées.
+liées au recours prévu aux art. 72 à 75 LPGA360 en sont débitées.
 2 Les recettes et les dépenses de l’AI doivent faire l’objet d’une comptabilité et d’un
 
 bilan séparés.
@@ -3762,18 +3774,18 @@ bilan séparés.
 
 doivent pas, en principe, être inférieurs à 50 % des dépenses annuelles.
 
-350
-
-351
 352
 
 353
 354
-355
 
+355
 356
 357
+
 358
+359
+360
 
 Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597). Voir aussi
@@ -3799,43 +3811,43 @@ RS 830.1
 53
 
 831.20
-Art. 79a359
+Art. 79a361
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
 Administration
 
 Le Fonds de compensation de l’AI est administré par les mêmes organes que le
-Fonds de compensation de l’AVS. L’art. 110 LAVS360 est applicable par analogie.
+Fonds de compensation de l’AVS. L’art. 110 LAVS362 est applicable par analogie.
 
 Chapitre III
-Art. 80362
+Art. 80364
 
-La surveillance de l’équilibre financier361
-…363
+La surveillance de l’équilibre financier363
+…365
 
-Les dispositions de la LAVS364 relatives à la surveillance de l’équilibre financier
+Les dispositions de la LAVS366 relatives à la surveillance de l’équilibre financier
 sont applicables par analogie.
 
-Quatrième partie.365 Relation avec le droit européen
-Art. 80a366
+Quatrième partie.367 Relation avec le droit européen
+Art. 80a368
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/71367 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71369 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
 
-359
-360
 361
 362
 363
 364
 365
-
 366
-
 367
+
+368
+
+369
 
 54
 
@@ -3866,15 +3878,15 @@ AELE révisée.
 
 LAI
 
-a.368 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+a.370 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)369
-dans la version des protocoles du 26 octobre 2004370 et du 27 mai 2008371
+circulation des personnes (accord sur la libre circulation des personnes)371
+dans la version des protocoles du 26 octobre 2004372 et du 27 mai 2008373
 relatifs à l’extension de l’accord sur la libre circulation des personnes aux
 nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/72372 dans leur version adaptée;
-b.373 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange374 dans la version de l’Accord du 21 juin 2001 amendant la
+nos 1408/71 et 574/72374 dans leur version adaptée;
+b.375 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange376 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -3882,28 +3894,28 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Cinquième partie.375 Dispositions finales et transitoires
-Art. 81376
-Art. 82377
+Cinquième partie.377 Dispositions finales et transitoires
+Art. 81378
+Art. 82379
 Art. 83
-1 …378
-2 …379
+1 …380
+2 …381
 
-368
-
-369
 370
+
 371
 372
-
 373
 374
+
 375
 376
-
 377
 378
+
 379
+380
+381
 
 Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 13 juin 2008 (reconduction et extension de
 l’Ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
@@ -3933,7 +3945,7 @@ FF 1985 I 21).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Art. 84380
+Art. 84382
 Art. 85
 
 Disposition transitoire
@@ -3942,7 +3954,7 @@ Disposition transitoire
 
 eux aussi, aux prestations. L’invalidité sera réputée survenue au moment de l’entrée
 en vigueur de la loi.
-2 et 3 …381
+2 et 3 …383
 
 Art. 86
 
@@ -3952,26 +3964,26 @@ Entrée en vigueur et exécution
 
 autorisé à prendre toutes mesures propres à permettre l’institution rapide de l’assurance.
 2 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires à cet effet. Il peut sous-déléguer à l’office la compétence
-d’édicter de telles dispositions.382
+d’édicter de telles dispositions.384
 
-Date de l’entrée en vigueur: 1er janvier 1960383
+Date de l’entrée en vigueur: 1er janvier 1960385
 Art. 27, al. 1 et 2, 53 à 59, 60, al. 2, 64, 66, 67, al. 1, 81, 84: 15 octobre 1959
 
-Dispositions finales de la modification du 24 juin 1977384
+Dispositions finales de la modification du 24 juin 1977386
 (9e révision de l’AVS)
 a. …
-b. …385
+b. …387
 c. …
-d. …386
+d. …388
 
-380
-
-381
 382
+
 383
 384
 385
 386
+387
+388
 
 56
 
@@ -3993,14 +4005,14 @@ droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 LAI
 
-e.387 Responsabilité de l’assurance et exercice du recours contre le tiers
+e.389 Responsabilité de l’assurance et exercice du recours contre le tiers
 responsable
-L’art. 11 LAI et les art. 72 à 75 LPGA388 s’appliquent aux cas dans lesquels
+L’art. 11 LAI et les art. 72 à 75 LPGA390 s’appliquent aux cas dans lesquels
 l’événement donnant lieu à réparation s’est produit après l’entrée en vigueur de la
 présente modification.
-f. …389
+f. …391
 
-Dispositions finales de la modification du 9 oct. 1986390
+Dispositions finales de la modification du 9 oct. 1986392
 (2e révision de l’AI)
 1 Dès l’entrée en vigueur de la présente loi, la nouvelle teneur de l’art. 28 est égale-
 
@@ -4011,9 +4023,9 @@ l’objet d’une révision (art. 41 LAI) dans l’année qui suit l’entrée e
 présente loi. Si la révision entraîne une évaluation du degré de l’invalidité à 331/3 %
 au moins, la rente continue à être versée à son ancien montant aussi longtemps que
 les conditions permettant d’admettre un cas pénible sont remplies.
-3 …391
+3 …393
 
-Dispositions finales de la modification du 22 mars 1991392
+Dispositions finales de la modification du 22 mars 1991394
 (3e révision de l’AI)
 1 Les cantons doivent réaliser la nouvelle organisation dans les trois ans qui suivent
 
@@ -4023,13 +4035,13 @@ l’entrée en vigueur de la présente loi.
 réorganisation seront soumis à l’approbation de la Confédération au plus tard deux
 ans à compter de l’entrée en vigueur de la présente loi.
 
-387
-
-388
 389
+
 390
 391
 392
+393
+394
 
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
 droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
@@ -4048,11 +4060,11 @@ RO 1991 2377 ch. III; FF 1988 II 1293
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Dispositions finales de la modification du 7 octobre 1994393
+Dispositions finales de la modification du 7 octobre 1994395
 (10e révision de l’AVS)
 1 Les let. c, al. 1 à 9, f, al. 2, et g, al. 1, des dispositions transitoires relatives à
 
-LAVS394 sont applicables par analogie.
+LAVS396 sont applicables par analogie.
 2…
 3 L’art. 9, al. 3, s’applique également aux cas d’assurance survenus avant l’entrée en
 vigueur de la présente disposition. Cependant, le droit à des mesures de réadaptation
@@ -4061,18 +4073,18 @@ ne prend naissance qu’à son entrée en vigueur.
 
 cables par analogie.
 
-Dispositions finales de la modification du 23 juin 2000395
+Dispositions finales de la modification du 23 juin 2000397
 1 S’ils résident dans un Etat membre de la Communauté européenne, les ressortis-
 
 sants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en
 vigueur de la présente loi peuvent le rester pendant six années consécutives au maximum à compter de l’entrée en vigueur de la présente loi. Ceux d’entre eux qui ont
 50 ans révolus au moment de l’entrée en vigueur de la présente loi peuvent rester
-assurés jusqu’à l’âge légal de la retraite.396
+assurés jusqu’à l’âge légal de la retraite.398
 2 S’ils résident dans un Etat non membre de la Communauté européenne, les ressor-
 
 tissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en
 vigueur de la présente loi peuvent le rester jusqu’à ce qu’ils ne remplissent plus les
-conditions d’assurance.397
+conditions d’assurance.399
 3 Les
 
 personnes qui, lors de la naissance du droit à la rente, sont soumises à
@@ -4090,11 +4102,11 @@ vivant à l’étranger continueront de l’être, après l’entrée en vigueur
 à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils
 rempliront les conditions en matière de revenus.
 
-393
-394
 395
 396
 397
+398
+399
 
 58
 
@@ -4108,11 +4120,11 @@ En vigueur depuis le 1er avril 2001.
 
 LAI
 
-Dispositions finales de la modification du 14 décembre 2001398
+Dispositions finales de la modification du 14 décembre 2001400
 1 Si elles résident en Islande, au Liechtenstein ou en Norvège, les personnes qui sont
 
 soumises à l’assurance facultative au moment de l’entrée en vigueur de la loi fédérale relative aux dispositions concernant la libre circulation des personnes de
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange399 peuvent rester assurées pendant six années consécutives
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange401 peuvent rester assurées pendant six années consécutives
 au maximum à compter de l’entrée en vigueur de la modification du 14 décembre
 2001. Celles d’entre elles qui ont 50 ans révolus au moment de l’entrée en vigueur
 de ladite modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
@@ -4122,7 +4134,7 @@ vivant en Islande, au Liechtenstein ou en Norvège continueront de l’être, ap
 l’entrée en vigueur de la modification du 14 décembre 2001, à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils rempliront les conditions en matière de revenus.
 
 Dispositions finales de la modification du 21 mars 2003
-(4e révision de l’AI)400
+(4e révision de l’AI)402
 a. Relèvement des allocations pour impotent; transformation des contributions aux
 frais de soins spéciaux pour mineurs impotents et des contributions aux frais de
 soins à domicile en allocation pour impotent
@@ -4148,9 +4160,9 @@ nouvelle allocation pour impotent est plus élevée que les prestations antérie
 al. 2 et 3 s’appliquent.
 5 La comparaison visée à l’al. 4 est déterminée par:
 
-398
-399
 400
+401
+402
 
 RO 2002 685; FF 2001 4729
 RS 0.632.31
@@ -4204,13 +4216,13 @@ et 3.
 
 au cours du mois précédant l’entrée en vigueur de la présente modification, la demirente de l’assurance-invalidité continuera à être versée aussi longtemps que les conditions suivantes sont remplies:
 
-401
+403
 
 60
 
 a.
 
-l’assuré invalide a son domicile et sa résidence habituelle (art. 13 LPGA401)
+l’assuré invalide a son domicile et sa résidence habituelle (art. 13 LPGA403)
 en Suisse; cette condition doit également être remplie par les proches pour
 lesquels une prestation est demandée;
 
@@ -4249,7 +4261,7 @@ droit est remplie.
 
 pour l’examen du cas pénible et le versement des rentes au sens de l’al. 2 et 3. Le
 Conseil fédéral règle les autres modalités de la procédure.
-e. …402
+e. …404
 f. Garantie des droits acquis pour les rentes entières en cours
 Les rentes entières en cours perçues au titre d’un taux d’invalidité égal ou supérieur
 à 662/3 % continuent d’être versées après l’entrée en vigueur de la présente modification à tous les rentiers qui, à ce moment là, auront atteint l’âge de 50 ans. Toutes
@@ -4258,7 +4270,7 @@ l’objet d’une révision dans le délai d’un an dès l’entrée en vigueur
 modification.
 
 Dispositions transitoires relatives à la modification du 16 décembre
-2005 (mesures de simplification de la procédure)403
+2005 (mesures de simplification de la procédure)405
 L’ancien droit s’applique:
 a.
 
@@ -4276,11 +4288,11 @@ aux recours pendants devant le tribunal cantonal des assurances ou le Tribunal f
 en matière d’assurance-vieillesse, survivants et invalidité au moment de
 l’entrée en vigueur de la modification du 16 décembre 2005.
 
-402
+404
 
 Abrogée par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
 (RO 2007 5129; FF 2005 4215).
-403 RO 2006 2003; FF 2005 2899
+405 RO 2006 2003; FF 2005 2899
 
 61
 
@@ -4289,20 +4301,20 @@ Abrogée par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1
 Assurance-vieillesse et survivants, assurance-invalidité
 
 Dispositions transitoires de la modification du 6 octobre 2006
-(5e révision de l’AI)404
+(5e révision de l’AI)406
 Garantie des droits acquis s’agissant des indemnités journalières versées pour
 des mesures de réadaptation en cours
 Les indemnités journalières versées selon l’ancien droit pour des mesures de réadaptation accordées selon l’ancien droit continueront d’être versées jusqu’à l’achèvement de ces mesures. Si d’autres mesures de réadaptation sont accordées immédiatement après l’achèvement des mesures de réadaptation accordées selon l’ancien
 droit, les indemnités journalières versées selon l’ancien droit continueront d’être
 versées jusqu’à l’achèvement de ces mesures supplémentaires.
 
-Dispositions transitoires de la modification du 6 octobre 2006405
+Dispositions transitoires de la modification du 6 octobre 2006407
 1 Si, avant l’expiration d’un délai de 25 ans à compter du dernier paiement de sub-
 
 ventions au sens de l’ancien art. 73, des établissements sont détournés de leurs buts
 ou transférés à un organisme responsable dont le caractère d’utilité publique n’est
 pas reconnu, les subventions doivent être remboursées au Fonds de compensation
-défini à l’art. 107 LAVS406, en faveur du compte de l’assurance-invalidité.
+défini à l’art. 107 LAVS408, en faveur du compte de l’assurance-invalidité.
 2 Le montant à rembourser est diminué de 4 % pour chaque année d’utilisation
 
 conforme à l’affectation prévue.
@@ -4323,22 +4335,22 @@ francs en faveur du compte spécial;
 b.
 
 les cantons versent des contributions à fonds perdu d’un montant total de
-490 millions de francs en faveur du compte spécial.407
+490 millions de francs en faveur du compte spécial.409
 
 5 Les prestations financées conformément à l’al. 4, let. a, sont exclues de la contribution de la Confédération au sens de l’art. 78, al. 1. Les montants totaux au sens de
-l’al. 4, let. b, sont répartis entre les cantons selon la clé figurant en annexe.408
+l’al. 4, let. b, sont répartis entre les cantons selon la clé figurant en annexe.410
 
-404
-405
 406
 407
+408
+409
 
 RO 2007 5129; FF 2005 4215
 RO 2007 5779; FF 2005 5641
 RS 831.10
 Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
-408 Introduit par le ch. I 5 de la LF du 22 juin 2007 (Réforme de la péréquation financière), en
+410 Introduit par le ch. I 5 de la LF du 22 juin 2007 (Réforme de la péréquation financière), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
 
 62
@@ -4348,14 +4360,14 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
 LAI
 
 Dispositions finales de la modification du 18 mars 2011
-(6e révision de l’AI, premier volet)409
+(6e révision de l’AI, premier volet)411
 a. Réexamen des rentes octroyées en raison d’un syndrome sans pathogenèse
 ni étiologie claires et sans constat de déficit organique
 1 Les rentes octroyées en raison d’un syndrome sans pathogenèse ni étiologie claires
 
 et sans constat de déficit organique seront réexaminées dans un délai de trois ans à
 compter de l’entrée en vigueur de la présente modification. Si les conditions visées à
-l’art. 7 LPGA410 ne sont pas remplies, la rente sera réduite ou supprimée, même si
+l’art. 7 LPGA412 ne sont pas remplies, la rente sera réduite ou supprimée, même si
 les conditions de l’art. 17, al. 1, LPGA ne sont pas remplies.
 2 En cas de réduction ou de suppression de sa rente, l’assuré a droit aux mesures de
 
@@ -4376,13 +4388,13 @@ procédure de réexamen.
 
 5 La modification du droit à une rente AI en vertu des al. 1 à 4 n’entraîne aucune
 
-modification du droit à une rente selon la LAA411 (rente complémentaire) et ne
+modification du droit à une rente selon la LAA413 (rente complémentaire) et ne
 donne lieu à aucune autre prétention en compensation de la part des assurés.
 b. Participants au projet pilote «Budget d’assistance»
 1 L’assuré qui, le mois précédant l’entrée en vigueur de la présente modification,
 
 avait droit à des prestations en vertu de l’ordonnance du 10 juin 2005 sur le projet
-pilote «Budget d’assistance»412 et qui remplit les conditions fixées à l’art. 42quater a
+pilote «Budget d’assistance»414 et qui remplit les conditions fixées à l’art. 42quater a
 droit à une contribution d’assistance sans avoir à déposer une nouvelle demande.
 2 Il perçoit les prestations prévues par l’ordonnance précitée jusqu’à ce que l’office
 
@@ -4390,15 +4402,15 @@ AI ait déterminé l’étendue de la contribution d’assistance conformément 
 l’art. 42sexies, mais au plus pendant douze mois à compter de l’entrée en vigueur de
 la présente modification.
 
-409
-410
 411
 412
+413
+414
 
 RO 2011 5659; FF 2010 1647
 RS 830.1
 RS 832.20
-RS 831.203
+[RO 2005 3529, 2008 129, 2009 3171]
 
 63
 
@@ -4406,13 +4418,13 @@ RS 831.203
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Annexe413
+Annexe415
 
 Répartition des prestations des cantons
 Prestations 2005 selon le décompte définitif des montants versés par les cantons à
 l’AI pour 2005 en millions de francs.
 Capacité financière au sens de l’ordonnance du 9 novembre 2005 fixant la capacité
-financière des cantons pour les années 2006 et 2007414.
+financière des cantons pour les années 2006 et 2007416.
 Calcul de la clé de répartition
 Capacité
 financière
@@ -4634,7 +4646,7 @@ Total
 
 490 000 000
 
-413
+415
 
 Répartition
 en %
@@ -4651,6 +4663,6 @@ de francs)
 
 Introduite par le ch. II de la LF du 22 juin 2007 (Réforme de la péréquation financière), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
-414 RS 613.11
+416 RS 613.11
 
 64
