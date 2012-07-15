@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)"
 short: "LPP"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20120101-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.40
 
 (LPP)
-del 25 giugno 1982 (Stato 1° gennaio 2012)
+del 25 giugno 1982 (Stato 16 luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti l’articolo 34quater della Costituzione federale1 e l’articolo 11 delle disposizioni
@@ -887,18 +887,18 @@ all’articolo 331d del Codice delle obbligazioni69.
 
 Nuovo testo giusta il n. I della LF del 17 dic. 1993 sulla promozione della proprietà
 d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995
-(RU 1994 2372; FF 1992 VI 209)
+(RU 1994 2372; FF 1992 VI 209).
 Introdotto dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni
 mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995
 (RU 1994 2372; FF 1992 VI 209).
 Nuovo testo giusta il n. 3 dell’all. alla L del 17 dic. 1993 sul libero passaggio, in vigore
 dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 RS 831.42
-Abrogati dal n. 3 dell’all. alla L del 17 dic. 1993 sul libero passaggio (RU 1994 2386;
-FF 1992 III 477).
+Abrogati dal n. 3 dell’all. alla L del 17 dic. 1993 sul libero passaggio, con effetto dal
+1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 Introdotta dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni
 mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995
-(RU 1994 2372 2378; FF 1992 VI 209).
+(RU 1994 2372; FF 1992 VI 209).
 RS 831.42
 RS 220
 
@@ -1221,6 +1221,7 @@ militare.
 
 80
 81
+
 82
 
 83
@@ -1230,7 +1231,8 @@ militare.
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 Abrogato dal n. 10 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Introdotto dal n. 10 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
@@ -1371,7 +1373,7 @@ Nuovo testo giusta il n. 29 dell’all. alla L del 18 giu. 2004 sull’unione do
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo del per. giusta il n. I della LF del 17 dic. 1993 sulla promozione della
 proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal
-1° gen. 1995 (RU 1994 2372; FF 1992 VI 209)
+1° gen. 1995 (RU 1994 2372; FF 1992 VI 209).
 
 831.40
 
@@ -1420,12 +1422,14 @@ assicurazioni.
 cernenti la previdenza in vista dell’esercizio dei diritti da parte degli assicurati.
 
 92
+
 93
 94
 95
 
 Abrogato dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni
-mediante i fondi della previdenza professionale (RU 1994 2372; FF 1992 VI 209).
+mediante i fondi della previdenza professionale, con effetto dal 1° ago. 1995
+(RU 1994 2372; FF 1992 VI 209).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 RS 220
@@ -2304,7 +2308,7 @@ sia sopraggiunta dopo lo scioglimento del contratto d’affiliazione ma l’inca
 
 Nuovo testo giusta il n. I 14 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
-amministrativo federale (RU 2006 5599; FF 2006 7109).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
 149 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677; FF 2000 2431).
 150 RS 831.42
@@ -2775,7 +2779,7 @@ correnza.
 40
 
 Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1998
-(RU 1996 3067 1998 1573; FF 1996 I 493 509).
+(RU 1996 3067, 1998 1573; FF 1996 I 493 509).
 Introdotto dal n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1384; FF 1998 4409).
 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
@@ -3687,7 +3691,7 @@ Abrogato dal n. 109 dell’all. alla L del 17 giu. 2005 sul Tribunale amministra
 federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. I 14 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
-amministrativo federale (RU 2006 5599; FF 2006 7109).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
 
 53
 
@@ -4170,8 +4174,12 @@ agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legg
 e.
 
 alle autorità fiscali, qualora riguardino il versamento di prestazioni della previdenza professionale e siano necessari per l’applicazione delle leggi in
-materia fiscale.
+materia fiscale;
 
+f.272 al Servizio delle attività informative della Confederazione (SIC) o agli
+organi di sicurezza dei Cantoni, a destinazione del SIC, qualora i presupposti
+di cui all’articolo 13a della legge federale del 21 marzo 1997273 sulle misure
+per la salvaguardia della sicurezza interna (LMSI) siano adempiuti.
 2 Purché nessun interesse privato preponderante vi si opponga, i dati possono essere
 
 comunicati:
@@ -4185,33 +4193,25 @@ b.
 agli organi di altre assicurazioni sociali, qualora l’obbligo di comunicazione
 sia sancito da una legge federale;
 
-bbis.272 agli organi di un’altra assicurazione sociale per assegnare o verificare il
+bbis.274 agli organi di un’altra assicurazione sociale per assegnare o verificare il
 numero d’assicurato dell’AVS;
 c.
 
-alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990273 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
+alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990275 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
 
 d.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992274 sulla statistica federale;
+9 ottobre 1992276 sulla statistica federale;
 
 e.
 
 alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 
-f.275 all’ufficio AI competente per il rilevamento tempestivo conformemente
-all’articolo 3b LAI276 o nell’ambito della collaborazione interistituzionale
+f.277 all’ufficio AI competente per il rilevamento tempestivo conformemente
+all’articolo 3b LAI278 o nell’ambito della collaborazione interistituzionale
 secondo l’articolo 68bis LAI e agli istituti d’assicurazione privati secondo
-l’articolo 68bis capoverso 1 lettera b LAI.
-3 I dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito
-
-della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre
-1965277 sull’imposta preventiva.
-4 I dati d’interesse generale in relazione all’applicazione della presente legge pos-
-
-sono essere pubblicati. L’anonimato degli assicurati è garantito.
-5 Negli altri casi i dati possono essere comunicati a terzi alle condizioni seguenti:
+l’articolo 68bis capoverso 1 lettera b LAI;
 
 271
 272
@@ -4220,8 +4220,12 @@ sono essere pubblicati. L’anonimato degli assicurati è garantito.
 275
 276
 277
+278
 
 RS 281.1
+Introdotta dal n. 10 dell'all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+RS 120
 Introdotta dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 RS 642.11
@@ -4229,13 +4233,23 @@ RS 431.01
 Introdotta dal n. 5 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 831.20
-RS 642.21
 
 61
 
 831.40
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+g.279 al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC, qualora
+i presupposti di cui all’articolo 13a LMSI siano adempiuti.
+3 I dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito
+
+della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre
+1965280 sull’imposta preventiva.
+4 I dati d’interesse generale in relazione all’applicazione della presente legge pos-
+
+sono essere pubblicati. L’anonimato degli assicurati è garantito.
+5 Negli altri casi i dati possono essere comunicati a terzi alle condizioni seguenti:
 
 a.
 
@@ -4257,7 +4271,7 @@ della persona interessata.
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
-Art. 86b278
+Art. 86b281
 
 Informazione degli assicurati
 
@@ -4282,27 +4296,14 @@ assicurati. L’istituto di previdenza è tenuto inoltre, su domanda, a fornire 
 riserve e sul grado di copertura.
 3 Su domanda, gli istituti collettivi e comuni devono informare l’organo paritetico
 sui contributi arretrati del datore di lavoro. L’istituto di previdenza deve, di moto
-proprio, informare l’organo paritetico qualora i contributi regolamentari non siano
-ancora stati versati entro tre mesi dal termine di scadenza convenuto.279
-4 L’articolo 75 è applicabile.280
 
-Art. 87281
+279
 
-Assistenza amministrativa
-
-Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, dei
-distretti, dei circoli e dei Comuni, nonché gli organi delle altre assicurazioni sociali
-
-278
-
-Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+Introdotta dal n. 10 dell'all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+280 RS 642.21
+281 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 e dal 1° apr. 2004 per il cpv. 2 (RU 2004 1677; FF 2000 2431).
-279 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677; FF 2000 2431).
-280 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677; FF 2000 2431).
-281 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2689; FF 2000 205).
 
 62
 
@@ -4310,6 +4311,16 @@ Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore
 
 Legge federale
 
+proprio, informare l’organo paritetico qualora i contributi regolamentari non siano
+ancora stati versati entro tre mesi dal termine di scadenza convenuto.282
+4 L’articolo 75 è applicabile.283
+
+Art. 87284
+
+Assistenza amministrativa
+
+Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, dei
+distretti, dei circoli e dei Comuni, nonché gli organi delle altre assicurazioni sociali
 forniscono nel singolo caso gratuitamente agli organi incaricati dell’esecuzione della
 presente legge, su richiesta scritta e motivata, i dati necessari per:
 a.
@@ -4332,10 +4343,10 @@ e.
 
 intraprendere azioni di regresso contro terzi responsabili.
 
-Art. 88282
-Art. 89283
+Art. 88285
+Art. 89286
 
-Parte settima:284 Relazione con il diritto europeo
+Parte settima:287 Relazione con il diritto europeo
 Art. 89a
 
 Campo di applicazione
@@ -4344,41 +4355,28 @@ Campo di applicazione
 
 Comunità europea (CE) ovvero apolidi o rifugiati residenti in Svizzera o nel territorio di uno Stato membro della CE che sono o sono stati sottoposti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri
 della CE nonché per i loro familiari, in merito alle prestazioni comprese nel campo
-di applicazione della presente legge si applicano anche le disposizioni sul coordinamento dei sistemi di sicurezza sociale previste nell’Accordo del 21 giugno 1999285
-tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati
-membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera
-circolazione), nella versione dei Protocolli del 26 ottobre 2004286 e del 27 maggio
-2008287 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea.288
-2 Per
-
-i salariati e gli indipendenti cittadini svizzeri, islandesi, liechtensteinesi o
-norvegesi ovvero apolidi o rifugiati residenti in Svizzera o nel territorio dell’Islanda,
-
-282
+di applicazione della presente legge si applicano anche le disposizioni sul coordina282
 283
 284
-
 285
 286
 287
-288
 
+Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1° gen. 2005 (RU 2004 1677; FF 2000 2431).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1° gen. 2005 (RU 2004 1677; FF 2000 2431).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2689; FF 2000 205).
 Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Abrogato dal n. 10 dell’all. della LF del 9 ott. 1992 sulla statistica federale
-(RU 1993 2080; FF 1992 I 321).
+Abrogato dal n. 10 dell’all. della LF del 9 ott. 1992 sulla statistica federale, con effetto dal
+1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
 Introdotta dal n. I 7 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I della LF del
 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677;
 FF 2000 2431).
-RS 0.142.112.681
-RU 2006 995
-RS 0.142.112.681.1
-Nuovo testo giusta l’art. 3 n. 4 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
-circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
-1° giu. 2009 (RU 2009 2411; FF 2008 1823).
 
 63
 
@@ -4386,15 +4384,26 @@ circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigor
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
+mento dei sistemi di sicurezza sociale previste nell’Accordo del 21 giugno 1999288
+tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati
+membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera
+circolazione), nella versione dei Protocolli del 26 ottobre 2004289 e del 27 maggio
+2008290 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea.291
+2 Per
+
+i salariati e gli indipendenti cittadini svizzeri, islandesi, liechtensteinesi o
+norvegesi ovvero apolidi o rifugiati residenti in Svizzera o nel territorio dell’Islanda,
 del Liechtenstein o della Norvegia, che sono o sono stati sottoposti alla legislazione
 in materia di sicurezza sociale della Svizzera, dell’Islanda, del Liechtenstein o della
 Norvegia, nonché per i loro familiari, in merito alle prestazioni comprese nel campo
 di applicazione della presente legge si applicano anche le disposizioni dell’Accordo
-del 21 giugno 2001289 di emendamento della Convenzione del 4 gennaio 1960
+del 21 giugno 2001292 di emendamento della Convenzione del 4 gennaio 1960
 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato)
 concernenti la coordinazione dei sistemi di sicurezza sociale.
+
 3 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.290
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.293
 
 Art. 89b
 
@@ -4403,11 +4412,11 @@ Parità di trattamento
 1 Le persone alle quali si applica l’articolo 89a capoverso 1, residenti in Svizzera o
 
 nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei
-cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione291 non disponga altrimenti.
+cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione294 non disponga altrimenti.
 2 Le persone alle quali si applica l’articolo 89a capoverso 2, residenti in Svizzera o
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
 diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo
-AELS emendato292 non disponga altrimenti.
+AELS emendato295 non disponga altrimenti.
 
 Art. 89c
 
@@ -4416,37 +4425,30 @@ Divieto di clausole di residenza
 Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non
 può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente
 diritto risiede:
-a.
 
-nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione293 non disponga altrimenti;
-
-b.
-
-nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché
-l’Accordo AELS emendato294 non disponga altrimenti.
-
-Art. 89d
-
-Calcolo delle prestazioni
-
-Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
-
+288
 289
 290
-
 291
+
 292
 293
+
 294
+295
 
 64
 
+RS 0.142.112.681
+RU 2006 995
+RS 0.142.112.681.1
+Nuovo testo giusta l’art. 3 n. 4 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411; FF 2008 1823).
 RS 0.632.31
 Introdotto dall’art. 2 n. 9 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
 circolazione delle persone ai nuovi Stati membri della CE e misure collaterali),
 in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
-RS 0.142.112.681
-RS 0.632.31
 RS 0.142.112.681
 RS 0.632.31
 
@@ -4454,7 +4456,22 @@ RS 0.632.31
 
 Legge federale
 
-Parte ottava:295 Disposizioni finali
+a.
+
+nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione296 non disponga altrimenti;
+
+b.
+
+nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché
+l’Accordo AELS emendato297 non disponga altrimenti.
+
+Art. 89d
+
+Calcolo delle prestazioni
+
+Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
+
+Parte ottava:298 Disposizioni finali
 Titolo primo: Modificazione di leggi federali
 Art. 90
 Le modificazioni del diritto federale sinora in vigore sono date nell’allegato, parte
@@ -4467,7 +4484,7 @@ Garanzia dei diritti acquisiti
 
 La presente legge non tocca i diritti acquisiti dagli assicurati prima della sua entrata
 in vigore.
-Art. 92 a 94296
+Art. 92 a 94299
 Art. 95
 
 Ordinamento transitorio per gli accrediti di vecchiaia
@@ -4485,40 +4502,50 @@ Donne
 
 25–34
 35–44
-45–54
-55–65
 
 25–31
 32–41
-42–51
-52–62
+
+296
+297
+298
+299
 
 7
 10
-11
-13
 
-Art. 96297
-Art. 96a298
-
-295
-296
-
+RS 0.142.112.681
+RS 0.632.31
 Originaria parte settima.
 Abrogati dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-297 Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-298 Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998
-(RU 1999 2374; FF 1999 3). Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
-FF 2007 5575).
 
 65
 
 831.40
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+Età
+
+Aliquota in per cento
+del salario coordinato
+
+Uomini
+
+Donne
+
+45–54
+55–65
+
+42–51
+52–62
+
+11
+13
+
+Art. 96300
+Art. 96a301
 
 Titolo terzo: Attuazione ed entrata in vigore
 Art. 97
@@ -4532,16 +4559,44 @@ tuazione della previdenza professionale.
 
 blicazione di informazioni utili ai fini del controllo dell’applicazione e della valutazione degli effetti della presente legge. In particolare vanno analizzati l’organizzazione e il finanziamento degli istituti di previdenza, le prestazioni e i rispettivi
 beneficiari nonché il contributo della previdenza professionale al mantenimento del
-tenore di vita usuale.299
-2 I Cantoni emanano le disposizioni esecutive. …300
+tenore di vita usuale.302
+2 I Cantoni emanano le disposizioni esecutive. …303
 3 I Cantoni comunicano le loro disposizioni esecutive al Dipartimento federale del-
 
-l’interno.301
+l’interno.304
 Art. 98
 
 Entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
+
+300
+301
+
+302
+303
+304
+
+66
+
+Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998
+(RU 1999 2374; FF 1999 3). Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
+FF 2007 5575).
+Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1° gen. 2005 (RU 2004 1677; FF 2000 2431).
+Per. abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362; FF 1988 II 1149).
+
+Legge federale
+
+831.40
+
 2 Il Consiglio federale ne determina l’entrata in vigore tenendo conto in particolare
 
 delle condizioni sociali ed economiche. Esso può mettere in vigore anzitermine singole disposizioni.
@@ -4562,31 +4617,15 @@ decorrono o divengono esigibili entro 15 anni dall’entrata in vigore
 dell’articolo 83 e poggiano su un rapporto di previdenza già esistente al
 momento dell’entrata in vigore.
 
-Data dell’entrata in vigore: 302 1° gennaio 1985
+Data dell’entrata in vigore: 305 1° gennaio 1985
 Art. 54, 55, 61, 63, 64, 97: 1° luglio 1983
 Art. 48, 93: 1° gennaio 1984
 Art. 60: 1° luglio 1984
 Art. 81 cpv. 2 e 3, 82, 83: 1° gennaio 1987
-299
 
-Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677; FF 2000 2431).
-300 Per. abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-301 Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362; FF 1988 II 1149).
-302 Art. 1 dell’O del 29 giu. 1983 (RU 1983 827).
-
-66
-
-831.40
-
-Legge federale
-
-Disposizioni transitorie della modifica del 21 giugno 1996303
+Disposizioni transitorie della modifica del 21 giugno 1996306
 Disposizioni transitorie della modifica del 3 ottobre 2003
-(1a revisione della LPP)304
+(1a revisione della LPP)307
 a. Rendite di vecchiaia, per i superstiti e d’invalidità in corso
 1 Per quanto concerne l’aliquota di conversione delle rendite di vecchiaia, per i
 
@@ -4600,6 +4639,22 @@ conformemente all’articolo 36.
 
 orfani versate alla morte di un assicurato che al momento dell’entrata in vigore della
 presente modifica beneficiava già di una rendita di vecchiaia o d’invalidità.
+
+305
+306
+
+Art. 1 dell’O del 29 giu. 1983 (RU 1983 827).
+RU 1996 3067. Abrogate dal n. II 41 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
+(RU 2008 3437; FF 2007 5575).
+307 RU 2004 1677; FF 2000 2431
+
+67
+
+831.40
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 b. Disposizioni transitorie per l’aliquota minima di conversione
 1 Il Consiglio federale fissa l’aliquota minima di conversione per gli assicurati delle
 
@@ -4622,7 +4677,7 @@ l’aliquota minima di conversione.
 
 c. Accrediti di vecchiaia
 Per il calcolo degli accrediti di vecchiaia, l’aliquota del 18 per cento è applicabile
-per le seguenti età di pensionamento delle donne305:
+per le seguenti età di pensionamento delle donne308:
 Anni dopo l’entrata in vigore
 
 Età di pensionamento della donna
@@ -4635,25 +4690,9 @@ da 6
 64
 65
 
-303
-
-RU 1996 3067. Abrogate dal n. II 41 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
-(RU 2008 3437; FF 2007 5575).
-304 RU 2004 1677; FF 2000 2431
-305 Dal 1° gen. 2005: entro l’età di 55-64 anni per le donne (art. 62a cpv. 2 lett. b dell’O del
-18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, nel
-testo del 18 ago. 2004 – RU 2004 4279 4653).
-
-67
-
-831.40
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 d. Lacune nella copertura
 Entro cinque anni dall’entrata in vigore della presente modifica, il fondo di garanzia
-colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP306, la
+colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP309, la
 lacuna di copertura che risulti dall’applicazione della presente modifica e che non
 possa essere colmata in altro modo a causa delle struttura finanziaria particolare dell’istituto di previdenza.
 e. Coordinamento con l’11a revisione dell’AVS
@@ -4665,62 +4704,76 @@ f. Rendite d’invalidità
 1 Le rendite d’invalidità in corso prima dell’entrata in vigore della presente modifica
 
 sono rette dal diritto anteriore.
+308
+
+Dal 1° gen. 2005: entro l’età di 55-64 anni per le donne (art. 62a cpv. 2 lett. b dell’O del
+18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, nel
+testo del 18 ago. 2004 – RU 2004 4279 4653).
+309 RS 831.42
+
+68
+
+Legge federale
+
+831.40
+
 2 Per un periodo di due anni dall’entrata in vigore della presente modifica le rendite
 
 d’invalidità saranno fondate sul diritto che era in vigore secondo l’articolo 24 nel
-tenore del 25 giugno 1982307.
+tenore del 25 giugno 1982310.
 3 Se il grado d’invalidità diminuisce con la revisione di una rendita in corso, a
 
 quest’ultima è applicabile il diritto anteriore.
 4 I tre quarti di rendita d’invalidità saranno introdotti soltanto dopo l’entrata in
 
-vigore della 4a revisione della LAI del 21 marzo 2003308.
+vigore della 4a revisione della LAI del 21 marzo 2003311.
 5 Le rendite sorte dopo due anni dall’entrata in vigore della presente modifica e che
 
 sono ancora rendite intere sulla base del capoverso 4 saranno trasformate in tre
 quarti di rendita al momento dell’entrata in vigore della 4a revisione della LAI se vi
 sarà trasformazione in tre quarti di rendita anche nell’assicurazione invalidità.
 
-Disposizioni transitorie della modifica dell’11 dicembre 2009309
+Disposizioni transitorie della modifica dell’11 dicembre 2009312
 Coordinamento dell’età di pensionamento
-1 Se l’11a revisione dell’AVS310 non entra in vigore al più tardi contemporaneamente alla presente modifica, il Consiglio federale procede agli adeguamenti necessari in
+1 Se l’11a revisione dell’AVS313 non entra in vigore al più tardi contemporaneamente alla presente modifica, il Consiglio federale procede agli adeguamenti necessari in
 relazione all’età di pensionamento nonché alla riscossione anticipata e al rinvio della
 prestazione di vecchiaia.
-
-306
-307
-308
-309
-310
-
-68
-
-RS 831.42
-RU 1983 797
-RS 831.20
-RU 2010 4427; FF 2007 5199
-Nuova versione, primo messaggio, FF 2006 1823
-
-Legge federale
-
-831.40
-
-2 Se la modifica del 19 dicembre 2008311 della LPP (Aliquota minima di conversio-
+2 Se la modifica del 19 dicembre 2008314 della LPP (Aliquota minima di conversio-
 
 ne) non entra in vigore al più tardi contemporaneamente alla presente modifica, il
 Consiglio federale procede agli adeguamenti necessari in relazione all’età di pensionamento.
 
 Disposizione transitoria della modifica del 19 marzo 2010
-(Riforma strutturale)312
+(Riforma strutturale)315
 Gli istituti di previdenza che al momento dell’entrata in vigore della presente modifica sottostanno alla vigilanza della Confederazione possono rimanere assoggettati
 alla vigilanza della Confederazione per tre anni al massimo a partire da tale data.
 
+310
+311
+312
+313
+314
+315
+
+RU 1983 797
+RS 831.20
+RU 2010 4427; FF 2007 5199
+Nuova versione, primo messaggio, FF 2006 1823
+FF 2009 19
+RU 2011 3393
+
+69
+
+831.40
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 Disposizioni transitorie della modifica del 17 dicembre 2010
 (Finanziamento degli istituti di previdenza degli enti di diritto
-pubblico)313
+pubblico)316
 a. Determinazione dei gradi di copertura iniziali
 Entro due anni dall’entrata in vigore della presente modifica, l’organo supremo dell’istituto di previdenza determina i gradi di copertura iniziali ai sensi dell’articolo 72a capoverso 1 lettera b.
-b. ...314
+b. ...317
 c. Grado di copertura insufficiente
 1 Gli istituti di previdenza degli enti di diritto pubblico che non raggiungono il grado
 
@@ -4732,41 +4785,29 @@ modifica.
 
 cento dal 1° gennaio 2030, gli enti di diritto pubblico versano ai loro istituti di previdenza, sulla differenza, gli interessi di cui all’articolo 15 capoverso 2.
 
-311
-312
-313
-314
-
-FF 2009 19
-RU 2011 3393
-RU 2011 3385
-Non ancora in vigore.
-
-69
-
-831.40
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 Disposizione finale della modifica del 18 marzo 2011
-(6a revisione AI, primo pacchetto di misure)315
+(6a revisione AI, primo pacchetto di misure)318
 Riesame delle rendite assegnate sulla base di una sindrome senza patogenesi o
 eziologia chiare e senza causa organica comprovata
 Se una rendita dell’AI è ridotta o soppressa in applicazione della lettera a delle
-disposizioni finali della modifica del 18 marzo 2011 della LAI316, il diritto dell’assicurato alle prestazioni d’invalidità della previdenza professionale si riduce o si
+disposizioni finali della modifica del 18 marzo 2011 della LAI319, il diritto dell’assicurato alle prestazioni d’invalidità della previdenza professionale si riduce o si
 estingue, in deroga all’articolo 26 capoverso 3 della presente legge, nel momento in
 cui l’assicurato non percepisce più alcuna rendita dell’AI o tale rendita è ridotta.
 Questa disposizione si applica a tutti i rapporti di previdenza ai sensi dell’articolo 1
-capoverso 2 LFLP317. Al momento della riduzione o della soppressione della rendita
+capoverso 2 LFLP320. Al momento della riduzione o della soppressione della rendita
 d’invalidità l’assicurato ha diritto a una prestazione d’uscita secondo l’articolo 2
 capoverso 1ter LFLP.
 
-315
 316
 317
+318
+319
+320
 
 70
 
+RU 2011 3385
+Non ancora in vigore.
 RU 2011 5659; FF 2010 1603
 RS 831.20
 RS 831.42
@@ -4777,9 +4818,9 @@ Legge federale
 Allegato
 
 Modifica di leggi federali
-…318
+…321
 
-318
+321
 
 Le mod. possono essere consultate alla RU 1983 797.
 
