@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20120101-it-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20120716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.0
 
 (Legge sull’assicurazione contro la disoccupazione, LADI1)
-del 25 giugno 1982 (Stato 1° gennaio 2012)
+del 25 giugno 1982 (Stato 16 luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter capoverso 1 lettere a ed e nonché 34novies della Costituzione
@@ -265,10 +265,9 @@ c.
 altri provvedimenti nel quadro della presente legge.33
 
 2 Essa versa le seguenti prestazioni:
-
-a.
 28
 29
+
 30
 31
 32
@@ -276,10 +275,11 @@ a.
 
 4
 
-indennità di disoccupazione;
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato
-dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001
+1967).
 Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, in vigore
 dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 RS 830.1
@@ -291,6 +291,10 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 837.0
 
 LADI
+
+a.
+
+indennità di disoccupazione;
 
 b.
 
@@ -328,11 +332,8 @@ c.
 
 risiede in Svizzera (art. 12);
 
-d.35
-
-ha terminato la scuola dell’obbligo, ma non ha raggiunto l’età AVS e non
+d.35 ha terminato la scuola dell’obbligo, ma non ha raggiunto l’età AVS e non
 percepisce ancora una rendita di vecchiaia AVS;
-
 e.
 
 ha compiuto o è liberato dall’obbligo di compiere il periodo di contribuzione
@@ -363,12 +364,12 @@ piuti tutti i presupposti per il diritto alla prestazione.
 3 Il termine quadro per il periodo di contribuzione decorre due anni prima di tale
 
 giorno.
-
 34
 35
 36
 
-Abrogata dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
@@ -503,16 +504,15 @@ salario o a risarcimenti a cagione dello scioglimento anticipato del rapporto di
 oppure l’indennità di vacanze ricevuta alla cessazione del rapporto di lavoro o che
 era compresa nel salario non influisce sulla computabilità della perdita di lavoro. Il
 Consiglio federale può prevedere deroghe per casi speciali.42
-5 Il Consiglio federale regola il computo della perdita di lavoro in caso di sospen-
 
-sione provvisoria da un rapporto di servizio di diritto pubblico (art. 10 cpv. 4).
 40
 41
 42
 
 Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125;
 FF 1989 III 325).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
 
@@ -522,6 +522,9 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 201
 
 Assicurazione contro la disoccupazione
 
+5 Il Consiglio federale regola il computo della perdita di lavoro in caso di sospen-
+
+sione provvisoria da un rapporto di servizio di diritto pubblico (art. 10 cpv. 4).
 Art. 11a43
 
 Prestazioni volontarie del datore di lavoro in caso
@@ -562,7 +565,6 @@ economia domestica di almeno tre settimane consecutive a giornata intera;
 c.48 i periodi in cui l’assicurato è vincolato da un rapporto di lavoro, ma, per
 malattia (art. 3 LPGA49) o infortunio (art. 4 LPGA), non riceve salario e non
 paga quindi contributi;
-
 43
 44
 
@@ -617,6 +619,18 @@ Esenzione dall’adempimento del periodo di contribuzione
 entro il termine quadro (art. 9 cpv. 3), durante oltre 12 mesi complessivamente, non
 sono state vincolate da un rapporto di lavoro per uno dei seguenti motivi e non
 hanno quindi potuto soddisfare i relativi obblighi:
+
+50
+
+51
+
+52
+53
+54
+55
+56
+57
+
 a.
 
 formazione scolastica, riqualificazione o perfezionamento, a condizione che
@@ -633,24 +647,12 @@ c.
 soggiorno in un istituto svizzero per l’esecuzione delle pene d’arresto o
 d’educazione al lavoro o in un istituto svizzero analogo57
 
-2 Sono parimenti esonerate dall’adempimento del periodo di contribuzione le perso-
-
-ne che, in seguito a separazione o divorzio, invalidità (art. 8 LPGA) o morte del
-50
-
-51
-52
-53
-54
-55
-56
-57
-
 Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal
-n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 RS 831.10
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
@@ -668,6 +670,9 @@ Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1�
 
 Assicurazione contro la disoccupazione
 
+2 Sono parimenti esonerate dall’adempimento del periodo di contribuzione le perso-
+
+ne che, in seguito a separazione o divorzio, invalidità (art. 8 LPGA) o morte del
 coniuge oppure per motivi analoghi o a causa della soppressione di una rendita
 d’invalidità, sono costrette ad assumere o a estendere un’attività dipendente.58 Questa norma è applicabile soltanto se l’evento corrispondente non risale a più di un
 anno e la persona interessata dall’insorgere di questo evento era domiciliata in
@@ -682,9 +687,8 @@ domicilio non è scaduto. Il Consiglio federale stabilisce inoltre a quali condi
 stranieri il cui permesso di domicilio non è scaduto e che non sono cittadini di uno
 Stato membro della Comunità europea o dell’AELS e il cui permesso di domicilio
 non è scaduto, sono esentati dall’adempimento del periodo di contribuzione se rientrano in Svizzera dopo un soggiorno all’estero di oltre un anno.60
-3bis Il capoverso 2 lettera b non si applica alle persone minori di 30 anni.61
-4 …62
-5 e 5bis …63
+4 …61
+5 e 5bis …62
 
 Art. 15
 
@@ -692,7 +696,7 @@ Idoneità al collocamento
 
 1 Il disoccupato è idoneo al collocamento se è disposto, capace e autorizzato ad
 
-accettare un’occupazione adeguata e a partecipare a provvedimenti di reintegrazione.64
+accettare un’occupazione adeguata e a partecipare a provvedimenti di reintegrazione.63
 2 Gli impediti fisici o psichici sono considerati idonei al collocamento se, in condizione equilibrate del mercato del lavoro e tenuto conto della loro infermità, potrebbe
 essere loro assegnata un’occupazione adeguata. Il Consiglio federale disciplina il
 coordinamento con l’assicurazione per l’invalidità.
@@ -704,8 +708,8 @@ coordinamento con l’assicurazione per l’invalidità.
 
 61
 62
+
 63
-64
 
 10
 
@@ -718,11 +722,11 @@ FF 1999 5092).
 Nuovo testo giusta il n. I 11 della LF del 14 dic. 2001 relativa alle disposizioni
 concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv.
 istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal
-n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 
@@ -734,8 +738,8 @@ LADI
 disoccupato, può ordinare un esame da parte di un medico di fiducia, a spese dell’assicurazione contro la disoccupazione.
 4 L’assicurato che, autorizzato dal servizio cantonale, esercita volontariamente un’at-
 
-tività nell’ambito di progetti per disoccupati è considerato idoneo al collocamento.65
-Art. 1666
+tività nell’ambito di progetti per disoccupati è considerato idoneo al collocamento.64
+Art. 1665
 
 Occupazione adeguata
 
@@ -746,8 +750,8 @@ indugio qualsiasi occupazione.
 
 un’occupazione che:
 
+64
 65
-66
 
 a.
 
@@ -811,9 +815,9 @@ Assicurazione contro la disoccupazione
 
 applicabile. Un’attività la cui rimunerazione è inferiore a ciò che dovrebbe essere in
 base alla capacità lavorativa ridotta è esclusa dall’obbligo di accettazione.
-3bis Il capoverso 2 lettera b non si applica alle persone minori di 30 anni.67
+3bis Il capoverso 2 lettera b non si applica alle persone minori di 30 anni.66
 
-Art. 1768
+Art. 1767
 
 Obblighi dell’assicurato e prescrizioni di controllo
 
@@ -826,13 +830,13 @@ comprovare tale suo impegno.
 
 domicilio o al servizio competente designato dal Cantone il più presto possibile, ma
 al più tardi il primo giorno per il quale pretende l’indennità di disoccupazione, e
-osservare da quel momento le prescrizioni di controllo emanate dal Consiglio federale.69
+osservare da quel momento le prescrizioni di controllo emanate dal Consiglio federale.68
 3 L’assicurato è tenuto ad accettare l’occupazione adeguata propostagli. È obbligato,
 
 su istruzione dell’ufficio del lavoro competente, a:
-a.70 partecipare a provvedimenti inerenti al mercato del lavoro atti a migliorare la
+a.69 partecipare a provvedimenti inerenti al mercato del lavoro atti a migliorare la
 sua idoneità al collocamento;
-b.71 partecipare a colloqui di consulenza e sedute informative nonché a consultazioni conformemente al capoverso 5; e
+b.70 partecipare a colloqui di consulenza e sedute informative nonché a consultazioni conformemente al capoverso 5; e
 c.
 
 fornire i documenti necessari per valutare l’idoneità al collocamento o l’adeguatezza di un’occupazione.
@@ -846,11 +850,11 @@ bliche o di pubblica utilità idonee per consultazioni di ordine professionale, 
 psicologico, se accertato che questa misura è sensata. Queste istituzioni ricevono
 un’indennità stabilita dall’ufficio di compensazione.
 
+66
 67
 68
 69
 70
-71
 
 12
 
@@ -872,7 +876,7 @@ LADI
 Sezione 2: Indennità
 Art. 18
 
-Periodi di attesa72
+Periodi di attesa71
 
 1 Il diritto all’indennità inizia dopo un periodo di attesa di cinque giorni di disoccupazione controllata. Per le persone che non hanno obblighi di mantenimento nei
 confronti di figli minori di 25 anni il periodo di attesa è differenziato ed è di:
@@ -887,39 +891,40 @@ b.
 
 c.
 
-20 giorni per un guadagno assicurato superiore a 125 000 franchi.73
+20 giorni per un guadagno assicurato superiore a 125 000 franchi.72
 
 1bis Per evitare casi di rigore, il Consiglio federale eccettua dal periodo di attesa
-determinati gruppi di assicurati.74
+determinati gruppi di assicurati.73
 2 Le
 
 persone esonerate dall’adempimento del periodo di contribuzione (art. 14)
 possono riscuotere per la prima volta l’indennità di disoccupazione nel termine
 quadro soltanto dopo un periodo di attesa di 12 mesi al massimo stabilito dal Consiglio federale. Questo periodo di attesa speciale si aggiunge al periodo di attesa
-generale fissato nel capoverso 1.75
+generale fissato nel capoverso 1.74
 
 3 Se l’assicurato diventa disoccupato alla fine di un’attività stagionale o alla fine di
 un’attività in una professione in cui sono usuali frequenti cambiamenti di posto di
 lavoro o rapporti d’impiego di durata limitata, la perdita di lavoro non è computata
-durante un periodo di attesa stabilito dal Consiglio federale.76
-4 …77
-5 …78
+durante un periodo di attesa stabilito dal Consiglio federale.75
+4 …76
+5 …77
 
-Art. 18a79
+Art. 18a78
 
 Periodo di controllo
 
 Il Consiglio federale stabilisce il periodo di controllo.
+71
 72
 73
-74
 
+74
 75
 76
-77
-78
 
-79
+77
+
+78
 
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
@@ -934,11 +939,12 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato
-dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotto dal n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Abrogato dal
-n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Abrogato dal n. I
+della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
 
@@ -946,14 +952,14 @@ FF 2001 1967).
 
 837.0
 
-Art. 18b80
+Art. 18b79
 
 Assicurazione contro la disoccupazione
 
 Lavoratori a domicilio
 
 Il Consiglio federale disciplina in che modo deve essere determinato il diritto all’indennità per le persone che, prima di essere disoccupate, erano occupate come lavoratori a domicilio. Può derogare all’ordinamento generale previsto nel presente capitolo soltanto nella misura richiesta dalle peculiarità del lavoro a domicilio.
-Art. 18c81
+Art. 18c80
 
 Prestazioni di vecchiaia
 
@@ -964,7 +970,7 @@ dennità di disoccupazione.
 
 vecchiaia, sia che si tratti di una prestazione ordinaria o di una prestazione di pensionamento anticipato, da un’assicurazione estera obbligatoria o facoltativa per la
 vecchiaia.
-Art. 1982
+Art. 1981
 Art. 20
 
 Esercizio del diritto all’indennità
@@ -981,7 +987,7 @@ l’attestato, su domanda, entro una settimana.
 
 controllo, cui si riferisce. Le indennità che non sono state riscosse decadono tre anni
 dopo la fine del periodo di controllo.
-4 …83
+4 …82
 
 Art. 21
 
@@ -989,10 +995,10 @@ Forma dell’indennità di disoccupazione
 
 L’indennità di disoccupazione è pagata come indennità giornaliera. Per una settimana sono pagate cinque indennità giornaliere.
 
+79
 80
 81
 82
-83
 
 14
 
@@ -1000,9 +1006,11 @@ Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2
 FF 2001 1967).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 
 837.0
 
@@ -1025,32 +1033,32 @@ gli assegni per i figli non sono versati all’assicurato durante la disoccupazi
 b.
 
 per lo stesso figlio non sussiste alcun diritto di una persona che eserciti
-un’attività lucrativa.84
+un’attività lucrativa.83
 
 2 Ricevono un’indennità giornaliera pari al 70 per cento del guadagno assicurato gli
 
-assicurati che:85
-a.86 non hanno un obbligo di mantenimento nei confronti di figli di età inferiore
+assicurati che:84
+a.85 non hanno un obbligo di mantenimento nei confronti di figli di età inferiore
 ai 25 anni;
-b.87 beneficiano di un’indennità giornaliera intera, il cui importo supera i
+b.86 beneficiano di un’indennità giornaliera intera, il cui importo supera i
 140 franchi; e
-c.88 non riscuotono una rendita di invalidità corrispondente almeno a un grado di
+c.87 non riscuotono una rendita di invalidità corrispondente almeno a un grado di
 invalidità del 40 per cento.
 3 Il Consiglio federale adegua l’aliquota minima di cui al capoverso 2 lettera b di
 
-regola ogni due anni all’inizio dell’anno civile, secondo i principi dell’AVS.89
-4 a 5 …90
+regola ogni due anni all’inizio dell’anno civile, secondo i principi dell’AVS.88
+4 e 5 …89
 
-Art. 22a91
+Art. 22a90
 
 Contributi alle assicurazioni sociali
 
 1 L’indennità di disoccupazione è considerata salario determinante ai sensi della
 
-LAVS92.93
-2 La cassa deduce dall’indennità la quota dei contributi del lavoratore all’assicura-
+LAVS91.92
 
-zione per la vecchiaia e per i superstiti, all’assicurazione per l’invalidità e all’ordi84
+83
+84
 85
 86
 87
@@ -1059,7 +1067,6 @@ zione per la vecchiaia e per i superstiti, all’assicurazione per l’invalidit
 90
 91
 92
-93
 
 Nuovo testo giusta il n. 3 dell’all. alla L del 24 mar. 2006 sugli assegni familiari,
 in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
@@ -1073,7 +1080,8 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 201
 (RU 2011 1167; FF 2008 6761).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogati dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312).
+Abrogati dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
 RS 831.10
@@ -1086,19 +1094,21 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 
 Assicurazione contro la disoccupazione
 
-namento delle indennità per perdita di guadagno e la versa alla competente cassa di
-compensazione AVS unitamente alla quota, a suo carico, del datore di lavoro.94 Il
+2 La cassa deduce dall’indennità la quota dei contributi del lavoratore all’assicura-
+
+zione per la vecchiaia e per i superstiti, all’assicurazione per l’invalidità e all’ordinamento delle indennità per perdita di guadagno e la versa alla competente cassa di
+compensazione AVS unitamente alla quota, a suo carico, del datore di lavoro.93 Il
 Consiglio federale può disciplinare la procedura in deroga alle disposizioni della
 LAVS.
 3 La cassa deduce inoltre dall’indennità la quota di contributi della previdenza pro-
 
 fessionale al fine di garantire la protezione assicurativa in caso di decesso o invalidità dell’assicurato e la versa, con la quota del datore di lavoro che essa prende a
 carico, all’istituto collettore della previdenza professionale. Il Consiglio federale
-stabilisce l’importo dei contributi in base a principi attuariali e disciplina la procedura.95
+stabilisce l’importo dei contributi in base a principi attuariali e disciplina la procedura.94
 4 Inoltre, la cassa deduce dall’indennità due terzi al massimo del premio dell’assi-
 
 curazione obbligatoria contro gli infortuni non professionali e li versa, con il terzo a
-suo carico, all’Istituto nazionale svizzero di assicurazione contro gli infortuni.96
+suo carico, all’Istituto nazionale svizzero di assicurazione contro gli infortuni.95
 Nessun premio viene prelevato per i giorni di attesa e di sospensione. Il Consiglio
 federale disciplina i particolari e la procedura.
 Art. 23
@@ -1110,54 +1120,56 @@ Guadagno assicurato
 zione sull’AVS, normalmente riscosso durante un periodo di calcolo nel corso di
 uno o più rapporti di lavoro, compresi gli assegni contrattuali periodici che non siano
 indennità per inconvenienti connessi al lavoro. L’importo massimo del guadagno
-assicurato (art. 18 LPGA97) corrisponde a quello dell’assicurazione obbligatoria
-contro gli infortuni.98 Il guadagno non è considerato assicurato se non raggiunge un
-limite minimo. Il Consiglio federale stabilisce il periodo di calcolo e il limite minimo.99
+assicurato (art. 18 LPGA96) corrisponde a quello dell’assicurazione obbligatoria
+contro gli infortuni.97 Il guadagno non è considerato assicurato se non raggiunge un
+limite minimo. Il Consiglio federale stabilisce il periodo di calcolo e il limite minimo.98
 2 Per gli assicurati che riscuotono un’indennità di disoccupazione dopo il compi-
 
 mento del tirocinio e per le persone esonerate dall’adempimento del periodo di contribuzione, il Consiglio federale stabilisce importi forfetari quale guadagno assicurato. Esso tiene conto in particolare dell’età, del livello di formazione nonché delle
-circostanze che hanno indotto l’esenzione dall’adempimento del periodo di contribuzione (art. 14).100
-2bis Se persone che sono state esonerate dall’adempimento del periodo di contribuzione hanno esercitato un’attività soggetta a contribuzione per almeno 12 mesi
+circostanze che hanno indotto l’esenzione dall’adempimento del periodo di contribuzione (art. 14).99
 
+93
 94
+95
+96
+97
+
+98
+99
+
+16
 
 Nuovo testo giusta il n. 7 dell’all. alla LF del 17 giu. 2011 (Miglioramento
 dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-95
 Entra in vigore il 1° lug. 1997 (RU 1997 60 II 1).
-96
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-97
 RS 830.1
-98
 Nuovo testo del per. giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
 diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II
 178 766, 1994 V 897, 1999 3896).
-99
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
-100 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
-
-16
 
 837.0
 
 LADI
 
+2bis Se persone che sono state esonerate dall’adempimento del periodo di contribuzione hanno esercitato un’attività soggetta a contribuzione per almeno 12 mesi
 durante il termine quadro per il periodo di contribuzione, il guadagno assicurato è
-calcolato in base al salario percepito e all’importo forfetario ridotto proporzionalmente al tasso di occupazione.101
+calcolato in base al salario percepito e all’importo forfetario ridotto proporzionalmente al tasso di occupazione.100
 3 Il guadagno accessorio non è assicurato. È considerato tale ogni guadagno che un
 
 assicurato trae da un’attività dipendente esercitata fuori del tempo normale di lavoro
 o da un’attività esercitata fuori del quadro ordinario di un’attività lucrativa indipendente.
 3bis Il guadagno conseguito partecipando a un provvedimento inerente al mercato del
-lavoro finanziato dall’ente pubblico non è assicurato. Sono fatti salvi i provvedimenti di cui agli articoli 65 e 66a.102
-4 ...103
-5 ...104
+lavoro finanziato dall’ente pubblico non è assicurato. Sono fatti salvi i provvedimenti di cui agli articoli 65 e 66a.101
+4 ...102
+5 ...103
 
-Art. 24105
+Art. 24104
 
 Computo del guadagno intermedio
 
@@ -1165,25 +1177,24 @@ Computo del guadagno intermedio
 
 dipendente o indipendente che il disoccupato ottiene entro un periodo di controllo.
 L’assicurato ha diritto alla compensazione della perdita di guadagno. Il tasso d’indennità è determinato secondo l’articolo 22. Il Consiglio federale determina in che
-modo deve essere calcolato il reddito proveniente da un’attività lucrativa indipendente.106
-2 …107
+modo deve essere calcolato il reddito proveniente da un’attività lucrativa indipendente.105
+2 …106
 3 È considerata perdita di guadagno la differenza tra il guadagno intermedio ottenuto
 
 nel periodo di controllo, ma corrispondente almeno all’aliquota usuale per la professione ed il luogo, e il guadagno assicurato. Un guadagno accessorio (art. 23 cpv. 3)
 non è preso in considerazione.
 3bis Per i rapporti di lavoro ripresi entro un anno dalle due parti o continuati dopo una
 disdetta causata da una modifica del contratto di lavoro, il Consiglio federale decide
-sulla computabilità del guadagno intermedio.108
+sulla computabilità del guadagno intermedio.107
 
+100
 101
 102
 103
-104
 
+104
 105
 106
-107
-108
 
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
@@ -1198,8 +1209,7 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
 
 17
@@ -1212,14 +1222,14 @@ Assicurazione contro la disoccupazione
 
 i primi 12 mesi di un’attività lucrativa secondo il capoverso 1; esso sussiste al massimo fino alla fine del termine quadro per la riscossione della prestazione nel caso di
 assicurati che hanno un obbligo di mantenimento nei confronti di figli minori di
-25 anni o di assicurati che hanno più di 45 anni.109
+25 anni o di assicurati che hanno più di 45 anni.108
 5 Se, per evitare la disoccupazione, l’assicurato accetta, per almeno un intero periodo
 
 di controllo, un lavoro a tempo pieno la cui retribuzione è inferiore all’indennità di
 disoccupazione, l’articolo 11 capoverso 1 non è applicabile durante il periodo di cui
-al capoverso 4.110
-Art. 25111
-Art. 26112
+al capoverso 4.109
+Art. 25110
+Art. 26111
 
 Indennità in caso di servizio militare, servizio civile e di protezione
 civile
@@ -1229,7 +1239,7 @@ servizi d’avanzamento, oppure servizio civile svizzero per non più di 30 gior
 oppure servizio di protezione civile svizzero e se la sua indennità per perdita di guadagno è inferiore all’indennità di disoccupazione che potrebbe riscuotere senza la
 prestazione del servizio, l’assicurazione contro la disoccupazione gli paga la differenza, fintanto che non ha riscosso tutte le indennità che può pretendere secondo
 l’articolo 27.
-Art. 27113
+Art. 27112
 
 Numero massimo di indennità giornaliere
 
@@ -1239,12 +1249,12 @@ indennità giornaliere è determinato in base all’età dell’assicurato e al 
 contribuzione (art. 9 cpv. 3).
 2 L’assicurato ha diritto a:
 
+107
+108
 109
 110
 111
 112
-113
-114
 
 18
 
@@ -1256,31 +1266,29 @@ b.
 
 400 indennità giornaliere al massimo se può comprovare un periodo di contribuzione di 18 mesi in totale;
 
-c.
-
-520 indennità giornaliere al massimo se può comprovare un periodo di contribuzione minimo di 22 mesi e:114
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
-Abrogato dal n. I della LF del 5 ott. 1990 (RU 1991 2125; FF 1989 III 325).
+Abrogato dal n. I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125;
+FF 1989 III 325).
 Nuovo testo giusta il n. 13 dell’all. alla LF del 16 ott. 1995 sul servizio civile sostitutivo,
 in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 30 set. 2011, in vigore dal 1° gen. 2012
-(RU 2012 495; FF 2011 6469 6477).
-
-837.0
 
 LADI
 
-1.
-2.
+837.0
 
-ha compiuto 55 anni, o
-riscuote una rendita di invalidità corrispondente almeno a un grado di
-invalidità del 40 per cento.115
+c.
+
+520 indennità giornaliere al massimo se può comprovare un periodo di contribuzione minimo di 22 mesi e:113
+1. ha compiuto 55 anni, o
+2. riscuote una rendita di invalidità corrispondente almeno a un grado di
+invalidità del 40 per cento.114
 
 3 Il Consiglio federale può aumentare di 120 unità al massimo il numero di indennità
 
@@ -1290,37 +1298,33 @@ raggiungimento dell’età che dà diritto alla rendita AVS e il cui collocament
 generalmente impossibile o molto difficile per motivi inerenti al mercato del lavoro.
 4 Le persone esonerate dall’adempimento del periodo di contribuzione hanno diritto
 
-a 90 indennità giornaliere al massimo.116
-5 ...117
+a 90 indennità giornaliere al massimo.115
+5 ...116
 5bis Le persone minori di 25 anni che non hanno un obbligo di mantenimento nei
-confronti di figli hanno diritto a 200 indennità giornaliere al massimo.118
+confronti di figli hanno diritto a 200 indennità giornaliere al massimo.117
 
 Art. 28
 
 Indennità giornaliera nel caso di capacità lavorativa
 temporaneamente inesistente o ridotta
 
-1 Gli assicurati la cui capacità lavorativa o la cui idoneità al collocamento è temporaneamente inesistente o ridotta per malattia (art. 3 LPGA119), infortunio (art. 4
+1 Gli assicurati la cui capacità lavorativa o la cui idoneità al collocamento è temporaneamente inesistente o ridotta per malattia (art. 3 LPGA118), infortunio (art. 4
 LPGA) o gravidanza e che non possono pertanto adempiere le prescrizioni di controllo hanno diritto all’intera indennità giornaliera purché soddisfino gli altri presupposti. Questo diritto dura al massimo sino al 30° giorno dopo l’inizio dell’incapacità
 totale o parziale al lavoro ed è limitato a 44 indennità giornaliere entro il termine
-quadro.120
-1bis …121
-2 Le indennità giornaliere dell’assicurazione contro le malattie o gli infortuni, se
+quadro.119
+1bis …120
 
-compensative della perdita di guadagno, sono dedotte dall’indennità di disoccupazione.122
-3 Il Consiglio federale disciplina i particolari. Stabilisce segnatamente il termine per
-l’esercizio del diritto e le conseguenze di un esercizio tardivo.
-
+113
+114
 115
 116
 117
 118
 119
 120
-121
 
-122
-
+Nuovo testo giusta il n. I della LF del 30 set. 2011, in vigore dal 1° gen. 2012
+(RU 2012 495; FF 2011 6469 6477).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
@@ -1335,8 +1339,6 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Abrogato
 dal n. 5 dell’all. alla LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429;
 FF 2202 6713, 2003 1014 2529).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
 
 19
 
@@ -1344,6 +1346,11 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 
 Assicurazione contro la disoccupazione
 
+2 Le indennità giornaliere dell’assicurazione contro le malattie o gli infortuni, se
+
+compensative della perdita di guadagno, sono dedotte dall’indennità di disoccupazione.121
+3 Il Consiglio federale disciplina i particolari. Stabilisce segnatamente il termine per
+l’esercizio del diritto e le conseguenze di un esercizio tardivo.
 4 I disoccupati che hanno esaurito il loro diritto secondo il capoverso 1, la cui capa-
 
 cità lavorativa continua a essere temporaneamente ridotta e che percepiscono indennità giornaliere di un’assicurazione, hanno diritto, in quanto tale capacità ridotta non
@@ -1356,7 +1363,7 @@ cento;
 b.
 
 a un’indennità giornaliera ridotta del 50 per cento, se la capacità lavorativa è
-di almeno il 50 per cento.123
+di almeno il 50 per cento.122
 
 5 Il disoccupato deve comprovare la sua incapacità, rispettivamente la sua capacità
 
@@ -1371,26 +1378,28 @@ Dubbi circa le pretese derivanti dal contratto di lavoro
 
 lavoro, di pretese dell’assicurato, nei confronti del suo ultimo datore di lavoro
 riguardanti il salario o il risarcimento ai sensi dell’articolo 11 capoverso 3, oppure
-circa il soddisfacimento di tali pretese, la cassa versa comunque l’indennità di disoccupazione.124
+circa il soddisfacimento di tali pretese, la cassa versa comunque l’indennità di disoccupazione.123
 2 Con il pagamento, le pretese dell’assicurato, compreso il privilegio legale nel falli-
 
-mento, passano alla cassa nel limite dell’indennità giornaliera da essa versata.125 La
+mento, passano alla cassa nel limite dell’indennità giornaliera da essa versata.124 La
 cassa non può rinunciare a far valere i suoi diritti, salvo che il giudice che ha dichiarato il fallimento abbia ordinato la sospensione della procedura (art. 230 LF dell’11
-apr. 1889126 sulla esecuzione e sul fallimento, LEF). L’ufficio di compensazione può
+apr. 1889125 sulla esecuzione e sul fallimento, LEF). L’ufficio di compensazione può
 inoltre autorizzare la cassa e rinunciare a far valere i suoi diritti se la pretesa si rivela
 in seguito manifestamente ingiustificata o se la sua esecuzione forzata occasiona
-spese sproporzionate.127
+spese sproporzionate.126
 3 Il Consiglio federale stabilisce le condizioni alle quali la cassa può rinunciare a far valere
 il credito, nel caso in cui il datore di lavoro debba essere escusso all’estero.
-
+121
+122
 123
 124
 125
 126
-127
 
 20
 
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -1405,10 +1414,10 @@ Nuovo testo dei per. 2 e 3 giusta il n. I della LF del 5 ott. 1990, in vigore da
 
 LADI
 
-Sezione 3: Sanzioni128
+Sezione 3: Sanzioni127
 Art. 30
 
-Sospensione del diritto all’indennità129
+Sospensione del diritto all’indennità128
 
 1 L’assicurato è sospeso dal diritto all’indennità se:
 
@@ -1424,7 +1433,7 @@ c.
 
 non fa il suo possibile per ottenere un’occupazione adeguata;
 
-d.130 non osserva le prescrizioni di controllo o le istruzioni del servizio competente, segnatamente non accetta un’occupazione adeguata oppure non si è sottoposto a un provvedimento inerente al mercato del lavoro o ne ha interrotto
+d.129 non osserva le prescrizioni di controllo o le istruzioni del servizio competente, segnatamente non accetta un’occupazione adeguata oppure non si è sottoposto a un provvedimento inerente al mercato del lavoro o ne ha interrotto
 l’attuazione oppure con il suo comportamento ne ha compromesso o reso
 impossibile l’esecuzione o lo scopo;
 e.
@@ -1436,27 +1445,24 @@ f.
 
 ha indebitamente ottenuto o tentato di ottenere l’indennità di disoccupazione.
 
-g.131 durante la fase di progettazione ha ricevuto indennità giornaliere (art. 71a
+g.130 durante la fase di progettazione ha ricevuto indennità giornaliere (art. 71a
 cpv. 1) e, terminata questa fase, non è in grado per colpa sua di intraprendere
 un’attività lucrativa indipendente.
 2 Il servizio cantonale pronuncia le sospensioni di cui al capoverso 1 lettere c, d e g,
 
-nonché secondo il capoverso 1 lettera e qualora sia stato violato l’obbligo di informare o di annunciare rispetto ad esso o all’ufficio del lavoro. Negli altri casi decidono le casse.132
+nonché secondo il capoverso 1 lettera e qualora sia stato violato l’obbligo di informare o di annunciare rispetto ad esso o all’ufficio del lavoro. Negli altri casi decidono le casse.131
 3 La sospensione vale soltanto per i giorni in cui il disoccupato soddisfa i presup-
 
 posti per il diritto all’indennità. Il numero dei giorni di sospensione è computato nel
 numero massimo di indennità giornaliere giusta l’articolo 27. La durata della sospensione è determinata in base alla gravità della colpa e ammonta, per ogni motivo di
 sospensione, a 60 giorni al massimo o, nel caso di cui al capoverso 1 lettera g, a
-25 giorni al massimo.133 L’esecuzione della sospensione decade sei mesi dopo
-l’inizio del termine di sospensione.134
+
+127
 128
 129
 130
-131
 
-132
-133
-134
+131
 
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
@@ -1469,10 +1475,6 @@ giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1
 FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
-Nuovo testo del per. giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273; FF 1994 I 312).
-Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
 
 21
 
@@ -1480,11 +1482,13 @@ Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1°
 
 Assicurazione contro la disoccupazione
 
-3bis Il Consiglio federale può prescrivere una durata minima di sospensione.135
+25 giorni al massimo.132 L’esecuzione della sospensione decade sei mesi dopo
+l’inizio del termine di sospensione.133
+3bis Il Consiglio federale può prescrivere una durata minima di sospensione.134
 4 Se una cassa non sospende un disoccupato dal diritto all’indennità, pur esistendone
 
 un motivo, la sospensione è decisa dal servizio cantonale.
-Art. 30a136
+Art. 30a135
 
 Capitolo 3: Indennità per lavoro ridotto
 Art. 31
@@ -1494,7 +1498,7 @@ Presupposti del diritto
 1 I lavoratori, il cui tempo normale di lavoro è ridotto o il cui lavoro è integralmente
 
 sospeso, hanno diritto a un’indennità per lavoro ridotto se:
-a.137 sono soggetti all’obbligo di contribuzione all’assicurazione contro la disoccupazione o non hanno ancora raggiunto l’età minima per l’obbligo di contribuzione nell’AVS;
+a.136 sono soggetti all’obbligo di contribuzione all’assicurazione contro la disoccupazione o non hanno ancora raggiunto l’età minima per l’obbligo di contribuzione nell’AVS;
 b.
 
 la perdita di lavoro è computabile (art. 32);
@@ -1510,27 +1514,51 @@ diminuzione del lavoro potranno essere conservati i loro posti di lavoro.
 
 1bis Per verificare i presupposti del diritto di cui al capoverso 1 lettera d, in casi
 
-eccezionali può essere effettuata un’analisi aziendale a carico del fondo di compensazione.138
+eccezionali può essere effettuata un’analisi aziendale a carico del fondo di compensazione.137
 2 Il Consiglio federale può emanare disposizioni derogatorie sull’indennità per lavo-
 
 ro ridotto:
+
+132
+133
+134
+135
+
+136
+137
+138
+
+22
+
 a.
 
 per i lavoratori a domicilio;
 
 b.
 
-per i lavoratori il cui tempo di lavoro è variabile entro limiti stabiliti per contratto.139
+per i lavoratori il cui tempo di lavoro è variabile entro limiti stabiliti per contratto.138
+
+Nuovo testo del per. giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 273; FF 1994 I 312).
+Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+(RU 1991 2125; FF 1989 III 325).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+(RU 1991 2125; FF 1989 III 325).
+
+837.0
+
+LADI
 
 3 Non hanno diritto all’indennità per lavoro ridotto:
-
-135
-136
-137
-138
-139
-
-22
 
 a.
 
@@ -1540,21 +1568,6 @@ lavoro non è sufficientemente controllabile;
 b.
 
 il coniuge del datore di lavoro occupato nell’azienda di quest’ultimo;
-
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
-Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125; FF 1989 III 325).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125; FF 1989 III 325).
-
-LADI
-
-837.0
 
 c.
 
@@ -1578,14 +1591,14 @@ normalmente fornite in complesso dai lavoratori dell’azienda.
 
 2 Per ogni periodo di conteggio, dalla perdita di lavoro computabile è dedotto un
 
-periodo d’attesa di tre giorni al massimo, stabilito dal Consiglio federale.140
+periodo d’attesa di tre giorni al massimo, stabilito dal Consiglio federale.139
 3 Il Consiglio federale disciplina per i casi di rigore la computabilità di perdite di
 
 lavoro riconducibili a provvedimenti delle autorità, a perdite di clienti dovute alle
 condizioni meteorologiche o ad altre circostanze non imputabili al datore di lavoro.
 Esso può, per questi casi, prevedere termini di attesa più lunghi di quelli di cui al
 capoverso 2 e stabilire che la perdita di lavoro è computabile soltanto in caso di
-completa cessazione o considerevole limitazione dell’esercizio.141
+completa cessazione o considerevole limitazione dell’esercizio.140
 4 Il Consiglio federale disciplina a quali condizioni un settore d’esercizio è parificato
 
 a un’azienda.
@@ -1610,6 +1623,19 @@ b.
 se è usuale nel ramo, nella professione o nell’azienda oppure se è causata da
 oscillazioni stagionali del grado d’occupazione;
 
+139
+
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 273; FF 1994 I 312).
+140 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+(RU 1991 2125; FF 1989 III 325).
+
+23
+
+837.0
+
+Assicurazione contro la disoccupazione
+
 c.
 
 in quanto cada in giorni festivi, sia cagionata da vacanze aziendali o sia fatta
@@ -1620,19 +1646,6 @@ d.
 
 se il lavoratore non accetta il lavoro ridotto e dev’essere pertanto rimunerato
 secondo il contratto di lavoro;
-
-140
-
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273; FF 1994 I 312).
-141 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125; FF 1989 III 325).
-
-23
-
-837.0
-
-Assicurazione contro la disoccupazione
 
 e.
 
@@ -1650,7 +1663,7 @@ lavora l’assicurato.
 lavoro non è computabile.
 3 Il Consiglio federale definisce il concetto di oscillazioni stagionali del grado d’oc-
 
-cupazione.142
+cupazione.141
 Art. 34
 
 Calcolo dell’indennità per lavoro ridotto
@@ -1663,7 +1676,7 @@ computabile.
 il salario, convenuto contrattualmente, dell’ultimo periodo salariale prima dell’inizio
 del lavoro ridotto. Sono compresi le indennità per vacanze e gli assegni contrattuali
 periodici, purché non continuino ad essere versati durante il periodo di lavoro ridotto
-o non costituiscano indennità per inconvenienti connessi al lavoro.143 È tenuto conto
+o non costituiscano indennità per inconvenienti connessi al lavoro.142 È tenuto conto
 degli aumenti salariali, convenuti mediante contratto collettivo di lavoro e subentranti durante il periodo di lavoro ridotto.
 3 Il Consiglio federale stabilisce le basi di calcolo nel caso di oscillazioni rilevanti
 
@@ -1676,25 +1689,19 @@ Durata massima dell’indennità per lavoro ridotto
 
 simo dodici periodi di conteggio. Tale termine biennale vale per l’azienda e decorre
 dal primo giorno del primo periodo di conteggio in cui è pagata l’indennità per
-lavoro ridotto.144
+lavoro ridotto.143
 1bis La perdita di lavoro può ammontare ad oltre l’85 per cento dell’orario normale di
-lavoro dell’azienda per quattro periodi di conteggio al massimo.145
-2 Nel caso di disoccupazione persistente e rilevante, il Consiglio federale può pro-
-
-lungare la durata massima delle prestazioni, in generale o per singole regioni o rami
-economici colpiti in modo particolarmente rigoroso, di al massimo sei periodi di
-conteggio.
-
-142
+lavoro dell’azienda per quattro periodi di conteggio al massimo.144
+141
 
 Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125;
 FF 1989 III 325).
-143 Nuovo testo del per. 2 giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+142 Nuovo testo del per. 2 giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
-144 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+143 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
-145 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273 294; FF 1994 I 312).
+144 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273
+294; FF 1994 I 312).
 
 24
 
@@ -1702,6 +1709,11 @@ FF 1989 III 325).
 
 LADI
 
+2 Nel caso di disoccupazione persistente e rilevante, il Consiglio federale può pro-
+
+lungare la durata massima delle prestazioni, in generale o per singole regioni o rami
+economici colpiti in modo particolarmente rigoroso, di al massimo sei periodi di
+conteggio.
 Art. 36
 
 Preannuncio di lavoro ridotto e verifica dei presupposti
@@ -1711,7 +1723,7 @@ Preannuncio di lavoro ridotto e verifica dei presupposti
 lavoratori, deve avvertire per scritto il servizio cantonale, almeno dieci giorni prima
 dell’inizio del lavoro ridotto. Il Consiglio federale può prevedere, in casi eccezionali,
 termini di preannuncio più brevi. Il preannuncio dev’essere rinnovato se il lavoro
-ridotto dura più di tre mesi.146
+ridotto dura più di tre mesi.145
 2 Il datore di lavoro deve indicare nel preannuncio:
 
 a.
@@ -1747,24 +1759,16 @@ a.
 ad anticipare l’indennità per lavoro ridotto e a versarla ai lavoratori il giorno
 usuale di paga;
 
-b.147 ad assumere a suo carico l’indennità per lavoro ridotto per il termine di attesa (art. 32 cpv. 2);
-c.148 a pagare, per la durata del lavoro ridotto, la parte intera dei contributi legalmente o contrattualmente dovuti alle assicurazioni sociali, corrispondentemente alla durata normale del lavoro; il datore di lavoro è autorizzato a
+b.146 ad assumere a suo carico l’indennità per lavoro ridotto per il termine di attesa (art. 32 cpv. 2);
+c.147 a pagare, per la durata del lavoro ridotto, la parte intera dei contributi legalmente o contrattualmente dovuti alle assicurazioni sociali, corrispondentemente alla durata normale del lavoro; il datore di lavoro è autorizzato a
 dedurre dal salario le quote intere dei lavoratori, per quanto non sia convenuto altrimenti.
-Art. 38
-
-Esercizio del diritto all’indennità
-
-1 Entro tre mesi dalla scadenza di ogni periodo di conteggio, il datore di lavoro fa
-
-valere, per tutta l’azienda, il diritto all’indennità dei suoi lavoratori presso la cassa
-da lui designata.
-146
+145
 
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
-147 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+146 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
-148 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+147 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
 
 25
@@ -1773,6 +1777,14 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 201
 
 Assicurazione contro la disoccupazione
 
+Art. 38
+
+Esercizio del diritto all’indennità
+
+1 Entro tre mesi dalla scadenza di ogni periodo di conteggio, il datore di lavoro fa
+
+valere, per tutta l’azienda, il diritto all’indennità dei suoi lavoratori presso la cassa
+da lui designata.
 2 Tutti i diritti all’indennità per un’azienda devono essere fatti valere, durante il termine biennale previsto nell’articolo 35 capoverso 1, presso la medesima cassa. Il
 Consiglio federale può prevedere eccezioni.
 3 Il datore di lavoro presenta alla cassa:
@@ -1802,11 +1814,11 @@ Rifusione dell’indennità per lavoro ridotto
 la cassa rifonde al datore di lavoro, di regola entro un mese, l’indennità per lavoro
 ridotto legalmente pagata, previa deduzione del termine di attesa (art. 37 lett. b). Gli
 rifonde inoltre i contributi padronali all’AVS/AI/IPG/AD per i periodi computabili
-di perdita di lavoro.149
+di perdita di lavoro.148
 3 Le indennità che il datore di lavoro non fa valere entro il termine prescritto (art. 38
 
 cpv. 1) non gli sono rifuse.
-Art. 40150
+Art. 40149
 
 Prescrizioni di controllo
 
@@ -1822,19 +1834,13 @@ Occupazione provvisoria
 1 Il servizio cantonale può assegnare ai lavoratori colpiti da perdita di lavoro di inte-
 
 re o mezze giornate una confacente occupazione provvisoria adeguata (art. 16). I
-lavoratori il cui lavoro è sospeso completamente per più di un mese devono inoltre
-adoperarsi per trovarla.151
-2 Il lavoratore che accetta un’occupazione provvisoria deve chiedere al riguardo il
 
-consenso del suo datore di lavoro. Questi può negarlo soltanto se il lavoratore, a
-causa dell’occupazione provvisoria, non potrebbe adempiere i suoi obblighi contrat149
+148
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
-150 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+149 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
-151 Nuovo testo del per. 2 giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125; FF 1989 III 325).
 
 26
 
@@ -1842,7 +1848,12 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 
 LADI
 
-tuali. Se il datore di lavoro nega ingiustificatamente il consenso, il servizio cantonale
+lavoratori il cui lavoro è sospeso completamente per più di un mese devono inoltre
+adoperarsi per trovarla.150
+2 Il lavoratore che accetta un’occupazione provvisoria deve chiedere al riguardo il
+
+consenso del suo datore di lavoro. Questi può negarlo soltanto se il lavoratore, a
+causa dell’occupazione provvisoria, non potrebbe adempiere i suoi obblighi contrattuali. Se il datore di lavoro nega ingiustificatamente il consenso, il servizio cantonale
 decide di privarlo del diritto alla rifusione dell’indennità per lavoro ridotto del lavoratore interessato.
 3 Il lavoratore deve comunicare al datore di lavoro il reddito conseguito, durante il
 
@@ -1862,8 +1873,8 @@ Diritto all’indennità
 
 1 I lavoratori occupati in rami in cui sono usuali perdite di lavoro dovute ad intem-
 
-perie hanno diritto all’indennità per intemperie se:152
-a.153 sono soggetti all’obbligo di contribuzione all’assicurazione contro la disoccupazione o non hanno ancora raggiunto l’età minima per l’obbligo di contribuzione nell’AVS e
+perie hanno diritto all’indennità per intemperie se:151
+a.152 sono soggetti all’obbligo di contribuzione all’assicurazione contro la disoccupazione o non hanno ancora raggiunto l’età minima per l’obbligo di contribuzione nell’AVS e
 b.
 
 subiscono una perdita di lavoro computabile (art. 43).
@@ -1881,20 +1892,13 @@ a.
 
 è causata esclusivamente da condizioni meteorologiche;
 
-b.154 la continuazione dei lavori, pur con misure protettive sufficienti, è tecnicamente impossibile o economicamente insostenibile o non si può ragionevolmente esigerla dai lavoratori e
-c.
+150
 
-è annunciata regolarmente dal datore di lavoro.155
-
-152
-
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+Nuovo testo del per. 2 giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
-153 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+151 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
-154 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273; FF 1994 I 312).
-155 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+152 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 (RU 1991 2125; FF 1989 III 325).
 
 27
@@ -1903,16 +1907,21 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
 
 Assicurazione contro la disoccupazione
 
+b.153 la continuazione dei lavori, pur con misure protettive sufficienti, è tecnicamente impossibile o economicamente insostenibile o non si può ragionevolmente esigerla dai lavoratori e
+c.
+
+è annunciata regolarmente dal datore di lavoro.154
+
 2 È tenuto conto soltanto di giorni interi o di mezze giornate.
 3 Per ogni periodo di conteggio, dalla perdita di lavoro computabile è dedotto un
 
-termine di attesa di tre giorni al massimo fissato dal Consiglio federale.156
+termine di attesa di tre giorni al massimo fissato dal Consiglio federale.155
 4 È considerato periodo di conteggio un periodo di un mese o di quattro settimane
 
 consecutive.
-5 …157
+5 …156
 
-Art. 43a158
+Art. 43a157
 
 Perdita di lavoro non computabile
 
@@ -1934,12 +1943,12 @@ d.
 
 concerne persone al servizio di un’organizzazione per lavoro temporaneo.
 
-Art. 44159
+Art. 44158
 
 Calcolo dell’indennità
 
 Il calcolo dell’indennità si conforma all’articolo 34.
-Art. 44a160
+Art. 44a159
 
 Durata del versamento
 
@@ -1949,40 +1958,41 @@ sull’arco di due anni.
 2 Per la determinazione della durata massima dell’indennità di cui all’articolo 35
 
 vengono sommati i periodi di conteggio dell’indennità per lavoro ridotto e dell’indennità per intemperie.
-Art. 45
-
-Annuncio e verifica della perdita di lavoro
-
-1 Il Consiglio federale disciplina la procedura di annuncio.161
-2 e 3 …162
-
+153
+154
+155
 156
 157
 158
 159
-160
-161
-162
 
 28
 
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 273; FF 1994 I 312).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+(RU 1991 2125; FF 1989 III 325).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 5 ott. 1990 (RU 1991 2125; FF 1989 III 325).
+Abrogato dal n. I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125;
+FF 1989 III 325).
 Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125;
 FF 1989 III 325).
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125; FF 1989 III 325).
-Abrogati dal n. I della LF del 5 ott. 1990 (RU 1991 2125; FF 1989 III 325).
 
 837.0
 
 LADI
 
+Art. 45
+
+Annuncio e verifica della perdita di lavoro
+
+1 Il Consiglio federale disciplina la procedura di annuncio.160
+2 e 3 …161
 4 Il servizio cantonale, se ha dubbi sulla computabilità della perdita di lavoro, procede agli adeguati chiarimenti. Se non considera computabile la perdita di lavoro o
 se l’annuncio è tardivo, si oppone mediante decisione al pagamento dell’indennità
 per intemperie. Esso informa, in ogni caso, il datore di lavoro e la cassa da questo
@@ -2024,10 +2034,26 @@ Rifusione dell’indennità per intemperie
 2 Se sono adempiuti tutti i presupposti e non vi è opposizione del servizio cantonale,
 la cassa rifonde al datore di lavoro, di regola entro un mese, l’indennità per intemperie legalmente pagata, previa deduzione del termine d’attesa (art. 43 cpv. 3). Gli
 rifonde inoltre i contributi padronali all’AVS/AI/IPG/AD per i periodi computabili
-di perdita di lavoro.163
+di perdita di lavoro.162
 3 Le indennità che il datore di lavoro non fa valere entro il termine prescritto (art. 47
 
 cpv. 1) non gli sono rifuse.
+
+160
+
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+(RU 1991 2125; FF 1989 III 325).
+161 Abrogati dal n. I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125;
+FF 1989 III 325).
+162 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
+(RU 1991 2125; FF 1989 III 325).
+
+29
+
+837.0
+
+Assicurazione contro la disoccupazione
+
 Art. 49
 
 Prescrizioni di controllo
@@ -2037,21 +2063,8 @@ Prescrizioni di controllo
 dita di lavoro dovuta ad intemperie.
 2 Il servizio cantonale può ordinare controlli più approfonditi per evitare abusi in
 
-casi singoli.164
-163
-
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125; FF 1989 III 325).
-164 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
-
-29
-
-837.0
-
+casi singoli.163
 Art. 50
-
-Assicurazione contro la disoccupazione
 
 Occupazione provvisoria
 
@@ -2071,15 +2084,15 @@ a.
 il loro datore di lavoro è stato dichiarato in fallimento e se a quel momento
 vantano crediti salariali oppure
 
-b.165 il fallimento non viene dichiarato soltanto perché in seguito a manifesto
+b.164 il fallimento non viene dichiarato soltanto perché in seguito a manifesto
 indebitamento del datore di lavoro nessun creditore è disposto ad anticipare
 le spese o
-c.166 hanno presentato, contro il loro datore di lavoro, una domanda di pignoramento per crediti salariali.
+c.165 hanno presentato, contro il loro datore di lavoro, una domanda di pignoramento per crediti salariali.
 2 Non hanno diritto all’indennità per insolvenza le persone che, in qualità di soci, di
 
 membri di un organo dirigente dell’azienda o finanziariamente partecipi della
 società, prendono parte alle decisioni del datore di lavoro o possono esercitarvi un
-influsso considerevole, nonché i loro coniugi che lavorano nell’azienda.167
+influsso considerevole, nonché i loro coniugi che lavorano nell’azienda.166
 Art. 52
 
 Estensione dell’indennità
@@ -2088,22 +2101,18 @@ Estensione dell’indennità
 
 mesi al massimo dello stesso rapporto di lavoro fino a concorrenza, per ogni mese,
 dell’importo massimo di cui all’articolo 3 capoverso 2. Sono considerati salario
-anche gli assegni dovuti.168
-1bis L’indennità per insolvenza copre eccezionalmente i crediti salariali sorti dopo la
+anche gli assegni dovuti.167
 
-dichiarazione di fallimento fintantoché l’assicurato non poteva ragionevolmente
-sapere che il fallimento era stato dichiarato e purché non siano debiti della massa
-fallimentare. L’indennità non può coprire un periodo superiore a quello fissato nel
-capoverso 1.169
-
+163
+164
 165
 166
 167
-168
-169
 
 30
 
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
 Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125;
 FF 1989 III 325).
 Originaria lett. b.
@@ -2111,13 +2120,17 @@ Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1
 FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
 
 837.0
 
 LADI
 
+1bis L’indennità per insolvenza copre eccezionalmente i crediti salariali sorti dopo la
+
+dichiarazione di fallimento fintantoché l’assicurato non poteva ragionevolmente
+sapere che il fallimento era stato dichiarato e purché non siano debiti della massa
+fallimentare. L’indennità non può coprire un periodo superiore a quello fissato nel
+capoverso 1.168
 2 I contributi legali alle assicurazioni sociali devono essere prelevati dall’indennità
 
 per insolvenza. La cassa deve conteggiare i contributi prescritti con gli organi competenti e dedurre ai lavoratori la parte dei contributi da loro dovuta.
@@ -2142,7 +2155,7 @@ Trasferimento del credito alla cassa
 alla cassa, nella misura dell’indennità versata e dei contributi alle assicurazioni
 sociali pagati dalla cassa, compreso il privilegio legale nel fallimento. La cassa non
 può rinunciare a far valere i suoi diritti, a meno che il giudice che ha dichiarato il
-fallimento abbia ordinato la sospensione della procedura (art. 230 LEF170).
+fallimento abbia ordinato la sospensione della procedura (art. 230 LEF169).
 2 Il Consiglio federale stabilisce le condizioni alle quali la cassa può rinunciare a far
 
 valere il credito, se il datore di lavoro deve essere escusso all’estero.
@@ -2156,27 +2169,24 @@ Obblighi dell’assicurato
 1 Il lavoratore, nella procedura di fallimento o di pignoramento, deve prendere ogni
 
 provvedimento necessario alla tutela dei suoi diritti rispetto al datore di lavoro, fintanto che la cassa gli comunichi d’averlo surrogato nella procedura. Successivamente, deve assistere la cassa, in ogni modo adeguato, nella difesa del suo diritto.
-2 Il lavoratore deve restituire, in deroga all’articolo 25 capoverso 1 LPGA171, l’indennità per insolvenza, se il credito salariale è respinto nella procedura di fallimento
-o di pignoramento, non è coperto per sua colpa intenzionale o sua grave negligenza
-oppure è successivamente soddisfatto dal datore di lavoro.172
+2 Il lavoratore deve restituire, in deroga all’articolo 25 capoverso 1 LPGA170, l’indennità per insolvenza, se il credito salariale è respinto nella procedura di fallimento
 
-170
-171
-172
+168
 
-RS 281.1
-RS 830.1
-Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
+169 RS 281.1
+170 RS 830.1
 
 31
 
 837.0
 
-Art. 56
-
 Assicurazione contro la disoccupazione
+
+o di pignoramento, non è coperto per sua colpa intenzionale o sua grave negligenza
+oppure è successivamente soddisfatto dal datore di lavoro.171
+Art. 56
 
 Obbligo di informare
 
@@ -2187,17 +2197,17 @@ Art. 57
 Finanziamento
 
 L’indennità per insolvenza è finanziata con i mezzi dell’assicurazione contro la disoccupazione.
-Art. 58173
+Art. 58172
 
 Moratoria concordataria
 
 In caso di moratoria concordataria o di dilazione giudiziaria del fallimento le disposizioni del presente capitolo sono applicabili per analogia.
 
 Capitolo 6:
-Provvedimenti inerenti al mercato del lavoro 174
+Provvedimenti inerenti al mercato del lavoro 173
 Sezione 1:
-Disposizioni generali175
-Art. 59176
+Disposizioni generali174
+Art. 59175
 
 Principi
 
@@ -2208,21 +2218,21 @@ mercato del lavoro a favore di assicurati e di persone minacciate dalla disoccup
 
 1bis I provvedimenti inerenti al mercato del lavoro comprendono i provvedimenti di
 
-formazione (Sezione 2), i provvedimenti di occupazione (Sezione 3) e i provvedimenti speciali (Sezione 4).177
-1ter Le
+formazione (Sezione 2), i provvedimenti di occupazione (Sezione 3) e i provvedimenti speciali (Sezione 4).176
 
-persone direttamente minacciate dalla disoccupazione possono pretendere
-unicamente le prestazioni di cui all’articolo 60.178
+171
 
+172
 173
 174
 175
 176
-177
-178
 
 32
 
+Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -2233,15 +2243,18 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 (RU 2003 1728; FF 2001 1967).
 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
 
 837.0
 
 LADI
 
+1ter Le
+
+persone direttamente minacciate dalla disoccupazione possono pretendere
+unicamente le prestazioni di cui all’articolo 60.177
+
 1quater Su richiesta del Cantone, l’ufficio di compensazione può autorizzare la partecipazione a provvedimenti inerenti al mercato del lavoro per persone minacciate
-dalla disoccupazione nell’ambito di licenziamenti collettivi.179
+dalla disoccupazione nell’ambito di licenziamenti collettivi.178
 2 I provvedimenti inerenti al mercato del lavoro sono volti a promuovere la reinte-
 
 grazione di assicurati il cui collocamento è reso difficile da motivi inerenti al mercato del lavoro. Tali provvedimenti devono in particolare:
@@ -2278,35 +2291,32 @@ le condizioni specifiche per il provvedimento in questione.
 
 capoverso 3 possono partecipare a provvedimenti di formazione e di occupazione
 fino alla conclusione del loro termine quadro per la riscossione della prestazione,
-indipendentemente dal loro diritto all’indennità di disoccupazione.180
+indipendentemente dal loro diritto all’indennità di disoccupazione.179
 4 I servizi competenti collaborano con gli organi dell’assicurazione invalidità nella
 reintegrazione dei disoccupati invalidi.
 
-Art. 59a181
+Art. 59a180
 
-Valutazione dei bisogni e delle esperienze182
+Valutazione dei bisogni e delle esperienze181
 
 L’ufficio di compensazione provvede, in collaborazione con i servizi competenti,
-affinché:183
-a.184 la necessità di provvedimenti inerenti al mercato del lavoro sia analizzata
-sistematicamente anche riguardo alle loro ripercussioni per appartenenza a
-un sesso;
+affinché:182
 
+177
+178
 179
 180
 181
 182
-183
-184
 
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -2318,14 +2328,17 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 
 Assicurazione contro la disoccupazione
 
+a.183 la necessità di provvedimenti inerenti al mercato del lavoro sia analizzata
+sistematicamente anche riguardo alle loro ripercussioni per appartenenza a
+un sesso;
 b.
 
 l’esito dei provvedimenti sia controllato e preso in considerazione nella preparazione e nell’esecuzione di ulteriori provvedimenti;
 
-c.185 le esperienze fatte in Svizzera e all’estero siano oggetto di valutazioni, tali da
+c.184 le esperienze fatte in Svizzera e all’estero siano oggetto di valutazioni, tali da
 permettere di raccomandare provvedimenti concreti ai servizi competenti; è
 data la priorità ai provvedimenti in favore dei giovani e delle donne disoccupati nonché degli assicurati disoccupati di lungo periodo.
-Art. 59b186
+Art. 59b185
 
 Prestazioni in caso di partecipazione a provvedimenti inerenti
 al mercato del lavoro
@@ -2355,7 +2368,7 @@ c.
 sussidi per le spese degli assicurati pendolari e soggiornanti settimanali
 (art. 68).
 
-Art. 59c187
+Art. 59c186
 
 Competenza e procedura
 
@@ -2366,18 +2379,17 @@ essere previamente presentate con motivazione al servizio competente.
 
 dimenti speciali di cui agli articoli 65–71d e alle domande relative a provvedimenti
 individuali di formazione.
-3 Trasmette all’ufficio di compensazione le domande relative a provvedimenti collettivi di formazione e di occupazione, con il suo parere. L’Ufficio di compensazione
-decide in merito alla concessione di sussidi. Presenta periodicamente un rapporto
-alla commissione di sorveglianza.
 
-185
+183
 
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-186 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo
+184 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+185 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo
 giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
-187 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+186 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
 
 34
@@ -2386,6 +2398,9 @@ FF 2001 1967).
 
 LADI
 
+3 Trasmette all’ufficio di compensazione le domande relative a provvedimenti collettivi di formazione e di occupazione, con il suo parere. L’Ufficio di compensazione
+decide in merito alla concessione di sussidi. Presenta periodicamente un rapporto
+alla commissione di sorveglianza.
 4 Se un provvedimento inerente al mercato del lavoro è organizzato a livello nazio-
 
 nale, la domanda di sussidio deve essere presentata direttamente all’ufficio di compensazione.
@@ -2395,7 +2410,7 @@ servizi competenti la decisione in merito alle domande di sussidio per provvedim
 collettivi di formazione e di occupazione fino a un importo massimo da esso fissato.
 A tal fine, può emanare direttive per il controllo di qualità dei provvedimenti di
 formazione.
-Art. 59cbis 188 Sussidi per provvedimenti inerenti al mercato del lavoro
+Art. 59cbis 187 Sussidi per provvedimenti inerenti al mercato del lavoro
 1 L’assicurazione può accordare alle organizzazioni dei datori di lavoro e dei lavora-
 
 tori, alle istituzioni comuni delle parti sociali, ai Cantoni e ai Comuni, nonché ad
@@ -2413,7 +2428,7 @@ di provvedimenti collettivi inerenti al mercato del lavoro.
 
 cato del lavoro fino a un determinato importo massimo. Il Dipartimento federale
 dell’economia fissa gli importi massimi.
-Art. 59d189
+Art. 59d188
 
 Prestazioni per persone che non adempiono il periodo
 di contribuzione e non ne sono state esonerate
@@ -2427,12 +2442,11 @@ partecipano a un provvedimento di formazione o di occupazione allo scopo di eser
 2 I costi dei provvedimenti di formazione e di occupazione di cui al capoverso 1
 
 sono assunti in parti uguali dall’assicurazione e dai Cantoni.
-
-188
+187
 
 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
-189 Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo
+188 Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo
 giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
 
@@ -2442,10 +2456,10 @@ FF 2008 6761).
 
 Assicurazione contro la disoccupazione
 
-Sezione 2: Provvedimenti di formazione190
-Art. 60191
+Sezione 2: Provvedimenti di formazione189
+Art. 60190
 
-...192
+...191
 
 1 Per provvedimenti di formazione si intendono segnatamente corsi individuali o
 
@@ -2457,7 +2471,7 @@ a.
 
 gli assicurati secondo l’articolo 59b capoverso 1;
 
-b.193 le
+b.192 le
 
 persone direttamente minacciate dalla disoccupazione secondo l’articolo 59cbis capoverso 3.
 
@@ -2469,18 +2483,18 @@ re al servizio competente una domanda motivata corredata degli atti necessari.
 necessariamente essere idoneo al collocamento.
 5 I provvedimenti di formazione ai sensi della presente legge devono essere imposta-
 
-ti o scelti, per quanto possibile, secondo i principi della legge federale del 13 dicembre 2002194 sulla formazione professionale (LFPr). Il coordinamento dei provvedimenti inerenti al mercato del lavoro e di quelli previsti dalla LFPr ha lo scopo di
+ti o scelti, per quanto possibile, secondo i principi della legge federale del 13 dicembre 2002193 sulla formazione professionale (LFPr). Il coordinamento dei provvedimenti inerenti al mercato del lavoro e di quelli previsti dalla LFPr ha lo scopo di
 promuovere un mercato del lavoro uniforme e trasparente.
-Art. 61 e 62195
-Art. 63 e 64196
+Art. 61 e 62194
+Art. 63 e 64195
 
+189
 190
 191
 192
 193
 194
 195
-196
 
 36
 
@@ -2495,13 +2509,14 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 201
 RS 412.10
 Abrogati dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
-Abrogati dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 
 837.0
 
 LADI
 
-Sezione 3:197 Provvedimenti di occupazione
+Sezione 3:196 Provvedimenti di occupazione
 Art. 64a
 
 Programmi di occupazione temporanea, pratiche professionali
@@ -2513,10 +2528,10 @@ a.
 
 programmi di istituzioni pubbliche o private senza scopo lucrativo; tali programmi non devono essere in diretta concorrenza con l’economia privata;
 
-b.198 pratiche professionali in imprese o nell’amministrazione; in caso di disoccupazione elevata il Consiglio federale può prevedere che le persone soggette a
+b.197 pratiche professionali in imprese o nell’amministrazione; in caso di disoccupazione elevata il Consiglio federale può prevedere che le persone soggette a
 un periodo di attesa secondo l’articolo 18 capoverso 2 partecipino a pratiche
 professionali;
-c.199 semestri di motivazione per gli assicurati che al termine della scuola dell’obbligo sono alla ricerca di un posto di formazione, se non dispongono di una
+c.198 semestri di motivazione per gli assicurati che al termine della scuola dell’obbligo sono alla ricerca di un posto di formazione, se non dispongono di una
 formazione professionale completa e hanno concluso la scuola senza aver
 conseguito un diploma di maturità.
 2 L’articolo 16 capoverso 2 lettera c è applicabile per analogia alla partecipazione a
@@ -2529,22 +2544,22 @@ zione a un’occupazione temporanea secondo il capoverso 1 lettera b.
 alla partecipazione a un’occupazione temporanea secondo il capoverso 1 lettera c.
 5 Il Consiglio federale fissa il contributo mensile per le persone che partecipano a un
 
-semestre di motivazione durante il periodo di attesa.200
+semestre di motivazione durante il periodo di attesa.199
 Art. 64b
 
 Estensione delle prestazioni
 
-1 ...201
+1 ...200
 2 Il Consiglio federale può emanare, per un’occupazione temporanea nell’ambito di
 
 periodi di pratica professionale, prescrizioni minime sulla partecipazione finanziaria
 del datore di lavoro.
 
+196
 197
 198
 199
 200
-201
 
 Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
@@ -2563,15 +2578,15 @@ FF 2008 6761).
 
 Assicurazione contro la disoccupazione
 
-Sezione 4: Provvedimenti speciali202
+Sezione 4: Provvedimenti speciali201
 Art. 65
 
-Assegni per il periodo d’introduzione203
+Assegni per il periodo d’introduzione202
 
 Agli assicurati difficilmente collocabili, che assolvono un periodo d’introduzione in
 un’azienda e ricevono un salario ridotto, possono essere concessi assegni per il
-periodo d’introduzione se:204
-a.205 …
+periodo d’introduzione se:203
+a.204 …
 b.
 
 il salario ridotto corrisponde almeno alla prestazione lavorativa fornita
@@ -2583,10 +2598,10 @@ l’assicurato, dopo l’introduzione, può contare su un impiego alle condizion
 usuali nel ramo e nella regione, tenuto, se del caso, conto di una capacità
 lavorativa durevolmente ridotta.
 
-Art. 65a206
+Art. 65a205
 Art. 66
 
-Ammontare e durata degli assegni d’introduzione207
+Ammontare e durata degli assegni d’introduzione206
 
 1 Gli assegni di introduzione coprono la differenza tra il salario effettivo e il salario
 
@@ -2594,23 +2609,24 @@ normale che l’assicurato può pretendere al termine del periodo di introduzion
 normale.
 2 Durante il termine quadro, gli assegni sono pagati per sei mesi al massimo; in casi
 
-eccezionali, per 12 mesi al massimo.208
+eccezionali, per 12 mesi al massimo.207
 2bis Gli assicurati che hanno più di 50 anni hanno diritto agli assegni per il periodo
 
-d’introduzione per una durata di 12 mesi.209
+d’introduzione per una durata di 12 mesi.208
 3 Gli assegni per il periodo d’introduzione sono ridotti di un terzo dell’importo ini-
 
 ziale dopo ogni terzo del periodo di introduzione previsto, al più presto però ogni
 due mesi. Per gli assicurati che hanno più di 50 anni, gli assegni per il periodo
 
+201
 202
 203
 204
 205
+
 206
 207
 208
-209
 
 38
 
@@ -2620,9 +2636,11 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 (RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
-Abrogata dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
@@ -2635,20 +2653,20 @@ FF 2008 6761).
 LADI
 
 d’introduzione sono ridotti di un terzo a partire dal mese successivo alla prima metà
-della durata prevista.210 211
+della durata prevista.209 210
 4 Gli assegni per il periodo d’introduzione sono pagati per il tramite del datore di
 
-lavoro insieme con la retribuzione pattuita. Il datore di lavoro deve versare i contributi usuali alle assicurazioni sociali e prelevare la quota del lavoratore.212
-Art. 66a213
+lavoro insieme con la retribuzione pattuita. Il datore di lavoro deve versare i contributi usuali alle assicurazioni sociali e prelevare la quota del lavoratore.211
+Art. 66a212
 
-Assegni di formazione214
+Assegni di formazione213
 
 1 L’assicurazione può concedere assegni per una formazione di una durata massima
 
 di tre anni ai disoccupati che:
 a.
 
-…215
+…214
 
 b.
 
@@ -2661,7 +2679,7 @@ difficoltà nel trovare un impiego nell’ambito della loro professione.
 
 2 L’ufficio di compensazione può, in casi giustificati, autorizzare una deroga alla
 
-durata della formazione e al limite di età di cui al capoverso 1.216
+durata della formazione e al limite di età di cui al capoverso 1.215
 3 Gli assicurati che hanno conseguito un diploma universitario o di una scuola pro-
 
 fessionale superiore o che, pur senza ottenere un diploma hanno seguito una formazione di almeno tre anni in uno di questi centri di formazione non ricevono assegni
@@ -2669,8 +2687,9 @@ di formazione.
 4 Gli assegni di formazione sono accordati unicamente qualora vi sia un contratto di
 
 formazione che prevede un programma di formazione e un corrispondente attestato
-al termine della formazione.217
+al termine della formazione.216
 
+209
 210
 211
 212
@@ -2678,7 +2697,6 @@ al termine della formazione.217
 214
 215
 216
-217
 
 Per. introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
@@ -2690,7 +2708,8 @@ Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1
 FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogata dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
@@ -2702,8 +2721,8 @@ FF 2001 1967).
 
 Assicurazione contro la disoccupazione
 
-Art. 66b218
-Art. 66c219
+Art. 66b217
+Art. 66c218
 
 Ammontare e durata degli assegni di formazione
 
@@ -2711,7 +2730,7 @@ Ammontare e durata degli assegni di formazione
 
 almeno al salario ottenuto durante una formazione professionale di base corrispondente e che tenga adeguatamente conto della sua esperienza professionale. Versa gli
 usuali contributi dell’assicurazione sociale sugli assegni di formazione e sul salario e
-deduce al lavoratore la quota a suo carico.220
+deduce al lavoratore la quota a suo carico.219
 2 Gli assegni di formazione corrispondono alla differenza fra il salario effettivo ed
 
 un importo massimo stabilito dal Consiglio federale.
@@ -2719,14 +2738,12 @@ un importo massimo stabilito dal Consiglio federale.
 
 assegni di formazione, la quota dei contributi del datore di lavoro alle assicurazioni
 sociali sugli assegni di formazione e l’intero contributo del datore di lavoro alla
-previdenza professionale.221
+previdenza professionale.220
 4 Il termine quadro è prolungato sino alla conclusione della formazione autoriz-
 
-zata.222
-Art. 67223
-
-…224
-Art. 68225
+zata.221
+Art. 67222
+Art. 68223
 
 Sussidi per gli assicurati pendolari e soggiornanti settimanali;
 presupposti del diritto
@@ -2745,19 +2762,23 @@ hanno adempiuto il periodo di contribuzione ai sensi dell’articolo 13.
 2 Gli assicurati interessati ricevono i sussidi, entro il termine quadro, per complessi-
 
 vamente sei mesi al massimo.
+3 Essi ricevono sussidi solo nella misura in cui, a causa del lavoro esterno, subiscano
+
+perdite finanziarie rispetto alla loro ultima attività.
+217
+
 218
 219
 220
 221
 222
 223
-224
-225
 
 40
 
-Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003(RU 2003 1728; FF 2001
+1967).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
@@ -2766,8 +2787,8 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 201
 (RU 2011 1167; FF 2008 6761).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 
@@ -2775,16 +2796,13 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 
 LADI
 
-3 Essi ricevono sussidi solo nella misura in cui, a causa del lavoro esterno, subiscano
-
-perdite finanziarie rispetto alla loro ultima attività.
-Art. 69226
+Art. 69224
 
 Sussidio per gli assicurati pendolari
 
 Il sussidio per gli assicurati pendolari copre le spese di viaggio necessarie e comprovate degli assicurati che giornalmente rientrano dal nuovo luogo di lavoro al luogo
 di domicilio.
-Art. 70227
+Art. 70225
 
 Sussidio per gli assicurati soggiornanti settimanali
 
@@ -2793,39 +2811,45 @@ devono sopportare in quanto non possono rientrare giornalmente al domicilio. Ess
 si compone di un’indennità globale per l’alloggio infrasettimanale e per le spese
 supplementari di vitto, come anche del rimborso delle spese necessarie e comprovate
 per un viaggio settimanale dal luogo di domicilio al luogo di lavoro e viceversa.
-Art. 71228
-
-…229
-Art. 71a230
+Art. 71226
+Art. 71a227
 
 Sostegno ai fini del promovimento dell’attività lucrativa
-indipendente231
+indipendente228
 
 1 L’assicurazione può sostenere assicurati che intendono intraprendere un’attività
 
 lucrativa indipendente e durevole mediante il versamento di 90 indennità giornaliere
-al massimo nella fase di progettazione di tale attività.232
+al massimo nella fase di progettazione di tale attività.229
 2 Per questa categoria di assicurati l’assicurazione può assumere il 20 per cento dei
 
 rischi di perdite per fideiussioni prestate in virtù della legge federale del 6 ottobre
-2006233 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle pic-
+2006230 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese. In caso di perdita, l’indennità giornaliera versata all’assicurato
+è diminuita dell’importo pagato dal fondo di compensazione.231
+Art. 71b232
 
+Presupposti del diritto
+
+1 Gli assicurati possono pretendere il sostegno previsto nell’articolo 71a capoverso 1
+
+se:
+224
+225
 226
 227
 228
 229
 230
 231
+
 232
-233
 
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -2833,6 +2857,11 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 RS 951.25
+Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle
+organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
+15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
 
 41
 
@@ -2840,19 +2869,10 @@ RS 951.25
 
 Assicurazione contro la disoccupazione
 
-cole e medie imprese. In caso di perdita, l’indennità giornaliera versata all’assicurato
-è diminuita dell’importo pagato dal fondo di compensazione.234
-Art. 71b235
-
-Presupposti del diritto
-
-1 Gli assicurati possono pretendere il sostegno previsto nell’articolo 71a capoverso 1
-
-se:
-a.236 senza colpa propria, sono disoccupati;
+a.233 senza colpa propria, sono disoccupati;
 b.
 
-…237
+…234
 
 c.
 
@@ -2864,71 +2884,71 @@ presentano un progetto schematico di attività lucrativa indipendente, economica
 
 2 Gli assicurati che adempiono le condizioni di cui al capoverso 1 lettere a e c e che,
 entro un termine di nove mesi di disoccupazione controllata, presentano, a un’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del 6 ottobre
-2006238 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, un progetto elaborato di attività lucrativa indipendente, economicamente sostenibile e durevole possono pretendere il sostegno previsto dall’articolo 71a capoverso 2.239
+2006235 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, un progetto elaborato di attività lucrativa indipendente, economicamente sostenibile e durevole possono pretendere il sostegno previsto dall’articolo 71a capoverso 2.236
 3 Durante
 
 la fase di progettazione l’assicurato non deve necessariamente essere
-idoneo al collocamento ed è esonerato dai suoi obblighi giusta l’articolo 17.240
+idoneo al collocamento ed è esonerato dai suoi obblighi giusta l’articolo 17.237
 
-Art. 71c241
-Art. 71d242
+Art. 71c238
+Art. 71d239
 
 Conclusione della fase di progettazione
 
 1 Al termine della fase di progettazione, ma al più tardi con la riscossione dell’ultima
 
 indennità giornaliera, l’assicurato deve informare il servizio competente se intraprende un’attività lucrativa indipendente. L’obbligo di comunicazione incombe
-234
+all’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del
+6 ottobre 2006240 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, se l’assicurato le ha sottoposto un progetto per
+valutazione.241
+2 Se l’assicurato intraprende un’attività lucrativa indipendente, per l’eventuale ver-
 
+samento di altre indennità giornaliere il termine quadro per la riscossione della
+233
+234
 235
 236
+
 237
 238
+
 239
 
 240
 241
-242
 
 42
 
-Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle
-organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
-15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Abrogata dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 RS 951.25
 Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle
 organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
 15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal
-n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001
+1967).
 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo
 giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
+RS 951.25
+Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle
+organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
+15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
 
 837.0
 
 LADI
 
-all’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del
-6 ottobre 2006243 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, se l’assicurato le ha sottoposto un progetto per
-valutazione.244
-2 Se l’assicurato intraprende un’attività lucrativa indipendente, per l’eventuale ver-
+prestazione è prolungato di due anni.242 Le indennità giornaliere non possono superare complessivamente il numero massimo fissato nell’articolo 27.
+Art. 72243
+Art. 72a a 72c244
 
-samento di altre indennità giornaliere il termine quadro per la riscossione della
-prestazione è prolungato di due anni.245 Le indennità giornaliere non possono superare complessivamente il numero massimo fissato nell’articolo 27.
-
-…246
-Art. 72247
-Art. 72a a 72c248
-
-Capitolo 7: Altri provvedimenti249
+Capitolo 7: Altri provvedimenti245
 Art. 73
 
 Sussidi per il promovimento della ricerca sul mercato del lavoro
@@ -2938,10 +2958,20 @@ Sussidi per il promovimento della ricerca sul mercato del lavoro
 del lavoro, può promuovere, mediante sussidi, la ricerca applicata sul mercato del
 lavoro.
 2 La commissione di sorveglianza decide in merito ai sussidi. Essi coprono dal 20 al
-50 per cento dei costi computabili. Il Consiglio federale determina i costi computabili.250
+50 per cento dei costi computabili. Il Consiglio federale determina i costi computabili.246
 3 L’ufficio di compensazione può, con il consenso della commissione di sorveglianza, conferire direttamente mandati di ricerca. Esso copre la totalità dei costi a
-meno che non abbia convenuto di ripartirli con altri servizi.251
+meno che non abbia convenuto di ripartirli con altri servizi.247
 
+Art. 73a248
+
+Valutazione
+
+Dopo aver consultato la commissione di sorveglianza, l’ufficio di compensazione
+provvede affinché sia verificata l’efficacia dei provvedimenti dell’assicurazione. I
+risultati principali di queste valutazioni sono comunicati al Consiglio federale e
+pubblicati.
+
+242
 243
 244
 
@@ -2949,24 +2979,20 @@ meno che non abbia convenuto di ripartirli con altri servizi.251
 246
 247
 248
-249
-250
-251
 
-RS 951.25
-Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle
-organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
-15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati
-dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001
+1967).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
 
@@ -2976,16 +3002,8 @@ FF 2001 1967).
 
 Assicurazione contro la disoccupazione
 
-Art. 73a252
-
-Valutazione
-
-Dopo aver consultato la commissione di sorveglianza, l’ufficio di compensazione
-provvede affinché sia verificata l’efficacia dei provvedimenti dell’assicurazione. I
-risultati principali di queste valutazioni sono comunicati al Consiglio federale e
-pubblicati.
-Art. 74 e 75253
-Art. 75a254
+Art. 74 e 75249
+Art. 75a250
 
 Progetti pilota
 
@@ -3013,7 +3031,7 @@ coli 1a–6, 8, 16, 18 capoversi 1 e 1bis, 18a, 18b, 18c, 22–27, 30, 51–58 e
 articoli 1a–6, 16, 51–58 e 90–121.
 4 I progetti pilota non devono ledere i diritti legali dei beneficiari di prestazioni.
 
-Art. 75b255
+Art. 75b251
 
 Introduzione di nuovi provvedimenti inerenti al mercato del lavoro
 
@@ -3021,26 +3039,12 @@ Il Consiglio federale può introdurre, per un periodo di quattro anni al massimo
 nuovi provvedimenti inerenti al mercato del lavoro realizzati nell’ambito di progetti
 pilota conformemente all’articolo 75a e dimostratisi efficaci.
 
-252
-
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-253 Abrogati dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-254 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-255 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-
-44
-
-837.0
-
-LADI
-
 Titolo quarto: Organizzazione
-Capitolo 1: Organi di esecuzione256
+Capitolo 1: Organi di esecuzione252
 Art. 76
 1 Sono incaricati dell’esecuzione dell’assicurazione contro la disoccupazione:
+
+249
 
 a.
 
@@ -3056,9 +3060,24 @@ c.
 
 gli organi di esecuzione designati dai Cantoni: il servizio cantonale (art. 85),
 gli uffici regionali di collocamento (URC, art. 85b) e il servizio logistico per
+
+Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+250 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+251 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+252 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+
+44
+
+837.0
+
+LADI
+
 l’approntamento di provvedimenti inerenti al mercato del lavoro (servizio
 LPML, art. 85c);
-
 d.
 
 le commissioni tripartite (art. 85d);
@@ -3077,7 +3096,7 @@ i datori di lavoro (art. 88);
 
 h.
 
-la commissione di sorveglianza (art. 89).257
+la commissione di sorveglianza (art. 89).253
 
 2 I Cantoni e gli interlocutori sociali collaborano all’esecuzione; la Confederazione
 
@@ -3096,27 +3115,12 @@ lavoro ridotto e per intemperie a tutti i lavoratori colpiti, indipendentemente 
 domicilio. Essa è competente per il pagamento dell’indennità per insolvenza (art. 53
 cpv. 1).
 2 Il Cantone è il titolare della cassa.
-3 …258
-
-256
-
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-257 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-258 Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-
-45
-
-837.0
-
-Assicurazione contro la disoccupazione
-
+3 …254
 4 Più
 
 Cantoni possono, con il consenso della Segreteria di Stato dell’economia
-(SECO) 259, gestire una cassa pubblica in comune per i loro territori.
-Art. 78260
+(SECO) 255, gestire una cassa pubblica in comune per i loro territori.
+Art. 78256
 
 Casse private
 
@@ -3128,14 +3132,33 @@ riconosciute se i titolari offrono la garanzia di una gestione corretta e razion
 2 Le casse private possono limitare il loro campo d’attività a una regione determinata
 
 oppure a una cerchia determinata di persone o di professioni.
+
+253
+
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+254 Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+255 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+tenuto conto in tutto il presente testo.
+256 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+
+45
+
+837.0
+
 Art. 79
+
+Assicurazione contro la disoccupazione
 
 Istituzione, organizzazione e natura giuridica delle casse
 
 1 I titolari stabiliscono in un regolamento l’organizzazione della loro cassa, le limi-
 
 tazioni eventuali del campo d’attività, come anche, se la cassa ha più titolari, i rapporti interni di responsabilità. Essi devono sottoporre il regolamento all’ufficio di
-compensazione, per approvazione.261
+compensazione, per approvazione.257
 2 Le casse non hanno personalità giuridica propria, ma trattano con l’esterno in nome
 
 proprio e hanno capacità di stare in giudizio.
@@ -3143,8 +3166,8 @@ proprio e hanno capacità di stare in giudizio.
 
 operazioni di pagamento delle casse private devono svolgersi, eccettuati i
 pagamenti in contanti, attraverso conti bancari o postali esclusivamente destinati a
-tale scopo.262 In caso di fallimento del titolare, gli averi depositati su questi conti
-non cadono nella massa fallimentare. L’articolo 242 della LEF263 s’applica per
+tale scopo.258 In caso di fallimento del titolare, gli averi depositati su questi conti
+non cadono nella massa fallimentare. L’articolo 242 della LEF259 s’applica per
 analogia.
 Art. 80
 
@@ -3152,39 +3175,9 @@ Soppressione del riconoscimento
 
 1 Le casse private possono rinunciare al riconoscimento mediante comunicazione
 
-scritta all’ufficio di compensazione.264 La rinuncia diventa effettiva, con riserva di
+scritta all’ufficio di compensazione.260 La rinuncia diventa effettiva, con riserva di
 circostanze particolari, alla fine dell’anno civile, il più presto però dopo sei mesi.
-2 L’ufficio di compensazione può revocare il riconoscimento alle casse private se:265
-
-259
-
-260
-261
-262
-263
-264
-265
-
-46
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
-tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-RS 281.1
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-
-LADI
-
-837.0
+2 L’ufficio di compensazione può revocare il riconoscimento alle casse private se:261
 
 a.
 
@@ -3211,8 +3204,30 @@ Compiti delle casse
 
 a.
 
+257
+258
+259
+260
+261
+
+46
+
 appurano il diritto alle prestazioni, nella misura in cui questo compito non è
 espressamente riservato ad un altro ente;
+
+Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+RS 281.1
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+
+LADI
+
+837.0
 
 b.
 
@@ -3228,10 +3243,10 @@ d.
 
 amministrano il capitale d’esercizio secondo le disposizioni dell’ordinanza;
 
-e.266 rendono periodicamente conto secondo le istruzioni dell’ufficio di compensazione.
+e.262 rendono periodicamente conto secondo le istruzioni dell’ufficio di compensazione.
 2 La cassa può sottoporre un caso al servizio cantonale, per decisione, qualora sia
 
-dubbio:267
+dubbio:263
 a.
 
 se l’assicurato abbia diritto alle prestazioni;
@@ -3243,23 +3258,49 @@ dal diritto alle prestazioni.
 
 Art. 82
 
-Responsabilità dei titolari delle casse verso la Confederazione268
+Responsabilità dei titolari delle casse verso la Confederazione264
 
 1 Il titolare risponde verso la Confederazione per i danni che la sua cassa provoca
 
-intenzionalmente o per negligenza nell’adempimento dei propri compiti.269
+intenzionalmente o per negligenza nell’adempimento dei propri compiti.265
 2 Se la cassa ha più titolari, tale responsabilità è solidale.
+3 L’ufficio di compensazione stabilisce, mediante decisione, l’importo del risarci-
 
+mento. In caso di colpa lieve, può rinunciare a far valere i propri diritti.266
+4 I pagamenti eseguiti dal titolare sono accreditati al fondo di compensazione.
+5 Il fondo di compensazione indennizza adeguatamente il titolare della cassa per il
+
+rischio di responsabilità. Il Consiglio federale fissa l’importo dell’indennità per il
+rischio di responsabilità e definisce in che misura il titolare della cassa risponde per
+ogni caso di danno.267
+6 La responsabilità si estingue se l’ufficio di compensazione non emette alcuna
+decisione entro un anno a partire dalla data in cui ha avuto conoscenza del danno, in
+ogni caso dieci anni dopo l’atto pregiudizievole.268
+
+262
+263
+264
+265
 266
+267
+
+268
 
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-267 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-268 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
-269 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3093; FF 2000 1588).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3093; FF 2000 1588).
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 3093; FF 2000 1588). Nuovo
+testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011(RU 2011 1167;
+FF 2008 6761).
+Introdotto dal n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 
 47
 
@@ -3267,27 +3308,14 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 
 Assicurazione contro la disoccupazione
 
-3 L’ufficio di compensazione stabilisce, mediante decisione, l’importo del risarci-
-
-mento. In caso di colpa lieve, può rinunciare a far valere i propri diritti.270
-4 I pagamenti eseguiti dal titolare sono accreditati al fondo di compensazione.
-5 Il fondo di compensazione indennizza adeguatamente il titolare della cassa per il
-
-rischio di responsabilità. Il Consiglio federale fissa l’importo dell’indennità per il
-rischio di responsabilità e definisce in che misura il titolare della cassa risponde per
-ogni caso di danno.271
-6 La responsabilità si estingue se l’ufficio di compensazione non emette alcuna
-decisione entro un anno a partire dalla data in cui ha avuto conoscenza del danno, in
-ogni caso dieci anni dopo l’atto pregiudizievole.272
-
-Art. 82a273
+Art. 82a269
 
 Responsabilità verso gli assicurati e i terzi
 
 1 Le
 
 domande di risarcimento degli assicurati e di terzi di cui all’articolo 78
-LPGA274 vanno presentate alla cassa competente; quest’ultima statuisce mediante
+LPGA270 vanno presentate alla cassa competente; quest’ultima statuisce mediante
 decisione.
 2 La responsabilità si estingue se la persona lesa non presenta la sua domanda entro
 
@@ -3311,82 +3339,39 @@ b.
 
 tiene i conti del fondo di compensazione;
 
-c.275 controlla periodicamente la gestione delle casse e dei servizi cantonali; può
+c.271 controlla periodicamente la gestione delle casse e dei servizi cantonali; può
 delegare il controllo delle casse interamente o parzialmente ai Cantoni o a terzi;
+cbis.272 verifica l’adempimento dei compiti attribuiti alle casse e ai servizi cantonali;
+d.
+
+verifica i pagamenti delle casse o ne affida la revisione, in tutto o in parte, ai
+Cantoni o a un altro ente;
+
+e.273 impartisce istruzioni ai titolari delle casse e ai servizi cantonali;
+f.274 decide le pretese di risarcimento della Confederazione verso il titolare, il
+Cantone, il datore di lavoro e la cassa di compensazione dell’AVS (art. 82,
+85d, 88 e 89a);
+g.
+
+269
+
 270
 271
-
 272
 273
-
 274
-275
 
 48
 
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3093; FF 2000 1588).
-Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 3093; FF 2000 1588). Nuovo
-testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011(RU 2011 1167;
-FF 2008 6761).
-Introdotto dal n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
+assegna alle casse i mezzi necessari attinti al fondo di compensazione,
+secondo le prescrizioni della presente legge o dell’ordinanza;
+
 Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
 RS 830.1
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3093; FF 2000 1588).
-
-837.0
-
-LADI
-
-cbis.276 verifica l’adempimento dei compiti attribuiti alle casse e ai servizi cantonali;
-d.
-
-verifica i pagamenti delle casse o ne affida la revisione, in tutto o in parte, ai
-Cantoni o a un altro ente;
-
-e.277 impartisce istruzioni ai titolari delle casse e ai servizi cantonali;
-f.278 decide le pretese di risarcimento della Confederazione verso il titolare, il
-Cantone, il datore di lavoro e la cassa di compensazione dell’AVS (art. 82,
-85d, 88 e 89a);
-g.
-
-assegna alle casse i mezzi necessari attinti al fondo di compensazione,
-secondo le prescrizioni della presente legge o dell’ordinanza;
-
-h.279 prende provvedimenti per impedire il pagamento di prestazioni ingiustificate
-e, in caso di disoccupazione persistente ed elevata, impiega ispettori straordinari;
-i.280 gestisce un sistema d’informazione che serve all’adempimento dei compiti
-legali, nonché a scopi statistici;
-k.281 prende le decisioni giusta l’articolo 59c capoverso 3 e versa i sussidi previsti
-negli articoli 62 e 64b;
-l.
-
-sorveglia le decisioni del servizio cantonale;
-
-m.282 decide della computabilità delle spese amministrative delle casse, del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici per
-l’approntamento di provvedimenti inerenti al mercato del lavoro;
-n.
-
-provvede al coordinamento con le altre assicurazioni sociali;
-
-nbis.283 garantisce, unitamente ai Cantoni, la collaborazione nell’ambito della rete
-EURES (European Employment Services) secondo l’articolo 11 dell’allegato I all’Accordo del 21 giugno 1999284 tra la Confederazione Svizzera, da
-276
-277
-278
-
-279
-280
-281
-282
-283
-
-284
-
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093;
 FF 2000 1588).
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
@@ -3394,6 +3379,51 @@ Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
+
+837.0
+
+LADI
+
+h.275 prende provvedimenti per impedire il pagamento di prestazioni ingiustificate
+e, in caso di disoccupazione persistente ed elevata, impiega ispettori straordinari;
+i.276 gestisce un sistema d’informazione che serve all’adempimento dei compiti
+legali, nonché a scopi statistici;
+k.277 prende le decisioni giusta l’articolo 59c capoverso 3 e versa i sussidi previsti
+negli articoli 62 e 64b;
+l.
+
+sorveglia le decisioni del servizio cantonale;
+
+m.278 decide della computabilità delle spese amministrative delle casse, del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici per
+l’approntamento di provvedimenti inerenti al mercato del lavoro;
+n.
+
+provvede al coordinamento con le altre assicurazioni sociali;
+
+nbis.279 garantisce, unitamente ai Cantoni, la collaborazione nell’ambito della rete
+EURES (European Employment Services) secondo l’articolo 11 dell’allegato I all’Accordo del 21 giugno 1999280 tra la Confederazione Svizzera, da
+una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
+libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre
+2004281 e del 27 maggio 2008282 relativi all’estensione dell’Accordo ai
+nuovi Stati membri della Comunità europea;
+o.283 dirige il centro di informatica delle casse di disoccupazione;
+p.284 coordina l’esecuzione dei provvedimenti inerenti al mercato del lavoro, che
+può esso stesso elaborare;
+q.285 prende disposizioni per l’applicazione dell’articolo 59a;
+
+275
+276
+277
+278
+279
+
+280
+281
+282
+283
+284
+285
+
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
@@ -3408,6 +3438,14 @@ circolazione delle persone ai nuovi Stati membri della CE e misure collaterali)
 13 giu. 2008 (rinnovo dell’Acc. sulla libera circolazione delle persone ed estensione
 alla Bulgaria e alla Romania), in vigore dal 1° giu. 2009 (RU 2009 2411; FF 2008 1823).
 RS 0.142.112.681
+RU 2006 995
+RS 0.142.112.681.1; RU 2009 2421
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
 
 49
 
@@ -3415,17 +3453,9 @@ RS 0.142.112.681
 
 Assicurazione contro la disoccupazione
 
-una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
-libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre
-2004285 e del 27 maggio 2008286 relativi all’estensione dell’Accordo ai
-nuovi Stati membri della Comunità europea;
-o.287 dirige il centro di informatica delle casse di disoccupazione;
-p.288 coordina l’esecuzione dei provvedimenti inerenti al mercato del lavoro, che
-può esso stesso elaborare;
-q.289 prende disposizioni per l’applicazione dell’articolo 59a;
-r.290 decide in deroga all’articolo 35 LPGA291 sui litigi in materia di competenza
+r.286 decide in deroga all’articolo 35 LPGA287 sui litigi in materia di competenza
 locale dei servizi cantonali;
-s.292 statuisce sui casi di cui all’articolo 31 capoverso 1bis che gli sottopone il servizio cantonale.
+s.288 statuisce sui casi di cui all’articolo 31 capoverso 1bis che gli sottopone il servizio cantonale.
 2 Esso sottopone alla commissione di sorveglianza:
 
 a.
@@ -3437,36 +3467,38 @@ b.
 
 altri conteggi periodici;
 
-c.293 rapporti periodici sui controlli della gestione e sulle revisioni dei pagamenti
+c.289 rapporti periodici sui controlli della gestione e sulle revisioni dei pagamenti
 eseguiti dalle casse, come anche sulle decisioni dei servizi cantonali nel settore dei provvedimenti inerenti al mercato del lavoro;
-d.294 le domande di sussidio per il promovimento della ricerca sul mercato del
+d.290 le domande di sussidio per il promovimento della ricerca sul mercato del
 lavoro (art. 73);
-e.295 i rendiconti previsti nell’articolo 59c capoverso 3;
-f.296 il bilancio preventivo e il conto del centro d’informatica.
-285
+e.291 i rendiconti previsti nell’articolo 59c capoverso 3;
+f.292 il bilancio preventivo e il conto del centro d’informatica.
+3 La Seco dirige l’ufficio di compensazione.
+
+Art. 83a293
+
+Revisione e controllo dei datori di lavoro
+
+1 L’ufficio di compensazione, se accerta che le prescrizioni legali non sono state
+
+applicate o non sono state applicate correttamente, impartisce alla cassa o al servizio
+cantonale competente le istruzioni necessarie.
+2 Sono fatte salve le decisioni secondo l’articolo 82 capoverso 3 e 85g capoverso 2.
+3 In materia di controllo dei datori di lavoro decide l’ufficio di compensazione. La
+cassa si occupa dell’incasso.
+
 286
+
 287
 288
 289
 290
-
 291
 292
 293
-294
-295
-296
 
 50
 
-RU 2006 995
-RS 0.142.112.681.1; RU 2009 2421
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
 Introdotta dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
@@ -3481,24 +3513,12 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 (RU 2003 1728; FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 
 837.0
 
 LADI
-
-3 La Seco dirige l’ufficio di compensazione.
-
-Art. 83a297
-
-Revisione e controllo dei datori di lavoro
-
-1 L’ufficio di compensazione, se accerta che le prescrizioni legali non sono state
-
-applicate o non sono state applicate correttamente, impartisce alla cassa o al servizio
-cantonale competente le istruzioni necessarie.
-2 Sono fatte salve le decisioni secondo l’articolo 82 capoverso 3 e 85g capoverso 2.
-3 In materia di controllo dei datori di lavoro decide l’ufficio di compensazione. La
-cassa si occupa dell’incasso.
 
 Art. 84
 
@@ -3515,7 +3535,7 @@ tamente.
 4 Secondo le direttive della commissione di sorveglianza, esso dev’essere collocato
 
 per conto dell’assicurazione contro la disoccupazione, in modo da garantire sufficienti liquidità, la sicurezza degli investimenti e un reddito conforme alle condizioni
-di mercato.298
+di mercato.294
 5 Il conto annuale ed il bilancio sono pubblicati.
 
 Art. 85
@@ -3524,27 +3544,12 @@ Servizi cantonali
 
 1 I servizi cantonali:
 
-a.299 consigliano i disoccupati e si adoperano per collocarli, eventualmente in collaborazione con le istituzioni di collocamento paritetiche o con quelle gestite
+a.295 consigliano i disoccupati e si adoperano per collocarli, eventualmente in collaborazione con le istituzioni di collocamento paritetiche o con quelle gestite
 dalle organizzazioni dei titolari delle casse o con uffici privati di collocamento; essi procedono nel corso del primo mese di disoccupazione controllata ad un esame approfondito delle possibilità di reintegrazione dell’assicurato;
 b.
 
 appurano il diritto alle prestazioni nella misura in cui tale compito è loro
 demandato dalla presente legge;
-
-297
-
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-298 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-299 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273; FF 1994 I 312).
-
-51
-
-837.0
-
-Assicurazione contro la disoccupazione
 
 c.
 
@@ -3556,7 +3561,7 @@ d.
 
 verificano l’idoneità al collocamento dei disoccupati;
 
-e.300 decidono i casi loro sottoposti dalle casse secondo gli articoli 81 capoverso 2
+e.296 decidono i casi loro sottoposti dalle casse secondo gli articoli 81 capoverso 2
 e 95 capoverso 3;
 f.
 
@@ -3567,52 +3572,41 @@ g.
 sospendono gli assicurati dal diritto alle prestazioni nei casi previsti nell’articolo 30 capoversi 2 e 4, e decidono sulle limitazioni del diritto all’indennità
 per lavoro ridotto o per intemperie (art. 41 cpv. 5 e 50);
 
-h.301 esprimono il loro parere riguardo alle domande di sussidio per provvedimenti inerenti al mercato del lavoro (art. 59c cpv. 3) e si adoperano affinché
-l’offerta di tali provvedimenti sia sufficiente e adeguata ai bisogni;
-i.302 esplicano le altre competenze conferite loro dalla legge, in particolare quelle
-secondo gli articoli 36 capoverso 4, 45 capoverso 4 e 59c capoverso 2;
-j.303 fanno periodicamente rapporto all’ufficio di compensazione, a destinazione
-della commissione di sorveglianza, sulle loro decisioni nel settore dei provvedimenti inerenti al mercato del lavoro;
-k.304 rendono periodicamente conto alla commissione di sorveglianza, secondo le
-istruzioni dell’ufficio di compensazione, delle spese amministrative del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici
-per l’approntamento di provvedimenti inerenti al mercato del lavoro.
-2 …305
+294
 
-300
-
-301
-302
-303
-304
-305
-
-52
-
-Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+295 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 273; FF 1994 I 312).
+296 Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Abrogato dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312).
+
+51
 
 837.0
 
-LADI
+Assicurazione contro la disoccupazione
 
-Art. 85a306
-Art. 85b307
+h.297 esprimono il loro parere riguardo alle domande di sussidio per provvedimenti inerenti al mercato del lavoro (art. 59c cpv. 3) e si adoperano affinché
+l’offerta di tali provvedimenti sia sufficiente e adeguata ai bisogni;
+i.298 esplicano le altre competenze conferite loro dalla legge, in particolare quelle
+secondo gli articoli 36 capoverso 4, 45 capoverso 4 e 59c capoverso 2;
+j.299 fanno periodicamente rapporto all’ufficio di compensazione, a destinazione
+della commissione di sorveglianza, sulle loro decisioni nel settore dei provvedimenti inerenti al mercato del lavoro;
+k.300 rendono periodicamente conto alla commissione di sorveglianza, secondo le
+istruzioni dell’ufficio di compensazione, delle spese amministrative del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici
+per l’approntamento di provvedimenti inerenti al mercato del lavoro.
+2 …301
+
+Art. 85a302
+Art. 85b303
 
 Uffici di collocamento regionali
 
 1 I Cantoni istituiscono uffici regionali di collocamento. Affidano loro compiti del
 
-servizio cantonale. Possono affidare loro la procedura di annuncio per il collocamento prevista nell’articolo 17 capoverso 2.308
+servizio cantonale. Possono affidare loro la procedura di annuncio per il collocamento prevista nell’articolo 17 capoverso 2.304
 2 Per l’adempimento dei loro compiti, gli uffici di collocamento regionali possono
 
 avvalersi di privati.
@@ -3621,8 +3615,46 @@ avvalersi di privati.
 buite agli uffici di collocamento regionali.
 4 Il Consiglio federale stabilisce i requisiti professionali delle persone incaricate del
 
-servizio pubblico di collocamento.309
-Art. 85c310
+servizio pubblico di collocamento.305
+297
+298
+299
+300
+301
+302
+
+303
+304
+305
+
+52
+
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Abrogato dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Introdotto dall’art. 42 cpv. 1 della LF del 6 ott. 1989 sul collocamento e il personale a
+prestito (RU 1991 392; FF 1985 III 503). Abrogato dal n. 16 dell’all. alla LF del 6 ott.
+2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen.
+2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+
+837.0
+
+LADI
+
+Art. 85c306
 
 Servizi logistici per l’approntamento di provvedimenti inerenti
 al mercato del lavoro
@@ -3630,7 +3662,7 @@ al mercato del lavoro
 Ogni Cantone può istituire al massimo un servizio logistico per l’approntamento di
 provvedimenti inerenti al mercato del lavoro. Può affidargli compiti del servizio
 cantonale.
-Art. 85d311
+Art. 85d307
 
 Commissioni tripartite
 
@@ -3642,39 +3674,6 @@ nelle loro attività e danno la loro approvazione conformemente all’articolo 1
 di collocamento. Queste si compongono di un egual numero di rappresentanti dei
 datori di lavoro, dei lavoratori e dell’autorità del mercato del lavoro. Ne fanno parte,
 con voto consultivo, anche un rappresentante della cassa pubblica e un rappresentante dell’autorità cantonale incaricata della formazione professionale.
-
-306
-
-307
-308
-309
-310
-
-311
-
-Introdotto dall’art. 42 cpv. 1 della LF del 6 ott. 1989 sul collocamento e il personale a
-prestito (RU 1991 392; FF 1985 III 503). Abrogato dal n. 16 dell’all. alla LF del 6 ott.
-2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II
-178 766, 1994 V 897, 1999 3896).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF
-1994 I 312).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo
-giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-Introdotto dal n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715). Nuovo
-testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-
-53
-
-837.0
-
-Assicurazione contro la disoccupazione
-
 3 Le commissioni tripartite hanno il diritto di essere informate sulle attività svolte
 dagli uffici regionali di collocamento.
 4 D’intesa con le parti sociali, i Cantoni possono affidare alle commissioni tripartite i
@@ -3683,7 +3682,7 @@ compiti di cui all’articolo 85.
 5 I rappresentanti delle parti sociali nelle commissioni tripartite si adoperano affin-
 
 ché le loro organizzazioni approntino un’offerta sufficiente di provvedimenti inerenti al mercato del lavoro.
-Art. 85e312
+Art. 85e308
 
 Promovimento della collaborazione intercantonale
 
@@ -3694,7 +3693,27 @@ lavoro.
 2 Il Consiglio federale e l’ufficio di compensazione impartiscono ai Cantoni condi-
 
 zioni quadro in materia di gestione e di finanze, al fine di promuovere la collaborazione intercantonale.
-Art. 85f313
+
+306
+
+Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo
+giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+307 Introdotto dal n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715). Nuovo
+testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+308 Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+
+53
+
+837.0
+
+Assicurazione contro la disoccupazione
+
+Art. 85f309
 
 Promovimento della collaborazione interistituzionale
 
@@ -3736,28 +3755,11 @@ h.
 altre istituzioni private o pubbliche importanti per la reintegrazione degli
 assicurati.
 
-2 In deroga agli articoli 32 e 33 LPGA314, gli organi di cui al capoverso 1 lettere a–h
+2 In deroga agli articoli 32 e 33 LPGA310, gli organi di cui al capoverso 1 lettere a–h
 
 possono essere autorizzati nel caso specifico a consultare gli atti e i dati registrati nel
-
-312
-
-Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-313 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-314 RS 830.1
-
-54
-
-837.0
-
-LADI
-
 sistema d’informazione di cui all’articolo 35a capoverso 1 della legge del 6 ottobre
-1989315 sul collocamento se:
+1989311 sul collocamento se:
 a.
 
 la persona interessata riceve prestazioni da uno di questi organi e dà il suo
@@ -3788,7 +3790,21 @@ contro la disoccupazione e dell’assicurazione invalidità.
 
 dell’interessato e, in deroga all’articolo 32 LPGA, anche oralmente in casi specifici.
 Occorre in seguito informare l’interessato sullo scambio di dati e sul suo contenuto.
-Art. 85g316
+
+309
+
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+310 RS 830.1
+311 RS 823.11
+
+54
+
+837.0
+
+LADI
+
+Art. 85g312
 
 Responsabilità dei Cantoni nei confronti della Confederazione
 
@@ -3809,31 +3825,15 @@ di dieci anni dal giorno dell’atto che ha causato il danno.
 5 Il fondo di compensazione indennizza adeguatamente il Cantone per il rischio di
 
 responsabilità. Il Consiglio federale fissa l’importo dell’indennità per il rischio di
-responsabilità e definisce in che misura il Cantone risponde per ogni caso di danno.317
-
-315
-316
-
-RS 823.11
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-317 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
-
-55
-
-837.0
-
-Assicurazione contro la disoccupazione
-
-Art. 85h318
+responsabilità e definisce in che misura il Cantone risponde per ogni caso di danno.313
+Art. 85h314
 
 Responsabilità dei Cantoni nei confronti degli assicurati
 e di terzi
 
 1 Gli assicurati o i terzi devono presentare le loro pretese di risarcimento secondo
 
-l’articolo 78 LPGA319 all’autorità cantonale competente; quest’ultima statuisce sulle
+l’articolo 78 LPGA315 all’autorità cantonale competente; quest’ultima statuisce sulle
 domande mediante formale decisione.
 2 La responsabilità si estingue se l’assicurato o il terzo leso non presenta la sua
 
@@ -3857,6 +3857,22 @@ controlla i conteggi delle casse di compensazione AVS;
 b.
 
 versa i contributi riscossi al fondo di compensazione dell’assicurazione contro la disoccupazione;
+
+312
+
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+313 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
+314 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+315 RS 830.1
+
+55
+
+837.0
+
+Assicurazione contro la disoccupazione
 
 c.
 
@@ -3886,40 +3902,54 @@ c.
 osservano le prescrizioni loro applicabili riguardo all’indennità per lavoro
 ridotto, all’indennità per intemperie e a quella per insolvenza;
 
-d.320 soddisfano gli obblighi loro imposti in materia d’informazione e annuncio;
-in deroga all’articolo 28 capoverso 3 LPGA321, l’autorizzazione della persona che richiede le prestazioni assicurative non è necessaria.
-318
+d.316 soddisfano gli obblighi loro imposti in materia d’informazione e annuncio;
+in deroga all’articolo 28 capoverso 3 LPGA317, l’autorizzazione della persona che richiede le prestazioni assicurative non è necessaria.
+2 I datori di lavoro rispondono verso la Confederazione di tutti i danni che essi stessi
 
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-319 RS 830.1
-320 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
-321 RS 830.1
+o persone da loro incaricate cagionano intenzionalmente o per negligenza. È applicabile per analogia l’articolo 82 capoversi 3 e 4.318
+2bis Se la riscossione indebita di prestazioni cagiona spese supplementari nell’ambito
+del controllo dei datori di lavoro, queste spese sono a carico dei datori di lavoro.319
+2ter Se il datore di lavoro ha ottenuto indebitamente indennità per lavoro ridotto o per
+
+intemperie, l’ufficio di compensazione può decidere, in deroga all’articolo 25 capoverso 1 LPGA320, di fargli pagare un importo fino al doppio delle prestazioni riscosse. La cassa è incaricata dell’incasso.321
+3 Il diritto al risarcimento dei danni si prescrive due anni dopo che l’ufficio di com-
+
+pensazione ha avuto conoscenza del danno, in ogni caso cinque anni dopo il verificarsi del danno. Questi termini possono essere interrotti. Il datore di lavoro può
+rinunciare all’eccezione della prescrizione.322
+
+316
+317
+318
+319
+320
+321
+322
 
 56
+
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
+RS 830.1
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+RS 830.1
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 
 837.0
 
 LADI
 
-2 I datori di lavoro rispondono verso la Confederazione di tutti i danni che essi stessi
-
-o persone da loro incaricate cagionano intenzionalmente o per negligenza. È applicabile per analogia l’articolo 82 capoversi 3 e 4.322
-2bis Se la riscossione indebita di prestazioni cagiona spese supplementari nell’ambito
-del controllo dei datori di lavoro, queste spese sono a carico dei datori di lavoro.323
-2ter Se il datore di lavoro ha ottenuto indebitamente indennità per lavoro ridotto o per
-
-intemperie, l’ufficio di compensazione può decidere, in deroga all’articolo 25 capoverso 1 LPGA324, di fargli pagare un importo fino al doppio delle prestazioni riscosse. La cassa è incaricata dell’incasso.325
-3 Il diritto al risarcimento dei danni si prescrive due anni dopo che l’ufficio di com-
-
-pensazione ha avuto conoscenza del danno, in ogni caso cinque anni dopo il verificarsi del danno. Questi termini possono essere interrotti. Il datore di lavoro può
-rinunciare all’eccezione della prescrizione.326
 4 Qualora la domanda di risarcimento dei danni sia riconducibile a un atto punibile
 
 per il quale il diritto penale prevede un termine di prescrizione più lungo, si applica
-tale termine.327
-5 La responsabilità di cui all’articolo 78 LPGA è esclusa.328
+tale termine.323
+5 La responsabilità di cui all’articolo 78 LPGA è esclusa.324
 
 Art. 89
 
@@ -3934,82 +3964,36 @@ sui collocamenti del fondo di compensazione.
 contro la disoccupazione, in particolare ove si tratti di modificare le aliquote di
 contribuzione, nel qual caso ha essa stessa diritto di proposta, o di determinare le
 spese amministrative computabili delle casse, dei servizi cantonali, degli uffici
-
-322
-323
-324
-325
-326
-
-327
-
-328
-
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-RS 830.1
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
-1994 V 897, 1999 3896).
-Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
-1994 V 897, 1999 3896).
-Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
-1994 V 897, 1999 3896).
-
-57
-
-837.0
-
-Assicurazione contro la disoccupazione
-
-regionali di collocamento e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro.329
-3 Assiste il Consiglio federale nell’elaborazione dei testi legislativi e può presentargli proposte, segnatamente nel campo dei provvedimenti preventivi.330
-4 Decide dei sussidi alla ricerca in materia di mercato del lavoro (art. 73 cpv. 2).331
+regionali di collocamento e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro.325
+3 Assiste il Consiglio federale nell’elaborazione dei testi legislativi e può presentargli proposte, segnatamente nel campo dei provvedimenti preventivi.326
+4 Decide dei sussidi alla ricerca in materia di mercato del lavoro (art. 73 cpv. 2).327
 Può dare all’ufficio di compensazione, nei limiti delle prescrizioni legali, direttive
-generali per l’esecuzione dei provvedimenti inerenti al mercato del lavoro.332
+generali per l’esecuzione dei provvedimenti inerenti al mercato del lavoro.328
 5 È competente in materia di bilancio preventivo e contabilità per le spese ammini-
 
 strative delle casse e dei Cantoni come pure dell’ufficio di compensazione
-(art. 92).333
+(art. 92).329
 6 È composta di 7 rappresentanti dei datori di lavoro, di 7 dei lavoratori e di 7 della
 
 Confederazione, dei Cantoni e delle cerchie scientifiche.
 7 Il Consiglio federale elegge i membri e designa il presidente.
 
-Art. 89a334
+323
 
-Responsabilità dei servizi della Confederazione e delle casse
-di compensazione
+324
 
-1 Le
-
-domande di risarcimento degli assicurati o di terzi di cui all’articolo 78
-LPGA335 contro l’ufficio di compensazione, il fondo di compensazione, le casse di
-compensazione dell’AVS, l’Ufficio centrale di compensazione dell’AVS o la commissione di sorveglianza vanno presentate al servizio competente; quest’ultimo
-statuisce mediante decisione.
-2 Per la responsabilità delle casse di compensazione dell’AVS verso la Confedera-
-
-zione si applica per analogia l’articolo 70 LAVS336. L’ufficio di compensazione
-stabilisce, mediante decisione, l’importo del risarcimento.
-
+325
+326
+327
+328
 329
-330
-331
-332
-333
-334
 
-335
-336
-
-58
-
+Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
+Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -4020,18 +4004,31 @@ Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 199
 (RU 1996 273; FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3093; FF 2000 1588).
-Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
-1994 V 897, 1999 3896).
-RS 830.1
-RS 831.10
+
+57
 
 837.0
 
-LADI
+Assicurazione contro la disoccupazione
+
+Art. 89a330
+
+Responsabilità dei servizi della Confederazione e delle casse
+di compensazione
+
+1 Le
+
+domande di risarcimento degli assicurati o di terzi di cui all’articolo 78
+LPGA331 contro l’ufficio di compensazione, il fondo di compensazione, le casse di
+compensazione dell’AVS, l’Ufficio centrale di compensazione dell’AVS o la commissione di sorveglianza vanno presentate al servizio competente; quest’ultimo
+statuisce mediante decisione.
+2 Per la responsabilità delle casse di compensazione dell’AVS verso la Confedera-
+
+zione si applica per analogia l’articolo 70 LAVS332. L’ufficio di compensazione
+stabilisce, mediante decisione, l’importo del risarcimento.
 
 Titolo quinto: Finanziamento
-Art. 90337
+Art. 90333
 
 Fonti di finanziamento
 
@@ -4049,22 +4046,55 @@ c.
 
 i redditi del patrimonio del fondo di compensazione.
 
-Art. 90a338
+Art. 90a334
 
 Partecipazione della Confederazione
 
 1 La partecipazione prevista nell’articolo 90 lettera b ammonta allo 0,159 per cento
 
 della somma dei salari soggetti a contribuzione.
-2 Per il 2011 la partecipazione è aumentata di 500 milioni di franchi.339
+2 Per il 2011 la partecipazione è aumentata di 500 milioni di franchi.335
 
-Art. 90b340
+Art. 90b336
 
 Equilibrio annuale dei conti
 
 Se i mezzi previsti ai sensi dell’articolo 90 non bastano a coprire le spese dell’assicurazione, la Confederazione concede mutui di tesoreria a condizioni di mercato
-conformemente all’articolo 36 della legge federale del 6 ottobre 1989341 sulle finanze della Confederazione.
-Art. 90c342
+330
+
+331
+332
+333
+334
+
+335
+
+336
+
+58
+
+Introdotto dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
+RS 830.1
+RS 831.10
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo
+giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
+Introdotto dal n. I 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco
+e migliorare la competitività, in vigore dal 1° ott. 2011 al 30 set. 2012 (RU 2011 4497;
+FF 2011 6005).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+
+837.0
+
+LADI
+
+conformemente all’articolo 36 della legge federale del 6 ottobre 1989337 sulle finanze della Confederazione.
+Art. 90c338
 
 Rischio congiunturale
 
@@ -4072,43 +4102,9 @@ Rischio congiunturale
 
 raggiunge il 2,5 per cento della somma dei salari soggetti a contribuzione, il Consiglio federale presenta, entro un anno, una revisione della legge che introduca una
 nuova regolamentazione del finanziamento. Aumenta dapprima l’aliquota di contribuzione fissata nell’articolo 3 capoverso 2 di 0,3 punti percentuali al massimo e il
-
-337
-338
-
-339
-
-340
-341
-
-342
-
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo
-giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
-Introdotto dal n. I 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco
-e migliorare la competitività, in vigore dal 1° ott. 2011 al 30 set. 2012 (RU 2011 4497; FF
-2011 6005).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
-Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-
-59
-
-837.0
-
-Assicurazione contro la disoccupazione
-
-salario soggetto a contribuzione sino a due volte e mezzo il guadagno assicurato.343
+salario soggetto a contribuzione sino a due volte e mezzo il guadagno assicurato.339
 Il contributo riscosso sulla parte di salario situata tra il guadagno massimo assicurato
-e due volte e mezzo questo importo non può superare l’1 per cento.344
+e due volte e mezzo questo importo non può superare l’1 per cento.340
 2 Se, alla fine dell’anno, il capitale proprio del fondo di compensazione, dedotto il
 
 capitale di esercizio di 2 miliardi di franchi necessario per la gestione, raggiunge il
@@ -4137,36 +4133,37 @@ Spese amministrative
 
 rimborsate adeguatamente dal fondo di compensazione dell’assicurazione contro la
 disoccupazione.
+337
+
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
+Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
+338 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
+339 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+Nuovo testo del secondo per. giusta il n. I della LF del 19 mar. 2010, in vigore dal
+1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+340 Vedi anche la disp. trans. della mod. del 19 mar. 2010 alla fine del presente testo.
+
+59
+
+837.0
+
+Assicurazione contro la disoccupazione
+
 2 Le spese amministrative, cagionate all’ufficio centrale di compensazione dell’AVS
 dall’assicurazione contro la disoccupazione, sono coperte dal fondo di compensazione di quest’ultima.
 3 Le spese amministrative dell’ufficio di compensazione per l’esecuzione dell’assi-
 
-curazione sono a carico del fondo di compensazione.345
+curazione sono a carico del fondo di compensazione.341
 4 Le ulteriori spese amministrative dell’ufficio di compensazione, quali le spese per
 
 competenze di gestione o di stato maggiore, sono coperte con le risorse generali
-della Confederazione.346
-
-343
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-Nuovo testo del secondo per. giusta il n. I della LF del 19 mar. 2010, in vigore dal
-1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-344 Vedi anche la disp. trans. della mod. del 19 mar. 2010 alla fine del presente testo.
-345 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3093; FF 2000 1588).
-346 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3093; FF 2000 1588).
-
-60
-
-LADI
-
-837.0
-
+della Confederazione.342
 5 Le spese della commissione di sorveglianza sono a carico del fondo di compensa-
 
-zione.347
+zione.343
 6 Il fondo di compensazione rimborsa ai titolari delle casse i costi computabili risul-
 
 tanti dall’adempimento dei compiti di cui all’articolo 81. Il Consiglio federale stabilisce, su proposta della commissione di sorveglianza, i costi computabili. Tiene
@@ -4174,36 +4171,33 @@ debitamente conto dei costi per gli accantonamenti necessari per il superamento 
 fluttuazioni del mercato del lavoro e dei rischi di responsabilità (art. 82). I costi
 computabili sono rimborsati conformemente alle prestazioni fornite. Il Dipartimento
 federale dell’economia (DFE) può concludere convenzioni sulle prestazioni con i
-titolari.348
+titolari.344
 7 Il fondo di compensazione rimborsa ai Cantoni le spese computabili risultanti dalla
 
 gestione degli uffici pubblici di collocamento, dall’adempimento dei compiti secondo gli articoli 83 capoverso 1 lettera nbis e 85 capoverso 1 lettere d, e nonché g–k,
 dall’esercizio degli uffici regionali di collocamento secondo l’articolo 85b e
 dall’esercizio dei servizi logistici per l’approntamento di provvedimenti inerenti al
-mercato del lavoro conformemente all’articolo 85c.349 Il Consiglio federale stabilisce, su proposta della commissione di sorveglianza, le spese computabili. Tiene
+mercato del lavoro conformemente all’articolo 85c.345 Il Consiglio federale stabilisce, su proposta della commissione di sorveglianza, le spese computabili. Tiene
 debitamente conto delle spese per gli accantonamenti necessari per il superamento di
 fluttuazioni del mercato del lavoro, dei rischi di responsabilità (art. 85g) e delle
 spese supplementari temporanee dovute alla collaborazione intercantonale (art. 85e)
 e interistituzionale (art. 85f). Le spese computabili sono rimborsate in funzione
-dell’effetto delle prestazioni fornite. Il DFE può concludere con i Cantoni convenzioni sulle prestazioni.350
-7bis I Cantoni partecipano alle spese degli uffici di collocamento e ai costi dei provvedimenti inerenti al mercato del lavoro con un contributo pari allo 0,053 per cento
-della somma dei salari soggetti a contribuzione.351 Il Consiglio federale fissa le
-quote a carico dei Cantoni mediante una chiave di ripartizione che tenga conto del
-numero annuale di giorni di disoccupazione controllata.352 La quota a carico dei
-Cantoni è dedotta dall’importo che è loro rimborsato conformemente al capoverso
-7.353
-347
-348
+dell’effetto delle prestazioni fornite. Il DFE può concludere con i Cantoni convenzioni sulle prestazioni.346
+341
+342
+343
+344
 
-349
+345
 
-350
+346
 
-351
-352
+60
 
-353
-
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3093; FF 2000 1588).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3093; FF 2000 1588).
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3093; FF 2000 1588).
 Introdotto dall’art. 42 cpv. 1 della LF del 6 ott. 1989 sul collocamento e il personale a
@@ -4216,28 +4210,25 @@ FF 2004 5203 5863).
 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
-Nuovo testo del per. giusta il n. II 28 della LF del 6 ott. 2006 sulla nuova impostazione
-della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
-Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 1967).
-
-61
 
 837.0
 
-Assicurazione contro la disoccupazione
+LADI
 
+7bis I Cantoni partecipano alle spese degli uffici di collocamento e ai costi dei provvedimenti inerenti al mercato del lavoro con un contributo pari allo 0,053 per cento
+della somma dei salari soggetti a contribuzione.347 Il Consiglio federale fissa le
+quote a carico dei Cantoni mediante una chiave di ripartizione che tenga conto del
+numero annuale di giorni di disoccupazione controllata.348 La quota a carico dei
+Cantoni è dedotta dall’importo che è loro rimborsato conformemente al capoverso
+7.349
 8 Le spese amministrative del centro di informatica sono a carico del fondo di com-
 
-pensazione.354
+pensazione.350
 9 Il fondo di compensazione rimborsa in modo adeguato all’istituto collettore i costi
 
 per l’esecuzione della previdenza professionale secondo l’articolo 60 capoverso 2
-lettera e della legge federale del 25 giugno 1982355 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità.356
+lettera e della legge federale del 25 giugno 1982351 sulla previdenza professionale
+per la vecchiaia, i superstiti e l’invalidità.352
 Art. 93
 
 Spese processuali e ripetibili
@@ -4248,37 +4239,33 @@ compensazione, nella misura in cui non siano state provocate per temerarietà o 
 Cantone in una procedura contro l’ufficio di compensazione o la Confederazione.
 
 Titolo sesto: Disposizioni diverse
-Art. 94357
+Art. 94353
 
-Compensazione, versamento a terzi, esecuzione forzata358
+Compensazione, versamento a terzi, esecuzione forzata354
 
 1 Le restituzioni e le prestazioni esigibili in virtù della presente legge possono essere
-
 compensate reciprocamente così come con restituzioni e rendite o indennità giornaliere esigibili dell’AVS, dell’assicurazione invalidità, della previdenza professionale,
-in virtù della legge del 25 settembre 1952359 sulle indennità di perdita di guadagno,
+in virtù della legge del 25 settembre 1952355 sulle indennità di perdita di guadagno,
 dell’assicurazione militare, dell’assicurazione obbligatoria contro gli infortuni,
-dell’assicurazione contro le malattie, nonché con prestazioni complementari
-dell’AVS/AI e con assegni familiari previsti dalla legge.360
-2 Se
 
-una cassa ha annunciato la compensazione di una prestazione esigibile a
-un’altra assicurazione sociale, quest’ultima non può più liberarsi versando le prestazioni all’assicurato. Questa regola vale anche nel caso inverso.
+347
+348
 
-3 Gli organismi d’assistenza pubblici o privati che hanno effettuato anticipi a scopo
-
-di sostentamento per un periodo in cui vengono versate retroattivamente indennità
-giornaliere possono esigere l’arretrato di queste indennità fino a concorrenza dei loro
-
+349
+350
+351
+352
+353
 354
 355
-356
-357
-358
-359
-360
 
-62
-
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
+Nuovo testo del per. giusta il n. II 28 della LF del 6 ott. 2006 sulla nuova impostazione
+della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
+Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
 FF 1994 I 312).
 RS 831.40
@@ -4289,60 +4276,65 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
 RS 834.1
-Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
+
+61
 
 837.0
 
-LADI
+Assicurazione contro la disoccupazione
 
+dell’assicurazione contro le malattie, nonché con prestazioni complementari
+dell’AVS/AI e con assegni familiari previsti dalla legge.356
+2 Se
+
+una cassa ha annunciato la compensazione di una prestazione esigibile a
+un’altra assicurazione sociale, quest’ultima non può più liberarsi versando le prestazioni all’assicurato. Questa regola vale anche nel caso inverso.
+
+3 Gli organismi d’assistenza pubblici o privati che hanno effettuato anticipi a scopo
+
+di sostentamento per un periodo in cui vengono versate retroattivamente indennità
+giornaliere possono esigere l’arretrato di queste indennità fino a concorrenza dei loro
 anticipi. Fino a tale importo, il diritto all’indennità giornaliera non è soggetto a
-esecuzione forzata.361
-Art. 95362
+esecuzione forzata.357
+Art. 95358
 
 Restituzione di prestazioni
 
-1 La domanda di restituzione è retta dall’articolo 25 LPGA363 ad eccezione dei casi
+1 La domanda di restituzione è retta dall’articolo 25 LPGA359 ad eccezione dei casi
 
-di cui agli articoli 55 e 59cbis capoverso 4.364
+di cui agli articoli 55 e 59cbis capoverso 4.360
 1bis L’assicurato che ha ricevuto indennità di disoccupazione e che successivamente
-riceve per lo stesso periodo rendite o indennità giornaliere dell’assicurazione invalidità, della previdenza professionale, in virtù della legge del 25 settembre 1952365
+riceve per lo stesso periodo rendite o indennità giornaliere dell’assicurazione invalidità, della previdenza professionale, in virtù della legge del 25 settembre 1952361
 sulle indennità di perdita di guadagno, dell’assicurazione militare, dell’assicurazione
 obbligatoria contro gli infortuni, dell’assicurazione contro le malattie o assegni
 familiari legali è tenuto al rimborso delle indennità giornaliere versate per lo stesso
-periodo dall’assicurazione contro la disoccupazione.366 In deroga all’articolo 25
+periodo dall’assicurazione contro la disoccupazione.362 In deroga all’articolo 25
 capoverso 1 LPGA, l’importo da restituire è limitato alla somma delle prestazioni
-versate per lo stesso periodo dalle istituzioni summenzionate.367
+versate per lo stesso periodo dalle istituzioni summenzionate.363
 1ter La cassa che ha versato prestazioni finanziarie per provvedimenti di riqualifica-
 
 zione, di perfezionamento o di reintegrazione che avrebbero dovuto essere versate da
 un’altra assicurazione sociale chiede la restituzione delle proprie prestazioni a
-quest’ultima.368
+quest’ultima.364
 2 La cassa esige dal datore di lavoro la restituzione delle indennità, indebitamente
 
 riscosse, per lavoro ridotto o per intemperie. Il datore di lavoro, se è responsabile del
 pagamento indebito, non può esigerne il rimborso dai lavoratori.
-3 La cassa sottopone una domanda di condono, per decisione, al servizio cantonale.
+356
+357
+358
 
-Art. 96369
-
-Utilizzazione del numero d’assicurato dell’AVS
-
-Per adempiere i loro compiti legali, i servizi incaricati di eseguire la presente legge
-sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della LAVS370.
-
+359
+360
 361
 362
-
 363
 364
-365
-366
-367
-368
-369
-370
 
+62
+
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
 FF 2008 6761).
 Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -4358,25 +4350,28 @@ Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2
 FF 2001 1967).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
 FF 2001 1967).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-RS 831.10
-
-63
 
 837.0
 
-Assicurazione contro la disoccupazione
+LADI
 
-Art. 96a371
-Art. 96b372
+3 La cassa sottopone una domanda di condono, per decisione, al servizio cantonale.
+
+Art. 96365
+
+Utilizzazione del numero d’assicurato dell’AVS
+
+Per adempiere i loro compiti legali, i servizi incaricati di eseguire la presente legge
+sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della LAVS366.
+Art. 96a367
+Art. 96b368
 
 Trattamento di dati personali
 
 Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne
 l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di
 particolare protezione e profili della personalità, di cui necessitano per adempiere i
-compiti conferiti loro dalla presente legge, segnatamente per:373
+compiti conferiti loro dalla presente legge, segnatamente per:369
 a.
 
 registrare, consigliare e collocare gli assicurati che chiedono prestazioni
@@ -4415,8 +4410,36 @@ i.
 
 allestire statistiche;
 
-j.374 assegnare o verificare il numero d’assicurato dell’AVS.
-Art. 96c375
+j.370 assegnare o verificare il numero d’assicurato dell’AVS.
+
+365
+366
+367
+
+368
+369
+370
+
+Nuovo testo giusta il n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+RS 831.10
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato
+dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453;
+FF 2002 715).
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
+FF 2000 205).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+Introdotta dal n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+
+63
+
+837.0
+
+Assicurazione contro la disoccupazione
+
+Art. 96c371
 
 Procedura di richiamo
 
@@ -4424,15 +4447,6 @@ Procedura di richiamo
 
 dere, mediante procedura di richiamo, al sistema d’informazione gestito dall’Ufficio
 di compensazione (art. 83 cpv. 1 lett. i):
-
-371
-372
-373
-374
-375
-
-64
-
 a.
 
 l’Ufficio di compensazione dell’assicurazione contro la disoccupazione;
@@ -4453,20 +4467,6 @@ gli uffici di collocamento regionali;
 e.
 
 i servizi di logistica per provvedimenti relativi al mercato del lavoro.
-Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato
-dal n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
-FF 2000 205).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-Introdotta dal n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
-FF 2000 205).
-
-837.0
-
-LADI
 
 2 Essi possono accedere a dati personali, compresi quelli degni di particolare prote-
 
@@ -4511,49 +4511,47 @@ approntamento di una sufficiente offerta di provvedimenti relativi al mercato
 del lavoro.
 
 2bis Se necessario all’esecuzione della presente legge e della legge del 6 ottobre
-1989376 sul collocamento (LC), è autorizzato lo scambio di dati personali, compresi
+1989372 sul collocamento (LC), è autorizzato lo scambio di dati personali, compresi
 quelli degni di particolare protezione e profili della personalità, tra i sistemi
 d’informazione dell’assicurazione contro la disoccupazione (art. 83 cpv. 1 lett. i) e
-del servizio pubblico di collocamento (art. 35 LC).377
+del servizio pubblico di collocamento (art. 35 LC).373
 2ter Gli
 
 organi dell’assistenza sociale possono accedere mediante procedura di
 richiamo al sistema d’informazione gestito dall’Ufficio di compensazione (art. 83
 cpv. 1 lett. i). Il Consiglio federale limita l’accesso e l’utilizzazione alle informazioni che servono alla gestione del fascicolo e al reinserimento professionale dei
-disoccupati e di disoccupati che hanno esaurito il diritto alle indennità e dipendono
-dall’aiuto sociale. 378
 
+371
+
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
+FF 2000 205).
+372 RS 823.11
+373 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
+
+64
+
+837.0
+
+LADI
+
+disoccupati e di disoccupati che hanno esaurito il diritto alle indennità e dipendono
+dall’aiuto sociale. 374
 3 Il Consiglio federale disciplina la responsabilità per la protezione dei dati, i dati da
 
 rilevare e i termini di conservazione, l’accesso ai dati, l’organizzazione e la gestione
 di sistemi di informazione, la collaborazione fra le autorità designate nel capoverso 1
 e la sicurezza dei dati.
-
-376
-377
-
-RS 823.11
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
-378 Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
-
-65
-
-837.0
-
-Assicurazione contro la disoccupazione
-
-Art. 96d379
-Art. 97380
-Art. 97a381
+Art. 96d375
+Art. 97376
+Art. 97a377
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati
 
 di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono
-comunicare i dati, in deroga all’articolo 33 LPGA382:383
+comunicare i dati, in deroga all’articolo 33 LPGA378:379
 a.
 
 ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere i compiti conferiti loro dalla presente legge;
@@ -4564,46 +4562,39 @@ agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32
 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge
 federale;
 
-bbis.384 agli organi di un’altra assicurazione sociale per assegnare o verificare il
+bbis.380 agli organi di un’altra assicurazione sociale per assegnare o verificare il
 numero d’assicurato dell’AVS;
 
+374
+375
+
+376
+
+377
+378
 379
 380
 381
 382
-383
-384
-385
-386
-
-66
 
 c.
 
-alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990385
+alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990381
 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
 
 d.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992386 sulla statistica federale;
+9 ottobre 1992382 sulla statistica federale;
 
-e.
-
-alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
-
-f.
-
-in singoli casi e su richiesta scritta e motivata:
-1. alle autorità d’assistenza sociale, qualora ne necessitino per determinare
-o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebiti,
-2. ai tribunali civili, qualora ne necessitino per giudicare una controversia
-relativa al diritto di famiglia o successorio,
-3. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
 Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato
-dal n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
+dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453;
+FF 2002 715).
 Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
 FF 2000 205).
 RS 830.1
@@ -4614,38 +4605,50 @@ dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 RS 642.11
 RS 431.01
 
+65
+
 837.0
 
-LADI
+Assicurazione contro la disoccupazione
 
-4.
+e.
 
-agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della
-LEF 387,
+alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
+
+ebis.383 al Servizio delle attività informative della Confederazione (SIC) o agli
+organi di sicurezza dei Cantoni, a destinazione del SIC, qualora i presupposti
+di cui all’articolo 13a della legge federale del 21 marzo 1997384 sulle misure
+per la salvaguardia della sicurezza interna (LMSI) siano adempiuti;
+f.
+
+in singoli casi e su richiesta scritta e motivata:
+1. alle autorità d’assistenza sociale, qualora ne necessitino per determinare
+o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebiti,
+2. ai tribunali civili, qualora ne necessitino per giudicare una controversia
+relativa al diritto di famiglia o successorio,
+3. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
+4. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della
+LEF 385,
 5. alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi
 in materia fiscale,
-6.388 ...
-7.389 alle autorità competenti in materia di stranieri, qualora ne necessitino
-per l’applicazione della legge federale del 16 dicembre 2005390 sugli
-stranieri e dell’accordo del 21 giugno 1999391 tra la Confederazione
+6.386 ...
+7.387 alle autorità competenti in materia di stranieri, qualora ne necessitino
+per l’applicazione della legge federale del 16 dicembre 2005388 sugli
+stranieri e dell’accordo del 21 giugno 1999389 tra la Confederazione
 Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
 dall’altra, sulla libera circolazione delle persone, con allegati, protocolli
-e atto finale, nonché la relativa legislazione svizzera d’esecuzione.392
+e atto finale, nonché la relativa legislazione svizzera d’esecuzione,
+8.390 al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC,
+qualora i presupposti dell’articolo 13a LMSI siano adempiuti. 391
 
 2 Le autorità federali, cantonali e comunali interessate possono comunicare i dati
 
 necessari per la lotta contro il lavoro nero conformemente agli articoli 11 e 12 della
-legge del 17 giugno 2005393 contro il lavoro nero.394
-2bis Le casse di disoccupazione pubbliche e private possono comunicare agli organi
-di cui all’articolo 7 della legge federale dell’8 ottobre 1999395 sui lavoratori distaccati in Svizzera i dati necessari per controllare l’osservanza delle condizioni lavorative e salariali minime.396
-3 In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’appli-
-
-cazione della presente legge possono essere pubblicati. L’anonimato degli assicurati
-dev’essere garantito.397
-4 Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a
-
-terzi alle condizioni seguenti:398
-
+legge del 17 giugno 2005392 contro il lavoro nero.393
+383
+384
+385
+386
 387
 388
 389
@@ -4653,12 +4656,39 @@ terzi alle condizioni seguenti:398
 391
 392
 393
-394
-395
-396
-397
-398
 
+66
+
+Introdotta dal n. 14 dell'all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+RS 120
+RS 281.1
+Non ancora in vigore
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
+RS 142.20
+RS 0.142.112.681
+Introdotta dal n. 14 dell'all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
+RS 822.41
+Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, in vigore
+dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
+
+837.0
+
+LADI
+
+2bis Le casse di disoccupazione pubbliche e private possono comunicare agli organi
+di cui all’articolo 7 della legge federale dell’8 ottobre 1999394 sui lavoratori distaccati in Svizzera i dati necessari per controllare l’osservanza delle condizioni lavorative e salariali minime.395
+3 In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’appli-
+
+cazione della presente legge possono essere pubblicati. L’anonimato degli assicurati
+dev’essere garantito.396
+4 Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a
+
+terzi alle condizioni seguenti:397
 a.
 
 per i dati non personali: se la comunicazione è giustificata da un interesse
@@ -4671,31 +4701,6 @@ suo consenso scritto o, qualora non sia possibile ottenerlo, le circostanze
 permettono di presumere che la comunicazione dei dati sia nell’interesse
 dell’assicurato.
 
-RS 281.1
-Non ancora in vigore
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
-RS 142.20
-RS 0.142.112.681
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
-RS 822.41
-Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, in vigore
-dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
-RS 823.20
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
-FF 2008 6761).
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
-
-67
-
-837.0
-
-Assicurazione contro la disoccupazione
-
 5 Possono essere comunicati solo i dati necessari per l’obiettivo perseguito.
 6 Il Consiglio federale disciplina le modalità di comunicazione e d’informazione
 
@@ -4704,15 +4709,45 @@ della persona interessata.
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
-Art. 98399
-Art. 98a400
+Art. 98398
+Art. 98a399
 
 Rapporto con l’assicurazione militare
 
-Di regola, le prestazioni giusta la legge federale del 19 giugno 1992401 sull’assicurazione militare, che concorrono con quelle secondo la presente legge, sono poziori.
-Art. 99402
+Di regola, le prestazioni giusta la legge federale del 19 giugno 1992400 sull’assicurazione militare, che concorrono con quelle secondo la presente legge, sono poziori.
 
-Titolo settimo: 403
+394
+395
+396
+397
+398
+
+399
+400
+
+RS 823.20
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167;
+FF 2008 6761).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
+Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
+Introdotto dal n. 8 dell’all. alla LF del 19 giu. 1992 sull’assicurazione militare, in vigore
+dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
+RS 833.1
+
+67
+
+837.0
+
+Assicurazione contro la disoccupazione
+
+Art. 99401
+
+Titolo settimo: 402
 Particolarità della procedura e dei rimedi giuridici
 Art. 100
 
@@ -4720,33 +4755,45 @@ Principi
 
 1 Nei casi di cui agli articoli 36 capoverso 4, 45 capoverso 4, 59c nonché nei casi
 
-particolari di domande di risarcimento va emanata una formale decisione.404 Per il
-resto si applica, in deroga all’articolo 49 capoverso 1 LPGA405, la procedura semplificata di cui all’articolo 51 LPGA, ad esclusione dei casi in cui la domanda
+particolari di domande di risarcimento va emanata una formale decisione.403 Per il
+resto si applica, in deroga all’articolo 49 capoverso 1 LPGA404, la procedura semplificata di cui all’articolo 51 LPGA, ad esclusione dei casi in cui la domanda
 dell’interessato non è stata accolta o lo è stata solo parzialmente.
 2 In deroga all’articolo 52 capoverso 1 LPGA, i Cantoni possono conferire ai servizi
 
 cantonali la competenza in materia di opposizioni contro le decisioni emanate dagli
-uffici regionali di collocamento nell’ambito dell’articolo 85b.406
+uffici regionali di collocamento nell’ambito dell’articolo 85b.405
+3 Il Consiglio federale può disciplinare la competenza per territorio del tribunale
 
-399
-400
+cantonale delle assicurazioni in deroga all’articolo 58 capoversi 1 e 2 LPGA.406
+4 Le opposizioni o i ricorsi contro le decisioni prese conformemente agli articoli 15
+
+e 30 non hanno effetto sospensivo.407
+Art. 101408
+
+Autorità speciale di ricorso
+
+In deroga all’articolo 58 capoverso 1 LPGA409, le decisioni e le decisioni su ricorso
+della SECO, nonché le decisioni dell’ufficio di compensazione possono essere
+impugnate mediante ricorso al Tribunale amministrativo federale.
+
 401
-402
-403
 
+402
+
+403
 404
 405
 406
+407
+
+408
+409
 
 68
 
 Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-Introdotto dal n. 8 dell’all. alla LF del 19 giu. 1992 sull’assicurazione militare, in vigore
-dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
-RS 833.1
-Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
@@ -4755,25 +4802,20 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 RS 830.1
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
 (RU 2011 1167; FF 2008 6761).
+Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475;
+FF 2002 715).
+Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo
+testo giusta il n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Nuovo testo giusta il n. 115 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+RS 830.1
 
 837.0
 
 LADI
 
-3 Il Consiglio federale può disciplinare la competenza per territorio del tribunale
-
-cantonale delle assicurazioni in deroga all’articolo 58 capoversi 1 e 2 LPGA.407
-4 Le opposizioni o i ricorsi contro le decisioni prese conformemente agli articoli 15
-
-e 30 non hanno effetto sospensivo.408
-Art. 101409
-
-Autorità speciale di ricorso
-
-In deroga all’articolo 58 capoverso 1 LPGA410, le decisioni e le decisioni su ricorso
-della SECO, nonché le decisioni dell’ufficio di compensazione possono essere
-impugnate mediante ricorso al Tribunale amministrativo federale.
-Art. 102411
+Art. 102410
 
 Legittimazione speciale di ricorso
 
@@ -4799,37 +4841,12 @@ chiunque, mediante indicazioni inveritiere o incomplete o in altro modo, ottiene
 fondo di compensazione, prestazioni in favore del titolare di una cassa, che non
 spettano a quest’ultimo,
 chiunque viola l’obbligo del segreto,
-
-407
-408
-
-409
-410
-411
-
-Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475;
-FF 2002 715).
-Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo
-testo giusta il n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Nuovo testo giusta il n. 115 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3475; FF 2002 715).
-
-69
-
-837.0
-
-Assicurazione contro la disoccupazione
-
 chiunque, nell’esecuzione della presente legge, abusa del suo ufficio come impiegato
 di una cassa, a suo vantaggio o a vantaggio del titolare oppure a pregiudizio di terze
-persone,412
-è punito, se non si tratta di un crimine o di un delitto per cui il Codice penale413
+persone,411
+è punito, se non si tratta di un crimine o di un delitto per cui il Codice penale412
 commina una pena più grave, con la detenzione fino a sei mesi o con una pena
-pecuniaria fino a 180 aliquote giornaliere.414
+pecuniaria fino a 180 aliquote giornaliere.413
 Art. 106
 
 Contravvenzioni
@@ -4838,48 +4855,38 @@ Chiunque viola l’obbligo d’informare fornendo scientemente informazioni inve
 chiunque viola il suo obbligo d’annunciare,
 chiunque si oppone a un controllo ordinato dal servizio competente o lo impedisce
 altrimenti,
+
+410
+
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3475; FF 2002 715).
+411 Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
+412 RS 311.0
+413 Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
+
+69
+
+837.0
+
+Assicurazione contro la disoccupazione
+
 chiunque non riempie i moduli prescritti o li riempie in modo non conforme al vero,
 chiunque, nella sua qualità di impiegato di una cassa o di un organo di esecuzione
 cantonale espone intenzionalmente, nei conti o in altri documenti, la situazione della
-cassa in modo inesatto o incompleto, oppure415
+cassa in modo inesatto o incompleto, oppure414
 chiunque, come titolare della cassa di un’organizzazione, non tiene conti separati per
 le operazioni di pagamento o li utilizza contrariamente allo scopo,
-è punito con la multa, purché non si tratti di una fattispecie di cui all’articolo 105.416
+è punito con la multa, purché non si tratti di una fattispecie di cui all’articolo 105.415
 Art. 107
 
 Delitti e contravvenzioni nell’azienda
 
 Ai delitti e alle contravvenzioni, commessi nell’azienda di una persona giuridica, di
 una società di persone o di una ditta individuale oppure nell’azienda di una corporazione o di un istituto di diritto pubblico, sono applicabili gli articoli 6 e 7 della
-legge federale del 22 marzo 1974417 sul diritto penale amministrativo.
-Art. 108418
-
-412
-413
-414
-415
-416
-417
-418
-
-70
-
-Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
-RS 311.0
-Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
-Nuovo testo del comma giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 1967).
-Nuovo testo del per. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
-(RU 2011 1167; FF 2008 6761).
-RS 313.0
-Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-
-837.0
-
-LADI
+legge federale del 22 marzo 1974416 sul diritto penale amministrativo.
+Art. 108417
 
 Titolo nono: Disposizioni finali
 Capitolo 1: Esecuzione
@@ -4890,19 +4897,48 @@ Disposizioni esecutive
 
 Il Consiglio federale emana le disposizioni esecutive. Consulta dapprima i Cantoni e
 le organizzazioni interessate.
-Art. 110419
+Art. 110418
 
 Vigilanza
 
-Le autorità di vigilanza (art. 76 LPGA420) provvedono segnatamente all’applicazione uniforme del diritto. Possono dare istruzioni agli organi di esecuzione.
-Art. 110a e 110b421
-Art. 111 e 112422
+Le autorità di vigilanza (art. 76 LPGA419) provvedono segnatamente all’applicazione uniforme del diritto. Possono dare istruzioni agli organi di esecuzione.
+
+414
+415
+416
+417
+
+418
+
+419
+
+70
+
+Nuovo testo del comma giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 1967).
+Nuovo testo del per. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011
+(RU 2011 1167; FF 2008 6761).
+RS 313.0
+Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
+Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+RS 830.1
+
+837.0
+
+LADI
+
+Art. 110a e 110b420
+Art. 111 e 112421
 
 Sezione 2: Cantoni
 Art. 113
 1 I Cantoni eseguono i provvedimenti loro affidati dalla presente legge e dal Con-
 
-siglio federale. Emanano le disposizioni esecutive e le sottopongono all’approvazione della Confederazione423.
+siglio federale. Emanano le disposizioni esecutive e le sottopongono all’approvazione della Confederazione422.
 2 I Cantoni:
 
 a.
@@ -4913,26 +4949,30 @@ b.
 
 designano i servizi competenti e le autorità di ricorso;
 
-c.424 istituiscono uffici regionali di collocamento secondo l’articolo 85b;
-d.425 istituiscono commissioni tripartite secondo l’articolo 85c;
-
-419
+c.423 istituiscono uffici regionali di collocamento secondo l’articolo 85b;
+d.424 istituiscono commissioni tripartite secondo l’articolo 85c;
+e.425 emanano le prescrizioni procedurali;
+f.426 provvedono per una collaborazione efficace tra i servizi competenti per l’assicurazione contro la disoccupazione e per il collocamento;
+g.427 designano cinque giorni festivi in cui sussiste il diritto all’indennità di disoccupazione secondo l’articolo 19.
+3 …428
 
 420
+
 421
 422
-423
 
+423
 424
 425
+426
+427
+428
 
-Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-RS 830.1
 Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati
-dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Abrogati dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
+dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001
+1967).
+Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 1967).
 Espr. mod. dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei
 Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362;
 FF 1988 II 1149).
@@ -4940,6 +4980,14 @@ Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 199
 (RU 1996 273; FF 1994 I 312).
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273; FF 1994 I 312).
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 273; FF 1994 I 312).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+Abrogato dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
 
 71
 
@@ -4947,35 +4995,31 @@ Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 199
 
 Assicurazione contro la disoccupazione
 
-e.426 emanano le prescrizioni procedurali;
-f.427 provvedono per una collaborazione efficace tra i servizi competenti per l’assicurazione contro la disoccupazione e per il collocamento;
-g.428 designano cinque giorni festivi in cui sussiste il diritto all’indennità di disoccupazione secondo l’articolo 19.
-3 …429
-
 Capitolo 2: Modificazioni, abrogazioni e proroga
 Sezione 1: Modificazioni
-Art. 114430
+Art. 114429
 Art. 115
 
 Legge federale sul contratto d’assicurazione
 
-...431
-Art. 116432
+...430
+Art. 116431
 Art. 117
 
 Codice delle obbligazioni
 
-...433
-Art. 117a434
+...432
+Art. 117a433
 
 Legge federale sulla previdenza professionale per la vecchiaia,
 i superstiti e l’invalidità
 
-...435
+...434
 
-426
-427
-428
+Sezione 2: Abrogazioni
+Art. 118
+1 Sono abrogati:
+
 429
 430
 431
@@ -4983,16 +5027,25 @@ i superstiti e l’invalidità
 433
 434
 435
+436
+437
 
 72
 
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273; FF 1994 I 312).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
-FF 1994 I 312).
-Abrogato dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312).
+a.
+
+Il decreto federale dell’8 ottobre 1976435 sull’istituzione dell’assicurazione
+obbligatoria contro la disoccupazione (ordinamento transitorio);
+
+b.
+
+La legge federale del 22 giugno 1951436 sull’assicurazione contro la disoccupazione;
+
+c.
+
+I numeri I a III e VI del decreto federale del 20 giugno 1975437 che istituisce
+nel campo dell’assicurazione contro la disoccupazione e del mercato del
+lavoro provvedimenti atti a combattere le diminuzioni d’impiego e dei redditi.
 Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Le mod. possono essere consultate alla RU 1982 2184.
@@ -5002,56 +5055,31 @@ Le mod. possono essere consultate alla RU 1982 2184.
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273,
 1997 60 II 1 806; FF 1994 I 312).
 Le mod. possono essere consultate alla RU 1996 273.
+[RU 1977 208, 1982 166 1894]
+[RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535,
+1975 1078 n. I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
+[RU 1975 1078, 1977 208 art. 37]
 
 837.0
 
 LADI
 
-Sezione 2: Abrogazioni
-Art. 118
-1 Sono abrogati:
-
-a.
-
-Il decreto federale dell’8 ottobre 1976436 sull’istituzione dell’assicurazione
-obbligatoria contro la disoccupazione (ordinamento transitorio);
-
-b.
-
-La legge federale del 22 giugno 1951437 sull’assicurazione contro la disoccupazione;
-
-c.
-
-I numeri I a III e VI del decreto federale del 20 giugno 1975438 che istituisce
-nel campo dell’assicurazione contro la disoccupazione e del mercato del
-lavoro provvedimenti atti a combattere le diminuzioni d’impiego e dei redditi.
-
-d.439 il decreto federale del 19 marzo 1993440 su provvedimenti nell’ambito
+d.438 il decreto federale del 19 marzo 1993439 su provvedimenti nell’ambito
 dell’assicurazione contro la disoccupazione.
 2 Le disposizioni abrogate s’applicano ancora ai fatti avvenuti prima dell’entrata in
 
 vigore della presente legge.
 
 Sezione 3: Proroga
-Art. 119441
+Art. 119440
 
-Capitolo 3: Disposizioni transitorie442
+Capitolo 3: Disposizioni transitorie441
 Art. 120
 
-Casse riconosciute443
+Casse riconosciute442
 
 Le seguenti casse, fra quelle esistenti all’entrata in vigore della presente legge, sono
 considerate riconosciute senza una nuova procedura di riconoscimento;
-
-436
-437
-438
-439
-440
-441
-442
-443
-
 a.
 
 le casse pubbliche il cui titolare è un Cantone e il cui campo d’attività si
@@ -5061,27 +5089,7 @@ b.
 
 le casse delle organizzazioni eccettuate le casse aziendali.
 
-[RU 1977 208, 1982 166 1894]
-[RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535,
-1975 1078 n. I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
-[RU 1975 1078, 1977 208 art. 37]
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 273; FF 1994 I 312).
-[RU 1993 1066]
-Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Nuovo testo giusta il n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-Introdotta dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
-dal 1° gen. 2006 (RU 2005 5427; FF 2005 659)
-
-73
-
-837.0
-
-Art. 120a444
-
-Assicurazione contro la disoccupazione
+Art. 120a443
 
 Partecipazione della Confederazione negli anni 2006–2008
 
@@ -5093,18 +5101,50 @@ dei salari soggetti a contribuzione.
 
 raggiunge il 2,5 per cento della somma dei salari soggetti a contribuzione, la riduzione della partecipazione della Confederazione è soppressa.
 
-Capitolo 4:445 Relazione con il diritto europeo
-Art. 121446
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71447 e in relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
+438
+439
+440
+441
+442
+443
+
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273;
+FF 1994 I 312).
+[RU 1993 1066]
+Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Nuovo testo giusta il n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+Introdotta dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
+dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+Introdotto dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004,in vigore
+dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+
+73
+
+837.0
+
+Assicurazione contro la disoccupazione
+
+Capitolo 4:444 Relazione con il diritto europeo
+Art. 121445
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71446 e in relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 
-a.448 l’Accordo del 21 giugno 1999449 tra la Confederazione Svizzera, da una
+a.447 l’Accordo del 21 giugno 1999448 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
 circolazione delle persone, nella versione dei Protocolli del 26 ottobre
-2004450 e del 27 maggio 2008451 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità europea, il suo allegato II e i regolamenti
-n. 1408/71 e n. 574/72452 nella loro versione aggiornata;
+2004449 e del 27 maggio 2008450 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità europea, il suo allegato II e i regolamenti
+n. 1408/71 e n. 574/72451 nella loro versione aggiornata;
+b.452 la Convenzione del 4 gennaio 1960453 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
+la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
 444
+
 445
 
 446
@@ -5112,16 +5152,15 @@ n. 1408/71 e n. 574/72452 nella loro versione aggiornata;
 447
 
 448
-
 449
 450
 451
+
 452
+453
 
 74
 
-Introdotto dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004,in vigore
-dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
 Introdotto dal n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
@@ -5135,8 +5174,8 @@ familiari che si spostano all’interno della Comunità; nella versione in vigor
 sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Acc. AELS
 riveduto.
 Nuovo testo giusta l’art. 3 n. 11 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
-circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
-1° giu. 2009 (RU 2009 2411; FF 2008 1823).
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal 1°
+giu. 2009 (RU 2009 2411; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
 RS 0.142.112.681.1
@@ -5144,30 +5183,25 @@ Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le m
 di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+RS 0.632.31
 
 LADI
 
 837.0
 
-b.453 la Convenzione del 4 gennaio 1960454 istitutiva dell’Associazione europea di
-libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
-la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
-2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
-
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
-
-Capitolo 5:455 Referendum ed entrata in vigore
-Art. 122456
+Capitolo 5:454 Referendum ed entrata in vigore
+Art. 122455
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore:
-art. 51 a 58 e 109: 1° gennaio 1983457
-Disposizioni rimanenti: 1° gennaio 1984458
+art. 51 a 58 e 109: 1° gennaio 1983456
+Disposizioni rimanenti: 1° gennaio 1984457
 
-Disposizione transitoria della modifica del 22 marzo 2002459
+Disposizione transitoria della modifica del 22 marzo 2002458
 Disposizione transitoria della modifica del 19 marzo 2010 della legge
-sull’assicurazione contro la disoccupazione460
+sull’assicurazione contro la disoccupazione459
 Fino alla fine dell’anno nel quale il capitale proprio del fondo di compensazione,
 dedotto il capitale di esercizio necessario per la gestione, raggiunge almeno
 0,5 miliardi di franchi, è riscosso un contributo dell’1 per cento sulla parte di salario
@@ -5175,16 +5209,12 @@ situata tra il guadagno massimo assicurato e due volte e mezzo questo importo; l
 competenza del Consiglio federale di riscuotere un contributo massimo dell’1 per
 cento secondo l’articolo 90c capoverso 1 è soppressa.
 
-453
 454
 455
 456
 457
 458
-459
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 0.632.31
 Originario cap. 4.
 Originario art. 121.
 DCF del 6 dic. 1982
@@ -5192,7 +5222,7 @@ O del 31 ago. 1983 (RU 1983 1204).
 RU 2003 1728. Abrogata dal n. II 46 della LF del 20 mar. 2008 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
 FF 2007 5575).
-460 RU 2011 1167
+459 RU 2011 1167
 
 75
 
