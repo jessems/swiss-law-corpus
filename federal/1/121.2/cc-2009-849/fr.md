@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/849"
 title: "Ordonnance du 4 décembre 2009 sur les systèmes d'information du Service de renseignement de la Confédération (OSI-SRC)"
 short: "OSI-SRC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20120101-fr-pdf-a.pdf"
+version: "2012-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20120716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ de renseignement de la Confédération
 121.2
 
 (OSI-SRC)
-du 4 décembre 2009 (Etat le 1er janvier 2012)
+du 4 décembre 2009 (Etat le 16 juillet 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 5, al. 1 et 4, de la loi fédérale du 3 octobre 2008 sur le renseignement civil
 (LFRC)1,
-vu les art. 15, al. 3 et 5, et 30, de la loi fédérale du 21 mars 1997 instituant
-des mesures visant au maintien de la sûreté intérieure (LMSI)2,
-vu l’art. 17a de la loi fédérale du 19 juin 1992 sur la protection des données3,
+vu les art. 10a, al. 5, 15, al. 3 et 5, et 30 de la loi fédérale du 21 mars 1997
+instituant des mesures visant au maintien de la sûreté intérieure (LMSI)2,
+vu l’art. 17a de la loi fédérale du 19 juin 1992 sur la protection des données3,4
 arrête:
 
 Section 1
@@ -68,11 +68,6 @@ d.
 
 relation: le lien entre un objet et une communication;
 
-e.
-
-bloc de données: l’ensemble des communications et des relations relatives à
-un objet;
-
 RO 2009 7041
 1
 RS 121
@@ -80,12 +75,20 @@ RS 121
 RS 120
 3
 RS 235.1
+4
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3773)
 
 1
 
 121.2
 
 Sécurité de la Confédération
+
+e.
+
+bloc de données: l’ensemble des communications et des relations relatives à
+un objet;
 
 f.
 
@@ -161,20 +164,20 @@ duelles.
 4 La Gestion de l’information du SRC est chargée de la mise en œuvre des droits de
 
 consultation.
+
+2
+
+Systèmes d’information du SRC
+
 Art. 5
+
+121.2
 
 Consultation et représentation visuelle des données
 
 1 Les utilisateurs des systèmes d’information du SRC peuvent consulter les données
 
 selon les critères suivants: objets, relations, communications, activités et plein texte.
-
-2
-
-Systèmes d’information du SRC
-
-121.2
-
 2 Les objets et leurs relations peuvent être représentés visuellement et les représenta-
 
 tions peuvent être enregistrées.
@@ -185,7 +188,7 @@ Outil informatisé d’analyse et d’appréciation
 Les utilisateurs des systèmes d’information du SRC peuvent, dans les limites de leur
 droit d’accès, consulter simultanément tous les systèmes d’information du SRC au
 moyen d’outils informatisés d’analyse et d’appréciation.
-Art. 74
+Art. 75
 
 SiLAN
 
@@ -232,12 +235,8 @@ des autorités de sécurité.
 
 2 Il exploite un portail personnalisé permettant d’utiliser des sources d’information
 accessibles au public (Portail interactif pour Open Sources; IPOS).
-3 Il gère un service de documentation sur le matériel propageant le racisme ou la
 
-violence. Ce service appuie les procédures pénales ou administratives qui traitent de
-cas impliquant ce genre de matériel.
-
-4
+5
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6081).
@@ -248,6 +247,10 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1e
 
 Sécurité de la Confédération
 
+3 Il gère un service de documentation sur le matériel propageant le racisme ou la
+
+violence. Ce service appuie les procédures pénales ou administratives qui traitent de
+cas impliquant ce genre de matériel.
 Art. 10
 
 Communication de données personnelles
@@ -255,7 +258,7 @@ Communication de données personnelles
 1 Le SRC peut communiquer les données personnelles traitées dans ses systèmes
 
 d’information aux autorités et organes officiels aux fins et aux conditions définies
-dans l’annexe 3 de l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération (OSRC)5.
+dans l’annexe 3 de l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération (OSRC)6.
 2 Pour la communication à l’étranger, sont applicables:
 
 a.
@@ -307,6 +310,17 @@ Destruction de données
 1 A l’expiration de leur durée de conservation, les données sont détruites dans un
 
 délai de trois mois, conformément aux art. 24 et 33.
+
+6
+
+4
+
+RS 121.1
+
+Systèmes d’information du SRC
+
+121.2
+
 2 Le directeur du SRC ou son suppléant peut prolonger de trois ans la durée de
 
 conservation des données qu’il juge, à la lumière des dangers et des risques existants, indispensables à l’accomplissement des tâches légales du SRC. La durée de
@@ -316,16 +330,6 @@ conservation ne peut être prolongée qu’une fois.
 le bloc de données ainsi que toute feuille d’information éventuelle sont
 détruits avec la suppression de la dernière communication (y compris les relations,
 données d’image et mandats correspondants).
-
-5
-
-4
-
-RS 121.1
-
-Systèmes d’information du SRC
-
-121.2
 
 4 Les données destinées à être détruites, à l’exception des informations définies à
 
@@ -354,11 +358,11 @@ Sécurité des données et journalisation
 
 a.
 
-l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données6;
+l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données7;
 
 b.
 
-l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale7;
+l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale8;
 
 c.
 
@@ -379,7 +383,20 @@ les modalités de la journalisation automatique des données.
 3 Les données ISIS ne peuvent être transmises que sous forme chiffrée durant toute
 
 l’opération de transmission.
+
+7
+8
+
+RS 235.11
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491.
+RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 (RS 172.010.58).
+
+5
+
+121.2
 Art. 15
+
+Sécurité de la Confédération
 
 Responsabilités et compétences
 
@@ -388,19 +405,6 @@ Responsabilités et compétences
 3 La Gestion de l’information du SRC est chargée de la formation et de l’assistance
 
 aux utilisateurs et veille à la mise en œuvre des règlements de traitement.
-
-6
-7
-
-RS 235.11
-RS 172.010.58
-
-5
-
-121.2
-
-Sécurité de la Confédération
-
 4 La responsabilité technique intégrale des systèmes d’information du SRC incombe
 
 au DDPS.
@@ -420,7 +424,7 @@ terminaux des utilisateurs.
 
 d’information.
 
-Section 38
+Section 39
 
 Système d’information sécurité extérieure (ISAS)
 
@@ -440,7 +444,7 @@ exploitation régulière.
 4 Les dispositions des sections 1 et 2 (art. 1 à 16) sont applicables dans le cadre de
 
 l’essai pilote d’ISAS.
-Art. 189
+Art. 1810
 
 Données dans ISAS
 
@@ -451,26 +455,23 @@ politique de sécurité et est exploité dans SiLAN.
 
 renseignement stratégique détient dans les domaines thématiques du terrorisme et de
 la non-prolifération sont transférées dans ISAS.
-3 Le DDPS règle les différents champs de données.
-
-Art. 1910
-
-8
 9
 10
 
 6
 
-La durée de validité est limitée au 31 déc. 2014
+La durée de validité est limitée au 31 déc. 2014.
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6081).
-Abrogé par le ch. I de l’O du 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6081).
 
 Systèmes d’information du SRC
 
-Art. 20
-
 121.2
+
+3 Le DDPS règle les différents champs de données.
+
+Art. 1911
+Art. 20
 
 Droits de consultation
 
@@ -484,13 +485,13 @@ Saisie des données et contrôle de qualité
 1 Seules peuvent être traitées dans ISAS des informations qui répondent aux buts
 
 définis à l’art. 3.
-2 ...11
+2 ...12
 3 Les collaborateurs du SRC chargés de l’exploitation pilote saisissent les informa-
 
-tions dans ISAS.12
+tions dans ISAS.13
 4 Le directeur du SRC, ou son suppléant, peut charger la section Assurance de la
 
-qualité ISIS d’un contrôle des données figurant dans ISAS.13
+qualité ISIS d’un contrôle des données figurant dans ISAS.14
 Art. 22
 
 Classement des dossiers
@@ -518,11 +519,12 @@ Durée de conservation des données
 
 une durée maximale de 30 ans à compter de la date de leur dernier traitement.
 2 La durée de conservation maximale est de 45 ans.
-
 11
 12
 13
+14
 
+Abrogé par le ch. I de l’O du 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6081).
 Abrogé par le ch. I de l’O du 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6081).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6081).
@@ -543,10 +545,10 @@ Art. 25
 
 Systèmes et banques de données
 
-1 ISIS se compose des sous-systèmes et banques de données suivants:14
+1 ISIS se compose des sous-systèmes et banques de données suivants:15
 
-a.15 «ISIS00 Général» avec le module d’archivage;
-b.16 «ISIS01 Protection de l’Etat» avec la gestion des mandats, l’analyse des risques et les banques de données:
+a.16 «ISIS00 Général» avec le module d’archivage;
+b.17 «ISIS01 Protection de l’Etat» avec la gestion des mandats, l’analyse des risques et les banques de données:
 1. «Protection de l’Etat»,
 2. «Police administrative»,
 3. «Documentation»,
@@ -555,7 +557,7 @@ c.
 
 «ISIS02 Administration» avec la banque de données «Administration»;
 
-d.17
+d.18
 
 «ISIS05 News» avec la statistique et les banques de données:
 1. «NEWS»,
@@ -573,21 +575,21 @@ f.
 «ISIS07 Politique de sécurité» avec la banque de données «Politique de
 sécurité»;
 
-g.18 «Présentation électronique de la situation»;
-h.19 «Module informatique P4».
+g.19 «Présentation électronique de la situation»;
+h.20 «Module informatique P4».
 2 Les banques de données ci-après contiennent les informations suivantes relatives à
 
 la sécurité intérieure et revêtant une importance pour l’accomplissement des tâches
-du SRC, conformément à l’art. 1 LFRC:20
+du SRC, conformément à l’art. 1 LFRC:21
 a.
 
-14
 15
 16
 17
 18
 19
 20
+21
 
 8
 
@@ -638,7 +640,7 @@ f.
 «NEWS»: communiqués de presse relevant de la protection de l’Etat, tirés
 d’Internet;
 
-g.21 «Présentation électronique de la situation» (PES): informations du Centre
+g.22 «Présentation électronique de la situation» (PES): informations du Centre
 fédéral de situation relatives aux personnes, aux événements et aux faits;
 h.
 
@@ -663,7 +665,7 @@ l.
 
 «ISIS07 Politique de sécurité» (SIPOL): informations revêtant une importance pour la politique de sécurité relatives aux affaires militaires, à l’économie, aux ressources, à la politique internationale et à la stratégie;
 
-m.22 «Module informatique P4» (P4): informations relatives à l’entrée en Suisse
+m.23 «Module informatique P4» (P4): informations relatives à l’entrée en Suisse
 de ressortissants de pays déterminés.
 Art. 26
 
@@ -678,8 +680,8 @@ est judicieuse pour la gestion des accès.
 munications, objets et relations.
 3 Les différents champs de données sont réglés par le DDPS.
 
-21
 22
+23
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6081).
@@ -689,15 +691,16 @@ Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv.
 9
 
 121.2
-Art. 27
 
 Sécurité de la Confédération
+
+Art. 27
 
 Droits de consultation
 
 1 Les autorités et organes officiels ci-après peuvent consulter le système ISIS dans la
 
-mesure où il leur est nécessaire dans l’accomplissement de leurs tâches:23
+mesure où il leur est nécessaire dans l’accomplissement de leurs tâches:24
 a.
 
 les collaborateurs du SRC et ceux des organes cantonaux chargés du maintien de la sécurité intérieure; ils accèdent au système en ligne;
@@ -706,18 +709,69 @@ b.
 
 les collaborateurs du Service fédéral de sécurité (SFS), de la Police judiciaire fédérale (PJF), de la Coopération policière opérationnelle, de la Centrale d’engagement et du service compétent pour décider de mesures
 d’éloignement à l’encontre d’étrangers, conformément aux art. 67, al. 2, et
-68 de la loi fédérale du 16 décembre 2005 sur les étrangers24; ils peuvent
+68 de la loi fédérale du 16 décembre 2005 sur les étrangers25; ils peuvent
 effectuer des consultations ponctuelles en ligne;
 
-c.25 le personnel des services fédéraux compétents pour procéder aux contrôles
+c.26 le personnel des services fédéraux compétents pour procéder aux contrôles
 de sécurité relatifs aux personnes; il peut obtenir de brèves informations par
 une procédure d’appel;
-d.26 les collaborateurs du SRC chargés du Module informatique P4; ils peuvent
+d.27 les collaborateurs du SRC chargés du Module informatique P4; ils peuvent
 consulter ISIS à l’aide d’une procédure d’appel.
 2 Les organes cantonaux chargés du maintien de la sécurité intérieure ne peuvent pas
 
 consulter les données classifiées issues des contacts directs avec les autorités de
 sécurité étrangères.
+Art. 27a28
+
+Accès à la PES
+
+1 Les autorités et les offices visés à l’art. 22, al. 1, OSRC29 ont un droit d’accès à la
+
+PES dans les buts et aux conditions fixés dans l’annexe.
+2 En cas d’événements pouvant conduire à une menace accrue de la sûreté, le direc-
+
+teur du SRC peut accorder à des services privés ou à des autorités de sûreté et de
+police étrangères un accès limité dans le temps et dans le contenu à la PES à conditions que ces services et autorités:
+
+24
+25
+26
+27
+28
+29
+
+10
+
+a.
+
+soient concernés directement ou indirectement par un tel événement;
+
+b.
+
+puissent contribuer à une meilleure présentation ou appréciation de la situation grâce à leurs informations ou leurs connaissances; ou
+
+c.
+
+participent au pilotage ou à la mise en œuvre de mesures de police de sécurité.
+
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
+sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
+RS 142.20
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
+sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
+Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+(RO 2012 3773).
+RS 121.1
+
+Systèmes d’information du SRC
+
+121.2
+
+3 Le SRC peut exiger des autorités et offices visés à l’art. 22, al. 1, OSRC qu’ils les
+
+renseignent sur l’utilisation qui est faite des données.
 Art. 28
 
 Exigences techniques pour le raccordement des cantons
@@ -740,38 +794,19 @@ définis à l’art. 3.
 
 ISIS et détermine la catégorie des communications. Avant la saisie d’une nouvelle
 information, il doit impérativement évaluer si elle est pertinente du point de vue de
-la protection de l’Etat par rapport à la personne ou à l’institution concernée.27
-23
-24
-25
-26
-27
-
-10
-
-Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
-sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
-RS 142.20
-Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
-sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
-Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-
-Systèmes d’information du SRC
-
-121.2
-
+la protection de l’Etat par rapport à la personne ou à l’institution concernée.30
 3 Les personnes suivantes peuvent également saisir les informations ci-après et
-déterminer les catégories des communications:28
+déterminer les catégories des communications:31
 
-a.29 les collaborateurs du groupe spécialisé P4: informations du Module informatique P4;
+a.32 les collaborateurs du groupe spécialisé P4: informations du Module informatique P4;
 b.
 
 les collaborateurs de la section Analyse du SRC: feuilles d’information;
 
-c.30 les collaborateurs du domaine des contrôles de sécurité relatifs aux personnes: informations de la banque de données CSP.
+c.33
+
+les collaborateurs du domaine des contrôles de sécurité relatifs aux personnes: informations de la banque de données CSP.
+
 4 Les données destinées aux banques de données ST sont, dans un premier temps,
 saisies provisoirement (code «p»). Leur fiabilité est appréciée en fonction de la
 provenance, du mode de transmission, du contenu et des informations déjà disponibles de la manière suivante:
@@ -788,6 +823,27 @@ avec le code «u» pour les communications qui ne sont pas fiables.
 
 sources, l’appréciation de la fiabilité et la date de la prochaine appréciation globale;
 enfin, elle confirme l’enregistrement définitif des données (code «k»).
+
+30
+31
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+
+11
+
+121.2
+
+Sécurité de la Confédération
+
 6 Le directeur du SRC, ou son suppléant, peut charger la section Assurance qualité
 
 ISIS d’apprécier le contenu des autres banques de données.
@@ -809,32 +865,11 @@ Art. 31
 
 Droit d’être renseigné
 
-1 Le droit d’être renseigné est régi par l’art. 18 LMSI.31
-
-28
-29
-30
-31
-
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-
-11
-
-121.2
-
-Sécurité de la Confédération
-
+1 Le droit d’être renseigné est régi par l’art. 18 LMSI.34
 2 Les art. 8 et 9 de la loi fédérale du 19 juin 1992 sur la protection des données
 
 s’appliquent au Module informatique P4 et à la Présentation électronique de la
-situation.32
+situation.35
 Art. 32
 
 Appréciation générale périodique des données de la banque ST
@@ -865,8 +900,21 @@ appréciation générale doit être enregistrée.
 
 tiers sont effacés lors de l’appréciation générale.
 6 La section Assurance qualité ISIS efface les données devenues inutiles.
+34
+35
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Introduit par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+
+Systèmes d’information du SRC
 
 Art. 33
+
+121.2
 
 Durée de conservation des données
 
@@ -886,14 +934,8 @@ c.
 10 ans pour les données relatives aux interdictions d’entrée, à compter de
 leur expiration;
 
-d.33 10 ans pour les données recueillies lors des contrôles de sécurité relatifs aux
+d.36 10 ans pour les données recueillies lors des contrôles de sécurité relatifs aux
 personnes;
-
-32
-33
-
-12
-
 e.
 
 30 ans pour les données relevant de la correspondance avec des organes
@@ -902,22 +944,14 @@ administratifs;
 f.
 
 10 ans pour les données relevant de la correspondance avec des particuliers;
-Introduit par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-
-Systèmes d’information du SRC
 
 g.
-
-121.2
 
 45 ans pour les données des banques DO, NEWS, IPIS, Infopress et
 ISIS-Info;
 
-h.34 3 ans pour les données de la PES;
-i.35 5 ans pour les données du Module informatique P4.
+h.37 3 ans pour les données de la PES;
+i.38 5 ans pour les données du Module informatique P4.
 2 A l’expiration de leur durée de conservation, les données et les dossiers doivent
 
 être détruits.
@@ -944,6 +978,10 @@ Financement
 dement des cantons.
 2 Les cantons prennent en charge:
 
+36
+37
+38
+
 a.
 
 les frais d’acquisition et de maintenance de leurs appareils;
@@ -951,6 +989,19 @@ les frais d’acquisition et de maintenance de leurs appareils;
 b.
 
 les frais d’installation et d’exploitation de leur réseau de distribution.
+
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6081).
+
+13
+
+121.2
+
+Sécurité de la Confédération
 
 Section 5
 
@@ -960,7 +1011,7 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance ISIS du 30 novembre 200136 est abrogée.
+L’ordonnance ISIS du 30 novembre 200139 est abrogée.
 Art. 37
 
 Entrée en vigueur et durée de validité
@@ -969,21 +1020,9 @@ Entrée en vigueur et durée de validité
 2 La durée de validité des dispositions de la section 3 (art. 17 à 24) est limitée au
 31 décembre 2014.
 
-34
-35
-36
-
-Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-Introduite par le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6081).
-[RO 2001 3173, 2004 3495 4813 annexe ch. 2, 2006 921, 2008 4943 ch. I 2 5525 annexe
-4 ch. II 1 6305 annexe ch. 3]
-
-13
-
-121.2
+39
 
 14
 
-Sécurité de la Confédération
+[RO 2001 3173, 2004 3495 4813 annexe ch. 2, 2006 921, 2008 4943 ch. I 2 5525 annexe
+4 ch. II 1 6305 annexe ch. 3]
