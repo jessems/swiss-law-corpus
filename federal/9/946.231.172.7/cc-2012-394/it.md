@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2012-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120609-it-pdf-a.pdf"
+version: "2012-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120718/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 9 giugno 2012)
+dell’8 giugno 2012 (Stato 18 luglio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -587,7 +587,7 @@ f. 2,4,6 trinitrotoluene (TNT).
 4
 
 RS 514.511
-RS 946.202.1. L’allegato 3 OBDI può essere consultato sul seguente sito Internet:
+RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
@@ -1278,7 +1278,7 @@ principalmente per il recupero dei metalli preziosi.
 
 Provvedimenti nei confronti della Siria
 
-Allegato 7
+Allegato 719
 (art. 10 cpv. 1, 17 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -1327,8 +1327,6 @@ Damasco;
 Passaporto diplomatico n.
 983
 
-Funzione o motivi
-
 Presidente della Repubblica;
 organizzatore e responsabile della
 repressione contro i manifestanti.
@@ -1369,9 +1367,9 @@ Damasco;
 Passaporto diplomatico n.
 D 000 00 13 00
 
-8.
+19
 
-Amjad Al-Abbas
+Funzione o motivi
 
 Ex capo della direzione della
 sicurezza politica a Deraa; cugino
@@ -1387,25 +1385,26 @@ dei manifestanti.
 Capo della direzione della
 sicurezza politica; coinvolto nella
 repressione dei manifestanti.
-Capo della sicurezza politica a
-Banyas, coinvolto nella
-repressione dei manifestanti a
-Baida.
+
+Aggiornato dal n. I cpv. 1 dell’O del DFE del 16 lug. 2012, in vigore dal 18 lug. 2012
+(RU 2012 4061).
 
 25
 
 946.231.172.7
 
-Commercio con l'estero
-
 Nome (ed eventuali
 pseudonimi)
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
 passaporto/carta d’identità)
 
-Funzione o motivi
+8.
+
+Amjad Al-Abbas
 
 9.
 
@@ -1457,6 +1456,36 @@ passaporto n. 86449 e n.
 842781
 Nato il 15.1.1950 a AlMadehleh, Tartus
 
+16.
+
+Hisham Ikhtiyar
+
+Nato nel 1941
+
+17.
+
+Faruq Al Shar
+
+Nato il 10.12.1938
+
+18.
+
+Muhammad Nasif
+Khayrbik
+
+Nato il 10.4.1937 (oppure
+il 20.5.1937) a Hama;
+passaporto diplomatico n.
+0002250
+
+26
+
+Funzione o motivi
+
+Capo della sicurezza politica a
+Banyas, coinvolto nella
+repressione dei manifestanti a
+Baida.
 Uomo d’affari siriano; cugino del
 presidente Bashar Al-Assad;
 controlla il fondo d’investimento
@@ -1481,37 +1510,6 @@ popolazione civile.
 Coinvolto nella repressione della
 popolazione civile in quanto
 membro della milizia Shabiha.
-
-16.
-
-Hisham Ikhtiyar
-
-Nato nel 1941
-
-17.
-
-Faruq Al Shar
-
-Nato il 10.12.1938
-
-18.
-
-Muhammad Nasif
-Khayrbik
-
-19.
-
-Mohamed Hamcho
-
-Nato il 10.4.1937 (oppure
-il 20.5.1937) a Hama;
-passaporto diplomatico n.
-0002250
-Nato il 20.5.1966;
-passaporto n. 002954347
-
-26
-
 Coinvolto nella repressione della
 popolazione civile in quanto
 membro della milizia Shabiha.
@@ -1529,13 +1527,6 @@ popolazione civile.
 Consigliere di fiducia del regime;
 coinvolto nella repressione della
 popolazione civile.
-Uomo d’affari siriano e agente
-locale di varie società straniere; fa
-parte della cerchia di persone
-vicine a Maher Al-Assad, di cui
-gestisce una parte degli interessi
-finanziari ed economici, e finanzia
-in tal modo il regime.
 
 946.231.172.7
 
@@ -1547,6 +1538,13 @@ pseudonimi)
 Informazioni sull’identità (data e
 luogo di nascita, numero di
 passaporto/carta d’identità)
+
+19.
+
+Mohamed Hamcho
+
+Nato il 20.5.1966;
+passaporto n. 002954347
 
 20.
 
@@ -1592,6 +1590,17 @@ Qasem Soleimani
 (alias Qasim
 Soleimany)
 
+27.
+
+Funzione o motivi
+
+Uomo d’affari siriano e agente
+locale di varie società straniere; fa
+parte della cerchia di persone
+vicine a Maher Al-Assad, di cui
+gestisce una parte degli interessi
+finanziari ed economici, e finanzia
+in tal modo il regime.
 Nato il 21.1.1973 a
 Fratello di Rami Makhlouf e
 Damasco;
@@ -1636,31 +1645,10 @@ di attrezzature e sostegno per
 aiutare la repressione delle proteste
 in Siria da parte del regime siriano.
 
-27.
-
-28.
-
-Hossein Taeb (alias Nato nel 1963 a Teheran,
-Taeb, Hassan; alias Iran.
-Taeb, Hosein; alias
-Taeb, Hossein; alias
-Taeb, Hussayn;
-alias Hojjatoleslam
-Hossein Ta’eb)
-
-Funzione o motivi
-
 Maggiore generale; comandante
 generale del Corpo delle Guardie
 rivoluzionarie iraniane (IRGC) –
 Qods. coinvolto nella fornitura di
-attrezzature e sostegno per aiutare
-la repressione delle proteste in
-Siria da parte del regime siriano.
-Vicecomandante per i servizi
-d’informazione del Corpo delle
-Guardie rivoluzionarie iraniane,
-coinvolto nella fornitura di
 attrezzature e sostegno per aiutare
 la repressione delle proteste in
 Siria da parte del regime siriano.
@@ -1672,17 +1660,25 @@ Siria da parte del regime siriano.
 Nome (ed eventuali
 pseudonimi)
 
+28.
+
+29.
+30.
+
 Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
 passaporto/carta d’identità)
 
-29.
-
+Hossein Taeb (alias Nato nel 1963 a Teheran,
+Taeb, Hassan; alias Iran.
+Taeb, Hosein; alias
+Taeb, Hossein; alias
+Taeb, Hussayn;
+alias Hojjatoleslam
+Hossein Ta’eb)
 Khalid Qaddur
-
-30.
 
 31.
 
@@ -1726,14 +1722,17 @@ Hayel Al-Assad
 
 Ali Al-Salim
 
-38.
-
-Nizar Al-Assad
-
 28
 
 Funzione o motivi
 
+Vicecomandante per i servizi
+d’informazione del Corpo delle
+Guardie rivoluzionarie iraniane,
+coinvolto nella fornitura di
+attrezzature e sostegno per aiutare
+la repressione delle proteste in
+Siria da parte del regime siriano.
 Socio d’affari di Mahir Al-Assad;
 fonte di finanziamenti per il
 regime.
@@ -1776,12 +1775,6 @@ del ministero della difesa siriano,
 punto d’ingresso per tutti gli
 acquisti di armi dell’esercito
 siriano.
-Cugino di Bashar Al-Assad; ex
-dirigente della società «Nizar
-Oilfield Supplies»; vicino agli alti
-funzionari del governo;
-finanziamento della milizia
-Shabiha nella regione di Latakia.
 
 946.231.172.7
 
@@ -1789,6 +1782,10 @@ Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
+
+38.
+
+Nizar Al-Assad
 
 39.
 
@@ -1817,10 +1814,6 @@ Ali Douba
 
 Nawful Al-Husayn
 
-45.
-
-Husam Sukkar
-
 Informazioni sull’identità (data e
 luogo di nascita, numero di
 passaporto/carta d’identità)
@@ -1829,6 +1822,12 @@ Nato nel 1935 ad Aleppo.
 
 Funzione o motivi
 
+Cugino di Bashar Al-Assad; ex
+dirigente della società «Nizar
+Oilfield Supplies»; vicino agli alti
+funzionari del governo;
+finanziamento della milizia
+Shabiha nella regione di Latakia.
 Brigadiere generale; capo
 dell’intelligence militare siriana
 (SMI) dipartimento 293 (affari
@@ -1871,13 +1870,6 @@ direttamente coinvolto nella
 repressione e nelle violenze
 perpetrate contro la popolazione
 civile nella provincia di Idlib.
-Brigadiere generale; consigliere
-del presidente per quanto riguarda
-la sicurezza; consigliere del
-presidente per quanto riguarda la
-repressione e le violenze perpetrate
-contro la popolazione civile dai
-servizi si sicurezza.
 
 29
 
@@ -1885,6 +1877,10 @@ servizi si sicurezza.
 
 Nome (ed eventuali
 pseudonimi)
+
+45.
+
+Husam Sukkar
 
 46.
 
@@ -1925,6 +1921,13 @@ Nato a Latakia.
 
 Funzione o motivi
 
+Brigadiere generale; consigliere
+del presidente per quanto riguarda
+la sicurezza; consigliere del
+presidente per quanto riguarda la
+repressione e le violenze perpetrate
+contro la popolazione civile dai
+servizi si sicurezza.
 Brigadiere generale; capo
 dipartimento dell’intelligence
 militare siriana (SMI) a Homs;
@@ -2828,6 +2831,13 @@ passaporto/carta d’identità)
 
 128. Youssef Klizli
 
+129. Bouthaina Shaaban
+(alias Buthaina
+Shaaban)
+
+Nata nel 1953 a Homs,
+Siria
+
 Funzione o motivi
 
 Assistente di Salim Altoun. Fornisce sostegno finanziario al regime.
@@ -2836,6 +2846,9 @@ l’Altoun Group, per l’esportazione
 di petrolio siriano insieme
 all’impresa Sytrol, fonte di entrate
 per il regime.
+Consigliere politico e per i media
+del presidente dal luglio 2008, in
+quanto tale associata alla repressione violenta contro la popolazione.
 
 B. Imprese e organizzazioni
 Nome
@@ -2877,13 +2890,8 @@ repressione
 Direzione delle
 informazioni
 militari
-Direzione delle
-informazioni
-dell’aeronautica
-militare
 
 7.
-8.
 
 Indirizzo
 
@@ -2918,7 +2926,6 @@ finanziamenti per il regime.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
-Servizio dello Stato siriano direttamente coinvolto nella repressione.
 
 39
 
@@ -2926,10 +2933,16 @@ Servizio dello Stato siriano direttamente coinvolto nella repressione.
 
 Nome
 
+8.
+
 9.
 
 Indirizzo
 
+Direzione delle
+informazioni
+dell’aeronautica
+militare
 Forza Qods
 dell’IRGC (altrimenti detta: Forza
 Quds)
@@ -2954,6 +2967,10 @@ Company)
 40
 
 Commercio con l'estero
+
+Motivi
+
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
 
 Filiale della Holding
 Cham, Sehanya daraa
@@ -2994,8 +3011,6 @@ Indirizzo: Daa’ra
 Highway, Damasco, Siria;
 Tel.: +963 11 6858111;
 Cell.: +963 933 240231
-
-Motivi
 
 La forza Qods (o Quds) è un
 braccio speciale del corpo delle
@@ -3332,8 +3347,6 @@ prodotti petroliferi)
 
 tion of Tobacco
 
-42. Altoun Group
-
 Commercio con l'estero
 
 Indirizzo
@@ -3371,6 +3384,8 @@ sostegno finanziario al regime.
 
 Salhieh Street 616,
 Damasco, Siria
+
+42. Altoun Group
 
 Joint venture della GPC. Fornisce
 sostegno finanziario al regime.
@@ -3412,22 +3427,335 @@ Bank of Syria)
 al Maghrebeh square,
 Damasco,
 P.O.B. 2254
+44. Ministero della
+difesa
 
 44
 
-Provvedimenti nei confronti della Siria
+Umayyad Square,
+Damasco;
+Tel.: +963 11 7770700
+
+Ramo del governo siriano direttamente coinvolto nella repressione.
 
 946.231.172.7
-Allegato 8
-(art. 9)
 
-Beni di lusso
-Il presente allegato non contiene attualmente alcuna iscrizione.
+Provvedimenti nei confronti della Siria
+
+Nome
+
+45. Ministero
+dell’interno
+
+Indirizzo
+
+Motivi
+
+Indirizzo: Merjeh Square,
+Damasco;
+Tel.: +963 11 2219400,
++963 11 2219401,
++963 11 2220220,
++963 11 2210404
+
+Ramo del governo siriano direttamente coinvolto nella repressione.
+
+46. Syrian National
+Security Bureau
+(Ufficio per la
+sicurezza nazionale
+siriana)
+
+Ramo del governo siriano e componente del partito siriano Baath.
+Direttamente coinvolto nella
+repressione. Ha ordinato alle forze
+di sicurezza siriane di usare estrema durezza nei confronti dei
+manifestanti.
+47. Syria International
+Syria International Islamic La SIIB ha offerto copertura alla
+Islamic Bank (SIIB) Bank Building, Main
+Commercial Bank of Syria, con(alias Syrian InterHighway Road, Al Mazzeh sentendo a tale banca di eludere le
+national Islamic
+Area, P.O. Box 35494,
+sanzioni.
+Bank; alias SIIB)
+Damasco, Siria
+Oltre a lavorare con la Commercial
+Indirizzo alternativo: P.O. Bank of Syria per eludere le
+Box 35494, Mezza’h
+sanzioni, nel 2012 la SIIB ha
+Vellat Sharqia’h, accanto
+agevolato una serie di ingenti
+al Consolato dell’Arabia
+pagamenti per la Syrian Lebanese
+Saudita, Damasco, Siria
+Commercial Bank, un altro istituto
+soggetto alle sanzioni.
+Così facendo la SIIB ha contribuito
+a fornire sostegno finanziario al
+regime siriano.
+48. General OrganiAl Oumaween Square,
+Agenzia statale che dipende dal
+sation of Radio and P.O. Box 250, Damasco,
+ministero dell’informazione siriano
+TV
+Siria;
+e come tale ne sostiene e promuove
+(alias Syrian Direc- Tel.: +963 11 2234930
+la politica d’informazione. È
+torate General of
+responsabile della gestione delle
+Radio & Television
+emittenti televisive siriane di
+Est; alias General
+proprietà statale, due terrestri e una
+Radio and Televisisatellitare, nonché delle stazioni
+on Corporation;
+radio pubbliche. La GORT ha
+alias Radio and
+istigato alla violenza contro la
+Television Corporapopolazione civile in Siria ed è
+tion; alias GORT)
+usata dal regime di Assad come
+strumento di propaganda e di
+disinformazione.
+49. Syrian Company for Banias Industrial Area,
+Società petrolifera statale siriana.
+Oil Transport (alias Latakia Entrance Way,
+Fornisce sostegno finanziario al
+Syrian Crude Oil
+P.O. Box 13, Banias, Siria; regime.
+Transportation
+sito web:
+Company; alias
+www.scot-syria.com;
+«SCOT»; alias
+e-mail;
+«SCOTRACO»
+scot50@scs-net.org
 
 45
 
 946.231.172.7
 
+Commercio con l'estero
+
+Allegato 820
+(art. 9)
+
+Beni di lusso
+Voce di tariffa
+doganale:
+
+Designazione delle merci
+
+0101 21 00
+ex 1604 31 00,
+ex 1604 32 00
+2003 90 10
+ex 2204 21 bis
+ex 2204 29,
+ex 2208, ex 2205
+ex 2402 10 00
+ex 3303 00 10,
+ex 3303 00 90,
+ex 3304,
+ex 3307,
+ex 3401
+ex 4201 00 00,
+ex. 4202,
+ex. 4205 00 90
+ex 4203, ex 4303,
+ex 61, ex 62,
+ex 6401, ex 6402,
+ex 6403, ex 6404,
+ex 6405, ex 6504,
+ex 6605 00,
+ex 6506 99,
+ex 6601 91 00
+ex 6601 99,,
+ex 6602 00 00
+7101, 7102, 7103,
+7104 20, 7104 90,
+7105, 7106, 7107,
+7108, 7109, 7110,
+7111, 7113, 7114,
+7115, 7116
+ex 4907 00,
+7118 10,
+ex 7118 90
+7114, ex 7115,
+ex 8214, ex 8215,
+ex 9370
+
+Cavalli di razza pura
+Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i
+prezzi di vendita sono superiori a 25 CHF per 100 grammi
+Tartufi
+Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
+prezzo di vendita è superiore a 65 CHF per litro
+
+20
+
 46
+
+Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
+Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a
+90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il
+trucco, il cui prezzo unitario di vendita è superiore a 90 CHF ciascuno
+Pelletteria, selleria, articoli da viaggio, borsette e articoli simili, il cui
+prezzo unitario di vendita è superiore a 250 CHF
+Indumenti, accessori di abbigliamento e calzature, il cui prezzo unitario
+di vendita è superiore a 750 CHF
+
+Perle, pietre preziose e semipreziose, articoli di perle, di gioielleria o di
+oreficeria
+
+Monete e banconote non aventi corso legale
+Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli
+preziosi
+
+Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal 18 lug.
+2012 (RU 2012 4061).
+
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
+
+Voce di tariffa
+doganale:
+
+Designazione delle merci
+
+6911 10 00,
+ex 6912 00 30,
+ex 6912 00 50
+
+Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
+unitario di vendita è superiore a 600 CHF
+
+ex 7009 91 00,
+ex 7009 92 00,
+ex 7010,
+ex 7013 22,
+ex 7013 33,
+ex 7013 41,
+ex 7013 91,
+ex 7018 10,
+ex 7018 90,
+ex 7020 00 80,
+ex 9405 10 50,
+ex 9405 20 50,
+ex 9405 50,
+ex 9405 91
+ex 8603,
+ex 8605 00 00,
+ex 8702,
+ex 8703, ex 8711,
+ex 8712 00,
+ex 8716 10,
+ex 8716 40 00,
+ex 8716 80 00,
+ex 8716 90,
+ex 8801 00,
+ex 8802 11 00,
+ex 8802 12 00,
+ex 8802 20 00,
+ex 8802 30 00,
+ex 8802 40 00,
+ex 8805 10,
+ex 8901 10,
+ex 8903
+ex 9101, ex 9102,
+ex 9103, ex 9104,
+ex 9105, ex 9108,
+ex 9109, ex 9110,
+ex 9111, ex 9112,
+ex 9113, ex 9114
+
+Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a 250 CHF
+
+97
+
+Oggetti d’arte, da collezione o di antichità
+Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
+
+ex 4015 19 00,
+ex 4015 90 00,
+ex 6112 20 00,
+ex 6112 31,
+ex 6112 39,
+ex 6112 41,
+ex 6112 49,
+ex 6113 00,
+ex 6114,
+ex 6210 20 00,
+ex 6210 30 00,
+ex 6210 40 00,
+
+Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
+loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
+superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
+sono superiori a 20 000 CHF
+
+Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
+1000 CHF
+
+47
+
+946.231.172.7
+
+Voce di tariffa
+doganale:
+
+ex 6210 50 00,
+ex 6211 11 00,
+ex 6211 12 00,
+ex 6211 20,
+ex 6211 32 90,
+ex 6211 33 90,
+ex 6211 39 00,
+ex 6211 42 90,
+ex 6211 43 90,
+ex 6211 49 00,
+ex 6402 12,
+ex 6403 12 00,
+ex 6404 11 00,
+ex 6404 19 90,
+ex 9004 90,
+ex 9020,
+ex 9506 11,
+ex 9506 12,
+ex 9506 19 00,
+ex 9506 21 00,
+ex 9506 29 00,
+ex 9506 31 00,
+ex 9506 32 00,
+ex 9506 39,
+ex 9507
+ex 9504 20,
+ex 9504 30,
+ex 9504 40 00,
+ex 9504 90 80
+
+48
+
+Commercio con l'estero
+
+Designazione delle merci
+
+Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
+per casinò ed i giochi azionati da monete o banconote, se il prezzo
+unitario di vendita è superiore a 600 CHF
+
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
+
+49
+
+946.231.172.7
+
+50
 
 Commercio con l'estero
