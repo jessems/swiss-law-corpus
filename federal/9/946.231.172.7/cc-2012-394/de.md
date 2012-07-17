@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120609-de-pdf-a.pdf"
+version: "2012-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 9. Juni 2012)
+vom 8. Juni 2012 (Stand am 18. Juli 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -1276,7 +1276,7 @@ zur Wiedergewinnung von Edelmetallen verwendet werden.
 
 Massnahmen gegenüber Syrien
 
-Anhang 7
+Anhang 719
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -1316,34 +1316,24 @@ Atif) Najib
 
 5.
 
+6.
+
+19
+
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
-
-geboren am 19.2.1946
-in Damaskus;
-Diplomatenpass-Nr. 983
-
-6.
 
 Hafiz Makhluf
 (alias Hafez
 Makhlouf)
 
+geboren am 19.2.1946
+in Damaskus;
+Diplomatenpass-Nr. 983
+
 geboren am 2.4.1971
 in Damaskus;
 Diplomatenpass-Nr. 2246
-
-7.
-
-Muhammad Dib
-Zaytun (alias
-Mohammed Dib
-Zeitoun)
-
-geboren am 20.5.1951
-in Damaskus;
-Diplomatenpass-Nr.
-D 000 00 13 00
 
 Funktion bzw. Gründe
 
@@ -1372,20 +1362,38 @@ Präsident Bashar Al-Assad;
 Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
-Leiter der Direktion für politische
-Sicherheit; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
+
+Bereinigt gemäss Ziff. I Abs. 1 der V vom 16. Juli des EVD, in Kraft seit 18. Juli 2012
+(AS 2012 4061).
 
 25
 
 946.231.172.7
 
+Aussenhandel
+
 Name
 (und ggf. Aliasname)
 
-Aussenhandel
-
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+7.
+
+Muhammad Dib
+Zaytun (alias
+Mohammed Dib
+Zeitoun)
+
+geboren am 20.5.1951
+in Damaskus;
+Diplomatenpass-Nr.
+D 000 00 13 00
+
+Leiter der Direktion für politische
+Sicherheit; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
 
 8.
 
@@ -1466,8 +1474,6 @@ Diplomatenpass-Nr.
 0002250
 
 26
-
-Funktion bzw. Gründe
 
 Leiter der politischen Sicherheit in
 Banyas; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten in Baida.
@@ -2728,6 +2734,13 @@ Regime.
 
 128. Youssef Klizli
 
+129. Bouthaina Shaaban
+(alias Buthaina
+Shaaban)
+
+geboren 1953 in Homs,
+Syrien
+
 Assistent von Salim Altoun.
 Unterstützt das Regime finanziell.
 Helfer von Salim Altoun bei der
@@ -2737,6 +2750,10 @@ syrischen Öls mit dem in die Liste
 aufgenommenen Unternehmen
 Sytrol als Einnahmequelle für das
 Regime.
+Politische Beraterin und Medienberaterin des Präsidenten seit Juli
+2008 und in dieser Eigenschaft am
+gewaltsamen Vorgehen gegen die
+Bevölkerung beteiligt.
 
 B. Unternehmen und Organisationen
 Name
@@ -2757,17 +2774,6 @@ International
 Group)
 
 3.
-
-4.
-
-Military Housing
-Establishment
-(alias Milihouse)
-
-5.
-
-Direktion für
-politische Sicherheit
 
 Adresse
 
@@ -2795,26 +2801,22 @@ finanziert das Regime.
 Kontrolliert von Mohamed
 Hamcho; finanziert das Regime.
 
-Unternehmen für öffentliche
-Arbeiten, kontrolliert von Riyad
-Chaliche und dem Verteidigungsministerium; finanziert das
-Regime.
-Unmittelbar an der Repression
-beteiligte staatliche Stelle Syriens.
-
 39
 
 946.231.172.7
 
 Name
 
-6.
-7.
-8.
-9.
+4.
 
-Adresse
+Military Housing
+Establishment
+(alias Milihouse)
 
+5.
+
+Direktion für
+politische Sicherheit
 Direktion für
 allgemeinen Nachrichtendienst
 Direktion für
@@ -2824,6 +2826,11 @@ Nachrichtendienst
 der Luftwaffe
 Qods-Einheit des
 IRGC (alias QudsEinheit)
+
+6.
+7.
+8.
+9.
 
 10. Mada Transport
 
@@ -2835,14 +2842,20 @@ Group
 13. Addounia TV (alias
 Dounia TV)
 
-14. Cham Holding
-
 40
 
 Aussenhandel
 
+Adresse
+
 Gründe
 
+Unternehmen für öffentliche
+Arbeiten, kontrolliert von Riyad
+Chaliche und dem Verteidigungsministerium; finanziert das
+Regime.
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
 Unmittelbar an der Repression
@@ -2873,16 +2886,6 @@ Tel.: +963 11 5667274,
 Fax: +963 11 5667272;
 Website:
 http://www.addounia.tv
-Cham Holding, Building
-Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq,
-P.O Box 9525;
-Tel.: +963 11 9962,
-+963 11 66814000,
-+963 11 6731044;
-Fax: +963 11 673274;
-E-Mail:
-info@chamholding.sy
-www.chamholding.sy
 
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
@@ -2908,18 +2911,26 @@ unterstützt.
 Aufstachelung zur Gewalt gegen
 die Zivilbevölkerung in Syrien.
 
-Unter der Kontrolle von Rami
-Makhlouf; grösste Holdinggesellschaft Syriens, zieht Nutzen aus
-dem Regime und unterstützt es.
-
 946.231.172.7
 
 Massnahmen gegenüber Syrien
 
 Name
 
+14. Cham Holding
+
 Adresse
 
+Cham Holding, Building
+Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq,
+P.O Box 9525;
+Tel.: +963 11 9962,
++963 11 66814000,
++963 11 6731044;
+Fax: +963 11 673274;
+E-Mail:
+info@chamholding.sy
+www.chamholding.sy
 15. El-Tel Co. (alias El- Dair Ali Jordan Highway,
 Tel Middle East
 P.O. Box 13052, DamasCompany)
@@ -2959,26 +2970,12 @@ Fax: +963 11 23739719;
 E-Mail:
 info@syriatel.com.sy;
 Website: http://syriatel.sy/
-19. Commercial Bank
-Zweigstelle Damaskus,
-of Syria
-Postfach 2231, Moawiya
-St., Damaskus;
-Postfach 933, Yousef
-Azmeh Square, Damaskus;
-Zweigstelle Aleppo,
-Postfach 2, Kastel Hajjarin
-St., Aleppo;
-SWIFT/BIC CMSY
-SYDA;
-Alle Filialen weltweit;Website:
-http://cbs-bank.sy/Enindex.php;
-Tel.: +963 11 2218890;
-Fax: +963 11 2216975
-Geschäftsleitung:
-dir.cbs@mail.sy
 
 Gründe
+
+Unter der Kontrolle von Rami
+Makhlouf; grösste Holdinggesellschaft Syriens, zieht Nutzen aus
+dem Regime und unterstützt es.
 
 Herstellung und Lieferung von
 Kommunikations- und Fernleitungsmasten und anderer Ausrüstung für das syrische Militär.
@@ -2994,10 +2991,6 @@ finanziell: zahlt im Rahmen seines
 Lizenzvertrags 50 % seines
 Gewinns an die Regierung.
 
-Im staatlichen Eigentum stehende
-Bank, die das Regime finanziell
-unterstützt.
-
 41
 
 946.231.172.7
@@ -3008,31 +3001,45 @@ Aussenhandel
 
 Adresse
 
-Gründe
+19. Commercial Bank
+of Syria
 
-20. Cham Press TV
+Im staatlichen Eigentum stehende
+Bank, die das Regime finanziell
+unterstützt.
+
+20.
 
 Fernsehkanal, der sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
 Demonstranten beteiligt.
 
 21.
 
-Tageszeitung, die sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
-Demonstranten beteiligt.
-
 22.
 
 23.
 
 24.
-25.
-
-26.
-
-27.
 
 42
 
+Zweigstelle Damaskus,
+Postfach 2231, Moawiya
+St., Damaskus;
+Postfach 933, Yousef
+Azmeh Square, Damaskus;
+Zweigstelle Aleppo,
+Postfach 2, Kastel Hajjarin
+St., Aleppo;
+SWIFT/BIC CMSY
+SYDA;
+Alle Filialen weltweit;Website:
+http://cbs-bank.sy/Enindex.php;
+Tel.: +963 11 2218890;
+Fax: +963 11 2216975
+Geschäftsleitung:
+dir.cbs@mail.sy
+Cham Press TV
 Al Qudsi building, 2nd
 Floor, Baramkeh, Damaskus;
 Tel: +963 11 2260805;
@@ -3067,45 +3074,17 @@ Fax: +963 11 2725399
 Industrial Solutions Baghdad Street 5,
 PO Box 6394, Damaskus;
 Tel./Fax: +963 11 4471080
-Mechanical ConstPO Box 35202,
-ruction Factory
-Industrial Zone,
-(MCF)
-Al- Qadam Road,
-Damaskus
-Syronics – Syrian
-Kaboon Street, PO Box
-Arab Co. for Elect- 5966, Damaskus;
-ronic Industries
-Tel.: +963 11 5111352;
-Fax: +963 11 5110117
-Handasieh – OrgaPO Box 5966, Abou Bakr
-nization for EngiAl Seddeq Str., Damaskus,
-neering Industries
-PO Box 2849, Al Moutanabi Street, Damaskus,
-PO Box 21120, Baramkeh,
-Damaskus;
-Tel.: +963 11 2121816,
-+963 11 2121834,
-+963 11 2214650,
-+963 11 2212743,
-+963 11 5110117
 
+Gründe
+
+Tageszeitung, die sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
+Demonstranten beteiligt.
 Unterstützt die syrische Armee bei
 der Beschaffung von Ausrüstung,
 die unmittelbar zur Überwachung
 von Demonstranten und Repression
 gegen Demonstranten dient.
 
-Scheinfirma, die zur Beschaffung
-von sensibler Ausrüstung für das
-CERS dient.
-Scheinfirma, die zur Beschaffung
-von sensibler Ausrüstung für das
-CERS dient.
-Scheinfirma, die zur Beschaffung
-von sensibler Ausrüstung für das
-CERS dient.
 Scheinfirma, die zur Beschaffung
 von sensibler Ausrüstung für das
 CERS dient.
@@ -3119,18 +3098,51 @@ Massnahmen gegenüber Syrien
 
 Name
 
-Adresse
-
-Gründe
+25. Mechanical Construction Factory
+(MCF)
+26. Syronics – Syrian
+Arab Co. for Electronic Industries
+27. Handasieh – Organization for Engineering Industries
 
 28. Syria Trading Oil
 Company (Sytrol)
 
+29. General Petroleum
+Corporation (GPC)
+
+30. Al Furat Petroleum
+Company
+
+31. Industrial Bank
+
+Adresse
+
+Gründe
+
+PO Box 35202,
+Industrial Zone,
+Al- Qadam Road,
+Damaskus
+Kaboon Street, PO Box
+5966, Damaskus;
+Tel.: +963 11 5111352;
+Fax: +963 11 5110117
+PO Box 5966, Abou Bakr
+Al Seddeq Str., Damaskus,
+PO Box 2849, Al Moutanabi Street, Damaskus,
+PO Box 21120, Baramkeh,
+Damaskus;
+Tel.: +963 11 2121816,
++963 11 2121834,
++963 11 2214650,
++963 11 2212743,
++963 11 5110117
 Prime Minister Building,
 17 Street Nissan, Damaskus
 
-29. General Petroleum
-Corporation (GPC)
+Scheinfirma, die zur Beschaffung
+von sensibler Ausrüstung für das
+CERS dient.
 
 New Sham- Building of
 Syrian Oil Company,
@@ -3155,6 +3167,61 @@ Damaskus;
 Tel.: +963 11 222 8200,
 +963 11 222 7910;
 Fax: +963 11 222 8412
+
+Scheinfirma, die zur Beschaffung
+von sensibler Ausrüstung für das
+CERS dient.
+Scheinfirma, die zur Beschaffung
+von sensibler Ausrüstung für das
+CERS dient.
+
+Im staatlichen Eigentum stehendes
+Unternehmen mit Zuständigkeit für
+die gesamte Erdölausfuhr aus
+Syrien; unterstützt das Regime
+finanziell.
+Im staatlichen Eigentum stehendes
+Erdölunternehmen; unterstützt das
+Regime finanziell.
+
+Zu 50 % im Eigentum von GPC
+stehendes Joint Venture; unterstützt
+das Regime finanziell.
+
+Staatliche Bank; beteiligt sich an
+der Finanzierung des Regimes.
+
+43
+
+946.231.172.7
+
+Name
+
+32. Popular Credit
+Bank
+
+33. Saving Bank
+
+34. Agricultural Cooperative Bank
+
+35. Syrian Lebanese
+Commercial Bank
+
+36. Deir ez-Zur Petroleum Company
+
+37. Ebla Petroleum
+Company
+38. Dijla Petroleum
+Company
+
+44
+
+Aussenhandel
+
+Adresse
+
+Gründe
+
 Dar Al Muhanisen Building, 6th Floor, Maysaloun
 Street, Damaskus;
 Tel. +963 11 222 7604,
@@ -3174,75 +3241,6 @@ Tel.: +963 11 221 3462,
 Fax: +963 11 224 1261;
 Website:
 www.agrobank.org
-
-Im staatlichen Eigentum stehendes
-Unternehmen mit Zuständigkeit für
-die gesamte Erdölausfuhr aus
-Syrien; unterstützt das Regime
-finanziell.
-Im staatlichen Eigentum stehendes
-Erdölunternehmen; unterstützt das
-Regime finanziell.
-
-30. Al Furat Petroleum
-Company
-
-31. Industrial Bank
-
-32. Popular Credit
-Bank
-
-33. Saving Bank
-
-34. Agricultural Cooperative Bank
-
-Zu 50 % im Eigentum von GPC
-stehendes Joint Venture; unterstützt
-das Regime finanziell.
-
-Staatliche Bank; beteiligt sich an
-der Finanzierung des Regimes.
-
-Staatliche Bank; beteiligt sich an
-der Finanzierung des Regimes.
-
-Staatliche Bank; beteiligt sich an
-der Finanzierung des Regimes.
-
-Staatliche Bank; beteiligt sich an
-der Finanzierung des Regimes.
-
-43
-
-946.231.172.7
-
-Name
-
-Aussenhandel
-
-Adresse
-
-35. Syrian Lebanese
-Commercial Bank
-
-Tochtergesellschaft der Commercial Bank of Syria.; beteiligt sich
-an der Finanzierung des Regimes.
-
-36.
-
-Joint Venture von GPC; leistet
-finanzielle Unterstützung für das
-Regime.
-
-37.
-
-38.
-39.
-
-40.
-
-44
-
 Syrian Lebanese Commercial Bank Building, 6th
 Floor, Makdessi Street,
 Hamra, P.O. Box 11-8701,
@@ -3252,28 +3250,56 @@ Fax: +961 1 738228;
 +961 1 753215,
 +961 1 736629;
 Website: www.slcb.com.lb
-Deir ez-Zur PetroDar Al Saadi Building 1st,
-leum Company
+Dar Al Saadi Building 1st,
 5th, and 6th Floor, Zillat
 Street, Mazza Area, P.O.
 Box 9120, Damaskus;
 Tel.: +963 11 662 1175,
 +963 11 662 1400;
 Fax: +963 11 662 1848
-Ebla Petroleum
 Head Office Mazzeh Villat
-Company
 Ghabia, Dar Es Saada 16,
 P.O. Box 9120, Damaskus;
 Tel.: +963 11 669 1100
-Dijla Petroleum
 Building No. 653, 1st
-Company
 Floor, Daraa Highway,
 P.O. Box 81, Damaskus
-Syrian Petroleum
-Anschrift: Dummar
+
+Staatliche Bank; beteiligt sich an
+der Finanzierung des Regimes.
+
+Staatliche Bank; beteiligt sich an
+der Finanzierung des Regimes.
+
+Staatliche Bank; beteiligt sich an
+der Finanzierung des Regimes.
+
+Tochtergesellschaft der Commercial Bank of Syria.; beteiligt sich
+an der Finanzierung des Regimes.
+
+Joint Venture von GPC; leistet
+finanzielle Unterstützung für das
+Regime.
+
+Joint Venture von GPC; leistet
+finanzielle Unterstützung für das
+Regime.
+Joint Venture von GPC; leistet
+finanzielle Unterstützung für das
+Regime.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+
+Adresse
+
+39. Syrian Petroleum
 company
+
+Anschrift: Dummar
 Province, Expansion
 Square, Island 19 - Building 32, P.O. BOX: 2849
 oder 3378;
@@ -3286,7 +3312,7 @@ spccom1@scs-net.org oder
 spccom2@scs-net.org
 Website: www.spc.com.sy
 oder www.spc-sy.com
-Mahrukat Company Hauptsitz: Al Adawi st.,
+40. Mahrukat Company Hauptsitz: Al Adawi st.,
 (The Syrian ComPetroleum building,
 pany for the Storage Damaskus;
 and Distribution of Tel.: +963 11 44451348,
@@ -3296,39 +3322,30 @@ E-Mail:
 mahrukat@net.sy;
 Website:
 http://www. mahrukat.gov.sy/indexeng.php
+41. General Organisa- Salhieh Street 616,
 
-Gründe
-
-Joint Venture von GPC; leistet
-finanzielle Unterstützung für das
-Regime.
-Joint Venture von GPC; leistet
-finanzielle Unterstützung für das
-Regime.
-Staatliche Erdölgesellschaft.
-Unterstützt das syrische Regime
-finanziell.
-
-Staatliche Erdölgesellschaft.
-Unterstützt das syrische Regime
-finanziell.
-
-946.231.172.7
-
-Massnahmen gegenüber Syrien
-
-Name
-
-Adresse
-
-Gründe
-
-41. General Organisa-
-
-Salhieh Street 616,
-Damaskus, Syrien
+tion of Tobacco
 
 42. Altoun Group
+
+43. Zentralbank
+
+Syriens (Central
+Bank of Syria)
+
+44. Verteidigungsministerium
+
+Damaskus, Syrien
+
+Gründe
+
+Staatliche Erdölgesellschaft.
+Unterstützt das syrische Regime
+finanziell.
+
+Staatliche Erdölgesellschaft.
+Unterstützt das syrische Regime
+finanziell.
 
 Unterstützt das syrische Regime
 finanziell. Die Organisation steht
@@ -3361,24 +3378,333 @@ Postanschrift: Altjeda al für das Regime.
 Maghrebeh square,
 Damaskus,
 P.O.B. 2254
+Umayyad Square,
+Damaskus;
+Tel.: +963 11 7770700
 
-tion of Tobacco
-
-43. Zentralbank
-
-Syriens (Central
-Bank of Syria)
+Unmittelbar an der Repression
+beteiligtes Ressort der syrischen
+Regierung
 
 45
 
 946.231.172.7
 
+Name
+
+45. Innenministerium
+
 Aussenhandel
 
-Anhang 8
+Adresse
+
+Gründe
+
+Merjeh Square,
+Damaskus;
+Tel.: +963 11 2219400,
++963 11 2219401,
++963 11 2220220,
++963 11 2210404
+
+Unmittelbar an der Repression
+beteiligtes Ressort der syrischen
+Regierung
+
+46. Syrisches Büro für
+Nationale Sicherheit
+
+47. Syria International
+Islamic Bank (SIIB)
+(alias Syrian International Islamic
+Bank; alias SIIB)
+
+Sitz: Gebäude der Syria
+International Islamic bank,
+Main Highway Road, Al
+Mazzeh Area, P.O. Box
+35494, Damaskus, Syrien
+Zweitanschrift: P.O. Box
+35494, Mezza'h Vellat
+Sharqia'h, neben dem
+Konsulat Saudi-Arabiens,
+Damaskus, Syrien
+
+48. General Organisation of Radio and
+TV
+(alias Syrian Directorate General of
+Radio & Television
+Est; alias General
+Radio and Television Corporation;
+alias Radio and
+Television Corporation; alias GORT)
+
+Al Oumaween Square,
+P.O. Box 250, Damaskus,
+Syrien;
+Tel.: +963 11 2234930
+
+49. Syrian Company for
+Oil Transport
+(alias Syrian Crude
+Oil Transportation
+Company; alias
+«SCOT»; alias
+«SCOTRACO»)
+
+Banias Industrial Area,
+Latakia Entrance Way,
+Box 13, Banias, Syria;
+Website:
+www.scot-syria.com;
+E-Mail:
+scot50@scs-net.org
+
+46
+
+Ressort der syrischen Regierung
+und Organ der syrischen Baath
+Partei. Unmittelbar an der Repression beteiligt. Hat die syrischen
+Sicherheitskräfte angewiesen, mit
+äusserster Gewalt gegen die Demonstranten vorzugehen.
+SIIB agiert als Fassade für die
+Commercial Bank of Syria und
+ermöglicht dieser somit die Umgehung der Sanktionen.
+Neben ihrer Mitarbeit mit der
+Commercial Bank of Syria zur
+Umgehung von Sanktionen hat die
+SIIB 2012 mehrere Auszahlungen
+erheblicher Beiträge an eine andere
+bereits sanktionierte Handelsbank,
+die Syrian Lebanese Commercial
+Bank, erleichtert.
+Auf diese Weise hat die SIIB dazu
+beigetragen, das syrische Regime
+finanziell zu unterstützen.
+Staatliche Rundfunk- und Fernsehanstalt, die dem syrischen Ministerium für Information nachgeordnet
+ist und in dieser Funktion die
+Informationspolitik dieses Ministeriums unterstützt und fördert.
+Betreibt Syriens staatliche Fernsehsender (zwei Kabelsender und ein
+Satellitensender) sowie staatliche
+Rundfunksender. GORT hat zu
+Gewalt gegen die Zivilbevölkerung
+in Syrien aufgerufen und wird vom
+Assad-Regime als Propagandainstrument und zur Verbreitung von
+Desinformationen genutzt.
+Staatliche Ölgesellschaft Syriens.
+Leistet finanzielle Unterstützung
+für das Regime.
+
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+Anhang 820
 (Art. 9)
 
 Luxusgüter
-Dieser Anhang enthält gegenwärtig keine Einträge.
+Zolltarif-Nr.
 
-46
+Bezeichnung
+
+0101 21 00
+ex 1604 31 00,
+ex 1604 32 00
+2003 90 10
+ex 2204 21 bis
+ex 2204 29,
+ex 2208, ex 2205
+ex 2402 10 00
+
+Reinrassige Pferde
+Kaviar und Kaviarersatz; im Falle von Kaviarersatz: mit einem Verkaufspreis von mehr als Fr. 25.–/100 g
+Trüffel
+Wein, Branntwein und andere alkoholhaltige Getränke mit einem
+Verkaufspreis von mehr als Fr. 65.–/l
+
+ex 3303 00 10,
+ex 3303 00 90,
+ex 3304,
+ex 3307,
+ex 3401
+ex 4201 00 00,
+ex. 4202,
+ex. 4205 00 90
+ex 4203, ex 4303,
+ex 61, ex 62,
+ex 6401, ex 6402,
+ex 6403, ex 6404,
+ex 6405, ex 6504,
+ex 6605 00,
+ex 6506 99,
+ex 6601 91 00
+ex 6601 99,,
+ex 6602 00 00
+7101, 7102, 7103,
+7104 20, 7104 90,
+7105, 7106, 7107,
+7108, 7109, 7110,
+7111, 7113, 7114,
+7115, 7116
+ex 4907 00,
+7118 10,
+ex 7118 90
+7114, ex 7115,
+ex 8214, ex 8215,
+ex 9370
+
+20
+
+Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
+Fr. 15.–/Stück
+Parfum und Toilettenwasser mit einem Verkaufspreis von mehr als
+Fr. 90.–/50 ml und Kosmetikartikel, inkl. Schönheits- und Schminkprodukte, mit einem Verkaufspreis von mehr als Fr. 90.–/Stück
+Leder-, Sattler- und Reiseartikel, Handtaschen und ähnliche Artikel mit
+einem Verkaufspreis von mehr als Fr. 250.–/Stück
+Kleidungsstücke, Accessoires und Schuhe mit einem Verkaufspreis von
+mehr als Fr. 750.–/Stück bzw. Paar
+
+Perlen, Edel- und Schmucksteine, Artikel aus Perlen, Gold- und Silberschmiedewaren
+
+Münzen und Banknoten, ausgenommen gesetzliche Zahlungsmittel
+Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder
+plattierte Bestecke
+
+Fassung gemäss Ziff. I Abs. 2 der V des EVD vom 16. Juli 2012, in Kraft seit 18. Juli
+2012(AS 2012 4061).
+
+47
+
+946.231.172.7
+
+Aussenhandel
+
+Zolltarif-Nr.
+
+Bezeichnung
+
+6911 10 00,
+ex 6912 00 30,
+ex 6912 00 50
+
+Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
+
+ex 7009 91 00,
+ex 7009 92 00,
+ex 7010,
+ex 7013 22,
+ex 7013 33,
+ex 7013 41,
+ex 7013 91,
+ex 7018 10,
+ex 7018 90,
+ex 7020 00 80,
+ex 9405 10 50,
+ex 9405 20 50,
+ex 9405 50,
+ex 9405 91
+ex 8603,
+ex 8605 00 00,
+ex 8702,
+ex 8703, ex 8711,
+ex 8712 00,
+ex 8716 10,
+ex 8716 40 00,
+ex 8716 80 00,
+ex 8716 90,
+ex 8801 00,
+ex 8802 11 00,
+ex 8802 12 00,
+ex 8802 20 00,
+ex 8802 30 00,
+ex 8802 40 00,
+ex 8805 10,
+ex 8901 10,
+ex 8903
+ex 9101, ex 9102,
+ex 9103, ex 9104,
+ex 9105, ex 9108,
+ex 9109, ex 9110,
+ex 9111, ex 9112,
+ex 9113, ex 9114
+
+Glaswaren aus Bleikristall mit einem Verkaufspreis von mehr als
+Fr. 250.–/Stück
+
+97
+
+ex 4015 19 00,
+ex 4015 90 00,
+ex 6112 20 00,
+ex 6112 31,
+ex 6112 39,
+ex 6112 41,
+ex 6112 49,
+ex 6113 00,
+ex 6114,
+ex 6210 20 00,
+ex 6210 30 00,
+ex 6210 40 00,
+ex 6210 50 00,
+
+48
+
+Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
+Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von
+mehr als Fr. 30 000.–; im Falle gebrauchter Fahrzeuge: mit einem
+Verkaufspreis von mehr als Fr. 20 000.–
+
+Uhren und Teile davon mit einem Verkaufspreis von mehr als
+Fr. 1000.–/Stück
+
+Kunstgegenstände, Sammlungsstücke und Antiquitäten
+Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
+Verkaufspreis von mehr als Fr. 600.–/Stück
+
+Massnahmen gegenüber Syrien
+
+Zolltarif-Nr.
+
+ex 6211 11 00,
+ex 6211 12 00,
+ex 6211 20,
+ex 6211 32 90,
+ex 6211 33 90,
+ex 6211 39 00,
+ex 6211 42 90,
+ex 6211 43 90,
+ex 6211 49 00,
+ex 6402 12,
+ex 6403 12 00,
+ex 6404 11 00,
+ex 6404 19 90,
+ex 9004 90,
+ex 9020,
+ex 9506 11,
+ex 9506 12,
+ex 9506 19 00,
+ex 9506 21 00,
+ex 9506 29 00,
+ex 9506 31 00,
+ex 9506 32 00,
+ex 9506 39,
+ex 9507
+ex 9504 20,
+ex 9504 30,
+ex 9504 40 00,
+ex 9504 90 80
+
+946.231.172.7
+
+Bezeichnung
+
+Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen
+(z.B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten
+betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
+
+49
+
+946.231.172.7
+
+50
+
+Aussenhandel
