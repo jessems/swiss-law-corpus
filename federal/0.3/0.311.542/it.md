@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2011-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20110719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20110719-it-pdf-a.pdf"
+version: "2012-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20120724/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20120724-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 19 luglio 2011)
+(Stato 24 luglio 2012)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -522,7 +522,7 @@ Tratta di persone, in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
-Campo d'applicazione il 19 luglio 20116
+Campo d’applicazione il 24 luglio 20126
 Stati partecipanti
 
 Ratifica
@@ -551,6 +551,7 @@ Botswana
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Camerun
 Canada
@@ -567,7 +568,6 @@ Croazia
 Danimarcaa
 Dominicana, Repubblica
 Ecuador*
-Egitto
 
 21 agosto
 9 marzo
@@ -590,6 +590,7 @@ Egitto
 29 gennaio
 5 dicembre
 15 maggio
+24 maggio
 2 luglio
 6 febbraio
 13 maggio
@@ -606,7 +607,6 @@ Egitto
 30 settembre
 5 febbraio
 17 settembre
-5 marzo
 
 6
 
@@ -633,6 +633,7 @@ Entrata in vigore
 2004
 2001
 2002
+2012
 2007
 2006
 2002
@@ -649,7 +650,6 @@ Entrata in vigore
 2003
 2008
 2002
-2004
 
 25 dicembre
 8 aprile
@@ -672,6 +672,7 @@ Entrata in vigore
 28 febbraio
 25 dicembre
 25 dicembre
+23 giugno
 1° agosto
 8 marzo
 25 dicembre
@@ -688,7 +689,6 @@ Entrata in vigore
 25 dicembre
 6 marzo
 25 dicembre
-4 aprile
 
 2003
 2004
@@ -711,6 +711,7 @@ Entrata in vigore
 2004
 2003
 2003
+2012
 2007
 2006
 2003
@@ -727,11 +728,10 @@ Entrata in vigore
 2003
 2008
 2003
-2004
 
-RU 2006 5927, 2008 655, 2009 59 3869, 2010 787 e 2011 3577.
+RU 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577 e 2012 4145.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -746,9 +746,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Egitto
 El Salvador*
 Emirati Arabi Uniti*
 Estonia
+Etiopia*
 Filippine
 Finlandia
 Francia
@@ -787,12 +789,12 @@ Libano
 Liberia
 Libia
 Liechtenstein
-Lituania*
-Lussemburgo
 
+5 marzo
 18 marzo
 21 gennaio
 12 maggio
+22 giugno
 28 maggio
 7 settembre
 29 ottobre
@@ -831,16 +833,16 @@ Lussemburgo
 22 settembre
 24 settembre
 20 febbraio
-23 giugno
-20 aprile
 
 12
 
 Entrata in vigore
 
 2004
+2004
 2009 A
 2004
+2012 A
 2002
 2006
 2002
@@ -879,12 +881,12 @@ Entrata in vigore
 2004 A
 2004
 2008
-2003
-2009
 
+4 aprile
 17 aprile
 20 febbraio
 11 giugno
+22 luglio
 25 dicembre
 7 ottobre
 25 dicembre
@@ -923,12 +925,12 @@ Entrata in vigore
 22 ottobre
 24 ottobre
 21 marzo
-25 dicembre
-20 maggio
 
+2004
 2004
 2009
 2004
+2012
 2003
 2006
 2003
@@ -967,8 +969,6 @@ Entrata in vigore
 2004
 2004
 2008
-2003
-2009
 
 Tratta di persone, in particolare di donne e bambini. Prot. add.
 
@@ -983,6 +983,8 @@ successione (S)
 
 Entrata in vigore
 
+Lituania*
+Lussemburgo
 Macedonia
 Madagascar
 Malawi*
@@ -993,6 +995,7 @@ Marocco
 Mauritania
 Maurizio
 Messico
+Micronesia*
 Moldova*
 Monaco
 Mongolia
@@ -1000,6 +1003,7 @@ Montenegro
 Mozambico
 Myanmar*
 Namibia
+Nauru
 Nicaragua
 Niger
 Nigeria
@@ -1022,11 +1026,9 @@ Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
-Saint Vincent e Grenadine
-San Marino
-São Tomé e Príncipe
-Seicelle
 
+23 giugno
+20 aprile
 12 gennaio
 15 settembre
 17 marzo
@@ -1037,6 +1039,7 @@ Seicelle
 22 luglio
 24 settembre
 4 marzo
+2 novembre
 16 settembre
 5 giugno
 27 giugno
@@ -1044,6 +1047,7 @@ Seicelle
 20 settembre
 30 marzo
 16 agosto
+12 luglio
 12 ottobre
 30 settembre
 28 giugno
@@ -1053,6 +1057,8 @@ Seicelle
 27 luglio
 18 gennaio
 
+2003
+2009
 2005
 2005
 2005 A
@@ -1063,6 +1069,7 @@ Seicelle
 2005 A
 2003 A
 2003
+2011 A
 2005
 2001
 2008 A
@@ -1070,6 +1077,7 @@ Seicelle
 2006
 2004 A
 2002
+2012
 2004 A
 2004
 2001
@@ -1079,6 +1087,8 @@ Seicelle
 2005
 2007
 
+25 dicembre
+20 maggio
 11 febbraio
 15 ottobre
 16 aprile
@@ -1089,6 +1099,7 @@ Seicelle
 21 agosto
 25 dicembre
 25 dicembre
+2 dicembre
 16 ottobre
 25 dicembre
 27 luglio
@@ -1096,6 +1107,7 @@ Seicelle
 20 ottobre
 29 aprile
 25 dicembre
+11 agosto
 11 novembre
 30 ottobre
 25 dicembre
@@ -1105,6 +1117,8 @@ Seicelle
 26 agosto
 18 gennaio
 
+2003
+2009
 2005
 2005
 2005
@@ -1115,6 +1129,7 @@ Seicelle
 2005
 2003
 2003
+2011
 2005
 2003
 2008
@@ -1122,6 +1137,7 @@ Seicelle
 2006
 2004
 2003
+2012
 2004
 2004
 2003
@@ -1144,10 +1160,6 @@ Seicelle
 26 settembre
 26 maggio
 21 maggio
-29 ottobre
-20 luglio
-23 agosto
-22 giugno
 
 2010
 2004
@@ -1162,10 +1174,6 @@ Seicelle
 2003
 2004
 2004 A
-2010
-2010
-2006 A
-2004
 
 10 ottobre
 17 settembre
@@ -1180,10 +1188,6 @@ Seicelle
 25 dicembre
 25 giugno
 20 giugno
-28 novembre
-19 agosto
-22 settembre
-22 luglio
 
 2010
 2004
@@ -1197,10 +1201,6 @@ Seicelle
 2003
 2003
 2004
-2004
-2010
-2010
-2006
 2004
 
 13
@@ -1216,6 +1216,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Vincent e Grenadine
+San Marino
+São Tomé e Príncipe
+Seicelle
 Senegal
 Serbia
 Siria*
@@ -1241,8 +1245,13 @@ Unione Europea*
 Uruguay
 Uzbekistan*
 Venezuela
+Vietnam*
 Zambia
 
+29 ottobre
+20 luglio
+23 agosto
+22 giugno
 27 ottobre
 6 settembre
 8 aprile
@@ -1268,6 +1277,7 @@ Zambia
 4 marzo
 12 agosto
 13 maggio
+8 giugno
 24 aprile
 
 *
@@ -1280,6 +1290,10 @@ c
 
 Entrata in vigore
 
+2010
+2010
+2006 A
+2004
 2003
 2001
 2009
@@ -1305,8 +1319,13 @@ Entrata in vigore
 2005
 2008
 2002
+2012 A
 2005 A
 
+28 novembre
+19 agosto
+22 settembre
+22 luglio
 25 dicembre
 25 dicembre
 8 maggio
@@ -1332,8 +1351,13 @@ Entrata in vigore
 3 aprile
 11 settembre
 25 dicembre
+8 luglio
 24 maggio
 
+2010
+2010
+2006
+2004
 2003
 2003
 2009
@@ -1359,13 +1383,14 @@ Entrata in vigore
 2005
 2008
 2003
+2012
 2005
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non vale per la Groenlandia né per le Isole Faeröer.
 Il Prot. non vale per il Tokelau.
 Per il Regno in Europa.
