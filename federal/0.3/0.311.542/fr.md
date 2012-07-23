@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2011-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20110719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20110719-fr-pdf-a.pdf"
+version: "2012-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20120724/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20120724-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 19 juillet 2011)
+(Etat le 24 juillet 2011)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -108,14 +108,12 @@ le prélèvement d’organes;
 
 b)
 
-le consentement d’une victime de la traite des personnes à l’exploitation
-envisagée, telle qu’énoncée à l’al. a) du présent article, est indifférent lorsque l’un quelconque des moyens énoncés à l’al. a) a été utilisé;
+le consentement d’une victime de la traite des personnes à l’exploitation envisagée, telle qu’énoncée à l’al. a) du présent article, est indifférent lorsque
+l’un quelconque des moyens énoncés à l’al. a) a été utilisé;
 
 c)
 
-le recrutement, le transport, le transfert, l’hébergement ou l’accueil d’un
-enfant aux fins d’exploitation sont considérés comme une «traite des personnes» même s’ils ne font appel à aucun des moyens énoncés à l’al. a) du
-présent article;
+le recrutement, le transport, le transfert, l’hébergement ou l’accueil d’un enfant aux fins d’exploitation sont considérés comme une «traite des personnes» même s’ils ne font appel à aucun des moyens énoncés à l’al. a) du présent article;
 
 d)
 
@@ -343,9 +341,8 @@ par des transporteurs commerciaux pour la commission des infractions établies
 conformément à l’art. 5 du présent Protocole.
 3. Lorsqu’il y a lieu, et sans préjudice des conventions internationales applicables,
 ces mesures consistent notamment à prévoir l’obligation pour les transporteurs
-commerciaux, y compris toute compagnie de transport ou tout propriétaire ou
-exploitant d’un quelconque moyen de transport, de vérifier que tous les passagers
-sont en possession des documents de voyage requis pour l’entrée dans l’Etat d’accueil.
+commerciaux, y compris toute compagnie de transport ou tout propriétaire ou exploitant d’un quelconque moyen de transport, de vérifier que tous les passagers sont
+en possession des documents de voyage requis pour l’entrée dans l’Etat d’accueil.
 
 6
 
@@ -368,8 +365,7 @@ Chaque Etat partie prend les mesures nécessaires, selon les moyens disponibles:
 a)
 
 pour faire en sorte que les documents de voyage ou d’identité qu’il délivre
-soient d’une qualité telle qu’on ne puisse facilement en faire un usage
-impropre et les falsifier ou les modifier, les reproduire ou les délivrer illicitement; et
+soient d’une qualité telle qu’on ne puisse facilement en faire un usage impropre et les falsifier ou les modifier, les reproduire ou les délivrer illicitement; et
 
 b)
 
@@ -542,7 +538,7 @@ Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
-Champ d’application le 19 juillet 20115
+Champ d’application le 24 juillet 20125
 Etats parties
 
 Ratification
@@ -573,6 +569,7 @@ Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Cameroun
 Canada
@@ -587,7 +584,6 @@ Costa Rica
 Croatie
 Danemark a
 Djibouti
-Egypte
 
 20 février
 21 août
@@ -612,6 +608,7 @@ Egypte
 29 janvier
 5 décembre
 15 mai
+24 mai
 2 juillet
 6 février
 13 mai
@@ -626,7 +623,6 @@ Egypte
 24 janvier
 30 septembre
 20 avril
-5 mars
 
 5
 
@@ -655,6 +651,7 @@ Entrée en vigueur
 2004
 2001
 2002
+2012
 2007
 2006
 2002
@@ -669,7 +666,6 @@ Entrée en vigueur
 2003
 2003
 2005 A
-2004
 
 21 mars
 25 décembre
@@ -694,6 +690,7 @@ Entrée en vigueur
 28 février
 25 décembre
 25 décembre
+23 juin
 1er août
 8 mars
 25 décembre
@@ -708,7 +705,6 @@ Entrée en vigueur
 25 décembre
 25 décembre
 20 mai
-4 avril
 
 2004
 2003
@@ -733,6 +729,7 @@ Entrée en vigueur
 2004
 2003
 2003
+2012
 2007
 2006
 2003
@@ -747,11 +744,10 @@ Entrée en vigueur
 2003
 2003
 2005
-2004
 
-RO 2006 5927, 2008 655, 2009 59 3869, 2010 787 et 2011 3577.
+RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577 et 2012 4145.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -766,12 +762,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Egypte
 El Salvador*
 Emirats arabes unis*
 Equateur*
 Espagne
 Estonie
 Etats-Unis*
+Ethiopie*
 Finlande
 France
 Gabon
@@ -807,15 +805,15 @@ Lettonie
 Liban
 Libéria
 Libye
-Liechtenstein
-Lituanie*
 
+5 mars
 18 mars
 21 janvier
 17 septembre
 1er mars
 12 mai
 3 novembre
+22 juin
 7 septembre
 29 octobre
 22 septembre
@@ -851,19 +849,19 @@ Lituanie*
 5 octobre
 22 septembre
 24 septembre
-20 février
-23 juin
 
 12
 
 Entrée en vigueur
 
 2004
+2004
 2009 A
 2002
 2002
 2004
 2005
+2012 A
 2006
 2002
 2010 A
@@ -899,15 +897,15 @@ Entrée en vigueur
 2005
 2004 A
 2004
-2008
-2003
 
+4 avril
 17 avril
 20 février
 25 décembre
 25 décembre
 11 juin
 3 décembre
+22 juillet
 7 octobre
 25 décembre
 22 octobre
@@ -943,15 +941,15 @@ Entrée en vigueur
 4 novembre
 22 octobre
 24 octobre
-21 mars
-25 décembre
 
 2004
+2004
 2009
 2003
 2003
 2004
 2005
+2012
 2006
 2003
 2010
@@ -987,8 +985,6 @@ Entrée en vigueur
 2005
 2004
 2004
-2008
-2003
 
 Prévention, répression et punition de la traite des personnes. Prot. add.
 
@@ -1003,6 +999,8 @@ succession (S)
 
 Entrée en vigueur
 
+Liechtenstein
+Lituanie*
 Luxembourg
 Macédoine
 Madagascar
@@ -1014,6 +1012,7 @@ Maroc
 Maurice
 Mauritanie
 Mexique
+Micronésie*
 Moldova*
 Monaco
 Mongolie
@@ -1021,6 +1020,7 @@ Monténégro
 Mozambique
 Myanmar*
 Namibie
+Nauru
 Nicaragua
 Niger
 Nigéria
@@ -1042,11 +1042,9 @@ Qatar*
 République centrafricaine
 République dominicaine
 Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Saint-Kitts-et-Nevis
 
+20 février
+23 juin
 20 avril
 12 janvier
 15 septembre
@@ -1058,6 +1056,7 @@ Saint-Kitts-et-Nevis
 24 septembre
 22 juillet
 4 mars
+2 novembre
 16 septembre
 5 juin
 27 juin
@@ -1065,6 +1064,7 @@ Saint-Kitts-et-Nevis
 20 septembre
 30 mars
 16 août
+12 juillet
 12 octobre
 30 septembre
 28 juin
@@ -1077,6 +1077,8 @@ Saint-Kitts-et-Nevis
 27 juillet
 18 janvier
 
+2008
+2003
 2009
 2005
 2005
@@ -1088,6 +1090,7 @@ Saint-Kitts-et-Nevis
 2003 A
 2005 A
 2003
+2011 A
 2005
 2001
 2008 A
@@ -1095,6 +1098,7 @@ Saint-Kitts-et-Nevis
 2006
 2004 A
 2002
+2012
 2004 A
 2004
 2001
@@ -1107,6 +1111,8 @@ Saint-Kitts-et-Nevis
 2005
 2007
 
+21 mars
+25 décembre
 20 mai
 11 février
 15 octobre
@@ -1118,6 +1124,7 @@ Saint-Kitts-et-Nevis
 25 décembre
 21 août
 25 décembre
+2 décembre
 16 octobre
 25 décembre
 27 juillet
@@ -1125,6 +1132,7 @@ Saint-Kitts-et-Nevis
 20 octobre
 29 avril
 25 décembre
+11 août
 11 novembre
 30 octobre
 25 décembre
@@ -1137,6 +1145,8 @@ Saint-Kitts-et-Nevis
 26 août
 18 janvier
 
+2008
+2003
 2009
 2005
 2005
@@ -1148,6 +1158,7 @@ Saint-Kitts-et-Nevis
 2003
 2005
 2003
+2011
 2005
 2003
 2008
@@ -1155,6 +1166,7 @@ Saint-Kitts-et-Nevis
 2006
 2004
 2003
+2012
 2004
 2004
 2003
@@ -1176,10 +1188,6 @@ Saint-Kitts-et-Nevis
 6 octobre
 5 février
 4 décembre
-9 février
-26 mai
-26 septembre
-21 mai
 
 2010
 2002
@@ -1190,10 +1198,6 @@ Saint-Kitts-et-Nevis
 2006 A
 2008
 2002
-2006
-2004
-2003
-2004 A
 
 10 octobre
 25 décembre
@@ -1204,10 +1208,6 @@ Saint-Kitts-et-Nevis
 5 novembre
 6 mars
 25 décembre
-11 mars
-25 juin
-25 décembre
-20 juin
 
 2010
 2003
@@ -1218,10 +1218,6 @@ Saint-Kitts-et-Nevis
 2006
 2008
 2003
-2006
-2004
-2003
-2004
 
 13
 
@@ -1236,6 +1232,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Royaume-Uni
+Russie
+Rwanda
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
@@ -1257,12 +1257,17 @@ Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
-Union européenne*
 Ukraine
+Union européenne*
 Uruguay
 Venezuela
+Vietnam*
 Zambie
 
+9 février
+26 mai
+26 septembre
+21 mai
 20 juillet
 29 octobre
 23 août
@@ -1284,10 +1289,11 @@ Zambie
 14 juillet
 28 mars
 25 mars
-6 septembre
 21 mai
+6 septembre
 4 mars
 13 mai
+8 juin
 24 avril
 
 *
@@ -1300,6 +1306,10 @@ c
 
 Entrée en vigueur
 
+2006
+2004
+2003
+2004 A
 2010
 2010
 2006 A
@@ -1321,12 +1331,17 @@ Entrée en vigueur
 2003
 2005 A
 2003
-2006
 2004
+2006
 2005
 2002
+2012 A
 2005 A
 
+11 mars
+25 juin
+25 décembre
+20 juin
 19 août
 28 novembre
 22 septembre
@@ -1348,44 +1363,50 @@ Entrée en vigueur
 25 décembre
 27 avril
 25 décembre
-6 octobre
 20 juin
+6 octobre
 3 avril
 25 décembre
+8 juillet
 24 mai
 
-2010
-2010
-2006
-2003
-2003
-2004
-2004
-2004
-2004
-2006
-2007
-2009
-2003
-2006
-2009
-2009
-2009
-2007
-2003
-2005
-2003
-2006
-2004
-2005
-2003
-2005
-
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
+en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
 Le protocole ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
+
+2006
+2004
+2003
+2004
+2010
+2010
+2006
+2003
+2003
+2004
+2004
+2004
+2004
+2006
+2007
+2009
+2003
+2006
+2009
+2009
+2009
+2007
+2003
+2005
+2003
+2004
+2006
+2005
+2003
+2012
+2005
