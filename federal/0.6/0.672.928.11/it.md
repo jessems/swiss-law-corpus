@@ -4,12 +4,13 @@ sr: "0.672.928.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/316_316_316"
 title: "Convenzione del 12 febbraio 1980 tra la Confederazione Svizzera e la Repubblica di Corea per evitare le doppie imposizioni in materia di imposte sul reddito (con Protocollo e Acc. amichevole)"
 lang: "it"
-version: "2012-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/316_316_316/20120703/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-316_316_316-20120703-it-pdf-a.pdf"
+version: "2012-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/316_316_316/20120725/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-316_316_316-20120725-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.928.11
+
 Traduzione1
 
 Convenzione
@@ -60,8 +61,7 @@ Imposte
 (3) Le imposte attuali cui si applica la Convenzione sono in particolare:
 a)3 in Corea:
 l’imposta sul reddito, l’imposta sulle società, l’imposta locale sul reddito e
-l’imposta speciale per lo sviluppo rurale (qui di seguito indicate quali
-«imposta coreana»);
+l’imposta speciale per lo sviluppo rurale (qui di seguito indicate quali «imposta coreana»);
 b)
 
 in Svizzera:
@@ -110,8 +110,7 @@ l’imposta svizzera;
 
 e)
 
-il termine «persona» comprende le persone fisiche, le società e ogni altra
-associazione di persone;
+il termine «persona» comprende le persone fisiche, le società e ogni altra associazione di persone;
 
 f)
 
@@ -135,8 +134,7 @@ h)
 
 l’espressione «traffico internazionale» designa qualsiasi trasporto effettuato
 per mezzo di una nave o di un aeromobile esercitato da un’impresa di uno
-Stato contraente, ad eccezione del caso in cui la nave o l’aeromobile sia
-esercitato esclusivamente tra località situate nell’altro Stato contraente;
+Stato contraente, ad eccezione del caso in cui la nave o l’aeromobile sia esercitato esclusivamente tra località situate nell’altro Stato contraente;
 
 i)
 
@@ -278,9 +276,7 @@ altra attività di carattere preparatorio o ausiliario;
 f)
 
 una sede fissa di affari è utilizzata ai soli fini dell’esercizio cumulativo delle
-attività menzionate ai capoversi a) ad e), a condizione che l’insieme delle
-attività della sede fissa di affari risultante da questo cumulo mantenga un
-carattere preparatorio o ausiliario.
+attività menzionate ai capoversi a) ad e), a condizione che l’insieme delle attività della sede fissa di affari risultante da questo cumulo mantenga un carattere preparatorio o ausiliario.
 
 (6) Nonostante le disposizioni dei paragrafi 1 e 2, se una persona – diversa da un
 agente che goda di uno statuto indipendente, a cui si applica il paragrafo 7 – agisce
@@ -496,10 +492,7 @@ c)
 
 0.672.928.11
 
-gli interessi in relazione alla vendita a credito di un equipaggiamento
-industriale, commerciale o scientifico o in relazione alla vendita a credito di
-merci fornite da una ditta ad un’altra, sono imponibili soltanto nello Stato
-contraente in cui risiede la persona che riceve gli interessi, se questa è il
+gli interessi in relazione alla vendita a credito di un equipaggiamento industriale, commerciale o scientifico o in relazione alla vendita a credito di merci fornite da una ditta ad un’altra, sono imponibili soltanto nello Stato contraente in cui risiede la persona che riceve gli interessi, se questa è il
 beneficiario effettivo degli interessi.
 
 (4) Il termine «interessi», di cui al presente articolo, designa i redditi di prestiti
@@ -787,13 +780,10 @@ Svizzera con il reddito che soggiace all’imposta coreana complessiva;
 
 b)
 
-(oltre a un’imposta svizzera, per cui – in applicazione delle disposizioni
-della lettera (a) di questo paragrafo – può essere concesso un computo) in
-caso di dividendi, che vengono versati da una società residente in Svizzera a
-una società residente in Corea, che dispone di almeno il 10 per cento delle
-quote della società che paga i dividendi, viene computata l’imposta svizzera,
-dovuta dalla società che paga i dividendi in relazione agli utili con cui questi
-dividendi vengono pagati.
+(oltre a un’imposta svizzera, per cui – in applicazione delle disposizioni della lettera (a) di questo paragrafo – può essere concesso un computo) in caso
+di dividendi, che vengono versati da una società residente in Svizzera a una
+società residente in Corea, che dispone di almeno il 10 per cento delle quote
+della società che paga i dividendi, viene computata l’imposta svizzera, dovuta dalla società che paga i dividendi in relazione agli utili con cui questi dividendi vengono pagati.
 
 (2)23 Qualora un residente di Svizzera percepisce redditi che conformemente alle
 disposizioni della presente Convenzione sono imponibili in Corea, la Svizzera esenta
@@ -816,8 +806,7 @@ a)
 nel computo dell’imposta pagata in Corea, conformemente alle disposizioni
 degli articoli 10, 11 e 12 nell’imposta svizzera afferente ai redditi di questo
 residente; la somma così computata non può, tuttavia, eccedere la frazione
-dell’imposta svizzera calcolata prima del computo, corrispondente a tali
-elementi di reddito imponibili in Corea, o
+dell’imposta svizzera calcolata prima del computo, corrispondente a tali elementi di reddito imponibili in Corea, o
 
 Nuovo testo giusta l’art. XII del Prot. del 28 dic. 2010, approvato dall’AF il 16 mar. 2012,
 in vigore dal 25 lug. 2012 (RU 2012 4069 4067; FF 2011 6531).
@@ -915,7 +904,7 @@ riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del persegu
 penale oppure della decisione di ricorrere a rimedi giuridici inerenti a queste imposte
 o della vigilanza. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura giudiziaria
 pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno
-Stato contraente può utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere impiegate per tali altri fini secondo la legislazione di
+Stato contraente può utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere impiegate per tali altri fini secondo la legislazione di en-
 
 25
 
@@ -928,7 +917,8 @@ Imposte sul reddito. Conv. con la Repubblica di Corea
 
 0.672.928.11
 
-entrambi gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato l’impiego.
+trambi gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato
+l’impiego.
 (3) I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
 uno Stato contraente:
 a)
@@ -938,8 +928,7 @@ prassi amministrativa o a quelle dell’altro Stato contraente;
 
 b)
 
-di fornire informazioni che non possono essere ottenute in virtù della sua
-legislazione o nell’ambito della sua prassi amministrativa normale oppure di
+di fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua prassi amministrativa normale oppure di
 quelle dell’altro Stato contraente;
 
 c)
@@ -1013,8 +1002,7 @@ Denuncia
 La presente Convenzione rimarrà in vigore illimitatamente, ancorché ciascuno degli
 Stati contraenti possa denunciarla, al più tardi entro il 30 giugno di ogni anno civile
 dopo un periodo di cinque anni a decorrere dalla data dello scambio degli strumenti
-di ratifica, mediante un avviso scritto inviato all’altro Stato contraente per via
-diplomatica. In tal caso, la Convenzione cesserà d’essere applicabile:
+di ratifica, mediante un avviso scritto inviato all’altro Stato contraente per via diplomatica. In tal caso, la Convenzione cesserà d’essere applicabile:
 a)
 
 per quel che concerne l’imposta trattenuta alla fonte sulle somme pagate a
@@ -1061,6 +1049,7 @@ Chan Ho Song
 Imposte
 
 Protocollo29
+
 Il Consiglio federale svizzero
 e
 il Governo della Repubblica di Corea,
@@ -1092,17 +1081,10 @@ Stato richiesto:
 (i) il nome della persona o delle persone oggetto del controllo o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti l’identificazione di tali persone (indirizzo, data di nascita, stato civile o codice fiscale);
 (ii) il periodo oggetto della domanda;
 (iii) una descrizione delle informazioni ricercate, in particolare la forma in
-cui lo Stato richiedente desidera ricevere le informazioni dallo Stato
-richiesto;
+cui lo Stato richiedente desidera ricevere le informazioni dallo Stato richiesto;
 (iv) lo scopo fiscale per cui le informazioni sono state richieste;
 (v) il nome e, per quanto noto, l’indirizzo della persona per cui vi è motivo
 di ritenere che sia in possesso delle informazioni richieste.
-
-c)
-
-Resta inteso che l’assistenza amministrativa prevista all’articolo 25 non
-comprende alcun provvedimento finalizzato alla ricerca generalizzata e indiscriminata di informazioni («fishing expedition»). Sebbene la lettera b contenga importanti requisiti procedurali volti a impedire la «fishing expedition», i numeri (i)–(v) non devono essere interpretati in modo da ostacolare
-uno scambio effettivo di informazioni.
 
 Aggiornato dall’art. XIV del Prot. del 28 dic. 2010, approvato dall’AF il 16 mar. 2012, in
 vigore dal 25 lug. 2012 (RU 2012 4069 4067; FF 2011 6531).
@@ -1111,16 +1093,20 @@ Imposte sul reddito. Conv. con la Repubblica di Corea
 
 0.672.928.11
 
+c)
+
+Resta inteso che l’assistenza amministrativa prevista all’articolo 25 non
+comprende alcun provvedimento finalizzato alla ricerca generalizzata e indiscriminata di informazioni («fishing expedition»). Sebbene la lettera b contenga importanti requisiti procedurali volti a impedire la «fishing expedition», i numeri (i)–(v) non devono essere interpretati in modo da ostacolare
+uno scambio effettivo di informazioni.
+
 d)
 
 Resta inteso che, sulla base dell’articolo 25 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo
-o automatico. Gli Stati contraenti si attendono la fornitura reciproca delle
-informazioni necessarie all’esecuzione della presente Convenzione.
+o automatico. Gli Stati contraenti si attendono la fornitura reciproca delle informazioni necessarie all’esecuzione della presente Convenzione.
 
 e)
 
-Resta inteso che, prima della trasmissione delle informazioni allo Stato
-richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
+Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
 richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che queste disposizioni servono a garantire al
 contribuente una procedura regolare e non mirano a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
 
@@ -1165,8 +1151,7 @@ dopo tale data; e
 
 c)
 
-con riferimento all’articolo XIII del presente Protocollo, alle richieste di
-informazioni poste alla data dell’entrata in vigore del presente Protocollo o
+con riferimento all’articolo XIII del presente Protocollo, alle richieste di informazioni poste alla data dell’entrata in vigore del presente Protocollo o
 dopo tale data, che si riferiscono ad anni fiscali che iniziano al 1° gennaio
 dell’anno successivo alla firma del presente Protocollo o dopo tale data.
 
@@ -1191,8 +1176,8 @@ Le autorità competenti della Confederazione Svizzera e della Repubblica di Core
 hanno concluso il seguente Accordo amichevole relativo all’interpretazione della
 lettera b) del numero 2 del Protocollo (di seguito «il Protocollo») della Convenzione
 tra la Confederazione Svizzera e la Repubblica di Corea per evitare le doppie imposizioni in materi a di imposte sul reddito (di seguito «la Convenzione») firmata il
-12 febbraio 198033 a Berna, modificato dal Protocollo firmato il 28 dicembre 201034
-a Seul (di seguito «il Protocollo di modifica»).
+12 febbraio 1980 a Berna, modificato dal Protocollo firmato il 28 dicembre 201033 a
+Seul (di seguito «il Protocollo di modifica»).
 Alla lettera b) del numero 2 del Protocollo sono contenute le informazioni che
 l’autorità competente dello Stato richiedente deve fornire all’autorità competente
 dello Stato richiesto in caso di domanda di assistenza amministrativa ai sensi
@@ -1202,22 +1187,18 @@ civile o codice fiscale) nonché (v) il nome e, per quanto noto, l’indirizzo d
 Alla lettera c) è stabilito che, sebbene la lettera b) contenga importanti requisiti
 procedurali volti a impedire la «fishing expedition», essa non deve essere interpretata in modo da ostacolare uno scambio effettivo di informazioni.
 Pertanto, questi requisiti sono da interpretare in modo tale che sia possibile rispondere a una domanda di assistenza amministrativa se lo Stato richiedente, oltre alle
-informazioni da fornire secondo i sottoparagrafi (ii)–(iv) della lettera b) del
-numero 2 del Protocollo, fornisce anche le seguenti informazioni:
+informazioni da fornire secondo i sottoparagrafi (ii)–(iv) della lettera b) del numero 2 del Protocollo, fornisce anche le seguenti informazioni:
 a)
 
 31
 32
 33
-34
 
 identifica la persona oggetto del controllo o dell’inchiesta, fermo restando
-che questa identificazione può essere effettuata anche in altro modo che
-indicandone il nome e l’indirizzo; e
+che questa identificazione può essere effettuata anche in altro modo che indicandone il nome e l’indirizzo; e
 
 Traduzione dal testo originale inglese.
-RU 2012 4219.
-RS 0.672.928.11
+RU 2012 4219
 RU 2012 4069
 
 23
