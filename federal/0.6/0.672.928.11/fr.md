@@ -4,12 +4,13 @@ sr: "0.672.928.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/316_316_316"
 title: "Convention du 12 février 1980 entre la Suisse et la République de Corée en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot. et ac. amiable)"
 lang: "fr"
-version: "2012-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/316_316_316/20120703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-316_316_316-20120703-fr-pdf-a.pdf"
+version: "2012-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/316_316_316/20120725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-316_316_316-20120725-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.928.11
+
 Traduction1
 
 Convention
@@ -48,7 +49,7 @@ des salaires payés par les entreprises.
 3. Les impôts actuels auxquels s’applique la Convention sont notamment:
 a)3 en Corée:
 l’impôt sur le revenu, l’impôt sur les sociétés, l’impôt local sur le revenu et
-
+l’impôt spécial pour le développement rural (ci-après désignés «l’impôt coréen»);
 RO 1981 316; FF 1980 II 1523
 1
 Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande du
@@ -56,18 +57,15 @@ présent recueil.
 2
 RO 1981 315
 3
-Nouvelle teneur selon l’art. I du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16 mars
-2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. I du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
 1
 
 0.672.928.11
+b)
 
 Impôts
-
-l’impôt spécial pour le développement rural (ci-après désignés «l’impôt
-coréen»);
-b)
 
 en Suisse:
 les impôts fédéraux, cantonaux et communaux sur le revenu (revenu total,
@@ -129,8 +127,7 @@ l’autre Etat contractant;
 
 h)
 
-l’expression «trafic international» désigne tout transport effectué par un
-navire ou un aéronef exploité par une entreprise d’un Etat contractant, sauf
+l’expression «trafic international» désigne tout transport effectué par un navire ou un aéronef exploité par une entreprise d’un Etat contractant, sauf
 lorsque le navire ou l’aéronef n’est exploité qu’entre des points situés dans
 l’autre Etat contractant;
 
@@ -138,14 +135,14 @@ i)
 
 l’expression «autorité compétente» désigne:
 (i) en Corée: le Ministre des finances ou son représentant autorisé;
+(ii) en Suisse: le directeur de l’Administration fédérale des contributions ou
+son représentant autorisé;
 
 Impôts sur le revenu. Conv. avec la République de Corée
 
-0.672.928.11
-
-(ii) en Suisse: le directeur de l’Administration fédérale des contributions ou
-son représentant autorisé;
 j)
+
+0.672.928.11
 
 le terme «nationaux» désigne:
 (i) toutes les personnes physiques qui possèdent la nationalité d’un Etat
@@ -179,9 +176,7 @@ l’Etat avec lequel ses liens personnels et économiques sont les plus étroits
 b)
 
 si l’Etat où cette personne a le centre de ses intérêts vitaux ne peut pas être
-déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans
-aucun des Etats, elle est considérée comme un résident de l’Etat où elle
-séjourne de façon habituelle;
+déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats, elle est considérée comme un résident de l’Etat où elle séjourne de façon habituelle;
 
 c)
 
@@ -395,8 +390,7 @@ contractant, ou que
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
-au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
-entreprise de l’autre Etat contractant,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
 
 et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont
 pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
@@ -436,8 +430,8 @@ qui servent au paiement des dividendes.
 
 Introduit par l’art. III du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16 mars 2012
 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
-Nouvelle teneur selon l’art. IV du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. IV du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
 7
 
@@ -504,10 +498,10 @@ c)
 
 les intérêts payés en liaison avec la vente à crédit d’un équipement industriel, commercial ou scientifique, ou payés en liaison avec la vente à crédit
 
-Nouvelle teneur selon l’art. V du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
-Nouvelle teneur selon l’art. V du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. V du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. V du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
 Impôts sur le revenu. Conv. avec la République de Corée
 
@@ -555,10 +549,10 @@ cinématographiques, d’un brevet, d’une marque de fabrique ou de commerce, d
 9
 10
 
-Nouvelle teneur selon l’art. VI du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
-Nouvelle teneur selon l’art. VI du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. VI du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. VI du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
 9
 
@@ -670,8 +664,8 @@ le bénéficiaire séjourne dans l’autre Etat pendant une période ou des pér
 Anciennement par. 3
 Nouvelle expression selon l’art. VII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
 16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
-Nouvelle teneur selon l’art. VIII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765)
+Nouvelle teneur selon l’art. VIII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765)
 Introduit par l’art. VIII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16 mars 2012
 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
@@ -683,8 +677,7 @@ Impôts
 
 b)
 
-les rémunérations sont payées par un employeur ou pour le compte d’un
-employeur qui n’est pas un résident de l’autre Etat; et
+les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat; et
 
 c)
 
@@ -787,8 +780,8 @@ excédentaire du revenu reste imposable selon la législation de chaque Etat con
 
 Anciennement art. 18.
 Anciennement art. 19. Nouvelle teneur selon les art. IX et X du prot. du 28 déc. 2010,
-approuvé par l’Ass. féd. le 16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012
-4069 4067; FF 2011 6765).
+approuvé par l’Ass. féd. le 16 mars 2012 et en vigueur depuis le 25 juil. 2012
+(RO 2012 4069 4067; FF 2011 6765).
 Introduit par l’art. XI du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16 mars 2012
 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
@@ -811,8 +804,7 @@ l’impôt dû au titre des bénéfices qui servent au paiement des dividendes) 
 vertu de la législation suisse et conformément aux dispositions de la présente
 Convention, soit directement, soit par déduction, au titre de revenus de sources suisses est imputé sur l’impôt coréen dû au titre de ce revenu, mais pour
 un montant n’excédant pas la fraction de l’impôt coréen correspondant à la
-proportion existant entre ce revenu et le revenu total assujetti à l’impôt
-coréen;
+proportion existant entre ce revenu et le revenu total assujetti à l’impôt coréen;
 
 b)
 
@@ -850,10 +842,10 @@ b)
 en une réduction forfaitaire de l’impôt suisse, calculée selon des normes préétablies, qui tienne compte des principes généraux de dégrèvement énoncés à
 l’al. a) ci-dessus; ou
 
-Nouvelle teneur selon l’art. XII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
-Nouvelle teneur selon l’art. XII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16
-mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. XII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Nouvelle teneur selon l’art. XII du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
 Impôts sur le revenu. Conv. avec la République de Corée
 
@@ -902,8 +894,8 @@ l’art. 2, aux impôts de toute nature ou dénomination.
 24
 
 Anciennement par. 5. L'ancien par 4 est abrogé par l’art. XII du prot. du 28 déc. 2010,
-approuvé par l’Ass. féd. le 16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012
-4069 4067; FF 2011 6765).
+approuvé par l’Ass. féd. le 16 mars 2012 et en vigueur depuis le 25 juil. 2012
+(RO 2012 4069 4067; FF 2011 6765).
 
 15
 
@@ -1065,9 +1057,6 @@ est donné.
 
 En foi de quoi les soussignés, dûment autorisés à cet effet par leurs Gouvernements
 respectifs, ont signé la présente Convention.
-Fait à Berne le 12 février 1980 en deux exemplaires, en langues allemande, coréenne
-et anglaise, chaque texte faisant également foi; en cas d’interprétation différente des
-textes allemand et coréen, le texte anglais fera foi.
 
 27
 28
@@ -1080,6 +1069,10 @@ Anciennement art. 27.
 Impôts sur le revenu. Conv. avec la République de Corée
 
 0.672.928.11
+
+Fait à Berne le 12 février 1980 en deux exemplaires, en langues allemande, coréenne
+et anglaise, chaque texte faisant également foi; en cas d’interprétation différente des
+textes allemand et coréen, le texte anglais fera foi.
 
 Pour le
 Conseil fédéral suisse:
@@ -1111,8 +1104,7 @@ Si, à tout moment après la signature du présent Protocole, la Corée devait i
 dans une convention contre les doubles impositions une disposition relative à
 l’arbitrage, alors la Corée informera la Suisse par écrit et entamera des négociations
 avec la Suisse en vue d’inclure une disposition relative à l’arbitrage dans la présente
-Convention en vue d’éviter les doubles impositions en matière d’impôt sur le
-revenu.
+Convention en vue d’éviter les doubles impositions en matière d’impôt sur le revenu.
 2. Ad art. 25:
 
 29
@@ -1126,9 +1118,7 @@ présenter la demande de renseignements.
 
 b)
 
-Il est entendu que les autorités fiscales de l’Etat requérant fournissent les
-informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles
-présentent une demande de renseignements selon l’art. 25 de la Convention:
+Il est entendu que les autorités fiscales de l’Etat requérant fournissent les informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles présentent une demande de renseignements selon l’art. 25 de la Convention:
 (i) le nom de la ou des personnes visées par le contrôle ou l’enquête et, si
 disponibles, les autres éléments qui facilitent l’identification de cette ou
 de ces personnes tels que l’adresse, la date de naissance, l’état-civil ou
@@ -1146,8 +1136,8 @@ Il est entendu que la demande d’assistance administrative prévue à l’art. 
 ne comprend pas les mesures visant à la simple obtention de preuves («pêche
 aux renseignements»). Alors que l’al. b) pose des exigences de procédure
 
-Mise à jour par l’art. XIV du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le 16 mars
-2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
+Mise à jour par l’art. XIV du prot. du 28 déc. 2010, approuvé par l’Ass. féd. le
+16 mars 2012 et en vigueur depuis le 25 juil. 2012 (RO 2012 4069 4067; FF 2011 6765).
 
 Impôts sur le revenu. Conv. avec la République de Corée
 
@@ -1234,8 +1224,8 @@ Les autorités compétentes de la Suisse et de la République de Corée ont conc
 présent accord amiable concernant l’interprétation du par. 2, al. b, du protocole
 (ci-après désigné par «protocole») de la Convention entre la Suisse et la République
 de Corée en vue d’éviter les doubles impositions en matière d’impôts sur le revenu
-(ci-après désignée par «Convention»), signée le 12 février 198033 à Berne, dans sa
-version conforme au protocole signé le 28 décembre 2010 à Séoul34 (ci-après désigné par «protocole de modification»).
+(ci-après désignée par «Convention»), signée le 12 février 1980 à Berne, dans sa
+version conforme au protocole signé le 28 décembre 2010 à Séoul33 (ci-après désigné par «protocole de modification»).
 Le par. 2, al. b, du protocole précise les éléments que les autorités compétentes de
 l’Etat requérant doivent donner à l’autorité compétente de l’Etat requis lorsqu’une
 demande de renseignements selon l’art. 25 de la Convention est déposée. Selon cette
@@ -1263,14 +1253,13 @@ indique, dans la mesure où ils sont connus, le nom et l’adresse du détenteur
 présumé des renseignements;
 
 à moins qu’il ne s’agisse de «pêche aux renseignements».
+
 31
 32
 33
-34
 
 Traduction du texte original anglais.
 RO 2012 4219
-RS 0.672.928.11
 RO 2012 4069
 
 23
