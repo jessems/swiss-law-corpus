@@ -4,8 +4,8 @@ sr: "0.672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356"
 title: "Convenzione del 7 settembre 1987 tra la Confederazione Svizzera e il Regno di Norvegia intesa a evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo e scambi di lettere)"
 lang: "it"
-version: "2010-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20101222/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20101222-it-pdf-a.pdf"
+version: "2012-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20120727/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20120727-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 settembre 19882
 Istrumenti di ratificazione scambiati il 2 maggio 1989
 Entrata in vigore il 2 maggio 1989
 
-(Stato 22 dicembre 2010)
+(Stato 27 luglio 2012)
 
 Il Consiglio federale svizzero
 e
@@ -118,13 +118,13 @@ il termine «cittadini» designa:
 (i) ogni persona fisica che ha la cittadinanza di uno Stato Contraente;
 (ii) ogni persona giuridica, società di persone e associazione costituite conformemente alla legislazione vigente di uno Stato Contraente;
 
-Abrogato dall'art. 1 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Abrogato dall’art. 1 n. 1 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario n. v.
 Originario n. vi.
-Originario n. vii. Nuovo testo giusta l'art. 1 n. 3 del Prot. del 12 apr. 2005, approvato
-dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Abrogato dall'art. 1 n. 4 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Originario n. vii. Nuovo testo giusta l’art. 1 n. 3 del Prot. del 12 apr. 2005, approvato
+dall’AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Abrogato dall’art. 1 n. 4 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
@@ -182,9 +182,9 @@ essa è considerata residente dello Stato nel quale dispone di un’abitazione
 permanente; se dispone- di un’abitazione permanente in entrambi gli Stati, è
 considerata residente dello Stato nel quale le sue relazioni personali ed economiche sono più strette (centro degli interessi vitali);
 
-Nuovo testo giusta l'art. 2 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+Nuovo testo giusta l’art. 2 n. 1 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic.
 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Nuovo testo giusta l'art. 2 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+Nuovo testo giusta l’art. 2 n. 2 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic.
 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 3
@@ -418,14 +418,14 @@ Stato, ma se il beneficiario effettivo dei dividendi è residente nell’altro S
 13
 14
 
-Nuovo testo giusta l'art. 3 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+Nuovo testo giusta l’art. 3 n. 1 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic.
 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Abrogato dall'art. 3 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Abrogato dall’art. 3 n. 2 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario n. 3.
-Introdotto dall'art. 3 n. 4 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Introdotto dall’art. 3 n. 4 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Nuovo testo giusta l'art. I del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+Nuovo testo giusta l’art. I del Prot. del 31 ago. 2009, approvato dall’AF il 18 giu. 2010,
 in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
 
 7
@@ -482,7 +482,7 @@ questo altro Stato.
 
 8
 
-Nuovo testo giusta l'art. 4 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+Nuovo testo giusta l’art. 4 n. 2 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic.
 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
@@ -577,7 +577,7 @@ l’alienante è residente.
 
 10
 
-Nuovo testo giusta l'art. 5 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Nuovo testo giusta l’art. 5 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
@@ -635,9 +635,9 @@ internazionale dal Consorzio Scadinavian Airlines System (SAS), dette rimunerazi
 17
 18
 
-Nuovo testo giusta l'art. 6 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+Nuovo testo giusta l’art. 6 n. 1 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic.
 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Introdotto dall'art. 6 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Introdotto dall’art. 6 n. 2 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 11
@@ -700,7 +700,7 @@ locale.
 
 12
 
-Nuovo testo giusta l'art. II del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+Nuovo testo giusta l’art. II del Prot. del 31 ago. 2009, approvato dall’AF il 18 giu. 2010,
 in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
@@ -743,7 +743,7 @@ imponibile soltanto in tale Stato.
 
 20
 
-Nuovo testo giusta l'art. 7 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Nuovo testo giusta l’art. 7 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 13
@@ -801,10 +801,10 @@ l’ammontare computato non può tuttavia eccedere la frazione
 dell’imposta svizzera, calcolata prima del computo, corrispondente al
 reddito imponibile in Norvegia; o
 
-Originari par. 1-2. Nuovo testo giusta l'art. 8 n. 1 del Prot. del 12 apr. 2005, approvato
-dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Originari par. 3-6. Nuovo testo giusta l'art. 8 n. 2 del Prot. del 12 apr. 2005, approvato
-dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Originari par. 1-2. Nuovo testo giusta l’art. 8 n. 1 del Prot. del 12 apr. 2005, approvato
+dall’AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Originari par. 3-6. Nuovo testo giusta l’art. 8 n. 2 del Prot. del 12 apr. 2005, approvato
+dall’AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
@@ -850,7 +850,7 @@ dell’altro Stato Contraente sono deducibili, ai fini della determinazione del 
 confronti di un residente del primo Stato.
 23
 
-Introdotta dall'art. III del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+Introdotta dall’art. III del Prot. del 31 ago. 2009, approvato dall’AF il 18 giu. 2010,
 in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
 
 15
@@ -907,11 +907,11 @@ convenzioni per evitare le doppie imposizioni, il Governo norvegese informa per 
 quello svizzero e avvia negoziati con il Governo della Confederazione Svizzera per
 introdurre una clausola arbitrale nella presente Conv. per evitare le doppie imposizioni in
 materia di imposte sul reddito e sul patrimonio (vedi art. IV del Prot. del 12 apr. 2005,
-approvato dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 RU 2011 197 195; FF 2010
+approvato dall’AF il 14 dic. 2005, in vigore dal 20 dic. 2005 RU 2011 197 195; FF 2010
 1013).
-Nuovo testo del per. giusta l'art. 9 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+Nuovo testo del per. giusta l’art. 9 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic.
 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
-Nuovo testo giusta l'art. V del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+Nuovo testo giusta l’art. V del Prot. del 31 ago. 2009, approvato dall’AF il 18 giu. 2010,
 in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
@@ -1020,7 +1020,7 @@ per quanto concerne le altre imposte sul reddito e sul patrimonio, per gli anni
 civili (compresi gli esercizi chiusi nel corso di questi anni) che seguono
 l’entrata in vigore della Convenzione.
 
-Introdotto dall'art. 11 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Introdotto dall’art. 11 del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario art. 28.
 
@@ -1116,7 +1116,7 @@ questo residente disponga in Norvegia di una base fissa per l’esercizio della
 sua attività; ove disponga di una tale base fissa, i redditi sono imponibili in
 Norvegia ma limitatamente alla parte attribuibile alla base fissa, o
 
-Abrogato dall'art. 13 let. A del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Abrogato dall’art. 13 let. A del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario n. 3.
 RS 672.202
@@ -1166,12 +1166,12 @@ comprende nessun provvedimento finalizzato alla mera raccolta di prove.
 38
 
 Originario n. 5.
-Introdotto dall'art. 13 let. C del Prot. del 12 apr. 2005 approvato dall'AF il 14 dic. 2005
-(RU 2006 237 235; FF 2005 3615). Abrogato dall'art. VI del Prot. del 31 ago. 2009,
-approvato dall'AF il 18 giu. 2010, con effetto dal 22 dic. 2010 (RU 2011 197 195;
+Introdotto dall’art. 13 let. C del Prot. del 12 apr. 2005 approvato dall’AF il 14 dic. 2005
+(RU 2006 237 235; FF 2005 3615). Abrogato dall’art. VI del Prot. del 31 ago. 2009,
+approvato dall’AF il 18 giu. 2010, con effetto dal 22 dic. 2010 (RU 2011 197 195;
 FF 2010 1013).
 RS 642.14
-Abrogato dall'art. 13 let. A del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+Abrogato dall’art. 13 let. A del Prot. del 12 apr. 2005, approvato dall’AF il 14 dic. 2005,
 con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 21
@@ -1301,8 +1301,7 @@ d)
 lo scopo fiscale per cui le informazioni sono state richieste;
 
 Dal testo originale inglese.
-Introdotto dall'all. al Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010, in vigore
-dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
+RU 2011 197 195; FF 2010 1013
 
 Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
@@ -1334,6 +1333,99 @@ Gradisca, Eccellenza, l’espressione della mia più alta considerazione.
 
 0.672.959.81
 
+Doppia imposizione
+
+Scambio di lettere del 15 maggio/13 giugno 201243
+tra il Consiglio federale svizzero e il Governo del Regno di Norvegia
+concernente la Convenzione tra la Confederazione Svizzera e
+il Regno di Norvegia per evitare le doppie imposizioni in materia
+di imposte sul reddito e sul patrimonio e il relativo Protocollo firmati
+il 7 settembre 1987 a Berna, nel tenore modificato dai Protocolli
+firmati a Oslo il 12 aprile 2005 e il 31 agosto 2009
+Entrato in vigore con scambio di note il 27 luglio 2012
+
+Traduzione44
+Sigbjørn Johnsen
+Ministro delle finanze
+del Regno di Norvegia
+
+Oslo, 13 giugno 2012
+
+Oslo
+
+Sua eccellenza
+Eveline Widmer-Schlumpf
+Presidente della Confederazione Svizzera
+Berna
+
+Eccellenza,
+Ho l’onore di confermare la Sua lettera del 15 maggio 2012 del seguente tenore:
+«Ho l’onore, in riferimento alla Convenzione tra la Confederazione Svizzera e il
+Regno di Norvegia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio e il relativo Protocollo firmati il 7 settembre 198745 a Berna,
+modificati dai Protocolli firmati a Oslo il 12 aprile 200546 e il 31 agosto 200947 a
+Oslo (di seguito «la Convenzione») nonché dallo scambio di lettere del 31 agosto
+2009 concernente l’articolo 26 della Convenzione, di sottoporle a nome del Consiglio federale svizzero le seguenti proposte per accordo:
+1.
+
+43
+44
+45
+46
+47
+
 26
+
+La seguente disposizione è applicabile a richieste di scambio di informazioni
+secondo l’articolo 26 (Scambio di informazioni) della Convenzione (di
+seguito «regola d’interpretazione»): il riferimento alle informazioni «verosimilmente pertinenti» ha lo scopo di garantire uno scambio di informazioni
+in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati
+contraenti di intraprendere una ricerca generalizzata e indiscriminata di
+
+RU 2012 4221
+Traduzione dal testo originale inglese.
+RS 0.672.959.81
+RU 2006 237
+RU 2011 197
+
+0.672.959.81
+
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
+
+informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene le informazioni da fornire nella richiesta di assistenza
+amministrativa costituiscano importanti requisiti procedurali volti a impedire
+la «fishing expedition», esse non devono essere interpretate in modo da
+ostacolare uno scambio effettivo di informazioni.
+2.
+
+In conformità con la regola d’interpretazione è possibile rispondere a una
+domanda di assistenza amministrativa, se lo Stato richiedente:
+a) identifica la persona oggetto del controllo o dell’inchiesta, fermo
+restando che questa identificazione può essere effettuata anche in altro
+modo che indicandone il nome e l’indirizzo; e
+b) indica, sempre che le siano noti, il nome e l’indirizzo della persona per
+cui vi è motivo di ritenere che sia in possesso delle informazioni richieste;
+a condizione che non si tratti di una «fishing expedition».
+
+Nel caso in cui il Governo del Regno di Norvegia accetti le proposte succitate, ho
+inoltre l’onore di proporre che la presente nota e la risposta di Sua Eccellenza siano
+considerate come un accordo tra i due Governi che entra in vigore il giorno in cui la
+seconda nota diplomatica tra il Consiglio federale svizzero e il Governo del Regno
+di Norvegia comunica la reciproca conclusione delle procedure interne relative
+all’entrata in vigore ed è applicabile dalla data dell’entrata in vigore del Protocollo
+che modifica la Convenzione firmato il 31 agosto 2009 a Oslo.
+Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.»
+In nome del Governo del Regno di Norvegia, ho l’onore di confermare che la proposta contenuta nella lettera di cui sopra è accettata dal Governo del Regno di Norvegia. La lettera di Sua Eccellenza e la presente risposta sono considerate quale
+accordo tra i due Governi che entra in vigore il giorno in cui la seconda nota diplomatica tra il Consiglio federale svizzero e il Governo del Regno di Norvegia comunica la reciproca conclusione delle procedure interne relative all’entrata in vigore ed
+è applicabile dalla data dell’entrata in vigore del Protocollo che modifica la Convenzione firmato il 31 agosto 2009 a Oslo.
+Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.
+
+Sigbjørn Johnson
+Ministro delle finanze
+
+27
+
+0.672.959.81
+
+28
 
 Doppia imposizione

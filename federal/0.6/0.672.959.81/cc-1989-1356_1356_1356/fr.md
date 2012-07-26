@@ -4,8 +4,8 @@ sr: "0.672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356"
 title: "Convention du 7 septembre 1987 entre la Confédération suisse et le Royaume de Norvège en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot. et échange de lettres)"
 lang: "fr"
-version: "2010-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20101222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20101222-fr-pdf-a.pdf"
+version: "2012-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20120727/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20120727-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 septembre 19882
 Instruments de ratification échangés le 2 mai 1989
 Entrée en vigueur le 2 mai 1989
 
-(Etat le 22 décembre 2010)
+(Etat le 27 juillet 2012)
 
 Le Conseil fédéral suisse
 et
@@ -121,7 +121,7 @@ approuvé par l’Ass. féd. le 14 déc. 2005 et en vigueur depuis le 20 déc. 2
 Abrogé par l'art. 1 ch. 4 du prot. du 12 avril 2005, approuvé par l’Ass. féd. le 14 déc. 2005
 et avec effet au 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -260,7 +260,7 @@ d)
 
 une usine,
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -371,7 +371,7 @@ conforme aux principes contenus dans le présent article.
 
 6
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -488,7 +488,7 @@ Voir aussi l'art. VII par. 2 dudit protocole, à la fin du présent texte.
 Nouvelle teneur selon l'art. 4 ch. 2 du prot. du 12 avril 2005, approuvé par l’Ass. féd. le
 14 déc. 2005 et en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -568,7 +568,7 @@ imposables dans cet autre Etat.
 
 10
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -685,7 +685,7 @@ Nouvelle teneur selon l'art. 6 ch. 1 du prot. du 12 avril 2005, approuvé par l�
 Introduit par l'art. 6 ch. 2 du prot. du 12 avril 2005, approuvé par l’Ass. féd. le
 14 déc. 2005 et en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 Art. 1819
 
@@ -800,7 +800,7 @@ Anciennement par. 1 et 2. Nouvelle teneur selon l'art. 8 ch. 1 du prot. du 12 av
 approuvé par l’Ass. féd. le 14 déc. 2005 et en vigueur depuis le 20 déc. 2005
 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -902,7 +902,7 @@ postérieurement à la signature du protocole, la Norvège convient d’une clau
 dans l’une de ses conventions en vue d’éviter les doubles impositions, le Gouvernement
 norvégien informera par écrit le Conseil fédéral suisse et entamera avec lui des négociations en vue d’introduire une clause d’arbitrage dans la Convention.
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -998,7 +998,7 @@ sur le revenu ou sur la fortune.
 
 18
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 Art. 2827
 
@@ -1094,7 +1094,7 @@ Ketil Børde
 
 Anciennement art. 29.
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -1194,7 +1194,7 @@ RS 642.14
 Abrogé par l'art. 13 let. A du prot. du 12 avril 2005, approuvé par l’Ass. féd. le
 14 déc. 2005 et avec effet au 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
@@ -1264,17 +1264,17 @@ pour ce qui est de l’art. 26 de la Convention, aux années fiscales qui commen
 après cette date. L’art. 26 de la Convention et le par. 5 dans la teneur du protocole du 12 avril 2005 demeurent applicables aux années fiscales qui commencent le 1er janvier 2006 ou après cette date et se terminent le dernier jour
 du mois de décembre de l’année de l’entrée en vigueur du présent protocole.
 
-Impôts sur le revenu et sur la fortune – Conv. avec la Norvège
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
 
 0.672.959.81
 
-Echange de lettres
+Echange de lettres41
 entre le Conseil fédéral suisse et le Gouvernement du Royaume
 de Norvège concernant la Convention en vue d’éviter les doubles
 impositions en matière d’impôts sur le revenu et sur la fortune et
 le protocole s’y rapportant, signés à Berne le 7 septembre 1987,
 modifiés par le protocole signé à Oslo le 12 avril 2005, et le protocole
-signé ce jour41
+signé ce jour
 Traduction42
 Excellence,
 J’ai l’honneur de confirmer le contenu de votre note du 31 août 2009:
@@ -1319,18 +1319,18 @@ d)
 
 l’objectif fiscal qui fonde la demande;
 
-Introduit par l'annexe au prot. du 31 août 2009, approuvé par l’Ass. féd. le 18 juin 2010 et
-en vigueur depuis le 22 déc. 2010 (RO 2011 197 195; FF 2010 1043).
+e)
+
+le nom et l’adresse de toute personne présumée être en possession des renseignements requis.
+
+RO 2011 197 195; FF 2010 1043
 Traduction du texte original anglais.
 
 25
 
 0.672.959.81
-e)
 
 Double imposition
-
-le nom et l’adresse de toute personne présumée être en possession des renseignements requis.
 
 4. Il est en outre entendu qu’aucune obligation n’incombe à l’un des Etats contractants, sur la base de l’art. 26 de la Convention, de procéder à un échange de renseignements spontané ou automatique.
 5. Il est entendu qu’en cas d’échange de renseignements, les règles de procédure
@@ -1353,3 +1353,101 @@ Je saisis cette occasion pour vous renouveler, Excellence, l’assurance de ma h
 considération.
 
 26
+
+Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+
+0.672.959.81
+
+Echange de lettres des 15 mai/13 juin 201243
+entre le Conseil fédéral suisse et le Gouvernement du
+Royaume de Norvège concernant la Convention en vue
+d’éviter les doubles impositions en matière d’impôts sur
+le revenu et sur la fortune et le protocole s’y rapportant,
+signés à Berne le 7 septembre 1987, modifiés par les protocoles
+signés à Oslo le 12 avril 2005 et le 31 août 2009
+Entré en vigueur par échange de notes le 27 juillet 2012
+
+Traduction44
+Sigbjørn Johnsen
+Ministre des finances
+du Royaume de Norvège
+
+Oslo, le 13 juin 2012
+
+Oslo
+
+Son Excellence
+Madame Eveline Widmer-Schlumpf
+Présidente de la Confédération suisse
+Berne
+
+Excellence,
+J’ai l’honneur de confirmer le contenu de votre lettre du 15 mai 2012:
+«J’ai l’honneur de me référer à la Convention entre la Confédération suisse et le
+Royaume de Norvège en vue d’éviter les doubles impositions en matière d’impôts
+sur le revenu et sur la fortune et au protocole s’y rapportant, signés à Berne le
+7 septembre 198745, modifiés par les protocoles signés à Oslo le 12 avril 200546 et le
+31 août 200947 (ci-après désigné «la Convention») et à l’échange de lettres du 31
+août 2009 concernant l’art. 26 de la Convention et de vous soumettre, au nom du
+Conseil fédéral suisse, les propositions suivantes pour accord:
+1.
+
+43
+44
+45
+46
+47
+
+La règle suivante s’applique aux demandes d’échange de renseignements au
+sens de l’article 26 (Echange de renseignements) de la Convention (ci-après
+désignée «règle d’interprétation»): Le but de la référence aux renseignements «vraisemblablement pertinents» est de garantir un échange de renseignements en matière fiscale aussi étendu que possible, sans permettre aux
+Etats contractants d’aller à la «pêche aux renseignements» ou de demander
+
+RO 2012 4221
+Traduction du texte original anglais.
+RS 0.672.959.81
+RO 2006 237
+RO 2011 197
+
+27
+
+0.672.959.81
+
+Double imposition
+
+des renseignements dont la pertinence concernant les affaires fiscales d’un
+contribuable précis est douteuse. Les renseignements à fournir dans le cadre
+d’une demande d’assistance administrative sont certes des conditions d’ordre
+procédural importantes pour empêcher la «pêche aux renseignements», mais
+elles ne doivent pas être interprétées de manière à faire obstacle à un
+échange effectif de renseignements.
+2.
+
+Conformément à la règle d’interprétation, il convient de donner suite à une
+demande d’assistance administrative, si l’Etat qui présente la demande
+a) identifie la personne visée par le contrôle ou l’enquête, cette identification pouvant être établie par d’autres moyens que le nom et l’adresse; et
+b) indique, dans la mesure où il en a connaissance, le nom et l’adresse du
+détenteur présumé des renseignements;
+pour autant que la demande ne constitue pas une «pêche aux renseignements».
+
+Si les propositions d’accord ci-dessus trouvent l’assentiment du Gouvernement du
+Royaume de Norvège, j’ai l’honneur de proposer que la présente lettre et la réponse
+de Votre Excellence à cette lettre constituent un accord entre nos deux gouvernements qui entre en vigueur à la date de la deuxième note diplomatique par laquelle le
+Conseil fédéral suisse et le Gouvernement du Royaume de Norvège s’informent
+mutuellement de l’achèvement des procédures internes requises pour l’entrée en
+vigueur et qui s’applique à partir de la date d’entrée en vigueur du protocole modifiant la convention signé à Oslo le 31 août 2009.
+Je vous prie de croire, Excellence, à l’assurance de ma haute considération.»
+J’ai l’honneur de confirmer, au nom du Gouvernement du Royaume de Norvège, que
+la proposition figurant dans la lettre susmentionnée a reçu l’assentiment du Gouvernement du Royaume de Norvège. C’est pourquoi la lettre de Votre Excellence et la
+présente réponse sont considérées comme un accord entre les deux gouvernements
+qui entre en vigueur à la date de la deuxième note diplomatique par laquelle le
+Conseil fédéral suisse et le Gouvernement du Royaume de Norvège s’informent
+mutuellement de l’achèvement des procédures internes requises pour l’entrée en
+vigueur et qui s’applique à partir de la date d’entrée en vigueur du protocole modifiant la convention signé à Oslo le 31 août 2009.
+Je saisis cette occasion pour vous renouveler, Excellence, l’assurance de ma haute
+considération.
+
+Sigbjørn Johnson
+Ministre des finances
+
+28
