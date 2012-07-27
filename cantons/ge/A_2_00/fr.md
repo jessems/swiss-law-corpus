@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/176718/fr"
+version: "2012-07-28"
+source: "https://www.lexfind.ch/tolv/176719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -809,8 +809,30 @@ e) la loi sur les plans d’utilisation du sol, à savoir les articles 15A à 15
 juin 1983;
 f) les articles 10, 17, alinéa 1, et 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (130)
 
-Titre XI Instruction publique
+Titre XF(131) Petite enfance
 
+Art. 160G(131) Accueil de jour
+Principe
+
+1 L’offre de places d’accueil de jourpour les enfants en âge préscolaire est adaptée aux besoins.
+Organisation
+
+2 L’Etat et les communes organisent l’accueil préscolaire des enfants.
+3 Ils évaluent les besoins, planifient, coordonnent et favorisent la création de places d’accueil.
+4 L’Etat est responsable de la surveillance des lieux d’accueil de jour.
+Financements publics
+
+5 Les communes ou groupements de communes financent la construction et l’entretien des structures d’accueil de jour.
+6 L’Etat et les communes ou groupements de communes en financent l’exploitation après déduction de la participation des parents et d’éventuelles autres recettes.
+Partenariat public-privé
+
+7 L’Etat et les communes encouragent la création et l’exploitation de structures d’accueil de jour privées, en particulier les crèches d’entreprise.
+8 L’Etat et les communes favorisent le développement du partenariat public-privé.
+Délai
+
+9 L’Etat et les communes adaptent l’offre de places d’accueil de jour aux besoins, dans un délai de 5 ans à compter de l’entrée en vigueur des présentes dispositions.
+
+Titre XI Instruction publique
 Art. 161 Généralités
 1 La loi règle l’organisation des établissements d’instruction publique qui sont en tout ou en partie à la charge de l’Etat.
 2 Ces établissements forment un ensemble qui comprend :
@@ -872,6 +894,7 @@ charge.
 Art. 172 (80) Institutions
 Les établissements publics médicaux sont ceux définis par la loi.
 Art. 173 (80) Administration
+
 1 Chaque établissement public médical est administré par une commission qui lui est propre; elle nomme et révoque les employés de l’établissement, sous réserve de l’approbation du
 Conseil d’Etat, lorsque la loi le prévoit.
 2 Chaque établissement conserve les biens qui lui sont propres; ces biens ne peuvent être détournés de leur destination et doivent rester séparés de ceux de l’Etat.
@@ -889,7 +912,6 @@ Art. 174A(122) Gestion de l'Etat
 4 Toute prestation ou subvention doit reposer sur une base légale.
 5 L’Etat vérifie périodiquement que les prestations qu’il fournit et les subventions qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce aux prestations et
 subventions qui ne répondent pas à ces conditions.
-
 Art. 174B(122) Organisation administrative
 1 L’administration de l’Etat de Genève et des communes doit être fonctionnelle, efficace et structurée de manière à éviter des lenteurs, des travaux faits à double et, d’une manière
 générale, des dépenses sans relation avec le résultat recherché.
@@ -977,7 +999,6 @@ suppléants, des juges assesseurs et des juges de conseils de prud’hommes) ave
 k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière, du 9 mars 1927, et la remplaçant par d’autres dispositions, du 21 février 1931;
 l) abrogeant la loi constitutionnelle du 13 septembre 1919 pour l’élection par le peuple des députés au Conseil des Etats et la remplaçant par des dispositions nouvelles, du 9 mai
 1931.
-
 Art. 182 (106) Dispositions transitoires
 1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève
 concernant la délégation à cette dernière de pouvoirs de police limités.
@@ -1392,3 +1413,5 @@ a. : 131/3
 28.11.2010 21.12.2010
 130. n. : 160F/f; n.t. : 160F/a, 160F/b
 15.05.2011 30.08.2011
+131. n. : titre XF, 160G
+17.06.2012 28.07.2012
