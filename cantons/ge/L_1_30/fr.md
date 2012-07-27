@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/172428/fr"
+version: "2012-07-28"
+source: "https://www.lexfind.ch/tolv/172429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -206,9 +206,10 @@ Zones ordinaires
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
-Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. A l’intérieur de ces périmètres, le Conseil d’Etat peut,
-en vue de la délivrance d’une autorisation de construire, autoriser le département(43) à faire application des normes résultant de la zone de développement, en lieu et place de celles de
-la zone à laquelle elle se substitue.
+Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de
+développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat
+peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles
+de la zone à laquelle elle se substitue. (58)
 Zones protégées
 
 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du
@@ -293,8 +294,8 @@ Proposition du Grand Conseil
 canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
-Art. 16 Préconsultation
 
+Art. 16 Préconsultation
 Avant-projet de loi
 
 1 L’avant-projet de loi doit être soumis à une enquête publique de 30 jours, annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis
@@ -395,8 +396,8 @@ par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'
 6 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
-suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
 
+suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
 7 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(37)
 8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
@@ -482,8 +483,8 @@ transformées conformément au droit matériel en vigueur à l’époque, mais q
 plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi fédérale et 41 à 43 de l'ordonnance fédérale et aux conditions fixées par ces dispositions.
 2 Les constructions visées à l’article 43 de l’ordonnance fédérale sont régies par les normes de la 4 e zone. Les autres constructions existantes sont régies par les normes de la 5 e
 zone.
-Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
 
+Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
 1 Le département (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement complet d’affectation de constructions ou installations
 dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
@@ -578,8 +579,8 @@ Voie de recours
 
 Titre IIIA(51) Compensation des plus-values et indemnisation
 Art. 30C(51) Principe
-Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
 
+Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
 Art. 30D(51) Fonds de compensation
 1 Un fonds de compensation recueille le produit des taxes perçues en vertu des articles 30E et suivants. Il finance, dans la mesure de ses disponibilités :
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en fonction de la capacité financière de la commune concernée;
@@ -654,8 +655,8 @@ Art. 34(40) Recours contre les décisions du département
 département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
 2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours au Tribunal administratif de première instance (55), dans sa composition prévue par l’article 44 de
 la loi de procédure fiscale, du 4 octobre 2001.(51)
-Art. 35(24) Recours contre les plans d’affectation du sol
 
+Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
 2 Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation
@@ -668,7 +669,7 @@ l’aménagement du territoire, à la protection de l’environnement ou à la p
 quartiers ou localités, du 9 mars 1929.
 Art. 35A(56) Demandes d'indemnité
 Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition
-prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(58), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
+prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(59), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
 considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 Art. 36(35) Dispositions transitoires
 Modification du 29 novembre 2002
@@ -867,7 +868,8 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 55. n.t. : rectification selon 7C/1, B 2 05 (34/2)
 56. n.t. : rectification selon 216A/3a, B 1 01 (35A)
 57. n.t. : 26/1
-58. n.t. : rectification selon 7C/1, B 2 05 (35A)
+58. n.t. : 12/4
+59. n.t. : rectification selon 7C/1, B 2 05 (35A)
 
 03.04.2009
 
@@ -882,6 +884,7 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 06.09.2011
 22.09.2011
 16.03.2012
+11.05.2012
 15.05.2012
 
 24.11.2009
@@ -893,6 +896,7 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 06.09.2011
 27.09.2011
 12.05.2012
+28.07.2012
 15.05.2012
 
 Modifications et commentaire :
