@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/175510/fr"
+version: "2012-07-28"
+source: "https://www.lexfind.ch/tolv/175511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -61,8 +61,9 @@ prévues à l'article 75 de la loi fédérale. L'étranger peut être mis en ré
 interrogatoire. (13)
 2 Si une décision de renvoi ou d'expulsion de première instance a été notifiée, l'étranger peut être mis ou maintenu en détention aux fins d'en assurer l'exécution, aux conditions prévues
 aux articles 76, 77 ou 78 de la loi fédérale. En cas de maintien en détention, une nouvelle décision doit être prise.(13)
-3 L'étranger peut également être contraint à ne pas quitter le territoire qui lui est assigné ou à ne pas pénétrer dans une région déterminée, aux conditions prévues à l'article 74 de la loi
-fédérale.(13)
+3 L’étranger peut également être contraint à ne pas quitter le territoire qui lui est assigné ou à ne pas pénétrer dans une région déterminée, aux conditions prévues à l’article 74 de la loi
+fédérale. Tel est notamment le cas suite à une condamnation pour vol, brigandage, lésions corporelles intentionnelles, dommage à la propriété ou pour une infraction à la loi fédérale sur
+les stupéfiants. (21)
 4 En principe, les familles avec mineurs ne sont pas détenues et bénéficient du régime prévu à l’alinéa 3.
 5 Les mesures de détention ne sont pas applicables aux mineurs. Quand leurs parents doivent être mis en détention, les mineurs restent libres de leurs mouvements.
 Art. 6A (4) Fouille et perquisition
@@ -72,8 +73,7 @@ Art. 6A (4) Fouille et perquisition
 instance s'y trouve caché (art. 70, al. 2, de la loi fédérale).(13)
 Art. 7 (4) Autorités compétentes
 1 L'office cantonal de la population est compétent pour :
-a) proposer à l'officier de police d'ordonner l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale) pour une durée de 6
-mois au maximum;
+a) proposer à l’officier de police d’ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 b) demander au Tribunal administratif de première instance (20) de prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une
 région déterminée;
 c) proposer à l'officier de police d'ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue d'un renvoi ou expulsion, en cas de non-collaboration à
@@ -84,7 +84,7 @@ de la loi fédérale);
 f) ordonner la mise en liberté d'un étranger retenu ou détenu en phase préparatoire, en vue de renvoi ou d'expulsion, pour non-collaboration à l'obtention des documents de
 voyage ou pour insoumission.(13)
 2 L'officier de police est compétent pour :
-a) ordonner l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale) pour une durée de 6 mois au maximum;
+a) ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 b) ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue de renvoi ou d'expulsion pour non-collaboration à l'obtention des documents de voyage ou
 pour insoumission (art. 73, 75, 76, 77 et 78 de la loi fédérale);
 c) soumettre un étranger à la fouille et à la saisie de ses biens au dehors de son domicile (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile);
@@ -256,6 +256,7 @@ vigueur
 26.09.2010
 01.01.2011
 21.02.2012
+10.05.2012
 
 01.01.2009
 01.01.2011
@@ -264,6 +265,7 @@ vigueur
 01.01.2011
 01.01.2011
 21.02.2012
+28.07.2012
 
 Modifications :
 1. n.t. : 6/2
@@ -293,3 +295,4 @@ a. : 12C, 12D/2
 18. n.t. : 4, 12/3; a. : 3/3
 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/2, 10 (note), 10/1, 10/2)
 20. n.t. : rectification selon 7C/1, B 2 05 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1)
+21. n.t. : 6/3, 7/1a, 7/2a
