@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/5011/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/5012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ Der Beitrag ist jeweils für ein volles Schuljahr geschuldet. Das Stichdatum fü
 3. Abgeltung weiterer Leistungen
 Art. 6
 1
-Die schweizerische Berufsbildungsämter-Konferenz (SBBK) ist als Verfahren für
-Fachkonferenz der Schweizerischen Konferenz der kantonalen Erzie- weitere
+Die schweizerische Berufsbildungsämter-Konferenz (SBBK) ist als Fach- Verfahren für
+konferenz der Schweizerischen Konferenz der kantonalen Erzie- weitere
 Leistungen
 hungsdirektoren (EDK) zuständig für die Antragstellung an die Konferenz
 der Vereinbarungskantone bezüglich weiterer Leistungen gemäss Absatz 2.
@@ -279,7 +279,7 @@ Inkrafttreten: 13. August 2007 1)
 
 Berufsfachschulvereinbarung, BFSV
 
-Anhang 1 ) (Stand 1. August 2011)
+Anhang 1 (Stand 1. August 2012)
 
 1. Angebote und Tarife
 Angebotsbereich
@@ -293,11 +293,11 @@ Schulischer Anteil
 Woche
 Schulischer Anteil
 3–5 Tage pro Woche
-Einzeljahreslektion 3)
+Einzeljahreslektion 2)
 
 Berufsfachschule
 
-Teilzeit 5)
+Teilzeit 3)
 
 Vollzeit
 
@@ -308,43 +308,44 @@ der Lehre
 Kurse (üK)
 Interkantonale Fachkurse (IFK)
 Qualifikationsverfahren
-Nachholbildung
-Individuelle Begleitung zweijährige
-Grundbildung
 
-1)
+1
 
-Hinweis
+Hinweise
 
-Tarif 2) pro
+Tarif 1) pro
 Schuljahr
 Fr.
 7'300
 
-14'400
+15'200
 1–7 Jahreslektionen
 
-Duale Lehre (1–2
-Tage), mit oder ohne
-lehrbegleitende
-Berufsmaturität 4)
+Duale Lehre
+(1–2 Tage), mit oder
+ohne lehrbegleitende
+Berufsmaturität,
+Nachholbidung (inkl.
+individuelle Begleitung EBA) 3)
 Lehrwerkstätten,
 HMS, Basislehrjahr
-(inkl. üK)
+(inkl. üK und individuelle Begleitung
+EBA)
 
 920
 pro Jahreslektion
 7'300
 
-14'400
+15'200
 
-Vollzeit 1 Jahr 5)
+Vollzeit 1 Jahr 4)
 
-14'400
+15'200
 
 berufsbegleitend,
-2 Jahre 5)
-Lektionenpauschale
+2 Jahre 4)
+Pauschale pro
+üK-Teilnehmertag
 
 7'300
 Klärung durch SBBK
@@ -353,13 +354,10 @@ Klärung durch SBBK
 (Art. 6)
 Klärung durch SBBK
 (Art. 6)
-Klärung durch SBBK
-(Art. 6)
-Klärung durch SBBK
-(Art. 6)
 
-Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundausbildung (Berufsfachschulvereinbarung,
-BFSV) vom 22. Juni 2006 (AGS 2011/3-2).
+Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der
+beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006
+(AGS 2012/3-7)
 
 7
 
@@ -369,19 +367,19 @@ Berufsfachschulvereinbarung, BFSV
 
 In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10 %
 der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
-2)
+1)
 
-Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die
-Jahre 2006 bis 2008.
+Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die Jahre 2007
+bis 2009.
+2)
+Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur
+Anwendung.
 3)
-Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
+In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei verschiedenen
+ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig. Die Aufteilung
+wird zwischen den beteiligten Kantonen geregelt.
 4)
-In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
-verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche
-Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
-5)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer
-Fr. 14'400.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 15'200.–).
 
 2. Stichdatum
 Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
