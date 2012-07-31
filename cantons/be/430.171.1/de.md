@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.171.1"
 title: "Schulgeldverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/117080/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/117083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21312"
 format: "pdf"
 ---
@@ -201,30 +201,13 @@ Mai für den ganzen Betrag.
 3 Die Rechnungen sind innert 30 Tagen zu begleichen.
 
 Art. 15
-Beteiligung der zuständigen Gemeinde
-1 Wenn der Kanton für eine bernische Schülerin oder einen bernischen Schüler einen Schulgeldbeitrag
-
-von mehr als 4'000 Franken zu entrichten hat, belastet er der Wohnsitzgemeinde die folgenden Anteile:
-a
-
-einen Betriebskostenanteil von 30 Prozent des bezahlten Schulgeldbeitrags,
-
-b
-
-einen Besoldungskostenanteil von 21 Prozent des bezahlten Schulgeldbeitrags.
-
-2 Das Amt für zentrale Dienste der Erziehungsdirektion leitet der Schulortsgemeinde nach Erhalt des
-
-Schulgeldbeitrags für eine ausserkantonale oder ausländische Schülerin oder einen ausserkantonalen
-oder ausländischen Schüler 30 Prozent des eingenommenen Betrags als Betriebskostenbeitrag weiter.
-Der Restbetrag wird als besondere Einnahme im Rahmen des Lastenausgleichs Lehrergehälter verbucht
-und der Schulortsgemeinde wird für diese Schülerin oder diesen Schüler kein Besoldungskostenanteil
-belastet.
+... [Aufgehoben am 26. 10. 2011]
 5. Übergangs- und Schlussbestimmungen
 Art. 16
 Schulbesuche ab dem 1. August 2008
 Gesuche für Schulbesuche ab dem 1. August 2008 sind nach dieser Verordnung zu stellen und zu
 beurteilen.
+
 Art. 17
 Ausserordentlich belastete Gemeinden
 Die Erziehungsdirektion kann die Beteiligung gemäss Art. 15 Absatz 1 in den Schuljahren 2008/2009 und
@@ -250,3 +233,5 @@ BAG 08–78, in Kraft am 1. 8. 2008
 Änderungen
 21.9.2011 V
 Mittelschulverordnung, BAG 11–108 (II.), in Kraft am 1. 1. 2012
+26.10.2011 V
+über den Finanz- und Lastenausgleich, BAG 11–123 (II.), in Kraft am 1. 8. 2012 [BAG 12–12]
