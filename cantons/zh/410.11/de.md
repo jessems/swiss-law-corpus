@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.11"
 title: "Synodalverordnung"
 lang: "de"
-version: "2008-08-18"
-source: "https://zh.odat.ch/cc/410.11-063.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/410.11-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22291"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,15 +48,15 @@ Der Synodalvorstand
 
 <sup>1</sup> Die an den öffentlichen Volksschulen unterrichtenden Lehrpersonen und die Schulleiterinnen und Schulleiter bilden die Lehrpersonenkonferenz der Volksschule. Für jeden Bezirk bilden sie ein oder mehrere Kapitel.[^2]
 
-<sup>2</sup> Die Bildungsdirektion beschliesst die Kapiteleinteilung auf Antrag der Kapitelpräsidentenkonferenz.
+<sup>2</sup> Das Volksschulamt beschliesst die Kapiteleinteilung auf Antrag der Kapitelpräsidentenkonferenz.[^3]
 
 <sup>3</sup> Organe der Lehrpersonenkonferenz sind der Vorstand, die Kapitelpräsidentenkonferenz, die Kapitel und die Kapitelvorstände.
 
 ###### § 6 Kapitel – 1. Versammlungen
 
-<sup>1</sup> Die Lehrpersonen und die Schulleiterinnen und Schulleiter versammeln sich jährlich zweimal zu den ordentlichen Kapitelversammlungen. Diese finden jeweils an einem Nachmittag während der Unterrichtszeit statt. Von der Bildungsdirektion angeordnete zusätzliche Versammlungen finden während der Unterrichtszeit statt. Weitere Versammlungen werden auf unterrichtsfreie Zeiten angesetzt.[^2]
+<sup>1</sup> Die Lehrpersonen und die Schulleiterinnen und Schulleiter versammeln sich jährlich zweimal zu den ordentlichen Kapitelversammlungen. Diese finden jeweils an einem Nachmittag während der Unterrichtszeit statt. Vom Volksschulamt angeordnete zusätzliche Versammlungen finden während der Unterrichtszeit statt. Weitere Versammlungen werden auf unterrichtsfreie Zeiten angesetzt.[^3]
 
-<sup>2</sup> Stimmberechtigt sind die Lehrpersonen und die Schulleiterinnen und Schulleiter gemäss § 1 des Lehrpersonalgesetzes[^3]. Die andern Lehrpersonen und die Schulleiterinnen und Schulleiter haben beratende Stimme.[^2]
+<sup>2</sup> Stimmberechtigt sind die Lehrpersonen und die Schulleiterinnen und Schulleiter gemäss § 1 des Lehrpersonalgesetzes[^4]. Die andern Lehrpersonen und die Schulleiterinnen und Schulleiter haben beratende Stimme.[^2]
 
 <sup>3</sup> Für die Beschlussfassung muss die Hälfte der zur Teilnahme verpflichteten Lehrpersonen anwesend sein.
 
@@ -66,7 +66,7 @@ Der Synodalvorstand
 
 <sup>2</sup> Sie nimmt zu wichtigen schulischen Fragen Stellung, insbesondere zu Lehrmitteln, zu wesentlichen Änderungen des Lehrplans sowie zu Änderungen wesentlicher Rechtserlasse, welche die Volksschule betreffen.
 
-<sup>3</sup> Bei der Begutachtung von Lehrmitteln, die nur eine Stufe betreffen, kann die Bildungsdirektion das Mitwirkungsrecht den privaten Lehrerorganisationen übertragen, welche die betroffene Stufe der Volksschule vertreten.
+<sup>3</sup> Bei der Begutachtung von Lehrmitteln, die nur eine Stufe betreffen, kann das Volksschulamt das Mitwirkungsrecht den privaten Lehrerorganisationen übertragen, welche die betroffene Stufe der Volksschule vertreten.[^3]
 
 ###### § 8[^2] 3. Teilnahmepflicht
 
@@ -263,4 +263,5 @@ Die Verordnung tritt am 15. Juni 2004 in Kraft.
 
 [^1]: OS 59, 147.
 [^2]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 627; ABl 2008, 2295). In Kraft seit 18. August 2008.
-[^3]: LS 412.31.
+[^3]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 207; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^4]: LS 412.31.
