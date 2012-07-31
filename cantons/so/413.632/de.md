@@ -1,183 +1,142 @@
 ---
 jurisdiction: "SO"
 number: "413.632"
-title: "Reglement über Assistenzlektionen an Volksschule und Kindergarten"
+title: "Reglement über Assistenzlektionen an der Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/81211/de"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.632/versions/4004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16439"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.632
-Reglement über Assistenzlektionen an
-Volksschule und Kindergarten
-Vom 30. Juni 2011 (Stand 1. August 2011)
 
-Das Amt für Volksschule und Kindergarten
-gestützt auf § 14decies der Vollzugsverordnung zum Volksschulgesetz vom
-5. Mai 19701) und die §§ 3 Ziffer 1 und 5 des Reglements über die Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige vom 28. Februar 20072)
+Reglement über Assistenzlektionen an der Volksschule\*
+
+Vom 30.06.2011 (Stand 01.08.2012)
+
+Das Volksschulamt
+
+gestützt auf § 14<sup>decies</sup> der Vollzugsverordnung zum Volksschulgesetz vom 5. Mai 1970[^1] und die §§ 3 Ziffer 1 und 5 des Reglements über die Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige vom 28. Februar 2007[^2]\*
+
 beschliesst:
-§ 1
-Geltungsbereich
-1
-Dieses Reglement regelt die Zuteilung von Assistenzlektionen in der Regelschule.
-§ 2
-Definition Abteilungen
-Eine Abteilung (Klasse) ist eine Gruppe von Schülerinnen und Schülern,
-die gemeinsam unterrichtet werden.
 
-1
+###### § 1 Geltungsbereich
 
-§ 3
+<sup>1</sup> Dieses Reglement regelt die Zuteilung von Assistenzlektionen in der Regelschule.
 
-Assistenzlektionen im Kindergarten
+###### § 2 Definition Abteilungen
 
-1
+<sup>1</sup> Eine Abteilung (Klasse) ist eine Gruppe von Schülerinnen und Schülern, die gemeinsam unterrichtet werden.
 
-Kinder einer Abteilung Assistenzlektionen
-25-26
-3.25 Lektionen zu 60 Minuten
-27-28
-6.50 Lektionen zu 60 Minuten
-29-31
-9.75 Lektionen zu 60 Minuten
-§ 4
+###### § 3 Assistenzlektionen im Kindergarten
 
-Assistenzlektionen in der Primarschule
+<sup>1</sup>
 
-1
+| Kinder einer altersgemischten Abteilung | Assistenzlektionen |
+|---|---|
+| 21-24\* | -\* |
+| 25\* | 4\* |
+| 26\* | 6\* |
+| 27\* | 8 |
+| 28-29\* | max. 10 |
+| 30-31\* | max. 12 |
 
-Schüler / Schülerinnen
-einer Abteilung
-21
-22
-23
-24
-25
-26
-27
-28-29
-30-31
+###### § 4 Assistenzlektionen in der Primarschule
 
-1)
-2)
+<sup>1</sup>
 
-einstufig
+| Schüler / Schülerinnen einer Abteilung | einstufig | zweistufig | mehrstufig |
+|---|---|---|---|
+| 21 | - | - | 6 |
+| 22 | - | - | 8 |
+| 23 | - | 4 | 10 |
+| 24 | - | 6 | 12 |
+| 25 | 4 | 8 | 14 |
+| 26 | 6 | 10 | 16 |
+| 27 | 8 | 10 | 18 |
+| 28-29 | max. 10 | 12 | 20 |
+| 30-31 | max. 12 | 12 | - |
 
-zweistufig
+###### § 5 Assistenzlektionen in der Sekundarschule E und P
 
-mehrstufig
+<sup>1</sup>
 
-4
-6
-8
-max. 10
-max. 12
+| Schüler / Schülerinnen einer Abteilung | einstufig | mehrstufig |
+|---|---|---|
+| 25 | - | 4 |
+| 26 | - | 6 |
+| 27 | 4 | 8 |
+| 28 | 8 | 10 |
+| 29 | max. 10 | 12 |
+| 30-31 | max. 12 | 12 |
 
-4
-6
-8
-10
-10
-12
-12
+###### § 6 Assistenzlektionen in der Sekundarschlule B
 
-6
-8
-10
-12
-14
-16
-18
-20
--
+<sup>1</sup>
 
-BGS 413.121.1.
-BGS 413.631.
+| Schüler / Schülerinnen einer Abteilung | Assistenzlektionen |
+|---|---|
+| 21 | max. 8 Lektionen |
+| 22 | max. 10 Lektionen |
+| 23 | Klassenteilung (max. 12 Lektionen) |
 
-GS 2011,35
+###### § 7 Assistenzlektionen für Kleinklassen
 
-1
+<sup>1</sup>
 
-413.632
-§ 5
+| Schüler / Schülerin einer Abteilung | einstufig | mehrstufig |
+|---|---|---|
+| 13 | - | max. 6 |
+| 14 | max. 6 | max. 8 |
+| 15 | max. 8 | max. 12 |
+| 16 | max. 10 | max. 12 |
 
-Assistenzlektionen in der Sekundarschule E und P
+###### § 8 Auslaufende Schularten der Sekundarstufe I
 
-1
+<sup>1</sup> Für die Abteilungen der auslaufenden Oberschule wird ab 19 Schüler/Schülerinnen auf Assistenzlektionen eingetreten. Für die auslaufenden Sekundar- und Bezirksschulen gelten die Regelungen wie für die Sekundarschulen, Anforderungsniveaus E und P.\*
 
-Schüler / Schülerinnen
-einer Abteilung
-25
-26
-27
-28
-29
-30-31
-§ 6
+Inkrafttreten am 1. August 2011.
 
-einstufig
-
-mehrstufig
-
-4
-8
-max. 10
-max. 12
-
-4
-6
-8
-10
-12
-12
-
-Assistenzlektionen in der Sekundarschlule B
-
-1
-
-Schüler / Schülerinnen einer
-Abteilung
-21
-22
-23
-§ 7
-
-Assistenzlektionen
-max. 8 Lektionen
-max. 10 Lektionen
-Klassenteilung (max. 12 Lektionen)
-
-Assistenzlektionen für Kleinklassen
-
-1
-
-Schüler / Schülerin
-einer Abteilung
-13
-14
-15
-16
-
-einstufig
-
-mehrstufig
-
-max. 6
-max. 8
-max. 10
-
-max. 6
-max. 8
-max. 12
-max. 12
-
-§ 8
-Auslaufende Schularten der Sekundarstufe I
-1
-Für die Abteilungen der auslaufenden Oberschule werden ab 19 Schüler/Schülerinnen Assistenzlektionen zugeteilt. Für die auslaufenden Sekundar- und Bezirksschulen gelten die Regelungen wie für die Sekundarschulen E und P.
-Dieses Reglement tritt am 1. August 2011 in Kraft.
 Publiziert im Amtsblatt vom 29. Juli 2011.
 
-2
+GS 2011, 35
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.06.2011 | 01.08.2011 | Erlass | Erstfassung | GS 2011, 35 |
+| 27.06.2012 | 01.08.2012 | Erlasstitel | geändert | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | Ingress | geändert | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "21-24" | umbenannt | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "21-24" / "Assistenzlektionen" | geändert | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "25" | umbenannt | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "25" / "Assistenzlektionen" | geändert | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "26" | umbenannt | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "26" / "Assistenzlektionen" | geändert | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "27" | eingefügt | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "28-29" | eingefügt | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 3 Abs. 1, Tabelle, "30-31" | eingefügt | GS 2012, 46 |
+| 27.06.2012 | 01.08.2012 | § 8 Abs. 1 | geändert | GS 2012, 46 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.06.2011 | 01.08.2011 | Erstfassung | GS 2011, 35 |
+| Erlasstitel | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 46 |
+| Ingress | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "21-24" | 27.06.2012 | 01.08.2012 | umbenannt | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "21-24" / "Assistenzlektionen" | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "25" | 27.06.2012 | 01.08.2012 | umbenannt | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "25" / "Assistenzlektionen" | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "26" | 27.06.2012 | 01.08.2012 | umbenannt | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "26" / "Assistenzlektionen" | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "27" | 27.06.2012 | 01.08.2012 | eingefügt | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "28-29" | 27.06.2012 | 01.08.2012 | eingefügt | GS 2012, 46 |
+| § 3 Abs. 1, Tabelle, "30-31" | 27.06.2012 | 01.08.2012 | eingefügt | GS 2012, 46 |
+| § 8 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 46 |
+
+[^1]: BGS 413.121.1.
+[^2]: BGS 413.631.
