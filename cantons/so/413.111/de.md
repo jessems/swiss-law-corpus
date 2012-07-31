@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/3857/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.08.2011)
+Vom 14.09.1969 (Stand 01.08.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -46,7 +46,7 @@ beschliesst:
 
 <sup>1</sup> Die Regelschule umfasst:
 
-- a) die Primarschule;
+- a)\* den Kindergarten und die Primarschule;
 - b)\* die Sekundarschule;
 - c)\* die Spezielle Förderung.
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 5<sup>bis</sup>\* Fachliche Leistungsvereinbarungen
 
-<sup>1</sup> Die fachlichen Leistungsvereinbarungen umschreiben für alle kantonalen und kommunalen Volksschul- und Kindergartenangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und Kontrollrechte der Trägerschaften.
+<sup>1</sup> Die fachlichen Leistungsvereinbarungen umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und Kontrollrechte der Trägerschaften.\*
 
 <sup>2</sup> Die kantonale Aufsichtsbehörde handelt die fachliche Leistungsvereinbarung mit der zuständigen kommunalen Aufsichtsbehörde aus.
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 5<sup>ter</sup>\* Leistungsauftrag
 
-<sup>1</sup> Der Leistungsauftrag umschreibt das kommunale Volksschul- und Kindergartenangebot, die zu erbringenden Leistungen der Schule und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und Kontrollrechte der Trägerschaften.
+<sup>1</sup> Der Leistungsauftrag umschreibt das kommunale Volksschulangebot, die zu erbringenden Leistungen der Schule und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und Kontrollrechte der Trägerschaften.\*
 
 <sup>2</sup> Die kommunale Aufsichtsbehörde erteilt den Leistungsauftrag dem zuständigen Schulleiter.
 
@@ -125,7 +125,7 @@ beschliesst:
 
 ###### § 10\* Stundenpläne
 
-<sup>1</sup> Die Verteilung der wöchentlichen Unterrichtsstunden (Stundenplan) erfolgt auf Grund der Bildungspläne durch den zuständigen Schulleiter in Verbindung mit der Lehrerschaft. Sie unterliegt der Genehmigung der kantonalen Aufsichtsbehörde.
+<sup>1</sup> Der Schulleiter erstellt die Stundenpläne (Verteilung der wöchentlichen Unterrichtsstunden) aufgrund der Bildungspläne in Absprache mit der Lehrerschaft.\*
 
 ###### § 10<sup>bis</sup>\* Blockzeiten
 
@@ -187,45 +187,47 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt den Schulgemeinden Beiträge an die Besoldungen für den Musikunterricht.
 
-###### § 18\* Kindergärten 1. Grundsatz
+###### § 18\* …
 
-<sup>1</sup> Die Gemeinden sind verpflichtet, den Besuch des Kindergartens während der letzten zwei Jahre vor Beginn der Schulpflicht zu ermöglichen.
-
-###### § 18<sup>bis</sup>\* 2. Staatsbeiträge
-
-<sup>1</sup> Der Kanton fördert kommunale und private Kindergärten durch Beiträge an die Besoldungen.
-
-<sup>2</sup> Der Regierungsrat legt die Voraussetzungen für die Ausrichtung dieser Beiträge fest.
+###### § 18<sup>bis</sup>\* …
 
 # 2. Schüler
 
-###### § 19 Schulpflicht a) allgemein
+###### § 19 Schulpflicht\*
 
-<sup>1</sup> Schulpflichtig werden die Kinder, die bis zum vorangehenden 30. April das sechste Altersjahr vollendet haben.\*
+<sup>1</sup> Die Schulpflicht dauert elf Jahre.\*
 
 <sup>2</sup> …\*
 
-<sup>3</sup> Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams, gestützt auf das Gesuch der Eltern, ob der Eintritt in die Primarschule um ein Jahr vorverlegt wird.\*
+<sup>2<sup>bis</sup></sup> Die Schüler werden mit dem vollendeten vierten Altersjahr (Stichtag 31. Juli) eingeschult.\*
+
+<sup>3</sup> Die Eltern können nach Rücksprache mit der Schulleitung entscheiden, ob ihr Kind ausnahmsweise ein Jahr später eingeschult werden soll. Eine frühere Einschulung ist ausgeschlossen.\*
 
 <sup>4</sup> …\*
 
-<sup>5</sup> Der Kantonsrat kann zur Koordination mit andern Kantonen die Bestimmungen über den Beginn der Schulpflicht abändern.
+<sup>4<sup>bis</sup></sup> Das Departement kann auf begründetes Gesuch hin bewilligen, dass ein überdurchschnittlich begabtes Kind die Schulpflicht beschleunigt absolvieren kann.\*
 
-###### § 20\* b) Befreiung von der Schulpflicht
+<sup>5</sup> …\*
 
-<sup>1</sup> Für die Befreiung von der Schulpflicht ist das Departement für Bildung und Kultur zuständig.
+###### § 20\* Befreiung von der Schulpflicht
+
+<sup>1</sup> Das Departement kann einen Schüler von der Schulpflicht befreien, wenn er einen der Volksschule gleichwertigen Unterricht in einer anderen öffentlichen oder staatlich anerkannten privaten Schule besucht, ein Angebot im Rahmen der vertikalen Durchlässigkeit im Berufsbildungswesen in Anspruch nimmt oder eine gleichwertige Bildung erfährt.\*
+
+<sup>2</sup> Nach einer Befreiung von der Schulpflicht tragen die Eltern die Verantwortung für die genügende Grundbildung des Kindes.\*
 
 ###### § 20<sup>bis</sup>\* …
 
-###### § 21 c) Dauer
+###### § 21 Nachobligatorisches Schuljahr\*
 
-<sup>1</sup> Die Schulpflicht dauert 9 Jahre.
+<sup>1</sup> Die Schulträger können ein fakultatives zwölftes Schuljahr führen.\*
 
-<sup>2</sup> Die Gemeinden können ein fakultatives zehntes Schuljahr einführen.
+<sup>2</sup> …\*
 
-###### § 22\* Begründete Schulversäumnisse
+###### § 22\* Absenzen und Dispensationen\*
 
-<sup>1</sup> Kein schulpflichtiges Kind darf ohne wichtigen Grund dem Unterricht fernbleiben. Ist ein solcher Grund vorauszusehen, muss vorher für das Versäumnis eine Bewilligung eingeholt werden. Diese wird bis zu 4 aufeinanderfolgenden Halbtagen von den Lehrern, bis zu 2 Wochen vom zuständigen Schulleiter und für eine längere Dauer durch die kantonale Aufsichtsbehörde erteilt. Ist das Schulversäumnis nicht vorauszusehen, soll es dem Lehrer möglichst bald gemeldet werden.
+<sup>1</sup> Ein schulpflichtiges Kind darf nicht ohne wichtigen Grund dem Unterricht fernbleiben.\*
+
+<sup>2</sup> Der Regierungsrat regelt Absenzen und Dispensationen vom gesamten Unterricht oder von einzelnen Fächern.\*
 
 ###### § 23\* Unbegründete Schulversäumnisse
 
@@ -312,11 +314,11 @@ beschliesst:
 
 ## 3.1. Regelschule\*
 
-### 3.1.1. Primarschule
+### 3.1.1. Kindergarten und Primarschule\*
 
 ###### § 28 Zweck
 
-<sup>1</sup> Die Primarschule vermittelt den Schülern eine schulische Grundausbildung und bereitet sie auf den Besuch der Sekundarschule vor. Sie fördert ihre Persönlichkeitsentwicklung und Selbstständigkeit.\*
+<sup>1</sup> Im Kindergarten- und Primarunterricht erwirbt das Kind schrittweise die Grundlagen der Sozialkompetenz und der schulischen Arbeitsweise. Es vervollständigt und festigt insbesondere die sprachlichen Grundlagen. Je nach seiner intellektuellen Entwicklung und emotionalen Reife wird es durch besondere Massnahmen zusätzlich unterstützt.\*
 
 ###### § 28<sup>bis</sup>\* …
 
@@ -328,7 +330,7 @@ beschliesst:
 
 ###### § 29\* Dauer
 
-<sup>1</sup> Die Primarschule umfasst die ersten sechs Jahresstufen. Der Kantonsrat kann zur Koordination mit andern Kantonen die Dauer der Primarschule regional oder allgemein abändern.
+<sup>1</sup> Der Kindergarten und die Primarschule umfassen acht Jahresstufen.\*
 
 ### 3.1.2. Sekundarschule\*
 
@@ -351,9 +353,9 @@ beschliesst:
 
 <sup>1</sup> Die Sekundarschule vermittelt den Schülern eine niveauspezifische Ausbildung, die ihnen den Eintritt in eine berufliche Grundbildung oder in eine weiterführende Schule ermöglicht. Sie fördert ihre Handlungsfähigkeit und ihr Verantwortungsbewusstsein.\*
 
-###### § 32 Besondere Aufgabe des neunten Schuljahres
+###### § 32 Besondere Aufgabe des dritten Sekundarschuljahres\*
 
-<sup>1</sup> Das neunte Schuljahr nimmt besonders Rücksicht auf die individuellen Begabungen und fördert die Berufsreife. Der Unterricht in Pflichtfächern und Wahlpflichtfächern wird im Bildungsplan geregelt.\*
+<sup>1</sup> Das dritte Sekundarschuljahr nimmt besondere Rücksicht auf die individuellen Begabungen und fördert die Berufswahlreife. Der Unterricht in Pflichtfächern, Wahlfächern und Begabungsgruppen wird im Bildungsplan geregelt.\*
 
 <sup>2</sup> Vom Bildungsplan abweichende Formen des neunten Schuljahres bedürfen der Genehmigung der kantonalen Aufsichtsbehörde.\*
 
@@ -361,11 +363,7 @@ beschliesst:
 
 ###### § 34\* …
 
-###### § 35 Dispensation
-
-<sup>1</sup> Vom neunten Schuljahr wird dispensiert, wer einen weiterführenden, allgemeinbildenden und gleichwertigen Unterricht in einer andern öffentlichen oder privaten Schule besucht.
-
-<sup>2</sup> Zuständig für die Dispensation ist die kantonale Aufsichtsbehörde.\*
+###### § 35\* …
 
 ### 3.1.3. Spezielle Förderung\*
 
@@ -386,7 +384,7 @@ beschliesst:
 - e) zugezogene Schüler im Bereich der Frühfremdsprachen unterstützen;
 - f) regionale Kleinklassen für Schüler mit besonderen Bedürfnissen anbieten, die vorübergehend nicht im Rahmen der Regelschulklasse geschult werden können.
 
-<sup>3</sup> Die kommunale Aufsichtsbehörde kann die Spezielle Förderung gemäss Absatz 2 Buchstaben b-e auch im Kindergarten anbieten.\*
+<sup>3</sup> …\*
 
 ###### § 36<sup>bis</sup>\* Anordnung
 
@@ -410,7 +408,7 @@ beschliesst:
 
 ###### § 37\* Ziel
 
-<sup>1</sup> Die Sonderschulen und Schulheime fördern Kinder und Jugendliche mit einer Behinderung, welche dem Unterricht im Rahmen des Regelkindergartens oder der Regelschule nicht zu folgen vermögen.
+<sup>1</sup> Die Sonderschulen und Schulheime fördern Kinder und Jugendliche mit einer Behinderung, welche dem Unterricht im Rahmen der Regelschule nicht zu folgen vermögen.\*
 
 <sup>2</sup> Sie unterstützen deren Persönlichkeitsentwicklung und selbstständige Lebensführung, ermöglichen die gesellschaftliche Integration und vermitteln eine der Behinderung angepasste Schulbildung.
 
@@ -425,7 +423,7 @@ beschliesst:
 - e) behinderungsbedingte Schulheimaufenthalte (Internate);
 - f) behinderungsbedingte Schülertransporte.
 
-<sup>2</sup> Das Angebot beginnt vom Kindergartenalter an und dauert bis zum Abschluss der Volksschule.
+<sup>2</sup> Das Angebot beginnt mit Schuleintritt und dauert bis zum Abschluss der Volksschule.\*
 
 <sup>3</sup> Das Angebot kann in begründeten Fällen längstens bis zum 20. Altersjahr ausgedehnt werden.
 
@@ -441,7 +439,7 @@ beschliesst:
 
 ###### § 37<sup>quater</sup>\* Integration
 
-<sup>1</sup> Schüler, deren schulische Ausbildung wegen Behinderungen erschwert ist, haben Anrecht darauf, dass eine integrative Schulungsmöglichkeit in einer Regelkindergarten- oder in einer Regelschulklasse geprüft wird.
+<sup>1</sup> Schüler, deren schulische Ausbildung wegen Behinderungen erschwert ist, haben Anrecht darauf, dass eine integrative Schulung in einer Regelschulklasse geprüft wird.\*
 
 <sup>2</sup> Die schulische Integration wird mit besonderen Massnahmen ermöglicht, namentlich mit:
 
@@ -547,9 +545,9 @@ beschliesst:
 
 <sup>1</sup> Für den Besuch einer Schule einer anderen Gemeinde oder eines anderen öffentlichen Schulträgers kann diese von der entlasteten Schulgemeinde ein Schulgeld erheben. Der Regierungsrat bestimmt seine Höhe.
 
-###### § 48\* Transport-, Unterkunfts- und Verpflegungskosten für Schule und Kindergarten
+###### § 48\* Unterkunfts- und Verpflegungskosten\*
 
-<sup>1</sup> Bei unverhältnismässig weitem oder beschwerlichem Schulweg oder Weg zum Kindergarten hat die Gemeinde allfällige Kosten für auswärtige Unterkunft zu übernehmen und an Auslagen für auswärtige Verpflegung einen angemessenen Beitrag zu leisten. Der Kanton beteiligt sich an den Kosten.\*
+<sup>1</sup> Bei unverhältnismässig weitem oder beschwerlichem Schulweg hat die Gemeinde allfällige Kosten für auswärtige Unterkunft zu übernehmen und an Auslagen für auswärtige Verpflegung einen angemessenen Beitrag zu leisten. Der Kanton beteiligt sich an den Kosten.\*
 
 <sup>2</sup> Der Regierungsrat legt die Höhe der Unterkunfts- und Verpflegungskostenbeiträge fest.\*
 
@@ -568,14 +566,14 @@ beschliesst:
 
 ###### § 50\* Lehrberechtigung
 
-<sup>1</sup> Die Lehrberechtigung bestätigt die fachliche Qualifikation einer Lehrperson und wird von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erteilt und entzogen. Vorbehalten bleibt § 95<sup>bis</sup>.
+<sup>1</sup> Die Lehrberechtigung bestätigt die fachliche Qualifikation einer Lehrperson und wird grundsätzlich von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erteilt und entzogen. Vorbehalten bleibt § 95<sup>bis</sup>.\*
 
-<sup>2</sup> Als Lehrperson für die entsprechende Schulart und Schulstufe kann angestellt werden, wer über ein von der EDK anerkanntes Lehrdiplom (Lehrberechtigung) verfügt.
+<sup>2</sup> Als Lehrperson für die entsprechende Schulart und Schulstufe kann angestellt werden, wer über ein von der EDK anerkanntes Lehrdiplom (Lehrberechtigung) oder eine Gleichwertigkeitsanerkennung des Departements verfügt.\*
 
-<sup>3</sup> Lehrpersonen, deren Lehrdiplome nicht anerkannt sind, können bis zum Erwerb des Lehrdiploms wie folgt angestellt werden:
+<sup>3</sup> Lehrpersonen, deren Lehrdiplome nicht anerkannt sind und die über keine Gleichwertigkeitsanerkennung verfügen, können während vier Jahren nur befristet angestellt werden.\*
 
-- a) befristet bis längstens vier Jahre;
-- b) als Stellvertreter oder als Stellvertreterin.
+- a)\* …
+- b)\* …
 
 ###### § 50<sup>bis</sup>\* Unterrichtsberechtigung
 
@@ -614,7 +612,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulleiter hat freie Lehrerstellen der kantonalen Aufsichtsbehörde anzuzeigen. Diese trifft die für die Stellenbesetzung nötigen Anordnungen.\*
 
-<sup>2</sup> Freie Lehrerstellen können zur Neubesetzung nur auf Beginn eines neuen Schuljahres ausgeschrieben werden.
+<sup>2</sup> …\*
 
 ###### § 56\* Zeitpunkt der Anstellungen
 
@@ -678,28 +676,28 @@ beschliesst:
 
 ###### § 65\* …
 
-###### § 66\* Weiterbildung a) Begriff und Leitung
+###### § 66\* Weiterbildung\*
 
-<sup>1</sup> Die Weiterbildung der Lehrer der Volksschule und Kindergärtnerinnen besteht aus:
+<sup>1</sup> Die Weiterbildung der Lehrer besteht aus\*
 
-- a) der Ausbildung neuer Lehrer für besondere Schularten und neue zusätzliche Fächer und Aufgaben;
-- b) dem Erhalten und der Erweiterung von Kenntnissen und Fähigkeiten der Lehrer und Kindergärtnerinnen;
+- a)\* der zusätzlichen Ausbildung neuer Lehrer für besondere Schularten und neue zusätzliche Fächer und Aufgaben;
+- b)\* dem Erhalten und Erweitern von Kenntnissen und Fähigkeiten der Lehrer;
 - c) der Erneuerung und Vertiefung der Unterrichtskompetenz;
 - d) der Qualitätssicherung.
 
-<sup>2</sup> Die Weiterbildung der Lehrer der Volksschule und der Kindergärtnerinnen wird der Pädagogischen Fachhochschule übertragen.
+<sup>2</sup> Die kantonale Aufsichtsbehörde sorgt mittels Dienstleistungsverträgen mit Dritten für das kantonale Weiterbildungsangebot für Lehrer.\*
 
-###### § 67\* b) Durchführung
+###### § 67\* Weiterbildungspflicht und -kosten\*
 
-<sup>1</sup> Die kantonale Aufsichtsbehörde und die Schulleiter im Einvernehmen mit dieser können die Lehrer und Kindergärtnerinnen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und -veranstaltungen verpflichten. Sie unterstützen die durch die Pädagogische Fachhochschule und durch die Lehrervereine organisierte, aufeinander abgestimmte Weiterbildung der Lehrer und Kindergärtnerinnen.
+<sup>1</sup> Die kantonale Aufsichtsbehörde und die Schulleiter können die Lehrpersonen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und -veranstaltungen verpflichten. Die Schulleiter holen vorgängig das Einverständnis der kantonalen Aufsichtsbehörde ein.\*
 
-<sup>2</sup> Der Regierungsrat regelt die Verteilung der Kosten der Weiterbildung der Lehrer und Kindergärtnerinnen zwischen Kanton, Gemeinden und Lehrern.
+<sup>2</sup> Der Regierungsrat regelt die Verteilung der Weiterbildungskosten zwischen Kanton, Gemeinden und Lehrern.\*
 
 <sup>3</sup> Der Regierungsrat kann Formen der Intensivweiterbildung einführen.
 
 ###### § 68 Lehrervereine
 
-<sup>1</sup> Die Lehrervereine und die Stufen- und Fachkonferenzen dienen dem Departement für Bildung und Kultur als Organe der Vernehmlassung und der Lehrerfortbildung.
+<sup>1</sup> Die Lehrervereine und die Stufen- und Fachkonferenzen dienen dem Departement als Organe der Vernehmlassung und der Lehrerweiterbildung.\*
 
 <sup>2</sup> …\*
 
@@ -725,18 +723,18 @@ beschliesst:
 
 <sup>1</sup> Die kommunale Aufsichtsbehörde hat insbesondere folgende Aufgaben:
 
-- a) sie legt das kommunale Volksschul- und Kindergartenangebot der Schulgemeinde unter Berücksichtigung der kantonalen Vorgaben fest;
+- a)\* sie legt das kommunale Volksschulangebot der Schulgemeinde unter Berücksichtigung der kantonalen Vorgaben fest;
 - b) sie passt die Ausgestaltung der Schulleitung den örtlichen Gegebenheiten an;
 - c) sie schliesst die fachliche Leistungsvereinbarung mit den zu erreichenden Zielen mit der kantonalen Aufsichtsbehörde ab;
 - d) sie erteilt dem Schulleiter den Leistungsauftrag;
-- e) sie erstellt ihre mehrjährige Sach- und Finanzplanung, ihre Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschul- und Kindergartenangebots;
-- f) sie sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschul- und Kindergartenangebot;
-- g) sie prüft die Einhaltung des Voranschlages für Volksschule und Kindergarten im Sinne der Rechtskontrolle;
+- e)\* sie erstellt ihre mehrjährige Sach- und Finanzplanung, ihre Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots;
+- f)\* sie sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot;
+- g)\* sie prüft die Einhaltung des Voranschlages für die Volksschule im Sinne der Rechtskontrolle;
 - h) sie genehmigt das Leitbild und das Schulprogramm;
 - i) sie stellt die Schulleitung an;
 - j)\* …
 - k) sie überprüft die Tätigkeit des Schulleiters und die Qualität der Aufgabenerfüllung;
-- l) sie sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen;
+- l)\* sie sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen.
 - m)\* …
 
 <sup>2</sup> …\*
@@ -818,7 +816,7 @@ beschliesst:
 
 <sup>2</sup> Es ist verantwortlich für
 
-- a) das Erreichen der Wirkungsziele der Volksschule und des Kindergartens und der Ziele der einzelnen Stufen durch eine hohe Qualität des Volksschul- und Kindergartenangebots im ganzen Kanton;
+- a)\* das Erreichen der Wirkungsziele der Volksschule und der Ziele der einzelnen Stufen durch eine hohe Qualität des Volksschulangebots im ganzen Kanton;
 - b) die Weiterentwicklung des Schulsystems und dessen Anpassung an die aktuellen Erfordernisse.
 
 <sup>3</sup> Das Departement für Bildung und Kultur ist den kommunalen Aufsichtsbehörden fachlich vorgesetzt, verkehrt mit ihnen direkt und ist ihnen gegenüber verfügungsberechtigt.
@@ -827,23 +825,23 @@ beschliesst:
 
 - a) die zu verwendenden Lehrmittel;
 - b) die Standardbildungspläne;
-- c) die Stundentafeln;
+- c)\* die Lektionentafeln;
 - d) die in § 25 Absatz 3 erwähnten Bereiche;
 - e) weitere Bereiche, soweit sie nicht einer anderen kantonalen Behörde übertragen sind.
 
-### 6.2.3. Amt für Volksschule und Kindergarten\*
+### 6.2.3. Volksschulamt\*
 
-###### § 80\* Kantonale Aufsichtsbehörde
+###### § 80\* Volksschulamt\*
 
-<sup>1</sup> Die allgemeine Aufsicht über die gesamte Volksschule und die vom Kanton subventionierten Kindergärten obliegt dem Amt für Volksschule und Kindergarten.
+<sup>1</sup> Das Volksschulamt ist die kantonale Aufsichtsbehörde für die gesamte Volksschule.\*
 
 <sup>2</sup> Es ist zuständig für die Vollzugsmassnahmen, die durch Gesetz und Verordnung nicht anderen Organen übertragen sind.
 
-<sup>3</sup> Dem Amt für Volksschule und Kindergarten obliegt insbesondere die Bearbeitung der pädagogischen, didaktischen, organisatorischen und personaladministrativen Belange der Volksschule und des Kindergartens im Hinblick auf eine optimale Unterstützung, Koordination und Weiterentwicklung der Angebote für Volksschule und Kindergarten.
+<sup>3</sup> Ihm obliegt insbesondere die Bearbeitung der pädagogischen, didaktischen, organisatorischen und personaladministrativen Belange der Volksschule im Hinblick auf eine optimale Unterstützung, Koordination und Weiterentwicklung der Volksschulangebote.\*
 
-<sup>4</sup> Die kantonale Aufsichtsbehörde schliesst mit der kommunalen Aufsichtsbehörde die fachliche Leistungsvereinbarung für das kommunale Volksschul- und Kindergartenangebot ab.
+<sup>4</sup> …\*
 
-<sup>5</sup> Das Amt für Volksschule und Kindergarten überwacht die Einhaltung der kantonalen Vorgaben.
+<sup>5</sup> Es überwacht die Einhaltung der kantonalen Vorgaben.\*
 
 ###### § 81\* …
 
@@ -975,6 +973,14 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat kann für den Bereich der Speziellen Förderung nach Anhören der Einwohnergemeinden einen Sozialindex einführen.\*
 
+## 7.4. Übergangsbestimmung zur Teilrevision vom 10. März 2010\*
+
+###### § 100\* Stichtag zur Einschulung
+
+<sup>1</sup> Als Stichtag für das Schuljahr 2012/2013 gilt der 31. Mai 2012.
+
+<sup>2</sup> Als Stichtag für das Schuljahr 2013/2014 gilt der 30. Juni 2013.
+
 Inkrafttreten am 15. April 1970.
 
 § 53 Absatz 2 am 16. September 1969.
@@ -1091,6 +1097,7 @@ GS 84, 361
 | 26.11.2006 | 01.01.2008 | § 19 Abs. 2 | aufgehoben | - |
 | 26.11.2006 | 01.01.2008 | § 20 | totalrevidiert | - |
 | 26.11.2006 | 01.08.2011 | § 20<sup>bis</sup> | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.01.2008 | § 25 Abs. 4 | geändert | GS 101, 227 |
 | 26.11.2006 | 01.01.2008 | § 27 | aufgehoben | - |
 | 26.11.2006 | 01.08.2011 | § 28 Abs. 1 | geändert | GS 101, 227 |
 | 26.11.2006 | 01.08.2011 | § 28<sup>bis</sup> | eingefügt | GS 101, 227 |
@@ -1192,6 +1199,21 @@ GS 84, 361
 | 29.10.2008 | 01.01.2009 | § 87<sup>ter</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 87<sup>quater</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 87<sup>quinquies</sup> | eingefügt | - |
+| 10.03.2010 | 01.08.2012 | § 3<sup>bis</sup> Abs. 1, a) | geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 18 | aufgehoben | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 18<sup>bis</sup> | aufgehoben | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 19 | Sachüberschrift geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 19 Abs. 1 | geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 19 Abs. 2<sup>bis</sup> | eingefügt | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 19 Abs. 3 | geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 19 Abs. 4<sup>bis</sup> | eingefügt | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 19 Abs. 5 | aufgehoben | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 21 | Sachüberschrift geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 21 Abs. 1 | geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 21 Abs. 2 | aufgehoben | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | Titel 3.1.1. | geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 28 Abs. 1 | geändert | GS 105, 49 |
+| 10.03.2010 | 01.08.2012 | § 29 Abs. 1 | geändert | GS 105, 49 |
 | 03.11.2010 | 01.01.2011 | § 5<sup>quater</sup> | eingefügt | GS 105, 218 |
 | 03.11.2010 | 01.01.2011 | Titel 6.1.1. | geändert | GS 105, 218 |
 | 03.11.2010 | 01.01.2011 | § 70 | totalrevidiert | GS 105, 218 |
@@ -1203,7 +1225,53 @@ GS 84, 361
 | 03.11.2010 | 01.01.2011 | § 72 Abs. 2 | aufgehoben | GS 105, 218 |
 | 03.11.2010 | 01.01.2011 | § 72<sup>bis</sup> | eingefügt | GS 105, 218 |
 | 03.11.2010 | 01.01.1011 | § 79 Abs. 2 | aufgehoben | GS 105, 218 |
-| 26.11.2011 | 01.01.2008 | § 25 Abs. 4 | geändert | GS 101, 227 |
+| 24.01.2012 | 01.08.2012 | § 5<sup>bis</sup> Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 5<sup>ter</sup> Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 10 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 20 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 20 Abs. 2 | eingefügt | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 22 | Sachüberschrift geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 22 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 22 Abs. 2 | eingefügt | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 32 | Sachüberschrift geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 32 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 35 | aufgehoben | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 36 Abs. 3 | aufgehoben | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 37 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 37<sup>bis</sup> Abs. 2 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 37<sup>quater</sup> Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 48 | Sachüberschrift geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 48 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 50 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 50 Abs. 2 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 50 Abs. 3 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 50 Abs. 3, a) | aufgehoben | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 50 Abs. 3, b) | aufgehoben | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 55 Abs. 2 | aufgehoben | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 66 | Sachüberschrift geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 66 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 66 Abs. 1, a) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 66 Abs. 1, b) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 66 Abs. 2 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 67 | Sachüberschrift geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 67 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 67 Abs. 2 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 68 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 72 Abs. 1, a) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 72 Abs. 1, e) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 72 Abs. 1, f) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 72 Abs. 1, g) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 72 Abs. 1, l) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 79<sup>ter</sup> Abs. 2, a) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 79<sup>ter</sup> Abs. 4, c) | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | Titel 6.2.3. | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 80 | Sachüberschrift geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 80 Abs. 1 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 80 Abs. 3 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 80 Abs. 4 | aufgehoben | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 80 Abs. 5 | geändert | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | Titel 7.4. | eingefügt | GS 2012, 5 |
+| 24.01.2012 | 01.08.2012 | § 100 | eingefügt | GS 2012, 5 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1213,6 +1281,7 @@ GS 84, 361
 | § 3 | 26.11.2006 | 01.01.2008 | totalrevidiert | GS 101, 227 |
 | § 3 | 16.05.2007 | 01.01.2008 | totalrevidiert | - |
 | § 3<sup>bis</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
+| § 3<sup>bis</sup> Abs. 1, a) | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | § 3<sup>bis</sup> Abs. 1, b) | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
 | § 3<sup>bis</sup> Abs. 1, c) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 3<sup>ter</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
@@ -1220,7 +1289,9 @@ GS 84, 361
 | § 5 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
 | § 5 Abs. 1 | 16.05.2007 | 01.01.2008 | geändert | - |
 | § 5<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
+| § 5<sup>bis</sup> Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 5<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
+| § 5<sup>ter</sup> Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 5<sup>quater</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
 | § 6 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 7 Abs. 2 | 07.12.1986 | 16.04.1988 | geändert | - |
@@ -1229,6 +1300,7 @@ GS 84, 361
 | § 8 Abs. 3 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 9 Abs. 2 | 07.12.1986 | 16.04.1988 | eingefügt | - |
 | § 10 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 10 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 10<sup>bis</sup> | 22.03.2006 | 01.08.2007 | eingefügt | - |
 | § 11 | 04.07.2000 | 01.08.2001 | totalrevidiert | - |
 | § 12 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
@@ -1241,16 +1313,32 @@ GS 84, 361
 | § 14<sup>bis</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 14<sup>bis</sup> Abs. 2 | 29.10.2008 | 01.01.2009 | geändert | - |
 | § 18 | 07.06.1998 | 01.08.1998 | totalrevidiert | - |
+| § 18 | 10.03.2010 | 01.08.2012 | aufgehoben | GS 105, 49 |
 | § 18<sup>bis</sup> | 07.06.1998 | 01.08.1998 | eingefügt | - |
+| § 18<sup>bis</sup> | 10.03.2010 | 01.08.2012 | aufgehoben | GS 105, 49 |
+| § 19 | 10.03.2010 | 01.08.2012 | Sachüberschrift geändert | GS 105, 49 |
 | § 19 Abs. 1 | 26.11.2006 | 01.01.2008 | geändert | - |
+| § 19 Abs. 1 | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | § 19 Abs. 2 | 26.11.2006 | 01.01.2008 | aufgehoben | - |
+| § 19 Abs. 2<sup>bis</sup> | 10.03.2010 | 01.08.2012 | eingefügt | GS 105, 49 |
 | § 19 Abs. 3 | 24.04.2005 | 01.08.2006 | geändert | - |
+| § 19 Abs. 3 | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | § 19 Abs. 4 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 19 Abs. 4 | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
+| § 19 Abs. 4<sup>bis</sup> | 10.03.2010 | 01.08.2012 | eingefügt | GS 105, 49 |
+| § 19 Abs. 5 | 10.03.2010 | 01.08.2012 | aufgehoben | GS 105, 49 |
 | § 20 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
+| § 20 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 20 Abs. 2 | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
 | § 20<sup>bis</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
 | § 20<sup>bis</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
+| § 21 | 10.03.2010 | 01.08.2012 | Sachüberschrift geändert | GS 105, 49 |
+| § 21 Abs. 1 | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
+| § 21 Abs. 2 | 10.03.2010 | 01.08.2012 | aufgehoben | GS 105, 49 |
 | § 22 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 22 | 24.01.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 5 |
+| § 22 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 22 Abs. 2 | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
 | § 23 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
 | § 24 | 24.04.2005 | 01.08.2006 | aufgehoben | - |
 | § 24<sup>bis</sup> | 31.08.2004 | 01.01.2005 | eingefügt | - |
@@ -1264,12 +1352,14 @@ GS 84, 361
 | § 24<sup>quinquies</sup> | 31.08.2004 | 01.01.2005 | eingefügt | - |
 | § 24<sup>sexies</sup> | 31.08.2004 | 01.01.2005 | eingefügt | - |
 | § 25 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
+| § 25 Abs. 4 | 26.11.2006 | 01.01.2008 | geändert | GS 101, 227 |
 | § 25 Abs. 4 | 29.10.2008 | 01.01.2009 | aufgehoben | - |
-| § 25 Abs. 4 | 26.11.2011 | 01.01.2008 | geändert | GS 101, 227 |
 | § 26 | 29.11.1998 | 01.08.1999 | aufgehoben | - |
 | § 27 | 26.11.2006 | 01.01.2008 | aufgehoben | - |
 | Titel 3.1. | 16.05.2007 | 01.01.2008 | geändert | - |
+| Titel 3.1.1. | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | § 28 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 28 Abs. 1 | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | § 28<sup>bis</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
 | § 28<sup>bis</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
 | § 28<sup>ter</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
@@ -1279,6 +1369,7 @@ GS 84, 361
 | § 28<sup>quinquies</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
 | § 28<sup>quinquies</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
 | § 29 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
+| § 29 Abs. 1 | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | Titel 3.1.2. | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
 | § 30 | 26.11.2006 | 01.08.2011 | Sachüberschrift geändert | GS 101, 227 |
 | § 30 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
@@ -1293,11 +1384,14 @@ GS 84, 361
 | § 30 Abs. 3 | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
 | § 30 Abs. 4 | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
 | § 31 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 32 | 24.01.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 5 |
 | § 32 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 32 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 32 Abs. 2 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 33 | 26.11.2006 | 01.08.2011 | aufgehoben | GS 101, 227 |
 | § 34 | 26.11.2006 | 01.08.2011 | aufgehoben | GS 101, 227 |
 | § 34 Abs. 4 | 29.06.2005 | 01.01.2007 | eingefügt | - |
+| § 35 | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
 | § 35 Abs. 2 | 24.04.2005 | 01.08.2006 | geändert | - |
 | Titel 3.1.3. | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
 | § 36 | 26.11.2006 | 01.08.2011 | aufgehoben | GS 101, 227 |
@@ -1308,6 +1402,7 @@ GS 84, 361
 | § 36 Abs. 1, c) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 36 Abs. 2 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 36 Abs. 3 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 3 | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
 | § 36<sup>bis</sup> | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 36<sup>ter</sup> | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | Titel 3.2. | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
@@ -1316,9 +1411,12 @@ GS 84, 361
 | Titel 3.2.1. | 16.05.2007 | 01.01.2008 | geändert | - |
 | § 37 | 26.11.2006 | 01.08.2011 | totalrevidiert | GS 101, 227 |
 | § 37 | 16.05.2007 | 01.01.2008 | totalrevidiert | - |
+| § 37 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 37<sup>bis</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
+| § 37<sup>bis</sup> Abs. 2 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 37<sup>ter</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 37<sup>quater</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
+| § 37<sup>quater</sup> Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 37<sup>quinquies</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | Titel 3.2.2. | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 37<sup>sexies</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
@@ -1337,11 +1435,18 @@ GS 84, 361
 | § 46 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
 | § 47 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
 | § 48 | 07.06.1998 | 01.08.1998 | totalrevidiert | - |
+| § 48 | 24.01.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 5 |
 | § 48 Abs. 1 | 28.08.2007 | 01.01.2009 | geändert | - |
+| § 48 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 48 Abs. 2 | 28.08.2007 | 01.01.2009 | geändert | - |
 | Titel 5.1. | 27.06.2006 | 01.08.2007 | geändert | - |
 | § 49 | 27.06.2006 | 01.08.2007 | totalrevidiert | - |
 | § 50 | 27.06.2006 | 01.08.2007 | totalrevidiert | - |
+| § 50 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 50 Abs. 2 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 50 Abs. 3 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 50 Abs. 3, a) | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
+| § 50 Abs. 3, b) | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
 | § 50<sup>bis</sup> | 27.06.2006 | 01.08.2007 | eingefügt | - |
 | § 51 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | Titel 5.2. | 08.11.2000 | 01.08.2001 | geändert | - |
@@ -1352,6 +1457,7 @@ GS 84, 361
 | § 54 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 55 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 55 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
+| § 55 Abs. 2 | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
 | § 56 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | Titel 5.3. | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 57 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
@@ -1366,7 +1472,16 @@ GS 84, 361
 | § 64 | 27.06.2006 | 01.08.2007 | aufgehoben | - |
 | § 65 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 66 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 66 | 24.01.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 5 |
+| § 66 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 66 Abs. 1, a) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 66 Abs. 1, b) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 66 Abs. 2 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 67 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 67 | 24.01.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 5 |
+| § 67 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 67 Abs. 2 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 68 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 68 Abs. 2 | 26.11.2006 | 01.01.2008 | aufgehoben | - |
 | § 69 | 27.09.1998 | 01.01.1999 | aufgehoben | - |
 | Titel 6. | 29.10.2008 | 01.01.2009 | geändert | - |
@@ -1380,7 +1495,12 @@ GS 84, 361
 | § 71 Abs. 2 | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
 | § 72 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
 | § 72 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105, 218 |
+| § 72 Abs. 1, a) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 72 Abs. 1, e) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 72 Abs. 1, f) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 72 Abs. 1, g) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 72 Abs. 1, j) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105, 218 |
+| § 72 Abs. 1, l) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 72 Abs. 1, m) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105, 218 |
 | § 72 Abs. 2 | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105, 218 |
 | § 72<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
@@ -1403,8 +1523,16 @@ GS 84, 361
 | § 79 Abs. 2 | 03.11.2010 | 01.01.1011 | aufgehoben | GS 105, 218 |
 | § 79<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 79<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
+| § 79<sup>ter</sup> Abs. 2, a) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 79<sup>ter</sup> Abs. 4, c) | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | Titel 6.2.3. | 24.04.2005 | 01.08.2006 | geändert | - |
+| Titel 6.2.3. | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 80 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 80 | 24.01.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 5 |
+| § 80 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 80 Abs. 3 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 80 Abs. 4 | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
+| § 80 Abs. 5 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 81 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 82 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 83 | 04.07.2000 | 01.08.2001 | aufgehoben | - |
@@ -1428,6 +1556,8 @@ GS 84, 361
 | § 99 | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 99 Abs. 3 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 99 Abs. 4 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| Titel 7.4. | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
+| § 100 | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
 
 [^1]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
 [^2]: GS 92, 325 (BGS 131.1).
