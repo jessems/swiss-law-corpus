@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.223"
 title: "Beschluss des Regierungsrates über den Beitritt zur Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen)"
 lang: "de"
-version: "2001-09-19"
-source: "https://zh.odat.ch/cc/412.223-037.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/412.223-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21913"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -21,7 +21,7 @@ gestützt auf § 34 des Mittelschulgesetzes vom 13. Juni 1999[^2] sowie § 36 de
 beschliesst:
 
 - I. Der Kanton Zürich tritt der Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) vom 1. März 2001 bei.
-- II. Die Bildungsdirektion bezeichnet die Schulen mit Standort im Kanton Zürich, die dem Abkommen unterstellt werden, und die Studiengänge der Vereinbarungskantone, für die das Schulgeld übernommen wird.
+- II. [^4] Das Mittelschul- und Berufsbildungsamt bezeichnet die Schulen mit Standort im Kanton Zürich, die dem Abkommen unterstellt werden, und die Studiengänge der Vereinbarungskantone, für die das Schulgeld übernommen wird.
 - III. Veröffentlichung in der Gesetzessammlung.
 
 # Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen)
@@ -36,27 +36,29 @@ vereinbaren:
 
 ###### Art. 1 Zweck
 
-Die Vereinbarung bezweckt die Regelung des Zugangs zu ausserkantonalen Schulen, die Leistung von Schulbeiträgen durch den Wohnsitzkanton sowie die Gleichstellung von Auszubildenden aus Vereinbarungskantonen.
+<sup>1</sup> Die Vereinbarung bezweckt die Regelung des Zugangs zu ausserkantonalen Schulen, die Leistung von Schulbeiträgen durch den Wohnsitzkanton sowie die Gleichstellung von Auszubildenden aus Vereinbarungskantonen.
 
-Die Aufteilung der Schulbeiträge zwischen Wohnsitzkanton, Wohnsitzgemeinde und Dritten richtet sich nach dem Recht des Wohnsitzkantons.
+<sup>2</sup> Die Aufteilung der Schulbeiträge zwischen Wohnsitzkanton, Wohnsitzgemeinde und Dritten richtet sich nach dem Recht des Wohnsitzkantons.
 
-###### Art. 2 Geltungsbereich – a) Grundsatz
+###### Art. 2 Geltungsbereich – a. Grundsatz
 
-Die Vereinbarung gilt für den Zugang und den Besuch von
+<sup>1</sup> Die Vereinbarung gilt für den Zugang und den Besuch von
 
-- a) gymnasialen Maturitätsschulen, Handelsmittelschulen und Diplommittelschulen,
-- b) Ausbildungsgängen zur Erlangung der Berufsmaturität nach der Lehre,
-- c) Schulen auf der Sekundarstufe II für die Lehrerbildung. Sie kann auf öffentliche Schulen und auf solche mit privatrechtlicher Trägerschaft angewendet werden.
+- a. gymnasialen Maturitätsschulen, Handelsmittelschulen und Diplommittelschulen,
+- b. Ausbildungsgängen zur Erlangung der Berufsmaturität nach der Lehre,
+- c. Schulen auf der Sekundarstufe II für die Lehrerbildung.
 
-###### Art. 3 b) Unterstellung
+<sup>2</sup> Sie kann auf öffentliche Schulen und auf solche mit privatrechtlicher Trägerschaft angewendet werden.
 
-Der Standortkanton bezeichnet die Schulen, die er der Vereinbarung unterstellen will.
+###### Art. 3 b. Unterstellung
 
-Der Wohnsitzkanton bezeichnet die Schulen, für die er die Vereinbarung anwenden will.
+<sup>1</sup> Der Standortkanton bezeichnet die Schulen, die er der Vereinbarung unterstellen will.
 
-Massgebend ist die Liste im Anhang 1 dieser Vereinbarung.
+<sup>2</sup> Der Wohnsitzkanton bezeichnet die Schulen, für die er die Vereinbarung anwenden will.
 
-###### Art. 4 c) Vorbehalt
+<sup>3</sup> Massgebend ist die Liste im Anhang 1 dieser Vereinbarung.
+
+###### Art. 4 c. Vorbehalt
 
 Besondere Vereinbarungen zwischen Kantonen, insbesondere zum Besuch von Schulen in Grenzregionen, bleiben vorbehalten.
 
@@ -66,25 +68,25 @@ Auszubildende aus Vereinbarungskantonen sind solchen mit Wohnsitz im Standortkan
 
 ###### Art. 6 Schulgelder und Gebühren
 
-Die Schulen können von den Auszubildenden Schulgelder und Gebühren erheben.
+<sup>1</sup> Die Schulen können von den Auszubildenden Schulgelder und Gebühren erheben.
 
-Diese sind für Auszubildende aus dem Standortkanton und solchen aus Vereinbarungskantonen gleich hoch.
+<sup>2</sup> Diese sind für Auszubildende aus dem Standortkanton und solchen aus Vereinbarungskantonen gleich hoch.
 
 ###### Art. 7 Aufnahmepflicht
 
 Die Vereinbarung unterscheidet zwischen Schulen mit Aufnahmepflicht für Auszubildende mit Wohnsitz im Vereinbarungskanton und solchen ohne Aufnahmepflicht.
 
-###### Art. 8 Schulbeiträge – a) bei Aufnahmepflicht
+###### Art. 8 Schulbeiträge – a. Bei Aufnahmepflicht
 
-Für Auszubildende in Schulen mit Aufnahmepflicht leistet der Wohnsitzkanton einen Schulbeitrag.
+<sup>1</sup> Für Auszubildende in Schulen mit Aufnahmepflicht leistet der Wohnsitzkanton einen Schulbeitrag.
 
-Die Höhe der Schulbeiträge für das Schuljahr 2001/2002 richtet sich nach Anhang 2 dieser Vereinbarung.
+<sup>2</sup> Die Höhe der Schulbeiträge für das Schuljahr 2001/2002 richtet sich nach Anhang 2 dieser Vereinbarung.
 
-###### Art. 9 b) ohne Aufnahmepflicht
+###### Art. 9 b. Ohne Aufnahmepflicht
 
 Für Schulen ohne Aufnahmepflicht beläuft sich die Höhe des Schulbeitrags auf die Hälfte der Ansätze nach Art. 8 dieser Vereinbarung.
 
-###### Art. 10 c) Anpassung
+###### Art. 10 c. Anpassung
 
 Die Höhe der Schulbeiträge wird erstmals auf Beginn des Schuljahres 2002/2003 angepasst. Nachher gelten die Ansätze jeweils für die Dauer von zwei Schuljahren.
 
@@ -98,9 +100,9 @@ Zahlungspflichtiger Kanton ist der Wohnsitzkanton der Auszubildenden.
 
 ###### Art. 13 Beziehungen zu Nichtvereinbarungskantonen
 
-Der Standortkanton befindet über die Aufnahme von Auszubildenden aus Vereinbarungskantonen, die ein Schulangebot nicht als beitragspflichtig anerkannt haben, sowie aus Kantonen, die dieser Vereinbarung nicht beigetreten sind. Er legt für diese die Höhe von Schulbeiträgen, Schulgeldern und Gebühren fest.
+<sup>1</sup> Der Standortkanton befindet über die Aufnahme von Auszubildenden aus Vereinbarungskantonen, die ein Schulangebot nicht als beitragspflichtig anerkannt haben, sowie aus Kantonen, die dieser Vereinbarung nicht beigetreten sind. Er legt für diese die Höhe von Schulbeiträgen, Schulgeldern und Gebühren fest.
 
-Schulbeiträge, Schulgelder und Gebühren dürfen unter Vorbehalt von Art. 4 dieser Vereinbarung für Vereinbarungskantone, welche ein Schulangebot nicht als beitragspflichtig anerkannt haben, sowie für Kantone, die dieser Vereinbarung nicht beigetreten sind, nicht tiefer sein als diejenigen für Auszubildende aus Kantonen, die dieser Vereinbarung beigetreten sind und die das entsprechende Schulangebot als beitragspflichtig anerkannt haben.
+<sup>2</sup> Schulbeiträge, Schulgelder und Gebühren dürfen unter Vorbehalt von Art. 4 dieser Vereinbarung für Vereinbarungskantone, welche ein Schulangebot nicht als beitragspflichtig anerkannt haben, sowie für Kantone, die dieser Vereinbarung nicht beigetreten sind, nicht tiefer sein als diejenigen für Auszubildende aus Kantonen, die dieser Vereinbarung beigetreten sind und die das entsprechende Schulangebot als beitragspflichtig anerkannt haben.
 
 ## II. Verfahren
 
@@ -110,25 +112,25 @@ Jeder Vereinbarungskanton bezeichnet für den Vollzug der Vereinbarung eine Koor
 
 ###### Art. 15 Liste der Auszubildenden
 
-Die der Vereinbarung unterstellte Schule reicht der Koordinationsstelle des zahlungspflichtigen Kantons zu Beginn des Schuljahres oder zu Beginn eines Semesters eine Liste der Auszubildenden ein.
+<sup>1</sup> Die der Vereinbarung unterstellte Schule reicht der Koordinationsstelle des zahlungspflichtigen Kantons zu Beginn des Schuljahres oder zu Beginn eines Semesters eine Liste der Auszubildenden ein.
 
-Einwände gegen diese Liste sind innert 30 Tagen bei der Schule anzubringen.
+<sup>2</sup> Einwände gegen diese Liste sind innert 30 Tagen bei der Schule anzubringen.
 
 ###### Art. 16 Rechnungsstellung
 
-Die Schule stellt der Koordinationsstelle des zahlungspflichtigen Kantons bis spätestens Ende des Semesters oder Ende des Schuljahres Rechnung. Diese ist innert 30 Tagen zu begleichen.
+<sup>1</sup> Die Schule stellt der Koordinationsstelle des zahlungspflichtigen Kantons bis spätestens Ende des Semesters oder Ende des Schuljahres Rechnung. Diese ist innert 30 Tagen zu begleichen.
 
-Mit der Rechnung sind die mit den Stichtagen vom 15. November und 15. Mai ermittelten Zahlen der Auszubildenden bekannt zu geben.
+<sup>2</sup> Mit der Rechnung sind die mit den Stichtagen vom 15. November und 15. Mai ermittelten Zahlen der Auszubildenden bekannt zu geben.
 
 ## III. Revision und Kündigung
 
 ###### Art. 17 Änderung der Vereinbarung
 
-Änderungen der Vereinbarung bedürfen der Zustimmung aller Vereinbarungskantone.
+<sup>1</sup> Änderungen der Vereinbarung bedürfen der Zustimmung aller Vereinbarungskantone.
 
-Änderungen der Anhänge zur Vereinbarung bedürfen der Zustimmung der betroffenen Kantone.
+<sup>2</sup> Änderungen der Anhänge zur Vereinbarung bedürfen der Zustimmung der betroffenen Kantone.
 
-Einseitige Änderungen eines Kantons in den Anhängen zur Vereinbarung bedürfen einer schriftlichen Mitteilung. Streichungen im Anhang 1 und Erhöhung von Schulbeiträgen im Anhang 2 treten nach einer Frist von zwei Jahren, jeweils auf Beginn des Schuljahres, in Kraft.
+<sup>3</sup> Einseitige Änderungen eines Kantons in den Anhängen zur Vereinbarung bedürfen einer schriftlichen Mitteilung. Streichungen im Anhang 1 und Erhöhung von Schulbeiträgen im Anhang 2 treten nach einer Frist von zwei Jahren, jeweils auf Beginn des Schuljahres, in Kraft.
 
 ###### Art. 18 Beitritt weiterer Kantone
 
@@ -136,9 +138,9 @@ Mit Zustimmung der Vereinbarungskantone können der Vereinbarung weitere Kantone
 
 ###### Art. 19 Kündigung der Vereinbarung
 
-Die Vereinbarung kann unter Beachtung einer dreijährigen Kündigungsfrist auf Ende eines Schuljahres gekündigt werden.
+<sup>1</sup> Die Vereinbarung kann unter Beachtung einer dreijährigen Kündigungsfrist auf Ende eines Schuljahres gekündigt werden.
 
-Die Kündigung ist dem Präsidenten der EDK-Ost schriftlich einzureichen, unter Mitteilung an die Vereinbarungskantone.
+<sup>2</sup> Die Kündigung ist dem Präsidenten der EDK-Ost schriftlich einzureichen, unter Mitteilung an die Vereinbarungskantone.
 
 ###### Art. 20 Abschluss der begonnenen Ausbildung
 
@@ -152,11 +154,11 @@ Die Vereinbarung tritt auf Beginn des Schuljahres 2001/ 2002 in Kraft, sofern ih
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-Mit dem Beitritt zu dieser Vereinbarung gilt die «Vereinbarung über Schulbeiträge von Schulen der Sekundarstufe II und der Tertiärstufe» vom 9. Juni 1994 gegenüber allen anderen Kantonen als gekündigt.
+<sup>1</sup> Mit dem Beitritt zu dieser Vereinbarung gilt die «Vereinbarung über Schulbeiträge von Schulen der Sekundarstufe II und der Tertiärstufe» vom 9. Juni 1994 gegenüber allen anderen Kantonen als gekündigt.
 
-Sind alle Vereinbarungskantone der Vereinbarung beigetreten, gilt die «Vereinbarung über Schulbeiträge von Schulen der Sekundarstufe II und der Tertiärstufe» vom 9. Juni 1994 als aufgehoben.
+<sup>2</sup> Sind alle Vereinbarungskantone der Vereinbarung beigetreten, gilt die «Vereinbarung über Schulbeiträge von Schulen der Sekundarstufe II und der Tertiärstufe» vom 9. Juni 1994 als aufgehoben.
 
-# Anhang 1
+## Anhang 1
 
 Der Anhang 1 dieser Vereinbarung ist zu beziehen bei:
 
@@ -166,22 +168,26 @@ Walchetor, 8090 Zürich
 
 Tel. 043 259 23 09, Fax 043 262 07 42
 
-Internet: www.bildungsdirektion.ch
+Internet:
 
-# Anhang 2
+www.bi.zh.ch
+
+## Anhang 2
 
 ## Tarifliste der Ausbildungsgänge des Regionalen Schulabkommens 2001 der EDK-Ost
 
-| Schulbeiträge nach Schultypen Kantonsbeiträge je Schuljahr gemäss Art. 8 Abs. 2 der Vereinbarung | in Franken |
-|---|---|
-| a) Lehrerinnen- und Lehrerbildungsstätten auf der Sekundarstufe II (Tarif analog Gymnasien) | 17 000 |
-| b) Gymnasien | 17 000 |
-| Maturitätsschulen für Erwachsene (Vollzeit) | 17 000 |
-| Maturitätsschulen für Erwachsene je Lektion (Teilzeit) | 600 |
-| Handelsmittelschulen | 12 000 |
-| Diplommittelschulen | 17 000 |
-| Berufsmaturitätsschulen (BMS2) nach der Lehre | 12 000 |
+| Schulbeiträge nach Schultypen gemäss Art. 8 Abs. 2 der Vereinbarung |  | Kantonsbeiträge | je Schuljahr in Franken |
+|---|---|---|---|
+| a. | Lehrerinnen- und Lehrerbildungsstätten |  |  |
+|  | auf der Sekundarstufe II (Tarif analog Gymnasien) |  | 17 000 |
+| b. | Gymnasien |  | 17 000 |
+|  | Maturitätsschulen für Erwachsene (Vollzeit) |  | 17 000 |
+|  | Maturitätsschulen für Erwachsene je Lektion (Teilzeit) |  | 600 |
+|  | Handelsmittelschulen |  | 12 000 |
+|  | Diplommittelschulen |  | 17 000 |
+|  | Berufsmaturitätsschulen (BMS2) nach der Lehre |  | 12 000 |
 
 [^1]: OS 56, 797.
-[^2]: 413.21.
-[^3]: 413.31.
+[^2]: LS 413.21.
+[^3]: LS 413.31.
+[^4]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 219; ABl 2012, 1053). In Kraft seit 1. August 2012.
