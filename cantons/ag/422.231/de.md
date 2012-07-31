@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.231"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.231/versions/692/show_as_json"
+version: "2012-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.231/versions/1448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1331"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau
 
-Vom 07.11.2007 (Stand 01.08.2010)
+Vom 07.11.2007 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -81,122 +81,54 @@ beschliesst:
 
 <sup>1</sup> Die Berufsfachschule Gesundheit und Soziales Brugg bietet folgende berufliche Grundbildungen an:
 
-- a) Fachangestellte beziehungsweise Fachangestellter Gesundheit,
+- a) \* Fachfrau beziehungsweise Fachmann Gesundheit,
 - b) Fachfrau beziehungsweise Fachmann Betreuung,
-- c) Pflegeassistentin beziehungsweise Pflegeassistent.
+- c) \* …
+- d) \* Assistentin beziehungsweise Assistent Gesundheit und Soziales.
 
 <sup>2</sup> Zusätzlich wird im Rahmen der beruflichen Grundbildungen der Allgemeinbildende Unterricht für Erwachsene angeboten.
 
 <sup>3</sup> Die Schulleitung entscheidet über die Durchführung von berufsorientierter Weiterbildung.
 
-## 2.2. Ausbildung zur Pflegeassistentin beziehungsweise zum Pflegeassistenten
+## 2.2. … \*
 
-### 2.2.1. Allgemeines
+### 2.2.1. … \*
 
-###### § 10 Ausbildungsprogramm
+###### § 10 \* …
 
-<sup>1</sup> Die Ausbildung zur Pflegeassistentin beziehungsweise zum Pflegeassistenten richtet sich nach den geltenden Bestimmungen für die Ausbildung zur Pflegeassistenz an den vom Schweizerischen Roten Kreuz anerkannten Schulen vom 7. April 1993[^3].
+###### § 11 \* …
 
-###### § 11 Ausbildungsverlauf und –phase
+###### § 12 \* …
 
-<sup>1</sup> Die Ausbildung dauert ein Jahr und ist in zwei Ausbildungsphasen gegliedert.
+###### § 13 \* …
 
-<sup>2</sup> Jede Ausbildungsphase besteht aus den Lernfeldern Schule und Praxis.
+###### § 14 \* …
 
-###### § 12 Ausbildungsverhältnis
+###### § 15 \* …
 
-<sup>1</sup> Die Berufslernenden werden nach erfolgreich absolvierter Zulassung von einem Betrieb angestellt und von diesem entlöhnt. Die Anstellungsbedingungen sind in einem schriftlichen Vertrag festzuhalten.
+### 2.2.2. … \*
 
-<sup>2</sup> Soweit der Ausbildungsvertrag keine Regelungen enthält, sind die Vorschriften über den Lehrvertrag gemäss Art. 344 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^4] sinngemäss anwendbar.
+###### § 16 \* …
 
-<sup>3</sup> Die Hauptverantwortung für das Erreichen der Ausbildungsziele der Berufslernenden liegt bei der Berufsfachschule Gesundheit und Soziales Brugg.
+###### § 17 \* …
 
-###### § 13 Praktikumsvertrag
+### 2.2.3. … \*
 
-<sup>1</sup> Die Berufsfachschule Gesundheit und Soziales Brugg schliesst mit jedem Betrieb, der Berufslernende ausbildet, einen Vertrag. Dieser Vertrag regelt insbesondere,
+###### § 18 \* …
 
-- a) wie die Ausbildung der Berufslernenden während des Praktikums ausgestaltet werden soll,
-- b) die Grundzüge der Anstellungsbedingungen der Berufslernenden,
-- c) welche finanziellen Leistungen der Betrieb der Schule erbringen muss.
+###### § 19 \* …
 
-###### § 14 Schulgeld
+###### § 20 \* …
 
-<sup>1</sup> Berufslernende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens Gesundheitsberufe[^5] ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des vorerwähnten Regionalen Schulabkommens.
+###### § 21 \* …
 
-###### § 15 Urlaubsgesuche
+###### § 22 \* …
 
-<sup>1</sup> Über Urlaubsgesuche entscheidet die Schulleitung.
+###### § 23 \* …
 
-### 2.2.2. Zulassung und Ausbildungsverlauf
+###### § 24 \* …
 
-###### § 16 Zulassungsverfahren
-
-<sup>1</sup> Die Zulassung zur Ausbildung erfolgt über eine Eignungsabklärung. Diese kann nach Durchlaufen der obligatorischen Schulzeit oder nach Besuch einer 3. Klasse der Oberstufe absolviert werden.
-
-<sup>2</sup> Die Eignungsabklärung beinhaltet folgende Elemente:
-
-- a) Absolvieren eines Basis-Checks Praxis und eines Eignungspraktikums,
-- b) Einreichen eines Bewerbungsdossiers,
-- c) Teilnahme an einem Standortgespräch.
-
-<sup>3</sup> Die einzelnen Elemente der Eignungsabklärung können einmal wiederholt werden.
-
-<sup>4</sup> Die absolvierte Eignungsabklärung ist zwei Jahre lang gültig.
-
-###### § 17 Zulassungsentscheid
-
-<sup>1</sup> Über die Zulassung zur Ausbildung entscheidet die Schulleitung.
-
-### 2.2.3. Promotion und Abschlussbeurteilung
-
-###### § 18 Promotionsentscheide
-
-<sup>1</sup> Jede Ausbildungsphase wird mit einem Promotionsentscheid abgeschlossen. Die Promotion berechtigt zur Fortsetzung der Ausbildung beziehungsweise bestätigt deren erfolgreichen Abschluss.
-
-<sup>2</sup> Über die Erteilung der Promotion entscheidet die Schulleitung.
-
-###### § 19 Beurteilung der Leistungen
-
-<sup>1</sup> Die Beurteilung der Leistungen erfolgt aufgrund von Ausbildungszielen und Kriterien zur Erreichung derselben und umfasst die Lernfelder Schule und Praxis.
-
-<sup>2</sup> Die Beurteilung der Leistungen erfolgt mit den Begriffen «Ziele erreicht» und «Ziele nicht erreicht».
-
-###### § 20 Qualifikation im Lernfeld Schule
-
-<sup>1</sup> Die Schulleitung legt die Anzahl der Beurteilungen fest.
-
-<sup>2</sup> Ausgehend von den Ausbildungszielen werden die Anzahl und Inhalte der zur Zielerreichung notwendigen Kriterien festgelegt.
-
-###### § 21 Qualifikation im Lernfeld Praxis
-
-<sup>1</sup> Am Ende des jeweiligen Praktikums wird abschliessend und in schriftlicher Form beurteilt, ob die Praktikumsziele erreicht sind oder nicht.
-
-<sup>2</sup> Die Standortbestimmung hinsichtlich der Praktikumsqualifikation nach der ersten Hälfte der zweiten Ausbildungsphase gilt als eine Zulassungsbedingung zur Abschlussbeurteilung.
-
-###### § 22 Promotionsbedingungen
-
-<sup>1</sup> Bedingungen für die Promotion in den beiden Ausbildungsphasen sind
-
-- a) Erreichen der Ausbildungsziele der schriftlichen und/oder mündlichen Prüfungen im Lernfeld Schule,
-- b) Erreichen der Ausbildungsziele in den jeweiligen Praktika.
-
-###### § 23 Wiederholungsmöglichkeiten
-
-<sup>1</sup> Werden die Ausbildungsziele nicht erreicht, kann die Ausbildungsphase einmal wiederholt werden.
-
-<sup>2</sup> Die Wiederholung einer Ausbildungsphase ist während der Ausbildung nur einmal möglich.
-
-<sup>3</sup> Bei Wiederholungen entscheidet die Schulleitung über Dispensationen hinsichtlich der Absolvierung einzelner Ausbildungsteile.
-
-###### § 24 Ausschluss aus der Schule
-
-<sup>1</sup> Wenn die Promotionsbedingungen auch nach der Wiederholung der Ausbildungsphase nicht erfüllt sind, erfolgt der Ausschluss aus der Schule und das Ausbildungsverhältnis wird aufgelöst. Der Entscheid wird durch die Schulleitung gefällt.
-
-###### § 25 Bestehen der Abschlussbeurteilung und Ausweis
-
-<sup>1</sup> Wer die Abschlussbeurteilung besteht, erhält den eidgenössisch anerkannten Ausweis Pflegeassistentin beziehungsweise Pflegeassistent.
-
-<sup>2</sup> Die Schulleitung entscheidet über das Bestehen der Abschlussbeurteilung.
+###### § 25 \* …
 
 # 3. Höhere Fachschule Gesundheit und Soziales Aarau
 
@@ -218,7 +150,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Der jährliche Ferienanspruch der Studierenden beträgt 25 Tage. \*
 
-<sup>2</sup> Soweit der Ausbildungsvertrag zwischen einer beziehungsweise einem Studierenden und einem Betrieb keine Regelungen enthält, sind die Vorschriften über den Lehrvertrag gemäss Art. 344 ff. des Obligationenrechts vom 30. März 1911[^6] sinngemäss anwendbar.
+<sup>2</sup> Soweit der Ausbildungsvertrag zwischen einer beziehungsweise einem Studierenden und einem Betrieb keine Regelungen enthält, sind die Vorschriften über den Lehrvertrag gemäss Art. 344 ff. des Obligationenrechts vom 30. März 1911[^3] sinngemäss anwendbar.
 
 <sup>3</sup> Die Hauptverantwortung für das Erreichen der Ausbildungsziele der Studierenden liegt bei der Höheren Fachschule Gesundheit und Soziales Aarau.
 
@@ -233,7 +165,7 @@ beschliesst:
 
 ###### § 29 Schulgeld
 
-<sup>1</sup> Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens Gesundheitsberufe[^7] ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des vorerwähnten Regionalen Schulabkommens.
+<sup>1</sup> Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens Gesundheitsberufe[^4] ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des vorerwähnten Regionalen Schulabkommens.
 
 ###### § 30 Mitsprache der Studierenden und der Lehrpersonen
 
@@ -359,21 +291,11 @@ beschliesst:
 
 ###### § 55 Subsidiäres Recht
 
-<sup>1</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^8] anwendbar.
+<sup>1</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^5] anwendbar.
 
-###### § 56 Übergangsrecht a) Berufsfachschule Gesundheit und Soziales Brugg und Höhere Fachschule Gesundheit und Soziales Aarau
+###### § 56 \* …
 
-<sup>1</sup> Für Berufslernende der Berufsfachschule Gesundheit und Soziales Brugg und Studierende der Höheren Fachschule Gesundheit und Soziales Aarau, die vor dem Inkrafttreten dieser Verordnung die Ausbildung begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
-
-<sup>2</sup> Die Höhere Fachschule Gesundheit und Soziales bietet den Bildungsgang Pflegefachfrau Diplomniveau II beziehungsweise Pflegefachmann Diplomniveau II zum letzten Mal im Jahr 2009 an. Zu diesem Bildungsgang werden nur Studierende zugelassen, die den Bildungsgang Pflegefachfrau Diplomniveau I beziehungsweise Pflegefachmann Diplomniveau I im Kanton Aargau absolviert haben. \*
-
-<sup>3</sup> Studierende der Höheren Fachschule Gesundheit und Soziales Aarau, die im Jahre 2008 die Ausbildung zur technischen Operationsfachfrau beziehungsweise zum technischen Operationsfachmann begonnen haben, beenden diese nach den bei Ausbildungsbeginn geltenden Bestimmungen. \*
-
-###### § 57 b) Schule für Physiotherapie Aargau Schinznach
-
-<sup>1</sup> Die Schule für Physiotherapie Aargau Schinznach wird noch bis Ende 2010 geführt. Bis zur Aufhebung der Schule gelten die bisherige Organisation und die bisherigen Zuständigkeiten.
-
-<sup>2</sup> Für Studierende der Schule, die vor dem Inkrafttreten dieser Verordnung die Ausbildung begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+###### § 57 \* …
 
 ###### § 58 Publikation und Inkrafttreten
 
@@ -430,6 +352,31 @@ Dr. Grünenfelder
 | 19.05.2010 | 01.08.2010 | § 40 Abs. 1 | geändert | 2010 S. 93 |
 | 19.05.2010 | 01.08.2010 | § 41 | totalrevidiert | 2010 S. 93 |
 | 19.05.2010 | 01.08.2010 | § 41a | eingefügt | 2010 S. 93 |
+| 09.05.2012 | 01.08.2012 | § 9 Abs. 1, lit. a) | geändert | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 9 Abs. 1, lit. c) | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 9 Abs. 1, lit. d) | eingefügt | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | Titel 2.2. | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | Titel 2.2.1. | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 10 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 11 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 12 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 13 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 14 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 15 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | Titel 2.2.2. | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 16 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 17 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | Titel 2.2.3. | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 18 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 19 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 20 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 21 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 22 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 23 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 24 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 25 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 56 | aufgehoben | 2012/3-16 |
+| 09.05.2012 | 01.08.2012 | § 57 | aufgehoben | 2012/3-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -437,6 +384,29 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 432 |
 | § 3a | 03.06.2009 | 01.09.2009 | eingefügt | 2009 S. 165 |
+| § 9 Abs. 1, lit. a) | 09.05.2012 | 01.08.2012 | geändert | 2012/3-16 |
+| § 9 Abs. 1, lit. c) | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 9 Abs. 1, lit. d) | 09.05.2012 | 01.08.2012 | eingefügt | 2012/3-16 |
+| Titel 2.2. | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| Titel 2.2.1. | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 10 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 11 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 12 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 13 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 14 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 15 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| Titel 2.2.2. | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 16 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 17 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| Titel 2.2.3. | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 18 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 19 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 20 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 21 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 22 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 23 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 24 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
+| § 25 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
 | § 26 Abs. 1, lit. b) | 03.06.2009 | 01.09.2009 | geändert | 2009 S. 165 |
 | § 26 Abs. 1, lit. c) | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 93 |
 | § 27 Abs. 1<sup>bis</sup> | 03.06.2009 | 01.09.2009 | eingefügt | 2009 S. 165 |
@@ -466,14 +436,13 @@ Dr. Grünenfelder
 | § 52 | 03.06.2009 | 01.09.2009 | aufgehoben | 2009 S. 165 |
 | § 53 | 03.06.2009 | 01.09.2009 | aufgehoben | 2009 S. 165 |
 | § 54 | 03.06.2009 | 01.09.2009 | aufgehoben | 2009 S. 165 |
+| § 56 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
 | § 56 Abs. 2 | 03.06.2009 | 01.09.2009 | eingefügt | 2009 S. 165 |
 | § 56 Abs. 3 | 03.06.2009 | 01.09.2009 | eingefügt | 2009 S. 165 |
+| § 57 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
 
 [^1]: SAR 422.200
 [^2]: SR 412.101.61
-[^3]: Die Bestimmungen können bei der Abteilung Berufsbildung und Mittelschule des Departements Bildung, Kultur und Sport bezogen werden.
-[^4]: SR 220
-[^5]: Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe vom 12. Dezember 2002 (SAR 420.550)
-[^6]: SR 220
-[^7]: Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe vom 12. Dezember 2002, SAR 420.550
-[^8]: SAR 422.211
+[^3]: SR 220
+[^4]: Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe vom 12. Dezember 2002, SAR 420.550
+[^5]: SAR 422.211
