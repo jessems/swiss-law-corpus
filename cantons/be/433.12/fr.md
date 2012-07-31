@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131512/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/131517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -747,31 +747,12 @@ en termes de qualité, les ressources financières et les responsabilités.
 
 réguliers.
 6. Financement des formations cantonales
-Art. 57
-Financement de l’enseignement gymnasial de 9e année
-1. Frais de traitement du corps enseignant
-Les frais de traitement du corps enseignant pour l’enseignement gymnasial de 9e année sont répartis
-entre le canton et les communes conformément à la répartition des charges prévue.
+Art. 57 [Teneur du 1. 2. 2011]
+Financement de l'enseignement gymnasial de 9e année [Teneur du 1. 2. 2011]
+Le financement de l'enseignement gymnasial de 9e année est régi par la législation sur la péréquation
+financière et la compensation des charges.
 Art. 58
-2. Coûts de l’exploitation scolaire
-1 Si l’enseignement gymnasial de 9e année est dispensé dans un établissement communal de la scolarité
-
-obligatoire, la commune prend à sa charge les coûts d’exploitation et d’infrastructure scolaires.
-2 Si l’enseignement gymnasial de 9e année est dispensé dans un gymnase cantonal,
-
-a
-
-la commune paie au canton les frais d’exploitation et d’infrastructure scolaires ainsi que sa part
-des frais de traitement du corps enseignant en fonction du nombre de classes;
-
-b
-
-la commune prend en charge les frais induits par le transport nécessaire des élèves jusqu’au lieu
-de formation le plus proche.
-
-3 Les frais d’exploitation et d’infrastructure scolaires (sans la valeur locative) correspondent aux frais
-
-moyens des communes. Le canton procède périodiquement au calcul de ces frais.
+... [Abrogé le 1. 2. 2011]
 Art. 59
 Financement des autres formations cantonales
 Les coûts induits par les autres formations cantonales sont à la charge du canton.
@@ -791,6 +772,7 @@ L’enseignement gymnasial de 9e année est gratuit.
 Art. 62
 2. A partir de la 10e année scolaire
 1 L’enseignement à partir de la 10e année scolaire est gratuit. L’alinéa 2 est réservé.
+
 2 Un écolage couvrant au plus 50 pour cent des coûts peut être prélevé pour
 
 a
@@ -848,7 +830,6 @@ cantonales peuvent voir leurs frais pris en charge totalement ou partiellement p
 4 Les conventions scolaires intercantonales sont réservées, pour autant toutefois que le canton ait
 
 accepté les formations extracantonales concrètes.
-
 5 Le Conseil-exécutif règle la fréquentation scolaire extracantonale par voie d’ordonnance.
 
 Art. 66
@@ -858,6 +839,7 @@ d’autres cantons.
 8. Protection des données et voies de droit
 Art. 67
 Protection des données
+
 1 Le Conseil-exécutif règle par voie d’ordonnance le traitement et la communication dans les écoles de
 
 données personnelles qui ne sont pas particulièrement dignes de protection.
@@ -917,7 +899,6 @@ exerce la surveillance des commissions scolaires et de l’activité des prestat
 pas la compétence à d’autres unités administratives.
 10. Dispositions transitoires et dispositions finales
 Art. 71
-
 Formations selon l’ancien droit
 Les élèves qui ont commencé des formations régies par l’ancien droit les terminent conformément à ce
 droit.
@@ -926,6 +907,7 @@ Procédures pendantes
 Les procédures pendantes sont réglées par l’autorité compétente en vertu de l’ancien droit. Les voies de
 droit sont régies par l’ancien droit.
 Art. 73
+
 Commissions
 Les commissions constituées en vertu de l’ancien droit restent en exercice jusqu’à la fin de la période de
 fonction et accomplissent les nouvelles tâches qui leur sont attribuées dès l’entrée en vigueur de la
@@ -966,9 +948,12 @@ entrée en vigueur le 1er août 2008
 Appendice
 27.3.2007 L
 ROB 08–7; en vigueur dès le 1. 8. 2007
-Modification
+Modifications
 11.6.2009 L
-
 ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
 de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
 591 du 21. 4. 2010; ROB 10–44]]
+
+1.2.2011 L
+ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
+le 1. 8. 2012 [ACE no 2206 du 21.12.2011 – ROB 12–11]
