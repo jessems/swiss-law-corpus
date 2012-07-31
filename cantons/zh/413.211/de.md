@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2005-05-01"
-source: "https://zh.odat.ch/cc/413.211-049.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/413.211-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,88 +20,92 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Mitglieder
 
-Die Bildungsdirektion bestellt für jede kantonale Mittelschule eine Schulkommission. Diese umfasst sieben bis elf Mitglieder.[^2]
+<sup>1</sup> Die Bildungsdirektion bestellt für jede kantonale Mittelschule eine Schulkommission. Diese umfasst sieben bis elf Mitglieder.[^2]
 
-Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen Wirtschaft, Kultur, Volksschule und Hochschule an.
+<sup>2</sup> Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen Wirtschaft, Kultur, Volksschule und Hochschule an.
 
-Die Bildungsdirektion sucht auf Beginn einer Legislatur mittels Ausschreibung in öffentlichen Publikationsorganen und direkter Anfrage Ersatz für ausscheidende Mitglieder. Auf die öffentliche Ausschreibung kann verzichtet werden, wenn im Laufe der Legislatur Vakanzen zu besetzen sind.
+<sup>3</sup> Das Mittelschul- und Berufsbildungsamt sucht auf Beginn einer Legislatur mittels Ausschreibung in öffentlichen Publikationsorganen und direkter Anfrage Ersatz für ausscheidende Mitglieder. Auf die öffentliche Ausschreibung kann verzichtet werden, wenn im Laufe der Legislatur Vakanzen zu besetzen sind.[^3]
 
 ###### § 2 Präsidium
 
-Die Bildungsdirektion bestimmt die Präsidentin oder den Präsidenten der Schulkommission.[^2]
+<sup>1</sup> Die Bildungsdirektion bestimmt die Präsidentin oder den Präsidenten der Schulkommission.[^2]
 
-Die Schulkommission wählt aus ihrem Kreis eine Vizepräsidentin oder einen Vizepräsidenten.
+<sup>2</sup> Die Schulkommission wählt aus ihrem Kreis eine Vizepräsidentin oder einen Vizepräsidenten.
 
-###### § 3[^2] Präsidentenkonferenz
+###### § 3[^3] Präsidentenkonferenz
 
-Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidentenkonferenz.
+<sup>1</sup> Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidentenkonferenz.
 
-Diese wählt aus ihrem Kreis im Einvernehmen mit der Bildungsdirektion eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung.
+<sup>2</sup> Diese wählt aus ihrem Kreis im Einvernehmen mit dem Mittelschul- und Berufsbildungsamt eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung.
 
-Der Präsidentenkonferenz obliegt die Koordination zwischen den Schulkommissionen. Die Vorsitzende oder der Vorsitzende vertritt die Präsidentenkonferenz gegenüber der Bildungsdirektion.
+<sup>3</sup> Der Präsidentenkonferenz obliegt die Koordination zwischen den Schulkommissionen. Die Vorsitzende oder der Vorsitzende vertritt die Präsidentenkonferenz gegenüber dem Mittelschul- und Berufsbildungsamt und der Bildungsdirektion.
 
 ###### § 4 Schweigepflicht
 
-Die Mitglieder der Schulkommission sind verpflichtet, über vertrauliche Informationen, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren.
+<sup>1</sup> Die Mitglieder der Schulkommission sind verpflichtet, über vertrauliche Informationen, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren.
 
-Die Schweigepflicht gilt auch für weitere an den Sitzungen der Schulkommission teilnehmende Personen.
+<sup>2</sup> Die Schweigepflicht gilt auch für weitere an den Sitzungen der Schulkommission teilnehmende Personen.
 
 ###### § 5 Beschlüsse
 
-Die Mitglieder der Schulkommission haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
+<sup>1</sup> Die Mitglieder der Schulkommission haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
-Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sie fasst ihre Beschlüsse mit dem einfachen Mehr der Stimmen. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+<sup>2</sup> Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sie fasst ihre Beschlüsse mit dem einfachen Mehr der Stimmen. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
 
-Die Präsidentin oder der Präsident kann über weniger wichtige oder dringliche Geschäfte entscheiden oder die Beschlussfassung auf dem Zirkularweg anordnen. Für einen Zirkularbeschluss ist die Zustimmung der Mehrheit der Mitglieder erforderlich.
+<sup>3</sup> Die Präsidentin oder der Präsident kann über weniger wichtige oder dringliche Geschäfte entscheiden oder die Beschlussfassung auf dem Zirkularweg anordnen. Für einen Zirkularbeschluss ist die Zustimmung der Mehrheit der Mitglieder erforderlich.
 
-Die Schulkommission legt fest, in welcher Form über Beschlüsse und Präsidialverfügungen informiert wird.
+<sup>4</sup> Die Schulkommission legt fest, in welcher Form über Beschlüsse und Präsidialverfügungen informiert wird.
 
 ###### § 6 Protokoll
 
-Über die Sitzungen wird ein Protokoll geführt, das insbesondere die Beschlüsse enthält.
+<sup>1</sup> Über die Sitzungen wird ein Protokoll geführt, das insbesondere die Beschlüsse enthält.
 
-Das Protokoll wird den Mitgliedern der Schulkommission, der Schulleitung, der Vertreterin oder dem Vertreter der Lehrerschaft sowie der Bildungsdirektion zugestellt.
+<sup>2</sup> Das Protokoll wird den Mitgliedern der Schulkommission, der Schulleitung, der Vertreterin oder dem Vertreter der Lehrerschaft sowie dem Mittelschul- und Berufsbildungsamt zugestellt.[^3]
 
 ###### § 7 Sekretariat
 
-Das Sekretariat wird durch die Schule geführt.
+<sup>1</sup> Das Sekretariat wird durch die Schule geführt.
 
-Das Sekretariat trifft die administrativen und organisatorischen Massnahmen zur Vorbereitung und Erledigung der Geschäfte der Schulkommission.
+<sup>2</sup> Das Sekretariat trifft die administrativen und organisatorischen Massnahmen zur Vorbereitung und Erledigung der Geschäfte der Schulkommission.
 
 # 2. Schulleitung
 
 ###### § 8 Ernennung
 
-Der Gesamtkonvent kann Bewerberinnen und Bewerber, die von der Schulkommission in die engste Wahl einbezogen wurden, anhören.
+<sup>1</sup> Der Gesamtkonvent kann Bewerberinnen und Bewerber, die von der Schulkommission in die engste Wahl einbezogen wurden, anhören.
 
-Der Gesamtkonvent unterbreitet der Schulkommission seinen Antrag, in den weitere Bewerberinnen und Bewerber aufgenommen werden können.
+<sup>2</sup> Der Gesamtkonvent unterbreitet der Schulkommission seinen Antrag, in den weitere Bewerberinnen und Bewerber aufgenommen werden können.
 
-Die Schulkommission stellt der Bildungsdirektion zuhanden des Regierungsrates Antrag auf Ernennung der Mitglieder der Schulleitung. Die Schulkommission würdigt dabei den Antrag des Gesamtkonvents.[^3]
+<sup>3</sup> Die Schulkommission stellt dem Mittelschul- und Berufsbildungsamt zuhanden der Bildungsdirektion und des Regierungsrates Antrag auf Ernennung der Mitglieder der Schulleitung. Die Schulkommission würdigt dabei den Antrag des Gesamtkonvents.[^3]
 
-Bei Erneuerungswahlen werden die Stellen nicht öffentlich ausgeschrieben. Die Schulkommission holt die Stellungnahme des Gesamtkonvents ein und stellt der Bildungsdirektion zuhanden des Regierungsrates Antrag.[^3]
+<sup>4</sup> Bei Erneuerungswahlen werden die Stellen nicht öffentlich ausgeschrieben. Die Schulkommission holt die Stellungnahme des Gesamtkonvents ein und stellt dem Mittelschul- und Berufsbildungsamt zuhanden der Bildungsdirektion und des Regierungsrates Antrag.[^3]
 
 ###### § 9 Rektorin oder Rektor
 
-Die Rektorin oder der Rektor steht der Schulleitung vor und trägt die Gesamtverantwortung für die Schule.
+<sup>1</sup> Die Rektorin oder der Rektor steht der Schulleitung vor und trägt die Gesamtverantwortung für die Schule.
 
-Die Rektorin oder der Rektor bestimmt ihre oder seine Stellvertretung aus dem Kreis der Prorektorinnen oder Prorektoren.
+<sup>2</sup> Die Rektorin oder der Rektor bestimmt ihre oder seine Stellvertretung aus dem Kreis der Prorektorinnen oder Prorektoren.
 
-# 3. Konvente der Lehrerschaft a) Gesamtkonvent
+# 3. Konvente der Lehrerschaft
+
+## a. Gesamtkonvent
 
 ###### § 10 Teilnahme
 
-Alle Lehrpersonen der Schule sind zur Teilnahme am Gesamtkonvent berechtigt.
+<sup>1</sup> Alle Lehrpersonen der Schule sind zur Teilnahme am Gesamtkonvent berechtigt.
 
-Zur Teilnahme mit Antrags- und Stimmrecht sind verpflichtet:
+<sup>2</sup> Zur Teilnahme mit Antrags- und Stimmrecht sind verpflichtet:
 
-- a) Lehrpersonen mit besonderen Aufgaben gemäss § 3 Abs. 1 lit. c der Mittel- und Berufsschullehrerverordnung[^4],
-- b) Lehrpersonen gemäss § 3 Abs. 1 lit. a und b der Mittel- und Berufsschullehrerverordnung[^4], sofern sie für ein Pensum von mindestens 20% angestellt sind und insgesamt mindestens zwölf Jahreslektionen (Normallektionen) an der Schule unterrichtet haben. Die Schulkommission kann für besondere Lehrerkategorien, wie Instrumental- und Sologesangslehrkräfte, Sonderregelungen treffen.
+- a. Lehrpersonen mit besonderen Aufgaben gemäss § 3 Abs. 1 lit. c der Mittel- und Berufsschullehrerverordnung[^4],
+- b. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b der Mittel- und Berufsschullehrerverordnung[^4], sofern sie für ein Pensum von mindestens 20% angestellt sind und insgesamt mindestens zwölf Jahreslektionen (Normallektionen) an der Schule unterrichtet haben.
+
+<sup>3</sup> Die Schulkommission kann für besondere Lehrerkategorien, wie Instrumental- und Sologesangslehrkräfte, Sonderregelungen treffen.
 
 ###### § 11 Vertretung der Schülerschaft
 
-Die Schülerschaft kann zwei bis fünf Vertreterinnen und Vertreter in den Gesamtkonvent entsenden. Die Schulkommission legt entsprechend der Grösse der Schule die Anzahl fest.
+<sup>1</sup> Die Schülerschaft kann zwei bis fünf Vertreterinnen und Vertreter in den Gesamtkonvent entsenden. Die Schulkommission legt entsprechend der Grösse der Schule die Anzahl fest.
 
-Die Vertreterinnen und Vertreter der Schülerschaft werden durch die Vollversammlung oder die Delegiertenversammlung der Schülerorganisation oder, wenn keine Schülerorganisation besteht, durch die Schülerschaft in einer Urabstimmung für mindestens ein Jahr gewählt.
+<sup>2</sup> Die Vertreterinnen und Vertreter der Schülerschaft werden durch die Vollversammlung oder die Delegiertenversammlung der Schülerorganisation oder, wenn keine Schülerorganisation besteht, durch die Schülerschaft in einer Urabstimmung für mindestens ein Jahr gewählt.
 
 ###### § 12 Präsidium
 
@@ -113,11 +117,11 @@ Der Gesamtkonvent beschliesst insbesondere über den Schulbetrieb betreffende Re
 
 ###### § 14 Sitzungen
 
-Die Präsidentin oder der Präsident beruft in Absprache mit der Schulleitung den Gesamtkonvent ein und legt die Traktandenliste fest. Die Einladung zur Sitzung erfolgt mindestens zehn Tage im Voraus.
+<sup>1</sup> Die Präsidentin oder der Präsident beruft in Absprache mit der Schulleitung den Gesamtkonvent ein und legt die Traktandenliste fest. Die Einladung zur Sitzung erfolgt mindestens zehn Tage im Voraus.
 
-Die Schulleitung oder mindestens ein Fünftel der stimmberechtigten Mitglieder können die Einberufung einer Sitzung und die Traktandierung von Geschäften verlangen.
+<sup>2</sup> Die Schulleitung oder mindestens ein Fünftel der stimmberechtigten Mitglieder können die Einberufung einer Sitzung und die Traktandierung von Geschäften verlangen.
 
-Für die Schweigepflicht gilt sinngemäss § 4.
+<sup>3</sup> Für die Schweigepflicht gilt sinngemäss § 4.
 
 ###### § 15 Beschlüsse
 
@@ -127,21 +131,21 @@ Der Gesamtkonvent ist beschlussfähig, wenn die Mehrheit der stimmberechtigten M
 
 Die Präsidentin oder der Präsident kann für einzelne Geschäfte dem Gesamtkonvent nicht angehörende Fachleute beiziehen.
 
-# b) Klassenkonvent
+## b. Klassenkonvent
 
 ###### § 17 Zusammensetzung
 
-Den Klassenkonvent bilden alle Lehrpersonen der Klasse, die obligatorische und mit Zeugnisnoten bewertete Fächer erteilen, sowie ein Mitglied der Schulleitung. Weitere Lehrkräfte der Klasse können mit beratender Stimme zugelassen werden.
+<sup>1</sup> Den Klassenkonvent bilden alle Lehrpersonen der Klasse, die obligatorische und mit Zeugnisnoten bewertete Fächer erteilen, sowie ein Mitglied der Schulleitung. Weitere Lehrkräfte der Klasse können mit beratender Stimme zugelassen werden.
 
-Den Vorsitz führt die Klassenlehrperson oder das Mitglied der Schulleitung.
+<sup>2</sup> Den Vorsitz führt die Klassenlehrperson oder das Mitglied der Schulleitung.
 
 ###### § 18 Beschlüsse
 
-Der Klassenkonvent entscheidet insbesondere über Aufnahmen am Ende der Probezeit sowie über Promotionen.
+<sup>1</sup> Der Klassenkonvent entscheidet insbesondere über Aufnahmen am Ende der Probezeit sowie über Promotionen.
 
-Stimmberechtigt sind diejenigen Lehrpersonen, die die betreffende Schülerin oder den betreffenden Schüler unterrichten. Bei Entscheiden über Promotionen und Aufnahmen am Ende der Probezeit sind sie zur Stimmabgabe verpflichtet.
+<sup>2</sup> Stimmberechtigt sind diejenigen Lehrpersonen, die die betreffende Schülerin oder den betreffenden Schüler unterrichten. Bei Entscheiden über Promotionen und Aufnahmen am Ende der Probezeit sind sie zur Stimmabgabe verpflichtet.
 
-Beschlüsse werden mit Zustimmung der Mehrheit der anwesenden stimmberechtigten Lehrpersonen gefasst. Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
+<sup>3</sup> Beschlüsse werden mit Zustimmung der Mehrheit der anwesenden stimmberechtigten Lehrpersonen gefasst. Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
 
 # 4. Eltern
 
@@ -153,23 +157,23 @@ Eltern mündiger Schülerinnen und Schüler werden auch ohne deren Zustimmung ü
 
 ###### § 20 Umteilung
 
-Schulen, die überbelegt oder mangelhaft ausgelastet sind, sorgen durch die Umteilung von Schülerinnen und Schülern untereinander für den notwendigen Ausgleich.
+<sup>1</sup> Schulen, die überbelegt oder mangelhaft ausgelastet sind, sorgen durch die Umteilung von Schülerinnen und Schülern untereinander für den notwendigen Ausgleich.
 
-Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
+<sup>2</sup> Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
 # 6. Finanzen[^5]
 
 ###### § 20a[^5] Kostenbeitrag der Gemeinden
 
-Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^6] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
+<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^6] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
 
-Bei der Berechnung der Freigrenze von 5 Prozent werden nur Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen berücksichtigt.
+<sup>2</sup> Bei der Berechnung der Freigrenze von 5 Prozent werden nur Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen berücksichtigt.
 
-Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
+<sup>3</sup> Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
 
-Die Beiträge berechnen sich auf Grund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei den Mittelschulen, bereinigt um die Abgänge nach der Probezeit Ende November.
+<sup>4</sup> Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei den Mittelschulen, bereinigt um die Abgänge nach der Probezeit Ende November.
 
-Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
+<sup>5</sup> Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 
 ###### § 20b[^7] Entschädigung
 
@@ -195,9 +199,10 @@ Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 
 [^1]: OS 56, 58.
 [^2]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
-[^3]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^4]: 413.111.
+[^3]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 230; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^4]: LS 413.111.
 [^5]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^6]: 413.21.
+[^6]: LS 413.21.
 [^7]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
-[^8]: 410.1.
+[^8]: Aufgehoben.
+[^9]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
