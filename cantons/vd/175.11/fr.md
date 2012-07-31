@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118142/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/118149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "pdf"
 ---
 
-Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.01.2012 (en vigueur)
+Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur les communes
@@ -1191,12 +1191,12 @@ Au surplus, l'article 110, alinéas 2 et 3, et l'article 111 sont applicables pa
 
 L'avis du Département des finances (Direction du cadastre) Aest requis dans tous les cas.
 
-Art. 104d 6
+Art. 104d 6, 31
 1
 
 Des rectifications techniques et de minime importance peuvent être convenues par les municipalités des communes
-intéressées, moyennant approbation du Département des finances A. Le département en charge des relations avec les
-communes Ben est informé.
+intéressées, moyennant approbation du Département des finances. Le département en charge des relations avec les
+communes en est informé.
 2
 
 Dans ce cas, il n'y a pas d'enquête publique, mais les nouvelles limites sont communiquées, par avis recommandé, aux
@@ -2349,13 +2349,15 @@ Les membres du conseil de régie et de la commission de contrôle sont assimilé
 la loi sur la responsabilité de l'Etat, des communes et de leurs agents Aet de la loi sur le personnel de l'Etat de Vaud B.
 
 Chapitre XV
+Art. 183
 
 Dispositions finales et transitoires
 
-Art. 183
+32
+
 1
 
-Les hameaux de Payerne et les confréries du district d'Echallens sont traités par analogie comme des fractions de
+Les hameaux de Payerne et les confréries du district du Gros-de-Vaud sont traités par analogie comme des fractions de
 commune, notamment au point de vue de la surveillance de leur gestion et des règles relatives à la disposition de leurs
 biens.
 Art. 183bis 1
@@ -2459,7 +2461,7 @@ Tableau des modifications ( LC )
 175.11
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.01.2013
 
 Loi sur les communes (LC)
 du 28.02.1956
@@ -4075,10 +4077,60 @@ Art.
 
 Alinéa(s)
 
+175.11-31
+
 En vigueur le
+
+modif. en
 
 Etat
 Abrogation
+
+(RA/FAO 22.05.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.12.2012)
+
+bloc le 08.05.2012
+Actes liés
+Art.
+104d
+
+Alinéa(s)
+1,2
+
+175.11-32
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 29.06.2012)
+
+historique
+
+ev le 01.08.2012
+
+(RA/FAO 21.08.2012)
+
+bloc le 12.06.2012
+Actes liés
+Art.
+183
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
@@ -4185,11 +4237,6 @@ RSV 211.61)
 Art. 104c lien vers article
 Comm. A : Actuellement Inspectorat du registre foncier
 
-Art. 104d lien vers article
-Comm. A : Actuellement Département des infrastructures, Service de l’information sur le territoire
-Comm. B : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
-24.05.2005)
-
 Art. 104i lien vers article
 Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
 24.05.2005)
@@ -4205,7 +4252,6 @@ Art. 125 lien vers article
 Comm. A : Règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
 
 Art. 128j lien vers article
-
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 138 lien vers article
