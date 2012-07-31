@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/47777/rm"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/47779/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Ins sto tschertgar la collavuraziun tranter ils singuls tips da scola, fin a la
 furmaziun da classas da nivel sin il stgalim superiur da la scola populara.
 1) M dals 14 da december 1999, 413; PCG 1999/2000, 939
 
-1-1-2011
+1-8-2012
 
 1
 
@@ -97,12 +97,10 @@ conscienza.
 Tut las scolaras e tut ils scolars ston frequentar obligatoricamain il rom
 d'instrucziun da la scola "enconuschientscha da las religiuns ed etica".
 Art. 8
-En las scolas primaras ed en las classas pitschnas sto vegnir purschida
-almain ina lingua chantunala sco segunda lingua, e quai sco rom
-obligatoric.
-
-1
-
+1 4)
+En las scolas primaras ed en las classas pitschnas ston vegnir
+purschidas almain ina lingua chantunala sco er l'englais sco linguas estras,
+e quai sco roms obligatorics.
 1) DG 421.015
 2) integrà tenor il conclus dal pievel dals 17 da matg 2009 – acceptada è vegnida
 
@@ -119,10 +117,13 @@ quai sco suonda:
 3) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
 PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 13 d'avrigl 2010 per
 il 1 d'avust 2010
+4) versiun tenor CCG dals 22 d'avrigl 2008; 8; M dals 27 da november 2007, 525;
+PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 27 da mars 2012
+per il 1 d'avust 2012
 
 2
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 
@@ -181,15 +182,15 @@ il 1 d'avust 2010
 3) DG 421.800, DG 421.850
 4) OCG davart il servetsch psicologic da scola en il chantun Grischun, DG
 421.050
-1-1-2011
+1-8-2012
 
 3
 
 421.000
 
 Lescha da scola
-
 II.
+
 Cumenzament da
 scola, frequentaziun da la scola
 
@@ -209,9 +210,9 @@ La vegliadetgna per ir a scola vegn fixada dal cussegl grond.
 Il cussegl da scola po permetter ad uffants d'ir anticipadamain a scola u
 suspender l'obligaziun d'ir a scola.
 3 1)
-Las persunas cun la pussanza dals geniturs èn obligadas da trametter ils
-uffants regularmain a scola. Davart motivs da stgisa decida il cussegl da
-scola.
+Las persunas cun la pussanza dals geniturs èn obligadas da trametter
+ils uffants regularmain a scola. Davart motivs da stgisa decida il cussegl
+da scola.
 4
 Las vischnancas pon decider che las persunas cun la pussanza dals
 geniturs dastgan fixar libramain 3 dis da scola sco dis da congedi.
@@ -253,7 +254,7 @@ annunzia a l'autoritad tutelara.
 
 4
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 
@@ -311,15 +312,15 @@ las persunas d'instrucziun.
 
 1) DG 421.900
 
-1-1-2011
+1-8-2012
 
 5
 
 421.000
 
 Lescha da scola
-
 III.
+
 Cumenzament da
 l'onn da scola,
 vacanzas
@@ -382,7 +383,7 @@ d'instrucziun. Suenter avair consultà la cumissiun per meds d'instrucziun
 
 6
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 
@@ -427,15 +428,15 @@ schaner 2009
 2) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
 425.000; entrà en vigur il 1. da settember 2008
 3) DG 421.180
-1-1-2011
+1-8-2012
 
 7
 
 421.000
 
 Lescha da scola
-
 IV.
+
 Finamiras
 
 Organisaziun
@@ -497,7 +498,7 @@ classas;
 16 scolaras e scolars tar ina scola cumplessiva.
 1
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 
@@ -536,6 +537,7 @@ ch'i na sa betg vegnir pretendì da las scolaras e dals scolars da frequentar
 in'autra scola. La permissiun per surpassar temporarmain il dumber
 maximal vegn concedida dal departament 1).
 Art. 30
+1
 Admissiun e midada en la scola secundara u en la scola reala (stgalim Admissiun en la
 secundara e
 superiur da la scola populara) vegnan fatgas resguardond l'adattaziun da scola
@@ -553,7 +555,7 @@ il 1. da schaner 2009
 2) DG 421.200
 3) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
-1-1-2011
+1-8-2012
 
 9
 
@@ -620,7 +622,7 @@ cumenzament da l'onn da scola 2005/2006
 
 10
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 
@@ -640,9 +642,8 @@ permissiun d'instruir a las autoritads ch'engaschan persunas d'instrucziun
 entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina
 glista naziunala davart persunas d'instrucziun senza permissiun d'instruir.
 3
-… 3)
+... 3)
 Art. 34
-1
 Las persunas d'instrucziun èn emploiadas da las instituziuns ch'èn Relaziun
 d'engaschament
 responsablas per la scola.
@@ -655,6 +656,7 @@ Cun resalva d'ina regulaziun divergenta ha la schliaziun ordinaria da la
 relaziun d'engaschament da vegnir fatga per la fin da l'onn da scola. Ella
 sto vegnir communitgada en scrit a la persuna d'instrucziun
 respectivamain a l'instituziun responsabla fin la fin da favrer.
+1
 
 1) versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna
 
@@ -665,7 +667,7 @@ dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
 schaner 2007
 3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
-1-1-2011
+1-8-2012
 
 11
 
@@ -682,7 +684,6 @@ obligaziuns ed
 incumbensas
 
 Lescha da scola
-
 Art. 35
 1 1)
 Il cussegl grond fixescha en l'ordinaziun davart la salarisaziun da las
@@ -737,7 +738,7 @@ DG 421.080
 
 12
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 b)
@@ -800,7 +801,7 @@ proposta da las persunas d'instrucziun e liquidescha grevs cas disciplinars.
 
 PCG 2004/2005, 643; mess en vigur cun CR dal 1. da mars 2005 per il 1. da
 mars 2005
-1-1-2011
+1-8-2012
 
 13
 
@@ -862,7 +863,7 @@ CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
 
 14
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 
@@ -918,7 +919,7 @@ als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 numnar cumissiuns da cussegliaziun delegada al departament; entrà en vigur il
 1. da schaner 2009
 2) DG 175.050
-1-1-2011
+1-8-2012
 
 15
 
@@ -935,7 +936,6 @@ a) contribuziuns
 da construcziun
 
 Lescha da scola
-
 Art. 51
 1
 La vischnanca ha da far sin agens custs las suandantas assicuranzas:
@@ -991,10 +991,9 @@ vigur il 1. da schaner 2004
 
 16
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
-
 6
 
 421.000
@@ -1042,7 +1041,7 @@ per il cumenzament da l'onn da scola 2009/2010
 5) integraziun tenor CCG dals 22 d'avrigl 2008; M dals 27 da november 2007,
 525; PCG dals 22 d'avrigl 2008, 625; mess en vigur cun CR dals 9 da favrer
 2009 per il 1. da mars 2009
-1-1-2011
+1-8-2012
 
 17
 
@@ -1107,7 +1106,7 @@ il 1. da mars 2009
 
 18
 
-1-1-2011
+1-8-2012
 
 Lescha da scola
 3.
@@ -1165,14 +1164,13 @@ il 1 d'avust 2010
 4) integraziun tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004,
 935; PCG 2004/2005, 643; mess en vigur cun CR dal 1. da mars 2005 per il 1.
 da mars 2005
-1-1-2011
+1-8-2012
 
 19
 
 421.000
 
 Lescha da scola
-
 Art. 2 al. 1 cifra 1
 1. da la cumissiun da surveglianza dals fatgs da scola media,
 Art. 9
@@ -1188,4 +1186,4 @@ acceptada dal pievel.
 
 20
 
-1-1-2011
+1-8-2012

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/47777/it"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/47779/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Tipi di scuola
 
 1) M del 14 dic. 1999, 413, PGC 1999/2000, 939
 
-1.1.2011
+1.8.2012
 
 1
 
@@ -73,9 +73,6 @@ della religione,
 scienza delle
 religioni ed etica
 
-Lingue
-straniere 3)
-
 Art. 5
 L'insegnamento nella scuola popolare è gratuito.
 Art. 6
@@ -92,11 +89,6 @@ esercitano l'autorità parentale che si appellano alla libertà di credo e di co
 3 2)
 Tutte le scolare e tutti gli scolari devono obbligatoriamente seguire
 l'insegnamento scolastico nella materia scienza delle religioni ed etica.
-Art. 8
-Nelle scuole elementari e nelle classi ridotte dev'essere offerta almeno
-una lingua cantonale quale lingua seconda sotto forma di materia obbligatoria.
-
-1
 
 1) CSC 421.015
 2) Introduzione giusta decreto popolare del 17 maggio 2009 - Accettazione del
@@ -110,33 +102,34 @@ come segue:
 2013/14;
 – per tutte e tre le classi del grado superiore alla fine dell'anno scolastico
 2014/15.
-3) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
-del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
-2010
 
 2
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
 
 421.000
 
-2 1)
+Art. 8
+1 2)
+Nelle scuole elementari e nelle classi ridotte devono essere offerte Lingue 1)
+almeno una lingua cantonale e l'inglese quali lingue straniere sotto forma straniere
+di materia obbligatoria.
+2 3)
 La prima lingua straniera nelle scuole elementari e nelle classi ridotte
 di lingua romancia e italiana è il tedesco. La prima lingua straniera nelle
 scuole elementari e nelle classi ridotte di lingua tedesca è l'italiano. La
 prima lingua straniera nelle scuole elementari e nelle classi ridotte di lingua tedesca con insegnamento del romancio è il romancio, per quanto non
 sia sostituito dall'italiano sulla base di un decreto dell'ente scolastico
 responsabile.
-3 2)
+3 4)
 Mediante decreto dell'ente scolastico responsabile, nelle scuole
 elementari e nelle classi ridotte di lingua tedesca può essere impartito
 l'insegnamento del romancio al posto dell'italiano. Gli enti scolastici
 responsabili hanno inoltre la possibilità di offrire l'italiano e il romancio
 quali materie d'opzione obbligatoria, in tal caso l'insegnamento del romancio può essere impartito quale disciplina obbligatoria nelle prime due
 classi elementari.
-
 Art. 9
 1
 In tutte le scuole assoggettate alla presente legge il servizio medico e Servizio medico e
@@ -148,34 +141,40 @@ razione e del Cantone. Sono obbligatorie visite di controllo.
 L'ente responsabile della scuola sceglie il medico scolastico e la dentista
 scolastica rispettivamente il dentista scolastico.
 3
-Il Governo regola in una speciale ordinanza 3) l'esecuzione di queste misure e specialmente i doveri, la vigilanza e la retribuzione dei medici scolastici e delle dentiste scolastiche rispettivamente dei dentisti scolastici.
-Art. 10
-1
-Il Cantone gestisce un Servizio psicologico scolastico e promuove la Servizio
-psicologico
-consulenza di carattere psicoscolastico.
-scolastico
-4)
-2
-Il Gran Consiglio stabilisce i dettagli in una particolare ordinanza .
+Il Governo regola in una speciale ordinanza 5) l'esecuzione di queste misure e specialmente i doveri, la vigilanza e la retribuzione dei medici scolastici e delle dentiste scolastiche rispettivamente dei dentisti scolastici.
 
 1) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
 
 del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
 2010
 2) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2012 con DG del 27 marzo
+2012
+3) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
 del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
 2010
-3) CSC 421.800, CSC 421.850
-4) Ord. GC concernente il Servizio psicologico scolastico nel Cantone dei
-Grigioni, CSC 421.050
-1.1.2011
+4) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
+2010
+5) CSC 421.800, CSC 421.850
+1.8.2012
 
 3
 
 421.000
 
 Legge scolastica
+
+Servizio
+psicologico
+scolastico
+
+Art. 10
+1
+Il Cantone gestisce un Servizio psicologico scolastico e promuove la
+consulenza di carattere psicoscolastico.
+2
+Il Gran Consiglio stabilisce i dettagli in una particolare ordinanza 1).
 
 II.
 Ammissione alla
@@ -187,8 +186,6 @@ Durata
 Licenziamento
 anticipato
 
-Esclusione
-
 Obbligo scolastico
 
 Art. 11
@@ -196,7 +193,7 @@ Art. 11
 L'età di ammissione alla scuola è fissata dal Gran Consiglio.
 2
 Il consiglio scolastico può ammettere anticipatamente una ragazza rispettivamente un ragazzo alla scuola o rinviare il suo obbligo scolastico.
-3 1)
+3 2)
 Quanti esercitano l'autorità parentale sono obbligati a mandare regolarmente a scuola le ragazze e i ragazzi. Il consiglio scolastico decide sui
 motivi di giustificazione.
 4
@@ -223,25 +220,30 @@ Art. 13
 1
 Chi passa a un'altra scuola oppure inizia un tirocinio o una formazione
 empirica frequentando una scuola professionale, può, con il permesso del
-consiglio scolastico, essere licenziato dalla scuola prima del completamento dell'ultimo anno obbligatorio di scuola.
-2
-Il consiglio scolastico può concedere altre eccezioni.
-Art. 14
-Allieve ed allievi che disturbano in continuazione la lezione o il clima durante l'insegnamento, benché siano stati messi in guardia e informati
-quanti esercitano l'autorità parentale, possono essere esclusi
-dall'insegnamento tramite decisione del consiglio scolastico in base a un
-1) Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato
 
+1) Ord.
+
+GC concernente il Servizio psicologico scolastico nel Cantone dei
+Grigioni, CSC 421.050
+2) Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato
 in vigore il 1° settembre 2008
 
 4
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
 
 421.000
 
+consiglio scolastico, essere licenziato dalla scuola prima del completamento dell'ultimo anno obbligatorio di scuola.
+2
+Il consiglio scolastico può concedere altre eccezioni.
+Art. 14
+Allieve ed allievi che disturbano in continuazione la lezione o il clima du- Esclusione
+rante l'insegnamento, benché siano stati messi in guardia e informati
+quanti esercitano l'autorità parentale, possono essere esclusi
+dall'insegnamento tramite decisione del consiglio scolastico in base a un
 rapporto scritto del competente ispettorato scolastico e del Servizio psicologico scolastico e dopo notifica all'autorità tutoria.
 Art. 15
 1
@@ -281,28 +283,24 @@ Art. 18
 I comuni rendono possibile la frequenza della scuola popolare alle ra- Speciale aiuto
 gazze e ai ragazzi alloglotti mediante speciale aiuto nella lingua
 d'insegnamento. Il sussidio del Cantone comporta dal 20 al 50 per cento
-delle spese riconosciute. In base al credito accordato dal Gran Consiglio,
-il Governo fissa i sussidi. Il Governo stabilisce i particolari in
-un'ordinanza 1).
-2
-Il Cantone può assumersi i costi d'istruzione per ragazze e ragazzi ammessi provvisoriamente alla scuola e appartenenti a famiglie di nomadi. Il
-Governo disciplina i particolari nel singolo caso.
-
-1) CSC 421.900
-
-1.1.2011
+1.8.2012
 
 5
 
 421.000
 
 Legge scolastica
+delle spese riconosciute. In base al credito accordato dal Gran Consiglio,
+il Governo fissa i sussidi. Il Governo stabilisce i particolari in
+un'ordinanza 1).
+2
+Il Cantone può assumersi i costi d'istruzione per ragazze e ragazzi ammessi provvisoriamente alla scuola e appartenenti a famiglie di nomadi. Il
+Governo disciplina i particolari nel singolo caso.
+3
 Per la durata dell'ammissione temporanea di ragazze e ragazzi il
 Governo può prendere provvedimenti concernenti l'istruzione che, in
 materia di organizzazione scolastica, tipi di scuola e insegnanti, divergono
 dalle disposizioni della legge scolastica.
-
-3
 
 III.
 Inizio dell'anno
@@ -314,10 +312,6 @@ d'insegnamento e
 programmi
 didattici
 
-Perfezionamento
-per nuove materie
-d'insegnamento
-
 Organizzazione scolastica
 
 Art. 19
@@ -326,14 +320,17 @@ agosto. Il consiglio scolastico stabilisce le date per l'anno scolastico e le
 vacanze, in proposito vanno ricercate soluzioni regionali.
 Art. 20
 1
-Il Gran Consiglio stabilisce in un'ordinanza d'esecuzione 1) le materie
+Il Gran Consiglio stabilisce in un'ordinanza d'esecuzione 2) le materie
 obbligatorie, le materie d'opzione obbligatoria e le materie opzionali.
 2
-Il Governo fissa nei programmi didattici 2) gli obiettivi, le istruzioni, le
+Il Governo fissa nei programmi didattici 3) gli obiettivi, le istruzioni, le
 discipline e agli ambiti di apprendimento, il numero delle lezioni settimanali obbligatorie nonché il numero massimo delle lezioni settimanali.
+
 Art. 21
+Perfezionamento
 In relazione all'introduzione di nuove materie d'insegnamento le docenti
-e i docenti sono tenuti a seguire dei corsi di perfezionamento prescritti dal
+per nuove materie e i docenti sono tenuti a seguire dei corsi di perfezionamento prescritti dal
+d'insegnamento
 Dipartimento, che di regola si svolgono almeno per metà durante il tempo
 in cui le docenti e i docenti non sono impegnati con l'insegnamento.
 2
@@ -345,29 +342,30 @@ rispettivamente gli insegnanti impegnati con i corsi di perfezionamento e
 a coprire le spese risultanti per il vitto e l'alloggio in altra sede nonché le
 spese di viaggio delle docenti e dei docenti in fase di perfezionamento
 giusta un'aliquota massima da stabilirsi da parte del Dipartimento.
-4
-Il Cantone si assume le spese dei corsi di perfezionamento del corpo insegnante e le spese per l'acquisto dei testi didattici. In virtù dell'articolo 54
-capoverso 1 numero 3 esso versa sussidi per l'indennizzo della docente o
-del docente in fase di perfezionamento e si assume le spese per la supplenza computabili giusta l'ordinanza sullo stipendio degli insegnanti 3).
-La durata della supplenza viene fissata dal Dipartimento.
 1
 
-1) CSC 421.010
-2) Non contenuti nella CSC
-3) CSC 421.080
+1) CSC 421.900
+2) CSC 421.010
+3) Non contenuti nella CSC
 
 6
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
 
 421.000
 
+Il Cantone si assume le spese dei corsi di perfezionamento del corpo insegnante e le spese per l'acquisto dei testi didattici. In virtù dell'articolo 54
+capoverso 1 numero 3 esso versa sussidi per l'indennizzo della docente o
+del docente in fase di perfezionamento e si assume le spese per la supplenza computabili giusta l'ordinanza sullo stipendio degli insegnanti 1).
+La durata della supplenza viene fissata dal Dipartimento.
+4
+
 Art. 22
 Il Cantone può pubblicare testi didattici propri o adottarne altri. Il Testi didattici
 Governo, dopo aver ascoltato la Commissione dei testi didattici, designa i
-testi didattici obbligatori e ammessi per le scuole pubbliche. 1)
+testi didattici obbligatori e ammessi per le scuole pubbliche. 2)
 Art. 23
 1
 Quanti esercitano l'autorità parentale vengono informati circa la compe- Pagella,
@@ -376,7 +374,7 @@ nel lavoro e il comportamento sociale delle allieve e degli allievi almeno
 alla fine dell'anno scolastico mediante la pagella nonché, se la promozione
 appare compromessa o per altre ragioni, durante l'anno scolastico tramite
 un rapporto scritto inviato per tempo.
-2 2)
+2 3)
 Le scolare e gli scolari che hanno conseguito l'obiettivo didattico di
 una classe passano nella classe seguente (promozione). La promozione o
 la bocciatura è decisa dalle docenti rispettivamente dai docenti competenti
@@ -387,41 +385,41 @@ dieci giorni dalla comunicazione scritta, sono da esso giudicati dopo aver
 consultato il consiglio scolastico. Le decisioni dell'ispettorato scolastico
 possono essere impugnate entro dieci giorni presso il Dipartimento.
 3
-Il Governo emana un'ordinanza sulla promozione 3).
+Il Governo emana un'ordinanza sulla promozione 4).
 Art. 24
 Nel corso dell'anno scolastico è previsto un giorno di visita pubblico con- Giorno di visita
 cepito per dare la possibilità specialmente ai genitori di rendersi conto di
-quanto vien fatto a scuola. Il Consiglio scolastico può inoltre ordinare altre manifestazioni allo scopo d'incentivare i rapporti fra genitori e scuola.
-Art. 25
-Gli enti responsabili creano biblioteche proprie per le allieve e gli allievi Biblioteca
-oppure provvedono a che le scolare e gli scolari possano ottenere libri
-adatti da biblioteche.
 
-1) Con
+1) CSC 421.080
+2) Con
 
 l'art. 7 dell'ordinanza sulla delega di competenze del Governo ai
 dipartimenti e ai servizi, CSC 170.340, la competenza per la designazione dei
 testi didattici viene delegata al Dipartimento; entrata in vigore il 1° gennaio
 2009
-2) Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato
+3) Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato
 in vigore il 1° settembre 2008
-3) CSC 421.180
-1.1.2011
+4) CSC 421.180
+1.8.2012
 
 7
 
 421.000
 
 Legge scolastica
+quanto vien fatto a scuola. Il Consiglio scolastico può inoltre ordinare altre manifestazioni allo scopo d'incentivare i rapporti fra genitori e scuola.
+
+Biblioteca
+
+Art. 25
+Gli enti responsabili creano biblioteche proprie per le allieve e gli allievi
+oppure provvedono a che le scolare e gli scolari possano ottenere libri
+adatti da biblioteche.
 
 IV.
 Obiettivi
 
 Struttura
-
-Numero massimo
-e minimo
-1. Principio
 
 8
 
@@ -463,22 +461,24 @@ una particolare ordinanza.
 4
 La scuola di avviamento pratico e la scuola secondaria comprendono
 ognuna tre classi.
-Art. 28
-Il numero massimo di scolare e scolari ammessi di regola in una sezione
-di scuola elementare è di:
-28 in una sezione di una classe;
-24 in una sezione di due o tre classi;
-20 in una sezione di quattro o cinque classi;
-16 in una scuola collettiva.
 
-1
-
-1.1.2011
+1.8.2012
 
 Legge scolastica
 
 421.000
 
+Art. 28
+1
+Il numero massimo di scolare e scolari ammessi di regola in una sezione Numero massimo
+e minimo
+di scuola elementare è di:
+1. Principio
+28 in una sezione di una classe;
+24 in una sezione di due o tre classi;
+20 in una sezione di quattro o cinque classi;
+16 in una scuola collettiva.
+2
 Il numero massimo di scolare e scolari ammessi di regola in una sezione
 di classe ridotta è di:
 12 in una sezione di una classe;
@@ -502,22 +502,11 @@ Le scuole elementari e le classi ridotte non devono di regola contare
 meno di 5 allieve ed allievi, le scuole di avviamento pratico meno di 7, le
 scuole secondarie meno di 10 e le sezioni di attività manuali e economia
 domestica meno di 5 scolare e scolari.
-2
-
 Art. 29
 Il Governo può rilasciare un'autorizzazione eccezionale limitata nel 2. Eccezioni
 tempo, nella misura in cui il numero minimo non sia temporaneamente
 raggiunto e non si possa pretendere dalle scolare e dagli scolari la frequenza di un'altra scuola. L'autorizzazione al temporaneo superamento del
 numero massimo è rilasciata dal Dipartimento. 1)
-Art. 30
-1
-L'ammissione e il passaggio alla scuola secondaria e alla scuola di avvia- Ammissione alla
-secondaria
-mento pratico (grado superiore della scuola popolare) avvengono tenendo scuola
-e alla scuola di
-conto dell'idoneità delle allieve e degli allievi. Il Governo regola in avviamento
-un'ordinanza l'ammissione e il passaggio al grado superiore della scuola pratico
-popolare 2).
 
 1) Con
 
@@ -525,30 +514,40 @@ l'art. 8 dell'ordinanza sulla delega di competenze del Governo ai
 dipartimenti e ai servizi, CSC 170.340, la competenza per il rilascio di
 un'autorizzazione d'eccezione limitata nel tempo viene delegata all'Ufficio;
 entrata in vigore il 1° gennaio 2009
-2) CSC 421.200
-1.1.2011
+
+1.8.2012
 
 9
 
 421.000
 
+Ammissione alla
+scuola secondaria
+e alla scuola di
+avviamento
+pratico
+
 Legge scolastica
-1)Valutazioni negative di opposizioni della commissione d'assegnazione,
+
+Art. 30
+1
+L'ammissione e il passaggio alla scuola secondaria e alla scuola di avviamento pratico (grado superiore della scuola popolare) avvengono tenendo
+conto dell'idoneità delle allieve e degli allievi. Il Governo regola in
+un'ordinanza l'ammissione e il passaggio al grado superiore della scuola
+popolare 1).
+2 2)
+Valutazioni negative di opposizioni della commissione d'assegnazione,
 nonché decisioni d'assegnazione degli insegnanti di scuola secondaria
 possono essere impugnate entro dieci giorni presso l'ispettorato scolastico
 competente.
-3 2)
+3 3)
 Decisioni dell'ispettorato scolastico concernenti la procedura di
 passaggio possono essere impugnate entro dieci giorni presso il
 Dipartimento.
-2
-
-Scuole secondarie
-di valle
 
 Art. 31
-1
-Al fine di salvaguardare la cultura del Grigionitaliano e di preparare alla
+Scuole secondarie Al fine di salvaguardare la cultura del Grigionitaliano e di preparare alla
+di valle
 scuola media, il Governo può riconoscere quale scuola secondaria di valle
 una scuola secondaria in ciascuno dei Circoli della Bregaglia, di Brusio,
 della Calanca, di Mesocco, Poschiavo e Roveredo.
@@ -562,6 +561,7 @@ Le scuole secondarie di valle possono essere estese a quattro classi.
 4
 Le scuole secondarie di valle sono sostenute tramite speciali sussidi. Il
 Gran Consiglio disciplina i particolari in una speciale ordinanza.
+1
 
 V.
 Requisiti di
@@ -569,35 +569,34 @@ assunzione
 
 Insegnanti delle scuole pubbliche
 
-Art. 32 3)
+Art. 32 4)
 1
 Può essere assunto quale insegnante di scuola elementare chi è in possesso del diploma grigionese di insegnante, di un diploma riconosciuto a
 livello nazionale o di un permesso d'insegnamento rilasciato dall'Ufficio.
-2
-Può essere assunto quale insegnante di classe ridotta, di scuola di avviamento pratico, di scuola secondaria e quale insegnante specializzato chi è
-in possesso di un diploma riconosciuto a livello nazionale o dal Governo o
-è in possesso di un permesso d'insegnamento rilasciato dall'Ufficio.
-
-1) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+1) CSC 421.200
+2) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3408; entrata in vigore il 1° gen. 2007
-2) Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato
+3) Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato
 
 in vigore il 1° settembre 2008
-3) Testo giusta art. 26 della legge sull'Alta scuola pedagogica; CSC 427.200; entra
+4) Testo giusta art. 26 della legge sull'Alta scuola pedagogica; CSC 427.200; entra
 
 in vigore il 1° gen. 2006
 
 10
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
 
-3
-
 421.000
 
+2
+Può essere assunto quale insegnante di classe ridotta, di scuola di avviamento pratico, di scuola secondaria e quale insegnante specializzato chi è
+in possesso di un diploma riconosciuto a livello nazionale o dal Governo o
+è in possesso di un permesso d'insegnamento rilasciato dall'Ufficio.
+3
 ... 1)
 
 Art. 33
@@ -630,10 +629,7 @@ Riservata una regolamentazione derogativa la rescissione ordinaria del
 rapporto di servizio deve avvenire per la fine dell'anno scolastico. Essa
 deve essere comunicata in forma scritta all'insegnante rispettivamente
 all'ente responsabile entro la fine di febbraio.
-Art. 35
-1 5)
-Il Gran Consiglio stabilisce nell'ordinanza sullo stipendio degli inse- Stipendio, cassa
-gnanti di scuola popolare e di scuola dell'infanzia nel Cantone dei pensioni
+
 1) Abrogazione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC
 
 2004/2005, 643; posta in vigore per l'inizio dell'anno scolastico 2005/2006 con
@@ -647,23 +643,14 @@ professionali del 25 aprile 2006, AGS 2006, FUC 2006_1797; entrata in vigore
 il 1° gen. 2007
 4) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 AGS 2006, FUC 3408; entrata in vigore il 1° gen. 2007
-5) Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005,
-643; posto in vigore per l'inizio dell'anno scolastico 2005/2006 con DG del
-1° mar. 2005
-1.1.2011
+1.8.2012
 
 11
 
 421.000
 
-Legge scolastica
-Grigioni (OSIns) lo stipendio minimo delle e degli insegnanti di scuola
-popolare. Lo stipendio minimo annuo senza la tredicesima mensilità va
-fissato per le singole categorie di insegnanti tra i 58 000 ed i 109 000
-franchi. Questi importi corrispondono allo stato dell'indice nazionale dei
-prezzi al consumo di 109,1 punti (indice base maggio 1993).
-2
-Per la previdenza professionale del corpo insegnante fa stato la legislazione cantonale sulla Cassa pensioni.
+Stipendio, cassa
+pensioni
 
 Supplenze
 
@@ -671,6 +658,18 @@ Numero delle
 lezioni, doveri e
 compiti
 
+Legge scolastica
+
+Art. 35
+1 1)
+Il Gran Consiglio stabilisce nell'ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola dell'infanzia nel Cantone dei
+Grigioni (OSIns) lo stipendio minimo delle e degli insegnanti di scuola
+popolare. Lo stipendio minimo annuo senza la tredicesima mensilità va
+fissato per le singole categorie di insegnanti tra i 58'000 ed i 109'000
+franchi. Questi importi corrispondono allo stato dell'indice nazionale dei
+prezzi al consumo di 109,1 punti (indice base maggio 1993).
+2
+Per la previdenza professionale del corpo insegnante fa stato la legislazione cantonale sulla Cassa pensioni.
 Art. 36
 Per una insegnante o un insegnante che si assenta dalla scuola per più di
 una settimana, il consiglio scolastico deve designare una supplente o un
@@ -683,7 +682,7 @@ al 20-55 percento delle spese computabili a favore delle rispettivamente
 degli insegnanti e delle rispettivamente dei loro supplenti.
 3
 Il Gran Consiglio regola i particolari nell'ordinanza sullo stipendio degli
-insegnanti 1).
+insegnanti 2).
 1
 
 Art. 37
@@ -700,28 +699,32 @@ incentivare il prosperare della scuola.
 Il corpo insegnante può essere obbligato, oltre alle lezioni obbligatorie
 ordinarie, in particolare a:
 a) frequentare corsi di formazione supplementare dichiarati obbligatori;
-b) assumersi compiti supplementari, richiesti dall'incarico educativo e di
-formazione nonché dalla scuola, in base alle direttive del consiglio
-scolastico;
-c) impartire settimanalmente fino ad un massimo di quattro lezioni supplementari contro speciale indennizzo;
+1) Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005,
 
-1) Ora ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola
-
+643; posto in vigore per l'inizio dell'anno scolastico 2005/2006 con DG del
+1° mar. 2005
+2) Ora ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola
 dell'infanzia nel Cantone dei Grigioni; CSC 421.080
 
 12
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
-d)
+b)
 
 421.000
 
+assumersi compiti supplementari, richiesti dall'incarico educativo e di
+formazione nonché dalla scuola, in base alle direttive del consiglio
+scolastico;
+impartire settimanalmente fino ad un massimo di quattro lezioni supplementari contro speciale indennizzo;
 esercitare speciali funzioni scolastiche e compiti particolari nelle
 scuole alla cui guida vi è un direttore;
 collaborare a manifestazioni scolastiche.
 
+c)
+d)
 e)
 
 Art. 38 1)
@@ -762,26 +765,26 @@ provvede all'osservanza del regolamento disciplinare e dell'orario settimanale d
 2
 Il consiglio scolastico ha la facoltà di concedere alle scolare e agli scolari
 congedi fino ad un totale di 15 giorni di scuola all'anno.
-3
-I comuni possono delegare ad organi scolastici speciali alcune delle
-competenze e alcuni dei doveri che la presente legge impone al consiglio
-scolastico.
 
 1) Testo giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 2) Abrogazione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC
 
 2004/2005, 643; posta in vigore il 1° mar. 2005 con DG del 1° mar. 2005
-1.1.2011
+1.8.2012
 
 13
 
 421.000
 
+Legge scolastica
+3
+I comuni possono delegare ad organi scolastici speciali alcune delle
+competenze e alcuni dei doveri che la presente legge impone al consiglio
+scolastico.
+
 Ispettorati
 
 Dipartimento
-
-Legge scolastica
 
 Art. 42
 1
@@ -800,9 +803,6 @@ Vie legali
 
 Governo
 
-Commissioni di
-consulenza
-
 44 2)
 
 Art. 45
@@ -815,9 +815,6 @@ per quanto la legge non disponga altrimenti.
 ... 4)
 Art. 46
 Il Governo vigila sull'intero settore dell'educazione e della scuola.
-Art. 47
-Il Governo può istituire commissioni che consiglino il Dipartimento su
-questioni specialistiche. Il Governo può emanare disposizioni più dettagliate. 5)
 
 1) Ordinanza governativa sulle ispezioni scolastiche nel Cantone dei Grigioni,
 
@@ -831,22 +828,21 @@ CSC 421.400
 4) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3408; entrata in vigore il 1° gen. 2007
-l'art. 9 dell'ordinanza sulla delega di competenze del Governo ai
-dipartimenti e ai servizi, CSC 170.340, la competenza per l'istituzione di
-commissioni di consulenza viene delegata al Dipartimento; entrata in vigore il
-1° gennaio 2009
-
-5) Con
 
 14
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
 
-VII.
-
 421.000
+
+Art. 47
+Il Governo può istituire commissioni che consiglino il Dipartimento su Commissioni di
+questioni specialistiche. Il Governo può emanare disposizioni più detta- consulenza
+gliate. 1)
+
+VII.
 
 Doveri dei comuni e finanziamento
 
@@ -867,7 +863,7 @@ con un ente scolastico responsabile. Quest'ultimo ha l'obbligo di accogliere le 
 locali e il corpo insegnante disponibili. Il comune di domicilio si assume
 le tasse scolastiche e le spese di trasporto, a meno che l'ente scolastico responsabile non adotti un'altra soluzione che non prevede la partecipazione
 alle spese delle scolare e degli scolari. In casi controversi il Dipartimento
-decide sull'assegnazione e sulle tasse scolastiche. Resta riservata la possibilità di una decisione di adesione ai sensi della legge sui comuni 1).
+decide sull'assegnazione e sulle tasse scolastiche. Resta riservata la possibilità di una decisione di adesione ai sensi della legge sui comuni 2).
 Art. 49
 L'ente responsabile mette a disposizione a proprie spese i locali, le attrez- Infrastruttura,
 per
@@ -881,22 +877,15 @@ scolastico. Il regolamento scolastico necessita dell'approvazione del Di- discip
 regolamento
 partimento.
 scolastico
-Art. 51
-1
-Il comune deve stipulare a proprie spese le seguenti assicurazioni:
 
-Assicurazioni
+1) Con
 
-1. l'assicurazione delle scolare e degli scolari contro gli infortuni
-nella scuola, in occasione di manifestazioni della scuola e sul tragitto da casa a scuola e viceversa;
-2. l'assicurazione per la responsabilità civile a favore delle rispettivamente degli insegnanti e delle scolare rispettivamente degli
-scolari durante le attività scolastiche.
-2
-
-Il Governo fissa le prestazioni assicurative minime.
-1) CSC 175.050
-
-1.1.2011
+l'art. 9 dell'ordinanza sulla delega di competenze del Governo ai
+dipartimenti e ai servizi, CSC 170.340, la competenza per l'istituzione di
+commissioni di consulenza viene delegata al Dipartimento; entrata in vigore il
+1° gennaio 2009
+2) CSC 175.050
+1.8.2012
 
 15
 
@@ -904,18 +893,29 @@ Il Governo fissa le prestazioni assicurative minime.
 
 Legge scolastica
 
-Renitenza
+Assicurazioni
 
-Art. 52
-Se un comune non soddisfa i suoi doveri verso la scuola, il Governo, dopo
-averlo invano diffidato, rimedia alla lacuna a spese del comune.
+Art. 51
+1
+Il comune deve stipulare a proprie spese le seguenti assicurazioni:
+
+1. l'assicurazione delle scolare e degli scolari contro gli infortuni
+nella scuola, in occasione di manifestazioni della scuola e sul tragitto da casa a scuola e viceversa;
+2. l'assicurazione per la responsabilità civile a favore delle rispettivamente degli insegnanti e delle scolare rispettivamente degli
+scolari durante le attività scolastiche.
+2
+
+Renitenza
 
 Prestazioni del
 Cantone
 a) Sussidi edilizi
 
-b) Altri sussidi
+Il Governo fissa le prestazioni assicurative minime.
 
+Art. 52
+Se un comune non soddisfa i suoi doveri verso la scuola, il Governo, dopo
+averlo invano diffidato, rimedia alla lacuna a spese del comune.
 Art. 53
 1
 Il Cantone versa sussidi dal 10 al 40 percento delle spese computabili a
@@ -937,15 +937,6 @@ scolastici né di costi per locali estranei alla scuola.
 Il Gran Consiglio può sospendere il versamento di nuovi contributi
 cantonali a progetti di costruzione di edifici scolastici e strutture necessarie all'insegnamento dell'educazione fisica entro dieci anni per al massimo
 cinque anni consecutivi.
-5 4)
-Il Governo fissa il sussidio caso per caso tenendo conto della capacità
-finanziaria del comune.
-6 5)
-Il Governo regola i dettagli in una speciale ordinanza 6).
-Art. 54
-Il Cantone versa alle scuole pubbliche sussidi per:
-
-1
 
 1) Introduzione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen.
 
@@ -956,36 +947,28 @@ in vigore il 1° gen. 2004
 3) Introduzione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen.
 
 2004
-4) Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra
-
-in vigore il 1° gen. 2004
-5) Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra
-
-in vigore il 1° gen. 2004
-6) CSC 421.300
 
 16
 
-1.1.2011
+1.8.2012
 
 Legge scolastica
-1.
-2.
 
 421.000
 
-azioni speciali di profilassi che il Cantone ordina fuori del regolare
+1)Il Governo fissa il sussidio caso per caso tenendo conto della capacità
+finanziaria del comune.
+6 2)
+Il Governo regola i dettagli in una speciale ordinanza 3).
+5
+
+Art. 54
+b) Altri sussidi
+Il Cantone versa alle scuole pubbliche sussidi per:
+1. azioni speciali di profilassi che il Cantone ordina fuori del regolare
 servizio medico e dentistico scolastico; il Governo emana disposizioni più dettagliate;
-la consulenza psicoscolastica;
-
-1.1.2011
-
-17
-
-421.000
-
-Legge scolastica
-1)le scuole elementari, di avviamento pratico e secondarie, nonché
+2. la consulenza psicoscolastica;
+3. 4)le scuole elementari, di avviamento pratico e secondarie, nonché
 per le classi ridotte, pari al 20 fino al 55 percento degli importi forfettari fissati dal Gran Consiglio nell'OSIns. Gli importi forfettari vanno
 fissati tra i 79 000 ed i 123 000 franchi. Questi importi corrispondono
 allo stato dell'indice nazionale dei prezzi al consumo di 102,4 punti
@@ -995,118 +978,127 @@ allo stato dell'indice nazionale dei prezzi al consumo di 102,4 punti
 6. la formazione delle e dei docenti di scuola elementare, delle classi
 ridotte, della scuola di avviamento pratico e secondaria nonché delle
 e degli insegnanti di attività manuali e economia domestica;
-7. … 2)
+7. … 5)
 8. le scuole secondarie di valle;
 9. le spese di trasporto computabili per scolare e scolari;
-10. 3)enti scolastici responsabili con direzioni scolastiche, sulla base
+10. 6)enti scolastici responsabili con direzioni scolastiche, sulla base
 dell'importo forfettario che il Gran Consiglio ha fissato nell'OSIns
 per la scuola di avviamento pratico e la scuola secondaria; alla base
 del sovvenzionamento di un impiego a tempo pieno per un direttore
 scolastico vengono poste 25 sezioni aventi diritto a sussidio. Il sussidio è vincolato all'adempimento di presupposti minimi stabiliti dal
-Governo e relativi all'impiego, alla formazione e ai doveri del direttore.
-2
-... 4)
-3 5)
-Il Gran Consiglio stabilisce l'ammontare dei sussidi ai sensi del capoverso 1 nell'ordinanza d'esecuzione 6) o in speciali ordinanze.
-4
-I sussidi ai sensi del capoverso 1 numeri 1 e 2 sono versati anche a
-scuole private costituite su base di utilità pubblica.
+1
 
-3.
+1) Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra
 
-1) Testo giusta DGC del 9 dicembre 2008; M del 1° ottobre 2008, preventivo
+in vigore il 1° gen. 2004
+2) Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra
+
+in vigore il 1° gen. 2004
+3) CSC 421.300
+4) Testo giusta DGC del 9 dicembre 2008; M del 1° ottobre 2008, preventivo
 
 2009, A96; PGC 2008/2009, 400; posto in vigore per l'inizio dell'anno
 scolastico 2009/2010 con DG del 20 aprile 2009
-2) Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen.
+5) Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen.
 2004
-3) Introduzione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
+6) Introduzione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
 PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
 febbraio 2009
-4) Abrogazione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
-PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
-febbraio 2009
-5) Testo giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525; PGC del
-22 aprile 2008, 625; posto in vigore il 1° marzo 2009 con DG del 9 febbraio
-2009
-6) CSC 421.010
+1.8.2012
 
-18
-
-1.1.2011
-
-Legge scolastica
+17
 
 421.000
 
-5 1)
+Legge scolastica
+Governo e relativi all'impiego, alla formazione e ai doveri del direttore.
+... 1)
+2)Il Gran Consiglio stabilisce l'ammontare dei sussidi ai sensi del capoverso 1 nell'ordinanza d'esecuzione 3) o in speciali ordinanze.
+4
+I sussidi ai sensi del capoverso 1 numeri 1 e 2 sono versati anche a
+scuole private costituite su base di utilità pubblica.
+5 4)
 Il Cantone può promuovere la formazione e il perfezionamento di
 direttori scolastici in particolare organizzando corsi e versando sussidi una
 tantum fino a un massimo di 5000 franchi per direttore scolastico.
+2
+3
 
-Art. 54a 2)
-Le disposizioni sul versamento di sussidi per le direzioni scolastiche c) Sussidi
-fanno stato anche per le direzioni di scuole dell'infanzia. Le sezioni di dall'estensione
+c) Sussidi
+dall'estensione
 del campo
-scuola dell'infanzia sono considerate sezioni aventi diritto a sussidio.
 d'applicazione
 
+Art. 54a 5)
+Le disposizioni sul versamento di sussidi per le direzioni scolastiche
+fanno stato anche per le direzioni di scuole dell'infanzia. Le sezioni di
+scuola dell'infanzia sono considerate sezioni aventi diritto a sussidio.
+
 VIII. Disposizioni penali
+Competenza del
+comune
+
+Competenza del
+Dipartimento
+
 Art. 55
-Chiunque in qualità di persona esercitante l'autorità parentale, senza avere Competenza del
-un motivo di giustificazione, non manda regolarmente una ragazza o un comune
+Chiunque in qualità di persona esercitante l'autorità parentale, senza avere
+un motivo di giustificazione, non manda regolarmente una ragazza o un
 ragazzo a scuola oppure la rispettivamente lo allontana dalla stessa senza
 aver ottenuto l'autorizzazione al congedo dal consiglio scolastico, è punito
 dalla competente autorità comunale con una multa da 50 a 1000 franchi.
 Art. 56
-Competenza del
 Il Dipartimento punisce con una multa da 100 a 5 000 franchi chiunque:
-Dipartimento
-1. quale persona esercitante l'autorità parentale contravviene alle disposizioni sull'obbligo scolastico o sulla durata della scuola;
-2. in tale qualità, nonostante la punizione ai sensi dell'articolo 55 della
+
+1) Abrogazione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
+
+PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
+febbraio 2009
+2) Testo giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525; PGC del
+22 aprile 2008, 625; posto in vigore il 1° marzo 2009 con DG del 9 febbraio
+2009
+3) CSC 421.010
+4) Introduzione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
+PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
+febbraio 2009
+5) Introduzione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
+PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
+febbraio 2009
+
+18
+
+1.8.2012
+
+Legge scolastica
+1.
+2.
+
+3.
+4.
+5.
+
+421.000
+
+quale persona esercitante l'autorità parentale contravviene alle disposizioni sull'obbligo scolastico o sulla durata della scuola;
+in tale qualità, nonostante la punizione ai sensi dell'articolo 55 della
 presente legge, senza motivo di giustificazione non manda regolarmente a scuola la ragazza o il ragazzo soggetta rispettivamente soggetto all'obbligo scolastico;
-3. in tale qualità allontana una ragazza o un ragazzo dalla scuola per più
+in tale qualità allontana una ragazza o un ragazzo dalla scuola per più
 di 15 giorni scolastici senza aver ottenuto l'autorizzazione al congedo
 da parte dell'Ufficio;
-4. in tale qualità si oppone a provvedimenti del consiglio scolastico
+in tale qualità si oppone a provvedimenti del consiglio scolastico
 contro scolare o scolari;
-5. nonostante sollecitazione, non presenta al Dipartimento gli attestati
+nonostante sollecitazione, non presenta al Dipartimento gli attestati
 della rispettivamente del docente che impartisce l'insegnamento in
 privato o in una scuola privata oppure omette intenzionalmente di
 notificare l'apertura di una scuola privata.
 
-1) Introduzione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
-
-PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
-febbraio 2009
-2) Introduzione giusta DGC del 22 aprile 2008; M del 27 novembre 2007, 525;
-PGC del 22 aprile 2008, 625; posta in vigore il 1° marzo 2009 con DG del 9
-febbraio 2009
-1.1.2011
-
-19
-
-421.000
-
-Legge scolastica
-
 IX.
-Esecuzione
-
-Coordinazione
-scolastica,
-concordati
-
-Abrogazione del
-diritto previgente
-
-Modifica del
-diritto previgente
 
 Disposizioni finali e transitorie
 
 Art. 57
-Il Gran Consiglio emana un'ordinanza d'esecuzione 1) e disciplina in particolare:
+Il Gran Consiglio emana un'ordinanza d'esecuzione 1) e disciplina in par- Esecuzione
+ticolare:
 1. l'età di ammissione alla scuola;
 2. la frequenza scolastica, i requisiti e la procedura per l'ammissione
 anticipata alla scuola e il rinvio dell'obbligo scolastico;
@@ -1116,10 +1108,35 @@ anticipata alla scuola e il rinvio dell'obbligo scolastico;
 6. 2) l'inizio dell'insegnamento delle lingue straniere;
 7. l'insegnamento privato e le scuola private.
 Art. 58
-Si autorizza il Governo a decidere circa l'adesione del Cantone al Concordato sulla coordinazione scolastica.
+Si autorizza il Governo a decidere circa l'adesione del Cantone al Concor- Coordinazione
+scolastica,
+dato sulla coordinazione scolastica.
+concordati
 Art. 59
 La legge scolastica del 19 novembre 1961 3) è abrogata.
-Art. 59a 4)
+
+Abrogazione del
+diritto previgente
+
+1) CSC 421.010
+2) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
+
+del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
+2010
+3) vDG 1962, 17 e modifiche vDG 1966, 137, 1967, 353, 1970, 182 e 278, 1973,
+342 e 370, nonché modifiche giusta indice alfabetico dell’AGS 1976-2000
+1.8.2012
+
+19
+
+421.000
+
+Modifica del
+diritto previgente
+
+Legge scolastica
+
+Art. 59a 1)
 La legge concernente le scuole medie del Cantone dei Grigioni (Legge
 sulle scuole medie) del 7 ottobre 1962 viene modificata come segue:
 Art. 2 cpv. 1 n. 1
@@ -1130,19 +1147,14 @@ Abrogato
 Entrata in vigore
 
 Art. 60
-La legge è dichiarata in vigore 5) dal Governo dopo l'accettazione da parte
+La legge è dichiarata in vigore 2) dal Governo dopo l'accettazione da parte
 del Popolo.
-1) CSC 421.010
-2) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
 
-del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
-2010
-3) vDG 1962, 17 e modifiche vDG 1966, 137, 1967, 353, 1970, 182 e 278, 1973,
-342 e 370, nonché modifiche giusta indice alfabetico dell’AGS 1976-2000
-4) Introduzione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC
+1) Introduzione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC
+
 2004/2005, 643; posta in vigore il 1° mar. 2005 con DG del 1° mar. 2005
-5) Dichiarata in vigore con DG del 20 feb. 2001 per il 1° ago. 2001
+2) Dichiarata in vigore con DG del 20 feb. 2001 per il 1° ago. 2001
 
 20
 
-1.1.2011
+1.8.2012
