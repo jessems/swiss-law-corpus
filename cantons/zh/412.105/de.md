@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132052/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/132055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ von § 72 VSG2, mit Ausnahme der Bestimmungen über die Musikschulen und die Son
 
 B. Löhne der Lehrpersonen
 § 3.8
-§ 4. Die Bildungsdirektion stellt den Gemeinden monatlich Rech- Rechnungnung für deren Anteil an den Löhnen und den übrigen in § 61 Abs. 1 stellung
+§ 4.9 Das Volksschulamt stellt den Gemeinden monatlich Rech- Rechnungnung für deren Anteil an den Löhnen und den übrigen in § 61 Abs. 1 stellung
 VSG2 genannten Kosten für die Schulleitungen und die Lehrpersonen
 einschliesslich der Vikarinnen und Vikare.
 § 5. 1 Die Gemeinden leisten für die Kosten der Lohnadministra- Lohntion pauschal Fr. 204 pro Jahr für jede Lehrperson und jede Schullei- administration
@@ -35,15 +35,15 @@ oder in mehreren Gemeinden angestellt, ist die Pauschale für jede
 Tätigkeit separat zu leisten.6
 2 Für Vikarinnen und Vikare ist die Pauschale nicht zu leisten, wenn
 sie eine Stellvertretung innehaben.
-3 Die Bildungsdirektion stellt den Gemeinden die Pauschale monatlich anteilmässig in Rechnung. Bei einem Ein- oder Austritt während
-des Monats ist der gesamte monatliche Anteil geschuldet.
+3 Das Volksschulamt stellt den Gemeinden die Pauschale monatlich anteilmässig in Rechnung. Bei einem Ein- oder Austritt während
+des Monats ist der gesamte monatliche Anteil geschuldet.9
 § 6. 1 Kostenanteile an die Löhne von Lehrpersonen, die nach kom- Kostenanteile
 munalem Recht angestellt sind, leistet der Kanton nur, soweit diese Lehr- für kommunal
 angestellte
 personen Stellen gemäss Stellenplan besetzen.
 Lehrpersonen
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -97,7 +97,8 @@ Durchgangszentren für
 Asylsuchende
 
 § 16. 1 Der Kanton trägt die Kosten für den Lohn, die berufliche
-Vorsorge und die Versicherung von Lehrpersonen, die von der Bildungsdirektion bewilligte Aufnahmeklassen für Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende unterrichten.
+Vorsorge und die Versicherung von Lehrpersonen, die vom Volkschulamt bewilligte Aufnahmeklassen für Schülerinnen und Schüler aus
+Durchgangszentren für Asylsuchende unterrichten.9
 2 Der Kanton leistet überdies jährlich pauschale Kostenanteile von
 Fr. 360 pro Schülerin oder Schüler.
 2
@@ -142,7 +143,7 @@ unzulässig.
 Gemeinde oder von mehr als Fr. 100 000 sind der Bildungsdirektion zu
 melden. In Teilbeträgen ausgerichtete Zuwendungen sind zusammenzuzählen. Die Bildungsdirektion kann Auflagen machen oder die Annahme der Zuwendung untersagen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -153,7 +154,7 @@ Finanzverordnung zum Volksschulgesetz
 F. Verfahren
 Beitragsgesuche
 
-§ 20.7 1 Beitragsgesuche sind jeweils bis zum 31. Mai bei der Bildungsdirektion einzureichen.
+§ 20. 1 Beitragsgesuche sind jeweils bis zum 31. Mai beim Volksschulamt einzureichen.9
 2 Staatsbeiträge werden gekürzt oder verweigert, wenn das Beitragsgesuch nicht rechtzeitig eingegangen ist.
 3 Die Berechnung der Staatsbeiträge richtet sich nach dem im Zeitpunkt der Zusicherung geltenden Recht.
 
@@ -188,6 +189,8 @@ Kraft seit 1. August 2011.
 Kraft seit 1. Januar 2012.
 8 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 896; ABl 2011, 2886).
 In Kraft seit 1. Januar 2012.
+9 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 214; ABl 2012, 1053). In Kraft
+seit 1. August 2012.
 2
 
 4
