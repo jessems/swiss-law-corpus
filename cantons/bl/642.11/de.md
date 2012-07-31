@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/7395/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/7397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. August 2011
+1. August 2012
 
 642.11
 
@@ -84,13 +84,9 @@ b. der Schulrat bei Anlässen im Einzugsgebiet der Schule;
 
 GS 29.276, SGS 100
 
-87 - 1.9.2011
+89 - 1.9.2012
 
 2
-
-642.11
-
-3
 
 642.11
 
@@ -100,16 +96,23 @@ die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und
 überkantonaler Bedeutung;
 der kantonale Krisenstab in Katastrophensituationen.
 
-a.
-
-den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien
-und Büroartikeln;
-den Einkauf und den Unterhalt von Kopier-, Büro- und anderen Apparaten;
-die Führung des Sekretariats der Lehrmittelkommissionen;
-die Leitung der Budgetkommission der Sekundarschule.
-
 d.
 
+§ 4a1
+
+Schuleinstellungen für die Umsetzung der
+Bildungsharmonisierung
+1
+Für die Umsetzung der Bildungsharmonisierung stehen den Schulen bis und mit
+Schuljahr 2016/17 Schuleinstellungen von maximal 4 Unterrichtshalbtagen pro
+Schuljahr zur Verfügung.
+2
+Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprache mit der Schulleitungskonferenz in zeitlicher und inhaltlicher Hinsicht
+festlegen.
+3
+Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
+festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung
+zuständig.
 §5
 Unterrichtszeiten, Stundenpläne
 Eine Lektion dauert 45 Minuten.
@@ -121,13 +124,31 @@ Die tägliche Unterrichtsdauer einschliesslich Freifächer darf für die einzeln
 Schülerinnen und Schüler nicht mehr als 9 Lektionen betragen. Die Schulleitung
 entscheidet über Ausnahmen.
 
-b.
-c.
-d.
+3
+
+642.11
+
+§7
+Anmeldung für weiterführende Schulen
+1
+Die Schulleitung meldet die Schülerinnen und Schüler, welche ins Gymnasium,
+in die Diplom- oder die W irtschaftsmittelschule übertreten wollen, bei den dortigen Schulleitungen an.1
+2
+Schülerinnen und Schüler, welche in ein Brückenangebot übertreten wollen,
+werden durch die Schulleitung beim Amt für Berufsbildung und Berufsberatung
+angemeldet.
+§8
+Schul- und Büromaterialverwaltung
+Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen insbesondere folgende Aufgaben:
+a. den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien
+und Büroartikeln;
+b. den Einkauf und den Unterhalt von Kopier-, Büro- und anderen Apparaten;
+c. die Führung des Sekretariats der Lehrmittelkommissionen;
+d. die Leitung der Budgetkommission der Sekundarschule.
 
 1
 
-§ 5a1
+§ 5a2
 Höchststundenzahl
 Die wöchentliche Höchststundenzahl der Schülerinnen und Schüler beträgt in
 der 1. und 2. Klasse 34 Lektionen und in der 3. und 4. Klasse 35 Lektionen.
@@ -149,14 +170,11 @@ zu unterbreiten.
 3
 Zur Hausordnung ist zusätzlich die Stellungnahme der Hauswartin oder des
 Hauswarts einzuholen.
-§7
-Anmeldung für weiterführende Schulen
-Die Schulleitung meldet die Schülerinnen und Schüler, welche ins Gymnasium,
-in die Diplom- oder die W irtschaftsmittelschule übertreten wollen, bei den dortigen Schulleitungen an.2
+1
 2
-Schülerinnen und Schüler, welche in ein Brückenangebot übertreten wollen,
-werden durch die Schulleitung beim Amt für Berufsbildung und Berufsberatung
-angemeldet.
+
+Ergänzung vom 13. März 2012 (GS 37.861), in Kraft seit 1. August 2012.
+Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
 
 II.
 
@@ -179,25 +197,38 @@ oder über wenig Deutschkenntnisse verfügen, werden bei der Klassenbildung ab
 dem 6. fremdsprachigen Kind pro Klasse doppelt gezählt.
 § 11
 Kurs- und Abteilungsgrössen
+1 2
 Bei der Bildung der Kurse und Abteilungen sind folgende Kurs- und Abteilungsgrössen einzuhalten:
-
-1 1
-
 Anforderungsniv. A
 Anforderungsniv. E und P
 Mindestzahl Höchstzahl M indestzahl Höchstzahl
 
 a.
-b.
-
 1
+2
 
+Sport
+
+10
+
+20
+
+Fassung vom 22. August 2006 (GS 35.966), in Kraft seit 1. August 2007.
+Fassung vom 29. März 2011 (GS 37.476), rückwirkend in Kraft seit 1. Januar 2011.
+
+89 - 1.9.2012
+
+13
+
+26
+
+4
+b.
 c.
 d.
 e.
 f.
 
-Sport
 Textiles Gestalten/
 W erken/Hauswirtschaft
 Textiles Gestalten/W erken
@@ -206,10 +237,8 @@ W ahlfächer
 Praktika
 ergänzendes Angebot
 
-10
 7
 
-20
 13
 
 6
@@ -224,13 +253,15 @@ ergänzendes Angebot
 13
 20
 
-2
+642.11
 
-13
+5
+
 7
 
-26
 13
+
+2
 
 12
 10
@@ -240,32 +271,12 @@ ergänzendes Angebot
 15
 26
 
-§8
-Schul- und Büromaterialverwaltung
-Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen insbesondere folgende Aufgaben:
+2
 
 Bei Kursen, welche sich aus Schülerinnen und Schülern aus allen 3 Anforderungsniveaus zusammensetzen, entscheidet die Schulleitung, ob die Kursbildung
 gemäss den Kurs- und Abteilungsgrössen für das Anforderungsniveau A oder
 nach denjenigen für die Anforderungsniveaus E und P erfolgt.
-
-1
-2
-
-1
-
-Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
-Fassung vom 22. August 2006 (GS 35.966), in Kraft seit 1. August 2007.
-
-Fassung vom 29. März 2011 (GS 37.476), rückwirkend in Kraft seit 1. Januar 2011.
-
-87 - 1.9.2011
-
-4
-
-642.11
-
 3
-
 Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt für
 Volksschulen Ausnahmen bewilligen.
 § 11a 1
@@ -283,21 +294,19 @@ folgende Anzahl Jahreslektionen zur Verfügung:
 3. Klasse Niveau P: 2 Lektionen pro Klasse
 4. Klasse Niveau A und P: 2 Lektionen pro Klasse
 4. Klasse Niveau E: 3 Lektionen pro Klasse
-
 § 12
 Kleinklassen im Anforderungsniveau A, Integrationsklassen
-1
 Kleinklassen im Anforderungsniveau A und Integrationsklassen dürfen nur
 gebildet werden, wenn sie von Anfang an effektiv mindestens 6 Schülerinnen und
 Schüler aufweisen.
 2
 Schulstufenübergreifende Modelle zusammen mit der Primarschule sind bei der
 Integrationsklasse möglich.
-§ 12a 3
-Klassenbildung
-Die Schulleitungen der Sekundarschulstandorte eines Sekundarschulkreises
-nehmen gemeinsam die Klassenbildung für den Sekundarschulkreis vor.
-2
+
+1
+
+642.11
+
 Sie bestimmen, welche Schülerinnen und Schüler unter Berücksichtigung der
 optimalen Klassengrösse welchem Schulstandort zugewiesen werden.
 3
@@ -305,30 +314,10 @@ Für die Zuteilung sind folgende Kriterien zu berücksichtigen:
 a. Zeitbedarf für den Schulweg;
 b. Beschaffenheit des Schulweges;
 c. Persönliche Gründe.
-
-1
-
-§ 134
+§ 131
 Verfahren, Zuständigkeiten
-Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassen-
-
 1
-
-1
-2
-3
-4
-
-Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
-Fassung vom 29. März 2011 (GS 37.476), rückwirkend in Kraft seit 1. Januar 2011.
-Ergänzung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
-Fassung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
-
-5
-
-642.11
-
-bildungspläne der einzelnen Schulstandorte zur Bewilligung und setzen ihre
+Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassenbildungspläne der einzelnen Schulstandorte zur Bewilligung und setzen ihre
 Schulräte darüber in Kenntnis.
 2
 Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise
@@ -357,11 +346,40 @@ durch:
 a. der Schulpsychologische Dienst;
 b. der Kinder- und Jugendpsychiatrische Dienst;
 c. die Logopädischen Dienste im Kanton;
-d. ...1
+d. ...2
 2
+
+3
+
+§ 12a
+Klassenbildung
+1
+Die Schulleitungen der Sekundarschulstandorte eines Sekundarschulkreises
+nehmen gemeinsam die Klassenbildung für den Sekundarschulkreis vor.
+1
+2
+3
+
+Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
+Fassung vom 29. März 2011 (GS 37.476), rückwirkend in Kraft seit 1. Januar 2011.
+Ergänzung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
 
 Die Kommission Leistungssportförderung ist für die Aufnahme in die Angebote
 der Leistungssportförderung zuständig.
+
+1
+2
+
+Fassung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
+Aufgehoben am 10. Januar 2006 (GS 35.863), mit Wirkung ab 1. August 2006.
+
+89 - 1.9.2012
+
+6
+
+642.11
+
+7
 
 § 15
 Unentgeltlichkeit
@@ -372,18 +390,13 @@ Die Abklärungen und Beratungen des Kinder- und Jugendpsychiatrischen
 Dienstes sind unentgeltlich, soweit sie Schulfragen betreffen.
 3
 Die Abklärungen, Beratungen und die entsprechenden Massnahmen der logopädischen Dienste sind unentgeltlich.
-1
+
+3
 
 1
 
-Aufgehoben am 10. Januar 2006 (GS 35.863), mit Wirkung ab 1. August 2006.
-
-87 - 1.9.2011
-
-6
 B.
 
-642.11
 Kleinklassen, Integrative Schulungsform
 
 § 161
@@ -402,38 +415,19 @@ so stehen dafür folgende Zusatzlektionen zur Verfügung:
 a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4 Lektionen;
 b. für jede weitere geförderte Schülerin und jeden weiteren geförderten Schüler
 in einer Klasse 2 Lektionen.
-§ 18
-Werkjahr
-1
-Das W erkjahr bereitet Jugendliche aus dem Niveau A, welche eine heilpädagogische Unterstützung benötigen, sowie Jugendliche aus Sonderschulen auf
-einen beruflichen oder schulischen Anschluss vor. Anstelle der speziellen Förderung im W erkjahr kann eine Sekundarschule die Schülerinnen und Schüler aus
-dem Niveau A auch im Rahmen der Integrativen Schulungsform heilpädagogisch
-fördern.2
-2
-Die Anmeldung zum Übertritt in das W erkjahr oder für die Integrative Schulungsform erfolgt durch die Schulleitung im Einverständnis mit den Erziehungsberechtigten.3
-3
+
+642.11
+
 Die Schulleitung des Werkjahres hat in Bezug auf ihre Schülerinnen und Schüler insbesondere folgende Aufgaben:
 a. sie teilt sie einem Schulort ihrer Schule zu;
 b. sie veranlasst bei Bedarf ihre Anmeldung bei der Invalidenversicherung
 durch die Erziehungsberechtigten ;
 c. sie sorgt für ihre Betreuung über die Mittagszeit.
 4
-
 Für verschiedene Betreuungsaufgaben wie Gemeinschaftskochen, Mittagszeit,
 Berufswahlvorbereitung und Nachbetreuung steht pro Klasse ein Pool von 6.8
 Lektionen zur Verfügung.
-1
-2
-3
-
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-
-7
 5
-
-642.11
 Der Schulrat setzt sich aus mindestens 7 Mitgliedern zusammen.
 
 C.
@@ -454,10 +448,25 @@ In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelf�
 4
 Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen
 nach oben begrenzen.
-
 § 201
-
 § 21
+
+§ 18
+Werkjahr
+1
+Das W erkjahr bereitet Jugendliche aus dem Niveau A, welche eine heilpädagogische Unterstützung benötigen, sowie Jugendliche aus Sonderschulen auf
+einen beruflichen oder schulischen Anschluss vor. Anstelle der speziellen Förderung im W erkjahr kann eine Sekundarschule die Schülerinnen und Schüler aus
+dem Niveau A auch im Rahmen der Integrativen Schulungsform heilpädagogisch
+fördern.2
+2
+Die Anmeldung zum Übertritt in das W erkjahr oder für die Integrative Schulungsform erfolgt durch die Schulleitung im Einverständnis mit den Erziehungsberechtigten.3
+1
+2
+3
+
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 
 Förderung besonderer kognitiver oder musischer
 Leistungsfähigkeit
@@ -472,25 +481,28 @@ Fachstelle, die mit der entsprechenden Abklärung beauftragt wird.
 Bei bestätigter spezieller Leistungsfähigkeit richten die Erziehungsberechtigten
 ein Gesuch für eine besondere Form des Schulbesuchs an das Amt für Volksschulen, das auch über eine allfällige Kostengutsprache entscheidet.
 
-§ 22 2
-Förderung besonderer sportlicher Leistungsfähigkeit
-Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31.
-August 2004 3 über die spezielle Förderung von sportbegabten Jugendlichen vom
-Anwendung.
 1
-2
-3
 
 Aufgehoben am 9. November 2004 (GS 35.271), rückwirkend ab 1. August 2004.
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-GS 35.233, SGS 640.51
 
-87 - 1.9.2011
+89 - 1.9.2012
 
 8
-D.
 
 642.11
+
+9
+
+§ 221
+Förderung besonderer sportlicher Leistungsfähigkeit
+Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31.
+August 2004 2 über die spezielle Förderung von sportbegabten Jugendlichen vom
+Anwendung.
+
+2
+
+D.
+
 Integration von fremdsprachigen Schülerinnen und Schülern
 
 § 23
@@ -505,7 +517,6 @@ eines Förderangebotes für Fremdsprachige.
 3
 Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als
 Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
-
 1
 
 § 24
@@ -517,10 +528,17 @@ Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 3
 Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
 
-9
-
 642.11
 
+Der Besuch von Integrationsklassen dauert in der Regel ein Jahr. Ein Eintritt ist
+jederzeit möglich.
+3
+Die Schülerinnen und Schüler von Integrationsklassen nehmen entsprechend
+ihren Fähigkeiten am Unterricht anderer Klassen ihrer Schule teil.
+4
+Nach Abschluss der Integrationsklasse können die betreffenden Schülerinnen
+und Schüler für maximal 3 weitere Schuljahre bis zum Ende der Sekundarschule
+Kurse in Deutsch als Zweitsprache besuchen.
 § 27
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 1
@@ -538,36 +556,6 @@ Stimme teilnehmen.
 
 1
 
-§ 25
-Intensivkurs in Deutsch als Zweitsprache
-1
-Fremdsprachige Schülerinnen und Schüler ohne Deutschkenntnisse besuchen
-einen Intensivkurs in Deutsch, der in Gruppen von 2 bis 4 Schülerinnen und
-Schülern erteilt wird.
-2
-Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-3
-Der Intensivkurs umfasst pro Schulwoche 6 - 8 Lektionen.
-4
-Er dauert längstens ein Jahr.
-5
-W ährend der Sekundarschulzeit können die Schülerinnen und Schüler anschliessend während maximal 3 Jahren Kurs in Deutsch als Zweitsprache besuchen.
-§ 26
-Integrationsklassen
-1
-Für Schülerinnen und Schüler ohne Deutschkenntnisse können in Form von
-Kleinklassen Integrationsklassen gebildet werden.
-2
-Der Besuch von Integrationsklassen dauert in der Regel ein Jahr. Ein Eintritt ist
-jederzeit möglich.
-3
-Die Schülerinnen und Schüler von Integrationsklassen nehmen entsprechend
-ihren Fähigkeiten am Unterricht anderer Klassen ihrer Schule teil.
-4
-Nach Abschluss der Integrationsklasse können die betreffenden Schülerinnen
-und Schüler für maximal 3 weitere Schuljahre bis zum Ende der Sekundarschule
-Kurse in Deutsch als Zweitsprache besuchen.
-
 IV.
 
 Aufgaben der Schulen
@@ -575,6 +563,12 @@ Aufgaben der Schulen
 A.
 
 Schulprogramm
+
+§ 26
+Integrationsklassen
+1
+Für Schülerinnen und Schüler ohne Deutschkenntnisse können in Form von
+Kleinklassen Integrationsklassen gebildet werden.
 
 § 28
 Inhalt
@@ -593,46 +587,65 @@ f. die Integration der ausländischen sowie der fremdsprachigen Schülerinnen
 und Schüler;
 g. die Bereiche und die Durchführung der internen Evaluation;
 h. die Fort- und W eiterbildung der Lehrerinnen und Lehrer;
-i. das Vorgehen in Konfliktfällen;
-j. den Einsatz der finanziellen Mittel;
-k. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und
-der Gleichstellung der Geschlechter.
+
+1
+2
 
 1
 
+§ 25
+Intensivkurs in Deutsch als Zweitsprache
+1
+Fremdsprachige Schülerinnen und Schüler ohne Deutschkenntnisse besuchen
+einen Intensivkurs in Deutsch, der in Gruppen von 2 bis 4 Schülerinnen und
+Schülern erteilt wird.
+2
+Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
+3
+Der Intensivkurs umfasst pro Schulwoche 6 - 8 Lektionen.
+4
+Er dauert längstens ein Jahr.
+5
+W ährend der Sekundarschulzeit können die Schülerinnen und Schüler anschliessend während maximal 3 Jahren Kurs in Deutsch als Zweitsprache besuchen.
+
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+GS 35.233, SGS 640.51
+
 Aufgehoben am 9. November 2004 (GS 35.290), mit Wirkung ab 1. August 2005.
 
-87 - 1.9.2011
+89 - 1.9.2012
 
 10
-B.
 
 642.11
-Interne Evaluation
 
 11
 
 642.11
 
-a.
+i.
+j.
+k.
 
-die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
-die Unterrichtsqualität;
-die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
-die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
-die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
-die Verwendung der finanziellen Mittel;
-die Integration der Genderthematik als Querschnittsaufgabe.
+das Vorgehen in Konfliktfällen;
+den Einsatz der finanziellen Mittel;
+die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und
+der Gleichstellung der Geschlechter.
+
+b.
+
+die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
+die Vermittlung von Steuerungswissen für die W eiterentwicklung der Schule;
+die Beschaffung von Steuerungswissen für die W eiterentwicklung des kantonalen Bildungssystems.
+
+B.
+
+Interne Evaluation
 
 § 29
 Zielsetzung
 Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität
 ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
-
-b.
-c.
-d.
-
 § 30
 Inhalt
 Die interne Evaluation nimmt insbesondere Bezug auf:
@@ -640,11 +653,6 @@ a. die Überprüfung des Schulprogramms und dessen Realisierung;
 b. den Unterricht der Lehrerinnen und Lehrer;
 c. die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 d. die Arbeit der Schulleitung.
-
-e.
-f.
-g.
-
 § 31
 Durchführung
 Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende
@@ -662,8 +670,19 @@ Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
 
 C.
 
-Externe Evaluation
+c.
+d.
 
+§ 33
+Inhalt
+Die externe Evaluation nimmt insbesondere Bezug auf:
+a. die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
+b. die Unterrichtsqualität;
+c. die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
+d. die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
+e. die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
+f. die Verwendung der finanziellen Mittel;
+g. die Integration der Genderthematik als Querschnittsaufgabe.
 § 34
 Durchführung
 1
@@ -680,8 +699,8 @@ Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats,
 der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
 enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein W eisungsrecht gegenüber der Schule.
 
+Externe Evaluation
 V.
-A.
 
 § 32
 Zielsetzung
@@ -690,9 +709,8 @@ Die externe Evaluation ergänzt die interne Evaluation und wird auf diese abgest
 2
 Die externe Evaluation bezweckt insbesondere:
 a. die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
-b. die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
-c. die Vermittlung von Steuerungswissen für die W eiterentwicklung der Schule;
-d. die Beschaffung von Steuerungswissen für die W eiterentwicklung des kantonalen Bildungssystems.
+
+A.
 
 Schulbeteiligte
 Schülerinnen und Schüler
@@ -702,27 +720,47 @@ Beurlaubungen
 1
 Schülerinnen und Schüler können auf schriftliches Gesuch der Erziehungsberechtigten befristet vom Schulbesuch beurlaubt werden, wenn besondere
 Gründe vorliegen.
-2
-Für die Bewilligung von Beurlaubungen sind zuständig:
-a. die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
-b. die Schulleitung ab 1 Tag bis zu 2 W ochen sowie bei der Verlängerung von
-W ochenenden oder Ferien;
-c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 W ochen.
-3
-
-§ 33
-Inhalt
-Die externe Evaluation nimmt insbesondere Bezug auf:
-
-Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
-für eine einheitliche Praxis innerhalb der Schule.
-87 - 1.9.2011
+89 - 1.9.2012
 
 12
 
 642.11
 
+2
+
+Für die Bewilligung von Beurlaubungen sind zuständig:
+a. die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
+b. die Schulleitung ab 1 Tag bis zu 2 W ochen sowie bei der Verlängerung von
+W ochenenden oder Ferien;
+c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 W ochen.
+
 13
+
+642.11
+
+3
+
+Sind die Kosten pro Tag tiefer als 15 Franken, entrichten die Erziehungsberechtigten den Beitrag gemäss den effektiven Kosten.
+4
+Für obligatorische eintägige Exkursionen werden keine Kostenbeiträge erhoben.
+C.
+
+Lehrerinnen und Lehrer
+
+3
+
+Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
+für eine einheitliche Praxis innerhalb der Schule.
+
+§ 40
+Zusammensetzung des Lehrerinnen- und Lehrerkonvents
+Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
+2
+Religionslehrerinnen und Religionslehrer sowie Lehrbeauftragte, welche Kurse
+in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des
+Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
+
+1
 
 § 36
 Dispensation vom Unterricht
@@ -732,21 +770,7 @@ Bildungsbereiche sowie vom Schulbesuch an einzelnen W ochentagen dispensiert wer
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten.
 
-C.
-
 B.
-
-642.11
-Lehrerinnen und Lehrer
-
-§ 40
-Zusammensetzung des Lehrerinnen- und Lehrerkonvents
-1
-Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
-2
-Religionslehrerinnen und Religionslehrer sowie Lehrbeauftragte, welche Kurse
-in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des
-Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
 
 Erziehungsberechtigte
 
@@ -754,18 +778,15 @@ Erziehungsberechtigte
 Unterrichtsbesuche
 Die Erziehungsberechtigten können nach vorheriger Absprache mit der Lehrerin
 oder dem Lehrer den Unterricht ihrer Kinder besuchen.
-
 § 38
 Elternabende
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
-
 § 39
 Informationspflicht
 Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
 Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
-
 § 39a 1
 Kostenbeiträge der Erziehungsberechtigten
 Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts von mindestens 15 Franken pro Tag.
@@ -796,12 +817,6 @@ e. die W ahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
 1
 
-3
-
-Sind die Kosten pro Tag tiefer als 15 Franken, entrichten die Erziehungsberechtigten den Beitrag gemäss den effektiven Kosten.
-4
-Für obligatorische eintägige Exkursionen werden keine Kostenbeiträge erhoben.
-
 1
 
 VI.
@@ -816,12 +831,10 @@ Schulleitung
 Amtsauftrag
 1
 Die Schulleitungen haben folgenden Auftrag:
-a. sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
-b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 
 Fassung vom 26. August 2008 (GS 36.744), rückwirkend in Kraft seit 11. August 2008.
 
-87 - 1.9.2011
+89 - 1.9.2012
 
 14
 
@@ -829,16 +842,21 @@ Fassung vom 26. August 2008 (GS 36.744), rückwirkend in Kraft seit 11. August 2
 
 15
 
-c.
+a.
 
+sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
+sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler
 an wichtigen Entscheidungsprozessen ihrer Schulen;
 sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
 sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
 zusammen.
 
-l.
+j.
+k.
 
+b.
+c.
 d.
 e.
 2
@@ -847,6 +865,7 @@ Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
 nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
+
 § 44
 Organisation, Zusammensetzung, Konstituierung
 Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
@@ -859,31 +878,14 @@ Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
-
 1
-
-§ 45
-Pflichtenheft
-1
-Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
-a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
-b. sie genehmigt die Stundenpläne;
-c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
-d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die
-Personalakten;
-e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
-f. sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
-g. sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch;
-h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen
-Evaluation um;
-i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
-j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
-k. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in
-Schulfragen;
 
 642.11
 
-sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
+sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
+sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in
+Schulfragen;
+l. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
 Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
 m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und
 Anlässen beurlauben;
@@ -905,7 +907,6 @@ Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens 1000 Fr. pro
 Schule zu Lasten des Kantons.
 § 46
 Kantonale Schulleitungskonferenz
-1
 Die Schulleitungen der Sekundarschulen im Kanton bilden eine Schulleitungskonferenz.
 2
 Diese hat folgende Aufgaben:
@@ -914,39 +915,50 @@ b. sie koordiniert in Zusammenarbeit mit dem Amt für Volksschulen alle schulüb
 c. sie dient der Orientierung der Schulleitungen über geplante und laufende
 Aktivitäten.
 
+1
+
+§ 45
+Pflichtenheft
+Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
+a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
+b. sie genehmigt die Stundenpläne;
+c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
+d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die
+Personalakten;
+e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+f. sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
+g. sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch;
+h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen
+Evaluation um;
+i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
+
+1
+
 3
 4
+
+1
 
 Die Konferenz konstituiert sich selbst.
 Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil.
 
+Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+
+89 - 1.9.2012
+
+16
 B.
 
+642.11
 Schulrat
 
 § 47
 Aufgaben
 Der Schulrat hat insbesondere folgende Aufgaben:
-1
-
-Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-
-87 - 1.9.2011
-
-16
-
-642.11
-
-a.
-
-er verabschiedet das Budget und die Abrechnung der Schule zuhanden des
+a. er verabschiedet das Budget und die Abrechnung der Schule zuhanden des
 Amtes für Volksschulen;
-er legt auf Antrag der Schulleitung deren Organisation fest;
-er unterstützt die Lehrkräfte in ihrem Auftrag.
-
-b.
-c.
-
+b. er legt auf Antrag der Schulleitung deren Organisation fest;
+c. er unterstützt die Lehrkräfte in ihrem Auftrag.
 § 48
 Vertretung der Lehrerinnen und Lehrer
 Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2
@@ -954,23 +966,48 @@ Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl
 ist möglich.
 § 49
 Unterrichtsbesuche
+1
 Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule
 nach vorheriger Absprache Unterrichtsbesuche durchführen.
 2
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
-
-1
-
 § 50
 Jährliche Finanzkompetenz
 Der Schulrat hat eine jährliche Finanzkompetenz von höchstens 1000 Franken
 zulasten des Kantons.
 
+C.
+
+Amt für Volksschulen
+
+§ 51
+Aufgaben
+1
+Seitens des Kantons ist das Amt für Volksschulen Ansprechstelle für Schulräte
+und Schulleitungen.
+2
+Es hat folgende Aufgaben:
+a. es unterstützt und berät die Schulräte und Schulleitungen;
+b. es unterstützt und berät die Schulen in Unterrichtsfragen sowie in den
+Bereichen Gesundheitsförderung und Prävention, Spezielle Förderung und
+Interkulturelle Pädagogik, Berufs- und Schullaufbahnvorbereitung sowie im
+Bereich der geschlechtergerechten Pädagogik und der Gleichstellung der
+Geschlechter;
+c. es setzt auf Antrag von Schulleitungen oder der Lehrerinnen und Lehrer
+Fachpersonen für die Beobachtung des Unterrichts ein;
+d. es begleitet Berufseinsteigerinnen und Berufseinsteiger;
+
 17
 
 642.11
 
+e.
+
+es führt die externen Evaluationen an der Volksschule und der Musikschule
+durch;
+f.
+es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
 g.1 es genehmigt die Klassenbildung und die Ausnahmen in der Kursbildung der
 Sekundarschule;
 h. es stellt Anträge zu Lehrplänen und Lehrmitteln;
@@ -982,7 +1019,9 @@ Sekundarschule;
 2
 k. es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
 erlassen;
-l.3 es kontrolliert die Einhaltung von kantonalen Regelungen.
+3
+l.
+es kontrolliert die Einhaltung von kantonalen Regelungen.
 m.4 es bietet für befristete Schulausschlüsse von Schülerinnen und Schülern das
 Beschäftigungs- und Betreuungsprogramm TimeOut an.
 3
@@ -1005,37 +1044,8 @@ e. Aussprache mit den Erziehungsberechtigten,
 f. schriftlicher Verweis zuhanden der Erziehungsberechtigten,
 g. verminderte Note oder Rückweisung einer Arbeit bei Vorliegen eines unlauteren Verhaltens in Prüfungen, Klausuren und Arbeiten oder bei nicht termingerechter Abgabe gemäss Notengebungsinformation der Schule zu Beginn des
 Schuljahres,
-h. vorübergehendes Einziehen von Gegenständen, welche die körperliche,
-seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden,
-den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder
-als gefährlich eingestuft werden,
 
 1
-
-C.
-
-Amt für Volksschulen
-
-§ 51
-Aufgaben
-1
-Seitens des Kantons ist das Amt für Volksschulen Ansprechstelle für Schulräte
-und Schulleitungen.
-2
-Es hat folgende Aufgaben:
-a. es unterstützt und berät die Schulräte und Schulleitungen;
-b. es unterstützt und berät die Schulen in Unterrichtsfragen sowie in den
-Bereichen Gesundheitsförderung und Prävention, Spezielle Förderung und
-Interkulturelle Pädagogik, Berufs- und Schullaufbahnvorbereitung sowie im
-Bereich der geschlechtergerechten Pädagogik und der Gleichstellung der
-Geschlechter;
-c. es setzt auf Antrag von Schulleitungen oder der Lehrerinnen und Lehrer
-Fachpersonen für die Beobachtung des Unterrichts ein;
-d. es begleitet Berufseinsteigerinnen und Berufseinsteiger;
-e. es führt die externen Evaluationen an der Volksschule und der Musikschule
-durch;
-f.
-es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
 
 1
 2
@@ -1051,15 +1061,31 @@ Ergänzung vom 17. Mai 2011 (GS 37.540), in Kraft seit 1. August 2011.
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Fassung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 
-87 - 1.9.2011
+89 - 1.9.2012
 
 18
 
 642.11
 
-i.
+h. vorübergehendes Einziehen von Gegenständen, welche die körperliche,
+seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden,
+den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder
+als gefährlich eingestuft werden,
+i. Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
 
-Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
+19
+
+642.11
+
+§ 53b 1
+Verhältnismässigkeit
+Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
+erzieherisch wirken und verhältnismässig sein.
+2
+Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
+oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
+
+1
 
 2
 
@@ -1082,37 +1108,31 @@ des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt,
 d. Versetzung in eine andere Klasse,
 e. Androhung des Antrages an den Schulrat auf Schulausschluss bis zu acht
 W ochen mit gleichzeitiger Information der Vormundschaftsbehörde.
-2
 
-§ 53a
+§ 53a 2
 Massnahmen des Schulrates
+1
 Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu acht W ochen anordnen. Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel
-der Wiedereingliederung hört der Schulrat vorgängig die Vormundschaftsbehörde
+der W iedereingliederung hört der Schulrat vorgängig die Vormundschaftsbehörde
 an.
 2
 Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Vormundschaftsbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen.
-1
 
-§ 53b 3
-Verhältnismässigkeit
-Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
-erzieherisch wirken und verhältnismässig sein.
+1
 2
-Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
-oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
 
-19
+Fassung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
+Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 
-642.11
-
-§ 53c 1
+§ 53c 2
 Rechtliches Gehör
-1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d - h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
 mündlich.
 2
 Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
 Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
+
+1
 
 VIII. Übergangsbestimmungen
 § 54
@@ -1122,7 +1142,7 @@ Bis zur Einführung des zweijährigen W erkjahres wird das W erkjahr im 9. Schul
 2
 Bis zur Einführung des zweijährigen W erkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
-Stelle mit Integrativer Schulung in Regelklassen gefördert.2
+Stelle mit Integrativer Schulung in Regelklassen gefördert.3
 
 IX.
 
@@ -1131,34 +1151,30 @@ Schlussbestimmungen
 § 55
 Aufhebung bisherigen Rechts
 Mit dieser Verordnung werden aufgehoben:
-a. Regierungsratsverordnung vom 16. April 1963 3 über die Aufsicht und das
+a. Regierungsratsverordnung vom 16. April 1963 4 über die Aufsicht und das
 Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
-b. Regierungsratsverordnung vom 4. Dezember 1984 4 über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
-c. Verordnung vom 28. August 2001 5 über das W erkjahr.
-§ 56
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2003 in Kraft.
-
-1
-
-1
-2
-3
-
-Fassung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
-Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
-Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
+b. Regierungsratsverordnung vom 4. Dezember 1984 5 über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+c. Verordnung vom 28. August 2001 6 über das W erkjahr.
 
 1
 2
 3
 4
 5
+6
 
+Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 GS 22.426, SGS 647.22
 GS 28.773, SGS 642.13
 GS 34.250, SGS 642.53
 
-87 - 1.9.2011
+89 - 1.9.2012
+
+20
+§ 56
+Inkrafttreten
+Diese Verordnung tritt am 1. August 2003 in Kraft.
+
+642.11
