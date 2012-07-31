@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.000"
 title: "Schulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/3358/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/3360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1019"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 1
 
 411.000
@@ -18,8 +18,8 @@ Schulgesetz (SchG)
 vom 25. April 20041
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 12, 20 Abs. 1, 46 Abs. 1 - 4 und 47 der Kantonsverfassung vom 24.
-Wintermonat 1872,2
+gestützt auf Art. 12, 20 Abs. 1, 46 Abs. 1 - 4 und 47 der Kantonsverfassung vom
+24. Wintermonat 1872,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -55,18 +55,16 @@ Menschen. Sie werden nach christlichen Grundsätzen geführt.
 
 2
 
-Sie fördern die harmonische Entwicklung der körperlichen, seelischen und geistigen
-Kräfte des Schülers. Sie vermitteln die grundlegenden Kenntnisse und Fertigkeiten,
-öffnen den Zugang zu den verschiedenen Bereichen der Kultur und leiten zu selbstständigem Denken und Handeln an.
+Sie fördern die harmonische Entwicklung der körperlichen, seelischen und geistigen Kräfte des Schülers. Sie vermitteln die grundlegenden Kenntnisse und Fertigkeiten, öffnen den Zugang zu den verschiedenen Bereichen der Kultur und leiten zu
+selbstständigem Denken und Handeln an.
 
-1 Mit Revisionen vom 24. April 2005, 30. April 2006 und 25. April 2010.
-2 Ingress abgeändert durch LdsgB vom 30. April 2006.
+1 Mit Revisionen vom 24. April 2005, 30. April 2006, 25. April 2010 und 29. April 2012.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Aufgaben der
 Schulen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.000
 
@@ -110,7 +108,7 @@ zu ihrer Rechtswirksamkeit der Genehmigung durch den Grossen Rat.
 
 Schulgemeinden, die während fünf Jahren keine eigene Schule mehr geführt haben, haben sich anderen Schulgemeinden des Kantons anzuschliessen. Nötigenfalls können sie vom Grossen Rat in andere Schulgemeinden integriert werden,
 wenn keine einvernehmliche Lösung gefunden werden kann.
-Art. 4
+Art. 42
 Schulträger
 
 1
@@ -119,22 +117,29 @@ Die Schulgemeinden führen den Kindergarten und die Primarschule.
 
 2
 
-Die Sekundarschule, die Realschule sowie die Kleinklassenschule werden im inneren Landesteil von der Schulgemeinde Appenzell, im äusseren Landesteil von der
-Schulgemeinde Oberegg geführt. Die Schulgemeinden des inneren Landesteiles
-beteiligen sich an den Kosten der Sekundarschule, der Realschule und der Kleinklassenschule der Schulgemeinde Appenzell.
+Die Sekundarschule und die Realschule werden im inneren Landesteil von der
+Schulgemeinde Appenzell und im äusseren Landesteil von der Schulgemeinde
+Oberegg geführt. Die Schulgemeinde Oberegg kann anstelle der Sekundar- und der
+Realschule eine integrierte Oberstufe führen.
 3
 
-Die Grundsätze der Kostenbeteiligung der Schulen gemäss Abs. 2 dieses Artikels
-werden durch den Grossen Rat festgelegt. Gestützt darauf legt die Landesschulkommission jährlich die vom einzelnen Schulträger zu leistenden Beiträge fest.
+Für den inneren Landesteil führt die Schulgemeinde Appenzell die Vorschulklassen, die Einführungsklassen und die Kleinklassen. Die Schulgemeinde Oberegg
 
 1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
+2 Abgeändert durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 3
 
 411.000
 
+kann anstelle dieser Klassen die integrierte Schulungsform für alle Schulstufen anwenden.
 4
+
+Die Schulgemeinden den inneren Landesteils beteiligen sich an den Kosten der
+von der Schulgemeinde Appenzell für den inneren Landesteil geführten Schulen und
+Klassen gemäss den vom Grossen Rat festzulegenden Grundsätzen.
+5
 
 Über die allfällige Trägerschaft der fakultativen zehnten Klassen entscheidet der
 Grosse Rat.
@@ -169,37 +174,33 @@ Die Primarschule vermittelt die Grundausbildung. Sie dauert sechs Jahre.
 
 Primarschule
 
-Art. 8
-In der Kleinklassenschule werden Schüler unterrichtet, die wegen Entwicklungsverzögerungen, Lernbehinderungen, Verhaltensauffälligkeiten oder erschwerten Lernvoraussetzungen eine besondere Schulung benötigen.
-
-Kleinklassenschule
-
-Art. 9
-Die Realschule vertieft und erweitert die Grundausbildung und bereitet auf das Berufsleben vor. Sie dauert drei Jahre.
+Art. 83
+In den Kleinklassen werden Schüler unterrichtet, die wegen Entwicklungsverzögerungen, Lernbehinderungen, Verhaltensauffälligkeiten oder erschwerten Lernvoraussetzungen eine besondere Schulung benötigen.
 
 1 Abgeändert (Abs. 3) durch LdsgB vom 30. April 2006.
 2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
+3 Abgeändert durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
 
-Realschule
+Kleinklassen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.000
 
 4
 
-Art. 10
-Sekundarschule
+Art. 9
+Realschule
 
-1
+Die Realschule vertieft und erweitert die Grundausbildung und bereitet auf das Berufsleben vor. Sie dauert drei Jahre.
+Art. 101
+
+Sekundarschule
 
 Die Sekundarschule vertieft und erweitert die Grundausbildung. Sie bereitet auf das
 Berufsleben und auf weiterführende Schulen vor. Sie dauert drei Jahre.
-2
-
-Mit Zustimmung der Landesschulkommission kann die Schulgemeinde Oberegg die
-Sekundarstufe als integrierte oder kooperative Oberstufe führen. Die Landesschulkommission regelt die Einzelheiten.
 Art. 11
+
 Fakultative zehnte Klasse
 
 Die fakultative zehnte Klasse schliesst sich als fakultatives Schuljahr an die allgemeine Schulpflicht an. Sie vertieft die Allgemeinbildung, trägt zur Erleichterung der
@@ -207,7 +208,7 @@ Berufswahlentscheidung bei oder bereitet auf eine Berufsausbildung vor. Sie daue
 ein Jahr.
 III. Übrige Institutionen des Bildungswesens
 
-Art. 121
+Art. 122
 Sonderschulen
 
 1
@@ -220,7 +221,7 @@ Der Schulrat kann Sonderschulung beantragen.
 3
 
 Die Landesschulkommission ist für die Aufsicht im Bereich der Sonderschulen verantwortlich.
-Art. 132
+Art. 133
 Privatschulen
 und Privatunterricht
 
@@ -238,10 +239,11 @@ Die Führung von privaten Schulen sowie die Erteilung von Privatunterricht auf d
 Volksschulstufe bedürfen der Bewilligung durch die Landesschulkommission und
 unterstehen deren Aufsicht.
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006.
+1 Abgeändert durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
+2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+3 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 5
 
 411.000
@@ -265,9 +267,7 @@ Sie sind zur Mitarbeit in der Schule verpflichtet.
 
 3
 
-Die Schulgemeindereglemente können vorsehen, dass die Schüler an den sie
-betreffenden Entscheiden beteiligt werden, soweit dies ihrem Alter entsprechend
-sinnvoll ist und keine übergeordneten Gründe dagegen vorliegen.
+Die Schulgemeindereglemente können vorsehen, dass die Schüler an den sie betreffenden Entscheiden beteiligt werden, soweit dies ihrem Alter entsprechend sinnvoll ist und keine übergeordneten Gründe dagegen vorliegen.
 Art. 151
 1
 
@@ -304,7 +304,7 @@ Solche Weisungen gelten auch auf dem Schulweg und gehen allfällig entgegenstehe
 
 Befolgungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.000
 
@@ -354,7 +354,7 @@ zu Ende zu führen.
 
 Wer ein freiwilliges Schuljahr besucht, muss es zu Ende führen. Liegen besondere
 Gründe vor, kann der Schulrat eine frühere Entlassung bewilligen.
-Art. 19
+Art. 194
 Pflicht zum
 Schulbesuch
 
@@ -367,8 +367,9 @@ Schüler das 16. Altersjahr vollendet hat.
 1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006.
 3 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006.
+4 Eingefügt (Abs. 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 7
 
 411.000
@@ -382,6 +383,10 @@ oder der Realschule an die Schulpflicht angerechnet.
 
 Der Besuch einer Klasse, in welcher der Lehrstoff der 1. Klasse auf zwei Jahre verteilt wird (Einführungsklasse), zählt als ein Schuljahr.
 4
+
+Der Besuch des Vorschuljahres oder eines 3. Kindergartenjahres wird nicht an die
+Schulpflicht angerechnet.
+5
 
 Übersprungene Klassen werden an die Schulpflicht angerechnet.
 Art. 201
@@ -424,20 +429,20 @@ Schulgemeinden dem Wechsel des Schulortes zugestimmt haben.
 Die übernehmende Schulgemeinde kann in diesem Fall von der Schulgemeinde
 des Wohnorts und von den Inhabern der elterlichen Sorge angemessene Beiträge
 verlangen.
-3
-
-Einigen sich die beteiligten Schulgemeinden nicht, entscheidet die Landesschulkommission endgültig.
 
 1 Ergänzt durch LdsgB vom 30. April 2006.
 
 Übrige Schulgemeinden
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.000
 
 8
 
+3
+
+Einigen sich die beteiligten Schulgemeinden nicht, entscheidet die Landesschulkommission endgültig.
 Art. 24
 Andere öffentlich
 anerkannte
@@ -488,21 +493,23 @@ eintreten muss. Der Besuch einer solchen Stätte wird an die Schulpflicht angere
 4
 
 In dringenden Fällen kann der Schulrat zur Aufrechterhaltung eines geordneten
-Unterrichts provisorische Massnahmen ergreifen, insbesondere die vorläufige Suspendierung eines Schülers von der Schule beschliessen. Die Inhaber der elterlichen
-Sorge sind anzuhören.
-5
-
-Vorbehalten bleiben Massnahmen des Jugendstrafrechts.
+Unterrichts provisorische Massnahmen ergreifen, insbesondere die vorläufige Sus-
 
 1 Abgeändert (Abs. 4) durch LdsgB vom 30. April 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 9
 
 411.000
 
+pendierung eines Schülers von der Schule beschliessen. Die Inhaber der elterlichen
+Sorge sind anzuhören.
+5
+
+Vorbehalten bleiben Massnahmen des Jugendstrafrechts.
 B. Inhaber der elterlichen Sorge
 Art. 281
+
 1
 
 Die Inhaber der elterlichen Sorge arbeiten mit den Lehrkräften und den Schulräten
@@ -548,22 +555,21 @@ zu erfüllen. Im Rahmen von Art. 2 dieses Gesetzes, der Lehrpläne sowie der obl
 Lehr- und Erziehungspflicht
 
 Art. 31
-1
-
-Die Lehrkräfte beteiligen sich, soweit die Schulgemeindereglemente dies vorsehen,
-an der organisatorischen und administrativen Führung ihrer Schulen; Schulräte und
-Lehrkräfte orientieren sich gegenseitig über ihre Absichten und Tätigkeiten.
+Mitwirkung
 
 1 Abgeändert (Abs. 4) durch LdsgB vom 30. April 2006.
 
-Mitwirkung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.000
 
 10
 
+1
+
+Die Lehrkräfte beteiligen sich, soweit die Schulgemeindereglemente dies vorsehen,
+an der organisatorischen und administrativen Führung ihrer Schulen; Schulräte und
+Lehrkräfte orientieren sich gegenseitig über ihre Absichten und Tätigkeiten.
 2
 
 Die Lehrkräfte wirken an der Schulentwicklung mit. Das Departement beteiligt die
@@ -619,16 +625,17 @@ Art. 35
 Suspendierung
 vom Schuldienst
 
-Bestehen hinreichende Gründe, anzunehmen, dass die Lehrkraft ihre Berufspflichten in derart schwerwiegender Weise verletzt hat, dass ihr Verbleiben im Schuldienst für Schulbeteiligte bzw. für den Schulrat nicht mehr zumutbar ist, hat der
-Schulrat die Lehrkraft vom Schuldienst zu suspendieren und weitere geeignete
+Bestehen hinreichende Gründe, anzunehmen, dass die Lehrkraft ihre Berufspflichten in derart schwerwiegender Weise verletzt hat, dass ihr Verbleiben im Schul-
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 11
 
 411.000
 
+dienst für Schulbeteiligte bzw. für den Schulrat nicht mehr zumutbar ist, hat der
+Schulrat die Lehrkraft vom Schuldienst zu suspendieren und weitere geeignete
 Massnahmen zu treffen, gegebenenfalls hat er die Überprüfung der Lehrbewilligung
 durch das Departement zu veranlassen.
 Art. 36
@@ -678,7 +685,7 @@ Pension
 2
 
 Die Lehrkräfte sind verpflichtet, der kantonalen Versicherungskasse beizutreten.
-Art. 39
+Art. 392
 
 1
 
@@ -686,31 +693,36 @@ Die wöchentliche Arbeitszeit einer Vollzeit-Lehrerstelle entspricht jener der A
 2
 
 Diese Arbeitszeit beinhaltet das volle Pensum an wöchentlichen Unterrichtslektionen der entsprechenden Schulstufe bzw. des entsprechenden Schulfaches sowie
-die Planung des Unterrichts, die Vor- und Nachbereitung der einzelnen Schultage,
-die Evaluation des Unterrichts, administrative und schulorganisatorische Arbeiten,
-Teamarbeit sowie die Weiterbildung. Die Standeskommission erlässt hiezu die entsprechenden Richtlinien.
 
 1 Ergänzt (Abs. 2) und abgeändert (Abs. 3) durch LdsgB vom 30. April 2006.
+2 Abgeändert (Abs. 3) und eingefügt (Abs. 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August
+2012).
 
 Arbeitszeit und
 Ferien
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.000
 
 12
 
+die Planung des Unterrichts, die Vor- und Nachbereitung der einzelnen Schultage,
+die Evaluation des Unterrichts, administrative und schulorganisatorische Arbeiten,
+Teamarbeit sowie die Weiterbildung. Die Standeskommission erlässt hiezu die entsprechenden Richtlinien.
 3
 
 Die Standeskommission setzt das volle Pensum an wöchentlichen Unterrichtslektionen und die Dauer der Lektionen für die Lehrkräfte der verschiedenen Schulstufen
-und gegebenenfalls verschiedener Schulfächer fest. Sie regelt die Kompensation
-ausgefallener Lektionen.
+und gegebenenfalls verschiedener Schulfächer fest.
 4
+
+Die Kompensation ausgefallener Lektionen wird von den Schulgemeinden geregelt.
+
+5
 
 Die wöchentliche Arbeitszeit einer Teilzeit-Lehrerstelle berechnet sich nach dem
 Anteil der zugeteilten wöchentlichen Unterrichtslektionen am vollen Pensum.
-5
+6
 
 Der Ferienanspruch der Lehrkräfte wird durch die Verordnung geregelt.
 Art. 40
@@ -741,31 +753,29 @@ Stellvertretungen
 
 1
 
-Kann eine Lehrerstelle nicht besetzt werden oder ist einer angestellten Lehrkraft die
-Ausübung ihrer Lehrertätigkeit vorübergehend nicht möglich, stellt der Schulrat eine
-Stellvertretung an.
+Kann eine Lehrerstelle nicht besetzt werden oder ist einer angestellten Lehrkraft
+die Ausübung ihrer Lehrertätigkeit vorübergehend nicht möglich, stellt der Schulrat
+eine Stellvertretung an.
 2
 
 Die Vorschriften für die angestellten Lehrkräfte sind in der Regel auf Stellvertreter
 sinngemäss anzuwenden. Die Anstellung richtet sich nach den Bestimmungen des
 Obligationenrechtes.
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+13
+
+411.000
+
 V. Bestimmungen über den Schulbetrieb
 
 A. Schulorganisation
 Art. 431
-Schuljahr
-
 1
 
 Die jährliche Unterrichtszeit beträgt 39 - 40 Schulwochen.
 
-1 Abgeändert (Abs. 1 und 4) durch LdsgB vom 30. April 2006. Abgeändert (Abs. 2) durch LdsgB vom
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-13
-
-411.000
+Schuljahr
 
 2
 
@@ -810,18 +820,30 @@ Art. 46
 1
 
 Die Klassengrösse der einzelnen Schularten wird durch den Grossen Rat festgesetzt.
-
-Klassengrösse
-
 2
 
 Klassenbeiträge im Sinne der Finanzausgleichsgesetzgebung werden nur für Klassen ausgerichtet, welche die von der Verordnung vorgesehene minimale Klassengrösse einhalten oder mit Bewilligung der Landesschulkommission unterschreiten.
 3
 
-Bei der Berechnung der Schülerbeiträge im Sinne der Finanzausgleichsgesetzgebung werden nur die Schüler jener Klassen berücksichtigt, welche die von der Verordnung vorgesehene minimale Klassengrösse einhalten oder mit Bewilligung der
+Bei der Berechnung der Schülerbeiträge im Sinne der Finanzausgleichsgesetzgebung werden nur die Schüler jener Klassen berücksichtigt, welche die von der Ver-
+
+1 Abgeändert (Abs. 1 und 4) durch LdsgB vom 30. April 2006. Abgeändert (Abs. 2) durch LdsgB vom
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Klassengrösse
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+411.000
+
+14
+
+ordnung vorgesehene minimale Klassengrösse einhalten oder mit Bewilligung der
 Landesschulkommission unterschreiten.
 B. Schulstoff
 Art. 47
+Lehrpläne
+
 1
 
 Die Lehrpläne bestimmen die obligatorischen und fakultativen Unterrichtsfächer
@@ -830,15 +852,6 @@ der Lektionen.
 2
 
 Sie werden für alle Schulen nach Anhören der Lehrkräfte von der Landesschulkommission festgesetzt.
-
-Lehrpläne
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-411.000
-
-14
-
 Art. 481
 Religionsunterricht
 
@@ -863,14 +876,23 @@ Art. 51
 Übertrittsregelung
 
 Die Landesschulkommission regelt den Klassenübertritt sowie den Schulstufenübertritt.
-Va. Sonderschulung2
 
-Art. 51a3
-Sonderschulung
+1 Abgeändert durch LdsgB vom 30. April 2006.
 
+Gesetzessammlung Appenzell I. Rh. – August 2012
+15
+
+411.000
+
+Va. Sonderschulung1
+
+Art. 51a2
 1
 
 Die Sonderschulung umfasst eine angemessene praktische beziehungsweise theoretische Bildung sonderschulbedürftiger Kinder, die notwendige therapeutische Förderung und die erforderlichen Transporte. Die Standeskommission kann den Umfang näher festlegen.
+
+Sonderschulung
+
 2
 
 Der Kanton ist verantwortlich für die Sonderschulung. Soweit er Leistungen nicht
@@ -881,20 +903,9 @@ Das Departement, im Falle von Sonderschulen die Standeskommission, ist berechtig
 4
 Das Departement kann Sonderschüler mit einem Anspruch auf eine Rente, eine
 Ergänzungsleistung oder Ersatzleistungen im Rahmen der zu leistenden Unterbringungs- und Kostgeldzahlungen zu einem Beitrag verpflichten.
-
-1 Abgeändert durch LdsgB vom 30. April 2006.
-2 Titel eingefügt durch LdsgB vom 25. April 2010.
-3 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011)
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-15
-
-411.000
-
 5
-
 Das Departement kann behinderte Kinder in begründeten Fällen von der Schulpflicht befreien oder für sie die allgemeine Schulpflicht anpassen.
-Art. 51b1
+Art. 51b3
 1
 
 Der früheste Eintritt in eine Sonderschule erfolgt in der Regel mit Erreichen des
@@ -915,11 +926,25 @@ Externatsplatzierungen werden mit der Kostengutsprache vorgenommen.
 
 Bei Internatsplatzierungen wird mit der Kostengutsprache der Platzierungsbedarf
 festgestellt. Veranlassen die Erziehungsberechtigten keine entsprechende Platzierung, wird die Vormundschaftsbehörde informiert.
-Art. 51c2
+Art. 51c4
 1
 
 Kostengutsprachen müssen vor Beginn der Massnahme beim Departement, für
 Sonderschulen bei der Standeskommission eingeholt werden. Bei verspäteten Gesuchen können Leistungen gekürzt oder verweigert werden.
+
+1 Titel eingefügt durch LdsgB vom 25. April 2010.
+2 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011)
+3 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011)
+4 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011)
+
+Kostengutsprachen und Elternbeiträge
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+411.000
+
+16
+
 2
 
 Die Eltern können zur Finanzierung zugezogen werden, wenn sie durch auswärtige
@@ -940,18 +965,6 @@ Fr. 40.– pro Kalendertag erhoben.
 
 Bei Spitalschulungen kann das Departement Kostengutsprachen erteilen, in der
 Regel für maximal Fr. 100.– pro Kalendertag.
-
-1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011)
-2 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011)
-
-Kostengutsprachen und Elternbeiträge
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-411.000
-
-16
-
 VI. Finanzen
 
 Art. 52
@@ -985,10 +998,15 @@ und -verpflegung
 Die Schulgemeinden sorgen für den Transport und die Mittagsverpflegung von
 Schülern mit weitem oder nicht zumutbarem Schul- bzw. Kindergartenweg. Näheres
 bestimmt der Grosse Rat.
+
+1 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+17
+
+411.000
+
 Art. 56
-
-Kostenbeiträge
-
 1
 
 Die Schulgemeinden können im Schulgemeindereglement vorsehen, dass die Inhaber der elterlichen Sorge einen angemessenen Kostenbeitrag zu leisten haben
@@ -1001,18 +1019,13 @@ e) Schulreisen;
 f) Schulverlegungen;
 g) Sportwochen;
 h) kulturelle Anlässe.
+
+Kostenbeiträge
+
 2
 
 Andere Beiträge dürfen nur mit Bewilligung der Landesschulkommission erhoben
 werden.
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-17
-
-411.000
-
 B. Kanton
 a. Beiträge nach Finanzausgleichsgesetz
 Art. 571
@@ -1026,22 +1039,37 @@ Schulgemeinden
 
 2
 
-Der Kanton leistet an die Kosten der Kleinklassen, der Real- und Sekundarschulen
-einen Grundbeitrag.
+Der Kanton leistet an die Kosten der Vorschulklasse, der Einführungsklasse, der
+Kleinklassen, der Real- und Sekundarschulen sowie der integrierten Oberstufe einen Grundbeitrag.
+3
+
+An Schulen mit integrativer Schulungsform leistet er einen vom Grossen Rat zu
+bestimmenden Beitrag.
 b. Baubeiträge an die Schulgemeinden
 Art. 58
 1
 
 An den Bodenerwerb, an den Neubau oder wertvermehrenden Umbau von Schulhäusern und Turnhallen sowie an die Anlage, die Erweiterung und die wesentliche
 Verbesserung von Turn- und Spielplätzen werden den Schulgemeinden Kantonsbeiträge ausgerichtet.
-
-Grundsatz
-
 2
 
 Entsprechende Aufwendungen sind in der Regel nur dann subventionsberechtigt,
 wenn dafür ein Bedürfnis für Schulzwecke ausgewiesen ist.
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006. Abgeändert (Abs. 2) und angefügt (Abs. 3)
+durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
+
+Grundsatz
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+411.000
+
+18
+
 Art. 59
+Höhe der Kantonsbeiträge
+
 1
 
 Der Kantonsbeitrag beträgt höchstens 50 % der effektiven Kosten.
@@ -1050,30 +1078,19 @@ Der Kantonsbeitrag beträgt höchstens 50 % der effektiven Kosten.
 
 Der Grosse Rat setzt den Prozentsatz unter Berücksichtigung der Steuerkraft pro
 Einwohner der einzelnen Schulgemeinden sowie ihrer Bezirks- und Schulsteuerbelastung fest.
-
-Höhe der Kantonsbeiträge
-
 3
 
 Die Zuständigkeit für Subventionsgutsprachen sowie die Auszahlungsbedingungen
 werden in der Verordnung geregelt.
 Art. 60
+Rückerstattung
+
 Werden subventionierte Objekte innert zehn Jahren nach ihrer Fertigstellung ganz
 oder teilweise ihrem Zweck entfremdet, kann die Standeskommission die volle oder
 teilweise Rückerstattung des ausgerichteten Kantonsbeitrages anordnen.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006.
-
-Rückerstattung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-411.000
-
-18
-
 c. Weitere Beiträge
 Art. 61
+
 Beiträge an andere Bildungsanstalten
 
 Der Kanton kann auf der Volksschulstufe für den Besuch anderer, staatlich anerkannter Schulen und für den Betrieb ausserkantonaler Schulen im Rahmen der Verordnung und allfälliger Staatsverträge oder Konkordate Beiträge leisten.
@@ -1107,15 +1124,22 @@ Art. 64
 Ausserordentliche Beiträge
 
 Die Standeskommission kann in besonderen Fällen einer Schulgemeinde ausserordentliche Beiträge ausrichten.
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+19
+
+411.000
+
 VII. Behörden und Dienste
 
 A. Schulgemeinden
 Art. 651
-Schulgemeindeversammlung
-
 1
 
 Die Schulgemeindeversammlung besteht aus den in der Schulgemeinde wohnhaften Stimmberechtigten nach Art. 16 der Kantonsverfassung.
+
+Schulgemeindeversammlung
+
 2
 
 Sie versammelt sich ordentlicherweise einmal im Jahr; ausserordentlicherweise auf
@@ -1124,29 +1148,12 @@ Einberufung des Schulrates.
 
 Der Schulgemeindeversammlung obliegen:
 a) die Genehmigung der Jahresrechnung;
-
-1 Abgeändert (Abs. 3 lit. c) durch LdsgB vom 30. April 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-19
-
-b)
-
-c)
-
-d)
-e)
-f)
-
-411.000
-
-die Wahl eines Schulrates von fünf bis neun Mitgliedern und zwei bis drei
+b) die Wahl eines Schulrates von fünf bis neun Mitgliedern und zwei bis drei
 Rechnungsrevisoren bzw. einer aussenstehenden professionellen Revisionsstelle;
-die Beschlussfassung über Neu- und Umbauten sowie grössere Anschaffungen. Die genannten Geschäfte sind der Schulgemeinde in jedem Fall dann vorzulegen, wenn die Gesamtkosten 10 % der Steuereinnahmen des vorangegangenen Rechnungsjahres übersteigen;
-die Festsetzung der Steueransätze;
-der Erlass eines Schulgemeindereglementes, soweit dies als notwendig erscheint;
-die Beschlussfassung über wichtige Schulfragen nach Massgabe des Schulgemeindereglementes.
-
+c) die Beschlussfassung über Neu- und Umbauten sowie grössere Anschaffungen. Die genannten Geschäfte sind der Schulgemeinde in jedem Fall dann vorzulegen, wenn die Gesamtkosten 10 % der Steuereinnahmen des vorangegangenen Rechnungsjahres übersteigen;
+d) die Festsetzung der Steueransätze;
+e) der Erlass eines Schulgemeindereglementes, soweit dies als notwendig erscheint;
+f) die Beschlussfassung über wichtige Schulfragen nach Massgabe des Schulgemeindereglementes.
 4
 
 Stimmt die Mehrheit der anwesenden Stimmberechtigten an einer ordentlichen
@@ -1159,10 +1166,23 @@ abgestimmt werden, die in der Traktandenliste enthalten sind.
 6
 
 Über die Verhandlungen der Schulgemeindeversammlung ist ein Protokoll zu führen.
-Art. 661
+Art. 662
 1
 
 Der Schulrat sorgt für die sachgemässe Anwendung dieses Gesetzes und der Verordnung in den ihm unterstellten Schulen und vollzieht die Beschlüsse der Schulgemeindeversammlung.
+
+1 Abgeändert (Abs. 3 lit. c) durch LdsgB vom 30. April 2006.
+2 Abgeändert (Abs. 5) durch LdsgB vom 30. April 2006. Abgeändert (Abs. 4) durch LdsgB vom 29.
+April 2012 (Inkrafttreten: 1. August 2012).
+
+Schulrat
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+411.000
+
+20
+
 2
 
 Er stellt die baulichen, organisatorisch-administrativen, personellen und finanziellen
@@ -1174,82 +1194,89 @@ Schule mit.
 4
 
 Im Rahmen eines Schulgemeindereglementes kann er Aufgaben an besondere
-Kommissionen delegieren, Lehrer mit administrativen und organisatorischen Leitungsfunktionen betrauen und besondere Formen der Mitwirkung der Inhaber der
-elterlichen Sorge sowie der Schüler regeln.
+Kommissionen delegieren, Lehrer mit Leistungsfunktionen betrauen und besondere
+Formen der Mitwirkung der Inhaber der elterlichen Sorge sowie der Schüler regeln.
+Die Landesschulkommission regelt Inhalt und Umfang der möglichen Aufgabenübertragung an Lehrer.
 5
 
 Vor Entscheiden über den Schulbetrieb sind die Lehrkräfte anzuhören.
-
-1 Abgeändert (Abs. 5) durch LdsgB vom 30. April 2006.
-
-Schulrat
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-411.000
-
-20
-
 Art. 671
+
 Mitsprache bei
 Aufgabenübertragung
 
 1
 
 Der Schulrat Appenzell orientiert die Schulräte der Schulgemeinden des inneren
-Landesteils regelmässig über den Stand der Realschule, der Sekundarschule und
-der Kleinklassenschule.
+Landesteils regelmässig über den Stand der Vorschulklassen, der Einführungsklassen, der Kleinklassen sowie der Sekundarschule und der Realschule.
 2
 
-Bevor der Schulrat Appenzell über wesentliche Fragen der Real- und Sekundarschule, der Kleinklassenschule, insbesondere über die finanzielle Beteiligung, entscheidet, hat er die Schulräte der Schulgemeinden des inneren Landesteiles anzuhören.
+Bevor der Schulrat Appenzell über wesentliche Fragen der Vorschulklassen, der
+Einführungsklassen, der Kleinklassen sowie der Sekundar- und der Realschule,
+insbesondere über die finanzielle Beteiligung, entscheidet, hat er die Schulräte der
+Schulgemeinden des inneren Landesteils anzuhören.
 3
 
 Dem Schulrat einer Schulgemeinde des inneren Landesteiles steht gegen diesbezügliche Beschlüsse des Schulrates Appenzell innert 30 Tagen das Rekursrecht an
 die Landesschulkommission zu, welche endgültig entscheidet.
+Art. 67a2
+Schulrätekonferenz
+
+1
+
+Die Schulrätekonferenz dient der Koordination im Volksschulwesen. Sie erfüllt die
+durch das kantonale Recht übertragenen Aufgaben und kann vom Departement als
+beratendes Gremium beigezogen werden.
+2
+
+Sie besteht aus je zwei von den Schulräten delegierten Mitgliedern und steht unter
+dem Vorsitz des Vorstehers des Erziehungsdepartements. Jedes Mitglied und der
+Vorsitzende haben eine Stimme, der Vorsitzende hat bei Stimmengleichheit den
+Stichentscheid.
+
+1 Ergänzt (Abs. 3) durch LdsgB vom 30. April 2006. Abgeändert (Abs. 1 und 2) durch LdsgB vom 29.
+April 2012 (Inkrafttreten: 1. August 2012).
+2 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+21
+
+411.000
+
 B. Kanton
 a. Behörden
-Art. 682
-Departement
-
+Art. 681
 1
 
 Das Departement vollzieht dieses Gesetz, soweit nicht eine andere Instanz durch
 das Gesetz für zuständig erklärt wird.
+
+Departement
+
 2
 
-Es berät und unterstützt die Schulräte.
+Es berät und unterstützt die Schulräte und die Lehrerschaft.
 
 3
 
-Es stellt die pädagogische Leitung für alle Schulen des Kanton sicher, indem es
-a) die Beratung und Unterstützung der Lehrerschaft in ihrer fachlichen Berufsausübung wahrnimmt;
-b) die Qualitätssicherung im pädagogischen Bereiche für alle Schulen des Kantons übernimmt und dabei insbesondere die pädagogische Fachaufsicht über
-die Lehrerschaft besorgt;
-c) die Schulentwicklung namentlich durch die Vorbereitung der Lehrpläne und der
-Begleitung ihrer Umsetzung fördert;
-d) für die Weiterbildung der Lehrerschaft sorgt und
-e) für die Bereitstellung der notwendigen Schul- und Weiterbildungsmaterialien
-besorgt ist.
+Ihm obliegen insbesondere
+a) die Beratung und Unterstützung der Lehrerschaft in ihrer fachlichen Berufsausübung;
+b) die pädagogische Fachaufsicht über die Lehrerschaft;
+c) die Schulentwicklung, namentlich durch die Vorbereitung der Lehrpläne und der
+Begleitung ihrer Umsetzung;
+d) die Weiterbildung der Lehrerschaft.
 4
 
-Es gewährleistet, soweit weder die Lehrerschaft noch die Schulräte hiefür zuständig
-sind, die Beratung und Betreuung der Schüler und der Inhaber der elterlichen Sorge.
+Es gewährleistet, soweit weder die Lehrerschaft noch die Schulräte hiefür zuständig sind, die Beratung und Betreuung der Schüler und der Inhaber der elterlichen
+Sorge.
 5
 
 Es schliesst unter Vorbehalt der Genehmigung durch die Standeskommission Verwaltungsvereinbarungen mit anderen Kantonen im Volksschulwesen ab.
 6
 
 Es vertritt den Kanton in allen Belangen des Volksschulwesens nach aussen.
+Art. 692
 
-1 Ergänzt (Abs. 3) durch LdsgB vom 30. April 2006.
-2 Abgeändert (Marginalie und Abs. 1) durch LdsgB vom 30. April 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-21
-
-411.000
-
-Art. 691
 1
 
 Die Landesschulkommission besteht aus sieben Mitgliedern.
@@ -1257,9 +1284,6 @@ Die Landesschulkommission besteht aus sieben Mitgliedern.
 2
 
 Der Vorsteher des Departementes ist von Amtes wegen Präsident der Landesschulkommission. Die übrigen sechs Mitglieder werden vom Grossen Rat gewählt.
-
-Landesschulkommission
-
 3
 
 Sie übt alle ihr durch Gesetz und Verordnung übertragenen Aufgaben aus.
@@ -1268,13 +1292,29 @@ Sie übt alle ihr durch Gesetz und Verordnung übertragenen Aufgaben aus.
 
 Im Übrigen ist sie zuständig für:
 a) die Zusprache der nicht dem Grossen Rat oder der Standeskommission vorbehaltenen Beiträge;
-b) die Stellungnahme zu den Beitragsgesuchen, die in die Zuständigkeit einer übergeordneten Behörde fallen;
+b) die Stellungnahme zu den Beitragsgesuchen, die in die Zuständigkeit einer
+übergeordneten Behörde fallen;
 c) die Wahl der Maturitätskommission;
 d) die Regelung von Schulversuchen.
+
+1 Abgeändert (Marginalie und Abs. 1) durch LdsgB vom 30. April 2006. Abgeändert (Abs. 2 und 3)
+durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
+2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
+
+Landesschulkommission
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+411.000
+
+22
+
 5
 
 Vor Entscheiden über wesentliche Schulfragen sind die Schulräte und die Lehrkräfte anzuhören.
-Art. 702
+Art. 701
+Standeskommission
+
 1
 
 Die Standeskommission wählt aus ihrer Mitte den Vorsteher des Departementes.
@@ -1282,8 +1322,6 @@ Die Standeskommission wählt aus ihrer Mitte den Vorsteher des Departementes.
 2
 
 Sie erfüllt die ihr durch Gesetz und Verordnung übertragenen Aufgaben.
-
-Standeskommission
 
 3
 
@@ -1295,124 +1333,118 @@ anderen Kantonen.
 
 Sie legt Konkordate und andere interkantonale rechtssetzende Vereinbarungen
 dem Grossen Rat zum Abschluss vor.
-Art. 713
-Der Grosse Rat erlässt die zum Vollzug dieses Gesetzes notwendigen Verordnungen, soweit dieses Gesetz die Rechtssetzungskompetenz nicht an eine andere Instanz delegiert.
-
+Art. 712
 Grosser Rat
 
-Art. 724
+Der Grosse Rat erlässt die zum Vollzug dieses Gesetzes notwendigen Verordnungen, soweit dieses Gesetz die Rechtssetzungskompetenz nicht an eine andere Instanz delegiert.
+Art. 723
+
+Unvereinbarkeit
+
 1
 
 Mitglieder der Landesschulkommission und der Standeskommission sind als Schulräte nicht wählbar.
 2
 
 In den Schulräten können nicht zugleich Einsitz nehmen:
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
-2 Abgeändert (Abs. 1 und 4) durch LdsgB vom 30. April 2006.
-3 Abgeändert durch LdsgB vom 30. April 2006.
-4 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Unvereinbarkeit
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-411.000
-
-–
-
-–
-–
-
-22
-
-zwei Personen, die miteinander verheiratet, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen. Die Auflösung der Ehe
+– zwei Personen, die miteinander verheiratet, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen. Die Auflösung der Ehe
 bzw. der eingetragenen Partnerschaft hebt den Ausschliessungsgrund nicht
 auf;
-Verwandte in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
+– Verwandte in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
+–
 Verschwägerte in gerader Linie.
-
 3
 
 Rechnungsrevisoren der Schulgemeinde können nicht zugleich dem Schulrat angehören.
 4
 
 Abs. 2 dieses Artikels gilt auch für die Rechnungsrevisoren.
+
+1 Abgeändert (Abs. 1 und 4) durch LdsgB vom 30. April 2006.
+2 Abgeändert durch LdsgB vom 30. April 2006.
+3 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+23
+
+411.000
+
 b. Schuldienste
 Art. 73
-
-Schulärztlicher
-und schulzahnärztlicher Dienst
-
 Der schulärztliche und der schulzahnärztliche Dienst werden durch die Gesundheitsgesetzgebung geregelt.
-
-Heilpädagogische Früherziehung
-
+Art. 73a1
 1
 
-Art. 73a1
 Der Kanton sorgt für die heilpädagogische Früherziehung.
 
 2
 
 Diese endet in der Regel mit dem Eintritt in den Kindergarten, spätestens mit dem
 Eintritt in die Primarschule.
+
+Schulärztlicher
+und schulzahnärztlicher Dienst
+Heilpädagogische Früherziehung
+
 Art. 742
-
-Schulpsychologischer Dienst
-
 1
 
 Das Departement unterhält einen schulpsychologischen Dienst.
 Er nimmt die erforderlichen Abklärungen hinsichtlich Schulreife, schulischer Leistungsfähigkeit und altergemässer Entwicklung der Kinder vor und empfiehlt gegebenenfalls Massnahmen.
 2
 
-Art. 753
-Pädagogischtherapeutische
-Dienste
+Schulpsychologischer Dienst
 
+Art. 753
 1
 
 Das Departement bietet für die Behandlung von Kindern mit Lern-, Leistungs- oder
 Verhaltensauffälligkeiten pädagogisch-therapeutische Dienste an. Es kann zu diesem Zwecke auch spezialisierte Dienste anderer Institutionen beiziehen.
+
+Pädagogischtherapeutische
+Dienste
+
 2
 
 Der Kanton bietet für die Abklärung, Behandlung und Beratung von Kindern mit
 Sprachstörungen einen logopädischen Dienst an.
 3
-
-1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-3 Abs. 3 aufgehoben durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-23
-
-411.000
-
 4
 
 Für die selbständige Berufsausübung im psychologisch-therapeutischen Bereich
 gelten die Bestimmungen der Gesundheitsgesetzgebung. Für die Tätigkeit in den
 Schulen ist eine Bewilligung der Landesschulkommission erforderlich.
-Art. 75a1
+Art. 75a4
 Der Kanton zahlt die von seinem schulpsychologischen oder pädagogischtherapeutischen Dienst durchgeführten Abklärungen und die vom Erziehungsdepartement oder der Standeskommission angeordneten pädagogisch-therapeutischen
 Massnahmen.
 
-Kosten für Abklärungen und
-Massnahmen
+1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+3 Abs. 3 aufgehoben durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+4 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Kosten für Abklärungen und Massnahmen
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+411.000
+
+24
 
 VIII. Strafbestimmungen
 
 Art. 76
-Wer als Inhaber der elterlichen Sorge die Pflichten nach Art. 29 dieses Gesetzes
-wiederholt verletzt, wird nach vorgängiger Verwarnung vom Schulrat mit einer Busse bis zu Fr. 2'000.— bestraft. In schweren Fällen kann der Schulrat Bussen bis
-Fr. 5'000.— auferlegen.
-
 Pflichten der
 Inhaber der elterlichen Sorge
 
-Art. 772
+Wer als Inhaber der elterlichen Sorge die Pflichten nach Art. 29 dieses Gesetzes
+wiederholt verletzt, wird nach vorgängiger Verwarnung vom Schulrat mit einer Busse bis zu Fr. 2'000.— bestraft. In schweren Fällen kann der Schulrat Bussen bis
+Fr. 5'000.— auferlegen.
+Art. 771
+
+Störung des
+Schulwesens
+
 1
 
 Wer wiederholt und nach erfolgloser schriftlicher Verwarnung durch den Schulrat,
@@ -1429,19 +1461,6 @@ Strafbare Handlungen dieser Art sind durch die Schulbehörden der Staatsanwaltsc
 
 Wird die Tat durch Jugendliche im Sinne des Gesetzes über die Jugendstrafprozessordnung vom 24. April 2005 (JStPO) begangen, so zeigt der Schulrat die Täter
 den Organen der Jugendstrafrechtspflege an.
-
-1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert (Abs. 1 und 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Störung des
-Schulwesens
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-411.000
-
-24
-
 IX. Schlussbestimmungen
 
 Art. 78
@@ -1463,14 +1482,23 @@ Bestimmungen der Gesetzgebung über Ausbildungsbeiträge.
 
 Ausserdem beschliesst der Grosse Rat über die kantonsinterne Verteilung der dem
 Kanton aus dem Vollzug dieses Artikels erwachsenden Kosten.
-Art. 78a1
-Schulsozialarbeit
 
+1 Abgeändert (Abs. 1 und 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+25
+
+411.000
+
+Art. 78a1
 1
 
 Zur Ergänzung und Unterstützung der Bildungs- und Erziehungsarbeit stellt der
 Kanton den Schulgemeinden bis zum Ende des Schuljahres 2013/2014 einen
 Dienst für schulische Sozialarbeit zur Verfügung.
+
+Schulsozialarbeit
+
 2
 
 Das Departement legt den Aufgabenbereich des Dienstes im Einzelnen fest. Dieser
@@ -1479,8 +1507,6 @@ umfasst insbesondere die Hilfe im Einzelfall und die Gruppenarbeit.
 
 Die Kosten dieses Dienstes werden vom Kanton getragen.
 Art. 792
-
-Inkrafttreten
 
 1
 
@@ -1495,3 +1521,5 @@ Datum des Inkrafttretens: 1. August 2004.
 
 1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Abgeändert durch StKB vom 8. Februar 2005.
+
+Inkrafttreten
