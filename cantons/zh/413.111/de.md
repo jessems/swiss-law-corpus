@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/413.111-075.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/413.111-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -128,11 +128,11 @@ Nach dem Erwerb eines Diploms erfolgt auf Beginn des folgenden Monats die Umteil
 
 <sup>2</sup> Für Aufgaben, die eine regelmässige, erhebliche Mehrbelastung mit sich bringen, können Zulagen ausgerichtet oder Entlastungen gewährt werden.
 
-###### § 14 Zulagen für Unterricht in der beruflichen Weiterbildung
+###### § 14[^9] Zulagen für Unterricht in der beruflichen Weiterbildung
 
-<sup>1</sup> Für Unterricht an beruflichen Weiterbildungskursen, der ausserhalb der normalen Arbeitszeit stattfindet, kann die Bildungsdirektion eine Zulage von höchstens 15% der Grundbesoldung festsetzen.
+<sup>1</sup> Für Unterricht an beruflichen Weiterbildungskursen, der ausserhalb der normalen Arbeitszeit stattfindet, kann das Mittelschul- und Berufsbildungsamt eine Zulage von höchstens 15% der Grundbesoldung festsetzen.
 
-<sup>2</sup> Für Unterricht an Technikerschulen sowie an Vorbereitungskursen auf Berufsprüfungen und höhere Fachprüfungen oder an gleichwertigen Weiterbildungslehrgängen kann die Bildungsdirektion eine Zulage zur Grundbesoldung festsetzen. Die Besoldung einschliesslich Zulage darf <sup>1</sup>⁄<sub>880</sub> der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht überschreiten.
+<sup>2</sup> Für Unterricht an Technikerschulen sowie an Vorbereitungskursen auf Berufsprüfungen und höhere Fachprüfungen oder an gleichwertigen Weiterbildungslehrgängen kann das Mittelschul- und Berufsbildungsamt eine Zulage zur Grundbesoldung festsetzen. Die Besoldung einschliesslich Zulage darf <sup>1</sup>⁄<sub>880</sub> der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht überschreiten.
 
 # V. Übergangs- und Schlussbestimmungen
 
@@ -156,17 +156,17 @@ Die Vollendung der für die Dienstaltersgeschenke der semesterweise ernannten Le
 
 ###### § 17 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat[^9] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat[^10] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
 
-<sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^10] und das Mittelschullehrerreglement vom 13. September 1989[^11] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
+<sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^11] und das Mittelschullehrerreglement vom 13. September 1989[^12] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 
 <sup>3</sup> Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
 <sup>4</sup> Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der folgenden Erlasse:
 
-- a. Mittelschullehrerverordnung vom 7. Dezember 1988[^10],
-- b. Berufsschullehrerverordnung vom 1. Oktober 1986[^12],
-- c. Mittelschullehrerreglement vom 13. September 1989[^11].
+- a. Mittelschullehrerverordnung vom 7. Dezember 1988[^11],
+- b. Berufsschullehrerverordnung vom 1. Oktober 1986[^13],
+- c. Mittelschullehrerreglement vom 13. September 1989[^12].
 
 # Anhang zur Mittelschul- und Berufsschullehrerverordnung[^1]
 
@@ -181,8 +181,8 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 | Klasse 17 | Lehrpersonen ohne Fachabschluss und ohne pädagogische Ausbildung |
 |---|---|
 | Klasse 18 | Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.<sup>[^1]</sup> |
-| Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^13]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
-| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^14]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
+| Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^14]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
+| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^15]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
 
 - b. an Berufsschulen
   - 1. für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP), Hochschulabschluss oder gleichwertiger Ausbildung
@@ -194,7 +194,7 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 - a. an Mittelschulen
   - 1. mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II
-  - 3. [^13]
+  - 3. [^14]
 - b. an Berufsmittelschulen und kaufmännischen Berufsschulen
   - 1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, mit Diplom für das Höhere Lehramt
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, die zusätzlich für ein Fach mit abgeschlossenem Hochschulstudium und Diplom für das Höhere Lehramt ausgebildet sind und dieses unterrichten
@@ -222,7 +222,7 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 
 ## B. Lohnskala
 
-(§ 6)[^15]
+(§ 6)[^16]
 
 |  | Lohnstufen | Klasse<br>17 | Klasse<br>18 | Klasse<br>19 | Klasse<br>20 | Klasse<br>21 | Klasse<br>22 |
 |---|---|---|---|---|---|---|---|
@@ -262,11 +262,12 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 [^6]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
 [^7]: Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
 [^8]: Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
-[^9]: Genehmigt am 7. Juni 1999.
-[^10]: 30. September 2002 (OS 57, 236).
-[^11]: 30. September 2002 (OS 57, 237).
-[^12]: 16. August 2009 (OS 64, 406).
-[^13]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^14]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^15]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^16]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^9]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 224; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^10]: Genehmigt am 7. Juni 1999.
+[^11]: 30. September 2002 (OS 57, 236).
+[^12]: 30. September 2002 (OS 57, 237).
+[^13]: 16. August 2009 (OS 64, 406).
+[^14]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^15]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^16]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^17]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
