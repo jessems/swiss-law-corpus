@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1224"
 title: "REGLEMENT über die Anstellung und Weiterbildung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/90485/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/90487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18218"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Anstellung und Weiterbildung der Lehrpersonen
 an den Volksschulen (AWR)
-(vom 12. Februar 2008 1 ; Stand am 1. August 2011)
+(vom 12. Februar 2008 1 ; Stand am 1. August 2012)
 
 Der Regierungsrat und der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 45 und 48 Absatz 1 der Verordnung vom 22. April 1998
@@ -51,6 +51,8 @@ RB 2.4211
 5
 RB 2.4213
 2
+
+1
 
 10.1224
 2. Kapitel:
@@ -96,6 +98,15 @@ erlaubt.
 2 Erteilt die Lehrperson während eines Schuljahres mehr Lektionen als der
 Anstellungsvertrag das vorsieht, kann sie die überzähligen Lektionen in den
 kommenden Jahren kompensieren.
+
+___________
+6
+
+RB 2.4211
+
+2
+
+10.1224
 Artikel 5
 
 b) Entschädigung
@@ -105,13 +116,7 @@ b) Entschädigung
 Lohn entsprechend gekürzt.
 2 Mehrleistungen, die ein Vollpensum überschreiten und wegen eines redu-
 
-zierten Pflichtpensums gemäss Artikel 29a Absatz 4 der Personalverord___________
-6
-
-RB 2.4211
-
-3
-nung 7 (Altersentlastung) entstehen, werden auf der Grundlage der Lohnklasse entschädigt, in der die betroffene Lehrperson eingereiht ist. Massgeblich ist aber in jedem Fall die Stufe Minimum.
+zierten Pflichtpensums gemäss Artikel 29a Absatz 4 der Personalverordnung 7 (Altersentlastung) entstehen, werden auf der Grundlage der Lohnklasse entschädigt, in der die betroffene Lehrperson eingereiht ist. Massgeblich ist aber in jedem Fall die Stufe Minimum.
 3 Wird das Arbeitsverhältnis aufgelöst, bevor die überschrittene oder nicht
 erreichte Pflichtlektionenzahl ausgeglichen ist, ist die Differenz zu entschädigen bzw. vom Lohn abzuziehen.
 Artikel 6
@@ -153,20 +158,22 @@ Besondere Anstellungsverhältnisse
 1 Für Lehrpersonen, die nicht während eines ganzen Schuljahres unterrich-
 
 ten, reduziert sich der Lohn pro fehlende Schulwoche um 1⁄40.
+___________
+7
+
+RB 2.4211
+
+3
+
+10.1224
+2 Bei
+
 Teilpensen bemisst sich der Lohn nach dem Grad der Anstellung.
 Schwankt die Zahl der erteilten Lektionen während dem Schuljahr stark, ist
 die Zahl der gehaltenen Lektionen für die Lohnzahlung zu berücksichtigen.
 3 Bei befristeten Anstellungsverhältnissen bis und mit fünf Monaten richtet
 sich die Besoldung nach pauschalen Ansätzen pro gehaltene Lektion. Dabei
 gelten folgende Ansätze:
-2 Bei
-
-___________
-7
-
-RB 2.4211
-
-10.1224
 Besoldungsklasse
 
 Lehrpersonen mit Diplom
@@ -216,28 +223,32 @@ den pauschalen Ansätzen gemäss Artikel 8 Absatz 3.
 3 Der Aufwand für Koordination und Absprachen bei der Betreuung von
 Schülerinnen und Schülern mit dem Status Integrative Sonderschulung (IS)
 wird bei der zuständigen Klassenlehrperson und der betreuenden Lehrperson in schulischer Heilpädagogik mit je einer halben Lektion pro IS Schülerin oder IS Schüler abgegolten. 8
-Artikel 10
-
-Dienstaltersgeschenke
-
-1 Massgebend für die Berechnung des Dienstaltersgeschenks nach Artikel
-
-49 PV 9 ist bei 20 Jahren der durchschnittliche Anstellungsgrad während
-diesen 20 Jahren. Bei den nachfolgenden Dienstaltersgeschenken ist jeweils der durchschnittliche Anstellungsgrad der letzten fünf Jahre zu berücksichtigen.
-2 Ein Dienstaltersgeschenk nach Artikel 49 PV 10 kann mit Einwilligung des
-Schulrates in Form von Entlastungslektionen über einen Zeitraum von maximal zwei Jahren bezogen werden. Als Berechnungsgrundlage dient die
-Anzahl der durchschnittlichen Wochenlektionen nach Absatz 1, multipliziert
+4 Der Aufwand für Koordination und Absprachen wird bei den Lehrpersonen
+in Schulischer Heilpädagogik mit je einer Viertellektion pro betreute Klasse
+abgegolten. 9
 ___________
 8
 
 Eingefügt durch RRB und ERB vom 10. Mai 2011, in Kraft gesetzt auf den 1. August
 2011 (AB vom 20. Mai 2011).
 9
-RB 2.4211
-10
-RB 2.4211
+Eingefügt durch RRB und ERB vom 18. Oktober 2011, in Kraft gesetzt auf den 1. August
+2012 (AB vom 28. Oktober 2011).
 
-5
+4
+
+10.1224
+Artikel 10
+
+Dienstaltersgeschenke
+
+1 Massgebend für die Berechnung des Dienstaltersgeschenks nach Artikel
+
+49 PV 10 ist bei 20 Jahren der durchschnittliche Anstellungsgrad während
+diesen 20 Jahren. Bei den nachfolgenden Dienstaltersgeschenken ist jeweils der durchschnittliche Anstellungsgrad der letzten fünf Jahre zu berücksichtigen.
+2 Ein Dienstaltersgeschenk nach Artikel 49 PV 11 kann mit Einwilligung des
+Schulrates in Form von Entlastungslektionen über einen Zeitraum von maximal zwei Jahren bezogen werden. Als Berechnungsgrundlage dient die
+Anzahl der durchschnittlichen Wochenlektionen nach Absatz 1, multipliziert
 mit vier Wochen, wenn das Dienstaltersgeschenk einen Monatslohn beträgt,
 oder mit sechs Wochen, wenn das Dienstaltersgeschenk anderthalb Monatslöhne beträgt.
 3. Kapitel:
@@ -259,7 +270,7 @@ ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im Hinblick a
 Schulleitung mit dem Schulrat, mit den Erziehungsberechtigten und mit weiteren Ausbildungspartnern zusammenzuarbeiten.
 Artikel 12
 
-Kurskosten 11
+Kurskosten 12
 
 1 Der Kanton trägt die Kosten:
 
@@ -269,38 +280,41 @@ b) der Teilnahme an Kursen der Pädagogischen Hochschule Zentralschweiz (PHZ);
 c) der Teilnahme an Kursen anderer Anbieter nach vorgängiger Bewilligung
 durch das Amt für Volksschulen;
 d) der schulinternen Weiterbildung inklusive Teamsupervision.
+___________
+10
+
+RB 2.4211
+RB 2.4211
+12
+Art. 6 VBV
+11
+
+5
+
+10.1224
 2 Die Kostentragung nach Buchstabe b und c setzt die Bewilligung durch die
+
 Schulleitung, oder in Schulen ohne Schulleitung durch den Schulrat, und ein
 ungekündigtes Anstellungsverhältnis voraus.
 3 Der Arbeitgeber ersetzt der Lehrperson die Spesen für den Besuch von
 Kursen ausserhalb des Kantons. Er wendet hierbei die Entschädigungsansätze für die kantonalen Angestellten an.
 Artikel 13
 
-Pauschale 12
+Pauschale 13
 
 1 Zur Begleichung der Kurskosten stellt der Kanton den Schulen eine Pau-
 
 schale pro hundert Stellenprozent des pädagogischen Personals zur Verfügung.
-___________
-11
-12
-
-Art. 6 VBV
-Art. 7 und 8 VBV
-
-10.1224
 2 Der Erziehungsrat bestimmt jährlich die Höhe der Pauschale im Rahmen
-
 der zur Verfügung stehenden Mittel.
 3 Ausserhalb der Pauschale werden finanziert:
-
 a) die Intensivfortbildung;
 b) die Zusatzausbildungen;
 c) Nachqualifikationen, die mehr als zwanzig Halbtage dauern.
 4 Der Erziehungsrat bestimmt, welche Zusatzausbildungen und Nachqualifikationen beitragsberechtigt sind. Der Regierungsrat legt die Kostenbeteiligung der Lehrpersonen fest.
 Artikel 14
 
-Stellvertretungskosten 13
+Stellvertretungskosten 14
 
 Für die Intensivfortbildung, für Zusatzausbildungen und für Nachqualifikationen, die mehr als zwanzig Halbtage dauern, trägt der Kanton die notwendigen Stellvertretungskosten im Rahmen der zur Verfügung stehenden Mittel.
 In Ausnahmefällen, insbesondere bei der Ausbildung von Schulleitungspersonen, können die Stellvertretungskosten auch bei kürzeren Kursen übernommen werden.
@@ -314,6 +328,17 @@ Weiterbildung ist in der Regel in der unterrichtsfreien Zeit
 anzusetzen.
 2 Beiträge an die schulinterne Weiterbildung werden nur ausgerichtet, wenn
 diese in der unterrichtsfreien Zeit stattfindet.
+
+___________
+13
+14
+
+Art. 7 und 8 VBV
+Art. 6 und 7 VBV
+
+6
+
+10.1224
 Artikel 16
 
 Individuelle Weiterbildung
@@ -321,21 +346,11 @@ Individuelle Weiterbildung
 1 Die Art der individuellen Weiterbildung wird im Gespräch zwischen Lehr-
 
 person und Schulleitung, oder in Schulen ohne Schulleitung zwischen Lehrperson und Schulrat, festgelegt.
-2 Der Umfang der individuellen Weiterbildung richtet sich nach dem Amtsauftrag 14 .
+2 Der Umfang der individuellen Weiterbildung richtet sich nach dem Amtsauftrag 15 .
 3 Für die Intensivfortbildung, für Zusatzausbildungen und für Nachqualifikationen von mehr als zwanzig Halbtagen Dauer schliessen das Amt für
-Volksschulen, die Schule und die teilnehmende Lehrperson eine Vereinbarung mit Treuepflicht ab. Artikel 55 des Personalreglements 15 ist sinngemäss anzuwenden.
+Volksschulen, die Schule und die teilnehmende Lehrperson eine Vereinbarung mit Treuepflicht ab. Artikel 55 des Personalreglements 16 ist sinngemäss anzuwenden.
 4 Die Schulleitung, oder in Schulen ohne Schulleitung der Schulrat, überprüft, ob die Weiterbildungsverpflichtungen erfüllt werden. Sie oder er kann
 Weisungen erteilen.
-___________
-13
-14
-15
-
-Art. 6 und 7 VBV
-RB 10.1212
-RB 2.4213
-
-7
 2. Abschnitt:
 
 Intensivfortbildung
@@ -367,7 +382,18 @@ Formen
 a) in der Teilnahme an einem organisierten Angebot einer Pädagogischen
 Hochschule;
 b) aus einem individuellen, bewilligungspflichtigen Projekt.
+___________
+15
+16
+
+RB 10.1212
+RB 2.4213
+
+7
+
+10.1224
 2 Ausgeschlossen sind Projekte, die auf eine andere schulische Funktion
+
 oder auf eine nicht schulische Tätigkeit vorbereiten oder dem Zweck gemäss Artikel 17 nicht genügen.
 Artikel 20
 
@@ -397,7 +423,6 @@ entstehenden Spesen an den Kosten der Intensivfortbildung zu beteiligen.
 
 2 Die
 
-10.1224
 4. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -406,7 +431,7 @@ Artikel 22
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 16 .
+Der Rechtsschutz richtet sich nach dem Schulgesetz 17 .
 Artikel 23
 
 Aufhebung bisherigen Rechts
@@ -420,6 +445,14 @@ c) Richtlinien vom 10. Januar 1996 für Lehrkräfte, die an berufsbegleitenden A
 d) Richtlinien vom 19. Oktober 1983 für die Gewährung von unbezahltem
 Lehrerurlaub
 e) Weisungen vom 12. September 1984 für die Lehrerfortbildung Volksschule
+___________
+17
+
+RB 10.1111
+
+8
+
+10.1224
 Artikel 24 Inkrafttreten
 Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 Im Namen des Regierungsrats
@@ -431,79 +464,102 @@ Der Sekretär: Dr. Peter Horat
 Anhang
 Einreihung von Lehrpersonen in die Besoldungsklassen
 
-___________
-16
-
-RB 10.1111
+9
 
 10.1224
 Einreihung von Lehrpersonen in die Besoldungsklassen (nach Anhang 2 der PV 1 )
 Stufe/Schule
+Kindergarten
+
+Primarstufe
 
 Funktion
 
 notwendige Ausbildung bzw. Diplome
 
-Kindergarten
+Lohnklasse
 
 Lehrperson
-Lehrperson für Deutschunterricht
-Lehrperson für Integrative Förderung
-Lehrperson für Integrative Förderung
-Lehrperson
-Lehrperson für Deutschunterricht
-Lehrperson für Technisches Gestalten
-Lehrperson für Integrative Förderung
 
 Diplom als Kindergartenlehrperson
-Diplom als Primarlehrperson
-Diplom als Primarlehrperson und in Ausbildung zur
-SHP
-SHP Diplom
 
 1
+
+Lehrperson für Deutschunterricht
+
+Diplom als Primarlehrperson
+
 1
+
+Lehrperson für Integrative
+Förderung
+
+Diplom als Primarlehrperson und in Ausbildung zur SHP
+
 3
 
+Lehrperson für Integrative
+Förderung
+
+SHP Diplom
+
+4
+
+Lehrperson
+
 Diplom als Primarlehrperson oder Diplom für Oberstufe
+
+2
+
+Lehrperson für Deutschunterricht
+
 Diplom als Kindergartenlehrperson
+
+1
+
+Lehrperson für Technisches
+Gestalten
+
 mit Fachdiplom für ein Fach
 
 2
-1
-2
+
+Lehrperson für Integrative
+Förderung
 
 Diplom als Primarlehrperson mit Zusatzausbildung
 
 2
 
-Diplom als Primarlehrperson und in Ausbildung zur
-SHP
-SHP Diplom
+Diplom als Primarlehrperson und in Ausbildung zur SHP
 
 3
+
+Lehrperson für Schulische
+Heilpädagogik
+
+SHP Diplom
+
 4
 
+Lehrperson für Sport
+
 Sportdiplom ESSM, ETH oder Uni Abschluss
+
+3
+
+Lehrperson für Musik
+
 Diplom in Schulmusik 1 oder 2
 
 3
-3
-
-Primarstufe
-
-Lehrperson für Schulische Heilpädagogik
-Lehrperson für Sport
-Lehrperson für Musik
 
 ___________
 1
 
 RB 2.4211
 
-Lohnklasse
-
-4
+1
 
 10.1224
 Stufe/Schule
@@ -521,61 +577,85 @@ Diplom als Sekundar-, Real- oder Werkschullehrperson
 
 5
 
-Lehrperson für Technisches Gestalten und Hauswirtschaft
-Lehrperson (ohne Lehrdiplom für
-Oberstufe)
-Fachlehrperson für 1 bis 2 Fächer
+Lehrperson für Technisches
+Gestalten und Hauswirtschaft
 
 Diplom Technisches Gestalten und Hauswirtschaft
 
 3
 
+Lehrperson (ohne Lehrdiplom für
+Oberstufe)
+
 Lehrdiplom einer tieferen Schulstufe mit Ausbildungsauflagen oder befristete Aushilfen für 1 bis 2 Schuljahre
-Lehrdiplom einer tieferen Schulstufe und Ausbildung
-oder Fachdiplom für 1 bis 2 Fächer auf der Oberstufe
-(Fremdsprachendiplom oder Abschluss in einem Fach
-auf Stufe Universität)
-Lehrdiplom einer tieferen Schulstufe und 3 oder mehr
-Fachdiplome oder Zulassung für mindestens drei Fächer
-Sportdiplom ESSM
-ETH oder Uni Abschluss
-Diplom in Schulmusik 1 oder 2
-Diplom als Primarlehrperson
 
 3
 
+Fachlehrperson für 1 bis 2 Fächer
+
+Lehrdiplom einer tieferen Schulstufe und Ausbildung oder
+Fachdiplom für 1 bis 2 Fächer auf der Oberstufe (Fremdsprachendiplom oder Abschluss in einem Fach auf Stufe
+Universität)
+
+4
+
 Fachlehrperson für 3 und mehr
 Fächer
+
+Lehrdiplom einer tieferen Schulstufe und 3 oder mehr
+Fachdiplome oder Zulassung für mindestens drei Fächer
+
+5
+
 Lehrperson für Sport
 
 Heilpädagogisches
 Zentrum
 
-Stufen übergreifend
+Stufen
+übergreifend
 
-Lehrperson für Musik
-Lehrperson an der Sonderschule
-
-Lehrperson für Logopädie
-Schulleitung
-
-SHP Diplom
-Diplom Logopädie
-Lehrdiplom und Zusatzausbildung (CAS oder vergleichbar)
-Lehrdiplom und Diplom als Schulleiter/Schulleiterin
-(DAS)
+2
 
 Lohnklasse
 
+Sportdiplom ESSM
+
 4
+
+ETH oder Uni Abschluss
 
 5
 
-4
+Lehrperson für Musik
+
+Diplom in Schulmusik 1 oder 2
+
 5
-5
+
+Lehrperson an der Sonderschule
+
+Diplom als Primarlehrperson
+
 2
+
+SHP Diplom
+
 4
+
+Lehrperson für Logopädie
+
+Diplom Logopädie
+
 4
+
+Schulleitung
+
+Lehrdiplom und Zusatzausbildung
+(CAS oder vergleichbar)
+
 6
+
+Lehrdiplom und Diplom als Schulleiter/Schulleiterin (DAS)
+
 7
