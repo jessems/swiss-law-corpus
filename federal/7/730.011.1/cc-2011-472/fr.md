@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/472"
 title: "Ordonnance du DETEC du 5 juillet 2011 sur les données figurant sur l'étiquette-énergie des voitures de tourisme neuves (OEE-VT)"
 short: "OEE-VT"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/472/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-472-20110801-fr-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/472/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-472-20120801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des voitures de tourisme neuves
 730.011.1
 
 (OEE-VT)
-du 5 juillet 2011 (Etat le 1er août 2011)
+du 5 juillet 2011 (Etat le 1er août 2012)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -53,14 +53,14 @@ e.
 pour les voitures de tourisme à propulsion exclusivement électrique:
 consommation d’énergie en kWh/100 km × 0,11 l/kWh.
 
-Art. 2
+Art. 23
 
 Emissions de CO2 des véhicules électriques
 
 Pour les voitures de tourisme à propulsion électrique dont les batteries peuvent être
 rechargées sur le secteur, les émissions de CO2 générées lors de la production de
 courant se calculent comme suit sur la base de la consommation d’énergie électrique
-indiquée dans la réception par type: consommation d’énergie en kWh/km × 127 g
+indiquée dans la réception par type: consommation d’énergie en kWh/km × 111 g
 CO2/kWh.
 
 RO 2011 3499
@@ -69,6 +69,9 @@ RS 730.01
 2
 Bases de calcul selon données 2010 du Laboratoire fédéral d’essai des matériaux et
 de recherches pour le compte de l’Office fédéral de l’énergie.
+3
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 juil. 2012, en vigueur depuis le
+1er août 2012 (RO 2012 4055).
 
 1
 
@@ -91,39 +94,41 @@ rants comprenant du gaz naturel est de 10 %.
 3 La part des émissions de CO2 sans effet sur le climat des voitures de tourisme
 
 roulant exclusivement au carburant E85 est de 78 %.
-Art. 4
+Art. 44
 
 Valeur comparative
 
 La valeur moyenne des émissions de CO2 de tous les véhicules neufs immatriculés
-est de 159 g/km pour l’année 2012, au sens de l’appendice 3.6, ch. 2.6.1 OEne
+est de 153 g/km pour l’année 2013, au sens de l’appendice 3.6, ch. 2.6.1 OEne
 (valeur comparative).
-Art. 5
+Art. 55
 
 Valeur moyenne et écart standard pour la consommation d’énergie
 absolue et pour l’efficacité énergétique relative
 
-1 La valeur moyenne (Ē) de la consommation d’énergie absolue pour l’année 2012
+1 La valeur moyenne (Ē) de la consommation d’énergie absolue pour l’année 2013
 
-est de 7.168428803.
-2 L’écart standard (σE) de la consommation d’énergie absolue pour l’année 2012 est
+est de 6.941330735.
+2 L’écart standard (σE) de la consommation d’énergie absolue pour l’année 2013 est
 
-de 2.124141423.
+de 2.073336825.
 
 3 La valeur moyenne (EE
-¯¯ ) de l’efficacité énergétique relative pour l’année 2012 est
+¯¯ ) de l’efficacité énergétique relative pour l’année 2013 est
 
-de 0.004395196.
-4 L’écart standard (σEE) de l’efficacité énergétique relative pour l’année 2012 est
+de 0.004120883.
+4 L’écart standard (σEE) de l’efficacité énergétique relative pour l’année 2013 est
 
-de 0.001035016.
+de 0.000980469.
 Art. 6
 
-Calcul des équivalents essence d’énergie primaire3
+Calcul des équivalents essence d’énergie primaire6
 
 Les équivalents essence d’énergie primaire se calculent comme suit:
 
-3
+4
+5
+6
 
 2
 
@@ -147,21 +152,25 @@ d.
 pour les voitures de tourisme roulant au carburant E85: consommation
 d’énergie (carburant E85) en l/100 km × 1,71.
 
-e.
-
-pour les voitures de tourisme à propulsion électrique: consommation d’énergie en kWh/100 km × 0,24 l/kWh.
-
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 juil. 2012, en vigueur depuis le
+1er août 2012 (RO 2012 4055).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 juil. 2012, en vigueur depuis le
+1er août 2012 (RO 2012 4055).
 Valeurs de base selon banque de données Ecoinvent (état v2.2, 2010); www.ecoinvent.ch.
 
 Données figurant sur l’étiquette-énergie des voitures de tourisme neuves
 
-Art. 7
+e.
 
 730.011.1
 
+pour les voitures de tourisme à propulsion électrique: consommation d’énergie en kWh/100 km × 0,24 l/kWh.
+
+Art. 77
+
 Classement dans les catégories d’efficacité énergétique
 
-Pour l’année 2012, les catégories A à G sont définies comme suit:
+Pour l’année 2013, les catégories A à G sont définies comme suit:
 Catégorie
 
 Indice
@@ -174,47 +183,47 @@ E
 F
 G
 
-≤ 413.07
-> 413.07 à ≤ 445.88
-> 445.88 à ≤ 474.84
-> 474.84 à ≤ 499.67
-> 499.67 à ≤ 525.92
-> 525.92 à ≤ 570.87
-> 570.87
+≤ 412.71
+> 412.71 à ≤ 443.70
+> 443.70 à ≤ 471.79
+> 471.79 à ≤ 500.65
+> 500.65 à ≤ 529.03
+> 529.03 à ≤ 577.35
+> 577.35
 
 Art. 8
 
 Abrogation du droit en vigueur
 
 L’ordonnance du DETEC du 8 septembre 2004 sur les données figurant sur
-l’étiquette Energie des automobiles neuves4 est abrogée.
-Art. 9
+l’étiquette Energie des automobiles neuves8 est abrogée.
+Art. 99
+Art. 9a10
 
-Disposition transitoire
+Disposition transitoire concernant la modification du 3 juillet 2012
 
-L’ordonnance du DETEC du 8 septembre 2004 sur les données figurant sur
-l’étiquette Energie des automobiles neuves5 s’applique jusqu’au 31 décembre 2011
-aux étiquettes-énergie réalisées conformément à l’appendice 3.6 de la version de
-l’ordonnance du 9 juin 2006 de l’OEne6.
+Les étiquettes-énergie dont les données correspondent aux art. 2, 4, 5 et 7 de la
+version du 5 juillet 201111 peuvent encore être utilisées jusqu’au 31 décembre 2012.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2011.
 
-5 juillet 2011
+7
+8
+9
+10
+11
 
-Département fédéral de l’environnement,
-des transports, de l’énergie et de la communication:
-Doris Leuthard
-
-4
-5
-6
-
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 juil. 2012, en vigueur depuis le
+1er août 2012 (RO 2012 4055).
 [RO 2004 4269, 2008 1721, 2010 585]
-[RO 2004 4269, 2008 1721, 2010 585]
-RO 2006 2411
+Abrogé par le ch. I de l’O du DETEC du 3 juil. 2012, avec effet au 1er août 2012
+(RO 2012 4055).
+Introduit par le ch. I de l’O du DETEC du 3 juil. 2012, en vigueur depuis le
+1er août 2012 (RO 2012 4055).
+RO 2011 3499
 
 3
 
