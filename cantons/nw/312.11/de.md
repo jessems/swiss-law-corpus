@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/181183/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/181188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
 
-312.11 Vollzugsverordnung zum Gesetz über die Volksschule (Volksschulverordnung,
-VSV 24 )
+312.11 Vollzugsverordnung zum Gesetz über die Volksschule (Volksschulverordnung, VSV 24 )
 vom 1. Juli 2003 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 76 des Gesetzes vom 17. April 2002
@@ -34,16 +33,16 @@ Elternbeiträge
 
 1.
 
-für die Verpflegung im Rahmen des Hauswirtschaftsunterrichts höchstens Fr. 160.– je Schuljahr;
+für die Verpflegung im Rahmen des Hauswirtschaftsunterrichts höchstens Fr. 160.— je Schuljahr;
 
 2.
 
-für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 10.– pro Tag;
+für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 10.— pro Tag;
 
 3.
 
-für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.– auf der Kindergarten- beziehungsweise
-Primarschulstufe und Fr. 200.– an der Orientierungsschule.
+für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.— auf der Kindergarten- beziehungsweise
+Primarschulstufe und Fr. 200.— an der Orientierungsschule.
 2 Höhere Beiträge können nur im Einvernehmen mit den Eltern erhoben werden.
 
 § 3
@@ -87,7 +86,6 @@ Haftpflichtversicherung
 
 1 Der Schulträger hat sich gegen die Folgen einer allfälligen Haftung als Eigentümer von Anlagen und Gebäuden sowie
 als Träger des Schulunterrichts und von Veranstaltungen der Schule zu versichern.
-
 2 Die Haftung des Schulträgers, der Schulbehörden sowie der Mitarbeiterinnen und Mitarbeiter der Schulträger richtet
 
 sich nach dem Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz) 4 .
@@ -142,6 +140,7 @@ Bestimmungen zum Unterricht auf allen Stufen
 Klassengrösse, Abweichungen
 
 1 Die Klassengrösse richtet sich nach Art. 28 des Volksschulgesetzes 2 . Zusätzlich gilt für die Fächer Technisches
+
 Gestalten und Hauswirtschaft eine Klassengrösse von 7–12 Schülerinnen oder Schülern.
 2 Die Höchstzahl der im Volksschulgesetz 2 festgelegten Klassengrösse kann um bis zu zwei Schülerinnen oder
 
@@ -174,8 +173,8 @@ bei besonderen örtlichen Verhältnissen.
 Schuljahr
 
 1 Die Bildungsdirektion legt Beginn und Dauer des Schuljahres und der Ferien fest; der Ferienplan für die zwei
-
 folgenden Schuljahre ist zu Beginn jedes Schuljahres im Amtsblatt zu veröffentlichen.
+
 2 Das Schuljahr wird in zwei Semester eingeteilt, wobei das 1. Semester bis Ende Januar dauert.
 3 Schulfrei sind die öffentlichen Ruhetage gemäss dem Ruhetagsgesetz 6 , der Pfingstmontag, der Freitag nach
 
@@ -194,23 +193,23 @@ Wöchentliche Unterrichtszeit
 Kindergarten
 1. Jahr
 
-15 – 20 Lektionen
+15–20 Lektionen
 
 2. Jahr
 
-19 – 24 Lektionen
+19–24 Lektionen
 
 2.
 
 Primarschule und Kleinklassen
 
-22 – 30 Lektionen
+22–30 Lektionen
 
 3.
 
 Orientierungsschule
 
-29 – 33 Lektionen
+29–33 Lektionen
 
 2 Für eine Schülerin oder einen Schüler der Orientierungsschule darf die Unterrichtszeit bei der Belegung von Wahlund Freifächern die Zahl von 33 Lektionen übersteigen.
 3 Für Religionsunterricht und Schulgottesdienst werden den öffentlichrechtlich anerkannten Kirchen zusätzlich folgende
@@ -247,8 +246,8 @@ Schulbehörde festgelegt.
 2 Am Vormittag sowie an Nachmittagen mit mehr als drei Lektionen Unterrichtszeit ist jeweils eine Pause von
 mindestens 15 Minuten vorzusehen.
 3 Die Unterrichtszeit pro Lektion beträgt 45 Minuten. Zwischen den Lektionen ist eine Pause von mindestens 5 Minuten
-
 einzusetzen. Die Pausen werden nicht an die Unterrichtszeiten angerechnet. 23
+
 § 17
 
 2. Blockzeit
@@ -263,10 +262,9 @@ Zwischenstunden
 
 1 Eine Zwischenstunde ist die unterrichtsfreie Zeit, die am Morgen oder am Nachmittag zwischen zwei im Stundenplan
 vorgesehenen Lektionen liegt.
-
 2 Verlassen Schülerinnen oder Schüler während einer Zwischenstunde das Schulareal, stehen sie unter der
-Verantwortung der Eltern.
 
+Verantwortung der Eltern.
 § 19
 
 Stundenplan
@@ -326,8 +324,8 @@ Bürgerort, Konfession, Beruf und Wohnadresse der Eltern zu enthalten.
 Eintritt in den Kindergarten 22
 
 1 Die Schulbehörde kann das Aufschieben des Eintritts in den Kindergarten im Sinne von Art. 33 Abs. 3 des
-
 Volksschulgesetzes 2 bewilligen:
+
 1.
 
 auf begründetes, schriftliches Gesuch der Eltern und nach erfolgtem Gespräch zwischen Eltern und Schulbehörde;
@@ -361,63 +359,27 @@ Fach / Klasse
 
 1.
 
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
 Ethik und Religion
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
 
 2.
 
 Mensch und Umwelt
 
-4
-
-4
-
-4
-
-4
-
-4
-
-4
-
 3.
 
 Sprachen:
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-3
-
-3
-
-2
-
-2
-
-2
-
-2
-
 –
 
 Deutsch
@@ -437,31 +399,6 @@ Mathematik
 5.
 
 Gestalten / Musik / Bewegung
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-}6
-
-}6
-
-2
-
-2
-
-2
-
-2
-
 –
 
 Bildnerisches Gestalten
@@ -470,29 +407,89 @@ Bildnerisches Gestalten
 
 Musik
 
-2
-
-2
-
-1
-
-1
-
 –
 
 Technisches Gestalten
 
-2
-
-2
-
-3
-
-3
-
 –
 
 Sport
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+3
+
+3
+
+2
+
+2
+
+2
+
+2
+
+5
+
+}6
+
+5
+
+}6
+
+5
+
+5
+
+5
+
+5
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+1
+
+1
+
+2
+
+2
+
+3
+
+3
 
 3
 
@@ -520,20 +517,19 @@ Lektionen je Woche
 
 28
 
-zusätzliche individuelle Förderung
-gemäss § 28 maximal
-
-2
-
-2
-
-2
-
-2
-
-zusätzliche konfessioneller
-Religionsunterricht gemäss § 10
+zusätzliche individuelle Förderung gemäss § 28
 maximal
+
+2
+
+2
+
+2
+
+2
+
+zusätzliche konfessioneller Religionsunterricht
+gemäss § 10 maximal
 
 1
 
@@ -572,8 +568,8 @@ beziehungsweise individueller Förderung in den einzelnen Abteilungen.
 4 Die Lehrperson legt fest, welche Schülerinnen und Schüler jeweils am Individuellen Unterricht teilnehmen und
 informiert die betreffenden Kinder spätestens am Vortag.
 5 Wird der Fremdsprachenunterricht in Doppelklassen erteilt oder beträgt die Abteilungsgrösse mehr als 16 Kinder,
-kann vom Schulträger für jede Fremdsprache der Besuch einer alternierenden Lektion ermöglicht werden. 20
 
+kann vom Schulträger für jede Fremdsprache der Besuch einer alternierenden Lektion ermöglicht werden. 20
 § 28a
 
 Unterricht in den Kleinkassen 24
@@ -614,12 +610,6 @@ Fachbereich
 
 1.
 
-2.
-
-3.
-
-4.
-
 1. Klasse
 
 2. Klasse
@@ -636,11 +626,13 @@ Pflichtfach
 Wahlfach
 
 Mensch und Umwelt
+
+2.
+
 –
 
 Lebenskunde, Beruf und
-Wirtschaft,
-Klassenstunde
+Wirtschaft, Klassenstunde
 
 2
 
@@ -650,8 +642,8 @@ Klassenstunde
 
 –
 
-Geographie, Geschichte
-und Naturlehre
+Geographie, Geschichte und
+Naturlehre
 
 6
 
@@ -682,6 +674,9 @@ Informatik
 1
 
 Sprachen:
+
+3.
+
 –
 
 Deutsch
@@ -727,6 +722,9 @@ Italienisch
 3
 
 Gestalten, Musik und Sport
+
+4.
+
 –
 
 Musik
@@ -784,9 +782,6 @@ Technisches Zeichnen
 
 minimale Unterrichtszeit
 
-konfessioneller Religionsunterricht
-gemäss § 10, zusätzlich bis zu
-
 2
 A: 33
 
@@ -808,7 +803,8 @@ B: 20
 
 B: 9
 
-2
+konfessioneller Religionsunterricht
+gemäss § 10, zusätzlich bis zu
 
 2
 
@@ -818,16 +814,21 @@ B: 9
 
 Wahlpflicht gemäss § 34 Abs. 1
 
+***
+
 **
 
 Wahlpflicht gemäss § 34 Abs. 2
 
-***
+A/B:
+
+§ 33
+
+Förder- und Stützangebote
+
+2
 
 Anrechnung zusätzlicher Sportangebote gemäss § 35a
-
-A / B:
-
 Unterricht in Stammklasse oder Niveaugruppe A beziehungsweise B
 
 § 33
@@ -903,6 +904,10 @@ Schulrat der Wohngemeinde ein viertes Werkschuljahr genehmigen.
 E. 24
 
 Heilpädagogische Schule
+
+§ 35e
+
+Aufgaben
 
 § 35e
 
@@ -1040,8 +1045,8 @@ Schulweg
 
 1 Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche Verkehrsmittel.
 2 Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides
-
 gemäss Art. 68 Abs. 2 des Volksschulgesetzes 2 den Transport.
+
 III. 24
 A.
 
@@ -1116,6 +1121,7 @@ Verstärkte sonderpädagogische Massnahmen
 
 1 Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist
 aufgrund der Ermittlung des individuellen Bedarfs über die Anordnung verstärkter sonderpädagogischer Massnahmen zu
+
 entscheiden.
 2 Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
 
@@ -1287,6 +1293,7 @@ Heilpädagogik, Therapie (Logopädie und Psychomotorik) und persönliche Assiste
 einer Behinderung die Teilnahme am Unterricht zu ermöglichen. Diese Betreuungsaufgaben umfassen je nach
 persönlichem Bedarf unterrichtsbegleitende, unterstützende oder pflegerische Tätigkeiten.
 2 Art und Umfang der persönlichen Assistenz werden im Rahmen des Abklärungsverfahrens festgelegt.
+
 3 Die persönliche Assistenz wird durch Personen ausgeführt, die über die notwendigen Voraussetzungen für ihre
 Tätigkeit verfügen. Sie wird von der Gemeinde angestellt. Die Kosten trägt der Kanton.
 4 Lektionen für die persönliche Assistenz werden bei der Berechnung von verstärkten Massnahmen als halbe
@@ -1354,41 +1361,44 @@ Grundsatz
 Die Beurteilung der Schülerinnen und Schüler erfolgt ganzheitlich.
 § 38
 
-Beurteilungsgespräch
+Standortgespräch 28
 1. Zweck
 
-1 Das Beurteilungsgespräch zwischen der Klassenlehrperson und den Eltern dient dem Austausch von Informationen
-über die schulische Entwicklung, die Leistungsanforderungen, den Leistungsstand, den Leistungsfortschritt, das
+1 Das Standortgespräch zwischen der Klassenlehrperson und den Eltern dient dem Austausch von Informationen über
+die schulische Entwicklung, die Leistungsanforderungen, den Leistungsstand, den Leistungsfortschritt, das
 Arbeitsverhalten und das Sozialverhalten.
-2 Es findet in der Regel im Beisein des Kindes statt.
+2 Es findet in der Regel im Beisein der Schülerin oder des Schülers statt.
 
 § 39
 
-2. Durchführung
+2. Durchführung 28
 
-1 In der 1. Klasse finden Beurteilungsgespräche am Ende des 1. und des 2. Semesters statt.
-2 In der 2. bis 4. Klasse findet jeweils ein Beurteilungsgespräch am Ende des 1. Semesters statt.
-3 Im Verlauf der 5. und 6. Klasse findet neben dem Übertrittsgespräch gemäss § 73 mindestens ein weiteres Gespräch
-statt.
-4 Im Verlauf der Schulzeit in der Orientierungsschule finden mindestens zwei Gespräche zur Standortbestimmung
-statt.
+1 In der 1. und 2. Klasse finden Standortgespräche am Ende des 1. und des 2. Semesters statt.
+2 In der 3. bis 6. Klasse findet jeweils ein Standortgespräch im Verlauf des Schuljahres statt.
+3 Im Verlauf der Schulzeit in der Orientierungsschule finden mindestens zwei Gespräche zur Standortbestimmung
+statt, eines davon im 8. Schuljahr.
+4 In der Werkschule findet jährlich mindestens ein Standortgespräch statt.
 
 § 40
 
-3. Modalitäten
+Beurteilung des Arbeits- und Sozialverhaltens 28
 
-1 Im Zeugnisordner wird festgehalten, wann die Beurteilungsgespräche stattgefunden haben und wer daran
-teilgenommen hat.
-2 Ein Beiblatt dient der Gesprächsvorbereitung und zum Festhalten der wichtigsten Ergebnisse.
-3 Das Beiblatt dient der Zusammenarbeit zwischen Lehrperson, Kind und Eltern und ist kein offizielles Dokument. Das
-Erstellen eines Kurzprotokolls ist fakultativ.
+1 Im Arbeitsverhalten werden die Lernziele "selbständig arbeiten", "sorgfältig arbeiten", "sich aktiv am Unterricht
+beteiligen" und "eigene Fähigkeiten realistisch einschätzen" beurteilt.
+2 Im Sozialverhalten werden die Lernziele "mit anderen Zusammenarbeiten", "konstruktiv mit Kritik umgehen",
+"respektvoll mit anderen umgehen" und "Regeln einhalten" beurteilt.
+
+3 Die Lernziele im Arbeits- und Sozialverhalten werden mit den Prädikaten "vollumfänglich erfüllt", "mehrheitlich erfüllt",
+"teilweise erfüllt" und "nicht erfüllt" beurteilt.
+4 Die Beurteilung der Schülerinnen und Schüler im Arbeits- und Sozialverhalten erfolgt durch die Klassenlehrperson.
+Sie bezieht die anderen Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein.
 
 § 41
 
 Zeugnisse
 
-1 Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen und über die Schullaufbahn. Zusätzlich wird
-an der Orientierungsschule das Verhalten beurteilt.
+1 Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen, über die Schullaufbahn sowie über das
+Arbeits- und Sozialverhalten. 28
 2 Für die Zeugnisse sind die von der Bildungsdirektion bestimmten Zeugnisformulare zu verwenden.
 3 Im Zeugnis eingetragen werden:
 
@@ -1406,7 +1416,7 @@ die integrierte sonderpädagogische Förderung und pädagogisch-therapeutische M
 
 4.
 
-das Datum des Beurteilungsgesprächs;
+das Datum des Standortgesprächs in der 1. und 2. Klasse;
 
 5.
 
@@ -1414,81 +1424,55 @@ die Beurteilung der Leistungen;
 
 6.
 
-Bemerkungen;
+die Beurteilung des Arbeits- und Sozialverhaltens;
 
 7.
 
-der Promotionsentscheid;
+Bemerkungen;
 
 8.
 
-die Stammklasse und das Niveau der betreffenden Fächer in der Orientierungsschule;
+der Promotionsentscheid;
 
 9.
 
-die Beurteilung des Verhaltens in der Orientierungsschule.
+die Stammklasse und das Niveau der betreffenden Fächer in der Orientierungsschule. 28
 
 § 42
 
-Zeugnisabgabe
+Zeugnisabgabe 28
 
-Das Zeugnis wird von der 1. bis zur 4. Klasse am Ende des Schuljahres und von der 5. bis zur 9. Klasse zusätzlich auch
-am Ende des 1. Semesters ausgestellt.
+1 In der 1. und 2. Klasse wird das Zeugnis am Ende des Schuljahres abgegeben.
+
+In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und des 2. Semesters abgegeben.
 § 43
 
 Einsichtnahme ins Zeugnis
 
 1 Das Zeugnis ist von den Eltern einzusehen, zu unterschreiben und der Klassenlehrperson zurückzugeben.
-2 Die Eltern bestätigen mit ihrer Unterschrift die Einsichtnahme ins Zeugnis, die Teilnahme am Beurteilungsgespräch
-oder die Kenntnisnahme eines schriftlichen Lernberichts. Eine weitere Bedeutung kommt der Unterschrift nicht zu.
+2 Die Eltern bestätigen mit ihrer Unterschrift die Einsichtnahme ins Zeugnis, die Teilnahme am Standortgespräch oder
+
+die Kenntnisnahme eines schriftlichen Lernberichts. Eine weitere Bedeutung kommt der Unterschrift nicht zu. 28
 3 Wird die Unterschrift von den Eltern verweigert, ist dies von der Lehrperson mit "Unterschrift verweigert" im Zeugnis
 zu vermerken.
 
 § 44
 
-Beurteilung in der 1. Klasse
+Beurteilung in der 1. und 2. Klasse 28
 
-Das Zeugnis für die 1. Klasse bestätigt lediglich den Schulbesuch sowie den Promotionsentscheid. Die eigentliche
-Beurteilung der Leistungen und der schulischen Entwicklung findet in der 1. Klasse anlässlich der
-Beurteilungsgespräche statt.
+Das Zeugnis für die 1. und 2. Klasse bestätigt lediglich den Schulbesuch sowie den Promotionsentscheid. Die eigentliche
+Beurteilung der Leistungen, des Arbeits- und Sozialverhaltens sowie der schulischen Entwicklung findet in der 1. und 2.
+Klasse anlässlich der Standortgespräche statt.
 § 45
 
-Beurteilung mit Wortetiketten
-
-1 Im Zeugnis der 2. bis 4. Klasse werden die Fächer in Lernbereiche unterteilt, die einzeln beurteilt werden.
-2 Die Beurteilung der Leistungen orientiert sich an den Lernzielen der Lehrpläne. Es sind vier Einstufungen möglich.
-Diese bedeuten:
-
-1.
-
-hohe Anforderungen: Die Lehrplanziele wurden erreicht, und die Leistungen übertreffen die Anforderungen des
-Lehrplans. Das Gelernte kann selbständig auch in neuen Situationen angewendet werden.
-
-2.
-
-mittlere Anforderungen: Die Lehrplanziele wurden erreicht. Das Gelernte kann sicher und ohne nennenswerte Hilfe
-angewendet werden.
-
-3.
-
-Grundanforderungen: Die Lehrplanziele wurden knapp erreicht. Die Anforderungen des Lehrplans sind in weiten
-
-Teilen erfüllt. In der Anwendung bestehen noch Unsicherheiten, und häufig sind Hilfestellungen nötig.
-4.
-
-Grundanforderungen noch nicht erreicht: Die Lehrplanziele sind noch nicht erreicht; die Anforderungen des
-Lehrplans werden in weiten Teilen noch nicht erfüllt.
-
-3 Im Zusammenhang mit den Promotionsbestimmungen gemäss § 55 entspricht die Erfüllung hoher und mittlerer
-sowie von Grundanforderungen sehr guten bis genügenden Leistungen; nicht erreichte Grundanforderungen
-entsprechen ungenügenden Leistungen.
+… 28
 
 § 46
 
-Beurteilung mit Noten
+Bewertung im Zeugnis 28
 
-1 Von der 5. bis 9. Klasse werden die Leistungen in den Fächern zusammenfassend mit Noten bewertet. Die
-Bewertung erfolgt mit den Ziffern 6 bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
+1 In der 3. bis 9. Klasse werden die Leistungen in den Fächern zusammenfassend mit Noten bewertet. Die Bewertung
+erfolgt mit den Ziffern 6 bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
 2 Bedeutung der Noten:
 
 6
@@ -1515,14 +1499,15 @@ ungenügend
 
 sehr schwach
 
-3 Nachfolgend werden anstelle der Ziffern deren Bedeutung in Worten verwendet.
+3 Die Beurteilung des Arbeits- und Sozialverhaltens richtet sich nach § 40.
 
 § 47
 
 Fächer ohne Noten
 
-1 Im Zeugnis der Primarschule werden für das Fach Biblische Geschichte, Lebenskunde sowie den konfessionellen
-Religionsunterricht keine Beurteilungen ausgewiesen.
+1 Im Zeugnis der Primarschule werden für das Fach Ethik und Religion sowie den konfessionellen Religionsunterricht
+
+keine Beurteilungen ausgewiesen. 28
 2 Im Zeugnis der Orientierungsschule werden für das Fach Lebenskunde / Berufswahl und Wirtschaft sowie den
 konfessionellen Religionsunterricht keine Noten ausgewiesen.
 3 Für diese Fächer wird im Zeugnis lediglich der Besuch des Unterrichts bestätigt.
@@ -1534,64 +1519,36 @@ Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen 24
 1 Das Zeugnis der Regelschule gilt grundsätzlich für alle Schülerinnen und Schüler.
 2 Schülerinnen und Schüler, die sonderpädagogisch gefördert werden, können mit dem Einverständnis der Eltern in
 jenen Fächern nach individuellen Massstäben beurteilt werden, in denen sie dem regulären Unterricht nicht zu folgen
-vermögen. Im Zeugnis werden diese Fächer mit folgendem Vermerk gekennzeichnet: "Die Beurteilung beruht auf
-persönlichen Lernzielen".
+vermögen. Im Zeugnis werden diese Fächer nicht benotet, sondern mit einem Sternvermerk gekennzeichnet. In der
+Rubrik Bemerkungen erfolgt der Eintrag: "Persönliche Lernziele, spezielle Förderung". 28
 3 Fremdsprachige Kinder können während der ersten zwei Jahre nach ihrem Zuzug in einzelnen Fächern aufgrund
 individueller Massstäbe beurteilt werden. Im Zeugnis werden diese Fächer mit folgendem Vermerk gekennzeichnet
 "Fremdsprachigkeit. Die Beurteilung beruht auf persönlichen Lernzielen".
 4 Schülerinnen und Schüler der Kleinklassen erhalten das Zeugnis der Primarschule mit dem Vermerk: "Kleinklasse".
 5 Schülerinnen und Schüler der Werkschule erhalten das Zeugnis der Orientierungsschule mit dem Vermerk:
 "Werkschule".
-6 Das Werkschulzeugnis wird einmal jährlich durch ein Beurteilungsgespräch mit den Eltern ergänzt.
+6 … 28
 
 § 49
 
-Gesamtbeurteilung des Verhaltens in der Orientierungsschule
-
-1 In der Rubrik "Arbeitsverhalten" werden die Leistungen bezüglich Selbständigkeit und Ausdauer im Arbeiten, die
-stufengemässe Arbeitsweise, das Interesse und die Mitarbeit im Unterricht, die Gestaltung der schriftlichen Arbeiten
-sowie das termingerechte Erfüllen der Hausaufgaben umschrieben.
-2 In der Rubrik "Verhalten in der Gemeinschaft" werden das Benehmen gegenüber Mitschülerinnen und Mitschülern
-sowie gegenüber Erwachsenen, die Pünktlichkeit, das Beachten der Schulordnung sowie der Umgang mit Schulmaterial
-umschrieben.
-3 Für die Gesamtbeurteilungen sind vier Einstufungen möglich. Diese erfolgen in Worten und bedeuten:
-
-1.
-
-sehr gut: Das Verhalten ragt über die Norm hinaus, ist vorbildlich, einwandfrei und für das Alter
-überdurchschnittlich.
-
-2.
-
-gut: Das Verhalten entspricht der Norm; die Schülerin oder der Schüler strengt sich an; bei Misstritten besteht der
-Wille zur Verbesserung.
-
-3.
-
-befriedigend: Es müssen ab und zu Korrekturen vorgenommen werden, da sich das Verhalten hie und da
-ausserhalb der Norm bewegt; es müssen klare Leitplanken gesetzt werden; der Wille zur Verbesserung ist
-vorhanden, die Umsetzung bereitet aber Schwierigkeiten.
-
-4.
-
-unbefriedigend: Aufgrund des Verhaltens sind massive Interventionen nötig; die Schülerin oder der Schüler ist
-wenig einsichtig und entsprechend gering ist die Bereitschaft zur Veränderung.
+… 28
 
 § 50
 
-Administrative Eintragungen
+Administrative Eintragungen 28
 
-1 In der Rubrik "Bemerkungen" erfolgen ausschliesslich administrative Eintragungen.
-2 Diese umfassen beispielsweise die Begründung längerer Absenzen, den Ein- oder Austritt während des Schuljahres,
-Fremdsprachigkeit oder den Besuch des Deutschunterrichts für Fremdsprachige.
-3 Bemerkungen über Charaktereigenschaften sowie besondere disziplinarische Massnahmen sind unzulässig.
+1 In der Rubrik "Bemerkungen" erfolgen administrative Eintragungen sowie der Vermerk zu den persönlichen
+Lernzielen.
+2 Administrative Eintragungen umfassen beispielsweise die Begründung längerer Absenzen, den Ein- oder Austritt
+während des Schuljahres, Fremdsprachigkeit, den Besuch des Deutschunterrichts für Fremdsprachige.
 
 § 51
 
 Absenzen
 
-1 In der Primarschule werden keine Absenzen ins Zeugnis eingetragen; für die Begründung längerer Abwesenheiten ist
-die Rubrik "Bemerkungen" vorgesehen.
+1 In der Primarschule werden entschuldigte und unentschuldigte Absenzen in Anzahl Halbtagen eingetragen. Längere
+
+Abwesenheiten werden in der Rubrik "Bemerkungen" begründet. 28
 2 In der Orientierungsschule werden entschuldigte Absenzen in Anzahl Halbtagen eingetragen, unentschuldigte
 Absenzen in Anzahl Lektionen.
 
@@ -1601,11 +1558,9 @@ Korrekturen
 
 Korrekturen im Zeugnis sind nicht gestattet.
 B.
-
-Promotion
-
 § 53
 
+Promotion
 Grundsatz
 
 1 Massgebend für die Promotion ist die Beurteilung der Leistungen in den Promotionsbereichen.
@@ -1623,6 +1578,7 @@ Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik sowie Men
 2. Beförderung in die nächste Klasse
 
 Schülerinnen und Schüler der Primarstufe, die am Ende des 2. Semesters eines Schuljahres in zwei der drei
+
 Promotionsbereiche genügende Beurteilungen vorweisen, steigen in die nächste Klasse auf.
 § 56
 
@@ -1651,7 +1607,6 @@ Orientierungsschule
 
 In der Orientierungsschule gibt es die Promotionsbereiche Deutsch, Fremdsprachen, Mathematik sowie Mensch und
 Umwelt. Dabei umfasst:
-
 1.
 
 der Promotionsbereich Deutsch die mündlichen und schriftlichen Sprachkompetenzen;
@@ -1718,6 +1673,7 @@ Ende des Schuljahres schriftlich darüber zu informieren.
 2. Rückversetzung
 
 Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einvernehmen jederzeit möglich.
+
 § 62
 
 3. Nichtpromotion
@@ -1750,7 +1706,6 @@ Grundsatz
 
 1 Das Übertrittsverfahren soll eine möglichst eignungsgerechte Zuweisung der Schülerinnen und Schüler zu den
 Schultypen der Orientierungsschule gewährleisten.
-
 2 Der Zuweisungsentscheid ist in enger Zusammenarbeit zwischen den Eltern, den Lehrpersonen sowie den
 Schülerinnen und Schülern zu treffen.
 
@@ -1810,6 +1765,7 @@ Privatschulen
 
 Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule besucht haben, richtet sich das Verfahren
 sinngemäss nach § 63–§ 82.
+
 2.
 
 Übertrittsverfahren
@@ -1843,7 +1799,6 @@ Objektivierung der Leistungsbeurteilung
 Übertrittsgespräche
 
 1 In der 6. Klasse bespricht die Lehrperson mit den Eltern und der Schülerin oder dem Schüler, welcher Schultyp der
-
 Orientierungsschule den Fähigkeiten der Schülerin oder des Schülers entspricht.
 2 Die Eltern können zu diesen Gesprächen eine Person ihres Vertrauens beiziehen, wenn sie die Interessen des
 Kindes nur ungenügend vertreten können.
@@ -1866,7 +1821,6 @@ Orientierungsschule übertreten.
 Zuweisung zu den Stammklassen der Kooperativen Orientierungsschule
 
 1 Für den Eintritt in die Stammklasse A ist in den drei Leistungsbereichen Deutsch mündlich, Deutsch schriftlich sowie
-
 Mensch und Umwelt im Durchschnitt der beiden massgebenden Semesterzeugnisse die Note 4.8 erforderlich. 27
 2 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in die Stammklasse B ein. Vorbehalten bleibt §
 
@@ -1895,6 +1849,7 @@ Anmeldung durch die Eltern
 
 Die Eltern melden ihr Kind bis zum Termin gemäss Zeitplan der Übertrittskommission für den von ihnen gewünschten
 Schultyp an. Die Anmeldungen werden von der Lehrperson entgegen genommen und an die Schulleitung weitergeleitet.
+
 § 80
 
 Verfahren bei Uneinigkeit
@@ -1990,6 +1945,7 @@ Wechsel in einem Fach vom Niveau B ins Niveau A
 
 Voraussetzung für ein Gesuch auf probeweisen Wechsel sind gute bis sehr gute Leistungen im betreffenden Fach im
 Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
+
 § 87
 
 2. Gesuch
@@ -2016,7 +1972,6 @@ Schüler und Lehrperson ein Wechsel ins Niveau B erfolgen. Das Einverständnis d
 2 Nach einer nicht genügenden Note in einem Semesterzeugnis, folgt eine Bewährungsphase von zehn Schulwochen.
 Werden in dieser Zeit mindestens genügende Leistungen erbracht, verbleibt die Schülerin oder der Schüler im Niveau A.
 3 Ein Wechsel vom Niveau A ins Niveau B findet statt, wenn in der Bewährungsphase keine genügenden Leistungen
-
 erzielt wurden oder im nächsten Semesterzeugnis erneut keine genügende Note erreicht wurde.
 4 Der Wechsel von Niveau A ins Niveau B wird von der Schulleitung verfügt und den Eltern schriftlich mitgeteilt.
 
@@ -2050,7 +2005,7 @@ V.
 
 LEHRPERSONEN
 
-§ 93 –113
+§ 93–113
 
 … 21
 
@@ -2367,8 +2322,8 @@ Kontrolle 18
 festgestellten Zahnschaden behandelt worden sind.
 3 Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner Behandlung zugeführt haben, werden von der
 Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im
-Zahnpflegeheft hingewiesen.
 
+Zahnpflegeheft hingewiesen.
 § 133
 
 Zahnbehandlung
@@ -2405,9 +2360,9 @@ D.
 
 Finanzielle Bestimmungen
 
-Untersuchungen und Impfungen 18
-
 § 136
+
+Untersuchungen und Impfungen 18
 
 1 Die durch den schulärztlichen und schulzahnärztlichen Dienst durchgeführten Untersuchungen sowie die
 schulärztlichen Impfungen sind für die Schülerinnen und Schüler unentgeltlich.
@@ -2444,37 +2399,42 @@ Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrpers
 
 1.
 
-Reihenuntersuchung in der Schule, je ¼ Std.:
+Reihenuntersuchung in der Schule
 
-20 TP;
+je ¼ Std.: 20 TP;
 
 2.
 
-Reihenuntersuchung in der Praxis, je ¼ Std.:
+Reihenuntersuchung in der Praxis
 
-23 TP;
+je ¼ Std.: 23 TP;
 
 3.
 
-Reihenuntersuchung in der Praxis, je Schülerin bzw. Schüler:
+Reihenuntersuchung in der Praxis
+je Schülerin bzw. Schüler:
 
 6 TP.
 
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif nach Zeitaufwand verrechnet. 18
+
 3 Der Wert eines Taxpunktes beträgt Fr. 3.10. 18
 
 VII.
-§ 140
 
 STRAFBESTIMMUNG
 Anzeige 18
 
+§ 140
+
 Widerhandlungen gegen die Bestimmungen des Absenzenwesens, die Dispensation sowie die schulärztliche und die
 schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde beim Verhöramt an.
 VIII.
-§ 141
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 141
+
 Einführung der Blockzeit
 
 Die Gemeinden führen die Blockzeit gemäss § 163 bis spätestens auf den Beginn des Schuljahres 2005 / 2006 ein.
@@ -2490,7 +2450,6 @@ Paragraphen 53–62.
 
 Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2011/2012 richten sich nach den
 Bestimmungen der bisherigen Paragraphen 66, 76 und 83 1 .
-
 § 144
 
 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
@@ -2655,3 +2614,7 @@ NG 165.1
 27
 
 Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1266; in Kraft seit 1. August 2010
+
+28
+
+Fassung gemäss Regierungsratsbeschluss vom 28. Februar 2012, A 2012, 371; in Kraft seit 1. August 2012
