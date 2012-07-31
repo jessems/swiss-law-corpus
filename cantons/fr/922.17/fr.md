@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.17"
 title: "Verordnung über die Wildschutzgebiete"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/18130/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/18134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4239"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Ordonnance
 du 20 mai 2003
 
 concernant les zones protégées pour les animaux sauvages
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des
 mammifères et oiseaux sauvages et son ordonnance du 29 février 1988 ;
@@ -32,7 +31,9 @@ forêts,
 
 Arrête :
 Art. 1
+
 Généralités
+
 Les territoires mentionnés dans la présente ordonnance sont des zones
 protégées au sens de l’article 11 de la loi fédérale du 20 juin 1986 sur la
 chasse et la protection des mammifères et oiseaux sauvages, de l’article 12
@@ -47,7 +48,6 @@ Districts francs fédéraux
 Les districts francs fédéraux sont les suivants :
 1. Le district franc fédéral de Hochmatt–Motélon. Limites : le rio du
 Petit-Mont, depuis la route cantonale à Im Fang jusqu’au pont du Lapé ;
-
 1
 
 Zones protégées pour les animaux sauvages – O
@@ -106,15 +106,11 @@ jusqu’aux premières maisons de Portalban ; de là, en suivant la limite
 entre la cariçaie et la forêt, jusqu’à l’embouchure du ruisseau de
 Portalban dans le lac et son prolongement jusqu’à 500 mètres au large ;
 de là, une ligne droite jusqu’à 300 mètres au large du chenal de
-Gletterens, puis une ligne droite jusqu’à l’extrémité du môle est du port
+Gletterens ; puis une ligne droite jusqu’à l’extrémité du môle est du port
 de Chevroux.
-Dans la forêt Le Canada, attenante à cette réserve et délimitée comme il
-suit, l’emploi de chiens de chasse est interdit, sauf celui de chiens de
-rouge pour la recherche du gibier blessé. Limites : depuis la limite est
-de la zone touristique de Gletterens, le chemin jusqu’aux premières
-maisons de Portalban ; de là, la lisière de la forêt et une ligne droite
-jusqu’au-dessus de la falaise ; puis la lisière de la forêt jusqu’au-dessus
-de la zone touristique de Gletterens et la limite est de cette dernière.
+Dans cette réserve, seule la chasse du sanglier est autorisée selon les
+conditions mentionnées à l’article 15 de l’ordonnance du 22 mai 2012
+sur l’exercice de la chasse en 2012, 2013 et 2014.
 5. La réserve d’Yvonand–Cheyres. Limites : la route cantonale
 Yvonand–Cheyres jusqu’à la limite cantonale ; puis la lisière de la
 forêt, le bord de la terre ferme devant les chalets à Crevel et la lisière de
@@ -140,15 +136,15 @@ jusqu’au 31 décembre. L’emploi de chiens est interdit.
 Gruyère depuis le Bois-des-Crêts (cette forêt exclue) jusqu’au pont de
 la route Morlon–Broc sur la Sarine ; cette route jusqu’au carrefour de la
 route Broc–Broc-Fabrique, puis la route jusqu’à l’usine électrique ; de
+là, la lisière inférieure de la forêt, puis le bas du talus jusqu’au bord du
+lac ; ensuite, la rive du lac jusqu’à l’embouchure du ruisseau en dessous
+de Botterens ; de là, une ligne droite à travers le lac jusqu’au Bois-desCrêts.
 3
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-là, la lisière inférieure de la forêt, puis le bas du talus jusqu’au bord du
-lac ; ensuite, la rive du lac jusqu’à l’embouchure du ruisseau en dessous
-de Botterens ; de là, une ligne droite à travers le lac jusqu’au Bois-desCrêts.
 5c. Réserve du lac de Pérolles. Limites : depuis le Creux-du-Loup
 jusqu’au barrage. Cette réserve est entièrement comprise dans la réserve
 cantonale de faune No 11 Réserve de Fribourg.
@@ -186,16 +182,16 @@ Rippa (pt 1210), en ligne droite jusqu’au point 1489 ; de là, les crêtes
 des Recardets, Patraflon (pt 1916), Pointe-de-Balachaux, Gros-Brun
 (Schopfenspitz, pt 2104), Combiflue, Chörblispitz, Fochsenflue,
 Spitzflue (pt 1951) ; de là, l’arête jusqu’au Bärenloch ; puis le sentier
+par Rippetli, Stierenberg, Unterer Stierenberg et Wälschi Rippa jusqu’à
+l’entrée de Wälschi Rippa (pt 1210).
+10. La réserve de la Dent-du-Chamois. Limites : depuis le pont de
+Mausault, l’arête de la Dent-de-Broc et son sommet (pt 1829) jusqu’au
 4
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-par Rippetli, Stierenberg, Unterer Stierenberg et Wälschi Rippa jusqu’à
-l’entrée de Wälschi Rippa (pt 1210).
-10. La réserve de la Dent-du-Chamois. Limites : depuis le pont de
-Mausault, l’arête de la Dent-de-Broc et son sommet (pt 1829) jusqu’au
 point 1096 près du sentier de Beauregard ; ce sentier jusqu’au chalet du
 Rotsé ; puis le chemin jusqu’au pont sur le ruisseau de Maumochy ; ce
 ruisseau jusqu’à l’extrémité de la route alpestre d’Estavannens ; de là,
@@ -232,18 +228,17 @@ Arconciel, Sur-le-Moulin et Treyvaux jusqu’au barrage de Rossens.
 13. La réserve de la Halta. Limites : la route Le Mouret–Ferpicloz
 jusqu’au carrefour de Senèdes ; le chemin par Genevret, Vers-laGrange, Betschland, Les Planchettes, Essert (pt 818) et Fin-d’Avau
 jusqu’à la route cantonale ; cette dernière jusqu’au Mouret.
-
+14. La réserve de Seedorf. Limites : depuis Noréaz, la route passant par
+Seedorf jusqu’au pont sur la Sonnaz ; cette rivière jusqu’au pont du
+chemin Seedorf–Maison-Rouge ; ce chemin jusqu’à Maison-Rouge ; de
+là, la route cantonale jusqu’au café de Prez-vers-Noréaz ; puis le
+chemin par La Varna et La Goillette jusqu’à Noréaz.
 5
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-14. La réserve de Seedorf. Limites : depuis Noréaz, la route passant par
-Seedorf jusqu’au pont sur la Sonnaz ; cette rivière jusqu’au pont du
-chemin Seedorf–Maison-Rouge ; ce chemin jusqu’à Maison-Rouge ; de
-là, la route cantonale jusqu’au café de Prez-vers-Noréaz ; puis le
-chemin par La Varna et La Goillette jusqu’à Noréaz.
 15. La réserve du Schwandholz. Limites : depuis le village de St. Ursen,
 la route cantonale passant par Engertswil jusqu’au carrefour de la route
 d’Obertasberg ; cette route par Obertasberg ; puis le chemin jusqu’à
@@ -262,38 +257,21 @@ d’Ottisberg, la route par Waldegg, le pont sur l’autoroute ; puis le
 chemin le long de Chiemiwald jusqu’à la route Räsch–Düdingen ; cette
 route jusqu’au pont sur la voie ferrée ; puis la route par Untere Zelg et
 le pont jusqu’à Ottisberg.
-19. La réserve du Höllbach. Limites : depuis le Parbock, la route par le
-pont couvert du Höllbach jusqu’au carrefour ; puis la route du Höllbach
-par Hölli et Luggeli et le chemin en direction du Fuchses Schwyberg ;
-puis la lisière de la forêt et le sentier par La Patta (pt 1616) jusqu’au
-chalet de l’Auta-Chia ; de là, le sentier jusqu’à la route forestière et
-celle-ci jusqu’à Gaussmattli (pt 1347) ; de là, le sentier jusqu’au chalet
-du Gros-Kapberg ; puis une ligne droite jusqu’à la lisière de la forêt ;
-ensuite, la crête et la lisière de la forêt jusqu’au sommet du Kapberg
-(Bösingerhubel, pt 1442) ; de là, le sentier jusqu’au chalet de
-Moosboden ; ensuite, le chemin et la route jusqu’au Parbock.
+19. …
 20. La réserve du Frachy. Limites : depuis le pont de la Savoleire (route
 Cerniat–La Valsainte), le ruisseau des Botteys jusqu’au chalet des
 Botteys (pt 1227) ; ensuite, la route forestière jusqu’au début du chemin
 de la Bergmanda ; ce chemin jusqu’au Riau-de-la-Tioleyre ; ensuite, ce
 ruisseau jusqu’au pont en amont de la Chartreuse de la Valsainte ; puis
 la route La Valsainte–Cerniat jusqu’au pont de la Savoleire.
-
-6
-
-Zones protégées pour les animaux sauvages – O
-
-922.17
-
 21. La réserve de Bouleyres. Limites : depuis Bulle, la rue de Gruyères et
-la rue de l’Ancien-Comté puis la route cantonale jusqu’au pont sur la
-Sarine à Broc (La Salette) ; de là, le chemin dans la forêt de Bouleyres
-et le long de la limite est du domaine agricole de Bouleyres jusqu’à la
-route Broc–Morlon à Chéseau ; cette route par Morlon, puis la route de
+la rue de l’Ancien-Comté ; puis la route cantonale jusqu’au pont sur la
+Sarine, à Broc (La Salette) ; de là, la Sarine jusqu’à la passerelle de
+Morlon ; puis la route communale jusqu’à Morlon ; puis la route de
 Morlon à Bulle et la rue de la Condémine.
 22. La réserve de Kleinbösingen (Auried). Limites : depuis la Sarine, la
-limite cantonale par Bruggeren et Feldmatte jusqu’à Liebistorf–
-Kleinbösingen ; puis cette route à travers le village de Kleinbösingen
+limite cantonale par Bruggeren jusqu’à la route Kriechenwil–
+Kleingurmels ; puis cette route à travers le village de Kleinbösingen
 jusqu’à la Sarine ; cette rivière jusqu’à la limite cantonale.
 23. La réserve de Greng–Muntelier. Limites : la rive du lac de Morat
 depuis la limite cantonale à Greng jusqu’au premier canal transversal
@@ -301,6 +279,12 @@ du Chablais (côté Löwenberg) ; ce canal jusqu’à la voie ferrée et cette
 dernière par Morat et Meyriez jusqu’à la limite cantonale à Greng.
 24. La réserve de Pré-du-Bœuf–Krümmi. Limites : depuis la voie ferrée
 Kerzers–Ins, un tronçon d’environ 2300 mètres du Grand-Canal (ce
+6
+
+Zones protégées pour les animaux sauvages – O
+
+922.17
+
 canal et ses deux rives sont compris dans la réserve) ; puis le chemin
 perpendiculaire jusqu’à la limite cantonale à l’angle sud-est de la forêt
 cantonale bernoise ; de là, la limite cantonale jusqu’à la voie ferrée
@@ -316,36 +300,17 @@ jusqu’au carrefour (pt 764) de la route Mézières–Villaraboud ; puis
 cette route jusqu’au passage à niveau de la voie ferrée Bulle–Romont ;
 puis cette voie ferrée jusqu’au passage sous voie de la route
 Villaraboud–Vuisternens-devant-Romont.
-27. La réserve de Tremblay. Limites : la voie ferrée Payerne–Estavayerle-Lac depuis le pont sur l’Arignon jusqu’au chemin bétonné venant de
-Frasses ; ce chemin en direction de l’autoroute jusqu’au pont sur
-l’Arignon à côté du bassin de rétention de l’autoroute, puis jusqu’au
-chemin Vy-de-l’Etra ; ce chemin jusqu’à la voie ferrée.
+27. …
 28. La réserve de Cheyres. Limites : le bord de la roselière (côté lac), du
 camping-caravaning de Cheyres jusqu’à l’embouchure du ruisseau de
 Coppet près des premières maisons de vacances de Font ; ce ruisseau
-jusqu’au carrefour de la route goudronnée et de la piste cyclable
-7
-
-Zones protégées pour les animaux sauvages – O
-
-922.17
-
-(pt 432) ; de là, la piste cyclable jusqu’aux premières maisons de
+jusqu’au carrefour de la route goudronnée et de la piste cyclable (pt
+432) ; de là, la piste cyclable jusqu’au passage sous voie des CFF ;
+ensuite, de là, la voie CFF faisant limite jusqu’au passage à niveau au
+lieu dit Vers-le-Moulin ; de là, jusqu’aux premières maisons de
 vacances de Cheyres ; puis une ligne droite perpendiculaire jusqu’à la
 roselière située devant ces maisons ; ensuite, le bord de la roselière
 (côté terre) jusqu’au bord du lac devant le camping-caravaning.
-Sur la bande de terrain attenante à cette réserve et délimitée comme il
-suit, l’emploi de chiens de chasse est interdit, sauf celui de chiens de
-rouge pour la recherche du gibier blessé. Limites : la route cantonale
-Cheyres–Estavayer-le-Lac depuis Le Moulin (Cheyres) jusqu’au sentier
-conduisant à l’église de Font ; ce sentier, la lisière de la forêt jusqu’à la
-voie ferrée et celle-ci jusqu’au-dessus de la STEP ; de là, la lisière de la
-forêt jusqu’au Ruz-des-Vua et à la route goudronnée ; cette route
-jusqu’aux dernières maisons de vacances à l’ouest de la plage
-d’Estavayer-le-Lac ; de là, la rive du lac jusqu’au ruisseau de Coppet à
-Font ; puis la limite de la réserve décrite ci-dessus jusqu’au passage à
-niveau au Moulin (Cheyres) ; ensuite, la route jusqu’à la route
-cantonale.
 29. La réserve des grèves de La Corbière. Limites de la partie ouest : la
 rive du lac et le bord de la roselière (côté lac) depuis le canal de la
 Sicel, par la plage d’Estavayer-le-Lac jusqu’au chenal du Saut-de-laPucelle ; de là, une ligne droite jusqu’au chemin et celui-ci jusqu’à la
@@ -357,38 +322,21 @@ de là, la lisière de la forêt jusqu’au bord du lac. Limites de la partie es
 les bouées délimitant la place de tir de Forel jusqu’à la jetée de cette
 place de tir ; de là, le bord de la roselière jusqu’à la limite cantonale ;
 cette limite jusqu’au chemin de Chevroux ; ce chemin jusqu’aux
-bâtiments de la place de tir, puis la rive du lac jusqu’à la limite ouest de
-la place de tir.
-Sur la bande de terrain attenante à cette réserve et délimitée comme il
-suit, l’emploi de chiens de chasse est interdit, sauf celui de chiens de
-rouge pour la recherche du gibier blessé. Limites : le chemin depuis les
-maisons au Saut-de-la-Pucelle jusqu’au carrefour du chemin conduisant
-au bord du lac (pt 432) ; ce chemin, puis le bord du lac jusqu’aux
-bâtiments de la place de tir ; de là, le chemin jusqu’à la limite
-cantonale ; celle-ci jusqu’à la lisière sud-est de la forêt ; cette lisière
-jusqu’au ruisseau d’Autavaux et jusqu’au sentier près de La Corbière ;
-puis ce sentier jusqu’aux maisons du Saut-de-la-Pucelle.
-
-8
+bâtiments de la place de tir ; puis la rive du lac jusqu’à la limite ouest
+de la place de tir.
+7
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-30. La réserve des grèves de La Motte. Limites : la rive du lac et le bord
-de la roselière (côté lac) à l’est du port de petite batellerie de Delley
-jusqu’à la limite cantonale ; cette limite sur une longueur d’environ
-400 mètres jusqu’au chemin ; ce chemin, puis la route jusqu’à la route
-du Port ; cette route, puis son embranchement jusqu’à la STEP ; puis la
-limite est des installations portuaires jusqu’au bord du lac.
+30. …
 31. La réserve de La Mosse-d’en-Bas. Limites : depuis le carrefour de la
 route cantonale au Crêt, la route par Bremudens et Sur-le-Gendre
 jusqu’à Montborget et à la route cantonale ; cette route jusqu’au
 carrefour du Crêt.
 Art. 6
-
 Réserves ornithologiques
-
 La chasse de tout gibier à plume est interdite dans les réserves
 ornithologiques suivantes :
 32. La réserve ornithologique du Chablais–Praz–Guévaux. Limites : la
@@ -400,61 +348,138 @@ Morat–Sugiez ; cette dernière jusqu’au premier canal transversal du
 Chablais.
 33. …
 Art. 7
-
 Réserves partielles
-
 34. La réserve partielle du Cousimbert. Limites : depuis le carrefour de
-la route du Crau (Sur Martou, pt 1118), la route forestière de la
-division 9 jusqu’à son extrémité ; de là, une ligne droite jusqu’à la
-Lienne (pt 1077) ; de la ferme de la Lienne, une ligne droite jusqu’à la
-croix du sommet du Cousimbert ; de là, l’arête jusqu’au chalet de la
+la route du Crau (Sur Martou, pt 1118), la route forestière de la division
+9 jusqu’à son extrémité ; de là, une ligne droite jusqu’à la Lienne (pt
+1077) ; de la ferme de la Lienne, une ligne droite jusqu’à la croix du
+sommet du Cousimbert ; de là, l’arête jusqu’au chalet de la
 Brunisholzena ; puis une ligne droite jusqu’au chalet de Rigeli ; de là,
 le chemin par la Wusta ; puis la route jusqu’au Crau (pt 1322) ; de là, la
 route asphaltée jusqu’à Sur Martou (pt 1118).
-Dans cette réserve partielle, toute chasse est interdite du 1er novembre à
-la veille du jour de l’ouverture de la chasse d’automne. Les essais de
-chiens y sont également interdits.
+Dans cette réserve partielle, toute chasse est interdite du 1er novembre
+au 31 août, à l’exception de la chasse du sanglier. Dès le 1er novembre,
+pour la chasse du sanglier, seuls les chiens de pied tenus en laisse sont
+autorisés. Les chiens de rouge pour la recherche du gibier blessé sont
+autorisés. Les essais de chiens y sont interdits.
 35. La réserve partielle de Bounavaux. Limites : depuis le panneau de la
 réserve naturelle situé en amont du chalet de Coudré, le sentier jusqu’à
 la barrière du pâturage de Bounavaux ; puis une ligne droite jusqu’au
 rocher situé en dessus de la cascade ; de là, les arêtes passant par le
 sommet du Curtillet (pt 2013,6) et le col de Petsernetse jusqu’au
 sommet du Vanil-de-l’Ecri ; ensuite, la limite cantonale jusqu’au
+sommet du Vanil-Noir ; de là, la limite cantonale jusqu’à la Tête-del’Herbette (pt 2261) ; puis une ligne droite jusqu’au col de
+Bounavalette ; de là, l’arête jusqu’au sommet de Tsermon ; puis une
+8
+
+Zones protégées pour les animaux sauvages – O
+
+922.17
+
+ligne droite jusqu’au point 1822 ; de ce point, l’arête jusqu’au panneau
+de la réserve naturelle situé en amont du chalet de Coudré.
+Dans cette réserve partielle, la chasse des marmottes est interdite.
+36. …
+37. La réserve partielle de la vallée de la Trême. Limites : du chalet des
+Alpettes, le chemin pédestre par la croix des Alpettes, le chalet de la
+Queue-des-Alpettes et la cabane forestière dite du Poil-de-Chien ; puis
+une ligne droite par le chemin en terre et les chalets du Pâquierd’Amont et du Pâquier-d’Avau ; puis la route forestière jusqu’à l’abri
+d’Inson ; de là, le ruisseau d’Inson et la Trême jusqu’au confluent du
+ruisseau de Crève-Cœur (pt 950) ; ce ruisseau jusqu’à la route forestière
+de la rive droite de la Trême ; cette route jusqu’au chalet de la Chia ;
+puis le chemin pédestre de la crête jusqu’au chalet de Chalamala en
+passant par les Maulatreys ; de là, le chemin puis la route forestière par
+le Gros-Plané jusqu’au chalet Le Villard ; puis le ruisseau du Mormotey
+jusqu’au passage à gué de la Raisse ; puis la route par Rathvel jusqu’au
+téléski du Niremont ; ce téléski jusqu’à sa station supérieure ; puis le
+sentier par la croix du sommet du Niremont jusqu’au chalet des
+Prévondes ; de là, la route forestière jusqu’au chalet des Alpettes.
+Dans cette réserve partielle, la chasse du gibier à plumes est interdite.
+Toute chasse est interdite du 1er novembre au 31 août. Les essais de
+chiens y sont interdits.
+38. La réserve partielle du Höllbach. Limites : depuis le Parbock, la route
+par le pont couvert du Höllbach jusqu’au carrefour ; puis la route du
+Höllbach par Hölli et Luggeli et le chemin en direction du Fuchses
+Schwyberg ; puis la lisière de la forêt et le sentier par La Patta (pt 1616)
+jusqu’au chalet de l’Auta-Chia ; de là, le sentier jusqu’à la route
+forestière et celle-ci jusqu’à Gaussmattli (pt 1347) ; de là, le sentier
+jusqu’à la lisière de la forêt, puis la lisière et la route jusqu’au Parbock.
+Dans cette réserve partielle, seule la chasse du sanglier est autorisée.
+Seuls les chiens de rouge pour la recherche du gibier blessé et les
+chiens de pied tenus en laisse sont autorisés. Les essais de chiens y sont
+interdits.
+39. La réserve partielle du Canada. Limites : depuis la limite est de la
+zone touristique de Gletterens, le chemin jusqu’aux premières maisons
+de Portalban ; de là, la lisière de la forêt et une ligne droite jusqu’audessus de la falaise ; puis la lisière de la forêt jusqu’au-dessus de la
+zone touristique de Gletterens et la limite est de cette dernière.
+
 9
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-sommet du Vanil-Noir ; de là, la limite cantonale jusqu’à la Tête-del’Herbette (pt 2261) ; puis une ligne droite jusqu’au col de
-Bounavalette ; de là, l’arête jusqu’au sommet de Tsermon ; puis une
-ligne droite jusqu’au point 1822 ; de ce point, l’arête jusqu’au panneau
-de la réserve naturelle situé en amont du chalet de Coudré.
-Dans cette réserve partielle, la chasse des marmottes est interdite.
-36. La réserve partielle de Torny-le-Grand–Chénens. Limites : depuis
-Lentigny, la route par Corserey, Torny-le-Grand, la station de mesures
-radio à Châtonnaye, Villarimboud, jusqu’au passage sous voie de
-Macconnens ; de là, la voie ferrée jusqu’au passage sous voie de
-Cottens, la route Cottens–Lentigny.
-Dans cette réserve partielle, seule la chasse du chevreuil est autorisée,
-de même que la chasse du sanglier et du renard durant la chasse du
-chevreuil seulement. Les essais de chiens y sont interdits.
-37. La réserve partielle de la vallée de la Trême. Limites : du chalet des
-Alpettes, le chemin pédestre par la croix des Alpettes, le chalet de la
-Queue-des-Alpettes et la cabane forestière dite du Poil-de-chien, puis
-une ligne droite par le chemin en terre et les chalets du Pâquierd’Amont et du Pâquier-d’Avau, puis la route forestière jusqu’à l’abri
-d’Inson ; de là, le ruisseau d’Inson et la Trême jusqu’au confluent du
-ruisseau de Crève-Cœur (pt 950), ce ruisseau jusqu’à la route forestière
-de la rive droite de la Trême, cette route jusqu’au chalet de la Chia, puis
-le chemin pédestre de la crête jusqu’au chalet de Chalamala en passant
-par les Maulatreys ; de là, le chemin puis la route forestière par GrosPlané jusqu’au chalet Le Villard, puis le ruisseau du Mormotey
-jusqu’au passage à gué de la Raisse, puis la route par Rathvel jusqu’au
-téléski du Niremont ; ce téléski jusqu’à sa station supérieure, puis le
-sentier par la croix du sommet du Niremont jusqu’au chalet des
-Prévondes ; de là, la route forestière jusqu’au chalet des Alpettes.
-Dans cette réserve partielle, seule la chasse du chevreuil et celle du cerf
-sont autorisées, de même que la chasse du sanglier et du renard durant
-la chasse du chevreuil seulement. Les essais de chiens y sont interdits.
+Dans cette réserve partielle, seule la chasse du sanglier est autorisée
+selon les conditions mentionnées à l’article 15 de l’ordonnance du 22
+mai 2012 sur l’exercice de la chasse en 2012, 2013 et 2014.
+L’emploi de chiens de chasse est interdit, sauf celui de chiens de rouge
+pour la recherche du gibier blessé. Les essais de chiens y sont interdits.
+40. La réserve partielle de Châbles–Estavayer-le-Lac. Limites : la route
+cantonale Cheyres–Estavayer-le-Lac depuis Le Moulin (Cheyres)
+jusqu’au sentier conduisant à l’église de Font ; ce sentier, la lisière de la
+forêt jusqu’à la voie ferrée et celle-ci jusqu’au-dessus de la STEP ; de
+là, la lisière de la forêt jusqu’au Ruz-des-Vua et à la route goudronnée ;
+cette route jusqu’aux dernières maisons de vacances à l’ouest de la
+plage d’Estavayer-le-Lac ; de là, la rive du lac jusqu’au ruisseau de
+Coppet, à Font ; de là, la piste cyclable jusqu’au passage sous voie des
+CFF ; ensuite, de là, la voie CFF faisant limite jusqu’au passage à
+niveau au lieu dit Vers-le-Moulin (Cheyres) ; ensuite, la route jusqu’à la
+route cantonale.
+Dans cette réserve partielle, seule la chasse du sanglier est autorisée
+selon les conditions mentionnées à l’article 15 de l’ordonnance du 22
+mai 2012 sur l’exercice de la chasse en 2012, 2013 et 2014.
+L’emploi de chiens de chasse est interdit, sauf celui de chiens de rouge
+pour la recherche du gibier blessé et de chiens de pied tenus en laisse
+entre 9 et 16 heures les jours de chasse. En dehors de ces périodes, les
+chiens de pied ne peuvent pas pénétrer dans la réserve. Les essais de
+chiens y sont interdits.
+41. La réserve partielle des grèves de La Corbière. Limites : le chemin
+depuis les maisons au Saut-de-la-Pucelle jusqu’au carrefour du chemin
+conduisant au bord du lac (pt 432) ; ce chemin, puis le bord du lac
+jusqu’aux bâtiments de la place de tir ; de là, le chemin jusqu’à la limite
+cantonale ; celle-ci jusqu’à la lisière sud-est de la forêt ; cette lisière
+jusqu’au ruisseau d’Autavaux et jusqu’au sentier près de La Corbière ;
+puis ce sentier jusqu’aux maisons du Saut-de-la-Pucelle.
+Dans cette réserve partielle, seule la chasse du sanglier est autorisée
+selon les conditions mentionnées à l’article 15 de l’ordonnance du 22
+mai 2012 sur l’exercice de la chasse en 2012, 2013 et 2014.
+L’emploi de chiens de chasse est interdit, sauf celui de chiens de rouge
+pour la recherche du gibier blessé et de chiens de pied tenus en laisse
+entre 9 et 16 heures les jours de chasse. En dehors de ces périodes, les
+chiens de pied ne peuvent pas pénétrer dans la réserve. Les essais de
+chiens y sont interdits.
+
+10
+
+Zones protégées pour les animaux sauvages – O
+
+922.17
+
+42. La réserve partielle des grèves de La Motte. Limites : la rive du lac et
+le bord de la roselière (côté lac) à l’est du port de petite batellerie de
+Delley jusqu’à la limite cantonale ; cette limite sur une longueur
+d’environ 400 mètres jusqu’au chemin ; ce chemin, puis la route
+jusqu’à la route du Port ; cette route, puis son embranchement jusqu’à
+la STEP ; puis la limite est des installations portuaires jusqu’au bord du
+lac.
+Dans cette réserve partielle, seule la chasse du sanglier est autorisée
+selon les conditions mentionnées à l’article 15 de l’ordonnance du 22
+mai 2012 sur l’exercice de la chasse en 2012, 2013 et 2014.
+L’emploi de chiens de chasse est interdit, sauf celui de chiens de rouge
+pour la recherche du gibier blessé et de chiens de pied tenus en laisse
+entre 9 et 16 heures les jours de chasse. En dehors de ces périodes, les
+chiens de pied ne peuvent pas pénétrer dans la réserve. Les essais de
+chiens y sont interdits.
 Art. 8
 Carte topographique
 1 Les zones protégées mentionnées dans la présente ordonnance figurent sur
@@ -462,14 +487,9 @@ la carte de chasse du canton de Fribourg éditée par le Service des forêts et
 de la faune.
 2 En cas de divergence, le texte de la présente ordonnance fait foi.
 3 La carte topographique de chasse est vendue au prix de 25 francs auprès
+
 des préfectures et du Service des forêts et de la faune.
-10
-
-Zones protégées pour les animaux sauvages – O
-
 Art. 9
-
-922.17
 
 Contraventions
 
@@ -488,6 +508,13 @@ Exécution et entrée en vigueur
 1 La Direction des institutions, de l’agriculture et des forêts est chargée de
 
 l’exécution de la présente ordonnance.
+
 2 Cette ordonnance entre en vigueur le 1er juin 2003.
 
 11
+
+Zones protégées pour les animaux sauvages – O
+
+922.17
+
+12
