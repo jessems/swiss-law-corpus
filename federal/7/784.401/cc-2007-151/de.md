@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20110101-de-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20120801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20120801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 9. März 2007 (Stand am 1. Januar 2011)
+vom 9. März 2007 (Stand am 1. August 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 20061 über Radio und Fernsehen
@@ -30,8 +30,8 @@ Angebote von geringer publizistischer Tragweite
 
 1 Angebote von geringer publizistischer Tragweite sind Angebote, die von weniger
 
-als 1 000 Geräten gleichzeitig in einer dem Stand der Technik entsprechenden
-Qualität empfangen werden können.
+als 1000 Geräten gleichzeitig in einer dem Stand der Technik entsprechenden Qualität
+empfangen werden können.
 2 Angebote von geringer publizistischer Tragweite sind zudem Angebote, welche:
 
 a.
@@ -116,24 +116,27 @@ programmliche Zusammenarbeit mit Dritten;
 
 j.
 
-Personalbestand.
+Personalbestand;
 
+k.4 Zeitpunkt der Aufnahme der Programmveranstaltung.
 2 Für die Veranstaltung eines Programms von einer Dauer von höchstens 30 Tagen
 
 beschränkt sich die Meldepflicht auf die Angaben nach Absatz 1 Buchstaben a–e.
 3 Das BAKOM kann die gemeldeten Angaben veröffentlichen.
 4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion (UVEK)4 regelt, welche Änderungen von meldepflichtigen Sachverhalten dem
+tion (UVEK)5 regelt, welche Änderungen von meldepflichtigen Sachverhalten dem
 BAKOM innert welcher Frist gemeldet werden müssen.
 
 3
 4
+5
 
 2
 
 Ausdruck gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 (AS 2010 965). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
 Ausdruck gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 (AS 2010 965). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
@@ -218,16 +221,16 @@ Ihr jährlicher Betriebsaufwand beträgt mehr als 200 000 Franken.
 
 c.
 
-Sie strahlen kein Programm mit geringer Sendetätigkeit aus.5
+Sie strahlen kein Programm mit geringer Sendetätigkeit aus.6
 
 2 Die Veranstalter nach Absatz 1 berichten in ihrem Jahresbericht über die geleistete
 
 Filmförderung. Das BAKOM verfügt nach Rücksprache mit dem Bundesamt für
 Kultur die Höhe einer allfälligen Filmförderungsabgabe. Dabei werden sämtliche im
 Berichtsjahr geleisteten Ausgaben für den Ankauf, die Produktion oder die Koproduktion von schweizerischen Spiel-, Dokumentar- oder Animationsfilmen angerechnet.
-3 Die Verwendung der Filmförderungsabgabe richtet sich nach Artikel 15 Absätze 2
+3 Die Verwendung der Filmförderungsabgabe richtet sich nach Artikel 15 Absatz 2
 
-und 3 des Filmgesetzes vom 14. Dezember 20016.
+und 3 des Filmgesetzes vom 14. Dezember 20017.
 Art. 7
 
 Behindertengerechte Aufbereitung von Fernsehsendungen
@@ -243,10 +246,9 @@ Absatz 4 RTVG in Zusammenarbeit mit der SRG ausstrahlen.
 2 Die SRG muss täglich in jeder Amtssprache mindestens eine Informationssendung
 
 ausstrahlen, die in Gebärdensprache aufbereitet ist.
-3 Die SRG muss monatlich in jeder Amtssprache mindestens zwei Filme ausstrahlen,
+3 Die SRG muss pro Jahr in jeder Sprachregion mindestens 24 Fernsehsendungen
 
-die mit Audio-Beschreibung für Sehbehinderte aufbereitet sind. Davon ist die Hälfte
-für Schweizer Filme vorzusehen.
+ausstrahlen, die mit Audio-Beschreibung für Sehbehinderte aufbereitet sind.8
 4 Der Bereich der zu untertitelnden Inhalte und der Umfang der weiteren von der SRG
 
 zu erbringenden Leistungen sowie der Zeitplan für die Umsetzung werden in einer
@@ -254,14 +256,16 @@ Vereinbarung zwischen der SRG und den betroffenen Behindertenverbänden festgele
 Vereinbarung zustande oder wird sie aufgelöst, so legt das UVEK die von der SRG zu
 erbringenden Leistungen fest.
 
-5
 6
+7
+8
 
 4
 
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 (AS 2010 965).
 SR 443.1
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
 
 Radio- und Fernsehverordnung
 
@@ -283,9 +287,9 @@ ihr Programm nicht in Zusammenarbeit mit der SRG ausstrahlen, müssen den Hörod
 
 BAKOM befreit die Fernsehveranstalter von der Pflicht zur behindertengerechten Aufbereitung, wenn ihr jährlicher Betriebsaufwand weniger als 200 000
 Franken beträgt, wenn ihr Programm für die behindertengerechte Aufbereitung nicht
-geeignet ist oder wenn sie ein Programm mit geringer Sendetätigkeit ausstrahlen.7
+geeignet ist oder wenn sie ein Programm mit geringer Sendetätigkeit ausstrahlen.9
 
-Art. 98
+Art. 910
 
 Verbreitungspflichten
 
@@ -299,7 +303,7 @@ dringliche polizeiliche Bekanntmachungen;
 b.
 
 die folgenden Bekanntmachungen im Sinne der Alarmierungsverordnung
-vom 18. August 20109 (AV):
+vom 18. August 201011 (AV):
 1. behördliche Alarmierungen mit den dazugehörenden Verhaltensanweisungen sowie die Aufhebung des Alarms und die Lockerung oder Aufhebung der Verhaltensanweisungen,
 2. behördliche Warnungen vor Naturgefahren und Erdbebenmeldungen der
 Stufen 4 und 5 sowie entsprechende Entwarnungen,
@@ -308,9 +312,9 @@ Stufen 4 und 5 sowie entsprechende Entwarnungen,
 
 2 Die Verbreitung erfolgt auf Anordnung:
 
-7
-8
 9
+10
+11
 
 a.
 
@@ -424,12 +428,14 @@ Erkennbarkeit der Werbung
 
 beziehungsweise optisches Erkennungssignal getrennt sein. Im Fernsehen ist dabei
 der Begriff «Werbung» zu verwenden.
-1bis Wird im Fernsehen ein Werbespot bis 10 Sekunden Länge nach Artikel 18 Absatz 1 einzeln ausgestrahlt, so kann ausnahmsweise auf ein Erkennungssignal verzichtet werden, wenn der Werbespot durchgehend und deutlich erkennbar mit dem Begriff
-«Werbung» gekennzeichnet ist.10
+1bis Wird im Fernsehen ein Werbespot bis 10 Sekunden Länge nach Artikel 18
+Absatz 1 einzeln ausgestrahlt, so kann ausnahmsweise auf ein Erkennungssignal
+verzichtet werden, wenn der Werbespot durchgehend und deutlich erkennbar mit dem
+Begriff «Werbung» gekennzeichnet ist.12
 2 In sich geschlossene Werbesendungen im Fernsehen, die länger als 60 Sekunden
 
 dauern, müssen durchgehend und deutlich erkennbar mit dem Begriff «Werbung»
-gekennzeichnet sein.11
+gekennzeichnet sein.13
 3 In sich geschlossene Werbesendungen am Radio, die nicht eindeutig als solche
 
 erkennbar sind, dürfen nicht länger als 60 Sekunden dauern.
@@ -448,8 +454,8 @@ Werbung auf geteiltem Bildschirm
 
 Teil des Bildschirms eingefügt werden, sofern:
 
-10
-11
+12
+13
 
 a.
 
@@ -507,7 +513,8 @@ Eintritt in das kommerzielle Umfeld bestätigen.
 c.
 
 Die der Bestätigung unmittelbar folgende Oberfläche darf keine Werbung für
-Produkte oder Dienstleistungen enthalten, für welche nach Artikel 10 Absätze 1 und 2 RTVG ein Werbeverbot besteht.
+Produkte oder Dienstleistungen enthalten, für welche nach Artikel 10
+Absätze 1 und 2 RTVG ein Werbeverbot besteht.
 
 2 Wird das Signet, das in das interaktive Werbeumfeld führt, im redaktionellen Teil
 
@@ -615,7 +622,7 @@ Behörde.
 9
 
 784.401
-Art. 1812
+Art. 1814
 
 Fernmeldeverkehr
 
@@ -656,7 +663,7 @@ bung nur zwischen diesen Teilen zulässig.
 
 sehprogramme, die nicht im Ausland empfangen werden können, gelten keine Einschränkungen bei der Einfügung der Werbung mit Ausnahme der Einschränkung
 nach Absatz 3.
-Art. 1913
+Art. 1915
 
 Dauer der Werbung
 (Art. 11 Abs. 2 RTVG)
@@ -668,7 +675,7 @@ zwölf Minuten innerhalb einer natürlichen vollen Stunde beanspruchen.
 
 sehprogramme, die nicht im Ausland empfangen werden können, gelten keine
 Einschränkungen bezüglich der Werbedauer.
-Art. 2014
+Art. 2016
 
 Sponsornennung
 (Art. 12 Abs. 2 und 3 sowie 13 Abs. 4 RTVG)
@@ -677,9 +684,9 @@ Sponsornennung
 
 dere der Name, das Firmenemblem oder ein anderes Symbol, Produkte und Dienstleistungen des Sponsors verwendet werden.
 
-12
-13
 14
+15
+16
 
 10
 
@@ -704,7 +711,7 @@ dung herstellen.
 
 Sponsoringverhältnis erinnert werden (Insert). Pro zehn Minuten Sendezeit ist ein
 Insert pro Sponsor zulässig. In Kindersendungen sind Inserts unzulässig.
-Art. 2115
+Art. 2117
 
 Produkteplatzierung
 (Art. 9 Abs. 1, 12 Abs. 3 und 13 Abs. 4 RTVG)
@@ -745,7 +752,7 @@ in den Programmen der SRG
 
 unterbrochen werden:
 
-15
+17
 
 a.
 
@@ -769,12 +776,12 @@ Fernmeldeverkehr
 
 zwischen 18 und 23 Uhr: für jeden programmierten Zeitraum von mindestens 90 Minuten einmal,
 während des übrigen Tages: für jeden programmierten Zeitraum von
-mindestens 30 Minuten einmal.16
+mindestens 30 Minuten einmal.18
 
-1bis Nicht mit Werbung unterbrochen werden dürfen Kindersendungen und Übertragungen von Gottesdiensten.17
+1bis Nicht mit Werbung unterbrochen werden dürfen Kindersendungen und Übertragungen von Gottesdiensten.19
 2 In den Fernsehprogrammen der SRG dürfen:
 
-a.18 Werbespots und länger dauernde Werbeformen zusammen höchstens
+a.20 Werbespots und länger dauernde Werbeformen zusammen höchstens
 15 Prozent der täglichen Sendezeit betragen;
 b.
 
@@ -803,7 +810,7 @@ verpflichtet, auf den Anlass im Programm hinzuweisen und dafür mit Vorteilen vo
 Ort und ähnlichen Leistungen entschädigt wird.
 7 Sponsornennungen in den Radioprogrammen der SRG dürfen nur Elemente ent-
 
-halten, die der Identifizierung des Sponsors dienen.19
+halten, die der Identifizierung des Sponsors dienen.21
 Art. 23
 
 Werbung und Sponsoring im übrigen publizistischen Angebot
@@ -812,10 +819,10 @@ der SRG
 
 Im Übrigen publizistischen Angebot der SRG, das neben den Radio- und Fernsehprogrammen zur Erfüllung des Programmauftrags notwendig ist und aus den Empfangsgebühren finanziert wird (Art. 25 Abs. 3 Bst. b RTVG), sind Werbung und
 Sponsoring unzulässig, mit folgenden Ausnahmen:
-16
-17
 18
 19
+20
+21
 
 12
 
@@ -1015,12 +1022,15 @@ die Erfüllung der Anforderungen nach Artikel 7 RTVG sowie der gesetzlichen Pfli
 4 Das BAKOM kann jene Angaben aus den Jahresberichten veröffentlichen, welche
 
 in den Absätzen 2 und 3 ausdrücklich erwähnt sind.
-5 Eine Jahresrechnung einzureichen haben alle konzessionierten Veranstalter.
-6 Die Jahresrechnung enthält die Bilanz und die Erfolgsrechnung nach besonderem
+5 Alle
 
-Kontenplan sowie den Bericht der Revisionsstelle. Das UVEK kann Vorschriften für
-die Rechnungslegung sowie für die getrennte Buchführung nach Artikel 41 Absatz 2
-RTVG erlassen.
+konzessionierten Veranstalter haben eine Jahresrechnung, bestehend aus
+Erfolgsrechnung, Bilanz und Anhang, sowie den Bericht der Revisionsstelle einzureichen. Das UVEK kann Vorschriften für die Rechnungslegung sowie für die
+getrennte Buchführung nach Artikel 41 Absatz 2 RTVG erlassen.22
+
+6 Die Erfolgsrechnung und die Bilanz sind nach besonderem Kontenplan zu erstel-
+
+len.23
 7 Jahresbericht und Jahresrechnung müssen bis Ende April des Folgejahres beim
 
 BAKOM eingereicht werden.
@@ -1045,7 +1055,11 @@ Organisation
 
 Das BAKOM stellt die Erhebung und Bearbeitung der Daten und die weiteren
 statistischen Arbeiten sicher, die für die Erstellung der Statistik nach Artikel 19
-Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten in
+22
+23
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
 
 15
 
@@ -1053,7 +1067,8 @@ Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten
 
 Fernmeldeverkehr
 
-Anwendung der Verordnung vom 30. Juni 199320 über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten in
+Anwendung der Verordnung vom 30. Juni 199324 über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
 Art. 30
 
 Beschaffung der Daten
@@ -1103,11 +1118,12 @@ sind. Es kann sie durch ein Abrufverfahren zugänglich machen.
 2 Die Ergebnisse nach Absatz 1 müssen eine Form aufweisen, welche jede Identifizie-
 
 rung einer natürlichen oder juristischen Person ausschliesst, es sei denn, die bearbeiteten Daten seien vom BAKOM oder von der betroffenen Person selbst der Öffentlichkeit zugänglich gemacht worden oder die Person stimme der Veröffentlichung zu.
-3 Die Verwendung oder die Reproduktion von statistischen Ergebnissen nach Ab-
+3 Die
 
-satz 1 ist unter Quellenangabe gestattet. Das BAKOM kann Ausnahmen vorsehen.
+Verwendung oder die Reproduktion von statistischen Ergebnissen nach
+Absatz 1 ist unter Quellenangabe gestattet. Das BAKOM kann Ausnahmen vorsehen.
 
-20
+24
 
 16
 
@@ -1162,13 +1178,13 @@ betrauen.
 
 Fernmeldeverkehr
 
-2. Kapitel: Schweizerische Radio- und Fernsehgesellschaft
+2. Kapitel: Leistungsvereinbarung über das Auslandangebot der SRG25
 Art. 35
 (Art. 28 Abs. 1 RTVG)
 
 Die Vereinbarung zwischen dem Bundesrat und der SRG über das publizistische
-Angebot für das Ausland wird in Form einer Leistungsvereinbarung für jeweils
-fünf Jahre abgeschlossen.
+Angebot für das Ausland wird in Form einer Leistungsvereinbarung für jeweils vier
+Jahre abgeschlossen.
 
 3. Kapitel: Andere Veranstalter mit Leistungsauftrag
 Art. 36
@@ -1190,7 +1206,7 @@ einschliesslich Hinweisen auf Medienpartnerschaften im Sinne von Artikel 22 Absa
 in einem Versorgungsgebiet mit weniger als 75 000 Einwohnern und Einwohnerinnen
 ab 15 Jahren einen besonderen Beitrag zur Ausbildung von Medienschaffenden
 leisten.
-Art. 3721
+Art. 3726
 
 Verbreitung von Radioprogrammen ausserhalb
 des Versorgungsgebiets
@@ -1198,6 +1214,12 @@ des Versorgungsgebiets
 
 Drahtlos-terrestrisch verbreitete Radioprogramme von Veranstaltern mit einer Konzession mit Gebührenanteil können auch ausserhalb ihres Versorgungsgebiets wie
 folgt verbreitet werden:
+
+25
+26
+
+18
+
 a.
 
 in digitaler Technik drahtlos-terrestrisch;
@@ -1210,23 +1232,20 @@ c.
 
 über Satelliten.
 
-Art. 3822
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
+
+Radio- und Fernsehverordnung
+
+Art. 3827
+
+784.401
 
 Versorgungsgebiete
 (Art. 39 Abs. 1 RTVG)
 
 Die Anzahl und die Ausdehnung der Versorgungsgebiete, in denen Konzessionen
 erteilt werden, sowie die Verbreitungsart sind festgelegt:
-21
-22
-
-18
-
-Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3555).
-
-Radio- und Fernsehverordnung
-
 a.
 
 in Anhang 1 für Radioveranstalter;
@@ -1237,17 +1256,14 @@ in Anhang 2 für Fernsehveranstalter.
 
 Art. 39
 
-784.401
-
 Festlegung des Gebührenanteils
 (Art. 40 RTVG)
 
-1 Der jährliche Gebührenanteil eines Veranstalters darf höchstens 50 Prozent seines
+1 Der jährliche Gebührenanteil der Fernsehveranstalter und der Veranstalter von
 
-Betriebsaufwands ausmachen. Für Fernsehveranstalter, in deren Versorgungsgebiet
-die Erfüllung des Leistungsauftrags mit einem besonders hohen Aufwand verbunden
-ist, sowie für Veranstalter von komplementären nicht gewinnorientierten Radioprogrammen kann dieser Wert höchstens 70 Prozent betragen. Der für einen Veranstalter
-verbindliche Höchstwert wird in der Konzession festgehalten.23
+komplementären nicht gewinnorientierten Radioprogrammen entspricht höchstens
+70 Prozent ihres Betriebsaufwands. Für die übrigen Radioveranstalter entspricht
+dieser Wert höchstens 50 Prozent.28
 2 Das UVEK überprüft die Gebührenanteile der Veranstalter in der Regel nach fünf
 
 Jahren und legt sie gegebenenfalls neu fest.
@@ -1262,19 +1278,24 @@ teile nach Artikel 40 Absatz 1 RTVG wird auf einem Konto in der Bilanz des Bunde
 ausgewiesen.
 2 Die Verzinsung richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung
 
-vom 5. April 200624.
+vom 5. April 200629.
 3 Das BAKOM veröffentlicht den Ertrag und die Verwendung der Gebührenanteile
 
 nach Absatz 1.
 4 Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanz-
 
-kontrollgesetz vom 28. Juni 196725 wahr.
+kontrollgesetz vom 28. Juni 196730 wahr.
 Art. 41
 
 Pflichten des Konzessionärs
 (Art. 41 Abs. 1 RTVG)
 
 1 Programmveranstalter mit einer Konzession mit Gebührenanteil müssen erstellen:
+
+27
+28
+29
+30
 
 a.
 
@@ -1288,17 +1309,9 @@ c.
 
 ein Leitbild, welches die Vorkehrungen zur Erfüllung des Leistungsauftrags
 beschreibt.
-
-2 Das UVEK kann in der Konzession weitere Pflichten festlegen, die der Wahrung der
-
-Meinungs- und Angebotsvielfalt, dem Schutz der redaktionellen Unabhängigkeit oder
-der Sicherstellung der Erfüllung des Leistungsauftrags dienen. Namentlich kann es
-23
-24
-25
-
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
-(AS 2010 965).
+Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007, in Kraft seit
+1. Aug. 2007 (AS 2007 3555).
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
 SR 611.01
 SR 614.0
 
@@ -1308,6 +1321,10 @@ SR 614.0
 
 Fernmeldeverkehr
 
+2 Das UVEK kann in der Konzession weitere Pflichten festlegen, die der Wahrung der
+
+Meinungs- und Angebotsvielfalt, dem Schutz der redaktionellen Unabhängigkeit oder
+der Sicherstellung der Erfüllung des Leistungsauftrags dienen. Namentlich kann es
 die Einrichtung einer beratenden Programmkommission oder in Gebieten mit nur
 einem Veranstalter mit Gebührenanteil eine repräsentative Trägerschaft verlangen.
 3
@@ -1363,7 +1380,14 @@ Gelegenheit, zu den Äusserungen der interessierten Kreise Stellung zu nehmen.
 
 ausserordentliche Veränderungen ein, so kann die Konzessionsbehörde das Verfahren
 anpassen, sistieren oder abbrechen.
-Art. 4426
+
+20
+
+Radio- und Fernsehverordnung
+
+Art. 4431
+
+784.401
 
 Konzessionen für Programme von kurzer Dauer
 (Art. 45 Abs. 2 RTVG)
@@ -1371,17 +1395,6 @@ Konzessionen für Programme von kurzer Dauer
 1 Das BAKOM kann Konzessionen für die Veranstaltung von lokalen oder regionalen
 
 Programmen von kurzer Dauer erteilen, die drahtlos-terrestrisch verbreitet werden.
-26
-
-20
-
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
-(AS 2010 965).
-
-Radio- und Fernsehverordnung
-
-784.401
-
 Ein Programm darf an höchstens 30 Tagen innerhalb eines Zeitraums von höchstens
 60 Tagen verbreitet werden.
 2 Ein Veranstalter erhält pro Kalenderjahr höchstens eine solche Konzession.
@@ -1418,6 +1431,8 @@ Verbreitungspflicht für gekoppelte Dienste
 sind damit auch die folgenden vom Veranstalter angebotenen gekoppelten Dienste zu
 verbreiten:
 
+31
+
 a.
 
 schmalbandige Datenübertragung in Schrift und Bild;
@@ -1430,7 +1445,15 @@ c.
 
 Steuersignal für die analoge oder digitale Aufnahmemöglichkeit;
 
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
+(AS 2010 965).
+
+21
+
+784.401
 d.
+
+Fernmeldeverkehr
 
 Dienste für Sinnesbehinderte im Sinne der Artikel 7 Absatz 3 und 24 Absatz 3
 RTVG;
@@ -1446,12 +1469,6 @@ Dolby Digital;
 g.
 
 Informationen für den elektronischen Programmführer.
-
-21
-
-784.401
-
-Fernmeldeverkehr
 
 2 Verbreitet eine Fernmeldedienstanbieterin ein nicht zugangsberechtigtes Programm,
 
@@ -1471,7 +1488,7 @@ Fernsehprogrammen
 1 Der Bundesrat erlässt Richtlinien für die Nutzung von Funkfrequenzen, welche nach
 
 dem nationalen Frequenzzuweisungsplan (Art. 25 Fernmeldegesetz vom 30. April
-199727) ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen
+199732) ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen
 vorgesehen sind, und für die Erteilung von Funkkonzessionen für solche Frequenzen.
 2 Vor dem Erlass der Richtlinien werden die Eidgenössische Kommunikationskom-
 
@@ -1490,6 +1507,11 @@ Kostenorientierte Entschädigung der Verbreitung
 
 nach Artikel 55 Absatz 2 RTVG gelten die Kosten der Fernmeldedienstanbieterin, die
 in einem ursächlichen Zusammenhang mit der Verbreitung des betreffenden Programms stehen (relevante Kosten). Diese umfassen:
+
+32
+
+22
+
 a.
 
 die Zusatzkosten der vom Veranstalter in Anspruch genommenen Teile der
@@ -1499,14 +1521,15 @@ b.
 
 einen verhältnismässigen Anteil an den gemeinsamen Kosten und den Gemeinkosten.
 
+SR 784.10
+
+Radio- und Fernsehverordnung
+
+784.401
+
 2 Die Festlegung der Kosten nach Absatz 1 muss nach folgenden Grundsätzen gesche-
 
 hen:
-
-27
-
-22
-
 a.
 
 Die Kosten entsprechen den Aufwendungen und Investitionen einer effizienten Anbieterin.
@@ -1514,12 +1537,6 @@ Die Kosten entsprechen den Aufwendungen und Investitionen einer effizienten Anbi
 b.
 
 Die Anlagen werden an Hand von Buchwerten bewertet.
-
-SR 784.10
-
-Radio- und Fernsehverordnung
-
-784.401
 
 c.
 
@@ -1558,21 +1575,16 @@ Anrecht auf einen Beitrag hat und welche Leistungen als Aufwand anrechenbar sind
 3 Der verfügbare Kredit wird im Verhältnis zum Aufwand je versorgte Person auf die
 
 beitragsberechtigten Veranstalter aufgeteilt. Grundlage für die Berechnung bildet der
-Betriebsaufwand für die Verbreitung und die Signalzuführung des Vorjahrs.28
+Betriebsaufwand für die Verbreitung und die Signalzuführung des Vorjahrs.33
 3bis Ein Beitrag darf höchstens ein Viertel dieses Betriebsaufwands ausmachen. Wird
 aufgrund dieser Einschränkung nicht der ganze Kredit ausgeschöpft, so wird die
 verbleibende Summe nach dem Grundsatz von Absatz 3 auf diejenigen beitragsberechtigten Veranstalter aufgeteilt, deren Betriebsaufwand noch nicht zu einem
-Viertel gedeckt ist.29
+Viertel gedeckt ist.34
 4 Steht einem Veranstalter ein Beitrag zu, so legt das BAKOM diesen jährlich in einer
 
 Verfügung fest. Liefert der Veranstalter die erforderlichen Angaben im Rahmen der
-jährlichen Berichterstattung nicht fristgemäss (Art. 27 Abs. 7) oder nicht vollständig,
-so dass die Angaben bei der Berechnung der Beiträge nach Absatz 3 nicht berücksichtigt werden können, so hat der Veranstalter für das betreffende Jahr kein Anrecht auf
-einen Beitrag.
-5 In den ersten beiden Betriebsjahren eines Veranstalters bildet dessen budgetierter
-
-Aufwand für das Beitragsjahr, hochgerechnet auf ein ganzes Jahr, die Berechnungs28
-29
+33
+34
 
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 (AS 2010 965).
@@ -1585,13 +1597,18 @@ Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 
 Fernmeldeverkehr
 
-grundlage. Erweist sich ein ausbezahlter Beitrag auf Grund des tatsächlichen Aufwands als zu hoch oder zu niedrig, so wird eine Rückvergütung oder ein im Rahmen
+jährlichen Berichterstattung nicht fristgemäss (Art. 27 Abs. 7) oder nicht vollständig,
+so dass die Angaben bei der Berechnung der Beiträge nach Absatz 3 nicht berücksichtigt werden können, so hat der Veranstalter für das betreffende Jahr kein Anrecht auf
+einen Beitrag.
+5 In den ersten beiden Betriebsjahren eines Veranstalters bildet dessen budgetierter
+
+Aufwand für das Beitragsjahr, hochgerechnet auf ein ganzes Jahr, die Berechnungsgrundlage. Erweist sich ein ausbezahlter Beitrag auf Grund des tatsächlichen Aufwands als zu hoch oder zu niedrig, so wird eine Rückvergütung oder ein im Rahmen
 der verfügbaren Kredite liegender Nachbezug verfügt.
 
 3. Abschnitt: Investitionsbeiträge für neue Technologien
 Art. 50
 
-Förderungswürdige Übertragungstechnologien 30
+Förderungswürdige Übertragungstechnologien 35
 (Art. 58 RTVG)
 
 1 Investitionsbeiträge
@@ -1612,7 +1629,7 @@ für die Verbreitungstechnologie sowie die Art der Finanzierung des Programms.
 4 Beiträge an Investitionen für eine bestimmte neue Übertragungsart können einem
 
 Veranstalter während höchstens zehn Jahren ausgerichtet werden.
-Art. 5131
+Art. 5136
 
 Art und Bemessung der Beiträge
 (Art. 58 RTVG)
@@ -1620,6 +1637,12 @@ Art und Bemessung der Beiträge
 1 Auf Gesuch hin können einem Veranstalter Beiträge im Umfang von 75 Prozent
 
 seiner Aufwendungen ausgerichtet werden für:
+
+35
+36
+
+24
+
 a.
 
 Investitionen oder Abschreibungen von Investitionen in ein Sendernetz, das
@@ -1630,20 +1653,6 @@ b.
 die finanzielle Beteiligung an den Investitionen in ein Sendernetz, das ein
 Dritter errichtet oder betreibt;
 
-c.
-
-Abschreibungen, die ihm von einem Dritten überwälzt werden, der ein Sendernetz errichtet oder betreibt.
-
-2 Reicht der verfügbare Kredit des BAKOM nicht aus, um die Ansprüche aller
-
-beitragsberechtigten Veranstalter zu befriedigen, so werden die Beiträge an alle
-Veranstalter im betreffenden Jahr im gleichen Verhältnis gekürzt.
-
-30
-31
-
-24
-
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 (AS 2010 965).
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
@@ -1651,8 +1660,16 @@ Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 
 Radio- und Fernsehverordnung
 
+c.
+
 784.401
 
+Abschreibungen, die ihm von einem Dritten überwälzt werden, der ein Sendernetz errichtet oder betreibt.
+
+2 Reicht der verfügbare Kredit des BAKOM nicht aus, um die Ansprüche aller
+
+beitragsberechtigten Veranstalter zu befriedigen, so werden die Beiträge an alle
+Veranstalter im betreffenden Jahr im gleichen Verhältnis gekürzt.
 3 Eine Verfügung für Beiträge an Abschreibungen erstreckt sich in der Regel auf fünf
 
 Jahre. Die Auszahlung dieser Beiträge erfolgt in jährlichen Teilzahlungen entsprechend den in der Verfügung anerkannten Abschreibungsraten, solange die Voraussetzungen nach Artikel 50 Absätze 2–4 erfüllt sind und die Sendeanlagen im Sinne
@@ -1660,7 +1677,7 @@ des Unterstützungszwecks betrieben werden.
 4 Verfügungen für Beiträge an Investitionen berücksichtigen den Zeitplan und die
 
 Realisierung des Aufbaus des Sendernetzes.
-5 Das Subventionsgesetz vom 5. Oktober 199032 ist anwendbar.
+5 Das Subventionsgesetz vom 5. Oktober 199037 ist anwendbar.
 
 3. Kapitel: Verbreitung über Leitungen
 Art. 52
@@ -1705,12 +1722,17 @@ Höchstzahl der zugangsberechtigten Programme
 
 Die Höchstzahl der nach den Artikeln 59 und 60 RTVG in einem bestimmten Gebiet
 unentgeltlich über Leitungen zu verbreitenden Programme beträgt:
-
-32
-
 a.
+37
 
 für die analoge Verbreitung von Radioprogrammen: 25;
+SR 616.1
+
+25
+
+784.401
+
+Fernmeldeverkehr
 
 b.
 
@@ -1724,14 +1746,7 @@ d.
 
 für die digitale Verbreitung von Fernsehprogrammen: 30.
 
-SR 616.1
-
-25
-
-784.401
 Art. 54
-
-Fernmeldeverkehr
 
 Zur Verbreitung verpflichtete Fernmeldedienstanbieterinnen
 (Art. 59 Abs. 4 RTVG)
@@ -1739,6 +1754,12 @@ Zur Verbreitung verpflichtete Fernmeldedienstanbieterinnen
 1 Zur Verbreitung verpflichtet sind programmverbreitende Fernmeldedienstanbiete-
 
 rinnen, die mindestens 100 Haushalte erreichen.
+1bis Das UVEK kann die Pflicht zur analogen Verbreitung der Fernsehprogramme
+
+nach den Artikeln 59 und 60 RTVG aufheben, sofern diese digital verbreitet und von
+einer überwiegenden Mehrheit des Publikums digital empfangen werden. Es kann
+dies für alle oder für bestimmte Programme sowie für das ganze Land oder für
+bestimmte Gebiete tun.38
 2 Das BAKOM kann eine Fernmeldedienstanbieterin auf Gesuch hin von der Verbrei-
 
 tungspflicht soweit entbinden, wie ihr:
@@ -1750,13 +1771,13 @@ oder
 b.
 
 die Beschränkung auf das Versorgungsgebiet bei der Verbreitung eines regionalen Fernsehprogramms mit Leistungsauftrag und Gebührenanteil gemäss Artikel 38 Absatz 1 Buchstabe a RTVG aus technischen Gründen nicht
-möglich ist.33
+möglich ist.39
 
 3 Die
 
 aufgrund von Absatz 2 Buchstabe b von der Verbreitungspflicht befreite
 Fernmeldedienstanbieterin informiert das BAKOM jährlich über den Stand der
-Technik.34
+Technik.40
 
 Art. 55
 
@@ -1775,6 +1796,22 @@ Offene Schnittstellen und technische Ausgestaltung
 1 Verwendet die Fernmeldedienstanbieterin ein anderes Verfahren zur Aufbereitung
 
 als der Veranstalter, so sind die Programme und die daran gekoppelten Dienste so
+38
+39
+40
+
+26
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
+(AS 2010 965).
+Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
+(AS 2010 965).
+
+Radio- und Fernsehverordnung
+
+784.401
+
 auszustrahlen, dass das Publikum sie in einer den Anforderungen von Artikel 45
 entsprechenden Qualität nutzen kann.
 2 Bestehen internationale Standards für Vorrichtungen oder Dienste, die der Auf-
@@ -1786,20 +1823,6 @@ Meinungsvielfalt erforderlich ist.
 
 denbeziehungen zu ermöglichen. Fernmeldedienstanbieterinnen und Veranstalter
 regeln die technische und die kommerzielle Umsetzung der Verwaltung der Kundenbeziehungen vertraglich. Das UVEK kann technische und administrative Anforderungen erlassen.
-33
-34
-
-26
-
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
-(AS 2010 965).
-Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
-(AS 2010 965).
-
-784.401
-
-Radio- und Fernsehverordnung
-
 4 Die
 
 Fernmeldedienstanbieterin darf Daten, die sie im Zusammenhang mit der
@@ -1856,7 +1879,12 @@ Kategorie III:
 
 ab 51 Empfangsgeräte.
 
+27
+
+784.401
 Art. 59
+
+Fernmeldeverkehr
 
 Höhe der Empfangsgebühren
 (Art. 70 RTVG)
@@ -1882,13 +1910,6 @@ für den Fernsehempfang
 2 Die Empfangsgebühren für den gewerblichen Empfang betragen monatlich exklu-
 
 sive Mehrwertsteuer:
-
-27
-
-784.401
-
-Fernmeldeverkehr
-
 Franken
 
 a.
@@ -1944,7 +1965,7 @@ schriftlich zu melden.
 2 Beim gewerblichen oder kommerziellen Empfang hat für jede Geschäftsstelle eine
 
 Meldung zu erfolgen.
-Art. 60a35
+Art. 60a41
 
 Erhebung der Empfangsgebühren
 (Art. 68 Abs. 6 RTVG)
@@ -1957,6 +1978,10 @@ renpflichtige Person kann eine quartalsweise Erhebung verlangen.
 gestaffelt fest.
 3 Sie stellt die Rechnungen frühestens zu folgenden Zeitpunkten:
 
+41
+
+28
+
 a.
 
 bei Jahresrechnungen: im zweiten Monat der Rechnungsperiode;
@@ -1965,7 +1990,13 @@ b.
 
 bei Quartalsrechnungen: im ersten Monat der Rechnungsperiode.
 
+Eingefügt durch Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
+
+Radio- und Fernsehverordnung
+
 Art. 61
+
+784.401
 
 Fälligkeit, Nachforderung, Rückerstattung und Verjährung
 (Art. 68 Abs. 4 und 5 RTVG)
@@ -1979,31 +2010,18 @@ bei Jahresrechnungen: jeweils am ersten Tag des dritten Monats nach Rechnungsste
 b.
 
 bei Quartalsrechnungen: jeweils am ersten Tag des zweiten Monats nach
-Rechnungsstellung.36
+Rechnungsstellung.42
 
 2 Hat die Gebührenerhebungsstelle die Empfangsgebühr nicht oder zu Unrecht in
 
 Rechnung gestellt oder hat sie diese falsch berechnet, so fordert sie den Fehlbetrag
 nach oder erstattet ihn zurück.
-
-35
-36
-
-28
-
-Eingefügt durch Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
-Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
-
-Radio- und Fernsehverordnung
-
-784.401
-
 3 Die Verjährungsfrist für Empfangsgebühren beginnt mit der Fälligkeit der Gebühr
 
 und beträgt fünf Jahre.
 Art. 62
 
-Gebühren für Quartalsrechnung, Mahnung und Betreibung37
+Gebühren für Quartalsrechnung, Mahnung und Betreibung43
 (Art. 68 Abs. 1 RTVG)
 
 1 Die Gebührenerhebungsstelle kann folgende Gebühren in Rechnung stellen:
@@ -2026,7 +2044,7 @@ c.
 für eine zu Recht angehobene Betreibung
 
 20.–
-. 38
+. 44
 
 2 Die Gebührenerhebungsstelle informiert die Gebührenpflichtigen vorgängig schriftlich über diese Gebühren.
 
@@ -2041,39 +2059,25 @@ a.
 Personen mit Wohnsitz im Ausland, die sich weder 90 Tage pro Kalenderjahr
 noch 90 Tage ohne Unterbruch in der Schweiz aufhalten;
 
-b.39 Bewohner und Bewohnerinnen von Pflegeheimen, die in einem Grad pflegebedürftig sind, welcher mindestens der Pflegebedarfsstufe nach Artikel 7a
+b.45 Bewohner und Bewohnerinnen von Pflegeheimen, die in einem Grad pflegebedürftig sind, welcher mindestens der Pflegebedarfsstufe nach Artikel 7a
 Absatz 3 Buchstabe e der Krankenpflege-Leistungsverordnung des EDI vom
-29. September 199540 entspricht.
+29. September 199546 entspricht.
 c.
+
+42
+43
+44
+45
+46
 
 Bundesbehörden für den Empfang von Radio- und Fernsehprogrammen in
 Dienst- und Aufenthaltsräumen;
 
-d.41 diplomatische Missionen, ständige Missionen oder andere Vertretungen bei
-zwischenstaatlichen Organisationen, konsularische Posten sowie institutionelle Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, i, j, k, l und m des
-Gaststaatgesetzes vom 22. Juni 2007 42 , die ein Sitzabkommen mit dem
-Bundesrat geschlossen haben;
-e.43 das diplomatische Personal, das Verwaltungs- und technische Personal sowie
-das Dienstpersonal der diplomatischen Missionen, der ständigen Missionen
-oder anderen Vertretungen bei zwischenstaatlichen Organisationen und der
-durch Berufs-Konsularbeamte geführten konsularischen Posten, das im Besitz
-37
-38
-39
-40
-41
-42
-43
-
+Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
 Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
 Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
 Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
 SR 832.112.31
-Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007
-(AS 2007 6657).
-SR 192.12
-Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007
-(AS 2007 6657).
 
 29
 
@@ -2081,6 +2085,14 @@ Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007
 
 Fernmeldeverkehr
 
+d.47 diplomatische Missionen, ständige Missionen oder andere Vertretungen bei
+zwischenstaatlichen Organisationen, konsularische Posten sowie institutionelle Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, i, j, k, l und m des
+Gaststaatgesetzes vom 22. Juni 2007 48 , die ein Sitzabkommen mit dem
+Bundesrat geschlossen haben;
+e.49 das diplomatische Personal, das Verwaltungs- und technische Personal sowie
+das Dienstpersonal der diplomatischen Missionen, der ständigen Missionen
+oder anderen Vertretungen bei zwischenstaatlichen Organisationen und der
+durch Berufs-Konsularbeamte geführten konsularischen Posten, das im Besitz
 einer Legitimationskarte des Typs B, C, D, E, K rot, K blau, K violett oder O
 des Eidgenössischen Departements für auswärtige Angelegenheiten ist und
 das die schweizerische Staatsangehörigkeit nicht besitzt.
@@ -2093,7 +2105,7 @@ Befreiung von der Gebührenpflicht auf Gesuch hin
 
 schriftliches Gesuch hin befreit die Gebührenerhebungsstelle AHV- oder
 IV-Berechtigte von der Gebührenpflicht, die jährliche Leistungen nach Artikel 3
-Absatz 1 Buchstabe a des Bundesgesetzes vom 19. März 196544 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten und einen
+Absatz 1 Buchstabe a des Bundesgesetzes vom 19. März 196550 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten und einen
 rechtskräftigen Entscheid über den Anspruch auf Ergänzungsleistung einreichen.
 
 2 Wird das Gesuch gutgeheissen, so endet die Gebührenpflicht am letzten Tag des
@@ -2116,6 +2128,27 @@ Gebührenerhebungsstelle
 
 erhebungsstelle. Die Stelle führt die offizielle Bezeichnung «Schweizerische Erhebungsstelle für Radio- und Fernsehempfangsgebühren».
 2 Die Gebührenerhebungsstelle ist verantwortlich für:
+
+47
+48
+49
+50
+
+30
+
+Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657).
+SR 192.12
+Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6657).
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985
+2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6 3371
+Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007 6055
+Art. 35]. Siehe heute das BG vom 6. Okt. 2006 (SR 831.30).
+
+Radio- und Fernsehverordnung
+
+784.401
 
 a.
 
@@ -2144,20 +2177,7 @@ erhebungsstelle werden in einem Vertrag festgelegt, den das UVEK mit der Stelle
 abschliesst.
 4 Die Gebührenerhebungsstelle ist ermächtigt, zusammen mit den Empfangsgebühren
 
-im Auftrag der zugelassenen Verwertungsgesellschaften auch Urheberrechtsent44
-
-30
-
-[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985
-2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6 3371
-Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007 6055
-Art. 35]. Siehe heute das BG vom 6. Okt. 2006 (SR 831.30).
-
-Radio- und Fernsehverordnung
-
-784.401
-
-schädigungen für den Empfang von Radio- und Fernsehprogrammen einzuziehen.
+im Auftrag der zugelassenen Verwertungsgesellschaften auch Urheberrechtsentschädigungen für den Empfang von Radio- und Fernsehprogrammen einzuziehen.
 Die Einzelheiten werden in einem Vertrag zwischen der Gebührenerhebungsstelle
 und den Verwertungsgesellschaften festgelegt.
 Art. 66
@@ -2169,7 +2189,7 @@ Zugriff auf Daten
 
 Datenbearbeitung der Gebührenerhebungsstelle und die Aufsicht darüber
 richten sich nach den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes
-vom 19. Juni 199245 über den Datenschutz.
+vom 19. Juni 199251 über den Datenschutz.
 
 2 Die Gebührenerhebungsstelle kann die im Rahmen von Artikel 65 Absatz 2 bear-
 
@@ -2198,17 +2218,7 @@ Rechnung und Aufsicht
 1 Die Gebührenerhebungsstelle führt eine eigene Rechnung über den Ertrag aus den
 
 Empfangsgebühren und den mit der Bearbeitung der Meldungen und der Erhebung
-der Empfangsgebühren entstehenden Aufwand. Allfällige andere Tätigkeiten sind
-buchhalterisch von der Gebührenerhebung zu trennen.
-2 Die Gebührenerhebungsstelle hat dem BAKOM unentgeltlich Einsicht in alle Akten
-
-zu gewähren, die das Amt im Rahmen seiner Aufsichtstätigkeit benötigt. Dazu gehört
-insbesondere die Abrechnungsbuchhaltung.
-3 Die jährliche Abrechnung über die Empfangsgebühren ist dem BAKOM zur Ge-
-
-nehmigung vorzulegen.
-
-45
+51
 
 SR 235.1
 
@@ -2217,6 +2227,17 @@ SR 235.1
 784.401
 
 Fernmeldeverkehr
+
+der Empfangsgebühren entstehenden Aufwand. Allfällige andere Tätigkeiten sind
+buchhalterisch von der Gebührenerhebung zu trennen.
+2 Die Gebührenerhebungsstelle hat dem BAKOM unentgeltlich Einsicht in alle Akten
+
+zu gewähren, die das Amt im Rahmen seiner Aufsichtstätigkeit benötigt. Dazu gehört
+insbesondere die Abrechnungsbuchhaltung.
+3 Die
+
+jährliche Abrechnung über die Empfangsgebühren ist dem BAKOM zur
+Genehmigung vorzulegen.
 
 5. Titel: Schutz der Vielfalt und Förderung der Programmqualität
 1. Kapitel: Zugang zu öffentlichen Ereignissen
@@ -2237,7 +2258,7 @@ Kurzberichterstattung.
 3 Der Kurzbericht darf erst nach Beendigung des öffentlichen Ereignisses oder des in
 
 sich abgeschlossenen Teils des Ereignisses ausgestrahlt werden.
-Art. 6946
+Art. 6952
 
 Direkter Zugang zu öffentlichen Ereignissen
 (Art. 72 Abs. 3 Bst. a RTVG)
@@ -2260,6 +2281,18 @@ kurzfristig ergibt: zum frühestmöglichen Zeitpunkt.
 Exklusivrechte verfügende Programmveranstalter entscheiden frühestmöglich und
 bei Ereignissen nach Absatz 1 Buchstabe a mindestens 5 Tage vor Ereignisbeginn
 über den Zugang.
+
+52
+
+32
+
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
+(AS 2010 965).
+
+Radio- und Fernsehverordnung
+
+784.401
+
 3 Falls nicht bereits vertragliche Abmachungen bestehen, wird jenen Drittveranstal-
 
 tern Vorrang eingeräumt, die eine möglichst umfassende Versorgung in der Schweiz
@@ -2273,18 +2306,7 @@ nach der Verweigerung des Zugangs zu stellen.
 5 Der direkte Zugang von Drittveranstaltern muss so ausgeübt werden, dass die
 
 Durchführung des Ereignisses und die Ausübung der Exklusiv- und Erstverwertungsrechte möglichst nicht beeinträchtigt werden.
-46
-
-32
-
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
-(AS 2010 965).
-
-Radio- und Fernsehverordnung
-
 Art. 70
-
-784.401
 
 Signallieferung für die Kurzberichterstattung
 (Art. 72 Abs. 3 Bst. b RTVG)
@@ -2313,7 +2335,14 @@ Regel zeitgleich in Teil- oder Gesamtberichterstattung zugänglich zu machen. Ei
 zeitversetzte Teil- oder Gesamtberichterstattung ist ausreichend, falls dies im öffentlichen Interesse liegt.
 3 Kann ein Veranstalter, der zur Übertragung des Ereignisses einen Exklusivvertrag
 
-abgeschlossen hat, den freien Zugang nicht garantieren, so hat er das Übertragungssignal einem oder mehreren andern Programmveranstaltern zu angemessenen Bedingungen zu überlassen.
+abgeschlossen hat, den freien Zugang nicht garantieren, so hat er das Übertragungssignal einem oder mehreren andern Programmveranstaltern zu angemessenen
+Bedingungen zu überlassen.
+
+33
+
+784.401
+
+Fernmeldeverkehr
 
 2. Kapitel:
 Förderung von Aus- und Weiterbildung sowie Medienforschung
@@ -2333,17 +2362,12 @@ Medienforschung
 
 sehen ist in der Regel mindestens die Hälfte des Ertrags aus der Konzessionsabgabe
 zu verwenden.
+2 Unterstützt
 
-33
+werden namentlich wissenschaftliche Forschungsprojekte, deren
+Ergebnisse Hinweise auf programmliche, gesellschaftliche, wirtschaftliche und
+technische Entwicklungen bei Radio und Fernsehen liefern und es damit der Verwaltung und der Branche ermöglichen, auf diese Entwicklungen zu reagieren.
 
-784.401
-
-Fernmeldeverkehr
-
-2 Unterstützt werden namentlich wissenschaftliche Forschungsprojekte, deren Er-
-
-gebnisse Hinweise auf programmliche, gesellschaftliche, wirtschaftliche und technische Entwicklungen bei Radio und Fernsehen liefern und es damit der Verwaltung
-und der Branche ermöglichen, auf diese Entwicklungen zu reagieren.
 3 Das BAKOM entscheidet über die Vergabe der Beiträge an Forschungsprojekte. Die
 
 Beiträge werden in der Regel auf Grund einer öffentlichen Ausschreibung vergeben;
@@ -2363,6 +2387,9 @@ Darstellung der Berichterstattung fest. Die Stiftung und von ihr beherrschte Unt
 2 Die von der Stiftung nach Artikel 79 Absatz 1 RTVG jährlich zu veröffentlichenden
 
 wichtigsten Ergebnisse umfassen mindestens:
+
+34
+
 a.
 
 die Möglichkeiten zum Empfang von Radio- und Fernsehprogrammen und
@@ -2372,14 +2399,17 @@ Bevölkerung;
 b.
 
 die Nutzung der konzessionierten und anderer Radio- und Fernsehprogramme, die in der Schweiz zu empfangen sind. Die Nutzungsdaten sind
-auszudrücken in Reichweite, Nutzungsdauer und Marktanteil. Die Aufschlüsselung der Nutzungsdaten nach Wochentagen, Programmgruppen sowie soziodemografischen Merkmalen muss nach Sprachregionen erfolgen.
+auszudrücken in Reichweite, Nutzungsdauer und Marktanteil. Die Aufschlüsselung der Nutzungsdaten nach Wochentagen, Programmgruppen
+
+Radio- und Fernsehverordnung
+
+784.401
+
+sowie soziodemografischen Merkmalen muss nach Sprachregionen erfolgen.
 Die Daten der konzessionierten Radio- und Fernsehprogramme sind für deren
 Versorgungsräume auszuweisen.
-
 3 Das UVEK regelt die Einzelheiten.
 4 Das Reglement der Stiftung muss festlegen, welche Daten:
-
-34
 
 a.
 
@@ -2390,10 +2420,6 @@ b.
 
 nach Artikel 79 Absatz 2 RTVG als grundlegende Nutzungsdaten gelten und
 zu kostendeckenden Preisen abgegeben werden müssen.
-
-Radio- und Fernsehverordnung
-
-784.401
 
 6. Titel: Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Art. 75
@@ -2436,7 +2462,13 @@ Grundsatz
 nach Artikel 100 RTVG erhobene Verwaltungsgebühr bemisst sich nach
 Zeitaufwand.
 
-2 Es gilt ein Stundenansatz von 210 Franken.47
+35
+
+784.401
+
+Fernmeldeverkehr
+
+2 Es gilt ein Stundenansatz von 210 Franken.53
 3 Für die Festlegung der Konzessionsabgabe wird eine Verwaltungsgebühr erhoben,
 
 wenn der Programmveranstalter durch sein Verhalten ausserordentlichen Aufwand
@@ -2452,17 +2484,7 @@ verursacht, der die blosse Erfassung übersteigt.
 
 Anfrage einen ausserordentlichen Aufwand verursacht. Das BAKOM unterrichtet die
 gebührenpflichtige Person vorgängig über die voraussichtliche Gebühr.
-47
-
-Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5855).
-
-35
-
-784.401
 Art. 79
-
-Fernmeldeverkehr
 
 Reduktion der Verwaltungsgebühr
 (Art. 100 RTVG)
@@ -2470,7 +2492,7 @@ Reduktion der Verwaltungsgebühr
 1 Für die Erteilung, Änderung oder Aufhebung einer Konzession für die Veranstal-
 
 tung eines Radio- oder Fernsehprogramms gilt ein reduzierter Stundensatz von
-84 Franken.48
+84 Franken.54
 2 Die Verwaltungsgebühr nach Absatz 1 kann weiter reduziert und diejenige für die
 
 übrigen gebührenpflichtigen Tätigkeiten reduziert werden für:
@@ -2490,10 +2512,26 @@ Anwendbarkeit der Allgemeinen Gebührenverordnung
 (Art. 100 RTVG)
 
 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-8. September 200449.
+8. September 200455.
+
+53
+54
+55
+
+36
+
+Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5855).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5855).
+SR 172.041.1
+
+Radio- und Fernsehverordnung
+
+784.401
 
 8. Titel: Schlussbestimmungen
-Art. 80a50
+Art. 80a56
 
 Vollzug
 (Art. 104 Abs. 2)
@@ -2508,28 +2546,8 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 6. Oktober 199751 wird aufgehoben.
-
-48
-49
-50
-51
-
-36
-
-Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5855).
-SR 172.041.1
-Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
-(AS 2010 965).
-[AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531,
-2006 959 4395]
-
-Radio- und Fernsehverordnung
-
-Art. 8252
-
-784.401
+Die Radio- und Fernsehverordnung vom 6. Oktober 199757 wird aufgehoben.
+Art. 8258
 
 Übergangsbestimmung zur Fälligkeit von Jahresrechnungen
 
@@ -2574,8 +2592,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-52
+56
+57
+58
 
+Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
+(AS 2010 965).
+[AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531,
+2006 959 4395]
 Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
 
 37
@@ -2584,7 +2608,7 @@ Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 
 
 Fernmeldeverkehr
 
-Anhang 153
+Anhang 159
 (Art. 38 Bst. a)
 
 Radioveranstalter mit Leistungsauftrag; Versorgungsgebiete
@@ -2642,11 +2666,12 @@ der objektiven Beurteilung) gemessen. Die OBB-Messungen erfolgen für den mobile
 der Messungen fest. Es unterteilt die Empfangsqualität in fünf Stufen: sehr gut, gut,
 genügend, schlecht und sehr schlecht.
 
-53
+59
 
 38
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555).
+Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3555).
 
 Radio- und Fernsehverordnung
 
@@ -3362,7 +3387,7 @@ Autobahn A2 Monte Ceneri – Chiasso
 
 Fernmeldeverkehr
 
-Anhang 254
+Anhang 260
 (Art. 38 Bst. b)
 
 Regionale Fernsehveranstalter mit Gebührenanteil;
@@ -3371,21 +3396,11 @@ Versorgungsgebiete
 
 Allgemeine Verbreitungsgrundsätze
 
-1 Die
-
-Verbreitung der Programme von Fernsehveranstaltern mit Gebührenanteil
-erfolgt über Leitungen nach Artikel 59 Absatz 1 Buchstabe b RTVG. In den in
-Ziffer 2 ausdrücklich vermerkten Fällen erfolgt die Verbreitung ausserdem nach
-Artikel 53 Buchstabe b RTVG drahtlos-terrestrisch im digitalen DVB-T-Standard
-(Digital Video Broadcasting – Terrestrial).
-
-2 Wird das Programm in ein Leitungsnetz eingespeist, das die Grenzen des Versor-
-
-gungsgebietes überschreitet, so sorgt der Programmveranstalter dafür, dass sich die
-effektive Verbreitung auf das Versorgungsgebiet beschränkt.
-3 Wird der Programmveranstalter durch eine solche Beschränkung wirtschaftlich
-
-erheblich belastet, so kann er auf die Verbreitung des Programms durch das betreffende Leitungsnetz verzichten, sofern dadurch nicht wesentliche Teile des Versorgungsgebietes unversorgt bleiben.
+Die Verbreitung der Programme von Fernsehveranstaltern mit Gebührenanteil erfolgt
+über Leitungen nach Artikel 59 Absatz 1 Buchstabe b RTVG. In den in Ziffer 2
+ausdrücklich vermerkten Fällen erfolgt die Verbreitung ausserdem nach Artikel 53
+Buchstabe b RTVG drahtlos-terrestrisch im digitalen DVB-T-Standard (Digital
+Video Broadcasting – Terrestrial).
 
 2
 
@@ -3410,16 +3425,6 @@ Der Veranstalter wird konzessionsrechtlich verpflichtet,
 für den Kanton Freiburg ein Informationsfenster zu erbringen, das sich auf die politischen, wirtschaftlichen und
 kulturellen Besonderheiten dieses Gebietes bezieht. Dieses Programm ist im entsprechenden Kanton zu produzieren.
 
-54
-
-50
-
-Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555).
-
-Radio- und Fernsehverordnung
-
-784.401
-
 3.
 
 Region Wallis
@@ -3433,6 +3438,17 @@ des Versorgungsgebietes Informationsleistungen zu erbringen, die sich auf die po
 kulturellen Besonderheiten des Teilgebietes beziehen.
 Die Programme sind im entsprechenden Teilgebiet zu
 produzieren.
+
+60
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555). Bereinigt gemäss
+Ziff. II der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+
+50
+
+Radio- und Fernsehverordnung
+
+784.401
 
 4.
 
@@ -3481,12 +3497,6 @@ Versorgungsgebiet: Kantone Luzern, Zug, Ob- und Nidwalden, Schwyz und
 Uri; Bezirke Zofingen, Kulm, Muri (AG) und Affoltern
 (ZH)
 
-51
-
-784.401
-
-Fernmeldeverkehr
-
 10.
 
 Region Zürich-Nordostschweiz
@@ -3497,6 +3507,12 @@ Der Veranstalter wird konzessionsrechtlich verpflichtet,
 für die Kantone Schaffhausen und Thurgau je ein Informationsfenster zu verbreiten, das sich auf die politischen,
 wirtschaftlichen und kulturellen Besonderheiten dieser
 Kantone bezieht. Die Programme sind je in den entsprechenden Kantonen zu produzieren.
+
+51
+
+784.401
+
+Fernmeldeverkehr
 
 11.
 
@@ -3529,7 +3545,7 @@ Verbreitung:
 
 Radio- und Fernsehverordnung
 
-Anhang 355
+Anhang 361
 (Art. 52 Abs. 2)
 
 Liste der über Leitungen zu verbreitenden
@@ -3566,7 +3582,7 @@ Rai Uno
 In der Sprache der jeweiligen Sprachregion:
 –
 
-55
+61
 
 Euronews
 
