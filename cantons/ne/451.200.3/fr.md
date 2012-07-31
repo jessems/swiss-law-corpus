@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "451.200.3"
-title: "Règlement concernant les frais d'immatriculation, les émoluments administratifs et les écolages du Conservatoire de musique neuchâtelois (classes non professionnelles)"
+title: "Règlement concernant les frais d'immatriculation, les émoluments administratifs et les écolages du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63401/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/63403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12081"
 format: "pdf"
 ---
@@ -17,14 +17,14 @@ juin
 Règlement
 concernant les frais d'immatriculation, les émoluments
 administratifs et les écolages du Conservatoire de
-musique neuchâtelois (classes non professionnelles)
+musique neuchâtelois1)
 
 Etat en
-août 2011
+août 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois (LCMN), du 27 juin
-20061);
+20062);
 vu le préavis favorable de la commission du Conservatoire de musique
 neuchâtelois;
 considérant que les termes désignant des personnes s'appliquent
@@ -35,9 +35,9 @@ arrête:
 
 Généralités
 
-Article premier Les frais d'immatriculation, les émoluments administratifs
+Article premier3) Les frais d'immatriculation, les émoluments administratifs
 ainsi que les écolages du Conservatoire de musique neuchâtelois sont fixés
-conformément à l'article 6 du présent règlement.
+conformément à l'article 7 du présent règlement.
 
 Finance d'immatriculation
 
@@ -66,20 +66,22 @@ d'écolage
 
 Art. 5 L'écolage est majoré de 20% pour les élèves, jusqu'à 29 ans, au
 bénéfice des forfaits "Jeunes années" et Cursus "Ecole de musique", qui sont
-domiciliés ou dont les responsables légaux sont domiciliés hors canton ou à
-l'étranger2).
-
-o
-
-FO 2011 N 26
 1)
-RSN 451.20
+
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
+2012-2013
+FO 2011 No 26
 2)
-Pas de majoration liée au lieu de domicile pour les classes de "Formation aux adultes"
+RSN 451.20
+3)
+Teneur selon A du 3 décembre 2012 (FO 2012 N° 49) avec effet au début de l'année scolaire
+2012-2013
 
 1
 
 451.200.3
+domiciliés ou dont les responsables légaux sont domiciliés hors canton ou à
+l'étranger4).
 Finances
 d'examens
 
@@ -87,7 +89,7 @@ Art. 6 Les finances d'examens sont payables d'avance.
 
 Tarif
 
-Art. 7 Le tarif des cours est le suivant:
+Art. 75) Le tarif des cours est le suivant:
 Tarif des cours (prix par semestre en SFr.)
 Immatriculation
 1er étudiant* ....................................................................................
@@ -135,23 +137,43 @@ Forfait – Cursus "Ecole de musique"
 Selon âge
 réglementaire
 
+30 ans
+et +
+
 Elémentaire 30 (I/C 30' + LM 50' +
 555.ForCom) ...........................................................................................
 Moyen 30 (I/C 30' + LM 50' + ForCom) .............................................
 555.Elémentaire 45 (I/C 45' + LM 50' +
-775.ForCom)............................................................................................
+775.ForCom) ...........................................................................................
 Moyen 45 (I/C 45' + LM 50' + ForCom) .............................................
-775.Secondaire I 45 (I/C 45' + LM 60' +
-795.ForCom) ...........................................................................................
-Secondaire II 45 (I/C 45' + LM 60' +
-795.ForCom) ...........................................................................................
+775."Cursus +"
+
+4)
+5)
 
 2
 
-30 ans
-et +
+Pas de majoration liée au lieu de domicile pour les classes de "Formation aux adultes"
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
+2012-2013 et A du 3 décembre 2012 (FO 2012 N° 49) avec effet au début de l'année
+scolaire 2012-2013
 
 451.200.3
+Elémentaire – Moyen (I/C 2 x 30' + LM 50'
+555.+ ForCom) ........................................................................................
+Ou à choix
+Elémentaire – Moyen (I/C 1 x 45' + LM 50'
+775.+ ForCom) ........................................................................................
+Secondaire I 45 (I/C 45' + LM 60' +
+795.ForCom) ...........................................................................................
+Secondaire II 45 (I/C 45' + LM 60' +
+795.ForCom) ...........................................................................................
+"Cursus +"
+Secondaire I – Secondaire II (I/C 2 x 45' +
+795.LM 60' + ForCom) ............................................................................
+Ou à choix
+Secondaire II – Secondaire II (I/C 1 x 60'
+1'015.+ 1 x 45' + LM 60' + ForCom) ...........................................................
 Secondaire I 60 (I/C 60' + LM 60' +
 1'015.ForCom) ...........................................................................................
 Secondaire II 60 (I/C 60' + LM 60' +
@@ -161,12 +183,12 @@ Terminal 60 (I/C 60' + LM 60' + ForCom) ........................................
 
 1'825.-
 
-CSup 60 (I/C 60' + ForCom) ...........................................................
+CSup 60 (I/C 60' + ForCom) ............................................................
 895.-
 
 1'610.-
 
-CSup 90 (I/C 90' + ForCom) ...........................................................
+CSup 90 (I/C 90' + ForCom) ............................................................
 1'335.-
 
 2'405.-
@@ -192,7 +214,7 @@ LM 60 (LM 60' + ForCom) ........................................................
 Jusqu'à
 17 ans
 
-Forfait – "Formation aux adultes"3)
+Forfait – "Formation aux adultes"6)
 
 18–29
 ans
@@ -232,28 +254,34 @@ Libre 60 (I/C 60' + LM 60' + ForCom) ...........................................
 
 Musique de chambre – duo/octuor
 
+6)
+
+Jusqu'à
+
 18–29
 ans
 
 30 ans
 et +
 
+Sur remise d'une attestation officielle, les chômeurs et les bénéficiaires d'une rente
+AI/AVS peuvent obtenir un rabais de 10% sur l'écolage total
+
+3
+
+451.200.3
+17 ans
 MuCh 15 (Musique de chambre 15'/pers. Min. 2 pers) .................................
-200.240.-
-
-360.-
-
-Ensembles –
+200.240.Ensembles –
 Conservatoire
 
 Musiciens
 
 externes
 
-Jusqu'à
-17 ans
-
 au
+
+360.-
 
 Jusqu'à
 18–29
@@ -283,16 +311,8 @@ PP (Formation théorique seule) ................................................
 Forfait – Fanfares (selon modalités des fanfares)
 Fanfare (I/C 30' + LM 50' + ForCom) ................................................
 
-3)
-
 350.-
 
-Sur remise d'une attestation officielle, les chômeurs et les bénéficiaires d'une rente
-AI/AVS peuvent obtenir un rabais de 10% sur l'écolage total
-
-3
-
-451.200.3
 Émoluments administratifs
 Inscription aux examens
 finaux des degrés terminal, supérieur et préprofessionnel (examens)
@@ -317,7 +337,7 @@ Abrogation
 Art. 9 Le présent règlement abroge le règlement concernant les frais
 d'immatriculation, les émoluments administratifs et les écolages du
 Conservatoire de musique neuchâtelois (classes non professionnelles), du 8
-septembre 20104).
+septembre 20107).
 
 Entrée en vigueur
 
@@ -328,7 +348,7 @@ Art. 10 1Le présent règlement entre en vigueur au début de l'année scolaire
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-4)
+7)
 
 4
 
