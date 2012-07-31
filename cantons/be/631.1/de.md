@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110824/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/110835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -256,32 +256,133 @@ Einwohnerregister der Gemeinden.
 
 oder erlässt gegenüber den zuständigen Stellen der anderen Direktionen die dafür notwendigen
 Weisungen.
-Art. 24
-Gehälter Kindergarten und Volksschule [Fassung vom 29. 1. 2008]
-1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 24 Absatz 1 des Gesetzes
+Art. 24 [Fassung vom 1. 2. 2011]
+Lehrergehälter Kindergarten und Volksschule
+1. Kostenaufteilung Kanton–Gemeinden
+1 Die Aufwendungen gemäss Artikel 24 Absatz 1 des Gesetzes vom 20. Januar 1993 über die Anstellung
 
-vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG [BSG 430.250]) und Artikel 14e Absatz 1
-des Volksschulgesetzes vom 19. März 1992 (VSG [BSG 432.210]) werden zu 25 bis 35 Prozent durch die
-Gesamtheit der Gemeinden finanziert. [Fassung vom 29. 1. 2008]
-2 Massgebend für die Bestimmung der Gemeindeanteile sind
+der Lehrkräfte (LAG) [BSG 430.250] und Artikel 14e Absatz 1 des Volksschulgesetzes vom 19. März 1992
+(VSG) [BSG 432.210] werden zu 30 Prozent durch die Gesamtheit der Gemeinden und zu 70 Prozent
+durch den Kanton finanziert. Sie werden pro Schuljahr erhoben und abgerechnet.
+2 Der auf die einzelne Gemeinde entfallende Anteil an den Aufwendungen gemäss Absatz 1 wird nach der
 
+Formel F im Anhang berechnet.
+3 Der Kanton finanziert jeweils 50 Prozent der auf die einzelnen Gemeinden entfallenden Anteile gemäss
+
+Absatz 2. Artikel 24a bleibt vorbehalten.
+4 Er finanziert zudem einen Anteil von 20 Prozent der Aufwendungen gemäss Absatz 1, welcher nach der
+
+Schülerzahl sowie den geografisch-topografischen und soziodemografischen Belastungen der Gemeinden
+abgestuft wird. Der Anteil wird an die jeweilige Wohnsitzgemeinde ausgerichtet.
+5 Der Regierungsrat bestimmt die massgebenden Kriterien zur Berechnung der Anteile gemäss Absatz 4
+
+durch Verordnung. Artikel 18 Absatz 2 und Artikel 21a Absatz 2 sind sinngemäss anwendbar.
+6 Die Gemeinden übernehmen die nach Abzug der Kantonsanteile gemäss Absatz 3 und 4 verbleibenden
+
+Aufwendungen.
+Art. 24a [Eingefügt am 1. 2. 2011]
+2. Ausnahmeregelung
+1 Die Erziehungsdirektion kann für Gemeinden, welche durch die Volksschule finanziell besonders
+
+belastet sind, einen höheren Kantonsanteil festlegen.
+2 Der Regierungsrat bestimmt die massgebenden Kriterien durch Verordnung. Er berücksichtigt dabei
+
+insbesondere
 a
 
-zu 30 Prozent die Schülerzahl,
+die Lage der Gemeinde im Sprachgebiet,
 
 b
 
-zu 50 Prozent die Wohnbevölkerung,
+die topografischen Verhältnisse und die Siedlungsstruktur,
 
 c
 
-zu 20 Prozent die Klassenzahl.
+den Anteil der Schülerinnen und Schüler an der Bevölkerung.
 
-3 Die Weiterverrechnung der Gemeindeanteile auf Grund der Klassenzahl bei auswärtigen Schülerinnen
+3 Die Erhöhung der Kantonsanteile gemäss Absatz 1 beträgt gesamthaft höchstens ein Prozent der
 
-und Schülern ist Sache der Schulortsgemeinde.
-4 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel F berechnet.
+Aufwendungen gemäss Artikel 24 Absatz 1.
+4 Die dabei durch den Kanton zusätzlich übernommenen Aufwendungen werden in die Berechnung der
 
+Kostenaufteilung gemäss Artikel 24 Absatz 1 einbezogen.
+5 Der Regierungsrat kann die Befugnisse gemäss Absatz 2 durch Verordnung an die Erziehungsdirektion
+
+übertragen.
+Art. 24b [Eingefügt am 1. 2. 2011]
+3. Schulbesuch in einer anderen Gemeinde
+1 Besucht ein Kind die Schule nicht in der Gemeinde, in der es seinen zivilrechtlichen Wohnsitz hat, so hat
+
+die Wohnsitzgemeinde der Schulortsgemeinde einen Gehaltskostenbeitrag und einen Beitrag für den
+Schulbetrieb und die Schulinfrastruktur zu entrichten.
+2 Der Gehaltskostenbeitrag entspricht 50 Prozent des pro Schüler auf die Schulortsgemeinde entfallenden
+
+Anteils gemäss Artikel 24 Absatz 2.
+3 Der Beitrag für den Schulbetrieb und die Schulinfrastruktur richtet sich nach den durchschnittlichen
+
+Kosten aller Gemeinden für den Schulbetrieb und die Schulinfrastruktur. Der Kanton erhebt diese Kosten
+periodisch neu.
+4 Die beteiligten Gemeinden können abweichende Regelungen vereinbaren.
+
+Art. 24c [Eingefügt am 1. 2. 2011]
+4. Gymnasialer Unterricht im 9. Schuljahr
+
+1 Die Lehrergehälter für den gymnasialen Unterricht im 9. Schuljahr werden gemäss Artikel 24 finanziert.
+2 Besucht ein Kind den gymnasialen Unterricht im 9. Schuljahr in der Quartaklasse eines Gymnasiums,
+
+entrichtet die Wohnsitzgemeinde dem Kanton einen Gehaltskostenbeitrag von 50 Prozent der pro Schüler
+im Durchschnitt aller Quartaklassen anfallenden Aufwendungen für die Lehrergehälter.
+3 Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen angeboten, trägt die
+
+Gemeinde die Kosten für den Schulbetrieb und die Schulinfrastruktur.
+4 Besucht ein Kind den gymnasialen Unterricht im 9. Schuljahr in der Quartaklasse eines Gymnasiums,
+
+a
+
+entrichtet die Wohnsitzgemeinde dem Kanton einen Beitrag für den Schulbetrieb und die
+Schulinfrastruktur, der sich nach den durchschnittlichen Kosten aller Gemeinden gemäss Artikel
+24b Absatz 3, jedoch ohne Mietwert, richtet,
+
+b
+
+trägt die Wohnsitzgemeinde die Kosten für notwendige Schülertransporte bis zum
+nächstgelegenen Schulungsort.
+
+Art. 24d [Eingefügt am 1. 2. 2011]
+5. Interkantonaler Schulbesuch
+a. Ausserkantonale Schülerinnen und Schüler
+1 Für Kinder mit zivilrechtlichem Wohnsitz ausserhalb des Kantons trägt der Kanton den
+
+Gehaltskostenbeitrag nach Artikel 24b Absatz 2.
+2 Er leistet zudem der Schulortsgemeinde einen Anteil von 30 Prozent des eingenommenen
+
+Schulgeldbeitrags als Beitrag für den Schulbetrieb und die Schulinfrastruktur. Wird kein Schulgeldbeitrag
+eingenommen, entspricht der Beitrag 30 Prozent des jeweiligen Ansatzes gemäss dem Regionalen
+Schulabkommen vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und
+Ausrichtung von Beiträgen (RSA) [BSG 439.14].
+Art. 24e [Eingefügt am 1. 2. 2011]
+b. Bernische Schülerinnen und Schüler
+Wenn der Kanton für eine bernische Schülerin oder einen bernischen Schüler in einem ausserkantonalen
+Ausbildungsgang einen Schulgeldbeitrag von mehr als 4000 Franken zu leisten hat, stellt er der
+Wohnsitzgemeinde folgende Anteile des bezahlten Schulgeldbeitrags in Rechnung:
+a
+
+35 Prozent als Gehaltskostenbeitrag,
+
+b
+
+30 Prozent als Beitrag für den Schulbetrieb und die Schulinfrastruktur.
+
+Art. 24f [Eingefügt am 1. 2. 2011]
+6. Asylsuchende Kinder
+1 Für asylsuchende Kinder trägt der Kanton den Gehaltskostenbeitrag nach Artikel 24b Absatz 2.
+2 Die dabei durch den Kanton zusätzlich übernommenen Aufwendungen werden in die Berechnung der
+
+Kostenaufteilung gemäss Artikel 24 Absatz 1 einbezogen.
+3 Der Anteil gemäss Artikel 24 Absatz 4 wird nicht an die jeweilige Wohnsitzgemeinde ausgerichtet.
+4 Der Kanton kann einen Beitrag an die Kosten für den Schulbetrieb und die Schulinfrastruktur von
+
+Rückkehrklassen leisten.
 Art. 25
 Sozialhilfe [Fassung vom 25. 6. 2003]
 1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Sozialhilfegesetzgebung [Fassung
@@ -295,6 +396,7 @@ Gemeinden finanziert.
 Art. 26
 ... [Aufgehoben am 28. 11. 2006]
 Art. 27
+
 ... [Aufgehoben am 28. 11. 2006]
 Art. 28
 Sozialversicherung EL
@@ -319,7 +421,6 @@ zu einem Drittel die Wohnbevölkerung.
 3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel L berechnet.
 
 Art. 29a [Eingefügt am 1. 2. 2011]
-
 Familienzulagen für Nichterwerbstätige
 1 Die für den Lastenausgleich massgebenden Aufwendungen für die Zulagenordnung für
 
@@ -359,6 +460,7 @@ Zahlungen der Gemeinden an den Kanton.
 VI. Verfahren und Rechtspflege
 Art. 31
 Partnerschaft
+
 1 Kanton und Gemeinden entwickeln die in diesem Gesetz geregelten Grundsätze und Instrumente
 
 gemeinsam weiter.
@@ -400,7 +502,6 @@ Auskunfts- und Mitwirkungspflicht
 
 Gesetzes notwendigen Auskünfte zu erteilen, alle erforderlichen Daten und Unterlagen zur Verfügung zu
 stellen und bei der Überprüfung der Berechnungsgrundlagen mitzuwirken.
-
 2 Die zuständigen kantonalen Stellen können zur Überprüfung der Daten Kontrollen in den Gemeinden
 
 durchführen und gegebenenfalls Ausgleichsleistungen, Zuschüsse oder Gemeindeanteile beim
@@ -439,6 +540,7 @@ Verweigerung von Zuschüssen
 1 Der Regierungsrat kann Gemeinden, die sich in einer sehr guten finanziellen Situation befinden, die
 
 geografisch-topografischen Zuschüsse und die Mindestausstattung ganz oder teilweise verweigern.
+
 2 Er legt die Kriterien für die Kürzung der Mindestausstattung durch Verordnung fest. Massgebende
 
 Kriterien sind dabei namentlich der Zinsbelastungsanteil, die Nettozinsbelastung, der
@@ -465,7 +567,6 @@ Rechtspflege
 1 Die zuständigen kantonalen Stellen verfügen Ausgleichsleistungen, Zuschüsse oder Gemeindeanteile
 
 beim Lastenausgleich, soweit dieses Gesetz nicht den Regierungsrat als zuständig erklärt.
-
 2 ... [Aufgehoben am 10. 4. 2008]
 3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
 
@@ -500,6 +601,7 @@ Gemeinden an den Kanton als Ausgleich für neu vom Kanton übernommene Aufgaben 
 Rahmen der Aufgabenteilung zwischen Kanton und Gemeinden.
 Art. 41
 Grundsätze
+
 1 Die Steuerbelastungsverschiebung von den Gemeinden an den Kanton darf für die Steuerpflichtigen
 
 nicht zu einer Erhöhung der Steuerbelastung führen.
@@ -526,7 +628,6 @@ untersteht diese Erhöhung der fakultativen Volksabstimmung.
 4 Der Gemeindeanteil am Lastenausgleich Lehrergehälter Kindergarten und Volksschule gemäss Artikel
 
 24 Absatz 1 beträgt beim Inkrafttreten dieses Gesetzes 30 Prozent. Der Regierungsrat kann diesen Anteil
-
 innerhalb von drei Jahren im Rahmen der Bandbreite gemäss Artikel 24 Absatz 1 erhöhen oder senken
 und damit allfällige Differenzen in der Steuerbelastungsverschiebung korrigieren, welche sich zwischen
 Voranschlag und Rechnung des Jahres der Inkraftsetzung ergeben haben.
@@ -600,7 +701,6 @@ Inkraftsetzung dieses Gesetzes vorangegangenen Jahre.
 2 Die Belastung beziehungsweise Entlastung wird errechnet, indem dem Referenzzustand die sich auf
 
 Grund dieses Gesetzes ergebenden Änderungen der finanziellen und rechtlichen Tatbestände der drei der
-
 Inkraftsetzung dieses Gesetzes vorangegangenen Jahre gegenübergestellt werden.
 3 Der Ertrag eines Steueranlagezehntels wird ermittelt, indem der mit der Steueranlage multiplizierte
 
@@ -692,7 +792,6 @@ abgerechnet.
 Art. 51
 Alte Berechnungsgrundlagen
 Die zuständige Stelle der Finanzdirektion ermittelt die Berechnungsgrundlagen nach den Bestimmungen
-
 von Artikel 2, 3, 4 und 17 des Gesetzes vom 9. Dezember 1991 über den Finanzausgleich noch bis drei
 Jahre nach Inkrafttreten dieses Gesetzes.
 Art. 52
@@ -751,6 +850,7 @@ die Abstufung der Beiträge gemäss Artikel 34. [Eingefügt am 1. 2. 2011]
 Art. 53
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
+
 1. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
 (GOG) [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1]:
@@ -771,7 +871,6 @@ Strassengesetz vom 4. 6. 2008, BSG 732.11]:
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 13. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
 IVG) [BSG 841.21]:
-
 14. Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (ELGK) [Aufgehoben durch EinführungsG vom 27. 11. 2008 zum
 Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG
@@ -799,7 +898,13 @@ Inkraftsetzung auf den 1. Oktober 2001:
 Die Artikel 40 bis 44, 52 und 53 Ziff. 6
 Auf den 1. Januar 2002:
 Alle übrigen Artikel
+Anhang I
+
 A Disparitätenabbau (Art. 10)
+DA =
+
+(100–HEI) x DAP x mhEpK x WB
+100
 
 DA
 
@@ -819,6 +924,7 @@ WB
 = Wohnbevölkerung
 
 B Mindestausstattung (Art. 11)
+MA = [(mhEpK x MAP) – (hEpK + DApK] x WB
 
 MA
 
@@ -841,26 +947,33 @@ WB
 C Pauschale Abgeltung der Zentrumslasten Gemeinde Bern (Art. 16) ... [Aufgehoben am 1. 2. 2011]
 D Pauschale Abgeltung der Zentrumslasten Gemeinde Biel (Art. 16) ... [Aufgehoben am 1. 2. 2011]
 E Pauschale Abgeltung der Zentrumslasten Gemeinde Thun (Art. 16) ... [Aufgehoben am 1. 2. 2011]
-F Lastenausgleich Lehrerbesoldungen (Art. 24)
+F Lastenausgleich Lehrergehälter (Art. 24) [Fassung vom 1. 2. 2011]
+GA =
+
+GSGn
+
+x VZSt
+
+GVZSt
 
 GA
 
-= Gemeindeanteil in Franken
+= Gemeindeanteil pro Schulstufe in Franken
 
-GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 24
-SZGn = Schülerzahl aller Gemeinden
-SZG
+GSGn = Gesamtsumme der Aufwendungen gemäss Artikel 24 Absatz 1
+GVZSt = Anzahl Vollzeitstellen aller Gemeinden
+VZSt
 
-= Schülerzahl der Gemeinde
+= Anzahl Vollzeitstellen der Gemeinde
 
-WBGn = Wohnbevölkerung aller Gemeinden
-WBG = Wohnbevölkerung der Gemeinde
-KZGn = Klassenzahl aller Gemeinden
-KZG
+G Lastenausgleich Sozialhilfe [Fassung vom 25. 6. 2003] (Art. 25)
+GA =
 
-= Klassenzahl der Gemeinde
+GSGn
 
-G Lastenausgleich Sozialhilfe (Art. 25) [Fassung vom 25. 6. 2003]
+x WBG
+
+WBGn
 
 GA
 
@@ -869,9 +982,13 @@ GA
 GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 25
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
-H Lastenausgleich Sozialversicherung AHV (Art. 26)... [Aufgehoben am 28. 11. 2006]
+H Lastenausgleich Sozialversicherung AHV (Art. 26) ... [Aufgehoben am 28. 11. 2006]
 I Lastenausgleich Sozialversicherung IV (Art. 27) ... [Aufgehoben am 28. 11. 2006]
 K Lastenausgleich Sozialversicherung EL (Art. 28)
+GA =
+
+GSGn
+WBGn
 
 GA
 
@@ -882,7 +999,23 @@ WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 L Lastenausgleich öffentlicher Verkehr (Art. 29)
 
+x WBG
+
+GA = (
+
+GSGn x 0,67
+
+x VAG) + (
+
+VAGn
+
 GA
+
+GSGn x 0,33
+
+x WBG)
+
+WBGn
 
 = Gemeindeanteil in Franken
 
@@ -895,17 +1028,30 @@ VAG
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 M Lastenausgleich Familienzulagen (Art. 29a) [Eingefügt am 1. 2. 2011]
+GA =
+
+GSGn
+
+x WBG
+
+WBGn
 
 GA
 
 = Gemeindeanteil in Franken
 
-GSGn = Gesamtsaldo zu Gunsten des Kantons gemäss Artikel 29a
+GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 29a
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
-
 N Lastenausgleich neue Aufgabenteilung (Art. 29b) [Eingefügt am 1. 2. 2011]
 Saldo zu Gunsten des Kantons
+GA =
+
+GSzGKn
+
+x WBG
+
+WBGn
 
 GA
 
@@ -921,6 +1067,13 @@ WBG
 = Wohnbevölkerung der Gemeinde
 
 Saldo zu Gunsten der Gemeinden
+ZK =
+
+GSzGGn
+
+x WBG
+
+WBGn
 
 ZK
 
@@ -937,8 +1090,8 @@ WBG
 
 Anhang II
 27.11.2000 G
-BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1. 1.
-2002 in Kraft
+BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1.
+1. 2002 in Kraft
 Änderungen
 25.6.2003 G
 über den Straf- und Massnahmenvollzug, BAG 04–25 (Art. 92), in Kraft am 1. 7. 2004
@@ -947,29 +1100,30 @@ zur Förderung von Gemeindezusammenschlüssen, BAG 05–28 (Art. 11), in Kraft a
 28.11.2006 EG
 zum BG über die Alters- und Hinterlassenenversicherung, BAG 07–84 (II.), in Kraft am 1. 1. 2008
 Übergangsbestimmung
-Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an den
-vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Alters- und Hinterlassenenversicherung für das
-verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
+Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
+den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Alters- und
+
+Hinterlassenenversicherung für das verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
 28.11.2006 EG
 zum BG über die Invalidenversicherung, BAG 07–85 (II.), in Kraft am 1. 1. 2008
 Übergangsbestimmung
-Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an den
-vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das verflossene
-Kalenderjahr noch nach bisherigem Recht zu leisten.
+Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
+den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das
+verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
 29.1.2008 G
 Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 27.11.2008 EG
-
-zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung, BAG
-09–62 (Art. 16), in Kraft am 1. 1. 2010
+zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
+BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
 1.2.2011 G
 BAG 11–105, in Kraft am 1. 1. 2012
 Übergangsbestimmungen
-1. Die nachfolgenden Übergangsbestimmungen bezwecken den Ausgleich der Lastenverschiebungen
-zwischen dem Kanton und den Gemeinden, die sich wegen neuen Aufgaben- und Lastenverteilungen
-seit dem 1. Januar 2002 bis zum Inkrafttreten dieser Änderung ergeben haben.
+1. Die nachfolgenden Übergangsbestimmungen bezwecken den Ausgleich der
+Lastenverschiebungen zwischen dem Kanton und den Gemeinden, die sich wegen neuen
+Aufgaben- und Lastenverteilungen seit dem 1. Januar 2002 bis zum Inkrafttreten dieser
+Änderung ergeben haben.
 2. Der Ausgleich erfolgt gemäss Artikel 29b FILAG. Massgebend sind die Lastenverschiebungen
 gemäss Voranschlag des Jahres des Inkrafttretens dieser Änderung. Der Regierungsrat legt nach
 Anhörung der Interessenverbände der Gemeinden den massgebenden Betrag kantonal
@@ -978,26 +1132,26 @@ letztinstanzlich bis Mitte des dem Inkrafttreten dieser Änderung vorangehenden 
 Gemeinden innerhalb von drei Jahren seit dem Inkrafttreten dieser Änderung den massgebenden
 Betrag erhöhen oder senken und damit allfällige Differenzen korrigieren, welche sich zwischen
 Voranschlag und Rechnung des Jahres des Inkrafttretens dieser Änderung ergeben haben.
-4. Die Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund einer neuen Aufgabenteilung
-im Bereich der Kultur werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich gemäss Artikel
-29b FILAG angerechnet.
-5. Die Lastenverschiebung zwischen Kanton und Gemeinden aufgrund einer neuen Aufgabenteilung im
-Erwachsenen- und Kindesschutzrecht wird ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich
-gemäss Artikel 29b FILAG angerechnet.
+4. Die Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund einer neuen
+Aufgabenteilung im Bereich der Kultur werden ab dem Zeitpunkt ihres Eintretens dem
+Lastenausgleich gemäss Artikel 29b FILAG angerechnet.
+5. Die Lastenverschiebung zwischen Kanton und Gemeinden aufgrund einer neuen
+Aufgabenteilung im Erwachsenen- und Kindesschutzrecht wird ab dem Zeitpunkt ihres Eintretens
+dem Lastenausgleich gemäss Artikel 29b FILAG angerechnet.
 6. Die maximale Mehrbelastung einer Gemeinde aufgrund der Wirkung dieser Änderung gegenüber
 dem Referenzzustand gemäss Ziffer 8 beträgt 2,0 Steueranlagezehntel. Gemeinden, deren
 Mehrbelastung diese Begrenzung übersteigt, erhalten während fünf Jahren die Differenz gemäss
 Ziffer 9 erstattet. Die Differenzzahlungen werden aus dem Fonds für Sonderfälle finanziert.
-7. Die maximale Entlastung einer Gemeinde aufgrund der Wirkung dieser Änderung gegenüber dem
-Referenzzustand gemäss Ziffer 8 beträgt 3,0 Steueranlagezehntel. Die Zahlungen für die Begrenzung
-der maximalen Entlastung während fünf Jahren werden gemäss Ziffer 9 dem Fonds für Sonderfälle
-gutgeschrieben.
+7. Die maximale Entlastung einer Gemeinde aufgrund der Wirkung dieser Änderung gegenüber
+dem Referenzzustand gemäss Ziffer 8 beträgt 3,0 Steueranlagezehntel. Die Zahlungen für die
+Begrenzung der maximalen Entlastung während fünf Jahren werden gemäss Ziffer 9 dem Fonds
+für Sonderfälle gutgeschrieben.
 8. Der Referenzzustand entspricht dem Durchschnitt der finanziellen Gegebenheiten der drei der
-Inkraftsetzung der vorliegenden Änderung vorangegangenen Jahre. Die Belastung beziehungsweise
-Entlastung wird errechnet, indem dem Referenzzustand die sich aufgrund der vorliegenden
-Gesetzesrevision ergebenden Änderungen der finanziellen und rechtlichen Tatbestände der drei der
-Inkraftsetzung der vorliegenden Gesetzesänderung vorangegangenen Jahre gegenübergestellt
-werden.
+Inkraftsetzung der vorliegenden Änderung vorangegangenen Jahre. Die Belastung
+beziehungsweise Entlastung wird errechnet, indem dem Referenzzustand die sich aufgrund der
+vorliegenden Gesetzesrevision ergebenden Änderungen der finanziellen und rechtlichen
+Tatbestände der drei der Inkraftsetzung der vorliegenden Gesetzesänderung vorangegangenen
+Jahre gegenübergestellt werden.
 9. Die Gutschriften und Zahlungen der Sonderfallregelung betragen nach dem Inkrafttreten dieser
 Änderung
 a
@@ -1012,29 +1166,28 @@ c
 
 im fünften Jahr 50 Prozent.
 
-10. Für Gemeinden, welchen vor dem Inkrafttreten dieser Änderung ein Beitrag gemäss Artikel 34 FILAG
-zugesprochen wurde, wird die Übergangsfrist von fünf auf zehn Jahre verlängert.
+10. Für Gemeinden, welchen vor dem Inkrafttreten dieser Änderung ein Beitrag gemäss Artikel 34
+FILAG zugesprochen wurde, wird die Übergangsfrist von fünf auf zehn Jahre verlängert.
 11. Der Regierungsrat regelt durch Verordnung die Übergangsfristen für diejenigen Änderungen des
 Sozialhilfegesetzes, die keine Auswirkung auf die Globalbilanz haben.
-12. Ein Bonus oder Malus gemäss Artikel 80d ff. SHG wird erstmals im Jahre 2014 aufgrund der Daten
-aus den Jahren 2012 und 2013 ermittelt und gemäss Artikel 82 Absatz 3 SHG in die
+12. Ein Bonus oder Malus gemäss Artikel 80d ff. SHG wird erstmals im Jahre 2014 aufgrund der
+Daten aus den Jahren 2012 und 2013 ermittelt und gemäss Artikel 82 Absatz 3 SHG in die
 Lastenausgleichsabrechnung des Jahres 2015 einbezogen.
 13. Sofern im Jahr des Inkrafttretens dieser Änderung die Veränderung der Steueranlage einer
-Gemeinde gegenüber dem Vorjahr den Wirkungen dieser Änderung entspricht, ist der Gemeinderat
-für die Festlegung der Steueranlage und des Voranschlags zuständig.
-
+Gemeinde gegenüber dem Vorjahr den Wirkungen dieser Änderung entspricht, ist der
+Gemeinderat für die Festlegung der Steueranlage und des Voranschlags zuständig.
 14. Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen keine
 Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz aufgenommen.
 Inkraftsetzung der Änderung vom 1. Februar 2011 des Gesetzes vom 27. November 2000 über den
 Finanz- und Lastenausgleich (FILAG) (RRB Nr. 2206 vom 21.12.2011) BAG 12–11
 1. Der Beschluss Nr. 1790 des Regierungsrates vom 26. Oktober 2011 wird aufgehoben.
-2. Die vom Grossen Rat am 1. Februar 2011 beschlossene Änderung des Gesetzes vom 27. November
-2000 über den Finanz- und Lastenausgleich (FILAG; BSG 631.1) tritt wie folgt in Kraft:
+2. Die vom Grossen Rat am 1. Februar 2011 beschlossene Änderung des Gesetzes vom 27.
+November 2000 über den Finanz- und Lastenausgleich (FILAG; BSG 631.1) tritt wie folgt in Kraft:
 a
 
 am 1. August 2012:
-Abschnitt I: Artikel 24 bis 24f und Anhang, Buchstabe F, Abschnitt II: Ziffer 1, Artikel 7, 7a
-und 74; Ziffer 2 und Ziffer 3,
+Abschnitt I: Artikel 24 bis 24f und Anhang, Buchstabe F, Abschnitt II: Ziffer 1, Artikel 7,
+7a und 74; Ziffer 2 und Ziffer 3,
 
 b
 

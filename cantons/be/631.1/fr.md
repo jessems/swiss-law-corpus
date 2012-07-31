@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110824/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/110835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -264,34 +264,141 @@ conformément au registre des habitants des communes.
 
 compensation des charges ou édicte les instructions nécessaires à l'intention des services compétents des
 autres Directions.
-Art. 24
-Traitements du corps enseignant à l’école enfantine et à l’école obligatoire [Teneur du 29. 1. 2008]
-1 Les coûts déterminants pour la compensation des charges conformément à l’article 24, alinéa 1 de la loi
+Art. 24 [Teneur du 1. 2. 2011]
+Traitements du corps enseignant à l'école enfantine et à l'école obligatoire
+1. Répartition des coûts entre le canton et les communes [Teneur du 1. 2. 2011]
+1 Les coûts visés à l'article 24, alinéa 1 de la loi du 20 janvier 1993 sur le statut du corps enseignant (LSE)
 
-du 20 janvier 1993 sur le statut du corps enseignant (LSE) [RSB 430.250] et à l’article 14e, alinéa 1 de la
-loi du 19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210] sont financés à hauteur de 25 à 35 pour
-cent par l’ensemble des communes. [Teneur du 29. 1. 2008]
-2 La part de chaque commune est déterminée
+[RSB 430.250] et à l'article 14e, alinéa 1 de la loi du 19 mars 1992 sur l'école obligatoire (LEO) [RSB
+432.210] sont financés à hauteur de 30 pour cent par l'ensemble des communes et de 70 pour cent par le
 
+canton. Ils sont établis et décomptés chaque année scolaire.
+2 La part des coûts au sens de l'alinéa 1 imputable à chaque commune est calculée selon la formule F
+
+indiquée en annexe.
+3 Le canton finance pour chaque commune 50 pour cent de la part des coûts au sens de l'alinéa 2.
+
+L'article 24a est réservé.
+4 Il finance en outre une part de 20 pour cent des coûts au sens de l'alinéa 1, qui est échelonnée en
+
+fonction du nombre d'élèves ainsi que des charges géo-topographiques et socio-démographiques des
+communes. Cette part est versée à la commune de domicile.
+5 Le Conseil-exécutif définit par voie d'ordonnance les critères déterminants pour le calcul des parts au
+
+sens de l'alinéa 4. L'article 18, alinéa 2 et l'article 21a, alinéa 2 s'appliquent par analogie.
+6 Les communes assument les coûts restants après déduction des parts du canton prévues aux alinéas 3
+
+et 4.
+Art. 24a [Introduit le 1. 2. 2011]
+2. Réglementation dérogatoire
+1 La Direction de l'instruction publique peut fixer une participation cantonale plus élevée pour les
+
+communes sur lesquelles l'école obligatoire fait peser des charges financières particulièrement lourdes.
+2 Le Conseil-exécutif définit les critères déterminants par voie d'ordonnance. Pour ce faire, il tient compte
+
+en particulier
 a
 
-à raison de 30 pour cent par le nombre d'élèves,
+de la situation de la commune dans la région linguistique,
 
 b
 
-à raison de 50 pour cent par la population résidante,
+des conditions topographiques et de la structure de l'habitat,
 
 c
 
-à raison de 20 pour cent par le nombre de classes.
+de la proportion des élèves rapportée à la population.
 
-3 Il incombe à la commune-siège de l'école de répercuter la part des charges imputées aux communes en
+3 L'augmentation de la participation cantonale au sens de l'alinéa 1 ne dépasse pas, au total, un pour cent
 
-fonction du nombre de classes pour les élèves venant de l'extérieur.
-4 Les parts des communes sont calculées conformément à la formule F indiquée en annexe.
+des coûts au sens de l'article 24, alinéa 1.
+4 Les coûts supplémentaires que le canton prend ainsi en charge sont intégrés dans le calcul de la
 
+répartition des coûts conformément à l'article 24, alinéa 1.
+5 Le Conseil-exécutif peut déléguer les compétences visées à l'alinéa 2 à la Direction de l'instruction
+
+publique par voie d'ordonnance.
+Art. 24b [Introduit le 1. 2. 2011]
+3. Fréquentation d'une école dans une autre commune
+1 Si un ou une enfant fréquente une école qui n'est pas située dans la commune où il ou elle a son
+
+domicile civil, la commune de domicile doit verser à la commune où se trouve l'école une participation aux
+frais de traitement ainsi qu'une contribution aux coûts d'exploitation et d'infrastructure scolaires.
+2 La participation aux frais de traitement correspond à 50 pour cent de la part des coûts que la commune
+
+où se trouve l'école doit assumer pour chaque élève conformément à l'article 24, alinéa 2.
+3 La contribution aux coûts d'exploitation et d'infrastructure scolaires est calculée sur la base des coûts
+
+que l'ensemble des communes consacre en moyenne à l'exploitation et à l'infrastructure de leurs écoles.
+Le canton établit ces coûts périodiquement.
+4 Les communes concernées peuvent adopter une réglementation différente.
+
+Art. 24c [Introduit le 1. 2. 2011]
+4. Enseignement gymnasial de 9e année
+1 Les traitements du corps enseignant affecté à l'enseignement gymnasial de 9e année sont financés
+
+conformément à l'article 24.
+2 Si un ou une enfant suit l'enseignement gymnasial de 9e année au gymnase, la commune de domicile
+
+verse au canton une participation aux frais de traitement correspondant à 50 pour cent des coûts par élève
+afférents aux traitements du corps enseignant calculés sur une moyenne de toutes les classes
+gymnasiales de 9e année.
+3 Si l'enseignement gymnasial de 9e année est dispensé dans un établissement communal de la scolarité
+
+obligatoire, la commune prend en charge les coûts d'exploitation et d'infrastructure de l'école.
+4 Si un ou une enfant suit l'enseignement gymnasial de 9e année au gymnase, la commune de domicile
+
+a
+
+verse au canton une contribution aux coûts d'exploitation et d'infrastructure de l'école qui est
+calculée sur la base des coûts moyens de l'ensemble des communes selon l'article 24b, alinéa 3,
+compte non tenu de la valeur locative;
+
+b
+
+prend en charge les frais induits par le transport nécessaire des élèves jusqu'au lieu de formation
+le plus proche.
+
+Art. 24d [Introduit le 1. 2. 2011]
+5. Fréquentation scolaire intercantonale
+a. Elèves extracantonaux
+1 Pour les enfants qui ont leur domicile civil en dehors du canton, le canton prend en charge la
+
+participation aux frais de traitement conformément à l'article 24b, alinéa 2.
+2 Il verse en outre à la commune où se trouve l'école, à titre de contribution aux coûts d'exploitation et
+
+d'infrastructure de l'école, 30 pour cent de la contribution aux écolages perçue. Si aucune contribution aux
+écolages n'est perçue, la contribution en question correspond à 30 pour cent du tarif fixé par la Convention
+scolaire régionale du 23 novembre 2007 concernant l'accueil réciproque d'élèves et le versement de
+contributions (CSR 2009) [RSB 439.14].
+Art. 24e [Introduit le 1. 2. 2011]
+b. Elèves bernois
+Lorsque le canton doit verser une contribution aux écolages supérieure à 4000 francs pour un élève
+bernois ou une élève bernoise suivant une formation proposée dans un autre canton, il facture à la
+commune de domicile les pourcentages suivants de la contribution aux écolages versée:
+a
+
+35 pour cent à titre de participation aux frais de traitement,
+
+b
+
+30 pour cent à titre de contribution aux coûts d'exploitation et d'infrastructure de l'école.
+
+Art. 24f [Introduit le 1. 2. 2011]
+6. Enfants requérants d'asile
+1 Pour les enfants requérants d'asile, le canton prend en charge la participation aux frais de traitement
+
+conformément à l'article 24b, alinéa 2.
+2 Les coûts supplémentaires que le canton prend ainsi en charge sont intégrés dans le calcul de la
+
+répartition des coûts conformément à l'article 24, alinéa 1.
+3 La part des coûts visée à l'article 24, alinéa 4 n'est pas versée à la commune de domicile concernée.
+4 Le canton peut verser une contribution aux coûts d'exploitation et d'infrastructure scolaires générés par
+
+les classes de préparation au retour.
 Art. 25
 Aide sociale
+
 1 Les coûts déterminants pour la compensation des charges conformément à la législation sur l'aide
 
 sociale [Teneur du 25. 6. 2003] sont financés à 50 pour cent par le canton et à 50 pour cent par l'ensemble
@@ -320,7 +427,6 @@ Transports publics
 aux mesures tarifaires et aux transports touristiques conformément aux articles 4, 5, 6, 8 et 9 de la loi du
 16 septembre 1993 sur les transports publics [RSB 762.4] sont financées pour un tiers par l'ensemble des
 communes.
-
 2 La part de chaque commune est déterminée pour deux tiers en fonction de l'offre de transports publics
 
 et pour un tiers en fonction de la population résidante.
@@ -353,6 +459,7 @@ N indiquée en annexe.
 
 l'alinéa 1 à l'évolution des coûts liée au renchérissement.
 V. Interdiction de porter atteinte au système de péréquation
+
 Art. 30
 Le critère de la capacité contributive ne doit être pris en compte ni dans des textes législatifs, règlements
 ou accords concernant les cas suivants ni dans leur exécution:
@@ -402,7 +509,6 @@ l'édiction d'ordonnances ou la modification significative d'ordonnances relativ
 3 Il procède également à l‘audition des communes remplissant des fonctions de centre urbain avant de
 
 fixer les charges de centre urbain (art. 13) et le montant de l'indemnité forfaitaire (art. 15). [Teneur du 1. 2.
-
 2011]
 
 Art. 32
@@ -435,6 +541,7 @@ Compensation en cas de fusion de communes
 
 sur la dotation minimale ou sur les mesures prises en faveur des communes supportant des charges
 financières particulièrement lourdes, la compensation totale ou partielle de la différence pendant une
+
 période transitoire de dix ans au plus. Il peut décider par voie d'ordonnance que l'allongement de la durée
 de la période transitoire entraîne la réduction du montant de la compensation. [Teneur du 1. 2. 2011]
 2 Le Conseil-exécutif peut verser aux communes désireuses de fusionner des prestations
@@ -468,7 +575,6 @@ vertu de faits incorrectement ou incomplètement établis doivent être rembours
 2 Les prestations complémentaires conformément à l'article 10 et à l'article 15 remboursées sont créditées
 
 au Fonds pour les cas spéciaux.
-
 3 Si les montants des prestations compensatoires ou de la part communale ont été fixés de manière
 
 incorrecte par la faute d'une commune, en violation de règles de droit ou en vertu de faits incorrectement
@@ -499,6 +605,7 @@ Exigibilité et paiement d'intérêts
 1 Un intérêt moratoire est dû en cas de retard dans le paiement des obligations que la présente loi impose
 
 au canton et aux communes.
+
 2 Si le canton ou une commune doivent rembourser une somme, une bonification d'intérêt est calculée sur
 
 ladite somme pour la période écoulée depuis le paiement de la prestation.
@@ -526,7 +633,6 @@ Sur dénonciation ou d'office, le canton réduit, en sa qualité d'autorité de 
 loi sur les communes, la quotité d'impôt des communes qui ne la réduisent pas d'elles-mêmes à hauteur
 du transfert de la charge fiscale prescrit à l'article 44.
 Art. 43
-
 Nouvelle base d'imposition cantonale
 1 A la date d'entrée en vigueur de la présente loi, la quotité d'impôt du canton augmente par rapport à
 
@@ -560,6 +666,7 @@ théorique d'imposition.
 3 Le conseil communal est compétent pour arrêter la quotité d'impôt et le budget pour autant que la
 
 nouvelle quotité d'impôt n'excède pas la base théorique d'imposition conformément au 2e alinéa.
+
 4 Une nouvelle quotité d'impôt supérieure à la base théorique d'imposition doit être présentée comme une
 
 hausse communale d'impôts et soumise au vote des citoyens et citoyennes de la commune.
@@ -602,7 +709,6 @@ d'impôt au-dessus de la quotité d'impôt moyenne pondérée de toutes les comm
 prestation correspondant à la différence, exprimée en dixièmes de quotité d'impôt, de l'allégement dont
 elles bénéficient par rapport à la moyenne pondérée de toutes les communes additionnée de 0,5 dixième
 de quotité d'impôt.
-
 2 Les communes dont l'IRH est inférieur à 100 et dont la quotité d'impôt est inférieure ou égale à une
 
 valeur située 0,5 dixième de quotité d'impôt au-dessus de la quotité d'impôt moyenne pondérée de toutes
@@ -777,7 +883,6 @@ Les textes législatifs suivants sont modifiés:
 2. Loi du 11 février 1975 sur l'encouragement des activités culturelles (LEAC) [RSB 423.11]:
 3. Loi du 15 septembre 1992 sur la protection de la nature [RSB 426.11]:
 4. Loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) [RSB 430.250]:
-
 5. Loi du 23 mai 1989 sur les subventions versées pour les installations de tir et pour le tir hors
 service [RSB 525.2]:
 6. Loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11]:
@@ -801,6 +906,7 @@ développement du tourisme (LDT); RSB 935.211]:
 Art. 54
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
+
 1. loi du 9 décembre 1991 sur la péréquation financière (RSB 631.1),
 2. loi du 18 mars 1997 portant introduction de la loi fédérale sur les allocations familiales dans
 l'agriculture (RSB 917.14),
@@ -879,50 +985,23 @@ E Indemnisation forfaitaire des charges de centre urbain de la commune de Thoune
 prestations compensatoires versées par les communes de l'agglomération de Thoune ... [Abrogée le
 1. 2. 2011]
 
-F Compensation des charges «traitements du corps enseignant» (art. 24) [Teneur du 25. 9. 2005]
+F Compensation des charges «traitements du corps enseignant» (art. 24) [Teneur du 1. 2. 2011]
+
 PCo =
-
-(SCos x 0,3
-
-x ECo) + (
-
-ECos
-
-SCos x 0,5
-
-x PRCo) + (
-
-PRCos
-
-PCo
-
-= Part de la commune en francs
 
 SCos
 
-= Somme de l'ensemble des communes selon l'art. 24
+x PTCo
 
-ECos
+PTCos
 
-= Nombre d'élèves de l'ensemble des communes
+PCo
 
-ECo
+= Part de la commune en francs par degré d'enseignement
 
-= Nombre d'élèves de la commune
-
-SCos x 0,2
-
-x CICo)
-
-CICos
-
-PRCos = Population résidante de l'ensemble des communes
-PRCo = Population résidante de la commune
-CICos = Nombre de classes de l'ensemble des communes
-CICo
-
-= Nombre de classes de la commune
-
+SCos = Somme des coûts selon l'article 24, alinéa 1
+PTCos = Nombre de postes à plein temps de l'ensemble des communes
+PTCo = Nombre de postes à plein temps de la commune
 G Compensation des charges «aide sociale» (art. 25) [Teneur du 25. 6. 2003]
 PCo =
 
@@ -948,13 +1027,14 @@ K Compensation des charges «assurance sociale PC» (art. 28) ... [Teneur du 25.
 PCo =
 
 SCos
+
+x PRCo
+
 PRCos
 
 PCo
 
 = Part de la commune en francs
-
-x PRCo
 
 SCos
 
@@ -1016,14 +1096,13 @@ Solde en faveur du canton
 PCo =
 
 STCan
-
-x PRCo
-
 PRCos
 
 PCo
 
 = Part de la commune en francs
+
+x PRCo
 
 STCan = Solde total en faveur du canton selon l'article 29a
 PRCos = Population résidante de l'ensemble des communes
@@ -1052,7 +1131,6 @@ Modifications
 ROB 04–25 (art. 92); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 7. 2004
 25.11.2004 L
 ROB 05–28 (art. 11); L sur l'encouragement des fusions de communes (L sur les fusions de communes,
-
 LFCo); en vigueur dès le 1. 6. 2005
 25.9.2005 L
 ROB 07–53 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le 1. 8. 2007
@@ -1070,7 +1148,7 @@ ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA)
 ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
 et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
 1.2.2011 L
-ROB 11–105; en vigueur dès le 1. 1. 2012
+ROB 11–105; en vigueur dès le 1. 1. 2012 et le 1. 8. 2012
 Dispositions transitoires
 1. Les dispositions transitoires qui suivent ont pour but de compenser les transferts de charges
 entre le canton et les communes résultant de nouvelles répartitions des tâches et des charges
@@ -1081,6 +1159,7 @@ de charges prévus au budget de l'année de l'entrée en vigueur de la présente
 audition des groupements d'intérêts des communes, le Conseil-exécutif fixe, en qualité de
 dernière instance cantonale, le montant déterminant avant le milieu de l'année précédant l'entrée
 en vigueur de la présente modification.
+
 3. Après audition des groupements d'intérêts des communes, le Conseil-exécutif peut, en qualité de
 dernière instance cantonale, dans un délai de trois ans suivant l'entrée en vigueur de la présente
 modification, augmenter ou réduire le montant déterminant afin de corriger les éventuelles
@@ -1106,7 +1185,6 @@ précédant l'entrée en vigueur de la présente modification. Le supplément de
 l'allégement sont calculés en confrontant la situation de référence et les changements que la
 présente modification de loi fait subir aux conditions financières et juridiques des trois années
 précédant l'entrée en vigueur de la présente modification.
-
 9. Les prestations relevant de la réglementation des cas spéciaux sont perçues selon les
 pourcentages suivants à partir de l'entrée en vigueur de la présente modification:
 a
@@ -1139,6 +1217,7 @@ Entrée en vigueur de la modification du 1er février 2011 de la loi du 27 novem
 péréquation financière et la compensation des charges (LPFC) (ACE no 2206 du 21.12.2011) – ROB
 12–11
 1. L'arrêté du Conseil-exécutif no 1790 du 26 octobre 2011 est abrogé.
+
 2. La modification de la loi du 27 novembre 2000 sur la péréquation financière et la compensation
 des charges (LPFC; RSB 631.1), adoptée par le Grand Conseil le 1er février 2011, entre en
 vigueur comme suit:
@@ -1147,5 +1226,6 @@ section I: articles 24 à 24f et annexe I, lettre F, section II: chiffre 1, arti
 chiffre 2 et chiffre 3,
 b. le 1er janvier 2012:
 les autres modifications.
+
 3. Le présent arrêté est publié en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les
 publications officielles (LPO) [RSB 103.1] (publication extraordinaire).
