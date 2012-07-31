@@ -1,581 +1,1055 @@
 ---
 jurisdiction: "FR"
 number: "866.1.11"
-title: "Reglement über die Beschäftigung und die Arbeitslosenhilfe"
+title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/22208/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/22217/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "pdf"
 ---
 
 866.1.11
-Règlement
-du 6 juillet 1999
+Règlement sur l'emploi et le marché du travail (REMT)
+du 02.07.2012 (version entrée en vigueur le 01.08.2012)
 
-sur l’emploi et l’aide aux chômeurs (REAC)
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi du 6 octobre 2010 sur l'emploi et le marché du travail (LEMT);
+Vu le règlement du 29 juin 1999 sur la sécurité des données personnelles
+(RSD);
+Vu le code du 23 mai 1991 de procédure et de juridiction administrative
+(CPJA);
+Vu la loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location
+de services (LSE);
+Vu la loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et
+l'indemnité en cas d'insolvabilité (LACI) et l'ordonnance du 31 août 1983
+sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité
+(OACI);
+Vu la loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat
+et le commerce (LTr);
+Vu la loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA) et l'or donnance du 19 décembre 1983 sur la prévention des accidents et des mala dies professionnelles (OPA);
+Vu la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail
+et de salaire applicables aux travailleurs détachés en Suisse et sur les me sures d'accompagnement (Loi sur les travailleurs détachés);
+Vu la loi fédérale du 17 juin 2005 concernant des mesures en matière de
+lutte contre le travail au noir (LTN);
+Sur la proposition de la Direction de l'économie et de l'emploi,
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 25 juin 1982 sur l’assurance-chômage obligatoire et
-l’indemnité en cas d’insolvabilité (LACI) ;
-Vu la loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location
-de services (LSE) ;
-Vu la loi du 13 novembre 1996 sur l’emploi et l’aide aux chômeurs
-(LEAC) ;
-Sur la proposition de la Direction de l’économie, des transports et de
-l’énergie,
-
-Arrête :
-CHAPITRE PREMIER
-Autorités d’exécution
-Art. 1
-Direction de l’économie et de l’emploi (art. 4 LEAC)
-1 La Direction de l’économie et de l’emploi (ci-après : la Direction) définit
-la politique cantonale en matière de lutte contre le chômage.
-2 Elle édicte le règlement d’organisation des commissions tripartites.
-Art. 2
-
-Service public de l’emploi (art. 6 LEAC)
-a) Organisation et attributions
-1 Le Service public de l’emploi (ci-après : le Service) est organisé de façon
-à exécuter les tâches découlant de la LSE et de la LACI.
-2 Il exerce les attributions suivantes :
-a) il attribue les mandats aux organisateurs de mesures relatives au marché
-du travail et en définit les modalités ;
-b) il entretient un contact permanent avec les milieux économiques, les
-collectivités
-publiques,
-les
-services
-sociaux,
-l’orientation
-professionnelle et les institutions concernés par la lutte contre le
+Arrête:
 1
 
-Emploi et aide aux chômeurs – R
+Autorités d'exécution
+
+Art. 1
+Service public de l'emploi (art. 7 LEMT)
+1
+Le Service public de l'emploi (ci-après: le Service) est organisé de façon à
+exécuter les tâches découlant de la LEMT.
+1
 
 866.1.11
 
-chômage et leur propose, si nécessaire, des conventions de
-collaboration ;
-c) il garantit une gestion financière conforme aux prescriptions des droits
-fédéral et cantonal ;
-d) il élabore les rapports de gestion requis par la Direction ;
-e) il prononce les décisions notamment en matière :
-1. d’aptitude au placement des assurés
-2. de suspensions dans l’exercice du droit à l’indemnité, pour autant
-que cette compétence ne soit pas attribuée à une autre autorité
-3. de libération de l’obligation de restituer
-4. d’allocations de formation
-5. d’encouragement à l’activité indépendante
-6. d’indemnités en cas de réduction d’horaire de travail et
-d’intempéries.
+Emploi et marché du travail – R
+2
+
+Il comprend notamment les offices régionaux de placement (ci-après: les
+offices régionaux), l'unité de la surveillance du marché du travail, l'unité de
+l'inspection du travail et l'unité de la logistique des mesures relatives au
+marché du travail.
+Art. 2
+Médecins-conseils (art. 14 LEMT)
+1
+Le mandat de prestations entre le Service et le ou la médecin-conseil dé termine notamment l'étendue de l'intervention du ou de la médecin ainsi que
+les frais qui y sont liés.
+2
+Dans la mesure où l'organe de collaboration interinstitutionnel requiert luimême l'intervention du ou de la médecin-conseil, les frais de cette interven tion sont répartis selon une convention passée entre ces deux parties.
+3
+Les autres services de l'Etat et les services communaux peuvent également
+commander le recours au ou à la médecin-conseil, à la condition que la législation qui leur est applicable le prévoie et qu'ils prennent en charge l'en semble des frais liés à cette démarche. Les frais d'intervention sont définis
+selon une convention passée entre le service compétent et le ou la médecinconseil.
 Art. 3
 
-b) Statut du personnel
-
-Le personnel du Service est engagé conformément à la législation relative
-au personnel de l’Etat, sous réserve de suppression de poste consécutive à
-une diminution du nombre de demandeurs d’emploi.
+Commission cantonale de l'emploi et du marché du travail (art.
+15 à 18 LEMT) – Echange de données
+1
+Les membres de la Commission cantonale de l'emploi et du marché du tra vail (ci-après: la Commission) et de ses bureaux s'échangent les informations nécessaires à l'accomplissement de leurs tâches, notamment celles qui
+sont définies à l'article 16 LEMT, en respectant les principes de proportion nalité et de finalité.
+2
+Ils s'échangent principalement des données d'identifications, des données
+relatives à la situation financière et sociale des personnes et des entreprises
+concernées ainsi que des données ayant trait aux infractions en lien avec le
+marché du travail.
+3
+L'accès aux données peut être accordé au moyen d'une procédure d'appel,
+au sens de l'article 2 RSD.
 Art. 4
 
-Office communal du travail (art. 12 LEAC)
+Commission cantonale de l'emploi et du marché du travail (art.
+15 à 18 LEMT) – Composition des bureaux (art. 18 LEMT)
+1
+Les bureaux sont composés de sept membres, présidence comprise. Parmi
+ces sept membres, deux personnes représentent les associations patronales,
+deux personnes représentent les associations de travailleurs et travailleuses
+et trois personnes représentent l'Etat. Pour chacun des milieux représentés,
+au moins un représentant ou une représentante doit être membre de la Commission.
+2
 
-1 L’office communal du travail remplit avec le demandeur d’emploi les
+866.1.11
 
-formules nécessaires à son inscription au chômage.
-2 Pour tout renseignement relatif à la situation de chômage du demandeur
+Emploi et marché du travail – R
+2
 
-d’emploi, il remet à ce dernier l’adresse de l’office régional de placement
-(ci-après : l’office régional) compétent ainsi que les adresses des caisses de
-chômage du canton.
+Le ou la chef-fe du Service assure la présidence des bureaux. Les autres
+membres sont désignés par le Conseil d'Etat.
+3
+Avec l'accord de la Commission, les bureaux peuvent s'adjoindre, si nécessaire, un ou plusieurs membres experts. Ces derniers n'ont qu'une voix
+consultative.
 Art. 5
 
-Commission cantonale de l’emploi (art. 14 LEAC)
-a) Statut
-1 La Commission cantonale de l’emploi (ci-après : la Commission) est
-rattachée administrativement à la Direction.
-2 Le Service assure son secrétariat.
-
-Art. 6
-b) Attributions
-1 La Commission est consultée notamment sur les points suivants :
-a) la politique contractuelle et la politique relative au placement ;
-
+Commissions particulières (art. 19 LEMT) – Institution et organisation
+1
+L'institution de commissions particulières est ordonnée par le Conseil
+d'Etat, sur la proposition de la Direction de l'économie et de l'emploi ou de
+la Commission.
 2
-
-Emploi et aide aux chômeurs – R
-
-866.1.11
-
-b) les lignes directrices et les objectifs de la politique cantonale en matière
-de lutte contre le chômage ;
-c) les projets de loi et de règlements relatifs à l’emploi et l’aide aux
-chômeurs.
-2 Elle exerce en outre les attributions suivantes :
-a) elle formule toute proposition utile visant à améliorer la situation du
-marché du travail ;
-b) elle préavise le rapport de révision du Fonds cantonal de l’emploi établi
-à l’attention de la Direction. Elle nomme à cet effet une souscommission financière.
+Le Conseil d'Etat nomme le président ou la présidente ainsi que les autres
+membres des commissions particulières, dont le nombre dépend des besoins
+de la question abordée.
+Art. 6
+Commissions particulières (art. 19 LEMT) – Fonctionnement
+1
+Les commissions cantonales instituées selon l'article 19 LEMT se
+réunissent au moins deux fois par année et aussi souvent que le président ou
+la présidente l'estime nécessaire.
+2
+Elles ne peuvent délibérer que si la majorité des membres est présente.
+3
+Les commissions prennent leurs décisions à la majorité des membres qui
+se prononcent, le vote du président ou de la présidente départageant en cas
+d'égalité de voix.
 Art. 7
+Formation du personnel (art. 20 LEMT)
+1
+Le Service veille à ce que le personnel présente la formation requise par la
+législation fédérale, notamment pour les personnes chargées du suivi et du
+conseil des demandeurs et demandeuses d'emploi ainsi que pour les
+membres de l'inspection du travail et de la surveillance du marché du travail.
+2
+Il applique les directives fédérales relatives aux domaines concernés, qui
+prévalent sur la législation cantonale en matière de personnel.
 
-c) Fonctionnement
-
-1 La Commission se réunit au moins deux fois par an et aussi souvent que le
-
-président l’estime nécessaire. Elle doit être convoquée, en outre, à la
-demande de trois membres.
-2 Elle ne peut délibérer que si la majorité de ses membres est présente.
-3 Elle prend ses décisions à la majorité des membres qui se prononcent, le
-vote du président départageant en cas d’égalité de voix.
-CHAPITRE 2
-Application de la LSE
-Art. 8
-
-Demande d’autorisation (art. 15 LEAC)
-
-1 La demande d’autorisation d’exercer le placement privé ou la location de
-
-services est présentée au Service.
-2 L’entreprise requérante se conforme aux instructions figurant sur les
-formules officielles et aux directives du Service.
-Art. 9
-
-Sûretés
-
-1 Le bailleur de services dépose les sûretés nécessaires auprès du Service.
-2 Le Service peut déléguer à des tiers le soin de conserver les sûretés.
-
-Art. 10
-
-Réexamen
-
-Le Service réexamine périodiquement le bien-fondé du maintien de
-l’autorisation.
-Art. 11
-
-Emoluments
-
-1 L’émolument perçu pour l’octroi de l’autorisation s’élève à 1000 francs au
-
-plus.
 3
 
-Emploi et aide aux chômeurs – R
-
 866.1.11
 
-2
+Emploi et marché du travail – R
 
-L’émolument perçu pour la modification de l’autorisation s’élève à
-500 francs au plus.
-3 Les émoluments sont fixés en fonction du travail engendré par l’examen
-de la demande.
+2
+2.1
+
+Dispositions d'application de la législation fédérale
+Application de la LSE
+
+Art. 8
+Autorisations – Demande d'autorisation (art. 21 LEMT)
+1
+La demande d'autorisation d'exercer le placement privé ou la location de
+services est présentée au Service.
+2
+L'entreprise qui requiert une autorisation ou la révision de cette dernière se
+conforme aux prescriptions figurant sur les formules officielles et aux instructions du Service.
+Art. 9
+
+Autorisations – Cas de peu de gravité et délai raisonnable (art.
+21 al. 2 LEMT)
+1
+On entend par cas de peu de gravité les manquements à la LSE qui ne
+causent pas de dommage au travailleur ou à la travailleuse, à la condition
+que ces manquements ne soient pas commis de façon répétée.
+2
+On entend par délai raisonnable un délai d'une durée maximale de trois
+mois.
+Art. 10
+Réexamen (art. 22 LEMT)
+1
+Le réexamen des autorisations de placement privé et de location de services doit être effectué au moins tous les cinq ans ou sur demande de la
+Commission.
+Art. 11
+Emoluments (art. 24 LEMT)
+1
+L'émolument perçu pour l'octroi de l'autorisation s'élève à 1500 francs au
+plus.
+2
+L'émolument perçu pour la modification de l'autorisation s'élève à 800
+francs au plus.
+2.2
+
+Application de la LACI
+
 Art. 12
 
-Obligation de renseigner
-
-1 A la requête du Service, les entreprises de placement privé ou de location
-
-de services fournissent tous les renseignements et les documents
-nécessaires.
-2 Elles renseignent d’office l’autorité précitée sur tout fait parvenant à leur
-connaissance, qui se révèle d’une importance notable pour la surveillance
-du marché de l’emploi.
-Art. 13
-
-Avis de licenciements et de fermetures d’entreprises (art. 17
-LEAC)
-1 Les annonces relatives aux licenciements collectifs et aux fermetures
-d’entreprises sont faites auprès du Service, au moyen de la formule
-officielle, au plus tard le jour où la résiliation des rapports de travail est
-notifiée aux travailleurs.
-2 Le Service veille à ce que les employeurs élaborent un plan social. Il met
-ses services à leur disposition afin d’assurer la réinsertion professionnelle
-des travailleurs.
-Art. 14
-
-Annonces de places vacantes (art. 18 LEAC)
-
-1 Tous les postes à repourvoir doivent être annoncés au Service.
-2 Les annonces se font simultanément à toute publication dans les médias,
-au moyen de la formule officielle.
-
-Art. 15
-
-Mesures de lutte contre le chômage
-
-1 Le
-
-Service met à la disposition des demandeurs d’emploi une offre
-suffisante de mesures de qualification, de perfectionnement et de
-reconversion professionnels.
-2 Il en assure le contrôle de qualité et veille à leur saine gestion financière.
+Inscription des demandeurs et demandeuses d'emploi (art. 32
+LEMT) par les offices régionaux
+1
+Les offices régionaux fournissent leur assistance aux demandeurs et demandeuses d'emploi qui s'inscrivent.
 
 4
 
-Emploi et aide aux chômeurs – R
-
 866.1.11
 
-CHAPITRE 3
-Application de la LACI
-Art. 16
+Emploi et marché du travail – R
+2
 
-Caisse publique de chômage (art. 19 LEAC)
-a) Responsabilité
-L’Etat de Fribourg assume la responsabilité de la Caisse publique de
-chômage (ci-après : la Caisse publique) envers la Confédération, selon
-l’article 82 LACI.
-Art. 17
+Ils renseignent les demandeurs et demandeuses d'emploi sur leur situation
+de chômage et établissent une liste des documents à fournir selon les prescriptions du droit fédéral. Ils leur remettent les adresses des caisses de chô mage du canton.
+3
+Conformément au droit fédéral, ils introduisent, au plus tard dans les sept
+jours suivant l'inscription, les données des demandeurs et demandeuses
+d'emploi dans le système d'information en matière de placement et de mar ché de travail (PLASTA) et remettent à ces derniers les documents destinés
+à la caisse. Ils veillent à ce que les documents remis par les demandeurs et
+demandeuses d'emploi soient numérisés et attribués aux dossiers PLASTA
+respectifs.
+4
+Conformément au droit fédéral, ils convoquent les demandeurs et demandeuses d'emploi à une séance d'information ainsi qu'à un entretien de
+conseil, au plus tard dans les quinze jours suivant leur inscription.
+Art. 13
 
-b) Usagers
-
-1 La Caisse publique est ouverte à toutes les personnes domiciliées sur le
-
-territoire du canton de Fribourg.
-2 Elle est, en outre, à la disposition des entreprises situées dans le canton
-pour verser les indemnités en cas de réduction de l’horaire de travail et
-d’intempéries.
-3 Elle est seule compétente pour verser les indemnités en cas
-d’insolvabilité.
-Art. 18
-
-c) Organisation
-
-1 La Caisse publique est dirigée par un administrateur, responsable de la
-
-gestion.
-2 L’administrateur et le personnel sont soumis à la législation relative au
-personnel de l’Etat.
-Art. 19
-
-d) Gestion
-
-1 L’administrateur gère la Caisse publique conformément aux prescriptions
-
-du droit fédéral et du droit cantonal.
-2 Il prend toutes les mesures utiles en vue d’en assurer une gestion
-rationnelle.
-3 Il représente l’établissement envers les tiers ainsi qu’en cas de litige.
-Art. 20
-e) Droit de représentation
-Pour les opérations financières, la Caisse publique est engagée par la
-signature collective à deux de l’administrateur et de l’un des collaborateurs
-responsables de la comptabilité et des paiements ou par la signature
-collective à deux de l’une de ces personnes et du secrétaire général de la
-Direction.
+Inscription des demandeurs et demandeuses d'emploi (art. 32
+LEMT) par les communes
+1
+Les communes qui ont une population supérieure à 5000 habitants ou les
+chefs-lieux des districts du canton peuvent conserver la compétence d'inscrire les demandeurs et demandeuses d'emploi. Ils en informent le Service.
+2
+L'office communal du travail remplit avec les demandeurs et demandeuses
+d'emploi les formules nécessaires à leur inscription au chômage. Il est compétent pour vérifier leur domicile et signale toute modification à l'office régional compétent.
+3
+Pour tout renseignement relatif à la situation de chômage des demandeurs
+et demandeuses d'emploi, il remet à ces derniers l'adresse de l'office régio nal compétent ainsi que les adresses des caisses de chômage du canton.
+Art. 14
+Procédure de désinscription (art. 32 LEMT)
+1
+Les offices régionaux procèdent à la désinscription des demandeurs et demandeuses d'emploi.
+2
+Sur requête des demandeurs et demandeuses d'emploi ou des autorités
+compétentes en matière d'aide sociale, la désinscription fait l'objet d'une décision motivée au sens du droit de procédure.
 
 5
 
-Emploi et aide aux chômeurs – R
-
-Art. 21
-
 866.1.11
 
-f) Offices de paiement
+Emploi et marché du travail – R
 
-Au besoin, des offices de paiement peuvent être créés dans les districts,
-avec l’accord de la Direction.
-Art. 22
+2.3
 
-Système électronique d’information (art. 20 LEAC)
+Application de la LTr
 
-Le Service édicte des directives quant à l’utilisation du système PLASTA
-par les offices communaux du travail.
-Art. 23
+Art. 15
 
-Projet cadre des mesures relatives au marché du travail
-
-1 Le Service établit un projet cadre des mesures relatives au marché du
-
-travail conformément au droit fédéral. Le Fonds cantonal de l’emploi prend
-en charge la part cantonale de financement.
-2 Le Service traite les demandes émanant des organisateurs de mesures et
-répond du déroulement des mesures envers l’autorité fédérale.
-3 Il assure le financement des mesures sur la base de subventions versées
-par la Confédération.
-CHAPITRE 4
-Mesures cantonales
-Art. 24
-
-Saisie de la Commission paritaire (art. 10 al. 6 LEAC)
-
+Activités prohibées durant les dimanches et les jours fériés (art.
+49 LEMT)
 1
+La législation fédérale est applicable à l'engagement de travailleurs et tra vailleuses durant les dimanches et les jours fériés.
+2
+Il est en outre interdit, notamment pour les personnes exerçant une profession indépendante, de se livrer à des activités professionnelles troublant la
+tranquillité publique, telles des activités manifestes ou bruyantes, sous réserve d'une autorisation de l'autorité compétente.
+Art. 16
 
-Constitue une procédure de transfert le passage pour un demandeur
-d’emploi du régime des mesures de réinsertion professionnelle, au sens de
-la LEAC, aux mesures d’insertion sociale, au sens de la loi sur l’aide
-sociale, ou vice versa.
-2 Un litige portant sur la réalisation d’une condition légale et pouvant faire
-l’objet d’un recours ne peut être porté devant la Commission paritaire.
-Art. 25
-
-Ayants droit (art. 22 al. 1 LEAC)
-
-1 Est réputée demandeur d’emploi la personne qui est inscrite auprès de
-
-l’office régional et cherche un emploi.
-2 Est réputée chômeur la personne qui est inscrite auprès d’un office
-régional, qui n’a pas d’emploi et qui est immédiatement disponible en vue
-du placement.
-3 Les mesures cantonales sont destinées aux personnes qui ont épuisé leurs
-indemnités de chômage fédérales ou qui n’en remplissent pas les
-conditions.
+Procédure en matière de protection des jeunes travailleurs et
+travailleuses (art. 50 LEMT)
+1
+Les annonces et les demandes d'autorisation ou de dérogation prévues par
+la législation fédérale en matière de protection des jeunes travailleurs et tra vailleuses doivent être adressées à l'inspection du travail, qui statue.
+2
+Les demandes d'autorisation et de dérogation doivent être déposées, en
+règle générale, une semaine avant le début de la prestation de travail.
+3
+L'inspection du travail livre annuellement à la Commission une statistique
+de ses décisions rendues selon l'alinéa 1.
+Art. 17
+Mesures de contrainte administrative (art. 53 LEMT)
+1
+En cas de suspicion d'infraction à la législation fédérale et de refus de la
+part de l'entreprise de collaborer à l'établissement des faits, l'inspection du
+travail peut s'opposer à l'utilisation des locaux ou des installations ainsi
+qu'ordonner la suspension immédiate de l'activité de l'entreprise.
+2
+Dans sa décision, elle avise l'entreprise que la mesure de contrainte peut
+être levée lorsqu'il est constaté que les causes ayant justifié qu'elle soit ordonnée ont disparu. La levée de la mesure de contrainte fait également l'objet d'une décision de l'inspection du travail.
+3
+Les décisions de mesures de contrainte ont le caractère de décisions inci dentes au sens de l'article 4 al. 2 CPJA. Un éventuel recours contre ces déci sions n'a pas d'effet suspensif.
+4
+L'inspection du travail livre annuellement à la Commission une statistique
+de ses décisions rendues selon l'alinéa 1.
+5
+Les autorités compétentes notamment en matière de police cantonale ou
+communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de
+contrainte administrative.
 
 6
 
-Emploi et aide aux chômeurs – R
-
-Art. 26
-
 866.1.11
 
-Quotas (art. 22 al. 3 LEAC)
+Emploi et marché du travail – R
 
-1 Les quotas sont répartis
+2.4
 
-entre les offices régionaux en fonction de la
-population légale du district et du nombre de demandeurs d’emploi ayant
-épuisé leurs indemnités.
-2 L’office régional assure une saine gestion des quotas et, à cette fin, octroie
-les mesures aux ayants droit en fonction de critères de priorité fixés par le
-Service tels que la capacité de réinsertion professionnelle, l’âge, la situation
-familiale et l’existence d’une période de cotisation.
-Art. 27
+Application de la LAA et de l'OPA
 
-Inscription à l’office régional (art. 23 al. 1 LEAC)
-
-Un laps de temps de quinze jours est toléré dans l’interruption de
-l’inscription.
-Art. 28
-
-Domicile (art. 23 al. 1 LEAC)
-
+Art. 18
+Mesures de contrainte administrative (art. 59 LEMT)
 1
+En cas de suspicion d'infraction à la législation fédérale et de refus de la
+part de l'entreprise de collaborer à l'établissement des faits, l'inspection du
+travail peut ordonner l'interdiction de l'utilisation des locaux ou des installa tions, la saisie de substances ou d'objets ainsi que la suspension immédiate
+de l'activité de l'entreprise.
+2
+Pour le surplus, les alinéas 2 à 5 de l'article 17 sont applicables.
+2.5
 
-Les périodes de domicile dans un canton connaissant une aide aux
-chômeurs en fin de droit et accordant la réciprocité aux ressortissants
-fribourgeois sont prises en compte dans le calcul de la durée du domicile.
-2 Les périodes de travail accomplies en tant que saisonnier immédiatement
-avant la délivrance d’une autorisation de séjour à l’année sont également
-comptées comme périodes de domicile.
-Art. 29
+Application de la loi sur les travailleurs détachés
 
-Sanction (art. 24 LEAC)
-
-1 L’abandon injustifié d’un programme de qualification et le licenciement
-
-fautif sont assimilés au refus d’une mesure.
-2 L’octroi d’une mesure à un assuré qui a fait l’objet d’une sanction n’est
-pas considéré comme prioritaire.
-Art. 30
-Délai cadre (art. 25 al. 1 LEAC)
-Le délai cadre cantonal commence à courir le premier jour à partir duquel
-l’ayant droit participe à un programme de qualification.
-Art. 31
-Programme de qualification (art. 30 LEAC)
-1 Nécessite une prise en charge particulière le demandeur d’emploi qui,
-malgré les démarches entreprises, n’a pu se réinsérer durablement sur le
-marché du travail.
-2 Une occupation est réputée qualifiante lorsqu’elle permet au demandeur
-d’emploi de compléter ses connaissances professionnelles ou ses
-compétences sociales ou d’en acquérir de nouvelles par un
-accompagnement soutenu sur la place de travail, auquel peuvent s’ajouter
-des cours théoriques.
+Art. 19
+Mandat de prestations (art. 67 LEMT)
+1
+Le mandat de prestations entre le Service et le tiers délégué prévoit notam ment l'étendue de la délégation, la fréquence des contrôles et la rémunéra tion de l'organe de contrôle délégué.
+2
+Le mandat de prestations établit également le contenu du rapport de
+contrôle, lequel fait état des résultats des contrôles effectués conformément
+au droit fédéral.
+Art. 20
+Mesures de contrainte administrative (art. 69 LEMT)
+1
+Des mesures de contrainte administrative peuvent être prises s'il y a suspi cion d'infraction à la législation fédérale et si l'entreprise refuse de collabo rer à l'établissement des faits, à savoir lorsqu'elle:
+a) viole gravement la législation fédérale liée à la sécurité, à l'héberge ment et au temps de travail des travailleurs et travailleuses;
+b) refuse aux personnes chargées des contrôles l'accès au chantier ou à
+l'entreprise;
+c) n'est pas en mesure de fournir les pièces qui doivent être immédiate ment disponibles lors d'un contrôle en vertu des prescriptions fédérales;
+d) ne fournit pas, dans un délai raisonnable, les pièces nécessaires à l'éta blissement des faits.
+2
+On entend par suspension immédiate l'arrêt sans délai de l'activité de l'en treprise, de même que l'interdiction de ses futures activités dans le canton
+de Fribourg.
+3
+La suspension de l'activité de l'entreprise est ordonnée sur la proposition
+écrite et motivée des personnes chargées des contrôles.
 
 7
 
-Emploi et aide aux chômeurs – R
-
 866.1.11
 
-3 Un plan de formation établi par l’office régional et l’organisateur de la
+Emploi et marché du travail – R
+4
 
-mesure définit les objectifs de qualification.
-4 Les exigences auxquelles doivent satisfaire les associations à but non
-lucratif et les collectivités publiques pour organiser des programmes sont
-les mêmes que celles qui sont requises pour l’organisation de mesures
-financées par l’assurance-chômage obligatoire.
-Art. 32
+S'il estime que les conditions sont remplies, le Service rend sans délai une
+décision de suspension de l'activité de l'entreprise.
+5
+Dans sa décision, le Service avise l'entreprise que la mesure de contrainte
+peut être levée lorsqu'il est constaté que les causes ayant justifié la suspension de l'activité ont disparu. La levée de la suspension fait également l'ob jet d'une décision du Service; elle intervient au plus tard dans la décision de
+sanction.
+6
+La décision de suspension a le caractère de décision incidente au sens de
+l'article 4 al. 2 CPJA. Un éventuel recours contre cette décision n'a pas d'ef fet suspensif.
+7
+Le Service communique ses décisions à la Commission, aux personnes
+chargées des contrôles, à la commission paritaire concernée et, le cas
+échéant, à l'adjudicateur des travaux ainsi qu'au maître d'ouvrage.
+8
+Les autorités compétentes notamment en matière de police cantonale ou
+communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de
+contrainte administrative. Il appartient aux personnes chargées des contrôles
+de s'assurer que la décision soit appliquée.
+2.6
 
-Salaire (art. 31 LEAC)
+Application de la LTN
 
-1 Les salaires versés lors de programmes auprès de collectivités publiques
-
-ou d’associations à but non lucratif sont ceux qui sont définis dans
-l’Annexe. Pour autant que des motifs d’équité ne s’y opposent pas, ils sont
-plafonnés au dernier gain assuré.
-2 Les salaires versés lors de programmes auprès d’entreprises sont les
-salaires conventionnels ou, à défaut, les salaires usuels.
-3 L’entreprise organisatrice verse une contribution correspondant à 75 % du
-salaire. Celle-ci peut être réduite de 30 % en fonction de la situation
-personnelle du demandeur d’emploi, et de 30 % en fonction de la nature de
-la formation dispensée par l’entreprise, mais elle ne peut être inférieure à
-20 %.
-Art. 33
-
-Programmes auprès d’entreprises (art. 32 LEAC)
-
-1 Est réputé licenciement économique celui qui est dû à des facteurs d’ordre
-
-économique et indépendant de la personne du travailleur concerné. Un
-licenciement consécutif à une restructuration de l’entreprise n’est pas
-assimilé à un licenciement économique.
-2 Une entreprise peut organiser un programme pour chaque tranche de dix
-collaborateurs.
-3 L’organisation successive de programmes n’est admise qu’à la condition
-que l’entreprise ait engagé le demandeur d’emploi ou qu’elle ne soit pas
-responsable de son non-engagement, faute de quoi elle devra attendre
-l’écoulement d’un délai de dix-huit mois.
-Art. 34
-
-Contrats (art. 32 LEAC)
-
-1 Un contrat de travail de durée déterminée est conclu entre le participant au
-
-programme et le Service.
-2 Un contrat de mise à disposition du personnel est conclu entre
-l’organisateur du programme et le Service.
-Art. 35
-Fonds cantonal de l’emploi (art. 39 LEAC)
-1 Le Service assure la gestion comptable du Fonds cantonal de l’emploi.
+Art. 21
+Lutte contre le travail au noir (art. 70 et 71 LEMT)
+1
+La Commission analyse chaque année le bien-fondé de la stratégie cantonale et en définit les objectifs et plans d'action cantonaux, sur la base des
+statistiques fournies par la surveillance du marché du travail ainsi que des
+informations et propositions des partenaires sociaux et de leurs organes de
+contrôle.
+Art. 22
+Mandat de prestations (art. 75 LEMT)
+1
+Le mandat de prestations conclu entre le Service et le tiers délégué prévoit
+notamment l'étendue de la délégation, la fréquence des contrôles et la rémunération de l'organe de contrôle délégué.
+2
+Le mandat de prestations établit également le contenu du procès-verbal de
+contrôle, lequel fait état des résultats des contrôles effectués conformément
+au droit fédéral.
 
 8
 
-Emploi et aide aux chômeurs – R
-
 866.1.11
 
-2 Il présente les comptes à la Direction au terme de chaque exercice.
-3 Les fonds sont déposés auprès de l’Administration des finances.
+Emploi et marché du travail – R
 
-Art. 36
-Contribution des communes
-Le Service facture aux communes leur contribution durant le premier
-trimestre de chaque année et l’encaisse par le biais du compte courant État–
-communes de l’Administration des finances.
-Art. 37
+Art. 23
+Mesures de contrainte administrative (art. 77 LEMT)
+1
+Des mesures de contrainte administrative peuvent être prises s'il y a suspi cion d'infraction à la législation fédérale et si l'entreprise refuse de collabo rer à l'établissement des faits, à savoir lorsqu'elle:
+a) refuse aux personnes chargées des contrôles l'accès au chantier ou à
+l'entreprise;
+b) refuse de livrer l'identité de personnes qui se sont enfuies lors d'un
+contrôle;
+c) ne fournit pas, dans un délai raisonnable, les pièces nécessaires à l'éta blissement des faits.
+2
+Pour le surplus, les alinéas 2 à 8 de l'article 20 sont applicables.
+3
 
-Obligation de renseigner
+Mesures cantonales
 
-La communication des données est assujettie aux principes de protection
-des données définis dans la législation topique.
-CHAPITRE 5
-Dispositions finales
-Art. 38
-
-Abrogation
-
-Le règlement du 29 juin 1993 d’exécution de la loi sur l’emploi et l’aide
-aux chômeurs (RSF 866.1.11) est abrogé.
-Art. 39
-
-Entrée en vigueur et publication
-
-1 Le présent règlement entre en vigueur le 1er août 1999, à l’exception de
-
-l’article 24 qui entre en vigueur simultanément à la loi sur l’aide sociale. 1)
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
-1) Date d’entrée en vigueur de la loi sur l’aide sociale : 1er janvier 2000.
-
-Approbation
-Ce règlement a été approuvé par le Département fédéral de l’économie
-le.12.8.1999.
+Art. 24
+Transfert des quotas (art. 80 LEMT)
+1
+Sur la proposition du Service, la Commission peut autoriser un transfert
+des quotas entre les offices régionaux de placement et la structure particu lière au sens de l'article 86 LEMT.
+Art. 25
+Bénéficiaires (art. 81 LEMT)
+1
+Sont considérés comme bénéficiaires uniquement les demandeurs et demandeuses d'emploi qui:
+a) sont inscrits auprès d'un office régional, une interruption de l'inscrip tion d'une durée de quinze jours pouvant toutefois être tolérée;
+b) sont aptes au placement au sens de la législation fédérale;
+c) disposent d'une aptitude fragile ou d'une employabilité restreinte, dans
+la mesure où ils sont pris en charge par la structure particulière au sens
+de l'article 86 LEMT;
+d) n'ont pas fait l'objet d'une sanction définitive pour un refus d'emploi
+dans les six mois précédant l'octroi de la mesure;
+e) se rendent au moins tous les deux mois auprès de l'office régional pour
+un entretien de conseil et cherchent personnellement un emploi de manière assidue;
+f)
+ont signé un contrat de placement avec cet office, aux termes duquel
+ils s'engagent à répondre aux obligations décrites à la lettre e ci-avant;
 
 9
 
 866.1.11
 
-Emploi et aide aux chômeurs – R
+Emploi et marché du travail – R
 
-Annexe
-Salaires des participants aux programmes de qualification
-auprès d’associations ou de collectivités publiques
+g)
+
+sont de nationalité suisse ou titulaires d'un permis d'établissement (C)
+ou de séjour (B) susceptible de déboucher sur l'octroi d'un permis
+d'établissement, à la condition qu'ils puissent disposer d'une autorisation de travailler en Suisse, ou
+h) font l'objet d'une décision d'admission provisoire (F) susceptible de
+déboucher sur une autorisation de séjour, à la condition que la Confé dération ne soit plus soumise à l'obligation de rembourser les frais au
+sens de la législation sur l'asile et que ces personnes puissent disposer
+d'une autorisation de travailler en Suisse;
+i)
+sont âgés de 18 ans au moins et n'ont pas atteint l'âge ouvrant droit à
+une rente AVS;
+j)
+prouvent la constitution de leur domicile dans le canton depuis une an née au moins et y ont établi leur résidence effective, ou
+k) sont domiciliés depuis moins d'une année dans le canton mais atteignent cette durée si l'on tient compte de la période directement précédente durant laquelle leur domicile a été établi dans un canton
+connaissant une aide aux chômeurs et chômeuses en fin de droit et accordant la réciprocité aux demandeurs et demandeuses d'emploi domi ciliés dans le canton de Fribourg.
+2
+Les personnes ayant bénéficié des prestations de l'assurance-chômage fédérale sur la base d'une libération des conditions relatives à la période de
+cotisation n'ont pas besoin d'attendre la fin de leur délai cadre de droit fédé ral pour pouvoir bénéficier d'une mesure.
+3
+Il peut être renoncé aux conditions prévalant au statut de bénéficiaire, au
+sens de la LEMT et de l'alinéa 1 let. b, d et e de la présente disposition,
+pour les personnes bénéficiant ou ayant bénéficié d'autres prestations sociales cantonales ou communales, prises en charge par la structure particulière au sens de l'article 86 LEMT.
+Art. 26
+Procédure et critères d'octroi (art. 81 et 82 al. 2 LEMT)
+1
+Le demandeur ou la demandeuse d'emploi soumet à l'office régional une
+requête écrite visant à l'octroi d'une mesure cantonale de réinsertion professionnelle.
+2
+L'office régional examine en premier lieu si le requérant ou la requérante a
+la qualité de bénéficiaire au sens du présent règlement.
+3
+Il analyse ensuite la requête en fonction des quotas arrêtés par le Service et
+de la priorité à donner aux assuré-e-s pour lesquels la nécessité d'une telle
+mesure est avérée.
+
+10
+
+866.1.11
+
+Emploi et marché du travail – R
+4
+
+Les mesures sont octroyées en fonction de critères tels que l'objectif de réinsertion professionnelle envisagé, la formation et l'expérience professionnelle du demandeur ou de la demandeuse d'emploi, le nombre et la qualité
+de ses recherches d'emploi durant son délai cadre d'assurance-chômage, les
+éventuelles procédures de justification ouvertes dans le cadre de la gestion
+du dossier d'assurance-chômage, les mesures du marché du travail octroyées
+au préalable, les gains intermédiaires réalisés, la connaissance des langues,
+l'âge et l'état de santé ainsi que l'éventuelle obligation d'entretien de la fa mille.
+5
+La requête d'un ou d'une bénéficiaire qui a fait l'objet d'une sanction durant son délai cadre fédéral ou qui a déjà, par le passé, profité d'une mesure
+cantonale de réinsertion professionnelle n'est pas considérée comme prioritaire.
+6
+Les critères décrits aux alinéas 4 et 5 de la présente disposition ne sont pas
+considérés comme essentiels en ce qui concerne les personnes prises en
+charge par la structure particulière au sens de l'article 86 LEMT.
+Art. 27
+Genre et durée des prestations (art. 84 LEMT)
+1
+Le Service, les offices régionaux et la structure particulière au sens de l'ar ticle 86 LEMT s'efforcent de favoriser l'organisation de programmes de
+qualification auprès des entreprises.
+2
+Les programmes de qualification au sens de la LEMT sont accordés pour
+une durée initiale de trois mois au plus. Ils peuvent être prolongés dans la li mite de la durée maximale prévue par ladite loi si l'objectif de réinsertion le
+justifie.
+3
+Les programmes prolongés sont considérés comme ayant été conclus pour
+l'intégralité de la durée du contrat, en particulier pour ce qui concerne l'affi liation aux assurances sociales.
+Art. 28
+
+Structure particulière de prise en charge de certains bénéficiaires (art. 86 LEMT) – Fonctionnement
+1
+Les offices régionaux de placement, les autorités d'aide sociale et les
+autres services compétents qui collaborent avec la structure particulière de
+prise en charge de certains bénéficiaires (ci-après: la structure) lui fournissent tous les renseignements nécessaires sur la situation des demandeurs
+et demandeuses d'emploi en vue de leur insertion professionnelle, en respectant les principes de proportionnalité et de finalité. Ils lui indiquent notam ment les données d'identification et de correspondance, les données sociodémographiques, les données relatives aux professions exercées et à la formation ainsi que les données sociales en ce qui concerne la capacité de tra vail et de gain.
+11
+
+866.1.11
+
+Emploi et marché du travail – R
+2
+
+La structure peut demander aux autorités d'aide sociale compétentes la
+conclusion d'un contrat d'insertion sociale au sens de la loi sur l'aide sociale,
+la procédure prévue dans cette loi demeurant réservée.
+Art. 29
+
+Structure particulière de prise en charge de certains bénéficiaires (art. 86 LEMT) – Catalogue de mesures, types de mesures et financement
+1
+La convention relative à la structure répertorie le catalogue des mesures
+qui pourront être octroyées aux bénéficiaires.
+2
+Les mesures qui peuvent figurer dans le catalogue sont les suivantes:
+a) les mesures qui sont énumérées dans la LEMT et dont le financement
+est assuré par le Fonds cantonal de l'emploi;
+b) les mesures au sens des dispositions sur l'aide sociale, dont le financement est assuré par les autorités compétentes en matière d'aide sociale;
+c) de nouvelles mesures, proposées par la structure selon ses besoins, à la
+condition qu'elles aient été préalablement approuvées par la Commission. Cette dernière préavise, à l'intention du Service, par quel dispositif leur financement doit être pris en charge. Un financement conjoint
+demeure réservé pour ces nouvelles mesures.
+Art. 30
+
+Structure particulière pour les jeunes – Commission cantonale
+pour les jeunes en difficulté d'insertion dans la vie professionnelle (art. 87 LEMT)
+1
+La question de l'insertion des jeunes en difficulté est confiée à une commission particulière au sens de l'article 19 LEMT, désignée sous le nom de
+Commission cantonale pour les jeunes en difficulté d'insertion dans la vie
+professionnelle.
+2
+Cette Commission est consultée dans le domaine de la politique de prise
+en charge des jeunes en difficulté d'insertion, notamment de ceux et celles
+qui n'ont pas trouvé de solutions de formation à la fin de leur scolarité obligatoire ou dans les années qui suivent, ainsi que dans le domaine des me sures visant à optimiser la transition entre la scolarité obligatoire et la for mation professionnelle et entre celle-ci et la vie active.
+3
+Elle exerce en outre les attributions suivantes:
+a) elle formule toute proposition utile visant à la réalisation du plan d'ac tion cantonal;
+b) elle formule toute proposition utile à l'établissement des règles permettant d'assurer le financement et la coordination des mesures;
+c) elle veille à la coordination, par les partenaires concernés, de la mise
+en œuvre du développement et de l'évaluation des mesures;
+12
+
+866.1.11
+
+Emploi et marché du travail – R
+
+d)
+
+elle informe la Commission cantonale de l'emploi et du marché du tra vail ainsi que le Conseil d'Etat sur ses activités.
+4
+Le Service en assure la gestion.
+Art. 31
+Structure particulière pour les jeunes – Plate-Forme Jeunes
+1
+Il est institué, sous le nom de Plate-Forme Jeunes, une entité traitant des
+questions liées aux jeunes rencontrant des difficultés d'insertion professionnelle, dont la gestion est confiée à la Commission cantonale pour les jeunes
+en difficulté d'insertion dans la vie professionnelle.
+2
+La Plate-Forme Jeunes est encadrée par des personnes issues des services
+chargés respectivement de l'emploi et de la lutte contre le chômage, de l'instruction publique, de la formation professionnelle, des questions de migration et des questions sociales. La participation d'autres personnes à l'enca drement demeure réservée.
+3
+La Plate-Forme Jeunes informe régulièrement la Commission cantonale
+pour les jeunes en difficulté d'insertion dans la vie professionnelle de l'évo lution de la situation des jeunes qui n'ont pas trouvé de solutions de forma tion à la fin de leur scolarité obligatoire ou dans les années qui suivent.
+Art. 32
+Frais d'encadrement et salaires (art. 91 LEMT)
+1
+L'organisateur du programme de qualification prend en charge les frais
+d'encadrement.
+2
+Les salaires versés lors de programmes auprès des collectivités publiques
+ou d'associations à but non lucratif sont définis dans l'Annexe 1 au présent
+règlement. Dans la mesure où des motifs d'équité ne s'y opposent pas, ils
+sont plafonnés au dernier gain assuré ou aux montants forfaitaires appliqués
+par les caisses de chômage pour les bénéficiaires n'ayant pas cotisé ou ayant
+été libérés de la période de cotisation.
+3
+Les associations à but non lucratif peuvent être déchargées des frais d'encadrement lorsque ceux-ci sont assurés par un demandeur ou une demandeuse d'emploi engagé-e dans le cadre d'un programme d'emploi temporaire
+ou d'un programme de qualification.
+4
+Les salaires versés lors de programmes auprès d'entreprises sont les salaires conventionnels ou, à défaut, les salaires usuels.
+5
+L'entreprise organisatrice verse une contribution de 75 % du salaire fixé
+par le Service. Cette contribution peut être réduite de 25 % en fonction de la
+situation de la personne concernée et de 25 % en fonction de la nature de la
+formation dispensée par l'entreprise, mais elle ne peut être inférieure à
+25 %.
+
+13
+
+866.1.11
+
+Emploi et marché du travail – R
+
+Art. 33
+Prévoyance professionnelle des bénéficiaires (art. 91 LEMT)
+1
+Le Fonds cantonal de l'emploi verse une contribution à la prévoyance professionnelle des bénéficiaires:
+a) dont le contrat de travail est d'une durée d'au moins un mois;
+b) à hauteur du salaire coordonné selon la loi fédérale sur la prévoyance
+professionnelle vieillesse, survivants et invalidité.
+Art. 34
+
+Subventions aux primes d'assurance perte de gain (art. 94
+LEMT) – Bénéficiaires
+1
+Peuvent bénéficier de subventions au paiement des primes d'assurance
+perte de gain en cas de maladie les personnes qui:
+a) ont droit au versement d'indemnités de l'assurance-chômage au sens
+de la LACI ou d'un salaire dans le cadre des mesures de réinsertion
+professionnelle selon la LEMT;
+b) sont domiciliées dans le canton de Fribourg;
+c) ont contracté une assurance pour la perte de gain en cas de maladie,
+dont le montant assuré atteint au minimum 50 % du gain assuré au
+sens de la LACI ou du salaire versé dans le cadre des mesures de réinsertion professionnelle selon la LEMT;
+d) remplissent les conditions de fortune fixées par le Conseil d'Etat.
+Art. 35
+
+Subventions aux primes d'assurance perte de gain (art. 94
+LEMT) – Montant des subventions
+1
+Le Conseil d'Etat arrête les montants accordés à titre de subventions pour
+les primes d'assurance perte de gain en cas de maladie. Ces montants fi gurent dans l'Annexe 2 au présent règlement.
+Art. 36
+
+Subventions aux primes d'assurance perte de gain (art. 94
+LEMT) – Procédure
+1
+La demande de subvention est adressée à la Caisse publique de chômage
+sur la formule officielle. Les documents suivants sont joints à la demande:
+a) une pièce d'identité de la personne requérante;
+b) l'attestation de domicile de la personne requérante et de chaque adulte
+de sa famille faisant ménage commun avec elle;
+c) la proposition de contrat ou le contrat passé avec une assurance perte
+de gain en cas de maladie;
+
+14
+
+866.1.11
+
+Emploi et marché du travail – R
+
+d)
+
+le contrat passé avec le Service dans le cadre d'une mesure de réinsertion professionnelle au sens de la LEMT; ce document n'est pas nécessaire si la personne en question perçoit des indemnités journalières sur
+la base de la LACI;
+e) le dernier avis de taxation fiscale de la personne requérante.
+2
+La Caisse publique de chômage statue, par décision, sur le droit à la sub vention et sur le montant de celle-ci. Elle peut s'adresser à toute autorité
+pour obtenir les renseignements complémentaires nécessaires au traitement
+de la demande.
+3
+La LEMT est applicable en ce qui concerne les voies de droit contre les
+décisions de la Caisse publique de chômage.
+Art. 37
+
+Subventions aux primes d'assurance perte de gain (art. 94
+LEMT) – Droit à la subvention et versements
+1
+Le droit à la subvention débute le mois au cours duquel la demande a été
+déposée, dans la mesure où les conditions au statut de bénéficiaire sont remplies dès cette date.
+2
+La subvention est versée sur présentation du justificatif du paiement des
+primes d'assurance perte de gain en cas de maladie.
+Art. 38
+
+Subventions aux primes d'assurance perte de gain (art. 94
+LEMT) – Frais administratifs
+1
+L'Etat rembourse les frais administratifs encourus par la Caisse publique
+de chômage en application du présent règlement, par l'intermédiaire du
+Fonds cantonal de l'emploi.
+2
+Ce remboursement fait l'objet d'une convention entre la Direction de l'éco nomie et de l'emploi et la Caisse publique de chômage. Un montant forfaitaire par dossier peut être convenu.
+4
+
+Dispositions diverses
+
+Art. 39
+Chèque emploi – Fonctionnement (art. 95 et 96 al. 2 LEMT)
+1
+Lorsque la tâche d'encaissement et de remboursement est confiée à un organisme privé à but non lucratif, le Service procède à un appel d'offres pour
+choisir ce dernier. La législation sur les marchés publics est applicable.
+Art. 40
+
+Collaboration interinstitutionnelle – Financement et organisation (art. 98 à 100 LEMT)
+1
+Le Service participe au financement de la collaboration interinstitutionnelle pour la part qui lui est dévolue.
+15
+
+866.1.11
+
+Emploi et marché du travail – R
+2
+
+Le Conseil d'Etat règle l'organisation de la collaboration interinstitution nelle.
+Art. 41
+Obligations – Protection des données
+1
+Par législation topique on entend, en ce qui concerne les cas liés à l'assu rance-chômage et l'indemnité en cas d'insolvabilité, les articles 96 à 97a
+LACI ainsi que les dispositions y relatives de l'OACI.
+Art. 42
+Emoluments et frais – Montants (art. 115 LEMT)
+1
+Lorsqu'une décision est prononcée, l'autorité compétente peut mettre à la
+charge de la personne concernée les frais de procédure comprenant:
+a) un émolument de 50 à 1000 francs;
+b) les débours, comprenant notamment les honoraires des experts et expertes, les indemnités versées et les autres dépenses occasionnées par
+l'instruction.
+5
+
+Dispositions finales
+
+Art. 43
+Abrogations
+1
+Sont abrogés:
+a) l'arrêté du 29 octobre 1957 d'application de la loi fédérale permettant
+d'étendre le champ d'application de la convention collective de travail
+(RSF 222.5.81);
+b) l'arrêté du 18 décembre 1990 d'exécution de l'ordonnance fédérale sur
+la prévention des accidents et des maladies professionnelles (RSF
+842.3.11);
+c) l'arrêté du 22 mars 1983 d'exécution de la loi fédérale du 20 mars
+1981 sur le travail à domicile (RSF 864.3.11);
+d) l'arrêté du 22 octobre 1880 réglant l'application des différentes lois sur
+la sanctification des dimanches et fêtes (RSF 865.11);
+e) l'ordonnance du 18 décembre 2007 d'exécution de la législation fédérale en matière de lutte contre le travail au noir (RSF 866.0.22);
+f)
+l'ordonnance du 2 juin 2004 sur les mesures d'accompagnement à la
+libre circulation des personnes (RSF 866.0.31);
+g) le règlement du 6 juillet 1999 sur l'emploi et l'aide aux chômeurs (RSF
+866.1.11);
+
+16
+
+866.1.11
+
+Emploi et marché du travail – R
+
+h)
+
+i)
+
+le règlement du 23 juin 1998 d'exécution du décret relatif à l'insertion
+professionnelle des jeunes ayant terminé leur formation (RSF
+866.1.41);
+le règlement du 18 août 2009 d'exécution du plan cantonal de soutien
+en vue de contrer les effets de la crise dans le canton de Fribourg (as surance perte de gain pour demandeurs et demandeuses d'emploi)
+(RSF 900.62) .
+
+Art. 44
+Modifications – Subventions
+1
+Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est modifié comme il suit:
+...
+Art. 45
+Modifications – Aide sociale
+1
+Le règlement du 30 novembre 1999 d'exécution de la loi sur l'aide sociale
+(RSF 831.0.11) est modifié comme il suit:
+...
+Art. 46
+Modifications – Main-d'œuvre étrangère
+1
+L'ordonnance du 10 décembre 2007 concernant l'attribution de la maind'œuvre étrangère (RSF 866.2.12) est modifiée comme il suit:
+...
+Art. 47
+Entrée en vigueur
+1
+Le présent règlement entre en vigueur le 1er août 2012.
+A1
+
+ANNEXE 1 – Salaires des personnes participant aux programmes
+de qualification auprès d'associations ou de collectivités publiques
+(art. 32 al. 2)
+
+Art. A1-1
+1
+Le salaire mensuel est fixé par la logistique des mesures du marché du tra vail en fonction de l'âge du participant ou de la participante, de sa forma tion, de son expérience professionnelle et de ses charges familiales:
+
+17
+
+866.1.11
+
+Emploi et marché du travail – R
+
+Critères
+
 Salaire
-mensuel
-de base
+mensuel de
+base
 
-Minimum
-5 ans
-d’expérience
+Expérience
+de cinq ans
+au minimum
 
-Minimum
-10 ans
-d’expérience
+Expérience
+de dix ans
+au minimum
 
 Par enfant
 à charge
 
-AU
-MAXIMUM
+Au maximum
 
-Sans CFC
-moins
-de 25 ans
+Sans CFC – Fr. 2300
+moins de 25
+ans
 
-2 200.–
++ Fr. 100
 
-+ 100.–
+–
 
-–.–
-
-+ 200.–
++ Fr. 250
 
 Gain assuré
 
-Sans CFC
+Sans CFC – Fr. 2715
+25 ans et
 plus
-de 25 ans
 
-2 600.–
++ Fr. 100
 
-+ 200.–
++ Fr. 300
 
-+ 300.–
-
-+ 200.–
-
-Gain assuré
-
-Sans CFC
-50 ans et plus
-
-3 500.–
-
-–.–
-
-–.–
-
-+ 200.–
++ Fr. 250
 
 Gain assuré
 
 Avec CFC
 
-2 900.–
+Fr. 3030
 
-+ 200.–
++ Fr. 200
 
-+ 400.–
++ Fr. 400
 
-+ 200.–
-
-Gain assuré
-
-Universitaire,
-Haute Ecole
-
-3 200.–
-
-+ 300.–
-
-+ 500.–
-
-+ 200.–
++ Fr. 250
 
 Gain assuré
 
-10
+UniversiFr. 3345
+taire / Haute
+école
+
++ Fr. 300
+
++ Fr. 500
+
++ Fr. 250
+
+Gain assuré
+
+Sans CFC – Fr. 3650
+50 ans et
+plus
+
++ Fr. 100
+
++ Fr. 300
+
++ Fr. 250
+
+Gain assuré
+
+Avec CFC – Fr. 3650
+50 ans et
+plus
+
++ Fr. 200
+
++ Fr. 400
+
++ Fr. 250
+
+Gain assuré
+
+UniversiFr. 3650
+taire / Haute
+école – 50
+ans et plus
+
++ Fr. 300
+
++ Fr. 500
+
++ Fr. 250
+
+Gain assuré
+
+2
+
+Pour les demandeurs et demandeuses d'emploi bénéficiant d'une mesure de
+réinsertion professionnelle sans avoir cotisé et sans avoir bénéficié d'une li bération, la limite maximale du salaire se fonde sur les montants forfaitaires
+appliqués par les caisses de chômage dans le cadre de la LACI, à savoir:
+Critères
+
+Montants forfaitaires
+
+Sans formation
+
+Fr. 2213
+
+Avec CFC
+
+Fr. 2756
+
+Universitaire / Haute école
+
+Fr. 3320
+
+18
+
+866.1.11
+
+Emploi et marché du travail – R
+
+A2
+
+ANNEXE 2 – Montant des subventions au paiement des primes
+d'assurance perte de gain en cas de maladie (art. 35)
+
+Art. A2-1 Montant des subventions
+1
+Le montant des subventions est fixé par le Conseil d'Etat en fonction du
+gain assuré du ou de la bénéficiaire au sens de la LACI ou du salaire réalisé
+dans le cadre d'une mesure de réinsertion professionnelle ainsi que de ses
+charges familiales:
+Gain assuré
+
+Subventions 1 enfant à charge
+(+ 15 %)
+
+Plus de 1 enfant à
+charge (+ 30 %)
+
+de Fr. 1 à 1000
+
+Fr. 72
+
+Fr. 82.80
+
+Fr. 93.60
+
+de Fr. 1001 à 1500 Fr. 108
+
+Fr. 124.20
+
+Fr. 140.40
+
+de Fr. 1501 à 2000 Fr. 144
+
+Fr. 165.60
+
+Fr. 187.20
+
+de Fr. 2001 à 2500 Fr. 175
+
+Fr. 201.25
+
+Fr. 227.50
+
+de Fr. 2501 à 3000 Fr. 210
+
+Fr. 241.50
+
+Fr. 273.00
+
+de Fr. 3001 à 3500 Fr. 220
+
+Fr. 253.00
+
+Fr. 286.00
+
+de Fr. 3501 à 4000 Fr. 245
+
+Fr. 281.75
+
+Fr. 318.50
+
+Fr. 4001 et plus
+
+Fr. 299.00
+
+Fr. 338.00
+
+Fr. 260
+
+Art. A2-2 Fortune déterminante
+1
+Seuls les demandeurs et demandeuses d'emploi ou les bénéficiaires de me sures complémentaires cantonales de réinsertion professionnelle dont la fortune déterminante est inférieure à 75'000 francs peuvent bénéficier d'un subside; ce montant est augmenté de 15'000 francs pour chaque membre de la
+famille du requérant ou de la requérante.
+2
+La fortune déterminante se compose de la fortune effective telle qu'elle
+ressort de la dernière taxation fiscale. L'immeuble ou partie d'immeuble
+propriété du requérant ou de la requérante qui lui sert d'habitation principale
+ainsi que la fortune constituée des mesures de prévoyance individuelle
+prises par le requérant ou la requérante sont déduits de la fortune effective.
+3
+Si la fortune du requérant ou de la requérante s'est modifiée entre le mo ment décisif de la dernière taxation fiscale et le dépôt de la requête, il lui
+appartient d'en apporter la preuve.
+
+19
+
+866.1.11
+
+Emploi et marché du travail – R
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+02.07.2012
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.08.2012
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.08.2012
+
+Source (ROF depuis 2002)
+
+2012_058
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+02.07.2012
+
+20
+
+2012_058
