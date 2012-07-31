@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120701-fr-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2012)
+du 4 avril 2007 (Etat le 1er août 2012)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -767,7 +767,8 @@ DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017), du
 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
 (RO 2012 2395), du DFF du 27 avril 2012 (RO 2012 2581), de la DGD du 29 mai 2012,
-(RO 2012 3135) et du 26 juin 2012, en vigueur depuis le 1er juillet 2012 (RO 2012 3779).
+(RO 2012 3135), du 26 juin 2012 (RO 2012 3779) et du 27 juillet 2012, en vigueur depuis
+le 1er août 2012 (RO 2012 4171).
 RS 632.10 annexe
 
 11
@@ -1164,7 +1165,7 @@ civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
 utilisés conformément à l’engagement
 d’emploi.
-1001
+1001.
 Froment (blé) tendre
 99 29
 1001.
@@ -1187,7 +1188,7 @@ Froment tendre
 1003.
 1004.
 1005.
-1007
+1007.
 
 1008.
 
@@ -1331,13 +1332,13 @@ pour l’affouragement
 
 1008.
 
-1008
-
-1008
+1008.
 
 1008.
 
-1108
+1008.
+
+1108.
 
 1102.
 1102.
@@ -1410,13 +1411,13 @@ exempt
 
 4.—
 
-5.––
+4.––
 
-5.––
+4.––
 
-5.50
+4.50
 
-5.––
+4.––
 
 20.—
 20.—
@@ -1568,7 +1569,7 @@ mondés ou perlés
 29 22 – – – de millet
 
 29 22 – – – de millet
-1104
+1104.
 
 29 32
 
@@ -1656,7 +1657,7 @@ pour usages techniques
 —.20
 
 10.—
-10.80
+9.60
 
 10.—
 10.—
@@ -1831,7 +1832,7 @@ graisses alimentaires
 
 3.—
 
-1213
+1213.
 1404.
 
 1501.
@@ -3360,7 +3361,7 @@ ALP.
 2903.
 Chloroforme (trichlorométhane),
 13 00 technique
-2915
+2915.
 3823.
 
 3824.
