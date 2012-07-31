@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "922.101"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74231/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/74233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14697"
 format: "pdf"
 ---
@@ -533,7 +533,7 @@ Wildkunde und -krankheiten, Jagdkunde und jagdliches Brauch-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2013
 
 11
 
@@ -575,7 +575,7 @@ Fr. 100.-Fr. 30.-ohne Wohnsitz im Kanton
 Fr. 200.-Fr. 50.-2 Ein Tagesjagdpass berechtigt zur Jagdausübung an zwei aufeinanderfolgenden Jagdtagen in einem oder zwei Revieren.
 3
 Für nicht oder nur teilweise benützte Jagdpässe besteht kein Anspruch auf Rückvergütung von Gebühren.
-12)
+15)
 
 Jägerprüfung
 
@@ -585,7 +585,9 @@ Jägerprüfung
 Für die Prüfung ist folgende Gebühr zu entrichten:
 a) Kandidaten und Kandidatinnen mit Wohnsitz im Kanton
 ganze Prüfung
-Fr. 350.--
+
+Fr.
+385
 
 Schaffhauser Rechtsbuch 1997
 
@@ -596,10 +598,12 @@ b)
 922.101
 
 Nachprüfung pro Fach
-Fr. 100.-Kandidaten und Kandidatinnen ohne Wohnsitz im Kanton
+110
+Kandidaten und Kandidatinnen ohne Wohnsitz im Kanton
 ganze Prüfung
-Fr. 600.-Nachprüfung pro Fach
-Fr. 200.--
+660
+Nachprüfung pro Fach
+220
 
 VII. Übergangs- und Schlussbestimmungen
 § 36
@@ -634,7 +638,7 @@ am 1. Januar 1993 in Kraft.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 13
 
@@ -663,9 +667,9 @@ Fussnoten:
 9)
 10)
 11)
-12)
 13)
 14)
+15)
 
 14
 
@@ -682,11 +686,11 @@ Fassung gemäss RRB vom 27. November 2001, in Kraft getreten
 am 1. Januar 2002 (Amtsblatt 2001, S. 1835).
 Eingefügt durch RRB vom 27. November 2001, in Kraft getreten am
 1. Januar 2002 (Amtsblatt 2001, S. 1835).
-Fassung gemäss RRB vom 12. Februar 2008, in Kraft getreten am
-1. April 2008 (Amtsblatt 2008, S. 208).
 Aufgehoben durch RRB vom 24. März 2009, in Kraft getreten am 1.
 April 2009 (Amtsblatt 2009, S. 471).
 Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
+Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
+August 2012 (Amtsblatt 2012, S. 775).
 
 Schaffhauser Rechtsbuch 1997
