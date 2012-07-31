@@ -3,117 +3,106 @@ jurisdiction: "ZH"
 number: "412.104"
 title: "Verordnung über Schulversuche an der Volksschule"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/131853/de"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/412.104-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23465"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Verordnung über Schulversuche an der Volksschule
 
-412.104
+(vom 11. Juli 2007)[^1]
 
-Verordnung
-über Schulversuche an der Volksschule
-(vom 11. Juli 2007)1
 Der Regierungsrat beschliesst:
-§ 1. 1 Der Regierungsrat legt bei der Anordnung eines Schul- Anordnung
-versuchs insbesondere fest:
-a. die Abweichungen von der ordentlichen Gesetzgebung,
-b. die Befristung,
-c. den Anteil des Kantons an den Versuchskosten.
-2 Der Bildungsrat nimmt zuhanden des Regierungsrates Stellung
-zu den Schulversuchen.
-§ 2. 1 Ein Schulversuch dauert längstens sechs Jahre.
-2 Der Regierungsrat kann Verlängerungen anordnen.
 
-Befristung
+###### § 1 Anordnung
 
-§ 3. 1 Wegen der Durchführung eines Schulversuchs werden keine Teilnahme
-Änderungen der Zuteilung von Schülerinnen oder Schülern zu einer
-Schule oder Klasse vorgenommen.
-2 Die Versuchsgemeinden können auf begründetes Gesuch hin
-Ausnahmen bewilligen.
-§ 4. Die Bildungsdirektion legt die Versuchsbestimmungen fest.
+<sup>1</sup> Der Regierungsrat legt bei der Anordnung eines Schulversuchs insbesondere fest:
 
-Versuchsbestimmungen
+- a. die Abweichungen von der ordentlichen Gesetzgebung,
+- b. die Befristung,
+- c. den Anteil des Kantons an den Versuchskosten.
 
-§ 5. Die Bildungsdirektion ernennt für die Dauer eines Schul- Versuchsleitung
-versuchs eine Versuchsleitung.
-a. Ernennung
-§ 6. 1 Die Versuchsleitung ist für die Planung, Durchführung und b. Allgemeine
-Aufgaben
-Auswertung des Schulversuchs verantwortlich.
-2 Sie erstattet der Begleitkommission jährlich Bericht über den
-Verlauf des Schulversuchs.
-3 Sie kann zur Erfüllung dieser Aufgaben Fachpersonen beiziehen.
-§ 7. 1 Die Bildungsdirektion bestimmt auf Antrag der Versuchs- c. Auswahl
-der Versuchsleitung die Versuchsgemeinden und die Versuchseinheiten.
-gemeinden
-2 Es besteht kein Anspruch auf Teilnahme am Schulversuch.
-§ 8. Die Versuchsleitung schliesst mit den Versuchsgemeinden d. Vereinbarung
-eine Vereinbarung ab.
+<sup>2</sup> Der Bildungsrat nimmt zuhanden des Regierungsrates Stellung zu den Schulversuchen.
 
-1. 10. 07 - 58
+###### § 2 Befristung
 
-1
+<sup>1</sup> Ein Schulversuch dauert längstens sechs Jahre.
 
-412.104
+<sup>2</sup> Der Regierungsrat kann Verlängerungen anordnen.
 
-Verordnung über Schulversuche an der Volksschule
+###### § 3 Teilnahme
 
-Begleitkommission
-a. Wahl und
-Organisation
+<sup>1</sup> Wegen der Durchführung eines Schulversuchs werden keine Änderungen der Zuteilung von Schülerinnen oder Schülern zu einer Schule oder Klasse vorgenommen.
 
-§ 9. 1 Der Bildungsrat wählt für die Dauer eines Schulversuchs
-eine Begleitkommission. Er achtet auf eine angemessene Vertretung
-der verschiedenen Interessengruppen.
-2 Ein Mitglied des Bildungsrates führt den Vorsitz.
-3 Der Bildungsrat bestimmt die Geschäftsstelle.
+<sup>2</sup> Die Versuchsgemeinden können auf begründetes Gesuch hin Ausnahmen bewilligen.
 
-b. Aufgaben
+###### § 4 Versuchsbestimmungen
 
-§ 10. Die Begleitkommission
-a. berät den Bildungsrat insbesondere in fachlicher Hinsicht,
-b. nimmt zuhanden des Bildungsrates Stellung zu den Berichten der
-Versuchsleitung,
-c. erstattet Bildungsrat und Bildungsdirektion regelmässig Bericht
-über den Verlauf des Schulversuchs.
+Die Bildungsdirektion legt die Versuchsbestimmungen fest.
 
-Evaluation
+###### § 5[^2] Versuchsleitung – a. Ernennung
 
-§ 11. Die Schulversuche werden durch eine verwaltungsunabhängige Institution evaluiert.
+Das Volksschulamt ernennt für die Dauer eines Schulversuchs eine Versuchsleitung.
 
-Schlussbericht
+###### § 6 b. Allgemeine Aufgaben
 
-§ 12. Die Versuchsleitung erstellt nach Abschluss des Schulversuchs einen Schlussbericht. Die Bildungsdirektion veröffentlicht
-dessen Ergebnisse.
+<sup>1</sup> Die Versuchsleitung ist für die Planung, Durchführung und Auswertung des Schulversuchs verantwortlich.
 
-Drittmittel
+<sup>2</sup> Sie erstattet der Begleitkommission jährlich Bericht über den Verlauf des Schulversuchs.
 
-§ 13. 1 Die finanzielle Unterstützung von Schulversuchen durch
-Dritte darf nicht mit Bedingungen verbunden werden. Dritte dürfen in
-der Schule nicht unangemessen für sich oder das von ihnen betriebene
-Geschäft werben.
-2 Zuwendungen von Dritten, deren Produkte mit den Zielen der
-Volksschule nicht vereinbar sind, oder deren Namen von der Allgemeinheit mit solchen Produkten in Verbindung gebracht werden,
-sind unzulässig.
+<sup>3</sup> Sie kann zur Erfüllung dieser Aufgaben Fachpersonen beiziehen.
 
-Versuche an
-nichtstaatlichen
-Schulen
+###### § 7 c. Auswahl der Versuchsgemeinden
 
-§ 14. 1 Der Kanton kann Versuche an nichtstaatlichen Schulen
-finanziell und fachlich unterstützen, sofern sie für das öffentliche Bildungswesen von Interesse sind.
-2 Die Bildungsdirektion schliesst mit der Trägerschaft der nichtstaatlichen Schule eine Vereinbarung ab.
+<sup>1</sup> Die Bildungsdirektion bestimmt auf Antrag der Versuchsleitung die Versuchsgemeinden und die Versuchseinheiten.
 
-Inkrafttreten
+<sup>2</sup> Es besteht kein Anspruch auf Teilnahme am Schulversuch.
 
-§ 15. Diese Verordnung tritt am 1. September 2007 in Kraft.
+###### § 8 d. Vereinbarung
 
-1
+Die Versuchsleitung schliesst mit den Versuchsgemeinden eine Vereinbarung ab.
 
-2
+###### § 9 Begleitkommission – a. Wahl und Organisation
 
-OS 62, 245; Begründung siehe ABl 2007, 1329.
+<sup>1</sup> Der Bildungsrat wählt für die Dauer eines Schulversuchs eine Begleitkommission. Er achtet auf eine angemessene Vertretung der verschiedenen Interessengruppen.
+
+<sup>2</sup> Ein Mitglied des Bildungsrates führt den Vorsitz.
+
+<sup>3</sup> Der Bildungsrat bestimmt die Geschäftsstelle.
+
+###### § 10 b. Aufgaben
+
+Die Begleitkommission
+
+- a. berät den Bildungsrat insbesondere in fachlicher Hinsicht,
+- b. nimmt zuhanden des Bildungsrates Stellung zu den Berichten der Versuchsleitung,
+- c. erstattet Bildungsrat und Bildungsdirektion regelmässig Bericht über den Verlauf des Schulversuchs.
+
+###### § 11 Evaluation
+
+Die Schulversuche werden durch eine verwaltungsunabhängige Institution evaluiert.
+
+###### § 12 Schlussbericht
+
+Die Versuchsleitung erstellt nach Abschluss des Schulversuchs einen Schlussbericht. Die Bildungsdirektion veröffentlicht dessen Ergebnisse.
+
+###### § 13 Drittmittel
+
+<sup>1</sup> Die finanzielle Unterstützung von Schulversuchen durch Dritte darf nicht mit Bedingungen verbunden werden. Dritte dürfen in der Schule nicht unangemessen für sich oder das von ihnen betriebene Geschäft werben.
+
+<sup>2</sup> Zuwendungen von Dritten, deren Produkte mit den Zielen der Volksschule nicht vereinbar sind, oder deren Namen von der Allgemeinheit mit solchen Produkten in Verbindung gebracht werden, sind unzulässig.
+
+###### § 14 Versuche an nichtstaatlichen Schulen
+
+<sup>1</sup> Der Kanton kann Versuche an nichtstaatlichen Schulen finanziell und fachlich unterstützen, sofern sie für das öffentliche Bildungswesen von Interesse sind.
+
+<sup>2</sup> Das Volksschulamt schliesst mit der Trägerschaft der nichtstaatlichen Schule eine Vereinbarung ab.[^2]
+
+###### § 15 Inkrafttreten
+
+Diese Verordnung tritt am 1. September 2007 in Kraft.
+
+[^1]: OS 62, 245; Begründung siehe ABl 2007, 1329.
+[^2]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 213; ABl 2012, 1053). In Kraft seit 1. August 2012.
