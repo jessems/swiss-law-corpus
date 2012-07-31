@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/115763/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/115768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -87,10 +87,7 @@ des accords dérogeant à cette règle.
 2 L'enfant peut fréquenter l'école d'un autre arrondissement ou d'une autre commune si des raisons
 
 majeures l'exigent, notamment si ses déplacements entre son lieu de résidence et l'école s'en trouvent
-sensiblement facilités. En pareil cas, la commune de résidence de l'élève verse une participation aux
-écolages à la commune où il est scolarisé si cette dernière en fait la demande. Si l'élève est un enfant
-placé, la commune de résidence peut demander une participation aux écolages à la commune où il est
-domicilié; s'il est domicilié dans un autre canton, le canton de Berne prend les écolages à sa charge.
+sensiblement facilités. [Teneur du 1. 2. 2011]
 3 Si une commune pourvue d'une école secondaire n'est pas disposée à accueillir les élèves de
 
 communes n'offrant pas d'enseignement secondaire, le service compétent de la Direction de l'instruction
@@ -100,35 +97,27 @@ place de cet enseignement.
 
 n'offre pas cet enseignement, elle réglemente par contrat l'accès des élèves à une autre école secondaire
 ou à un gymnase cantonal [Teneur du 27. 3. 2007] .
-5 Si l’enseignement gymnasial de 9e année est dispensé dans un gymnase cantonal, la répartition des
-
-frais est régie par la législation sur les écoles moyennes. [Teneur du 27. 3. 2007]
-6 En cas de désaccord entre les communes sur le montant de la participation aux écolages visée à
-
-l’alinéa 2, le service compétent de la Direction de l’instruction publique décide sur requête. [Teneur du 29.
-1. 2008]
+5 ... [Abrogé le 1. 2. 2011]
+6 ... [Abrogé le 1. 2. 2011]
 
 Art. 7a [Introduit le 29. 1. 2008]
 Formations spécifiques destinées aux élèves surdoués
 1 Ne sont admis aux formations spécifiques destinées aux élèves surdoués selon les dispositions de
 
-l’accord intercantonal du 20 février 2003 sur les écoles offrant des formations spécifiques aux élèves
-surdoués [RSB 439.38] que les élèves qui disposent d’une garantie de prise en charge des frais délivrée
+l'accord intercantonal du 20 février 2003 sur les écoles offrant des formations spécifiques aux élèves
+surdoués [RSB 439.38] que les élèves qui disposent d'une garantie de prise en charge des frais délivrée
 par la commune bernoise où se trouve leur domicile civil.
-2 La commune de domicile de l’élève délivre une garantie de prise en charge des frais si la formation
+2 La commune de domicile de l'élève délivre une garantie de prise en charge des frais si la formation
 
-spécifique permet de concilier plus favorablement la formation scolaire et l’encouragement de l’élève
-surdoué que la formation publique ordinaire proposée sur le lieu de résidence et si l’élève présente une
+spécifique permet de concilier plus favorablement la formation scolaire et l'encouragement de l'élève
+surdoué que la formation publique ordinaire proposée sur le lieu de résidence et si l'élève présente une
 attestation de sa surdouance délivrée par un organe qualifié.
-3 La contribution aux écolages est calculée sur la base des coûts moyens des communes consacrés à
+3 ... [Abrogé le 1. 2. 2011]
 
-l’exploitation et à l’infrastructure des établissements de la scolarité obligatoire; ces coûts sont recalculés
-périodiquement par le canton.
 Art. 8
 Année scolaire, semaines de classe et vacances [Teneur du 29. 1. 2008]
 1 Au plan administratif, l'année scolaire commence le 1eraoût.
 2 L’année scolaire compte 38 à 39 semaines. [Teneur du 29. 1. 2008]
-
 3 La Direction de l’instruction publique fixe les dates des vacances en tenant compte des différences
 
 régionales. [Teneur du 29. 1. 2008]
@@ -138,6 +127,7 @@ limites fixées par les plans d’études, par les dates de vacances fixées et 
 1. 2008]
 
 Art. 8a
+
 ... [Abrogé le 29. 1. 2008]
 Art. 9
 Formes et exigences de l'enseignement
@@ -225,7 +215,6 @@ sciences de l’homme et de la société.
 3 Dans les communes de Biel/Bienne et d’Evilard, l’enseignement obligatoire est régi par l’alinéa 1 dans
 
 les écoles germanophones et par l’alinéa 2 dans les écoles francophones.
-
 4 L’école propose des cours complémentaires facultatifs dans les domaines cités à l’alinéa 1 dans la
 
 partie germanophone et dans les domaines cités à l’alinéa 2 dans la partie francophone du canton afin de
@@ -234,6 +223,7 @@ permettre à l’élève d’élargir et d’approfondir ses connaissances.
 
 ordonnance. [Ancien alinéa 3]
 Art. 11
+
 Cours à niveaux et cours d'approfondissement
 Dans l'enseignement secondaire du premier degré, les formes d'enseignement ci-après peuvent être
 introduites dans certaines disciplines sur proposition des communes:
@@ -335,6 +325,7 @@ les devoirs à domicile. [Les lettres k et l correspondent aux anciennes lettres
 3 Le plan d’études pour l’enseignement gymnasial de 9e année est régi par la législation sur les écoles
 
 moyennes. [Introduit le 27. 3. 2007]
+
 Art. 13
 Gratuité
 1 L'enseignement dispensé à l'école obligatoire publique est gratuit.
@@ -475,12 +466,12 @@ des parents ainsi que de la taille de la famille.
 3 Le Conseil-exécutif règle les émoluments par voie d’ordonnance.
 
 Art. 15
-
 Mesures d'aide sociale, préparation au choix d'une profession
 Le Conseil-exécutif peut réglementer par ordonnance la participation de l'école à la mise en œuvre de
 mesures d'aide sociale et sa collaboration avec les services d'orientation professionnelle.
 Art. 16
 Enseignement religieux
+
 1 L'horaire des leçons de la dernière année pendant laquelle l'enseignement religieux est assuré est établi
 
 de telle façon que deux leçons par semaine soient réservées à cet enseignement pendant les heures de
@@ -555,6 +546,7 @@ du service de pédopsychiatrie ou du service médical scolaire.
 
 nécessaires. S'ils n'y pourvoient pas, elle avise l'autorité tutélaire.
 Art. 19
+
 Dispositions particulières, législation sur les œuvres sociales
 L'enseignement délivré dans les écoles spécialisées et dans les foyers, la nomination des enseignants et
 enseignantes qui l'assurent et la surveillance desdits foyers et écoles sont régis par des ordonnances
@@ -606,7 +598,6 @@ obligatoire peut être autorisé à suivre gratuitement l'enseignement de la neu
 fréquentait jusqu'alors. S'il n'est pas apte à suivre cet enseignement ou si son comportement pose des
 problèmes particuliers, la commission scolaire peut le renvoyer ou lui refuser l'autorisation de faire une
 année supplémentaire.
-
 3 ... [Abrogé le 29. 1. 2008]
 
 Art. 25
@@ -748,6 +739,7 @@ tutélaire et signale sa démarche à la commission scolaire et la direction d�
 compétente.
 VII. Organisation et conduite des écoles [Teneur du 29. 1. 2008]
 Art. 34 [Teneur du 29. 1. 2008]
+
 Organisation
 1 Les communes définissent les écoles comme les unités administratives chargées d’accomplir la mission
 
@@ -807,12 +799,12 @@ scolaire.
 VIII. ... [Abrogé le 29. 1. 2008]
 Art. 45
 ... [Abrogé le 29. 1. 2008]
-
 Art. 46
 Classes primaires, classes générales et classes secondaires
 1 L'enseignement est donné dans des classes primaires, d'une part, dans des classes générales et des
 
 classes secondaires d'autre part.
+
 2 Si les particularités locales l'exigent, les élèves de l'école primaire et les élèves de l'école générale
 
 peuvent être réunis dans une même classe.
@@ -886,6 +878,7 @@ des médiathèques. Le Conseil-exécutif fixe les modalités de détail par voie
 2 Le Conseil-exécutif autorise l'octroi des subventions sous réserve de la compétence de la Direction de
 
 l'instruction publique en matière d'autorisation de dépenses. [Teneur du 5. 9. 2001]
+
 3 ... [Abrogé le 16. 6. 1997]
 4 ... [Abrogé le 5. 9. 2001]
 
@@ -949,10 +942,10 @@ romanche dans la limite des places disponibles. Elle peut exceptionnellement dé
 
 est insuffisant. Il tient compte en particulier des rapports de service des parents avec le canton ou avec la
 Confédération ainsi que des attaches des enfants avec la langue française et avec leur particularité
-
 culturelle.
 Art. 49f [Introduit le 29. 1. 2008]
 Organisation
+
 1 Le Conseil-exécutif règle les principes régissant l’organisation de l’Ecole cantonale de langue française
 
 par voie d’ordonnance. Il lui accorde une autonomie appropriée.
@@ -1025,10 +1018,10 @@ contributions fédérales.
 3 Les frais de transport d’élèves sont pris en charge, le cas échéant, par les parents.
 
 X. Pilotage, compétences, surveillance et communication [Teneur du 29. 1. 2008]
-
 1. Pilotage [Teneur du 29. 1. 2008]
 Art. 50 [Teneur du 29. 1. 2008]
 Canton [Teneur du 29. 1. 2008]
+
 Le canton fixe les contenus, les objectifs et les conditions générales de l’école obligatoire et veille à ce
 que l’offre de scolarité obligatoire soit équivalente dans toutes les communes.
 Art. 51 [Teneur du 29. 1. 2008]
@@ -1088,7 +1081,6 @@ Le service compétent de la Direction de l’instruction publique assure l’ex�
 l’école obligatoire, pour autant que la présente loi n’en dispose pas autrement.
 Art. 54 [Teneur du 29. 1. 2008]
 Communication et feuille d’avis officielle [Teneur du 29. 1. 2008]
-
 1 Le canton informe les communes et les écoles régulièrement, en particulier des développements
 
 récents dans le domaine de l’école obligatoire et des offres de soutien cantonales.
@@ -1149,7 +1141,6 @@ Service dentaire scolaire
 
 traitement à des coûts avantageux.
 2 Les communes organisent le service dentaire scolaire des écoles publiques et des écoles privées.
-
 3 Il incombe au service dentaire scolaire
 
 a
@@ -1225,10 +1216,10 @@ poursuite pénale compétente les crimes poursuivis d'office conformément à l'
 procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1].
 4. Actions de formation périscolaires
 Art. 62
-
 1 Le canton peut appuyer les actions de formation périscolaires telles que les manifestations culturelles
 
 organisées par et pour les écoles, les lectures de classe et les jumelages de classes.
+
 2 Il peut prendre à sa charge tout ou partie des droits d'auteur dus par les écoles régies par la présente
 
 loi.
@@ -1302,8 +1293,8 @@ que les contenus et les objectifs d’enseignement permettent aux élèves d’a
 formation publiques d’Etats tiers.
 
 Art. 66b [Introduit le 29. 1. 2008]
-
 Surveillance et révocation de l’autorisation
+
 1 Les écoles privées sont placées sous la surveillance du service compétent de la Direction de
 
 l’instruction publique.
@@ -1381,7 +1372,6 @@ nom et l'adresse de leurs parents.
 2 Toute école privée qui admet ou renvoie en cours d'année un enfant soumis à l'obligation scolaire en
 
 avise la commission scolaire compétente par écrit dans un délai d'une semaine.
-
 3 Le propriétaire de l'école privée répond de toute violation des présentes dispositions.
 
 Art. 70
@@ -1452,10 +1442,10 @@ violation du droit. [Teneur du 29. 1. 2008]
 est applicable. [Teneur du 29. 1. 2008]
 Art. 73 [Teneur du 29. 1. 2008]
 Protection des données
-
 1 En vue de garantir la qualité des décisions d’orientation, les notes du bulletin des élèves peuvent être
 
 communiquées à la fin du premier semestre du cycle secondaire I aux directions d’école dont ils sont
+
 issus.
 2 La communication de données est régie par la législation sur la protection des données.
 3 De plus, les services de santé et de conseil, les membres du corps enseignant, les autres membres du
@@ -1473,11 +1463,11 @@ XIV. Dispositions transitoires et finales
 Art. 74
 Exécution
 1 Le Conseil-exécutif arrête les dispositions d'exécution nécessaires.
-2 Le Conseil-exécutif peut déléguer à la Direction de l’instruction publique l’ensemble ou une partie des
+2 Le Conseil-exécutif peut déléguer à la Direction de l'instruction publique l'ensemble ou une partie des
 
-compétences qui lui sont attribuées par l’article 12, alinéa 1, l’article 17, alinéa 3, l’article 25, alinéa 2,
-l’article 26, alinéas 3 et 4, l’article 27, alinéa 5, l’article 46, alinéa 3, l’article 47, alinéas 2 et 3, l’article 49a,
-alinéa 6, l’article 49f, alinéa 1, l’article 58, alinéa 2 ainsi que l’article 61, alinéa 7. [Teneur du 29. 1. 2008]
+compétences qui lui sont attribuées par l'article 12, alinéa 1, l'article 17, alinéa 3, l'article 25, alinéa 2,
+l'article 26, alinéas 3 et 4, l'article 27, alinéa 5, l'article 46, alinéa 3, l'article 47, alinéas 3 et 4, l'article 49a,
+alinéa 6, l'article 49f, alinéa 1, l'article 58, alinéa 2 ainsi que l'article 61, alinéa 7. [Teneur du 1. 2. 2011]
 Art. 75
 Dispositions transitoires
 1 Le Conseil-exécutif édicte les dispositions transitoires nécessaires, qui se fondent entre autres sur les
@@ -1527,8 +1517,8 @@ dans une école secondaire puissent continuer à enseigner dans une autre école
 la Direction de l'instruction publique prend les mesures de nature à assurer une activité professionnelle
 aux enseignants et enseignantes qui ne peuvent plus enseigner.
 Art. 76
-
 Modification de textes législatifs
+
 Les textes législatifs ci-après sont modifiés comme il suit:
 1. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée, actuellement L du 27. 3. 2007 sur les écoles
 moyennes (LEM); RSB 433.12]
@@ -1601,8 +1591,8 @@ c
 le 1er août 1996: les articles 1, 10, 14c, 14d, 20, 21, 23 à 26, 33 à 36, 68, 69, 71 à 74.
 
 Appendice
-
 19.3.1992 L
+
 BL 1992/82; en vigueur dès le 1. 8. 1993
 Modifications
 20.1.1993 L
@@ -1654,8 +1644,8 @@ ROB 02–70 (art. 14); L sur la société anonyme Editions scolaires bernoises (
 7. 2002 (art. 14b) et le 1. 1. 2003
 23.6.2004 L
 ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
-
 8.9.2004 L
+
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
@@ -1712,5 +1702,6 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 591 du 21. 4. 2010; ROB 10–44]]
 
 1.2.2011 L
+
 ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
-le 1. 1. 2012
+le 1. 1. 2012 et le 1. 8. 2012 (art. 7, 7a et 74) [ACE no 2206 du 21.12.2011 – ROB 12–11]

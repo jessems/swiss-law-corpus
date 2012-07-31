@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/115763/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/115768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -83,10 +83,7 @@ Schulungsort [Fassung vom 12. 9. 1995]
 abweichende Vereinbarungen treffen.
 2 Aus wichtigen Gründen, insbesondere wenn der Schulweg dadurch wesentlich erleichtert wird, können
 
-Kinder die Schule eines andern Kreises oder einer andern Gemeinde besuchen. Die Aufenthaltsgemeinde
-hat, soweit verlangt, einen Schulkostenbeitrag zu entrichten. Handelt es sich um ein Pflegekind, kann die
-Aufenthaltsgemeinde auf die Gemeinde zurückgreifen, in der das Kind seinen zivilrechtlichen Wohnsitz
-hat; befindet sich dieser ausserhalb des Kantonsgebietes, übernimmt der Kanton das Schulgeld.
+Kinder die Schule eines andern Kreises oder einer andern Gemeinde besuchen. [Fassung vom 1. 2. 2011]
 3 Sind Trägergemeinden von Sekundarschulen nicht bereit, Schülerinnen und Schüler aus anderen
 
 Gemeinden, die keinen Sekundarschulunterricht führen, aufzunehmen, verfügt die zuständige Stelle der
@@ -96,12 +93,9 @@ Unterrichtsangebotes.
 
 eine Gemeinde diesen Unterricht nicht an, regelt sie den Besuch einer andern Sekundarschule oder eines
 kantonalen Gymnasiums durch Vertrag. [Fassung vom 27. 3. 2007]
-5 Wird der gymnasiale Unterricht im neunten Schuljahr an einem kantonalen Gymnasium angeboten,
+5 ... [Aufgehoben am 1. 2. 2011]
+6 ... [Aufgehoben am 1. 2. 2011]
 
-richtet sich die Kostenaufteilung nach der Mittelschulgesetzgebung. [Fassung vom 27. 3. 2007]
-6 Können sich die Gemeinden nicht über die Höhe der Schulkostenbeiträge gemäss Absatz 2 einigen,
-
-verfügt die zuständige Stelle der Erziehungsdirektion auf Gesuch hin. [Fassung vom 29. 1. 2008]
 Art. 7a [Eingefügt am 29. 1. 2008]
 Spezifischstrukturierte Ausbildungsgänge für Hochbegabte
 1 In einen spezifischstrukturierten Ausbildungsgang für Hochbegabte nach den Bestimmungen der
@@ -114,9 +108,8 @@ bernischen Gemeinde verfügt, in der sie oder er den zivilrechtlichen Wohnsitz h
 die Vereinbarkeit von schulischer Ausbildung und Hochbegabungsförderung besser erlaubt als die
 ordentliche öffentliche Schule am Aufenthaltsort und wenn die Schülerin oder der Schüler eine qualifizierte
 Bestätigung ihrer oder seiner Hochbegabung vorweist.
-3 Der Schulkostenbeitrag richtet sich nach den durchschnittlichen Kosten der Gemeinden für den
+3 ... [Aufgehoben am 1. 2. 2011]
 
-Schulbetrieb und die Schulinfrastruktur der Volksschule; der Kanton erhebt diese Kosten periodisch neu.
 Art. 8
 Schuljahr, Schulzeit und Ferien [Fassung vom 29. 1. 2008]
 1 Das Schuljahr beginnt administrativ am 1. August.
@@ -127,11 +120,11 @@ Schuljahr, Schulzeit und Ferien [Fassung vom 29. 1. 2008]
 4 Im Übrigen ist die Schulkommission im Rahmen der Bestimmungen dieses Gesetzes, der Lehrpläne
 
 und der Ferienfestlegung in der Verteilung der Schul- und der Ferienzeit frei. [Fassung vom 29. 1. 2008]
-
 Art. 8a
 ... [Aufgehoben am 29. 1. 2008]
 Art. 9
 Unterrichtsformen und -anforderungen
+
 1 An der Volksschule werden obligatorische und fakultative Fächer unterrichtet. Der Unterricht umfasst
 
 auch fächerübergreifende Inhalte und Unterrichtsformen.
@@ -227,6 +220,7 @@ Art. 11
 Niveau- und Förderunterricht
 Auf Antrag der Gemeinden können an der Sekundarstufe I folgende Unterrichtsformen in einzelnen
 Fächern eingeführt werden:
+
 a
 
 Niveauunterricht mit unterschiedlichen Anforderungen je nach Begabung und Leistungsfähigkeit
@@ -323,11 +317,11 @@ zu den Hausaufgaben. [Die Buchstaben k undl entsprechen den bisherigen Buchstabe
 Mittelschulgesetzgebung. [Eingefügt am 27. 3. 2007]
 Art. 13
 Unentgeltlichkeit
-
 1 An der öffentlichen Volksschule ist der Unterricht unentgeltlich.
 2 Die Gemeinde gibt den Schülerinnen und Schülern die individuellen Lehrmittel und Schulmaterialien
 
 unentgeltlich ab. Sie ist ebenfalls für die Beschaffung und Bereitstellung der notwendigen allgemeinen
+
 Lehrmittel und der für den Unterricht notwendigen Geräte und Apparate verantwortlich.
 Art. 14 [Fassung vom 6. 6. 2002]
 Lehrmittel und Medien
@@ -402,9 +396,9 @@ Aufsicht durch die Schulkommission und die Zusammenarbeit mit der Schulleitung g
 
 ist. Er erlässt zudem Minimalvorschriften über die Qualitätsstandards, insbesondere über die Ausbildung
 des Personals und die Räume, sowie das Qualitätsmanagement.
-
 Art. 14e [Eingefügt am 29. 1. 2008]
 2. Kosten
+
 1 Die Normlohnkosten abzüglich der anrechenbaren Erträge werden gemäss dem Lastenausgleich
 
 Lehrergehälter vom Kanton und von den Gemeinden getragen.
@@ -474,6 +468,7 @@ Erziehungsdirektion. [Fassung vom 29. 1. 2008]
 Schülerinnen und Schülern im Rahmen des kirchlichen Unterrichts an der Primarstufe insgesamt bis zu
 zwei Tagen, an der Sekundarstufe I insgesamt bis zu drei Tagen frei. Die auf der Primarstufe
 unbeanspruchten Tage sind nicht übertragbar. Auf die schulorganisatorischen Verhältnisse ist
+
 angemessen Rücksicht zu nehmen.
 5 ... [Aufgehoben am 16. 6. 1997]
 
@@ -539,8 +534,8 @@ besonderen Verhältnissen angepassten Unterricht zu sorgen.
 
 Kosten dieses Unterrichtes.
 IV. Weiterbildungsklassen [Titel aufgehoben am 7. 6. 2000]
-
 Art. 21
+
 ... [Aufgehoben am 7. 6. 2000]
 V. Die Schülerinnen und Schüler
 Art. 22
@@ -607,10 +602,10 @@ der Ergebnisse des Übertrittsverfahrens.
 2 In eine Sekundarklasse werden Schülerinnen und Schüler aufgenommen, bei denen sich begründet
 
 annehmen lässt, dass sie den erhöhten Anforderungen des Unterrichts genügen werden.
-
 3 Für den ganzen Kanton gilt ein einheitlich gestaltetes Übertrittsverfahren. Das Nähere, insbesondere
 
 den Beizug der Eltern, die Mitwirkung der Lehrerschaft der vorbereitenden und der weiterführenden
+
 Klassen oder Schulen bei den Eignungsabklärungen sowie das Vorgehen beim Übertrittsentscheid, regelt
 der Regierungsrat [Fassung vom 16.6.1997] .
 4 Der Regierungsrat regelt den Schultypenwechsel und die Zulassung zum Vorbereitungsunterricht für
@@ -679,8 +674,8 @@ Schülerinnen und Schüler vorhanden, informiert die Lehrerschaft oder die Schul
 kann in Ausnahmefällen die Benachrichtigung der Vormundschaftsbehörde ohne vorgängige Information
 der Eltern erfolgen.
 Art. 30
-
 ... [Aufgehoben am 16. 6. 1997]
+
 VI. Die Eltern
 Art. 31
 Zusammenarbeit, Elternmitsprache
@@ -740,7 +735,6 @@ beachten.
 Art. 35 [Fassung vom 29. 1. 2008]
 Schulkommissionen
 1 Die Schulkommissionen stellen die gute Führung der Schulen sicher.
-
 2 Die Schulkommissionen
 
 a
@@ -1421,9 +1415,9 @@ Vollzug
 1 Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 2 Der Regierungsrat kann seine Befugnisse gemäss Artikel 12 Absatz 1, Artikel 17 Absatz 3, Artikel 25
 
-Absatz 2, Artikel 26 Absätze 3 und 4, Artikel 27 Absatz 5, Artikel 46 Absatz 3, Artikel 47 Absätze 2 und 3,
+Absatz 2, Artikel 26 Absätze 3 und 4, Artikel 27 Absatz 5, Artikel 46 Absatz 3, Artikel 47 Absätze 3 und 4,
 Artikel 49a Absatz 6, Artikel 49f Absatz 1, Artikel 58 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise
-der Erziehungsdirektion übertragen. [Fassung vom 29. 1. 2008]
+der Erziehungsdirektion übertragen. [Fassung vom 1. 2. 2011]
 Art. 75
 Übergangsbestimmungen
 1 Der Regierungsrat erlässt die notwendigen Übergangsbestimmungen. Dabei gilt insbesondere:
@@ -1658,4 +1652,5 @@ Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht möglich ist.
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
 97), [BAG 10–5],in Kraft am 1. 1. 2011
 1.2.2011 G
-über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012
+über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012 bzw. 1. 8. 2012 (Art. 7,
+Art. 7a und Art. 74) [RRB Nr. 2206 vom 21. 12. 2011; BAG 12–11]
