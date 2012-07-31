@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/172143/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/172144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -48,12 +48,10 @@ L'organisation et les compétences de la caisse cantonale genevoise de chômage 
 Art. 7 (5)
 
 Titre II Placement et autres mesures
-Art. 8 Programme d'emploi et de formation
+Art. 8 Stage de requalification (7)
 Les stages effectués en entreprises privées ou en entreprises d'entraînement, ainsi que les programmes d'emploi temporaire fédéraux, collectifs ou individuels, sont considérés comme
 activité professionnelle, au sens de l'article 6E, alinéa 2, de la loi cantonale.
-Art. 9 Délai de traitement des offres d'emploi
-Dans les 2 jours ouvrés suivant la réception de l'offre, le service compétent en donne quittance à l'entreprise et détermine avec cette dernière les modalités précises de transmission des
-dossiers de candidature à lui présenter.
+Art. 9 (7)
 
 Titre III Dispositions d'exécution en matière de prestations complémentaires cantonales de chômage
 Chapitre I Prestations en cas d'incapacité passagère, totale ou partielle de travail
@@ -137,21 +135,28 @@ Art. 22 Cession
 Les prestations ne peuvent être cédées qu'à un organisme public du canton de Genève et moyennant cession de créance du bénéficiaire.
 
 Chapitre II Allocation de retour en emploi
-Art. 23 Dépôt de la demande
-1 Le chômeur qui réunit les conditions prévues aux articles 31 et 32 de la loi cantonale présente par écrit une demande d'allocation de retour en emploi à l'office.
-2 Il joint à sa demande un contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la branche.
+Art. 23(7) Conditions d'octroi
+1 Pour pouvoir bénéficier d'une allocation de retour en emploi, le chômeur doit remplir les conditions énumérées aux articles 31 et 32 de la loi cantonale et présenter par écrit une
+demande d'allocation de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée avec l'entreprise disposée à l'engager.
+2 L'office transmet la demande pour préavis à la commission tripartite du marché de l'emploi, qui vérifie si l'entreprise respecte les conditions posées à l'article 34, alinéa 4, de la loi
+cantonale et si les conditions d'engagement sont conformes aux usages professionnels et locaux de la branche.
+3 Sur la base de ce préavis, dont il ne s'écarte pas sans raison dûment justifiée, l'office rend une décision écrite et motivée concernant l'octroi ou le refus de l'allocation de retour en
+emploi.
 Art. 24 Cas de rigueur
 1 Sont notamment considérés comme cas de rigueur au sens de l'article 33, alinéa 1, de la loi cantonale :
 a) la prise d'un emploi avant la fin du droit aux indemnités ou dans le mois qui suit;
 b) l'incapacité de travail due à une maladie ou à un accident pendant le mois qui suit la fin du droit aux indemnités.
 2 Dans tous les cas, le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de l'empêchement.
-3 Les cas de rigueur visés à l'alinéa 1 s'appliquent au chômeur empêché de solliciter la mesure dans le délai de 6 mois prévu à l'article 33, alinéa 2, de la loi cantonale.
+Art. 24A(7) Indépendants
+1 Peuvent bénéficier d'une allocation de retour en emploi les personnes qui ont exercé une activité indépendante et qui :
+a) ont totalement renoncé à leur activité indépendante;
+b) ont produit une attestation de radiation du registre du commerce;
+c) sont aptes au placement.
+2 La mise en gérance de l'entreprise n'équivaut pas à une renonciation d'activité.
+3 L'activité indépendante doit avoir été exercée en dernier lieu dans le canton de Genève et s'y être déroulée de manière prépondérante pendant 6 mois au minimum.
 Art. 25 Promotion de la mesure
 L'office est chargé de promouvoir la mesure auprès des entreprises et d'inciter ces dernières à offrir des places de travail permettant son application.
-Art. 26 Préavis
-1 Avant de statuer, l'office sollicite le préavis de la commission tripartite du marché de l'emploi, qui examine si l'entreprise réunit les conditions prévues par l'article 34 de la loi
-cantonale.
-2 Sur la base du préavis, l'office rend une décision concernant l'octroi de l'allocation de retour en emploi.
+Art. 26(7)
 Art. 27 Montant de l'allocation
 L'allocation de retour en emploi est versée de manière dégressive. Elle correspond à 80% du salaire mensuel brut pendant le premier quart de la mesure, puis est réduite de 20% par
 quart suivant.
@@ -167,53 +172,85 @@ Art. 31 Refus
 Le chômeur qui, sans motifs sérieux et justifiés, refuse une allocation de retour en emploi proposée en vertu de l'article 30 de la loi cantonale n'a droit à aucune autre proposition, ni à
 aucune autre mesure cantonale prévue au titre de ladite loi.
 
-Chapitre III Programme cantonal d'emploi et de formation
-Art. 32 Prolongation
-La poursuite du programme initié pendant l'indemnisation fédérale s'effectue sur la base du contrat de travail de droit privé établi aux conditions des articles 39 et suivants de la loi
-cantonale.
+Chapitre III(7) Stage de requalification cantonal
+Art. 32(7) Conditions d'octroi
+1 Pour pouvoir bénéficier d'un stage de requalification cantonal, le chômeur doit remplir les conditions énumérées aux articles 43 et 44 de la loi cantonale et formuler une demande
+écrite.
+2 Sur la base de l'évaluation approfondie prévue à l'article 39, alinéa 2, de la loi cantonale, l'office vérifie si la prolongation du stage de requalification initié durant le délai-cadre
+d'indemnisation fédérale augmente de façon significative les possibilités de retour à l'emploi.
+3 Pour les personnes indépendantes, l'office procède également à une évaluation approfondie des compétences et des difficultés de réinsertion du chômeur et examine si un stage de
+requalification cantonal est de nature à augmenter significativement les chances de retour à l'emploi.
+4 En cas de réponse affirmative, l'office fixe la durée de la mesure en fonction des besoins du chômeur, sans pouvoir dépasser la durée maximale fixée à l'article 45 de la loi cantonale.
+5 L'office rend une décision écrite et motivée concernant l'octroi, la prolongation ou le refus d'un stage de requalification cantonal.
 Art. 33 Cumul des suspensions
-
 Les jours de suspension du droit à l'indemnité visés à l'article 44, lettre c, de la loi cantonale sont comptés de manière cumulative.
 Art. 34 Durée et fin du contrat de travail
-1 La durée du contrat de travail est équivalente à celle du programme cantonal d'emploi et de formation telle que définie à l'article 45 de la loi cantonale.
+1 La durée du contrat de travail est équivalente à celle du stage de requalification cantonal, telle que définie à l'article 45 de la loi cantonale. (7)
 2 La résiliation pour justes motifs, en vertu de l'article 337 du code des obligations, est réservée.
 3 L'office libère de ses obligations découlant du contrat de travail, dans les meilleurs délais, le chômeur qui a retrouvé un emploi fixe.
+Art. 34A(7) Indépendants
+1 Peuvent bénéficier d'un stage de requalification cantonal les personnes qui ont exercé une activité indépendante et qui :
+a) ont totalement renoncé à leur activité indépendante;
+b) ont produit une attestation de radiation du registre du commerce;
+c) sont aptes au placement.
+2 La mise en gérance de l'entreprise n'équivaut pas à une renonciation d'activité.
+3 L'activité indépendante doit avoir été exercée en dernier lieu dans le canton de Genève et s'y être déroulée de manière prépondérante pendant 6 mois au minimum.
+4 Les articles 43, 45, alinéas 1 à 3, 45A, alinéas 2 et 3, et 45B de la loi cantonale sont applicables.
+Art. 34B(7) Compensation financière
+1 Pour un stage à plein temps, le bénéficiaire perçoit une compensation financière calculée sur la base du 80% du dernier revenu déclaré à sa caisse de compensation.
+2 Si le bénéficiaire n'a pas d'obligation d'entretien envers des enfants de moins de 25 ans, ou si son dernier revenu déclaré à sa caisse de compensation est supérieur à 3 800 F, ou s'il
+ne touche pas une rente d'invalidité correspondant à un taux d'invalidité d'au moins 40%, il perçoit une compensation financière calculée sur la base du 70% du dernier revenu déclaré à
+sa caisse de compensation.
+3 La compensation financière ne peut cependant pas être supérieure à 5 000 F par mois. En cas d'activité à temps partiel, la compensation financière est réduite en conséquence.
 Art. 35 Cas de rigueur
 1 Sont notamment considérés comme cas de rigueur au sens de l'article 45A, alinéa 1, de la loi cantonale :
 a) la prise d'un emploi avant la fin du droit aux indemnités ou dans le mois qui suit;
 b) l'incapacité de travail due à une maladie ou à un accident pendant le mois qui suit.
 2 Dans tous les cas, le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de l'empêchement.
-Art. 36 Procédure
-1 Le chômeur doit se déterminer immédiatement sur le programme cantonal d'emploi et de formation proposé.
-2 Le chômeur qui, sans motifs sérieux et justifiés, refuse un programme cantonal d'emploi et de formation n'a droit à aucune autre proposition, ni à aucune autre mesure cantonale
-prévue par la présente loi.
-3 L'autorité compétente peut exceptionnellement et sur demande écrite proposer une nouvelle affectation au bénéficiaire du programme cantonal d'emploi et de formation s'il ne répond
-pas aux exigences du poste pour des raisons qui ne lui sont pas imputables.
-Art. 37 Recherches personnelles d'emploi
-Durant le programme cantonal d'emploi et de formation, le chômeur doit poursuivre ses recherches personnelles d'emploi conformément aux instructions données par l'autorité
-compétente.
+Art. 36(7) Procédure
+1 Le chômeur doit se déterminer immédiatement sur le stage de requalification cantonal proposé.
+2 Le chômeur qui, sans motifs sérieux et justifiés, refuse un stage de requalification cantonal ne peut exiger qu'une autre proposition de stage lui soit faite.
+3 L'autorité compétente peut exceptionnellement et sur demande écrite proposer une nouvelle affectation au bénéficiaire du stage de requalification cantonal s'il ne répond pas aux
+exigences du poste pour des raisons qui ne lui sont pas imputables.
+Art. 37(7) Recherches personnelles d'emploi
+Durant le stage de requalification cantonal, le chômeur doit poursuivre ses recherches personnelles d'emploi conformément aux instructions données par l'autorité compétente.
 Art. 38 Suspension des prestations
 Le contrat de travail rappelle expressément le contenu de l'article 48A de la loi cantonale, qui vaut à titre de peine conventionnelle.
 
 Chapitre IV Programme d'emplois de solidarité sur le marché complémentaire de l'emploi
-Art. 39 Procédure
-1 L'office examine si les personnes qui ont épuisé leurs droits à l'assurance-chômage peuvent bénéficier d'un emploi de solidarité.
-2 Dans son examen, il prend notamment en compte le risque de perte du lien social du chômeur, sa situation financière personnelle et ses difficultés à retrouver un emploi en raison de
-son âge avancé.
-3 Le chômeur doit se déterminer immédiatement sur l'emploi proposé. Il ne peut revendiquer un emploi de solidarité déterminé.
-4 Le chômeur qui, sans motifs sérieux et justifiés, refuse un emploi de solidarité en vertu de l'article 45D de la loi cantonale n'a droit à aucune autre proposition, ni à aucune autre
-mesure cantonale prévue au titre de ladite loi.
+Art. 39(7) Conditions d'octroi
+1 Pour pouvoir bénéficier d'un emploi de solidarité, le chômeur doit remplir les conditions énumérées à l'article 45E, alinéa 4, de la loi cantonale et formuler une demande écrite.
+2 Il doit également présenter un risque de perte du lien social, notamment pour des raisons d'âge, de formation professionnelle insuffisante, de parcours professionnel peu qualifiant ou
+de situation familiale ou financière difficile.
+3 L'office analyse les demandes formulées en tenant compte du nombre de places en emploi de solidarité disponibles et de l'intensité du risque de perte du lien social. Il soumet les
+candidatures retenues aux institutions partenaires qui ne sont toutefois pas tenues d'engager un chômeur déterminé.
+4 Le chômeur doit se prononcer immédiatement sur l'emploi proposé. Il ne peut revendiquer un emploi de solidarité spécifique.
+5 Le chômeur qui, sans motifs sérieux et justifiés, refuse un emploi de solidarité en vertu de l'article 45D de la loi cantonale ne peut exiger qu'une autre proposition d'emploi lui soit faite.
+6 Les jours de suspension du droit à l'indemnité visés à l'article 45E, alinéa 4, lettre c, de la loi cantonale sont comptés de manière cumulative.
+7 L'office rend sur demande une décision écrite et motivée concernant l'éligibilité du chômeur à bénéficier d'un emploi de solidarité, en cas de recrutement par une institution partenaire.
+Art. 39A(7) Indépendants
+1 Peuvent bénéficier d'un emploi de solidarité les personnes qui ont exercé une activité indépendante et qui :
+a) ont totalement renoncé à leur activité indépendante;
+b) ont produit une attestation de radiation du registre du commerce;
+c) sont aptes au placement.
+2 La mise en gérance de l'entreprise n'équivaut pas à une renonciation d'activité.
+3 L'activité indépendante doit avoir été exercée en dernier lieu dans le canton de Genève et s'y être déroulée de manière prépondérante pendant 6 mois au minimum.
+4 Les articles 45E, alinéas 1 à 3, et 45H de la loi cantonale sont applicables.
 Art. 40 Recherche de poste
 L'office agissant sur délégation du département est chargé de la recherche des emplois de solidarité au sens de l'article 45E.
 Art. 41 Changement d'emploi
-1 L'office peut exceptionnellement proposer un nouvel emploi de solidarité au bénéficiaire qui ne répond pas aux exigences du poste pour des raisons qui ne lui sont pas imputables et
-qui en fait la demande écrite.
+1 L'office peut, dans la mesure des places disponibles, proposer un nouvel emploi de solidarité au bénéficiaire qui ne répond pas aux exigences du poste pour des raisons qui ne lui
+sont pas imputables et qui en fait la demande écrite. (7)
 2 Il en va de même pour le bénéficiaire qui, sans faute de sa part, perd son emploi de solidarité.
 Art. 42 Convention
 1 Une convention entre l'autorité compétente, représentée par le chef du département ou par la personne à laquelle il délègue cette compétence, et l'institution partenaire est établie et
 signée par les deux parties avant le début de la collaboration.
 2 Cette convention règle notamment le but et la durée de la collaboration, les bases légales, le montant de la contribution au paiement du salaire, les droits et les devoirs des parties,
 les modalités de résiliation ou de modification de la collaboration et la procédure à suivre en cas de litige.
+Art. 42A(7) Transfert de domicile
+En cas de transfert par le bénéficiaire d'un emploi de solidarité de son domicile hors du canton de Genève, l'Etat cesse le versement de sa participation au salaire à l'échéance du délai
+
+de congé convenu dans le contrat de travail, mais au plus tard au terme du troisième mois suivant l'annonce du changement de domicile à l'employeur.
 Art. 43 Salaires
 1 Le salaire mensuel brut de l'emploi de solidarité est de :
 a) 3 225 F pour une fonction ne requérant aucune formation spécifique;
@@ -222,8 +259,9 @@ c) 4 225 F pour une fonction spécialisée ou à responsabilités, dont l'exerci
 2 Ces montants correspondent à un taux d'activité à plein temps sur la base de 40 heures hebdomadaires et 12 versements par an.
 3 L'office détermine le salaire adéquat après examen de l'emploi de solidarité concerné, ainsi que du dossier de son bénéficiaire potentiel.
 Art. 44 Allocation complémentaire
-1 Si le salaire perçu par le bénéficiaire d'un emploi de solidarité est inférieur aux prestations qu'il percevrait en vertu de la loi sur les prestations cantonales accordées aux chômeurs en
-fin de droit, du 18 novembre 1994, une allocation complémentaire lui est versée pour combler le différentiel constaté.
+1 Si le salaire perçu par le bénéficiaire d'un emploi de solidarité est inférieur aux prestations qu'il percevrait en vertu de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars
+2007, une allocation complémentaire pour combler le différentiel constaté lui est versée. En lieu et place d'un calcul des prestations circonstancielles, un montant forfaitaire peut être
+alloué.(7)
 2 Cette allocation complémentaire n'est pas assimilée à un salaire et ne donne pas lieu au prélèvement des cotisations sociales.
 3 Le bénéficiaire est tenu de fournir à l'office tous les documents utiles à l'examen de sa situation financière.
 4 L'allocation complémentaire est versée pour une durée de trois mois renouvelable.
@@ -233,6 +271,7 @@ Art. 44A(3) Encouragement à la réinsertion
 prime doit être utilisée, principalement, pour encourager la formation et la validation des acquis du personnel de l'institution engagé en emploi de solidarité.
 2 La prime est équivalente à deux mois de contribution au salaire de l'emploi de solidarité telle que prévue dans la convention de collaboration et est versée à la fin du troisième mois qui
 suit la reprise d’une activité salariée sur le marché ordinaire.
+3 Le bénéficiaire d'un emploi de solidarité peut solliciter une allocation de retour en emploi en tout temps. (7)
 
 Titre IV Dispositions diverses
 Art. 45 Non-bénéficiaires
@@ -252,7 +291,6 @@ alinéa 1, de la loi fédérale.
 allocations aux conditions prévues par la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale.(1)
 
 Titre V Dispositions finales et transitoires
-
 Art. 49 Clause abrogatoire
 Le règlement d'exécution de la loi en matière de chômage, du 3 décembre 1984, est abrogé.
 Art. 50 Approbation du Conseil fédéral
@@ -282,6 +320,7 @@ Entrée en vigueur
 24.11.2010
 27.07.2011
 25.01.2012
+25.07.2012
 
 01.01.2009
 01.01.2009
@@ -289,6 +328,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2012
 01.02.2012
+01.08.2012
 
 Modifications :
 1. n.t. : 48/2, 48/3
@@ -297,3 +337,6 @@ Modifications :
 4. n.t. : 43/1
 5. n.t. : 6; a. : 1/b (d. : 1/c >> 1/b), 7
 6. n. : (d. : 3/2 >> 3/3) 3/2
+7. n. : 24A, 34A, 34B, 39A, 42A, 44A/3;
+n.t. : 8 (note), 23, chap. III du titre III, 32, 34/1, 36, 37, 39, 41/1, 44/1;
+a. : 9, 24/3, 26
