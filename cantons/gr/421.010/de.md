@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Vollziehungsverordnung zum Schulgesetz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/47699/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/47700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ GRP 1999/2000, 939
 5) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 6) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 
-1.01.2011
+01.08.2012
 
 1
 
@@ -109,9 +109,7 @@ für die weitere Ausbildung der Schülerin oder des Schülers unerlässlich
 ist.
 Art. 9 6)
 Der Schulrat kann auf Gesuch hin einem Schüler oder einer Schülerin
-das Überspringen einer Klasse gestatten, wenn dies in deren Interesse ge-
-
-1
+das Überspringen einer Klasse gestatten, wenn dies in deren Interesse ge1
 
 1) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
@@ -122,7 +120,7 @@ das Überspringen einer Klasse gestatten, wenn dies in deren Interesse ge-
 
 2
 
-1.01.2011
+01.08.2012
 
 Vollziehungsverordnung zum Schulgesetz
 
@@ -172,18 +170,20 @@ Art. 13 4)
 die Übersetzung eines Lehrmittels beschliesst die Regierung. Die zuständige Kommission berät das Departement.
 2
 Die unveränderte Neuauflage von Lehrmitteln verfügt das Departement.
+
 1) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 3) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 
-1.01.2011
+01.08.2012
 
 3
 
 421.010
 
 Vollziehungsverordnung zum Schulgesetz
+
 Das Departement setzt die Entschädigungen für Autorinnen und Autoren,
 Übersetzerinnen und Übersetzer sowie für Illustratorinnen und Illustratoren fest. Das Departement bestimmt den Abgabepreis der Lehrmittel.
 
@@ -205,18 +205,19 @@ Primarschule 4)
 .... 2)
 
 Art. 15 3)
-1
-Pflichtfächer sind: Religion, die Muttersprache als Erstsprache, eine
-Zweitsprache, Mathematik, Sachunterricht/Heimatkunde, Geschichte,
-Geographie, Naturkunde, Zeichnen und Gestalten, Schreiben, Singen und
-Musik, Sporterziehung, Handarbeit (Handarbeit textil und Werken).
+1 5)
+Pflichtfächer sind: Religion, die von der Schulträgerschaft festgelegte
+Kantonssprache als Erstsprache, eine zweite Kantonssprache, Englisch,
+Mathematik, Sachunterricht/Heimatkunde, Geschichte, Geographie,
+Naturkunde, Zeichnen und Gestalten, Schreiben, Singen und Musik,
+Sporterziehung, Handarbeit (Handarbeit textil und Werken).
 2
 Die Anliegen der Gesundheits-, Umwelt- und Verkehrserziehung sind in
 fächerübergreifender Weise in alle Unterrichtsfächer, vor allem in den
 Sprach-, Sach- und Heimatkundeunterricht sowie in die Sporterziehung
 einzubeziehen.
 3
-Wird in einer Primarschule aufgrund von Artikel 25 des Schulgesetzes 5)
+Wird in einer Primarschule aufgrund von Artikel 25 des Schulgesetzes 6)
 ausnahmsweise eine Oberstufe geführt, so gilt Artikel 16bis der Vollziehungsverordnung sinngemäss.
 
 1) Vgl. dazu Art. 20 des Schulgesetzes, BR 421.000
@@ -225,26 +226,30 @@ ausnahmsweise eine Oberstufe geführt, so gilt Artikel 16bis der Vollziehungsver
 
 1996/97, 321
 4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) BR 421.000
+5) Fassung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007, 525;
+
+GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1. August
+2012 in Kraft gesetzt.
+6) BR 421.000
 
 4
 
-1.01.2011
+01.08.2012
 
 Vollziehungsverordnung zum Schulgesetz
 
 421.010
 
 Art. 15bis 1)
-3)Der Italienischunterricht beginnt in der 3. Primar- und in der Regel in
-Fremdsprachen in
+1 3)
+Der Italienischunterricht beginnt in der 3. Primar- und in der Regel in Fremdsprachen in
 deutschder 3. Kleinklasse.
 sprachigen
 2 4)
 Der Romanischunterricht beginnt in der Regel in der 1. Primar- bezie- Primarschulen
-hungsweise in der 1. Kleinklasse; er muss aber spätestens ab der 3. Pri- und
+beziehungsweise in der 1. Kleinklasse; er muss aber spätestens ab der 3. und
 Kleinklassen 2)
-mar- und in der Regel ab der 3. Kleinklasse angeboten werden.
+Primar- und in der Regel ab der 3. Kleinklasse angeboten werden.
 3 5)
 Werden in einer Schulträgerschaft Romanisch oder Italienisch als
 Wahlpflichtfächer angeboten, so entscheiden die Erziehungsberechtigten,
@@ -256,9 +261,10 @@ Bewilligung der Regierung geführt werden.
 In deutschsprachigen Primarschulen und Kleinklassen in mehrheitlich
 romanischsprachigen Kreisen kann der Kanton die Einführung und Erteilung des romanischen Sprachunterrichtes im Sinne einer Begegnungs- und
 Nachbarsprache durch entsprechende Beratung fördern.
-1
-
-Art. 15ter 6)
+5 6)
+Der Englischunterricht beginnt in der 5. Primar- und in der Regel in
+der 5. Kleinklasse.
+Art. 15ter 7)
 1
 Der Deutschunterricht beginnt in der 3. Primar- und in der Regel in der Fremdsprachen in
 romanisch3. Kleinklasse.
@@ -281,10 +287,12 @@ GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1. August
 GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1. August
 2010 in Kraft gesetzt.
 6) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
+525; GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1.
+August 2012 in Kraft gesetzt.
+7) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
 525; GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1.
 August 2010 in Kraft gesetzt.
-
-1.01.2011
+01.08.2012
 
 5
 
@@ -292,21 +300,27 @@ August 2010 in Kraft gesetzt.
 
 Vollziehungsverordnung zum Schulgesetz
 
-Art. 15quater 1)
+2 1)
+Der Englischunterricht beginnt in der 5. Primar- und in der Regel in
+der 5. Kleinklasse.
+
+Art. 15quater 2)
 Fremdsprachen in 1 Der Deutschunterricht beginnt in der 3. Primar- und in der Regel in der
 italienisch3. Kleinklasse.
 sprachigen
+2 3)
 Primarschulen
+Der Englischunterricht beginnt in der 5. Primar- und in der Regel in
 und Kleinklassen
+der 5. Kleinklasse.
 
+V.
 Unterrichtsfächer
 Kleinklasse
 
-V.
-
-Art. 16 3)
+Art. 16 5)
 1
-.... 4)
+.... 6)
 2
 Die Bestimmungen über die Unterrichtsfächer an der Primarschule und
 an der Realschule gelten sinngemäss.
@@ -315,102 +329,111 @@ VI.
 Unterrichtsfächer
 Realschule
 
-.... 2)
+.... 4)
 
-.... 5)
+.... 7)
 
-Art. 16bis 6)
+Art. 16bis 8)
 1
 Pflichtfächer in deutsch-, romanisch- und italienischsprachigen Schulen
 sind: Deutsch, Romanisch und Italienisch als jeweilige Erstsprache, eine
 zusätzliche, von der Trägerschaft festgelegte Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik, Algebra, Geometrie), Mensch
-und Umwelt (Religion 7), Naturlehre, Geographie, Geschichte/Staats- und
+und Umwelt (Religion 9), Naturlehre, Geographie, Geschichte/Staats- und
 Wirtschaftskunde, Hauswirtschaft), Bildnerisches Gestalten, Handarbeit
-(Handarbeit textil oder Werken), Singen und Musik, Sporterziehung,
-Grundlagen der Informatik.
-2
-.... 8)
-3
-.... 9)
-4
-Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von
-mindestens 5 Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik,
-Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil oder Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Na1) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
 
+1) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
+
+525; GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1.
+August 2012 in Kraft gesetzt.
+2) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
 525; GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1.
 August 2010 in Kraft gesetzt.
-2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-3) Fassung gemäss GRB vom 5. Oktober 2000; B vom 29. Mai 2000, 319; GRP
+3) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
+525; GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1.
+August 2012 in Kraft gesetzt.
+4) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+5) Fassung gemäss GRB vom 5. Oktober 2000; B vom 29. Mai 2000, 319; GRP
 2000/2001, 349
-4) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-5) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-6) Fassung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-7) Nunmehr Religionsunterricht sowie Religionskunde und Ethik
-8) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-9) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+6) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+7) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+8) Fassung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+9) Nunmehr Religionsunterricht sowie Religionskunde und Ethik
 
 6
 
-1.01.2011
+01.08.2012
 
 Vollziehungsverordnung zum Schulgesetz
 
 421.010
 
-tur- und Heimatkundliches Praktikum, Technisches Praktikum, Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
+(Handarbeit textil oder Werken), Singen und Musik, Sporterziehung,
+Grundlagen der Informatik.
+2
+.... 1)
+3
+.... 2)
+4
+Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von
+mindestens 5 Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik,
+Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil oder Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum, Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
 5
 Für diejenigen Landessprachen, welche nicht als Pflichtfächer angeboten
 werden, sind unabhängig von der Teilnehmerzahl geeignete Sprachkurse
 anzubieten. Diese Sprachkurse können als Wahlfächer durchgeführt werden, welche im Rahmen der Lehrerbesoldungsverordnung zu subventionieren sind. Werden die Sprachkurse ganz oder teilweise in Form von Intensivkursen ausserhalb des ordentlichen Schulprogramms angeboten, gewährt der Kanton im Rahmen der Kompetenzen gemäss Kantonsverfassung Beiträge.
-6 1)
+6 3)
 Die Anliegen der Gesundheits-, Umwelt-, Medien- und Verkehrserziehung sowie der Berufswahlvorbereitung sind in fächerübergreifender
 Weise in alle Unterrichtsfächer, vor allem in den Sprachunterricht, in den
 Bereich Mensch und Umwelt sowie in die Sporterziehung einzubeziehen.
-7 2)
+7 4)
 Die Regierung erlässt Regelungen über Abwahlmöglichkeiten.
 
 VII.
 
-.... 3)
+.... 5)
 
 Art.
 
-17 4)
+17 6)
 
 Art.
 
-18 5)
+18 7)
 
-Art. 19 6)
-1
-Pflichtfächer in deutsch-, romanisch- und italienischsprachigen Schulen Unterrichtsfächer
-sind: Deutsch, Romanisch und Italienisch als jeweilige Erstsprache, eine Sekundarschule
-zusätzliche, von der Trägerschaft festgelegte Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik, Algebra, Geometrie), Mensch
-und Umwelt (Religion 7), Naturlehre, Geographie, Geschichte/Staats- und
-Wirtschaftskunde, Hauswirtschaft), Bildnerisches Gestalten, Handarbeit
-(Handarbeit textil oder Werken), Singen und Musik, Sporterziehung,
-Grundlagen der Informatik.
-
-1) Neue Absatznummerierung gemäss GRB vom 5. Oktober 2000; siehe FN zu
+1) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+2) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+3) Neue Absatznummerierung gemäss GRB vom 5. Oktober 2000; siehe FN zu
 
 Art. 16
-2) Einfügung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-3) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-4) Aufhebung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
-5) Aufhebung gemäss GRB vom 17. Mai 1977; B vom 14. März 1977, 54; GRP
+4) Einfügung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+5) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+6) Aufhebung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
+7) Aufhebung gemäss GRB vom 17. Mai 1977; B vom 14. März 1977, 54; GRP
 
 1977/78, 102, 115
-6) Fassung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-7) Nunmehr Religionsunterricht sowie Religionskunde und Ethik
-
-1.01.2011
+01.08.2012
 
 7
 
 421.010
 
+Unterrichtsfächer
+Sekundarschule
+
 Vollziehungsverordnung zum Schulgesetz
-.... 1)
+
+Art. 19 1)
+1
+Pflichtfächer in deutsch-, romanisch- und italienischsprachigen Schulen
+sind: Deutsch, Romanisch und Italienisch als jeweilige Erstsprache, eine
+zusätzliche, von der Trägerschaft festgelegte Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik, Algebra, Geometrie), Mensch
+und Umwelt (Religion 2), Naturlehre, Geographie, Geschichte/Staats- und
+Wirtschaftskunde, Hauswirtschaft), Bildnerisches Gestalten, Handarbeit
+(Handarbeit textil oder Werken), Singen und Musik, Sporterziehung,
+Grundlagen der Informatik.
+2
+.... 3)
+3
 Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von
 mindestens 5 Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik,
 Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil oder Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum, Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
@@ -418,43 +441,38 @@ Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Ge
 Für diejenigen Landessprachen, welche nicht als Pflichtfächer angeboten
 werden, sind unabhängig von der Teilnehmerzahl geeignete Sprachkurse
 anzubieten. Diese Sprachkurse können als Wahlfächer durchgeführt werden, welche im Rahmen der Lehrerbesoldungsverordnung zu subventionieren sind. Werden die Sprachkurse ganz oder teilweise in Form von Intensivkursen ausserhalb des ordentlichen Schulprogramms angeboten, gewährt der Kanton im Rahmen der Kompetenzen gemäss Kantonsverfassung Beiträge.
-5 2)
+5 4)
 Die Anliegen der Gesundheits-, Umwelt-, Medien- und Verkehrserziehung sowie der Berufswahlvorbereitung sind in fächerübergreifender
 Weise in alle Unterrichtsfächer, vor allem in den Sprachunterricht, in den
 Bereich Mensch und Umwelt sowie in die Sporterziehung einzubeziehen.
-6 3)
+6 5)
 Die Regierung erlässt Regelungen über Abwahlmöglichkeiten.
-2
-3
 
-VIII. Lehrpersonen der öffentlichen Schulen 4)
-Stellvertretung
-
-Fortbildung
-
-Art. 20 5)
-Die Gemeinde, die Anspruch auf den Kantonsbeitrag an die Stellvertretungskosten erhebt, hat dem Departement die entsprechenden Bescheinigungen einzureichen.
-Art. 21 6)
-1
-Das Departement kann Fortbildungskurse und Arbeitstagungen für Lehrpersonen durchführen und die Teilnahme obligatorisch erklären. Es kann
-auch die Teilnahme an Kursen und Arbeitstagungen, die von Fachorganisationen durchgeführt werden, obligatorisch erklären.
-1) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-2) Neue Absatznummerierung gemäss GRB vom 5. Oktober 2000; siehe FN zu
+1) Fassung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+2) Nunmehr Religionsunterricht sowie Religionskunde und Ethik
+3) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+4) Neue Absatznummerierung gemäss GRB vom 5. Oktober 2000; siehe FN zu
 
 Art. 16
-3) Einfügung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Fassung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
-6) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+5) Einfügung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
 
 8
 
-1.01.2011
+01.08.2012
 
 Vollziehungsverordnung zum Schulgesetz
 
 421.010
 
+VIII. Lehrpersonen der öffentlichen Schulen 1)
+Art. 20 2)
+Die Gemeinde, die Anspruch auf den Kantonsbeitrag an die Stellvertre- Stellvertretung
+tungskosten erhebt, hat dem Departement die entsprechenden Bescheinigungen einzureichen.
+Art. 21 3)
+1
+Das Departement kann Fortbildungskurse und Arbeitstagungen für Lehr- Fortbildung
+personen durchführen und die Teilnahme obligatorisch erklären. Es kann
+auch die Teilnahme an Kursen und Arbeitstagungen, die von Fachorganisationen durchgeführt werden, obligatorisch erklären.
 2
 Die Regierung kann bei obligatorisch erklärten Kursen für die fortzubildenden Lehrpersonen Pensenreduktionen von höchstens zwei Lektionen
 während der Kursdauer anordnen. Die Pensenreduktion bewirkt keine
@@ -464,148 +482,149 @@ IX.
 
 Pflichten der Gemeinde und Finanzierung
 
-Art. 22 1)
+Art. 22 4)
 Der Kanton subventioniert je nach Finanzkraft der Gemeinde 20 Prozent, Kantonsbeiträge
 Besoldung der
 28 Prozent, 37 Prozent, 46 Prozent oder 55 Prozent der Beträge nach Ab- a)
 Lehrpersonen
 schnitt II der Verordnung über die Besoldung der Volksschullehrpersonen
 und der Kindergartenlehrpersonen im Kanton Graubünden.
-Art. 23 2)
-1 4)
+Art. 23 5)
+1 7)
 Für die Ermittlung der kantonalen Besoldungbeiträge an die Gemein- Berechnung für
 deverbände und Kreise wird die Finanzkraft der beteiligten Gemeinden Gemeindeverbände und
 proportional zur Einwohnerzahl gewichtet.
-Kreise 3)
-2 5)
+Kreise 6)
+2 8)
 Für die Berechnung des Mischsatzes wird eine Gemeinde auch dann
 berücksichtigt, wenn sie, ohne Mitglied des Gemeindeverbandes oder
 Kreises zu sein, mindestens eine Schülerin oder einen Schüler pro Jahr
 von ihm unterrichten lässt.
-3
-Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte
-verfügbare eidgenössische Statistik des jährlichen Bevölkerungsstandes
-(ESPOP).
-4 6)
-Die statistischen Grundlagen für die Ermittlung der für die Gemeindeverbände oder Kreise massgebenden Beitragssätze werden alle 2 Jahre
-überprüft.
 
 1) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-2) Fassung gemäss AGS 1990, 2411
+2) Fassung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
 3) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+5) Fassung gemäss AGS 1990, 2411
 6) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+7) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+8) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 
-1.01.2011
+01.08.2012
 
 9
 
 421.010
+
+Vollziehungsverordnung zum Schulgesetz
+
+Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte
+verfügbare eidgenössische Statistik des jährlichen Bevölkerungsstandes
+(ESPOP).
+4 1)
+Die statistischen Grundlagen für die Ermittlung der für die Gemeindeverbände oder Kreise massgebenden Beitragssätze werden alle 2 Jahre
+überprüft.
+3
 
 f) an die
 Lehrmittel
 
 k) an die Fortund Weiterbildung
 
-Vollziehungsverordnung zum Schulgesetz
+Art.
+
+24 2)
 
 Art.
 
-24 1)
+25 3)
 
 Art.
 
-25 2)
+26 4)
 
 Art.
 
-26 3)
-
-Art.
-
-27 4)
+27 5)
 
 Art. 28
 Den für die Herausgabe der Lehrmittel erforderlichen Kredit bestimmt der
 Grosse Rat im Voranschlag.
 Art
 
-29 5)
+29 6)
 
 Art.
 
-30 6)
+30 7)
 
 Art.
 
-31 7)
+31 8)
 
 Art. 32
-1 8)
+1 9)
 Den Kredit für die Fort- und Weiterbildung der Lehrpersonen setzt der
-Grosse Rat im Voranschlag fest.
+der Grosse Rat im Voranschlag fest.
 2
-... 9)
-Art.
+... 10)
 
-m) an die
-Transportkosten
-
-33 10)
-
-Art. 34
-1 11)
-Der Beitrag an die Transportkosten nach Artikel 54 Absatz 1 Ziffer 9
-des Gesetzes beträgt 20–55 Prozent der anrechenbaren Kosten im Rahmen
-des vom Grossen Rat bewilligten Voranschlages.
-1) Aufhebung gemäss AGS 1990, 2411
-2) Aufhebung gemäss GRB vom 7. Oktober 1996; siehe FN zu Art. 15
-3) Aufhebung gemäss AGS 1990, 2411
+1) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+2) Aufhebung gemäss AGS 1990, 2411
+3) Aufhebung gemäss GRB vom 7. Oktober 1996; siehe FN zu Art. 15
 4) Aufhebung gemäss AGS 1990, 2411
-5) Aufhebung gemäss GRB vom 27. Mai 1977; B vom 14. März 1977, 54, GRB
+5) Aufhebung gemäss AGS 1990, 2411
+6) Aufhebung gemäss GRB vom 27. Mai 1977; B vom 14. März 1977, 54, GRB
 
 1977/78, 102, 115
-6) Fassung bzw. Aufhebung gemäss AGS 1990, 2411
-7) Aufgehoben durch GRB vom 27. September 1983; siehe FN zu Art. 2
-8) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-9) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-10) Aufhebung gemäss AGS 1990, 2411
-11) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+7) Fassung bzw. Aufhebung gemäss AGS 1990, 2411
+8) Aufgehoben durch GRB vom 27. September 1983; siehe FN zu Art. 2
+9) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+10) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
 
 10
 
-1.01.2011
+01.08.2012
 
 Vollziehungsverordnung zum Schulgesetz
 
-2
-3
+Art.
 
 421.010
 
-.... 1)
-.... 2)
+33 1)
+
+Art. 34
+1 2)
+Der Beitrag an die Transportkosten nach Artikel 54 Absatz 1 Ziffer 9 m) an die
+des Gesetzes beträgt 20–55 Prozent der anrechenbaren Kosten im Rahmen Transportkosten
+des vom Grossen Rat bewilligten Voranschlages.
+2
+.... 3)
+3
+.... 4)
 
 X.
 
 Schluss- und Übergangsbestimmungen
 
 Art. 35
-Diese Verordnung tritt gleichzeitig mit dem Gesetz in Kraft. 3)
+Diese Verordnung tritt gleichzeitig mit dem Gesetz in Kraft. 5)
 Art.
 
-36 4)
+36 6)
 
 Art.
 
-37 5)
+37 7)
 
 In-Kraft-Treten
 
-1) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-3) Inkraftsetzung gemäss Art. 79 des Schulgesetzes auf den 1. Juli 1962; die Revi-
+1) Aufhebung gemäss AGS 1990, 2411
+2) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+3) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+4) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+5) Inkraftsetzung gemäss Art. 79 des Schulgesetzes auf den 1. Juli 1962; die Revi-
 
 sion vom 27. September 1983 wurde von der Regierung mit Beschluss vom 5.
 März 1984 auf das Schuljahr 1984/85 in Kraft gesetzt; die Revision vom 26.
@@ -617,8 +636,8 @@ Kraft gesetzt, ausgenommen die Einführung der Zweitsprache Italienisch in
 deutschsprachigen Primarschulen und Kleinklassen gemäss Art. 15, Art. 16 und
 Art. 15 bis , die auf 1. August 1999 in Kraft treten; die Revision vom 27. März
 2000 wurde mit RB vom 20. Februar 2001 auf den 1. August 2001 in Kraft gesetzt; die Revision vom 5. Oktober 2000 tritt auf den 1. August 2002 in Kraft.
-4) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-1.01.2011
+6) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+7) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+01.08.2012
 
 11
