@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "451.200.1"
-title: "Règlement d'application de la loi sur le Conservatoire de musique neuchâtelois (classes non professionnelles)"
+title: "Règlement d'application de la loi sur le Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2007-08-27"
-source: "https://www.lexfind.ch/tolv/63371/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/63373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12077"
 format: "pdf"
 ---
@@ -15,11 +15,13 @@ décembre
 2007
 
 Règlement d'application
-de la loi sur le Conservatoire de musique neuchâtelois
-(classes non professionnelles)
+de la loi sur le Conservatoire de musique neuchâtelois1)
+
+Etat en
+août 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
+vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
 vu le préavis de la commission du Conservatoire de musique neuchâtelois, du
 18 septembre 2007;
 considérant que les termes désignant des personnes s'appliquent
@@ -64,17 +66,24 @@ voix consultative.
 En plus des membres nommés par le Conseil d'Etat, le département désigne
 les fonctionnaires appelés à collaborer aux travaux de la commission avec voix
 consultative.
-Fonctionnement
-de la commission
 
-Art. 4 Le département désigne le secrétariat de la commission.
-FO 2007 No 97
 1)
+
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
+2012-2013
+o
+FO 2007 N 97
+2)
 RSN 451.20
 
 1
 
 451.200.1
+Fonctionnement
+de la commission
+
+Art. 4 Le département désigne le secrétariat de la commission.
+
 Directeur
 
 Art. 5 1Le directeur assume, vis-à-vis du département, la responsabilité
@@ -133,7 +142,7 @@ Professeurs
 
 Art. 10 1Les professeurs sont nommés par le Conseil d'Etat. Leur
 engagement provisoire au sens de l'article 12 de la loi sur le statut de la
-fonction publique (LSt), du 28 juin 19952), est délégué au directeur.
+fonction publique (LSt), du 28 juin 19953), est délégué au directeur.
 2
 
 Pour bénéficier d'une nomination ou d'un engagement provisoire, le
@@ -153,17 +162,17 @@ conservatoire ou à une personnalité du monde musical.
 
 Il s'agit d'un poste partiel, durable ou temporaire.
 
-Chargés de cours
-
-Art. 12 1Les chargés de cours sont engagés par le directeur, sur la base d'un
-contrat de droit privé, de durée indéterminée.
-2)
+3)
 
 2
 
 RSN 152.510
 
 451.200.1
+Chargés de cours
+
+Art. 12 1Les chargés de cours sont engagés par le directeur, sur la base d'un
+contrat de droit privé, de durée indéterminée.
 2
 
 Leur activité est très partielle, au sens de l'article 7, alinéa 2, de la loi sur le
@@ -180,7 +189,7 @@ d'enseignement
 
 Art. 14 1La durée des leçons est fixée dans le règlement des études et des
 examens du Conservatoire de musique neuchâtelois (classes non
-professionnelles), du 19 décembre 20073).
+professionnelles), du 19 décembre 20074).
 2
 
 L'horaire hebdomadaire est fixé d'entente avec le directeur.
@@ -233,7 +242,6 @@ Congés individuels Art. 19
 Le directeur est compétent pour accorder des congés individuels
 d'une durée de deux mois au maximum, pour de justes motifs et pour autant
 que la bonne marche de l'établissement ne s'y oppose pas.
-
 2
 
 Il décide des modalités du congé.
@@ -247,18 +255,18 @@ directeur.
 
 La conférence élit son vice-président et son secrétaire.
 
-Organisation de la
-conférence
-
-Art. 21 1La conférence des professeurs est convoquée par écrit par le
-directeur, vingt jours au moins avant la séance.
-3)
+4)
 
 RSN 451.200.2
 
 3
 
 451.200.1
+Organisation de la
+conférence
+
+Art. 21 1La conférence des professeurs est convoquée par écrit par le
+directeur, vingt jours au moins avant la séance.
 2
 
 Les préavis de la conférence se prennent à la majorité absolue des votants.
@@ -298,8 +306,8 @@ Dispositions finales
 Abrogation
 
 Art. 25 Le règlement d'application de la loi sur le Conservatoire neuchâtelois,
-du 3 juillet 19964), et l'arrêté relatif à l'engagement de chargés de mission au
-Conservatoire neuchâtelois, du 27 novembre 19965), sont abrogés.
+du 3 juillet 19965), et l'arrêté relatif à l'engagement de chargés de mission au
+Conservatoire neuchâtelois, du 27 novembre 19966), sont abrogés.
 
 Entrée en vigueur
 et publication
@@ -316,8 +324,8 @@ Le présent règlement entre en vigueur avec effet rétroactif au 27 août
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-4)
 5)
+6)
 
 4
 
