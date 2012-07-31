@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.216"
 title: "Reglement betreffend die Lernenden der Kantonsverwaltung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/181983/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/181984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "pdf"
 ---
@@ -215,16 +215,22 @@ Im Falle einer langfristigen Abwesenheit muss der Lernende allmonatlich ein
 neues ärztliches Zeugnis vorweisen.
 5
 Die Meinung des beratenden Arztes kann jederzeit beigezogen werden.
-Art. 15
+Art. 15 1
+
 Lohnauszahlung im Krankheitsfall
+
 1
+
 Im Falle einer Abwesenheit infolge von Krankheit oder Unfall wird dem
 Lernenden der Monatslohn zu 100 Prozent ausbezahlt. Ab dem zweiten Monat
-bis zu 720 Tagen erhält er 80 Prozent des letzten Monatslohnes.
+erhält er 80 Prozent des letzten Monatslohnes.
 2
-Der Lohnanspruch im Falle von Krankheit oder Unfall bleibt während der
-gesamten Lehrzeit bestehen und erlischt mit dem Ende des
-Ausbildungsvertrages.
+Dieser Lohnanspruch bleibt unverändert (80%) während dem gesamten
+Schuljahr (vom 1. August bis 31. Juli des nächsten Jahres). Bei Beginn des
+neuen Schuljahres wird der Absenzensaldo wieder auf Null gebracht.
+3
+Die maximale Dauer der Besoldung infolge von Krankheit oder Unfall
+beträgt 720 Tage.
 Art. 16
 Krankenkasse
 1
@@ -382,4 +388,20 @@ So beschlossen im Staatsrat zu Sitten, den 20. Juni 2007.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
 
+172.216
+-7Titel und Änderungen
+1
+
 Powered by TCPDF (www.tcpdf.org)
+
+Änderung vom 10.10.2012
+
+Veröffentlichung
+
+Inkrafftreten
+
+Abl. Nr. 30/2007
+Abl. Nr. 42/2012
+
+1.08.2007
+1.08.2012

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.216"
 title: "Reglement betreffend die Lernenden der Kantonsverwaltung"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/181983/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/181984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "pdf"
 ---
@@ -208,16 +208,22 @@ En cas d'absence prolongée, l'apprenti doit présenter chaque mois un
 nouveau certificat médical.
 5
 L'avis du médecin-conseil peut en tout temps être requis.
-Art. 15
+Art. 15 1
+
 Traitement versé en cas de maladie
+
 1
+
 En cas d'absence pour cause de maladie ou d'accident, l'apprenti reçoit un
 salaire mensuel à 100 pour cent et dès le deuxième mois d'absence le 80 pour
-cent du dernier salaire mensuel jusqu'à 720 jours.
+cent.
 2
-Le droit au salaire en cas d'absence pour cause de maladie ou d'accident reste
-inchangé pendant toute la durée de l'apprentissage et s'éteint quand le contrat
-de formation prend fin.
+Ce droit au salaire reste inchangé (80%) pendant toute l’année de formation
+en cours (du 1er août au 31 juillet de l’année suivante). En début d’année
+scolaire suivante, le solde des absences est remis à zéro.
+3
+La durée du traitement maximale en cas de maladie ou accident est de 720
+jours.
 Art. 16
 Assurance maladie
 1
@@ -247,14 +253,14 @@ que l'apprenti suive les cours professionnels.
 Si les rapports de service cessent dans les six mois qui suivent
 l'accouchement, le droit au traitement prend fin à l'échéance du contrat
 d'apprentissage.
-Art. 19
+
+172.216
+-5Art. 19
 Service militaire et protection civile
 1
 En cas de service militaire obligatoire ou non obligatoire, l'apprenti n'a pas
 droit au salaire. Il perçoit, par contre, les allocations pour perte de gain
-
-172.216
--5allouées par la Caisse cantonale de compensation.
+allouées par la Caisse cantonale de compensation.
 2
 L'apprenti est tenu de remettre à l'administration des finances la carte
 d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement
@@ -307,12 +313,13 @@ interentreprises relatifs à chaque branche professionnelle.
 L'apprenti s'engage tout au long de sa formation à s'investir afin d'acquérir
 toutes les compétences nécessaires à l'accomplissement de son certificat
 fédéral de capacité.
-3
-En contre partie, les différentes instances s'engagent à fournir les conditions
-nécessaires au bon déroulement de la formation professionnelle initiale.
 
 172.216
--6Art. 25
+-6En contre partie, les différentes instances s'engagent à fournir les conditions
+nécessaires au bon déroulement de la formation professionnelle initiale.
+3
+
+Art. 25
 Assurance qualité
 Afin d'assurer une formation de qualité répondant aux besoins des différentes
 parties impliquées et aux exigences de la formation professionnelle,
@@ -359,4 +366,19 @@ Ainsi arrêté en Conseil d'Etat à Sion, le 20 juin 2007.
 Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
 Le chancelier d'Etat: Henri v. Roten
 
+172.216
+-7Intitulé et modifications
+1
+
 Powered by TCPDF (www.tcpdf.org)
+
+Modification du 10.10.2012
+
+Publication
+BO No 30/2007
+BO No 42/2012
+
+Entrée en
+vigueur
+1.08.2007
+1.08.2012
