@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.113"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/3510/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/3884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15979"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Mittelschulverordnung\*
 
-Vom 10.12.2001 (Stand 01.01.2007)
+Vom 10.12.2001 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -29,118 +29,141 @@ beschliesst:
 
 <sup>2</sup> Mit der Leitung werden in jeder Schule beauftragt:
 
-- a)\* der Direktor oder die Direktorin;
+- a)\* das Rektorat;
 - b) die Schulleitung;
-- c) die Leitungen der Abteilungen;
+- c)\* die Abteilungsleitungen;
 - d) die Lehrer- und Lehrerinnenkonferenzen;
 - e) die Maturitätskommission;
 - f)\* die Fachmittelschulkommission.
 
 <sup>3</sup> Zur übergeordneten Führung und Koordination der Mittelschulen wird eine Mittelschulkonferenz eingesetzt.
 
-###### § 2\* Die Schulleitung
+###### § 2\* Rektorat\*
 
-<sup>1</sup> Der Direktor oder die Direktorin, die Rektoren und Rektorinnen und der Leiter oder die Leiterin der Dienste bilden zusammen die Schulleitung.
+<sup>1</sup> Der Rektor oder die Rektorin:\*
 
-<sup>2</sup> Der Regierungsrat stellt den Direktor oder die Direktorin sowie die Rektoren und Rektorinnen an.
+- a)\* trägt die Gesamtverantwortung für die Schule und hat die entsprechenden Entscheidungskompetenzen;
+- b)\* ist für die Erfüllung des Leistungsauftrages und die Einhaltung des Globalbudgets verantwortlich;
+- c)\* vertritt die Schule gegen aussen.
 
-###### § 3 Aufgaben und Befugnisse der Schulleitung
+<sup>2</sup> …\*
 
-<sup>1</sup> Die Schulleitung ist das operative Führungsorgan der Schule.
+###### § 3 Schulleitung\*
+
+<sup>1</sup> Der Rektor oder die Rektorin, die Konrektoren und Konrektorinnen und der Leiter oder die Leiterin Dienste bilden zusammen die Schulleitung; diese wird vom Rektor oder von der Rektorin geführt. \*
 
 <sup>2</sup> Ihr obliegen insbesondere folgende Aufgaben und Befugnisse:
 
 - a) Führung der Schule in pädagogischer, personeller, organisatorischer, administrativer und finanzieller Hinsicht;
 - b) Führung der Ausbildungsgänge gemäss der Gesetzgebung von Bund und Kanton;
-- c) Gestaltung der Schulentwicklung;
-- d) Anstellung der Lehrpersonen;
-- e) Anstellung des administrativen und technischen Personals;
-- f) Zuteilung der Pensen;
-- g) Einsetzung abteilungsübergreifender Projektgruppen.
+- c)\* Weiterentwicklung der Schule.
+- d)\* …
+- e)\* …
+- f)\* …
+- g)\* …
 
-<sup>3</sup> Die Schulleitung kann die Vorbereitung der Geschäfte aufgrund eines Geschäftsverteilungsplanes an ihre Mitglieder delegieren.
+<sup>3</sup> …\*
 
-<sup>4</sup> Die Zuordnung der Führungsaufgaben bedarf der Genehmigung durch das zuständige Departement.
+<sup>4</sup> Die Führungsstruktur sowie die Zuordnung der Führungsaufgaben bedarf der Genehmigung durch das Departement.\*
 
-<sup>5</sup> Das zuständige Departement kann der Schulleitung weitere Aufgaben übertragen.
+<sup>5</sup> Das Departement kann der Schulleitung weitere Aufgaben übertragen.\*
 
-###### § 4\* Direktion
+<sup>6</sup> Die Schulleitung entscheidet konsensual. Bei Dissens entscheidet der Rektor oder die Rektorin.\*
 
-<sup>1</sup> Die Schulleitung wird von einem Direktor oder einer Direktorin geführt.
+###### § 4\* …
 
-<sup>2</sup> Er oder sie:
+###### § 5 Abteilungen\*
 
-- a) trägt die Gesamtverantwortung für die Schule und hat die entsprechenden Entscheidungskompetenzen;
-- b) ist verantwortlich für die Erfüllung des Leistungsauftrages und die Einhaltung des Globalbudgets und trifft entsprechende Entscheide;
-- c) steht der Schulleitung vor und führt den Vorsitz ihrer Sitzungen;
-- d) vertritt die Schule gegen aussen.
+<sup>1</sup> Abteilungen sind das Gymnasium (gymnasiale Maturitätsschule), die Sekundarschule P (Progymnasium), die Fachmittelschule und die Dienste.\*
 
-###### § 5 Die Leitung der Abteilungen
+<sup>2</sup> Das Gymnasium kann weiter gegliedert werden.\*
 
-<sup>1</sup> Abteilungen sind die einzelnen Maturitätsprofile, das Untergymnasium und gegebenenfalls die Fachmittelschule. Mehrere dieser Einheiten können durch das Departement führungsmässig zu einer Abteilung zusammengelegt werden.\*
+<sup>3</sup> Für die Führung der Abteilungen und zur Unterstützung des Rektorats werden Konrektoren und Konrektorinnen sowie der Leiter oder die Leiterin Dienste eingesetzt.\*
 
-<sup>2</sup> Die Abteilungen werden von Rektoren oder Rektorinnen geleitet.
+<sup>4</sup> …\*
 
-<sup>3</sup> Sie können mehreren Abteilungen vorstehen.
+###### § 6\* …
 
-<sup>4</sup> Zur Unterstützung der Schulleitung und der Abteilungsleitungen können Prorektoren oder Prorektorinnen eingesetzt werden.
+###### § 7 Konferenzen\*
 
-###### § 6 Aufgaben und Befugnisse der Rektoren oder Rektorinnen
+<sup>1</sup> In den Schulen bestehen folgende Konferenzen:\*
 
-<sup>1</sup> Die Rektoren oder Rektorinnen haben folgende Aufgaben und Befugnisse:
+- a)\* Gesamtkonferenz;
+- b)\* Abteilungskonferenz;
+- c)\* Klassenkonferenz;
+- d)\* Prüfungskonferenz;
+- e)\* Fachschaftskonferenz.
 
-- a) Sie stellen den Betrieb und die Leitung der Abteilung, insbesondere die pädagogische Führung, sicher.
-- b) Sie sorgen dafür, dass der erteilte Unterricht und die erbrachten Leistungen den kantonalen und eidgenössischen Anforderungen sowie dem Auftrag der Schulen entsprechen.
-- c) Sie nehmen soweit erforderlich und zugeordnet die abteilungsspezifischen organisatorisch-administrativen Aufgaben wahr.
-- d) Sie übernehmen zugeordnete abteilungsübergreifende Führungsaufgaben.
-- e) Sie widmen einen Teil ihrer Zeit dem Unterricht.
+<sup>2</sup> …\*
 
-###### § 7 Lehrer- und Lehrerinnenkonferenzen
+<sup>3</sup> …\*
 
-<sup>1</sup> Die Lehrer- und Lehrerinnenkonferenz setzt sich aus allen an den Abteilungen unterrichtenden Lehrpersonen sowie einer Vertretung der Schülerschaft zusammen.
+<sup>4</sup> …\*
 
-<sup>2</sup> Die an einer Abteilung tätigen Lehrkräfte bilden eine Abteilungskonferenz.
+<sup>5</sup> …\*
 
-<sup>3</sup> Die an einer Klasse tätigen Lehrkräfte bilden eine Klassenkonferenz.
+<sup>6</sup> …\*
 
-<sup>4</sup> Die an einer Aufnahmeprüfung beteiligten Lehrkräfte bilden eine Prüfungskonferenz.
+###### § 7<sup>bis</sup>\* Gesamtkonferenz
 
-<sup>5</sup> Die Lehrkräfte eines Faches bilden eine Fachschaftskonferenz.
+<sup>1</sup> Alle an der Schule unterrichtenden Lehrpersonen sowie eine Vertretung der Schüler und Schülerinnen bilden die Gesamtkonferenz.
 
-<sup>6</sup> Der Direktor oder die Direktorin präsidiert die Lehrer- und Lehrerinnenkonferenz, der zuständige Rektor oder die zuständige Rektorin die Abteilungskonferenz, die Prüfungskonferenz und die Klassenkonferenz. Die Schulleitung bestimmt die Leitung der Fachschaftskonferenzen.\*
+<sup>2</sup> Die Gesamtkonferenz wird vom Rektor oder von der Rektorin geleitet.
 
-###### § 8 Aufgaben und Befugnisse der Lehrer- und Lehrerinnenkonferenzen
+<sup>3</sup> Sie kann zu gesamtschulischen Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen.
 
-<sup>1</sup> Die Lehrer- und Lehrerinnenkonferenz kann zu gesamtschulischen Fragen der Pädagogik sowie der Schulentwicklung und –führung Stellung nehmen.
+###### § 7<sup>ter</sup>\* Abteilungskonferenz
 
-<sup>2</sup> Die Abteilungskonferenzen können insbesondere zu abteilungsspezifischen Fagen Stellung nehmen.
+<sup>1</sup> Die an einer Abteilung tätigen Lehrpersonen bilden die Abteilungskonferenz.
 
-<sup>3</sup> Die Klassenkonferenzen beschliessen über Promotionen.
+<sup>2</sup> Die Abteilungskonferenz wird vom zuständigen Konrektor oder von der zuständigen Konrektorin geleitet.
 
-<sup>4</sup> Die Prüfungskonferenzen beschliessen über Aufnahmen.
+<sup>3</sup> Sie kann insbesondere zu abteilungsspezifischen Fragen Stellung nehmen.
 
-<sup>5</sup> Die Fachschaftskonferenzen können zu fachspezifischen Fragen Stellung nehmen.
+###### § 7<sup>quater</sup>\* Klassenkonferenz
 
-<sup>6</sup> Die Konferenzen können der Schulleitung oder den Abteilungsleitungen entsprechende Anträge stellen.
+<sup>1</sup> Die an einer Klasse unterrichtenden Lehrpersonen bilden die Klassenkonferenz.
 
-###### § 9 Die Maturitätskommission
+<sup>2</sup> Die Klassenkonferenz wird vom zuständigen Konrektor oder von der zuständigen Konrektorin geleitet.
 
-<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Maturitätskommission. Sie setzt sich aus maximal 9 Mitgliedern zusammen, die in der Regel Fachexperte oder Fachexpertin in einem Unterrichtsfach sind. Von Amtes wegen gehört ihr der Direktor oder die Direktorin an.\*
+<sup>3</sup> Sie beschliesst über Promotionen und stellt entsprechende Anträge.
 
-<sup>2</sup> Die Amtsdauer der Mitglieder der Maturitätskommission beträgt vier Jahre.
+###### § 7<sup>quinquies</sup>\* Prüfungskonferenz
 
-<sup>3</sup> Die Kommission konstituiert sich selber.
+<sup>1</sup> Die an einer Aufnahmeprüfung beteiligten Lehrpersonen bilden die Prüfungskonferenz.
+
+<sup>2</sup> Die Schulleitung bestimmt deren Leitung.
+
+<sup>3</sup> Die Prüfungskonferenz beschliesst über Aufnahmen und stellt entsprechende Anträge.
+
+###### § 7<sup>sexies</sup>\* Fachschaftskonferenz
+
+<sup>1</sup> Die Lehrpersonen eines Fachs bilden die Fachschaftskonferenz.
+
+<sup>2</sup> Die Schulleitung bestimmt deren Leitung.
+
+<sup>3</sup> Die Fachschaftskonferenz kann zu fachspezifischen Fragen Stellung nehmen.
+
+###### § 8\* …
+
+###### § 9 Maturitätskommission\*
+
+<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Maturitätskommission. Sie setzt sich aus maximal neun Mitgliedern zusammen, die in der Regel Fachexperte oder Fachexpertin in einem Unterrichtsfach sind. Der Rektor oder die Rektorin gehört ihr von Amtes wegen an.\*
+
+<sup>2</sup> Die Amtsdauer der Mitglieder beträgt vier Jahre.\*
+
+<sup>3</sup> Die Kommission konstituiert sich selbst.\*
 
 ###### § 10 Aufgaben und Befugnisse der Maturitätskommission
 
 <sup>1</sup> Die Maturitätskommission hat insbesondere folgende Aufgaben und Befugnisse:
 
-- a) Sie übt zusammen mit den Fachexperten oder Fachexpertinnen die Aufsicht über den Unterricht und die Maturitätsprüfungen aus.
-- b) Sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität.
-- c) Sie beurteilt die Maturitätslehrgänge und den Unterricht am Untergymnasium mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten oder Fachexpertinnen zukommenden Rückmeldungen über Quervergleiche der Unterrichts- und Prüfungsqualität aus.
-- d) Sie stellt durch regelmässige Kontakte mit der Maturitätskommission der anderen kantonalen Mittelschule vergleichbare Qualitätsanforderungen sicher.
+- a)\* Sie übt zusammen mit den Fachexperten und Fachexpertinnen die Aufsicht über den Unterricht und die Maturitätsprüfungen aus;
+- b)\* sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität;
+- c)\* sie beurteilt die Lehrgänge mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten und Fachexpertinnen zukommenden Rückmeldungen über Quervergleiche der Unterrichts- und Prüfungsqualität aus;
+- d)\* sie arbeitet mit der Maturitätskommission der anderen kantonalen Mittelschule zusammen, um vergleichbare Qualitätsanforderungen sicherzustellen.
 
-<sup>2</sup> Das zuständige Departement kann der Maturitätskommission grundsätzliche Fragen aus dem Mittelschulbereich zur Stellungnahme unterbreiten.
+<sup>2</sup> Das Departement kann der Maturitätskommission grundsätzliche Fragen aus dem Mittelschulbereich zur Stellungnahme unterbreiten.\*
 
 ###### § 11 Fachexperten oder Fachexpertinnen
 
@@ -163,13 +186,13 @@ beschliesst:
 
 ###### § 14 Mittelschulkonferenz
 
-<sup>1</sup> In der Mittelschulkonferenz sind die Direktoren oder Direktorinnen der Mittelschulen vertreten und das zuständige Amt, das die Konferenz leitet.\*
+<sup>1</sup> Die Rektoren oder Rektorinnen der Mittelschulen bilden zusammen mit dem Amt die Mittelschulkonferenz; diese wird vom Amt geleitet.\*
 
 <sup>2</sup> Ihr obliegt die Behandlung von und die Beschlussfassung zu schulübergreifenden Fragen.
 
-<sup>3</sup> Sie koordiniert und pflegt die Verbindungen zu den abgebenden und insbesondere zu den weiterführenden Schulen.
+<sup>3</sup> Sie koordiniert und pflegt die Verbindungen zu den abgebenden und zu den weiterführenden Schulen.\*
 
-<sup>4</sup> Dem zuständigen Departement dient sie als Konsultativorgan.
+<sup>4</sup> Dem Departement dient sie als Konsultativorgan.\*
 
 ###### § 15 Dienste
 
@@ -181,19 +204,13 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement kann im Rahmen der gesetzlichen Kompetenzen ergänzende Ausführungsbestimmungen erlassen.
 
-###### § 17 Allgemeine Kompetenzzuteilung
+###### § 17\* …
 
-<sup>1</sup> Soweit in dieser Verordnung nicht anders geregelt, gehen die Kompetenzen der bisherigen lokalen Rektorenkonferenzen der Kantonsschulen auf die entsprechenden Schulleitungen und die Kompetenzen der kantonalen Rektorenkonferenz der Kantonsschulen auf die Mittelschulkonferenz über.
+# 2. …\*
 
-# 2. Dauer der Bildungsgänge (§ 5 Mittelschulgesetz)\*
+###### § 17<sup>bis</sup>\* …
 
-###### § 17<sup>bis</sup>\* Gymnasiale Maturitätslehrgänge
-
-<sup>1</sup> Die gymnasialen Maturitätslehrgänge dauern vier Jahre und schliessen in der Regel an die zweite Klasse der Bezirksschulen bzw. an die dritte Klasse der Untergymnasien an.
-
-###### § 17<sup>ter</sup>\* Untergymnasien
-
-<sup>1</sup> Die Untergymnasien dauern drei Jahre und schliessen in der Regel an die fünfte Klasse der Primarschule an.
+###### § 17<sup>ter</sup>\* …
 
 # 3. Übergangs- und Schlussbestimmungen\*
 
@@ -262,6 +279,66 @@ GS 96, 243
 | 25.04.2006 | 01.01.2007 | § 17<sup>bis</sup> | eingefügt | - |
 | 25.04.2006 | 01.01.2007 | § 17<sup>ter</sup> | eingefügt | - |
 | 25.04.2006 | 01.01.2007 | Titel 3. | eingefügt | - |
+| 06.09.2011 | 01.08.2012 | § 1 Abs. 2, a) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 1 Abs. 2, c) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1, a) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1, b) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1, c) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 2 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, c) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, d) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, e) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, f) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, g) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 3 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 4 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 5 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 6 | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 4 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 2 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 3 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 4 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 6 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, a) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, b) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, c) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, d) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, e) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 2 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 3 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 4 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 5 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 6 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>bis</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>ter</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>quater</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>quinquies</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>sexies</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 8 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 Abs. 2 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 Abs. 3 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, a) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, b) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, c) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, d) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 2 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 14 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 14 Abs. 3 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 14 Abs. 4 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 17 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | Titel 2. | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 17<sup>bis</sup> | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 17<sup>ter</sup> | aufgehoben | GS 2011, 42 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -271,18 +348,78 @@ GS 96, 243
 | Erlasstitel | 25.04.2006 | 01.01.2007 | geändert | - |
 | Titel 1. | 25.04.2006 | 01.01.2007 | eingefügt | - |
 | § 1 Abs. 2, a) | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 1 Abs. 2, a) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 1 Abs. 2, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
 | § 1 Abs. 2, f) | 18.05.2004 | 01.08.2004 | geändert | - |
 | § 2 | 25.04.2006 | 01.01.2007 | totalrevidiert | - |
+| § 2 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 2 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 2 Abs. 1, a) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 2 Abs. 1, b) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 2 Abs. 1, c) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 2 Abs. 2 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 3 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 2, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 2, d) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 2, e) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 2, f) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 2, g) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 3 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 4 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 5 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 6 | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
 | § 4 | 25.04.2006 | 01.01.2007 | totalrevidiert | - |
+| § 4 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 5 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
 | § 5 Abs. 1 | 18.05.2004 | 01.08.2004 | geändert | - |
+| § 5 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 5 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 5 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 5 Abs. 4 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 6 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 7 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 7 Abs. 1, a) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, b) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, c) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, d) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, e) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 2 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 3 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 4 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 5 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
 | § 7 Abs. 6 | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 7 Abs. 6 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7<sup>bis</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>ter</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>quater</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>quinquies</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>sexies</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 8 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 9 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
 | § 9 Abs. 1 | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 9 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 9 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 9 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, a) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, b) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, d) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
 | § 12 | 18.05.2004 | 01.08.2004 | totalrevidiert | - |
 | § 13 | 18.05.2004 | 01.08.2004 | totalrevidiert | - |
 | § 14 Abs. 1 | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 14 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 14 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 14 Abs. 4 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 17 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
 | Titel 2. | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| Titel 2. | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
 | § 17<sup>bis</sup> | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| § 17<sup>bis</sup> | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
 | § 17<sup>ter</sup> | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| § 17<sup>ter</sup> | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
 | Titel 3. | 25.04.2006 | 01.01.2007 | eingefügt | - |
 
 [^1]: BGS 414.111.
