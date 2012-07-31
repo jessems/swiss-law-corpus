@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/79407/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/79410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. September 2011)
+Vom 27. September 1992 (Stand 1. August 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -48,8 +48,9 @@ Auf nebenamtliche staatliche Fachgremien findet das Gesetz Anwendung, soweit die
 § 3
 Subsidiäres Recht
 1
-Für die Lehrkräfte der Volksschule und der kommunalen Kindergärten
-gilt das Gesetz, soweit die einschlägige Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als subsidiäres Recht.
+Für die Lehrkräfte der Volksschule gilt das Gesetz, soweit die einschlägige
+Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als
+subsidiäres Recht.*
 1)
 2)
 3)
@@ -333,7 +334,9 @@ den Oberstaatsanwalt oder die Oberstaatsanwältin und dessen oder deren Stellver
 126.1
 4.
 
-die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die leitenden Jugendanwälte oder leitenden Jugendanwältinnen sowie die Jugendanwälte oder Jugendanwältinnen;
+die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die
+leitenden Jugendanwälte oder leitenden Jugendanwältinnen
+sowie die Jugendanwälte oder Jugendanwältinnen;
 c)
 die Gerichtsverwaltungskommission für alle Beamten oder Beamtinnen in richterlichen Funktionen.
 2
@@ -888,7 +891,7 @@ Inkrafttreten am 1. August 1993.
 17
 
 126.1
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 08.11.2000
 08.11.2000
@@ -1211,16 +1214,19 @@ abis)
 22.03.2011
 22.03.2011
 22.03.2011
+24.01.2012
 
 01.09.2011
 01.09.2011
 01.09.2011
 01.09.2011
+01.08.2012
 
 § 26 Abs. 1
 § 26bis
 § 27 Abs. 1
 § 27 Abs. 2
+§ 3 Abs. 1
 
 Änderung
 totalrevidiert
@@ -1265,21 +1271,24 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 
 GS 9, 2011
 GS 9, 2011
 GS 9, 2011
 GS 9, 2011
 GS 9, 2011
+GS 2012, 5
 
 19
 
 126.1
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 1
 § 2 Abs. 3
 § 2 Abs. 6
+§ 3 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 3
 §8
@@ -1303,6 +1312,7 @@ Beschluss
 12.05.2004
 12.05.2004
 31.01.2007
+24.01.2012
 08.11.2000
 08.11.2000
 08.11.2000
@@ -1326,6 +1336,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 25.05.2007
+01.08.2012
 01.08.2001
 01.08.2001
 01.08.2001
@@ -1395,7 +1406,6 @@ abis)
 § 30
 § 31
 § 32
-§ 33
 
 22.03.2011
 22.03.2011
@@ -1410,11 +1420,11 @@ abis)
 08.11.2000
 21.02.2001
 08.11.2000
-08.11.2000
 
 20
 
 GS Fundstelle
+GS 2012, 5
 -
 
 01.09.2011
@@ -1431,6 +1441,7 @@ GS Fundstelle
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 eingefügt
 totalrevidiert
@@ -1476,9 +1487,7 @@ eingefügt
 01.08.2001
 01.01.2005
 01.08.2001
-01.08.2001
 
-totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -1495,6 +1504,7 @@ GS 9, 2011
 
 126.1
 Element
+§ 33
 § 34
 § 35 Abs. 1
 § 36
@@ -1538,6 +1548,7 @@ Titel 2.3.3.
 Beschluss
 08.11.2000
 08.11.2000
+08.11.2000
 21.02.2001
 08.11.2000
 21.02.2001
@@ -1579,6 +1590,7 @@ Beschluss
 Inkrafttreten
 01.08.2001
 01.08.2001
+01.08.2001
 01.01.2004
 01.08.2001
 01.01.2005
@@ -1618,6 +1630,7 @@ Inkrafttreten
 01.08.2001
 
 Änderung
+totalrevidiert
 aufgehoben
 geändert
 totalrevidiert
