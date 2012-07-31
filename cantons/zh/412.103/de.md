@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/132372/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/132375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 7. 11 - 73
+1. 10. 12 - 78
 
 1
 
@@ -89,7 +89,7 @@ Integrativen Förderung fest.
 3 Soweit eine Gemeinde das Höchstangebot für Therapien gemäss
 § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im
 Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung
-bedarf der Bewilligung durch die Bildungsdirektion.
+bedarf der Bewilligung durch das Volksschulamt.9
 
 2
 
@@ -126,7 +126,7 @@ folgendem Umfang an:
 a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
 b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im ersten Jahr (Anfangsunterricht),
 c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
-1. 7. 11 - 73
+1. 10. 12 - 78
 
 3
 
@@ -156,7 +156,8 @@ sie voraussichtlich übertreten werden.
 Anspruch
 
 § 16. Die Bildungsdirektion regelt, unter welchen Voraussetzungen Schülerinnen und Schüler Aufnahmeunterricht erhalten oder einer
-Aufnahmeklasse zuzuteilen sind. Sie berücksichtigt dabei insbesondere ein Sprachstandserhebungsverfahren.
+Aufnahmeklasse zuzuteilen sind. Sie berücksichtigt dabei insbesondere
+ein Sprachstandserhebungsverfahren.
 
 D. Einschulungs- und Kleinklassen
 Einschulungsklassen
@@ -194,27 +195,22 @@ Schülerin oder der Schüler übertreten wird.
 voraussichtlich übertreten werden.
 
 E. Sonderschulung
-§ 20. Sonderschulung findet in Sonderschulen, als integrierte Arten
-Sonderschulung oder als Einzelunterricht statt.
+§ 20. Sonderschulung findet in Sonderschulen, als integrierte Son- Arten
+derschulung oder als Einzelunterricht statt.
 § 21. 1 Öffentliche und private Sonderschulen benötigen eine Be- Bewilligung
-willigung der Bildungsdirektion.
+willigung des Volksschulamts.9
 2 Diese wird erteilt, wenn
-a. die Sonderschule über ein von der Bildungsdirektion genehmigtes
-Rahmenkonzept verfügt,
+a.9 die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
 b. das an der Sonderschule tätige Personal über die zur Erfüllung
 ihrer Aufgaben notwendige Ausbildung verfügt,
-c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung
-stehen,
+c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
 § 22.8 1 Die integrierte Sonderschulung findet mindestens teilweise Integrierte
 Sonderschulung
 in einer Regelklasse statt.
-2 Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung
-an jene Schule, welche die betroffene Schülerin oder der betroffene
-Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen
-würde.
-1. 7. 11 - 73
+
+1. 10. 12 - 78
 
 5
 
@@ -222,12 +218,16 @@ würde.
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
+2 Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung
+an jene Schule, welche die betroffene Schülerin oder der betroffene
+Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen
+würde.
 3 Die nach Abs. 2 zuständige Schule trägt die Verantwortung für die
 Durchführung der Sonderschulung und sorgt insbesondere für die erforderliche Tagesstruktur.
 4 Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen.
 Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in
 Zusammenarbeit mit der Regelschule.
-5 Die Bildungsdirektion regelt die Einzelheiten.
+5 Das Volksschulamt regelt die Einzelheiten.9
 
 Einzelunterricht
 
@@ -242,7 +242,7 @@ Standortbestimmung
 
 § 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt
 eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
-2 In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Die Bildungsdirektion regelt das Verfahren.
+2 In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.9
 
 Abklärung
 
@@ -254,10 +254,6 @@ b. von den Beteiligten keine Einigung über die sonderpädagogische
 Massnahme erzielt werden kann,
 c. Unklarheiten bestehen.
 2 Die Abklärung wird in der Regel beim zuständigen schulpsychologischen Dienst durchgeführt. Dieser kann weitere Unterlagen beiziehen.
-3 Er veranlasst eine Abklärung durch Fachleute, wenn besondere,
-vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
-4 Der schulpsychologische Dienst verfasst einen Bericht mit einer
-Empfehlung über Art und Umfang einer allfälligen Massnahme.6
 
 6
 
@@ -265,10 +261,14 @@ Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
+3 Er veranlasst eine Abklärung durch Fachleute, wenn besondere,
+vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
+4 Der schulpsychologische Dienst verfasst einen Bericht mit einer
+Empfehlung über Art und Umfang einer allfälligen Massnahme.6
 5 Steht eine stationäre Massnahme zur Diskussion, sind in der Regel
 die Organe der Jugendfürsorge einzubeziehen.
-6 Die Bildungsdirektion bezeichnet Fachleute für die Abklärungen
-gemäss Abs. 3.
+6 Das Volksschulamt bezeichnet Fachleute für die Abklärungen
+gemäss Abs. 3.9
 
 § 26. 1 Nach Durchführung der Standortbestimmung und einer Entscheidung
 allfälligen Abklärung unterbreiten die Lehrpersonen und die Eltern
@@ -287,24 +287,24 @@ mindestens vier Monaten in einer parallel geführten Regelklasse oder,
 wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
 unterrichtet wurde.
 2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
-offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen
-nicht zumutbar ist.
+offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht
+zumutbar ist.
 § 28. 1 Soweit in der Entscheidung gemäss § 26 keine kürzere Frist Überprüfung
 vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf
 eines Jahres überprüft.8
 2 Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder
 andere Fachleute können beigezogen werden.
-3 Nach der Überprüfung wird über Aufhebung, Änderung oder
-Weiterführung der Massnahme entschieden. Das Verfahren richtet
-sich nach den §§ 24–26.
 
-1. 7. 11 - 73
+1. 10. 12 - 78
 
 7
 
 412.103
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
+3 Nach der Überprüfung wird über Aufhebung, Änderung oder Weiterführung der Massnahme entschieden. Das Verfahren richtet sich
+nach den §§ 24–26.
 
 4. Abschnitt: Ausbildungsanforderungen
 Ausbildung
@@ -328,15 +328,16 @@ die für diese Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung ka
 zu einer Unterrichtstätigkeit erteilen, sofern folgende Voraussetzungen erfüllt sind:
 a. abgeschlossene Grundausbildung und
 b. Anmeldung zur notwendigen Zusatzausbildung oder deren Absolvierung.
-8 Die befristete Zulassung gemäss Abs. 7 darf die Dauer bis zum
-ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In
-begründeten Fällen kann die Frist verlängert werden.
 
 8
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
+
+8 Die befristete Zulassung gemäss Abs. 7 darf die Dauer bis zum
+ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In
+begründeten Fällen kann die Frist verlängert werden.
 
 5. Abschnitt: Schlussbestimmung
 § 30. 1 Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 Inkrafttreten
@@ -363,8 +364,10 @@ Kraft seit 1. Februar 2010.
 seit 23. August 2010.
 8 Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In
 Kraft seit 1. Juli 2011.
+9 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft
+seit 1. August 2012.
 2
 
-1. 7. 11 - 73
+1. 10. 12 - 78
 
 9
