@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1172/show_as_json"
+version: "2012-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.01.2012)
+Vom 25.06.1980 (Stand 01.08.2012)
 
 Das Aargauer Volk,
 
@@ -379,15 +379,15 @@ gibt sich nachstehende Verfassung:
 
 <sup>3</sup> Der Kanton richtet seine eigenen wirtschaftlich bedeutsamen Tätigkeiten auf die Ziele der kantonalen Wirtschaftspolitik aus.
 
-###### § 51 b) Land- und Forstwirtschaft
+###### § 51 b) Land- und Waldwirtschaft \*
 
-<sup>1</sup> Der Kanton ordnet durch Gesetz:
+<sup>1</sup> Der Kanton regelt durch Gesetz: \*
 
-- a) die Förderung einer leistungsfähigen, eigenständigen und umweltgerecht produzierenden Landwirtschaft,
-- b) die Förderung einer möglichst breiten Eigentumsstreuung zu Gunsten von Selbstbewirtschaftern,
-- c) die Erhaltung und Förderung der Familienbetriebe sowohl als Vollerwerbs- sowie als Kleinbetriebe,
-- d) die Sicherstellung einer funktionsgerechten Bewirtschaftung aller Wälder,
-- e) die Förderung der Zusammenarbeit auf genossenschaftlicher Grundlage.
+- a) \* die Förderung einer leistungsfähigen, nachhaltig produzierenden und auf die Versorgungssicherheit ausgerichteten Landwirtschaft sowie Massnahmen zur Erhaltung der natürlichen Lebensgrundlagen und zur Pflege der Kulturlandschaft,
+- b) \* die Sicherstellung einer funktionsgerechten Bewirtschaftung aller Wälder,
+- c) \* …
+- d) \* …
+- e) \* …
 
 ###### § 52 c) Wirtschaftspolizeiliche Vorschriften
 
@@ -1164,6 +1164,13 @@ Bd. 10 S. 561
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 3 | aufgehoben | 2011/6-03 |
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 4 | eingefügt | 2011/6-03 |
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 5 | eingefügt | 2011/6-03 |
+| 13.12.2011 | 01.08.2012 | § 51 | Titel geändert | 2012/4-02 |
+| 13.12.2011 | 01.08.2012 | § 51 Abs. 1 | geändert | 2012/4-02 |
+| 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. a) | geändert | 2012/4-02 |
+| 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. b) | geändert | 2012/4-02 |
+| 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. c) | aufgehoben | 2012/4-02 |
+| 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. d) | aufgehoben | 2012/4-02 |
+| 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. e) | aufgehoben | 2012/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1176,6 +1183,13 @@ Bd. 10 S. 561
 | § 38<sup>bis</sup> | 16.03.1999 | 01.10.2002 | eingefügt | 2002 S. 197 |
 | § 42 Abs. 5 | 06.06.1993 | 04.10.1994 | eingefügt | Bd. 14 S. 647 |
 | § 50 Abs. 2<sup>bis</sup> | 04.12.2007 | 01.09.2008 | geändert | 2008 S. 203 |
+| § 51 | 13.12.2011 | 01.08.2012 | Titel geändert | 2012/4-02 |
+| § 51 Abs. 1 | 13.12.2011 | 01.08.2012 | geändert | 2012/4-02 |
+| § 51 Abs. 1, lit. a) | 13.12.2011 | 01.08.2012 | geändert | 2012/4-02 |
+| § 51 Abs. 1, lit. b) | 13.12.2011 | 01.08.2012 | geändert | 2012/4-02 |
+| § 51 Abs. 1, lit. c) | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-02 |
+| § 51 Abs. 1, lit. d) | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-02 |
+| § 51 Abs. 1, lit. e) | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-02 |
 | § 54 Abs. 2 | 23.06.1998 | 01.09.1999 | eingefügt | 1999 S. 165 |
 | § 55<sup>bis</sup> | 20.06.2000 | 01.07.2002 | eingefügt | 2002 S. 140 |
 | § 59 Abs. 1 | 26.03.1991 | 10.10.1991 | geändert | Bd. 13 S. 621 |
