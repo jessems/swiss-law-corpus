@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/130286/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/130289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -128,7 +128,7 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -170,11 +170,10 @@ Unterricht in
 der beruflichen
 Weiterbildung
 
-§ 14. 1 Für Unterricht an beruflichen Weiterbildungskursen, der
-ausserhalb der normalen Arbeitszeit stattfindet, kann die Bildungsdirektion eine Zulage von höchstens 15% der Grundbesoldung festsetzen.
-2 Für Unterricht an Technikerschulen sowie an Vorbereitungskursen auf Berufsprüfungen und höhere Fachprüfungen oder an gleichwertigen Weiterbildungslehrgängen kann die Bildungsdirektion eine
-Zulage zur Grundbesoldung festsetzen. Die Besoldung einschliesslich
-Zulage darf 1/880 der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht überschreiten.
+§ 14.17 1 Für Unterricht an beruflichen Weiterbildungskursen, der
+ausserhalb der normalen Arbeitszeit stattfindet, kann das Mittelschulund Berufsbildungsamt eine Zulage von höchstens 15% der Grundbesoldung festsetzen.
+2 Für Unterricht an Technikerschulen sowie an Vorbereitungskursen auf Berufsprüfungen und höhere Fachprüfungen oder an gleichwertigen Weiterbildungslehrgängen kann das Mittelschul- und Berufsbildungsamt eine Zulage zur Grundbesoldung festsetzen. Die Besoldung
+einschliesslich Zulage darf 1/880 der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht überschreiten.
 
 4
 
@@ -205,7 +204,7 @@ und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -245,6 +244,8 @@ Kraft seit 1. März 2011.
 In Kraft seit 1. März 2011.
 16 Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In
 Kraft seit 1. Januar 2012.
+17 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 224; ABl 2012, 1053). In Kraft
+seit 1. August 2012.
 2
 
 6
@@ -279,7 +280,7 @@ Klasse 20 a. an Mittelschulen
 Fach oder mit Fachhochschulabschluss für die
 Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu
 unterrichtenden Fach
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 7
 
@@ -354,7 +355,7 @@ und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 9
 
