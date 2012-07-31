@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2011-12-06"
-source: "https://www.lexfind.ch/tolv/3259/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/3262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 1
 
 411.012
@@ -51,7 +51,7 @@ folgenden Gründen:
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
-2011, 25. Mai 2011, 22. Juni 2011 und 6. Dezember 2011.
+2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012 und 20. Juni 2012.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -60,7 +60,7 @@ folgenden Gründen:
 
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -132,7 +132,7 @@ Schüler zählen.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 3
 
 411.012
@@ -194,7 +194,7 @@ Regelschule im folgenden Jahr besser gerecht werden zu können.
 
 Begriff
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -262,7 +262,7 @@ Die Lehrbewilligung richtet sich nach Art. 32 SchG.
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 2 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 5
 
 411.012
@@ -327,7 +327,7 @@ a) im Besitze eines anerkannten Primarlehrerpatentes sind,
 
 Lehrkräfte
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -391,7 +391,7 @@ des Kindes besorgt. Nach der Problemerkennung und einer ersten Erfassung wird
 2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 7
 
 411.012
@@ -456,7 +456,7 @@ Die Anzahl der Schuljahre ist verbindlich, die Promotionsordnung gilt sinngemäs
 
 Bewilligungsvoraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -526,7 +526,7 @@ nächstliegenden Schulgemeinde, in welcher der betreffende Unterricht erteilt wi
 zu besuchen.
 1 Abgeändert (Abs. 4) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 9
 
 411.012
@@ -579,7 +579,7 @@ Gesuche um Bewilligung für die Verkürzung bzw. das Überspringen von Primarkla
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -629,7 +629,7 @@ Ein Gesuch ist bis 30. April bzw. 30. November für das nächste Semester einzur
 2 Eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abschnitt eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 11
 
 411.012
@@ -691,7 +691,7 @@ Der Schulrat lädt vor der Bewilligungserteilung die Klassenlehrkraft des Kindes
 
 Bewilligung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -744,7 +744,7 @@ Urlaubsgewährung
 Wird eine Freistellung von Unterrichtslektionen erteilt, entfällt ein weiterer Anspruch
 auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 13
 
 411.012
@@ -802,7 +802,7 @@ von der Fortbildungspflicht befreien.
 Umfang der
 Fortbildungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -860,7 +860,7 @@ visiert die Rechnungen und leitet sie den Schulkassieren zur Auszahlung weiter.
 1Abs. 1 geändert, Abs. 2 eingefügt, bisheriger Abs. 2 wird Abs. 3 und Abs. 4 aufgehoben durch LdsKB
 vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 15
 
 411.012
@@ -914,7 +914,7 @@ c) garantierter Platz im Intensivfortbildungskurs der Erziehungsdirektorenkonfer
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -974,7 +974,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 17
 
 411.012
@@ -1026,7 +1026,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1086,7 +1086,7 @@ Leistungsnoten in der 2. bis 6. Primarklasse:
 
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 19
 
 6 = ausgezeichnet
@@ -1141,7 +1141,7 @@ Angewandtes Rechnen
 Mensch und Umwelt
 Schrift
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1202,7 +1202,7 @@ Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Leh
 2 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
 2010
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 21
 
 411.012
@@ -1264,7 +1264,7 @@ in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutrage
 Individuelle
 Lernziele
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1331,7 +1331,7 @@ In Lebenskunde, Religionslehre, Musik und in den Wahlfächern sowie in den natur
 die Notengebung verzichtet werden. In diesem Fall ist "besucht" einzutragen. Unvollständig ausgefüllte Zeugnisse können von den Inhabern der elterlichen Sorge
 zurückgewiesen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 23
 
 411.012
@@ -1390,7 +1390,7 @@ Fremdsprachen, Mathematik sowie Mensch und Umwelt die Note 3,8 nicht erreichen, 
 
 Promotionsordnung in der Sekundarschule
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1445,7 +1445,7 @@ Eine Repetition auf freiwilliger Basis kann vom Schulrat der schulführenden Sch
 2 Abgeändert durch LdsKB vom 27. Juni 2007.
 3 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 25
 
 411.012
@@ -1511,7 +1511,7 @@ Prüfungselement
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
 durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1563,7 +1563,7 @@ direkt aus der Primarklasse und 10 - 15 % über die 1. Realklasse.
 
 Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 27
 
 411.012
@@ -1608,7 +1608,7 @@ LdsKB vom 6. Dezember 2011.
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1665,7 +1665,7 @@ Herbstferien an die Abteilungen mit leichteren Anforderungen zu versetzen.
 
 1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 29
 
 411.012
@@ -1719,7 +1719,7 @@ b) Machbarkeit des Stundenplanes.
 Zuteilungen in
 die Stammklassen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1768,7 +1768,7 @@ Ende des Schuljahres.
 1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 31
 
 411.012
@@ -1826,7 +1826,7 @@ Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Pr
 
 Blockzeiten
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -1894,7 +1894,7 @@ verbleiben in deren Eigentum.
 Art. 78
 Bestellwesen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 33
 
 411.012
@@ -1950,7 +1950,7 @@ zu publizieren sind.
 
 Besondere Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -2009,7 +2009,7 @@ Das Gesuch für eine Schnupperlehre während der Schulzeit ist dem Klassenlehrer
 einzureichen. Über das Gesuch entscheidet der Schulvorsteher zusammen mit dem
 Klassenlehrer.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 35
 
 411.012
@@ -2054,20 +2054,19 @@ Der Schulrat erhält das Recht, einen Tag resp. zwei Halbtage pro Schuljahr für
 schulfrei zu erklären.
 2
 
-Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht zur Verlängerung der Wochenenden und der Ferien, an im
-Voraus bekannten Prüfungstagen sowie in den letzten zwei Wochen des Schuljahres bezogen werden. Begehren um einen Urlaubstag sind der Lehrkraft mindestens
-14 Tage im Voraus schriftlich einzureichen und müssen mit dem Einverständnis der
-Inhaber der elterlichen Sorge versehen sein.
+Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht in den letzten zwei Wochen der Schulzeit bezogen werden. Der Bezug ist der Klassenlehrkraft einen Schultag im Voraus schriftlich bekannt zu geben und muss mit dem Einverständnis der Inhaber der elterlichen Sorge
+versehen sein.
 3
 
 Als schulfrei gelten auf jeden Fall:
 
 1 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
-2 Abgeändert durch LdsKB vom 27. September 2006.
+2 Abgeändert durch LdsKB vom 27. September 2006 und 29. Februar 2012 (Inkrafttreten: 1. August
+2012).
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -2123,7 +2122,7 @@ Für Absenzen aus andern Ursachen als den oben genannten, kann die Lehrkraft
 für je einen Tag Dispens erteilen, für einen Schüler gesamthaft höchstens drei Tage
 in einem Jahr. Dispensgesuche sind vorgängig an die Lehrkraft zu richten.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 37
 
 411.012
@@ -2177,7 +2176,7 @@ Altersstruktur der Lehrkräfte
 
 Kriterien
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
@@ -2233,7 +2232,7 @@ Grundbeitrag von Fr. 5'000.--.
 Oberegg
 1 Aufgehoben durch LdsKB vom 25. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 39
 
 411.012
@@ -2242,46 +2241,148 @@ Gesetzessammlung Appenzell I. Rh. – Dezember 2011
 
 Der Schulgemeinde Oberegg wird jährlich ein Betrag von Fr. 500.-- an die Kosten
 der Musikschule, welcher sie angeschlossen ist, zugesprochen.
-J. Schlussbestimmung
+J. Aufgabenübertragung an Lehrpersonen1
 
 Art. 105
-Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
-1. August 2005 in Kraft.
+1
 
-Inkrafttreten
+Die in Art. 66 Abs. 4 SchG erwähnte Leitungsfunktion wird von Schulvorstehern
+bzw. Schulleitern ausgeübt.
+2
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
+Schulvorsteher verfügen über eine pädagogische Ausbildung mit Lehrbefähigung.
+
+Anforderungen
+an Schulvorsteher und
+Schulleitungen
+
+3
+
+Schulleiter verfügen über eine abgeschlossene Schulleiterausbildung.
+
+4
+
+Es besteht die Möglichkeit, die Leitungs- mit einer Lehrtätigkeit oder die Lehr- mit
+einer Leitungstätigkeit zu ergänzen.
+5
+
+Die mit der Leistungstätigkeit betraute Person kann von einer Schulgemeinde oder
+mehreren zusammen angestellt sein und ist dieser oder diesen unterstellt.
+Art. 106
+Die Leitungsfunktion für Schulvorsteher kann die folgenden Bereiche umfassen:
+a)
+b)
+c)
+d)
+e)
+
+Administrative Führung der Schule;
+Organisatorische Führung der Schule;
+Erarbeitung und Umsetzung einer Schulhauskultur;
+Rechnungsverantwortung innerhalb des dem Schulvorsteher zur Verfügung gestellten Budgets;
+Planung des Raumbedarfs und der Infrastrukturen.
+
+Leitungsbereiche
+und Kompetenzen für Schulvorsteher
+
+Art. 107
+Die Leitungsfunktion für Schulleiter kann zusätzlich zu Art. 106 die folgenden Bereiche umfassen:
+a)
+b)
+c)
+d)
+e)
+
+Personelle Führung der Lehrpersonen:
+Vorbereitung der Personalentscheide;
+Interne Qualitätsentwicklung und Qualitätssicherung;
+Förderung, Koordination und Planung der berufsbezogenen persönlichen und
+der schulinternen Weiterbildung der Lehrpersonen und des Lehrerteams;
+Durchführung von Teamentwicklungsprojekten.
+
+1 Neuer Abschnittstitel und Art. 105-110 eingefügt durch LdsKB vom 20. Juni 2012 (Inkrafttreten:
+1. August 2012).
+
+Leitungsbereiche
+und Kompetenzen für Schulleitungen
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
 40
+
+Art. 108
+Leitungsbereiche
+und Kompetenzen für Schulleitungen in Absprache mit dem
+Schulamt
+
+Die Leitungsfunktion für Schulleiter kann in Absprache mit dem Schulamt auch die
+folgenden Bereiche umfassen:
+a)
+b)
+c)
+d)
+e)
+
+Pädagogische Führung der Schule;
+Durchführung von Schulentwicklungsprojekten;
+Externe Qualitätsentwicklung und Qualitätssicherung;
+Verfassen pädagogischer Fachberichte;
+Festlegung und Durchführung von besonderen Unterrichts- und Organisationsformen.
+Art. 109
+
+Nicht delegierbare Leitungsbereiche und Kompetenzen
+
+Die folgenden Bereiche können nicht an den Schulvorsteher, die Schulleitung oder
+eine Lehrperson delegiert werden:
+a)
+b)
+c)
+
+Personalentscheide wie Anstellung und Entlassung von Lehrpersonen;
+Kommunikation der Personalentscheide;
+Entscheide bezüglich Projekten und Investitionen ausserhalb des der Leitungsperson zur Verfügung stehenden Budgets.
+K. Schlussbestimmung
+
+Art. 1101
+Inkrafttreten
+
+Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
+1. August 2005 in Kraft.
+
+1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+41
+
+411.012
 
 Anhang I1
 
 Schulische Betreuung mit nicht pädagogisch ausgebildeten Personen
 
 Art. 1
-Grundsatz
-
 Die Landesschulkommission kann im Sinne eines Schulversuches Schulgemeinden, welche dies wünschen, den zeitlich auf ein Jahr begrenzten Einsatz von Assistenzpersonen gestatten; dieser Einsatz kann durch die Landesschulkommission auf
 Antrag des Schulrates verlängert werden. Dabei gelten die nachstehenden Bestimmungen.
 
-Unterrichtsassistenz / Lernhilfe
-
-1
+Grundsatz
 
 Art. 2
+1
+
 Der Schulrat kann nicht pädagogisch ausgebildete Personen als Unterrichtsassistenten anstellen, welche die Lehrkräfte in Teilbereichen entlasten, pädagogische
 Aufgaben während des Unterrichts wahrnehmen und nicht Elternteil innerhalb der
 Klasse sind.
+
+Unterrichtsassistenz / Lernhilfe
+
 2
 
 Der Einsatz von Assistenzpersonen in einer Klasse bedarf des Antrages und eines
 personellen Vorschlages der betreffenden Lehrerperson. Beim Einsatz ausserhalb
 des Klassenverbandes ist die Zustimmung der Lehrerschaft nicht erforderlich.
 Art. 3
-Anforderungsprofil
-
 Personenkreis:
 Fähigkeiten:
 
@@ -2290,28 +2391,30 @@ Qualifikation:
 Erwachsene
 sicherer, korrekter sprachlicher Ausdruck, gute Rechenfertigkeiten im Rahmen des Schulstoffes bis 9. Schuljahr, pädagogisches Geschick, natürliche Autorität, Zugänglichkeit, Kooperationsfähigkeit, Lernbereit-schaft, Verpflichtung auf eine pädagogische Grundhaltung gemäss Lehrplan
 Das Schulamt klärt die Eignung der Assistenzpersonen ab.
+
+Anforderungsprofil
+
 Art. 4
-
-Aufgabenbereich
-
 Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Aufrechterhaltung der Arbeitsdisziplin, Aufsicht, Begleitung bei Aktivitäten und Exkursionen.
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2011
-41
+Aufgabenbereich
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 411.012
 
+42
+
 Art. 5
+Verantwortlichkeit
+
 1
 
 Die Verantwortung für die Planung, den Lernstoff, die Beurteilung der Schülerinnen
 und Schüler, Elterninformation, erzieherische Grundhaltung und Massnahmen liegt
 bei der Lehrkraft.
-
-Verantwortlichkeit
-
 2
 
 Die Lernhelferin / der Lernhelfer unterstellt sich den Bedingungen und Vorgaben
@@ -2322,11 +2425,11 @@ Die Lernhilfe untersteht dem Berufsgeheimnis.
 Beim Einsatz ausserhalb des Klassenverbandes (z.B. Lern- und Aufgabenhilfe) liegt
 die Verantwortlichkeit bei der Assistenzperson.
 Art. 6
-Die Schulgemeinde klärt mit der Haftpflichtversicherung die Abdeckung für die Unterrichtsassistenten im Schadensfalle im gleichen Umfang wie für die Lehrkräfte.
-
 Haftung
 
+Die Schulgemeinde klärt mit der Haftpflichtversicherung die Abdeckung für die Unterrichtsassistenten im Schadensfalle im gleichen Umfang wie für die Lehrkräfte.
 Art. 7
-Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
 
 Entschädigung
+
+Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
