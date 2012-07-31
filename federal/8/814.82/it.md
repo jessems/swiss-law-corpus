@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20110201-it-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20120801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 1° febbraio 2011)
+del 10 novembre 2004 (Stato 1° agosto 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -155,9 +155,9 @@ f.
 
 le proprietà pericolose e le previste caratterizzazioni di pericolo sull’etichetta;
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto
-in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 
 814.82
 
@@ -451,9 +451,9 @@ esso conferiti dalla presente ordinanza a enti di diritto pubblico o a privati c
 
 6
 
-L’elenco in questione può essere ordinato dietro fattura o consultato gratuitamente presso
-l’UFAM, 3003 Berna; può essere consultato anche nel sito internet:
-http://www.umwelt-schweiz.ch.
+L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può
+essere visionato gratuitamente o letto sul sito Internet:
+www.pic.int/Countries/
 
 814.82
 
@@ -505,7 +505,7 @@ Appendice 111
 Sostanze e preparati vietati o soggetti a rigorose restrizioni
 in Svizzera
 Le sostanze e i preparati che in questa appendice sono contrassegnati con il simbolo #, sottostanno anche alla procedura PIC (appendice 2).
-Sostanza / preparato
+Sostanza/preparato
 
 Numero/i CAS
 rilevante/i
@@ -587,16 +587,34 @@ Acido 2-tricloro 2,4,5 fenossipropionico
 e i suoi sali
 Composti 2-tricloro 2,4,5 fenossipropionici
 
-Amianto:
-Actinolite #
-Antofillite #
-Amosite #
-Crocidolite #
-Tremolite #
-Crisotile
 11
 
 8
+
+Nuovo testo giusta il n. I dell’O dell’UFAM del 4 lug. 2012, in vigore dal 1° ago. 2012
+(RU 2012 3855).
+
+814.82
+
+Ordinanza PIC
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Prodotto chimico
+industriale
+
+Amianto:
+– Actinolite #
+– Antofillite #
+– Amosite #
+– Crocidolite #
+– Tremolite #
+– Crisotile
 
 77536-66-4
 77536-67-5
@@ -604,23 +622,6 @@ Crisotile
 12001-28-4
 77536-68-6
 12001-29-5
-
-Prodotto chimico
-industriale
-
-Nuovo testo giusta il n. II dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 113).
-
-814.82
-
-Ordinanza PIC
-
-Sostanza / preparato
-
-Numero/i CAS
-rilevante/i
-
-Categoria
 
 Atrazina
 
@@ -694,7 +695,7 @@ Cloroformio
 Prodotto chimico
 industriale
 
-Cloruro di carbonio
+Cloruro di colina
 
 Pesticida
 
@@ -705,8 +706,6 @@ DDD
 DDE
 
 72-55-9
-
-Pesticida
 
 DDT #
 
@@ -739,6 +738,8 @@ Dinoseb e i suoi acetati e sali #
 
 Pesticida
 
+Pesticida
+
 Dinoterb
 
 1420-07-1
@@ -757,7 +758,20 @@ Dieldrina #
 
 Pesticida
 
-Endosulfano
+9
+
+814.82
+
+Sostanza/preparato
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Endosulfan #
 
 115-29-7
 
@@ -775,8 +789,7 @@ Ossido di etilene #
 
 Pesticida
 
-CFC: tutti i clorofluorocarburi completamente
-alogenati con fino a 3 atomi di C
+CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C
 Fenitrotione
 
 Prodotto chimico
@@ -784,20 +797,8 @@ industriale
 122-14-5
 
 Pesticida
-9
 
-814.82
-
-Sostanza / preparato
-
-Protezione dell’equilibrio ecologico
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
-Fintin acetato
+Fentin acetato
 
 900-95-8
 
@@ -816,7 +817,7 @@ Furatiocarb
 Pesticida
 
 Naftaline alogenate (con formula C10HnX8-n
-in cui X=alogeno e 0 < n < 7)
+in cui X=alogeno e 0 ≤ n ≤ 7)
 
 Prodotto chimico
 industriale
@@ -859,8 +860,7 @@ di C
 Prodotto chimico
 industriale
 
-HCFC: tutti i clorofluorocarburi parzialmente
-alogenati con fino a 3 atomi di C
+HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C
 
 Prodotto chimico
 industriale
@@ -883,7 +883,7 @@ Lindano #
 
 Pesticida
 
-Malatione
+Malation
 
 121-75-5
 
@@ -921,6 +921,19 @@ Monolinuron
 
 Pesticida
 
+10
+
+814.82
+
+Ordinanza PIC
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
 Monometildibromodifenilmetano
 
 99688-47-8
@@ -931,25 +944,12 @@ industriale
 Monometildiclordifenilmetano
 Monometiltetraclorodifenilmetano
 
-10
-
 Prodotto chimico
 industriale
 76253-60-6
 
 Prodotto chimico
 industriale
-
-814.82
-
-Ordinanza PIC
-
-Sostanza / preparato
-
-Numero/i CAS
-rilevante/i
-
-Categoria
 
 Nonilfenolo
 
@@ -1009,7 +1009,7 @@ industriale
 Perfluorottano sulfonati (PFOS)
 C8F17SO2X dove X significa OH, sale
 metallico (O–M+), alogenuro, ammide,
-e altri derivati compresi i polimeri.
+e altri derivati compresi i polimeri
 
 1763-23-1
 2795-39-3
@@ -1033,14 +1033,27 @@ Pesticida
 Bifenili polibromurati (PBB) #
 
 36355-01-8
-(hexa-)
+(esa-)
 27858-07-7
-(octa-)
+(otta-)
 13654-09-6
 (deca-)
 
 Prodotto chimico
 industriale
+
+11
+
+814.82
+
+Protezione dell’equilibrio ecologico
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Bifenili policlorurati (PCB) #
 
@@ -1056,23 +1069,10 @@ Trifenili policlorurati (PCT) #
 Prodotto chimico
 industriale
 
-11
-
-814.82
-
-Sostanza / preparato
-
-Protezione dell’equilibrio ecologico
-
-Numero/i CAS
-rilevante/i
-
 Composti del mercurio, compresi
 i composti inorganici di mercurio,
 i composti alchilmercurici e i composti
 alchilossialchilici e arilmercurici #
-
-Categoria
 
 Pesticida
 
@@ -1193,6 +1193,18 @@ Categoria
 
 Pesticida
 
+Alaclor
+
+15972-60-8
+
+Pesticida
+
+Aldicarb
+
+116-06-3
+
+Pesticida
+
 Aldrina
 
 309-00-2
@@ -1264,6 +1276,12 @@ Pesticida
 
 Pesticida
 
+Endosulfano
+
+115-29-7
+
+Pesticida
+
 1,2-dicloretano
 
 107-06-2
@@ -1306,30 +1324,30 @@ Lindano
 
 Pesticida
 
-Composti del mercurio, compresi i composti
-inorganici di mercurio, i composti
-alchilmercurici e i composti alchilossiachilici
-e arilmercurici
-
 12
 
-Pesticida
-
-Nuovo testo giusta il n. I dell’O dell'UFAM del 19 ott. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5431).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 4 lug. 2012, in vigore dal 1° ago. 2012
+(RU 2012 3855).
 
 13
 
 814.82
 
-Protezione dell’equilibrio ecologico
-
 Sostanza/preparato
+
+Protezione dell’equilibrio ecologico
 
 Numero/i CAS
 rilevante/i
 
+Composti del mercurio, compresi i composti
+inorganici di mercurio, i composti
+alchilmercurici e i composti alchilossiachilici
+e arilmercurici
+
 Categoria
+
+Pesticida
 
 Monocrotophos
 
@@ -1364,6 +1382,14 @@ compresi:
 – cloruro di stagno tributile
 – linoleato di stagno tributile
 – naftenato di stagno tributile
+Formulati di polveri nebulizzabili che
+contengono una miscela:
+– di benomile a una concentrazione uguale
+o superiore a 7 %
+– di carbofurano a una concentrazione
+uguale o superiore a 10 %
+– di tirame a una concentrazione uguale
+o superiore a 15 %
 
 Pesticida
 56-35-9
@@ -1373,33 +1399,27 @@ Pesticida
 1461-22-9
 24124-25-2
 85409-17-2
-
-Formulati di polveri nebulizzabili che contengono una miscela:
-– di benomile a una concentrazione uguale
-17804-35-2
-o superiore a 7 %
-– di carbofurano a una concentrazione
-1563-66-2
-uguale o superiore a 10 %
-– di tirame a una concentrazione uguale
-137-26-8
-o superiore a 15 %
-
 Formulato pesticida
 altamente pericoloso
+17804-35-2
+1563-66-2
+137-26-8
 
 Methamidophos
+(formulati liquidi solubili della sostanza
+con oltre 600 g/l di ingrediente attivo)
+
 10265-92-6
-(formulati liquidi solubili della sostanza con
-oltre 600 g/l di ingrediente attivo)
 
 Formulato pesticida
 altamente pericoloso
 
 Phosphamidon
+(formulati liquidi solubili della sostanza
+con oltre 1000 g/l di ingrediente attivo)
+
 13171-21-6
-(formulati liquidi solubili della sostanza con (miscela, [E]
-oltre 1000 g/l di ingrediente attivo)
+(miscela, [E]
 &
 [Z]-isomeri)
 23783-98-4
@@ -1416,11 +1436,10 @@ Methylparathion
 (EC) con 19,5 % o più di ingrediente attivo e
 polveri contenenti 1,5 % o più di ingrediente
 attivo)
+14
 
 Formulato pesticida
 altamente pericoloso
-
-14
 
 814.82
 
@@ -1499,14 +1518,14 @@ industriale
 *
 
 Solo i numeri CAS dei composti d’origine sono indicati. Per ottenere un elenco degli
-altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione
+altri numeri CAS adeguati, ci si può riferire al documento d’orientamento di decisione
 pertinente (Decision Guidance Document, DGD)13.
 
 13
 
 I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna,
 oppure possono essere visionati gratuitamente o letti sul sito Internet:
-http://www.pic.int/en/Table7.htm.
+www.pic.int/TheConvention/Chemicals/DecisionGuidanceDocuments/
 
 15
 

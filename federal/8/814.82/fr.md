@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20110201-fr-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20120801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er février 2011)
+du 10 novembre 2004 (Etat le 1er août 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -396,7 +396,7 @@ a.
 
 s’agissant de la première exportation suivant l’inscription de la substance ou
 de la préparation à l’annexe 1: au plus tard 15 jours avant l’exportation;
-Nouvelle teneur selon le ch. 46 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 5
@@ -476,7 +476,7 @@ ordonnance.
 
 La liste des Parties liées par la Convention PIC peut être commandée contre facture ou
 consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être
-consultée à l’adresse suivante: http://www.umwelt-schweiz.ch.
+consultée à l’adresse suivante: www.pic.int/les pays.
 
 814.82
 
@@ -513,7 +513,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 12
 
-Nouvelle teneur selon le ch. 46 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
@@ -535,12 +535,12 @@ Les substances et les préparations suivies du symbole # sont également soumise
 procédure PIC (annexe 2).
 Substance/préparation
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
 Catégorie
 
-1,1,1-Trichloroéthane
+1,1,1-trichloroéthane
 
 71-55-6
 
@@ -617,10 +617,10 @@ et autres
 Pesticide
 
 Amiante:
-actinolite #
-anthophyllite #
-amosite #
-crocidolite #
+– actinolite #
+– anthophyllite #
+– amosite #
+– crocidolite #
 13
 
 8
@@ -633,8 +633,8 @@ crocidolite #
 Produit à usage
 industriel
 
-Nouvelle teneur selon le ch. II de l’O du 10 déc. 2010, en vigueur depuis le
-1er fév. 2011 (RO 2011 113).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 4 juil. 2012, en vigueur depuis le 1er
+août 2012 (RO 2012 3855).
 
 814.82
 
@@ -642,16 +642,14 @@ Ordonnance PIC
 
 Substance/préparation
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
-trémolite #
-chrysotile
+– trémolite #
+– chrysotile
 
 77536-68-6
 12001-29-5
-
-Catégorie
 
 Atrazine
 
@@ -678,6 +676,8 @@ Benzène
 
 Produit à usage
 industriel
+
+Catégorie
 
 Binapacryl #
 
@@ -745,7 +745,7 @@ DDT #
 
 Pesticide
 
-Diméthènamide
+Diméthénamide
 
 87674-68-8
 
@@ -789,7 +789,7 @@ Dieldrine #
 
 Pesticide
 
-Endosulfane
+Endosulfan #
 
 115-29-7
 
@@ -815,12 +815,12 @@ Substance/préparation
 
 Protection de l’équilibre écologique
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
 Tous les chlorofluorocarbures totalement
-halogénés avec au plus 3 atomes de carbone
-(CFC)
+halogénés avec au plus 3 atomes
+de carbone (CFC)
 Fénitrothion
 
 Catégorie
@@ -855,9 +855,9 @@ X=halogène et 0  n  7)
 Produit à usage
 industriel
 
-Tous les fluorocarbures bromés totalement
-halogénés avec au plus 3 atomes de carbone
-(halons)
+Tous les fluorocarbures bromés
+totalement halogénés avec au plus
+3 atomes de carbone (halons)
 
 Produit à usage
 industriel
@@ -886,16 +886,16 @@ Hexachlorobenzène #
 
 Pesticide
 
-Tous les fluorocarbures bromés partiellement
-halogénés avec au plus 3 atomes de carbone
-(HBFC)
+Tous les fluorocarbures bromés
+partiellement halogénés avec au
+plus 3 atomes de carbone (HBFC)
 
 Produit à usage
 industriel
 
-Tous les chlorofluorocarbures partiellement
-halogénés avec au plus 3 atomes de carbone
-(HCFC)
+Tous les chlorofluorocarbures
+partiellement halogénés avec au
+plus 3 atomes de carbone (HCFC)
 
 Produit à usage
 industriel
@@ -971,7 +971,7 @@ Ordonnance PIC
 
 Substance/préparation
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
 Monométhyldichlorodiphénylméthane
@@ -1037,8 +1037,9 @@ de pentachlorophénoxy #
 
 87-86-5
 
-Pesticide, produit à
-usage industriel
+Pesticide,
+produit à usage
+industriel
 
 Sulfonates de perfluorooctane (PFOS)
 C8F17SO2X
@@ -1085,7 +1086,7 @@ Protection de l’équilibre écologique
 
 Substance/préparation
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
 Catégorie
@@ -1154,15 +1155,17 @@ Tétrachlorure de carbone
 Produit à usage
 industriel
 
-Trichlorfon
+Tétrachlorophénol et ses sels et
+composés de tétrachlorophénoxy
+Toxaphène (camphéchlore) #
 
-52-68-6
+8001-35-2
 
 Pesticide
 
-Toxaphène (camphechlore) #
+Trichlorfon
 
-8001-35-2
+52-68-6
 
 Pesticide
 
@@ -1200,9 +1203,6 @@ et autres
 
 Pesticide
 
-Tétrachlorophénol et ses sels et
-composés de tétrachlorophénoxy
-
 12
 
 814.82
@@ -1216,7 +1216,7 @@ Substances et préparations soumises à la procédure PIC
 (Annexe identique à l’annexe III de la Convention PIC)
 Substance/préparation
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
 Catégorie
@@ -1224,6 +1224,18 @@ Catégorie
 2,4,5-T et ses sels et esters
 
 93-76-5*
+
+Pesticide
+
+Alachlore
+
+15972-60-8
+
+Pesticide
+
+Aldicarbe
+
+116-06-3
 
 Pesticide
 
@@ -1286,7 +1298,7 @@ le sel de potassium et le sel de sodium)
 
 Pesticide
 
-Dinoseb et ses sels et esters
+Dinosèbe et ses sels et esters
 
 88-85-7*
 
@@ -1295,6 +1307,12 @@ Pesticide
 Dibromo-1,2-éthane (EDB)
 
 106-93-4
+
+Pesticide
+
+Endosulfan
+
+115-29-7
 
 Pesticide
 
@@ -1340,32 +1358,34 @@ Lindane
 
 Pesticide
 
-Composés de mercure, y compris composés
-inorganiques et composés du type alkylmercure, alkyl-oxyalkyle et arylmercure
-Monocrotophos
 14
 
-Pesticide
-
-6923-22-4
-
-Pesticide
-
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 19 oct. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5431).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 4 juil. 2012, en vigueur depuis le 1er
+août 2012 (RO 2012 3855).
 
 13
 
 814.82
 
-Protection de l’équilibre écologique
-
 Substance/préparation
 
-N° CAS
+Protection de l’équilibre écologique
+
+N°(s) CAS
 correspondant(s)
 
+Composés de mercure, y compris composés
+inorganiques et composés du type alkylmercure, alkyl-oxyalkyle et arylmercure
+
 Catégorie
+
+Pesticide
+
+Monocrotophos
+
+6923-22-4
+
+Pesticide
 
 Parathion
 
@@ -1385,15 +1405,15 @@ Toxaphène
 
 Pesticide
 
-Tous les composés de tributyl étain,
-y compris:
-– Oxyde de tributylétain
-– Fluorure de tributylétain
-– Méthacrylate de tributylétain
-– Benzoate de tributylétain
-– Chlorure de tributylétain
-– Linoléate de tributylétain
-– Naphténate de tributylétain
+Tous les composés du tributylétain,
+en particulier:
+– l’oxyde de tributylétain
+– le fluorure de tributylétain
+– le méthacrylate de tributylétain
+– le benzoate de tributylétain
+– le chlorure de tributylétain
+– le linoléate de tributylétain
+– le naphténate de tributylétain
 Formulations de poudres pour poudrage
 contenant un mélange:
 – de bénomyle à une concentration égale
@@ -1466,13 +1486,13 @@ Ordonnance PIC
 Substance/préparation
 
 Amiante:
-– Actinolite
-– Anthophyllite
-– Amosite
-– Crocidolite
-– Trémolite
+– actinolite
+– anthophyllite
+– amosite
+– crocidolite
+– trémolite
 
-N° CAS
+N°(s) CAS
 correspondant(s)
 
 77536-66-4
@@ -1537,14 +1557,14 @@ industriel
 
 Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
-analytiques de chimie, on pourra se référer au document d’orientation de décision
-pertinent15.
+analytiques de chimie, on pourra se référer au document d’orientation des décisions
+pertinent (Decision Guidance Document, DGD)15.
 
 15
 
 Ces documents peuvent être obtenus contre facturation auprès de l’Office fédéral de
-l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet
-http://www.pic.int/en/Table7.htm.
+l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse suivante:
+www.pic.int/TheConvention/Chemicals/DecisionGuidanceDocuments.
 
 15
 
