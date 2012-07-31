@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131117/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/131121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ bengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
 Empfehlungen über Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen.
 4 Bei der Subventionierung von besonderen Privatschulen im Sinne
 von § 72 VSG3 sind die Empfehlungen gemäss Abs. 3 verbindlich.
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 1
 
@@ -132,8 +132,8 @@ Gemeinden die Zuteilung von Schülerinnen und Schülern in einer Zuteilung
 ausserhalb des
 anderen gut erreichbaren Gemeinde beschliessen.
 Schulortes
-2 Die Bildungsdirektion kann aus wichtigen Gründen die Zuteilung
-anordnen.
+2 Das Volksschulamt kann aus wichtigen Gründen die Zuteilung
+anordnen.14
 § 10. 1 Eine Schülerin oder ein Schüler wird einer Klasse in einer Individuelle
 Zuteilung
 anderen gut erreichbaren Gemeinde zugeteilt, wenn:
@@ -142,7 +142,7 @@ a. es für sie oder ihn oder für die Lehrpersonen unzumutbar ist, dass Schulort
 die Schülerin oder der Schüler weiterhin die angestammte Klasse Abs. 3 VSG)
 besucht,
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 3
 
@@ -167,9 +167,9 @@ Schulgeld,
 Verpflegungsbeitrag
 (§ 11 VSG)
 
-§ 11. 1 Die Bildungsdirektion erlässt Empfehlungen über die Höhe
+§ 11.14 1 Das Volksschulamt erlässt Empfehlungen über die Höhe
 des Schulgeldes, soweit das Gesetz ein solches vorsieht.
-2 Sie bestimmt den Höchstansatz für Verpflegungsbeiträge der
+2 Es bestimmt den Höchstansatz für Verpflegungsbeiträge der
 Eltern.
 
 C. Besondere Regelungen
@@ -191,7 +191,7 @@ und Anerkennung
 
 § 13. 1 In den Kursen in heimatlicher Sprache und Kultur erweitern fremdsprachige Schülerinnen und Schüler die Kenntnisse in ihrer
 Erstsprache und über die Kultur ihres Herkunftslandes.
-2 Träger der Kurse sind die Botschaften oder Konsulate der Herkunftsländer. Die Bildungsdirektion kann auch Kurse anderer Trägerschaften anerkennen.
+2 Träger der Kurse sind die Botschaften oder Konsulate der Herkunftsländer. Das Volksschulamt kann auch Kurse anderer Trägerschaften anerkennen.14
 3 Kurse werden anerkannt, wenn sie dem vom Bildungsrat erlassenen Rahmenlehrplan entsprechen, politisch und konfessionell neutral
 und nicht gewinnorientiert sind. Die Kurse umfassen höchstens vier,
 auf der Kindergartenstufe und in der 1. Klasse der Primarstufe höchstens zwei Lektionen pro Woche.
@@ -210,15 +210,15 @@ richtszeiten angesetzt.
 2 Die Gemeinden
 a. stellen wenn möglich geeignete Räumlichkeiten unentgeltlich zur
 Verfügung,
-b. dispensieren die Schülerinnen und Schüler während höchstens zwei
-Lektionen pro Woche vom ordentlichen Unterricht, falls die Kurse
-während der Unterrichtszeit stattfinden,
-c. melden der Bildungsdirektion Missstände bei der Durchführung
-der Kurse.
+b. dispensieren die Schülerinnen und Schüler während höchstens
+zwei Lektionen pro Woche vom ordentlichen Unterricht, falls die
+Kurse während der Unterrichtszeit stattfinden,
+c.14 melden dem Volksschulamt Missstände bei der Durchführung der
+Kurse.
 3 Die Kursnoten werden ins Zeugnis eingetragen.
-4 Die Bildungsdirektion regelt das Anmeldeverfahren. Im Übrigen
+4 Das Volksschulamt regelt das Anmeldeverfahren. Im Übrigen
 sind Organisation und Durchführung der Kurse Sache der Trägerschaft, insbesondere die Finanzierung sowie die Auswahl, Anstellung
-und Beaufsichtigung der Lehrpersonen.
+und Beaufsichtigung der Lehrpersonen.14
 
 E. Unterstützende Dienste
 § 15.9 1 Die Gemeinden führen die schulpsychologischen Dienste. Schulpsycholo2 Die Bildungsdirektion bestimmt die von diesen Diensten zu erbrin- gische Dienste
@@ -234,7 +234,7 @@ Richtlinien.
 2 Die Schulärztinnen und Schulärzte arbeiten mit den Gemeinden
 in Fragen der Gesundheitserziehung, Gesundheitsförderung und Prävention zusammen.
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 5
 
@@ -331,7 +331,7 @@ mindestens zehn und an der Sekundarstufe mindestens sechs Wochenlektionen.
 für den UnterAufsicht liegt bei der Lehrperson, die den Unterricht erteilt.
 richt
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 7
 
@@ -418,7 +418,7 @@ bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag der
 Unterricht nur während eines Halbtags stattfindet. Nicht bezogene
 Jokertage verfallen.
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 9
 
@@ -512,7 +512,7 @@ Lehrperson der Sekundarstufe teilnehmen.
 3 Kann auch so keine Einigung erzielt werden, überweist die Schulleitung die Akten der für die Sekundarstufe zuständigen Schulpflege
 zur Entscheidung.
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 11
 
@@ -606,9 +606,9 @@ die Erhebung von Bildungsdaten an der Volksschule gemäss § 6
 des Bildungsgesetzes2 vom 1. Juli 2002,
 die schulinterne Qualitätssicherung,
 die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung5.
+die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung5, 6.
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 13
 
@@ -662,21 +662,18 @@ Volksschulverordnung (VSV)
 
 412.101
 
-§ 51.8 1 Die Fachstelle informiert die Schule über die Ergebnisse c. Berichterstatder Schulbeurteilung und die vorgeschlagenen Massnahmen mündlich tung und Massund durch den Beurteilungsbericht. Dieser geht auch an die Schulpflege. nahmen
+§ 51.13 1 Die Fachstelle erstellt einen Bericht über die Ergebnisse c. Berichtder Schulbeurteilung. Dieser wird der Schule und der Schulpflege zuge- erstattung
+stellt.
 2 Die Schule und die Schulpflege können zum Beurteilungsbericht
 zuhanden der Fachstelle schriftlich Stellung nehmen. Die Stellungnahmen sind Bestandteil des Beurteilungsberichts.
-3 Die Schule legt auf der Grundlage der Beurteilungsergebnisse
-Massnahmen zur Weiterentwicklung fest. Nach der Genehmigung
-durch die Schulpflege informiert die Schulleitung die Fachstelle über
-diese Massnahmen.
 § 52.8 Stellt die Fachstelle wesentliche Qualitätsmängel fest, infor- d. Wesentliche
 miert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt Qualitätsmängel
 des Beurteilungsberichts über die ergriffenen Massnahmen.
 § 53.8 1 Lehrpersonen, Schulleitung und Schulpflege arbeiten mit e. Zusammender Fachstelle für Schulbeurteilung zusammen. Sie halten sich ins- arbeit mit der
 besondere für Gespräche zur Verfügung und gewähren dem Beurtei- Fachstelle
 lungsteam die für die Beurteilung erforderliche Akteneinsicht.
-2 Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schüler und weiterer
-Personen.
+2 Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer
+Personen. Sie wird dabei von der Fachstelle unterstützt.13
 
 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 A. Schülerinnen und Schüler
@@ -689,7 +686,8 @@ a. Alkohol, Raucherwaren und andere Suchtmittel in die Schulanlagen und an schul
 b. Waffen und Waffenattrappen in die Schulanlagen oder an schulische Anlässe mitzubringen.
 3 Das Konsumverbot gemäss Abs. 2 lit. a gilt vom Beginn bis zum
 Ende des Unterrichts einschliesslich der Mittagspausen sowie an schulischen Anlässen auch ausserhalb der Schulanlagen.
-1. 1. 12 - 75
+
+1. 7. 12 - 77
 
 15
 
@@ -774,7 +772,7 @@ Zuteilung zu einer Schule oder einer Klasse, bei Weisungen im Schulalltag, bei d
 mationen an oder können Schwierigkeiten mit einer Schülerin oder an Elterneinem Schüler nicht in der Klasse gelöst werden, sind die Eltern berech- gesprächen
 tigt und verpflichtet, an Gesprächen teilzunehmen.
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 17
 
@@ -836,7 +834,7 @@ Volksschulverordnung (VSV)
 
 § 68.8 1 Der Bewilligungspflicht unterliegen alle Formen der pri- b. Bewilligungspflicht
 vaten Schulung, die nicht als Privatunterricht gelten.
-2 Die Bildungsdirektion erteilt die Bewilligung, wenn
+2 Das Volksschulamt erteilt die Bewilligung, wenn14
 a. die Privatschule die Grundsätze gemäss § 68 VSG einhält,
 b. die Lehrpersonen für ihre Tätigkeit genügend ausgebildet sind,
 c. für die Erteilung des Unterrichtes geeignete Räumlichkeiten samt
@@ -848,28 +846,28 @@ die Räumlichkeiten.
 2 Die Bewilligung kann befristet werden.
 3 Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, kann
 die Bewilligung auf Ende eines Schuljahres, in wichtigen Fällen jederzeit, entzogen werden.
-§ 70.8 1 Die Privatschulen geben der Bildungsdirektion bekannt: d. Offenlegungsa. die Namen der Personen, welche Eigentums- oder Mitwirkungs- pflicht
+§ 70.14 1 Die Privatschulen geben dem Volksschulamt bekannt:
+d. Offenlegungsa. die Namen der Personen, welche Eigentums- oder Mitwirkungs- pflicht
 rechte in der Trägerschaft ausüben, insbesondere Teilhaber von
 Gesellschaften sowie Mitglieder von Vereinen und Genossenschaften,
 b. die Namen der Personen, die in der Schule pädagogische oder
 administrative Leitungsfunktionen ausüben,
 c. Verbindungen der Trägerschaft zu ideellen Vereinigungen.
-2 Die Privatschulen melden der Bildungsdirektion Änderungen
-unverzüglich.
-3 Die Bildungsdirektion führt über die Angaben gemäss Abs. 1 lit. c
-ein öffentliches Register. Sie kann überdies die Schule verpflichten,
+2 Die Privatschulen melden dem Volksschulamt Änderungen unverzüglich.
+3 Das Volksschulamt führt über die Angaben gemäss Abs. 1 lit. c
+ein öffentliches Register. Es kann überdies die Schule verpflichten,
 diese Angaben in geeigneter Weise zu veröffentlichen, insbesondere in
 Werbe- und Informationsbroschüren zu erwähnen.
 § 71.8 Nimmt eine Privatschule Schülerinnen und Schüler auf oder e. Meldepflicht
 entlässt sie solche, melden die zuständigen Organe der Trägerschaft
 der Schule dies der Schulpflege des Wohnorts der betreffenden Schülerinnen und Schüler.
-§ 72.8 1 Die Aufsicht durch die Bildungsdirektion erfolgt mittels f. Aufsicht
+§ 72.14 1 Die Aufsicht durch das Volksschulamt erfolgt mittels f. Aufsicht
 Berichterstattung oder mittels Schulbesuchen. Die Schulen sind ver- (§ 70 VSG)
-pflichtet, der Bildungsdirektion Einsicht in die Unterlagen zu gewähren.
+pflichtet, dem Volksschulamt Einsicht in die Unterlagen zu gewähren.
 2 Bestehen Zweifel, ob eine Schule die Lernziele erreicht oder die
-Bewilligungsvoraussetzungen noch erfüllt sind, kann die Bildungsdirektion eine externe Beurteilung anordnen.
+Bewilligungsvoraussetzungen noch erfüllt sind, kann das Volksschulamt eine externe Beurteilung anordnen.
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 19
 
@@ -886,11 +884,11 @@ Privatunterricht
 a. Im
 Allgemeinen
 
-§ 73. 1 Die Eltern reichen der Bildungsdirektion und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein
+§ 73. 1 Die Eltern reichen dem Volksschulamt und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein
 Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über
 die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf
-den Stundenplan. Die Bildungsdirektion kann Auflagen machen oder
-Weisungen erteilen.11
+den Stundenplan. Das Volksschulamt kann Auflagen machen oder
+Weisungen erteilen.14
 2 Bei gleichzeitiger Unterrichtung von höchstens drei Schülerinnen
 oder Schülern müssen mindestens die Hälfte, bei vier und fünf Schülerinnen und Schülern mindestens zwei Drittel der im kantonalen Lehrplan vorgesehenen Lektionen erteilt werden.
 3 Eine Schülerin oder ein Schüler darf während der Schulpflicht
@@ -901,7 +899,8 @@ b. Aufsicht
 
 § 74.8 1 Die Bildungsdirektion regelt die Aufsicht.
 2 Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele
-nicht erreicht werden oder andere Missstände vorliegen, kann die Bildungsdirektion Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.
+nicht erreicht werden oder andere Missstände vorliegen, kann das
+Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.14
 
 4. Teil: Aufsicht, Rechtsschutz und Strafbestimmungen
 Anordnungen
@@ -951,8 +950,12 @@ In Kraft seit 1. Januar 2009.
 Kraft seit 1. Januar 2009.
 12 Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 895; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
+13 Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft
+seit 1. August 2012.
+14 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 209; ABl 2012, 1053). In Kraft
+seit 1. August 2012.
 2
 
-1. 1. 12 - 75
+1. 7. 12 - 77
 
 21
