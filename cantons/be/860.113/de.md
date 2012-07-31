@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102557/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/102578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -443,22 +443,23 @@ Art. 25
 2. Abzüge
 1 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge abgezogen sowie pro
 
-Familienmitglied ein Pauschalbetrag von
+Familienmitglied ein Pauschalbetrag von [Einleitungssatz Fassung vom 16. 9. 2012]
 a
 
-3590 Franken bei einer Familiengrösse von drei Personen,
+3 640 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von drei Personen,
 
 b
 
-5640 Franken bei einer Familiengrösse von vier Personen,
+5 710 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von vier Personen,
 
 c
 
-6670 Franken bei einer Familiengrösse von fünf Personen,
+6 750 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von fünf Personen,
 
 d
 
-7180 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+7 270 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von sechs oder mehr
+Personen.
 
 2 Massgebend für die abzugsberechtigten Pauschalbeträge sind die Verhältnisse am 31. Dezember des
 
@@ -484,7 +485,6 @@ Bemessungszeitraum
 2 Zur Ermittlung des massgebenden Einkommens und der Abzüge für Unterhaltsbeiträge sind die
 
 Verhältnisse des Vorjahres zu berücksichtigen.
-
 3 Wenn das Einkommen des laufenden Jahres um mehr als 20 Prozent tiefer ist als das
 
 Vorjahreseinkommen, bildet auf Antrag der Eltern das tiefere Einkommen ab Eintritt der Änderung die
@@ -498,15 +498,15 @@ Anzahl Betreuungstage, bei der Betreuung in Tagesfamilien der Anzahl Betreuungss
 
 Verantwortung seiner Eltern liegen, weniger Betreuungstage oder -stunden in Anspruch genommen hat als
 vereinbart.
-Art. 29
+Art. 29 [Fassung vom 27. 3. 2012]
 Minimal- und Maximaltarif
-1 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 37 000 Franken erhoben und
+1 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 41 210 Franken erhoben und
 
-beträgt 0.71 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien.
-2 Die Maximalgebühr wird ab einem massgebenden Einkommen von 138 000 Franken erhoben und
+beträgt 0.72 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien.
+2 Die Maximalgebühr wird ab einem massgebenden Einkommen von 153 720 Franken erhoben und
 
-beträgt je Betreuungsstunde für Kindertagesstätten 11.40 Franken und für die Betreuung durch
-Tagesfamilien 8.75 Franken.
+beträgt je Betreuungsstunde für Kindertagesstätten 11.53 Franken und für die Betreuung durch
+Tagesfamilien 8.87 Franken.
 Art. 30
 Gebührenberechnung
 1 Die tatsächliche Gebühr für die Betreuung eines Kindes pro Stunde wird linear zwischen dem Minimal-
@@ -554,8 +554,8 @@ Betreuungsstunden berechnet.
 
 Abrechnungsart.
 Art. 33
-Fälligkeit und Verzugsfolgen
 
+Fälligkeit und Verzugsfolgen
 1 Die Gebühren werden bei Rechnungsstellung fällig. Sie sind binnen 30 Tagen zu bezahlen.
 2 Vom 31. Tag an ist ein Verzugszins in der Höhe von fünf Prozent geschuldet.
 
@@ -630,8 +630,8 @@ als diese Verordnung vorsieht, hat sie die Differenz zum Ertrag gemäss Gebühre
 Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem
 Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
 Art. 39
-Ausbildungspauschale
 
+Ausbildungspauschale
 Die anrechenbaren Beiträge für die Ausbildung von Lernenden zur Fachfrau oder zum Fachmann
 Betreuung betragen
 a
@@ -777,8 +777,8 @@ Art. 52
 Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie
 Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die
 Anliegen von Kindern und Jugendlichen.
-Art. 53
 
+Art. 53
 Zusammenarbeit
 Die offene Kinder- und Jugendarbeit arbeitet mit lokalen und regionalen Institutionen und Behörden
 zusammen, insbesondere in den Bereichen Schulsozialarbeit, Bildung, Gesundheitsförderung und
@@ -904,8 +904,8 @@ von Absatz 2 aufgehoben (BSG 860.113).
 
 Art. 65
 Inkrafttreten
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2012 in Kraft.
 
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2012 in Kraft.
 2 Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 3 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) [BSG
 
@@ -924,4 +924,6 @@ Anhang 2
 BAG 11–133, in Kraft am 1. 1. 2012
 Änderungen
 27.3.2012 V
-BAG 12–32, in Kraft am 1. 1. 2012
+BAG 12–32, in Kraft am 1. 1. 2012 bzw. 1. 8. 2012 (Art. 25 und Art. 29)
+16.9.2012 V
+BAG 12–76, in Kraft am 1. 8. 2012
