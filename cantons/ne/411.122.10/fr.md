@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/58133/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/58135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Règlement
 de la filière du certificat de culture générale de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget
 
-Etat au
-er
-1 août 2011
+Etat en
+août 2012
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -51,7 +50,7 @@ Sont admis-e-s en filière de certificat de culture générale les élèves:
 
 – de la section maturités qui remplissent les conditions de promotion;
 – de la section moderne qui remplissent les conditions de promotion au terme
-des premier et second semestres de 11e année et ont un total de 18 points
+des premier et second semestres de 11 e année et ont un total de 18 points
 au moins dans le groupe I (français, allemand, anglais ou italien et
 mathématiques);
 – de la section moderne qui ont réussi l'examen d'admission et sont promu-es en fin de 11e année avec un total de 18 points au moins dans le groupe I;
@@ -63,14 +62,11 @@ promu-e-s au terme du premier et du second semestres de raccordement
 avec un total de 18 points au moins dans les disciplines suivantes: français,
 allemand, anglais et mathématiques;
 
-o
-
-FO 2006 N 6
+FO 2006 No 6
 1)
 Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010, A
 du 13 juillet 2011 (FO 2011 N° 32) et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
-er
-rétroactif au 1 août 2011
+rétroactif au 1er août 2011
 
 1
 
@@ -85,10 +81,10 @@ d'admission dans une école de culture générale du canton concerné.
 Examen
 d'admission
 
-Art. 32) 1 Peuvent se présenter à un examen d'admission qui porte sur le
+Art. 32) 1Peuvent se présenter à un examen d'admission qui porte sur le
 français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
 provenant:
-– de la section moderne qui au terme du premier semestre de 11e année ne
+– de la section moderne qui au terme du premier semestre de 11 e année ne
 remplissent pas les conditions énumérées à l'article 2;
 – de la section préprofessionnelle qui au terme du premier semestre de 11e
 année ont un total de 20 points en français, allemand, anglais et
@@ -129,7 +125,7 @@ Art. 3a3)
 Sont admis conditionnellement:
 
 – les élèves provenant de la section moderne qui remplissent les conditions
-énumérées à l'article 2 au terme du premier semestre de 11e année ou qui
+énumérées à l'article 2 au terme du premier semestre de 11 e année ou qui
 ont réussi l'examen d'admission, mais sont promu-e-s en fin de 11e année
 avec un total de moins de 18 points dans le groupe I;
 – les élèves provenant de la section préprofessionnelle qui ont réussi
@@ -390,9 +386,9 @@ V. Conditions de promotion de première et de deuxième années
 Conditions de
 promotion
 
-Art. 205) 1Pour être promu-e de première en deuxième année ou de deuxième
-en troisième année, un-e élève doit satisfaire aux conditions cumulatives
-suivantes:
+Art. 205) 1Pour être promu-e de première en deuxième année ou de
+deuxième en troisième année, un-e élève doit satisfaire aux conditions
+cumulatives suivantes:
 – une moyenne générale de 4,0 au moins;
 – pas plus de deux moyennes de discipline ou appréciations insuffisantes
 avant les combinaisons prévues à l'article 18;
@@ -754,19 +750,13 @@ qui obtiennent des résultats très insuffisants peuvent être transféré-e-s e
 classe de raccordement du lycée à la fin du premier semestre (pour autant que
 des places soient disponibles dans cette classe). Ce transfert est considéré
 comme un échec de la première année.
-Passage entre les
-filières du diplôme
-de commerce et
-du certificat de
-culture générale
+Art. 43
 
-Art. 43 1Le passage entre les classes de filières du diplôme de commerce et
-du certificat de culture générale est possible jusqu'à la fin du premier semestre
-de la première année.
+10)
 
-Autres passerelles
+Autres passerelles Art. 44
 
-Art. 44 Les autres passerelles entre les différentes formations
+Les autres passerelles entre les différentes formations
 postobligatoires sont possibles pour autant qu'elles respectent les directives du
 Département de l'éducation, de la culture et des sports (DECS) concernant les
 passerelles entre les filières du secondaire 2.
@@ -775,24 +765,24 @@ Cas particuliers
 
 Art. 45 Le Conseil de direction du lycée examine chaque cas pour lui-même.
 
-2
-
-Le Conseil de direction du lycée statue sur les demandes de passage.
-
 VIII. Dispositions finales
 Recours
 
 Art. 46 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197910).
+(LPJA), du 27 juin 197911).
+
 9)
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+Abrogé par A du 4 septembre 2012 (FO 2012 N° 37) avec effet au début de l'année scolaire
+2012-2013
+11)
+RSN 152.130
 10)
 
 10
-
-Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-RSN 152.130
 
 411.122.10
 
