@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.481"
 title: "Absenzen- und Disziplinarordnung der kantonalen Mittelschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.481/versions/3770/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.481/versions/4160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16390"
 format: "lexwork"
 ---
@@ -13,33 +13,19 @@ format: "lexwork"
 
 Absenzen- und Disziplinarordnung der kantonalen Mittelschulen
 
-Vom 30.04.2007 (Stand 01.01.2009)
+Vom 07.09.2012 (Stand 01.08.2012)
 
 Die Mittelschulkonferenz der kantonalen Mittelschulen des Kantons Solothurn
 
-gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005[^1] und § 14 Absatz 2 der Mittelschulverordnung vom 20. Dezember 2005[^2]
+gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005[^1] und § 14 Absatz 2 der Mittelschulverordnung vom 10. Dezember 2001[^2]
 
 beschliesst:
-
-###### § 0 Grundsätzliches
-
-<sup>1</sup> Die Kantonsschule vermittelt den Lernenden die Kenntnisse und Fähigkeiten, welche sie für die Erlangung der Maturität oder der Fachmittelschulausweise benötigen. Um ihren Lernfortschritt zu erfassen und zu sichern, werden die Kenntnisse und Fähigkeiten der Lernenden regelmässig überprüft.
-
-<sup>2</sup> Die Kantonsschule fördert ebenso die Sozial- und Selbstkompetenz. Sie versteht sich nicht nur als Ort der Wissensvermittlung und des Lernens, sondern auch als Arbeits- und Lebensgemeinschaft. Alle an der Schule Arbeitenden tragen verantwortungsbewusst zu dieser Gemeinschaft bei.
-
-<sup>3</sup> Das Untergymnasium, die Maturitätsschule und die Fachmittelschule sind Vollzeitschulen, und ihr Besuch stellt hohe Anforderungen. Deshalb hat die Schule für die Schüler und Schülerinnen erste Priorität.
-
-<sup>4</sup> Schüler und Schülerinnen setzen sich ein für ihr Lernen. Regelmässiger Schulbesuch und selbstständiges Lernen sind folglich eine Selbstverständlichkeit. Die begleitende Unterstützung der Eltern spielt dabei eine wichtige Rolle.
-
-<sup>5</sup> Für ein erfolgreiches Lernen und eine förderliche Lebens- und Arbeitsgemeinschaft sind kooperatives, wertschätzendes und rücksichtsvolles Verhalten, Ordnung und Sorgfalt in allen Bereichen sowie regelmässiger und pünktlicher Schulbesuch notwendige Voraussetzungen.
-
-<sup>6</sup> Daraus folgt:
 
 # 1. Allgemeines
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Ordnung regelt die Grundsätze des Absenzen- und Disziplinarwesens der kantonalen Mittelschulen.
+<sup>1</sup> Diese Ordnung regelt die Grundsätze des Absenzen- und Disziplinarwesens der kantonalen Mittelschulen einschliesslich der von ihnen geführten Sekundarschulen P.
 
 ###### § 2 Ausführungsbestimmungen
 
@@ -138,7 +124,7 @@ beschliesst:
   -  zusätzliche Arbeit in der Schule;
   -  verminderte Note bei Einzelarbeiten oder Rückweisung der Arbeit bei unlauterem Verhalten;
   -  Zeugniseintrag wegen mangelhaften Betragens im betreffenden Fach.
-- b) durch das Rektorat:
+- b) durch das zuständige Konrektorat:
   -  schriftlicher Verweis;
   -  zusätzliche Hausarbeit;
   -  zusätzliche Arbeit in der Schule;
@@ -164,49 +150,37 @@ beschliesst:
 
 <sup>4</sup> Die Androhung der Wegweisung von der Schule ist gleichzeitig mit der Eröffnung dem Departement für Bildung und Kultur schriftlich mitzuteilen; sie ist ins nächste Zeugnis einzutragen.
 
-# 5. Rechtsmittel
+# 5. Rechtspflege
 
-###### § 14 Beschwerde
+###### § 14 Einwendungen
 
-<sup>1</sup> Gegen Verfügungen aufgrund dieser Verordnung kann innert 10 Tagen schriftlich Beschwerde erhoben werden, und zwar
+<sup>1</sup> Gegen Massnahmen der Lehrperson können beim zuständigen Konrektorat Einwendungen vorgebracht werden.
 
-- a) gegen Anordnungen der Lehrperson: beim Rektorat;
-- b) gegen Verfügungen des Rektorats, der Klassenkonferenz oder der Schulleitung: beim Departement für Bildung und Kultur;
-- c)\* gegen Verfügungen des Departementes für Bildung und Kultur: beim Verwaltungsgericht.
+###### § 15 Beschwerde
 
-# 6. Schlussbestimmungen
+<sup>1</sup> Gegen Verfügungen des Konrektorats, der Klassenkonferenz oder der Schulleitung kann innerhalb von 10 Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht werden.
 
-###### § 15 Aufhebung geltender Bestimmungen
+<sup>2</sup> Entscheide des Departements für Bildung und Kultur können innerhalb von 10 Tagen an das Verwaltungsgericht weitergezogen werden.
 
-<sup>1</sup> Die Absenzen- und Disziplinarordnung für die Kantonsschule Olten vom 25. März 1997[^3] wird aufgehoben.
+Genehmigt vom Departement für Bildung und Kultur mit Verfügung vom 7. September 2012.
 
-<sup>2</sup> Die Ausführungsbestimmungen zur Absenzen- und Disziplinarordnung für die Kantonsschule Olten vom 22. November 1994[^4] werden aufgehoben.
+Inkrafttreten am 1. August 2012.
 
-###### § 16 Inkrafttreten
+Publiziert im Amtsblatt vom 14. September 2012.
 
-<sup>1</sup> Diese Absenzen- und Disziplinarordnung tritt auf den 1. August 2007 in Kraft.
-
-Genehmigt vom Departement für Bildung und Kultur mit Verfügung vom 1. Mai 2007.
-
-Publiziert im Amtsblatt vom 29. Juni 2007.
-
-GS 102, 102
+GS 2012, 63
 
 # \* Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 30.04.2007 | 01.08.2007 | Erlass | Erstfassung | GS 102, 102 |
-| 07.04.2009 | 01.01.2009 | § 14 Abs. 1, c) | geändert | - |
+| 07.09.2012 | 01.08.2012 | Erlass | Erstfassung | GS 2012, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 30.04.2007 | 01.08.2007 | Erstfassung | GS 102, 102 |
-| § 14 Abs. 1, c) | 07.04.2009 | 01.01.2009 | geändert | - |
+| Erlass | 07.09.2012 | 01.08.2012 | Erstfassung | GS 2012, 63 |
 
 [^1]: BGS 414.11.
 [^2]: BGS 414.113.
-[^3]: GS 94, 99 (BGS 414.483).
-[^4]: BGS 414.483.1.
