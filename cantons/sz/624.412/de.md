@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.412"
 title: "Reglement über die Notengebung und die Promotion an den Fachmittelschulen"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/83207/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/83209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16849"
 format: "pdf-layout"
 ---
@@ -47,44 +47,71 @@ Dieses Reglement gilt sowohl für die kantonal wie auch für die privat geführt
 
 ###### § 4[^7] Massgebliche Fächer
 
-<sup>1</sup> Massgeblich sind an den Fachmittelschulen folgende Fächer, sofern sie in der betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan unterrichtet wurden.
+<sup>1</sup> Massgeblich für die Promotion sind an den Fachmittelschulen folgende Fächer, sofern sie in der betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Schullehrplan unterrichtet wurden.
 
-- a) Grundlagenfächer:
-  - - Deutsch
-  - - Englisch
-  - - Französisch / Italienisch
-  - - Informations- und Kommunikationstechniken (IKT)
-  - - Biologie
-  - - Chemie
-  - - Mathematik
-  - - Physik
-  - - Geschichte
-  - - Politische Bildung
-  - - Wirtschaft und Recht
-  - - Geografie
-  - - Hauswirtschaft
-  - - Religion / Ethik
-  - - Interkulturalität
-  - - Gestalten
-  - - Musik
-  - - Sport
-- b) Schwerpunktfächer je nach gewähltem Berufsfeld:
+- a) Allgemeinbildende Fächer (Lernbereiche)
 
-| Gesundheit | Soziales |
-|---|---|
-| - Humanbiologie | - Soziologie |
-| - Chemie | - Psychologie |
-| - Physik | - Wirtschaft und Recht |
-| - Hauswirtschaft | - Hauswirtschaft |
-| - Psychologie | - Praktika |
-| - Wahlfach | - Wahlfach |
-| Pädagogik | Gestaltung und Kunst |
-| - Gestalten | - Musikgeschichte |
-| - Musik | - Musiktheorie / Harmonielehre |
-| - Psychologie | - Rhythmik |
-| - Naturwissenschaften | - Instrument |
-| - Mathematik | - Gestalten |
-| - Sport | - Theatergeschichte und -literatur |
+Sprachen und Kommunikation
+
+- - Deutsch
+- - Englisch
+- - Französisch / Italienisch
+- - Informatik und Kommunikation
+
+Mathematik und Naturwissenschaften
+
+- - Mathematik
+- - Biologie
+- - Chemie
+- - Physik
+
+Sozialwissenschaften
+
+- - Geschichte / Politische Bildung
+- - Geografie
+- - Wirtschafts- und Rechtskunde
+- - Psychologie
+- - Philosophie
+- - Soziologie
+
+Musische Fächer und Sport
+
+- - Bildnerisches Gestalten
+- - Musik
+- - Sport
+- b) Berufsfeldspezifische Fächer
+
+Pädagogik
+
+- - Gestalten
+- - Musik
+- - Psychologie / Pädagogik
+
+Gesundheit
+
+- - Humanbiologie
+- - Hauswirtschaft / Ernährung
+- - Psychologie / Pädagogik
+- - Wirtschaft / Recht
+
+Soziales
+
+- - Geschichte und Politische Bildung
+- - Hauswirtschaft / Ernährung
+- - Psychologie / Pädagogik
+- - Wirtschaft / Recht
+- - Philosophie
+
+Gestaltung und Kunst
+
+- - Musikgeschichte
+- - Musiktheorie / Harmonielehre
+- - Instrument
+- - Gestalten
+- - Theater
+- c) Zusatzfächer
+- - Technisches Gestalten
+- - Religion / Ethik
 
 <sup>2</sup> Die Leistung der selbstständigen Arbeit im gewählten Berufsfeld (gemäss § 7 des Reglements über die Abschlussprüfungen an den Fachmittelschulen) wird in Form einer eigenen Fachnote benotet und bewertet. Diese Note wird im ersten Semester des dritten Ausbildungsjahres ins Semesterzeugnis eingetragen und für die Promotion berücksichtigt.
 
@@ -147,14 +174,19 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-245 mit Änderungen vom 18. Februar 2005 (GS 21-11) und vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75d).
+## Übergangsbestimmung zur Änderung vom 23. Februar 2012[^12]
+
+Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die vor dem Schuljahr 2012/2013 in die Fachmittelschule eingetreten sind, keine Anwendung.
+
+[^1]: GS 20-245 mit Änderungen vom 18. Februar 2005 (GS 21-11), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75d) und 23. Februar 2012 (GS 23-28).
 [^2]: Titel in der Fassung vom 11. September 2009.
 [^3]: Ingress in der Fassung vom 11. September 2009.
 [^4]: SRSZ 623.110.
 [^5]: Fassung vom 11. September 2009.
 [^6]: Abs. 3 in der Fassung vom 11. September 2009.
-[^7]: Fassung vom 11. September 2009.
+[^7]: Abs. 1 in der Fassung vom 23. Februar 2012 und Abs. 2 in der Fassung vom 11. September 2009.
 [^8]: Fassung vom 18. Februar 2005.
 [^9]: Abs. 4 und 5 in der Fassung vom 11. September 2009.
 [^10]: Abs. 1 in der Fassung vom 11. September 2009.
-[^11]: Abl 2002 1289. Inkrafttreten der Änderungen: vom 18. Februar 2005 am 1. August 2005 (Abl 2005 347) und vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200).
+[^11]: Abl 2002 1289. Inkrafttreten der Änderungen: vom 18. Februar 2005 am 1. August 2005 (Abl 2005 347), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 23. Februar 2012 am 1. August 2012 (Abl 2012 781).
+[^12]: Neu eingefügt am 23. Februar 2012.
