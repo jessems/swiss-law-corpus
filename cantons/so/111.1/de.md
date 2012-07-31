@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2012-03-11"
-source: "https://www.lexfind.ch/tolv/76272/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/76275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn (KV)
-Vom 8. Juni 1986 (Stand 11. März 2012)
+Vom 8. Juni 1986 (Stand 1. August 2012)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -103,7 +103,7 @@ Die Zensur ist untersagt.
 111.1
 Art. 13 Versammlungs- und Vereinigungsfreiheit
 1
-Jeder hat das Recht, sich mit anderen zu versammeln und zu Vereinigun gen zusammenzuschliessen oder Versammlungen und Vereinigungen fernzubleiben.
+Jeder hat das Recht, sich mit anderen zu versammeln und zu Vereinigungen zusammenzuschliessen oder Versammlungen und Vereinigungen fernzubleiben.
 2
 Versammlungen und Kundgebungen auf öffentlichem Grund dürfen nur
 eingeschränkt oder verboten werden, wenn eine ernste und unmittelbare
@@ -380,7 +380,7 @@ l)
 weitere Beschlüsse, welche die Gesetzgebung obligatorisch der
 Volksabstimmung unterstellt.
 2
-Bei der Vorlage eines Gesetzes oder Beschlusses kann der Kantonsrat neben der Abstimmung über das Ganze auch eine solche über einzelne Be stimmungen mit oder ohne Varianten beschliessen.
+Bei der Vorlage eines Gesetzes oder Beschlusses kann der Kantonsrat neben der Abstimmung über das Ganze auch eine solche über einzelne Bestimmungen mit oder ohne Varianten beschliessen.
 Art. 36 Fakultative Volksabstimmungen
 1
 Auf Begehren von 1500 Stimmberechtigten oder fünf Einwohnergemeinden werden der Volksabstimmung unterbreitet:
@@ -442,7 +442,7 @@ Gesetz genannt sein.
 3.1. Kantonsgebiet und Hauptort
 Art. 41 Kantonsgebiet
 1
-Der Kanton umfasst das Gebiet, das durch die historisch gegebenen Grenzen umschrieben und durch die Schweizerische Eidgenossenschaft gewährleistet ist.
+Der Kanton umfasst das Gebiet, das durch die historisch gegebenen Gren zen umschrieben und durch die Schweizerische Eidgenossenschaft gewährleistet ist.
 2
 Für Änderungen im Bestand des Kantonsgebietes ist eine Volksabstimmung erforderlich.
 3
@@ -456,6 +456,7 @@ haben ihren Sitz in Solothurn.
 
 3.2. Amteien, Bezirke, Wahlkreise
 Art. 43 Amteien, Bezirke, Wahlkreise
+1
 Das Kantonsgebiet gliedert sich in fünf Amteien; jede Amtei ist in zwei
 Bezirke eingeteilt:
 a)
@@ -471,8 +472,6 @@ Dorneck-Thierstein.
 2
 Die Amtei-Einteilung bildet die Grundlage für die Dezentralisierung von
 Verwaltung und Rechtsprechung. Vorbehalten bleibt Artikel 44 Absatz 1.*
-1
-
 9
 
 111.1
@@ -992,7 +991,7 @@ Art. 93 Katastrophen- und Kriegsvorsorge
 Kanton und Einwohnergemeinden treffen Massnahmen zum Schutze der
 Bevölkerung vor Katastrophen und kriegerischen Ereignissen.
 2
-Das Gesetz kann zu diesem Zweck dem Kantonsrat und dem Regierungs rat für beschränkte Zeit Befugnisse einräumen, die von den Zuständigkeitsvorschriften der Verfassung abweichen.
+Das Gesetz kann zu diesem Zweck dem Kantonsrat und dem Regierungsrat für beschränkte Zeit Befugnisse einräumen, die von den Zuständigkeitsvorschriften der Verfassung abweichen.
 
 6.2. Soziale Sicherheit
 Art. 94 Verwirklichung der Sozialziele
@@ -1085,8 +1084,7 @@ für beide Geschlechter gleich.
 Der Schulbesuch ist innerhalb der gesetzlich festgelegten Dauer obligatorisch.
 Art. 105 Öffentliche Schulen
 1
-Die Einwohnergemeinden errichten und führen die Volksschulen. Der
-Kanton beteiligt sich an den Kosten.
+Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den Kosten.*
 2
 Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
 3
@@ -1127,12 +1125,10 @@ andere Erschwernisse des Schulbesuches.
 Art. 110 Ausbildungsbeiträge
 1
 Der Kanton gewährt Ausbildungsbeiträge.
-Art. 111 Kindergärten
-1
-Die Einwohnergemeinden ermöglichen den unentgeltlichen Besuch des
-Kindergartens.
-2
-Sie beseitigen oder mindern standortbedingte Erschwernisse des Besuches.
+Art. 111*
+
+…
+
 Art. 112 Staatsbürgerliche Bildung
 1
 Der Kanton fördert die staatsbürgerliche Bildung.
@@ -1193,7 +1189,8 @@ günstige Verkehrsordnung.
 6.7. Wirtschaft
 Art. 121 Ziele der kantonalen Wirtschaftspolitik
 1
-Der Kanton strebt eine leistungsfähige Wirtschaft und einen höchstmöglichen Beschäftigungsgrad an, indem er günstige Rahmenbedingungen gewährleistet.
+Der Kanton strebt eine leistungsfähige Wirtschaft und einen höchstmöglichen Beschäftigungsgrad an, indem er günstige Rahmenbedingungen
+gewährleistet.
 2
 Er fördert eine strukturell und regional ausgewogene Entwicklung der
 Wirtschaft.
@@ -1443,7 +1440,7 @@ GS 60, 47.
 111.1
 Art. 147 Kriminalgericht
 1
-Der Kantonsrat wählt auf den 1. Januar 1988 ein Kriminalgericht, bestehend aus zwei Oberrichtern und drei ständigen Laienrichtern. Die erste
+Der Kantonsrat wählt auf den 1. Januar 1988 ein Kriminalgericht, beste hend aus zwei Oberrichtern und drei ständigen Laienrichtern. Die erste
 Amtsperiode endet 1993.
 2
 Bis zur Anpassung der gesetzlichen Bestimmungen regelt das Obergericht
@@ -1483,9 +1480,10 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 16. Mai 2004 am 8. März 2005 (SR), 14. März 2005 (NR);
 28. November 2004 am 5. Oktober 2005 (SR), 6. Oktober 2004 (NR);
 25. September 2005 am 9. Juni 2006 (SR), 12. Juni 2006 (NR);
-30. November 2008 am ...;
+30. November 2008 am 4. März 2013 (SR), 11. März 2013 (NR);
 26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR);
-11. März 2012 am ...
+11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
+23. September 2012 am ...
 
 28
 
@@ -1830,10 +1828,14 @@ Art. 74
 
 26.09.2010
 26.09.2010
+26.09.2010
+26.09.2010
 11.03.2012
 
 01.01.2011
 01.01.2011
+01.08.2012
+01.08.2012
 11.03.2012
 
 Art. 74 Abs. 1,
@@ -1874,6 +1876,8 @@ Art. 90 Abs. 1,
 b)
 Art. 90 Abs. 2
 Art. 90 Abs. 3
+Art. 105 Abs. 1
+Art. 111
 Art. 121 Abs. 5
 
 30
@@ -1957,8 +1961,12 @@ aufgehoben
 
 geändert
 geändert
+geändert
+aufgehoben
 eingefügt
 
+GS 105, 196
+GS 105, 196
 GS 2012, 15
 
 -
@@ -2249,6 +2257,8 @@ Art. 90 Abs. 3
 Art. 91 Abs. 1,
 e)
 Art. 91bis
+Art. 105 Abs. 1
+Art. 111
 Art. 121 Abs. 5
 Art. 127
 Art. 133 Abs. 1
@@ -2417,6 +2427,8 @@ aufgehoben
 -
 
 28.11.2004
+26.09.2010
+26.09.2010
 11.03.2012
 04.12.1994
 12.06.1994
@@ -2424,6 +2436,8 @@ aufgehoben
 04.12.1994
 
 01.08.2005
+01.08.2012
+01.08.2012
 11.03.2012
 16.12.1994
 12.05.1995
@@ -2431,11 +2445,15 @@ aufgehoben
 14.03.1996
 
 eingefügt
+geändert
+aufgehoben
 eingefügt
 aufgehoben
 geändert
 geändert
 eingefügt
 
+GS 105, 196
+GS 105, 196
 GS 2012, 15
 -
