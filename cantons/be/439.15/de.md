@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15"
 title: "Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/113036/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/113039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20914"
 format: "pdf"
 ---
@@ -74,6 +74,7 @@ die Beiträge an Unterrichtskosten sowie deren Berechnung und Erhebung zu verein
 3 Zwei Vereinbarungskantone können Bestimmungen erlassen, die von denen dieser Vereinbarung
 
 abweichen.
+
 4 Anhang I enthält eine vollständige Liste der Einrichtungen, bei denen diese Vereinbarung zur
 
 Anwendung kommt.
@@ -221,9 +222,9 @@ Die Rechnungen werden zwei Mal pro Jahr, spätestens am 30. November und am 31. 
 Bildungseinrichtungen oder von den zuständigen Stellen der Vereinbarungskantone ausgestellt. Die
 Rechnungen sind innerhalb von 30 Tagen zu begleichen.
 Art. 12
+
 Kündigung
 Diese Vereinbarung kann mit einer Kündigungsfrist von einem Jahr jeweils auf den 31. Juli gekündigt
-
 werden.
 Art. 13
 Eingegangene Verpflichtungen
@@ -263,10 +264,19 @@ Bern, 6. Mai 2009
 Im Namen des Regierungsrates
 Die Präsidentin: Barbara Egger-Jenzer
 Der Staatsschreiber: Kurt Nuspliger
-Anhang I
-
-Anhang II
+Anhang I und II
+Die Anhänge I und II zur Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg vom 6. Mai
+2009 über die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung), inkl. der Änderungen vom 24.
+Mai 2012, werden nur in Form eines Verweises publiziert. [Fassung vom 24. 5. 2012]
+Sie können bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
 
 Anhang III
 6.5.2009 RRB
 BAG 09–52, in Kraft am 1. 8. 2009
+Änderungen
+24.5.2012 RRB
+BAG 12–49, in Kraft am 1. 8. 2012
