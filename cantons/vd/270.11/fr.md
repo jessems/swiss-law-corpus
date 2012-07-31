@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "270.11"
 title: "CODE de procédure civile"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128754/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/128761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22911"
 format: "pdf"
 ---
 
-entrée en vigueur le 01.09.1971 - Etat au 01.01.2012 (en vigueur)
+entrée en vigueur le 01.09.1971 - Etat au 01.08.2012 (en vigueur)
 
 CODE
 de procédure civile
@@ -125,7 +125,7 @@ interdire. L'article 85 de la loi fédérale sur le droit international privé A
 Les dénonciations doivent être faites par écrit et indiquer le motif légal d'interdiction sur lequel elles sont fondées.
 
 Art. 380
-Enquête{13} 25, 33
+Enquête 13, 25, 33, 34
 1
 Le juge de paix procède, avec l'assistance du greffier, à une enquête afin de préciser et de vérifier les faits qui peuvent
 provoquer l'interdiction. A ce titre, il recueille toutes les preuves utiles.
@@ -136,7 +136,7 @@ toute personne dont le témoignage lui paraît utile. Les dépositions sont rés
 qu'elles ont d'utile à retenir.
 3
 
-Le juge de paix sollicite le préavis de la municipalité du domicile du dénoncé.
+…
 
 3bis
 
@@ -179,14 +179,7 @@ public et tout intéressé peuvent recourir au Tribunal cantonal selon les forme
 
 Le recours n'est pas suspensif. Toutefois, sur réquisition motivée du recourant, le président du Tribunal cantonal peut
 ordonner qu'il soit sursis à l'exécution de la décision attaquée.
-Art. 381
-Préavis du Ministère public 25
-1
-L'enquête faite par le juge de paix est communiquée au Ministère public, qui peut requérir qu'elle soit complétée.
-2
-
-Le Ministère public donne son préavis sur la décision à prendre.
-
+Art. 381 25, 34 …
 Art. 382
 Procédure devant la justice de paix 12, 25
 1
@@ -860,7 +853,7 @@ Tableau des modifications ( CPC )
 270.11
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.08.2012
 
 Code de procédure civile (CPC)
 du 14.12.1966
@@ -3767,14 +3760,43 @@ Actes liés
 Art.
 380
 
+270.11-34
+
 Alinéa(s)
 3bis
 
 En vigueur le
 
+modif. en
+
 Etat
 Introduction
 
+(RA/FAO 22.05.2012)
+
+historique
+
+ev le 01.08.2012
+
+(RA/FAO 21.08.2012)
+
+bloc le 08.05.2012
+Actes liés
+
+Art.
+380
+381
+
+Alinéa(s)
+3
+
+En vigueur le
+
+Etat
+Abrogation
+Abrogation
+
+historique
 historique
 
 Tableau des commentaires (CPC)
