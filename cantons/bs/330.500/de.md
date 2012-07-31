@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.500"
 title: "Regierungsratsbeschluss betreffend die Spitalliste für den Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/11058/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/11063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Spitalliste Basel-Stadt: RRB
 Regierungsratsbeschluss betreffend die Spitalliste für den
 Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation,
 Psychiatrie) per 1. Januar 2012
-Vom 27. September 2010 (Stand 1. Januar 2012)
+Vom 27. September 2011 (Stand 1. Januar 2012)
 Für den Text des RRB und die Spitalliste siehe Anhang.
 
 1
@@ -25,8 +25,9 @@ Für den Text des RRB und die Spitalliste siehe Anhang.
 
 Spitalliste Basel-Stadt: RRB
 
-Regierungsratsbeschluss betreffend die Spitalliste für den Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
-Vom 27. September 2010 (Stand 1. Januar 2012)
+Regierungsratsbeschluss betreffend Spitalliste des Kantons
+Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
+Vom 27. September 2011 (Stand 1. August 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 39 des Bundesgesetzes über die Krankenversicherung
 (KVG) vom 18. März 1994 1), § 2 des Spitalgesetzes vom 26. März 1981 2),
@@ -437,17 +438,27 @@ Rechtsträger
 
 Leistungsauftrag
 gemäss Art. 39
-Abs. 1 Bst.e KVG
+)
+Abs. 1 Bst.e KVG 7
 
 öffentlich
 
 - Muskuloskelettale
 Rehabilitation
 - Internistisch-onkologische Rehabilitation
+- Kardiovaskuläre
+Rehabilitation (Personen im AHVAlter)
+- Pulmonale Rehabilitation (Personen im
+AHV-Alter)
+
+7)
 
 10
 
 Bemerkungen
+
+Spalte Leistungsauftrag ergänzt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8.
+2012, publiziert am 25. 8. 2012).
 
 330.500
 
@@ -588,6 +599,28 @@ Rehabilitation
 
 Bemerkungen
 
+Institution
+
+Hôpital du Jura, 2800 Delémont 8)
+Rechtsträger
+
+Leistungsauftrag
+gemäss Art. 39
+Abs. 1 Bst.e KVG
+
+privat
+
+- Muskuloskelettale
+Rehabilitation
+- Neurologische Rehabilitation
+- Frührehabilitation
+
+8)
+
+Bemerkungen
+
+Beigefügt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert am 25.
+8. 2012).
 13
 
 330.500
@@ -601,7 +634,7 @@ Rechtsträger
 
 Leistungsauftrag
 gemäss Art. 39
-Abs. 1 Bst.e KVG 7)
+Abs. 1 Bst.e KVG 9)
 
 öffentlich
 
@@ -635,11 +668,11 @@ Verhaltensstörungen
 infolge Abhängigkeiten
 - Alterspsychiatrie
 
-7)
-
-14
+9)
 
 Für die detaillierten Leistungsaufträge siehe Anhang 2.
+
+14
 
 Bemerkungen
 
@@ -792,7 +825,7 @@ Diagnose 3
 Behandlung C
 Leistungskatalog
 
-Alle behandelten Fälle einer Institution werden auf Grund von Behandlungen und Diagnosen 8) einer Leistungsgruppe zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsgruppen vergeben. Eine
+Alle behandelten Fälle einer Institution werden auf Grund von Behandlungen und Diagnosen 10) einer Leistungsgruppe zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsgruppen vergeben. Eine
 zusammengefasste Liste mit den auf Leistungsgruppenbasis erteilten Leistungsaufträgen pro Institution befindet sich im Anhang 1 zur Spitalliste. In
 der Spitalliste selbst sind der Übersichtlichkeit wegen nur die Leistungsbereiche aufgeführt, in welchen die Spitäler bestimmte Leistungen (Leistungsgruppen) erbringen dürfen.
 An alle Leistungsgruppen sind bestimmte Auflagen bezüglich Facharzttitel,
@@ -813,13 +846,12 @@ und keinen Notfalldienst erfordern.
 Zusätzlich können die Institutionen Leistungsaufträge für 5 Querschnittsbereiche erhalten:
 - Kindermedizin
 
-8)
+10)
 
 18
 
-Der detaillierte Leistungskatalog mit allen Diagnosen- und Behandlungscodes
-kann beim Gesundheitsdepartement, Bereich Gesundheitsversorgung, oder unter
-www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
+Der detaillierte Leistungskatalog mit allen Diagnosen- und Behandlungscodes kann beim Gesundheitsdepartement, Bereich Gesundheitsversorgung, oder
+unter www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
 
 Spitalliste Basel-Stadt: RRB
 
@@ -874,7 +906,7 @@ Leistungsbereiche:
 - Allgemeine pädiatrische Rehabilitation
 Zu jedem der obengenannten Leistungsbereiche kann der Zusatz „Frührehabilitation“ vergeben werden. Er wird an spezialisierte Einrichtungen
 vergeben und umfasst die zweite, weniger intensive Phase einer Akutbehandlung.
-Alle behandelten Fälle einer Institution werden auf Grund von den Behandlungen (CHOP-Codes) 9) einem Leistungsbereiche zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsbereiche vergeben.
+Alle behandelten Fälle einer Institution werden auf Grund von den Behandlungen (CHOP-Codes) 11) einem Leistungsbereiche zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsbereiche vergeben.
 Für jeden Leistungsbereich wurden umfangreiche qualitative Vorgaben
 definiert. Sie umfassen generelle Anforderungen bezüglich Behandlungen,
 Infrastruktur, Struktur- und Prozessqualität und Personal. Pro Leistungsbereich gelten zusätzlich spezifische Auflagen in Bezug auf die Personaldotation, Therapieangebot, Diagnostik und Infrastruktur. Die Auflagen pro
@@ -899,7 +931,7 @@ An alle Leistungsgruppen sind bestimmte Auflagen bezüglich Facharzttitel,
 Infrastruktur, Notfallbereitschaft und zeitliche Verfügbarkeit der Fachärzte
 geknüpft. Sie können öffentlich eingesehen werden, sind aber in den Leistungsvereinbarungen mit den Institutionen geregelt. Die detaillierten Leis-
 
-9
+11
 
 ) Der detaillierte Leistungskatalog mit allen Behandlungscodes kann beim Gesundheitsdepartement,
 Bereich
@@ -928,13 +960,13 @@ Anhang 1
 
 330.500
 
-Anhang 1 zum Regierungsratsbeschluss betreffend die Spitalliste für den Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
-Anhang I zur Spitalliste des Kantons Basel-Stadt per 1. Januar 2012
-wird hier nicht publiziert.
-Der detaillierte Leistungskatalog mit allen Behandlungscodes kann
-beim Gesundheitsdepartement, Bereich Gesundheitsversorgung, oder
-unter www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist
-nicht integrierter Bestandteil der Spitalliste.
+Anhang 1 zum Regierungsratsbeschluss betreffend Spitalliste
+des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
+Anhang I zur Spitalliste des Kantons Basel-Stadt per 1. Januar 2012 wird
+hier nicht publiziert.
+Der detaillierte Leistungskatalog mit allen Behandlungscodes kann beim
+Gesundheitsdepartement, Bereich Gesundheitsversorgung, oder unter
+www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
 
 1
 
@@ -950,7 +982,8 @@ Anhang 2
 
 330.500
 
-Anhang 2 zum Regierungsratsbeschluss betreffend die Spitalliste für den Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
+Anhang 2 zum Regierungsratsbeschluss betreffend Spitalliste
+des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
 
 Leistungsaufträge an die einzelnen Spitäler
 Der folgende Text ist Teil der Verfügung des Regierungsrates und ergänzt
@@ -3430,10 +3463,12 @@ Grundversorgung Neugeborene
 
 Bemerkungen
 
-11. Bürgerspital Basel, Rehe Chrischona, 4126 Bettingen
+11. Bürgerspital Basel, Reha Chrischona, 4126 Bettingen 10)
 Rehabilitation
 Muskuloskelettale Rehabilitation
 Internistisch-onkologische Rehabilitation
+Kardiovaskuläre Rehabilitation (Personen im AHV-Alter)
+Pulmonale Rehabilitation (Personen im AHV-Alter)
 
 12. REHAB Basel, Zentrum für Querschnittgelähmte und
 Hirnverletzte, 4055 Basel
@@ -3442,7 +3477,12 @@ Neurologische Rehabilitation
 Rehabilitation und Behandlung Querschnittgelähmter
 Frührehabilitation
 
+10)
+
 34
+
+Ziff. 11 ergänzt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert
+am 25. 8. 2012).
 
 Spitalliste Basel-Stadt: RRB
 
@@ -3468,6 +3508,22 @@ Neurologische Rehabilitation
 Rehabilitation
 Muskuloskelettale Rehabilitation
 
+16a. Hôpital du Jura, 2800 Delémont 11)
+Rehabilitation
+Muskuloskelettale Rehabilitation
+Neurologische Rehabilitation
+Frührehabilitation
+
+11)
+
+Ziff. 16a eingefügt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert
+am 25. 8. 2012).
+35
+
+330.500 Anhang 2
+
+Spitäler / Sanitätsdienst
+
 17. Universitäre Psychiatrische Klinken Basel, 4012 Basel
 Psychiatrie
 Leistungsbereich
@@ -3476,6 +3532,8 @@ Spezialangebote
 
 Spezialangebote
 Spezialangebote
+
+36
 
 Leistungsgruppe
 Grundversorgung mit
@@ -3486,9 +3544,8 @@ Elektro-Krampf-Therapie (EKT)
 
 Bemerkungen
 
-35
+Spitalliste Basel-Stadt: RRB
 
-330.500 Anhang 2
 Spezialangebote
 Spezialangebote
 
@@ -3508,7 +3565,9 @@ Allgemeine Kinderpsychiatrie
 Allgemeine Jugendpsychiatrie
 Forensik
 
-Spitäler / Sanitätsdienst
+Anhang 2
+
+330.500
 
 Psychiatrische Rehabilitation
 Krisenintervention
@@ -3545,8 +3604,6 @@ Spezialangebote
 Spezialangebote
 Spezialangebote
 
-36
-
 Leistungsgruppe
 Stationäre Psychotherapie inkl. somatopsychischer Behandlungen
 Schwere Essstörungen
@@ -3554,16 +3611,17 @@ Mutter-Kind-Hospitalisation
 
 Bemerkungen
 
-Spitalliste Basel-Stadt: RRB
+37
 
+330.500 Anhang 2
 Spezialangebote
 Psychische und Verhaltensstörungen infolge Abhängigkeiten
 Psychische und Verhaltensstörungen infolge Abhängigkeiten
 Alterspsychiatrie
 
-Anhang 2
+38
 
-330.500
+Spitäler / Sanitätsdienst
 
 Psychiatrische Rehabilitation
 Entwöhnungstherapie
@@ -3571,5 +3629,3 @@ Entwöhnungstherapie
 Verhaltenssüchte
 
 Spezialisierte Langzeitbehandlung
-
-37
