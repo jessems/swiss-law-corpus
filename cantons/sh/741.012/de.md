@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "741.012"
 title: "Verordnung über die Gebühren im Strassenverkehr"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/73943/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/73944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14634"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ vom 27. Mai 1997
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 9 Abs. 2 des Gesetzes über die Strassenverkehrssteuern vom 17. Juni 1968,
 verordnet:
-§ 1
+§1
 Die Gebühren im Strassenverkehr werden wie folgt festgesetzt:
 
-A. Lernfahrausweise 8)
+A. Lernfahrausweise
 1.
 2.
 3.
@@ -32,24 +32,29 @@ Duplikat
 Verlängerung
 Lernfahrausweisänderung
 
-Fr.
-65
-30
-20
-30
-
-B. Führerausweise 8)
+B. Führerausweise
 1.
 2.
 3.
 4.
 5.
 
+8)
+
+Fr.
+65
+30
+20
+30
+
+8)
+
 Führerausweis im Kreditkartenformat
 Fahrlehrerzulassung
 Umschreibung eines ausländischen Führerausweises,
 Prüfung des Gesuches
-Internationaler Führerausweis 13)
+13)
+Internationaler Führerausweis
 Führerausweisänderung
 
 Fr.
@@ -62,6 +67,9 @@ Fr.
 Amtsblatt 1997, S. 738
 Schaffhauser Rechtsbuch 1997
 
+1/2013
+C
+
 1
 
 741.012
@@ -72,6 +80,7 @@ C. Fahrzeugausweise
 1.
 2.
 3.
+
 4.
 5.
 6.
@@ -83,35 +92,46 @@ C. Fahrzeugausweise
 12.
 13.
 
-13)
+15)
 
 Fahrzeugausweis
-Duplikat 6)
-Ersatz
-Namensänderung
+6)
+Duplikat
+Ersatz (z. B. Versicherungswechsel, Eintrag und
+Löschung von Auflagen / Codes, Änderung von
+Farbe, Anhängelast, Platzzahl, Hubraum, usw.)
+15)
+ohne Adressänderung
+15)
+Namensänderung, Änderung der Nationalität
+15)
 Verlängerung befristeter Fahrzeugausweise
 Mofa-Fahrzeugausweis
 Duplikat, Ersatz Mofa-Fahrzeugausweis
-Ausweis für Ersatzfahrzeug (bis 30 Tage) 13)
+15)
+Ausweis für Ersatzfahrzeug (bis 30 Tage)
 Generelle Ersatzfahrzeug-Bewilligung für 1 Jahr
-Tagesausweis (ohne Versicherung) 13)
-13)
+15)
+Tagesausweis (ohne Versicherung)
+15)
 Ausweis für Ersatzschilder (Schilderverlust)
 Depotgebühr für Tages- oder Ersatzschilder
-... 14)
+14)
+...
 
 Fr.
-40
+45
+30
+
+30
+30
 30
 20
 20
-20
-20
-20
-40
+45
 160
-40
-40
+45
+45
 50 - 300
 
 D. Bewilligungen / Bestätigungen
@@ -125,33 +145,47 @@ D. Bewilligungen / Bestätigungen
 8.
 9.
 
+2
+
 Fr.
-Bewilligung für Führerprüfungen in einem anderen Kanton
+Bewilligung für Führerprüfungen in einem anderen
+Kanton
 20
 Prüfungsbestätigung
 20
-Gefährliche Ladung, Bescheinigung der besonderen Zulassung
+Gefährliche Ladung, Bescheinigung der besonderen
+Zulassung
 20
-Verlängerung der Bescheinigung für besondere Zulassung
+Verlängerung der Bescheinigung für besondere
+Zulassung
 20
 Wochenaufenthalterbewilligung für Ausländer
 50
-Bewilligung für befristete Weiterverwendung von ausserkantonalen Kontrollschildern
+Bewilligung für befristete Weiterverwendung von
+ausserkantonalen Kontrollschildern
 20
 Ausbildnerbewilligung (Lastwagenführer-Lehrling)
 20
-Ausbildungsbescheinigung Grenzverkehr 9)
+9)
+Ausbildungsbescheinigung Grenzverkehr
 20
 Übrige Bewilligungen / Bestätigungen
-je nach Aufwand 8)
-10 -100
+8)
+10 - 100
+je nach Aufwand
+
+Schaffhauser Rechtsbuch 1997
+
+741.012
+
+Verordnung Gebühren im Strassenverkehr
 
 E. Kontrollschilder / Vignetten
+15)
+
 1.
 2.
 3.
-
-2
 
 Kontrollschilder
 Verkehrsgebühr Motorfahrräder (inklusive Vignette)
@@ -159,111 +193,94 @@ Verkehrsgebühr Motorfahrräder (inklusive Vignette)
 Ersatz Mofa-Vignette
 
 Fr.
-5 - 40
+5 - 50
 20
 10
 
-Schaffhauser Rechtsbuch 1997
-
-Verordnung Gebühren im Strassenverkehr
-
-741.012
-
 F. Verschiedene Gebühren
 Fr.
-1. Entzugsverfügung (Fahrzeugausweis und Kontrollschilder) 50
-2. Auftrag für Schildereinzug an Polizei 8)
-100
+Entzugsverfügung (Fahrzeugausweis und Kontroll50 - 100
+15)
+schilder)
+15)
+2. Auftrag für Schildereinzug an Polizei
+100 - 150
 3. Adressänderung nach Aufforderung
 20
 4. Rückerstattungen, Bearbeitungsgebühr
 10
-5. Deponierung und Wiederbezug von Kontrollschildern
 20
-5a. Verlängerung der Deponierungsdauer von Kontrollschildern um 12 Monate 10)
+5. Deponierung und Wiederbezug von Kontrollschildern
+5a. Verlängerung der Deponierungsdauer von Kontroll10)
 30
+schildern um 12 Monate
 6. Mahngebühr / Verspätungszuschlag
 10
 7. Versicherungswechsel
 20
-8. Abtretung des Kontrollschildes an einen anderen Halter
+8. Abtretung des Kontrollschildes an einen anderen
 150
+Halter
+16)
+10 - 30
+9. Bearbeitungsgebühr ärztlicher Kontrolluntersuch
+16)
+200
+10. Kontrolle des Verkehrskundeunterrichts
+11. Kontrolle der praktischen Motorrad-Grund16)
+200
+schulung
+12. Kontrolle der Fahrschulen, zusätzliche Kontrol16)
+pro Stunde120
+len nach Aufwand
+1.
 
-G. 7)
-H. Führerprüfungen 8)
+G. …
+
+7)
+
+H. Führerprüfungen
 
 1.
 2.
 3.
 4.
 5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
+
+8)
+
+15)
 
 Kategorie A
+15)
 Kategorie A1
+15)
 Kategorie B / BE
+15)
 Kategorie B1
+15)
 Kategorie C / CE
-Kategorie C1 / C1E 11)
-Kategorie D 11)
-Kategorie D1 / D1E 11)
-Kategorie F
-Kategorie G
-Trolleybus (inkl. Theorie)
-Motorfahrrad
-Besondere Führerprüfung
+
+Schaffhauser Rechtsbuch 1997
 
 Verkehrs- technische Fahren
-theorie
 Theorie
+Theorie
+in Gruppen in Gruppen
 Fr.
 Fr.
 Fr.
-25
+30
 80
-25
+30
 80
-25
-25
-120
-25
-25
-120
-25
-25
-180
-25
-25
-150
-25
-240
-25
-150
-25
-25
-120
-25
-240
-25
-nach Aufwand
-pro Stunde 120
-
-14. 12)
-15. Bei unentschuldigtem Nichterscheinen oder verspäteter
-Abmeldung ist die volle Prüfungsgebühr zu entrichten
-(Ausbleibegebühr). Eine Abmeldung oder Verschiebung
-gilt als rechtzeitig, wenn sie mindestens drei Arbeitstage
-vor dem festgelegten Termin beim Strassenverkehrs- und
-Schifffahrtsamt vorliegt. Wenn der Termin anderweitig verwendet werden kann, wird auf die Erhebung der Gebühr
-ganz oder teilweise verzichtet. 13)
-Schaffhauser Rechtsbuch 1997
+30
+30 120
+30
+30 120
+30
+30 180
+1/2013
 
 3
 
@@ -271,15 +288,6 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung Gebühren im Strassenverkehr
 
-I. Fahrzeugprüfungen
-Typengenehmigte
-Fahrzeuge
-
-1.
-2.
-3.
-4.
-5.
 6.
 7.
 8.
@@ -289,118 +297,141 @@ Fahrzeuge
 12.
 13.
 
-Personenwagen
-Lieferwagen
-Kleinbus
-Lastwagen 11)
-Gesellschaftswagen11)
-Gelenkmotorwagen11)
-Sattelschlepper (bis 3,5 t)
-Sattelschlepper (über 3,5 t) 11)
-Gewerblicher Motoreinachser2)
-Gewerblicher Traktor2)
-Gewerblicher Motorkarren2)
-Leichter Motorwagen (Wohnmobil)
-Schwerer Motorwagen (Wohnmobil)11)
-14. Arbeitskarren (bis 3,5 t)
-11)
-15. Arbeitskarren (über 3,5 t)
-16. Arbeitsmaschine (bis 3,5 t)
-17. Arbeitsmaschine (über 3,5 t)11)
-18. Landwirtschaftlicher Arbeitskarren
-(bis 3,5 t) 11)
-18a. Landwirtschaftlicher Arbeitskarren
-(über 3,5 t) 10)
-19. Landwirtschaftlicher Motorkarren
-(ausgenommen Lastwagen) 11)
-20. Landwirtschaftlicher Traktor
-(Form. 13.20A)11)
-20a. Landwirtschaftlicher Traktor
-periodische Fahrzeugprüfung 10)
-21. Landwirtschaftlicher Motoreinachser
-mit Anhänger2)
-22. Landwirtschaftliche Ausnahmefahrzeuge11)
-23. Motorfahrrad2)
+15)
+
+30
+Kategorie C1 / C1E
+15)
+Kategorie D
+15)
+Kategorie D1 / D1E
+15)
+30
+Kategorie F
+15)
+30
+Kategorie G
+Trolleybus (inkl. Theorie)
+15)
+30
+Motorfahrrad
+Besondere Führerprüfung / Einzeltheorie15)
+prüfung nach Aufwand
+
+30
+30
+30
+30
+-
+
+150
+240
+150
+120
+240
+-
+
+pro Stunde 120
+12)
+14.
+15. Bei unentschuldigtem Nichterscheinen oder verspäteter Abmeldung ist die volle Prüfungsgebühr zu entrichten (Ausbleibegebühr). Eine Abmeldung oder Verschiebung gilt als
+rechtzeitig, wenn sie mindestens drei Arbeitstage vor dem
+festgelegten Termin beim Strassenverkehrs- und Schifffahrtsamt vorliegt. Wenn der Termin anderweitig verwendet
+werden kann, wird auf die Erhebung der Gebühr ganz oder
+13)
+teilweise verzichtet.
+
+I. Fahrzeugprüfungen
+Typengenehmigte
+Fahrzeuge
+
+1.
+1a.
+
+2.
+3.
+4.
+5.
+6.
+7.
+8.
 
 4
 
+15)
+
+Personenwagen
+Personenwagen mit EUÜbereinstimmungsbescheinigung
+(COC), wenn die erste Inverkehrsetzung vor weniger als drei Monaten erfolgt ist und das Importdatum weniger
+16)
+als ein Jahr zurück liegt.
+15)
+Lieferwagen
+15)
+Kleinbus
+11)
+Lastwagen
+11)
+Gesellschaftswagen
+11)
+Gelenkmotorwagen
+15)
+Sattelschlepper (bis 3,5 t)
+11)
+Sattelschlepper (über 3,5 t)
+
 Fr.
 60
-60
-60
-135
-135
-135
-60
-135
-40
-40
-40
-60
-135
 
 Nicht
 typengenehmigte
 Fahrzeuge
 (13.20 A)
 Fr.
-90
-90
-90
-180
-180
-180
-90
-180
-80
-80
-80
-90
-180
+120
 
 60
-90
+60
+135
+135
+135
 60
 135
 
 90
-150
-90
-180
-
-60
-
-90
-
-90
-
 120
-
-40
-
-80
-
-60
-
-80
-
-40
-
--
-
-40
-90
-30
-
-80
-150
--
+120
+180
+180
+180
+120
+180
 
 Schaffhauser Rechtsbuch 1997
 
 741.012
 
 Verordnung Gebühren im Strassenverkehr
+
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+18a
+.
+19.
+20.
+20a
+.
+21.
+22.
+23.
 24.
 25.
 26.
@@ -414,29 +445,85 @@ Verordnung Gebühren im Strassenverkehr
 34.
 35.
 36.
-37.
-38.
-39.
-40.
-41.
-42.
 
+2)
+
+40
+Gewerblicher Motoreinachser
+2)
+40
+Gewerblicher Traktor
+2)
+40
+Gewerblicher Motorkarren
+15)
+60
+Leichter Motorwagen (Wohnmobil)
+11)
+135
+Schwerer Motorwagen (Wohnmobil)
+15)
+60
+Arbeitskarren (bis 3,5 t)
+11)
+90
+Arbeitskarren (über 3,5 t)
+15)
+60
+Arbeitsmaschine (bis 3,5 t)
+11)
+135
+Arbeitsmaschine (über 3,5 t)
+Landwirtschaftlicher Arbeitskarren
+15)
+(bis 3,5 t)
+60
+Landwirtschaftlicher Arbeitskarren
+10)
+(über 3,5 t)
+90
+Landwirtschaftlicher Motorkarren
+11)
+40
+(ausgenommen Lastwagen)
+Landwirtschaftlicher Traktor
+11)
+60
+(Form. 13.20A)
+Landwirtschaftlicher Traktor
+10)
+periodische Fahrzeugprüfung
+40
+Landwirtschaftlicher Motoreinachser
+2)
+40
+mit Anhänger
+90
+Landwirtschaftliche Ausnahmefahr11)
+zeuge
+2)
+Motorfahrrad
+30
 Motorfahrrad (Gruppenprüfung, inkl.
 Fahrzeugausweis)
 10
 2)
-40
 Kleinmotorrad
-Motorrad2)
-40
-Motorrad mit Seitenwagen2)
 40
 2)
+40
+Motorrad
+2)
+40
+Motorrad mit Seitenwagen
+2)
+40
 Dreirad
+8)
 40
-Arbeitsanhänger (bis 3,5 t) 8)
-40
-Arbeitsanhänger (über 3,5 t) 8)
+Arbeitsanhänger (bis 3,5 t)
+8)
+Arbeitsanhänger (über 3,5 t)
 90
 Sportgerätanhänger
 40
@@ -444,76 +531,106 @@ Wohnanhänger
 40
 Sachentransportanhänger (bis 3,5 t)
 40
-Sachentransportanhänger (über 3,5 t)2)
+2)
 90
+Sachentransportanhänger (über 3,5 t)
 Sattelanhänger an Schlepper (bis 3,5 t)
 40
 2)
 90
 Sattelanhänger an Schlepper (über 3,5 t)
-2)
-Personentransportanhänger
-90
-Anhänger an Motorräder2)
-40
-Übrige Anhänger (bis 3,5 t)
-40
-Übrige Anhänger (über 3,5 t)2)
-90
-Landwirtschaftliche Anhänger11)
-90
-Zuschlag für Fahrzeugprüfungen ausserhalb der
-normalen Arbeitzeit3)
-
-80
-80
-80
-80
-60
-120
-60
-60
-60
-120
-60
-120
-120
-80
-60
-120
-120
-20 bis 60
-
-K. Periodische Teil-, Nach- und besondere Prüfungen von
-Fahrzeugen
-1. Prüfung der Anhängevorrichtung an leichten Motorwa8)
-gen
-2. Berechnung der international zulässigen Gewichte für
-schwere Motorfahrzeuge sowie der Gewichte für Sondertransporte
-3. Besondere Fahrzeugprüfung (z. B. Rauch-, Abgas-,
-Lärmmessung oder Expertise) nach Aufwand pro Std.
-
-Fr.
-30
-
-30
-120
-
-4. Für periodische Fahrzeugprüfungen werden die ordentlichen Ansätze für typengenehmigte Fahrzeuge erhoben.
-5. Für Teilprüfungen, die keine Änderung der Fahrzeugart
-zur Folge haben (z. B. Motorwechsel, Sitzplatzänderungen, Gewichtsänderungen, Fahrgestell-, Radstand- und
-Spurenänderungen, Fahrschuleinrichtungen usw.), wird
-die Hälfte der ordentlichen Prüfungsgebühren erhoben.
 
 Schaffhauser Rechtsbuch 1997
+
+80
+80
+80
+120
+180
+120
+150
+120
+180
+120
+120
+80
+80
+80
+150
+80
+80
+80
+80
+60
+120
+60
+60
+60
+120
+60
+120
+
+1/2013
 
 5
 
 741.012
 
 Verordnung Gebühren im Strassenverkehr
-6. Für Teilprüfungen, die eine Änderung der Fahrzeugart
-zur Folge haben, werden die ordentlichen Prüfungsgebühren erhoben.
+
+37.
+38.
+39.
+40.
+41.
+42.
+
+2)
+
+90
+Personentransportanhänger
+2)
+40
+Anhänger an Motorräder
+Übrige Anhänger (bis 3,5 t)
+40
+2)
+90
+Übrige Anhänger (über 3,5 t)
+11)
+90
+Landwirtschaftliche Anhänger
+Zuschlag für Fahrzeugprüfungen ausserhalb der
+3)
+normalen Arbeitzeit
+
+120
+80
+60
+120
+120
+20 - 60
+
+K. Periodische Teil-, Nach- und besondere Prüfungen von
+Fahrzeugen
+Fr.
+30
+1. Prüfung der Anhängevorrichtung an leichten Motorwa8)
+gen
+2. Berechnung der zulässigen Gewichte für schwere Motor15)
+30
+fahrzeuge sowie der Gewichte für Sondertransporte
+3. Besondere Fahrzeugprüfung (z. B. Rauch-, Abgas-,
+Lärmmessung oder Expertise) sowie technisch administrative Prüfung von Unterlagen oder Abklärung nach Auf15)
+pro Stunde 150
+wand
+4. Für periodische Fahrzeugprüfungen werden die ordentlichen Ansätze für typengenehmigte Fahrzeuge erhoben.
+5. Für Teilprüfungen und Prüfungen von technischen Änderungen (z. B. Felgen, Bremsen, Motorwechsel, Sitzplatzänderungen, Gewichtsänderungen, Fahrgestell-,
+Radstand- und Spurenänderungen, Fahrschuleinrichtungen usw.), werden die ordentlichen Prüfungsgebühren
+15)
+erhoben.
+17)
+6. …
 7. Für die Nachprüfungen von beanstandeten Fahrzeugen
 wird die Gebühr entsprechend dem Zeitaufwand erhoben, höchstens jedoch die Gebühr für die ordentliche
 Einzelprüfung.
@@ -522,34 +639,44 @@ Abmeldung ist die volle Prüfungsgebühr zu entrichten
 (Ausbleibegebühr). Eine Abmeldung oder Verschiebung
 gilt als rechtzeitig, wenn sie mindestens drei Arbeitstage
 vor dem festgelegten Termin beim Strassenverkehrsund Schifffahrtsamt vorliegt. Wenn der Termin anderweitig verwendet werden kann, wird auf die Erhebung der
-Gebühr ganz oder teilweise verzichtet. 13)
-
-L. Sonderbewilligungen (Ausnahmefahrzeuge /
-Ausnahmetransporte)
-1.
-
 13)
+Gebühr ganz oder teilweise verzichtet.
+
+6
+
+Schaffhauser Rechtsbuch 1997
+
+741.012
+
+Verordnung Gebühren im Strassenverkehr
+
+L. Sonderbewilligungen (Ausnahmefahrzeuge / Ausnahmetransporte)
+1.
 
 2.
 3.
 4.
 5.
 
+13)
+
 Fr.
+15)
 Einzelbewilligung, Grundgebühr
-40
-Bekanntgabe der Fahrstrecke an das Bundesamt für Strassen, Grundgebühr
-40
+40 - 50
+Bekanntgabe der Fahrstrecke an das Bundes15)
+amt für Strassen, Grundgebühr
+40 - 50
 Zuschlag für Überbreite
-10-30
+10 - 30
 Zuschlag für Überhöhe
-10-30
+10 - 30
 Zuschlag für Überlänge
-10-30
+10 - 30
 Zuschlag für Überhang vorne
-10-30
+10 - 30
 Zuschlag für Überhang hinten
-10-30
+10 - 30
 Zuschlag für Übergewicht je angebrochene
 5 Tonnen
 5
@@ -557,9 +684,9 @@ Zuschlag für Rückfahrt auf der gleichen Strecke
 innerhalb eines Monats
 50 %
 Jahresbewilligung (Landwirtschaft)
-30 bis 50
+30 - 50
 Jahresbewilligung (übrige)
-50 bis 800
+50 - 800
 4)
 ...
 Besondere Abklärungen durch andere
@@ -567,55 +694,68 @@ Dienststellen (Tiefbauamt, Polizei, etc.)
 nach Aufwand
 
 M. Nachtfahrbewilligungen (pro Fahrzeug inklusive
-Anhänger) 13)
+13)
+Anhänger)
 1.
 2.
 3.
-6
+4.
+
+15)
 
 Einzelbewilligung
 Bewilligung bis zu 10 Nächte
 Jahresbewilligung
-
-Fr.
-40
-80
-250
-Schaffhauser Rechtsbuch 1997
-
-741.012
-
-Verordnung Gebühren im Strassenverkehr
-4.
-
-Muss mit der Nachtfahrbewilligung auch eine Sonntagsfahrbewilligung erteilt werden, so sind folgende Zuschläge zu entrichten:
+Muss mit der Nachtfahrbewilligung auch eine Sonntagsfahrbewilligung erteilt werden, so sind folgende
+Zuschläge zu entrichten:
 a) zu Ziff. 1
 b) zu Ziff. 2 - 3
+
+Fr.
+40 - 50
+80
+250
 
 10
 20
 
 N. Sonntagsfahrbewilligungen (pro Fahrzeug inklusive
-Anhänger) 13)
+13)
+Anhänger)
 1.
 2.
 3.
 4.
-5.
+
+15)
 
 Einzelbewilligung
 Bewilligung bis zu 5 Sonntagen
 Bewilligung bis zu 15 Sonntagen
 Jahresbewilligung
-Muss mit der Sonntagsfahrbewilligung auch eine Nachtfahrbewilligung erteilt werden, so sind die folgenden Zuschläge zu entrichten:
-a) zu Ziff. 1
-b) zu Ziff. 2 - 4
+
+Schaffhauser Rechtsbuch 1997
 
 Fr.
-40
+40 - 50
 60
 80
 250
+
+1/2013
+
+7
+
+741.012
+
+Verordnung Gebühren im Strassenverkehr
+
+5.
+
+Muss mit der Sonntagsfahrbewilligung auch eine
+Nachtfahrbewilligung erteilt werden, so sind die folgenden Zuschläge zu entrichten:
+a) zu Ziff. 1
+b) zu Ziff. 2 - 4
 
 10
 20
@@ -646,29 +786,22 @@ Bewilligung sportliche Veranstaltung
 je nach Aufwand
 Bewilligung werkinterner Verkehr
 je nach Aufwand
-Verwendung von landwirtschaftlichen
-Motorfahrzeugen für volkstümliche Anlässe 13)
+Verwendung von landwirtschaftlichen Motorfahr15)
+zeugen für volkstümliche Anlässe
 Gewerbliche Verwendung landwirtschaftlicher
 Motorfahrzeuge
-a) Einzelbewilligung 13)
+15)
+a) Einzelbewilligung
 b) Zuschlag pro Monat
 Duplikat Einzel- oder Jahresbewilligung
 
-Schaffhauser Rechtsbuch 1997
+20 - 3000
+50 - 500
+40 - 50
 
-20 bis 3000
-50 bis 500
-40
-
-40
+40 - 50
 5
 15
-
-7
-
-741.012
-
-Verordnung Gebühren im Strassenverkehr
 
 Q. Kollektivfahrzeugausweise
 Fr.
@@ -679,6 +812,8 @@ Fr.
 3.
 4.
 
+8
+
 Kollektivfahrzeugausweis
 (Prüfung des Gesuches, Abklärungen, Betriebs2)
 inspektion) ohne Fahrzeugausweis
@@ -688,49 +823,14 @@ je nach Aufwand
 Überprüfung nach Geschäftsverlegung
 je nach Aufwand
 Periodische Kontrolle von Betrieben
-je nach Aufwand2)
-
-100 bis 300
-
-50 bis 150
-50 bis 150
-100 bis 300
-
-R. Eigenabnahmebewilligungen
-Fr.
-1.
-
-2.
-3.
-4.
-
-Erstmalige Erteilung Eigenabnahmebewilligung
-(Prüfung des Gesuchs, Besichtigung der Garageeinrichtung, Instruktion des Abnahmepersonals)
+2)
 je nach Aufwand
-Instruktion von zusätzlichem Abnahmepersonal
-pro Person
-Periodische Kontrolle von Betrieben
-mit Eigenabnahme
-Kontrolle des Prüfungsberichtes bei Eigenabnahme
-pro Fahrzeug
 
-100 bis 200
-50 bis 150
-50 bis 150
+100 - 300
 
-15
-
-§ 2
-Alle in dieser Verordnung nicht aufgeführten Positionen werden
-nach Aufwand festgelegt.
-§ 3
-Mietwagenfirmen, die im Kalenderjahr mehr als 500 Fahrzeuge
-immatrikuliert haben, können für Fahrzeugausweise sowie für die
-Deponierung und den Wiederbezug von Kontrollschildern pauschale Gebühren nach Aufwand verrechnet werden.
-§ 4
-Die Gebühren können im voraus eingezogen werden.
-
-8
+50 - 150
+50 - 150
+100 - 300
 
 Schaffhauser Rechtsbuch 1997
 
@@ -738,14 +838,58 @@ Verordnung Gebühren im Strassenverkehr
 
 741.012
 
-§
+R. Eigenabnahmebewilligungen
+1.
 
-5
-Diese Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist im Amtsblatt
-zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-Sie ersetzt die gleichnamige Verordnung vom 7. Dezember 1993.
-1
+2.
+3.
+4.
+
+Fr.
+Erstmalige Erteilung Eigenabnahmebewilligung
+(Prüfung des Gesuchs, Besichtigung der Garageeinrichtung, Instruktion des Abnahmepersonals) je nach Aufwand
+100 - 200
+Instruktion von zusätzlichem Abnahmepersonal
+pro Person
+50 - 150
+Periodische Kontrolle von Betrieben mit Eigenabnahme
+50 - 150
+Kontrolle des Prüfungsberichtes bei Eigenabnahme
+pro Fahrzeug
+15
+
+§2
+Alle in dieser Verordnung nicht aufgeführten Positionen werden
+nach Aufwand festgelegt.
+§3
+
+15)
+
+Mietwagenfirmen, die im Kalenderjahr mehr als 300 Fahrzeuge
+immatrikuliert haben, können für Fahrzeugausweise sowie für die
+Deponierung und den Wiederbezug von Kontrollschildern pauschale Gebühren nach Aufwand verrechnet werden.
+15)
+
+§4
+1 Die Gebühren können im Voraus eingezogen werden.
+2 Das Strassenverkehrs- und Schifffahrtsamt kann eine Ermässigung der ordentlichen Gebühren gewähren, wenn der Aufwand zur
+Leistungserbringung durch besondere Umstände verringert wird (z.
+B. Fahrzeugausweis für Versicherungswechsel ab 20 Kontrollschilder, Prüfung einer technischen Änderung gleichzeitig mit der periodischen Fahrzeugprüfung usw.).
+§5
+1 Diese Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist im Amtsblatt
+1)
+zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sie ersetzt die gleichnamige Verordnung vom 7. Dezember 1993.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+9
+
+741.012
+
+Verordnung Gebühren im Strassenverkehr
 
 Fussnoten:
 1) Amtsblatt 1997, S. 738.
@@ -774,7 +918,12 @@ am 1. Januar 2004 (Amtsblatt 2003, S. 1809).
 1. Januar 2006 (Amtsblatt 2005, S. 1675).
 14) Aufgehoben durch RRB vom 6. Dezember 2005, in Kraft getreten am
 1. Januar 2006 (Amtsblatt 2005, S. 1675).
+15) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
+August 2012 (Amtsblatt 2012, S. 775).
+16) Eingefügt durch RRB vom 22. Mai 2012, in Kraft getreten am 1. August 2012 (Amtsblatt 2012, S. 775).
+17) Aufgehoben durch RRB vom 22. Mai 2012, in Kraft getreten am 1.
+August 2012 (Amtsblatt 2012, S. 775).
+
+10
 
 Schaffhauser Rechtsbuch 1997
-
-9
