@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/104844/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/104847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Maturitätsprüfungen an den kantonalen und an
 den anerkannten privaten Gymnasien
-Vom 2. Mai 2008 (Stand 1. August 2011)
+Vom 2. Mai 2008 (Stand 1. August 2012)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der
@@ -23,7 +23,7 @@ Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)
 16. Januar bzw. 15. Februar 19951) sowie auf § 3 Bst. d des Gesetzes über
 die kantonalen Schulen vom 27. September 19902) und auf § 76 Abs. 2 des
 Schulgesetzes vom 27. September 19903),
-beschliesst:
+verfügt:
 
 1. Allgemeine Bestimmungen
 § 1
@@ -233,13 +233,15 @@ ausgerechnet auf zwei Dezimalen.
 Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete
 Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für
 die Prüfungsnoten im Grundlagenfach Mathematik, im Schwerpunktfach
-Biologie und Chemie sowie in den Ergänzungsfächern Anwendungen der
-Mathematik und Biologie, Chemie und Physik sind die Ergebnisse der
-schriftlichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu
-gewichten.
+Biologie und Chemie sowie im Ergänzungsfach Anwendungen der Mathematik und im Ergänzungsfach Biologie, Chemie und Physik 1) sind die Ergebnisse der schriftlichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewichten. *
 3
 Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der
 Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden Examinierende und Experten gemeinsam über Auf- oder Abrunden.
+
+1)
+
+Das Ergänzungsfach Biologie, Chemie und Physik wird nur am Kantonalen Gymasium
+Menzingen geführt.
 
 5
 
@@ -261,15 +263,11 @@ Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser
 drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des
 Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur
 Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines
-Faches genau in der Mitte zwischen zwei möglichen Maturitätsnoten, so
-entscheiden die am jeweiligen Integrationsfach beteiligten Lehrpersonen
-über Auf- und Abrunden; die Summe der gerundeten Notenwerte der am Integrationsfach beteiligten Fächer im Maturitätszeugnis soll dabei möglichst
-nahe der Summe der ungerundeten Notenwerte dieser Fächer sein.
+Faches genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheidet die jeweilige Lehrperson über Auf- und Abrunden. *
 3
-Falls die beteiligten Lehrpersonen in einem der Fächer abrunden, können
-sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrunden,
-wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen
-ermöglicht wird.
+Falls die Lehrperson abrundet, kann sie durch ein Pluszeichen neben ihrer
+Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung
+durch höchstens zwei Korrekturen ermöglicht wird. *
 4
 Für Schülerinnen und Schüler, die am Ende des Sommersemesters des
 zweitletzten Jahreskurses nicht promoviert werden und welche die bereits
@@ -284,13 +282,11 @@ Bestehensnormen
 Die Maturität ist bestanden, wenn in den Maturitätsfächern:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
+b) nicht mehr als vier Noten unter 4 erteilt wurden.
+
 6
 
 414.14
-b)
-
-nicht mehr als vier Noten unter 4 erteilt wurden.
-
 § 15
 Entscheid
 1
@@ -392,6 +388,9 @@ Beschluss
 06.05.2011
 06.05.2011
 06.05.2011
+04.09.2012
+04.09.2012
+04.09.2012
 
 10
 
@@ -402,6 +401,9 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2012
+01.08.2012
+01.08.2012
 
 Element
 § 21 Abs. 1, b)
@@ -410,6 +412,9 @@ Element
 § 13 Abs. 4
 § 13 Abs. 5
 § 16
+§ 12 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 3
 
 Änderung
 geändert
@@ -418,6 +423,9 @@ geändert
 eingefügt
 eingefügt
 totalrevidiert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 30, 109
@@ -426,12 +434,18 @@ GS 30, 617
 GS 31, 135
 GS 31, 135
 GS 31, 135
+GS 31, 683
+GS 31, 683
+GS 31, 683
 
 414.14
 
 Änderungstabelle - Nach Artikel
 Element
 § 6 Abs. 1
+§ 12 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 3
 § 13 Abs. 4
 § 13 Abs. 5
 § 16
@@ -440,6 +454,9 @@ Element
 
 Beschluss
 22.10.2010
+04.09.2012
+04.09.2012
+04.09.2012
 06.05.2011
 06.05.2011
 06.05.2011
@@ -448,6 +465,9 @@ Beschluss
 
 Inkrafttreten
 01.08.2011
+01.08.2012
+01.08.2012
+01.08.2012
 01.08.2011
 01.08.2011
 01.08.2011
@@ -455,6 +475,9 @@ Inkrafttreten
 01.05.2009
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -464,6 +487,9 @@ eingefügt
 
 GS Fundstelle
 GS 30, 617
+GS 31, 683
+GS 31, 683
+GS 31, 683
 GS 31, 135
 GS 31, 135
 GS 31, 135
