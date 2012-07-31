@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.171.1"
 title: "Schulgeldverordnung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/117080/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/117083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21312"
 format: "pdf"
 ---
@@ -206,27 +206,9 @@ mai pour l'intégralité du montant dû.
 3 Les factures doivent être payées dans un délai de 30 jours.
 
 Art. 15
-Participation de la commune concernée
-1 Si la contribution aux écolages due par le canton de Berne pour un élève du canton de Berne dépasse
-
-4000 francs, le canton impute à la commune de domicile
-
-a
-
-une participation aux frais d’exploitation représentant 30 pour cent de la contribution versée,
-
-b
-
-une participation aux frais de traitements représentant 21 pour cent de la contribution versée.
-
-2 Après perception de la contribution aux écolages d’un élève venant d’un autre canton ou d’un élève
-
-étranger, l’Office des services centralisés de la Direction de l’instruction publique reverse à la commune de
-scolarisation, à titre de contribution aux frais d’exploitation, 30 pour cent de la contribution perçue. Le solde
-est comptabilisé à titre de recette spéciale dans le cadre de la compensation des charges des traitements
-du corps enseignant. La commune de scolarisation ne verse pas de participation aux frais de traitements
-pour cet élève.
+... [Abrogé le 26. 10. 2011]
 5. Dispositions transitoires et dispositions finales
+
 Art. 16
 Fréquentations d’établissements de formation à partir du 1er août 2008
 La présentation et le traitement des demandes pour la fréquentation d’établissements de formation à
@@ -253,6 +235,9 @@ le chancelier: Nuspliger
 Appendice
 25.6.2008 O
 ROB 08–78; en vigueur dès le 1. 8. 2008
-Modification
+Modifications
 21.9.2011 O
 ROB 11–108 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 1. 2012
+26.10.2011 O
+ROB 11–123 (II.); O sur la péréquation financière et la compensation des charges (OPFC); en vigueur dès
+le 1. 8. 2012 [ROB 12–12]
