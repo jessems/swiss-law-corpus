@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/53006/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/53008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 52
 Verordnung
 zum Personalgesetz (Personalverordnung)
-vom 24. September 2002* (Stand 1. Januar 2012)
+vom 24. September 2002* (Stand 1. August 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4,
@@ -29,12 +29,12 @@ Geltungsbereich
 
 1
 
-Diese Verordnung gilt für die Arbeitsverhältnisse der Angestellten gemäss § 1 des Personalgesetzes.
+Diese Verordnung gilt für die Arbeitsverhältnisse der Angestellten gemäss § 1 des
+Personalgesetzes.
 2
 
-Soweit nichts anderes bestimmt ist, gelten für die Angestellten im Teilpensum sinngemäss dieselben Vorschriften wie für die Angestellten im Vollamt und berechnen sich die
-Ansprüche entsprechend dem Beschäftigungsgrad.
-
+Soweit nichts anderes bestimmt ist, gelten für die Angestellten im Teilpensum sinngemäss dieselben Vorschriften wie für die Angestellten im Vollamt und berechnen sich
+die Ansprüche entsprechend dem Beschäftigungsgrad.
 3
 
 Besondere rechtsetzende Bestimmungen des Kantons und der übrigen Gemeinwesen
@@ -67,7 +67,6 @@ Der Regierungsrat legt insbesondere die personalpolitisch relevanten Kennzahlen 
 welche gesamthaft zu erheben sind. Die Departemente und die obersten Gerichte legen
 fest, welche Daten in ihrem Aufsichtsbereich zusätzlich zu erheben sind, und ordnen die
 erforderlichen Massnahmen an.
-
 3
 
 Die Dienststellen und die Gerichte treffen die notwendigen Massnahmen.
@@ -305,7 +304,6 @@ Ausgleich des Arbeitszeitsaldos
 Ein positiver Arbeitszeitsaldo ist durch Verkürzung der täglichen Soll-Arbeitszeit zu
 kompensieren. Ein ganz- oder halbtägiger Ausgleich ist an insgesamt 20 Arbeitstagen
 pro Jahr möglich. § 36 Absatz 3 findet sinngemäss Anwendung.
-
 1
 
 2
@@ -533,7 +531,6 @@ Fortzahlung der Besoldung bei erneuter Arbeitsunfähigkeit
 
 Beträgt die Arbeitsfähigkeit zwischen zwei Perioden der Arbeitsunfähigkeit im Durchschnitt mindestens 90 Prozent des Beschäftigungsgrades und dauert sie zwölf oder mehr
 Monate, besteht bei der erneuten Arbeitsunfähigkeit wiederum Anspruch auf die Besoldung während maximal 730 Kalendertagen.
-
 2
 
 Beträgt die Arbeitsfähigkeit zwischen zwei Perioden der Arbeitsunfähigkeit im Durchschnitt weniger als 90 Prozent des Beschäftigungsgrades oder dauert sie weniger als
@@ -654,6 +651,7 @@ Erwerbsersatz.
 
 Die Angestellten haben die Meldekarte für den Erwerbsersatz unverzüglich der Vorsteherin oder dem Vorsteher der Dienststelle oder dem Gericht einzureichen. Sie haften
 dem Gemeinwesen für Schaden, der wegen einer Meldepflichtverletzung entsteht.
+
 3
 
 Der Erwerbsersatz für Dienstleistungen während eines unbesoldeten Urlaubs verbleibt
@@ -753,7 +751,6 @@ Ferienentschädigung
 
 Den Angestellten, die im Stundenlohn angestellt sind, wird zur Abgeltung des auf die
 Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung ausgerichtet.
-
 2
 
 Die Ferienentschädigung ist in den Vergütungen gemäss § 38 des Personalgesetzes
@@ -792,7 +789,6 @@ c. Wohnungswechsel
 1
 
 2
-
 Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen,
 Anspruch auf einen besoldeten Urlaub:
 a. Trauung oder Eintragung einer Partnerschaft in der Familie oder
@@ -1032,6 +1028,7 @@ IX. Entbindung von der Geheimhaltungspflicht 25
 
 Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das Verwaltungsorgan, das die Aufsicht über das Organ ausübt, dem die oder der Angestellte angehört. Das Aufsichtsorgan kann diese Kompetenz an die Leiterin oder den Leiter des unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des
 Kantonsratsgesetzes vom 28. Juni 1976 27.
+
 2
 
 Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der
@@ -1083,6 +1080,7 @@ Führung des Personalhilfsfonds
 1
 
 Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geäufnet.
+
 2
 
 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je
@@ -1112,7 +1110,6 @@ oder den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der Luzer
 Pensionskasse zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden. Die
 Kombination beider Leistungsarten ist möglich.
 2
-
 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs,
 nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den
 persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach
@@ -1308,7 +1305,6 @@ Die vorgesetzte Person führt jährlich sowie vor Ablauf der Probezeit mit der o
 Angestellten ein Beurteilungs- und Fördergespräch durch. Gestützt auf dieses Gespräch
 legt sie einen Beurteilungswert fest, der sich aus der Beurteilung der Entwicklung der
 persönlichen Leistung, der Zielerreichung und des Verhaltens zusammensetzt. 34
-
 2
 
 Sie bespricht die Beurteilung mit der oder dem Angestellten und händigt sie ihnen zur
@@ -1407,17 +1403,19 @@ regeln oder übertragen.
 
 Form der personalrechtlichen Entscheide
 Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 38 sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
+
 1
 
 2
+
 Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
+
 3
 
 Die zuständige Behörde kann auf die schriftliche Ausfertigung des personalrechtlichen
 Entscheids verzichten, wenn sie der oder dem Angestellten von Amtes wegen oder auf
 Gesuch eine Leistung zuspricht oder wenn der Entscheid zugunsten der oder des Angestellten lautet.
 4
-
 Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert zehn Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und
 den Entscheid gemäss Rechtsmittelbelehrung anfechten. 39
 
@@ -1464,7 +1462,6 @@ beträgt vier Jahre.
 Die Schlichtungsstelle amtet in Dreierbesetzung, bestehend aus einer Präsidentin oder
 einem Präsidenten und zwei Mitgliedern aus dem Kreis der Angestellten, wovon ein
 Mitglied eine Vorgesetztenfunktion ausübt. Beide Geschlechter sind vertreten.
-
 3
 
 Die Präsidentin oder der Präsident leitet das Verfahren.
@@ -1500,10 +1497,8 @@ Nr. 52
 27
 
 2
-
 Die Vorgeladenen haben persönlich zur Verhandlung zu erscheinen, Verbeiständung
 ist zulässig. Die Schlichtungsstelle kann eine Vertretung zulassen, wenn wichtige Gründe vorliegen.
-
 3
 Die Schlichtungsstelle stellt den Sachverhalt fest. Sie würdigt allenfalls eingereichte
 Urkunden und kann insbesondere Amtsberichte und Beweisauskünfte einholen wie auch
@@ -1580,6 +1575,7 @@ c. § 38 Nicht bezogene Ferien,
 d. § 41 Absatz 2 Rechtsanspruch auf Urlaub, sofern das Ereignis in die Unterrichtszeit
 fällt,
 e. §§ 62–65 Beurteilungs- und Fördergespräch (wobei die Beurteilung nicht lohnwirksam ist).
+
 4
 
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
@@ -1617,7 +1613,6 @@ pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärs
 kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben
 basieren. 43
 4
-
 Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt. 44
 
 § 78
@@ -1670,7 +1665,6 @@ die Absätze 3 und 4. 45
 
 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. 46
 4
-
 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen
 auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die
 Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 47, darf
@@ -1840,11 +1834,14 @@ Sekundarstufe I
 –
 Lehrpersonen für die Musikschule
 –
+Lehrpersonen für Musik und Bewegung
+–
 Für Fachpersonen der schulischen Dienste beträgt
 der Zeitanteil für den Aufgabenbereich Kind und
 Bezugspersonen 75 Prozent der
-Normalarbeitszeit. 61
-Entlastung für Klassenlehrpersonen
+Normalarbeitszeit. 62
+Entlastung für Klassenlehrpersonen der 5. und der 6.
+Primarklassen und der Sekundarklassen des Niveaus C
 
 29 Lektionen zu 45 Minuten
 29 Lektionen zu 45 Minuten
@@ -1856,12 +1853,10 @@ Entlastung für Klassenlehrpersonen
 29 Lektionen zu 45 Minuten 58
 28 Lektionen zu 45 Minuten 59
 28 Lektionen zu 60 Minuten 60
+29 Lektionen zu 45 Minuten 61
 
-1 Lektion pro Woche
+2 Lektionen pro Woche 63
 
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
-Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
-fest.
 55
 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen
 der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006
@@ -1878,13 +1873,23 @@ Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 
 60
 Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
 61
+Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
+62
 Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich.
+63
+Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
 
 34
+Entlastung für die übrigen Klassenlehrpersonen
 
 Nr. 52
+1 Lektion pro Woche 64
 
-B. Kantonale Schulen der Sekundarstufe I 62
+Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
+Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
+fest.
+
+B. Kantonale Schulen der Sekundarstufe I 65
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für die Fächer
@@ -1915,7 +1920,7 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-C. Brückenangebote 63
+C. Brückenangebote 66
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für den Unterricht in
@@ -1926,19 +1931,17 @@ Klassenlehrpersonen an Brückenangeboten
 – kombinierte Angebote
 – schulische Angebote
 
+64
+65
+66
+
 28 Lektionen zu 45 Minuten
 
 1/4 Lektion pro Woche und Klasse
 
 1 Lektion pro Woche und Klasse
 
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
-Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
-fest.
-
-62
-63
-
+Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
@@ -1946,10 +1949,14 @@ Nr. 52
 
 35
 
-D. Kantonale Schulen der Sekundarstufe II 64
+Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
+Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
+fest.
+
+D. Kantonale Schulen der Sekundarstufe II 67
 Die wöchentliche Unterrichtsverpflichtung beträgt für
-Lehrpersonen in den Fächern
 –
+Lehrpersonen in den Fächern
 Instrumentalunterricht und Sologesang an
 Gymnasien
 –
@@ -1983,8 +1990,8 @@ Klassenlehrpersonen an Fachmittelschulen
 Klassenlehrpersonen an Obergymnasien
 (3. Klasse)
 –
-Klassenlehrpersonen an Obergymnasien (4. bis
-6. Klasse)
+Klassenlehrpersonen an Obergymnasien
+(4. bis 6. Klasse)
 –
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
@@ -2012,7 +2019,7 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-64
+67
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
@@ -2047,7 +2054,7 @@ Nr. 52
 Anhang 2
 
 Entlastungen an kantonalen Schulen (§ 80)
-A. Kantonsschulen 65
+A. Kantonsschulen 68
 Schulleitungen an Kantonsschulen:
 Die Basisentlastung beträgt
 – am Untergymnasium mit bis zu 10 Klassen
@@ -2113,7 +2120,7 @@ bis höchstens
 1 Lektion
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
-65
+68
 
 Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der
 Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen.
@@ -2168,8 +2175,8 @@ Lektionen
 
 Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste
 und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung
-erlässt Richtlinien. 66
-Sonderfunktionen (Schulpool) 67
+erlässt Richtlinien. 69
+Sonderfunktionen (Schulpool) 70
 –
 
 pro Klasse
@@ -2180,8 +2187,8 @@ Lektion
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-66
-67
+69
+70
 
 Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
