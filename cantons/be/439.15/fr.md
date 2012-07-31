@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15"
 title: "Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/113036/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/113039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20914"
 format: "pdf"
 ---
@@ -14,35 +14,35 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant la Convention entre Berne, Jura et Neuchâtel sur les
-contributions des cantons aux frais d’enseignement (Convention
+contributions des cantons aux frais d'enseignement (Convention
 BEJUNE)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 54 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation
-professionnelle (LFOP) [RSB 435.11] et l’article 66 de la loi du 27 mars 2007 sur les écoles moyennes (LEM)
-[RSB 433.12],
-sur proposition de la Direction de l’instruction publique,
+vu l'article 54 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l'orientation
+professionnelle (LFOP) [RSB 435.11] et l'article 66 de la loi du 27 mars 2007 sur les écoles moyennes
+(LEM) [RSB 433.12],
+sur proposition de la Direction de l'instruction publique,
 arrête:
-1. Le Conseil-exécutif approuve la Convention entre Berne, Jura et Neuchâtel sur les contributions des
-cantons aux frais d’enseignement (Convention BEJUNE), qui figure en annexe.
+1. Le Conseil-exécutif approuve la Convention entre Berne, Jura et Neuchâtel sur les contributions
+des cantons aux frais d'enseignement (Convention BEJUNE), qui figure en annexe.
 2. Le présent arrêté entre en vigueur le 1er août 2009.
 Berne, le 6 mai 2009
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 Annexe
-Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d’enseignement (Convention
-BEJUNE)
+Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement
+(Convention BEJUNE)
 Le Conseil-exécutif du Canton de Berne,
 Le Gouvernement de la République et Canton du Jura,
-Le Conseil d’Etat de la République et canton de Neuchâtel,
+Le Conseil d'Etat de la République et canton de Neuchâtel,
 conviennent de ce qui suit:
 
 Art. 1
 Champ d’application et objectifs
-1 La Convention règle la contribution des cantons signataires aux frais d’enseignement dans le domaine de la
+1 La Convention règle la contribution des cantons signataires aux frais d’enseignement dans le domaine
 
-formation post-obligatoire, à l’exclusion des universités, des hautes écoles spécialisées et des hautes écoles
-pédagogiques.
+de la formation post-obligatoire, à l’exclusion des universités, des hautes écoles spécialisées et des hautes
+écoles pédagogiques.
 2 La Convention contribue ainsi
 
 a
@@ -53,8 +53,8 @@ accessibles à tous les jeunes des cantons signataires,
 
 b
 
-à permettre aux personnes en formation de fréquenter les établissements des cantons signataires
-sans en subir de désavantages,
+à permettre aux personnes en formation de fréquenter les établissements des cantons
+signataires sans en subir de désavantages,
 
 c
 
@@ -93,13 +93,13 @@ b
 
 les conditions d’admission du canton de formation pour la formation visée.
 
-2 Les cantons signataires accordent aux personnes en formation des autres cantons signataires les mêmes
+2 Les cantons signataires accordent aux personnes en formation des autres cantons signataires les
 
-droits qu’à leurs propres personnes en formation. Ils peuvent limiter l’admission des personnes en formation
-des autres cantons signataires.
-3 Les personnes en formation sont soumises à la législation scolaire du canton de formation, notamment en
+mêmes droits qu’à leurs propres personnes en formation. Ils peuvent limiter l’admission des personnes en
+formation des autres cantons signataires.
+3 Les personnes en formation sont soumises à la législation scolaire du canton de formation, notamment
 
-ce qui concerne la promotion, l’exclusion et les émoluments de formation.
+en ce qui concerne la promotion, l’exclusion et les émoluments de formation.
 4 En matière de bourse ou de mesures d’encouragement aux études, les personnes en formation sont
 
 soumises à la législation de leur canton de domicile.
@@ -120,28 +120,29 @@ notamment compte de la distance et du régime des transports publics, lorsqu’e
 
 c
 
-la fréquentation d’un établissement situé dans un canton signataire est rendue nécessaire pour des
-motifs personnels impérieux dûment avérés.
+la fréquentation d’un établissement situé dans un canton signataire est rendue nécessaire pour
+des motifs personnels impérieux dûment avérés.
 
-2 Ils peuvent en outre verser des contributions aux frais d’enseignement si la fréquentation d’un établissement
+2 Ils peuvent en outre verser des contributions aux frais d’enseignement si la fréquentation d’un
 
-situé dans un canton signataire permet à la personne en formation de concilier de manière manifestement plus
-aisée sa formation scolaire avec les exigences d’une pratique artistique, musicale ou sportive de haut niveau.
-Ces contributions sont versées au plus tard jusqu’à la fin du semestre au cours duquel le motif a disparu.
+établissement situé dans un canton signataire permet à la personne en formation de concilier de manière
+manifestement plus aisée sa formation scolaire avec les exigences d’une pratique artistique, musicale ou
+sportive de haut niveau. Ces contributions sont versées au plus tard jusqu’à la fin du semestre au cours
+duquel le motif a disparu.
 3 Ils peuvent également verser des contributions aux frais d’enseignement si la fréquentation d’un
 
-établissement situé dans un canton signataire permet à la personne en formation d’achever tout ou partie de
-sa formation dans le même établissement au plus tard deux années après avoir transféré son domicile ou
-changé d’entreprise formatrice dans un autre canton signataire.
+établissement situé dans un canton signataire permet à la personne en formation d’achever tout ou partie
+de sa formation dans le même établissement au plus tard deux années après avoir transféré son domicile
+ou changé d’entreprise formatrice dans un autre canton signataire.
 Art. 4
 Canton débiteur
-1 Pour les personnes formées en entreprise, la contribution est due par le canton ayant approuvé le contrat de
+1 Pour les personnes formées en entreprise, la contribution est due par le canton ayant approuvé le
 
-formation.
-2 Pour les autres personnes en formation, la contribution est due par le canton de domicile tel que défini dans
+contrat de formation.
+2 Pour les autres personnes en formation, la contribution est due par le canton de domicile tel que défini
 
-l’accord intercantonal du 22 juin 2006 sur les contributions dans le domaine de la formation professionnelle
-initiale (AEPr).
+dans l’accord intercantonal du 22 juin 2006 sur les contributions dans le domaine de la formation
+professionnelle initiale (AEPr).
 Art. 5
 Contributions aux frais d’enseignement
 1 L’annexe II fixe les contributions aux frais d’enseignement.
@@ -158,7 +159,6 @@ par semestre, par module ou par leçon.
 3 Les contributions fixées dans l’annexe II sont révisées et adaptées par les cheffes ou chefs des
 
 départements concernés, pour la première fois pour le 1er août 2012.
-
 Art. 6
 Traitement des personnes en formation n’ayant pas reçu l’autorisation de fréquenter un établissement
 1 Les cantons signataires demandent aux personnes en formation qui n’ont pas reçu l’autorisation de
@@ -182,7 +182,8 @@ examine chaque année les modifications éventuelles des annexes I et II,
 
 b
 
-propose les modifications susceptibles d’être apportées à la présente convention et à ses annexes,
+propose les modifications susceptibles d’être apportées à la présente convention et à ses
+annexes,
 
 c
 
@@ -190,8 +191,8 @@ c
 
 Art. 8
 Dates déterminantes
-Les dates déterminantes pour le calcul du nombre des personnes en formation sont le 15 novembre et le 15
-mai.
+Les dates déterminantes pour le calcul du nombre des personnes en formation sont le 15 novembre et le
+15 mai.
 Art. 9
 Contributions dues
 Les contributions sont dues pour un semestre ou un module entier.
@@ -207,8 +208,8 @@ avant l’inscription à l’établissement,
 
 b
 
-pour les autres formations à l’établissement d’accueil, qui la transmet pour décision avant le début de
-la formation, au service compétent du canton de domicile.
+pour les autres formations à l’établissement d’accueil, qui la transmet pour décision avant le
+début de la formation, au service compétent du canton de domicile.
 
 2 Chaque canton signataire fixe la procédure d’application en tenant compte des recommandations de la
 
@@ -222,9 +223,9 @@ Art. 12
 Dénonciation
 La convention peut être dénoncée une année à l’avance pour le 31 juillet.
 Art. 13
+
 Maintien des obligations
 Lorsqu’un canton signataire dénonce la convention, les obligations qu’il avait contractées demeurent
-
 inchangées concernant des personnes se trouvant en formation au moment de la dénonciation de la
 convention.
 Art. 14
@@ -234,9 +235,9 @@ Les actes suivants sont abrogés:
 scolarité obligatoire dans les cantons de Berne, du Jura et de Neuchâtel.
 2. Convention BEJUNE du 13 mars et des 2 et 13 mai 2001 sur les contributions équitables dans le
 domaine de la formation professionnelle.
-3. Convention BEJUNE des 26 et 27 mars et du 8 août 2001 relative à la mobilité des élèves des écoles
-de formation générale du niveau secondaire II dans l’espace défini par les trois cantons de Berne, du
-Jura et de Neuchâtel (incl. modification du 15 mars 2007).
+3. Convention BEJUNE des 26 et 27 mars et du 8 août 2001 relative à la mobilité des élèves des
+écoles de formation générale du niveau secondaire II dans l’espace défini par les trois cantons
+de Berne, du Jura et de Neuchâtel (incl. modification du 15 mars 2007).
 4. Accord transitoire BEJUNE du 24 septembre 2001 réglant l’organisation et le financement des
 formations complémentaires requises pour l’admissibilité dans la Haute école spécialisée santésocial.
 Art. 15
@@ -244,7 +245,7 @@ Entrée en vigueur
 La présente convention entre en vigueur après décision des trois cantons au début de l’année scolaire
 suivante, mais au plus tôt le 1er août 2009.
 Neuchâtel, le 13 mai 2009
-Au nom du Conseil d’Etat,
+Au nom du Conseil d'Etat,
 Le président: Roland Debély
 Le chancelier: Jean-Marie Reber
 Delémont, le 5 mai 2009
@@ -255,7 +256,19 @@ Berne, le 6 mai 2009
 Au nom du Conseil-exécutif,
 La présidente: Barbara Egger-Jenzer
 Le chancelier: Kurt Nuspliger
-
+Annexes I et II
+Les annexes I et II à la Convention entre Berne, Jura et Neuchâtel sur les contributions des cantons aux
+frais d'enseignement du 6 mai 2009 (Convention BEJUNE), y compris ses modifications du 24 mai 2012,
+sont publiées uniquement sous la forme d'un renvoi. [Teneur du 24. 5. 2012]
+Elles peuvent être obtenues à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
 Appendice
 6.5.2009 ACE
 ROB 09–52; en vigueur dès le 1. 8. 2009
+Modification
+24.5.2012 ACE
+
+ROB 12–49; en vigueur dès le 1. 8. 2012
