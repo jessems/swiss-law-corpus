@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.01.1.3"
 title: "RÈGLEMENT concernant les indemnités pour frais de transport et de pension des élèves de la scolarité obligatoire"
 lang: "fr"
-version: "1986-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5fd931b7-8a46-4276-9708-5aeb3302f4bf/html"
+version: "2012-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/400.01.1.3?id=693e9331-f984-4b21-b323-feec68cfa385"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19423"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 16 juillet 1986
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 114 de la loi scolaire du 12 juin 1984[^1] et 234 de son règlement d'application du 23 octobre 1985
+vu les articles 114 de la loi scolaire du 12 juin 1984[^1] et 234 de son règlement d'application du 23 octobre 1985[^2]
 
-vu le préavis du Département de l'instruction publique et des cultes (ci-après : le département)
+vu le préavis du Département de l'instruction publique et des cultes (ci-après : le département)[^3]
 
 arrête
 
@@ -37,51 +37,23 @@ arrête
 
 # Chapitre II Conditions de l'octroi
 
-###### Art. 3 Distance[^2]
+###### Art. 3 …[^4]
 
-<sup>1</sup> Seule entre en considération, pour l'octroi des indemnités de transport, la distance qui, par la voie la plus directe, dépasse 2,5 km entre le domicile ou la résidence de l'élève et le bâtiment scolaire qu'il fréquente.
-
-###### Art. 4 Durée[^3]
-
-<sup>1</sup> Les indemnités sont dues uniquement pour les périodes de scolarité effective.
+###### Art. 4 …[^5]
 
 # Chapitre III Moyens de transport
 
-###### Art. 5 Transports publics - Tarif[^4]
+###### Art. 5 …[^6]
 
-<sup>1</sup> Si la condition prévue à l'article 3 ci-dessus est remplie, les frais résultant de l'usage d'un moyen de transport public (train, trolleybus, bus, car postal) sont remboursés intégralement.
+###### Art. 6 …[^7]
 
-<sup>2</sup> Les indemnités sont calculées selon le tarif d'abonnement pour écoliers en âge de scolarité obligatoire[^5] .
+###### Art. 7 …[^8]
 
-<sup>3</sup> Il n'est pas remboursé d'abonnement général sur le réseau de transports publics d'une région urbaine.
+###### Art. 8 …[^9]
 
-<sup>4</sup> Si l'élève a la possibilité de choisir entre plusieurs moyens de transports publics, les indemnités ne sont versées que sur la base du tarif le plus bas.
+###### Art. 9 …[^10]
 
-###### Art. 6 Services spéciaux[^6]
-
-<sup>1</sup> Si, en l'absence d'un service de transport public utilisable, il est possible d'organiser un service spécial, les élèves domiciliés sur son parcours sont tenus de l'utiliser.
-
-<sup>2</sup> Aucune indemnité n'est alors versée pour l'utilisation d'un autre moyen de transport.
-
-###### Art. 7 Moyens de transports privés[^7] – a) vélomoteur ou bicyclette
-
-<sup>1</sup> En l'absence d'un moyen de transport public utilisable ou d'un service spécial, les élèves domiciliés, par la voie la plus directe, à plus de 2,5 km, du bâtiment scolaire qu'ils fréquentent, et qui utilisent un vélomoteur ou une bicyclette, bénéficient, sur demande, de l'indemnité fixée à l'article 22 du présent règlement.
-
-###### Art. 8 b) voitures privées[^8]
-
-<sup>1</sup> Les parents ne sont pas indemnisés pour les transports d'élèves en voiture privée, sauf dans les cas précis où il peut être prouvé qu'il n'existe pas de moyen de transport public utilisable ou de service spécial organisé pour les élèves, et que le trajet en voiture privée n'est effectué que pour le déplacement scolaire de l'enfant.
-
-<sup>2</sup> Dans ce cas et dans toute la mesure du possible, les élèves de la même localité sont groupés pour le transport par voiture privée.
-
-<sup>3</sup> Le décompte porte sur les trajets aller et retour.
-
-###### Art. 9 Utilisation d'un moyen de transport privé et public pour le même trajet[^9]
-
-<sup>1</sup> Les élèves qui doivent utiliser, pour le même trajet, un moyen de transport privé (domicile - gare par exemple) et un moyen de transport public ne bénéficient d'une indemnité que si la distance totale du trajet est supérieure à 2,5 km.
-
-###### Art. 10[^10]
-
-<sup>1</sup> Le paiement des indemnités pour frais de transport se fait sur la base des indications d'une formule munie, pour chaque abonnement délivré, de la quittance de l'agent de l'entreprise de transport.
+###### Art. 10 …[^11]
 
 # Chapitre IV Repas de midi, pension
 
@@ -178,14 +150,14 @@ arrête
 <sup>1</sup> Le Département de l'instruction publique et des cultes est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 1986.
 
 [^1]: Loi scolaire du 12.06.1984 (BLV 400.01)
-[^2]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 3; entrée en vigueur au 01.08.2012)
-[^3]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 4; entrée en vigueur au 01.08.2012)
-[^4]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 5; entrée en vigueur au 01.08.2012)
-[^5]: Voir art. 5 de la loi scolaire du 12.06.1984 (BLV 400.01)
-[^6]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 6; entrée en vigueur au 01.08.2012)
-[^7]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 7; entrée en vigueur au 01.08.2012)
-[^8]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 8; entrée en vigueur au 01.08.2012)
-[^9]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 9; entrée en vigueur au 01.08.2012)
-[^10]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 10; entrée en vigueur au 01.08.2012)
-[^11]: Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 (BLV 400.01.1)
-[^12]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 (BLV 400.01.1)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 3; entrée en vigueur au 01.08.2012)
+[^5]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 4; entrée en vigueur au 01.08.2012)
+[^6]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 5; entrée en vigueur au 01.08.2012)
+[^7]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 6; entrée en vigueur au 01.08.2012)
+[^8]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 7; entrée en vigueur au 01.08.2012)
+[^9]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 8; entrée en vigueur au 01.08.2012)
+[^10]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 9; entrée en vigueur au 01.08.2012)
+[^11]: Historique: Modif. 1 du 19.12.2011 (Abrogation Art. 10; entrée en vigueur au 01.08.2012)
+[^12]: Voir art. 5 de la loi scolaire du 12.06.1984 (BLV 400.01)
