@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "410.311"
-title: "Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen"
+title: "Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Zentralschweiz anerkannten Vertragsschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/65903/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/65905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12773"
 format: "pdf"
 ---
@@ -12,283 +12,123 @@ format: "pdf"
 410.311
 Ausführungsbestimmungen
 über die gemäss Regionalem Schulabkommen
-Innerschweiz anerkannten Vertragsschulen
-vom 30. Mai 2006 1
+Zentralschweiz anerkannten Vertragsschulen
+vom 1. Mai 2012 1
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Ziffer 2 des Kantonsratsbeschlusses über den Beitritt zum
-Regionalen Schulabkommen Innerschweiz vom 15. Oktober 1993 2,
+gestützt auf Ziffer 2 des Kantonsratsbeschlusses über den Beitritt zum Regionalen Schulabkommen Innerschweiz vom 15. Oktober 1993 2,
 beschliesst:
 Art. 1
 
-Anerkannte Vertragsschulen
+Luzern
 
-Als Vertragsschulen werden anerkannt:
-Kanton Luzern:
-– Sportschule Kriens: Volksschule, 7. bis 9. Schuljahr, 3
-– Ausbildungszentrum
-Schweizerischer
-Fussballverband,
-Emmen:
-Sekundarstufe I, 8. und 9. Schuljahr, 4
-– Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen, 5
-– Langzeitgymnasien: Kantonsschule Beromünster, Kantonale Mittelschule
-Seetal, Baldegg, Kantonsschule Luzern, Kantonsschule Reussbühl,
-Kantonsschule Sursee, Kantonsschule Willisau (nur für Schüler und
-Schülerinnen mit Schwerpunktfächern, die an der Kantonsschule
-Obwalden nicht angeboten werden, und für Schüler und Schülerinnen,
-die im Grundlagenfach „Zweite Landessprache“ Italienisch statt
-Französisch besuchen wollen sowie nur für Schülerinnen und Schüler,
-welche die Aufnahmebedingungen für die Kantonsschule Obwalden
-sowie die Promotionsbestimmungen der Kantonsschule Obwalden
-erfüllen),
-– Kurzzeitgymnasien: Kantonsschule Alpenquai Luzern, Kantonsschule
-Musegg Luzern, Kantonsschule Reussbühl Luzern, Kantonsschule
-Sursee, Kantonsschule Seetal, Baldegg, Kantonssschule (alle
-Kurzzeitgymnasien nur für Schülerinnen und Schüler, welche die
-Aufnahmebedingungen für die Kantonsschule Obwalden sowie die
-Promotionsbestimmungen der Kantonsschule Obwalden erfüllen und ein
-Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht
-angeboten wird), 6
-– Kantonsschule
-Alpenquai
-Luzern,
-Sportund
-Musikklasse,
-Kantonsschule Schüpfheim, Gymnasium plus (nur für Schülerinnen und
-Schüler, welche die Aufnahmebedingungen für die Kantonsschule
-Obwalden sowie die Promotionsbestimmungen der Kantonsschule
-Obwalden erfüllen), 7
-– Fach- und Wirtschaftsmittelschulzentrum Luzern: Fachmittelschulen:
-Profil
-(Berufsfeld)
-Gesundheit,
-Soziales,
-Pädagogik
-inkl.
-Fachmaturitätskurs; Orientierungsjahr (ab Schuljahr 2010/11); Angebot
-auf Sekundarstufe II als integraler Bestandteil der Fachmittelschule oder
-als schulisches Vorbereitungsjahr für die Gesundheitsmittelschule;
-Gesundheitsmittelschule; Fachmittelschule Sursee: Profil (Berufsfeld)
-Pädagogik inkl. Fachmaturitätskurs; Fachmittelschule KM Seetal: Profil
-1
-
-2
-3
-4
-5
-6
-7
-
-ABl 2006, 807; geändert durch Nachtrag vom 4. Juni 2007, in Kraft seit 1. August 2007
-(ABl 2007, 1001), Nachtrag vom 13. Mai 2008, in Kraft seit 1. August 2008 (ABl 2008,
-848), Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (ABl 2009, 812),
-Nachtrag vom 27. April 2010, in Kraft seit 1. August 2010 (ABl 2010, 847), und
-Nachtrag vom 17. Mai 2011, in Kraft seit 1. August 2011 (ABl 2011, 891)
-GDB 410.31
-Geändert durch Nachtrag vom 17. Mai 2011
-Geändert durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 4. Juni 2007
-Geändert durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 17. Mai 2011
-
-AB über die gemäss Regionalem Schulabkommen
-Innerschweiz anerkannten Vertragsschulen
-
-–
-
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-410.311
-
-(Berufsfeld)
-Pädagogik
-inkl.
-Fachmaturitätskurs,
-Musik
-inkl.
-Fachmaturitätskurs, 8
-Maturitätsschule für Erwachsene, Reussbühl: Maturitätslehrgang,
-Vorbereitungslehrgang
-Passerelle Berufsmatura
-–
-universitäre
+Als Vertragsschulen im Kanton Luzern werden anerkannt:
+a. Sportschule Kriens: Volksschule, 7. bis 9. Schuljahr,
+b. Ausbildungszentrum Schweizerischer Fussballverband, Emmen: Sekundarstufe I, 8. und 9. Schuljahr,
+c. SEKplus Region Entlebuch: Sekundarstufe I, 7. bis 9. Schuljahr,
+d. Langzeitgymnasien: Kantonsschule Beromünster, Kantonsschule Seetal
+Baldegg, Kantonsschule Alpenquai Luzern, Kantonsschule Reussbühl
+Luzern, Kantonsschule Sursee, Kantonsschule Willisau (alle Langzeitgymnasien nur für Schülerinnen und Schüler, welche die Aufnahmebedingungen für die Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht angeboten wird und mit Grundlagenfach Italienisch),
+e. Kurzzeitgymnasien: Kantonsschule Alpenquai Luzern, Sport- und Musikklasse, Kantonsschule Musegg Luzern, Kantonsschule Reussbühl Luzern, Kantonssschule Sursee, Kantonsschule Seetal Baldegg, Kantonsschule Schüpfheim, Kantonsschule Schüpfheim Gymnasium plus, Kantonsschule Willisau, Gymnasium St.Klemens Ebikon (alle Kurzzeitgymnasien nur für Schülerinnen und Schüler, welche die Aufnahmebedingungen für die Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen sowie für Schülerinnen
+und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht angeboten wird und mit Grundlagenfach Italienisch),
+f. Maturitätsschule für Erwachsene, Reussbühl, Luzern: Maturitätslehrgang, Vorbereitungslehrgang Passerelle Berufsmatura – universitäre
 Hochschule,
-MAZ – Die Journalistenschule Luzern: Diplomlehrgang Journalismus,
-Diplomlehrgang Master of Arts in Journalism, Lehrgang Pressefotografie,
-Lehrgang Bildredaktion, 9
-Berufsbildungszentrum Gesundheit und Soziales: Fachfrau/Fachmann
-Betreuung (Fachrichtung Behindertenbetreuung, Betagtenbetreuung
-oder Kinderbetreuung), Nachholbildung, 10
-Hochschule Luzern: Design & Kunst: Vorkurs; Musik: Grundausbildung
-VZ und TZ, Blasmusikdirektion B, Kirchenmusik C, 11
-Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
-Aufnahme in die PHZ I, Vorbereitungskurs zur Aufnahme in die PHZ II, 12
-Berufsbildungszentrum Bau und Gewerbe, Iletterismus: Lesen und
-Schreiben für Erwachsene, 13
-Berufsbildungszentrum ENIP – Centro Italiano Formazione Lavoratori
-CIFL, Gipser Nachholbildung, Maurer Nachholbildung, 14
-Berufsbildungszentrum Natur + Ernährung (Standort Sursee),
-Nachholbildung Hauswirtschafter/in mit FZ, 15
-Berufsbildungszentrum Natur + Ernährung (Standort Schüpfheim),
-Nachholbildung Landwirt/in mit EFZ, 16
-Berufsbildungszentrum Wirtschaft, Informatik und Technik (Standort
-Emmenbrücke), Nachholbildung Logistiker/in mit EFZ, 17
-KV Bildungszentrum Luzern, Kaufmännische Berufsfachschule:
-Nachholbildung Detailhandels-Fachleute EFZ, Nachholbildung Kauffrau/Kaufmann EFZ, 18
-Berufsfachschule Verkehrswegbauer Sursee: Nachholbildung Grundbauer EFZ, Nachholbildung Gleisbauer EFZ, Nachholbildung Industrieund Unterlagsbodenbauer EFZ, Nachholbildung Pflästerer EFZ,
-Nachholbildung Strassenbauer EFZ, 19
-Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31, 20
-Diverse Angebote Nachholbildungen mit EFZ nach BBV Art. 32
-(Lernende sind zum Qualifikationsverfahren angemeldet und besuchen
-als Hospitanten ohne Lehrvertrag einzelne Fächer in Regelklassen). 21
+g. Fach- und Wirtschaftsmittelschulzentrum Luzern: Fachmittelschulen:
+Profil (Berufsfeld) Gesundheit (auslaufend, letzter Start August 2010),
+Profil (Berufsfeld) Soziales, Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs, Gesundheitsmittelschule: inkl. Orientierungsjahr (ab Schuljahr
+2011/12, 1. Jahr: Orientierungsjahr an FMS als obligatorische Vorbereitung auf die Gesundheitsmittelschule, schulisch organisierte Grundbildung nach BBG, Abschluss EFZ+BM Gesundheit, Abgeltung über BFSV)
+h. Fachmittelschule Sursee: Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs,
+i. Fachmittelschule KM Seetal: Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs, Profil (Berufsfeld) Musik inkl. Fachmaturitätskurs,
+k. Fachkundige individuelle Begleitung bei Attestausbildungen,
+l. Berufsbildungszentrum Weiterbildung, Standort Luzern: Kurse Lesen und
+Schreiben für Erwachsene Ilettrismus,
+1
+2
 
-Kanton Uri:
-– Fachkundige individuelle
-Attestausbildungen, 22
-
-Begleitung
-
-an
-
-Berufsfachschulen
-
-bei
-
-Kanton Schwyz:
-– Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen, 23
-– Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
-Aufnahme in die PHZ,
-– Talentklassen (Sport, Kunst, Musik) MPS Rubiswil, Schwyz (Volksschule
-7. bis 9 Schuljahr), 24
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-
-Geändert durch Nachtrag vom 17. Mai 2011
-Geändert durch Nachtrag vom 4. Juni 2007
-Geändert durch Nachtrag vom 12. Mai 2009
-Geändert durch Nachtrag vom 13. Mai 2008
-Geändert durch Nachtrag vom 12. Mai 2009
-Eingefügt durch Nachtrag vom 12. Mai 2009
-Eingefügt durch Nachtrag vom 12. Mai 2009
-Eingefügt durch Nachtrag vom 12. Mai 2009
-Eingefügt durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 27. April 2010
-Eingefügt durch Nachtrag vom 27. April 2010
-Eingefügt durch Nachtrag vom 27. April 2010
-Eingefügt durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 4. Juni 2007
-Eingefügt durch Nachtrag vom 4. Juni 2007
+ABl 2012, 835
+GDB 410.31
 
 AB über die gemäss Regionalem Schulabkommen
-Innerschweiz anerkannten Vertragsschulen
+Zentralschweiz anerkannten Vertragsschulen
 
 410.311
 
-– Kantonsschule Kollegium Schwyz KKS, Maturitätsschule bilingual (nur für
-Schülerinnen und Schüler, welche die Aufnahmebedingungen der
-Kantonsschule Obwalden sowie die Promotionsbestimmungen der
-Kantonsschule Obwalden erfüllen), 25
-– Theresianum Ingenbohl: Fachmittelschule Kt. Schwyz, Berufsfeld
-Pädagogik inkl. Fachmaturitätskurs; Fachmaturitätskurs Gesundheit und
-Soziales, Fachmaturität Soziales (TZ, 3.5 Jahreswochenlektionen),
-Berufsfeld Kunst und Gestaltung, Maturitätsschule bilingual (nur für
-Schülerinnen und Schüler, welche die Aufnahmebedingungen der
-Kantonsschule Obwalden sowie die Promotionsbestimmungen der
-Kantonsschule Obwalden erfüllen). 26
-Kanton Nidwalden:
-– Orientierungsschule Hergiswil: Begabtenförderung Ski Alpin (Volksschule
-7. bis 9. Klasse), 27
-– Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen, 28
-– Mittelschule Kollegium St. Fidelis, Stans, Maturitätsschule (nur für
-Schülerinnen und Schüler mit Schwerpunktfächern, die an der
-Kantonsschule Obwalden nicht angeboten werden und nur für
-Schülerinnen und Schüler, welche die Aufnahmebedingungen für die
-Kantonsschule Obwalden sowie die Promotionsbestimmungen der
-Kantonsschule Obwalden erfüllen).
-Kanton Zug:
-– Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen, 29
-– Fachmittelschule Zug, Profil Gesundheit, Fachmatura Gesundheit (TZ
-3.5 Jahreswochenlektionen), Profil Soziales, Fachmatura Soziales (TZ
-3.5 Jahreswochenlektionen), Profil Pädagogik, Fachmatura Pädagogik
-(TZ 3.5 Jahreswochenlektionen), 30
-– Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
-Aufnahme in die PHZ,
-– Kantonsschule Zug: 4-jähriges Gymnasium (Kurzzeitgymnasium) nur für
-Schülerinnen und Schüler, welche die Aufnahmebedingungen für die
-Kantonsschule Obwalden sowie die Promotionsbestimmungen der
-Kantonsschule Obwalden erfüllen, 31
-– Gewerblich-industrielles Bildungszentrum (GIBZ): Nachholbildung
-Fachfrau/Fachmann Gesundheit (FAGE), 32
-– Validierungsverfahren inkl. Ergänzende Bildung nach BBV Art. 31:
-Fachfrau/Fachmann Gesundheit (FAGE). 33
+m. Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31 (Teilpauschalen I, II und III),
+n. Höhere Fachschule Gesundheit HFGZ Luzern: Pflegefachfrau/-mann
+(dipl. HF) reguläre Ausbildung, Vollzeit, Teilzeit und berufsbegleitend,
+Pflegefachfrau/-mann (dipl. HF) verkürzte Ausbildung, Vollzeit, Teilzeit
+und berufsbegleitend, Update DIN I – Pflegefachfrau/-mann (dipl. HF),
+Biomedizinischer Analytiker/in (dipl. HF),
+o. MAZ – die Journalistenschule Luzern: Diplomausbildung Journalismus,
+Master of Arts in Journalism, Redaktionelle Fotografie, Visual Multimedia
+Editor,
+p. Hochschule Luzern – Design & Kunst: Vorkurs für gestalterische Berufe
+Vollzeit und Teilzeit,
+q. Hochschule Luzern – Musik: Vorstudium Vollzeit, Vorkurs Teilzeit, Blasmusikdirektion B, Kirchenmusik C,
+r. Pädagogische Hochschule Zentralschweiz, Teilschule Luzern: Vorbereitungskurs auf die Aufnahmeprüfung an die PHZ Niveau I und Niveau II.
 Art. 2
+
+Uri
+
+Als Vertragsschulen im Kanton Uri werden anerkannt:
+a. Fachkundige individuelle Begleitung bei Attestausbildungen.
+Art. 3
+
+Schwyz
+
+Als Vertragsschulen im Kanton Schwyz werden anerkannt:
+a. Talentklassen (Sport, Kunst, Musik) MPS Rubiswil, Schwyz (Volksschule
+7. bis 9. Schuljahr),
+b. Kantonsschule Kollegium Schwyz KKS: Maturitätsschule bilingual (nur für
+Schülerinnen und Schüler, welche die Aufnahmebedingungen der Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen),
+c. Theresianum Ingenbohl: Maturitätsschule bilingual (nur für Schülerinnen,
+welche die Aufnahmebedingungen für die Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen), Fachmittelschule Kanton Schwyz: Berufsfeld Pädagogik inkl. Fachmaturitätskurs, Berufsfeld Gesundheit, Fachmaturität Gesundheit, Berufsfeld Soziales, Fachmaturität Soziale Arbeit,
+d. Fachkundige individuelle Begleitung bei Attestausbildungen,
+e. Pädagogische Hochschule Zentralschweiz, Teilschule Schwyz: Vorbereitungskurs auf die Aufnahmeprüfung an die PHZ Niveau I.
+Art. 4
+
+Nidwalden
+
+Als Vertragsschulen im Kanton Nidwalden werden anerkannt:
+a. Orientierungsschule Hergiswil: Begabtenförderung Ski Alpin (Volksschule
+7. bis 9. Klasse),
+b. Mittelschule Kollegium St. Fidelis Stans: Maturitätsschule (nur für Schülerinnen und Schüler, welche die Aufnahmebedingungen für die Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen sowie für Schülerinnen und Schüler, die ein
+Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht
+angeboten wird und mit Grundlagenfach Italienisch),
+c. Fachkundige individuelle Begleitung bei Attestausbildungen.
+Art. 5
+
+Zug
+
+Als Vertragsschulen im Kanton Zug werden anerkannt:
+a. Kantonsschule Zug (KSZ): Kurzzeitgymnasium (nur für Schülerinnen und
+Schüler, welche die Aufnahmebedingungen für die Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwal-
+
+AB über die gemäss Regionalem Schulabkommen
+Zentralschweiz anerkannten Vertragsschulen
+
+410.311
+
+den erfüllen sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht angeboten
+wird und mit Grundlagenfach Italienisch),
+b. Fachkundige individuelle Begleitung bei Attestausbildungen,
+c. Fachmittelschule Zug: Profil Gesundheit, Fachmatura Gesundheit, Profil
+Soziales, Fachmatura Soziales, Profil Pädagogik, Fachmatura Pädagogik
+d. Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31 (Teilpauschalen I, II und III),
+e. Pädagogische Hochschule Zentralschweiz, Teilschule Zug: Vorbereitungskurs auf die Aufnahmeprüfung an die PHZ Niveau I.
+Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen vom 13. Mai 2002 34
-werden aufgehoben.
-Art. 3
+Die Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen vom 30. Mai 2006 3 werden
+aufgehoben.
+Art. 7
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. August 2010 in Kraft.
+Diese Ausführungsbestimmungen treten am 1. August 2012 in Kraft.
 
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
+3
 
-Geändert durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 17. Mai 2011
-Geändert durch Nachtrag vom 17. Mai 2011
-Geändert durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 4. Juni 2007
-Eingefügt durch Nachtrag vom 4. Juni 2007
-Geändert durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 27. April 2010
-Eingefügt durch Nachtrag vom 17. Mai 2011
-Eingefügt durch Nachtrag vom 17. Mai 2011
-ABl 2002, 600, 2003, 934, 2004, 766 und 2005, 781
+ABl 2006, 807, ABl 2007, 1001, ABl 2008, 848, ABl 2009, 812, ABl 2010, 847, ABl
+2011, 891
