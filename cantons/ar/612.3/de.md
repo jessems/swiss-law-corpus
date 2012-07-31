@@ -1,79 +1,203 @@
 ---
 jurisdiction: "AR"
 number: "612.3"
-title: "Verordnung über die Verwendung der kantonalen Sport-Toto-Gelder"
+title: "Verordnung über die Verwendung der kantonalen Sportfondsgelder"
 lang: "de"
-version: "2004-11-16"
-source: "https://www.lexfind.ch/tolv/187000/de"
+version: "2012-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/612.3/versions/804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2066"
-format: "pdf"
+format: "lexwork"
 ---
 
-882
-
-Ausserrhodische Gesetzessammlung
-
 612.3
 
-Verordnung
-über die Verwendung des kantonalen Anteils
-am Gewinn der Sport-Toto-Gesellschaft
-Änderung vom 16. November 2004
-Der Regierungsrat des Kantons Appenzell A.Rh.
-beschliesst:
+Verordnung<br>über die Verwendung der kantonalen Sportfondsgelder \*
 
-I.
-Die Verordnung vom 28. Juni 1994 über die Verwendung des kantonalen Anteils am Gewinn der Sport-Toto-Gesellschaft wird wie folgt geändert:
-Neuer Titel:
-Verordnung
-über die Verwendung der kantonalen Sport-Toto-Gelder
+(Sportfondsverordnung)
 
-Art. 1
-Der Sport-Toto-Anteil der auf den Kanton Appenzell A.Rh. fallenden Swisslos-Gelder wird wie folgt verwendet:
+vom 28.06.1994 (Stand 01.08.2012)
 
-1
+Der Regierungsrat von Appenzell Ausserrhoden,
 
-(lit. a und c unverändert)
-b) als Zuwendung für Sportgeräte- und
-Materialanschaffungen der Sportorganisationen
+unter Bezugnahme auf Art. 26 der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 24. April 2006[^1] \*
 
-höchstens 20 Prozent
-des jährlichen SportToto-Anteils
+verordnet:
 
-d) zur weiteren Unterstützung
-von Sporttätigkeiten, insbesondere zur
-Durchführung von Sportveranstaltungen,
-für spezielle Aktionen, Ehrungen oder
-Pilotprojekte.
+###### Art. 1 Verwendung der Sportfondsgelder \*
 
-höchstens 10 Prozent
-des jährlichen SportToto-Anteils und Zinsertrags des Sport-TotoFonds
+<sup>1</sup> Die vom Regierungsrat dem Sportfonds zugewiesenen Gelder werden wie folgt verwendet: \*
 
-(Abs. 2 unverändert)
+- a) \* zur Errichtung und zum Ausbau sowie zu Erweiterungen und aussergewöhnlichen Verbesserungen von Sportanlagen aller Art;
+- b) \* als Zuwendung für Sportgeräte- und Materialanschaffungen der Sportorganisationen;
+- c) \* zur Unterstützung der Sporttätigkeit von kantonalen und regionalen Verbänden und Vereinen;
+- d) \* zur weiteren Unterstützung von Tätigkeiten und Projekten im Sport, insbesondere zur Durchführung von Sportveranstaltungen und Ehrungen;
+- e) \* zur Talent- und Nachwuchsförderung und zur Unterstützung erfolgreicher Sportlerinnen oder Sportler und der mit der Talentförderung beauftragten Organisationen;
+- f) \* zur Unterstützung von sportlichen Aktivitäten von Menschen mit einer Behinderung und der im Behindertensport tätigen Organisationen.
 
-612.3
+<sup>2–3</sup> … \*
 
-Sport-Toto
+###### Art. 2 Einreichung und Behandlung der Gesuche
 
-882
+<sup>1</sup> Die Verbände, Vereine und anderen Trägerschaften reichen der Fachstelle Sport bis zum 15. Oktober die Gesuche nach Art. 1 Abs. 1 lit. b, c und f mit den entsprechenden Belegen ein. \*
 
-In Ausnahmefällen können für Verwendungen nach Abs. 1 lit. d Gelder aus
-dem Sport-Toto-Fonds entnommen werden. Die Entnahme darf pro Jahr 5 %
-nicht übersteigen.
+<sup>2</sup> Gesuche für Bauprojekte sind mit Bauplänen, Baubeschrieb, detailliertem Kostenvoranschlag und Finanzierungsplan vor Baubeginn einzureichen.
 
-3
+<sup>3</sup> Beiträge für Bauprojekte werden provisorisch bewilligt. Die Auszahlung erfolgt nach Fertigstellung und Einreichung der mit den Belegen versehenen Bauabrechnungen. \*
 
-Art. 5
-Verbänden, Vereinen und andern Trägerschaften, die von Swiss Olympic
-oder von der kantonalen Sportkommission anerkannt sind, können Beiträge
-bewilligt werden für
-a) Kurse für die Aus-, Fort- und Weiterbildung von Instruktoren, Trainern,
-Schiedsrichtern, Technischen Leitern, Spiel- und Vereinsleitern usw., sofern sie nicht vom Bund, Kanton oder Swiss Olympic vollumfänglich finanziert werden,
-1
+<sup>4</sup> Das Departement Bildung stellt auf Empfehlung der kantonalen Sportkommission dem Regierungsrat mindestens einmal pro Jahr Antrag über die Verwendung der Sportfondsgelder. \*
 
-(lit. b unverändert)
-c) die Sport- und Nachwuchsförderung.
-(Abs. 2 und 3 unverändert)
+###### Art. 3 Beiträge an Sportanlagen
 
-II.
-Diese Änderung tritt sofort in Kraft
+<sup>1</sup> An die Errichtung, den Ausbau, die Erweiterung und an aussergewöhnliche Verbesserungen von Sportanlagen aller Art können Beiträge bis zu 30 Prozent der Erstellungskosten ausgerichtet werden. Für besonders förderungswürdige Sportanlagen kann der Regierungsrat auf Antrag der kantonalen Sportkommission höhere Beiträge beschliessen.
+
+<sup>2</sup> Unzulässig ist die finanzielle Unterstützung von Anlagen, deren Erstellung aufgrund gesetzlicher Verpflichtungen Sache öffentlicher Gemeinwesen ist. Ordentliche Unterhaltsarbeiten während der normalen Nutzungsdauer sowie Kosten, die unter einem andern Titel (z. B. Schule) subventioniert werden, sind nicht beitragsberechtigt.
+
+###### Art. 4 Beiträge an Sportgeräte- und Materialanschaffungen
+
+<sup>1</sup> An die Kosten von Sportgeräte- und Materialanschaffungen kann ein Beitrag bis zu maximal 50 % der Anschaffungskosten bewilligt werden. Die Sportgeräte müssen zum Ausüben der betreffenden Sportart üblich sein und in unmittelbarem Zusammenhang mit dem Sport stehen. Für persönliche Ausrüstungsgegenstände und Verbrauchsmaterial werden keine Beiträge ausgerichtet. \*
+
+###### Art. 5 Tätigkeiten von Verbänden und Vereinen
+
+<sup>1</sup> Verbänden, Vereinen und anderen Trägerschaften, die von der kantonalen Sportkommission anerkannt sind, können Beiträge bewilligt werden für \*
+
+- a) \* Kurse für die Aus-, Fort- und Weiterbildung von Instruktoren, Trainern, Schiedsrichtern, Technischen Leitern, Spiel- und Vereinsleitern usw., sofern sie nicht vom Bund, Kanton oder Swiss Olympic vollumfänglich finanziert werden;
+- b) \* Jugendlager, Kaderzusammenzüge von Auswahlmannschaften, Betrieb von Trainingszentren;
+- c) \* die Sport- und Nachwuchsförderung;
+- d) \* die Förderung von sportlichen Tätigkeiten von Menschen mit einer Behinderung.
+
+<sup>2</sup> Die Höhe der Beiträge bemisst sich nach Art und Umfang der Förderungs- und Ausbildungsmassnahmen sowie nach der Grösse der Sportorganisationen und ihrem prozentualen Anteil an Jugendmitgliedern. lnterkantonale Organisationen erhalten für die Nachwuchsförderung der Jugendmitglieder aus dem Kanton Appenzell A.Rh. die gleichen Beiträge, sofern ein entsprechender ausserrhodischer Verband fehlt. \*
+
+<sup>2<sup>bis</sup></sup> Der Gesamtbetrag der Beiträge nach Abs. 1 beträgt in der Regel 40 % des im betreffenden Jahr dem Sportfonds zugewiesenen Betrags. \*
+
+<sup>3</sup> Der Regierungsrat kann auf Antrag der kantonalen Sportkommission andere Beitragsleistungen an zeitlich begrenzte Projekte zur Förderung des Breitensports und neuer Zielgruppen beschliessen.
+
+###### Art. 5a \* Beiträge an Sportveranstaltungen und Projekte
+
+<sup>1</sup> Beiträge können ausgerichtet werden für die Durchführung von sportlichen Veranstaltungen und Wettkämpfen sowie für besondere Massnahmen und Projekte zur Förderung des Sports.
+
+<sup>2</sup> Weiter können Beiträge für Veranstaltungen, insbesondere für Weiterbildungen, Sportforen und Ehrungen verwendet werden.
+
+###### Art. 5b \* Beiträge an Talent- und Nachwuchsförderung
+
+<sup>1</sup> Für die Förderung talentierter Leistungssportlerinnen und -sportler können ergänzend zur Förderung in Vereinen und Verbänden Beiträge gesprochen werden, insbesondere für den Teil der sportlichen Förderung der Jugendlichen in Sportschulen.
+
+<sup>2</sup> Besonders erfolgreichen Sportlerinnen und Sportlern können als Zeichen der Anerkennung jeweils einmalige Prämien zugesprochen werden.
+
+###### Art. 5c \* Entscheidbefugnisse
+
+<sup>1</sup> Über einmalige Beiträge bis Fr. 5'000.– entscheidet das Departement Bildung.
+
+###### Art. 6 Kantonale Sportkommission
+
+<sup>1</sup> Die kantonale Sportkommission ist beratendes Organ des Regierungsrates und des Departements Bildung in allgemeinen Fragen des Sports und beim Vollzug dieser Verordnung. Sie setzt sich aus mindestens fünf Mitgliedern zusammen. Wahlbehörde ist der Regierungsrat.
+
+###### Art. 7 Allgemeine Bestimmungen
+
+<sup>1</sup> Bewilligte Beiträge können dem Stand des Sportfonds und der Höhe des jährlichen Anteils entsprechend in Raten ausbezahlt werden. \*
+
+<sup>2</sup> Provisorische Beitragszusicherungen an den Bau von Sportanlagen verfallen, sofern nicht innert drei Jahren nach der Zusicherung mit dem Bau der Anlage begonnen worden ist.
+
+<sup>3</sup> An Sportaktivitäten mit kommerziellem Charakter werden keine Beiträge ausgerichtet.
+
+<sup>4</sup> Missbräuchlich bezogene Beiträge können zurückverlangt werden. Die strafrechtliche Verfolgung bleibt vorbehalten. \*
+
+<sup>5</sup> … \*
+
+###### Art. 8 Übergangsbestimmungen
+
+<sup>1</sup> Beitragsgesuche, die nach dem 28. Februar 1994 eingereicht wurden, werden nach den neuen Vorschriften beurteilt.
+
+<sup>2</sup> Bis zum 28. Februar 1994 erteilte provisorische Beitragszusicherungen behalten ihre Gültigkeit bis längstens 31. Dezember 1995.
+
+###### Art. 9 Inkraftreten
+
+<sup>1</sup> Diese Verordnung ersetzt die Verordnung vom 11. März 1986[^2] und tritt sofort in Kraft.
+
+Lf. Nr. / Abl. 496
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 28.06.1994 | 28.06.1994 | Erlass | Erstfassung | 496 |
+| 16.11.2004 | 16.11.2004 | Erlasstitel | geändert | 882 / 2004, S. 963 |
+| 16.11.2004 | 16.11.2004 | Art. 1 Abs. 1, b) | geändert | 882 / 2004, S. 963 |
+| 16.11.2004 | 16.11.2004 | Art. 1 Abs. 1, d) | eingefügt | 882 / 2004, S. 963 |
+| 16.11.2004 | 16.11.2004 | Art. 1 Abs. 3 | eingefügt | 882 / 2004, S. 963 |
+| 16.11.2004 | 16.11.2004 | Art. 5 Abs. 1 | geändert | 882 / 2004, S. 963 |
+| 16.11.2004 | 16.11.2004 | Art. 5 Abs. 1, a) | geändert | 882 / 2004, S. 963 |
+| 16.11.2004 | 16.11.2004 | Art. 5 Abs. 1, c) | geändert | 882 / 2004, S. 963 |
+| 26.06.2012 | 01.08.2012 | Erlasstitel | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Ingress | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 | Titel geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1, a) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1, b) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1, c) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1, d) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1, e) | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 1, f) | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 2 | aufgehoben | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 1 Abs. 3 | aufgehoben | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 2 Abs. 1 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 2 Abs. 3 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 2 Abs. 4 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 4 Abs. 1 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 1 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 1, a) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 1, b) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 1, c) | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 1, d) | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 2 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5 Abs. 2<sup>bis</sup> | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5a | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5b | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 5c | eingefügt | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 7 Abs. 1 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 7 Abs. 4 | geändert | 1227 / 2012, S. 860 |
+| 26.06.2012 | 01.08.2012 | Art. 7 Abs. 5 | aufgehoben | 1227 / 2012, S. 860 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 28.06.1994 | 28.06.1994 | Erstfassung | 496 |
+| Erlasstitel | 16.11.2004 | 16.11.2004 | geändert | 882 / 2004, S. 963 |
+| Erlasstitel | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Ingress | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 1 | 26.06.2012 | 01.08.2012 | Titel geändert | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1, a) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1, b) | 16.11.2004 | 16.11.2004 | geändert | 882 / 2004, S. 963 |
+| Art. 1 Abs. 1, b) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1, c) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1, d) | 16.11.2004 | 16.11.2004 | eingefügt | 882 / 2004, S. 963 |
+| Art. 1 Abs. 1, d) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1, e) | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 1, f) | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 2 | 26.06.2012 | 01.08.2012 | aufgehoben | 1227 / 2012, S. 860 |
+| Art. 1 Abs. 3 | 16.11.2004 | 16.11.2004 | eingefügt | 882 / 2004, S. 963 |
+| Art. 1 Abs. 3 | 26.06.2012 | 01.08.2012 | aufgehoben | 1227 / 2012, S. 860 |
+| Art. 2 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 2 Abs. 3 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 2 Abs. 4 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 4 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 1 | 16.11.2004 | 16.11.2004 | geändert | 882 / 2004, S. 963 |
+| Art. 5 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 1, a) | 16.11.2004 | 16.11.2004 | geändert | 882 / 2004, S. 963 |
+| Art. 5 Abs. 1, a) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 1, b) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 1, c) | 16.11.2004 | 16.11.2004 | geändert | 882 / 2004, S. 963 |
+| Art. 5 Abs. 1, c) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 1, d) | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 2 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 5 Abs. 2<sup>bis</sup> | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 5a | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 5b | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 5c | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 7 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 7 Abs. 4 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 7 Abs. 5 | 26.06.2012 | 01.08.2012 | aufgehoben | 1227 / 2012, S. 860 |
+
+[^1]: IVLW, bGS 955.35
+[^2]: bGS 612.3 (lf. Nr. 207)
