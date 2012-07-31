@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.104"
 title: "Verordnung über Schulversuche an der Volksschule"
 lang: "de"
-version: "2007-09-01"
-source: "https://zh.odat.ch/cc/412.104-058.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/412.104-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23465"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,9 +42,9 @@ Der Regierungsrat beschliesst:
 
 Die Bildungsdirektion legt die Versuchsbestimmungen fest.
 
-###### § 5 Versuchsleitung – a. Ernennung
+###### § 5[^2] Versuchsleitung – a. Ernennung
 
-Die Bildungsdirektion ernennt für die Dauer eines Schulversuchs eine Versuchsleitung.
+Das Volksschulamt ernennt für die Dauer eines Schulversuchs eine Versuchsleitung.
 
 ###### § 6 b. Allgemeine Aufgaben
 
@@ -98,10 +98,11 @@ Die Versuchsleitung erstellt nach Abschluss des Schulversuchs einen Schlussberic
 
 <sup>1</sup> Der Kanton kann Versuche an nichtstaatlichen Schulen finanziell und fachlich unterstützen, sofern sie für das öffentliche Bildungswesen von Interesse sind.
 
-<sup>2</sup> Die Bildungsdirektion schliesst mit der Trägerschaft der nichtstaatlichen Schule eine Vereinbarung ab.
+<sup>2</sup> Das Volksschulamt schliesst mit der Trägerschaft der nichtstaatlichen Schule eine Vereinbarung ab.[^2]
 
 ###### § 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 [^1]: OS 62, 245; Begründung siehe ABl 2007, 1329.
+[^2]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 213; ABl 2012, 1053). In Kraft seit 1. August 2012.
