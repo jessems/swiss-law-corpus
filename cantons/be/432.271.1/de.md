@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/115519/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/115530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -248,7 +248,8 @@ für die Begabtenförderung (Art. 5 Abs. 2 Bst. e),
 
 b
 
-für die übrigen besonderen Massnahmen (Art. 5 Abs. 2 Bst. a sowie c bis f , Art. 6 und Art. 8).
+für die übrigen besonderen Massnahmen (Art. 5 Abs. 2 Bst. a sowie c bis f [c, d und f], Art. 6 und
+Art. 8).
 
 2 Die Berechnung des Lektionenpools (Sollwert) [Fassung vom 18. 1. 2012] erfolgt nach den Formeln A
 
@@ -291,13 +292,15 @@ die Anzahl aller Kinder und Schülerinnen und Schüler, die den öffentlichen Ki
 
 c
 
-der die soziale Struktur wiedergebende Sozialindex,
+der die soziale Struktur wiedergebende Schulsozialindex [Fassung vom 26. 10. 2011] ,
 
 d
 
 der Faktor Klassengrösse.
 
-2 Der Sozialindex wird gemäss dem in Anhang 3 beschriebenen 4-Indikatoren-Modell berechnet.
+2 Der Schulsozialindex [Fassung vom 26. 10. 2011] wird gemäss dem in Anhang 3 beschriebenen 4-
+
+Indikatoren-Modell berechnet.
 3 Der Faktor Klassengrösse wird mittels der in Anhang 2 wiedergegebenen Formel C1 berechnet.
 4 Die Berechnung des Lektionenpools für die übrigen besonderen Massnahmen erfolgt gemäss der in
 
@@ -311,8 +314,8 @@ Sollwert um mehr als zehn Prozent überschritten oder um mehr als fünf Prozent 
 Art. 17
 Verwendung der zugeteilten Mittel
 Die Erziehungsdirektion regelt das Nähere zur Verwendung des gemäss den Artikeln 14 bis 16
-zugeteilten Lektionenpools durch Verordnung.
 
+zugeteilten Lektionenpools durch Verordnung.
 Art. 18
 Lektionen für die Integration von Schülerinnen und Schülern mit einer Behinderung
 1 Die Zuteilung der Lektionen für die Unterstützung der Integration von Schülerinnen und Schülern mit
@@ -379,7 +382,6 @@ die besonderen Klassen und den Spezialunterricht der Volksschule besuchen.
 2 Die Schulkommission hat rechtzeitig zu verfügen, wie diese Schülerinnen und Schüler ab dem 1. August
 
 2009 geschult werden.
-
 Art. 25
 Änderung eines Erlasses
 Die Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV; BSG 430.251.0) wird
@@ -472,7 +474,8 @@ die Träger der Volksschule sind (Art. 5 Abs. 3 VSG).]
 S
 
 =
-Sozialindex (4-Indikatoren-Modell gemäss Anhang 3, wobei gilt: 1 ≤ S ≤ 1.7)
+Schulsozialindex [Fassung vom 26. 10. 2011] (4-Indikatoren-Modell gemäss Anhang 3, wobei gilt:
+1 ≤ S ≤ 1.7)
 
 K
 
@@ -483,6 +486,7 @@ C1 Faktor Klassengrösse
 K = 1 - (KK - KG) • 0.03
 Vergrösserung bzw. Verkleinerung des Lektionenpools für die übrigen besonderen Massnahmen (LÜ) um
 3 % pro ganzzahlige Abweichung der durchschnittlichen Klassengrösse in der Gemeinde [Gemeint sind
+
 Gemeinden, die Träger der Volksschule sind (Art. 5 Abs. 3 VSG).] von der durchschnittlichen Klassengrösse im
 
 Kanton. Zwischenwerte werden linear gerechnet.
@@ -498,9 +502,9 @@ Lektionenpools:
 L = (Q • AG/AK) + [B • AG /100 • S • {1 - (KK - KG) • 0.03}]
 Anhang 3
 (zu Art. 16 Abs. 2)
-Sozialindex
-Der Sozialindex wird für die Gemeinden mit Schulstandort mittels Faktorenanalyse aus den folgenden vier
-Faktoren berechnet:
+Schulsozialindex [Fassung vom 26. 10. 2011]
+Der Schulsozialindex [Fassung vom 26. 10. 2011] wird für die Gemeinden mit Schulstandort mittels
+Faktorenanalyse aus den folgenden vier Faktoren berechnet:
 1. Anteil Nicht-Schweizer Schülerinnen und Schüler
 (Quelle: Jährliche, kantonale schulstatistische Erhebung)
 2. Anteil Arbeitslose (>15-jährig)
@@ -509,13 +513,16 @@ Faktoren berechnet:
 (Quelle: Bundesamt für Statistik)
 4. Sesshaftigkeit (Anteil Einwohner mit > 5 Jahren gleiche Wohnadresse)
 (Quelle: Bundesamt für Statistik)
-Der Wertbereich des Sozialindex beträgt 1.00 bis 1.70.
-Der Sozialindex wird alle drei Jahre neu berechnet und elektronisch publiziert.
+Der Wertbereich des Schulsozialindexes [Fassung vom 26. 10. 2011] beträgt 1.00 bis 1.70.
+Der Schulsozialindex [Fassung vom 26. 10. 2011] wird alle drei Jahre neu berechnet und elektronisch
+publiziert.
 Anhang 4
 19.9.2007 V
 BAG 07–99, in Kraft am 1. 1. 2008
 Änderungen
 28.5.2008 V
 Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
+26.10.2011 V
+über den Finanz- und Lastenausgleich, BAG 11–123 (II.), in Kraft am 1. 8. 2012 [BAG 12–12]
 18.1.2012 V
 BAG 12–19, in Kraft am 1. 4. 2012
