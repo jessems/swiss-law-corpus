@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2416"
 title: "REGLEMENT über die Maturaarbeit an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2011-01-20"
-source: "https://www.lexfind.ch/tolv/90597/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/90599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18240"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.2416
 REGLEMENT
 über die Maturaarbeit an der Kantonalen Mittelschule Uri
-(vom 22. Juni 2009 1 ; Stand am 20. Januar 2011)
+(vom 22. Juni 2009 1 ; Stand am 1. August 2012)
 
 Der Mittelschulrat,
 gestützt auf Artikel 28a des Reglements vom 5. September 2002 über die
@@ -189,11 +189,11 @@ Abschlussgespräch
 
 1 Innerhalb von zwei Wochen nach der Präsentation findet ein Abschluss-
 
-gespräch von 15 bis 30 Minuten zwischen der betreuenden Lehrperson,
-dem Koreferenten oder der Koreferentin und den Lernenden statt.
+gespräch statt.
 2 An diesem Gespräch können nach Bedarf noch Fragen zur Arbeit und zur
-Präsentation gestellt werden.
-3 Im Gespräch gibt die betreuende Lehrperson den Lernenden die Gesamtnote für die Maturaarbeit bekannt und begründet sie.
+
+Präsentation gestellt werden. In diesem Fall ist die Anwesenheit der Koreferentin oder des Koreferenten erforderlich.
+3 Im Gespräch gibt die betreuende Lehrperson die Gesamtnote für die Maturaarbeit bekannt und begründet sie.
 5. Abschnitt:
 
 Beurteilung
@@ -207,38 +207,37 @@ Grundsatz
 
 Arbeit, des Arbeitsprozesses und der Präsentation. Sie wird in halben oder
 in ganzen Noten ausgedrückt. 10
-Artikel 14
+Artikel 14 11
 
 Vorgehen
 
 1 Die betreuende Lehrperson benotet die Arbeit, den Arbeitsprozess und die
 
 Präsentation. Arbeit und Präsentation werden zusätzlich durch eine Koreferentin oder einen Koreferenten beurteilt.
-2 Die betreuende Lehrperson schlägt der Koreferentin oder dem Koreferenten die Note vor. Bei Meinungsverschiedenheiten gilt das arithmetische Mittel.
-3 Ergibt die Berechnung einen Wert, der genau zwischen einer halben und
-einer ganzen Note liegt, entscheidet die betreuende Lehrperson, ob die Gesamtnote auf- oder abzurunden ist.
-Artikel 15 11
+2 Die betreuende Lehrperson schlägt der Koreferentin oder dem Koreferenten die Note vor. Bei Meinungsverschiedenheiten in der Benotung von Produkt und Präsentation gilt das arithmetische Mittel. Bei Abweichungen von
+mehr als einer Note holt die Schulleitung eine Drittmeinung ein.
+
+___________
+9
+
+Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
+2012 (AB vom 12. Oktober 2012).
+10
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+11
+Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
+2012 (AB vom 12. Oktober 2012).
+
+4
+
+10.2416
+Artikel 15 12
 
 Gewichtung
 
 Die Gewichtung der Arbeit, des Arbeitsprozesses und der Präsentation hat
 sich in folgenden Bandbreiten zu bewegen:
-
-___________
-9
-
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-10
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-11
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-
-4
-
-10.2416
 a) für Untersuchungen:
 Teilleistung
 
@@ -291,7 +290,7 @@ Maturitätsprüfungen zuzulassen.
 
 Schlussbestimmungen
 
-Artikel 17 12
+Artikel 17 13
 
 Rechtsmittel
 
@@ -301,7 +300,7 @@ Artikel 18
 
 Änderung bisherigen Rechts
 
-13
+14
 
 ___________
 12
@@ -309,7 +308,8 @@ ___________
 Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
 (AB vom 8. April 2011).
 13
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
 
 5
 
@@ -327,4 +327,8 @@ Im Namen des Mittelschulrats
 Der Präsident: Josef Arnold
 Der Sekretär: Dr. Ivo Frey
 
+14
+
 6
+
+Die Änderungen wurden in den entsprechenden Erlass eingefügt.
