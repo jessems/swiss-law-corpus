@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110577/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/110596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Art. 6
 Nombre d'élèves et nombre de classes
 
 L'Office des services centralisés de la Direction de l'instruction publique [Teneur du 27. 11. 2002] relève
-auprès des écoles le nombre d'élèves et le nombre de classes déterminants pour l'exécution. Il édicte des
+auprès des écoles le nombre d'élèves [Teneur du 26. 10. 2011] déterminants pour l'exécution. Il édicte des
 directives concernant ce recensement.
 Art. 7
 Offre de transports
@@ -152,9 +152,9 @@ Pondération et montant maximal des prestations complémentaires [Teneur du 26. 
 2 La somme des prestations complémentaires prévues aux articles 12 et 13 s'élève au maximum à 1200
 
 francs par habitant.
-3 Le Conseil-exécutif arrête chaque année, à la fin du mois de septembre au plus tard, les prestations
+3 L'Administration des finances arrête les prestations complémentaires chaque année à la fin du mois de
 
-complémentaires calculées par l'Administration des finances.
+septembre au plus tard. [Teneur du 25. 4. 2012]
 3.3 Communes supportant des charges sociodémographiques [Introduit le 26. 10. 2011]
 Art. 15 [Teneur du 26. 10. 2011]
 Fixation des prestations complémentaires
@@ -194,9 +194,9 @@ compensation du canton de Berne.
 
 4 La population résidante déterminante pour le calcul est établie conformément à l'article 5.
 5 La prestation complémentaire est calculée selon la formule C présentée en annexe.
-6 Le Conseil-exécutif arrête chaque année, à la fin du mois de septembre au plus tard, les prestations
+6 L'Administration des finances arrête les prestations complémentaires chaque année à la fin du mois de
 
-complémentaires calculées par l'Administration des finances.
+septembre au plus tard. [Teneur du 25. 4. 2012]
 4. Compensation des charges
 4.1 Généralités [Introduit le 26. 10. 2011]
 Art. 16
@@ -252,6 +252,77 @@ sociale au plus tard à la fin du mois de mai de l'année suivante.
 5 L'Administration des finances arrête les parts des communes pour la compensation des charges liées à
 
 la nouvelle répartition des tâches au plus tard à la fin du mois de mai.
+4.2 Traitements du corps enseignant à l'école enfantine et à l'école obligatoire [Introduit le 26. 10.
+2011]
+
+Art. 17a [Introduit le 26. 10. 2011]
+Répartition des coûts selon le nombre d'élèves
+a Calcul
+1 Les coûts visés à l'article 24, alinéa 4 LPFC sont répartis entre les communes en fonction du nombre
+
+d'élèves. Les enfants fréquentant un établissement privé ne sont pas pris en compte.
+2 La répartition s'effectue pour chaque degré scolaire en distinguant les coûts de l'enseignement régulier
+
+et les coûts des mesures pédagogiques particulières.
+3 50 pour cent des coûts afférents à l'enseignement régulier sont répartis en fonction du nombre d'élèves
+
+pondéré selon l'indice géo-démographique et le solde en fonction du nombre d'élèves non pondéré.
+4 75 pour cent des coûts afférents aux mesures pédagogiques particulières sont répartis en fonction du
+
+nombre d'élèves pondéré selon l'indice social scolaire et le solde en fonction du nombre d'élèves non
+pondéré.
+5 Le calcul est réalisé selon la formule D présentée en annexe.
+
+Art. 17b [Introduit le 26. 10. 2011]
+b Indice géo-démographique
+1 L'indice géo-démographique est déterminé par les facteurs suivants:
+
+a
+
+longueur des routes par habitant,
+
+b
+
+nombre d'élèves par habitant,
+
+c
+
+nombre d'élèves rapporté à la superficie.
+
+2 Il est calculé tous les cinq ans à l'aide de méthodes statistiques reconnues.
+3 Le calcul est réalisé selon la formule E présentée en annexe.
+
+Art. 17c [Introduit le 26. 10. 2011]
+c Indice social scolaire
+L'indice social scolaire correspond à celui défini à l'annexe 3 de l'ordonnance du 19 septembre 2007
+régissant les mesures pédagogiques particulières à l'école enfantine et à l'école obligatoire (OMPP) [RSB
+432.271.1].
+Art. 17d [Introduit le 26. 10. 2011]
+d Réglementation dérogatoire
+1 Si les coûts imputables à une commune au sens de l'article 24, alinéa 6 LPFC excèdent 400 francs par
+
+habitant en incluant les participations aux frais de traitement conformément aux articles 24b et 24e LPFC,
+la Direction de l'instruction publique peut augmenter la participation cantonale.
+2 L'augmentation de la participation cantonale peut être autorisée, en particulier, si
+
+a
+
+la commune gère sa propre école du fait de sa situation au sein de la région linguistique;
+
+b
+
+la commune présente une longueur des routes par habitant au sens de l'article 13 et une
+superficie par habitant au sens de l'article 12 supérieures à celles de 85 pour cent des
+communes du canton, ou si
+
+c
+
+la proportion des élèves rapportée à la population de la commune est supérieure à celle de 85
+pour cent des communes du canton.
+
+3 L'augmentation de la participation cantonale représente au plus 70 pour cent des coûts qui dépassent la
+
+valeur fixée à l'alinéa 1.
 Art. 18
 Budgétisation et paiement des acomptes
 1 Des acomptes mensuels sont versés pendant l'année en cours sur la part des communes dans la
@@ -371,6 +442,7 @@ suivante. [Teneur du 26. 10. 2011]
 
 annuels, les communes doivent les communiquer à l'Administration des finances.
 7. Dispositions transitoires et finales
+
 Art. 27
 Transfert de la charge fiscale
 1 Le conseil communal informe l'organe compétent pour arrêter le budget et la quotité d'impôt du mode de
@@ -429,19 +501,19 @@ Les actes législatifs suivants sont modifiés:
 3. Ordonnance du 23 août 1995 sur la participation des communes aux coûts des transports publics
 (OPCTP): [RSB 762.415]
 4. Ordonnance cantonale du 24 mars 1999 sur la protection des eaux (OPE): [RSB 821.1]
-
 Art. 32
 Abrogation d'un acte législatif
 L'ordonnance du 20 mai 1992 sur la péréquation financière (OPFin; RSB 631.111) est abrogée.
 Art. 33
 Entrée en vigueur
+
 Les articles 5, 27 et 30 de la présente ordonnance entrent en vigueur le 1er octobre 2001, les autres
 articles le 1er janvier 2002.
 Berne, le 22 août 2001
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-Annexe
+Annexe [Teneur du 26. 10. 2011]
 A Prestation complémentaire liée à la superficie (art. 12)
 Coefficient
 
@@ -757,7 +829,7 @@ Modifications
 ROB 03–5 (art. 18); O sur l'organisation et les tâches de la Direction de l'instruction publique (O
 d'organisation INS, OO INS); en vigueur dès le 1. 1. 2003
 26.10.2011 O
-ROB 11–123; en vigueur dès le 1. 1. 2012
+ROB 11–123; en vigueur dès le 1. 1. 2012 et le 1. 8. 2012 [ROB 12–12]
 Disposition transitoire
 L'Office des services centralisés de la Direction de l'instruction publique établit un décompte
 supplémentaire au 31 juillet 2012 pour la compensation des charges des traitements du corps enseignant,
@@ -766,7 +838,7 @@ en vue du passage au décompte sur l'année scolaire.
 ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle;
 en vigueur dès le 1. 1. 2012
 21.12.2011 O
-ROB 12–12; en vigueur dès le 1. 1. 2012
+ROB 12–12; en vigueur dès le 1. 1. 2012 et le 1. 8. 2012
 La modification du 26 octobre 2011 [ROB 11–123] de l'ordonnance du 22 août 2001 sur la péréquation
 financière et la compensation des charges (OPFC) est modifiée comme suit:
 Entrée en vigueur
@@ -781,3 +853,6 @@ b
 
 le 1er janvier 2012:
 les autres modifications.
+
+25.4.2012 O
+ROB 12–39; en vigueur dès le 1. 8. 2012
