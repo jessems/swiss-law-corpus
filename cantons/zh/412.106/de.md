@@ -3,18 +3,18 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131923/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/131930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "pdf"
 ---
 
-Verordnung über die Finanzierung der Sonderschulung
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
 412.106
 
 Verordnung
-über die Finanzierung der Sonderschulung
+über die Finanzierung der Sonderschulung (VFiSo)7
 (vom 5. Dezember 2007)1
 Der Regierungsrat beschliesst:
 
@@ -30,8 +30,8 @@ Allgemeinen
 Wohnsitz trägt die Wohngemeinde desjenigen Elternteils die Kosten,
 bei dem die Schülerin oder der Schüler wohnt oder wohnen würde.
 3 Die Wohngemeinde kann von den Eltern einen angemessenen
-Beitrag für auswärtige Verpflegung erheben. Die Bildungsdirektion
-legt die Höchstansätze fest.
+Beitrag für auswärtige Verpflegung erheben. Das Volksschulamt legt
+die Höchstansätze fest.7
 § 3. Sind Primar- und Oberstufenschulgemeinden getrennt, trägt b. Aufteilung
 unter den Schuldie Oberstufenschulgemeinde die Kosten der Sonderschulung ab:
 gemeinden
@@ -48,41 +48,42 @@ bei stationären
 b. die Hälfte der gesamten Kosten, wenn die Einweisung aus schu- Massnahmen
 lischen und aus sozialen Gründen erfolgt oder die Gründe für die
 Einweisung nicht eindeutig feststellbar sind.
-2 Die Bildungsdirektion legt für die verschiedenen Angebote in
-den Schulheimen Pauschalen fest.
+2 Das Volksschulamt legt für die verschiedenen Angebote in den
+Schulheimen Pauschalen fest.7
 3 Die zuständigen Gemeindeorgane arbeiten zusammen. Sie bestimmen, wer den Vertrag mit dem Schulheim abschliesst.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
 412.106
 Beitragsberechtigung
 
-Verordnung über die Finanzierung der Sonderschulung
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
-§ 5. 1 Der Kanton richtet Kostenanteile nur an Sonderschulen und
-Schulheime aus, die über eine Bewilligung verfügen und einem öffentlichen Bedürfnis entsprechen.
+§ 5. 1 Das Volksschulamt richtet Kostenanteile an Sonderschulen
+und Schulheime aus, die über eine Bewilligung verfügen und einem
+öffentlichem Bedürfnis entsprechen.8
 2 Ein öffentliches Bedürfnis besteht, wenn
 a. die Einrichtung in die kantonale Angebotsstruktur passt und
 b. nicht genügend Plätze in vergleichbaren, beitragsberechtigten Sonderschulen oder Schulheimen vorhanden sind.
-§§ 6 und 7.8
+§§ 6 und 7.6
 
 B. Sonderschulen
 Beitragsberechtigte
 Betriebskosten
 
-§ 8.7 1 Bei kommunalen Sonderschulen trägt der Kanton 50% der
-beitragsberechtigten Personalkosten.
-2 Bei Sonderschulen mit privater Trägerschaft richtet der Kanton
-Beiträge an die beitragsberechtigten Personalkosten aus. Er beteiligt
+§ 8.8 1 Der Kanton trägt 50% der beitragsberechtigten Personalkosten bei kommunalen Sonderschulen.
+2 Das Volksschulamt richtet Sonderschulen mit privater Trägerschaft
+Beiträge an die beitragsberechtigten Personalkosten aus. Es beteiligt
 sich an weiteren Betriebskosten, die für die Sonderschulung notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
-3 Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur
-so weit vergütet, als die Besoldungen gemäss Lehrpersonalverordnung5
-und Personalverordnung2 für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
+3 Das Volksschulamt legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur
+so weit vergütet, als die Löhne gemäss Lehrpersonalverordnung vom
+19. Juli 20004 und Personalverordnung vom 16. Dezember 19982 für die
+entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
 4 Die Bildungsdirektion erlässt Richtlinien zur Berechnung der
 beitragsberechtigten Betriebskosten und der von ihr geleisteten Kostenanteile sowie zur einheitlichen Rechnungslegung und zur Berichterstattung.
-§ 9.8
+§ 9.6
 
 Beiträge an
 Sonderschulen
@@ -99,11 +100,11 @@ b. Kostenanteile
 an private
 Trägerschaften
 
-§ 11. 1 Die Bildungsdirektion legt die Kostenanteile an die Sonderschulen mit privaten Trägerschaften nach deren finanziellen Verhältnissen fest.
+§ 11. 1 Das Volksschulamt legt die Kostenanteile an die Sonderschulen mit privaten Trägerschaften nach deren finanziellen Verhältnissen fest.7
 
 2
 
-Verordnung über die Finanzierung der Sonderschulung
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
 412.106
 
@@ -112,7 +113,7 @@ Spenden richtet sich nach den Richtlinien der Interkantonalen Vereinbarung für 
 3 Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das
 Volksschulamt kann Teilzahlungen gewähren.
 
-§ 12.7 1 Als beitragsberechtigte Investitionen gelten Schulhaus- c. Investitionsanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb not- beiträge
+§ 12.5 1 Als beitragsberechtigte Investitionen gelten Schulhaus- c. Investitionsanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb not- beiträge
 wendigen Nebengebäude und die für den Schulunterricht erforderlichen
 Aussenanlagen.
 2 Die Bildungsdirektion und die Baudirektion erlassen gemeinsame
@@ -122,104 +123,91 @@ Bemessung der Staatsbeiträge.
 ausgerichtet werden.
 
 C. Schulheime
-§ 13. 1 Die Bildungsdirektion legt für jedes Schulheim mit priva- Kalkulierte
-ter Trägerschaft die kalkulierten beitragsberechtigten Nettotageskos- beitragsberechtigte Nettoten gesondert fest.
-tageskosten
-2 Die kalkulierten beitragsberechtigten Nettotageskosten berechnen
-sich aufgrund der kalkulierten beitragsberechtigten Bruttotageskosten
-gemäss § 16 abzüglich der Beiträge des Bundes und der Leistungen
-Dritter. Die Anrechenbarkeit von Spenden richtet sich nach den
-IVSE-Richtlinien.
-3 Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das
-Volksschulamt kann Teilzahlungen gewähren.
-§ 14. 1 Die Bildungsdirektion stellt für jedes Schulheim die zur Datenblatt
-Berechnung des kantonalen Kostenanteils erforderlichen Angaben
-zusammen (Datenblatt).
-2 Das Datenblatt stellt eine rechnerische Grundlage dar und ist
-Bestandteil der von der Bildungsdirektion erlassenen Verfügung.
+§ 13.8 1 Das Volksschulamt richtet Schulheimen mit privater Trä- Beitragsgerschaft Beiträge an die beitragsberechtigten Personalkosten aus. Es berechtigte
+beteiligt sich an weiteren Betriebskosten, die für die Sonderschulung Kosten
+notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen
+Betriebsführung anfallen.
+2 Das Volksschulamt legt die Zahl der beitragsberechtigten Stellen
+gestützt auf das Rahmenkonzept fest.
+3 Die Personalkosten werden nur so weit vergütet, als die Löhne
+gemäss Lehrpersonalverordnung4 und Personalverordnung2 für die entsprechenden Lehr- und Fachpersonen ausgerichtet werden.
+§ 14.8 1 Die Bildungsdirektion legt für die Kosten der Sonder- Versorgertaxe
+schulung im Schulheim eine Versorgertaxe fest. Übersteigt die Versorgertaxe die dafür budgetierten Kosten, senkt das Volksschulamt die
+Versorgertaxe.
+2 Das Schulheim stellt die Versorgertaxe den zuweisenden Behörden aus dem Kanton Zürich in Rechnung.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
 412.106
 
-Verordnung über die Finanzierung der Sonderschulung
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
-3
+Kostenanteile
+des Kantons
+a. An die
+Betriebskosten
 
-Es wird durch die Bildungsdirektion angepasst bei:
-a. massgeblichen Veränderungen der kantonalen Rahmenbedingungen,
-b. einer von der Bildungsdirektion anerkannten Änderung des Rahmenkonzeptes.
-Beitragsberechtigte Stellen
+§ 15.8 1 Das Volksschulamt richtet den Schulheimen einen Kostenanteil aus für die Sonderschulung von Schülerinnen und Schülern
+mit zivilrechtlichem Wohnsitz im Kanton Zürich.
+2 Es entrichtet an den Unterricht in Tagessonderschulen von Schulheimen einen Kostenanteil für Schülerinnen und Schülern mit Aufenthaltsort im Kanton Zürich.
+3 Der Kostenanteil wird aufgrund der beitragsberechtigten Betriebskosten berechnet. Davon werden abgezogen:
+a. Beiträge der einweisenden Behörden und des Bundes,
+b. Leistungen Dritter,
+c. angebotsbezogene Erträge,
+d. Spenden ohne Verfügungseinschränkung.
+4 Spenden mit einschränkender Zweckbestimmung werden nach
+den Richtlinien der Interkantonalen Vereinbarung für soziale Einrichtungen zur Leistungsabgeltung und zur Kostenrechnung (IVSE-Richtlinie LAKORE) angerechnet.
 
-§ 15. Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen fest.
+b. An die
+Investitionskosten
 
-Kalkulierte
-beitragsberechtigte Bruttotageskosten
-a. Grundsatz
+§ 16.8 Die Beitragsberechtigung für Wohnbauten richtet sich nach
+der Regelung für Jugendheime. Im Übrigen gilt für die Beitragsberechtigung § 12.
 
-§ 16. Die kalkulierten beitragsberechtigten Bruttotageskosten
-berechnen sich aus dem kalkulierten anrechenbaren Nettoaufwand
-geteilt durch die Sollauslastung.
+Budgetierung
 
-b. Kalkulierter
-anrechenbarer
-Nettoaufwand
-
-§ 17. Die Bildungsdirektion legt für jedes Angebot den zur Umsetzung des bewilligten Rahmenkonzeptes erforderlichen Personal-,
-Liegenschaften- und Sachaufwand einschliesslich Fremdkapitalkosten fest. Aus diesem Betrag, abzüglich der anrechenbaren Erträge und
-Aufwandminderungen, ergibt sich der kalkulierte anrechenbare Nettoaufwand.
-
-c. Sollauslastung
-
-§ 18.6 1 Die Sollauslastung beträgt:
-a. 95% in Sonderschulheimen im Behindertenbereich,
+§ 17.8 1 Die Trägerschaft des Schulheims reicht dem Volksschulamt bis spätestens 30. September das Budget für das Folgejahr zu den
+beitragsberechtigten Angeboten ein.
+2 Das Budget enthält:
+a. den erforderlichen Personalaufwand auf der Grundlage der vom
+Volksschulamt festgelegten Zahl an beitragsberechtigten Stellen,
+b. den Liegenschaften- und den Sachaufwand einschliesslich der
+Fremdkapitalkosten,
+c. die anrechenbaren Erträge und Aufwandminderungen.
+3 Bei der Budgetierung der Erträge aus der Belegung ist von folgender Auslastung auszugehen:
+a. 95% in Schulheimen im Behindertenbereich,
 b. 90% in allen anderen Schulheimen.
-2 Das Volksschulamt kann in besonderen Fällen die Sollauslastung
-um höchstens 5% verringern.
-
-Abgeltung der
-durch das Schulheim erbrachten
-Leistungen
-
-§ 19. 1 Der Kanton vergütet den Schulheimen pro anrechenbaren
-Aufenthaltstag die kalkulierten beitragsberechtigten Nettotageskosten abzüglich der Versorgertaxen.
-2 Die Schulheime stellen den zuweisenden Behörden aus dem Kanton Zürich pro anrechenbaren Aufenthaltstag die im Datenblatt festgelegte Versorgertaxe in Rechnung.
-3 Der Kanton richtet den Schulheimen Kostenanteile aus für Kinder und Jugendliche mit zivilrechtlichem Wohnsitz im Kanton Zürich.
-4 An den Unterricht in Tagessonderschulen von Schulheimen entrichtet er Beiträge für Kinder und Jugendliche mit Aufenthaltsort im
-Kanton Zürich.
-
-Schwankungsfonds
-
-§ 20. Die Schulheime bilden einen Schwankungsfonds zum Ausgleich von Schwankungen des Betriebsergebnisses.
+4 Unterschreitungen der Auslastung gemäss Abs. 3 sind zu begründen und Massnahmen für eine bessere Auslastung vorzuschlagen.
+5 Bei Zuweisungen aus anderen Kantonen bildet das Budget die
+Grundlage für Vorschusszahlungen des Wohnkantons gemäss der IVSERichtlinie LAKORE.
 
 4
 
-Verordnung über die Finanzierung der Sonderschulung
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
 412.106
 
-§ 21. 1 Die Trägerschaft führt
-Rechnungsa. für jedes von ihr betriebene Schulheim eine eigene, transparente, legung
-nach Angeboten gemäss Datenblatt getrennte Kostenrechnung,
-b. für jeden nicht beitragsberechtigten Betrieb eine gesonderte Rechnung.
-2 Die Liegenschaften sind dem jeweiligen Betriebszweck zuzuordnen.
-3 Die Rechnungslegung weist die Beiträge des Bundes und Leistungen Dritter aus und richtet sich unter Berücksichtigung der Richtlinien
-der Bildungsdirektion nach den IVSE-Richtlinien.
-§ 22. Das Schulheim erstattet dem Volksschulamt jährlich Bericht. Berichterstattung
-1
-
-§ 23.
-Schliesst das abgelaufene Rechnungsjahr mit einem Ver- Massnahmenlust ab, der nicht aus dem Schwankungsfonds gedeckt werden kann, plan
-informiert die Trägerschaft des Schulheims unverzüglich das Volksschulamt. Sie legt diesem einen Bericht vor, zusammen mit den erforderlichen Nachweisen.
-2 Das Volksschulamt prüft gemeinsam mit der Trägerschaft die Notwendigkeit eines Massnahmenplans.
-§ 24. Die Bildungsdirektion erlässt Richtlinien zur Berechnung Richtlinien
-der beitragsberechtigten Bruttotageskosten und der Kostenanteile sowie
-zur einheitlichen Rechnungslegung und -prüfung und zur Berichterstattung.
-§ 25.7 1 Für die Beitragsberechtigung gilt § 12.
-Investitions2 Die Beitragsberechtigung für Wohnbauten richtet sich nach der beiträge
-Regelung für Jugendheime.
+§ 18.8 1 Das Volksschulamt genehmigt innert dreier Monate das Teilzahlungen
+Budget und legt den voraussichtlichen Kostenanteil fest. Es leistet für und Schlussdas laufende Jahr Teilzahlungen höchstens im Umfang des voraussicht- abrechnung
+lichen Kostenanteils. Diese werden in der Regel hälftig per Ende März
+und Ende Juli geleistet.
+2 Das Volksschulamt verfügt die definitive Höhe des Kostenanteils
+nach erfolgter Berichterstattung gemäss § 19. Es berücksichtigt dabei
+die finanzielle Leistungsfähigkeit der Trägerschaft.
+3 Die Bildungsdirektion kann Richtlinien zur Ausrichtung der Kostenanteile erlassen.
+§ 19.8 1 Die Trägerschaft führt für jedes von ihr betriebene Schul- Rechnungsheim eine eigene Kostenrechnung. Die Rechnungslegung richtet sich legung und
+Berichtnach der IVSE-Richtlinie LAKORE.
+erstattung
+2 Das Schulheim erstattet dem Volksschulamt jährlich Bericht. Die
+Berichterstattung erfolgt bis zum 30. April des Folgejahres und umfasst
+insbesondere:
+a. die revidierte Jahresrechnung (Bilanz, Erfolgsrechnung, Anhang),
+b. den Bericht der externen Revisionsstelle,
+c. die Berichterstattungsformulare, insbesondere den Betriebsabrechnungsbogen und die Bilanz gemäss Kontenrahmen für soziale Einrichtungen IVSE von CURAVIVA, das Personalformular sowie
+den Belegungsnachweis.
+§§ 20–25.9
 
 D. Schlussbestimmung
 § 26. Diese Verordnung tritt am 1. Januar 2008 in Kraft.
@@ -231,28 +219,38 @@ Inkrafttreten
 OS 62, 550; Begründung siehe ABl 2007, 2280.
 LS 177.11.
 3 LS 412.100.
-4 LS 412.105.
+4 LS 412.311.
 2
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
 412.106
 
-Verordnung über die Finanzierung der Sonderschulung
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
-Anhang8
+Anhang6
+
+Übergangsbestimmung zur Änderung vom 26. September 2012
+(OS 67, 430)
+1
+
+Die im Schwankungsfonds gemäss § 20 dieser Verordnung in der
+Fassung vom 5. Dezember 2007 per 31. Dezember 2011 geäufneten
+Mittel werden bei der Ausrichtung der Kostenanteile berücksichtigt.
+2 Sie sind gesondert zu bilanzieren.
 
 5
 
-LS 412.311; heute: Lehrpersonalverordnung.
-Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In
-Kraft seit 1. Januar 2010.
-7 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In
+Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
-8 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886).
+6 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886).
 In Kraft seit 1. Januar 2012.
-6
+7 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 216; ABl 2012, 1053). In Kraft
+seit 1. August 2012.
+8 Fassung gemäss RRB vom 26. September 2012 (OS 67, 430; ABl 2012-10-05).
+In Kraft seit 1. Januar 2012.
+9 Aufgehoben durch RRB vom 26. September 2012 (OS 67, 430; ABl 2012-1005). In Kraft seit 1. Januar 2012.
 
 6
