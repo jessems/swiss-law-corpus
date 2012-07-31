@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.600"
 title: "Verwaltungsverfahrensgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5166/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/5168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1394"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 1
 
 172.600
@@ -28,7 +28,8 @@ Art. 12
 
 Dieses Gesetz findet Anwendung auf Verfahren vor den Verwaltungsbehörden des
 Kantons, der Bezirke, der Feuerschaugemeinde Appenzell sowie der Schul- und
-Kirchgemeinden, soweit diese durch Verfügungen in erster Instanz oder im Rechtsmittelverfahren zu erledigen sind.
+Kirchgemeinden, soweit diese durch Verfügungen in erster Instanz oder im
+Rechtsmittelverfahren zu erledigen sind.
 
 Geltungsbereich
 
@@ -55,15 +56,15 @@ Als Verfügungen gelten auch Vollstreckungsverfügungen, Zwischenverfügungen,
 Einspracheentscheide, Rekursentscheide, Entscheide im Rahmen einer Revision
 und die Erläuterung.
 
-1 Mit Revisionen vom 29. April 2001, 27. April 2003, 30. April 2006, 29. April 2007, 27. April 2008 und
-26. April 2009.
+1 Mit Revisionen vom 29. April 2001, 27. April 2003, 30. April 2006, 29. April 2007, 27. April 2008,
+26. April 2009 und 29. April 2012.
 2 Abgeändert (Abs. 2) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert
 (Abs. 2) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
 
 Verfügungen
 a. Begriff
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 172.600
 
@@ -126,7 +127,7 @@ Rechtsmittel gegen die Verfügung zusteht.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 3
 
 172.600
@@ -173,8 +174,8 @@ a) in der Sache ein persönliches Interesse haben;
 b) selbst, Personen, die mit Ihnen verheiratet sind, in eingetragener Partnerschaft
 leben oder eine faktische Lebensgemeinschaft führen, ihre Verwandten und
 Verschwägerten in gerader Linie oder bis zum zweiten Grad in der Seitenlinie,
-Personen, sofern deren Ehegatten oder eingetragene Partner Geschwister sind,
-ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
+Personen, sofern deren Ehegatten oder eingetragene Partner Geschwister
+sind, ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
 c) Vertreter einer Partei sind oder für eine Partei in der gleichen Sache tätig waren;
 d) in einer unteren Verwaltungsbehörde sich mit der gleichen Sache befasst haben;
 e) aus anderen Gründen in der Sache befangen erscheinen.
@@ -187,7 +188,7 @@ b) bei Bezirksräten aus dem gemäss der Aufzählung von Art. 15 Abs. 1 KV nachf
 
 Ausstand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 172.600
 
@@ -196,14 +197,12 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 Ist eine übrige Verwaltungsbehörde zufolge Ausstands nicht beschlussfähig, so
-entscheidet an ihrer Stelle die durch die Standeskommission im Einzelfall bestimmte
-Verwaltungsbehörde.
+entscheidet an ihrer Stelle die durch die Standeskommission im Einzelfall bestimmte Verwaltungsbehörde.
 4
 
 Ist der Ausstand streitig, so entscheidet darüber die Standeskommission; bei strittigen Ausstandsbegehren gegen Standeskommissionsmitglieder ist in Abwesenheit
 der Betroffenen zu entscheiden.
 Art. 10
-
 Vertretung
 
 1
@@ -226,12 +225,12 @@ Art. 11
 Amtssprache
 
 Verwaltungsbehörden und Parteien bedienen sich der deutschen Sprache.
-Art. 12
 
 Eingaben
 
 1
 
+Art. 12
 Begehren sind mit einer kurzen Begründung schriftlich einzureichen.
 
 2
@@ -251,29 +250,29 @@ c) Auskünfte oder Zeugnisse von Drittpersonen;
 d) Augenschein;
 e) Gutachten von Sachverständigen;
 f) Amtsberichte.
-Art. 14
 
 b. Mitwirkung der
 Parteien
 
 1
 
+Art. 14
 Die Parteien sind verpflichtet, an der Feststellung des Sachverhalts mitzuwirken:
 a) in einem Verfahren, das sie durch ihr Begehren eingeleitet haben;
 b) in einem anderen Verfahren, soweit sie darin selbständige Begehren stellen;
 c) soweit ihnen nach einem anderen kantonalen Gesetz eine weitergehende Auskunfts- oder Offenbarungspflicht obliegt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 5
 
 172.600
 
 2
 
-Die Verwaltungsbehörde setzt den Parteien für die notwendige und zumutbare Mitwirkung angemessene Fristen an. Werden die Fristen nicht eingehalten, so kann die
-Verwaltungsbehörde ohne Rücksicht auf die Säumigen verfügen beziehungsweise
-braucht auf deren Begehren im Sinne von Abs. 1 nicht einzutreten, wenn sie dies
-angedroht hat.
+Die Verwaltungsbehörde setzt den Parteien für die notwendige und zumutbare
+Mitwirkung angemessene Fristen an. Werden die Fristen nicht eingehalten, so kann
+die Verwaltungsbehörde ohne Rücksicht auf die Säumigen verfügen beziehungsweise braucht auf deren Begehren im Sinne von Abs. 1 nicht einzutreten, wenn sie
+dies angedroht hat.
 Art. 15
 1
 
@@ -328,7 +327,7 @@ Sie wendet das Recht von Amtes wegen an.
 Beschlussfassung
 a. im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 172.600
 
@@ -366,19 +365,21 @@ Art. 23
 
 Berichtigung
 
-Offenkundige Versehen einer Verfügung wie Schreibfehler, Rechnungsirrtümer oder
-irrige Bezeichnung der Parteien kann die Verwaltungsbehörde ohne weiteres berichtigen lassen.
+Offenkundige Versehen einer Verfügung wie Schreibfehler, Rechnungsirrtümer oder irrige Bezeichnung der Parteien kann die Verwaltungsbehörde ohne weiteres
+berichtigen lassen.
+Art. 24
 
 Widerruf
 
 1
 
-Art. 24
-Verfügungen können durch die erlassende Behörde oder durch die Aufsichtsbehörde geändert oder aufgehoben werden, wenn der Widerruf die Betroffenen nicht belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
+Verfügungen können durch die erlassende Behörde oder durch die Aufsichtsbehörde geändert oder aufgehoben werden, wenn der Widerruf die Betroffenen nicht
+belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
 2
 
 Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden, so hat er
-Anspruch auf Entschädigung, wenn ihn am Widerruf kein Verschulden trifft. Der Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
+Anspruch auf Entschädigung, wenn ihn am Widerruf kein Verschulden trifft. Der
+Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
 Art. 25
 Rückgabe von
 Akten
@@ -389,7 +390,7 @@ Ist eine Verfügung widerrufen oder ist ihre Rechtswirkung aus einem anderen
 Grunde nicht oder nicht mehr gegeben, so kann die Verwaltungsbehörde die Urkunden und andere Sachen, die zum Nachweis von Rechten aus der Verfügung
 oder zu deren Ausübung bestimmt waren, ohne Entschädigung zurückfordern.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 7
 
 172.600
@@ -415,14 +416,13 @@ Art. 27
 
 Die Fristbestimmung richtet sich nach dem kantonalen Gesetz über den Fristenlauf.
 
+Fristen
+a. Bestimmung
+
 2
 
 Wird eine Eingabe rechtzeitig einer unzuständigen Stelle eingereicht, gilt die Frist
 als eingehalten.
-
-Fristen
-a. Bestimmung
-
 3
 
 Die Gerichtsferien gelten im Verfahren vor Verwaltungsbehörden nicht.
@@ -437,7 +437,8 @@ b. Verlängerung
 
 2
 
-Von der Verwaltungsbehörde bestimmte Fristen können aus zureichenden und gehörig bescheinigten Gründen erstreckt werden, wenn das Gesuch vor Ablauf der
+Von der Verwaltungsbehörde bestimmte Fristen können aus zureichenden und
+gehörig bescheinigten Gründen erstreckt werden, wenn das Gesuch vor Ablauf der
 Frist gestellt worden ist.
 Art. 29
 Wiederherstellung einer Frist kann erteilt werden, wenn der Gesuchsteller oder sein
@@ -447,8 +448,7 @@ Vertreter unverschuldet abgehalten worden ist, innert der Frist zu handeln, binn
 c. Wiederherstellung
 
 Art. 30
-Für Verfügungen im nichtstreitigen Verwaltungsverfahren wird eine Gebühr verlangt,
-sofern dies ein Gesetz vorsieht.
+Für Verfügungen im nichtstreitigen Verwaltungsverfahren wird eine Gebühr verlangt, sofern dies ein Gesetz vorsieht.
 
 Gebühren
 
@@ -466,7 +466,7 @@ Die Bussen fallen dem Gemeinwesen zu, dessen Behörde sie auferlegt hat.
 
 Ordnungsbussen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 172.600
 
@@ -492,12 +492,12 @@ a) die Befreiung von den Kosten im Rechtsmittelverfahren;
 b) die Bestellung eines Rechtsvertreters, soweit die anwaltliche Vertretung als
 notwendig erscheint; dieser wird durch den Staat entschädigt, sofern kein
 Rückgriff auf die kostenpflichtige Gegenpartei möglich ist.
+Art. 34
 
 c. Verfahren
 
 1
 
-Art. 34
 Gesuche um unentgeltliche Rechtspflege können mit einer kurzen Begründung,
 unter Einreichung der Akten und Angabe der Parteibegehren, jederzeit bei der
 Standeskommission gestellt werden.
@@ -528,7 +528,7 @@ Berechtigung
 Zur Ergreifung eines Rechtsmittels ist berechtigt:
 a) wer in der Sache besonders betroffen ist;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 9
 
 b)
@@ -568,10 +568,13 @@ Form und Frist
 2
 
 Fehlt die Rechtsmittelbelehrung, wird zu Unrecht die Weiterziehbarkeit ausgeschlossen oder ist die Belehrung über das Rechtsmittel fehlerhaft, so beträgt die
-Beschwerdefrist 30 Tage. Wird von der Behörde eine längere als die gesetzlich vorgeschriebene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis zum
-Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
+Beschwerdefrist 30 Tage. Wird von der Behörde eine längere als die gesetzlich
+vorgeschriebene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis
+zum Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist
+angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
 Art. 40
-Der Rechtsschrift ist die angefochtene Verfügung samt allfälligen Beweismitteln beizulegen. Soweit dies nicht möglich ist, sind sie zu bezeichnen.
+Der Rechtsschrift ist die angefochtene Verfügung samt allfälligen Beweismitteln
+beizulegen. Soweit dies nicht möglich ist, sind sie zu bezeichnen.
 
 Beilagen
 
@@ -590,13 +593,13 @@ auf das Rechtsmittel nicht eingetreten werde.
 
 Mängel
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 172.600
 
 10
 
-Art. 42
+Art. 421
 Aufschiebende
 Wirkung
 
@@ -606,15 +609,19 @@ Einsprache und Rekurs haben aufschiebende Wirkung, wenn die Vorinstanz nicht
 wegen Gefahr die Vollstreckung anordnet.
 2
 
-Die Rechtsmittelbehörde kann eine gegenteilige Verfügung treffen. Zudem kann sie
-selbst vorsorgliche Massnahmen zur Erhaltung des Zustandes oder zur Sicherung
-bedrohter rechtlicher Interessen anordnen. Diese Verfügungen sind endgültig.
+Die Rechtsmittelbehörde kann eine gegenteilige Verfügung treffen. Zudem kann
+sie selbst vorsorgliche Massnahmen zur Erhaltung des Zustandes oder zur Sicherung bedrohter rechtlicher Interessen anordnen. Diese Verfügungen sind endgültig.
 3
 
+Rekurse gegen Disziplinarmassnahmen, welche von Lehrern oder Schulräten verhängt werden, haben keine aufschiebende Wirkung. Die Rechtsmittelinstanz kann
+die aufschiebende Wirkung anordnen; die Verfügung darüber ist endgültig. Bei
+Schulausschlüssen gelten Abs. 1 und 2.
+4
+
 Der Erläuterung, der Wiedererwägung, der Rechtsverweigerungsbeschwerde und
-der Aufsichtsanzeige sowie der Anfechtung von Verfügungen darüber kommen nur
-aufschiebende Wirkung zu, wenn dies durch die Rechtsmittelbehörde verfügt wird.
-Diese Verfügungen sind endgültig.
+der Aufsichtsanzeige sowie der Anfechtung von Verfügungen über solche Anträge
+kommt nur aufschiebende Wirkung zu, wenn die Rechtsmittelbehörde dies verfügt;
+die Verfügung darüber ist endgültig.
 Art. 43
 Aktenüberweisung
 
@@ -649,26 +656,28 @@ Die Verwaltungsbehörden im Sinne dieses Gesetzes erheben für Rechtsmittelentsc
 Die nähere Ausgestaltung des Gebührentarifs wird auf dem Verordnungsweg geregelt.
 3
 
-Die Auslagen für Augenscheine, Zeugenbefragungen, Expertisen usw. werden entsprechend dem tatsächlichen Aufwand zu den Kosten im Sinne von Abs. 1 hinzugerechnet.
-Art. 47
-b. Kostentragung
+Die Auslagen für Augenscheine, Zeugenbefragungen, Expertisen usw. werden
+entsprechend dem tatsächlichen Aufwand zu den Kosten im Sinne von Abs. 1 hinzugerechnet.
 
-1
+1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
 
-Die Partei, welche mit ihren Begehren ganz oder teilweise unterliegt, hat die Kosten
-des Rechtsmittelverfahrens zu tragen.
-2
-
-Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges Verhalten oder
-durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen
-Lasten. Ferner hat jeder Beteiligte die Kosten zu übernehmen, die durch nachträgli-
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 11
 
 172.600
 
-ches Vorbringen von Begehren, Tatsachen oder Beweismitteln entstehen, deren
+Art. 47
+1
+
+Die Partei, welche mit ihren Begehren ganz oder teilweise unterliegt, hat die Kosten des Rechtsmittelverfahrens zu tragen.
+
+b. Kostentragung
+
+2
+
+Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges Verhalten oder
+durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen
+Lasten. Ferner hat jeder Beteiligte die Kosten zu übernehmen, die durch nachträgliches Vorbringen von Begehren, Tatsachen oder Beweismitteln entstehen, deren
 rechtzeitige Geltendmachung ihm möglich und zumutbar gewesen wäre.
 3
 
@@ -688,7 +697,8 @@ Kosten
 Art. 49
 Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich das Rechtsmittelverfahren sachgemäss nach den übrigen Vorschriften dieses Gesetzes.
 
-Ergänzende Vorschriften
+Ergänzende
+Vorschriften
 
 B. Rechtsmittel
 Art. 501
@@ -706,21 +716,20 @@ Planungszonen;
 3. beim Erschliessungsträger gegen aufgelegte Erschliessungs- und Perimeterpläne.
 c) Auf dem Gebiet des Umweltschutzrechts:
 beim Bezirksrat gegen die Zuordnung von Empfindlichkeitsstufen.
-d) Auf dem Gebiete der Wasserbaugesetzgebung:
-beim zuständigen Departement gegen Pläne betreffend die Verbauung öffentlicher Gewässer und die entsprechenden Perimeterpläne.
-e) Auf dem Gebiete des Gewässerschutzrechts:
-beim Bau- und Umweltdepartement gegen Schutzzonenpläne und -reglemente
-sowie Perimeterpläne.
-f) Auf dem Gebiete des Strassenrechts:
-bei der auflegenden Behörde gegen Strassenprojekte sowie Perimeterpläne.
-1 Abgeändert (Abs. 1 lit. d) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar 2002).
+1 Abgeändert (Abs. 1 lit. d) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar
+2002).
 
 Einsprache
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 
 172.600
 
+d)
+
+e)
+
+f)
 g)
 h)
 
@@ -728,12 +737,20 @@ i)
 
 12
 
+Auf dem Gebiete der Wasserbaugesetzgebung:
+beim zuständigen Departement gegen Pläne betreffend die Verbauung öffentlicher Gewässer und die entsprechenden Perimeterpläne.
+Auf dem Gebiete des Gewässerschutzrechts:
+beim Bau- und Umweltdepartement gegen Schutzzonenpläne und -reglemente
+sowie Perimeterpläne.
+Auf dem Gebiete des Strassenrechts:
+bei der auflegenden Behörde gegen Strassenprojekte sowie Perimeterpläne.
 Auf dem Gebiete des Fuss- und Wanderwegrechts:
 beim Bezirksrat gegen Netzpläne und die Festlegung der Beitragspflicht.
 Auf dem Gebiete des Rechts der nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte:
 bei der Standeskommission gegen Baugesuche.
 Auf dem Gebiete der Waldgesetzgebung:
-beim Land- und Forstwirtschaftsdepartement gegen Rodungsbegehren und gegen Erlass und Revision von Nutzungsplänen.
+beim Land- und Forstwirtschaftsdepartement gegen Rodungsbegehren und
+gegen Erlass und Revision von Nutzungsplänen.
 
 2
 
@@ -758,12 +775,23 @@ zehn Tagen mit Rekurs bei der Landesschulkommission angefochten werden, welche i
 
 Entscheide betreffend Baugesuche können innert zehn Tagen mit Rekurs bei der
 Standeskommission angefochten werden.
-Art. 52
-Stimmrechtsbeschwerde
 
+1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
+durch LdsgB vom 27. April 2008.
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+13
+
+172.600
+
+Art. 52
 1
 
-Beschlüsse von Versammlungen und Urnenabstimmungen der Bezirks- und Spezialgemeinden können mit Stimmrechtsbeschwerde bei der Standeskommission angefochten werden.
+Beschlüsse von Versammlungen und Urnenabstimmungen der Bezirks- und Spezialgemeinden können mit Stimmrechtsbeschwerde bei der Standeskommission
+angefochten werden.
+
+Stimmrechtsbeschwerde
+
 2
 
 Als Beschwerdegründe gelten Rechtsverletzungen und Verfahrensmängel, die von
@@ -771,15 +799,6 @@ entscheidendem Einfluss auf das Abstimmungsergebnis gewesen sind oder gewesen se
 3
 
 Rechtsverletzungen und Verfahrensverletzungen im Sinne von Abs. 2 müssen unverzüglich gerügt werden, ansonsten das Beschwerderecht verwirkt ist.
-
-1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
-durch LdsgB vom 27. April 2008.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-13
-
-172.600
-
 Art. 53
 1
 
@@ -811,16 +830,12 @@ Art. 54
 
 1
 
-Die Verwaltungsbehörde zieht ihre Verfügung von Amtes wegen oder auf Begehren
-einer Partei in Wiedererwägung:
+Die Verwaltungsbehörde zieht ihre Verfügung von Amtes wegen oder auf Begehren einer Partei in Wiedererwägung:
 a) wenn sie ein Verbrechen oder ein Vergehen beeinflusst hat;
 b) wenn die erkennende Behörde aktenkundige erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten,
 ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze
 verletzt hat;
 c) wenn eine Partei neue erhebliche Tatsachen oder Beweismittel vorbringt.
-
-Wiedererwägung
-
 2
 
 Auf ein Wiedererwägungsbegehren wird nur eingetreten, wenn die Gründe mit einem ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch
@@ -830,7 +845,18 @@ bei zumutbarer Sorgfalt unmöglich war.
 Das Wiedererwägungsbegehren ist der Verwaltungsbehörde innert 30 Tagen seit
 Entdeckung des Wiedererwägungsgrundes schriftlich einzureichen. Ein Wiedererwägungsbegehren gemäss Abs. 1 lit. b ist aber spätestens innert zehn Jahren seit
 Eröffnung der Verfügung zu erheben.
+
+Wiedererwägung
+
+Gesetzessammlung Appenzell I. Rh. – August 2012
+
+172.600
+
+14
+
 Art. 551
+Rechtsverweigerungsbeschwerde
+
 1
 
 Mit der Rechtsverweigerungsbeschwerde kann bei der Aufsichtsbehörde geltend
@@ -838,17 +864,6 @@ gemacht werden, dass die Vorinstanz:
 a) sich weigere, eine vorgeschriebene Amtshandlung vorzunehmen oder sie ungerechtfertigt verzögere;
 b) die Amtsgewalt missbraucht oder sich einer strafbaren Handlung oder Unterlassung schuldig gemacht habe;
 c) bei Ausübung der Befugnisse sonst willkürlich gehandelt habe.
-
-1 Abgeändert durch LdsgB vom 27. April 2003.
-
-Rechtsverweigerungsbeschwerde
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-172.600
-
-14
-
 2
 
 Die Rechtsverweigerungsbeschwerde kann nur erhoben werden, soweit kein ordentliches Rechtsmittel gegeben ist oder offenstand.
@@ -865,9 +880,8 @@ Aufsichtsbeschwerde
 
 1
 
-Jedermann kann jederzeit Tatsachen, die im öffentlichen Interesse ein Einschreiten
-gegen eine Behörde von Amtes wegen erfordern, mittels Aufsichtsbeschwerde der
-Aufsichtsbehörde anzeigen.
+Jedermann kann jederzeit Tatsachen, die im öffentlichen Interesse ein Einschreiten gegen eine Behörde von Amtes wegen erfordern, mittels Aufsichtsbeschwerde
+der Aufsichtsbehörde anzeigen.
 2
 
 Der Beschwerdeführer hat nicht die Rechte einer Partei.
@@ -889,33 +903,32 @@ Zuständigkeit
 
 Die verfügende Verwaltungsbehörde sorgt für die Vollstreckung, soweit nicht durch
 Gesetz oder Verordnung eine andere Behörde für zuständig erklärt wird.
-Art. 59
 
-Zwangsvollstreckung: a. Geldund Sicherheitsleistungen
+1 Abgeändert durch LdsgB vom 27. April 2003.
 
-Ist die Verfügung auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die
-Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.
-
-b. Handlungen,
-Duldungen,
-Unterlassungen
-
-1
-
-Art. 60
-Ist die Verfügung auf Vornahme einer Handlung, auf Duldung oder auf Unterlassung gerichtet, so erfolgt die Zwangsvollstreckung, wenn nötig mit polizeilicher Hilfe,
-auf dem Wege der Ersatzvornahmen durch die Verwaltungsbehörde oder einen von
-ihr beauftragten Dritten oder durch unmittelbaren Zwang auf Kosten des Pflichtigen.
-2
-
-Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer
-angemessenen Frist angedroht werden.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – August 2012
 15
 
 172.600
 
+Art. 59
+Ist die Verfügung auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die
+Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.
+Art. 60
+1
+
+Ist die Verfügung auf Vornahme einer Handlung, auf Duldung oder auf Unterlassung gerichtet, so erfolgt die Zwangsvollstreckung, wenn nötig mit polizeilicher Hilfe, auf dem Wege der Ersatzvornahmen durch die Verwaltungsbehörde oder einen
+von ihr beauftragten Dritten oder durch unmittelbaren Zwang auf Kosten des Pflichtigen.
+
+Zwangsvollstreckung: a. Geldund Sicherheitsleistungen
+b. Handlungen,
+Duldungen,
+Unterlassungen
+
+2
+
+Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer
+angemessenen Frist angedroht werden.
 3
 
 Die Zwangsvollstreckung durch Ersatzvornahme oder durch unmittelbaren Zwang
