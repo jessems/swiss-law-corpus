@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.811"
 title: "Ausführungsbestimmungen über die für Hochbegabte anerkannten Vertragsschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/65973/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/65975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12786"
 format: "pdf"
 ---
@@ -13,19 +13,20 @@ format: "pdf"
 Ausführungsbestimmungen
 über die für Hochbegabte anerkannten
 Vertragsschulen
-vom 7. Februar 2006 1
-
+vom 7. Februar 2006 (Stand 1. August 2012)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Ziffer 3 Buchstabe a des Kantonsratsbeschlusses über den
-Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifischstrukturierten Angeboten für Hochbegabte vom 23. Oktober 2003 2,
+Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifischstrukturierten Angeboten für Hochbegabte vom 23. Oktober 2003 1),
 beschliesst:
-Art. 1 3
+Art. 1 *
+1
 
 Anerkannte Vertragsschulen
 
 Das Bildungs- und Kulturdepartement wird ermächtigt, gestützt auf die
 Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten
-Angeboten für Hochbegabte vom 20. Februar 2003 4 den Kantonsbeitrag für
+Angeboten für Hochbegabte vom 20. Februar 2003 2) den Kantonsbeitrag
+für
 Schülerinnen
 und
 Schüler
@@ -33,56 +34,186 @@ an
 folgenden
 anerkannten
 Ausbildungsinstitutionen auszurichten:
-Bern:
-- Ausbildungszentrum Huttwil des Schweizerischen Fussballverbandes für
-Mädchen: 7. bis 9. Schuljahr (Kostenübernahme zu je 50 Prozent Kanton
+1. * Zürich:
+a.
+Zürcher Hochschule der Künste (ZHdK), Tanzakademie Zürich:
+Bühnentanz Propädeutikum (Grundstudium);
+2. * Bern:
+a.
+Ausbildungszentrum
+Huttwil
+des
+Schweizerischen
+Fussballverbandes für Mädchen: 7. bis 9. Schuljahr
+(Kostenübernahme zu je 50 Prozent Kanton und
+Einwohnergemeinde), Gymnasium, Fachmittelschule und
+Berufsfachschule;
+b.
+Feusi Privatschule: 8. und 9. Schuljahr (Kostenübernahme zu
+je
+50
+Prozent
+Kanton
 und
 Einwohnergemeinde),
-Gymnasium,
-Fachmittelschule
-und
-Berufsfachschule;
-- Feusi Privatschule: 8. und 9. Schuljahr (Kostenübernahme zu je 50
-Prozent Kanton und Einwohnergemeinde), Handelsschule und
-Gymnasium.
+Handelsschule und Gymnasium;
+3.
 Luzern:
-- FREI’S Talents School Luzern: Kauffrau/Kaufmann EFZ B- und E-Profil;
-- FREI’S Talents School Luzern: Gewerblich-industrielle, technische und
-gesundheitliche Berufe.
+a.
+FREI’S Talents School Luzern: Kauffrau/Kaufmann EFZ B- und
+E-Profil;
+1
+2
+
+GDB 410.8
+GDB 410.8
+
+OGS 2006, 13
+
+410.811
+b.
+
+FREI’S Talents School Luzern: Gewerblich-industrielle,
+technische und gesundheitliche Berufe;
+4.
 Appenzell-Ausserrhoden:
-- Kantonsschule Trogen: Gymnasium, Berufsfachschule Wirtschaft mit
-Berufsmaturität, Fachmittelschule FMS, Berufsfeld Gesundheit,
-Pädagogik, Soziale Arbeit.
-Graubünden:
-- Schweizerisches Sportgymnasium Davos: Gymnasium nach MAR,
-Handelsmittelschule + (alle Sportarten ausser jene, die an der
-Sportmittelschule Engelberg angeboten werden).
+a.
+Kantonsschule
+Trogen:
+Gymnasium,
+Berufsfachschule
+Wirtschaft mit Berufsmaturität, Fachmittelschule FMS,
+Berufsfeld Gesundheit, Pädagogik, Soziale Arbeit;
+5. * Graubünden:
+a.
+Schweizerisches Sportgymnasium Davos: Gymnasium nach
+MAR, Handelsmittelschule + (alle Sportarten ausser jene, die
+an der Sportmittelschule Engelberg angeboten werden);
+6.
 Thurgau:
-- Nationale
-Elitesportschule
-Thurgau:
-Ausbildung
-nationaler
-Spitzensportler, Sekundarstufe I (Kostenübernahme zu je 50 Prozent
-Kanton und Einwohnergemeinde).
-Art. 2
+a.
+Nationale Elitesportschule Thurgau: Ausbildung nationaler
+Spitzensportler, Sekundarstufe I (Kostenübernahme zu je 50
+Prozent Kanton und Einwohnergemeinde).
+Art. 2 *
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten rückwirkend auf das Schuljahr
-2005/06 in Kraft. 5
 1
 
-2
-3
-4
-5
+Diese Ausführungsbestimmungen treten rückwirkend auf das Schuljahr
+2005/06 in Kraft.
 
-ABl 2006, 219; geändert durch Nachtrag vom 27. Februar 2007, in Kraft seit 1. August
-2007 (ABl 2007, 341), Nachtrag vom 26. Februar 2008, in Kraft seit 1. August 2008
-(ABl 2008, 383), und Nachtrag vom 12. April 2011, in Kraft seit 1. August 2011 (ABl
-2011, 644)
-GDB 410.81
-Fassung gemäss Nachtrag vom 12. April 2011
-GDB 410.8
-Geändert durch Nachtrag vom 27. Februar 2007
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2006, 13
+geändert durch
+- Nachtrag vom 27. Februar 2007, in Kraft seit 1. August 2007 (OGS
+2007, 9),
+- Nachtrag vom 26. Februar 2008, in Kraft seit 1. August 2008 (OGS
+2008, 28),
+- Nachtrag vom 12. April 2011, in Kraft seit 1. August 2011 (OGS 2011,
+24),
+- Nachtrag vom 17. Januar 2012, in Kraft seit 1. August 2012 (OGS 2012,
+5)
+
+2
+
+410.811
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+07.02.2006
+27.02.2007
+26.02.2008
+26.02.2008
+12.04.2011
+17.01.2012
+
+01.08.2005
+01.08.2007
+01.08.2008
+01.08.2008
+01.08.2011
+01.08.2012
+
+Erlass
+Art. 2
+Art. 1 Abs. 1, 2.
+Art. 1 Abs. 1, 5.
+Art. 1
+Art. 1 Abs. 1, 1.
+
+Erstfassung
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+eingefügt
+
+OGS 2006, 13
+OGS 2007, 9
+OGS 2008, 28
+OGS 2008, 28
+OGS 2011, 24
+OGS 2012, 5
+
+3
+
+410.811
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 1
+Art. 1 Abs. 1, 1.
+Art. 1 Abs. 1, 2.
+Art. 1 Abs. 1, 5.
+Art. 2
+
+07.02.2006
+12.04.2011
+17.01.2012
+26.02.2008
+26.02.2008
+27.02.2007
+
+01.08.2005
+01.08.2011
+01.08.2012
+01.08.2008
+01.08.2008
+01.08.2007
+
+Erstfassung
+totalrevidiert
+eingefügt
+geändert
+geändert
+totalrevidiert
+
+OGS 2006, 13
+OGS 2011, 24
+OGS 2012, 5
+OGS 2008, 28
+OGS 2008, 28
+OGS 2007, 9
+
+4
