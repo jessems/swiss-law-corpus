@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.323"
 title: "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe"
 lang: "de"
-version: "2009-10-30"
-source: "https://www.lexfind.ch/tolv/82894/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/82901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16791"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Reglement
 über die Anerkennung von Hochschuldiplomen für Lehrkräfte
 der Vorschulstufe und der Primarstufe
-vom 10. Juni 1999 (Stand 29. Oktober 2009)
+vom 10. Juni 1999 (Stand 1. August 2012)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf die Art. 2, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19931 (Diplomvereinbarung) und auf das EDK-Statut vom 3. März 20052,
@@ -75,16 +75,13 @@ e) an der Entwicklung und Realisierung von pädagogischen Projekten mitzuarbeite
 f) ihre Arbeit zu evaluieren und die eigene Weiter- und Zusatzausbildung zu planen.
 2
 
-Die Ausbildung befähigt die diplomierten Lehrkräfte für die Vorschulstufe
-zusätzlich:
-a) die Förderung und Erziehung von Vorschulkindern zu planen und unter
-Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten und
+Die Ausbildung befähigt die diplomierten Lehrkräfte für die Vorschulstufe zusätzlich:
+a) die Förderung und Erziehung von Vorschulkindern zu planen und unter Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten und
 b) den Kindern einen harmonischen Übergang in die Primarschule zu ermöglichen.
 3
 
 Die Ausbildung befähigt die diplomierten Lehrkräfte für die Primarstufe zusätzlich:
-a) den Unterricht im Rahmen der geltenden Lehrpläne zu planen und unter
-Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten und
+a) den Unterricht im Rahmen der geltenden Lehrpläne zu planen und unter Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten und
 b) die schulischen Fähigkeiten und Leistungen der Kinder zu beurteilen.
 4
 
@@ -114,7 +111,7 @@ Die Ausbildung verbindet Theorie und Praxis sowie Lehre und Forschung.
 
 Das Studium erfolgt aufgrund eines Studienplans, der vom Kanton oder von
 mehreren Kantonen erlassen oder genehmigt wird. Es umfasst insbesondere die
-Bereiche Erziehungswissenschaften(einschliesslich Aspekte der Sonderpädagogik
+Bereiche Erziehungswissenschaften (einschliesslich Aspekte der Sonderpädagogik
 und der interkulturellen Pädagogik), Stufen- und Fachdidaktik, Fachausbildung
 und berufspraktische Ausbildung.*
 3
@@ -131,7 +128,7 @@ können eine Ausbildung im Sinne von Abs. 4 Bst. a (Formation par l'emploi) abso
 5
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren kann Richtlinien für die Anerkennung von Lehrbefähigungen für einzelne Unterrichtsfächer
-und Klassenstufender Vorschul- und Primarstufe, die zusätzlich zu einem anerkannten Lehrdiplom für die Vorschul- oder Primarstufe erworben werden, erlassen.*
+und Klassenstufen der Vorschul- und Primarstufe, die zusätzlich zu einem anerkannten Lehrdiplom für die Vorschul- oder Primarstufe erworben werden, erlassen.*
 6
 
 Art. 4
@@ -156,12 +153,12 @@ der Schweizerischen Universitätskonferenz vom 4. Dezember 2003.
 3
 
 230.323
-Bereits absolvierte, für die Erlangung des Diploms relevante formale Bildungsleistungen, insbesondere eine Ausbildung als Lehrkraft einer anderen Stufe, werden
-angemessen angerechnet.*
-3
-
 Wenn auf der Sekundarstufe II zusätzlich zur Maturitätsausbildung für die Erlangung des Diploms relevante Studienleistungen im Umfang von mindestens einem
 Jahr erbracht werden, kann der Studienumfang um höchstens 60 Kreditpunkte reduziert werden.*
+3
+
+Bereits absolvierte, für die Erlangung des Diploms relevante formale Bildungsleistungen, insbesondere eine Ausbildung als Lehrkraft einer anderen Stufe, werden
+angemessen angerechnet.*
 4
 
 Studierenden, die gemäss Art. 3bis Abs. 1 Bst. b (Quereinstieg) ins Studium aufgenommen wurden und ihr Studium gemäss Art. 3bis Abs. 4 Bst.b absolvieren
@@ -188,7 +185,8 @@ b) Inhaberinnen und Inhaber eines anerkannten Fachmittelschulausweises, eines
 Diploms einer dreijährigen anerkannten Diplommittelschule (DMS) oder einer anerkannten Handelsmittelschule und Berufsleute, die über eine Berufsmaturität oder einen Abschluss einer mindestens dreijährigen, anerkannten
 Berufsausbildung mit einer mehrjährigen Berufserfahrung verfügen. Diese
 Kandidatinnen und Kandidaten haben vor Studienbeginn im Rahmen einer
-Ergänzungsprüfung den Äquivalenznachweis zur Fachmaturität für das Berufsfeld Pädagogik zu erbringen.
+Ergänzungsprüfung den Äquivalenznachweis zur Fachmaturität für das
+Berufsfeld Pädagogik zu erbringen.
 2
 
 a)
@@ -435,13 +433,12 @@ Kantonale Diplome
 Kantonale oder kantonal anerkannte Diplome:
 a) die vor Inkrafttreten dieses Reglementes ausgestellt wurden oder
 b) die in einer Übergangsfrist von zehn Jahren nach Inkrafttreten dieses Reglementes ausgestellt werden,
-1
-
 gelten nach der Anerkennung der ersten Lehrdiplome gemäss diesem Reglement
 ebenfalls als anerkannt.
+1
+
 Die Inhaberinnen und Inhaber eines anerkannten Diploms gemäss Abs. 1 sind
-berechtigt, den entsprechenden, in Art. 11 Abs. 1 und 2 bezeichneten Titel zu
-führen.11
+berechtigt, den entsprechenden, in Art. 11 Abs. 1 und 2 bezeichneten Titel zu führen.11
 2
 
 Die Geschäftsstelle der Anerkennungskommission stellt auf Verlangen eine Bescheinigung über die Anerkennung aus.
