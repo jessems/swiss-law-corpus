@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50224/it"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/50230/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b) Ripartizione principale:
 1) PGC 2005/2006, 818
 2) CSC 110.100
 
-1.1.2008
+1.8.2012
 
 1
 
@@ -82,9 +82,6 @@ Sessioni
 Inizio del periodo
 di carica
 
-Seduta
-costituente
-
 Art. 5
 1
 La Segreteria del Gran Consiglio sottopone immediatamente al presidente dell'ufficio elettorale per parere il ricorso pervenuto alla Cancelleria
@@ -104,20 +101,28 @@ Il Gran Consiglio si riunisce per le sessioni fissate nel regolamento organico 1
 Sessioni straordinarie hanno luogo su decisione del Gran Consiglio o
 della Conferenza dei presidenti o su istanza di almeno 20 membri del
 Gran Consiglio.
-Art. 7
-Il periodo di carica inizia il 1° agosto che segue le nuove elezioni.
-Art. 8
-Il presidente del Gran Consiglio in carica convoca il neoeletto Gran Consiglio per la seduta costituente.
+Art. 7 2)
+Il periodo di carica inizia il primo giorno della sessione di agosto che
+segue le nuove elezioni.
+
 1) CSC 170.140
+2) Testo
+
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posto in vigore il 1° agosto 2012
 
 2
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
 170.100
 
+Art. 8
+Il presidente del Gran Consiglio in carica convoca il neoeletto Gran Con- Seduta
+costituente
+siglio per la seduta costituente.
 Art. 9
 1
 Dopo l'apertura della seduta costituente rispettivamente della prima ses- Elezione della
@@ -128,19 +133,20 @@ Il presidente del Parlamento ha il titolo di “presidente del Gran Consiglio”
 3
 La nomina della presidenza avviene per un anno di carica.
 Art. 10
-Il più anziano tra i membri presenti con maggiore anzianità di carica ri- Giuramento e
-spettivamente il presidente del Gran Consiglio uscente fa prestare giura- promessa solenne
-mento o promessa solenne al neoeletto presidente del Gran Consiglio.
-2
-Non appena il presidente del Gran Consiglio ha giurato o promesso solennemente, egli fa prestare giuramento o promessa solenne ai membri del
-Gran Consiglio e ai supplenti che dopo la loro elezione o rielezione hanno
-preso parte per la prima volta a una seduta.
+1)All'inizio della legislatura o della sessione, il più anziano tra i membri Giuramento e
+presenti con maggiore anzianità di carica rispettivamente il presidente del promessa solenne
+Gran Consiglio uscente fa prestare giuramento o promessa solenne ai
+membri del Gran Consiglio e ai supplenti che dopo la loro elezione o rielezione prendono parte per la prima volta a una seduta, nonché, dopo
+l'elezione da parte del Gran Consiglio, al neoeletto presidente del Gran
+Consiglio.
+2 2)
+Chi solo più tardi siede in Gran Consiglio per la prima volta, presta
+giuramento o promessa dinanzi al presidente del Gran Consiglio successivamente.
 3
-Chi solo più tardi siede in Gran Consiglio per la prima volta, presta giuramento o promessa dinanzi al presidente del Gran Consiglio successivamente.
+... 3)
 1
 
 Art. 11
-1
 Ogni membro, al momento della sua entrata in Gran Consiglio, informa Dati circa le
 attività dei
 per iscritto la Conferenza dei presidenti circa:
@@ -154,19 +160,31 @@ d'interesse grigionesi, svizzeri e internazionali.
 I cambiamenti vengono rilevati dalla Segreteria del Gran Consiglio
 all'inizio di ogni anno di carica. Il registro sulle attività dei membri del
 Gran Consiglio è pubblico.
-Art. 12
-I membri del Gran Consiglio sono tenuti a serbare il silenzio sugli affari Segreto d'ufficio
-ufficiali che per loro natura o in virtù di una norma speciale sono segreti.
+1
 
-1.1.2008
+1) Testo
+
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posto in vigore il 1° agosto 2012
+2) Testo giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posto in vigore il 1° agosto 2012
+3) Abrogazione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posta in vigore il 1° agosto 2012
+1.8.2012
 
 3
 
 170.100
 
-Presidenza
-
 Legge sul Gran Consiglio
+
+Segreto d'ufficio
+
+Art. 12
+I membri del Gran Consiglio sono tenuti a serbare il silenzio sugli affari
+ufficiali che per loro natura o in virtù di una norma speciale sono segreti.
+
+Presidenza
 
 II.
 
@@ -223,7 +241,7 @@ Cinque o più membri del Gran Consiglio possono costituirsi in frazione.
 2
 Le frazioni esaminano in via preliminare gli affari della sessione.
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
@@ -254,9 +272,9 @@ dell'ordinanza di ricusa.
 Esso determina autonomamente il numero dei membri delle commissioni, nella misura in cui ciò non sia stabilito da una legge o da un'ordinanza.
 3
 Il periodo di carica dei membri delle commissioni è di quattro anni.
-4
-Il periodo di carica dei presidenti delle commissioni è limitato ad un
-massimo di due anni. Le commissioni permanenti si costituiscono autonomamente.
+4 1)
+Il periodo di carica dei presidenti delle commissioni è limitato di
+norma a due anni. Le commissioni permanenti si costituiscono autonomamente.
 Art. 19
 Il Gran Consiglio può istituire commissioni non permanenti per l'esame Commissioni non
 preliminare di affari, in particolare se l'affare non rientra nell'ambito di permanenti
@@ -271,8 +289,12 @@ Consiglio può, dopo aver udito il Governo risp. le massime autorità giudiziari
 La Commissione parlamentare d'inchiesta accerta le fattispecie e
 fornisce ulteriori criteri di giudizio. Essa riferisce al Gran Consiglio e
 formula proposte.
+1) Testo
 
-1.1.2008
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posto in vigore il 1° agosto 2012
+
+1.8.2012
 
 5
 
@@ -347,7 +369,7 @@ finanziaria del Cantone dei Grigioni; CSC 710.100; entrata in vigore il 1° gen.
 
 6
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
@@ -401,7 +423,7 @@ gestione si limita agli aspetti finanziari. In questo ambito la Commissione
 1) Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 1, AGS
 
 2006, FUC 4634; entrato in vigore il 1° gen. 2008
-1.1.2008
+1.8.2012
 
 7
 
@@ -463,7 +485,7 @@ della sua vigilanza sulla gestione e sull'amministrazione della giustizia e
 
 1
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
@@ -514,7 +536,7 @@ zioni o della consegna di atti essa può stendere un rapporto speciale.
 
 1) CSC 320.000
 
-1.1.2008
+1.8.2012
 
 9
 
@@ -577,7 +599,7 @@ I membri di commissioni di vigilanza devono inoltre ricusarsi se:
 a) sono parenti ai sensi dell'ordinanza di ricusa generale di una persona,
 il cui atto d'ufficio o attività specifica è oggetto di verifica e di giudizio;
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
@@ -636,7 +658,7 @@ Interpellanza
 1) Abrogazione giusta art. 26, n. 1 della legge sulle lingue, CSC 492.100; entrata
 
 in vigore il 1° gen. 2008
-1.1.2008
+1.8.2012
 
 11
 
@@ -709,7 +731,7 @@ rimborso delle spese alle parti.
 
 12
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
@@ -760,7 +782,7 @@ occupare.
 2006, FUC 3403; entrato in vigore il 1° gen. 2007
 2) CSC 110.100
 
-1.1.2008
+1.8.2012
 
 13
 
@@ -835,7 +857,7 @@ deputati.
 
 14
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
@@ -894,7 +916,7 @@ sotto forma di una dichiarazione oppure senza presa di posizione.
 3) Nuova numerazione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995;
 
 PGC 2006/2007, 459; posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
-1.1.2008
+1.8.2012
 
 15
 
@@ -906,6 +928,8 @@ Legge sul Gran Consiglio
 Informazione
 
 Cooperazione
+
+RAPPORTI CON L'ESTERNO
 
 Art. 67
 Il Governo informa costantemente ed in modo completo il Gran
@@ -934,10 +958,9 @@ permanenti
 2. Sessione di
 giugno 2006
 
-Abrogazione del
-diritto previgente
-
-RAPPORTI CON L'ESTERNO
+Abrogazione e
+modifica del
+diritto previgente 2)
 
 Disposizioni finali
 
@@ -959,19 +982,36 @@ Consiglio eletto.
 Art. 72
 Con l'entrata in vigore della presente legge viene abrogata la legge sulla
 rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del
-4 giugno 1972 2).
+4 giugno 1972 1).
+
+1
 
 1) CSC 170.140
-2) AGS 1972, 141 e AGS 1995, 3426
+2) Testo
+
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posto in vigore il 1° agosto 2012
 
 16
 
-1.1.2008
+1.8.2012
 
 Legge sul Gran Consiglio
 
 170.100
 
+2 2)
+La legge sui diritti politici nel Cantone dei Grigioni (LDPC;
+CSC 150.100) del 17 giugno 2005 è modificata come segue:
+
+Art. 16 lett. a
+Il rinnovo delle nomine ha luogo nelle seguenti date:
+a) le elezioni del Governo e di circolo (elezioni del Gran Consiglio
+ed elezione del presidente di circolo, nonché del supplente) per il
+periodo di carica a partire dal 1° gennaio dell'anno seguente per il
+Governo, dal primo giorno della sessione di agosto per il Gran
+Consiglio e dal 1° agosto dell'anno in corso per le presidenze dei
+circoli contemporaneamente di regola a maggio o giugno;
 Art. 73
 1
 Referendum ed
@@ -982,6 +1022,10 @@ La presente legge entra in vigore il 1° agosto 2006 fatto salvo il sottostante 
 3
 L'articolo 71 entra in vigore il 1° giugno 2006.
 
-1.1.2008
+1) AGS 1972, 141 e AGS 1995, 3426
+2) Introduzione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+
+2011/2012, 1121; posta in vigore il 1° agosto 2012
+1.8.2012
 
 17
