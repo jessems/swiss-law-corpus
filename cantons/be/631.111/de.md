@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110577/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/110596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -66,10 +66,10 @@ jährlich durch die Finanzverwaltung bei den Gemeinden erhoben. Diese wird ermit
 Bevölkerungsstand am letzten Kalendertag jedes Monats addiert und diese Summe durch zwölf dividiert
 wird.
 Art. 6
-Schüler- und Klassenzahlen
-Die für den Vollzug massgebenden Schüler- und Klassenzahlen werden durch das Amt für zentrale
+Schülerzahlen [Fassung vom 26. 10. 2011]
+Die für den Vollzug massgebenden Schülerzahlen [Fassung vom 26. 10. 2011] werden durch das Amt für
 
-Dienste der Erziehungsdirektion [Fassung vom 27. 11. 2002] bei den Schulen erhoben. Es erlässt
+zentrale Dienste der Erziehungsdirektion [Fassung vom 27. 11. 2002] bei den Schulen erhoben. Es erlässt
 Weisungen bezüglich der Erfassung.
 Art. 7
 Verkehrsangebot
@@ -136,13 +136,12 @@ Medians aller Gemeinden [Fassung vom 26. 10. 2011] .
 Bundesamt für Landestopographie, ausgenommen die National- und Kantonsstrassen.
 3 Die Berechnung des Zuschusses erfolgt gemäss der im Anhang wiedergegebenen Formel B.
 
-Art. 14
+Art. 14 [Fassung vom 26. 10. 2011]
 Gewichtung und Maximum der Zuschüsse
 1 Die Zuschüsse gemäss Artikel 12 und 13 werden je hälftig gewichtet.
 2 Die Summe der Zuschüsse gemäss Artikel 12 und 13 beträgt höchstens 1200 Franken pro Einwohner.
-3 Der Regierungsrat setzt die von der Finanzverwaltung berechneten Zuschüsse jährlich bis Ende
+3 Die Finanzverwaltung verfügt die Zuschüsse jährlich bis Ende September. [Fassung vom 25. 4. 2012]
 
-September fest.
 3.3 Gemeinden mit sozio-demografischen Lasten [Titel eingefügt am 26. 10. 2011]
 Art. 15 [Fassung vom 26. 10. 2011]
 Festsetzung des Zuschusses
@@ -160,7 +159,6 @@ c
 
 der Anteil an EL-Bezügerinnen und -bezügern an der Wohnbevölkerung
 
-d
 2 Die Faktoren gemäss Absatz 1 werden in einem Soziallastenindex abgebildet, der periodisch aktualisiert
 
 wird.
@@ -182,16 +180,15 @@ Bern.
 
 4 Die für die Berechnung massgebende Wohnbevölkerung bestimmt sich nach Artikel 5.
 5 Die Berechnung des Zuschusses erfolgt gemäss der im Anhang wiedergegebenen Formel C.
-6 Der Regierungsrat setzt die von der Finanzverwaltung berechneten Zuschüsse jährlich bis Ende
+6 Die Finanzverwaltung verfügt die Zuschüsse jährlich bis Ende September. [Fassung vom 25. 4. 2012]
 
-September fest.
 4. Lastenausgleich
 4.1 Allgemeines [Titel eingefügt am 26. 10. 2011]
 Art. 16
 Ermittlung der Gemeindeanteile
 1 Das Amt für öffentlichen Verkehr, das Amt für zentrale Dienste der Erziehungsdirektion [Fassung vom 27.
 
-11. 2002] , das Sozialamt und Amt für Sozialversicherungen [Fassung vom 26. 10. 2011] t teilen der
+11. 2002] , das Sozialamt und Amt für Sozialversicherungen [Fassung vom 26. 10. 2011] teilen der
 
 Finanzverwaltung die für die Ermittlung der Gemeindeanteile erforderlichen Berechnungsgrundlagen mit.
 2 Die Gemeindeanteile werden berechnet: [Absatz 2 Fassung vom 26. 10. 2011]
@@ -228,17 +225,85 @@ mit der zweiten Akontozahlung des Folgejahres.
 
 Lastenausgleich Lehrergehälter bis spätestens Ende Oktober des Jahres, in dem das abzurechnende
 Schuljahr zu Ende geht. [In Kraft am 1. 8. 2012]
-3 Das Amt für Sozialversicherung und Stiftungsaufsicht verfügt die Gemeindeanteile für die
+3 Das Amt für Sozialversicherungen verfügt die Gemeindeanteile für die Lastenausgleiche
 
-Lastenausgleiche Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige bis spätestens Ende
-Mai des Folgejahres.
+Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige bis spätestens Ende Mai des
+Folgejahres.
 4 Das Sozialamt verfügt die Gemeindeanteile für den Lastenausgleich Sozialhilfe bis spätestens Ende Mai
 
 des Folgejahres.
 5 Die Finanzverwaltung verfügt die Gemeindeanteile für den Lastenausgleich neue Aufgabenteilung bis
 
 spätestens Ende Mai.
+4.2 Lehrergehälter Kindergarten und Volksschule [Eingefügt am 26. 10. 2011]
+Art. 17a [Eingefügt am 26. 10. 2011]
+Verteilung der Aufwendungen nach Schülerzahl
+1. Berechnung
+1 Die Aufwendungen nach Artikel 24 Absatz 4 FILAG werden nach Massgabe der Schülerzahlen auf die
 
+Gemeinden verteilt. Kinder, die eine Privatschule besuchen, werden nicht berücksichtigt.
+2 Die Verteilung erfolgt für alle Schulstufen gesondert nach den Aufwendungen für den Regelunterricht
+
+und nach den Aufwendungen für die besonderen Massnahmen.
+3 50 Prozent der Aufwendungen für den Regelunterricht werden nach der mit dem Schullastenindex
+
+gewichteten Schülerzahl, die übrigen Aufwendungen nach der ungewichteten Schülerzahl verteilt.
+4 75 Prozent der Aufwendungen für die besonderen Massnahmen werden nach der mit dem
+
+Schulsozialindex gewichteten Schülerzahl, die übrigen Aufwendungen nach der ungewichteten
+Schülerzahl verteilt.
+5 Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel D.
+
+Art. 17b [Eingefügt am 26. 10. 2011]
+2. Schullastenindex
+1 Massgebend für den Schullastenindex sind folgende Faktoren:
+
+a
+
+die Strassenlänge pro Einwohner,
+
+b
+
+die Anzahl Schülerinnen und Schüler pro Einwohner,
+
+c
+
+die Anzahl Schülerinnen und Schüler pro Fläche.
+
+2 Er wird mithilfe anerkannter statistischer Methoden alle fünf Jahre neu berechnet.
+3 Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel E.
+
+Art. 17c [Eingefügt am 26. 10. 2011]
+3. Schulsozialindex
+Der Schulsozialindex entspricht demjenigen nach Anhang 3 der Verordnung vom 19. September 2007
+über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMV [BSG 432.271.1]).
+Art. 17d [Eingefügt am 26. 10. 2011]
+
+Ausnahmeregelung
+1 Betragen die Aufwendungen einer Gemeinde gemäss Artikel 24 Absatz 6 FILAG unter Einschluss der
+
+Gehaltskostenanteile gemäss Artikel 24b und 24e FILAG mehr als 400 Franken pro Einwohner, kann die
+Erziehungsdirektion den Kantonsanteil erhöhen.
+2 Ein höherer Kantonsanteil kann insbesondere bewilligt werden, wenn
+
+a
+
+die Gemeinde aufgrund ihrer Lage im Sprachgebiet eine eigene Schule führt,
+
+b
+
+die Gemeinde bei der Strassenlänge pro Einwohner gemäss Artikel 13 und der Fläche pro
+Einwohner gemäss Artikel 12 Werte aufweist, die über denjenigen von 85 Prozent aller
+Gemeinden des Kantons liegen, oder
+
+c
+
+der Anteil der Schülerinnen und Schüler an der Bevölkerung einer Gemeinde einen Wert
+aufweist, der über demjenigen von 85 Prozent aller Gemeinden des Kantons liegt.
+
+3 Die Erhöhung des Kantonsanteils beträgt höchstens 70 Prozent der den Wert gemäss Absatz 1
+
+übersteigenden Aufwendungen.
 Art. 18
 Budgetierung und Akontozahlungen
 1 Für die Gemeindeanteile beim Lastenausgleich Lehrergehälter sind für das laufende Jahr monatliche
@@ -295,6 +360,7 @@ gekürzt. Bei einem HEI grösser als 160 wird der Zuschuss vollumfänglich verwe
 2 Die Berechnung des Kürzungsfaktors erfolgt gemäss der im Anhang wiedergegebenen Formel G.
 
 Art. 21 bis Art. 23
+
 ... [Aufgehoben am 26. 10. 2011]
 6. Verschiedene Bestimmungen
 Art. 24 [Fassung vom 26. 10. 2011]
@@ -357,7 +423,6 @@ Original-Gemeinderechnung jeweils laufend bis spätestens Ende Juni des darauffo
 Daten, sind diese der Finanzverwaltung durch die Gemeinden mitzuteilen.
 7. Übergangs- und Schlussbestimmungen
 Art. 27
-
 Steuerbelastungsverschiebung
 1 Der Gemeinderat informiert das für die Festlegung des Voranschlages und der Steueranlage zuständige
 
@@ -369,6 +434,7 @@ Kenntnisnahme, falls er gemäss Artikel 44 Absatz 3 FILAG [BSG 631.1] für die F
 informiert die Stimmberechtigten im Sinne von Absatz 1.
 Art. 28
 Sonderfallregelungen
+
 1 Die Gutschriften und Zahlungen der Sonderfallregelungen werden unter Vorbehalt von Absatz 2 von der
 
 Finanzverwaltung im ersten Jahr des Inkrafttretens des FILAG bis spätestens am 30. November einmalig
@@ -421,7 +487,6 @@ Die Verordnung vom 20. Mai 1992 über den Finanzausgleich (FAV; BSG 631.111) wir
 Art. 33
 Inkrafttreten
 Die Artikel 5, 27 und 30 dieser Verordnung treten am 1. Oktober 2001, die übrigen Artikel am 1. Januar
-
 2002 in Kraft.
 Bern, 22. August 2001
 Im Namen des Regierungsrates
@@ -487,7 +552,6 @@ MZ
 = Masszahl
 
 SMStr = Gesamtsumme der für den Zuschuss Strassenlänge zur Verfügung stehenden Mittel
-
 SSZ
 
 = Gesamtsumme aller Schlüsselzahlen
@@ -501,6 +565,13 @@ Z
 SZ = Schlüsselzahl der Gemeinde
 MZ = Masszahl
 C Zuschuss sozio-demografische Lasten (Art. 15)
+
+Regressionsgleichung zur Berechnung der abgeltungsberechtigten Kosten
+
+D Kostenanteil nach Schülerzahl (Art. 17a)
+Basisanteil
+
+E Schullastenindex (Art. 17b)
 Regressionsgleichung zur Berechnung der abgeltungsberechtigten Kosten
 
 F Kennzahlenmix und Kürzungsfaktor (Art. 19)
@@ -572,6 +643,7 @@ Bruttoschulden
 =
 
 Zinsen netto
+
 Rubrik
 
 +/–
@@ -705,7 +777,6 @@ Direkter Steuerertrag
 =
 
 Eigenkapital / Bilanzfehlbetrag
-
 Rubrik
 
 +/–
@@ -750,7 +821,7 @@ Erziehungsdirektion für den Lastenausgleich Lehrergehälter eine zusätzliche A
 26.10.2011 V
 BAG 11–129, in Kraft am 1. 1. 2012
 21.12.2011 V
-BAG 12–12, in Kraft am 1. 1. 2012
+BAG 12–12, in Kraft am 1. 1. 2012 bzw. 1. 8. 2012
 Die Änderung vom 26. Oktober 2011 der Verordnung vom 22. August 2001 (BAG 11–123) über den
 Finanz- und Lastenausgleich (FILAV) wird wie folgt geändert:
 Inkrafttreten
@@ -765,3 +836,6 @@ b
 
 am 1. Januar 2012:
 die übrigen Änderungen.
+
+25.4.2012 V
+BAG 12–39, in Kraft am 1. 8. 2012
