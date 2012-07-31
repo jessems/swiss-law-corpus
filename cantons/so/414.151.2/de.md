@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.151.2"
 title: "Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/75232/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/75234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14959"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Erhebung von
 Schulgeldern und Einschreibegebühren
 an den Kantonsschulen
-Vom 20. Juni 1994 (Stand 1. August 2006)
+Vom 20. Juni 1994 (Stand 1. August 2012)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 13 des Gesetzes über die Kantonsschule Solothurn vom
@@ -22,7 +22,7 @@ beschliesst:
 § 1
 Zweck
 1
-Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülern und Schülerinnen an den Kantonsschulen einschliesslich der Seminarien für Lehrkräfte sowie des Kindergärtnerinnenseminars.
+Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülerinnen und Schülern an den Kantonsschulen.*
 § 2
 Schulgelder
 1
@@ -40,14 +40,22 @@ diese bereit sind, das Schulgeld zu bezahlen.
 Einschreibegebühren
 1
 Es werden folgende Einschreibegebühren erhoben:
-a)
-Allgemeine jährliche Einschreibegebühr: 30 Franken, zuzüglich Prämie für die Unfallversicherung;
+a)*
+Allgemeine jährliche Einschreibegebühr: 30 Franken;
 b)* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro
 Semester:
 1.
 250 Franken für Klavier und Orgel;
 2.
 230 Franken für alle anderen Instrumente.
+§ 4
+Befreiung von der Einschreibegebühr*
+1
+Schüler und Schülerinnen, welche Musik als Maturitätsfach belegen, sind
+von der Einschreibegebühr für den Instrumentalunterricht des Erstinstrumentes befreit.*
+2
+Schüler und Schülerinnen der Sekundarschule P sind von der allgemeinen
+jährlichen Einschreibegebühr befreit.*
 
 1)
 2)
@@ -60,11 +68,6 @@ GS 93, 161
 1
 
 414.151.2
-§ 4
-Ausnahmen
-1
-Keine Einschreibegebühr für den Instrumentalunterricht zu bezahlen haben Schüler und Schülerinnen, wenn sie ein Seminar für Lehrkräfte beziehungsweise das Kindergärtnerinnenseminar besuchen oder wenn sie ab
-dem neunten Schuljahr bis zum Abschluss des Faches Musik als Maturitätsfach wählen.
 § 5*
 Härtefälle
 1
@@ -91,7 +94,7 @@ Folgende Erlasse werden aufgehoben:
 a)
 Verordnung über Schulgelder und Gebühren nach § 13 des Kantonsschulgesetzes vom 5. März 19681);
 b)
-Verordnung über Gebühren für den Besuch des Instrumentalunterrichts an den Kantonsschulen vom 28. August 19842).
+Verordnung über Gebühren für den Besuch des Instrumentalunterrichts an den Kantonsschulen vom 28. August 1984 2).
 § 10
 Inkrafttreten
 1
@@ -119,55 +122,112 @@ GS nicht publiziert; (BGS 414.151.2).
 GS 89, 513 (BGS 414.151.3).
 
 414.151.2
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 10.12.2001
 10.12.2001
 31.10.2005
+28.02.2012
+28.02.2012
+28.02.2012
 
 Inkrafttreten
 01.08.2002
 01.08.2002
 01.08.2006
+01.08.2012
+01.08.2012
+01.08.2012
 
 Element
 §5
 §7
 § 3 Abs. 1, b)
+§ 1 Abs. 1
+§ 3 Abs. 1, a)
+§4
+
+28.02.2012
+28.02.2012
+
+01.08.2012
+01.08.2012
+
+§ 4 Abs. 1
+§ 4 Abs. 2
 
 Änderung
 totalrevidiert
 totalrevidiert
 geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
--
+GS 2012, 12
+GS 2012, 12
+GS 2012, 12
+GS 2012, 12
+GS 2012, 12
 
 3
 
 414.151.2
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 1 Abs. 1
+§ 3 Abs. 1, a)
 § 3 Abs. 1, b)
+§4
+
+Beschluss
+28.02.2012
+28.02.2012
+31.10.2005
+28.02.2012
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2006
+01.08.2012
+
+§ 4 Abs. 1
+§ 4 Abs. 2
 §5
 §7
 
+28.02.2012
+28.02.2012
+10.12.2001
+10.12.2001
+
+01.08.2012
+01.08.2012
+01.08.2002
+01.08.2002
+
 4
-
-Beschluss
-31.10.2005
-10.12.2001
-10.12.2001
-
-Inkrafttreten
-01.08.2006
-01.08.2002
-01.08.2002
 
 Änderung
 geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
 totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2012, 12
+GS 2012, 12
+GS 2012, 12
+GS 2012, 12
+GS 2012, 12
 -
