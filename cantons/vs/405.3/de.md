@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "405.3"
-title: "Gesetz über die Besoldung des Lehrpersonals der Primar- , Orientierungs- und Mittelschulen"
+title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/94884/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/94886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -13,890 +13,884 @@ format: "pdf"
 -1-
 
 Gesetz
-über die Besoldung des Lehrpersonals der
-Primar-, Orientierungs- und Mittelschulen
-vom 12. November 1982
+über die Besoldung des Personals der
+obligatorischen Schulzeit und der allgemeinen
+Mittelschule und Berufsfachschule
+vom 14. September 2011
 Der Grosse Rat des Kantons Wallis
-eingesehen den Artikel 13 der Kantonsverfassung;
-eingesehen die Artikel 91, 93 und 94 des Gesetzes vom 4. Juli 1962 über das
-öffentliche Unterrichtswesen;
+eingesehen die Artikel 31 Absatz 1 Ziffer 1 und 42 Absatz 1 der
+Kantonsverfassung;
+eingesehen das Gesetz betreffend die Besoldung der Beamten und
+Angestellten des Staates Wallis vom 12. November 1982;
 auf Antrag des Staatsrates,
 verordnet:
 
-1. Allgemeine Bestimmungen
+1. Kapitel:
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+Personal
+
 Art. 1
-Pflichten des Lehrpersonals - Nebenbeschäftigungen
+Geltungsbereich
+Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen, die
+Besoldung des Lehrpersonals der obligatorischen Schulzeit und der
+allgemeinen Mittelschule und Berufsfachschule.
+Art. 2
+Jährliches Gehalt
 1
-Während des Schuljahres hat das Lehrpersonal seine volle Tätigkeit der
-Schule zu widmen. Es ist verpflichtet, in Zusammenarbeit mit den Eltern, der
-Erziehung und Ausbildung der ihm anvertrauten Schüler, der Vorbereitung
-des Unterrichts, der Verbesserung der Schülerarbeiten und seiner beruflichen
-Weiterbildung die volle Aufmerksamkeit zu schenken. Er erfüllt die von ihm
-verlangten administrativen Aufgaben.
+Das jährliche Gehalt des dem vorliegenden Gesetz unterstellten Personals,
+das über die von der Gesetzgebung verlangten Titel und/oder Diplome
+verfügt, entspricht der Besoldungstabelle der Funktionen, die integrierender
+Bestandteil des vorliegenden Gesetzes ist (Anhang).
 2
-Dem Lehrpersonal ist jede seiner Stellung abträgliche Nebenbeschäftigung
-untersagt. Das Erziehungsdepartement (nachfolgend Departement genannt)
-entscheidet gemäss Artikel 79 des Gesetzes über das öffentliche
-Unterrichtswesen.
-Art. 2 3
-Lehrtätigkeit ausserhalb des Kantons
-Die Jahre der Lehrtätigkeit in einem anderen Kanton oder in einem anderen
-Lande werden für die Berechnung der Erfahrungsanteile berücksichtigt.
-Art. 2bis 4 Fortbildungsaktivitäten
-Die für die Fortbildung des Lehrpersonals erforderliche Zeit geht mindestens
-zu 50 Prozent zulasten der Freizeit und der Rest auf die Unterrichtszeit.
+Das Gehalt des in Kapitel 3 des Gesetzes über das Personal der
+obligatorischen Schulzeit und der allgemeinen Mittelschule und
+Berufsfachschule (nachstehend: Gesetz über das Lehrpersonal) genannten
+Personals und das Gehalt der Lehrpersonen, welche die im vorangehenden
+Absatz erwähnten Bedingungen nicht erfüllen, wird durch die Verordnung
+geregelt.
 Art. 3
-Besondere Massnahmen
-1
-Bei Lehrermangel oder Lehrerüberschuss ist der Staatsrat ermächtigt, die
-notwendigen Massnahmen zu treffen, um den geordneten Schulbetrieb
-sicherzustellen. Die Lehrerorganisationen sind anzuhören.
-2
-Um eine bessere Organisation des Schuljahres zu ermöglichen, kann er die in
-den Artikeln 11, 12 und 13 des Reglementes vom 14. März 1973 über die
-Organisation des Schuljahres festgesetzten Fristen abändern, namentlich für
-die Kündigung, die Bewerbung, die Unterbreitung des Ernennungsvorschlags
-durch die Schulkommission und die Ernennung durch die Gemeinde- oder
-
-405.3
--2Regionalbehörden.
-Art. 4 4,5,6
 Anspruch
-Das Lehrpersonal hat Anspruch auf eine Besoldung, die sich aus folgenden
-Elementen zusammensetzt:
-1. Grundbesoldung
-2. Erfahrungsanteile
-3. Dreizehnter Monatslohn
-4. Sozialzulagen.
-Art. 4bis 3 Besoldungskumulation
-Die Besoldungskumulation ist untersagt. Vorbehalten bleiben die
-Entschädigungen nach den durch den Staatsrat festgesetzten Ansätzen für
-zusätzliche Tätigkeiten, die vom Departement verlangt oder durch das
-Departement genehmigt werden und ausserhalb des Pflichtenheftes und der
-ordentlichen Arbeitszeit geleistet werden.
-Art. 4ter 3,5
-
-Besoldungstabelle und Anlaufstufen
-
 1
-
-Die Besoldungstabelle der Funktionen bildet integrierenden Bestandteil
-dieses Gesetzes (Anhang).
-2
-Der Staatsrat kann auf dem Verordnungswege bei der Anstellung
-Anlaufstufen festlegen, die eine Verminderung der Besoldung gemäss den
-ordentlichen Bestimmungen zur Folge haben, und zwar um:
-- 6% im ersten Jahr
-- 4% im zweiten Jahr und
-- 2% im dritten Jahr.
-3
-Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
-Situation des Kantons es erlaubt, kann der Staatsrat auf dem
-Verordnungswege die Besoldung gemäss Besoldungstabelle angemessen bis
-höchstens 5% erhöhen.
-Art. 4quater 3 Klassifikationskommission - Zusammensetzung - Auftrag
-1
-
-Eine Klassifikationskommission wird zu Beginn jeder Amtsperiode vom
-Staatsrat, auf Anhören der interessierten Kreise, ernannt. Er bezeichnet deren
-Präsidenten.
-2
-Sie besteht aus sieben Mitgliedern und setzt sich wie folgt zusammen:
-- zwei Mitgliedern des Erziehungsdepartementes;
-- ein Mitglied der Dienststelle für Personal und Organisation;
-- zwei Mitgliedern des Zentralverbandes der Magistraten, der Lehrerschaft
-und der Beamten des Staates Wallis;
-- ein Mitglied der Finanzkommission des Grossen Rates;
-- ein Mitglied der Geschäftsprüfungskommission des Grossen Rates.
-3
-Ein Vertreter der Finanzverwaltung amtet als Mitglied mit beratender
-Stimme.
-4
-Das Sekretariat der Kommission wird vom Erziehungsdepartement geführt.
-5
-Die Kommission überwacht die Entwicklung der verschiedenen
-Lehrerkategorien in bezug auf:
+Das Lehrpersonal hat Anspruch auf ein Gehalt. Mit Ausnahme des
+dreizehnten Monatslohns wird dieses am Monatsende ausbezahlt und setzt
+sich zusammen aus:
+a) Grundbesoldung;
+b) Erfahrungsanteilen;
+c) dreizehntem Monatslohn;
+d) Sozialleistungen.
 
 405.3
--3- Grundausbildung;
-- Weiterbildung;
-- berufliche Anforderungen.
-6
-Sie analysiert die Besoldungsbestandteile der neuen Funktionskategorien und
-jener Kategorien, welche nicht im Einreihungsplan aufgeführt sind.
-7
-Sie unterbreitet ihre Vorschläge dem Staatsrat. Dieser überprüft die Begehren
-und legt sie dem Grossen Rat zur Genehmigung vor.
-Art. 5 3,5
+-2Die Lehrperson im Teilpensum wird pro rata ihrer jährlichen Arbeitszeit
+entlöhnt. Sonderfälle bleiben vorbehalten.
+3
+Der Anspruch auf Besoldung beginnt mit dem Tag des Dienstantritts und
+endet mit dem Tag der Auflösung des Dienstverhältnisses.
+2
 
+Art. 4
+Gleichzeitiger Bezug mehrerer Gehälter
+Der gleichzeitige Bezug mehrerer Gehälter ist untersagt. Vorbehalten bleiben
+die vom Staatsrat festgesetzten oder bewilligten Entschädigungen für
+zusätzliche Aufgaben.
+Art. 5
+Besoldungstabelle – Arbeitsmarkt
+Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
+Situation des Kantons es erlaubt, kann der Staatsrat auf dem Verordnungsweg
+die in der Besoldungstabelle festgelegte Besoldung angemessen bis höchstens
+fünf Prozent erhöhen.
+Art. 6
 Erfahrungsanteile
-
 1
-
 Die Differenz zwischen dem Minimum und dem Maximum der Besoldung
-entspricht 24 Erfahrungsanteilen, wovon die ersten 14 je 2,5% und die
-nachfolgenden zehn je 1% ausmachen.
+beträgt 24 Erfahrungsanteile, wovon die ersten 14 je 2,5 Prozent und die
+nachfolgenden zehn je ein Prozent ausmachen, wobei Absatz 4 vorbehalten
+bleibt.
 2
 Die Lehrperson erhält grundsätzlich jedes Jahr einen Erfahrungsanteil.
 3
-Bei ungenügenden Leistungen kann das Departement die jährliche Erhöhung
-der Erfahrungsanteile kürzen oder streichen.
+Die Anwendungsmodalitäten betreffend die Erfahrungsanteile werden in der
+Verordnung festgelegt.
 4
-Die Anwendungsmodalitäten betreffend die Erfahrungsanteile werden in
-einem Reglement des Staatsrates festgelegt. Dieses kann vorsehen, dass die
-Entwicklung der Erfahrungsanteile erst nach Beendigung der Anlaufstufen
-beginnt.
-5
-Je nach Finanzlage des Staates kann der Staatsrat auf die Erfahrungsanteile
-einen Koeffizienten von 0,6 bis 1,4 anwenden. Ohne gegenteiligen Beschluss
-beträgt der Koeffizient 1.
-Art. 6 3,5
+Je nach Finanzlage des Staates kann der Staatsrat auf die Prozentsätze der
+Erfahrungsanteile einen Koeffizienten von 0,6 bis 1,4 anwenden. Ohne
+gegenteiligen Beschluss beträgt der Koeffizient 1.
+Art. 7
 
+Erfahrungsanteile – Tätigkeiten ausserhalb des Kantons – Frühere
+Tätigkeiten
+Für neu angestellte Lehrpersonen werden die Unterrichtsjahre und andere
+berufliche Tätigkeiten, die dem erzieherischen Bereich zuzuordnen sind oder
+mit Bezug zum Unterrichtsbereich / zur Lehrtätigkeit ausgeführt wurden,
+angerechnet. Das mit der Erziehung beauftragte Departement (nachstehend:
+Departement) setzt die Anzahl anfänglicher Erfahrungsanteile entsprechend
+der Verordnung fest. Die betroffene Lehrperson hat ihre früheren beruflichen
+Tätigkeiten nachzuweisen.
+Art. 8
 Dreizehnter Monatslohn
-
 1
-
-Zusätzlich zur jährlichen Besoldung hat das Lehrpersonal Anrecht auf den
+Zusätzlich zur jährlichen Besoldung hat das Lehrpersonal Anrecht auf einen
 dreizehnten Monatslohn.
 2
 Dieser entspricht einem Zwölftel der jährlichen Grundbesoldung, erhöht um
-die Erfahrungsanteile. Er wird im Monat Dezember ausbezahlt.
-3
-Aufgehoben.
-4
-Die Einführungs- und Anwendungsmodalitäten werden in einem Reglement
-des Staatsrates festgelegt.
-Art. 7 1,5,6
-
-Sozialzulagen
-
-1
-
-Das Lehrpersonal erhält dieselben Sozialzulagen wie das Personal der
-kantonalen Verwaltung.
-2-5
-Aufgehoben
-Art. 8 5,6
-1
-
-Teuerung
-
-Aufgehoben
-Die verschiedenen Besoldungsbestandteile werden der Teuerung
-entsprechend den für das Personal der kantonalen Verwaltung geltenden
-Bestimmungen angepasst.
-2
+die Erfahrungsanteile. Er wird im Dezember ausbezahlt.
 
 405.3
--4Art. 9
+-3Art. 9
 
-2
-
-Besoldung bei Krankheit, Mutterschaft, Adoption eines Kindes,
-Berufs- und Nichtberufsunfall, Militärdienst und Zivilschutzdienst
-1
-Das Lehrpersonal der Primar-, Orientierungs- und Mittelschulen, das wegen
-Krankheit, Mutterschaft, Berufs- und Nichtberufsunfall, Militärdienst und
-Zivilschutzdienst seinen Beruf nicht ausüben kann, wird pro rata der Anzahl
-der Unterrichtsstunden nach den gleichen Bestimmungen entschädigt wie das
-Personal der kantonalen Verwaltung.
-2
-Dem Lehrpersonal, das ein noch nicht schulpflichtiges Kind zur Adoption
-aufnimmt, wird Urlaub zur Adoption gewährt.
-3
-Die Ausführungsbestimmungen werden in einer Verordnung des Staatsrates
-festgehalten.
+Bestimmungen des Gesetzes betreffend die Besoldung der
+Angestellten des Staates Wallis
+Das Lehrpersonal kommt in den Genuss derselben Leistungen wie im Gesetz
+betreffend die Besoldung der Angestellten des Staates Wallis festgelegt,
+betreffend:
+a) Familienzulagen;
+b) Sozialzulage für erwerbsunfähige Kinder;
+c) Teuerungszulage.
 Art. 10
-Besoldungsnachgenuss im Todesfall
-Stirbt ein Lehrer, dessen Wochenprogramm mindestens zwölf
-Unterrichtsstunden (mindestens zehn Wochenstunden für Kindergärtnerinnen)
-beträgt, während der Lehrtätigkeit, so erhält seine Familie, sofern er deren
-Versorger war, einen Besoldungsnachgenuss während drei Monaten, unter
-Abzug der Leistungen der Ruhegehaltskasse.
+Anerkennung der Dienstjahre
+Der Staat Wallis anerkennt die Diensttreue seiner Lehrpersonen durch
+materielle und/oder immaterielle Massnahmen. Der Staatsrat legt die
+Zuständigkeiten und Modalitäten für die Gewährung einer solchen
+Anerkennung der Diensttreue auf dem Verordnungsweg fest.
 Art. 11
-
-Mitarbeit bei ausserschulischen Aufgaben und pädagogische
-Beratung
+Haftpflichtversicherung und Unfallversicherungsgesetz (UVG)
 1
-Der Staatsrat kann eine Lehrperson um einige Unterrichtsstunden entlasten,
-damit sich diese im Rahmen der Schule einen Teil ihrer Zeit
-ausserschulischen Aufgaben oder der pädagogischen Beratung widmen kann.
-Diese Tätigkeit wird auf der gleichen Grundlage entschädigt wie die
-Unterrichtsstunden.
+Der Staat versichert das Lehrpersonal mit einer genügenden Deckung gegen
+berufliche Haftpflicht. Die Bezahlung der Prämie geht zu Lasten der
+Versicherten.
 2
-Der Staatsrat kann auch besonders ausgebildete Kräfte anstellen, die sich
-vollamtlich oder teilamtlich ausserschulischen Aufgaben oder der
-pädagogischen Beratung widmen. Er setzt ihr Gehalt fest und bestimmt ihre
-Pflichten und Rechte.
-3
-Die allfällige ausserschulische Tätigkeit der Gesang- und Musiklehrer sowie
-der Zeichenlehrer und der Turnlehrer im Rahmen der Schule kann vom
-Staatsrat in Schulstunden umgewandelt und wie diese entschädigt werden.
-Art. 11bis 5
+Der Staat versichert die Lehrpersonen gegen Unfallrisiken im Sinne des
+Bundesgesetzes über die Unfallversicherung (UVG).
+Art. 12
+Berufliche Vorsorge
+Das dem vorliegenden Gesetz unterstellte Personal ist bei der PKWAL
+versichert. Sonderfälle bleiben vorbehalten.
+Art. 13
+AHV-Altersgrenze
 1
+Als Altersgrenze, bis zu welcher angestellte Lehrpersonen ihre berufliche
+Tätigkeit ausüben können, gilt grundsätzlich die von der AHV festgelegte
+Altersgrenze. In gegenseitigem Einverständnis zwischen der Lehrperson und
+der zuständigen Behörde kann das Dienstverhältnis über das AHV-Alter
+hinaus verlängert werden.
+2
+Die effektive Auflösung des Dienstverhältnisses findet grundsätzlich am
+Ende des Monats statt, in dem die Lehrperson ihre Altersgrenze erreicht.
+3
+Die zuständige Behörde und die während des Schuljahres von der
+Altersgrenze betroffene Lehrperson können vereinbaren, dass das
+Dienstverhältnis bis zum Ende des Schuljahres verlängert wird.
+4
+Für die in Absatz 3 geregelten Fälle wird die Besoldung der Lehrperson um
+die Höhe der von der Vorsorgekasse ausbezahlten Rente gekürzt und dies ab
+ihrer ersten Auszahlung. Die Vorsorgekasse informiert die zuständige
+Dienststelle des Departements und die Kantonale Finanzverwaltung über die
+Auszahlung und deren Höhe. Die AHV-Rente steht der betroffenen
+Lehrperson zu.
 
-Herabsetzung des Beschäftigungsgrades
+405.3
+-4Art. 14
+Klassifikationskommission – Zusammensetzung und Auftrag
+1
+Eine Klassifikationskommission wird alle vier Jahre vom Staatsrat auf
+Anhören der interessierten Kreise ernannt. Der Staatsrat bezeichnet den
+Kommissionspräsidenten.
+2
+Die Kommission besteht aus sieben Mitgliedern und setzt sich wie folgt
+zusammen:
+a) zwei Mitglieder des Departements;
+b) ein Mitglied der Dienststelle für Personal und Organisation;
+c) zwei Mitglieder des Zentralverbands der Magistraten, der Lehrerschaft und
+des Personals des Staates Wallis;
+d) ein Mitglied der Finanzkommission des Grossen Rates;
+e) ein Mitglied der Geschäftsprüfungskommission des Grossen Rates.
+3
+Ein Vertreter der Kantonalen Finanzverwaltung amtet als Mitglied mit
+beratender Stimme.
+4
+Das Sekretariat der Kommission wird vom Departement geführt.
+5
+Die Kommission überwacht die Entwicklung der verschiedenen
+Lehrerkategorien in Bezug auf:
+a) Grundausbildung;
+b) Weiterbildung;
+c) berufliche Anforderungen.
+6
+Sie analysiert die Besoldungsbestandteile der neuen Funktionskategorien und
+der Kategorien, die nicht in der Lohntabelle aufgeführt sind.
+7
+Die Kommission unterbreitet ihre Vorschläge zur Änderung der
+Besoldungstabelle dem Staatsrat, der sie prüft und dem Grossen Rat
+unterbreitet.
+Art. 15
 
-Der Staatsrat kann auf dem Verordnungswege für die Lehrperson auf ihr
-Gesuch hin die Möglichkeit vorsehen, den Beschäftigungsgrad in den letzten
-fünf Jahren vor Erreichen der statutarischen Alterslimite um höchstens sechs
-wöchentliche Unterrichtsstunden herabzusetzen.
+Besoldung bei Krankheit, Unfall, Mutterschaft, Adoption,
+obligatorischer Dienstpflicht
+1
+Eine Lehrperson, die wegen Mutterschaft, Krankheit, Berufs- und
+Nichtberufsunfall sowie obligatorischer Dienstpflicht ihren Beruf nicht
+ausüben kann, wird nach den gleichen Bestimmungen entschädigt wie das
+Personal der Kantonsverwaltung.
+2
+Einer Lehrperson, die ein Kind hinsichtlich Adoption aufnimmt, wird ein
+Urlaub zur Adoption gewährt.
+3
+Die Ausführungsbestimmungen werden in einer Verordnung festgelegt.
+Art. 16
+Besoldung im Todesfall
+1
+Stirbt eine dem vorliegenden Gesetz unterstellte Person während des
+Anstellungsverhältnisses und hinterlässt eine zu versorgende Familie, erhält
+diese ab dem Monat nach dem Todesfall vom Staat während drei Monaten
+einen dem Monatsgehalt entsprechenden Betrag ausbezahlt, unter Abzug der
+Leistungen der Pensionskasse.
+2
+In allen anderen Fällen wird die Bezahlung des Gehalts bis zum Ende des
+laufenden Monats fortgesetzt.
+
+405.3
+-5Art. 17
+Herabsetzung des Beschäftigungsgrads
+1
+Der Staatsrat sieht auf dem Verordnungsweg die Möglichkeit und die
+Bedingungen vor, dass die Lehrperson auf ihr Gesuch hin die Anzahl
+wöchentlicher Unterrichtslektionen in den letzten fünf Jahren vor Erreichen
+des ordentlichen statutarischen Pensionsalters, also bis 62-jährig, um 20
+Prozent, höchstens aber um sechs wöchentliche Unterrichtslektionen,
+herabsetzen kann.
 2
 Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur
 Folge.
 3
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades
-mindestens die Bezahlung der Arbeitgeberbeiträge an die berufliche Vorsorge,
-um das versicherte Gehalt auf seinem früheren Stand beizubehalten.
-
-405.3
--5Art. 11ter
-
-5
-
+Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrads
+die Bezahlung der Arbeitgeber- und Arbeitnehmerbeiträge an die berufliche
+Vorsorge, um das versicherte Gehalt auf dem früheren Stand beizubehalten.
+Art. 18
+Herabsetzung des Beschäftigungsgrads ohne Gehaltskürzung
+Der Staatsrat kann in der Verordnung die Bedingungen festlegen, die es den
+Lehrpersonen erlauben, den Beschäftigungsgrad ohne Gehaltskürzung
+herabzusetzen.
+Art. 19
 Kapitalabfindung
-
 1
-
-Der Staatsrat kann auf dem Verordnungswege die Auszahlung einer
+Der Staatsrat kann auf dem Verordnungsweg die Auszahlung einer
 Kapitalabfindung an Lehrpersonen bei vorzeitiger Pensionierung beschliessen.
 2
-Die Höhe dieser Entschädigung darf das versicherte Jahresgehalt nicht
+Die Höhe dieser Abfindung darf das versicherte Jahresgehalt nicht
 übersteigen.
-Art. 11quater 5
-
-Arbeitsfreie Tage
-
+Art. 20
+Öffentliches Amt
 1
-
-Der Staatsrat kann dem Lehrpersonal bis zu drei zusätzliche arbeitsfreie Tage
-gewähren.
+Die Lehrperson, die ein öffentliches Amt bekleidet, hat Anrecht auf
+Sonderurlaub.
 2
-Diese Massnahme kann mit Auswirkungen auf die Besoldung verbunden
-werden.
-Art. 12 3 Haftpflichtversicherung
-Absätze 1 und 2 :aufgehoben.
+Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer
+Ernennung bildet.
 3
-Der Staat versichert das Lehrpersonal mit einer genügenden Deckung gegen
-berufliche Haftpflicht. Die Bezahlung der Prämie geht zu Lasten des
-Versicherten.
-
-2. Primarschule
-Art. 13 4
-
-Dauer des Schuljahres
-
-1
-
-In den Primarschulen beträgt die Dauer des Schuljahres 38 effektive
-Unterrichtswochen.
-Art. 14
-Jährliche Besoldung der Inspektoren
-Die Inspektorinnen und Inspektoren des Primarschulunterrichts erhalten eine
-jährliche Besoldung gemäss der Besoldungstabelle.
-Art. 15
-Jährliche Besoldung des Lehrpersonals
-1
-Die jährlichen Besoldungen des Lehrpersonals der Primarschulen, das die im
-Gesetz oder im Reglement über die Anstellungsbedingungen des
-Lehrpersonals verlangten Diplome besitzt, entsprechen der Besoldungstabelle.
-2
-Die Besoldung des Hilfspersonals wird in den Ausführungsbestimmungen
-festgelegt.
-Art. 15bis 4
-1
-
-Vollständige Besoldung
-
-Das im vorangehenden Artikel festgelegte Gehalt entspricht einer
-Unterrichtstätigkeit von 27 Wochenstunden zu 60 Minuten Pausen
-inbegriffen.
-2
-Die Lehrkräfte der ersten, zweiten und dritten Primarschulklassen, deren
-Schüler der Unterricht reduziert wurde, sind gehalten, die reduzierten Stunden
-bis auf 27 Wochenstunden durch schulische Aufgaben, die ihnen durch die
-Wahlbehörde zugewiesen werden können, zu kompensieren, um Anspruch auf
-vollständige Besoldung zu erheben.
-
-405.3
--6Das volle Gehalt von 27 wöchentlichen Unterrichtsstunden kann nicht
-überschritten werden.
-3
-
-Art. 16 5 Besondere Lehrdiplome
-Das Lehrpersonal der Hilfs- und Sonderschulen bezieht die im vorliegenden
-Gesetz vorgesehene Besoldung nur dann, wenn es im Besitze eines von einem
-heilpädagogischen Universitäts-Institut verliehenen und vom Staatsrat
-anerkannten Hilfsschullehrer-Diploms oder eines gleichwertigen Ausweises
-ist.
-Art. 17 3
-
-Kurslehrer/-innen,
-Lehramtskandidat/innen
-und
-Stellvertreter/innen
-Der Staatsrat bestimmt die Gehälter und Reiseentschädigungen der
-Handarbeitslehrer/innen,
-der
-Lehramtskandidat/innen,
-die
-vor
-Ausbildungsabschluss zum Unterricht herangezogen werden und des
-Lehrpersonals bei Stellvertretungen. Er berücksichtigt dabei die Ausbildung
-der Lehrpersonen, ihre bisherige Erfahrung und die Anzahl
-Unterrichtsstunden.
-Art. 18 2
-
-Schuldirektor
-
-1
-
-Wenn die Anzahl Klassen und ihre Organisation es rechtfertigen, können die
-für die Primarschulen verantwortlichen Behörden einen Direktor bestimmen.
-Seine Ernennung muss durch den Staatsrat genehmigt werden.
-2
-Das Gehalt des Schuldirektors wird subventioniert. Das Reglement des
-Staatsrates umgrenzt den Rahmen und den Umfang der Subvention.
-Art. 19
-Speziallehrer
-1
-Der Primarlehrer trägt die volle Verantwortung für sämtliche im Lehrplan
-vorgeschriebenen Unterrichtsfächer seiner Klasse.
-2
-Ausnahmsweise und mit der vorherigen Ermächtigung des Departementes
-können jedoch eine oder mehrere Gemeinden zusammen Speziallehrkräften
-die Verantwortung anvertrauen, in gewissen Fächern wie Gesang, Turnen und
-Handfertigkeiten dem Hauptlehrer methodisch behilflich zu sein.
-3
-Der Inhaber einer Lehrstelle (Klassenlehrer) kann jedoch nur dann vom
-Erteilen des Turnunterrichts befreit werden, wenn dafür genügende, vom
-Departement anerkannte Gründe vorliegen. In diesem Falle ist der
-Stundenausgleich durch Abtausch mit Unterrichtsstunden anderer
-Lehrpersonen anzustreben.
+Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches
+Arbeitsvolumen erfordert, wird durch die Anstellungsbehörde eine
+angemessene Herabsetzung des Wochenpensums mit entsprechender
+Gehaltskürzung vorgenommen.
 4
-Die Besoldungen der Speziallehrer werden vom Departement im
-Einvernehmen mit den interessierten Gemeinden festgesetzt und nach den
-vom Staatsrat festgelegten Ansätzen subventioniert.
-Art. 20 5
-Aufgehoben.
+In besonderen Fällen entscheidet der Staatsrat von Fall zu Fall.
+5
+Der Staatsrat regelt die Einzelheiten zur Anwendung der vorgenannten
+Bestimmungen in Richtlinien.
+Art. 21
+Besondere Ereignisse
+Bei Abwesenheit infolge Naturkatastrophen und/oder aussergewöhnlicher
+Situationen legt der Staatsrat die Regeln betreffend die Abwesenheiten im
+Zusammenhang mit diesen Ereignissen fest.
 
-405.3
--7-
+2. Abschnitt:
 
-3. Orientierungsschule
-Art. 21 4 Dauer des Schuljahres
-Die Dauer des Schuljahres an den Orientierungsschulen beträgt 38 effektive
-Unterrichtswochen.
+Organisation des Schuljahres
+
 Art. 22
-Jährliche Besoldung der Inspektoren
-Die
-Inspektoren
-der
-Orientierungsschule
-und
-die
-Hauswirtschaftsinspektorinnen erhalten eine jährliche Besoldung gemäss der
-Besoldungstabelle und im Verhältnis zur Anzahl der Inspektions- und der
-Unterrichtsstunden.
-Art. 23 5
-
-Jährliche Besoldung des Lehrpersonals
-
-1
-
-Die jährlichen Besoldungen der Lehrpersonen, die die im Gesetz oder im
-Reglement über die Anstellungsbedingungen des Lehrpersonals verlangten
-Diplome besitzen, entsprechen der Besoldungstabelle.
-2
-Die Besoldungen der Lehrpersonen, welche die gesetzlichen und
-reglementarischen Bedingungen in bezug auf Diplome und Titel nicht
-erfüllen, werden in den Ausführungsbestimmungen zum vorliegenden Gesetz
-umschrieben.
-Art. 24 4
-1
-
-Vollständige Besoldung
-
-Die im vorausgehenden Artikel festgelegten Besoldungen entsprechen einer
-wöchentlichen Unterrichtszeit von 26 Lektionen zu 50 Minuten. Der Staatsrat
-ist zuständig, die Klassenlehrer einer oder mehrerer Klassen des zweiten,
-dritten oder vierten Schuljahres um eine Stunde vom Unterricht zu befreien,
-ohne dass dies einen Einfluss auf die Besoldung hat.
-2
-Auf ein ausdrückliches Gesuch der Schulleitung hin kann das Departement
-für einen diplomierten vollamtlichen Lehrer die Herabsetzung oder die
-Erhöhung der wöchentlichen Unterrichtszeit um eine Stunde bewilligen, ohne
-dass dies einen Einfluss auf die Besoldung hat. Der Stundenausgleich auf 26
-Wochenstunden im Mittel muss innerhalb der drei folgenden Schuljahre
-wieder hergestellt werden. Die Abweichungen von diesem Mittel, die von
-besonderen Umständen herrühren, geben jedoch kein Anrecht auf eine
-finanzielle Entschädigung. In ganz besonderen Fällen kann das Departement
-eine flexible Anwendung der Bestimmungen für den Stundenausgleich
-bewilligen.
-3
-Die Klassenlehrer, die um eine wöchentliche Unterrichtsstunde entlastet sind,
-haben besondere Aufgaben zu erfüllen, die ihnen in einem Pflichtenheft durch
-das Erziehungsdepartement übertragen werden.
-4
-Die vollständige Besoldung für 26 wöchentliche Unterrichtsstunden kann
-nicht überschritten werden. Die Entschädigung der Klassenlehrer oder der
-vollamtlichen Lehrer der Hauptfächer, die zusätzlich zu ihrem ordentlichen
-Stundenplan angehalten werden, auf begrenzte Dauer integrierten
-Stützunterricht zu erteilen, bleiben vorbehalten.
+Jahresarbeitszeit
+Die Jahresarbeitszeit teilt sich wie folgt auf:
+a) Bildung – Erziehung:
 
 405.3
--85
+-6- Unterrichtszeit – Unterricht in Anwesenheit der Schüler und Erziehung;
+- Vor- und Nachbearbeitungszeit;
+- Zeit für den Abschluss und die Planung des Schuljahres;
+b) Zusammenarbeit und verschiedene Aufgaben:
+- Zeit für die Zusammenarbeit mit den verschiedenen Partnern;
+- Zeit für die Schule, die dem Schuldirektor und/oder dem Departement
+zur Verfügung steht;
+c) Weiterbildung:
+- individuelle und obligatorische Weiterbildung.
+Art. 23
+Dauer des Unterrichtsjahrs
+1
+Die Dauer des Unterrichtsjahrs beträgt 38 effektive Unterrichtswochen;
+vorbehalten bleiben die speziellen Bestimmungen der Berufsfachschulen.
+2
+Die Lehrpersonen stehen den Schuldirektionen in der Woche nach
+Schulschluss und in der Woche vor Schulbeginn zur Verfügung.
+3
+Die Ferien werden in der Verordnung festgelegt.
+Art. 24
+Sonderurlaub
+Die Verordnung sieht die Bedingungen und Modalitäten für Sonderurlaube
+vor.
+
+2. Kapitel:
+1. Abschnitt:
+
+Besoldung der Lehrpersonen
+Grundsätze
 
 Art. 25
-Aufgehoben.
+Vollständige Besoldung
+Die in der Besoldungstabelle vorgesehene vollständige Besoldung wird den
+Lehrpersonen entrichtet, die:
+a) das vollständige Mandat in den drei vom Gesetz über das Lehrpersonal
+vorgesehenen Tätigkeitsbereichen erfüllen, namentlich:
+- Bildung – Erziehung;
+- Zusammenarbeit und verschiedenen Aufgaben;
+- Weiterbildung;
+b) die Bedingungen im Zusammenhang mit den in den Artikeln 29, 30, 32
+und 34 vorgesehenen Anzahl Unterrichtslektionen erfüllen.
 Art. 26
-Stellvertretungen
+Kürzung der Unterrichtszeit für Spezialaufgaben
 1
-Die Stellvertreter werden je gehaltene Stunde bezahlt. Die Ansätze sind in
-den Ausführungsbestimmungen des Staatsrates festgelegt und richten sich
-nach der Ausbildung und der bisherigen Tätigkeit des Stellvertreters. Handelt
-es sich jedoch bloss um eine Aufsicht, ist der Ansatz niedriger.
+Die Lehrpersonen, die Spezialaufgaben des Departements, insbesondere die
+Klassenlehrerfunktion, ausführen, haben Anrecht auf eine Reduktion der
+Anzahl wöchentlicher Unterrichtslektionen.
 2
-Wenn eine Lehrkraft während des Schuljahres aus Gründen die vom
-Departement als gültig anerkannt werden, zu unterrichten verhindert ist, kann
-die Schulkommission oder der Schuldirektor einen Lehrer, der ein
-Wochenpensum von mindestens zwölf Unterrichtsstunden hat, verpflichten,
-einen Kollegen für vier Unterrichtsstunden je Trimester ohne zusätzliche
-Bezahlung zu vertreten.
-Art. 27 2
+Die Spezialaufgaben und die Anzahl Lektionen, die dafür abgezogen werden,
+sind in der Verordnung festgelegt.
+Art. 27
 
-Schuldirektor
-
+Kürzung der Unterrichtszeit für Lehrpersonen, die mit einer
+besonderen pädagogischen Funktion beauftragt sind
 1
+Die Lehrpersonen, die eine besondere vom Departement festgelegte
+pädagogische Funktion ausführen, haben Anrecht auf eine Reduktion der
+Anzahl wöchentlicher Unterrichtslektionen, ohne dass dies einen Einfluss auf
 
-Wenn die Anzahl Klassen und ihre Organisation es rechtfertigen, können die
-für die Orientierungsschulen verantwortlichen Behörden einen Direktor
-bestimmen. Seine Ernennung muss durch den Staatsrat genehmigt werden.
+405.3
+-7die Besoldung hat. Diese Lektionen werden auf der gleichen Grundlage
+entschädigt wie die Unterrichtslektionen.
 2
-Das Gehalt des Schuldirektors wird subventioniert. Das Reglement des
-Staatsrates umgrenzt den Rahmen und den Umfang der Subvention.
+Die besonderen pädagogischen Funktionen und die Anzahl Lektionen, die
+dafür abgezogen oder entsprechend entschädigt werden, sind in der
+Verordnung festgelegt.
+3
+Im Falle einer zeitlichen Befristung dieses Mandats nehmen die
+Lehrpersonen mit einer besonderen pädagogischen Funktion bei der Rückkehr
+zur ihrer gewohnten Tätigkeit den ursprünglichen Beschäftigungsgrad wieder
+auf, den sie vor Mandatsantritt innehatten. Falls die Lehrpersonen ihre
+Funktion während der Abwesenheit teilweise reduzieren oder ganz aufgeben,
+werden sie ihren Kollegen gleichgestellt.
+Art. 28
+Dauer der Unterrichtslektion
+Eine Unterrichtslektion dauert 45 Minuten.
 
-4. Mittelschule
-Art. 28 4 Dauer des Schuljahres
-An den kantonalen Bildungsanstalten umfasst das Schuljahr 38 effektive
-Unterrichtswochen.
+2. Abschnitt:
+
+Kindergarten- und Primarstufe
+
 Art. 29
-
-Jährliche Besoldung der Rektoren und der Direktoren der
-Handelsschulen
+Anzahl Unterrichtslektionen
 1
-Die Rektoren der kantonalen Kollegien und die Direktoren der kantonalen
-Handelsschulen erhalten eine jährliche Besoldung gemäss der
-Besoldungstabelle.
+Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 30
+wöchentlichen Unterrichtslektionen.
 2
-Diese Besoldungen gelten als Entschädigung sowohl für die Direktions- als
-auch für die Unterrichtsstunden, deren Anzahl durch das Departement je nach
-der Grösse der Schule und den Aufgaben des Rektors oder Direktors bestimmt
-wird.
+Lehrpersonen, deren wöchentlicher Stundenplan über jenem der Schüler liegt
+(Kindergarten, 1.-2. Primarschule), müssen Zusatztätigkeiten wahrnehmen,
+die ihnen von der Schuldirektion anvertraut werden, um eine Äquivalenz der
+Unterrichtszeit in Anwesenheit der Schüler zu erlangen. Falls eine Lehrperson
+auf die Zusatztätigkeiten verzichtet, wird ihr Gehalt entsprechend gekürzt.
+
+3. Abschnitt:
+
+Sekundarstufe I
+
 Art. 30
-Jährliche Besoldung der Inspektoren
-Die Inspektoren des Mittelschulunterrichtes erhalten eine jährliche Besoldung
-gemäss der Besoldungstabelle und im Verhältnis zur Anzahl der Inspektionsund der Unterrichtsstunden.
+Anzahl Unterrichtslektionen
+Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 26
+wöchentlichen Unterrichtslektionen.
 Art. 31
-Jährliche Besoldung der Lehrer
+Mehrjahresdurchschnitt
 1
-Die jährlichen Besoldungen der Lehrer mit den im Gesetz und im Reglement
-über die Anstellungsbedingungen des Lehrpersonals verlangten Diplomen
+Auf ausdrückliches Gesuch der Schuldirektion hin kann das Departement für
+eine diplomierte vollamtliche Lehrperson die Herabsetzung oder die Erhöhung
+der wöchentlichen Unterrichtszeit um maximal zwei wöchentliche
+Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die
+Besoldung hat.
+2
+Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
+wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
+von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine
+finanzielle Entschädigung.
+3
+In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung
+des Mehrjahresdurchschnitts bewilligen.
 
 405.3
--9entsprechen der Besoldungstabelle.
-2
-Die Besoldungen der Lehrpersonen, die die gesetzlichen und
-reglementarischen Bedingungen in bezug auf Diplome und Titel nicht
-erfüllen, werden vom Staatsrat festgelegt.
-Art. 32 2,4 Vollständige Besoldung
-1
+-8-
 
-Die in der Besoldungstabelle festgelegten Besoldungen entsprechen einer
-wöchentlichen Unterrichtszeit von 23 wöchentlichen Lektionen zu 50 Minuten
-für die Lehrer der allgemeinen Fächer und von 26 Lektionen für diplomierte
-Lehrer für Turnen, Gesang, Musik, Zeichnen, Stenographie und Werken. Der
-Staatsrat ist zuständig die Klassenlehrer um eine Stunde vom Unterricht zu
-befreien, ohne dass dies einen Einfluss auf die Besoldung hat.
+4. Abschnitt:
+
+Sekundarstufe II, allgemeine Mittelschule
+
+Art. 32
+Anzahl Unterrichtslektionen
+Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen
+Unterrichtslektionen.
+Art. 33
+Mehrjahresdurchschnitt
+1
+Auf ausdrückliches Gesuch der Schuldirektion hin kann das Departement für
+eine diplomierte vollamtliche Lehrperson die Herabsetzung oder die Erhöhung
+der wöchentlichen Unterrichtszeit um maximal zwei wöchentliche
+Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die
+Besoldung hat.
 2
-Auf ein ausdrückliches Gesuch der Schulleitung hin kann das Departement
-für einen diplomierten vollamtlichen Lehrer die Herabsetzung oder die
-Erhöhung der wöchentlichen Unterrichtszeit um eine Stunde bewilligen, ohne
-dass dies einen Einfluss auf die Besoldung hat. Der Stundenausgleich auf 26
-bzw. 29 Wochenstunden im Mittel muss innerhalb der drei folgenden
-Schuljahre erfolgen. Die Abweichungen von diesem Mittel, die von besondern
-Umständen herrühren, geben jedoch kein Anrecht auf eine finanzielle
-Entschädigung. In ganz besonderen Fällen kann das Departement eine flexible
-Anwendung der Bestimmungen für den Stundenausgleich bewilligen.
+Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
+wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
+von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine
+finanzielle Entschädigung.
 3
-Die um eine wöchentliche Unterrichtsstunde entlasteten Klassenlehrer sind
-gehalten, die besonderen Aufgaben zu erfüllen, die in einem vom
-Departement erstellten Pflichtenheft umschrieben sind.
-4
-Die vollständige Besoldung für 26 bzw. 29 Wochenstunden kann nicht
-überschritten werden. Die Entlöhnung der Klassenlehrer und Lehrer der
-Hauptfächer, die zusätzlich zu ihrem vollen Pensum zeitlich begrenzten
-integrierten Stützunterricht erteilen, bleibt vorbehalten.
-Art. 33 5
-Aufgehoben.
+In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung
+des Mehrjahresdurchschnitts bewilligen.
+
+5. Abschnitt:
+
+Sekundarstufe II, Berufsfachschule
+
 Art. 34
-Stellvertretungen
-1
-Die Stellvertreter werden je gehaltene Stunde bezahlt. Die Ansätze sind in
-den Ausführungsbestimmungen des Staatsrates festgelegt und richten sich
-nach der Ausbildung und der bisherigen Tätigkeit des Stellvertreters. Wenn es
-sich jedoch bloss um eine Aufsicht handelt, ist der Ansatz niedriger.
-2
-Wenn eine Lehrkraft während des Schuljahres aus Gründen, die vom
-Departement als gültig anerkannt werden, zu unterrichten verhindert ist, kann
-der Rektor oder Direktor einen Lehrer, der ein Wochenpensum von
-mindestens zwölf Unterrichtsstunden hat, verpflichten, einen Kollegen für vier
-Unterrichtsstunden pro Trimester ohne zusätzliche Bezahlung zu vertreten.
+Anzahl Unterrichtslektionen
+Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen
+Unterrichtslektionen.
 Art. 35
-Beaufsichtigung der Schüler
-Für die Beaufsichtigung der Schüler wird dem Rektor oder Direktor alljährlich
-ein vom Staatsrat festgesetzter Betrag im Voranschlag zur Verfügung gestellt.
-Bei der Festlegung dieses Betrages wird der Schülerzahl und der Organisation
-
-405.3
-- 10 jeder Schule Rechnung getragen.
+Mehrjahresdurchschnitt
+1
+Auf ausdrückliches Gesuch der Schuldirektion hin kann das Departement für
+eine diplomierte vollamtliche Lehrperson die Herabsetzung oder die Erhöhung
+der wöchentlichen Unterrichtszeit um maximal zwei wöchentliche
+Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die
+Besoldung hat.
+2
+Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
+wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
+von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine
+finanzielle Entschädigung.
+3
+In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung
+des Mehrjahresdurchschnitts bewilligen.
 Art. 36
-Prorektoren und Abteilungsleiter
+Teilbesoldung
 1
-Wenn die Grösse eines kantonalen Kollegiums oder andere Umstände es
-erfordern, kann der Staatsrat Prorektoren bezeichnen. Das Departement ist
-zuständig für die Wahl von Abteilungsleitern.
+Die Bestimmungen des vorliegenden Gesetzes werden auch für
+Berufsfachschullehrpersonen im Teilzeitpensum angewendet.
 2
-Das Reglement bestimmt ihre Pflichten und Rechte.
-Art. 37 5 Verträge
-Der Staatsrat schliesst im Rahmen des vorliegenden Gesetzes mit der
-kirchlichen Behörde und den Ordensgesellschaften, die für die Kollegien und
-anderen kantonalen Bildungsanstalten Lehrpersonal zur Verfügung stellen,
-bezüglich der Besoldung Verträge ab.
-Art. 38
-Lehrpersonal der Lehrerseminarien
-Das weltliche Lehrpersonal der Lehrerseminarien, das im Besitze der im
-Gesetz oder im Reglement über die Anstellungsbedingungen des
-Lehrpersonals vorgeschriebenen Lehrdiplome oder akademischen Titel ist,
-bezieht die in der Besoldungstabelle festgesetzten Besoldungen. Die
-Besoldungen des Lehrpersonals geistlichen Standes werden aufgrund eines
-Vertrages zwischen dem Staatsrat und dem betreffenden Orden festgesetzt.
-Art. 39
-Unfallversicherung
-Der Staat versichert das Lehrpersonal der kantonalen Kollegien und
-Bildungsanstalten gegen Berufsunfälle.
-
-5. Schlussbestimmungen
-Art. 40 5 Ausführungsbestimmungen
-Für die Ausführungsbestimmungen zu diesem Gesetz ist der Staatsrat
-zuständig.
-Art. 40bis 3,5
-
-Dreizehnter Monatslohn
-
+Die betroffenen Berufsfachschullehrpersonen werden proportional zu ihrer
+wöchentlichen Unterrichtszeit entlöhnt.
+Art. 37
+Besoldung pro Unterrichtslektion
 1
-
-Die Auszahlung des letzten Sechstels des dreizehnten Monatslohnes wird
-sistiert.
-2
-Der Grosse Rat kann diese Massnahme mit einem Beschluss aufheben, wenn
-die Finanzlage des Kantons dies erlaubt.
-Art. 41 5
-1
-
-Anstände
-
-Gegen die Entscheide, die der Departementsvorsteher aufgrund dieses
-Gesetzes fällt, kann innert 30 Tagen nach Bekanntgabe beim Staatsrat
-Einsprache erhoben werden.
-2
-Schwierigkeiten, die sich bei der Auslegung und der Anwendung dieses
-Gesetzes ergeben können, werden vom Departement entschieden, unter
-Vorbehalt der Einsprache an den Staatsrat innert 30 Tagen nach Bekanntgabe
-des Entscheides.
+Im Rahmen von einzelnen Einsätzen an einer Berufsfachschule hat der
+Lehrbeauftragte Anrecht auf Besoldung pro Unterrichtslektion.
 
 405.3
-- 11 Art. 42
-
-5
-
-Abänderung bestehenden Rechts und Inkrafttreten
-
-1
-
-Das vorliegende Gesetz tritt am 1. Januar 1983 in Kraft. Alle Bestimmungen
-des Dekretes vom 7. Februar 1973 über die Besoldung des Lehrpersonals der
-Primar-, Orientierungs- und Mittelschulen und seiner Abänderungen werden
-damit aufgehoben und ersetzt.
-2
-Das Gesetz vom 4. Juli 1962 über das öffentliche Unterrichtswesen wird wie
-folgt angeändert:
-Art. 91
-Die Höhe der Besoldung und der Bezahlungsmodus für die Lehrpersonen der
-Primar- und Sekundarschulen werden durch das Gesetz festgesetzt. Artikel 54
-bleibt vorbehalten.
-Art. 93
-Die Gehälter des Lehrpersonals der Kollegien und der anderen kantonalen
-Bildungsanstalten werden durch das Gesetz festgesetzt. Die mit der
-geistlichen Obrigkeit oder Ordensgesellschaften abgeschlossenen Verträge
-bleiben vorbehalten.
+-9Die Ansätze sind in den Ausführungsbestimmungen des Staatsrates
+festgelegt und richten sich nach der Ausbildung und der bisherigen Tätigkeit
+des Lehrbeauftragten.
 3
-Das Departement ist mit dem Vollzug des vorliegenden Gesetzes beauftragt.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den
-12. November 1982.
-Der Präsident des Grossen Rates: A. Arlettaz
-Die Schriftführer: A. Burrin, P. Amherd
-Titel und Änderungen
-G über die Besoldung des Lehrpersonals der
-Primar-, Orientierungs- und Mittelschulen
-vom 12. November 1982
-1
-Änderung vom 18. November 1983: n.W.:
-Art. 7
+Die Besoldung pro Unterrichtslektion kann auch monatlich berechnet werden
+und am Ende des Jahres wird eine definitive Abrechnung erstellt.
 2
-Änderung vom 29. Juni 1988: n.W.: Art. 9,
-18, 24, 27, 32
+
+6. Abschnitt:
+
+Stellvertretungen
+
+Art. 38
+Stellvertreter
+1
+Die Ansätze der Stellvertreter sind in der Verordnung festgelegt.
+2
+Diese sieht die Bedingungen für die Besoldung der Stellvertreter bei
+begründeter Abwesenheit vor.
+
+7. Abschnitt:
+
+Administrative Bestimmungen
+
+Art. 39
+Kontrolle der Absenzen
+1
+Die Belege für die Absenzen infolge von Krankheit, Unfall oder
+obligatorischer Dienstpflicht sind der zuständigen Dienststelle des
+Departements durch die Schuldirektion zuzustellen.
+2
+Die Lehrperson muss der Kantonalen Finanzverwaltung innerhalb von fünf
+Tagen nach abgeschlossener obligatorischer oder freiwilliger Dienstpflicht die
+Meldekarte für Lohnausfallentschädigung zustellen.
+Art. 40
+Arztzeugnis
+1
+Abwesenheiten infolge von Krankheit oder Unfall müssen grundsätzlich
+nach dem dritten aufeinander folgenden Unterrichtstag durch ein ärztliches
+Zeugnis bestätigt werden, dies unabhängig des Beschäftigungsgrads.
+2
+Ausnahmsweise kann von der Schuldirektion oder der zuständigen Behörde
+ein ärztliches Zeugnis ab dem ersten Tag der Abwesenheit einverlangt
+werden, sofern die Lehrperson vorgängig davon in Kenntnis gesetzt wurde.
+Bei Bedarf kann die zuständige Dienststelle des Departements im gleichen
+Sinn intervenieren.
 3
-Änderung vom 20. Juni 1990: a.: Art. 12 al. 1
-et 2; n.: Art. 4bis, 4ter, 4quater, 40bis; n.W.:
-Art. 2, 4 à 6, 17
+Bei längerer Abwesenheit muss die Lehrperson alle drei Monate ein neues
+ärztliches Zeugnis vorweisen.
 4
-Änderung vom 1. Februar 1991: n.: Art. 2bis,
-15bis; n.W.: Art. 13, 21, 24, 28, 32
-5
-Änderung vom 20. Juni 1995: neuer Titel: a.:
-Art. 20, 25, 33; n.: Art. 11bis, 11ter, 11quater;
-n.W.: Art. 4, 4ter, 5 à 8, 16, 23, 37, 40, 40bis,
-41, 42
-6
-Änderung vom 11. September 2008: n.W.:
-Art. 4, 7, 8
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Die Meinung des Vertrauensarztes kann jederzeit verlangt werden.
+Art. 41
+Arztbesuche
+Grundsätzlich haben Arztbesuche ausserhalb der Unterrichtszeit zu erfolgen.
+Die Verordnung legt die entsprechenden Bestimmungen und Modalitäten fest.
 
-Veröffentlichung
-GS/VS 1982, 77
+3. Kapitel:
 
-Inkrafftreten
-1.1.1983
+Schuldirektion der obligatorischen Schulzeit
 
-GS/VS 1983, 31
+Art. 42
+Besoldung
+1
+Für seine Direktionsaufgaben wird der Schuldirektor (gegebenenfalls der
+Verantwortliche des Schulzentrums) von den Gemeinden entschädigt und für
+seine pädagogischen Aufgaben gemäss der Verordnung des Staatsrates
+subventioniert.
 
-1.1.1984
+405.3
+- 10 Für seine Unterrichtslektionen und Stellvertretungen wird die Besoldung der
+Lehrperson der betroffenen Unterrichtsstufe ausgerichtet.
+2
 
-GS/VS 1988, 61
+Art. 43
+Schuldirektionszeit
+1
+Die Berechnung der Schuldirektionszeit setzt sich aus mehreren Kriterien
+(Schulstufe/n, Anzahl Schüler, Lehrpersonen, Schulhäuser, Stunden für die
+Betreuung der Kinder mit Stützunterricht und/oder Schülerhilfe usw.)
+zusammen.
+2
+Die Verordnung über die Schuldirektionen legt die Modalitäten betreffend
+die personellen Ressourcen fest, die für die pädagogischen und
+administrativen Aufgaben nötig sind.
+Art. 44
+Administration und Logistik
+Die Gemeinden oder Gemeindeverbände müssen die Infrastruktur, die
+administrativen und logistischen Ressourcen gemäss den in der
+entsprechenden Verordnung definierten Bedingungen zur Verfügung stellen.
 
-1.9.1988
+4. Kapitel:
 
-GS/VS 1990, 58
+Schuldirektion der allgemeinen Mittelschulen und
+Berufsfachschulen
 
-1.9.1990
+Art. 45
 
-GS/VS 1991, 40
+Besoldung der Schuldirektoren der allgemeinen Mittelschulen und
+der Berufsfachschulen
+Der Besoldungsanspruch wird gemäss der Besoldungstabelle angewendet.
 
-1.2.1991
+5. Kapitel:
 
-GS/VS 1995, 41
+Schulinspektoren
 
-1.1.1996
+Art. 46
 
-Abl. Nr. 39/2008
+Inspektoren der obligatorischen Schulzeit, der allgemeinen
+Mittelschulen und der Berufsfachschulen
+Der Besoldungsanspruch wird gemäss der Besoldungstabelle angewendet.
 
-1.1.2009
+6. Kapitel:
+
+Schlussbestimmungen
+
+Art. 47
+Aufhebung
+Das vorliegende Gesetz hebt alle gegenteiligen kantonalen Bestimmungen
+auf, insbesondere das Gesetz über die Besoldung des Lehrpersonals der
+Primar-, Orientierungs- und Mittelschulen vom 12. November 1982.
+Art. 48
+Übergangsbestimmungen
+1
+Das vorliegende Gesetz tritt auf das Schuljahr 2012/2013 in Kraft.
+2
+Artikel 29 Absatz 1 tritt gleichzeitig mit dem Gesetz über die Primarschule in
+Kraft.
+3
+Das Inkrafttreten der Artikel 32 und 34 wird spätestens auf Anfang des
+Schuljahres 2015/2016 festgelegt.
+4
+Die Besoldungstabelle für das Lehrpersonal der Sekundarstufe I muss
+spätestens Ende des Schuljahres 2013/2014 überprüft werden.
+
+405.3
+- 11 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
+September 2011.
+Der Präsident des Grossen Rates: Jean-Albert Ferrez
+Der Chef des Parlamentsdienstes: Claude Bumann
 
 405.3
 - 12 -
 
-Anhang I
-vom 1. Januar 1990
-Besoldungstabelle des Lehrpersonals
-Index 118,4 Punkte
+Anhang:
+Stufe
 
-Primarschule
-Kategorien
-Inspektor/in
-mit Universitätsausbildun
-g
-Inspektor/in ohne Universi
-tätsausbildung
-Handarbeitsinspektorin
-Lehrer/in der Hilfsund Sonderschulen
-mit Universitätsausbildun
-g
-Übungsschullehrer/in,
-Lehrer/in der Hilfs- und
-Sonderschulklassen mit
-Ausbildung organisiert
-durch das ED
-Primarlehrer/in, Lehrer/in
-mit Diplom Montessori
-und ihnen gleichgestellte
-Lehrer/in
-Primarlehrer/in, die
-Handarbeit unterrichtet
-Kindergärtner/in
-Handarbeitslehrer/in
-42 Wochen
-41 Wochen
-40 Wochen
-39 Wochen
+Lohntabelle der Lehrpersonen
+Diplome
 
-Jährliche
-Minimum
-67 037.-
+Lohn- Jahreslohn Jahreslohn
+inkl. 13.
+klasse inkl. 13.
 
-Besoldung
-Maximum
-97 204.-
+Monatslohn Monatslohn
+(min. 100%) (max.
+145%)
 
-Differenz
-Woche
+Primarstufe Pädagogisches Diplom Kindergarten,
+Primarstufe oder höhere Stufe
+Diplom für den Unterricht TG/TW
+ohne pädagogische Ausbildung
+(Kindergarten- oder
+Primarschulunterricht)
+ohne pädagogische Ausbildung
+(TG/TW)
+Kantonales Diplom in schulischer
+Heilpädagogik
+Diplom EDK in schulischer
+Heilpädagogik
 
-61 448.-
+16
 
-89 100.-
+76'380.-
 
-54 738.61 448.-
+110'751.-
 
-79 370.89 100.-
+22
+32
 
-1 397.-
+68'713.99'634.64'081.- 92'918.-
 
-54 738.-
+23
 
-79 370.-
+57'694.-
 
-1 012.-
+83'656.-
 
-50 381.-
+17
 
-73 052.-
+80'158.-
 
-1 012.-
+116’229.-
 
-50 381.-
+14
 
-73 052.-
+89’984.- 130’477.-
 
-1 012.-
+Sekundarstu - Universitärer Bachelor mit
+fe 1 (OS)
+Unterrichtsfach
+- Bachelor FH mit Unterrichtsfach
+- Eidgenössischer Fachausweis
+- Eidgenössisches Fähigkeitszeugnis
+eines Konservatoriums
+- Bachelor FH in einem Fach und
+Lehrdiplom in einem anderen Fach
+mit pädagogischer Ausbildung
+- Diplom EDK in schulischer
+Heilpädagogik
+- Kantonales Diplom in schulischer
+Heilpädagogik
+- Kantonales Diplom HW / Werken /
+Bildende Künste / Musik mit
+pädagogischer Ausbildung
+- Universitärer Bachelor mit
+Unterrichtsfach
+- Bachelor FH mit Unterrichtsfach
+- Eidgenössischer Fachausweis
+- Berufsqualifizierendes Diplom eines
+Konservatoriums ohne pädagogische
 
-41 984.-
+14
 
-60 877.-
+89’984.-
 
-1 012.-
+130’477.-
 
-45 146.44 071.42 996.41 921.-
+17
 
-65 462.63 903.62 344.60 785.-
+80’158.-
+
+116’229.-
+
+15
+
+78’277.-
+
+113’502.-
 
 405.3
-- 13 -
+- 13 Ausbildung
+- Pädagogische Ausbildung
+Primarstufe (und Anmeldebestätigung
+bei fehlender akademischer
+Ausbildung)
+- Universitärer Bachelor ohne
+Unterrichtsfach mit pädagogischer
+Ausbildung
+- Universitärer Bachelor ohne
+Unterrichtsfach ohne pädagogische
+Ausbildung
+- Ohne akademisches Diplom oder
+tiefere Ausbildung als universitärer
+Bachelor mit pädagogischer
+Ausbildung
+Ohne akademisches Diplom oder
+tiefere Ausbildung als universitärer
+Bachelor für den Unterricht in den
+Fächern Handarbeit oder
+Hauswirtschaft ohne pädagogische
+Ausbildung
+Allgemeine - Universitärer Master / Master FH mit
+Mittelschule Unterrichtsfach
+- Eidgenössisches Diplom
+- Berufsqualifizierendes Diplom eines
+Konservatoriums mit pädagogischer
+Ausbildung
+- Universitärer Master / Master FH mit
+Unterrichtsfach
+- Eidgenössisches Diplom
+- Berufsqualifizierendes Diplom eines
+Konservatoriums ohne pädagogische
+Ausbildung
+- Eidgenössischer Fachausweis
+- Universitärer Bachelor / Bachelor FH
+- Lehrdiplom Sekundarstufe (LDS) mit
+pädagogischer Ausbildung
+Ohne Diplom oder tiefere Ausbildung
+als universitärer Bachelor mit
+pädagogischer Ausbildung
+- Eidgenössischer Fachausweis
+- Universitärer Bachelor / Bachelor FH
+- Lehrdiplom Sekundarstufe (LDS)
+ohne pädagogische Ausbildung
+Ohne Diplom oder tiefere Ausbildung
+als universitärer Bachelor ohne
+pädagogische Ausbildung
+Berufsfach- Universitärer Master / Master FH mit
+schule
+pädagogischer Ausbildung
 
-Anhang II
-vom 1. Mai 1990
-Besoldungstabelle des Lehrpersonals
-Index 118,4 Punkte
+19
 
-Orientierungsschule
-Kategorien
-Inspektor/in
-mit Universitätsausbildun
-g
-Inspektor/in ohne Universi
-tätsausbildung
-Lehrer/in
-mit Universitätsausbildun
-g für die Orientierungssch
-ulstufe und Lehrer/in mit
-Diplom einer Universität
-für Sonderschulunterricht
-Lehrer/in mit kantonalem
-Abschlussdiplom für die
-Orientierungsschulstufe
-und Hilfsund Sonderklassen mit
-Ausbildung organisiert
-durch das ED
-Hauswirtschaftslehrer/in
-Werklehrer/in
+73’780.-
 
-Jährliche
-Minimum
-71 560.-
+106’981.-
 
-Besoldung
-Maximum
-103 762.-
+21
 
-Differenz
-Woche
+66’113.-
 
-67 037.-
+95’864.-
 
-97 204.-
+9
 
-61 448.-
+104'792.-
 
-89 100.-
+151'949.-
 
-1 397.-
+10
 
-54 738.-
+87'963.-
 
-79 370.-
+127'547.-
 
-1 012.-
+11
 
-54 738.54 738.-
+82'081.-
 
-79 370.79 370.-
+119'018.-
 
-1 012.1 012.-
+12
+
+80'158.-
+
+116'229.-
+
+13
+
+66'113.-
+
+95'864.-
+
+3
+
+104'792.-
+
+151'949.-
 
 405.3
 - 14 -
 
-Anhang III
-vom 1. Januar 1990
-Besoldungstabelle des Lehrpersonals
-Index 118,4 Punkte
-
-Mittelschule
-Kategorien
-Rektor/in eines kantonalen
-Kollegiums
-Inspektor/in
-Direktor/in einer
-kantonalen Handelsschule
-Lehrer/in der allgemeinen
-Fächer
-Lehrer/in der Nebenfächer
-(Turnen,Zeichnen, Musik,
-Gesang,Stenografie,Masch
-inenschreiben)
-Werklehrer/in
+Direktionsund/oder
+Aufsichtsfunktion
 
 Powered by TCPDF (www.tcpdf.org)
 
-Jährliche
-Minimum
-81 540.-
+- Universitärer Bachelor / Bachelor FH
+mit pädagogischer Ausbildung
+- Eidgenössisches Diplom /
+Meisterprüfung mit pädagogischer
+Ausbildung
+- Diplom höherer Fachschule (HF) mit
+pädagogischer Ausbildung
+- Eidgenössischer Fachausweis mit
+pädagogischer Ausbildung
 
-Besoldung
-Maximum
-118 233.-
+5
 
-81 540.78 068.-
+96'057.-
 
-118 233.113 199.-
+139'283.-
 
-71 560.-
+6
 
-103 762.-
+89'984.-
 
-71 560.-
+130'477.-
 
-103 762.-
+Eidgenössisches Fähigkeitszeugnis mit
+pädagogischer Ausbildung
 
-54 738.-
+7
 
-79 370.-
+82'081.-
+
+119'018.-
+
+Pädagogischer Berater des
+Sonderschulwesens
+Schulinspektor der obligatorischen
+Schulzeit
+Schulinspektor der Allgemeinen
+Mittelschule und Berufsfachschule
+Direktor einer Allgemeinen
+Mittelschule oder einer
+Berufsfachschule
+Sektionschef einer Berufsfachschule
+
+30
+
+98'171.-
+
+142'347.-
+
+29
+
+104'792.-
+
+151'949.-
+
+28
+
+119'408.-
+
+173'141.-
+
+28
+
+119'408.-
+
+173'141.-
+
+2
+
+107'099.155'294.Referenz Jahr 2010
