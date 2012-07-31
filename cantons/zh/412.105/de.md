@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/412.105-075.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/412.105-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,34 +28,34 @@ Diese Verordnung regelt den Vollzug der Bestimmungen des Volksschulgesetzes vom 
 
 ###### § 3[^3]
 
-###### § 4 Rechnungstellung
+###### § 4[^4] Rechnungstellung
 
-Die Bildungsdirektion stellt den Gemeinden monatlich Rechnung für deren Anteil an den Löhnen und den übrigen in § 61 Abs. 1 VSG[^2] genannten Kosten für die Schulleitungen und die Lehrpersonen einschliesslich der Vikarinnen und Vikare.
+Das Volksschulamt stellt den Gemeinden monatlich Rechnung für deren Anteil an den Löhnen und den übrigen in § 61 Abs. 1 VSG[^2] genannten Kosten für die Schulleitungen und die Lehrpersonen einschliesslich der Vikarinnen und Vikare.
 
 ###### § 5 Lohnadministration
 
-<sup>1</sup> Die Gemeinden leisten für die Kosten der Lohnadministration pauschal Fr. 204 pro Jahr für jede Lehrperson und jede Schulleiterin oder jeden Schulleiter. Ist eine Person in mehreren Funktionen oder in mehreren Gemeinden angestellt, ist die Pauschale für jede Tätigkeit separat zu leisten.[^4]
+<sup>1</sup> Die Gemeinden leisten für die Kosten der Lohnadministration pauschal Fr. 204 pro Jahr für jede Lehrperson und jede Schulleiterin oder jeden Schulleiter. Ist eine Person in mehreren Funktionen oder in mehreren Gemeinden angestellt, ist die Pauschale für jede Tätigkeit separat zu leisten.[^5]
 
 <sup>2</sup> Für Vikarinnen und Vikare ist die Pauschale nicht zu leisten, wenn sie eine Stellvertretung innehaben.
 
-<sup>3</sup> Die Bildungsdirektion stellt den Gemeinden die Pauschale monatlich anteilmässig in Rechnung. Bei einem Ein- oder Austritt während des Monats ist der gesamte monatliche Anteil geschuldet.
+<sup>3</sup> Das Volksschulamt stellt den Gemeinden die Pauschale monatlich anteilmässig in Rechnung. Bei einem Ein- oder Austritt während des Monats ist der gesamte monatliche Anteil geschuldet.[^4]
 
 ###### § 6 Kostenanteile für kommunal angestellte Lehrpersonen
 
 <sup>1</sup> Kostenanteile an die Löhne von Lehrpersonen, die nach kommunalem Recht angestellt sind, leistet der Kanton nur, soweit diese Lehrpersonen Stellen gemäss Stellenplan besetzen.
 
-<sup>2</sup> Anrechenbar sind die tatsächlichen Lohnkosten, jedoch höchstens bis zu demjenigen Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz[^5] unterstehen würde.[^6] §§ 7–13.8
+<sup>2</sup> Anrechenbar sind die tatsächlichen Lohnkosten, jedoch höchstens bis zu demjenigen Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz[^6] unterstehen würde.[^7] §§ 7–13.8
 
 # D. Weitere Leistungen
 
-###### § 14[^6] Kostenanteile an Jahreskurse
+###### § 14[^7] Kostenanteile an Jahreskurse
 
 Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kostenanteile an
 
 - a. den Personalaufwand für Lehrpersonen mit einem festen Pensum, soweit er den Grundlohn der Lehrpersonen auf der Sekundarstufe nicht übersteigt,
 - b. die zusätzlichen Ausgaben für Fachunterricht, soweit sie pro Jahresstunde <sup>1</sup>⁄<sub>28</sub> der Stufe I des Grundlohnes der Lehrpersonen auf der Sekundarstufe nicht übersteigen.
 
-###### § 14a[^7] Kostenanteil für das Fach Religion und Kultur
+###### § 14a[^8] Kostenanteil für das Fach Religion und Kultur
 
 <sup>1</sup> Der Kanton richtet den Kostenanteil für das Fach Religion und Kultur jeweils am Ende des Kalenderjahres aus.
 
@@ -68,13 +68,13 @@ Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kosten
 - a. Fr. 10 000 für jede Schule mit einem Anteil Fremdsprachiger von mindestens 40% und
 - b. Fr. 1800 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von 40 bis 60% oder Fr. 2400 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von mehr als 60%.
 
-<sup>2</sup> Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20 der Volksschulverordnung[^8] zu verwenden.
+<sup>2</sup> Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20 der Volksschulverordnung[^9] zu verwenden.
 
 <sup>3</sup> Sind die Voraussetzungen für die Beitragsberechtigung erfüllt, werden die Kostenanteile für zwei Schuljahre ausgerichtet.
 
 ###### § 16 Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende
 
-<sup>1</sup> Der Kanton trägt die Kosten für den Lohn, die berufliche Vorsorge und die Versicherung von Lehrpersonen, die von der Bildungsdirektion bewilligte Aufnahmeklassen für Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende unterrichten.
+<sup>1</sup> Der Kanton trägt die Kosten für den Lohn, die berufliche Vorsorge und die Versicherung von Lehrpersonen, die vom Volkschulamt bewilligte Aufnahmeklassen für Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende unterrichten.[^4]
 
 <sup>2</sup> Der Kanton leistet überdies jährlich pauschale Kostenanteile von Fr. 360 pro Schülerin oder Schüler.
 
@@ -87,7 +87,7 @@ Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kosten
 Der Regierungsrat legt im Einzelfall fest:
 
 - a. die beitragsberechtigten Kosten für besondere Schulen (§ 14 VSG[^2]),
-- b. [^6] die beitragsberechtigten Kosten für befristete Tätigkeiten (§ 62 Abs. 1 lit. b VSG[^2]),
+- b. [^7] die beitragsberechtigten Kosten für befristete Tätigkeiten (§ 62 Abs. 1 lit. b VSG[^2]),
 - c. die Beiträge an besondere Schulungsangebote (§ 62 Abs. 3 Satz 2 VSG[^2]),
 - d. die Beiträge an besondere Privatschulen (§ 72 VSG[^2]).
 
@@ -109,15 +109,15 @@ Der Regierungsrat legt im Einzelfall fest:
 
 # F. Verfahren
 
-###### § 20[^6] Beitragsgesuche
+###### § 20 Beitragsgesuche
 
-<sup>1</sup> Beitragsgesuche sind jeweils bis zum 31. Mai bei der Bildungsdirektion einzureichen.
+<sup>1</sup> Beitragsgesuche sind jeweils bis zum 31. Mai beim Volksschulamt einzureichen.[^4]
 
 <sup>2</sup> Staatsbeiträge werden gekürzt oder verweigert, wenn das Beitragsgesuch nicht rechtzeitig eingegangen ist.
 
 <sup>3</sup> Die Berechnung der Staatsbeiträge richtet sich nach dem im Zeitpunkt der Zusicherung geltenden Recht.
 
-###### § 21[^6] Mindestbeiträge
+###### § 21[^7] Mindestbeiträge
 
 Staatsbeiträge, die im Einzelfall Fr. 1000 unterschreiten, werden nicht ausgerichtet.
 
@@ -136,8 +136,9 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^1]: OS 62, 315; Begründung siehe ABl 2007, 1423.
 [^2]: LS 412.100.
 [^3]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 896; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^4]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 358; ABl 2011, 731). In Kraft seit 1. August 2011.
-[^5]: LS 412.31.
-[^6]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 896; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^7]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
-[^8]: LS 412.101.
+[^4]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 214; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^5]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 358; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^6]: LS 412.31.
+[^7]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 896; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^8]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^9]: LS 412.101.
