@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/66168/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/66169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "pdf"
 ---
@@ -156,7 +156,7 @@ verpflichten.
 Übertritt aus ausserkantonalen Primar- und Orientierungsschulen
 
 1 Schülerinnen und Schüler ausserkantonaler Primarschulen richten ihre Anmeldung direkt an die Schulleitung der
-Mittelschule. Im übrigen finden die Aufnahmekriterien und das Aufnahmeverfahren dieser Verordnung sinngemäss
+Mittelschule. Im Übrigen finden die Aufnahmekriterien und das Aufnahmeverfahren dieser Verordnung sinngemäss
 Anwendung.
 2 Für Schülerinnen und Schüler ausserkantonaler Schulen der Sekundarstufe I findet diese Verordnung sinngemäss
 Anwendung, sofern die Schulverhältnisse vergleichbar sind.
@@ -746,12 +746,10 @@ Jahresexamen
 2 Für das Zeugnis des zweiten Semesters zählt die Note des Jahresexamens im entsprechenden Fach ein Drittel.
 
 C.
-
-Promotion
-
 § 58
 
-Fächer
+Promotion
+Promotionsfächer 17
 
 1 Folgende Fächer werden für die Promotion berücksichtigt:
 
@@ -823,10 +821,9 @@ das Ergänzungsfach.
 
 § 59
 
-Beförderung
+Definitive Promotion 17
 
-1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn in den Promotionsfächern:
-
+Eine Schülerin oder ein Schüler wird definitiv befördert, wenn in den Promotionsfächern:
 1.
 
 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller
@@ -835,34 +832,44 @@ Notenabweichungen von 4 nach oben;
 2.
 
 nicht mehr als vier Noten unter 4 liegen.
-2 Wer die Bedingungen nicht erfüllt, wird provisorisch befördert.
 
 § 60
 
-Provisorische Promotion
+Provisorische Promotion 17
 
-1 Während der 1. und 2. Klasse kann eine Schülerin oder ein Schüler nur einmal, während der 3. bis 6. Klasse
+1 Soweit die nachfolgenden Regelungen nichts anderes bestimmen, werden Schülerinnen und Schüler, welche die
+Bedingungen zur definitiven Promotion nicht erfüllen, provisorisch befördert.
+2 Während der 1. und 2. Klasse kann eine Schülerin oder ein Schüler nur einmal, während der 3. bis 6. Klasse
 höchstens zweimal provisorisch befördert werden.
-2 Schülerinnen und Schüler, die am Ende des 1. Semesters der 6. Klasse die Bedingungen für eine definitive
-Beförderung nicht erfüllen, werden nicht in das 2. Semester befördert.
 
 § 61
 
-Repetition
+Repetition 17
 
-1 Provisorisch beförderte Schülerinnen und Schüler, die im nächsten Semester nicht definitiv befördert werden,
-müssen die letzten beiden Semester wiederholen.
-2 Während der Gymnasialzeit kann eine Schülerin oder ein Schüler nur einmal repetieren. In besonderen Fällen kann
+1 Schülerinnen und Schüler müssen die letzten beiden Semester wiederholen, wenn sie die Bedingungen:
+
+1.
+
+zur definitiven Promotion in zwei aufeinanderfolgenden Semestern oder am Ende des 1. Semesters der 6. Klasse
+nicht erfüllen; oder
+
+2.
+
+zur provisorischen Promotion nicht erfüllen.
+2 Eine Repetition ist frühestens am Ende der 2. Klasse möglich.
+
+3 Während der Gymnasialzeit kann eine Schülerin oder ein Schüler nur einmal repetieren. In besonderen Fällen kann
 die Lehrerkonferenz eine zweite Repetition zulassen.
-3 Für die Wiederholung der Maturitätsprüfung ist eine zweite Repetition möglich.
-4 Repetierende Schülerinnen und Schüler gelten in der neuen Klasse als definitiv befördert.
+
+4 Für die Wiederholung der Maturitätsprüfung ist eine zweite Repetition möglich.
+5 Repetierende Schülerinnen und Schüler gelten im ersten Semester ihrer Rückversetzung als definitiv befördert.
 
 § 62
 
-Ausschluss
+Ausschluss 17
 
-Wer die Voraussetzungen für die Repetition einer Klasse nicht erfüllt, wird vom weiteren Besuch der Mittelschule
-ausgeschlossen.
+Wer die Voraussetzungen weder für eine definitive oder provisorische Promotion noch für eine Repetition erfüllt, wird
+vom weiteren Besuch der Mittelschule ausgeschlossen.
 V.
 
 LEHRPERSONEN
@@ -936,6 +943,7 @@ Fachschaft
 Semester zusammen.
 2 Die Fachschaft nimmt die Interessen ihres Fachgebiets insbesondere in der Unterrichtsgestaltung und in schulischen
 Belangen wahr.
+
 3 Die Aufgaben der Fachschaft werden im Qualitätskonzept geregelt.
 
 VII.
@@ -947,7 +955,6 @@ SCHULÄRZTLICHER DIENST
 Bezeichnung und Aufgabe
 
 1 Die Schulleitung bezeichnet die Schulärztinnen oder Schulärzte.
-
 2 Die Schulärztinnen oder Schulärzte führen unter Beizug der Fachstelle für Gesundheitsförderung und Prävention und
 in Zusammenarbeit mit der Schulleitung und den Lehrpersonen gesundheitsfördernde sowie präventive Massnahmen für
 die Schülerinnen und Schüler durch.
@@ -1028,7 +1035,6 @@ zur periodischen Überprüfung der Schulorganisation und des Schulbetriebs.
 Organisation
 
 Im Konzept werden die Aufgaben und Zuständigkeiten für die Qualitätssicherung und -entwicklung geregelt.
-
 § 86
 
 Dokumentation
@@ -1069,9 +1075,11 @@ Der Mittelschulrat ist zuständig, bei Verstössen gemäss Art. 29 des Mittelsch
 Strafantrag einzureichen.
 § 89
 
-Übergangsbestimmung
+Übergangsbestimmung zur Änderung
+vom 8. Mai 2012 17
 
-1 Für das Schuljahr 2008/9 richtet sich die Aufnahme in die Mittelschule nach den Paragraphen 5–7 des MittelschulAufnahmereglements vom 19. Juni 1997 10 .
+1 Schülerinnen und Schüler werden nach denjenigen Promotions- und Repetitionsregeln beurteilt, die bei ihrem
+Schuleintritt galten.
 
 § 90
 
@@ -1163,3 +1171,7 @@ Fassung gemäss Regierungsratsbeschluss vom 8. Juli 2008, A 2008, 1621; in Kraft
 16
 
 Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1383; in Kraft seit 1. August 2010
+
+17
+
+Fassung gemäss Regierungsratsbeschluss vom 8. Mai 2012, A 2012, 850; in Kraft seit 1. August 2012
