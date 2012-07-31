@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung für die Sonderschulung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/7491/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/7492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2012
+1. August 2012
 
 640.71
 
@@ -86,7 +86,7 @@ g. Mehrfachbehinderungen.
 
 GS 29.276, SGS 100
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 2
 
@@ -216,7 +216,7 @@ Fassung vom 7. Dezember 2010 (GS 37.280), in Kraft seit 1. Januar 2011.
 Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 4
 
@@ -341,7 +341,7 @@ Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 7. Dezember 2010 (GS 37.280), in Kraft seit 1. Januar 2011.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 6
 
@@ -469,7 +469,7 @@ Ergänzung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 7. Dezember 2010 (GS 37.280), in Kraft seit 1. Januar 2011.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 8
 
@@ -478,7 +478,7 @@ Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 § 151
 Kostenbeteiligung der Erziehungsberechtigten
 Die Erziehungsberechtigten beteiligen sich an den Kosten der ausserschulischen Betreuung und Verpflegung sowie an Schullagern wie folgt:
-a. für die Verpflegung und Betreuung über die Mittagszeit mit 3 Franken pro
+a.3 für die Verpflegung und Betreuung über die Mittagszeit mit 5 Franken pro
 Mittagsverpflegung;
 b. für die Betreuung nach der Unterrichtszeit und an unterrichtsfreien Nachmittagen mit 7 Franken pro Betreuungstag;
 c. für Schullager, die im Rahmen des Schulprogramms durchgeführt werden, mit
@@ -494,25 +494,8 @@ Als Betreuungstag gilt die Zeit, die über die Betreuung zwischen den Unterricht
 3
 Die Kostenbeteiligung wird den Erziehungsberechtigten von der Einrichtung der
 Sonderschulung in Rechnung gestellt.
-§ 163
-Transport zur Bewältigung des Schulwegs
-1
-Schülerinnen und Schüler, die wegen ihrer Behinderung den W eg zur Sonderschulung nicht selbständig zurücklegen können, haben Anspruch auf Organisation und Finanzierung der Fahrten.
-2 4
-Über Gesuche zur Übernahme der Transportkosten entscheidet auf Antrag der
-Erziehungsberechtigten oder der mündigen Schülerinnen oder Schüler:
-a. im Falle von Massnahmen zur integrativen Schulung oder des Unterrichts an
-Sonderschulen das Amt für Volksschulen;
-b. im Falle des Unterrichts in stationären Einrichtungen das Amt für Kind, Jugend und Behindertenangebote.
-2 bis
 
-Die Berechtigung wird vom zuständigen Amt in Abständen von höchstens
-zwei Jahren überprüft.5
-3 6
-Das zuständige Amt stützt sich bei seinen Entscheiden auf eine Stellungnahme:
-a. der abklärenden Fachstelle zu Beginn einer Massnahme;
-b. der Schulleitung der besuchten Schule oder der stationären Einrichtung bei
-der regelmässigen Überprüfung laufender Massnahmen.
+9
 
 640.71
 
@@ -531,6 +514,14 @@ A.
 
 Anerkennung von Einrichtungen
 Innerkantonal
+
+Die Berechtigung wird vom zuständigen Amt in Abständen von höchstens
+zwei Jahren überprüft.6
+3 7
+Das zuständige Amt stützt sich bei seinen Entscheiden auf eine Stellungnahme:
+a. der abklärenden Fachstelle zu Beginn einer Massnahme;
+b. der Schulleitung der besuchten Schule oder der stationären Einrichtung bei
+der regelmässigen Überprüfung laufender Massnahmen.
 
 § 18 3
 Anerkennung, Voraussetzung, Zuständigkeit
@@ -553,9 +544,22 @@ e. sie für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanu
 unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs-, Lernund Therapieziele festhalten und deren Erreichung überprüfen;
 f. sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und einen
 wirtschaftlichen Betrieb gewährleisten.
-2
 
 4
+
+2
+
+§ 164
+Transport zur Bewältigung des Schulwegs
+1
+Schülerinnen und Schüler, die wegen ihrer Behinderung den W eg zur Sonderschulung nicht selbständig zurücklegen können, haben Anspruch auf Organisation und Finanzierung der Fahrten.
+2 5
+Über Gesuche zur Übernahme der Transportkosten entscheidet auf Antrag der
+Erziehungsberechtigten oder der mündigen Schülerinnen oder Schüler:
+a. im Falle von Massnahmen zur integrativen Schulung oder des Unterrichts an
+Sonderschulen das Amt für Volksschulen;
+b. im Falle des Unterrichts in stationären Einrichtungen das Amt für Kind, Jugend und Behindertenangebote.
+2 bis
 
 Als Beurteilungskriterien dienen das Alter der behinderten Person, die Art der
 Behinderung sowie die Länge und Beschaffenheit des Schulwegs.
@@ -568,11 +572,11 @@ zuständig.
 4
 5
 6
-
-9
+7
 
 Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 3. Februar 2009 (GS 36.943), in Kraft seit 1. August 2009.
+Fassung vom 3. Juli 2012 (GS 37.1001), in Kraft seit 1. August 2012.
 Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Ergänzung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
@@ -594,7 +598,7 @@ Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Fassung vom 7. Dezember 2010 (GS 37.280), in Kraft seit 1. Januar 2011.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 10
 
@@ -615,6 +619,7 @@ Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen r
 4
 Das zuständige Amt unterstellt anerkannte Sonderschuleinrichtungen der
 Interkantonalen Vereinbarung vom 13. Dezember 2002 3 für soziale Einrichtungen, sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen.4
+
 § 195
 Leistungsvereinbarungen
 Der Kanton schliesst mit den anerkannten, innerkantonalen Leistungserbringerinnen und -erbringern der Sonderschulung Leistungsvereinbarungen ab.
@@ -627,11 +632,10 @@ heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebo
 
 1
 
-B.
-
-Ausserkantonal
-
 11
+
+640.71
+
 § 211
 
 Anerkennung ausserkantonaler Einrichtungen,
@@ -664,30 +668,23 @@ b. für stationäre Einrichtungen der Sonderschulung und Fachzentren für die
 heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
 3
 
-Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig.4
+B.
+
+Ausserkantonal
 
 § 20
 Anerkennung aufgrund interkantonaler Vereinbarungen
+1
 Der Kanton anerkennt ausserkantonale Einrichtungen der Sonderschulung,
 wenn diese durch den Standortkanton einer interkantonalen Vereinbarung unterstellt sind, welcher auch der Kanton Basel-Landschaft beigetreten ist.
 2
 Die Anerkennung kann in Ausnahmefällen verweigert oder widerrufen werden.
 
 1
-
-1
 2
 3
 4
 5
-
-1
-2
-3
-4
-5
-
-1
 
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Ergänzung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
@@ -695,8 +692,7 @@ GS 35.726, SGS 855.2
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 
-640.71
-
+Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig.4
 § 225
 Abschluss von Leistungsvereinbarungen
 Der Kanton schliesst mit den anerkannten ausserkantonalen Leistungserbringerinnen und -erbringern der Sonderschulung Leistungsvereinbarungen ab.
@@ -704,13 +700,22 @@ Der Kanton schliesst mit den anerkannten ausserkantonalen Leistungserbringerinne
 Für den Abschluss zuständig ist:
 a. für Sonderschulen und Fachzentren für die Durchführung von Massnahmen
 zur integrativen Schulung das Amt für Volksschulen;
+
+1
+
+1
+2
+3
+4
+5
+
 Fassung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Ergänzung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 Fassung vom 18. Oktober 2011 (GS 37.649), in Kraft seit 1. Januar 2012.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 12
 
@@ -816,7 +821,7 @@ Fassung vom 7. Dezember 2010 (GS 37.280), in Kraft seit 1. Januar 2011.
 Ergänzung vom 23. Oktober 2007 (GS 36.335), in Kraft seit 1. Januar 2008.
 GS 26.648, SGS 368.42
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 14
 § 26
