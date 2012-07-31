@@ -3,167 +3,108 @@ jurisdiction: "SH"
 number: "143.112"
 title: "Vollziehungsverordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/73131/de"
+version: "2012-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/143.112/versions/655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14464"
-format: "pdf"
+format: "lexwork"
 ---
 
 143.112
-Vollziehungsverordnung
-über die Ausstellung von Ausweisen für
-Schweizer Staatsangehörige
+
+Vollziehungsverordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige
+
 (Ausweisverordnung)
-vom 1. Dezember 2009
+
+Vom 01.12.2009 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 4 Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des
-Bundesgesetzes über Ausweise für Schweizer Staatsangehörige
-1)
-vom 22. Juni 2001 (AwG) sowie Art. 6 Abs. 1, 9 Abs. 2, 54 Abs. 1
-und 61ter der Verordnung des Bundesrates über die Ausweise für
-2)
-Schweizer Staatsangehörige vom 20. September 2002 (VAwG) ,
-verordnet:
-§ 1
-Ausstellende Behörde im Sinne von Art. 4 Abs. 1 AwG und zustän- Ausstellende
-Behörde
-dig für das Ausweiswesen ist das Migrationsamt und Passbüro.
-§ 2
-1 Wer einen Ausweis erhalten will, muss bei der ausstellenden BeAntrag auf
-hörde persönlich vorsprechen. Vorbehalten bleibt Art. 12 Abs. 4 Ausstellung
-VAwG.
-2 Die Personendaten können der ausstellenden Behörde vor der
-persönlichen Vorsprache mittels Internet oder Telefon übermittelt
-werden.
-3 Die antragstellende Person kann eine digitale Fotografie mitbringen. Die ausstellende Behörde prüft die Qualität der Fotografie und
-entscheidet endgültig, ob diese den Anforderungen genügt.
-4 Das weitere Verfahren richtet sich nach den Bestimmungen des
-Bundesrechts.
 
-Amtsblatt 2009, S. 1809
-Schaffhauser Rechtsbuch 1997
+gestützt auf Art. 4 Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001 (AwG)[^1] sowie Art. 6 Abs. 1, 9 Abs. 2, 54 Abs. 1 und 61<sup>ter</sup> der Verordnung des Bundesrates über die Ausweise für Schweizer Staatsangehörige vom 20. September 2002 (VAwG)[^2],
 
-1/2011
+beschliesst:
 
-1
+###### § 1 Ausstellende Behörde
 
-143.112
+<sup>1</sup> Ausstellende Behörde im Sinne von Art. 4 Abs. 1 AwG und zuständig für das Ausweiswesen ist das Migrationsamt und Passbüro.
 
-Ausweisverordnung
+###### § 2 Antrag auf Ausstellung
 
-§ 3
-Nachträgliche
-Einträge
+<sup>1</sup> Wer einen Ausweis erhalten will, muss bei der ausstellenden Behörde persönlich vorsprechen. Vorbehalten bleibt Art. 12 Abs. 4 VAwG.
 
-Das Gesuch um Aufnahme eines nachträglichen Eintrags in den
-Pass ist bei der ausstellenden Behörde zu stellen.
-§ 4
+<sup>2</sup> Die Personendaten können der ausstellenden Behörde vor der persönlichen Vorsprache mittels Internet oder Telefon übermittelt werden.
 
-Verlust
+<sup>3</sup> Die antragstellende Person kann eine digitale Fotografie mitbringen. Die ausstellende Behörde prüft die Qualität der Fotografie und entscheidet endgültig, ob diese den Anforderungen genügt.
 
-Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 AwG erfolgt bei der Schaffhauser Polizei. Diese stellt die Verlustmeldung
-aus und sorgt für die entsprechenden Einträge in den Registern.
+<sup>4</sup> Das weitere Verfahren richtet sich nach den Bestimmungen des Bundesrechts.
 
-Entzug
+###### § 3 Nachträgliche Einträge
 
-Die Anordnung des Entzugs eines Ausweises erfolgt durch das
-Migrationsamt und Passbüro.
-2 Stellt eine Behörde oder die Polizei das Vorliegen eines Entzugsgrundes nach Art. 7 AwG fest, stellt sie den Ausweis sicher und
-überweist diesen dem Migrationsamt und Passbüro zur weiteren
-Veranlassung.
+<sup>1</sup> Das Gesuch um Aufnahme eines nachträglichen Eintrags in den Pass ist bei der ausstellenden Behörde zu stellen.
 
-§ 5
-1
+###### § 4 Verlust
 
-§ 6
-Datenbearbeitung
+<sup>1</sup> Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 AwG erfolgt bei der Schaffhauser Polizei. Diese stellt die Verlustmeldung aus und sorgt für die entsprechenden Einträge in den Registern.
 
-Polizeistelle im Sinne von Art. 12 Abs. 2 lit. d und e AwG ist die
-Schaffhauser Polizei.
-§ 7
+###### § 5 Entzug
 
-Gebühren für
-den
-ordentlichen
-Pass und die
-Identitätskarte
+<sup>1</sup> Die Anordnung des Entzugs eines Ausweises erfolgt durch das Migrationsamt und Passbüro.
 
-1 Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt an
-den Kanton.
-2
-Weitere Gebühren verbleiben derjenigen Stelle, die sie erhebt.
+<sup>2</sup> Stellt eine Behörde oder die Polizei das Vorliegen eines Entzugsgrundes nach Art. 7 AwG fest, stellt sie den Ausweis sicher und überweist diesen dem Migrationsamt und Passbüro zur weiteren Veranlassung.
 
-§ 8
-Gebühren für
-provisorische
-Pässe
+###### § 6 Datenbearbeitung
 
-Der nach Abzug der Produktionskosten verbleibende Ertrag aus
-der Gebühr für den Ausweis fällt an den Kanton.
-§ 9
+<sup>1</sup> Polizeistelle im Sinne von Art. 12 Abs. 2 lit. d und e AwG ist die Schaffhauser Polizei.
 
-Gebühren für
-nachträgliche
-Einträge im
-Ausweis
+###### § 7 Gebühren für den ordentlichen Pass und die Identitätskarte
 
-Die Gebühr für nachträgliche Einträge in Ausweise fällt an den
-Kanton.
-§ 10
+<sup>1</sup> Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt an den Kanton.
 
-Übrige
-Gebühren und
-Auslagen
+<sup>2</sup> Weitere Gebühren verbleiben derjenigen Stelle, die sie erhebt.
 
-2
+###### § 8 Gebühren für provisorische Pässe
 
-Gebühren und Auslagen für im Zusammenhang mit Ausweisen
-stehende Amtshandlungen, die durch die bundesrechtliche Gebührenverordnung nicht abgedeckt werden, werden nach den Bestimmungen des kantonalen Rechts erhoben.
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Der nach Abzug der Produktionskosten verbleibende Ertrag aus der Gebühr für den Ausweis fällt an den Kanton.
 
-Ausweisverordnung
+###### § 9 Gebühren für nachträgliche Einträge im Ausweis
 
-143.112
+<sup>1</sup> Die Gebühr für nachträgliche Einträge in Ausweise fällt an den Kanton.
 
-§ 11
-1 Die Einwohnerkontrollen der Wohnsitzgemeinden werden erAntrag auf
-mächtigt, bis zum 31. Dezember 2012 Anträge für Identitätskarten Identitätskarte
-4)
-bei der Wohnohne Chip entgegenzunehmen.
-sitzgemeinde 4)
-2 Wird die Identitätskarte ohne Chip bei der Wohnsitzgemeinde beantragt, fällt der nach Abzug der Produktionskosten und des Anteils
-des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis
-zu 60 % an die Gemeinde und zu 40 % an den Kanton. Die ausstellende Behörde kann monatlich, mindestens aber jährlich mit
-den Wohnsitzgemeinden abrechnen.
+###### § 10 Übrige Gebühren und Auslagen
 
-§ 12
-1
-Diese Verordnung tritt am 1. März 2010 in Kraft.
-Inkrafttreten und
-2 Sie ersetzt die Vollziehungsverordnung über die Ausstellung von bisheriges
-Recht
-Ausweisen für Schweizer Staatsangehörige (Ausweisverordnung)
-vom 28. Januar 2003.
-3 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>1</sup> Gebühren und Auslagen für im Zusammenhang mit Ausweisen stehende Amtshandlungen, die durch die bundesrechtliche Gebührenverordnung nicht abgedeckt werden, werden nach den Bestimmungen des kantonalen Rechts erhoben.
 
-Fussnoten:
-1) SR 143.1.
-2) SR 143.11.
-3) Amtsblatt 2009, S. 1809.
-4) Fassung gemäss V vom 28. Februar 2012, in Kraft getreten
-am 1. März 2012 (Amtsblatt 2012, S. 319).
+###### § 11 Antrag auf Identitätskarte bei der Wohnsitzgemeinde \*
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Einwohnerkontrollen der Wohnsitzgemeinden werden ermächtigt, Anträge für Identitätskarten ohne Chip entgegenzunehmen. \*
 
-1/2013
+<sup>2</sup> Wird die Identitätskarte ohne Chip bei der Wohnsitzgemeinde beantragt, fällt der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis zu 60% an die Gemeinde und zu 40% an den Kanton. Die ausstellende Behörde kann monatlich, mindestens aber jährlich mit den Wohnsitzgemeinden abrechnen.
 
-3
+###### § 12 Inkrafttreten und bisheriges Recht
 
-143.112
+<sup>1</sup> Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-4
+<sup>2</sup> Sie ersetzt die Vollziehungsverordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige (Ausweisverordnung) vom 28. Januar 2003.
 
-Ausweisverordnung
+<sup>3</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Schaffhauser Rechtsbuch 1997
+Abl. 2009, S. 1809
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.12.2009 | 01.03.2010 | Erlass | Erstfassung | Abl. 2009, S. 1809 |
+| 28.02.2012 | 01.03.2012 | § 11 | Titel geändert | Abl. 2012, S. 319 |
+| 10.07.2012 | 01.08.2012 | § 11 Abs. 1 | geändert | Abl. 2012, S. 994 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.2009 | 01.03.2010 | Erstfassung | Abl. 2009, S. 1809 |
+| § 11 | 28.02.2012 | 01.03.2012 | Titel geändert | Abl. 2012, S. 319 |
+| § 11 Abs. 1 | 10.07.2012 | 01.08.2012 | geändert | Abl. 2012, S. 994 |
+
+[^1]: SR 143.1.
+[^2]: SR 143.11.
+[^3]: Amtsblatt 2009, S. 1809.
