@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50143/it"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/50148/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ ufficiale cantonale la data dell'apertura delle sessioni.
 2) CSC 110.100
 3) CSC 170.100
 
-1.1.2011
+1.8.2012
 
 1
 
@@ -123,7 +123,7 @@ parità decide la sorte.
 
 2
 
-1.1.2011
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -174,7 +174,7 @@ Art. 10
 Gli scrutatori tengono una lista delle presenze e nelle votazioni contano i Scrutatori
 voti all'interno del settore loro attribuito.
 
-1.1.2011
+1.8.2012
 
 3
 
@@ -186,8 +186,6 @@ Regolamento organico del Gran Consiglio (ROGC)
 Organizzazione,
 procedura e
 competenze
-
-4
 
 CONFERENZA DEI PRESIDENTI
 
@@ -211,9 +209,9 @@ e) la determinazione degli orari delle sedute e della loro durata;
 f) la decisione di anticipare o posticipare una sessione;
 g) la decisione di rinunciare ad una sessione;
 h) la determinazione della data e della durata di sessioni straordinarie;
-i) la determinazione della chiave di ripartizione, in base alla quale
-durante il periodo di carica i seggi e le presidenze nelle commissioni
-vengono ripartiti tra le frazioni;
+1)la determinazione della chiave di ripartizione, in base alla quale dui)
+rante il periodo di carica i seggi, le presidenze e le vicepresidenze
+nelle commissioni vengono ripartiti tra le frazioni;
 j) la presentazione di proposte al Gran Consiglio, su suggerimento delle
 frazioni, concernenti l'elezione dei membri, nonché la grandezza
 delle commissioni permanenti e non permanenti;
@@ -230,8 +228,14 @@ visione degli atti da parte di deputati previa consultazione del Governo;
 r) la nomina di tre scrutatori;
 s) la designazione di scrutatori speciali per l'organizzazione di elezioni;
 t) l'organizzazione di particolari eventi del Gran Consiglio;
+1) Testo
 
-1.1.2011
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+
+4
+
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -292,7 +296,7 @@ cui la legge o l'ordinanza non prevedano altrimenti.
 Gran Consiglio in relazione all'emanazione della LOG, art. 2 n. 1, AGS 2007,
 FUC 1043; entrato in vigore il 1° gen. 2008
 2) CSC 170.100
-1.1.2011
+1.8.2012
 
 5
 
@@ -361,7 +365,7 @@ Il Gran Consiglio ha le seguenti commissioni permanenti:
 a) Commissione della gestione;
 b) Commissione di redazione;
 c) Commissione strategica e di politica statale;
-1.1.2011
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -416,7 +420,7 @@ cui sono stati affidati compiti cantonali;
 b) si informa a posteriori circa l'attività amministrativa e l'andamento
 degli affari come pure circa i lavori in corso;
 
-1.1.2011
+1.8.2012
 
 7
 
@@ -474,7 +478,7 @@ vigore il 1° gen. 2007
 
 8
 
-1.1.2011
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 b)
@@ -537,7 +541,7 @@ sul Gran Consiglio;
 1° gen. 2008
 2) CSC 170.100
 
-1.1.2011
+1.8.2012
 
 9
 
@@ -605,7 +609,7 @@ della legge cantonale d'applicazione articolo 2 numero 1, AGS 2010, FUC 2010,
 
 10
 
-1.1.2011
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -663,7 +667,7 @@ segretario. Il Cancelliere ha un diritto di proposta.
 3) Introduzione giusta PGC 2007/2008, 118; M del 29 mag. 2007; 209; entrata in
 
 vigore il 1° gen. 2008
-1.1.2011
+1.8.2012
 
 11
 
@@ -677,8 +681,6 @@ Protocollo delle
 decisioni
 
 Processo verbale
-
-12
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -709,9 +711,9 @@ In occasione della seconda seduta successiva, il protocollo è esposto per
 la presa in visione. La Commissione di redazione decide in merito alle
 proposte di rettifica e all'approvazione formale del protocollo.
 Art. 36
-1
-I dibattiti in Gran Consiglio vengono inoltre registrati su nastro e
-trascritti in un processo verbale.
+1 1)
+I dibattiti in Gran Consiglio vengono inoltre registrati su un supporto
+audio e trascritti in un processo verbale.
 2
 Il processo verbale rimane a disposizione dei deputati per la presa in
 visione presso la Segreteria del Gran Consiglio, per 20 giorni dopo la fine
@@ -722,7 +724,14 @@ Gran Consiglio.
 La Commissione di redazione decide in merito alle proposte di rettifica e
 all'approvazione formale del protocollo.
 
-1.1.2011
+1) Testo
+
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+
+12
+
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -754,8 +763,7 @@ supplementare di 150 franchi.
 L'indennità di pernottamento viene meno per deputati che abitano a non
 più di 25 chilometri di distanza.
 3
-In caso di sedute fuori Coira tutti i deputati al Gran Consiglio ricevono
-un rimborso spese di 130 franchi per giorno di seduta.
+... 1)
 4
 È considerato domicilio il comune in cui sono depositati i documenti di
 legittimazione.
@@ -780,17 +788,21 @@ e tempo di
 deputati le spese di viaggio effettive, vale a dire ferrovia in prima classe, spese
 trasferta
 autopostale e auto privata (indennità per chilometro secondo le disposizioni vigenti per il personale del Cantone).
-2
-Oltre alle spese di trasferta effettive, ai deputati al Gran Consiglio viene
-corrisposta un'indennità per tempo di trasferta dello stesso ammontare.
 
-1.1.2011
+1) Abrogazione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+
+2011/2012, 1123; entrata in vigore il 1° agosto 2012
+1.8.2012
 
 13
 
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
+Oltre alle spese di trasferta effettive, ai deputati al Gran Consiglio viene
+corrisposta un'indennità per tempo di trasferta dello stesso ammontare.
+
+2
 
 B.
 Diaria e rimborso
@@ -798,7 +810,12 @@ spese
 1. In generale
 
 2. Commissione
-della gestione
+di redazione
+
+3. Commissione
+della gestione 2)
+
+Commissioni
 
 Art. 41
 1
@@ -819,6 +836,10 @@ chilometro secondo le disposizioni valide per il personale del Cantone.
 La Conferenza dei presidenti può accordare in via eccezionale ai presidenti delle commissioni o eventualmente anche ad altri membri delle
 commissioni un'indennità supplementare in caso di lavori particolarmente
 impegnativi.
+Art. 41 a 1)
+I membri della Commissione di redazione del Gran Consiglio ricevono
+una diaria di 600 franchi per la loro presenza a sedute che non si tengono
+durante la sessione.
 Art. 42
 1
 I membri della Commissione della gestione, che partecipano ad almeno
@@ -828,39 +849,39 @@ un'indennità a titolo di presidenza di 1 000 franchi all'anno.
 2
 Per i rimborsi spese e viaggio dovuti a sedute è applicabile la regolamentazione vigente per le altre commissioni. Fanno eccezione i sopralluoghi e le ispezioni, per i quali vengono rimborsate le spese effettive.
 
-C.
-Indennità
+1) Introduzione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
 
-Commissioni
+2011/2012, 1123; entrata in vigore il 1° agosto 2012
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+
+2) Testo
+
+14
+
+1.8.2012
+
+Regolamento organico del Gran Consiglio (ROGC)
+
+C.
+
+170.140
 
 Frazioni
 
 Art. 43
 1 1)
-Per la partecipazione a sedute di frazioni che si tengono al di fuori
+Per la partecipazione a sedute di frazioni che si tengono al di fuori Indennità
 della sessione, i deputati percepiscono le stesse diarie e gli stessi rimborsi
 spese e viaggio come per la partecipazione a sedute di commissioni al di
 fuori della sessione (articolo 41), al massimo però per due sedute ogni
 sessione. Il presidente della frazione trasmette la lista delle presenze al
 Dipartimento delle finanze e dei comuni.
-
-1) Testo giusta DGC del 22 ottobre 2008, 297; Rapporto della Conferenza dei
-
-presidenti del 22 settembre 2008; entrato in vigore il 1 novembre 2008
-
-14
-
-1.1.2011
-
-Regolamento organico del Gran Consiglio (ROGC)
-
-170.140
-
+2
 Le frazioni ricevono inoltre annualmente un'indennità di base di 4 000
 franchi e un'indennità di 300 franchi per ogni membro della frazione.
 Anche i deputati al Gran Consiglio che non fanno parte di una frazione
 hanno diritto all'indennità di 300 franchi.
-2
 
 III.
 
@@ -896,33 +917,25 @@ di seduta, a meno che in precedenza abbiano annunciato e motivato l'assenza al p
 perde l'indennità di seduta.
 3
 In caso di frequente assenza ingiustificata da parte di un membro durante
-le sedute, la Conferenza dei presidenti decide dopo un unico ammonimento circa il diritto al versamento della diaria. In caso di malattia durante
-la seduta non vi è perdita della diaria.
-Art. 46
-I membri del Gran Consiglio sono tenuti a partecipare alle sedute in abbi- Abbigliamento
-gliamento decoroso e rispettoso della dignità del Parlamento.
-Art. 47
-1
-Il pubblico ha accesso alla tribuna. Esso deve rimanere in silenzio e aste- Pubblico e
-nersi da qualsiasi espressione di approvazione o di disapprovazione. Se il massmedia
-pubblico non dà seguito alle esortazioni del presidente, questi potrà fare
-sgomberare la tribuna.
+le sedute, la Conferenza dei presidenti decide dopo un unico ammoni-
 
-1.1.2011
+1) Testo giusta DGC del 22 ottobre 2008, 297; Rapporto della Conferenza dei
+
+presidenti del 22 settembre 2008; entrato in vigore il 1 novembre 2008
+1.8.2012
 
 15
 
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-Ai rappresentanti della stampa è riservato uno spazio particolare.
-L'accesso alla sala non è consentito senza l'autorizzazione del presidente.
-3
-Le riprese e le registrazioni nella sala delle sedute, nell'atrio o sulla tribuna sono permesse solo con l'autorizzazione del presidente.
-4
-È vietato distribuire materiale di propaganda, portare con sé e affiggere
-manifesti e raccogliere firme nella sala delle sedute, nell'atrio e sulla tribuna.
-2
+mento circa il diritto al versamento della diaria. In caso di malattia durante
+la seduta non vi è perdita della diaria.
+
+Abbigliamento
+
+Pubblico e
+massmedia
 
 Ordine del giorno
 
@@ -931,12 +944,23 @@ Entrata in materia
 Deliberazione di
 dettaglio
 
-Nuovo esame
-
-Seconda lettura
-
 16
 
+Art. 46
+I membri del Gran Consiglio sono tenuti a partecipare alle sedute in abbigliamento decoroso e rispettoso della dignità del Parlamento.
+Art. 47
+1
+Il pubblico ha accesso alla tribuna. Esso deve rimanere in silenzio e astenersi da qualsiasi espressione di approvazione o di disapprovazione. Se il
+pubblico non dà seguito alle esortazioni del presidente, questi potrà fare
+sgomberare la tribuna.
+2
+Ai rappresentanti della stampa è riservato uno spazio particolare.
+L'accesso alla sala non è consentito senza l'autorizzazione del presidente.
+3
+Le riprese e le registrazioni nella sala delle sedute, nell'atrio o sulla tribuna sono permesse solo con l'autorizzazione del presidente.
+4
+È vietato distribuire materiale di propaganda, portare con sé e affiggere
+manifesti e raccogliere firme nella sala delle sedute, nell'atrio e sulla tribuna.
 Art. 48
 Alla fine di ogni seduta il presidente deve comunicare, per quanto possibile, l'ordine del giorno della seduta successiva.
 
@@ -955,26 +979,25 @@ maggioranza dei due terzi.
 Art. 50
 Una volta decisa l'entrata in materia, il Gran Consiglio delibera su ogni
 singolo articolo o sezione. Di regola non avviene una lettura.
+
+1.8.2012
+
+Regolamento organico del Gran Consiglio (ROGC)
+
+170.140
+
 Art. 51
-Terminata la deliberazione di dettaglio ogni deputato può proporre di
+Terminata la deliberazione di dettaglio ogni deputato può proporre di Nuovo esame
 ritornare su singoli articoli o sezioni. La proposta di ritornare su una
 deliberazione e la controproposta possono essere brevemente motivate; il
 Gran Consiglio decide senza ulteriori discussioni. Se accoglie la proposta,
 l'articolo o la sezione in questione è sottoposto ad una nuova
 deliberazione.
 Art. 52
-Prima della votazione finale su un progetto di legge il presidente deve
+Prima della votazione finale su un progetto di legge il presidente deve Seconda lettura
 chiedere al Gran Consiglio se debba avvenire una seconda lettura. Se
 richiesta, una seconda lettura può essere decisa anche per le ordinanze.
-Nel caso di progetti importanti la commissione preparatoria esamina d'uf-
-
-1.1.2011
-
-Regolamento organico del Gran Consiglio (ROGC)
-
-170.140
-
-ficio la questione di una seconda lettura e formula proposte all'indirizzo
+Nel caso di progetti importanti la commissione preparatoria esamina d'ufficio la questione di una seconda lettura e formula proposte all'indirizzo
 del Gran Consiglio.
 
 B.
@@ -1008,24 +1031,15 @@ eccezione soltanto per i relatori e per i membri del Governo.
 2
 Se il presidente del Gran Consiglio vuole partecipare alla discussione, il
 vicepresidente assume la direzione.
-Art. 55
-1
-Pur godendo della più ampia libertà di discussione, l'oratore dovrà aste- Decoro
-nersi da ogni espressione ingiuriosa. Eventuali infrazioni a questa norma parlamentare
-saranno immediatamente biasimate dal presidente del Gran Consiglio
-(richiamo all'ordine).
-2
-Se un oratore non tiene conto dell'esortazione del presidente a non uscire
-dal tema oppure contravviene più volte al decoro parlamentare, il presidente può togliergli la parola.
-3
-Se l'oratore reclama contro il ritiro della parola, decide il Gran Consiglio.
-In caso di ripetuto contegno scorretto il Gran Consiglio con una maggioranza di due terzi può escludere un membro dalla seduta.
 
-1.1.2011
+1.8.2012
 
 17
 
 170.140
+
+Decoro
+parlamentare
 
 Durata degli
 interventi
@@ -1038,8 +1052,18 @@ organizzato
 
 Regolamento organico del Gran Consiglio (ROGC)
 
-Art. 56
+Art. 55
 1
+Pur godendo della più ampia libertà di discussione, l'oratore dovrà astenersi da ogni espressione ingiuriosa. Eventuali infrazioni a questa norma
+saranno immediatamente biasimate dal presidente del Gran Consiglio
+(richiamo all'ordine).
+2
+Se un oratore non tiene conto dell'esortazione del presidente a non uscire
+dal tema oppure contravviene più volte al decoro parlamentare, il presidente può togliergli la parola.
+3
+Se l'oratore reclama contro il ritiro della parola, decide il Gran Consiglio.
+In caso di ripetuto contegno scorretto il Gran Consiglio con una maggioranza di due terzi può escludere un membro dalla seduta.
+Art. 56
 Ad eccezione dei relatori delle commissioni e del rappresentante del
 Governo gli oratori non possono di regola parlare per più di dieci minuti
 ciascuno e per più di due volte sulla stessa questione.
@@ -1056,6 +1080,8 @@ Le disposizioni di questo articolo non si applicano ai ricorsi.
 5
 Può essere sempre chiesta la parola per esigere il rispetto del regolamento organico, per presentare proposte d'ordine o per rispondere ad
 un'osservazione personale.
+1
+
 Art. 57
 Esaurita la discussione, il relatore della commissione ha diritto ad
 un'esposizione conclusiva. Se la commissione non è unanime, tale diritto
@@ -1066,98 +1092,159 @@ Per la trattazione di un affare il Gran Consiglio può, su richiesta della
 Conferenza dei presidenti, limitare il dibattito e le richieste di parola.
 
 3.
-Introduzione
-
-Pluralità di
-proposte
-
-18
 
 VOTAZIONI
 
-Art. 59
+Art.
+
+59
+
+Introduzione
+
+18
+
+1.8.2012
+
+Regolamento organico del Gran Consiglio (ROGC)
+
+170.140
+
 Prima della votazione il presidente comunica al Gran Consiglio il testo
 delle proposte presentate e ordina in quale modo si debba votare. Obiezioni al riguardo sono evase immediatamente dal Consiglio.
 Art. 60
-1
-I sottoemendamenti devono essere messi in votazione prima degli emendamenti e questi prima delle proposte principali.
+I sottoemendamenti devono essere messi in votazione prima degli emen- Pluralità di
+proposte
+damenti e questi prima delle proposte principali.
 2
 Se vi sono più di due proposte principali, si vota contemporaneamente su
 entrambe e ogni membro può pronunciarsi solo a favore di una di esse. Se
 nessuna della proposte principali ottiene la maggioranza assoluta, si deve
 votare quale delle proposte, che hanno ottenuto il minor numero di voti,
 debba essere eliminata. Si applica la stessa procedura alle proposte rimanenti fino a che una raggiunga la maggioranza assoluta.
-
-1.1.2011
-
-Regolamento organico del Gran Consiglio (ROGC)
-
-170.140
-
 3
 Chi ha votato per un sottoemendamento non è tenuto a votare anche
 l'emendamento e chi ha votato per l'emendamento non è obbligato a
 votare la proposta principale.
+1
 
 Art. 61
 Le proposte complesse vanno divise per la votazione in singole parti. A Proposte
 richiesta di un membro, qualsiasi questione che possa essere suddivisa complesse
 deve essere votata nelle sue singole parti.
 Art. 62
-1
-Votazione su
-Quando si vota i deputati devono rimanere ai loro posti.
+1 2)
+Quando si vota i deputati devono rimanere ai loro posti. Contano sol- Votazione su
 oggetti
-2
-Nelle votazioni a scrutinio aperto la votazione avviene per alzata.
-3
-Contano soltanto i voti dati al proprio posto.
-4
-Gli scrutatori accertano il risultato della votazione e lo comunicano al
-responsabile del protocollo all'indirizzo del presidente.
-5
-Se 25 membri presenti accolgono una proposta in tal senso, la votazione
-avviene a scrutinio segreto.
-6
-In caso di votazione finale su progetti costituzionali e progetti di legge
-vengono contate e messe a protocollo anche le astensioni.
-7
-Per le domande di grazia la votazione avviene a scrutinio segreto.
-Art. 63
-Anche il presidente vota. In caso di parità di voti egli prende la decisione Parità di voti
-senza doversi attenere al voto già emesso.
+tanto i voti espressi dal proprio posto.
+1. In generale 1)
+2 3)
+Le votazioni si svolgono a scrutinio aperto mediante procedimento
+elettronico. In caso di difetto del dispositivo e in casi particolari, la votazione può avvenire per alzata e seduta.
+3 4)
+Un deputato deve esprimere il suo voto (sì o no) oppure astenersi dal
+voto.
+4 5)
+La votazione avviene in forma scritta e segreta in questioni relative a
+domande di grazia oppure se 25 deputati accolgono una proposta in tal
+senso.
+1) Testo
 
-4.
-
-RIESAME
-
-Art. 64
-1
-Il riesame delle decisioni del Gran Consiglio è possibile solo nella ses- Procedura
-sione in cui esse sono state prese.
-2
-Il riesame deve essere accordato, se ciò viene deciso da due terzi dei
-votanti. Per la votazione della proposta materiale è sufficiente la maggioranza dei voti, se non è prescritto altrimenti.
-3
-Per il riesame di decisioni concernenti il regolamento organico è sufficiente la maggioranza semplice.
-4
-Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai
-sensi del capoverso 1, possono essere modificate solo con una procedura
-legislativa ordinaria.
-
-1.1.2011
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+2) Testo giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+3) Testo giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+4) Testo giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+5) Testo giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+1.8.2012
 
 19
 
 170.140
 
-Presentazione e
-rigetto
-
-Trattazione
-urgente
+2. Voto
+elettronico
 
 Regolamento organico del Gran Consiglio (ROGC)
+
+5
+
+1)Non si vota in merito a proposte incontestate.
+
+6
+
+2)Il presidente del Gran Consiglio comunica il risultato della votazione.
+
+7
+
+... 3)
+
+Art. 62a 4)
+Il dispositivo per il voto elettronico conta e registra i voti emessi e le
+astensioni durante ogni votazione. I voti dei deputati e il risultato della
+votazione appaiono su tabelloni elettronici.
+2
+I risultati delle votazioni finali vengono stampati sotto forma di elenco
+nominativo e salvati. Gli elenchi nominativi sono resi accessibili al
+pubblico.
+1
+
+3. Votazione per
+alzata e seduta
+
+Art. 62b 5)
+In caso di votazioni aperte per alzata e seduta, gli scrutatori accertano i
+risultati delle votazioni e li comunicano al responsabile del protocollo a
+destinazione del presidente del Gran Consiglio.
+
+Parità di voti
+
+Art. 63
+Anche il presidente vota. In caso di parità di voti egli prende la decisione
+senza doversi attenere al voto già emesso.
+
+4.
+Procedura
+
+RIESAME
+
+Art. 64
+1
+Il riesame delle decisioni del Gran Consiglio è possibile solo nella sessione in cui esse sono state prese.
+2
+Il riesame deve essere accordato, se ciò viene deciso da due terzi dei
+votanti. Per la votazione della proposta materiale è sufficiente la maggioranza dei voti, se non è prescritto altrimenti.
+3
+Per il riesame di decisioni concernenti il regolamento organico è sufficiente la maggioranza semplice.
+
+1) Testo
+
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+2) Testo giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
+3) Abrogazione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrata in vigore il 1° agosto 2012
+4) Introduzione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrata in vigore il 1° agosto 2012
+5) Introduzione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrata in vigore il 1° agosto 2012
+
+20
+
+1.8.2012
+
+Regolamento organico del Gran Consiglio (ROGC)
+
+170.140
+
+Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai
+sensi del capoverso 1, possono essere modificate solo con una procedura
+legislativa ordinaria.
+4
 
 IV.
 
@@ -1173,8 +1260,8 @@ In generale
 
 Art. 65
 1
-I deputati, le frazioni e le commissioni possono presentare al presidente
-del Gran Consiglio interventi parlamentari. Questi devono essere muniti
+I deputati, le frazioni e le commissioni possono presentare al presidente Presentazione e
+del Gran Consiglio interventi parlamentari. Questi devono essere muniti rigetto
 di una proposta e di una breve motivazione. Il presidente li porta a conoscenza del Gran Consiglio nella stessa seduta.
 2
 La Conferenza dei presidenti esamina dal punto di vista formale gli
@@ -1188,7 +1275,8 @@ c) l'istanza non può essere oggetto di un intervento.
 Qualora il rigetto non venga accettato, decide definitivamente il Gran
 Consiglio.
 Art. 66
-Le interpellanze possono essere dichiarate urgenti dal Gran Consiglio, se
+Le interpellanze possono essere dichiarate urgenti dal Gran Consiglio, se Trattazione
+urgente
 presentate al più tardi alla seduta d'apertura di una sessione.
 2
 Se dichiarata urgente, l'interpellanza viene trattata nella medesima
@@ -1196,39 +1284,42 @@ sessione.
 1
 
 B.
-Trattazione
-
-20
 
 Incarico
 
 Art. 67
 1
-Al più tardi nella seconda sessione successiva l'inoltro, il Governo riferisce al Gran Consiglio con rapporto scritto e proposta in merito
+Al più tardi nella seconda sessione successiva l'inoltro, il Governo riferi- Trattazione
+sce al Gran Consiglio con rapporto scritto e proposta in merito
 all'incarico.
 2
 Il Governo può proporre di accogliere, modificare, stralciare o respingere, integralmente o parzialmente, un incarico.
 3
 Su richiesta dei membri del Gran Consiglio o del Governo, il testo
 dell'incarico può venire modificato.
-4
-Con decisione a maggioranza i firmatari possono:
-a) ritirare l'incarico fino alla conclusione delle deliberazioni in Gran
-Consiglio;
+1.8.2012
 
-1.1.2011
-
-Regolamento organico del Gran Consiglio (ROGC)
+21
 
 170.140
 
-b)
-
-richiedere un confronto, in una votazione, del testo originario dell'incarico e di un eventuale testo modificato. Un seguente ritiro dell'incarico è in questo caso escluso.
+Regolamento organico del Gran Consiglio (ROGC)
+Con decisione a maggioranza i firmatari possono:
+a) ritirare l'incarico fino alla conclusione delle deliberazioni in Gran
+Consiglio;
+b) richiedere un confronto, in una votazione, del testo originario dell'incarico e di un eventuale testo modificato. Un seguente ritiro dell'incarico è in questo caso escluso.
 Per consentire ai firmatari di decidere, la trattazione in Gran Consiglio
 può essere interrotta.
+4
+
+Deliberazione
+
+Rapporto, stralcio
+e disbrigo
+
 Art. 68
-Ha luogo una discussione solo se un incarico è osteggiato dal Governo o Deliberazione
+1
+Ha luogo una discussione solo se un incarico è osteggiato dal Governo o
 dai membri del Gran Consiglio oppure se la discussione viene decisa dal
 Gran Consiglio. In questo caso fanno stato per analogia le regole generali
 circa la durata degli interventi.
@@ -1242,24 +1333,24 @@ realizzato.
 4
 Alla fine della deliberazione il Gran Consiglio decide se l'intervento sia
 da trasmettere al Governo o da respingere.
-1
-
 Art. 69
-Il Governo presenta ogni primavera alla Commissione della gestione una Rapporto, stralcio
-lista degli incarichi affidatigli non ancora evasi. Nell'ambito di un e disbrigo
+Il Governo presenta ogni primavera alla Commissione della gestione una
+lista degli incarichi affidatigli non ancora evasi. Nell'ambito di un
 rapporto sui lavori finanziari e di vigilanza la Commissione della gestione
 propone un eventuale stralcio di incarichi. Quando il Governo formula un
 progetto basato su un incarico, propone lo stralcio dello stesso già nel
 messaggio.
 
 C.
+Procedura
+
+22
 
 Interpellanza
 
 Art. 70
 1
-Il Governo risponde per iscritto alle interpellanze al più tardi nella se- Procedura
-conda sessione successiva l'inoltro.
+Il Governo risponde per iscritto alle interpellanze al più tardi nella seconda sessione successiva l'inoltro.
 2
 L'interpellante può dichiararsi soddisfatto, parzialmente soddisfatto o
 insoddisfatto della risposta. Tale dichiarazione può essere esposta in una
@@ -1269,19 +1360,19 @@ Una discussione ha luogo soltanto se decisa dal Gran Consiglio. In
 questo caso fanno stato per analogia le regole generali circa la durata degli
 interventi.
 
-1.1.2011
-
-21
-
-170.140
+1.8.2012
 
 Regolamento organico del Gran Consiglio (ROGC)
 
 D.
-Procedura
+
+170.140
+
+Ora delle domande
 
 Art. 71
 1
+Procedura
 Durante ogni sessione si tiene un'ora delle domande.
 2
 Le domande al Governo devono essere inoltrate in forma scritta alla
@@ -1292,15 +1383,12 @@ La risposta da parte del Governo avviene oralmente nella stessa sessione.
 È consentita una domanda ulteriore.
 
 E.
-Procedura
-
-22
 
 Proposta di decreto diretto
 
 Art. 72
 1
-In una seduta successiva all'inoltro di una proposta di decreto diretto, il
+In una seduta successiva all'inoltro di una proposta di decreto diretto, il Procedura
 Gran Consiglio decide se la proposta debba essere dichiarata rilevante e se
 si debba incaricare dell'esame preliminare una commissione.
 2
@@ -1312,16 +1400,14 @@ presa di posizione. Il Gran Consiglio può fissare un termine al Governo
 per la presa di posizione.
 
 F.
-Inoltro e
-trasmissione
-
-Ora delle domande
 
 Iniziativa parlamentare
 
 Art. 73
 1
+Inoltro e
 Le iniziative parlamentari sono inoltrate per iscritto.
+trasmissione
 2
 Devono contenere una motivazione e, una volta inoltrate, sono portate a
 conoscenza di tutti i membri del Gran Consiglio.
@@ -1334,22 +1420,32 @@ presentato al Gran Consiglio entro un semestre.
 4
 Qualora il rigetto non venga accettato, decide definitivamente il Gran
 Consiglio.
-5
+5 1)
 A deliberazione avvenuta il presidente del Gran Consiglio accerta con
-votazione se l'iniziativa parlamentare è provvisoriamente sostenuta dalla
-maggioranza dei deputati presenti. Se è il caso, l'iniziativa viene trasmessa
-ad una commissione per l'esame preliminare.
+votazione se l'iniziativa parlamentare è dichiarata rilevante dalla maggioranza dei deputati presenti. Se è il caso, l'iniziativa viene trasmessa ad una
+commissione per l'esame preliminare.
+1) Testo
 
-1.1.2011
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 15; PGC
+2011/2012, 1123; entrato in vigore il 1° agosto 2012
 
-Regolamento organico del Gran Consiglio (ROGC)
+1.8.2012
+
+23
 
 170.140
 
+Esame preliminare in seno alla
+commissione
+
+Trattazione in
+Gran Consiglio
+
+Regolamento organico del Gran Consiglio (ROGC)
+
 Art. 74
-Esame prelimiLa commissione:
-nare in seno alla
-a) esamina in via preliminare il progetto presentato. Essa può proporre commissione
+La commissione:
+a) esamina in via preliminare il progetto presentato. Essa può proporre
 delle modifiche o presentare un controprogetto;
 b) può chiedere per la preparazione la collaborazione del Dipartimento
 competente, tuttavia il Governo rimane libero per quanto concerne la
@@ -1359,18 +1455,21 @@ alle cerchie interessate per una presa di posizione;
 d) trasmette, al più tardi entro due anni dalla presentazione, l'affare al
 Gran Consiglio insieme al rapporto e alla proposta.
 Art. 75
-Il Gran Consiglio discute il progetto e le proposte della commissione Trattazione in
-Gran Consiglio
+Il Gran Consiglio discute il progetto e le proposte della commissione
 come un progetto del Governo.
 
 2.
+Preparazione
+delle elezioni
+
+Maggioranza
+valida
 
 ELEZIONI
 
 Art. 76
 1
-La Conferenza dei presidenti procede ai chiarimenti necessari per l'occu- Preparazione
-pazione delle cariche di cui all'articolo 36 numeri 3 e 4 della Costituzione delle elezioni
+La Conferenza dei presidenti procede ai chiarimenti necessari per l'occupazione delle cariche di cui all'articolo 36 numeri 3 e 4 della Costituzione
 cantonale 1).
 2
 Di regola le proposte devono essere presentate alla Conferenza in forma
@@ -1384,9 +1483,7 @@ necessari per la carica da occupare come pure del candidato.
 Un portavoce della Conferenza spiega nel plenum prima delle elezioni i
 risultati dell'esame, senza dare raccomandazioni circa l'elezione.
 Art. 77
-Maggioranza
 L'elezione ha luogo secondo il principio della maggioranza assoluta.
-valida
 2
 Se nel primo turno la maggioranza assoluta non viene raggiunta da
 nessun candidato oppure è raggiunta da un numero di candidati inferiore a
@@ -1396,36 +1493,26 @@ maggioranza relativa.
 
 1) CSC 110.100
 
-1.1.2011
+24
 
-23
+1.8.2012
+
+Regolamento organico del Gran Consiglio (ROGC)
 
 170.140
 
-Regolamento organico del Gran Consiglio (ROGC)
 In caso di parità di voti il presidente del Gran Consiglio designa l'eletto
 mediante sorteggio.
-
 3
 
-Consegna del
-voto
-
-Diverse elezioni
-
-Diritto
-applicabile
-
-Scrutatori e
-comunicazione
-dei risultati
-
 Art. 78
-I deputati devono compilare di persona le schede di voto e consegnarle
+I deputati devono compilare di persona le schede di voto e consegnarle Consegna del
+voto
 personalmente agli scrutatori.
 Art. 79
 1
-Se più elezioni vengono svolte contemporaneamente e non vengono proposti più candidati di quanti siano i seggi da occupare, il Gran Consiglio
+Se più elezioni vengono svolte contemporaneamente e non vengono pro- Diverse elezioni
+posti più candidati di quanti siano i seggi da occupare, il Gran Consiglio
 le effettua in un solo scrutinio.
 2
 Le schede di voto per elezioni che si svolgono contemporaneamente,
@@ -1433,26 +1520,28 @@ vengono distribuite e raccolte insieme.
 3
 La maggioranza assoluta viene calcolata separatamente per ogni elezione.
 Art. 80
-Le questioni che non sono disciplinate nel regolamento organico del Gran
-Consiglio, si giudicano per analogia secondo le disposizioni della legge
+Le questioni che non sono disciplinate nel regolamento organico del Gran Diritto
+Consiglio, si giudicano per analogia secondo le disposizioni della legge applicabile
 sull'esercizio dei diritti politici nel Cantone dei Grigioni 1).
 Art. 81
 1
-La Conferenza dei presidenti nomina speciali scrutatori per l'accertamento dei risultati dell'elezione.
+La Conferenza dei presidenti nomina speciali scrutatori per l'accerta- Scrutatori e
+comunicazione
+mento dei risultati dell'elezione.
+dei risultati
 2
 L'elezione rispettivamente la rielezione deve essere comunicata per
 iscritto agli eletti, qualora essi non siano membri del Governo o del Gran
 Consiglio.
 
 3.
-Membri del
-Governo
 
 GIURAMENTO, PROMESSA SOLENNE
 
 Art. 82
 1
-Il presidente del Gran Consiglio, davanti al Consiglio riunito, fa prestare
+Il presidente del Gran Consiglio, davanti al Consiglio riunito, fa prestare Membri del
+Governo
 giuramento o promessa solenne ai neoeletti membri del Governo.
 2
 La formula del giuramento è la seguente: "Voi, eletti quali membri del
@@ -1462,41 +1551,46 @@ La formula della promessa solenne è la seguente: "Voi, eletti quali membri del 
 secondo scienza e coscienza". Testo della promessa solenne: "Lo prometto."
 1) CSC 150.100
 
-24
+1.8.2012
 
-1.1.2011
-
-Regolamento organico del Gran Consiglio (ROGC)
+25
 
 170.140
 
+Regolamento organico del Gran Consiglio (ROGC)
+
+Presidenti dei
+tribunali
+
 Art. 83
-I presidenti del Tribunale cantonale e del Tribunale amministrativo pre- Presidenti dei
-stano il giuramento prescritto o la promessa prescritta al cospetto del Gran tribunali
+I presidenti del Tribunale cantonale e del Tribunale amministrativo prestano il giuramento prescritto o la promessa prescritta al cospetto del Gran
 Consiglio.
+
+Eccezioni
+
 Art. 84
-Qualora un membro delle autorità, tenuto a prestare giuramento o pro- Eccezioni
-messa dinanzi al Gran Consiglio, non possa presentarsi, il presidente del
+Qualora un membro delle autorità, tenuto a prestare giuramento o promessa dinanzi al Gran Consiglio, non possa presentarsi, il presidente del
 Gran Consiglio lo farà giurare o promettere davanti a questa autorità al
 momento della sua entrata in carica.
 
 V.
+Abrogazione del
+diritto previgente
+
+Entrata in vigore
 
 Disposizioni finali
 
 Art. 85
-Con l'entrata in vigore del presente regolamento organico vengono abro- Abrogazione del
-diritto previgente
-gati i seguenti atti normativi:
-1);
-1. Regolamento organico del Gran Consiglio del 29 maggio 1956
+Con l'entrata in vigore del presente regolamento organico vengono abrogati i seguenti atti normativi:
+1. Regolamento organico del Gran Consiglio del 29 maggio 1956 1);
 2. Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 2);
 3. Regolamento per la Commissione di gestione del Gran Consiglio del
 26 settembre 1994 3);
 4. Regolamento per la Commissione di giustizia del Gran Consiglio del
 5 ottobre 1998 4).
 Art. 86
-Il presente regolamento organico entra in vigore insieme alla legge sul Entrata in vigore
+Il presente regolamento organico entra in vigore insieme alla legge sul
 Gran Consiglio.
 
 1) aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre
@@ -1506,6 +1600,6 @@ modifiche secondo indice AGS
 3) AGS 1994, 3205
 4) FUC 2000, 658 e AGS 2003, 1490
 
-1.1.2011
+26
 
-25
+1.8.2012
