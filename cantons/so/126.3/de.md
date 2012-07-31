@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/77948/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/77949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Juni 2012)
+vom 25. Oktober 2004 (Stand 1. August 2012)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -122,7 +122,7 @@ Dieser GAV gilt für das gesamte voll- und teilzeitlich beschäftigte Personal d
 kantonalen Anstalten und des kantonalen Polizeikorps, für das Personal
 der im Kanton Solothurn gelegenen und von ihm massgeblich subventionierten oder rechtlich oder wirtschaftlich kontrollierten Spitäler, für das
 Personal der Zentralbibliothek Solothurn sowie für die Lehrpersonen der
-Volksschule und der kommunalen Kindergärten.
+Volksschule.1)
 2
 Auf die Mitglieder des Regierungsrates ist der GAV sinngemäss anwendbar.
 3
@@ -136,8 +136,8 @@ Begriffsbestimmungen
 In diesem Gesamtarbeitsvertrag bedeuten:
 - «die Vertragsparteien»: der Kanton Solothurn und die Personalverbände, die den GAV unterzeichnen;
 - «die Personalverbände»: die Personalverbände, die den GAV unterzeichnen;
-- «die Arbeitgeber»: der Kanton Solothurn und seine Anstalten, die in
-§ 5 GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der Lehrpersonen der Volksschule und der kommunalen Kindergärten, die Einwohnergemeinden und ihre Zusammenschlüsse;
+- «die Arbeitgeber»: der Kanton Solothurn und seine Anstalten, die in § 5
+GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der Lehrpersonen der Volksschule, die Einwohnergemeinden und ihre Zusammenschlüsse;2)
 - «die Anstellungsbehörde»: die Behörde oder die Stelle, die vom Arbeitgeber ermächtigt ist, Anstellungsverträge abzuschliessen.
 
 4. Aufbau der Vereinbarung
@@ -148,14 +148,24 @@ Die Schuldrechtlichen Bestimmungen (SB) regeln das Verhältnis unter den
 Vertragsparteien.
 2
 Die Normativen Bestimmungen (NB) regeln die arbeitsrechtlichen Beziehungen zwischen den Arbeitgebern und den Arbeitnehmenden. Sie gelten
+1
+
+)
+)
+
+2
+
+§ 5 Absatz 1 Fassung vom 26. Juni 2012.
+§ 6 Lemma 3 Fassung vom 26. Juni 2012.
+
+3
+
+126.3
 zwingend und dürfen nicht zuungunsten der Arbeitnehmenden verändert
 werden.
 3
 Der Allgemeine Teil der Normativen Bestimmungen (NB AT) gilt für alle
 dem GAV unterstehenden Arbeitnehmenden.
-3
-
-126.3
 4
 Der Besondere Teil der Normativen Bestimmungen (NB BT) regelt Abweichungen von einzelnen Bestimmungen des Allgemeinen Teils oder Ergänzungen dazu, welche nur für besondere Personalgruppen gelten, nämlich:
 I
@@ -201,10 +211,6 @@ Arbeitgeber als auch die Arbeitnehmenden haben das Recht, für spezifische Frage
 Die GAVKO wird auf Antrag der Vertragsparteien tätig. Sie überwacht
 die Anwendung des GAV und behandelt Streitigkeiten (Auslegung und
 Anwendung des GAV) sowie die Weiterentwicklung des GAV.
-3
-Die GAVKO kann für Vorabklärungen und Vorarbeiten Ad-hocAusschüsse bilden.
-4
-Einzelheiten werden in einer besonderen Regelung festgehalten.
 1
 
 1
@@ -220,6 +226,11 @@ Einzelheiten werden in einer besonderen Regelung festgehalten.
 § 7 Absatz 4 Ziffer XI aufgehoben am 8. Mai 2012.
 
 126.3
+3
+
+Die GAVKO kann für Vorabklärungen und Vorarbeiten Ad-hocAusschüsse bilden.
+4
+Einzelheiten werden in einer besonderen Regelung festgehalten.
 § 10. Aufgaben der GAVKO
 Die GAVKO nimmt insbesondere die folgenden Aufgaben wahr:
 a) Überwachung des Vollzuges und der Anwendung der Bestimmungen des
@@ -259,13 +270,14 @@ oder mehrere der beteiligten Verbände Anträge an die GAVKO stellen.
 2
 Die BEKO pflegen den Kontakt mit den durch sie vertretenen Arbeitnehmenden. Sie nehmen deren Anliegen, Wünsche und Kritik entgegen
 und vertreten diese gegenüber dem Arbeitgeber.
-3
-Die BEKO und die Leitung der Organisationseinheit treffen sich zu regelmässigen Gesprächen. Die BEKO ist frühzeitig über betriebliche Neuerungen und Änderungen der Arbeitsorganisation zu informieren.
 1
 
 5
 
 126.3
+3
+
+Die BEKO und die Leitung der Organisationseinheit treffen sich zu regelmässigen Gesprächen. Die BEKO ist frühzeitig über betriebliche Neuerungen und Änderungen der Arbeitsorganisation zu informieren.
 § 14. Mitarbeit in den Betriebskommissionen
 Die Teilnahme an den Sitzungen einer BEKO gilt im Umfange von maximal
 vier Halbtagen pro Kalenderjahr als Arbeitszeit.
@@ -295,14 +307,13 @@ Kantons sowie die Verhältnisse auf dem Arbeitsmarkt.
 Können sich die Vertragsparteien nicht einigen, kann ein Mediator angerufen werden. Kommt keine Einigung zu Stande, entscheidet der Regierungsrat. Entspricht der Entscheid des Regierungsrates nicht dem Antrag
 der vertragsschliessenden Personalverbände, entfällt die relative Friedenspflicht nach § 18 GAV.
 
+6
+
+126.3
 9. Arbeitsfriede
 § 18. Relative Friedenspflicht
 Die Vertragsparteien anerkennen die Bedeutung des Arbeitsfriedens. Sie
 verpflichten sich zur Wahrung des Arbeitsfriedens, soweit es sich um Gegenstände handelt, die in diesem GAV geregelt sind.
-
-6
-
-126.3
 § 19. Verzicht auf Kampfmassnahmen
 Kampfmassnahmen wie Streik, Warnstreik oder Aussperrung sind ausgeschlossen, soweit Punkte betroffen sind, die im GAV geregelt sind. Die
 vertragsschliessenden Personalverbände verpflichten sich, in diesem Sinne
@@ -338,13 +349,13 @@ zu Stande, rufen die Vertragsparteien bezüglich der strittigen Fragen eine
 Paritätische Schlichtungskommission (PSK) an. Diese unterbreitet Lösungsvorschläge.
 2
 Die PSK besteht aus drei Mitgliedern. Der Kanton einerseits und die vertragsschliessenden Personalverbände anderseits bezeichnen je ein Mitglied
+7
+
+126.3
 sowie ein Ersatzmitglied. Der oder die Vorsitzende wird von den Vertragsparteien gemeinsam bestimmt; können sie sich nicht auf eine Person einigen, so wird der Präsident des Solothurnischen Obergerichts um die Ernennung ersucht.
 3
 Einzelheiten sind in § 31 ff. (Anhang 2 SB) GAV geregelt.
 
-7
-
-126.3
 12. Schiedsgerichtsverfahren
 § 24. Einsetzung und Verfahren (§ 45bis StPG)
 1
@@ -371,8 +382,7 @@ SB Anhang 1: Solidaritätsbeiträge
 § 25. Verweisungsnorm
 Anhang 1 regelt Einzelheiten zum Solidaritätsbeitrag (§ 16 GAV).
 § 26. Erhebung eines Solidaritätsbeitrages
-Der Kanton erhebt von seinen Arbeitnehmenden sowie von den Schulgemeinden Solidaritätsbeiträge. Die Schulgemeinden erheben die Solidaritätsbeiträge bei den von ihnen angestellten Lehrpersonen der Volksschule
-und der kommunalen Kindergärten.
+Der Kanton erhebt von seinen Arbeitnehmenden sowie von den Schulgemeinden Solidaritätsbeiträge. Die Schulgemeinden erheben die Solidaritätsbeiträge bei den von ihnen angestellten Lehrpersonen der Volksschule.1)
 § 27. Zweck des Beitrages
 Die Solidaritätsbeiträge gelten die Aufwändungen und Leistungen der
 vertragsschliessenden Personalverbände ab, welche im Rahmen der kollektiven Interessenvertretung beim Ausarbeiten, Aushandeln, Vollzug und
@@ -392,13 +402,18 @@ Personalverbänden jeweils am 1. Mai und am 1. Dezember eine Zusammenstellung de
 - Diese Zusammenstellung umfasst folgende Angaben:
 - die Anzahl der Arbeitnehmenden
 - die Anzahl der erhobenen Solidaritätsbeiträge
-- je die Anzahl der Arbeitnehmenden, die vom Solidaritätsbeitrag be-
-
-freit sind aufgrund:
+- je die Anzahl der Arbeitnehmenden, die vom Solidaritätsbeitrag befreit
+sind aufgrund:
 a) AHV-pflichtiger Lohn unter Fr. 1’000;
 b) Praktikantinnen und Praktikanten;
 c) andere.
 Weitere Detaillierungen werden zwischen den vertragsschliessenden Personalverbänden und dem Personalamt direkt vereinbart.
+
+1
+
+)
+
+§ 26 zweiter Satz Fassung vom 26. Juni 2012.
 
 9
 
@@ -408,7 +423,7 @@ Weitere Detaillierungen werden zwischen den vertragsschliessenden Personalverbä
 Der Solidaritätsbeitrag wird unabhängig davon ob das Anstellungsverhältnis befristet oder unbefristet ist und unabhängig von der Höhe des
 Arbeitspensums erhoben bei:
 - allen Angestellten des Kantons im Sinne von § 2 des Staatspersonalgesetzes einschliesslich den nebenamtlich Angestellten;
-- den Lehrpersonen der Volksschule und der kommunalen Kindergärten.
+- den Lehrpersonen der Volksschule.1)
 2
 Der Solidaritätsbeitrag wird von den Praktikantinnen und Praktikanten
 sowie von Arbeitnehmenden, deren AHV-pflichtiger Lohn weniger als 1000 Fr.
@@ -427,7 +442,13 @@ Die vertragsschliessenden Personalverbände legen dem Kanton jährlich
 jeweils per 31. März gemeinsam Rechenschaft ab über die vereinbarungsgemässe Verwendung der Solidaritätsbeiträge. Der Kanton kann zusätzliche Informationen einverlangen und in die Liste der Ausgabenbeträge
 nach § 27 GAV Einsicht nehmen.
 
+1
+
+)
+
 10
+
+§ 29 Absatz 1 Lemma 2 Fassung vom 26. Juni 2012.
 
 126.3
 SB Anhang 2: Paritätische
@@ -949,9 +970,7 @@ dies rechtfertigen.
 3
 Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
 4
-Die Departemente ermächtigen die ihnen unterstellten Arbeitnehmenden zur Aussage vor Gericht. Für die Lehrpersonen an der Volksschule und
-den kommunalen Kindergärten entscheidet das Departement für Bildung
-und Kultur.
+Die Departemente ermächtigen die ihnen unterstellten Arbeitnehmenden zur Aussage vor Gericht. Für die Lehrpersonen an der Volksschule entscheidet das Departement für Bildung und Kultur.1)
 5
 Die Zuständigkeit zur Herausgabe von Akten an die Gerichte richtet sich
 nach den Bestimmungen über den Datenschutz.
@@ -969,6 +988,12 @@ a) die ihre persönlichen Rechte und Pflichten betreffen;
 b) die ihre materiellen Interessen berühren;
 c) die unmittelbar Personen betreffen, mit denen sie verheiratet oder in
 direkter Linie verwandt oder verschwägert sind.
+
+1
+
+)
+
+§ 58 Absatz 4 zweiter Satz Fassung vom 26. Juni 2012.
 
 21
 
@@ -1044,7 +1069,7 @@ Ausführung der Arbeit benötigen.
 Verwenden Arbeitnehmende im Einvernehmen mit dem Arbeitgeber
 eigene Arbeitsgeräte und Materialien, so kann das Personalamt dafür eine
 Vergütung bewilligen, sofern nichts anderes verabredet oder üblich ist.
-Für Lehrpersonen der Volksschule und für Kindergärtnerinnen ist die Anstellungsbehörde zuständig.
+Für Lehrpersonen der Volksschule ist die Anstellungsbehörde zuständig.1)
 3
 Die Absätze 1 und 2 gelten auch für Arbeitnehmende, die im Einvernehmen mit dem Arbeitgeber vorübergehend oder dauernd an einem ausserordentlichen Arbeitsplatz arbeiten.
 
@@ -1056,12 +1081,19 @@ Grundsätze
 
 § 68. Jahresarbeitszeitmodell
 Für die dem GAV unterstehenden Arbeitnehmenden gilt das Jahresarbeitszeitmodell.
-§ 69. Definition der Arbeitszeit
-Als Arbeitszeit gilt die Zeit, während der sich die Arbeitnehmenden zur
-Erfüllung der ihnen vom Arbeitgeber zugewiesenen Aufgaben notwendigerweise zur Verfügung halten.
+
+1
+
+)
+
+§ 67 Absatz 2 zweiter Satz Fassung vom 26. Juni 2012.
+
 23
 
 126.3
+§ 69. Definition der Arbeitszeit
+Als Arbeitszeit gilt die Zeit, während der sich die Arbeitnehmenden zur
+Erfüllung der ihnen vom Arbeitgeber zugewiesenen Aufgaben notwendigerweise zur Verfügung halten.
 § 70. Zweck der Jahresarbeitszeit
 1
 Mit dem Jahresarbeitszeitmodell (SOJAZ) werden die Aufgabenerfüllung,
@@ -1107,23 +1139,21 @@ Die tägliche Sollarbeitszeit in einem reduzierten Pensum beträgt proportional 
 1
 Die Büros der kantonalen Verwaltung, der Gerichte und der kantonalen
 Anstalten bleiben am Nachmittag des 24. Dezember sowie an den Werktagen zwischen Weihnachten und Neujahr geschlossen.
+24
+
+126.3
 Ausgenommen davon sind diejenigen Ämter und den Ämtern gleichgestellten Organisationseinheiten, die den Dienst aus betrieblichen Gründen
 zwischen Weihnachten und Neujahr aufrecht erhalten müssen.
 2
 Die ausfallende Arbeitszeit wird, verteilt auf das ganze Jahr, vorgeholt
 (Vorarbeitzeit). Arbeitnehmende im Teilpensum holen die ausfallende
 Arbeitszeit anteilmässig vor.
-24
-
-126.3
 3
-
 Bei einem Ein- oder Austritt wird die Vorarbeitszeit nicht verrechnet.
+4
 Wenn aus betrieblichen Gründen zwischen Weihnachten und Neujahr
 gearbeitet werden muss und die tägliche Sollarbeitszeit 8 Stunden 32 Minuten beträgt, ist die geleistete Arbeitszeit im Einvernehmen mit dem
 Amtschef oder der Amtschefin zu kompensieren.
-4
-
 § 75. Jährliche Sollarbeitszeit
 Die jährliche Sollarbeitszeit wird vom Personalamt für jedes Jahr berechnet.
 1.3.
@@ -1162,21 +1192,22 @@ Die Entschädigung entspricht dem Lohn mit Einschluss des 13. Monatslohnes und d
 § 79. Stichtag
 1
 Die Amtschefin oder der Amtschef legt pro Jahr ein Datum fest, an welchem der Gleitzeitsaldo höchstens plus 100 oder minus 100 Sollstunden
+25
+
+126.3
 betragen darf. In begründeten Fällen kann das Departement beziehungsweise die Spitaldirektion eine Verschiebung des Stichtages für einzelne
 Mitarbeitende um maximal 3 Monate bewilligen.
 2
 Der zu diesem Zeitpunkt 100 Stunden übersteigende Teil des SollZeitkontos verfällt ohne Vergütung, sofern das Personalamt oder die Spitaldirektion nicht ausnahmsweise eine Vergütung bewilligt.
-25
-
-126.3
 § 80. Ausgleich des Zeitsaldos bei Auflösung des Anstellungsverhältnisses
-1
 Bevor das Anstellungsverhältnis aufgelöst wird, ist der Zeitsaldo auszugleichen.
 2
 Ein negativer Zeitsaldo nach § 77 GAV sowie ein Vorbezug von freien
 Tagen werden mit dem letzten Lohn verrechnet. Ein positiver Zeitsaldo
 wird vergütet, sofern ein Ausgleich aus betrieblichen Gründen oder wegen
 Krankheit oder Unfall nicht möglich war.
+1
+
 § 80bis.1) Positiver Gleitzeitsaldo beim obersten Kader
 Grundsätzlich wird ein positiver Gleitzeitsaldo beim obersten Kader gemäss § 43bis Absatz 1 weder während noch nach Beendigung des Anstellungsverhältnisses vergütet; er kann, sofern betrieblich möglich, durch
 Freizeit gleicher Dauer ausgeglichen werden.
@@ -1210,12 +1241,6 @@ Erfordert die Führung des Betriebes regelmässige Einsätze zwischen 19.00
 und 07.00 Uhr beziehungsweise an Samstagen, Sonntagen oder Feiertagen
 oder Bereitschaftsdienste, so müssen diese in Dienstplänen festgehalten
 werden.
-2
-Die Dienstpläne werden im Voraus bestimmt und den Mitarbeitenden
-zugänglich gemacht.
-3
-Bei der Planung sind die Interessen der Mitarbeitenden soweit betrieblich
-möglich zu berücksichtigen.
 
 1
 
@@ -1226,6 +1251,13 @@ möglich zu berücksichtigen.
 § 80bis eingefügt am 27. Januar 2009.
 
 126.3
+2
+Die Dienstpläne werden im Voraus bestimmt und den Mitarbeitenden
+zugänglich gemacht.
+3
+Bei der Planung sind die Interessen der Mitarbeitenden soweit betrieblich
+möglich zu berücksichtigen.
+
 § 83.1) Arbeitnehmende ohne Dienstplan
 Für Arbeitnehmende ohne Dienstplan gilt die Zeit von 06.30 bis 19.30 Uhr
 von Montag bis Freitag als Gleitzeit. Blockzeiten sind in der Regel nicht
@@ -1748,13 +1780,11 @@ voll erfüllt.
 Der oder die Arbeitnehmende kann ausnahmsweise in einer tieferen
 Lohnklasse (Einstiegsklasse) entlöhnt werden, namentlich wenn
 a) eine besonders intensive Einarbeitung benötigt wird;
-b) zum Ausgleich der fehlenden Ausbildung oder Erfahrung mehr als
-
-drei Jahre Einarbeitungszeit benötigt werden;
+b) zum Ausgleich der fehlenden Ausbildung oder Erfahrung mehr als drei
+Jahre Einarbeitungszeit benötigt werden;
 c) die geforderte Ausbildung noch nicht abgeschlossen ist oder
-d) eine wesentlich höher eingereihte Funktion mit anfänglich be-
-
-schränkter Verantwortung übernommen wird.
+d) eine wesentlich höher eingereihte Funktion mit anfänglich beschränkter
+Verantwortung übernommen wird.
 
 1
 
@@ -2393,20 +2423,19 @@ Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über
 Anspruch auf ein Krankentaggeld nach Absatz 1 haben die versicherten
 Personen, nämlich:
 a) die unbefristet angestellten Arbeitnehmenden des Kantons nach Ablauf der Probezeit;
-b) die unbefristet angestellten Lehrpersonen an der Volksschule und
-kommunalen Kindergärten nach Ablauf der Probezeit.
+b) die unbefristet angestellten Lehrpersonen an der Volksschule nach
+Ablauf der Probezeit.1)
 5
-Die Lehrpersonen an der Volksschule und kommunalen Kindergärten
-machen ihren Anspruch bei der mit dem Vollzug der Krankentaggeldversicherung beauftragten Stelle geltend.
+Die Lehrpersonen an der Volksschule machen ihren Anspruch bei der mit
+dem Vollzug der Krankentaggeldversicherung beauftragten Stelle geltend.2)
 § 178. Versicherungsprämien Krankentaggeld
+1
 Die GAV-Kommission setzt die Versicherungsprämien für die versicherten
 Personen und die Arbeitgeber fest. Die Prämie der Arbeitgeber ist gleich
 hoch wie jene der versicherten Personen.
 2
 Die Versicherungsprämien müssen die nach § 47 Absatz 3 in Verbindung
 mit § 47 Absatz 4 des Staatspersonalgesetzes ausgerichteten NettoLeistungen sowie die Verwaltungskosten zum Vollzug der Krankentaggeldversicherung vollumfänglich decken.
-1
-
 § 179. Vollzug Krankentaggeldversicherung
 Das Personalamt besorgt den Vollzug der Krankentaggeldversicherung.
 2
@@ -2438,7 +2467,17 @@ Die Jahresrechnung ist im Anhang zum Geschäftsbericht des Kantons zu
 veröffentlichen.
 1
 
+1
+
+)
+)
+
+2
+
 50
+
+§ 177 Absatz 4 Buchstabe b Fassung vom 26. Juni 2012.
+§ 177 Absatz 5 Fassung vom 26. Juni 2012.
 
 126.3
 § 182. Rechnungsprüfung Krankentaggeldversicherung
@@ -2705,26 +2744,28 @@ a) Oberrichter und Oberrichterin;
 b) Amtsgerichtspräsident und Amtsgerichtspräsidentin;
 c) Nebenamtliche Mitglieder der Gerichte;
 d) Staatsschreiber oder Staatsschreiberin;
-e) Lehrpersonen der Volksschule und Kindergärten;
+e) Lehrpersonen der Volksschule;3)
 2
 Die Mitarbeiterbeurteilung für die Berufs- und Mittelschullehrpersonen
 richtet sich nach:
-a) RRB Nr. 1566 vom 24. Juni 1997;
 1
 
 1
 
 )
 )
-
+3
+)
 2
 
 § 197 Absatz 1 Fassung vom 9. Mai 2011.
 § 197 Absatz 2 Fassung vom 9. Mai 2011.
+§ 199 Absatz 1 Buchstabe e Fassung vom 26. Juni 2012.
 
 55
 
 126.3
+a) RRB Nr. 1566 vom 24. Juni 1997;
 b) RRB Nr. 2868 vom 1. Dezember 1997;
 c) RRB Nr. 1062 vom 19. Mai 1998;
 d) RRB Nr. 2104 vom 28. September 1998;
@@ -2983,7 +3024,7 @@ b) Gerichte;
 c) Kantonspolizei;
 d) Spitäler;
 e) kantonale Schulen;
-f) Volksschule und kommunalen Kindergärten;
+f) Volksschule;1)
 oder durch die vom Regierungsrat beauftragten externen Beratungsstellen.
 2
 Die GAVKO bezeichnet auf Vorschlag:
@@ -2991,14 +3032,18 @@ a) des Personalamtes für die Verwaltung und die Gerichte;
 b) des Polizeikommandos für die Polizei;
 c) der Spitaldirektionen für die einzelnen Spitäler;
 d) der Schulleitungen für die kantonalen Schulen;
-e) des Departementes für Bildung und Kultur (DBK) für die Volksschule und
-kommunalen Kindergärten mindestens eine männliche und eine weibliche Vertrauensperson.
+
+1
+
+)
+
+§ 219 Absatz 1 Buchstabe f Fassung vom 26. Juni 2012.
 
 61
 
 126.3
+e) des Departementes für Bildung und Kultur für die Volksschule mindestens eine männliche und eine weibliche Vertrauensperson.1)
 3
-
 Die GAVKO legt in Zusammenarbeit mit dem Personalamt fest, welche
 Ausbildungsanforderungen die Vertrauenspersonen zu erfüllen haben.
 4
@@ -3038,14 +3083,21 @@ Die Schweigepflicht geht allfälligen anderen Pflichten vor.
 Belästigte Arbeitnehmende haben das Recht, innerhalb von einem Jahr
 seit der letzten sexuellen Belästigung bei der Anstellungsbehörde oder
 beim Personalamt schriftlich Anzeige zu erstatten.
+
+1
+
+)
+
+62
+
+§ 219 Absatz 2 Buchstabe e Fassung vom 26. Juni 2012.
+
+126.3
 2
-Sie können folgende Anträge stellen (Art. 5 Abs. 1 und 3 des Bundesgesetzes über die Gleichstellung von Frau und Mann vom 29. März 19952) :
+Sie können folgende Anträge stellen (Art. 5 Abs. 1 und 3 des Bundesgesetzes über die Gleichstellung von Frau und Mann vom 29. März 1995):
 a) eine drohende sexuelle Belästigung zu verbieten oder zu unterlassen;
 b) eine bestehende sexuelle Belästigung zu beseitigen;
 c) eine sexuelle Belästigung festzustellen;
-62
-
-126.3
 d) die Zusprechung einer Entschädigung durch den Arbeitgeber, sofern
 dieser nicht beweist, dass er Massnahmen getroffen hat, die zur Verhinderung sexueller Belästigungen nach der Erfahrung notwendig und angemessen sind und die ihm billigerweise zugemutet werden können.
 3
@@ -3053,6 +3105,7 @@ Sie können die Ergreifung geeigneter Massnahmen gegen die belästigende Person 
 Bewährungsfrist.
 4
 Die Anstellungsbehörde leitet die Anzeige an das Personalamt weiter.
+
 § 222. Administrative Untersuchung
 Offensichtlich unbegründeten Anzeigen gibt das Personalamt in Form
 einer Verfügung keine Folge. Dieser Entscheid kann nach § 237 GAV angefochten werden.
@@ -3189,7 +3242,7 @@ b) Gerichte;
 c) Kantonspolizei;
 d) Spitäler;
 e) kantonale Schulen;
-f) Volksschule und kommunalen Kindergärten;
+f) Volksschule;1)
 oder durch die vom Regierungsrat beauftragten externen Beratungsstellen.
 2
 Die GAVKO bezeichnet auf Vorschlag:
@@ -3197,8 +3250,7 @@ a) des Personalamtes für die Verwaltung und die Gerichte;
 b) des Polizeikommandos für die Polizei;
 c) der Spitaldirektionen für die einzelnen Spitäler;
 d) der Schulleitungen für die kantonalen Schulen;
-e) des DBK für die Volksschule und kommunalen Kindergärten
-mindestens eine männliche und eine weibliche Vertrauensperson.
+e) des Departementes für Bildung und Kultur für die Volksschule mindestens eine männliche und eine weibliche Vertrauensperson.2)
 3
 Das informelle Verfahren wird rasch und unter Wahrung strengster Diskretion abgewickelt. Die Vertrauenspersonen unterstehen der Schweigepflicht.
 4
@@ -3209,14 +3261,25 @@ Die Vertrauenspersonen unterstützen die betroffenen Personen mit dem
 Ziel, dass Mobbing sofort unterbunden wird.
 2
 Die Vertrauenspersonen benötigen für jeden ihrer Schritte das Einverständnis der betroffenen Person.
+
+1
+
+)
+)
+
+2
+
+66
+
+§ 232 Absatz 1 Buchstabe f Fassung vom 26. Juni 2012.
+§ 232 Absatz 2 Buchstabe e Fassung vom 26. Juni 2012.
+
+126.3
 3
 Zu den Aufgaben der Vertrauenspersonen gehören insbesondere, die
 betroffenen Personen anzuhören und sie
 a) über die möglichen informellen und formellen Schritte zu informieren
 und bei der Wahl des Vorgehens zu beraten;
-66
-
-126.3
 b) auf ihren Wunsch zu Gesprächen und Verhandlungen zu begleiten oder
 sie dabei zu vertreten;
 c) bei der Formulierung und Eingabe einer allfälligen Anzeige zu unterstützen;
@@ -3256,16 +3319,15 @@ Die Kommission hat:
 a) die notwendigen Abklärungen zur Ermittlung des Sachverhalts vorzunehmen;
 b) den angezeigten Personen das rechtliche Gehör zu gewähren;
 c) einen Bericht mit Empfehlungen und Anträgen auf Massnahmen zu erstellen.
-4
-Den Abschluss der Untersuchung bildet ein Bericht an den Regierungsrat.
-Der Bericht enthält Anträge der Untersuchungskommission über die erforderlichen Massnahmen sowie über die von der anzeigenden Person gestellten Begehren.
 1
 
 67
 
 126.3
+4
+Den Abschluss der Untersuchung bildet ein Bericht an den Regierungsrat.
+Der Bericht enthält Anträge der Untersuchungskommission über die erforderlichen Massnahmen sowie über die von der anzeigenden Person gestellten Begehren.
 5
-
 Die Untersuchung ist in der Regel innert sechs Monaten nach Eingang der
 Anzeige abzuschliessen.
 
@@ -3315,32 +3377,31 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
-
-ten
+Fr.
 
 LK 31
 
 LK 30
 LK
-291)
+292)
 
 LK
-282)
+283)
 
 LK
-275)
+276)
 
 LK
-267)
+268)
 
 1
 
@@ -3358,6 +3419,8 @@ LK
 )
 8
 )
+9
+)
 2
 
 - Oberrichter/in (max. LK 31)
@@ -3368,7 +3431,7 @@ LK
 - Chef/in Amt für Finanzen
 - Hauptabteilungsleiter/in
 - Oberstaatsanwalt/anwältin
-- Chef/in Finanzkontrolle3)
+- Chef/in Finanzkontrolle4)
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
 - OberstaatsanwaltStellvertreter/in
@@ -3385,8 +3448,6 @@ LK
 - Ratssekretär/in
 - Staatsanwalt/anwältin
 - Wissenschafl. Sachbearb. I
-
-Fr.
 
 - Chefarzt/ärztin
 
@@ -3405,22 +3466,23 @@ Fr.
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule4)
+Mittel- und Berufsschule5)
 
 102'509
 
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule6)
+Mittel- und Berufsschule7)
 
 97'834
 
 - Schulleiter/in
-Mittel- und Berufsschule8)
+Mittel- und Berufsschule9)
 
 93'330
 
+Spaltenüberschrift Fassung vom 26. Juni 2012.
 LK 29 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Eingefügt am 26. September 2006.
@@ -3447,17 +3509,16 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
-
-ten
+Fr.
 
 LK
 251)
@@ -3520,8 +3581,6 @@ LK 22
 
 - Leiter/in Pflegedienst
 
-Fr.
-
 - Schulleiter/in
 Mittel- und Berufsschule3)
 
@@ -3576,17 +3635,16 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
-
-ten
+Fr.
 
 LK 21
 
@@ -3678,8 +3736,6 @@ an Berufsfachschule
 - Lehrbeauftragte/r
 an Mittelschule5)
 
-Fr.
-
 73'321
 
 69'804
@@ -3712,17 +3768,38 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
 
-ten
+- Volksschullehrperson
+- Lehrbeauftragte/r
+an Berufsfachschule
+- Lehrbeauftragte/r
+an höherer Fachschule
+- Lehrbeauftragte/r
+an Mittelschule
+- Lehrbeauftragte/r
+an Volksschule1)
+- Volksschullehrperson
+- Lehrbeauftragte/r
+an Berufsfachschule
+- Lehrbeauftragte/r
+an höherer Fachschule2)
+- Lehrbeauftragte/r
+an Berufsfachschule
+- Lehrbeauftragte/r
+an höherer Fachschule
+- Lehrbeauftragte/r
+an Mittelschule3)
+
+Fr.
 
 LK 18
 
@@ -3809,32 +3886,10 @@ Fassung vom 20. Juni 2011.
 Fassung vom 20. Juni 2011.
 Fassung vom 20. Juni 2011.
 
-- Volksschullehrperson
-- Lehrbeauftragte/r
-an Berufsfachschule
-- Lehrbeauftragte/r
-an höherer Fachschule
-- Lehrbeauftragte/r
-an Mittelschule
-- Lehrbeauftragte/r
-an Volksschule1)
-- Volksschullehrperson
-- Lehrbeauftragte/r
-an Berufsfachschule
-- Lehrbeauftragte/r
-an höherer Fachschule2)
-- Lehrbeauftragte/r
-an Berufsfachschule
-- Lehrbeauftragte/r
-an höherer Fachschule
-- Lehrbeauftragte/r
-an Mittelschule3)
 - Lehrbeauftragte/r
 an Berufsfachschule
 - Lehrbeauftragte/r
 an Volksschule4)
-
-Fr.
 
 63'238
 
@@ -3859,17 +3914,44 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
 
-ten
+- Fachpfleger/schwester II
+- Med.-techn. Mitarb. I
+- Med.-therap. Mitarb. I
+- Pfleger/Schwester
+- Pfleger/Schwester in
+leitender Stellung II
+- Sozialbetreuer/in II
+- Fachpfleger/schwester II
+- Med.-techn. Mitarb. I
+- Med.-therap. Mitarb. I
+- Pfleger/Schwester
+- Pfleger/Schwester in
+leitender Stellung II
+- Sozialbetreuer/in II
+
+- Lehrbeauftragte/r
+an Berufsfachschule1)
+
+- Med.-techn. Mitarb. I
+- Med.-techn. Mitarb. II
+- Med.-therap. Mitarb. I
+- Med.-therap. Mitarb. II
+- Spitalmitarbeiter/in I
+
+- Lehrbeauftragte/r
+an Volksschule2)
+
+Fr.
 
 LK 14
 
@@ -3924,38 +4006,9 @@ LK 11
 
 2
 
-- Fachpfleger/schwester II
-- Med.-techn. Mitarb. I
-- Med.-therap. Mitarb. I
-- Pfleger/Schwester
-- Pfleger/Schwester in
-leitender Stellung II
-- Sozialbetreuer/in II
-- Fachpfleger/schwester II
-- Med.-techn. Mitarb. I
-- Med.-therap. Mitarb. I
-- Pfleger/Schwester
-- Pfleger/Schwester in
-leitender Stellung II
-- Sozialbetreuer/in II
-
-- Lehrbeauftragte/r
-an Berufsfachschule1)
-
-- Med.-techn. Mitarb. I
-- Med.-techn. Mitarb. II
-- Med.-therap. Mitarb. I
-- Med.-therap. Mitarb. II
-- Spitalmitarbeiter/in I
-
-- Lehrbeauftragte/r
-an Volksschule2)
-
 - Med.-techn. Mitarb. II
 - Med.-therap. Mitarb. II
 - Spitalmitarbeiter/in I
-
-Fr.
 
 51'908
 
@@ -3985,17 +4038,16 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
-
-ten
+Fr.
 
 LK 10
 
@@ -4066,8 +4118,6 @@ Fassung vom 20. Juni 2011.
 - Med.-therap. Mitarb. II
 - Spitalmitarbeiter/in I
 
-Fr.
-
 42'845
 
 -Lehrbeauftragte/r
@@ -4102,18 +4152,15 @@ Verwaltung
 
 medizinisches
 
-personen der Schu-
+personen der
 
 Grund-
 
 Personal
 
-len und Kindergär-
+Schulen1)
 
 lohn in
-
-ten
-
 Fr.
 
 LK 5
@@ -4184,7 +4231,7 @@ a) die Funktionenketten nach § 239 GAV um zwei Lohnklassen erweitern;
 b) den Grundlohn um höchstens 20% erhöhen.
 § 241. Index
 Der jährliche Grundlohn basiert auf dem Landesindex der Konsumentenpreise vom Mai 1993 (= 100 Punkte).
-§ 242. a-Lohnklassen für Lehrpersonen der Volksschule und Kindergärten
+§ 242. a-Lohnklassen für Lehrpersonen der Volksschule1)
 Durch die Beifügung des Buchstabens a bei einer Lohnklasse wird der
 Grundlohn um einen Drittel der Differenz zur nächst höheren Lohnklasse
 erhöht.
@@ -4195,7 +4242,13 @@ Beträge nach § 239 GAV.
 Die ersten 10 Erfahrungsanstiege für soziales und medizinisches Personal
 betragen 3%, die weiteren Erfahrungsanstiege je 2.5%.
 
+1
+
+)
+
 76
+
+§ 242 Sachüberschrift Fassung vom 26. Juni 2012.
 
 AHV-Ersatzrente (§ 203 ff. GAV)
 
@@ -6434,12 +6487,12 @@ sowie an ihre Stellvertreter und Stellvertreterinnen (BGS 123.425).
 
 126.3
 Normative Bestimmungen, Besonderer Teil
-VIII. Volksschule und Kindergarten (NB BT V+K)
+VIII. Volksschule (NB BT Volksschule)1)
 A. Allgemeine Bestimmungen
 § 336. Geltungsbereich
-Der Besondere Teil Volksschule und Kindergarten regelt die Abweichungen und Ergänzungen gegenüber dem Allgemeinen Teil für das Anstellungsverhältnis der Lehrpersonen der Volksschule und der kommunalen
-Kindergärten (§ 5 Abs. 1 GAV). Soweit dieser Besondere Teil nichts anderes
-bestimmt, findet der Allgemeine Teil Anwendung.
+Der Besondere Teil Volksschule regelt die Abweichungen und Ergänzungen gegenüber dem Allgemeinen Teil für das Anstellungsverhältnis der
+Lehrpersonen der Volksschule (§ 5 Abs. 1 GAV).2) Soweit dieser Besondere
+Teil nichts anderes bestimmt, findet der Allgemeine Teil Anwendung.
 
 B. Entstehung und Dauer des
 Anstellungsverhältnisses
@@ -6449,7 +6502,7 @@ Das Anstellungsverhältnis wird mit schriftlichem öffentlich-rechtlichem
 Vertrag begründet.
 
 C. Anstellungsformen
-§ 337bis.1) Kategorien von Lehrpersonen
+§ 337bis.3) Kategorien von Lehrpersonen
 1
 Der Lehrkörper setzt sich zusammen aus:
 a) Lehrpersonen;
@@ -6474,9 +6527,15 @@ b) die betreffende Stelle oder ein Teil davon nicht sicher gestellt ist.
 1
 
 )
+)
+3
+)
+2
 
 104
 
+Titel VIII Fassung vom 26. Juni 2012.
+§ 336 erster Satz Fassung vom 26. Juni 2012.
 § 337bis eingefügt am 20. Juni 2011.
 
 126.3
@@ -6538,12 +6597,11 @@ Gemeinschaftsaufgaben (insbesondere Konferenzen, Qualitätsmanagement, kollektiv
 § 342.1) Teilzeitbeschäftigung
 Für Teilzeitbeschäftigte reduzieren sich die Anteile aller Tätigkeitsbereiche gemäss § 341 Absatz 2 im Verhältnis zum vereinbarten Beschäftigungsgrad.
 2
-Lehrpersonen mit einem Teilpensum von weniger als 6 Lektionen in der
-Volksschule oder 4 Lektionen im Kindergarten können bis maximal 16
-Stunden pro Jahr für Gemeinschaftsaufgaben gemäss § 341 Absatz 2
-Buchstabe b verpflichtet werden.
+Lehrpersonen mit einem Teilpensum von weniger als 6 Lektionen können
+bis maximal 16 Stunden pro Jahr für Gemeinschaftsaufgaben gemäss § 341
+Absatz 2 Buchstabe b verpflichtet werden.2)
 3
-…2)
+…3)
 1
 
 b. Unterrichtsausfall
@@ -6575,12 +6633,14 @@ ihr Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
 
 )
 )
-
+3
+)
 2
 
 106
 
 § 342 Fassung vom 9. Mai 2011.
+§ 342 Absatz 2 Fassung vom 26. Juni 2012.
 § 342 Absatz 3 aufgehoben am 9. Mai 2011.
 
 126.3
@@ -6609,12 +6669,9 @@ drei Schultage ausfiele, und zwar vom zweiten Tag der Absenz an.
 c. Weiterbildung2)
 § 349.3) Weiterbildung (§ 67 Abs. 1 VSG)
 1
-Die kantonale Aufsichtsbehörde und die Schulleiter im Einvernehmen mit
-dieser können die Lehrer und Kindergärtnerinnen sowohl während der
-Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen
-Weiterbildungskursen und -veranstaltungen verpflichten. Sie unterstützen
-die durch die Pädagogische Fachhochschule und durch die Lehrervereine
-organisierte, aufeinander abgestimmte Weiterbildung der Lehrer und Kindergärtnerinnen.
+Die kantonale Aufsichtsbehörde und die Schulleitungen können die
+Lehrpersonen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und veranstaltungen verpflichten. Die Schulleitungen holen vorgängig das
+Einverständnis der kantonalen Aufsichtsbehörde ein.4)
 2
 Die Weiterbildung ist zwischen den Lehrpersonen und der Schulleitung
 zu planen und zu vereinbaren.
@@ -6630,11 +6687,14 @@ Die Weiterbildung der Lehrpersonen soll nach Möglichkeit in der unterrichtsfrei
 )
 3
 )
+4
+)
 2
 
 § 347 aufgehoben am 9. Mai 2011.
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
+§ 349 Absatz 1 Fassung vom 26. Juni 2012.
 
 107
 
@@ -6686,21 +6746,7 @@ Projektarbeit usw.).
 § 350 Fassung vom 9. Mai 2011.
 
 126.3
-§ 353. Wöchentliches Unterrichtspensum der Kindergärtnerinnen und
-Kindergärtner
-1
-Das Pflichtpensum des Kindergärtners und der Kindergärtnerin beträgt
-wenigstens 19 1/4 Lektionen, wobei eine Lektion 60 Minuten umfasst. Zum
-Pflichtpensum gehört zusätzlich eine Präsenzzeit von jeweils 15 Minuten
-zu Beginn jedes Unterrichtshalbtages.
-2
-Kindergärtnerinnen und Kindergärtner mit Teilpensum erhalten pro Jahreslektion 4/77 des Lohnes eines Kindergärtners oder einer Kindergärtnerin
-mit Vollpensum. Zum Pflichtpensum eines Kindergärtners oder einer Kindergärtnerin mit Teilpensum gehört zusätzlich eine Präsenzzeit im Sinne
-von Absatz 1.
-3
-Zählt die Kindergartenabteilung 7–15 Kinder, so umfasst das Pensum
-wenigstens 9 Stunden 40 Minuten, zusätzlich eine Präsenzzeit von jeweils
-15 Minuten zu Beginn jedes Unterrichtshalbtages.
+§ 353. …1)
 § 354. Unterrichtspensum der Logopädinnen und Logopäden
 Ein volles Pensum beträgt 29 Lektionen zu 45 Minuten. Abklärung und
 Beratung werden auf das Unterrichtspensum angerechnet, nicht aber Vorbereitungen, Berichte und administrative Arbeiten.
@@ -6712,46 +6758,49 @@ Das Vollpensum beträgt 29 Lektionen zu 45 Minuten. Abklärung und
 Beratung werden auf das Unterrichtspensum angerechnet, nicht aber Vorbereitungen, Berichte und administrative Arbeiten.
 2
 Ein Teilpensum beträgt in der Regel mindestens 10 Lektionen.
-§ 356.1) Unterrichtspensum der Lehrpersonen des zusätzlichen
+§ 356.2) Unterrichtspensum der Lehrpersonen des zusätzlichen
 Deutschunterrichts
 Die Schulleitung legt jeweils aufgrund der Schülerzahlen ein gesichertes
 Wochenpensum für die Dauer eines Schulhalbjahres fest. Sollten sich durch
 Zuzüge oder Abgänge während des Schulhalbjahres Veränderungen gegenüber dem festgelegten Pensum ergeben, sind die zusätzlichen Unterrichtseinheiten als Einzellektionen zu entschädigen beziehungsweise die
 ausgefallenen Unterrichtseinheiten an der Schule zu kompensieren.
-§ 357.2) Reduktion des Unterrichtspensums ohne Lohnkürzung
-Das Amt für Volksschule und Kindergarten kann, wenn triftige Gründe
-vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
+§ 357.3) Reduktion des Unterrichtspensums ohne Lohnkürzung
+Das Volksschulamt kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
 § 358. Präsenzzeit
 1
-Die Lehrpersonen stehen der Schule grundsätzlich während der ordentlichen Unterrichtszeiten, das heisst von Montag bis Freitag zur Verfügung.3)
-
-1
-
-)
-)
-3
-)
-2
-
-§ 356 Fassung vom 20. Juni 2011.
-§ 357 Fassung vom 20. Juni 2011.
-§ 358 Absatz 1 Fassung vom 9. Mai 2011.
-
-109
-
-126.3
+Die Lehrpersonen stehen der Schule grundsätzlich während der ordentlichen Unterrichtszeiten, das heisst von Montag bis Freitag zur Verfügung.4)
 2
 Es besteht kein Anspruch auf einen persönlichen Lektionsplan, der bestimmte freie Tage, Halbtage oder lückenlos zusammenhängende Unterrichtsblöcke vorsieht.
 3
 Gemeinschaftsaufgaben nach § 341 Absatz 2 Buchstabe b können im
 Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstage
-angesetzt werden.1)
+angesetzt werden.5)
 
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+2
+
+§ 353 aufgehoben am 26. Juni 2012.
+§ 356 Fassung vom 20. Juni 2011.
+§ 357 Fassung vom 26. Juni 2012.
+§ 358 Absatz 1 Fassung vom 9. Mai 2011.
+§ 358 Absatz 3 Fassung vom 9. Mai 2011.
+
+109
+
+126.3
 2. Altersentlastung
-§ 359.2) Grundsatz
-Die Altersentlastung wird allen Lehrpersonen gewährt, deren Pensum unter Einbezug der an anderen Schulen erteilten Lektionen sowie der Wahrnehmung weiterer schulischer Funktionen mindestens 23 Lektionen (für
-Kindergartenlehrpersonen 15,5 Lektionen) beträgt und in den letzten vier
-Jahren vor Anspruchsbeginn durchschnittlich mindestens 23 bzw. 15,5 Lektionen betrug.
+§ 359.1) Grundsatz
+Die Altersentlastung wird allen Lehrpersonen gewährt, deren Pensum unter Einbezug der an anderen Schulen erteilten Lektionen sowie der Wahrnehmung weiterer schulischer Funktionen mindestens 23 Lektionen beträgt und in den letzten vier Jahren vor Anspruchsbeginn durchschnittlich
+mindestens 23 Lektionen betrug.
 § 360. Dauer und Umfang
 Die Altersentlastung beträgt ab 58. Altersjahr 3 Wochenlektionen.
 § 361. Beginn des Anspruchs
@@ -6767,35 +6816,36 @@ Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
 Die Stellvertreter erhalten keine Altersentlastung.
 § 364. Nebenbeschäftigungen
 1
-Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Amt für Volksschule und Kindergarten anzuzeigen.
+Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Volksschulamt anzuzeigen.2)
 2
-Das Amt für Volksschule und Kindergarten entscheidet über die Zulässigkeit.
+Das Volksschulamt entscheidet über die Zulässigkeit.3)
 3
 Gegen den Entscheid kann beim Regierungsrat Beschwerde geführt werden.
 § 365. Zusatzlektionen
 Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektionen noch an anderen Schulen zusätzlich Unterricht erteilen.
-
+2
+Stunden, die über das nach § 359 GAV reduzierte Pflichtpensum hinaus
+erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektionen.
 1
+
+§ 366. Pensionskasse
+Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 
 1
 
 )
 )
-
+3
+)
 2
 
 110
 
-§ 358 Absatz 3 Fassung vom 9. Mai 2011.
-§ 359 Fassung vom 20. Juni 2011.
+§ 359 Fassung vom 26. Juni 2012.
+§ 364 Absatz 1 Fassung vom 26. Juni 2012.
+§ 364 Absatz 2 Fassung vom 26. Juni 2012.
 
 126.3
-2
-
-Stunden, die über das nach § 359 GAV reduzierte Pflichtpensum hinaus
-erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektionen.
-§ 366. Pensionskasse
-Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 Lohnes. Arbeitgeber und Arbeitnehmende haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
 
 b. Löhne, Lohnnebenleistungen und Treueprämie
@@ -6821,13 +6871,19 @@ und mehr gilt als ein ganzes Dienstjahr.
 § 370. Beginn und Ende des Lohnanspruches
 Der Lohnanspruch für das erste Schulhalbjahr beginnt am 1. August und
 endigt am 31. Januar, der Lohnanspruch für das zweite Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
+§ 371.1) Einreihung
+Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
+ist in Anhang 1 geregelt.
+
+1
+
+)
+
+§ 371 Fassung vom 20. Juni 2011.
 
 111
 
 126.3
-§ 371.1) Einreihung
-Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
-ist in Anhang 1 geregelt.
 1.2. Zusatzlektionen
 § 372. Grundsatz
 1
@@ -6842,14 +6898,7 @@ Volksschule
 Die Entschädigung für Lektionen, die das Pflichtpensum von 29 Lektionen
 übersteigen, beträgt pro Lektion 1/29 des individuellen Lohnes inklusive
 Teuerungszulage. Dazu kommt der Anteil des 13. Monatslohnes.
-§ 374. Entschädigung der Zusatzlektionen von Kindergärtnerinnen und
-Kindergärtnern
-1
-Zusatzlektionen werden nur subventioniert, wenn sie das Departement
-für Bildung und Kultur bewilligt.
-2
-Die Entschädigung für Lektionen, die das Pensum von 19 1/4 Pflichtlektionen übersteigen, beträgt pro Lektion 4/77 des individuellen Lohnes inklusive
-Teuerungszulage. Dazu kommt der Anteil des 13. Monatslohnes.
+§ 374. …1)
 § 375. Beschränkung der Zusatzlektionen
 Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt werden. Lektionen an andern Schulen gelten ebenfalls als Zusatzlektionen. In zwingenden Fällen kann das Departement für Bildung und Kultur Ausnahmen gestatten.
 1.3. Stellvertretungen
@@ -6861,6 +6910,9 @@ Lohn während längstens drei Wochen.
 Die Lohnfortzahlung erlischt in jedem Fall mit Auflösung des Anstellungsverhältnisses.
 3
 Liegt Vorsatz oder grobe Fahrlässigkeit vor, so kann der Anspruch gekürzt werden.
+2. Lohnnebenleistungen
+§ 377. Hinweis auf Anhang 2
+Lohnnebenleistungen sind in Anhang 2 § 396 ff. GAV geregelt.
 
 1
 
@@ -6871,13 +6923,10 @@ Liegt Vorsatz oder grobe Fahrlässigkeit vor, so kann der Anspruch gekürzt werd
 
 112
 
-§ 371 Fassung vom 20. Juni 2011.
+§ 374 aufgehoben am 26. Juni 2012.
 § 376 Fassung vom 20. Juni 2011.
 
 126.3
-2. Lohnnebenleistungen
-§ 377. Hinweis auf Anhang 2
-Lohnnebenleistungen sind in Anhang 2 § 396 ff. GAV geregelt.
 3. Treueprämie
 § 378. Treueprämie
 1
@@ -6886,6 +6935,8 @@ Dauer des Urlaubs sechs Monate pro Kalenderjahr nicht überschreitet. Bei
 Austritt aus dem Schuldienst oder längerem Urlaub wird die Dienstzeit vor
 und nach dem Wiedereintritt oder der Wiederaufnahme der Arbeit voll
 berücksichtigt.
+1bis
+Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.1)
 2
 Kommunale Regelungen über Treueprämien und Dienstalterszulagen
 haben keine Geltung.
@@ -6908,6 +6959,12 @@ d. Schutz vor sexueller Belästigung und Mobbing
 Die formelle Anzeige bei sexueller Belästigung oder Mobbing nach § 221
 und 234 GAV ist beim Departement für Bildung und Kultur einzureichen.
 
+1
+
+)
+
+§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
+
 113
 
 126.3
@@ -6928,14 +6985,21 @@ fachlichen oder pädagogischen Qualifikation der Lehrperson gilt neues
 Recht;
 c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 2012 umgesetzt (mit Rückwirkung per 1. August 2011).
+§ 383ter.2) Übergangsbestimmung zur Änderung vom 26. Juni 2012
+Lehrpersonen und Lehrbeauftragten mit einem Pensum von 21–23 Lektionen für den Kindergartenunterricht, welche ihr 58. Altersjahr bis spätestens 31. Juli 2015 erreichen, wird eine Altersentlastung von 3 Lektionen
+pro Woche gewährt.
 
 1
 
 )
+)
+
+2
 
 114
 
 § 383bis eingefügt am 20. Juni 2011.
+§ 383ter eingefügt am 26. Juni 2012.
 
 126.3
 Anhang 1: Lohn
@@ -7060,30 +7124,7 @@ EDK Rechtssammlung 4.2.2.3.
 126.3
 4
 
-Lehrpersonen und Lehrbeauftragte für den Kindergartenunterricht werden wie folgt eingereiht (bis 31. Juli 2012):
-Kategorie
-Voraussetzung
-LK
-Lehrpersonen Diplom gemäss den Art. 10 und 18* des Regle- 15
-mentes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der
-Primarstufe vom 10. Juni 19991)
-
-Lehrbeauftragte
-
-Kantonales Kindergärtnerinnendiplom
-
-15
-
-Hochschuldiplom oder Primarschulpatent
-
-15
-
-Hochschulstudium ohne Abschluss oder Studie- 12
-rende
-Berufsausbildung oder Maturität
-9
-5
-
+…1)
 Lehrpersonen und Lehrbeauftragte für den Kindergartenunterricht werden wie folgt eingereiht (ab 1. August 2012):
 Kategorie
 Voraussetzung
@@ -7095,6 +7136,9 @@ Kindergärtnerinnendiplom mit Präsenzstudium 18
 als Fachvertiefung von mindestens 100 Stunden
 Kantonales Kindergärtnerinnendiplom
 17
+
+5
+
 Lehrbeauftragte
 
 Hochschuldiplom
@@ -7114,28 +7158,10 @@ Voraussetzung
 LK
 Lehrpersonen Diplom gemäss Art. 11 des Reglementes über die 18
 Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie vom 3. November 20003)
-
-1
-
-)
-)
-3
-)
-2
-
-EDK Rechtssammlung 4.2.2.3.
-EDK Rechtssammlung 4.2.2.3.
-EDK Rechtssammlung 4.2.2.5.
-
-117
-
-126.3
 Altrechtliche Diplome in Logopädie
-Lehrbeauftragte
-
 19
-
-Hochschuldiplom oder kantonales Kindergärtne- 15
+LehrbeaufHochschuldiplom oder kantonales Kindergärtne- 15
+tragte
 rinnendiplom
 Hochschulstudium ohne Abschluss oder Studie- 12
 rende
@@ -7144,7 +7170,7 @@ Berufsausbildung oder Maturität
 
 *Altrechtliche Diplome bzw. Patente, die formal als Teiläquivalent (Voraussetzung für die Verwendung des geschützten Titels), jedoch nicht als
 akademisches Äquivalent gelten.
-§ 385.1) Einreihung der Stellvertretenden
+§ 385.4) Einreihung der Stellvertretenden
 1
 Die Entschädigung für Stellvertretungen entspricht dem Grundlohn in
 der jeweils massgebenden Lohnklasse. Dazu kommt der 13. Monatslohn
@@ -7152,12 +7178,31 @@ und die Teuerungszulage.
 2
 Hat eine Stellvertretung an der gleichen Stelle mindestens ein Schulhalbjahr oder 19 Schulwochen gedauert, so ist der stellvertretenden Person
 rückwirkend ab Beginn der Vertretung der Lohn auszurichten, der ihr als
+
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+§ 384 Absatz 4 aufgehoben am 26. Juni 2012.
+EDK Rechtssammlung 4.2.2.3.
+EDK Rechtssammlung 4.2.2.5.
+§ 385 Fassung vom 20. Juni 2011.
+
+117
+
+126.3
 Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
-a. …2)
-§§ 386. – 392. ...3)
-b. …4)
-§§ 393. und 394. …5)
-§ 395. ...6)
+a. …1)
+§§ 386. – 392. ...2)
+b. …3)
+§§ 393. und 394. …4)
+§ 395. ...5)
 
 1
 
@@ -7169,13 +7214,10 @@ b. …4)
 )
 5
 )
-6
-)
 2
 
 118
 
-§ 385 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
@@ -7212,16 +7254,20 @@ dem Personalamt festgesetzt.
 Die Entschädigung wird nach Abschluss der Beratung ausbezahlt.
 1
 
-§ 399. Ausserordentliche Fälle
+§ 399.1) Ausserordentliche Fälle
 In ausserordentlichen Fällen kann der Vorsteher oder die Vorsteherin des
-Amtes für Volksschule und Kindergarten in Zusammenarbeit mit dem Personalamt für Betreuung und Beratung angemessene Entschädigungen
-festsetzen.
-§ 400. ...1)
+Volksschulamtes in Zusammenarbeit mit dem Personalamt für Betreuung
+und Beratung angemessene Entschädigungen festsetzen.
+§ 400. ...2)
 
 1
 
 )
+)
 
+2
+
+§ 399 Fassung vom 26. Juni 2012.
 § 400 aufgehoben am 3. Dezember 2007.
 
 119
@@ -7718,6 +7764,8 @@ werden.
 3. Einzelregelungen
 § 439. Verweisungsnorm
 Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 3 (§ 448 GAV) geregelt.
+§ 439bis.5) Treueprämienurlaub
+Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.
 
 E. Schlussbestimmungen
 § 440. Inkrafttreten
@@ -7727,7 +7775,6 @@ E. Schlussbestimmungen
 § 430 GAV (Entschädigung für Zusatzlektionen) tritt am 1. Februar 2005
 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
-
 1
 
 )
@@ -7735,6 +7782,8 @@ in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 3
 )
 4
+)
+5
 )
 2
 
@@ -7744,6 +7793,7 @@ in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 Titel aufgehoben am 20. Juni 2011.
 §§ 432 – 437 aufgehoben am 20. Juni 2011.
 § 438 Fassung vom 20. Juni 2011.
+§ 439bis eingefügt am 8. Mai 2012.
 
 126.3
 § 440bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
@@ -8344,10 +8394,9 @@ als Zusatzlektion. In zwingenden Fällen kann das Departement für Bildung
 und Kultur Ausnahmen gestatten.
 3. …2)
 §§ 489. - 494. …3)
-
-3. Einzelregelungen
-§ 495. Einzelregelungen
-Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 2 (§ 503 GAV) geregelt.
+4. Treueprämie4)
+§ 494bis.5) Treueprämienurlaub
+Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.
 
 1
 
@@ -8355,15 +8404,25 @@ Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen s
 )
 3
 )
+4
+)
+5
+)
 2
 
 § 487 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
+Titel 4. eingefügt am 8. Mai 2012.
+§ 494bis eingefügt am 8. Mai 2012.
 
 143
 
 126.3
+3. Einzelregelungen
+§ 495. Einzelregelungen
+Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 2 (§ 503 GAV) geregelt.
+
 E. Schlussbestimmungen
 § 496. Inkrafttreten
 1
@@ -8605,11 +8664,11 @@ Inkrafttreten GAV am 1. Januar 2005 (§ 21).4)
 
 )
 )
-3
 )
 4
 )
 2
+3
 
 150
 
@@ -8635,4 +8694,6 @@ Bst. d);
 - 8. Mai 2012 (§ 7 Abs. 4, Besonderer Teil V, § 258 Abs. 1, 3 und 4, § 43bis,
 § 134 Abs. 1bis, § 327, § 205 Abs. 2) am 1. Juni 2012;
 - 5. Juni 2012 am 1. Januar 2012 (Korrektur des Beschlusses vom 8. Mai 2012;
-§ 239 LK 29 -25 Spalte 1).
+§ 239 LK 29 -25 Spalte 1);
+- 8. Mai 2012 am 1. August 2012;
+- 26. Juni 2012 am 1. August 2012.
