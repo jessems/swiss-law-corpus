@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.416.3"
 title: "Verordnung über die Berufseinführung der Lehrpersonen der Volksschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122970/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/122972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22144"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ begleiterinnen und Fachbegleiter.
 2 Die Zuteilung der Fachbegleiterinnen und Fachbegleiter erfolgt
 im Einvernehmen mit den Lehrpersonen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -68,7 +68,7 @@ Berufsjahr nach Aufnahme der Lehrtätigkeit besucht. Die Weiterbildung ist spät
 Besondere
 Weiterbildungsveranstaltungen
 
-§ 8. 1 Die Bildungsdirektion kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.
+§ 8. 1 Das Volksschulamt kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.4
 2 Die Weiterbildung findet in der Regel während der Unterrichtszeit statt und dauert längstens fünf Unterrichtstage.
 
 Stellvertretung
@@ -111,8 +111,10 @@ OS 58, 16.
 LS 412.100.
 3 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 900; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
+4 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 232; ABl 2012, 1053). In Kraft
+seit 1. August 2012.
 2
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
