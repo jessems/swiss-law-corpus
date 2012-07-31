@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/79243/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/79245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Promotion und Entlassung für die
 Maturitätsschulen des Kantons
 Solothurn* (Promotionsreglement
 Maturitätsschulen)
-Vom 30. März 1998 (Stand 1. August 2007)
+Vom 30. März 1998 (Stand 1. August 2012)
 
 Das Erziehungs-Departement1) des Kantons Solothurn
 gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
@@ -42,7 +42,8 @@ und einzelner Fächer
 § 4
 Zeitpunkt der Aufnahme
 1
-Neue Schüler und Schülerinnen werden in der Regel auf Beginn des Schuljahres aufgenommen.
+Neue Schüler und Schülerinnen werden in der Regel auf Beginn des
+Schuljahres aufgenommen.
 2
 Frist und Bedingungen für die Anmeldung werden jeweils im Amtsblatt
 und in den Tageszeitungen bekanntgegeben.
@@ -64,12 +65,16 @@ GS 94, 440
 Voraussetzungen für die Aufnahme in die erste Klasse
 1
 Die Aufnahme in die erste Klasse setzt im Regelfall den Besuch folgender
-Klassen voraus: Zweite Klasse der Bezirksschule mit vorbereitendem Unterricht, dritte Klasse des progymnasialen Zuges einer Bezirksschule oder dritte Klasse des Gymnasiums.
+Klassen voraus: Zweite Klasse der Sekundarschule P oder dritte Klasse der
+Sekundarschule E.*
+2
+In Ausnahmefällen bei sehr guten Leistungen ist die Aufnahme nach der
+zweiten Klasse der Sekundarschule E möglich.*
 § 6
 Aufnahmeprüfung
 1
-Sofern eine Aufnahmeprüfung durchgeführt wird, findet sie im zweiten
-Semester des Schuljahres statt.*
+Die kantonale Aufnahmeprüfung wird gemeinsam von den Kantonsschulen Olten und Solothurn erarbeitet und durchgeführt. Diese findet im
+zweiten Semester des Schuljahres statt.*
 2
 Bei der Prüfung werden nicht nur die vorhandenen Kenntnisse, sondern
 auch die allgemeinen geistigen Fähigkeiten der Schüler und Schülerinnen
@@ -85,7 +90,7 @@ Die Schulleitungen sind verantwortlich, dass die Eltern und die vorbereitenden S
 § 9
 Aufnahme in eine höhere Klasse
 1
-Jede Aufnahme in eine höhere Klasse erfolgt provisorisch für ein Semester. Für Nacharbeit in einzelnen Fächern kann den Schülern und Schülerinnen in besonderen Fällen eine längere Frist eingeräumt werden.
+Jede Aufnahme in eine höhere Klasse erfolgt provisorisch für ein Semester. Für Nacharbeit in einzelnen Fächern kann den Schülern und Schülerin nen in besonderen Fällen eine längere Frist eingeräumt werden.
 2
 Schüler oder Schülerinnen einer auswärtigen eidgenössisch oder kantonal
 anerkannten Schule können in der Regel nur in die Klasse eintreten, in der
@@ -107,98 +112,75 @@ werden.
 § 11
 Aufnahmeverfahren
 1
-Die Aufnahme in ein Maturitätsprofil stützt sich entweder auf Prüfung
-und Globalurteil oder auf Erfahrungsnoten und Globalurteil.
-2
-Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren
-bestanden haben, das zum Eintritt in das entsprechende Maturitätsprofil
-berechtigt, werden ohne weiteres Verfahren aufgenommen.
+Für Schüler und Schülerinnen der Sekundarschule P stützt sich die Aufnahme in die Maturitätsschule auf die Zeugnisnoten am Ende der zweiten
+Sekundarschule P. Alle anderen Schüler und Schülerinnen durchlaufen das
+Aufnahmeverfahren mit Prüfung und Globalurteil.*
 2
 
 414.441.5
-Für die Sonderklasse stützt sich die Aufnahme zusätzlich auf einen sportlichen beziehungsweise musischen Leistungsausweis. Über die Zulassung
-entscheidet die Schulleitung.*
+Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren
+bestanden haben, das zum Eintritt in die Maturitätsschule berechtigt, werden ohne weiteres Verfahren aufgenommen.*
 3
+Für die Sonderklasse stützt sich die Aufnahme zusätzlich auf einen sportlichen beziehungsweise musischen Leistungsausweis. Über die Aufnahme
+entscheidet die Schulleitung.*
+2
 
 § 12
 Globalurteil
 1
 Die bisherige Schule bewertet die Eignung des Kandidaten oder der Kandidatin für eine Maturitätsausbildung anhand von vorgegebenen Kriterien. Diese werden zu einem Globalurteil zusammengefasst und mit den
-Punktzahlen 6, 5, 4 und 3 bewertet. Zwischenwerte sind möglich.
+Punktzahlen 3, 2 und 1 bewertet. Zwischenwerte sind möglich.*
 2
 Die Mittelschulkonferenz bezeichnet die Kriterien und deren Gewichtung.*
 3
 Kann ein Kandidat oder eine Kandidatin aus triftigen Gründen ein aussagekräftiges Globalurteil nicht beibringen, so wird auf dessen Beizug verzichtet.
-§ 13
-Erfahrungsnoten
-1
-Die Erfahrungsnoten geben Auskunft über den Stand des Kandidaten
-oder der Kandidatin in den massgeblichen Fächern Ende März.
+§ 13*
+
+…
+
 § 14
-Aufnahmeverfahren ohne Prüfung
+Prüfungsfreie Aufnahme*
 1
-Auf Grund der Erfahrungsnoten und des Globalurteils werden aufgenommen:1)
+Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P werden prüfungsfrei aufgenommen, wenn sie am Ende der zweiten Klasse die
+Promotionsbedingungen erfüllen. Vorbehalten bleibt § 11 Absatz 3.*
 a)*
-Schüler und Schülerinnen der zweiten Klasse der Bezirksschule,
-wenn sie
-1.
-den vorbereitenden Unterricht (Sonderzug oder Zusatzunterricht) besucht haben;
-2.
-in den Erfahrungsnoten der Fächer Deutsche Sprache, Französische Sprache, Mathematik (doppelt gezählt) und im Globalurteil zusammen mindestens 26 Punkte erreichen.
-b)* Schüler und Schülerinnen der zweiten Klasse des Sonderzuges der
-Bezirksschule Schönenwerd, wenn sie in den Erfahrungsnoten der
-Fächer Deutsche Sprache, Französische Sprache, Mathematik (doppelt gezählt) beziehungsweise Deutsche Sprache, Französische Sprache, Mathematik und Latein und im Globalurteil zusammen mindestens 25 Punkte erreichen.
-c)
-Schüler und Schülerinnen der dritten Klasse eines Gymnasiums oder
-der dritten Klasse des progymnasialen Zuges einer Bezirksschule,
-wenn sie in den Erfahrungsnoten aller sieben Promotionsfächer und
-im Globalurteil zusammen mindestens 37 Punkte erreichen.
-d)* Voraussetzung für die Aufnahme in die Sonderklassen ist zusätzlich
-das Erfüllen der sportlichen oder musischen Leistungsanforderungen. Über die prüfungsfreie Zulassung entscheidet die Schulleitung.
+…
+b)* …
+c)*
+…
+d)* …
 § 15
-Verfahren mit Aufnahmeprüfung und Globalurteil
+Aufnahmeprüfung und Globalurteil*
 1
-Das Verfahren mit Aufnahmeprüfung haben alle Kandidaten und Kandidatinnen zu bestehen, die die Voraussetzungen für die Aufnahme, gestützt auf Erfahrungsnoten und Globalurteil, nicht erfüllen.
-
-1)
-
-Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-
-3
-
-414.441.5
+Das Verfahren mit Aufnahmeprüfung und Globalurteil haben alle Kandidaten und Kandidatinnen zu bestehen, die die Voraussetzungen für die
+prüfungsfreie Aufnahme nicht erfüllen.*
 § 16
 Prüfungsfächer
 1
-Prüfungsfächer sind: Deutsch I, Deutsch II, Französisch, Mathematik I und
-nach Wahl des Kandidaten oder der Kandidatin entweder Mathematik II
-oder Latein.
+Prüfungsfächer sind Deutsch, Fremdsprachen (ungerundeter Durchschnitt
+aus Französisch und Englisch) und Mathematik (doppelt gezählt).*
 2
-Massgebend sind der Bildungsplan für die zweite Klasse der Bezirksschule
-unter Einbezug des vorbereitenden Unterrichts, beziehungsweise der Lehrplan für die dritte Klasse des Gymnasiums und des progymnasialen Zuges
-der Bezirksschule. Für Schüler und Schülerinnen aus höheren Klassen können die Anforderungen heraufgesetzt werden.
+Massgebend ist der Bildungsplan für die dritte Klasse der Sekundarschule
+E.*
 § 17
 Prüfungsanforderungen
 1
 Die Aufnahmeprüfung haben bestanden,
-a)
-Schüler und Schülerinnen der zweiten Klasse der Bezirksschule, der
-dritten Klasse des progymnasialen Zuges der Bezirksschule oder der
-dritten Klasse des Gymnasiums, wenn sie in der Prüfung (fünf Teilnoten) und im Globalurteil zusammen mindestens 24 Punkte erreichen
-oder, sofern ein Globalurteil nicht beigebracht werden kann (§ 12
-Abs. 3), 20 Punkte.
-b)
-Alle übrigen Kandidaten und Kandidatinnen, wenn sie in der Prüfung (fünf Teilnoten) und im Globalurteil zusammen mindestens 25
+a)*
+Schüler und Schülerinnen der Sekundarschule E, wenn sie in der Prüfung (vier Teilnoten) und im Globalurteil zusammen mindestens 17
 Punkte erreichen oder, sofern ein Globalurteil nicht beigebracht
-werden kann (§ 12 Abs. 3), 21 Punkte.
+werden kann (§ 12 Abs. 3), 16 Punkte.
+b)* …
 2
 Die ergänzenden Anforderungen für die Sonderklasse von sportlich oder
 musisch besonders begabten Schüler und Schülerinnen werden von der
 Schulleitung geregelt.*
+3
+
+414.441.5
 § 18* Zuständige Instanzen
 1
-Bei Aufnahme aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung entscheidet die Prüfungskonferenz, bei Aufnahmeverfahren ohne
-Prüfung die Schulleitung.
+Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.*
 2
 Über die Aufnahme in die Sonderklasse entscheidet die Schulleitung.
 § 19* Form der Aufnahme
@@ -210,7 +192,7 @@ Die Aufnahme in die Maturitätsschule erfolgt definitiv.*
 …*
 § 20*
 
-Wechsel des Maturitätsprofils, des Schwerpunktfaches und der Ergänzungsfächer
+Wechsel des Maturitätsprofils, des Schwerpunktfachs und des Ergänzungsfachs*
 1
 Die Schulleitung kann auf Ende des 1. Semesters des 1. Jahres auf schriftliches Gesuch hin einen Profilwechsel bewilligen. Der Gesuchsteller bzw. die
 Gesuchstellerin verpflichtet sich zur Nacharbeit.
@@ -220,14 +202,9 @@ auch zu einem späteren Zeitpunkt einen Wechsel des Schwerpunktfaches
 bewilligen. Der Gesuchsteller oder die Gesuchstellerin verpflichtet sich zur
 Nacharbeit im neuen Schwerpunktfach.
 3
-Ergänzungsfächer können nur im Falle einer Repetition neu gewählt werden.
-
-4
-
-414.441.5
+Das Ergänzungsfach kann nur im Falle einer Repetition neu gewählt werden.*
 
 3. Zeugnisse, Promotion und Entlassung
-
 § 21
 Aufgabe der Zeugnisse; Form der Noten
 1
@@ -254,6 +231,10 @@ erteilt.
 Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsgangs am
 Ende jeden Semesters, im dritten, vierten und fünften Jahr am Ende des
 Schuljahrs erteilt.
+
+4
+
+414.441.5
 § 23
 Zwischenberichte während des Semesters
 1
@@ -274,17 +255,12 @@ Für die Zeugnisnoten und Zwischenberichte können grössere und kleinere Arbeit
 2
 Werden Semesterzeugnisse erteilt, so sind mindestens so viele Bewertungen (Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die
 Hälfte der Bewertungen hat sich auf Klausuren zu stützen.
-
-5
-
-414.441.5
+3
 Werden Jahreszeugnisse erteilt, so sind mindestens zwei Bewertungen
 mehr vorzunehmen, als das Fach Wochenstunden zählt. Die minimale Zahl
 der Klausuren entspricht dabei der Anzahl Wochenstunden des entsprechenden Faches.
 4
 Noten für Leistungen, die nach der Notenabgabe am Ende des ersten Semesters eines Schuljahres erteilt werden, zählen für die nächste Zeugnisperiode.
-3
-
 § 25
 Gruppenarbeiten
 1
@@ -294,6 +270,10 @@ für eine Gruppenarbeit Noten zu erteilen, so müssen die Beurteilungskriterien 
 Nachprüfungen
 1
 Verpasste Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen müssen in der von der Lehrkraft gewählten Form nachgeholt werden. Für eine versäumte Nachprüfung wird die Note 1 gesetzt. Nachprüfungen dürfen nicht zu einer Bevorzugung führen.
+
+5
+
+414.441.5
 § 27
 Promotionsfächer
 1
@@ -334,19 +314,10 @@ Für Schüler oder Schülerinnen ohne Französischkenntnisse trifft der Rektor o
 3
 Im Schwerpunktfach Musik setzt sich die Zeugnisnote aus den Leistungen
 im Klassenunterricht und dem Instrumentalunterricht zusammen. Einzelheiten regelt die Schulleitung.*
-
-1)
-
-6
-
-Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-
-414.441.5
+4
 In begründeten Fällen kann die Schulleitung Schüler bzw. Schülerinnen
 von Promotionsfächern dispensieren. Die geltenden Bestimmungen der
 Maturitäts-Anerkennungsverordnung MAV werden vorbehalten.*
-4
-
 § 28
 Promotionstermine
 1
@@ -368,6 +339,14 @@ c)
 3. Jahr: Ende des Schuljahrs;
 d)
 4. Jahr: Ende des Schuljahrs.
+
+1)
+
+6
+
+Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+
+414.441.5
 § 29
 Promotionsbedingungen
 1
@@ -404,9 +383,6 @@ oder Schülerinnen die Promotionsbedingungen erfüllen, andernfalls müssen sie 
 1
 Am Ende des zweiten, des dritten und des vierten Schuljahrs müssen die
 Schüler oder Schülerinnen die Promotionsbedingungen erfüllen, andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.
-7
-
-414.441.5
 § 33
 Repetenten und Repetentinnen
 1
@@ -425,6 +401,10 @@ Härtefälle
 1
 Die Klassenkonferenz kann in Härtefällen zugunsten des Schülers oder
 der Schülerin von den Regelungen in den §§ 29 - 33 abweichen.
+
+7
+
+414.441.5
 § 35
 Besuch von Freifächern
 1
@@ -456,44 +436,48 @@ Die Rückkehr muss mindestens ein Jahr vor der Maturität erfolgen.
 4
 Liegen besonders gute schulische Leistungen vor, so kann die Klassenkonferenz von den Bestimmungen des Absatzes 2 abweichen.
 
-8
-
-414.441.5
-
 4. Übergangs- und Schlussbestimmungen
-
 § 39
 Inkraftsetzung
 1
 Dieses Reglement tritt auf den 1. August 1998 in Kraft. Es gilt für alle
-Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn vom
-30. Juni 19971) beginnen.
+Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn
+vom 30. Juni 19971) beginnen.
 § 39bis* Schlussbestimmungen der Teilrevision vom 31. Mai 2006; Inkrafttreten und Befristung
 1
 Die Änderungen treten am 1. August 2006 in Kraft. Vorbehalten bleibt
 das Inkrafttreten der Änderung der Verordnung über die Maturitätsschulen des Kantons Solothurn2) und das Inkrafttreten der Änderung der Verordnung über die Erteilung der Maturität an den Maturitätsschulen des
 Kantons Solothurn (Maturitätsverordnung)3).
+1)
+2)
+3)
+
+8
+
+BGS 414.114.
+BGS 414.114.
+BGS 414.471.11.
+
+414.441.5
+Die §§ 11 Absatz 3, 17 Absatz 2, 18 Absatz 2, 22 bis treten am 31. Juli 2013
+ausser Kraft, die §§ 22bis, 23bis, 28bis, 32bis, 33 Absatz 4 und 39 bis am 31. Juli
+2018.*
 2
-Die §§ 11 Absatz 3, 14 Ziffer 4, 17 Absatz 2, 18 Absatz 2, 22bis, 23bis, 28bis,
-32bis, 33 Absatz 4 und 39bis treten am 31. Juli 2013 ausser Kraft.
+
+§ 39ter* Übergangsbestimmung
+1
+Für Schüler und Schülerinnen des Untergymnasiums und der Bezirksschule
+gilt im Schuljahr 2012/2013 noch das bisherige Recht.
 § 40*
 
 …
 
 Publiziert im Amtsblatt vom 11. April 1998.
 
-1)
-2)
-3)
-
-BGS 414.114.
-BGS 414.114.
-BGS 414.471.11.
-
 9
 
 414.441.5
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 06.04.2000
 06.04.2000
@@ -527,77 +511,125 @@ Beschluss
 31.05.2006
 13.03.2007
 13.03.2007
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+
+Inkrafttreten
+01.08.2000
+01.08.2000
+01.08.2000
+01.08.2002
+01.08.2002
+01.08.2002
+01.08.2002
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2003
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2007
+01.08.2007
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+
+Element
+§ 19
+§ 27 Abs. 1
+§ 27 Abs. 2
+§2
+§3
+§ 12 Abs. 2
+§ 27 Abs. 3
+Erlasstitel
+§ 6 Abs. 1
+§7
+§ 9 Abs. 3
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 20
+§ 27 Abs. 4
+§ 29 Abs. 1, b)
+§ 33 Abs. 3
+§ 37
+§ 40
+§ 11 Abs. 3
+§ 14 Abs. 1, d)
+§ 17 Abs. 2
+§ 18
+§ 22bis
+§ 23bis
+§ 28bis
+§ 32bis
+§ 33 Abs. 4
+§ 39bis
+§ 14 Abs. 1, a)
+§ 14 Abs. 1, b)
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 12 Abs. 1
+§ 13
+§ 14
+
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+
+§ 14 Abs. 1
+§ 14 Abs. 1, a)
+§ 14 Abs. 1, b)
+§ 14 Abs. 1, c)
+§ 14 Abs. 1, d)
+§ 15
 
 10
 
-Inkrafttreten
-01.08.2000
-01.08.2000
-01.08.2000
-01.08.2002
-01.08.2002
-01.08.2002
-01.08.2002
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2003
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2007
-01.08.2007
-
-Element
-§ 19
-§ 27 Abs. 1
-§ 27 Abs. 2
-§2
-§3
-§ 12 Abs. 2
-§ 27 Abs. 3
-Erlasstitel
-§ 6 Abs. 1
-§7
-§ 9 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 20
-§ 27 Abs. 4
-§ 29 Abs. 1, b)
-§ 33 Abs. 3
-§ 37
-§ 40
-§ 11 Abs. 3
-§ 14 Abs. 1, d)
-§ 17 Abs. 2
-§ 18
-§ 22bis
-§ 23bis
-§ 28bis
-§ 32bis
-§ 33 Abs. 4
-§ 39bis
-§ 14 Abs. 1, a)
-§ 14 Abs. 1, b)
-
 Änderung
 totalrevidiert
 geändert
@@ -631,138 +663,383 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
 
 GS Fundstelle
--
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
 
 414.441.5
-Änderungstabelle - Nach Artikel
+Beschluss
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+
+Element
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17 Abs. 1, a)
+§ 17 Abs. 1, b)
+§ 18 Abs. 1
+§ 20
+
+21.05.2012
+21.05.2012
+21.05.2012
+
+01.08.2012
+01.08.2012
+01.08.2012
+
+§ 20 Abs. 3
+§ 39bis Abs. 2
+§ 39ter
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+
+11
+
+414.441.5
+* Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 §2
 §3
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
 § 6 Abs. 1
 §7
 § 9 Abs. 3
+§ 11 Abs. 1
+§ 11 Abs. 2
 § 11 Abs. 3
+§ 11 Abs. 3
+§ 12 Abs. 1
 § 12 Abs. 2
-§ 14 Abs. 1, a)
-§ 14 Abs. 1, b)
-§ 14 Abs. 1, d)
-§ 17 Abs. 2
-§ 18
-§ 19
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 20
-§ 22bis
-§ 23bis
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 27 Abs. 3
-§ 27 Abs. 4
-§ 28bis
-§ 29 Abs. 1, b)
-§ 32bis
-§ 33 Abs. 3
-§ 33 Abs. 4
-§ 37
-§ 39bis
-§ 40
+§ 13
+§ 14
 
 Beschluss
 30.07.2003
 10.12.2001
 10.12.2001
+21.05.2012
+21.05.2012
+30.07.2003
+21.05.2012
 30.07.2003
 30.07.2003
-30.07.2003
+21.05.2012
+21.05.2012
 31.05.2006
+21.05.2012
+21.05.2012
 10.12.2001
-13.03.2007
-13.03.2007
-31.05.2006
-31.05.2006
-31.05.2006
-06.04.2000
-30.07.2003
-30.07.2003
-30.07.2003
-30.07.2003
-31.05.2006
-31.05.2006
-06.04.2000
-06.04.2000
-10.12.2001
-30.07.2003
-31.05.2006
-30.07.2003
-31.05.2006
-30.07.2003
-31.05.2006
-30.07.2003
-31.05.2006
-30.07.2003
+21.05.2012
+21.05.2012
 
 Inkrafttreten
 01.08.2003
 01.08.2002
 01.08.2002
+01.08.2012
+01.08.2012
+01.08.2003
+01.08.2012
 01.08.2003
 01.08.2003
-01.08.2003
+01.08.2012
+01.08.2012
 01.08.2006
+01.08.2012
+01.08.2012
 01.08.2002
+01.08.2012
+01.08.2012
+
+§ 14 Abs. 1
+§ 14 Abs. 1, a)
+§ 14 Abs. 1, a)
+§ 14 Abs. 1, b)
+§ 14 Abs. 1, b)
+§ 14 Abs. 1, c)
+§ 14 Abs. 1, d)
+§ 14 Abs. 1, d)
+§ 15
+
+21.05.2012
+13.03.2007
+21.05.2012
+13.03.2007
+21.05.2012
+21.05.2012
+31.05.2006
+21.05.2012
+21.05.2012
+
+01.08.2012
 01.08.2007
+01.08.2012
 01.08.2007
+01.08.2012
+01.08.2012
+01.08.2006
+01.08.2012
+01.08.2012
+
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17 Abs. 1, a)
+§ 17 Abs. 1, b)
+§ 17 Abs. 2
+§ 18
+§ 18 Abs. 1
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 20
+§ 20
+
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+21.05.2012
+31.05.2006
+31.05.2006
+21.05.2012
+06.04.2000
+30.07.2003
+30.07.2003
+30.07.2003
+30.07.2003
+21.05.2012
+
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
 01.08.2006
 01.08.2006
-01.08.2006
+01.08.2012
 01.08.2000
 01.08.2003
 01.08.2003
 01.08.2003
 01.08.2003
+01.08.2012
+
+§ 20 Abs. 3
+§ 22bis
+§ 23bis
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
+
+21.05.2012
+31.05.2006
+31.05.2006
+06.04.2000
+06.04.2000
+10.12.2001
+
+01.08.2012
 01.08.2006
 01.08.2006
 01.08.2000
 01.08.2000
 01.08.2002
-01.08.2003
-01.08.2006
-01.08.2003
-01.08.2006
-01.08.2003
-01.08.2006
-01.08.2003
-01.08.2006
-01.08.2003
+
+12
 
 Änderung
 geändert
 aufgehoben
 totalrevidiert
 geändert
+eingefügt
+geändert
+geändert
 totalrevidiert
+geändert
+geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 geändert
 aufgehoben
 aufgehoben
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+
+GS Fundstelle
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+-
+
+414.441.5
+Element
+§ 27 Abs. 4
+§ 28bis
+§ 29 Abs. 1, b)
+§ 32bis
+§ 33 Abs. 3
+§ 33 Abs. 4
+§ 37
+§ 39bis
+§ 39bis Abs. 2
+§ 39ter
+§ 40
+
+Beschluss
+30.07.2003
+31.05.2006
+30.07.2003
+31.05.2006
+30.07.2003
+31.05.2006
+30.07.2003
+31.05.2006
+21.05.2012
+21.05.2012
+30.07.2003
+
+Inkrafttreten
+01.08.2003
+01.08.2006
+01.08.2003
+01.08.2006
+01.08.2003
+01.08.2006
+01.08.2003
+01.08.2006
+01.08.2012
+01.08.2012
+01.08.2003
+
+Änderung
 eingefügt
 eingefügt
 geändert
@@ -770,10 +1047,14 @@ eingefügt
 geändert
 eingefügt
 totalrevidiert
+eingefügt
+geändert
 eingefügt
 aufgehoben
 
 GS Fundstelle
+GS 2012, 33
+GS 2012, 33
 -
 
-11
+13
