@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/3847/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/3992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Volksschulgesetz
 
-Vom 05.05.1970 (Stand 01.08.2011)
+Vom 05.05.1970 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -61,18 +61,24 @@ beschliesst:
 
 <sup>4</sup> Die Frühlingsferien dauern mindestens zwei Wochen. Sie müssen ganz im April liegen.\*
 
-###### § 7\* Bildungsplan 1. Allgemein G §§ 9, 79, 79<sup>ter</sup>
+###### § 7\* Bildungsplan\*
 
-<sup>1</sup> Der Regierungsrat erlässt die Bildungspläne (Rahmenlehrpläne) des Kindergartens und der Volksschule. Das Departement erlässt die Standardbildungspläne (Lehrpläne) für die einzelnen Schularten, Schulstufen und Unterrichtszweige.
+<sup>1</sup> Die Bildungspläne enthalten den Bildungsauftrag und die Bildungsziele der Schularten und Schulstufen.\*
 
-###### § 8 2. Inhalt
+###### § 8 Standardbildungsplan\*
 
-<sup>1</sup> Die Bildungspläne enthalten:
+<sup>1</sup> Das Departement erlässt für die einzelnen Schulstufen und Anforderungsniveaus Standardbildungspläne (Lehrpläne).\*
 
-- a) den Bildungsauftrag der Schulart, der Stufen und Fächer;
-- b) das minimale Pensum der Lehrstoffe für das einzelne Schuljahr oder für eine Stufe (erste bis dritte Klasse, vierte bis sechste Klasse, siebentes bis neuntes Schuljahr), dazu Hinweise für eine geeignete Organisation der Lehrstoffe in mehrklassigen Schulen;
-- c) Stundenpensum und Unterrichtsdauer sowie Richtlinien für die Belastung der Schüler;
-- d) die wöchentliche Verteilung der Unterrichtsstunden.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+
+<sup>2</sup> Die Standardbildungspläne enthalten:\*
+
+- a) die Bildungsstandards;
+- b) das minimale Pensum der Lehrstoffe für die Bildungsstufen 1.–4. Schuljahr, 5.–8. Schuljahr und 9.–11. Schuljahr;
+- c) die Lektionentafel und die Unterrichtsdauer sowie Richtlinien für die Belastung der Schüler.
 
 ###### § 9 3. Koordination
 
@@ -94,17 +100,17 @@ beschliesst:
 
 ###### § 13<sup>bis</sup>\* Fachliche Leistungsvereinbarung G § 5<sup>bis</sup> 1. Inhalt und Dauer
 
-<sup>1</sup> Die fachliche Leistungsvereinbarung umschreibt das gesamte Volksschul- und Kindergartenangebot der Schulgemeinde, die zu erbringenden Leistungen, die damit verbundenen finanziellen Mittel (Pensenbewilligung), die Verantwortlichkeiten sowie die Mitwirkungs- und Kontrollrechte der Trägerschaft.
+<sup>1</sup> Die fachliche Leistungsvereinbarung umschreibt das gesamte Volksschulangebot der Schulgemeinde, die zu erbringenden Leistungen, die damit verbundenen finanziellen Mittel (Pensenbewilligung), die Verantwortlichkeiten sowie die Mitwirkungs- und Kontrollrechte der Trägerschaft.\*
 
 <sup>2</sup> Die fachliche Leistungsvereinbarung kann für maximal drei Jahre abgeschlossen werden.
 
-<sup>3</sup> Das kantonale Volksschul- und Kindergartenangebot richtet sich nach den Bildungsplänen und beinhaltet:
+<sup>3</sup> Das kantonale Volksschulangebot richtet sich nach den Bildungsplänen und beinhaltet:\*
 
 - a) das obligatorische Bildungsangebot (Pflichtbereich);
 - a<sup>bis</sup>)\* das Angebot der speziellen Förderung gemäss § 36 des Volksschulgesetzes vom 14. September 1969[^2];
 - b)\* das fakultative Bildungsangebot (Wahlpflichtbereich).
 
-<sup>4</sup> Das kommunale Volksschul- und Kindergartenangebot richtet sich nach den speziellen Bedürfnissen der Schulgemeinde und beinhaltet:
+<sup>4</sup> Das kommunale Volksschulangebot richtet sich nach den speziellen Bedürfnissen der Schulgemeinde und beinhaltet:\*
 
 - a)\* …
 - b)\* …
@@ -127,11 +133,11 @@ beschliesst:
 
 ###### § 13<sup>quater</sup>\* Externe Schulevaluation
 
-<sup>1</sup> Das Amt für Volksschule und Kindergarten schliesst namens des Departementes mit einer externen Fachstelle eine Leistungsvereinbarung zur Evaluation der Volksschulen ab.
+<sup>1</sup> Das Volksschulamt schliesst namens des Departementes mit einer externen Fachstelle eine Leistungsvereinbarung zur Evaluation der Volksschulen ab.\*
 
 <sup>2</sup> Es bestimmt jährlich die zu evaluierenden Schulen.
 
-<sup>3</sup> Eine Schule wird in der Regel alle vier bis sechs Jahre evaluiert. Das Amt für Volksschule und Kindergarten kann auf Antrag der kommunalen Aufsichtsbehörde oder von sich aus eine zusätzliche Schulevaluation innerhalb dieser Zeit anordnen.
+<sup>3</sup> Eine Schule wird in der Regel alle vier bis sechs Jahre evaluiert. Das Volksschulamt kann auf Antrag der kommunalen Aufsichtsbehörde oder von sich aus eine zusätzliche Schulevaluation innerhalb dieser Zeit anordnen.\*
 
 <sup>4</sup> Es kann eine vertiefte Evaluation eines Entwicklungsschwerpunktes anordnen.
 
@@ -207,6 +213,42 @@ beschliesst:
 
 <sup>1</sup> Die generellen Projekte sind vor der Beschlussfassung durch die Schulgemeinden der kantonalen Aufsichtsbehörde zu unterbreiten.
 
+###### § 16<sup>bis</sup>\* Schulpsychologischer Dienst 1. Organisation
+
+<sup>1</sup> Der Schulpsychologische Dienst (SPD) ist eine Fachstelle des Volksschulamts.
+
+<sup>2</sup> Es werden ständige Regionalstellen in Breitenbach, Olten und Solothurn geführt. Nach Bedarf kann das Departement weitere Ambulatorien einrichten.
+
+<sup>3</sup> Der SPD erfüllt seine Aufgaben fachlich unabhängig. Er arbeitet nach den ethischen und fachlichen Richtlinien der Föderation der Schweizer Psychologinnen und Psychologen (FSP).
+
+###### § 16<sup>ter</sup>\* 2. Zielgruppen
+
+<sup>1</sup> Der SPD ist hauptsächlich für Volksschüler, aber auch für Mittel- und Berufsschüler in der beruflichen Grundbildung bei Lern- und Leistungsbesonderheiten sowie bei psychischen oder psychosozialen Schwierigkeiten, die sich im schulischen Umfeld manifestieren oder sich darauf auswirken, tätig.
+
+<sup>2</sup> Er begutachtet Kinder ab Geburt bezüglich sonderpädagogischen Massnahmen; er zieht zur Abklärung wenn nötig andere Fachstellen bei[^5].
+
+<sup>3</sup> Er kann für die psychologische Intervention und erste Hilfestellungen nach traumatisierenden Ereignissen auch auf der Sekundarstufe II beigezogen werden.
+
+<sup>4</sup> Er berät Schüler, Lehrer, Eltern, Ärzte und weitere Bezugspersonen sowie Institutionen und Behörden.
+
+###### § 16<sup>quater</sup>\* 3. Leistungen
+
+<sup>1</sup> Der SPD übernimmt Aufträge, die Fragestellungen im Zusammenhang mit einem bestimmten Kind umfassen, und solche, die gruppenbezogene psychologische Tätigkeiten erfordern.
+
+<sup>2</sup> Er entwickelt auf das Umfeld des Kindes bezogene Aktivitäten, leistet präventive Aufklärungsarbeit, berät Instanzen der Schule und Behörden in Konflikt- und Krisensituationen sowie in lern- und entwicklungspsychologischen Fragen.
+
+###### § 16<sup>quinquies</sup>\* 4. Angestrebte Wirkung
+
+<sup>1</sup> Der SPD richtet seine Dienstleistungen im Wesentlichen auf folgende Wirkungen aus:
+
+- a) Die altersgemässe Entwicklung und Leistungsfähigkeit der Kinder und Schüler werden optimiert;
+- b) schulische, psychische und psychosoziale Schwierigkeiten werden verhindert, behoben oder gemildert;
+- c) Lehrer, Eltern und weitere Bezugspersonen sowie Institutionen und Behörden werden befähigt, die Entwicklung des Kindes oder Schülers positiv zu fördern und in Konflikt- und Krisensituationen fachlich angemessen zu handeln.
+
+###### § 16<sup>sexies</sup>\* 5. Kosten
+
+<sup>1</sup> Der Kanton trägt die Kosten des SPD.
+
 ###### § 17 Staatsbeiträge an Musikunterricht 1. Voraussetzungen G § 17
 
 <sup>1</sup> Staatsbeiträge an die Besoldungen für den Musikunterricht werden unter folgenden Voraussetzungen gewährt:
@@ -224,105 +266,101 @@ beschliesst:
 
 ###### § 19<sup>bis</sup>\* …
 
-###### § 19<sup>ter</sup>\* Eintritt in den Kindergarten\*
-
-<sup>1</sup> Die Aufnahme in den Kindergarten erfolgt nicht früher als zwei Jahre vor Eintritt in die Schulpflicht.
+###### § 19<sup>ter</sup>\* …\*
 
 ###### § 19<sup>quater</sup>\* …
 
-###### § 19<sup>quinquies</sup>\* Unterrichtszeiten am Kindergarten
-
-<sup>1</sup> Der Kindergartenbesuch in Klassen mit 16–24 Kindern dauert
-
-- a) im ersten Kindergartenjahr mindestens: drei Vormittage zu 3 ¼ Stunden und einen Nachmittag zu 1 ½ Stunden, total 11 ¼ Stunden;
-- b) im zweiten Kindergartenjahr: fünf Vormittage zu 3 ¼ Stunden und einen Nachmittag zu 1 ½ Stunden, total 17 ¾ Stunden.
-
-<sup>2</sup> Der Kindergartenbesuch in Klassen mit 7–15 Kindern dauert
-
-- a) im ersten Kindergartenjahr mindestens: drei Vormittage zu 3¼ Stunden, total 9¾ Stunden;
-- b) im zweiten Kindergartenjahr: fünf Vormittage zu 3¼ Stunden, total 16¼ Stunden.
+###### § 19<sup>quinquies</sup>\* …
 
 ###### § 19<sup>sexies</sup>\* …
 
-###### § 19<sup>septies</sup>\* Altersgemischte Abteilungen
+###### § 19<sup>septies</sup>\* …
 
-<sup>1</sup> Der Unterricht an Kindergärten ist grundsätzlich in altersgemischten Abteilungen zu erteilen.
-
-###### § 20 Staatsbeiträge an Kindergärten\*
-
-<sup>1</sup> Der Kanton leistet Beiträge für das Kindergartenangebot nach § 19<sup>quinquies</sup>. Der Schulträger kann die Pensen der Kinder auf eigene Kosten im ersten Kindergartenjahr bis höchstens 15¼ Stunden und für Kinder im zweiten Kindergartenjahr bis höchstens 19¼ Stunden erhöhen.\*
-
-<sup>1<sup>bis</sup></sup> An die beitragsberechtigten Kosten wird ein Staatsbeitrag nach der Klassifikation für die Lehrerbesoldungen ausgerichtet.\*
-
-<sup>2</sup> Für private Kindergärten, deren finanzielle Verhältnisse von denjenigen der Sitzgemeinde sehr verschieden sind, trifft der Regierungsrat eine Sonderregelung.
-
-<sup>3</sup> Private Kindergärten haben dem Departement für Bildung und Kultur[^5] ihre Jahresrechnung zu unterbreiten, sofern sie Anspruch auf Subventionerheben.
+###### § 20\* …\*
 
 ###### § 20<sup>bis</sup>\* …
 
 ###### § 20<sup>ter</sup>\* …
 
-###### § 20<sup>quater</sup>\* Aussergewöhnliche Fälle
-
-<sup>1</sup> Die kantonale Aufsichtsbehörde kann namens des Departements in besonderen Fällen eine abweichende Regelung treffen.
+###### § 20<sup>quater</sup>\* …
 
 # 2. Schüler
 
-###### § 21\* Schulpflicht Einschreibung G § 19
+###### § 21\* Einschreiben zur Einschulung\*
 
 <sup>1</sup> Spätestens 2 Monate vor Beginn des administrativen Schuljahres sind die Eltern der schulpflichtig werdenden Kinder vom Schulleiter zur Einschreibung einzuladen.
 
-###### § 22\* 2. Feststellung der Schulreife und Einschulung
+###### § 22\* …
 
-<sup>1</sup> Kinder, deren Schulreife nicht mit Sicherheit festzustellen ist, sind probeweise aufzunehmen. Spätestens vor Weihnachten entscheidet die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams, ob das Kind definitiv aufgenommen werden kann oder in die Einführungsklasse versetzt werden muss. Ausnahmen von dieser Regelung bleiben vorbehalten.
+###### § 23\* …
 
-###### § 23\* Aufnahme in die Kleinklasse oder Sonderschule Grundsatz G § 20
+###### § 24\* …
 
-<sup>1</sup> Die Aufnahme von Kindern in die Kleinklasse oder Sonderschule muss von der kommunalen Aufsichtsbehörde geprüft werden auf Wunsch der Eltern oder der Kindergärtnerin oder auf Antrag des Lehrers oder der zuständigen Fachperson der kantonalen Aufsichtsbehörde nach Rücksprache mit den Eltern.
+###### § 25 Ende der Schulpflicht\*
 
-<sup>2</sup> Zeigt sich im Verlaufe der Schulzeit, dass ein Kind nicht oder nicht mehr in die Kleinklasse oder Sonderschule gehört, hat der Schulleiter auf Antrag des Lehrers, der zuständigen Fachperson der kantonalen Aufsichtsbehörde oder der Eltern dessen geistige Leistungsfähigkeit und den Entwicklungsstand abklären zu lassen.
+<sup>1</sup> …\*
 
-###### § 24\* 2. Verfahren
+<sup>2</sup> In Fällen, in denen sich das Jahr des tatsächlichen Schuleintritts nicht ermitteln lässt oder ein Schüler erst im Verlaufe des schulpflichtigen Alters aus einem andern Land mit kürzerer Dauer der Schulpflicht in eine solothurnische Schule eintritt, endet in der Regel die Schulpflicht mit dem Schulschluss desjenigen Jahres, in dem der Schüler bis am 31. Juli das 15. Altersjahr vollendet.\*
 
-<sup>1</sup> Die kantonale Aufsichtsbehörde regelt das Einschulungsverfahren.
+###### § 26 Absenz\*
 
-<sup>2</sup> …\*
-
-###### § 25 Dauer der Schulpflicht G § 21
-
-<sup>1</sup> Die neunjährige Schulpflicht beginnt mit dem Schuleintritt des Kindes.
-
-<sup>2</sup> In Fällen, in denen sich das Jahr des tatsächlichen Schuleintritts nicht ermitteln lässt oder ein Schüler erst im Verlaufe des schulpflichtigen Alters aus einem andern Kanton oder Land mit kürzerer Dauer der Schulpflicht in eine solothurnische Schule eintritt, endigt in der Regel die Schulpflicht mit dem Schulschluss desjenigen Jahres, in dem der Schüler das 15. Altersjahr bis 30. April vollendet hat.\*
-
-###### § 26 Begründete Schulversäumnisse 1. Begriff der Absenz G § 22
-
-<sup>1</sup> Als eine Absenz zählt der während eines Halbtages versäumte Unterricht.
+<sup>1</sup> Als Absenz zählt der während eines Halbtages versäumte Unterricht.\*
 
 <sup>2</sup> Verlässt ein Schüler mit Einwilligung des Lehrers oder Schulleiters den Unterricht vorzeitig, zählt der Halbtag nicht als Absenz.\*
 
 <sup>3</sup> Wird ein Schulausschluss verfügt, so gilt die Abwesenheit vom Unterricht als entschuldigte Absenz.\*
 
-###### § 27 2. Entschuldigung
+###### § 26<sup>bis</sup>\* Absenzgründe
 
-<sup>1</sup> Bei nicht voraussehbaren Schulversäumnissen haben die Schüler eine schriftliche, von den Eltern unterzeichnete Entschuldigung beizubringen.
+<sup>1</sup> Als zureichende Absenzgründe gelten insbesondere:
 
-###### § 28 3. Begründung
+- a) Krankheit und Unfall, sofern der Schulbesuch dadurch nicht möglich ist;
+- b) ansteckende Krankheiten im persönlichen Umfeld der Schüler;
+- c) aussergewöhnliche Anlässe oder Ereignisse im persönlichen Umfeld der Schüler;
+- d) hohe Feiertage oder besondere Anlässe religiöser oder konfessioneller Art;
+- e) Vorbereitung und aktive Teilnahme an bedeutenden kulturellen und sportlichen Anlässen;
+- f) aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen;
+- g) Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung;
+- h) Bezug von Jokertagen.
 
-<sup>1</sup> Ob eine Absenz begründet oder unbegründet ist, entscheidet der Lehrer.
+###### § 26<sup>ter</sup>\* Unbegründete Absenzen
 
-<sup>2</sup> Als wichtige Gründe im Sinne des Gesetzes gelten unter anderem die folgenden:
+<sup>1</sup> Als unbegründet gelten Absenzen, für welche keine Dispensation oder kein zureichender Grund vorliegt.
 
-- a) Krankheit;
-- b)\* schwere Erkrankung der Eltern;
-- c) Todesfall in der Familie;
-- d) schlechte Wegverhältnisse infolge ungünstiger Witterung bei grosser Entfernung vom Schulort.
+###### § 27 Dispensation bei voraussehbarer Absenz\*
 
-###### § 28<sup>bis</sup>\* 3<sup>bis</sup>. Einreichung von Gesuchen
+<sup>1</sup> Die Eltern ersuchen für eine voraussehbare Absenz (ausser bei Jokertagen) rechtzeitig um Dispensation.\*
 
-<sup>1</sup> Gesuche für die Bewilligung von Schulversäumnissen sind möglichst frühzeitig einzureichen:
+<sup>2</sup> Ihr Gesuch richten sie\*
 
-- a) Für bis zu vier aufeinander folgende Halbtage mündlich oder schriftlich dem Lehrer,
-- b)\* für längere Versäumnisse schriftlich dem Schulleiter. Dieser entscheidet für eine Dauer bis zwei Wochen; für eine längere Dauer leitet er das Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde weiter.
+- a) mündlich oder schriftlich an den Klassenlehrer für eine Absenz von bis zu vier aufeinander folgenden Halbtagen;
+- b) schriftlich an den Schulleiter für eine längere Absenz oder für die Dispensation von einzelnen Fächern.
+
+<sup>3</sup> Der Klassenlehrer beziehungsweise der Schulleiter entscheidet über das Gesuch. Er berücksichtigt dabei die persönlichen, familiären und schulischen Verhältnisse.\*
+
+<sup>4</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.\*
+
+###### § 27<sup>bis</sup>\* Abmeldung bei voraussehbarer längerer Absenz
+
+<sup>1</sup> Dauert eine voraussehbare Absenz vom gesamten Unterricht länger als zwölf Kalenderwochen, melden die Eltern den Schüler von der Schule ab.
+
+###### § 27<sup>ter</sup>\* Meldung bei nicht voraussehbarer Absenz
+
+<sup>1</sup> Die Schule muss unverzüglich benachrichtigt werden, wenn ein Schüler aus nicht voraussehbaren Gründen dem Unterricht ganz oder teilweise fernbleibt.
+
+###### § 28 Jokertage\*
+
+<sup>1</sup> Die Schüler können dem Unterricht während zweier Tage pro Schuljahr ohne Angabe von Gründen fernbleiben (Jokertage).\*
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Die Eltern teilen den Bezug von Jokertagen vorgängig mit.\*
+
+<sup>4</sup> Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag der Unterricht nur während eines halben Tages stattfindet. Nicht bezogene Jokertage verfallen.\*
+
+<sup>5</sup> Die kommunale Aufsichtsbehörde kann bestimmen, ob bei besonderen Schulanlässen wie Besuchs- oder Sporttagen keine Jokertage bezogen werden können.\*
+
+###### § 28<sup>bis</sup>\* …
 
 ###### § 29 4. Lokale schulfreie Tage und Werktags-Gottesdienst
 
@@ -330,11 +368,7 @@ beschliesst:
 
 <sup>2</sup> Die kommunale Aufsichtsbehörde trifft für lokale schulfreie Tage gemäss GAV die entsprechenden Massnahmen im Einvernehmen mit der kantonalen Aufsichtsbehörde.\*
 
-###### § 30 5. Befreiung von Schulbesuch aus besonderen Gründen
-
-<sup>1</sup> …\*
-
-<sup>2</sup> Schüler sind vom Schulleiter auf Begehren der Eltern für religiöse Feiertage vom Unterricht zu dispensieren.\*
+###### § 30\* …
 
 ###### § 31\* …
 
@@ -372,7 +406,7 @@ beschliesst:
 <sup>2</sup> Sie setzt sich zusammen aus:
 
 - a) den Schulleitern der Sek-P-Standorte; die beiden Kantonsschulen sind durch je zwei Personen vertreten;
-- b) einem Vertreter des Amtes für Volksschule und Kindergarten;
+- b)\* einem Vertreter des Volksschulamtes;
 - c) einem Vertreter des Amtes für Berufsbildung, Mittel- und Hochschulen.
 
 <sup>3</sup> Das Departement bestimmt den Präsidenten und regelt die Einzelheiten des Geschäftsverkehrs.
@@ -407,11 +441,7 @@ beschliesst:
 
 <sup>1</sup> Gesuche um Dispensation sind vor Ende des achten Schuljahres dem Schulleiter zuhanden der kantonalen Aufsichtsbehörde einzureichen.
 
-###### § 49 Kleinklassen G § 36
-
-<sup>1</sup> Die Kleinklassen dienen der Schulung geistig leicht behinderter oder sonstwie einer besonderen Förderung bedürftiger bildungsfähiger Kinder.
-
-<sup>2</sup> Die Kleinklassen sind in der Regel als mindestens zweiteilige Schule mit Unter- und Oberstufe (erste bis vierte und fünfte bis neunte Klasse) zu führen.
+###### § 49\* …
 
 ###### § 50\* …
 
@@ -929,6 +959,58 @@ GS 85, 46
 | 03.05.2011 | 01.08.2011 | § 97 | aufgehoben | GS 2011, 13 |
 | 03.05.2011 | 01.08.2011 | § 97<sup>ter</sup> | eingefügt | GS 2011, 13 |
 | 03.05.2011 | 01.08.2011 | § 99 | aufgehoben | GS 2011, 13 |
+| 29.11.2011 | 01.08.2012 | § 7 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 7 Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 1, a) | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 1, b) | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 1, c) | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 1, d) | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 2 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 13<sup>bis</sup> Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 13<sup>bis</sup> Abs. 3 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 13<sup>bis</sup> Abs. 4 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 13<sup>quater</sup> Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 13<sup>quater</sup> Abs. 3 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 16<sup>bis</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 16<sup>ter</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 16<sup>quater</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 16<sup>quinquies</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 16<sup>sexies</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 19<sup>ter</sup> | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 19<sup>quinquies</sup> | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 19<sup>septies</sup> | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 20 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 20<sup>quater</sup> | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 21 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 22 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 23 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 24 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 25 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 25 Abs. 1 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 25 Abs. 2 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 26 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 26 Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 26<sup>bis</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 26<sup>ter</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27 Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27 Abs. 2 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27 Abs. 3 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27 Abs. 4 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27<sup>bis</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 27<sup>ter</sup> | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28 Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28 Abs. 2 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28 Abs. 3 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28 Abs. 4 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28 Abs. 5 | eingefügt | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 28<sup>bis</sup> | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 30 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 35<sup>ter</sup> Abs. 2, b) | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 49 | aufgehoben | GS 2011, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -950,13 +1032,25 @@ GS 85, 46
 | § 6 Abs. 3 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 6 Abs. 4 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 7 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 7 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 7 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 8 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 8 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 8 Abs. 1, a) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 8 Abs. 1, b) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 8 Abs. 1, c) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 8 Abs. 1, d) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 8 Abs. 2 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 10 | 04.04.2006 | *keine Angabe* | totalrevidiert | - |
 | § 11 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 12 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 13 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 13<sup>bis</sup> | 04.04.2006 | 01.08.2006 | eingefügt | - |
+| § 13<sup>bis</sup> Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 13<sup>bis</sup> Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13<sup>bis</sup> Abs. 3, a<sup>bis</sup>) | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 3, b) | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 13<sup>bis</sup> Abs. 4 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13<sup>bis</sup> Abs. 4, a) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4, b) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4, c) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
@@ -967,6 +1061,8 @@ GS 85, 46
 | § 13<sup>ter</sup> | 04.04.2006 | 01.08.2006 | eingefügt | - |
 | § 13<sup>ter</sup> Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 13<sup>quater</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
+| § 13<sup>quater</sup> Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 13<sup>quater</sup> Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13<sup>quinquies</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
 | § 13<sup>sexies</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
 | § 13<sup>septies</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
@@ -989,34 +1085,70 @@ GS 85, 46
 | § 15 | 07.09.2010 | 01.01.2011 | totalrevidiert | - |
 | § 15 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 16 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 16<sup>bis</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 16<sup>ter</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 16<sup>quater</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 16<sup>quinquies</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 16<sup>sexies</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 18<sup>bis</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 19 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 19<sup>bis</sup> | 04.07.2000 | 01.08.2000 | aufgehoben | - |
 | § 19<sup>ter</sup> | 21.02.1983 | 16.04.1983 | totalrevidiert | - |
 | § 19<sup>ter</sup> | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
+| § 19<sup>ter</sup> | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 19<sup>quater</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 19<sup>quinquies</sup> | 07.09.2010 | 01.01.2011 | totalrevidiert | - |
+| § 19<sup>quinquies</sup> | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 19<sup>sexies</sup> | 07.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 19<sup>septies</sup> | 07.09.2010 | 01.01.2011 | totalrevidiert | - |
+| § 19<sup>septies</sup> | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 20 | 07.09.2010 | 01.01.2011 | Sachüberschrift geändert | - |
+| § 20 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 20 Abs. 1 | 07.09.2010 | 01.01.2011 | geändert | - |
 | § 20 Abs. 1<sup>bis</sup> | 07.09.2010 | 01.01.2011 | eingefügt | - |
 | § 20<sup>bis</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 20<sup>ter</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 20<sup>quater</sup> | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 20<sup>quater</sup> | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 21 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 21 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
 | § 22 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 22 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 23 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 23 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 24 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 24 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 24 Abs. 2 | 07.09.2010 | 01.01.2011 | aufgehoben | - |
+| § 25 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 25 Abs. 1 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 25 Abs. 2 | 27.10.1987 | 12.11.1987 | geändert | - |
+| § 25 Abs. 2 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 26 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 26 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 26 Abs. 2 | 04.04.2006 | 01.08.2006 | geändert | - |
 | § 26 Abs. 3 | 07.09.2010 | 01.01.2011 | eingefügt | - |
+| § 26<sup>bis</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 26<sup>ter</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 27 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 27 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 27 Abs. 2 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 27 Abs. 3 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 27 Abs. 4 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 27<sup>bis</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 27<sup>ter</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 28 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 28 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 28 Abs. 2 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 28 Abs. 2, b) | 31.03.2009 | 01.06.2009 | geändert | - |
+| § 28 Abs. 3 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 28 Abs. 4 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 28 Abs. 5 | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 28<sup>bis</sup> | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 28<sup>bis</sup> | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 28<sup>bis</sup> Abs. 1, b) | 31.03.2009 | 01.06.2009 | geändert | - |
 | § 29 Abs. 1 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 29 Abs. 2 | 04.04.2006 | 01.08.2006 | geändert | - |
+| § 30 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 30 Abs. 1 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 30 Abs. 2 | 04.04.2006 | 01.08.2006 | geändert | - |
 | § 31 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
@@ -1029,6 +1161,7 @@ GS 85, 46
 | § 35<sup>bis</sup> | 07.09.2010 | 01.01.2011 | eingefügt | - |
 | § 35<sup>bis</sup> Abs. 4 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 35<sup>ter</sup> | 07.09.2010 | 01.01.2011 | eingefügt | - |
+| § 35<sup>ter</sup> Abs. 2, b) | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 36 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 37 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 38 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
@@ -1046,6 +1179,7 @@ GS 85, 46
 | § 46 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 47 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 48 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 49 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 50 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 51 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 51 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
@@ -1154,7 +1288,7 @@ GS 85, 46
 [^2]: BGS 413.111.
 [^3]: BGS 413.111.
 [^4]: BGS 126.3.
-[^5]: Neue Departementsbezeichnung ab 1. August 2000.
+[^5]: Fassung gemäss RRB Nr. 2012/505 vom 6. März 2012.
 [^6]: BGS 411.241.
 [^7]: BGS 413.614.
 [^8]: BGS 411.241.
