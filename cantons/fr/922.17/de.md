@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.17"
 title: "Verordnung über die Wildschutzgebiete"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/18130/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/18134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4239"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 20. Mai 2003
 
 über die Wildschutzgebiete
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel und die dazugehörige
@@ -35,7 +34,9 @@ Forstwirtschaft,
 
 beschliesst:
 Art. 1
+
 Allgemeines
+
 Die in dieser Verordnung aufgezählten Gebiete sind Schutzgebiete nach
 Artikel 11 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel, von Artikel 12 JaG und der
@@ -102,22 +103,18 @@ Wildschutzgebiete – V
 922.17
 
 4. Das Reservat Chevroux–Portalban. Grenzen: Vom Ende der OstMole des Hafens von Chevroux, diese Mole, dann die Strasse des
-Hafens bis zum nordwestlichen Rand des Strandwaldes; diesem
+Hafens bis zum nordwestlichen Rand des Strandwaldes; diesen
 Waldrand entlang bis zum Kanal von Gletterens, der parallel zum
-Seeufer verläuft; dann dem Strandweg entlang bis zu den ersten
-Häusern von Portalban; dann die Grenze zwischen dem Seggenbestand
-und dem Wald entlang bis zur Einmündung des Baches von Portalban
-in den See und seine Verlängerung auf einer Länge von 500 m in den
-See hinaus; von da in gerader Linie bis 300 m vom Ufer entfernt vor
-dem Kanal von Gletterens, dann in gerader Linie bis zum Ende der OstMole des Hafens von Chevroux.
-Im Wald Le Canada, der an dieses Reservat angrenzt, ist der Einsatz
-von Hunden verboten, mit Ausnahme der Schweisshunde für die
-Nachsuche von angeschossenem Wild. Grenzen: von der östlichen
-Grenze der touristischen Zone von Gletterens, dem Weg entlang bis zu
-den ersten Häusern von Portalban; von da dem Waldrand entlang und
-eine gerade Linie bis oberhalb der Felswand; dann dem Waldrand
-entlang bis oberhalb der touristischen Zone von Gletterens und die
-östliche Grenze dieser Zone.
+Seeufer verläuft; dann den Strandweg entlang bis zu den ersten Häusern
+von Portalban; dann die Grenze zwischen dem Seggenbestand und den
+Wald entlang bis zur Einmündung des Baches von Portalban in den See
+und seine Verlängerung auf einer Länge von 500 m in den See hinaus;
+von da in gerader Linie bis 300 m vom Ufer entfernt vor dem Kanal
+von Gletterens; dann in gerader Linie bis zum Ende der Ost-Mole des
+Hafens von Chevroux.
+In diesem Reservat ist ausschliesslich die Jagd auf Wildschweine,
+gemäss Artikel 15 der Verordnung vom 22. Mai 2012 über die
+Ausübung der Jagd in den Jahren 2012, 2013 und 2014, erlaubt.
 5. Das Reservat Yvonand–Cheyres. Grenzen: die Kantonsstrasse
 Yvonand–Cheyres bis zur Kantonsgrenze; dann der Waldrand, der Rand
 des Festlands vor den Chalets in Crevel und der Rand des Waldes La
@@ -138,16 +135,17 @@ verwilderte Hauskatzen ist im Rahmen der allgemeinen
 Jagdvorschriften während der Rehjagd und bis zum 31. Dezember
 gestattet. Die Jagd mit Hunden ist untersagt.
 5b. Das Reservat Greyerzersee bei Broc. Grenzen: Das GreyerzerseeUfer von Bois-des-Crêts (dieser Wald ausgeschlossen) bis zur Brücke
+der Strasse Morlon–Broc über die Saane; diese Strasse bis zur
+Kreuzung der Strasse Broc–Broc-Fabrique, dann die Strasse bis zum
+Elektrizitätswerk; von da der untere Waldrand, dann der Fuss der
+Böschung bis zum See; dann das Seeufer bis zur Einmündung des
+
 3
 
 Wildschutzgebiete – V
 
 922.17
 
-der Strasse Morlon–Broc über die Saane; diese Strasse bis zur
-Kreuzung der Strasse Broc–Broc-Fabrique, dann die Strasse bis zum
-Elektrizitätswerk; von da der untere Waldrand, dann der Fuss der
-Böschung bis zum See; dann das Seeufer bis zur Einmündung des
 Bachs unterhalb Botterens; von da in gerader Linie durch den See bis
 zum Bois-des-Crêts.
 5c. Reservat Pérollessee. Grenzen: Von Creux-du-Loup bis zur
@@ -186,16 +184,16 @@ Abzweigung Schönenboden-Gantrisch.
 9. Das Wildschutzgebiet Breccaschlund. Grenzen: Vom Eingang von
 Wälschi Rippa (Pkt. 1210) in gerader Linie zum Punkt 1489; von da die
 Kämme der Recardets, Patraflon (Pkt. 1916), Balachauxspitz,
+Schopfenspitz (Pkt. 2104), Combiflue, Chörblispitz, Fochsenflue,
+Spitzflue (Pkt. 1951); von da über den Kamm bis zum Bärenloch; dann
+der Wanderweg über Rippetli, Stierenberg, Unterer Stierenberg und
+Wälschi Rippa bis zum Eingang von Wälschi Rippa (Pkt. 1210).
 4
 
 Wildschutzgebiete – V
 
 922.17
 
-Schopfenspitz (Pkt. 2104), Combiflue, Chörblispitz, Fochsenflue,
-Spitzflue (Pkt. 1951); von da über den Kamm bis zum Bärenloch; dann
-der Wanderweg über Rippetli, Stierenberg, Unterer Stierenberg und
-Wälschi Rippa bis zum Eingang von Wälschi Rippa (Pkt. 1210).
 10. Das Wildschutzgebiet Dent-du-Chamois. Grenzen: Von der Brücke
 von Mausault über den Grat des Dent-de-Broc und seinen Gipfel
 (Pkt. 1829) bis zum Punkt 1096 beim Fussweg nach Beauregard; der
@@ -234,15 +232,15 @@ von Rossens die Strasse über Rossens (Pkt. 708), Illens, Corpataux, die
 Tuffièrebrücke, Arconciel, Sur-le-Moulin und Treyvaux bis zum
 Stauwehr von Rossens.
 13. Das Wildschutzgebiet Halta. Grenzen: Die Strasse Le Mouret–
-Ferpicloz bis zur Kreuzung von Senèdes; der Weg über Genevret, Vers5
+Ferpicloz bis zur Kreuzung von Senèdes; der Weg über Genevret, Versla-Grange, Betschland, Les Planchettes, Essert (Pkt. 818) und Find’Avau bis zur Kantonsstrasse; dieser Strasse entlang bis Le Mouret.
+14. Das Wildschutzgebiet Seedorf. Grenzen: Von Noréaz die Strasse über
+Seedorf bis zur Brücke über die Sonnaz; dieser Bach bis zur Brücke des
+5
 
 Wildschutzgebiete – V
 
 922.17
 
-la-Grange, Betschland, Les Planchettes, Essert (Pkt. 818) und Find’Avau bis zur Kantonsstrasse; dieser Strasse entlang bis Le Mouret.
-14. Das Wildschutzgebiet Seedorf. Grenzen: Von Noréaz die Strasse über
-Seedorf bis zur Brücke über die Sonnaz; dieser Bach bis zur Brücke des
 Weges Seedorf–Maison-Rouge; dieser Weg bis Maison-Rouge; von da
 die Kantonsstrasse bis zum Gasthaus in Prez-vers-Noréaz; dann der
 Weg über La Varna und La Goillette bis Noréaz.
@@ -269,41 +267,35 @@ Weiler Ottisberg über Waldegg, die Brücke über die Autobahn, dann
 der Weg dem Chiemiwald entlang bis zur Strasse Räsch–Düdingen;
 diese Strasse bis zur Brücke über die Eisenbahnlinie, dann die Strasse
 über Untere Zelg und die Brücke über die Autobahn bis Ottisberg.
-19. Das Wildschutzgebiet Höllbach. Grenzen: Vom Parbock die Strasse
-über die gedeckte Höllbachbrücke bis zur Kreuzung; dann die
-Höllbachstrasse über Hölli und Luggeli und der Weg Richtung Fuchses
-Schwyberg; dann der Waldrand und der Fussweg über La Patta
-(Pkt. 1616) bis zur Alphütte Auta Chia; von da der Weg bis zur
-Forststrasse und diese bis Gaussmattli (Pkt. 1347); von da der Fussweg
-bis zur Alphütte Gros Kapberg; dann in gerader Linie bis zum
-Waldrand; dann der Kamm und der Waldrand bis zum Kapberggipfel
-(Bösingerhubel, Pkt. 1442); von da der Fussweg bis zur Alphütte
-Moosboden; dann der Weg und die Strasse bis zum Parbock.
+19. …
 20. Das Wildschutzgebiet Frachy. Grenzen: Von der Brücke der
 Savoleire (Strasse Cerniat–La Valsainte), der Botteys-Bach bis zur
 Alphütte Les Botteys (Pkt. 1227); dann die Forststrasse bis zum Beginn
 des Wegs der Bergmanda, dieser Weg bis zum Riau de la Tioleyre;
 dann dieser Bach bis zur Brücke oberhalb des Kartäuserklosters La
+Valsainte; die Strasse La Valsainte–Cerniat bis zur Brücke der
+Savoleire.
+21. Das Wildschutzgebiet Bouleyres. Grenzen: Von Bulle die Rue de
+Gruyères und die Rue de l’Ancien-Comté; dann die Kantonsstrasse bis
+zur Brücke über die Saane in Broc (La Salette); von da die Saane
+entlang bis zur Brücke bei Morlon; dann über die Gemeindestrasse bis
+Morlon; von da die Strasse Morlon–Bulle entlang bis zur rue de la
+Condémine.
+22. Das
+Wildschutzgebiet
+Kleinbösingen
+(Auried).
+Grenzen:
+Kantonsgrenze von der Saane über Bruggeren bis zur Strasse
+Kriechenwil–Kleingurmels; dann die Strasse entlang durch das Dorf
+Kleinbösingen und bis zur Saane; den Fluss entlang bis zur
+Kantonsgrenze.
 6
 
 Wildschutzgebiete – V
 
 922.17
 
-Valsainte; die Strasse La Valsainte–Cerniat bis zur Brücke der
-Savoleire.
-21. Das Wildschutzgebiet Bouleyres. Grenzen: Von Bulle die Rue de
-Gruyères und die Rue de l’Ancien Comté und dann die Kantonsstrasse
-bis zur Brücke über die Saane in Broc (La Salette); von da dem Weg im
-Bouleyres-Wald und der östlichen Grenze des Landwirtschatsbetriebes
-Bouleyres entlang bis zur Strasse Broc–Morlon (Chéseau); diese
-Strasse über Morlon und dann die Strasse von Morlon bis Bulle und die
-Rue de la Condémine.
-22. Das Wildschutzgebiet Kleinbösingen (Auried). Grenzen: Die
-Kantonsgrenze von der Saane über Bruggeren und Feldmatte bis nach
-Liebistorf–Kleinbösingen; dann diese Strasse durch das Dorf
-Kleinbösingen bis zur Saane; diesem Fluss entlang bis zur
-Kantonsgrenze.
 23. Das
 Wildschutzgebiet
 Greng–Muntelier.
@@ -332,74 +324,39 @@ Strasse bis zur Kreuzung (Pkt. 764) der Strasse Mézières–Villaraboud;
 dann diese Strasse bis zum Bahnübergang der Eisenbahnlinie Bulle–
 Romont; dann diese Eisenbahnlinie bis zur Bahnunterführung der
 Strasse Villaraboud–Vuisternens-devant-Romont.
-27. Das Wildschutzgebiet Tremblay. Grenzen: Die Eisenbahnlinie
-Payerne–Estavayer-le-Lac von der Brücke über den Arignon bis zum
-7
-
-Wildschutzgebiete – V
-
-922.17
-
-betonierten Weg von Frasses; dieser Weg in Richtung auf die Autobahn
-bis zur Brücke über den Arignon neben dem Rückhaltebecken der
-Autobahn, dann bis zum Weg Vy-de-l’Etra; dieser Weg bis zur
-Eisenbahnlinie.
+27. …
 28. Das Wildschutzgebiet Cheyres. Grenzen: Der Rand des
 Schilfbestandes (Seeseite) vom Camping-Caravaning Cheyres bis zur
 Einmündung des Coppetbaches in der Nähe der ersten Ferienhäuser in
-Font; diesem Bach entlang bis zur Kreuzung der geteerten Strasse und
-des Radfahrweges (Pkt. 432); von da der Radfahrweg bis zu den ersten
-Ferienhäusern in Cheyres; dann eine senkrechte gerade Linie bis zum
-Schilfbestand vor diesen Häusern; dann der Rand des Schilfbestandes
-(Landseite) bis zum Seeufer vor dem Camping-Caravaning.
-Auf dem Landstreifen, der an dieses Wildschutzgebiet angrenzt, ist der
-Einsatz von Hunden verboten, mit Ausnahme der Schweisshunde für
-die Nachsuche von angeschossenem Wild. Grenzen: Die Kantonsstrasse
-Cheyres–Etavayer-le-Lac von Le Moulin (Cheyres) bis zum Fussweg
-zur Kirche Font; dieser Fussweg, dann der Waldrand bis zur
-Eisenbahnlinie und diese bis oberhalb der ARA; von da der Waldrand
-bis zum Ruz-des-Vua und zur geteerten Strasse; diese Strasse bis zu den
-letzten Ferienhäusern westlich des Strandes in Estavayer-le-Lac; von da
-das Seeufer bis zum Coppetbach in Font; dann die Grenze des oben
-beschriebenen Wildschutzgebietes bis zum Bahnübergang in Le Moulin
-(Cheyres); dann die Strasse bis zur Kantonsstrasse.
+Font; diesen Bach entlang bis zur Kreuzung der geteerten Strasse und
+des Radfahrweges (Pkt. 432); von da den Radfahrweg entlang bis zur
+SBB-Unterführung; dann die Bahnlinie entlang bis zum Bahnübergang
+bei Vers-le-Moulin; von da an bis zu den ersten Ferienhäusern bei
+Cheyres; dann senkrecht entlang einer geraden Linie bis zum
+Schilfbestand vor diesen Häusern; dann den Rand des Schilfbestandes
+(Landseite) entlang bis zum Seeufer vor dem Camping-Caravaning.
 29. Das Wildschutzgebiet Grèves de La Corbière. Grenzen des
 westlichen Teils: Das Seeufer und der Rand des Schilfbestandes
 (Seeseite) vom Sicel-Kanal über den Strand von Estavayer-le-Lac bis
 zum Kanal in Saut-de-la-Pucelle; von da in gerader Linie bis zum Weg
 und dieser bis zur Strasse bei der Grande-Gouille; dann diese Strasse
 bis zum Sicel-Kanal. Grenzen des Mittelteils: Das Seeufer und der
-Rand des Schilfbestandes (Seeseite) von der östlichen Grenze der
-Gruppe von Häusern in Saut-de-la-Pucelle bis zum Weg unterhalb
-Autavaux; dieser Weg bis zur Kreuzung (Pkt. 432) und zu den Häusern
-in Saut-de-la-Pucelle; von da der Waldrand bis zum Seeufer. Grenzen
-des östlichen Teils: Die Bojen, welche den Schiessplatz Forel
-begrenzen bis zur Mole dieses Schiessplatzes; von da der Rand des
-Schilfbestandes bis zur Kantonsgrenze; diese Grenze bis zum Weg nach
-Chevroux; dieser Weg bis zu den Gebäuden des Schiessplatzes, dann
-das Seeufer bis zur westlichen Grenze des Schiessplatzes.
-Auf dem Landstreifen, der an dieses Wildschutzgebiet angrenzt, ist der
-Einsatz von Hunden verboten, mit Ausnahme der Schweisshunde für
-die Nachsuche von angeschossenem Wild. Grenzen: Der Weg von den
-
-8
+7
 
 Wildschutzgebiete – V
 
 922.17
 
-Häusern in Saut-de-la-Pucelle bis zur Kreuzung des Weges zum
-Seeufer (Pkt. 432); dieser Weg und dann das Seeufer bis zu den
-Gebäuden des Schiessplatzes; von da der Weg bis zur Kantonsgrenze;
-diese Grenze bis zum südöstlichen Waldrand; dieser Waldrand bis zum
-Autavauxbach und zum Fussweg in der Nähe von La Corbière; dann
-dieser Fussweg bis zu den Häusern in Saut-de-la-Pucelle.
-30. Das Wildschutzgebiet Grèves de La Motte. Grenzen: Das Seeufer
-und der Rand des Schilfbestandes (Seeseite) östlich der Hafenanlage in
-Delley bis zur Kantonsgrenze; diese Grenze auf einer Länge von ca.
-400 m bis zum Weg; dieser Weg und dann die Strasse bis zur Strasse
-zum Hafen; diese Strasse und dann ihre Abzweigung bis zur ARA;
-dann die östliche Grenze der Hafenanlage bis zum Seeufer.
+Rand des Schilfbestandes (Seeseite) von der östlichen Grenze der
+Gruppe von Häusern in Saut-de-la-Pucelle bis zum Weg unterhalb
+Autavaux; dieser Weg bis zur Kreuzung (Pkt. 432) und zu den Häusern
+in Saut-de-la-Pucelle; von da der Waldrand bis zum Seeufer. Grenzen
+des östlichen Teils: Die Bojen, die den Schiessplatz Forel begrenzen bis
+zur Mole dieses Schiessplatzes; von da der Rand des Schilfbestandes
+bis zur Kantonsgrenze; diese Grenze bis zum Weg nach Chevroux;
+dieser Weg bis zu den Gebäuden des Schiessplatzes; dann das Seeufer
+bis zur westlichen Grenze des Schiessplatzes.
+30. …
 31. Das Wildschutzgebiet La Mosse-d’en-Bas. Grenzen: Von der
 Kreuzung der Kantonsstrasse in Le Crêt die Strasse über Bremudens
 und Sur-le-Gendre bis Montborget und zur Kantonsstrasse; diese
@@ -427,11 +384,13 @@ Cousimbert; von da der Grat bis zur Alphütte Brünisholzena, dann eine
 gerade Linie bis zur Alphütte Rigeli; von da der Weg über die Wusta,
 dann die Strasse bis zum Crau (Pkt. 1322); von da die asphaltierte
 Strasse bis Sur Martou (Pkt. 1118).
-In diesem Teilschutzgebiet ist jegliche Jagd vom 1. November bis zum
-Tag vor der Eröffnung der Herbstjagd verboten. Die Hundeproben sind
-ebenso verboten.
+In diesem Teilschutzgebiet ist die Jagd vom 1. November bis 31.
+August, mit Ausnahme der Jagd auf Wildschweine, verboten. Ab dem
+1. November dürfen für die Jagd auf Wildschweine Fährtenhunde an
+der Leine eingesetzt werden. Schweisshunde für die Nachsuche von
+angeschossenem Wild sind erlaubt. Hundeproben sind verboten.
 
-9
+8
 
 Wildschutzgebiete – V
 
@@ -448,56 +407,124 @@ zum Tsermongipfel; dann eine gerade Linie bis zum Punkt 1822; von
 diesem Punkt der Kamm bis zur Tafel des Naturschutzgebietes oberhalb
 der Alphütte Coudré.
 In diesem Teilschutzgebiet ist die Murmeltierjagd verboten.
-36. Das Teilschutzgebiet Torny-le-Grand–Chénens. Grenzen: Von
-Lentigny die Strasse über Corserey, Torny-le-Grand, die
-Radiomessstation
-in
-Châtonnaye,
-Villarimboud,
-bis
-zur
-Bahnunterführung von Macconnens; von da der Eisenbahnlinie entlang
-bis zur Unterführung bei Cottens, dann die Strasse Cottens–Lentigny.
-In diesem Teilschutzgebiet sind nur die Rehwildjagd sowie während der
-Rehwildjagd auch die Wildschwein- und die Fuchsjagd gestattet.
-Hundeproben sind verboten.
+36. …
 37. Das Teilschutzgebiet Vallée de la Trême. Grenzen: Vom Chalet Les
 Alpettes den Fussweg über das Kreuz von Les Alpettes zum Chalet bei
-Queue-des-Alpettes und zum Forsthaus Poil-de-chien, in einer geraden
-Linie zu den Chalets bei Pâquier-d’Amont und Pâquier-d’Avau, dann
-die Forststrasse bis Inson; dem Bach bei Inson und der Trême entlang
-bis zum Zusammenfluss mit dem Bach Crève-Cœur (Pkt. 950), diesem
-Bach folgend bis zur Waldstrasse auf der rechten Seite der Trême, der
-Strasse folgend bis zum Chalet de la Chia, dann dem Fussweg über die
+Queue-des-Alpettes und zum Forsthaus Poil-de-Chien, in einer geraden
+Linie zu den Chalets bei Pâquier-d’Amont und Pâquier-d’Avau; dann
+die Forststrasse bis Inson; den Bach bei Inson und die Trême entlang
+bis zum Zusammenfluss mit dem Bach Crève-Cœur (Pkt. 950); diesem
+Bach folgend bis zur Waldstrasse auf der rechten Seite der Trême; der
+Strasse folgend bis zum Chalet de la Chia; dann den Fussweg über die
 Krete entlang bis zum Chalet Chalamala und über Les Maulatreys; von
-da dem Weg und der Forststrasse entlang bis Gros-Plané und zum
-Chalet Le Villard, dem Bach Mormotey entlang bis zur Furt bei La
-Raisse, dann die Strasse bis Rathvel entlang bis zum Skilift von
-Niremont und weiter dem Skilift entlang bis zur Bergstation, dann den
-Weg über das Niremont-Gipfelkreuz bis zum Chalet Les Prévondes;
-von da über die Forststrasse zurück zum Chalet des Alpettes.
-In diesem Teilschutzgebiet sind nur die Rehwildjagd sowie während der
-Rehwildjagd auch die Wildschwein- und die Fuchsjagd gestattet.
-Hundeproben sind verboten.
+da den Weg und die Forststrasse entlang bis Gros-Plané und zum Chalet
+Le Villard; den Bach Mormotey entlang bis zur Furt bei La Raisse;
+dann die Strasse bis Rathvel entlang bis zum Skilift von Niremont und
+weiter den Skilift entlang bis zur Bergstation; dann den Weg über das
+Niremont-Gipfelkreuz bis zum Chalet Les Prévondes; von da über die
+Forststrasse zurück zum Chalet des Alpettes.
+In diesem Teilschutzgebiet ist die Jagd auf Federwild verboten. Vom 1.
+November bis 31. August ist die Jagd verboten. Hundeproben sind
+verboten.
+38. Das Teilschutzgebiet Höllbach. Grenzen: vom Parbock die Strasse
+über die gedeckte Höllbachbrücke bis zur Kreuzung; dann die
+Höllbachstrasse über Hölli und Luggeli und der Weg Richtung Fuchses
+Schwyberg; dann der Waldrand und der Fussweg über La Patta (Pkt.
+1616) bis zur Alphütte Auta Chia; von da der Weg bis zur Forststrasse
+und diese bis Gaussmattli (Pkt. 1347); von da den Weg entlang bis zum
+Waldrand und dann den Waldrand und die Strasse entlang bis Parbock.
+In diesem Teilschutzgebiet ist nur die Jagd auf Wildschweine erlaubt.
+Nur Schweisshunde für die Nachsuche von angeschossenem Wild und
+Fährtenhunde an der Leine sind erlaubt. Hundeproben sind verboten.
+9
+
+Wildschutzgebiete – V
+
+922.17
+
+39. Das Teilschutzgebiet Canada. Grenzen: von der östlichen Grenze der
+touristischen Zone von Gletterens, den Weg entlang bis zu den ersten
+Häusern von Portalban; von da den Waldrand entlang und eine gerade
+Linie bis oberhalb der Felswand; dann den Waldrand entlang bis
+oberhalb der touristischen Zone von Gletterens und die östliche Grenze
+dieser Zone.
+In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
+Wildschweine, gemäss Artikel 15 der Verordnung vom 22. Mai 2012
+über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014,
+erlaubt.
+Der Einsatz von Jagdhunden, ausser von Schweisshunden für die
+Nachsuche von angeschossenem Wild, ist verboten. Hundeproben sind
+verboten.
+40. Das Teilschutzgebiet Châbles–Estavayer-le-Lac. Grenzen: Die
+Kantonsstrasse Cheyres–Etavayer-le-Lac von Le Moulin (Cheyres) bis
+zum Fussweg zur Kirche Font; dieser Fussweg, dann der Waldrand bis
+zur Eisenbahnlinie und diese bis oberhalb der ARA; von da der
+Waldrand bis zum Ruz-des-Vua und zur geteerten Strasse; diese Strasse
+bis zu den letzten Ferienhäusern westlich des Strandes in Estavayer-leLac; von da das Seeufer entlang bis zum Coppetbach bei Font; von da,
+den Radfahrweg entlang bis zur SBB-Unterführung; dann die Bahnlinie
+(macht die Grenze) entlang bis zum Bahnübergang bei Vers-le-Moulin
+(Cheyres); dann die Strasse bis zur Kantonsstrasse.
+In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
+Wildschweine, gemäss Artikel 15 der Verordnung vom 22. Mai 2012
+über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014,
+erlaubt.
+Der Einsatz von Jagdhunden, ausser von Schweisshunden für die
+Nachsuche von angeschossenem Wild und von Fährtenhunde an der
+Leine an Jagdtagen zwischen 9 und 16 Uhr, ist verboten. Ausserhalb
+dieser Zeiten dürfen sich Fährtenhunden nicht im Teilschutzgebiet
+aufhalten. Hundeproben sind verboten.
+41. Das Teilschutzgebiet Grèves de La Corbière. Grenzen: Der Weg von
+den Häusern in Saut-de-la-Pucelle bis zur Kreuzung des Weges zum
+Seeufer (Pkt. 432); dieser Weg und dann das Seeufer bis zu den
+Gebäuden des Schiessplatzes; von da der Weg bis zur Kantonsgrenze;
+diese Grenze bis zum südöstlichen Waldrand; dieser Waldrand bis zum
+Autavauxbach und zum Fussweg in der Nähe von La Corbière; dann
+dieser Fussweg bis zu den Häusern in Saut-de-la-Pucelle.
 
 10
 
 Wildschutzgebiete – V
 
-Art. 8
-
 922.17
 
-Topographische Karte
+In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
+Wildschweine, gemäss Artikel 15 der Verordnung vom 22. Mai 2012
+über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014,
+erlaubt.
+Der Einsatz von Jagdhunden, ausser von Schweisshunden für die
+Nachsuche von angeschossenem Wild und von Fährtenhunden an der
+Leine an Jagdtagen zwischen 9 und 16 Uhr, ist verboten. Ausserhalb
+dieser Zeiten dürfen sich Fährtenhunde nicht im Teilschutzgebiet
+aufhalten. Hundeproben sind verboten.
+42. Das Teilschutzgebiet Grèves de La Motte. Grenzen: Das Seeufer und
+der Rand des Schilfbestandes (Seeseite) östlich der Hafenanlage in
+Delley bis zur Kantonsgrenze; diese Grenze auf einer Länge von ca.
+400 m bis zum Weg; dieser Weg und dann die Strasse bis zur Strasse
+zum Hafen; diese Strasse und dann ihre Abzweigung bis zur ARA;
+dann die östliche Grenze der Hafenanlage bis zum Seeufer.
+In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
+Wildschweine, gemäss Artikel 15 der Verordnung vom 22. Mai 2012
+über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014,
+erlaubt.
+Der Einsatz von Jagdhunden, ausser von Schweisshunden für die
+Nachsuche von angeschossenem Wild und von Fährtenhunden an der
+Leine an Jagdtagen zwischen 9 und 16 Uhr, ist verboten. Ausserhalb
+dieser Zeiten dürfen sich Fährtenhunde nicht im Teilschutzgebiet
+aufhalten. Hundeproben sind verboten.
+Art. 8
 
-1
+Topographische Karte
 
 Die in dieser Verordnung aufgezählten Schutzgebiete sind auf der
 Jagdkarte des Kantons Freiburg aufgeführt. Diese Karte wird vom Amt für
 Wald, Wild und Fischerei herausgegeben.
+
+1
+
 2 Im Falle von Divergenzen ist der Text dieser Verordnung massgebend.
 3 Die topographische Jagdkarte ist zum Preis von 25 Franken auf den
 Oberämtern und beim Amt für Wald, Wild und Fischerei erhältlich.
+
 Art. 9
 Übertretungen
 Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
@@ -506,13 +533,16 @@ Art. 10
 Aufhebung bisherigen Rechts
 Der Beschluss vom 4. Juli 2000 über die Wildschutzgebiete (SGF 922.17)
 wird aufgehoben.
+11
+
+Wildschutzgebiete – V
+
+922.17
+
 Art. 11
-
 Vollzug und Inkrafttreten
-
 1 Die Direktion der Institutionen und der Land- und Forstwirtschaft wird
-
 mit dem Vollzug dieser Verordnung beauftragt.
 2 Diese Verordnung tritt am 1. Juni 2003 in Kraft.
 
-11
+12
