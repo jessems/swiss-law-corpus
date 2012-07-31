@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.680"
 title: "Arrêté fixant les émoluments perçus par le Département de l'éducation, de la culture et des sports pour l'établissement de documents et de l'offre de prestations relatifs à la formation professionnelle"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/53486/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/53488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10062"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ juin
 2008
 
 Arrêté
-fixant les émoluments perçus par le
-Département de l'éducation, de la culture et des sports
-pour l'établissement de documents et de l'offre de
-prestations relatifs à la formation professionnelle
+fixant les émoluments perçus par le Département de
+l'éducation, de la culture et des sports pour
+l'établissement de documents et de l'offre de prestations
+relatifs à la formation professionnelle
 
-Etat au
-er
-1 août 2011
+Etat en
+août 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
@@ -47,7 +46,7 @@ d) remise d'épreuves d'examens finals .........................................
 e) listes diverses à l'heure ................................................................... 120.–
 f) taxe d'auditeur à la période ..............................................................
 
-7.20
+7.60
 
 Art. 2 Le présent arrêté abroge l'arrêté fixant les émoluments perçus par le
 Département de l'instruction publique pour l'établissement de documents
@@ -66,11 +65,10 @@ RSN 152.150
 2)
 RSN 414.10
 3)
+Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
 er
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010, A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire 2011-2012
-er
-et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+2011-2012, A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et A
+du 2 mai 2012 (FO 2012 N° 18) avec effet au début de l'année scolaire 2012-2013
 4)
 RS 412.101
 5)
