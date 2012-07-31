@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.300"
 title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "rm"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/47575/rm"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/47577/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
@@ -27,9 +27,7 @@ Questa ordinaziun vegn applitgada per edifizis e per stabiliments che han Champ
 il dretg da survegnir contribuziuns tenor la lescha da scola 2) e tenor la d'applicaziun
 lescha da scolina 3).
 2
-Per edifizis e per stabiliments che han il dretg da survegnir contribuziuns
-tenor la lescha davart la furmaziun professiunala e davart purschidas da
-furmaziun cuntinuanta (LFurm) 4) vala questa ordinaziun confurm al senn.
+... 4)
 Art. 2
 Il departament cumpetent è il departament da construcziun, traffic e Cumpetenza
 selvicultura (DCTS).
@@ -40,8 +38,7 @@ per examinar e per rectifitgar dumondas inoltradas en spezial en quai che
 pertutga il basegn per la scola – consultar ils posts spezialisads
 cumpetents dal chantun.
 3
-En il sectur da la furmaziun professiunala è l'execuziun chaussa da
-l'uffizi per la furmaziun professiunala (UCFP).
+... 5)
 1
 
 Art. 3
@@ -52,9 +49,13 @@ submissiun.
 1) DG 421.000
 2) DG 421.000
 3) DG 420.500
-4) DG 430.000
+4) abolì tenor l'art. 13 da l'ordinaziun da construcziun LFurm, DG 430.150
 
-1-7-2010
+entrà en vigur il 1. d'avust 2012
+5) abolì tenor l'art. 13 da l'ordinaziun da construcziun LFurm, DG 430.150
+
+entrà en vigur il 1. d'avust 2012
+01-08-2012
 
 1
 
@@ -67,8 +68,7 @@ Fasas
 
 Cumprova dal
 basegn,
-renconuschientsc
-ha dal basegn
+renconuschientscha dal basegn
 
 Inoltraziun e tractament da dumondas
 
@@ -112,17 +112,17 @@ a) program da spazi: localitads cun indicaziun da la surfatscha utilisada,
 structurà tenor secturs d'utilisaziun, sco er ina preschentaziun
 sinoptica dal stadi actual e dal stadi giavischà e da la differenza che
 resulta da quai;
-b) ils plans dal stabiliment da scola existent. Studis da plan e da
+b) ils plans dal stabiliment da scola existent. studis da plan e da
 realisabladad per declerar il program da spazi ed il project da
-construcziun en cas da projects che han l'intent da midar e da
-engrondir il stabiliment da scola;
+construcziun en cas da projects per midar e per engrondir il
+stabiliment da scola;
 c) ina stimaziun approximativa dals custs a maun d'ina metoda da
 calculaziun adattada che correspunda al stadi da la planisaziun.
 1
 
 2
 
-1-7-2010
+01-08-2012
 
 Ordinaziun davart la construcziun da scolas
 
@@ -137,7 +137,7 @@ construcziun entaifer 3 onns.
 
 III.
 
-Dretg da survegnir contribuziuns e pajament da la
+Dretg da survegnir contribuziuns e pajament da las
 contribuziuns
 
 Art. 7
@@ -181,7 +181,7 @@ betg stadas suffizientas;
 g) l'abitaziun da la pedella u dal pedel;
 h) localitads obligatoricas da protecziun.
 
-1-7-2010
+01-08-2012
 
 3
 
@@ -238,8 +238,8 @@ IV.
 Realisaziun da la
 construcziun
 
-Midadas da
-project
+Midadas
+da project
 
 Pajament da las
 contribuziuns
@@ -265,7 +265,7 @@ revisiun en dus exemplars.
 2
 Pajaments parzials vegnan pajads sin fundament dal progress da la
 construcziun sin dumonda da l'instituziun ch'è responsabla per la scola.
-1-7-2010
+01-08-2012
 
 Ordinaziun davart la construcziun da scolas
 
@@ -316,11 +316,10 @@ Questa ordinaziun remplazza l'ordinaziun davart la construcziun e l'indriz Aboli
 vertent,
 da stabiliments da scola e da sport da scola sco er da scolinas dals 18 da dretg
 entrada en vigur
-1)
-december 2001 ed entra en vigur il 1. da fanadur 2010.
+december 2001 1) ed entra en vigur il 1. da fanadur 2010.
 
 1) CUL 2001, FUC 2001 4223
 
-1-7-2010
+01-08-2012
 
 5

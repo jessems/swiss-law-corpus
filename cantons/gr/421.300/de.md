@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.300"
 title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/47575/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/47577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
@@ -20,17 +20,22 @@ I.
 Allgemeine Bestimmungen
 
 Art. 1
-1 Diese Verordnung findet Anwendung auf Bauten und Anlagen, welche Geltungsbereich
+1
+Diese Verordnung findet Anwendung auf Bauten und Anlagen, welche Geltungsbereich
 gemäss Schulgesetz 2) und Kindergartengesetz 3) beitragsberechtigt sind.
-2 Für Bauten und Anlagen, welche gemäss BwBG 4) beitragsberechtigt
-sind, gilt diese Verordnung sinngemäss.
+2
+... 4)
 Art. 2
-1 Zuständiges Departement ist das Bau-, Verkehrs- und Forstdepartement Zuständigkeit
+Zuständiges Departement ist das Bau-, Verkehrs- und Forstdepartement Zuständigkeit
 (BVFD).
-2 Das Hochbauamt (HBA) ist für den Vollzug dieser Verordnung besorgt.
+2
+Das Hochbauamt (HBA) ist für den Vollzug dieser Verordnung besorgt.
 Es sichert die verwaltungsinterne Koordination und kann zur Prüfung und
 Bereinigung der Gesuchseingaben insbesondere in Bezug auf den schulischen Bedarf die zuständigen kantonalen Fachstellen beiziehen.
-3 Im Berufsbildungsbereich obliegt der Vollzug dem Amt für Berufsbildung (AfB).
+3
+... 5)
+1
+
 Art. 3
 Für die Vergabe von Bau-, Lieferungs- und Dienstleistungsaufträgen sind Öffentliche
 Beschaffungen
@@ -45,10 +50,15 @@ Das Verfahren gliedert sich in der Regel in die zwei Phasen "Bedarfsnach- Phasen
 weis/Bedarfsanerkennung" und "Raumprogramm/Beitragszusicherung".
 
 1) BR 421.000
-
 2) BR 421.000
 3) BR 420.500
-4) BR 430.000
+4) Aufgehoben gemäss Art. 13 der Bauverordnung BwBG, BR 430.150;
+
+am 1. August 2012 in Kraft getreten.
+5) Aufgehoben gemäss Art. 13 der Bauverordnung BwBG, BR 430.150;
+
+am 1. August 2012 in Kraft getreten.
+01.08.2012
 
 1
 
@@ -63,7 +73,9 @@ Beitragszusicherung
 2
 
 Schulbauverordnung
+
 Art. 5
+1
 Vor der Festlegung des Raumprogramms hat der Schulträger den Bedarf
 für das Bauvorhaben nachzuweisen und dem HBA zweifach folgende Unterlagen einzureichen:
 a) Beschreibung des Bedarfs und des Bauvorhabens;
@@ -71,18 +83,19 @@ b) Angaben zur bestehenden Schulinfrastruktur;
 c) Schülerzahlen und deren Entwicklung in den nächsten zehn Jahren;
 d) Beschreibung der erzielbaren schulischen Verbesserung;
 e) Nachweis, dass keine Alternativen in der Region bestehen.
-2 Die Regierung anerkennt den Bedarf, wenn folgende Voraussetzungen
+2
+Die Regierung anerkennt den Bedarf, wenn folgende Voraussetzungen
 kumulativ erfüllt sind:
 a) bauliche Defizite in Bezug auf den lehrplanmässigen Unterricht sind
 nachgewiesen;
 b) Bedarf aufgrund von Schüler- und Nutzerzahlen für mindestens zehn
 Jahre ist nachgewiesen;
 c) Bedarfsdeckung durch kooperative Nutzung von bestehender Infrastruktur in der Region ist ausgeschlossen.
-3 Die Anerkennung des Bedarfes wird hinfällig, wenn nicht innerhalb von
+3
+Die Anerkennung des Bedarfes wird hinfällig, wenn nicht innerhalb von
 einem Jahr die nötigen Unterlagen für die Anerkennung des Raumprogramms gemäss Artikel 6 eingereicht werden.
-1
-
 Art. 6
+1
 Gestützt auf den von der Regierung anerkannten Bedarf hat der Schulträger dem HBA zweifach folgende Unterlagen einzureichen:
 a) Raumprogramm: Räume mit Angabe der Nutzfläche, gegliedert nach
 Nutzungsbereichen, sowie synoptische Darstellung von "Ist-Soll-Zustand" und der daraus resultierenden "Differenz";
@@ -92,9 +105,11 @@ Raumprogramms und des Bauvorhabens;
 c) Approximative Kostenschätzung anhand einer geeigneten, dem Planungsstand entsprechenden Berechnungsmethode.
 2
 Die Regierung genehmigt das Raumprogramm und sichert den entsprechenden Kantonsbeitrag zu.
-3 Die Beitragszusicherung entfällt, wenn nicht innerhalb von drei Jahren
+3
+Die Beitragszusicherung entfällt, wenn nicht innerhalb von drei Jahren
 mit dem Bau begonnen wird.
-1
+
+01.08.2012
 
 Schulbauverordnung
 
@@ -105,8 +120,9 @@ III.
 Beitragsberechtigung und Beitragsleistung
 
 Art. 7
-1 Beitragsberechtigt sind:
-Beitragsberechtigung
+1
+BeitragsberechtiBeitragsberechtigt sind:
+gung
 a) die von der Volksschule für den lehrplanmässigen Unterricht benötigten Räume, Anlagen und Einrichtungen sowie eine angemessene
 Raumreserve;
 b) Räume, die auch anderen Zwecken als jenen der Schule dienen, im
@@ -123,8 +139,8 @@ Räume und Anlageteile, welchen den Richtlinien zu dieser Verordnung
 nicht entsprechen, können subventioniert werden bei Umbauten bestehender Gebäude und Anlagen, wenn dadurch eine schulische Verbesserung
 erreicht wird.
 Art. 8
-Nicht beitragsberechtigt sind insbesondere:
-Keine Beitragsberechtigung
+Keine BeitragsNicht beitragsberechtigt sind insbesondere:
+berechtigung
 a) Kosten für den Erwerb und für die Erschliessung des Grundstückes;
 b) Baunebenkosten;
 c) Unterhaltsarbeiten an Gebäuden und Anlagen;
@@ -137,14 +153,15 @@ Art. 9
 Die anrechenbaren Kosten ermitteln sich in der Regel aus der anrechen- Anrechenbare
 Kosten
 baren Nutzfläche und dem Kostenansatz pro m2 Nutzfläche.
-2 Die anrechenbaren Nutzflächen (NF nach SIA 416/DIN 277) werden
+2
+Die anrechenbaren Nutzflächen (NF nach SIA 416/DIN 277) werden
 aufgrund des genehmigten Raumprogramms ermittelt.
-1
-
+3
 Der Kostenansatz pro m2 Nutzfläche wird von der Regierung bestimmt
 und in der Regel als Pauschale festgelegt.
+1
 
-3
+01.08.2012
 
 3
 
@@ -154,7 +171,9 @@ Beitragssatz und
 Beitragsleistung
 
 Schulbauverordnung
+
 Art. 10
+1
 Die Beiträge für Schul- und Schulsportanlagen werden nach der Finanzkraft der Gemeinden abgestuft. Sie betragen in Prozenten der anrechenbaren Kosten:
 Finanzkraftgruppe 1
 10
@@ -171,12 +190,12 @@ Finanzkraftgruppe 4
 Finanzkraftgruppe 5
 40
 %
-2 Bei der Errichtung von Schul- und Schulsportanlagen durch mehrere Gemeinden mit verschiedener Finanzkraft gelangt ein Mischsatz unter
+2
+Bei der Errichtung von Schul- und Schulsportanlagen durch mehrere Gemeinden mit verschiedener Finanzkraft gelangt ein Mischsatz unter
 Berücksichtigung der Bevölkerungszahl und der Anzahl schulpflichtiger
 Kinder zur Anwendung.
 3
 Bei der Festlegung der Beitragsleistung werden Beiträge und Zuwendungen Dritter nicht in Abzug gebracht.
-1
 
 IV.
 Bauausführung
@@ -201,18 +220,21 @@ Wesentliche Änderungen am Bauvorhaben sowie Änderungen, welche
 eine Anpassung der Beitragsleistung zur Folge haben können, sind dem
 HBA unverzüglich mitzuteilen. Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
 Art. 13
+1
 Zur Beitragszahlung sind dem HBA die Bauabrechnung, das Raumprogramm und die Revisionspläne zweifach einzureichen.
-2 Teilzahlungen werden aufgrund des Baufortschrittes auf Gesuch der
+2
+Teilzahlungen werden aufgrund des Baufortschrittes auf Gesuch der
 Schulträgerschaft geleistet.
-3 Nach Bauvollendung und Einreichung der Bauabrechnung sowie der
+3
+Nach Bauvollendung und Einreichung der Bauabrechnung sowie der
 Revisionspläne wird die Schlusszahlung ausgerichtet.
 4
 Die Ausrichtung der Teil- und Schlusszahlungsbeträge erfolgt im Rahmen der im Budget des Kantons bereitgestellten Mittel.
-1
-
 Art. 14
-Die Ausrichtung kantonaler Beiträge wird verweigert, wenn die Bauarbeiten ohne das Vorliegen der Bedarfsanerkennung und der Beitragszusicherung begonnen werden.
 1
+Die Ausrichtung kantonaler Beiträge wird verweigert, wenn die Bauarbeiten ohne das Vorliegen der Bedarfsanerkennung und der Beitragszusicherung begonnen werden.
+
+01.08.2012
 
 Schulbauverordnung
 
@@ -224,7 +246,8 @@ stehen. Bei Zweckentfremdung ist der Kantonsbeitrag anteilmässig zu erstatten. 
 Rückforderung absehen. Bei der Ermittlung des zu erstattenden Betrages
 wird eine jährliche lineare Abschreibung von fünf Prozent des gewährten
 Kantonsbeitrags zugrunde gelegt.
-3 Bei Nichteinhalten der Subventionsbedingungen und der Submissionsgesetzgebung sowie vorsätzlich unrichtigen Gesuchseingaben können Beiträge ganz oder teilweise gekürzt oder zurückgefordert werden.
+3
+Bei Nichteinhalten der Subventionsbedingungen und der Submissionsgesetzgebung sowie vorsätzlich unrichtigen Gesuchseingaben können Beiträge ganz oder teilweise gekürzt oder zurückgefordert werden.
 2
 
 V.
@@ -245,5 +268,7 @@ tritt auf den 1. Juli 2010 in Kraft.
 Inkrafttreten
 
 1) AGS 2001, KA 2001_4223
+
+01.08.2012
 
 5
