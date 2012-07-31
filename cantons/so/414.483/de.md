@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.483"
 title: "Absenzen- und Disziplinarreglement der Kantonsschule Olten"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/80466/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/80467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.483
 Absenzen- und Disziplinarreglement der
 Kantonsschule Olten
-Vom 30. April 2007 (Stand 1. August 2007)
+Vom 30. April 2007 (Stand 1. August 2012)
 
 Die Schulleitung der Kantonsschule Olten
 gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005 1) und
@@ -44,11 +44,10 @@ Für voraussehbare Absenzen, die mehr als eine Lektion, aber höchstens zwei auf
 Schüler und Schülerinnen – im Rahmen der verfügbaren Kontingente – zuständig. Das Kontingentformular muss mit Angabe des Grundes der Abwesenheit spätestens eine Woche vor der Abwesenheit
 von den betroffenen Fachlehrpersonen und der Klassenlehrperson
 visiert sein.
-c)
-Für voraussehbare Absenzen, die mehr als zwei Halbtage hintereinander betreffen, muss zuerst schriftlich eine Bewilligung beim Rektorat bzw. Prorektorat eingeholt werden. Anschliessend muss das
+c)*
+Für voraussehbare Absenzen, die mehr als zwei Halbtage hintereinander betreffen, muss zuerst schriftlich eine Bewilligung beim zuständigen Konrektorat eingeholt werden. Anschliessend muss das
 Dispensationsformular vor dem Fernbleiben von den betroffenen
-Fachlehrpersonen und der Klassenlehrperson visiert sein. Das Rektorat bzw. das Prorektorat entscheidet, um wie viel die Anzahl der frei
-verfügbaren Halbtage reduziert wird.
+Fachlehrpersonen und der Klassenlehrperson visiert sein. Das zuständige Konrektorat entscheidet, um wie viel die Anzahl der frei verfügbaren Halbtage reduziert wird.
 1)
 2)
 
@@ -60,14 +59,14 @@ GS 102, 110
 1
 
 414.483
-d)
+d)*
 
-Bei wiederkehrenden voraussehbaren Absenzen entscheidet das
-Rektorat bzw. Prorektorat über Bewilligung und ggf. über zusätzliche Auflagen.
+Bei wiederkehrenden voraussehbaren Absenzen entscheidet das zuständige Konrektorat über Bewilligung und ggf. über zusätzliche
+Auflagen.
 2
 Können die Termine für das rechtzeitige Einholen der Unterschriften
-nicht eingehalten werden, entscheidet das Rektorat bzw. Prorektorat über
-Bewilligung und ggf. über zusätzliche Auflagen.
+nicht eingehalten werden, entscheidet das zuständige Konrektorat über
+Bewilligung und ggf. über zusätzliche Auflagen.*
 3
 Für den Gebrauch der Kontingente gelten die folgenden Bedingungen:
 a)
@@ -89,7 +88,8 @@ bzw. des Schülers oder der Schülerin, offizielle amtliche Vorladungen (Militä
 usw.).
 f)
 Fällt ein Schüler bzw. eine Schülerin durch häufige Kurzabsenzen
-auf, so kann die Klassenkonferenz beschliessen, dem bzw. der Betroffenen die Anzahl der Kontingente zu reduzieren.
+auf, so kann die Klassenkonferenz beschliessen, dem bzw. der
+Betroffenen die Anzahl der Kontingente zu reduzieren.
 g)
 Die Lehrpersonen können die durch den Bezug der Kontingente ausfallenden Lektionen vor- oder nachholen. Der Nach- oder Vorholtermin ist in Absprache mit dem Schüler bzw. der Schülerin festzulegen.
 § 3
@@ -101,7 +101,7 @@ Die Fachlehrpersonen entscheiden durch ihre Visa, ob sie die Entschuldigungen al
 3
 Die Klassenlehrperson visiert die entschuldigten Absenzen und legt das
 Original sämtlicher Entschuldigungen und Dispensationsgesuche zu den
-Akten. Sie informiert das Rektorat über längere oder wiederholte unentschuldigte Absenzen einzelner Schüler bzw. Schülerinnen.
+Akten. Sie informiert das zuständige Konrektorat über längere oder wiederholte unentschuldigte Absenzen einzelner Schüler bzw. Schülerinnen.*
 4
 Trifft eine Entschuldigung verspätet bei der Klassenlehrperson ein, so gelten alle aufgeführten Absenzen als unentschuldigt.
 5
@@ -125,8 +125,8 @@ Bei selbst verschuldeter Unpünktlichkeit eines Schülers bzw. einer Schülerin 
 2
 Bei wiederholter selbst verschuldeter Unpünktlichkeit eines Schülers bzw.
 einer Schülerin erfolgt eine Meldung durch die Klassenlehrperson an das
-Rektorat bzw. Prorektorat. Weitere Massnahmen erfolgen im Rahmen der
-Absenzen- und Disziplinarordnung der kantonalen Mittelschulen.
+zuständige Konrektorat. Weitere Massnahmen erfolgen im Rahmen der
+Absenzen- und Disziplinarordnung der kantonalen Mittelschulen.*
 § 5
 Inkrafttreten
 1
@@ -136,3 +136,81 @@ Genehmigt vom Departement für Bildung und Kultur mit Verfügung vom
 Publiziert im Amtsblatt vom 29. Juni 2007.
 
 3
+
+414.483
+* Änderungstabelle - Nach Beschluss
+Beschluss
+06.07.2012
+06.07.2012
+06.07.2012
+06.07.2012
+06.07.2012
+
+4
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+
+Element
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 2 Abs. 2
+§ 3 Abs. 3
+§ 4 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 45
+GS 2012, 45
+GS 2012, 45
+GS 2012, 45
+GS 2012, 45
+
+414.483
+* Änderungstabelle - Nach Artikel
+Element
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 2 Abs. 2
+§ 3 Abs. 3
+§ 4 Abs. 2
+
+Beschluss
+06.07.2012
+06.07.2012
+06.07.2012
+06.07.2012
+06.07.2012
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 45
+GS 2012, 45
+GS 2012, 45
+GS 2012, 45
+GS 2012, 45
+
+5
