@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131035/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/131041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Grundlage zu lebenslangem Lernen.
 die öffentliche Volksschule zu besuchen.
 Schulpflicht
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 1
 
@@ -127,7 +127,7 @@ der Städte dies erfordern.
 nen und Schüler Schulen mit Bildungsschwerpunkten oder Rahmen- Schulen
 bedingungen bewilligen, die von der Gesetzgebung abweichen.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 3
 
@@ -197,6 +197,19 @@ Lehrplan gewährleistet, dass die Stufenziele und Inhalte der Folgestufe nicht v
 und in Fremdsprachen regelt.
 4 Er bezeichnet die obligatorischen Fächer und den fakultativen
 Unterricht. Für diesen kann er eine Angebotspflicht festlegen.
+§ 21 a.35 1 Die wöchentliche Unterrichtszeit im Fach Handarbeit Handarbeit
+beträgt auf der Primar- und Sekundarstufe
+a. in der 2. und 3. Klasse je
+2 Lektionen
+b. in der 4. Klasse
+4 Lektionen
+c. in der 5., 6. und 8. Klasse je 3 Lektionen
+2 In den Wahlfächern Handarbeit und Haushaltkunde beträgt die
+wöchentliche Unterrichtszeit in der 9. Klasse drei Lektionen.
+3 Die Lektionen Handarbeit werden in Halbklassen unterrichtet.
+In der 5. und 6. Klasse werden zwei weitere Lektionen in Halbklassen
+unterrichtet. Die Verordnung kann in begründeten Fällen Ausnahmen
+vorsehen.
 § 22. 1 Der Bildungsrat regelt die Verwendung der Lehrmittel im Lehrmittel
 Unterricht. Er kann bestimmte Lehrmittel für obligatorisch erklären.
 2 Die Gemeinden stellen die Lehrmittel und die notwendige Ausstattung zur Verfügung.
@@ -207,14 +220,7 @@ der Volksschule sowie einer Vertreterin oder einem Vertreter des Lehrmittelverla
 § 23. Die Lehrperson hat das Recht, im Rahmen des Lehrplans, Gestaltung
 der obligatorischen Lehrmittel, des Schulprogramms und der Beschlüsse des Unterrichts
 der Schulkonferenz den Unterricht frei zu gestalten.
-§ 24.21 Unterrichtssprache ist in der Kindergartenstufe teilweise, Unterrichtsin der Primar- und Sekundarstufe grundsätzlich die Standardsprache. sprache
-§ 25. Schulen mit einem hohen Anteil Fremdsprachiger stellen Zusätzliche
-zusätzliche Angebote zur Verfügung. Diese heben das Leistungsniveau Angebote
-aller Schülerinnen und Schüler, indem sie insbesondere die Deutschkenntnisse der fremdsprachigen Schülerinnen und Schüler verbessern
-sowie die Integration und die Zusammenarbeit zwischen Schule und
-Eltern fördern.
-
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 5
 
@@ -222,11 +228,27 @@ Eltern fördern.
 
 Volksschulgesetz (VSG)
 
+Unterrichtssprache
+
+§ 24.36 Unterrichtssprache in den ersten beiden Jahren nach der
+Einschulung (Kindergartenstufe) ist grundsätzlich die Mundart, ab dem
+dritten Jahr (Primar- und Sekundarstufe) grundsätzlich die Standardsprache.
+
+Zusätzliche
+Angebote
+
+§ 25. Schulen mit einem hohen Anteil Fremdsprachiger stellen
+zusätzliche Angebote zur Verfügung. Diese heben das Leistungsniveau
+aller Schülerinnen und Schüler, indem sie insbesondere die Deutschkenntnisse der fremdsprachigen Schülerinnen und Schüler verbessern
+sowie die Integration und die Zusammenarbeit zwischen Schule und
+Eltern fördern.
+
 B. Organisation
 Klassen
 
-§ 26. 1 Die Schülerinnen und Schüler werden einer Klasse zugeteilt. Die Verordnung bestimmt die Klassengrösse. Für jede Klasse ist
-eine Lehrperson oder sind zwei Lehrpersonen gemeinsam verantwortlich.
+§ 26. 1 Die Schülerinnen und Schüler werden einer Klasse zugeteilt.
+Die Verordnung bestimmt die Klassengrösse. Für jede Klasse ist eine
+Lehrperson oder sind zwei Lehrpersonen gemeinsam verantwortlich.
 2 Der Unterricht findet in der Regel in den Klassen statt. Er kann
 teilweise in anderen, insbesondere in klassenübergreifenden Gruppen
 erteilt werden. Die Klassenbildung nach Leistungsanforderungen ist in
@@ -261,20 +283,18 @@ Ferien
 § 30. Die Schulferien dauern für die Schülerinnen und Schüler
 höchstens 13 Wochen jährlich. Die Verordnung regelt die Berechnung
 der Ferien.
-
-C. Beurteilung und Promotion
-Beurteilung
-
-§ 31. 1 Die Schülerinnen und Schüler der Primar- und Sekundarstufe werden regelmässig beurteilt. Berücksichtigt werden insbesondere
-die Leistung, die Lernentwicklung und das Verhalten.
-2 Die Schülerinnen und Schüler, die Integrative Förderung oder Therapien erhalten, werden auch durch die sonderpädagogischen Fachlehrpersonen beurteilt.
-3 Der Bildungsrat regelt die schriftliche Form der Beurteilung.
 6
 
 Volksschulgesetz (VSG)
 
 412.100
 
+C. Beurteilung und Promotion
+§ 31. 1 Die Schülerinnen und Schüler der Primar- und Sekundar- Beurteilung
+stufe werden regelmässig beurteilt. Berücksichtigt werden insbesondere
+die Leistung, die Lernentwicklung und das Verhalten.
+2 Die Schülerinnen und Schüler, die Integrative Förderung oder Therapien erhalten, werden auch durch die sonderpädagogischen Fachlehrpersonen beurteilt.
+3 Der Bildungsrat regelt die schriftliche Form der Beurteilung.
 § 32. 1 Über die Promotion in die nächste Klasse, den Übertritt in Promotion
 die nächste Stufe und über den Wechsel innerhalb der Sekundarstufe und Übertritte
 entscheiden die betroffenen Lehrpersonen, die Schulleitung und die
@@ -298,22 +318,26 @@ und Schüler durch die Förder- und Regellehrpersonen.
 Schülern mit spezifischen pädagogischen Bedürfnissen.
 4 Aufnahmeunterricht ist der Unterricht für Fremdsprachige, die
 keine Aufnahmeklassen besuchen. Er dient dem Erwerb und der Förderung der deutschen Sprache.
-5 Besondere Klassen sind ausserhalb der Regelklassen geführte
-Lerngruppen. Zulässig sind Einschulungsklassen, Aufnahmeklassen für
-Fremdsprachige sowie Kleinklassen für Schülerinnen und Schüler mit
-besonders hohem Förderbedarf.
-6 Sonderschulung ist die Bildung von Kindern, die in Regel- oder
-Kleinklassen nicht angemessen gefördert werden können.
-§ 35.21 Die Gemeinden bieten Integrative Förderung, Therapien Aufgaben
-und Aufnahmeunterricht an. Sie können auch Besondere Klassen füh- der Gemeinden
-ren. Sie gewährleisten die Sonderschulung.
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 7
 
 412.100
 
 Volksschulgesetz (VSG)
+
+5 Besondere Klassen sind ausserhalb der Regelklassen geführte
+Lerngruppen. Zulässig sind Einschulungsklassen, Aufnahmeklassen für
+Fremdsprachige sowie Kleinklassen für Schülerinnen und Schüler mit
+besonders hohem Förderbedarf.
+6 Sonderschulung ist die Bildung von Kindern, die in Regel- oder
+Kleinklassen nicht angemessen gefördert werden können.
+
+Aufgaben
+der Gemeinden
+
+§ 35.21 Die Gemeinden bieten Integrative Förderung, Therapien
+und Aufnahmeunterricht an. Sie können auch Besondere Klassen führen. Sie gewährleisten die Sonderschulung.
 
 Bestimmungen
 für die Sonderschulung
@@ -348,21 +372,17 @@ kann ohne Abklärung erfolgen.
 der Direktion bezeichneten Klassifikationssystems.
 3 Bei Bedarf können weitere Fachleute beigezogen werden.
 
-Beschluss
-
-§ 39.21 Wird nach durchgeführter schulpsychologischer Abklärung
-unter den Beteiligten keine Einigung erzielt, entscheidet die Schulpflege. Sie berücksichtigt dabei das Kindeswohl und die Auswirkungen
-auf den Schulbetrieb.
-
-Überprüfung
-
-§ 40.21 Die Gemeinden sorgen für die Überprüfung der angeordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
-
 8
 
 Volksschulgesetz (VSG)
 
 412.100
+
+§ 39.21 Wird nach durchgeführter schulpsychologischer Abklärung Beschluss
+unter den Beteiligten keine Einigung erzielt, entscheidet die Schulpflege. Sie berücksichtigt dabei das Kindeswohl und die Auswirkungen
+auf den Schulbetrieb.
+§ 40.21 Die Gemeinden sorgen für die Überprüfung der angeord- Überprüfung
+neten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
 
 4. Abschnitt: Organisation und Organe
 § 41. 1 Die Gemeinden führen die öffentliche Volksschule.
@@ -397,18 +417,18 @@ selbst.
 3 Sie ist verantwortlich für die Planung und Durchführung des
 Unterrichts. Für die Erreichung der Lernziele gemäss Lehrplan sind
 die Schule und insbesondere die Lehrpersonen verantwortlich.
-4 Sie erlässt ein Schulprogramm, das ihre Ziele für die nächsten Jahre
-und die zur Umsetzung vorgesehenen Massnahmen enthält.
-5 Sie sorgt für die Veröffentlichung des Schulprogramms und legt
-Rechenschaft über die Zielerreichung ab.
-
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 9
 
 412.100
 
 Volksschulgesetz (VSG)
+
+4 Sie erlässt ein Schulprogramm, das ihre Ziele für die nächsten Jahre
+und die zur Umsetzung vorgesehenen Massnahmen enthält.
+5 Sie sorgt für die Veröffentlichung des Schulprogramms und legt
+Rechenschaft über die Zielerreichung ab.
 
 Schulleitung
 
@@ -447,17 +467,16 @@ der Schule und den Problemen des Schulalltags auseinander. Sie kann
 der Schulpflege Antrag stellen, insbesondere für die Besetzung der
 Schulleitung.
 
-Schulsekretariat
-
-§ 46. 1 Die Gemeinden können organisatorische und administrative Aufgaben von Schulpflege und Schulleitung einem Schulsekretariat übertragen.
-2 Die Schulsekretärin oder der Schulsekretär ist Schreiberin oder
-Schreiber der Schulpflege.
-
 10
 
 Volksschulgesetz (VSG)
 
 412.100
+
+§ 46. 1 Die Gemeinden können organisatorische und administra- Schulsekretariat
+tive Aufgaben von Schulpflege und Schulleitung einem Schulsekretariat übertragen.
+2 Die Schulsekretärin oder der Schulsekretär ist Schreiberin oder
+Schreiber der Schulpflege.
 
 5. Abschnitt: Qualitätssicherung18
 § 47.18 1 Der Bildungsrat legt die Qualitätsstandards fest.
@@ -487,17 +506,17 @@ A. Schülerinnen und Schüler
 § 50. 1 Der Schulbetrieb orientiert sich am Wohl der Schülerinnen Grundsätze
 und Schüler.
 2 Die Schülerinnen und Schüler erfüllen ihre Pflichten und beteiligen sich aktiv am Schulbetrieb.
-3 Die Schülerinnen und Schüler werden an den sie betreffenden Entscheiden beteiligt, soweit nicht ihr Alter oder andere wichtige Gründe
-dagegen sprechen. Das Organisationsstatut und das Schulprogramm
-sehen eine dem Alter und dem Entwicklungsstand entsprechende Mitverantwortung und Mitsprache der Schülerinnen und Schüler vor.
-
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 11
 
 412.100
 
 Volksschulgesetz (VSG)
+
+3 Die Schülerinnen und Schüler werden an den sie betreffenden Entscheiden beteiligt, soweit nicht ihr Alter oder andere wichtige Gründe
+dagegen sprechen. Das Organisationsstatut und das Schulprogramm
+sehen eine dem Alter und dem Entwicklungsstand entsprechende Mitverantwortung und Mitsprache der Schülerinnen und Schüler vor.
 
 Meldepflicht
 
@@ -537,8 +556,6 @@ Unterricht und werden erzieherisch begleitet.
 Sonderschulung
 
 § 53. 1 Gefährdet eine Schülerin oder ein Schüler andere Personen oder beeinträchtigt sie oder er den Schulbetrieb in schwer wiegender Weise, kann die Schulpflege eine Sonderschulung anordnen.
-2 Stimmen die Eltern einer Sonderschulung mit Fremdplatzierung
-nicht zu, informiert die Schulpflege die für die Anordnung von Kindesschutzmassnahmen zuständige Behörde.
 
 12
 
@@ -546,6 +563,8 @@ Volksschulgesetz (VSG)
 
 412.100
 
+2 Stimmen die Eltern einer Sonderschulung mit Fremdplatzierung
+nicht zu, informiert die Schulpflege die für die Anordnung von Kindesschutzmassnahmen zuständige Behörde.
 3 In dringenden Fällen kann die Schulpflege unter Mitteilung an
 die für die Kindesschutzmassnahmen zuständige Behörde einen sofortigen Schulausschluss beschliessen und vorsorgliche Massnahmen, insbesondere eine Heimeinweisung, veranlassen.
 
@@ -574,8 +593,7 @@ Pflichten verantwortlich.
 Elternbildungskursen.
 2 Bei Eltern, die ihren Elternpflichten gemäss § 57 nicht oder ungenügend nachkommen, kann die Schulpflege den Besuch eines Elternbildungskurses anordnen.
 3 Die Kurskosten sind im Rahmen des Kostendeckungs- und Äquivalenzprinzips von den Eltern zu tragen.
-
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 13
 
@@ -630,6 +648,7 @@ des Kantons
 § 61.30 1 Der Kanton übernimmt 20% der Besoldung für die dem
 Lehrpersonalgesetz8 unterstehenden Lehrpersonen. Er übernimmt den
 gleichen Anteil an den Aufwendungen für berufliche Vorsorge, Versicherungen, Abfindungen und Entschädigungen.
+
 14
 
 Volksschulgesetz (VSG)
@@ -671,7 +690,7 @@ und des Einzelunterrichts.33
 gung von Sonderschulen und Schulheimen. Sie setzt voraus, dass die Kantons an die
 Einrichtungen einem öffentlichen Bedürfnis entsprechen und die übri- Sonderschulung
 gen bundesrechtlichen Voraussetzungen für die Anerkennung erfüllen.
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 15
 
@@ -763,7 +782,7 @@ Person mit abgeschlossener Lehrerausbildung erteilt werden.
 § 70.34 1 Die Privatschulen und der Privatunterricht werden von Aufsicht
 der Direktion beaufsichtigt. Diese kann geeignete Anordnungen treffen, wenn begründete Zweifel bestehen, ob in Privatschulen oder im
 Privatunterricht die Lernziele erreicht werden oder die Bewilligungsvoraussetzungen für die Privatschulen noch gegeben sind.
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 17
 
@@ -861,7 +880,7 @@ höchstens jedoch während fünf Jahren ab Inkrafttreten dieses Gesetzes,
 kann die Direktion für die Weiterbildung der Lehrpersonen und für
 Umsetzungsarbeiten zusätzlich unterrichtsfreie Zeit für die Schülerinnen und Schüler von insgesamt höchstens 15 Tagen festlegen.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 19
 
@@ -971,7 +990,7 @@ ABl 2004, 927.
 16 SR 210.
 2
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 21
 
@@ -1012,6 +1031,10 @@ seit 1. Januar 2012.
 34 Fassung gemäss G über die Administrativmassnahmen bei Lehrpersonen an
 der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+35 Eingefügt durch G vom 6. Dezember 2010 (OS 66, 531; ABl 2010, 1221). In
+Kraft seit 1. August 2012.
+36 Fassung gemäss Änderung vom 15. Mai 2011 (OS 67, 559; ABl 2010, 391). In
+Kraft seit 1. August 2012.
 18
 
 22
