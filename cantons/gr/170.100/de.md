@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50224/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/50230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -41,12 +41,13 @@ weitere Verteilung aus.
 wird durch die Zahl der noch nicht zugeteilten Sitze geteilt. Die
 nächsthöhere ganze Zahl über dem Ergebnis bildet die zweite
 Verteilungszahl. Jeder Kreis, dessen Bevölkerung diese Zahl
-nicht erreicht, erhält einen Sitz, er scheidet für die weitere Verteilung aus.
+nicht erreicht, erhält einen Sitz, er scheidet für die weitere
+Verteilung aus.
 
 1) GRP 2005/2006, 818
 2) BR 110.100
 
-1.01.2008
+01.08.2012
 
 1
 
@@ -67,9 +68,6 @@ Wahlbeschwerden
 
 Sessionen
 
-Beginn der
-Amtsdauer
-
 Dieses Verfahren wird wiederholt, bis die verbleibenden Kreise
 die letzte Verteilungszahl erreichen.
 Hauptverteilung:
@@ -84,6 +82,7 @@ Abgeordneten jeweils vor den Kreiswahlen im Kantonsamtsblatt bekannt.
 Art. 4
 Jeder Kreis wählt so viele Stellvertreterinnen und Stellvertreter, als er Abgeordnete zu wählen hat, höchstens jedoch zehn.
 Art. 5
+1
 Das Ratssekretariat unterbreitet eine bei der Standeskanzlei eingegangene Beschwerde unverzüglich der Präsidentin oder dem Präsidenten des
 Wahlbüros zur Vernehmlassung, ordnet, falls nötig, weitere Erhebungen
 an und legt die Akten der Kommission für Justiz und Sicherheit vor.
@@ -93,8 +92,6 @@ Antrag zur Entscheidung vor.
 3
 Den beanstandeten Abgeordneten ist der Einsitz bis zur Erledigung der
 Beschwerdeangelegenheiten durch den Grossen Rat gestattet. Bei der Behandlung haben sie in Ausstand zu treten.
-1
-
 Art. 6
 Der Grosse Rat versammelt sich zu den in der Geschäftsordnung 1)
 festgelegten Sessionen.
@@ -103,74 +100,93 @@ Zusätzliche Sessionen finden statt, wenn der Grosse Rat oder die Präsidentenko
 verlangen.
 1
 
-Art. 7
-Die Amtsdauer beginnt jeweils am 1. August nach den Neuwahlen.
-
 1) BR 170.140
 
 2
 
-1.01.2008
+01.08.2012
 
 Gesetz über den Grossen Rat
 
 170.100
 
+Art. 7 1)
+Die Amtsdauer beginnt jeweils am ersten Tag der Augustsession nach den Beginn der
+Amtsdauer
+Neuwahlen.
 Art. 8
 Die bisherige Standespräsidentin oder der bisherige Standespräsident be- Konstituierende
 Sitzung
 ruft den neu gewählten Grossen Rat zur konstituierenden Sitzung ein.
 Art. 9
+1
 Nach der Eröffnung der konstituierenden Sitzung beziehungsweise der Wahl des
 ersten Session eines neuen Amtsjahres erfolgt die Wahl der Präsidentin Präsidiums
-oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten des
-Grossen Rats.
+oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten
+des Grossen Rats.
 2
 Die Präsidentin oder der Präsident des Grossen Rats führt den Titel
 „Standespräsidentin“ beziehungsweise „Standespräsident“.
 3
 Die Wahl des Präsidiums erfolgt für ein Amtsjahr.
-1
-
 Art. 10
-1
-Das älteste der anwesenden amtsältesten Mitglieder beziehungsweise die Vereidigung und
-abtretende Standespräsidentin oder der abtretende Standespräsident nimmt Amtsgelübde
-der neu gewählten Standespräsidentin oder dem neu gewählten Standespräsidenten den Eid oder das Amtsgelübde ab.
-2
-Sobald die Standespräsidentin oder der Standespräsident den Eid oder
-das Amtsgelübde abgelegt hat, nimmt sie oder er jenen Ratsmitgliedern
-und Stellvertreterinnen oder Stellvertretern den Eid oder das Amtsgelübde
-ab, die seit ihrer Wahl oder Wiederwahl erstmals Einsitz genommen haben.
+1 2)
+Das älteste der anwesenden amtsältesten Mitglieder beziehungsweise Vereidigung und
+die abtretende Standespräsidentin oder der abtretende Standespräsident Amtsgelübde
+nimmt zu Beginn der Amtsdauer oder Session seit ihrer Wahl oder
+Wiederwahl erstmals Einsitz nehmenden Ratsmitgliedern sowie
+Stellvertreterinnen oder Stellvertretern und nach der Wahl durch den
+Grossen Rat der neu gewählten Standespräsidentin oder dem neu
+gewählten Standespräsidenten den Eid oder das Amtsgelübde ab.
+2 3)
+Wer erst später erstmals im Rat einsitzt, dem nimmt die
+Standespräsidentin oder der Standespräsident nachträglich den Eid oder
+das Amtsgelübde ab.
 3
-Wer erst später erstmals im Rat einsitzt, dem nimmt die Standespräsidentin oder der Standespräsident nachträglich den Eid oder das Amtsgelübde
-ab.
+... 4)
 Art. 11
-1
 Beim Eintritt in den Grossen Rat orientiert jedes Ratsmitglied die Angaben zu den
 Tätigkeiten der
 Präsidentenkonferenz schriftlich über:
 Grossratsmitglieder
 a) seine berufliche Tätigkeit;
-b) seine Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen
-Rechts;
-c) dauernde Leitungs- und Beratungsfunktionen für bündnerische,
-schweizerische und internationale Interessengruppen.
-2
-Die Änderungen werden zu Beginn jedes Amtsjahres durch das Ratssekretariat erhoben. Das Register über die Tätigkeiten der Grossratsmitglieder
-ist öffentlich.
-Art. 12
-Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten, die Amtsgeheimnis
-ihrer Natur nach oder gemäss besonderer Vorschrift geheim sind, zur Ver1.01.2008
+1
+
+1) Fassung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
+
+2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
+2) Fassung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
+
+2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
+3) Fassung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
+
+2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
+4) Aufgehoben gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13;
+
+GRP 2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
+01.08.2012
 
 3
 
 170.100
 
 Gesetz über den Grossen Rat
-schwiegenheit verpflichtet.
+b)
+
+seine Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen
+Rechts;
+c) dauernde Leitungs- und Beratungsfunktionen für bündnerische,
+schweizerische und internationale Interessengruppen.
+2
+Die Änderungen werden zu Beginn jedes Amtsjahres durch das Ratssekretariat erhoben. Das Register über die Tätigkeiten der Grossratsmitglieder ist öffentlich.
+
+Amtsgeheimnis
 
 Vorsitz
+
+Art. 12
+Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten, die
+ihrer Natur nach oder gemäss besonderer Vorschrift geheim sind, zur Verschwiegenheit verpflichtet.
 
 II.
 
@@ -186,7 +202,8 @@ Die Standespräsidentin oder der Standespräsident bereitet die Sitzungen
 des Grossen Rates und der Präsidentenkonferenz vor, leitet sie und sorgt
 für ihren geordneten Verlauf.
 2
-Sie oder er vertritt den Grossen Rat nach aussen und führt den Geschäftsverkehr mit der Regierung.
+Sie oder er vertritt den Grossen Rat nach aussen und führt den
+Geschäftsverkehr mit der Regierung.
 3
 Die Standesvizepräsidentin oder der Standesvizepräsident übernimmt die
 Aufgabe der Standespräsidentin beziehungsweise des Standespräsidenten,
@@ -198,8 +215,6 @@ Vorsitz.
 2.
 Zusammensetzung
 
-Stellung
-
 4
 
 PRÄSIDENTENKONFERENZ
@@ -208,21 +223,23 @@ Art. 14
 1
 Der Präsidentenkonferenz gehören von Amtes wegen an die Standespräsidentin oder der Standespräsident als Vorsitzende oder Vorsitzender,
 die Standesvizepräsidentin oder der Standesvizepräsident und die Präsidentinnen oder Präsidenten der im Grossen Rat vertretenen Fraktionen beziehungsweise im Verhinderungsfalle deren Stellvertreterinnen oder Stellvertreter.
-2
-Die Kanzleidirektorin oder der Kanzleidirektor und die Leiterin oder der
-Leiter des Ratssekretariates nehmen an den Sitzungen mit beratenden
-Stimmen teil.
-Art. 15
-Die Präsidentenkonferenz ist das Leitungs- und Koordinationsorgan des
-Rates.
 
-1.01.2008
+01.08.2012
 
 Gesetz über den Grossen Rat
 
-3.
-
 170.100
+
+Die Kanzleidirektorin oder der Kanzleidirektor und die Leiterin oder der
+Leiter des Ratssekretariates nehmen an den Sitzungen mit beratenden
+Stimmen teil.
+2
+
+Art. 15
+Die Präsidentenkonferenz ist das Leitungs- und Koordinationsorgan des Stellung
+Rates.
+
+3.
 
 FRAKTIONEN
 
@@ -261,34 +278,41 @@ Er legt die Kommissionsgrössen selbstständig fest, soweit diese nicht
 durch Gesetz oder Verordnung bestimmt sind.
 3
 Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre.
-4
-Die Amtsdauer für die Kommissionspräsidentinnen oder -präsidenten beträgt maximal zwei Jahre. Die ständigen Kommissionen konstituieren sich
-selber.
-Art. 19
-Der Grosse Rat kann für die Vorberatung von Geschäften nichtständige Nichtständige
-Kommissionen einsetzen, namentlich wenn das Geschäft nicht in den Auf- Kommissionen
-gabenbereich einer ständigen Kommission fällt oder um eine ausgewogene Auslastung der ständigen Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich selber.
-Art. 20
-1
-Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Ju- Parlamentarische
-stizverwaltung der besonderen Klärung, kann der Grosse Rat nach Anhö- Untersuchungskommission
-1.01.2008
+4 1)
+Die Amtsdauer für die Kommissionspräsidentinnen oder -präsidenten
+beträgt in der Regel zwei Jahre. Die ständigen Kommissionen
+konstituieren sich selber.
+1) Fassung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
+
+2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
+01.08.2012
 
 5
 
 170.100
 
-Gesetz über den Grossen Rat
-ren der Regierung beziehungsweise der obersten Gerichtsbehörden eine
-parlamentarische Untersuchungskommission einsetzen.
-2
-Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem
-Grossen Rat Bericht und stellt Antrag.
+Nichtständige
+Kommissionen
+
+Parlamentarische
+Untersuchungskommission
 
 Geschäftsverkehr
 zwischen
 Kommissionen
 
+Gesetz über den Grossen Rat
+
+Art. 19
+Der Grosse Rat kann für die Vorberatung von Geschäften nichtständige
+Kommissionen einsetzen, namentlich wenn das Geschäft nicht in den Aufgabenbereich einer ständigen Kommission fällt oder um eine ausgewogene Auslastung der ständigen Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich selber.
+Art. 20
+1
+Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Justizverwaltung der besonderen Klärung, kann der Grosse Rat nach Anhören der Regierung beziehungsweise der obersten Gerichtsbehörden eine
+parlamentarische Untersuchungskommission einsetzen.
+2
+Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem
+Grossen Rat Bericht und stellt Antrag.
 Art. 21
 Die Kommissionen sind Leitkommissionen in ihrem Strategie-, Kontrollund Fachbereich. Sie sorgen dafür, dass weitere interessierte Kommissionen an der Meinungsbildung mitwirken können.
 2
@@ -300,9 +324,7 @@ Standeskanzlei
 
 Ratssekretariat
 
-Taggelder,
-Spesen- und
-Fraktionsentschädigungen
+6
 
 RATSDIENSTE UND PROTOKOLLFÜHRUNG
 
@@ -311,6 +333,11 @@ Die Standeskanzlei ist die allgemeine Stabsstelle des Grossen Rates.
 Art. 23
 Das Ratssekretariat steht den Ratsorganen sowie einzelnen Ratsmitgliedern für die Verrichtung ihrer parlamentarischen Arbeit zur Verfügung und
 führt das Protokoll.
+
+01.08.2012
+
+Gesetz über den Grossen Rat
+
 Art.
 
 24 1)
@@ -320,21 +347,13 @@ Art.
 ENTSCHÄDIGUNG DER RATSMITGLIEDER UND
 FRAKTIONEN
 
+170.100
+
 Art. 25
-Die Höhe der Taggelder und Spesenentschädigungen für die Präsidentin
-oder den Präsidenten und die Mitglieder sowie der jeweilige Beitrag an
-die Kosten der Fraktionen für die Sekretariatsarbeiten und die Vorbereitung der Ratsgeschäfte wird durch Verordnung des Grossen Rates festgesetzt.
-
-1) Aufgehoben gemäss Art. 59 Gesetz über den Finanzhaushalt und die Finanz-
-
-aufsicht des Kantons Graubünden; BR 710.100; am 1. Januar 2008 in Kraft
-getreten.
-
-6
-
-1.01.2008
-
-Gesetz über den Grossen Rat
+Die Höhe der Taggelder und Spesenentschädigungen für die Präsidentin Taggelder,
+und
+oder den Präsidenten und die Mitglieder sowie der jeweilige Beitrag an SpesenFraktionsdie Kosten der Fraktionen für die Sekretariatsarbeiten und die Vorberei- entschädigungen
+tung der Ratsgeschäfte wird durch Verordnung des Grossen Rates festgesetzt.
 
 III.
 
@@ -343,8 +362,6 @@ Informationsrechte und Amtsgeheimnis
 1.
 
 RATSMITGLIEDER
-
-170.100
 
 Art. 26
 1
@@ -355,9 +372,9 @@ Recht auf Auskünfte.
 Sie können in die Unterlagen zu den Ratsgeschäften Einsicht nehmen,
 soweit diese nicht dem Amtsgeheimnis unterliegen.
 3
-Wird die Auskunft oder die Akteneinsicht ganz oder teilweise verweigert,
-entscheidet die Präsidentenkonferenz nach mündlicher Anhörung des
-Ratsmitgliedes und der Regierung.
+Wird die Auskunft oder die Akteneinsicht ganz oder teilweise
+verweigert, entscheidet die Präsidentenkonferenz nach mündlicher
+Anhörung des Ratsmitgliedes und der Regierung.
 
 2.
 
@@ -371,39 +388,27 @@ schäfte das Recht, die zweckdienlichen Auskünfte einzuholen und nach 1.
 AkteneinsichtsAnhören der Regierung, der obersten Gerichtsbehörde oder der Aufsichts- recht
 kommissionen über die Notare und die Rechtsanwälte in die erforderlichen Amtsakten Einsicht zu nehmen.
 2
-Die gemäss diesem Abschnitt bestehenden Informations- und Prüfungsrechte gegenüber den Gerichten und Aufsichtskommissionen über die Notare und die Rechtsanwälte beziehen sich in jedem Fall nur auf Fragen der
-Geschäftsführung und Justizverwaltung.
-Art. 28
-2. Weitere
-Die Kommissionen können im Rahmen ihres Auftrages überdies:
-Informationsa) im Einverständnis mit der zuständigen Departementsvorsteherin oder rechte
-dem zuständigen Departementsvorsteher Sachbearbeitende der Verwaltung zum Geschäft befragen;
-b) Besichtigungen vornehmen;
-c) aussenstehende Sachverständige zu Befragungen beiziehen oder bei
-ihnen Gutachten in Auftrag geben;
-d) Vertreterinnen oder Vertreter interessierter Kreise anhören.
-Art. 29
-Der Geschäftsprüfungskommission stehen alle Informationsrechte zu, Geschäftsprüfungswelche sie zur Erfüllung der ihr übertragenen Aufgaben benötigt.
-kommission
-2
-Die Informationsrechte bestehen gegenüber allen kantonalen Verwal- 1. Allgemeines
-tungsstellen und öffentlich-rechtlichen Institutionen des Kantons, soweit
-1
+Die gemäss diesem Abschnitt bestehenden Informations- und Prüfungsrechte gegenüber den Gerichten und Aufsichtskommissionen über die No-
 
-1.01.2008
+1) Aufgehoben gemäss Art. 59 Gesetz über den Finanzhaushalt und die Finanz-
+
+aufsicht des Kantons Graubünden; BR 710.100; am 1. Januar 2008 in Kraft
+getreten.
+01.08.2012
 
 7
 
 170.100
 
 Gesetz über den Grossen Rat
-sie der Oberaufsicht des Kantons unterstehen.
-3
-Bei den übrigen Institutionen beschränken sich die Informationsrechte
-auf diejenigen Geschäfte, welche vom Kanton direkt oder indirekt subventioniert werden.
-4 1)
-Im Bereich der Justiz ist die Aufsicht der Geschäftsprüfungskommission auf die finanziellen Aspekte beschränkt. In diesem Bereich verfügt
-die Geschäftsprüfungskommission über die gleichen besonderen Informationsrechte wie die Kommission für Justiz und Sicherheit.
+tare und die Rechtsanwälte beziehen sich in jedem Fall nur auf Fragen der
+Geschäftsführung und Justizverwaltung.
+
+2. Weitere
+Informationsrechte
+
+Geschäftsprüfungskommission
+1. Allgemeines
 
 2. Prüfungsunterlagen und
 Akteneinsichtsrecht
@@ -411,11 +416,28 @@ Akteneinsichtsrecht
 3. Auskünfte und
 Berichte
 
-4. Inspektionen
-und Besichtigungen
-
-5. Befragungen
-
+Art. 28
+Die Kommissionen können im Rahmen ihres Auftrages überdies:
+a) im Einverständnis mit der zuständigen Departementsvorsteherin oder
+dem zuständigen Departementsvorsteher Sachbearbeitende der Verwaltung zum Geschäft befragen;
+b) Besichtigungen vornehmen;
+c) aussenstehende Sachverständige zu Befragungen beiziehen oder bei
+ihnen Gutachten in Auftrag geben;
+d) Vertreterinnen oder Vertreter interessierter Kreise anhören.
+Art. 29
+1
+Der Geschäftsprüfungskommission stehen alle Informationsrechte zu,
+welche sie zur Erfüllung der ihr übertragenen Aufgaben benötigt.
+2
+Die Informationsrechte bestehen gegenüber allen kantonalen Verwaltungsstellen und öffentlich-rechtlichen Institutionen des Kantons, soweit
+sie der Oberaufsicht des Kantons unterstehen.
+3
+Bei den übrigen Institutionen beschränken sich die Informationsrechte
+auf diejenigen Geschäfte, welche vom Kanton direkt oder indirekt
+subventioniert werden.
+4 1)
+Im Bereich der Justiz ist die Aufsicht der Geschäftsprüfungskommission auf die finanziellen Aspekte beschränkt. In diesem Bereich verfügt
+die Geschäftsprüfungskommission über die gleichen besonderen Informationsrechte wie die Kommission für Justiz und Sicherheit.
 Art. 30
 Die Geschäftsprüfungskommission ist befugt, von der Regierung Akten
 einzuverlangen und in sämtliche kantonalen Akten Einsicht zu nehmen,
@@ -425,30 +447,40 @@ Art. 31
 Die Geschäftsprüfungskommission kann bei allen Geschäften Mitglieder
 der Regierung zu ihren Sitzungen einladen. Diese haben der Geschäftsprüfungskommission alle notwendigen Auskünfte zur Erfüllung ihrer Aufgaben zu erteilen. Sie sind befugt, ihre Mitarbeitenden zur Beratung beizuziehen.
 2
-Nach vorgängiger Orientierung der zuständigen Departementsvorsteherin
-oder des zuständigen Departementsvorstehers kann die Geschäftsprüfungskommission zweckdienliche Auskünfte auch bei den Dienststellen
-und öffentlichen Unternehmen des Kantons direkt einholen.
-3
-Zu speziellen Geschäften kann die Geschäftsprüfungskommission von
-der Regierung und den einzelnen Departementsvorsteherinnen oder Departementsvorstehern schriftliche Berichte und Stellungnahmen einverlangen.
-Art. 32
-Die Geschäftsprüfungskommission ist befugt, in der Regel nach vorgängiger Orientierung der zuständigen Departementsvorsteherin oder des zuständigen Departementsvorstehers Inspektionen und Besichtigungen in
-der Staatsverwaltung, bei den öffentlichen Unternehmen und bei den Institutionen, welchen der Kanton öffentliche Aufgaben überträgt oder erhebliche finanzielle Zuwendungen erbringt, vorzunehmen.
-Art. 33
-1
-Zur Abklärung schwieriger und wichtiger Fälle kann die Geschäftsprüfungskommission nach vorgängiger Orientierung der zuständigen Depar1) Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 1, AGS 2006,
+Nach
+vorgängiger
+Orientierung
+der
+zuständigen
+Departementsvorsteherin oder des zuständigen Departementsvorstehers
+1) Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 1, AGS 2006,
 
 KA 4571; am 1. Januar 2008 in Kraft getreten.
 
 8
 
-1.01.2008
+01.08.2012
 
 Gesetz über den Grossen Rat
 
 170.100
 
-tementsvorsteherin oder des zuständigen Departementsvorstehers jede
+kann die Geschäftsprüfungskommission zweckdienliche Auskünfte auch
+bei den Dienststellen und öffentlichen Unternehmen des Kantons direkt
+einholen.
+3
+Zu speziellen Geschäften kann die Geschäftsprüfungskommission von
+der Regierung und den einzelnen Departementsvorsteherinnen oder Departementsvorstehern schriftliche Berichte und Stellungnahmen einverlangen.
+Art. 32
+Die Geschäftsprüfungskommission ist befugt, in der Regel nach vorgängi- 4. Inspektionen
+Besichtiger Orientierung der zuständigen Departementsvorsteherin oder des zu- und
+gungen
+ständigen Departementsvorstehers Inspektionen und Besichtigungen in
+der Staatsverwaltung, bei den öffentlichen Unternehmen und bei den Institutionen, welchen der Kanton öffentliche Aufgaben überträgt oder erhebliche finanzielle Zuwendungen erbringt, vorzunehmen.
+Art. 33
+1
+Zur Abklärung schwieriger und wichtiger Fälle kann die Geschäftsprü- 5. Befragungen
+fungskommission nach vorgängiger Orientierung der zuständigen Departementsvorsteherin oder des zuständigen Departementsvorstehers jede
 Person aus der Verwaltung und weitere Personen, soweit sie unmittelbar
 mit öffentlich-rechtlichen Aufgaben des Kantons betraut sind, befragen.
 Auf Verlangen kann dies auch ohne Beisein einer vorgesetzten Person geschehen.
@@ -456,6 +488,7 @@ Auf Verlangen kann dies auch ohne Beisein einer vorgesetzten Person geschehen.
 Aus den wahrheitsgetreuen Äusserungen dürfen den Befragten keinerlei
 Nachteile erwachsen.
 Art. 34
+1
 Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Auf- Kommission für
 und Sichersicht bezüglich Geschäftsführung und Justizverwaltung, sofern dies zur Justiz
 heit;
@@ -467,34 +500,39 @@ b) die Präsidentinnen oder die Präsidenten zu den Beratungen beiziehen
 und zu den Rechenschaftsberichten befragen;
 c) die Herausgabe von Akten verlangen und in sämtliche Akten Einsicht
 nehmen;
-d) in der Regel nach vorgängiger Orientierung der zuständigen Präsidentin oder des zuständigen Präsidenten Inspektionen vornehmen;
-e) in der Regel nach vorgängiger Orientierung der zuständigen Präsidentin oder des zuständigen Präsidenten jede Person aus der Justizverwaltung oder der Behörde anhören, auch in Abwesenheit der Vorgesetzten beziehungsweise des Vorgesetzten oder der Präsidentin beziehungsweise des Präsidenten.
-2
-Die Präsidentinnen oder die Präsidenten haben der Kommission für Justiz und Sicherheit alle zur Erfüllung ihrer Aufgaben notwendigen Auskünfte zu erteilen.
-1
-
-Art. 35
-1
-Parlamentarische
-Die parlamentarische Untersuchungskommission kann:
-Untersuchungsa) Personen aus der Verwaltung als Zeugen einvernehmen;
-kommission
-b) Auskunftspersonen befragen;
-c) von Amtsstellen, Behördenmitgliedern und Personen aus der Verwaltung mündliche und schriftliche Auskünfte einholen;
-d) Sachverständige beiziehen;
-e) die Herausgabe sämtlicher Amtsakten verlangen, die sie zur Erfüllung
-ihres Auftrages benötigt;
-f) Augenscheine vornehmen.
-
-1.01.2008
+d) in der Regel nach vorgängiger Orientierung der zuständigen
+Präsidentin oder des zuständigen Präsidenten Inspektionen
+vornehmen;
+e) in der Regel nach vorgängiger Orientierung der zuständigen
+Präsidentin oder des zuständigen Präsidenten jede Person aus der
+01.08.2012
 
 9
 
 170.100
 
 Gesetz über den Grossen Rat
-Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen der Zivilprozessordnung 1).
+Justizverwaltung oder der Behörde anhören, auch in Abwesenheit der
+Vorgesetzten beziehungsweise des Vorgesetzten oder der Präsidentin
+beziehungsweise des Präsidenten.
 2
+Die Präsidentinnen oder die Präsidenten haben der Kommission für Justiz und Sicherheit alle zur Erfüllung ihrer Aufgaben notwendigen Auskünfte zu erteilen.
+
+Parlamentarische
+Untersuchungskommission
+
+Art. 35
+Die parlamentarische Untersuchungskommission kann:
+a) Personen aus der Verwaltung als Zeugen einvernehmen;
+b) Auskunftspersonen befragen;
+c) von Amtsstellen, Behördenmitgliedern und Personen aus der Verwaltung mündliche und schriftliche Auskünfte einholen;
+d) Sachverständige beiziehen;
+e) die Herausgabe sämtlicher Amtsakten verlangen, die sie zur
+Erfüllung ihres Auftrages benötigt;
+f) Augenscheine vornehmen.
+2
+Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen der Zivilprozessordnung 1).
+1
 
 3.
 
@@ -519,51 +557,45 @@ Art. 37
 Wenn die Behörde am Amtsgeheimnis festhält, begründet sie ihren Entscheid zuhanden der Kommission. Sie kann anstelle von Auskünften oder
 der Herausgabe von Akten einen besonderen Bericht erstatten.
 2
-Hält eine Kommission nach dem Entscheid der Behörde an ihrem Begehren auf Aktenherausgabe fest, sind ihr die Akten zu überweisen.
+Hält eine Kommission nach dem Entscheid der Behörde an ihrem
+Begehren auf Aktenherausgabe fest, sind ihr die Akten zu überweisen.
 Art. 38
 Eine Entbindung vom Amtsgeheimnis entfällt bei Begehren um Auskunft
 und Aktenherausgabe sowie bei Einvernahmen durch die parlamentarische
 Untersuchungskommission.
 
-IV.
-
-Allgemeine Verfahrensordnung
-
-Einberufung
-
-Art. 39
-Die Standespräsidentin oder der Standespräsident beruft den Grossen Rat
-jeweils mindestens 14 Tage vor der Eröffnung ein.
-
-Stellvertretung
-
-Art. 40
-Ist ein Mitglied verhindert, an einer Session des Rates teilzunehmen, so ist
-es durch eine Stellvertreterin oder einen Stellvertreter zu ersetzen. Über die
-Zulassung entscheidet, wenn dagegen Einspruch erhoben wird, der Rat.
-
-Beschlussfähigkeit
-
-Art. 41
-1
-Um gültige Beschlüsse fassen zu können, muss wenigstens die Hälfte aller Mitglieder bei der Verhandlung und der Abstimmung anwesend sein.
-2
-Soweit infolge gesetzlicher Ausstandsgründe die Hälfte der Mitgliederzahl nicht erreicht wird, ist der Rat gleichwohl beschlussfähig.
-
 1) BR 320.000
 
 10
 
-1.01.2008
+01.08.2012
 
 Gesetz über den Grossen Rat
 
+IV.
+
 170.100
 
+Allgemeine Verfahrensordnung
+
+Art. 39
+Die Standespräsidentin oder der Standespräsident beruft den Grossen Rat Einberufung
+jeweils mindestens 14 Tage vor der Eröffnung ein.
+Art. 40
+Ist ein Mitglied verhindert, an einer Session des Rates teilzunehmen, so ist Stellvertretung
+es durch eine Stellvertreterin oder einen Stellvertreter zu ersetzen. Über die
+Zulassung entscheidet, wenn dagegen Einspruch erhoben wird, der Rat.
+Art. 41
+1
+Um gültige Beschlüsse fassen zu können, muss wenigstens die Hälfte al- Beschlussfähigkeit
+ler Mitglieder bei der Verhandlung und der Abstimmung anwesend sein.
+2
+Soweit infolge gesetzlicher Ausstandsgründe die Hälfte der Mitgliederzahl nicht erreicht wird, ist der Rat gleichwohl beschlussfähig.
 Art. 42
 Die Mitglieder sind zu regelmässigem Sitzungsbesuch verpflichtet. Ver- Präsenzpflicht
 hinderungen sind der Präsidentin oder dem Präsidenten bekanntzugeben.
 Art. 43
+1
 Die Mitglieder des Grossen Rates haben im Rat und in den Kommissio- Ausstand
 nen in den Ausstand zu treten bei der Behandlung von Geschäften, an denen sie selbst, ihre Ehegattin oder ihr Ehegatte, die eingetragene Partnerin
 oder der eingetragene Partner, eine Person, mit welcher sie eine faktische
@@ -581,28 +613,26 @@ Die Ausstandsordnung für die Mitglieder des Grossen Rates findet auch
 auf die Protokollführerin oder den Protokollführer Anwendung.
 4
 Ausstandsfragen entscheiden der Grosse Rat und die Kommissionen unter Ausschluss der Betroffenen.
-1
 
-Art. 44
-Der Grosse Rat kann ausnahmsweise beschliessen, die Verhandlungen un- Öffentlichkeit
-ter Ausschluss der Öffentlichkeit zu führen. Hierüber wird in geheimer
-Abstimmung entschieden.
-Art.
-
-45 1)
-
-1) Aufgehoben gemäss Artikel 26, Ziffer 1 Sprachengesetz, BR 492.100; am 1.
-
-Januar 2008 in Kraft getreten.
-1.01.2008
+01.08.2012
 
 11
 
 170.100
 
+Gesetz über den Grossen Rat
+
+Öffentlichkeit
+
+Art. 44
+Der Grosse Rat kann ausnahmsweise beschliessen, die Verhandlungen unter Ausschluss der Öffentlichkeit zu führen. Hierüber wird in geheimer
+Abstimmung entschieden.
+
 Grundsatzbeschluss
 
-Gesetz über den Grossen Rat
+Art.
+
+45 1)
 
 V.
 
@@ -616,8 +646,8 @@ Art. 46
 1
 Der Grosse Rat kann im eigenen Kompetenzbereich sowie zu den Planungen der Regierung Grundsatzbeschlüsse fassen.
 2
-Diese verpflichten das zuständige Organ, in die vorgegebene Richtung zu
-planen oder Lösungen zu entwickeln.
+Diese verpflichten das zuständige Organ, in die vorgegebene Richtung
+zu planen oder Lösungen zu entwickeln.
 3
 Grundsatzbeschlüsse können nur von Kommissionen, Fraktionen und
 von der Regierung eingebracht werden.
@@ -645,33 +675,31 @@ Fragestunde
 Art. 49
 In der Fragestunde können Ratsmitglieder Fragen stellen, die einen Sachbereich betreffen und sich einfach beantworten lassen.
 
-Antrag auf
-Direktbeschluss
+1) Aufgehoben gemäss Artikel 26, Ziffer 1 Sprachengesetz, BR 492.100; am 1.
 
-Parlamentarische
-Initiative
+Januar 2008 in Kraft getreten.
 
 12
 
+01.08.2012
+
+170.100
+
+Gesetz über den Grossen Rat
+
 Art. 50
 1
-Mit dem Antrag auf Direktbeschluss kann verlangt werden, dass der
-Grosse Rat im Bereich seiner eigenen Zuständigkeit einen Beschluss fasst.
+Mit dem Antrag auf Direktbeschluss kann verlangt werden, dass der Antrag auf
+Grosse Rat im Bereich seiner eigenen Zuständigkeit einen Beschluss fasst. Direktbeschluss
 2
 Gegenstand eines solchen Antrages kann insbesondere die Ausübung
 bundesstaatlicher Mitwirkungsrechte sein.
 Art. 51
-Mit der parlamentarischen Initiative kann ein ausgearbeiteter Entwurf für
-den Erlass, die Änderung oder Aufhebung einer Verfassungsbestimmung,
+Mit der parlamentarischen Initiative kann ein ausgearbeiteter Entwurf für Parlamentarische
+den Erlass, die Änderung oder Aufhebung einer Verfassungsbestimmung, Initiative
 eines Gesetzes, einer grossrätlichen Verordnung oder eines Grossratsbeschlusses eingereicht werden.
 
-1.01.2008
-
-Gesetz über den Grossen Rat
-
 2.
-
-170.100
 
 BESCHWERDEN
 
@@ -702,28 +730,12 @@ Spesenvergütung an die Parteien.
 Mutwilligen Beschwerdeführern kann er überdies eine Busse bis zu 500
 Franken auferlegen.
 
-3.
-
-AUFSICHTSBESCHWERDEN
-
-Art. 56
-1
-An den Grossen Rat gerichtete Aufsichtsbeschwerden gegen die Regie- Instruktion und
-rung werden von der Geschäftsprüfungskommission, solche gegen die Antragstellung
-kantonalen Gerichte von der Kommission für Justiz und Sicherheit instruiert.
-2
-Die instruierende Kommission nimmt alle sachdienlichen Abklärungen
-vor und unterbreitet dem Grossen Rat auf die nächste Session hin Bericht
-und Antrag.
-3 2)
-Auf das Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
 1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 (VRG),
+
 AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-1.01.2008
+01.08.2012
 
 13
 
@@ -731,13 +743,30 @@ AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
 
 Gesetz über den Grossen Rat
 
+3.
+Instruktion und
+Antragstellung
+
+Art. 56
+1
+An den Grossen Rat gerichtete Aufsichtsbeschwerden gegen die Regierung werden von der Geschäftsprüfungskommission, solche gegen die
+kantonalen Gerichte von der Kommission für Justiz und Sicherheit instruiert.
+2
+Die instruierende Kommission nimmt alle sachdienlichen Abklärungen
+vor und unterbreitet dem Grossen Rat auf die nächste Session hin Bericht
+und Antrag.
+3 1)
+Auf das Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
+
 4.
 Wahlbefugnisse
 
 Geheime Wahl
 
+WAHLEN
+
 Art. 57
-Der Grosse Rat wählt gemäss Kantonsverfassung 1) seine Organe und
+Der Grosse Rat wählt gemäss Kantonsverfassung 2) seine Organe und
 Kommissionen, das Präsidium der Regierung, die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes sowie weitere Amtsinhaberinnen
 und -inhaber nach Massgabe der Gesetzgebung. Dabei sind die Fraktionen
 in der Regel entsprechend ihrer Stärke zu berücksichtigen.
@@ -746,16 +775,15 @@ Art. 58
 Wahlen im Sinne von Artikel 57 werden schriftlich und geheim durchgeführt.
 2
 Vom Grundsatz der schriftlichen und geheimen Wahl ausgenommen sind
-Wahlen in Kommissionen des Grossen Rates. Für sie gilt das offene Handmehr, sofern nicht mehr Wahlvorschläge vorliegen, als Sitze zu besetzen
-sind.
+Wahlen in Kommissionen des Grossen Rates. Für sie gilt das offene
+Handmehr, sofern nicht mehr Wahlvorschläge vorliegen, als Sitze zu
+besetzen sind.
 
 5.
 Voraussetzungen
 und Verfahren
 
-Grundsatz
-
-WAHLEN
+AUFSICHTSBESCHWERDEN
 
 RESOLUTION
 
@@ -764,6 +792,18 @@ Art. 59
 In wichtigen Landesangelegenheiten kann der Grosse Rat Kundgebungen (Resolutionen) erlassen. Entwürfe zu solchen sind der Präsidentenkonferenz, auch zuhanden der Regierung, schriftlich einzureichen.
 2
 Sie müssen die Unterschriften von mindestens 25 Ratsmitgliedern tragen.
+1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+
+(VRG),
+
+AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
+2) BR 110.100
+
+14
+
+01.08.2012
+
+Gesetz über den Grossen Rat
 
 VI.
 
@@ -774,25 +814,18 @@ Grossen Rat
 
 POLITISCHE UND STRATEGISCHE PLANUNGEN
 
+170.100
+
 Art. 60
 1
-Der Grosse Rat und die Regierung wirken bei politischen und strategischen Planungen zusammen.
+Der Grosse Rat und die Regierung wirken bei politischen und strategi- Grundsatz
+schen Planungen zusammen.
 2
 Grundlagen werden gemeinsam erarbeitet und genutzt und Planungen inhaltlich koordiniert.
 3
 Die Zuständigkeiten der einzelnen Organe bleiben gewahrt.
-
-1) BR 110.100
-
-14
-
-1.01.2008
-
-Gesetz über den Grossen Rat
-
-170.100
-
 Art. 61
+1
 Der Grosse Rat erlässt übergeordnete politische Ziele und Leitsätze vor Instrumente
 1. Politische Ziele
 jeder Planungsperiode für Regierungsprogramm und Finanzplan.
@@ -800,8 +833,6 @@ und Leitsätze
 2
 Diese Ziele und Leitsätze sind von der Regierung der Ausarbeitung von
 Regierungsprogramm und Finanzplan zugrunde zu legen.
-1
-
 Art. 62
 1 1)
 Regierungsprogramm und Finanzplan legen die Schwerpunkte sowie 2. Regierungsprogramm und
@@ -819,18 +850,7 @@ Der Integrierte Aufgaben- und Finanzplan (IAFP) wird gestützt auf das 3. IAFP
 Regierungsprogramm und den Finanzplan erarbeitet. Er verknüpft im
 Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende
 Planung jährlich überarbeitet.
-Art. 63 3)
-1
-Der Grosse Rat definiert periodisch die Wirkung für jede im Globalbud- 4. Wirkung
-get festgelegte Produktgruppe.
-2
-Der Grosse Rat legt damit den beabsichtigten Nutzen fest und überprüft
-diesen.
-Art. 64
-1
-Die politischen Planungen der Regierung werden vom Grossen Rat zur 5. Beschlussfassung und
-Kenntnis genommen.
-Aufträge 4)
+
 1) Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP
 
 2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft
@@ -838,27 +858,38 @@ gesetzt.
 2) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995;
 GRP 2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft
 gesetzt.
-3) Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP
-2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft
-gesetzt.
-4) Neue Nummerierung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni
-2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai
-2007 in Kraft gesetzt.
-1.01.2008
+01.08.2012
 
 15
 
 170.100
 
-Gesetz über den Grossen Rat
-Der Grosse Rat kann zur Weiterführung der Planungen und zur inhaltlichen Koordination Beschlüsse fassen und der Regierung Aufträge erteilen.
+4. Wirkung
 
+5. Beschlussfassung und
+Aufträge 2)
+
+Gesetz über den Grossen Rat
+
+Art. 63 1)
+1
+Der Grosse Rat definiert periodisch die Wirkung für jede im Globalbudget festgelegte Produktgruppe.
 2
+Der Grosse Rat legt damit den beabsichtigten Nutzen fest und überprüft
+diesen.
+Art. 64
+1
+Die politischen Planungen der Regierung werden vom Grossen Rat zur
+Kenntnis genommen.
+2
+Der Grosse Rat kann zur Weiterführung der Planungen und zur inhaltlichen Koordination Beschlüsse fassen und der Regierung Aufträge erteilen.
 
 2.
 Arten
 
 Stellungnahme
+
+BESONDERE BERICHTE
 
 Art. 65
 1
@@ -879,34 +910,39 @@ Teilen Stellung nehmen.
 Der Grosse Rat nimmt von solchen Berichten zustimmend, ablehnend, in
 Form einer Erklärung oder ohne Stellungnahme Kenntnis.
 
-3.
-Information
+1) Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP
 
-Mitwirkung
+2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft
+gesetzt.
+2) Neue Nummerierung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni
+2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai
+2007 in Kraft gesetzt.
 
 16
 
-BESONDERE BERICHTE
+01.08.2012
+
+Gesetz über den Grossen Rat
+
+3.
+
+170.100
 
 AUSSENBEZIEHUNGEN
 
 Art. 67
-Die Regierung informiert den Grossen Rat in dessen Kompetenzbereich
-laufend und umfassend über wichtige Vorhaben im Bereich der internationalen und interkantonalen Zusammenarbeit sowie über den Stand von Verhandlungen.
+Die Regierung informiert den Grossen Rat in dessen Kompetenzbereich Information
+laufend und umfassend über wichtige Vorhaben im Bereich der internationalen und interkantonalen Zusammenarbeit sowie über den Stand von
+Verhandlungen.
 Art. 68
 1
-Die Regierung orientiert die jeweils zuständigen ständigen Kommissionen frühzeitig über anstehende internationale und interkantonale Vertragsverhandlungen im Rechtssetzungsbereich.
+Die Regierung orientiert die jeweils zuständigen ständigen Kommissio- Mitwirkung
+nen frühzeitig über anstehende internationale und interkantonale Vertragsverhandlungen im Rechtssetzungsbereich.
 2
 Die Kommissionen stehen der Regierung während den Vertragsverhandlungen beratend zur Seite und können dieser Vorschläge zum Inhalt der
 Verträge unterbreiten.
 
-1.01.2008
-
-Gesetz über den Grossen Rat
-
 VII.
-
-170.100
 
 Schlussbestimmungen
 
@@ -925,15 +961,50 @@ Als letzte Session der Amtsperiode 2003-2006 beginnt die Junisession 2. Junisess
 2006
 2006 am Montag nach dem zweiten Sonntag des Monats Juni.
 2
-Die Eröffnung der Junisession 2006 obliegt dem gewählten Standespräsidenten oder der gewählten Standespräsidentin.
+Die Eröffnung der Junisession 2006 obliegt dem gewählten
+Standespräsidenten oder der gewählten Standespräsidentin.
 Art. 72
-Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Vertre- Aufhebung
-tung der Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni bisherigen Rechts
-1972 2) aufgehoben.
-Art. 73
+1
+Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Aufhebung und
+bisVertretung der Kreise im Grossen Rat des Kantons Graubünden vom 4. Änderung
+herigen Rechts 2)
+Juni 1972 3) aufgehoben.
+1) BR 170.140
+2) Fassung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
+
+2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
+3) AGS 1972, 141 und AGS 1995, 3426
+
+01.08.2012
+
+17
+
+170.100
+
+Gesetz über den Grossen Rat
+1)Das Gesetz über die politischen Rechte im Kanton Graubünden (GPR;
+BR 150.100) vom 17. Juni 2005 wird wie folgt geändert:
+
+2
+
+Art. 16 lit. a
+Die Erneuerungswahlen finden an folgenden Terminen statt:
+a) die Regierungsrats- und Kreiswahlen (Grossratswahlen und Wahl
+Kreispräsidentin
+beziehungsweise
+Kreispräsident
+sowie
+Stellvertreterin beziehungsweise Stellvertreter) für die für die
+Regierung am 1. Januar des folgenden Jahres, für den Grossen Rat
+am ersten Tag der Augustsession und für die Kreispräsidien am 1.
+August des laufenden Jahres beginnende Amtsdauer gleichzeitig
+in der Regel im Mai oder Juni;
+
 Referendum und
-Dieses Gesetz untersteht dem fakultativen Referendum.
 In-Kraft-Treten
+
+Art. 73
+Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 Dieses Gesetz tritt unter Vorbehalt des nachstehenden Absatzes 3 am 1.
 August 2006 in Kraft.
@@ -941,9 +1012,10 @@ August 2006 in Kraft.
 Art. 71 tritt am 1. Juni 2006 in Kraft.
 1
 
-1) BR 170.140
-2) AGS 1972, 141 und AGS 1995, 3426
+1) Einfügung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
 
-1.01.2008
+2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
 
-17
+18
+
+01.08.2012
