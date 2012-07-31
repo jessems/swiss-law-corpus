@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.1"
 title: "Ordonnance concernant le programme horaire du corps enseignant"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/49441/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/49442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -56,14 +56,14 @@ Le Département de l'Education peut arrêter des prescriptions particulières.
 
 Art. 5 Le programme hebdomadaire d'enseignement à plein temps se définit
 de la manière suivante :
-a) à l'école enfantine, le nombre de leçons obligatoires est de vingt-huit; les
-pauses et les récréations sont incluses;
-b) à l'école primaire et à l'école secondaire, le nombre de leçons obligatoires
-est de vingt-huit, y compris pour les enseignants des classes de transition
-et des classes de soutien et pour ceux chargés de cours d'appui ou de
-soutien pédagogique ambulatoire; les pauses et les récréations ne sont
-pas incluses;
-
+a)4) pendant les deux premières années de l'école primaire (école
+enfantine), le nombre de leçons obligatoires est de vingt-huit; les pauses
+et les récréations sont prises en considération à raison de deux leçons;
+b) à l'école primaire et à l'école secondaire, le nombre de leçons
+obligatoires est de vingt-huit, y compris pour les enseignants des
+classes de transition et des classes de soutien et pour ceux chargés de
+cours d'appui ou de soutien pédagogique ambulatoire; les pauses et les
+récréations ne sont pas incluses;
 1
 
 410.252.1
@@ -181,9 +181,13 @@ Le chancelier : Sigismond Jacquod
 2)
 3)
 
+4)
+
 RSJU 410.251
 RSJU 410.252.24
 Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
 1er août 2009
+Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
+1er août 2012
 
 4
