@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/73303/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/73306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -442,7 +442,7 @@ nächsthöhere vorgesetzte Person wenden. Für ein Vermittlungsgespräch kann da
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 9
 
@@ -463,13 +463,12 @@ sinngemäss.
 § 22
 Vorschlagswesen
 
+11)
+
 1 Die Mitarbeiterinnen und Mitarbeiter können konkrete Vorschläge
 zur Verbesserung der Verwaltung oder des Betriebes einreichen.
-2 Der Regierungsrat setzt jährlich einen Prix Nova für besonders
-innovative Vorschläge aus, welche auch veröffentlicht werden. Er
-kann Weisungen zum Vorschlagswesen erlassen.
-3 Die Bereitstellung der Mittel erfolgt analog dem Vorgehen bei
-Prämien für einmalige Leistungen oder besondere Belastungen.
+2
+Sie können dafür mit einer Prämie belohnt werden.
 
 § 23
 Rechtsbeistand
@@ -480,7 +479,8 @@ der Mitarbeiterin oder dem Mitarbeiter im Zusammenhang mit der
 dienstlichen Tätigkeit gegenüber Dritten erwachsen.
 2
 Der Rechtsstreit ist dem Regierungsrat bzw. dem Obergericht unverzüglich nach dem Entstehen anzuzeigen. Diese Instanzen haben ein Mitspracherecht bei der grundsätzlich freien Wahl der Anwältin oder des Anwaltes.
-3 Ergibt sich aus dem Rechtsstreit, dass Mitarbeiterinnen oder Mitarbeiter vorsätzlich oder grobfahrlässig gehandelt haben, so haben
+3
+Ergibt sich aus dem Rechtsstreit, dass Mitarbeiterinnen oder Mitarbeiter vorsätzlich oder grobfahrlässig gehandelt haben, so haben
 sie für die Kosten ganz oder teilweise aufzukommen.
 
 § 24
@@ -489,11 +489,11 @@ Streikrechtes
 
 10
 
-1
-Die wesentlichen Aufgaben zum Schutz der Sicherheit oder zur
+1 Die wesentlichen Aufgaben zum Schutz der Sicherheit oder zur
 Versorgung mit lebensnotwendigen Gütern und Dienstleistungen
 sind jederzeit angemessen sicherzustellen. Der Regierungsrat erlässt nötigenfalls die erforderlichen Massnahmen.
-2 Während eines Streiks wird auf Grund der fehlenden Arbeitsleistung kein Lohn entrichtet.
+2
+Während eines Streiks wird auf Grund der fehlenden Arbeitsleistung kein Lohn entrichtet.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -849,7 +849,8 @@ sie für den rechtzeitigen Abschluss der Abredeversicherung gemäss Bundesgesetz
 für die Prämien aufzukommen.
 6 Hat das Arbeitsverhältnis vor Beginn des Urlaubs mindestens fünf
 Jahre gedauert, so übernimmt der Arbeitgeber die Arbeitgeberprämien an die Pensionskasse für längstens sechs Monate. Bei
-Nichtwiederaufnahme der Arbeit müssen die Beiträge durch die Mitarbeiterin oder den Mitarbeiter zurückerstattet werden.
+Nichtwiederaufnahme der Arbeit müssen die Beiträge durch die
+Mitarbeiterin oder den Mitarbeiter zurückerstattet werden.
 § 39a
 Auszeit
 
@@ -1138,7 +1139,8 @@ se des Arbeitgebers;
 von Arbeitgeber und Mitarbeiterin oder
 Mitarbeiter;
 - Interessengrad 3: Weiterbildung im vorwiegend oder ausschliesslich privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
-4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten oder dem Vorgesetzten zu bewilligen.
+4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten
+oder dem Vorgesetzten zu bewilligen.
 § 49
 Kostenübernahme
 
@@ -1227,7 +1229,7 @@ zu einer allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 25
 
@@ -1265,6 +1267,8 @@ Januar 2011 (Amtsblatt 2010, S. 1755).
 Januar 2011 (Amtsblatt 2010, S. 1755). Für Urlaube gemäss § 39a
 werden die bisherigen Dienstjahre angerechnet. Ein Bezug im ersten
 Jahr nach Inkrafttreten kann nicht garantiert werden.
+11) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
+August 2012 (Amtsblatt 2012, S. 775).
 
 26
 
