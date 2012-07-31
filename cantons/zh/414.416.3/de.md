@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.416.3"
 title: "Verordnung über die Berufseinführung der Lehrpersonen der Volksschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/414.416.3-075.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/414.416.3-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22144"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,7 +64,7 @@ Die Berufseinführung ist für die Lehrpersonen unentgeltlich.
 
 ###### § 8 Besondere Weiterbildungsveranstaltungen
 
-<sup>1</sup> Die Bildungsdirektion kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.
+<sup>1</sup> Das Volksschulamt kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.[^4]
 
 <sup>2</sup> Die Weiterbildung findet in der Regel während der Unterrichtszeit statt und dauert längstens fünf Unterrichtstage.
 
@@ -93,3 +93,4 @@ Diese Verordnung tritt rückwirkend auf den Beginn des Schuljahres 2002/2003 in 
 [^1]: OS 58, 16.
 [^2]: LS 412.100.
 [^3]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 900; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^4]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 232; ABl 2012, 1053). In Kraft seit 1. August 2012.
