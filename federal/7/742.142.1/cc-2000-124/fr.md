@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans pour les installations ferroviaires (OPAPIF)"
 short: "OPAPIF"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20090901-fr-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20120801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des installations ferroviaires
 742.142.1
 
 (OPAPIF)
-du 2 février 2000 (Etat le 1er septembre 2009)
+du 2 février 2000 (Etat le 1er août 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 97 de la loi du 20 décembre 1957 sur les chemins de fer (LCdF)1,
@@ -42,15 +42,19 @@ et, subsidiairement, par la présente ordonnance.
 3 La procédure d’approbation des plans des installations ferroviaires s’applique par
 
 analogie à la détermination des zones réservées et des alignements.
-Art. 2
+Art. 1a6
 
-Coordination de la procédure d’approbation des plans et
-de la procédure d’octroi d’une concession d’infrastructure
+Etablissement et modification de constructions ou d’installations
+non soumis à approbation
 
-La procédure d’approbation des plans et la procédure d’octroi d’une concession
-d’infrastructure peuvent être réunies en une seule. En pareil cas, les plans doivent
-satisfaire aux exigences de la présente ordonnance et à celles de l’ordonnance du
-25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires6.
+1 Les constructions et les installations visées en annexe peuvent être établies ou
+modifiées sans être soumises à la procédure d’approbation des plans:
+
+a.
+
+si elles ne touchent aucun intérêt digne de protection de l’aménagement du
+territoire, de la protection de l’environnement, de la nature et du patrimoine
+ou de tiers;
 
 RO 2000 741
 1
@@ -60,19 +64,39 @@ RS 734.0
 3
 RS 734.25
 4
-Nouvelle teneur selon le ch. II 3 de l'O du 24 juin 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. II 3 de l’O du 24 juin 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 3507).
 5
 RS 742.141.1
 6
-RS 742.121
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er août 2012
+(RO 2012 4057).
 
 1
 
 742.142.1
-Art. 3
+b.
 
 Chemins de fer
+
+si elles ne requièrent aucune autorisation ou approbation fondée sur d’autres
+dispositions du droit fédéral.
+
+2 En cas de doute, la procédure simplifiée est exécutée.
+3 Les entreprises ferroviaires soumettent chaque année à l’Office fédéral des trans-
+
+ports (OFT) une liste des constructions et installations établies ou modifiées sans
+approbation.
+Art. 2
+
+Coordination de la procédure d’approbation des plans et
+de la procédure d’octroi d’une concession d’infrastructure
+
+La procédure d’approbation des plans et la procédure d’octroi d’une concession
+d’infrastructure peuvent être réunies en une seule. En pareil cas, les plans doivent
+satisfaire aux exigences de la présente ordonnance et à celles de l’ordonnance du
+25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires7.
+Art. 3
 
 Demande d’approbation des plans
 
@@ -133,23 +157,29 @@ moyens de les acquérir;
 m. les propositions éventuelles concernant les procédures de remembrement
 prévues;
 n.
+7
+
+2
 
 un plan de piquetage ou les raisons justifiant que l’on renonce au piquetage.
+
+RS 742.121
+
+Procédure d’approbation des plans pour les installations ferroviaires
+
+742.142.1
 
 2 Au besoin, l’autorité chargée de l’approbation (art. 18, al. 2, LCdF) peut exiger des
 
 documents complémentaires.
-3 L’Office fédéral des transports (office) édicte des directives sur le genre, les carac-
+3 L’OFT édicte des directives sur la nature, les caractéristiques, le contenu et le
 
-téristiques, le contenu et le nombre des documents à remettre.
+nombre des documents à remettre.8
 Art. 4
 
 Piquetage
 
 Les prescriptions suivantes s’appliquent au piquetage visé à l’art. 18c, al. 1, LCdF:
-
-2
-
 a.
 
 le périmètre du terrain à acquérir doit être marqué ainsi que toutes les surfaces rattachées à ce terrain qui sont nécessaires aux mesures de compensation écologiques;
@@ -164,11 +194,7 @@ c.
 si un défrichement s’impose, les surfaces à défricher ou les arbres à enlever
 doivent être indiqués.
 
-Procédure d'approbation des plans pour les installations ferroviaires
-
 Art. 5
-
-742.142.1
 
 Modifications importantes du projet; procédure
 
@@ -196,11 +222,22 @@ décision distincte ayant force de chose jugée.
 3 La construction de l’installation ne peut commencer qu’une fois la décision d’ap-
 
 probation entrée en force.
-Art. 6a7
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er août 2012
+(RO 2012 4057).
+
+3
+
+742.142.1
+Art. 6a9
+
+Chemins de fer
 
 Emoluments
 
-Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT8.
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT10.
 Art. 7
 
 Coûts des publications
@@ -228,43 +265,17 @@ c.
 2 Le délai commence à courir dès que l’autorité chargée de l’approbation a reçu tous
 
 les documents à présenter à l’appui de la demande.
-
-7
-8
-
-Introduit par le ch. II de l’O du 16 mars 2001 (RO 2001 1081).
-RS 742.102
-
-3
-
-742.142.1
 Art. 9
-
-Chemins de fer
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 23 décembre 1932 sur les projets de construction de chemins de
-fer9 est abrogée.
+fer11 est abrogée.
 Art. 10
 
 Modification du droit en vigueur
 
-1. Ordonnance du 5 décembre 1994 sur les installations électriques des chemins de
-fer (OIEC)10:
-Art. 2, let. g
-...
-2. Ordonnance du 25 novembre 1998 sur les émoluments relatifs aux tâches de
-l’Office fédéral des transports11:
-Art. 23, al. 4
-...
-Art. 25, al. 1
-...
-Art. 25, al. 2
-Abrogé
-3. Ordonnance du 26 février 1992 sur les voies de raccordement (OVR)12:
-Art. 7
-...
+...12
 Art. 11
 
 Disposition transitoire
@@ -284,9 +295,166 @@ La présente ordonnance entre en vigueur le 1er mars 2000.
 
 4
 
+Introduit par le ch. II de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+(RO 2001 1081).
+RS 742.102
 [RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24]
-RS 734.42. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 742.102. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 742.141.51. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
+Les mod. peuvent être consultées au RO 2000 741.
+
+Procédure d’approbation des plans pour les installations ferroviaires
+
+742.142.1
+Annexe13
+(art. 1a, al. 1)
+
+Constructions et installations au sens de l’art. 1a14
+
+13
+14
+
+a.
+
+Remise en état d’ouvrages, sans modification de l’aspect extérieur ni des
+structures porteuses;
+
+b.
+
+rénovation d’éléments de construction à l’exception des structures porteuses, sans modification de l’aspect extérieur, dans la mesure où il n’en résulte
+aucune influence négative sur les structures porteuses;
+
+c.
+
+entretien de surfaces à revêtement dur (chemins, places), sans modification
+du système d’évacuation et d’infiltration des eaux de surface;
+
+d.
+
+entretien de la superstructure, sans modification du tracé ni du drainage,
+sans changement du type de matériel de la superstructure à l’exception des
+composants homologués ou déjà approuvés, dans la mesure où il n’en résulte
+aucune influence négative sur la superstructure;
+
+e.
+
+démontage d’appareils de voie avec remplacement des voies, sans modification du tracé, sans toucher aux aiguilles de protection, sans suppression
+des dispositifs de dilatation des rails;
+
+f.
+
+entretien des composants de génie civil de passages à niveau, sans modification notable de la hauteur des rails ni de la route, sans modification du
+système de passage à niveau sauf si l’on utilise des composants homologués
+ou déjà approuvés, dans la mesure où il n’en résulte aucune influence négative sur la superstructure;
+
+g.
+
+rénovation de la ligne de contact, avec des composants homologués ou déjà
+approuvés, sans modification du circuit ni de la topologie, sans extension de
+la portée maximale dans la section à transformer, sans descendre au-dessous
+des distances de sécurité;
+
+h.
+
+démontage de postes de couplage;
+
+i.
+
+construction nouvelle et entretien d’éléments de construction en vue de la
+sécurisation ou de l’élargissement de la banquette, dans la mesure où celleci ne porte pas de charges du trafic ferroviaire et n’a pas une fonction de
+soutien des remblais et des talus;
+
+j.
+
+construction nouvelle et entretien de systèmes de conditionnement des rails,
+avec des composants homologués ou déjà approuvés, sans mesure de construction modifiant les autres installations ferroviaires;
+
+k.
+
+construction nouvelle et entretien de canalisations souterraines du chemin
+de fer, à l’exception des conduites des installations électriques, sans
+
+Introduite par le ch. II de l’O du 4 juil. 2012, en vigueur depuis le 1er août 2012 (RO 2012
+4057).
+Terminologie selon SN 588 469 «Conservation des ouvrages», édition 1997, www.sia.ch.
+
+5
+
+742.142.1
+
+Chemins de fer
+
+ouvrages provisoires placés dans le secteur d’influence des charges ferroviaires et sans mesure de construction modifiant les installations ferroviaires;
+l.
+
+adaptation du sectionnement dans les gares, avec utilisation de composants
+homologués ou déjà approuvés et sans descendre au-dessous des distances
+de sécurité;
+
+m. rénovation de postes de couplage, avec utilisation de composants homologués ou déjà approuvés et sans descendre au-dessous des distances de sécurité;
+
+15
+
+6
+
+n.
+
+rénovation des dispositifs de chauffage des appareils de voie et des transformateurs sur les pylônes de la ligne de contact, avec des composants
+homologués ou déjà approuvés et sans modification du concept de mise à la
+terre ni de l’alimentation électrique;
+
+o.
+
+installations de télécommande pour l’alimentation en courant de traction et
+ligne de contact, dans la mesure où seules des caractéristiques n’ayant pas
+ou peu d’incidence sur la sécurité sont concernées;
+
+p.
+
+installations électriques régies par l’ordonnance du 7 novembre 2001 sur
+les installations à basse tension15, sans modification du concept de mise à la
+terre;
+
+q.
+
+équipements d’arrêts tels que distributeurs automatiques et tableaux
+d’affichage, sans l’enceinte des salles d’attente;
+
+r.
+
+entretien de structures porteuses, sans modification de l’aspect extérieur,
+sans modification notable des dimensions ni du type de construction, sans
+modification des exigences d’utilisation;
+
+s.
+
+ouvrages de soutènement, longueur ≤500 m, dénivellation ≤1,50 m, situés
+hors du secteur d’influence des charges ferroviaires et routières, sans
+ancrage, sans écoulement dans la pente, sans remplacement de maçonnerie à
+sec;
+
+t.
+
+travaux de sécurisation en surface de talus de terre ou de roche, sans
+ancrages de précontrainte, sans clouage;
+
+u.
+
+déblaiement de faible importance de la surface en vue d’adaptations du
+gabarit, sans influence négative sur d’autres ouvrages;
+
+v.
+
+aménagement intérieur de gares, sans modification de l’aspect extérieur,
+sans changement d’affectation, sans extension des surfaces commerciales
+exploitées par des tiers, sans modification des structures porteuses, sans
+modification d’installations spécifiquement ferroviaires;
+
+w.
+
+petits bâtiments dans le périmètre d’ateliers et de dépôts sur le terrain
+d’exploitation ferroviaire, à un étage, sans cave, surface ≤100 m2, sans installations sanitaires ni chauffage;
+
+x.
+
+démontage de voies sans remplacement, longueur ≤500 m.
+
+RS 734.27
