@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.116.223"
 title: "Reglement zum Übertritt von Schülerinnen und Schülern aus Dornach in die Sekundarschule Niveau P im Kanton Basel-Landschaft"
 lang: "de"
-version: "2012-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.116.223/versions/3914/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.116.223/versions/3991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16446"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement zum Übertritt von Schülerinnen und Schülern aus Dornach in die Sekundarschule Niveau P im Kanton Basel-Landschaft
 
-Vom 01.02.2012 (Stand 01.02.2012)
+Vom 01.02.2012 (Stand 01.08.2012)
 
 Das Departement für Bildung und Kultur
 
@@ -137,9 +137,9 @@ beschliesst:
 
 <sup>1</sup> Das Reglement über das Empfehlungsverfahren zur Aufnahme von Schülerinnen und Schülern aus Dornach ins Progymnasium im Kanton Basel-Landschaft vom 5. Juli 2007[^2] gilt in den folgenden Schuljahren noch für die angegebenen Klassen:
 
-- a) Schuljahr 2011/2012: 7., 8. und 9. Klasse;
-- b) Schuljahr 2012/2013: 8. und 9. Klasse;
-- c) Schuljahr 2013/2014: 9. Klasse.
+- a)\* Schuljahr 2012/2013: 6., 7., 8. und 9. Klasse;
+- b)\* Schuljahr 2013/2014: 8. und 9. Klasse;
+- c)\* Schuljahr 2014/2015: 9. Klasse.
 
 Publiziert im Amtsblatt vom 10. Februar 2012.
 
@@ -150,12 +150,18 @@ GS 2012, 11
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.02.2012 | 01.02.2012 | Erlass | Erstfassung | GS 2012, 11 |
+| 26.06.2012 | 01.08.2012 | § 11 Abs. 1, a) | geändert | GS 2012, 42 |
+| 26.06.2012 | 01.08.2012 | § 11 Abs. 1, b) | geändert | GS 2012, 42 |
+| 26.06.2012 | 01.08.2012 | § 11 Abs. 1, c) | geändert | GS 2012, 42 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.02.2012 | 01.02.2012 | Erstfassung | GS 2012, 11 |
+| § 11 Abs. 1, a) | 26.06.2012 | 01.08.2012 | geändert | GS 2012, 42 |
+| § 11 Abs. 1, b) | 26.06.2012 | 01.08.2012 | geändert | GS 2012, 42 |
+| § 11 Abs. 1, c) | 26.06.2012 | 01.08.2012 | geändert | GS 2012, 42 |
 
 [^1]: BGS 413.111.
 [^2]: BGS 414.116.222.
