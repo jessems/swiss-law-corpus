@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.412"
 title: "Laufbahnreglement für die Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/81217/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/81219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16440"
 format: "pdf"
 ---
 
 413.412
 Laufbahnreglement für die Volksschule
-Vom 12. Juli 2010 (Stand 1. August 2011)
+Vom 12. Juli 2010 (Stand 1. August 2012)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -262,6 +262,11 @@ Repetition der Sekundarschule B, E und P
 1
 Schüler und Schülerinnen im Provisorium, die die Promotionsbedingungen am Ende des Semesters nicht erfüllen, können innerhalb der Sekundarschule B, E und P einmal die Klasse wiederholen. Repetierende beginnen
 die Klasse im Definitivum.
+1bis
+Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P, die
+die Promotionsbedingungen am Ende des zweiten Semesters erstmals nicht
+erfüllen, können die zweite Klasse der Sekundarschule P wiederholen oder
+in die dritte Klasse der Sekundarschule E übertreten. Sie beginnen die Klasse im Definitivum.*
 2
 Schüler und Schülerinnen der Sekundarschule E und P, die bereits einmal
 eine Klasse wiederholt haben, treten ohne Verlust eines Jahres in ein tieferes Anforderungsniveau über. Die Aufnahme erfolgt definitiv.
@@ -284,23 +289,22 @@ eines Jahres von der Sekundarschule P in die Sekundarschule E und von der
 Sekundarschule E in die Sekundarschule B übertreten.
 2
 Die Aufnahme erfolgt definitiv.
+
+5
+
+413.412
 § 25
 Freiwillige Repetition der Sekundarschule B, E und P
 1
 In speziellen Fällen wie Wohnortwechsel, Krankheit, schwierige familiäre
 Verhältnisse oder Fremdsprachigkeit kann die freiwillige Repetition der
 ersten oder zweiten Klasse der Sekundarschule B, E und P erfolgen. Die Erziehungsberechtigten reichen ein begründetes Gesuch ein.
-
-5
-
-413.412
+2
 Die freiwillige Repetition der dritten Klasse der Sekundarschule B und E
 ist möglich, wenn besondere Gründe vorliegen. Sie kann jedoch nicht verbunden werden mit einem Wechsel in den nächsthöheren Schultyp.
 3
 Die Schulleitung entscheidet nach Anhörung der Klassenlehrperson bzw.
 der Klassenkonferenz.
-2
-
 § 26
 Wechsel in ein höheres Anforderungsniveau
 1
@@ -347,18 +351,18 @@ Folgende Bedingungen müssen erfüllt sein:
 a)
 Die Notensumme in den Kernfächern muss im Zeitraum von Anfang
 Schuljahr bis Ende drittes Quartal wenigstens 37 betragen.
-b)
-Die Lernziele und Verhaltensmerkmale im Arbeits- und Lernverhalten müssen mit „trifft zu“ oder „trifft in hohem Masse zu“ beurteilt
-sein. Abweichungen von dieser Bedingung müssen begründet sein.
 
 6
 
 413.412
+b)
+
+Die Lernziele und Verhaltensmerkmale im Arbeits- und Lernverhalten müssen mit „trifft zu“ oder „trifft in hohem Masse zu“ beurteilt
+sein. Abweichungen von dieser Bedingung müssen begründet sein.
+3
 In Ausnahmefällen kann ein Übertritt von der zweiten Klasse der Sekundarschule E in die zweite Klasse der Sekundarschule P auf Empfehlung der
 Klassenlehrperson bzw. der Klassenkonferenz erfolgen. Die Schulleitung
 der aufnehmenden Schule entscheidet über die Aufnahme.
-3
-
 § 30
 
 Empfehlungsbedingungen von der Sekundarschule K in die Sekundarschule B
@@ -399,14 +403,15 @@ unterstützenden Massnahmen in Deutsch als Zweitsprache entsprechend
 angepasste individuelle Lernziele mittels einer Förderplanung festgelegt.
 2
 Im Zeugnis erfolgt im entsprechenden Fach der Eintrag „nach individuellen Lernzielen“. Die Leistungen in diesen Fächern werden in einem Lernbericht dokumentiert.
-3
-In der Sekundarschule werden fremdsprachige Schüler und Schülerinnen
-ohne Deutschkenntnisse im ersten Jahr der unterstützenden Massnahmen
-von der Promotion ausgenommen.
 
 7
 
 413.412
+In der Sekundarschule werden fremdsprachige Schüler und Schülerinnen
+ohne Deutschkenntnisse im ersten Jahr der unterstützenden Massnahmen
+von der Promotion ausgenommen.
+3
+
 § 34
 Regionale Kleinklassen (§ 36 Abs. 2 Bst. f VSG)
 1
@@ -447,6 +452,44 @@ Dieses Reglement tritt am 1. August 2011 in Kraft.
 Publiziert im Amtsblatt vom 10. September 2010.
 
 8
+
+413.412
+* Änderungstabelle - Nach Beschluss
+Beschluss
+21.05.2012
+
+Inkrafttreten
+01.08.2012
+
+Element
+§ 22 Abs. 1bis
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2012, 33
+
+9
+
+413.412
+* Änderungstabelle - Nach Artikel
+Element
+§ 22 Abs. 1bis
+
+10
+
+Beschluss
+21.05.2012
+
+Inkrafttreten
+01.08.2012
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2012, 33
 
 413.412
 Anhänge
