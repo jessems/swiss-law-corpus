@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/691/show_as_json"
+version: "2012-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/1447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 01.01.2008)
+Vom 07.11.2007 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### § 11 Ressourcensteuerung
 
-<sup>1</sup> Für Anmeldeverfahren, Abklärungsverfahren, Unterricht, Akquisition von Praktikumsplätzen, Begleitung der Lernenden an den Praktikumsplätzen sowie Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen im Umfang von insgesamt 2,7 Lehrpersonenlektionen pro Woche zur Verfügung.
+<sup>1</sup> Für Anmeldeverfahren, Abklärungsverfahren, Unterricht, Akquisition von Praktikumsplätzen, Begleitung der Lernenden an den Praktikumsplätzen sowie Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen im Umfang von insgesamt 2,5 Lehrpersonenlektionen pro Woche zur Verfügung. \*
 
 ###### § 12 Informationsaustausch
 
@@ -238,12 +238,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 07.11.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 424 |
+| 09.05.2012 | 01.08.2012 | § 11 Abs. 1 | geändert | 2012/3-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 424 |
+| § 11 Abs. 1 | 09.05.2012 | 01.08.2012 | geändert | 2012/3-15 |
 
 [^1]: SAR 422.200
 [^2]: SAR 400.300
