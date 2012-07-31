@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/112882/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/112893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ instances responsables desdites écoles.
 écoles professionnelles supérieures ou qui prévoient des contributions plus élevées que celles prévues
 dans le présent accord, priment ce dernier.
 Art. 2
-Liste des écoles et des cantons débiteurs
 
+Liste des écoles et des cantons débiteurs
 1 Les cantons signataires établissent une liste dans laquelle ils indiquent
 
 a
@@ -154,8 +154,8 @@ groupe de travail, les cantons sièges sont tenus de justifier les montants des 
 afférents sont répartis entre les différentes parties.
 Art. 5
 Modalités
-1 Les montants sont inscrits dans les listes conformément à l'article 2.
 
+1 Les montants sont inscrits dans les listes conformément à l'article 2.
 2 Ils sont valables pour une période de deux ans ou jusqu'à la fin de la période pour laquelle le montant
 
 est fixé (art. 16, 2e al.).
@@ -217,8 +217,8 @@ de l'étudiant ou de l'étudiante établi conformément aux prescriptions de l'a
 distingue les étudiantes et étudiants qui font une formation à plein temps de ceux qui effectuent leurs
 études en cours d'emploi.
 Art. 12
-Frais afférents à l'exécution de l'accord
 
+Frais afférents à l'exécution de l'accord
 Les frais occasionnés au secrétariat par l'exécution du présent accord sont à la charge des cantons
 signataires et déterminés en fonction du nombre d'habitants. Ils leur sont facturés annuellement. S'il est
 nécessaire de procéder à des analyses extraordinaires qui ne concernent que certains cantons ou
@@ -271,8 +271,8 @@ obligations qu'il avait dans le cadre de cet accord demeurent inchangées à l'�
 l'accord. De même, le droit à l'égalité de traitement (art. 6) continue d'être valable.
 Art. 19
 Principauté du Liechtenstein
-La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle
 
+La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle
 jouit alors des mêmes droits et doit s'acquitter des mêmes obligations que les cantons signataires.
 Berne, 27 août 1998
 Au nom de la CDIP,
@@ -312,3 +312,12 @@ Direction de l'instruction publique du canton de Berne
 Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet: www.cdip.ch
+20.6.2012 ACE
+ROB 12–52; en vigueur dès le 1. 8. 2012
+La modification du 9 mai 2012 de l'annexe de l'AESS est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet:
+www.edk.ch/dyn/14393.php

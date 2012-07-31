@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/112882/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/112893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -297,3 +297,12 @@ Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 www.edk.ch
+20.6.2012 RRB
+BAG 12–52, in Kraft am 1. 8. 2012
+Die Änderung vom 9. Mai 2012 des Anhangs der FSV wird nur in der Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+www.edk.ch/dyn/14346.php
