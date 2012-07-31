@@ -3,24 +3,16 @@ jurisdiction: "BL"
 number: "913.11"
 title: "Verordnung über den Verkehr mit Arzneimitteln"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/13895/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/13896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3358"
 format: "pdf"
 ---
-
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
 
 Erlasstitel
 
 Verordnung
 über den Verkehr mit Arzneimitteln (Arzneimittelverordnung)
-
-Verordnung
-über den Verkehr mit Arzneimitteln
-(Arzneimittelverordnung)
 
 SGS-Nr.
 
@@ -41,10 +33,17 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
---
+1. August 2012
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 913.11
 
+Verordnung
+über den Verkehr mit Arzneimitteln
+(Arzneimittelverordnung)
 Vom 17. März 2009
 GS 36.0999
 
@@ -88,7 +87,7 @@ der Volkswirtschafts- und Gesundheitsdirektion (kurz: Direktion).
 
 GS 36.808, SGS 901
 
-83 - 1.9.2009
+89 - 1.9.2012
 
 2
 
@@ -206,7 +205,7 @@ Die Bewilligung zum Betrieb einer öffentlichen Apotheke lautet auf die fachtech
 
 GS 36.808, SGS 901
 
-83 - 1.9.2009
+89 - 1.9.2012
 
 4
 
@@ -313,7 +312,7 @@ kann.
 Die Räume dürfen nicht in zweckfremder W eise genutzt werden und dürfen
 Unbefugten nicht zugänglich sein.
 
-83 - 1.9.2009
+89 - 1.9.2012
 
 6
 
@@ -407,7 +406,7 @@ d. allfällige Warnhinweise;
 e. allfällige Lagerungsvorschriften;
 f. Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
 g. Datum der Abgabe;
-83 - 1.9.2009
+89 - 1.9.2012
 
 8
 
@@ -514,7 +513,7 @@ der Praxis anwesend ist.
 GS 36.808, SGS 901
 GS 36.808, SGS 901
 
-83 - 1.9.2009
+89 - 1.9.2012
 
 10
 
@@ -625,17 +624,23 @@ der Drogerie.
 
 GS 36.808, SGS 901
 
-83 - 1.9.2009
+89 - 1.9.2012
 
 12
 
 913.11
 
-13
+3
 
+Die fachtechnisch verantwortliche Person meldet der Direktion auf Verlangen
+alle in der Drogerie beschäftigten Drogistinnen und Drogisten.1
+4
+Sofern die fachtechnisch verantwortliche Person nicht Eigentümerin oder
+Eigentümer der Drogerie ist, muss sie oder er sich die fachliche und betriebliche
+Unabhängigkeit vertraglich zusichern lassen. Der Vertrag ist der Direktion zur
+Genehmigung einzureichen.2
 § 37
 Stellvertreterinnen und Stellvertreter
-1
 W ährend einer zeitlich begrenzten Abwesenheit der fachtechnisch verantwortlichen Person kann die Führung der Drogerie einer Stellvertreterin oder einem
 Stellvertreter übertragen werden.
 2
@@ -643,15 +648,7 @@ Die Stellvertreterin oder der Stellvertreter muss im Besitz einer Bewilligung zu
 selbständigen Berufsausübung als Drogistin oder Drogist oder einer Bewilligung
 als Stellvertreterin oder Stellvertreter sein.
 
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
+1
 
 § 38
 Anschrift und Funktionsbezeichnung
@@ -675,25 +672,39 @@ deren Stellvertretung persönlich auszuführen oder direkt zu überwachen:
 a. die Abgabe von Arzneimitteln;
 b. die Herstellung von Arzneimitteln;
 c. die Qualitätskontrolle von Arzneimitteln.
-
 1
 
 § 40
 Räumlichkeiten und Ausrüstung
 Für die Räumlichkeiten und die Ausrüstung der Drogerien gelten die Bestimmungen über die öffentlichen Apotheken. Die Direktion kann weniger hohe Anforderungen festlegen, wenn eine Drogerie auf jegliche Herstellung von Arzneimitteln
 verzichtet.
+1
+2
+
+Ergänzung vom 10. Juli 2012 (GS 37.1006), in Kraft seit 1. August 2012.
+Ergänzung vom 10. Juli 2012 (GS 37.1006), in Kraft seit 1. August 2012.
+
+13
 
 913.11
-W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
-Gebrauchsanweisung;
-allfällige Warnhinweise;
-allfällige Lagerungsvorschriften;
-Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
-Datum der Abgabe;
-Identifikationsnummer;
-Name und Adresse der Abgabestelle;
-Abgabemenge.
 
+§ 41
+Kennzeichnung und Abgabe
+1
+Für die Kennzeichnung der Arzneimittel und die Beschriftung der Behältnisse
+gelten die Vorschriften der Pharmakopöe.
+2
+Arzneimittel, die in der Drogerie oder in deren Auftrag hergestellt wurden, sind
+für die Abgabe mit folgenden Angaben zu kennzeichnen:
+a. W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
+b. Gebrauchsanweisung;
+c. allfällige Warnhinweise;
+d. allfällige Lagerungsvorschriften;
+e. Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
+f. Datum der Abgabe;
+g. Identifikationsnummer;
+h. Name und Adresse der Abgabestelle;
+i. Abgabemenge.
 3
 
 W ird das Arzneimittel speziell für eine Patientin oder einen Patienten hergestellt, ist es zusätzlich mit dem Namen der Patientin oder des Patienten zu
@@ -725,23 +736,10 @@ Betriebsbewilligung
 Die Bewilligung zum Betrieb einer Praxisapotheke wird an Personen mit Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit erteilt, welche
 nach der entsprechenden Verordnung zur Abgabe von Heilmitteln berechtigt
 sind.
-2
-Die Bewilligung lautet auf den Namen der Inhaberin oder des Inhabers der
-Berufsausübungsbewilligung und auf die bezeichneten Praxisräumlichkeiten. Sie
-wird im Anschluss an eine erfolgreiche Inspektion der betrieblichen und personellen Voraussetzungen erteilt.
 
 1
 
-§ 41
-Kennzeichnung und Abgabe
-1
-Für die Kennzeichnung der Arzneimittel und die Beschriftung der Behältnisse
-gelten die Vorschriften der Pharmakopöe.
-2
-Arzneimittel, die in der Drogerie oder in deren Auftrag hergestellt wurden, sind
-für die Abgabe mit folgenden Angaben zu kennzeichnen:
-
-83 - 1.9.2009
+89 - 1.9.2012
 
 14
 
@@ -749,23 +747,28 @@ für die Abgabe mit folgenden Angaben zu kennzeichnen:
 
 15
 
-913.11
-
+Die Bewilligung lautet auf den Namen der Inhaberin oder des Inhabers der
+Berufsausübungsbewilligung und auf die bezeichneten Praxisräumlichkeiten. Sie
+wird im Anschluss an eine erfolgreiche Inspektion der betrieblichen und personellen Voraussetzungen erteilt.
 3
-
 Bei Aufgabe, Übergabe oder örtlichen Verlegung der Praxis verliert die Bewilligung ihre Gültigkeit.
 4
 W esentliche Umbauten sind der Direktion anzuzeigen.
 
-e. Identifikationsnummer;
-f. Abgabemenge.
+a.
+b.
+c.
+d.
+e.
+f.
+
+2
 
 § 44
 Führung der Praxisapotheke und Befugnisse
-1
-Personen mit Bewilligung zum Betrieb einer Praxisapotheke in der Komplementärmedizin sind im Rahmen des Bundesrechts befugt, zugelassene, nicht apothekenpflichtige phytotherapeutische und komplementärmedizinische Arzneimittel,
-für deren Anwendung sie über eine anerkannte Ausbildung verfügen, oder nicht
-zulassungspflichtige verwendungsfertige Präparate vorrätig zu halten, anzuwenden und abzugeben.
+Personen mit Bewilligung zum Betrieb einer Praxisapotheke in der Komplementärmedizin sind im Rahmen des Bundesrechts befugt, zugelassene, nicht verschreibungspflichtige phytotherapeutische und komplementärmedizinische
+Arzneimittel, für deren Anwendung sie über eine anerkannte Ausbildung verfügen, oder nicht zulassungspflichtige verwendungsfertige Präparate vorrätig zu
+halten, anzuwenden und abzugeben.1
 2
 Folgende Arbeiten müssen persönlich oder unter direkter Aufsicht der Bewilligungsinhaberin oder des Bewilligungsinhabers ausgeführt werden:
 a. die Abgabe von Arzneimitteln;
@@ -779,6 +782,47 @@ d. die Erstellung, Umsetzung und Pflege des Qualitätssicherungssystems.
 Räumlichkeiten und Ausrüstung
 Für die Räumlichkeiten und die Ausrüstung gelten § 14 Absätze 2 und 3 sowie §
 15 sinngemäss.
+
+913.11
+W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
+allfällige Warnhinweise;
+allfällige Lagerungsvorschriften;
+Verfalldatum, allfällige Aufbrauchfrist nach Öffnung;
+Identifikationsnummer;
+Abgabemenge.
+
+§ 47
+Aufzeichnungen
+Über die im Auftrag der Bewilligungsinhaberin oder des Bewilligungsinhabers
+hergestellten Arzneimittel sowie über die Prüfung und Freigabe von Arzneimitteln
+und Ausgangsstoffen sind die Aufzeichnungen gemäss den Bestimmungen der
+Pharmakopöe zu machen.
+2
+Über die Abgabe von Arzneimitteln, die speziell für eine Patientin oder einen
+Patienten hergestellt wurden, sind zusätzlich folgende Aufzeichnungen zu machen:
+a. Name der Patientin oder des Patienten;
+b. Art und Menge des abgegebenen Arzneimittels;
+c. Datum der Abgabe;
+d. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit.
+
+1
+
+G.
+
+Herstellung von Arzneimitteln nach eigener Formel
+
+§ 48
+Berechtigung zur Herstellung und Abgabe
+Arzneimittel nach eigener Formel dürfen von den öffentlichen Apotheken, den
+Spitalapotheken, den Drogerien und anderen Betrieben, die über eine Herstellungsbewilligung gemäss § 4 verfügen im Rahmen der Bestimmungen des
+Bundesrechts hergestellt und an die eigene Kundschaft abgegeben werden.
+2
+Zusammensetzung und Heilanpreisungen von Arzneimitteln nach eigener
+Formel sind gemäss Artikel 26 Absatz 1 des Heilmittelgesetzes 1 zu begründen.
+Die Verantwortung für das Produkt übernimmt in jedem Fall die Inverkehrbringerin.
+
+1
+
 § 46
 Kennzeichnung und Abgabe
 1
@@ -796,54 +840,15 @@ d. Name und Adresse der Bewilligungsinhaberin oder des Bewilligungsinhabers.
 4
 
 Arzneimittel, die im Auftrag der Bewilligungsinhaberin oder des Bewilligungsinhabers hergestellt wurden, sind für die Abgabe zusätzlich mit folgenden Angaben zu versehen:
-a. W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
-b. allfällige Warnhinweise;
-c. allfällige Lagerungsvorschriften;
-d. Verfalldatum, allfällige Aufbrauchfrist nach Öffnung;
-
-§ 47
-Aufzeichnungen
-Über die im Auftrag der Bewilligungsinhaberin oder des Bewilligungsinhabers
-hergestellten Arzneimittel sowie über die Prüfung und Freigabe von Arzneimitteln
-und Ausgangsstoffen sind die Aufzeichnungen gemäss den Bestimmungen der
-Pharmakopöe zu machen.
-2
-Über die Abgabe von Arzneimitteln, die speziell für eine Patientin oder einen
-Patienten hergestellt wurden, sind zusätzlich folgende Aufzeichnungen zu machen:
-a. Name der Patientin oder des Patienten;
-b. Art und Menge des abgegebenen Arzneimittels;
-c. Datum der Abgabe;
-d. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit.
-G.
-
-Herstellung von Arzneimitteln nach eigener Formel
-
-§ 48
-Berechtigung zur Herstellung und Abgabe
-Arzneimittel nach eigener Formel dürfen von den öffentlichen Apotheken, den
-Spitalapotheken, den Drogerien und anderen Betrieben, die über eine Herstellungsbewilligung gemäss § 4 verfügen im Rahmen der Bestimmungen des
-Bundesrechts hergestellt und an die eigene Kundschaft abgegeben werden.
-2
-Zusammensetzung und Heilanpreisungen von Arzneimitteln nach eigener
-Formel sind gemäss Artikel 26 Absatz 1 des Heilmittelgesetzes 1 zu begründen.
-Die Verantwortung für das Produkt übernimmt in jedem Fall die Inverkehrbringerin.
 1
+
+Fassung vom 10. Juli 2012 (GS 37.1006), in Kraft seit 1. August 2012.
 
 § 49
 Aufzeichnungen und Rückstellmuster
+1
 Die Inhaberin der Formel eines nach Artikel 9 Absatz 2 Buchstabe c des Heilmittelgesetzes2 hergestellten Arzneimittels dokumentiert die Entwicklung sowie
 die Ausarbeitung der Herstellungs- und Prüfverfahren.
-2
-Für die Aufzeichnungen und Rückstellmuster gelten die Bestimmungen der
-Pharmakopöe.
-
-1
-
-§ 50
-Kennzeichnung und Abgabe
-Für die Kennzeichnung und die Beschriftung der Behältnisse gelten die Vorschriften der Pharmakopöe.
-
-1
 
 1
 2
@@ -851,7 +856,7 @@ Für die Kennzeichnung und die Beschriftung der Behältnisse gelten die Vorschri
 SR 812.21
 SR 812.21
 
-83 - 1.9.2009
+89 - 1.9.2012
 
 16
 
@@ -859,6 +864,13 @@ SR 812.21
 
 2
 
+Für die Aufzeichnungen und Rückstellmuster gelten die Bestimmungen der
+Pharmakopöe.
+§ 50
+Kennzeichnung und Abgabe
+1
+Für die Kennzeichnung und die Beschriftung der Behältnisse gelten die Vorschriften der Pharmakopöe.
+2
 Arzneimittel nach eigener Formel sind für die Abgabe mit folgenden Angaben
 zu kennzeichnen:
 a. Bezeichnung und Anwendungsbereich;
@@ -870,7 +882,6 @@ f. Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
 g. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit;
 h. Name und Adresse der Abgabestelle;
 i. Abgabemenge.
-
 § 51
 Meldepflicht
 Die Betriebe melden der Direktion auf Verlangen die gemäss Artikel 9 Absatz 2
