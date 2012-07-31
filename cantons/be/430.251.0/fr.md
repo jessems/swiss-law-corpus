@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/116686/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/116693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -31,10 +31,10 @@ Dispositions dérogatoires pour certaines écoles
 
 du canton, pour autant que les dispositions particulières de la législation sur la Haute école spécialisée bernoise ne
 soient pas applicables. [Teneur du 25. 5. 2011]
-3 Les conditions d'engagement dans les écoles professionnelles et supérieures subventionnées par le canton ci-après
+3 Les conditions d'engagement dans les écoles professionnelles et supérieures subventionnées par le canton et
 
-sont soumises au droit privé. Les conditions d'engagement doivent être consignées dans un règlement devant être
-approuvé par l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle. [Ancien alinéa 2]
+mentionnées ci-après sont soumises au droit privé et sont consignées dans un règlement devant être approuvé par
+l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle: [Teneur du 18. 1. 2012]
 a
 
 Gartenbauschule Hünibach,
@@ -57,7 +57,11 @@ Cours d'auxiliaire de santé de la Croix-Rouge Suisse, Association cantonale ber
 
 f
 
-Akademie für Erwachsenenbildung Schweiz. [Introduite le 3. 3. 2010]
+Akademie für Erwachsenenbildung Schweiz, [Introduite le 3. 3. 2010]
+
+g
+
+Höhere Fachschule für Technik Mittelland (HFTM-AG). [Introduite le 18. 1. 2012]
 
 Art. 2
 Autorité compétente
@@ -75,8 +79,8 @@ dispositions régissant le personnel de l’administration cantonale.
 Art. 4
 Dispositions relatives aux membres du corps enseignant
 Sauf en cas de dérogation, les dispositions relatives aux membres du corps enseignant s’appliquent aussi aux autres
-personnes visées à l’article 2, alinéa 2 LSE.
 
+personnes visées à l’article 2, alinéa 2 LSE.
 2. Engagement
 2.1 Début et durée de l'engagement
 Art. 5
@@ -2110,3 +2114,5 @@ acquise dans les institutions de prise en charge, d'éducation ou de formation a
 
 25.5.2011 O
 ROB 11–49 (II.); O sur la Haute école spécialisée bernoise (OHESB); en vigueur dès le 1. 8. 2011
+18.1.2012 O
+ROB 12–18; en vigueur dès le 1. 8. 2012
