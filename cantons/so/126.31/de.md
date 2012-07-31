@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2011-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/3943/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4017/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.11.2011)
+Vom 25.06.2007 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -47,13 +47,13 @@ beschliesst:
 
 <sup>2</sup> Für die Einstufung ist die Solothurner Spitäler AG zuständig.
 
-###### § 5 Einreihung und Einstufung an Volksschule und Kindergärten
+###### § 5 Einreihung und Einstufung an der Volksschule\*
 
-<sup>1</sup> Für die Einreihung an Volksschule und Kindergärten ist das Personalamt zuständig. Es handelt auf Vorschlag des Amtes für Volksschule und Kindergarten.
+<sup>1</sup> Für die Einreihung an der Volkschule ist das Personalamt zuständig. Es handelt auf Vorschlag des Volksschulamtes.\*
 
-<sup>2</sup> Für die Anwendung der Spezialbestimmungen von §§ 386-394 GAV ist das Amt für Volksschule und Kindergarten zuständig. Im Rahmen dieser Spezialbestimmungen entscheidet es in besonderen, nicht geregelten Fällen auch über die Zuweisung zu einer Lohnklasse.
+<sup>2</sup> …\*
 
-<sup>3</sup> Für die Einstufung ist das Amt für Volksschule und Kindergarten zuständig.
+<sup>3</sup> Für die Einstufung ist das Volksschulamt zuständig.\*
 
 ###### § 6 Stellenbeschreibung
 
@@ -83,7 +83,7 @@ beschliesst:
 - c) die Solothurner Spitäler AG für die Arbeitnehmenden der Spitäler;
 - d) die Ausgleichskasse des Kantons Solothurn, die Invalidenversicherungs-Stelle des Kantons Solothurn, die Solothurnische Gebäudeversicherung und die Kantonale Pensionskasse Solothurn für die ihnen unterstellten Arbeitnehmenden;
 - e) die haus- und landwirtschaftliche Schule Wallierhof für die Landwirtschaftslehrpersonen, die Hausangestellten und das Personal des Gutsbetriebes;
-- f) die Schulgemeinden für die Lehrpersonen der kommunalen Kindergärten.
+- f)\* …
 
 <sup>2</sup> Für die Lehrpersonen der Volksschule gilt die Spezialgesetzgebung.
 
@@ -131,7 +131,7 @@ beschliesst:
 
 <sup>5</sup> Die land- und hauswirtschaftliche Schule Wallierhof stellt die Hausangestellten und das Personal des Gutsbetriebes an.
 
-<sup>6</sup> Für die Lehrpersonen der Volksschule und der Kindergärten gilt die Spezialgesetzgebung.
+<sup>6</sup> Für die Lehrpersonen der Volksschule gilt die Spezialgesetzgebung.\*
 
 <sup>7</sup> Der Chef oder die Chefin der Finanzkontrolle stellen das Personal der Finanzkontrolle an.\*
 
@@ -155,7 +155,7 @@ beschliesst:
 
 <sup>2</sup> Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.
 
-<sup>3</sup> Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschul- und Kindergartenlehrpersonen Stellung und treten selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.
+<sup>3</sup> Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschullehrpersonen Stellung und treten selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.\*
 
 ###### § 16 <sup>bis</sup>\* Aufsichts- und Weisungsrecht
 
@@ -347,13 +347,27 @@ GS 102, 133
 | 28.06.2011 | 01.11.2011 | § 13 Abs. 7 | eingefügt | GS 2011, 33 |
 | 28.06.2011 | 01.11.2011 | § 16 <sup>bis</sup> | eingefügt | GS 2011, 33 |
 | 28.06.2011 | 01.11.2011 | § 21 Abs. 1 | geändert | GS 2011, 33 |
+| 29.11.2011 | 01.08.2012 | § 5 | Sachüberschrift geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 5 Abs. 1 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 5 Abs. 2 | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 5 Abs. 3 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 8 Abs. 1, f) | aufgehoben | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 13 Abs. 6 | geändert | GS 2011, 62 |
+| 29.11.2011 | 01.08.2012 | § 16 Abs. 3 | geändert | GS 2011, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2007 | 01.09.2007 | Erstfassung | GS 102, 133 |
+| § 5 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
+| § 5 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 5 Abs. 2 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 5 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 8 Abs. 1, f) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 13 Abs. 6 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13 Abs. 7 | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
+| § 16 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 16 <sup>bis</sup> | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
 | § 21 Abs. 1 | 28.06.2011 | 01.11.2011 | geändert | GS 2011, 33 |
 
