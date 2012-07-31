@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/131421/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/131443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -119,12 +119,12 @@ Normlohnkosten
 
 a
 
-9.50 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1, [Fassung vom 22. 4. 2009]
+9.87 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1, [Fassung vom 18. 1. 2012]
 
 b
 
-4.75 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen. [Fassung vom 22. 4.
-2009]
+4.94 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen. [Fassung vom 18. 1.
+2012]
 
 2 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen Massnahmen oder
 
@@ -132,7 +132,7 @@ besonderen Betreuungsanforderungen können bis zum eineinhalbfachen Ansatz von A
 a betragen.
 3 Bei der Berechnung des lastenausgleichsberechtigten Betrags werden höchstens die Normlohnkosten
 
-für sieben Stunden pro Tag und 195 Tage pro Jahr abgegolten.
+für acht Stunden [Fassung vom 18. 1. 2012] pro Tag und 195 Tage pro Jahr abgegolten.
 4 Die Erziehungsdirektion kann die Normlohnkosten für die Betreuung jeweils auf Schuljahresbeginn im
 
 Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter
@@ -142,14 +142,18 @@ Anmelde- und Abrechnungsverfahren
 1 Die Gemeinden melden dem Amt für Kindergarten, Volksschule und Beratung (AKVB) die neuen und
 
 erweiterten Tagesschulangebote sowie die pädagogischen Ansprüche der Tagesschulangebote bis
-spätestens drei Monate vor Beginn des Schuljahrs.
+spätestens zwei [Fassung vom 18. 1. 2012] Monate vor Beginn des Schuljahrs.
 2 Sie melden dem AKVB die geleisteten Betreuungsstunden und die Normlohnkosten gemäss Artikel 8
 
 Absatz 1 bis spätestens zwei Monate nach Abschluss des Schuljahrs.
-3 Die zuständige Stelle der Erziehungsdirektion zahlt den Gemeinden den lastenausgleichsberechtigten
+3 Bei der Berechnung des lastenausgleichsberechtigten Betrags werden die von der Gemeinde
+
+erwirtschafteten Elterngebühren für die Betreuung von den Normlohnkosten abgezogen. [Fassung vom 18.
+1. 2012]
+4 Die zuständige Stelle der Erziehungsdirektion zahlt den Gemeinden den lastenausgleichsberechtigten
 
 Betrag in zwei Raten pro Schuljahr aus, wobei die Auszahlung der ersten Rate höchstens 80% des
-eingereichten Budgets beträgt.
+eingereichten Budgets beträgt. [Entspricht dem bisherigen Absatz 3]
 8. Gebühren
 Art. 10
 Allgemeines
@@ -177,33 +181,45 @@ c
 den Normkosten.
 
 2 Der Gebührenansatz wird pro Betreuungsstunde festgelegt.
+3 Die Gebühren werden jeweils auf Schuljahresbeginn neu festgesetzt. [Eingefügt am 18. 1. 2012]
 
 Art. 12
 Massgebendes Einkommen
-1 Das für die Berechnung der Gebühr massgebende monatliche Einkommen der Eltern umfasst
+1 Das für die Berechnung der Gebühr massgebende Jahreseinkommen der Eltern, die mit dem Kind in
 
+einem gemeinsamen Haushalt wohnen, umfasst [Absatz 1 Fassung vom 18. 1. 2012]
 a
 
-den Bruttolohn, einschliesslich Anteil 13. Monatslohn,
+den Nettolohn gemäss Lohnausweis,
 
 b
 
-Ersatzeinkommen (ohne Sozialhilfe), Gratifikationen, Sozial- und Kinderzulagen, Renten sowie
-Unterhaltsbeiträge, die eine Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für
-sich oder für die unter ihrer Obhut stehenden Kinder erhält und
+das steuerpflichtige Ersatzeinkommen,
 
 c
 
-die Einkünfte aus Vermögen sowie den auf einen Monat umgerechneten Anteil von fünf Prozent
-des Betrags, der ein steuerbares Vermögen von 100 000 Franken übersteigt.
+die erhaltenen Unterhaltsbeiträge,
 
-2 Bei Selbstständigerwerbenden ist anstelle des Einkommens gemäss Absatz 1 Buchstaben a und b das
+d
 
-auf einen Monat umgerechnete steuerbare Einkommen zuzüglich eines Zuschlags von 20 Prozent
-massgebend.
-3 Bei nachweislich unregelmässigem Einkommen ist der Durchschnittswert der letzten beiden
+fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
 
-zurückliegenden Jahre massgebend.
+e
+
+den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei
+Jahre),
+
+f
+
+Familienzulagen, soweit sie nicht bereits im Nettolohn enthalten sind.
+
+2 Zur Ermittlung des massgebenden Einkommens sind die Verhältnisse des Vorjahrs zu berücksichtigen.
+
+[Fassung vom 18. 1. 2012]
+3 Wenn das Einkommen des laufenden Jahres voraussichtlich um mehr als 20 Prozent tiefer ist als das
+
+Vorjahreseinkommen, ist auf Antrag der Eltern ab Eintritt der Änderung auf das reduzierte Einkommen
+abzustellen. [Fassung vom 18. 1. 2012]
 4 Vom massgebenden Einkommen abzuziehen sind Unterhaltsbeiträge, an geschiedene, gerichtlich oder
 
 tatsächlich getrennt lebende Ehegatten sowie die Unterhaltsbeiträge an einen getrennt lebenden Elternteil
@@ -215,14 +231,30 @@ faktischen Zusammenlebens.
 Art. 13
 Nachweis
 1 Die Eltern haben das massgebende Einkommen nachzuweisen.
+
 2 Bei fehlenden Angaben zur Einkommens- und Vermögenssituation wird die maximale Gebühr erhoben.
 
 Art. 14
-Familienrabatt
-1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundenansatz für jedes
+Abzüge [Fassung vom 18. 1. 2012]
+1 Vom massgebenden Einkommen abgezogen werden kann pro Familienmitglied ein Pauschalbetrag von
 
-weitere Familienmitglied um 1.04 Franken. [Fassung vom 3. 9. 2008] Der Minimaltarif von 0.65 Franken pro
-Betreuungsstunde darf nicht unterschritten werden.
+[Absatz 1 Fassung vom 18. 1. 2012]
+
+a
+
+3640 Franken bei einer Familiengrösse von drei Personen,
+
+b
+
+5710 Franken bei einer Familiengrösse von vier Personen,
+
+c
+
+6750 Franken bei einer Familiengrösse von fünf Personen,
+
+d
+
+7270 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 
 2 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder,
 
@@ -232,25 +264,26 @@ denen gegenüber sie unterstützungspflichtig sind).
 Artikel 40 Absätze 3 und 4 des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) zulässig ist.
 Art. 15
 Gebührenansatz
-1 Der Minimalansatz beträgt 0.65 Franken je verrechenbare Betreuungsstunde.
+1 Der Minimalansatz beträgt 0.72 Franken [Fassung vom 18. 1. 2012] je verrechenbare Betreuungsstunde.
 2 Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
 
 a
 
-11.20 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1, [Fassung vom 22. 4. 2009]
+11.53 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1, [Fassung vom 18. 1. 2012]
 
 b
 
-5.60 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen. [Fassung vom 22. 4.
-2009]
+5.76 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen. [Fassung vom 18. 1.
+2012]
 
-3 Bis zu einem Monatseinkommen von 3500 Franken wird der Minimalansatz erhoben, ab einem
+3 Bis zu einem massgebenden Einkommen von 41 210 Franken wird der Minimalansatz erhoben; ab
 
-Monatseinkommen von 13 000 Franken wird der Maximalansatz erhoben.
-4 Der Gebührenansatz für eine Betreuungsstunde wird linear zwischen dem Minimal- und dem
+einem massgebenden Einkommen von 153 720 Franken wird der Maximalansatz erhoben. [Fassung vom
+18. 1. 2012]
+4 Die Gebühr für eine Betreuungsstunde wird linear zwischen dem Minimal- und dem Maximalansatz
 
-Maximalansatz entsprechend dem massgebenden Monatseinkommen der Eltern unter Einbezug eines
-allfälligen Familienrabatts festgelegt.
+entsprechend dem massgebenden Einkommen unter Einbezug allfälliger Abzüge festgelegt. [Fassung vom
+18. 1. 2012]
 5 Die Erziehungsdirektion kann die Gebühren jeweils auf Schuljahresbeginn im gleichen Umfang wie die
 
 Normlohnkosten gemäss Artikel 8 Absatz 4 anpassen.
@@ -273,36 +306,47 @@ Leiterinnen und Leiter von Tagesschulangeboten, die über keine abgeschlossene p
 sozialpädagogische Ausbildung verfügen, haben diese bis spätestens 1. August 2012 zu absolvieren.
 Art. 19
 Tagesschulen, Mittagstische und Tageshorte nach der Sozialhilfegesetzgebung
+
 Für diejenigen Tagesschulen, Mittagstische und Horte, die weiterhin nach den Bestimmungen der
 Sozialhilfegesetzgebung geführt werden, gelten die bisherigen Bestimmungen der
 Sozialhilfegesetzgebung, insbesondere die bisherigen Artikel 15, 17 bis 19, 22, 24, 30, 39, 41, 47, 51 und
-53 der Verordnung vom 4. Mai 2005 über die Angebote der sozialen Integration vom 4. Mai 2005 (ASIV
-[BSG 860.113]), längstens aber bis zur Beendigung der von der Gesundheits- und Fürsorgedirektion
-ausgestellten Ermächtigung.
+53 der Verordnung vom 4. Mai 2005 über die Angebote der sozialen Integration vom 4. Mai 2005 (ASIV)
+[Aufgehoben durch V vom 2. 11. 2011 über die Angebote zur sozialen Integration, BSG 860.113] , längstens aber
+bis zur Beendigung der von der Gesundheits- und Fürsorgedirektion ausgestellten Ermächtigung.
 Art. 20
 Änderung eines Erlasses
-Die ASIV, mit der Änderung vom 23. April 2008, wird wie folgt geändert [BSG 860.113]:
+Die ASIV, mit der Änderung vom 23. April 2008, wird wie folgt geändert [Aufgehoben durch V vom 2. 11.
+2011 über die Angebote zur sozialen Integration, BSG 860.113]:
+
 Art. 21
 Inkrafttreten
-
 Diese Verordnung tritt am 1. August 2008 in Kraft.
 Bern, 28. Mai 2008
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 22. 4. 2009]
+Anhang 1 [Fassung vom 18. 1. 2012]
 zu Artikel 16
 Die Formel zur Berechnung der für ein Kind je Betreuungsstunde zu erhebenden Gebühr lautet:
-(Maximaltarif – Minimaltarif) dividiert durch (maximales massgebendes Monatseinkommen – minimales
-massgebendes Monatseinkommen) x (massgebendes Monatseinkommen – minimales massgebendes
-Monatseinkommen) + Minimaltarif – (Familienrabatt x [Familiengrösse – 2])
-Basisdaten zur Berechnung des Gebührenansatzes nach Artikel 15 Absatz 2 Buchstabe a.
-Die Gebühren für Zwischengrössen, z.B. für Bruttoeinkommen von 3700 Franken oder für Haushalte ab
-sieben Personen, werden entsprechend mit der oben stehenden Formel berechnet.
 
-Basisdaten zur Berechnung des Gebührenansatzes nach Artikel 15 Absatz 2 Buchstabe b.
-Die Gebühren für Zwischengrössen, z.B. für Bruttoeinkommen von 3700 Franken oder für Haushalte ab
-sieben Personen, werden entsprechend mit der oben stehenden Formel berechnet.
+Mata
+
+=
+Maximaltarif
+
+Mita
+
+=
+Minimaltarif
+
+MaxmE =
+Maximales massgebendes Einkommen
+MinmE =
+Minimales massgebendes Einkommen
+ME
+
+=
+Massgebendes Einkommen
 
 Anhang 2
 28.5.2008 V
@@ -312,3 +356,5 @@ BAG 08–64, in Kraft am 1. 8. 2008
 BAG 08–98, in Kraft am 1. 8. 2008
 22.4.2009 V
 BAG 09–48, in Kraft am 1. 8. 2009
+18.1.2012 V
+BAG 12–20, in Kraft am 1. 8. 2012
