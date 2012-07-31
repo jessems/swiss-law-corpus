@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/8815/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/8817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Juni 2012)
+vom 31. Mai 2005 (Stand 1. August 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -848,8 +848,7 @@ a)
 Planung der Rahmenbedingungen und Wahrnehmung der zugewiesenen Aufgaben im Bereich der Volksschule (inklusive Sonderschule)
 b)
 Förderung von Turnen und Sport
-c)
-Administration der Sport-Toto-Beiträge
+c) * Administration der Sportfonds-Beiträge
 d) * Führung eines Zentrums für Schulpsychologie und therapeutische
 Dienste mit angegliederter Kinderschutzgruppe
 e)
@@ -1949,6 +1948,10 @@ geändert
 
 01.06.2012
 
+26.06.2012
+
+01.08.2012
+
 Art. 44 Abs. 8,
 a)
 Art. 42 Abs. 3,
@@ -1957,7 +1960,10 @@ Art. 42 Abs. 4,
 d)
 Art. 44 Abs. 8,
 a), 2.
+Art. 42 Abs. 3,
+c)
 
+geändert
 geändert
 geändert
 geändert
@@ -1976,6 +1982,8 @@ Lf. Nr. / Abl.
 1452
 1204 / 2012, S.
 172
+1227 / 2012, S.
+860
 
 27
 
@@ -2123,8 +2131,16 @@ Art. 42 Abs. 3
 geändert
 
 Art. 42 Abs. 3,
+c)
+Art. 42 Abs. 3,
 d)
 Art. 42 Abs. 4
+
+26.06.2012
+
+01.08.2012
+
+geändert
 
 03.05.2011
 
@@ -2140,17 +2156,10 @@ geändert
 
 Art. 42 Abs. 4,
 d)
-Art. 42 Abs. 5
 
 13.12.2011
 
 01.01.2012
-
-geändert
-
-11.12.2007
-
-01.01.2008
 
 geändert
 
@@ -2191,14 +2200,14 @@ Lf. Nr. / Abl.
 2010, S. 1507
 1065 / Abl.
 2007, S. 1419
+1227 / 2012, S.
+860
 1194 / Abl.
 2011, S. 989
 1065 / Abl.
 2007, S. 1419
 1200 / 2011, S.
 1452
-1065 / Abl.
-2007, S. 1419
 
 Ausserrhodische Gesetzessammlung
 
@@ -2206,12 +2215,20 @@ Element
 Art. 42 Abs. 5
 
 Beschluss
-07.12.2010
+11.12.2007
 
 Inkrafttreten
-01.01.2011
+01.01.2008
 
 Änderung
+geändert
+
+Art. 42 Abs. 5
+
+07.12.2010
+
+01.01.2011
+
 geändert
 
 Art. 42 Abs. 7
@@ -2382,17 +2399,10 @@ Art. 44 Abs. 8
 
 geändert
 
-Art. 44 Abs. 8,
-a)
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
 142.121
 Lf. Nr. / Abl.
+1065 / Abl.
+2007, S. 1419
 1181 / Abl.
 2010, S. 1507
 1065 / Abl.
@@ -2437,8 +2447,6 @@ Lf. Nr. / Abl.
 2007, S. 1419
 1171 / Abl.
 2010, S. 1060
-1181 / Abl.
-2010, S. 1507
 
 29
 
@@ -2448,16 +2456,24 @@ Ausserrhodische Gesetzessammlung
 
 Element
 Art. 44 Abs. 8,
+a)
+Art. 44 Abs. 8,
 a), 2.
 Titel 4a.
 
 Beschluss
-24.01.2012
+07.12.2010
 
 Inkrafttreten
-01.06.2012
+01.01.2011
 
 Änderung
+geändert
+
+24.01.2012
+
+01.06.2012
+
 geändert
 
 11.12.2007
@@ -2501,6 +2517,8 @@ eingefügt
 30
 
 Lf. Nr. / Abl.
+1181 / Abl.
+2010, S. 1507
 1204 / 2012, S.
 172
 1065 / Abl.
