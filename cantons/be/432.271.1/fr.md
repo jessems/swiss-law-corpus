@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/115519/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/115530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -290,13 +290,15 @@ le nombre total d'enfants et d'élèves qui fréquentent une école enfantine pu
 
 c
 
-l'indice social reflétant la structure sociale,
+l'indice social scolaire [Teneur du 26. 10. 2011] reflétant la structure sociale,
 
 d
 
 l'effectif des classes.
 
-2 L'indice social est calculé conformément au modèle à quatre indicateurs décrit dans l'annexe 3.
+2 L'indice social scolaire [Teneur du 26. 10. 2011] est calculé conformément au modèle à quatre
+
+indicateurs décrit dans l'annexe 3.
 3 L'effectif des classes est calculé conformément à la formule C1 indiquée dans l'annexe 2.
 4 Le pool de leçons attribué aux autres mesures pédagogiques particulières est calculé conformément à la
 
@@ -309,8 +311,8 @@ sont inférieures de plus de cinq pour cent à la valeur de référence. [Teneur
 
 Art. 17
 Utilisation des ressources attribuées
-La Direction de l’instruction publique règle par voie d’ordonnance les détails relatifs à l’utilisation des
 
+La Direction de l’instruction publique règle par voie d’ordonnance les détails relatifs à l’utilisation des
 leçons attribuées conformément aux articles 14 à 16.
 Art. 18
 Leçons attribuées à l’intégration des élèves présentant un handicap
@@ -465,7 +467,8 @@ collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).]
 S
 
 =
-indice social (modèle à 4 indicateurs selon l'annexe 3, étant entendu que 1 ≤ S ≤ 1,7)
+indice social scolaire [Teneur du 26. 10. 2011] (modèle à 4 indicateurs selon l'annexe 3, étant
+entendu que 1 ≤ S ≤ 1,7)
 
 M
 
@@ -489,8 +492,9 @@ L = (Q • ECo/ECa) + [B • ECo /100 - S • {1 - (MCa - MCo) • 0.03}]
 Annexe 3
 (relative à l'art. 16, al. 2)
 
-Indice social
-Pour les communes-sièges d'écoles, l'indice social est calculé au moyen des quatre facteurs suivants:
+Indice social scolaire [Teneur du 26. 10. 2011]
+Pour les communes-sièges d'écoles, l'indice social scolaire [Teneur du 26. 10. 2011] est calculé au moyen
+des quatre facteurs suivants:
 1. pourcentage des élèves étrangers
 (Source: statistiques scolaires cantonales, enquête annuelle)
 2. pourcentage des chômeurs (>15 ans)
@@ -499,13 +503,16 @@ Pour les communes-sièges d'écoles, l'indice social est calculé au moyen des q
 (Source: Office fédéral de la statistique)
 4. sédentarité (pourcentage des habitants ayant le même domicile depuis plus de 5 ans)
 (Source: Office fédéral de la statistique)
-L'indice social oscille dans une fourchette allant de 1 à 1,70.
-L'indice social est calculé tous les trois ans et publié électroniquement.
+L'indice social scolaire [Teneur du 26. 10. 2011] oscille dans une fourchette allant de 1 à 1,70.
+L'indice social scolaire [Teneur du 26. 10. 2011] est calculé tous les trois ans et publié électroniquement.
 Appendice
 19.9.2007 O
 ROB 07–99; en vigueur dès le 1. 1. 2008
 Modifications
 28.5.2008 O
 ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
+26.10.2011 O
+ROB 11–123 (II.); O sur la péréquation financière et la compensation des charges (OPFC); en vigueur dès
+le 1. 8. 2012 [ROB 12–12]
 18.1.2012 O
 ROB 12–19; en vigueur dès le 1. 4. 2012
