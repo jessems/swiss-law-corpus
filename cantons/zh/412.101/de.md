@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/412.101-075.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/412.101-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,7 +110,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>1</sup> Wo es die örtlichen Verhältnisse erfordern, können die Gemeinden die Zuteilung von Schülerinnen und Schülern in einer anderen gut erreichbaren Gemeinde beschliessen.
 
-<sup>2</sup> Die Bildungsdirektion kann aus wichtigen Gründen die Zuteilung anordnen.
+<sup>2</sup> Das Volksschulamt kann aus wichtigen Gründen die Zuteilung anordnen.[^7]
 
 ###### § 10 Individuelle Zuteilung ausserhalb des Schulortes (§ 26 Abs. 3 VSG)
 
@@ -126,11 +126,11 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>4</sup> Auf Gesuch der Eltern kann eine Gemeinde eine Schülerin oder einen Schüler auch aus anderen Gründen aufnehmen. Das Schulgeld geht zulasten der Eltern.
 
-###### § 11 Schulgeld, Verpflegungsbeitrag (§ 11 VSG)
+###### § 11[^7] Schulgeld, Verpflegungsbeitrag (§ 11 VSG)
 
-<sup>1</sup> Die Bildungsdirektion erlässt Empfehlungen über die Höhe des Schulgeldes, soweit das Gesetz ein solches vorsieht.
+<sup>1</sup> Das Volksschulamt erlässt Empfehlungen über die Höhe des Schulgeldes, soweit das Gesetz ein solches vorsieht.
 
-<sup>2</sup> Sie bestimmt den Höchstansatz für Verpflegungsbeiträge der Eltern.
+<sup>2</sup> Es bestimmt den Höchstansatz für Verpflegungsbeiträge der Eltern.
 
 ### C. Besondere Regelungen
 
@@ -146,7 +146,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>1</sup> In den Kursen in heimatlicher Sprache und Kultur erweitern fremdsprachige Schülerinnen und Schüler die Kenntnisse in ihrer Erstsprache und über die Kultur ihres Herkunftslandes.
 
-<sup>2</sup> Träger der Kurse sind die Botschaften oder Konsulate der Herkunftsländer. Die Bildungsdirektion kann auch Kurse anderer Trägerschaften anerkennen.
+<sup>2</sup> Träger der Kurse sind die Botschaften oder Konsulate der Herkunftsländer. Das Volksschulamt kann auch Kurse anderer Trägerschaften anerkennen.[^7]
 
 <sup>3</sup> Kurse werden anerkannt, wenn sie dem vom Bildungsrat erlassenen Rahmenlehrplan entsprechen, politisch und konfessionell neutral und nicht gewinnorientiert sind. Die Kurse umfassen höchstens vier, auf der Kindergartenstufe und in der 1. Klasse der Primarstufe höchstens zwei Lektionen pro Woche.
 
@@ -160,11 +160,11 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 - a. stellen wenn möglich geeignete Räumlichkeiten unentgeltlich zur Verfügung,
 - b. dispensieren die Schülerinnen und Schüler während höchstens zwei Lektionen pro Woche vom ordentlichen Unterricht, falls die Kurse während der Unterrichtszeit stattfinden,
-- c. melden der Bildungsdirektion Missstände bei der Durchführung der Kurse.
+- c. [^7] melden dem Volksschulamt Missstände bei der Durchführung der Kurse.
 
 <sup>3</sup> Die Kursnoten werden ins Zeugnis eingetragen.
 
-<sup>4</sup> Die Bildungsdirektion regelt das Anmeldeverfahren. Im Übrigen sind Organisation und Durchführung der Kurse Sache der Trägerschaft, insbesondere die Finanzierung sowie die Auswahl, Anstellung und Beaufsichtigung der Lehrpersonen.
+<sup>4</sup> Das Volksschulamt regelt das Anmeldeverfahren. Im Übrigen sind Organisation und Durchführung der Kurse Sache der Trägerschaft, insbesondere die Finanzierung sowie die Auswahl, Anstellung und Beaufsichtigung der Lehrpersonen.[^7]
 
 ### E. Unterstützende Dienste
 
@@ -304,7 +304,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen,
 - f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 
-<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^7]
+<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^8]
 
 ###### § 30[^6] Jokertage
 
@@ -419,7 +419,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^8] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
+<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^9] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
 
 <sup>2</sup> Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von ihr angestellten Person übertragen.
 
@@ -441,10 +441,10 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^9] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^10] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^10].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^11][^9].
 
 ###### § 48[^6] Schulinterne Qualitätssicherung
 
@@ -477,13 +477,11 @@ Die Qualitätssicherung erfolgt über
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^6] c. Berichterstattung und Massnahmen
+###### § 51[^12] c. Berichterstattung
 
-<sup>1</sup> Die Fachstelle informiert die Schule über die Ergebnisse der Schulbeurteilung und die vorgeschlagenen Massnahmen mündlich und durch den Beurteilungsbericht. Dieser geht auch an die Schulpflege.
+<sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
 <sup>2</sup> Die Schule und die Schulpflege können zum Beurteilungsbericht zuhanden der Fachstelle schriftlich Stellung nehmen. Die Stellungnahmen sind Bestandteil des Beurteilungsberichts.
-
-<sup>3</sup> Die Schule legt auf der Grundlage der Beurteilungsergebnisse Massnahmen zur Weiterentwicklung fest. Nach der Genehmigung durch die Schulpflege informiert die Schulleitung die Fachstelle über diese Massnahmen.
 
 ###### § 52[^6] d. Wesentliche Qualitätsmängel
 
@@ -493,7 +491,7 @@ Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpf
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schüler und weiterer Personen.
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^12]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -610,7 +608,7 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>1</sup> Der Bewilligungspflicht unterliegen alle Formen der privaten Schulung, die nicht als Privatunterricht gelten.
 
-<sup>2</sup> Die Bildungsdirektion erteilt die Bewilligung, wenn
+<sup>2</sup> Das Volksschulamt erteilt die Bewilligung, wenn[^7]
 
 - a. die Privatschule die Grundsätze gemäss § 68 VSG einhält,
 - b. die Lehrpersonen für ihre Tätigkeit genügend ausgebildet sind,
@@ -624,33 +622,33 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>3</sup> Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, kann die Bewilligung auf Ende eines Schuljahres, in wichtigen Fällen jederzeit, entzogen werden.
 
-###### § 70[^6] d. Offenlegungspflicht
+###### § 70[^7] d. Offenlegungspflicht
 
-<sup>1</sup> Die Privatschulen geben der Bildungsdirektion bekannt:
+<sup>1</sup> Die Privatschulen geben dem Volksschulamt bekannt:
 
 - a. die Namen der Personen, welche Eigentums- oder Mitwirkungsrechte in der Trägerschaft ausüben, insbesondere Teilhaber von Gesellschaften sowie Mitglieder von Vereinen und Genossenschaften,
 - b. die Namen der Personen, die in der Schule pädagogische oder administrative Leitungsfunktionen ausüben,
 - c. Verbindungen der Trägerschaft zu ideellen Vereinigungen.
 
-<sup>2</sup> Die Privatschulen melden der Bildungsdirektion Änderungen unverzüglich.
+<sup>2</sup> Die Privatschulen melden dem Volksschulamt Änderungen unverzüglich.
 
-<sup>3</sup> Die Bildungsdirektion führt über die Angaben gemäss Abs. 1 lit. c ein öffentliches Register. Sie kann überdies die Schule verpflichten, diese Angaben in geeigneter Weise zu veröffentlichen, insbesondere in Werbe- und Informationsbroschüren zu erwähnen.
+<sup>3</sup> Das Volksschulamt führt über die Angaben gemäss Abs. 1 lit. c ein öffentliches Register. Es kann überdies die Schule verpflichten, diese Angaben in geeigneter Weise zu veröffentlichen, insbesondere in Werbe- und Informationsbroschüren zu erwähnen.
 
 ###### § 71[^6] e. Meldepflicht
 
 Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche, melden die zuständigen Organe der Trägerschaft der Schule dies der Schulpflege des Wohnorts der betreffenden Schülerinnen und Schüler.
 
-###### § 72[^6] f. Aufsicht (§ 70 VSG)
+###### § 72[^7] f. Aufsicht (§ 70 VSG)
 
-<sup>1</sup> Die Aufsicht durch die Bildungsdirektion erfolgt mittels Berichterstattung oder mittels Schulbesuchen. Die Schulen sind verpflichtet, der Bildungsdirektion Einsicht in die Unterlagen zu gewähren.
+<sup>1</sup> Die Aufsicht durch das Volksschulamt erfolgt mittels Berichterstattung oder mittels Schulbesuchen. Die Schulen sind verpflichtet, dem Volksschulamt Einsicht in die Unterlagen zu gewähren.
 
-<sup>2</sup> Bestehen Zweifel, ob eine Schule die Lernziele erreicht oder die Bewilligungsvoraussetzungen noch erfüllt sind, kann die Bildungsdirektion eine externe Beurteilung anordnen.
+<sup>2</sup> Bestehen Zweifel, ob eine Schule die Lernziele erreicht oder die Bewilligungsvoraussetzungen noch erfüllt sind, kann das Volksschulamt eine externe Beurteilung anordnen.
 
 <sup>3</sup> Die Fachstelle für Schulbeurteilung beurteilt im Rahmen ihrer Kapazität Privatschulen auf deren Begehren und gegen Übernahme der Kosten.
 
 ###### § 73 Privatunterricht (§ 69 VSG) – a. Im Allgemeinen
 
-<sup>1</sup> Die Eltern reichen der Bildungsdirektion und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf den Stundenplan. Die Bildungsdirektion kann Auflagen machen oder Weisungen erteilen.[^3]
+<sup>1</sup> Die Eltern reichen dem Volksschulamt und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf den Stundenplan. Das Volksschulamt kann Auflagen machen oder Weisungen erteilen.[^7]
 
 <sup>2</sup> Bei gleichzeitiger Unterrichtung von höchstens drei Schülerinnen oder Schülern müssen mindestens die Hälfte, bei vier und fünf Schülerinnen und Schülern mindestens zwei Drittel der im kantonalen Lehrplan vorgesehenen Lektionen erteilt werden.
 
@@ -660,7 +658,7 @@ Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche
 
 <sup>1</sup> Die Bildungsdirektion regelt die Aufsicht.
 
-<sup>2</sup> Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele nicht erreicht werden oder andere Missstände vorliegen, kann die Bildungsdirektion Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.
+<sup>2</sup> Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele nicht erreicht werden oder andere Missstände vorliegen, kann das Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.[^7]
 
 # 4. Teil: Aufsicht, Rechtsschutz und Strafbestimmungen
 
@@ -672,7 +670,7 @@ Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber deren Begründung, m�
 
 ###### § 76[^5] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^11] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^13] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -688,9 +686,11 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^4]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 895; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
 [^5]: Inkrafttreten: 18. August 2008.
 [^6]: Inkrafttreten: 20. August 2007.
-[^7]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
-[^8]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^9]: LS 410.1.
-[^10]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^11]: LS 412.111.
-[^12]: SR 210.
+[^7]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 209; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^8]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^9]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^10]: LS 410.1.
+[^11]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^12]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^13]: LS 412.111.
+[^14]: SR 210.
