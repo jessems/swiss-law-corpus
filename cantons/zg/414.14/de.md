@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/688/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien
 
-Vom 2. Mai 2008 (Stand 1. August 2011)
+Vom 2. Mai 2008 (Stand 1. August 2012)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar bzw. 15. Februar 1995[^1] sowie auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2] und auf § 76 Abs. 2 des Schulgesetzes vom 27. September 1990[^3],
 
-beschliesst:
+verfügt:
 
 # 1. Allgemeine Bestimmungen
 
@@ -134,7 +134,7 @@ beschliesst:
 
 <sup>1</sup> Die Erfahrungsnote ist der Durchschnitt der beiden letzten Zeugnisnoten, ausgerechnet auf zwei Dezimalen.
 
-<sup>2</sup> Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für die Prüfungsnoten im Grundlagenfach Mathematik, im Schwerpunktfach Biologie und Chemie sowie in den Ergänzungsfächern Anwendungen der Mathematik und Biologie, Chemie und Physik sind die Ergebnisse der schriftlichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewichten.
+<sup>2</sup> Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für die Prüfungsnoten im Grundlagenfach Mathematik, im Schwerpunktfach Biologie und Chemie sowie im Ergänzungsfach Anwendungen der Mathematik und im Ergänzungsfach Biologie, Chemie und Physik[^9] sind die Ergebnisse der schriftlichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewichten. \*
 
 <sup>3</sup> Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden Examinierende und Experten gemeinsam über Auf- oder Abrunden.
 
@@ -142,9 +142,9 @@ beschliesst:
 
 <sup>1</sup> Zusammen mit den letzten Zeugnisnoten gibt die Lehrperson auch die Maturitätsnote ihres Faches ab. Dies ist jene Note, die dem Durchschnitt der beiden letzten Zeugnisnoten am nächsten ist. Liegt der Durchschnitt genau in der Mitte zwischen zwei möglichen Maturitätsnoten, so entscheidet die Lehrperson über Auf- und Abrunden. Falls sie abrundet, kann sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
 
-<sup>2</sup> Für die Maturitätsnote der Fächer Geographie und Geschichte zählen am Kantonalen Gymnasium Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in der 4. Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie, Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines Faches genau in der Mitte zwischen zwei möglichen Maturitätsnoten, so entscheiden die am jeweiligen Integrationsfach beteiligten Lehrpersonen über Auf- und Abrunden; die Summe der gerundeten Notenwerte der am Integrationsfach beteiligten Fächer im Maturitätszeugnis soll dabei möglichst nahe der Summe der ungerundeten Notenwerte dieser Fächer sein.
+<sup>2</sup> Für die Maturitätsnote der Fächer Geographie und Geschichte zählen am Kantonalen Gymnasium Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in der 4. Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie, Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines Faches genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheidet die jeweilige Lehrperson über Auf- und Abrunden. \*
 
-<sup>3</sup> Falls die beteiligten Lehrpersonen in einem der Fächer abrunden, können sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrunden, wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
+<sup>3</sup> Falls die Lehrperson abrundet, kann sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird. \*
 
 <sup>4</sup> Für Schülerinnen und Schüler, die am Ende des Sommersemesters des zweitletzten Jahreskurses nicht promoviert werden und welche die bereits festgelegten Maturitätsnoten nicht akzeptieren, wird die massgebende Maturitätsnote auf der Basis der folgenden beiden Semesterzeugnisse ermittelt. \*
 
@@ -205,7 +205,7 @@ beschliesst:
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement über die Maturitätsprüfungen an den kantonalen und privaten Gymnasien vom 17. März und 21. August 1997[^9] wird wie folgt aufgehoben:
+<sup>1</sup> Das Reglement über die Maturitätsprüfungen an den kantonalen und privaten Gymnasien vom 17. März und 21. August 1997[^10] wird wie folgt aufgehoben:
 
 - a) §§ 1 – 9 am 2. Mai 2008,
 - b) §§ 10 – 23 am 1. August 2012.
@@ -231,6 +231,9 @@ GS 29, 737
 | 06.05.2011 | 01.08.2011 | § 13 Abs. 4 | eingefügt | GS 31, 135 |
 | 06.05.2011 | 01.08.2011 | § 13 Abs. 5 | eingefügt | GS 31, 135 |
 | 06.05.2011 | 01.08.2011 | § 16 | totalrevidiert | GS 31, 135 |
+| 04.09.2012 | 01.08.2012 | § 12 Abs. 2 | geändert | GS 31, 683 |
+| 04.09.2012 | 01.08.2012 | § 13 Abs. 2 | geändert | GS 31, 683 |
+| 04.09.2012 | 01.08.2012 | § 13 Abs. 3 | geändert | GS 31, 683 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,6 +241,9 @@ GS 29, 737
 |---|---|---|---|---|
 | Erlass | 02.05.2008 | 02.05.2008 | Erstfassung | GS 29, 737 |
 | § 6 Abs. 1 | 22.10.2010 | 01.08.2011 | geändert | GS 30, 617 |
+| § 12 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
+| § 13 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
+| § 13 Abs. 3 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
 | § 13 Abs. 4 | 06.05.2011 | 01.08.2011 | eingefügt | GS 31, 135 |
 | § 13 Abs. 5 | 06.05.2011 | 01.08.2011 | eingefügt | GS 31, 135 |
 | § 16 | 06.05.2011 | 01.08.2011 | totalrevidiert | GS 31, 135 |
@@ -252,4 +258,5 @@ GS 29, 737
 [^6]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
 [^7]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
 [^8]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
-[^9]: BGS 412.11
+[^9]: Das Ergänzungsfach Biologie, Chemie und Physik wird nur am Kantonalen Gymasium Menzingen geführt.
+[^10]: BGS 412.11
