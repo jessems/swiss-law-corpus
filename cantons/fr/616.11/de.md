@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/23010/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/23011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -842,10 +842,10 @@ Bundesgesetz über die Krankenversicherung (KVGG)
 Art. 10 Abs.1: Subventionen zur Prämienverbilligung
 in der Krankenversicherung
 …
-Gesetz vom 13. November 1996 über die
-Beschäftigung und die Arbeitslosenhilfe (BAHG)
-Art. 22 Abs. 1: Subventionen für die kantonalen
-Massnahmen zur beruflichen Wiedereingliederung von
+Gesetz vom 6. Oktober 2010 über die Beschäftigung
+und den Arbeitsmarkt (BAMG)
+Art. 79 Abs. 1: Subventionen für die kantonalen
+Massnahmen zur beruflichen Eingliederung von
 Stellensuchenden und Arbeitslosen
 …
 Gesetz vom 26. September 1985 über die
