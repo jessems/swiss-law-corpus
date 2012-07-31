@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/23010/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/23011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -756,11 +756,11 @@ fédérale sur l’assurance-maladie (LALAMal)
 Art. 10 al.1 : subventions pour la réduction des primes
 de l’assurance-maladie
 …
-Loi du 13 novembre 1996 sur l’emploi et l’aide aux
-chômeurs (LEAC)
-Art. 22 al. 1 : subventions pour les mesures cantonales
-de réinsertion professionnelle des demandeurs
-d’emploi et des chômeurs
+Loi du 6 octobre 2010 sur l’emploi et le marché du
+travail (LEMT)
+Art. 79 al. 1 : subventions pour les mesures cantonales
+d’insertion professionnelle des demandeurs et
+demandeuses d’emploi et des chômeurs et chômeuses
 …
 Loi du 26 septembre 1985 encourageant la
 construction de logements à caractère social
