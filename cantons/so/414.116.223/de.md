@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.116.223"
 title: "Reglement zum Übertritt von Schülerinnen und Schülern aus Dornach in die Sekundarschule Niveau P im Kanton Basel-Landschaft"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/81241/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/81242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16446"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement zum Übertritt von
 Schülerinnen und Schülern aus Dornach
 in die Sekundarschule Niveau P im
 Kanton Basel-Landschaft
-Vom 1. Februar 2012 (Stand 1. Februar 2012)
+Vom 1. Februar 2012 (Stand 1. August 2012)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September 19691)
@@ -92,7 +92,7 @@ Die Notensumme in den Kernfächern muss im Zeitraum von Anfang
 Schuljahr bis Ende des dritten Quartals wenigstens 37 betragen;
 b)
 die Lernziele zum Arbeits-, Lern- und Sozialverhalten müssen mit
-'trifft zu' oder 'trifft in hohem Masse zu' beurteilt sein. Abweichun gen von dieser Bedingung müssen begründet sein;
+'trifft zu' oder 'trifft in hohem Masse zu' beurteilt sein. Abweichungen von dieser Bedingung müssen begründet sein;
 c)
 die Eignung der Schülerin oder des Schülers wird von der Klassenkonferenz bejaht.
 3
@@ -196,14 +196,14 @@ sich nach der Rechtsordnung des Kantons Basel-Landschaft.
 § 11
 Übergangsbestimmung
 1
-Das Reglement über das Empfehlungsverfahren zur Aufnahme von Schülerinnen und Schülern aus Dornach ins Progymnasium im Kanton BaselLandschaft vom 5. Juli 20071) gilt in den folgenden Schuljahren noch für die
+Das Reglement über das Empfehlungsverfahren zur Aufnahme von Schülerinnen und Schülern aus Dornach ins Progymnasium im Kanton BaselLandschaft vom 5. Juli 2007 1) gilt in den folgenden Schuljahren noch für die
 angegebenen Klassen:
-a)
-Schuljahr 2011/2012: 7., 8. und 9. Klasse;
-b)
-Schuljahr 2012/2013: 8. und 9. Klasse;
-c)
-Schuljahr 2013/2014: 9. Klasse.
+a)*
+Schuljahr 2012/2013: 6., 7., 8. und 9. Klasse;
+b)*
+Schuljahr 2013/2014: 8. und 9. Klasse;
+c)*
+Schuljahr 2014/2015: 9. Klasse.
 Publiziert im Amtsblatt vom 10. Februar 2012.
 
 1)
@@ -211,3 +211,61 @@ Publiziert im Amtsblatt vom 10. Februar 2012.
 4
 
 BGS 414.116.222.
+
+414.116.223
+* Änderungstabelle - Nach Beschluss
+Beschluss
+26.06.2012
+26.06.2012
+26.06.2012
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2012
+
+Element
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 1, c)
+
+Änderung
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 42
+GS 2012, 42
+GS 2012, 42
+
+5
+
+414.116.223
+* Änderungstabelle - Nach Artikel
+Element
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 1, c)
+
+6
+
+Beschluss
+26.06.2012
+26.06.2012
+26.06.2012
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2012
+
+Änderung
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 42
+GS 2012, 42
+GS 2012, 42
