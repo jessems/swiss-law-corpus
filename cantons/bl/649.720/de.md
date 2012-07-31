@@ -3,172 +3,108 @@ jurisdiction: "BL"
 number: "649.720"
 title: "Vereinbarung zwischen dem Kanton Basel-Landschaft und der Interkantonalen Hochschule für Heilpädagogik Zürich HfH"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/16397/de"
+version: "2012-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/649.720/versions/63/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3810"
-format: "pdf"
+format: "lexwork"
 ---
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
-
-Erlasstitel
-
-Vereinbarung
-zwischen dem Kanton Basel-Landschaft und der Interkantonalen Hochschule für Heilpädagogik Zürich HfH
-
-Vereinbarung
-zwischen dem Kanton Basel-Landschaft und der
-Interkantonalen Hochschule für Heilpädagogik Zürich HfH
-
-SGS-Nr.
-
 649.720
 
-GS-Nr.
+Vereinbarung zwischen dem Kanton Basel-Landschaft und der Interkantonalen Hochschule für Heilpädagogik Zürich HfH
 
-36.1096
+Vom 02.11.2012 (Stand 01.08.2012)
 
-Erlass-Datum
+Der Kanton Basel-Landschaft, vertreten durch die Bildungs-, Kultur- und Sportdirektion, und die Hochschule für Heilpädagogik HfH vereinbaren[^1]:
 
-8. Mai 2009
+###### § 1 Gegenstand
 
-In Kraft seit
+<sup>1</sup> Die Hochschule für Heilpädagogik Zürich HfH stellt dem Kanton Basel-Landschaft jährlich maximal 8 Studienplätze für Neuaufnahmen von Studierenden mit stipendienrechtlichem Wohnsitz im Kanton Basel-Landschaft in den folgenden Studiengängen zur Verfügung:
 
-1. April 2009
+- a. Gebärdensprachdolmetschen (Dauer 3 Jahre, Vollzeit, Beginn alle 3 Jahre)[^2]
+- b. Psychomotoriktherapie (Dauer 3 Jahre, Vollzeit, Beginn jährlich)[^3]
+- c. Schulische Heilpädagogik (Dauer 2,5 Jahre, berufsbegleitend, Beginn jährlich)[^4] nur folgende Studienschwerpunkte:
+  -  Pädagogik für Menschen mit geistiger Behinderung
+  -  Pädagogik für Schwerhörige und Gehörlose
+  -  Pädagogik für Sehbehinderte und Blinde
 
-Inkrafttreten der
-letzten Änderung
+###### § 2 Aufnahme der Studierenden
 
---
+<sup>1</sup> Die Aufnahme der Studierenden erfolgt durch die HfH nach den für den jeweiligen Studiengang zu bestehenden Aufnahmeverfahren oder den geltenden Aufnahmekriterien. Die Interessentinnen und Interessenten mit stipendienrechtlichem Wohnsitz im Kanton Basel-Landschaft werden den Interessentinnen und Interessenten aus den Trägerkantonen gleichgestellt.
 
-649.720
+###### § 3 Zuteilung zu den einzelnen Studiengängen
 
-Vom 8. Mai 2009 1
-GS 36.1096
+<sup>1</sup> Im Regelfall gilt die folgende jährliche Verteilung für Neuaufnahmen
 
-Der Kanton Basel-Landschaft, vertreten durch die Bildungs-, Kultur- und Sportdirektion, und die Hochschule für Heilpädagogik HfH vereinbaren:
-1.
-Gegenstand
-Die Hochschule für Heilpädagogik Zürich stellt dem Kanton Basel-Landschaft ab
-Studienjahr 2009/10 jährlich maximal 8 Studienplätze für Neuaufnahmen von
-Studierenden mit stipendienrechtlichem W ohnsitz im Kanton Basel-Landschaft in
-den folgenden Studiengängen zur Verfügung:
-– Gebärdensprachdolmetschen (Dauer 4 Jahre, Teilzeit, Beginn alle 3 Jahre)
-– Psychomotoriktherapie (Dauer 3 Jahre, Vollzeit, Beginn jährlich)
-– Schulische Heilpädagogik (Dauer 2,5 Jahre, berufsbegleitend, Beginn jährlich) nur folgende Studienschwerpunkte:
-Pädagogik für Menschen mit geistiger Behinderung
-Pädagogik für Schwerhörige und Gehörlose
-Pädagogik für Sehbehinderte und Blinde
-2.
-Aufnahme der Studierenden
-Die Aufnahme der Studierenden erfolgt durch die Hochschule für Heilpädagogik
-nach den für den jeweiligen Studiengang zu bestehenden Aufnahmeverfahren
-oder den geltenden Aufnahmekriterien. Die Interessentinnen und Interessenten
-mit stipendienrechtlichem Wohnsitz (Vollzeitausbildung und Teilzeitausbildung)
-im Kanton Basel-Landschaft werden den Interessentinnen und Interessenten aus
-den Trägerkantonen gleichgestellt.
-3.
-Zuteilung zu den einzelnen Studiengängen
-Im Regelfall gilt die folgende jährliche Verteilung für Neuaufnahmen
-– Gebärdensprachdolmetschen:
-– Psychomotoriktherapie:
-1
+- a. Gebärdensprachdolmetschen: 1 Platz
+- b. Psychomotoriktherapie: 3 Plätze
+- c. Pädagogik für Menschen mit geistiger Behinderung: 2 Plätze
+- d. Pädagogik für Schwerhörige und Gehörlose: 1 Platz
+- e. Pädagogik für Sehbehinderte und Blinde: 1 Platz
 
-Vom Regierungsrat am 28. April 2009 genehmigt.
+<sup>2</sup> Die HfH kann die in einem Studiengang infolge von fehlenden Anmeldungen nicht benötigten Studienplätze einem anderen Studiengang zuordnen, falls Bedarf besteht und es die Anmeldungen aus den Trägerkantonen der HfH zulassen.
 
-83 - 1.9.2009
+<sup>3</sup> Andererseits kann die HfH auf die Durchführung eines Studienganges verzichten bzw. einen Studiengang um ein Jahr verschieben, wenn die Anzahl der vom Kanton Basel-Landschaft und den übrigen Kantonen gemeldeten Studierenden eine wirtschaftliche Führung eines Studienganges nicht zulässt (§ 18 b Ziff 5 der Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom 21. September 1999).
 
-1 Platz
-3 Plätze
+###### § 4 Meldung der Studierenden
 
-2
-–
-–
-–
+<sup>1</sup> Die HfH meldet im Rahmen der üblichen Erhebungen und Meldungen von Studierenden an Fachhochschulen und Pädagogischen Hochschulen der zuständigen Stelle der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft die notwendigen Daten über Studierende und allfällige Neuaufnahmen.
 
-Pädagogik für Menschen mit geistiger Behinderung
-Pädagogik für Schwerhörige und Gehörlose
-Pädagogik für Sehbehinderte und Blinde
+###### § 5 Ausbildungsorganisation / Abschlüsse
 
-649.720
+<sup>1</sup> Für die Ausbildung sind die jeweils gültigen Studienordnungen und das Prüfungsreglement der HfH massgebend. Für die Qualität der Ausbildung und deren Sicherung ist die HfH zuständig.
 
-3
+<sup>2</sup> Es werden sämtliche Studienleistungen und bestandenen Module mit ECTS-Punkten bewertet und entsprechend bestätigt. Die Studierenden erhalten bei bestandenem Abschluss ein Hochschuldiplom der HfH.
 
-2 Plätze
-1 Platz
-1 Platz
+<sup>3</sup> Die Bachelor-Abschlüsse in Logopädie und Psychomotoriktherapie sind durch die Kantone, die EDK und die Krankenkassen anerkannt.
 
-–
+<sup>4</sup> Die Master-Abschlüsse in Schulischer Heilpädagogik sind EDK-anerkannt.
 
-Die HfH kann die in einem Studiengang infolge von fehlenden Anmeldungen
-nicht benötigten Studienplätze einem anderen Studiengang zuordnen, falls
-Bedarf besteht und es die Anmeldungen aus den Trägerkantonen der HfH zulassen.
-Andererseits kann die HfH auf die Durchführung eines Studienganges verzichten
-bzw. einen Studiengang um ein Jahr verschieben, wenn die Anzahl der vom
-Kanton Basel-Landschaft und den übrigen Kantonen gemeldeten Studierenden
-eine wirtschaftliche Führung eines Studienganges nicht zulässt (§ 18 b, Ziff 5. der
-Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom
-21. September 1999; § 7 Abs. 1 der Allgemeinen Studienordnung vom 1. August
-2007).
-4.
-Meldung der Studierenden
-Die HfH meldet im Rahmen der üblichen Erhebungen und Meldungen von Studierenden an Fachhochschulen und Pädagogischen Hochschulen der zuständigen Stelle der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft die notwendigen Daten über Studierende und allfällige Neuaufnahmen.
-5.
-Ausbildungsorganisation / Abschlüsse
-Für die Ausbildung sind die jeweils gültigen Studienordnungen und das Prüfungsreglement der HfH massgebend. Für die Qualität der Ausbildung und deren
-Sicherung ist die HfH zuständig.
-Es werden sämtliche Studienleistungen und bestandenen Module mit ECTSPunkten bewertet und entsprechend bestätigt. Die Studierenden erhalten bei
-bestandenem Abschluss ein Hochschuldiplom der HfH (Ausnahme: Gebärdensprachdolmetscher).
-Die Bachelor-Abschlüsse in Logopädie und Psychomotoriktherapie sind durch
-die Kantone, die EDK und die Krankenkassen anerkannt.
-Die Master-Abschlüsse in Schulischer Heilpädagogik sind EDK-anerkannt.
-6.
-Ausbildungskosten
-Die durch die HfH der Bildungs-, Kultur- und Sportdirektion verrechneten Leistungen decken gemäss § 33 der Trägerschaftsvereinbarung der HfH die Restkosten
-inklusive Infrastruktur und Betriebskosten für die Studierenden des Kantons
-Basel-Landschaft.
-– in Teilzeitstudiengängen
-17 600 Fr. pro Studienjahr
-– in berufsbegleitenden Studiengängen 17 600 Fr. 1. und 2. Studienjahr
-11 550 Fr. 3. Studienjahr
+###### § 6 Ausbildungskosten
 
-649.720
-in Vollzeitstudiengängen
+<sup>1</sup> Die durch die HfH der Bildungs-, Kultur- und Sportdirektion verrechneten Leistungen decken gemäss § 33 der Trägerschaftsvereinbarung der HfH die Kosten inklusive Infrastruktur und Betriebskosten für die Studierenden des Kantons Basel-Landschaft.
 
-25 500 Fr. pro Studienjahr
+- a. in berufsbegleitenden Studiengängen: 8'500 Fr. pro Semester
+- b. in Vollzeitstudiengängen: 12'750 Fr. pro Semester
 
-Die Kostenbeiträge werden durch den Hochschulrat gemäss § 18 lit. B, Punkt 20
-der Trägerschaftsvereinbarung der HfH alle drei Jahre neu verhandelt.
-7.
-Rechnungsstellung
-Die Kosten werden der Bildungs-, Kultur- und Sportdirektion jeweils in zwei
-Raten am 15. Oktober und am 15. April gemäss den FHV-Stichdaten für effektiv
-anwesende Studierende aus dem Kanton Basel-Landschaft in Rechnung gestellt.
-Unterbrüche oder Studienabbrüche der Studierenden während dem Studienjahr
-sind für das angefangene Studienjahr kostenpflichtig.
-8.
-Kündigung
-Diese Vereinbarung kann gegenseitig unter Einhaltung einer Frist von zwei
-Jahren jährlich auf den Beginn eines Studienganges gekündigt werden. Die
-Bildungs-, Kultur- und Sportdirektion bezahlt Studierenden, die vor der Kündigung ein Studium an der Hochschule für Heilpädagogik begonnen haben, ihr
-Studium bis zum Erstabschluss. Die HfH stellt im Falle einer Kündigung Studienplätze bis zum Erstabschluss zur Verfügung oder sorgt für allfällige Ersatzlösungen.
-Mit einer allfälligen Aufnahme der Studiengänge der Hochschule für Heilpädagogik in die Interkantonale Fachhochschulvereinbarung FHV verliert diese
-Vereinbarung ihre Gültigkeit.
-Die Auflösung der Vereinbarung ist im gegenseitigen Einvernehmen jederzeit
-möglich.
-9.
-Inkraftsetzung
-Diese Vereinbarung tritt auf den 1. April 2009 in Kraft und gilt rückwirkend für
-diejenigen Studierenden aus dem Kanton Basel-Landschaft, die gegenwärtig an
-der HfH ein Studium absolvieren und dem Kanton Basel-Landschaft als solche
-gemeldet wurden, sofern sie die Aufnahmebedingungen nach Punkt 2 erfüllen.
-10.
+<sup>2</sup> Die Kostenbeiträge werden durch den Hochschulrat gemäss § 18 lit. b Punkt 20 der Trägerschaftsvereinbarung der HfH alle drei Jahre neu verhandelt.
 
-Anstände zwischen dem Kanton Basel-Landschaft und der
-Hochschule für Heilpädagogik
-Anstände werden gemäss Art. 45 der Interkantonalen Vereinbarung vom
-21. September 1999 geregelt.
+###### § 7 Rechnungsstellung
 
-83 - 1.9.2009
+<sup>1</sup> Die Kosten werden der Bildungs-, Kultur- und Sportdirektion jeweils in zwei Raten am 15. Oktober und am 15. April gemäss den FHV-Stichdaten für effektiv anwesende Studierende aus dem Kanton Basel-Landschaft in Rechnung gestellt. Unterbrüche oder Studienabbrüche der Studierenden während dem Studienjahr sind für das angefangene Studienjahr kostenpflichtig.
+
+###### § 8 Kündigung
+
+<sup>1</sup> Diese Vereinbarung kann gegenseitig unter Einhaltung einer Frist von zwei Jahren jährlich auf den Beginn eines Studienganges gekündigt werden. Die Bildungs-, Kultur- und Sportdirektion bezahlt Studierenden, die vor der Kündigung ein Studium an der HfH begonnen haben, ihr Studium bis zum Erstabschluss. Die HfH stellt im Falle einer Kündigung Studienplätze bis zum Erstabschluss zur Verfügung oder sorgt für allfällige Ersatzlösungen.
+
+<sup>2</sup> Mit einer allfälligen Aufnahme der Studiengänge der HfH in die Interkantonale Fachhochschulvereinbarung FHV verliert diese Vereinbarung ihre Gültigkeit.
+
+<sup>3</sup> Die Auflösung der Vereinbarung ist im gegenseitigen Einvernehmen jederzeit möglich.
+
+###### § 9 Inkraftsetzung
+
+<sup>1</sup> Diese Vereinbarung tritt rückwirkend auf den 1. August 2012 in Kraft[^5].
+
+###### § 10 Anstände zwischen dem Kanton Basel-Landschaft und der Hochschule für Heilpädagogik
+
+<sup>1</sup> Anstände werden gemäss Art. 45 der Interkantonalen Vereinbarung vom 21. September 1999 geregelt.
+
+GS 37.1115
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 02.11.2012 | 01.08.2012 | Erlass | Erstfassung | GS 37.1115 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 02.11.2012 | 01.08.2012 | Erstfassung | GS 37.1115 |
+
+[^1]: Beschlossen am 12. Oktober 2012 / 2. November 2012
+[^2]: http://www.hfh.ch/gebaerdensprachdolmetschen/
+[^3]: http://www.hfh.ch/psychomotoriktherapie/
+[^4]: http://www.hfh.ch/schulische-heilpaedagogik/
+[^5]: Ersetzt jene vom 8. Mai 2009 (GS 36.1096, SGS 649.720)
