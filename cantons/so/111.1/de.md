@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2012-03-11"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/3939/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 11.03.2012)
+Vom 08.06.1986 (Stand 01.08.2012)
 
 Das Volk des Kantons Solothurn,
 
@@ -871,7 +871,7 @@ gibt sich folgende Verfassung:
 
 ###### Art. 105 Öffentliche Schulen
 
-<sup>1</sup> Die Einwohnergemeinden errichten und führen die Volksschulen. Der Kanton beteiligt sich an den Kosten.
+<sup>1</sup> Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den Kosten.\*
 
 <sup>2</sup> Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
 
@@ -907,11 +907,7 @@ gibt sich folgende Verfassung:
 
 <sup>1</sup> Der Kanton gewährt Ausbildungsbeiträge.
 
-###### Art. 111 Kindergärten
-
-<sup>1</sup> Die Einwohnergemeinden ermöglichen den unentgeltlichen Besuch des Kindergartens.
-
-<sup>2</sup> Sie beseitigen oder mindern standortbedingte Erschwernisse des Besuches.
+###### Art. 111\* …
 
 ###### Art. 112 Staatsbürgerliche Bildung
 
@@ -1209,11 +1205,13 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 
 25. September 2005 am 9. Juni 2006 (SR), 12. Juni 2006 (NR);
 
-30. November 2008 am ...;
+30. November 2008 am 4. März 2013 (SR), 11. März 2013 (NR);
 
 26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR);
 
-11. März 2012 am ...
+11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
+
+23. September 2012 am ...
 
 GS 90, 453
 
@@ -1286,6 +1284,8 @@ GS 90, 453
 | 26.09.2010 | 01.01.2011 | Art. 90 Abs. 1, b) | aufgehoben | - |
 | 26.09.2010 | 01.01.2011 | Art. 90 Abs. 2 | geändert | - |
 | 26.09.2010 | 01.01.2011 | Art. 90 Abs. 3 | geändert | - |
+| 26.09.2010 | 01.08.2012 | Art. 105 Abs. 1 | geändert | GS 105, 196 |
+| 26.09.2010 | 01.08.2012 | Art. 111 | aufgehoben | GS 105, 196 |
 | 11.03.2012 | 11.03.2012 | Art. 121 Abs. 5 | eingefügt | GS 2012, 15 |
 
 # \* Änderungstabelle - Nach Artikel
@@ -1353,6 +1353,8 @@ GS 90, 453
 | Art. 90 Abs. 3 | 26.09.2010 | 01.01.2011 | geändert | - |
 | Art. 91 Abs. 1, e) | 28.11.2004 | 01.08.2005 | aufgehoben | - |
 | Art. 91<sup>bis</sup> | 28.11.2004 | 01.08.2005 | eingefügt | - |
+| Art. 105 Abs. 1 | 26.09.2010 | 01.08.2012 | geändert | GS 105, 196 |
+| Art. 111 | 26.09.2010 | 01.08.2012 | aufgehoben | GS 105, 196 |
 | Art. 121 Abs. 5 | 11.03.2012 | 11.03.2012 | eingefügt | GS 2012, 15 |
 | Art. 127 | 04.12.1994 | 16.12.1994 | aufgehoben | - |
 | Art. 133 Abs. 1 | 12.06.1994 | 12.05.1995 | geändert | - |
