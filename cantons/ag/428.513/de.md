@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1094/show_as_json"
+version: "2012-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.08.2011)
+Vom 08.11.2006 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -223,7 +223,7 @@ beschliesst:
 
 ###### § 22 Logopädie für Säuglinge und Kleinkinder
 
-<sup>1</sup> Logopädie für Säuglinge und Kleinkinder mit schweren Ess- und Trinkstörungen sowie mit schweren Beeinträchtigungen der Kommunikationsfähigkeit und der Sprachentwicklung umfasst
+<sup>1</sup> Logopädie für Säuglinge und Kleinkinder mit schweren Ess- und Trinkstörungen oder einer Störung des Sprechens und der Sprache umfasst \*
 
 - a) spezifische Abklärungen,
 - b) logopädische Therapie,
@@ -269,7 +269,7 @@ beschliesst:
 - b) Logopädie und Legasthenietherapie,
 - c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 
-<sup>2</sup> Der Sprachheilunterricht beginnt frühestens ab dem 3. Altersjahr und endet spätestens mit dem Austritt aus der Volksschule.
+<sup>2</sup> Der Sprachheilunterricht beginnt frühestens mit dem Eintritt in den Kindergarten und endet in der Regel spätestens mit dem Austritt aus der Volksschule. \*
 
 ###### § 27 Behinderungsspezifische Beratung und Begleitung
 
@@ -316,7 +316,7 @@ beschliesst:
 
 ###### § 31 Durchführung des Sprachheilunterrichts
 
-<sup>1</sup> Der Sprachheilunterricht wird in der Regel von den zuständigen Sprachheilfachpersonen am Schulort des Kinds oder Jugendlichen beziehungsweise bei Kindern im Vorschulalter an deren Aufenthaltsort erteilt.
+<sup>1</sup> Der Sprachheilunterricht wird in der Regel von den zuständigen Sprachheilfachpersonen am Schulort des Kinds oder Jugendlichen erteilt. \*
 
 <sup>2</sup> Für die Durchführung des Sprachheilunterrichts stellen die Gemeinden geeignete Räumlichkeiten zur Verfügung.
 
@@ -328,7 +328,9 @@ beschliesst:
 
 <sup>1</sup> Den Gemeinden beziehungsweise den Sprachheilverbänden der Gemeinden steht für den Sprachheilunterricht ein Pensenpool zur Verfügung. \*
 
-<sup>2</sup> Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule oder ein entsprechendes Angebot einer Privatschule in der Gemeinde besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr 8 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
+<sup>2</sup> Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule oder ein entsprechendes Angebot einer Privatschule in der Gemeinde besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr 7,25 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
+
+<sup>2<sup>bis</sup></sup> Sprachheilunterricht gemäss § 6 geht nicht zu Lasten des Pensenpools. \*
 
 <sup>3</sup> Die Schulpflege beziehungsweise das zuständige Organ des Sprachheilverbands entscheidet in Rücksprache mit den Sprachheilfachpersonen über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
 
@@ -496,12 +498,17 @@ Dr. Grünenfelder
 | 27.04.2011 | 01.08.2011 | § 17 Abs. 1 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 17 Abs. 2 | aufgehoben | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 19 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2012 | § 22 Abs. 1 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 26 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2012 | § 26 Abs. 2 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 27 Abs. 1 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 28 Abs. 2 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 30 Abs. 3 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 30 Abs. 4 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2012 | § 31 Abs. 1 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 33 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2012 | § 33 Abs. 2 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2012 | § 33 Abs. 2<sup>bis</sup> | eingefügt | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 37 Abs. 1 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 37 Abs. 1, lit. e) | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 38 Abs. 2, lit. c) | geändert | 2011/3-22 |
@@ -556,16 +563,21 @@ Dr. Grünenfelder
 | § 19 Abs. 1 | 19.08.2009 | 01.08.2010 | geändert | 2010 S. 55 |
 | § 19 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 19 Abs. 2 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 55 |
+| § 22 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 26 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 26 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 28 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 3 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 30 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 31 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 33 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 33 Abs. 2 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
+| § 33 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
+| § 33 Abs. 2<sup>bis</sup> | 27.04.2011 | 01.08.2012 | eingefügt | 2011/3-22 |
 | § 36 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 37 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
