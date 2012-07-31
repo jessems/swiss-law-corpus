@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102557/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/102578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -440,22 +440,22 @@ Art. 25
 2. Déductions
 1 Les contributions d'entretien versées ainsi qu'une somme forfaitaire par membre de la famille sont
 
-déduites du revenu imputable à hauteur de
+déduites du revenu imputable à hauteur de [Alinéa 1 selon teneur du 27. 3. 2012]
 a
 
-3590 francs pour une famille de trois personnes,
+3 640 francs pour une famille de trois personnes,
 
 b
 
-5640 francs pour une famille de quatre personnes,
+5 710 francs pour une famille de quatre personnes,
 
 c
 
-6670 francs pour une famille de cinq personnes,
+6 750 francs pour une famille de cinq personnes,
 
 d
 
-7180 francs pour une famille de six personnes ou plus.
+7 270 francs pour une famille de six personnes ou plus.
 
 2 Le montant des forfaits déductibles est déterminé par la situation familiale au 31 décembre de l'année
 
@@ -496,14 +496,14 @@ garderies et au nombre d'heures pour les familles d'accueil.
 2 Les émoluments sont dus même si le nombre de jours ou d'heures de présence de l'enfant est, pour des
 
 motifs imputables à l'enfant ou à ses parents, inférieur au nombre convenu.
-Art. 29
+Art. 29 [Teneur du 27. 3. 2012]
 Tarifs minimal et maximal
-1 Le tarif minimal est facturé jusqu'à un revenu déterminant de 37 000 francs. Il se monte à 0,71 franc par
+1 Le tarif minimal est facturé jusqu'à un revenu déterminant de 41 210 francs. Il se monte à 0,72 franc par
 
 heure de prise en charge en garderie et en famille d'accueil.
-2 Le tarif maximal est facturé à partir d'un revenu déterminant de 138 000 francs. Il se monte à 11,40
+2 Le tarif maximal est facturé à partir d'un revenu déterminant de 153 720 francs. Il se monte à 11,53
 
-francs par heure en garderie et à 8,75 francs par heure en famille d'accueil.
+francs par heure en garderie et à 8,87 francs par heure en famille d'accueil.
 Art. 30
 Calcul du tarif
 1 Le tarif horaire effectif pour la prise en charge d'un enfant est fixé de manière linéaire entre le tarif
@@ -925,7 +925,7 @@ Le tarif horaire pour la prise en charge d'un enfant est calculé selon la formu
 
 Appendice
 2.11.2011 O
-ROB 11–133; en vigueur dès le 1. 1. 2012 et le 1. 8. 2012
+ROB 11–133; en vigueur dès le 1. 1. 2012
 Modification
 27.3.2012 O
-ROB 12–32; en vigueur dès le 1. 1. 2012
+ROB 12–32; en vigueur dès le 1. 1. 2012 (art. 37) et le 1. 8. 2012 (art. 25 et art. 29)
