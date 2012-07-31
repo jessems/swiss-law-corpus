@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131512/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/131517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -737,31 +737,12 @@ Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten.
 3 Die zuständige Stelle der Erziehungsdirektion sorgt für ein regelmässiges Reporting und Controlling.
 
 6. Finanzierung der kantonalen Bildungsangebote
-Art. 57
+Art. 57 [Fassung vom 1. 2. 2011]
 Finanzierung des gymnasialen Unterrichts im 9. Schuljahr
-1. Lehrergehaltskosten
-Die Lehrergehaltskosten für den gymnasialen Unterricht im 9. Schuljahr werden gemäss dem
-Lastenausgleich Lehrerbesoldungen auf Kanton und Gemeinden verteilt.
+Die Finanzierung des gymnasialen Unterrichts im 9. Schuljahr richtet sich nach der Finanz- und
+Lastenausgleichsgesetzgebung.
 Art. 58
-2. Kosten für den Schulbetrieb
-1 Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen angeboten, trägt die
-
-Gemeinde die Kosten für den Schulbetrieb und die Schulinfrastruktur.
-2 Wird der gymnasiale Unterricht im 9. Schuljahr an kantonalen Gymnasien angeboten,
-
-a
-
-bezahlt die Gemeinde dem Kanton die Kosten für den Schulbetrieb und die Schulinfrastruktur
-sowie den Anteil der Lehrergehaltskosten nach Klassenzahl,
-
-b
-
-trägt die Gemeinde die Kosten für notwendige Schülertransporte bis zum nächstgelegenen
-Schulungsort.
-
-3 Die Kosten für den Schulbetrieb und die Schulinfrastruktur (ohne Mietwert) richten sich nach den
-
-durchschnittlichen Kosten der Gemeinden. Der Kanton erhebt diese Kosten periodisch neu.
+... [Aufgehoben am 1. 2. 2011]
 Art. 59
 Finanzierung der übrigen kantonalen Bildungsangebote
 Die Kosten für die übrigen kantonalen Bildungsangebote trägt der Kanton.
@@ -804,6 +785,7 @@ Kosten für besondere Veranstaltungen selber.
 5 Der Regierungsrat regelt die Gebühren durch Verordnung.
 
 Art. 63
+
 Entschädigungen
 Der Regierungsrat regelt die Entschädigung der Mitglieder der kantonalen Maturitätskommission, der
 kantonalen Prüfungskommission Fachmittelschulen sowie der Prüfungsexpertinnen und -experten durch
@@ -849,7 +831,6 @@ Datenschutz
 1 Der Regierungsrat regelt die Bearbeitung und Bekanntgabe nicht besonders schützenswerter
 
 Personendaten an den Schulen durch Verordnung.
-
 2 Zur Qualitätssicherung des Aufnahmeverfahrens dürfen die Zeugnisnoten der Schülerinnen und Schüler
 
 am Ende des ersten Semesters den Behörden der vorher besuchten Schulen mitgeteilt werden.
@@ -916,7 +897,6 @@ Kommissionen
 Die nach bisherigem Recht bestellten Kommissionen bleiben bis zum Ablauf der Amtsdauer im Amt und
 erfüllen ab Inkrafttreten dieses Gesetzes die neu zugewiesenen Aufgaben.
 Art. 74
-
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras und über die
@@ -928,6 +908,7 @@ SStG; BSG 102.1)
 4. Gesetz vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerG; BSG 435.11)
 5. Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG; BSG 435.411)
+
 6. Gesetz vom 5. September 1996 über die Universität (Universitätsgesetz, UniG; BSG 436.11)
 7. Gesetz vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG;
 BSG 436.91)
@@ -954,3 +935,6 @@ BAG 08–123, in Kraft am 1. 1. 2009
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
 97),[BAG 10–5], in Kraft am 1. 1. 2011
+1.2.2011 G
+über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 8. 2012 [RRB Nr. 2206 vom 21. 12.
+2011; BAG 12–11]
