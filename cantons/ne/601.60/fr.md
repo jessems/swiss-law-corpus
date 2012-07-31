@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.60"
 title: "Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/59002/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/59005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11173"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les relocalisations et l'aménagement
 des locaux des unités de l'administration cantonale
 
 Etat au
-1er janvier 2008
+1er août 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -63,35 +63,39 @@ Art. 33) 1Il est créé une commission du logement de l'administration (ci-aprè
 la commission).
 2
 
-La commission est présidée par la ou le chef-fe du Département de la justice,
-de la sécurité et des finances.
+La commission est présidée par le chef du Département de la gestion du
+territoire. En cas d’absence, la présidence est assurée par le secrétaire
+général du Département.
 3
 
 Elle est composée:
+o
 
-– de la ou du chef-fe de l'office d'organisation;
-
-FO 2006 No 19
+FO 2006 N 19
 1)
 RSN 151.10
 2)
 RSN 601
 3)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 15 août 2012 (FO 2012 N°
+33 avec effet rétroactif au 1er août 2012.
 
 1
 
 601.60
-– de la ou du chef-fe du service des bâtiments et d'un-e de ses
-collaborateurs-trices;
-– de la ou du chef-fe du service technique de la gérance des immeubles de
+- de la ou du chef-fe du service des bâtiments de l’Etat;
+- de la ou du chef-fe du domaine immobilier du service des bâtiments de
 l'Etat;
-– de la ou du responsable des télécommunications (administrateur système)
-du service informatique de l'Entité neuchâteloise.
+- de la ou du chef-fe de l'office d'organisation;
+- de la ou du responsable des télécommunications (administrateur système)
+du service informatique de l'Entité neuchâteloise;
+- d’un-e des collaborateurs-trices du service des achats, de la logistique et
+des imprimés;
+- d'un-e des collaborateurs-trices technique du service des bâtiments.
 4
 
-L'office d'organisation assume le secrétariat de la commission ainsi que la
-préparation et le suivi des décisions prises par la commission.
+Le service des bâtiments de l’Etat assume le secrétariat de la commission
+ainsi que la préparation et le suivi des décisions prises par la commission.
 Compétences
 
 Art. 4 1La commission assure la planification et la coordination d'ensemble
@@ -139,46 +143,46 @@ Inscription
 budgétaire
 
 Art. 6
+2
 
 1
 
 Les dépenses ordinaires sont prévues au budget de l'Etat.
 
-2
-
 Les dépenses imprévisibles font l'objet de demandes de crédits
 complémentaires ou supplémentaires et sont présentées par les chef-fes de
 départements concernés.
-Comptabilisation
 
 2
+
+601.60
+Comptabilisation
 
 Art. 7 Les dépenses sont engagées par le service des bâtiments ou la
 gérance des immeubles et inscrites dans le compte de fonctionnement du
 service des bâtiments à la rubrique "aménagement de locaux". Les demandes
-
-601.60
 générant des coûts supérieurs à 100.000 francs sont inscrites au compte des
 investissements.
+
 Travaux
 
 Art. 84) Les travaux sont exécutés sous la direction et la surveillance du
-service des bâtiments de l'Etat, de la gérance des immeubles de l'Etat ou du
-service informatique de l'Entité neuchâteloise en collaboration avec le service
-concerné.
+service des bâtiments de l'Etat, avec l’appui du service informatique de l'Entité
+neuchâteloise et en collaboration avec le service concerné.
 
 Surfaces louées
 
-Art. 9 1Toute demande de location de surfaces supplémentaires dans des
+Art. 95) 1Toute demande de location de surfaces supplémentaires dans des
 immeubles loués à des tiers est gérée par la commission.
 2
 
 Les locaux de l'Etat ne peuvent pas être loués à des tiers sans l'avis de la
 commission.
-3
+3Les baux à
 
-Les baux à loyer sont signés par le chef du Département de la justice, de la
-sécurité et des finances.
+loyer sont signés par le chef du Département de la gestion du
+
+territoire.
 
 CHAPITRE 5
 Dispositions finales
@@ -186,14 +190,14 @@ Abrogation
 
 Art. 10 Le présent arrêté abroge l'arrêté concernant les demandes de
 location et d'ameublement des services de l'administration cantonale, du
-28 juin 20005).
+28 juin 20006).
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 11 1Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté.
+Art. 117) 1Le Département de la gestion du territoire est chargé de
+l'application du présent arrêté.
 2
 
 Le présent arrêté entre immédiatement en vigueur.
@@ -204,9 +208,16 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 4)
-5)
 
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+5)
+6)
+7)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 15 août 2012 (FO 2012 N°
+33 avec effet rétroactif au 1er août 2012.
+er
+Teneur selon A du 15 août 2012 (FO 2012 N° 33 avec effet rétroactif au 1 août 2012.
 FO 2000 N° 50
+Teneur selon A du 15 août 2012 (FO 2012 N° 33 avec effet rétroactif au 1er août 2012.
 
 3
