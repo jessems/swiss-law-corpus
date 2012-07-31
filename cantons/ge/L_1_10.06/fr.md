@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/169973/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/169974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -93,15 +93,17 @@ Art. 12 Localités
 1 Le Conseil d'Etat est l'autorité compétente pour fixer les modifications des localités (la délimitation, le nom et son orthographe) au sens de l'ordonnance. Il peut déléguer cette
 compétence au département.
 2 Le service coordonne les modifications du périmètre des localités avec les communes concernées et la Poste et les communique à l’Office fédéral de topographie.
-Chapitre IV Dénomination des rues (artères) et objets topographiques
-Art. 13 Principes
 
+Chapitre IV Dénomination des rues (artères) et objets topographiques
+
+Art. 13(3) Principes
 1 Les rues (artères) des localités et autres agglomérations habitées doivent être dénommées. Les rues (artères) non habitées peuvent être dénommées si un intérêt prépondérant
 l'exige.
 2 L’orthographe des noms de rues (artères) et des objets topographiques a force obligatoire pour les autorités.
 3 Les dénominations courtes se référant à la toponymie locale sont privilégiées.
-4 Les noms de personnes décédées depuis moins de 10 ans ne peuvent être proposés.
-5 Sur le territoire du canton, deux rues (artères) et des objets topographiques ne doivent pas recevoir une dénomination identique ou de même consonance.
+4 A titre exceptionnel, une dérogation peut être accordée par le Conseil d'Etat pour des noms de personnalités importantes décédées depuis plus de 10 ans et qui ont marqué de
+manière pérenne l'histoire de Genève. Ces noms peuvent être proposés pour dénommer des rues (artères) et des objets topographiques.
+5 Sur le territoire du canton, des rues (artères) ou des objets topographiques ne doivent pas recevoir une dénomination identique ou de même consonance.
 6 Les noms de rues (artères) fixés sont communiqués à l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au sens des articles 2 à 4 de la loi fédérale sur
 la poste, du 30 avril 1997.
 Art. 14 Compétences
@@ -178,7 +180,6 @@ des Transports publics genevois, en application de la concession de zone délivr
 3 Les dossiers comportant des noms de stations doivent être soumis à la commission qui rend un préavis consultatif destiné au Conseil d'Etat.
 
 Chapitre VII Dispositions finales et transitoires
-
 Art. 29 Mesures et sanctions administratives
 Le département, soit pour lui le service, peut ordonner les mesures et sanctions administratives prévues par les articles 77 à 93 de la loi sur les routes.
 Art. 30 Clause abrogatoire
@@ -207,10 +208,13 @@ Entrée en vigueur
 
 10.03.2010
 18.05.2010
+25.07.2012
 
 01.06.2010
 18.05.2010
+01.08.2012
 
 Modifications :
 1. n.t. : 5°cons., 8/2
 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5)
+3. n.t. : 13
