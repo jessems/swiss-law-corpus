@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.324"
 title: "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I"
 lang: "de"
-version: "2009-10-30"
-source: "https://www.lexfind.ch/tolv/83020/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/83022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16812"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Reglement
 über die Anerkennung von Hochschuldiplomen für Lehrkräfte
 der Sekundarstufe I
-vom 26. August 1999 (Stand 29. Oktober 2009)
+vom 26. August 1999 (Stand 1. August 2012)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf die Art. 2, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19931 (Diplomvereinbarung) und auf das EDK-Statut vom 3. März 2005,2
@@ -106,10 +106,10 @@ Fächerkanon und das Niveau der Ergänzungsprüfung entsprechen demjenigen der
 Passerelle von der Berufsmaturität an die universitären Hochschulen.
 2
 
-Bewerberinnen und Bewerber ohne formalen Zulassungsausweis gemäss den
-Absätzen 1 und 2 können zum Studium zugelassen werden, nachdem sie in einem
-von der Ausbildungsinstitution dokumentierten Aufnahmeverfahren erfolgreich
-auf ihre Studierfähigkeit hin geprüft worden sind (Aufnahme sur dossier); Voraussetzungen für die Zulassung zum Aufnahmeverfahren sind:*
+Bewerberinnen und Bewerber ohne formalen Zulassungsausweis gemäss Abs. 1
+und 2 können zum Studium zugelassen werden, nachdem sie in einem von der
+Ausbildungsinstitution dokumentierten Aufnahmeverfahren erfolgreich auf ihre
+Studierfähigkeit hin geprüft worden sind (Aufnahme sur dossier); Voraussetzungen für die Zulassung zum Aufnahmeverfahren sind:*
 a)* Mindestalter 30 Jahre,
 b)* Abschluss einer dreijährigen Ausbildung auf der Sekundarstufe II und
 c)* nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Abschluss der Ausbildung; dieser Umfang kann auf einen Zeitraum von maximal
@@ -117,9 +117,8 @@ c)* nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Absch
 3
 
 Mit dem Aufnahmeverfahren kann eine Berufseignungsprüfung verbunden werden.
-Abs. 5 Bst. a (Formation par l'emploi) müssen zusätzlich zu den Voraussetzungen
-gemäss Art. 5 Abs. 1 Bst. b (Quereinstieg) ein Berufseignungsverfahren erfolgreich
-abgeschlossen haben.*
+Bewerberinnen und Bewerber für das Studium gemäss Art. 5 Abs. 5 Bst. a (Formation par l'emploi) müssen zusätzlich zu den Voraussetzungen gemäss Art. 5
+Abs. 1 Bst. b (Quereinstieg) ein Berufseignungsverfahren erfolgreich abgeschlossen haben.*
 4
 
 Art. 5
@@ -197,8 +196,8 @@ Fach beträgt mindestens 30 Kreditpunkte, pro Integrationsfach mindestens 40 Kre
 3
 
 Beim kombinierten Diplom (Sekundarstufe I und Maturitätsschulen) entsprechen
-die fachdidaktische, die erziehungswissenschaftliche und die berufspraktische Ausbildung dem Umfang nach Abs. 2 und 3. Die fachwissenschaftlichen Anforderungen müssen gemäss dem Reglement über die Anerkennung der Lehrdiplome für
-Maturitätsschulen vom 4. Juni 1998 erfüllt werden.*
+die fachdidaktische, die erziehungswissenschaftliche und die berufspraktische Ausbildung dem Umfang gemäss Abs. 2 und 3. Die fachwissenschaftlichen Anforderungen müssen gemäss dem Reglement über die Anerkennung der Lehrdiplome
+für Maturitätsschulen vom 4. Juni 1998 erfüllt werden.*
 4
 
 Bereits absolvierte, für die Erlangung des Diploms relevante formale Bildungsleistungen, insbesondere eine Ausbildung als Lehrkraft einer anderen Stufe, werden
@@ -211,15 +210,11 @@ Primarstufe und Berufserfahrung auf der Primarstufe und/oder der Sekundarstufe
 I erlassen.*
 6
 
-Studierenden, die nach Art. 5 Abs. 1 Bst. b (Quereinstieg) ins Studium aufgenommen wurden und ihr Studium nach Art. 5 Abs. 5 Bst. b absolvieren (Validation des
-acquis de l'expérience), können im Rahmen eines von der Ausbildungsinstitution
-dokumentierten Verfahrens nicht formal und/oder informell erworbene Kompetenzen im Umfang von maximal einem Viertel des Studienumfangs angerechnet
-werden. Art. 5 Abs. 6 wird vorbehalten.*
+Studierenden, die gemäss Art. 5 Abs. 1 Bst. b (Quereinstieg) ins Studium aufgenommen wurden und ihr Studium gemäss Art. 5 Abs. 5 Bst. b absolvieren (Validation des acquis de l'expérience), können im Rahmen eines von der Ausbildungsin stitution dokumentierten Verfahrens nicht formal und/oder informell erworbene
+Kompetenzen im Umfang von maximal einem Viertel des Studienumfangs angerechnet werden. Art. 5 Abs. 6 wird vorbehalten.*
 7
 
-Studierende, die nach Art. 5 Abs. 1 Bst. b (Quereinstieg) ins Studium aufgenommen wurden und ihr Studium nach Art. 5 Abs. 5 Bst. a absolvieren (Formation par
-l'emploi), können keine nicht formal und/oder informell erworbene Kompetenzen
-an das Studium anrechnen lassen.*
+Studierende, die gemäss Art. 5 Abs. 1 Bst. b (Quereinstieg) ins Studium aufgenommen wurden und ihr Studium gemäss Art. 5 Abs. 5 Bst. a absolvieren (Formation par l'emploi), können keine nicht formal und/oder informell erworbene Kompetenzen an das Studium anrechnen lassen.*
 8
 
 Art. 7
@@ -371,11 +366,11 @@ Art. 15bis
 Überprüfung anerkannter Studiengänge
 
 Die Voraussetzungen für die Anerkennung der Studiengänge werden periodisch
-überprüft*
+überprüft.*
 1
 
 Sämtliche Änderungen anerkannter Studiengänge sind der Anerkennungskommission mitzuteilen. Wesentliche Änderungen anerkannter Studiengänge, insbesondere in den Bereichen Zulassung zum Studiengang, Anrechnung bereits erbrachter Leistungen oder Ausbildungsstruktur führen zu einer Überprüfung der
-Anerkennungsvoraussetzungen im Verfahren nach Art. 14.*
+Anerkennungsvoraussetzungen im Verfahren gemäss Art. 14.*
 2
 
 Art. 16
@@ -397,7 +392,7 @@ V. Rechtsmittel
 
 Art. 18*
 Gegen Entscheide der Anerkennungsbehörde stehen als Rechtsmittel die Klage
-nach Art. 120 des Bundesgerichtsgesetzes und gegebenenfalls die Beschwerde an
+gemäss Art. 120 des Bundesgerichtsgesetzes und gegebenenfalls die Beschwerde an
 die Rekurskommission der EDK zur Verfügung (Art. 10 Diplomanerkennungsvereinbarung).
 1
 
@@ -428,7 +423,7 @@ Kantonal anerkannte Diplome, die vor der Anerkennung im Sinne dieses Reglementes
 werden anerkannt, wenn deren Inhaberinnen oder Inhaber eine fünfjährige Lehrtätigkeit auf der Sekundarstufe I nachweisen.*
 2
 
-Die Inhaberinnen und Inhaber von einem nach Abs. 1 oder 2 anerkannten Diplom sind berechtigt, den entsprechenden in Art. 12 Abs. 1 bezeichneten Titel zu
+Die Inhaberinnen und Inhaber von einem gemäss Abs. 1 oder 2 anerkannten Diplom sind berechtigt, den entsprechenden in Art. 12 Abs. 1 bezeichneten Titel zu
 führen.*
 3
 
