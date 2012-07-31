@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67141/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/67142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
-vom 30. April 19111
+vom 30. April 1911 1
 
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 in Vollziehung von
-Zivilgesetzbuches2,
+Zivilgesetzbuches 2,
 
 Art. 52
 
@@ -33,7 +33,7 @@ erlässt folgendes Gesetz:
 
 A. Allgemeiner Teil
 I. Allgemeine Bestimmungen
-Art. 1 bis 43
+Art. 1 bis 4 3
 
 Art. 5
 
@@ -48,15 +48,14 @@ Weiterzug an den Regierungsrat
 1
 
 Die Entscheidungen des Einwohnergemeinderates können innert 20 Tagen
-seit Zustellung an den Regierungsrat weitergezogen werden.4 Vorsorgliche
+seit Zustellung an den Regierungsrat weitergezogen werden. 4 Vorsorgliche
 Massnahmen bleiben bis zur Entscheidung durch den Regierungsrat in
 Kraft.
-
 2
 Für die Fristberechnung gelten die betreffenden Vorschriften der
-Zivilprozessordnung5.
+Zivilprozessordnung 5.
 
-Art. 7 bis 156
+Art. 7 bis 15 6
 
 1
 
@@ -75,9 +74,10 @@ sowie das Wasserbaugesetz vom 31. Mai 2001, in Kraft seit 1. Januar 2002
 (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
 420), die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie
 sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom
-25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), und das Gesetz
-über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010,
-1030/1047 Ziff. I. 7. und 1327)
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), das Gesetz über
+die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 1030/1047
+Ziff. I. 7. und 1327), und Nachtrag vom 3. Mai 2012, in Kraft seit 1. August 2012 (ABl
+2012, 798 und 1177)
 SR 211
 Aufgehoben durch das Gesetz über die Gerichtsorganisation vom 22. September 1996
 (LB XXIV, 76)
@@ -111,7 +111,7 @@ Gebühren
 
 Die Gebühren und Besoldungen, welche das Zivilgesetzbuch oder das
 vorliegende Einführungsgesetz vorsieht, werden durch eine kantonsrätliche
-Verordnung7 festgesetzt.
+Verordnung 7 festgesetzt.
 
 B. Besonderer Teil
 I. Personenrecht
@@ -123,7 +123,7 @@ Verschollenheitserklärung
 Gesuche um Verschollenheitserklärungen (36) sowie um Feststellung des
 Lebens oder des Todes einer Person sind unter Beilage allfälliger Akten an
 das Obergericht zu richten. 8
-Art. 199
+Art. 19 9
 
 Veröffentlichung und Entscheid
 
@@ -146,7 +146,7 @@ Zivilstandswesen
 
 Das Zivilstandswesen, die Anstellung und Besoldung der Angestellten und
 deren Beaufsichtigung wird durch eine kantonsrätliche Verordnung
-geregelt.10
+geregelt. 10
 
 7
 
@@ -177,7 +177,7 @@ Haftbarkeit
 Für denjenigen Schaden, welcher durch den Zivilstandsbeamten verursacht
 und von ihm nicht gedeckt wird, steht dem Kanton für die Hälfte das
 Rückgriffsrecht auf die betreffende Einwohnergemeinde zu (42).
-Art. 2311
+Art. 23 11
 
 Bereinigung
 
@@ -214,7 +214,7 @@ Vereine
 
 Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat
 zuständig.
-Art. 2712
+Art. 27 12
 
 Stiftungen, Aufsichtsbehörde
 
@@ -261,8 +261,8 @@ zuständigen kirchlichen Behörde erforderlich.
 
 II. Familienrecht
 a. Eherecht und eheliches Güterrecht
-Art. 3013
-Art. 3114
+Art. 30 13
+Art. 31 14
 
 Ungültigkeitsklage
 
@@ -275,8 +275,8 @@ ist
 
 die
 
-Art. 32 und 3315
-Art. 34 bis 3816
+Art. 32 und 33 15
+Art. 34 bis 38 16
 
 Art. 39
 
@@ -285,8 +285,8 @@ Güterrechtsregisterführer
 Das Güterrechtsregister wird vom Handelsregisterführer oder im Falle von
 Verhinderung oder Ausstand von seinem Stellvertreter verwaltet.
 b. Verwandtschaft
-Art. 40 bis 4317
-Art. 4418
+Art. 40 bis 43 17
+Art. 44 18
 
 Anerkennung eines ausserehelichen Kindes
 
@@ -330,18 +330,18 @@ Art. 45
 Anfechtung der Kindesanerkennung
 
 Zuständige Behörde, um die Anerkennung eines ausserehelichen Kindes
-anzufechten (Art. 259 Abs. 2 und 260a)19, ist der Bürgergemeinderat der
+anzufechten (Art. 259 Abs. 2 und 260a) 19, ist der Bürgergemeinderat der
 Heimatgemeinde des Vaters. Demselben ist vom Zivilstandsbeamten von
 der erfolgten Anerkennung Mitteilung zu machen.
-Art. 46 bis 5420
-Art. 5521
+Art. 46 bis 54 20
+Art. 55 21
 c. Vormundschaft
-Art. 5622
+Art. 56 22
 
 Vormundschaftsbehörde
 
 Vormundschaftsbehörde ist der Einwohnergemeinderat der Wohnsitzgemeinde.
-Art. 5723
+Art. 57 23
 
 Art. 58
 
@@ -356,7 +356,7 @@ Aufsicht
 Der Regierungsrat ist berechtigt, von den Vormundschaftsbehörden Bericht
 über das Vormundschaftswesen einzuverlangen. Er kann auch zeitweiligen
 Untersuch über den Bestand der Waisenladen anordnen.
-Art. 6024
+Art. 60 24
 
 Beschwerde
 
@@ -405,7 +405,7 @@ Schweizerischen Zivilgesetzbuches
 
 behördliche Mitwirkung verlangt wird oder geboten erscheint, durch die
 zuständige Vormundschaftsbehörde getroffen (333).
-Art. 6325
+Art. 63 25
 
 Entmündigung wegen leichtfertiger Lebensführung
 
@@ -464,13 +464,15 @@ verzeichnet und mit Belegen versehen sein.
 3
 
 Das Ergebnis der Rechnung ist in das Protokoll der Vormundschaftsbehörde einzutragen.
-Art. 6726
+Art. 67 26
 
-Entschädigung
+Verordnung des Kantonsrats
 
-Der Vormund hat Anspruch auf eine Entschädigung aus dem Vermögen des
-Bevormundeten, welche der aufgewendeten Mühewaltung und dem
-Vermögen des Bevormundeten entspricht.
+Der Kantonsrat regelt das Nähere durch Verordnung, insbesondere die
+Organisation, die Zuständigkeiten, die ambulanten Massnahmen, die
+fürsorgerische Unterbringung, die Nachbetreuung, das Verfahren, die
+Abgeltung der Behördenorganisation sowie die Kosten im Kindes- und
+Erwachsenenschutz.
 Art. 68
 
 Säumige Vormünder
@@ -483,8 +485,7 @@ nachlässig erweisen, können von der Wahlbehörde vor der Rechnungsab-
 
 Art. 63 Abs. 2 wurde gestrichen. Siehe Kommentar Kaufmann zu Art. 374 ZGB,
 Seite 121
-Geändert durch Art. 23 Abs. 1 Bst. d des Schätzungs- und Grundpfandgesetzes vom
-8. Juni 1986 (LB XIX, 318)
+Geändert durch Nachtrag vom 3. Mai 2012, in Kraft seit 1. August 2012
 
 Gesetz betreffend die Einführung des
 Schweizerischen Zivilgesetzbuches
@@ -498,7 +499,7 @@ des säumigen Vormundes die Rechnung durch einen Sachkundigen stellen
 lässt. Weigert sich der Vormund, diesem Rechnungssteller das nötige
 Material einzuhändigen und Aufschluss zu geben, so wird er dem
 Strafrichter verzeigt.
-Art. 6927
+Art. 69 27
 
 Verzeichnis der Vormundschaften
 
@@ -509,39 +510,43 @@ Art. 70
 Haftpflicht
 
 1
+
 Für einen Schaden, der durch den Vormund oder die Vormundschaftsbehörde verursacht und durch den Schuldigen nicht gedeckt wird,
 haftet vorerst die betreffende Gemeinde.
+
 2
 
 Ist der Schaden durch ein Verschulden des Regierungsrates entstanden
 und kann er von den Schuldigen nicht gedeckt werden, so haftet der Kanton
 (427).
 d. Jugendschutz
-Art. 7128
+Art. 71 28
 
 III. Erbrecht
 a. Erben
-Art. 7229
+Art. 72 29
 
 Rente
 
 Die Rente, welche der überlebende Ehegatte statt der Nutzniessung
 jederzeit verlangen kann (463), wird vom Kantonsgerichtspräsidenten
 festgesetzt.
-Art. 7330
+Art. 73 30
 
 Sicherung der Miterben
 
 Die Sicherheitsleistung durch den überlebenden Ehegatten gegenüber den
 Miterben (464) wird im Streitfall durch den Kantonsgerichtspräsidenten
 festgesetzt.
-Art. 7431
+Art. 74 31
 
 Art. 75
 
 Inventar
 
-Die Anordnung einer Inventaraufnahme im Falle der Einsetzung eines Nach-
+Die Anordnung einer Inventaraufnahme im Falle der Einsetzung eines
+Nacherben, sowie die allfällige Erbschaftsverwaltung (490) wird durch den
+Einwohnergemeinderat am Wohnsitz des Erblassers verfügt.
 
 27
 28
@@ -560,12 +565,9 @@ Aufgehoben durch Art. 11 der AB zum Eherecht vom 25. August 1987 (LB XX, 56)
 
 Gesetz betreffend die Einführung des
 Schweizerischen Zivilgesetzbuches
+Art. 76
 
 210.1
-
-erben, sowie die allfällige Erbschaftsverwaltung (490) wird durch den
-Einwohnergemeinderat am Wohnsitz des Erblassers verfügt.
-Art. 76
 
 Letztwillige Verfügungen, Aufbewahrung
 
@@ -584,7 +586,7 @@ Protokoll,
 erfolgt
 vor
 dem
-Kantonsgerichtspräsidium.32
+Kantonsgerichtspräsidium. 32
 Art. 78
 
 Willensvollstrecker
@@ -624,7 +626,13 @@ Art. 83
 
 Erbschaftsinventar
 
-Das Erbschaftsinventar (553) wird durch den Einwohnergemeindepräsidenten oder dessen Stellvertreter unter Mitwirkung des Gemeinde-
+Das Erbschaftsinventar (553) wird durch den Einwohnergemeindepräsidenten oder dessen Stellvertreter unter Mitwirkung des Gemeindeschreibers aufgenommen. Es enthält ein Verzeichnis der Erbschaftsgegenstände und der Schulden des Erblassers.
+Art. 84
+
+Aufforderung an die Erben
+
+Die Aufforderung an die Erben, sich zum Erbgang zu melden (555), erfolgt
+durch den Einwohnergemeinderat am Wohnsitz des Erblassers.
 
 32
 
@@ -632,17 +640,9 @@ Geändert durch das Gesetz über die Justizreform (Ziff. I. 7.)
 
 Gesetz betreffend die Einführung des
 Schweizerischen Zivilgesetzbuches
+Art. 85
 
 210.1
-
-schreibers aufgenommen. Es enthält ein Verzeichnis der Erbschaftsgegenstände und der Schulden des Erblassers.
-Art. 84
-
-Aufforderung an die Erben
-
-Die Aufforderung an die Erben, sich zum Erbgang zu melden (555), erfolgt
-durch den Einwohnergemeinderat am Wohnsitz des Erblassers.
-Art. 85
 
 Abgabe letztwilliger Verfügungen, Erbschaft,
 Zuweisung und Verwaltung
@@ -683,7 +683,7 @@ Der Einwohnergemeinderat hat von der Ausschlagung der Erbschaft dem
 2
 Er entscheidet auch über allfällige Gesuche der Erben um Fristverlängerung oder erneute Fristansetzung (576).
 
-Art. 8933
+Art. 89 33
 
 Öffentliches Inventar
 
@@ -729,35 +729,39 @@ Begehren
 um
 Obergerichtspräsidium (587).
 
-33
+Art. 90
 
 Fristverlängerung
 
-Fassung gemäss Gesetz über die Justizreform (Ziff. I. 7.)
-
-entscheidet
+34
 
 das
 
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-Art. 90
+wird
+
+das
 
 Liquidation einer Erbschaft
 
 Die amtliche Liquidation (595) einer
-Kantonsgerichtspräsidium angeordnet.34
-Art. 91
+Kantonsgerichtspräsidium angeordnet. 34
 
-210.1
+33
+
+entscheidet
 
 Erbschaft
 
-wird
+Fassung gemäss Gesetz über die Justizreform (Ziff. I. 7.)
+Geändert durch das Gesetz über die Justizreform (Ziff. I. 7.)
 
 durch
 
-das
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+Art. 91
+
+210.1
 
 Erbengemeinschaft
 
@@ -794,6 +798,7 @@ Können sich die Erben über die Bildung der Lose nicht einigen, so wird
 vom Einwohnergemeinderat ein Mitglied bestimmt, das die Losbildung
 vornimmt (611). Gegen diese Losbildung kann an den Einwohnergemeinderat rekurriert werden, der eine neue Losbildung anordnet, wenn
 ihm der Rekurs begründet erscheint.
+
 2
 
 Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat
@@ -811,8 +816,8 @@ Art. 96
 Grundstücke
 
 Können sich die Erben über den Anrechnungswert eines Grundstückes nicht
-einigen, so wird er durch die kantonale Steuerverwaltung35 festgestellt
-(618).36
+einigen, so wird er durch die kantonale Steuerverwaltung 35 festgestellt
+(618). 36
 Art. 97
 
 Gewerbe
@@ -820,20 +825,6 @@ Gewerbe
 Über die Zuweisung, Veräusserung oder Teilung eines Gewerbes (621, 625)
 entscheidet das Kantonsgericht. Der Entscheid kann an das Obergericht
 weitergezogen werden. Der Richter ist an die Anbringen der Parteien nicht
-
-34
-35
-36
-
-Geändert durch das Gesetz über die Justizreform (Ziff. I. 7.)
-Art. 4 Bst. d Schätzungs- und Grundpfandgesetz (GDB 213.7)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
 gebunden, sondern kann von sich aus diejenigen Beweisaufnahmen
 anordnen, die ihm notwendig erscheinen.
 Art. 98
@@ -845,7 +836,18 @@ an den Staat fallen würden, werden zur einen Hälfte dem kantonalen
 Irrenfonds und dem Baufonds der kantonalen Krankenheilanstalt und zur
 andern Hälfte dem Schulfonds der Gemeinde, in welcher die Erbschaft
 gefallen ist, zugewiesen.
+
+35
+36
+
+Art. 4 Bst. d Schätzungs- und Grundpfandgesetz (GDB 213.7)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
 Art. 99
+
+210.1
 
 Kündigung einer Gemeinderschaft
 
@@ -856,7 +858,7 @@ einer
 
 IV. Sachenrecht
 a. Eigentum
-Art. 10037
+Art. 100 37
 
 Art. 101
 
@@ -896,17 +898,7 @@ Ein Eigentümer ist berechtigt (695), zum Zwecke der Bewirtschaftung seiner
 Liegenschaft oder zur Vornahme von Ausbesserungen und Bauten das
 nachbarliche Grundstück vorübergehend und nach vorheriger Mitteilung an
 den Nachbarn zu betreten. Er hat den verursachten Schaden zu ersetzen.
-
-37
-
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
-Art. 10538
+Art. 105 38
 
 Art. 106
 
@@ -916,6 +908,18 @@ Zwischen zwei Privatgrundstücken ist jeder der beiden Anstösser je zur
 Hälfte, bei Anstoss an öffentliche Rechtsame aber ist der Private allein
 hagpflichtig, sofern eine Einfriedung überhaupt notwendig ist und Vertrag
 und Herkommen nicht etwas anderes bestimmen.
+
+37
+38
+
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
+Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
+
 c. Pflanzungen
 Art. 107
 
@@ -985,15 +989,7 @@ wenn sie an Wies- oder Ackerland eines dritten Eigentümers angrenzen, 6
 Meter und bei weniger ertragsfähigem Kulturland wenigstens 3 Meter vom
 nachbarlichen Grundstück entfernt bleiben.
 
-38
-
-Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
 2
-
-210.1
 
 Von dieser Bestimmung kann der Regierungsrat Ausnahmen gestatten.
 
@@ -1018,6 +1014,11 @@ Die über den Notweg (694) geltenden Bestimmungen finden auf die
 notwendigen Holztransportwege, Tränkwege, Winterwege und Fahrwege für
 Vieh und Räderfuhrwerke entsprechende Anwendung.
 
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
+
 4
 
 Neue Wege dieser Art sollen übrigens nur dann bewilligt werden, wenn der
@@ -1040,7 +1041,7 @@ Sicherstellung durch den Nutzniesser (760, 775), ordnet nötigenfalls die
 Beistandschaft an (762) und trifft die nötigen Vorkehrungen, wenn sich
 Eigentümer und Nutzniesser über die sofort zu ergreifenden Massnahmen
 nicht einigen können (773).
-Art. 11239
+Art. 112 39
 
 Inventar
 
@@ -1064,35 +1065,43 @@ Flurgenossenschaft
 
 Zum Zwecke von Bodenverbesserungen, wie Entwässerungen, Aufforstungen, Weganlagen, Zusammenlegungen von Wald und landwirtschaftlichen Gütern können sich die beteiligten Grundeigentümer zu einer
 Flurgenossenschaft vereinigen.
+
 2
 
 Wenn die Mehrheit der beteiligten Grundeigentümer, denen zugleich mehr
 als die Hälfte des beteiligten Bodens gehört, der Bildung einer solchen
-
-39
-
-Fassung gemäss Art. 23 Abs. 1 Bst. f des Schätzungs- und Grundpfandgesetzes vom
-8. Juni 1986 (LB XIX, 318)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
 Flurgenossenschaft zustimmt, so sind die übrigen Beteiligten zum Beitritt
 verpflichtet.
+
 3
 
 Gebäude, Gärten, sowie Grundstücke, in denen Steinbrüche, Kies- oder
 Lehmgruben betrieben werden, können, soweit solche Betriebe gestört
 würden, nicht zwangsweise zu einem solchen Unternehmen herbeigezogen
 werden, es sei denn, dass das Unternehmen sonst nicht ausführbar ist.
-Art. 11540
+Art. 115 40
 
 Flurkommission
 
 Die beteiligten Grundeigentümer wählen eine Flurkommission, welche den
-vorläufigen Perimeterkreis, die Statuten, den Plan und den Kostenvoranschlag aufstellt.41
+vorläufigen Perimeterkreis, die Statuten, den Plan und den Kostenvoranschlag aufstellt. 41
+
+39
+40
+41
+
+Fassung gemäss Art. 23 Abs. 1 Bst. f des Schätzungs- und Grundpfandgesetzes vom
+8. Juni 1986 (LB XIX, 318)
+Fassung gemäss Art. 23 Abs. 1 Bst. g des Schätzungs- und Grundpfandgesetzes vom
+8. Juni 1986 (LB XIX, 318)
+Geändert durch Art. 24 Abs. 1 Bst. a des Schätzungs- und Grundpfandgesetzes vom
+26. Oktober 2006
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
+
 2
 
 Der Regierungsrat kann diese Aufgabe auf Ersuchen der beteiligten
@@ -1164,31 +1173,30 @@ mit dessen Nutzen im Einklange stehen.
 Der Regierungsrat erledigt die eingelangten Einsprachen. Sofern dieselben
 zivilrechtlicher Natur sind, verweist er die Einsprecher auf den
 Zivilrechtsweg.
-
-40
-41
-
-Fassung gemäss Art. 23 Abs. 1 Bst. g des Schätzungs- und Grundpfandgesetzes vom
-8. Juni 1986 (LB XIX, 318)
-Geändert durch Art. 24 Abs. 1 Bst. a des Schätzungs- und Grundpfandgesetzes vom
-26. Oktober 2006
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
 Art. 120
-
-210.1
 
 Festlegung der Beitragshöhe
 
 Die Festlegung der Grundlagen für die Berechnung der Beiträge, welche die
 Eigentümer der Grundstücke an das Unternehmen zu leisten haben, sowie
 die Feststellung des ihnen aus dem Unternehmen erwachsenden Nutzens
-obliegen der Flurkommission.42 Für das Festlegen des Perimetergebiets
+obliegen der Flurkommission. 42 Für das Festlegen des Perimetergebiets
 gemäss Wasserbaugesetz kann sie Fachleute beiziehen. Die
 Bestimmungen des Schätzungs- und Grundpfandgesetzes sind sinngemäss
-anwendbar.43
+anwendbar. 43
+
+42
+43
+
+Satz 1 geändert durch Art. 24 Abs. 1 Bst. b des Schätzungs- und Grundpfandgesetzes
+vom 26. Oktober 2006
+Geändert durch Art. 54 des Wasserbaugesetzes vom 31. Mai 2001
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
 Art. 121
+
+210.1
 
 Konstituierung, Zwangsenteignung
 
@@ -1250,19 +1258,7 @@ Regierungsrat aus den Mitgliedern des Kantonsrates.
 
 Entschädigungen an Dritte haben gemäss der kantonalen Gesetzgebung
 über Zwangsenteignung zu erfolgen.
-
-42
-43
-
-Satz 1 geändert durch Art. 24 Abs. 1 Bst. b des Schätzungs- und Grundpfandgesetzes
-vom 26. Oktober 2006
-Geändert durch Art. 54 des Wasserbaugesetzes vom 31. Mai 2001
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
 Art. 126
-
-210.1
 
 Neue Flureinteilung, Öffentliche Beurkundung
 
@@ -1277,8 +1273,18 @@ Kanalisation
 1
 
 Bei der Durchführung einer Kanalisation durch eine Gruppe von Häusern
-oder Liegenschaften44 finden Art. 114 bis 126 des vorliegenden Gesetzes
+oder Liegenschaften 44 finden Art. 114 bis 126 des vorliegenden Gesetzes
 entsprechende Anwendung.
+
+44
+
+Korrektur eines redaktionellen Fehlers: Es muss Liegenschaften heissen, nicht
+Liegenschaftsbesitzer
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
 
 2
 
@@ -1293,7 +1299,7 @@ Fortleitung von Quellen
 
 Die Fortleitung von Quellen ausserhalb des Kantons (705) bedarf der
 Bewilligung des Regierungsrates.
-Art. 128bis45
+Art. 128bis 45
 
 Art. 129
 
@@ -1336,19 +1342,6 @@ ersetzen.
 
 Wiesland an Privatgewässern darf zur Ausübung der Fischerei nur mit
 Bewilligung des Grundeigentümers betreten werden.
-
-44
-45
-
-Korrektur eines redaktionellen Fehlers: Es muss Liegenschaften heissen, nicht
-Liegenschaftsbesitzer
-Aufgehoben durch Art. 55 Bst. b des Wasserbaugesetzes vom 31. Mai 2001
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
 i. Heimatschutz
 Art. 132
 
@@ -1358,14 +1351,26 @@ Reklametafeln, Landschaftsschutz, Zwangsenteignung
 
 Der Regierungsrat wird eine Verordnung erlassen über das Verbot oder die
 Besteuerung von Reklametafeln, Affichen und andere der Reklame
-dienenden Aufschriften.46
+dienenden Aufschriften. 46
+
 2
 
 Er ist berechtigt, zum Schutze und zur Erhaltung von Altertümern,
 Naturdenkmälern, Bäumen und seltenen Pflanzen, zur Sicherung der
 Landschafts- und Ortschaftsbilder und Aussichtspunkte vor Verunstaltung im
-Verordnungswege die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.47
 
+45
+46
+
+Aufgehoben durch Art. 55 Bst. b des Wasserbaugesetzes vom 31. Mai 2001
+Vgl. V über das Reklamewesen vom 4. Januar 1933 (LB VII, 2)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
+
+Verordnungswege die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen. 47
 3
 
 Diese Befugnis kann vom Regierungsrate auch auf die Gemeinden
@@ -1378,7 +1383,7 @@ Artikels aufgezählten Arten auf dem Wege der Zwangsenteignung, und
 besonders auch durch Errichtung einer öffentlich-rechtlichen Dienstbarkeit
 zu schützen und zugänglich zu machen.
 k. Baurecht und Enteignung
-Art. 13348
+Art. 133 48
 
 Art. 134
 
@@ -1395,7 +1400,8 @@ Berücksichtigung gezogen werden.
 Bei Enteignung von Wasserkräften kann, wo die besondern Umstände dies
 als angezeigt erscheinen lassen, die Entschädigung ganz oder teilweise
 durch Zuweisung von elektrischer Kraft geleistet werden.
-Art. 13549
+
+Art. 135 49
 
 Art. 136
 
@@ -1419,28 +1425,7 @@ Anlagen, Bäume, Zierpflanzen und dgl.
 
 Die Gemeinden und Ortsgemeinden sind berechtigt, Bestimmungen
 aufzustellen:
-1. ...50
-
-46
-47
-
-48
-49
-50
-
-Vgl. V über das Reklamewesen vom 4. Januar 1933 (LB VII, 2)
-Vgl. V über Natur- und Heimatschutz und die Erhaltung von Altertümern und
-Kunstdenkmälern vom 8. November 1932 (LB VI, 367), Pflanzenschutzverordnung
-vom 12. Juli 1973 (LB XIV, 269)
-Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
-Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
-Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
+1. ... 50
 2. über die Bedingungen, unter welchen Privatstrassen errichtet werden
 dürfen und unter welchen dieselben von der Gemeinde oder
 Ortsgemeinde übernommen werden;
@@ -1453,6 +1438,24 @@ Beitragsleistung der Gebäude- und Grundeigentümer an die Kosten und
 den Unterhalt, soweit denselben aus der Anlage Vorteile erwachsen;
 5. über die Anlage und den Schutz von Bäumen und Zierpflanzen an
 Strassen und auf öffentlichen Plätzen.
+47
+
+48
+49
+50
+
+Vgl. V über Natur- und Heimatschutz und die Erhaltung von Altertümern und
+Kunstdenkmälern vom 8. November 1932 (LB VI, 367), Pflanzenschutzverordnung
+vom 12. Juli 1973 (LB XIV, 269)
+Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
+Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
+Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
+
 2
 
 Über die Verteilung der in Ziff. 3 und 4 vorgesehenen Beiträge entscheidet
@@ -1462,7 +1465,7 @@ dieses Gesetzes enthaltenen Grundsätze.
 
 Die auf Grundlage dieses Artikels erlassenen Vorschriften unterliegen der
 Genehmigung des Regierungsrates.
-Art. 138 und 13951
+Art. 138 und 139 51
 
 Art. 140
 
@@ -1477,10 +1480,10 @@ gelegenem Land geleistet werden.
 
 V. Grundpfandrecht
 Zinsfuss, Schatzung, Belastungsgrenze und Kündigung
-Art. 141 bis 16152
+Art. 141 bis 161 52
 
 VI. Fahrnispfand
-Art. 16253
+Art. 162 53
 
 Viehverpfändung
 
@@ -1503,27 +1506,11 @@ verschrieben ist, in eine andere Gemeinde gebracht, so ist dem
 Betreibungsbeamten der letzteren Gemeinde durch denjenigen der erstern
 hievon Kenntnis zu geben.
 
-51
-52
-53
-
-Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
-Aufgehoben durch Art. 24 Bst. a des Schätzungs- und Grundpfandgesetzes vom
-8. Juni 1986 (LB XIX, 318)
-Vgl. V betreffend die Viehverpfändung vom 24. April 1918 (LB V, 339), Abänderung
-der V über die Viehverpfändung vom 6. Dezember 1965 (LB XI, 282), Nachtrag zur V
-über die Viehverpfändung vom 3. September 1985 (LB XIX, 253)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
 VII. Grundbuchrecht
 a. Grundbuch
-Art. 16354
+Art. 163 54
 
-Kreiseinteilung, untersagte Geschäfte55
+Kreiseinteilung, untersagte Geschäfte 55
 
 1
 
@@ -1532,18 +1519,44 @@ Kreise werden vom Kantonsrat nach Anhören der Gemeinden festgelegt.
 
 2
 
-...56
+... 56
 
 3
 
-...57
+... 57
+
+51
+52
+53
+
+54
+55
+56
+57
+
+Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972 (LB XIII, 347)
+Aufgehoben durch Art. 24 Bst. a des Schätzungs- und Grundpfandgesetzes vom
+8. Juni 1986 (LB XIX, 318)
+Vgl. V betreffend die Viehverpfändung vom 24. April 1918 (LB V, 339), Abänderung
+der V über die Viehverpfändung vom 6. Dezember 1965 (LB XI, 282), Nachtrag zur V
+über die Viehverpfändung vom 3. September 1985 (LB XIX, 253)
+Fassung gemäss Art. 163 des G über die Änderung des EG zum ZGB vom 24. Mai
+1964 (LB XI, 137)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
+
+210.1
 
 4
 
 Den Beamten und Angestellten der Grundbuchverwaltung ist es untersagt,
 Grundstücke zum Kauf oder Verkauf zu vermitteln oder selber
 gewerbsmässig Liegenschaftsgeschäfte zu tätigen.
-Art. 16458
+Art. 164 58
 
 Verantwortlichkeit, Kaution
 
@@ -1563,7 +1576,7 @@ Verordnung betreffend Grundbuchwesen
 
 Über die Führung des Grundbuches, über die Beaufsichtigung des
 Grundbuchwesens durch den Regierungsrat und die Gebühren wird vom
-Kantonsrat eine Verordnung59 erlassen.
+Kantonsrat eine Verordnung 59 erlassen.
 Art. 166
 
 Vorläufige Eintragungen
@@ -1578,46 +1591,17 @@ Nicht eingetragene Grundstücke
 
 Das Gesuch um Eintragung des Eigentums an einem nicht im Grundbuch
 aufgenommenen Grundstücke (662) wird durch den Kantonsgerichtspräsidenten beurteilt.
-
 2
 
 Derselbe ordnet auch die erforderlichen Veröffentlichungen an.
 
-Art. 16860
+Art. 168 60
 
 Löschung eines dinglichen Rechtes
 
 Über die Anfechtungsklage einer Löschung oder den Untergang eines
 dinglichen Rechtes (976) entscheidet der Kantonsgerichtspräsident.
-
-54
-55
-56
-57
-58
-59
-
-60
-
-Fassung gemäss Art. 163 des G über die Änderung des EG zum ZGB vom 24. Mai
-1964 (LB XI, 137)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
-Fassung gemäss Art. 164 des G über die Änderung des EG zum ZGB vom 24. Mai
-1964 (LB XI, 137)
-Vgl. V über das Grundbuch vom 29. Februar 1980 (LB XVII, 226) und V über die
-Beurkundungs-, Grundbuch- und Schatzungsgebühren vom 29. Februar 1980
-(LB XVII, 232)
-Geändert durch Art. 77 Bst. k des G über die Gerichtsorganisation vom 4. März 1973
-(LB XIII, 61)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
-
-210.1
-
-b. Grundbuchbereinigung61
+b. Grundbuchbereinigung 61
 Art. 169
 
 Liegenschaftsverzeichnis, Bereinigung der Grundlasten,
@@ -1637,7 +1621,27 @@ Abschlusse gelangt.
 Bei Liegenschaftskäufen, welche vor der allgemeinen Dienstbarkeitenbereinigung in der betreffenden Gemeinde stattfinden, hat die Feststellung
 der auf dem bezüglichen Kaufsobjekt ruhenden Grundlasten nach dem
 vorgeschriebenen Verfahren von Fall zu Fall zu geschehen.
+
+58
+59
+
+60
+61
+
+Fassung gemäss Art. 164 des G über die Änderung des EG zum ZGB vom 24. Mai
+1964 (LB XI, 137)
+Vgl. V über das Grundbuch vom 29. Februar 1980 (LB XVII, 226) und V über die
+Beurkundungs-, Grundbuch- und Schatzungsgebühren vom 29. Februar 1980
+(LB XVII, 232)
+Geändert durch Art. 77 Bst. k des G über die Gerichtsorganisation vom 4. März 1973
+(LB XIII, 61)
+Vgl. Bereinigungsverordnung vom 6. September 1985 (LB XIX, 237)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
 Art. 170
+
+210.1
 
 Verfahren bei der Grundbuchbereinigung
 
@@ -1681,7 +1685,7 @@ Ortes anzumelden. Erfolgt eine solche Anmeldung nicht, so können diese
 Rechte später nur dann noch geltend gemacht werden, wenn der
 Berechtigte nachweist, dass diese Anmeldung ohne sein Verschulden
 unterlassen wurde.
-Art. 17462
+Art. 174 62
 
 Fristen
 
@@ -1689,18 +1693,7 @@ Die fatalen Fristen für alle für die Grundbuchbereinigung notwendigen
 Eingaben an das Grundbuchamt werden vom Grundbuchverwalter
 angesetzt. Derselbe bestimmt auch die Art und Weise der Veröffentlichung
 dieser Fristen.
-61
-62
-
-Vgl. Bereinigungsverordnung vom 6. September 1985 (LB XIX, 237)
-Fassung gemäss Art. 13 des G betreffend Ergänzung des EG zum ZGB vom 26. April
-1914 (LB V, 224)
-
-Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches
 Art. 175
-
-210.1
 
 Verständigungsversuch, Weisungsschein
 
@@ -1715,7 +1708,7 @@ soll
 die
 Bereinigungskommission der betreffenden Gemeinde zwischen den
 Beteiligten eine Verständigung herbeizuführen suchen. Wird eine solche
-nicht erzielt, so steht dem Ansprecher der Zivilprozessweg offen.63
+nicht erzielt, so steht dem Ansprecher der Zivilprozessweg offen. 63
 Art. 176
 
 Planauflage
@@ -1724,7 +1717,19 @@ Pläne und die übrigen Bestandteile eines Vermessungswerkes bedürfen, um
 die Eigenschaften von öffentlichen Urkunden mit amtlicher Glaubwürdigkeit
 zu erhalten, der öffentlichen Auflage. Das bezügliche Verfahren wird auf
 dem Verordnungswege geregelt.
+
+62
+63
+
+Fassung gemäss Art. 13 des G betreffend Ergänzung des EG zum ZGB vom 26. April
+1914 (LB V, 224)
+Geändert durch das Gesetz über die Justizreform (Ziff. I. 7.)
+
+Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches
 Art. 177
+
+210.1
 
 Ausführungsverordnung
 
@@ -1734,8 +1739,8 @@ sowie über die Gebühren wird durch eine vom Kantonsrate auf Vorlage des
 Regierungsrates zu erlassende Verordnung festgesetzt.
 
 C. Ausführungs- und Übergangsbestimmungen
-Art. 17864
-Art. 179 und 18065
+Art. 178 64
+Art. 179 und 180 65
 
 Art. 181
 
@@ -1744,7 +1749,7 @@ Vollziehung einer Auflage
 Die Klage auf Vollziehung einer Auflage (59, 273h der Anwendungs- und
 Einführungsbestimmungen) wird von derjenigen Behörde erhoben, welche
 das in Frage kommende öffentliche Interesse zu vertreten hat.
-Art. 18266
+Art. 182 66
 
 Art. 183
 1
@@ -1773,12 +1778,10 @@ Durch Schlussnahme vom 28. April 1911 hat der Schweizerische Bundesrat
 vorstehendem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch die
 Genehmigung erteilt.
 
-63
 64
 65
 66
 
-Geändert durch das Gesetz über die Justizreform (Ziff. I. 7.)
 Aufgehoben durch Art. 24 Bst. a des Schätzungs- und Grundpfandgesetzes vom
 8. Juni 1986 (LB XIX, 318)
 Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 4.)
