@@ -3,18 +3,18 @@ jurisdiction: "SZ"
 number: "624.412"
 title: "Reglement über die Notengebung und die Promotion an den Fachmittelschulen"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/83207/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/83209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16849"
 format: "pdf"
 ---
 
 624.412
-Reglement über die Notengebung und die Promotion an den Fachmittelschulen1 2
+Reglement über die Notengebung und die Promotion an den Fachmittelschulen 1 2
 (Vom 3. Juli 2002)
 
-Der Erziehungsrat des Kantons Schwyz,3
-gestützt auf § 13 der Verordnung über die Mittelschulen vom 20. Mai 2009,4
+Der Erziehungsrat des Kantons Schwyz, 3
+gestützt auf § 13 der Verordnung über die Mittelschulen vom 20. Mai 2009, 4
 
 beschliesst:
 
@@ -55,79 +55,79 @@ die Bestimmungen des Reglements über die Abschlussprüfungen an den Fachmittels
 
 Massgebliche Fächer
 
-Massgeblich sind an den Fachmittelschulen folgende Fächer, sofern sie in der
-betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan unterrichtet wurden.
+Massgeblich für die Promotion sind an den Fachmittelschulen folgende Fächer,
+sofern sie in der betreffenden Zeugnisperiode nach dem vom Erziehungsrat
+genehmigten Schullehrplan unterrichtet wurden.
 
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2013
 
 1
 
 624.412
-a) Grundlagenfächer:
+a) Allgemeinbildende Fächer (Lernbereiche)
+
+Sprachen und Kommunikation
 - Deutsch
 - Englisch
 - Französisch / Italienisch
-- Informations- und Kommunikationstechniken (IKT)
+- Informatik und Kommunikation
+
+Mathematik und Naturwissenschaften
+- Mathematik
 - Biologie
 - Chemie
-- Mathematik
 - Physik
-- Geschichte
-- Politische Bildung
-- Wirtschaft und Recht
+
+Sozialwissenschaften
+- Geschichte / Politische Bildung
 - Geografie
-- Hauswirtschaft
-- Religion / Ethik
-- Interkulturalität
-- Gestalten
+- Wirtschafts- und Rechtskunde
+- Psychologie
+- Philosophie
+- Soziologie
+
+Musische Fächer und Sport
+- Bildnerisches Gestalten
 - Musik
 - Sport
-b) Schwerpunktfächer je nach gewähltem Berufsfeld:
+b) Berufsfeldspezifische Fächer
+Pädagogik
+- Gestalten
+- Musik
+- Psychologie / Pädagogik
 
 Gesundheit
+- Humanbiologie
+- Hauswirtschaft / Ernährung
+- Psychologie / Pädagogik
+- Wirtschaft / Recht
 
 Soziales
+- Geschichte und Politische Bildung
+- Hauswirtschaft / Ernährung
+- Psychologie / Pädagogik
+- Wirtschaft / Recht
+- Philosophie
+2
 
-- Humanbiologie
-- Chemie
-- Physik
-- Hauswirtschaft
-- Psychologie
-- Wahlfach
-
-- Soziologie
-- Psychologie
-- Wirtschaft und Recht
-- Hauswirtschaft
-- Praktika
-- Wahlfach
-
-Pädagogik
-
+624.412
 Gestaltung und Kunst
-
-- Gestalten
-- Musik
-- Psychologie
-- Naturwissenschaften
-- Mathematik
-- Sport
-
 - Musikgeschichte
 - Musiktheorie / Harmonielehre
-- Rhythmik
 - Instrument
 - Gestalten
-- Theatergeschichte und -literatur
+- Theater
 
+c) Zusatzfächer
+- Technisches Gestalten
+- Religion / Ethik
 Die Leistung der selbstständigen Arbeit im gewählten Berufsfeld (gemäss § 7
 des Reglements über die Abschlussprüfungen an den Fachmittelschulen) wird in
 Form einer eigenen Fachnote benotet und bewertet. Diese Note wird im ersten
 Semester des dritten Ausbildungsjahres ins Semesterzeugnis eingetragen und
 für die Promotion berücksichtigt.
-
 2
 
 §58
@@ -136,13 +136,9 @@ Definitive Promotion
 
 Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 a) Der Durchschnitt aus allen in § 4 Abs. 1 und 2 (im entsprechenden Semester) aufgeführten Promotionsfächer muss mindestens 4.0 betragen;
-2
-
-624.412
 b) Es dürfen höchstens drei Fachnoten ungenügend sein;
 c) Die Summe aller Notenabweichungen von 4.0 nach unten darf nicht mehr
 als 2.0 Punkte betragen.
-
 §69
 
 Provisorische Promotion
@@ -163,15 +159,21 @@ Müsste eine Schülerin am Ende der ersten Klasse zum zweiten Mal ins Provisoriu
 Fachmittelschule kann nicht repetiert werden.
 5
 In die letzte Klasse des FMS-Lehrganges eintreten und nach dem ersten Halbjahreszeugnis in ihr verbleiben, dürfen nur definitiv promovierte Schülerinnen.
+1
+
+SRSZ 1.2.2013
+
+3
+
+624.412
 Wer zu diesen Zeitpunkten ein bestehendes Provisorium nicht aufgeholt hat oder
 ins Provisorium versetzt werden müsste, wird unter Vorbehalt von § 7 Abs. 1 um
 eine Klasse zurückversetzt. Diese Einschränkungen gelten nicht für Repetentinnen der Abschlussprüfung.
-1
-
 § 7 10
 
 Repetition
 
+1
 Während der ganzen Zeit des Lehrganges kann eine Schülerin nur einmal repetieren, d.h. in die nächst untere Klasse versetzt werden.
 2
 Eine Repetentin wird unter Vorbehalt der nach § 6 Abs. 3 zulässigen Zahl von
@@ -179,7 +181,6 @@ Provisorien definitiv in die neue Klasse aufgenommen.
 3
 Wer am Ende des ersten Semesters nach einer Rückversetzung gemäss § 6
 Abs. 1 lit. b nicht definitiv promoviert werden kann, wird von der Schule weggewiesen.
-1
 
 §8
 
@@ -188,21 +189,16 @@ Zwischenzeugnisse
 Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer
 angemessenen Zeit Orientierungszeugnisse auszustellen, die jedoch nicht ins
 Provisorium versetzen können.
-SRSZ 1.2.2010
-
-3
-
-624.412
 §9
 
 Befugnisse der Lehrpersonenkonferenz
 
+1
 Die Konferenz der Lehrpersonen der betreffenden Schülerin kann in besonderen Fällen zu deren Gunsten von den Bestimmungen der §§ 6 und 7 dieses
 Reglements abweichen. Solche Gründe sind u.a. Gesundheitszustand, Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
 2
 Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen
 nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
-1
 
 § 10
 
@@ -219,25 +215,32 @@ Zeugnis vermerkt werden.
 
 Verfahren / Rechtsmittel
 
-1
 Verfügungen werden von der Schulleitung erlassen und den Betroffenen
 schriftlich mitgeteilt.
 2
 Sie können innert 20 Tagen nach deren Zustellung nach den Vorschriften der
 Verwaltungsrechtspflege schriftlich und begründet beim Regierungsrat angefochten werden.
+1
 
+4
+
+624.412
 § 12
 1
 2
 
 Inkraftsetzung
 
-Dieses Reglement tritt auf den 1. August 200211 in Kraft.
+Dieses Reglement tritt auf den 1. August 2002 11 in Kraft.
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-GS 20-245 mit Änderungen vom 18. Februar 2005 (GS 21-11) und vom 11. September 2009
-(Änderung erziehungsrätliche Weisungen, GS 22-75d).
-2
+Übergangsbestimmung zur Änderung vom 23. Februar 2012 12
+Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die
+vor dem Schuljahr 2012/2013 in die Fachmittelschule eingetreten sind, keine
+Anwendung.
+
+GS 20-245 mit Änderungen vom 18. Februar 2005 (GS 21-11), vom 11. September 2009
+(Änderung erziehungsrätliche Weisungen, GS 22-75d) und 23. Februar 2012 (GS 23-28).
 Titel in der Fassung vom 11. September 2009.
 3
 Ingress in der Fassung vom 11. September 2009.
@@ -248,7 +251,8 @@ Fassung vom 11. September 2009.
 6
 Abs. 3 in der Fassung vom 11. September 2009.
 7
-Fassung vom 11. September 2009.
+Abs. 1 in der Fassung vom 23. Februar 2012 und Abs. 2 in der Fassung vom 11. September
+2009.
 8
 Fassung vom 18. Februar 2005.
 9
@@ -257,7 +261,14 @@ Abs. 4 und 5 in der Fassung vom 11. September 2009.
 Abs. 1 in der Fassung vom 11. September 2009.
 11
 Abl 2002 1289. Inkrafttreten der Änderungen: vom 18. Februar 2005 am 1. August 2005
-(Abl 2005 347) und vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200).
+(Abl 2005 347), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 23.
+Februar 2012 am 1. August 2012 (Abl 2012 781).
+12
+Neu eingefügt am 23. Februar 2012.
 1
 
-4
+2
+
+SRSZ 1.2.2013
+
+5
