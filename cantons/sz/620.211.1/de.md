@@ -1,267 +1,317 @@
 ---
 jurisdiction: "SZ"
 number: "620.211.1"
-title: "Regionales Schulabkommen Innerschweiz der Kantone Uri, Schwyz, Obwalden, Nidwalden, Luzern, Zug und Wallis"
+title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "1996-08-01"
-source: "https://www.lexfind.ch/tolv/83330/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/83335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16871"
 format: "pdf"
 ---
 
 620.211.1
-Regionales Schulabkommen Innerschweiz der Kantone Uri, Schwyz, Obwalden,
+Regionales Schulabkommen Zentralschweiz (RSZ)
+
 1
-Nidwalden, Luzern, Zug und Wallis
-(Vom 30. April 1993)
-Zwischen den Kantonen Uri, Schwyz, Obwalden, Nidwalden, Luzern, Zug und
-Wallis (Regionskantone) werden folgende Vereinbarungen getroffen:
-1. Ziele
-Mit diesem Abkommen erklären die Regionskantone ihre grundsätzliche Bereitschaft:
-1.1
-1.2
-1.3
 
-im Bereich der postobligatorischen Schulen der Innerschweiz zusammenzuarbeiten;
-den Studierenden den Besuch der Schulen innerhalb der Region zu
-erleichtern;
-zur gegenseitigen Leistungsabgeltung für den Besuch von Schulen
-innerhalb der Regionskantone für jeden Schultyp einheitliche Beiträge
-festzulegen und zu entrichten.
+(Vom 19. Mai 2011)
 
-2. Grundsätze
-2.1
+Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug
+treffen folgendes Abkommen:
+I. Allgemeine Bestimmungen
+Art. 1
 
-2.2
+Zweck
 
-2.3
+Die Vereinbarung regelt für den Besuch von Ausbildungsangeboten in anderen
+Vereinbarungskantonen:
+- den interkantonalen Zugang,
+- die Stellung der Lernenden sowie
+- die Abgeltung, welche die Wohnsitzkantone der Lernenden den Trägern der
+Ausbildungsangebote leisten.
+Art. 2
 
-2.4
+Geltungsbereich
 
-Die bestehenden Schulangebote werden zum Zwecke einer optimalen
-Ausnützung für Studierende aus Regionskantonen geöffnet, vorab für
-Schultypen, die nicht von allen Regionskantonen angeboten werden
-sowie für Schulen, deren natürliches Einzugsgebiet über Kantonsgrenzen hinausreicht.
-Die Rechtsgleichheit der Studierenden mit Wohnsitz in einem Regionskanton ist zu gewährleisten, insbesondere hinsichtlich Aufnahme,
-Schulgeld, Promotion und Ausschluss.
-Auf besondere Zulassungsbeschränkungen wird verzichtet; Ausnahmen
-bei nicht ausreichendem Platzangebot sind nach gegenseitigen Absprachen möglich.
-Die Schaffung neuer Schulangebote erfolgt in Absprache innerhalb der
-Regionskantone und unter Einbezug kommunaler und privater Schulträger.
+Die Vereinbarung gilt für öffentliche und private, vom Standortkanton subventionierte Ausbildungsangebote.
+2
+Sofern ein Ausbildungsangebot Gegenstand dieser Vereinbarung ist und gleichzeitig auch in einer gesamtschweizerischen Vereinbarung geregelt wird, gehen
+die Bestimmungen dieser Vereinbarung denjenigen der gesamtschweizerischen
+Vereinbarung vor.
+1
 
-3. Geltungsbereich
-3.1
+Art. 3
 
-3.2
+Grundsätze
 
-Der Geltungsbereich erstreckt sich auf Studierende mit Wohnsitz in
-einem Regionskanton und auf die im Anhang genannten Schulen. Ausgenommen sind Schulen im medizinischen, landwirtschaftlichen und
-universitären Bereich. Im Anhang wird überdies festgelegt, für welche
-Schulen Einschränkungen gelten.
-Weitergehende Vereinbarungen, Verträge oder Konkordate einzelner
-Regionskantone gehen diesem Abkommen vor, namentlich das Konkordat über das Zentralschweizerische Technikum Luzern sowie der
-Konkordatsvertrag betreffend das Lehrerseminar Rickenbach.
+Die Vereinbarungskantone entrichten für Lernende an ausserkantonalen Ausbildungsstätten je Schuljahr und Ausbildungstyp einheitliche Beiträge.
+2
+Die Standortkantone sorgen dafür, dass die Bestimmungen dieser Vereinbarung
+für alle Schulen angewendet werden, die dieser Vereinbarung unterstellt sind.
+3
+Die Standortkantone sorgen für die entsprechende Information der Schulen.
+4
+Die Schaffung neuer Ausbildungsangebote erfolgt in Absprache innerhalb der
+Vereinbarungskantone.
+1
 
-SRSZ 31.1.2000
+Art. 4
+
+Zahlungspflichtiger Kanton
+
+Als zahlungspflichtiger Kanton gilt:
+a) der Wohnsitzkanton der Pflegefamilie für unmündige Lernende,
+b) der Kanton des zivilrechtlichen Wohnsitzes der Eltern bei unmündigen Lernenden, die ihren Aufenthaltsort im Schulortskanton oder in einem anderen
+Kanton haben,
+c) der Heimatkanton für mündige Schweizerinnen und Schweizer, deren Eltern
+im Ausland wohnen oder die elternlos im Ausland wohnen; bei mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht,
+1
+
+SRSZ 1.1.2015
 
 1
 
 620.211.1
-3.3
+d) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe f,
+e) der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und
+Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten
+bleibt Buchstabe f,
+f) der Kanton, in dem mündige Lernende bei Ausbildungsbeginn mindestens zwei
+Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu
+sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die
+Führung eines Familienhaushaltes und das Leisten von Militärdienst,
+g) in allen übrigen Fällen der Kanton, in dem sich am Stichdatum der Rechnungsstellung der zivilrechtliche Wohnsitz der Eltern befindet bzw. der Sitz der
+zuletzt zuständigen Vormundschaftsbehörde.
+2
+Verlegen die Eltern von Lernenden der Sekundarstufe I und II ihren zivilrechtlichen Wohnsitz in einen anderen Vereinbarungskanton, sind die Lernenden berechtigt, das bisherige Angebot weiter zu besuchen. Dabei hat der Kanton des
+neuen Wohnsitzes den Beitrag auch für den Besuch von Schulen zu übernehmen, die er im Anhang II nicht als beitragsberechtigt anerkannt hat, längstens
+aber für die Dauer von drei Jahren.
+3
+Bei Lernenden, die vom Bund nicht anerkannte tertiäre Bildungsgänge besuchen, gilt der zum Zeitpunkt des Ausbildungsbeginns massgebende Wohnsitz für
+die ganze Ausbildungsdauer.
+4
+Für Ausbildungen in Bereichen, die über gesamtschweizerische Vereinbarungen
+geregelt werden, kommen deren Wohnsitzregelungen zur Anwendung.
+Art. 5
 
-Die Innerschweizerische Erziehungsdirektorenkonferenz (IEDK) entscheidet auf Antrag des Standortkantons über die Aufnahme kommunaler oder privater Schulen in den Anhang.
+Liste der beitragsberechtigten Ausbildungen
 
-4. Kosten
-4.1
-4.1.1
-4.1.2
-4.1.3
-4.1.4
+In der Liste der beitragsberechtigten Ausbildungen (Anhang II) legen die Standortkantone fest, welche Ausbildungen der Vereinbarung unterstellt werden. In
+der Liste geben die übrigen Kantone an, für welche Ausbildungen sie Kantonsbeiträge leisten. Allfällige Einschränkungen werden mit einem Code vereinbart.
+Art. 6
 
-4.1.5
+Voraussetzungen für die Beitragsleistung
 
-4.1.6
+1
+Die Vereinbarungskantone erteilen die Bewilligung für den ausserkantonalen
+Schulbesuch. Die Konferenz der Vereinbarungskantone regelt das Verfahren.
+2
+Die ausserkantonalen Lernenden auf der Sekundarstufe II werden vom Standortkanton nur aufgenommen, sofern sie die Aufnahmebedingungen des Standortund des Wohnsitzkantons erfüllen. Standort- und Wohnsitzkanton können abweichende Vereinbarungen zum Aufnahmeverfahren treffen.
 
-4.1.7
+II. Beiträge
+Art. 7
 
-4.1.8
-4.1.9
-4.1.10
+Höhe der Beiträge
 
-4.1.11
+Die Kantonsbeiträge werden pro Lernende oder Lernenden und Schuljahr als
+Pauschale je Ausbildungstyp festgelegt. Die Ausbildungstypen und die Höhe der
+Kantonsbeiträge werden im Anhang I aufgeführt.
 
-4.2
-
-4.3
+1
 
 2
 
-Die einheitlichen Beiträge betragen pro Studierenden und Schuljahr:
-10. Schuljahr
-Fr. 8’000.Gymnasium und Diplommittelschulen (inkl. UnterFr. 11’700.gymnasium)
-Maturitätskurse für Erwachsene
-Fr. 5’500.2
-Lehrerbildungsinstitutionen
-− Vollzeitausbildungen
-Fr. 14’000.− Teilzeitausbildungen je Jahreswochenstunden
-Fr.
-500.Vom BIGA subventionierte Vekehrs- und Handelsmittelschulen, Lehrwerkstätten, Berufsmaturitätsschulen
-3
-(ohne lehrbegleitende Berufsmaturitätsschulen)
-− Vollzeitausbildung
-Fr. 7’500.− berufsbegleitende Berufsmaturitässchulen
-Fr.
-250.Gewerbliche, kaufmännische und hauswirtschaftliche
-Berufsschulen mit begleitendem Unterricht
-Fr. 2’500.− je Jahreswochenstunde
-Fr. 250.Berufsmittelschulen
-− mit Pflichtunterricht
-Fr. 3’500.− ohne Pflichtunterricht
-Fr. 1’000.Kunstgewerbliche Vollzeitschulen
-Fr. 11’700.Fachschulen (Hauswirtschaftl., Technikschulen usw.)
-Fr. 6’000.− je Jahreswochenlektion
-Fr.
-400.Höhere Fachschulen (Konservatorien usw.)
-− Vollzeitschulen, ab 15 Wochenlektionen
-Fr. 8’000.− Teilzeitschulen
-− zwischen 10 und 14 Wochenlektionen
-Fr. 6’000.− je Jahreswochenlektion
-Fr.
-500.− ATIS Luzern
-Fr. 4’500.− Nachdiplomstudien (nur Vollzeitschulen von
-Fr. 8’000.mindestens 1 Jahr Dauer)
-Fachhochschulen
-− Vollzeitschulen, ab 15 Wochenlektionen
-Fr. 8’500.− Teilzeitschulen
-− zwischen 10 und 14 Wochenlektionen
-Fr. 6’500.− je Jahreswochenlektion
-Fr.
-550.Die Beiträge entsprechen einem Teuerungsstand von 133,7 Punkten
-des Landesindexes der Konsumentenpreise, Stand Mai 1992 (Dezember 1982 = 100 Punkte).
-Die Beiträge werden alljährlich dem Landesindex der Konsumentenpreise angepasst. Für die Berechnung massgebend ist der Stand am
-31. Mai des dem Rechnungsjahr vorausgehenden Jahres (Beispiel:
-
 620.211.1
-Der Landesindex vom 31. Mai 1992 ist massgebend für die Festsetzung der Beiträge für das Schuljahr 1993/94).
-5. Verfahren
-5.1
-
-5.2
-
-5.3
-
-5.4
-
-5.5
-
-Bei Ausbildungen der Sekundarstufe II ist derjenige Kanton zahlungspflichtig, in dem die Eltern am Stichdatum ihren zivilrechtlichen
-Wohnsitz haben. Bei Ausbildungen der Tertiärstufe ist für die gesamte
-Ausbildungsdauer derjenige Kanton zahlungspflichtig, in dem der oder
-die Studierende zum Zeitpunkt des Entscheids über die Zulassung zur
+Massgebend für die Festlegung der Beiträge sind die durchschnittlichen NettoAusbildungskosten pro Ausbildungstyp. Die Konferenz der Vereinbarungskantone
+legt für die Anrechnung des Infrastrukturaufwands einen angemessenen Pauschalansatz fest. Aufwand mindernde Faktoren sowie Beiträge Dritter sind abzuziehen.
+3
+Die Kantonsbeiträge werden von der Konferenz der Vereinbarungskantone so
+festgelegt, dass sie 80 bis 90 Prozent der Netto-Ausbildungskosten decken. Die
+Konferenz der Vereinbarungskantone kann in begründeten Fällen, insbesondere
+für Ausbildungsangebote im Gesundheitswesen, von diesem Kostendeckungsgrad
+abweichen.
 4
-Schule den stipendienrechtlichen Wohnsitz hat.
-Die Anmeldung erfolgt an die aufnehmende Schule. Diese stellt die
-Anmeldungen in der Regel gesamthaft vor dem Aufnahmeentscheid
-dem zuständigen Departement des zahlungspflichtigen Kantons zu.
-Den Anmeldungen sind die für die Feststellung des stipendienrechtlichen Wohnsitzes notwendigen Wohnsitzbestätigungen beizulegen. Die
-Kantone können innert 30 Tagen die Zahlungspflicht ablehnen; sie
-teilen dies der aufnehmenden Schule und dem zuständigen Departement des aufnehmenden Kantons mit. Absprachen über einen anderen
-Aufnahmemodus zwischen den Regionskantonen, insbesondere über
+Die Kantonsbeiträge werden jeweils für ein volles Semester geschuldet. Stichtage für die Ermittlung der Lernendenzahlen sind der 15. Mai und der 15. November eines Jahres.
 5
-den Verzicht des Aufnahmeverfahrens, sind möglich.
-Stichdaten für die Ermittlung der Studierendenzahlen sind der 15.
-November und der 15. März. Der Beitrag ist immer für ein volles Semester geschuldet.
-Die Schulortskantone oder die kommunalen oder privaten Schulen
-stellen dem Wohnsitzkanton einmal im Jahr, frühestens ab 15. März,
-Rechnung für die gemäss Abkommen aufgenommenen Studierenden.
-Die Rechnung ist innert 60 Tagen zu begleichen.
-Die IEDSK sorgt durch institutionalisierte regelmässige Kontakte für
-eine koordinierte Anwendung und Weiterentwicklung des Regionalen
-Schulabkommens Innerschweiz.
+Für Ausbildungen der Sekundarstufe II, die dem Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung unterstehen, wird der Kantonsbeitrag für
+ein volles Schuljahr geschuldet. Stichdatum ist der 15. November eines Jahres.
+2
 
-6. Revisionsbestimmungen
-6.1
-6.2
+III. Lernende
+Art. 8
 
-6.3
-6.4
+Behandlung von Lernenden aus Vereinbarungskantonen
 
-Mit Zustimmung der Regionskantone können weitere Kantone dem
-Regionalen Schulabkommen Innerschweiz beitreten.
-Das Abkommen kann mit Zustimmung aller Regionskantone revidiert
-werden. Der Anhang kann einvernehmlich je auf Beginn eines nächsten Jahres revidiert werden; Anträge werden behandelt, soweit sie vor
-Ende des Kalenderjahres beim Sekretariat der IEDK eintreffen.
-Der Austritt ist unter Einhaltung einer dreijährigen Kündigungsfrist
-jeweils auf Beginn eines Schuljahres möglich.
-Studierende, die in eine Schule aufgenommen worden sind, dürfen
-wegen Kündigung der Vereinbarung nicht von der Schule gewiesen
-werden. Der Wohnsitzkanton bleibt zahlungspflichtig bis zum Ab6
-schluss der begonnenen Ausbildung.
+Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den
+Lernenden, deren Schulbesuch dieser Vereinbarung untersteht, die gleiche
+Rechtsstellung wie den eigenen Lernenden.
+Art. 9
 
-SRSZ 31.1.2000
+Behandlung von Lernenden aus Nicht-Vereinbarungskantonen
+
+1
+Lernende aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind,
+haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen werden, wenn die Lernenden aus den Vereinbarungskantonen Aufnahme gefunden haben.
+2
+Lernenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind,
+wird nebst den Studiengebühren, welche die Lernenden aus den Vereinbarungskantonen zu entrichten haben, eine Gebühr auferlegt, welche mindestens der
+Abgeltung nach Artikel 7 entspricht.
+3
+Die Absätze 1 und 2 werden ebenfalls auf Lernende aus Vereinbarungskantonen angewendet, die für den infrage kommenden Ausbildungsgang keine Beiträge leisten.
+
+IV. Vollzug
+Art. 10
+
+Konferenz der Vereinbarungskantone
+
+Die Konferenz der Vereinbarungskantone setzt sich aus je einer Vertretung
+der Kantone zusammen, die der Vereinbarung beigetreten sind.
+1
+
+SRSZ 1.1.2015
 
 3
 
 620.211.1
-7. Schlussbestimmungen
-7.1
+Ihr obliegt
+a) die Festlegung der Beiträge gemäss Art. 7 (Anhang I),
+b) die Aufnahme von Ausbildungen in die Liste der beitragsberechtigten Ausbildungen (Anhang II) und die Zuordnung zu den Beitragskategorien,
+c) der Erlass von Vollzugsvorschriften,
+d) die Bezeichnung der Geschäftsstelle.
+3
+Sie regelt die Stichdaten und Zahlungsfristen unter Berücksichtigung der entsprechenden Regelungen in den gesamtschweizerischen Vereinbarungen.
+2
 
-7.2
+Art. 11
 
-7.3
+Geschäftsstelle
 
-7.4
+Die Konferenz der Vereinbarungskantone bezeichnet die Geschäftsstelle.
+Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:
+a) die regelmässige Überprüfung der Höhe der Kantonsbeiträge,
+b) die Durchführung der nötigen Kostenerhebungen,
+c) die Nachführung der Anhänge I und II,
+d) die Geschäftsführung für die Konferenz der Vereinbarungskantone,
+e) die Regelung von Verfahrensfragen,
+f) die Information der Vereinbarungskantone.
+3
+Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung werden von
+den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen. Sie
+werden ihnen jährlich in Rechnung gestellt.
+1
+2
 
-Verlegen Eltern ihren Wohnsitz in einen anderen Regionskanton, können die Kinder die bisherige Schule weiter besuchen. Dabei hat der
-Kanton des neuen Wohnsitzes den Beitrag auch für den Besuch von
-Schulen der Sekundarstufe II zu übernehmen, die nicht im Anhang
-7
-aufgeführt sind, längstens aber für die Dauer von drei Jahren.
-Das Regionale Schulabkommen Innerschweiz tritt auf den 1. August
-1993 in Kraft, sofern ihm zu diesem Zeitpunkt mindestens drei Regionskantone zugestimmt haben.
-Auf den Zeitpunkt des Inkrafttretens des Regionalen Schulabkommens
-Innerschweiz haben die Regionskantone bilaterale, die gleiche Materie
-regelnde Abkommen oder Verwaltungsvereinbarungen aufzuheben.
-Allfällige Einsitznahmen von IEDK-Vertretern in Aufsichtskommissionen von Abkommensschulen werden ausserhalb dieser Vereinbarung
-geregelt.
+Art. 12
 
-8. Übergangsbestimmungen
-8.1
+Schiedsinstanz
 
-8.2
-8.3
+Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung
+ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein Schiedsgericht eingesetzt.
+2
+Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien
+bestimmt werden. Können sich die Parteien nicht einigen, so wird das Schiedsgericht durch die Konferenz der Vereinbarungskantone bestimmt.
+3
+Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27.
+März 1969 2 finden Anwendung. 3
+4
+Das Schiedsgericht entscheidet endgültig.
+1
+
+V. Übergangs- und Schlussbestimmungen
+Art. 13
+
+Beitritt
+
+Der Beitritt zu dieser Vereinbarung ist der Geschäftsstelle mitzuteilen.
+Mit dem Beitritt verpflichten sich die Kantone, die für den Vollzug der Vereinbarung notwendigen Daten in der vorgeschriebenen Weise zur Verfügung zu
+stellen.
+3
+Mit Zustimmung der Vereinbarungskantone können weitere Kantone dieser
+Vereinbarung beitreten.
+1
+2
+
+4
+
+620.211.1
+Art. 14
+
+Inkrafttreten
+
+Diese Vereinbarung tritt in Kraft, wenn ihr mindestens vier Kantone beigetreten
+sind, frühestens jedoch auf den 1. August 2011. 4
+Art. 15
+
+Aufhebung bisheriger Vereinbarungen und Übergangsregelung
+
+Auf den Zeitpunkt des Inkrafttretens dieser Vereinbarung werden die folgenden
+Vereinbarungen aufgehoben:
+a) das Regionale Schulabkommen Zentralschweiz vom 30. April 1993 5 sowie
+b) die Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe
+des Gesundheitswesens vom 21. September 1998.
+Art. 16
+
+Kündigung
+
+Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils auf
+den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitragsjahren.
+2
+Die Unterstellung einzelner Ausbildungsangebote unter diese Vereinbarung
+sowie die Zahlungsbereitschaft für einzelne Ausbildungsangebote kann unter
+Einhaltung einer Frist von einem Jahr jeweils auf den 31. Juli durch schriftliche
+Erklärung an die Geschäftsstelle gekündigt werden.
+1
+
+Art. 17
+
+Weiterdauer der Verpflichtungen
+
+Kündigt ein Kanton die Vereinbarung, die Unterstellung einzelner Ausbildungsangebote unter die Vereinbarung oder die Zahlungsbereitschaft für einzelne
+Ausbildungsangebote, bleiben die Verpflichtungen aus der Vereinbarung für die
+zum Zeitpunkt der Kündigung in Ausbildung befindlichen Lernenden bis zum
+Abschluss dieser Ausbildung bestehen.
+Art. 18
+
+Revision der Vereinbarung
+
+1
+Die Vereinbarung kann mit Zustimmung aller Vereinbarungskantone revidiert
+werden.
+2
+Der Anhang I kann durch einstimmigen Beschluss der Konferenz der Vereinbarungskantone revidiert werden. Die Höhe der Kantonsbeiträge wird auf Antrag
+eines Vereinbarungskantons im Abstand von mindestens zwei Jahren, erstmals
+frühestens auf den 1. August 2013, überprüft und an die Kostenentwicklung
+angepasst. Massgebend sind die Berechnungsgrundsätze nach Art. 7.
+3
+Der Anhang II wird jährlich nachgeführt. Anträge werden behandelt, wenn sie
+vor dem 31. Dezember eines Jahres für das Folgejahr bei der Geschäftsstelle
+eintreffen.
+
+SRSZ 1.1.2015
+
+5
+
+620.211.1
+Beitritt zur Vereinbarung
+Regierungsrat des Kantons Uri 23. August 2011
+Regierungsrat des Kantons Schwyz 27. September 2011
+Regierungsrat des Kantons Obwalden 29. August 2011
+Landrat des Kantons Nidwalden 23. November 2011
+Regierungsrat des Kantons Luzern 17. Januar 2012
+Regierungsrat des Kantons Zug 13. September 2011
 
 1
 
-Die in Ziffer 4 festgelegten einheitlichen Beiträge werden pro Schüler
-und Jahr für das Schuljahr 1993/94 auf 70 Prozent, für das Schuljahr
-1994/95 auf 85 Prozent reduziert. Der Status quo bisheriger vereinbarter Beiträge darf nicht unterschritten werden. Ab Schuljahr
-1995/96 gelten die Ansätze nach Vereinbarung.
-Vorbehalten bleibt Ziffer 3.2.
-Für Studierende, die am Stichtag 15. März 1996 eine diesem Ab8
-kommen unterstehende Schule der Tertiärstufe besuchen, bleibt bis
-zum Verlassen der Schule derselbe Kanton zahlungspflichtig, der am
-9
-15. März 1996 zahlungspflichtig war.
-
-Abl 1999 1846.
-Fassung gemäss Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
+GS 23-58.
+SR 279.
 3
-Fassung gemäss Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
+Das Konkordat über die Schiedsgerichtsbarkeit wurde mit der Einführung der eidgenössischen
+Zivilprozessordnung per 1. Januar 2011 ausser Kraft gesetzt.
 4
-Fassung gemäss Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
+In Kraft gesetzt von der Bildungsdirektoren-Konferenz Zentralschweiz mit Beschluss vom
+9. März 2012 auf den 1. August 2012.
 5
-Fassung gemäss Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
+GS 21-172 (SRSZ 620.211.1).
+2
+
 6
-Eingefügt durch Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
-7
-Fassung gemäss Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
-8
-Genehmigt am 5. Juli 1993 vom Regierungsrat des Kantons Uri, am 29. Juni 1993 vom Regierungsrat des Kantons Schwyz, am 15. Oktober 1993 vom Kantonsrat des Kantons Obwalden, am
-23. Juni 1993 vom Landrat des Kantons Nidwalden, am 15. Juni 1993 vom Regierungsrat des
-Kantons Luzern und am 13. Juli 1993 vom Regierungsrat des Kantons Zug.
-9
-Eingefügt durch Änderung vom 2. Februar 1996, in Kraft seit dem 1. August 1996.
-2
-
-4
