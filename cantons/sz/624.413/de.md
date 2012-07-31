@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.413"
 title: "Reglement über die Abschlussprüfungen an den Fachmittelschulen"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/85173/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/85174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17276"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Reglement über die Abschlussprüfungen an den Fachmittelschulen
 
 (Vom 11. September 2008)
 
-Der Erziehungsrat des Kantons Schwyz,2
+Der Erziehungsrat des Kantons Schwyz, 2
 gestützt auf §§ 7 und 13 der Verordnung über die Mittelschulen vom 20. Mai
-20093 und in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
+2009 3 und in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
 
 beschliesst:
 
@@ -29,7 +29,7 @@ Anerkennung
 
 Die an den Fachmittelschulen im Kanton Schwyz ausgestellten Abschlusszeugnisse werden von der EDK anerkannt, wenn sie die im Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 festgelegten
 Mindestanforderungen erfüllen.
-§2
+§24
 
 Zweck, Lehrstoff, Prüfungsstoff
 
@@ -44,28 +44,28 @@ Fächer oder Fachbereiche gelten die vom Erziehungsrat im Einvernehmen mit
 den Schulleitungen ausgestellten Lehrpläne. Sie stützen sich auf den Rahmenlehrplan der EDK für Fachmittelschulen sowie auf Rahmenvorgaben der Fachmittelschulrektorenkonferenz der Zentralschweiz.
 3
 Der Prüfungsstoff ist durch die Lehrpläne und die in Abs. 2 erwähnten Rahmenvorgaben bestimmt. Er umfasst in der Regel den Stoff der zweiten und
-dritten Klasse, sowie, insbesondere für den Abschluss der Fach- bzw. Berufsmaturität, Kenntnisse aus der zusätzlichen Allgemeinbildung bzw. aus dem Praktikum.
+dritten Klasse, sowie, insbesondere für den Abschluss der Fachmaturität,
+Kenntnisse aus der zusätzlichen Allgemeinbildung bzw. aus dem Praktikum.
 1
 
 §3
 
 Dauer
 
-1
 Die Ausbildung schliesst an die obligatorische Schulzeit an und dauert bis zum
 Erwerb des Fachmittelschulausweises drei Jahre.
+2
+Die Dauer der zusätzlichen Ausbildung bis zum Erwerb der Fachmaturität ist
+abhängig von den geforderten praktischen oder allgemeinbildnerischen Zusatzleistungen in den entsprechenden Berufsfeldern; sie beträgt jedoch im höchsten
+Fall ein Jahr.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2013
 
 1
 
 624.413
-Die Dauer der zusätzlichen Ausbildung bis zum Erwerb der Fachmaturität ist
-abhängig von den geforderten praktischen oder allgemeinbildnerischen Zusatzleistungen in den entsprechenden Berufsfeldern; sie beträgt jedoch im höchsten
-Fall ein Jahr.
-2
-
-§4
+§45
 
 Berufsfelder / Lernbereiche
 
@@ -75,65 +75,61 @@ Gesundheit
 Soziales
 Gestaltung und Kunst
 2
-Die massgeblichen Fächer der Allgemeinbildung (Grundlagenfächer) sind
-gemäss dem Rahmenlehrplan der EDK in folgende Lernbereiche unterteilt:
-− Sprachen und Kommunikation
-− Mathematik und Naturwissenschaften
-− Sozialwissenschaften
+Die massgeblichen allgemeinbildenden und berufsfeldspezifischen Fächer sind
+gemäss Rahmenlehrplan der EDK in folgende Lernbereiche unterteilt:
+ Sprachen und Kommunikation
+ Mathematik und Naturwissenschaften
+ Sozialwissenschaften
+ Musische Aktivitäten und Sport
 1
 
-−
-−
-−
-−
+
+
+
+
 
 II. Fachmittelschulausweis
-§5
+§56
 
-Promotionsfächer
+Massgebliche Fächer
 
-1
-Für den Abschluss des Fachmittelschulausweises sind die Leistungen in folgenden Fächern oder Fachbereichen massgebend:
-a) Grundlagenfächer
+Für den Fachmittelschulabschluss sind die Leistungen in folgenden Fächern
+massgebend:
+a) Allgemeinbildende Fächer
 1. Deutsch
-2. Französisch oder Italienisch
+2. Französisch / Italienisch
 3. Englisch
 4. Mathematik
-5. Geschichte / Staatskunde
-6. Psychologie
-7. Naturwissenschaften (nur für das Berufsfeld ‚Gestaltung und Kunst’)
-8.
+5. Biologie
+6. Chemie
+7. Physik
+8. Geschichte / Politische Bildung
+9. Geografie
+10. Sport
 b) Berufsfeldspezifische Fächer
 
 Pädagogik
+11. Gestalten
+12. Musik
+13. Psychologie / Pädagogik
 
-Gesundheit / Soziales
-
-7. Naturwissenschaften
-8. Sport
-9. Musik
-10. Gestalten
-
-7.
-8.
-9.
-10.
-
-Gestaltung und Kunst
-
-Naturwissenschaften
-Sport
-Wirtschaft und Recht
-Hauswirtschaft
-
-8. Musik
-9. Bildnerisches Gestalten
-10. Technisches Gestalten
-c) Selbstständige Arbeit
-11. Note der selbstständigen Arbeit gemäss § 7
+Gesundheit
+11. Humanbiologie
+12. Psychologie / Pädagogik
+13. Wirtschaft / Recht
 2
 
 624.413
+
+Soziales
+11. Geschichte / Politische Bildung
+12. Psychologie / Pädagogik
+13. Wirtschaft / Recht
+
+Gestaltung und Kunst
+11. Musik
+12. Bildnerisches Gestalten
+13. Technisches Gestalten
 §6
 
 Zusatzfächer
@@ -145,7 +141,6 @@ und im Abschlusszeugnis aufgeführt.
 
 Selbstständige Arbeit
 
-1
 Im Rahmen einer selbstständigen Arbeit sollen die Schülerinnen und Schüler
 nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus den
 Lernbereichen der Allgemeinbildung oder aus dem berufsfeldbezogenen Bereich
@@ -154,6 +149,7 @@ selbstständig zu lösen und zu präsentieren.
 Das Verfassen der selbstständigen Arbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren Lehrpersonen begleitet. Die Schule erlässt dazu eine Wegleitung.
 3
 Bei der Bewertung der selbstständigen Arbeit werden die erbrachten schriftlichen und mündlichen Leistungen berücksichtigt.
+1
 
 §8
 
@@ -163,21 +159,33 @@ Zur Abschlussprüfung für den Fachmittelschulausweis wird zugelassen:
 a) wer drei Jahreskurse einer anerkannten Fachmittelschule besucht hat.
 Dabei ist wenigstens das letzte Schuljahr an der betreffenden Fachmittelschule zu absolvieren;
 b) wer sich fristgerecht zur Abschlussprüfung angemeldet und die vom Regierungsrat festgesetzte Prüfungstaxe entrichtet hat.
-§9
+§97
 
 Prüfungsfächer
 
-1
-Geprüft wird in folgenden Fächern:
+Geprüft werden folgende Fächer:
 1. Deutsch: schriftlich und mündlich
 2. Englisch: schriftlich und mündlich
 3. Mathematik: schriftlich
 4. Französisch oder Italienisch: schriftlich oder mündlich
-5. Geschichte / Staatskunde: schriftlich oder mündlich
-6. Berufsfeldbezogenes Fach, je nach gewähltem Berufsfeld: Naturwissenschaften oder Bildnerisches Gestalten: schriftlich oder mündlich
-2
+5. Eines der folgenden Fächer: Biologie, Chemie, Physik; schriftlich oder
+mündlich
+6. Ein berufsfeldbezogenes Fach, welches nicht identisch mit den unter Punkt
+1 – 5 aufgeführten Fächern ist: schriftlich oder mündlich.
+
+1
+
+SRSZ 1.2.2013
+
+3
+
+624.413
+Die Schulleitung legt die Prüfungsfächer unter Punkt 5 und 6 zu Beginn des
+dritten Schuljahres fest.
+3
 Die Prüfungsform in den Fächern 4 - 6 gemäss Abs. 1 wird jährlich durch die
-Schule, in Zusammenarbeit mit dem Bildungsdepartement, festgelegt.
+Schule, in Absprache mit dem Bildungsdepartement, festgelegt.
+2
 
 § 10
 
@@ -191,11 +199,6 @@ Die Dauer der mündlichen Prüfung im berufsfeldbezogenen Fach ‚Bildnerisches 
 1
 2
 
-SRSZ 1.2.2010
-
-3
-
-624.413
 § 11
 
 Notenskala
@@ -207,7 +210,6 @@ ungenügende Leistungen.
 
 Ermittlung der Noten für das Abschlusszeugnis
 
-1
 Die Noten für den Fachmittelschulausweis (künftig Schlussnoten genannt)
 werden ermittelt:
 a) in Fächern mit schriftlicher und mündlicher Prüfung aus der Prüfungsnote
@@ -224,6 +226,7 @@ Seite der Prüfungsnote, bei Fächern mit ausschliesslich Prüfungsnoten (gemäs
 Abs. 1 Bst. d) nach der Seite der schriftlichen Prüfungsnote vorzunehmen.
 3
 Ist auch die Prüfungsnote eine Viertelnote, so wird die Schlussnote auf die nächste halbe oder ganze Zahl aufgerundet.
+1
 
 § 13
 
@@ -231,9 +234,16 @@ Bestehensnormen
 
 Der Fachmittelschulausweis wird erteilt, wenn unter den Noten der Promotionsfächer gemäss § 5 gleichzeitig
 a) der Durchschnitt aus allen Fachnoten mindestens 4.0 erreicht;
-b) höchstens drei Fachnoten ungenügend sind;
-c) die Summe aller Notenabweichungen von 4.0 nach unten nicht mehr als
+4
+
+624.413
+b)
+c)
+
+höchstens drei Fachnoten ungenügend sind;
+die Summe aller Notenabweichungen von 4.0 nach unten nicht mehr als
 2.0 Punkte beträgt.
+
 § 14
 
 Fachmittelschulausweis
@@ -246,68 +256,66 @@ d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
 f) das Thema und die Bewertung der selbstständigen Arbeit;
 g) die Bestätigung und Bewertung der Zusatzfächer gemäss § 6;
-4
-
-624.413
-h)
-
-die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
+h) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
 sowie der Ort und das Datum.
 
 III. Fachmaturität
-§ 15
+§ 15 8
 
-Zusätzliche Leistungen für den Abschluss der Fach- bzw. Berufsmaturität
+Zusätzliche Leistungen für den Abschluss der Fachmaturität
 
-Für den Abschluss der Fach- bzw. Berufsmaturität sind neben dem Fachmittelschulausweis folgende zusätzlichen Leistungen zu erbringen:
+1
+Für den Abschluss der Fachmaturität sind neben dem Fachmittelschulausweis
+folgende zusätzlichen Leistungen zu erbringen:
 − ausgewiesene Praktika im gewählten Berufsfeld oder praktische individuelle
 Leistungen oder eine ergänzende Allgemeinbildung für den Zugang zu einer
-Pädagogischen Hochschule;
-− eine Fach- bzw. Berufsmaturitäts-Arbeit im gewählten Berufsfeld.
+Pädagogischen Hochschule, und
+− eine Fachmaturitätsarbeit im gewählten Berufsfeld.
 2
 Für die detaillierte Ausgestaltung dieser Zusatzleistungen gilt Art. 17 des EDKReglements über die Anerkennung der Abschlüsse von Fachmittelschulen.
+
+§ 16 9
+
+Fachmaturitätsarbeit
+
 1
-
-§ 16
-
-Fach- bzw. Berufsmaturitätsarbeit
-
-Die Fach- bzw. Berufsmaturitätsarbeit wird im gewählten Berufsfeld verfasst, in
-Form eines Praktikumsberichts mit Evaluation oder in Form einer spezifischen
-Arbeit aus dem Bereich der praktischen Leistungen oder der Allgemeinbildung.
+Die Fachmaturitätsarbeit wird im gewählten Berufsfeld verfasst, in Form eines
+Praktikumsberichts mit Evaluation oder in Form einer spezifischen Arbeit aus
+dem Bereich der praktischen Leistungen oder der Allgemeinbildung.
 2
 Die Bewertung der Arbeit wird als schriftliche Teilnote, die Bewertung der
 Präsentation dieser Arbeit als mündliche Teilnote für die Prüfungsnote gewertet.
 3
 Die Arbeit muss spätestens einen Monat vor dem Termin der mündlichen Präsentation eingereicht werden.
 4
-Die Dauer der mündlichen Präsentation beträgt 30 Minuten.
+Die Arbeit wird mit halben und ganzen Noten bewertet. Ein genügend bewerteter schriftlicher Teil ist Voraussetzung für die Zulassung zur mündlichen Präsentation.
 5
-Die Schule erlässt für die Abfassung der Fach- bzw. Berufsmaturitätsarbeit
-eine Wegleitung.
-1
+Die Dauer der mündlichen Präsentation beträgt 30 Minuten.
+6
+Die Schule erlässt für die Abfassung der Fachmaturitätsarbeit eine Wegleitung.
 
-§ 17
-
-Fach- bzw. Berufsmaturitätszeugnis
-
-Das Fach- bzw. Berufsmaturitätszeugnis enthält:
-a) die Bezeichnung der Schule und des Sitzkantons der Schule;
-b) die persönlichen Angaben der Absolventin oder des Absolventen;
-c) den Vermerk gesamtschweizerisch anerkanntes Fach- bzw. Berufsmaturitätszeugnis;
-d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
-f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
-g) die Bestätigung und Beurteilung der praktischen Leistungen bzw. der zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
-h) das Thema und die Beurteilung der Fach- bzw. Berufsmaturitätsarbeit;
-i)
-die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
-sowie der Ort und das Datum.
-SRSZ 1.2.2010
+SRSZ 1.2.2013
 
 5
 
 624.413
+§ 17 10
+
+Fachmaturitätszeugnis
+
+Das Fach- bzw. Berufsmaturitätszeugnis enthält:
+a) die Bezeichnung der Schule und des Sitzkantons der Schule;
+b) die persönlichen Angaben der Absolventin oder des Absolventen;
+c) den Vermerk gesamtschweizerisch anerkanntes Fachmaturitätszeugnis;
+d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
+f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
+g) die Bestätigung und Beurteilung der praktischen Leistungen bzw. der zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
+h) das Thema und die Beurteilung der Fachmaturitätsarbeit;
+i)
+die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
+sowie der Ort und das Datum.
+
 IV. Fachmaturität Pädagogik
 § 18
 
@@ -337,22 +345,22 @@ Massgebende Fächer
 Für den Erwerb der Fachmaturität Pädagogik sind die Leistungen in folgenden
 Fächern oder Fachbereichen massgebend:
 a) Fächer
-− Deutsch
-− Französisch oder Englisch
-− Mathematik
-− Naturwissenschaften (Biologie, Chemie, Physik)
-− Geistes- und Sozialwissenschaften (Geschichte, Geografie)
+ Deutsch
+ Französisch oder Englisch
+ Mathematik
+ Naturwissenschaften (Biologie, Chemie, Physik)
+ Geistes- und Sozialwissenschaften (Geschichte, Geografie)
 b) Fachmaturitätsarbeit
-§ 21
+6
+
+624.413
+§ 21 11
 
 Fachmaturitätsarbeit
 
 Die Fachmaturitätsarbeit wird im Berufsfeld Pädagogik verfasst.
-Die Arbeit muss spätestens einen Monat vor dem Termin der mündlichen Präsentation eingereicht werden.
-3
-Die Arbeit wird mit halben und ganzen Noten bewertet. Ein genügend bewerteter schriftlicher Teil ist Voraussetzung für die Zulassung zur mündlichen Präsentation.
-4
 Die mündliche Präsentation dauert 30 Minuten und zählt zu ¼ der Gesamtnote.
+
 1
 2
 
@@ -362,9 +370,6 @@ Zulassung zur Fachmaturitätsprüfung
 
 Zur Fachmaturitätsprüfung wird zugelassen, wer den einsemestrigen Fachmaturitätslehrgang absolviert und die Fachmaturitätsarbeit mindestens mit der Note 4
 abgeschlossen hat.
-6
-
-624.413
 § 23
 
 Prüfungsfächer
@@ -385,7 +390,6 @@ Die Prüfungen werden mit halben und ganzen Noten bewertet.
 
 *) Für die Berechnung der Prüfungsnoten sind die Umrechnungstabellen der
 Eidgenössischen Berufsmaturitätskommission (Aide Mémoire IV) massgebend.
-
 § 24
 
 Bestehensnormen
@@ -397,80 +401,191 @@ muss mindesten 4.0 betragen;
 b) es sind höchstens zwei Abschlussnoten ungenügend;
 c) die Summe der Notenabweichung von 4.0 nach unten beträgt nicht mehr
 als 1.0 Punkt.
-
 § 25
 
 Wiederholung der Fachmaturitätsprüfung
 
-1
 Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen worden ist,
 kann sie einmal an der nächsten Prüfungssession wiederholen. In Ausnahmefällen kann die Wiederholung an einer anderen Fachmittelschule der Zentralschweiz absolviert werden.
-2
+
+1
+
+SRSZ 1.2.2013
+
+7
+
+624.413
 In diesem Fall legt die Kandidatin oder der Kandidat die Prüfung in den Fächern mit ungenügenden Noten ab. Die Note der Fachmaturitätsarbeit wird
 übernommen.
+
+2
 
 § 26
 
 Expertenwesen
 
+1
 Die schriftlichen Prüfungen werden durch eine zentralschweizerische Fachmaturitätsbegutachterkommission validiert.
 2
 Für die Kontrolle und Überprüfung der Prüfungsarbeiten werden die Mitglieder
 der Maturitätskommission beigezogen.
 3
 Für die mündlichen Abschlussprüfungen werden Dozierende von Pädagogischen Hochschulen beigezogen.
+
+V. Fachmaturitäten Gesundheit / Soziale Arbeit 12
+§ 27 13
+
+Grundsatz
+
+Die Fachmaturitäten Gesundheit und Soziale Arbeit schaffen die Voraussetzungen für Studien an Fachhochschulen, namentlich für Studiengänge in den Bereichen Gesundheitswesen und Soziale Arbeit.
+2
+Zum Lehrgang wird zugelassen, wer einen Fachmittelschulausweis im entsprechenden Berufsfeld vorweist.
 1
 
-SRSZ 1.2.2010
+§ 28 14
 
-7
+Inhalt
+
+Die Ausbildung zum Erwerb der Fachmaturität Gesundheit oder Soziale Arbeit
+umfasst einen begleiteten, strukturierten und ausgewerteten Einsatz in einer
+Institution des gewählten Berufsfelds.
+2
+Hinsichtlich Dauer des Einsatzes gelten die Richtlinien der EDK für den Vollzug des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen vom 22. Januar 2004.
+3
+Der Einsatz wird von der Fachmittelschule unter Beizug des Praktikumsbetriebs
+bewertet.
+1
+
+§ 29 15
+
+Fachmaturitätsarbeit
+
+Die Arbeit befasst sich mit einem Thema aus dem Bereich der praktischen
+Leistungen.
+2
+Die Note der Fachmaturitätsarbeit und die mündliche Präsentation zählen zu je
+50%.
+1
+
+§ 30 16
+
+Bestehensnormen
+
+Die Fachmaturität wird erteilt, wenn die beiden Bedingungen erfüllt sind:
+a) Das Praktikum an einer berufsfeldspezifischen Institution ist mit dem Prädikat "erfüllt" abgeschlossen, und
+b) die Fachmaturitätsarbeit ist mindestens mit der Gesamtnote 4.0 bewertet.
+
+1
+
+8
 
 624.413
-V. Schlussbestimmungen
-§ 27
+§ 31 17
+
+Wiederholung der Fachmaturität
+
+Wer den Fachmaturitätsabschluss nicht bestanden hat, kann ihn einmal wiederholen. Es werden diejenigen Teile wiederholt, in denen nach § 30 eine ungenügende Leistung erzielt worden ist.
+§ 32 18
+
+Expertenwesen
+
+Als Experten werden vom Erziehungsrat gewählte Mitglieder der Maturitätskommission beigezogen. Sie wohnen der Präsentation der Fachmaturitätsarbeiten bei
+und sorgen für deren ordnungsgemässen Ablauf.
+VI. Schlussbestimmungen 19
+§ 33 20
 
 Ergänzendes Recht
 
-1
 Für die Abschlussprüfungen an den Fachmittelschulen finden im Übrigen die
 Bestimmungen des Reglements über die Maturitätsprüfungen sinngemäss Anwendung.
 2
 Für die Fachmaturität Pädagogik gelten ergänzend die Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik der EDK vom 30. April
 2007.
+1
 
-§ 28
+§ 34 21
 
 Rechtsmittel
 
 Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden
-vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege4 beurteilt.
-§ 29
+vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege 22 beurteilt.
+§ 35 23
 
 Inkrafttreten
 
-Das Reglement tritt auf den 1. Oktober 20085 in Kraft und findet erstmals
+Das Reglement tritt auf den 1. Oktober 2008 24 in Kraft und findet erstmals
 Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
 2
 Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den
-Fachmittelschulen vom 16. September 20046 aufgehoben.
+Fachmittelschulen vom 16. September 2004 25 aufgehoben.
 3
 Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
 
+Übergangsbestimmung zur Änderung vom 23. Februar 2012 26
+Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die
+vor dem Schuljahr 2012/2013 in die Fachmittelschule eingetreten sind, keine
+Anwendung. Für diese Schülerinnen und Schüler gelten bezüglich der Fachmaturitäten Gesundheit und Soziale Arbeit die vom Erziehungsrat genehmigten
+Rahmenvorgaben der Schule.
+SRSZ 1.2.2013
+
+9
+
+624.413
 1
-GS 22-32 mit Änderung vom 11. September 2009 (Änderung erziehungsrätliche Weisungen,
-GS 22-75e).
+GS 22-32 mit Änderungen vom 11. September 2009 (Änderung erziehungsrätliche Weisungen,
+GS 22-75e) und vom 23. Februar 2012 (GS 23- 27).
 2
 Ingress in der Fassung vom 11. September 2009.
 3
 SRSZ 623.110.
 4
-SRSZ 234.110.
+Abs. 3 in der Fassung vom 23. Februar 2012.
 5
-Abl 2008 2140. Inkrafttreten der Änderung vom 11. September 2009 am 1. Oktober 2009
-(Abl 2009 2200).
+Abs. 2 in der Fassung vom 23. Februar 2012.
 6
-GS 20-586.
-
+Fassung vom 23. Februar 2012.
+7
+Fassung vom 23. Februar 2012.
 8
+Fassung vom 23. Februar 2012.
+9
+Fassung vom 23. Februar 2012.
+10
+Überschrift, Bst. c und h in der Fassung vom 23. Februar 2012.
+11
+Abs. 2 und 3 aufgehoben am 23. Februar 2012; bisheriger Abs. 4. wird zu Abs. 2.
+12
+Neu eingefügt am 23. Februar 2012.
+13
+Fassung vom 23. Februar 2012.
+14
+Fassung vom 23. Februar 2012.
+15
+Fassung vom 23. Februar 2012.
+16
+Neu eingefügt am 23. Februar 2012.
+17
+Neu eingefügt am 23. Februar 2012.
+18
+Neu eingefügt am 23. Februar 2012.
+19
+Fassung vom 23. Februar 2012.
+20
+Bisheriger § 27 wird in der Fassung vom 23. Februar 2012 zu § 33.
+21
+Bisheriger § 28 wird in der Fassung vom 23. Februar 2012 zu § 34.
+22
+SRSZ 234.110.
+23
+Bisheriger § 29 wird in der Fassung vom 23. Februar 2012 zu § 35.
+24
+Abl 2008 2140. Inkrafttreten der Änderungen: vom 11. September 2009 am 1. Oktober 2009
+(Abl 2009 2200) und vom 23. Februar 2012 am 1. August 2012 (Abl 2012 779).
+25
+GS 20-586.
+26
+Neu eingefügt am 23. Februar 2012.
+
+10
