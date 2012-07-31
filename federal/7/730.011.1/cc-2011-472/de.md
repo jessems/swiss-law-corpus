@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/472"
 title: "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)"
 short: "VEE-PW"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/472/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-472-20110801-de-pdf-a.pdf"
+version: "2012-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/472/20120801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-472-20120801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von neuen Personenwagen
 730.011.1
 
 (VEE-PW)
-vom 5. Juli 2011 (Stand am 1. August 2011)
+vom 5. Juli 2011 (Stand am 1. August 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -52,14 +52,14 @@ e.
 
 bei ausschliesslich elektrisch angetriebenen Personenwagen: Energieverbrauch in kWh/100 km × 0,11 l/kWh.
 
-Art. 2
+Art. 23
 
 CO2-Emissionen bei Elektrofahrzeugen
 
 Bei elektrisch angetriebenen Personenwagen, deren Batterien über das Stromnetz
 aufgeladen werden können, berechnen sich die CO2-Emissionen aufgrund der
 Stromproduktion für den in der Typengenehmigung ausgewiesenen elektrischen
-Energieverbrauch wie folgt: Energieverbrauch in kWh/km × 127 g CO2/kWh.
+Energieverbrauch wie folgt: Energieverbrauch in kWh/km × 111 g CO2/kWh.
 
 AS 2011 3499
 1
@@ -67,6 +67,9 @@ SR 730.01
 2
 Berechnungsgrundlagen gemäss Angaben der Eidg. Materialprüfungsanstalt für das
 Bundesamt für Energie 2010.
+3
+Fassung gemäss Ziff. I der V des UVEK vom 3. Juli 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 4055).
 
 1
 
@@ -87,40 +90,42 @@ Erdgas beträgt 10 Prozent.
 
 nicht klimarelevante Anteil der CO2-Emissionen für Personenwagen, die
 ausschliesslich mit dem Treibstoffgemisch E85 betrieben werden, beträgt 78 Prozent.
-Art. 4
+Art. 44
 
 Vergleichswert
 
 Der Durchschnittswert der CO2-Emissionen aller immatrikulierten Neuwagen nach
-Anhang 3.6 Ziffer 2.6.1 EnV (Vergleichswert) beträgt für das Jahr 2012 159 g/km.
-Art. 5
+Anhang 3.6 Ziffer 2.6.1 EnV (Vergleichswert) beträgt für das Jahr 2013 153 g/km.
+Art. 55
 
-Mittelwerte und Standardabweichungen des
-absoluten Energieverbrauchs und der relativen Energieeffizienz
+Mittelwerte und Standardabweichungen des absoluten
+Energieverbrauchs und der relativen Energieeffizienz
 
-1 Der Mittelwert (Ē) des absoluten Energieverbrauchs für das Jahr 2012 beträgt
+1 Der Mittelwert (Ē) des absoluten Energieverbrauchs für das Jahr 2013 beträgt
 
-7.168428803.
-2 Die Standardabweichung (σE) des absoluten Energieverbrauchs für das Jahr 2012
+6.941330735.
+2 Die Standardabweichung (σE) des absoluten Energieverbrauchs für das Jahr 2013
 
-beträgt 2.124141423.
+beträgt 2.073336825.
 
 3 Der
 
 Mittelwert (EE
-¯¯ ) der relativen Energieeffizienz für das Jahr 2012 beträgt
-0.004395196.
+¯¯ ) der relativen Energieeffizienz für das Jahr 2013 beträgt
+0.004120883.
 
-4 Die Standardabweichung (σEE) der relativen Energieeffizienz für das Jahr 2012
+4 Die Standardabweichung (σEE) der relativen Energieeffizienz für das Jahr 2013
 
-beträgt 0.001035016.
+beträgt 0.000980469.
 Art. 6
 
-Berechnung der Primärenergie-Benzinäquivalente3
+Berechnung der Primärenergie-Benzinäquivalente6
 
 Die Primärenergie-Benzinäquivalente berechnen sich wie folgt:
 
-3
+4
+5
+6
 
 2
 
@@ -143,23 +148,27 @@ d.
 bei Personenwagen, die mit dem Treibstoffgemisch E85 betrieben werden:
 Energieverbrauch (Treibstoffgemisch E85) in l/100 km × 1,71.
 
+Fassung gemäss Ziff. I der V des UVEK vom 3. Juli 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 4055).
+Fassung gemäss Ziff. I der V des UVEK vom 3. Juli 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 4055).
+Berechnungsgrundlagen gemäss der Ecoinvent-Datenbank (Datenbestand v2.2, 2010);
+www.ecoinvent.ch
+
+Angaben auf der Energieetikette von neuen Personenwagen
+
 e.
+
+730.011.1
 
 bei Personenwagen die mit Strom betrieben werden: Energieverbrauch in
 kWh/100 km × 0,24 l/kWh.
 
-Berechnungsgrundlagen gemäss der Ecoinvent-Datenbank (Datenbestand v2.2, 2010);
-www.ecoinvent.ch.
-
-Angaben auf der Energieetikette von neuen Personenwagen
-
-Art. 7
-
-730.011.1
+Art. 77
 
 Einteilung in die Energieeffizienz-Kategorien
 
-Für das Jahr 2012 sind die Energieeffizienz-Kategorien A–G wie folgt festgelegt:
+Für das Jahr 2013 sind die Energieeffizienz-Kategorien A–G wie folgt festgelegt:
 Energieeffizienz-Kategorie
 
 Bewertungszahl
@@ -172,40 +181,48 @@ E
 F
 G
 
-≤ 413.07
-> 413.07 bis ≤ 445.88
-> 445.88 bis ≤ 474.84
-> 474.84 bis ≤ 499.67
-> 499.67 bis ≤ 525.92
-> 525.92 bis ≤ 570.87
-> 570.87
+≤ 412.71
+> 412.71 bis ≤ 443.70
+> 443.70 bis ≤ 471.79
+> 471.79 bis ≤ 500.65
+> 500.65 bis ≤ 529.03
+> 529.03 bis ≤ 577.35
+> 577.35
 
 Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. September 20044 über Angaben auf der Energieetikette von
+Die Verordnung vom 8. September 20048 über Angaben auf der Energieetikette von
 neuen Personenwagen wird aufgehoben.
-Art. 9
+Art. 99
+Art. 9a10
 
-Übergangsbestimmung
+Übergangsbestimmung zur Änderung vom 3. Juli 2012
 
-Für Energieetiketten gemäss dem Anhang 3.6 der EnV in der Fassung der Verordnung vom 9. Juni 20065 gelten bis zum 31. Dezember 2011 die Bestimmungen der
-Verordnung vom 8. September 20046 über Angaben auf der Energieetikette von
-neuen Personenwagen.
+Energieetiketten, deren Angaben den Artikeln 2, 4, 5 und 7 in der Fassung vom
+5. Juli 201111 entsprechen, dürfen noch bis zum 31. Dezember 2012 verwendet
+werden.
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2011 in Kraft.
 
-4
-5
-6
+7
+8
+9
+10
+11
 
+Fassung gemäss Ziff. I der V des UVEK vom 3. Juli 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 4055).
 [AS 2004 4269, 2008 1721, 2010 585]
-AS 2006 2411
-[AS 2004 4269, 2008 1721, 2010 585]
+Aufgehoben durch Ziff. I der V des UVEK vom 3. Juli 2012, mit Wirkung seit
+1. Aug. 2012 (AS 2012 4055).
+Eingefügt durch Ziff. I der V des UVEK vom 3. Juli 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 4055).
+AS 2011 3499
 
 3
 
