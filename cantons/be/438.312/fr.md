@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/113190/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/113194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 5 avril 2006
 
 Ordonnance
-sur l’octroi de subsides de formation (OSF)
+sur l'octroi de subsides de formation (OSF)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 24 de la loi du 18 novembre 2004 sur l’octroi de subsides de formation (LSF) [RSB 438.31],
-sur proposition de la Direction de l’instruction publique,
+vu l'article 24 de la loi du 18 novembre 2004 sur l'octroi de subsides de formation (LSF) [RSB 438.31],
+sur proposition de la Direction de l'instruction publique,
 arrête:
-1. Formations reconnues selon l’article 7 LSF
+1. Formations reconnues selon l'article 7 LSF
 Art. 1
 Formation préparatoire
 1 On entend par formation préparatoire la fréquentation
@@ -67,7 +67,7 @@ Reconversion
 On entend par reconversion toute formation rendue nécessaire par des raisons de santé ou par des
 changements structurels intervenant sur le marché du travail et qui n’est pas financée par des prestations
 de l’assurance sociale ou d’autres tiers.
-2. Critères de reconnaissance des titres de fin d’études et des établissements de formation
+2. Critères de reconnaissance des titres de fin d'études et des établissements de formation
 
 Art. 6
 Critères de reconnaissance
@@ -78,7 +78,7 @@ bourses du canton siège de l’établissement en question le reconnaît.
 
 un établissement de formation certifié officiellement et que la formation théorique totalise au moins 1000
 leçons.
-3. Modalités d’octroi des subsides de formation
+3. Modalités d'octroi des subsides de formation
 Art. 7
 Prêt
 1 Des prêts peuvent être octroyés en particulier
@@ -112,7 +112,7 @@ intervenu pour des raisons de santé qu’il convient de justifier par une exper
 conformément à l’article 1, alinéa 1, lettre a, le montant des bourses est limité à 3000 francs par an.
 [Introduit le 14. 5. 2008]
 
-4. Conditions d’octroi des prêts
+4. Conditions d'octroi des prêts
 Art. 9
 Majorité
 Les prêts ne sont accordés qu’aux personnes majeures.
@@ -152,7 +152,7 @@ janvier de l’année suivant l’abandon.
 contrat conclu pour l’administration des prêts au 31 décembre et au 30 juin pour le semestre suivant. Il est
 fixé à partir du taux d’intérêt moyen des hypothèques pour les bâtiments d’habitation publié à la fin du
 mois précédant la date de référence considérée.
-5. Calcul des subsides et valeurs reconnues pour les frais de formation et d’entretien
+5. Calcul des subsides et valeurs reconnues pour les frais de formation et d'entretien
 5.1. Principe
 Art. 13
 Le calcul du découvert est établi à partir du budget de la famille et du budget personnel (budget de la
@@ -498,70 +498,70 @@ le président: Annoni
 le chancelier: Nuspliger
 Annexe
 Frais maximaux reconnus donnant droit à une bourse:
-1. Forfait pour l’entretien (budget de la famille et budget personnel des personnes en formation gérant un
-ménage individuel)
+1. Forfait pour l'entretien (budget de la famille et budget personnel des personnes en formation gérant un
+ménage individuel) [Teneur du 13. 6. 2012]
 Taille du ménage
 
 par année
 
 1 personne
 
-CHF 11 520.–
+CHF 11 724.–
 
 2 personnes
 
-CHF 17 628.–
+CHF 17 940.–
 
 3 personnes
 
-CHF 21 432.–
+CHF 21 816.–
 
 4 personnes
 
-CHF 24 648.–
+CHF 25 080.–
 
 5 personnes
 
-CHF 27 876.–
+CHF 28 368.–
 
 6 personnes
 
-CHF 31 104.–
+CHF 31 656.–
 
 7 personnes
 
-CHF 34 332.–
+CHF 34 944.–
 
-par personne supplémentaire
+Par personne supplémentaire
 
-CHF 3 228.–
+CHF 3 288.–
 
-2. Frais de logement (budget de la famille)
+2. Frais de logement (budget de la famille) [Teneur du 13. 6. 2012]
 Taille du ménage
 
 par année
 
 1 personne (2 pièces)
 
-CHF 10 956.–
+CHF 13 536.–
 
 2 personnes (3 pièces)
 
-CHF 13 092.–
+CHF 16 260.–
 
 3 personnes (3 pièces)
 
-CHF 13 092.–
+CHF 16 260.–
 
 4 personnes (4 pièces)
 
-CHF 16 416.–
+CHF 19 932.–
 
 5 personnes et plus (5 pièces)
 
-CHF 21 144.–
+CHF 25 260.–
 
-3. Supplément d’intégration (budget de la famille) [Teneur du 14. 5. 2008]
+3. Supplément d'intégration (budget de la famille) [Teneur du 14. 5. 2008]
 Par personne en formation et par année
 
 CHF 2 400.–
@@ -579,52 +579,52 @@ Degré tertiaire
 
 CHF 3 000.–
 
-5. Frais de repas pris à l’extérieur (budget personnel)
+5. Frais de repas pris à l'extérieur (budget personnel)
 Tarif par repas
 
 CHF 7.–
 
-6. Frais de logement (budget personnel des personnes en formation gérant un ménage individuel)
+6. Frais de logement (budget personnel des personnes en formation gérant un ménage individuel) [Teneur
+du 13. 6. 2012]
+
 Taille du ménage
 
 par année
 
-1 personne (1 pièces)
+1 personne (1 pièce)
 
-CHF 8 076.–
+CHF 10 009.–
 
 2 personnes (2 pièces)
 
-CHF 10 956.–
+CHF 13 536.–
 
-3 personnes (3 pièces) [Teneur du 6. 9. 2006]
+3 personnes (3 pièces)
 
-CHF 13 092.–
+CHF 16 260.–
 
-4 personnes (4 pièces) [Teneur du 6. 9. 2006]
+4 personnes (4 pièces)
 
-CHF 16 416.–
+CHF 19 932.–
 
-5 personnes et plus (5 pièces) [Teneur du 6. 9.
+5 personnes et plus (5 pièces)
 
-CHF 21 144.–
+CHF 25 260.–
 
-2006]
-
-7. Frais médicaux de base (budget de la famille et budget personnel)
+7. Frais médicaux de base (budget de la famille et budget personnel) [Teneur du 13. 6. 2012]
 
 par année
 Adultes (à partir de 26 ans)
 
-CHF 3 800.–
+CHF 5 400.–
 
 Jeunes adultes (19–25 ans)
 
-CHF 2 600.–
+CHF 4 600.–
 
 Enfants (0–18 ans)
 
-CHF 1 100.–
+CHF 1 400.–
 
 8. Franchise sur les revenus (budget de la famille) [Introduit le 14. 5. 2008]
 Par famille et par année
@@ -638,7 +638,7 @@ indépendante
 
 CHF 30 000.–
 
-10. Franchise sur le revenu provenant d’une activité lucrative (budget personnel) [Introduit le 14. 5. 2008]
+10. Franchise sur le revenu provenant d'une activité lucrative (budget personnel) [Introduit le 14. 5. 2008]
 Pour les étudiants et étudiantes du degré tertiaire, CHF 4 800.–
 par année
 Appendice
@@ -651,3 +651,5 @@ ROB 06–86; en vigueur dès le 25. 9. 2006
 ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 14.5.2008 O
 ROB 08–61; en vigueur dès le 1. 8. 2008
+13.6.2012 O
+ROB 12–51; en vigueur dès le 1. 8. 2012

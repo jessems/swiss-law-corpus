@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/113190/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/113194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -478,67 +478,67 @@ Der Staatsschreiber: Nuspliger
 Anhang 1
 Anerkannte stipendienberechtigte Höchstwerte
 1. Grundbedarf für den Lebensunterhalt (Familienbudget und persönliches Budget von Auszubildenden mit
-eigenem Haushalt)
-Haushaltsgrösse
+eigenem Haushalt) [Fassung vom 13. 6. 2012]
+Haushaltgrösse
 
 pro Jahr
 
 1 Person
 
-Fr. 11 520.–
+Fr. 11 724.–
 
 2 Personen
 
-Fr. 17 628.–
+Fr. 17 940.–
 
 3 Personen
 
-Fr. 21 432.–
+Fr. 21 816.–
 
 4 Personen
 
-Fr. 24 648.–
+Fr. 25 080.–
 
 5 Personen
 
-Fr. 27 876.–
+Fr. 28 368.–
 
 6 Personen
 
-Fr. 31 104.–
+Fr. 31 656.–
 
 7 Personen
 
-Fr. 34 332.–
+Fr. 34 944.–
 
-pro weitere Person
+Pro weitere Person
 
-Fr. 3 228.–
+Fr. 3 288.–
 
-2. Wohnkosten (Familienbudget)
-Haushaltsgrösse
+2. Wohnkosten (Familienbudget) [Fassung vom 13. 6. 2012]
+Haushaltgrösse
 
 pro Jahr
 
 1 Person (2 Zimmer)
 
-Fr. 10 956.–
+Fr. 13 536.–
 
 2 Personen (3 Zimmer)
 
-Fr. 13 092.–
+Fr. 16 260.–
 
 3 Personen (3 Zimmer)
 
-Fr. 13 092.–
+Fr. 16 260.–
 
 4 Personen (4 Zimmer)
 
-Fr. 16 416.–
+Fr. 19 932.–
 
 5 Personen und mehr (5 Zimmer)
 
-Fr. 21 144.–
+Fr. 25 260.–
 
 3. Integrationszulage (Familienbudget)
 Pro Person in Ausbildung und pro Jahr
@@ -563,44 +563,45 @@ Ansatz pro Mahlzeit
 
 Fr. 7.–
 
-6. Wohnkosten (persönliches Budget von Auszubildenden mit eigenem Haushalt)
-Haushaltsgrösse
+6. Wohnkosten (persönliches Budget von Auszubildenden mit eigenem Haushalt) [Fassung vom 13. 6.
+2012]
+
+Haushaltgrösse
 
 pro Jahr
 
 1 Person (1 Zimmer)
 
-Fr. 8 076.–
+Fr. 10 009.–
 
 2 Personen (2 Zimmer)
 
-Fr. 10 956.–
+Fr. 13 536.–
 
 3 Personen (3 Zimmer)
 
-Fr. 13 092.–
+Fr. 16 260.–
 
 4 Personen (4 Zimmer)
 
-Fr. 16 416.–
+Fr. 19 932.–
 
 5 Personen und mehr (5 Zimmer)
 
-Fr. 21 144.–
+Fr. 25 260.–
 
-7. Medizinische Grundversorgung (Familienbudget und persönliches Budget)
-pro Jahr
+7. Medizinische Grundversorgung (Familienbudget und persönliches Budget) [Fassung vom 13. 6. 2012]
 Erwachsene (ab 26 Jahren)
 
-Fr. 3 800.–
+Fr. 5 400.–
 
 Junge Erwachsene (19–25 Jahre)
 
-Fr. 2 600.–
+Fr. 4 600.–
 
 Kinder (0–18 Jahre)
 
-Fr. 1 100.–
+Fr. 1 400.–
 
 8. Einkommensfreibetrag (Familienbudget) [Eingefügt am 14. 5. 2008]
 Pro Familie und pro Jahr
@@ -626,3 +627,5 @@ BAG 06–44, in Kraft am 1. 8. 2006
 Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
 14.5.2008 V
 BAG 08–61, in Kraft am 1. 8. 2008
+13.6.2012 V
+BAG 12–51, in Kraft am 1. 8. 2012
