@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "405.3"
-title: "Gesetz über die Besoldung des Lehrpersonals der Primar- , Orientierungs- und Mittelschulen"
+title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/94884/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/94886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -13,878 +13,852 @@ format: "pdf"
 -1-
 
 Loi
-concernant le traitement du personnel enseignant
-des écoles primaires, du cycle d'orientation et des
-écoles secondaires du deuxième degré
-du 12 novembre 1982
+sur le traitement du personnel de la scolarité
+obligatoire et de l'enseignement secondaire du
+deuxième degré général et professionnel
+du 14 septembre 2011
 Le Grand Conseil du canton du Valais
-vu l'article 13 de la Constitution cantonale;
-vu les articles 91, 93 et 94 de la loi du 4 juillet 1962 sur l'instruction publique;
-sur la proposition du Conseil d'Etat,
+vu les articles 31 alinéa 1 chiffre 1 et 42 alinéa 1 de la Constitution cantonale;
+vu la loi fixant le traitement des fonctionnaires et employés de l’Etat du Valais
+du 12 novembre 1982;
+sur la proposition du Conseil d’Etat,
 ordonne:
 
-1. Dispositions générales
-Article premier
-Obligations du personnel Activités accessoires
+Chapitre 1: Dispositions générales
+Section 1:
+
+Personnel
+
+Art. 1
+Champ d’application
+La présente loi régit, sous réserve de dispositions spéciales, le traitement du
+personnel de la scolarité obligatoire et du personnel de l’enseignement
+secondaire du deuxième degré général et professionnel.
+Art. 2
+Traitement annuel
 1
-Pendant l'année scolaire, le personnel enseignant doit son temps à l'école. Il
-est tenu de vouer, en relation avec les parents, toute son attention à l'éducation
-et à l'instruction des élèves qui lui sont confiés, à la préparation de la classe, à
-la correction des tâches et à son perfectionnement professionnel. Il remplit les
-tâches administratives qui lui sont demandées.
+Le traitement annuel du personnel régi par la présente loi et justifiant des
+titres et/ou diplômes requis par la législation spéciale, correspond au plan de
+classement des fonctions qui fait partie intégrante de la présente loi (annexe).
 2
-Toute activité accessoire préjudiciable à sa fonction lui est interdite. Le
-Département de l'instruction publique (ci-après Département) statue
-conformément à l'article 79 de la loi sur l'instruction publique.
-Art. 2 3
-Activités hors du canton
-Les années d'enseignement accomplies au service d'un autre canton ou d'un
-autre pays sont prises en considération pour le calcul des parts d'expérience.
-Art. 2bis 4 Activités de formation continue
-Le temps nécessaire à la formation continue des enseignants est pris à raison
-de 50 pour cent au moins sur le temps libre et le solde sur le temps de classe.
+Le traitement du personnel défini au chapitre 3 de la loi sur le personnel de la
+scolarité obligatoire et de l’enseignement secondaire du deuxième degré
+général et professionnel (ci-après: loi sur le personnel) et celui des enseignants
+qui ne remplissent pas les conditions prévues à l’alinéa précédent sont réglés
+dans l’ordonnance.
 Art. 3
-Mesures spéciales
-1
-En cas de pénurie ou de pléthore de personnel enseignant, le Conseil d'Etat
-est compétent, les associations de personnel entendues, pour prendre les
-mesures nécessaires en vue d'assurer le bon fonctionnement des classes.
-2
-Il peut, pour permettre une meilleure organisation de l'année scolaire,
-modifier les délais fixés dans les articles 11, 12 et 13 du règlement du 14 mars
-1973 concernant l'organisation de l'année scolaire, délais relatifs à la
-résiliation de l'engagement des maîtres, à leur postulation, à leur présentation
-par les commissions scolaires ainsi qu'à leur nomination par les autorités
-communales ou régionales.
-
-405.3
--23,5,6
-
-Art. 4
 Droit
-L'enseignant a droit à une rémunération dont les éléments sont les suivants:
-1. Traitement de base;
-2. Parts d'expérience;
-3. Treizième salaire;
-4. Allocations sociales.
-Art. 4bis 3 Cumul des traitements
-Le cumul des traitements est interdit. Demeure réservé le versement
-d'honoraires fixés par le Conseil d'Etat pour des activités supplémentaires,
-demandées ou approuvées par le département, et accomplies en dehors du
-cahier des charges et du temps normal de travail.
-Art. 4ter 3,5
-
-Plan de classement et paliers d'attente
-
 1
-
-Le plan de classement des fonctions fait partie de la présente loi (appendice).
-Par voie d'ordonnance, le Conseil d'Etat peut instituer, lors de l'engagement,
-des paliers d'attente entraînant une réduction du traitement fixé par les
-dispositions légales ordinaires de:
-- 6% la première année
-- 4% la deuxième année
-- 2% la troisième année
-3
-Si le marché du travail le demande, et la situation financière et économique
-du canton le permet, le Conseil d'Etat peut, par voie d'ordonnance, augmenter
-d'une manière adéquate le traitement fixé par le plan de classement, jusqu'à un
-maximum de 5%.
+Le personnel a droit à un traitement. Celui-ci, à l’exception du treizième
+salaire, est versé à la fin de chaque mois et se compose des postes suivants:
+a) traitement de base;
+b) parts d'expérience;
+c) treizième salaire;
+d) allocations sociales.
 2
-
-Art. 4quater 3 Commission de classification. Mandat
-1
-
-Une commission de classification est constituée par le Conseil d'Etat au
-début de chaque période administrative, les milieux concernés entendus. Le
-Conseil d'Etat nomme le président de la commission.
-Composition
-2
-Elle comprend sept membres et a la composition suivante:
-- deux membres du Département de l'instruction publique;
-- un membre du Service du personnel et de l'organisation;
-- deux membres de la Fédération des magistrats, enseignants et
-fonctionnaires de l'Etat du Valais;
-- un membre de la commission des finances du Grand Conseil;
-- un membre de la commission de gestion du Grand Conseil.
+L’enseignant à temps partiel perçoit une rémunération correspondant au
+pro-rata de son temps de travail annuel. Les cas particuliers sont réservés.
 3
-Un représentant de l'administration des finances fonctionne comme membre
-consultatif.
-4
-Le secrétariat de la commission est assuré par le Département de l'instruction
-publique.
-5
-La commission observe l'évolution des catégories de fonctions de
-l'enseignement, en rapport avec
-- la formation initiale;
-- la formation continue;
-- les sollicitations professionnelles.
+Le droit au traitement prend naissance le jour de l’entrée en fonctions et
+s’éteint le jour de la cessation des rapports de service.
 
 405.3
--3Elle analyse les composantes salariales des nouvelles catégories de fonctions
-et de celles qui ne figurent pas dans le plan de classement.
-7
-Elle présente ses propositions au Conseil d'Etat. Ce dernier les étudie et
-soumet les dossiers à l'approbation du Grand Conseil.
-6
-
-Art. 5 3,5
-
-Parts d'expérience
-
+-2Art. 4
+Cumul de traitements
+Le cumul de traitements est interdit. Demeure réservé le versement
+d’indemnités fixées ou autorisées par le Conseil d’Etat pour des activités
+supplémentaires.
+Art. 5
+Plan de classement – Marché du travail
+Si le marché du travail le demande, et la situation financière et économique du
+canton le permet, le Conseil d’Etat peut, par voie d'ordonnance, augmenter
+d'une manière adéquate le traitement fixé par le plan de classement, jusqu'à un
+maximum de cinq pour cent.
+Art. 6
+Parts d’expérience
 1
-
 La différence entre le traitement minimal et le traitement maximal
-correspond à 24 parts d'expérience dont les 14 premières sont de 2,5%
-chacune et les dix suivantes de 1% chacune.
+correspond à 24 parts d'expérience dont les 14 premières sont de 2,5 pour cent
+chacune et les dix suivantes de un pour cent chacune, l’alinéa 4 est réservé.
 2
 L'enseignant reçoit en principe chaque année une part d'expérience.
 3
-En cas d'insuffisance, le département peut réduire ou supprimer l'évolution
-des parts d'expérience.
-4
 Les modalités d'application relatives aux parts d'expérience sont fixées dans
-un règlement du Conseil d'Etat. Celui-ci pourra prévoir que l'évolution des
-parts d'expérience ne commence qu'après épuisement des paliers d'attente.
-5
-En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat
+l’ordonnance.
+4
+En fonction de la situation du ménage financier de l'Etat, le Conseil d’Etat
 peut appliquer aux taux des parts d'expérience un coefficient de 0,6 à 1,4. Sauf
 décision contraire, le coefficient déterminant est 1.
-Art. 6 3,5
+Art. 7
 
+Parts d’expérience – Activités hors du canton – Activités
+antérieures
+Pour les enseignants nouvellement engagés, sont prises en compte les années
+d’enseignement, voire d’autres activités professionnelles exercées notamment
+dans un cadre éducatif ou en relation avec le domaine ou l’activité
+d’enseignement. Le Département compétent (ci-après: Département) fixe le
+nombre initial de parts d’expérience conformément aux dispositions de
+l’ordonnance. Il incombe à l’intéressé de prouver ses activités professionnelles
+antérieures.
+Art. 8
 Treizième salaire
-
 1
-
 En sus de son traitement annuel, l'enseignant a droit à un treizième salaire.
 2
 Ce dernier est égal au douzième du traitement annuel de base, augmenté des
 parts d'expérience. Il est versé au mois de décembre.
-3
-Abrogé.
-4
-Les modalités d'introduction et d'application sont fixées dans un règlement
-par le Conseil d'Etat.
-Art. 7 1,5,6
+Art. 9
 
-Allocations sociales
-
-1
-
-Le personnel enseignant bénéficie des mêmes allocations sociales que celles
-valant pour le personnel de l'administration cantonale.
-2-5
-Abrogés
-Art. 8 5,6
-
-Renchérissement
-
-1
-
-Abrogé.
-Les divers éléments du traitement sont adaptés au renchérissement,
-conformément aux dispositions valant pour le personnel de l'administration
-cantonale.
-2
-
-Art. 9 2
-1
-
-Versement du traitement en cas de maladie
-
-En cas de maladie, de maternité, d'accidents professionnels et non
-professionnels, de service militaire et de protection civile, le personnel
-enseignant des écoles primaires, du cycle d'orientation et des écoles
-secondaires du deuxième degré est au bénéfice des mêmes mesures que le
-personnel de l'administration cantonale, au prorata du nombre d'heures
-d'enseignement.
+Dispositions de la loi fixant le traitement des employés de l'Etat du
+Valais
+Le personnel enseignant est mis au bénéfice des dispositions de la loi fixant le
+traitement des employés de l'Etat du Valais pour ce qui concerne:
+a) les allocations familiales;
+b) l’allocation sociale pour enfant incapable d’exercer une activité lucrative;
+c) le renchérissement.
 
 405.3
--4En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité
-obligatoire, le personnel enseignant est mis au bénéfice du congé d'adoption.
-3
-Les dispositions d'application sont fixées dans une ordonnance du Conseil
-d'Etat.
-2
-
-Art. 10
-Versement du traitement en cas de décès
-Si un membre du corps enseignant, dont l'horaire hebdomadaire est de douze
-heures au moins (dix heures au moins pour le personnel enseignant des écoles
-enfantines), meurt en activité de service et laisse une famille dont il était le
-soutien, l'Etat verse à celle-ci le traitement plein durant trois mois, sous
-déduction des prestations de la caisse de prévoyance.
+-3Art. 10
+Reconnaissance de la fidélité
+L’Etat du Valais reconnaît la fidélité de ses enseignants par des mesures
+matérielles et/ou immatérielles. Le Conseil d’Etat définit, par voie
+d’ordonnance, les compétences et les modalités pour l’octroi de la
+reconnaissance d’une telle fidélité.
 Art. 11
 
-Collaboration aux activités parascolaires et animation
-pédagogique
+Assurance
+responsabilité
+civile
+(RC)
+et
+loi
+sur
+l’assurance-accidents (LAA)
 1
-Le Conseil d'Etat peut décharger un maître ou un professeur de quelques
-heures d'enseignement pour lui permettre de consacrer, dans le cadre de
-l'école, une partie de son temps à des tâches parascolaires ou à l'animation
-pédagogique. Ces activités sont rémunérées sur la même base que les heures
-d'enseignement.
+L’Etat assure le personnel enseignant avec une couverture suffisante en
+responsabilité professionnelle. Le paiement de la prime est à la charge des
+assurés.
 2
-Le Conseil d'Etat peut également prévoir l'engagement à plein temps ou à
-temps partiel de spécialistes chargés de tâches parascolaires ou d'animation
-pédagogique. Il fixe leur traitement et détermine leurs obligations et leurs
-attributions.
-3
-L'activité parascolaire éventuelle des maîtres et des professeurs de chant, de
-musique, de dessin et de gymnastique, dans le cadre de l'école, peut être
-traduite par le Conseil d'Etat en heures d'enseignement et rémunérées comme
-celles-ci.
-Art. 11bis 5
-
-Réduction d'activité
-
+L’Etat assure le personnel contre les risques d’accident au sens de la LAA.
+Art. 12
+Prévoyance professionnelle
+Le personnel régi par la présente loi est assuré auprès de CPVAL. Les cas
+particuliers sont réservés.
+Art. 13
+Limite d’âge AVS
 1
-
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour
-l'enseignant de réduire, à sa demande, son taux d'activité de six heures
-d'enseignement par semaine au maximum dans les cinq ans précédant l'âge de
-la retraite statutaire.
+L'âge limite jusqu'auquel l'enseignant au bénéfice d'un engagement peut
+rester en activité est l’âge légal AVS. D’un commun accord entre l’enseignant
+et l’autorité compétente, le contrat de travail peut être prolongé au-delà de
+l’âge légal AVS.
 2
-Cette réduction entraîne une réduction correspondante du traitement.
+La cessation effective des rapports de service intervient en principe à la fin
+du mois au cours duquel l’enseignant atteint l'âge limite.
 3
-L'Etat prend à sa charge au moins le versement des cotisations de prévoyance
-professionnelle de l'employeur afférentes à la part d'activité réduite, et
-permettant de maintenir le traitement assuré à son niveau antérieur.
-Art. 11ter 5
+L'autorité compétente et l'enseignant atteint par la limite d'âge en cours
+d'année scolaire peuvent convenir de poursuivre les rapports de service
+jusqu'au terme de celle-ci.
+4
+Dans les cas prévus à l'alinéa précédent, le traitement de l'enseignant est
+réduit du montant de la rente versée par la caisse de prévoyance dès le premier
+versement de celle-ci. La caisse de prévoyance informe le service compétent
+du Département et celui de l’Administration cantonale des finances de ce
+versement et de son montant. La rente AVS est acquise à l'intéressé.
+Art. 14
+Commission de classification – composition et mandat
 1
+Une commission de classification est constituée par le Conseil d’Etat chaque
+quatre ans, les milieux concernés entendus. Le Conseil d’Etat nomme le
+président de la commission.
+2
+Elle comprend sept membres et a la composition suivante:
+a) deux membres du Département;
+b) un membre du Service du personnel et de l'organisation;
+c) deux membres de la Fédération des magistrats, enseignants et personnel de
+l'Etat du Valais;
+d) un membre de la commission des finances du Grand Conseil;
+e) un membre de la commission de gestion du Grand Conseil.
+3
+Un représentant de l'Administration cantonale des finances fonctionne
+comme membre consultatif.
+4
+Le secrétariat de la commission est assuré par le Département.
 
+405.3
+-4La commission observe l'évolution des catégories de fonctions de
+l'enseignement, en rapport avec:
+a) la formation initiale;
+b) la formation continue;
+c) les sollicitations professionnelles.
+6
+Elle analyse les composantes salariales des nouvelles catégories de fonctions
+et de celles qui ne figurent pas dans l’échelle des traitements.
+7
+Elle présente ses propositions au Conseil d’Etat lorsqu’elles impliquent une
+modification du plan de classement; celui-ci les examine et les soumet au
+Grand Conseil.
+5
+
+Art. 15
+
+Versement du traitement en cas de maladie, accident – maternité –
+adoption – service obligatoire
+1
+En cas, de maternité, de maladie, d'accident professionnel et non
+professionnel, de service obligatoire, le personnel enseignant est au bénéfice
+des mêmes mesures que le personnel de l'administration cantonale.
+2
+En cas d'accueil en vue d'adoption d'enfants, le personnel enseignant est mis
+au bénéfice du congé d'adoption.
+3
+Les dispositions d'application sont fixées dans une ordonnance.
+Art. 16
+Versement du traitement en cas de décès
+1
+Si un membre du personnel régi par la présente loi meurt durant les rapports
+de service et laisse une famille dont il était le soutien, l'Etat verse à celle-ci un
+montant équivalent au traitement durant trois mois à partir du mois qui suit le
+décès, sous déduction des prestations de la caisse de prévoyance.
+2
+Dans les autres cas, le traitement est versé jusqu’au terme du mois courant.
+Art. 17
+Réduction d’activité
+1
+Par voie d'ordonnance, le Conseil d'Etat prévoit la possibilité et les
+conditions pour l'enseignant de réduire, à sa demande, de 20 pour cent le
+nombre de périodes d’enseignement hebdomadaire, soit au maximum de six
+périodes d'enseignement par semaine dans les cinq ans précédant l'âge
+ordinaire de la retraite statutaire, soit jusqu’à 62 ans.
+2
+Cette réduction entraîne une diminution correspondante du traitement.
+3
+L'Etat prend à sa charge le versement des cotisations de prévoyance
+professionnelle de l’employé et de l'employeur afférentes à la part d'activité
+réduite, et permettant de maintenir le traitement assuré à son niveau antérieur.
+Art. 18
+Réduction d’activités sans réduction de salaire
+Le Conseil d’Etat peut fixer dans l’ordonnance les conditions permettant aux
+enseignants de bénéficier d’une réduction d’activité sans préjudice pour leur
+traitement.
+Art. 19
 Indemnité en capital
-
+1
 Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement d'une
 indemnité en capital aux enseignants qui prennent une retraite anticipée.
-2
-Le montant de cette indemnité ne pourra dépasser celui du traitement annuel
+
+405.3
+-5Le montant de cette indemnité ne peut dépasser celui du traitement annuel
 assuré.
-
-405.3
--5Art. 11quater
-
-5
-
-Jours chômés
-
-1
-
-Le Conseil d'Etat peut accorder aux enseignants jusqu'à trois jours chômés
-supplémentaires.
 2
-Cette mesure peut être assortie d'incidences salariales.
-Art. 12 3 Assurance de responsabilité civile
-Alinéas 1 et 2: abrogés.
+
+Art. 20
+Charge publique
+1
+L'enseignant occupant une charge publique a droit à des congés spéciaux.
+2
+Est considérée comme charge publique celle faisant l'objet d'une élection, et
+non d'une nomination.
 3
-L'Etat assure le personnel enseignant avec une couverture suffisante, en
-responsabilité civile professionnelle. Le paiement de la prime est à la charge
-de l'assuré.
-
-2. Enseignement primaire
-Art. 13 4 Durée de la scolarité
-Dans les écoles primaires, l'année scolaire comprend trente-huit semaines
-effectives de classe.
-Art. 14
-Traitement annuel des inspecteurs
-Les inspecteurs et inspectrices de l'enseignement primaire reçoivent le
-traitement annuel selon le plan de classement.
-Art. 15
-Traitement annuel du personnel enseignant
-1
-Les traitements annuels des maîtres de l'enseignement primaire, en
-possession des diplômes requis par la loi ou par le règlement concernant les
-conditions d'engagement du personnel enseignant, correspondent au plan de
-classement.
-2
-Le traitement du personnel auxiliaire est réglé par les dispositions
-d'application.
-Art. 15bis 4
-
-Traitement complet
-
-1
-
-Le traitement fixé à l'article précédent correspond à une activité de vingt-sept
-heures hebdomadaires de soixante minutes, récréations comprises.
-2
-Les enseignants de première, deuxième et troisième années primaires dont
-les élèves bénéficient d'un horaire réduit sont tenus d'accomplir les tâches
-scolaires compensatoires qui leur sont confiées par l'autorité de nomination
-jusqu'à concurrence de vingt-sept heures hebdomadaires pour obtenir un
-traitement complet.
-3
-Le traitement complet correspondant à vingt-sept heures hebdomadaires
-d'enseignement ne peut être dépassé.
-Art. 16 5 Diplômes spéciaux
-Pour bénéficier des traitements prévus dans la présente loi, le personnel
-enseignant des classes de développement et des classes spécialisées doit être
-porteur d'un «diplôme de capacité pour l'enseignement spécialisé», délivré par
-un institut universitaire de pédagogie curative et reconnu par le Conseil d'Etat,
-
-405.3
--6ou d'un diplôme reconnu équivalent.
-Art. 17 3 Maîtresses de cours, normaliens et remplaçants
-Les traitements et les indemnités de déplacement des maîtresses d'activités
-créatrices manuelles, des normaliens engagés par anticipation dans
-l'enseignement et du personnel appelé à effectuer des remplacements sont
-fixés par le Conseil d'Etat. Celui-ci tient compte de la formation du personnel
-enseignant, de son expérience et du nombre d'heures d'enseignement.
-Art. 18 2
-
-Directeur d'école
-
-1
-
-Lorsque le nombre de classes et leur organisation le justifient, les autorités
-responsables des écoles primaires ont la faculté de désigner un directeur. Sa
-nomination doit être homologuée par le Conseil d'Etat.
-2
-Le traitement du directeur est subventionné. Le règlement du Conseil d'Etat
-fixe le cadre et les limites de ce subventionnement.
-Art. 19
-Maîtres spécialisés
-1
-Le maître d'enseignement primaire porte l'entière responsabilité de la classe
-dans toutes les disciplines du programme.
-2
-A titre exceptionnel et avec l'autorisation préalable du Département, une
-commune ou des communes regroupées peuvent toutefois confier à des
-maîtres spécialisés la responsabilité d'un appui pédagogique dans
-l'enseignement de certaines branches telles que le chant, la gymnastique et les
-travaux manuels.
-3
-Le titulaire d'un poste ne peut être dispensé de l'enseignement de la
-gymnastique que s'il y a des motifs valables reconnus par le Département.
-Dans ce cas, il faut tendre à obtenir la compensation des heures par échange
-avec d'autres enseignants.
+Si la charge publique apparaît comme nécessitant un volume de travail
+considérable, il sera opéré par l'autorité d’engagement une réduction adéquate
+de l'horaire hebdomadaire, avec diminution correspondante du traitement.
 4
-Les traitements des maîtres spécialisés sont fixés par le Département,
-d'entente avec les communes intéressées et subventionnées selon les normes
-établies par le Conseil d'Etat.
-Art. 20 5
-Abrogé.
+Dans les situations particulières, le Conseil d'Etat décide de cas en cas.
+5
+Par voie de directives, le Conseil d'Etat règle le détail de l'application des
+dispositions susmentionnées.
+Art. 21
+Evénements particuliers
+Lors d'absences en raison de catastrophes naturelles et/ou de situations
+extraordinaires, le Conseil d'Etat fixe les règles concernant les absences liées à
+ces événements.
 
-3. Cycle d'orientation
-(Enseignement secondaire du premier degré)
-Art. 21 4 Durée de l'année scolaire
-La durée de l'année scolaire des écoles du cycle d'orientation comprend
-trente-huit heures effectives de classe.
+Section 2:
+
+Organisation de l’année scolaire
+
 Art. 22
-Traitement annuel des inspecteurs
-Les inspecteurs des écoles du cycle d'orientation et les inspectrices
-d'économie familiale reçoivent un traitement annuel selon le plan de
-classement et au prorata des heures d'inspection et d'enseignement.
+Annualisation du temps de travail
+Le temps de travail est annualisé. Il est réparti comme suit:
+a) enseignement – éducation:
+- temps de classe – enseignement face aux élèves et éducation;
+- temps de préparation et d’évaluation;
+- temps de clôture, respectivement de planification de l’année scolaire;
+b) collaborations et tâches diverses:
+- temps de collaboration avec les différents partenaires;
+- temps établissement à disposition du directeur et/ou du Département;
+c) formation continue:
+- temps de formation continue individuelle et imposée.
+Art. 23
+Durée de l’année scolaire d’enseignement
+1
+L’année scolaire d’enseignement est de 38 semaines effectives de classe; sont
+réservées les dispositions spécifiques à la formation professionnelle.
+2
+Les enseignants sont à disposition de leur direction pendant la semaine qui
+suit la clôture des cours et pendant celle qui précède la reprise.
+3
+Les périodes de congé sont prévues dans l’ordonnance.
+Art. 24
+Congés spéciaux
+L’ordonnance prévoit les conditions et modalités des congés spéciaux.
+
+Chapitre 2: Traitement des enseignants
 
 405.3
--7Art. 23
+-6-
 
-5
+Section 1:
 
-Traitement annuel des maîtres
+Principes
 
-1
-
-Les traitements annuels des maîtres en possession des diplômes requis par la
-loi ou par le règlement concernant les conditions d'engagement du personnel
-enseignant correspondent au plan de classement.
-2
-Les traitements des maîtres qui ne remplissent pas les conditions légales et
-réglementaires en matière de titres et diplômes sont précisés dans les
-dispositions d'application de la présente loi.
-Art. 24 4
-
+Art. 25
 Traitement complet
-
-1
-
-Les traitements fixés à l'article précédent correspondent à une activité de
-vingt-six heures hebdomadaires à cinquante minutes. Toutefois, le Conseil
-d'Etat est compétent pour décharger progressivement d'une heure
-hebdomadaire d'enseignement -- sans préjudice pour leur traitement -- les
-maîtres titulaires d'une ou de plusieurs classes de deuxième, troisième et
-quatrième années.
-2
-Le Département peut, sur demande expresse de la direction, autoriser la
-diminution ou exiger l'augmentation d'une heure hebdomadaire de l'horaire
-d'enseignement d'un maître diplômé et engagé à plein temps, sans influence
-sur son traitement. La moyenne pluriannuelle de vingt-six heures
-hebdomadaires doit être rétablie dans les trois années scolaires suivantes. Les
-écarts par rapport à cette moyenne, découlant de circonstances particulières,
-ne donnent toutefois droit à aucune prestation financière. Le Département est
-compétent pour autoriser, dans les cas tout à fait particuliers, une application
-plus souple de la moyenne pluriannuelle.
-3
-Les titulaires de classe(s) déchargés d'une heure hebdomadaire
-d'enseignement sont tenus de remplir les tâches spéciales prescrites dans un
-cahier des charges établi par le Département.
-4
-Le traitement complet correspondant à vingt-huit heures hebdomadaires
-d'enseignement ne peut être dépassé. Demeure réservée la rémunération des
-titulaires de classes ou des enseignants des branches principales à plein temps,
-appelés à donner des appuis pédagogiques intégrés d'une durée limitée en
-complément de leur horaire régulier.
-Art. 25 5
-Abrogé.
+Le traitement complet prévu au plan de classement est servi aux enseignants
+qui:
+a) remplissent le mandat complet dans les trois champs d’activité prévus par
+la loi sur le personnel, soit:
+- enseignement – éducation;
+- collaborations et tâches diverses;
+- formation continue;
+b) remplissent les conditions liées au nombre de périodes d’enseignement
+prévues aux articles 29, 30, 32 et 34.
 Art. 26
-Remplacements
+Réduction du temps d’enseignement pour tâches spéciales
 1
-Les remplacements sont payés à l'heure. Les tarifs sont fixés par les
-dispositions d'application du Conseil d'Etat qui tiennent compte de la
-formation et de l'activité antérieure du remplaçant. Toutefois, s'il s'agit d'une
-simple surveillance, chaque heure est rétribuée à un tarif horaire inférieur.
+Les enseignants qui remplissent les tâches spéciales fixées par le
+Départe-ment, notamment le titulariat, ont droit à une réduction du nombre de
+leurs périodes hebdomadaires d’enseignement.
 2
-Lorsque, en cours d'année scolaire, un maître est empêché d'enseigner pour
-des motifs reconnus valables par le Département, la commission scolaire ou la
-direction d'école peuvent charger un maître dont l'horaire est de douze heures
-hebdomadaires au moins de remplacer un collègue sans rémunération
-supplémentaire, pour quatre heures par trimestre.
+Les tâches spéciales et le nombre de périodes portées en déduction à ce titre
+sont fixés dans l’ordonnance.
+Art. 27
 
-405.3
--8Art. 27
-
-2
-
-Directeur d'école
-
+Réduction du temps d’enseignement pour les enseignants en
+charge d’une fonction pédagogique particulière
 1
-
-Lorsque le nombre de classes et leur organisation le justifient, les autorités
-responsables des écoles du cycle d'orientation ont la faculté de désigner un
-directeur. Sa nomination doit être homologuée par le Conseil d'Etat.
+Les enseignants qui remplissent une fonction pédagogique particulière fixée
+par le Département ont droit à une réduction du nombre de leurs périodes
+hebdomadaires d’enseignement, sans préjudice pour leur traitement. Ces
+périodes sont rémunérées sur la même base que les périodes d’enseignement.
 2
-Le traitement du directeur est subventionné. Le règlement du Conseil d'Etat
-fixe le cadre et les limites de ce subventionnement.
+Les fonctions pédagogiques particulières et le nombre de périodes portées en
+déduction à ce titre, voire un défraiement correspondant, sont fixés dans
+l’ordonnance.
+3
+Au vu de la limitation dans le temps de leur mandat, les enseignants qui
+remplissent des fonctions pédagogiques particulières conservent, au retour de
+leur activité, leur taux d’engagement initial acquis au moment de l’attribution
+de leur mandat. En cas de réduction partielle ou totale de leur poste durant
+leur absence, ils sont mis sur le même pied d’égalité que leurs collègues.
+Art. 28
+Durée de la période
+La durée de la période d’enseignement est égale à 45 minutes.
 
-4. Enseignement secondaire (du deuxième degré)
-Art. 28 4 Durée de l'année scolaire
-Dans les établissements cantonaux, l'année scolaire comprend trente-huit
-semaines effectives de classe.
+Section 2:
+
+Enseignement de l’école enfantine et primaire
+
 Art. 29
-
-Traitement annuel des recteurs et des directeurs des
-écolessupérieures de commerce
+Nombre de périodes d’enseignement
 1
-Les recteurs des collèges cantonaux et les directeurs des écoles supérieures
-de commerce cantonales reçoivent un traitement annuel selon le plan de
-classement.
+En principe, le temps d’enseignement face aux élèves correspond à 30
+périodes/semaine.
 2
-Ces traitements constituent la rémunération pour la direction de
-l'établissement et pour les heures d'enseignement qui sont fixées par le
-Département en fonction de l'importance de l'école et des tâches incombant au
-recteur et au directeur.
+Les enseignants, dont l’horaire hebdomadaire des élèves est inférieur au leur
+(école enfantine, 1-2 primaire), sont tenus de remplir les activités
+complémentaires qui leur sont confiées par la direction pour obtenir un temps
+équivalent d’enseignement face aux élèves. S’ils renoncent à ces activités
+complémentaires, leur traitement est réduit en proportion.
+
+405.3
+-7-
+
+Section 3:
+
+Enseignement du secondaire du premier degré
+
 Art. 30
-Traitement annuel des inspecteurs
-Les inspecteurs de l'enseignement secondaire du deuxième degré reçoivent un
-traitement annuel selon le plan de classement et au prorata des heures
-d'inspection et d'enseignement.
+Nombre de périodes d’enseignement
+En principe, le temps d’enseignement face aux élèves correspond à 26
+périodes/semaine.
 Art. 31
-Traitement annuel des professeurs
+Moyenne pluriannuelle
 1
-Les traitements annuels des professeurs des écoles secondaires du deuxième
-degré en possession des diplômes requis par la loi ou par le règlement
-concernant les conditions d'engagement du personnel enseignant
-correspondent au plan de classement.
+Le Département peut, sur demande expresse de la direction, autoriser la
+diminution ou l’augmentation de deux périodes hebdomadaires au maximum
+de l’horaire d’enseignement d’un professeur diplômé et employé à plein temps,
+sans influence sur son traitement.
 2
-Les traitements des professeurs qui ne remplissent pas les conditions légales
-et réglementaires en matière de titres et diplômes sont fixées par le Conseil
-d'Etat.
-Art. 32 2,4 Traitement complet
-1
-
-Les traitements fixés au plan de classement correspondent à une activité de
-vingt-trois heures hebdomadaires à cinquante minutes pour les professeurs des
-branches générales et de vingt-six heures pour les professeurs diplômés de
-gymnastique, de chant, de musique, de dessin, de sténodactylographie et de
-travaux manuels. Toutefois le Conseil d'Etat est compétent pour décharger
-progressivement d'une heure hebdomadaire d'enseignement -- sans préjudice
-pour leur traitement -- les professeurs titulaires d'une ou de plusieurs classes.
-
-405.3
--9Le Département peut, sur demande expresse de la direction, autoriser la
-diminution ou l'augmentation d'une heure hebdomadaire de l'horaire
-d'enseignement d'un professeur diplômé et employé à plein temps, sans
-influence sur son traitement. La moyenne pluriannuelle de vingt-six heures,
-respectivement vingt-neuf heures hebdomadaires, doit être établie dans les
-trois années scolaires suivantes. Les écarts par rapport à cette moyenne,
-découlant de circonstances particulières, ne donnent toutefois droit à aucune
-prestation financière. Le Département est compétent pour autoriser, dans les
-cas tout à fait particuliers, une application plus souple de la moyenne
-pluriannuelle.
+La moyenne pluriannuelle doit être rétablie dans les trois années scolaires
+suivantes. Les écarts par rapport à cette moyenne, découlant de circonstances
+particulières, ne donnent toutefois droit à aucune prestation financière.
 3
-Les professeurs titulaires déchargés d'une heure hebdomadaire
-d'enseignement sont tenus de remplir les tâches spéciales prescrites dans un
-cahier des charges établi par le Département.
-4
-Le traitement complet correspondant à vingt-six heures, respectivement
-vingt-neuf heures hebdomadaires d'enseignement, ne peut être dépassé.
-Demeure réservée la rémunération des titulaires de classes ou des professeurs
-des branches principales à plein temps, appelés à donner des appuis
-pédagogiques intégrés d'une durée limitée en complément de leur horaire
-régulier.
-2
+Le Département est compétent pour autoriser, dans les cas tout à fait
+particuliers, une application plus souple de la moyenne pluriannuelle.
 
-Art. 33 5
-Abrogé.
-Art. 34
-Remplacements
+Section 4:
+
+Enseignement secondaire du deuxième degré général
+
+Art. 32
+Nombre de périodes d’enseignement
+Le temps d’enseignement face aux élèves correspond à 23 périodes/semaine.
+Art. 33
+Moyenne pluriannuelle
 1
-Les remplacements sont payés à l'heure. Les tarifs sont fixés par les
-dispositions d'application du Conseil d'Etat qui tiennent compte de la
-formation et de l'activité antérieure du remplaçant. Toutefois, s'il s'agit d'une
-simple surveillance, chaque heure est rétribuée à un tarif horaire inférieur.
+Le Département peut, sur demande expresse de la direction, autoriser la
+diminution ou l’augmentation de deux périodes hebdomadaires au maximum
+de l’horaire d’enseignement d’un professeur diplômé et employé à plein temps,
+sans influence sur son traitement.
 2
-Lorsque, en cours d'année scolaire, un professeur est empêché d'enseigner
-pour des motifs reconnus valables par le Département, le recteur ou le
-directeur peuvent charger un professeur dont l'horaire est de douze heures
-hebdomadaires au moins de remplacer un collègue sans rémunération
-supplémentaire, pour quatre heures par trimestre.
-Art. 35
-Surveillance des élèves
-Un montant fixé par le Conseil d'Etat et inscrit au budget est mis annuellement
-à la disposition des recteurs et directeurs pour organiser la surveillance et
-l'étude des élèves. Pour arrêter ce montant, il est tenu compte des effectifs et
-de l'organisation de chaque école.
-Art. 36
-Prorecteurs et proviseurs
-1
-Si l'importance d'un collège cantonal ou d'autres circonstances l'exigent, le
-Conseil d'Etat peut désigner des protecteurs. Le Département est compétent
-pour le choix des proviseurs.
-2
-Le règlement détermine leurs obligations et leurs attributions.
-
-405.3
-- 10 5
-
-Art. 37
-Conventions
-Dans le cadre de la présente loi, le Conseil d'Etat passe, avec l'autorité
-ecclésiastique et les congrégations religieuses, des conventions relatives aux
-traitements du personnel enseignant qu'elles mettent à la disposition des
-collèges et autres établissements cantonaux.
-Art. 38
-Personnel des écoles normales
-Le personnel laïque des écoles normales en possession des diplômes
-d'enseignement ou des titres universitaires requis par la loi ou par le règlement
-concernant les conditions d'engagement du personnel enseignant, bénéficient
-des traitements prévus au plan de classement. Les traitements du personnel
-enseignant religieux sont fixés par une convention passée entre le Conseil
-d'Etat et la congrégation en question.
-Art. 39
-Assurance-accidents
-L'Etat assure le personnel des collèges et établissements cantonaux contre les
-risques d'accidents professionnels.
-
-5. Dispositions finales
-Art. 40 5 Dispositions d'application
-Les dispositions d'application de la présente loi sont de la compétence du
-Conseil d'Etat.
-Art. 40bis 3,5
-
-Treizième salaire
-
-1
-
-Le versement du dernier sixième du treizième salaire est suspendu.
-2
-Par voie de décision, le Grand Conseil peut lever cette mesure si la situation
-du ménage financier de l'Etat le permet.
-Art. 41 5
-
-Litiges
-
-1
-
-Les décisions prises par le chef du département sur la base de la présente loi
-peuvent faire l'objet d'un recours au Conseil d'Etat dans les trente jours dès la
-notification de la décision.
-2
-Les difficultés pouvant résulter de l'interprétation et de l'application de la
-présente loi sont tranchées par le département sous réserve du recours au
-Conseil d'Etat dans les trente jours dès la notification de la décision.
-Art. 42 5
-1
-
-Modification du droit ancien et entrée en vigueur
-
-La présente loi entre en vigueur au 1er janvier 1983. Elle abroge et remplace
-toutes les dispositions concernant les traitements du personnel enseignant des
-écoles primaires et secondaires prévues dans le décret du 7 février 1973 et ses
-modifications.
-2
-La loi du 4 juillet 1962 sur l'instruction publique est modifiée comme suit:
-Article 91
-Le traitement et le mode de rétribution du personnel de l'enseignement
-primaire et secondaire du premier degré sont fixés par la loi. L'article 54 est
-
-405.3
-- 11 réservé.
-Article 93
-Le traitement du personnel enseignant des collèges et autres établissements
-cantonaux est fixé par la loi. Les conventions avec l'autorité ecclésiastique et
-les congrégations religieuses sont réservées.
+La moyenne pluriannuelle doit être rétablie dans les trois années scolaires
+suivantes. Les écarts par rapport à cette moyenne, découlant de circonstances
+particulières, ne donnent toutefois droit à aucune prestation financière.
 3
-Le département est chargé de l'exécution de la présente loi.
-Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
-12novembre 1982.
-Le président du Grand Conseil: A. Arlettaz
-Les secrétaires: A. Burrin, P. Amherd
-Intitulé et modifications
-L concernant le traitement du personnel
-enseignant des écoles primaires, du cycle
-d'orientation et des écoles secondaires du
-deuxième degré du 12 novembre 1982
-1
-modification du 18 novembre 1983: n.t.: art 7
-2
-modification du 29 juin 1988 n.t.: art. 9, 18
-24, 27, 32
-3
-modification du 20 juin 1990, a.: art. 12 al. 1
-et 2; n.: art 4bis, 4ter, 4quater, 40bis; n.t.: art.
-2, 4 à 6, 17
-4
-modification du 1er février 1991: n.: art. 2bis,
-15bis; n.t.: art. 13, 21, 24, 28, 32
-5
-modification du 20 juin 1995: nouveau titre;
-a.: art. 20, 25, 33; n.: art. 11bis, 11ter,
-11quater; n.t.: art. 4, 4ter, 5 à 8, 16, 23, 37, 40,
-40bis, 41, 42
-6
-modification du 11 septembre 2008: n.t.: Art.
-4, 7, 8
-a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+Le Département est compétent pour autoriser, dans les cas tout à fait
+particuliers, une application plus souple de la moyenne pluriannuelle.
 
-Publication
-RO/VS 1982, 75
-
-Entrée en
-vigueur
-1.1.1983
-
-RO/VS 1983, 30
-RO/VS 1988, 60
-
-1.1.1984
-1.9.1988
-
-RO/VS 1990, 62
-
-1.9.1990
-
-RO/VS 1991, 38
-
-1.2.1991
-
-RO/VS 1995, 39
-
-1.1.1996
-
-BO No 39/2008
-
-1.1.2009
-
-405.3
-- 12 -
-
-Appendice I
-du 1er janvier 1990
-Plan de classement du corps enseignant
-Indice 118.40 points
-
-Enseignement primaire
-Catégories
-Inspecteur universitaire
-Inspecteur non
-universitaire
-Inspectrice de formation
-ACM
-Maître des classes de
-dévelop-pement, spéciales
-en possession d'un
-diplôme universitaire
-Maître de classes
-d'application et enseignant
-spécialisé ayant suivi une
-formation organisée par le
-DIP
-Maîtresse et maître des
-classes primaires,
-maîtresse Montessori et
-assimilée
-Maîtresse primaire
-enseignant les ACM
-Maîtresse des classes
-enfantines
-Maîtresse ACM
-spécialisée
-42 semaines
-41 semaines
-40 semaines
-39 semaines
-
-Traitement
-Minimum
-67 037.61 448.-
-
-Annuel
-Maximum
-97 204.89 100.-
-
-Différence
-Semaine
-
-54 738.-
-
-79 370.-
-
-61 448.-
-
-89 100.-
-
-1 397.-
-
-54 738.-
-
-79 370.-
-
-1 012.-
-
-50 381.-
-
-73 052.-
-
-1 012.-
-
-50 381.-
-
-73 052.-
-
-1 012.-
-
-41 984.-
-
-60 877.-
-
-1 012.-
-
-45 146.44 071.42 996.41 921.-
-
-65 462.63 903.62 344.60 785.-
-
-405.3
-- 13 -
-
-Appendice II
-du 1er mai 1990
-Plan de classement du corps enseignant
-Indice 118.40 points
-
-Enseignement secondaire du premier degré, cycle d'orientation
-Catégories
-Inspecteur universitaire
-Inspecteur non
-universitaire
-Maître en possession du
-titre universitaire requis
-pour enseigner au premier
-degré et maître en
-possession d'un diplôme
-universitaire de
-l'enseignement spécialisé
-Maître titulaire du
-diplôme cantonal
-d'enseignement au premier
-degré et enseignant
-spécialisé ayant suivi une
-formation organisée par le
-DIP
-Maîtresse d'économie
-familiale
-Maître de travaux manuels
-
-Traitement
-Minimum
-71 560.67 037.-
-
-Annuel
-Maximum
-103 762.97 204.-
-
-Différence
-Semaine
-
-61 448.-
-
-89 100.-
-
-1 397.-
-
-54 738.-
-
-79 370.-
-
-1 012.-
-
-54 738.-
-
-79 370.-
-
-1 012.-
-
-54 738.-
-
-79 370.-
-
-1 012.-
-
-405.3
-- 14 -
-
-Appendice III
-du 1er janvier 1990
-Plan de classement du corps enseignant
-Indice 118.40 points
+Section 5:
 
 Enseignement secondaire du deuxième degré
-Catégories
-Recteur d'un collège
-cantonal
-Inspecteur
-Directeur école supérieure
-de commerce
-Professeur de branches
-générales
-Professeur de branches
-secondaires (musique,
-gymnastique, dessin, sténo
-et dactylographie)
-Maître de travaux manuels
+professionnel
+
+Art. 34
+Nombre de périodes d’enseignement
+Le temps d’enseignement face aux élèves correspond à 23 périodes/semaine.
+Art. 35
+Moyenne pluriannuelle
+1
+Le Département peut, sur demande expresse de la direction, autoriser la
+diminution ou l'augmentation de deux périodes hebdomadaires au maximum
+de l'horaire d'enseignement d'un professeur diplômé et employé à plein temps,
+sans influence sur son traitement.
+2
+La moyenne pluriannuelle doit être rétablie dans les trois années scolaires
+suivantes. Les écarts par rapport à cette moyenne, découlant de circonstances
+particulières, ne donnent toutefois droit à aucune prestation financière.
+
+405.3
+-8Le Département est compétent pour autoriser, dans les cas tout à fait
+particuliers, une application plus souple de la moyenne pluriannuelle.
+3
+
+Art. 36
+Traitement partiel
+1
+Les dispositions de la présente loi s’appliquent également lorsque le maître
+professionnel a une activité partielle.
+2
+Les maîtres professionnels concernés sont rémunérés proportionnellement à
+leur horaire hebdomadaire d’enseignement.
+Art. 37
+Traitement par période
+1
+Dans le cas d’intervention ponctuelle au sein d’une école professionnelle, le
+chargé de cours a droit à une rémunération par période.
+2
+Les tarifs sont fixés par les dispositions d'application du Conseil d’Etat qui
+tiennent compte de la formation et de l'activité antérieure de l’intervenant.
+3
+Le traitement par période peut également être mensualisé et un décompte
+définitif est établi en fin d’année scolaire.
+
+Section 6:
+
+Remplacements
+
+Art. 38
+Remplaçants
+1
+Les tarifs des remplaçants sont fixés dans l’ordonnance.
+2
+Celle-ci prévoit les conditions de traitement des remplaçants en cas
+d’absences justifiées.
+
+Section 7:
+
+Dispositions administratives
+
+Art. 39
+Contrôle des absences
+1
+Les justificatifs des absences pour cause de maladie, d'accident, de service
+obligatoire doivent être transmis au service compétent du Département par
+l'intermédiaire de la direction.
+2
+L'enseignant est tenu de remettre à l'Administration cantonale des finances la
+carte d'allocation pour perte de gain dans les cinq jours suivant
+l'accomplissement de chaque service qu’il soit obligatoire ou non.
+Art. 40
+Certificat médical
+1
+En principe, les absences pour cause de maladie ou d'accident doivent être
+justifiées par un certificat médical après trois jours consécutifs de cours,
+indépendamment du taux d'activité.
+2
+Exceptionnellement, un certificat médical peut être réclamé dès le premier
+jour d'absence des cours par la direction de l'école ou par l'autorité qui en tient
+lieu pour autant qu'elle en ait préalablement informé l'enseignant. Au besoin,
+le service compétent du Département peut intervenir dans le même sens.
+3
+En cas d'absence prolongée, l'enseignant doit présenter chaque trois mois un
+nouveau certificat médical.
+4
+L'avis du médecin-conseil peut en tout temps être requis.
+
+405.3
+-9Art. 41
+Visites médicales
+En principe, les visites médicales doivent être fixées en dehors du temps de
+cours. L’ordonnance en fixe les conditions et modalités.
+
+Chapitre 3: Direction des écoles de la scolarité obligatoire
+Art. 42
+Traitement
+1
+Pour ses activités de direction le directeur (le cas échéant le «responsable de
+centre») est rémunéré par les communes et subventionné, pour la partie
+péda-gogique, selon l'ordonnance du Conseil d’Etat.
+2
+Pour ses périodes d’enseignement et de remplacement, le traitement servi est
+celui d’un enseignant du degré concerné.
+Art. 43
+Temps de direction
+1
+Le calcul des périodes de direction est fonction de différents critères (degré-s
+concerné-s, nombre d’élèves, d’enseignants, de sites, d’heures relatives à
+l’encadrement d’enfants bénéficiant d’heures d’appui et/ou de soutien, etc).
+2
+L’ordonnance sur les directions d’école fixe les modalités relatives aux
+ressources humaines nécessaires à l’encadrement pédagogique et
+administratif.
+Art. 44
+Administration et logistique
+Les communes ou associations de communes doivent mettre à disposition les
+infrastructures et les ressources administratives et logistiques selon les
+conditions définies dans l’ordonnance y relative.
+
+Chapitre 4:
+
+Direction des écoles de l’enseignement secondaire
+du deuxième degré
+
+Art. 45
+
+Traitement des directeurs de l’enseignement secondaire du
+deuxième degré général et professionnel
+Le droit au traitement est réglé conformément au plan de classement.
+
+Chapitre 5: Inspection
+Art. 46
+
+Traitements des inspecteurs de la scolarité obligatoire et de
+l’enseignement secondaire du deuxième degré général et
+professionnel
+Le droit au traitement est réglé conformément au plan de classement.
+
+Chapitre 6: Dispositions finales
+Art. 47
+Abrogation
+La présente loi abroge toutes les dispositions cantonales contraires et
+notamment la loi concernant le traitement du personnel enseignant dans les
+écoles primaires et les écoles du cycle d’orientation du 12 novembre 1982.
+
+405.3
+- 10 Art. 48
+Dispositions transitoires
+1
+La présente loi entre en vigueur au début de l’année scolaire 2012-2013.
+2
+L’article 29 alinéa 1 entre en vigueur en même temps que la loi sur
+l’enseignement primaire.
+3
+L’entrée en vigueur des articles 32 et 34 est fixée au plus tard pour le début
+de l’année scolaire 2015-2016.
+4
+L’échelle de traitement du personnel du secondaire I doit être analysée au
+plus tard à la fin de l’année scolaire 2013-2014.
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 14
+septembre 2011.
+Le président du Grand Conseil: Jean-Albert Ferrez
+Le chef du Service parlementaire: Claude Bumann
+
+405.3
+- 11 -
+
+Annexe:
+Niveau
+
+Plan de classement des enseignants
+Diplômes
+
+Salaires
+Classe Salaires
+annuels
+salaria annuels
+le minimal y c. maximal y
+13e (100%) c. 13e
+(145%)
+
+Primaire
+
+Diplôme pédagogique enfantin ou
+primaire ou de rang supérieur
+Diplôme pour l'enseignement des
+ACM/ACT
+Sans formation pédagogique (pour
+l'enseignement enfantin ou primaire)
+Sans formation pédagogique (pour
+l'enseignement des ACM/ACT)
+Diplôme cantonal d’enseignement
+spécialisé
+Diplôme d’enseignement spécialisé
+reconnu CDIP
+
+16
+
+76'380.-
+
+110'751.-
+
+22
+
+68'713.-
+
+99'634.-
+
+32
+
+64'081.- 92'918.-
+
+23
+
+57'694.-
+
+83'656.-
+
+17
+
+80'158.-
+
+116’229.-
+
+14
+
+89’984.- 130’477.-
+
+Secondaire - Bachelor académique avec une
+1 (CO)
+branche enseignable
+- Bachelor HES dans la branche
+spécifique
+- Brevet fédéral
+- Diplôme de capacité professionnelle
+d'un conservatoire
+- Bachelor HES dans une branche et
+enseignant une autre branche avec
+formation pédagogique
+- Diplôme d’enseignement spécialisé
+reconnu CDIP
+- Diplôme cantonal d’enseignement
+spécialisé
+- Diplôme cantonal EF / TM / arts
+visuels / musique avec formation
+pédagogique
+- Bachelor académique avec une
+branche enseignable
+- Bachelor HES dans la branche
+spécifique
+
+14
+
+89’984.-
+
+130’477.-
+
+17
+
+80’158.-
+
+116’229.-
+
+15
+
+78’277.-
+
+113’502.-
+
+405.3
+- 12 - Brevet fédéral
+- Diplôme de capacité profes-sionnelle
+d'un conservatoire sans formation
+pédagogique
+- Formation pédagogique Primaire (et
+attestation d'ins-cription à la formation
+académique manquante)
+- Bachelor académique sans branche
+enseignable avec formation
+pédagogique
+- Bachelor académique sans branche
+enseignable sans formation
+pédagogique
+- Sans diplôme académique ou
+formation inférieure au bachelor
+académique avec formation
+pédagogique
+Sans diplôme académique ou
+formation inférieure au bachelor
+académique pour l'enseignement des
+travaux manuels ou de l'économie
+familiale sans formation
+pédagogique
+Secondaire - Master académique/HES dans la
+2 (général) branche enseignable
+- Diplôme fédéral
+- Diplôme de capacité profes-sionnelle
+d’un conservatoire avec formation
+pédagogique
+- Master académique/HES dans la
+branche enseignable
+- Diplôme fédéral
+- Diplôme de capacité professionnelle
+d’un conservatoire sans formation
+pédagogique
+- Brevet fédéral
+- Bachelor académique/HES
+- Diplôme d'enseignement secondaire
+(DES) avec formation pédagogique
+Sans diplôme académique ou
+formation inférieure au bachelor
+académique avec formation
+pédagogique
+- Brevet fédéral
+- Bachelor académique/HES
+- Diplôme d'enseignement secondaire
+(DES) sans formation pédagogique
+Sans diplôme ou formation inférieure
+au bachelor académique sans
+formation pédagogique
+
+19
+
+73’780.-
+
+106’981.-
+
+21
+
+66’113.-
+
+95’864.-
+
+9
+
+104'792.-
+
+151'949.-
+
+10
+
+87'963.-
+
+127'547.-
+
+11
+
+82'081.-
+
+119'018.-
+
+12
+
+80'158.-
+
+116'229.-
+
+13
+
+66'113.-
+
+95'864.-
+
+405.3
+- 13 Secondaire Master académique/HES avec la
+2 (profes- formation pédagogique
+sionnel)
+- Bachelor académique/HES
+- Diplôme fédéral/maîtrise fédérale
+avec la formation pédagogique
+- Ecole supérieure (ES)
+- Brevet fédéral avec la formation
+pédagogique
+
+3
+
+104'792.-
+
+151'949.-
+
+5
+
+96'057.-
+
+139'283.-
+
+6
+
+89'984.-
+
+130'477.-
+
+Certificat fédéral de capacité avec la
+formation pédagogique
+
+7
+
+82'081.-
+
+119'018.-
+
+Fonction de Conseiller pédagogique de
+diretion
+l'enseignement spécialisé
+et/ou de
+Inspecteur de la scolarité obligatoire
+surveillance
+Inspecteur du secondaire II général et
+professionnel
+Directeur d'une école du secondaire II
+général et professionnel
+Chef de section d'une école
+professionnelle
+
+30
+
+98'171.-
+
+142'347.-
+
+29
+28
+
+104'792.119'408.-
+
+151'949.173'141.-
+
+28
+
+119'408.-
+
+173'141.-
+
+2
+
+107'099.-
+
+155'294.-
+
+référence année 2010
 
 Powered by TCPDF (www.tcpdf.org)
-
-Traitement
-Minimum
-81 540.-
-
-Annuel
-Maximum
-118 233.-
-
-81 540.78 068.-
-
-118 233.113 199.-
-
-71 560.-
-
-103 762.-
-
-71 560.-
-
-103 762.-
-
-54 738.-
-
-79 370.-
