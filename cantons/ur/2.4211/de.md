@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "2.4211"
 title: "PERSONALVERORDNUNG"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/89851/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/89852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18118"
 format: "pdf"
 ---
 
 2.4211
 PERSONALVERORDNUNG (PV)
-(vom 15. Dezember 1999 1 ; Stand am 1. Januar 2012)
+(vom 15. Dezember 1999 1 ; Stand am 1. August 2012)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
@@ -1246,8 +1246,8 @@ Anhang 2 46
 ___________
 46
 
-Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 2009
-(AB vom 19. September 2008).
+Fassung gemäss LRB vom 25. Mai 20122, in Kraft gesetzt auf den 1. August 2012
+(AB vom 3. Juni 2011).
 
 24
 
