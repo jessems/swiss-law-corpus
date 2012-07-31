@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1222"
 title: "VERORDNUNG über Beiträge des Kantons an die Volksschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/88003/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/88005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17833"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 VERORDNUNG
 über Beiträge des Kantons an die Volksschulen
 (Schulische Beitragsverordnung, VBV)
-(vom 24. September 2007 1 ; Stand am 1. Januar 2008)
+(vom 24. September 2007 1 ; Stand am 1. August 2012)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 67 des Schulgesetzes vom 2. März 1997 2 und auf Artikel
@@ -36,19 +36,21 @@ Beitragsvoraussetzungen
 
 die Bestimmungen der Schulgesetzgebung, namentlich die Bestimmungen
 dieser Verordnung, einhält.
-2 Die zuständige Direktion40 kann mit der Beitragsverfügung Bedingungen
+2 Die zuständige Direktion 4 kann mit der Beitragsverfügung Bedingungen
 und Auflagen verbinden.
 3 Vom Kanton geleistete Beiträge können ganz oder teilweise zurückgefordert werden, wenn sich nachträglich zeigt, dass die Bestimmungen der
 Schulgesetzgebung oder die Bedingungen und Auflagen der Beitragsverfügung von der Gemeinde nicht eingehalten worden sind.
 
 ___________
 1
-2
-3
 
 AB vom 5. Oktober 2007
 RB 10.1111
+3
 RB 1.1101
+4
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+2
 
 1
 
@@ -71,7 +73,7 @@ rin und Schüler:
 a) Kindergartenstufe 2 700 Franken;
 b) Primarstufe 3 600 Franken;
 c) Oberstufe 4 800 Franken.
-2 Besucht eine Schülerin oder ein Schüler im Rahmen einer Kreisschullösung nach Artikel 3 der Schulverordnung 4 den Unterricht ausserhalb der
+2 Besucht eine Schülerin oder ein Schüler im Rahmen einer Kreisschullösung nach Artikel 3 der Schulverordnung 5 den Unterricht ausserhalb der
 Gemeinde, in der sie oder er schulpflichtig ist, wird ein zusätzlicher Beitrag
 von 600 Franken pro Schülerin und Schüler geleistet. Der Beitrag wird zu
 zwei Dritteln der abgebenden Gemeinde und zu einem Drittel der aufnehmenden Gemeinde ausgerichtet. Findet der Schulbesuch ausserhalb des
@@ -85,33 +87,37 @@ Artikel 4
 
 Beitragsberechtigte Schülerinnen und Schüler
 
-1 Der Beitrag wird für jene Schülerinnen und Schüler ausgerichtet, die in der
+1 Der Beitrag wird jener Gemeinde ausbezahlt, in welcher gemäss Artikel 25
 
-entsprechenden Gemeinde schulpflichtig sind.
+Absatz 1 des Schulgesetzes die Schulpflicht zu erfüllen ist. Dies gilt auch für
+jene Schülerinnen und Schüler, die noch nicht oder nicht mehr schulpflichtig
+sind. 6
 2 Keine Beiträge werden ausgerichtet:
-
 a) für Schülerinnen und Schüler, die die ersten drei Klassen der Kantonalen
 Mittelschule Uri besuchen;
 b) für Schülerinnen und Schüler, die eine ausserkantonale Mittel- oder
 Volksschule besuchen, bei der der Kanton die entsprechenden Kosten
 aufgrund von Schulgeldabkommen übernimmt und sich die entsprechende Gemeinde nicht an den Kosten nach Artikel 10 Absatz 1 der
-Verordnung über das sonderpädagogische Angebot im Kanton Uri 5 zu
+Verordnung über das sonderpädagogische Angebot im Kanton Uri 7 zu
 beteiligen hat.
+___________
+5
+
+10.1115
+Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012
+(AB vom 19. Oktober 2007).
+7
+10.1611
+6
+
+2
+
+10.1222
 Artikel 5
 
 Auszahlung
 
 Die Auszahlung erfolgt in monatlichen Raten.
-___________
-4
-5
-
-10.1115
-10.1611
-
-2
-
-10.1222
 2. Abschnitt:
 
 Beitrag an die Weiterbildung der Lehrpersonen
@@ -157,6 +163,10 @@ Zuteilung an die Gemeinden
 
 Der Erziehungsrat bestimmt, wie die verfügbaren finanziellen Mittel auf die
 einzelnen Gemeinden verteilt werden. Er kann Pauschalen einführen.
+
+3
+
+10.1222
 3. Abschnitt:
 
 Beiträge an die Schulversuche
@@ -166,9 +176,6 @@ Artikel 10
 Schulversuche
 
 Schulversuche dienen der Erprobung neuer Unterrichtsmethoden, Unterrichtsformen und Unterrichtsfächer sowie der Schulentwicklung.
-3
-
-10.1222
 Artikel 11
 
 Beitragsvoraussetzungen
@@ -217,6 +224,9 @@ Beitragsleistung
 übergreifenden Aktivitäten.
 2 Der Regierungsrat regelt, für welche Bereiche Beiträge geleistet werden.
 
+4
+
+10.1222
 3. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -226,31 +236,30 @@ Artikel 17
 Vollzug
 
 Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vollziehen diese Verordnung.
-4
-
-10.1222
 Artikel 18
 
 Aufhebung bisherigen Rechts
 
 Folgende Rechtserlasse werden aufgehoben:
 1. Verordnung vom 31. März 2004 über allgemeine Beiträge des Kantons
-an die Volksschulen (Schulische Beitragsverordnung, VBV) 6 ,
+an die Volksschulen (Schulische Beitragsverordnung, VBV) 8 ,
 2. Verordnung vom 23. Februar 1983 über die Beitragsleistung des Kantons an Schulanlagen.
 Artikel 19
 
 Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 7 . Er kann sie schrittweise in Kraft setzen.
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 9 . Er kann sie schrittwei-
+
+se in Kraft setzen.
 
 Im Namen des Landrats
 Der Präsident: Leo Arnold
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-6
-7
+8
+9
 
 RB 10.1222
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2008 (AB vom 25. Januar 2008).
