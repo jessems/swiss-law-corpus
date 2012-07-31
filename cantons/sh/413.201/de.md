@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/73181/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/73183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
 format: "pdf"
 ---
@@ -80,11 +80,10 @@ bisherigen Schule (wenn möglich durch den Klassenlehrer oder die
 Klassenlehrerin) vertreten sein. Sie nimmt mit beratender Stimme
 und Antragsrecht an den Verhandlungen teil.
 § 5
-Schülerinnen und Schüler aus anderen schweizerischen Mittelschulen, welche mit einer eidgenössischen anerkannten Maturität
+1 Schülerinnen und Schüler aus anderen schweizerischen Mittelschulen, welche mit einer eidgenössischen anerkannten Maturität
 abschliessen, können jederzeit prüfungsfrei eintreten.
-2 Die genauen Übertrittsbedingungen – auch aus allen übrigen Mittelschulen – werden von der Rektoratskommission festgelegt.
-1
-
+2
+Die genauen Übertrittsbedingungen – auch aus allen übrigen Mittelschulen – werden von der Rektoratskommission festgelegt.
 § 6
 Nach Erfüllung der obligatorischen Schulzeit ist ein Austritt aus der
 Schule jederzeit möglich. Er erfolgt gestützt auf die schriftliche Mitteilung eines Inhabers der elterlichen Gewalt, bzw. der mündigen
@@ -97,8 +96,7 @@ und Kultur
 2
 
 § 6a
-1
-Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet die Rektoratskommission auf Antrag der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
+1 Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet die Rektoratskommission auf Antrag der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -106,15 +104,15 @@ Promotions- und Maturitätsverordnung
 
 413.201
 
+2
 Die Voraussetzungen für die Aufnahme sind im entsprechenden
 Reglement der Rektoratskommission geregelt.
-
-2
 
 17)
 
 § 6b
-1 Über die Aufnahme in Ausbildungsgänge, die zu einer zweispra- Zweisprachige
+1
+Über die Aufnahme in Ausbildungsgänge, die zu einer zweispra- Zweisprachige
 chigen Maturität führen (Immersionsunterricht und Maturité bilin- Maturität
 gue), entscheidet die Schulleitung.
 2 Das Nähere betreffend diese beiden Ausbildungsgänge regelt die
@@ -122,8 +120,7 @@ Schulleitung durch Reglement.
 
 B. Aufnahme in die erste Klasse
 § 7
-1
-Voraussetzung für den Eintritt in die erste Klasse ist die erfolgrei- Vorausche Absolvierung der 2. Klasse der Sekundarschule. Für den Ein- setzungen
+1 Voraussetzung für den Eintritt in die erste Klasse ist die erfolgrei- Vorausche Absolvierung der 2. Klasse der Sekundarschule. Für den Ein- setzungen
 tritt in das Ausbildungsprofil S (sprachlich-altsprachlich) ist zudem
 der Besuch des Unterrichts in Latein gemäss Stundentafel der Se9)
 kundarschule erforderlich.
@@ -144,13 +141,11 @@ b) für das Ausbildungsprofil S (sprachlich-altsprachlich):
 - Mathematik.
 2 Es wird schriftlich geprüft.
 § 9
-Die Prüfung erstreckt sich über den Stoff der ersten und zweiten Prüfungsstoff
+1 Die Prüfung erstreckt sich über den Stoff der ersten und zweiten Prüfungsstoff
 Klasse der Sekundarschule.
 2 Schülerinnen und Schülern, die erst nach der 3. Sekundarklasse
 in die 1. Klasse der Maturitätsschule eintreten wollen, können auch
 Aufgaben aus dem Stoff der 3. Sekundarklasse gestellt werden.
-1
-
 Schaffhauser Rechtsbuch 1997
 
 1/2010
@@ -161,7 +156,8 @@ Schaffhauser Rechtsbuch 1997
 
 Promotions- und Maturitätsverordnung
 
-3 Über die genaue Abgrenzung des Prüfungsstoffes verständigt
+3
+Über die genaue Abgrenzung des Prüfungsstoffes verständigt
 sich die Kantonsschule mit der Sekundarschule.
 
 Durchführung
@@ -195,7 +191,8 @@ Probezeit
 § 12
 1 Die Probezeit dauert höchstens ein Semester und verläuft in zwei
 Phasen.
-2 Nach 11 bis 13 Schulwochen erfolgt die erste Promotion. Die
+2
+Nach 11 bis 13 Schulwochen erfolgt die erste Promotion. Die
 Rektoratskommission bestimmt die Dauer dieser ersten Phase. Erreicht eine Schülerin oder ein Schüler in den Ausbildungsprofilen
 M und N in den Aufnahmeprüfungsfächern Deutsch, Französisch
 und Mathematik oder im Ausbildungsprofil S in den Aufnahmeprüfungsfächern Deutsch, Latein und Mathematik nicht mindestens
@@ -210,7 +207,8 @@ Promotions- und Maturitätsverordnung
 
 413.201
 
-3 Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über die definitive Aufnahme oder Abweisung nach den ordentlichen Promotionsbedingungen (§ 23 und § 24).
+3
+Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über die definitive Aufnahme oder Abweisung nach den ordentlichen Promotionsbedingungen (§ 23 und § 24).
 4
 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Rektoratskommission empfehlen, die Probezeit für einzelne Schülerinnen und Schüler zu verlängern. Die
 Rektoratskommission entscheidet und bestimmt die Dauer der
@@ -235,10 +233,12 @@ und
 und durchgeführt.
 Durchführung
 § 16
-1 Provisorische Aufnahme erfolgt, wenn die Durchschnittsnote in Aufnahme
+1
+Provisorische Aufnahme erfolgt, wenn die Durchschnittsnote in Aufnahme
 den Prüfungsfächern mindestens 4 beträgt. Bei Prüfungsversagen
 kann die Prüfungskonferenz die provisorische Aufnahme auf begründeten Antrag der Schulleitung hin beschliessen.
-2 Bei unvollständiger Vorbildung entscheidet bei Nichtbestehen der
+2
+Bei unvollständiger Vorbildung entscheidet bei Nichtbestehen der
 Prüfung die Prüfungskonferenz über die provisorische Aufnahme.
 Sie kann nur erfolgen, wenn eine erfolgreiche Nacharbeit im Laufe
 eines Semesters möglich scheint.
@@ -265,8 +265,7 @@ Für gute Schülerinnen und Schüler aus der FMS kann die Zahl
 der Prüfungsfächer reduziert werden.
 Die Bedingungen zur Zulassung zu dieser reduzierten Prüfung und die Modalitäten der Prüfung legt die Rektoratskommission fest. Die Aufnahme ist auf Beginn jedes Semesters möglich, spätestens jedoch zu Beginn der 2.
 Klasse.
-2
-Die provisorische Aufnahme erfolgt, wenn die Durchschnittsnote
+2 Die provisorische Aufnahme erfolgt, wenn die Durchschnittsnote
 mindestens 4 beträgt. Dabei wird in den Prüfungsfächern ohne
 Vornote die Prüfungsnote, bei den Ergänzungsprüfungen der
 Durchschnitt aus der Prüfungsnote und der letzten Zeugnisnote,
@@ -314,13 +313,11 @@ II.
 Übertritt innerhalb der Maturitätsschule
 
 § 21
-1
-Schülerinnen und Schüler, welche auf gleicher Stufe in ein ande- Wechsel des
+1 Schülerinnen und Schüler, welche auf gleicher Stufe in ein ande- Wechsel des
 res Ausbildungsprofil übertreten wollen, müssen in denjenigen Ausbildungsprofils oder des
 Promotionsfächern, welche im zukünftigen Profil für sie neu sind Schwerpunktoder wesentlich andere Anforderungen stellen, eine Prüfung able- faches
 gen. Dieselbe Regelung gilt auch für den Wechsel des Schwerpunktfaches.
-2
-Der Übertritt oder der Wechsel des Schwerpunktfaches ist nur
+2 Der Übertritt oder der Wechsel des Schwerpunktfaches ist nur
 auf Beginn eines Schulsemesters möglich, spätestens jedoch zu
 Beginn der 3. Klasse.
 3 Der Übertritt auf gleicher Stufe ist nur durch definitive Aufnahme
@@ -333,7 +330,8 @@ Schülerin oder der Schüler definitiv oder provisorisch promoviert
 wird und in der Prüfung im neuen Schwerpunktfach mindestens die
 Note 4 erreicht. Für den im nächsten Semester gültigen Promotionsstatus wird im Schwerpunktfach die Prüfungsnote eingesetzt.
 5 Über den Übertritt gemäss Abs. 1 bis 4 entscheidet die Prüfungskonferenz.
-6 Über den Wechsel des Schwerpunktfachs und über den Übertritt
+6
+Über den Wechsel des Schwerpunktfachs und über den Übertritt
 in ein anderes Ausbildungsprofil nach einer Remotion entscheidet
 die Rektoratskommission.
 
@@ -349,7 +347,7 @@ jedem Fall die Leistungen über das ganze Schuljahr.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 7
 
@@ -357,7 +355,8 @@ Schaffhauser Rechtsbuch 1997
 
 Promotions- und Maturitätsverordnung
 
-2 Die Leistungen werden in ganzen und halben Noten ausgedrückt.
+2
+Die Leistungen werden in ganzen und halben Noten ausgedrückt.
 6 ist die höchste und 1 die tiefste Note. Noten unter 4 stehen für
 ungenügende Leistungen.
 
@@ -375,9 +374,11 @@ Remotion
 § 23
 1 Promotionsfächer sind die Grundlagenfächer, nämlich: Deutsch,
 Französisch, die 2. Fremdsprache (Latein oder Englisch), Mathematik, Physik, Biologie, Chemie, Geschichte/Staatskunde, Geographie/Geologie, Bildnerisches Gestalten, Musik.
-2 Weitere Promotionsfächer sind: Sport (ab dem 2. Semester der
-1. Klasse), Einführung in Wirtschaft und Recht, das Schwerpunkt19)
-fach und das Ergänzungsfach.
+2 Weitere Promotionsfächer sind: Englisch in der 1. Klasse des
+Ausbildungsprofils S, Sport (ab dem 2. Semester der 1. Klasse),
+Einführung in Wirtschaft und Recht, das Schwerpunktfach und das
+19)
+Ergänzungsfach.
 § 24
 Eine Schülerin oder ein Schüler der Maturitätsschule wird definitiv
 promoviert, wenn
@@ -385,9 +386,9 @@ a) in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 na
 14)
 b) nicht mehr als vier Noten unter 4 erteilt wurden.
 § 25
-1
-Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch Beschluss der Promotionskonferenz.
-2 Die definitive Promotion erfolgt, wenn die Zeugnisnoten den ordentlichen Promotionsbedingungen genügen. Sind die Bedingungen für die definitive Promotion gemäss § 24 nicht erfüllt, wird in
+1 Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch Beschluss der Promotionskonferenz.
+2
+Die definitive Promotion erfolgt, wenn die Zeugnisnoten den ordentlichen Promotionsbedingungen genügen. Sind die Bedingungen für die definitive Promotion gemäss § 24 nicht erfüllt, wird in
 den ersten beiden Jahren für die Dauer eines Semesters ein Provisorium verfügt. Genügen die Leistungen auch nach Ablauf dieses
 Semesters nicht, erfolgt die Remotion.
 3 Am Ende der 3. Klasse kann aufgrund der ordentlichen Promotionsbedingungen nur eine definitive Promotion oder eine Remotion
@@ -398,22 +399,23 @@ larweg.
 Rektoratskommission entscheidet und bestimmt die Dauer der
 10)
 Verlängerung.
-6
-6)
-Eine freiwillige Repetition zählt als Remotion.
 
 Schaffhauser Rechtsbuch 1997
 
-Promotions- und Maturitätsverordnung
-
 413.201
 
-7 Wird bei Absolvierenden des Förderprogramms Sport und Kultur
+Promotions- und Maturitätsverordnung
+6
+
+6)
+
+Eine freiwillige Repetition zählt als Remotion.
+7
+Wird bei Absolvierenden des Förderprogramms Sport und Kultur
 ein Schuljahr auf zwei Jahre aufgeteilt, so erfolgt die Promotion
 nach den ordentlichen Promotionsbedingungen dann, wenn das
 12)
 ganze Schuljahr absolviert ist.
-
 § 26
 Die Leistungen der provisorisch promovierten Schülerinnen und Zwischenbericht
 Schüler werden jeweils nach einem Quartal in einem schriftlichen
@@ -425,10 +427,9 @@ Zwischenbericht beurteilt.
 Repetentinnen und Repetenten werden nur provisorisch in eine Repetition
 entsprechend tiefere Klasse aufgenommen.
 § 28
-Die zweite Remotion führt zum Ausschluss aus der Schule.
+1 Die zweite Remotion führt zum Ausschluss aus der Schule.
 2
 Das Nichtbestehen der Maturität gilt nicht als Remotion.
-1
 
 Ausschluss
 
@@ -442,17 +443,17 @@ werden. Diese Zensuren bedürfen eines Beschlusses der Promotionskonferenz.
 12)
 
 § 29a
-1
-Insbesondere bei ungenügenden schulischen oder sportlichen Ausschluss aus
+1 Insbesondere bei ungenügenden schulischen oder sportlichen Ausschluss aus
 Förderbzw. kulturellen Leistungen oder bei Verletzung von Richtlinien dem
 programm Sport
 können Schülerinnen und Schüler aus dem Förderprogramm Sport und Kultur
 und Kultur ausgeschlossen werden. Die Rektoratskommission entscheidet auf Antrag der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
-2 Näheres regelt das entsprechende Reglement der Rektoratskommission.
+2
+Näheres regelt das entsprechende Reglement der Rektoratskommission.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 9
 
@@ -468,8 +469,7 @@ und in den Freifächern
 Maturaarbeit
 
 § 30
-1
-Die Maturaarbeit wird mit einer Note und der näheren Bezeich14)
+1 Die Maturaarbeit wird mit einer Note und der näheren Bezeich14)
 nung (Thema) ins Maturzeugnis eingetragen.
 2
 15)
@@ -519,13 +519,12 @@ Promotions- und Maturitätsverordnung
 413.201
 
 § 34
-Die Maturitätsprüfung steht unter Aufsicht der Maturitätsprüfungs- Maturitätsprüfungskommission.
+1 Die Maturitätsprüfung steht unter Aufsicht der Maturitätsprüfungs- Maturitätsprüfungskommission.
 kommission
-2 Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates
+2
+Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates
 als Präsident bzw. Präsidentin, zwei Mitglieder der Aufsichtskommission, der Rektor bzw. die Rektorin und ein weiteres Mitglied der
 Rektoratskommission.
-1
-
 § 35
 1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach Maturitätsfächer
 14)
@@ -544,17 +543,15 @@ Recht, Informatik und Sport.
 Fächer
 
 § 36
+1 Es wird in fünf Fächern geprüft.
 Prüfungsfächer
-Es wird in fünf Fächern geprüft.
-2
-Die vorgegebenen Prüfungsfächer sind: Deutsch, Französisch,
+2 Die vorgegebenen Prüfungsfächer sind: Deutsch, Französisch,
 Mathematik und das gewählte Schwerpunktfach.
 3 Beim 5. Prüfungsfach kann gewählt werden zwischen dem Ergänzungsfach oder den übrigen Grundlagenfächern, die im letzten
 Jahr vor der Matur besucht und mindestens zwei Jahre unterrichtet
 worden sind.
-4 In allen fünf Prüfungsfächern wird schriftlich und mündlich geprüft.
-1
-
+4
+In allen fünf Prüfungsfächern wird schriftlich und mündlich geprüft.
 § 37
 Die Prüfung wird in der Regel von der Lehrkraft vorbereitet und ab- Vorbereitung
 genommen, die im letzten Schuljahr das betreffende Fach unter- und
@@ -598,14 +595,15 @@ Die Dauer wird von der Rektoratskommission festgelegt.
 § 39
 Der Rektor bzw. die Rektorin entscheidet auf Antrag der Fachlehrerinnen und Fachlehrer über die erlaubten Hilfsmittel.
 § 40
-1 Vor Beginn der Prüfung wird für jedes Maturitätsfach aufgrund der
+Vor Beginn der Prüfung wird für jedes Maturitätsfach aufgrund der
 Leistungen im letzten Ausbildungsjahr die Erfahrungsnote festge15)
 stellt. …
 2
 Die Maturitätsnote ergibt sich als Durchschnitt aus der Erfahrungs- und der Prüfungsnote. In Fächern, in denen nicht geprüft
 wird, ist die mathematisch gerundete Erfahrungsnote die Maturi5)
 tätsnote.
-3 Die Prüfungsnoten und die Maturitätsnoten werden in ganzen
+3
+Die Prüfungsnoten und die Maturitätsnoten werden in ganzen
 oder halben Zahlen ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 4
 Liegt die Maturitätsnote eines Prüfungsfaches genau in der Mitte
@@ -613,6 +611,8 @@ zwischen zwei möglichen Schlussnoten, beantragt die prüfende
 Fachlehrerin oder der prüfende Fachlehrer die Schlussnote und
 5)
 die Maturitätsprüfungskommission entscheidet darüber.
+1
+
 § 41
 14)
 Die Maturität ist bestanden, wenn in den Maturitätsfächern:
@@ -680,7 +680,8 @@ Schaffhauser Rechtsbuch 1997
 
 Promotions- und Maturitätsverordnung
 
-4 Das Verfahren richtet sich nach den Vorschriften des Gesetzes
+4
+Das Verfahren richtet sich nach den Vorschriften des Gesetzes
 3)
 über den Rechtsschutz in Verwaltungssachen .
 
@@ -762,12 +763,12 @@ am 1. Januar 2008 (Amtsblatt 2008, S. 29).
 1. August 2009 (Amtsblatt 2008, S. 1781).
 18) Fassung gemäss ERB vom 26. Januar 2011, in Kraft getreten am
 1. Februar 2011 (Amtsblatt 2011, S. 147).
-19) Fassung gemäss ERB vom 25. Mai 2011, in Kraft getreten am
-1. August 2011 (Amtsblatt 2011, S. 736).
+19) Fassung gemäss ERB vom 25. Januar 2012, in Kraft getreten am
+1. August 2012 (Amtsblatt 2012, S. 179).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 15
 
