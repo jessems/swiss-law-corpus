@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2011-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/3856/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/3966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.09.2011)
+Vom 27.09.1992 (Stand 01.08.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 3 Subsidiäres Recht
 
-<sup>1</sup> Für die Lehrkräfte der Volksschule und der kommunalen Kindergärten gilt das Gesetz, soweit die einschlägige Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als subsidiäres Recht.
+<sup>1</sup> Für die Lehrkräfte der Volksschule gilt das Gesetz, soweit die einschlägige Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als subsidiäres Recht.\*
 
 ###### § 4 Gleiche Rechte für Mann und Frau
 
@@ -701,6 +701,7 @@ GS 92, 594
 | 22.03.2011 | 01.09.2011 | § 26<sup>bis</sup> | eingefügt | GS 9, 2011 |
 | 22.03.2011 | 01.09.2011 | § 27 Abs. 1 | geändert | GS 9, 2011 |
 | 22.03.2011 | 01.09.2011 | § 27 Abs. 2 | aufgehoben | GS 9, 2011 |
+| 24.01.2012 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2012, 5 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -710,6 +711,7 @@ GS 92, 594
 | § 2 Abs. 1 | 12.05.2004 | 01.01.2006 | geändert | - |
 | § 2 Abs. 3 | 12.05.2004 | 01.01.2006 | geändert | - |
 | § 2 Abs. 6 | 31.01.2007 | 25.05.2007 | aufgehoben | - |
+| § 3 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 7 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 7 Abs. 3 | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 8 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
