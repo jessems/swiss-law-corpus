@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.300"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/2214/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/2217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/779"
 format: "pdf"
 ---
@@ -131,8 +131,7 @@ die Infrastrukturkosten (inkl. Zins- und Kapitalkosten), abzüglich allfälliger
 III. Auszubildende
 Art. 8
 1
-Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkom- Nicht beitragsrechtigte
-menskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der be
+Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkom- Nicht beitragsmenskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der berechtigte
 Auszubildende
 beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als
 beitragsberechtigt anerkannt worden ist, haben keinen Anspruch auf
@@ -168,7 +167,6 @@ Bei Auszubildenden, die vom Bund nicht anerkannte tertiäre Bildungsgänge besuc
 Artikel 4 massgebende Wohnsitz für die ganze Ausbildungsdauer.
 
 IV. Vollzug
-
 Anmeldeverfahren
 
 Rechnungsstellung der
@@ -201,8 +199,8 @@ RSA 2009
 
 Art. 12
 1
-Die Konferenz der Abkommenskantone setzt sich aus je einer Konferenz der
-bkommensVertretung der Kantone zusammen, die dem Abkommen beigetreten sind. A
+Die Konferenz der Abkommenskantone setzt sich aus je einer Vertretung Konferenz der
+Abkommensder Kantone zusammen, die dem Abkommen beigetreten sind.
 kantone
 2
 Ihr obliegen die folgenden Aufgaben:
@@ -266,7 +264,6 @@ Die Konferenz der Abkommenskantone entscheidet endgültig über allfällige Stre
 Abkommens ergeben.
 
 V. Übergangs- und Schlussbestimmungen
-
 Beitritt
 
 Inkrafttreten
@@ -569,8 +566,8 @@ Anhang II 1)
 Dieser Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und
 bezogen werden.
 
-1) Fassung gemäss Änderung vom 10. August 2011, in Kraft seit 1. August 2011
+1) Fassung gemäss Änderung vom 27. Juni 2012, in Kraft seit 1. August 2012
 
-(AGS 2011/5-6).
+(AGS 2012/5-10).
 
 12
