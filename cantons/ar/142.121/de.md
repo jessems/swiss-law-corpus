@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/707/show_as_json"
+version: "2012-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsverordnung, OrV)
 
-vom 31.05.2005 (Stand 01.06.2012)
+vom 31.05.2005 (Stand 01.08.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -406,7 +406,7 @@ verordnet:
 
 - a) Planung der Rahmenbedingungen und Wahrnehmung der zugewiesenen Aufgaben im Bereich der Volksschule (inklusive Sonderschule)
 - b) Förderung von Turnen und Sport
-- c) Administration der Sport-Toto-Beiträge
+- c) \* Administration der Sportfonds-Beiträge
 - d) \* Führung eines Zentrums für Schulpsychologie und therapeutische Dienste mit angegliederter Kinderschutzgruppe
 - e) Gewährleistung des Zugangs zur tertiären Bildung im Rahmen der gesetzlichen Vorgaben
 - f) Aufsicht über die Berufsbildung
@@ -740,6 +740,7 @@ Lf. Nr. / Abl. 904
 | 03.05.2011 | 01.09.2011 | Art. 42 Abs. 3, d) | geändert | 1194 / 2011, S. 989 |
 | 13.12.2011 | 01.01.2012 | Art. 42 Abs. 4, d) | geändert | 1200 / 2011, S. 1452 |
 | 24.01.2012 | 01.06.2012 | Art. 44 Abs. 8, a), 2. | geändert | 1204 / 2012, S. 172 |
+| 26.06.2012 | 01.08.2012 | Art. 42 Abs. 3, c) | geändert | 1227 / 2012, S. 860 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -763,6 +764,7 @@ Lf. Nr. / Abl. 904
 | Art. 42 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 42 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 42 Abs. 3, c) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 42 Abs. 3, d) | 03.05.2011 | 01.09.2011 | geändert | 1194 / 2011, S. 989 |
 | Art. 42 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 4, d) | 13.12.2011 | 01.01.2012 | geändert | 1200 / 2011, S. 1452 |
