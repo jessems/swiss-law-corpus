@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/412.103-073.html"
+version: "2012-08-01"
+source: "https://zh.odat.ch/cc/412.103-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -74,7 +74,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>2</sup> Auf der Sekundarstufe legen die Gemeinden Art und Umfang der Integrativen Förderung fest.
 
-<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch die Bildungsdirektion.
+<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch das Volksschulamt.[^6]
 
 ## B. Therapien
 
@@ -175,18 +175,18 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 21 Bewilligung
 
-<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung der Bildungsdirektion.
+<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.[^6]
 
 <sup>2</sup> Diese wird erteilt, wenn
 
-- a. die Sonderschule über ein von der Bildungsdirektion genehmigtes Rahmenkonzept verfügt,
+- a. [^6] die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
 - b. das an der Sonderschule tätige Personal über die zur Erfüllung ihrer Aufgaben notwendige Ausbildung verfügt,
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^6] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^7] Anwendung.
 
-###### § 22[^7] Integrierte Sonderschulung
+###### § 22[^8] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
@@ -196,7 +196,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>4</sup> Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen. Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in Zusammenarbeit mit der Regelschule.
 
-<sup>5</sup> Die Bildungsdirektion regelt die Einzelheiten.
+<sup>5</sup> Das Volksschulamt regelt die Einzelheiten.[^6]
 
 ###### § 23 Einzelunterricht
 
@@ -210,7 +210,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Die Prüfung einer sonderpädagogischen Massnahme setzt eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
 
-<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Die Bildungsdirektion regelt das Verfahren.
+<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.[^6]
 
 ###### § 25 Abklärung
 
@@ -228,7 +228,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>5</sup> Steht eine stationäre Massnahme zur Diskussion, sind in der Regel die Organe der Jugendfürsorge einzubeziehen.
 
-<sup>6</sup> Die Bildungsdirektion bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.
+<sup>6</sup> Das Volksschulamt bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.[^6]
 
 ###### § 26 Entscheidung
 
@@ -248,7 +248,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^7]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^8]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -286,7 +286,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^8] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^9] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -298,6 +298,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^3]: LS 412.100.
 [^4]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
 [^5]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^6]: LS 412.101.
-[^7]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^8]: LS 412.100.2.
+[^6]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^7]: LS 412.101.
+[^8]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^9]: LS 412.100.2.
