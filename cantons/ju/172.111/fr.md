@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/48742/fr"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/48743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -856,29 +856,38 @@ administratives
 
 Art. 6844) Le Département comprend :
 
-a)44)
-mesures visant à assurer le droit à l'enseignement et à la formation;
-bis 46)
-a )
-coordination entre la scolarité obligatoire et la formation;
+a)44) mesures visant à assurer le droit à l'enseignement et à la formation;
+abis)46) coordination entre la scolarité obligatoire et la formation;
 ater)46) mesures d'encouragement du perfectionnement professionnel;
-b) soutien aux activités culturelles;
-c) conservation et mise en valeur du patrimoine;
-d) encouragement de l'éducation des adultes;
-e) encouragement de la pratique générale du sport;
-f) toute autre attribution conférée par la législation.
+b)
+soutien aux activités culturelles;
+c)
+conservation et mise en valeur du patrimoine;
+d)
+encouragement de l'éducation des adultes;
+e)
+encouragement de la pratique générale du sport;
+f)
+toute autre attribution conférée par la législation.
 
-a) le Service de l'enseignement de la préscolarité et de la scolarité
-obligatoire;
-b) le Service de la formation des niveaux secondaire ll et tertiaire;
-c) le Centre jurassien d'enseignement et de formation;
-d) un office dénommé "Centre d'orientation scolaire et professionnelle et de
-psychologie scolaire";
-e) l'Office de la culture;
+a)74)
+b)
+c)
+d)
+e)
+f)
+
+le Service de l'enseignement;
+le Service de la formation des niveaux secondaire ll et tertiaire;
+le Centre jurassien d'enseignement et de formation;
+un office dénommé "Centre d'orientation scolaire et professionnelle et
+de psychologie scolaire";
+l'Office de la culture;
+l'Office des sports.
 15
 
 172.111
-f) l'Office des sports.
+
 Conseil scolaire
 
 Art. 68a46) 1 Le Conseil scolaire est à la disposition du Département.
@@ -895,50 +904,39 @@ Art. 68b46) 1 Le Conseil de la formation est à la disposition du Département.
 
 Le Gouvernement définit dans une ordonnance sa composition, ses
 attributions et son fonctionnement.
-SECTION 2 : Service de l'enseignement de la préscolarité et de la
-scolarité obligatoire44)
+SECTION 2 : Service de l'enseignement44)74)
 Attributions
 
-Art. 6923)44) Le Service de l'enseignement de la préscolarité et de la scolarité
-obligatoire a les attributions suivantes :
-a)
-
-b)
-
-c)
-
+Art. 6923)44) Le Service de l'enseignement74) a les attributions suivantes :
+a)74) élaboration, en collaboration avec le Service juridique, de la législation
+relative à l'instruction publique pour la scolarité obligatoire;
+b)74) administration, gestion et coordination de l'ensemble des activités
+matérielles et pédagogiques des écoles primaires et secondaires;
+c)74) élaboration, à l’intention du Département des Finances, des plans
+financiers et du budget de l’enseignement de la scolarité obligatoire et
+traitement des affaires financières y relatives;
 d)
-e)
-f)
-g)
-h)69)
-
-i)
-j)
-
-élaboration, en collaboration avec le Service juridique, de la législation
-relative à l'instruction publique pour la préscolarité et la scolarité
-obligatoire;
-administration, gestion et coordination de l'ensemble des activités
-matérielles et pédagogiques des écoles enfantines, primaires et
-secondaires;
-élaboration, à l’intention du Département des Finances, des plans
-financiers et du budget de l’enseignement de la préscolarité et de la
-scolarité obligatoire et traitement des affaires financières y relatives;
 règlement des questions administratives concernant le corps
 enseignant, notamment le contrôle de son effectif;
+e)
 surveillance et conseil pédagogique des enseignants;
+f)
 surveillance, conseil et assistance administrative des directeurs et des
 autorités scolaires locales;
+g)
 traitement des subventions à affecter aux écoles privées, à l’exception
 des écoles des niveaux secondaire II et tertiaire;
+69)
+h)
 coordination avec divers services, notamment le Service de la formation
 des niveaux secondaire II et tertiaire, le Centre jurassien
 d'enseignement et de formation, le Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire, le Service de la santé
 publique, le Bureau de l’égalité entre femmes et hommes ainsi que
 l’Office des sports;
+i)
 éducation et formation des handicapés;
+j)
 toute autre attribution conférée par la législation.
 
 16
@@ -947,8 +945,7 @@ toute autre attribution conférée par la législation.
 
 Commissions
 
-Art. 7033)46) Sont subordonnées au Service de l'enseignement de la
-préscolarité et de la scolarité obligatoire :
+Art. 7033)46) Sont subordonnées au Service de l'enseignement74) :
 a) la commission de l’enseignement;
 b) la commission de coordination des mesures de pédagogie compensatoire;
 c) la commission d’orientation en matière de prolongation de la scolarité
@@ -965,37 +962,34 @@ Attributions
 Art. 7144) Le Service de la formation des niveaux secondaire II et tertiaire a
 les attributions suivantes :
 a)
-b)
-
-c)
-d)
-e)
-f)69)
-
-g)
-h)
-i)
-Section des
-bourses
 
 élaboration, en collaboration avec le Service juridique, de la législation
 relative à la formation dans les niveaux secondaire II et tertiaire;
+b)
 élaboration, à l’intention du Département des Finances, des plans
 financiers et du budget de l’enseignement de la postscolarité et de la
 formation et traitement des affaires financières y relatives;
+c)
 surveillance des apprentissages et contrôle des contrats
 d’apprentissage;
+d)
 organisation et direction des examens de fin d’apprentissage;
+e)
 traitement des subventions à affecter aux écoles privées des niveaux
 secondaire II et tertiaire;
-coordination avec le Service de l'enseignement de la préscolarité et de
-la scolarité obligatoire, le Centre jurassien d'enseignement et de
-formation, le Centre d'orientation scolaire et professionnelle et de
-psychologie scolaire, le Service de la santé publique, le Bureau de
-l'égalité entre femmes et hommes ainsi que l'Office des sports;
+f)69)74) coordination avec le Service de l'enseignement, le Centre jurassien
+d'enseignement et de formation, le Centre d'orientation scolaire et
+professionnelle et de psychologie scolaire, le Service de la santé
+publique, le Bureau de l'égalité entre femmes et hommes ainsi que
+l'Office des sports;
+g)
 traitement des dossiers concernant les hautes écoles;
+h)
 suivi du parcours de formation des étudiants jurassiens;
+i)
 toute autre attribution conférée par la législation.
+Section des
+bourses
 
 Art. 7244) 1 La Section des bourses est rattachée administrativement au
 Service de la formation des niveaux secondaire II et tertiaire.
@@ -1023,17 +1017,17 @@ Attributions
 
 Art. 72b44) Le Centre jurassien d'enseignement et de formation a les
 attributions suivantes :
-a) dispensation de l'enseignement de niveau secondaire II pour les filières de
-formation à plein temps en école ou dans le cadre d'apprentissage en
+a)
+
+dispensation de l'enseignement de niveau secondaire II pour les filières
+de formation à plein temps en école ou dans le cadre d'apprentissage en
 alternance et de niveau tertiaire, à l'exclusion de l'enseignement
 incombant aux hautes écoles;
 b) formation des adultes;
-c) coordination avec le Service de l'enseignement de la préscolarité et de la
-scolarité obligatoire, le Service de la formation des niveaux secondaire ll et
-tertiaire ainsi que le Centre d'orientation scolaire et professionnelle et de
-psychologie scolaire;
+c)74) coordination avec le Service de l'enseignement, le Service de la
+formation des niveaux secondaire ll et tertiaire ainsi que le Centre
+d'orientation scolaire et professionnelle et de psychologie scolaire;
 d) toute autre attribution conférée par la législation.
-
 Siège
 
 Art. 72c44) Le Centre jurassien d'enseignement et de formation a son siège à
@@ -2260,8 +2254,8 @@ Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1
 2003
 41)
 Abrogé(e)s par l'article 26, alinéa 4, de la loi du 19 mai 2004 sur la formation
-professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur depuis
-le 1er août 2004
+professionnelle en agriculture et en économie familiale, en vigueur depuis le 1er août 2004
+(RSJU 915.11)
 42)
 Nouvelle teneur selon le ch. l du décret du 4 décembre 2002, en vigueur depuis le
 1er janvier 2005
@@ -2356,6 +2350,9 @@ Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 
 Nouvelle teneur selon le ch. II de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
 1er juin 2012
+74)
+Nouvelle teneur selon le ch. II de la modification du 1er février 2012 de la loi scolaire, en
+vigueur depuis le 1er août 2012
 
 40
 
@@ -2472,7 +2469,7 @@ Attributions du chef du Département............................................
 Unités administratives .................................................................................................. 68
 Conseil scolaire.......................................................................................................... 68a
 Conseil de la formation .............................................................................................. 68b
-SECTION 2 : Service de l'enseignement de la préscolarité et de la scolarité obligatoire
+SECTION 2 : Service de l'enseignement
 Attributions ................................................................................................................... 69
 Commissions................................................................................................................ 70
 SECTION 2BIS : Service de la formation des niveaux secondaire ll et tertiaire
