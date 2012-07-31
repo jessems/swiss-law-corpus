@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.300"
 title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "it"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/47575/it"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/47577/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
@@ -27,10 +27,8 @@ La presente ordinanza si applica per edifici e impianti aventi diritto a Campo
 sussidi conformemente alla legge scolastica 2) e alla legge sulle scuole d'applicazione
 dell'infanzia 3).
 2
-La presente ordinanza vale per analogia per edifici e impianti aventi
-diritto a sussidi conformemente alla LFPFC 4).
+... 4)
 Art. 2
-1
 Il Dipartimento competente è il Dipartimento costruzioni, trasporti e Competenza
 foreste (DCTF).
 2
@@ -39,7 +37,9 @@ Esso assicura il coordinamento all'interno dell'Amministrazione e può
 coinvolgere i servizi cantonali competenti per l'esame e la rettifica delle
 domande inoltrate, segnatamente in relazione al fabbisogno scolastico.
 3
-Nel settore della formazione professionale, l'esecuzione compete all'Ufficio della formazione professionale (UCFP).
+... 5)
+1
+
 Art. 3
 Per l'aggiudicazione di commesse di costruzione, fornitura e servizi de- Appalti pubblici
 vono essere osservate le disposizioni della legislazione sugli appalti pubblici.
@@ -47,9 +47,25 @@ vono essere osservate le disposizioni della legislazione sugli appalti pubblici.
 1) CSC 421.000
 2) CSC 421.000
 3) CSC 420.500
-4) CSC 430.000
+4) Abrogazione
 
-1.7.2010
+giusta art. 13 dell'ordinanza
+CSC 430.150; entrata in vigore il 1° agosto 2012
+5) Abrogazione giusta art. 13 dell'ordinanza
+CSC 430.150; entrata in vigore il 1° agosto 2012
+1.8.2012
+
+sulle
+
+costruzioni
+
+LFPFC,
+
+sulle
+
+costruzioni
+
+LFPFC,
 
 1
 
@@ -117,7 +133,7 @@ sussidio cantonale.
 La garanzia di sussidio decade se i lavori di costruzione non vengono
 iniziati entro tre anni.
 
-1.7.2010
+1.8.2012
 
 Ordinanza sulle costruzioni scolastiche
 
@@ -171,7 +187,7 @@ vengono calcolate sulla base del programma degli spazi approvato.
 L'aliquota di costo per m2 di superficie utile viene determinata dal
 Governo e di norma stabilita quale forfetaria.
 
-1.7.2010
+1.8.2012
 
 3
 
@@ -245,7 +261,7 @@ pagamento a saldo.
 Il versamento degli acconti e dell'importo a saldo avviene nel limite dei
 mezzi messi a disposizione nel preventivo del Cantone.
 
-1.7.2010
+1.8.2012
 
 Ordinanza sulle costruzioni scolastiche
 
@@ -293,6 +309,6 @@ entrata in vigore
 
 1) AGS 2001, FUC 2001_4223
 
-1.7.2010
+1.8.2012
 
 5
