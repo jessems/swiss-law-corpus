@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.151.2"
 title: "Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.151.2/versions/3538/show_as_json"
+version: "2012-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.151.2/versions/3962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14959"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen
 
-Vom 20.06.1994 (Stand 01.08.2006)
+Vom 20.06.1994 (Stand 01.08.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülern und Schülerinnen an den Kantonsschulen einschliesslich der Seminarien für Lehrkräfte sowie des Kindergärtnerinnenseminars.
+<sup>1</sup> Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülerinnen und Schülern an den Kantonsschulen.\*
 
 ###### § 2 Schulgelder
 
@@ -37,14 +37,16 @@ beschliesst:
 
 <sup>1</sup> Es werden folgende Einschreibegebühren erhoben:
 
-- a) Allgemeine jährliche Einschreibegebühr: 30 Franken, zuzüglich Prämie für die Unfallversicherung;
+- a)\* Allgemeine jährliche Einschreibegebühr: 30 Franken;
 - b)\* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester:
   -  250 Franken für Klavier und Orgel;
   -  230 Franken für alle anderen Instrumente.
 
-###### § 4 Ausnahmen
+###### § 4 Befreiung von der Einschreibegebühr\*
 
-<sup>1</sup> Keine Einschreibegebühr für den Instrumentalunterricht zu bezahlen haben Schüler und Schülerinnen, wenn sie ein Seminar für Lehrkräfte beziehungsweise das Kindergärtnerinnenseminar besuchen oder wenn sie ab dem neunten Schuljahr bis zum Abschluss des Faches Musik als Maturitätsfach wählen.
+<sup>1</sup> Schüler und Schülerinnen, welche Musik als Maturitätsfach belegen, sind von der Einschreibegebühr für den Instrumentalunterricht des Erstinstrumentes befreit.\*
+
+<sup>2</sup> Schüler und Schülerinnen der Sekundarschule P sind von der allgemeinen jährlichen Einschreibegebühr befreit.\*
 
 ###### § 5\* Härtefälle
 
@@ -94,13 +96,23 @@ GS 93, 161
 | 10.12.2001 | 01.08.2002 | § 5 | totalrevidiert | - |
 | 10.12.2001 | 01.08.2002 | § 7 | totalrevidiert | - |
 | 31.10.2005 | 01.08.2006 | § 3 Abs. 1, b) | geändert | - |
+| 28.02.2012 | 01.08.2012 | § 1 Abs. 1 | geändert | GS 2012, 12 |
+| 28.02.2012 | 01.08.2012 | § 3 Abs. 1, a) | geändert | GS 2012, 12 |
+| 28.02.2012 | 01.08.2012 | § 4 | Sachüberschrift geändert | GS 2012, 12 |
+| 28.02.2012 | 01.08.2012 | § 4 Abs. 1 | geändert | GS 2012, 12 |
+| 28.02.2012 | 01.08.2012 | § 4 Abs. 2 | eingefügt | GS 2012, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.06.1994 | 01.08.1994 | Erstfassung | GS 93, 161 |
+| § 1 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
+| § 3 Abs. 1, a) | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
 | § 3 Abs. 1, b) | 31.10.2005 | 01.08.2006 | geändert | - |
+| § 4 | 28.02.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 12 |
+| § 4 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
+| § 4 Abs. 2 | 28.02.2012 | 01.08.2012 | eingefügt | GS 2012, 12 |
 | § 5 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
 | § 7 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
 
