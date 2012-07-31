@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/7354/de"
+version: "2012-08-01"
+source: "https://www.lexfind.ch/tolv/7356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. März 2012
+1. August 2012
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -106,21 +106,29 @@ b. der Schulrat bei Anlässen im Einzugsgebiet der Schule;
 c. die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und
 überkantonaler Bedeutung;
 d. der kantonale Krisenstab in Katastrophensituationen.
+§ 4a1
+
+Schuleinstellungen für die Umsetzung der
+Bildungsharmonisierung
+1
+Für die Umsetzung der Bildungsharmonisierung stehen den Schulen bis und mit
+Schuljahr 2016/17 Schuleinstellungen von maximal 4 Unterrichtshalbtagen pro
+Schuljahr zur Verfügung.
+2
+Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprache mit der Schulleitungskonferenz in zeitlicher und inhaltlicher Hinsicht
+festlegen.
+3
+Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
+festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung
+zuständig.
 §5
 Unterrichtszeiten
-Eine Lektion dauert 45 Minuten.1
+Eine Lektion dauert 45 Minuten.2
 2
 Eine Schulwoche dauert von Montag bis Freitag. Der Schulrat des einzelnen
-Gymnasiums kann generell oder für einzelne Anlässe eine abweichende Regelung beschliessen, wenn organisatorische oder räumliche Gründe dies erfordern.2
+Gymnasiums kann generell oder für einzelne Anlässe eine abweichende Regelung beschliessen, wenn organisatorische oder räumliche Gründe dies erfordern.3
 3
 Ausfallende Unterrichtszeit ist soweit als möglich vor- oder nachzuholen.
-
-3
-a. Gymnasium Liestal
-
-b.
-
-c.
 
 1
 
@@ -134,9 +142,21 @@ zu unterbreiten.
 3
 Zur Hausordnung ist zusätzlich die Stellungnahme der Hauswartin oder des
 Hauswarts einzuholen.
+
+1
+2
+3
+
+Ergänzung vom 13. März 2012 (GS 37.859), in Kraft seit 1. August 2012.
+Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
+Fassung vom 30. März 2004 (GS 35.73), in Kraft seit 1. August 2004.
+
+3
+
+643.11
+
 §7
 Ausserordentlicher Schulaustritt
-1
 Schülerinnen und Schüler, welche vor Beendigung des Gymnasiums austreten,
 melden sich bei der Schulleitung schriftlich ab.
 2
@@ -144,77 +164,51 @@ Vorzeitig austretende Schülerinnen und Schüler erhalten auf ihren Wunsch von
 der Schulleitung eine schriftliche Bestätigung für die Zeit ihres Schulbesuches am
 Gymnasium und die zuletzt besuchte Klasse.
 
+1
+
 II.
 
 Klassen- und Kursbildung
 
-643.11
-
-d.
-
-e.
-
+§ 81
+Einzugsgebiete
+Die Einzugsgebiete der Gymnasien umfassen folgende Sekundarschulkreise:
+a. Gymnasium Liestal
 Sekundarschulkreise Ergolz 1, ohne Schülerinnen und Schüler aus Giebenach, Ergolz 2 und
 Frenkentäler sowie Schülerinnen und Schüler
 aus angrenzenden Amtsbezirken des Kantons
 Solothurn.
-Gymnasium Muttenz
+b. Gymnasium Muttenz
 Sekundarschulkreis Rheintal sowie Schülerinnen
 und Schüler aus Giebenach sowie aus dem
 Fricktal.
-Gymnasium Münchenstein Sekundarschulkreis Birseck, ohne Schülerinnen
+c. Gymnasium Münchenstein Sekundarschulkreis Birseck, ohne Schülerinnen
 und Schüler aus Ettingen, Schülerinnen und
 Schüler aus angrenzenden Amtsbezirken des
 Kantons Solothurn sowie die Schülerinnen und
 Schüler für die Fachmittelschule und das Maturitätsprofil M aus dem Sekundarschulkreis Laufental und aus angrenzenden Amtsbezirken des
 Kantons Solothurn.
-Gymnasium Oberwil
+d. Gymnasium Oberwil
 Sekundarschulkreis Birsigtal sowie Schülerinnen
 und Schüler aus Ettingen und aus angrenzenden
 Amtsbezirken des Kantons Solothurn.
-Regionales Gymnasium
+e. Regionales Gymnasium
 Sekundarschulkreis Laufental sowie SchülerinLaufental-Thierstein
 nen und Schüler aus angrenzenden Amtsbezirken des Kantons Solothurn.
-
 §9
 Klassenbildung
 1
 Die Schulleitungskonferenz koordiniert die Klassenbildung der Gymnasien und
 legt die Klassenbildungspläne der Dienststelle Gymnasien zur Genehmigung
-vor.1
+vor.2
 2
 Die Klassenbestände können durch folgende Massnahmen ausgeglichen
 werden:
-a. durch Bildung profilgemischter Klassen;
-b. durch Zuweisung von Schülerinnen und Schülern an ein Gymnasium ausserhalb des Einzugsgebietes.
-3
-
-Zuteilungen an ein Gymnasium ausserhalb des Einzugsgebietes auf Wunsch
-von Schülerinnen und Schülern sowie Erziehungsberechtigten sind möglich,
-sofern dadurch die Klassenbildung der beiden betroffenen Gymnasien nicht
-tangiert wird.2
-4
-Die Schulleitung jedes Gymnasiums bringt den Klassenbildungsplan ihres
-Gymnasiums dem Schulrat zur Kenntnis.3
-
-§ 83
-Einzugsgebiete
-Die Einzugsgebiete der Gymnasien umfassen folgende Sekundarschulkreise:
 1
 2
-3
 
-Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
-Fassung vom 30. März 2004 (GS 35.73), in Kraft seit 1. August 2004.
 Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-
-1
-2
-3
-
 Fassung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
-Fassung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
-Ergänzung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
 
 89 - 1.9.2012
 
@@ -222,27 +216,34 @@ Ergänzung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
 
 643.11
 
-5
+a.
+b.
 
+durch Bildung profilgemischter Klassen;
+durch Zuweisung von Schülerinnen und Schülern an ein Gymnasium ausserhalb des Einzugsgebietes.
+
+3
+
+Zuteilungen an ein Gymnasium ausserhalb des Einzugsgebietes auf W unsch
+von Schülerinnen und Schülern sowie Erziehungsberechtigten sind möglich,
+sofern dadurch die Klassenbildung der beiden betroffenen Gymnasien nicht
+tangiert wird.1
+4
+Die Schulleitung jedes Gymnasiums bringt den Klassenbildungsplan ihres
+Gymnasiums dem Schulrat zur Kenntnis.2
 Zuteilung von Schülerinnen und Schülern ausserhalb des
 Einzugsgebietes
 Über Zuteilungen ausserhalb des Einzugsgebietes entscheidet die Schulleitung
 des Gymnasiums des Einzugsgebietes in Rücksprache mit der Schuleitung des
 aufnehmenden Gymnasiums. Sie eröffnet ihren Entscheid den Erziehungsberechtigten bzw. den volljährigen Schülerinnen oder Schülern schriftlich mit
 einer Rechtsmittelbelehrung.
-
-2
-
-§ 101
-
 § 11
-Kurse der Maturitätsschule 2
+Kurse der Maturitätsschule 4
 1
 Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses
-folgende Kursgrössen einzuhalten:3
+folgende Kursgrössen einzuhalten:5
 Minimum Maximum
 
-a.
 b.
 c.
 d.
@@ -277,41 +278,17 @@ Im Rahmen der Ergänzungsfach- und W ahlkurse stehen den beteiligten Klassenstuf
 Über Ausnahmen von diesen Bestimmungen entscheidet aufgrund besonderer
 Umstände die Schulleitung.
 
+1
+2
+3
+4
+5
+
 643.11
 
-...1
-Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende
-Zahlen einzuhalten:
-a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen
-und Schüler anmelden.
-b. Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen,
-die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24
-Schülerinnen und Schüler.
-2
-c. Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden. Die Berufsfeld-Ergänzungskurse W erken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
-d. Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im
-Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
-1. W erken (Berufsfeld Pädagogik, Soziales, Kunst),3
-2. Chemie-Praktikum (Berufsfeld Gesundheit),
-3. Physik-Praktikum (Berufsfeld Gesundheit),
-4. Gestalten am Computer (Berufsfeld Kunst),
-5. Hauswirtschaft (Berufsfeld-Ergänzungskurs),
-6. Textiles Gestalten (Berufsfeld-Ergänzungskurs),
-7. Laborarbeit (Berufsfeld-Ergänzungskurs)4
-e. Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über
-alle Kurse mindestens 10 Schülerinnen und Schüler. Kurse, die mit andern
-Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden
-geführt, falls die entsprechenden Fächer zu Stande gekommen sind.
-f.5 Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung
-von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren
-Teilnehmerzahl.
-3
-
-4
-
-§ 12a 5
-Kurse der Fachmittelschule 6
-1
+§ 121
+§ 12a 2
+Kurse der Fachmittelschule 3
 Die folgenden Stammfächer werden im Halbklassen-Unterricht von maximal 12
 Schülerinnen und Schülern unterrichtet:
 a. Computeranwendungen,
@@ -319,9 +296,84 @@ b. Biologie-Praktikum,
 c. Chemie-Praktikum,
 d. Physik-Praktikum.
 
+1
+
+2
+
+§ 103
+
+a.
+
+5
+
+Fassung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
+Ergänzung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
+Fassung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
+Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
+Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
+
+...4
+Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende
+Zahlen einzuhalten:
+a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen
+und Schüler anmelden.
+b. Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen,
+die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24
+Schülerinnen und Schüler.
+c.5 Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden. Die Berufsfeld-Ergänzungskurse W erken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
+d. Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im
+Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+1. W erken (Berufsfeld Pädagogik, Soziales, Kunst),6
+2. Chemie-Praktikum (Berufsfeld Gesundheit),
+3. Physik-Praktikum (Berufsfeld Gesundheit),
+4. Gestalten am Computer (Berufsfeld Kunst),
+5. Hauswirtschaft (Berufsfeld-Ergänzungskurs),
+6. Textiles Gestalten (Berufsfeld-Ergänzungskurs),
+7. Laborarbeit (Berufsfeld-Ergänzungskurs)7
+e. Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über
+alle Kurse mindestens 10 Schülerinnen und Schüler. Kurse, die mit andern
+Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden
+geführt, falls die entsprechenden Fächer zu Stande gekommen sind.
+3
+
+1
+2
+3
+4
+5
+6
+7
+
+Aufgehoben am 17. Mai 2011 (GS 37.530), mit Wirkung ab 1. August 2011.
+Ergänzung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
+Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+Aufgehoben am 17. Mai 2011 (GS 37.530), mit Wirkung ab 1. August 2011.
+Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+Ergänzung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+
+89 - 1.9.2012
+
+6
+
+643.11
+
+7
+
+643.11
+
+f.8
+
+Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung
+von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren
+Teilnehmerzahl.
+
+e.
+f.
+
 Für den Methodenzentrierten Unterricht stehen zusätzlich 0.5 Jahreslektionen
 als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung
-zur Verfügung.6
+zur Verfügung.2
 5
 Für die Projektarbeit stehen pro drei laut Stundentafel zu erteilenden Lektionen
 zusätzlich höchstens drei weitere zur Verfügung. In diesem Rahmen können
@@ -332,58 +384,34 @@ a. Italienisch
 mindestens 6
 b. Ethik
 mindestens 6
-
-1
-2
-3
-4
-5
-6
-
-1
-2
-3
-4
-5
-6
-
-§ 124
-
-Fassung vom 14. Februar 2012 (GS 37.833), in Kraft seit 1. März 2012.
-Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
-Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
-Aufgehoben am 17. Mai 2011 (GS 37.530), mit Wirkung ab 1. August 2011.
-Ergänzung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
-Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-
-Aufgehoben am 17. Mai 2011 (GS 37.530), mit Wirkung ab 1. August 2011.
-Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-Ergänzung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-
-89 - 1.9.2012
-
-6
-
-643.11
-
-c.
-d.
-e.
-f.
-7
-
-Erziehungs- und Gemeinschaftskunde
-Hauswirtschaft
-Instrumentalunterricht
-Übrige Freifächer
-
+c. Erziehungs- und Gemeinschaftskunde
 mindestens 6
+d. Hauswirtschaft
 mindestens 6
+e. Instrumentalunterricht
 Einzelunterricht
+f. Übrige Freifächer
 mindestens 10
+
+g.
+h.
+i.
+j.
+k.
+
+die Massnahmen bezüglich Prävention und Gesundheitsförderung;
+die Integration der ausländischen sowie der fremdsprachigen Schülerinnen
+und Schüler;
+die Bereiche und die Durchführung der internen Evaluation;
+die Fort- und W eiterbildung der Lehrerinnen und Lehrer;
+das Vorgehen in Konfliktfällen;
+den Einsatz der finanziellen Mittel;
+die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und
+der Gleichstellung der Geschlechter.
+
+4
+
+7
 
 Über Ausnahmen entscheidet die Schulleitung.
 
@@ -394,10 +422,29 @@ Die von den Gymnasien angebotenen Fort- und W eiterbildungskurse für Erwachsene
 2
 Die Räumlichkeiten werden unentgeltlich zur Verfügung gestellt.
 
-7
+III.
+
+Aufgaben der Schulen
+
+A.
+
+Schulprogramm
+
+§ 14
+Inhalt
+1
+Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen und
+legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
+2
+Das Schulprogramm enthält insbesondere:
+a. das pädagogische Konzept der Schule;
+b. die Organisation der Schule;
+c. die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
+Erziehungsberechtigten, den Behörden und anderen Schulen;
+d. die Form der Mitsprache der Schülerinnen und Schüler;
+
 B.
 
-643.11
 Interne Evaluation
 
 § 15
@@ -426,36 +473,6 @@ Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
 1
 
-III.
-
-Aufgaben der Schulen
-
-A.
-
-Schulprogramm
-
-§ 14
-Inhalt
-1
-Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen und
-legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
-2
-Das Schulprogramm enthält insbesondere:
-a. das pädagogische Konzept der Schule;
-b. die Organisation der Schule;
-c. die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
-Erziehungsberechtigten, den Behörden und anderen Schulen;
-d. die Form der Mitsprache der Schülerinnen und Schüler;
-e. die Massnahmen bezüglich Prävention und Gesundheitsförderung;
-f. die Integration der ausländischen sowie der fremdsprachigen Schülerinnen
-und Schüler;
-g. die Bereiche und die Durchführung der internen Evaluation;
-h. die Fort- und W eiterbildung der Lehrerinnen und Lehrer;
-i. das Vorgehen in Konfliktfällen;
-j. den Einsatz der finanziellen Mittel;
-k. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und
-der Gleichstellung der Geschlechter.
-
 C.
 
 Externe Evaluation
@@ -463,48 +480,40 @@ Externe Evaluation
 § 18
 Zielsetzung
 Die externe Evaluation ergänzt die interne Evaluation und wird auf diese abgestimmt.
-2
-Die externe Evaluation bezweckt insbesondere:
-a. die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
-b. die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
-c. die Vermittlung von Steuerungswissen für die W eiterentwicklung der Schule;
-d. die Beschaffung von Steuerungswissen für die W eiterentwicklung des kantonalen Bildungssystems.
 
 1
 
-§ 19
-Inhalt
-Die externe Evaluation nimmt insbesondere Bezug auf:
+1
+2
+
+Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+
 89 - 1.9.2012
 
 8
 
 643.11
 
-9
+2
 
-a.
-
-die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
-die Unterrichtsqualität;
-die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
-die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
-die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
-die Verwendung der finanziellen Mittel;
-die Integration der Genderthematik als Querschnittsaufgabe.
-
-3
-
-b.
-c.
-d.
-e.
-f.
-g.
-
+Die externe Evaluation bezweckt insbesondere:
+a. die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
+b. die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
+c. die Vermittlung von Steuerungswissen für die W eiterentwicklung der Schule;
+d. die Beschaffung von Steuerungswissen für die W eiterentwicklung des kantonalen Bildungssystems.
+§ 19
+Inhalt
+Die externe Evaluation nimmt insbesondere Bezug auf:
+a. die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
+b. die Unterrichtsqualität;
+c. die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
+d. die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
+e. die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
+f. die Verwendung der finanziellen Mittel;
+g. die Integration der Genderthematik als Querschnittsaufgabe.
 § 20
 Durchführung
-1
 Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung
 der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche.
 Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
@@ -517,31 +526,39 @@ externen Evaluation fest.
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats,
 der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die
 Evaluationsstelle und das Evaluationsteam haben kein W eisungsrecht gegenüber der Schule.
+
+1
+
 § 21 1
 Evaluationsstelle
 Für die Koordination der externen Evaluationen ist das Generalsekretariat der
 Bildungs-, Kultur- und Sportdirektion verantwortlich.
 
+1
+
+Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
+
+9
 IV.
 A.
 
+643.11
 Schulbeteiligte
 Schülerinnen und Schüler
 
 § 22
 Beurlaubungen
-1
 Die Schülerinnen und Schüler können befristet vom Schulbesuch beurlaubt
 werden, wenn besondere Gründe vorliegen.
 2
 Die Schulleitung entscheidet darüber aufgrund eines schriftlichen Gesuches der
 Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler. Beurlaubungen von mehr als 2 W ochen bringt sie dem Schulrat zur Kenntnis.
-1
-
-643.11
-
+3
 Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
 für eine einheitliche Praxis innerhalb der Schule.
+
+1
+
 § 23
 Dispensation vom Unterricht
 Die Schülerinnen und Schüler können aus triftigen Gründen vom Besuch
@@ -575,22 +592,32 @@ Informationspflicht
 Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre nicht
 volljährigen Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+89 - 1.9.2012
 
+10
 C.
 
+643.11
 Lehrerinnen und Lehrer
+
+11
+
+643.11
+
+b.
+
+sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler
+an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
+sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
+zusammen.
 
 § 28
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
 
-Fassung vom 11. Mai 2004 (GS 35.145), in Kraft seit 1. August 2004.
-
-89 - 1.9.2012
-
-10
-
-643.11
+c.
 
 § 29
 Aufgaben des Lehrerinnen- und Lehrerkonvents
@@ -600,6 +627,9 @@ b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und
 schulinterne Erlasse aus und überarbeitet diese regelmässig;
 c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
 d. er nimmt zu wichtigen Fragen der Schule Stellung.
+
+e.
+
 § 30
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent gibt sich eine Geschäftsordnung.
@@ -629,18 +659,10 @@ Schulleitung
 Amtsauftrag
 Die Schulleitungen haben folgenden Auftrag:
 a. sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
-b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
-c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler
-an wichtigen Entscheidungsprozessen ihrer Schulen;
-d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
-e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
-zusammen.
 
 1
 
-11
-
-643.11
+d.
 
 2
 
@@ -677,14 +699,6 @@ h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen
 Evaluation um;
 i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
 j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
-k. sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit für
-obligatorisch erklären;
-l. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in
-Schulfragen;
-m. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
-Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
-n. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und
-Anlässen beurlauben;
 
 89 - 1.9.2012
 
@@ -692,34 +706,57 @@ Anlässen beurlauben;
 
 643.11
 
-o.
+k.
 
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit für
+obligatorisch erklären;
+l. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in
+Schulfragen;
+m. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
+Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
+n. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und
+Anlässen beurlauben;
+o. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der
 Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+p. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
-sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Maturitätsschule und die
+q.1 sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Maturitätsschule und die
 Fachmittelschule;
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
-sie leitet das Sekretariat der Schule;
-sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+r. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
+s. sie leitet das Sekretariat der Schule;
+t. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
-
-p.
-q.1
-
-r.
-s.
-t.
 2
 
 Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
+§ 352
 
-13
+B.
+
+Schulrat
+
+§ 37
+Aufgaben
+1
+Der Schulrat hat insbesondere folgende Aufgaben:
+a.3 er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die
+Budgetanträge zuhanden der Dienststelle Gymnasien;
+b. er legt auf Antrag der Schulleitung deren Organisation fest;
+c. er unterstützt die Lehrkräfte in ihrem Auftrag.
+Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+Aufgehoben am 27. April 2010 (GS 37.69), mit Wirkung ab 1. August 2010.
+Fassung vom 27. April 2010 (GS 37.69), in Kraft seit 1. August 2010.
 
 643.11
 
+2
+
+Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben zu
+gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten
+des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der
+Schulleitungskonferenz innehat.
+§ 381
 § 39
 Unterrichtsbesuche
 Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule
@@ -740,63 +777,37 @@ Schülerinnen- und Schülervertretung
 Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von einem Jahr gewählt werden. Eine Wiederwahl ist
 möglich.
 
-§ 352
 V.
-B.
-
-Schulrat
 
 § 36
 Zusammensetzung
 Der Schulrat setzt sich aus 7 Mitgliedern zusammen.
-§ 37
-Aufgaben
-1
-Der Schulrat hat insbesondere folgende Aufgaben:
-a.3 er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die
-Budgetanträge zuhanden der Dienststelle Gymnasien;
-b. er legt auf Antrag der Schulleitung deren Organisation fest;
-c. er unterstützt die Lehrkräfte in ihrem Auftrag.
-2
-
-Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben zu
-gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten
-des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der
-Schulleitungskonferenz innehat.
-§ 384
 
 1
 2
 3
-4
 
-Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
-Aufgehoben am 27. April 2010 (GS 37.69), mit Wirkung ab 1. August 2010.
-Fassung vom 27. April 2010 (GS 37.69), in Kraft seit 1. August 2010.
-Aufgehoben am 27. April 2010 (GS 37.69), mit Wirkung ab 1. August 2010.
+13
 
 Disziplinarw esen
 
-§ 421
+§ 422
 Massnahmen der Lehrerinnen und Lehrer
-1
 Die Lehrerin oder der Lehrer kann insbesondere folgende Massnahmen ergreifen:
 a. mündliche Ermahnung,
 b. zusätzliche Hausaufgaben,
 c. kurze W egweisung vom Unterricht,
-d.2 Zusatzarbeit innerhalb der Unterrichtszeit,
+d.3 Zusatzarbeit innerhalb der Unterrichtszeit,
 e. Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen Schülerinnen und Schülern,
 f. schriftlicher Verweis zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen und Schüler,
-g. verminderte Note oder Rückweisung einer Arbeit bei Vorliegen eines unlauteren Verhaltens in Prüfungen, Klausuren und Arbeiten oder bei nicht termingerechter Abgabe gemäss Notengebungsinformation der Schule zu Beginn des
-Schuljahres,
-h. vorübergehendes Einziehen von Gegenständen, welche die körperliche,
-seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden,
-den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder
-als gefährlich eingestuft werden,
+
+1
 
 1
 2
+3
 
+Aufgehoben am 27. April 2010 (GS 37.69), mit Wirkung ab 1. August 2010.
 Fassung vom 16. September 2008 (GS 36.769), in Kraft seit 1. November 2008.
 Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
 
@@ -806,10 +817,13 @@ Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
 
 643.11
 
-i.
-
-Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
-
+g. verminderte Note oder Rückweisung einer Arbeit bei Vorliegen eines unlauteren Verhaltens in Prüfungen, Klausuren und Arbeiten oder bei nicht termingerechter Abgabe gemäss Notengebungsinformation der Schule zu Beginn des
+Schuljahres,
+h. vorübergehendes Einziehen von Gegenständen, welche die körperliche,
+seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden,
+den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder
+als gefährlich eingestuft werden,
+i. Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
 2
 
 Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit
@@ -821,9 +835,20 @@ gerechtfertigt ist.
 
 15
 
-§ 43c 1
-Rechtliches Gehör
+643.11
+
+§ 43b 1
+Verhältnismässigkeit
+Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
+erzieherisch wirken und verhältnismässig sein.
+2
+Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
+oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
+
 1
+
+§ 43c 2
+Rechtliches Gehör
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Absatz 1 Buchstaben d - i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
 mündlich.
 2
@@ -834,8 +859,15 @@ volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen od
 Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge
 umfasst, informiert.
 
+1
+
 VI.
-§ 431
+
+Schlussbestimmungen
+
+1
+
+§ 43
 Massnahmen der Schulleitung
 Die Schulleitung kann folgende Massnahmen ergreifen:
 a.2 Zusatzarbeit innerhalb oder, nach Absprache mit der Schülerin oder dem
@@ -846,40 +878,39 @@ b.
 befristeter Ausschluss von einzelnen Schulfächern;
 c.
 Schulausschluss bis zu 10 Schultagen;
-d.4 Versetzung in eine Parallelklasse oder in eine andere Schule;
+4
+d.
+Versetzung in eine Parallelklasse oder in eine andere Schule;
 e.5 Androhung des Antrages an den Schulrat auf definitiven Schulausschluss.
+
+§ 44
+Aufhebung bisherigen Rechts
+Mit dieser Verordnung werden aufgehoben:
+a. Schulordnung vom 19. März 1985 3 für die Gymnasien;
+b. Reglement vom 20. August 20024 über die Bildung von Klassen und Kursen
+an den Gymnasien (Klassenbildungsreglement Gymnasien);
+c. Verordnung vom 5. Januar 1988 5 über die Typenverteilung an den Gymnasien.
+§ 44a 6
+Übergangsbestimmung zur Änderung vom 17. Mai 2010
+Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS
+besuchen, gilt § 12a in der Fassung vom 11. Mai 2004 7 .
+
 § 43a 6
 Massnahmen des Schulrates
 Der Schulrat kann auf Antrag der Schulleitung einen definitiven Schulausschluss
 anordnen.
 
-643.11
-
-Schlussbestimmungen
-
-§ 44
-Aufhebung bisherigen Rechts
-Mit dieser Verordnung werden aufgehoben:
-a. Schulordnung vom 19. März 1985 2 für die Gymnasien;
-b. Reglement vom 20. August 20023 über die Bildung von Klassen und Kursen
-an den Gymnasien (Klassenbildungsreglement Gymnasien);
-c. Verordnung vom 5. Januar 1988 4 über die Typenverteilung an den Gymnasien.
-§ 44a 5
-Übergangsbestimmung zur Änderung vom 17. Mai 2010
-Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS
-besuchen, gilt § 12a in der Fassung vom 11. Mai 2004 6 .
 § 45
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-§ 43b 7
-Verhältnismässigkeit
 1
-Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
-erzieherisch wirken und verhältnismässig sein.
 2
-Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
-oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
+3
+4
+5
+6
+
 1
 2
 3
@@ -894,15 +925,8 @@ Ergänzung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
 Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
 Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
 Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
+
 Ergänzung vom 16. September 2008 (GS 36.769), in Kraft seit 1. November 2008.
-
-1
-2
-3
-4
-5
-6
-
 Fassung vom 17. Mai 2011 (GS 37.530), in Kraft seit 1. August 2011.
 GS 29.29, SGS 643.11
 GS 34.617, SGS 643.111
