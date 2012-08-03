@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2012-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120619-it-pdf-a.pdf"
+version: "2012-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 19 giugno 2012)
+del 2 ottobre 2000 (Stato 4 agosto 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -300,8 +300,8 @@ www.un.org/sc/committees/1988/list.shtml
 6
 
 Nuovo testo giusta il n. I dell'O del DFE del 6 mar. 2012, in vigore dal 19 mar. 2012
-(RU 2012 1031). Vedi anche le mod. del 27 apr. 2012 (RU 2012 2415) e del 15 giu. 2012,
-in vigore dal 19 giu. 2012 (RU 2012 3579).
+(RU 2012 1031). Vedi anche le mod. del 27 apr. 2012 (RU 2012 2415), del 15 giu. 2012
+(RU 2012 3579) e del 2 ago. 2012, in vigore dal 4 ago. 2012 (RU 2012 4181).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Holzikofenweg 36, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare anche all’indirizzo
