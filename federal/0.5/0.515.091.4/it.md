@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2011-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20110530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20110530-it-pdf-a.pdf"
+version: "2012-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20120806/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20120806-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 30 maggio 2011)
+(Stato 6 agosto 2012)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -599,13 +599,14 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d'applicazione il 30 maggio 20117
+Campo d'applicazione il 6 agosto 20127
 Stati partecipanti
 
 Ratifica
 
 Albania
 Arabia Saudita
+Argentina*
 Australia
 Austria
 Belarus
@@ -613,6 +614,7 @@ Belgio
 Bosnia e Erzegovina
 Brasile
 Bulgaria
+Burundi
 Canada
 Ceca, Repubblica
 Cile
@@ -639,14 +641,10 @@ Guinea-Bissau
 Honduras
 India
 Irlanda
-Islanda
-Italia
-Lettonia
-Liberia
-Liechtenstein
 
 12 maggio
 8 gennaio
+7 ottobre
 4 gennaio
 1° ottobre
 29 settembre
@@ -654,6 +652,7 @@ Liechtenstein
 28 novembre
 30 novembre
 7 novembre
+13 luglio
 19 maggio
 6 giugno
 18 agosto
@@ -680,11 +679,6 @@ Liechtenstein
 16 agosto
 18 maggio
 8 novembre
-22 agosto
-11 febbraio
-16 settembre
-16 settembre
-12 maggio
 
 7
 
@@ -692,6 +686,7 @@ Entrata in vigore
 
 2006
 2010 A
+2011
 2007
 2007
 2008
@@ -699,6 +694,7 @@ Entrata in vigore
 2007
 2010
 2005
+2012
 2009
 2006
 2009
@@ -723,16 +719,12 @@ Entrata in vigore
 2008
 2008
 2010
-2005
-2006
-2008
-2010
-2009
 2005
 2006
 
 12 novembre
 8 luglio
+7 aprile
 4 luglio
 1° aprile
 29 marzo
@@ -740,6 +732,7 @@ Entrata in vigore
 28 maggio
 30 maggio
 12 novembre
+13 gennaio
 19 novembre
 6 dicembre
 18 febbraio
@@ -766,14 +759,10 @@ Entrata in vigore
 16 febbraio
 12 novembre
 8 maggio
-22 febbraio
-11 agosto
-16 marzo
-12 novembre
-12 novembre
 
 2006
 2010
+2012
 2007
 2008
 2009
@@ -781,6 +770,7 @@ Entrata in vigore
 2008
 2011
 2006
+2013
 2009
 2006
 2010
@@ -807,15 +797,10 @@ Entrata in vigore
 2011
 2006
 2007
-2009
-2010
-2010
-2006
-2006
 
-RU 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563 e 2011 2981.
+RU 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981 e 2012 4217.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
@@ -827,6 +812,12 @@ Stati partecipanti
 
 Ratifica
 
+Islanda
+Italia
+Laos
+Lettonia
+Liberia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
@@ -843,6 +834,7 @@ Pakistan
 Panama
 Paraguay
 Perù
+Polonia
 Portogallo
 Qatar
 Romania
@@ -855,14 +847,20 @@ Slovacchia
 Slovenia
 Spagna
 Stati Uniti*
+Sudafrica
 Svezia
 Svizzera
 Tagikistan
 Tunisia
+Turkmenistan
 Ucraina
-Ungheria
-Uruguay
 
+22 agosto
+11 febbraio
+2 febbraio
+16 settembre
+16 settembre
+12 maggio
 29 settembre
 13 giugno
 19 marzo
@@ -879,6 +877,7 @@ Uruguay
 29 novembre
 3 dicembre
 29 maggio
+26 settembre
 22 febbraio
 16 novembre
 29 gennaio
@@ -891,22 +890,24 @@ Uruguay
 22 febbraio
 9 febbraio
 21 gennaio
+24 gennaio
 2 giugno
 12 maggio
 18 maggio
 7 marzo
+23 luglio
 17 maggio
-13 novembre
-7 agosto
-
-*
-
-a
 
 14
 
 Entrata in vigore
 
+2008
+2010
+2012
+2009
+2005
+2006
 2004
 2005
 2007
@@ -923,6 +924,7 @@ Entrata in vigore
 2010
 2008
 2009
+2011
 2008
 2009
 2008
@@ -935,14 +937,20 @@ Entrata in vigore
 2007
 2007
 2009
+2012
 2004
 2006
 2006
 2008
+2012
 2005
-2006
-2007
 
+22 febbraio
+11 agosto
+2 agosto
+16 marzo
+12 novembre
+12 novembre
 12 novembre
 12 novembre
 19 settembre
@@ -959,6 +967,7 @@ Entrata in vigore
 29 maggio
 3 giugno
 29 novembre
+26 marzo
 22 agosto
 16 maggio
 29 luglio
@@ -971,14 +980,20 @@ Entrata in vigore
 22 agosto
 9 agosto
 21 luglio
+24 luglio
 12 novembre
 12 novembre
 18 novembre
 7 settembre
+23 gennaio
 12 novembre
-13 maggio
-7 febbraio
 
+2009
+2010
+2012
+2010
+2006
+2006
 2006
 2006
 2007
@@ -995,6 +1010,7 @@ Entrata in vigore
 2011
 2009
 2009
+2012
 2008
 2010
 2008
@@ -1007,17 +1023,54 @@ Entrata in vigore
 2007
 2007
 2009
+2012
 2006
 2006
 2006
 2008
+2013
 2006
+
+0.515.091.4
+
+Residuati bellici esplosivi. Prot. V
+
+Stati partecipanti
+
+Ratifica
+
+Ungheria
+Uruguay
+
+13 novembre
+7 agosto
+
+*
+
+a
+
+Entrata in vigore
+
+2006
+2007
+
+13 maggio
+7 febbraio
+
 2007
 2008
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
+
+15
+
+0.515.091.4
+
+16
+
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità

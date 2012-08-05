@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2011-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20110530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20110530-fr-pdf-a.pdf"
+version: "2012-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20120806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20120806-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 30 mai 2011)
+(Etat le 6 août 2012)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -130,7 +130,7 @@ d’autres organisations compétentes.
 
 RS 0.515.091.2
 
-Restes explosifs de guerre - Prot. V
+Restes explosifs de guerre. Prot. V
 
 0.515.091.4
 
@@ -236,7 +236,7 @@ visant à assurer un plus haut niveau de protection.
 
 4
 
-Restes explosifs de guerre - Prot. V
+Restes explosifs de guerre. Prot. V
 
 Art. 7
 
@@ -336,7 +336,7 @@ b)
 Examinent des questions concernant l’application nationale du présent Protocole, y compris la présentation ou la mise à jour de rapports nationaux
 annuels;
 
-Restes explosifs de guerre - Prot. V
+Restes explosifs de guerre. Prot. V
 
 c)
 
@@ -413,7 +413,7 @@ dans les zones prises pour cible;
 la couleur, les dimensions et la forme et d’autres marques pertinentes;
 4) Méthode d’enlèvement sans danger des munitions explosives.
 
-Restes explosifs de guerre - Prot. V
+Restes explosifs de guerre. Prot. V
 
 0.515.091.4
 
@@ -520,7 +520,7 @@ Il faudrait mettre en place une structure appropriée qui assumerait la responsa
 permanents et temporaires, intégrés dans les programmes nationaux et
 locaux de sensibilisation aux risques.
 
-Restes explosifs de guerre - Prot. V
+Restes explosifs de guerre. Prot. V
 
 0.515.091.4
 
@@ -605,16 +605,18 @@ la plus haute fiabilité possible.
 
 0.515.091.4
 
-Restes explosifs de guerre - Prot. V
+Restes explosifs de guerre. Prot. V
 
-Champ d’application le 30 mai 20116
+Champ d’application le 6 août 20126
 Etats parties
 
 Ratification
 
+Afrique du Sud
 Albanie
 Allemagne
 Arabie Saoudite
+Argentine*
 Australie
 Autriche
 Bélarus
@@ -622,6 +624,7 @@ Belgique
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Burundi
 Canada
 Chili
 Chine
@@ -645,17 +648,12 @@ Géorgie
 Guatemala
 Guinée-Bissau
 Honduras
-Hongrie
-Inde
-Irlande
-Islande
-Italie
-Jamaïque
-Lettonie
 
+24 janvier
 12 mai
 3 mars
 8 janvier
+7 octobre
 4 janvier
 1er octobre
 29 septembre
@@ -663,6 +661,7 @@ Lettonie
 28 novembre
 30 novembre
 7 novembre
+13 juillet
 19 mai
 18 août
 10 juin
@@ -686,21 +685,16 @@ Lettonie
 28 février
 6 août
 16 août
-13 novembre
-18 mai
-8 novembre
-22 août
-11 février
-25 septembre
-16 septembre
 
 6
 
 Entrée en vigueur
 
+2012
 2006
 2005
 2010 A
+2011
 2007
 2007
 2008
@@ -708,6 +702,7 @@ Entrée en vigueur
 2007
 2010
 2005
+2012
 2009
 2009
 2010
@@ -731,17 +726,12 @@ Entrée en vigueur
 2008
 2008
 2010
-2006
-2005
-2006
-2008
-2010
-2008
-2009
 
+24 juillet
 12 novembre
 12 novembre
 8 juillet
+7 avril
 4 juillet
 1er avril
 29 mars
@@ -749,6 +739,7 @@ Entrée en vigueur
 28 mai
 30 mai
 12 novembre
+13 janvier
 19 novembre
 18 février
 10 décembre
@@ -772,17 +763,12 @@ Entrée en vigueur
 28 août
 6 février
 16 février
-13 mai
-12 novembre
-8 mai
-22 février
-11 août
-25 mars
-16 mars
 
+2012
 2006
 2006
 2010
+2012
 2007
 2008
 2009
@@ -790,6 +776,7 @@ Entrée en vigueur
 2008
 2011
 2006
+2013
 2009
 2010
 2010
@@ -813,15 +800,8 @@ Entrée en vigueur
 2008
 2009
 2011
-2007
-2006
-2007
-2009
-2010
-2009
-2010
 
-RO 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563 et 2011 2981.
+RO 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981 et 2012 4217.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -835,6 +815,14 @@ Etats parties
 
 Ratification
 
+Hongrie
+Inde
+Irlande
+Islande
+Italie
+Jamaïque
+Laos
+Lettonie
 Libéria
 Liechtenstein
 Lituanie
@@ -853,6 +841,7 @@ Panama
 Paraguay
 Pays-Basa
 Pérou
+Pologne
 Portugal
 Qatar
 République tchèque
@@ -868,9 +857,15 @@ Suède
 Suisse
 Tadjikistan
 Tunisie
-Ukraine
-Uruguay
 
+13 novembre
+18 mai
+8 novembre
+22 août
+11 février
+25 septembre
+2 février
+16 septembre
 16 septembre
 12 mai
 29 septembre
@@ -889,6 +884,7 @@ Uruguay
 3 décembre
 18 juillet
 29 mai
+26 septembre
 22 février
 16 novembre
 6 juin
@@ -904,17 +900,19 @@ Uruguay
 12 mai
 18 mai
 7 mars
-17 mai
-7 août
-
-*
-
-a
 
 14
 
 Entrée en vigueur
 
+2006
+2005
+2006
+2008
+2010
+2008
+2012
+2009
 2005
 2006
 2004
@@ -933,6 +931,7 @@ Entrée en vigueur
 2008
 2005
 2009
+2011
 2008
 2009
 2006
@@ -948,9 +947,15 @@ Entrée en vigueur
 2006
 2006
 2008
-2005
-2007
 
+13 mai
+12 novembre
+8 mai
+22 février
+11 août
+25 mars
+2 août
+16 mars
 12 novembre
 12 novembre
 12 novembre
@@ -969,6 +974,7 @@ Entrée en vigueur
 3 juin
 12 novembre
 29 novembre
+26 mars
 22 août
 16 mai
 6 décembre
@@ -984,9 +990,15 @@ Entrée en vigueur
 12 novembre
 18 novembre
 7 septembre
-12 novembre
-7 février
 
+2007
+2006
+2007
+2009
+2010
+2009
+2012
+2010
 2006
 2006
 2006
@@ -1005,6 +1017,7 @@ Entrée en vigueur
 2009
 2006
 2009
+2012
 2008
 2010
 2006
@@ -1020,12 +1033,52 @@ Entrée en vigueur
 2006
 2006
 2008
+
+0.515.091.4
+
+Restes explosifs de guerre. Prot. V
+
+Etats parties
+
+Ratification
+
+Turkménistan
+Ukraine
+Uruguay
+
+23 juillet
+17 mai
+7 août
+
+*
+
+a
+
+Entrée en vigueur
+
+2012
+2005
+2007
+
+23 janvier
+12 novembre
+7 février
+
+2013
 2006
 2008
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
+
+15
+
+0.515.091.4
+
+16
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
