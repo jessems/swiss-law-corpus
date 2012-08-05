@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2011-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20110530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20110530-de-pdf-a.pdf"
+version: "2012-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20120806/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20120806-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 30. Mai 2011)
+(Stand am 6. August 2012)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten schwerwiegende humanitäre Probleme verursachen,
@@ -593,7 +593,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
-Geltungsbereich am 30. Mai 20117
+Geltungsbereich am 6. August 20127
 Vertragsstaaten
 
 Ratifikation
@@ -602,12 +602,14 @@ Beitritt (B)
 Inkrafttreten
 
 Albanien
+Argentinien*
 Australien
 Belarus
 Belgien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Burundi
 Chile
 China
 Hongkong
@@ -635,14 +637,11 @@ Kanada
 Katar
 Korea (Süd-)
 Kroatien
-Lettland
-Liberia
-Liechtenstein
-Litauen
-Luxemburg
 
 12. Mai
 2006
+7. Oktober
+2011
 4. Januar
 2007
 29. September 2008
@@ -651,6 +650,8 @@ Luxemburg
 28. November 2007
 30. November 2010
 7. November 2005
+13. Juli
+2012
 18. August
 2009
 10. Juni
@@ -698,15 +699,10 @@ Luxemburg
 2008
 7. Februar
 2005
-16. September 2009
-16. September 2005
-12. Mai
-2006
-29. September 2004
-13. Juni
-2005
 
 12. November 2006
+7. April
+2012
 4. Juli
 2007
 29. März
@@ -718,6 +714,8 @@ Luxemburg
 30. Mai
 2011
 12. November 2006
+13. Januar
+2013
 18. Februar
 2010
 10. Dezember 2010
@@ -760,18 +758,11 @@ Luxemburg
 23. Juli
 2008
 12. November 2006
-16. März
-2010
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
 
 7
 
-AS 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563 und 2011 2981. Eine
-aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981 und
+2012 4217. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -786,6 +777,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos
+Lettland
+Liberia
+Liechtenstein
+Litauen
+Luxemburg
 Madagaskar
 Mali
 Malta
@@ -801,6 +798,7 @@ Pakistan
 Panama
 Paraguay
 Peru
+Polen
 Portugal
 Rumänien
 Russland
@@ -813,16 +811,24 @@ Slowakei
 Slowenien
 Spanien
 St. Vincent und die Grenadinen
+Südafrika
 Tadschikistan
 Tschechische Republik
 Tunesien
+Turkmenistan
 Ukraine
 Ungarn
 Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Zypern
 
+2. Februar
+2012
+16. September 2009
+16. September 2005
+12. Mai
+2006
+29. September 2004
+13. Juni
+2005
 14. März
 2008
 24. April
@@ -848,6 +854,7 @@ Zypern
 3. Dezember 2008
 29. Mai
 2009
+26. September 2011
 22. Februar
 2008
 29. Januar
@@ -869,24 +876,30 @@ Zypern
 9. Februar
 2007
 6. Dezember 2010
+24. Januar
+2012
 18. Mai
 2006
 6. Juni
 2006
 7. März
 2008
+23. Juli
+2012
 17. Mai
 2005
 13. November 2006
 7. August
 2007
-26. Februar
-2009
-21. Januar
-2009
-11. März
-2010
 
+2. August
+2012
+16. März
+2010
+12. November 2006
+12. November 2006
+12. November 2006
+12. November 2006
 14. September 2008
 24. Oktober
 2009
@@ -911,6 +924,8 @@ Zypern
 3. Juni
 2009
 29. November 2009
+26. März
+2012
 22. August
 2008
 29. Juli
@@ -931,27 +946,65 @@ Zypern
 2007
 6. Juni
 2011
+24. Juli
+2012
 18. November 2006
 6. Dezember 2006
 7. September 2008
+23. Januar
+2013
 12. November 2006
 13. Mai
 2007
 7. Februar
 2008
+
+14
+
+0.515.091.4
+
+Explosive Kriegsmunitionsrückstände. Prot. V
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Zypern
+
+26. Februar
+21. Januar
+11. März
+
+*
+
+a
+
+Inkrafttreten
+
+2009
+2009
+2010
+
 26. August
 2009
 21. Juli
 2009
 11. September 2010
 
-*
-
-a
-
-14
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
+
+15
+
+0.515.091.4
+
+16
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
