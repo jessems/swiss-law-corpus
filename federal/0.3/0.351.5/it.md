@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20090716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20090716-it-pdf-a.pdf"
+version: "2012-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20120806/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20120806-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 16 luglio 2009)
+(Stato 6 agosto 2012)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -323,7 +323,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 
 Assistenza giudiziaria
 
-Campo d'applicazione il 16 luglio 20094
+Campo d'applicazione il 6 agosto 20124
 Stati partecipanti
 
 Ratifica
@@ -336,7 +336,7 @@ Albania
 Algeria*
 Andorra*
 Antigua e Barbuda
-Arabia Saudita
+Arabia Saudita*
 Argentina*
 Armenia
 Australia
@@ -368,7 +368,6 @@ Cile
 Cina*
 Hong Kong
 Macao
-Cipro
 
 24 settembre
 22 gennaio
@@ -407,7 +406,6 @@ Cipro
 5 agosto
 6 giugno
 13 dicembre
-24 dicembre
 
 4
 
@@ -452,7 +450,6 @@ Entrata in vigore
 1987 A
 1997
 1999
-1975 A
 
 24 ottobre
 21 febbraio
@@ -491,10 +488,6 @@ Entrata in vigore
 4 settembre
 1° luglio
 20 dicembre
-20 febbraio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 2002
@@ -533,7 +526,11 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1987
 1997
 1999
-1977
+
+RU 1985 439, 1986 512, 1987 772, 1988 2076, 1990 1154, 2004 2985, 2005 4993, 2006
+4205, 2008 621, 2009 3871 e 2012 4205.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.351.5
 
@@ -547,6 +544,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
 Colombia*
 Comore
 Congo (Kinshasa)*
@@ -589,6 +587,7 @@ Honduras
 India*
 Iran
 
+24 dicembre
 16 gennaio
 25 settembre
 25 luglio
@@ -633,6 +632,7 @@ Iran
 
 Entrata in vigore
 
+1975 A
 1996 A
 2003 A
 1977 A
@@ -675,6 +675,7 @@ Entrata in vigore
 1978 A
 1978 A
 
+20 febbraio
 15 febbraio
 25 ottobre
 24 agosto
@@ -717,6 +718,7 @@ Entrata in vigore
 11 maggio
 11 agosto
 
+1977
 1996
 2003
 1977
@@ -784,6 +786,7 @@ Kirghizistan
 Kiribati
 Kuwait
 Laos*
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -814,6 +817,7 @@ Nepal
 Nicaragua
 Niger
 Niue
+Norvegia
 
 28 febbraio
 30 giugno
@@ -827,6 +831,7 @@ Niue
 15 settembre
 1° marzo
 22 agosto
+6 novembre
 14 aprile
 3 giugno
 30 settembre
@@ -857,6 +862,7 @@ Niue
 10 marzo
 17 giugno
 22 giugno
+28 aprile
 
 10
 
@@ -874,6 +880,7 @@ Entrata in vigore
 2005 A
 1989 A
 2002 A
+2009 A
 1992 A
 1997 A
 1975 A
@@ -904,6 +911,7 @@ Entrata in vigore
 1975
 1985 A
 2009 A
+1980
 
 30 marzo
 1978
@@ -924,6 +932,7 @@ Entrata in vigore
 31 marzo
 1989
 21 settembre 2002
+6 dicembre 2009
 14 maggio
 1992
 3 luglio
@@ -977,6 +986,8 @@ Entrata in vigore
 1985
 22 luglio
 2009
+28 maggio
+1980
 
 0.351.5
 
@@ -990,8 +1001,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Norvegia
-28 aprile
 Nuova Zelanda*
 12 novembre
 Isole Cook
@@ -1000,9 +1009,14 @@ Oman
 22 marzo
 Paesi Bassi* ** a
 6 dicembre
-Antille olandesi
-6 dicembre
 Aruba
+6 dicembre
+Curaçao
+6 dicembre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+6 dicembre
+Sint Maarten
 6 dicembre
 Pakistan*
 29 marzo
@@ -1022,8 +1036,8 @@ Portogallo*
 11 settembre
 Qatar
 3 marzo
-2 maggio
 Regno Unito**
+2 maggio
 Akrotiri e Dhekelia
 2 maggio
 Anguilla
@@ -1031,9 +1045,6 @@ Anguilla
 Bermuda
 2 maggio
 Gibilterra
-2 maggio
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
 2 maggio
 Guernesey
 2 maggio
@@ -1053,9 +1064,13 @@ Jersey
 2 maggio
 Montserrat
 2 maggio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)
 2 maggio
 Terra antartica britannica
+2 maggio
+Territorio britannico dell'Oceano
+Indiano
 2 maggio
 Rep. Centrafricana
 19 febbraio
@@ -1070,11 +1085,27 @@ Saint Kitts e Nevis
 
 Entrata in vigore
 
-1980
 1985 A
 1985 A
 1988 A
 1988 A
+1988 A
+1988 A
+
+12 dicembre
+12 dicembre
+21 aprile
+5 gennaio
+5 gennaio
+5 gennaio
+
+1985
+1985
+1988
+1989
+1989
+1989
+
 1988 A
 1988 A
 1976 A
@@ -1091,12 +1122,10 @@ Entrata in vigore
 1989
 1979
 1979
+1979
+1979
+1979
 
-28 maggio
-12 dicembre
-12 dicembre
-21 aprile
-5 gennaio
 5 gennaio
 5 gennaio
 20 febbraio
@@ -1113,12 +1142,10 @@ Entrata in vigore
 26 marzo
 1° giugno
 1° giugno
+1° giugno
+1° giugno
+1° giugno
 
-1980
-1985
-1985
-1988
-1989
 1989
 1989
 1977
@@ -1135,18 +1162,6 @@ Entrata in vigore
 1987
 1979
 1979
-
-1979
-1979
-1979
-1979
-
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-
-1979
 1979
 1979
 1979
@@ -1170,6 +1185,14 @@ Entrata in vigore
 1979
 
 1979
+1979
+
+1° giugno
+1° giugno
+
+1979
+1979
+
 1979
 2008 A
 1978
@@ -1178,7 +1201,6 @@ Entrata in vigore
 2008 A
 
 1° giugno
-1° giugno
 20 marzo
 14 settembre
 29 dicembre
@@ -1186,13 +1208,11 @@ Entrata in vigore
 27 agosto
 
 1979
-1979
 2008
 1978
 1977
 1977
 2008
-
 11
 
 0.351.5
@@ -1392,7 +1412,7 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere
+Le riserve, dichiarazioni ed obiezioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU. I testi originali si possono consultare sotto: http://treaties.un.org/ od ottenere
 presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
 Al Regno in Europa.
 

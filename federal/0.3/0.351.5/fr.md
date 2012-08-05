@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20090716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20090716-fr-pdf-a.pdf"
+version: "2012-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20120806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20120806-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 16 juillet 2009)
+(Etat le 6 août 2012)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -296,10 +296,10 @@ b)
 la date à laquelle la présente Convention entrera en vigueur, conformément à
 l’article 17.
 
-0.351.5
-
 Prévention et répression des infractions
 contre les personnes jouissant d’une protection internationale
+
+0.351.5
 
 Art. 20
 L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de
@@ -311,13 +311,21 @@ ont signé la présente Convention ouverte à la signature à New York le 14 dé
 
 (Suivent les signatures)
 
-Champ d’application le 16 juillet 20093
+7
+
+0.351.5
+
+Entraide judiciaire
+
+Champ d’application le 6 août 20123
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
+
+Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -340,117 +348,6 @@ Bélarus*
 Belgique
 Belize
 Bénin
-
-24 septembre
-23 septembre
-22 janvier
-7 novembre
-25 janvier
-23 septembre
-19 juillet
-1er mars
-18 mars
-18 mai
-20 juin
-3 août
-2 avril
-22 juillet
-16 septembre
-20 mai
-26 octobre
-5 février
-19 mai
-14 novembre
-31 juillet
-
-3
-
-Entrée en vigueur
-
-2003 A
-2003 A
-2002 A
-2000 A
-1977
-2004 A
-1993 A
-2004 A
-1982 A
-1994 A
-1977
-1977 A
-2001 A
-1986 A
-2005 A
-2005 A
-1979 A
-1976
-2004 A
-2001 A
-2003 A
-
-24 octobre
-23 octobre
-21 février
-7 décembre
-24 février
-23 octobre
-18 août
-31 mars
-17 avril
-17 juin
-20 juillet
-2 septembre
-2 mai
-21 août
-16 octobre
-19 juin
-25 novembre
-20 février
-18 juin
-14 décembre
-30 août
-
-2003
-2003
-2002
-2000
-1977
-2004
-1993
-2004
-1982
-1994
-1977
-1977
-2001
-1986
-2005
-2005
-1979
-1977
-2004
-2001
-2003
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-7
-
-0.351.5
-
-Entraide judiciaire
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
 Bhoutan
 Bolivie
 Bosnie et Herzégovine
@@ -465,37 +362,43 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine*
-Hong Kong
-Macao
-Chypre
-Colombie*
-Comores
-Congo (Kinshasa) *
-Corée (Nord) *
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba*
-Danemark
-Djibouti
-Dominique
-Egypte
-El Salvador*
-Emirats arabes unis
-Equateur
-Espagne
-Estonie
-Etats-Unis
-Ethiopie*
-Fidji
-Finlande*
-France*
-Gabon
-Géorgie
-Ghana*
 
+24 septembre 2003 A
+23 septembre 2003 A
+22 janvier
+2002 A
+7 novembre 2000 A
+25 janvier
+1977
+23 septembre 2004 A
+19 juillet
+1993 A
+1er mars
+2004 A
+18 mars
+1982 A
+18 mai
+1994 A
+20 juin
+1977
+3 août
+1977 A
+2 avril
+2001 A
+22 juillet
+1986 A
+16 septembre 2005 A
+20 mai
+2005 A
+26 octobre
+1979 A
+5 février
+1976
+19 mai
+2004 A
+14 novembre 2001 A
+31 juillet
+2003 A
 16 janvier
 1989 A
 22 janvier
@@ -519,6 +422,143 @@ Ghana*
 10 septembre 2002 A
 21 janvier
 1977 A
+
+24 octobre
+23 octobre
+21 février
+7 décembre
+24 février
+23 octobre
+18 août
+31 mars
+17 avril
+17 juin
+20 juillet
+2 septembre
+2 mai
+21 août
+16 octobre
+19 juin
+25 novembre
+20 février
+18 juin
+14 décembre
+30 août
+15 février
+21 février
+6 mars
+24 novembre
+7 juillet
+13 décembre
+20 février
+31 octobre
+16 janvier
+26 août
+8 juillet
+20 février
+10 octobre
+20 février
+
+3
+
+8
+
+2003
+2003
+2002
+2000
+1977
+2004
+1993
+2004
+1982
+1994
+1977
+1977
+2001
+1986
+2005
+2005
+1979
+1977
+2004
+2001
+2003
+1989
+2002
+1992
+2000
+1999
+1997
+1977
+2003
+1981
+2006
+1992
+1977
+2002
+1977
+
+RO 1985 439, 1986 512, 1987 772, 1988 2076, 1990 1154, 2004 2985, 2005 4993,
+2006 4205, 2008 621, 2009 3871 et 2012 4205.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.351.5
+
+Prévention et répression des infractions
+contre les personnes jouissant d’une protection internationale
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Chine*
+Hong Kong
+Macao
+Chypre
+Colombie*
+Comores
+Congo (Kinshasa)*
+Corée (Nord) *
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba*
+Danemark
+Djibouti
+Dominique
+Egypte
+El Salvador*
+Emirats arabes unis
+Equateur
+Espagne
+Estonie
+Etats-Unis
+Ethiopie*
+Fidji
+Finlande*
+France*
+Gabon
+Géorgie
+Ghana*
+Grèce
+Grenade
+Guatemala
+Guinée
+Guinée-Bissau
+Guinée équatoriale
+Guyana
+Haïti
+Honduras
+Hongrie
+
 5 août
 1987
 6 juin
@@ -573,21 +613,24 @@ Ghana*
 2004 A
 25 avril
 1975 A
+3 juillet
+1984 A
+13 décembre 2001 A
+18 janvier
+1983
+22 décembre 2004 A
+6 août
+2008 A
+7 février
+2003 A
+12 septembre 2007 A
+25 août
+1980 A
+29 janvier
+2003 A
+26 mars
+1975
 
-15 février
-21 février
-6 mars
-24 novembre
-7 juillet
-13 décembre
-20 février
-31 octobre
-16 janvier
-26 août
-8 juillet
-20 février
-10 octobre
-20 février
 4 septembre
 1er juillet
 20 décembre
@@ -618,23 +661,17 @@ Ghana*
 13 novembre
 19 mars
 20 février
+2 août
+12 janvier
+17 février
+21 janvier
+5 septembre
+9 mars
+12 octobre
+24 septembre
+28 février
+20 février
 
-8
-
-1989
-2002
-1992
-2000
-1999
-1997
-1977
-2003
-1981
-2006
-1992
-1977
-2002
-1977
 1987
 1997
 1999
@@ -665,11 +702,22 @@ Ghana*
 1981
 2004
 1977
+1984
+2002
+1983
+2005
+2008
+2003
+2007
+1980
+2003
+1977
+
+9
 
 0.351.5
 
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
+Entraide judiciaire
 
 Etats parties
 
@@ -678,16 +726,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Grèce
-Grenade
-Guatemala
-Guinée
-Guinée-Bissau
-Guinée équatoriale
-Guyana
-Haïti
-Honduras
-Hongrie
 Iles Marshall
 Inde*
 Iran
@@ -705,6 +743,7 @@ Kirghizistan
 Kiribati
 Koweït
 Laos*
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -721,17 +760,16 @@ Mali
 Malte
 Maroc
 Maurice*
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie*
+Monténégro
+Mozambique*
+Myanmar*
 
-3 juillet
-13 décembre
-18 janvier
-22 décembre
-6 août
-7 février
-12 septembre
-25 août
-29 janvier
-26 mars
 27 janvier
 11 avril
 12 juillet
@@ -749,6 +787,7 @@ Maurice*
 15 septembre
 1er mars
 22 août
+6 novembre
 14 avril
 3 juin
 30 septembre
@@ -765,19 +804,20 @@ Maurice*
 11 novembre
 9 janvier
 24 septembre
+9 février
+22 avril
+6 juillet
+8 septembre
+27 novembre
+8 août
+23 octobre
+14 janvier
+4 juin
+
+10
 
 Entrée en vigueur
 
-1984 A
-2001 A
-1983
-2004 A
-2008 A
-2003 A
-2007 A
-1980 A
-2003 A
-1975
 2003 A
 1978 A
 1978 A
@@ -795,6 +835,7 @@ Entrée en vigueur
 2005 A
 1989 A
 2002 A
+2009 A
 1992 A
 1997 A
 1975 A
@@ -811,25 +852,16 @@ Entrée en vigueur
 2001 A
 2002 A
 2003 A
+1998 A
+1980 A
+2004 A
+1997 A
+2002 A
+1975
+2006 S
+2003 A
+2004 A
 
-2 août
-1984
-12 janvier
-2002
-17 février
-1983
-21 janvier
-2005
-5 septembre 2008
-9 mars
-2003
-12 octobre
-2007
-24 septembre 1980
-28 février
-2003
-20 février
-1977
 26 février
 2003
 11 mai
@@ -859,6 +891,7 @@ Entrée en vigueur
 31 mars
 1989
 21 septembre 2002
+6 décembre 2009
 14 mai
 1992
 3 juillet
@@ -886,11 +919,28 @@ Entrée en vigueur
 2002
 24 octobre
 2003
-9
+11 mars
+1998
+22 mai
+1980
+5 août
+2004
+8 octobre
+1997
+27 décembre 2002
+20 février
+1977
+3 juin
+2006
+13 février
+2003
+4 juillet
+2004
 
 0.351.5
 
-Entraide judiciaire
+Prévention et répression des infractions
+contre les personnes jouissant d’une protection internationale
 
 Etats parties
 
@@ -899,15 +949,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie*
-Monténégro
-Mozambique*
-Myanmar*
+Entrée en vigueur
+
 Nauru
 Népal
 Nicaragua
@@ -925,8 +968,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* ** a
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou*
 Philippines
 Pologne
@@ -943,16 +989,11 @@ Bermudes
 Gibraltar
 Guernesey
 Ile de Man
+Iles Cayman
+Iles Falkland et dépendances
+(Géorgie du Sud et îles
+Sandwich du Sud)
 
-9 février
-22 avril
-6 juillet
-8 septembre
-27 novembre
-8 août
-23 octobre
-14 janvier
-4 juin
 2 août
 9 mars
 10 mars
@@ -972,36 +1013,7 @@ Ile de Man
 6 décembre
 6 décembre
 6 décembre
-25 avril
-26 novembre
-14 décembre
-11 septembre
-3 mars
-19 février
-8 juillet
-22 février
-15 août
-2 mai
-2 mai
-16 novembre
-2 mai
-2 mai
-2 mai
-2 mai
 
-10
-
-Entrée en vigueur
-
-1998 A
-1980 A
-2004 A
-1997 A
-2002 A
-1975
-2006 S
-2003 A
-2004 A
 2005 A
 1990 A
 1975
@@ -1021,40 +1033,7 @@ Entrée en vigueur
 1988 A
 1988 A
 1988 A
-1978 A
-1976 A
-1982
-1995 A
-1997 A
-2008 A
-1977 A
-1993 S
-1978
-1979
-1979
-1989
-1979
-1979
-1979
-1979
 
-11 mars
-1998
-22 mai
-1980
-5 août
-2004
-8 octobre
-1997
-27 décembre 2002
-20 février
-1977
-3 juin
-2006
-13 février
-2003
-4 juillet
-2004
 1er septembre 2005
 8 avril
 1990
@@ -1088,56 +1067,108 @@ Entrée en vigueur
 1989
 5 janvier
 1989
-25 mai
+
+6 décembre
+6 décembre
+25 avril
+26 novembre
+14 décembre
+11 septembre
+3 mars
+19 février
+8 juillet
+22 février
+15 août
+2 mai
+2 mai
+16 novembre
+2 mai
+2 mai
+2 mai
+2 mai
+2 mai
+
+1988 A
+1988 A
+1978 A
+1976 A
+1982
+1995 A
+1997 A
+2008 A
+1977 A
+1993 S
 1978
+1979
+1979
+1989
+1979
+1979
+1979
+1979
+1979
+
+5 janvier
+5 janvier
+25 mai
 20 février
-1977
 13 janvier
-1983
 11 octobre
-1995
 2 avril
-1997
 20 mars
-2008
 7 août
-1977
 1er janvier
-1993
-14 septembre 1978
-1979
+14 septembre
 1er juin
 1er juin
-1979
 26 mars
+1er juin
+1er juin
+1er juin
+1er juin
+1er juin
+
+1989
+1989
+1978
+1977
+1983
+1995
+1997
+2008
+1977
+1993
+1978
+1979
+1979
 1987
-1er juin
-1979
-1er juin
-1979
-1er juin
 1979
 1979
+1979
+1979
+1979
+
+2 mai
+
+1979
+
 1er juin
+
+1979
+
+11
 
 0.351.5
 
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
-
 Etats parties
+
+Entraide judiciaire
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Iles Cayman
-2 mai
-Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
-2 mai
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
 2 mai
@@ -1210,20 +1241,14 @@ Turquie
 11 juin
 Ukraine*
 20 janvier
+Uruguay
+13 juin
+Venezuela*
+19 avril
+
+12
 
 Entrée en vigueur
-
-1979
-
-1er juin
-
-1979
-
-1979
-
-1er juin
-
-1979
 
 1979
 1979
@@ -1280,6 +1305,8 @@ Entrée en vigueur
 1999 A
 1981 A
 1976
+1978 A
+2005 A
 
 1er juin
 20 février
@@ -1309,6 +1336,8 @@ Entrée en vigueur
 25 juillet
 11 juillet
 20 février
+13 juillet
+19 mai
 
 1979
 1977
@@ -1338,11 +1367,13 @@ Entrée en vigueur
 1999
 1981
 1977
-11
+1978
+2005
 
 0.351.5
 
-Entraide judiciaire
+Prévention et répression des infractions
+contre les personnes jouissant d’une protection internationale
 
 Etats parties
 
@@ -1351,13 +1382,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Uruguay
-Venezuela*
 Vietnam*
-Yémen*
+Yémen (Aden)*
 
-13 juin
-19 avril
 2 mai
 9 février
 
@@ -1368,27 +1395,21 @@ a
 
 Entrée en vigueur
 
-1978 A
-2005 A
 2002 A
 1987 A
 
-13 juillet
-19 mai
 1er juin
 11 mars
 
-1978
-2005
 2002
 1987
 
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de la déclaration de la Suisse,
-ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés
-à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
+ne sont pas publiées ni au RO, ni au RS. Les textes en français et en anglais pourront être
+consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 Pour le Royaume en Europe.
 
@@ -1400,6 +1421,12 @@ les conditions prévues par sa législation interne.
 
 4
 
-12
-
 Art. 1 al. 1 de l’AF du 29 nov. 1984 (RO 1985 438)
+
+13
+
+0.351.5
+
+14
+
+Entraide judiciaire
