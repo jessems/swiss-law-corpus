@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.)"
 lang: "it"
-version: "2011-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20111130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20111130-it-pdf-a.pdf"
+version: "2012-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20120807/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20120807-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 settembre 19852
 Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1986
 Entrata in vigore per la Svizzera il 21 aprile 1986
 
-(Stato 30 novembre 2011)
+(Stato 7 agosto 2012)
 
 Preambolo
 Le Parti contraenti,
@@ -2029,7 +2029,7 @@ che allo stesso tempo può fungere da documento doganale, al posto di altri docu
 
 Armonizzazione dei controlli delle merci alle frontiere
 
-Campo d'applicazione il 2 dicembre 200912
+Campo d'applicazione il 7 agosto 201212
 Stati partecipanti
 
 Ratifica
@@ -2057,6 +2057,7 @@ Georgia
 Germania
 Giordania
 Grecia
+Iran*
 Irlanda
 Italia
 Kazakstan
@@ -2072,10 +2073,6 @@ Moldova
 Mongolia
 Montenegro
 Norvegia
-Paesi Bassia
-Antille olandesi
-Aruba
-Polonia
 
 28 dicembre
 8 dicembre
@@ -2097,6 +2094,7 @@ Polonia
 12 giugno
 13 novembre
 12 giugno
+18 maggio
 12 giugno
 12 giugno
 25 gennaio
@@ -2112,10 +2110,6 @@ Polonia
 2 novembre
 23 ottobre
 10 luglio
-12 giugno
-12 giugno
-12 giugno
-6 dicembre
 
 12
 
@@ -2141,6 +2135,7 @@ Entrata in vigore
 1987
 2008 A
 1987
+2010 A
 1987
 1987
 2005 A
@@ -2156,10 +2151,6 @@ Entrata in vigore
 2007 A
 2006 S
 1985 A
-1987
-1987
-1987
-1996 A
 
 28 marzo
 8 marzo
@@ -2181,6 +2172,7 @@ Entrata in vigore
 12 settembre
 13 febbraio
 12 settembre
+18 agosto
 12 settembre
 12 settembre
 25 aprile
@@ -2196,10 +2188,6 @@ Entrata in vigore
 2 febbraio
 3 giugno
 15 ottobre
-12 settembre
-12 settembre
-12 settembre
-6 marzo
 
 2005
 1994
@@ -2221,6 +2209,7 @@ Entrata in vigore
 1987
 2009
 1987
+2010
 1987
 1987
 2005
@@ -2236,13 +2225,10 @@ Entrata in vigore
 2008
 2006
 1985
-1987
-1987
-1987
-1997
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 1986 764, 1987 1016, 1989 314, 2004 3609, 2007 1405, 2009 7105 e 2012 4383.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 41
 
@@ -2257,8 +2243,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Paesi Bassia
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Polonia
 Portogallo
 Regno Unito
 Gibilterra
@@ -2277,6 +2268,7 @@ Spagna
 Sudafrica*
 Svezia
 Svizzera*
+Tagikistan
 Tunisia
 Turchia*
 Ucraina
@@ -2284,6 +2276,25 @@ Ungheria*
 Unione europea (UE)
 Uzbekistan
 
+12 giugno
+12 giugno
+12 giugno
+
+1987
+1987
+1987
+
+12 settembre
+12 settembre
+12 settembre
+
+1987
+1987
+1987
+
+12 giugno
+12 giugno
+6 dicembre
 10 novembre
 12 giugno
 12 giugno
@@ -2292,6 +2303,9 @@ Uzbekistan
 12 giugno
 12 giugno
 
+1987
+1987
+1996 A
 1987 A
 1987
 1987
@@ -2300,6 +2314,9 @@ Uzbekistan
 1987
 1987
 
+12 settembre
+12 settembre
+6 marzo
 10 febbraio
 12 settembre
 12 settembre
@@ -2308,6 +2325,9 @@ Uzbekistan
 12 settembre
 12 settembre
 
+1987
+1987
+1997
 1988
 1987
 1987
@@ -2326,6 +2346,7 @@ Uzbekistan
 24 febbraio
 15 luglio
 21 gennaio
+28 dicembre
 11 marzo
 21 marzo
 12 settembre
@@ -2343,6 +2364,7 @@ Uzbekistan
 1987 A
 1985 A
 1986
+2011 A
 2009 A
 2006 A
 2003 A
@@ -2360,6 +2382,7 @@ Uzbekistan
 24 maggio
 15 ottobre
 21 aprile
+28 marzo
 11 giugno
 21 giugno
 12 dicembre
@@ -2377,6 +2400,7 @@ Uzbekistan
 1987
 1985
 1986
+2012
 2009
 2006
 2003
@@ -2386,12 +2410,20 @@ Uzbekistan
 
 *
 
+Entrata in vigore
+
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
+
+42
+
+Armonizzazione dei controlli delle merci alle frontiere
+
+0.631.122
 
 Dichiarazione
 Svizzera
@@ -2400,6 +2432,12 @@ legato alla Svizzera da un trattato d’unione doganale13.
 
 13
 
-42
-
 RS 0.631.112.514
+
+43
+
+0.631.122
+
+44
+
+Ordinamento generale
