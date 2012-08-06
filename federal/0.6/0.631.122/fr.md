@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convention internationale du 21 octobre 1982 sur l'harmonisation des contrôles des marchandises aux frontières (avec annexes)"
 lang: "fr"
-version: "2011-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20111130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20111130-fr-pdf-a.pdf"
+version: "2012-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20120807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20120807-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 17 septembre 19851
 Instrument de ratification déposé par la Suisse le 21 janvier 1986
 Entrée en vigueur pour la Suisse le 21 avril 1986
 
-(Etat le 30
+(Etat le 7
 
-septembre 2011)
+août 2012)
 
 Préambule
 Les parties contractantes,
@@ -2061,7 +2061,7 @@ Les Parties contractantes peuvent utiliser, à la place des documents de transpo
 actuellement prévus dans les traités internationaux, la lettre de voiture ferroviaire
 CIM/SMGS qui pourrait également être un document douanier.
 
-Champ d’application le 2 décembre 200911
+Champ d’application le 7 août 201211
 Etats parties
 
 Ratification
@@ -2092,10 +2092,9 @@ France
 Géorgie
 Grèce
 Hongrie*
+Iran*
 Irlande
 Italie
-Jordanie
-Kazakhstan
 
 24 février
 1987 A
@@ -2136,13 +2135,12 @@ Kazakhstan
 1987
 26 janvier
 1984
+18 mai
+2010 A
 12 juin
 1987
 12 juin
 1987
-13 novembre 2008 A
-25 janvier
-2005 A
 
 24 mai
 28 mars
@@ -2165,10 +2163,9 @@ Kazakhstan
 2 septembre
 12 septembre
 15 octobre
+18 août
 12 septembre
 12 septembre
-13 février
-25 avril
 
 11
 
@@ -2193,11 +2190,11 @@ Kazakhstan
 1999
 1987
 1985
+2010
 1987
 1987
-2009
-2005
 
+RO 1986 764, 1987 1016, 1989 314, 2004 3609, 2007 1405, 2009 7105 et 2012 4383.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2214,6 +2211,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
+Kazakhstan
 Kirghizistan
 Laos
 Lesotho
@@ -2228,8 +2227,11 @@ Monténégro
 Norvège
 Ouzbékistan
 Pays-Bas a
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
@@ -2249,10 +2251,9 @@ Slovaquie
 Slovénie
 Suède
 Suisse*
-Tunisie
-Turquie*
-Ukraine
 
+13 novembre
+25 janvier
 2 avril
 29 septembre
 30 mars
@@ -2269,17 +2270,9 @@ Ukraine
 12 juin
 12 juin
 12 juin
-6 décembre
-10 novembre
-30 septembre
-10 novembre
-12 juin
-12 juin
-12 juin
-12 juin
-12 juin
-12 juin
 
+2008 A
+2005 A
 1998 A
 2008 A
 1988 A
@@ -2296,17 +2289,9 @@ Ukraine
 1987
 1987
 1987
-1996 A
-1987 A
-1993 S
-2000 A
-1987
-1987
-1987
-1987
-1987
-1987
 
+13 février
+25 avril
 2 juillet
 29 décembre
 30 juin
@@ -2323,17 +2308,9 @@ Ukraine
 12 septembre
 12 septembre
 12 septembre
-6 mars
-10 février
-1er janvier
-10 février
-12 septembre
-12 septembre
-12 septembre
-12 septembre
-12 septembre
-12 septembre
 
+2009
+2005
 1998
 2008
 1988
@@ -2348,6 +2325,48 @@ Ukraine
 1985
 1997
 1987
+1987
+1987
+
+12 juin
+12 juin
+6 décembre
+10 novembre
+30 septembre
+10 novembre
+12 juin
+12 juin
+12 juin
+12 juin
+12 juin
+12 juin
+
+1987
+1987
+1996 A
+1987 A
+1993 S
+2000 A
+1987
+1987
+1987
+1987
+1987
+1987
+
+12 septembre
+12 septembre
+6 mars
+10 février
+1er janvier
+10 février
+12 septembre
+12 septembre
+12 septembre
+12 septembre
+12 septembre
+12 septembre
+
 1987
 1987
 1997
@@ -2368,9 +2387,6 @@ Ukraine
 6 juillet
 15 juillet
 21 janvier
-11 mars
-21 mars
-12 septembre
 
 1987
 1986 S
@@ -2379,9 +2395,6 @@ Ukraine
 1992 S
 1985 A
 1986
-2009 A
-2006 A
-2003 A
 
 12 septembre
 28 avril
@@ -2390,9 +2403,6 @@ Ukraine
 25 juin
 15 octobre
 21 avril
-11 juin
-21 juin
-12 décembre
 
 1987
 1986
@@ -2401,9 +2411,6 @@ Ukraine
 1991
 1985
 1986
-2009
-2006
-2003
 
 42
 
@@ -2418,8 +2425,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tadjikistan
+Tunisie
+Turquie*
+Ukraine
 Union européenne
 
+28 décembre
+11 mars
+21 mars
+12 septembre
 12 juin
 
 *
@@ -2430,9 +2445,23 @@ a
 
 Entrée en vigueur
 
+2011 A
+2009 A
+2006 A
+2003 A
 1987
 
-12 septembre 1987
+28 mars
+11 juin
+21 juin
+12 décembre
+12 septembre
+
+2012
+2009
+2006
+2003
+1987
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
