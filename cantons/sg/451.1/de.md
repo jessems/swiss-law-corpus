@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/72867/de"
+version: "2012-08-07"
+source: "https://www.lexfind.ch/tolv/72869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "pdf"
 ---
@@ -637,20 +637,35 @@ Geschäfts ausreichende Haftpflichtversicherung nachweist.
 nicht mehr bestehen oder die mit der Bewilligung auferlegten Pflichten
 schwerwiegend oder wiederholt verletzt werden.
 4 Die Regierung regelt die Einzelheiten durch Verordnung.
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+Art. 51quater.71
+1
+Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen
+gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 200772
+sind:
+a) für das Gebiet der Stadt St.Gallen die von der politischen Gemeinde
+St.Gallen bezeichnete Stelle;
+b) für das übrige Kantonsgebiet das Polizeikommando der Kantonspolizei.
+2
+Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des
+
+Konkordats über Massnahmen gegen Gewalt anlässlich von
+Sportveranstaltungen vom 15. November 200773 entscheidet die
+Anklagekammer.
+
 Kostenersatz
 Art. 52.
 1
 Wer polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten
 verpflichtet werden.
-2 Die Regierung 71 regelt durch Verordnung die Vergütung für Einsätze der
+2 Die Regierung 74 regelt durch Verordnung die Vergütung für Einsätze der
 Kantonspolizei, insbesondere für:
 a) den Ordnungsdienst bei privaten Veranstaltungen,
 b) den besonderen Schutz Privater,
 c) Tatbestandsaufnahme und Ermittlung im Strafverfahren,
 d) die Suche nach vermissten Personen.
-
 Gästekontrolle
-Art. 52bis.72
+Art. 52bis.75
 1 In Beherbergungsbetrieben sind übernachtende Gäste zum vollständigen
 und wahrheitsgetreuen Ausfüllen des Hotelmeldescheins aufzufordern. Für
 Gästegruppen genügt die Teilnehmerliste des Veranstalters.
@@ -660,29 +675,30 @@ aufzubewahren und der Polizei auf Verlangen herauszugeben.
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Verantwortlichkeitsgesetz
-Art. 53. 73
+Art. 53. 76
 b) Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
-Art. 54. 74
+Art. 54. 77
 c) Einführungsgesetz zum Schweizerischen Strafgesetzbuch
-Art. 55. 75
+Art. 55. 78
 d) Gesetz über die Verwaltunsrechtspflege
-Art. 56. 76.
+Art. 56. 79.
 e) Gesetz über die Strafrechtspflege
-Art. 57. 77
+Art. 57. 80
 Aufhebung bisherigen Rechts
 Art. 58.
 1
 Es werden aufgehoben:
-a) das Gesetz über die Kantonspolizei vom 9. August 1954 78;
+a) das Gesetz über die Kantonspolizei vom 9. August 1954 81;
 b) Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29.
-Dezember 194779;
+Dezember 194782;
 Übergangsbestimmung
 Art. 59.
 1 Die im Kantonsgebiet tätigen Privatdetektive haben innert eines Jahres nach
 Vollzugsbeginn dieses Gesetzes eine Bewilligung einzuholen.
 Vollzugsbeginn
 Art. 60.
-1 Die Regierung 80 bestimmt den Vollzugsbeginn dieses Gesetzes.
+1
+Die Regierung 83 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 nGS 15-69; nGS 29-22; nGS 37-61. Vom Grossen Rat erlassen am
 27. Februar 1980; nach unbenützter Referendumsfrist rechtsgültig geworden
@@ -697,6 +713,7 @@ vom 18. Juni 1998, nGS 33-106; Abschnitt II Ziff. 3 des NG zum StVG vom
 III. Nachtrag vom 3. August 2004, nGS 39-118; Art. 21 BevSG vom 29. Juni
 2004, nGS 39-117 (sGS 421.1); Abschnitt II Ziff. 1 der V über die Änderung
 des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5 (sGS 311.110);
+
 Abschnitt II Ziff. 6 des III. Nachtrags zum StP vom 21. November 2006, nGS
 42-30 (sGS 962.1); Abschnitt II Ziff. 14 des V. Nachtrags zur VRP vom
 23. Januar 2007, nGS 42-55 (sGS 951.1); IV. Nachtrag vom 22. Januar 2008,
@@ -706,13 +723,12 @@ Ziff. 3 des IV. Nachtrags zum GerG vom 1. Juni 2008, nGS 44-52 (sGS
 Nachtrag vom 28. Juli 2009, nGS 44-111; Art. 79 EG-StPO vom 3. August
 2010, nGS 45-102 (sGS 962.1); VIII. Nachtrag vom 29. November 2011,
 nGS 47-17; Art. 101 des Personalgesetzes vom 25. Januar 2011, nGS 47-31
-(sGS 143.1).
+(sGS 143.1); X. Nachtrag vom 7. August 2012, nGS 47-96.
 2 ABl 1979, 855.
 3 Aufgehoben, nGS 25-61 (sGS 111.1).
 4 Fassung gemäss NG.
 5 Fassung gemäss NG.
 6 Geändert durch III. Nachtrag zum StP.
-
 7 Fassung gemäss NG.
 8 Sicherheits- und Justizdepartement; Art. 26 lit. d GeschR, sGS 141.3.
 9 Fassung gemäss NG.
@@ -770,27 +786,48 @@ nGS 47-17; Art. 101 des Personalgesetzes vom 25. Januar 2011, nGS 47-31
 59 Eingefügt durch II. NG
 60 Geändert durch EG-StPO, sGS 962.1.
 61 Eingefügt durch II. NG.
-62 sGS 161.1.
-63 Fassung gemäss V. Nachtrag.
-64 SR 780.1.
-65 Art. 12 Bst. f dieses Erlasses.
-66 Aufgehoben durch V. Nachtrag.
-67 Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
-68 Fassung gemäss NG.
-69 Privatdetektivverordnung, sGS 451.13.
-70 Eingefügt durch III. Nachtrag.
-71 Fassung gemäss NG.
-72 Fassung gemäss IV. Nachtrag.
-73 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-74 Überholt durch Art. 15 lit. a des Suchtgesetzes, sGS 311.2.
-75 Überholt durch Art. 19 UeStG, sGS 921.1.
-76 Überholt durch III. NG zum VRP, nGS 31-27, (sGS 951.1
 
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
 77
 78
 79
 80
+81
+82
+83
 
+sGS 161.1.
+Fassung gemäss V. Nachtrag.
+SR 780.1.
+Art. 12 Bst. f dieses Erlasses.
+Aufgehoben durch V. Nachtrag.
+Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
+Fassung gemäss NG.
+Privatdetektivverordnung, sGS 451.13.
+Eingefügt durch III. Nachtrag.
+Eingefügt durch X. Nachtrag.
+sGS 451.51.
+sGS 451.51.
+Fassung gemäss NG.
+Fassung gemäss IV. Nachtrag.
+Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+Überholt durch Art. 15 lit. a des Suchtgesetzes, sGS 311.2.
+Überholt durch Art. 19 UeStG, sGS 921.1.
+Überholt durch III. NG zum VRP, nGS 31-27, (sGS 951.1
 Überholt durch Art. 346 StP, sGS 962.1.
 nGS 12-39 (sGS 451.1).
 nGS 16-52 (sGS 151.1).
