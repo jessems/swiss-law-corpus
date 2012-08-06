@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/72296/de"
+version: "2012-08-07"
+source: "https://www.lexfind.ch/tolv/72297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -242,15 +242,16 @@ und Aufgaben.
 
 3. Schulbetrieb
 Schulzeit
-Art. 28.
+Art. 28.44
 1
-Das Schuljahr umfasst zwei Semester mit zusammen wenigstens 40
+Das Schuljahr umfasst zwei Semester mit zusammen wenigstens 39
 Schulwochen. Es beginnt mit dem ersten Semester am 1. August. Das zweite
-Semester beginnt am 1. Februar.44
-2 Der Erziehungsrat setzt den Unterrichtsbeginn des Semesters fest.
-Ferien
-Art. 29.
-1 Die Ferien betragen gesamthaft zwölf Wochen. Sie dürfen ununterbrochen
+Semester beginnt am 1. Februar.
+2 Der Erziehungsrat setzt den Unterrichtsbeginn im Semesters fest.
+Schulferien
+Art. 29.45
+1
+Die Schulferien betragen gesamthaft 13 Wochen. Sie dürfen ununterbrochen
 nicht mehr als sechs Wochen dauern.
 2
 Sie werden vom Erziehungsrat festgesetzt.
@@ -260,8 +261,9 @@ Art. 30.
 1
 Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und
 Lektionenzahl der Fächer.
-2 Sie werden vom Erziehungsrat erlassen und bedürfen der Genehmigung der
-Regierung45.
+2
+Sie werden vom Erziehungsrat erlassen und bedürfen der Genehmigung der
+Regierung46.
 b) Religionsunterricht
 Art. 31.
 1
@@ -279,15 +281,16 @@ Art. 33.
 Abweichend vom Lehrplan können an einzelnen Mittelschulen
 Schulversuche durchgeführt werden. Sie dürfen das Erreichen der Lehrziele
 nicht gefährden.
-2 Der Erziehungsrat ordnet die Versuche an. Sie werden befristet, überwacht
+2
+Der Erziehungsrat ordnet die Versuche an. Sie werden befristet, überwacht
 und ausgewertet.
 Zeugnis
-Art. 34.46
+Art. 34.47
 1
 Am Ende des Semesters oder des Schuljahres werden die Leistungen der
 Schülerinnen und Schüler in einem Zeugnis mit Noten bewertet.
 Reglemente des Erziehungsrates
-Art. 35.47
+Art. 35.48
 
 1 Reglemente des Erziehungsrates ordnen Aufnahme, Beförderung, Übertritt
 
@@ -301,37 +304,37 @@ Die Vorschriften über die Aufnahme bedürfen der Genehmigung der
 Regierung.
 
 Schulordnung
-Art. 36.48
+Art. 36.49
 1 Die Schulordnung enthält ergänzende Vorschriften über den Schulbetrieb
 sowie über Rechte und Pflichten der am Schulbetrieb Beteiligten.
 2
 Sie wird von der Rektoratskommission erlassen und bedarf der
 Genehmigung des zuständigen Departementes.
 
-4. Betreuung der Schülerinnen und Schüler49
+4. Betreuung der Schülerinnen und Schüler50
 Beratung und Betreuung
-Art. 36bis.50
+Art. 36bis.51
 1
 Die Schule sorgt für eine angemessene Beratung und Betreuung der
 Schülerinnen und Schüler.
 2
 Vorbehalten bleibt die elterliche Sorge für unmündige Schülerinnen und
 Schüler.
-Art. 37.51
-Art. 38.52
-Art. 39.53
-Art. 40. 54
+Art. 37.52
+Art. 38.53
+Art. 39.54
+Art. 40. 55
 1
 
-III. Schülerinnen und Schüler 55
+III. Schülerinnen und Schüler 56
 1. Schulbesuch
 Pflicht
-Art. 41.56
+Art. 41.57
 1
 Die Schülerin oder der Schüler ist zum Besuch der obligatorischen und der
 gewählten Fächer sowie der obligatorischen Schulanlässe verpflichtet.
 Reglemente über Absenzen, Dispensation und Urlaub
-Art. 42.57
+Art. 42.58
 1
 Reglemente der Rektoratskommission ordnen Absenzen, Dispensation und
 Urlaub. Der Konvent wird vor Erlass angehört.
@@ -339,7 +342,7 @@ Urlaub. Der Konvent wird vor Erlass angehört.
 Die Reglemente bedürfen der Genehmigung des zuständigen
 Departementes.
 Vorzeitiger Austritt
-Art. 43.58
+Art. 43.59
 1
 Der vorzeitige Austritt aus der Mittelschule bedarf der schriftlichen
 Erklärung:
@@ -352,7 +355,7 @@ Schulbesuch.
 
 2. Rechte und Pflichten
 Grundsatz
-Art. 44.59
+Art. 44.60
 1 Die Schülerin oder der Schüler hat die Vorschriften der Schulordnung zu
 beachten und sich in Schule und Öffentlichkeit anständig und rücksichtsvoll
 zu verhalten.
@@ -364,13 +367,13 @@ als Persönlichkeiten zu achten und verletzende Äusserungen zu unterlassen.
 
 Mitwirkung
 a) der Schülerin oder des Schülers
-Art. 45.60
+Art. 45.61
 1
 Die Schülerin oder der Schüler hat das Recht, allein oder mit anderen
 Schülerinnen und Schülern Beschwerden, Anfragen und Anregungen zu
 Schulfragen einzureichen. Beschwerden sind schriftlich abzufassen.
 b) der Schülerorganisation
-Art. 46.61
+Art. 46.62
 1
 Die Gesamtheit der Schülerinnen und Schüler einer Schule kann die
 Schülerorganisation bilden. Diese ist gegründet, wenn in einer schriftlichen
@@ -383,7 +386,7 @@ mitzuwirken. Sie wird beim Erlass der Schulordnung angehört.
 3 Sie kann in den Schulorganen mitwirken, wenn die Führungsstruktur es
 vorsieht.
 Disziplinarordnung
-Art. 47.62
+Art. 47.63
 1
 Disziplinarfehler sind:
 a) Vernachlässigung von Pflichten;
@@ -396,10 +399,10 @@ von der Schule;
 2. vom zuständigen Departement der Ausschluss von der Schule.
 3 Die Disziplinarmassnahme einer Geldleistung beträgt höchstens Fr. 100.-.
 
-IV. Lehrperson63
-1. Beginn und Ende des Arbeitsverhältnisses64
+IV. Lehrperson64
+1. Beginn und Ende des Arbeitsverhältnisses65
 Anstellungsarten
-Art. 48.65
+Art. 48.66
 1
 Unterricht erteilen Lehrpersonen mit unbefristetem oder befristetem
 Arbeitsverhältnis.
@@ -409,18 +412,18 @@ Erneuerung ist möglich.
 Hauptlehrperson gewählt werden. Die Regierung bestimmt die
 Voraussetzungen der Wahl durch Verordnung.
 Lehrvoraussetzungen
-Art. 49.66
+Art. 49.67
 1 Voraussetzung für die Begründung des Arbeitsverhältnisses ist neben der
 stufengemässen methodisch-didaktischen Eignung in der Regel ein
 abgeschlossenes Hochschulstudium, eine vergleichbare künstlerische
 Ausbildung oder eine entsprechende Fachausbildung.
 Ausschreibung
-Art. 50.67
+Art. 50.68
 1
 Neuzubesetzende Stellen für Lehrpersonen werden öffentlich
 ausgeschrieben.
 Arbeitsverhältnis
-Art. 51.68
+Art. 51.69
 1 Die Rektorin oder der Rektor und die Lehrperson begründen das
 Arbeitsverhältnis durch schriftlichen öffentlich-rechtlichen Vertrag. Für die
 Religionslehrpersonen haben die kirchlichen Behörden das Vorschlagsrecht.
@@ -429,17 +432,17 @@ Die Anstellung bedarf der Genehmigung der zuständigen Stelle des Staates.
 Das Arbeitsverhältnis der Lehrpersonen mit unbefristetem Arbeitsverhältnis
 kann unter Beachtung einer dreimonatigen Frist auf das Ende eines Semesters
 gekündigt werden.
-Art. 52 bis 54.69
+Art. 52 bis 54.70
 
 Ergänzende Vorschriften
-Art. 55.70
+Art. 55.71
 1 Für das Arbeitsverhältnis der Lehrpersonen sowie der Inhaberinnen und der
-Inhaber von Schulämtern gilt das Personalgesetz vom 25. Januar 2011 71,
+Inhaber von Schulämtern gilt das Personalgesetz vom 25. Januar 2011 72,
 soweit dieses Gesetz nichts anderes bestimmt.
 
 2. Rechte und Pflichten
 Lehr- und Erziehungspflicht
-Art. 56.72
+Art. 56.73
 1 Die Lehrperson ist verpflichtet, den Unterricht nach den Vorschriften der
 Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörden zu
 führen sowie durch erzieherische Tätigkeit die Erfüllung des Bildungsauftrags
@@ -448,15 +451,15 @@ und verletzende Äusserungen zu unterlassen.
 2
 Die Methodenfreiheit ist innerhalb des Lehrplans gewährleistet.
 Pflichtpensum und Funktionszulagen
-Art. 57.73
+Art. 57.74
 1 Die Regierung setzt die Zahl der Pflichtlektionen und Entlastung von
 Lektionen für Hauptlehrpersonen und Inhaberinnen und Inhaber von
 Schulämtern sowie Funktionszulagen durch Verordnung fest.
 Berufsauftrag
-Art. 57bis.74
+Art. 57bis.75
 1 Der Erziehungsrat erlässt den Berufsauftrag.
 Zusätzliche Aufgaben
-Art. 58.75
+Art. 58.76
 1 Die Lehrperson ist verpflichtet, zusätzliche Aufgaben, die Bildungsauftrag
 oder Schulbetrieb erfordern, nach Weisung der Schulleitung zu übernehmen.
 2
@@ -466,21 +469,21 @@ Zulagen ausgerichtet werden.
 3
 Wichtige Gründe entbinden von der Verpflichtung.
 Fortbildung
-Art. 59.76
+Art. 59.77
 1 Die Lehrperson ist zu fachlicher und pädagogischer Fortbildung berechtigt
 und verpflichtet.
 2 Der Staat gewährt Beiträge.
 Mitwirkung
 a) Konvent
 1. Zusammensetzung
-Art. 60.77
+Art. 60.78
 1 Lehrpersonen mit unbefristetem Arbeitsverhältnis bilden den Konvent der
 Mittelschule.
 2
 Der Konvent wird von der Rektorin oder vom Rektor einberufen und
 geleitet. Ein Drittel der Mitglieder kann die Einberufung verlangen.
 2.) Zuständigkeit
-Art. 61.78
+Art. 61.79
 1
 Der Konvent:
 a) nimmt Stellung zu Schulangelegenheiten;
@@ -490,14 +493,14 @@ c) unterbreitet Vorschläge für die Wahl der Prorektorinnen und der
 Prorektoren;
 d) ... .
 b) Konferenzen
-Art. 62.79
+Art. 62.80
 1
 Zur Behandlung besonderer Angelegenheiten einer Abteilung oder einer
 Klasse bilden die Lehrpersonen Abteilungs- oder Klassenkonferenzen.
 2 Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des
 Erziehungsrates.
 c) Fachgruppen
-Art. 63.80
+Art. 63.81
 
 1 Die Lehrpersonen eines oder mehrerer Fächer schliessen sich zu
 
@@ -505,16 +508,16 @@ Fachgruppen zusammen, bei Bedarf auch innerhalb einzelner Schulen.
 2 Die Fachgruppen behandeln besondere Fragen ihres Fachs zuhanden der
 Rektorenkonferenz oder der Schulleitung. Sie organisieren sich selbst.
 
-V. Eltern unmündiger Schülerinnen und Schüler81
+V. Eltern unmündiger Schülerinnen und Schüler82
 Zusammenarbeit Schule und Eltern unmündiger Schülerinnen und Schüler
-Art. 64.82
+Art. 64.83
 1 Schule und Eltern unmündiger Schülerinnen und Schüler arbeiten in
 Erziehung und Ausbildung zusammen.
 2 Die Schule informiert in geeigneter Weise über wichtige
 Schulangelegenheiten, über besondere Schulanlässe und über Fragen, die für
 die Eltern unmündiger Schülerinnen und Schüler von Interesse sind.
 Auskunft über Leistung und Verhalten
-Art. 65.83
+Art. 65.84
 1 Schulleitung und Lehrpersonen informieren die Eltern unmündiger
 Schülerinnen und Schüler und geben ihnen Gelegenheit zur Aussprache, wenn
 Leistung oder Verhalten des Kindes zu Bemerkungen Anlass gibt.
@@ -522,11 +525,11 @@ Leistung oder Verhalten des Kindes zu Bemerkungen Anlass gibt.
 Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht
 nehmen.
 Besuchsrecht
-Art. 66.84
+Art. 66.85
 1 Die Eltern unmündiger Schülerinnen und Schüler können nach Absprache
 mit der Schulleitung Unterrichtsstunden des Kindes besuchen.
 Mitwirkungspflicht und Ordnungsbusse
-Art. 66bis.85
+Art. 66bis.86
 1 Die Eltern unmündiger Schülerinnen und Schüler stehen den Lehrpersonen
 und Schulleitungsmitgliedern für Gespräche und weitere Kontakte zur
 Verfügung. Sie informieren über die Schülerin oder den Schüler und die
@@ -538,20 +541,20 @@ gebüsst werden. Die Ordnungsbusse beträgt je versäumter Schulhalbtag
 wenigstens Fr. 200.-, insgesamt höchstens Fr. 1000.-.
 
 VI. Behörden
-1. Regierung86
+1. Regierung87
 Stellung
 Art. 67.
 1
-Die oberste Leitung der Mittelschulen obliegt der Regierung 87.
+Die oberste Leitung der Mittelschulen obliegt der Regierung 88.
 Vereinbarungen
 Art. 68.
-1 Die Regierung 88 kann mit anderen Kantonen oder Staaten Vereinbarungen
+1 Die Regierung 89 kann mit anderen Kantonen oder Staaten Vereinbarungen
 über den Schulbesuch abschliessen.
-Art. 69.89
+Art. 69.90
 
 2. Erziehungsrat
 Stellung und Aufgaben
-Art. 70.90
+Art. 70.91
 1 Der Erziehungsrat leitet und beaufsichtigt die Mittelschulen.
 2
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt
@@ -561,7 +564,7 @@ b) Beaufsichtigung des Unterrichts;
 c) Behandlung der Jahres- und Zwischenberichte der Mittelschulen und
 Anordnung von Massnahmen;
 d) Vorbereitung der der Regierung zustehenden Geschäfte.
-Art. 71. 91
+Art. 71. 92
 1
 
 Fachkommissionen
@@ -570,37 +573,37 @@ Art. 72.
 bestellen.
 
 3. Aufsichtskommission
-Art. 73.92
-Art. 74.93
+Art. 73.93
+Art. 74.94
 
 4. Departement
 Stellung und Aufgaben
 Art. 75.
-1 Das zuständige Departement94 erfüllt die Aufgaben, die ihm durch Gesetz,
-Verordnung oder Beschluss der Regierung95 übertragen werden.
+1 Das zuständige Departement95 erfüllt die Aufgaben, die ihm durch Gesetz,
+Verordnung oder Beschluss der Regierung96 übertragen werden.
 
 VII. Verwaltungsverfahren und Rechtsschutz
 Grundsatz
 Art. 76.
 1
 Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften
-des Gesetzes über die Verwaltungsrechtspflege96, soweit dieses Gesetz nichts
+des Gesetzes über die Verwaltungsrechtspflege97, soweit dieses Gesetz nichts
 anderes bestimmt.
 Beschwerden
-Art. 77.97
+Art. 77.98
 1 Beschwerden gegen Lehrpersonen sowie Prorektorinnen und Prorektoren
 sind an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder
 den Rektor und die Rektoratskommission an den Erziehungsrat zu richten.
 Rekurs
 a) Rektorin oder Rektor
-Art. 78.98
+Art. 78.99
 1
 Verfügungen unterer Organe können mit Rekurs bei der Rektorin oder beim
 Rektor angefochten werden, soweit dieses Gesetz nicht den Weiterzug an den
 Erziehungsrat vorsieht.
-Art. 79.99
+Art. 79.100
 c) Erziehungsrat
-Art. 80.100
+Art. 80.101
 1
 Mit Rekurs beim Erziehungsrat können angefochten werden:
 a) ...;
@@ -631,8 +634,8 @@ a) Mittelschulen, die von einem nichtstaatlichen Träger ohne
 Erwerbscharakter im Kanton St.Gallen geführt werden;
 
 b) Ausbildungsstätten für Berufe der Sonderpädagogik.
-Die Regierung 101 schliesst mit dem Träger eine Vereinbarung über die
-Beitragsleistung ab. Sie102 kann die Beitragsleistung mit Auflagen,
+Die Regierung 102 schliesst mit dem Träger eine Vereinbarung über die
+Beitragsleistung ab. Sie103 kann die Beitragsleistung mit Auflagen,
 insbesondere über Schulbetrieb, Aufnahmebedingungen und Aufsicht,
 verbinden, um die Gleichwertigkeit der Ausbildung mit staatlichen Schulen
 sicherzustellen.
@@ -643,12 +646,12 @@ Art. 83.
 1 Der Staat kann Beiträge an Maturitätsschulen gewähren, die Berufsleute auf
 das Hochschulstudium vorbereiten.
 2 Art. 82 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
-Art. 84.103
+Art. 84.104
 
-VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen104
+VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen105
 Übernahme von Schulgeldern
 a) Voraussetzungen
-Art. 84bis.105
+Art. 84bis.106
 1
 Der Staat kann das Schulgeld für den Besuch ausserkantonaler staatlicher
 Mittelschulen im Grenzgebiet ganz oder teilweise übernehmen, wenn:
@@ -663,18 +666,18 @@ Aufnahmevoraussetzungen der staatlichen Mittelschule erfüllt;
 e) der Schülerbestand die zweckmässige Weiterführung bestehender
 Abteilungen der staatlichen Mittelschule gewährleistet.
 b) Vereinbarung
-Art. 84ter. 106
+Art. 84ter. 107
 1
-Die Regierung 107 schliesst mit dem Standortkanton der ausserkantonalen
+Die Regierung 108 schliesst mit dem Standortkanton der ausserkantonalen
 Mittelschule eine Vereinbarung über den Schulbesuch ab.
 2
 Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die
 Aufnahmebedingungen nach Art. 84bis Bst. d dieses Gesetzes.
-Art. 84quater.108
+Art. 84quater.109
 
 IX. Schlussbestimmungen
 Vollzugsvorschriften
-Art. 85.109
+Art. 85.110
 1 Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften, insbesondere über:
 a) die Organisation und die Führung der staatlichen Mittelschulen;
@@ -682,12 +685,12 @@ b) ...;
 c) die Schülerorganisation;
 d) die Fortbildung und die Beurlaubung der Lehrpersonen;
 e) die Disziplinarordnung für Schülerinnen und Schüler.
-Art. 86. 110
+Art. 86. 111
 1
 
-Art. 87. 111
+Art. 87. 112
 Übergangsbestimmung
-Art. 88.112
+Art. 88.113
 1
 Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten
 Hauptlehrpersonen und Hilfslehrpersonen mit ständigem Lehrauftrag sowie
@@ -696,7 +699,7 @@ Inhaberinnen und Inhaber von Schulämtern endet spätestens am 15. April
 Vollzugsbeginn
 Art. 89.
 1 Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische
-Hochschule113 in Vollzug gesetzt. Die Regierung 114 bestimmt den
+Hochschule114 in Vollzug gesetzt. Die Regierung 115 bestimmt den
 Vollzugsbeginn.
 
 1 nGS 16-17; nGS 25-24; nGS 32-89; nGS 37-68; nGS 43-112. Vom
@@ -715,8 +718,9 @@ Abschnitt II des II. NG zum StipG vom 10. Januar 2002, nGS 38-40 (sGS
 211.5); XI. Nachtrag vom 29. Juni 2004, nGS 39-73; Abschnitt II Ziff. 5 des
 V. Nachtrags zum VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1);
 Art. 47 EG-BB vom 23. September 2007, nGS 42-115 (sGS 231.1); Art. 98
-des Personalgesetzes vom 25. Januar 2011, nGS 47-31 (sGS 143.1); XII.
-Nachtrag vom 29. November 2011, nGS 47-38.
+des PersG vom 25. Januar 2011, nGS 47-31 (sGS 143.1); XII. Nachtrag vom
+29. November 2011, nGS 47-38; Abschnitt II des XIII. Nachtrags zum VSG
+(Schulzeit und Schulferien) vom 7. August 2012, nGS 47-86 (sGS 213.1).
 2 ABl 1979, 1537.
 3 Aufgehoben; nGS 25-61 (sGS 111.1).
 4 Eingefügt durch III. NG.
@@ -759,19 +763,21 @@ Nachtrag vom 29. November 2011, nGS 47-38.
 41 Fassung gemäss XII. Nachtrag.
 42 Fassung gemäss XII. Nachtrag.
 43 Fassung gemäss XII. Nachtrag.
-44 Fassung des zweiten und dritten Satzes gemäss II. NG.
-45 Fassung gemäss VII. NG.
-46 Fassung gemäss XII. Nachtrag.
+44 Geändert durch XIII. Nachtrag zum Volksschulgesetz (Schulzeit und
+Schulferien).
+45 Geändert durch XIII. Nachtrag zum Volksschulgesetz (Schulzeit und
+Schulferien).
+46 Fassung gemäss VII. NG.
 47 Fassung gemäss XII. Nachtrag.
 48 Fassung gemäss XII. Nachtrag.
 49 Fassung gemäss XII. Nachtrag.
-50 Eingefügt durch XII. Nachtrag.
-51 Aufgehoben durch XII. Nachtrag.
-52 Aufgehoben durch EG-BB.
 
-53 Aufgehoben durch XII. Nachtrag.
-54 Aufgehoben durch IX. NG.
-55 Fassung gemäss XII. Nachtrag.
+50 Fassung gemäss XII. Nachtrag.
+51 Eingefügt durch XII. Nachtrag.
+52 Aufgehoben durch XII. Nachtrag.
+53 Aufgehoben durch EG-BB.
+54 Aufgehoben durch XII. Nachtrag.
+55 Aufgehoben durch IX. NG.
 56 Fassung gemäss XII. Nachtrag.
 57 Fassung gemäss XII. Nachtrag.
 58 Fassung gemäss XII. Nachtrag.
@@ -780,18 +786,18 @@ Nachtrag vom 29. November 2011, nGS 47-38.
 61 Fassung gemäss XII. Nachtrag.
 62 Fassung gemäss XII. Nachtrag.
 63 Fassung gemäss XII. Nachtrag.
-64 Geändert durch Personalgesetz.
-65 Fassung gemäss XII. Nachtrag.
-66 Geändert durch Personalgesetz.
-67 Fassung gemäss XII. Nachtrag.
-68 Geändert durch Personalgesetz, Fassung gemäss XII. Nachtrag.
-69 Aufgehoben durch XII. Nachtrag.
-70 Geändert durch Personalgesetz, Fassung gemäss XII. Nachtrag.
-71 sGS 143.1.
-72 Fassung gemäss XII. Nachtrag.
+64 Fassung gemäss XII. Nachtrag.
+65 Geändert durch Personalgesetz.
+66 Fassung gemäss XII. Nachtrag.
+67 Geändert durch Personalgesetz.
+68 Fassung gemäss XII. Nachtrag.
+69 Geändert durch Personalgesetz, Fassung gemäss XII. Nachtrag.
+70 Aufgehoben durch XII. Nachtrag.
+71 Geändert durch Personalgesetz, Fassung gemäss XII. Nachtrag.
+72 sGS 143.1.
 73 Fassung gemäss XII. Nachtrag.
-74 Eingefügt durch XII. Nachtrag.
-75 Fassung gemäss XII. Nachtrag.
+74 Fassung gemäss XII. Nachtrag.
+75 Eingefügt durch XII. Nachtrag.
 76 Fassung gemäss XII. Nachtrag.
 77 Fassung gemäss XII. Nachtrag.
 78 Fassung gemäss XII. Nachtrag.
@@ -801,33 +807,34 @@ Nachtrag vom 29. November 2011, nGS 47-38.
 82 Fassung gemäss XII. Nachtrag.
 83 Fassung gemäss XII. Nachtrag.
 84 Fassung gemäss XII. Nachtrag.
-85 Eingefügt durch XII. Nachtrag.
-86 Fassung gemäss VII. NG.
+85 Fassung gemäss XII. Nachtrag.
+86 Eingefügt durch XII. Nachtrag.
 87 Fassung gemäss VII. NG.
 88 Fassung gemäss VII. NG.
-89 Aufgehoben durch XII. Nachtrag.
-90 Fassung gemäss XII. Nachtrag.
-91 Aufgehoben durch VI. NG.
-92 Aufgehoben durch XII. Nachtrag.
+89 Fassung gemäss VII. NG.
+90 Aufgehoben durch XII. Nachtrag.
+91 Fassung gemäss XII. Nachtrag.
+92 Aufgehoben durch VI. NG.
 93 Aufgehoben durch XII. Nachtrag.
-94 Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-95 Fassung gemäss VII. NG.
-96 sGS 951.1.
-97 Fassung gemäss XII. Nachtrag.
+94 Aufgehoben durch XII. Nachtrag.
+95 Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+96 Fassung gemäss VII. NG.
+97 sGS 951.1.
 98 Fassung gemäss XII. Nachtrag.
-99 Aufgehoben durch XII. Nachtrag.
-100 Geändert durch Personalgesetz, Fassung gemäss XII. Nachtrag.
-101 Fassung gemäss VII. NG.
+99 Fassung gemäss XII. Nachtrag.
+100 Aufgehoben durch XII. Nachtrag.
+101 Geändert durch Personalgesetz, Fassung gemäss XII. Nachtrag.
 102 Fassung gemäss VII. NG.
-103 Aufgehoben durch XII. Nachtrag.
-104 Eingefügt durch III. NG.
-105 Fassung gemäss XII. Nachtrag.
-106 Eingefügt durch III. NG.
-107 Fassung gemäss VII. NG.
-108 Aufgehoben durch XII. Nachtrag.
-109 Fassung gemäss XII. Nachtrag.
-110 Überholt.
+103 Fassung gemäss VII. NG.
+104 Aufgehoben durch XII. Nachtrag.
+105 Eingefügt durch III. NG.
+106 Fassung gemäss XII. Nachtrag.
+107 Eingefügt durch III. NG.
+108 Fassung gemäss VII. NG.
+109 Aufgehoben durch XII. Nachtrag.
+110 Fassung gemäss XII. Nachtrag.
 111 Überholt.
-112 Fassung gemäss XII. Nachtrag.
-113 sGS 215.2.
-114 Fassung gemäss VII. NG.
+112 Überholt.
+113 Fassung gemäss XII. Nachtrag.
+114 sGS 215.2.
+115 Fassung gemäss VII. NG.
