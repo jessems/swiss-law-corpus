@@ -4,14 +4,15 @@ sr: "0.672.969.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/39"
 title: "Convenzione del 14 febbraio 1997 tra la Confederazione Svizzera e la Repubblica Slovacca per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con prot. e acc. amichevole)"
 lang: "it"
-version: "1997-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/39/19971223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-39-19971223-it-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/39/20120808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-39-20120808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.672.969.01
+
 Traduzione1
 
-0.672.969.01
 Convenzione
 tra la Confederazione Svizzera
 e la Repubblica Slovacca per evitare le doppie imposizioni
@@ -21,19 +22,19 @@ Approvata dall’Assemblea federale il 16 dicembre 19972
 Ratificata con strumenti scambiati il 23 dicembre 1997
 Entrata in vigore il 23 dicembre 1997
 
-(Stato 23 gennaio 2001)
+(Stato 8 agosto 2012)
 
 La Confederazione Svizzera
 e
 la Repubblica Slovacca,
 desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
 hanno convenuto quanto segue:
-
 Art. 1
 
 Soggetti
 
-La presente Convenzione si applica alle persone che sono residenti di uno o di entrambi gli Stati contraenti.
+La presente Convenzione si applica alle persone che sono residenti di uno o di
+entrambi gli Stati contraenti.
 Art. 2
 
 Imposte considerate
@@ -41,7 +42,8 @@ Imposte considerate
 1. La presente Convenzione si applica alle imposte sul reddito e sul patrimonio prelevate per conto di ciascuno degli Stati contraenti, delle sue suddivisioni politiche o
 dei suoi enti locali, qualunque sia il sistema di prelevamento.
 2. Sono considerate imposte sul reddito e sul patrimonio le imposte prelevate sul
-reddito complessivo, sul patrimonio complessivo o su elementi del reddito o del patrimonio comprese le imposte sugli utili derivanti dall’alienazione di beni mobili o
+reddito complessivo, sul patrimonio complessivo o su elementi del reddito o del
+patrimonio comprese le imposte sugli utili derivanti dall’alienazione di beni mobili o
 immobili, le imposte sull’ammontare complessivo degli stipendi o dei salari corrisposti dalle imprese nonché le imposte sui plusvalori.
 3. Le imposte attuali cui si applica la Convenzione sono in particolare:
 a)
@@ -49,8 +51,6 @@ a)
 per quanto concerne la Slovacchia:
 i) l’imposta sul reddito delle persone fisiche;
 ii) l’imposta sul reddito delle persone giuridiche;
-iii) l’imposta sul patrimonio immobiliare
-(qui di seguito indicate quali «imposta slovacca»);
 
 RU 2001 150; FF 1997 III 917
 1
@@ -63,14 +63,17 @@ RU 2001 149
 
 0.672.969.01
 
-b)
-
 Doppia imposizione
+
+iii) l’imposta sul patrimonio immobiliare
+(qui di seguito indicate quali «imposta slovacca»);
+b)
 
 per quanto concerne la Svizzera:
 le imposte federali, cantonali e comunali
 i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, guadagni di capitale e altri redditi); e
-ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed immobiliare, patrimonio industriale e commerciale, capitale e riserve ed
+ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed
+immobiliare, patrimonio industriale e commerciale, capitale e riserve ed
 altri elementi del patrimonio)
 (qui di seguito indicate quali «imposta svizzera»).
 
@@ -83,7 +86,8 @@ Art. 3
 
 Definizioni generali
 
-1. Ai fini della presente Convenzione, a meno che il contesto non richieda una diversa interpretazione,
+1. Ai fini della presente Convenzione, a meno che il contesto non richieda una
+diversa interpretazione,
 
 2
 
@@ -102,7 +106,8 @@ il termine «Svizzera» designa la Confederazione Svizzera;
 
 d)
 
-il termine «persona» comprende le persone fisiche, le società e ogni altra associazione di persone;
+il termine «persona» comprende le persone fisiche, le società e ogni altra
+associazione di persone;
 
 e)
 
@@ -113,8 +118,7 @@ f)
 
 le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato
 contraente» designano rispettivamente un’impresa esercitata da un residente
-di uno Stato contraente e un’impresa esercitata da un residente dell’altro
-Stato contraente;
+di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 
 g)
 
@@ -128,13 +132,15 @@ h)
 l’espressione «autorità competente» designa:
 i) per quanto concerne la Slovacchia, il Ministro delle finanze o il suo
 rappresentante autorizzato;
-ii) per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato;
 
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
 
+ii)
 i)
 
 0.672.969.01
+
+per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato;
 
 il termine «cittadini» designa:
 i) le persone fisiche che hanno la cittadinanza di uno Stato contraente;
@@ -144,40 +150,54 @@ costituite conformemente alla legislazione in vigore in uno Stato contraente.
 2. Per l’applicazione della Convenzione da parte di uno Stato contraente, le espressioni non diversamente definite hanno il significato che ad esse è attribuito dalla
 legislazione di detto Stato relativa alle imposte oggetto della Convenzione, a meno
 che il contesto non richieda una diversa interpretazione.
-Art. 4
+Art. 43
 
 Residenza
 
-1. Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettata ad imposta nello stesso Stato a motivo del suo domicilio, della sua residenza,
-della sede della sua direzione o di ogni altro criterio di natura analoga.
-2. Quando, in base alle disposizioni del paragrafo I, una persona fisica è considerata
-residente di entrambi gli Stati contraenti, la sua situazione è determinata nel seguente modo:
+1. Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettata a imposta nello stesso Stato a motivo della sua residenza permanente, del suo
+domicilio, del luogo della sua costituzione, della sede della sua direzione o di ogni
+altro criterio di natura analoga e comprende pure questo Stato e le sue suddivisioni
+politiche e i suoi enti locali. Tuttavia, tale espressione non comprende le persone che
+sono imponibili in questo Stato soltanto per i redditi che esse ritraggono da fonti
+situate in questo Stato o per il patrimonio ivi situato.
+2. Quando, in base alle disposizioni del paragrafo 1 del presente articolo, una persona fisica è considerata residente di entrambi gli Stati contraenti, la sua situazione è
+determinata nel seguente modo:
+
+3
+
 a)
 
-detta persona è considerata residente dello Stato nel quale ha un’abitazione
-permanente; se essa dispone di un’abitazione permanente in ciascuno degli
-Stati, è considerata residente dello Stato nel quale le sue relazioni personali
-ed economiche sono più strette (centro degli interessi vitali);
+detta persona è considerata residente dello Stato contraente nel quale ha
+un’abitazione permanente; se dispone di un’abitazione permanente in ciascuno degli Stati contraenti, essa è considerata residente soltanto dello Stato
+contraente nel quale le sue relazioni personali ed economiche sono più strette (centro degli interessi vitali);
 
 b)
 
-se non si può determinare lo Stato nel quale detta persona ha il centro dei
-suoi interessi vitali, o se la medesima non ha un’abitazione permanente in
-alcuno degli Stati, essa è considerata residente dello Stato in cui soggiorna
-abitualmente;
+se non si può determinare lo Stato contraente nel quale detta persona ha il
+centro dei suoi interessi vitali, o se la medesima non ha un’abitazione permanente in alcuno degli Stati contraenti, essa è considerata residente soltanto
+dello Stato contraente in cui soggiorna abitualmente;
 
 c)
 
-se detta persona soggiorna abitualmente in entrambi gli Stati ovvero non
-soggiorna abitualmente in alcuno di essi, essa è considerata residente dello
-Stato del quale ha la cittadinanza;
+se detta persona soggiorna abitualmente in entrambi gli Stati contraenti
+ovvero non soggiorna abitualmente in alcuno di essi, essa è considerata residente soltanto dello Stato contraente del quale ha la cittadinanza;
 
 d)
 
 se detta persona ha la cittadinanza di entrambi gli Stati o non ha la cittadinanza di nessuno di essi, le autorità competenti degli Stati contraenti dirimono la questione di comune accordo.
 
-3. Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una persona fisica è considerata residente di entrambi gli Stati contraenti, si ritiene che essa
-sia residente dello Stato in cui si trova la sede della sua direzione effettiva.
+Nuovo testo giusta l’art. 1 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
+in vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+
+3
+
+0.672.969.01
+
+Doppia imposizione
+
+3. Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una
+persona fisica è considerata residente di entrambi gli Stati contraenti, si ritiene che
+essa sia residente dello Stato in cui si trova la sede della sua direzione effettiva.
 Art. 5
 
 Stabile organizzazione
@@ -191,11 +211,6 @@ una sede di direzione;
 b)
 
 una succursale;
-3
-
-0.672.969.01
-
-Doppia imposizione
 
 c)
 
@@ -215,8 +230,8 @@ una miniera, un pozzo di petrolio o di gas, una cava o un altro luogo di
 estrazione di risorse naturali.
 
 3. Un cantiere di costruzione o una catena di montaggio costituisce una stabile organizzazione soltanto se la sua durata oltrepassa i dodici mesi.
-4. Nonostante le precedenti disposizioni del presente articolo non si considera che vi
-sia «stabile organizzazione» se:
+4. Nonostante le precedenti disposizioni del presente articolo non si considera che
+vi sia «stabile organizzazione» se:
 a)
 
 si fa uso di installazioni ai soli fini di deposito, di esposizione o di consegna
@@ -250,13 +265,19 @@ da questa impresa;
 g)
 
 una sede fissa di affari è utilizzata ai soli fini dell’esercizio cumulativo delle
-attività menzionate alle lettere a-f, a condizione che l’insieme delle attività
+attività menzionate alle lettere a–f, a condizione che l’insieme delle attività
 della sede fissa di affari risultante da questo cumulo mantenga un carattere
 preparatorio o ausiliario.
 
 5. Nonostante le disposizioni dei paragrafi 1 e 2, se una persona – diversa da un
 agente che goda di uno status indipendente, di cui al paragrafo 6 – agisce per conto
 di un’impresa e dispone in uno Stato contraente di poteri che esercita abitualmente e
+4
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
+
+0.672.969.01
+
 che le permettono di concludere contratti a nome dell’impresa, si considera che questa impresa abbia in questo Stato una stabile organizzazione per tutte le attività che
 questa persona esercita a suo nome, a meno che le attività di questa persona non si
 limitino a quelle menzionate al paragrafo 4 e che, se fossero esercitate per il tramite
@@ -267,13 +288,6 @@ contraente per il solo fatto che essa vi eserciti la propria attività per mezzo
 mediatore, di un commissionario generale o di ogni altro intermediario che goda di
 uno status indipendente, a condizione che dette persone agiscano nell’ambito della
 loro ordinaria attività.
-
-4
-
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
-
-0.672.969.01
-
 7. II fatto che una società residente di uno Stato contraente controlli o sia controllata
 da una società residente dell’altro Stato contraente ovvero svolga la sua attività in
 questo altro Stato (sia per mezzo di una stabile organizzazione sia in altro modo)
@@ -289,7 +303,8 @@ sono imponibili in detto altro Stato.
 dello Stato contraente in cui i beni stessi sono situati. L’espressione comprende in ogni
 caso gli accessori, le scorte vive o morte delle aziende agricole e forestali, i diritti ai
 quali si applicano le disposizioni del diritto privato riguardanti la proprietà fondiaria,
-l’usufrutto dei beni immobili e i diritti relativi a canoni variabili o fissi per lo sfruttamento o la concessione dello sfruttamento di giacimenti minerari, sorgenti ed altre risorse naturali. Le navi e gli aeromobili non sono considerati beni immobili.
+l’usufrutto dei beni immobili e i diritti relativi a canoni variabili o fissi per lo sfruttamento o la concessione dello sfruttamento di giacimenti minerari, sorgenti ed altre
+risorse naturali. Le navi e gli aeromobili non sono considerati beni immobili.
 3. Le disposizioni del paragrafo 1 si applicano ai redditi derivanti dall’utilizzazione
 diretta, dalla locazione o dall’affitto nonché da ogni altra forma di utilizzazione di
 beni immobili.
@@ -305,20 +320,20 @@ Stato, a meno che l’impresa non eserciti la sua attività nell’altro Stato c
 mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la
 sua attività, gli utili dell’impresa sono imponibili nell’altro Stato ma soltanto nella
 misura in cui detti utili sono attribuibili a detta stabile organizzazione.
-2. Fatte salve le disposizioni del paragrafo 3, quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata, in ciascuno Stato contraente sono attribuiti a detta stabile organizzazione gli utili che essa avrebbe potuto conseguire se fosse stata un’impresa distinta svolgente attività identiche o analoghe in condizioni identiche o analoghe e
-avesse trattato in piena indipendenza con l’impresa di cui è la stabile organizzazione.
-3. Nella determinazione degli utili di una stabile organizzazione sono ammesse in
-deduzione le spese sostenute per gli scopi perseguiti dalla stessa stabile organizzazione, comprese le spese di direzione e le spese generali di amministrazione, sia
-nello Stato in cui è situata la stabile organizzazione, sia altrove.
-4. Qualora uno degli Stati contraenti segua la prassi di determinare gli utili da attribuire a una stabile organizzazione in base al riparto degli utili complessivi dell’impresa fra le diverse parti di essa, le disposizioni del paragrafo 2 del presente articolo non impediscono a detto Stato contraente di determinare gli utili imponibili
-5
+2. Fatte salve le disposizioni del paragrafo 3, quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato contraente per mezzo di una stabile orga5
 
 0.672.969.01
 
 Doppia imposizione
 
-secondo la ripartizione in uso; tuttavia, il metodo di riparto adottato dovrà essere
-tale che il risultato sia conforme ai principi contenuti nel presente articolo.
+nizzazione ivi situata, in ciascuno Stato contraente sono attribuiti a detta stabile organizzazione gli utili che essa avrebbe potuto conseguire se fosse stata un’impresa distinta svolgente attività identiche o analoghe in condizioni identiche o analoghe e avesse
+trattato in piena indipendenza con l’impresa di cui è la stabile organizzazione.
+3. Nella determinazione degli utili di una stabile organizzazione sono ammesse in
+deduzione le spese sostenute per gli scopi perseguiti dalla stessa stabile organizzazione, comprese le spese di direzione e le spese generali di amministrazione, sia
+nello Stato in cui è situata la stabile organizzazione, sia altrove.
+4. Qualora uno degli Stati contraenti segua la prassi di determinare gli utili da attribuire a una stabile organizzazione in base al riparto degli utili complessivi dell’impresa fra le diverse parti di essa, le disposizioni del paragrafo 2 del presente articolo non impediscono a detto Stato contraente di determinare gli utili imponibili
+secondo la ripartizione in uso; tuttavia, il metodo di riparto adottato dovrà essere tale
+che il risultato sia conforme ai principi contenuti nel presente articolo.
 5. Nessun utile può essere attribuito ad una stabile organizzazione per il solo fatto
 che essa ha acquistato merci per l’impresa.
 6. Ai fini dell’applicazione dei paragrafi precedenti, gli utili da attribuire alla stabile
@@ -333,8 +348,9 @@ Navigazione marittima ed aerea
 1. Gli utili derivanti dall’esercizio, in traffico internazionale, di navi o di aeromobili
 sono imponibili soltanto nello Stato contraente in cui è situata la sede di direzione
 effettiva dell’impresa.
-2. Se la sede della direzione effettiva di un’impresa di navigazione marittima è situata a bordo di una nave, detta sede si considera situata nello Stato contraente in cui
-si trova il porto d’immatricolazione della nave, oppure, in mancanza di un porto
+2. Se la sede della direzione effettiva di un’impresa di navigazione marittima è
+situata a bordo di una nave, detta sede si considera situata nello Stato contraente in
+cui si trova il porto d’immatricolazione della nave, oppure, in mancanza di un porto
 d’immatricolazione, nello Stato contraente di cui è residente l’esercente la nave.
 3. Le disposizioni del paragrafo 1 si applicano parimenti agli utili derivanti dalla
 partecipazione a un fondo comune («pool»), a un esercizio in comune o a un organismo internazionale di esercizio.
@@ -345,15 +361,22 @@ Imprese associate
 1. Allorché
 a)
 
+6
+
 un’impresa di uno Stato contraente partecipa, direttamente o indirettamente,
 alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente,
 o
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
+
+0.672.969.01
 
 b)
 
 le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di
 un’impresa dell’altro Stato contraente,
-e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che
+e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o
+finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che
 sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali
 condizioni sarebbero stati realizzati da una delle imprese, ma che a causa di dette
 condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e
@@ -363,54 +386,47 @@ questo Stato sono inclusi anche negli utili di un’impresa dell’altro Stato c
 tassati in conseguenza, e gli utili così inclusi sono utili che sarebbero stati conseguiti
 dall’impresa dell’altro Stato contraente se le condizioni convenute tra le due imprese
 fossero state quelle che sarebbero state fissate tra imprese indipendenti, le autorità
-6
-
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
-
-0.672.969.01
-
-competenti degli Stati contraenti possono consultarsi in vista di raggiungere un accordo sugli adeguamenti da portare agli utili nei due Stati contraenti.
+competenti degli Stati contraenti possono consultarsi in vista di raggiungere un
+accordo sugli adeguamenti da portare agli utili nei due Stati contraenti.
 3. Uno Stato contraente non rettificherà gli utili di un’impresa nei casi previsti dal
 paragrafo I dopo lo spirare dei termini previsti dalla sua legislazione nazionale e, in
 ogni caso, non dopo lo spirare di cinque anni a partire dalla fine dell’anno in cui gli
 utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato.
 Il presente paragrafo non è applicabile in caso di frode od omissione volontaria.
-Art. 10
+Art. 104
 
 Dividendi
 
 1. I dividendi pagati da una società residente di uno Stato contraente ad un residente
 dell’altro Stato contraente sono imponibili in detto altro Stato.
-2. Tuttavia, tali dividendi possono essere anche tassati nello Stato contraente di cui
-la società che paga i dividendi è residente ed in conformità alla legislazione di detto
-Stato, ma, se la persona che riceve i dividendi è residente dell’altro Stato contraente,
-l’imposta così applicata non può eccedere:
+2. Tuttavia, tali dividendi possono essere anche imposti nello Stato contraente di cui
+la società che li paga è residente e in conformità del diritto di detto Stato, ma, se il
+beneficiario effettivo dei dividendi è residente dell’altro Stato contraente, l’imposta
+così applicata non può eccedere il 15 per cento dell’ammontare lordo dei dividendi.
+3. Nonostante le disposizioni del paragrafo 2, i dividendi sono esentati da imposta
+nello Stato contraente di cui la società pagatrice è residente, se il beneficiario dei
+dividendi è una società residente nell’altro Stato contraente e si tratta:
+
+4
+
 a)
 
-il 5 per cento dell’ammontare lordo dei dividendi se il beneficiario effettivo
-è una società (diversa da una società di persone) che detiene direttamente
-almeno il 25 per cento del capitale della società che paga i dividendi;
+di una società (diversa da una società di persone) che detiene direttamente
+almeno il 10 per cento del capitale della società che paga i dividendi; o
 
 b)
 
-il 15 per cento dell’ammontare lordo dei dividendi, in tutti gli altri casi.
+di un’istituzione di previdenza o un’altra istituzione simile che offre piani di
+previdenza cui partecipano persone fisiche per assicurare prestazioni di vecchiaia, invalidità o per i superstiti, a condizione che l’istituzione di previdenza o l’altra istituzione simile sia costituita secondo la legislazione dell’altro
+Stato, sia fiscalmente riconosciuta e sia sottoposta alla relativa vigilanza; o
 
-Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità
-d’applicazione di dette limitazioni.
-Le disposizioni del presente paragrafo non riguardano l’imposizione della società
-per gli utili con i quali sono pagati i dividendi.
-3. Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
-azioni, azioni o diritti di godimento, da quote minerarie, da quote di fondatore o da
-altre quote di partecipazione agli utili – ad eccezione dei crediti – nonché i redditi di
-altre quote sociali assoggettati al medesimo regime fiscale dei redditi delle azioni
-secondo la legislazione dello Stato di cui è residente la società distributrice.
-4. Le disposizioni dei paragrafi 1 e 2 non si applicano nel caso in cui il beneficiario
-effettivo dei dividendi, residente di uno Stato contraente, eserciti, nell’altro Stato
-contraente di cui la società che paga i dividendi è residente, sia un’attività commerciale o industriale per mezzo di una stabile organizzazione ivi situata, sia una professione indipendente mediante una base fissa ivi situata, e la partecipazione generatrice dei dividendi si ricolleghi effettivamente a detta stabile organizzazione o base
-fissa. In tale ipotesi, trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
-5. Qualora una società residente di uno Stato contraente ritragga utili o redditi dall’altro Stato contraente, detto altro Stato non può applicare alcuna imposta sui dividendi pagati dalla società, a meno che tali dividendi siano pagati ad un residente di
-detto altro Stato o che la partecipazione generatrice dei dividendi si ricolleghi effettivamente ad una stabile organizzazione o ad una base fissa situata in detto altro
-Stato, né prelevare alcuna imposta, a titolo di imposizione degli utili non distribuiti,
+c)
+
+del Governo dell’altro Stato, una delle sue suddivisioni politiche o dei suoi
+enti locali o la Banca centrale dell’altro Stato.
+
+Nuovo testo giusta l’art. 2 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
+in vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
 
 7
 
@@ -418,72 +434,137 @@ Stato, né prelevare alcuna imposta, a titolo di imposizione degli utili non dis
 
 Doppia imposizione
 
-sugli utili non distribuiti della società, anche se i dividendi pagati o gli utili non distribuiti costituiscano in tutto o in parte utili o redditi realizzati in detto altro Stato.
-Art. 11
+4. Le autorità competenti degli Stati contraenti regolano di comune accordo le
+modalità d’applicazione di dette limitazioni. I paragrafi 2 e 3 non riguardano l’imposizione della società per gli utili con i quali sono pagati i dividendi.
+5. Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
+azioni, azioni o diritti di godimento, da quote minerarie, da quote di fondatore o da
+altre quote di partecipazione agli utili – ad eccezione dei crediti – nonché i redditi di
+altre quote sociali assoggettati al medesimo regime fiscale dei redditi delle azioni
+secondo la legislazione dello Stato di cui è residente la società distributrice.
+6. Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario effettivo dei dividendi, residente di uno Stato contraente, eserciti, nell’altro
+Stato contraente di cui la società che paga i dividendi è residente, sia un’attività
+commerciale o industriale per mezzo di una stabile organizzazione ivi situata, sia
+una professione indipendente mediante una base fissa ivi situata, e la partecipazione
+generatrice dei dividendi si ricolleghi effettivamente a detta stabile organizzazione
+o base fissa. In tale ipotesi, trovano applicazione le disposizioni dell’articolo 7 o
+dell’articolo 14, a seconda dei casi.
+7. Qualora una società residente di uno Stato contraente ritragga utili o redditi
+dall’altro Stato contraente, detto altro Stato non può applicare alcuna imposta sui
+dividendi pagati dalla società, a meno che tali dividendi siano pagati ad un residente
+di detto altro Stato o che la partecipazione generatrice dei dividendi si ricolleghi
+effettivamente ad una stabile organizzazione o ad una base fissa situata in detto altro
+Stato, né prelevare alcuna imposta, a titolo di imposizione degli utili non distribuiti,
+sugli utili non distribuiti della società, anche se i dividendi pagati o gli utili non
+distribuiti costituiscano in tutto o in parte utili o redditi realizzati in detto altro Stato.
+Art. 115
 
 Interessi
 
 1. Gli interessi provenienti da uno Stato contraente pagati ad un residente dell’altro
 Stato contraente sono imponibili in detto altro Stato.
-2. Tuttavia, tali interessi possono essere tassati anche nello Stato contraente dal
-quale essi provengono ed in conformità alla legislazione di detto Stato, ma, se la
-persona che percepisce gli interessi ne è l’effettivo beneficiario, l’imposta così applicata non può eccedere il 5 per cento dell’ammontare lordo degli interessi. Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità
-d’applicazione di dette limitazioni.
+2. Tuttavia, tali interessi sono anche imponibili nello Stato contraente dal quale
+provengono e in conformità della legislazione di questo Stato, ma se la persona che
+riceve gli interessi ne è il beneficiario effettivo, l’imposta così applicata non può
+eccedere il 5 per cento dell’ammontare lordo degli interessi.
 3. Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Stato
-contraente e pagati ad un residente dell’altro Stato contraente che ne è il beneficiario
-effettivo, sono imponibili soltanto in detto altro Stato, se questi interessi sono pagati:
+contraente e pagati a un residente dell’altro Stato contraente che ne è il beneficiario
+effettivo, sono imponibili soltanto in detto altro Stato, se gli interessi sono pagati:
+
+5
+
+8
+
 a)
 
-in relazione alla vendita a credito di un equipaggiamento industriale, commerciale o scientifico;
+in relazione a un debito derivante dalla vendita a credito di equipaggiamenti,
+merci o servizi;
 
 b)
 
-in relazione alla vendita a credito di merci fornite da una ditta ad un’altra, o
+su un mutuo di qualunque natura concesso da un istituto finanziario;
 
 c)
 
-su un mutuo di qualunque natura concesso da un istituto bancario.
+a un’istituzione di previdenza o a un’altra istituzione simile che offre piani
+di previdenza cui partecipano persone fisiche per assicurare prestazioni di
+vecchiaia, invalidità o per i superstiti, a condizione che l’istituzione di
 
-4. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
-crediti di qualsivoglia natura, garantiti o no da ipoteca ovvero portanti o no un diritto di partecipazione agli utili del debitore e, segnatamente i redditi provenienti da
-prestiti pubblici e obbligazioni di prestiti compresi i premi ed altri frutti relativi a
-detti titoli. Le penalità per pagamento tardivo non sono considerate interessi ai sensi
-del presente articolo.
-5. Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario degli interessi, residente di uno Stato contraente, eserciti nell’altro Stato contraente dal quale provengono gli interessi, sia un’attività industriale o commerciale
-per mezzo di una stabile organizzazione ivi situata, sia una libera professione mediante una base fissa ivi situata, ed il credito generatore degli interessi si ricolleghi
-effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi, trovano
-applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
-6. Gli interessi si considerano provenienti da uno Stato contraente quando il debitore
-è lo Stato stesso, una sua suddivisione politica, un suo ente locale, una sua unità
-amministrativo-territoriale o un residente di detto Stato. Tuttavia, quando il debitore
-degli interessi, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione o una base fissa per le cui necessità viene contratto il debito sul quale sono pagati gli interessi e tali interessi sono a carico della
-stabile organizzazione o della base fissa, gli interessi stessi si considerano provenienti dallo Stato contraente in cui è situata la stabile organizzazione o la base fissa.
-7. Se, in conseguenza di particolari relazioni esistenti tra debitori e beneficiario effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, te8
+Nuovo testo giusta l’art. 3 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
+in vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
 
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
 
 0.672.969.01
 
-nuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal
-caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione
-di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente
-Convenzione.
-Art. 12
+previdenza o l’altra istituzione simile sia costituita secondo la legislazione
+dell’altro Stato, sia fiscalmente riconosciuta e sia sottoposta alla relativa vigilanza;
+d)
+
+al Governo dell’altro Stato, alle sue suddivisioni politiche, ai suoi enti locali
+o alla sua Banca centrale; o
+
+e)
+
+da una società a una società residente di uno Stato contraente, se questa società e la società che paga gli interessi sono legate da una partecipazione diretta di almeno il 25 per cento del capitale per almeno due anni prima del
+pagamento degli interessi oppure sono entrambe detenute da una società terza che detiene direttamente una partecipazione di almeno il 25 per cento del
+capitale della prima e della seconda impresa per almeno due anni.
+
+4. Le autorità competenti degli Stati contraenti regolano di comune accordo le
+modalità d’applicazione di dette limitazioni.
+5. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
+crediti di qualsivoglia natura, corredati o no di pegno immobiliare o di una clausola
+di partecipazione agli utili del debitore, e segnatamente i redditi provenienti da
+prestiti pubblici e obbligazioni di prestiti, compresi i premi ed altri utili relativi a
+detti titoli. Le penalità per pagamento tardivo non sono considerate interessi ai sensi
+del presente articolo.
+6. Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario degli interessi, residente di uno Stato contraente, eserciti nell’altro Stato contraente dal quale provengono gli interessi, sia un’attività industriale o commerciale per
+mezzo di una stabile organizzazione ivi situata, sia una professione indipendente
+mediante una base fissa ivi situata, ed il credito generatore degli interessi si ricolleghi effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi, trovano
+applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
+7. Gli interessi si considerano provenire da uno Stato contraente anche quando il
+debitore è una persona residente di detto Stato. Tuttavia, quando il debitore degli
+interessi, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente
+una stabile organizzazione o una base fissa per le cui necessità viene contratto il
+debito sul quale sono pagati gli interessi e tali interessi sono a carico della stabile
+organizzazione o della base fissa, gli interessi sono considerati provenire dallo Stato
+contraente in cui è situata la stabile organizzazione o la base fissa.
+8. Se, in conseguenza di particolari relazioni esistenti tra debitore e beneficiario
+effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati,
+tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato
+convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal
+caso, la parte eccedente dei pagamenti è imponibile in conformità alla legislazione di
+ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.
+
+9
+
+0.672.969.01
+Art. 126
+
+Doppia imposizione
 
 Canoni
 
-1. I canoni provenienti da uno Stato contraente e pagati ad un residente dell’altro
+1. I canoni provenienti da uno Stato contraente pagati ad un residente dell’altro
 Stato contraente sono imponibili in detto altro Stato.
-2. I canoni di cui al paragrafo 3 lettera a) possono essere tassati, se il beneficiario
+2. I canoni di cui al paragrafo 5 lettera a) possono essere tassati, se il beneficiario
 effettivo è residente di uno Stato contraente, soltanto in questo Stato. I canoni di cui
-al paragrafo 3 lettera b) possono essere tassati anche nello Stato contraente dal quale
-essi provengono ed in conformità della legislazione di detto Stato, ma, se il beneficiario effettivo dei canoni è residente dell’altro Stato contraente, l’imposta così applicata non può eccedere il 10 per cento dell’ammontare lordo dei canoni.
-3. Ai fini del presente articolo il termine «canoni» designa i compensi di qualsiasi
-natura corrisposti per l’uso o la concessione in uso
+al paragrafo 5 lettera b) possono essere tassati anche nello Stato contraente dal quale
+essi provengono ed in conformità della legislazione di detto Stato, ma, se il beneficiario effettivo dei canoni è residente dell’altro Stato contraente, l’imposta così
+applicata non può eccedere il 10 per cento dell’ammontare lordo dei canoni.
+3. Nonostante le disposizioni del paragrafo 2, i canoni di cui al paragrafo 5 lettera b,
+pagati da una società residente di uno Stato contraente a un residente dell’altro Stato
+contraente sono imponibili unicamente in detto altro Stato, se il beneficiario effettivo è una società legata alla società che paga i canoni tramite una partecipazione
+diretta di almeno il 25 per cento del capitale per almeno due anni oppure sono entrambe detenute da un’impresa terza che detiene direttamente una partecipazione di
+almeno il 25 per cento del capitale della prima e della seconda impresa durante
+almeno due anni.
+4. Le autorità competenti degli Stati contraenti regolano di comune accordo le
+modalità d’applicazione di dette limitazioni.
+5. Ai fini del presente articolo il termine «canoni» designa i compensi di qualsiasi
+natura corrisposti per l’uso o la concessione in uso:
 a)
 
-di un diritto d’autore su opere letterarie, artistiche o scientifiche, ivi comprese le pellicole cinematografiche o le videocassette o i nastri magnetici e
-altri nastri di registrazione per l’immagine e il tono;
+di un diritto d’autore su opere letterarie, artistiche o scientifiche, ivi comprese le pellicole cinematografiche o le pellicole o i nastri magnetici e altri
+supporti di registrazione per l’immagine e il suono;
 
 b)
 
@@ -491,28 +572,38 @@ di brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti,
 formule o procedimenti segreti o per informazioni concernenti esperienze di
 carattere industriale, commerciale o scientifico.
 
-4. Le disposizioni del paragrafo 1 non si applicano nel caso in cui il beneficiario dei
-canoni, residente di uno Stato contraente, eserciti, nell’altro Stato contraente dal
-quale provengono i canoni, sia un’attività commerciale o industriale per mezzo di
-una stabile organizzazione ivi situata, sia una libera professione mediante una base
-fissa ivi situata ed i diritti o i beni generatori dei canoni si ricolleghino effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi, trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
-5. I canoni si considerano provenienti da uno Stato contraente quando il debitore è
-lo Stato stesso, una sua suddivisione politica, un suo ente locale o un residente di
-detto Stato. Tuttavia, quando il debitore dei canoni, sia esso residente o no di uno
-Stato contraente, ha in uno Stato contraente una stabile organizzazione o una base
-fissa per le cui necessità è stato contratto l’obbligo al pagamento dei canoni e tali
-canoni sono a carico della stabile organizzazione o della base fissa, i canoni si considerano provenienti dallo Stato contraente in cui è situata la stabile organizzazione
-o la base fissa.
-6. Se, in conseguenza di particolari relazioni esistenti tra debitore e beneficiario effettivo o tra ciascuno di essi e terze persone, l’ammontare dei canoni pagati, tenuto
-conto della prestazione per la quale sono pagati, eccede quello che sarebbe stato
-convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In
-9
+6. Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario dei canoni, residente di uno Stato contraente, eserciti, nell’altro Stato contraente
+dal quale provengono i canoni, un’attività commerciale o industriale per mezzo di
+una stabile organizzazione ivi situata oppure una professione indipendente per
+mezzo di una base fissa ivi situata, ed i diritti o i beni generatori dei canoni si ricolleghino effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi,
+trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei
+casi.
+7. I canoni si considerano provenienti da uno Stato contraente anche quando il
+debitore è una persona residente di detto Stato. Tuttavia, quando il debitore dei
+canoni, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente
+una stabile organizzazione o una base fissa per la quale è stato contratto l’obbligo di
+pagamento dei canoni e questi sono a carico della stabile organizzazione o base
+
+6
+
+10
+
+Nuovo testo giusta l’art. 4 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
+in vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
 
 0.672.969.01
 
-Doppia imposizione
-
-tal caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.
+fissa, i canoni si considerano provenienti dallo Stato contraente in cui è situata la
+stabile organizzazione o la base fissa.
+8. Se, in seguito a particolari relazioni esistenti tra debitore e beneficiario effettivo o
+tra ciascuno di essi e terze persone, l’ammontare dei canoni pagati, tenuto conto
+della prestazione per la quale sono pagati, eccede quello che sarebbe stato convenuto
+tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del
+presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte
+eccedente dei pagamenti è imponibile in conformità alla legislazione di ciascuno
+Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.
 Art. 13
 
 Utili di capitale
@@ -523,11 +614,13 @@ contraente in cui detti beni sono situati.
 2. Gli utili derivanti dall’alienazione di beni mobili facenti parte della proprietà
 aziendale di una stabile organizzazione che un’impresa di uno Stato contraente ha
 nell’altro Stato contraente, ovvero di beni mobili appartenenti ad una base fissa di
-cui dispone un residente di uno Stato contraente nell’altro Stato contraente per l’esercizio di una libera professione, compresi gli utili derivanti dall’alienazione di
+cui dispone un residente di uno Stato contraente nell’altro Stato contraente per
+l’esercizio di una libera professione, compresi gli utili derivanti dall’alienazione di
 detta stabile organizzazione (da sola o in uno con l’intera impresa) o di detta base
 fissa, sono imponibili in detto altro Stato.
-3. Gli utili derivanti dall’alienazione di navi o aeromobili impiegati nel traffico internazionale o di beni mobili adibiti al loro esercizio, sono imponibili soltanto nello
-Stato contraente in cui è situata la sede della direzione effettiva dell’impresa.
+3. Gli utili derivanti dall’alienazione di navi o aeromobili impiegati nel traffico
+internazionale o di beni mobili adibiti al loro esercizio, sono imponibili soltanto
+nello Stato contraente in cui è situata la sede della direzione effettiva dell’impresa.
 4. Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati nei
 paragrafi 1, 2 e 3 sono imponibili soltanto nello Stato contraente di cui l’alienante è
 residente.
@@ -548,16 +641,17 @@ Lavoro subordinato
 
 1. Salve le disposizioni degli articoli 16, 18 e 19, i salari, gli stipendi e le altre rimunerazioni analoghe che un residente di uno Stato contraente riceve in corrispettivo di
 un’attività dipendente sono imponibili soltanto in detto Stato, a meno che l’attività
-non venga svolta nell’altro Stato contraente. Se l’attività è quivi svolta, le rimunerazioni percepite a tale titolo sono imponibili in questo altro Stato.
-2. Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di
-uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro
-Stato contraente sono imponibili soltanto nel primo Stato se viene osservata ciascuna delle seguenti condizioni:
-10
-
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
+11
 
 0.672.969.01
 
+Doppia imposizione
+
+non venga svolta nell’altro Stato contraente. Se l’attività è quivi svolta, le rimunerazioni percepite a tale titolo sono imponibili in questo altro Stato.
+2. Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di
+uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro
+Stato contraente sono imponibili soltanto nel primo Stato se viene osservata ciascuna
+delle seguenti condizioni:
 a)
 
 il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non
@@ -589,7 +683,8 @@ Artisti e sportivi
 
 1. Nonostante le disposizioni degli articoli 14 e 15, i redditi che un residente di uno
 Stato contraente ritrae dalle sue prestazioni personali esercitate nell’altro Stato contraente in qualità di artista dello spettacolo, come artista di teatro, del cinema, della
-radio o della televisione, o in qualità di musicista nonché di sportivo sono imponibili in detto altro Stato.
+radio o della televisione, o in qualità di musicista nonché di sportivo sono imponibili
+in detto altro Stato.
 2. Quando il reddito proveniente da prestazioni personali esercitate da un artista
 dello spettacolo o da uno sportivo in tale qualità è attribuito ad una persona diversa
 dall’artista o dallo sportivo medesimo, detto reddito può essere tassato nello Stato
@@ -600,20 +695,41 @@ Art. 18
 
 Pensioni
 
-Fatte salve le disposizioni del paragrafo 2 dell’articolo 19, le pensioni e le altre rimunerazioni analoghe, pagate ad un residente di uno Stato contraente in relazione ad
-un cessato impiego, sono imponibili soltanto in detto Stato.
-Art. 19
-1. a)
+1. Fatte salve le disposizioni del paragrafo 2 dell’articolo 19, le pensioni e le altre
+rimunerazioni analoghe, pagate ad un residente di uno Stato contraente in relazione
+ad un cessato impiego, sono imponibili soltanto in detto Stato.
 
-Funzioni pubbliche
-Stipendi, salari e rimunerazioni analoghe, diverse dalle pensioni, pagati da
-uno Stato contraente, da una sua suddivisione politica o da un suo ente locale ad una persona fisica, in corrispettivo di servizi resi a tale Stato, suddivisione o ente locale, sono imponibili soltanto in questo Stato.
+12
 
-11
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
 
 0.672.969.01
 
-Doppia imposizione
+2.7 I contributi pagati da o per conto di una persona che esercita un’attività dipendente o indipendente in uno Stato contraente a un’istituzione di previdenza o a
+un’altra istituzione simile che offre piani di previdenza e riconosciuta ai fini fiscali
+nell’altro Stato contraente, sono trattati, per la determinazione dell’imposta dovuta
+da tale persona fisica in questo primo Stato menzionato e per la determinazione degli
+utili aziendali ivi imponibili, secondo le stesse condizioni e limitazioni dei contributi
+pagati a un’istituzione di previdenza riconosciuta ai fini fiscali nel primo Stato
+contraente, se:
+a)
+
+la persona fisica non era residente di questo Stato immediatamente prima di
+iniziarvi la sua attività e già allora era affiliata a questa istituzione di previdenza; e
+
+b)
+
+l’autorità competente di questo Stato considera che l’istituzione di previdenza corrisponda in linea di principio a un’istituzione di previdenza del primo
+Stato menzionato riconosciuta ai fini fiscali.
+
+Art. 19
+
+Funzioni pubbliche
+
+1. a)
+
+Stipendi, salari e rimunerazioni analoghe, diverse dalle pensioni, pagati da
+uno Stato contraente, da una sua suddivisione politica o da un suo ente locale ad una persona fisica, in corrispettivo di servizi resi a tale Stato, suddivisione o ente locale, sono imponibili soltanto in questo Stato.
 
 b)
 
@@ -637,13 +753,25 @@ qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadi
 3. Le disposizioni degli articoli 15, 16 e 18 si applicano agli stipendi, ai salari e alle
 rimunerazioni analoghe nonché alle pensioni pagate in corrispettivo di servizi resi
 nell’ambito di un’attività industriale o commerciale esercitata da uno Stato contraente, da una sua suddivisione politica o da un suo ente locale.
+
+7
+
+Introdotto dall’art. 5 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
+vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+
+13
+
+0.672.969.01
 Art. 20
+
+Doppia imposizione
 
 Studenti
 
-Le somme che uno studente, un praticante o un apprendista, il quale è, o era immediatamente prima di recarsi in uno Stato contraente, residente di uno Stato contraente e che soggiorna nell’altro Stato al solo scopo di compiervi i suoi studi o di
-attendere alla propria formazione professionale, riceve per sopperire alle spese di
-mantenimento, di studio o di formazione professionale, non sono imponibili in questo altro Stato, a condizione che tali somme provengano da fonti situate fuori di questo Stato.
+Le somme che uno studente, un praticante o un apprendista, il quale è, o era immediatamente prima di recarsi in uno Stato contraente, residente di uno Stato contraente
+e che soggiorna nell’altro Stato al solo scopo di compiervi i suoi studi o di attendere
+alla propria formazione professionale, riceve per sopperire alle spese di mantenimento, di studio o di formazione professionale, non sono imponibili in questo altro
+Stato, a condizione che tali somme provengano da fonti situate fuori di questo Stato.
 Art. 21
 
 Altri redditi
@@ -655,14 +783,7 @@ contraente sia un’attività industriale o commerciale per mezzo di una stabile
 situata, cui si ricollega effettivamente il diritto o il bene generatore dei redditi. In
 tale ipotesi trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a
 seconda dei casi.
-
-12
-
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
-
 Art. 22
-
-0.672.969.01
 
 Patrimonio
 
@@ -672,10 +793,12 @@ detto altro Stato.
 2. II patrimonio costituito da beni mobili che fanno parte dell’attivo di una stabile
 organizzazione che un’impresa di uno Stato contraente possiede nell’altro Stato
 contraente o da beni mobili appartenenti ad una base fissa di cui un residente di uno
-Stato contraente dispone nell’altro Stato contraente per l’esercizio di una professione indipendente, è imponibile in detto altro Stato.
+Stato contraente dispone nell’altro Stato contraente per l’esercizio di una professione
+indipendente, è imponibile in detto altro Stato.
 3. II patrimonio costituito da navi o da aeromobili impiegati nel traffico internazionale nonché da beni mobili adibiti al loro esercizio, è imponibile soltanto nello Stato
 contraente in cui si trova la sede della direzione effettiva dell’impresa.
-4. Ogni altro elemento del patrimonio di un residente di uno Stato contraente è imponibile soltanto in detto Stato.
+4. Ogni altro elemento del patrimonio di un residente di uno Stato contraente è
+imponibile soltanto in detto Stato.
 Art. 23
 
 Eliminazione delle doppie imposizioni
@@ -685,30 +808,32 @@ seguente:
 Per l’imposizione delle persone residenti nella Repubblica Slovacca, quest’ultima
 può comprendere nella base imponibile il reddito o il patrimonio che, giusta la presente Convenzione, è imponibile anche in Svizzera, ma concede sull’imposta che
 preleva sul reddito o sul patrimonio di detti residenti una deduzione pari all’imposta
+14
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
+
+0.672.969.01
+
 sul reddito o sul patrimonio pagata in Svizzera. Questa deduzione non può tuttavia
 eccedere la frazione dell’imposta slovacca, calcolata prima della deduzione, corrispondente al reddito o al patrimonio imponibile in Svizzera giusta la presente Convenzione.
-2. Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo seguente:
+2. Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo
+seguente:
 a)
 
 Qualora un residente di Svizzera ritragga redditi o possieda un patrimonio
 che, giusta le disposizioni della presente Convenzione, sono imponibili in
 Slovacchia, la Svizzera esenta da imposta detti redditi o detto patrimonio,
-salve le disposizioni della lettera b), ma può, per determinare l’imposta afferente al rimanente reddito o al rimanente patrimonio di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio,
+salve le disposizioni della lettera b), ma può, per determinare l’imposta afferente al rimanente reddito o al rimanente patrimonio di questo residente,
+applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio,
 senza tener conto dell’esenzione.
 
 b)
 
-Qualora un residente di Svizzera riceva dividendi, interessi o canoni che secondo le disposizioni degli articoli 10, 11 o 12 sono imponibili in Slovacchia, la Svizzera accorda, su domanda del residente, uno sgravio che può
+Qualora un residente di Svizzera riceva dividendi, interessi o canoni che
+secondo le disposizioni degli articoli 10, 11 o 12 sono imponibili in Slovacchia, la Svizzera accorda, su domanda del residente, uno sgravio che può
 avere le seguenti forme:
 i) computo dell’imposta pagata in Slovacchia, giusta le disposizioni degli
 articoli 10, 11 e 12, sull’imposta svizzera sul reddito del suddetto residente; l’ammontare computato non può tuttavia eccedere la frazione
-
-13
-
-0.672.969.01
-
-Doppia imposizione
-
 dell’imposta svizzera, calcolata prima del computo, che corrisponde al
 reddito imponibile in Slovacchia; o
 ii) riduzione forfettaria dell’imposta svizzera; o
@@ -717,42 +842,48 @@ dei canoni di cui si tratta, pari almeno all’imposta prelevata in Slovacchia s
 La Svizzera determina il tipo di sgravio applicabile e regola la procedura
 conformemente alle prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione Svizzera per evitare le
 doppie imposizioni.
+
 c)
+
+Qualora una società residente di Svizzera riceva dividendi da una società
+residente di Slovacchia, fruisce, per quanto concerne la riscossione
+dell’imposta svizzera afferente a detti dividendi, dei medesimi vantaggi di
+cui beneficerebbe se la società che paga i dividendi fosse un residente di
+Svizzera.
 
 Art. 24
 
-Qualora una società residente di Svizzera riceva dividendi da una società residente di Slovacchia, fruisce, per quanto concerne la riscossione dell’imposta svizzera afferente a detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse un residente di Svizzera.
 Non discriminazione
 
-1. I cittadini di uno Stato contraente non sono assoggettati nell’altro Stato contraente
-ad alcuna imposizione o ad alcun obbligo ad essa relativo, diversi o più onerosi di
+1. I cittadini di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione o ad alcun obbligo ad essa relativo, diversi o più onerosi di
 quelli cui sono o potranno essere assoggettati i cittadini di detto altro Stato che si
 trovino nella stessa situazione, in particolare in relazione alla residenza. La presente
 disposizione si applica altresì, nonostante le disposizioni dell’articolo 1, alle persone
 che non sono residenti di uno o di entrambi gli Stati contraenti.
+
+15
+
+0.672.969.01
+
+Doppia imposizione
+
 2. L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in questo altro Stato meno favorevole dell’imposizione a carico delle imprese di detto altro Stato che svolgono la
 medesima attività. La presente disposizione non può essere interpretata nel senso
 che faccia obbligo a uno Stato contraente di accordare ai residenti dell’altro Stato
 contraente le deduzioni personali, le esenzioni e le deduzioni d’imposta che esso
 accorda ai propri residenti in relazione alla loro situazione o ai loro carichi di famiglia.
-3. Fatta salva l’applicazione delle disposizioni dell’articolo 9, del paragrafo 7
-dell’articolo 11 o del paragrafo 6 dell’articolo 12, gli interessi, i canoni ed altre
+3.8 Fatta salva l’applicazione delle disposizioni dell’articolo 9, del paragrafo 8
+dell’articolo 11 o del paragrafo 8 dell’articolo 12, gli interessi, i canoni ed altre
 spese pagati da un’impresa di uno Stato contraente ad un residente dell’altro Stato
-contraente sono deducibili ai fini della determinazione degli utili imponibili di detta
-impresa, nelle stesse condizioni in cui sarebbero deducibili se fossero pagati ad un
+contraente sono deducibili, ai fini della determinazione degli utili imponibili di detta
+impresa, alle stesse condizioni in cui sarebbero deducibili se fossero pagati ad un
 residente del primo Stato. Allo stesso modo, i debiti di un’impresa di uno Stato
-contraente nei confronti di un residente dell’altro Stato contraente sono deducibili,
-ai fini della determinazione del patrimonio imponibile di tale impresa, nelle stesse
+contraente nei confronti di un residente dell’altro Stato contraente sono deducibili, ai
+fini della determinazione del patrimonio imponibile di tale impresa, alle stesse
 condizioni in cui sarebbero deducibili se fossero contratti nei confronti di un residente del primo Stato.
 4. Le imprese di uno Stato contraente, il cui capitale è, in tutto o in parte, direttamente o indirettamente, posseduto o controllato da uno o più residenti dell’altro
 Stato contraente, non sono assoggettate nel primo Stato contraente ad alcuna imposizione o ad alcun obbligo ad essa relativo, diversi o più onerosi di quelli cui sono o
 potranno essere assoggettate le altre imprese della stessa natura del primo Stato.
-14
-
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
-
-0.672.969.01
-
 5. Le disposizioni del presente articolo si applicano, nonostante le disposizioni dell’articolo 2, alle imposte di ogni natura e denominazione.
 Art. 25
 
@@ -770,11 +901,109 @@ giungere ad una soddisfacente soluzione, farà del suo meglio per regolare il ca
 via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare una tassazione non conforme alla Convenzione.
 3. Le autorità competenti degli Stati contraenti si adopereranno per risolvere in via
 di amichevole composizione le difficoltà o i dubbi inerenti all’interpretazione o
+8
+
+16
+
+Nuovo testo giusta l’art. 6 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
+in vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
+
+0.672.969.01
+
 all’applicazione della Convenzione. Esse potranno altresì consultarsi al fine di eliminare la doppia imposizione nei casi non previsti dalla Convenzione.
-4. Le autorità competenti degli Stati contraenti potranno comunicare direttamente fra
-di loro al fine di pervenire ad un accordo ai sensi dei paragrafi precedenti. Qualora si
-ritenga che uno scambio orale di opinioni possa essere utile per il raggiungimento di
-un accordo, tale scambio di opinioni può avvenire in seno ad una commissione costituita da rappresentanti delle autorità competenti degli Stati contraenti.
+4. Le autorità competenti degli Stati contraenti potranno comunicare direttamente
+fra di loro al fine di pervenire ad un accordo ai sensi dei paragrafi precedenti. Qualora si ritenga che uno scambio orale di opinioni possa essere utile per il raggiungimento di un accordo, tale scambio di opinioni può avvenire in seno ad una commissione costituita da rappresentanti delle autorità competenti degli Stati contraenti.
+5.9 Se:
+a)
+
+una persona ha sottoposto, ai sensi del paragrafo 1, un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da
+entrambi gli Stati contraenti hanno comportato per lei un’imposizione non
+conforme alla presente Convenzione; e
+
+b)
+
+le autorità competenti non sono in grado di risolvere il caso in via di amichevole composizione ai sensi del paragrafo 2 entro tre anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente;
+
+le controversie irrisolte di questo caso devono essere sottoposte a un arbitrato se la
+persona lo richiede. Queste controversie irrisolte non possono tuttavia essere sottoposte a una procedura d’arbitrato se una decisione giurisdizionale è già stata emessa
+da uno dei due Stati. A meno che una persona direttamente interessata da questo
+caso rifiuti l’accordo amichevole che dà attuazione al lodo arbitrale o le autorità
+competenti e le persone direttamente interessate non si accordino su una soluzione
+diversa entro sei mesi dalla notificazione del lodo arbitrale, tale lodo è vincolante
+per entrambi gli Stati contraenti ed è da attuare indipendentemente dai termini
+previsti dalle legislazioni nazionali degli Stati contraenti. Le autorità competenti
+degli Stati contraenti disciplinano, di comune intesa, le modalità di applicazione di
+questo paragrafo.
+Secondo il presente paragrafo gli Stati contraenti possono mettere a disposizione del
+tribunale arbitrale costituito le informazioni necessarie per l’esecuzione della procedura d’arbitrato. I membri di questo tribunale sono vincolati alle prescrizioni del
+segreto d’ufficio menzionate nel paragrafo 2 dell’articolo 25a.
+Art. 25a10
+
+Scambio d’informazioni
+
+1. Le autorità competenti degli Stati Contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per
+l’applicazione o l’esecuzione del diritto interno relativo alle imposte considerate
+dalla Convenzione nella misura in cui l’imposizione prevista non sia contraria alla
+Convenzione. Lo scambio di informazioni non è limitato dall’articolo 1.
+2. Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono
+tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione
+9
+10
+
+Introdotto dall’art. 7 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
+vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+Introdotto dall’art. 8 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
+vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+
+17
+
+0.672.969.01
+
+Doppia imposizione
+
+di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscossione
+delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale
+oppure della decisione di ricorrere a rimedi giuridici inerenti a queste imposte. Tali
+persone o autorità possono utilizzare le informazioni unicamente per questi scopi.
+Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può
+utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere
+impiegate per tali altri fini secondo la legislazione di entrambi gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato l’impiego.
+3. I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
+uno Stato contraente di:
+a)
+
+eseguire misure amministrative in deroga alla sua legislazione e alla sua
+prassi amministrativa o a quelle dell’altro Stato contraente;
+
+b)
+
+di fornire informazioni che non possono essere ottenute in virtù della sua
+legislazione o nell’ambito della sua prassi amministrativa normale oppure di
+quelle dell’altro Stato contraente;
+
+c)
+
+fornire informazioni che potrebbero rivelare segreti commerciali o d’affari,
+industriali o professionali oppure metodi commerciali o informazioni la cui
+comunicazione sarebbe contraria all’ordine pubblico.
+
+4. Qualora, ai sensi del presente articolo, uno Stato contraente chieda informazioni,
+l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le
+informazioni richieste, anche qualora queste informazioni non gli siano utili a fini
+fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni
+previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di
+comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto
+che queste ultime non presentano per lui alcun interesse per la sua legislazione
+fiscale nazionale.
+5. In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel
+senso che permettono a uno Stato Contraente di rifiutare di comunicare informazioni
+unicamente perché queste sono detenute da una banca, un altro istituto finanziario,
+un mandatario o una persona operante come agente o fiduciario oppure perché dette
+informazioni si rifanno ai diritti di proprietà di una persona. Nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto interno, le autorità fiscali
+dello Stato richiesto sono autorizzate a divulgare le informazioni menzionate in
+questo paragrafo.
 Art. 26
 
 Membri di missioni diplomatiche e di agenzie consolari
@@ -783,12 +1012,20 @@ Membri di missioni diplomatiche e di agenzie consolari
 cui beneficiano i membri di missioni diplomatiche e di agenzie consolari in virtù
 delle regole generali del diritto internazionale o di accordi particolari.
 2. Ai fini della presente Convenzione, nonostante le disposizioni dell’articolo 4,
-ogni persona fisica che è membro di una missione diplomatica o di una rappresentanza consolare di uno Stato contraente, situata nell’altro Stato contraente o in uno
+ogni persona fisica che è membro di una missione diplomatica o di una rappresen-
+
+18
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
+
+0.672.969.01
+
+tanza consolare di uno Stato contraente, situata nell’altro Stato contraente o in uno
 Stato terzo, è considerata residente dello Stato accreditante, a condizione che:
 a)
 
-conformemente al diritto internazionale non sia assoggettata, nello Stato accreditatario, ad imposta sui redditi provenienti da fonti esterne a detto Stato
-o sul patrimonio situato fuori di detto Stato, e
+conformemente al diritto internazionale non sia assoggettata, nello Stato
+accreditatario, ad imposta sui redditi provenienti da fonti esterne a detto Stato o sul patrimonio situato fuori di detto Stato, e
 
 b)
 
@@ -797,12 +1034,6 @@ reddito complessivo o sul patrimonio, dei residenti di detto Stato.
 
 3. La presente Convenzione non si applica alle organizzazioni internazionali, ai loro
 organi o ai loro funzionari, né ai membri di una missione diplomatica o di una rappresentanza consolare di uno Stato terzo, che soggiornano sul territorio di uno Stato
-15
-
-0.672.969.01
-
-Doppia imposizione
-
 contraente e non sono trattati in materia d’imposta sul reddito o sul patrimonio come
 residenti dell’uno o dell’altro Stato contraente.
 Art. 27
@@ -824,7 +1055,7 @@ con riferimento alle altre imposte, agli anni fiscali che iniziano il, o dopo il
 primo gennaio dell’anno nel quale la Convenzione è entrata in vigore.
 
 3. L’accordo fra la Svizzera e la Repubblica Socialista Slovacca, concernente l’imposizione delle imprese di navigazione aerea, concluso con lo scambio delle note
-diplomatiche del 26 aprile 19603, sarà abrogato alla data dell’entrata in vigore della
+diplomatiche del 26 aprile 196011, sarà abrogato alla data dell’entrata in vigore della
 presente Convenzione.
 Art. 28
 
@@ -836,30 +1067,30 @@ via diplomatica con un preavviso minimo di sei mesi prima della fine di ogni ann
 civile. In tal caso, la Convenzione cesserà di essere applicabile:
 a)
 
+11
+
 con riferimento alle imposte prelevate alla fonte, ai redditi ricavati il, o dopo
 il, primo gennaio dell’anno civile successivo a quello in cui è stata notificata
 la denuncia;
 
+RS 0.672.974.15
+
+19
+
+0.672.969.01
 b)
 
-con riferimento alle altre imposte sul reddito e sul patrimonio, agli anni fiscali che iniziano il, o dopo il, primo gennaio dell’anno civile successivo a
+Doppia imposizione
+
+con riferimento alle altre imposte sul reddito e sul patrimonio, agli anni
+fiscali che iniziano il, o dopo il, primo gennaio dell’anno civile successivo a
 quello in cui è stata notificata la denuncia.
 
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato la
 presente Convenzione.
-
-3
-
-16
-
-RS 0.672.974.15
-
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
-
-0.672.969.01
-
 Fatto in duplice esemplare a Bratislava, il 14 febbraio 1997, nelle lingue tedesca,
 slovacca e inglese, tutti i testi facenti egualmente fede. In caso di divergenza d’interpretazione fra il testo tedesco e slovacco, prevarrà il testo inglese.
+
 Per la
 Confederazione Svizzera:
 
@@ -868,16 +1099,15 @@ Repubblica slovacca:
 
 Jakob Kellenberger
 
-Josef Sestak
+Jozef Sestak
 
-17
+20
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
 
 0.672.969.01
 
-Doppia imposizione
-
-Protocollo
-
+Protocollo12
 La Confederazione Svizzera
 e
 la Repubblica Slovacca,
@@ -887,7 +1117,8 @@ della Convenzione.
 1. Ad articolo 7
 Con riferimento ai paragrafi 1 e 2 dell’articolo 7, resta inteso che, se un’impresa di
 uno Stato contraente vende merci o esercita un’attività commerciale nell’altro Stato
-contraente per mezzo di una stabile organizzazione ivi situata, gli utili di detta stabile organizzazione sono determinati unicamente sulla base della rimunerazione attribuibile all’attività effettiva della stabile organizzazione per queste vendite o questa attività.
+contraente per mezzo di una stabile organizzazione ivi situata, gli utili di detta stabile organizzazione sono determinati unicamente sulla base della rimunerazione
+attribuibile all’attività effettiva della stabile organizzazione per queste vendite o questa attività.
 Nei casi di contratti di studio, di fornitura, d’installazione o costruzione di equipaggiamenti o di stabilimenti industriali, commerciali o scientifici, oppure di opere
 pubbliche, qualora l’impresa abbia una stabile organizzazione, gli utili di questa stabile organizzazione non sono determinati sulla base dell’importo complessivo del
 contratto, bensì unicamente sulla base della parte del contratto effettivamente eseguita dalla stabile organizzazione nello Stato contraente in cui essa è situata.
@@ -895,20 +1126,147 @@ Gli utili afferenti alla parte del contratto eseguita dalla sede dell’impresa 
 2. Ad articolo 8 paragrafi 1 e 3
 Queste disposizioni nonché quelle dell’articolo 3 paragrafo 1 lettera g), dell’articolo
 13 paragrafo 3 e dell’articolo 22 paragrafo 3, si applicano per analogia anche ai veicoli stradali utilizzati nel traffico stradale e ferroviario internazionale.
-3. Ad articolo 12
-Nonostante le disposizioni del paragrafo 2, resta inteso che, fino a quando la Svizzera non avrà introdotto nella sua legislazione interna un’imposizione alla fonte sui
-canoni pagati a non residenti, l’imposta prelevata dalla Slovacchia sui canoni di cui
-al paragrafo 3 lettera b) non può eccedere il 5 per cento dell’ammontare lordo dei
-canoni.
+3. Ad art. 10, 11 e 18
+Resta inteso che l’espressione «istituzione di previdenza o altra istituzione simile
+che offre piani di previdenza» di cui alla lettera b del paragrafo 3 dell’articolo 10,
+alla lettera c del paragrafo 3 dell’articolo 11 e al paragrafo 2 dell’articolo 18 comprende le seguenti istituzioni nonché tutte le istituzioni simili, costituite sulla base
+delle leggi emanate dopo la firma del Protocollo:
+a)
 
-18
+12
 
-Imposte sul reddito e sul patrimonio - Conv. con la Slovacchia
+nella Repubblica Slovacca tutti i piani e modelli secondo:
+
+Aggiornato dall’art. 9 del Prot. dell’8 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
+vigore dall’8 ago. 2012 (RU 2012 4227 4225; FF 2011 6397).
+
+21
 
 0.672.969.01
 
+Doppia imposizione
+
+(i)
+
+la legge numero 461/2003 Coll. sulle assicurazioni sociali (Gesetz
+Nr. 461/2003 Coll. über die Sozialversicherung), comprese le sue modifiche,
+(ii) la legge numero 43/2004 Coll. sui libretti di risparmio per la rendita di
+vecchiaia (Gesetz Nr. 43/2004 Coll. über Spargelder für die Altersrente), comprese le sue modifiche,
+(iii) la legge numero 650/2004 Coll. sui risparmi per la rendita di vecchiaia
+(Gesetz Nr. 650/2004 Coll. über zusätzliche Rentenspargelder), comprese le sue modifiche;
+b)
+
+in Svizzera, tutti i piani e modelli secondo:
+(i) la legge federale del 20 dicembre 194613 su l’assicurazione per la vecchiaia e per i superstiti,
+(ii) la legge federale del 19 giugno 195914 su l’assicurazione per
+l’invalidità,
+(iii) la legge federale del 6 ottobre 200615 sulle prestazioni complementari
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+(iv) legge federale del 25 giugno 198216 sulla previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e
+(v) le forme previdenziali riconosciute della previdenza individuale vincolata secondo l’articolo 82 della legge federale del 25 giugno 1982 sulla
+previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+
+Resta inoltre inteso che l’espressione «istituzione di previdenza o altra istituzione
+simile che offre piani di previdenza» comprende fondi d’investimento e fondazioni
+d’investimento, a condizione che tutte le parti di questi fondi e fondazioni siano
+tenute da istituzioni di previdenza o da piani di previdenza.
+4. Ad art. 11 e 12
+
+13
+14
+15
+16
+
+22
+
+a)
+
+se la durata minima di detenzione di cui alla lettera e del paragrafo 3
+dell’articolo 11 o al paragrafo 3 dell’articolo 12 al momento del pagamento
+degli interessi o dei canoni non è stata rispettata e pertanto l’imposta di cui
+al paragrafo 2 dell’articolo 11 o al paragrafo 2 dell’articolo 12 è stata trattenuta in occasione del pagamento e la durata minima di detenzione è stata
+rispettata successivamente, il beneficiario effettivo degli interessi e dei
+canoni è autorizzato a richiedere il rimborso dell’imposta trattenuta.
+
+b)
+
+se, in accordo con il suo diritto interno per quanto concerne la necessità della
+durata minima di detenzione per interessi e canoni che vengono pagati a una
+società associata residente nell’Unione europea, la Slovacchia prevede un
+trattamento più vantaggioso, tale trattamento per quanto concerne la necessità della durata minima di detenzione viene applicato automaticamente, a
+
+RS 831.10
+RS 831.20
+RS 831.30
+RS 831.40
+
+Imposte sul reddito e sul patrimonio. Conv. con la Slovacchia
+
+0.672.969.01
+
+partire dall’inizio dell’applicabilità delle disposizioni nel diritto slovacco,
+anche per interessi e canoni che vengono pagati da una società residente
+in uno Stato contraente a una società associata residente nell’altro Stato contraente.
+5. Ad art. 12
+Nonostante le disposizioni del paragrafo 2, resta inteso che, fino a quando la Svizzera non avrà introdotto nella sua legislazione interna un’imposizione alla fonte sui
+canoni pagati a non residenti, l’imposta prelevata dalla Slovacchia sui canoni di cui
+al paragrafo 5 lettera b) non può eccedere il 5 per cento dell’ammontare lordo dei
+canoni.
+6. Ad art. 18 e 19
+Resta inteso che il termine «pensioni» di cui agli articoli 18 e 19 non comprende
+soltanto pagamenti ricorrenti, ma anche prestazioni forfettarie.
+7. Ad art. 25a
+a)
+
+Resta inteso che lo Stato richiedente domanda uno scambio di informazioni
+solo dopo aver esaurito le fonti abituali di informazioni previste nella sua
+procedura fiscale interna ordinaria.
+
+b)
+
+Resta inteso che l’espressione «verosimilmente rilevanti» ha lo scopo di
+garantire uno scambio di informazioni in ambito fiscale il più ampio possibile ed al contempo di precisare agli Stati contraenti che non possono intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing
+expedition») o domandare informazioni la cui rilevanza in merito agli affari
+fiscali del contribuente non è verosimile.
+
+c)
+
+Resta inteso che nella richiesta di assistenza amministrativa ai sensi dell’articolo 25a la competente autorità fiscale dello Stato richiedente fornisce le
+seguenti informazioni alla competente autorità fiscale dello Stato richiesto:
+i) il nome e l’indirizzo della persona o delle persone oggetto del controllo
+o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti
+l’identificazione di tali persone (data di nascita, stato civile o codice fiscale),
+ii) il periodo oggetto della domanda,
+iii) una descrizione delle informazioni ricercate nonché l’indicazione della
+forma in cui lo Stato contraente richiedente desidera ricevere le informazioni dallo Stato richiesto,
+iv) lo scopo fiscale per cui le informazioni sono state richieste,
+v) il nome e l’indirizzo della persona per cui vi è motivo di ritenere che sia
+in possesso delle informazioni richieste.
+Sebbene questo paragrafo preveda importanti requisiti procedurali evitarevolti a impedire la «fishing expedition», i numeri (i)-(v) di questa lettera non
+devono tuttavia essere interpretati in modo da ostacolare uno scambio effettivo di informazioni.
+
+23
+
+0.672.969.01
+
+Doppia imposizione
+
+d)
+
+Resta inoltre inteso che, sulla base dell’articolo 25a, gli Stati contraenti non
+sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.
+
+e)
+
+Resta inteso che, prima della trasmissione delle informazioni allo Stato contraente richiedente, nel caso di uno scambio di informazioni si applicano nello Stato contraente richiesto le norme di procedura amministrativa relative ai
+diritti del contribuente. Resta inoltre inteso che questa disposizione serve a
+garantire al contribuente una procedura regolare e non mira a ostacolare o
+ritardare indebitamente lo scambio effettivo di informazioni.
+
 Fatto in duplice esemplare a Bratislava, il 14 febbraio 1997, nelle lingue tedesca,
 slovacca e inglese, tutti i testi facenti egualmente fede. In caso di divergenza d’interpretazione fra il testo tedesco e slovacco, prevarrà il testo inglese.
+
 Per la
 Confederazione Svizzera:
 
@@ -917,12 +1275,33 @@ Repubblica slovacca:
 
 Jakob Kellenberger
 
-Josef Sestak
+Jozef Sestak
 
-19
+Articolo 10 numero 2 del Protocollo del 18 febbraio 201117
+Il Protocollo entra in vigore 30 giorni dopo la data dell’ultima notificazione e si
+applica:
 
-0.672.969.01
+17
 
-20
+24
 
-Doppia imposizione
+a)
+
+alle imposte prelevate alla fonte sui redditi pagati o accreditati a non residenti il 1° gennaio dell’anno civile seguente o dopo tale data;
+
+b)
+
+alle rimanenti imposte, per gli anni fiscali che iniziano il 1° gennaio dell’anno civile seguente a quello dell’entrata in vigore o dopo tale data;
+
+c)
+
+per quanto concerne gli articoli 8 e 9 paragrafo 7 del presente Protocollo,
+alle domande inoltrate alla data dell’entrata in vigore, o dopo tale data:
+(i) per le informazioni descritte al paragrafo 5 dell’articolo 25a della Convenzione, alle informazioni che si riferiscono al periodo che inizia il
+primo giorno del mese successivo alla data della sua entrata in vigore, o
+dopo tale data,
+(ii) per quanto concerne tutte le altre disposizioni, per gli anni fiscali che
+iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata
+in vigore del presente Protocollo, o dopo tale data.
+
+RU 2012 4227 4225; FF 2011 6397
