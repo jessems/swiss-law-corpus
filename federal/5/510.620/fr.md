@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120715-fr-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 15 juillet 2012)
+du 21 mai 2008 (Etat le 8 août 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3 al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -57,8 +57,7 @@ date d’une modification apportée à des géodonnées de base;
 
 c.
 
-archivage: production périodique de copies des données et conservation
-durable et sûre de celles-ci;
+archivage: production périodique de copies des données et conservation durable et sûre de celles-ci;
 
 d.
 
@@ -94,10 +93,8 @@ par l’utilisateur;
 
 g.
 
-prestations commerciales: prestations de services, produits et prestations
-similaires fournies par des unités de l’administration publique en dehors de
-leur activité officielle, en concurrence avec des fournisseurs du secteur
-privé;
+prestations commerciales: prestations de services, produits et prestations similaires fournies par des unités de l’administration publique en dehors de
+leur activité officielle, en concurrence avec des fournisseurs du secteur privé;
 
 h.
 
@@ -633,8 +630,7 @@ Art. 30
 
 Indication de la source
 
-Les géodonnées de base ne peuvent être reproduites qu’avec l’indication de la
-source.
+Les géodonnées de base ne peuvent être reproduites qu’avec l’indication de la source.
 
 5
 
@@ -913,15 +909,14 @@ les frais de transport.
 
 a.
 
-s’il s’agit d’un usage privé: en multipliant le nombre des unités d’information remises par le prix unitaire fixé dans le tarif des émoluments du
-département;
+s’il s’agit d’un usage privé: en multipliant le nombre des unités d’information remises par le prix unitaire fixé dans le tarif des émoluments du département;
 
 b.
 
 s’il s’agit d’une utilisation à des fins commerciales: en multipliant le nombre
 des unités d’information utilisées dans le produit final par le prix unitaire
-fixé dans le tarif des émoluments du département, puis en multipliant le
-résultat obtenu par le nombre de produits transmis dans le cadre de l’utilisation à des fins commerciales.
+fixé dans le tarif des émoluments du département, puis en multipliant le résultat obtenu par le nombre de produits transmis dans le cadre de l’utilisation
+à des fins commerciales.
 
 3 Quiconque utilise des géodonnées de base à des fins commerciales est redevable de
 
@@ -1224,8 +1219,7 @@ des communes, pour un usage privé;
 
 b.
 
-les institutions de recherche de la Confédération et des cantons, pour un
-usage privé;
+les institutions de recherche de la Confédération et des cantons, pour un usage privé;
 
 c.
 
@@ -1568,8 +1562,9 @@ X
 
 9
 
-Nouvelle teneur selon le ch. II de l’O du 28 mars 2012 (RO 2012 1791). Mise à jour selon
-le ch. II de l’O du 27 juin 2012, en vigueur depuis le 15 juillet 2012 (RO 2012 3683).
+Nouvelle teneur selon le ch. II de l’O du 28 mars 2012 (RO 2012 1791). Mise à jour
+selon le ch. II de l’O du 27 juin 2012, en vigueur depuis le 15 juillet 2012
+(RO 2012 3683 4169).
 
 19
 
@@ -3953,9 +3948,8 @@ art. 37a
 Recherche à long terme
 RS 921.0 art. 33
 sur la forêt et les écosyset 34
-tèmes – inventaire
-RS 921.01
-Sanasilva
+tèmes – inventaire SanaRS 921.01
+silva
 art. 37a
 Cartes des dangers
 RS 921.0 art. 36
@@ -4077,7 +4071,6 @@ X
 169
 
 OFEV
-[cantons]
 
 A
 
@@ -4407,9 +4400,7 @@ Barrages sous surveillance
 des cantons
 
 Zones de tranquillité pour
-la faune sauvage (y
-compris réseau
-d’itinéraires)
+la faune sauvage (y compris réseau d’itinéraires)
 
 34
 
@@ -4460,7 +4451,6 @@ Annexe 2
 (art. 52)
 
 Modifications du droit en vigueur
-Les ordonnances suivantes sont modifiées comme suit:
 ...27
 
 27
