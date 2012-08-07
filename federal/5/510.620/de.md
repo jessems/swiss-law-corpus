@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120715-de-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 15. Juli 2012)
+vom 21. Mai 2008 (Stand am 8. August 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -51,8 +51,7 @@ von Geobasisdaten;
 
 c.
 
-Archivierung: periodisches Erstellen von Kopien des Datenbestands und
-deren dauerhafte und sichere Aufbewahrung;
+Archivierung: periodisches Erstellen von Kopien des Datenbestands und deren dauerhafte und sichere Aufbewahrung;
 
 d.
 
@@ -1512,7 +1511,7 @@ X
 
 Fasung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss
 Fassung gemäss Ziff. II 2 der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683).
+(AS 2012 3683 4169).
 
 19
 
@@ -3857,7 +3856,6 @@ X
 169
 
 BAFU
-[Kantone]
 
 A
 

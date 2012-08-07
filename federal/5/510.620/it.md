@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120715-it-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 15 luglio 2012)
+del 21 maggio 2008 (Stato 8 agosto 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
@@ -1506,7 +1506,7 @@ all’accesso
 Catalogo dei geodati di base del diritto federale
 
 Nuovo testo giusta il n. II dell’O del 28 mar. 2012 (RU 2012 1791). Aggiornato dal n. II 2
-dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683 4169).
 
 19
 
@@ -4189,7 +4189,6 @@ X
 169
 
 UFAM
-[Cantoni]
 
 A
 
