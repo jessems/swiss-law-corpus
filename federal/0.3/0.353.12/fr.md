@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Deuxième protocole additionnel du 17 mars 1978 à la Convention européenne d'extradition"
 lang: "fr"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20070309-fr-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20120808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20120808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19841
 Instrument de ratification déposé par la Suisse le 11 mars 1985
 Entré en vigueur pour la Suisse le 9 juin 1985
 
-(Etat le 9 mars 2007)
+(Etat le 8 août 2012)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Désireux de faciliter l’application en matière d’infractions fiscales de la Convention
@@ -89,7 +89,7 @@ propre loi pénale.»
 
 2
 
-Deuxième protocole additionnel
+Conv. européenne d’extradition. Deuxième prot. add.
 
 0.353.12
 
@@ -178,15 +178,15 @@ Art. 10
 Le Comité Européen pour les Problèmes Criminels du Conseil de l’Europe suivra
 l’exécution du présent Protocole et facilitera autant que de besoin le règlement
 amiable de toute difficulté à laquelle l’exécution du Protocole donnerait lieu.
+Art. 11
+1. Toute Partie Contractante pourra, en ce qui la concerne, dénoncer le présent Protocole en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 
 4
 
-Deuxième protocole additionnel
+Conv. européenne d’extradition. Deuxième prot. add.
 
 0.353.12
 
-Art. 11
-1. Toute Partie Contractante pourra, en ce qui la concerne, dénoncer le présent Protocole en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 2. La dénonciation prendra effet six mois après la date de réception de la notification
 par le Secrétaire Général.
 3. La dénonciation de la Convention entraîne automatiquement la dénonciation du
@@ -243,7 +243,7 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 Extradition
 
-Champ d’application le 9 mars 20073
+Champ d’application le 8 août 20123
 Etats parties
 
 Ratification
@@ -259,9 +259,10 @@ Belgique*
 Bosnie et Herzégovine
 Bulgarie*
 Chypre
+Corée (Sud)*
 Croatie
 Danemark
-Espagne*
+Espagne
 Estonie
 Finlande
 Géorgie*
@@ -273,22 +274,20 @@ Lituanie
 Macédoine
 Malte*
 Moldova
+Monaco*
 Monténégro
 Norvège*
 Pays-Bas*
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
 Roumanie
-Royaume-Uni*
-Guernesey*
-Ile de Man*
-Russie*
-Serbie
-Slovaquie
-Slovénie
 
 12 février
 19 mai
@@ -300,6 +299,7 @@ Slovénie
 25 avril
 17 juin
 13 avril
+29 septembre
 25 janvier
 7 mars
 11 mars
@@ -314,28 +314,13 @@ Slovénie
 28 juillet
 20 novembre
 27 juin
+30 janvier
 6 juin
 11 décembre
 12 janvier
 12 janvier
 12 janvier
-15 juin
-25 janvier
-19 novembre
-10 septembre
-8 mars
-25 avril
-25 avril
-10 décembre
-23 juin
-23 septembre
-16 février
-
-3
-
-6
-
-Entrée en vigueur
+12 janvier
 
 2003 A
 1998
@@ -347,6 +332,7 @@ Entrée en vigueur
 2005
 1994
 1984
+2011 A
 1995 A
 1983
 1985
@@ -361,22 +347,13 @@ Entrée en vigueur
 1999
 2000
 2001
+2009
 2006 S
 1986
 1982
 1982
 1982
-1993
-1990
-1996
-1997
-1994
-2003
-2003
-1999
-2003 A
-1996
-1995
+1982
 
 13 mai
 17 août
@@ -388,6 +365,7 @@ Entrée en vigueur
 24 juillet
 14 septembre
 12 juillet
+29 décembre
 25 avril
 5 juin
 9 juin
@@ -402,33 +380,25 @@ Entrée en vigueur
 26 octobre
 18 février
 25 septembre
+1er mai
 6 juin
 11 mars
 5 juin
 5 juin
 5 juin
-13 septembre
-25 avril
-17 février
-9 décembre
-6 juin
-25 avril
-25 avril
-9 mars
-21 septembre
-22 décembre
-17 mai
+5 juin
 
 2003
 1998
 1991
-1004
+2004
 1983
 2002
 1998
 2005
 1994
 1984
+2011
 1995
 1983
 1985
@@ -443,15 +413,111 @@ Entrée en vigueur
 1999
 2001
 2001
+2009
 2006
 1987
 1983
+1983
+1983
+1983
+
+12 janvier
+12 janvier
+15 juin
+25 janvier
+19 novembre
+10 septembre
+
+1982
+1982
+1993
+1990
+1996
+1997
+
+5 juin
+5 juin
+13 septembre
+25 avril
+17 février
+9 décembre
+
 1983
 1983
 1993
 1990
 1997
 1997
+
+3
+
+6
+
+Entrée en vigueur
+
+RO 1985 724, 1987 774, 1990 1174, 1995 1123, 2004 4985, 2007 1387 et 2012 4499.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.353.12
+
+Conv. européenne d’extradition. Deuxième prot. add.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Royaume-Uni*
+Guernesey*
+Ile de Man*
+Russie*
+Serbie
+Slovaquie
+Slovénie
+Suède
+Suisse*
+Turquie*
+Ukraine*
+
+8 mars
+25 avril
+25 avril
+10 décembre
+23 juin
+23 septembre
+16 février
+13 juin
+11 mars
+10 juillet
+11 mars
+
+Entrée en vigueur
+
+1994
+2003
+2003
+1999
+2003 A
+1996
+1995
+1979
+1985
+1992
+1998
+
+6 juin
+25 avril
+25 avril
+9 mars
+21 septembre
+22 décembre
+17 mai
+5 juin
+9 juin
+8 octobre
+9 juin
+
 1994
 2003
 2003
@@ -459,53 +525,15 @@ Entrée en vigueur
 2003
 1996
 1995
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-0.353.12
-
-Deuxième protocole additionnel
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Suède
-Suisse*
-Turquie*
-Ukraine*
-
-13 juin
-11 mars
-10 juillet
-11 mars
-
-*
-
-Entrée en vigueur
-
-1979
-1985
-1992
-1998
-
-5 juin
-9 juin
-8 octobre
-9 juin
-
 1983
 1985
 1992
 1998
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
-obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du
+Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne
 
 Réserves et déclarations
 Suisse4

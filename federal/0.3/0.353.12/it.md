@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Secondo protocollo addizionale del 17 marzo 1978 alla Convenzione europea di estradizione"
 lang: "it"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20070309-it-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20120808/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20120808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19842
 Istrumento di ratificazione depositato dalla Svizzera l’11 marzo 1985
 Entrato in vigore per la Svizzera il 9 giugno 1985
 
-(Stato 9 marzo 2007)
+(Stato 8 agosto 2012)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 nell’intento di facilitare l’applicazione nel campo dei reati fiscali della Convenzione
@@ -44,14 +44,14 @@ L’articolo 5 della Convenzione è sostituito dalle disposizioni seguenti:
 le Parti Contraenti, conformemente alle disposizioni della Convenzione, per i fatti
 che corrispondono, secondo la legge della Parte richiesta, a un reato di medesima
 natura.
+
 RU 1985 724; FF 1983 IV 121
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+1
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. b del DF del 13 dic. 1984 (RU 1985 712).
 3
 RS 0.353.1
-1
 
 1
 
@@ -73,13 +73,11 @@ una persona allo scopo di eseguire una pena o una misura di sicurezza pronunciat
 nei suoi confronti con sentenza contumaciale, la Parte richiesta può rifiutare
 l’estradizione a tale scopo se, a suo parere, la procedura giudiziale non ha rispettato i
 diritti minimi della difesa riconosciuti a ogni persona accusata di un reato.
-L’estradizione sarà nondimeno concessa se la Parte richiedente offre garanzie ritenute sufficienti per assicurare all’estradando il diritto a un nuovo processo che
-salvaguardi i diritti della difesa. Questa decisione autorizza la Parte richiedente, sia a
+L’estradizione sarà nondimeno concessa se la Parte richiedente offre garanzie ritenute sufficienti per assicurare all’estradando il diritto a un nuovo processo che salvaguardi i diritti della difesa. Questa decisione autorizza la Parte richiedente, sia a
 eseguire la sentenza in questione se il condannato non si oppone, sia, se questi si
 oppone a perseguire l’estradato.
-2. Quando la Parte richiesta comunica all’estradando la sentenza contumaciale
-pronunciata nei suoi confronti, la Parte richiedente non considererà questa comunicazione come una notificazione comportante gli effetti previsti dalla procedura
-penale di questo Stato.»
+2. Quando la Parte richiesta comunica all’estradando la sentenza contumaciale pronunciata nei suoi confronti, la Parte richiedente non considererà questa comunicazione come una notificazione comportante gli effetti previsti dalla procedura penale
+di questo Stato.»
 
 Titolo IV
 Art. 4
@@ -90,7 +88,7 @@ legge penale.»
 
 2
 
-Secondo Protocollo addizionale
+Conv. europea di estradizione. Secondo Prot. addizionale
 
 0.353.12
 
@@ -122,15 +120,13 @@ Art. 8
 1. Ogni Stato può, al momento della firma o al momento del deposito del proprio
 strumento di ratificazione, accettazione, approvazione o adesione, designare il territorio o i territori ai quali il presente Protocollo si applicherà.
 2. Ogni Stato può, al momento del deposito del proprio strumento di ratificazione,
-accettazione, approvazione o adesione, come pure ad ogni ulteriore momento, estendere l’applicazione del presente Protocollo, mediante dichiarazione trasmessa al
-Segretario Generale del Consiglio d’Europa, a ogni altro territorio designato nella
-3
+accettazione, approvazione o adesione, come pure ad ogni ulteriore momento, estendere l’applicazione del presente Protocollo, mediante dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa, a ogni altro territorio designato nella di3
 
 0.353.12
 
 Estradizione
 
-dichiarazione e di cui assicuri le relazioni internazionali o per conto del quale è
+chiarazione e di cui assicuri le relazioni internazionali o per conto del quale è
 autorizzato a sottoscrivere impegni.
 3. Ogni dichiarazione fatta in virtù del paragrafo precedente potrà essere ritirata, per
 quanto concerne qualsiasi territorio designato in detta dichiarazione, mediante notificazione trasmessa al Segretario Generale del Consiglio d’Europa. Il ritiro produrrà
@@ -165,8 +161,7 @@ di non accettare il Titolo V.
 
 3. Ogni Parte Contraente che ha espresso una riserva in virtù del paragrafo precedente può ritirarla mediante una dichiarazione, trasmessa al Segretario Generale del
 Consiglio d’Europa, che produrrà effetto alla data della sua ricezione.
-4. Una Parte Contraente che ha applicato al presente Protocollo una riserva formulata su una disposizione della Convenzione o che ha espresso una riserva su una
-disposizione del presente Protocollo, non può pretendere l’applicazione della stessa
+4. Una Parte Contraente che ha applicato al presente Protocollo una riserva formulata su una disposizione della Convenzione o che ha espresso una riserva su una disposizione del presente Protocollo, non può pretendere l’applicazione della stessa
 disposizione da un’altra Parte Contraente; se la riserva è parziale o condizionale,
 essa può tuttavia pretendere l’applicazione di questa disposizione nella misura in cui
 l’ha accettata.
@@ -179,13 +174,12 @@ Protocollo.
 
 4
 
-Secondo Protocollo addizionale
+Conv. europea di estradizione. Secondo Prot. addizionale
 
 0.353.12
 
 Art. 11
-1. Ogni Parte Contraente potrà, per quanto la concerne, denunziare il presente
-Protocollo mediante notificazione al Segretario Generale del Consiglio d’Europa.
+1. Ogni Parte Contraente potrà, per quanto la concerne, denunziare il presente Protocollo mediante notificazione al Segretario Generale del Consiglio d’Europa.
 2. La denunzia produrrà effetto sei mesi dopo la data di ricezione della notificazione
 da parte del Segretario Generale.
 3. La denunzia della Convenzione comporta automaticamente quella del presente
@@ -242,7 +236,9 @@ ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Con
 
 Estradizione
 
-Campo d’applicazione il 9 marzo 20074
+Campo d’applicazione l’8 agosto 20124
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -257,6 +253,7 @@ Bosnia e Erzegovina
 Bulgaria*
 Ceca, Repubblica
 Cipro
+Corea (Sud)*
 Croazia
 Danimarca
 Estonia
@@ -270,11 +267,15 @@ Lituania
 Macedonia
 Malta*
 Moldova
+Monaco*
 Montenegro
 Norvegia*
 Paesi Bassi*
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
 Regno Unito*
@@ -282,12 +283,6 @@ Guernesey*
 Isola di Man*
 Romania
 Russia*
-Serbia
-Slovacchia
-Slovenia
-Spagna*
-Sudafrica
-Svezia
 
 19 maggio
 18 dicembre
@@ -298,6 +293,7 @@ Svezia
 17 giugno
 19 novembre
 13 aprile
+29 settembre
 25 gennaio
 7 marzo
 28 aprile
@@ -311,30 +307,12 @@ Svezia
 28 luglio
 20 novembre
 27 giugno
+30 gennaio
 6 giugno
 11 dicembre
 12 gennaio
 12 gennaio
 12 gennaio
-15 giugno
-25 gennaio
-8 marzo
-25 aprile
-25 aprile
-10 settembre
-10 dicembre
-23 giugno
-23 settembre
-16 febbraio
-11 marzo
-12 febbraio
-13 giugno
-
-4
-
-6
-
-Entrata in vigore
 
 1998
 2003
@@ -345,6 +323,7 @@ Entrata in vigore
 1994
 1996
 1984
+2011 A
 1995 A
 1983
 1997
@@ -358,24 +337,12 @@ Entrata in vigore
 1999
 2000
 2001
+2009
 2006 S
 1986
 1982
 1982
 1982
-1993
-1990
-1994
-2003
-2003
-1997
-1999
-2003 A
-1996
-1995
-1985
-2003 A
-1979
 
 17 agosto
 17 marzo
@@ -386,6 +353,7 @@ Entrata in vigore
 14 settembre
 17 febbraio
 12 luglio
+29 dicembre
 25 aprile
 5 giugno
 27 luglio
@@ -399,30 +367,15 @@ Entrata in vigore
 26 ottobre
 18 febbraio
 25 settembre
+1° maggio
 6 giugno
 11 marzo
 5 giugno
 5 giugno
 5 giugno
-13 settembre
-25 aprile
-6 giugno
-25 aprile
-25 aprile
-9 dicembre
-9 marzo
-21 settembre
-22 dicembre
-17 maggio
-9 giugno
-13 maggio
-5 giugno
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1998
-1004
+2004
 1983
 2002
 1998
@@ -430,6 +383,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1994
 1997
 1984
+2011
 1995
 1983
 1997
@@ -443,9 +397,43 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1999
 2001
 2001
+2009
 2006
 1987
 1983
+1983
+1983
+
+12 gennaio
+12 gennaio
+15 giugno
+25 gennaio
+8 marzo
+25 aprile
+25 aprile
+10 settembre
+10 dicembre
+
+1982
+1982
+1993
+1990
+1994
+2003
+2003
+1997
+1999
+
+5 giugno
+5 giugno
+13 settembre
+25 aprile
+6 giugno
+25 aprile
+25 aprile
+9 dicembre
+9 marzo
+
 1983
 1983
 1993
@@ -455,57 +443,86 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2003
 1997
 2000
-2003
-1996
-1995
-1985
-2003
-1983
+
+4
+
+6
+
+RU 1985 724, 1987 774, 1990 1174, 1995 1123, 2004 4985, 2007 1387 e 2012 4499.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.353.12
 
-Secondo Protocollo addizionale
+Conv. europea di estradizione. Secondo Prot. addizionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Sudafrica
+Svezia
 Svizzera*
 Turchia*
 Ucraina*
 Ungheria
 
+23 giugno
+23 settembre
+16 febbraio
+11 marzo
+12 febbraio
+13 giugno
 11 marzo
 10 luglio
 11 marzo
 13 luglio
 
-*
-
 Entrata in vigore
 
+2003 A
+1996
+1995
+1985
+2003 A
+1979
 1985
 1992
 1998
 1993
 
+21 settembre
+22 dicembre
+17 maggio
+9 giugno
+13 maggio
+5 giugno
 9 giugno
 8 ottobre
 9 giugno
 11 ottobre
 
+2003
+1996
+1995
+1985
+2003
+1983
 1985
 1992
 1998
 1993
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera5
