@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20070309-de-pdf-a.pdf"
+version: "2012-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20120808/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20120808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985
 In Kraft getreten für die Schweiz am 9. Juni 1985
 
-(Stand am 9. März 2007)
+(Stand am 8. August 2012)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 von dem Wunsch geleitet, die Anwendung des am 13. Dezember 19573 in Paris zur
@@ -87,7 +87,7 @@ seinem eigenen Strafrecht zuständig war.»
 
 2
 
-Zweites Zusatzprotokoll
+Europäisches Auslieferungsübereinkommen. Zweites Zusatzprotokoll
 
 0.353.12
 
@@ -172,7 +172,7 @@ Europarats gerichtete Notifikation für sich kündigen.
 
 4
 
-Zweites Zusatzprotokoll
+Europäisches Auslieferungsübereinkommen. Zweites Zusatzprotokoll
 
 0.353.12
 
@@ -227,99 +227,94 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Auslieferung
 
-Geltungsbereich am 9. März 20074
+Geltungsbereich am 8. August 20124
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-
 Albanien
-Armenien
-Aserbaidschan*
-Belgien*
-Bosnien und Herzegowina
-Bulgarien*
-Dänemark
-Deutschland
-Estland
-Finnland
-Georgien*
-Island
-Italien
-Kroatien
-Lettland*
-Litauen
-Malta*
-Mazedonien
-Moldau
-Montenegro
-Niederlande*
-Aruba
-Niederländische Antillen
-Norwegen*
-Österreich*
-Polen
-Portugal
-Rumänien
-Russland*
-Schweden
-Schweiz*
-Serbien
-Slowakei
-Slowenien
-Spanien
-Südafrika
-Tschechische Republik
-Türkei*
-Ukraine*
-Ungarn
-
 19. Mai
+Armenien
 18. Dezember
+Aserbaidschan*
 28. Juni
+Belgien*
 18. November
+Bosnien und Herzegowina
 25. April
+Bulgarien*
 17. Juni
+Dänemark
 7. März
+Deutschland
 8. März
+Estland
 28. April
+Finnland
 30. Januar
+Georgien*
 15. Juni
+Island
 20. Juni
+Italien
 23. Januar
+Korea (Süd-)*
+29. September
+Kroatien
 25. Januar
+Lettland*
 2. Mai
+Litauen
 20. Juni
+Malta*
 20. November
+Mazedonien
 28. Juli
+Moldau
 27. Juni
+Monaco*
+30. Januar
+Montenegro
 6. Juni
+Niederlande*
 12. Januar
+Aruba
 12. Januar
+Curaçao
 12. Januar
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+12. Januar
+Sint Maarten
+12. Januar
+Norwegen*
 11. Dezember
+Österreich*
 2. Mai
+Polen
 15. Juni
+Portugal
 25. Januar
+Rumänien
 10. September
+Russland*
 10. Dezember
+Schweden
 13. Juni
+Schweiz*
 11. März
+Serbien
 23. Juni
+Slowakei
 23. September
+Slowenien
 16. Februar
-11. März
-12. Februar
-19. November
-10. Juli
-11. März
-13. Juli
-
 4
 
 6
 
 Inkrafttreten
+
+Ratifikation
+Beitritt (B)
 
 1998
 2003
@@ -334,33 +329,18 @@ Inkrafttreten
 2001
 1984
 1985
+2011 B
 1995 B
 1997
 1995
 2000
 1999
 2001
+2009
 2006 N
 1982
 1982
 1982
-1986
-1983
-1993
-1990
-1997
-1999
-1979
-1985
-2003 B
-1996
-1995
-1985
-2003 B
-1996
-1992
-1998
-1993
 
 17. August
 17. März
@@ -375,14 +355,59 @@ Inkrafttreten
 13. September
 18. September
 23. April
+29. Dezember
 25. April
 31. Juli
 18. September
 18. Februar
 26. Oktober
 25. September
+1. Mai
 6. Juni
 5. Juni
+5. Juni
+5. Juni
+
+1998
+2004
+2002
+1998
+2005
+1994
+1983
+1991
+1997
+1985
+2001
+1984
+1985
+2011
+1995
+1997
+1995
+2001
+1999
+2001
+2009
+2006
+1983
+1983
+1983
+
+1982
+1982
+1986
+1983
+1993
+1990
+1997
+1999
+1979
+1985
+2003 B
+1996
+1995
+
 5. Juni
 5. Juni
 11. März
@@ -396,37 +421,7 @@ Inkrafttreten
 21. September
 22. Dezember
 17. Mai
-9. Juni
-13. Mai
-17. Februar
-8. Oktober
-9. Juni
-11. Oktober
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-1998
-1004
-2002
-1998
-2005
-1994
-1983
-1991
-1997
-1985
-2001
-1984
-1985
-1995
-1997
-1995
-2001
-1999
-2001
-2006
-1983
 1983
 1983
 1987
@@ -440,56 +435,82 @@ EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 2003
 1996
 1995
-1985
-2003
-1997
-1992
-1998
-1993
+
+AS 1985 724, 1987 774, 1990 1174, 1995 1123, 2004 4985, 2007 1387 und 2012 4499.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.353.12
 
-Zweites Zusatzprotokoll
+Europäisches Auslieferungsübereinkommen. Zweites Zusatzprotokoll
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Spanien
+Südafrika
+Tschechische Republik
+Türkei*
+Ukraine*
+Ungarn
 Vereinigtes Königreich*
 Guernsey*
 Insel Man*
 Zypern
 
+11. März
+12. Februar
+19. November
+10. Juli
+11. März
+13. Juli
 8. März
 25. April
 25. April
 13. April
 
-*
-
 Inkrafttreten
 
+1985
+2003 B
+1996
+1992
+1998
+1993
 1994
 2003
 2003
 1984
 
+9. Juni
+13. Mai
+17. Februar
+8. Oktober
+9. Juni
+11. Oktober
 6. Juni
 25. April
 25. April
 12. Juli
 
+1985
+2003
+1997
+1992
+1998
+1993
 1994
 2003
 2003
 1984
 
-Vorbehalte und Erklärungen siehe hiernach.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz5
@@ -497,7 +518,7 @@ Die Schweiz erklärt, Kapitel II nicht anzunehmen.
 
 5
 
-Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 7l2)
+Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 712)
 
 7
 
