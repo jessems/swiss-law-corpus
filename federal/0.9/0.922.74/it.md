@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2011-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20110111/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20110111-it-pdf-a.pdf"
+version: "2012-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20120809/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20120809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 11 gennaio 2011)
+(Stato 9 agosto 2012)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
@@ -360,16 +360,16 @@ Allegato6
 
 8
 
-La versione riveduta dell’all. alla Conv., modificata nell’estate 1981 ed il
-14 ott. 2002, non è pubblicata nella RS. Il testo originale inglese può essere ottenuto
-all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168, 2003 3831,
-2011 833).
+La versione riveduta dell’all. alla Conv., modificata nell’estate 1981, il
+14 ott. 2002 ed il 14 lug. 2011, non è pubblicata nella RS. Il testo originale inglese può
+essere ottenuto all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168,
+2003 3831, 2011 833 e 2012 4547).
 
 0.922.74
 
 Regolamentazione della caccia alla balena. Conv. internaz.
 
-Campo d’applicazione il 22 settembre 20097
+Campo d’applicazione il 9 agosto 20127
 Stati partecipanti
 
 Ratifica
@@ -391,6 +391,7 @@ Cile* **
 Cina*
 Hong Kong
 Cipro
+Colombia
 Congo (Brazzaville)
 Corea (Sud)
 Costa Rica
@@ -412,9 +413,6 @@ Giappone
 Grecia
 Grenada
 Guatemala
-Guinea
-Guinea-Bissau
-India
 
 21 luglio
 18 maggio
@@ -432,6 +430,7 @@ India
 24 settembre
 3 giugno
 26 febbraio
+22 marzo
 29 maggio
 29 dicembre
 24 luglio
@@ -453,9 +452,6 @@ India
 16 maggio
 7 aprile
 16 maggio
-21 giugno
-29 maggio
-9 marzo
 
 7
 
@@ -477,6 +473,7 @@ Entrata in vigore
 1980 A
 1997
 2007 A
+2011 A
 2008 A
 1978 A
 1981 A
@@ -498,9 +495,6 @@ Entrata in vigore
 2007 A
 1993 A
 2006 A
-2000 A
-2007 A
-1981 A
 
 21 luglio
 18 maggio
@@ -518,6 +512,7 @@ Entrata in vigore
 24 settembre
 1° luglio
 26 febbraio
+22 marzo
 29 maggio
 29 dicembre
 24 luglio
@@ -539,9 +534,6 @@ Entrata in vigore
 16 maggio
 7 aprile
 16 maggio
-21 giugno
-29 maggio
-9 marzo
 
 1982
 1960
@@ -559,6 +551,7 @@ Entrata in vigore
 1980
 1997
 2007
+2011
 2008
 1978
 1981
@@ -580,12 +573,11 @@ Entrata in vigore
 2007
 1993
 2006
-2000
-2007
-1981
 
+RU 1980 1072, 1982 168 1872, 1984 610, 1985 1862, 1989 1573, 1992 940, 2003 3831,
+2009 695 5387 e 2012 4547.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 9
 
@@ -598,6 +590,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guinea
+Guinea-Bissau
+India
 Irlanda
 Islanda*
 Isole Marshall
@@ -620,8 +615,11 @@ Norvegia**
 Nuova Zelanda**
 Oman
 Paesi Bassi**
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Palau
 Panama
 Perù* **
@@ -637,13 +635,10 @@ Salomone, Isole
 San Marino**
 Senegal
 Slovacchia
-Slovenia
-Spagna**
-Stati Uniti
-Sudafrica
-Suriname
-Svezia**
 
+21 giugno
+29 maggio
+9 marzo
 2 gennaio
 10 ottobre
 1° giugno
@@ -666,34 +661,12 @@ Svezia**
 15 giugno
 15 luglio
 14 giugno
-14 giugno
 9 gennaio
-8 maggio
-12 giugno
-18 giugno
-17 aprile
-14 maggio
-17 giugno
-9 aprile
-11 settembre
-24 giugno
-29 giugno
-22 luglio
-10 maggio
-16 aprile
-15 luglio
-22 marzo
-20 settembre
-6 luglio
-18 luglio
-5 maggio
-14 luglio
-15 giugno
+14 giugno
 
-10
-
-Entrata in vigore
-
+2000 A
+2007 A
+1981 A
 1985 A
 2002 A
 2006 A
@@ -716,30 +689,12 @@ Entrata in vigore
 1976 A
 1980 A
 1977 A
-1977 A
 1986
-2002
-2001
-1979
-2009 A
-2002
-1947
-2008 A
-1948
-1992 A
-1981 A
-1981 A
-1993 A
-2002 A
-1982 A
-2005 A
-2006 A
-1979 A
-1947
-1948
-2004 A
-1979 A
+1977 A
 
+21 giugno
+29 maggio
+9 marzo
 2 gennaio
 10 ottobre
 1° giugno
@@ -762,30 +717,12 @@ Entrata in vigore
 15 giugno
 15 luglio
 14 giugno
-14 giugno
 1° gennaio
-8 maggio
-12 giugno
-18 giugno
-17 aprile
-14 maggio
-10 novembre
-9 aprile
-10 novembre
-24 giugno
-29 giugno
-22 luglio
-10 maggio
-16 aprile
-15 luglio
-22 marzo
-20 settembre
-6 luglio
-10 novembre
-10 novembre
-14 luglio
-15 giugno
+14 giugno
 
+2000
+2007
+1981
 1985
 2002
 2006
@@ -808,8 +745,65 @@ Entrata in vigore
 1976
 1980
 1977
-1977
 1986
+1977
+
+14 giugno
+14 giugno
+8 maggio
+12 giugno
+18 giugno
+17 aprile
+14 maggio
+17 giugno
+9 aprile
+11 settembre
+24 giugno
+29 giugno
+22 luglio
+10 maggio
+16 aprile
+15 luglio
+22 marzo
+
+1977 A
+1977 A
+2002
+2001
+1979
+2009 A
+2002
+1947
+2008 A
+1948
+1992 A
+1981 A
+1981 A
+1993 A
+2002 A
+1982 A
+2005 A
+
+14 giugno
+14 giugno
+8 maggio
+12 giugno
+18 giugno
+17 aprile
+14 maggio
+10 novembre
+9 aprile
+10 novembre
+24 giugno
+29 giugno
+22 luglio
+10 maggio
+16 aprile
+15 luglio
+22 marzo
+
+1977
+1977
 2002
 2001
 1979
@@ -825,12 +819,10 @@ Entrata in vigore
 2002
 1982
 2005
-2006
-1979
-1948
-1948
-2004
-1979
+
+10
+
+Entrata in vigore
 
 0.922.74
 
@@ -841,6 +833,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia
+Spagna**
+Stati Uniti
+Sudafrica
+Suriname
+Svezia**
 Svizzera
 Tanzania
 Togo
@@ -848,6 +846,12 @@ Tuvalu
 Ungheria
 Uruguay
 
+20 settembre
+6 luglio
+18 luglio
+5 maggio
+14 luglio
+15 giugno
 29 maggio
 23 giugno
 15 giugno
@@ -860,6 +864,12 @@ Uruguay
 
 Entrata in vigore
 
+2006 A
+1979 A
+1947
+1948
+2004 A
+1979 A
 1980 A
 2008 A
 2005 A
@@ -867,6 +877,12 @@ Entrata in vigore
 2004 A
 2007 A
 
+20 settembre
+6 luglio
+10 novembre
+10 novembre
+14 luglio
+15 giugno
 29 maggio
 23 giugno
 15 giugno
@@ -874,6 +890,12 @@ Entrata in vigore
 1° giugno
 27 settembre
 
+2006
+1979
+1948
+1948
+2004
+1979
 1980
 2008
 2005
