@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.311"
 title: "Weisungen über Turnen und Sport in der Volks- und Mittelschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85139/de"
+version: "2012-08-10"
+source: "https://www.lexfind.ch/tolv/85140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17267"
 format: "pdf"
 ---
@@ -28,11 +28,11 @@ I. Obligatorischer Turn- und Sportunterricht
 
 1. Obligatorische Lektionen
 
-1
 In den Volks- und Mittelschulen sind in der Woche für Knaben und Mädchen
 drei Lektionen Turn- und Sportunterricht durchzuführen.
 2
 Die Lehrpläne der Volks- und Mittelschulen sind dieser Bestimmung anzupassen.
+1
 
 §24
 §35
@@ -41,6 +41,7 @@ Die Lehrpläne der Volks- und Mittelschulen sind dieser Bestimmung anzupassen.
 
 2. Besondere Verhältnisse
 
+1
 Zusätzliche Schulsportangebote können an den Unterricht nach § 1 Abs. 1
 höchstens zur Hälfte angerechnet werden.
 2
@@ -52,7 +53,6 @@ zwei Jahre, auf der Sekundarstufe II auf drei Jahre. In jedem Fall sind mindeste
 Zusätzliche Schulsportangebote können nur angerechnet werden, wenn sie
 vorgängig für alle Schülerinnen und Schüler obligatorisch erklärt worden sind.
 Sie sind in der Stundentafel auszuweisen.
-1
 
 §68
 
@@ -64,7 +64,7 @@ Im Vordergrund stehen dabei folgende Disziplinen: Leichtathletik. Orientierungsl
 1
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 1
 
@@ -73,12 +73,12 @@ SRSZ 1.2.2009
 
 4. Sportwoche, Sportlager
 
-1
 Der Schulrat kann im Rahmen des obligatorischen Schulunterrichtes Sportwochen oder Sportlager anordnen. Die Lehrpersonen und Schüler haben daran
 teilzunehmen.
 2
 Die Schulträger sorgen dafür, dass der Beitrag der Schüler an die Kosten für
 Unterkunft und Verpflegung im Rahmen des üblichen Lebensunterhaltes gehalten werden kann.
+1
 
 §89
 
@@ -117,13 +117,13 @@ III. Organisation des Turn- und Sportunterrichtes
 
 1. Turnabteilung
 
-1
 Die Schulklasse bildet in der Regel eine Turnabteilung. Bis und mit der
 4. Primarklasse können Knaben und Mädchen im Klassenverband gemeinsam
 turnen.
 2
 Ab der 5. Primarklasse ist der Turn- und Sportunterricht nach Möglichkeit
 geschlechtergetrennt durchzuführen.
+1
 
 2
 
@@ -132,11 +132,11 @@ geschlechtergetrennt durchzuführen.
 
 2. Schwimmunterricht
 
-1
 Dort, wo die Möglichkeit besteht, kann der Schwimmunterricht als dritte Turnlektion erteilt werden.
 2
 Für den Schwimmunterricht dürfen nur Lehrpersonen eingesetzt werden, welche im Besitz des Brevets 1 der Schweizerischen Lebensrettungs-Gesellschaft
 sind oder einen Instruktionskurs erfolgreich besucht haben.
+1
 
 § 13
 
@@ -177,7 +177,7 @@ eine Lehrberechtigung erworben haben.
 
 Die Lehrpersonen haben nach den vom Erziehungsrat erlassenen Lehrplänen
 und Lehrmitteln zu unterrichten; vorbehalten bleiben die eidgenössischen Vorschriften.
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 3
 
@@ -204,12 +204,12 @@ Erziehungsrates bereitzustellen.
 
 3. Ausserschulische Benützung
 
-1
 Turn- und Sportanlagen, an deren Erstellung der Kanton Beiträge geleistet hat,
 sind ausserhalb des Schulunterrichts unter Beachtung des vom Schulträger erlassenen Benützungsreglements dem Jugend- und Erwachsenensport und für
 Kurse der Lehrerweiterbildung zur Verfügung zu stellen.
 2
 Vom Kanton durchgeführte Kurse sind unentgeltlich aufzunehmen.
+1
 
 § 23
 
@@ -229,11 +229,6 @@ b) die Leitung von „Jugend und Sport“,
 c) die Begutachtung von Turn- und Sportanlagen;
 d) die Führung der Geschäftsstelle der Sport-Toto-Kommission.
 § 25 20
-
-2. Schulturnkommission
-
-Der Erziehungsrat wählt eine Schulturnkommission von höchstens neun Mitgliedern und legt deren Aufgaben fest. Die Leitung der Kommission obliegt der
-Abteilung Sport.
 § 26 21
 4
 
@@ -243,24 +238,25 @@ VII. Schlussbestimmungen
 
 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-1
-Diese Weisungen treten mit der Veröffentlichung in Kraft.22 Sie werden im
+Diese Weisungen treten mit der Veröffentlichung in Kraft. 22 Sie werden im
 Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
 Mit dem Inkrafttreten dieser Weisungen werden alle ihnen widersprechenden
 frühern Erlasse aufgehoben, insbesondere:
-a) die Verordnung über den Turnunterricht in der Schule, vom 17. Juli 1947;23
-b) die Verfügung über die Prüfung am Ende der Schulpflicht, vom 28. September 1949;24
+a) die Verordnung über den Turnunterricht in der Schule, vom 17. Juli 1947; 23
+b) die Verfügung über die Prüfung am Ende der Schulpflicht, vom 28. September 1949; 24
 c) die Verordnung über Strafbestimmungen für unentschuldigtes Fernbleiben
-von der Turnprüfung am Ende der Schulpflicht, vom 25. Mai 1944;25
+von der Turnprüfung am Ende der Schulpflicht, vom 25. Mai 1944; 25
 d) die Verordnung über den obligatorischen Turnunterricht für die Mädchen,
-vom 28. September 1949;26
+vom 28. September 1949; 26
 e) der Erziehungsratsbeschluss vom 28. September 1949 über die Ausbildung
-der Lehrkräfte im Schulturnen;27
-f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961.28
+der Lehrkräfte im Schulturnen; 27
+f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961. 28
 1
 
-GS 16-685 mit Änderung vom 2. Juli 2008 (GS 22-25).
+1
+
+GS 16-685 mit Änderungen vom 2. Juli 2008 (GS 22-25) und vom 4. Juli 2012 (GS 23-49).
 SRSZ 611.210.
 3
 SRSZ 623.110.
@@ -297,12 +293,12 @@ Fassung vom 2. Juli 2008.
 19
 Fassung vom 2. Juli 2008.
 20
-Fassung vom 2. Juli 2008.
+Aufgehoben am 4. Juli 2012.
 21
 Aufgehoben am 2. Juli 2008.
 22
-28. November 1975; Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1508) in
-Kraft getreten.
+28. November 1975; Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1508) und
+vom 4. Juli 2012 am 10. August 2012 (Abl 2012 1908) in Kraft getreten.
 23
 GS 12-679, 14-500.
 24
@@ -317,6 +313,6 @@ GS 13-129.
 GS 14-501.
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 5
