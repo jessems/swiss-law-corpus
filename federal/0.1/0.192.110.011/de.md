@@ -4,8 +4,8 @@ sr: "0.192.110.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/484"
 title: "Fakultativprotokoll vom 8. Dezember 2005 zum Übereinkommen über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal"
 lang: "de"
-version: "2010-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20100819/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20100819-de-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20120810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20120810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 9. November 2007
 In Kraft getreten für die Schweiz am 19. August 2010
 
-(Stand am 19. August 2010)
+(Stand am 10. August 2012)
 
 Die Vertragsstaaten dieses Protokolls,
 eingedenk des am 9. Dezember 19943 in New York beschlossenen Übereinkommens
@@ -32,9 +32,8 @@ Friedenskonsolidierung sowie zum Zweck der Leistung humanitärer Nothilfe durchg
 Personal mit besonderen Risiken verbunden sind, es erfordern, den Umfang des nach
 dem Übereinkommen vorgesehenen rechtlichen Schutzes für dieses Personal auszuweiten,
 überzeugt von der Notwendigkeit, über wirksame Regelungen zu verfügen, um
-sicherzustellen, dass die Urheber von Angriffen gegen Personal der Vereinten
-Nationen und beigeordnetes Personal, das an Einsätzen der Vereinten Nationen
-beteiligt ist, vor Gericht gebracht werden,
+sicherzustellen, dass die Urheber von Angriffen gegen Personal der Vereinten Nationen und beigeordnetes Personal, das an Einsätzen der Vereinten Nationen beteiligt
+ist, vor Gericht gebracht werden,
 sind wie folgt übereingekommen:
 Art. I
 
@@ -93,9 +92,9 @@ des Übereinkommens
 
 Die Verpflichtung eines Vertragsstaats dieses Protokolls in Bezug auf die Anwendung des Artikels 8 des Übereinkommens auf die Einsätze der Vereinten Nationen
 im Sinne des Artikels II dieses Protokolls berührt nicht sein Recht, Massnahmen in
-Ausübung seiner innerstaatlichen Gerichtsbarkeit über Personal der Vereinten
-Nationen und beigeordnetes Personal zu ergreifen, die gegen die Gesetze und sonstigen Vorschriften dieses Staates verstossen, sofern diese Massnahmen nicht gegen
-andere völkerrechtliche Verpflichtungen des Vertragsstaats verstossen.
+Ausübung seiner innerstaatlichen Gerichtsbarkeit über Personal der Vereinten Nationen und beigeordnetes Personal zu ergreifen, die gegen die Gesetze und sonstigen
+Vorschriften dieses Staates verstossen, sofern diese Massnahmen nicht gegen andere
+völkerrechtliche Verpflichtungen des Vertragsstaats verstossen.
 Art. IV
 
 Unterzeichnung
@@ -158,7 +157,7 @@ Geschehen zu New York am 8. Dezember 2005.
 
 Internationale Organisationen
 
-Geltungsbereich am 23. Juli 20105
+Geltungsbereich am 10. August 20125
 Vertragsstaaten
 
 Ratifikation
@@ -169,7 +168,9 @@ Inkrafttreten
 Aserbaidschan
 Bosnien und Herzegowina
 Botsuana
+Dänemark
 Deutschland
+Dominikanische Republik
 Frankreich
 Guatemala
 Jamaika
@@ -177,11 +178,14 @@ Kenia
 Liechtenstein
 Mali
 Monaco
+Neuseeland
 Niederlandea
 Norwegen
 Österreich
+Polen
 Schweden
 Schweiz
+Singapur
 Slowakei
 Slowenien
 Spanien
@@ -195,7 +199,11 @@ Vereinigtes Königreich
 2009 B
 13. Juni
 2007 B
+20. April
+2011 B
 17. Dezember 2007
+16. März
+2012 B
 8. August
 2008 B
 11. November 2008 B
@@ -208,14 +216,18 @@ Vereinigtes Königreich
 5. November 2009
 19. April
 2007 B
+20. September 2011
 12. September 2007
 24. Februar
 2006
 1. Oktober
 2007
+1. November 2010
 30. August
 2006
 9. November 2007
+25. April
+2011 B
 7. Mai
 2007
 20. April
@@ -228,49 +240,57 @@ Vereinigtes Königreich
 2010 B
 
 19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-19. August
-
 2010
+19. August
 2010
+19. August
 2010
+20. Mai
+2011
+19. August
 2010
+15. April
+2012
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
+20. Oktober
+2011
+19. August
 2010
+19. August
 2010
+19. August
 2010
+1. Dezember 2010
+19. August
 2010
+19. August
 2010
+25. Mai
+2011
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
+19. August
 2010
 
 a
@@ -279,7 +299,7 @@ Für das Königreich in Europa.
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2010 3449 und 2012 4493. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 4
