@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TI"
 number: "843.300"
-title: "Legge d'applicazione della Legge federale concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali (LDist.) e della Legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN)"
+title: "Legge d’applicazione della Legge federale concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali (LDist.) e della Legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN)"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/128050/it"
+version: "2012-08-10"
+source: "https://www.lexfind.ch/tolv/128060/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22838"
 format: "pdf"
 ---
 
 10.1.1.5
 Legge
-d'applicazione della Legge federale concernente condizioni
+d’applicazione della Legge federale concernente condizioni
 lavorative e salariali minime per lavoratori distaccati in Svizzera
 e misure collaterali (LDist.) e della Legge federale concernente
 i provvedimenti in materia di lotta contro il lavoro nero (LLN)
-(dell'11 marzo 2008)
+(dell’11 marzo 2008)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
@@ -23,16 +23,16 @@ DELLA REPUBBLICA E CANTONE TICINO
 -
 
 viste la Legge federale concernente condizioni lavorative e salariali minime per lavoratori
-distaccati in Svizzera e misure collaterali (LDist.) dell'8 ottobre 1999 e la Legge federale
-concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN) del 17 giugno
-2005, nonché le relative ordinanze, decreti, convenzioni e l'accordo bilaterale tra la
-Svizzera e l'Unione europea sulla libera circolazione delle persone (ALCP);
+distaccati in Svizzera e misure collaterali (LDist.) dell’8 ottobre 1999 e la Legge federale
+concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN) del 17 giugno 2005,
+nonché le relative ordinanze, decreti, convenzioni e l’accordo bilaterale tra la Svizzera e
+l’Unione europea sulla libera circolazione delle persone (ALCP);
 visto il messaggio 23 ottobre 2007 n. 5982 del Consiglio di Stato;
 visto il rapporto 20 febbraio 2008 n. 5982R della Commissione della legislazione,
-d e c r e t a :
+decreta:
 
 Scopo
-1La presente Legge disciplina l'applicazione della legislazione federale in materia di
+1La presente Legge disciplina l’applicazione della legislazione federale in materia di
 Art. 1
 lavoratori distaccati (LDist.) e di lavoro nero (LLN).
 2Essa ha in particolare lo scopo di:
@@ -42,87 +42,99 @@ c) coordinare le diverse attività degli organi di controllo nel settore del mer
 Autorità competenti
 a) Consiglio di Stato
 Art. 2
-Il Consiglio di Stato designa le autorità competenti per l'applicazione delle
-disposizioni federali in materia di lavoratori distaccati e di lavoro nero ed emana le necessarie
-disposizioni esecutive, in particolare:
+Il Consiglio di Stato designa le autorità competenti per l’applicazione delle disposizioni
+federali in materia di lavoratori distaccati e di lavoro nero ed emana le necessarie disposizioni
+esecutive, in particolare:
 a) istituisce una Commissione tripartita cantonale;
-b) designa l'autorità competente per decidere in merito alle contestazioni di cui all'art. 360b
-cpv. 5 CO;
+b) designa l’autorità competente per decidere in merito alle contestazioni di cui all’art. 360b cpv.
+5 CO;
 c) fissa e aggiorna periodicamente gli obiettivi delle autorità esecutive;
-d) stipula gli accordi di prestazione con l'autorità federale.
+d) stipula gli accordi di prestazione con l’autorità federale.
 b) altre autorità
-1Sono incaricati dell'esecuzione della presente Legge:
+1Sono incaricati dell’esecuzione della presente Legge:
 Art. 3
 a) la Commissione tripartita cantonale;
 b) il segretariato di coordinamento;
-c) l'organo cantonale di controllo;
+c) l’organo cantonale di controllo;
 d) le unità amministrative designate dal Consiglio di Stato;
 e) gli organi paritetici.
 2La delega delle competenze esecutive avviene tramite regolamento.
 Commissione tripartita
 1La Commissione tripartita cantonale (in seguito Commissione) è composta da un
 Art. 4
-numero uguale di rappresentanti dei datori di lavoro e dei lavoratori, nonché di rappresentanti
-dello Stato.
-2La Commissione assolve i compiti ad essa aﬃdati dalla legislazione federale in materia di
-libera circolazione delle persone ed esercita la sorveglianza in materia di lotta contro il lavoro
-nero.
+numero uguale di rappresentanti dei datori di lavoro e dei lavoratori, nonché di rappresentanti dello
+Stato.
+2La Commissione assolve i compiti ad essa affidati dalla legislazione federale in materia di libera
+circolazione delle persone ed esercita la sorveglianza in materia di lotta contro il lavoro nero.
 Essa in particolare, in conformità con le linee direttive del Consiglio di Stato:
 a) fissa annualmente gli obiettivi e le priorità in materia di controlli;
-b) assicura un'adeguata informazione e sensibilizzazione del pubblico;
+b) assicura un’adeguata informazione e sensibilizzazione del pubblico;
 c) organizza e coordina le attività di osservazione del mercato del lavoro;
-d) riferisce periodicamente al Consiglio di Stato e all'Autorità federale sulla propria attività.
+d) riferisce periodicamente al Consiglio di Stato e all’Autorità federale sulla propria attività.
+
+1
+
 3La Commissione è dotata di un segretariato permanente (segretariato di coordinamento).
 
 Segretariato di coordinamento
 1Il segretariato di coordinamento (in seguito segretariato) assiste la Commissione
 Art. 5
-nell'esecuzione dei propri compiti, in particolare:
+nell’esecuzione dei propri compiti, in particolare:
 a) assicura la corretta gestione dei dati concernenti le attività di controllo, segnatamente la
-raccolta, la conservazione, l'utilizzazione, la modiﬁcazione, la comunicazione,
-l'archiviazione o la distruzione di dati;
+raccolta, la conservazione, l’utilizzazione, la modificazione, la comunicazione, l’archiviazione
+o la distruzione di dati;
 b) coordina le attività dei diversi organi esecutivi.
-2Il segretariato è designato dal Consiglio di Stato e riferisce periodicamente a quest'ultimo.
+2Il segretariato è designato dal Consiglio di Stato e riferisce periodicamente a quest’ultimo.
 Organo cantonale di controllo
-1L'organo cantonale di controllo esegue i controlli in materia di lavoratori distaccati
+1L’organo cantonale di controllo esegue i controlli in materia di lavoratori distaccati e di
 Art. 6
-e di lotta contro il lavoro nero sul territorio cantonale.
-2Assicura l'accertamento dei fatti e tratta i dati raccolti secondo le indicazioni del segretariato.
+lotta contro il lavoro nero sul territorio cantonale.
+2Assicura l’accertamento dei fatti e tratta i dati raccolti secondo le indicazioni del segretariato.
 Organi paritetici
-1Gli organi paritetici sono competenti per l'esecuzione dei compiti che sono loro
+1Gli organi paritetici sono competenti per l’esecuzione dei compiti che sono loro
 Art. 7
 espressamente attribuiti dalla legislazione federale.
-2Il Consiglio di Stato stabilisce le modalità di collaborazione tra il segretariato e gli organi
-paritetici, nonché il finanziamento delle spese d'esecuzione.
+2Il Consiglio di Stato stabilisce le modalità di collaborazione tra il segretariato e gli organi paritetici,
+nonché il finanziamento delle spese d’esecuzione.
 Sanzioni:
 a) autorità competenti
-1L'autorità amministrativa è competente per l'adozione delle sanzioni di carattere
+1L’autorità amministrativa è competente per l’adozione delle sanzioni di carattere
 Art. 8
 amministrativo.
-2In materia di contravvenzioni l'autorità amministrativa è competente per il perseguimento
-delle infrazioni sino a un valore massimo della multa di fr. 40'000.--.
+2In materia di contravvenzioni l’autorità amministrativa è competente per il perseguimento delle
+infrazioni sino a un valore massimo della multa di fr. 40’000.–; è applicabile la legge del 20 aprile
+1
+2010 di procedura per le contravvenzioni.
 3Il regolamento definisce le modalità di pubblicazione delle sanzioni cresciute in giudicato.
 4Negli altri casi il perseguimento spetta al Ministero pubblico.
 b) rimedi di diritto
-1Contro le sanzioni amministrative è dato ricorso al Consiglio di Stato, le cui
+1Contro le sanzioni amministrative è dato ricorso al Consiglio di Stato, le cui decisioni
 Art. 9
-decisioni sono impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la
-legge di procedura per le cause amministrative.
-2Contro le decisioni di multa è dato ricorso alla pretura penale; è applicabile la legge di
-procedura per le contravvenzioni.
+sono impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge di procedura
+per le cause amministrative.
+2…2
 Finanziamento
 Art. 10
-Il Consiglio di Stato determina, per quanto non stabilito dalla legislazione federale,
-il finanziamento delle spese d'esecuzione tramite regolamento, segnatamente:
+Il Consiglio di Stato determina, per quanto non stabilito dalla legislazione federale, il
+finanziamento delle spese d’esecuzione tramite regolamento, segnatamente:
 i costi di funzionamento della commissione;
 le indennità degli organi paritetici;
 gli emolumenti a carico delle persone controllate.
 Entrata in vigore
-1Decorsi i termini per l'esercizio del diritto di referendum la presente legge,
+1Decorsi i termini per l’esercizio del diritto di referendum la presente legge, unitamente
 Art. 11
-unitamente al suo allegato di modiﬁca di altre leggi, è pubblicata nel Bollettino uﬃciale delle
-leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data della sua entrata in vigore.[1]
+al suo allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale delle leggi e degli atti
+esecutivi.
+2Il Consiglio di Stato fissa la data della sua entrata in vigore. 3
+
 Pubblicato nel BU 2008, 557.
 
-[1] Entrata in vigore: 1° ottobre 2008 - BU 2008, 557.
+1
+
+Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
+Cpv. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
+3
+Entrata in vigore: 1° ottobre 2008 - BU 2008, 557.
+2
+
+2
