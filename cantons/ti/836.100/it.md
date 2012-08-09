@@ -3,14 +3,11 @@ jurisdiction: "TI"
 number: "836.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi"
 lang: "it"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/99795/it"
+version: "2012-08-10"
+source: "https://www.lexfind.ch/tolv/99804/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19504"
 format: "pdf"
 ---
-
-6.2.1.2: L cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati
-pericolosi (LaLPChim) - 21 gennaio 2008
 
 6.2.1.2
 Legge
@@ -21,121 +18,107 @@ IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
 
-richiamata la legge federale sulla protezione contro le sostanze e i preparati pericolosi (Legge sui
-prodotti chimici, LPChim) del 15 dicembre 2000,
+richiamata la legge federale sulla protezione contro le sostanze e i preparati pericolosi (Legge
+sui prodotti chimici, LPChim) del 15 dicembre 2000,
 visto il messaggio 20 marzo 2007 n. 5905 del Consiglio di Stato;
-d e c r e t a :
+decreta:
 
 Scopo
 Art. 1
-La presente legge disciplina l’applicazione della legge federale sulla protezione contro le
-sostanze e i preparati pericolosi (Legge sui prodotti chimici, LPChim) e delle relative ordinanze federali di
-esecuzione.
+La presente legge disciplina l’applicazione della legge federale sulla protezione contro
+le sostanze e i preparati pericolosi (Legge sui prodotti chimici, LPChim) e delle relative ordinanze
+federali di esecuzione.
 Competenza
-1
+1L’applicazione della legislazione federale sui prodotti chimici e delle relative
 Art. 2
-L’applicazione della legislazione federale sui prodotti chimici e delle relative disposizioni
-cantonali compete al Consiglio di Stato.
-2
-Esso adotta il relativo regolamento di applicazione, stabilendo le autorità incaricate dell’esecuzione,
-l’organizzazione e le procedure applicabili.
-3
-Il Consiglio di Stato è in particolare autorizzato a delegare le proprie competenze alle unità amministrative
-subordinate.
+disposizioni cantonali compete al Consiglio di Stato.
+2Esso adotta il relativo regolamento di applicazione, stabilendo le autorità incaricate
+dell’esecuzione, l’organizzazione e le procedure applicabili.
+3Il Consiglio di Stato è in particolare autorizzato a delegare le proprie competenze alle unità
+amministrative subordinate.
 Delega
-1
+1Il Consiglio di Stato può delegare ai Comuni ed ad altri enti pubblici o a privati, con il
 Art. 3
-Il Consiglio di Stato può delegare ai Comuni ed ad altri enti pubblici o a privati, con il loro
-consenso, compiti di esecuzione, controllo, sorveglianza e formazione.
-2
-Esso può condizionare queste deleghe a requisiti minimi di formazione.
-3
-Le deleghe ai privati sono aﬃdate a persone ﬁsiche o giuridiche che garantiscono indipendenza e qualità
-sulla base di contratti di prestazione limitati nel tempo e sottoposti di regola a pubblico concorso.
+loro consenso, compiti di esecuzione, controllo, sorveglianza e formazione.
+2Esso può condizionare queste deleghe a requisiti minimi di formazione.
+3Le deleghe ai privati sono affidate a persone fisiche o giuridiche che garantiscono indipendenza e
+qualità sulla base di contratti di prestazione limitati nel tempo e sottoposti di regola a pubblico
+concorso.
 Informazione, sensibilizzazione e consulenza
-1
+1Il Consiglio di Stato assicura la necessaria informazione sui pericoli connessi con
 Art. 4
-Il Consiglio di Stato assicura la necessaria informazione sui pericoli connessi con l’utilizzazione
-di sostanze e preparati.
-2
-Esso collabora a tal fine con i Comuni, gli altri enti pubblici e le organizzazioni interessate.
+l’utilizzazione di sostanze e preparati.
+2Esso collabora a tal fine con i Comuni, gli altri enti pubblici e le organizzazioni interessate.
 Formazione e aggiornamento professionale
-1
+1Il Consiglio di Stato promuove la formazione e l’aggiornamento professionale nel
 Art. 5
-Il Consiglio di Stato promuove la formazione e l’aggiornamento professionale nel campo della
-protezione contro le sostanze e i preparati pericolosi, in particolare dei funzionari e degli impiegati degli enti
-pubblici attivi nel settore.
-2
-Il Consiglio di Stato organizza la formazione e l’aggiornamento professionale ad esso delegato dal
-Dipartimento federale degli interni (art. 12 ORRPChim).
+campo della protezione contro le sostanze e i preparati pericolosi, in particolare dei funzionari e
+degli impiegati degli enti pubblici attivi nel settore.
+2Il Consiglio di Stato organizza la formazione e l’aggiornamento professionale ad esso delegato
+dal Dipartimento federale degli interni (art. 12 ORRPChim).
 Tasse
-1
+1Le autorità competenti percepiscono delle tasse per l’esame di domande, la
 Art. 6
-Le autorità competenti percepiscono delle tasse per l’esame di domande, la concessione di
-autorizzazioni e permessi, l’esecuzione di controlli e di altre prestazioni speciﬁche connesse con
-l’applicazione della legislazione federale e delle relative disposizioni cantonali come pure per la
-partecipazione ai corsi da esse proposti.
-2
-Le spese per l’esecuzione di perizie, analisi, misurazioni, pubblicazioni e altre prestazioni di questo genere
-sono poste a carico di chi le ha rese necessarie.
-3
-Il regolamento stabilisce i criteri e le condizioni per il prelievo delle tasse, ritenuto un massimo di fr.
-20’000.-- per singola tassa.
+concessione di autorizzazioni e permessi, l’esecuzione di controlli e di altre prestazioni specifiche
+connesse con l’applicazione della legislazione federale e delle relative disposizioni cantonali come
+pure per la partecipazione ai corsi da esse proposti.
+2Le spese per l’esecuzione di perizie, analisi, misurazioni, pubblicazioni e altre prestazioni di
+questo genere sono poste a carico di chi le ha rese necessarie.
+3Il regolamento stabilisce i criteri e le condizioni per il prelievo delle tasse, ritenuto un massimo di
+fr. 20’000.-- per singola tassa.
 Ricorsi
 Art. 7
+Nella misura in cui il regolamento non disciplina a sua volta la procedura applicabile,
+contro le decisioni di autorità amministrative cantonali è dato ricorso al Consiglio di Stato.
 
-Nella misura in cui il regolamento non disciplina a sua volta la procedura applicabile, contro le
+1
 
-decisioni di autorità amministrative cantonali è dato ricorso al Consiglio di Stato.
 Le decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo.
 È applicabile la legge di procedura per le cause amministrative del 19 aprile 1966.
 Esecuzione coattiva e sostitutiva
-1
+1Ogni autorità competente ad ordinare provvedimenti può imporne coattivamente
 Art. 8
-Ogni autorità competente ad ordinare provvedimenti può imporne coattivamente l’esecuzione
-entro un congruo termine, con la comminatoria delle sanzioni penali previste dall’art. 292 CPS e
-dell’esecuzione sostitutiva a spese dell’obbligato.
-2
-A garanzia del recupero delle spese, all’autorità spetta una ipoteca legale a carico del fondo sul quale
-l’intervento sostitutivo è stato eseguito.
-L’ipoteca legale è prevalente ad ogni altro pegno immobiliare e sussiste senza necessità di iscrizione nel
-registro fondiario. Non appena le spese sono state accertate, l’autorità provvede comunque sollecitamente
-ad iscriverla.
-L’autorità competente può esigere, anche preventivamente, la prestazione di altre adeguate garanzie.
-3
-Se la competenza ad ordinare i provvedimenti è attribuita ad altri enti pubblici o ad organismi privati nel
-Cantone, e questi non adottano le decisioni loro incombenti o non sono in grado di provvedere direttamente
-all’esecuzione sostitutiva, l’autorità cantonale può sostituirsi a loro.
-4
-Resta riservata l’esecuzione sostitutiva anticipata da parte dell’autorità competente ad ordinare i
+l’esecuzione entro un congruo termine, con la comminatoria delle sanzioni penali previste dall’art.
+292 CPS e dell’esecuzione sostitutiva a spese dell’obbligato.
+2A garanzia del recupero delle spese, all’autorità spetta un’ipoteca legale a carico del fondo sul
+quale l’intervento sostitutivo è stato eseguito.
+L’ipoteca legale è di rango prevalente a ogni altro pegno immobiliare e non richiede per la sua
+validità l’iscrizione nel registro fondiario.
+L’autorità competente può esigere, anche preventivamente, la prestazione di altre adeguate
+1
+garanzie.
+3Se la competenza ad ordinare i provvedimenti è attribuita ad altri enti pubblici o ad organismi
+privati nel Cantone, e questi non adottano le decisioni loro incombenti o non sono in grado di
+provvedere direttamente all’esecuzione sostitutiva, l’autorità cantonale può sostituirsi a loro.
+4Resta riservata l’esecuzione sostitutiva anticipata da parte dell’autorità competente ad ordinare i
 provvedimenti, nel caso in cui si renda necessaria l’esecuzione di misure d’urgenza.
-5
-I ricorsi contro le decisioni che dispongono l’esecuzione sostitutiva anticipata non hanno eﬀetto
+5I ricorsi contro le decisioni che dispongono l’esecuzione sostitutiva anticipata non hanno effetto
 sospensivo, salvo decisione contraria del Presidente dell’autorità di ricorso.
 Procedura penale
-1
+1I delitti puniti dalla legge federale (art. 49 LPChim) sono perseguiti dall’autorità
 Art. 9
-I delitti puniti dalla legge federale (art. 49 LPChim) sono perseguiti dall’autorità giudiziaria.
+giudiziaria.
+2Le contravvenzioni punite dalla legge federale (art. 50 LPChim) sono perseguite dal Dipartimento,
 2
-Le contravvenzioni punite dalla legge federale (art. 50 LPChim) sono perseguite dal Dipartimento, giusta la
-legge di procedura per le contravvenzioni del 19 dicembre 1994 (LPContr.).
+giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.
 Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione
 Art. 10
-
-1
-
-Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione della
-[1]
-Confederazione , la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino uﬃciale delle
-leggi e degli atti esecutivi.
-[2]
-2
-Il Consiglio di Stato ne fissa la data d’entrata in vigore.
+3
+della Confederazione , la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino
+ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore. 4
 
 Pubblicato nel BU 2008, 333.
 
-[1]
-[2]
+1
 
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 473.
+Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
+3
 Non soggetta ad approvazione federale - BU 2008, 333.
+4
 Entrata in vigore: 1° luglio 2008 - BU 2008, 333.
+2
+
+2
