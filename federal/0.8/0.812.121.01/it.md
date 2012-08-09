@@ -4,8 +4,8 @@ sr: "0.812.121.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941"
 title: "Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961"
 lang: "it"
-version: "2008-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20081028/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20081028-it-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20120810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20120810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 21 marzo 19952
 Strumento d’adesione depositati dalla Svizzera il 22 aprile 1996
 Entrato in vigore per la Svizzera il 22 maggio 1996
 
-(Stato 28 ottobre 2008)
+(Stato 10 agosto 2012)
 
 Preambolo
 Le Parti al presente Protocollo,
@@ -658,7 +658,7 @@ Fatto a Ginevra, il venticinque marzo millenovecentosettantadue, in un unico ori
 
 Prot. di emendamenti della Conv. unica sugli stupefacenti
 
-Campo d'applicazione il 28 ottobre 20085
+Campo d'applicazione il 10 agosto 20125
 Stati partecipanti
 
 Ratifica
@@ -704,7 +704,6 @@ Egitto
 Eritrea
 Etiopia
 Figi
-Filippine
 
 26 febbraio
 26 ottobre
@@ -807,7 +806,6 @@ Filippine
 30 gennaio
 11 ottobre
 21 novembre
-7 giugno
 
 1999
 1973
@@ -826,7 +824,6 @@ Filippine
 2002 A
 1994 A
 1973 A
-1974
 
 20 dicembre
 8 agosto
@@ -844,7 +841,6 @@ Filippine
 8 agosto
 1° marzo
 10 novembre
-8 agosto
 8 agosto
 
 1999
@@ -864,14 +860,14 @@ Filippine
 2002
 1994
 1975
-1975
 
 5
 
 Entrata in vigore
 
+RU 1996 1941, 2004 3413, 2009 211 e 2012 4543.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
@@ -886,9 +882,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Filippine
 Finlandia
 Francia*
-Dipartimenti e territori d'oltra
+Dipartimenti e territori d'oltre
 mare
 Germania
 Giamaica
@@ -903,7 +900,7 @@ Honduras
 India*
 Indonesia
 Iran
-Iraq*
+Iraq
 Irlanda
 Islanda
 Israele* **
@@ -911,6 +908,7 @@ Italia
 Kazakstan
 Kenya
 Kuwait*
+Laos
 Lesotho
 Lettonia
 Libano
@@ -928,18 +926,20 @@ Messico*
 Moldova
 Monaco
 Mongolia
-Montenegro*
-Myanmar*
 
+7 giugno
 12 gennaio
 4 settembre
 
+1974
 1973
 1975
 
 8 agosto
+8 agosto
 4 ottobre
 
+1975
 1975
 1975
 
@@ -965,6 +965,7 @@ Myanmar*
 29 aprile
 9 febbraio
 7 novembre
+16 marzo
 4 novembre
 16 luglio
 5 marzo
@@ -982,8 +983,6 @@ Myanmar*
 15 febbraio
 30 dicembre
 6 maggio
-23 ottobre
-22 agosto
 
 1975
 1975
@@ -1007,6 +1006,7 @@ Myanmar*
 1997 A
 1973 A
 1973 A
+2009 A
 1974 A
 1993 A
 1997
@@ -1024,8 +1024,6 @@ Myanmar*
 1995 A
 1975
 1991 A
-2006 S
-2003
 
 4 ottobre
 8 agosto
@@ -1049,6 +1047,7 @@ Myanmar*
 29 maggio
 8 agosto
 8 agosto
+15 aprile
 8 agosto
 15 agosto
 4 aprile
@@ -1066,8 +1065,6 @@ Myanmar*
 17 marzo
 29 gennaio
 5 giugno
-3 giugno
-21 settembre
 
 1975
 1975
@@ -1091,6 +1088,7 @@ Myanmar*
 1997
 1975
 1975
+2009
 1975
 1993
 1997
@@ -1108,8 +1106,6 @@ Myanmar*
 1995
 1976
 1991
-2006
-2003
 
 14
 
@@ -1126,92 +1122,67 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Nicaragua
-15 febbraio
-Niger
-28 dicembre
-Norvegia
-12 novembre
-Nuova Zelanda*
-7 giugno
-Niue
-7 giugno
-Tokelau
-7 giugno
-Paesi Bassi*
-29 maggio
-Antille olandesi
-29 maggio
-Aruba
-29 maggio
-Pakistan
-2 luglio
-Panama*
-19 ottobre
-Papua Nuova Guinea
-28 ottobre
-Paraguay
-20 giugno
-Perù*
-12 settembre
-Polonia
-9 giugno
-Portogallo*
-20 aprile
-Regno Unito*
-20 giugno
-Anguilla
-20 giugno
-Bermuda
-20 giugno
-Gibilterra
-20 giugno
-Guernesey
-20 giugno
-Isola di Man
-20 giugno
-Isole Caimane
-20 giugno
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)
-20 giugno
-Isole Turche e Caicos
-20 giugno
-Isole Vergini britanniche
-20 giugno
-Jersey
-20 giugno
-Montserrat
-20 giugno
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-20 giugno
-Romania*
-14 gennaio
-Russia
-3 giugno
-Saint Kitts e Nevis
-9 maggio
-Saint Vincent e Grenadine
-3 dicembre
-San Marino
-10 ottobre
-Santa Sede
-7 gennaio
-Seicelle
-27 febbraio
-Senegal
-25 marzo
-Serbia*
-12 narzo
-Singapore
-9 luglio
-Siria
-1° febbraio
-Slovacchia
-28 maggio
-
 Entrata in vigore
 
+Montenegro*
+Myanmar*
+Nicaragua
+Niger
+Norvegia
+Nuova Zelanda*
+Niue
+Tokelau
+Paesi Bassi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Panama*
+Papua Nuova Guinea
+Paraguay
+Perù*
+Polonia
+Portogallo
+Regno Unito
+Anguilla
+Bermuda
+Gibilterra
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)
+Romania*
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+San Marino
+Santa Sede
+Seicelle
+
+23 ottobre
+22 agosto
+15 febbraio
+28 dicembre
+12 novembre
+7 giugno
+7 giugno
+7 giugno
+29 maggio
+29 maggio
+29 maggio
+
+2006 S
+2003
 2005
 1973
 1973
@@ -1219,6 +1190,50 @@ Entrata in vigore
 1990
 1990
 1987 A
+1987 A
+1987 A
+
+3 giugno
+21 settembre
+17 marzo
+8 agosto
+8 agosto
+7 luglio
+7 luglio
+7 luglio
+28 giugno
+28 giugno
+28 giugno
+
+2006
+2003
+2005
+1975
+1975
+1990
+1990
+1990
+1987
+1987
+1987
+
+29 maggio
+29 maggio
+2 luglio
+19 ottobre
+28 ottobre
+20 giugno
+12 settembre
+9 giugno
+20 aprile
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+
 1987 A
 1987 A
 1999
@@ -1236,13 +1251,6 @@ Entrata in vigore
 1978
 1978
 
-17 marzo
-8 agosto
-8 agosto
-7 luglio
-7 luglio
-7 luglio
-28 giugno
 28 giugno
 28 giugno
 1° agosto
@@ -1260,13 +1268,6 @@ Entrata in vigore
 20 luglio
 20 luglio
 
-2005
-1975
-1975
-1990
-1990
-1990
-1987
 1987
 1987
 1999
@@ -1284,6 +1285,12 @@ Entrata in vigore
 1978
 1978
 
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+
 1978
 1978
 1978
@@ -1301,6 +1308,15 @@ Entrata in vigore
 1978
 1978
 1978
+
+20 giugno
+14 gennaio
+3 giugno
+9 maggio
+3 dicembre
+10 ottobre
+7 gennaio
+27 febbraio
 
 1978
 1974 A
@@ -1310,11 +1326,6 @@ Entrata in vigore
 2000 A
 1976
 1992 A
-1974
-2001 S
-1975 A
-1974 A
-1993 S
 
 20 luglio
 8 agosto
@@ -1324,11 +1335,6 @@ Entrata in vigore
 9 novembre
 6 febbraio
 28 marzo
-8 agosto
-27 aprile
-8 agosto
-8 agosto
-1° gennaio
 
 1978
 1975
@@ -1338,11 +1344,6 @@ Entrata in vigore
 2000
 1976
 1992
-1975
-1992
-1975
-1975
-1993
 15
 
 0.812.121.01
@@ -1358,6 +1359,11 @@ successione (S)
 
 Entrata in vigore
 
+Senegal
+Serbia*
+Singapore
+Siria
+Slovacchia
 Spagna
 Sri Lanka
 Stati Uniti
@@ -1379,6 +1385,15 @@ Uruguay
 Venezuela
 Zambia
 
+25 marzo
+1974
+12 narzo
+2001 S
+9 luglio
+1975 A
+1° febbraio 1974 A
+28 maggio
+1993 S
 4 gennaio
 1977
 29 giugno
@@ -1412,6 +1427,11 @@ Zambia
 13 maggio
 1998 A
 
+8 agosto
+27 aprile
+8 agosto
+8 agosto
+1° gennaio
 3 febbraio
 29 luglio
 8 agosto
@@ -1437,6 +1457,11 @@ Zambia
 
 16
 
+1975
+1992
+1975
+1975
+1993
 1977
 1981
 1975
