@@ -4,8 +4,8 @@ sr: "0.211.221.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232"
 title: "Convention européenne du 15 octobre 1975 sur le statut juridique des enfants nés hors mariage"
 lang: "fr"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20060620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20060620-fr-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20120810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20120810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,16 @@ Approuvée par l’Assemblée fédérale le 8 mars 19781
 Instrument de ratification déposé par la Suisse le 10 mai 1978
 Entrée en vigueur pour la Suisse le 11 août 1978
 
-(Etat le 8 août 2006)
+(Etat le 10 août 2012)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres, notamment en favorisant l’adoption de règles communes dans le
 domaine juridique;
 Constatant que dans un grand nombre d’Etats membres, des efforts ont été accomplis ou sont entrepris pour améliorer le statut juridique des enfants nés hors mariage
-en réduisant les différences entre le statut juridique de ces enfants et celui des enfants nés dans le mariage, ces différences défavorisant les premiers sur le plan juridique et social;
+en réduisant les différences entre le statut juridique de ces enfants et celui des
+enfants nés dans le mariage, ces différences défavorisant les premiers sur le plan
+juridique et social;
 Considérant que dans ce domaine, de larges disparités existent encore dans les droits
 des Etats membres;
 Convaincus que la condition des enfants nés hors mariage doit être améliorée et que
@@ -85,7 +87,7 @@ le statut juridique d’un enfant né dans le mariage.
 
 2
 
-Statut juridique des enfants nés hors mariage – Convention européenne
+Statut juridique des enfants nés hors mariage. Conv. européenne
 
 0.211.221.131
 
@@ -116,18 +118,20 @@ qui concerne tout territoire désigné dans cette déclaration, aux conditions p
 par l’article 15 de la présente Convention.
 Art. 14
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion ou lorsqu’il fera
-une déclaration conformément au paragraphe 2 de l’article 13 de la présente Convention, formuler au maximum trois réserves au sujet des dispositions des articles 2
-à 10 de celle-ci.
+une déclaration conformément au par. 2 de l’art. 13 de la présente Convention,
+formuler au maximum trois réserves au sujet des dispositions des art. 2 à 10 de
+celle-ci.
 Des réserves de caractère général ne sont pas admises; chaque réserve ne peut porter
 que sur une disposition.
-2. Chaque réserve aura effet pendant cinq ans à partir de l’entrée en vigueur de la
-présente Convention à l’égard de la Partie considérée. Elle pourra être renouvelée
+
 3
 
 0.211.221.131
 
 Droit civil
 
+2. Chaque réserve aura effet pendant cinq ans à partir de l’entrée en vigueur de la
+présente Convention à l’égard de la Partie considérée. Elle pourra être renouvelée
 pour des périodes successives de cinq ans, au moyen d’une déclaration adressée
 avant l’expiration de chaque période au Secrétaire Général du Conseil de l’Europe.
 3. Toute Partie Contractante peut retirer, en tout ou en partie, une réserve formulée
@@ -140,6 +144,9 @@ l’Europe.
 2. La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
 Art. 16
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
+
+4
+
 a)
 
 toute signature;
@@ -152,55 +159,56 @@ d’adhésion;
 c)
 
 toute date d’entrée en vigueur de la présente Convention conformément à
-son article 11;
+son art. 11;
 
 d)
 
-toute notification reçue en application des dispositions de l’article 1;
+toute notification reçue en application des dispositions de l’art. 1;
 
 e)
 
-toute déclaration reçue en application des paragraphes 2 et 3 de l’article 13;
+toute déclaration reçue en application des par. 2 et 3 de l’art. 13;
 
 f)
 
-toute réserve formulée en application des dispositions du paragraphe 1 de
-l’article 14;
+toute réserve formulée en application des dispositions du par. 1 de l’art. 14;
 
 g)
 
-le renouvellement de toute réserve effectué en application du paragraphe 2
-de l’article 14;
+le renouvellement de toute réserve effectué en application du par. 2 de
+l’art. 14;
 
 h)
 
-le retrait de toute réserve effectué en application des dispositions du paragraphe 3 de l’article 14;
+le retrait de toute réserve effectué en application des dispositions du par. 3 de
+l’art. 14;
 
 i)
 
-toute notification reçue en application des dispositions de l’article 15 et la
-date à laquelle la dénonciation prendra effet.
+toute notification reçue en application des dispositions de l’art. 15 et la date
+à laquelle la dénonciation prendra effet.
 
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-
-4
-
-Statut juridique des enfants nés hors mariage – Convention européenne
+Statut juridique des enfants nés hors mariage. Conv. européenne
 
 0.211.221.131
 
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
+Convention.
 Fait à Strasbourg, le 15 octobre 1975, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera
 copie certifiée conforme à chacun des Etats signataires et adhérents.
 (Suivent les signatures)
 
-Champ d'application le 20 juin 20062
+5
+
+0.211.221.131
+
+Droit civil
+
+Champ d’application le 10 août 20122
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Autriche*
 Azerbaïdjan
@@ -221,9 +229,9 @@ Portugal
 République tchèque*
 Roumanie*
 Royaume-Uni*
-Ile de Man
 Suède
 Suisse
+Ukraine
 
 28 mai
 28 mars
@@ -243,6 +251,12 @@ Suisse
 7 mai
 7 mars
 30 novembre
+24 février
+8 juin
+10 mai
+26 mars
+
+Entrée en vigueur
 
 1980
 2000 A
@@ -262,6 +276,10 @@ Suisse
 1982
 2001
 1992 A
+1981
+1976
+1978
+2009
 
 29 août
 29 juin
@@ -281,6 +299,10 @@ Suisse
 8 août
 8 juin
 1er mars
+25 mai
+11 août
+11 août
+27 juin
 
 1980
 2000
@@ -300,37 +322,23 @@ Suisse
 1982
 2001
 1993
-
-8 juin
-10 mai
-
-1976
-1978
-
-1er janvier
-11 août
-11 août
-
-1986
+1981
 1978
 1978
+2009
 
 *
 
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés sur le site Internet du Conseil de l’Europe:
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 2
 
+RO 1978 1232, 1979 1012 1562, 1980 1171, 1981 894, 1982 2301, 1987 429, 1988 2019,
+1994 1345, 2003 2504, 2006 3053 et 2012 4497.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-5
-
-0.211.221.131
+(www.dfae.admin.ch/traites).
 
 6
-
-Droit civil
