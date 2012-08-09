@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20110101-fr-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20120810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20120810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le
 30 décembre 1971
 
-(Etat le 1er janvier 2011)
+(Etat le 10 août 2012)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
@@ -104,7 +104,7 @@ Les transports auxquels s’applique le présent Accord restent soumis aux presc
 
 2
 
-Transport international de marchandises dangereuses – Ac. européen
+Transport international de marchandises dangereuses. Ac. européen
 
 0.741.621
 
@@ -187,7 +187,7 @@ autres Parties contractantes ne seront pas liées par l’art. 11 envers toute P
 
 4
 
-Transport international de marchandises dangereuses – Ac. européen
+Transport international de marchandises dangereuses. Ac. européen
 
 0.741.621
 
@@ -294,7 +294,7 @@ e)
 
 Les notifications et dénonciations reçues conformément à l’art. 10;
 
-Transport international de marchandises dangereuses – Ac. européen
+Transport international de marchandises dangereuses. Ac. européen
 
 0.741.621
 
@@ -366,7 +366,7 @@ l’art. 14 de l’Accord.
 
 8
 
-Transport international de marchandises dangereuses – Ac. européen
+Transport international de marchandises dangereuses. Ac. européen
 
 0.741.621
 Annexes A et B4
@@ -386,7 +386,7 @@ fédérales, 3003 Berne (voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
 
 Circulation routière
 
-Champ d’application le 15 octobre 20085
+Champ d’application le 10 août 20125
 Etats parties
 
 Ratification
@@ -396,6 +396,7 @@ succession (S)
 
 Albanie
 Allemagne*
+Andorre
 Autriche
 Azerbaïdjan
 Bélarus
@@ -412,6 +413,7 @@ France*
 Grèce
 Hongrie*
 Irlande
+Islande
 Italie
 Kazakhstan
 Lettonie
@@ -430,12 +432,10 @@ Portugal
 République tchèque*
 Roumanie
 Royaume-Uni
-Russie
-Serbie
-Slovaquie*
 
 26 janvier
 1er décembre
+9 mars
 20 septembre
 28 septembre
 5 avril
@@ -452,6 +452,7 @@ Slovaquie*
 27 mai
 19 juillet
 12 octobre
+24 février
 3 juin
 26 juillet
 11 avril
@@ -470,9 +471,6 @@ Slovaquie*
 2 juin
 8 juin
 29 juin
-28 avril
-12 mars
-28 mai
 
 5
 
@@ -482,6 +480,7 @@ Entrée en vigueur
 
 2005 A
 1969
+2009 A
 1973
 2000 A
 1993 A
@@ -498,6 +497,7 @@ Entrée en vigueur
 1988 A
 1979 A
 2006 A
+2011 A
 1963
 2001 A
 1996 A
@@ -516,12 +516,10 @@ Entrée en vigueur
 1993 S
 1994 A
 1968
-1994 A
-2001 S
-1993 S
 
 26 février
 1er janvier
+9 avril
 20 octobre
 28 octobre
 5 mai
@@ -538,6 +536,7 @@ Entrée en vigueur
 27 juin
 19 août
 12 novembre
+24 mars
 29 janvier
 26 août
 11 mai
@@ -556,12 +555,10 @@ Entrée en vigueur
 1er janvier
 8 juillet
 29 juillet
-28 mai
-27 avril
-1er janvier
 
 2005
 1970
+2009
 1973
 2000
 1993
@@ -578,6 +575,7 @@ Entrée en vigueur
 1988
 1979
 2006
+2011
 1968
 2001
 1996
@@ -596,16 +594,14 @@ Entrée en vigueur
 1993
 1994
 1968
-1994
-1992
-1993
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1975 1607, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939 et
+2012 4571. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
 0.741.621
 
-Transport international de marchandises dangereuses – Ac. européen
+Transport international de marchandises dangereuses. Ac. européen
 
 Etats parties
 
@@ -614,16 +610,26 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie
+Serbie
+Slovaquie*
 Slovénie
 Suède
 Suisse
+Tadjikistan
 Tunisie
+Turquie
 Ukraine
 
+28 avril
+12 mars
+28 mai
 6 juillet
 1er mars
 20 juin
+28 décembre
 3 septembre
+22 février
 1er mai
 
 *
@@ -632,28 +638,43 @@ a
 
 Entrée en vigueur
 
+1994 A
+2001 S
+1993 S
 1992 S
 1974 A
 1972
+2011 A
 2008 A
+2010 A
 2000 A
 
+28 mai
+27 avril
+1er janvier
 25 juin
 1er avril
 20 juillet
+28 janvier
 3 octobre
+22 mars
 1er juin
 
+1994
+1992
+1993
 1991
 1974
 1972
+2012
 2008
+2010
 2000
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe
 
