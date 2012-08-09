@@ -4,8 +4,8 @@ sr: "0.192.110.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/484"
 title: "Protocollo facoltativo dell' 8 dicembre 2005 relativo alla Convenzione sulla sicurezza del personale delle Nazioni Unite e del personale associato"
 lang: "it"
-version: "2010-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20100819/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20100819-it-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20120810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20120810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 22 giugno 20072
 Ratificato con strumenti depositati dalla Svizzera il 9 novembre 2007
 Entrato in vigore per la Svizzera il 19 agosto 2010
 
-(Stato 19 agosto 2010)
+(Stato 10 agosto 2012)
 
 Gli Stati parte al presente Protocollo,
 ricordando i termini della Convenzione sulla sicurezza del personale delle Nazioni
@@ -159,16 +159,21 @@ Fatto a New York l’8 dicembre 2005.
 
 Organizzazioni Internazionali
 
-Campo d’applicazione il 23 luglio 2010
+Campo d’applicazione il 10 agosto 20125
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
 Austria
 Azerbaigian
 Bosnia e Erzegovina
 Botswana
+Ceca, Repubblica
+Danimarca
+Dominicana, Repubblica
 Francia
 Germania
 Giamaica
@@ -178,9 +183,11 @@ Liechtenstein
 Mali
 Monaco
 Norvegia
+Nuova Zelanda
 Paesi Bassia
+Polonia
 Regno Unito
-Repubblica ceca
+Singapore
 Slovacchia
 Slovenia
 Spagna
@@ -189,87 +196,98 @@ Svizzera
 Tunisia
 
 1° ottobre
+2007
 18 marzo
+2010
 1° ottobre
+2009 A
 13 giugno
-8 agosto
-17 dicembre
-5 maggio
-11 novembre
-12 gennaio
-4 maggio
-5 novembre
-19 aprile
-24 febbraio
-12 settembre
-20 luglio
-23 settembre
-7 maggio
+2007 A
+23 settembre 2008
 20 aprile
-27 settembre
+2011 A
+16 marzo
+2012 A
+8 agosto
+2008 A
+17 dicembre 2007
+5 maggio
+2009 A
+11 novembre 2008 A
+12 gennaio
+2007
+4 maggio
+2007
+5 novembre 2009
+19 aprile
+2007 A
+24 febbraio
+2006
+20 settembre 2011
+12 settembre 2007
+1° novembre 2010
+20 luglio
+2010 A
+25 aprile
+2011 A
+7 maggio
+2007
+20 aprile
+2009
+27 settembre 2007
 30 agosto
-9 novembre
+2006
+9 novembre 2007
 31 gennaio
+2008
+
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+20 maggio
+15 aprile
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+20 ottobre
+19 agosto
+1° dicembre
+19 agosto
+25 maggio
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
+19 agosto
 
 a
 
-4
-
 Per il Regno in Europa.
 
-Entrata in vigore
+5
 
-2007
-2010
-2009 A
-2007 A
-2008 A
-2007
-2009 A
-2008 A
-2007
-2007
-2009
-2007 A
-2006
-2007
-2010 A
-2008
-2007
-2009
-2007
-2006
-2007
-2008
+RU 2010 3449 e 2012 4493.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
-19 agosto
+4
 
 2010
 2010
 2010
 2010
 2010
+2011
+2012
 2010
 2010
 2010
@@ -279,8 +297,11 @@ Entrata in vigore
 2010
 2010
 2010
+2011
 2010
 2010
+2010
+2011
 2010
 2010
 2010
