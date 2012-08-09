@@ -4,8 +4,8 @@ sr: "0.211.221.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232"
 title: "Convenzione europea del 15 ottobre 1975 sullo statuto giuridico dei figli nati fuori matrimonio"
 lang: "it"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20060620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20060620-it-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20120810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20120810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale l’8 marzo 19782
 Istrumento di ratificazione depositato dalla Svizzera il 10 maggio 1978
 Entrata in vigore per la Svizzera l’11 agosto 1978
 
-(Stato 8 agosto 2006)
+(Stato 10 agosto 2012)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 Considerato che lo scopo del Consiglio d’Europa è di attuare una più stretta unione
@@ -93,7 +93,7 @@ questo figlio lo statuto giuridico di figlio nato nel matrimonio.
 
 2
 
-Statuto giuridico dei figli nati fuori matrimonio – Convenzione europea
+Statuto giuridico dei figli nati fuori matrimonio. Conv. europea
 
 0.211.221.131
 
@@ -110,26 +110,20 @@ strumento di ratificazione, di accettazione o di approvazione.
 Art. 12
 1. Il Comitato dei Ministri del Consiglio d’Europa, dopo l’entrata in vigore della
 presente Convenzione, potrà invitare ad aderirvi gli Stati non partecipi del Consiglio.
-2. L’adesione è attuata mediante il deposito, presso il Segretario Generale del
-Consiglio d’Europa, d’uno strumento d’adesione che avrà effetto tre mesi dopo
-essere stato depositato.
+2. L’adesione è attuata mediante il deposito, presso il Segretario Generale del Consiglio d’Europa, d’uno strumento d’adesione che avrà effetto tre mesi dopo essere
+stato depositato.
 Art. 13
-1. Ogni Stato può, all’atto della firma o del deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, designare il o i territori cui
-s’applica la presente Convenzione.
+1. Ogni Stato può, all’atto della firma o del deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, designare il o i territori cui s’applica la presente Convenzione.
 2. Ogni Stato, all’atto del deposito dello strumento di ratificazione, d’accettazione,
 d’approvazione o d’adesione, o in qualsiasi successivo momento, può, mediante
-dichiarazione al Segretario Generale del Consiglio d’Europa, estendere
-l’applicazione della presente Convenzione a qualsiasi altro territorio, designato nella
-dichiarazione, di cui esso cura le relazioni internazionali o in nome del quale ha
-facoltà di stipulare.
+dichiarazione al Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente Convenzione a qualsiasi altro territorio, designato nella dichiarazione, di cui esso cura le relazioni internazionali o in nome del quale ha facoltà di
+stipulare.
 3. La dichiarazione fatta in virtù del precedente paragrafo potrà essere revocata, per
 ciascun territorio in essa menzionato, rispettando le condizioni previste nell’articolo 15 della presente Convenzione.
 Art. 14
 1. Ogni Stato può, all’atto della firma o del deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, oppure all’atto della dichiarazione di cui al paragrafo 2 dell’articolo 13 della presente Convenzione, formulare tre
 riserve al massimo circa i disposti degli articoli 2 a 10.
 Riserve generali non sono permesse; ciascuna riserva deve vertere su una sola disposizione.
-2. Ogni riserva ha effetto durante cinque anni a contare dall’entrata in vigore, per la
-Parte in questione, della presente Convenzione. La riserva potrà venir rinnovata, di
 
 3
 
@@ -137,26 +131,33 @@ Parte in questione, della presente Convenzione. La riserva potrà venir rinnovat
 
 Diritto civile
 
+2. Ogni riserva ha effetto durante cinque anni a contare dall’entrata in vigore, per la
+Parte in questione, della presente Convenzione. La riserva potrà venir rinnovata, di
 quinquennio in quinquennio, mediante dichiarazione indirizzata, prima della fine del
 periodo, al Segretario Generale del Consiglio d’Europa.
 3. Ogni riserva giusta i paragrafi precedenti può essere ritirata, in tutto o in parte,
 mediante una dichiarazione della Parte autrice, indirizzata al Segretario Generale del
 Consiglio d’Europa ed entrante in vigore alla data della ricezione.
 Art. 15
-1. Ciascuna Parte contraente può, per quanto la concerne, disdire la presente
-Convenzione mediante notificazione al Segretario Generale del Consiglio d’Europa.
+1. Ciascuna Parte contraente può, per quanto la concerne, disdire la presente Convenzione mediante notificazione al Segretario Generale del Consiglio d’Europa.
 2. La disdetta ha effetto sei mesi dopo la data di ricezione della notificazione da
 parte del Segretario Generale.
 Art. 16
 Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
 Consiglio ed a ogni Stato che abbia aderito alla presente Convenzione:
+
+3
+
+4
+
 a)
 
 ogni firma;
 
 b)
 
-ogni deposito di strumento di ratificazione, accettazione, approvazione o adesione;
+ogni deposito di strumento di ratificazione, accettazione, approvazione o
+adesione;
 
 c)
 
@@ -172,8 +173,7 @@ ogni dichiarazione ricevuta in applicazione dei paragrafi 2 e 3 dell’articolo 
 
 f)
 
-ogni riserva formulata in applicazione delle disposizioni del paragrafo 1
-dell’articolo 14;
+ogni riserva formulata in applicazione delle disposizioni del paragrafo 1 dell’articolo 14;
 
 h)
 
@@ -183,6 +183,12 @@ i)
 
 ogni notificazione3 ricevuta in applicazione delle disposizioni dell’articolo 15 e la data in cui la disdetta avrà effetto.
 
+RU 1981 872
+
+Statuto giuridico dei figli nati fuori matrimonio. Conv. europea
+
+0.211.221.131
+
 In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato la
 presente Convenzione.
 Fatto a Strasburgo, il 15 ottobre 1975, in francese ed in inglese, i due testi facenti
@@ -190,17 +196,14 @@ parimente fede, in un solo esemplare che sarà depositato negli archivi del Cons
 d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà copia
 certificata conforme a ciascuno degli Stati firmatari e aderenti.
 (Seguono le firme)
-3
 
-4
-
-RU 1981 872
-
-Statuto giuridico dei figli nati fuori matrimonio – Convenzione europea
+5
 
 0.211.221.131
 
-Campo d'applicazione il 20 giugno 20064
+Diritto civile
+
+Campo d’applicazione il 10 agosto 20124
 Stati partecipanti
 
 Ratifica
@@ -208,6 +211,7 @@ Adesione (A)
 
 Austria*
 Azerbaigian
+Ceca, Repubblica*
 Cipro
 Danimarca*
 Georgia
@@ -223,13 +227,14 @@ Norvegia
 Polonia*
 Portogallo
 Regno Unito*
-Repubblica Ceca*
 Romania*
 Svezia
 Svizzera
+Ucraina
 
 28 maggio
 28 marzo
+7 marzo
 11 luglio
 18 gennaio
 30 aprile
@@ -245,15 +250,16 @@ Svizzera
 21 giugno
 7 maggio
 24 febbraio
-7 marzo
 30 novembre
 8 giugno
 10 maggio
+26 marzo
 
 Entrata in vigore
 
 1980
 2000 A
+2001
 1979
 1979
 2002
@@ -269,13 +275,14 @@ Entrata in vigore
 1996
 1982
 1981
-2001
 1992 A
 1976
 1978
+2009
 
 29 agosto
 29 giugno
+8 giugno
 12 ottobre
 19 aprile
 31 luglio
@@ -291,13 +298,14 @@ Entrata in vigore
 22 settembre
 8 agosto
 25 maggio
-8 giugno
 1° marzo
 11 agosto
 11 agosto
+27 giugno
 
 1980
 2000
+2001
 1979
 1979
 2002
@@ -313,28 +321,24 @@ Entrata in vigore
 1996
 1982
 1981
-2001
 1993
 1978
 1978
+2009
 
 *
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int/ od
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
 
 4
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-5
-
-0.211.221.131
+RU 1978 1232, 1979 1012 1562, 1980 1171, 1981 894, 1982 2301, 1987 429, 1988 2019,
+1994 1345, 2003 2504, 2006 3053 e 2012 4497.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 6
-
-Diritto civile
