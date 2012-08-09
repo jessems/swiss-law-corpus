@@ -4,8 +4,8 @@ sr: "0.812.121.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941"
 title: "Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961"
 lang: "fr"
-version: "2008-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20081028/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20081028-fr-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20120810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20120810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 19951
 Instrument d’adhésion déposé par la Suisse le 22 avril 1996
 Entré en vigueur pour la Suisse le 22 mai 1996
 
-(Etat le 28 octobre 2008)
+(Etat le 10 août 2012)
 
 Préambule
 Les Parties au présent Protocole,
@@ -54,10 +54,9 @@ RS 0.812.121.0
 
 1
 
-0.812.121.01
-Art. 2
-
 Substances thérapeutiques. Matériel médical et de laboratoire
+
+Art. 2
 
 Amendements au titre de l’art. 9 de la Convention unique et au
 par. 1 et insertion de nouveaux par. 4 et 5
@@ -110,8 +109,6 @@ sur les stupéfiants
 
 Art. 5
 
-0.812.121.01
-
 Amendement à l’art. 12, par. 5, de la Convention unique
 
 L’art. 12, par. 5, de la Convention unique sera modifié comme suit:
@@ -150,8 +147,6 @@ consultations tenues avec un Gouvernement en vertu des dispositions du présent 
 RS 0.120
 
 3
-
-0.812.121.01
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
@@ -213,8 +208,6 @@ Gouvernement intéressé, peut, soit parallèlement, soit aux lieu et place des
 Protocole portant amendement de la Convention unique
 sur les stupéfiants
 
-0.812.121.01
-
 mesures énoncées aux par. 1 et 2 de l’art. 14, recommander aux organes
 compétents des Nations Unies et aux institutions spécialisées qu’une assistance technique ou financière, ou l’une et l’autre à la fois, soit fournie audit
 Gouvernement afin d’appuyer ses efforts pour s’acquitter de ses obligations
@@ -258,7 +251,8 @@ de toute quantité nécessaire pour porter les stocks existant au 31 décembre d
 
 5
 
-0.812.121.01
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 b)
 
 c)
@@ -268,8 +262,6 @@ d)
 5.
 
 Art. 10
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 Sous réserve des déductions prévues au par. 3 de l’art. 21 en ce qui
 concerne les importations et au par. 2 de l’art. 21bis, le total des évaluations d’opium pour chaque territoire sera soit la somme des quantités
@@ -323,8 +315,6 @@ b)
 
 Art. 11
 
-0.812.121.01
-
 Les statistiques ayant trait aux sujets mentionnés au par. 1, exception
 faite de l’al. d, seront établies annuellement et seront fournies à l’Organe au plus tard le 30 juin de l’année suivant celle à laquelle elles se rapportent;
 Les statistiques ayant trait aux sujets mentionnés à l’al. d du par. 1
@@ -348,22 +338,20 @@ conformément aux dispositions de la présente Convention, qu’une Partie qui
 a fourni une évaluation conformément au par. 1 f de l’art. 19 n’a pas limité
 l’opium produit à l’intérieur de ses frontières à des fins licites conformément
 aux évaluations pertinentes, et qu’une quantité importante d’opium produite,
-licitement ou illicitement, à l’intérieur des frontières de cette Partie, a été
-mise sur le marché illicite, l’Organe peut, après avoir examiné les explications de la Partie intéressée, qui doivent lui être présentées dans un délai
-d’un mois suivant la notification de ladite constatation, décider de déduire
-tout ou partie de ce montant de la quantité qui sera produite et du total des
-évaluations tel qu’il est défini au par. 2 b de l’art. 19 pour la première année
-où une telle déduction sera techniquement applicable, compte tenu de l’époque de l’année et des engagements contractuels auxquels la Partie en cause
-aura souscrit en vue d’exporter de l’opium. Cette décision devra prendre
-effet 90 jours après que la Partie intéressée en aura reçu notification.
+licitement ou illicitement, à l’intérieur des frontières de cette Partie, a été mise sur le marché illicite, l’Organe peut, après avoir examiné les explications
+de la Partie intéressée, qui doivent lui être présentées dans un délai d’un
+mois suivant la notification de ladite constatation, décider de déduire tout ou
+partie de ce montant de la quantité qui sera produite et du total des évaluations tel qu’il est défini au par. 2 b de l’art. 19 pour la première année où une
+telle déduction sera techniquement applicable, compte tenu de l’époque de
+l’année et des engagements contractuels auxquels la Partie en cause aura
+souscrit en vue d’exporter de l’opium. Cette décision devra prendre effet 90
+jours après que la Partie intéressée en aura reçu notification.
 3. L’Organe, après avoir notifié à là Partie intéressée sa décision relative à
 une déduction prise conformément au par. 2 ci-dessus, entrera en consultation avec elle afin d’apporter une solution satisfaisante à la situation.
 4. Si la situation n’est pas résolue d’une manière satisfaisante, l’Organe
 peut, s’il y a lieu, appliquer les dispositions de l’art. 14.
 
 7
-
-0.812.121.01
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
@@ -416,14 +404,10 @@ g)
 
 Art. 14
 
-0.812.121.01
-
-Fourniront les renseignements visés au paragraphe précédent, dans
-toute la mesure du possible de la manière et aux dates que l’Organe
-fixera, de son côté, à la demande d’une Partie, l’Organe pourra l’aider à
-fournir ces renseignements et soutenir ses efforts en vue de réduire les
-activités illicites en matière de stupéfiants à l’intérieur des frontières de
-celle-ci.»
+Fourniront les renseignements visés au paragraphe précédent, dans toute la mesure du possible de la manière et aux dates que l’Organe fixera,
+de son côté, à la demande d’une Partie, l’Organe pourra l’aider à fournir
+ces renseignements et soutenir ses efforts en vue de réduire les activités
+illicites en matière de stupéfiants à l’intérieur des frontières de celle-ci.»
 Amendements à l’art. 36, par. 1 et 2, de la Convention unique
 
 L’art. 36, par. 1 et 2, de la Convention unique sera modifié comme suit:
@@ -461,15 +445,12 @@ prises en considération aux fins d’établissement de la récidive; et
 iv) Les infractions graves précitées, qu’elles soient commises par des nationaux ou des étrangers, seront poursuivies par la Partie sur le territoire
 de laquelle l’infraction a été commise ou par la Partie sur le territoire de
 laquelle le délinquant se trouvera si son extradition n’est pas acceptable
-
+conformément à la législation de la Partie à laquelle la demande est
+adressée, et si ledit délinquant n’a pas été déjà poursuivi et jugé.
 9
-
-0.812.121.01
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-conformément à la législation de la Partie à laquelle la demande est
-adressée, et si ledit délinquant n’a pas été déjà poursuivi et jugé.
 b)
 
 Art. 15
@@ -482,8 +463,7 @@ traité d’extradition conclu entre les Parties. Les Parties s’engagent à
 comprendre ces infractions comme cas d’extradition dans tout traité
 d’extradition à conclure entre elles.
 ii) Si une Partie qui subordonne l’extradition à l’existence d’un traité est
-saisie d’une demande d’extradition par une autre Partie avec laquelle
-elle n’est pas liée par un traité d’extradition, elle a la latitude de considérer la présente Convention comme constituant la base juridique de
+saisie d’une demande d’extradition par une autre Partie avec laquelle elle n’est pas liée par un traité d’extradition, elle a la latitude de considérer la présente Convention comme constituant la base juridique de
 l’extradition en ce qui concerne les infractions énumérées aux par. 1 et
 2, a, ii, du présent article. L’extradition est subordonnée aux autres
 conditions prévues par le droit de la Partie requise.
@@ -504,20 +484,17 @@ sociale des personnes qui abusent de stupéfiants.
 3. Les Parties prendront toutes les mesures possibles pour aider les personnes qui en ont besoin dans l’exercice de leur profession à acquérir la
 connaissance des problèmes posés par l’abus des stupéfiants et par sa prévention, et elles développeront aussi cette connaissance dans le grand public
 s’il y a lieu de craindre que l’abus de ces stupéfiants ne se répande très largement.»
-
-10
-
-Protocole portant amendement de la Convention unique
-sur les stupéfiants
-
 Art. 16
-
-0.812.121.01
 
 Nouvel art. 38bis
 
 Le nouvel article ci-après sera inséré après l’art. 38 de la Convention unique:
 «Art. 38bis Accords prévoyant la création de centres régionaux
+10
+
+Protocole portant amendement de la Convention unique
+sur les stupéfiants
+
 Si une Partie l’estime souhaitable, dans la lutte qu’elle mène contre le trafic
 illicite des stupéfiants, et compte tenu de son régime constitutionnel, juridique et administratif, elle s’efforcera, en sollicitant si elle le désire les avis
 techniques de l’Organe ou des institutions spécialisées, de faire établir, en
@@ -561,17 +538,16 @@ b)
 Partie à la Convention unique non amendée au regard de toute Partie à cette
 Convention qui n’est pas liée par le présent Protocole.
 
-11
-
-0.812.121.01
 Art. 20
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 Dispositions transitoires
 
 1. Les fonctions de l’Organe international de contrôle des stupéfiants prévues par
 les amendements contenus dans le présent Protocole seront, à compter de la date
+11
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 d’entrée en vigueur du présent Protocole (par. 1, art. 18) exercées par l’Organe tel
 qu’il est constitué par la Convention unique non amendée.
 2. Le Conseil économique et social fixera la date à laquelle l’Organe tel qu’il sera
@@ -608,26 +584,23 @@ Secrétaire général établira le texte de la Convention unique telle qu’elle
 par le présent Protocole et en transmettra la copie certifiée conforme à tous les Etats
 Parties ou habilités à devenir Parties à la Convention sous sa forme modifiée.
 
+En foi de quo,i les soussignés, dûment autorisés, ont signé le présent Protocole au
+nom de leurs Gouvernements respectifs.
+
 12
 
 Protocole portant amendement de la Convention unique
 sur les stupéfiants
 
-0.812.121.01
-
-En foi de quo,i les soussignés, dûment autorisés, ont signé le présent Protocole au
-nom de leurs Gouvernements respectifs.
 Fait à Genève le 25 mars mil neuf cent soixante-douze, en un seul exemplaire qui
 sera conservé dans les archives de l’Organisation des Nations Unies.
 Suivent les signatures
 
 13
 
-0.812.121.01
-
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d'application le 28 octobre 20084
+Champ d'application le 10 août 20124
 Etats parties
 
 Ratification
@@ -836,10 +809,9 @@ Espagne
 
 Entrée en vigueur
 
+RO 1996 1941, 2004 3413, 2009 211 et 2012 4543.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-0.812.121.01
+(www.dfae.admin.ch/traites).
 
 Protocole portant amendement de la Convention unique
 sur les stupéfiants
@@ -868,7 +840,7 @@ Hongrie
 Inde*
 Indonésie
 Iran
-Iraq*
+Iraq
 Irlande
 Islande
 Israël* **
@@ -879,6 +851,7 @@ Jordanie
 Kazakhstan
 Kenya
 Koweït
+Laos
 Lesotho
 Lettonie
 Liban
@@ -894,7 +867,6 @@ Maroc
 Maurice
 Mexique*
 Moldova
-Monaco
 
 1er novembre 1972
 11 octobre
@@ -937,6 +909,7 @@ Monaco
 29 avril
 9 février
 7 novembre
+16 mars
 4 novembre
 16 juillet
 5 mars
@@ -952,7 +925,6 @@ Monaco
 12 décembre
 27 avril
 15 février
-30 décembre
 
 4 octobre
 11 août
@@ -975,6 +947,7 @@ Monaco
 29 mai
 8 août
 8 août
+15 avril
 8 août
 15 août
 4 avril
@@ -990,7 +963,6 @@ Monaco
 11 janvier
 27 mai
 17 mars
-29 janvier
 
 1975
 1985
@@ -1013,6 +985,7 @@ Monaco
 1997
 1975
 1975
+2009
 1975
 1993
 1997
@@ -1028,7 +1001,6 @@ Monaco
 1995
 1977
 1995
-1976
 
 1975
 1985
@@ -1051,6 +1023,7 @@ Monaco
 1997 A
 1973 A
 1973 A
+2009 A
 1974 A
 1993 A
 1997
@@ -1066,11 +1039,8 @@ Monaco
 1994 A
 1977 A
 1995 A
-1975
 
 15
-
-0.812.121.01
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
@@ -1081,6 +1051,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monaco
 Mongolie
 Monténégro*
 Myanmar*
@@ -1095,9 +1066,13 @@ Pakistan
 Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas*
+Pays-Bas
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou*
 Philippines
 Pologne
@@ -1105,7 +1080,7 @@ Portugal*
 République dominicaine
 République tchèque
 Roumanie*
-Royaume-Uni*
+Royaume-Uni
 Anguilla
 Bermudes
 Gibraltar
@@ -1117,13 +1092,8 @@ Iles Falkland et dépendances
 Iles Turques et Caïques
 Iles Vierges britanniques
 Jersey
-Montserrat
-Sainte-Hélène et dépendances
-(Ascension et Tristan da Cunha)
-Russie
-Saint-Kitts-et-Nevis
-Saint-Marin
 
+30 décembre
 6 mai
 23 octobre
 22 août
@@ -1141,21 +1111,9 @@ Saint-Marin
 29 mai
 29 mai
 29 mai
-12 septembre
-7 juin
-9 juin
-20 avril
-21 septembre
-30 décembre
-14 janvier
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
+29 mai
 
+1975
 1991 A
 2006 S
 2003
@@ -1173,21 +1131,9 @@ Saint-Marin
 1987 A
 1987 A
 1987 A
-1977
-1974
-1993 A
-1979 A
-1993 A
-1993 S
-1974 A
-1978 A
-1978
-1978
-1978
-1978
-1978
-1978
+1987 A
 
+29 janvier
 5 juin
 3 juin
 21 septembre
@@ -1205,21 +1151,9 @@ Saint-Marin
 28 juin
 28 juin
 28 juin
-12 octobre
-8 août
-9 juillet
-20 mai
-21 octobre
-1er janvier
-8 août
-20 juillet
-20 juillet
-20 juillet
-20 juillet
-20 juillet
-20 juillet
-20 juillet
+28 juin
 
+1976
 1991
 2006
 2003
@@ -1235,6 +1169,61 @@ Saint-Marin
 1980
 1975
 1987
+1987
+1987
+1987
+
+29 mai
+29 mai
+12 septembre
+7 juin
+9 juin
+20 avril
+21 septembre
+30 décembre
+14 janvier
+20 juin
+20 juin
+20 juin
+20 juin
+20 juin
+20 juin
+20 juin
+
+1987 A
+1987 A
+1977
+1974
+1993 A
+1979 A
+1993 A
+1993 S
+1974 A
+1978 A
+1978
+1978
+1978
+1978
+1978
+1978
+
+28 juin
+28 juin
+12 octobre
+8 août
+9 juillet
+20 mai
+21 octobre
+1er janvier
+8 août
+20 juillet
+20 juillet
+20 juillet
+20 juillet
+20 juillet
+20 juillet
+20 juillet
+
 1987
 1987
 1977
@@ -1256,9 +1245,7 @@ Saint-Marin
 20 juin
 20 juin
 20 juin
-20 juin
 
-1978
 1978
 1978
 1978
@@ -1268,39 +1255,15 @@ Saint-Marin
 20 juillet
 20 juillet
 20 juillet
-20 juillet
 
 1978
 1978
 1978
 1978
-1978
-
-20 juin
-3 juin
-9 mai
-10 octobre
-
-1978
-1996 A
-1994 A
-2000 A
-
-20 juillet
-3 juillet
-8 juin
-9 novembre
-
-1978
-1996
-1994
-2000
 
 16
 
 Entrée en vigueur
-
-0.812.121.01
 
 Protocole portant amendement de la Convention unique
 sur les stupéfiants
@@ -1312,6 +1275,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Montserrat
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
+Russie
+Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Siège
 Saint-Vincent-et-les Grenadines
 Sénégal
@@ -1336,6 +1305,18 @@ Uruguay
 Venezuela
 Zambie
 
+20 juin
+
+1978
+
+20 juillet
+
+1978
+
+20 juin
+3 juin
+9 mai
+10 octobre
 7 janvier
 3 décembre
 25 mars
@@ -1360,11 +1341,10 @@ Zambie
 4 décembre
 13 mai
 
-*
-**
-
-Entrée en vigueur
-
+1978
+1996 A
+1994 A
+2000 A
 1976
 2001 S
 1974
@@ -1389,6 +1369,10 @@ Entrée en vigueur
 1985
 1998 A
 
+20 juillet
+3 juillet
+8 juin
+9 novembre
 6 février
 27 octobre
 8 août
@@ -1413,6 +1397,10 @@ Entrée en vigueur
 3 janvier
 12 juin
 
+1978
+1996
+1994
+2000
 1976
 1979
 1975
@@ -1437,17 +1425,20 @@ Entrée en vigueur
 1986
 1998
 
+*
+**
+
+Entrée en vigueur
+
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du Site Internet des Nations Unies:
-http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
 17
 
-0.812.121.01
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 18
-
-Substances thérapeutiques. Matériel médical et de laboratoire
