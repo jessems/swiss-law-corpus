@@ -5,13 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20110101-it-pdf-a.pdf"
+version: "2012-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20120810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20120810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.741.621
 Traduzione1
+
+0.741.621
 
 Accordo europeo
 relativo al trasporto internazionale su strada
@@ -22,7 +23,7 @@ Istrumento di ratificazione depositato il 20 giugno 1972
 Entrata in vigore per la Svizzera il 20 luglio 1972
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 1° gennaio 2011)
+(Stato 10 agosto 2012)
 
 Le parti contraenti,
 nell’intento di accrescere la sicurezza dei trasporti internazionali su strada,
@@ -408,7 +409,7 @@ logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (vedi RU 1972 12
 
 Circolazione stradale
 
-Campo d’applicazione il 15 ottobre 20085
+Campo d’applicazione il 10 agosto 20125
 Stati partecipanti
 
 Ratifica
@@ -419,6 +420,7 @@ successione (S)
 Entrata in vigore
 
 Albania
+Andorra
 Austria
 Azerbaigian
 Belarus
@@ -435,6 +437,7 @@ Francia*
 Germania*
 Grecia
 Irlanda
+Islanda
 Italia
 Kazakstan
 Lettonia
@@ -453,13 +456,11 @@ Portogallo
 Regno Unito
 Romania
 Russia
-Serbia
-Slovacchia*
-Slovenia
-Spagna
 
 26 gennaio
 2005 A
+9 marzo
+2009 A
 20 settembre 1973
 28 settembre 2000 A
 5 aprile
@@ -487,6 +488,8 @@ Spagna
 1988 A
 12 ottobre
 2006 A
+24 febbraio
+2011 A
 3 giugno
 1963
 26 luglio
@@ -519,15 +522,9 @@ Spagna
 1994 A
 28 aprile
 1994 A
-12 marzo
-2001 S
-28 maggio
-1993 S
-6 luglio
-1992 S
-22 novembre 1972 A
 
 26 febbraio
+9 aprile
 20 ottobre
 28 ottobre
 5 maggio
@@ -544,6 +541,7 @@ Spagna
 1° gennaio
 27 giugno
 12 novembre
+24 marzo
 29 gennaio
 26 agosto
 11 maggio
@@ -562,16 +560,13 @@ Spagna
 29 luglio
 8 luglio
 28 maggio
-27 aprile
-1° gennaio
-25 giugno
-22 dicembre
 
 5
 
 10
 
 2005
+2009
 1973
 2000
 1993
@@ -588,6 +583,7 @@ Spagna
 1970
 1988
 2006
+2011
 1968
 2001
 1996
@@ -606,13 +602,11 @@ Spagna
 1968
 1994
 1994
-1992
-1993
-1991
-1972
 
+RU 1975 1627, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939 e 2012
+4571.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.741.621
 
@@ -626,15 +620,27 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Serbia
+Slovacchia*
+Slovenia
+Spagna
 Svezia
 Svizzera
+Tagikistan
 Tunisia
+Turchia
 Ucraina
 Ungheria*
 
+12 marzo
+28 maggio
+6 luglio
+22 novembre
 1° marzo
 20 giugno
+28 dicembre
 3 settembre
+22 febbraio
 1° maggio
 19 luglio
 
@@ -644,29 +650,47 @@ a
 
 Entrata in vigore
 
+2001 S
+1993 S
+1992 S
+1972 A
 1974 A
 1972
+2011 A
 2008 A
+2010 A
 2000 A
 1979 A
 
+27 aprile
+1° gennaio
+25 giugno
+22 dicembre
 1° aprile
 20 luglio
+28 gennaio
 3 ottobre
+22 marzo
 1° giugno
 19 agosto
 
+1992
+1993
+1991
+1972
 1974
 1972
+2012
 2008
+2010
 2000
 1979
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
+http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna
 Al Regno in Europa.
 
 11
