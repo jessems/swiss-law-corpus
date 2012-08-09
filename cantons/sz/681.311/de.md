@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.311"
 title: "Weisungen über Turnen und Sport in der Volks- und Mittelschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85139/de"
+version: "2012-08-10"
+source: "https://www.lexfind.ch/tolv/85140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17267"
 format: "pdf-layout"
 ---
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulträger sorgen dafür, dass der Beitrag der Schüler an die Kosten für Unterkunft und Verpflegung im Rahmen des üblichen Lebensunterhaltes gehalten werden kann.
 
-###### § 8 9 – 5. Haltungs- und Gesundheitsturnen
+###### § 8[^9] 5. Haltungs- und Gesundheitsturnen
 
 Während des Schulunterrichts ist täglich mindestens eine Bewegungspause vorzusehen. Für den Kindergarten und die Primarschule wird die Teilnahme am Projekt „schule.bewegt“ und „J+S-KIDS“ empfohlen.
 
@@ -150,9 +150,7 @@ Der Abteilung Sport werden folgende Aufgaben übertragen:
 - c) die Begutachtung von Turn- und Sportanlagen;
 - d) die Führung der Geschäftsstelle der Sport-Toto-Kommission.
 
-###### § 25[^20] 2. Schulturnkommission
-
-Der Erziehungsrat wählt eine Schulturnkommission von höchstens neun Mitgliedern und legt deren Aufgaben fest. Die Leitung der Kommission obliegt der Abteilung Sport.
+###### § 25[^20]
 
 ###### § 26[^21]
 
@@ -171,7 +169,7 @@ Der Erziehungsrat wählt eine Schulturnkommission von höchstens neun Mitglieder
 - e) der Erziehungsratsbeschluss vom 28. September 1949 über die Ausbildung der Lehrkräfte im Schulturnen;[^27]
 - f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961.[^28]
 
-[^1]: GS 16-685 mit Änderung vom 2. Juli 2008 (GS 22-25).
+[^1]: GS 16-685 mit Änderungen vom 2. Juli 2008 (GS 22-25) und vom 4. Juli 2012 (GS 23-49).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 623.110.
 [^4]: Aufgehoben am 2. Juli 2008.
@@ -190,9 +188,9 @@ Der Erziehungsrat wählt eine Schulturnkommission von höchstens neun Mitglieder
 [^17]: Abs. 1 in der Fassung vom 2. Juli 2008.
 [^18]: Fassung vom 2. Juli 2008.
 [^19]: Fassung vom 2. Juli 2008.
-[^20]: Fassung vom 2. Juli 2008.
+[^20]: Aufgehoben am 4. Juli 2012.
 [^21]: Aufgehoben am 2. Juli 2008.
-[^22]: 28. November 1975; Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1508) in Kraft getreten.
+[^22]: 28. November 1975; Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1508) und vom 4. Juli 2012 am 10. August 2012 (Abl 2012 1908) in Kraft getreten.
 [^23]: GS 12-679, 14-500.
 [^24]: GS 13-278.
 [^25]: GS 12-370.
