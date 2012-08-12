@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2011-12-10"
-source: "https://www.lexfind.ch/tolv/9837/de"
+version: "2012-08-13"
+source: "https://www.lexfind.ch/tolv/9838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Schulgesetz
 410.100
 
 Schulgesetz
-Vom 4. April 1929 (Stand 10. Dezember 2011)
+Vom 4. April 1929 (Stand 13. August 2012)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst in Ausführung der §§ 12 und 13 der Kantonsverfassung
 vom 2. Dezember 1889 1) was folgt:
@@ -1952,9 +1952,7 @@ zusammen, die neben ihrer Leitungsfunktion in der Regel auch im
 Unterricht tätig sind. Sie verfügt in pädagogischen, organisatorischen
 und finanziellen Bereichen über Teilautonomie. 187)
 2
-Die einer Schule zugeordneten Standorte bestimmen für die vom
-Kanton geführten Schulen die Volksschulleitung und für die von den
-Gemeinden geführten Schulen die zuständige Stelle der Gemeinden. 188)
+An den Standorten der Primarstufe gibt es für die zugehörigen Kindergärten und die Primarschule eine gemeinsame Schulleitung. 188)
 1
 
 § 87 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
@@ -1986,8 +1984,8 @@ Kindergärten und Primarschulen seit 15. 8. 2011; Ratschlag Nr. 05.2062.01
 und Kommissionsbericht 05.2062.02); Abs. 1 geändert durch GRB vom 14. 1.
 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
 188)
-§ 87c (ursprünglich § 87b) Abs. 2 geändert durch GRB vom 14. 1. 2009
-(wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+§ 87c (ursprünglich § 87b) Abs. 2 in der Fassung des GRB vom 19. 5. 2010
+(wirksam seit 13. 8. 2012; Geschäftsnr. 09.2064.01/10.0413.01.
 182)
 
 32
