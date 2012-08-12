@@ -1,507 +1,370 @@
 ---
 jurisdiction: "BS"
 number: "413.410"
-title: "Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Weiterbildungsschule II/Brückenangebote"
+title: "Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Schule für Brückenangebote"
 lang: "de"
-version: "2009-12-03"
-source: "https://www.lexfind.ch/tolv/14539/de"
+version: "2012-08-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.410/versions/2235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3474"
-format: "pdf"
+format: "lexwork"
 ---
 
-Beurteilungsverordnung WBS II/Brückenangebote
-
 413.410
 
-Verordnung über die Lernbeurteilung und die Berichte über
-das Lern-, Arbeits- und Sozialverhalten der
-Weiterbildungsschule II/Brückenangebote
-(Beurteilungsverordnung WBS II)
-Vom 22. August 2000 (Stand 3. Dezember 2009)
+Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Schule für Brückenangebote \*
+
+(Lernbeurteilungsverordnung SBA)
+
+Vom 22. August 2000 (Stand 13. August 2012)
+
 Der Regierungsrat des Kantons Basel-Stadt
-erlässt, gestützt auf § 74 Abs. 1 Schulgesetz vom 4. April 1929 1), auf
-Antrag des Erziehungsrates, folgende Verordnung:
 
-A. Brückenangebote der WBS II
-I. Allgemeine Bestimmungen
-§ 1.
+erlässt, gestützt auf § 74 Abs. 1 Schulgesetz vom 4. April 1929[^1], auf Antrag des Erziehungsrates, folgende Verordnung:
 
-Lernbeurteilung
+# A. Brückenangebote der SBA \*
 
-An den Brückenangeboten der WBS II beurteilen die Lehrkräfte die
-Fachkompetenz sowie das Lern-, Arbeits- und Sozialverhalten der
-Schülerinnen und Schüler.
-2
-Diese Beurteilungen haben die Funktion von Standortbestimmungen. Sie sollen die Persönlichkeitsentwicklung der Jugendlichen dokumentieren und fördern.
-3
-Das Brückenangebot endet mit der Abgabe des Jahreszeugnisses.
-1
+## I. Allgemeine Bestimmungen
 
-§ 2.
+###### § 1 Lernbeurteilung
 
-Zuständigkeit für die Lernbeurteilung
+<sup>1</sup> An den Brückenangeboten der SBA beurteilen die Lehrkräfte die Fachkompetenz sowie das Lern-, Arbeits- und Sozialverhalten der Schülerinnen und Schüler. \*
 
-Die Klassenlehrkräfte beurteilen in Zusammenarbeit mit den Fachlehrkräften die Fachkompetenz sowie das Lern-, Arbeits- und Sozialverhalten zuhanden der mündigen Schülerinnen und Schüler oder der
-Inhaberinnen und Inhaber der elterlichen Sorge.
-2
-Die Klassenlehrkräfte sind für die Ausstellung der Zeugnisse sowie
-der Berichte über das Lern-, Arbeits- und Sozialverhalten verantwortlich und unterzeichnen sie.
-1
+<sup>2</sup> Diese Beurteilungen haben die Funktion von Standortbestimmungen. Sie sollen die Persönlichkeitsentwicklung der Jugendlichen dokumentieren und fördern.
 
-§ 3.
+<sup>3</sup> Das Brückenangebot endet mit der Abgabe des Jahreszeugnisses.
 
-Beurteilungskonferenz
+###### § 2 Zuständigkeit für die Lernbeurteilung
 
-Eine Beurteilungskonferenz setzt sich aus den Lehrkräften, die gemeinsam in einer Klasse unterrichten, zusammen.
-2
-An der Beurteilungskonferenz werden die Noten sowie die Berichte
-über das Lern-, Arbeits- und Sozialverhalten validiert.
-1
+<sup>1</sup> Die Klassenlehrkräfte beurteilen in Zusammenarbeit mit den Fachlehrkräften die Fachkompetenz sowie das Lern-, Arbeits- und Sozialverhalten zuhanden der mündigen Schülerinnen und Schüler oder der Inhaberinnen und Inhaber der elterlichen Sorge.
 
-1)
+<sup>2</sup> Die Klassenlehrkräfte sind für die Ausstellung der Zeugnisse sowie der Berichte über das Lern-, Arbeits- und Sozialverhalten verantwortlich und unterzeichnen sie.
 
-SG 410.100.
+###### § 3 Beurteilungskonferenz
 
-1
+<sup>1</sup> Eine Beurteilungskonferenz setzt sich aus den Lehrkräften, die gemeinsam in einer Klasse unterrichten, zusammen.
 
-413.410
+<sup>2</sup> An der Beurteilungskonferenz werden die Noten sowie die Berichte über das Lern-, Arbeits- und Sozialverhalten validiert.
 
-Mittelschulen
+###### § 4
 
-§ 4.
-Die Zeugnisse und Berichte über das Lern-, Arbeits- und Sozialverhalten werden an Schülerinnen und Schüler abgegeben, die das
-Brückenangebot der WBS II regelmässig bis zum Semester- bzw.
-Schuljahresende absolviert haben.
-2
-Bei einem unregelmässigen Schulbesuch entscheidet die Schulleitung
-auf Antrag der Beurteilungskonferenz, ob an Stelle eines Zeugnisses
-und eines Beurteilungsberichts eine Schulbestätigung abgegeben
-wird. Die Schulbestätigung gibt Aufschluss über den effektiven Schulbesuch.
-3
-Bei einem Schulabbruch erhalten die Schülerinnen und Schüler von
-der Klassenlehrkraft lediglich eine Schulbestätigung, die über den effektiven Schulbesuch Aufschluss gibt.
-1
+<sup>1</sup> Die Zeugnisse und Berichte über das Lern-, Arbeits- und Sozialverhalten werden an Schülerinnen und Schüler abgegeben, die das Brückenangebot der SBA regelmässig bis zum Trimester-, Semester- bzw. Schuljahresende besucht haben. \*
 
-§ 5.
+<sup>2</sup> Bei einem unregelmässigen Schulbesuch entscheidet die Schulleitung auf Antrag der Beurteilungskonferenz, ob an Stelle eines Zeugnisses und eines Beurteilungsberichts eine Schulbestätigung abgegeben wird. Die Schulbestätigung gibt Aufschluss über den effektiven Schulbesuch.
 
-Zeugnis
+<sup>3</sup> Bei einem Schulabbruch erhalten die Schülerinnen und Schüler von der Klassenlehrkraft lediglich eine Schulbestätigung, die über den effektiven Schulbesuch Aufschluss gibt.
 
-Die Beurteilung der erbrachten Leistungen in den einzelnen Fächern
-wird in Zeugnissen festgehalten.
-2
-Die Zeugnisse geben im Weiteren über die Regelmässigkeit des
-Schulbesuches Aufschluss.
-1
+###### § 5 Zeugnis
 
-§ 6.
+<sup>1</sup> Die Beurteilung der erbrachten Leistungen in den einzelnen Fächern wird in Zeugnissen festgehalten.
 
-Notengebung
+<sup>2</sup> Die Zeugnisse geben im Weiteren über die Regelmässigkeit des Schulbesuches Aufschluss.
 
-Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut, 5 =
-gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach)
-und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4
-stehen für ungenügende Leistungen.
-1
+###### § 6 Notengebung
 
-§ 7.
+<sup>1</sup> Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach) und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4 stehen für ungenügende Leistungen.
 
-Semesterprüfung
+<sup>2</sup> Im schulischen Brückenangebot Basis entscheidet die Schulleitung zu Schuljahresbeginn, in welchen Fächern im ersten Trimester Noten erteilt werden. \*
 
-Fehlen für die Erteilung der Noten die nötigen Grundlagen, so kann
-die Schulleitung der WBS II/Brückenangebote auf Antrag der Fachlehrkraft eine Semesterprüfung anordnen.
-2
-Eine Semesterprüfung ist den Schülerinnen und Schülern 3 Wochen
-im Voraus schriftlich anzukündigen.
-3
-Für eine ohne triftigen Grund versäumte, angekündigte Prüfung
-bzw. Semesterprüfung wird die Note 1 gesetzt.
-1
+###### § 7 Trimester- bzw. Semesterprüfung \*
 
-§ 8.
+<sup>1</sup> Fehlen für die Erteilung der Noten die nötigen Grundlagen, so kann die Schulleitung der SBA auf Antrag der Fachlehrkraft eine Trimester- bzw. Semesterprüfung anordnen. \*
 
-Bericht über das Lern-, Arbeits- und Sozialverhalten
+<sup>2</sup> Eine Trimester- bzw. Semesterprüfung ist den Schülerinnen und Schülern 3 Wochen im Voraus schriftlich anzukündigen. \*
 
-Das Lern-, Arbeits- und Sozialverhalten der Schülerinnen und Schüler wird in einem Beurteilungsbericht festgehalten.
-2
-Der Bericht über das Lern-, Arbeits- und Sozialverhalten dient neben dem Zeugnis als Grundlage für das Standortgespräch.
-3
-Die Schülerinnen und Schüler bestätigen mit ihrer Unterschrift, vom
-Bericht über das Lern-, Arbeits- und Sozialverhalten Kenntnis genommen und diesen mit der Klassenlehrkraft im Standortgespräch
-besprochen zu haben. Nach der Unterschrift wird ihnen der Bericht
-abgegeben.
-1
+<sup>3</sup> Für eine ohne triftigen Grund versäumte, angekündigte Trimester- bzw. Semesterprüfung wird die Note 1 gesetzt. \*
 
-2
+###### § 8 Bericht über das Lern-, Arbeits- und Sozialverhalten
 
-Beurteilungsverordnung WBS II/Brückenangebote
+<sup>1</sup> Das Lern-, Arbeits- und Sozialverhalten der Schülerinnen und Schüler wird in einem Beurteilungsbericht festgehalten.
 
-413.410
+<sup>2</sup> Der Bericht über das Lern-, Arbeits- und Sozialverhalten dient neben dem Zeugnis als Grundlage für das Standortgespräch.
 
-Nach der Abgabe des Berichtes über das Lern-, Arbeits- und Sozialverhalten können die Schülerinnen und Schüler auf diesem ihre Stellungnahme beifügen. Sie bezeichnen jene Bereiche, bei denen sie mit
-der Beurteilung der Lehrkräfte nicht einverstanden sind.
-4
+<sup>3</sup> Die Schülerinnen und Schüler bestätigen mit ihrer Unterschrift, vom Bericht über das Lern-, Arbeits- und Sozialverhalten Kenntnis genommen und diesen mit der Klassenlehrkraft im Standortgespräch besprochen zu haben. Nach der Unterschrift wird ihnen der Bericht abgegeben.
 
-§ 9.
+<sup>4</sup> Nach der Abgabe des Berichtes über das Lern-, Arbeits- und Sozialverhalten können die Schülerinnen und Schüler auf diesem ihre Stellungnahme beifügen. Sie bezeichnen jene Bereiche, bei denen sie mit der Beurteilung der Lehrkräfte nicht einverstanden sind.
 
-Standortgespräche
+###### § 9 Standortgespräche
 
-Liegen das Zeugnis und der Bericht über das Lern-, Arbeits- und Sozialverhalten vor, führen die Klassenlehrkräfte mit den Schülerinnen
-und Schülern Standortgespräche durch.
-2
-Die Inhaberinnen und Inhaber der elterlichen Sorge können an den
-Standortgesprächen teilnehmen.
-1
+<sup>1</sup> Liegen das Zeugnis und der Bericht über das Lern-, Arbeits- und Sozialverhalten vor, führen die Klassenlehrkräfte mit den Schülerinnen und Schülern Standortgespräche durch.
 
-§ 10.
+<sup>2</sup> Die Inhaberinnen und Inhaber der elterlichen Sorge können an den Standortgesprächen teilnehmen.
 
-Zuwahlfächer und Trimesterkurse
+###### § 10 \* Profilfächer, Zuwahlfächer und Freifächer
 
-Die Zuwahlfächer und die Trimesterkurse orientieren sich an den
-Bedürfnissen der Schülerinnen und Schüler, im Besonderen in Bezug
-auf ihre weitere Ausbildung.
-2
-Die Zuwahlfächer und die Trimesterkurse werden in den Anmeldeunterlagen aufgelistet.
-1
+<sup>1</sup> Die Profilfächer, die Zuwahlfächer und die Freifächer orientieren sich an den Bedürfnissen der Schülerinnen und Schüler, im Besonderen in Bezug auf ihre weitere Ausbildung.
 
-§ 11.
+<sup>2</sup> Die Profilfächer, die Zuwahlfächer und die Freifächer werden in den Anmeldeunterlagen aufgelistet.
 
-Bewertung des Faches Gestalten und der Zuwahlfächer
+###### § 11 Bewertung des Faches Gestalten, der Profilfächer und der Zuwahlfächer \*
 
-Das Fach Gestalten und die Zuwahlfächer werden bei regelmässiger
-Teilnahme klassen- bzw. kursweise mit dem Eintrag «besucht» testiert
-oder mit Noten bewertet.
-2
-Erfolgt eine klassen- bzw. kursweise Bewertung in Noten, wird dies
-den Schülerinnen und Schülern zu Beginn des Schuljahres bzw. des
-Fachkurses mitgeteilt.
-1
+<sup>1</sup> Das Fach Gestalten, die Profilfächer und die Zuwahlfächer werden bei regelmässiger Teilnahme klassen- bzw. kursweise mit dem Eintrag «besucht» testiert oder mit Noten bewertet. \*
 
-§ 12.
+<sup>2</sup> Erfolgt eine klassen- bzw. kursweise Bewertung in Noten, wird dies den Schülerinnen und Schülern zu Beginn des Schuljahres bzw. des Fachkurses mitgeteilt.
 
-Bestätigung für den Besuch von Trimesterkursen
+###### § 12 Bestätigung für den Besuch von Freifächern \*
 
-Der Besuch von Trimesterkursen wird von der Kursleitung nach
-Kursende schriftlich bestätigt.
-2
-Die Bestätigung gibt über die Dauer und die Regelmässigkeit des
-Kursbesuches Aufschluss.
-1
+<sup>1</sup> Der Besuch von Freifächern wird von der Kursleitung nach Kursende schriftlich bestätigt. \*
 
-§ 13.
+<sup>2</sup> Die Bestätigung gibt über die Dauer und die Regelmässigkeit des Kursbesuches Aufschluss.
 
-Rechtsmittel
+###### § 13 Rechtsmittel
 
-Gegen Zeugnisse kann nach den allgemeinen Bestimmungen an die
-Vorsteherin bzw. den Vorsteher des Erziehungsdepartementes rekurriert werden. 2)
-1
+<sup>1</sup> Gegen Zeugnisse kann nach den allgemeinen Bestimmungen an die Vorsteherin bzw. den Vorsteher des Erziehungsdepartementes rekurriert werden. \*
 
-§ 14.
+###### § 14 Ausführungsbestimmungen
 
-Ausführungsbestimmungen
+<sup>1</sup> Allfällige Ausführungsbestimmungen zu dieser Verordnung werden von der Schulleitung der SBA erlassen. \*
 
-Allfällige Ausführungsbestimmungen zu dieser Verordnung werden
-von der Schulleitung der WBS II/Brückenangebote erlassen.
-1
+## II. Intensiv-Integrationskurse (IIK)
 
-2)
+###### § 15 Kursinhalt und -bestätigung
 
-§ 13 Abs. 1 Satz 2 aufgehoben durch RBB vom 20. 1. 2009 (wirksam seit 3.
-12. 2009).
+<sup>1</sup> Inhalt der IIK ist das Fach Deutsch.
 
-3
+<sup>2</sup> Am Ende der IIK erhalten die Schülerinnen und Schüler eine Kursbestätigung, die über die Dauer und die Regelmässigkeit des Kursbesuches Aufschluss gibt.
 
-413.410
+<sup>3</sup> Die Kursleitung ist für die Ausstellung der Kursbestätigungen verantwortlich und unterzeichnet sie.
 
-Mittelschulen
+###### § 16 Anwendbarkeit der Allgemeinen Bestimmungen
 
-II. Intensiv-Integrationskurse (IIK)
-§ 15.
+<sup>1</sup> Die Allgemeinen Bestimmungen dieser Verordnung finden mit Ausnahme des § 14 keine Anwendung.
 
-Kursinhalt und -bestätigung
+## III. Integrations- und Berufswahlkurs (IBK)
 
-Inhalt der IIK ist das Fach Deutsch.
-2
-Am Ende der IIK erhalten die Schülerinnen und Schüler eine Kursbestätigung, die über die Dauer und die Regelmässigkeit des Kursbesuches Aufschluss gibt.
-3
-Die Kursleitung ist für die Ausstellung der Kursbestätigungen verantwortlich und unterzeichnet sie.
-1
+###### § 17 Zeugnistermine
 
-§ 16.
+<sup>1</sup> Die Zeugnisse werden jeweils am Ende des 1. Schuljahres, am 31. Januar und am Ende des 2. Schuljahres ausgestellt.
 
-Anwendbarkeit der Allgemeinen Bestimmungen
+<sup>2</sup> Zeugnisse für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, werden am 31. Januar und am Ende dieses Schuljahres ausgestellt.
 
-Die Allgemeinen Bestimmungen dieser Verordnung finden mit Ausnahme des § 14 keine Anwendung.
-1
+###### § 18 Notenperioden
 
-III. Integrations- und Berufswahlkurs (IBK)
-§ 17.
+<sup>1</sup> Die Notenperiode für das erste Zwischenzeugnis dauert vom Schulbeginn bis zum Ende des 1. Schuljahres.
 
-Zeugnistermine
+<sup>2</sup> Die Notenperiode für das zweite Zwischenzeugnis dauert vom Beginn des 2. Schuljahres bis zum Semesterwechsel.
 
-Die Zeugnisse werden jeweils am Ende des 1. Schuljahres, am 31. Januar und am Ende des 2. Schuljahres ausgestellt.
-2
-Zeugnisse für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, werden am 31.
-Januar und am Ende dieses Schuljahres ausgestellt.
-1
+<sup>3</sup> Die Notenperiode für das Abschlusszeugnis dauert vom Beginn des 2. Schuljahres bis zum Ende des Schuljahres.
 
-§ 18.
+<sup>4</sup> Für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, dauert die Notenperiode für das Zwischenzeugnis vom Schulbeginn bis zum Semesterwechsel und für das Abschlusszeugnis vom Schulbeginn bis zum Ende des Schuljahres.
 
-Notenperioden
+###### § 19 Notenabschluss
 
-Die Notenperiode für das erste Zwischenzeugnis dauert vom Schulbeginn bis zum Ende des 1. Schuljahres.
-2
-Die Notenperiode für das zweite Zwischenzeugnis dauert vom Beginn des 2. Schuljahres bis zum Semesterwechsel.
-3
-Die Notenperiode für das Abschlusszeugnis dauert vom Beginn des
-2. Schuljahres bis zum Ende des Schuljahres.
-4
-Für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, dauert die Notenperiode für
-das Zwischenzeugnis vom Schulbeginn bis zum Semesterwechsel und
-für das Abschlusszeugnis vom Schulbeginn bis zum Ende des Schuljahres.
-1
+<sup>1</sup> Der Notenabschluss für das erste Zwischenzeugnis ist zwei Wochen vor Ende des 1. Schuljahres.
 
-§ 19.
+<sup>2</sup> Der Notenabschluss für das zweite Zwischenzeugnis ist der Semesterwechsel des 2. Schuljahres.
 
-Notenabschluss
+<sup>3</sup> Der Notenabschluss für das Abschlusszeugnis ist zwei Wochen vor Ende des 2. Schuljahres.
 
-Der Notenabschluss für das erste Zwischenzeugnis ist zwei Wochen
-vor Ende des 1. Schuljahres.
-2
-Der Notenabschluss für das zweite Zwischenzeugnis ist der Semesterwechsel des 2. Schuljahres.
-3
-Der Notenabschluss für das Abschlusszeugnis ist zwei Wochen vor
-Ende des 2. Schuljahres.
-1
+<sup>4</sup> Für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, ist der Notenabschluss für das Zwischenzeugnis der Semesterwechsel und für das Abschlusszeugnis zwei Wochen vor Ende des Schuljahres.
 
-4
+###### § 20 Termine für die Berichte über das Lern-, Arbeits- und Sozialverhalten
 
-Beurteilungsverordnung WBS II/Brückenangebote
+<sup>1</sup> Die Schülerinnen und Schüler der IBK erhalten den Bericht über das Lern-, Arbeits- und Sozialverhalten am Ende des 1. und 2. Schuljahres.
 
-413.410
+<sup>2</sup> Für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, werden die Berichte am 31. Januar und am Ende des Schuljahres ausgestellt.
 
-Für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, ist der Notenabschluss für das
-Zwischenzeugnis der Semesterwechsel und für das Abschlusszeugnis
-zwei Wochen vor Ende des Schuljahres.
-4
+###### § 21 Grundmodul, Zuwahlfächer und Freifächer \*
 
-§ 20.
+<sup>1</sup> Der Besuch der Fächer des Grundmoduls ist obligatorisch. Fächer des Grundmoduls sind:[^2]
 
-Termine für die Berichte über das Lern-, Arbeits- und
-Sozialverhalten
+- a) Deutsch
+- b) Mathematik
+- c) GWR (Gesellschaft/Wirtschaft/Recht)
+- d) Naturlehre
+- e) Informatik
+- f) \* Turnen
+- g) Gestalten.
 
-Die Schülerinnen und Schüler der IBK erhalten den Bericht über
-das Lern-, Arbeits- und Sozialverhalten am Ende des 1. und 2. Schuljahres.
-2
-Für Schülerinnen und Schüler, die auf Grund ihrer Vorkenntnisse lediglich die 2. Klasse der IBK besuchen, werden die Berichte am 31.
-Januar und am Ende des Schuljahres ausgestellt.
-1
+<sup>2</sup> Der Besuch von Zuwahlfächern ist freiwillig. Es können bis zu 2 Zuwahlfächer besucht werden.
 
-§ 21.
+<sup>3</sup> Der Besuch von Freifächern ist freiwillig. Es können bis zu drei Freifächer besucht werden. \*
 
-Grundmodul, Zuwahl- und Trimesterfächer
+## IV. Schulische Brückenangebote Basis und Basis plus
 
-Der Besuch der Fächer des Grundmoduls ist obligatorisch. Fächer
-des Grundmoduls sind:
-Deutsch
-Mathematik
-GWR (Gesellschaft/Wirtschaft/Recht)
-Naturlehre
-Informatik
-Turnen/Sport
-Gestalten.
-2
-Der Besuch von Zuwahlfächern ist freiwillig. Es können bis zu 2 Zuwahlfächer besucht werden.
-3
-Der Besuch von Trimesterkursen ist freiwillig. Es können bis zu 3
-Trimesterkurse besucht werden.
-1
+###### § 22 \* Zeugnistermine
 
-IV. Schulische Brückenangebote Basis und Basis plus
-§ 22.
+<sup>1</sup> Die Zeugnisse werden im schulischen Brückenangebot Basis am Trimesterende und am Ende des Schuljahres ausgestellt.
 
-Zeugnistermine
+<sup>2</sup> Im schulischen Brückenangebot Basis plus werden die Zeugnisse am Semesterende sowie am Ende des Schuljahres ausgestellt.
 
-Die Zeugnisse werden am 31. Januar und am Ende des Schuljahres
-ausgestellt.
-1
+###### § 23 \* Notenperioden
 
-§ 23.
+<sup>1</sup> Die Notenperiode für das Zwischenzeugnis dauert im schulischen Brückenangebot Basis vom Schul- bzw. Trimesterbeginn bis zum Trimesterende.
 
-Notenperioden
+<sup>2</sup> Im schulischen Brückenangebot Basis plus dauert die Notenperiode für das Zwischenzeugnis vom Schulbeginn bis zum Semesterende.
 
-Die Notenperiode für das Zwischenzeugnis dauert vom Schulbeginn
-bis zum Semesterwechsel
-2
-Die Notenperiode für das Jahreszeugnis dauert vom Schulbeginn bis
-zum Ende des Schuljahres.
-1
+<sup>3</sup> Die Notenperiode für das Jahreszeugnis dauert vom Schulbeginn bis zum Ende des Schuljahres.
 
-§ 24.
+###### § 24 \* Notenabschluss
 
-Notenabschluss
+<sup>1</sup> Der Notenabschluss für das Zwischenzeugnis ist eine Woche vor Trimester- bzw. Semesterende.
 
-Der Notenabschluss für das Zwischenzeugnis ist der Semesterwechsel.
-1
+<sup>2</sup> Der Notenabschluss für das Jahreszeugnis ist zwei Wochen vor Ende des Schuljahres.
 
-5
+###### § 25 \* Termine für die Berichte über das Lern-, Arbeits- und Sozialverhalten
 
-413.410
+<sup>1</sup> Die Schülerinnen und Schüler erhalten den Bericht über das Lern-, Arbeits- und Sozialverhalten zeitgleich mit dem Zwischen- bzw. Jahreszeugnis.
 
-Mittelschulen
+###### § 26 Grundmodul
 
-Der Notenabschluss für das Jahreszeugnis ist zwei Wochen vor Ende
-des Schuljahres.
-2
+<sup>1</sup> Der Besuch der Fächer des Grundmoduls ist in den schulischen Brückenangeboten Basis und Basis plus obligatorisch.
 
-§ 25.
+<sup>2</sup> Die Fächer des Grundmoduls im schulischen Brückenangebot Basis sind:
 
-Termine für die Berichte über das Lern-, Arbeits- und
-Sozialverhalten
+- a) Deutsch
+- b) Mathematik
+- c) GWR (Gesellschaft/Wirtschaft/Recht)
+- d) \* Turnen
+- e) Gestalten.
 
-Die Schülerinnen und Schüler erhalten den Bericht über das Lern-,
-Arbeits- und Sozialverhalten am 31. Januar und am Ende des Schuljahres.
-1
+<sup>3</sup> Die Fächer des Grundmoduls im schulischen Brückenangebot Basis plus sind:
 
-§ 26.
+- a) Deutsch
+- b) Mathematik
+- c) GWR (Gesellschaft/Wirtschaft/Recht)
+- d) Französisch
+- e) Englisch
+- f) \* Turnen
+- g) Gestalten.
 
-Grundmodul
+###### § 27 \* Wahlmodul im schulischen Brückenangebot Basis
 
-Der Besuch der Fächer des Grundmoduls ist in den schulischen
-Brückenangeboten Basis und Basis plus obligatorisch.
-2
-Die Fächer des Grundmoduls im schulischen Brückenangebot Basis
-sind:
-Deutsch
-Mathematik
-GWR (Gesellschaft/Wirtschaft/Recht)
-Turnen/Sport
-Gestalten.
-3
-Die Fächer des Grundmoduls im schulischen Brückenangebot Basis
-plus sind:
-Deutsch
-Mathematik
-GWR (Gesellschaft/Wirtschaft/Recht)
-Französisch
-Englisch
-Turnen/Sport
-Gestalten.
-1
+<sup>1</sup> Der Besuch des Wahlmoduls ist im schulischen Brückenangebot Basis obligatorisch.
 
-§ 27.
+<sup>2</sup> Im schulischen Brückenangebot Basis besuchen die Schülerinnen und Schüler das Wahlmodul «Praxishalbtag». Dabei können sie zu Trimesterbeginn jeweils ein Angebot aus den vier Themenbereichen Technisches Gestalten, Gesundheit und Hauswirtschaft, Bildnerisches Gestalten und Textiles Gestalten wählen.
 
-Wahlmodul
+###### § 28 \* Wahlmodul im schulischen Brückenangebot Basis plus
 
-Der Besuch des Wahlmoduls ist in den schulischen Brückenangeboten Basis und Basis plus obligatorisch.
-2
-Im schulischen Brückenangebot Basis können die Schülerinnen und
-Schüler zwischen dem Wahlmodul A (Französisch, Tastaturschreiben,
-einfache Buchführung und Projekte) und dem Wahlmodul B (Algebra, Geometrie, Werkstattarbeit und Projekte) wählen.
-3
-Im schulischen Brückenangebot Basis plus erfolgt der Unterricht des
-Wahlmoduls in verschiedenen Projekten. Im 1. Quartal besuchen die
-Schülerinnen und Schüler das Projekt Intensiv-Berufswahlvorbereitung. Ab dem 2. Quartal wählen sie in Absprache mit der Klassenlehrkraft aus dem Projektangebot.
-1
+<sup>1</sup> Der Besuch des Wahlmoduls ist im schulischen Brückenangebot Basis plus obligatorisch.
 
-§ 28.
+<sup>2</sup> Im schulischen Brückenangebot Basis plus erfolgt der Unterricht des Wahlmoduls «Projekt» in verschiedenen Projekten. Im 1. Quartal besuchen die Schülerinnen und Schüler das Projekt Intensiv-Berufswahlvorbereitung. Ab dem 2. Quartal wählen sie in Absprache mit der Klassenlehrperson aus dem Projektangebot.
 
-Projekte
+###### § 29 \* Profilfächer, Lernatelier und Freifächer im schulischen Brückenangebot Basis
 
-Die möglichen Inhalte des Faches Projektunterricht werden in den
-Anmeldeunterlagen aufgelistet.
-2
-Die Projekte werden von der Fachlehrkraft in einem Arbeitsbericht
-bewertet.
-1
+<sup>1</sup> Im schulischen Brückenangebot Basis ist der Besuch von zwei Profilfächern obligatorisch. Die Profilfächer können nur in begründeten Ausnahmefällen zu Trimesterbeginn gewechselt werden.
 
-6
+<sup>2</sup> Die Schülerinnen und Schüler sind verpflichtet, im schulischen Brükenangebot Basis das Lernatelier zu besuchen und sich dort nach individuellen Lernplänen selbstständig fortzubilden. Sie werden dabei von Lehrpersonen unterstützt.
 
-Beurteilungsverordnung WBS II/Brückenangebote
+<sup>3</sup> Der Besuch von Freifächern ist im schulischen Brückenangebot Basis freiwillig. Es können bis zu zwei Freifächer besucht werden. Die Schülerinnen und Schüler verpflichten sich mit der Anmeldung zu einem Freifach, dieses regelmässig zu besuchen.
 
-§ 29.
+###### § 29a \* Zuwahlfächer und Freifächer im schulischen Brückenangebot Basis plus
 
-413.410
+<sup>1</sup> Im schulischen Brückenangebot Basis plus ist der Besuch von Zuwahlfächern freiwillig. Es können bis zu zwei Zuwahlfächer besucht werden.
 
-Zuwahlfächer und Trimesterkurse
+<sup>2</sup> Der Besuch von Freifächern ist im schulischen Brückenangebot Basis plus freiwillig. Es können bis zu zwei Freifächer besucht werden.
 
-Im schulischen Brückenangebot Basis ist der Besuch eines Zuwahlfaches obligatorisch. Es können bis zu 2 Zuwahlfächer besucht werden.
-2
-Im schulischen Brückenangebot Basis plus ist der Besuch von Zuwahlfächern freiwillig. Es können bis zu 2 Zuwahlfächer besucht werden.
-3
-Der Besuch von Trimesterkursen ist in den schulischen Brückenangeboten Basis und Basis plus freiwillig. Es können bis zu 3 Trimesterkurse besucht werden.
-1
+## V. Kombiniertes Brückenangebot Vorlehre A
 
-V. Kombiniertes Brückenangebot Vorlehre A
-§ 30.
+###### § 30 Zeugnistermine
 
-Zeugnistermine
+<sup>1</sup> Die Zeugnisse werden am Ende des Schuljahres ausgestellt.
 
-Die Zeugnisse werden am Ende des Schuljahres ausgestellt.
-2
-Auf Wunsch einer mündigen Schülerin bzw. eines mündigen Schülers oder der Inhaberin bzw. Inhabers der elterlichen Sorge wird ein
-Zwischenzeugnis auf den 31. Januar ausgestellt.
-1
+<sup>2</sup> Auf Wunsch einer mündigen Schülerin bzw. eines mündigen Schülers oder der Inhaberin bzw. Inhabers der elterlichen Sorge wird ein Zwischenzeugnis auf den 31. Januar ausgestellt.
 
-§ 31.
+###### § 31 Notenperiode
 
-Notenperiode
+<sup>1</sup> Die Notenperiode für das Zwischenzeugnis dauert vom Schulbeginn bis zum Semesterwechsel.
 
-Die Notenperiode für das Zwischenzeugnis dauert vom Schulbeginn
-bis zum Semesterwechsel.
-2
-Die Notenperiode für das Abschlusszeugnis dauert vom Schulbeginn
-bis zum Ende des Schuljahres.
-1
+<sup>2</sup> Die Notenperiode für das Abschlusszeugnis dauert vom Schulbeginn bis zum Ende des Schuljahres.
 
-§ 32.
+###### § 32 Notenabschluss
 
-Notenabschluss
+<sup>1</sup> Der Notenabschluss für das Zwischenzeugnis ist der Semesterwechsel.
 
-Der Notenabschluss für das Zwischenzeugnis ist der Semesterwechsel.
-2
-Der Notenabschluss für das Abschlusszeugnis ist zwei Wochen vor
-Ende des Schuljahres.
-1
+<sup>2</sup> Der Notenabschluss für das Abschlusszeugnis ist zwei Wochen vor Ende des Schuljahres.
 
-§ 33.
+###### § 33 Termine für die Berichte über das Lern-, Arbeits- und Sozialverhalten
 
-Termine für die Berichte über das Lern-, Arbeits- und
-Sozialverhalten
+<sup>1</sup> Die Schülerinnen und Schüler erhalten den Bericht über das Lern-, Arbeits- und Sozialverhalten am 31. Januar und am Ende des Schuljahres.
 
-Die Schülerinnen und Schüler erhalten den Bericht über das Lern-,
-Arbeits- und Sozialverhalten am 31. Januar und am Ende des Schuljahres.
-1
+###### § 34 Schulunterricht und Fächerbereiche
 
-§ 34.
+<sup>1</sup> Die Schülerinnen und Schüler besuchen während zwei Tagen pro Woche den Schulunterricht.
 
-Schulunterricht und Fächerbereiche
+<sup>2</sup> Die Fächerbereiche für den Schulunterricht sind Deutsch und Mathematik. Im Weiteren beschäftigen sich die Schülerinnen und Schüler im Schulunterricht mit Lerninhalten, die in Bezug zu ihrem Praktikum und ihrer weiteren Ausbildung stehen.
 
-Die Schülerinnen und Schüler besuchen während zwei Tagen pro
-Woche den Schulunterricht.
-2
-Die Fächerbereiche für den Schulunterricht sind Deutsch und Mathematik. Im Weiteren beschäftigen sich die Schülerinnen und Schüler im Schulunterricht mit Lerninhalten, die in Bezug zu ihrem Praktikum und ihrer weiteren Ausbildung stehen.
-1
+###### § 35 Anwendbarkeit der Allgemeinen Bestimmungen
 
-7
+<sup>1</sup> Die §§ 10–12 der Allgemeinen Bestimmungen dieser Verordnung finden keine Anwendung.
 
-413.410
-§ 35.
+# B. Schluss- und Übergangsbestimmungen
 
-Mittelschulen
+###### § 36
 
-Anwendbarkeit der Allgemeinen Bestimmungen
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2000/2001 am 14. August 2000 wirksam.[^3]
 
-Die §§ 10–12 der Allgemeinen Bestimmungen dieser Verordnung
-finden keine Anwendung.
-1
+KB 26.08.2000
 
-B. Schluss- und Übergangsbestimmungen
-§ 36.
-Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schul jahres 2000/2001 am 14. August 2000 wirksam. 3)
-1
+# Änderungstabelle - Nach Beschluss
 
-3)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.08.2000 | 14.08.2000 | Erlass | Erstfassung | KB 26.08.2000 |
+| 20.01.2009 | 03.12.2009 | § 13 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | Erlasstitel | geändert | - |
+| 10.01.2012 | 13.08.2012 | Titel A. | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 1 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 4 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 6 Abs. 2 | eingefügt | - |
+| 10.01.2012 | 13.08.2012 | § 7 | Titel geändert | - |
+| 10.01.2012 | 13.08.2012 | § 7 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 7 Abs. 2 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 7 Abs. 3 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 10 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 11 | Titel geändert | - |
+| 10.01.2012 | 13.08.2012 | § 11 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 12 | Titel geändert | - |
+| 10.01.2012 | 13.08.2012 | § 12 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 14 Abs. 1 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 21 | Titel geändert | - |
+| 10.01.2012 | 13.08.2012 | § 21 Abs. 1, lit. f) | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 21 Abs. 3 | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 22 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 23 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 24 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 25 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 26 Abs. 2, lit. d) | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 26 Abs. 3, lit. f) | geändert | - |
+| 10.01.2012 | 13.08.2012 | § 27 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 28 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 29 | totalrevidiert | - |
+| 10.01.2012 | 13.08.2012 | § 29a | eingefügt | - |
 
-8
+# Änderungstabelle - Nach Artikel
 
-Publiziert am 26. 8. 2000.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.08.2000 | 14.08.2000 | Erstfassung | KB 26.08.2000 |
+| Erlasstitel | 10.01.2012 | 13.08.2012 | geändert | - |
+| Titel A. | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 1 Abs. 1 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 4 Abs. 1 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 6 Abs. 2 | 10.01.2012 | 13.08.2012 | eingefügt | - |
+| § 7 | 10.01.2012 | 13.08.2012 | Titel geändert | - |
+| § 7 Abs. 1 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 7 Abs. 2 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 7 Abs. 3 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 10 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 11 | 10.01.2012 | 13.08.2012 | Titel geändert | - |
+| § 11 Abs. 1 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 12 | 10.01.2012 | 13.08.2012 | Titel geändert | - |
+| § 12 Abs. 1 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 13 Abs. 1 | 20.01.2009 | 03.12.2009 | geändert | - |
+| § 14 Abs. 1 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 21 | 10.01.2012 | 13.08.2012 | Titel geändert | - |
+| § 21 Abs. 1, lit. f) | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 21 Abs. 3 | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 22 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 23 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 24 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 25 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 26 Abs. 2, lit. d) | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 26 Abs. 3, lit. f) | 10.01.2012 | 13.08.2012 | geändert | - |
+| § 27 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 28 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 29 | 10.01.2012 | 13.08.2012 | totalrevidiert | - |
+| § 29a | 10.01.2012 | 13.08.2012 | eingefügt | - |
+
+[^1]: SG 410.100.
+[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^3]: Publiziert am 26. 8. 2000.
