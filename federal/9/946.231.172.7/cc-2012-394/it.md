@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2012-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120718/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120718-it-pdf-a.pdf"
+version: "2012-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 18 luglio 2012)
+dell’8 giugno 2012 (Stato 15 agosto 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1386,8 +1386,8 @@ Capo della direzione della
 sicurezza politica; coinvolto nella
 repressione dei manifestanti.
 
-Aggiornato dal n. I cpv. 1 dell’O del DFE del 16 lug. 2012, in vigore dal 18 lug. 2012
-(RU 2012 4061).
+Aggiornato dal n. I cpv. 1 dell’O del DFE del 16 lug. 2012 (RU 2012 4061) e dal n. I
+dell’O del DFE del 13 ago. 2012, in vigore dal 15 ago. 2012 (RU 2012 4375).
 
 25
 
@@ -2519,7 +2519,8 @@ Hassan
 103. Makhmoud alKhattib
 104. Mohamed Heikmat
 Ibrahim
-105. Nasser Al-Ali
+105. Nasr al-Ali
+(alias Nasser AlAli )
 
 106. Mehran (auch
 Mahran) Khwanda
@@ -2574,10 +2575,13 @@ Capo della sezione operativa
 (direzione della sicurezza politica);
 responsabile della detenzione e
 tortura di detenuti.
-Capo della sezione regionale di
-Deraa (direzione della sicurezza
-politica); responsabile della
-detenzione e tortura di detenuti.
+Generale di brigata; Responsabile
+del sito di Dar’a dall’aprile 2012
+(ex-direttore della sezione di
+Homs) della Direzione della
+sicurezza politica. Responsabile
+della tortura di oppositori in stato
+di detenzione.
 Proprietario della compagnia di
 trasporti Qadmous Transport Co.
 Fornisce sostegno logistico alla
@@ -2834,6 +2838,21 @@ passaporto/carta d’identità)
 129. Bouthaina Shaaban
 (alias Buthaina
 Shaaban)
+130. Sha’afiq Masa
+
+131. Burhan Qadour
+
+132. Salah Hamad
+
+133. Muhammad
+(o: Mohammed)
+Khallouf (alias
+Abou Ezzat)
+
+134. Riad al-Ahmed
+
+135. Abdul Salam Fajr
+Mahmoud
 
 Nata nel 1953 a Homs,
 Siria
@@ -2849,6 +2868,315 @@ per il regime.
 Consigliere politico e per i media
 del presidente dal luglio 2008, in
 quanto tale associata alla repressione violenta contro la popolazione.
+Generale di brigata; Direttore della
+sezione 215 (Damasco) dei Servizi
+d’informazione dell’esercito.
+Responsabile della tortura di
+oppositori in stato di detenzione.
+Partecipa alla repressione contro i
+civili.
+Generale di brigata; Direttore della
+sezione 291 (Damasco) dei Servizi
+d’informazione dell’esercito.
+Responsabile della tortura di
+oppositori in stato di detenzione.
+Generale di brigata; Vicedirettore
+della sezione 291 dei Servizi
+d’informazione dell’esercito.
+Responsabile della tortura di
+oppositori in stato di detenzione.
+Generale di brigata; Direttore della
+sezione 235, detta « Palestina »
+(Damasco), dei Servizi d’informazione dell’esercito, che è al
+centro del dispositivo di repressione dell’esercito. Partecipa
+direttamente alla repressione
+contro gli oppositori. Responsabile
+della tortura di oppositori in stato
+di detenzione.
+Maggior Generale; Direttore della
+sezione di Latakia dei Servizi
+d’informazione dell’esercito.
+Responsabile della tortura e
+dell’omicidio di oppositori in stato
+di detenzione.
+Generale di brigata; Direttore della
+sezione di Bab Tuma (Damasco)
+dei Servizi d’informazione
+dell’esercito. Responsabile della
+tortura di oppositori in stato di
+detenzione.
+
+39
+
+946.231.172.7
+
+Nome (ed eventuali
+pseudonimi)
+
+136. Jawdat al-Ahmed
+
+137. Qusay Mihoub
+
+138. Suhail Al-Abdullah
+
+139. Khudr Khudr
+
+140. Ibrahim Ma’ala
+
+141. Firas Al-Hamed
+
+142. Hussam Luqa
+
+143. Taha Taha
+
+144. Bassel Bilal
+
+40
+
+Commercio con l'estero
+
+Informazioni sull’identità (data e
+luogo di nascita, numero di
+passaporto/carta d’identità)
+
+Funzione o motivi
+
+Generale di brigata; Direttore della
+sezione di Homs dei Servizi
+d’informazione dell’aviazione.
+Responsabile della tortura di
+oppositori in stato di detenzione.
+Colonnello; Direttore della sezione
+di Dar’a (inviato da Damasco a
+Dar’a all’inizio delle manifestazioni in tale città) dei Servizi
+d’informazione dell’aviazione.
+Responsabile della tortura di
+oppositori in stato di detenzione.
+Colonnello; Direttore della sezione
+di Latakia dei Servizi d’informazione dell’aviazione. Responsabile della tortura di oppositori in
+stato di detenzione.
+Generale di brigata; Direttore della
+sezione di Latakia dei Servizi
+d’informazione generali. Responsabile della tortura di oppositori in
+stato di detenzione.
+Generale di brigata; Direttore della
+sezione 285 (Damasco) dei Servizi
+d’informazione generali (ha
+sostituito il Gen. brig. Hussam
+Fendi alla fine del 2011). Responsabile della tortura di oppositori in
+stato di detenzione.
+Generale di brigata; Direttore della
+sezione 318 (Homs) del Servizio
+informazioni generali. Responsabile della tortura di oppositori in
+stato di detenzione.
+Generale di brigata; Direttore della
+sezione di Homs dall’aprile 2012
+(succeduto al Gen. Brig. Nasr
+al-Ali) della Direzione della
+sicurezza politica. Responsabile
+della tortura di oppositori in stato
+di detenzione.
+Generale di brigata; Responsabile
+del sito della sezione di Latakia
+della Direzione della sicurezza
+politica. Responsabile della tortura
+di oppositori in stato di detenzione.
+Ufficiale di polizia presso la
+prigione centrale di Idlib; ha
+partecipato direttamente ad atti di
+tortura nei confronti di oppositori
+detenuti nella prigione centrale di
+Idlib.
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità (data e
+luogo di nascita, numero di
+passaporto/carta d’identità)
+
+145. Ahmad Kafan
+
+146. Bassam al-Misri
+
+147. Ahmed alJarroucheh
+
+Anno di nascita: 1957
+
+148. Michel Kassouha
+Data di nascita:
+(alias Ahmed
+1° febbraio 1948
+Salem; alias Ahmed
+Salem Hassan)
+
+Funzione o motivi
+
+Ufficiale di polizia presso la
+prigione centrale di Idlib; ha
+partecipato direttamente ad atti di
+tortura nei confronti di oppositori
+detenuti nella prigione centrale di
+Idlib.
+Ufficiale di polizia presso la
+prigione centrale di Idlib; ha
+partecipato direttamente ad atti di
+tortura nei confronti di oppositori
+detenuti nella prigione centrale di
+Idlib.
+Direttore della sezione esterna
+delle informazioni generali
+(sezione 279). A questo titolo, è
+responsabile del dispositivo delle
+informazioni generali presso le
+ambasciate siriane. Partecipa
+direttamente alla repressione
+attuata dalle autorità siriane contro
+gli oppositori ed è incaricato in
+particolare della repressione
+dell’opposizione siriana all’estero.
+Membro dei servizi di sicurezza
+siriani dall’inizio degli anni 1970,
+è coinvolto nella lotta contro gli
+oppositori in Francia e in Germania. Da marzo 2006 è responsabile
+delle relazioni della sezione 273
+delle informazioni generali siriane.
+Dirigente storico, è vicino al
+direttore delle informazioni generali Ali Mamlouk, uno dei principali dirigenti della sicurezza del
+regime già sottoposto a delle
+sanzioni. Sostiene direttamente la
+repressione condotta dal regime
+contro gli oppositori ed è incaricato in particolare della repressione dell’opposizione siriana
+all’estero.
+
+41
+
+946.231.172.7
+
+Nome (ed eventuali
+pseudonimi)
+
+149. Ghassan Jaoudat
+
+Ismail
+
+Commercio con l'estero
+
+Informazioni sull’identità (data e
+luogo di nascita, numero di
+passaporto/carta d’identità)
+
+Funzione o motivi
+
+Anno di nascita: 1960
+Luogo di origine:
+Derikich, regione di
+Tartus.
+
+Generale; Responsabile della
+sezione delle missioni del Servizio
+informazioni dell’aviazione, che
+gestisce, in cooperazione con la
+sezione delle operazioni speciali,
+le truppe scelte del Servizio
+informazioni dell’aviazione, che
+svolgono un ruolo importante nella
+repressione condotta dal regime. A
+questo titolo Ghassan Jaoudat
+Ismail fa parte dei responsabili
+militari che mettono in pratica
+direttamente la repressione condotta dal regime contro gli oppositori.
+Generale; Diplomato alla scuola di
+guerra di Aleppo, Capo della
+sezione informazioni del Servizio
+informazioni dell’aviazione (dal
+2012), vicino a Daoud Rajah,
+ministro della difesa siriano. Per le
+funzioni svolte presso il Servizio
+informazioni dell’aviazione, Amer
+al- Achi è implicato nella repressione dell’opposizione siriana.
+Generale; Vicino a Maher alAssad, fratello minore del presidente. Ha svolto la parte essenziale
+della sua carriera nella Guardia
+repubblicana. Nel 2010 è stato
+integrato nella sezione interna
+(o sezione 251) delle Informazioni
+generali, incaricata di lottare
+contro l’opposizione politica.
+Quale uno dei suoi principali
+responsabili, il Generale Mohammed Ali partecipa direttamente alla
+repressione contro gli oppositori.
+Generale; Capo di Stato maggiore
+dell’aviazione dal 2010. Comanda
+le operazioni aeree contro gli
+oppositori.
+Generale in pensione e dirigente
+storico del Servizio informazioni
+dell’aviazione, di cui ha assunto il
+comando all’inizio degli anni
+2000. È stato nominato consigliere
+politico e di sicurezza del Presidente nel 2006. Quale consigliere
+politico e di sicurezza del presidente siriano, Ezzedine Ismael è
+implicato nella politica repressiva
+condotta dal regime contro gli
+oppositori.
+
+150. Amer al- Achi
+(alias Amis al Ashi;
+alias Ammar Aachi;
+alias Amer Ashi)
+
+151. Mohammed Ali
+Nasr (o: Mohammed Ali Naser)
+
+Anno di nascita:
+1964 circa
+
+152. Issam Hallaq
+
+153. Ezzedine Ismael
+
+42
+
+Anno di nascita:
+metà degli anni 1940
+(probabilmente 1947).
+Luogo di nascita:
+Bastir. Regione di Jableh.
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome (ed eventuali
+pseudonimi)
+
+154. Samir Joumaa
+(alias Abou Sami)
+
+Informazioni sull’identità (data e
+luogo di nascita, numero di
+passaporto/carta d’identità)
+
+Funzione o motivi
+
+Anno di nascita:
+1962 circa
+
+Da circa 20 anni è il direttore di
+gabinetto di Mohammad Nassif
+Kheir Bek, uno dei principali
+consiglieri di sicurezza di Bachar
+al-Assad (che occupa ufficialmente l’incarico di assistente del
+vicepresidente Farouk al-Chareh).
+La sua vicinanza a Bachar al-Asad
+e Mohammed Nassif Kheir Bek
+implica Samir Joumaa nella
+politica repressiva condotta dal
+regime contro gli oppositori.
 
 B. Imprese e organizzazioni
 Nome
@@ -2927,7 +3255,7 @@ Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 
-39
+43
 
 946.231.172.7
 
@@ -2964,7 +3292,7 @@ Company)
 
 16. Ramak Constructions Co.
 
-40
+44
 
 Commercio con l'estero
 
@@ -3128,7 +3456,7 @@ manifestanti.
 
 Quotidiano che partecipa a campagne di disinformazione e incitazione alla violenza contro i manifestanti.
 
-41
+45
 
 946.231.172.7
 
@@ -3195,7 +3523,7 @@ Box 60694, Damasco Tel:
 +963 11 3141634; E-mail:
 info@gpc-sy.com
 
-42
+46
 
 Motivi
 
@@ -3324,7 +3652,7 @@ del regime.
 Joint venture della GPC. Fornisce
 sostegno finanziario al regime.
 
-43
+47
 
 946.231.172.7
 
@@ -3430,7 +3758,7 @@ P.O.B. 2254
 44. Ministero della
 difesa
 
-44
+48
 
 Umayyad Square,
 Damasco;
@@ -3534,12 +3862,70 @@ e-mail;
 «SCOTRACO»
 scot50@scs-net.org
 
-45
+49
 
 946.231.172.7
 
+Nome
+
 Commercio con l'estero
 
+Indirizzo
+
+Motivi
+
+50. Drex Technologies
+S.A.
+
+Data di costituzione:
+4 luglio 2000
+Numero di costituzione:
+394678
+Direttore: Rami Makhlouf
+Agente registrato:
+Mossack Fonseca & Co
+(BVI) Ltd
+
+51. Cotton Marketing
+Organisation
+
+Indirizzo: Bab Al-Faraj
+P.O. Box 729, Aleppo
+Tel.: +963 21 223 9495,
++963 21 223 9496,
++963 21 223 9497,
++963 21 223 9498
+Cmo-aleppo@mail.sy
+www.cmo.gov.sy
+Al-Mohafazeh Square,
+P.O. Box 417,
+Damasco Siria
+Tel: +963112240774
+
+Drex Technologies appartiene
+interamente a Rami Makhlouf, che
+è già soggetto a sanzioni per il
+sostegno finanziario fornito al
+regime siriano. Rami Makhlouf
+utilizza la Drex Technologies per
+facilitare e gestire le sue partecipazioni finanziarie internazionali,
+compresa una quota di maggioranza di SyriaTel, ugualmente sottoposta a delle sanzioni in quanto
+fornisce anch’essa sostegno finanziario al regime siriano.
+Impresa statale. Fornisce sostegno
+finanziario al regime siriano.
+
+52. Syrian Arab Airlines (alias. SAA,
+alias Syrian Air)
+
+50
+
+Società pubblica controllata dal
+regime. Sostiene finanziariamente
+il regime
+
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
 Allegato 820
 (art. 9)
 
@@ -3597,8 +3983,6 @@ prezzo di vendita è superiore a 65 CHF per litro
 
 20
 
-46
-
 Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
 Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a
 90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il
@@ -3618,9 +4002,11 @@ preziosi
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal 18 lug.
 2012 (RU 2012 4061).
 
-Provvedimenti nei confronti della Siria
+51
 
 946.231.172.7
+
+Commercio con l'estero
 
 Voce di tariffa
 doganale:
@@ -3677,9 +4063,6 @@ Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a
 
 97
 
-Oggetti d’arte, da collezione o di antichità
-Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
-
 ex 4015 19 00,
 ex 4015 90 00,
 ex 6112 20 00,
@@ -3693,6 +4076,8 @@ ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
 
+52
+
 Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
 loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
 superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
@@ -3701,9 +4086,10 @@ sono superiori a 20 000 CHF
 Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
 1000 CHF
 
-47
+Oggetti d’arte, da collezione o di antichità
+Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
 
-946.231.172.7
+Provvedimenti nei confronti della Siria
 
 Voce di tariffa
 doganale:
@@ -3738,9 +4124,7 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-48
-
-Commercio con l'estero
+946.231.172.7
 
 Designazione delle merci
 
@@ -3748,14 +4132,10 @@ Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
 per casinò ed i giochi azionati da monete o banconote, se il prezzo
 unitario di vendita è superiore a 600 CHF
 
-Provvedimenti nei confronti della Siria
+53
 
 946.231.172.7
 
-49
-
-946.231.172.7
-
-50
+54
 
 Commercio con l'estero
