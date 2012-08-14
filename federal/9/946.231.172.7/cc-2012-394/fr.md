@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2012-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120718-fr-pdf-a.pdf"
+version: "2012-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 18 juillet 2012)
+du 8 juin 2012 (Etat le 15 août 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1445,8 +1445,8 @@ Mahir Al-Assad; impliqué
 dans la répression contre les
 manifestants.
 
-Mise à jour selon le ch. I al. 1 de l’O du DFE du 16 juil. 2012, en vigueur depuis le
-18 juil. 2012 (RO 2012 4061).
+Mise à jour selon le ch. I al. 1 de l’O du DFE du 16 juil. 2012 (RO 2012 4061) et le ch. I
+de l’O du DFE du 13 août 2012, en vigueur depuis le 15 août 2012 (RO 2012 4375).
 
 946.231.172.7
 
@@ -2697,7 +2697,8 @@ torture de prisonniers.
 
 Nom (et alias éventuels)
 
-105. Nasser Al-Ali
+105. Nasr al-Ali (alias
+Nasser Al-Ali)
 
 106. Mehran (ou Mahran)
 Khwanda
@@ -2727,13 +2728,13 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
-Chef de la section régionale
-de Deraa (Direction de la
-sécurité politique); en tant
-que chef de la section régionale de Deraa de la Direction
-de la sécurité politique,
-responsable de la détention et
-de la torture de prisonniers.
+Général de brigade; responsable du site de Deraa depuis
+avril 2012 (ex-directeur de la
+branche de Homs) de la
+Direction de la sécurité
+politique. Responsable de la
+torture d’opposants placés en
+détention.
 né le 11.05.1938;
 Propriétaire de la compagnie
 Passeports: no 3298 858, a
@@ -3006,6 +3007,360 @@ violente contre la population.
 
 Mesures à l’encontre de la Syrie
 
+Nom (et alias éventuels)
+
+130. Sha’afiq Masa
+
+131. Burhan Qadour
+
+132. Salah Hamad
+
+133. Muhammad (ou:
+Mohammed) Khallouf
+(alias Abou Ezzat)
+
+134. Riad al-Ahmed
+
+135. Abdul Salam Fajr
+
+Mahmoud
+
+136. Jawdat al-Ahmed
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Général de brigade; Directeur de la branche 215
+(Damas) du Service de
+renseignement de l’armée de
+terre. Responsable de la
+torture d’opposants placés en
+détention. Participe à la
+répression menée contre des
+civils.
+Général de brigade; Directeur de la branche 291
+(Damas) du Service de
+renseignement de l’armée de
+terre. Responsable de la
+torture d’opposants placés en
+détention.
+Général de brigade; Directeur adjoint de la Branche
+291 du Service de renseignement de l’armée de terre.
+Responsable de la torture
+d’opposants placés en
+détention.
+Général de brigade; Directeur de la branche 235 dite
+«Palestine» (Damas) du
+Service de renseignement de
+l’armée de terre, qui est au
+cœur du dispositif répressif
+de l’armée. Participe directement à la répression menée
+contre les opposants.
+Responsable de la torture
+d’opposants placés en
+détention.
+Major Général; Directeur de
+
+la branche de Lattaquié du
+Service de renseignement
+de l’armée de terre.
+Responsable de la torture et
+de l’assassinat d’opposants
+placés en détention.
+Général de brigade; Directeur de la branche de Bab
+Touma (Damas) du Service
+de renseignement de
+l’armée de l’air. Responsable de la torture d’opposants placés en détention.
+Général de brigade; Directeur de la branche de Homs
+du Service de renseignement
+de l’armée de l’air. Respon-
+
+43
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+137. Qusay Mihoub
+
+138. Suhail Al-Abdullah
+
+139. Khudr Khudr
+
+140. Ibrahim Ma’ala
+
+141. Firas Al-Hamed
+
+142. Hussam Luqa
+
+143. Taha Taha
+
+44
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+sable de la torture d’opposants placés en détention.
+Colonel; Directeur de la
+branche de Deraa (envoyé de
+Damas à Deraa au début des
+manifestations dans cette
+ville) du Service de renseignement de l’armée de l’air.
+Responsable de la torture
+d’opposants placés en
+détention.
+Colonel; Directeur de la
+branche de Lattaquié du
+Service de renseignement de
+l’armée de l’air. Responsable
+de la torture d’opposants
+placés en détention.
+Général de brigade; Directeur de la branche de Lattaquié du Service des Renseignements généraux.
+Responsable de la torture
+d’opposants placés en
+détention.
+Général de brigade; Directeur de la branche 285
+(Damas) du Service des
+Renseignements généraux
+(a remplacé le général de
+brigade Hussam Fendi à la
+fin 2011). Responsable de la
+torture d’opposants placés en
+détention.
+Général de brigade; Directeur de la branche 318
+(Homs) du Service des Renseignements généraux. Responsable de la torture d’opposants placés en détention.
+Général de brigade; Directeur de la branche de Homs
+depuis avril 2012 (succède
+au général de brigade Nasr
+al-Ali) de la Direction de la
+sécurité politique. Responsable de la torture d’opposants placés en détention.
+Général de brigade; Responsable du site de la branche de
+Lattaquié de la Direction de
+la sécurité politique. Responsable de la torture d’opposants placés en détention.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+144. Bassel Bilal
+
+145. Ahmad Kafan
+
+146. Bassam al-Misri
+
+147. Ahmed al-Jarroucheh
+
+Année de naissance: 1957
+
+148. Michel Kassouha (alias
+Ahmed Salem; alias
+Ahmed Salem Hassan)
+
+Date de naissance:
+1er février 1948
+
+Fonction resp. motifs
+
+Officier de police à la prison
+centrale d’Idlib. A participé
+directement à des actes de
+tortures pratiqués sur des
+opposants détenus à la prison
+centrale d’Idlib.
+Officier de police à la prison
+centrale d’Idlib. A participé
+directement à des actes de
+tortures pratiqués sur des
+opposants détenus à la prison
+centrale d’Idlib.
+Officier de police à la prison
+centrale d’Idlib. A participé
+directement à des actes de
+tortures pratiqués sur des
+opposants détenus à la prison
+centrale d’Idlib.
+Directeur de la branche
+extérieure des Renseignements généraux
+(branche 279). Il est, à ce
+titre, responsable du dispositif des Renseignements
+généraux au sein des ambassades syriennes. Il participe
+directement à la répression
+mise en œuvre par les autorités syriennes contre les
+opposants et est notamment
+chargé de la répression de
+l’opposition syrienne de
+l’étranger.
+Membre des services de
+sécurité syriens depuis le
+début des années 1970, il est
+impliqué dans la lutte contre
+les opposants en France et en
+Allemagne. Il est, depuis
+mars 2006, responsable des
+relations de la branche 273
+des Renseignements généraux syriens. Cadre historique, il est proche du directeur des Renseignements
+généraux Ali Mamlouk, l’un
+des principaux responsables
+de la sécurité du régime
+syrien, qui est déjà soumis
+aux mesures de sanctions.
+Il soutient directement la
+répression menée par le
+régime contre les opposants
+et est notamment chargé de
+
+45
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+149. Ghassan Jaoudat Ismail Année de naissance: 1960
+Lieu d’origine:
+Derikich, région de Tartous.
+
+150. Amer al-Achi (alias.
+Amis al Ashi; alias
+Ammar Aachi; alias
+Amer Ashi)
+
+151. Mohammed Ali Nasr
+(ou: Mohammed Ali
+Naser)
+
+Année de naissance:
+vers 1964
+
+152. Issam Hallaq
+
+153. Ezzedine Ismael
+
+46
+
+Année de naissance:
+
+Fonction resp. motifs
+
+la répression de l’opposition
+syrienne de l’étranger.
+Général; Responsable de la
+branche des missions du
+Service de renseignement de
+l’armée de l’air, qui gère, en
+coopération avec la branche
+des opérations spéciales, les
+troupes d’élites du Service de
+renseignement de l’armée de
+l’air, qui jouent un rôle
+important dans la répression
+conduite par le régime. À ce
+titre, Ghassan Jaoudat Ismail
+fait partie des responsables
+militaires qui mettent en
+œuvredirectement la répression menée par le régime
+contre les opposants.
+Général; diplômé de l’école
+de guerre d’Alep, chef de la
+branche renseignement du
+Service de renseignement de
+l’armée de l’air (depuis
+2012), proche de Daoud
+Rajah, ministre de la défense
+syrien. Par ses fonctions au
+sein du Service de renseignement de l’armée de l’air,
+Amer al-Achi est impliqué
+dans la répression de
+l’opposition syrienne.
+Général; proche de Maher alAssad, frère cadet du président. Il a effectué l’essentiel
+de sa carrière au sein de la
+Garde républicaine. Il a
+intégré en 2010 la branche
+intérieure (ou branche 251)
+des Renseignements généraux, qui est chargée de lutter
+contre l’opposition politique.
+Étant l’un des principaux
+responsables de celle-ci, le
+général Mohammed Ali
+participe directement à la
+répression menée contre les
+opposants.
+Général; Chef d’État-major
+de l’armée de l’air depuis
+2010. Commande les opérations aériennes menées
+contre les opposants.
+Général à la retraite et cadre
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+154. Samir Joumaa (alias
+Abou Sami)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+milieu des années 40
+(probablement 1947).
+Lieu de naissance:
+Bastir, région de Jableh
+
+historique du Service de
+renseignement de l’armée de
+l’air, dont il a pris la tête au
+début des années 2000. Il a
+été nommé conseiller pour
+les questions politiques et de
+sécurité du Président en
+2006. En tant que conseiller
+en matière de politique et de
+sécurité du président syrien,
+Ezzedine Ismael est impliqué
+dans la politique répressive
+menée par le régime contre
+les opposants.
+Il est depuis près de 20 ans
+directeur de cabinet de
+Mohammad Nassif Kheir
+Bek, l’un des principaux
+conseillers de Bachar alAssad en matière de sécurité
+(il occupe officiellement la
+fonction d’adjoint du vice
+président Farouk al-Chareh).
+Sa proximité avec Bachar alAssad et Mohammed Nassif
+Kheir Bek fait qu’il est
+impliqué dans la politique
+répressive menée par le
+régime contre les opposants.
+
+Année de naissance:
+vers 1962
+
 B. Entreprises et entités
 Nom
 
@@ -3025,6 +3380,40 @@ International
 Group)
 
 3.
+
+Adresse
+
+P.O. Box 108, Damas;
+Tél.: (+ 963) 11 2110059,
++963 11 211004;
+Fax: +963 93 3333149
+Baghdad Street,
+P.O. Box 8254, Damas;
+Tél.: +963 11 2316675;
+Fax: +963 11 2318875;
+Site Internet:
+www.hamshointl. com;
+Adresse électronique:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Motifs
+
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Mohamed
+Hamcho ou Hamsho; source de
+financement pour le régime.
+
+47
+
+946.231.172.7
+
+Nom
 
 4.
 
@@ -3058,34 +3447,18 @@ de la révolution
 
 11. Cham Investment
 Group
+12. Real Estate Bank
+
+13. Addounia TV (ou
+Dounia TV)
+
+48
+
+Commerce extérieur
 
 Adresse
 
-P.O. Box 108, Damas;
-Tél.: (+ 963) 11 2110059,
-+963 11 211004;
-Fax: +963 93 3333149
-Baghdad Street,
-P.O. Box 8254, Damas;
-Tél.: +963 11 2316675;
-Fax: +963 11 2318875;
-Site Internet:
-www.hamshointl. com;
-Adresse électronique:
-info@hamshointl.com;
-hamshogroup@yahoo.com
-
 Motifs
-
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Mohamed
-Hamcho ou Hamsho; source de
-financement pour le régime.
 
 Société de travaux publics sous le
 contrôle de Riyad Chaliche et du
@@ -3117,17 +3490,32 @@ Filiale de la Holding Cham Entité économique finançant le
 régime.
 PO Box 9525;
 Tél.: +963 11 9962
-
-43
+Insurance Bldg. Yousef
+Banque d’État apportant un soutien
+Al-azmeh sqr. Damas, PO financier au régime.
+Box: 2337 Damas, Syrian
+Arab Republic;
+Tél.: +963 11 2456777 et
+2218602;
+Fax: +963 11 2237938 et
+2211186;
+Adresse électronique
+de la banque:
+Publicrelations@reb.sy;
+Site web: www.reb.sy
+Addounia TV a incité à la violence
+Tél.: +963 11 5667274,
+contre la population civile en Syrie.
++963 11 5667271;
+Fax: +963 11 5667272
+Site web:
+http://www.addounia.tv
 
 946.231.172.7
 
+Mesures à l’encontre de la Syrie
+
 Nom
-
-12. Real Estate Bank
-
-13. Addounia TV (ou
-Dounia TV)
 
 14. Cham Holding
 
@@ -3141,31 +3529,12 @@ East Company)
 (ou Soroh Al Cham
 Company)
 
-44
-
-Commerce extérieur
+18. Syriatel
 
 Adresse
 
 Motifs
 
-Insurance Bldg. Yousef
-Al-azmeh sqr. Damas, PO
-Box: 2337 Damas, Syrian
-Arab Republic;
-Tél.: +963 11 2456777 et
-2218602;
-Fax: +963 11 2237938 et
-2211186;
-Adresse électronique
-de la banque:
-Publicrelations@reb.sy;
-Site web: www.reb.sy
-Tél.: +963 11 5667274,
-+963 11 5667271;
-Fax: +963 11 5667272
-Site web:
-http://www.addounia.tv
 Cham Holding Building
 Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq, P.O Box 9525;
 Tél.: +963 11 9962,
@@ -3200,12 +3569,12 @@ sorohco@gmail.com;
 Site web:
 http://sites.google.com/
 site/sorohco
-
-Banque d’État apportant un soutien
-financier au régime.
-
-Addounia TV a incité à la violence
-contre la population civile en Syrie.
+Thawra Street, Ste Building 6e étage, BP 2900;
+Tél.: +963 11 6126270;
+Fax: +963 11 23739719;
+Adresse électronique:
+info@syriatel.com.sy;
+Site web: http://syriatel.sy
 
 Contrôlée par Rami Makhlouf;
 première société holding de Syrie,
@@ -3226,41 +3595,45 @@ d’articles connexes destinés à
 l’armement; société détenue à
 100 % par Rami Makhlouf.
 
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
-
-Adresse
-
-18. Syriatel
-
 Contrôlée par Rami Makhlouf;
 apporte un soutien financier au
 régime; verse 50 % de ses bénéfices au gouvernement par le biais de
 son contrat de licence.
 
-19.
+49
+
+946.231.172.7
+
+Nom
+
+Commerce extérieur
+
+Adresse
+
+19. Commercial Bank
+of Syria
 
 Banque d’État apportant un soutien
 financier au régime.
 
 20.
 
+Chaîne de télévision participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
+
 21.
 
 22.
 
-Thawra Street, Ste Building 6e étage, BP 2900;
-Tél.: +963 11 6126270;
-Fax: +963 11 23739719;
-Adresse électronique:
-info@syriatel.com.sy;
-Site web: http://syriatel.sy
-Commercial Bank
+23.
+
+24.
+
+50
+
 - Succursale de Damas,
-of Syria
 P.O. Box 2231, Moawiya
 St., Damas; P.O. Box 933,
 Yousef Azmeh Square,
@@ -3303,13 +3676,18 @@ SSRC, Scientific
 Studies and
 Research Center; ou
 Centre de Recherche de Kaboun
+Business Lab
+Maysat Square Al Rasafi
+Street, Bldg. 9,
+P.O. Box 7155, Damas;
+Tél.: +963 11 2725499;
+Fax: +963 11 2725399
+Industrial Solutions Baghdad Street 5, P.O.
+Box 6394, Damas
+Tél. /fax:
++963 11 4471080
 
 Motifs
-
-Chaîne de télévision participant à
-des campagnes de désinformation
-et d’incitation à la violence contre
-les manifestants.
 
 Quotidien de presse participant à
 des campagnes de désinformation
@@ -3321,15 +3699,18 @@ matériels servant directement à la
 surveillance et la répression des
 manifestants.
 
-45
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
 
 946.231.172.7
 
+Mesures à l’encontre de la Syrie
+
 Nom
-
-23. Business Lab
-
-24. Industrial Solutions
 
 25. Mechanical Construction Factory
 (MCF)
@@ -3345,23 +3726,12 @@ Corporation (GPC)
 30. Al Furat Petroleum
 Company
 
-46
-
-Commerce extérieur
+31. Industrial Bank
 
 Adresse
 
 Motifs
 
-Maysat Square Al Rasafi
-Street, Bldg. 9,
-P.O. Box 7155, Damas;
-Tél.: +963 11 2725499;
-Fax: +963 11 2725399
-Baghdad Street 5, P.O.
-Box 6394, Damas
-Tél. /fax:
-+963 11 4471080
 P.O. Box 35202,
 Industrial Zone,
 Al- Qadam Road, Damas
@@ -3388,6 +3758,9 @@ Prime Minister Building,
 Société-écran servant à
 l’acquisition de matériel sensible
 par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
 
 New Sham-Building of
 Syrian Oil Company, P.O.
@@ -3407,16 +3780,13 @@ Tél: +963 11 6183333,
 Fax: +963 11 6184444,
 +963 11 31914444;
 afpc@afpc.net.sy
+Dar Al Muhanisen Building, 7th Floor, Maysaloun
+Street, P.O. Box 7572,
+Damas;
+Tél: +963 11 222 8200,
++963 11 222 7910;
+Fax: +963 11 222 8412
 
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
 Société-écran servant à
 l’acquisition de matériel sensible
 par le CERS.
@@ -3432,13 +3802,13 @@ Entreprise commune détenue à
 50 % par GPC. Apporte un soutien
 financier au régime.
 
+Banque d’État. Participe au financement du régime.
+
+51
+
 946.231.172.7
 
-Mesures à l’encontre de la Syrie
-
 Nom
-
-31. Industrial Bank
 
 32. Popular Credit
 Bank
@@ -3455,16 +3825,17 @@ Commercial Bank
 37. Ebla Petroleum
 Company
 
+38. Dijla Petroleum
+Company
+
+52
+
+Commerce extérieur
+
 Adresse
 
 Motifs
 
-Dar Al Muhanisen Building, 7th Floor, Maysaloun
-Street, P.O. Box 7572,
-Damas;
-Tél: +963 11 222 8200,
-+963 11 222 7910;
-Fax: +963 11 222 8412
 Dar Al Muhanisen Building, 6th Floor, Maysaloun
 Street, Damas;
 Tél: +963 11 222 7604,
@@ -3507,8 +3878,9 @@ Ghabia Dar Es Saada 16,
 P.O. Box 9120, Damas,
 Syrie;
 Tél: +963 11 669 1100
-
-Banque d’État. Participe au financement du régime.
+Building no 653, 1st Floor,
+Daraa Highway, P.O. Box
+81, Damas
 
 Banque d’État. Participe au financement du régime.
 
@@ -3527,15 +3899,16 @@ régime.
 Entreprise commune de GPC.
 Apporte un soutien financier au
 régime.
-
-47
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
 
 946.231.172.7
 
+Mesures à l’encontre de la Syrie
+
 Nom
 
-38. Dijla Petroleum
-Company
 39. Syrian Petroleum
 company
 
@@ -3548,23 +3921,10 @@ produits pétroliers)
 
 41. General Organisation of Tobacco
 
-Commerce extérieur
-
 Adresse
 
 Motifs
 
-Building no 653, 1st Floor,
-
-Entreprise commune de GPC.
-Apporte un soutien financier au
-régime.
-Société pétrolière d’Etat. Apporte
-un soutien financier au régime
-syrien.
-
-Daraa Highway, P.O. Box
-81, Damas
 Dummar Province, Expansion Square, Island 19,
 Building 32,
 P.O. BOX: 2849 ou 3378;
@@ -3590,6 +3950,10 @@ www.mahrukat.gov.sy/ind
 exeng.php
 rue Salhieh 616, Damas,
 Syrie
+
+Société pétrolière d’Etat. Apporte
+un soutien financier au régime
+syrien.
 
 Société pétrolière d’Etat. Apporte
 un soutien financier au régime
@@ -3645,16 +4009,18 @@ impliqué dans la répression.
 
 Syria
 
-48
+53
 
 946.231.172.7
-
-Mesures à l’encontre de la Syrie
 
 Nom
 
 45. Ministère de
 l’intérieur
+
+46. Bureau de la sécurité nationale syrien
+
+Commerce extérieur
 
 Adresse
 
@@ -3670,8 +4036,6 @@ Téléphone:
 
 Ministère syrien directement
 impliqué dans la répression.
-
-46. Bureau de la sécurité nationale syrien
 
 Entité publique syrienne et composante du parti Baas syrien. Directement impliqué dans la répression.
 A chargé les forces de sécurité
@@ -3741,7 +4105,70 @@ http://www.scot-syria.com;
 Adresse électronique:
 scot50@scs-net.org
 
-49
+54
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom
+
+Adresse
+
+Motifs
+
+50. Drex Technologies
+S.A.
+
+Date de constitution:
+4 juillet 2000
+Sous le numéro: 394678
+Directeur: Rami Makhlouf
+Agent agréé: Mossack
+Fonseca & Co (BVI) Ltd
+
+51. Cotton Marketing
+Organisation
+
+Addresse postale:
+Bab Al-Faraj P.O.
+Box 729, Alep
+Tél.: +963 21 223 9495,
++963 21 223 9496,
++963 21 223 9497,
++963 21 223 9498
+Cmo-aleppo@mail.sy
+www.cmo.gov.sy
+Al-Mohafazeh Square,
+P.O. Box 417,
+Damas, Syrie
+Tél: +963112240774
+
+Drex Technologies est une société
+entièrement détenue par Rami
+Makhlouf, lequel est déjà soumis
+aux mesures de sanctions en raison
+du soutien financier qu’il apporte
+au régime syrien. Rami Makhlouf
+utilise Drex Technologies pour
+faciliter et gérer ses participations
+financières internationales, y compris une participation majoritaire
+dans SyriaTel, qui est également
+soumise aux mesures de sanctions
+en raison du soutien financier
+qu’elle apporte au régime syrien.
+Société détenue par l’État, qui
+apporte un soutien financier au
+régime syrien.
+
+52. Syrian Arab Airlines (a.k.a. SAA,
+a.k.a. Syrian Air)
+
+Compagnie publique contrôlée
+par le régime. Apporte un soutien
+financier au régime
+
+55
 
 946.231.172.7
 
@@ -3804,7 +4231,7 @@ ex 9370
 
 21
 
-50
+56
 
 Cigares et cigarillos dont le prix de vente unitaire est supérieur à
 15 CHF
@@ -3908,7 +4335,7 @@ véhicules d’occasion, si les prix de vente sont supérieurs à 20 000 CHF
 Horloges et montres et leurs parties, dont le prix de vente unitaire
 dépasse 1000 CHF
 
-51
+57
 
 946.231.172.7
 
@@ -3952,4 +4379,4 @@ Articles et équipements pour les billards, les jeux de quilles automatiques (bo
 l’introduction d’une pièce de monnaie ou d’un billet de banque, dont le
 prix de vente unitaire est supérieur à 600 CHF
 
-52
+58

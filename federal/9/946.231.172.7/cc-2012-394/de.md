@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120718-de-pdf-a.pdf"
+version: "2012-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 18. Juli 2012)
+vom 8. Juni 2012 (Stand am 15. August 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -271,8 +271,7 @@ werden, zu erwerben, einzuführen oder zu transportieren.
 
 c.
 
-für Geschäfte nach den Buchstaben a und b Vermittlungsdienste oder
-Finanzmittel bereitzustellen.
+für Geschäfte nach den Buchstaben a und b Vermittlungsdienste oder Finanzmittel bereitzustellen.
 
 Art. 9
 
@@ -1174,9 +1173,8 @@ Buchstabe A beschriebenen Ausrüstung.
 C. Technologie für die Entwicklung, Herstellung oder Verwendung der oben in
 Buchstabe A beschriebenen Ausrüstung.
 Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
-insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen
-Beschreibung für «Systeme für das Abhören und die Überwachung des Internets,
-des Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
+insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
+Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
 Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
 von Gesprächsinhalten oder Netzdaten.
 5
@@ -1363,8 +1361,8 @@ Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
-Bereinigt gemäss Ziff. I Abs. 1 der V vom 16. Juli des EVD, in Kraft seit 18. Juli 2012
-(AS 2012 4061).
+Bereinigt gemäss Ziff. I Abs. 1 der V des EVD vom 16. Juli (AS 2012 4061) und Ziff. I
+der V des EVD vom 13. Aug. 2012, in Kraft seit 15. Aug. 2012 (AS 2012 4375).
 
 25
 
@@ -2432,7 +2430,8 @@ Hassan
 104. Mohamed Heikmat
 Ibrahim
 
-105. Nasser Al-Ali
+105. Nasr al-Ali (alias
+Nasser Al-Ali)
 
 106. Mehran (auch
 Mahran) Khwanda
@@ -2477,11 +2476,11 @@ Gefangenen.
 Leiter der Operationsabteilung
 (Direktion für politische Sicherheit); verantwortlich für Verhaftungen und die Folterung von
 Gefangenen.
-Leiter der Regionalabteilung
-Deraa (Direktion für politische
-Sicherheit); verantwortlich für
-Verhaftungen und die Folterung
-von Gefangenen.
+Brigadegeneral; seit April 2012
+Leiter des Standorts Deraa (ehemaliger Direktor der Abteilung
+«Homs») des Direktorats für
+politische Sicherheit. Verantwortlich für die Folterung inhaftierter
+Regimegegner.
 Eigentümer des Transportunternehmens Qadmous Transport Co.;
 unterstützt logistisch die regierungsfreundlichen Milizen
 («Schabbihas») bei der gewaltsamen Unterdrückung der Zivilbevölkerung.
@@ -2737,6 +2736,16 @@ Regime.
 129. Bouthaina Shaaban
 (alias Buthaina
 Shaaban)
+130. Sha’afiq Masa
+
+131. Burhan Qadour
+
+132. Salah Hamad
+
+133. Muhammad (oder:
+Mohammed)
+Khallouf (alias
+Abou Ezzat)
 
 geboren 1953 in Homs,
 Syrien
@@ -2754,6 +2763,290 @@ Politische Beraterin und Medienberaterin des Präsidenten seit Juli
 2008 und in dieser Eigenschaft am
 gewaltsamen Vorgehen gegen die
 Bevölkerung beteiligt.
+Brigadegeneral; Direktor der
+Abteilung 215 (Damaskus) des
+Nachrichtendienstes der Landstreitkräfte. Verantwortlich für die
+Folterung inhaftierter Regimegegner. An der Repression gegen
+Zivilisten beteiligt.
+Brigadegeneral; Direktor der
+Abteilung 291 (Damaskus) des
+Nachrichtendienstes der Landstreitkräfte. Verantwortlich für die
+Folterung inhaftierter Regimegegner.
+Brigadegeneral; stellvertretender
+Direktor der Abteilung 291 des
+Nachrichtendienstes der Landstreitkräfte. Verantwortlich für die
+Folterung inhaftierter Regimegegner.
+Brigadegeneral; Direktor der
+Abteilung 235, sogenannte «Palästina-Abteilung» (Damaskus) des
+Nachrichtendienstes der Landstreitkräfte, die als Schaltzentrale
+des Repressionsapparats der
+Streitkräfte fungiert. Ist unmittelbar an der Repression gegen
+
+39
+
+946.231.172.7
+
+Name
+(und ggf. Aliasname)
+
+134. Riad al-Ahmed
+
+135. Abdul Salam Fajr
+Mahmoud
+
+136. Jawdat al-Ahmed
+
+137. Qusay Mihoub
+
+138. Suhail Al-Abdullah
+
+139. Khudr Khudr
+
+140. Ibrahim Ma’ala
+
+141. Firas Al-Hamed
+
+40
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+Regimegegner beteiligt. Verantwortlich für die Folterung inhaftierter Regimegegner.
+Generalmajor; Direktor der Abteilung «Latakia» des Nachrichtendienstes der Landstreitkräfte.
+Verantwortlich für die Folterung
+und Ermordung inhaftierter Regimegegner.
+Brigadegeneral; Direktor der
+Abteilung «Bab Touma (Damaskus)» des Nachrichtendienstes der
+Luftwaffe. Verantwortlich für die
+Folterung inhaftierter Regimegegner.
+Brigadegeneral; Direktor der
+Abteilung «Homs» des Nachrichtendienstes der Luftwaffe. Verantwortlich für die Folterung
+inhaftierter Regimegegner.
+Oberst; Direktor der Abteilung
+«Deraa» (wurde zu Beginn der
+Demonstrationen in dieser Stadt
+von Damaskus nach Deraa versetzt) des Nachrichtendienstes der
+Luftwaffe. Verantwortlich für die
+Folterung inhaftierter Regimegegner.
+Oberst; Direktor der Abteilung
+«Latakia» des Nachrichtendienstes
+der Luftwaffe. Verantwortlich für
+die Folterung inhaftierter Regimegegner.
+Brigadegeneral; Direktor der
+Abteilung «Latakia» des Allgemeinen Nachrichtendienstes.
+Verantwortlich für die Folterung
+inhaftierter Regimegegner.
+Brigadegeneral; Direktor der
+Abteilung 285 (Damaskus) des
+Allgemeinen Nachrichtendienstes
+(hat Ende 2011 Brigadegeneral
+Hussam Fendi abgelöst). Verantwortlich für die Folterung inhaftierter Regimegegner.
+Brigadegeneral; Direktor der
+Abteilung 318 (Homs) des Allgemeinen Nachrichtendienstes.
+Verantwortlich für die Folterung
+inhaftierter Regimegegner.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+142. Hussam Luqa
+
+143. Taha Taha
+
+144. Bassel Bilal
+
+145. Ahmad Kafan
+
+146. Bassam al-Misri
+
+147. Ahmed alJarroucheh
+
+Geburtsjahr: 1957
+
+148. Michel Kassouha
+Geburtsdatum:
+(alias Ahmed
+1. Februar 1948
+Salem; alias Ahmed
+Salem Hassan)
+
+Funktion bzw. Gründe
+
+Brigadegeneral; seit April 2012
+Direktor der Abteilung «Homs»
+(Nachfolger von Brigadegeneral
+Nasr al-Ali) des Direktorats für
+politische Sicherheit. Verantwortlich für die Folterung inhaftierter
+Regimegegner.
+Brigadegeneral; Leiter des Standorts der Abteilung «Latakia» des
+Direktorats für politische Sicherheit. Verantwortlich für die Folterung inhaftierter Regimegegner.
+Polizeibeamter im Zentralgefängnis von Idlib; unmittelbar beteiligt
+an Folterhandlungen, die im
+Zentralgefängnis von Idlib an dort
+inhaftierten Regimegegnern
+vorgenommen wurden.
+Polizeibeamter im Zentralgefängnis von Idlib; unmittelbar beteiligt
+an Folterhandlungen, die im
+Zentralgefängnis von Idlib an dort
+inhaftierten Regimegegnern
+vorgenommen wurden.
+Polizeibeamter im Zentralgefängnis von Idlib; unmittelbar beteiligt
+an Folterhandlungen, die im
+Zentralgefängnis von Idlib an dort
+inhaftierten Regimegegnern
+vorgenommen wurden.
+Direktor der für externe Sicherheit
+zuständigen Abteilung (Abteilung 279) des Allgemeinen Nachrichtendienstes. In dieser Eigenschaft zuständig für die nachrichtendienstlichen Strukturen des
+Allgemeinen Nachrichtendienstes
+bei den syrischen Botschaften.
+Unmittelbar beteiligt an den
+repressiven Maßnahmen des
+syrischen Regimes gegenüber
+Regimegegnern; ist insbesondere
+mit der Repression der syrischen
+Opposition im Ausland befasst.
+Mitglied der syrischen Sicherheitsdienste seit Beginn der 70er
+Jahre; beteiligt an der Bekämpfung
+von Regimegegnern in Frankreich
+und Deutschland. Seit März 2006
+zuständig für die Beziehungen der
+Abteilung 273 des Allgemeinen
+Nachrichtendienstes Syriens.
+Langjähriges Kadermitglied,
+
+41
+
+946.231.172.7
+
+Name
+(und ggf. Aliasname)
+
+149. Ghassan Jaoudat
+Ismail
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Geburtsjahr: 1960
+Geburtsort:
+Derikich, Region Tartous.
+
+150. Amer al- Achi
+(alias Amis al Ashi;
+alias Ammar Aachi;
+alias Amer Ashi)
+
+151. Mohammed Ali
+Nasr (oder:
+Mohammed Ali
+Naser)
+
+42
+
+Geburtsjahr: ca. 1964
+
+Funktion bzw. Gründe
+
+Vertrauter des Direktors des
+Allgemeinen Nachrichtendienstes
+Ali Mamlouk, einer zentralen
+Figur des syrischen Sicherheitsapparats, welcher bereits früher
+den Sanktionsmassnahmen unterstellt wurde . Unterstützt unmittelbar das repressive Vorgehen des
+Regimes gegen Regimegegner und
+ist insbesondere mit der Repression der syrischen Opposition im
+Ausland befasst.
+General; Leiter der Abteilung
+«Operationen» des Nachrichtendienstes der Luftwaffe; leitet
+gemeinsam mit der Abteilung
+«Sondereinsätze» die Elitetruppen
+des Nachrichtendienstes der
+Luftwaffe an, die eine wichtige
+Rolle bei der Repression durch das
+Regime wahrnehmen. In dieser
+Eigenschaft zählt Ghassan Jaoudat
+Ismail zu den militärische
+Führungskräften, die die repressive Politik des Regimes gegen
+Regimegegner unmittelbar umsetzen.
+General; Absolvent der Kriegsakademie von Aleppo, Leiter der
+Informationsabteilung der Nachrichtendienstes der Luftwaffe (seit
+2012), Vertrauter des syrischen
+Verteidigungsministers Daoud
+Rajah. Ist aufgrund seiner Funktion beim Nachrichtendienst der
+Luftwaffe an der Repression der
+syrischen Opposition beteiligt.
+General; Vertrauter von Maher
+al-Assad, des jüngeren Bruders des
+Präsidenten. Hat den größten Teil
+seiner Karriere bei den Republikanischen Garden verbracht. Seit
+2010 im Dienst der für interne
+Sicherheit zuständigen Abteilung
+(Abteilung 251), die mit der
+Bekämpfung der politischen
+Opposition beauftragt hat. Als
+einer der führenden Kräfte ist
+General Mohammed Ali unmittelbar an der Repression gegen
+Regimegegner beteiligt.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+152. Issam Hallaq
+153. Ezzedine Ismael
+
+geboren Mitte der 40er
+Jahre (wahrscheinlich
+1947).
+Geburtsort:
+Bastir, Region Jableh.
+
+154. Samir Joumaa
+(alias Abou Sami)
+
+geboren ca. 1962
+
+Funktion bzw. Gründe
+
+General; Stabschef der Luftwaffe
+seit 2010. Befehlshaber der Lufteinsätze gegen Regimegegner.
+General a.D. und langjähriges
+Kadermitglied des Nachrichtendienstes der Luftwaffe, dessen
+Leitung er zu Beginn der Jahre
+2000 übernommen hatte. Wurde
+2006 zum politischen und sicherheitspolitischen Berater des
+syrischen Präsidenten ernannt. In
+letztgenannter Eigenschaft ist
+Ezzedine Ismael an der Repressionspolitik des Regimes gegen
+Regimegegner beteiligt.
+Leitet seit fast 20 Jahren das
+Kabinett von Mohammad Nassif
+Kheir Bek, einem der wichtigsten
+Sicherheitsberater von Bachar
+al-Assad (und offizieller Stellvertreter des Vizepräsidenten Farouk
+al-Chareh). Als enger Vertrauter
+von Bachar al-Asad und Mohammed Nassif Kheir Bek ist Samir
+Joumaa an der Repressionspolitik
+des Regimes gegen Regimegegner
+beteiligt.
 
 B. Unternehmen und Organisationen
 Name
@@ -2801,7 +3094,7 @@ finanziert das Regime.
 Kontrolliert von Mohamed
 Hamcho; finanziert das Regime.
 
-39
+43
 
 946.231.172.7
 
@@ -2842,7 +3135,7 @@ Group
 13. Addounia TV (alias
 Dounia TV)
 
-40
+44
 
 Aussenhandel
 
@@ -2991,7 +3284,7 @@ finanziell: zahlt im Rahmen seines
 Lizenzvertrags 50 % seines
 Gewinns an die Regierung.
 
-41
+45
 
 946.231.172.7
 
@@ -3021,7 +3314,7 @@ Demonstranten beteiligt.
 
 24.
 
-42
+46
 
 Zweigstelle Damaskus,
 Postfach 2231, Moawiya
@@ -3191,7 +3484,7 @@ das Regime finanziell.
 Staatliche Bank; beteiligt sich an
 der Finanzierung des Regimes.
 
-43
+47
 
 946.231.172.7
 
@@ -3214,7 +3507,7 @@ Company
 38. Dijla Petroleum
 Company
 
-44
+48
 
 Aussenhandel
 
@@ -3386,7 +3679,7 @@ Unmittelbar an der Repression
 beteiligtes Ressort der syrischen
 Regierung
 
-45
+49
 
 946.231.172.7
 
@@ -3460,7 +3753,7 @@ www.scot-syria.com;
 E-Mail:
 scot50@scs-net.org
 
-46
+50
 
 Ressort der syrischen Regierung
 und Organ der syrischen Baath
@@ -3495,9 +3788,70 @@ Staatliche Ölgesellschaft Syriens.
 Leistet finanzielle Unterstützung
 für das Regime.
 
+946.231.172.7
+
 Massnahmen gegenüber Syrien
 
+Name
+
+Adresse
+
+Gründe
+
+50. Drex Technologies
+S.A.
+
+Eintragungsdatum:
+4. Juli 2000
+Eintragungsnummer:
+394678
+Direktor: Rami Makhlouf
+Eingetragener Vertreter:
+Mossack Fonseca & Co
+(BVI) Ltd
+
+51. Cotton Marketing
+Organisation
+
+Anschrift: Bab Al-Faraj
+P.O. Box 729, Aleppo
+Tel.: +963 21 223 9495,
++963 21 223 9496,
++963 21 223 9497,
++963 21 223 9498
+Cmo-aleppo@mail.sy
+www.cmo.gov.sy
+Al-Mohafazeh Square,
+P.O. Box 417,
+Damascus, Syria
+Tel: +963112240774
+
+Drex Technologies ist vollständig
+im Besitz von Rami Makhlouf, der
+wegen finanzieller Unterstützung
+des syrischen Regimes bereits
+früher den Sanktionsmassnahmen
+unterstellt wurde. Rami Makhlouf
+nutzt Drex Technologies zur
+Begünstigung und Verwaltung
+seiner internationalen Finanzholdings, so auch einer Mehrheitsbeteiligung am Unternehmen
+SyriaTel, das auch den Sanktionsmassnahmen unterstellt wurde,
+weil dieses das syrische Regime
+finanziell unterstützt.
+Staatliches Unternehmen. Unterstützt das syrische Regime finanziell.
+
+52. Syrian Arab Airlines (alias SAA,
+alias Syrian Air)
+
+Vom Regime kontrolliertes öffentliches Unternehmen. Unterstützt
+das syrische Regime finanziell.
+
+51
+
 946.231.172.7
+
+Aussenhandel
+
 Anhang 820
 (Art. 9)
 
@@ -3554,6 +3908,8 @@ ex 9370
 
 20
 
+52
+
 Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
 Fr. 15.–/Stück
 Parfum und Toilettenwasser mit einem Verkaufspreis von mehr als
@@ -3572,11 +3928,9 @@ plattierte Bestecke
 Fassung gemäss Ziff. I Abs. 2 der V des EVD vom 16. Juli 2012, in Kraft seit 18. Juli
 2012(AS 2012 4061).
 
-47
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
 
 Zolltarif-Nr.
 
@@ -3632,6 +3986,10 @@ Fr. 250.–/Stück
 
 97
 
+Kunstgegenstände, Sammlungsstücke und Antiquitäten
+Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
+Verkaufspreis von mehr als Fr. 600.–/Stück
+
 ex 4015 19 00,
 ex 4015 90 00,
 ex 6112 20 00,
@@ -3646,8 +4004,6 @@ ex 6210 30 00,
 ex 6210 40 00,
 ex 6210 50 00,
 
-48
-
 Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
 Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von
 mehr als Fr. 30 000.–; im Falle gebrauchter Fahrzeuge: mit einem
@@ -3656,11 +4012,9 @@ Verkaufspreis von mehr als Fr. 20 000.–
 Uhren und Teile davon mit einem Verkaufspreis von mehr als
 Fr. 1000.–/Stück
 
-Kunstgegenstände, Sammlungsstücke und Antiquitäten
-Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
-Verkaufspreis von mehr als Fr. 600.–/Stück
+53
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Zolltarif-Nr.
 
@@ -3693,18 +4047,12 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-946.231.172.7
+54
+
+Aussenhandel
 
 Bezeichnung
 
 Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen
 (z.B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten
 betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
-
-49
-
-946.231.172.7
-
-50
-
-Aussenhandel
