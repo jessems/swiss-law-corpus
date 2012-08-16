@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
 short: "OPersTF"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20120701-it-pdf-a.pdf"
+version: "2012-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20120817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20120817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale del Tribunale federale
 172.220.114
 
 (OPersTF)
-del 27 agosto 2001 (Stato 1° luglio 2012)
+del 27 agosto 2001 (Stato 17 agosto 2012)
 
 Il Tribunale federale svizzero,
 visto l’articolo 37 capoverso 2 della legge federale del 24 marzo 20001 sul personale
@@ -62,7 +62,7 @@ RS 220
 6
 [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
 1992 288 n. 17 2521 art. 55 n. 1, 1996 2588 all. n. 1 e art. 25 cpv. 2, 1998 1822 art. 2,
-1999 2374 n. I 2. RU 2003 4557 all. n. I 1]. Ora: la LF del 13 dic. 2002 (SR 412.10).
+1999 2374 n. I 2. RU 2003 4557 all. n. I 1]. Ora: la LF del 13 dic. 2002 (RS 412.10).
 
 1
 
@@ -2020,6 +2020,100 @@ personale funge da presidente.
 
 200461 sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
 
+Sezione 15a:62 Protezione dei dati
+Art. 80b
+
+Protezione dei dati personali
+(art. 27, 27a, 27b, 27c LPers)
+
+Per il trattamento dei dati personali dei candidati, degli impiegati e degli ex dipendenti del Tribunale federale sono applicabili per analogia le disposizioni dell’ordinanza del 26 ottobre 201163 sulla protezione dei dati personali del personale federale, fatte salve le disposizioni derogatorie di cui alla presente sezione.
+
+59
+60
+61
+62
+63
+
+Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5627).
+RS 151.1
+RS 172.327.1
+Introdotta dal n. I dell’O del TF del 17 ago. 2012, in vigore dal 17 ago. 2012
+(RU 2012 5413).
+RS 172.220.111.4
+
+29
+
+172.220.114
+Art. 80c
+
+Personale federale
+
+Conservazione, archiviazione e distruzione
+
+1 Gli
+
+incarti personali sono conservati dal servizio competente per i dieci anni
+successivi alla cessazione del rapporto di lavoro. Allo scadere del termine di conservazione, gli incarti sono archiviati presso il Tribunale federale se degni d’archiviazione giusta l’articolo 4 capoverso 1 dell’ordinanza del Tribunale federale del
+27 settembre 199964 relativa all’applicazione della legge sull’archiviazione. Quanto
+non degno d’archiviazione è distrutto.
+2 Durante il rapporto di lavoro, le valutazioni delle prestazioni e le relative decisioni
+
+nonché i risultati dei test della personalità e delle valutazioni del potenziale sono
+conservati per dieci anni. Allo scadere del termine di conservazione, essi sono
+distrutti. Possono eccezionalmente essere conservati più a lungo se una controversia
+derivante dal rapporto di lavoro lo giustifica.
+Art. 80d
+
+Utilizzazione dell’infrastruttura elettronica
+(art. 25b cpv. 2 LTF65)
+
+Per l’utilizzazione dell’infrastruttura elettronica sono applicabili per analogia le
+disposizioni dell’ordinanza del 22 febbraio 201266 sul trattamento di dati personali
+derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione.
+Art. 80e
+
+Incaricato della protezione dei dati
+(art. 11a LPD e art. 23 OLPD)
+
+1 L’incaricato della protezione dei dati del Tribunale federale è:
+
+a.
+
+il responsabile della protezione dei dati ai sensi dell’articolo 11a capoverso 5
+lettera e della legge federale del 19 giugno 199267 sulla protezione dei dati
+(LPD) e degli articoli 12a e 12b dell’ordinanza del 14 giugno 199368 relativa
+alla legge federale sulla protezione dei dati (OLPD);
+
+b.
+
+il consulente per la protezione dei dati giusta l’articolo 23 OLPD.
+
+2 A livello tecnico e professionale, egli esercita la sua funzione in modo indipen-
+
+dente.
+3 Gli impiegati del Tribunale federale possono in ogni momento ricorrere alla consu-
+
+lenza dell’incaricato della protezione dei dati del Tribunale federale.
+
+64
+65
+66
+67
+68
+
+30
+
+RS 152.21
+Legge del 17 giu. 2005 sul Tribunale federale (RS 173.110)
+RS 172.072
+RS 235.1
+RS 235.11
+
+172.220.114
+
+Personale del TF
+
 Sezione 16: Protezione giuridica
 Art. 81
 
@@ -2033,43 +2127,32 @@ federale.
 2 Contro i trasferimenti non disciplinari o altre istruzioni di servizio non è ammesso
 
 il ricorso.
-3 La procedura è retta dalla legge federale del 20 dicembre 196862 sulla procedura
+3 La procedura è retta dalla legge federale del 20 dicembre 196869 sulla procedura
 
 amministrativa.
 
-59
-60
-61
-62
-
-Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-RS 151.1
-RS 172.327.1
-RS 172.021
-
-29
-
-172.220.114
-
-Personale federale
-
 Sezione 17: Competenze
-Art. 8263
+Art. 8270
 
 Corte plenaria
 
 La Corte plenaria è competente per la conclusione, la modifica e la rescissione dei
 rapporti di lavoro del segretario generale e del suo sostituto.
-Art. 8364
+Art. 8371
 Art. 84
 
 Commissione amministrativa
 
 1 La Commissione amministrativa è competente per le questioni concernenti i can-
 
-cellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.65
+cellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.72
 Decide in particolare in materia di:
+
+69
+70
+71
+72
+
 a.
 
 assunzione (art. 13);
@@ -2099,6 +2182,20 @@ g.
 
 versamento di indennità (art. 50, 51 e 52);
 
+RS 172.021
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5627).
+Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5627).
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5627).
+
+31
+
+172.220.114
+
+Personale federale
+
 h.
 
 autorizzazione per esercitare occupazioni accessorie (art. 55);
@@ -2123,24 +2220,6 @@ Art. 85
 Segretario generale
 
 Il segretario generale è competente per le questioni concernenti gli altri impiegati.
-
-63
-64
-65
-
-30
-
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5627).
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-
-172.220.114
-
-Personale del TF
-
 Art. 86
 
 Diritto di proposta
@@ -2154,22 +2233,22 @@ suo sostituto;
 
 b.
 
-…66
+…73
 
-c.67 le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
+c.74 le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
 d.
 
 i presidenti delle Corti per i propri collaboratori;
 
 e.
 
-…68
+…75
 
 f.
 
 i responsabili dei servizi per i propri collaboratori.
 
-2 …69
+2 …76
 
 Art. 87
 
@@ -2177,16 +2256,18 @@ Disposizioni d’esecuzione
 
 1 La Commissione amministrativa emana le direttive concernenti le condizioni di
 
-assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).70
+assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).77
 2 La Commissione amministrativa e il segretario generale emanano, nei rispettivi
 
 settori di competenza, le circolari e le direttive in applicazione della presente ordinanza, concernenti segnatamente:
 
-66
-67
-68
-69
-70
+73
+74
+75
+76
+77
+
+32
 
 a.
 
@@ -2199,6 +2280,20 @@ i premi per prestazioni e i premi di riconoscimento (art. 33 e 34);
 c.
 
 le differenti forme di durata del lavoro e l’orario di lavoro mobile (art. 38);
+Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5627).
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5627).
+Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5627).
+Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5627).
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5627).
+
+172.220.114
+
+Personale del TF
 
 d.
 
@@ -2229,30 +2324,12 @@ j.
 
 la delegazione del personale (art. 80).
 
-Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5627).
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5627).
-Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5627).
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-
-31
-
-172.220.114
-
-Personale federale
-
 Sezione 18: Disposizioni finali
 Art. 88
 
 Modifica del diritto previgente
 
-I seguenti atti legislativi sono modificati come segue:
-...71
+…78
 Art. 89
 
 Disposizioni introduttive e transitorie
@@ -2260,7 +2337,7 @@ Disposizioni introduttive e transitorie
 1 I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al
 
 nuovo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione
-OFLPers del 3 luglio 200172, applicabile per analogia.
+OFLPers del 3 luglio 200179, applicabile per analogia.
 2 È fatto salvo il periodo amministrativo del segretario generale e dei cancellieri
 
 nominati funzionari. Queste persone rimangono sottoposte fino al termine dell’anno
@@ -2279,10 +2356,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-71
-72
-
-32
+78
+79
 
 Le mod. possono essere consultate alla RU 2001 3258.
 [RU 2001 1846. RU 2007 4477 n. I 7]
+
+33
+
+172.220.114
+
+34
+
+Personale federale

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF)"
 short: "OPersTF"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20120701-fr-pdf-a.pdf"
+version: "2012-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20120817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20120817-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel du Tribunal fédéral
 172.220.114
 
 (OPersTF)
-du 27 août 2001 (Etat le 1er juillet 2012)
+du 27 août 2001 (Etat le 17 août 2012)
 
 Le Tribunal fédéral suisse,
 vu l’art. 37, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -131,7 +131,7 @@ de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes8. 
 2
 
 Nouvelle teneur selon le ch. I de l’O du TF du 22 juin 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3775).
+1er juil. 2012 (RO 2012 3775).
 RS 151.1
 
 Personnel du Tribunal fédéral
@@ -193,9 +193,9 @@ tations et son comportement, détermine la progression de son salaire.
 10
 
 Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 4299).
+1er juil. 2008 (RO 2008 4299).
 Introduit par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 4299).
+1er juil. 2008 (RO 2008 4299).
 
 3
 
@@ -274,16 +274,16 @@ b.
 
 pour les postes à pourvoir par mutation interne;
 
+c.
+
+lorsque des motifs importants le justifient.
+
 Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 3961).
 
 Personnel du Tribunal fédéral
 
-c.
-
 172.220.114
-
-lorsque des motifs importants le justifient.
 
 3 Exceptionnellement, la mise au concours peut être effectuée d’une autre manière.
 
@@ -651,7 +651,7 @@ personnel de l’administration fédérale.
 18
 
 Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 4299).
+1er juil. 2008 (RO 2008 4299).
 Nouvelle teneur selon le ch. I de l’O du TF du 2 juin 2008, en vigueur depuis le
 2 juin 2008 (RO 2008 2921).
 
@@ -1248,7 +1248,6 @@ deux ans de salaire.
 2 Si la résiliation est annulée selon l’art. 19, al. 3 et 4, LPers, l’indemnité correspond:
 
 35
-
 36
 
 a.
@@ -1263,8 +1262,7 @@ b.
 cas.
 
 Nouvelle expression selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 4299). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er juil. 2008 (RO 2008 4299). Il a été tenu compte de cette mod. dans tout le texte.
 RS 220
 
 17
@@ -1332,8 +1330,8 @@ regard de l’importance de la fonction et des qualifications de la personne à 
 
 18
 
-Introduite par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 4299).
+Introduite par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 4299).
 RS 172.220.111.3
 
 Personnel du Tribunal fédéral
@@ -1940,10 +1938,10 @@ d’un plan social avec les partenaires sociaux.56
 56
 
 RS 220
-Abrogé par le ch. I de l’O du TF du 24 mai 2004, avec effet au 1er juillet 2004
+Abrogé par le ch. I de l’O du TF du 24 mai 2004, avec effet au 1er juil. 2004
 (RO 2004 2995).
 Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2995).
+1er juil. 2004 (RO 2004 2995).
 
 27
 
@@ -2013,9 +2011,9 @@ limitent à la délégation du personnel du Tribunal fédéral.
 28
 
 Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 4299).
+1er juil. 2008 (RO 2008 4299).
 Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2995).
+1er juil. 2004 (RO 2004 2995).
 
 Personnel du Tribunal fédéral
 
@@ -2061,51 +2059,130 @@ l’un au moins en son sein et au moins un greffier. Le chef du personnel prési
 concernant la commission de conciliation selon la loi sur l’égalité61, applicables par
 analogie.
 
+Section 15a62 Protection des données
+Art. 80b
+
+Protection des données personnelles
+(art. 27, 27a, 27b, 27c LPers)
+
+Les dispositions de l’ordonnance du 26 octobre 2011 concernant la protection des
+données personnelles du personnel de la Confédération63 sont applicables par analogie au traitement des données personnelles des candidats, des employés et des
+anciens employés du Tribunal fédéral, sous réserve des dérogations prévues dans la
+présente section.
+
+59
+60
+61
+62
+63
+
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+RS 151.1
+RS 172.327.1
+Introduite par le ch. I de l’O du TF du 17 août 2012, en vigueur depuis le 17 août 2012
+(RO 2012 5413).
+RS 172.220.111.4
+
+29
+
+172.220.114
+Art. 80c
+
+Personnel fédéral
+
+Conservation, archivage et destruction
+
+1 Les dossiers personnels sont conservés par le service compétent durant dix ans à
+
+compter de la fin des rapports de travail. Ils sont ensuite archivés au Tribunal fédéral
+dans la mesure où ils présentent un intérêt archivistique en vertu de l’art. 4, al. 1, de
+l’ordonnance du Tribunal fédéral du 27 septembre 1999 portant application de la loi
+fédérale sur l’archivage64. Les autres éléments sont détruits.
+2 Pendant la durée des rapports de travail, les appréciations périodiques des presta-
+
+tions, les décisions prises en vertu de celles-ci ainsi que les résultats des tests de la
+personnalité et des appréciations du potentiel sont conservés durant dix ans. Ils sont
+ensuite détruits. Ils peuvent être conservés exceptionnellement plus longtemps si des
+litiges relatifs aux rapports de travail le justifient.
+Art. 80d
+
+Utilisation de l’infrastructure électronique
+(art. 25b, al. 2, LTF65)
+
+Les dispositions de l’ordonnance du 22 février 2012 sur le traitement des données
+personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération66 sont applicables par analogie à l’utilisation de l’infrastructure électronique.
+Art. 80e
+
+Préposé à la protection des données
+(art. 11a LPD et art. 23 OLPD)
+
+1 Le préposé à la protection des données du Tribunal fédéral est:
+
+a.
+
+le conseiller à la protection des données au sens de l’art. 11a, al. 5, let. e, de
+la loi fédérale du 19 juin 1992 sur la protection des données (LPD)67 et des
+art. 12a et 12b de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur
+la protection des données (OLPD)68;
+
+b.
+
+le conseiller à la protection des données au sens de l’art. 23 OLPD.
+
+2 Il dispose de l'indépendance nécessaire à l'exercice de ses fonctions.
+3 Les employés du Tribunal fédéral peuvent demander conseil à tout moment au
+
+préposé à la protection des données du Tribunal fédéral.
+
 Section 16
-Art. 81
 
 Voies de recours
+
+Art. 81
+
 Recours interne
 (art. 35, al. 1, LPers)
 
 1 Les décisions de la Commission administrative ou du Secrétaire général peuvent
 
 être déférées à la commission de recours du Tribunal fédéral.
+64
+65
+66
+67
+68
+
+30
+
+RS 152.21
+Loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110)
+RS 172.072
+RS 235.1
+RS 235.11
+
+Personnel du Tribunal fédéral
+
+172.220.114
+
 2 Le recours est exclu contre les mutations non disciplinaires et les autres ordres de
 
 service.
 3 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative62.
-
-59
-60
-61
-62
-
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-RS 151.1
-RS 172.327.1
-RS 172.021
-
-29
-
-172.220.114
-
-Personnel fédéral
+administrative69.
 
 Section 17
 
 Compétences
 
-Art. 8263
+Art. 8270
 
 Cour plénière
 
 La Cour plénière est compétente pour la création, la modification et la cessation des
 rapports de travail du Secrétaire général et de son remplaçant.
-Art. 8364
+Art. 8371
 Art. 84
 
 Commission administrative
@@ -2113,7 +2190,13 @@ Commission administrative
 1 La Commission administrative est compétente pour les affaires concernant les
 
 greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire
-général.65 Sa compétence porte notamment sur:
+général.72 Sa compétence porte notamment sur:
+
+69
+70
+71
+72
+
 a.
 
 l’engagement (art. 13);
@@ -2159,6 +2242,20 @@ k.
 
 la transmission de pièces au Ministère public de la Confédération (art. 65).
 
+RS 172.021
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+
+31
+
+172.220.114
+
+Personnel fédéral
+
 2 La Commission administrative peut déléguer des compétences au Secrétaire géné-
 
 ral.
@@ -2167,25 +2264,7 @@ Art. 85
 Secrétaire général
 
 Le Secrétaire général est compétent pour les affaires concernant les autres employés.
-
-63
-64
-65
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-
-Personnel du Tribunal fédéral
-
 Art. 86
-
-172.220.114
 
 Droit de proposition
 
@@ -2198,22 +2277,22 @@ de son remplaçant;
 
 b.
 
-…66
+…73
 
-c.67 à chaque cour pour l’engagement et l’attribution de ses greffiers;
+c.74 à chaque cour pour l’engagement et l’attribution de ses greffiers;
 d.
 
 aux présidents de cours, pour leurs collaborateurs;
 
 e.
 
-…68
+…75
 
 f.
 
 aux chefs de service, pour leurs collaborateurs.
 
-2 …69
+2 …76
 
 Art. 87
 
@@ -2222,17 +2301,19 @@ Prescriptions d’exécution
 1 La
 
 Commission administrative édicte les directives relatives aux conditions
-d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).70
+d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).77
 
 2 La Commission administrative et le Secrétaire général adoptent, dans leurs domai-
 
 nes respectifs, des circulaires et des directives en complément de la présente ordonnance, concernant notamment:
 
-66
-67
-68
-69
-70
+73
+74
+75
+76
+77
+
+32
 
 a.
 
@@ -2262,6 +2343,21 @@ g.
 
 les activités accessoires (art. 55);
 
+Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+
+Personnel du Tribunal fédéral
+
+172.220.114
+
 h.
 
 la rétrocession des revenus d’activités accessoires (art. 56);
@@ -2274,23 +2370,6 @@ j.
 
 la délégation du personnel (art. 80).
 
-Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-
-31
-
-172.220.114
-
-Personnel fédéral
-
 Section 18
 
 Dispositions finales
@@ -2299,8 +2378,7 @@ Art. 88
 
 Modification du droit en vigueur
 
-Les actes législatifs suivants sont modifiés comme suit:
-...71
+...78
 Art. 89
 
 Dispositions introductives et transitoires
@@ -2309,7 +2387,7 @@ Dispositions introductives et transitoires
 
 nouveau droit dès le 1er janvier 2002, conformément à l’ordonnance du 3 juillet
 2001 sur la conversion des rapports de service fondés sur le statut des fonctionnaires
-en rapports de travail fondés sur la loi sur le personnel de la Confédération72, appliquée par analogie.
+en rapports de travail fondés sur la loi sur le personnel de la Confédération79, appliquée par analogie.
 2 La période administrative du Secrétaire général et des greffiers nommés fonction-
 
 naires est réservée. Ces personnes demeurent soumises, jusqu’à fin 2002, aux dispositions antérieures sur la cessation des rapports de service. La conversion de leur
@@ -2327,10 +2405,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-71
-72
-
-32
+78
+79
 
 Les mod. peuvent être consultées au RO 2001 3258.
 [RO 2001 1846. RO 2007 4477 ch. I 7]
+
+33
+
+172.220.114
+
+34
+
+Personnel fédéral
