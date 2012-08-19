@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 2. Klasse der Sekundarschule"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/131154/de"
+version: "2012-08-20"
+source: "https://www.lexfind.ch/tolv/131158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ des Wohnortes).
 len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 Ausschluss der
 Öffentlichkeit
@@ -148,7 +148,7 @@ nicht erreichen, werden abgewiesen.
 berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
 Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
 Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -194,10 +194,8 @@ zu unterziehen wie die Kandidaten gemäss § 13.
 
 Probezeit
 
-§ 16. 1 Die Aufnahme in die 1. Klasse erfolgt auf eine Probezeit.
-Diese dauert vom Beginn des Schuljahres bis Ende November. Nach
-ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleiben § 14
-Abs. 1 und 2 und § 15 Abs. 1.
+§ 16. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit
+von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleiben §§ 14 Abs. 1 und 2 und 15 Abs. 1.6
 
 4
 
@@ -233,7 +231,7 @@ Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
 einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
 gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 18 Abs. 1.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -277,9 +275,23 @@ Inkrafttreten: 1. März 2010.
 3 Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates
 vom 23. Juli 1985.
-4 LS 413.21.
-5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 570; ABl 2011, 1952). In Kraft
-seit 22. August 2011.
 2
 
 6
+
+Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
+
+413.250.2
+
+4
+
+LS 413.21.
+Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 570; ABl 2011, 1952). In Kraft
+seit 22. August 2011.
+6 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 141; ABl 2012, 289). In
+Kraft seit 20. August 2012.
+5
+
+1. 10. 12 - 78
+
+7
