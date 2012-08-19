@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.1"
 title: "Promotionsreglement für die Gymnasien des Kantons Zürich"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/120740/de"
+version: "2012-08-20"
+source: "https://www.lexfind.ch/tolv/120744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21854"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ für die Gymnasien des Kantons Zürich
 A. Geltungsbereich
 § 1. 1 Diese Bestimmungen gelten für die Aufnahme am Ende der Geltungsbereich
 Probezeit und für die Promotion am Ende einer Zeugnisperiode.
-2 Die Probezeit dauert bis Ende November des ersten Schuljahres.
+2 Die Probezeit dauert bis zum Ende des ersten Semesters.7
 
 B. Massgebliche Fächer
 § 2. 1 Massgeblich für die Promotion sind die Maturitätsfächer Maturitätsgemäss den Bestimmungen des Bundesrates und der EDK über die fächer
@@ -39,7 +39,7 @@ auf die nächste ganze oder halbe Note aufzurunden.
 sind im Zeugnis die Noten für beide Bereiche getrennt auszuweisen;
 für die Promotion zählt das Mittel aus beiden Noten.
 
-1. 10. 11 - 74
+1. 10. 12 - 78
 
 1
 
@@ -128,7 +128,7 @@ der Schülerin oder des Schülers von §§ 9 bis 12 dieser Promotionsbestimmunge
 § 14. Für den Wiedereintritt von Schülerinnen und Schülern, die Austauschnach einem von der Schule bewilligten Austauschaufenthalt an die aufenthalt
 Schule zurückkehren, erlässt der Bildungsrat4 besondere Bestimmungen.
 
-1. 10. 11 - 74
+1. 10. 12 - 78
 
 3
 
@@ -186,6 +186,8 @@ früherer Provisorien, Nichtpromotionen und Repetitionen in die 1. Klasse
 eines Kurzgymnasiums eintreten.
 6 Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 309;
 ABl 2011, 631). In Kraft seit 22. August 2011.
-1. 10. 11 - 74
+7 Fassung gemäss Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 191;
+ABl 2012, 857). In Kraft seit 20. August 2012.
+1. 10. 12 - 78
 
 5
