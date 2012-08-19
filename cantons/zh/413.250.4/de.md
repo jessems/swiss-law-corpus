@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.250.4-075.html"
+version: "2012-08-20"
+source: "https://zh.odat.ch/cc/413.250.4-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -146,7 +146,7 @@ Schüler, welche sich sowohl an eine Maturitätsschule als auch an eine Fachmitt
 
 ###### § 17 Probezeit
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt in allen Fällen auf eine Probezeit. Diese dauert vom Beginn des Schuljahres bis Ende November. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.
+<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^5]
 
 <sup>2</sup> Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2 nicht überschritten haben.
 
@@ -211,7 +211,7 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^5] in Kraft.
+Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^6] in Kraft.
 
 ###### § 26 Übergangsbestimmung
 
@@ -221,4 +221,5 @@ Bei Kandidaten, welche die Aufnahmeprüfung für den Eintritt in das Schuljahr 2
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
 [^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
+[^5]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
+[^6]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
