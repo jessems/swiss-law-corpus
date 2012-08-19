@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/131213/de"
+version: "2012-08-20"
+source: "https://www.lexfind.ch/tolv/131216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ des Wohnortes).
 len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 Ausschluss der
 Öffentlichkeit
@@ -146,7 +146,7 @@ allen Fächern einer mündlichen Prüfung unterziehen. Für die Aufnahme ist ein
 erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie
 eine Doppelanmeldung eingereicht haben.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -183,10 +183,8 @@ eine Aufnahmeprüfung gemäss § 13 ablegen, wenn ein prüfungsfreier
 
 Probezeit
 
-§ 16. 1 Die Aufnahme in die 1. Klasse erfolgt in allen Fällen auf
-eine Probezeit. Diese dauert vom Beginn des Schuljahres bis Ende
-November. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss
-Promotionsreglement über die endgültige Aufnahme.
+§ 16. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit
+von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.6
 2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
 bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
 in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
@@ -231,7 +229,7 @@ schaftlich-recht§ 16.
 liches Profil/
 Handelsmittelschule
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -271,6 +269,8 @@ vom 10. Januar 1995.
 4 LS 413.21.
 5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 573; ABl 2011, 1952). In Kraft
 seit 22. August 2011.
+6 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In
+Kraft seit 20. August 2012.
 2
 
 6
