@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.4"
 title: "Promotionsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/131871/de"
+version: "2012-08-20"
+source: "https://www.lexfind.ch/tolv/131874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23470"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ beschliesst:
 A. Geltungsbereich
 § 1. 1 Diese Bestimmungen gelten für die Aufnahme am Ende der Geltungsbereich
 Probezeit und für die Promotion am Ende einer Zeugnisperiode.
-2 Die Probezeit dauert bis Ende November des ersten Schuljahres.
+2 Die Probezeit dauert bis zum Ende des ersten Semesters.5
 
 B. Massgebliche Fächer
 § 2. 1 Massgeblich für die Promotion sind die Promotionsfächer Promotionsgemäss Anhang, sofern sie in der betreffenden Zeugnisperiode unter- fächer
@@ -41,7 +41,7 @@ und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
 und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten
 unter 4 stehen für ungenügende Leistungen.
 
-1. 10. 11 - 74
+1. 10. 12 - 78
 
 1
 
@@ -113,15 +113,17 @@ des Kantons Zürich vom 9. Januar 1979.
 1
 
 OS 62, 405.
-Eingefügt durch B vom 20. Juni 2011 (OS 66, 500; ABl 2011, 1995). In Kraft
-seit 22. August 2011.
-3 Fassung gemäss B vom 20. Juni 2011 (OS 66, 500; ABl 2011, 1995). In Kraft
-seit 22. August 2011.
-4 Aufgehoben durch B vom 20. Juni 2011 (OS 66, 500; ABl 2011, 1995). In Kraft
-seit 22. August 2011.
+Eingefügt durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 500;
+ABl 2011, 1995). In Kraft seit 22. August 2011.
+3 Fassung gemäss Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 500;
+ABl 2011, 1995). In Kraft seit 22. August 2011.
+4 Aufgehoben durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 500;
+ABl 2011, 1995). In Kraft seit 22. August 2011.
+5 Fassung gemäss Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 194;
+ABl 2012, 857). In Kraft seit 20. August 2012.
 2
 
-1. 10. 11 - 74
+1. 10. 12 - 78
 
 3
 
@@ -290,7 +292,7 @@ Theater
 413.251.4
 Fachmittelschulen des Kantons Zürich – Promotionsreglement
 
-1. 10. 11 - 74
+1. 10. 12 - 78
 Integriertes Projekt
 Gesundheit
 
