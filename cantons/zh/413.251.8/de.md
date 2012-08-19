@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.8"
 title: "Promotionsreglement für das schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2008-08-18"
-source: "https://www.lexfind.ch/tolv/123311/de"
+version: "2012-08-20"
+source: "https://www.lexfind.ch/tolv/123315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22195"
 format: "pdf"
 ---
@@ -26,27 +26,33 @@ B. Massgebliche Fächer
 § 2. 1 Massgeblich für die Promotion sind die Maturitätsfächer Maturitätsgemäss den Bestimmungen des Bundesrates und der EDK über die fächer
 Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/
 15. Februar 1995, sofern sie in der betreffenden Zeugnisperiode unterrichtet wurden.
-2 Die Maturitätsfächer sind zehn Grundlagenfächer, das Schwerpunktfach Bildnerisches Gestalten und ein Ergänzungsfach.5
-§ 3.5 1 Promotionsfächer sind die Maturitätsfächer gemäss Lehr- Promotionsplan sowie das obligatorische Fach Einführung in Wirtschaft und fächer
-Recht.
+2 Die Maturitätsfächer sind zehn Grundlagenfächer, das Schwerpunktfach Bildnerisches Gestalten und ein Ergänzungsfach.4
+§ 3.4 1 Promotionsfächer sind die Maturitätsfächer gemäss Lehr- Promotionsplan sowie das obligatorische Fach Einführung in Wirtschaft und Recht. fächer
 2 Für die Promotion zählt jedes Promotionsfach einfach.
 3 Wird in einer Zeugnisperiode das gleiche Fach sowohl als Grundlagenfach wie auch als Ergänzungsfach erteilt, so sind im Zeugnis die
 Noten für beide Bereiche getrennt auszuweisen; für die Promotion
 zählt das Mittel aus beiden Noten.
-§ 4.5 Die Noten für nicht promotionsrelevante Fächer werden im Weitere Fächer
+§ 4.4 Die Noten für nicht promotionsrelevante Fächer werden im Weitere Fächer
 Zeugnis aufgeführt.
 
 C. Beurteilung der Leistungen
-§ 5. Für jedes Semester der Ausbildung wird den Schülerinnen Zeugnis
-und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
+§ 5.5 1 Mit Ausnahme der letzten beiden Semester wird für jedes Zeugnis
+Semester der Ausbildung den Schülerinnen und Schülern ein Zeugnis
+über ihre Leistungen ausgestellt.
 
-1. 7. 09 - 65
+1. 10. 12 - 78
 
 1
 
 413.251.8
 
 Liceo artistico – Promotionsreglement
+
+2 Für die letzten beiden Semester vor den Maturitätsprüfungen
+wird ein Jahreszeugnis ausgestellt. Im Sinne einer Standortbestimmung
+wird den Schülerinnen und Schülern auf Ende des Kalenderjahrs eine
+Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten
+mitgeteilt.
 
 Noten
 
@@ -63,9 +69,9 @@ Leistungsbeurteilung im betreffenden Fach.
 D. Promotionsentscheide
 Entscheid
 
-§ 8. Der Klassenkonvent entscheidet am Ende der Probezeit
-über die definitive Aufnahme und jeweils am Ende des Semesters,
-letztmals ein Jahr vor der Maturität, über die Promotion.
+§ 8. Der Klassenkonvent entscheidet am Ende der Probezeit über
+die definitive Aufnahme und jeweils am Ende des Semesters, letztmals
+ein Jahr vor der Maturität, über die Promotion.
 
 Bedingungen
 
@@ -83,19 +89,12 @@ Promotion,
 Nichtpromotion
 
 § 10. Schülerinnen und Schüler, welche die Bedingungen für die
-definitive Aufnahme bzw. Promotion nach § 9 nicht erfüllen, werden
-am Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode provisorisch promoviert oder nicht promoviert. Sie werden
-nicht promoviert, wenn sie
+definitive Aufnahme bzw. Promotion nach § 9 nicht erfüllen, werden am
+Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode
+provisorisch promoviert oder nicht promoviert. Sie werden nicht promoviert, wenn sie
 a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium waren;
 oder
 b. am Liceo artistico zweimal im Provisorium waren.
-
-Letzte
-Promotionstermine
-
-§ 11. Eine provisorische Promotion kann letztmals 11/2 Jahre, eine
-Nichtpromotion letztmals ein Jahr vor Abschluss der Ausbildung am
-Liceo artistico ausgesprochen werden.
 
 2
 
@@ -103,6 +102,9 @@ Liceo artistico – Promotionsreglement
 
 413.251.8
 
+§ 11. Eine provisorische Promotion kann letztmals 11/2 Jahre, eine Letzte
+Nichtpromotion letztmals ein Jahr vor Abschluss der Ausbildung am Promotionstermine
+Liceo artistico ausgesprochen werden.
 § 12. 1 Wer erstmals nicht promoviert wird, wird zu einer Repeti- Repetition
 tion in der nächsttieferen Klassenstufe zugelassen.
 2 Während der ganzen Mittelschulzeit kann nur einmal repetiert
@@ -121,11 +123,11 @@ des Klassenkonvents zulässig. Die Aufnahme in die höhere Klasse
 erfolgt provisorisch; das Provisorium wird nicht an die Zahl der Provisorien gemäss § 10 angerechnet.
 
 F. Rechtsmittel
-§ 16.5 Entscheide gegen eine provisorische Promotion oder Nicht- Rekurs
+§ 16.4 Entscheide gegen eine provisorische Promotion oder Nicht- Rekurs
 promotion unterliegen dem Rekurs an die Bildungsdirektion. Die
 Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz3 des Kantons Zürich.
 
-1. 7. 09 - 65
+1. 10. 12 - 78
 
 3
 
@@ -133,28 +135,28 @@ Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegeset
 
 Liceo artistico – Promotionsreglement
 
-G. Schlussbestimmungen5
+G. Schlussbestimmungen4
 Inkrafttreten
 
-§ 17.5 Die Änderung des Reglements tritt auf das Schuljahr 2008/
-2009 (18. August 2008) in Kraft.
+§ 17.5 Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2012/2013 (20. August 2012) in Kraft.
 
 Übergangsbestimmung
 
-§ 18.4 Für Schülerinnen und Schüler, die die Ausbildung vor dem
-Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Reglement für
-die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico
-(Kunstgymnasium) Zürich vom 11. August 1998.
+§ 18.5 Für Schülerinnen und Schüler, die die Ausbildung vor dem
+Schuljahr 2008/2009 begonnen haben, gilt mit Ausnahme von § 5 weiterhin das Promotionsreglement für das schweizerisch-italienische Liceo
+artistico (Kunstgymnasium Zürich) in der Fassung vom 11. August
+1998. § 5 (Jahreszeugnis im letzten Schuljahr) gilt für alle Schülerinnen
+und Schüler in der Fassung vom 30. August 2010.
 
 1
 
 OS 54, 821.
 Vom Erziehungsrat erlassen.
 3 LS 175.2.
-4 Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 449).
+4 Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 449).
 In Kraft seit 18. August 2008.
-5 Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 449).
-In Kraft seit 18. August 2008.
+5 Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 313;
+ABl 2011, 631). In Kraft seit 20. August 2012.
 6 Bei Schülerinnen und Schülern, die ohne Prüfung in den sprachlichen Fächern
 und Mathematik aus einem kantonalzürcherischen oder entsprechenden
 Gymnasium in die 1. Klasse des Liceo artistico eintreten, werden Repetitionen
