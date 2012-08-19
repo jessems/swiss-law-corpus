@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/131779/de"
+version: "2012-08-20"
+source: "https://www.lexfind.ch/tolv/131783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Ausschluss der
 Öffentlichkeit
 
 * Der Stichtag im Jahr 2000 ist der 1. April.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -152,7 +152,7 @@ berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrung
 Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
 Alle übrigen Kandidaten haben in allen drei Fächern eine mündliche
 Prüfung abzulegen.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -186,10 +186,8 @@ an der Maturitätsschule ab. Sie werden, wenn das Prüfungsergebnis mindestens 3
 
 Probezeit
 
-§ 17. 1 Die Aufnahme in die 1. Klasse erfolgt in allen Fällen auf
-eine Probezeit. Diese dauert vom Beginn des Schuljahres bis Ende
-November. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss
-Promotionsreglement über die endgültige Aufnahme.
+§ 17. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit
+von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.6
 2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
 bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
 in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
@@ -235,7 +233,7 @@ für die Fachmittelschulen die Bedingungen der definitiven Promotion
 erfüllt haben. Die Schulleitung kann in schulspezifischen Fächern eine
 Nachprüfung anordnen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -300,8 +298,10 @@ vom 22. April 1986.
 4 LS 413.21.
 5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft
 seit 22. August 2011.
+6 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In
+Kraft seit 20. August 2012.
 2
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 7
