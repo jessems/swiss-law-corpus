@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.8"
 title: "Promotionsreglement für das schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2008-08-18"
-source: "https://zh.odat.ch/cc/413.251.8-065.html"
+version: "2012-08-20"
+source: "https://zh.odat.ch/cc/413.251.8-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22195"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,9 +44,11 @@ Die Noten für nicht promotionsrelevante Fächer werden im Zeugnis aufgeführt.
 
 # C. Beurteilung der Leistungen
 
-###### § 5 Zeugnis
+###### § 5[^4] Zeugnis
 
-Für jedes Semester der Ausbildung wird den Schülerinnen und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
+<sup>1</sup> Mit Ausnahme der letzten beiden Semester wird für jedes Semester der Ausbildung den Schülerinnen und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
+
+<sup>2</sup> Für die letzten beiden Semester vor den Maturitätsprüfungen wird ein Jahreszeugnis ausgestellt. Im Sinne einer Standortbestimmung wird den Schülerinnen und Schülern auf Ende des Kalenderjahrs eine Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten mitgeteilt.
 
 ###### § 6 Noten
 
@@ -86,7 +88,7 @@ Eine provisorische Promotion kann letztmals 1 <sup>1</sup>⁄<sub>2</sub> Jahre,
 
 <sup>1</sup> Wer erstmals nicht promoviert wird, wird zu einer Repetition in der nächsttieferen Klassenstufe zugelassen.
 
-<sup>2</sup> Während der ganzen Mittelschulzeit kann nur einmal repetiert werden[^4]. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine Klasse freiwillig wiederholt.
+<sup>2</sup> Während der ganzen Mittelschulzeit kann nur einmal repetiert werden[^5]. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine Klasse freiwillig wiederholt.
 
 <sup>3</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
@@ -98,7 +100,7 @@ In besonderen Fällen kann der Klassenkonvent zugunsten der Schülerin oder des 
 
 ###### § 14 Austauschaufenthalt
 
-Für den Wiedereintritt von Schülerinnen und Schülern, die nach einem von der Schule bewilligten Austauschaufenthalt an die Schule zurückkehren, erlässt der Bildungsrat[^3] besondere Bestimmungen.
+Für den Wiedereintritt von Schülerinnen und Schülern, die nach einem von der Schule bewilligten Austauschaufenthalt an die Schule zurückkehren, erlässt der Bildungsrat[^4] besondere Bestimmungen.
 
 ###### § 15 Überspringen einer Klasse
 
@@ -108,23 +110,21 @@ Das Überspringen einer Klasse ist in Ausnahmefällen, spätestens zwei Jahre vo
 
 ###### § 16[^3] Rekurs
 
-Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^5] des Kantons Zürich.
+Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^6] des Kantons Zürich.
 
 # G. Schlussbestimmungen[^3]
 
-###### § 17[^3] Inkrafttreten
+###### § 17[^4] Inkrafttreten
 
-Die Änderung des Reglements tritt auf das Schuljahr 2008/ 2009 (18. August 2008) in Kraft.
+Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2012/2013 (20. August 2012) in Kraft.
 
-###### § 18[^6] Übergangsbestimmung
+###### § 18[^4] Übergangsbestimmung
 
-Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich vom
-
-11. August 1998.
+Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt mit Ausnahme von § 5 weiterhin das Promotionsreglement für das schweizerisch-italienische Liceo artistico (Kunstgymnasium Zürich) in der Fassung vom 11. August 1998. § 5 (Jahreszeugnis im letzten Schuljahr) gilt für alle Schülerinnen und Schüler in der Fassung vom 30. August 2010.
 
 [^1]: OS 54, 821.
 [^2]: Vom Erziehungsrat erlassen.
 [^3]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 449). In Kraft seit 18. August 2008.
-[^4]: Bei Schülerinnen und Schülern, die ohne Prüfung in den sprachlichen Fächern und Mathematik aus einem kantonalzürcherischen oder entsprechenden Gymnasium in die 1. Klasse des Liceo artistico eintreten, werden Repetitionen gemäss § 12 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung und die Probezeit absolviert, kann ohne Anrechnung einer früheren Repetition eintreten.
-[^5]: LS 175.2.
-[^6]: Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 449). In Kraft seit 18. August 2008.
+[^4]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 313; ABl 2011, 631). In Kraft seit 20. August 2012.
+[^5]: Bei Schülerinnen und Schülern, die ohne Prüfung in den sprachlichen Fächern und Mathematik aus einem kantonalzürcherischen oder entsprechenden Gymnasium in die 1. Klasse des Liceo artistico eintreten, werden Repetitionen gemäss § 12 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung und die Probezeit absolviert, kann ohne Anrechnung einer früheren Repetition eintreten.
+[^6]: LS 175.2.
