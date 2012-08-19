@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.8"
 title: "Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2008-08-18"
-source: "https://zh.odat.ch/cc/413.252.8-062.html"
+version: "2012-08-20"
+source: "https://zh.odat.ch/cc/413.252.8-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21894"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,17 +20,17 @@ Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo a
 
 Das vorliegende Reglement beruht auf den Vorschriften des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995, den kantonalen Vorgaben zur Maturität vom 4. Juni 1996 sowie den schweizerisch-italienischen Vereinbarungen.
 
-###### § 2 Zeitpunkt der Prüfungen
+###### § 2[^3] Zeitpunkt der Prüfungen
 
-Die Maturitätsprüfungen finden am Ende des letzten Schuljahres statt. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
+Die Maturitätsprüfungen beginnen grundsätzlich im Juni des letzten Schuljahres und werden vor den Sommerferien abgeschlossen. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
 
-###### § 3[^3] Zulassung
+###### § 3[^4] Zulassung
 
 Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens das volle letzte Schuljahr vor der Maturität am Liceo artistico absolviert haben.
 
 # B. Massgebende Fächer
 
-###### § 4[^3] Maturitätsfächer
+###### § 4[^4] Maturitätsfächer
 
 <sup>1</sup> Zehn Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturitätsarbeit bilden die Maturitätsfächer.
 
@@ -58,7 +58,7 @@ Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens 
 - 3. Mathematik
 - 4. Bildnerisches Gestalten
 
-<sup>2</sup> Unter den Fächern 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geografie enthalten.[^3]
+<sup>2</sup> Unter den Fächern 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geografie enthalten.[^4]
 
 <sup>3</sup> Die Fächer 1, 2 und 3 werden schriftlich und mündlich geprüft; im Fach 4 findet eine praktische Prüfung statt.
 
@@ -96,11 +96,11 @@ Die Prüfungen werden durch die Fachlehrpersonen unter Beizug von Expertinnen un
 
 ###### § 12 Unregelmässigkeiten
 
-<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit kann den Ausschluss von der Prüfung, die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigerklärung des Maturitätszeugnisses die Schulkommission[^3]. Die Maturitätsprüfung gilt in diesen Fällen als nicht bestanden.
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit kann den Ausschluss von der Prüfung, die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigerklärung des Maturitätszeugnisses die Schulkommission[^4]. Die Maturitätsprüfung gilt in diesen Fällen als nicht bestanden.
 
 <sup>2</sup> Kandidatinnen und Kandidaten, die aus diesen Gründen abgewiesen werden, haben in der Regel die ganze Prüfung zu wiederholen und können erst zur folgenden ordentlichen Maturitätsprüfung wieder zugelassen werden. Über Ausnahmen entscheidet die Schulleitung.
 
-<sup>3</sup> In schweren Fällen kann der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfung durch Beschluss der Schulkommission[^3] verweigert werden.
+<sup>3</sup> In schweren Fällen kann der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfung durch Beschluss der Schulkommission[^4] verweigert werden.
 
 <sup>4</sup> Die Kandidatinnen und Kandidaten sind vor den Prüfungen auf diese Bestimmungen aufmerksam zu machen.
 
@@ -110,21 +110,21 @@ Die Prüfungen werden durch die Fachlehrpersonen unter Beizug von Expertinnen un
 
 Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganzen und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-###### § 14[^3] Ermittlung der Noten
+###### § 14[^4] Ermittlung der Noten
 
 <sup>1</sup> Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde.
+<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde.[^3]
 
 <sup>3</sup> Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 
 <sup>4</sup> Prüfungsnote: Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote wird das ungerundete Mittel aus den beiden Noten bezeichnet; in Fächern mit nur einer Prüfung gilt die erteilte Note als Prüfungsnote.
 
-<sup>5</sup> Maturitätsarbeitsnote: Die Maturitätsnote für die Maturitätsarbeit wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jeder dieser drei Teilbereiche wird nach der von der Schule festgelegten Gewichtung zu mindestens 25 Prozent bewertet.
+<sup>5</sup> Maturitätsarbeitsnote: Die Maturitätsnote für die Maturitätsarbeit wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jede dieser drei Teilleistungen wird nach der von der Schule festgelegten Gewichtung zu mindestens 25% in Noten bewertet. Das gewichtete Mittel wird nach der nächsten ganzen oder halben Zahl gerundet und ergibt die Maturitätsarbeitsnote. Wird eine dieser drei Teilleistungen ohne zwingenden Grund nicht oder nicht rechtzeitig erbracht, so wird dies bei der Bewertung der Teilleistung, bis zur Erteilung der Note 1, angemessen berücksichtigt.[^3]
 
 <sup>6</sup> Maturitätsnote: Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Ist der Bruchteil des Mittels eine Viertelnote, so ist aufzurunden. Die so ermittelte Note ist die Maturitätsnote im betreffenden Fach. In Fächern, in denen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote direkt von der Erfahrungsnote aus vorgenommen.
 
-###### § 15[^3] Maturitätsarbeit
+###### § 15[^4] Maturitätsarbeit
 
 <sup>1</sup> Einzelheiten zur Einreichung, Präsentation und Bewertung der Maturitätsarbeit sind in den Richtlinien der Schulen geregelt. Die Maturitätsarbeit kann in anonymisierter Form zum Zweck der Feststellung von Plagiaten in einer Datenbank erfasst werden.
 
@@ -134,7 +134,7 @@ Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganz
 
 # E. Prüfungsentscheid
 
-###### § 16[^3] Bedingungen für die Erteilung des Maturitätsausweises
+###### § 16[^4] Bedingungen für die Erteilung des Maturitätsausweises
 
 Die Maturität ist bestanden, wenn
 
@@ -144,7 +144,7 @@ Die Maturität ist bestanden, wenn
 
 ###### § 17 Entscheid
 
-Der Entscheid über das Bestehen der Maturität wird auf Antrag der Schulleitung durch die Schulkommission[^3] gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den Präsidenten der Schulkommission[^3]
+Der Entscheid über das Bestehen der Maturität wird auf Antrag der Schulleitung durch die Schulkommission[^4] gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den Präsidenten der Schulkommission[^4]
 
 delegiert werden.
 
@@ -162,7 +162,7 @@ delegiert werden.
 
 Den Schülerinnen und Schülern, die den Maturitätsanforderungen genügen, wird ein Maturitätsausweis in deutscher und italienischer Sprache ausgestellt, welcher das Bestehen der eidgenössisch anerkannten Maturität bescheinigt. Er wird in Italien anerkannt als Diplom der fünfjährigen italienischen Maturità artistica mit der Berechtigung zur Fortsetzung der Studien. Dieser Ausweis gibt Zutritt zum Studium an sämtlichen schweizerischen und italienischen Hochschulen sowie an den Kunstakademien (Accademie di Belle Arti) und an den andern Fachhochschulen Italiens.
 
-###### § 20[^3] Maturitätsausweis
+###### § 20[^4] Maturitätsausweis
 
 <sup>1</sup> Der Maturitätsausweis enthält:
 
@@ -177,9 +177,9 @@ Den Schülerinnen und Schülern, die den Maturitätsanforderungen genügen, wird
 
 <sup>2</sup> Die Bildungsdirektion erlässt Ausführungsbestimmungen.
 
-###### § 21 Italienische Schlussnote
+###### § 21[^5] Italienische Schlussnote
 
-Der zweisprachige Maturitätsausweis enthält überdies die italienische Schlussnote in Sechzigsteln gemäss den italienischen Bestimmungen. Die Umrechnung der Punktzahl in die italienische Schlussnote erfolgt aufgrund der Tabelle im Anhang.
+Der zweisprachige Maturitätsausweis enthält überdies die italienische Schlussnote in Hundertsteln gemäss den italienischen Bestimmungen. Die Umrechnung der Punktzahl in die italienische Schlussnote erfolgt aufgrund der Tabelle im Anhang.
 
 ###### § 22 Weitere Fächer
 
@@ -187,48 +187,55 @@ Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und f
 
 # G. Rechtsmittel
 
-###### § 23[^3] Rekurs
+###### § 23[^4] Rekurs
 
-Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^4] des Kantons Zürich.
+Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^6] des Kantons Zürich.
 
-# H. Schlussbestimmungen[^3]
+# H. Schlussbestimmungen[^4]
 
 ###### § 24[^3] Inkrafttreten
 
-Die Änderung des Reglements tritt auf das Schuljahr 2008/ 2009 (18. August 2008) in Kraft.
+Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2012/2013 (20. August 2012) in Kraft.
 
-###### § 25[^5] Übergangsbestimmungen
+###### § 25[^3] Übergangsbestimmung
 
-Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich vom
+Für Schülerinnen und Schüler, die 2012/2013 nach nicht bestandener Maturitätsprüfung das letzte Schuljahr wiederholen, gilt mit Ausnahme von § 2 und § 14 Abs. 2 Satz 2 weiterhin das Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich in der Fassung vom 11. August 1998. § 2 (Zeitpunkt der Prüfungen) sowie § 14 Abs. 2 Satz 2 (Einbezug des Jahreszeugnisses im letzten Schuljahr in die Bildung der Erfahrungsnote) gelten für alle Schülerinnen und Schüler in der Fassung vom 30. August 2010.
 
-11. August 1998.
+# Umrechnungstabelle der Punktzahlen nach schweizerischem System in italienische Schlussnoten[^5]
 
-# Umrechnungstabelle der Punktzahlen nach schweizerischem System in italienische Schlussnoten
-
-| Punktzahl nach schweizerischem System | Noten in Sechzigsteln nach italienischem System |
+| Punktzahl nach schweizerischem System | Noten in Hundertsteln nach italienischem System |
 |---|---|
-| 36 | 36 |
-| 37 | 37 |
-| 38 | 39 |
-| 39 | 40 |
-| 40 | 41 |
-| 41 | 43 |
-| 42 | 44 |
-| 43 | 45 |
-| 44 | 47 |
-| 45 | 48 |
-| 46 | 49 |
-| 47 | 51 |
-| 48 | 52 |
-| 49 | 53 |
-| 50 | 55 |
-| 51 | 56 |
-| 52 | 57 |
-| 53 | 59 |
-| 54 | 60 |
+| 52 | 60 |
+| 53 | 62 |
+| 54 | 63 |
+| 55 | 65 |
+| 56 | 66 |
+| 57 | 68 |
+| 58 | 69 |
+| 59 | 71 |
+| 60 | 72 |
+| 61 | 74 |
+| 62 | 75 |
+| 63 | 77 |
+| 64 | 78 |
+| 65 | 80 |
+| 66 | 82 |
+| 67 | 83 |
+| 68 | 85 |
+| 69 | 86 |
+| 70 | 88 |
+| 71 | 89 |
+| 72 | 91 |
+| 73 | 92 |
+| 74 | 94 |
+| 75 | 95 |
+| 76 | 97 |
+| 77 | 98 |
+| 78 | 100 |
 
 [^1]: OS 54, 825.
 [^2]: Vom Erziehungsrat erlassen.
-[^3]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 454). In Kraft seit 18. August 2008.
-[^4]: LS 175.2.
-[^5]: Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 454). In Kraft seit 18. August 2008.
+[^3]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 317; ABl 2011, 631). In Kraft seit 20. August 2012.
+[^4]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 454). In Kraft seit 18. August 2008.
+[^5]: Fassung gemäss Beschluss des Bildungsrates vom 15. Februar 2010 (OS 69, 74). In Kraft seit 23. August 2010.
+[^6]: LS 175.2.
