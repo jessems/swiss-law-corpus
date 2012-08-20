@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120401-fr-pdf-a.pdf"
+version: "2012-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120821/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120821-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er avril 2012)
+(Etat le 21 août 2012)
 
 La Confédération suisse,
 d’une part,
@@ -51,10 +51,10 @@ RO 2002 1529; FF 1999 5440
 1
 Art. 1 al. 1 let. g de l’AF du 8 oct. 1999 (RO 2002 1527 1528)
 2
-Nouvelle teneur selon l’art. 2 let. a du prot. du 27 mai 2008 (participation de la Bulgarie
+Nouvelle teneur selon l’art. 2 ch. 1 du prot. du 27 mai 2008 (participation de la Bulgarie
 et de la Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin
-2008 et approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin 2009
-(RO 2009 2421 2411; FF 2008 1927).(RO 2009 2421 2411; FF 2008 1927).
+2008 et approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin 2009 (RO
+2009 2421 2411, 2012 4479; FF 2008 1927). (RO 2009 2421 2411; FF 2008 1927).
 
 1
 
@@ -296,9 +296,9 @@ libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé p
 l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
 Prorogées jusqu’à cette date par notification du 29 mai 2007 (RO 2008 573).
-Introduit par l’art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
 Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
+en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 5
 
@@ -402,9 +402,9 @@ susmentionnés.
 Les travailleurs peuvent solliciter un titre de séjour de courte durée au titre de contingents
 mentionnés au par. 3a même pour une durée inférieure à quatre mois.
 Prorogées jusqu’à cette date par notification du 29 mai 2007 (RO 2008 573).
-Introduit par l’art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
 Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
+en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 NACE: règlement (CEE) no 3037/90 du Conseil du 9 oct. 1990 relatif à la
 nomenclature statistique des activités économiques dans la Communauté européenne
 (JO L 293 du 24.10.1990, p. 1), modifié en dernier lieu par le règlement (CE)
@@ -553,9 +553,9 @@ au même niveau.
 
 18
 
-Introduit par l’art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
 Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
+en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 Ces titres sont délivrés en plus des contingents mentionnés à l’art. 10 du présent accord
 qui sont réservés aux travailleurs salariés et indépendants ressortissants des États
 membres à la date de signature de l’accord (21 juin 1999) et des États membres qui sont
@@ -631,9 +631,9 @@ Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extensio
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
 l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
-Introduit par l’art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
 Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
+en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 0.142.112.681
 
@@ -734,9 +734,9 @@ appel à l’instance judiciaire nationale compétente.
 
 12
 
-Introduit par l’art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
 Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
+en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -1004,9 +1004,9 @@ droit est constaté par la délivrance d’un titre de séjour ou spécifique po
 
 Mise à jour selon les art. 2 let. c et 5 du prot. du 26 oct. 2004 (extension de l’ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE), approuvé par
-l’Ass. féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187) et l’art. 2 let. c du
+l’Ass. féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187) et l’art. 2 ch. 3 du
 prot. du 27 mai 2008 (participation de la Bulgarie et de la Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin
-2009 (RO 2009 2421 2411; FF 2008 1927).
+2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 17
 
