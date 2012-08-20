@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120401-it-pdf-a.pdf"
+version: "2012-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120821/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120821-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° aprile 2012)
+(Stato 21 agosto 2012)
 
 La Confederazione svizzera, da una parte,
 e
@@ -49,14 +49,14 @@ Obiettivo
 
 Il presente Accordo a favore dei cittadini degli Stati membri della Comunità europea
 e della Svizzera si prefigge di:
-
 RU 2002 1529; FF 1999 5092
 1
 Art. 1 cpv. 1 lett. g del DF del 8 ott. 1999 (RU 2002 1527 1528).
 2
-Nuovo testo giusta l’art. 2 lett. a del Prot. del 27 mag. 2008 (partecipazione della
+Nuovo testo giusta l’art. 2 n. 1 del Prot. del 27 mag. 2008 (partecipazione della
 Bugaria e della Romania successivamente all’adesione all’UE), approvato dall’AF
-il 13 giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+il 13 giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479;
+FF 2008 1823).
 
 1
 
@@ -295,9 +295,9 @@ prestazione di servizi) non sono soggetti al controllo della priorità concessa 
 6
 
 Prorogate fino a questa data giusta la notifica del 29 mag. 2007 (RU 2008 573).
-Introdotto dall’art. 2 lett. b del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
 27 mag. 2011 (RU 2011 4127).
 
@@ -361,9 +361,9 @@ pag. 1), modificato in ultimo dal R (CE) n. 29/2002 della Commissione, del 19 di
 I lavoratori possono chiedere carte di soggiorno di breve durata nel quadro dei contingenti
 menzionati al paragrafo 3a anche per un periodo inferiore ai quattro mesi.
 Misure prorogate fino a questa data giusta la notifica del 29 mag. 2007 (RU 2008 573).
-Introdotto dall’art. 2 lett. b del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 Libera circolazione delle persone. Acc. con la CE
 
@@ -489,9 +489,9 @@ all’art. 10 dell’Acc., riservati ai lavoratori dipendenti e autonomi che son
 Stati membri al momento della firma dell’Acc. (21 giu. 1999) o cittadini della Repubblica di Cipro o della Repubblica di Malta. Queste carte di soggiorno sono anche in aggiunta
 rispetto alle carte di soggiorno concesse in base ad accordi bilaterali esistenti di scambi di
 tirocinanti.
-Introdotto dall’art. 2 lett. b del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 Questi permessi sono rilasciati in aggiunta rispetto ai contingenti di cui all’art. 10
 dell’accordo, riservati ai lavoratori dipendenti e autonomi che sono cittadini degli Stati
 membri al momento della firma dell’accordo (21 giu. 1999) o degli Stati membri che sono
@@ -653,9 +653,9 @@ soggiorno. Di conseguenza, a decorrere dall’entrata in vigore dell’Accordo q
 Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
 libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
-Introdotto dall’art. 2 lett. b del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 Libera circolazione delle persone. Acc. con la CE
 
@@ -687,7 +687,7 @@ rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
 l’esaurimento dei limiti quantitativi. I titolari di un permesso di soggiorno di durata
 uguale o superiore a un anno hanno automaticamente diritto alla proroga del proprio
 permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone stabilite specificati nelle disposizioni di
-base del presente Accordo, in particolare all’articolo 7.»
+base del presente Accordo, in particolare all’articolo 7.
 (6) La Svizzera comunica regolarmente e tempestivamente al Comitato misto le
 statistiche e le informazioni utili, comprese le misure d’applicazione delle disposizioni del paragrafo 2. Ciascuna delle parti contraenti può chiedere che la situazione
 venga esaminata in sede di Comitato misto.
@@ -698,9 +698,9 @@ venga esaminata in sede di Comitato misto.
 Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
 libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
-Introdotto dall’art. 2 lett. b del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 11
 
@@ -988,9 +988,8 @@ speciale per i frontalieri.
 
 Aggiornato dagli art. 2 lett. c e 5 del Prot. del 26 ott. 2004 relativo all’estensione
 dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2006
-995; FF 2004 5203 5863) e dall’art. 2 lett. c del Prot. del 27 mag. 2008 (partecipazione
-della Bugaria e della Romania successivamente all’adesione all’UE), approvato dall’AF il
-13 giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411; FF 2008 1823).
+995; FF 2004 5203 5863) e dall’art. 2 n. 3 del Prot. del 27 mag. 2008 (partecipazione della Bugaria e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13
+giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 17
 
