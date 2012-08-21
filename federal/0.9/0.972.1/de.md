@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Übereinkommen vom 29. Mai 1990 zur Errichtung der Europäischen Bank für Wiederaufbau und Entwicklung (mit Anlagen und Brief)"
 lang: "de"
-version: "2006-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20061014/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20061014-de-pdf-a.pdf"
+version: "2012-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20120822/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20120822-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 1990
 Schweizerische Ratifikationsurkunde hinterlegt am 29. März 1991
 In Kraft getreten für die Schweiz am 29. März 1991
 
-(Stand am 14. Oktober 2006)
+(Stand am 22. August 2012)
 
 Die Vertragsparteien –
 im Bekenntnis zu den Grundprinzipien der Mehrparteiendemokratie, der Rechtsstaatlichkeit, der Achtung der Menschenrechte und der Marktwirtschaft;
@@ -597,20 +597,49 @@ an fünfter Stelle das unverminderte eingezahlte Kapital;
 
 vi) an letzter Stelle ein entsprechender Betrag des unabgerufenen, bei Abruf
 zahlbaren gezeichneten Kapitals, der nach Artikel 6 Absätze 4 und 5 abgerufen wird.
-Art. 18
+Art. 183
+1. (i)
 
 Sonderfonds
 
-(1) Die Bank kann die Verwaltung von Sonderfonds übernehmen, die ihrem Zweck
-dienen und in ihren Aufgabenbereich fallen. Sämtliche Kosten für die Verwaltung
+Die Bank kann die Verwaltung von Sonderfonds in ihren Empfängerländern
+und potenziellen Empfängerländern übernehmen, die ihrem Zweck dienen
+und in ihren Aufgabenbereich fallen. Sämtliche Kosten für die Verwaltung
 eines solchen Sonderfonds gehen zu Lasten des betreffenden Sonderfonds.
-(2) Die von der Bank übernommenen Sonderfonds können in jeglicher Weise und
-zu jeglichen Bedingungen verwendet werden, die mit dem Zweck und den Aufgaben
-der Bank, den sonstigen einschlägigen Bestimmungen dieses Übereinkommens
-sowie der oder den über diese Fonds geschlossenen Übereinkünften vereinbar sind.
-(3) Die Bank erlässt alle für die Errichtung, Verwaltung und Verwendung der
-einzelnen Sonderfonds erforderlichen Regelungen. Diese müssen mit den Bestimmungen dieses Übereinkommens mit Ausnahme derjenigen, die ausdrücklich nur auf
-die ordentliche Geschäftstätigkeit der Bank anwendbar sind, vereinbar sein.
+
+(ii) Zu Zwecken des Unterabschnitts (i) kann der Gouverneursrat auf Antrag
+eines Mitglieds, das nicht Empfängerland ist, entscheiden, dass ein solches
+Mitglied als potenzielles Empfängerland für einen begrenzten Zeitraum und
+zu Bedingungen in Frage kommt, die ratsam erscheinen. Eine solche Entscheidung wird durch die Zustimmung von mindestens zwei Dritteln der
+Gouverneure getroffen, die mindestens drei Viertel der Gesamtstimmenzahl
+der Mitglieder vertreten.
+(iii) Die Entscheidung, dem Mitglied die Qualifizierung als potenzielles Empfängerland zu gewähren, kann nur dann getroffen werden, wenn ein solches
+Mitglied in der Lage ist, die Bedingungen qualifiziert ist, durch die es
+Empfängerland werden kann. Diese Bedingungen sind in Artikel 1 dieses
+Übereinkommens festgelegt, wie sie zum Zeitpunkt einer solchen Entscheidung lauten oder wie sie lauten werden, nachdem eine Änderung in Kraft
+getreten ist, die zum Zeitpunkt solcher Entscheidung bereits vom Gouverneursrat gebilligt worden ist.
+(iv) Wenn ein potenzielles Empfängerland zum Ende des Zeitraums, auf den sich
+Unterabschnitt (ii) bezieht, nicht Empfängerland geworden ist, wird die
+Bank umgehend jedwede Sondergeschäftstätigkeit in diesem Land einstellen, ausser der, die für die ordentliche Realisierung, die Erhaltung und den
+Schutz der Vermögenswerte des Sonderfonds und die Zahlung von Verpflichtungen nötig ist, die in Verbindung damit entstanden sind.
+2. Die von der Bank übernommenen Sonderfonds können in ihren Empfängerländern und potenziellen Empfängerländern in jeglicher Weise und zu jeglichen Bedin3
+
+Fassung gemäss Änd. vom 30. Sept. 2013, von der BVers genehmigt am 7. März 2012
+und in Kraft getreten für die Schweiz am 22. Aug. 2012 (AS 2013 3539 3527;
+BBl 2012 827).
+
+13
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
+gungen verwendet werden, die mit dem Zweck und den Aufgaben der Bank, den
+sonstigen einschlägigen Bestimmungen dieses Übereinkommens sowie der oder den
+über diese Fonds geschlossenen Übereinkünften vereinbar sind.
+3. Die Bank erlässt alle für die Errichtung, Verwaltung und Verwendung der einzelnen Sonderfonds erforderlichen Regelungen. Diese müssen mit den Bestimmungen
+dieses Übereinkommens mit Ausnahme derjenigen, die ausdrücklich nur auf die
+ordentliche Geschäftstätigkeit der Bank anwendbar sind, vereinbar sein.
 Art. 19
 
 Sonderfondsmittel
@@ -628,12 +657,6 @@ sowie Erlöse aus Kapitalbeteiligungen, die mit Sonderfondsmitteln finanziert
 wurden und die nach den für den betreffenden Sonderfonds geltenden Regelungen diesem Sonderfonds zufallen;
 
 iii) Einnahmen aus der Anlage von Sonderfondsmitteln.
-
-13
-
-0.972.1
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Kapitel IV
 Kreditaufnahme und sonstige Befugnisse
@@ -659,9 +682,15 @@ iii) Wertpapiere, die sie ausgegeben oder garantiert oder in denen sie Mittel an
 iv) Wertpapiere, in denen sie Mittel angelegt hat, zu garantieren, um ihren Verkauf zu erleichtern;
 v)
 
+14
+
 die Emission von Wertpapieren zu übernehmen, die von einem Unternehmen
 für mit dem Zweck und den Aufgaben der Bank in Übereinstimmung stehende Zwecke ausgegeben werden, beziehungsweise sich an derartigen
 Übernahmen zu beteiligen;
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
 
 vi) technische Beratung und Hilfe zu gewähren, die ihrem Zweck dienen und in
 ihren Aufgabenbereich fallen;
@@ -683,12 +712,6 @@ Festlegung und Verwendung von Währungen
 
 (1) Wird es aufgrund dieses Übereinkommens notwendig, festzulegen, ob eine
 Währung im Sinne dieses Übereinkommens voll konvertierbar ist, so trifft die Bank
-14
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
-0.972.1
-
 diese Festlegung unter Berücksichtigung der vorrangigen Notwendigkeit, ihre eigenen finanziellen Interessen zu wahren, falls erforderlich nach Konsultation mit dem
 Internationalen Währungsfonds.
 (2) Die Mitglieder dürfen der Bank keine Beschränkungen bezüglich der Entgegennahme, des Besitzes, der Verwendung oder der Übertragung folgender Mittel auferlegen:
@@ -707,6 +730,12 @@ iv) Währungen, welche die Bank durch Kapitalrückzahlung oder durch Zahlung
 von Zinsen, Dividenden oder sonstigen Spesen für Darlehen oder Kapitalanlagen oder als Erlös aus der Veräusserung solcher Anlagen, die mit den
 unter den Ziffern i bis iii genannten Mitteln vorgenommen wurden, oder
 durch Zahlung von Provisionen, Gebühren oder sonstigen Spesen erhält.
+
+15
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
 
 Kapitel VI
 Organisation und Geschäftsführung
@@ -738,12 +767,8 @@ Gouverneursrat: Befugnisse
 i)
 
 neue Mitglieder aufzunehmen und die Bedingungen für ihre Aufnahme festzusetzen;
-15
 
-0.972.1
 ii)
-
-Wirtschaftliche und technische Zusammenarbeit
 
 das genehmigte Stammkapital der Bank zu erhöhen oder herabzusetzen;
 
@@ -767,6 +792,12 @@ dieses Übereinkommen zu ändern;
 
 xi) die Beendigung der Geschäftstätigkeit der Bank und die Verteilung ihrer
 Vermögenswerte zu beschliessen;
+16
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
+
 xii) alle sonstigen Befugnisse auszuüben, die in diesem Übereinkommen ausdrücklich dem Gouverneursrat zugewiesen sind.
 (3) Der Gouverneursrat behält volle Weisungsbefugnis in allen nach Absatz 2 oder
 anderswo in diesem Übereinkommen dem Direktorium übertragenen oder zugewiesenen Angelegenheiten.
@@ -786,14 +817,7 @@ eine bestimmte Frage erwirken kann, ohne eine Tagung des Gouverneursrats anzuber
 (4) Der Gouverneursrat und, soweit dazu ermächtigt, das Direktorium können die
 für die Führung der Geschäfte der Bank erforderlichen oder geeigneten Regelungen
 erlassen und Nebenorgane einsetzen.
-
-16
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
 Art. 26
-
-0.972.1
 
 Direktorium: Zusammensetzung
 
@@ -816,6 +840,13 @@ c) vier (4) von den Gouverneuren, welche die in Anlage A als nichteuropäische L
 
 Die Direktoren können neben den Mitgliedern, von deren Gouverneuren sie gewählt
 worden sind, auch Mitglieder vertreten, die ihnen ihre Stimmen übertragen.
+
+17
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
 (2) Die Direktoren müssen hochqualifizierte Wirtschafts- und Finanzfachleute sein;
 sie werden nach Massgabe der Anlage B gewählt.
 (3) Der Gouverneursrat kann mit Zustimmung von mindestens zwei Dritteln der
@@ -832,13 +863,7 @@ werden; jedoch wird das erste Direktorium vom Gouverneursrat auf seiner Eröffnu
 Direktor bleibt im Amt, bis sein Nachfolger gewählt ist und sein Amt antritt. Verwaist das Amt eines Direktors mehr als hundertachtzig (180) Tage vor Ende seiner
 Amtszeit, so wählen die Gouverneure, die den früheren Direktor gewählt hatten,
 nach Massgabe der Anlage B einen Nachfolger für den Rest der Amtszeit. Dabei ist
-die Mehrheit der von diesen Gouverneuren abgegebenen Stimmen erforder17
-
-0.972.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
-lich. Verwaist das Amt eines Direktors hundertachtzig (180) oder weniger Tage vor
+die Mehrheit der von diesen Gouverneuren abgegebenen Stimmen erforderlich. Verwaist das Amt eines Direktors hundertachtzig (180) oder weniger Tage vor
 Ende seiner Amtszeit, so können die Gouverneure, die den früheren Direktor gewählt hatten, auf dieselbe Weise einen Nachfolger für den Rest der Amtszeit wählen; dabei ist die Mehrheit der von diesen Gouverneuren abgegebenen Stimmen
 erforderlich. Solange das Amt verwaist ist, übt der Stellvertreter des bisherigen
 Direktors dessen Befugnisse aus, ausgenommen diejenige zur Ernennung eines
@@ -851,6 +876,9 @@ Das Direktorium ist unbeschadet der Befugnisse des Gouverneursrats nach Artikel
 24 für die Leitung der allgemeinen Geschäftstätigkeit der Bank verantwortlich und
 übt zu diesem Zweck neben den ihm in diesem Übereinkommen ausdrücklich zugewiesenen Befugnissen alle diejenigen aus, die ihm vom Gouverneursrat übertragen
 werden, insbesondere die Befugnis,
+
+18
+
 i)
 
 die Arbeit des Gouverneursrats vorzubereiten;
@@ -861,6 +889,10 @@ im Einklang mit den allgemeinen Weisungen des Gouverneursrats geschäftspolitisc
 Darlehen, Garantien, Kapitalbeteiligungen, Kreditaufnahme durch die Bank,
 Bereitstellung technischer Hilfe und die sonstige Geschäftstätigkeit der
 Bank;
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
 
 iii) dem Gouverneursrat auf jeder Jahrestagung den geprüften Jahresabschluss
 für das jeweilige Geschäftsjahr zur Genehmigung vorzulegen und
@@ -886,12 +918,6 @@ seiner Zeichnungsverpflichtungen nach Artikel 6 fälligen Betrags nicht, so ist 
 solange es nicht zahlt, nicht berechtigt, den Hundertsatz seiner Stimmrechte auszuüben, der dem des fälligen, aber nicht gezahlten Betrags am Gesamtbetrag der von
 diesem Mitglied gezeichneten eingezahlten Anteile am Stammkapital der Bank
 entspricht.
-18
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
-0.972.1
-
 (2) Bei Abstimmungen im Gouverneursrat ist jeder Gouverneur zur Abgabe der
 Stimmen des von ihm vertretenen Mitglieds berechtigt. Sofern in diesem Übereinkommen nicht ausdrücklich etwas anderes vorgesehen ist, bedürfen Beschlüsse zu
 allen dem Gouverneursrat vorliegenden Fragen einer Mehrheit der Stimmenzahl der
@@ -910,6 +936,12 @@ Der Präsident
 
 (1) Der Gouverneursrat wählt mit den Stimmen einer Mehrheit aller Gouverneure,
 die mindestens eine Mehrheit der Gesamtstimmenzahl der Mitglieder vertreten,
+19
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
 einen Präsidenten der Bank. Der Präsident darf während seiner Amtszeit weder
 Gouverneur noch Direktor noch Stellvertreter eines Gouverneurs oder Direktors
 sein.
@@ -928,13 +960,7 @@ die Einstellung und Entlassung der leitenden und sonstigen Bediensteten verantwo
 unter Berücksichtigung der vorrangigen Bedeutung von Leistungsfähigkeit und
 fachlichem Können gebührend darauf zu achten, dass die Auswahl auf breiter geographischer Grundlage unter den Mitgliedern der Bank erfolgt.
 (6) Der Präsident führt nach den Weisungen des Direktoriums die laufenden Geschäfte der Bank.
-
-19
-
-0.972.1
 Art. 31
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Vizepräsident(en)
 
@@ -955,6 +981,13 @@ verfälschen oder in anderer Weise ändern können.
 (2) Die Bank, ihr Präsident, ihr(e) Vizepräsident(en) sowie die leitenden und sonstigen Bediensteten berücksichtigen bei ihren Beschlüssen nur Erwägungen, die für
 den Zweck, die Aufgaben und die Geschäfte der Bank im Sinne dieses Übereinkommens massgeblich sind. Diese Erwägungen werden unparteiisch gegeneinander
 abgewogen, um den Zweck der Bank zu erfüllen und ihre Aufgaben durchzuführen.
+
+20
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
+
 (3) Der Präsident, der oder die Vizepräsident(en) sowie die leitenden und sonstigen
 Bediensteten der Bank sind bei der Ausübung ihrer dienstlichen Tätigkeit allein der
 Bank und keiner sonstigen Stelle verpflichtet. Jedes Mitglied der Bank achtet den
@@ -976,14 +1009,7 @@ sowie für sonstige Vermögenswerte der Bank.
 (2) Jedes Mitglied benennt eine geeignete amtliche Stelle, mit der sich die Bank
 bezüglich jeder Angelegenheit, die sich im Rahmen dieses Übereinkommens ergibt,
 in Verbindung setzen kann.
-
-20
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
 Art. 35
-
-0.972.1
 
 Veröffentlichung von Berichten und Bereitstellung von
 Informationen
@@ -1007,6 +1033,13 @@ Beschlüsse über die Verwendung der Reineinnahmen der Bank für andere Zwecke
 bedürfen einer Mehrheit von mindestens zwei Dritteln der Gouverneure, die mindestens zwei Drittel der Gesamtstimmenzahl der Mitglieder vertreten. Es erfolgt keine
 Zuweisung und keine Verteilung, bis die allgemeine Rücklage mindestens zehn (10)
 v. H. des genehmigten Stammkapitals erreicht hat.
+
+21
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
 (2) Die Verteilung nach Absatz 1 erfolgt im Verhältnis der Anzahl der eingezahlten
 Anteile der einzelnen Mitglieder; bei der Berechnung dieser Anzahl werden jedoch
 nur Barzahlungen und Schuldscheine berücksichtigt, die spätestens am Ende des
@@ -1027,13 +1060,6 @@ eine schriftliche Anzeige zugehen lässt.
 (2) Der Austritt eines Mitglieds wird wirksam und seine Mitgliedschaft erlischt zu
 dem in der Anzeige angegebenen Zeitpunkt, frühestens jedoch sechs (6) Monate
 nach Eingang der Anzeige bei der Bank. Vor dem endgültigen Wirksamwerden des
-
-21
-
-0.972.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 Austritts hat das Mitglied jedoch jederzeit die Möglichkeit, die Austrittsanzeige
 durch eine schriftliche Mitteilung an die Bank zurückzunehmen.
 Art. 38
@@ -1057,6 +1083,13 @@ Darlehen oder Garantien beziehungsweise eingegangenen Kapitalbeteiligungen
 aussteht; ihm entstehen jedoch keine Verbindlichkeiten in Bezug auf später von der
 Bank gewährte Darlehen und Garantien beziehungsweise eingegangene Kapitalbeteiligung, und es ist weder an den Einnahmen noch an den Ausgaben der Bank
 beteiligt.
+
+22
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
+
 (2) Zum Zeitpunkt des Erlöschens der Mitgliedschaft eines Mitglieds trifft die Bank
 im Rahmen der Abrechnung mit dem früheren Mitglied nach diesem Artikel Vorkehrungen für den Rückkauf seiner Anteile. Als Rückkaufpreis der Anteile gilt dabei
 der Buchwert am Tag des Erlöschens der Mitgliedschaft, im Höchstfall jedoch der
@@ -1064,8 +1097,6 @@ ursprüngliche Kaufpreis der einzelnen Anteile.
 (3) Die Bezahlung der aufgrund dieses Artikels durch die Bank zurückgekauften
 Anteile erfolgt zu den nachstehenden Bedingungen:
 i)
-
-22
 
 Die dem früheren Mitglied für seine Anteile geschuldeten Beträge werden
 einbehalten, solange das frühere Mitglied, seine Zentralbank beziehungsweise eine seiner Dienststellen oder Einrichtungen als Kreditnehmer oder Bürge
@@ -1075,11 +1106,7 @@ Verbindlichkeiten des früheren Mitglieds aufgrund der Zeichnung von Anteilen na
 jedem Fall werden die einem früheren Mitglied für seine Anteile zustehenden Beträge nicht vor Ablauf von sechs (6) Monaten nach Erlöschen seiner
 Mitgliedschaft ausgezahlt;
 
-Europäische Bank für Wiederaufbau und Entwicklung
-
 ii)
-
-0.972.1
 
 soweit der als Rückkaufpreis nach Absatz 2 geschuldete Betrag die unter
 Ziffer i genannten Gesamtverbindlichkeiten für Darlehen, Garantien und
@@ -1102,7 +1129,13 @@ Art. 40
 Vorübergehende Einstellung der Geschäftstätigkeit
 
 In Notfällen kann das Direktorium die Geschäftstätigkeit im Hinblick auf neue
-Darlehen, Garantien, Emissionsübernahmen, technische Hilfe und Kapitalbeteiligungen vorübergehend einstellen, bis der Gouverneursrat Gelegenheit hat, sich zu
+Darlehen, Garantien, Emissionsübernahmen, technische Hilfe und Kapitalbeteili23
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
+gungen vorübergehend einstellen, bis der Gouverneursrat Gelegenheit hat, sich zu
 beraten und Massnahmen zu treffen.
 Art. 41
 
@@ -1120,13 +1153,6 @@ Haftung der Mitglieder und Begleichung von Forderungen
 (1) Im Fall der Beendigung der Geschäftstätigkeit der Bank bleibt die Haftung aller
 Mitglieder für nicht abgerufene Zeichnungen auf das Stammkapital der Bank bestehen, bis alle Forderungen von Gläubigern einschliesslich aller Eventualforderungen
 beglichen sind.
-
-23
-
-0.972.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 (2) Gläubiger im Zusammenhang mit der ordentlichen Geschäftstätigkeit, die unmittelbare Forderungen halten, werden an erster Stelle aus den Vermögenswerten
 der Bank, an zweiter Stelle aus der Bank geschuldeten Zahlungen für eingezahlte
 Anteile, die bislang nicht eingezahlt worden sind, und schliesslich aus der Bank
@@ -1159,6 +1185,11 @@ alle seine Verbindlichkeiten gegenüber der Bank erfüllt hat.
 (3) Ein Mitglied, das aufgrund dieses Artikels verteilte Vermögenswerte erhält,
 geniesst hinsichtlich dieser Vermögenswerte dieselben Rechte, wie sie der Bank vor
 der Verteilung zustanden.
+24
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
 
 Kapitel VIII
 Rechtsstellung, Immunitäten, Vorrechte und Befreiung
@@ -1176,13 +1207,6 @@ Rechtsstellung der Bank
 
 Die Bank besitzt volle Rechtspersönlichkeit und insbesondere die uneingeschränkte
 Rechtsfähigkeit,
-
-24
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
-0.972.1
-
 i)
 
 Verträge zu schliessen;
@@ -1222,7 +1246,13 @@ Art. 49
 Befreiung der Vermögenswerte von Beschränkungen
 
 Soweit es die Erfüllung des Zweckes und der Aufgaben der Bank erfordert und
-vorbehaltlich dieses Übereinkommens sind das gesamte Eigentum und alle Vermögenswerte der Bank von Beschränkungen, Verwaltungsvorschriften, Kontrollen und
+vorbehaltlich dieses Übereinkommens sind das gesamte Eigentum und alle Vermö25
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
+genswerte der Bank von Beschränkungen, Verwaltungsvorschriften, Kontrollen und
 Moratorien jeder Art befreit.
 Art. 50
 
@@ -1235,12 +1265,6 @@ Immunitäten der leitenden und sonstigen Bediensteten
 
 Alle Gouverneure, Direktoren, Stellvertreter, leitenden und sonstigen Bediensteten
 der Bank sowie die im Auftrag der Bank tätigen Sachverständigen geniessen Immunität von der Gerichtsbarkeit hinsichtlich ihrer in amtlicher Eigenschaft vorgenommenen Handlungen, sofern nicht die Bank diese Immunität aufhebt, alle ihre amtlichen Schriftstücke sind unverletzlich. Diese Immunität gilt jedoch nicht für die
-25
-
-0.972.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 zivilrechtliche Haftung für Schäden, die sich aus einem von einem Gouverneur,
 Direktor, Stellvertreter, leitenden oder sonstigen Bediensteten oder Sachverständigen verursachten Strassenverkehrsunfall ergeben.
 Art. 52
@@ -1268,7 +1292,14 @@ ansässig sind, in dem sich eine Niederlassung oder Zweigstelle der Bank befinde
 soll in diesem Land im Einklang mit dem innerstaatlichen Recht nach Möglichkeit
 eine ähnliche Gelegenheit eingeräumt werden. Die Bank handelt mit dem Land, in
 dem sich der Sitz der Bank befindet, sowie gegebenenfalls mit den anderen betroffenen Ländern Sondervereinbarungen zur Umsetzung der Bestimmungen dieses Absatzes aus.
+
+26
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
 Art. 53
+
+0.972.1
 
 Befreiung von der Besteuerung
 
@@ -1283,12 +1314,6 @@ allen Einfuhrverboten und -beschränkungen befreit. Ebenso sind von der Bank
 ausgeführte Waren, die für die Durchführung ihrer amtlichen Tätigkeit notwendig
 sind, von allen Ausfuhrzöllen und -abgaben sowie von allen Ausfuhrverboten und
 -beschränkungen befreit.
-26
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
-0.972.1
-
 (4) Die erworbenen oder eingeführten und nach diesem Artikel befreiten Waren
 dürfen nur in Übereinstimmung mit den von den Mitgliedern, welche die Befreiung
 oder Erstattungen gewährt haben, festgelegten Bedingungen verkauft, vermietet,
@@ -1309,6 +1334,13 @@ solcher Steuern befreit. Diese Steuern werden von der Bank nicht erstattet.
 nicht anzuwenden.
 (9) Von der Bank ausgegebene Schuldverschreibungen oder Wertpapiere einschliesslich der Dividenden oder Zinsen dafür, gleichviel in wessen Besitz sie sich
 befinden, unterliegen keiner Art von Besteuerung,
+
+27
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
 i)
 
 die eine solche Schuldverschreibung oder ein solches Wertpapier nur deshalb benachteiligt, weil diese Urkunde von der Bank ausgegeben worden ist,
@@ -1331,12 +1363,7 @@ ii)
 deren einzige rechtliche Grundlage der Standort einer Geschäftsstelle oder
 eines Büros der Bank ist.
 
-27
-
-0.972.1
 Art. 54
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Durchführung dieses Kapitels
 
@@ -1368,6 +1395,12 @@ Art. 56
 (1) Alle Vorschläge zur Änderung dieses Übereinkommens, gleichviel ob sie von
 einem Mitglied, einem Gouverneur oder dem Direktorium ausgehen, sind dem
 Vorsitzenden des Gouverneursrats zuzuleiten, der sie dem Rat vorlegt. Wird die
+28
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+0.972.1
+
 vorgeschlagene Änderung vom Gouverneursrat gebilligt, so fragt die Bank mit Hilfe
 eines schnellen Kommunikationsmittels bei allen Mitgliedern an, ob sie die vorgeschlagene Änderung annehmen. Haben mindestens drei Viertel der Mitglieder –
 darunter mindestens zwei in Anlage A aufgeführte mittel- und osteuropäische Länder –, die über mindestens vier Fünftel der Gesamtstimmenzahl der Mitglieder
@@ -1376,8 +1409,6 @@ durch förmliche Mitteilung an alle Mitglieder.
 (2) Ungeachtet des Absatzes 1
 i)
 
-28
-
 ist die Annahme durch alle Mitglieder erforderlich für jede Änderung betreffend
 a) das Recht zum Austritt aus der Bank;
 b) die Rechte im Hinblick auf den Erwerb von Stammkapital nach Artikel
@@ -1385,11 +1416,7 @@ b) die Rechte im Hinblick auf den Erwerb von Stammkapital nach Artikel
 c) die Haftungsbeschränkungen nach Artikel 5 Absatz 7;
 d) den Zweck und die Aufgaben der Bank im Sinne der Artikel 1 und 2;
 
-Europäische Bank für Wiederaufbau und Entwicklung
-
 ii)
-
-0.972.1
 
 ist die Annahme durch mindestens drei Viertel der Mitglieder, die über mindestens fünfundachtzig (85) v. H. der Gesamtstimmenzahl der Mitglieder
 verfügen, für jede Änderung des Artikels 8 Absatz 4 erforderlich.
@@ -1421,7 +1448,13 @@ Schiedsverfahren
 
 Sollte zwischen der Bank und einem Mitglied, dessen Mitgliedschaft erloschen ist,
 oder nach Annahme eines Beschlusses zur Beendigung der Geschäftstätigkeit der
-Bank zwischen der Bank und einem beliebigen Mitglied eine Meinungsverschiedenheit auftreten, so wird diese einem Schiedsgericht aus drei (3) Schiedsrichtern unterbreitet, von denen einer von der Bank, ein weiterer von dem betroffenen Mitglied
+Bank zwischen der Bank und einem beliebigen Mitglied eine Meinungsverschieden29
+
+0.972.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
+heit auftreten, so wird diese einem Schiedsgericht aus drei (3) Schiedsrichtern unterbreitet, von denen einer von der Bank, ein weiterer von dem betroffenen Mitglied
 beziehungsweise früheren Mitglied und der dritte, sofern die Parteien nichts anderes
 vereinbaren, vom Präsidenten des Internationalen Gerichtshofs oder einer anderen in
 den Regelungen des Gouverneursrats bestimmten Stelle ernannt wird. Für eine
@@ -1434,12 +1467,6 @@ Als erteilt geltende Genehmigung
 Ist die Genehmigung oder Annahme eines Mitglieds erforderlich, bevor die Bank
 eine Handlung vornehmen kann, so gilt ausser im Fall des Artikels 56 diese Genehmigung oder Annahme als erfolgt, sofern nicht das Mitglied innerhalb einer angemessenen Frist, welche die Bank bei der Notifikation der geplanten Handlung an das
 Mitglied festsetzt, Einspruch erhebt.
-
-29
-
-0.972.1
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Kapitel X
 Schlussbestimmungen
@@ -1468,7 +1495,13 @@ Annahme- oder Genehmigungsurkunde hinterlegt.
 Inkrafttretens dieses Übereinkommens hinterlegt worden ist, wird an diesem Tag
 Mitglied der Bank. Jeder andere Unterzeichner, der den Bestimmungen des Absatzes 2 entspricht, wird an dem Tag Mitglied der Bank, an dem seine Ratifikations-,
 Annahme- oder Genehmigungsurkunde hinterlegt wird.
+30
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
 Art. 62
+
+0.972.1
 
 Inkrafttreten
 
@@ -1477,14 +1510,7 @@ darunter mindestens zwei in Anlage A aufgeführte mittel- und osteuropäische L�
 (2) Ist dieses Übereinkommen bis zum 31. März 1991 nicht in Kraft getreten, so
 kann der Verwahrer eine Konferenz der betroffenen voraussichtlichen Mitglieder
 anberaumen, die das weitere Vorgehen bestimmt und eine neue Frist für die Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunden festlegt.
-
-30
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
 Art. 63
-
-0.972.1
 
 Eröffnungssitzung und Aufnahme der Geschäftstätigkeit
 
@@ -1520,7 +1546,7 @@ Wirtschaftliche und technische Zusammenarbeit
 Anlage A
 
 Erstzeichnungen auf das genehmigte Stammkapital durch
-voraussichtliche Mitglieder3, die nach Artikel 61 Mitglieder
+voraussichtliche Mitglieder4, die nach Artikel 61 Mitglieder
 werden können
 Anzahl der
 Zeichnungen
@@ -1616,7 +1642,7 @@ Schweiz
 Türkei
 Zypern
 
-3
+4
 
 32
 
@@ -2055,7 +2081,7 @@ Victor V. Gerashchenko
 
 Europäische Bank für Wiederaufbau und Entwicklung
 
-Geltungsbereich am 10. Mai 20064
+Geltungsbereich am 10. Mai 20065
 x
 
 Vertragsstaaten
@@ -2168,7 +2194,7 @@ Vereinigte Staaten*
 28. März
 1991
 
-4
+5
 
 Inkrafttreten
 
@@ -2282,7 +2308,7 @@ Zypern
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen, deutschen und italienischen Texte können bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz

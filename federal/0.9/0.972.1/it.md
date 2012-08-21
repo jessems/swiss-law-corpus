@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accordo del 29 maggio 1990 istitutivo della Banca europea per la ricostruzione e lo sviluppo (con All. e lettera)"
 lang: "it"
-version: "2006-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20061014/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20061014-it-pdf-a.pdf"
+version: "2012-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20120822/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20120822-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 14 dicembre 19902
 Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991
 Entrato in vigore per la Svizzera il 29 marzo 1991
 
-(Stato 14 ottobre 2006)
+(Stato 22 agosto 2012)
 
 Le Parti contraenti,
 impegnate ad osservare i principi fondamentali della democrazia multipartitica, della
@@ -43,7 +43,7 @@ seguito denominata «la Banca») che opererà sulla base delle seguenti norme:
 
 RU 1991 1525; FF 1990 III 633
 1
-Il testo originale farncese e tedesco è pubblicato sotto lo stesso numero nell’ediz. franc. e
+Il testo originale francese e tedesco è pubblicato sotto lo stesso numero nell’ediz. franc. e
 ted. della presente Raccolta.
 2
 RU 1991 1524
@@ -574,9 +574,10 @@ il reddito della Banca.
 11
 
 0.972.1
-Art. 17
 
 Cooperazione economica e tecnica
+
+Art. 17
 
 Metodi per far fronte alle passività della banca
 
@@ -603,19 +604,55 @@ quinto, al capitale versato; e
 vi) infine, ad un ammontare adeguato di capitale sottoscritto non richiamato che
 deve essere richiamato conformemente ai paragrafi 4 e 5 dell’articolo 6 del
 presente Statuto.
-Art. 18
+Art. 184
 
 Fondi speciali
 
-(1) La Banca può accettare l’amministrazione di Fondi Speciali utili al raggiungimento del fine e che rientrano nelle sue funzioni. Il costo totale dell’amministrazione
-di ognuno di tali Fondi Speciali è imputato a quel Fondo Speciale.
-(2) I Fondi Speciali accettati in amministrazione dalla Banca possono essere utilizzati nei modi e alle condizioni compatibili con il fine e le funzioni della Banca, con
-le altre norme rilevanti del presente Statuto e con l’accordo o gli accordi relativi a
-tali Fondi.
-(3) La Banca deve adottare le regole necessarie per la creazione, l’amministrazione
-e l’utilizzo di ogni Fondo Speciale. Tali regole devono essere compatibili con le
-norme del presente Statuto, ad eccezione di quelle norme la cui applicabilità è
-espressamente limitata alle sole operazioni ordinarie della Banca,
+(1) i)
+
+La Banca può accettare l’amministrazione di Fondi Speciali utili al raggiungimento del fine e che rientrano nelle sue funzioni nei Paesi beneficiari e nei
+Paesi potenzialmente beneficiari. Il costo totale dell’amministrazione di
+ognuno di tali Fondi Speciali è imputato a quel Fondo Speciale.
+
+ii)
+
+Ai fini del sottoparagrafo (i), il Consiglio dei Governatori, su richiesta di un
+membro non beneficiario, può conferire a detto membro lo status di Paese
+potenzialmente beneficiario per un periodo limitato e in base a condizioni da
+definire. Tale decisione verrà presa con voto favorevole di almeno due terzi
+dei Governatori che rappresentano almeno tre quarti del potere di voto totale
+dei membri.
+
+iii) La decisione di conferire a un membro lo status di Paese potenzialmente
+beneficiario può essere presa solo se quest’ultimo è in grado di soddisfare le
+condizioni necessarie per diventare Paese beneficiario. Tali condizioni sono
+enunciate nell’articolo 1 del presente Statuto, nella sua versione applicabile a
+partire dalla data della presente decisione o nella versione applicabile alla
+data dell’entrata in vigore di un emendamento già approvato dal Consiglio
+dei Governatori al momento di tale decisione.
+iv) Se un Paese potenzialmente beneficiario non ha ottenuto lo status di Paese
+beneficiario al termine del periodo indicato al sottoparagrafo (ii), la Banca
+cesserà immediatamente ogni operazione speciale in tale Paese, salvo le operazioni di liquidazione, di conservazione e protezione degli attivi del Fondo
+
+4
+
+12
+
+Nuovo testo giusta l’em. del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per
+la Svizzera dal 22 ago. 2012 (RU 2013 3539 3527; FF 2012 623).
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
+
+Speciale e le operazioni di adempimento degli obblighi risultanti in tale
+ambito.
+(2) I Fondi Speciali accettati in amministrazione dalla Banca possono essere utilizzati nei Paesi beneficiari e nei Paesi potenzialmente beneficiari nei modi e alle
+condizioni compatibili con il fine e i compiti della Banca, con le altre norme rilevanti del presente Statuto e con l’accordo o gli accordi relativi a tali Fondi.
+(3) La Banca deve adottare le regole necessarie per la creazione, l’amministrazione e
+l’utilizzo di ogni Fondo Speciale. Tali regole devono essere compatibili con le
+norme del presente Statuto, ad eccezione di quelle norme la cui applicazione è
+espressamente limitata alle sole operazioni ordinarie della Banca.
 Art. 19
 
 Risorse dei fondi speciali
@@ -633,12 +670,6 @@ investimenti azionari effettuati con risorse di un Fondo Speciale le quali,
 secondo le regole di tale Fondo Speciale, sono in questo versate; e
 
 iii) all’utile derivante dall’investimento delle risorse dei Fondi Speciali.
-
-12
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
 
 Capitolo IV
 Operazioni di provvista e poteri diversi
@@ -668,6 +699,13 @@ un’impresa per fini compatibili con il fine e le funzioni della banca;
 
 vi) fornire consulenza tecnica ed assistenza utili al raggiungimento del proprio
 fine e che rientrano nell’adempimento delle proprie funzioni;
+
+13
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 vii) esercitare ogni altro potere ed adottare quelle regole che possono essere
 necessarie o appropriate per il perseguimento del proprio fine e
 l’adempimento delle proprie funzioni, compatibilmente con le norme del
@@ -690,13 +728,6 @@ fatta dalla Banca, tenendo conto della necessità prioritaria di proteggere i pr
 interessi finanziari, dopo aver consultato, se necessario, il Fondo Monetario Internazionale.
 (2) I membri non possono imporre alcuna restrizione alla ricezione, alla detenzione,
 all’uso o al trasferimento da parte della Banca delle divise:
-
-13
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 i)
 
 (compreso l’ECU) ricevute dalla Banca in pagamento delle sottoscrizioni al
@@ -720,7 +751,14 @@ Struttura
 
 La Banca è costituita da un Consiglio dei Governatori, un Consiglio di Amministrazione, un Presidente, uno o più Vice Presidenti e un numero di funzionari e di
 impiegati considerato necessario.
+
+14
+
+Banca europea per la ricostruzione e lo sviluppo
+
 Art. 23
+
+0.972.1
 
 Il Consiglio dei governatori: composizione
 
@@ -752,14 +790,8 @@ iv) decidere gli appelli contro le interpretazioni o le applicazioni del present
 Statuto fatte dal Consiglio di Amministrazione;
 v)
 
-14
-
 autorizzare la conclusione di accordi generali di cooperazione con altre
 organizzazioni internazionali;
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
 
 vi) eleggere gli Amministratori ed il Presidente della Banca;
 vii) fissare la remunerazione degli Amministratori e dei loro Vice nonché lo stipendio e le altre condizioni contrattuali del Presidente;
@@ -776,7 +808,13 @@ xii) esercitare gli altri poteri che nel presente Statuto sono espressamente fer
 Consiglio dei Governatori.
 (3) Il Consiglio dei Governatori ha la prerogativa di esercitare i propri poteri su ogni
 questione delegata o conferita al Consiglio di Amministrazione ai sensi del paragrafo 2 del presente articolo, o altrove nel presente Statuto.
+
+15
+
+0.972.1
 Art. 25
+
+Cooperazione economica e tecnica
 
 Il Consiglio dei Governatori: procedura
 
@@ -804,12 +842,7 @@ undici (11) sono eletti dai Governatori che rappresentano la Repubblica Federale
 l’Olanda, la Danimarca, la Grecia, il Portogallo, l’Irlanda, il Lussemburgo, la
 Comunità Economica Europea e la Banca Europea degli Investimenti; e
 
-15
-
-0.972.1
 ii)
-
-Cooperazione economica e tecnica
 
 dodici (12) sono eletti dai Governatori che rappresentano gli altri membri, di
 cui:
@@ -825,6 +858,13 @@ economica e finanziaria e vengono eletti secondo le procedure fissate nell’all
 B.
 (3) Per tener conto dei cambiamenti del numero dei membri della Banca, il Consiglio dei Governatori può aumentare, ridurre o modificare la composizione del Consiglio di Amministrazione con il voto favorevole di almeno due terzi dei Governatori
 che rappresentano almeno tre quarti del potere di voto totale dei membri. Senza
+
+16
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
+
 pregiudizio per l’esercizio di questi poteri per le successive elezioni, il numero e la
 composizione del secondo Consiglio di Amministrazione sono quelli stabiliti al
 paragrafo 1 del presente articolo.
@@ -847,13 +887,7 @@ precedente Amministratore possono ugualmente scegliere un successore per il rest
 del mandato; in tale elezione è richiesta la maggioranza dei voti espressi dai Governatori interessati. Nel periodo di vacanza il Vice Amministratore o il precedente
 Amministratore possono esercitare le funzioni di Amministratore, tranne quella di
 nominare un Vice Amministratore.
-16
-
-Banca europea per la ricostruzione e lo sviluppo
-
 Art. 27
-
-0.972.1
 
 Il Consiglio di Amministrazione: poteri
 
@@ -875,7 +909,13 @@ ed altre operazioni della Banca;
 
 iii) sottomette all’approvazione del Consiglio dei Governatori in ciascuna riunione annuale i conti verificati per ciascun anno finanziario, e
 iv) approva il bilancio della Banca.
+
+17
+
+0.972.1
 Art. 28
+
+Cooperazione economica e tecnica
 
 Il Consiglio di Amministrazione: procedura
 
@@ -904,12 +944,6 @@ esprimere i voti del membro da esso rappresentato. Salvo esplicita disposizione
 contraria del presente Statuto, tutte le decisioni sono adottate a maggioranza semplice.
 (3) Nelle votazioni del Consiglio di Amministrazione ciascun Amministratore ha
 diritto ad esprimere il numero di voti cui hanno diritto i Governatori che lo hanno
-17
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 eletto e quelli che gli hanno assegnato i loro voti ai sensi della sezione D dell’allegato B. Un Amministratore che rappresenta più di un membro può esprimere
 separatamente i voti dei membri che rappresenta. Salvo che non sia altrimenti
 espressamente previsto nel presente Statuto e tranne che per le decisioni di politica
@@ -924,6 +958,13 @@ assoluta. Il Presidente, quando è in carica, non può essere Governatore, né A
 (2) Il presidente resta in carica quattro (4) anni. Può essere rieletto. Cessa comunque
 dalla sua carica per decisione del Consiglio dei Governatori da almeno due terzi dei
 Governatori che rappresentano almeno due terzi del potere di voto totale dei membri. Se la carica di Presidente, per qualsiasi motivo, diventa vacante, il Consiglio dei
+
+18
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
+
 Governatori, conformemente alle disposizioni del paragrafo 1 del presente articolo,
 elegge un successore per quattro (4) anni.
 (3) Il Presidente non ha diritto di voto, ma può esprimere un voto decisivo in caso di
@@ -945,14 +986,7 @@ Banca. In assenza o in caso di incapacità del Presidente, un Vice Presidente es
 poteri e svolge le funzioni del Presidente.
 (2) Un Vice Presidente può partecipare alle riunioni del Consiglio di Amministrazione, ma non ha diritto di voto; può tuttavia esprimere un voto decisivo quando
 agisce in sostituzione del Presidente.
-
-18
-
-Banca europea per la ricostruzione e lo sviluppo
-
 Art. 32
-
-0.972.1
 
 Carattere internazionale della Banca
 
@@ -972,6 +1006,12 @@ Art. 33
 Ubicazione degli uffici
 
 (1) L’ufficio principale della Banca è situato a Londra.
+19
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 (2) La Banca può istituire agenzie o filiali nel territorio di ciascun membro della
 Banca.
 Art. 34
@@ -1001,13 +1041,6 @@ Stanziamento e distribuzione del reddito netto
 
 (1) Almeno una volta l’anno il Consiglio dei Governatori stabilisce quale parte del
 reddito netto della Banca, al netto degli accantonamenti per le riserve e, se necessario, per possibili perdite ai sensi del paragrafo 1 dell’articolo 17 del presente Statuto,
-
-19
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 viene stanziata alle eccedenze o per altri scopi e quale parte è eventualmente distribuita. Qualunque decisione circa lo stanziamento del reddito netto della Banca per
 altri scopi deve essere adottata con una maggioranza di almeno due terzi dei Governatori che rappresentano almeno due terzi del potere di voto totale dei membri.
 Nessuno stanziamento e nessuna distribuzione possono essere effettuati finché la
@@ -1018,6 +1051,12 @@ sono presi in considerazione solo i pagamenti ricevuti in contanti e le «promis
 (3) I pagamenti a ciascun membro sono effettuati nei modi stabiliti dal Consiglio dei
 Governatori. Non vi possono essere, da parte di nessun membro, restrizioni in merito
 a tali pagamenti ed al loro uso da parte di un membro.
+
+20
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
 
 Capitolo VII
 Ritiro e sospensione dei membri:
@@ -1051,12 +1090,6 @@ Regolamento dei conti con gli ex membri
 
 (1) Dopo la data in cui un membro cessa di essere tale, lo stesso rimane responsabile per le sue obbligazioni dirette verso la Banca e per quelle accessorie fino a quando
 rimane in essere una parte dei prestiti, degli investimenti azionari o delle garanzie
-20
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
-
 contratti prima che cessasse di essere membro; ma non incorre in passività relative a
 prestiti, investimenti e garanzie che la Banca abbia contratto successivamente, e non
 partecipa alle entrate né contribuisce alle spese della Banca.
@@ -1072,11 +1105,16 @@ i)
 qualsiasi somma dovuta all’ex-membro per le sue azioni è trattenuta fino a
 quando l’ex-membro, la sua banca centrale, una delle sue agenzie o ente
 strumentale rimangono in debito verso la Banca, in quanto beneficiari o garanti, e tale somma può essere utilizzata, a facoltà della Banca, a fronte di
+21
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 ognuna di tali obbligazioni giunta a scadenza. Nessuna somma può essere
 trattenuta a fronte delle obbligazioni del membro derivanti dalle azioni sottoscritte conformemente ai paragrafi 4, 5 e 7 dell’articolo 6 del presente Statuto. In ogni caso nessuna somma dovuta ad un membro per le sue azioni può
 essere pagata prima di sei (6) mesi dalla data in cui il membro cessa di essere
 tale;
-
 ii)
 
 i pagamenti per le azioni possono essere fatti di volta in volta, alla consegna
@@ -1095,13 +1133,6 @@ determinazione del prezzo di riacquisto. Inoltre, l’ex-membro rimane soggetto 
 dell’articolo 6 del presente Statuto, nella misura in cui gli sarebbe stato
 richiesto di rispondere se si fosse verificata una svalutazione del capitale e la
 richiesta fosse stata fatta al tempo della determinazione del prezzo di riacquisto delle sue azioni.
-
-21
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 (4) Se la Banca cessa le proprie operazioni ai sensi dell’articolo 41 del presente
 Statuto entro sei (6) mesi dalla data in cui è cessata la partecipazione di un membro,
 tutti i diritti di tale ex-membro sono stabiliti ai sensi delle disposizioni degli articoli
@@ -1120,6 +1151,13 @@ Cessazione delle operazioni
 La Banca può cessare le operazioni con una decisione adottata da almeno due terzi
 dei Governatori che rappresentano almeno tre quarti del potere di voto totale dei
 membri. Dopo tale cessazione la Banca pone fine immediatamente a tutte le attività,
+
+22
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
+
 salvo quelle inerenti all’ordinata liquidazione, conservazione e tutela delle proprie
 attività e regolamento delle proprie obbligazioni.
 Art. 42
@@ -1157,12 +1195,6 @@ voto totale dei membri.
 (2) Qualsiasi distribuzione delle attività della Banca a favore dei membri è fatta in
 proporzione al capitale detenuto da ciascun membro e nei tempi e alle condizioni
 che la Banca ritiene giuste ed eque. Le quote delle attività distribuite non devono
-22
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
-
 necessariamente essere uniformi per ogni genere di attività. Nessun membro ha
 diritto a ricevere la sua quota in tale distribuzione di attività finché non ha saldato
 tutte le sue obbligazioni verso la Banca.
@@ -1178,7 +1210,12 @@ Scopi del capitolo
 Affinché la Banca possa perseguire il proprio fine ed adempiere alle funzioni a lei
 affidate, le vengono attribuite, nel territorio di ciascun Stato membro, lo status, le
 immunità, i privilegi e le esenzioni stabiliti nel presente capitolo.
+23
+
+0.972.1
 Art. 45
+
+Cooperazione economica e tecnica
 
 Status della banca
 
@@ -1215,13 +1252,7 @@ Immunità degli archivi
 
 Gli archivi della Banca e, in generale, tutti i documenti ad essa appartenenti, o da
 essa detenuti, sono inviolabili.
-
-23
-
-0.972.1
 Art. 49
-
-Cooperazione economica e tecnica
 
 Libertà delle attività da restrizioni
 
@@ -1242,6 +1273,12 @@ Immunità dei funzionari e degli impiegati
 Tutti i Governatori, i Vice Governatori, gli Amministratori, i Vice Amministratori, i
 funzionari e gli impiegati della Banca e gli esperti che stiano svolgendo missioni per
 la stessa, sono immuni da azioni legali relative ad atti da essi compiuti nell’esercizio
+24
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
+
 delle loro funzioni, ad eccezione dei casi in cui la Banca rinunci a tale immunità, e
 godono dell’inviolabilità di tutte le loro carte e documenti ufficiali. Tale immunità,
 tuttavia, non riguarda la responsabilità civile in caso di danno derivante da un incidente stradale causato da chiunque di tali Governatori, Vice Governatori, Amministratori, Vice Amministratori, funzionari, impiegati o esperti.
@@ -1270,13 +1307,6 @@ funzionari, impiegati ed esperti della Banca che siano residenti nel Paese in cu
 trova la sede principale della Banca deve essere concessa la possibilità di impiego in
 tale Paese. Ai coniugi e ai direttori congiunti degli Amministratori, Vice Amministratori, funzionari, impiegati ed esperti della Banca che siano residenti nel Paese in
 cui si trova una agenzia o un ufficio distaccato della Banca, ove possibile, e compatibilmente con la legge nazionale del Paese, deve essere concessa una simile possibilità. Specifici accordi devono essere stipulati con il Paese in cui si trova la sede
-
-24
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
-
 principale della Banca e, se del caso, con gli altri Paesi interessati, per attuare le
 norme del presente paragrafo.
 Art. 53
@@ -1294,6 +1324,13 @@ sono esenti da qualsiasi imposta e dazio d’importazione e da qualsiasi restriz
 divieto d’importazione. Parimenti, i beni esportati dalla Banca e necessari per
 l’esercizio delle sue attività ufficiali sono esenti da qualsiasi imposta e dazio
 d’esportazione e da qualsiasi restrizione e divieto d’esportazione.
+
+25
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 (4) I beni acquistati o importati ed esentati ai sensi del presente articolo non possono essere venduti, noleggiati, prestati o distribuiti dietro pagamento o a titolo gratuito se non conformemente con le condizioni stabilite dai membri che hanno accordato
 le esenzioni o i rimborsi.
 (5) Le clausole del presente articolo non si applicano alle imposte o ai dazi che
@@ -1316,13 +1353,6 @@ pagate dalla Banca.
 (9) Sulle obbligazioni o sui titoli emessi dalla Banca, ivi compresi i dividendi o gli
 interessi che ne derivano, e quale che ne sia il detentore, non può essere percepita
 alcuna imposta:
-
-25
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 i)
 
 che sia discriminatoria nei confronti di tali obbligazioni o titoli solo per il
@@ -1352,7 +1382,13 @@ Applicazione delle norme del presente capitolo
 
 Ciascun membro adotterà prontamente quei provvedimenti necessari per applicare le
 disposizioni di questo capitolo ed informerà la Banca in dettaglio delle misure adottate.
+26
+
+Banca europea per la ricostruzione e lo sviluppo
+
 Art. 55
+
+0.972.1
 
 Rinunzia ad immunità, privilegi ed esenzioni
 
@@ -1376,12 +1412,6 @@ Emendamenti
 Governatore o del Consiglio di Amministrazione, deve essere comunicata al Presidente del Consiglio dei Governatori che sottopone la proposta all’esame del Consiglio. Se l’emendamento proposto è approvato dal Consiglio, la Banca, utilizzando un
 mezzo di comunicazione rapido, deve chiedere a tutti i membri se accettano
 l’emendamento proposto. Quando almeno tre quarti dei membri (compresi almeno
-26
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
-
 due Paesi dell’Europa Centrale e Orientale elencati nell’allegato A) che rappresentano almeno quattro quinti del potere di voto totale dei membri hanno accettato
 l’emendamento proposto, la Banca ne dà attestazione mediante comunicazione
 formale indirizzata a tutti i membri.
@@ -1404,6 +1434,12 @@ ii)
 almeno l’ottantacinque (85) per cento del potere di voto totale dei membri
 per qualsiasi emendamento che modifichi il paragrafo 4 dell’articolo 8 del
 presente Statuto.
+
+27
+
+0.972.1
+
+Cooperazione economica e tecnica
 
 Quando si sono verificate tutte le condizioni necessarie per accettare l’emendamento
 proposto, la Banca ne dà attestazione mediante comunicazione formale indirizzata a
@@ -1429,12 +1465,6 @@ Arbitrato
 
 In caso di controversia insorta tra la Banca ed un membro che abbia cessato di essere
 tale, o tra la Banca ed un qualsiasi membro dopo che sia stata decisa la cessazione
-27
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 delle operazioni della Banca, tale controversia è sottoposta all’arbitrato di un tribunale composto da tre (3) arbitri, di cui uno nominato dalla Banca, uno dal membro o
 ex-membro interessato e il terzo, a meno che le parti non stabiliscano diversamente,
 dal Presidente della Corte Internazionale di Giustizia, o da altra autorità indicata nei
@@ -1451,6 +1481,12 @@ possa essere eseguito dalla Banca, ad eccezione di quanto stabilito all’artico
 presente Statuto, si presume che l’accettazione sia stata data a meno che il membro
 presenti un’obiezione entro un periodo di tempo ragionevole fissato dalla Banca nel
 notificare al membro l’atto proposto.
+
+28
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
 
 Capitolo X
 Disposizioni finali
@@ -1480,14 +1516,7 @@ articolo prima della data in cui il presente Statuto entra in vigore, diventa me
 della Banca in quella data. Ogni altro Firmatario che adempie alle disposizioni del
 precedente paragrafo diventa membro della Banca alla data in cui il suo strumento di
 ratifica, accettazione o approvazione viene depositato.
-
-28
-
-Banca europea per la ricostruzione e lo sviluppo
-
 Art. 62
-
-0.972.1
 
 Entrata in vigore
 
@@ -1508,6 +1537,12 @@ presente Statuto, ciascun membro deve nominare un Governatore. Il Depositario
 deve convocare la prima riunione del Consiglio dei Governatori entro sessanta (60)
 giorni dall’entrata in vigore del presente Statuto ai sensi dell’articolo 62 o al più
 presto dopo tale data.
+29
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 (2) Nel corso della sua prima riunione, il Consiglio dei Governatori:
 i)
 
@@ -1527,16 +1562,16 @@ inglese, francese, tedesca e russa sono egualmente autentiche; tale originale è
 dei futuri membri elencati nell’allegato A.
 (Seguono le firme)
 
-29
+30
 
 0.972.1
 
-Cooperazione economica e tecnica
+Banca europea per la ricostruzione e lo sviluppo
 
 Allegato A
 
 Sottoscrizioni iniziali al capitale autorizzato
-per i futuri membri4 che possono diventare tali in conformità
+per i futuri membri5 che possono diventare tali in conformità
 con l’articolo 61
 Azioni
 
@@ -1631,17 +1666,17 @@ Svezia
 Svizzera
 Turchia
 
-4
-
-30
+5
 
 I futuri membri sono elencati sotto le suddette categorie esclusivamente ai fini del
 presente Statuto. I Paesi beneficiari sono rimandati in altre parti del presente Statuto come
 Paesi dell’Europa Centrale e Orientale.
 
+31
+
 0.972.1
 
-Banca europea per la ricostruzione e lo sviluppo
+Cooperazione economica e tecnica
 
 Azioni
 
@@ -1720,12 +1755,11 @@ D – Paesi non europei
 
 Totale
 
-31
+32
+
+Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
-
-Cooperazione economica e tecnica
-
 Allegato B
 
 Sezione A
@@ -1772,11 +1806,11 @@ fino a quando non viene raggiunto il cinque e mezzo (5,5) per cento.
 scopo di aumentare il totale dei voti dati ad un candidato oltre il quattro e mezzo
 (4,5) per cento, abbia dato tutti i suoi voti a tale candidato, anche se in tal modo i
 
-32
-
-Banca europea per la ricostruzione e lo sviluppo
+33
 
 0.972.1
+
+Cooperazione economica e tecnica
 
 voti complessivi per tale candidato superano il cinque e mezzo per cento. Tale
 Governatore non può votare in un successivo scrutinio.
@@ -1818,11 +1852,11 @@ scrutinio.
 (3) Ogni Governatore avente diritto a votare assegna ad un candidato tutti i voti di
 cui il membro che lo ha nominato dispone ai sensi si dei paragrafi 1 e 2 dell’articolo
 29 del presente Statuto.
-33
+34
+
+Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
-
-Cooperazione economica e tecnica
 
 (4) Fatto salvo quanto stabilito dal paragrafo 10 della presente sezione, i quattro (4)
 candidati che hanno ricevuto il più alto numero di voti sono eletti Amministratori;
@@ -1866,11 +1900,11 @@ totale sottoscritto stabilita nell’allegato A del presente Statuto sia maggior
 virgola otto (2,8) per cento, non abbia depositato il proprio atto di ratifica, approvazione o accettazione, non si procede all’elezione di un Amministratore per ognuno di
 tali Firmatari o gruppo di Firmatari. Il Governatore o i Governatori che rappresentano tale Firmatario o gruppo di Firmatari elegge un Amministratore per ogni Firmatario o gruppo di Firmatari, immediatamente dopo che il Firmatario o il gruppo di
 Firmatari siano diventati membri. Qualora l’elezione abbia luogo mentre il primo
-34
-
-Banca europea per la ricostruzione e lo sviluppo
+35
 
 0.972.1
+
+Cooperazione economica e tecnica
 
 Consiglio di Amministrazione è in carica, si ritiene che tale Amministratore sia stato
 eletto dal Consiglio dei Governatori nel corso dell’assemblea inaugurale, ai sensi del
@@ -1918,11 +1952,11 @@ cosi via, fino a quando non viene raggiunto il ventuno e mezzo (21,5) per cento.
 scopo di aumentare il totale dei voti dati ad un candidato oltre il venti e mezzo (20,5)
 per cento, abbia dato tutti i suoi voti a tale candidato, anche se in tal modo i voti
 
-35
+36
+
+Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
-
-Cooperazione economica e tecnica
 
 complessivi per tale candidato superano il ventuno e mezzo (21,5) per cento. Tale
 Governatore non può votare in un successivo scrutinio.
@@ -1961,11 +1995,11 @@ del presente Statuto.
 candidati che hanno ricevuto il più alto numero di voti sono eletti Amministratori;
 tuttavia nessun candidato è considerato eletto se ha ottenuto meno dell’otto (8) per
 cento del totale dei voti che possono essere assegnati nella sezione B iii).
-36
-
-Banca europea per la ricostruzione e lo sviluppo
+37
 
 0.972.1
+
+Cooperazione economica e tecnica
 
 (5) Fatto salvo quanto stabilito dal paragrafo 10 della presente sezione, se non tutti i
 quattro (4) Amministratori sono eletti al primo scrutinio, si procede ad un secondo
@@ -2013,11 +2047,11 @@ o gruppo di Firmatari, immediatamente dopo che il Firmatario o il gruppo di Firm
 dal Consiglio dei Governatori nel corso dell’assemblea inaugurale, ai sensi del
 paragrafo 3 dell’articolo 26 del presente Statuto.
 
-37
+38
+
+Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
-
-Cooperazione economica e tecnica
 
 Sezione C
 Disposizioni per l’elezione
@@ -2039,11 +2073,11 @@ La decisione da parte di un Governatore di non partecipare alla elezione di un
 Amministratore
 non incide nel calcolo dei voti eleggibili che viene effettuato secondo quanto stabilito nella Sezione A, sezione, B i), sezione B ii) o sezione B iii) del presente allegato.
 
-38
-
-Banca europea per la ricostruzione e lo sviluppo
+39
 
 0.972.1
+
+Cooperazione economica e tecnica
 
 Testo originale
 Au président de la conférence
@@ -2080,11 +2114,11 @@ par. 3 de l’art. 11 de l’Accord. Le montant total de toute assistance ainsi 
 la Banque ne peut excéder le montant total des liquidités décaissées et des billets à
 ordre émis par l’Union Soviétique au titre de ses actions.
 
-39
+40
 
 0.972.1
 
-Cooperazione economica e tecnica
+Banca europea per la ricostruzione e lo sviluppo
 
 Je suis persuadé que la poursuite des réformes économiques engagées en Union
 Soviétique ne manquera pas de promouvoir l’expansion des activités de la Banque
@@ -2099,13 +2133,13 @@ Président du Conseil d’administration
 de la Banque d’Etat d’URSS
 Victor V. Gerashchenko
 
-40
+41
 
 0.972.1
 
-Banca europea per la ricostruzione e lo sviluppo
+Cooperazione economica e tecnica
 
-Campo d'applicazione il 10 maggio 20065
+Campo d’applicazione il 10 maggio 20066
 Stati partecipanti
 
 Ratifica
@@ -2184,7 +2218,9 @@ Svizzera*
 17 gennaio
 29 marzo
 
-5
+6
+
+42
 
 Entrata in vigore
 
@@ -2302,11 +2338,9 @@ Entrata in vigore
 Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
 (www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
-41
-
 0.972.1
 
-Cooperazione economica e tecnica
+Banca europea per la ricostruzione e lo sviluppo
 
 Stati partecipanti
 
@@ -2347,4 +2381,10 @@ In conformità con l’articolo 53 paragrafo 7 dell’accordo, la Svizzera si ri
 diritto di prelevare imposte sugli stipendi e gli emolumenti pagati dalla Banca ai suoi
 cittadini che risiedano in modo permanente sul suo territorio.
 
-42
+43
+
+0.972.1
+
+44
+
+Cooperazione economica e tecnica
