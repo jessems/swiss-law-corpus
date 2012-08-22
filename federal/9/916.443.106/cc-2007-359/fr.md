@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120806-fr-pdf-a.pdf"
+version: "2012-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120823-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 6 août 2012)
+du 16 mai 2007 (Etat le 23 août 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -246,8 +246,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par le règlement d’exécution
-(UE) no 532/2012, JO L 163 du 22.6.2012, p. 1.
+modifiée en dernier lieu par la décision d’exécution
+2012/479/UE, JO L 219 du 17.8.2012, p. 23.
 
 17
 
@@ -261,8 +261,8 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 le ch. II de l’O du DFE du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du
 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 26 avril 2012 (RO
 2012 2413), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
-27 juin 2012 (RO 2012 3795), du 4 juil. 2012 (RO 2012 3801) et du 31 juil. 2012, en vigueur depuis le 6 août 2012
-(RO 2012 4177).
+27 juin 2012 (RO 2012 3795), du 4 juil. 2012 (RO 2012 3801), du 31 juil. 2012 (RO 2012
+4177) et du 21 août 2012, en vigueur depuis le 23 août 2012 (RO 2012 4491).
 
 Ordonnance sur les contrôles OITE
 
@@ -1161,8 +1161,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par le règlement d’exécution
-(UE) no 532/2012, JO L 163 du 22.6.2012, p. 1.
+modifiée en dernier lieu par la décision d’exécution
+2012/479/UE, JO L 219 du 17.8.2012, p. 23.
 
 17. préparations de viandes
 
