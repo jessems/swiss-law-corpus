@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120806/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120806-de-pdf-a.pdf"
+version: "2012-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120823-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 6. August 2012)
+vom 16. Mai 2007 (Stand am 23. August 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -241,6 +241,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
+zuletzt geändert durch Durchführungsbeschluss 2012/479/EU,
+ABl. L 219 vom 17.8.2012, S. 23.
 
 17
 
@@ -255,8 +257,8 @@ vom 19. Okt. 2011 (AS 2011 4597), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez.
 Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 28. Febr. 2012 (AS 2012 961),
 vom 29. März 2012 (AS 2012 1607), vom 26. April 2012 (AS 2012 2413), vom 16. Mai
 2012 (AS 2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012
-3795), vom 4. Juli 2012 (AS 2012 3801) und vom 31. Juli 2012, in Kraft seit 6. Aug.
-2012 (AS 2012 4177).
+3795), vom 4. Juli 2012 (AS 2012 3801), vom 31. Juli 2012 (AS 2012 4177) und vom
+21. Aug. 2012, in Kraft seit 23. Aug. 2012 (AS 2012 4491).
 
 916.443.106
 
@@ -266,8 +268,6 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 532/2012, ABl. L 163 vom 22.6.2012, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE
 Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -324,19 +324,19 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
+zuletzt geändert durch Durchführungsbeschluss 2012/302/EU,
+ABl. L 152 vom 13.6.2012, S. 42.
 
 5
 
 916.443.106
 
-Kategorie
-
 Landwirtschaft
+
+Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2012/302/EU,
-ABl. L 152 vom 13.6.2012, S. 42.
 5. Rinderembryonen
 
 Entscheidung 2006/168/EG der Kommission vom 4. Januar
@@ -1080,8 +1080,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 532/2012, ABl. L 163 vom 22.6.2012, S. 1.
+zuletzt geändert durch Durchführungsbeschluss 2012/479/EU,
+ABl. L 219 vom 17.8.2012, S. 23.
 
 17. Fleischzubereitungen
 
