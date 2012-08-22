@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120806/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120806-it-pdf-a.pdf"
+version: "2012-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120823-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 6 agosto 2012)
+del 16 maggio 2007 (Stato 23 agosto 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -246,8 +246,8 @@ importazioni da paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
-modificata in ultimo dal regolamento di esecuzione
-(UE) n. 532/2012, GU L 163 del 22.6.2012, pag. 1.
+modificata in ultimo dalla decisione di esecuzione
+2012/479/UE, GU L 219 del 17.8.2012, pag. 23.
 
 17
 
@@ -261,8 +261,8 @@ del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011 (RU 2011 4597), del 10 nov. 20
 n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 28
 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del 26 apr. 2012
 (RU 2012 2413), del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469),
-del 27 giu. 2012 (RU 2012 3795), del 4 lug. 2012(RU 2012 3801) e del 31 lug. 2012, in
-vigore dal 6 ago. 2012 (RU 2012 4177).
+del 27 giu. 2012 (RU 2012 3795), del 4 lug. 2012(RU 2012 3801), del 31 lug. 2012 (RU
+2012 4177) e del 21 ago. 2012, in vigore dal 23 ago. 2012 (RU 2012 4491).
 
 916.443.106
 
@@ -1102,8 +1102,8 @@ importazioni da Paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
-modificata in ultimo dal regolamento di esecuzione
-(UE) n. 532/2012, GU L 163 del 22.6.2012, pag. 1.
+modificata in ultimo dalla decisione di esecuzione
+2012/479/UE, GU L 219 del 17.8.2012, pag. 23.
 
 17. preparazioni di carni
 
