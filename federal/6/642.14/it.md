@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Legge federale del 14 dicembre 1990 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID)"
 short: "LAID"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20110101-it-pdf-a.pdf"
+version: "2012-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20120828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20120828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1970,7 +1970,7 @@ rità di tassazione, entro 30 giorni dalla notificazione.
 che essa è manifestamente inesatta. Il reclamo deve essere motivato e indicare eventuali mezzi di prova.
 3 Nell’esame del reclamo l’autorità di tassazione ha le medesime attribuzioni che le
 
-spettano nella procedura di reclamo.
+spettano nella procedura di tassazione.97
 4 L’autorità di tassazione prende la sua decisione fondandosi sui risultati dell’inchie-
 
 sta. Può determinare nuovamente tutti gli elementi imponibili e, sentito il contribuente, modificare la tassazione anche a svantaggio del medesimo.
@@ -1991,6 +1991,10 @@ non trattenuta. Rimane salvo il regresso del debitore nei confronti del contribu
 4 Se ha operato una ritenuta d’imposta troppo elevata, il debitore della prestazione
 
 imponibile deve restituire la differenza al contribuente.
+
+97
+
+RU 2012 4549
 
 31
 
@@ -2054,7 +2058,7 @@ Art. 53
 
 642.14
 
-Ricupero ordinario d’imposta97
+Ricupero ordinario d’imposta98
 
 1 L’autorità fiscale procede al ricupero dell’imposta non incassata, compresi gli inte-
 
@@ -2071,8 +2075,8 @@ del periodo fiscale al quale si riferisce.
 4 Se nessun procedimento penale per sottrazione d’imposta è avviato o pendente o
 
 escluso a priori al momento dell’avvio della procedura di ricupero d’imposta, il contribuente è informato che un siffatto procedimento nei suoi confronti può essere
-avviato ulteriormente.98
-Art. 53a99
+avviato ulteriormente.99
+Art. 53a100
 
 Procedura semplificata di ricupero d’imposta per gli eredi
 
@@ -2101,19 +2105,16 @@ unitamente agli interessi di mora.
 
 dare il ricupero semplificato d’imposta.
 
-97
-
 98
-
-99
 
 Nuovo testo giusta il n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del
 ricupero d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da
 pena, in vigore dal 1° gen. 2010 (RU 2008 4453; FF 2006 8079).
+99
 Introdotto dal n. I 2 della LF del 20 dic. 2006 sulla modifica della procedura di ricupero
 d’imposta e del procedimento penale per sottrazione d’imposta in materia di imposizione
 diretta, in vigore dal 1° gen. 2008 (RU 2007 2973; FF 2006 3697 3715).
-Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
+100 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena,
 in vigore dal 1° gen. 2010 (RU 2008 4453; FF 2006 8079).
 
@@ -2134,7 +2135,7 @@ figli minorenni che erano sottoposti alla sua autorità parentale, esistente il 
 decesso.
 3 I fatti rilevanti per la tassazione sono accertati e annotati nell’inventario.
 
-Titolo sesto: Disposizioni penali100
+Titolo sesto: Disposizioni penali101
 Capitolo 1: Violazione di obblighi procedurali e sottrazione d’imposta
 Art. 55
 
@@ -2155,21 +2156,21 @@ negligenza non la trattiene o la trattiene in misura insufficiente,
 chiunque, intenzionalmente o per negligenza, ottiene una restituzione illecita
 d’imposta o un condono ingiustificato,
 è punito con una multa, commisurata alla colpa, da un terzo al triplo dell’imposta
-sottratta; normalmente, la multa è pari all’imposta sottratta.101
+sottratta; normalmente, la multa è pari all’imposta sottratta.102
 1bis Se il contribuente denuncia spontaneamente per la prima volta una sottrazione
 d’imposta, si prescinde dall’aprire un procedimento penale (autodenuncia esente da
 pena), a condizione che:
 
 a.
 
-100
+101
 
 la sottrazione d’imposta non sia nota ad alcuna autorità fiscale;
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
-101 Nuovo testo giusta il n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del
+102 Nuovo testo giusta il n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del
 ricupero d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da
 pena, in vigore dal 1° gen. 2010 (RU 2008 4453; FF 2006 8079).
 
@@ -2185,9 +2186,9 @@ egli aiuti senza riserve le autorità fiscali a determinare gli elementi della s
 
 c.
 
-si adoperi seriamente per pagare l’imposta dovuta.102
+si adoperi seriamente per pagare l’imposta dovuta.103
 
-1ter Ad ogni ulteriore autodenuncia la multa è ridotta a un quinto dell’imposta sottratta, sempreché siano adempite le condizioni di cui al capoverso 1bis.103
+1ter Ad ogni ulteriore autodenuncia la multa è ridotta a un quinto dell’imposta sottratta, sempreché siano adempite le condizioni di cui al capoverso 1bis.104
 2 Chiunque tenta di sottrarre un’imposta è punito con una multa pari a due terzi di
 
 quella che verrebbe inflitta in caso d’infrazione consumata.
@@ -2199,7 +2200,7 @@ indipendentemente dalla punibilità del contribuente. Inoltre, il colpevole può
 tenuto solidalmente responsabile per il pagamento dell’imposta sottratta.
 3bis Se una persona di cui al capoverso 3 si denuncia spontaneamente per la prima
 volta e sono adempite le condizioni di cui al capoverso 1bis lettere a e b, si prescinde
-dall’aprire un procedimento penale e la responsabilità solidale decade.104
+dall’aprire un procedimento penale e la responsabilità solidale decade.105
 4 Chiunque dissimula o distrae beni successori di cui è tenuto ad annunciare l’esi-
 
 stenza nella procedura d’inventario, nell’intento di sottrarli all’inventario, nonché
@@ -2207,12 +2208,10 @@ chiunque istiga a un tale atto, vi presta aiuto o lo favorisce,
 è punito con la multa sino a 10 000 franchi e, in casi gravi o di recidiva sino a
 50 000 franchi, indipendentemente dalla punibilità del contribuente. Il tentativo di
 dissimulazione o di distrazione di beni successori è parimenti punibile. La pena può
-essere più mite che in caso di infrazione consumata.105
+essere più mite che in caso di infrazione consumata.106
 5 Se una persona di cui al capoverso 4 si denuncia spontaneamente per la prima
 
 volta, si prescinde dall’aprire un procedimento penale per dissimulazione o distrazione di beni successori nella procedura d’inventario e per eventuali altri reati commessi in questo ambito (autodenuncia esente da pena), a condizione che:
-
-102
 
 103
 
@@ -2222,13 +2221,15 @@ volta, si prescinde dall’aprire un procedimento penale per dissimulazione o di
 
 106
 
+107
+
 a.
 
 l’infrazione non sia nota ad alcuna autorità fiscale; e
 
 b.
 
-la persona aiuti senza riserve l’amministrazione a correggere l’inventario.106
+la persona aiuti senza riserve l’amministrazione a correggere l’inventario.107
 
 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena,
@@ -2264,13 +2265,13 @@ giuridica in virtù dell’articolo 56 capoverso 3.
 
 sua attività ha istigato, prestato aiuto o partecipato alla sottrazione commessa da un
 terzo.
-3 …107
+3 …108
 4 Il contribuente che vive in comunione domestica con il proprio coniuge è multato
 
 soltanto per la sottrazione dei suoi elementi imponibili. È fatto salvo l’articolo 56
 capoverso 3. Il solo fatto di controfirmare la dichiarazione d’imposta non costituisce
-infrazione ai sensi dell’articolo 56 capoverso 3.108
-Art. 57bis 109
+infrazione ai sensi dell’articolo 56 capoverso 3.109
+Art. 57bis 110
 
 Procedura
 
@@ -2281,12 +2282,12 @@ all’interessato.
 
 impugnabili davanti ad autorità amministrative e autorità giudiziarie amministrative.
 Contro le decisioni cantonali in ultima istanza è ammesso il ricorso in materia di
-diritto pubblico al Tribunale federale secondo la legge del 17 giugno 2005110 sul
-Tribunale federale. La giurisdizione penale è esclusa.111
+diritto pubblico al Tribunale federale secondo la legge del 17 giugno 2005111 sul
+Tribunale federale. La giurisdizione penale è esclusa.112
 3 Le prescrizioni sui principi procedurali, sulla procedura di tassazione e sulla pro-
 
 cedura di ricorso sono applicabili per analogia.
-Art. 57a112
+Art. 57a113
 
 Avvio di un procedimento penale per sottrazione d’imposta
 
@@ -2294,15 +2295,15 @@ Avvio di un procedimento penale per sottrazione d’imposta
 
 scritto all’interessato. A quest’ultimo è offerta la possibilità di esprimersi riguardo
 alle imputazioni; egli è informato del suo diritto di non rispondere e di non collaborare al procedimento.
-107
-
 108
 
 109
 
 110
+
 111
 112
+113
 
 36
 
@@ -2332,7 +2333,7 @@ impiegati nell’ambito di un procedimento penale per sottrazione d’imposta so
 se non sono stati ottenuti sotto comminatoria di una tassazione d’ufficio (art. 46
 cpv. 3) con inversione dell’onere della prova ai sensi dell’articolo 48 capoverso 2, né
 sotto comminatoria di una multa per violazione degli obblighi procedurali.
-Art. 57b113
+Art. 57b114
 
 Autodenuncia delle persone giuridiche
 
@@ -2362,7 +2363,7 @@ Svizzera;
 
 b.
 
-dopo una trasformazione ai sensi degli articoli 53–68 della legge del 3 ottobre 2003114 sulla fusione (LFus), dalla nuova persona giuridica per le sottrazioni d’imposta commesse prima della trasformazione;
+dopo una trasformazione ai sensi degli articoli 53–68 della legge del 3 ottobre 2003115 sulla fusione (LFus), dalla nuova persona giuridica per le sottrazioni d’imposta commesse prima della trasformazione;
 
 c.
 
@@ -2386,12 +2387,12 @@ sempreché siano adempite le condizioni di cui al capoverso 1.
 
 più possibile presentare autodenuncia.
 
-113
+114
 
 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena, in
 vigore dal 1° gen. 2010 (RU 2008 4453, 2009 5683; FF 2006 8079).
-114 RS 221.301
+115 RS 221.301
 
 37
 
@@ -2435,18 +2436,18 @@ terzo le ritenute d’imposta,
 capoverso 1bis o 57b capoverso 1, si prescinde dall’aprire un procedimento penale
 per tutti gli altri reati commessi allo scopo della sottrazione d’imposta. La presente
 disposizione è applicabile anche ai casi di cui agli articoli 56 capoverso 3bis e 57b
-capoversi 3 e 4.115
+capoversi 3 e 4.116
 2ter In caso di autodenuncia esente da pena per un’appropriazione indebita d’imposte
 alla fonte, si prescinde dall’aprire un procedimento penale anche per tutti gli altri
 reati commessi a tale scopo. La presente disposizione è applicabile anche ai casi di
-cui agli articoli 56 capoverso 3bis e 57b capoversi 3 e 4.116
+cui agli articoli 56 capoverso 3bis e 57b capoversi 3 e 4.117
 
-115
+116
 
 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena,
 in vigore dal 1° gen. 2010 (RU 2008 4453, 2009 5683; FF 2006 8079).
-116 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
+117 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena,
 in vigore dal 1° gen. 2010 (RU 2008 4453, 2009 5683; FF 2006 8079).
 
@@ -2456,7 +2457,7 @@ Armonizzazione delle imposte dirette
 
 642.14
 
-3 Le disposizioni generali del Codice penale svizzero117 sono applicabili, per quanto
+3 Le disposizioni generali del Codice penale svizzero118 sono applicabili, per quanto
 la presente legge non prescriva altrimenti.
 
 Art. 60
@@ -2476,7 +2477,7 @@ Procedura e esecuzione
 
 La procedura penale e l’esecuzione della pena sono determinate dal diritto cantonale, sempreché il diritto federale non vi si opponga. Le decisioni in ultima istanza
 cantonale possono essere impugnate mediante ricorso in materia penale al Tribunale
-federale.118
+federale.119
 
 Titolo settimo: Tassazione annua per le persone fisiche
 Art. 62
@@ -2495,15 +2496,15 @@ Periodo fiscale
 periodo fiscale, l’imposta è riscossa sui proventi conseguiti durante questa parte; per
 i proventi periodici, l’aliquota d’imposta si determina in funzione del reddito calcolato su dodici mesi; i proventi non periodici sono assoggettati a un’imposta annua
 intera, ma non sono convertiti in un reddito annuo per la fissazione dell’aliquota.
-Sono fatti salvi gli articoli 11 capoverso 3 e 68 capoversi 1 e 2.119
+Sono fatti salvi gli articoli 11 capoverso 3 e 68 capoversi 1 e 2.120
 
-117
 118
+119
 
 RS 311.0
 Nuovo testo del per. giusta n. 13 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-119 Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
+120 Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
 semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
 intercantonali (RU 2001 1050; FF 2000 3390).
 
@@ -2552,8 +2553,8 @@ applicato per analogia.
 4 Se le condizioni di assoggettamento sono realizzate soltanto durante una parte del
 
 periodo fiscale, è prelevato soltanto l’importo corrispondente a questa parte. È fatto
-salvo l’articolo 68 capoverso 2.120
-Art. 67121
+salvo l’articolo 68 capoverso 2.121
+Art. 67122
 
 Deduzione delle perdite
 
@@ -2565,12 +2566,12 @@ imponibile di tali anni.
 
 luogo di esercizio all’interno della Svizzera.
 
-120
+121
 
 Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
 delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
 (RU 2001 1050; FF 2000 3390).
-121 Nuovo testo giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
+122 Nuovo testo giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
 semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
 intercantonali (RU 2001 1050; FF 2000 3390).
 
@@ -2578,7 +2579,7 @@ intercantonali (RU 2001 1050; FF 2000 3390).
 
 Armonizzazione delle imposte dirette
 
-Art. 68122
+Art. 68123
 
 642.14
 
@@ -2598,7 +2599,7 @@ elementi della sostanza è ridotto proporzionatamente alla durata dell’apparte
 Per il rimanente, il reddito e la sostanza sono ripartiti fra i Cantoni interessati sulla
 base delle regole del diritto federale concernenti il divieto di doppia imposizione
 intercantonale, applicabili per analogia.
-Art. 69123
+Art. 69124
 
 Cambiamento delle basi temporali per le persone fisiche
 
@@ -2628,12 +2629,12 @@ in caso di modifica del periodo fiscale biennale, dal reddito imponibile su
 cui si basano i periodi fiscali n e n+1, fintanto che sussiste un obbligo fiscale
 nel Cantone; oppure
 
-122
+123
 
 Nuovo testo giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
 semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
 intercantonali (RU 2001 1050; FF 2000 3390).
-123 Nuovo testo giusta la LF del 9 ott. 1998, in vigore dal 1° gen. 1999 (RU 1999 1310;
+124 Nuovo testo giusta la LF del 9 ott. 1998, in vigore dal 1° gen. 1999 (RU 1999 1310;
 FF 1998 3901 3923).
 
 41
@@ -2709,7 +2710,7 @@ Armonizzazione delle imposte dirette
 
 3 Il governo cantonale emana le necessarie disposizioni provvisorie.
 
-Art. 72a124
+Art. 72a125
 
 Adeguamento delle legislazioni cantonali alla modifica
 
@@ -2720,7 +2721,7 @@ il termine di cinque anni a contare dalla sua entrata in vigore.
 2 Scaduto questo termine, dette disposizioni si applicano conformemente all’arti-
 
 colo 72 capoverso 2.
-Art. 72b125
+Art. 72b126
 
 Adeguamento delle legislazioni cantonali
 
@@ -2729,8 +2730,8 @@ Adeguamento delle legislazioni cantonali
 capoverso 2, 9 capoverso 2 lettere a e b, 10 capoverso 1 lettera e, nonché 35 capoverso 1 lettera f, i Cantoni adeguano le loro legislazioni.
 2 Dopo l’entrata in vigore delle modifiche si applica l’articolo 72 capoverso 2.
 
-Art. 72c126
-Art. 72d127
+Art. 72c127
+Art. 72d128
 
 Mantenimento della deduzione per il risparmio mirato per l’alloggio
 
@@ -2738,23 +2739,23 @@ Durante i quattro anni che seguono la scadenza prevista nell’articolo 72 capov
 i Cantoni possono mantenere le disposizioni applicabili nel periodo fiscale 2000
 relative alla deduzione dal reddito imponibile degli importi destinati al finanziamento del primo acquisto di una proprietà abitativa e all’esonero dall’imposta sul
 reddito e sulla sostanza del capitale in tal modo risparmiato e dell’utile che ne deriva.
-Art. 72e128
+Art. 72e129
 
 Adeguamento della legislazione cantonale
 
 1 I Cantoni adeguano la loro legislazione alle disposizioni modificate dei titoli se-
 
 condo e terzo entro tre anni dall’entrata in vigore della modifica del 3 ottobre
-2003129 della presente legge.
+2003130 della presente legge.
 
-124
 125
 126
-
 127
 
 128
+
 129
+130
 
 Introdotto dal n. I 2 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
@@ -2781,7 +2782,7 @@ Imposte
 2 Scaduto tale termine, si applica la regolamentazione di cui all’articolo 72 capo-
 
 verso 2.
-Art. 72f130
+Art. 72f131
 
 Adeguamento della legislazione cantonale
 
@@ -2791,7 +2792,7 @@ d’entrata in vigore di tali disposizioni.
 2 Da tale momento, l’articolo 7a si applica direttamente nel caso in cui il diritto
 
 fiscale cantonale contenga disposizioni ad esso contrarie.
-Art. 72g131
+Art. 72g132
 
 Adeguamento delle legislazioni cantonali alla modifica
 del 20 dicembre 2006
@@ -2803,7 +2804,7 @@ verso 4, 57 capoverso 4 e 57a entro due anni dall’entrata in vigore della modi
 2 Trascorso tale termine, gli articoli 53 capoverso 4, 57 capoverso 4 e 57a sono
 
 direttamente applicabili qualora il diritto fiscale cantonale sia loro contrario.
-Art. 72h132
+Art. 72h133
 
 Adeguamento della legislazione cantonale alla modifica
 del 23 marzo 2007
@@ -2817,7 +2818,7 @@ della modifica del 23 marzo 2007.
 2 Scaduti tali termini, le disposizioni menzionate nel capoverso 1 si applicano diret-
 
 tamente laddove il diritto cantonale risulti loro contrario.
-Art. 72i133
+Art. 72i134
 
 Adeguamento delle legislazioni cantonali alla modifica
 del 20 marzo 2008
@@ -2826,17 +2827,17 @@ del 20 marzo 2008
 
 versi 1, 1bis, 1ter, 3bis, 4 e 5, nonché degli articoli 57b e 59 capoversi 2bis e 2ter al
 momento della loro entrata in vigore.
-130
+131
 
 Introdotto dal n. I 2 della LF del 23 giu. 2006 che introduce alcuni adeguamenti urgenti
 nell’imposizione delle imprese, in vigore dal 1° gen. 2008 (RU 2006 4883;
 FF 2005 4837).
-131 Introdotto dal n. I 2 della LF del 20 dic. 2006 sulla modifica della procedura di ricupero
+132 Introdotto dal n. I 2 della LF del 20 dic. 2006 sulla modifica della procedura di ricupero
 d’imposta e del procedimento penale per sottrazione d’imposta in materia di imposizione
 diretta, in vigore dal 1° gen. 2008 (RU 2007 2973; FF 2006 3697 3715).
-132 Introdotto dal n. II 3 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle
+133 Introdotto dal n. II 3 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle
 imprese, in vigore dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
-133 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
+134 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena,
 in vigore dal 1° gen. 2010 (RU 2008 4453, 2009 5683; FF 2006 8079).
 
@@ -2849,7 +2850,7 @@ Armonizzazione delle imposte dirette
 2 Dalla loro entrata in vigore, le modifiche menzionate nel capoverso 1 si applicano
 
 direttamente laddove il diritto cantonale risulti loro contrario.
-Art. 72j134
+Art. 72j135
 
 Adeguamento della legislazione cantonale alla modifica
 del 3 ottobre 2008
@@ -2860,7 +2861,7 @@ adeguano la loro legislazione alle disposizioni modificate dell’articolo 9 cap
 vigore della modifica del 3 ottobre 2008.
 2 Scaduto tale termine, le modifiche dell’articolo 9 capoverso 3 si applicano direttamente laddove il diritto fiscale cantonale risulti ad esse contrario.
 
-Art. 72k135
+Art. 72k136
 
 Adeguamento della legislazione cantonale alla modifica
 del 12 giugno 2009
@@ -2871,17 +2872,17 @@ adeguano la loro legislazione alle disposizioni dell' articolo 9 capoverso 2 let
 2 Scaduto tale termine, la modifica dell'articolo 9 capoverso 2 lettera l si applica
 
 direttamente laddove il diritto cantonale risulti loro contrario. Si applicano gli importi di cui all'articolo 33 capoverso 1 lettera i della legge federale del 14 dicembre
-1990136 sull’imposta federale diretta.
-Art. 72l137
+1990137 sull’imposta federale diretta.
+Art. 72l138
 
 Adeguamento delle legislazioni cantonali alla modifica
 del 25 settembre 2009
 
 1 I Cantoni adeguano la loro legislazione alla modifica dell’articolo 9 capoverso 2
 
-lettera m138 entro due anni dall’entrata in vigore della modifica del 25 settembre
+lettera m139 entro due anni dall’entrata in vigore della modifica del 25 settembre
 2009.
-2 Scaduto tale termine, l’articolo 9 capoverso 2 lettera m139 si applica direttamente
+2 Scaduto tale termine, l’articolo 9 capoverso 2 lettera m140 si applica direttamente
 
 laddove il diritto fiscale cantonale risulti a esso contrario.
 Art. 73
@@ -2892,13 +2893,13 @@ Ricorsi
 
 una materia disciplinata nei titoli da secondo a quinto e sesto, capitolo 1, possono
 
-134
-
 135
+
 136
 137
 138
 139
+140
 
 Introdotto dal n. I 2 della LF del 3 ott. 2008 sul trattamento fiscale delle spese di
 riattazione degli immobili, in vigore dal 1° gen. 2010 (RU 2009 1515;
@@ -2918,7 +2919,7 @@ Rettificata dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 
 Imposte
 
 essere impugnate con ricorso al Tribunale federale secondo la legge del 17 giugno
-2005140 sul Tribunale federale.141
+2005141 sul Tribunale federale.142
 2 Legittimati a ricorrere sono il contribuente, l’autorità competente secondo il diritto
 
 cantonale e l’Amministrazione federale delle contribuzioni.
@@ -2933,19 +2934,19 @@ Art. 74
 Disposizioni esecutive
 
 Il Consiglio federale emana le disposizioni esecutive. Disciplina, in particolare, i
-problemi che sorgono nei rapporti intercantonali, soprattutto fra i Cantoni che applicano una regolamentazione diversa per quanto concerne le basi temporali.142
+problemi che sorgono nei rapporti intercantonali, soprattutto fra i Cantoni che applicano una regolamentazione diversa per quanto concerne le basi temporali.143
 Art. 75
 
 Modificazione della legge sull’AVS
 
-…143
+…144
 
 Capitolo 3: Disposizioni transitorie
 Art. 76
 
 Prestazioni dell’assicurazione militare
 
-L’articolo 47 capoverso 2 della legge federale del 20 settembre 1949144
+L’articolo 47 capoverso 2 della legge federale del 20 settembre 1949145
 sull’assicurazione militare non si applica alle rendite e alle prestazioni di capitale
 che decorrono o diventano esigibili dopo l’entrata in vigore della presente legge.
 Art. 77
@@ -2958,17 +2959,17 @@ il cambiamento delle basi temporali viene riscossa provvisoriamente sulla base d
 vecchio e del nuovo diritto. È dovuta l’imposta calcolata secondo il nuovo diritto se
 è più elevata di quella calcolata secondo quello vecchio; altrimenti è dovuta l’imposta calcolata secondo il vecchio diritto. Rimane salva l’imposizione dei redditi
 straordinari secondo il vecchio diritto.
-140
 141
+142
 
 RS 173.110
 Nuovo testo giusta il n. 58 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-142 Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
+143 Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
 delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
 (RU 2001 1050; FF 2000 3390).
-143 La modifica può essere consultata alla RU 1991 1256.
-144 [RU 1949 1705, 1956 825, 1959 293, 1964 245 n. I, II, 1968 580,1990 1882 app. n. 9,
+144 La modifica può essere consultata alla RU 1991 1256.
+145 [RU 1949 1705, 1956 825, 1959 293, 1964 245 n. I, II, 1968 580,1990 1882 app. n. 9,
 1991 362 n. II 414; RU 1972 1069 art. 15 n. 1,1982 1676 all. n. 5, 1982 2184 art. 116.
 RU 1993 3043 all. n. 1]
 
@@ -2989,16 +2990,16 @@ Sequestro
 
 I Cantoni possono assimilare le richieste di garanzia delle autorità fiscali cantonali
 competenti ai decreti di sequestro giusta l’articolo 274 della legge federale dell’11
-aprile 1889145 sull’esecuzione e il fallimento. Il sequestro è operato dal competente
+aprile 1889146 sull’esecuzione e il fallimento. Il sequestro è operato dal competente
 ufficio di esecuzione. Non è ammessa l’azione di revocazione del sequestro prevista
 dall’articolo 279 della legge federale dell’11 aprile 1889 sull’esecuzione e il fallimento.
-Art. 78a146
+Art. 78a147
 
 Assicurazioni di capitali con premio unico
 
 L’articolo 7 capoverso 1ter si applica alle assicurazioni di capitali con premio unico
 concluse dopo il 31 dicembre 1998.
-Art. 78b147
+Art. 78b148
 
 Cambiamento delle basi temporali per le persone fisiche
 
@@ -3006,29 +3007,29 @@ L’articolo 69 capoversi 2, 3 e 4 lettera a e capoversi 5–7 è applicabile ne
 partenza alle persone fisiche che trasferiscono il proprio domicilio fiscale all’interno
 della Svizzera nel corso del primo periodo fiscale (n) che segue il cambiamento di
 cui all’articolo 16.
-Art. 78c148
+Art. 78c149
 
 Disposizioni transitorie relative alla modifica dell’8 ottobre 2004
 
-1 Le multe ai sensi dell’articolo 57 capoverso 3149 non sono più esecutive e le autori-
+1 Le multe ai sensi dell’articolo 57 capoverso 3150 non sono più esecutive e le autori-
 
 tà fiscali non possono più riscuoterle in via di compensazione.
 2 A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal
 
 registro delle esecuzioni.
-Art. 78d150
+Art. 78d151
 
 Disposizione transitoria relativa alla modifica del 20 marzo 2008
 
 Alle successioni aperte prima dell’entrata in vigore della modifica del 20 marzo
 2008 sono applicabili le disposizioni sul ricupero d’imposta del diritto anteriore.
-145
 146
 147
-
 148
+
 149
 150
+151
 
 RS 281.1
 Introdotto dal n. I 6 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
@@ -3052,9 +3053,9 @@ Art. 79
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1993151
+Data dell’entrata in vigore: 1° gennaio 1993152
 
-151
+152
 
 48
 
