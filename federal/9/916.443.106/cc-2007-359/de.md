@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120823-de-pdf-a.pdf"
+version: "2012-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120828/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 23. August 2012)
+vom 16. Mai 2007 (Stand am 28. August 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -133,11 +133,10 @@ Fassung gemäss Ziff. I der V des EVD vom 13. Febr. 2012, in Kraft seit 1. März
 SR 0.916.026.81
 Fassung gemäss Ziff. I der V des EVD vom 13. Febr. 2012, in Kraft seit 1. März 2012
 (AS 2012 807).
-http://www.bvet.admin.ch/ein_ausfuhr/?lang=de
+www.bvet.admin.ch/ein_ausfuhr/?lang=de
 Fassung gemäss Ziff. I der V des EVD vom 13. Febr. 2012, in Kraft seit 1. März 2012
 (AS 2012 807).
-ABl. L 116 vom 4.5.2007, S. 9; zuletzt geändert durch Durchführungsbeschluss
-2012/31/EU, ABl. L 21 vom 24.1.2012, S. 1.
+ABl. L 116 vom 4.5.2007, S. 9; zuletzt geändert durch Durchführungsbeschluss 2012/31/EU, ABl. L 21 vom 24.1.2012, S. 1.
 
 EDAV-Kontrollverordnung
 
@@ -212,8 +211,7 @@ Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
-Gebiete und Teile davon, aus denen das Verbringen bestimmter
-Tiere und bestimmten frischen Fleisches in die Europäische
+Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
@@ -236,8 +234,7 @@ und Därme für den menschlichen Verzehr
 
 Entscheidung 2007/777/EG der Kommission vom
 29. November 2007 zur Festlegung der Tiergesundheits- und
-Hygienebedingungen und der Musterveterinärbescheinigungen
-für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
+Hygienebedingungen und der Musterveterinärbescheinigungen für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
@@ -257,8 +254,8 @@ vom 19. Okt. 2011 (AS 2011 4597), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez.
 Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 28. Febr. 2012 (AS 2012 961),
 vom 29. März 2012 (AS 2012 1607), vom 26. April 2012 (AS 2012 2413), vom 16. Mai
 2012 (AS 2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012
-3795), vom 4. Juli 2012 (AS 2012 3801), vom 31. Juli 2012 (AS 2012 4177) und vom
-21. Aug. 2012, in Kraft seit 23. Aug. 2012 (AS 2012 4491).
+3795), vom 31. Juli 2012 (AS 2012 4177), vom 21. Aug. 2012 (AS 2012 4491) und vom
+27. Aug. 2012, in Kraft seit 28. Aug. 2012 (AS 2012 4557).
 
 916.443.106
 
@@ -1322,8 +1319,8 @@ Entscheidung 2002/994/EG der Kommission vom
 20. Dezember 2002 über Schutzmassnahmen betreffend aus
 China eingeführte Erzeugnisse tierischen Ursprungs,
 ABl. L 348 vom 21.12.2002, S. 154;
-zuletzt geändert durch Entscheidung 2009/799/EG, ABl. L 285
-vom 31.10.2009, S. 42.
+zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
+ABl. L 226 vom 22.8.2012, S. 5.
 Durchführungsverordnung (EU) Nr. 284/2012 der Kommission
 vom 29. März 2012 mit Sondervorschriften für die Einfuhr von
 Lebens- und Futtermitteln, deren Ursprung oder Herkunft
@@ -1413,8 +1410,8 @@ bestimmter Tiere in Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss
 Milcherzeugnisse enthalten
 
 Verordnung (EG) Nr. 1135/2009 der Kommission vom
-25. November 2009 mit Sondervorschriften für die Einfuhr
-von bestimmten Erzeugnissen, deren Ursprung oder Herkunft
+25. November 2009 mit Sondervorschriften für die Einfuhr von
+bestimmten Erzeugnissen, deren Ursprung oder Herkunft
 China ist, und zur Aufhebung der Entscheidung 2008/798/EG,
 Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt
 in ABl. L 161 vom 29.6.2010, S. 12.

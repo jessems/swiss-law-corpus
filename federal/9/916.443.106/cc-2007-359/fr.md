@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120823-fr-pdf-a.pdf"
+version: "2012-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 23 août 2012)
+du 16 mai 2007 (Etat le 28 août 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -259,10 +259,10 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 10 nov. 2011
 (RO 2011 5041), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012 461),
 le ch. II de l’O du DFE du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du
-28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 26 avril 2012 (RO
-2012 2413), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
-27 juin 2012 (RO 2012 3795), du 4 juil. 2012 (RO 2012 3801), du 31 juil. 2012 (RO 2012
-4177) et du 21 août 2012, en vigueur depuis le 23 août 2012 (RO 2012 4491).
+28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 26 avril 2012
+(RO 2012 2413), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
+27 juin 2012 (RO 2012 3795), du 31 juil. 2012 (RO 2012 4177), du 21 août 2012
+(RO 2012 4491) et du 27 août 2012, en vigueur depuis le 28 août 2012 (RO 2012 4557).
 
 Ordonnance sur les contrôles OITE
 
@@ -1405,8 +1405,8 @@ Décision 2002/994/CE de la Commission du
 20 décembre 2002 relative à certaines mesures de protection
 à l’égard des produits d’origine animale importés de Chine,
 JO L 348 du 21.12.2002, p. 154;
-modifiée en dernier lieu par la décision 2009/799/CE, JO L 285
-du 31.10.2009, p. 42.
+modifiée en dernier lieu par la décision d’exécution
+2012/482/UE, JO L 226 du 22.8.2012, p. 5.
 Règlement d’exécution (UE) no 284/2012 de la Commission
 du 29 mars 2012 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
