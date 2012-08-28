@@ -4,8 +4,8 @@ sr: "0.784.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/598"
 title: "Strumento di emendamento alla Convenzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998, del 18 ottobre 2002 (con annesso)"
 lang: "it"
-version: "2010-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20100430/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20100430-it-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20120829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20120829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,15 @@ Adottato a Marrakech il 18 ottobre 2002
 Ratificato con strumenti depositati dalla Svizzera il 17 gennaio 2006
 Entrato in vigore per la Svizzera il 17 gennaio 2006
 
-(Stato 30 aprile 2010)
+(Stato 29 agosto 2012)
 
-(Versione consolidata)
+(Versione consolidata) 3
 
 Capitolo I Funzionamento dell’Unione
 Sezione I
 Art. 1
 
-Conferenza di plenipotenziari3
+Conferenza di plenipotenziari
 
 1
 
@@ -62,7 +62,8 @@ RU 2006 4041
 Il testo originale franc. è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-RS 0.784.02
+RS 0.784.02. Emendata dagli Strumenti di emendamento adottati il 24 nov. 2006
+(RS 0.784.022) e il 22 ott. 2010, in vigore dal 29 ago. 2012 (RS 0.783.023).
 3
 Nota del Segretario generale: conformemente alla Risoluzione 70 (Rev. Marrakech,
 2002) della Conferenza di plenipotenziari relativa all’integrazione del principio di parità
@@ -870,7 +871,8 @@ approvazione definitiva;
 
 s)
 
-con l’aiuto del Comitato di coordinamento, redige un rapporto annuale sull’attività dell’Unione, trasmesso a tutti gli Stati membri, previa approvazione del Consiglio;
+con l’aiuto del Comitato di coordinamento, redige un rapporto annuale sull’attività dell’Unione, trasmesso a tutti gli Stati membri,
+previa approvazione del Consiglio;
 
 102A
 
@@ -966,33 +968,22 @@ disposizioni pertinenti del presente articolo.
 113
 
 2. (1) L’ordine del giorno di una conferenza mondiale delle radiocomunicazioni può comportare:
-
-114
-
-a)
-
-115
-
-b)
-
-116
-
-c)
-
-117
-
-d)
-
-la revisione parziale o, a titolo eccezionale, totale del Regolamento delle radiocomunicazioni menzionato all’articolo 4 della
+a) la revisione parziale o, a titolo eccezionale, totale del Regolamento delle radiocomunicazioni menzionato all’articolo 4 della
 Costituzione;
-ogni altro argomento a carattere mondiale di competenza della
+b) ogni altro argomento a carattere mondiale di competenza della
 conferenza;
-un punto vertente sulle istruzioni da impartire al Comitato del
+c) un punto vertente sulle istruzioni da impartire al Comitato del
 Regolamento delle radiocomunicazioni ed all’Ufficio delle
 radiocomunicazioni inerente alle loro attività ed all’esame di
 queste ultime;
-la scelta degli argomenti che l’assemblea delle radiocomunicazioni e le commissioni di studio delle radiocomunicazioni
+d) la scelta degli argomenti che l’assemblea delle radiocomunicazioni e le commissioni di studio delle radiocomunicazioni
 devono esaminare, nonché quelli che saranno esaminati concernenti le future conferenze delle radiocomunicazioni.
+
+114
+115
+116
+
+117
 
 118
 
@@ -1805,7 +1796,8 @@ e)
 
 rende conto, in un rapporto presentato all’assemblea mondiale per la
 normalizzazione delle telecomunicazioni, sull’attività del Settore a
-decorrere dall’ultima assemblea e sottopone al Consiglio, nonché agli Stati membri e ai Membri del Settore, un rapporto sull’attività di
+decorrere dall’ultima assemblea e sottopone al Consiglio, nonché
+agli Stati membri e ai Membri del Settore, un rapporto sull’attività di
 questo Settore durante il biennio seguente l’ultima assemblea, a
 meno che non venga convocata una seconda assemblea;
 
@@ -3449,10 +3441,10 @@ spazio senza guida artificiale.
 
 1006
 
-52
-
 Telecomunicazione di servizio: Telecomunicazione relativa alle telecomunicazioni pubbliche internazionali, effettuata tra:
 –
+
+52
 
 le amministrazioni,
 
@@ -3686,7 +3678,7 @@ Entrata in vigore
 2007
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 53
 
