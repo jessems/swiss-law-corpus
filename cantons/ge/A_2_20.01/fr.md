@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2012-07-07"
-source: "https://www.lexfind.ch/tolv/179751/fr"
+version: "2012-08-29"
+source: "https://www.lexfind.ch/tolv/179752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -97,8 +97,14 @@ aa) (11)
 bb) la commission du standard énergétique;
 cc) la commission consultative sur les questions énergétiques;
 dd) la commission consultative des fonds pour le développement des énergies renouvelables et les économies d’énergie;
-ee) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers.
+ee) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
+ff) la commission technique et financière concernant le service du feu; (12)
+gg) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers; (12)
+hh) la commission de l'équipement et du matériel des sapeurs-pompiers; (12)
+ii) la commission pour la protection des biens culturels en cas de conflit armé; (12)
+jj) la commission consultative sur le ramonage et les contrôles spécifiques. (12)
 Art. 5 Département de l’urbanisme (11)
+
 Dépendent du département de l’urbanisme : (11)
 a) la commission consultative cantonale pour l'aménagement du territoire;
 b) la commission d'urbanisme;
@@ -106,23 +112,23 @@ c) la commission d'architecture;
 d) la commission des monuments, de la nature et des sites;
 e) le conseil consultatif du fonds cantonal des monuments, de la nature et des sites;
 f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
-
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la chambre des architectes et des ingénieurs;
 i) la commission consultative pour la mise en soumission et l'adjudication des mandats liés à la construction;
-j) la commission consultative instituée par le règlement sur la passation des marchés publics.
+j) la commission consultative instituée par le règlement sur la passation des marchés publics;
+k) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire. (13)
 Art. 6 Département de l’intérieur, de la mobilité et de l’environnement (11)
 Dépendent du département de l’intérieur, de la mobilité et de l’environnement : (11)
-a) la commission technique et financière concernant le service du feu;
-b) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers;
-c) la commission de l'équipement et du matériel des sapeurs-pompiers;
-d) la commission pour la protection des biens culturels en cas de conflit armé;
+a) (12)
+b) (12)
+c) (12)
+d) (12)
 e) le conseil des déplacements;
 f) la commission des ports;
 g) la commission cantonale de nomenclature;
 h) la commission consultative pour la gestion du Rhône et de l’Arve;
 i) la commission technique des arbres;
-j) la commission consultative sur le ramonage et les contrôles spécifiques;
+j) (12)
 k) la commission foncière agricole; (3)
 l) la commission d'affermage agricole; (3)
 m) la commission d'attribution du fonds de promotion agricole; (3)
@@ -189,6 +195,7 @@ Art. 10 Procédure lors du choix de membres par le Grand Conseil
 1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
 2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
 Art. 11 Compétences du Conseil d’Etat
+
 1 Les membres des commissions officielles sont nommés, par voie d’arrêté, par le Conseil d’Etat.
 2 Sauf disposition légale ou réglementaire contraire, le Conseil d’Etat nomme le président.
 3 Cas échéant, le Conseil d’Etat constate la disparition de l’une des conditions de nomination, conformément à l’article 7, alinéa 2, de la loi.
@@ -196,7 +203,6 @@ Art. 11 Compétences du Conseil d’Etat
 Chapitre III Organisation et fonctionnement
 Art. 12 Rattachement
 1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie.
-
 2 Le rattachement de la commission doit apparaître dans la correspondance.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
@@ -270,13 +276,13 @@ La correction d’examens écrits respectivement la participation comme juré à
 Art. 27 Calcul de la durée
 1 Les heures de séance et, cas échéant, les tâches extraordinaires, sont arrêtées à l’heure près suivant la règle d’arrondi à l’unité supérieure ou inférieure selon que l’heure
 commencée dépasse ou non 30 minutes.
+
 2 La première heure de séance entamée compte pour une heure entière.
 Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 6.
-
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
@@ -353,6 +359,14 @@ Entrée en vigueur
 15.05.2012
 07.07.2012
 
+21.08.2012
+
+29.08.2012
+
+21.08.2012
+
+29.08.2012
+
 Modifications :
 1. n. : 7/k
 2. n.t. : 3/c
@@ -368,3 +382,6 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 11. n. : 6/w, 6/x, 6/y, 6/z;
 n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1, 6 (note), 6 phr. 1;
 a. : 4/x, 4/y, 4/z, 4/aa
+12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
+a. : 6/a, 6/b, 6/c, 6/d, 6/j
+13. n. : 5/k
