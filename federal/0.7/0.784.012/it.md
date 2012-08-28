@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Strumento di emendamento del 24 novembre 2006 alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2012-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120711/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120711-it-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 11 luglio 2012)
+(Stato 29 agosto 2012)
 
 (Versione consolidata)3
 Preambolo
@@ -56,7 +56,8 @@ RU 2008 3327
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-RS 0.784.01
+RS 0.784.01. Emendata dallo Strumento di emendamento adottato il 22 ott. 2010,
+in vigore dal 29 ago. 2012 (RS 0.784.013).
 3
 Nota del Segretario generale: conformemente alla Risoluzione 70 (Rev. Marrakech,
 2002) della Conferenza di plenipotenziari relativa all’integrazione del principio di parità
@@ -1398,19 +1399,19 @@ plenipotenziari.
 5. Il ruolo delle conferenze di sviluppo delle telecomunicazioni è definito
 nella Convenzione.
 
-PP-98 Art. 23
-144
-
-Commissioni di studio e Gruppo consultivo per lo sviluppo
-delle telecomunicazioni
-
-Le funzioni delle commissioni di studio e del Gruppo consultivo per lo
 17
 
 0.784.012
 
+PP-98 Art. 23
+
 Telecomunicazioni
 
+Commissioni di studio e Gruppo consultivo per lo sviluppo
+delle telecomunicazioni
+
+144
+Le funzioni delle commissioni di studio e del Gruppo consultivo per lo
 PP-98 sviluppo delle telecomunicazioni sono enunciate nella Convenzione.
 Art. 24
 145
@@ -1445,16 +1446,22 @@ conferenze devono tener conto delle ripercussioni finanziarie prevedibili e
 dovrebbero evitare di adottare risoluzioni o decisioni tali da comportare il
 superamento dei limiti finanziari stabiliti dalla Conferenza di plenipotenziari.
 Art. 26
+148
+
+18
 
 Comitato di coordinamento
-
-148
 
 1. Il Comitato di coordinamento è composto dal Segretario generale, dal
 Vice-Segretario generale e dai direttori dei tre Uffici. È presieduto dal
 Segretario generale, e, in sua assenza, dal Vice-Segretario generale.
 
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 149
+
+0.784.012
 
 2. Il Comitato di coordinamento svolge le funzioni di un gruppo di gestione
 interno che consiglia il Segretario generale e gli fornisce assistenza pratica
@@ -1462,14 +1469,6 @@ per tutte le questioni relative all’amministrazione, alle finanze, ai sistemi
 d’informazione ed alla cooperazione tecnica che non sono di esclusiva
 competenza di un dato Settore o del Segretariato generale, nonché nei settori
 delle relazioni esterne dell’informazione pubblica. Nell’esaminare queste
-
-18
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.012
-
 questioni, il Comitato tiene pienamente conto delle disposizioni della presente Costituzione, della Convenzione, delle decisioni del Consiglio e degli
 interessi di tutta l’Unione.
 Art. 27
@@ -1538,19 +1537,18 @@ al Consiglio;
 b)
 
 al Segretariato generale ed ai Settori dell’Unione;
+19
+
+0.784.012
 
 158
+
+Telecomunicazioni
 
 c)
 
 alle Conferenze di plenipotenziari ed alle Conferenze mondiali di
 telecomunicazioni internazionali.
-
-19
-
-0.784.012
-
-Telecomunicazioni
 
 159
 2. Le spese dell’Unione sono coperte da:
@@ -1783,23 +1781,24 @@ In caso di divergenze o di contestazioni, fa fede il testo francese.
 173
 174
 
-22
-
 2. Sempre che tutti i partecipanti ad una conferenza o ad una riunione convengano della seguente procedura, i dibattiti potranno aver luogo in un
 numero di lingue inferiore a quello menzionato sopra.
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
 Art. 30
+
 175
 
-0.784.012
+22
 
 Sede dell’Unione
 
 La sede dell’Unione è a Ginevra.
+
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 Art. 31
+
+0.784.012
 
 Capacità giuridica dell’Unione
 
@@ -1818,8 +1817,8 @@ PP-98 conferenze, le assemblee e le riunioni dell’Unione si applicano per la p
 svolgimento dei dibattiti durante conferenze, assemblee e riunioni dell’Unione nonché per l’elezione degli Stati membri del Consiglio, del Segretario
 generale, del Vice-Segretario generale, dei direttori degli Uffici dei Settori e
 dei membri del Comitato del Regolamento delle radiocomunicazioni.
-2. Le conferenze, le assemblee e il Consiglio possono adottare le regole che
 178
+2. Le conferenze, le assemblee e il Consiglio possono adottare le regole che
 PP-98 ritengono indispensabili a complemento di quelle sancite dal capitolo II delle
 PP-02 Regole generali per le conferenze, le assemblee e le riunioni dell’Unione.
 Tuttavia, queste regole complementari devono essere compatibili con le
@@ -1848,14 +1847,15 @@ PP-98 alla loro legislazione nazionale, la trasmissione di qualunque telegramma
 privato che potrebbe sembrare pericoloso per la sicurezza dello Stato o
 contrario alle sue leggi, all’ordine pubblico o alla moralità pubblica, e si
 incaricano di avvisare immediatamente l’ufficio d’origine dell’interruzione
+totale del telegramma o di qualunque sua parte, salvo se tale notifica dovesse
+sembrare pericolosa per la sicurezza dello Stato.
+
 23
 
 0.784.012
 
 Telecomunicazioni
 
-totale del telegramma o di qualunque sua parte, salvo se tale notifica dovesse
-sembrare pericolosa per la sicurezza dello Stato.
 181
 2. Gli Stati membri si riservano inoltre il diritto di interrompere, conformePP-98 mente alla loro legislazione nazionale, ogni altra telecomunicazione privata
 che può sembrare pericolosa per la sicurezza dello Stato o contraria alle sue
@@ -1914,6 +1914,7 @@ PP-98 entro i limiti della loro giurisdizione.
 PP-98 membri debbono adottare misure atte ad assicurare la manutenzione delle
 parti dei circuiti internazionali di telecomunicazione compresi nei limiti del
 loro controllo.
+
 24
 
 Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
@@ -1969,7 +1970,14 @@ con le norme della presente Costituzione, della Convenzione o dei Regolamenti am
 potrebbero derivarne ai servizi di radiocomunicazione di altri Stati membri,
 ed in generale il danno tecnico che potrebbe derivare dall’applicazione di tali
 intese alla gestione di altri servizi di telecomunicazione di altri Stati membri.
+
+25
+
+0.784.012
+
 Art. 43
+
+Telecomunicazioni
 
 Conferenze regionali, intese regionali, organizzazioni
 regionali
@@ -1977,12 +1985,6 @@ regionali
 194
 Gli Stati membri si riservano il diritto di svolgere conferenze regionali, di
 PP-98 concludere intese regionali e di creare organizzazioni regionali al fine di
-25
-
-0.784.012
-
-Telecomunicazioni
-
 risolvere problemi di telecomunicazione che possono essere trattati a livello
 regionale. Le intese regionali non debbono essere in contrasto con la presente Costituzione o con la Convenzione.
 
@@ -2020,6 +2022,14 @@ Regolamento delle radiocomunicazioni.
 2. Ciascuno Stato membro s’impegna ad esigere, dalle gestioni da esso
 PP-98 riconosciute e dalle altre gestioni debitamente autorizzate a tal fine,
 l’osservanza delle prescrizioni del numero 197 di cui sopra.
+
+26
+
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.012
+
 199
 3. Inoltre, gli Stati membri riconoscono la necessità di adottare tutte le
 PP-98 misure possibili dal punto di vista pratico per impedire che il funzionamento
@@ -2028,17 +2038,9 @@ numero 197.
 Art. 46
 200
 
-26
-
 Chiamate e messaggi di soccorso
 
 Le stazioni di radiocomunicazione sono tenute ad accettare, a titolo prioritario assoluto, le chiamate ed i messaggi di soccorso a prescindere dalla loro
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.012
-
 provenienza, a rispondere allo stesso modo a questi messaggi ed a darvi
 immediatamente il seguito necessario.
 Art. 47
@@ -2082,6 +2084,12 @@ Relazioni con l’Organizzazione delle Nazioni Unite
 
 Le relazioni tra l’Organizzazione delle Nazioni Unite e l’Unione internazionale delle telecomunicazioni sono definite nell’Accordo stipulato tra queste
 due organizzazioni.
+27
+
+0.784.012
+
+Telecomunicazioni
+
 Art. 50
 
 Relazioni con le altre organizzazioni internazionali
@@ -2090,13 +2098,6 @@ Relazioni con le altre organizzazioni internazionali
 Al fine di dare un aiuto alla realizzazione di un completo coordinamento
 PP-02 internazionale nel settore delle telecomunicazioni, l’Unione dovrebbe collaborare con le organizzazioni internazionali che hanno interessi ed attività
 connesse.
-
-27
-
-0.784.012
-
-Telecomunicazioni
-
 Art. 51
 
 Relazioni con Stati non-membri
@@ -2141,23 +2142,22 @@ dell’Unione, né in qualunque consultazione per corrispondenza svolta in confo
 diritti di questo Stato membro diversi dai diritti di voto, non sono
 pregiudicati.
 
-211
-
 28
 
 2)
+
+Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+211
+
+0.784.012
 
 3. Dopo l’entrata in vigore della presente Costituzione e della Convenzione
 secondo l’articolo 58 della presente Costituzione, lo strumento di ratifica, di
 accettazione o di approvazione ha effetto alla data di deposito presso il
 Segretario generale.
-
-Costituzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
 Art. 53
-
-0.784.012
 
 Adesione
 
@@ -2206,7 +2206,6 @@ Regolamenti amministrativi entra in vigore dalla data o dalle date che vi
 sono menzionate solo per gli Stati membri che hanno notificato al Segretario
 generale, prima di questa data o di queste date, il loro consenso ad essere
 vincolati da tale modifica.
-
 29
 
 0.784.012
