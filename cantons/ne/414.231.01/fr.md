@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57328/fr"
+version: "2012-08-29"
+source: "https://www.lexfind.ch/tolv/57331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
@@ -12,15 +12,14 @@ format: "pdf"
 414.231.01
 15
 janvier
-2010
+2011
 
 Règlement
 d'organisation du Centre neuchâtelois d'intégration
 professionnelle (CNIP)
 
 Etat au
-er
-1 janvier 2011
+29 août 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
@@ -102,12 +101,12 @@ CHAPITRE 4
 Le Conseil
 Organisation
 
-Art. 6 1Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour
+Art. 64) 1Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour
 assurer la bonne marche du CNIP mais au minimum deux fois par année.
 2
 
-Il désigne en son sein un vice-président et un secrétaire.
-
+Il désigne en son sein un président, un vice-président et un secrétaire qui
+constituent son bureau.
 Attributions
 
 Art. 7 Comme organe supérieur du CNIP, le Conseil a notamment les
@@ -141,10 +140,12 @@ Il prend ses décisions et procède aux nominations à la majorité des voix
 cas de nomination, il est procédé par tirage au sort.
 
 3)
+4)
 
 2
 
 RSN 152.510
+Teneur selon A du 29 août 2012 (FO 2012 N° 35) avec effet immédiat
 
 414.231.01
 3
@@ -179,18 +180,18 @@ Indemnités
 
 Art. 12 Pour leur activité, les membres du Conseil ont droit à une indemnité
 fixée par le Conseil d’Etat sur la base des articles 127, alinéa 1 et 129, alinéa 1
-et 2 de la loi d'organisation du Grand Conseil (OGC)4).
+et 2 de la loi d'organisation du Grand Conseil (OGC)5).
 
 CHAPITRE 5
 Dispositions transitoires et finales
 Art. 13 Le règlement du Centre neuchâtelois d'intégration professionnelle
-(CNIP), du 4 juillet 19945) est abrogé.
+(CNIP), du 4 juillet 19946) est abrogé.
 Voies de recours
 
-Art. 146) Toute décision prise par le directeur en application du présent
+Art. 147) Toute décision prise par le directeur en application du présent
 règlement concernant la situation d’un collaborateur peut faire l’objet d’un
 recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19797).
+procédure et la juridiction administratives (LPJA), du 27 juin 19798).
 
 Dispositions
 transitoires
@@ -213,10 +214,10 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
 5)
 6)
 7)
+8)
 
 RSN 151.10
 FO 1994 N° 52
