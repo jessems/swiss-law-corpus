@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Änderungsurkunde vom 24. November 2006 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 und Marrakesch 2002 geänderten Konstitution der Internationalen Fernmeldeunion (mit Anlage)"
 lang: "de"
-version: "2012-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120711/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120711-de-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Antalya am 24. November 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Mai 2008
 Für die Schweiz in Kraft getreten am 13. Mai 2008
 
-(Stand am 11. Juli 2012)
+(Stand am 29. August 2012)
 
 (Konsolidierte Fassung)3
 Präambel
@@ -52,7 +52,8 @@ AS 2008 3327
 1
 Der französische Originaltext befindet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-SR 0.784.01
+SR 0.784.01. Angepasst durch die Änderungsurkunde, angenommen am 22. Okt. 2010,
+für die Schweiz in Kraft getreten am 29. Aug. 2010 (SR 0.784.013).
 3
 Gemäss der Entschliessung Nr. 70 (Rev. Marrakesch 2002) der Konferenz der
 Regierungsbevollmächtigten zur Berücksichtigung des Grundsatzes der Gleichbehandlung von Männern und Frauen bei der ITU gelten die Grundsatzdokumente der
@@ -1632,16 +1633,15 @@ PP-98 mehr als zwei Beitragsklassen vermindern, und der Rat gibt ihm die Modalit
 zwischen den Konferenzen der Regierungsbevollmächtigten vor. Unter
 aussergewöhnlichen Umständen wie etwa Naturkatastrophen, die den Einsatz von internationalen Hilfsprogrammen erfordern, kann die Konferenz der
 Regierungsbevollmächtigten jedoch eine stärkere Verminderung der Anzahl
-
-22
+der Beitragseinheiten zulassen, wenn ein Mitgliedstaat einen entsprechenden
+Antrag stellt und beweist, dass er seinen Beitrag in der ursprünglich gewähl22
 
 Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
 
-der Beitragseinheiten zulassen, wenn ein Mitgliedstaat einen entsprechenden
-Antrag stellt und beweist, dass er seinen Beitrag in der ursprünglich gewählten Klasse nicht mehr beibehalten kann.
+ten Klasse nicht mehr beibehalten kann.
 165A 5bis. Unter aussergewöhnlichen Umständen, wie etwa Naturkatastrophen,
 PP-98 die den Einsatz von internationalen Hilfsprogrammen erfordern, kann der
 Rat eine Verminderung der Anzahl der Beitragseinheiten zulassen, wenn ein
@@ -1649,8 +1649,8 @@ Mitgliedstaat einen entsprechenden Antrag stellt und beweist, dass er seinen
 Beitrag in der ursprünglich gewählten Klasse nicht mehr beibehalten kann.
 165B 5ter. Die Mitgliedstaaten und die Sektormitglieder können jederzeit eine
 PP-98 höhere als die zuvor von ihnen angenommene Beitragsklasse wählen.
-166
 Aufgehoben
+166
 und
 167
 PP-98
