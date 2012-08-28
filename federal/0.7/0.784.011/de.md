@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Änderungsurkunde vom 18. Oktober 2002 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 geänderten Konstitution der Internationalen Fernmeldeunion (mit Anlagen)"
 lang: "de"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20100428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20100428-de-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20120829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20120829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Angenommen in Marrakesch am 18. Oktober 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Januar 2006
 Für die Schweiz in Kraft getreten am 17. Januar 2006
 
-(Stand am 28. April 2010)
+(Stand am 29. August 2012)
 
-(Konsolidierte Fassung)
+(Konsolidierte Fassung) 3
 Präambel
 1
 
@@ -33,7 +33,7 @@ Fernmeldewesens für die Wahrung des Friedens und die wirtschaftliche und
 soziale Entwicklung aller Staaten haben die Staaten, die Vertragspartei
 dieser Konstitution als der grundlegenden Urkunde der Internationalen
 Fernmeldeunion und der die Konstitution ergänzenden Konvention der
-Internationalen Fernmeldeunion3 (nachstehend «die Konvention» genannt)
+Internationalen Fernmeldeunion4 (nachstehend «die Konvention» genannt)
 sind, mit dem Ziel, die friedlichen Beziehungen und die internationale
 Zusammenarbeit zwischen den Völkern sowie die wirtschaftliche und soziale Entwicklung durch leistungsfähige Fernmeldedienste zu erleichtern,
 Folgendes vereinbart:
@@ -49,19 +49,21 @@ Zweck der Union
 a)
 
 die internationale Zusammenarbeit zwischen allen ihren Mitgliedstaaten im Hinblick auf die Verbesserung und den zweckmässigen
-Einsatz der Fernmeldeeinrichtungen aller Art zu erhalten und auszubauen;
 
 AS 2006 4001
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-SR 0.784.01
+SR 0.784.01. Angepasst durch die Änderungsurkunden, angenommen am 24. Nov. 2006
+(SR 0.784.012) und 22. Okt. 2010, für die Schweiz in Kraft getreten am 29. Aug. 2010
+(SR 0.784.013).
+3
 Anmerkung des Generalsekretariats: Gemäss der Entschliessung Nr. 70
 (Rev. Marrakesch 2002) der Konferenz der Regierungsbevollmächtigten zur Berücksichtigung des Grundsatzes der Gleichbehandlung von Männern und Frauen bei der ITU
 gelten die Grundsatzdokumente der Union (Konstitution und Konvention) als in einer
 geschlechtsneutralen Sprache abgefasst.
-3
+4
 SR 0.784.02
 
 1
@@ -70,6 +72,7 @@ SR 0.784.02
 
 Fernmeldeverkehr
 
+Einsatz der Fernmeldeeinrichtungen aller Art zu erhalten und auszubauen;
 3A
 
 abis) die Teilnahme von Gremien und Organisationen an den Arbeiten der
@@ -141,8 +144,7 @@ b)
 
 sie koordiniert die Bemühungen, schädliche Störungen zwischen den
 Funkstellen der verschiedenen Länder zu beseitigen und die Nutzung
-des Funkfrequenzspektrums für die Funkdienste sowie der Umlaufbahn der geostationären Satelliten und anderer Umlaufbahnen zu
-verbessern;
+des Funkfrequenzspektrums für die Funkdienste sowie der Umlauf-
 
 2
 
@@ -150,6 +152,8 @@ Internationale Fernmeldeunion. Änderung der Konstitution
 
 0.784.011
 
+bahn der geostationären Satelliten und anderer Umlaufbahnen zu
+verbessern;
 13
 
 c)
@@ -223,14 +227,13 @@ in der die Mitgliedstaaten und die Sektormitglieder, die genau definierte
 Rechte und Pflichten haben, zusammenarbeiten, um den Zweck der Union
 zu erfüllen. Im Hinblick auf das Prinzip der Universalität und die Tatsache,
 dass die Teilnahme aller Länder an der Arbeit der Union wünschenswert ist,
-setzt sie sich zusammen aus:
-
 3
 
 0.784.011
 
 Fernmeldeverkehr
 
+setzt sie sich zusammen aus:
 21
 
 a)
@@ -1898,38 +1901,41 @@ Vollzugsordnung für den Funkdienst ausüben.
 Betriebsunternehmen die Beachtung der Bestimmungen der Nummer 197 zu
 verlangen.
 
+199
+
+3. Darüber hinaus halten es die Mitgliedstaaten für erforderlich, dass alle
+
 26
 
 Internationale Fernmeldeunion. Änderung der Konstitution
 
-199
+0.784.011
 
-3. Darüber hinaus halten es die Mitgliedstaaten für erforderlich, dass alle
 nur möglichen Massnahmen getroffen werden, damit schädliche Störungen
 bei den in Nummer 197 bezeichneten Funkverbindungen oder Funkdiensten
 durch den Betrieb elektrischer Geräte und Anlagen aller Art verhindert
 werden.
 Art. 46
-
 200
-
-0.784.011
-
-Notrufe und Notmeldungen
 
 Die Funkstellen sind verpflichtet, Notrufe und Notmeldungen, woher sie
 auch kommen mögen, mit unbedingtem Vorrang aufzunehmen, diese Meldungen ebenso zu beantworten und das Erforderliche sofort zu veranlassen.
 Art. 47
 
+201
+
+Notrufe und Notmeldungen
+
 Falsche oder irreführende Notzeichen,
 Dringlichkeitszeichen, Sicherheitszeichen oder Kennungen
-
-201
 
 Die Mitgliedstaaten verpflichten sich, die erforderlichen Massnahmen zu
 treffen, um die Aussendung oder Verbreitung von falschen oder irreführenden Notzeichen, Dringlichkeitszeichen, Sicherheitszeichen oder Kennungen
 zu verhindern; sie verpflichten sich ferner, bei der Ortung und Identifizierung der Funkstellen, für die sie zuständig sind und die solche Zeichen
 aussenden, mitzuarbeiten.
+Art. 48
+
+Funkanlagen für die nationale Verteidigung
 
 202
 
@@ -1950,10 +1956,6 @@ des betreffenden Funkdienstes zu benutzen sind, beachtet werden.
 geregelt werden, so müssen sie im Allgemeinen nach den für diese Dienste
 geltenden Bestimmungen betrieben werden.
 
-Art. 48
-
-Funkanlagen für die nationale Verteidigung
-
 Kapitel VIII
 Beziehungen zur Organisation der Vereinten Nationen, zu
 anderen internationalen Organisationen und zu
@@ -1965,6 +1967,7 @@ Beziehungen zur Organisation der Vereinten Nationen
 
 Die Beziehungen zwischen der Organisation der Vereinten Nationen und der
 Internationalen Fernmeldeunion sind in dem zwischen diesen beiden Organisationen geschlossenen Abkommen geregelt.
+
 27
 
 0.784.011
@@ -2211,7 +2214,7 @@ einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde.
 
 9. Der Generalsekretär lässt eine solche Änderungsurkunde nach ihrem
 Inkrafttreten beim Sekretariat der Organisation der Vereinten Nationen nach
-Artikel 102 der Charta der Vereinten Nationen4 registrieren. Nummer 241
+Artikel 102 der Charta der Vereinten Nationen5 registrieren. Nummer 241
 dieser Konstitution gilt auch für jede Änderungsurkunde.
 
 233
@@ -2252,7 +2255,7 @@ Art. 56
 
 Art. 57
 
-4
+5
 
 32
 
@@ -2280,12 +2283,12 @@ diesem Tage ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde h
 
 2. Zu dem in Nummer 238 bezeichneten Zeitpunkt des Inkrafttretens heben
 diese Konstitution und die Konvention den Internationalen Fernmeldevertrag
-(Nairobi5 1982) in den Beziehungen zwischen den Vertragsparteien auf und
+(Nairobi6 1982) in den Beziehungen zwischen den Vertragsparteien auf und
 treten an seine Stelle.
 
 240
 
-3. Nach Artikel 102 der Charta der Vereinten Nationen6 lässt der Generalsekretär der Union diese Konstitution und die Konvention beim Sekretariat
+3. Nach Artikel 102 der Charta der Vereinten Nationen7 lässt der Generalsekretär der Union diese Konstitution und die Konvention beim Sekretariat
 der Organisation der Vereinten Nationen registrieren.
 
 241
@@ -2301,8 +2304,8 @@ Generalsekretär übermittelt jedem Unterzeichnermitgliedstaat eine beglaubigte 
 verschiedenen Sprachen voneinander ab, so ist der französische Wortlaut
 massgebend.
 
-5
 6
+7
 
 SR 0.784.16
 SR 0.120
@@ -2478,7 +2481,7 @@ Telefonie: Form des Fernmeldeverkehrs, die im Wesentlichen für den Austausch vo
 
 Internationale Fernmeldeunion. Änderung der Konstitution
 
-Geltungsbereich am 28. April 20107
+Geltungsbereich am 28. April 20108
 Vertragsstaaten
 
 Ratifikation
@@ -2666,7 +2669,7 @@ Moldau
 2005
 15. September 2004
 
-7
+8
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
