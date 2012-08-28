@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Instrument d'amendement du 24 novembre 2006 à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2012-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120711-fr-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20120829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20120829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 11 juillet 2012)
+(Etat le 29 août 2012)
 
 (Version consolidée)2
 Préambule
@@ -65,13 +65,13 @@ aux objectifs généraux énoncés dans l’objet de l’Union;
 
 RO 2008 3327
 1
-RS 0.784.01
+RS 0.784.01. Modifiée par l’Instrument d’amendement adopté le 22 oct. 2010, en vigueur
+pour la Suisse depuis le 29 août 2012 (RS 0.784.013).
 2
 Note du Secrétariat général: Conformément à la Résolution 70 (Rév. Marrakech, 2002)
 de la Conférence de plénipotentiaires, relative à l’intégration du principe de l’égalité entre
-les femmes et les hommes à l’UIT, les instruments fondamentaux de l’Union
-(Constitution et Convention) doivent être considérés comme rédigés dans un langage
-neutre.
+les femmes et les hommes à l’UIT, les instruments fondamentaux de l’Union (Cst. et
+Conv.) doivent être considérés comme rédigés dans un langage neutre.
 3
 RS 0.784.02
 
