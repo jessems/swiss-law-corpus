@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Strumento di emendamento alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998, del 18 ottobre 2002 (con annesso)"
 lang: "it"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20100428-it-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20120829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20120829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Adottato a Marrakech il 18 ottobre 2002
 Ratificato con strumenti depositati dalla Svizzera il 17 gennaio 2006
 Entrato in vigore per la Svizzera il 17 gennaio 2006
 
-(Stato 28 aprile 2010)
+(Stato 29 agosto 2012)
 
-(Versione consolidata)
+(Versione consolidata)3
 Preambolo
 1
 
@@ -30,7 +30,7 @@ Nel riconoscere pienamente a ciascuno Stato il diritto sovrano di regolamentare 
 telecomunicazioni per la salvaguardia della pace e lo sviluppo economico e
 sociale di tutti gli Stati, gli Stati Parti alla presente Costituzione, strumento
 fondamentale dell’Unione internazionale delle telecomunicazioni, ed alla
-Convenzione dell’Unione internazionale delle telecomunicazioni3 (in appresso designata «La Convenzione») che la completa, ai fini di agevolare le
+Convenzione dell’Unione internazionale delle telecomunicazioni4 (in appresso designata «La Convenzione») che la completa, ai fini di agevolare le
 relazioni pacifiche e la cooperazione internazionale tra i popoli nonché lo
 sviluppo economico e sociale mediante il buon funzionamento delle telecomunicazioni, hanno convenuto quanto segue:
 
@@ -54,18 +54,20 @@ delle telecomunicazioni di ogni sorta;
 
 abis) d’incoraggiare e ampliare la partecipazione degli enti e delle organizzazioni alle attività dell’Unione e di garantire una cooperazione e
 un partenariato fruttuoso tra di esse e gli Stati membri allo scopo di
-raggiungere gli obiettivi generali enunciati nell’oggetto dell’Unione;
 
 RU 2006 4001
 1
 Il testo originale franc. è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Nota del Segretario generale: conformemente alla Risoluzione 70
-(Rev. Marrakech, 2002) della Conferenza di plenipotenziari relativa all’integrazione del
-principio di parità tra donne e uomini all’UIT, si considera che gli strumenti fondamentali
-dell’Unione (Costituzione e Convenzione) siano redatti in un linguaggio neutro.
+RS 0.784.01. Emendata dagli Strumenti di emendamento adottati il 24 nov. 2006
+(RS 0.784.012) e il 22 ott. 2010, in vigore dal 29 ago. 2012 (RS 0.784.013).
 3
+Nota del Segretario generale: conformemente alla Risoluzione 70 (Rev. Marrakech,
+2002) della Conferenza di plenipotenziari relativa all’integrazione del principio di parità
+tra donne e uomini all’UIT, si considera che gli strumenti fondamentali dell’Unione
+(Costituzione e Convenzione) siano redatti in un linguaggio neutro.
+4
 RS 0.784.02
 
 1
@@ -74,6 +76,7 @@ RS 0.784.02
 
 Telecomunicazioni
 
+raggiungere gli obiettivi generali enunciati nell’oggetto dell’Unione;
 4
 
 b)
@@ -156,7 +159,6 @@ assicurare assistenza tecnica ai Paesi in via di sviluppo, nonché la
 creazione, lo sviluppo ed il perfezionamento degli impianti e delle
 reti di telecomunicazione nei Paesi in via di sviluppo con tutti i mezzi a sua disposizione, compresa la sua partecipazione ai programmi
 appropriati delle Nazioni Unite e l’utilizzazione delle sue risorse a
-seconda delle esigenze;
 
 2
 
@@ -164,6 +166,7 @@ Unione internazionale delle telecomunicazioni – Emendamento alla Cost.
 
 0.784.011
 
+seconda delle esigenze;
 15
 
 e)
@@ -245,13 +248,13 @@ che la sua domanda è stata approvata da due terzi degli Stati membri
 dell’Unione, aderisce alla presente Costituzione ed alla Convenzione
 in conformità con le disposizioni dell’articolo 53 della presente
 Costituzione. Se questa domanda di ammissione in qualità di Stato
-membro è presentata durante il periodo tra due Conferenze di pleni3
+3
 
 0.784.011
 
 Telecomunicazioni
 
-potenziari, il Segretario generale consulta gli Stati membri
+membro è presentata durante il periodo tra due Conferenze di plenipotenziari, il Segretario generale consulta gli Stati membri
 dell’Unione; uno Stato membro sarà considerato come astenuto se
 non ha risposto entro un termine di quattro mesi a decorrere dal
 giorno in cui è stato consultato.
@@ -2237,7 +2240,7 @@ l’adesione, secondo gli articoli 52 e 53 della presente Costituzione.
 
 9. Dopo che tale strumento di emendamento è entrato in vigore, il Segretario generale lo registra presso il Segretariato dell’Organizzazione delle
 Nazioni Unite, secondo le disposizioni dell’articolo 102 della Carta delle
-Nazioni Unite4. Il numero 241 della presente Costituzione si applica inoltre
+Nazioni Unite5. Il numero 241 della presente Costituzione si applica inoltre
 ad ogni strumento di emendamento.
 Art. 56
 
@@ -2269,7 +2272,7 @@ Segretario generale. Non appena riceve questa notifica, il Segretario generale i
 
 Art. 57
 
-4
+5
 
 Denuncia della presente Costituzione e della Convenzione
 
@@ -2299,12 +2302,12 @@ strumento di ratifica, di accettazione, di approvazione o di adesione.
 2. Alla data di entrata in vigore specificata al numero 238 di cui sopra, la
 presente Costituzione e la Convenzione abrogheranno e sostituiranno, tra le
 parti, la Convenzione internazionale delle telecomunicazioni di Nairobi
-(1982)5.
+(1982)6.
 
 240
 
 3. In conformità con le disposizioni dell’articolo 102 della Carta delle
-Nazioni Unite6, il Segretario generale dell’Unione registrerà la presente
+Nazioni Unite7, il Segretario generale dell’Unione registrerà la presente
 Costituzione e la Convenzione presso il Segretariato dell’Organizzazione
 delle Nazioni Unite.
 
@@ -2321,8 +2324,8 @@ una copia certificata conforme a ciascuno Stato membro firmatario.
 
 Art. 58
 
-5
 6
+7
 
 32
 
@@ -2499,7 +2502,7 @@ Telefonia: Mezzo di telecomunicazione essenzialmente destinato allo scambio di i
 
 Telecomunicazioni
 
-Campo di applicazione il 28 aprile 20107
+Campo di applicazione il 28 aprile 20108
 Stati partecipanti
 
 Ratifica
@@ -2544,7 +2547,6 @@ Liberia
 Libia
 Liechtenstein
 Lituania
-Lussemburgo
 
 5 novembre
 24 giugno
@@ -2585,9 +2587,8 @@ Lussemburgo
 10 luglio
 13 aprile
 7 dicembre
-27 aprile
 
-7
+8
 
 36
 
@@ -2632,7 +2633,6 @@ Entrata in vigore
 2007
 2006
 2006
-2007
 
 5 novembre
 24 giugno
@@ -2673,7 +2673,6 @@ Entrata in vigore
 10 luglio
 13 aprile
 7 dicembre
-27 aprile
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -2717,7 +2716,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2006
 2006
-2007
 
 Unione internazionale delle telecomunicazioni – Emendamento alla Cost.
 
@@ -2726,6 +2724,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lussemburgo
 Malaysia
 Malta
 Messico
@@ -2764,6 +2763,7 @@ Uzbekistan
 Vaticano, Città del
 Vietnam
 
+27 aprile
 24 dicembre
 6 aprile
 18 ottobre
@@ -2808,6 +2808,7 @@ Vietnam
 
 Entrata in vigore
 
+2007
 2004
 2004
 2005
@@ -2846,6 +2847,7 @@ Entrata in vigore
 2009
 2003
 
+27 aprile
 24 dicembre
 6 aprile
 18 ottobre
@@ -2884,6 +2886,7 @@ Entrata in vigore
 22 luglio
 12 novembre
 
+2007
 2004
 2004
 2005

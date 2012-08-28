@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Instrument d'amendement à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20100428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20100428-fr-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20120829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20120829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,16 +21,16 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 28
+(Etat le 29
 
-avril 2010)
+août 2012)
 
-(Version consolidée)
+(Version consolidée)2
 Préambule
 En reconnaissant pleinement à chaque Etat le droit souverain de réglementer
 ses télécommunications et compte tenu de l’importance croissante des télécommunications pour la sauvegarde de la paix et le développement économique et social de tous les Etats, les Etats parties à la présente Constitution,
 instrument fondamental de l’Union internationale des télécommunications,
-et à la Convention de l’Union internationale des télécommunications2 (ciaprès désignée «la Convention») qui la complète, aux fins de faciliter les
+et à la Convention de l’Union internationale des télécommunications3 (ciaprès désignée «la Convention») qui la complète, aux fins de faciliter les
 relations pacifiques et la coopération internationale entre les peuples ainsi
 que le développement économique et social par le bon fonctionnement des
 télécommunications, sont convenus de ce qui suit:
@@ -58,17 +58,18 @@ Etats Membres pour l’amélioration et l’emploi rationnel des télécommunica
 
 abis) d’encourager et d’élargir la participation d’entités et d’organisations
 aux activités de l’Union et d’assurer une coopération et un partenariat fructueux entre elles et les Etats Membres en vue de répondre
-aux objectifs généraux énoncés dans l’objet de l’Union;
 
 RO 2006 4001
 1
-RS 0.784.01
+RS 0.784.01. Modifiée par les Instruments d’amendement adoptés le 24 nov. 2006
+(RS 0.784.012) et le 22 oct. 2010, en vigueur pour la Suisse depuis le 29 août 2012
+(RS 0.784.013).
+2
 Note du Secrétariat général: Conformément à la Résolution 70 (Rév. Marrakech, 2002)
 de la Conférence de plénipotentiaires, relative à l’intégration du principe de l’égalité entre
-les femmes et les hommes à l’UIT, les instruments fondamentaux de l’Union
-(Constitution et Convention) doivent être considérés comme rédigés
-dans un langage neutre.
-2
+les femmes et les hommes à l’UIT, les instruments fondamentaux de l’Union (Cst et
+Conv.) doivent être considérés comme rédigésdans un langage neutre.
+3
 RS 0.784.02
 
 1
@@ -77,6 +78,7 @@ RS 0.784.02
 
 Télécommunications
 
+aux objectifs généraux énoncés dans l’objet de l’Union;
 4
 
 b)
@@ -2363,7 +2365,7 @@ Télécommunications
 
 9. Après l’entrée en vigueur d’un tel instrument d’amendement, le Secrétaire général l’enregistre auprès du Secrétariat de l’Organisation des Nations
 Unies, conformément aux dispositions de l’art. 102 de la Charte des Nations
-Unies3. Le numéro 241 de la présente Constitution s’applique également à
+Unies4. Le numéro 241 de la présente Constitution s’applique également à
 tout instrument d’amendement.
 Art. 56
 
@@ -2409,7 +2411,7 @@ Art. 58
 
 238
 
-3
+4
 
 32
 
@@ -2430,13 +2432,13 @@ Union internationale des télécommunications - Amendement à la Constitution
 
 2. A la date d’entrée en vigueur spécifiée au numéro 238 ci-dessus, la
 présente Constitution et la Convention abrogeront et remplaceront, entre les
-parties, la Convention internationale des télécommunications de Nairobi4
+parties, la Convention internationale des télécommunications de Nairobi5
 (1982).
 
 240
 
 3. Conformément aux dispositions de l’art. 102 de la Charte des Nations
-Unies5, le Secrétaire général de l’Union enregistrera la présente Constitution
+Unies6, le Secrétaire général de l’Union enregistrera la présente Constitution
 et la Convention auprès du Secrétariat de l’Organisation des Nations Unies.
 
 241
@@ -2450,8 +2452,8 @@ langues demandées, une copie certifiée conforme à chacun des Etats Membres si
 5. En cas de divergence entre les textes de la présente Constitution et de la
 Convention dans les différentes langues, le texte français fait foi.
 
-4
 5
+6
 
 RS 0.784.16
 RS 0.120
@@ -2624,7 +2626,7 @@ Télécommunications
 Téléphonie: Forme de télécommunication essentiellement destinée à
 l’échange d’informations sous la forme de parole.
 
-Champ d’application le 28 avril 20106
+Champ d’application le 28 avril 20107
 Etats parties
 
 Ratification
@@ -2700,7 +2702,7 @@ Japon
 8 février
 2 juillet
 
-6
+7
 
 36
 
