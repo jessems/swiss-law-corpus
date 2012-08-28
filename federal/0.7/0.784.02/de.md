@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992 (mit Anlage)"
 lang: "de"
-version: "2010-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20100429/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20100429-de-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20120829/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20120829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19943
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 29. April 2010)
+(Stand am 29. August 2012)
 
 Kapitel I
 Arbeitsweise der Union
@@ -61,7 +61,8 @@ AS 1996 1284; BBl 1994 I 1171
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Angepasst durch die Änderungsurkunden, angenommen am 18. Okt. 2002 (SR 0.784.021)
-und 24. Nov. 2006, für die Schweiz in Kraft getreten am 13. Mai 2008 (SR 0.784.022).
+und 24. Nov. 2006 (SR 0.784.022) und 22. Okt. 2010, für die Schweiz in Kraft getreten
+am 29. Aug. 2012 (SR 0.784.023).
 3
 AS 1996 1254
 4
@@ -3503,16 +3504,15 @@ Klasse von 1/16 Einheit*
 die am wenigsten entwickelten Länder eingestuft werden, und für andere, vom Rat
 bestimmte Mitglieder.)
 
+469
+
+(2) Anstelle der in Nummer 468 genannten Beitragsklassen kann jedes Mitglied
+eine Anzahl von Beitragseinheiten wählen, die 40 Einheiten übersteigt.
 49
 
 0.784.02
 
 Fernmeldeverkehr
-
-469
-
-(2) Anstelle der in Nummer 468 genannten Beitragsklassen kann jedes Mitglied
-eine Anzahl von Beitragseinheiten wählen, die 40 Einheiten übersteigt.
 
 470
 
@@ -3577,6 +3577,8 @@ Wahl einer Beitragsklasse aus der Tabelle in Nummer 468, mit Ausnahme der den
 Mitgliedern der Union vorbehaltenen Klassen von ¼, 1/8 und 1/16 Einheit (diese
 Ausnahme gilt nicht für den Sektor für die Entwicklung des Fernmeldewesens); die
 gewählte Beitragsklasse wird dem Generalsekretär mitgeteilt; jedes Gremium und
+jede Organisation kann jederzeit eine höhere als die zuvor von ihr angenommene
+Beitragsklasse wählen.
 14
 
 50
@@ -3589,8 +3591,6 @@ Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
-jede Organisation kann jederzeit eine höhere als die zuvor von ihr angenommene
-Beitragsklasse wählen.
 480
 
 9. Der Betrag einer Einheit des Beitrags zu den Ausgaben jedes betroffenen Sektors
@@ -3643,6 +3643,7 @@ dieser freiwilligen Beiträge enthalten sein müssen.
 
 (2) Der Generalsekretär gibt dem Rat Rechenschaft über diese freiwilligen Beiträge im Finanzbericht und in einem Dokument, in dem kurz über die Herkunft und die vorgeschlagene Verwendung jedes einzelnen dieser Beiträge
 sowie über die getroffenen Massnahmen berichtet wird.
+
 15
 
 Es wurde lediglich die Nummerierung der Absätze der Nummern 476-486 der Konvention geändert (Kyoto, 1994). Der so geänderte Text wird in der Amtlichen Sammlung des
