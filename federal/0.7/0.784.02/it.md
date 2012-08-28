@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convenzione dell'Unione internazionale delle telecomunicazioni, del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2010-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20100429/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20100429-it-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20120829/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20120829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 29 aprile 2010)
+(Stato 29 agosto 2012)
 
 Capitolo I
 Funzionamento dell’Unione
@@ -63,14 +63,14 @@ Il Consiglio
 1. Salvo nel caso di posti vacanti alle condizioni specificate ai numeri 10 a 12 in
 appresso, i Membri dell’Unione eletti al Consiglio svolgono il loro mandato fino alla
 data alla quale viene eletto un nuovo Consiglio. Essi sono rieleggibili.
+
 RU 1996 1284; FF 1994 I 982
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Emendata dagli Strumenti di emendamento adottati a Marrakech il 18 ott. 2002
-(RS 0.784.021) e ad Antalya il 24 nov. 2006, in vigore per la Svizzera il 13 mag. 2008
-(RS 0.784.022).
+Emendata dagli Strumenti di emendamento adottati il 18 ott. 2002 (RS 0.784.021), il 24
+nov. 2006 (RS 0.784.022) e il 22 ott. 2010, in vigore dal 29 ago. 2012 (RS 0.783.023).
 3
 RU 1996 1254
 4

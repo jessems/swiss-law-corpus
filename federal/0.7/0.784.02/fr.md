@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convention de l'Union internationale des télécommunications, du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2010-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20100429/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20100429-fr-pdf-a.pdf"
+version: "2012-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20120829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20120829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 29 avril 2010)
+(Etat le 29 août 2012)
 
 Chapitre I
 Fonctionnement de l’Union
@@ -68,9 +68,9 @@ leur mandat jusqu’à la date à laquelle un nouveau Conseil est élu. Ils sont
 
 RO 1996 1284; FF 1994 I 1154
 1
-Modifiée par l’Instrument d’amendement adopté le 18 oct. 2002 (RS 0.784.021) et
-l’Instrument d’amendement adopté le 24 nov. 2006 et en vigueur pour la Suisse depuis le
-13 mai 2008 (RS 0.784.022).
+Modifiée par les Instruments d’amendement adoptés le 18 oct. 2002 (RS 0.784.021),
+le 24 nov. 2006 (RS 0.784.022) et le 22 oct. 2010, en vigueur pour la Suisse depuis le
+29 août 2012 (RS 0.784.023).
 2
 RO 1996 1254
 3
