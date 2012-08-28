@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2012-07-07"
-source: "https://www.lexfind.ch/tolv/169777/fr"
+version: "2012-08-29"
+source: "https://www.lexfind.ch/tolv/169778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -188,10 +188,12 @@ d) l'office pénitentiaire, qui comprend :
 3° le service de l'application des peines et mesures,
 4° le service de probation et d'insertion;
 e) l'office cantonal de la population, qui comprend :
-1° le service des étrangers et des Confédérés,
-2° le service des passeports et de la nationalité,
-3° la direction cantonale de l'état civil,
-4° le service cantonal des naturalisations;
+1° le service Suisses et gestion des données,
+2° le service étrangers,
+3° le service asile et aide au départ,
+4° le service des passeports et de la nationalité,
+5° la direction cantonale de l'état civil,
+6° le service cantonal des naturalisations; (17)
 f) le service cantonal des objets trouvés;
 g) le service de l’énergie;(16)
 h) l'office des droits humains, qui comprend :
@@ -208,9 +210,9 @@ m) le service de la sécurité civile. (16)
 a) les Services industriels de Genève (SIG);
 b) (1)
 c) (1)
+
 d) les offices de l'état civil;
 e) l'état-major civil cantonal de la défense;
-
 f) le centre d'accueil pour la Genève internationale;
 g) le Club suisse de la presse;
 h) les corps de musique d'Elite et de Landwehr;
@@ -238,12 +240,12 @@ c) l’office du logement, qui comprend :
 2° le service des locataires,
 3° le service information et logistique; (3)
 d) l’office des bâtiments, qui comprend :
-1° la direction planification opérationnelle,
-2° la direction études et constructions,
-3° la direction études et rénovations,
-4° la direction conseils en ingénierie,
-5° la direction gérance et valorisation,
-6° la direction support et contrôle interne; (16)
+1° la direction de la planification opérationnelle,
+2° la direction des constructions,
+3° la direction des rénovations,
+4° la direction de l’ingénierie et énergie,
+5° la direction de la gestion et valorisation,
+6° la direction administrative et support; (18)
 e) l'office du patrimoine et des sites,
 1° qui comprend :
 – le service de l'inventaire des monuments d'art et d'histoire,
@@ -308,8 +310,8 @@ a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
 c) l'office de promotion des produits agricoles de Genève (OPAGE);
 d) la Fondation pour les zones agricoles spéciales. (16)
-Art. 8 Solidarité et emploi (DSE)
 
+Art. 8 Solidarité et emploi (DSE)
 1 Le département de la solidarité et de l'emploi comprend :
 a) le secrétariat général, qui comprend :
 1° le contrôle interne,
@@ -442,6 +444,12 @@ Entrée en vigueur
 01.06.2012
 07.07.2012
 
+21.08.2012
+21.08.2012
+
+29.08.2012
+29.08.2012
+
 Modifications :
 1. n.t. : 2/1a 1°;
 a. : 3/2b, 4/3, 5/2b, 5/2c, 5/2i, 5/3, 5/4b, 6/2, 9/3b
@@ -464,3 +472,5 @@ a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
 16. n. : 3/1b 5°, 5/1l, 5/1m, 6/3c, 7/2d;
 n.t. : 1, 3/3, 4/1e, 5 (note), 5/1 phr. 1, 5/1g, 6 (note), 6/1 phr. 1, 6/1d, 6/3 phr. 1, 7 (note), 7/1, 9/2b;
 a. : 3/2c, 6/1f, 6/1g, 6/1h
+17. n.t. : 5/1e
+18. n.t. : 6/1d
