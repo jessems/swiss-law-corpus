@@ -1,356 +1,262 @@
 ---
 jurisdiction: "TI"
 number: "873.110"
-title: "Regolamento della legge concernente il promovimento, il coordinamento e il sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973"
+title: "Regolamento d’applicazione della legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane"
 lang: "it"
-version: "2008-01-11"
-source: "https://www.lexfind.ch/tolv/119653/it"
+version: "2012-08-31"
+source: "https://www.lexfind.ch/tolv/119666/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21686"
 format: "pdf"
 ---
 
-6.4.5.1.1: R della legge concernente il promovimento, il coordinamento e il sussidiamento delle attività
-sociali a favore delle persone anziane del 25 giugno 1973 - 8 gennaio 2008
+873.110
 
-6.4.5.1.1
 Regolamento
-della legge concernente il promovimento, il coordinamento
-e il sussidiamento delle attività sociali a favore
-delle persone anziane del 25 giugno 1973
-(dell’8 gennaio 2008)
+d’applicazione della legge concernente il promovimento, il coordinamento
+e il finanziamento delle attività a favore delle persone anziane
+(del 22 agosto 2012)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 21 della Legge concernente il promovimento, il coordinamento e il sussidiamento delle attività
-sociali a favore delle persone anziane del 25 giugno 1973 (di seguito: legge anziani)
-d e c r e t a :
-Capitolo I
+richiamata la Legge concernente il promovimento, il coordinamento e il finanziamento delle attività
+a favore delle persone anziane del 30 novembre 2010 (LAnz)
+decreta:
+Capitolo primo
 Competenze
 Dipartimento della sanità e della socialità
-1
+1Il Dipartimento della sanità e della socialità (in seguito Dipartimento) applica la Legge
 Art. 1
-Il Dipartimento della sanità e della socialità (in seguito: Dipartimento) applica la legge anziani e
-il suo regolamento; esso si avvale della Divisione dell’azione sociale e delle famiglie (in seguito: Divisione),
-della Sezione del sostegno agli enti e attività sociali (in seguito: Sezione) e dell’Uﬃcio degli anziani (in
-seguito: Ufficio).
-2
-Il Dipartimento è in particolare competente a:
-a) emanare e revocare le decisioni di riconoscimento ai fini del sussidiamento;
-b)
-coordinare a livello strategico le risorse e le prestazioni previste dalla legge come elementi di un
-sistema di servizi territoriali sanitari e sociosanitari a favore delle persone anziane;
-c) emanare le direttive sulle rette e stabilire la retta minima.
+concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle
+persone anziane del 30 novembre 2010 (LAnz); esso si avvale della Divisione dell’azione sociale e
+delle famiglie (in seguito Divisione) e dell’Ufficio degli anziani e delle cure a domicilio (in seguito
+Ufficio).
+2Il Dipartimento è in particolare competente per:
+a) emanare e revocare le decisioni di riconoscimento ai sensi della LAnz;
+b) coordinare a livello strategico le risorse e le prestazioni previste dalla LAnz;
+c) emanare direttive sui contributi (rette) a carico delle persone anziane e stabilire il contributo
+minimo (retta minima).
 Divisione dell’azione sociale e delle famiglie
 Art. 2
-La Divisione è competente a:
-a)
-rilevare i bisogni esistenti, prospettare l’oﬀerta e l’ordine di priorità degli interventi come base della
-pianificazione cantonale;
-b) definire le prestazioni negoziate attraverso i contratti di prestazione.
-Sezione del sostegno agli enti e attività sociali
+La Divisione è competente per:
+a) rilevare i bisogni esistenti e prospettare l’offerta e l’ordine degli interventi come base per
+l’elaborazione della pianificazione cantonale da parte del Consiglio di Stato ai sensi dell’art. 5
+LAnz;
+b) definire le prestazioni finanziate tramite i contratti di prestazione;
+c) stipulare i contratti di prestazione;
+d) stabilire il contributo annuo fisso a favore del Consiglio degli anziani.
+Ufficio degli anziani e delle cure a domicilio
 Art. 3
-La Sezione è competente a:
+L’Ufficio è competente per:
 a) realizzare gli obiettivi della pianificazione cantonale;
-b) stipulare i contratti di prestazione;
-c)
-concedere i sussidi per la costruzione, ricostruzione, ampliamento e ammodernamento ﬁno a fr.
-100’000.--;
-d) assicurare la necessaria consulenza ai Comuni e agli enti pubblici e privati per la realizzazione delle
-attività sociali a favore delle persone anziane previste dalla legge.
-Ufficio degli anziani
+b) collaborare con i Comuni e gli enti di diritto pubblico e di diritto privato e assicurare loro la
+necessaria consulenza per la realizzazione di attività a favore delle persone anziane ai sensi
+della LAnz;
+c) preparare i contratti di prestazione e vigilare sulla loro applicazione;
+d) esercitare il controllo finanziario sulle strutture sociosanitarie;
+e) promuovere la qualità delle prestazioni erogate dalle strutture sociosanitarie e garantire il
+controllo della qualità di tali prestazioni;
+f) esaminare la documentazione concernente le domande di finanziamento per l’acquisto di
+terreni o edifici destinati alla realizzazione di strutture sociosanitarie, della costruzione, della
+ristrutturazione e dell’ampliamento delle stesse nonché concedere i relativi contributi fino a fr.
+500’000.–.
+Capitolo secondo
+Finanziamento
+Strutture sociosanitarie
 Art. 4
-L’Ufficio degli anziani:
-a) prepara e sostiene la stipulazione e assicura il monitoraggio dei contratti di prestazione;
+Possono beneficiare di contributi le seguenti strutture sociosanitarie:
+a) strutture medicalizzate per persone anziane parzialmente o completamente non
+autosufficienti che manifestano un bisogno di cura, assistenza o sostegno in un ambiente
+protetto;
+1
+
+873.110
 b)
-esercita il controllo ﬁnanziario sugli istituti nonché il controllo e la promozione della qualità delle
-prestazioni da essi erogate;
-c) collabora alla realizzazione degli obiettivi della pianificazione cantonale;
-d)
-collabora ad assicurare la necessaria consulenza ai Comuni e agli enti pubblici e privati per la
-realizzazione delle attività sociali a favore delle persone anziane previste dalla legge.
-Capitolo II
-Sussidiamento
-A. Istituti
+
+appartamenti protetti per persone anziane autosufficienti o parzialmente non autosufficienti
+che manifestano un bisogno di cura, assistenza o sostegno in un ambiente protetto.
+
+Organizzazione delle strutture sociosanitarie
+1Le strutture sociosanitarie accolgono, nei limiti stabiliti dall’autorizzazione ai sensi
 Art. 5
-Possono beneficiare dei sussidi i seguenti istituti:
-a)
-strutture medicalizzate per anziani parzialmente o totalmente non autosuﬃcienti che manifestano un
-bisogno di cura, assistenza e sostegno in un ambiente protetto e comunitario;
-
-b)
-
-appartamenti protetti per anziani autosuﬃcienti o parzialmente non autosuﬃcienti che manifestano un
-bisogno di presa a carico in un ambiente protetto.
-
-B. Riconoscimento
-I. Requisiti
-1. In generale
-1
+dell’art. 80 della Legge sanitaria del 18 aprile 1989, le persone anziane ai sensi dell’art. 3 LAnz.
+2Le strutture possono accogliere persone che non rientrino nella definizione di persone anziane ai
+sensi dell’art. 3 LAnz, previa autorizzazione dell’Ufficio.
+Personale
+1Le strutture sociosanitarie riconosciute dispongono di personale adeguato, sia dal
 Art. 6
-L’erogazione dei sussidi è subordinata al riconoscimento della conformità degli istituti alle
-disposizioni della legge anziani e del regolamento.
-2
-Per essere riconosciuti, oltre le condizioni poste dall’art. 4 della legge, gli istituti devono essere in possesso
-dell’autorizzazione d’esercizio ai sensi della Legge sulla promozione della salute e il coordinamento
-sanitario.
-2. Organizzazione degli istituti
-a) Ospiti
-1
+punto di vista quantitativo che dal punto di vista delle conoscenze professionali.
+2Il personale deve poter garantire l’erogazione di prestazioni di qualità, nel rispetto delle normative
+vigenti e di quanto previsto dal contratto di prestazione.
+Direttore
+1Il Direttore di ogni struttura sociosanitaria riconosciuta ai sensi dell’art. 6 LAnz deve
 Art. 7
-Gli istituti devono accogliere, nel limite dei posti riconosciuti, le persone parzialmente o
-totalmente non autosufficienti:
-a) in età che dà diritto a una rendita di vecchiaia ai sensi della LAVS,
-b) che necessitano di cura, assistenza e sostegno,
-per le quali non sia possibile o indicata l’assistenza e la cura a domicilio.
-2
-La Sezione può concedere deroghe rispetto alla lettera a.
-b) Personale
+possedere la formazione, l’esperienza e le attitudini necessarie al buon funzionamento della
+struttura in questione.
+2Il bando di concorso per l’assunzione del Direttore di una struttura sociosanitaria deve essere
+pubblicato sul Foglio ufficiale del Canton Ticino; il bando deve essere preventivamente sottoposto
+all’Ufficio per approvazione.
+3Tutte le candidature devono essere sottoposte all’Ufficio che ne valuta l’idoneità sulla base di
+quanto previsto dal bando di concorso.
+4L’ente gestore della struttura sociosanitaria procede alla nomina del Direttore unicamente tra i
+candidati ritenuti idonei dall’Ufficio; la nomina deve essere ratificata dal Consiglio di Stato.
+Procedura di riconoscimento
 Art. 8
-Gli istituti devono disporre di personale adeguato, sul piano quantitativo, della preparazione
-professionale, delle conoscenze empiriche e delle capacità relazionali, necessarie per garantire
-l’erogazione delle prestazioni conformemente ai livelli di qualità dichiarati, prescritti dalle normative in
-materia o specificamente definiti nel contratto di prestazione.
-c) Direttore
-1
+L’Ufficio stabilisce le modalità di presentazione dell’istanza di riconoscimento, i termini
+e la documentazione necessaria.
+Finanziamento per la costruzione
 Art. 9
-Il Direttore dell’istituto riconosciuto deve possedere la formazione, l’esperienza e le attitudini
-necessarie al buon funzionamento dell’istituto.
-2
-L’amministrazione dell’istituto che intende nominare il direttore deve pubblicare il bando di concorso sul
-Foglio Ufficiale del Cantone Ticino.
-3
-Il bando di concorso deve essere preventivamente approvato dalla Sezione.
-4
-L’amministrazione dell’istituto procede alla nomina del direttore considerando solo i candidati ritenuti idonei
-dalla Sezione.
-5
-La decisione di nomina deve essere ratificata per la sua validità dal Consiglio di Stato.
-II. Istanza e procedura
-Art. 10
-L’Uﬃcio anziani stabilisce le modalità di presentazione dell’istanza di riconoscimento, i termini e
-la documentazione necessaria.
-C. Sussidi per la costruzione
-Art. 11
-I sussidi per la costruzione, la ricostruzione, l’ampliamento, l’ammodernamento, compresi le
-attrezzature e l’arredamento di base, come pure l’acquisto di terreni e di edifici idonei, sono concessi se:
+I contributi per la costruzione, la ristrutturazione e l’ampliamento (compresi le
+attrezzature e l’arredamento di base) di strutture sociosanitarie sono concessi se:
 a) le attività svolte rientrano nel quadro della pianificazione cantonale e
-b) le opere proposte soddisfano le direttive tecniche emanate dal Dipartimento.
-D. Sussidi per l’esercizio
-I. Determinazione del contributo globale
-1
+b) le opere proposte sono conformi alle normative vigenti e alle direttive tecniche del
+Dipartimento.
+Finanziamento per l’esercizio
+1Il contributo globale è strutturato in una parte standard e in una parte individualizzata.
+Art. 10
+Struttura del contributo globale e istanza
+di finanziamento
+2La parte standard è calcolata sulla base dei costi-obiettivo delle prestazioni definiti dalla
+Divisione; tali costi possono essere differenziati per tipo di prestazione e in base alla quantità e
+alla qualità delle prestazioni erogate; la parte individualizzata è calcolata sulla base dei costi non
+standardizzabili e tiene conto di eventuali situazioni particolari di singole strutture.
+3L’Ufficio stabilisce le modalità di presentazione dell’istanza di finanziamento, i termini e la
+documentazione necessaria.
+Determinazione del contributo globale
+1Per stabilire il contributo globale si prendono in considerazione unicamente i costi
+Art. 11
+funzionali al perseguimento degli scopi previsti dalla LAnz e dal presente regolamento.
+2Agli enti di diritto privato, tenuto conto della loro situazione finanziaria, possono essere
+riconosciuti:
+a) gli interessi ipotecari e il rimborso del debito ipotecario versato a terzi, considerato che gli
+interessi ipotecari non possono essere superiori a quanto applicato dalla Banca dello Stato
+per le ipoteche di 1° grado al momento della stipulazione del contratto con l’istituto di credito,
+mentre il rimborso del debito ipotecario può essere riconosciuto nella misura massima del 3%
+sul valore iniziale del debito riconosciuto;
+b) le quote di rimborso annuale dei prestiti stanziati ai sensi della Legge federale sull’aiuto agli
+investimenti nelle regioni montane del 21 marzo 1997 (abrogata dalla Legge federale sulla
+2
+
+873.110
+politica regionale del 6 ottobre 2006) e della Legge di applicazione e di complemento della
+Legge federale sull’aiuto agli investimenti nelle regioni montane del 17 ottobre 1977 (abrogata
+dalla Legge d’applicazione della Legge federale sulla politica regionale del 6 ottobre 2006).
+3Per il riconoscimento dei costi del personale il limite massimo è rappresentato da quanto previsto
+per i dipendenti dello Stato con funzione analoga.
+4Le entrate sono stabilite in base agli art. 11, 16 e 17 LAnz.
+Adeguamento del contributo globale
+1Il contratto di prestazione può prevedere adeguamenti del contributo globale allo
 Art. 12
-Possono rientrare nei costi computati ai ﬁni del calcolo del contributo globale solo i costi
-funzionali al perseguimento degli scopi previsti dalle disposizioni della legge e del regolamento.
-2
-Il contributo globale è strutturato in una parte standard e in una parte individualizzata. La parte standard è
-calcolata sulla base dei costi-obiettivo delle prestazioni deﬁniti dall’Uﬃcio per il settore, che possono essere
-diﬀerenziati per gruppi di istituti paragonabili per dimensione e per livelli qualitativi delle prestazioni erogate.
-La parte individualizzata considera i generi di costo non standardizzabili e tiene conto di particolari
-situazioni di singoli istituti.
-3
-I costi del personale sono considerati al massimo nella misura riconosciuta dallo Stato ai suoi dipendenti
-con funzione analoga.
-4
-Agli enti privati possono essere riconosciuti, tenuto conto della loro situazione finanziaria:
-a)
-gli interessi ipotecari e il rimborso del debito ipotecario versati a terzi. Gli interessi ipotecari non
-possono essere superiori a quanto applicato dalla Banca dello Stato per le ipoteche di 1° grado al
-momento della stipulazione del contratto con l’istituto di credito, mentre il rimborso del debito ipotecario
-
-b)
-
-può essere riconosciuto nella misura massima del 3% sul valore iniziale del debito riconosciuto;
-le quote di rimborso annuale di un prestito cantonale o federale agevolato ai sensi della LIM.
-
-II. Adeguamento del contributo globale
-1
+scopo di:
+a) mantenere un’adeguata correlazione tra contributo, quantità e qualità delle prestazioni e tra
+entrate stimate ed entrate effettive
+b) considerare eventi esogeni rispetto alla gestione della struttura.
+2Tali adeguamenti sono regolati finanziariamente nell’esercizio successivo rispetto a quello in cui
+sono accertati.
+Garanzie di equilibrio finanziario
+1Le strutture sociosanitarie riconosciute adottano le misure necessarie per sostenere
 Art. 13
-Al ﬁne di mantenere la correlazione tra sussidio, quantità e qualità delle prestazioni, evitare
-eﬀetti perversi connessi con la gestione dei ricavi e consentire la presa in considerazione di eventi esogeni
-rispetto alla gestione dell’istituto, il contratto di prestazione può prevedere adeguamenti del contributo
-globale.
-2
-Tali adeguamenti verranno regolati ﬁnanziariamente nell’esercizio successivo rispetto a quello in cui
-avviene la loro definizione.
-III. Garanzie di equilibrio finanziario
-1
+l’equilibrio finanziario di medio e lungo periodo.
+2A tale scopo si dotano di strumenti adeguati, in particolare con la costituzione di un fondo di
+riserva per la copertura dei rischi aziendali.
+3Il contratto di prestazione definisce le modalità di costituzione di tali garanzie e il loro utilizzo.
+Contratto di prestazione
+1Il contratto di prestazione deve essere in forma scritta.
 Art. 14
-Gli istituti adottano le misure necessarie a sostenere l’equilibrio ﬁnanziario di medio e lungo
-periodo. Essi si dotano di strumenti adeguati quali la costituzione di un fondo di riserva per la copertura dei
-rischi aziendali.
-2
-Il contratto di prestazione definisce le modalità di costituzione e di utilizzo di tali garanzie.
-IV. Contratto di prestazione
-1. Forma
+2Esso definisce annualmente il contributo globale, precisando condizioni e obiettivi qualitativi e
+quantitativi che sono alla base del calcolo di tale contributo, così come le modalità di versamento
+di tale contributo; di regola il contributo globale è versato nell’anno di esercizio in rate definite dal
+contratto.
+3Il contratto indica il numero di posti letto autorizzati ai sensi dell’art. 80 Legge sanitaria.
+Partecipazione dei Comuni all’onere a carico
+dell’ente proprietario della struttura
+1Richiamato l’art. 8 LAnz si stabiliscono i seguenti parametri e modalità di calcolo degli
 Art. 15
-Il contributo globale è stabilito annualmente mediante stipulazione di un contratto di prestazione
-in forma scritta.
-2. Contenuto
-1
+interessi e ammortamenti ipotecari:
+a) l’ammortamento ipotecario annuo del 3% del valore iniziale riconosciuto;
+b) gli interessi passivi ipotecari applicati dalla Banca dello Stato per le ipoteche di 1° grado, sul
+valore residuo riconosciuto;
+c) la quota giornaliera di rimborso che si ottiene dividendo l’importo complessivo degli interessi e
+degli ammortamenti ipotecari a carico dell’ente proprietario della struttura per il numero delle
+giornate di occupazione annuali potenziali.
+2Il numero delle giornate di occupazione annuali si ottiene moltiplicando il numero di posti letto
+della struttura per 365 giorni.
+Capitolo terzo
+Procedura di finanziamento per l’acquisto di terreni, di edifici, la costruzione,
+la ristrutturazione e l’ampliamento
+A. Contributi superiori ai 500’000.– franchi
+Domanda preliminare
+1Prima di procedere all’acquisto di terreni o edifici destinati alla realizzazione di
 Art. 16
-Il contratto annuale stabilisce le condizioni e gli obiettivi quantitativi e qualitativi alla base del
-calcolo del contributo globale.
-2
-Esso indica il numero di posti letto riconosciuti.
-3. Versamento del sussidio
-Art. 17
-Il contributo globale è versato nell’anno di esercizio in rate definite dal contratto.
-E. Partecipazione dei Comuni all’onere
-a carico dell’ente proprietario di un istituto
-Art. 18
-Richiamato l’art. 6 lett. c della legge sono stabiliti i seguenti parametri e modalità di calcolo degli
-oneri di investimento:
-a) l’ammortamento ipotecario annuo del 3% del valore iniziale riconosciuto.
-b)
-gli interessi passivi ipotecari applicati dalla Banca dello Stato per le ipoteche di 1° grado, sul valore
-residuo riconosciuto.
-c) la quota giornaliera di rimborso si ottiene dividendo l’onere d’investimento a carico dell’ente proprietario
-dell’istituto per il numero delle giornate di occupazione annuali potenziali. Il numero delle giornate di
-occupazione annuali potenziali si ottiene moltiplicando il numero di posti-letto dell’istituto per 365.
-Capitolo III
-Procedura di sussidiamento
-A. Acquisto di terreni e di edifici
-I. Proposta preliminare
-1
-Art. 19
-Prima di avviare la procedura di acquisto di terreni o di ediﬁci deve essere trasmessa al
-Dipartimento una proposta preliminare con una relazione che indichi la zona di inﬂuenza e la tipologia del
-nuovo istituto.
-2
-La relazione deve essere corredata dai seguenti documenti in quattro copie:
-a) cartina scala 1:2000 del comprensorio comunale in cui si vuole ediﬁcare o nel quale ha sede l’ediﬁcio
-che si intende acquistare o ammodernare;
-b) estratto di mappa uﬃciale 1:500 con indicata l’ubicazione dell’ediﬁcio, gli accessi veicolari e pedonali,
-le zone destinate a verde e le distanze da servizi pubblici di trasporto;
-c) rilievo dell’edificio in scala 1:100 completo di piante, facciate e sezioni;
-d) estratto del registro fondiario;
-e) costo del sedime o dell’edificio;
-f) piano preliminare di finanziamento dell’acquisto;
-g) statuto o indicazioni sulla forma giuridica che si intende dare all’istituto.
-II. Documentazione
-Art. 20
-Ottenuta dal Dipartimento l’autorizzazione all’acquisto, l’ente promotore che intende ottenere i
+strutture sociosanitarie, o all’elaborazione di progetti per la costruzione, la ristrutturazione e
+l’ampliamento delle stesse, una domanda preliminare di finanziamento deve essere presentata al
+Dipartimento.
+2Tale domanda deve includere la documentazione seguente:
+a) la descrizione di massima del progetto;
+b) il numero di posti letto previsti e la tipologia degli stessi;
+c) il costo stimato;
+d) il piano di copertura finanziario.
+Progetto definitivo e documentazione
+3
 
-sussidi di legge deve presentare una richiesta di sussidio corredata dai seguenti documenti in quattro copie:
-a) istrumento di acquisto della proprietà;
-b) piano di finanziamento dell’acquisto.
-B. Costruzione, ricostruzione,
-ampliamento e ammodernamento
-I. Domanda preliminare
-Art. 21
-Prima dell’elaborazione dei progetti relativi deve essere trasmessa al Dipartimento una domanda
-preliminare di sussidio con una relazione indicante il tipo dell’istituto che si intende realizzare, il numero dei
-posti-letto previsti e la presumibile zona di influenza.
-II. Documentazione
-1
-Art. 22
-Ottenuta dal Dipartimento l’autorizzazione preliminare alla progettazione di massima delle
-opere, l’amministrazione dell’istituto che intende ottenere i sussidi di legge deve presentare, prima della
-progettazione definitiva, una domanda corredata dai seguenti atti, in duplice copia:
-a) piano di situazione in scala 1:1000;
-b) progetto di massima in scala 1:200;
-c) costo presumibile delle opere e previsione di copertura finanziaria;
-d) relazione sulla situazione finanziaria dell’istituto e dell’ente promotore;
-e) copia degli statuti.
-2
-Sono riservate le normative federali e cantonali in materia di commesse e appalti pubblici.
-III. Progetto definitivo
-Art. 23
-Ottenuta l’approvazione del progetto di massima l’amministrazione dell’istituto deve inoltrare al
-Dipartimento in 4 copie:
+873.110
+1Se la domanda preliminare di finanziamento viene accolta, una domanda definitiva di
+Art. 17
+finanziamento deve essere presentata al Dipartimento.
+2Tale domanda deve includere in 4 copie la documentazione seguente:
 a) il progetto definitivo;
 b) la relazione tecnica;
 c) il preventivo dettagliato;
 d) il piano di finanziamento.
-IV. Inizio dei lavori
-Art. 24
-L’inizio dei lavori è subordinato all’autorizzazione dell’istanza competente ad emanare la
-decisione di concessione del sussidio.
-C. Sussidi per l’esercizio e l’acquisto
-di attrezzature, arredamento e simili
-I. Istanza e termini
-Art. 25
-L’Ufficio anziani stabilisce le modalità e i termini di presentazione dell’istanza di sussidiamento.
-II. Documentazione
-1
-Art. 26
-Gli istituti sussidiati in base all’art. 6 della legge devono presentare:
-a) i dati di previsione economici e quantitativi per l’anno successivo;
-b) un rapporto di ﬁne anno sull’andamento economico e sugli aspetti quantitativi e qualitativi dell’attività di
-erogazione delle prestazioni finanziate.
-2
-L’Ufficio anziani stabilisce la documentazione specifica necessaria per il sussidiamento.
-Capitolo IV
-Commissione consultiva
-Composizione
-Art. 27
-La commissione consultiva (in seguito: commissione) è composta di specialisti, da rappresentanti
-dei Comuni, di enti, servizi e istituti attivi nel campo dell’assistenza agli anziani.
-Competenze
-Art. 28
-La commissione esprime il proprio parere in particolare:
-a) sui progetti di pianificazione delle attività sociali a favore delle persone anziane;
-b) su ogni proposta di modifica della legge anziani e del relativo regolamento di applicazione.
-Convocazione
-Art. 29
-La commissione è convocata dalla Divisione o su istanza di almeno tre membri. La Divisione in
-via eccezionale ha la facoltà di consultare la commissione mediante la circolazione degli atti.
-Capitolo V
 
+Inizio lavori
+Art. 18
+L’inizio dei lavori è subordinato all’accoglimento della domanda definitiva di
+finanziamento da parte del Gran Consiglio.
+B. Contributi fino a fr. 500’000.–
+Procedura
+Art. 19
+Le richieste di contributi fino a fr. 500’000.– sono da presentare all’Ufficio, secondo la
+procedura stabilita dallo stesso.
+Capitolo quarto
 Consiglio degli anziani
-Riconoscimento
-1
-Art. 30
-Il Consiglio di stato riconosce funzione consultiva in materia di politica degli anziani ad un
-Consiglio degli anziani costituito nella forma giuridica dell’associazione ai sensi del Codice civile Svizzero e
-conforme agli scopi previsti dalla legge.
-2
-Il Consiglio degli anziani deve soddisfare i seguenti requisiti minimi:
-a) non avere scopo di lucro;
-b) essere apartitico e aconfessionale;
-c) rappresentare le persone in età che dà diritto a una rendita di vecchiaia ai sensi della LAVS residenti
-nel Cantone.
 Compiti
-1
-Art. 31
-Nell’ambito della sua attività il Consiglio degli anziani in particolare:
+1Nell’ambito della sua attività il Consiglio degli anziani in particolare:
+Art. 20
 a) contribuisce a sviluppare un’idea positiva dell’età anziana;
 b) sollecita le misure che contribuiscono a rafforzare la solidarietà tra generazioni;
 c) partecipa direttamente allo sviluppo di programmi specifici;
-d) propone le modifiche legislative e ambientali adeguate ad una società aperta a tutte le generazioni;
-e) sollecita l’applicazione di misure atte a sostenere la promozione dell’autonomia e la prevenzione degli
-abusi e dei maltrattamenti.
-2
-Prima di modiﬁche di norme legislative o esecutive riguardanti il settore degli anziani o dell’adozione di
-importanti provvedimenti di portata generale è di regola richiesto l’avviso del Consiglio degli anziani.
+d) propone le modifiche legislative e ambientali adeguate ad una società aperta a tutte le
+generazioni;
+e) sollecita l’applicazione di misure atte a sostenere la promozione dell’autonomia e la
+prevenzione degli abusi e dei maltrattamenti.
+2Prima di modifiche di norme legislative o esecutive riguardanti il settore delle persone anziane o
+dell’adozione di importanti provvedimenti di portata generale riguardanti tale settore è richiesto
+l’avviso del Consiglio degli anziani.
 Rappresentanza dello Stato
-1
-Art. 32
-Allo Stato deve essere garantita una rappresentanza con voto consultivo nel Consiglio degli
-anziani.
-2
-Il rappresentante dello Stato viene designato dal Consiglio di Stato e resta in carica per quattro anni.
+1Allo Stato deve essere garantita una rappresentanza con voto consultivo nel Consiglio
+Art. 21
+degli anziani.
+2Il rappresentante dello Stato viene designato dal Consiglio di Stato e resta in carica per quattro
+anni.
 Finanziamento
-1
-Art. 33
-Entro il 30 settembre di ogni anno il Consiglio degli anziani presenta alla Sezione un preventivo
-delle attività previste per l’anno successivo.
-2
-In base a tale preventivo la Sezione stabilisce il contributo annuo fisso.
-Capitolo VI
+1Entro il 30 settembre di ogni anno il Consiglio degli anziani presenta alla Divisione un
+Art. 22
+preventivo sulla base delle attività previste per l’anno successivo.
+2In base a tale preventivo la Divisione stabilisce il contributo annuo fisso, entro i limiti posti all’art.
+24 cpv. 3 della LAnz.
+Capitolo quinto
 Disposizioni finali
 Norma abrogativa
-Art. 34
-Il Regolamento di applicazione della legge concernente il promovimento, il coordinamento ed il
-sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973, del 26 febbraio 1980
-è abrogato.
+Art. 23
+Il Regolamento della legge concernente il promovimento, il coordinamento e il
+sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973, del 8
+gennaio 2008, è abrogato.
 Entrata in vigore
-Art. 35
-Il presente regolamento è pubblicato sul Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-[1]
-entra immediatamente in vigore.
+Art. 24
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi ed entra immediatamente in vigore.1
+Pubblicato nel BU 2012, 407.
+1
 
-Pubblicato nel BU 2008, 12.
+4
 
-[1]
-
-Entrata in vigore: 11 gennaio 2008 - BU 2008, 12.
+Entrata in vigore: 31 agosto 2012 - BU 2012, 407.
