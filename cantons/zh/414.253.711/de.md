@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-06-01"
-source: "https://zh.odat.ch/cc/414.253.711-069.html"
+version: "2012-09-01"
+source: "https://zh.odat.ch/cc/414.253.711-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,11 +39,12 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
   - Allgemeine Maschinentechnik
   - Maschinentechnik-Informatik
   - Material- und Verfahrenstechnik
-- e. Informatik
-- f. Verkehrssysteme mit Vertiefung in
+- e. [^3] Energie- und Umwelttechnik
+- f. Informatik
+- g. Verkehrssysteme mit Vertiefung in
   - Engineering
   - Verkehrsmanagement
-- g. Wirtschaftsingenieurwesen mit Vertiefung in
+- h. Wirtschaftsingenieurwesen mit Vertiefung in
   - Wirtschaftsmathematik
   - Industrial Engineering
   - Service Engineering und Marketing
@@ -136,9 +137,10 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of
 - b. Elektrotechnik mit Vertiefung in [Energiesysteme oder Informationstechnologie],
 - c. Systemtechnik mit Vertiefung in [Mechatronik oder Medizintechnik],
 - d. Maschinentechnik mit Vertiefung in [Allgemeine Maschinentechnik, Maschinentechnik-Informatik oder Material- und Verfahrenstechnik],
-- e. Informatik,
-- f. Verkehrssysteme mit Vertiefung in [Engineering oder Verkehrsmanagement],
-- g. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
+- e. [^3] Energie- und Umwelttechnik,
+- f. Informatik,
+- g. Verkehrssysteme mit Vertiefung in [Engineering oder Verkehrsmanagement],
+- h. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
 
 # G. Übergangsbestimmungen
 
@@ -186,3 +188,4 @@ Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1.
 
 [^1]: OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
 [^2]: LS 414.252.3.
+[^3]: Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit 1. September 2012.
