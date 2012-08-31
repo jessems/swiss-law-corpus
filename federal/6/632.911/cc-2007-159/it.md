@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120601-it-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° giugno 2012)
+del 16 marzo 2007 (Stato 1° settembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -46,7 +46,7 @@ dazio preferenziali di cui all’allegato 2.
 2 Le aliquote di dazio preferenziali sono concesse soltanto se per i prodotti in que-
 
 stione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza
-del 17 aprile 19963 sulle regole d’origine.
+del 30 marzo 20113 sulle regole d’origine.
 Art. 44
 
 Contingenti doganali
@@ -61,7 +61,8 @@ RS 632.91
 2
 RS 632.10
 3
-RS 946.39
+RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 4
 Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigoe dal 1° gennaio 2008
 (RU 2007 7053).
@@ -152,7 +153,7 @@ Cooperazione amministrativa
 1 L’assistenza
 
 amministrativa e la cooperazione amministrativa sono rette dagli
-articoli 38–45 dell’ordinanza del 17 aprile 19968 sulle regole d’origine.
+articoli 38–45 dell’ordinanza del 30 marzo 20118 sulle regole d’origine.
 
 2 Il DFE può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario
 se tale Paese non fornisce la collaborazione amministrativa in materia di controllo
@@ -196,7 +197,8 @@ favore dei Paesi in sviluppo è abrogata.
 9
 10
 
-RS 946.39
+RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
+nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RS 946.201
 [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
@@ -240,7 +242,7 @@ Nome del Paese
 Paesi che sono considerati Paesi in sviluppo meno progrediti
 (art. 6 cpv. 1)
 Paesi che hanno aderito ad un’iniziativa internazionale per la
-riduzione del debito e che non sono ancora liberati dai debiti
+riduzione del debito e che non sono ancora sdebitati
 (art. 6 cpv. 2)
 Sospensioni delle preferenze tariffali
 (art. 5 cpv. 4; art. 2 cpv. 1 della L del 9 ott. 1981 sulle preferenze
@@ -260,7 +262,6 @@ AO
 AR
 AZ
 BA
-BB
 BD
 BF
 BH
@@ -276,17 +277,27 @@ Armenia
 Angola
 Argentina
 Azerbaigian
-Bosnia-Erzegovina
-Barbados
+Bosnia e Erzegovina
 Bangladesh
 Burkina Faso
-Bahrain
+Bahrein
 Burundi
 Benin
 Bolivia
 Brasile
 
 X
+
+BT
+BY
+BZ
+CD
+
+Bhutan
+Bielorussia
+Belize
+Repubblica Democratica
+del Congo
 
 12
 
@@ -300,19 +311,15 @@ X
 X
 Le aliquote di dazio preferenziali delle
 voci di tariffa 0901.1200/2200 (caffè)
-e 1701 della tariffa doganale svizzera
-(zuccheri di canna o di barbabietola e
-saccarosio chimicamente puro, allo
-stato solido) della tariffa doganale
-svizzera non sono applicabili alle
-merci originarie di questo Paese.
+e 1701 (zuccheri di canna o di barbabietola e saccarosio chimicamente
+puro, allo stato solido) della tariffa
+doganale svizzera non sono applicabili
+alle merci originarie di questo Paese.
+X
+X
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2541 3781). Giusta l'O del 9 mag. 2012 l’entrata in vigore per l’Ucraina é
-fissata al 1° giu. 2012 (RU 2012 2749). Per l’Arabia Saudita, il Bahrain e l’Oman
-(RU 2011 2539), la data d’entrata in vigore sarà determinata più tardi. Aggiornato dal
-n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale
-(RU 2011 3331, 2012 1507).
+Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 1° set. 2012
+(RU 2012 4331).
 
 5
 
@@ -326,13 +333,6 @@ B
 
 C
 
-BT
-BY
-BZ
-CD
-
-X
-
 CF
 CG
 CI
@@ -340,17 +340,14 @@ CK
 CM
 CN
 
-Bhutan
-Bielorussia
-Belize
-Repubblica Democratica
-del Congo
-Repubblica Centrafricana
+Repubblica centrafricana
 Repubblica del Congo
 Costa d’Avorio
 Isole Cook
 Camerun
 Cina
+
+X
 
 CR
 CU
@@ -360,7 +357,6 @@ DM
 DO
 DZ
 EC
-EH
 ER
 ET
 FJ
@@ -370,16 +366,17 @@ GD
 GE
 GH
 GM
+GN
+GQ
 
 Costa Rica
 Cuba
 Capo Verde
 Gibuti
 Dominica
-Repubblica Dominicana
+Repubblica dominicana
 Algeria
 Ecuador
-Sahara Occidentale
 Eritrea
 Etiopia
 Figi
@@ -389,38 +386,42 @@ Grenada
 Georgia
 Ghana
 Gambia
+Guinea
+Guinea equatoriale
 
 6
-
-X
 
 D E
 
 X
-
-X
-X
 Le aliquote di dazio preferenziali dei
-capitoli 50–64 (materie tessili, lavori
-di dette materie e calzature) e della
-voce di tariffa 9405.9912 (paralumi)
-della tariffa doganale svizzera non
-sono applicabili alle merci originarie di
-questo Paese, eccettuate le merci delle
-voci di tariffa ex 5007.2010 (pongée,
-habutai, honan, shantung, corah e
-tessuti simili dell’Estremo Oriente, di
-seta pura non mista con borra di seta,
-con cascami di borra di seta o con altre
-materie tessili), 5101.1100/1900,
-5307.2000, 5310.1000/9000,
-5607.9020, ex 5608.9000 (manufatti di
-iuta e di cocco), 5701.1000/5703.9000,
+capitoli 50–64 della tariffa doganale
+svizzera (materie tessili, articoli di
+dette materie e calzature), della voce di
+tariffa 9405.9912 (paralumi) e della
+voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
+piccoli e articoli simili di materie
+tessili) non sono applicabili alle merci
+originarie di questo Paese, eccettuate
+le merci delle voci di tariffa
+ex 5007.2010 (pongée, habutai, honan,
+shantung, corah e tessuti simili
+dell’Estremo Oriente, di seta pura non
+mista con borra di seta, con cascami di
+borra di seta o con altre materie
+tessili), 5101.1100/1900, 5307.2000,
+5310.1000/9000, 5607.9020,
+ex 5608.9000 (manufatti di iuta e di
+cocco), 5701.1000/5703.9000,
 5705.0000, 5805.0000, 6305.1000,
 ex 6305.9000 (manufatti di cocco).
 
 X
 
+X
+X
+
+X
 X
 X
 
@@ -436,12 +437,6 @@ A
 
 B
 
-C
-
-D E
-
-GN
-GQ
 GT
 GW
 GY
@@ -460,8 +455,6 @@ KM
 KN
 KP
 
-Guinea
-Guinea Equatoriale
 Guatemala
 Guinea-Bissau
 Guyana
@@ -472,22 +465,14 @@ India
 Iraq
 Iran
 Giamaica
-Kenya
+Kenia
 Kirghizistan
 Cambogia
 Kiribati
 Comore
 Saint Kitts e Nevis
-Corea del Nord
-
-X
-X
-
-X
-
-X
-
-X
+Repubblica popolare
+democratica di Corea
 
 KZ
 LA
@@ -495,17 +480,25 @@ LC
 LK
 LR
 LY
+MD
+MG
 
 Kazakistan
 Laos
-Santa Lucia
+Saint Lucia
 Sri Lanka
 Liberia
 Libia
+Moldova
+Madagascar
+
+C
+
+D E
 
 X
-
 X
+
 X
 X
 X
@@ -513,18 +506,19 @@ X
 X
 Le aliquote di dazio preferenziali dei
 capitoli 50–64 della tariffa doganale
-svizzera (materie tessili, lavori di dette
-materie e calzature), della voce di
+svizzera (materie tessili, articoli di
+dette materie e calzature), della voce di
 tariffa 9405.9912 (paralumi) e della
 voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
-piccoli (bebè) e articoli simili di materie tessili) non sono applicabili alle
-merci originarie di questo Paese,
-escluse: le merci delle voci di tariffa
+piccoli e articoli simili di materie
+tessili) non sono applicabili alle merci
+originarie di questo Paese, eccettuate
+le merci delle voci di tariffa
 ex 5007.2010 (pongée, habutai, honan,
 shantung, corah e tessuti simili
 dell’Estremo Oriente, di seta pura non
-mista con borra di seta, con cascami
-di borra di seta o con altre materie
+mista con borra di seta, con cascami di
+borra di seta o con altre materie
 tessili), 5101.1100/1900, 5307.2000,
 5310.1000/9000, 5607.9020,
 ex 5608.9000 (manufatti di iuta e di
@@ -534,9 +528,7 @@ ex 6305.9000 (manufatti di cocco).
 
 X
 X
-
 X
-
 7
 
 632.911
@@ -549,9 +541,6 @@ B
 
 C
 
-MD
-ME
-MG
 MH
 ML
 MM
@@ -586,6 +575,7 @@ SL
 SN
 SO
 SR
+SS
 ST
 SV
 SY
@@ -595,20 +585,19 @@ TH
 TJ
 TK
 TL
+TM
+TO
 
-Moldavia
-Montenegro
-Madagascar
 Isole Marshall
 Mali
 Myanmar
 Mongolia
 Mauritania
 Montserrat
-Mauritius
+Maurizio
 Maldive
 Malawi
-Malesia
+Malaysia
 Mozambico
 Niger
 Nigeria
@@ -626,14 +615,15 @@ Paraguay
 Ruanda
 Arabia Saudita
 Isole Salomone
-Seychelles
+Seicelle
 Sudan
 Sant’Elena
 Sierra Leone
 Senegal
 Somalia
 Suriname
-Sao Tome e Principe
+Sudan del Sud
+São Tomé e Príncipe
 El Salvador
 Siria
 Ciad
@@ -641,7 +631,9 @@ Togo
 Thailandia
 Tagikistan
 Tokelau
-Timor Est
+Timor-Leste
+Turkmenistan
+Tonga
 
 8
 
@@ -650,8 +642,7 @@ D E
 X
 X
 X
-X
-X
+
 X
 X
 X
@@ -675,7 +666,6 @@ X
 
 X
 
-X
 X
 
 632.911
@@ -686,12 +676,10 @@ A
 
 B
 
-TM
-TO
-TT
+C
+
 TV
 TZ
-UA
 UG
 UY
 UZ
@@ -706,12 +694,8 @@ YE
 ZM
 ZW
 
-Turkmenistan
-Tonga
-Trinidad e Tobago
 Tuvalu
 Tanzania
-Ucraina
 Uganda
 Uruguay
 Uzbekistan
@@ -722,17 +706,15 @@ Vanuatu
 Wallis e Futuna
 Samoa
 Kosovo
-Jemen
+Yemen
 Zambia
 Zimbabwe
 
-C
+X
+X
+X
 
 D E
-
-X
-X
-X
 
 X
 X
@@ -1049,7 +1031,6 @@ esente
 15 10
 19 11/19 18
 90 90
-0604. 20 29, 90 12
 
 esente
 esente
@@ -1094,7 +1075,6 @@ esente
 20.—
 20.—
 esente
-esente
 
 17.—
 20.—
@@ -1116,6 +1096,7 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+0604. 20 29, 90 12
 90 99
 0701. 10 10
 90 10
@@ -1166,8 +1147,8 @@ Fr./pezzo
 90 30/90 31
 90 40/90 41
 90 50/90 51
-90 60/90 61
 
+esente
 esente
 esente
 esente
@@ -1223,7 +1204,6 @@ esente
 5.—
 5.—
 5.—
-5.—
 
 13
 
@@ -1241,6 +1221,7 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+90 60/90 61
 90 90
 0707. 00 10/00 11
 00 20/00 21
@@ -1286,13 +1267,12 @@ Fr./pezzo
 34 99, 35 99
 39 99, 50 99
 60 99, 90 89
-0714. 10 90, 20 90
-30 90, 40 90
 
 14
 
 Fr./pezzo
 
+5.—
 5.—
 5.—
 5.—
@@ -1330,23 +1310,20 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 50 %
 10.—
 50 %
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-–.75
-–.75
 
 CN
 altri Paesi tranne CN
@@ -1368,6 +1345,8 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+0714. 10 90, 20 90
+30 90, 40 90
 50 90, 90 80
 0801. 11 00/19 00
 0802. 21 90, 22 90
@@ -1413,11 +1392,11 @@ Fr./pezzo
 90 20
 0904. 12 00, 22 00
 0906. 20 00
-0908. 12 00, 22 00
-32 00
 
 Fr./pezzo
 
+–.75
+–.75
 –.75
 esente
 esente
@@ -1458,8 +1437,6 @@ esente
 esente
 esente
 esente
-esente
-esente
 
 5.—
 
@@ -1486,6 +1463,8 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+0908. 12 00, 22 00
+32 00
 0909. 21 00/
 0910. 99 00
 1001. 19 90
@@ -1538,9 +1517,7 @@ esente
 99 88/99 89
 1208. 10 90
 90 90
-1404. 20 90
 
-esente
 esente
 esente
 esente
@@ -1581,6 +1558,9 @@ esente
 
 Fr./pezzo
 
+esente
+esente
+
 amaranto (Amaranthus L.) e kañiwa
 (Chenopodium pallidicaule)
 
@@ -1598,6 +1578,7 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+1404. 20 90
 1501. 10 91/10 99
 20 91/20 99
 90 91/90 99
@@ -1609,6 +1590,7 @@ Fr./pezzo
 1505. 00 99
 1506. 00 91/00 99
 
+esente
 esente
 esente
 esente
@@ -1654,9 +1636,6 @@ esente
 90 98/90 99
 1516. 10 91/10 99
 20 92/20 98
-1517. 10 62, 10 67
-10 72, 10 77
-10 82, 10 87
 
 esente
 esente
@@ -1692,9 +1671,6 @@ esente
 esente
 esente
 esente
-em
-em
-em
 
 Fr./pezzo
 
@@ -1759,6 +1735,9 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+1517. 10 62, 10 67
+10 72, 10 77
+10 82, 10 87
 10 92, 10 97
 90 20
 90 62, 90 67
@@ -1783,6 +1762,9 @@ Fr./pezzo
 
 Fr./pezzo
 
+em
+em
+em
 em
 esente
 em
@@ -1835,9 +1817,6 @@ esente
 90 90
 1905. 10 10/40 29
 90 25/90 39
-90 71/90 89
-2001. 90 11
-90 20
 
 18
 
@@ -1856,9 +1835,6 @@ em
 em
 em
 em
-em
-esente
-esente
 
 contingente doganale annuale di 7 000 t
 peso netto, solo a uso commestibile, non
@@ -1880,8 +1856,14 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+90 71/90 89
+2001. 90 11
+90 20
 90 92
 
+em
+esente
+esente
 esente
 
 90 98
@@ -1955,8 +1937,6 @@ esente
 69 10
 81 10/81 20
 89 81/89 99
-90 61/90 69
-90 98/90 99
 
 esente
 esente
@@ -1982,8 +1962,6 @@ esente
 esente
 esente
 50.—
-esente
-esente
 esente
 esente
 
@@ -2021,6 +1999,8 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+90 61/90 69
+90 98/90 99
 2101. 11 00
 12 11
 12 19
@@ -2065,13 +2045,13 @@ Fr./pezzo
 10 29
 2402. 20 10/20 20
 2403. 91 00/99 20
-2501. 00 10/
-2706. 0000
 
 20
 
 Fr./pezzo
 
+esente
+esente
 esente
 em
 esente
@@ -2122,7 +2102,6 @@ non a base di frutta a granella
 
 esente
 esente
-esente
 
 Beedies
 
@@ -2140,6 +2119,8 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+2501. 00 10/
+2706. 0000
 2708. 1000
 2712. 1000/
 2853. 0000
@@ -2182,12 +2163,10 @@ Fr./pezzo
 3816. 00 00
 3817. 00 90/
 3822. 00 00
-3823. 11 90
-12 90/13 00
-19 90/70 00
 
 Fr./pezzo
 
+esente
 esente
 esente
 esente
@@ -2226,10 +2205,6 @@ esente
 esente
 esente
 esente
-esente
-esente
-
-1.—
 
 21
 
@@ -2244,6 +2219,9 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+3823. 11 90
+12 90/13 00
+19 90/70 00
 3824. 10 10
 10 90/90 19
 90 91
@@ -2284,9 +2262,6 @@ Fr./pezzo
 6305. 10 00
 6305. 20 00/
 6309. 00 00
-6401. 10 00/
-6507. 00 00
-6601. 10 00/99 00
 
 22
 
@@ -2295,9 +2270,12 @@ esente
 esente
 esente
 esente
+esente
+esente
 
 Fr./pezzo
 
+1.—
 1.50
 2.—
 
@@ -2324,8 +2302,6 @@ esente
 50 %
 esente
 50 %
-esente
-esente
 
 Contingenti doganali; disposizioni particolari
 
@@ -2343,12 +2319,19 @@ applicabile Aliquota normale
 meno
 Fr./pezzo
 
+6401. 10 00/
+6507. 00 00
+6601. 10 00/99 00
+
+esente
+esente
+
 6602. 00 00/
 9706. 00 00
 
-Fr./pezzo
-
 esente
+
+Fr./pezzo
 
 23
 
