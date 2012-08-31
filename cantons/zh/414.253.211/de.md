@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.211"
 title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/414.253.211-062.html"
+version: "2012-09-01"
+source: "https://zh.odat.ch/cc/414.253.211-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
 
-(vom 8. August 2008)[^1]
+(vom 24. Mai 2012)[^1][^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
 
 beschliesst:
 
@@ -24,11 +24,11 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Gesundheit.
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] die Bachelorstudiengänge des Departements Gesundheit.
 
 ###### § 2 Anhang
 
-Einzelheiten zu den Studiengängen, insbesondere zur Eignungsabklärung, zur Belegung von Zusatzmodulen vor Studienbeginn, zu den zu belegenden Modulen und den zu erreichenden Credits sowie zur Bachelorarbeit werden in einem Anhang geregelt.
+Einzelheiten zu den Studiengängen, insbesondere zur Eignungsabklärung, zur Belegung von Zusatzmodulen vor Studienbeginn (Modul A), während des Studiums (Modul B) oder nach dem Studium (Modul C), zu den zu belegenden Modulen und den zu erreichenden Credits werden im Anhang geregelt.
 
 ###### § 3 Studienform
 
@@ -42,11 +42,7 @@ Einzelheiten zu den Studiengängen, insbesondere zur Eignungsabklärung, zur Bel
 
 <sup>2</sup> Die Studienleitung entscheidet über Ausnahmen.
 
-###### § 5 Ergänzende Lehrveranstaltungen
-
-In ergänzenden Lehrveranstaltungen erworbene Credits werden nicht an die Studienleistung angerechnet.
-
-###### § 6 Praxismodule
+###### § 5 Praxismodule – a. Allgemein
 
 <sup>1</sup> Praxismodule werden in ausgewählten Institutionen des Gesundheits-, Sozial- und Bildungswesens durchgeführt.
 
@@ -54,184 +50,153 @@ In ergänzenden Lehrveranstaltungen erworbene Credits werden nicht an die Studie
 
 <sup>3</sup> Die Studienleitung entscheidet über Auslandpraktika im Hauptstudium und weitere Spezialfälle.
 
+###### § 6 b. Wiederholung
+
+Die Wiederholung eines Praxismoduls ist ausgeschlossen, wenn schwerwiegende Gründe, die in der Person des oder der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen. Die Studienleitung entscheidet.
+
 # B. Zulassung zum Studium
 
-###### § 7 Besondere Zulassungsbedingungen – a. Fachmittelschule
+###### § 7 Aufnahmeprüfung
 
-Bewerberinnen und Bewerber mit einem Fachmittelschulausweis sind zugelassen, sofern im Jahr des Abschlusses im entsprechenden Kanton keine Fachmaturität angeboten wird.
+<sup>1</sup> Nicht prüfungsfrei zugelassene Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung ablegen. Die Anforderungen der Aufnahmeprüfung entsprechen dem allgemeinbildenden Teil einer schweizerischen Maturität.
 
-###### § 8 b. Höhere Fachschule
+<sup>2</sup> Die Studienleitung entscheidet über die prüfungsfreie Aufnahme von Bewerberinnen und Bewerbern, die eine der Aufnahmeprüfung entsprechende gleichwertige Prüfung bestanden haben.
 
-Zugelassen sind Bewerberinnen und Bewerber mit einem höheren Fachschulabschluss eines vom Schweizerischen Roten Kreuz (SRK) anerkannten Gesundheitsberufes gemäss Empfehlung der Rektorenkonferenz der Fachhochschulen der Schweiz (KFH).
+###### § 8 Zusatzmodul A
 
-###### § 9 c. Ausländische Diplome
-
-Die Zulassung von Personen mit ausländischem Diplom wird einzeln geprüft. Die Studienleitung entscheidet über die Zulassung.
-
-###### § 10 d. Weitere
-
-<sup>1</sup> Erfüllt eine Bewerberin oder ein Bewerber die allgemeinen oder besonderen Zulassungsbedingungen nicht, kann in begründeten Ausnahmefällen ein Äquivalenzverfahren durchgeführt werden. Die eingereichten Abschlüsse und Zeugnisse werden in Bezug auf Gleichwertigkeit mit anderen Aus- und Weiterbildungen sowie der Berufs- und Lebenserfahrung geprüft.
-
-<sup>2</sup> Die Studienleitung entscheidet über die Zulassung.
-
-###### § 11 Zusatzmodul A
-
-<sup>1</sup> Bewerberinnen und Bewerber müssen vor Studienbeginn das Zusatzmodul A belegt haben.
+<sup>1</sup> Bewerberinnen und Bewerber müssen vor Studienbeginn im Rahmen des Zusatzmoduls A Arbeitswelterfahrung vorweisen, in welcher sie berufspraktische und berufstheoretische Kenntnisse in einem der Studienrichtung verwandten Beruf erwerben.
 
 <sup>2</sup> Davon ausgenommen sind Bewerberinnen und Bewerber, die über einen der folgenden Abschlüsse verfügen:
 
-- a. Eidgenössisch anerkanntes Fähigkeitszeugnis (EFZ) als Fachangestellte Gesundheit (FAGE) mit Berufsmaturität Gesundheit und Soziales,
+- a. Eidgenössisch anerkanntes Fähigkeitszeugnis (EFZ) als Fachfrau bzw. Fachmann Gesundheit (FAGE) mit Berufsmaturität Gesundheit und Soziales,
 - b. Fachmaturität Gesundheit.
 
-###### § 12 Eignungsabklärung
+###### § 9 Eignungsabklärung
 
 <sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
 
-<sup>2</sup> Die Eignungsabklärung kann aus verschiedenen Prüfungsteilen bestehen.
+<sup>2</sup> Die Eignungsabklärung kann aus verschiedenen Prüfungsteilen bestehen. Die Einzelheiten zur Durchführung der Eignungsabklärung werden von der Studienleitung festgelegt und veröffentlicht.
 
 <sup>3</sup> Die Zulassung zum Studium setzt eine erfolgreiche Eignungsabklärung voraus.
 
+###### § 10 Endgültige Abweisung an einer andern Hochschule
+
+Personen, die an einer andern Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium im gleichen Studiengang verweigert.
+
 # C. Assessmentstufe
 
-###### § 13 Umfang und Abschluss
+###### § 11 Umfang und Abschluss
 
-<sup>1</sup> Die ersten zwei Semester bilden die Assessmentstufe.
+<sup>1</sup> Die ersten zwei Semester bilden die Assessmentstufe. Sie umfasst 60 Credits.
 
 <sup>2</sup> Die Assessmentstufe ist bestanden, wenn
 
-- a. alle Modulgruppen bestanden sind,
-- b. Module, die nicht zu einer Modulgruppe gehören, bestanden sind.
+- a. alle Modulgruppen der Assessmentstufe bestanden sind,
+- b. alle Einzelmodule der Assessmentstufe bestanden sind.
 
-###### § 14 Wiederholung
+<sup>3</sup> Für die Berechnung der Abschlussnote des Assessments werden die Modulnoten der Module von lit. a und b nach Credits gewichtet.
 
-<sup>1</sup> Die Assessmentstufe kann einmal wiederholt werden.
+<sup>4</sup> In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Assessmentzeugnis ausgewiesen. Sie erscheinen auf der Datenabschrift.
 
-<sup>2</sup> Nicht wiederholt werden müssen:
-
-- a. bestandene Modulgruppen,
-- b. bestandene Module in nicht bestandenen Modulgruppen,
-- c. bestandene Einzelmodule.
-
-# D. Hauptstudium
-
-###### § 15 Abschluss
-
-Das Hauptstudium ist bestanden, wenn
-
-- a. alle Modulgruppen bestanden sind,
-- b. Module, die nicht zu einer Modulgruppe gehören, bestanden sind.
-
-###### § 16 Wiederholung
+###### § 12 Wiederholung
 
 <sup>1</sup> Es müssen wiederholt werden:
 
 - a. nicht bestandene Module in nicht bestandenen Modulgruppen,
 - b. nicht bestandene Einzelmodule.
 
-<sup>2</sup> Die Studienleitung entscheidet über den Zeitpunkt der Wiederholung.
+<sup>2</sup> Es müssen alle Leistungsnachweise des Moduls wiederholt werden.
 
-###### § 17 Überzählig erworbene Credits aus Wahl- oder Wahlpflichtmodulen
+# D. Hauptstudium
 
-<sup>1</sup> Bei gleichwertigen Modultypen wird das Modul mit der besseren Note für die Berechnung von Zeugnis- und Abschlussnoten verwendet.
+###### § 13 Abschluss
 
-<sup>2</sup> In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet.
+Das Hauptstudium umfasst 120 Credits und ist bestanden, wenn
 
-# E. Prüfungen und andere Leistungsnachweise
+- a. alle promotionsrelevanten Modulgruppen bestanden sind,
+- b. alle promotionsrelevanten Einzelmodule bestanden sind.
 
-###### § 18 Nachbesserung
+<sup>2</sup> Promotionsrelevant sind Pflicht- und Wahlpflichtmodule.
 
-<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit kann eine Nachbesserung erbracht werden, wenn
+###### § 14 Wiederholung
 
-- a. der Leistungsnachweis mit einer Note zwischen 3,5 und 3,9 bewertet wurde und
+<sup>1</sup> Es müssen wiederholt werden:
+
+- a. nicht bestandene Module in nicht bestandenen Modulgruppen,
+- b. nicht bestandene Einzelmodule.
+
+<sup>2</sup> Es müssen alle Leistungsnachweise des Moduls wiederholt werden.
+
+<sup>3</sup> Die Studienleitung entscheidet über den Zeitpunkt der Wiederholung.
+
+###### § 15 Wahl- und Wahlpflichtmodule
+
+<sup>1</sup> Bei gleichwertigen Wahlpflichtmodulen wird das Modul mit der besseren Note für die Berechnung von Zeugnis- und Abschlussnoten verwendet.
+
+<sup>2</sup> In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Diplomzeugnis ausgewiesen. Sie erscheinen in der Datenabschrift.
+
+# E. Leistungsnachweise
+
+###### § 16 Nachbesserung
+
+<sup>1</sup> Für Module mit Leistungsnachweisen in Form einer schriftlichen Arbeit kann eine Nachbesserung erbracht werden, wenn
+
+- a. der Leistungsnachweis mit einer Note von 3,50 bis 3,99 bewertet wurde und
 - b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
 
-<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,00 bewertet.
 
-###### § 19 Nachprüfungen
+###### § 17 Nachprüfungen
 
-<sup>1</sup> Für einzelne Leistungsnachweise können Nachprüfungen angeboten werden.
+<sup>1</sup> Für nicht bestandene Einzelmodule oder nicht bestandene Module in nicht bestandenen Modulgruppen können Nachprüfungen angeboten werden, wenn die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
 
-<sup>2</sup> Folgende Leistungsnachweise können einmal nachgeprüft werden, wenn es die Modulbeschreibung vorsieht:
+<sup>2</sup> Für nicht bestandene Praxismodule werden keine Nachprüfungen angeboten.
 
-- a. Leistungsnachweise von ungenügenden Einzelmodulen,
-- b. Leistungsnachweise von ungenügenden Modulen in nicht bestandenen Modulgruppen.
+<sup>3</sup> Für Leistungsnachweise, die gemäss § 16 nachgebessert werden können, werden keine Nachprüfungen angeboten.
 
-<sup>3</sup> Für nicht bestandene Praxismodule werden keine Nachprüfungen angeboten.
+###### § 18 Prüfungsbeisitz
 
-<sup>4</sup> Für Leistungsnachweise, die gemäss § 18 nachgebessert werden können, werden keine Nachprüfungen angeboten.
+<sup>1</sup> Mündliche und praktische Nachprüfungen finden mit einem oder einer Prüfungsbeisitzenden statt.
 
-###### § 20 Expertinnen und Experten
+<sup>2</sup> Die oder der Prüfungsbeisitzende führt Protokoll. Die Benotung erfolgt einvernehmlich mit der prüfenden Lehrperson.
 
-<sup>1</sup> Mündliche und praktische Nachprüfungen finden unter Beizug von Expertinnen und Experten statt.
+<sup>3</sup> Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Lehrperson zu.
 
-<sup>2</sup> Die Expertinnen und Experten führen Protokoll. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
+###### § 19 Bachelorarbeit
 
-<sup>3</sup> Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
+<sup>1</sup> Mit der Bachelorarbeit kann frühestens im vierten Semester begonnen werden.
 
-###### § 21 Wiederholung
+<sup>2</sup> Einzelheiten zur Bachelorarbeit und deren Abgabe werden in der Modulbeschreibung geregelt.
 
-<sup>1</sup> Wer ein Modul nicht besteht, muss die nicht bestandenen Leistungsnachweise des Moduls wiederholen.
+# F. Studienabschluss und Bachelordiplom
 
-<sup>2</sup> Die Noten der bestandenen Leistungsnachweise werden für die Beurteilung des Moduls übernommen.
-
-# F. Bachelorarbeit
-
-###### § 22 Allgemeine Bestimmungen
-
-<sup>1</sup> Die Bachelorarbeit besteht aus einem schriftlichen und einem mündlichen Teil.
-
-<sup>2</sup> Die Bachelorarbeit kann einzeln oder zu zweit geschrieben werden.
-
-<sup>3</sup> Studierende im Studiengang Pflege gemäss § 3 Abs. 2 können nur Einzelarbeiten schreiben. Über Ausnahmen entscheidet die Studienleitung.
-
-###### § 23 Beginn und Abgabe
-
-<sup>1</sup> Mit der Bachelorarbeit kann frühestens im fünften Semester und nach Bestehen des Moduls «Vorbereitung Bachelorarbeit» begonnen werden.
-
-<sup>2</sup> Die Abgabe der Bachelorarbeit erfolgt im sechsten Semester. Die Studienleitung legt den genauen Abgabetermin fest.
-
-# G. Studienabschluss und Bachelordiplom
-
-###### § 24 Titel
+###### § 20 Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 - a. Bachelor of Science ZFH in Ergotherapie,
-- b. Bachelor of Science ZFH Hebamme,
-- c. Bachelor of Science ZFH in Physiotherapie,
+- b. Bachelor of Science ZFH in Physiotherapie,
+- c. Bachelor of Science ZFH Hebamme,
 - d. Bachelor of Science ZFH in Pflege.
 
-###### § 25 Abschlussnote – a. Allgemein
+###### § 21 Abschlussnote
 
 <sup>1</sup> Die Abschlussnote setzt sich aus den Bewertungen im Assessment, im Hauptstudium und in der Bachelorarbeit zusammen.
 
-<sup>2</sup> Der Notendurchschnitt aus allen Modul- und Modulgruppennoten im Assessment und im Hauptstudium zählt je 40%. Die Noten werden nach der Anzahl Credits eines Moduls gewichtet.
+<sup>2</sup> Für die Berechnung der Abschlussnote werden die Modulnoten der Module nach Credits gewichtet.
 
-<sup>3</sup> Die Bachelorarbeit zählt 20%.
+# G. Schluss- und Übergangsbestimmungen
 
-###### § 26 b. Diplomierte Pflegende im Studiengang Pflege
+###### § 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Für Studierende im Studiengang Pflege gemäss § 3 Abs. 2 setzt sich die Abschlussnote aus allen an der ZHAW erworbenen Modulnoten zusammen.
+Diese Studienordnung ersetzt die Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften vom 8. August 2008.
 
-<sup>2</sup> Die Bachelorarbeit zählt 20%, der Notendurchschnitt der übrigen Module 80%. Die Noten werden nach der Anzahl Credits eines Moduls gewichtet.
+###### § 23 Übergangsbestimmungen
 
-###### § 27 ECTS-Grade
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2012/2013 begonnen haben, unterstehen weiterhin der Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften vom 8. August 2008.
 
-Ein ECTS-Grade wird vergeben, wenn es die Gruppengrösse der gleichzeitig im Bachelorstudiengang abschliessenden Studierenden zulässt.
+<sup>2</sup> Neueintretende in höhere Semester und Studierende, die ihr Studium vor dem Studienjahr 2012/2013 aufgenommen haben und infolge Repetition oder Urlaubs in einen anderen Studienjahrgang wechseln, werden für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studienjahrgangs unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# H. Schluss- und Übergangsbestimmungen
-
-###### § 28 Genehmigung und Inkrafttreten
-
-<sup>1</sup> Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Oktober 2008 in Kraft.
-
-<sup>2</sup> Sie ersetzt die Studien- und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hochschule Winterthur vom 8. Juni 2006.
-
-###### § 29 Übergangsbestimmungen
-
-<sup>1</sup> Studierende, die ihr Studium vor dem Studienjahr 2008/ 2009 begonnen haben, unterstehen weiterhin der Studien- und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hochschule Winterthur vom 8. Juni 2006.
-
-<sup>2</sup> Die Bestimmungen dieser Studienordnung über die Bachelorarbeit und über die Zusammensetzung der Abschlussnote sind auch auf Studierende anwendbar, die ihr Studium vor dem Studienjahr 2008/2009 begonnen haben.
-
-[^1]: OS 63, 497. Vom Fachhochschulrat genehmigt am 26. August 2008.
-[^2]: LS 414.252.3.
+[^1]: OS 67, 283; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 3. Juli 2012.
+[^2]: Inkrafttreten: 1. September 2012.
+[^3]: LS 414.252.3.
