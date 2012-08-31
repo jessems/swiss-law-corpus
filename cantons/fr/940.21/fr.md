@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.21"
 title: "Verordnung über die Ausübung der Prostitution"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31173/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/31176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6440"
 format: "pdf"
 ---
@@ -14,15 +14,17 @@ Ordonnance
 du 23 novembre 2010
 
 sur l’exercice de la prostitution
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 17 mars 2010 sur l’exercice de la prostitution ;
 Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
+
 Objet et Direction responsable
+
 1 La présente ordonnance énonce les dispositions d’application de la loi sur
+
 l’exercice de la prostitution. Elle détermine en particulier les règles
 applicables :
 a) à la procédure d’annonce des professionnel-le-s du sexe ;
@@ -44,6 +46,7 @@ Annonce
 s’annonce préalablement et personnellement à la brigade de la police de
 sûreté affectée aux affaires de mœurs.
 2 Elle fournit les documents et renseignements suivants :
+
 a) son identité complète : nom, prénom, pseudonyme, nom et prénom du
 père, nom de jeune fille et prénom de la mère, état civil, nom et prénom
 du conjoint ou de la conjointe ou du ou de la partenaire enregistré-e,
@@ -155,6 +158,7 @@ Exercice de la prostitution – O
 a) des autorités communale et préfectorale ;
 b) de la Police cantonale.
 3 La demande d’autorisation pour un nouveau salon de prostitution ou pour
+
 la modification d’un salon existant doit être précédée d’une demande de
 permis de construire. Afin que la coordination des procédures soit garantie,
 le respect des exigences formulées par les organes chargés d’appliquer la
@@ -167,18 +171,18 @@ d) Délai
 La demande d’autorisation doit être déposée au plus tard soixante jours
 avant le début de l’exploitation ou avant l’agrandissement.
 Art. 7
+
 e) Décision et émoluments
+
 1 L’autorisation est délivrée par la Direction.
 2 L’octroi de l’autorisation est soumis au paiement d’un émolument de 500
+
 à 2000 francs.
 3 En cas de refus, retrait, modification et renouvellement d’autorisation, la
 Direction perçoit un émolument de 200 à 1000 francs.
 Art. 8
-
 f) Validité
-
 1 La durée de validité des autorisations échoit le 31 décembre, sous réserve
-
 de l’article 10 al. 2 de la loi.
 2 Avant de procéder au renouvellement, le Service requiert le préavis des
 autorités communale et préfectorale et de la Police cantonale.
@@ -195,12 +199,10 @@ conformément au code de procédure et de juridiction administrative.
 
 Exercice de la prostitution – O
 
-Art. 10
-
 940.21
 
+Art. 10
 h) Procédure d’appel
-
 La Police cantonale peut accéder, par procédure d’appel, aux données
 traitées par le Service et nécessaires à l’accomplissement de ses tâches. La
 procédure d’appel est documentée dans un règlement d’utilisation établi par
@@ -223,8 +225,9 @@ Registre
 
 1 Le registre prévu à l’article 11 de la loi est tenu sur papier ou selon un
 
-autre système admis par la Police cantonale. Il est quotidiennement mis à
-jour et contient les rubriques suivantes :
+autre système admis par la Police cantonale. Il est immédiatement mis à
+jour de manière à refléter exactement les présences dans le salon et contient
+les rubriques suivantes :
 a) identité de toutes les personnes pratiquant la prostitution dans le salon
 de prostitution : nom, prénom, pseudonyme, date et lieu de naissance,
 domicile, lieu d’origine ou, pour les personnes étrangères, nationalité et
@@ -245,7 +248,6 @@ Visite domiciliaire
 
 ou suspectée, la personne détentrice de ces locaux, ou une personne
 désignée par elle, assiste à la visite domiciliaire. Elle est invitée à
-
 5
 
 Exercice de la prostitution – O
@@ -309,8 +311,6 @@ Art. 16
 
 b) Subvention des institutions
 
-1
-
 Les prestations des institutions de soutien des personnes exerçant la
 prostitution mandatées par la Direction ou ayant passé une convention avec
 cette dernière peuvent être subventionnées. Le mandat définit les missions
@@ -318,6 +318,8 @@ confiées à ces institutions, les objectifs à atteindre, les prestations, leur
 source de financement et la procédure d’évaluation.
 2 Le montant de la subvention contribue à la couverture des coûts liés aux
 activités constantes des institutions concernées, à savoir notamment :
+1
+
 a) l’analyse des besoins ;
 b) la mise en œuvre et le suivi des prestations correspondant à leur
 mission ;
@@ -337,6 +339,7 @@ b) les responsables ;
 c) le public visé ;
 d) les méthodes de travail et les intervenants et intervenantes ;
 e) la durée prévue, avec l’échéancier ;
+
 f) les éventuels partenaires ;
 g) la procédure d’évaluation ;
 h) le budget et les sources de financement.
@@ -362,6 +365,7 @@ d) Contrôle
 sanitaire et social en faveur des personnes exerçant la prostitution ainsi que
 des institutions qui les conçoivent, les réalisent et/ou les évaluent.
 2 Au besoin, elle peut requérir la collaboration des services suivants :
+
 a) Service du médecin cantonal ;
 b) Service de la santé publique ;
 c) …
@@ -376,10 +380,9 @@ la Commission) est rattachée administrativement à la Direction. Elle exerce
 les attributions qui lui sont dévolues par la loi.
 2 Dans l’accomplissement de ses tâches, elle collabore avec les services et
 organismes concernés, actifs sur les plans fédéral, cantonal et communal.
+
 Art. 20
-
 b) Composition
-
 La Commission est présidée par le conseiller d’Etat-Directeur ou la
 conseillère d’Etat-Directrice de la sécurité et de la justice et comprend en
 outre les membres suivants, nommés par le Conseil d’Etat :
@@ -393,18 +396,12 @@ d) un préfet ;
 
 Exercice de la prostitution – O
 
-e)
-f)
-g)
-h)
-
 940.21
 
-une personne représentant les autorités judiciaires ;
-une personne représentant la Police cantonale ;
-une personne représentant le Service de la population et des migrants ;
-une personne représentant le Service public de l’emploi.
-
+e) une personne représentant les autorités judiciaires ;
+f) une personne représentant la Police cantonale ;
+g) une personne représentant le Service de la population et des migrants ;
+h) une personne représentant le Service public de l’emploi.
 Art. 21
 c) Fonctionnement
 Le président ou la présidente convoque les membres chaque fois que les
@@ -446,7 +443,9 @@ Le règlement du 16 novembre 1992 d’exécution de la loi sur les
 comme il suit :
 …
 Art. 27
+
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 9
 

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.21"
 title: "Verordnung über die Ausübung der Prostitution"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31173/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/31176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6440"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 23. November 2010
 
 über die Ausübung der Prostitution
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. März 2010 über die Ausübung der
 Prostitution;
@@ -28,6 +27,7 @@ Gegenstand und zuständige Direktion
 1 Diese Verordnung enthält die Vollzugsbestimmungen zum Gesetz über
 
 die Ausübung der Prostitution. Sie regelt insbesondere:
+
 a) das Verfahren für die Meldung der berufsmässigen Sexanbietenden;
 b) das Bewilligungsverfahren für die Bereitstellung von Räumlichkeiten,
 die für die Ausübung der Prostitution bestimmt sind, und für die
@@ -43,6 +43,7 @@ Meldung
 meldet sich vorher und persönlich bei der für die Sittlichkeitsdelikte
 zuständigen Brigade der Kriminalpolizei.
 2 Sie muss folgende Unterlagen und Auskünfte liefern:
+
 a) ihre vollständige Identität: Name, Vorname, Pseudonym, Name und
 Vorname des Vaters, Mädchenname und Vorname der Mutter,
 Zivilstand, Name und Vorname des Ehegatten oder der eingetragenen
@@ -52,10 +53,12 @@ Partnerin oder des eingetragenen Partners, Geburtsdatum und -ort,
 
 Ausübung der Prostitution – V
 
-940.21
-
-Wohnsitz, Heimatort oder, für ausländische Staatsangehörige,
+Wohnsitz, Heimatort oder, für ausländische
 Nationalität und Art des Ausländerausweises;
+
+940.21
+Staatsangehörige,
+
 b) ein neueres Foto;
 c) den Standort, wo sie die Prostitution ausübt, gegebenenfalls unter
 Angabe der genauen Adresse des Prostitutions-Salons;
@@ -128,8 +131,6 @@ Art. 4
 
 b) Wesentliche Änderung der Situation
 
-1
-
 Die Bewilligungsinhaberinnen und –inhaber müssen das Amt
 unverzüglich über jede Änderung ihrer Situation und der Situation des
 Prostitutions-Salons oder der Escort-Agentur informieren.
@@ -139,24 +140,24 @@ beigelegt werden.
 3 Wer einen Prostitutions-Salon oder eine Escort-Agentur übernehmen will,
 muss dem Gesuch sämtliche Unterlagen und Auskünfte nach Artikel 3 Abs.
 1 bzw. Artikel 3 Abs. 2 beilegen.
+1
 
 3
 
 Ausübung der Prostitution – V
 
-Art. 5
-
 940.21
 
+Art. 5
 c) Anlegung der Akten und Stellungnahme
-
 1 Das Amt kontrolliert die gelieferten Unterlagen und Auskünfte und legt
-
 die für die Prüfung des Gesuches notwendigen Akten an.
 2 Hierzu holt es die Stellungnahmen folgender Behörden ein:
+
 a) der Gemeindebehörde und des Oberamtes;
 b) der Kantonspolizei.
 3 Bevor ein Bewilligungsgesuch für einen neuen Prostitutions-Salon oder
+
 für die Änderung eines bestehenden Salons eingereicht werden kann, muss
 ein Baubewilligungsgesuch eingereicht werden. Damit die Koordination
 der Verfahren sichergestellt werden kann, wird im Bewilligungsentscheid
@@ -164,10 +165,9 @@ ausdrücklich darauf hingewiesen, dass die Anforderungen der mit der
 Anwendung des Raumplanungs- und Baugesetzes beauftragten Organe
 eingehalten werden müssen.
 4 Auf Verlangen der Direktion kann das Amt weitere Auskünfte anfordern.
+
 Art. 6
-
 d) Frist
-
 Das Bewilligungsgesuch muss spätestens 60 Tage
 Betriebsaufnahme oder Erweiterung eingereicht werden.
 Art. 7
@@ -179,13 +179,14 @@ der
 e) Entscheid und Gebühren
 
 1 Die Bewilligung wird von der Direktion ausgestellt.
-2
 
 Für die Erteilung der Bewilligung ist eine Gebühr von 500 bis 2000
 Franken zu entrichten.
 3 Für jede Verweigerung, jeden Entzug, jede Änderung und jede
 Erneuerung einer Bewilligung erhebt die Direktion eine Gebühr von 200
 bis 1000 Franken.
+2
+
 Art. 8
 f) Gültigkeit
 1 Die Gültigkeitsdauer der Bewilligungen läuft am 31. Dezember ab; der
@@ -221,9 +222,7 @@ Erfüllung ihrer Aufgaben notwendigen Daten über ein Abrufverfahren
 zugreifen. Das Abrufverfahren wird in einem von den betroffenen Organen
 erstellten Benutzerreglement dokumentiert.
 Art. 11
-
 Sauberkeit und Hygiene in den Räumlichkeiten
-
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber vergewissert sich,
 dass die Hygienemassnahmen im Prostitutions-Salon, für die sie oder er
 verantwortlich ist, eingehalten werden. Sie oder er sorgt insbesondere
@@ -248,7 +247,8 @@ Register
 1 Das Register nach Artikel 11 des Gesetzes wird auf Papier oder gemäss
 
 einem anderen von der Kantonspolizei zugelassenen System geführt. Es
-muss täglich nachgeführt werden und enthält folgende Rubriken:
+muss unmittelbar nachgeführt werden, sodass es genau wiedergibt, wer im
+Salon anwesend ist, und enthält folgende Rubriken:
 a) Identität aller Personen, die im Prostitutions-Salon die Prostitution
 ausüben: Name, Vorname, Pseudonym, Geburtsdatum und -ort,
 Wohnsitz sowie Heimatort oder, für ausländische Staatsangehörige,
@@ -259,7 +259,6 @@ c) Gegenleistungen der Prostituierten für diese Leistungen.
 2 Diese Daten müssen während einem Jahr im Prostitutions-Salon
 aufbewahrt werden. Wird der Salon geschlossen, so müssen sie der
 Kantonspolizei übermittelt werden, die sie nach Ablauf dieser Frist
-
 5
 
 Ausübung der Prostitution – V
@@ -269,11 +268,8 @@ Ausübung der Prostitution – V
 vernichtet. Im Übrigen gelten die Regeln des Bundesgesetzes über den
 Datenschutz.
 Art. 13
-
 Hausdurchsuchung
-
 1 Bei Polizeikontrollen in Räumlichkeiten, in denen Prostitution ausgeübt
-
 oder vermutlich ausgeübt wird, wohnt die Inhaberin oder der Inhaber der
 Räumlichkeiten oder eine von ihr oder ihm bezeichnete Person der
 Durchsuchung
@@ -299,8 +295,6 @@ Art. 14
 
 Information
 
-1
-
 Die Kantonspolizei stellt in Zusammenarbeit mit der beratenden
 Kommission im Bereich der Prostitution eine schriftliche, in mehreren
 Sprachen verfasste Dokumentation zusammen, die alle nützlichen
@@ -321,6 +315,8 @@ Hilfe zu leisten.
 4 Die Inhaberin oder der Inhaber einer Bewilligung für den Betrieb eines
 Prostitutions-Salons muss an einem sichtbaren und allen im Salon tätigen
 Personen zugänglichen Ort ein von der Kantonspolizei ausgearbeitetes
+1
+
 6
 
 Ausübung der Prostitution – V
@@ -343,12 +339,10 @@ Prävention und die gesundheitliche und soziale Betreuung der Personen, die
 Prostitution ausüben.
 2 Die Direktion sorgt für die Koordination ihrer Aktionen mit den im Plan
 für Gesundheitsförderung und Prävention vorgesehenen Massnahmen.
+
 Art. 16
-
 b) Subventionierung der Institutionen
-
 1 Leistungen von Institutionen, die Prostituierten Hilfe leisten, und die von
-
 der Direktion beauftragt sind oder mit dieser eine Vereinbarung
 abgeschlossen haben, können subventioniert werden. Der Leistungsauftrag
 nennt den Auftrag dieser Institutionen, die Zielsetzungen, die Leistungen,
@@ -363,17 +357,12 @@ d) die Zusammenarbeit mit weiteren Partnern für die Konzipierung,
 Durchführung und Evaluation spezifischer Projekte;
 e) die Informationsverbreitung.
 Art. 17
-
 c) Subventionierung von Projekten
-
-1
-
-Jedes Beitragsgesuch für ein Projekt muss an die Direktion gerichtet
+1 Jedes Beitragsgesuch für ein Projekt muss an die Direktion gerichtet
 werden. Die mitgelieferte Dokumentation muss insbesondere Auskunft
 geben über:
 a) die Ziele;
 b) die verantwortlichen Personen;
-
 7
 
 Ausübung der Prostitution – V
@@ -401,6 +390,7 @@ gesundheitliche und soziale Betreuung der Personen, die die Prostitution
 ausüben, sowie der Institutionen, die sie konzipieren, durchführen und
 evaluieren.
 2 Wenn nötig, kann sie die Mitarbeit folgender Stellen anfordern:
+
 a) Kantonsarztamt;
 b) Amt für Gesundheit;
 c) …
@@ -421,12 +411,10 @@ kommunaler Ebene tätig sind.
 
 Ausübung der Prostitution – V
 
-Art. 20
-
 940.21
 
+Art. 20
 b) Zusammensetzung
-
 Die Kommission wird von der Sicherheits- und Justizdirektorin oder vom
 Sicherheits- und Justizdirektor geleitet. Ihr gehören ausserdem folgende
 vom Staatsrat ernannte Mitglieder an:
@@ -450,9 +438,7 @@ wenn die Geschäfte es erfordern, mindestens jedoch einmal jährlich. Im
 Übrigen gelten die Bestimmungen des Reglements über die Organisation
 und die Arbeitsweise der Kommissionen des Staates (KomR).
 Art. 22
-
 d) Entschädigungen
-
 Die Kommissionsmitglieder werden nach den Bestimmungen der
 Verordnung über die Entschädigung der Mitglieder der Kommissionen des
 Staates entschädigt.
@@ -476,19 +462,15 @@ wird wie folgt geändert:
 
 Ausübung der Prostitution – V
 
-Art. 25
-
 940.21
 
+Art. 25
 b) Ausübung des Handels
-
 Das Reglement vom 14. September 1998 über die Ausübung des Handels
 (HAR) (SGF 940.11) wird wie folgt geändert:
 …
 Art. 26
-
 c) Öffentliche Gaststätten
-
 Das Ausführungsreglement vom 16. November 1992 zum Gesetz über die
 öffentlichen Gaststätten und den Tanz (ARGTG) (SGF 952.11) wird wie
 folgt geändert:
