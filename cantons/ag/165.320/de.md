@@ -1,25 +1,25 @@
 ---
 jurisdiction: "AG"
 number: "165.320"
-title: "Dekret über die vorzeitige Pensionierung"
+title: "Dekret über die vorzeitige Pensionierung und die Entschädigungen bei Nichtwiederwahl"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.320/versions/899/show_as_json"
+version: "2012-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.320/versions/3600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1519"
 format: "lexwork"
 ---
 
 165.320
 
-Dekret<br>über die vorzeitige Pensionierung
+Dekret<br>über die vorzeitige Pensionierung und die Entschädigungen bei Nichtwiederwahl \*
 
-(DvP)
+(DvPEN)
 
-Vom 01.06.2010 (Stand 01.01.2011)
+Vom 01.06.2010 (Stand 01.09.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 13 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1] sowie § 14 des Gesetzes über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^2],
+gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, die §§ 13 und 35a des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1], § 14 des Gesetzes über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^2] sowie § 19 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^3], \*
 
 beschliesst:
 
@@ -27,9 +27,13 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Dieses Dekret regelt Voraussetzungen, Leistungen, Zuständigkeiten und Finanzierung der vorzeitigen Pensionierung.
+<sup>1</sup> Dieses Dekret regelt Voraussetzungen, Leistungen, Zuständigkeiten und Finanzierung der vorzeitigen Pensionierung und der Entschädigungen bei Nichtwiederwahl. \*
 
 <sup>2</sup> Es ist anwendbar auf Mitarbeitende gemäss § 3 Abs. 1 und 2 PersG sowie Lehrpersonen gemäss § 1 GAL.
+
+<sup>3</sup> Für die hauptamtlichen Mitglieder der Gerichte sowie die Personalgruppen gemäss § 22 Abs. 1 lit. e des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^4] gilt dieses Dekret sinngemäss. \*
+
+# 1<sup>bis</sup>. Vorzeitige Pensionierung \*
 
 ###### § 2 Arten
 
@@ -52,9 +56,9 @@ beschliesst:
 
 <sup>3</sup> Die vorzeitige Pensionierung durch den Arbeitgeber erfolgt unter Beachtung der Kündigungsfrist, nachdem die zuständige Behörde gemäss den §§ 6 und 7 der vorzeitigen Pensionierung zugestimmt hat.
 
-<sup>4</sup> Eine vorzeitige Pensionierung durch den Arbeitgeber ist bei Beamtinnen und Beamten gemäss § 3 Abs. 2 PersG ausgeschlossen.
+<sup>4</sup> Eine vorzeitige Pensionierung durch den Arbeitgeber ist bei Beamtinnen und Beamten gemäss § 3 Abs. 2 PersG sowie bei vom Volk, dem Grossen Rat oder dem Regierungsrat gewählten Mitgliedern der Gerichte ausgeschlossen. \*
 
-# 2. Zuständigkeiten, Leistungen und Finanzierung
+# 2. … \*
 
 ###### § 5 Stellungnahme
 
@@ -68,11 +72,11 @@ beschliesst:
 
 <sup>3</sup> Bei Lehrpersonen an Kindergärten sowie an Volksschulen entscheidet der Regierungsrat auf Antrag des Departements Bildung, Kultur und Sport über die vorzeitige Pensionierung durch den Arbeitgeber oder über die finanzielle Beteiligung bei vorzeitiger Pensionierung im gegenseitigen Einvernehmen.
 
-###### § 7 b) Mitarbeitende der Justizbehörden
+###### § 7 b) Mitglieder und Mitarbeitende der Gerichte und des Generalsekretariats Justiz \*
 
-<sup>1</sup> Bei Angestellten der Justizbehörden entscheidet die Verwaltungskommission des Obergerichts auf Antrag der Anstellungsbehörde über die vorzeitige Pensionierung durch den Arbeitgeber oder über die finanzielle Beteiligung bei vorzeitiger Pensionierung im gegenseitigen Einvernehmen.
+<sup>1</sup> Bei Angestellten der Gerichte und des Generalsekretariats Justiz entscheidet die Justizleitung auf Antrag der Anstellungsbehörde über die vorzeitige Pensionierung durch den Arbeitgeber oder über die finanzielle Beteiligung bei vorzeitiger Pensionierung im gegenseitigen Einvernehmen. \*
 
-<sup>2</sup> Bei vom Volk gewählten Mitarbeitenden der Justizbehörden entscheidet die Verwaltungskommission des Obergerichts auf Antrag der Inspektionskommission des Obergerichts über die finanzielle Beteiligung bei vorzeitiger Pensionierung im gegenseitigen Einvernehmen.
+<sup>2</sup> Bei vom Volk, dem Grossen Rat oder dem Regierungsrat gewählten Mitgliedern der Gerichte entscheidet auf Antrag der Justizleitung das Gremium gemäss § 12c über die finanzielle Beteiligung bei vorzeitiger Pensionierung im gegenseitigen Einvernehmen. \*
 
 ###### § 8 Leistungen a) Ausgleich der Kürzung
 
@@ -104,7 +108,7 @@ beschliesst:
 
 <sup>2</sup> Die Ausfinanzierung des Ausgleichs der Kürzung der ordentlichen APK-Altersrente und die Überbrückungsrente werden der APK durch den Kanton vergütet.
 
-<sup>3</sup> Die Kostenverteilung zwischen Kanton und Gemeinden bei Lehrpersonen an Kindergärten sowie an Volksschulen richtet sich nach dem Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005[^3].
+<sup>3</sup> Die Kostenverteilung zwischen Kanton und Gemeinden bei Lehrpersonen an Kindergärten sowie an Volksschulen richtet sich nach dem Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005[^5].
 
 ###### § 12 Neue Erwerbstätigkeit
 
@@ -112,11 +116,31 @@ beschliesst:
 
 <sup>2</sup> Wird mit dem neuen Jahreseinkommen und den ausgerichteten Leistungen der vor dem Ruhestand erzielte Bruttolohn überschritten, ist die vom Kanton gemäss diesem Dekret finanzierte AHV-Überbrückungsrente durch die APK entsprechend zu kürzen.
 
+# 2<sup>bis</sup>. Entschädigungen bei Nichtwiederwahl \*
+
+###### § 12a \* Lohnfortzahlung
+
+<sup>1</sup> Wer trotz Kandidatur vom Volk oder vom Grossen Rat in ein Hauptamt nicht wiedergewählt wird, erhält den Lohn noch während sechs Monaten, wenn das Amtsende vor Ablauf dieser Frist liegt. Die Frist beginnt mit dem ersten Tag des Monats nach Bekanntgabe des Wahlergebnisses.
+
+<sup>2</sup> Mit der Pensionierung oder der Erzielung eines anderweitigen Erwerbseinkommens entfällt der Anspruch auf eine weitere Lohnfortzahlung beziehungsweise reduziert er sich anteilmässig um das erzielte anderweitige Erwerbseinkommen.
+
+###### § 12b \* Zusätzliche Entschädigung
+
+<sup>1</sup> Wer trotz Kandidatur vom Volk oder vom Grossen Rat in ein Hauptamt nicht wiedergewählt wird, kann unter Berücksichtigung insbesondere des Lebensalters, des Dienstalters und der Umstände der Nichtwiederwahl zusätzlich im Umfang von höchstens einem Jahreslohn entschädigt werden.
+
+<sup>2</sup> Wer trotz Kandidatur vom Volk oder vom Grossen Rat in ein Hauptamt nicht wiedergewählt wird, kann im gegenseitigen Einvernehmen unter den Voraussetzungen dieses Dekrets vorzeitig pensioniert werden. Eine zusätzliche Entschädigung gemäss Absatz 1 ist dadurch ausgeschlossen.
+
+###### § 12c \* Zuständigkeit
+
+<sup>1</sup> Über die zusätzliche Entschädigung oder die vorzeitige Pensionierung im gegenseitigen Einvernehmen bei einer Nichtwiederwahl entscheiden unter dem Vorsitz der Präsidentin beziehungsweise des Präsidenten der grossrätlichen Kommission Aufgabenplanung und Finanzen KAPF die Präsidentin beziehungsweise der Präsident der grossrätlichen Kommission für Justiz JUS, die Obergerichtspräsidentin beziehungsweise der Obergerichtspräsident und die Vorsteherinnen beziehungsweise Vorsteher der Departemente Finanzen und Ressourcen sowie Volkswirtschaft und Inneres.
+
+<sup>2</sup> Das Gesuch für eine zusätzliche Entschädigung oder eine vorzeitige Pensionierung ist durch die betroffene Person beim zuständigen Departement beziehungsweise bei der Justizleitung einzureichen. Diese leiten das Gesuch mit einer Entscheidempfehlung an das Entscheidgremium gemäss Absatz 1 weiter.
+
 # 3. Übergangs- und Schlussbestimmungen
 
 ###### § 13 Übergangsrecht
 
-<sup>1</sup> Die aufgrund des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^4] zugesicherten Leistungen werden nach Massgabe der darin enthaltenen Bestimmungen weiter ausgerichtet.
+<sup>1</sup> Die aufgrund des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^6] zugesicherten Leistungen werden nach Massgabe der darin enthaltenen Bestimmungen weiter ausgerichtet.
 
 ###### § 14 Publikation und Inkrafttreten
 
@@ -141,14 +165,44 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 01.06.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-10 |
+| 05.06.2012 | 01.09.2012 | Erlasstitel | geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | Ingress | geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 1 Abs. 1 | geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 1 Abs. 3 | eingefügt | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | Titel 1<sup>bis</sup>. | eingefügt | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 4 Abs. 4 | geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | Titel 2. | aufgehoben | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 7 | Titel geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 7 Abs. 1 | geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 7 Abs. 2 | geändert | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | Titel 2<sup>bis</sup>. | eingefügt | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 12a | eingefügt | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 12b | eingefügt | 2012/5-05 |
+| 05.06.2012 | 01.09.2012 | § 12c | eingefügt | 2012/5-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.06.2010 | 01.01.2011 | Erstfassung | 2010/5-10 |
+| Erlasstitel | 05.06.2012 | 01.09.2012 | geändert | 2012/5-05 |
+| Ingress | 05.06.2012 | 01.09.2012 | geändert | 2012/5-05 |
+| § 1 Abs. 1 | 05.06.2012 | 01.09.2012 | geändert | 2012/5-05 |
+| § 1 Abs. 3 | 05.06.2012 | 01.09.2012 | eingefügt | 2012/5-05 |
+| Titel 1<sup>bis</sup>. | 05.06.2012 | 01.09.2012 | eingefügt | 2012/5-05 |
+| § 4 Abs. 4 | 05.06.2012 | 01.09.2012 | geändert | 2012/5-05 |
+| Titel 2. | 05.06.2012 | 01.09.2012 | aufgehoben | 2012/5-05 |
+| § 7 | 05.06.2012 | 01.09.2012 | Titel geändert | 2012/5-05 |
+| § 7 Abs. 1 | 05.06.2012 | 01.09.2012 | geändert | 2012/5-05 |
+| § 7 Abs. 2 | 05.06.2012 | 01.09.2012 | geändert | 2012/5-05 |
+| Titel 2<sup>bis</sup>. | 05.06.2012 | 01.09.2012 | eingefügt | 2012/5-05 |
+| § 12a | 05.06.2012 | 01.09.2012 | eingefügt | 2012/5-05 |
+| § 12b | 05.06.2012 | 01.09.2012 | eingefügt | 2012/5-05 |
+| § 12c | 05.06.2012 | 01.09.2012 | eingefügt | 2012/5-05 |
 
 [^1]: SAR 165.100
 [^2]: SAR 411.200
-[^3]: SAR 411.250
-[^4]: SAR 165.310, aufgehoben AGS 2004 S. 354
+[^3]: SAR 155.200
+[^4]: SAR 165.130
+[^5]: SAR 411.250
+[^6]: SAR 165.310, aufgehoben AGS 2004 S. 354
