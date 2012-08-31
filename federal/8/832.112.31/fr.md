@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20120701-fr-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20120901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ obligatoire des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er juillet 2012)
+du 29 septembre 1995 (Etat le 1er septembre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75, 77, al. 4 et
@@ -8284,9 +8284,8 @@ Liste des analyses
 102
 
 Non publiée dans le RO (art. 28) (voir RO 2009 1669 3173 6083, 2010 2755 5837,
-2011 2669 6487 et RO 2012 3553). L’annexe et ses mod. peuvent être consultées sur le
-site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurance-maladie
-> Tarifs et prix.
+2011 2669 6487 et RO 2012 3553 4347). L’annexe et ses mod. peuvent être consultées
+sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurancemaladie > Tarifs et prix.
 
 Prestations de l’assurance des soins
 
