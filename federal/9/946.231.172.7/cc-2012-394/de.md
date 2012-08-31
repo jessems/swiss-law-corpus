@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120815-de-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 15. August 2012)
+vom 8. Juni 2012 (Stand am 1. September 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -1361,8 +1361,9 @@ Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
-Bereinigt gemäss Ziff. I Abs. 1 der V des EVD vom 16. Juli (AS 2012 4061) und Ziff. I
-der V des EVD vom 13. Aug. 2012, in Kraft seit 15. Aug. 2012 (AS 2012 4375).
+Bereinigt gemäss Ziff. I Abs. 1 der V des EVD vom 16. Juli (AS 2012 4061), Ziff. I der
+V des EVD vom 13. Aug. 2012 (AS 2012 4375) und vom 30. Aug. 2012, in Kraft seit
+1. Sept. 2012 (AS 2012 4615).
 
 25
 
@@ -3825,6 +3826,12 @@ Al-Mohafazeh Square,
 P.O. Box 417,
 Damascus, Syria
 Tel: +963112240774
+Eingetragen in Luxemburg
+unter der Nummer
+B77616; Anschrift des
+ehemaligen Sitzes:
+17, rue Beaumont,
+L-1219 Luxembourg
 
 Drex Technologies ist vollständig
 im Besitz von Rami Makhlouf, der
@@ -3842,9 +3849,18 @@ Staatliches Unternehmen. Unterstützt das syrische Regime finanziell.
 
 52. Syrian Arab Airlines (alias SAA,
 alias Syrian Air)
+53. Drex Technologies
+Holding S.A.
 
 Vom Regime kontrolliertes öffentliches Unternehmen. Unterstützt
 das syrische Regime finanziell.
+Wirtschaftlicher Eigentümer der
+Drex Technologies Holding S.A.
+ist Rami Makhlouf, der wegen
+finanzieller Unterstützung des
+syrischen Regimes in die
+Sanktionsliste aufgenommen
+wurde.
 
 51
 
