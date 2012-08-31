@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/53056/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/53057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-er
-1 janvier 2012
+1er septembre 2012
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -77,9 +76,7 @@ a) la protection de la liberté des personnes;
 b) le maintien de la sécurité et de l’ordre publics;
 c) l’instruction et la formation, scolaire et professionnelle, ainsi que la
 formation des adultes;
-o
-
-FO 2000 N 67
+FO 2000 No 67
 
 1
 
@@ -528,8 +525,7 @@ b) les Suissesses et les Suisses de l’étranger qui sont inscrits dans le regi
 6
 
 Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier
-er
-2012 (FO 2011 N° 27) avec effet rétroactif au 1 janvier 2012
+2012 (FO 2011 N° 27) avec effet rétroactif au 1er janvier 2012
 
 101
 c) les étrangères et les étrangers ainsi que les apatrides qui sont au bénéfice
@@ -782,10 +778,10 @@ Art. 53 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement.
 Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil
 nouvellement élu est constitué.
 
-Indépendance des
+Indépendance des Art. 54
 membres
 
-Art. 54 Les membres du Grand Conseil délibèrent et votent sans instructions.
+Les membres du Grand Conseil délibèrent et votent sans instructions.
 
 B. Compétences
 Législation
@@ -817,6 +813,13 @@ Conseil les lois et décrets qui entraînent de nouvelles dépenses importantes
 pour le canton, une diminution ou une augmentation importante de ses
 recettes fiscales. La loi définit les notions de dépense nouvelle importante, de
 diminution et d'augmentation importantes des recettes fiscales.
+3bis
+
+Doivent de même être votés à la majorité de trois cinquièmes des membres
+du Grand Conseil les lois et décrets qui entraînent des économies importantes
+pour le canton, lorsqu'ils sont adoptés en vue de respecter les dispositions
+prévues par la loi en matière de limite de l'endettement. La loi définit la notion
+d'économies importantes.
 4
 
 La même majorité est requise pour l'adoption de tout budget annuel
@@ -827,19 +830,35 @@ Planification
 Art. 58 Le Grand Conseil exerce les compétences de planification que la loi
 lui attribue.
 
-Haute surveillance
+Haute surveillance Art. 596)
 
-Art. 596) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
+1
+
+Le Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 2
 
 Il exerce également la haute surveillance sur la gestion des autorités
 judiciaires.
 Elections
+5)
 
+6)
+
+10
+
+er
+
+Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
+2005 N° 34) et contre-projet du D accepté en votation populaire le 17 juin 2012 (FO 2012 N°
+er
+15) avec effet au 1 septembre 2012
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+101
 Art. 60 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les
 exceptions prévues par la loi.
-
 Autres
 compétences
 
@@ -850,21 +869,6 @@ Art. 61
 Le Grand Conseil:
 
 a) exerce les droits de participation que le droit fédéral confère aux cantons;
-
-5)
-
-6)
-
-10
-
-er
-
-Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
-2005 N° 34)
-Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-101
 b) donne l’avis du canton prévu par la législation fédérale au sujet de
 l’implantation d’une installation atomique;
 c) donne, s’il le veut, son avis lors d’autres consultations fédérales;
@@ -920,6 +924,10 @@ délibérations
 
 Art. 65 Les délibérations du Grand Conseil sont publiques. La loi règle les
 exceptions.
+
+11
+
+101
 CHAPITRE 3
 
 Le Conseil d’Etat
@@ -930,10 +938,6 @@ d’élection
 
 Art. 66 1Le pouvoir gouvernemental et exécutif est attribué à un Conseil
 d’Etat de cinq membres.
-
-11
-
-101
 2
 
 Le Conseil d’Etat est élu par le peuple selon le système du scrutin majoritaire
@@ -1005,16 +1009,16 @@ a) prépare, en règle générale, les délibérations du Grand Conseil;
 b) représente le canton dans ses relations avec l’extérieur;
 c) répond aux consultations fédérales, en tenant compte de l’avis du Grand
 Conseil si celui-ci en a donné un;
+
+12
+
+101
 d) conclut les concordats avec les Eglises et les autres communautés
 religieuses reconnues, sous réserve de l’approbation du Grand Conseil;
 e) statue sur les demandes de naturalisation;
 f) veille à la sécurité et à l’ordre publics et, lorsque ceux-ci sont sérieusement
 et directement menacés ou troublés, prend, même en l’absence de loi, les
 mesures qu’il faut pour les rétablir;
-
-12
-
-101
 g) exerce les autres compétences que lui attribuent les lois.
 Pouvoirs
 exceptionnels en
@@ -1097,6 +1101,9 @@ l’objet d’un débat.
 Motion et
 recommandation
 
+13
+
+101
 Art. 81 1Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de
 lui adresser un rapport ou un projet.
 2
@@ -1105,10 +1112,6 @@ Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à
 prendre une mesure qui relève de la compétence législative de celui-ci. La
 proposition de recommandation doit être signée par vingt membres du Grand
 Conseil.
-
-13
-
-101
 Participation du
 Conseil d’Etat aux
 séances du Grand
@@ -1185,6 +1188,15 @@ territoire
 
 Art. 88 La loi fixe le nombre des districts et les énumère. Elle en définit le
 territoire en désignant les communes qui les composent.
+
+7)
+
+14
+
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+101
 CHAPITRE 2
 
 Communes
@@ -1200,15 +1212,6 @@ Elles administrent leurs biens et gèrent les services publics locaux.
 
 Elles assument de surcroît les tâches que la législation cantonale et la
 législation fédérale leur confient.
-
-7)
-
-14
-
-Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-101
 Nombre et
 territoire
 
@@ -1309,6 +1312,9 @@ l’Etat.
 
 L’activité des autorités communales est soumise à la surveillance de
 
+15
+
+101
 2
 
 La surveillance de l’Etat a pour objet de contrôler que l’activité des autorités
@@ -1319,10 +1325,6 @@ communaux.
 
 L’Etat peut se substituer aux autorités communales qui, après y avoir été
 dûment invitées, ne prendraient pas les mesures que la législation leur impose.
-
-15
-
-101
 TITRE VI
 
 Etat, Eglises reconnues et autres communautés religieuses
@@ -1389,19 +1391,18 @@ décidera:
 a) si elle doit avoir lieu;
 b) dans l’affirmative, si elle sera élaborée par une Assemblée constituante ou
 par le Grand Conseil.
+16
+
+101
 3
 
 Si la révision doit être élaborée par une Assemblée constituante, celle-ci est
 composée conformément à l'article 52.
 Révision partielle
 
-16
-
 Art. 102 1La révision partielle peut être proposée par le Grand Conseil ou
 demandée par 6000 électrices ou électeurs agissant par la voie de l’initiative
 populaire.
-
-101
 2
 
 L’initiative populaire s’adresse au Grand Conseil. Elle revêt la forme d’un
@@ -1439,7 +1440,7 @@ Abrogations
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
 18588);
-b) le décret concernant les couleurs cantonales, du 11 avril 18489);
+b) le décret concernant les couleurs cantonales, du 11 avril 1848 9);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
 radiations, du 29 janvier 197910).
@@ -1466,13 +1467,6 @@ Art. 107
 
 La présente Constitution est soumise au vote du peuple.
 
-2
-
-Le Grand Conseil fixe la date de son entrée en vigueur.
-
-Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
-23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre
-2001.
 8)
 
 RLN I 6
@@ -1484,6 +1478,13 @@ RLN VII 224
 17
 
 101
+2
+
+Le Grand Conseil fixe la date de son entrée en vigueur.
+
+Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
+23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre
+2001.
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
@@ -1497,8 +1498,7 @@ prochaine élection au Conseil national suisse.
 18
 
 Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril
-er
-2011 (FO 2010 N° 5) avec effet au 1 mai 2011
+2011 (FO 2010 N° 5) avec effet au 1er mai 2011
 
 101
 TABLE DES MATIERES
@@ -1542,7 +1542,7 @@ de la correspondance et des télécommunications .......................
 11
 Droit au mariage, autres formes de vie en commun ...................
 12
-Droit à des conditions minimales d'existence .............................
+Droit à des conditions minimales d'existence ..............................
 13
 Droits de l'enfant ........................................................................
 14
@@ -1592,7 +1592,7 @@ Buts et mandats sociaux
 Formation, travail, logement, protection sociale,
 famille .........................................................................................
 34
-Salaire minimum .........................................................................
+Salaire minimum..........................................................................
 34a
 Réalisation de l'égalité entre les femmes et les hommes ............
 35
@@ -1649,7 +1649,7 @@ Le Grand Conseil
 A. Composition
 Nombre de membres et mode d’élection ....................................
 52
-Durée de la législature ...............................................................
+Durée de la législature ................................................................
 53
 Indépendance des membres ......................................................
 54
@@ -1734,7 +1734,7 @@ Conseil et de ses commissions ..................................................
 CHAPITRE 5
 
 Les autorités judiciaires
-Organisation judiciaire et tribunaux ............................................
+Organisation judiciaire et tribunaux .............................................
 83
 Magistrats de l’ordre judiciaire ....................................................
 84
@@ -1750,7 +1750,7 @@ Districts et communes
 CHAPITRE 1
 
 Districts
-Fonctions ...................................................................................
+Fonctions ....................................................................................
 87
 Nombre et territoire ....................................................................
 88
