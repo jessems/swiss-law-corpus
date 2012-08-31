@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.100"
 title: "Gesetz über die Grundzüge des Personalrechts"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/840/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/234"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Grundzüge des Personalrechts (Personalgesetz,
 PersG)
-Vom 16. Mai 2000 (Stand 1. Januar 2012)
+Vom 16. Mai 2000 (Stand 1. September 2012)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -477,6 +477,10 @@ fristlos bei Vorliegen eines wichtigen Grundes gemäss Schweizerischem Obligatio
 9
 
 165.100
+§ 35a * Entschädigung bei Nichtwiederwahl
+1
+Die Entschädigung bei Nichtwiederwahl von Beamtinnen und Beamten regelt der
+grosse Rat durch Dekret.
 § 36
 Disziplinarmassnahmen
 1
@@ -525,7 +529,6 @@ Verfahren. *
 SR 151.1
 
 165.100
-
 § 39
 Gerichtliche Klage
 1
@@ -570,19 +573,19 @@ Information und Mitsprache
 1
 Vor dem Erlass und vor der Änderung von Bestimmungen des Personal- und
 Lohnrechts ist dem Personal die Möglichkeit einer Stellungnahme zu geben.
+2
+Die Vorgesetzten informieren das Personal nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für seine Tätigkeit oder seine Stellung von Bedeutung sind.
 
 1)
 
 Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2008 (SAR 271.200)
+vom 4. Dezember 2008, SAR 271.200
 
 11
 
 165.100
-2
-
-Die Vorgesetzten informieren das Personal nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für seine Tätigkeit oder seine Stellung von Bedeutung sind.
 3
+
 Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
 Mitarbeiterinnen und Mitarbeiter in Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
 § 44
@@ -783,6 +786,7 @@ Beschluss
 24.03.2009
 03.05.2011
 03.05.2011
+06.12.2011
 
 16
 
@@ -803,6 +807,7 @@ Inkrafttreten
 01.03.2010
 01.01.2012
 01.01.2012
+01.09.2012
 
 Element
 § 37
@@ -821,6 +826,7 @@ Element
 § 39 Abs. 1, lit. c)
 § 32 Abs. 2
 § 51 Abs. 6
+§ 35a
 
 Änderung
 Titel geändert
@@ -838,6 +844,7 @@ geändert
 totalrevidiert
 aufgehoben
 geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -857,6 +864,7 @@ AGS 2008 S. 357
 AGS 2010 S. S. 17
 AGS 2011/6-5
 AGS 2011/6-5
+AGS 2012/5-2
 
 165.100
 
@@ -866,6 +874,7 @@ Element
 § 12 Abs. 2
 § 14 Abs. 4
 § 32 Abs. 2
+§ 35a
 § 37
 § 37 Abs. 1
 § 37 Abs. 2
@@ -884,6 +893,7 @@ Beschluss
 04.12.2007
 24.10.2006
 03.05.2011
+06.12.2011
 17.12.2002
 04.12.2007
 04.12.2007
@@ -902,6 +912,7 @@ Inkrafttreten
 01.01.2009
 01.07.2008
 01.01.2012
+01.09.2012
 01.01.2005
 01.01.2009
 01.01.2009
@@ -920,6 +931,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -938,6 +950,7 @@ AGS 2005 S. 210
 AGS 2008 S. 357
 AGS 2008 S. 67
 AGS 2011/6-5
+AGS 2012/5-2
 AGS 2004 S. 159
 AGS 2008 S. 357
 AGS 2008 S. 357
