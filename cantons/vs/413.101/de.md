@@ -1,313 +1,207 @@
 ---
 jurisdiction: "VS"
 number: "413.101"
-title: "Reglement über die Organisation der kantonalen Gymnasien"
+title: "Verordnung über die Direktionen der allgemeinen Mittelschulen"
 lang: "de"
-version: "1974-09-01"
-source: "https://www.lexfind.ch/tolv/93982/de"
+version: "2012-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.101/versions/1739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18669"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.101
--1-
 
-Reglement
-über die Organisation der kantonalen Gymnasien
-vom 9. Oktober 1974
+Verordnung<br>über die Direktionen der allgemeinen Mittelschulen
+
+vom 20.06.2012 (Stand 01.09.2012)
+
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 71, 73 und 88 des Gesetzes vom 4. Juli 1962 über das
-öffentliche Unterrichtswesen;
-eingesehen den Artikel 35 des Dekretes vom 7. Februar 1973 über die
-Besoldung des Lehrpersonals des Primar-, Orientierungs- und Mittelschulen;
-auf Antrag des Erziehungsdepartementes,
-beschliesst:
 
-1. Kapitel:
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
 
-Aufbau
+eingesehen das Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011;
 
-Art. 1
-Die kantonalen Gymnasien umfassen:
-1. die Führungsorgane:
-a) den Rektor;
-b) den Prorektor;
-c) den Rektoratsrat;
-d) die Abteilungsleiter;
-2. die Lehrerschaft:
-a) die allgemeine Professorenkonferenz;
-b) die Klassenlehrer;
-c) die Professoren;
-3. die Schüler.
+eingesehen das Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011;
 
-2. Kapitel:
+auf Antrag des Departements für Erziehung, Kultur und Sport,
 
-Der Rektor
+verordnet:
 
-Art. 2
-Der Rektor hat die Verantwortung und die allgemeine Leitung der gesamten
-Lehranstalt.
-In dieser Eigenschaft übt er seine Autorität aus über die Lehrer, die Schüler
-und das gesamte Personal.
-Er bewilligt und überwacht die Gründung und die Tätigkeit von
-Schülervereinen und Schülerorganisationen.
-Er kontrolliert die Teilnahme der Schüler an schulfremden Vereinen gemäss
-Artikel 33 des Reglements vom 26. August 1970 über die Mittelschulen.
-Er entscheidet über die verschiedenen Veröffentlichungen, die in der Anstalt
-zugelassen sind.
-Art. 3
-Die ureigenste Aufgabe des Rektors liegt in der Leitung des Lehrkörpers.
-Er teilt namentlich, gemäss den Weisungen des Erziehungsdepartementes,
-jedem Professor die Schulstunden zu und bestimmt die Klassenlehrer.
+# 1 Allgemeines
 
-413.101
--2Er interveniert in Fällen, wo die Autorität seine Mitarbeiter schwer missachtet
-wird.
-Er informiert den Lehrkörper über die hauptsächlichsten Beschlüsse des
-Departements und orientiert ihn über die Ereignisse des Schulbetriebes.
-Art. 4
-Der Rektor stellt die Verbindung zwischen dem Erziehungsdepartement, dem
-Lehrkörper und den Schülern sicher.
-Art. 5
-Er unterbreitet dem Erziehungsdepartement Vorschläge für:
-a) die Wahl und die Ernennung der Professoren;
-b) die Abänderung von Programmen, Stundenplänen und die Wahl der
-Lehrbücher.
-Art. 6
-Der Rektor ist verantwortlich für die Anwendung der Reglemente und übt die
-Sanktionen aus, die ihm aufgrund der geltenden Reglemente zustehen.
-Er besucht die Klassen seiner Schule und wacht darüber, dass der Unterricht
-regelmässig und pünktlich durchgeführt wird.
-Er sucht Stellvertreter für abwesende Lehrkräfte.
-Er berät aufmerksam mit Hilfe seiner Mitarbeiter die neuen Lehrkräfte.
-Art. 7
-Der Rektor achtet, mit Hilfe eines Verantwortlichen, auf die Entwicklung des
-religiösen und geistigen Lebens im Kollegium.
-Art. 8
-Der Rektor ist verantwortlich für die Verwaltung des Kollegiums. Zu diesem
-Zwecke organisiert und leitet er das Sekretariat.
-Art. 9
-Dem Rektor obliegen die Beziehungen zur Öffentlichkeit. Er gewährleistet
-persönlich oder durch seine Beauftragten die Vertretung bei offiziellen
-Anlässen.
-Art. 10
-Der Rektor beruft ein und leitet:
-- den Rektoratsrat, so oft er es für notwendig erachtet, aber mindestens
-einmal im Monat (vgl. Art. 25 hiernach);
-- die allgemeine Professorenkonferenz, so oft er es für notwendig hält,
-grundsätzlich einmal im Trimester unter Vorbehalt von Artikel 31 hiernach;
-- die vorbereitenden Arbeitstagungen vor Beginn des Schuljahres.
-Der Rektor nimmt nach Möglichkeit an den andern Versammlungen der
-Lehrerschaft teil (Konferenzen der Abteilungen, Fachgruppen, Parallelklassen
-usw.).
+###### Art. 1 Geltungsbereich
 
-413.101
--3Art. 11
-Im Rahmen seiner Aufgaben übernimmt der Rektor eine bestimmte Anzahl
-Unterrichtsstunden.
-Art. 12
-Der Rektor wird vom Staatsrat für jede Amtsperiode gewählt. Sein Mandat ist
-auf zwei Perioden begrenzt. Auf Vorschlag der kantonalen
-Mittelschulkommission kann dieses Mandat jedoch für Abschnitte von vier
-Jahren erneuert werden.
+<sup>1</sup> Die vorliegende Verordnung gilt für die Direktionen der allgemeinen Mittelschulen.
 
-3. Kapitel:
+###### Art. 2 Allgemeine Verantwortlichkeit
 
-Der Prorektor
+<sup>1</sup> Das Departement für Erziehung, Kultur und Sport (nachfolgend: das Departement) trägt die pädagogische und administrative Verantwortung für die allgemeinen Mittelschulen.
 
-Art. 13
-Der Prorektor ist der hauptsächlichste Mitarbeiter und der offizielle
-Stellvertreter des Rektors.
-Art. 14
-Der Prorektor organisiert die Aufsicht während des Studiums und der
-Rekreationen. Er übt, gemäss den Verordnungen jeder Schule, die allgemeine
-Kontrolle über die Absenzen aus.
-Er gewährt oder verweigert den Schülern allfällige Dispensen gemäss den
-geltenden Reglementen oder Beschlüssen.
-Art. 15
-Unter der Leitung des Rektors und mit Hilfe aller Professoren ist der Prorektor
-verantwortlich für die allgemeine Disziplin innerhalb und ausserhalb des
-Kollegiums.
-Er verfügt über die notwendigen Befugnisse, um im Rahmen der betreffenden
-Reglemente Sanktionen auszuüben.
-Art. 16
-Je nach den besonderen Verhältnissen an jeder Schule kann der Prorektor im
-Rahmen seiner allgemeinen Funktionen mit anderen Aufgaben betraut
-werden.
-Art. 17
-Der Prorektor kann im Rahmen seiner Funktionen die Dienste des
-Sekretariates in Anspruch nehmen.
-Art. 18
-Der Prorektor wird vom Staatsrat auf Antrag des Rektors ernannt. Sein
-Mandat ist auf zwei Perioden begrenzt. Auf Vorschlag des Rektors kann
-dieses Mandat jedoch für Abschnitte von vier Jahren erneuert werden.
-Art. 19
-Der Prorektor erhält eine Reduktion der Anzahl Unterrichtsstunden; sie wird
-vom Erziehungsdepartement nach den besonderen Verhältnissen an jeder
-Schule festgesetzt.
+<sup>2</sup> Es gewährleistet diese Aufgabe durch die Übertragung von Kompetenzen an die entsprechenden kantonalen Schuldirektionen.
 
-413.101
--4-
+###### Art. 3 Aufbau
 
-4. Kapitel:
+<sup>1</sup> Alle Bezeichnungen der in der vorliegenden Verordnung verwendeten Funktionen (Direktor, Vizedirektor, Stellvertreter) beziehen sich auf die üblich verwendeten Bezeichnungen in den verschiedenen kantonalen Schulen (Rektor, Prorektor, Schulleiter).
 
-Der Rektoratsrat
+<sup>2</sup> Jede kantonale Mittelschule verfügt über:
 
-Art. 20
-Der Rektoratsrat unterstützt den Rektor des Kollegiums in der Erfüllung
-seiner Aufgabe.
-Art. 21
-Der Rektoratsrat umfasst:
-a) den Rektor;
-b) den Prorektor;
-c) die Abteilungsleiter;
-d) andere Verantwortliche des Kollegiums, die der Rektor je nach Eigenart
-jeder Schule bezeichnet (Internenpräfekt usw.). Die vorherige
-Genehmigung durch das Erziehungsdepartement bleibt vorbehalten.
-Art. 22
-Der Rektoratsrat wird konsultiert und macht dem Rektor Vorschläge in allen
-wichtigen, das Leben des Kollegiums betreffenden Belangen (Verwaltung,
-Organisation, schulische und erzieherische Fragen, Reglemente, Baufragen
-usw.).
-Art. 23
-Der Rektoratsrat wird vom Rektor mindestens einmal im Monat oder auf
-Verlangen von zwei Mitgliedern zusammenberufen.
-Art. 24
-Der Rektoratsrat kann dem Erziehungsdepartement durch den Rektor
-Vorschläge unterbreiten.
+- a) einen Direktionsrat, welcher sich zusammensetzt aus:
+  -  Direktor,
+  -  Vizedirektor,
+  -  Stellvertreter;
+- b) die Professorenkonferenz, welche sich zusammensetzt aus:
+  -  Klassenlehrpersonen,
+  -  Verantwortliche von spezifischen Aufgaben,
+  -  Lehrpersonen.
 
-5. Kapitel:
+# 2 Die Führungsorgane
 
-Die Abteilungsleiter
+###### Art. 4 Der Direktor
 
-Art. 25
-Die Abteilungsleiter sind die Verantwortlichen gegenüber dem Rektor auf der
-Stufe einer Abteilung oder einer Gruppe bestimmter Klassen.
-Art. 26
-Die Aufgaben des Abteilungsleiters sind folgende:
-a) er vereinigt die Professoren, um mit ihnen Fragen des Unterrichts und der
-Erziehung zu besprechen;
-b) er koordiniert die Programme und Arbeiten in seiner Abteilung;
-c) er überwacht den Studiengang der Schüler (Aufnahme, Versetzungen,
-Promotionen und Orientierung);
-d) nach den besonderen Verhältnissen in jeder Schule können die
-Abteilungsleiter im Rahmen ihrer allgemeinen Funktionen mit andern
-Aufgaben betraut werden.
-Art. 27
-Der Abteilungsleiter kann im Rahmen seiner Funktionen die Dienste des
-Sekretariats in Anspruch nehmen.
+<sup>1</sup> Der Direktor wird auf Vorschlag des Departements vom Staatsrat angestellt.
 
-413.101
--5Art. 28
-Die Abteilungsleiter werden vom Vorsteher des Erziehungsdepartementes auf
-Vorschlag des Rektors ernannt. Ihr Mandat ist in der Regel auf zwei
-Amtsperioden begrenzt.
-Art. 29
-Die Abteilungsleiter erhalten eine Reduktion der Anzahl Unterrichtsstunden,
-die vom Departement je nach Anzahl Klassen fixiert wird.
+<sup>2</sup> Er muss über ein vom Departement für diese Stufe anerkanntes Unterrichtsdiplom verfügen. Der Direktor übt sein Amt in der Regel in Vollzeit aus. Im Rahmen seiner Funktion kann er eine Anzahl Unterrichtsstunden übernehmen.
 
-6. Kapitel:
+<sup>3</sup> Er überträgt Verantwortlichkeiten und spezifische Aufgaben an die Mitglieder des Direktionsrats und an Lehrpersonen.
 
-Die allgemeine Professorenkonferenz
+<sup>4</sup> Er ist verpflichtet, eine für diese Funktion spezifische Ausbildung zu machen, für welche das Departement die Bestimmungen festlegt.
 
-Art. 30
-Die allgemeine Professorenkonferenz umfasst alle Lehrkräfte der Schule.
-Art. 31
-Die Konferenz versammelt sich auf Einberufung des Rektors oder wenn es ein
-Fünftel des Lehrkörpers verlangt.
-Art. 32
-Die allgemeine Konferenz behandelt Fragen der Erziehung, des Unterrichts
-oder der Organisation. Sie ermöglicht allen, Vorschläge und Wünsche zum
-Wohle der Schule vorzubringen.
-Sie berät Probleme, die ihr vom Rektor und vom Rektoratsrat unterbreitet
-werden.
-Sie gibt dem Rektor Gelegenheit, seinen Lehrkörper über den allgemeinen
-Lauf der Schule und über geplante Neuerungen zu orientieren. Sie soll zum
-Gedankenaustausch benutzt werden, der die Zusammenarbeit und das Wohl
-der Schule fördert.
-Art. 33
-Die allgemeine Professorenkonferenz übt Sanktionen aus, die ihr zustehen.
-Art. 34
-Sie kann dem Erziehungsdepartement durch den Rektor Vorschläge
-unterbreiten.
-Art. 35
-Die Professorenkonferenz einer einzelnen Abteilung kann die gleichen
-Vollmachten haben wie die allgemeine Professorenkonferenz, wenn sie vom
-Rektor einberufen und geleitet wird und sich auf besondere Fälle dieser
-Abteilung bezieht.
+###### Art. 5 Auftrag und Kompetenzen des Direktors
 
-7. Kapitel:
+<sup>1</sup> Der Direktor trägt gegenüber dem Departement und den Schulpartnern die Gesamtverantwortung für die Schule und hat die entsprechenden Entscheidungskompetenzen. Er gewährleistet die Führung der Schule in Zusammenhang mit den personellen Ressourcen, der Pädagogik, der Verwaltung den Finanzen.
 
-Die Klassenlehrer
+<sup>2</sup> Der Auftrag des Direktors ist in einem Pflichtenheft festgehalten und umfasst:
 
-Art. 36
-Jede Klasse wird Hauptlehrer mit dem Titel Klassenlehrer anvertraut. Als
-Vermittler den Leitungsorganen und seinen Schülern ist er der erste
-Verantwortliche für die Erziehung, die Ordnung und die Disziplin seiner
+- a) pädagogische Leitung;
+- b) Leitung des Lehrpersonals und des administrativen Personals;
+- c) organisatorische und administrative Leitung;
+- d) finanzielle Leitung;
+- e) Kommunikation;
+- f) spezielle Mandate und Zusammenarbeit.
 
-413.101
--6Klasse.
-Durch seine persönlich Kontakte mit den Schülern und ihren Eltern begünstigt
-er den Erfolg ihrer Studien. Er arbeitet mit an ihrer Berufsorientierung. Er hält
-die Konferenzen ab mit den Lehrern seiner Klasse und koordiniert die
-Aufgaben und Lektionen. Er begleitet seine Klasse zu den Anlässen der
-Schule.
-Er füllt die Notenbüchlein seiner Schüler aus.
-Art. 37
-Nach den besonderen Verhältnissen in jeder Schule kann der Klassenlehrer im
-Rahmen seiner allgemeinen Funktionen mit andern Aufgaben betraut werden.
-Art. 38
-Die Klassenlehrer werden jedes Jahr durch den Rektor bestimmt.
-Art. 39
-Der Klassenlehrer übt die ihm zustehenden Sanktionen aus.
+###### Art. 6 Der Vizedirektor
 
-8. Kapitel:
+<sup>1</sup> Der Vizedirektor wird auf Vormeinung des Direktors vom Staatsrat ernannt.
 
-Die Professoren
+<sup>2</sup> Damit er diesen Auftrag erfüllen kann, erhält er eine Reduktion der Anzahl Unterrichtslektionen.
 
-Art. 40
-Die Professoren unterstehen den verschiedenen Reglementen des Staatsrates
-über ihre Anstellung, ihre Besoldung und ihr hauptsächlichsten Aufgaben.
-Art. 41
-Der Rektor kann ein internes Reglement ausarbeiten, das der Genehmigung
-durch das Departement unterliegt und bestimmte Anforderungen der
-Zusammenarbeit und des Wohles der Schule betrifft.
+<sup>3</sup> Er ist verpflichtet, eine für diese Funktion spezifische Ausbildung zu machen, für welche das Departement die Bestimmungen festlegt.
 
-9. Kapitel:
+###### Art. 7 Auftrag und Kompetenzen des Vizedirektors
 
-Die Schüler
+<sup>1</sup> Der Vizedirektor ist der wichtigste Mitarbeiter des Direktors und dessen offizieller Stellvertreter.
 
-Art. 42
-Die Schüler unterstehen den verschiedenen Reglementen des Staatsrates.
-Art. 43
-Der Rektor kann interne Reglemente erlassen, die die Sonderfälle des Schulund Gemeinschaftsleben einer jeden Lehranstalt betreffen.
-Art. 44
-Die Information der Schüler in allen Fragen über ihre Rechte und Pflichten
-und ihre ausserschulischen Tätigkeit bildet Gegenstand der besonderen
-Aufmerksamkeit des Rektors. Er sorgt dafür persönlich, durch seine
-Mitarbeiter oder durch Personen und Interessengruppen verschiedener Art (z.
-B. durch die Vereinigung ehemaliger Schüler).
-Art. 45
-Im Rahmen der Bestimmungen von Artikel 20 des Reglements vom
-26. August 1970 über die Mittelschulen können die Schüler ihre Vorschläge
+<sup>2</sup> Er übernimmt die ihm vom Direktor anvertrauten Führungsaufgaben.
 
-413.101
--7und Wünsche dem Klassenlehrer, dem Abteilungsleiter, dem Rektor oder
-durch den Rektor dem Departement unterbreiten.
-Art. 46
-Die ausserschulischen, mehreren Anstalten gemeinsamen Tätigkeiten müssen
-den Vorentscheid der entsprechenden Schulleitungen unterbreitet werden.
+###### Art. 8 Die Stellvertreter
 
-10. Kapitel: Schlussbestimmungen
-Art. 47
-Diese Organisation ist bestimmt für die kantonalen Gymnasien von Brig,
-Sitten und Saint-Maurice. Das Erziehungsdepartement kann sie in andern
-Schulen einführen.
-Art. 48
-Dieses Reglement tritt am 1. September 1974 in Kraft und ersetzt dasjenige
-vom 25. Juni 1970.
-So angenommen in der Sitzung des Staatsrates in Sitten am 9. Oktober 1974.
-Der Präsident des Staatsrates: A. Bender
-Der Staatskanzler: G. Moulin
+<sup>1</sup> Die Stellvertreter werden auf Vormeinung des Direktors vom Staatsrat ernannt.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Damit sie diesen Auftrag erfüllen können, erhalten sie eine Reduktion der Anzahl Unterrichtslektionen.
+
+###### Art. 9 Auftrag und Kompetenzen der Stellvertreter
+
+<sup>1</sup> Der Auftrag der Stellvertreter umfasst:
+
+- a) sie sind gegenüber dem Direktor verantwortlich für eine Abteilung, einen Studiengang, eine bestimmte Gruppe von Klassen oder für einen spezifischen administrativen Bereich;
+- b) sie übernehmen die ihnen vom Direktor übertragenen Führungsaufgaben.
+
+###### Art. 10 Der Direktionsrat
+
+<sup>1</sup> Direktionsrat gehören an:
+
+- a) der Direktor;
+- b) der Vizedirektor;
+- c) die Stellvertreter;
+- d) weitere Verantwortliche der Schule können vom Direktor eingeladen werden, je nach der Situation jeder Schule und/oder auf Antrag eines anerkannten Partners.
+
+<sup>2</sup> Die Zuteilung von Lektionen und der Aufgaben auf die Mitglieder des Direktionsrats liegt in der Kompetenz des Direktors.
+
+###### Art. 11 Auftrag und Kompetenzen des Direktionsrats
+
+<sup>1</sup> Der Direktionsrat ist das operative Führungsorgan der Schule.
+
+<sup>2</sup> Die Mitglieder des Direktionsrats sind für die in ihrem Pflichtenheft festgehaltenen Aufgaben verantwortlich.
+
+<sup>3</sup> Der Auftrag des Direktionsrats umfasst:
+
+- a) er behandelt sämtliche wichtigen Fragen im Zusammenhang mit der Schule;
+- b) er unterstützt den Direktor bei der Erfüllung seiner Aufgaben.
+
+<sup>4</sup> Der Direktionsrat wird vom Direktor einberufen.
+
+# 3 Das Lehrpersonal
+
+###### Art. 12 Die Professorenkonferenz
+
+<sup>1</sup> Die allgemeine Professorenkonferenz umfasst alle Lehrpersonen der Schule.
+
+<sup>2</sup> Der Direktor beruft diese ein.
+
+###### Art. 13 Auftrag und Kompetenzen der Professorenkonferenz
+
+<sup>1</sup> Die Professorenkonferenz behandelt Fragen der Erziehung, des Unterrichts und der Verwaltung.
+
+<sup>2</sup> Sie berät über Probleme, die ihnen vom Direktor und dem Direktionsrat unterbreitet werden.
+
+<sup>3</sup> Sie erlaubt dem Direktor eine Information seiner Lehrerschaft über den allgemeinen Lauf der Schule und über anstehende Veranstaltungen.
+
+<sup>4</sup> Sie ist eine Plattform zum Austausch, welche die Zusammenarbeit und das Wohl der Schule begünstigt.
+
+<sup>5</sup> Sie kann dem Direktor Vorschläge unterbreiten.
+
+###### Art. 14 Klassenrat
+
+<sup>1</sup> Der Klassenrat setzt sich aus dem Klassenlehrer und den in dieser Klasse unterrichtenden Lehrpersonen zusammen.
+
+<sup>2</sup> Im Klassenrat werden alle Fragen, welche die Klasse oder deren Schüler betreffen, erörtert und koordiniert.
+
+<sup>3</sup> Er berät über Fragen, welche ihm vom Direktor oder dem Direktionsrat unterbreitet werden.
+
+<sup>4</sup> Jede Lehrperson ist verpflichtet, an den Sitzungen des Klassenrats, welche durch den Klassenlehrer oder die Direktion einberufen werden, teilzunehmen.
+
+###### Art. 15 Fachschaften
+
+<sup>1</sup> Die Fachschaft setzt sich aus den Lehrpersonen zusammen, welche das gleiche Fach unterrichten.
+
+<sup>2</sup> Auf Anordnung des Direktors ist sie für die Koordination des Unterrichts eines Fachs innerhalb der Schule verantwortlich.
+
+<sup>3</sup> Sie berät über Fragen, welche ihr vom Direktor oder dem Direktionsrat unterbreitet werden.
+
+<sup>4</sup> Jede Lehrperson ist verpflichtet, an den Sitzungen der Fachschaft teilzunehmen.
+
+# 4 Ressourcenzuweisung
+
+###### Art. 16 Zuweisung der Ressourcen
+
+<sup>1</sup> Der Staatsrat ist zuständig, der Direktion die Ressourcen zuzuteilen, welche für den ordentlichen Betrieb der Schule benötigt werden. Diese können in Form eines Pools gewährt werden.
+
+<sup>2</sup> Die Ressourcen, für deren Bestimmung die Anzahl Schüler, die Abteilungen und die besondere Situation der Schule berücksichtigt werden, sind für die Erfüllung der folgenden Aufträge bestimmt:
+
+- a) die pädagogische Leitung;
+- b) die administrative Leitung;
+- c) die kantonalen Mandate im Dienst der Schule.
+
+<sup>3</sup> Es werden Ressourcen für spezifische Aufträge und besondere Projekte zugunsten der Schule gewährt.
+
+# 5 Schlussbestimmungen
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht.
+
+<sup>2</sup> Sie tritt am 1. September 2012 in Kraft und hebt das Reglement über die Organisation der kantonalen Gymnasien vom 9. Oktober 1974 auf.
+
+CSW BO/Abl. 27/2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.06.2012 | 01.09.2012 | Erlass | Erstfassung | BO/Abl. 27/2012 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.06.2012 | 01.09.2012 | Erstfassung | BO/Abl. 27/2012 |
