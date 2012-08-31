@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/114686/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/114700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -200,6 +200,31 @@ la création et la promotion de réseaux d’entreprises formatrices.
 
 2 Les compétences financières de la Direction de l’instruction publique sont réservées.
 
+Art. 11a [Introduit le 20. 6. 2012]
+Communication de données concernant les entreprises formatrices
+1 A des fins d'information sur les places d'apprentissage, l'Office de l'enseignement secondaire du 2e
+
+degré et de la formation professionnelle peut communiquer sur Internet les indications suivantes
+concernant les entreprises formatrices:
+a
+
+nom,
+
+b
+
+adresse postale,
+
+c
+
+numéro de téléphone et
+
+d
+
+adresse électronique.
+
+2 Si l'entreprise formatrice concernée ne souhaite pas que ces données soient communiquées, elle en
+
+informe par écrit l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle.
 Art. 12
 Droit de participation
 1 Les prestataires de la formation à la pratique professionnelle et de la formation scolaire octroient aux
@@ -214,6 +239,7 @@ Dispositions générales
 1 La Direction de l’instruction publique fixe le nombre de classes et de prestataires de formations
 
 transitoires dans la limite des moyens disponibles. Ce faisant, elle tient compte en particulier du nombre
+
 d’élèves ayant terminé l’école obligatoire, du nombre de jeunes de langue étrangère, du contexte
 économique et de l’offre globale de places de formation au cycle secondaire II.
 2. La Section des écoles professionnelles de l’Office de l’enseignement secondaire du 2e degré et de la
@@ -326,7 +352,6 @@ a conclu un contrat de préapprentissage ou un contrat de travail.
 4 Un préapprentissage ne peut pas être répété. Dans des cas justifiés, la direction d’école peut, d’entente
 
 avec l’inspection des écoles professionnelles compétente, autoriser des exceptions.
-
 Art. 18a [Introduit le 8. 4. 2009]
 2. Encadrement et surveillance
 Le conseiller en formation compétent ou la conseillère en formation compétente de la Section de la
@@ -415,7 +440,6 @@ l’entreprise ou si la réussite de la formation est remise en question;
 
 m statuer sur un changement de profil ou de profession en cas de désaccord entre les parties au
 contrat d’apprentissage et
-
 n
 
 statuer sur un encadrement individuel spécialisé dans la formation initiale de deux ans (art. 10,
@@ -464,6 +488,7 @@ correspondante sont remplies.
 2 Elle peut être assortie de conditions, en particulier si l’entreprise formatrice ne remplit pas encore toutes
 
 les exigences.
+
 3 Si l’ordonnance sur la formation prévoit que les responsables de la formation professionnelle doivent
 
 être titulaires d’un diplôme de formation professionnelle supérieure, l’autorisation de formation peut, pour
@@ -484,7 +509,6 @@ au sein d’une entreprise du domaine concerné.
 4 L’autorisation de formation peut être révoquée si des obligations légales sont enfreintes, si la formation
 
 est insuffisante et qu’ainsi les conditions liées à l’autorisation de formation ne sont pas respectées ou les
-
 conditions préalables ne sont plus remplies.
 Art. 27
 Durée de la formation, dépassement du nombre maximal autorisé de contrats d’apprentissage
@@ -498,15 +522,14 @@ par les dispositions de l’ordonnance sur la formation y afférente peut être 
 après que l’organisation du monde du travail compétente a été entendue.
 Art. 28
 Encadrement individuel spécialisé des personnes suivant la formation professionnelle initiale en deux ans
-1 Si la réussite de la formation professionnelle initiale en deux ans d’une personne est compromise, la
+1 Si la réussite de la formation professionnelle initiale en deux ans d'une personne est compromise, la
 
-Section de la formation en entreprise de l’Office de l’enseignement secondaire du 2e degré et de la
-formation professionnelle décide, sur proposition d’une partie au contrat d’apprentissage ou de l’école
-professionnelle et sur la base d’une évaluation effectuée par un service spécialisé, d’un encadrement par
-un ou une spécialiste durant une période limitée.
-2 L’encadrement par un ou une spécialiste présuppose l’accord de la personne en formation. Il prend en
+Section de la formation en entreprise de l'Office de l'enseignement secondaire du 2e degré et de la
+formation professionnelle décide, sur proposition d'une partie au contrat d'apprentissage [Teneur du 20. 6.
+2012], d'un encadrement par un ou une spécialiste durant une période limitée.
+2 L'encadrement par un ou une spécialiste présuppose l'accord de la personne en formation. Il prend en
 
-compte l’ensemble des aspects pertinents pour la formation de la personne en question.
+compte l'ensemble des aspects pertinents pour la formation de la personne en question.
 Art. 29
 Responsables de la formation professionnelle dans les entreprises formatrices
 1. Formations proposées
@@ -532,6 +555,7 @@ Cours interentreprises
 1 Si, dans une profession, les organisations du monde du travail ne peuvent pas fournir l’offre prescrite,
 
 l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle constitue une
+
 commission des cours. Celle-ci se compose de cinq à sept membres.
 2 La commission des cours organise et surveille les cours interentreprises et veille au financement de
 
@@ -545,7 +569,6 @@ Art. 32
 1 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle soutient les
 
 mesures permettant de coordonner dans le temps les cours interentreprises avec l’enseignement dans les
-
 écoles professionnelles, afin de ne pas entraver celui-ci.
 2 L’infrastructure de l’école professionnelle doit si possible être utilisée pour dispenser les cours
 
@@ -589,6 +612,7 @@ Informations données par les organisations du monde du travail
 Les organisations du monde du travail compétentes doivent avoir la possibilité de présenter leurs activités
 de façon apppropriée dans les écoles professionnelles.
 Art. 38
+
 Règlement de l’école
 1 La direction d’école édicte un règlement de l’école qui règle en particulier [Teneur du 28. 3. 2007]
 
@@ -631,6 +655,24 @@ l’édiction d’autres règlements. [Introduite le 28. 3. 2007]
 
 2 Il est approuvé par la Direction de l’instruction publique.
 
+Art. 38a [Introduit le 20. 6. 2012]
+Ecoles professionnelles privées subventionnées par le canton
+Les écoles professionnelles privées subventionnées par le canton peuvent, dans le règlement de l'école,
+s'écarter des dispositions de la présente ordonnance et des dispositions d'exécution de celle-ci en ce qui
+concerne
+a
+
+la structure organisationnelle,
+
+b
+
+la constitution d'organes consultatifs ou d'un conseil d'école,
+
+c
+
+l'attribution de tâches et de compétences aux organes, dans la mesure où aucune compétence
+décisionnelle n'est touchée.
+
 Art. 39
 Conseil et surveillance
 1 L’inspecteur des écoles professionnelles compétent ou l’inspectrice des écoles professionnelles
@@ -667,6 +709,7 @@ monde du travail et les communes-sièges disposent d’un droit de proposition.
 3 Il se constitue lui-même. Il désigne le président ou la présidente ainsi que le vice-président ou la vice-
 
 présidente.
+
 4 La direction d’école et une représentation appropriée du corps enseignant participent aux séances avec
 
 voix consultative. Le règlement de l’école peut prévoir la participation aux séances avec voix consultative
@@ -738,21 +781,24 @@ représentantes.
 
 conseille la Direction de l’économie publique et l’OAN pour toute question fondamentale concernant la
 formation en agriculture et en économie familiale rurale et la vulgarisation agricole.
-Art. 44 [Teneur du 28. 3. 2007]
-Conseil d’école des écoles non cantonales
-L’organe responsable d’écoles professionnelles non cantonales décide d’instituer des conseils d’école
-selon les critères visés à l’article 40, alinéas 1 et 2 et nomme leurs membres. Il fixe dans le règlement
-d’école les détails de l’organisation des conseils d’école et leurs tâches au sens de l’article 41.
+Art. 44
+... [Abrogé le 20. 6. 2012]
 Art. 45
 Direction d'école
-1 La direction d’école est l’organe dirigeant de l’école professionnelle. Elle assure la direction
+1 La direction d'école est l'organe dirigeant de l'école professionnelle. Elle assure la direction
 
-pédagogique, la direction du personnel ainsi que la gestion de l’école professionnelle. Elle a compétence
-pour toutes les affaires qui ne sont pas attribuées expressément à un autre organe.
-2 La responsabilité générale de l’école peut être partagée entre deux personnes au plus.
-3 La Direction de l’instruction publique définit les tâches et les compétences de la direction d’école par
+pédagogique, la direction du personnel ainsi que la gestion de l'école professionnelle. [Teneur du 20. 6.
+2012]
+2 La responsabilité générale de l'école peut être partagée entre deux personnes au plus.
+3 La direction d'école est compétente pour toutes les affaires qui lui sont attribuées en vertu de la LFOP
 
-voie d’ordonnance.
+ou de la présente ordonnance ou qui ne sont pas attribuées expressément à un autre organe. [Teneur du
+20. 6. 2012]
+4 La Direction de l'instruction publique définit au surplus les tâches et compétences de la direction d'école
+
+par voie d'ordonnance. Elle peut prévoir dans le règlement de l'école la possibilité de déléguer à la
+direction de section les tâches et compétences qu'elle attribue à la direction d'école ou qui sont attribuées
+à celle-ci conformément à la présente ordonnance. [Introduit le 20. 6. 2012]
 Art. 46 [Teneur du 28. 3. 2007]
 Administration d’école
 La direction de l’école définit les tâches spécifiques de l’administration d’école selon l’article 90 de
@@ -767,7 +813,6 @@ Conférence des écoles professionnelles du canton de Berne, CEPB
 1 Les directions des écoles professionnelles et des écoles supérieures ayant conclu une convention ou un
 
 contrat de prestations forment la Conférence des écoles professionnelles du canton de Berne (CEPB).
-
 Celle-ci défend les intérêts des écoles et constitue l’organe consultatif de l’Office de l’enseignement
 secondaire du 2e degré et de la formation professionnelle.
 2 La CEPB peut constituer des sous-conférences
@@ -821,17 +866,18 @@ décide sur demande ou d’office de l’attribution à un lieu scolaire extraor
 
 Art. 51
 2. Absences
-1 Les personnes en formation suivent l’enseignement selon la grille horaire. La direction d’école peut
+1 Les personnes en formation suivent l'enseignement selon la grille horaire. La direction d'école peut
 
-déclarer obligatoire la participation à des manifestations scolaires se déroulant en dehors de l’horaire. Les
+déclarer obligatoire la participation à des manifestations scolaires se déroulant en dehors de l'horaire. Les
 intérêts des entreprises formatrices doivent être pris en compte.
-2 Les absences prévisibles doivent faire l’objet d’une demande de congé présentée suffisamment tôt à la
+2 Les absences prévisibles doivent faire l'objet d'une demande de congé présentée suffisamment tôt à la
 
-direction d’école.
+direction d'école.
 3 Les absences non prévisibles doivent être justifiées par écrit au plus tard deux semaines après la
 
 reprise des cours.
 4 Les absences non excusées peuvent donner lieu à des mesures disciplinaires.
+5 Le nombre d'absences excusées et non excusées est indiqué dans le bulletin. [Introduit le 20. 6. 2012]
 
 Art. 52
 3. Dispenses
@@ -841,7 +887,6 @@ motifs.
 2 Elle peut, pour de justes motifs, dispenser définitivement ou temporairement des personnes en
 
 formation de certaines branches ou de tout l’enseignement, pour autant que la réussite de l’examen de fin
-
 de formation n’en soit pas compromise.
 Art. 53
 4. Résultats
@@ -876,6 +921,7 @@ rechercher pour elle une autre occupation adéquate.
 
 d’exclure la personne en formation de l’école ou proposer à l’autorité compétente de retirer l’approbation
 du contrat de préapprentissage ou du contrat d’apprentissage. [Teneur du 8. 4. 2009]
+
 5 Les parties doivent être entendues au préalable. Les éventuels recours n’ont pas d’effet suspensif, sauf
 
 si l’autorité d’instruction l’ordonne.
@@ -906,7 +952,6 @@ formation professionnelle autorise des personnes qui disposent d’un contrat d�
 un autre canton ou dont le domicile légal en matière de bourses est situé hors du canton de Berne à
 fréquenter une école cantonale si leur canton de domicile donne une garantie de participation aux frais ou
 que le financement prévu à l’alinéa 3 est assuré d’une autre manière par la personne en formation. Les
-
 dispositions divergentes prévues par les conventions intercantonales sont réservées.
 2 Les personnes en formation ayant conclu un contrat d’apprentissage bernois sont, indépendamment de
 
@@ -936,6 +981,7 @@ d’ordonnance.
 Art. 60
 Besoins
 Des formations à plein temps peuvent être nécessaires en particulier
+
 a
 
 en cas de pénurie de places d’apprentissages dans certaines professions et dans la mesure où
@@ -966,7 +1012,6 @@ interentreprises.
 obligatoire ou sur un examen permettant de vérifier que le candidat ou la candidate possède les
 connaissances scolaires requises.
 Art. 64
-
 2. Ecoles de métiers
 1 Les écoles de métiers dispensent en collaboration avec le monde du travail la formation à la pratique
 
@@ -1002,6 +1047,7 @@ temps ou à temps partiel (EMP 2).
 
 Art. 67
 Reconnaissance fédérale
+
 Les filières de maturité professionnelle requièrent une reconnaissance fédérale. Les demandes en ce
 sens sont remises à l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle.
 Art. 68
@@ -1013,6 +1059,13 @@ qualifications préalables requises.
 2 La Direction de l’instruction publique règle les détails concernant la procédure d’admission, la promotion,
 
 les dispenses et l’examen de maturité professionnelle par voie d’ordonnance.
+Art. 68a [Introduit le 20. 6. 2012]
+Lieu scolaire
+1 Le lieu scolaire pour suivre l'EMP 2 peut être choisi librement. L'alinéa 2 est réservé.
+2 La Section des écoles professionnelles de l'Office de l'enseignement secondaire du 2e degré et de la
+
+formation professionnelle peut, pour de justes motifs, affecter les personnes en formation à un autre lieu
+scolaire. L'article 50, alinéa 2, lettres a et b sont applicables par analogie.
 Art. 69
 Commission cantonale de maturité professionnelle (CCMP)
 1. Composition
@@ -1072,6 +1125,7 @@ Art. 71
 
 professionnelle, elle vérifie régulièrement le niveau d’exigence et la qualité des examens de maturité
 professionnelle et édicte des directives concernant les examens dans chacune des branches. Les
+
 membres de la CCMP ont accès à l’enseignement et aux examens.
 3 Elle est un organe consultatif de la Direction de l’instruction publique pour toutes les questions
 
@@ -1163,6 +1217,7 @@ Art. 75
 1 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut autoriser des
 
 institutions sociales ainsi que des institutions d’exécution des peines et mesures à dispenser
+
 l’enseignement des écoles professionnelles si
 a
 
@@ -1185,38 +1240,37 @@ fédérale de formation professionnelle et le certificat fédéral de capacité.
 
 Art. 77
 Procédure de qualification
-1. Organisation
-1 La Section de la formation en entreprise de l’Office de l’enseignement secondaire du 2e degré et de la
+1. Organisation et compétences [Teneur du 20. 6. 2012]
+1 La Section de la formation en entreprise de l'Office de l'enseignement secondaire du 2e degré et de la
 
-formation professionnelle est responsable de la procédure de qualification dans le cadre de la formation
-initiale. Elle
+formation professionnelle est responsable de toutes les procédures de qualification dans le cadre de la
+formation initiale. La Section de la formation en entreprise [Alinéa 1 selon teneur du 20. 6. 2012]
 a
 
-organise les examens;
+organise les procédures de qualification;
 
 b
 
-fixe les dates et lieux d’examen; [Teneur du 8. 4. 2009]
+statue sur l'admission à la procédure de qualification conformément à l'article 32 OFPr;
 
 c
 
-notifie les résultats d’examen assortis d’un bulletin de notes et de l’indication des voies de droit,
-au nom de la commission d’examen;
+statue sur d'éventuelles mesures telles qu'un allégement des examens;
 
 d
 
-statue sur d’éventuelles mesures telles qu’un allégement des examens et
+notifie les résultats de la procédure de qualification assortis de l'indication des voies de droit, au
+nom de la commission d'examen et
 
 e
 
-participe aux séances des commissions d’examen avec voix consultative par le biais d’un
-représentant ou d’une représentante.
+participe aux séances de la commission d'examen avec voix consultative par le biais d'un
+représentant ou d'une représentante.
 
-2 Les examens ne sont pas publics. Y ont accès les autorités de surveillance et d’examen. La commission
+2 Les examens ne sont pas publics. Y ont accès les autorités de surveillance et d'examen. La commission
 
-d’examen peut délivrer d’autres autorisations d’accès. [Teneur du 8. 4. 2009]
-
-3 Les examens sont organisés de manière centralisée ou à l’échelon régional.
+d'examen peut délivrer d'autres autorisations d'accès. [Teneur du 8. 4. 2009]
+3 ... [Abrogé le 20. 6. 2012]
 
 Art. 78
 2. Commissions cantonales d’examen [Teneur du 8. 4. 2009]
@@ -1263,6 +1317,7 @@ ordonnent des mesures conformément à l’article 83, alinéa 3. [Introduite le
 3 Elles se constituent elles-mêmes.
 
 Art. 79
+
 3. Commissions d’examen non cantonales
 1 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut confier
 
@@ -1280,8 +1335,8 @@ Art. 80
 4. Experts et expertes en chef
 1 Les experts et les expertes en chef sont responsables de la nomination, de la formation, de la formation
 
-continue, de l’emploi et de la surveillance des experts et des expertes d’examen. [Teneur du 8. 4. 2009]
-2 Ils règlent et coordonnent les contenus et les procédures d’examen.
+continue, de l'emploi et de la surveillance des experts et des expertes d'examen. [Teneur du 8. 4. 2009]
+2 Ils sont responsables du déroulement de la procédure de qualification. [Teneur du 20. 6. 2012]
 
 Art. 81
 5. Experts et expertes d’examen
@@ -1296,69 +1351,51 @@ degré et de la formation professionnelle peut dispenser des candidats et des ca
 dans certaines branches, s’ils peuvent prouver qu’ils disposent d’une formation préparatoire équivalente
 dans ces branches.
 Art. 83
-
-7. Absence à l’examen, irrégularités
-1 Les candidats et les candidates qui sont absents à l’examen sans juste motif se voient attribuer la note 1
+7. Absence à l'examen, irrégularités
+1 Les candidats et les candidates qui sont absents à l'examen sans juste motif se voient attribuer la note 1
 
 pour les branches ou les positions concernées.
-2 Les irrégularités commises par le candidat ou la candidate lors de l’examen, comme la perturbation du
+2 Les irrégularités dans le déroulement des examens ou les fraudes commises par un candidat ou une
 
-déroulement d’une épreuve ou l’utilisation de moyens non autorisés doivent être signalées à l’expert ou à
-l’experte en chef.
-3 Celui-ci ou celle-ci peut proposer les mesures suivantes à la commission d’examen:
+candidate, en particulier l'utilisation, la mise à disposition ou la transmission de moyens non autorisés,
+doivent être signalées sans délai à l'expert ou à l'experte en chef. [Teneur du 20. 6. 2012]
+3 Celui-ci ou celle-ci peut proposer à la commission d'examen de prendre contre les candidats et
 
+candidates fautifs les mesures suivantes: [Teneur du 20. 6. 2012]
 a
 
 la réduction de la note pour la position ou la sous-position concernée,
 
 b
 
-l’exclusion de l’examen, l’invalidation de l’examen ou sa répétition dans la branche concernée ou
+l'exclusion de l'examen, l'invalidation de l'examen ou sa répétition dans la branche concernée ou
 dans son ensemble,
 
 c
 
-le retrait du certificat fédéral de capacité ou de l’attestation par l’Office de l’enseignement
+le retrait du certificat fédéral de capacité ou de l'attestation par l'Office de l'enseignement
 secondaire du 2e degré et de la formation professionnelle en cas de constatation a posteriori
-d’irrégularités.
+d'irrégularités.
 
-4 Dans des cas de moindre gravité, l’expert ou l’experte d’examen peut donner un avertissement.
-5 La répétition de l’examen dans son ensemble a valeur de deuxième examen au sens de l’article 33
+4 Dans des cas de moindre gravité, l'expert ou l'experte d'examen peut donner un avertissement.
+5 La répétition de l'examen dans son ensemble a valeur de deuxième examen au sens de l'article 33
 
 OFPr.
 Art. 84
 8. Consultation
-1 Les enseignants et les enseignantes peuvent consulter les travaux d’examen et leur notation si la
+1 Les enseignants et les enseignantes peuvent consulter les travaux d'examen et leur notation si la
 
 personne concernée a suivi leurs cours dans la branche concernée.
-2 Les candidats et les candidates à l’examen doivent avoir accès à leurs travaux d’examen pendant le
+2 Les candidats et les candidates doivent avoir accès à leurs travaux d'examen, à l'évaluation de ceux-ci
 
-délai de recours. Ils ou elles peuvent en faire des copies contre émoluments.
-Art. 85
-9. Conservation des travaux et des procès-verbaux d’examen
-Les travaux d’examen sont conservés jusqu’à l’expiration du délai de recours ou jusqu’au règlement entré
-en force d’éventuels recours, mais au moins pendant une année. Si la conservation est impossible pour
-des raisons pratiques, un procès-verbal éloquent doit être établi, qui sera conservé pour une durée
-identique.
+ainsi qu'à leur dossier d'examen pendant le délai de recours. Ils peuvent en faire des copies contre
+émoluments. [Teneur du 20. 6. 2012]
+Art. 85 [Teneur du 20. 6. 2012]
+9. Conservation des dossiers de la procédure de qualification [Teneur du 20. 6. 2012]
+Les résultats de la procédure de qualification sont conservés jusqu'à l'expiration du délai de recours ou
+jusqu'à l'entrée en force de la décision s'il y a eu recours, mais au moins pendant une année.
 Art. 86
-Procédure de qualification en cas de formation acquise par des voies informelles
-1 En collaboration avec l’organisation du monde du travail concernée, la personne compétente de l’Office
-
-de l’enseignement secondaire du 2e degré et de la formation professionnelle statue sur la reconnaissance
-d’une formation acquise par des voies informelles et sur l’admission à la procédure de qualification.
-2 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle délivre un certificat
-
-pour la formation acquise par des voies informelles (validation) si
-a
-
-les compétences acquises en dehors des filières de formation habituelles à travers une
-expérience pratique, professionnelle ou non (autoévaluation) sont réunies et documentées;
-
-b
-
-ces compétences ont été examinées et reconnues institutionnellement (évaluation externe) par le
-service désigné (entreprise, institution de formation, association professionnelle).
-
+... [Abrogé le 20. 6. 2012]
 Art. 87
 Délégation
 La Direction de l’instruction publique règle par voie d’ordonnance les modalités de détail concernant
@@ -1367,7 +1404,6 @@ qualification en cas de formation acquise par des voies informelles. Elle défin
 de qualité pour la conduite de la procédure de reconnaissance et de validation.
 3. Formation professionnelle supérieure
 3.1 Dispositions générales
-
 Art. 88
 Encouragement
 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle encourage les
@@ -1448,13 +1484,17 @@ aux examens professionnels fédéraux supérieurs.
 
 institutions appropriées et revêtir la forme de formations à plein temps, en cours d’emploi ou modulaires.
 3.3 Filières de formation en école supérieure
-Art. 92
+Art. 92 [Teneur du 20. 6. 2012]
 Droit applicable
-Les dispositions générales des articles 37 à 42, 44 à 49 et 55 à 59 régissant les écoles professionnelles
-s’appliquent aussi aux écoles supérieures, pour autant que le règlement d’études n’en dispose pas
-autrement.
-Art. 93
+1 Les dispositions générales des articles 37 à 42, 45 à 49 et 54 à 59 régissant les écoles professionnelles
 
+s'appliquent aux écoles supérieures par analogie, pour autant que le règlement d'études n'en dispose pas
+autrement.
+2 Les écoles supérieures bénéficiant de subventions peuvent renoncer à édicter un règlement d'école,
+
+pour autant que les compétences décisionnelles soient réglées dans les règlements d'études
+correspondants.
+Art. 93
 Formation
 1 Les écoles supérieures proposent des filières de formation orientées vers la pratique, qui développent
 
@@ -1470,24 +1510,25 @@ Les filières de formation en école supérieure requièrent une reconnaissance 
 dans ce sens sont présentées à l’Office de l’enseignement secondaire du 2e degré et de la formation
 professionnelle et doivent contenir les indications prévues par la législation fédérale.
 Art. 95
-Règlement d’études, plan d’études et diplôme
-1 Le prestataire édicte un règlement d’études qui règle la procédure d’admission, les contenus
+Règlement d'études et diplôme [Teneur du 20. 6. 2012]
+1 Le prestataire édicte un règlement d'études qui règle notamment l'admission, la structure de la filière de
 
-d’enseignement, les dispositions relatives aux promotions et la procédure de qualification.
-2 La Direction de l’instruction publique approuve le règlement d’études.
-3 Quiconque passe avec succès l’examen ou une procédure de qualification équivalente obtient le
+formation, les promotions et la procédure de qualification. [Teneur du 20. 6. 2012]
+2 La Direction de l'instruction publique approuve le règlement d'études.
+3 Quiconque passe avec succès l'examen ou une procédure de qualification équivalente obtient le
 
-diplôme de l’école.
+diplôme de l'école.
 Art. 96
 Commission de la formation, de la branche et des examens
-1 Pour les écoles cantonales, la Direction de l’instruction publique peut, sur proposition de la direction
+1 Pour les écoles cantonales, la Direction de l'instruction publique peut, sur proposition de la direction
 
-d’école, nommer une Commission de la formation, de la branche et des examens composée de
+d'école, nommer une Commission de la formation, de la branche et des examens composée de
 représentants et de représentantes des organisations du monde du travail concernées. [Teneur du 8. 4.
 2009]
-2 La composition, les tâches et les compétences de la Commission de formation, de la branche et des
 
-examens sont fixées dans le règlement d’études.
+2 La composition, les tâches et les compétences de la Commission de formation, de la branche ou des
+
+examens sont fixées dans le règlement d'école ou d'études. [Teneur du 20. 6. 2012]
 Art. 97
 Procédure d’admission en cas de demande trop importante
 1 Si la demande de places de formation est plus importante que l’offre, les candidats et les candidates
@@ -1515,7 +1556,6 @@ b
 lui permettent de garantir l’offre nécessaire, conformément à son mandat.
 
 4. Formation continue
-
 4.1 Dispositions générales
 Art. 100
 Mesures de développement qualitatif de la formation continue
@@ -1680,7 +1720,6 @@ Organisation
 L’ensemble des prestations de base en matière d’orientation professionnelle et personnelle est proposé
 au niveau régional.
 Art. 109
-
 ... [Abrogé le 8. 4. 2009]
 Art. 110
 ... [Abrogé le 8. 4. 2009]
@@ -1727,6 +1766,7 @@ Offre élargie
 1 L’offre élargie comprend en particulier des prestations dans le domaine du choix professionnel, de la
 
 gestion de carrière, de la validation des acquis et de la reconversion professionnelle, qui dépassent le
+
 cadre de l’offre de base.
 2 Elle peut comprendre des prestations fournies dans l’intérêt public et encouragées par le canton ainsi
 
@@ -1851,7 +1891,6 @@ Définition annuelle de l’offre et des subventions
 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle définit chaque
 année l’offre et les subventions du canton aux prestataires privés en fonction des besoins.
 Art. 117
-
 Résiliation de contrats de délégation et de contrats de prestations
 1 Le Conseil-exécutif peut résilier le contrat de délégation et l’Office de l’enseignement secondaire du 2e
 
@@ -1889,6 +1928,7 @@ conformité aux dispositions prévues. Elle se fonde pour ce faire sur les norme
 7.1 Dispositions générales
 Art. 119
 Utilisation de l’infrastructure
+
 Les écoles professionnelles facturent aux prestataires selon les articles 126 à 131 les frais qu’ils
 engendrent lors de l’utilisation de l’infrastructure de l’école professionnelle. Ceux-ci correspondent au
 moins aux coûts directs.
@@ -1919,7 +1959,6 @@ par les prestations de service et les coûts d’utilisation des locaux), ainsi 
 la reconnaissance des coûts.
 Art. 122
 2. Planification et décompte
-
 1 Les processus de planification et de clôture des comptes sont conduits sur la base de la structure des
 
 produits et selon les consignes de l’Office de l’enseignement secondaire du 2e degré et de la formation
@@ -1980,7 +2019,6 @@ Cours interentreprises
 1 Des contributions forfaitaires sont versées en fonction du nombre de jours de cours prescrits. Les
 
 montants sont alignés sur les tarifs négociés au plan intercantonal. Ils couvrent au plus 50 pour cent des
-
 coûts. [Teneur du 8. 4. 2009]
 2 Des montants forfaitaires divers peuvent être fixés par profession ou domaine professionnel.
 3 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut pour de justes
@@ -2004,15 +2042,17 @@ canton fournissait lui-même la prestation.
 candidats et candidates qui ne sont pas détenteurs d’un contrat d’apprentissage. Le règlement de ces frais
 conditionne l’admission à l’examen.
 Art. 130
-Procédure de reconnaissance et de validation
-1 La procédure de reconnaissance et de validation qui conduit au certificat fédéral de capacité (CFC) est
+Autre procédure de qualification conformément à l'article 32 OFPr [Teneur du 20. 6. 2012]
+1 La procédure de qualification qui conduit au certificat fédéral de capacité (CFC) est gratuite pour les
 
-gratuite pour les personnes qui ne disposent pas d’un CFC ni d’un diplôme d’école moyenne. Les frais de
-matériel sont facturés.
+personnes qui ne disposent pas d'un CFC, ni d'un diplôme d'école moyenne, pour autant que leur domicile
+légal en matière de subsides de formation se trouve dans le canton de Berne. Les frais de matériel sont
+facturés. [Teneur du 20. 6. 2012]
 2 Les autres candidats et candidates prennent à leur charge au plus 60 pour cent des frais.
+
 3 Si les procédures de validation sont conduites par des tiers, une contribution forfaitaire aux frais est
 
-versée. Le montant de cette contribution est calculé de manière à ce qu’elle couvre les coûts et à ce que la
+versée. Le montant de cette contribution est calculé de manière à ce qu'elle couvre les coûts et à ce que la
 procédure ne revienne pas plus cher que si le canton fournissait lui-même la prestation.
 Art. 131
 Formation continue
@@ -2052,7 +2092,6 @@ au-delà du mandat de base.
 3 La Direction de l’instruction fixe par voie d’ordonnance les indices servant à déterminer si la gestion
 
 d’une cantine ou d’un internat peut couvrir ses coûts.
-
 Art. 133
 Autres efforts en faveur de la formation
 1 Le canton peut soutenir financièrement des projets-pilotes, des projets d’encouragement à la création de
@@ -2174,6 +2213,7 @@ e
 les présidents et les présidentes du Conseil de la formation professionnelle et des commissions.
 
 Art. 139
+
 Corps enseignant
 1 La collaboration des enseignants et des enseignantes en qualité d’examinateurs ou d’examinatrices fait
 
@@ -2268,6 +2308,7 @@ les émoluments à verser pour la formation professionnelle supérieure et les i
 experts et expertes, des spécialistes ainsi que des présidents et présidentes.
 
 10. Dispositions transitoires
+
 Art. 142
 Règlements d’école
 1 Les règlements d’école édictés selon l’ancien droit doivent être adaptés au nouveau droit jusqu’au 31
@@ -2295,7 +2336,6 @@ Financement
 1 Les offres de formation qui sont financées par la Confédération conformément à l’article 77 OFPr sont
 
 régies par les dispositions sur le financement du droit actuel jusqu’à la fin de 2007. Les nouvelles
-
 dispositions s’appliquent pour le subventionnement des formations continues.
 2 Des contributions à des activités de formation continue générale visées à l’article 60, alinéa 3 LFOP sont
 
@@ -2327,6 +2367,7 @@ Les décisions de subventionnement qui ont été rendues selon l’ancien droit 
 formation continue générale qui donnent aussi droit à des subventions du même ordre selon le nouveau
 droit sont valables au plus tard jusqu’au 31 décembre 2006.
 Art. 150
+
 Utilisation de l’infrastructure
 Les frais d’utilisation de l’infrastructure des écoles professionnelles sont facturés au plus tôt à partir de
 l’exercice 2009.
@@ -2349,7 +2390,6 @@ Les actes législatifs suivants sont abrogés:
 435.111).
 Art. 153
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 Berne, le 9 novembre 2005
 Au nom du Conseil-exécutif,
@@ -2384,6 +2424,7 @@ d'autres fins et sous une forme autre que les pourcentages de degré d'occupatio
 redistribution des ressources peut être autorisée ou annulée pour le début d'un semestre. Sont
 réservés les droits prévus dans la législation sur le statut du personnel enseignant pour les
 titulaires des degrés d'occupation concernés.
+
 1.4 Les degrés d'occupation fixés dans le pool de direction peuvent être répartis entre plusieurs
 personnes. Sur proposition de la direction d'école, l'autorité chargée de l'engagement statue sur
 la répartition des degrés d'occupation disponibles entre les membres de la direction d'école.
@@ -2410,7 +2451,6 @@ L'Office de l'enseignement secondaire du 2e degré et de la formation profession
 d'appareils informatiques donnant droit à un soutien financier qui peuvent être mis en service dans l'école
 et octroie un montant maximal à fixer dans le cadre de la convention de prestations conclue entre l'école et
 l'office. Ce montant fait partie de l'enveloppe budgétaire de l'école.
-
 4. Autres dispositions
 4.1 L'utilisation des ressources visées aux chiffres 1 à 3 doit être justifiée dans le cadre du
 reporting/controlling annuel.
@@ -2433,6 +2473,7 @@ annuels 2009 des prestataires subventionnés.
 1 OSE ont été classés sans déduction d'échelons préliminaires en étant titulaires d'une
 licence/d'un master/d'un examen d'Etat/d'un diplôme universitaire sans avoir suivi de formation
 préparatoire, la classification n'est pas corrigée.
+
 14.10.2009 O
 ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
@@ -2441,4 +2482,4 @@ ROB 10–20; en vigueur dès le 1. 1. 2010
 Disposition transitoire
 Les contrats de délégation en cours demeurent en vigueur jusqu'à leur échéance.
 20.6.2012 O
-ROB 12–56; en vigueur dès le 1. 1. 2011 (art. 144)
+ROB 12–56; en vigueur dès le 1. 1. 2011 (art. 144) et le 1. 9. 2012
