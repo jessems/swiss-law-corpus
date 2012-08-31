@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/55336/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/55338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010 * (Stand 1. Februar 2011)
+vom 14. Dezember 2010* (Stand 1. September 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
@@ -70,6 +70,7 @@ Geschäftsleitung
 
 Die Geschäftsleitung unterstützt den Oberstaatsanwalt oder die Oberstaatsanwältin in
 der fachlichen und betrieblichen Leitung der Dienststelle.
+
 2
 Sie besteht aus dem Oberstaatsanwalt oder der Oberstaatsanwältin, den leitenden
 Staatsanwältinnen und -anwälten, dem leitenden Jugendanwalt oder der leitenden Jugendanwältin und dem Leiter oder der Leiterin der Zentralen Dienste.
@@ -79,34 +80,46 @@ II. Aufgaben
 
 Aufgaben der Oberstaatsanwaltschaft
 
+1
+
 Die stellvertretenden Oberstaatsanwältinnen und -staatsanwälte sowie die besonderen
 Staatsanwältinnen und -anwälte der Oberstaatsanwaltschaft unterstützen den Oberstaatsanwalt oder die Oberstaatsanwältin in der Aufsicht über die Strafuntersuchungen und in
 Rechtshilfe-, Gerichtsstands-, Beschwerde- und Rechtsmittelverfahren.
+2
+
+Der Oberstaatsanwalt oder die Oberstaatsanwältin kann ihnen gestützt auf § 65 Absatz
+3 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 4 (OGB) die Führung von Strafverfahren namentlich übertragen
+a. bei personellen Wechseln oder grosser Arbeitslast in den untersuchungsführenden
+Abteilungen,
+b. bei grosser Tragweite eines Falles,
+c. wenn die Anklageerhebung und -vertretung vor kantonalen Gerichten wegen grundsätzlicher Fragestellungen oder aus anderen wichtigen Gründen erforderlich ist. 5
 
 §5
 
 Aufgaben der untersuchungsführenden Abteilungen
-Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und
-Vermögenskriminalität, die umfangreiche Untersuchungen erfordern oder in rechtlicher
-oder tatsächlicher Hinsicht komplex sind.
 
 1
 
-2
-Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 4 zu erledigen sind (§ 71 Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 5;
-OGB).
+Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und
 
 4
 5
 
-SR 312.1 (AS 2010 1573)
-SRL Nr. 260 (G 2010 129). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Eingefügt durch Änderung vom 28. August 2012, in Kraft seit dem 1. September 2012 (G 2012 227).
 
 Nr. 275
 
 3
 
+Vermögenskriminalität, die umfangreiche Untersuchungen erfordern oder in rechtlicher
+oder tatsächlicher Hinsicht komplex sind.
+2
+
+Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 6 zu erledigen sind (§ 71 OGB). 7
+
 3
+
 Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der
 Abteilung Spezialdelikte und der Jugendanwaltschaft erledigt werden, und weitere von
 der Oberstaatsanwaltschaft zugewiesene Geschäfte.
@@ -148,8 +161,17 @@ j. Mitteilungen über den Abschluss der Untersuchung.
 
 Der zuständige Staatsanwalt oder die zuständige Staatsanwältin kann den Staatsanwalts-Assistentinnen und -Assistenten im Einzelfall die Erledigung weiterer untergeordneter Untersuchungshandlungen übertragen.
 
+6
+7
+
+SR 312.1 (AS 2010 1573)
+Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. September 2012 (G 2012 227).
+
+4
+
 §8
 
+Nr. 275
 Stellvertretung und Pikett
 
 1
@@ -157,14 +179,12 @@ Stellvertretung und Pikett
 Die Staatsanwältinnen und -anwälte und die Jugendanwältinnen und -anwälte vertreten
 sich jeweils gegenseitig.
 2
+
 Der Oberstaatsanwalt oder die Oberstaatsanwältin erlässt die notwendigen Weisungen
 zur Pikettorganisation und stellt die Information der Polizei über den Pikettdienst sicher.
 
-4
-
 §9
 
-Nr. 275
 Aufgaben der Zentralen Dienste
 
 1
@@ -172,6 +192,7 @@ Aufgaben der Zentralen Dienste
 Die Zentralen Dienste unterstützen den Oberstaatsanwalt oder die Oberstaatsanwältin
 insbesondere in der Planung, der Koordination und der Personalführung und besorgen
 das Controlling der Dienststelle.
+
 2
 
 Der zugeteilte Übertretungsstrafrichter oder die zugeteilte Übertretungsstrafrichterin
@@ -204,34 +225,29 @@ gegen Erwachsene beim Übertretungsstrafrichter oder der Übertretungsstrafricht
 Zentralen Dienste, gegen Jugendliche bei der Jugendanwaltschaft ein.
 
 2
-
 Der Übertretungsstrafrichter oder die Übertretungsstrafrichterin bei den Zentralen
 Diensten verwaltet die Ordnungsbussenverfahren und entscheidet in klaren Fällen. Er
 oder sie übermittelt die Akten der zuständigen Abteilung der Staatsanwaltschaft, insbesondere wenn weiter gehende Untersuchungshandlungen erforderlich sind.
 
 § 12
+1
 
 Strafregisterdaten
 
-1
-
 Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von
 Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen
-richtet sich nach der eidgenössischen Verordnung über das Strafregister (VostraVerordnung) vom 29. September 2006 6.
-2
-
-Die Staatsanwaltschaft ist die kantonale Koordinationsstelle und steht hierin unter der
-Aufsicht des Justiz- und Sicherheitsdepartementes.
-
-6
-
-SR 331. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 275
 
 5
 
+richtet sich nach der eidgenössischen Verordnung über das Strafregister (VostraVerordnung) vom 29. September 2006 8.
+2
+
+Die Staatsanwaltschaft ist die kantonale Koordinationsstelle und steht hierin unter der
+Aufsicht des Justiz- und Sicherheitsdepartementes.
 3
+
 Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 14 der VostraVerordnung für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers.
 
 IV. Zusammenarbeit mit Behörden
@@ -242,13 +258,11 @@ Luzerner Polizei
 1
 
 Der Oberstaatsanwalt oder die Oberstaatsanwältin kann der Luzerner Polizei allgemeine Weisungen über die Ermittlung und Untersuchung von Straftaten erteilen. Das Polizeikommando ist anzuhören. Die Weisungen sind dem Justiz- und Sicherheitsdepartement zur Kenntnis zu bringen.
-
 2
 Die zuständigen Staatsanwältinnen und -anwälte, die Jugendanwältinnen und -anwälte
 sowie die Übertretungsstrafrichterinnen und -richter erteilen der Polizei fallbezogene
 Weisungen und Aufträge.
 3
-
 Das Polizeikommando legt Dienstbefehle, die das Vorgehen im Ermittlungsverfahren
 regeln, dem Oberstaatsanwalt oder der Oberstaatsanwältin zur Genehmigung vor.
 
@@ -262,40 +276,40 @@ Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von St
 a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
 b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und
 wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem
-Gesundheitsgesetz vom 13. September 2005 7 eines strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
+Gesundheitsgesetz vom 13. September 2005 9 eines strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
 c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische
 oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet.
-2
 
-Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei
-a. Massnahmen zu vollziehen hat,
-b. in gewerblichen und anderen Angelegenheiten als Bewilligungs- und Kontrollbehörde Strafanzeige eingereicht hat oder gestützt auf Strafentscheide verwaltungsrechtliche Massnahmen anordnen kann.
+8
+9
 
-7
-
+SR 331. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 800
 
 6
 
 Nr. 275
 
+2
+Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei
+a. Massnahmen zu vollziehen hat,
+b. in gewerblichen und anderen Angelegenheiten als Bewilligungs- und Kontrollbehörde Strafanzeige eingereicht hat oder gestützt auf Strafentscheide verwaltungsrechtliche Massnahmen anordnen kann.
 In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin über die
 ergangenen Strafentscheide informieren.
 3
 
 Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13
 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat)
-vom 2. April 2009 8. 9
+vom 2. April 2009 10. 11
 
 V. Aufsicht
 § 15
 
 Zusammenarbeit der Aufsichtsbehörden
-
-1
-
 Die Aufsichtsbehörden informieren sich gegenseitig über wichtige aufsichtsrechtliche
 Belange.
+1
+
 2
 
 Das Justiz- und Sicherheitsdepartement ist insbesondere zu informieren, wenn Anhaltspunkte dafür bestehen, dass Angehörige der Strafverfolgungsbehörden in Ermittlungs- oder Untersuchungsverfahren dienstrechtliche Pflichten verletzt haben. Das Departement kann dem Regierungsrat die Einleitung einer Administrativuntersuchung
@@ -304,11 +318,12 @@ beantragen.
 § 16
 
 Berichterstattung
+
+1
+
 Der Oberstaatsanwalt oder die Oberstaatsanwältin informiert den Vorsteher oder die
 Vorsteherin des Justiz- und Sicherheitsdepartementes über die Tätigkeit der Staatsanwaltschaft und der in ihrem Auftrag tätigen Polizei. Der Polizeikommandant oder die
 Polizeikommandantin kann beigezogen werden.
-1
-
 2
 
 Im Übrigen erstattet die Staatsanwaltschaft dem Justiz- und Sicherheitsdepartement im
@@ -318,8 +333,8 @@ Rahmen des Controllings Bericht über die Erfüllung des Leistungsauftrags. Das 
 Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem
 Obergericht zu.
 
-8
-9
+10
+11
 
 SRL Nr. 354
 Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47).
@@ -341,11 +356,11 @@ die Tätigkeit der Staatsanwaltschaft.
 Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien
 durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im
 polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt
-Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 10.
+Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 12.
 3
 
 Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November
-1997 11.
+1997 13.
 
 § 18
 
@@ -358,7 +373,7 @@ VII. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister vom
-18. April 2000 12 wird aufgehoben.
+18. April 2000 14 wird aufgehoben.
 
 § 20
 
@@ -370,9 +385,9 @@ Luzern, 14. Dezember 2010
 Im Namen des Regierungsrates
 Der Präsident: Anton Schwingruber
 Der Staatsschreiber: Markus Hodel
-10
-11
 12
+13
+14
 
 SR 312.0 (AS 2010 1881)
 SRL Nr. 28
