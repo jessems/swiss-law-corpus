@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2012-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120815-it-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 15 agosto 2012)
+dell’8 giugno 2012 (Stato 1° settembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1386,8 +1386,8 @@ Capo della direzione della
 sicurezza politica; coinvolto nella
 repressione dei manifestanti.
 
-Aggiornato dal n. I cpv. 1 dell’O del DFE del 16 lug. 2012 (RU 2012 4061) e dal n. I
-dell’O del DFE del 13 ago. 2012, in vigore dal 15 ago. 2012 (RU 2012 4375).
+Aggiornato dai n. I delle O del DFE del 16 lug. 2012 (RU 2012 4061), del 13 ago. 2012
+(RU 2012 4375) e del 30 ago. 2012, in vigore dal 1° set. 2012 (RU 2012 4615).
 
 25
 
@@ -3901,6 +3901,12 @@ Al-Mohafazeh Square,
 P.O. Box 417,
 Damasco Siria
 Tel: +963112240774
+Registrata in Lussemburgo
+con il numero B77616; in
+precedenza aveva sede al
+seguente indirizzo:
+17, rue Beaumont,
+L-1219 Luxembourg.
 
 Drex Technologies appartiene
 interamente a Rami Makhlouf, che
@@ -3916,12 +3922,18 @@ finanziario al regime siriano.
 
 52. Syrian Arab Airlines (alias. SAA,
 alias Syrian Air)
+53. Drex Technologies
+Holding S.A.
 
 50
 
 Società pubblica controllata dal
 regime. Sostiene finanziariamente
 il regime
+Il proprietario effettivo della Drex
+Technologies Holding S.A. è Rami
+Makhlouf, persona oggetto di
+sanzioni perché fornisce un sostegno finanziario al regime siriano.
 
 Provvedimenti nei confronti della Siria
 

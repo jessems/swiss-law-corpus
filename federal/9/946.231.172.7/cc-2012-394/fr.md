@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2012-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120815-fr-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20120901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 15 août 2012)
+du 8 juin 2012 (Etat le 1 septembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1445,8 +1445,9 @@ Mahir Al-Assad; impliqué
 dans la répression contre les
 manifestants.
 
-Mise à jour selon le ch. I al. 1 de l’O du DFE du 16 juil. 2012 (RO 2012 4061) et le ch. I
-de l’O du DFE du 13 août 2012, en vigueur depuis le 15 août 2012 (RO 2012 4375).
+Mise à jour selon le ch. I al. 1 de l’O du DFE du 16 juil. 2012 (RO 2012 4061), le ch. I
+des O du DFE du 13 août 2012 (RO 2012 4375) et du 30 août 2012, en vigueur depuis le
+1er sept. 2012 (RO 2012 4615).
 
 946.231.172.7
 
@@ -4143,6 +4144,10 @@ Al-Mohafazeh Square,
 P.O. Box 417,
 Damas, Syrie
 Tél: +963112240774
+Enregistrée au Luxembourg sous le numéro
+B77616; précédemment
+établie à l’adresse suivante: 17, rue Beaumont,
+L-1219 Luxembourg.
 
 Drex Technologies est une société
 entièrement détenue par Rami
@@ -4163,10 +4168,18 @@ régime syrien.
 
 52. Syrian Arab Airlines (a.k.a. SAA,
 a.k.a. Syrian Air)
+53. Drex Technologies
+Holding S.A.
 
 Compagnie publique contrôlée
 par le régime. Apporte un soutien
 financier au régime
+Le propriétaire réel de Drex Technologies Holding S.A. est Rami
+Makhlouf, lequel figure sur la liste
+des personnes faisant l’objet de
+sanctions en raison du soutien
+financier qu’il apporte au régime
+syrien.
 
 55
 
