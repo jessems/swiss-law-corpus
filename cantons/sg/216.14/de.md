@@ -1,137 +1,251 @@
 ---
 jurisdiction: "SG"
 number: "216.14"
-title: "Studienordnung der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/82856/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/82861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "pdf"
 ---
 
+Gesetzessammlung des Kantons St.Gallen
+
 216.14
 
-Studienordnung
-der Pädagogischen Hochschule des Kantons St.Gallen
-vom 11. April 2008 1
+Studienordnung der Pädagogischen Hochschule St.Gallen*
+vom 11. April 2008 (Stand 1. September 2012)
+
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
-gestützt auf Art. 14 Abs. 2 Bst. a des Gesetzes über die Pädagogische
-Hochschule des Kantons St.Gallen vom 1. April 20062
-als Studienordnung:
+gestützt auf Art. 14 Abs. 2 Bst. a des Gesetzes über die Pädagogische Hochschule
+des Kantons St.Gallen vom 1. April 20061
+als Studienordnung: 2
 
 I. Allgemeine Bestimmungen
+Art. 1*
+
+(1.)
+
 Geltung
-Art. 1.
-1 Diese Studienordnung gilt für Bewerberinnen und Bewerber sowie für die
-ordentlich eingeschriebenen Studierenden der Bachelor- und
-Masterstudiengänge (im Folgenden: Studiengänge) der Pädagogischen
-Hochschule des Kantons St.Gallen (abgekürzt PHSG) mit Beginn ab dem
-Studienjahr 2007/08.
-2 Das Studium für angehende Lehrkräfte für die Sekundarstufe I kann
-integriert oder konsekutiv angeboten werden.
+
+Dieser Erlass gilt für Bewerberinnen und Bewerber sowie für die eingeschriebenen Studierenden der Ausbildungsstudiengänge (im Folgenden: Studiengänge) der
+Pädagogischen Hochschule St.Gallen (abgekürzt PHSG).
+1
+
+2
+
+…
+
+Art. 2*
+
 Studiengänge
-Art. 2.3
-1 Die PHSG bietet folgende Studiengänge an:
+a) zur Lehrperson der Volksschule
+
+Die PHSG bietet folgende Studiengänge zur Lehrperson der Volksschule an:
 a) Bachelor für Kindergarten und Primarschule Unterstufe (Diplomtyp A);
 b) Bachelor für Primarschule Unter- und Mittelstufe (Diplomtyp B);
 c) Bachelor-/Master für die Sekundarstufe I, phil. I;
-d) Bachelor-/Master für die Sekundarstufe I, phil. II;
-2 Die PHSG kann konsekutive und nicht-konsekutive Masterstudiengänge
-anbieten.
-3 Die PHSG kann zur Erweiterung der Unterrichtsberechtigung oder zur
-Nachqualifikation amtierender Lehrpersonen Teilstudien für die Zielstufen
-nach Art. 2 Abs. 1 dieses Erlasses anbieten.
+d) Bachelor-/Master für die Sekundarstufe I, phil. II.
+1
 
-II. Zulassung zum Studium
+Sie bietet den Studiengang zur Lehrperson der Sekundarstufe I integriert oder
+konsekutiv an.
+2
+
+Die PHSG kann zur Erweiterung der Unterrichtsberechtigung oder zur Nachqualifikation amtierender Lehrpersonen Teilstudien für die Zielstufen nach Abs. 1 dieser Bestimmung anbieten.
+3
+
+1
+2
+
+sGS 216.0.
+nGS 43–113. Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt veröffentlicht am
+26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab 1. September 2007.
+
+nGS 43–113
+
+216.14
+Art. 2bis*
+
+b) zur Lehrperson der Berufsbildung
+
+Die PHSG bietet folgende Studiengänge zur Lehrperson der Berufsbildung an:
+a) Studiengang zur Lehrperson für allgemeinbildenden Unterricht;
+b) Studiengang zur Lehrperson für berufskundlichen Unterricht;
+c) Studiengang zur Lehrperson an höheren Fachschulen.
+1
+
+Art. 2ter*
+
+c) Masterstudiengänge
+
+Die PHSG kann konsekutive und nicht konsekutive Masterstudiengänge anbieten.
+1
+
+Art. 2quater* European Credit Transfer System
+Die Studiengänge bauen auf dem European Credit Transfer System (abgekürzt
+ECTS) auf.
+1
+
+Ein ECTS-Kreditpunkt entspricht einer Studienleistung, die in 25 bis 30 Arbeitsstunden erbracht werden kann.
+2
+
+II. Studiengänge zur Lehrperson der Volksschule*
+1. Zulassung*
+Art. 3*
+
+(2.)
+(2.1.)
+
 Allgemeines
-Art. 3.
-1 Die Zulassung zum Studium ist im Gesetz über die PHSG (abgekürzt
-GPHSG)4 und der dazugehörigen Verordnung 5der Regierung geregelt.
-2 Die Zulassung zum Master-Studium setzt einen Bachelorabschluss oder
-einen gleichwertigen Hochschulabschluss voraus.
+
+Die Zulassung zu den Studiengängen zur Lehrperson der Volksschule ist im Gesetz über die PHSG (abgekürzt GPHSG) 3 und der dazugehörigen Verordnung4 der
+Regierung geregelt.
+1
+
+Die Zulassung zum Master-Studiengang setzt einen Bachelorabschluss oder einen
+gleichwertigen Hochschulabschluss voraus.
+2
+
+Art. 4
+1
+
 Aufnahmereglement
-Art. 4.
-1 Der Rat der Hochschule erlässt ein Aufnahmereglement.
-2 Das Aufnahmereglement regelt:
+
+Der Rat der Hochschule erlässt ein Aufnahmereglement.
+
+Das Aufnahmereglement regelt:
 a) das Aufnahmeverfahren an die Hochschule;
 b) zusätzliche Zulassungsvoraussetzungen für einzelne Studiengänge;
 c) den Wechsel des Studiengangs;
-d) den Übertritt von einer anderen Hochschule in die PHSG.
+2
 
-III. Struktur der Studien
-European Credit Transfer System
-Art. 5.
-1 Das Studium baut auf dem European Credit Transfer System (abgekürzt
-ECTS) auf.
-2 Das Bachelor-Studium umfasst 180 ECTS-Kreditpunkte, das MasterStudium mindestens 90 ECTS-Kreditpunkte.
 3
-Ein Kreditpunkt entspricht einer Studienleistung, die in 25 bis 30
-Arbeitsstunden erbracht werden kann.
+4
+
+2
+
+Art. 23 GPHSG, sGS 216.0.
+Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale
+Maturität zum Studiengang Kindergarten- und Primarstufe der Pädagogischen Hochschule
+des Kantons St.Gallen vom 23. Oktober 2007, sGS 216.12.
+
+216.14
+d) den Übertritt von einer anderen Hochschule in die PHSG.
+2. Struktur*
+Art. 5*
+
+(2.2.)
+
+Umfang
+
+Der Bachelor-Studiengang umfasst 180 ECTS-Kreditpunkte, der Master-Studiengang wenigstens 90 ECTS-Kreditpunkte.
+1
+
+Art. 6*
 
 Abschluss
-Art. 6.
-1 Das erste Studienjahr des Bachelor-Studiums wird mit einer
-Zwischenprüfung abgeschlossen. Bestandteil der Zwischenprüfung ist die
-Überprüfung der Eignung der Studierenden für den Lehrberuf.
-2 Der Abschluss der Bachelor- und Masterstudien richtet sich nach Abschnitt
-V dieses Erlasses.
-Studienjahr und Semesterstrukturen
-Art. 7.
-1 Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester.
-2
-Herbstsemester und Frühjahrssemester werden durch zwei Blockwochen
-unterbrochen.
-3 In den Zwischensemesterzeiten können Blockwochen, berufspraktische
-Studien, Prüfungen und weitere Lehrveranstaltungen stattfinden.
-Verfall von ECTS-Kreditpunkten
-Art. 8.
+
+Das erste Studienjahr des Bachelor-Studiengangs wird mit einer Zwischenprüfung abgeschlossen. Bestandteil der Zwischenprüfung ist die Überprüfung der Eignung der Studierenden für den Lehrberuf.
 1
-Die im Rahmen der Studiengänge nach Art. 2 dieses Erlasses erworbenen
-ECTS-Kreditpunkte bleiben für den Erwerb des Studienabschlusses an der
-PHSG wie folgt gültig:
+
+Der Abschluss des Bachelor- und Masterstudiengangs richtet sich nach Abschnitt
+II Ziff. 4 dieses Erlasses.
+2
+
+Art. 7
+1
+
+Studienjahr und Semesterstrukturen
+
+Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester.
+
+Herbstsemester und Frühjahrssemester werden durch zwei Blockwochen unterbrochen.
+2
+
+In den Zwischensemesterzeiten können Blockwochen, berufspraktische Studien,
+Prüfungen und weitere Lehrveranstaltungen stattfinden.
+3
+
+Art. 8
+
+Verfall von ECTS-Kreditpunkten
+
+Die im Rahmen der Studiengänge nach Art. 2 dieses Erlasses erworbenen ECTSKreditpunkte bleiben für den Erwerb des Studienabschlusses an der PHSG wie
+folgt gültig:
 a) 7 Jahre auf der Bachelor-Stufe;
 b) 4,5 Jahre auf der Master-Stufe.
-Vorzeitige Beendigung des Studiums
-Art. 9.
 1
-Das Studium wird durch Ausschluss oder Abmeldung vorzeitig beendet.
-2
-Die Abmeldung erfolgt schriftlich.
-3 Die Gebühren für das laufende Semester bleiben geschuldet.
 
-IV. Aufbau des Studien- und Prüfungssystems
-Aufteilung in Module
-Art. 10.
+Art. 9*
+
+Vorzeitige Beendigung des Studiums
+
 1
+
+Der Studiengang wird durch Abmeldung oder Ausschluss vorzeitig beendet.
+
+2
+
+Die Abmeldung erfolgt schriftlich.
+
+3
+
+Die Gebühren für das laufende Semester bleiben geschuldet.
+
+3
+
+216.14
+3. Aufbau des Studien- und Prüfungssystems*
+Art. 10
+1
+
+(2.3.)
+
+Aufteilung in Module
+
 Die Studienzeit wird in einzelne Module aufgeteilt.
-2 Für jedes Modul besteht eine Beschreibung mit insbesondere folgenden
-Informationen:
+
+Für jedes Modul besteht eine Beschreibung mit insbesondere folgenden Informationen:
 a) Lernziele und Lerninhalte;
 b) Dauer;
 c) Lehrveranstaltungen;
 d) Anzahl Kreditpunkte;
 e) Modulabschluss.
+2
+
+Art. 11
+1
+
 Modulabschluss
-Art. 11.
-1
+
 Die Zielerreichung in Modulen wird mit einem Modulabschluss überprüft.
+
+Die Erteilung eines Modulabschlusses kann vom Nachweis einer Präsenz abhängig gemacht werden.
 2
-Die Erteilung eines Modulabschlusses kann vom Nachweis einer Präsenz
-abhängig gemacht werden.
+
+Art. 12*
+
 Studienplan
-Art. 12.6
-1 Der Rat der Hochschule erlässt für jeden Studiengang einen RahmenStudienplan.
-2
-Der Rahmen-Studienplan legt die für die einzelnen Studiengänge
-erforderlichen Module mit den zugehörigen ECTS-Punkten sowie die
-weiteren zu erbringenden Leistungen fest.
-Prüfungsreglemente
-Art. 13.
+
+Der Rat der Hochschule erlässt für jeden Studiengang einen Rahmen-Studienplan.
 1
-Der Rat der Hochschule regelt die Zwischen- und die Diplomprüfungen
-durch Reglement.
-2 Das Reglement regelt insbesondere:
+
+Der Rahmen-Studienplan legt die für die einzelnen Studiengänge erforderlichen
+Module mit den zugehörigen ECTS-Punkten sowie die weiteren zu erbringenden
+Leistungen fest.
+2
+
+Art. 13
+
+Prüfungsreglemente
+
+Der Rat der Hochschule regelt die Zwischen- und die Diplomprüfungen durch
+Reglement.
+1
+
+Das Reglement regelt insbesondere:
 a) Zulassung;
 b) Organisation;
 c) Formen;
@@ -139,155 +253,537 @@ d) Zeitpunkt;
 e) Bewertung;
 f) Promotion;
 g) Rechtspflege.
-Anrechnung von Vorkenntnissen
-
-Art. 14.
-1 Kreditpunkte, die an vom Bund oder von der Schweizerischen Konferenz
-der kantonalen Erziehungsdirektoren anerkannten schweizerischen
-Hochschulen erworben wurden, können angerechnet werden.
 2
-Das Rektorat regelt das Verfahren.
-3
-Es entscheidet über die Anrechnung von Kreditpunkten, die an
-ausländischen Hochschulen und anderen Bildungseinrichtungen erworben
-wurden.
 
-V. Studienabschluss
+4
+
+216.14
+Art. 14*
+
+Anrechnung bereits erbrachter Studienleis-tungen
+
+Studienleistungen, die an vom Bund oder von der Schweizerischen Konferenz der
+kantonalen Erziehungsdirektoren anerkannten schweizerischen Hochschulen erbracht wurden, werden angerechnet, wenn sie bezüglich ihrer Inhalte und Zielsetzungen mit den im Studiengang geforderten Studienleistungen als gleichwertig erachtet werden.
+1
+
+Studienleistungen von Inhaberinnen oder Inhabern eines Lehrdiploms, die im
+Rahmen einer seminaristischen Ausbildung erbracht wurden, können angerechnet
+werden. In begründeten Ausnahmefällen können Aus- und Weiterbildungen unterhalb der Hochschulstufe angerechnet werden, namentlich Sprachkurse oder Informatikausbildungen.
+2
+
+Das Rektorat regelt das Verfahren. Es entscheidet über die Anrechnung von Studienleistungen, die an ausländischen Hochschulen erbracht wurden.
+3
+
+Studienabschluss*
+Art. 15*
+
+(2.4.)
+
 Diplom
 a) Allgemeines
-Art. 15.
+
+Das Diplom wird aufgrund einer umfassenden Beurteilung der Qualifikation und
+Leistungen der Studierenden erteilt.
 1
-Das Diplom wird aufgrund einer umfassenden Beurteilung der Qualifikation
-und Leistungen der Studierenden erteilt.
-2 Die Leistungsnachweise erfolgen mündlich, schriftlich und praktisch
-während und/oder am Ende des Studiums.
+
+Die Leistungsnachweise erfolgen mündlich, schriftlich und praktisch während
+und/oder am Ende des Studiengangs.
+2
+
+Art. 16
+
 b) Bachelorabschluss Studiengänge Kindergarten und Primarschule
-Art. 16.
-1 Der Bachelorabschluss setzt voraus, dass:
+
+Der Bachelorabschluss setzt voraus, dass:
 a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 b) die Bachelorprüfung bestanden ist;
 c) die Bachelorarbeit angenommen ist.
-c) Bachelorabschluss Studiengänge Sekundarstufe I
-Art. 17.
 1
+
+Art. 17
+
+c) Bachelorabschluss Studiengänge Sekundarstufe I
+
 Der Bachelorabschluss setzt voraus, dass:
 a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 b) die Bachelorarbeit angenommen ist.
-d) Masterabschluss Studiengänge Sekundarstufe I
-Art. 18.
 1
+
+Art. 18
+
+d) Masterabschluss Studiengänge Sekundarstufe I
+
 Der Masterabschluss setzt voraus, dass:
 a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 b) das Schlusspraktikum bestanden ist;
+1
+
+5
+
+216.14
 c) die Masterprüfung bestanden ist;
 d) die Masterarbeit angenommen ist.
+Art. 19
+
 e) Teildiplome
-Art. 19.
-1 Der Rat der Hochschule regelt Fachabschlüsse in einzelnen Fächern
-ausserhalb der Regelstudien.
-Lehrbefähigung
-Art. 20.
+
+Der Rat der Hochschule regelt Fachabschlüsse in einzelnen Fächern ausserhalb
+der Regelstudien.
 1
+
+Art. 20
+
+Lehrbefähigung
+
 Die Erteilung eines st.gallischen Lehrdiploms setzt voraus:
-a) für den Kindergarten und die Primarschule: einen Bachelorabschluss in
-einem der Studiengänge nach Art. 2 Abs. 1 Bst. a oder b dieses Erlasses;
+a) für den Kindergarten und die Primarschule: einen Bachelorabschluss in einem
+der Studiengänge nach Art. 2 Abs. 1 Bst. a oder b dieses Erlasses;
 b) für die Sekundarstufe I: einen Masterabschluss in einem der Studiengänge
 nach Art. 2 Abs. 1 Bst. c oder d dieses Erlasses.
-Akademische Titel
-a) Bachelorabschluss Studiengänge Kindergarten und Primarschule
-Art. 21.
 1
-Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. a und b dieses
-Erlasses werden folgende akademische Titel verliehen7:
-a) Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A):
-«Bachelor of Arts PHSG in Pre-Primary and Primary Education»;
-b) Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B):
-«Bachelor of Arts PHSG in Primary Education».
-b) Bachelorabschluss Studiengänge Sekundarstufe I
-Art. 22.
+
+III. Studiengänge zur Lehrperson der Berufsbildung
+Art. 20bis*
+
+(3.)
+
+Vorschriften des Bundes
+
+Die Studiengänge zur Lehrperson der Berufsbildung richten sich nach den Vorgaben des Bundes für die Ausbildung von Berufsbildungsverantwortlichen 5.
 1
-Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses
-Erlasses werden auf Bachelorstufe folgende akademische Titel verliehen8:
-a) Lehrperson für die Sekundarstufe I, phil. I: «Bachelor of Arts PHSG in
-Secondary Education»;
-b) Lehrperson für die Sekundarstufe I, phil. II: «Bachelor of Science PHSG in
-Secondary Education».
 
 2
 
-Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende
-akademische Titel beinhaltet keine Lehrbefähigung.»9
+Sie setzen insbesondere vorhandene Rahmenlehrpläne des Bundes um.
+
+Art. 20ter*
+1
+
+Ausbildungsreglement
+
+Der Rat der Hochschule erlässt ein Ausbildungsreglement.
+
+Es regelt insbesondere:
+a) Zulassung und Aufnahmeverfahren;
+b) Anrechnung von Vorkenntnissen;
+c) Umfang, Aufbau und Inhalt der Studiengänge;
+d) Module sowie weitere zu erbringende Leistungen mit den zugehörigen ECTSPunkten;
+e) Prüfungen und Abschluss.
+2
+
+Das Aufnahmereglement nach Art. 4 dieses Erlasses wird sachgemäss angewendet, soweit das Ausbildungsreglement nach Abs. 1 dieser Bestimmung keine besonderen Regelungen enthält.
+3
+
+5
+
+6
+
+Art. 46 des Bundesgesetzes über die Berufsbildung (SR 410.10; abgekürzt BBG) bzw. Art. 40
+bis 49 der eidg V über die Berufsbildung (SR 412.101; abgekürzt BBV).
+
+216.14
+
+IV. Akademische Titel*
+Art. 21*
+
+(4.)
+
+Lehrperson der Volksschule
+a) Bachelorabschluss Studiengänge Kindergarten und Primarschule
+
+Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. a und b dieses Erlasses
+werden folgende akademische Titel verliehen 6:
+a) Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A):
+«Bachelor of Arts PHSG in Pre-Primary and Primary Education»;
+b) Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education».
+1
+
+Art. 22
+
+b) Bachelorabschluss Studiengänge Sekundarstufe I
+
+Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses
+werden auf Bachelorstufe folgende akademische Titel verliehen: 7
+a) Lehrperson für die Sekundarstufe I, phil. I: «Bachelor of Arts PHSG in Secon dary Education»;
+b) Lehrperson für die Sekundarstufe I, phil. II: «Bachelor of Science PHSG in Secondary Education».
+1
+
+Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.» 8
+2
+
+Art. 23
 
 c) Masterabschluss Studiengänge Sekundarstufe I
-Art. 23.
-1
-Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses
-Erlasses werden auf Masterstufe folgende akademische Titel verliehen10:
-a) Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in
-Secondary Education»;
-b) Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in
-Secondary Education».
-d) Masterabschluss konsekutive und nicht-konsekutive Masterstudiengänge
-Art. 23bis.11
-1
-Der Rat der Hochschule regelt die Verleihung von akademischen Titeln für
-Studiengänge nach Art. 2 Abs. 2 dieses Erlasses.
 
-VI. Schlussbestimmungen
+Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses
+werden auf Masterstufe folgende akademische Titel verliehen:9
+a) Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in Secondary Education»;
+1
+
+6
+
+7
+8
+
+9
+
+Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS
+230.326.
+Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
+Art. 3 Abs. des 3 Reglements über die Benennung der Diplome und Weiterbildungsmaster
+im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelre glement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDKErlasssammlung Nr. 4.3.2.6).
+Art. 3 Abs. 3 Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement)
+der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung Nr. 4.3.2.6).
+
+7
+
+216.14
+b) Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in Secondary Education».
+Art. 23bis*
+
+d) Masterabschluss konsekutive und nicht konsekutive Masterstudiengänge
+
+Der Rat der Hochschule regelt die Verleihung von akademischen Titeln für Studiengänge nach Art. 2ter dieses Erlasses.
+1
+
+V. Schlussbestimmungen*
+Art. 24*
+
+(5.)
+
 Rechtspflege
-Art. 24.
+
+Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 200610
 1
-Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die
-Pädagogische Hochschule des Kantons St.Gallen vom 1. April 200612.
-Vollzug
-Art. 25.
+
+Art. 25
 1
+
 Dieser Erlass wird ab 1. September 2007 angewendet.
-Im Namen des Hochschulrates,
-Der Präsident:
-lic. iur. Hans Ulrich Stöckling,
-Vorsteher des Bildungsdepartementes
-Der Sekretär:
-Dr. Rolf Bereuter,
-Leiter des Amtes für Hochschulen
-Die Regierung des Kantons St.Gallen
-beschliesst:
-Die Studienordnung der Pädagogischen Hochschule des Kantons St.Gallen
-vom 11. April 2008 wird nach Art. 8 Abs. 2 Bst. b des Gesetzes über die
-Pädagogische Hochschule des Kantons St.Gallen vom 1. April 200613
-genehmigt.
-Die Präsidentin der Regierung:
-lic. phil. Kathrin Hilber
-Der Staatssekretär:
-lic. iur. Martin Gehrer
 
-1 Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt
-veröffentlicht am 26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab
-1. September 2007. Geändert durch Nachtrag vom 29. April 2010, nGS 4587.
-2 sGS 216.0.
-3 Fassung gemäss Nachtrag.
-4 Art. 23 GPHSG (sGS 216.0).
-5 Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne
-eine gymnasiale Maturität zum Studiengang Kindergarten- und Primarstufe
-der Pädagogischen Hochschule des Kantons St.Gallen (sGS 216.12).
-6 Fassung gemäss Nachtrag.
-7 Reglement über die Benennung der Diplome und Weiterbildungsmaster im
-Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der BolognaReform (Titelreglement) der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren EDK (EDK-Erlasssammlung Nr. 4.3.2.6.).
-8 Reglement über die Benennung der Diplome und Weiterbildungsmaster im
-Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der BolognaReform (Titelreglement) der Schweizerischen Konferenz der kantonalen
+10
 
-Erziehungsdirektoren EDK, sGS 230.326.
-9 Art. 3 Abs. des 3 Reglements über die Benennung der Diplome und
-Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im
-Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung
-Nr. 4.3.2.6).
-10 Art. 3 Abs. 3 Reglement über die Benennung der Diplome und
-Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im
-Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung
-Nr. 4.3.2.6).
-11 Eingefügt durch Nachtrag.
-12 sGS 216.0.
-13 sGS 216.0.
+8
+
+Vollzug
+
+sGS 216.0.
+
+216.14
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Erlasstitel
+Art. 1
+Art. 2
+Art. 2
+Art. 2bis
+Art. 2ter
+Art. 2quater
+Gliederungstitel 2.
+Gliederungstitel 2.1.
+Art. 3
+Gliederungstitel 2.2.
+Art. 5
+Art. 6
+Art. 9
+Gliederungstitel 2.3.
+Art. 12
+Art. 14
+Gliederungstitel 2.4.
+Art. 15
+Art. 20bis
+Art. 20ter
+Gliederungstitel 4.
+Art. 21
+Art. 23bis
+Art. 23bis
+Gliederungstitel 5.
+Art. 24
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+43–113
+47–120
+47–120
+45–87
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+45–87
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+45–87
+47–120
+47–120
+47–120
+
+Erlassdatum
+11.04.2008
+14.06.2012
+14.06.2012
+29.04.2010
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+29.04.2010
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+29.04.2010
+14.06.2012
+14.06.2012
+14.06.2012
+
+Vollzugsbeginn
+01.09.2007
+01.09.2012
+01.09.2012
+keine Angabe
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+keine Angabe
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+keine Angabe
+01.09.2012
+01.09.2012
+01.09.2012
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+nGS-Fundstelle
+43–113
+45–87
+45–87
+45–87
+47–120
+47–120
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+11.04.2008
+29.04.2010
+29.04.2010
+29.04.2010
+14.06.2012
+14.06.2012
+
+Vollzugsbeginn
+01.09.2007
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2012
+01.09.2012
+
+Bestimmung
+Erlass
+Art. 2
+Art. 12
+Art. 23bis
+Erlasstitel
+Art. 1
+
+9
+
+216.14
+Erlassdatum
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+14.06.2012
+
+10
+
+Vollzugsbeginn
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+
+Bestimmung
+Art. 2
+Art. 2bis
+Art. 2ter
+Art. 2quater
+Gliederungstitel 2.
+Gliederungstitel 2.1.
+Art. 3
+Gliederungstitel 2.2.
+Art. 5
+Art. 6
+Art. 9
+Gliederungstitel 2.3.
+Art. 14
+Gliederungstitel 2.4.
+Art. 15
+Art. 20bis
+Art. 20ter
+Gliederungstitel 4.
+Art. 21
+Art. 23bis
+Gliederungstitel 5.
+Art. 24
+
+Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
