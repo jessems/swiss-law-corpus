@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Gewährung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/94700/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/94702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -104,10 +104,10 @@ b) die Höhe der Beiträge für Grundbildungen auf tertiärer Stufe sowie für
 Ausbildungen in Privatschulen wird bei Stipendien aufgrund der
 Berechnungstabelle „Stipendien“ und bei Darlehen aufgrund der
 Berechnungstabelle „Darlehen“ festgesetzt; von diesem Betrag werden 80
-Prozent aus der Berechnung „Stipendien“ und 20 Prozent aus der
+Prozent aus der Berechnung „Stipendien“ und zwölf Prozent aus der
 Berechnung „Darlehen“ als finanzielle Hilfe ausgerichtet; die Summe der
 Beträge dürfen den in Anhang I festgelegten Höchstbetrag nicht
-übersteigen;
+übersteigen; 1
 c) bei einer Ausbildungsdauer, welche die ordentliche Studienzeit um mehr
 als zwei Semester überschreitet, als auch bei berufsbegleitenden
 Weiterbildungen, universitären Zweitstudien, Nachdiplomstudien,
@@ -307,21 +307,31 @@ So beschlossen im Staatsrat zu Sitten, den 24. Juni 2011.
 416.100
 -6Der Präsident des Staatsrats: Jacques Melly
 Der Staatskanzler: Philipp Spörri
+Titel und Änderungen
+1
+
+Änderung vom 20.06.2012
+
+Veröffentlichung
+Abl. Nr. 27/2011
+Abl. Nr. 27/2012
+
+Inkrafftreten
+1.07.2011
+1.09.2012
 
 416.100
 -7-
 
-Anhang I
+I
 Maximale Beträge
 
 Folgende Beträge werden maximal für Stipendien und Darlehen
 gewährt:
 Art der Ausbildung
 
-Für die Berechnung
-massgebende
+Für die Berechnung massgebende
 Maximalbeträge
-
 a) Vorbereitung zur Ausbildung unter der
 Bedingung, dass diese nach Abschluss der
 obligatorischen Schulzeit erfolgt;
@@ -346,17 +356,23 @@ Kantons
 b) Studenten der HES-SO Wallis und angegliederte
 kantonale Schulen;
 - Ausbildung am Wohnort
-5'000 Franken
+4'000 Franken 1
 - Mittagessen zu Hause verbunden mit
-6'000 Franken
 Reisekosten
 - Mittagessen auswärts
-8'500 Franken
+
+5'000 Franken 1
+
 - Unterkunft und Verpflegung ausserhalb der
-14'700 Franken
 Familie
 c) tertiäre Ausbildung ausserhalb des Kantons
-16'000 Franken
+
+13'700 Franken 1
+
+7'500 Franken 1
+
+15'000 Franken 1
+
 d) Absolvieren Lehrlinge oder Studenten eine Ausbildung, bei der das
 Schulgeld den Betrag von 6'000 Franken übersteigt, so wird der
 Höchstansatz um 75 Prozent des diesen Betrag übersteigenden
@@ -369,11 +385,12 @@ Wallis ansässigen Schule berücksichtigt.
 416.100
 -8-
 
-Anhang II
-Tabelle für die Berechnung der Elternbeiträge
+II
+Tabelle für die Berechnung der Elternbeiträge 1
 Massgebendes
 Einkommen in Franken
-26'000
+20'000
+25'000
 30'000
 35'000
 40'000
@@ -388,52 +405,45 @@ Einkommen in Franken
 85'000
 90'000
 95'000
-100'000
-105'000
-110'000
-115'000 und mehr
+100'000 und höher
 
 Powered by TCPDF (www.tcpdf.org)
 
 Beitrag der Eltern in Franken
 Für Stipendien
-278
-1'533
-3'280
-5'100
-6'982
-9'110
-12'202
-15'502
-18'986
-22'313
-25'296
-28'899
-32'899
-37'149
-41'649
-46'149
-50'649
-55'149
-50 %
+1'955
+3'908
+5'861
+7'832
+10'232
+13'492
+16'944
+20'308
+23'676
+26'879
+30'499
+34'599
+38'949
+43'449
+47'949
+52'449
+55 %
 
 Für Darlehen
-222
-1'226
-2'624
-4'080
-5'585
-7'288
-9'761
-12'401
-15'188
-17'850
-20'236
-23'119
-26'319
-29'719
-33'319
-36'919
-40'519
-44'119
-40 %
+1'564
+3'126
+4'688
+6'265
+8'185
+10'793
+13'555
+16'246
+18'940
+21'503
+24'399
+27'679
+31'159
+34'759
+38'359
+41'959
+44 %
