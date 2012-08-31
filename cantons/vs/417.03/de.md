@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "de"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/94307/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/94308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ PH: Pädagogische Hochschule, Brig und St. Maurice.
 Es regelt auch die Besoldungsklassen der Obersten Schulleitung der
 FH-Wallis.
 3
-Die Besoldung des administrativen und technischen Personals sowie der
+Die Besoldung des administrativen und des technischen Personals sowie der
 Mitglieder des Mittelbaus der FH-Wallis ist im Gesetz betreffend die
-Besoldung der Beamten und Angestellten des Staates Wallis geregelt. Dies
-gilt auch für das administrative und technische Personal der PH.
+Besoldung des Staatspersonals geregelt. Dies gilt auch für das administrative
+und das technische Personal der PH. 8
 4
 Jede Bezeichnung der Person oder der Funktion gilt unterschiedslos für Frau
 und Mann.
@@ -134,16 +134,9 @@ Verschiedene Zulagen
 1
 
 Das Personal erhält zusätzlich zu seiner Grundbesoldung die Sozial- und
-Teuerungszulagen, sowie das Gehalt bei Krankheit und Unfall entsprechend
-den Bestimmungen über die Besoldung der Beamten und Angestellten des
-Staates
-Wallis
-sowie
-des
-Personals
-mit
-privatrechtlichem
-Anstellungsverhältnis.
+Teuerungszulagen sowie das Gehalt bei Krankheit und Unfall entsprechend
+den Bestimmungen über die Besoldung des Staatspersonals sowie des
+Personals mit privatrechtlichem Anstellungsverhältnis. 8
 2
 Die Besoldungskumulation ist untersagt. Vorbehalten bleiben die
 Entschädigungen nach den durch den Staatsrat festgesetzten Ansätzen für
@@ -195,20 +188,20 @@ Die jährliche Besoldung der Lehrkräfte des
 Ausbildungszentrums wird wie folgt festgesetzt:
 Minimum
 a) Direktor
-96 319.--
+96 319.-b) Ausbildungsleiter
+84 530.--
 
 sozialpädagogischen
 Maximum
-139 663.--
+139 663.-122 568.--
 
 417.03
--4b) Ausbildungsleiter
-c) Fachlehrer und Lehrbeauftragter
+-4c) Fachlehrer und Lehrbeauftragter
 d) Gastdozent
 
 e) Assistent
 
-84 530.-122 568.-84 530.-122 568.-Wird von Fall zu Fall durch das
+84 530.-122 568.-Wird von Fall zu Fall durch das
 Departement für Erziehung, Kultur
 und Sport (nachfolgend Departement)
 bestimmt
@@ -243,10 +236,12 @@ Art. 8 bis 11 7
 Aufgehoben
 
 4. Abschnitt:
+1,4
 
 Lehrkräfte der HFW
 
-Art. 12 1,4 Besoldungstabelle
+Art. 12
+Besoldungstabelle
 Die jährliche Besoldung der Lehrkräfte der Höheren Fachschule für
 Wirtschaftsinformatik wird wie folgt festgelegt:
 Minimum
@@ -257,12 +252,12 @@ a) Direktor
 84 530.-122 568.-d) Hilfslehrer
 84 530.-122 568.-e)Gastdozent
 Wird von Fall zu Fall durch das
+Departement bestimmt
 
 417.03
--5Departement bestimmt
-36 000.--
+-5f) Assistent
 
-f) Assistent
+36 000.--
 
 60 728.--
 
@@ -282,11 +277,14 @@ ihrer Ausbildung unter Berücksichtigung von Artikel 12, Buchstabe f von Fall
 zu Fall festgelegt.
 
 5. Abschnitt:
+Art. 16
+1
+
+1,4
 
 Personal der FH-Wallis
 
-Art. 16 1,4 Besoldungstabelle
-1
+Besoldungstabelle
 
 Die jährliche Besoldung des Personals der FH-Wallis wird wie folgt
 festgesetzt (Nomenklatur gemäss dem Gesetz über das Dienstverhältnis des
@@ -322,10 +320,10 @@ Ausführungsmodalitäten in einer Verordnung.
 FH-Dozenten, die gemäss Artikel 4, Absatz 2 des Gesetzes über das
 Dienstverhältnis des Personals der FH-Wallis andere Aufgaben übernehmen,
 können zusätzlich zu dem in der Besoldungstabelle vorgesehenen Gehalt vom
+Staatsrat eine Entschädigung erhalten, die bis zu fünf Prozent des
 
 417.03
--6Staatsrat eine Entschädigung erhalten, die bis zu fünf Prozent des
-Höchstgehalts eines FH-Dozenten ausmachen kann. Diese Entschädigung ist
+-6Höchstgehalts eines FH-Dozenten ausmachen kann. Diese Entschädigung ist
 keine Gehaltskomponente und daher nicht beitragspflichtig an die
 Ruhegehaltskasse.
 Art. 17 4
@@ -446,68 +444,51 @@ Die Schriftführer: Peter Amherd, Antoine Burrin
 
 417.03
 -8Titel und Änderungen
-
-Veröffentlichung
-
-G über die Besoldung des Lehrpersonals der
-Lehranstalten des Kantons Wallis für eine
-höhere berufliche Ausbildung vom 17.
-November 1988
 1
-Änderung vom 20. Juni 1990: n.: Art. 3bis,
-3ter, 24bis, n.W.: Art. 2 bis 4, 8, 12, 16, 20, 24
-2
-Änderung vom 12. November 1993: a.: Art.
-25bis
-3
-Änderung vom 20. Juni 1995: n.: Art. 2bis,
-2ter, 3c, 3d, 3e, 5bis; n.W.: Art. 1 bis 3, 3bis,
-3ter, 24bis, 25 bis 27
-4
-Änderung vom 27. September 2000: a.: Art.
-19, 23; n.: Art. 25; n.W : Art. 1, 2, 2ter, 3, 3b,
-3c, 4, 8, 12, 15, 16, 17, 18, 20, 21, 22, 24
 
-GS/VS 1988, 97
+Änderung vom 20.06.1990
+Änderung vom 12.11.1993
+3
+Änderung vom 20.06.1995
+4
+Änderung vom 27.09. 2000
+2
 
 5
 
-Änderung vom 8. November 2007: n.W.: Art.
-1
-6
-Änderung vom 11. September 2008: n.W.:
-Art. 2, 3b
+Änderung vom 8.11.2007
+Änderung vom 11.09.2008
 7
-Änderung vom 17. Juni 2010: a.: Art. 8-11; n.
-W.: Art. 1
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Änderung vom 17.06.2010
+8
+Fassung gemäss Art. 92 Ziff. 4 des Gesetzes
+über das Personal der obligatorischen Schulzeit
+und der allgemeinen Mittelschule und
+Berufsfachschule vom 14.09.2011
+6
 
 Powered by TCPDF (www.tcpdf.org)
 
+Veröffentlichung
+
 Inkrafftreten
 
+GS/VS 1988, 97
 GS/VS 1990, 58
-
-1.9.1990
-
 GS/VS 1993, 38
-
-1.1.1994
-
 GS/VS 1995, 45
-
-1.1.1996
-
 GS/VS 2001, 27
 
+1.09.1990
+1.01.1994
+1.01.1996
+
 Abl. Nr. 49/2007
-
-1.4.2008
-
 Abl. Nr. 39/2008
-
-1.1.2009
-
 Abl. Nr. 28/2010
+Abl. Nr. 38/2011
 
+1.04.2008
+1.01.2009
 1.10.2010
+1.09.2011

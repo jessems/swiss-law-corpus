@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "fr"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/94307/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/94308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
 format: "pdf"
 ---
@@ -43,9 +43,9 @@ Elle fixe également le plan de classement de la direction générale de la
 HES-Valais.
 3
 Le traitement du personnel administratif, technique et des membres du corps
-intermédiaire de la HES-Valais est fixé par la loi sur le traitement des
-fonctionnaires et employés de l'Etat du Valais. Il en va de même du personnel
-administratif et technique de la HEP.
+intermédiaire de la HES-Valais est fixé par la loi sur le traitement du
+personnel de l'Etat. Il en va de même du personnel administratif et technique
+de la HEP. 8
 4
 Toute désignation de personnes, de statut ou de fonction s'entend
 indifféremment au féminin et au masculin.
@@ -127,15 +127,15 @@ Allocations diverses
 
 Le personnel perçoit, en sus du traitement de base, les allocations sociales et
 de renchérissement, et le traitement en cas de maladie et d'accident
-conformément aux dispositions réglant le traitement des fonctionnaires et
-employés de l'Etat du Valais et du personnel engagé par contrat de droit privé.
+conformément aux dispositions réglant le traitement du personnel de l'Etat et
+du personnel engagé par contrat de droit privé. 8
 2
 Le cumul des traitements est interdit. Demeure réservé le versement
 d'honoraires fixé par le Conseil d'Etat pour les activités supplémentaires
-demandées ou approuvées par le département et accomplies en dehors du
 
 417.03
--3cahier des charges et du temps normal de travail.
+-3demandées ou approuvées par le département et accomplies en dehors du
+cahier des charges et du temps normal de travail.
 Art. 3c 3,4 Réduction d'activité
 1
 
@@ -176,7 +176,10 @@ Section 2:
 
 Personnel enseignant du CFPS
 
-Art. 4 1,4 Plan de classsement
+1,4
+
+Art. 4
+Plan de classsement
 Le traitement annuel du corps enseignant du Centre de formation pédagogique
 et sociale est fixé comme il suit:
 Minimum
@@ -419,27 +422,26 @@ novembre 1988.
 Le président du Grand Conseil: Wilhelm Schnyder
 Les secrétaires: Antoine Burrin, Peter Amherd
 Intitulé et modifications
-L fixant le traitement du corps enseignant
-des écoles de formation professionnelle
-supérieure en Valais du 17 novembre 1988
 1
-modification du 20 juin 1990: n.: art. 3bis,
-3ter, 24bis, 25bis: n.t.: art. 2 à 4, 8, 12, 16, 20,
-24.
+
+Modification du 20.06.1990
 2
-modification du 12 novembre 1993: a.: art.:
-25bis
+Modification du 12.11.1993
 3
-modification du 20 juin 1995: n.: art. 2bis,
-2ter, 3c, 3d, 3e, 5bis; n.t.: art. 1 à 3, 3a, 3b,
-24bis, 25 à 27.
+Modification du 20.06.1995
 4
-modification du 27 septembre 2000: a.: art.
-19, 23; n.: art. 25; n.t.: art. 1, 2, 2ter, 3, 3b, 3c,
-4, 8, 12, 16, 17, 18, 20, 21, 22
+Modification du 27.09.2000
+
 5
 
-modification du 8 novembre 2007: n.t.: art. 1
+Modification du 8.11.2007
+Modification du 11.09.2008
+7
+Modification du 17.06.2010
+8
+Nouvelle teneur selon l'art. 92 ch. 4 de la loi
+sur le personnel de la scolarité obligatoire et de
+6
 
 Publication
 
@@ -448,39 +450,26 @@ vigueur
 
 RO/VS 1988, 95
 RO/VS 1990, 65
-
-1.9.1990
-
 RO/VS 1993, 33
-
-1.1.1994
-
 RO/VS 1995, 43
-
-1.1.1996
-
 RO/VS 2001, 26
 
-417.03
--86
-
-modification du 11 septembre 2008: n.t.: art.
-2, 3b
-7
-modification du 17 juin 2010: a.: art. 8-11; n.
-t.: art. 1
-a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
-
-Powered by TCPDF (www.tcpdf.org)
+1.09.1990
+1.01.1994
+1.01.1996
 
 BO No 49/2007
-
-1.4.2008
-
 BO No 39/2008
-
-1.1.2009
-
 BO No 28/2010
+BO No 38/2011
 
+1.04.2008
+1.01.2009
 1.10.2010
+1.09.2012
+
+417.03
+-8l'enseignement secondaire du deuxième degré
+général et professionnel du 14.09.2011
+
+Powered by TCPDF (www.tcpdf.org)
