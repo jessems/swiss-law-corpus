@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2925"
 title: "VERORDNUNG über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/86923/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/86924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17650"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 VERORDNUNG
 über die Gebühren an der Pädagogischen Hochschule Zentralschweiz
 (PHZ-Gebührenverordnung) 1
-(vom 1. Dezember 2008) 2
+(vom 1. Dezember 2008; Stand am 1. September 2012) 2
 
 ___________
 1
