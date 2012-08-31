@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.100"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/16395/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/16396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3807"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum ZGB
 
 Gesetz betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches 1)
-Vom 27. April 1911 (Stand 1. Januar 2012)
+Vom 27. April 1911 (Stand 1. September 2012)
 Der Grosse Rat des Kantons Basel-Stadt
 hat zur Einführung des Schweizerischen Zivilgesetzbuches vom 10.
 Dezember 1907 2) unter Anschluss an dessen Anordnung und Reihenfolge
@@ -1101,7 +1101,7 @@ Ergänzungserlasse zum Bundeszivilrecht
 
 3. Abteilung: Die Vormundschaft
 10. Titel: Die allgemeine Ordnung der Vormundschaft
-1. Abschnitt: Die vormundschaftlichen Organe
+1. Abschnitt (10. Titel): Die vormundschaftlichen Organe
 § 73. 115)
 
 I. Vormundschaftsbehörde
@@ -1170,7 +1170,7 @@ vermögenslos sind oder nur unzureichendes Vermögen besitzen, sowie über Kinde
 ist. 125)
 1
 
-2. Abschnitt: Die Bevormundungsfälle
+2. Abschnitt (10. Titel): Die Bevormundungsfälle
 10.2.I. Entmündigung, Zuständigkeit und Verfahren
 § 83. 126)
 
@@ -1232,7 +1232,7 @@ Hauptentscheid zuständige Behörde nicht das Armenrecht bewilligt
 hat.
 1
 
-3. Abschnitt: Die Zuständigkeit
+3. Abschnitt (10. Titel): Die Zuständigkeit
 § 87.
 
 Wohnsitzwechsel (ZGB 377)
@@ -1252,7 +1252,7 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-4. Abschnitt: Die Bestellung des Vormunds
+4. Abschnitt (10. Titel): Die Bestellung des Vormunds
 10.4.I. Anstalts- und Amtsvormund (ZGB 380, 381)
 § 88.
 Für die Anstalts- und die Amtsvormundschaft gelten die Bestimmungen von § 82 des Einführungsgesetzes.
@@ -1304,7 +1304,7 @@ dass er die Vormundschaft nach bestem Wissen und Gewissen führen
 werde.
 1
 
-5. Abschnitt: Die Beistandschaft
+5. Abschnitt (10. Titel): Die Beistandschaft
 10.5.I. Beistandschaft behufs Vermögensfürsorge (ZGB 393)
 § 93.
 Fehlt einem Vermögen die nötige Verwaltung, so sind zur Anzeige
@@ -1358,7 +1358,7 @@ wenn es einen Vorschlag ablehnt, so ist ein neuer Vorschlag einzureichen.
 1
 
 11. Titel: Die Führung der Vormundschaft
-1. Abschnitt: Das Amt des Vormunds
+1. Abschnitt (11. Titel): Das Amt des Vormunds
 11.1.I. Übernahme des Amtes
 § 95.
 
@@ -1591,8 +1591,10 @@ Anstaltsvorsteher fallen an den Staat, Entschädigungen der Vorsteher
 anderer Anstalten an die Anstalt, an der sie tätig sind.
 1
 
-2. Abschnitt: Das Amt des Beistandes (ZGB 417–419) 136)
-3. Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden
+2. Abschnitt (11. Titel): Das Amt des Beistandes (ZGB 417–
+419) 136)
+3. Abschnitt (11. Titel): Die Mitwirkung der vormundschaftlichen
+Behörden
 11.3.I. Beschwerden und Zustimmungsgesuch (ZGB 420–422,
 425)
 § 109.
@@ -1624,8 +1626,8 @@ für ihre Verrichtungen zu erhebenden Gebühren trifft nach vorgängigem Bericht
 Verordnungswege.
 1
 
-4. Abschnitt: Die Verantwortlichkeit der vormundschaftlichen
-Organe
+4. Abschnitt (11. Titel): Die Verantwortlichkeit der
+vormundschaftlichen Organe
 § 112.
 
 Haftung des Kantons (ZGB 427)
@@ -2436,6 +2438,10 @@ Für die Verbindungen von neu geschaffenen Parzellen mit dem öffentlichen Stras
 
 2. Heimatschutz
 
+§ 177. 174)
+
+3. Vermessungen und Vermarkungen
+
 § 173: Abs. 1 (früher Abs. 4) in der Fassung des HBG vom 11. 5. 1939; Abs. 2
 (früher Abs. 5) in der Fassung von § 187 des Bau- und Planungsgesetzes vom
 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100); Abs. 1–3 aufgehoben
@@ -2450,33 +2456,21 @@ und 2 wurden.
 Titel ergänzt durch G vom 11. 2. 1954.
 173)
 § 176 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+174)
+§ 177 aufgehoben durch Abschn. 5 des Geoinformationsgesetzes (KGeolG)
+vom 16. 11. 2011 (wirksam seit 1. 9. 2012, SG 214.300, Geschäftsnr. 11.0028).
 170)
 
 46
 
 Einführungsgesetz zum ZGB
 
-§ 177.
-
 211.100
 
-3. Vermessungen und Vermarkungen
-
-Die Grundeigentümer haben dem Vermessungs- und Vermarkungspersonal das Betreten ihrer Grundstücke zu Vermessungs- und
-Vermarkungszwecken zu gestatten. Hiebei ist tunlichst auf die Interessen der Grundeigentümer Rücksicht zu nehmen.
-2
-Die Grundeigentümer sind ohne Anspruch auf Entschädigung verpflichtet zu dulden, dass auf ihren Grundstücken Vorrichtungen zur
-Bezeichnung von Triangulationspunkten und Vermessungsfixpunkten
-angebracht und dass die Grenzen ihrer Liegenschaften mit Grenzzeichen vermarkt werden. Sie haben diese Vorrichtungen und Grenzzeichen vor Schaden zu wahren und von allfälligen Beschädigungen dem
-Grundbuchamte Mitteilung zu machen.
-3
-Das Bestehen von Vermessungszeichen kann aufgrund eines Regierungsratsbeschlusses im Grundbuch angemerkt werden.
-1
-
 19.VII.4. Bodenverbesserung und dauernde
-Bodenverschiebungen (ZGB 703) 174)
+Bodenverschiebungen (ZGB 703) 175)
 A. Anlage von Feldwegen
-§ 178. 175)
+§ 178. 176)
 Feldwege sind wenigstens 2,5 m und höchstens 3,5 m breit anzulegen. Einfriedungen müssen einen Mindestabstand von 2,5 m zur Wegmitte einhalten.
 2
 Können sich die beteiligten Grundeigentümer nicht einigen, werden
@@ -2489,31 +2483,12 @@ Die Beteiligten tragen sämtliche Kosten.
 1
 
 B. Zusammenlegungen
-§ 179. 176)
+§ 179. 177)
 
 a) Wald und landwirtschaftliche Grundstücke
 
 Die Vorschriften des Bau- und Planungsgesetzes sind auf die Zusammenlegung von Wald und landwirtschaftlichen Gütern (Äcker, Wiesen, Pflanzland und Rebstücke) mit folgenden Abweichungen entsprechend anwendbar:
-1
-
-4. Titel in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15.
-7. 2001).
-§ 178 in der Fassung von § 187 des Bau- und Planungsgesetzes vom 17. 11.
-1999 (wirksam seit 1. 1. 2001, SG 730.100).
-176)
-§ 179: Abs. 1 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam
-seit 15. 7. 2001); Abs. 2–4 in der Fassung von § 57 des G über Bodenordnungsmassnahmen vom 20. 11. 1969: Änderung vom 21. 5. 1981, in Kraft seit
-14. 8. 1981.
-174)
-
-175)
-
-47
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
+2
 Wird die Zusammenlegung von landwirtschaftlichen Gütern vom
 Gemeinderat der Gemeinde, in welcher die zusammenzulegenden
 Grundstücke liegen, oder von einem Sechstel der beteiligten Grundeigentümer oder von Grundeigentümern, die zusammen wenigstens
@@ -2524,25 +2499,44 @@ gezählt. Das Protokoll über die Abstimmung ist dem Antrag der Versammlung an d
 fünf Tagen nach dem Abstimmungstag wegen Formwidrigkeiten bei
 der Einberufung und Abstimmung schriftlich Einsprache erhoben
 werden.
-3
+1
+
+4. Titel in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15.
+7. 2001).
+§ 178 in der Fassung von § 187 des Bau- und Planungsgesetzes vom 17. 11.
+1999 (wirksam seit 1. 1. 2001, SG 730.100).
+177)
+§ 179: Abs. 1 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam
+seit 15. 7. 2001); Abs. 2–4 in der Fassung von § 57 des G über Bodenordnungsmassnahmen vom 20. 11. 1969: Änderung vom 21. 5. 1981, in Kraft seit
+14. 8. 1981.
+175)
+
+176)
+
+47
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 Über Waldzusammenlegungen entscheidet der Regierungsrat nach
 der Gesetzgebung über die Forstpolizei.
 4
 Von der Übernahme einer neuen Parzelle sind die Grundeigentümer
 ausgeschlossen, die bei der Verteilung ein Stück unter fünf Aren erhalten würden. Für Reben und Pflanzland beträgt das Mindestmass
 1½Aren und für Waldgrundstücke 18 Aren.
-2
+3
 
 § 180
 
-b) Baugebiet 177)
+b) Baugebiet 178)
 
 Für das Umlegungsverfahren zur Herbeiführung einer günstigeren
 Parzelleneinteilung in bebauten oder unbebauten Gebieten gelten die
 Vorschriften des kantonalen Bau- und Planungsgesetzes.
 1
 
-§ 180a. 178)
+§ 180a. 179)
 
 c) Rutschungsgebiet
 
@@ -2553,26 +2547,11 @@ Die Vorschriften des Bau- und Planungsgesetzes über die Landumlegung und die Gr
 1
 
 19.VIII. Quellen und Brunnen
-§ 181. 179)
+§ 181. 180)
 
 1. Fortleitung von Quellen (ZGB 705)
 
-§ 180 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15.
-7. 2001).
-§ 180a eingefügt durch Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
-2001).
-179)
-§ 181 aufgehoben durch § 9 des Wassernutzungsgesetzes vom 15. 12. 1983
-(wirksam seit 29. 1. 1984).
-177)
-
-178)
-
-48
-
-Einführungsgesetz zum ZGB
-
-§ 182. 180)
+§ 182. 181)
 
 2. Notbrunnen (ZGB 710)
 
@@ -2581,12 +2560,30 @@ Einführungsgesetz zum ZGB
 3. Pflicht zur Abtretung von Wasser und Boden für
 Trinkwasserversorgung (ZGB 711, 712)
 
-211.100
-
 Für den Anspruch auf Abtretung von Quellen und dergleichen zu
 Wasserversorgungen oder andern Unternehmungen des allgemeinen
 Wohls sind die Grundsätze und das Verfahren des kantonalen Enteignungsrechts massgebend.
 1
+
+§ 180 in der Fassung von Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15.
+7. 2001).
+§ 180a eingefügt durch Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 15. 7.
+2001).
+180)
+§ 181 aufgehoben durch § 9 des Wassernutzungsgesetzes vom 15. 12. 1983
+(wirksam seit 29. 1. 1984).
+181)
+§ 182 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+178)
+
+179)
+
+48
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 20. Titel: Das Fahrniseigentum
 20.I. Eigentumsvorbehalt (ZGB 715)
@@ -2596,7 +2593,7 @@ Zivilgericht zu erlassendes Reglement geordnet.
 1
 
 20.II. Fund (ZGB 720-722, 725)
-§ 185. 181)
+§ 185. 182)
 Die Entgegennahme von Fundanzeigen obliegt in den Landgemeinden den Polizeiposten, in der Stadt dem Fundbüro des zuständigen
 Departements.
 2
@@ -2616,12 +2613,8 @@ Der Regierungsrat regelt die Einzelheiten sowie die Gebühren auf
 dem Verordnungswege.
 4
 
-180)
+182)
 
-181)
-
-§ 182 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 § 185: Abs. 1, 2 und 5 in der Fassung von Abschn. II. 3. des GRB vom 10. 12.
 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01); Abs. 3 aufgehoben
 durch denselben GRB; Abs. 4 in der Fassung von § 53 Ziff. 15 des Organisationsgesetzes vom 22. 4. 1976.
@@ -2636,11 +2629,11 @@ Ergänzungserlasse zum Bundeszivilrecht
 21. Titel: Die Dienstbarkeiten und Grundlasten
 21.I. Sicherstellung des Eigentümers durch den Nutzniesser (ZGB
 760-762)
-§ 186. 182)
+§ 186. 183)
 
 21.II. Öffentlich-rechtliche Grundlasten (ZGB 784)
-§ 187. 183)
-§ 188. 184)
+§ 187. 184)
+§ 188. 185)
 Ohne Eintragung im Grundbuch sind öffentlich-rechtliche Grundlasten die Ansprüche auf:
 1.
 die Prämien und die Schatzungsgebühren der kantonalen Gebäudeversicherung;
@@ -2666,7 +2659,7 @@ Baumschutzgesetz;
 § 186 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 § 187 samt Untertitel 1. aufgehoben durch § 187 des Bau- und Planungsge setzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
-184)
+185)
 § 188: Abs. 1 Ziff. 2, 3, 4 und 6 in der Fassung von § 187 des Bau- und Pla nungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100); Abs. 1
 Ziff. 5 (beigefügt durch G vom 1. 9. 1949) in der Fassung von Ziff. II des
 GRB vom 24. 1. 2001 (wirksam seit 15. 7. 2001); Abs. 1 Ziff. 7 (eingefügt
@@ -2676,9 +2669,9 @@ Nr. 09.0476.01, Kommissionsbericht Nr. 09.0476.02); Abs. 1 Ziff. 8 beigefügt
 durch Ziff. II des GRB vom 3. 2. 2010 (wirksam seit 21. 3. 2010, Ratschlag
 Nr. 08.1544.01); Abs. 2 und 3 beigefügt durch das erstgenannte G vom 17. 11.
 1999.
-182)
-
 183)
+
+184)
 
 50
 
@@ -2694,12 +2687,12 @@ Die Grundlasten umfassen auch Verzugszinsen und Betreibungskosten. Sie gehen den
 3
 Bei Stundung, Zahlungsverzug oder aufgrund besonderer Vorschrift
 sind die Grundlasten im Grundbuch anzumerken. Bei fehlender Anmerkung erlischt der Anspruch, wenn das Grundstück nach sechs Monaten die Hand ändert.
-§ 189. 185)
-§ 189a. 186)
+§ 189. 186)
+§ 189a. 187)
 
 22. Titel: Das Grundpfand
 22.I. Unverpfändbare Grundstücke (ZGB 796)
-§ 190. 187)
+§ 190. 188)
 Nicht verpfändet werden dürfen diejenigen Grundstücke des Staates,
 der Einwohner- und der Bürgergemeinden, welche den Zwecken dieser Körperschaften unmittelbar mit ihrem Gebrauchswert dienen, sei
 es, dass sie kraft besonderer Widmung der zuständigen Behörde zur
@@ -2710,33 +2703,33 @@ Geldbedürfnisse jener Körperschaften bestimmt sind.
 1
 
 22.II. Massregeln bei Wertverminderung des Grundpfandes
-§ 191. 188)
+§ 191. 189)
 
 1. Verbotsverfahren und richterliche Ermächtigung zu
 zweckdienlichen Vorkehrungen (ZGB 808)
 
-§ 192. 189)
+§ 192. 190)
 
 2. Sicherung und Wiederherstellung (ZGB 809)
 
 § 189 aufgehoben durch § 187 des Bau- und Planungsgesetzes vom 17. 11.
 1999 (wirksam seit 1. 1. 2001, SG 730.100).
-186)
-§ 189a (eingefügt durch G vom 7. 4. 1927) aufgehoben durch § 187 des Bauund Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
 187)
-§ 190 in der Fassung des G vom 11. 2. 1932.
+§ 189a (eingefügt durch G vom 7. 4. 1927) aufgehoben durch § 187 des Bauund Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
 188)
+§ 190 in der Fassung des G vom 11. 2. 1932.
+189)
 § 191 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-189)
+190)
 § 192 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915.
-185)
+186)
 
 51
 
 211.100
-§ 193. 190)
+§ 193. 191)
 
 Ergänzungserlasse zum Bundeszivilrecht
 
@@ -2761,14 +2754,14 @@ den Einzelfall bestellten Dreierkommission zum Bericht. Für die
 Schätzung von Grundstücken im Stadtbezirk betraut der Regierungsrat eine Dreierkommission mit der Berichterstattung. Für den Bauwert der Gebäulichkeiten ist die Brandversicherungssumme massgebend.
 3
 Aufgrund der von den Schätzern zu unterzeichnenden Berichte entscheidet der Regierungsrat endgültig nach vorgängigem Referat des
-zuständigen Departements und stellt die Schätzungsurkunde aus. 191)
+zuständigen Departements und stellt die Schätzungsurkunde aus. 192)
 4
 Die Schätzer beziehen die für die Expropriationskommission vorgesehenen Gebühren. Die Schätzungskosten sind von demjenigen zu
 tragen, der die Schätzung verlangt hat.
 1
 
 22.V. Ausfertigung von Schuldbrief und Gült (ZGB 857)
-§ 196. 192)
+§ 196. 193)
 Schuldbrief und Gült bedürfen der Unterschrift des Grundbuchverwalters und eines baselstädtischen Notars.
 1
 
@@ -2776,13 +2769,13 @@ Schuldbrief und Gült bedürfen der Unterschrift des Grundbuchverwalters und ein
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 § 195: Abs. 3 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-192)
+193)
 § 196: Abs. 4 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01). Aufgrund des revidierten
 Art. 857 Abs. 2 ZGB (wirksam seit 1. 1. 1994) entfällt die Prüfung und Unterzeichnung des Schuldbriefes bzw. des Gülttitels durch einen Notar.
-190)
-
 191)
+
+192)
 
 52
 
@@ -2804,7 +2797,7 @@ das Grundbuch zuständig ist.
 
 22.VI. Stellvertreter des Gläubigers bei Schuldbrief und Gült
 (ZGB 860 Abs. 3)
-§ 197. 193)
+§ 197. 194)
 Fällt die Vollmacht einer bei Errichtung eines Schuldbriefs oder einer Gült bestellten bevollmächtigten Person dahin, so trifft, wenn sich
 die Parteien nicht einigen, auf Gesuch hin eine Zivilgerichtspräsidentin oder ein Zivilgerichtspräsident als Einzelrichterin bzw.
 Einzelrichter die nötigen Anordnungen.
@@ -2824,7 +2817,7 @@ Zivilgerichts.
 Der Kassier darf Hinterlegungen nur aufgrund der Spezialbewilligung eines Zivilgerichtspräsidenten entgegennehmen.
 1
 
-193)
+194)
 
 § 197 in der Fassung von § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
@@ -2837,12 +2830,12 @@ Ergänzungserlasse zum Bundeszivilrecht
 
 22.VIII. Kraftloserklärung von Titeln und Coupons bei Gült und
 Schuldbrief (ZGB 870, 871)
-§ 199. 194)
+§ 199. 195)
 
 22.IX. Überwachung der Auslosung und Tilgung bei
 Anleihensobligationen mit Gültsicherung und bei Seriengülten
 (ZGB 882)
-§ 200. 195)
+§ 200. 196)
 Für die Überwachung der Auslosungen und der Tilgungen bei Anleihensobligationen mit Gültsicherung und bei Seriengülten ist das
 vom Regierungsrat für zuständig erklärte Departement verantwortlich. Zu diesem Behuf ist ihm von den getroffenen Anordnungen
 schriftlich Meldung zu erstatten.
@@ -2862,7 +2855,7 @@ Betreibungsamt geführt; nötigenfalls kann der Kantonstierarzt beigezogen werde
 1
 
 23.II. Versatzanstalten (ZGB 907-915)
-§ 202. 196)
+§ 202. 197)
 Der Regierungsrat kann Vorschriften über das Pfandleihgewerbe erlassen
 1
 
@@ -2870,11 +2863,11 @@ Der Regierungsrat kann Vorschriften über das Pfandleihgewerbe erlassen
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 § 200 Abs. 1 und 2 in der Fassung von Abschn. II. 3. des GRB vom 10. 12.
 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-196)
+197)
 § 202 in der Fassung des GRB vom 19. 1. 2011 (wirksam seit 1. 7. 2011; Geschäftsnr. 10.0282.)
-194)
-
 195)
+
+196)
 
 54
 
@@ -2882,10 +2875,10 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-23.III. Pfandbriefe (ZGB 916-918) 197)
-§ 203. 198)
+23.III. Pfandbriefe (ZGB 916-918) 198)
+§ 203. 199)
 
-3. Abteilung: Besitz und Grundbuch
+3. Abteilung (IV. Teil) Besitz und Grundbuch
 24. Titel: Der Besitz
 Keine Bestimmungen.
 25. Titel: Das Grundbuch
@@ -2902,31 +2895,30 @@ besondere Vorschriften über die Eintragungen der dem
 kantonalen Rechte unterstellten dinglichen Rechte an Grundstücken aufzustellen.
 
 25.II. Grundbuchorganisation
-§ 205. 199)
+§ 205. 200)
 
 1. Grundbuchkreis (ZGB 951)
 
-Der Kanton Basel-Stadt bildet einen Grundbuchkreis mit Sitz in
-Basel.
+Der Kanton Basel-Stadt bildet einen Grundbuchkreis mit Sitz in Basel.
 1
 
-§ 206. 200)
+§ 206. 201)
 
 2. Grundbuchverwaltung und Aufsicht (ZGB 953–957)
 
-Die Vorschriften über die Einrichtung des Grundbuchamtes und des
-Vermessungsamtes sowie die Vorschriften über die Beaufsichtigung
-dieser Ämter werden durch besonderes Gesetz getroffen.
+Der Regierungsrat bestimmt die für die Verwaltung des Grundbuchs
+zuständige Verwaltungseinheit.
 1
 
 ZGB 916-918 aufgehoben durch BG vom 25. 6. 1930.
 § 203 aufgehoben durch G vom 19. 5. 1938.
 § 205 samt Titel in der Fassung des G vom 11. 4. 1929.
-200)
-§ 206 samt Titel in der Fassung des G vom 11. 4. 1929.
-197)
+201)
+§ 206 in der Fassung von Abschn. 5 des Geoinformationsgesetzes (KGeolG)
+vom 16. 11. 2011 (wirksam seit 1. 9. 2012, SG 214.300; Geschäftsnr. 11.0028).
 198)
 199)
+200)
 
 55
 
@@ -2934,54 +2926,77 @@ ZGB 916-918 aufgehoben durch BG vom 25. 6. 1930.
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+Für die Regelung der Organisation der Grundbuchverwaltung gelten, unter Vorbehalt der Vorschriften der Bundesgesetzgebung, die
+allgemeinen Bestimmungen. Der Regierungsrat erlässt ergänzende
+Bestimmungen und regelt die Grundbuchgebühren.
+3
+Das Grundbuch wird mit elektronischer Datenverarbeitung (EDVGrundbuch) geführt.
+4
+Im Übrigen gelten die Bestimmungen des kantonalen Geoinformationsgesetzes (KGeoIG).
+2
+
+§ 206a. 202)
+Die für die Verwaltung des Grundbuchs zuständige Verwaltungseinheit steht unter der Aufsicht des zuständigen Departements; es erlässt
+die hierzu erforderlichen Vorschriften.
+2
+Bei der Beaufsichtigung der für die Grundbuchverwaltung zuständigen Verwaltungseinheiten wirkt die Grundbuchkommission mit. Die
+Grundbuchkommission besteht aus drei Mitgliedern, welche auf Antrag des zuständigen Departements vom Regierungsrat für eine
+Amtsdauer von vier Jahren gewählt werden. Mindestens ein Mitglied
+sollte zur Ausübung des Notariats in Basel-Stadt zugelassen sein.
+1
+
+§ 206b. 203)
+Beschwerden gegen Verfügungen sind innert 30 Tagen seit Zustellung dem zuständigen Departement einzureichen.
+2
+Gegen einen Entscheid des Departements kann innert 30 Tagen
+beim Verwaltungsgericht Rekurs erhoben werden.
+1
+
 25.III. Vorläufige Eintragung auf richterlichen Befehl (ZGB 961,
 966)
-§ 207. 201)
+§ 207. 204)
 
 25.IV. Anmerkung öffentlich-rechtlicher Beschränkungen (ZGB
 962)
-§ 208. 202)
+§ 208. 205)
 Für die Anmerkung der Bauverbote und anderer öffentlichrechtlicher Beschränkungen gelten die Vorschriften der Spezialgesetze und Verordnungen.
 1
 
-25.V. Anmeldungen (ZGB 963; Grundbuchverordnung Art. 20)
-§ 209. 203)
-
-25.Va. Aufhebung und Veränderung der Einträge (ZGB 975,
-976) 204)
-§ 209a. 205)
-
-25.VI. Gerichtliche Anfechtung versehentlicher
-Grundbucheinträge (ZGB 977, Grundbuchverordnung Art. 98
-Abs. 4)
-§ 210. 206)
-Beruht die Unrichtigkeit eines Grundbucheintrags auf einem Versehen einer Mitarbeiterin oder eines Mitarbeiters des Grundbuchamts,
-und muss die Grundbuchverwalterin oder der Grundbuchverwalter
-dafür um gerichtliche Bewilligung nachsuchen, so ist ohne Rücksicht
-auf den Streitwert die Zivilgerichtspräsidentin oder der Zivilgerichtspräsident zuständig.
-1
-
+§ 206a eingefügt durch Abschn. 5 des Geoinformationsgesetzes (KGeolG)
+vom 16. 11. 2011 (wirksam seit 1. 9. 2012, SG 214.300; Geschäftsnr. 11.0028).
+§ 206b eingefügt durch Abschn. 5 des Geoinformationsgesetzes (KGeolG)
+vom 15. 11. 2011 (wirksam seit 1. 9. 2012, SG 214.300; Geschäftsnr. 11.0028).
+204)
 § 207 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-202)
-§ 208 in der Fassung des G vom 15. 12. 1949.
-203)
-§ 209 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-204)
-Untertitel Va. eingefügt durch G vom 9. 10. 1924.
 205)
-§ 209a aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-206)
-§ 210 in der Fassung von § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-201)
+§ 208 in der Fassung des G vom 15. 12. 1949.
+202)
+
+203)
 
 56
 
 Einführungsgesetz zum ZGB
 
 211.100
+
+25.V. Anmeldungen (ZGB 963; Grundbuchverordnung Art. 20)
+§ 209. 206)
+
+25.Va. Aufhebung und Veränderung der Einträge (ZGB 975,
+976) 207)
+§ 209a. 208)
+
+25.VI. Gerichtliche Anfechtung versehentlicher
+Grundbucheinträge (ZGB 977, Grundbuchverordnung Art. 98
+Abs. 4)
+§ 210. 209)
+Beruht die Unrichtigkeit eines Grundbucheintrags auf einem Versehen einer Mitarbeiterin oder eines Mitarbeiters des Grundbuchamts,
+und muss die Grundbuchverwalterin oder der Grundbuchverwalter
+dafür um gerichtliche Bewilligung nachsuchen, so ist ohne Rücksicht
+auf den Streitwert die Zivilgerichtspräsidentin oder der Zivilgerichtspräsident zuständig.
+1
 
 V. Teil: Das Obligationenrecht
 I. (V. Teil) Wildschaden (OR 56 Abs. 3)
@@ -2991,6 +3006,24 @@ Für Wildschaden, der durch ein aus einem Gehege entwichenes jagdbares Tier ange
 Im Übrigen ist für Wildschaden an Bäumen und Pflanzungen der
 Jagdpächter haftbar.
 1
+
+§ 209 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+Untertitel Va. eingefügt durch G vom 9. 10. 1924.
+208)
+§ 209a aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+209)
+§ 210 in der Fassung von § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+206)
+
+207)
+
+57
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 II. (V. Teil) Verjährung (OR 127f.)
 § 212.
@@ -3006,51 +3039,60 @@ Forderungen aus dem Kleinvertriebe geistiger Getränke einschliesslich der Forde
 von zehn Franken Recht zu halten.
 1
 
-IIIbis. (V. Teil) Trödelgewerbe 207)
-§ 213a. 208)
+IIIbis. (V. Teil) Trödelgewerbe 210)
+§ 213a. 211)
 Der Regierungsrat kann Vorschriften über den gewerbsmässigen
 Handel mit gebrauchten Gegenständen, Altmetallen und Metallabfällen (Trödelgewerbe) erlassen.
 2
 Er kann den Betrieb eines Trödelgewerbes namentlich einer Meldeund Buchführungspflicht unterstellen und Geschäfte mit Minderjährigen untersagen.
 1
 
-Untertitel IIIbis eingefügt durch GRB vom 19. 1. 2011 (wirksam seit 1. 7.
-2011; Geschäftsnr. 10.0282).
-208)
-§ 213a eingefügt durch GRB vom 19. 1. 2011 (wirksam seit 1. 7. 2011; Ge schäftsnr. 10.0282).
-207)
-
-57
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-IV. (V. Teil) Miete und Pacht 209)
+IV. (V. Teil) Miete und Pacht 212)
 § 214.
 
 1. Kündigung, ortsüblicher Termin (OR 266b–d, 296
-Abs. 2) 210)
+Abs. 2) 213)
 
 Als ortsüblicher Termin, auf welchen die Miete oder Pacht der in
 den Art. 266b–d und 296 Abs. 2 des Obligationenrechts genannten
 unbeweglichen Sachen gekündigt werden kann, gilt jeweils der letzte
-Tag eines Monats, ausgenommen der 31. Dezember. 211)
-2
-Als letzte Frist für die Räumung gilt der Vormittag, als letzte Frist
-für den Bezug gilt der Nachmittag des dritten Tages des nachfolgenden Monats; hierbei fallen Sonntage und Festtage nicht in
-Betracht. 212)
+Tag eines Monats, ausgenommen der 31. Dezember. 214)
 1
 
-§ 214a. 213)
+Untertitel IIIbis eingefügt durch GRB vom 19. 1. 2011 (wirksam seit 1. 7.
+2011; Geschäftsnr. 10.0282).
+211)
+§ 213a eingefügt durch GRB vom 19. 1. 2011 (wirksam seit 1. 7. 2011; Ge schäftsnr. 10.0282).
+212)
+Untertitel IV. in der Fassung des GRB vom 8. 2. 1995 (wirksam seit 1. 6.
+1995).
+213)
+Titel in der Fassung des GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
+214)
+§ 214 Abs. 1 in der Fassung von § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010
+(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr.09.0915).
+210)
+
+58
+
+Einführungsgesetz zum ZGB
+
+211.100
+
+Als letzte Frist für die Räumung gilt der Vormittag, als letzte Frist
+für den Bezug gilt der Nachmittag des dritten Tages des nachfolgenden Monats; hierbei fallen Sonntage und Festtage nicht in
+Betracht. 215)
+2
+
+§ 214a. 216)
 
 2. Schlichtungsbehörde und Hinterlegungsstelle (OR
-274a, 259g) 214)
+274a, 259g) 217)
 
-§ 214b. 215)
+§ 214b. 218)
 
 3. Formulare (OR 266l Abs. 2, 269d Abs. 1, 270 Abs. 2,
-298) 216)
+298) 219)
 
 Zuständige Behörde für die Genehmigung von Formularen für Mietzinserhöhungen und anderen einseitigen Vertragsänderungen im Sinne von Art. 269d Abs. 1 des Obligationenrechts sowie für Kündigungen ist der Schreiber oder die Schreiberin der Staatlichen Schlichtungsstelle für Mietstreitigkeiten.
 2
@@ -3063,74 +3105,29 @@ Der Regierungsrat ist zuständig, Normalarbeitsverträge aufzustellen
 und Lagerhaltern die Ausgabe von Warenpapieren zu bewilligen.
 1
 
-Untertitel IV. in der Fassung des GRB vom 8. 2. 1995 (wirksam seit 1. 6.
-1995).
-Titel in der Fassung des GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
-211)
-§ 214 Abs. 1 in der Fassung von § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr.09.0915).
-212)
-§ 214 Abs. 2 in der Fassung des GRB vom 8. 2. 1995 (wirksam seit 1. 6.
-1995).
-213)
-§ 214a aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-214)
-Titel eingefügt durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
-215)
-§ 214b eingefügt durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995); Abs. 1
-in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 26. 12. 2004, Ratschlag Nr. 9353).
-216)
-Titel eingefügt durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
-209)
-
-210)
-
-58
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 Vbis. (V. Teil) Ehe- und Partnerschaftsvermittlung (OR 406c Abs.
 1)
-§ 215a. 217)
+§ 215a. 220)
 Zuständige Behörde für die Bewilligung berufsmässiger Ehe- oder
 Partnerschaftsvermittlung im Sinne von Art. 406c Abs. 1 des Obligationenrechts ist das vom Regierungsrat zu bezeichnende Departement.
 1
 
-VI. (V. Teil) Pfrundanstalten (OR 522, 524 Abs. 3)
-§ 216.
-Für die staatliche Anerkennung von Pfrundanstalten und für die Genehmigung der Bestimmungen ihrer Hausordnung über ihre Leistungen an die Pfründer ist der Regierungsrat zuständig.
-1
-
-VII. (V. Teil) Depositenstellen (OR 633, 764)
-§ 216a. 218)
-
-VIII. (V. Teil) Handelsregister (OR 927f.) 219)
-§ 217. 220)
-Das Handelsregister des Kantons Basel-Stadt wird von dem Handelsregisterführer geführt. Die Aufsicht darüber liegt dem zuständigen Departement ob.
-1
-
-IX. (V. Teil) Gerichtszuständigkeit
-§ 217a. 221)
-
-1. Regel
-
-§ 215a samt Titel beigefügt durch GRB vom 8. 12. 1999 (wirksam seit 1. 1.
-2000).
-§ 216a aufgehoben durch GRB vom 17. 9. 1992 (wirksam seit 1. 11. 1992).
-219)
-Untertitel VIII. in der Fassung des G vom 8. 7. 1937.
-220)
-§ 217 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam
-seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-221)
-§ 217a aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
+§ 214 Abs. 2 in der Fassung des GRB vom 8. 2. 1995 (wirksam seit 1. 6.
+1995).
+216)
+§ 214a aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 217)
-
+Titel eingefügt durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
 218)
+§ 214b eingefügt durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995); Abs. 1
+in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 26. 12. 2004, Ratschlag Nr. 9353).
+219)
+Titel eingefügt durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
+220)
+§ 215a samt Titel beigefügt durch GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000).
+215)
 
 59
 
@@ -3138,57 +3135,50 @@ seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+VI. (V. Teil) Pfrundanstalten (OR 522, 524 Abs. 3)
+§ 216.
+Für die staatliche Anerkennung von Pfrundanstalten und für die Genehmigung der Bestimmungen ihrer Hausordnung über ihre Leistungen an die Pfründer ist der Regierungsrat zuständig.
+1
+
+VII. (V. Teil) Depositenstellen (OR 633, 764)
+§ 216a. 221)
+
+VIII. (V. Teil) Handelsregister (OR 927f.) 222)
+§ 217. 223)
+Das Handelsregister des Kantons Basel-Stadt wird von dem Handelsregisterführer geführt. Die Aufsicht darüber liegt dem zuständigen Departement ob.
+1
+
+IX. (V. Teil) Gerichtszuständigkeit
+§ 217a. 224)
+
+1. Regel
+
 IX.2. Ausnahmen
-§ 217b. 222)
+§ 217b. 225)
 
 a) Zuständigkeit des Einzelrichters
 
-§ 217c. 223)
+§ 217c. 226)
 
 b) Zuständigkeit des Dreiergerichts
 
-§ 217d. 224)
-
-Schlusstitel des ZGB
-I. (Schlusstitel) Anwendungs- und Einführungsbestimmungen des
-ZGB
-I.I. Eheliches Güterrecht, Übergangsbestimmungen und
-Bürgerrecht 225)
-§ 218. 226)
-
-1. Eheliches Güterrecht, Übergangsbestimmungen
-
-§ 219. 227)
-
-2. Bürgerrecht (ZGBSchlT 8b)
-
-Eine Frau, die zufolge Heirat unter bisherigem Recht ein baselstädtisches Gemeindebürgerrecht verloren hat, kann bis zum 31.
-Dezember 1988 gegenüber dem Zivilstandsamt Basel-Stadt erklären,
-sie nehme das Bürgerrecht, das sie als ledig hatte, wieder an.
-1
-
-§ 220. 228)
-§ 221. 229)
-
+§ 217d. 227)
+§ 216a aufgehoben durch GRB vom 17. 9. 1992 (wirksam seit 1. 11. 1992).
+Untertitel VIII. in der Fassung des G vom 8. 7. 1937.
+§ 217 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam
+seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+224)
+§ 217a aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+225)
 § 217b aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+226)
 § 217c aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-224)
-§ 217d aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-225)
-Titel in der Fassung des GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
-226)
-§ 218 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 227)
-§ 219 samt Titel in der Fassung des GRB vom 21. 10. 1987 (wirksam seit 1. 1.
-1988).
-228)
-§ 220 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
-229)
-§ 221 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
+§ 217d aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+221)
 222)
-
 223)
 
 60
@@ -3197,24 +3187,66 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-§ 222. 230)
+Schlusstitel des ZGB
+I. (Schlusstitel) Anwendungs- und Einführungsbestimmungen des
+ZGB
+I.I. Eheliches Güterrecht, Übergangsbestimmungen und
+Bürgerrecht 228)
+§ 218. 229)
+
+1. Eheliches Güterrecht, Übergangsbestimmungen
+
+§ 219. 230)
+
+2. Bürgerrecht (ZGBSchlT 8b)
+
+Eine Frau, die zufolge Heirat unter bisherigem Recht ein baselstädtisches Gemeindebürgerrecht verloren hat, kann bis zum 31.
+Dezember 1988 gegenüber dem Zivilstandsamt Basel-Stadt erklären,
+sie nehme das Bürgerrecht, das sie als ledig hatte, wieder an.
+1
+
+§ 220. 231)
+§ 221. 232)
+§ 222. 233)
 
 I.II. Eltern- und Kindesrecht
 § 223.
 
-1. Allgemeines (ZGBSchlT 12 Abs. 3) 231)
+1. Allgemeines (ZGBSchlT 12 Abs. 3) 234)
 
 Befinden sich Kinder, die nach dem neuen Recht unter der elterlichen Gewalt stehen, bei dessen Inkrafttreten unter Vormundschaft, so ist diese spätestens nach Abschluss der laufenden Berichtsperiode, jedenfalls aber binnen einem halben Jahre, durch elterliche
 Gewalt zu ersetzen.
 1
 
-§ 223a. 232)
+Titel in der Fassung des GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
+§ 218 aufgehoben durch § 15 Ziff. 6 des EG ZPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+230)
+§ 219 samt Titel in der Fassung des GRB vom 21. 10. 1987 (wirksam seit 1. 1.
+1988).
+231)
+§ 220 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
+232)
+§ 221 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
+233)
+§ 222 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
+234)
+Überschrift zu § 223 eingefügt durch G vom 8. 2. 1973.
+228)
+229)
+
+61
+
+211.100
+§ 223a. 235)
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 2. Altrechtliche Kindesannahmen (ZGBSchlT 12a)
 
 Für Kindesannahmen, die vor Inkrafttreten der neuen Bestimmungen des Bundesgesetzes vom 30. Juni 1972 über die Änderung des ZGB, d. h. vor dem 1. April 1973 ausgesprochen worden
-sind, gelten die §§ 43 (in der Fassung vom 13. April 1944) 233) und 44
-(in der Fassung vom 27. April 1911) 234) sinngemäss weiter.
+sind, gelten die §§ 43 (in der Fassung vom 13. April 1944) 236) und 44
+(in der Fassung vom 27. April 1911) 237) sinngemäss weiter.
 2
 Die Ermächtigung zur Aufhebung der Kindesannahme wird vom
 Departement, das vom Regierungsrat als zuständig bezeichnet worden ist, nach Durchführung der erforderlichen Erhebungen erteilt.
@@ -3222,7 +3254,7 @@ Departement, das vom Regierungsrat als zuständig bezeichnet worden ist, nach Du
 Für das Verfahren gilt im Übrigen § 43 in der Fassung vom 8. Februar 1973.
 1
 
-§ 223b. 235)
+§ 223b. 238)
 
 3. Unterstellung unter das neue Adoptionsrecht (ZGBSchlT 12b)
 
@@ -3234,25 +3266,7 @@ Das Departement erlässt, nach Durchführung der allenfalls erforderlichen Erheb
 gilt § 43 subsidiär.
 1
 
-§ 222 aufgehoben durch GRB vom 21. 10. 1987 (wirksam seit 1. 1. 1988).
-Überschrift zu § 223 eingefügt durch G vom 8. 2. 1973.
-§ 223a in der Fassung des G vom 15. 9. 1977.
-233)
-§ 223a Abs. 1: § 43 in der Fassung vom 13. 4. 1944: Siehe Anhang 1 Ziff. 1.
-234)
-§ 223a Abs. 1: § 44 in der Fassung vom 27. 4. 1911: Siehe Anhang 1 Ziff. 2.
-235)
-§ 223b samt Überschrift in der Fassung des G vom 15. 9. 1977.
-230)
-231)
-232)
-
-61
-
-211.100
-§ 223c. 236)
-
-Ergänzungserlasse zum Bundeszivilrecht
+§ 223c. 239)
 
 4. Adoption mündiger oder entmündigter Personen
 (ZGBSchlT 12c)
@@ -3271,6 +3285,23 @@ Bevormundungen, die nach bisherigem Rechte eingetreten sind,
 nach dem neuen Rechte aber nicht zulässig sein würden, sind bis spätestens nach Abschluss der laufenden Berichtsperiode, jedenfalls aber
 binnen einem halben Jahre, aufzuheben.
 1
+
+§ 223a in der Fassung des G vom 15. 9. 1977.
+§ 223a Abs. 1: § 43 in der Fassung vom 13. 4. 1944: Siehe Anhang 1 Ziff. 1.
+§ 223a Abs. 1: § 44 in der Fassung vom 27. 4. 1911: Siehe Anhang 1 Ziff. 2.
+238)
+§ 223b samt Überschrift in der Fassung des G vom 15. 9. 1977.
+239)
+§ 223c samt Titel eingefügt durch G vom 8. 2. 1973.
+235)
+236)
+237)
+
+62
+
+Einführungsgesetz zum ZGB
+
+211.100
 
 I.IV. Erbrecht (ZGBSchlT 15, 16)
 § 225.
@@ -3301,16 +3332,6 @@ grundversicherten Obligationen unterliegen vom 1. Januar 1912 an
 den Grundsätzen des neuen Rechts über die Grundpfandverschreibung.
 1
 
-236)
-
-§ 223c samt Titel eingefügt durch G vom 8. 2. 1973.
-
-62
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 I.VI. Einführung des Grundbuchs (ZGBSchlT 38, 46)
 § 228.
 Das beim Inkrafttreten des ZGB vorhandene kantonale Grundbuch
@@ -3323,6 +3344,12 @@ aufbewahrten Belegen wird das Grundprotokoll wie bisher weitergeführt und kann 
 3
 Erforderlichenfalls erlässt der Regierungsrat die näheren Ausführungsbestimmungen im Verordnungswege.
 1
+
+63
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 I.VII. Grundbüchliche Behandlung aufgehobener Rechte
 (ZGBSchlT 45)
@@ -3348,51 +3375,30 @@ oder einer seiner Substituten zuständig.
 3
 Für die Beurkundung von Rechtsänderungen, die infolge Erbgangs
 eingetreten sind, ist auch der Vorsteher des Erbschaftsamtes zuständig, wenn das Erbschaftsamt die Erbschaft liquidiert oder geteilt hat.
-1
-
-63
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
+4
 Für die amtliche Beglaubigung von Unterschriften oder Handzeichen sind zuständig: Die Notare, die Staatskanzlei sowie die Gemeindekanzleien von Riehen und Bettingen; für die Unterschrift der
 Einwohner einer Landgemeinde des Kantons Basel-Stadt auch der
 Präsident dieser Einwohnergemeinde oder der Gemeindeschreiber;
-endlich für im Handelsregister eingetragene Personen auch der Handelsregisterführer oder dessen Substituten bezüglich der im Handelsregister eingetragenen Unterschriften. 237)
-4
+endlich für im Handelsregister eingetragene Personen auch der Handelsregisterführer oder dessen Substituten bezüglich der im Handelsregister eingetragenen Unterschriften. 240)
+1
 
-§ 231. 238)
+§ 231. 241)
 
 2. Verfahren bei der Vornahme
 
-§ 232. 239)
-§ 233. 240)
-§ 234. 241)
-§ 235. 242)
-§ 236. 243)
-§ 237. 244)
-§ 238. 245)
-§ 239. 246)
+§ 232. 242)
+§ 233. 243)
+
 § 230 Abs. 4 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1.
 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-238)
 § 231 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-239)
-§ 232 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-240)
-§ 233 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-241)
-§ 234 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02,).
 242)
-§ 235 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+§ 232 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
 243)
-§ 236 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-244)
-§ 237 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-245)
-§ 238 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-237)
+§ 233 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+240)
+
+241)
 
 64
 
@@ -3400,13 +3406,49 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-I.IX. Sicherung der Sparkasseneinlagen (ZGBSchlT 57 247))
-§ 240. 248)
-§ 241. 249)
+§ 234. 244)
+§ 235. 245)
+§ 236. 246)
+§ 237. 247)
+§ 238. 248)
+§ 239. 249)
+
+I.IX. Sicherung der Sparkasseneinlagen (ZGBSchlT 57 250))
+§ 240. 251)
+§ 241. 252)
 
 I.X. Verkündungs- und Trauungserlaubnis an Ausländer
 (ZGBSchlT 59 Ziff. 7e)
-§ 242 250)
+§ 242 253)
+
+§ 234 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02,).
+245)
+§ 235 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+246)
+§ 236 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+247)
+§ 237 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+248)
+§ 238 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+249)
+§ 239 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+250)
+ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
+251)
+§ 240 aufgehoben durch G über das Pfandrecht für Spareinlagen vom 19. 5.
+1938.
+252)
+§ 241 aufgehoben durch G über das Pfandrecht für Spareinlagen vom 19. 5.
+1938.
+253)
+§ 242 aufgehoben durch G vom 9. 5. 1957.
+244)
+
+65
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 II. (Schlusstitel) Aufhebung und Änderung kantonalen Rechts
 II.1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse
@@ -3415,34 +3457,12 @@ Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches werden alle mit dem 
 stehenden Bestimmungen kantonaler Gesetze und Verordnungen
 aufgehoben, soweit nicht deren fortdauernde Geltung durch die eidgenössischen und kantonalen Einführungs- und Übergangsbestimmungen ausdrücklich oder stillschweigend vorbehalten ist.
 2
-Insbesondere werden vollständig aufgehoben: 251)
+Insbesondere werden vollständig aufgehoben: 254)
 1
 
-II.2. Teilweise Aufhebung und Änderung kantonaler Erlasse 252)
+II.2. Teilweise Aufhebung und Änderung kantonaler Erlasse 255)
 § 244.
 § 245.
-
-§ 239 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
-ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
-248)
-§ 240 aufgehoben durch G über das Pfandrecht für Spareinlagen vom 19. 5.
-1938.
-249)
-§ 241 aufgehoben durch G über das Pfandrecht für Spareinlagen vom 19. 5.
-1938.
-250)
-§ 242 aufgehoben durch G vom 9. 5. 1957.
-251)
-§ 243: Die Liste der durch § 243 aufgehobenen Erlasse wird hier nicht abgedruckt.
-252)
-§§ 244-276: Die Abänderungen anderer Gesetze werden hier nicht abgedruckt.
-246)
-
-247)
-
-65
-
-211.100
 § 246.
 § 247.
 § 248.
@@ -3451,6 +3471,19 @@ ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
 § 251.
 § 252.
 § 253.
+254)
+
+255)
+
+§ 243: Die Liste der durch § 243 aufgehobenen Erlasse wird hier nicht abgedruckt.
+§§ 244-276: Die Abänderungen anderer Gesetze werden hier nicht abgedruckt.
+
+66
+
+Einführungsgesetz zum ZGB
+
+211.100
+
 § 254.
 § 255.
 § 256.
@@ -3461,15 +3494,6 @@ ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
 § 261.
 § 262.
 § 263.
-
-66
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-Einführungsgesetz zum ZGB
-
-211.100
-
 § 264.
 § 265.
 § 266.
@@ -3478,6 +3502,13 @@ Einführungsgesetz zum ZGB
 § 269.
 § 270.
 § 271.
+
+67
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 § 272.
 § 273.
 § 274.
@@ -3486,23 +3517,12 @@ Einführungsgesetz zum ZGB
 
 III. Neue kantonale Gesetze
 § 277.
-Gesetz betreffend die kantonalen Versorgungshungsanstalten für Jugendliche. 253)
+Gesetz betreffend die kantonalen Versorgungshungsanstalten für Jugendliche. 256)
 1
-
-253)
 
 und Erzie-
 
-§ 277: Gesetz aufgehoben durch § 55 Ziff. 7 des Organisationsgesetzes vom
-22. 4. 1976.
-
-67
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-§ 278. 254)
+§ 278. 257)
 1
 
 Notariatsgesetz.
@@ -3510,21 +3530,24 @@ Notariatsgesetz.
 IV. Inkrafttreten dieses Gesetzes
 § 279.
 Dieses Gesetz tritt in Kraft am 1. Januar 1912, soweit seine Bestimmungen nicht ihrem Inhalt nach von einem frühern Zeitpunkt an
-durchgeführt werden müssen. 255)
+durchgeführt werden müssen. 258)
 1
 
 § 280.
-Dieses Gesetz ist dem hohen Bundesrate zur Genehmigung zu unterbreiten. 256) Nach erfolgter Genehmigung ist es zu publizieren; es
+Dieses Gesetz ist dem hohen Bundesrate zur Genehmigung zu unterbreiten. 259) Nach erfolgter Genehmigung ist es zu publizieren; es
 unterliegt dem Referendum.
 1
 
+§ 277: Gesetz aufgehoben durch § 55 Ziff. 7 des Organisationsgesetzes vom
+22. 4. 1976.
 § 278 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+258)
 § 279: Zwei nachfolgende Absätze werden, weil bedeutungslos, hier nicht ab gedruckt.
-256)
+259)
 Vom Bundesrat genehmigt am 26. 5. 1911.
-254)
+256)
 
-255)
+257)
 
 68
 
