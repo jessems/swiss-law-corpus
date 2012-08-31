@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.02"
 title: "Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis)"
 lang: "fr"
-version: "2001-11-01"
-source: "https://www.lexfind.ch/tolv/96934/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/96935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19081"
 format: "pdf"
 ---
@@ -25,17 +25,16 @@ Section 1:
 
 Généralités
 
-Article premier
+Art. 1
 But
 1
 La présente loi définit le statut du personnel affecté à la Haute école
 spécialisée Valais (ci-après HES-Valais).
 2
-Elle fixe les conditions et les principes de nomination et d'engagement du
-personnel.
+Elle fixe les conditions et les principes d'engagement du personnel. 1
 3
-Elle arrête les droits et devoirs de ce personnel et détermine les autorités de
-nomination et d'engagement.
+Elle arrête les droits et devoirs de ce personnel et détermine les autorités
+d'engagement. 1
 Art. 2
 Champ d'application
 1
@@ -45,10 +44,10 @@ b) corps professoral ;
 c) corps intermédiaire.
 2
 Pour ces catégories et dans les cas non réglés par la présente loi, les
-dispositions de la loi fixant le statut des fonctionnaires et employés de l'Etat
-du Valais sont applicables par analogie. Il en va de même pour la nomination
-et les rapports de service du personnel technique et administratif sous réserve
-des articles 25 et 26 de la présente loi.
+dispositions de la loi sur le personnel de l'Etat du Valais sont applicables par
+analogie. Il en va de même pour l’engagement et les rapports de service du
+personnel technique et administratif sous réserve des articles 25 et 26 de la
+présente loi. 1
 Art. 3
 Principe d'égalité
 Toute désignation de personne, de statut ou de fonction s'entend
@@ -105,9 +104,9 @@ Tout poste vacant est mis au concours de manière ouverte dans le Bulletin
 officiel, si nécessaire dans les journaux et/ou revues spécialisées. Les postes
 de professeur invité et d'assistant font exception à la règle.
 Art. 7
-Autorités de nomination et d'engagement
+Autorités d'engagement
 1
-Le Conseil d'Etat nomme :
+Le Conseil d'Etat engage: 1
 a) les membres de la direction générale ;
 b) les membres du corps professoral - à l'exception des professeurs invités ainsi que les professeurs en charge des fonctions prévues à l'article 4,
 alinéa 2;
@@ -118,15 +117,17 @@ outre, elle peut faire appel à des remplaçants lorsque l'absence de membres du
 corps professoral ou du corps intermédiaire l'exige. La durée d'un
 remplacement n'excède pas douze mois.
 Art. 8
-Décision de nomination et contrat d'engagement
+Décision d'engagement
 1
 Les membres de la direction générale, les professeurs HES, les professeurs
 ainsi que les adjoints scientifiques sont nommés par décision administrative
 notifiée par écrit aux intéressés. La décision mentionne notamment :
-a) la nature de la nomination (provisoire / définitive);
 
 417.02
--3b) le poste attribué;
+-3a) la nature de l’engagement (à l’essai ou de durée déterminée/ indéterminée);
+1
+
+b) le poste attribué;
 c) le degré d'occupation, le cas échéant la possibilité de variations (limites);
 d) la date d'entrée en fonction;
 e) la classe de traitement et les éléments de calcul;
@@ -134,104 +135,122 @@ f) l'affiliation à la caisse de retraite;
 g) le ou les site(s) de travail.
 2
 Les professeurs invités sont engagés par contrat de droit privé. Les assistants
-sont engagés par contrat de droit administratif.
+sont engagés par contrat de droit administratif. 1
 3
 Le Conseil d'Etat peut engager des membres du corps professoral et du corps
 intermédiaire par contrat de droit privé dans des situations exceptionnelles.
-Art. 9
+Art. 9 1
 Caisse de retraite
-Le personnel de la HES-Valais, soumis obligatoirement à la prévoyance
-professionnelle, doit s'affilier à la caisse de prévoyance du personnel de l'Etat
-du Valais.
-Art. 10
-Nomination provisoire
+Le personnel de la HES-Valais est assuré contre les conséquences
+économiques de la vieillesse, de l’invalidité et du décès auprès de CPVAL,
+sous réserve de dispositions légales spéciales.
+Art. 10 1
+
+Engagement à l’essai
+
 1
+
 Les membres de la direction, les professeurs HES, les professeurs et les
-adjoints scientifiques sont nommés à titre provisoire, en principe pour deux
-ans.
+adjoints scientifiques sont engagés à l’essai, en principe pour un an.
 2
-Leur nomination à ce titre peut être prolongée une fois, au maximum pour
-deux ans, pour autant que cette prolongation se justifie pour des raisons
-suffisantes.
+Leur engagement à ce titre peut être prolongé une fois, au maximum pour un
+an, pour autant que cette prolongation se justifie pour des raisons suffisantes.
 3
-Pendant la durée de la nomination à titre provisoire des membres de la
-direction générale, des professeurs HES, des professeurs et des adjoints
-scientifiques, la résiliation peut intervenir de part et d'autre pour la fin de
-l'année administrative, moyennant un préavis de quatre mois au minimum.
-Art. 11
-Nomination définitive
-Quatre mois au plus tard avant l'expiration de la nomination à titre provisoire,
-l'autorité compétente communique à l'intéressé, soit:
-a) la décision de nomination pour la période administrative en cours, au
-maximum pour l'entier de la période administrative,
-b) la prolongation de la nomination à titre provisoire,
-c) la décision de mettre un terme aux rapports de service (resp. non
-nomination).
-Art. 12
-Démission
+Pendant la durée de l’engagement à l’essai des membres de la direction
+générale, des professeurs HES, des professeurs et des adjoints scientifiques, la
+résiliation peut intervenir de part et d'autre pour la fin de l'année
+administrative, moyennant un préavis de quatre mois au minimum.
+Art. 11 1
+Abrogé
+Art. 11a 1 Engagement pour une durée indéterminée
 1
-Le personnel nommé pour une période administrative peut donner sa
+
+En règle générale, l’engagement à l’essai est suivi d’un engagement pour une
+durée indéterminée.
+2
+L’engagement pour une durée indéterminée, qui se fonde notamment sur un
+rapport de la direction, fait l’objet d’une nouvelle décision écrite de l’autorité
+compétente.
+Art. 11b 1 Engagement pour une durée déterminée
+Au terme de l’engagement à l’essai et dans la mesure où la personne donne
+satisfaction, l’engagement pour une période déterminée est en principe
+exceptionnel et doit se justifier soit par des circonstances particulières, ou
+d’entente entre les parties.
+
+417.02
+-41
+
+Art. 11c Fin des rapports de service sans résiliation
+Les rapports de service prennent fin sans résiliation:
+a) à l’âge limite prévu par l’âge légal AVS;
+b) au décès de l’intéressé;
+c) trois mois après la disparition de l’intéressé en danger de mort, ou resté
+sans donner de nouvelles;
+d) à l’expiration du temps d’engagement à durée déterminée; la prolongation
+de l’engagement est réservée.
+Art. 11d 1 Résiliation ordinaire par l’autorité compétente d’un engagement de
+durée indéterminée
+Pendant l’engagement de durée indéterminée, l’autorité compétente peut, pour
+motifs objectivement fondés, résilier les rapports de service pour la fin d’une
+année administrative moyennant décision notifiée six mois avant la fin de
+l’année administrative.
+Art. 12 1
+
+Démission
+
+1
+
+Le personnel engagé pour une période indéterminée peut donner sa
 démission pour la fin d'une année administrative, moyennant un préavis de six
 mois.
 2
-Sur demande de l'intéressé, l'autorité de nomination peut accepter une
+Sur demande de l'intéressé, l'autorité d’engagement peut accepter une
 démission en cours d'année pour autant que le bon fonctionnement de la
 HES-Valais n'ait pas à en souffrir.
-Art. 13
-Suppression de poste
-1
-En cas de suppression totale ou partielle d'un poste, les rapports de service
-d'un membre du personnel nommé pour une période administrative peuvent
+Art. 13 1
 
-417.02
--4être résiliés ou réduits, moyennant un délai de préavis de six mois avant la fin
+Suppression de poste
+
+1
+
+En cas de suppression totale ou partielle d'un poste, les rapports de service
+d'un membre du personnel engagé pour une durée indéterminée peuvent être
+résiliés ou réduits, moyennant un délai de préavis de six mois avant la fin
 d'une année administrative.
 2
-Dans le cas de suppression de poste prévu à l'alinéa précédent, l'autorité de
-nomination propose si possible au membre du personnel concerné un autre
-poste correspondant à ses capacités.
-Art. 14
-Résiliation pour justes motifs
-L'autorité de nomination peut résilier, en tout temps, la nomination d'un
+Dans le cas de suppression de poste prévu à l'alinéa précédent, l'autorité
+d’engagement facilite, si possible, au membre du personnel concerné la
+recherche d’un autre poste correspondant à ses capacités.
+Art. 14 1 Résiliation pour justes motifs
+L'autorité d’engagement peut résilier, en tout temps, l’engagement d'un
 membre de la direction générale, du corps professoral ou d'un adjoint
 scientifique, s'il y a de justes motifs.
-Art. 15
-Renouvellement des rapports de service
-1
-Au terme de la période administrative, sauf décision contraire de l'autorité de
-nomination prise en raison de motifs objectivement fondés, les rapports de
-service sont renouvelés tacitement pour la prochaine période administrative.
-2
-Selon les circonstances, l'autorité de nomination peut assortir le
-renouvellement de la nomination d'une réserve générale liée aux
-transformations et/ou réductions/suppressions de postes pouvant intervenir
-durant la période administrative.
-3
-La décision de l'autorité de ne pas renouveler les rapports de services ou de
-les renouveler sous réserve, doit être notifiée au plus tard six mois avant la fin
-de la période administrative.
+Art. 15 1
+Abrogé
 Art. 16
 Engagement des assistants
 La durée de l'engagement des assistants est précisée dans le contrat. Elle est
 en principe de deux ans et peut être prolongée une fois, pour deux ans au
 maximum.
+
+417.02
+-51
+
 Art. 17
 Année administrative
 Pour les membres de la direction, les professeurs HES et les professeurs,
-l'année administrative commence en principe le 1er novembre et se termine le
-31 octobre.
-Art. 18
-Période administrative
-La période administrative dure quatre ans. Elle commence le 1er novembre de
-l'année du renouvellement du Conseil d'Etat.
+l'année administrative commence en principe le 1er octobre et se termine le 30
+septembre.
+Art. 18 1
+Abrogé
 Art. 19
 
-Conditions de nomination des membres de la direction, du corps
+Conditions d’engagement des membres de la direction, du corps
 professoral et du corps intermédiaire
 1
-Le Conseil d'Etat précise les conditions de nomination des membres de la
+Le Conseil d'Etat précise les conditions d’engagement des membres de la
 direction, du corps professoral et du corps intermédiaire. Il peut fixer les
-modalités d'évaluation des candidatures.
+modalités d'évaluation des candidatures. 1
 2
 Au nombre des critères à prendre en compte, il prévoit notamment:
 a) les titres;
@@ -239,9 +258,7 @@ b) l'expérience professionnelle, pour l'enseignement des disciplines
 spécifiques;
 c) la connaissance des langues;
 d) les qualifications pédagogiques, si nécessaire la disposition à les acquérir;
-
-417.02
--5e) l'aptitude au travail en équipe.
+e) l'aptitude au travail en équipe.
 3
 Pour les membres de la direction, il est en sus exigé des aptitudes à diriger, à
 administrer et à collaborer.
@@ -276,7 +293,9 @@ Dans l'exécution de leurs activités, les membres du corps professoral veillent
 3
 De manière générale, ils entretiennent et développent les relations
 nécessaires avec les milieux concernés (économiques, scientifiques et les
-groupements professionnels).
+
+417.02
+-6groupements professionnels).
 Art. 21
 Tâches des catégories
 1
@@ -298,9 +317,7 @@ personnel et à la gestion des ressources matérielles.
 Les assistants effectuent des tâches de recherche appliquée-développement,
 de transfert de technologie et/ou d'assistance à l'enseignement lors de
 l'exécution de travaux pratiques et de projets.
-
-417.02
--6Art. 22
+Art. 22
 Cahier des charges et feuille des charges
 1
 Tout membre du personnel de la HES-Valais est titulaire d'un cahier des
@@ -336,9 +353,12 @@ un membre du personnel, sont propriété du canton, qui par règlement, en
 confie l'exploitation à la HES-Valais; sont réservés les droits des tiers en cas
 de participation de la HES-Valais à des programmes communs de recherche
 appliquée-développement avec d'autres écoles, institutions ou entreprises.
-2
-Pour une invention ayant une réelle importance économique, l'auteur a droit à
+
+417.02
+-7Pour une invention ayant une réelle importance économique, l'auteur a droit à
 une équitable indemnité fixée par le Conseil d'Etat.
+2
+
 Art. 26
 Vacances
 1
@@ -349,23 +369,19 @@ travail.
 2
 La durée des vacances des membres de la direction générale, du personnel
 technique et administratif ainsi que du corps intermédiaire est la même que
-celle des fonctionnaires.
+celle du personnel de l’Etat. 1
 3
 La direction de la HES-Valais peut - en fonction des contraintes de travail fixer les périodes de vacances pour l'ensemble du personnel de la HES-Valais.
 Art. 27
 Congés
 1
 L'ensemble du personnel de la HES-Valais a droit aux congés spéciaux
-(mariage, naissance, décès, etc. ...) tels que prévus par la loi sur le statut des
-fonctionnaires, pour autant que l'événement intervienne en dehors des
-vacances.
-
-417.02
--7Le Conseil d'Etat peut accorder des congés non payés aux professeurs HES et
+(mariage, naissance, décès, etc....) tels que prévus par la loi sur le personnel de
+l’Etat, pour autant que l'événement intervienne en dehors des vacances. 1
+2
+Le Conseil d'Etat peut accorder des congés non payés aux professeurs HES et
 aux professeurs, pour autant que l'activité de la HES-Valais ne soit pas
 significativement perturbée.
-2
-
 Art. 28
 Congé sabbatique
 1
@@ -399,7 +415,9 @@ Division du temps de travail pour le corps professoral
 1
 Les fractions de temps liées aux divers champs d'activités au sens de l'article
 20 sont mentionnées dans la feuille des charges, qui précise notamment :
-a) le temps nécessaire à l'accomplissement des tâches courantes
+
+417.02
+-8a) le temps nécessaire à l'accomplissement des tâches courantes
 d'enseignement ;
 b) le temps nécessaire aux autres tâches HES;
 c) le temps consacré aux missions particulières.
@@ -418,9 +436,7 @@ d'enseignement. La direction décide de la répartition de ces heures entre les
 membres du corps professoral, en fonction de ses priorités et de manière à
 maintenir l'équité entre les membres du corps professoral. Un règlement
 précise ces dispositions.
-
-417.02
--8Art. 31
+Art. 31
 Présence sur le site d'enseignement
 1
 Les membres de la direction et du corps professoral doivent être présents sur
@@ -455,7 +471,9 @@ scientifique et pédagogique.
 2
 La direction de la HES-Valais favorise le perfectionnement professionnel des
 membres du corps professoral.
-Art. 34
+
+417.02
+-9Art. 34
 Secret de fonction
 1
 L'ensemble du personnel est tenu au secret de fonction.
@@ -473,15 +491,12 @@ de leur mandat ou qui nuise à la bonne réputation de la HES-Valais.
 Les membres du personnel affecté à la HES-Valais et ayant un taux d'activité
 de 70 pour cent et plus ne peuvent exercer d'activité accessoire lucrative sans
 l'autorisation préalable du Conseil d'Etat.
-Art. 36
-Charge publique
+Art. 36 1 Charge publique
 Tout membre de la direction générale, du corps professoral et du corps
 intermédiaire qui veut être candidat à une charge publique doit en informer
-par écrit l'autorité de nomination. Celle-ci en prend connaissance, informe
+par écrit l'autorité d’engagement. Celle-ci en prend connaissance, informe
 l'intéressé des éventuelles incompatibilités et attire son attention sur les
-
-417.02
--9conséquences qui en découlent, y compris au plan salarial.
+conséquences qui en découlent, y compris au plan salarial.
 Art. 37
 Dons ou autres avantages
 1
@@ -491,11 +506,10 @@ d'autres avantages.
 2
 Il lui est par ailleurs interdit de livrer des fournitures, de participer aux
 soumissions et ouvrages qui intéressent l'Etat du Valais ou ses établissements.
-Art. 38
-Droit disciplinaire
+Art. 38 1 Droit disciplinaire
 L'ensemble du personnel affecté à la HES-Valais, à l'exception du personnel
 engagé par contrat de droit privé, est soumis au droit disciplinaire applicable
-aux fonctionnaires.
+au personnel de l’Etat.
 
 Section 6:
 
@@ -512,6 +526,9 @@ d'un recours au Conseil d'Etat.
 3
 Les procédures de première instance et de recours sont régies par la loi sur la
 procédure et la juridiction administratives.
+
+417.02
+- 10 -
 
 Section 7:
 
@@ -540,9 +557,7 @@ a) le règlement fixant le statut du corps enseignant de l'école d'ingénieurs,
 17 août 1988;
 b) le règlement fixant le statut du corps enseignant des écoles supérieures de
 cadres pour l'économie et l'administration (ESCEA), du 21 juin 1989.
-
-417.02
-- 10 Art. 43
+Art. 43
 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
@@ -554,7 +569,21 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 26 jui
 2000.
 Le président du Grand Conseil: Yves-Gérard Rebord
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
+Intitulé et modifications
 1
-Entrée en vigueur le 1er novembre 2001.
+
+Nouvelle teneur selon l'art. 92 ch. 2 de la loi
+sur le personnel de la scolarité obligatoire et de
+l'enseignement secondaire du deuxième degré
+général et professionnel du 14.09.2011
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 2001,
+BO No 38/2011
+
+Entrée en
+vigueur
+1.11.2001
+1.09.2012
