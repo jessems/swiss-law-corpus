@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/97292/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/97294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -189,9 +189,8 @@ innerhalb des Kantons zu gleichen Teilen vom Kanton und den
 Wohnsitzgemeinden nach Abzug des Elternbeitrags übernommen.
 Eingeschlossen sind die vom Departement bewilligten Ausbildungen
 ausserhalb des Kantons.
-Art. 13 3 Unfallversicherung
-Absätze 1-3 aufgehoben.
-Die Gemeinden versichern das Lehrpersonal gegen Berufsunfälle.
+Art. 13 15
+Aufgehoben
 
 3. Abschnitt:
 
@@ -820,45 +819,8 @@ Aufnahme der Kandidaten an die HPL zur Betreuung der Lehrpersonen,
 besonders der Junglehrer, zur Schaffung von neuen Abteilungen oder
 spezieller Kurse.
 Der Staatsrat regelt alle besonderen Fälle.
-Art. 75 2 Wahl
-Das Lehrpersonal der Gemeinde-Primarschulen wird vom Gemeinderat
-gewählt.
-Wenn die Umstände es verlangen, kann das Departement, um den
-Schulbetrieb zu ermöglichen, einen Posten von Amts wegen besetzen.
-Art. 76
-Stellvertretungen
-Stellvertretungen im Laufe des Schuljahres, die keine nachherige Anstellung
-zur Folge haben, werden unter Vorbehalt der Genehmigung durch das
-Departement von der Schulkommission angeordnet.
-Art. 77
-Stellenbewerbung und Vertragsauflösung
-Das Reglement umschreibt das Verfahren bei Bewerbungen um eine
-Anstellung und für die Wahl, wenn mehrere Kandidaturen vorliegen. Es
-enthält die Vorschriften, die vom Lehrpersonal und von den
-
-400.1
-- 17 Gemeindebehörden im Falle einer Auflösung des Anstellungsverhältnisses zu
-beobachten sind. Diese unterliegt der Genehmigung durch das Departement.
-Der Einspruch beim Staatsrat bleibt vorbehalten.
-Art. 78
-Einspruch
-Die Beschlüsse des Gemeinderates und der Schulkommission, welche die
-Wahl des Lehrpersonals zum Gegenstand haben, können an das Departement
-weitergezogen werden, das in letzter Instanz entscheidet.
-Art. 79
-Pflichten des Lehrerpersonals Nebenbeschäftigungen
-Das Lehrpersonal ist verpflichtet, seine ganze Zeit der Erziehung und
-Ausbildung der ihm anvertrauten Jugend zu widmen.
-Dem Lehrpersonal ist jede der Schule abträgliche Nebenbeschäftigung
-untersagt. Das Departement befindet nach Anhören des Schulinspektors über
-diese Fälle. Der Einspruch beim Staatsrat bleibt vorbehalten.
-Art. 80
-Unterbruch der Lehrtätigkeit
-Wer die Lehrtätigkeit während drei aufeinanderfolgenden Jahren unterbricht,
-ohne im Genusse eines reglementarischen Urlaubs oder einer vom
-Departement genehmigten Bewilligung zu sein, verliert das Recht zur
-Ausübung seines Berufes. Er kann es zu den im Reglement vorgesehenen
-Bedingungen wieder erlangen.
+Art. 75 bis 80 15
+Aufgehoben
 Art. 81
 Anstände
 Alle die Schule betreffenden Schwierigkeiten zwischen den Schülern, Eltern,
@@ -868,99 +830,18 @@ entschieden.
 Schwierigkeiten zwischen dem Lehrpersonal oder den Eltern und der
 Ortsbehörde fallen in die Zuständigkeit des Schulinspektors. Der Einspruch
 beim Departement bleibt vorbehalten.
-Art. 82
-Reglement
-Das Reglement legt die übrigen Verpflichtungen und Befugnisse des
-Lehrpersonals der Primarschulen fest. Es ordnet die Frage der
-Unvereinbarkeiten.
+Art. 82 15
+Aufgehoben
+
+400.1
+- 17 -
 
 2. Abschnitt:
 
 Lehrpersonen für die Orientierungsund Mittelschulen
 
-A. Ausbildung
-Art. 83 7,11
-1
-
-Orientierungsschulunterricht
-
-Die Lehrpersonen der Orientierungsschulen müssen im Besitz eines zum
-Unterricht berechtigten Titels sein, entsprechend den interkantonalen Normen
-(EDK-Normen).
-2
-Als solche werden Titel anerkannt, die folgendes einschliessen:
-
-400.1
-- 18 a) ein zertifizierter universitärer Bachelor oder eine polytechnische
-Ausbildung in wenigstens einem Fach, das auf dieser Schulstufe
-unterrichtet wird und
-b) eine zertifizierte Berufsausbildung « Master in secondary education »,
-erteilt von einer anerkannten Fachhochschule, welche die
-Unterrichtsfähigkeit in den Schulen der Sekundarstufe I bestätigt.
-3
-Das Departement kann andere Titel als gleichwertig anerkennen.
-4
-Die ernennende Behörde wacht darüber, dass der Titel der Lehrperson für
-Hauptfächer dem Fach / den Fächern entspricht, die sie unterrichtet.
-Art. 84 7,11
-
-Mittelschulunterricht
-
-1
-
-Die Lehrpersonen der Mittelschulen müssen im Besitz eines zum Unterricht
-berechtigten Titels sein, entsprechend den interkantonalen Normen
-(EDK-Normen) für diese Stufe.
-2
-Als solche werden Titel anerkannt, die folgendes einschliessen:
-a) ein « Master », der eine universitäre / polytechnische Ausbildung in dem
-zu unterrichtenden Fach attestiert und
-b) eine Berufsausbildung zum Unterrichten in den Mittelschulen, zertifiziert
-durch eine anerkannte tertiäre Schule.
-3
-Das Departement kann andere Titel als gleichwertig anerkennen.
-Art. 84a 7 Zusatzausbildung
-Die Inhaber anderer universitärer Titel, die den Bestimmungen der Artikel 83
-und 84 im Bereich der psychopädagogischen, didaktischen und praktischen
-Ausbildung nicht entsprechen, müssen sich diese Zusatzausbildung nach den
-vom Departement festgelegten Bestimmungen und Anforderungen aneignen.
-Art. 84b 7 Pädagogische Betreuung
-Die
-pädagogische
-Betreuung
-der
-Lehrpersonen
-insbesondere
-Junglehrpersonen, wird durch die Schuldirektoren, Rektoren und Inspektoren
-sichergestellt.
-Art. 85 7
-Aufgehoben.
-
-B. Wahl der Lehrkräfte
-Art. 86 2 Orientierungsschulen
-Die Lehrer der Gemeinde-Orientierungsschulen werden durch den
-Gemeinderat gewählt.
-Die Lehrer der interkommunalen Orientierungsschulen werden durch den
-Regionalrat gewählt.
-Die Wahl ist vom Erziehungsdepartement zu genehmigen.
-Wenn die Umstände es verlangen, kann das Departement, um den
-Schulbetrieb zu ermöglichen, einen Posten von Amts wegen besetzen.
-Die Artikel 75, Absatz 3, und 77-81 sind sinngemäss anwendbar.
-
-400.1
-- 19 7
-
-Art. 87
-Kollegien und andere kantonale Bildungsanstalten
-Die Lehrkräfte der Kollegien und der andern kantonalen Mittelschulen werden
-vom Staatsrat ernannt.
-
-C. Statut
-Art. 88
-Reglement
-Das Reglement ordnet das Statut des Lehrpersonals der Sekundar- und
-Mittelschulen. Es legt namentlich dessen Rechte und Pflichten fest und enthält
-Vorschriften über die Ferienordnung, die Dispensen und die Stellvertretungen.
+Art. 83 bis 88 15
+Aufgehoben
 
 3. Abschnitt:
 
@@ -994,53 +875,27 @@ mit Unterrichtsermächtigung absolviert haben.
 Art. 89c 7 Sporterziehung
 Die Turnlehrer werden nach den geltenden eidgenössischen oder universitären
 Bestimmungen ausgebildet.
-
-400.1
-- 20 7
-
-Art. 89d Hilfs- und Sonderschulunterricht
-Die Lehrpersonen für den Hilfs- und Sonderschulunterricht müssen Inhaber
-der im Artikel 74 vorgesehenen Grundausbildung sein, deren Natur und Inhalt
-vom Departement festgelegt werden.
+Art. 89d 15
+Aufgehoben
 Art. 89e 7,11
 Titel für besondere Ausbildungsgänge
 Die Verordnung des Staatsrates präzisiert pro Unterrichtseinheit, pro Schule
 und pro Fach die erforderlichen Titel, um besondere Fächer, wie sie in den
 Artikeln 89a bis 89c dieses Gesetzes vorgesehen sind, sowie visuelle Kunst,
-Informatik und Musik unterrichten zu können.
+
+400.1
+- 18 Informatik und Musik unterrichten zu können.
 
 C. Fort- und Weiterbildung der Lehrpersonen
-Art. 90 7 Definition
-Die Fortbildung ist die notwendige Weiterführung der Grundausbildung in
-angemessener Form.
-Art. 90a 7 Ziele
-Die Fortbildung zielt darauf ab, die Ausbildung der Lehrpersonen zu
-vervollständigen, den Unterricht der Entwicklung der Gesellschaft
-anzupassen, den Austausch zwischen den verschiedenen Schulstufen zu
-begünstigen sowie die persönlichen Fähigkeiten und das allgemein
-vorhandene Interesse für pädagogische Fragen intensiv zu fördern.
-Art. 90b 7 Formen
-Die Fortbildung muss in erster Linie eine persönliche Aufgabe sein.
-Sie ist zudem institutionalisiert und dementsprechend organisiert und
-strukturiert. Das Erziehungsdepartement kann zum Zweck der Fortbildung
-Kurse, Konferenzen und Seminarien organisieren. Es legt die Bedingungen
-fest, regelt den Kursbesuch und kann bestimmte Tätigkeiten für obligatorisch
-erklären.
-Inner- und ausserhalb des Kantons organisierte Fortbildungstätigkeiten
-können unterstützt werden.
-Der Staatsrat legt die Bestimmungen über Bildungsurlaube fest.
-Art. 90c 7 Verantwortung
-Der Staatsrat überträgt der HPL die Verantwortung für die Fort- und
-Weiterbildung.
+Art. 90 bis 90c 15
+Aufgehoben
 
 D. Besoldung
 Art. 91 5 1. Personal der Primar- und der Sekundarschulen
 Die Höhe der Besoldung und der Bezahlungsmodus für die Lehrpersonen der
 Primar- und Sekundarschulen werden durch das Gesetz festgesetzt. Artikel 54
 bleibt vorbehalten.
-
-400.1
-- 21 Art. 92
+Art. 92
 Reglementarische Bestimmungen
 Das Reglement bestimmt, wie die Gehälter ausbezahlt werden sollen. Es
 regelt die Verteilung der Kosten regionaler Schulen zwischen den daran
@@ -1059,47 +914,24 @@ Betriebskosten herangezogen werden.
 Dieser Beitrag wird vom Grossen Rate festgesetzt.
 
 E. Ruhegehaltskasse
-Art. 95 10,12
-Lehrpersonal der Primar- und der Sekundarschulen
-Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist das Lehrpersonal
-der Primar- und Orientierungsschulen gegen die wirtschaftlichen Folgen von
-Alter, Invalidität und Tod bei der PKWAL versichert.
-Absatz 2: aufgehoben
-Art. 96 10, 12
-Lehrpersonal der kantonalen Bildungsanstalten
-Das Lehrpersonal der Kollegien und anderen kantonalen Bildungsanstalten ist
-der PKWAL angeschlossen.
+Art. 95 und 96 15
+Aufgehoben
 Art. 97 10
 Aufgehoben
 
 F. Disziplinarstrafen
-Art. 98
-Disziplinarstrafen
-Das Departement kann, auf begründeten Bericht der Schulkommission oder
-eines andern Aufsichtsorgans hin und nachdem es den Tatbestand gebührend
-festgestellt hat, über das Lehrpersonal, das seinen Obliegenheiten nicht
-nachkommt oder sich schlechter Aufführung, Widersetzlichkeit, schwerer
-Nachlässigkeit oder Misshandlung der Schüler schuldig macht, folgende
-Disziplinarmassnahmen verhängen:
-a) den Tadel;
-b) die Gehaltskürzung;
-c) die Einstellung im Amte ohne Gehaltszahlung;
-d) die Versetzung in den Ruhestand;
-
-400.1
-- 22 e) die Entlassung und den Verlust des Anspruchs auf die Leistungen der
-Ruhegehaltskasse;
-f) den Entzug des Lehrpatentes.
-Das Departement kann im Sinne vorsorglicher Massnahmen eine Lehrkraft,
-gegen die eine Untersuchung hängig ist, während deren Dauer im Amte
-einstellen.
-Der Einspruch beim Staatsrat und das Recht des Betroffenen, angehört zu
-werden, bleiben vorbehalten.
+Art. 98 15
+Aufgehoben
 
 2. Titel:
-1. Abschnitt:
 
 Schulbehörden
+
+400.1
+- 19 -
+
+1. Abschnitt:
+
 Schulkommissionen und Schulinspektoren
 
 A. Örtliche und regionale Schulkommissionen
@@ -1135,18 +967,16 @@ andere Aufgaben zuweisen.
 Der Gemeinde- oder der Regionalrat überwacht die Tätigkeit der
 Schulkommission. Im Unterlassungsfall trifft das Departement die
 notwendigen Massnahmen.
-
-400.1
-- 23 2
-
-Art. 101 Schuldirektor
+Art. 101 2 Schuldirektor
 Die Gemeinden können einen Teil der Befugnisse der Schulkommission
 einem Schuldirektor unter den im Gemeinde- oder interkommunalen
 Reglement vorgesehenen Bedingungen anvertrauen.
 Der Staatsrat erlässt ein Rahmenreglement über die Direktoren der
 Orientierungsschulen.
 Der Staat subventioniert das Gehalt des Schuldirektors.
-Art. 102 Anstände
+
+400.1
+- 20 Art. 102 Anstände
 Schwierigkeiten, die den Schuldirektor betreffen, werden von der
 Schulkommission entschieden. Der Einspruch beim Schulinspektor bleibt
 vorbehalten.
@@ -1155,31 +985,11 @@ Schulinspektor entschieden. Der Einspruch beim Departement bleibt
 vorbehalten.
 
 B. Schulinspektoren
-Art. 103 Inspektionskreise
-Für die Inspektion der Schulen wird der Kanton vom Staatsrat in
-Inspektionskreise eingeteilt.
-Art. 104 2 Aufgaben des Schulinspektors
-Der Schulinspektor hat namentlich folgende Aufgaben:
-a) er begleitet und kontrolliert die Lehrer in der Erfüllung ihrer Aufgaben und
-in der Durchführung der Programme;
-b) er unterstützt und berät die Schulbehörden und die Lehrer;
-c) er unterbreitet den Schulbehörden seine Anregungen und Vorschläge;
-d) er wacht über die Anwendung der gesetzlichen Bestimmungen.
-Art. 105 2 Organisation der Schulinspektion
-Der Staatsrat ernennt nach öffentlicher Ausschreibung die Schulinspektoren
-und die Fachinspektoren der Orientierungsschule, die mit der Kontrolle eines
-oder mehrerer Fächer beauftragt sind. Er legt den Inspektionskreis bzw. den
-Tätigkeitsbereich der Inspektoren fest.
-Das Reglement bestimmt namentlich die erforderliche Ausbildung, die
-Koordination der Funktionen und die verschiedenen Zuständigkeiten und
-Aufgaben. Der Schulinspektor behält in der Regel einen Teil seiner
-Unterrichtsstunden.
+Art. 103 bis 105 15
+Aufgehoben
 Art. 106 Anstände
 Anstände, die den Schulinspektor betreffen, werden vom Departement
 entschieden. Der Einspruch beim Staatsrat bleibt vorbehalten.
-
-400.1
-- 24 -
 
 C. Kantonale Kommissionen für das Unterrichtswesen
 Art. 107 Zusammensetzung - Wahl
@@ -1208,10 +1018,15 @@ Das Reglement bestimmt die Zahl seiner Mitglieder und ordnet seine übrigen
 Befugnisse.
 
 5. Teil:
-1. Abschnitt:
 
 Administrative, finanzielle, straf- und andere
 Bestimmungen
+
+400.1
+- 21 -
+
+1. Abschnitt:
+
 Schulhäuser, -lokale und Schulmaterial
 
 Art. 111 Verpflichtung der Gemeinden
@@ -1227,9 +1042,7 @@ Die Pläne für den Bau, den Umbau oder die Ausbesserung von Schulanlagen
 müssen dem Departement zur Genehmigung unterbreitet werden.
 Diese ist auch erforderlich für die Wahl des Bauplatzes oder den Erwerb eines
 für Schulzwecke bestimmten Gebäuden.
-
-400.1
-- 25 Art. 113 Reglement über Bau und Unterhalt
+Art. 113 Reglement über Bau und Unterhalt
 Der Staatsrat setzt in einem Reglement die Anforderungen fest, die
 Schulanlagen erfüllen müssen, um den Vorschriften über die
 Gesundheitspflege und den Bedürfnissen der Schule zu genügen. Es sieht die
@@ -1264,7 +1077,9 @@ inbegriffen, zu übernehmen, so dass den Eltern höchstens 30 % der Auslagen
 verbleiben.
 Die Gemeinden haben im weitern an die Kinder grosser Familien mit
 bescheidenem Einkommen die Schulbücher unentgeltlich abzugeben.
-Die Kosten für das übrige Schulmaterial sind mit Hilfe der Gemeinden von
+
+400.1
+- 22 Die Kosten für das übrige Schulmaterial sind mit Hilfe der Gemeinden von
 den Eltern aufzubringen.
 Der Grosse Rat kann, gestützt auf gegenwärtigen Artikel, auf dem
 Dekretswege
@@ -1290,9 +1105,7 @@ schulpsychologischen Dienst.
 Das Personal des Gesundheitsdienstes wird vom Staatsrat ernannt. Der
 Gesundheitsdienst wird auf Grund eines Reglements aufgebaut, das seine
 Befugnisse und die Frage der Entschädigungen ordnet sowie seine Stellung
-
-400.1
-- 26 gegenüber dem Erziehungsdepartement und dem Departement für die
+gegenüber dem Erziehungsdepartement und dem Departement für die
 öffentliche Gesundheitspflege.
 Das Reglement bestimmt die Art und den Umfang der sanitarischen
 Leistungen, deren Kosten vom Staat zu tragen sind.
@@ -1325,7 +1138,9 @@ Pausen- oder Turnplätzen.
 Art. 118bis 1
 Die Ausgaben und Subventionen des Kantons, die sich aus diesem Gesetz und
 den entsprechenden Ausführungsbestimmungen ergeben, werden vom
-Staatsrat bestimmt, wenn der veranschlagte Betrag Fr. 500 000.— nicht
+
+400.1
+- 23 Staatsrat bestimmt, wenn der veranschlagte Betrag Fr. 500 000.— nicht
 übersteigt; ein höherer Betrag wird durch ein Dekret des Grossen Rates
 bestimmt. Der Grosse Rat kann den Betrag, für den der Staatsrat zuständig ist,
 abändern.
@@ -1341,9 +1156,7 @@ Gewährung einer Subvention namentlich vom Vorhandensein eines
 öffentlichen Institution oder eines Dritten abhängig gemacht. Gemäss den
 Bestimmungen eines Reglements kann der Staat zu 30 Prozent
 subventionieren, namentlich:
-
-400.1
-- 27 a) die Gemeinden, die Bibliotheken einrichten und unterhalten;
+a) die Gemeinden, die Bibliotheken einrichten und unterhalten;
 b) aufgehoben;
 c) aufgehoben;
 d) den Ankauf der für den Unterricht notwendigen Lehrbücher, Apparate und
@@ -1372,7 +1185,9 @@ Art. 120ter 2 Ausserschulische Tätigkeiten
 Im Hinblick auf eine harmonische Entwicklung der Jugend und eine
 vernünftige Freizeitgestaltung fördert der Staat die im Rahmen einer Schule
 organisierten ausserschulischen Tätigkeiten. Darunter fallen namentlich
-schöpferische Betätigungen und künstlerische und sportliche Veranstaltungen.
+
+400.1
+- 24 schöpferische Betätigungen und künstlerische und sportliche Veranstaltungen.
 Diese Tätigkeiten können der Öffentlichkeit zugänglich sein.
 Der Staat kann dafür Beiträge ausrichten und Lehrer entlasten.
 Den jungen Sportlern und Künstlern können für die Ausübung ihrer
@@ -1386,9 +1201,6 @@ Aufgehoben.
 4. Abschnitt:
 
 Im Rahmen der Schulpflicht anwendbare
-
-400.1
-- 28 -
 
 Disziplinar- und Strafmassnahmen
 Art. 122 Ahndung der Abwesenheiten
@@ -1417,7 +1229,9 @@ oder durch Vermittlung des Schulinspektors diejenige der Kantonspolizei.
 Liegt Widersetzlichkeit gegen einen Beschluss des Schulinspektors vor,
 spricht dieser die im Reglement vorgesehenen Disziplinarstrafen aus. Er kann
 die Hilfe der Kantonspolizei in Anspruch nehmen.
-Art. 125 Nachlässigkeit seitens der Eltern, Behinderung des Lehrpersonals
+
+400.1
+- 25 Art. 125 Nachlässigkeit seitens der Eltern, Behinderung des Lehrpersonals
 Die Eltern oder die Person, bei der das Kind untergebracht ist, die trotz der
 erhaltenen Mahnungen seine Ausbildung schwer vernachlässigen oder das
 Lehrpersonal absichtlich an der Ausübung seiner Amtsverrichtungen hindern,
@@ -1433,17 +1247,13 @@ vorbehalten.
 Art. 127 Reglement
 Das Reglement ordnet das Verfahren bei Disziplinar- und Strafmassnahmen.
 Es regelt in den Grenzen des Gesetzes den Instanzenweg bei Einspruch und
-
-400.1
-- 29 bestimmt über die Verwendung der Schulbussen.
+bestimmt über die Verwendung der Schulbussen.
 
 5. Abschnitt:
 
 Übergangs- und Schlussbestimmungen
 
-2
-
-Art. 128 Sekundarunterricht
+Art. 128 2 Sekundarunterricht
 Aufgehoben.
 Art. 129 2 Beschwerde
 Gegen die Verwaltungsverfügungen der Behörden ist die Beschwerde
@@ -1460,10 +1270,13 @@ Art. 130 14
 Aufgehoben
 Art. 131 2 Aufhebung
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
-- das Gesetz vom 16. November 1946 über das Primar- und
-Haushaltungsschulwesen;
+- das Gesetz vom 16. November 1946 über das PrimarHaushaltungsschulwesen;
 - das Gesetz vom 25. November 1910 betreffend das Mittelschulwesen;
-- das Gesetz vom 15. November 1930 über die Anstellungsbedingungen des
+
+und
+
+400.1
+- 26 - das Gesetz vom 15. November 1930 über die Anstellungsbedingungen des
 Lehrpersonals der Primar- und Fortbildungsschulen;
 - das Gesetz vom 12. Mai 1971 betreffend die Organisation des Walliser
 Schulwesens;
@@ -1480,9 +1293,7 @@ und -verträge.
 Der Staatsrat setzt den Zeitpunkt fest an dem das vorliegende Gesetz in Kraft
 treten wird.
 So im Grossen Rate in zweiter Lesung angenommen am 4. Juli 1962.
-
-400.1
-- 30 Der Präsident des Grossen Rates: Karl Dellberg
+Der Präsident des Grossen Rates: Karl Dellberg
 Die Landesschreiber: L. Zurbriggen, J. Délèze
 Titel und Änderungen
 1
@@ -1520,15 +1331,7 @@ vom 15.11.1996
 Aufgehoben durch Art. 31 Bst. a des
 Gesetzes über die Ausbildungsbeiträge vom
 18.11.2010
-14
-Fassung gemäss Ziff. I/3 des Gesetzes über
-die zweite Etappe der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung
-zwischen Bund, Kanton und Gemeinden vom
-15.09.2011
 2
-
-Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 1962, 196
@@ -1575,6 +1378,26 @@ Abl. Nr. 48/2010;
 1.1.2010
 1.07.2011
 
+400.1
+- 27 14
+
+Fassung gemäss Ziff. I/3 des Gesetzes über
+die zweite Etappe der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung
+zwischen Bund, Kanton und Gemeinden vom
+15.09.2011
+15
+Aufgehoben durch Art. 93 des Gesetzes über
+das Personal der obligatorischen Schulzeit und
+der allgemeinen Mittelschule und
+Berufsfachschule vom 14.09.2011
+
+Powered by TCPDF (www.tcpdf.org)
+
 Abl. Nr. 38/2011
 
 1.01.2012
+
+Abl. Nr. 38/2011
+
+1.09.2012
