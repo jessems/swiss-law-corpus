@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.321"
 title: "Verordnung über die vorzeitige Pensionierung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.321/versions/906/show_as_json"
+version: "2012-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.321/versions/3601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1512"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die vorzeitige Pensionierung
 
 (VvP)
 
-Vom 17.11.2010 (Stand 01.01.2011)
+Vom 17.11.2010 (Stand 01.09.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 8 Absatz 2 des Dekrets über die vorzeitige Pensionierung (DvP) vom 1. Juni 2010,
+gestützt auf § 8 Absatz 2 des Dekrets über die vorzeitige Pensionierung und die Entschädigungen bei Nichtwiederwahl (DvPEN) vom 1. Juni 2010[^1], \*
 
 beschliesst:
 
@@ -34,6 +34,10 @@ beschliesst:
 - 3. die Regelung eines allfälligen Ferienanspruchs, Gleitzeitsaldos oder Überstundenguthabens.
 
 <sup>3</sup> In der Vereinbarung ist festzuhalten, dass sie erst mit Genehmigung des Antrages über eine vorzeitige Pensionierung durch die zuständige Behörde in Kraft tritt.
+
+###### § 1a \* Mitglieder der Gerichte
+
+<sup>1</sup> Bei den Mitgliedern der Gerichte gemäss § 7 Abs. 2 DvPEN übernimmt die Justizleitung die Aufgaben der Anstellungsbehörde und der Kanton Aargau diejenigen des Arbeitgebers.
 
 ###### § 2 Ausgleich der Leistungskürzung
 
@@ -84,9 +88,15 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-29 |
+| 27.06.2012 | 01.09.2012 | Ingress | geändert | 2012/5-09 |
+| 27.06.2012 | 01.09.2012 | § 1a | eingefügt | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | 2010/5-29 |
+| Ingress | 27.06.2012 | 01.09.2012 | geändert | 2012/5-09 |
+| § 1a | 27.06.2012 | 01.09.2012 | eingefügt | 2012/5-09 |
+
+[^1]: SAR 165.320
