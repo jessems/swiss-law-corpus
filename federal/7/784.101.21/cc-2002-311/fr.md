@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120501-fr-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er mai 2012)
+du 14 juin 2002 (Etat le 1er septembre 2012)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -57,9 +57,10 @@ RS 784.10
 RS 784.101.2
 3
 Nouvelle teneur du 2e membre de phrase selon le ch. I de l’O de l’OFCOM du
-28 avril 2008 (RO 2008 1907).
+28 avril 2008, en vigueur depuis le 15 mai 2008 (RO 2008 1907).
 4
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 1001).
 5
 RS 784.101.113
 6
@@ -218,20 +219,20 @@ Numéro d’identification
 de l’évaluation de la conformité est, pour la procédure de contrôle interne de la
 fabrication plus essais spécifiques (annexe III OIT), à la condition que les séries
 d’essais radio essentielles aient été choisies par l’organisme, pour la procédure du
-dossier de construction technique (annexe IV OIT) et pour la procédure d’assurance
-qualité complète (annexe V OIT):
-
 11
 12
 13
 14
 15
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+15 mai 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le 15 mai
+2008 (RO 2008 1907).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le 15 mai
+2008 (RO 2008 1907).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 4229).
 
@@ -241,6 +242,8 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueu
 
 Télécommunications
 
+dossier de construction technique (annexe IV OIT) et pour la procédure d’assurance
+qualité complète (annexe V OIT):
 a.
 
 pour l’OFCOM:
@@ -299,24 +302,22 @@ remises contre quittance qu’à des autorités militaires, à des organismes de
 2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
 
 neuves ou usagées, peuvent être remises uniquement:
-a.18 aux titulaires d’une concession de radioamateur au sens de l’art. 30 de
-l’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions
 16
 17
-18
 
 4
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+15 mai 2008 (RO 2008 1907).
 Introduit par le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
 1er mai 2011 (RO 2011 1391).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 4229).
 
 Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 
+a.18 aux titulaires d’une concession de radioamateur au sens de l’art. 30 de
+l’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions
 de radiocommunication19 contre quittance et présentation de ladite concession;
 b.
 
@@ -356,19 +357,21 @@ ces deux dates.
 
 somption de conformité aux exigences essentielles, les installations de télécommunication dont la procédure d’évaluation de la conformité selon l’annexe III OIT se
 base sur cette norme ne peuvent plus être offertes ni mises sur le marché.
-3 A partir de la date à laquelle une norme technique désignée cesse de poser pré-
-
-somption de conformité aux exigences essentielles, les installations de télécommunication qui relèvent du champ d’application de cette norme, mais dont la procédure
-d’évaluation de la conformité se base sur une norme technique qui ne pose pas
+18
 19
 20
+
 21
 22
 
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 4229).
 RS 784.102.1
 Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
-teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le 1er avril
+2007 (RO 2007 1001).
+Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le 1er avril
+2007 (RO 2007 1001).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
 1er mai 2011 (RO 2011 1391).
 
@@ -378,6 +381,10 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur
 
 Télécommunications
 
+3 A partir de la date à laquelle une norme technique désignée cesse de poser pré-
+
+somption de conformité aux exigences essentielles, les installations de télécommunication qui relèvent du champ d’application de cette norme, mais dont la procédure
+d’évaluation de la conformité se base sur une norme technique qui ne pose pas
 présomption de conformité (annexe IV OIT), ne peuvent plus être offertes ni mises
 sur le marché, sauf si l’évaluation de la conformité a eu lieu après la date à partir de
 laquelle la nouvelle version de la norme technique désignée pose présomption de
@@ -418,7 +425,8 @@ La présente ordonnance entre en vigueur le 1er juillet 2002.
 6
 
 [RO 1998 485, 2000 1077 3017, 2001 968 2881]
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le 15 mai
+2008 (RO 2008 1907).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
 1er mai 2011 (RO 2011 1391).
 
@@ -573,14 +581,14 @@ Recherche, suivi et acquisition de données
 4
 1
 8
-11
+12
 7
-16
+17
 9
 5
 5
-3
-10
+4
+11
 3
 6
 6
@@ -591,7 +599,7 @@ Recherche, suivi et acquisition de données
 6
 9
 1
-6
+7
 6
 6
 
@@ -606,7 +614,8 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 64
 O de l’OFCOM du 30 nov. 2009 (RO 2009 6543), du 15 mars 2010 (RO 2010 959), du
 16 août 2010 (RO 2010 3549), du 1er nov. 2010 (RO 2010 5067), le ch. II des O de
 l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339), le ch. I
-des O de l’OFCOM du 14 nov. 2011 (RO 2011 5265) et du 12 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1921).
+des O de l’OFCOM du 14 nov. 2011 (RO 2011 5265), du 12 avril 2012 (RO 2012 1921)
+et du 13 août 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4337).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet
 suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière
@@ -640,18 +649,18 @@ RIR1102
 RIR1108
 
 Radiorepérage
-10
+11
 Applications inductives
-7
-Applications sans fil dans le domaine de la santé
 8
+Applications sans fil dans le domaine de la santé
+9
 Télécommandes de modèles réduits
 4
 Applications à courte portée non spécifiques
-9
+10
 Microphones sans fil
 14
-9
+10
 Systèmes de transmission de données à large bande
 Identification par fréquence radio (RFID)
 7
@@ -696,7 +705,8 @@ plus tard le 31 décembre 2007.
 
 10
 
-Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le 1er avril
+2007 (RO 2007 1001).
 
 Installations de télécommunication. O de l’OFCOM
 
@@ -727,7 +737,8 @@ reconnaissance mutuelle de leur conformité31. L’illustration a un caractère 
 30
 31
 
-Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le 15
+mai 2008 (RO 2008 1907).
 JO no 91 du 7.4.1999, p. 27. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
