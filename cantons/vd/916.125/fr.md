@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/084cef60-b35b-4444-9ba7-61bec069d81a/html"
+version: "2012-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2f95bd45-3e20-4d76-9284-54f0e31d9772/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "portal-html"
 ---
@@ -339,45 +339,67 @@ décrète
 
 <sup>1</sup> Les ressources de l'OVV sont constituées :
 
-- a. par le produit intégral des taxes prélevées auprès des propriétaires de vignes et encaveurs, conformément à l'article 37 de la présente loi ;
-- b. par des contributions volontaires ;
-- c. par des contributions fédérales ;
-- d. le cas échéant, par un subside de l'Etat inscrit au budget.
+par le produit intégral des taxes prélevées auprès des producteurs et encaveurs, conformément à l'article 37 de la présente loi ;
+
+par des contributions volontaires ;
+
+par des contributions fédérales ;
+
+le cas échéant, par un subside de l'Etat inscrit au budget.
+
+###### Art. 36a Définitions[^49]
+
+<sup>1</sup> Par producteur, on entend la personne physique ou morale bénéficiant des droits de production qui cultive ou fait cultiver par un tiers des terres dans le but d'en retirer les fruits et de les valoriser.
+
+<sup>2</sup> Par encaveur, on entend la personne physique ou morale qui transforme ou fait transformer par un tiers du raisin et/ou du moût en vin pour son propre compte pour le commercialiser et/ou achète du vin dans ce même but.
 
 # Chapitre IX Taxe en faveur de l'Office des vins vaudois
 
-###### Art. 37 Nature des taxes[^49]
+###### Art. 37 Cercle des assujettis et mode de calcul des taxes[^50]
 
-<sup>1</sup> Les taxes prélevées annuellement sont basées :
+<sup>1</sup> Chaque producteur est tenu de payer annuellement une taxe à la surface calculée sur l'ensemble des parcelles viticoles qu'il exploite.
 
-- a. sur les surfaces viticoles plantées ou non plantées de chaque propriétaire, inscrites en nature de vigne au registre foncier au 1er janvier de l'année de taxation;
-- b. sur le volume total de vin clair de catégorie 1 (AOC) encavé l'année qui précède celle de taxation; sa valorisation peut être différenciée selon les régions et/ou appellations.
+<sup>2</sup> Chaque encaveur est tenu de payer annuellement une taxe à l'encavage calculée sur le volume total de vin clair de classe 1 (AOC, Grand cru et Premier grand cru) encavé l'année qui précède celle de la taxation ; sa valorisation peut être différenciée selon les régions et/ou appellations.
 
-<sup>2</sup> L'office communique à l'OVV les données personnelles indispensables.
+<sup>3</sup> Les surfaces inférieures à un fossorier, soit 450 m², et les volumes inférieurs à 500 litres ne sont pas soumis à la taxe.
 
-###### Art. 38 Fixation des montants[^50]
+###### Art. 38 Montants maximaux, affectation et fixation des taxes[^51]
 
-<sup>1</sup> Sur préavis de la CIVV, le chef du département fixe annuellement le montant de chacune des taxes.
+<sup>1</sup> Les taxes ne doivent pas dépasser 8 centimes par mètre carré pour la taxe à la surface et 6 centimes par litre pour la taxe à l'encavage.
 
-<sup>2</sup> Le préavis doit être adressé au chef du département avant le 1er février de l'année de taxation; à défaut, les taxes sont maintenues aux mêmes montants que l'année précédente.
+<sup>2</sup> Le produit des taxes est affecté :
 
-###### Art. 39 Perception des taxes[^51]
+- a. à des actions de promotion au niveau régional, cantonal et national ;
+- b. à l'amélioration de la connaissance et de la transparence de la production et du marché et
+- c. aux coûts de fonctionnement annuels de l'OVV, à raison de 15% au maximum.
+
+<sup>3</sup> Après consultation de la CIVV, le chef du département fixe, en principe tous les trois ans, le montant des taxes en fonction des actions et des engagements de l'OVV en faveur de la promotion des vins vaudois visant au maintien et à la progression des parts de marché de ceux-ci.
+
+<sup>4</sup> Les modalités de la procédure de consultation sont fixées par le département.
+
+###### Art. 39 Perception des taxes[^52]
 
 <sup>1</sup> Les taxes sont prélevées par l'OVV. Elles sont exigibles le 30 juin de chaque année.
 
-<sup>2</sup> Les taxes sont communiquées aux propriétaires et encaveurs sous forme d'un bordereau, qui peut faire l'objet d'un recours auprès de l'office. La décision de l'office est susceptible de recours au département.
+<sup>2</sup> Les taxes sont communiquées aux producteurs et encaveurs sous forme d'un bordereau.
 
-<sup>3</sup> Le recours en matière de taxes s'exerce dans les 10 jours à compter de la communication du bordereau ou de la décision sur recours. La loi sur la procédure administrative est applicable pour le surplus.
+<sup>3</sup> L'office communique à l'OVV les données personnelles nécessaires au calcul et à la perception des taxes.
 
 <sup>4</sup> …
 
-<sup>5</sup> A défaut de recours ou après liquidation de celui-ci, le bordereau de taxe a force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillites.
+<sup>5</sup> …
 
-###### Art. 40 …[^52]
+###### Art. 39a Recours[^53]
+
+<sup>1</sup> Le bordereau de taxation peut faire l'objet d'un recours auprès de l'office.
+
+<sup>2</sup> La décision de l'office est susceptible de recours auprès du Tribunal cantonal. Pour le surplus, la loi sur la procédure administrative[^13] est applicable.
+
+###### Art. 40 …[^54]
 
 # Chapitre X Autorités et organes d'exécution
 
-###### Art. 41 Compétences du Conseil d'Etat[^53]
+###### Art. 41 Compétences du Conseil d'Etat[^55]
 
 <sup>1</sup> Le Conseil d'Etat :
 
@@ -387,15 +409,15 @@ décrète
   - de soutien aux vignobles en forte pente et/ou en terrasses ;
 - b. peut octroyer, en cas de nécessité, des subventions à des institutions dont les buts sont en relation avec l'amélioration de la viticulture et de l'économie vinicole ;
 - c. exécute les autres tâches qui lui sont expressément confiées par la présente loi ;
-- d. règle enfin l'application de la législation fédérale[^54] dans la mesure où la présente loi ne le fait pas.
+- d. règle enfin l'application de la législation fédérale[^56] dans la mesure où la présente loi ne le fait pas.
 
-###### Art. 42 Contributions techniques et financières[^55]
+###### Art. 42 Contributions techniques et financières[^57]
 
 <sup>1</sup> Le département, par l'office, peut organiser des essais permanents ou temporaires et des démonstrations pouvant contribuer à l'amélioration des méthodes de culture de la vigne et d'utilisation de ses produits.
 
 <sup>2</sup> …
 
-###### Art. 43 Délégation de tâches et de compétences[^56]
+###### Art. 43 Délégation de tâches et de compétences[^58]
 
 <sup>1</sup> Le Conseil d'Etat peut confier des tâches et déléguer des compétences aux interprofessions et organisations de producteurs répondant aux critères de l'ordonnance sur les interprofessions et les organisations de producteurs.
 
@@ -403,7 +425,7 @@ décrète
 
 <sup>3</sup> D'entente avec les parties intéressées, il détermine le montant de la rétribution qui leur est allouée pour les tâches confiées et les compétences déléguées.
 
-###### Art. 44 Municipalités[^57]
+###### Art. 44 Municipalités[^59]
 
 <sup>1</sup> Les municipalités :
 
@@ -413,7 +435,7 @@ décrète
   - si des vignes ayant bénéficié d'une subvention ont été arrachées avant le délai de quinze ans (art. 18);
 - c. fournissent les renseignements administratifs et prestations requis par l'office tels que préavis en matière de cadastre viticole, contrôle du registre cantonal des vignes, établissement des acquits partiels, affichage de communiqués au pilier public.
 
-###### Art. 45 Contrôleurs viticoles[^58]
+###### Art. 45 Contrôleurs viticoles[^60]
 
 <sup>1</sup> Des contrôleurs viticoles peuvent être désignés par le département pour exercer, dans une région ou un groupe de communes, les attributions suivantes :
 
@@ -427,7 +449,7 @@ décrète
 
 # Chapitre XI Contraventions
 
-###### Art. 46 Contraventions[^59]
+###### Art. 46 Contraventions[^61]
 
 <sup>1</sup> Sont passibles d'amende de 500 à 10'000 francs les contraventions aux dispositions suivantes de la présente loi:
 
@@ -442,21 +464,21 @@ décrète
 
 <sup>2</sup> Sont réservées les dispositions répressives de la législation fédérale en matière de viticulture .
 
-###### Art. 47 Base légale et prescription[^60]
+###### Art. 47 Base légale et prescription[^62]
 
-<sup>1</sup> La loi sur les contraventions[^61] est applicable à la répression des infractions énumérées à l'article précédent.
+<sup>1</sup> La loi sur les contraventions[^63] est applicable à la répression des infractions énumérées à l'article précédent.
 
 <sup>2</sup> La prescription de la poursuite est de deux ans; l'action pénale est prescrite à l'expiration d'un délai de cinq ans dès la commission de l'infraction.
 
 # Chapitre XII Dispositions transitoires, abrogatoires et finales
 
-###### Art. 48 …[^62]
+###### Art. 48 …[^64]
 
-###### Art. 49 …[^63]
+###### Art. 49 …[^65]
 
-###### Art. 50 …[^64]
+###### Art. 50 …[^66]
 
-###### Art. 51 …[^65]
+###### Art. 51 …[^67]
 
 ###### Art. 52 Abrogation
 
@@ -523,24 +545,26 @@ décrète
 [^45]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1-5; entrée en vigueur au 01.06.2004; Abrogation Al. 6-8; entrée en vigueur au 01.06.2004) / Modif. 12 du 07.05.2024 (Modification Al. 3; entrée en vigueur au 01.09.2024; Abrogation Al. 4; entrée en vigueur au 01.09.2024)
 [^46]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 [^47]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 35; entrée en vigueur au 01.06.2004)
-[^48]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 36; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. 1; entrée en vigueur au 01.09.2012; Introduction Art. 36a; entrée en vigueur au 01.09.2012; Introduction Art. 37, Al. 3; entrée en vigueur au 01.09.2012; Introduction Art. 38, Al. 3,4; entrée en vigueur au 01.09.2012; Introduction Art. 39a; entrée en vigueur au 01.09.2012)
-[^49]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 37; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012; Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3; entrée en vigueur au 01.09.2012; Introduction Art. 38, Al. 3,4; entrée en vigueur au 01.09.2012; Introduction Art. 39a; entrée en vigueur au 01.09.2012) / Modif. 11 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 2bis; entrée en vigueur au 01.01.2015)
-[^50]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 38; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012; Introduction Art. 37, Al. 3; entrée en vigueur au 01.09.2012; Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3,4; entrée en vigueur au 01.09.2012; Introduction Art. 39a; entrée en vigueur au 01.09.2012)
-[^51]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 39; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 4; entrée en vigueur au 01.01.2009) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012; Introduction Art. 37, Al. 3; entrée en vigueur au 01.09.2012; Introduction Art. 38, Al. 3,4; entrée en vigueur au 01.09.2012; Modification Al. 1-3; entrée en vigueur au 01.09.2012; Abrogation Al. 5; entrée en vigueur au 01.09.2012; Introduction Art. 39a; entrée en vigueur au 01.09.2012)
-[^52]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 40; entrée en vigueur au 01.01.1985)
-[^53]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1 a; entrée en vigueur au 01.06.2004; Abrogation Al. 1 d; entrée en vigueur au 01.06.2004)
-[^54]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^55]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 42; entrée en vigueur au 01.06.2004) / Modif. 9 du 31.08.2010 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^56]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 43; entrée en vigueur au 01.06.2004)
-[^57]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1 a; entrée en vigueur au 01.01.1985) / Modif. 4 du 18.12.1989 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 6 du 16.03.2004 (Modification Art. 44; entrée en vigueur au 01.06.2004)
-[^58]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 45; entrée en vigueur au 01.06.2004)
-[^59]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1 a,e,g,h; entrée en vigueur au 01.06.2004; Abrogation Al. 1 b,d; entrée en vigueur au 01.06.2004)
-[^60]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004)
-[^61]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^62]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 48; entrée en vigueur au 01.06.2004)
-[^63]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 49; entrée en vigueur au 01.06.2004)
-[^64]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 50; entrée en vigueur au 01.06.2004)
-[^65]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 51; entrée en vigueur au 01.06.2004)
-[^66]: Voir l'organigramme de l'Etat de Vaud
-[^67]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
-[^68]: Ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
+[^48]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 36; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. 1; entrée en vigueur au 01.09.2012)
+[^49]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012)
+[^50]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 37; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3; entrée en vigueur au 01.09.2012) / Modif. 11 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 2bis; entrée en vigueur au 01.01.2015)
+[^51]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 38; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3,4; entrée en vigueur au 01.09.2012)
+[^52]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 39; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 4; entrée en vigueur au 01.01.2009) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 10 du 19.06.2012 (Modification Al. 1-3; entrée en vigueur au 01.09.2012; Abrogation Al. 5; entrée en vigueur au 01.09.2012)
+[^53]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 39a; entrée en vigueur au 01.09.2012)
+[^54]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 40; entrée en vigueur au 01.01.1985)
+[^55]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1 a; entrée en vigueur au 01.06.2004; Abrogation Al. 1 d; entrée en vigueur au 01.06.2004)
+[^56]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[^57]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 42; entrée en vigueur au 01.06.2004) / Modif. 9 du 31.08.2010 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^58]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 43; entrée en vigueur au 01.06.2004)
+[^59]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1 a; entrée en vigueur au 01.01.1985) / Modif. 4 du 18.12.1989 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 6 du 16.03.2004 (Modification Art. 44; entrée en vigueur au 01.06.2004)
+[^60]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 45; entrée en vigueur au 01.06.2004)
+[^61]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1 a,e,g,h; entrée en vigueur au 01.06.2004; Abrogation Al. 1 b,d; entrée en vigueur au 01.06.2004)
+[^62]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004)
+[^63]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^64]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 48; entrée en vigueur au 01.06.2004)
+[^65]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 49; entrée en vigueur au 01.06.2004)
+[^66]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 50; entrée en vigueur au 01.06.2004)
+[^67]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 51; entrée en vigueur au 01.06.2004)
+[^68]: Voir l'organigramme de l'Etat de Vaud
+[^69]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
+[^70]: Ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
