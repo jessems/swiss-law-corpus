@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.515"
 title: "Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.263.515-066.html"
+version: "2012-09-01"
+source: "https://zh.odat.ch/cc/414.263.515-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23675"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,10 +26,10 @@ beschliesst:
 
 <sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Grundsätze der Zulassung zum Studium und der Organisation des Studiums in den Studiengängen:
 
-- a. Master of Arts in Musikpädagogik,
+- a. [^3] Master of Arts in Music Pedagogy,
 - b. Master of Arts in Music Performance,
 - c. Master of Arts in Specialized Music Performance,
-- d. Master of Arts in Komposition/Theorie.
+- d. [^3] Master of Arts in Composition and Theory.
 
 <sup>2</sup> Unter Studiengangsleitung wird in dieser Studienordnung die studiengangspezifische Organisationsform verstanden, zu der auch Profil-, Vertiefungs- und Schwerpunktleitungen gezählt werden.
 
@@ -39,13 +39,13 @@ beschliesst:
 
 ###### § 2 Ziele des Studiums
 
-<sup>1</sup> Im Master in Musikpädagogik steht neben der Entwicklung des individuellen künstlerischen Profils die Vermittlung von Musik an verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen.
+<sup>1</sup> Im Master in Music Pedagogy steht neben der Entwicklung des individuellen künstlerischen Profils die Vermittlung von Musik an verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen.[^3]
 
 <sup>2</sup> Der Master in Music Performance vereinigt diejenigen Musikausbildungen, in denen die Performance von Musik als Instrumentalistin oder Instrumentalist, als Sängerin oder Sänger oder als Dirigentin oder Dirigent im Zentrum steht. Die Entwicklung einer umfassenden, eigenständigen Künstlerpersönlichkeit mit der Fähigkeit, mit dem Publikum in Konzert oder Aufführung und im jeweiligen Umfeld kommunikative Prozesse zu gestalten und sich im Kulturbetrieb kompetent zu bewegen, steht im Zentrum des Studiums.
 
 <sup>3</sup> Der Master in Specialized Music Performance ist solistischen Ausbildungen sowie weiteren Spezialisierungen vorbehalten, die sich durch einen ausserordentlich hohen Anspruch an die handwerklichen Anforderungen und an die interpretatorischen Aussagen auszeichnen.
 
-<sup>4</sup> Der Master in Komposition/Theorie vereinigt diejenigen Musikausbildungen, in denen kompositorisch oder musiktheoretisch gearbeitet wird. Der Kompositionsbegriff erstreckt sich dabei vom traditionellen Aufschreiben von Musik auf Papier über Vertonungen von Bildmaterial bis hin zu computergesteuerter Klangsynthese, musikszenischen Inszenierungen und der Tätigkeit als Tonmeister. Die Ausbildung hat zum Ziel, die eigene ästhetische Position und Sprache zu vertiefen und sich konkret auf eine berufliche Zukunft vorzubereiten.
+<sup>4</sup> Der Master in Composition and Theory vereinigt diejenigen Musikausbildungen, in denen kompositorisch oder musiktheoretisch gearbeitet wird. Der Kompositionsbegriff erstreckt sich dabei vom traditionellen Aufschreiben von Musik auf Papier über Vertonungen von Bildmaterial bis hin zu computergesteuerter Klangsynthese, musikszenischen Inszenierungen und der Tätigkeit als Tonmeister. Die Ausbildung hat zum Ziel, die eigene ästhetische Position und Sprache zu vertiefen und sich konkret auf eine berufliche Zukunft vorzubereiten.[^3]
 
 ###### § 3 Kooperationen
 
@@ -141,7 +141,7 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten. Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei der Berechnung der Gesamtstudienzeit.
 
-<sup>2</sup> Im Schwerpunkt Schulmusik II (Master in Musikpädagogik, Vertiefung Schulmusik) sowie im Schwerpunkt Theorie (Master in Komposition/Theorie, Vertiefung Komposition und Theorie) ist für die pädagogische Lehrbefähigung zusätzlich eine pädagogische Ausbildung im Umfang von 60 ECTS-Punkten erfolgreich zu absolvieren.
+<sup>2</sup> Im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) ist für die pädagogische Lehrbefähigung zusätzlich eine pädagogische Ausbildung im Umfang von 60 ECTS-Punkten erfolgreich zu absolvieren.[^3]
 
 <sup>3</sup> Falls der Masterstudiengang im Anschluss an einen bereits erfolgten Masterabschluss belegt wird, beträgt der Studienumfang der zu erbringenden Studienleistungen 90 ECTS-Punkte. Das Studium ist in diesem Fall in mindestens drei bis höchstens fünf Semestern zu absolvieren.
 
@@ -298,13 +298,20 @@ Das Diplom wird erteilt, wenn 120 ECTS-Punkte oder 90 ECTS-Punkte gemäss § 10 
 
 # H. Schlussbestimmungen
 
-###### § 27 Akkreditierung
-
-Der Studiengang ist im Zeitpunkt des Erlasses der Studienordnung von den zuständigen Behörden versuchsweise und befristet genehmigt und befindet sich im Prozess der Akkreditierung. Die Akkreditierung hängt vom Entscheid des EVD ab.
+###### § 27[^4]
 
 ###### § 28 Inkrafttreten
 
 Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. August 2009 in Kraft.
 
+# I. Übergangsbestimmung zur Änderung vom 6. Juni 2012[^5]
+
+###### § 29[^5] Lehrbefähigung für Schwerpunkt Theorie
+
+Studierende, die ihr Studium mit dem Schwerpunkt Theorie (Master in Composition and Theory [vormals Komposition/Theorie], Vertiefung Komposition und Theorie) vor dem Herbstsemester 2011/12 begonnen haben, schliessen ihre pädagogische Lehrbefähigung bis spätestens Ende Frühlingssemester 2013 nach § 10 Abs. 2 in der Fassung vom 1. April 2009 ab.
+
 [^1]: OS 64, 464. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.262.
+[^3]: Fassung gemäss B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
+[^4]: Aufgehoben durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
+[^5]: Eingefügt durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
