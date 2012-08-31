@@ -1,505 +1,243 @@
 ---
 jurisdiction: "BE"
 number: "813.131"
-title: "Verordnung zum Bundesgesetz über die Betäubungsmittel"
+title: "Einführungsverordnung zur eidgenössischen Betäubungsmittelgesetzgebung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105135/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/105146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20110"
 format: "pdf"
 ---
 
-813.131
-1. Mai 1985
+1
 
-Verordnung
-zum Bundesgesetz über die Betäubungsmittel
+813.131
+
+Einführungsverordnung zur eidgenössischen
+Betäubungsmittelgesetzgebung (EV BetmG)
+vom 20.06.2012 (Stand 01.09.2012)
+
 Der Regierungsrat des Kantons Bern,
-in Ausführung des Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel
-(Betäubungsmittelgesetz [SR 812.121]) und der Vollziehungsverordnung vom 4. März 1952 zum
-Bundesgesetz über die Betäubungsmittel [SR 812.121.1],
-auf Antrag der Gesundheits- und der Fürsorgedirektion,
+gestützt auf Artikel 29d des Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz,
+BetmG)1),
+auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-I. Organisation
+
+1 Gegenstand
 Art. 1
-Zuständige Direktionen
-Der Vollzug des Betäubungsmittelgesetzes [SR 812.121] obliegt der Gesundheits- und Fürsorgedirektion
-[Fassung vom 10. 3. 1993] unter Aufsicht des Regierungsrates, soweit weder das Bundesrecht noch das
-kantonale Recht etwas anderes vorschreiben.
-Art. 2 [Fassung vom 10. 3. 1993]
-Aufgaben der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993]
-Die Gesundheits- und Fürsorgedirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates
-insbesondere zuständig für:
+1
+Diese Verordnung regelt den Vollzug der eidgenössischen Betäubungsmittelgesetzgebung durch die kantonalen Behörden.
+
+2 Zuständige Behörden
+Art. 2
+Kantonsapothekeramt
+1
+Das Kantonsapothekeramt (KAPA) ist die zuständige kantonale Behörde für
 a
 
-die Bezeichnung von Institutionen für Aufklärung und Beratung, Betreuung und
-Wiedereingliederung im Bereich des Betäubungsmittelmissbrauchs sowie Zulassung
-entsprechender privater Organisationen;
-
+die Erteilung von Bewilligungen für Krankenanstalten und Institute (Art. 14
+BetmG),
 b
-
-die Erteilung und den Entzug der Handels- und Herstellungsbewilligung sowie der Ermächtigung
-zum Verkehr mit Betäubungsmitteln i. S. von Artikel 11;
-
+die Erteilung von Bewilligungen für kantonale Behörden und Gemeindebehörden (Art. 14a Abs. 1bis BetmG),
 c
-
-die Erteilung und den Entzug der Bewilligung für Bezug, Lagerung und Verwendung von
-Betäubungsmitteln an Krankenanstalten und wissenschaftlichen Instituten;
-
+die Kontrolle (Art. 16 bis 18 BetmG) und den Vollzug der Verordnung des
+Bundesrates vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV)2), soweit die vorliegende Verordnung nichts anderes bestimmt,
 d
+den Entzug der Berechtigung zum Verkehr mit Betäubungsmitteln (Art. 12
+Abs. 1 BetmG), soweit Apothekerinnen und Apotheker betroffen sind.
+2
+Es erlässt Richtlinien über die Durchführung der Betäubungsmittelkontrolle in
+seinem Zuständigkeitsbereich und veröffentlicht sie.
+1)
 
-die Kontrolle über die Betäubungsmittel sowie die Anordnung der Verwahrung, Verwertung oder
-Vernichtung von Betäubungsmitteln;
+SR 812.121
+SR 812.121.1
+* Änderungstabellen am Schluss des Erlasses
+12-57
+2)
 
-e
+813.131
 
-die Sperrung des Bezugs und die Beschlagnahmung von Betäubungsmitteln;
-
-f
-
-die Erteilung und den Entzug der Bewilligung zur Behandlung betäubungsmittelabhängiger
-Personen mit Betäubungsmitteln.
+2
 
 Art. 3
-... [Aufgehoben am 10. 3. 1993]
-Art. 4 [Fassung vom 17. 2. 1993]
-Kantonsapothekeramt
-Dem Kantonsapothekeramt obliegen
-a
-
-die Aufgaben gemäss Artikel 2 Buchstaben b bis edieser Verordnung;
-
-b
-
-gemeinsam mit dem Kantonsarztamt die Kontrolle über die Behandlungen
-Betäubungsmittelabhängiger mit Betäubungsmitteln;
-
-c
-
-die Entgegennahme von Meldungen über Fälle von Betäubungsmittelmissbrauch.
-
-Art. 5 [Fassung vom 17. 2. 1993]
-
 Kantonsarztamt
-Dem Kantonsarztamt obliegen
+1
+Das Kantonsarztamt (KAZA) ist die zuständige kantonale Behörde für
 a
-
-gemeinsam mit dem Kantonsapothekeramt die Kontrolle über die Behandlungen
-Betäubungsmittelabhängiger mit Betäubungsmitteln;
-
 b
-
-gemeinsam mit dem Kantonsapothekeramt, dem Sozialamt [Fassung vom 24. 1. 2001] und der
-Koordinationsstelle für Aids-Probleme die Organisation der Fortbildungskurse gemäss Artikel 9e
-Absatz 2;
-
 c
 
-die Beratung der Ärzte.
-
-Art. 6 [Fassung vom 19. 9. 2007]
-Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen
-Der Gesundheits- und Fürsorgedirektion ist die Kantonale Kommission für Gesundheitsförderungs- und
-Suchtfragen beigeordnet.
-II. Massnahmen gegen den Betäubungsmittelmissbrauch
-Art. 7
-Massnahmen; Kostentragung
-1 Zur Bekämpfung des Missbrauchs und der Abhängigkeit von Betäubungsmitteln trifft die Gesundheits-
-
-und Fürsorgedirektion insbesondere folgende Massnahmen:
-a
-
-Information, Aufklärung und Beratung;
-
-b
-
-Betreuung und Behandlung;
-
-c
-
-Nachbetreuung und Wiedereingliederung;
-
-d
-
-Koordination dieser Massnahmen.
-
-2 Der Kanton kann diese Aufgaben durch eigene Institutionen erfüllen oder sie an weitere öffentliche oder
-
-private Organisationen übertragen.
-3 Privaten Organisationen können Beiträge gewährt werden. Im übrigen richtet sich die Finanzierung nach
-
-den Vorschriften der Gesundheits- und Fürsorgegesetzgebung.
-Art. 8 [Fassung vom 17. 2. 1993]
-Behandlung Betäubungsmittelabhängiger mit Betäubungsmitteln
-1 Die Behandlung Betäubungsmittelabhängiger mit Betäubungsmitteln bezweckt die Stabilisierung und
-
-soziale Integration von Betäubungsmittelabhängigen.
-2 Die Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur Behandlung
-
-Betäubungsmittelabhängiger unterstehen der Bewilligungspflicht.
-3 Bewilligt werden einzelne Behandlungsprogramme; vorbehalten bleibt Artikel 8a. Änderungen des in der
-
-Bewilligung festgelegten Behandlungsprogramms setzen die Erteilung einer neuen Bewilligung voraus.
-4 Gesuche um Erteilung der Bewilligung sind durch die behandelnden Ärzte an das Kantonsarztamt zu
-
-stellen.
-5 Das Kantonsarztamt entscheidet im Einvernehmen mit dem Kantonsapothekeramt über die Erteilung
-
-und den Entzug der Bewilligungen und über den Wechsel der beteiligten Medizinalpersonen.
-Art. 8 a [Eingefügt am 17. 2. 1993]
-b ausserordentliche Bewilligung
-1 Versuchsweise kann das Kantonsarztamt im Einvernehmen mit dem Kantonsapothekeramt über bisher
-
-erprobte Behandlungsprogramme hinausgehende Therapien zur Behandlung Betäubungsmittelabhängiger
-mit Betäubungsmitteln bewilligen.
-2 Die Bewilligungen können sich auf einzelne oder mehrere gleichartige, unter der Verantwortung
-
-desselben Arztes durchzuführende Behandlungsprogramme beziehen und sind zeitlich zu befristen. Die
-Einzelheiten einschliesslich der Behandlungsauswertung sind in der Bewilligung zu regeln.
-3 Sobald die Ergebnisse der versuchsweise durchgeführten Behandlungsprogramme dies erlauben,
-
-können für deren Durchführung ordentliche Bewilligungen gemäss Artikel 8 erteilt werden. Im übrigen
-
-gelten auch in diesen Fällen die Bestimmungen dieser Verordnung.
-Art. 8 b [Eingefügt am 17. 2. 1993]
-c Voraussetzungen
-Die Bewilligungen werden erteilt, wenn
-a
-
-eine Betäubungsmittelabhängigkeit vorliegt;
-
-b
-
-ambulante oder stationäre Entzugs- oder Therapiemassnahmen gescheitert sind oder im
-gegebenen Zeitpunkt nicht in Betracht kommen können;
-
-c
-
-der Gesundheitszustand und die soziale Situation des Betäubungsmittelabhängigen eine
-ambulante Behandlung mit Betäubungsmitteln erforderlich machen.
-
-Art. 8 c [Eingefügt am 17. 2. 1993]
-d Bewilligungsverfahren
-1 Bei Unmündigen nimmt das Kantonsarztamt Rücksprache mit dem Kantonalen Jugendamt und mit der
-
-zuständigen Vormundschaftsbehörde. Das Gesuch hat die Zustimmung des Unmündigen zu diesen
-Abklärungen zu enthalten.
-2 Im Bewilligungsgesuch sind anzugeben:
-
-a
-
-die Personalien des Betäubungsmittelabhängigen,
-
-b
-
-die Gründe für das ambulante Behandlungsprogramm und
-
-c
-
-die Art der abzugebenden Betäubungsmittel.
-
-Für die Gesuchseinreichung sind die offiziellen Formulare der Gesundheits- und Fürsorgedirektion zu
-verwenden.
-3 Das Gesuch hat ferner eine schriftliche Erklärung des Betäubungsmittelabhängigen zu enthalten,
-
-wonach dieser der Behandlung zustimmt.
-Art. 9 [Fassung vom 17. 2. 1993]
-e Durchführung
-1 Die Durchführung der Behandlung Betäubungsmittelabhängiger mit Betäubungsmitteln richtet sich nach
-
-den nachfolgenden Bestimmungen und den Richtlinien der Gesundheits- und Fürsorgedirektion.
-2 Die Verantwortung für die fachkundige Durchführung der Behandlungsprogramme obliegt den
-
-behandelnden Ärzten.
-3 Die Befugnisse der an den Behandlungen beteiligten Personen bezüglich der Verschreibung, Abgabe
-
-und Verabreichung von Betäubungsmitteln werden wie folgt aufgeteilt:
-a
-
-Ärzte: Verschreibung, Abgabe und Verabreichung;
-
-b
-
-Apotheker: Abgabe und Verabreichung (aufgrund einer ärztlichen Verschreibung);
-
-c
-
-Drittpersonen: Verabreichung (aufgrund einer ärztlichen Verschreibung und unter ärztlicher
-Aufsicht).
-
-4 Bei der Abgabe der Betäubungsmittel an die Betäubungsmittelabhängigen sind folgende Grundsätze zu
-
-beachten:
-a
-
-Es dürfen nur die gemäss der eidgenössischen Betäubungsmittelgesetzgebung zugelassenen
-Betäubungsmittel abgegeben werden;
-
-b
-
-die Betäubungsmittel sind in der in der Bewilligung angegebenen Form abzugeben;
-
-c
-
-die Einnahme der Betäubungsmittel hat gemäss den in der Bewilligung festgelegten Grundsätzen
-zu erfolgen;
-
-d
-
-es sind Urinkontrollen gemäss den Richtlinien der Gesundheits- und Fürsorgedirektion
-durchzuführen.
-
-5 Die Betäubungsmittel zur Behandlung Betäubungsmittelabhängiger sind in öffentlichen Apotheken des
-
-Kantons Bern zu beziehen.
-Art. 9 a [Eingefügt am 17. 2. 1993]
-
-f Betreuung
-Dem Betäubungsmittelabhängigen ist die erforderliche psychosoziale Betreuung und Sachhilfe gemäss
-den Richtlinien der Gesundheits- und Fürsorgedirektion zu gewähren.
-Art. 9 b [Eingefügt am 17. 2. 1993]
-g Abbruch
-Der Abbruch der Behandlung durch den Patienten oder deren Abschluss durch den Arzt ist dem
-Kantonsarztamt durch den Arzt umgehend zu melden. Will eine Medizinalperson die Behandlung
-abbrechen, hat sie vorgängig den Entscheid der Bewilligungsbehörde einzuholen.
-Art. 9 c [Eingefügt am 17. 2. 1993]
-h Behandlungsprogramme in stationären Krankenpflegeeinrichtungen sowie im Freiheitsentzug
-1 Die Durchführung von Behandlungsprogrammen in stationären Krankenpflegeeinrichtungen sowie im
-
-Freiheitsentzug (mit Ausnahme des Massnahmevollzuges) unterliegt den nachfolgenden besonderen
-Bestimmungen. In den Einrichtungen des Straf- und Massnahmevollzuges für Jugendliche werden keine
-Behandlungsprogramme durchgeführt.
-2 Der behandelnde Spital- bzw. Anstaltsarzt meldet dem Kantonsarztamt den Eintritt des Patienten, die
-
-Einzelheiten der Betäubungsmittelabgabe und den Austritt. Die für die Behandlung erforderlichen
-Betäubungsmittel sind in den jeweiligen Spital- oder Anstaltsapotheken zu beziehen.
-3 Das Kantonsarztamt kann für die Durchführung der Behandlungsprogramme während des
-
-Anstaltsaufenthalts nach Rücksprache mit der für die Anstalt zuständigen Direktion besondere Weisungen
-erteilen.
-Art. 9 d [Eingefügt am 17. 2. 1993]
-i Berichterstattung und Behandlungsvereinbarungen
-1 Die behandelnden Ärzte erstatten dem Kantonsarztamt halbjährlich Bericht über den Verlauf der
-
-Behandlungsprogramme. Für die Berichte sind die offiziellen Formulare der Gesundheits- und
-Fürsorgedirektion zu verwenden.
-2 Die behandelnden Ärzte können mit den Betäubungsmittelabhängigen Behandlungsvereinbarungen
-
-abschliessen.
-Art. 9 e [Eingefügt am 17. 2. 1993]
-k Richtlinien und Fortbildungskurse
-1 Die Gesundheits- und Fürsorgedirektion erlässt Richtlinien über die Behandlung
-
-Betäubungsmittelabhängiger mit Betäubungsmitteln.
-2 Die Gesundheits- und Fürsorgedirektion führt periodisch Fortbildungsveranstaltungen für Personen
-
-durch, die sich an den Behandlungen Betäubungsmittelabhängiger mit Betäubungsmitteln beteiligen.
-Art. 9 f [Eingefügt am 17. 2. 1993]
-l Verzeichnis, Statistik und Datenschutz
-1 Über die Behandlungsprogramme führen das Kantonsarztamt und das Kantonsapothekeramt
-
-gemeinsam ein Verzeichnis.
-2 Sie führen aufgrund der Bewilligungsunterlagen und der eingegangenen Behandlungsberichte eine
-
-Statistik über die Behandlungsprogramme. Die Statistik wird anonymisiert.
-3 Die im Zusammenhang mit Behandlungen Betäubungsmittelabhängiger mit Betäubungsmitteln stehende
-
-Post ist jeweils vertraulich direkt an das Kantonsarztamt zu adressieren. Sämtliche Akten über
-Behandlungsprogramme werden beim Kantonsarztamt separat registriert und aufbewahrt. Den
-Betäubungsmittelabhängigen und ihren behandelnden Ärzten wird jederzeit auf deren Wunsch volle
-Einsicht in die über sie geführten Behandlungsakten sowie Verzeichniseintragungen gewährt.
-4 Die Betäubungsmittelabhängigen und die behandelnden Ärzte werden in einem Merkblatt über ihre
-
-Einsichtsrechte orientiert.
-Art. 10
-Zwangshospitalisierung betäubungsmittelabhängiger Personen
-Die Unterbringung oder Zurückbehaltung betäubungsmittelabhängiger Personen im Sinne von Artikel 15
-
-Buchstabe b Betäubungsmittelgesetz [SR 812.121 ] richten sich nach den einschlägigen Bestimmungen
-des Schweizerischen Zivilgesetzbuches [SR 210] über die fürsorgerische Freiheitsentziehung und den
-kantonalen Einführungsbestimmungen.
-III. Bewilligungen
-Art. 11
-Bewilligungen
-1 Das Kantonsapothekeramt ist die zuständige Stelle für die Erteilung von Bewilligungen an
-
-Krankenanstalten und an wissenschaftliche Institute nach Artikel 14 des Betäubungsmittelgesetzes [SR
-812.121]. [Fassung vom 26. 10. 2005]
-2 Bevor die Bewilligung erteilt wird, hat sich das Kantonsapothekeramt vom Vorhandensein
-
-zweckdienlicher Lokalitäten und Einrichtungen zu überzeugen. [Fassung vom 10. 3. 1993]
-3 Die im Kanton Bern zur selbständigen Berufsausübung zugelassenen Ärzte, Zahnärzte, Tierärzte und
-
-Apotheker bedürfen keiner Bewilligung für Bezug, Lagerung, Verwendung und Abgabe von
-Betäubungsmitteln nach Massgabe des Bedarfs der vorschriftsgemässen Berufsausübung. Vorbehalten
-bleibt Artikel 8 dieser Verordnung.
-Art. 11a [Eingefügt am 16. 6. 2004]
-Schliessung von Verkaufsstellen; Zuständigkeit
-1 Die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter kann eine
-
-Verkaufsstelle schliessen, in welcher Betäubungsmittel ohne Bewilligung nach Artikel 11 Absatz 1 zum
-Verkauf angeboten oder auf andere Weise in Verkehr gebracht werden.
-2 Zur Beurteilung, ob es sich bei bestimmten angebotenen Produkten um Betäubungsmittel handelt, zieht
-
-die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter das
-Kantonsapothekeramt der Gesundheits- und Fürsorgedirektion bei.
-3 Die Schliessung der Verkaufsstelle wird auf Gesuch hin durch die zuständige Regierungsstatthalterin
-
-oder den zuständigen Regierungsstatthalter aufgehoben, wenn die Inhaberin oder der Inhaber bzw. die
-Geschäftsführerin oder der Geschäftsführer Gewähr dafür bietet, dass fortan keine Betäubungsmittel mehr
+die Erteilung von Bewilligungen für die betäubungsmittelgestützte Behandlung (Art. 3e Abs. 1 BetmG),
+die Entgegennahme von Meldungen über Abgaben und Verordnungen
+von Betäubungsmitteln zu andern als den zugelassenen Indikationen (Art.
+11 Abs. 1bis BetmG),
+den Entzug der Berechtigung zum Verkehr mit Betäubungsmitteln (Art. 12
+Abs. 1 BetmG), unter Vorbehalt von Artikel 2 Absatz 1 Buchstabe d.
+
+Art. 4
+Veterinärdienst
+1
+Der Veterinärdienst ist die zuständige kantonale Behörde für die Kontrolle
+(Art. 16 bis 18 BetmG) und den Vollzug der BetmKV, soweit Betriebe nach Artikel 30 Absatz 1 der Verordnung des Bundesrates vom 18. August 2004 über
+die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)1) betroffen sind.
+Art. 5
+Regierungsstatthalterinnen und -statthalter
+1
+Die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter kann eine Verkaufsstelle schliessen, in welcher Betäubungsmittel ohne
+Bewilligung zum Verkauf angeboten oder auf andere Weise in Verkehr gebracht werden.
+2
+
+Zur Beurteilung, ob es sich bei bestimmten angebotenen Produkten um Betäubungsmittel handelt, zieht die zuständige Regierungsstatthalterin oder der
+zuständige Regierungsstatthalter das KAPA bei.
+3
+
+Die Schliessung der Verkaufsstelle wird auf Gesuch hin durch die zuständige
+Regierungsstatthalterin oder den zuständigen Regierungsstatthalter aufgehoben, wenn die Inhaberin oder der Inhaber bzw. die Geschäftsführerin oder der
+Geschäftsführer Gewähr dafür bietet, dass fortan keine Betäubungsmittel mehr
 zum Verkauf angeboten oder auf andere Weise in Verkehr gebracht werden.
-IV. Kontrolle
-Art. 12
-Bestandeskontrolle
-1 Die Apotheker haben alljährlich per 1. Juni dem Kantonsapothekeramt [Fassung vom 10. 3. 1993] auf
 
-besonderem Formular ihren Bestand an Betäubungsmitteln zu melden. Bestandesaufnahme und Meldung
-haben ebenfalls bei Neueröffnung einer Apotheke und bei Wechsel des verantwortlichen Apothekers zu
-erfolgen.
-2 Zu jährlicher Bestandesaufnahme und Meldung per 1. Juni sind auch die Ärzte mit Privatapotheke sowie
+1)
 
-die gemäss Artikel 14 des Betäubungsmittelgesetzes [SR 812.121] ermächtigten Krankenanstalten und
-wissenschaftlichen Institute verpflichtet.
-Art. 13 [Fassung vom 19. 2. 1986]
-Meldung der Lieferungen
-1 Für Lieferungen von Betäubungsmitteln durch die in Artikel 4 des Betäubungsmittelgesetzes [SR
+SR 812.212.27
 
-812.121] genannten Firmen und Personen sowie durch die Apotheker an Ärzte, Zahnärzte, Tierärzte und
+3
 
-Krankenanstalten werden drei Lieferscheine erstellt. Ein Exemplar ist dem Empfänger zu übergeben; die
-zwei anderen sind wie folgt einzusenden:
+813.131
+
+3 Betäubungsmittelgestützte Behandlung
+Art. 6
+Bewilligungsvoraussetzungen
+1
+Das KAZA erteilt die Bewilligung für eine betäubungsmittelgestützte Behandlung, wenn
 a
 
-Am 1. und 16. des Monats durch die in Artikel 4 des Betäubungsmittelgesetzes genannten
-Firmen und Personen an das Bundesamt für Gesundheitswesen;
-
 b
-
-am 1. des Monats durch die Apotheker für Lieferungen innerhalb des Kantonsgebiets an das
-Kantonsapothekeramt [Fassung vom 10. 3. 1993] , in den übrigen Fällen an das Bundesamt für
-Gesundheitswesen.
-
-Für jede Art und jede Dosierung von Betäubungsmitteln ist ein besonderer Lieferschein zu erstellen.
-2 Für Lieferungen von Apothekern an Ärzte ohne Privatapotheke innerhalb des Kantonsgebietes sind
-
-keine Lieferscheine zu erstellen.
-3 Für Lieferungen durch Apotheker an Ärzte ohne Privatapotheke innerhalb des Kantonsgebietes sind die
-
-Rezepte dem Kantonsapothekeramt [Fassung vom 10. 3. 1993] einzusenden.
-4 Werden Betäubungsmittel aufgrund von Rezepten ausserkantonaler Ärzte und Tierärzte abgegeben,
-
-sind die Rezepte dem Kantonsapothekeramt [Fassung vom 10. 3. 1993] im Original einzusenden.
-5 Das Kantonsapothekeramt [Fassung vom 10. 3. 1993] kann auch andere Rezepte oder Belege zur
-
-Kontrolle einverlangen.
-Art. 14
-Verkehr mit Betäubungsmitteln
-1 Die Apotheker haben sich über die Bezüge und Abgaben von Betäubungsmitteln wie folgt auszuweisen:
-
-a
-
-Lieferscheine, Bestellungen und Rezepte nach einzelnen Betäubungsmitteln chronologisch zu
-ordnen und separat aufzubewahren;
-
-b
-
-die Rezepte im Rezeptbuch oder auf ähnliche Weise zu registrieren;
-
 c
 
-bei der Herstellung von Präparaten einen entsprechenden Ein- und Ausgangsbeleg zu erstellen
-und mit den übrigen Belegen aufzubewahren;
+die Angaben nach Artikel 9 der Verordnung des Bundesrates vom 25. Mai
+2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen
+(Betäubungsmittelsuchtverordnung, BetmSV)1) im Gesuch der behandelnden Ärztin oder des behandelnden Arztes vollständig enthalten sind,
+die Gründe für eine betäubungsmittelgestützte Behandlung der betroffenen Patientin oder des betroffenen Patienten gestützt auf eine umfassende Untersuchung im Gesuch hinreichend dargelegt werden und
+der gesuchstellenden Ärztin oder dem gesuchstellenden Arzt die Berechtigung zum Verkehr mit Betäubungsmitteln nicht entzogen worden ist (Art.
+12 BetmG).
 
-d
+Art. 7
+Gültigkeitsdauer der Bewilligung
+1
+Die Bewilligung gilt für ein Jahr.
+2
 
-im Notfall abgegebene Opiumtinkturen im Rezeptbuch oder auf ähnliche Weise mit dem Namen
-des Kranken zu vermerken;
+Sie wird auf Gesuch hin erneuert, wenn die behandelnde Ärztin oder der be handelnde Arzt die Zweckmässigkeit einer Fortsetzung der Behandlung gestützt auf eine umfassende Überprüfung hinreichend darlegt.
+Art. 8
+Entzug und Erlöschen der Bewilligung
+1
+Das KAZA entzieht die Bewilligung, wenn
+a
 
-e
+die im Gesuch genannten Gründe für die betäubungsmittelgestützte Behandlung dahinfallen,
+b
+der behandelnden Ärztin oder dem behandelnden Arzt die Berechtigung
+zum Verkehr mit Betäubungsmitteln entzogen worden ist (Art. 12 BetmG).
+2
+Die Bewilligung erlischt, wenn die Behandlung abgebrochen wird.
+Art. 9
+Richtlinien
+1
+Das KAZA erlässt Richtlinien über die betäubungsmittelgestützte Behandlung
+und veröffentlicht sie.
 
-anlässlich der jährlichen Bestandesaufnahme verdorbene und unbrauchbar gewordene
-Betäubungsmittel ohne Anspruch auf Entschädigung dem Kantonsapothekeramt [Fassung vom
-10. 3. 1993] zwecks Vernichtung zuzustellen; dieses bestätigt den Empfang und die
-vorgenommene Vernichtung.
+1)
 
-2 Ärzte, Zahnärzte, Tierärzte sowie Krankenanstalten und wissenschaftliche Institute haben über Bezüge
+SR 812.121.6
 
-und Verwendung von Betäubungsmitteln eine separate Kontrolle zu führen. Die Eingänge werden durch
-separate Aufbewahrung der Lieferscheine oder Rechnungen, die Ausgänge durch auffällige Markierung
-der angewendeten oder abgegebenen Betäubungsmittel im Rezeptbuch oder in der Patientenkontrolle
-(Krankengeschichte) ausgewiesen.
-3 Die Belege über den Verkehr mit Betäubungsmitteln sind zehn Jahre lang aufzubewahren.
+813.131
 
-Art. 15
-Rezepte
-Betäubungsmittel dürfen nur auf den von der Gesundheitsdirektion herausgegebenen, numerierten
-Rezeptformularen verschrieben werden. Abhanden gekommene Rezeptformulare sind der Gesundheitsund Fürsorgedirektion [Fassung vom 10. 3. 1993] unter Angabe der Rezeptnummern unverzüglich zu
-melden.
-Art. 16
-Aufbewahrung von Betäubungsmitteln
-1 Betäubungsmittel sind nach den Vorschriften der eidgenössischen Vollziehungsverordnung [SR
+4
 
-812.121.1] gesondert von allen andern Waren unter Verschluss aufzubewahren.
-2 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] kann die Einhaltung besonderer
+4 Gebühren und Rechtspflege
+Art. 10
+Gebühren
+1
+Für die Erteilung von Bewilligungen und die Durchführung von Kontrollen im
+Rahmen des Vollzugs der eidgenössischen Betäubungsmittelgesetzgebung erhebt die zuständige kantonale Behörde Gebühren nach den Bestimmungen der
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
+(Gebührenverordnung, GebV)1).
+Art. 11
+Rechtspflege
+1
+Gegen Verfügungen der zuständigen kantonalen Vollzugsbehörden kann
+nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)2) Beschwerde geführt werden.
 
-Sicherheitsvorkehren verlangen.
-Art. 17
-Kontrolle
-Das Kantonsapothekeramt [Fassung vom 10. 3. 1993] überprüft durch periodische Kontrollen bei den am
-Betäubungsmittelverkehr beteiligten Firmen, Personen, Anstalten und Instituten die Einhaltung der
-gesetzlichen Bestimmungen.
-V. Gebühren
-Art. 18
-... [Aufgehoben am 22. 2.1995]
-VI. Rechtsmittel
+5 Übergangs- und Schlussbestimmungen
+Art. 12
+Übergangsbestimmung
+1
+Ärztinnen und Ärzte, die über eine nach bisherigem Recht erteilte Bewilligung
+für eine betäubungsmittelgestützte Behandlung verfügen, haben spätestens mit
+Einreichung des Verlaufsberichts nach bisherigem Recht um Erteilung einer
+Bewilligung nach Artikel 6 dieser Verordnung nachzusuchen.
+2
 
-Art. 19
-Rechtsmittel
-1 Für Rechtsmittel gegen Verfügungen aufgrund dieser Verordnung gelten die Bestimmungen des
+Die nach bisherigem Recht erteilten Bewilligungen bleiben gültig bis zum Entscheid über das neurechtliche Gesuch, längstens jedoch bis zum Ablauf eines
+Jahres nach Inkrafttreten dieser Verordnung.
+Art. 13
+Aufhebung eines Erlasses
+1
+Die Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131) wird aufgehoben.
+Art. 14
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. September 2012 in Kraft.
 
-Gesetzes über die Verwaltungsrechtspflege [BSG 155.21]. [Fassung vom 17. 2. 1993]
-2 Vorbehalten bleibt bei Unterbringung oder Zurückhaltung betäubungsmittelabhängiger Personen im
+Bern, 20. Juni 2012
 
-Sinne von Artikel 15 Buchstabe b Betäubungsmittelgesetz [SR 812.121] die richterliche Zuständigkeit
-gemäss den Bestimmungen über die fürsorgerische Freiheitsentziehung.
-VII. Strafbestimmungen
-Art. 20
-Strafbestimmungen
-Widerhandlungen gegen diese Verordnung oder die darin erwähnten Richtlinien fallen unter die
-Strafbestimmungen von Artikel 22 des Betäubungsmittelgesetzes [SR 812.121].
-VIII. Schlussbestimmungen
-Art. 21
-Schlussbestimmungen
-1 Diese Verordnung tritt nach Genehmigung durch den Bundesrat mit der Veröffentlichung im Amtsblatt in
+1)
+2)
 
-Kraft [2. 8. 1986].
-2 Auf diesen Zeitpunkt werden die kantonale Vollziehungsverordnung vom 2. April 1954 sowie der
+BSG 154.21
+BSG 155.21
 
-Regierungsratsbeschluss vom April 1978 betreffend die Betäubungsmittelabgabe an Abhängige
-aufgehoben.
-Bern, 1. Mai 1985
 Im Namen des Regierungsrates
-Der Präsident: Krähenbühl
+Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
-Vom Bundesrat genehmigt am 10. April 1986
-Anhang
-Änderungen
-19.2.1986 V
-GS 1986/124, in Kraft am 2. 8. 1986
-20.5.1992 V
-über die Gebühren der Gesundheits- und Fürsorgedirektion, 1992/147 (Art. 9), in Kraft am 1. 7. 1992
-10.3.1993 V
-GS 1993/218, in Kraft am 1. 1. 1993
-17.2.1993 V
-GS 1993/198, in Kraft am 31. 3. 1993
-22.2.1995 V
-über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
-24.1.2001 V
-BAG 01–15, in Kraft am 1. 2. 2001
-16.6.2004 V
-BAG 04–52, in Kraft am 1. 9. 2004
-26.10.2005 V
-über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 05–124 (II.), in Kraft am 1. 1. 2006
-19.9.2007 V
-über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen, BAG 07–98 (Art. 13), in
-Kraft am 1. 1. 2008
+
+5
+
+813.131
+
+Änderungstabelle - nach Beschluss
+Beschluss
+20.06.2012
+
+Inkrafttreten
+01.09.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-57
+
+813.131
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+20.06.2012
+
+Inkrafttreten
+01.09.2012
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-57
