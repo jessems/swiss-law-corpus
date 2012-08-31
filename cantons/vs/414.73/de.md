@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.73"
 title: "Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis)"
 lang: "de"
-version: "2000-02-01"
-source: "https://www.lexfind.ch/tolv/93788/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/93789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18634"
 format: "pdf"
 ---
@@ -473,11 +473,14 @@ Art. 34
 Statut - Gehalt
 Das Statut und das Gehalt des Lehrkörpers und des Mittelbaus werden in
 besonderen Gesetzen geregelt.
-Art. 35
-Verwaltungspersonal/Technisches Personal
+Art. 35 1
+
+Technisches und administratives Personal
+
 1
-Das Dienstverhältnis des Verwaltungs- und technischen Personals ist im
-Beamtengesetz geregelt.
+
+Die Dienstverhältnisse des administrativen und technischen Personals sind
+im Gesetz über das Personal des Staates Wallis geregelt.
 2
 Das Gehalt ist im Gesetz betreffend die Besoldung der Beamten und
 Angestellten des Staates Wallis festgelegt.
@@ -688,6 +691,24 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 22.
 September 1999.
 Die Präsidentin des Grossen Rates: Marie-Paule Zufferey-Ravaz
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-Inkrafttreten am 1. Februar 2000.
+
+414.73
+- 12 Titel und Änderungen
+1
+
+Fassung gemäss Art. 92 Ziff. 1 des Gesetzes
+über das Personal der obligatorischen Schulzeit
+und der allgemeinen Mittelschule und
+Berufsfachschule vom 14.09.2011
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+
+Inkrafftreten
+
+GS/VS 2000,
+Abl. Nr. 38/2011
+
+1.02.2000
+1.09.2012

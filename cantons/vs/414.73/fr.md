@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.73"
 title: "Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis)"
 lang: "fr"
-version: "2000-02-01"
-source: "https://www.lexfind.ch/tolv/93788/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/93789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18634"
 format: "pdf"
 ---
@@ -466,7 +466,7 @@ Art. 35
 Personnel administratif et technique
 1
 Les rapports de service du personnel administratif et technique sont régis par
-la loi sur le statut des fonctionnaires.
+la loi sur le personnel de l’Etat du Valais. 1
 2
 Le traitement est celui prévu par la loi sur le traitement des fonctionnaires.
 Art. 36
@@ -659,6 +659,23 @@ Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 22
 septembre 1999.
 La présidente du Grand Conseil: Marie-Paule Zufferey-Ravaz
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-Entrée en vigueur le 1er février 2000.
+
+414.73
+- 12 Intitulé et modifications
+1
+
+Nouvelle teneur selon l'art. 92 ch. 1 de la loi
+sur le personnel de la scolarité obligatoire et de
+l'enseignement secondaire du deuxième degré
+général et professionnel du 14.09.2011
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 2000,
+BO No 38/2011
+
+Entrée en
+vigueur
+1.02.2000
+1.09.2012
