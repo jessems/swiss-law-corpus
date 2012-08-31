@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20120701-it-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20120901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° luglio 2012)
+del 29 settembre 1995 (Stato 1° settembre 2012)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -2478,7 +2478,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° l
 (RU 2002 3013).
 Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4251).
-Nuovo testo giusta il n. I dell'O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
+Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1769).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
@@ -2613,10 +2613,10 @@ cento al prezzo medio del corrispondente preparato originale in vigore all’est
 
 151
 
-Nuovo testo giusta il n. I dell'O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
+Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1769).
 152 Non applicabile dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 3).
-153 Abrogato dal n. I dell'O del DFI del 21 mar. 2012, con effetto dal 1° mag. 2012
+153 Abrogato dal n. I dell’O del DFI del 21 mar. 2012, con effetto dal 1° mag. 2012
 (RU 2012 1769).
 
 38
@@ -2685,7 +2685,7 @@ domanda.
 Introdotto dal n. I dell’O del DFI del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3249). Vedi anche le disp. trans. della mod. del 30 giu. 2010 alla fine
 del presente testo.
-Nuovo testo giusta il n. I dell'O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
+Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1769). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 RS 832.10
 Vedi anche le disp. trans. della mod. del 21 mar. 2012 alla fine del presente testo.
@@ -7442,9 +7442,6 @@ svizzera di cardiologia del 29 marzo
 Riabilitazione in caso di malattia occlusiva arteriosa periferica: profilo delle
 esigenze della Società svizzera
 d’angiologia del 5 marzo 2009235.
-Riabilitazione in caso di diabete: profilo
-delle esigenze della Società svizzera di
-endocrinologia e di diabetologia del 17
 
 1.1.2003
 
@@ -7487,6 +7484,9 @@ Sì
 
 Condizioni
 
+Riabilitazione in caso di diabete: profilo
+delle esigenze della Società svizzera di
+endocrinologia e di diabetologia del 17
 novembre 2010236.
 Indicazioni:
 – Dopo un infarto del miocardio, con o
@@ -7551,7 +7551,7 @@ Elenco dei mezzi e degli apparecchi (EMAp)
 90
 
 Non pubblicato nella RU (vedi RU 2009 2821 6083, 2010 2755 5837, 2011 2669 n. II
-cpv. 2 6491 n. II cpv. 2, 2012 3553). L'elenco può essere consultato al seguente indirizzo
+cpv. 2 6491 n. II cpv. 2, 2012 3553). L’elenco può essere consultato al seguente indirizzo
 Internet: www.bag.admin.ch > Temi > Assicurazione malattie > Tariffe e prezzi > Elenco
 dei mezzi e degli apparecchi
 
@@ -7566,8 +7566,9 @@ Elenco delle analisi
 239
 
 Non pubblicato nella RU (vedi RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
-n. II cpv. 3 6491 n. II cpv. 3, 2012 3553). L'elenco può essere consultato al seguente indirizzo Internet: www.bag.admin.ch > Temi > Assicurazione malattie > Tariffe e prezzi >
-Elenco delle analisi
+n. II cpv. 3 6491 n. II cpv. 3, 2012 3553 4347). L’elenco può essere consultato al seguente
+indirizzo Internet: www.bag.admin.ch > Temi > Assicurazione malattie > Tariffe e prezzi
+> Elenco delle analisi
 
 91
 
