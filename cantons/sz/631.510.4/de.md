@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.4"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/84671/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/84673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17167"
 format: "pdf-layout"
 ---
@@ -34,12 +34,7 @@ beschliesst:
 
 ###### Art. 2 Aufnahmegebühren
 
-<sup>1</sup> Die Aufnahmegebühren betragen:
-
-- a) Diplomstudien ohne Masterstudium Schulische Heilpädagogik CHF 200.--
-
-| b) Masterstudium Schulische Heilpädagogik | CHF | 400.-- |
-|---|---|---|
+<sup>1</sup> Die Aufnahmegebühren betragen für die Diplomstudien CHF 200.--.
 
 <sup>2</sup> Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des Studiengangs keine zusätzliche Aufnahmegebühr erhoben.
 
@@ -191,7 +186,7 @@ Die Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentr
 
 Die Verordnung tritt am 1. September 2009[^4] in Kraft. Sie ist zu veröffentlichen.
 
-[^1]: GS 22-56.
+[^1]: GS 22-56 mit Änderungen vom 22. Juni 2012 (GS 23-43).
 [^2]: SRSZ 631.510.1.
 [^3]: GS 20-405.
-[^4]: Abl 2009 312.
+[^4]: Abl 2009 312. Inkrafttreten der Änderungen: vom 22. Juni 2012 am 1. September 2012 (Abl 2012 1620).
