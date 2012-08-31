@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.315"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/922/show_as_json"
+version: "2012-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/2014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1515"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (ELKV-AG)
 
-Vom 17.11.2010 (Stand 01.01.2011)
+Vom 17.11.2010 (Stand 01.09.2012)
 
-Der Regierungsrat des Kantons Aargau
+Der Regierungsrat des Kantons Aargau,
 
 gestützt auf § 3 Abs. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007[^1]
 
-beschliesst
+beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
@@ -71,22 +71,22 @@ beschliesst
 
 <sup>1</sup> Anspruch auf Vergütung von Krankheits- und Behinderungskosten besteht nur, soweit nicht eine andere Versicherung für die Kosten aufkommt.
 
-<sup>2</sup> Der Bezug einer Hilflosenentschädigung der Alters- und Hinterlassenenversicherung (AHV), der Invalidenversicherung (IV), der Unfallversicherung (UV) oder der Militärversicherung (MV) gilt nicht als Kostenvergütung einer anderen Versicherung.
+<sup>2</sup> Der Bezug einer Hilflosenentschädigung der Alters- und Hinterlassenenversicherung (AHV), Invalidenversicherung (IV), Unfallversicherung (UV) oder Militärversicherung (MV) und der Bezug eines Assistenzbeitrags der IV oder AHV gelten nicht als Kostenvergütung einer anderen Versicherung. \*
 
-###### § 9 Berücksichtigung der Hilflosenentschädigung
+###### § 9 Berücksichtigung der Hilflosenentschädigung und des Assistenzbeitrags \*
 
-<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG oder Art. 19b der Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^3], wird die Hilflosenentschädigung der IV und der UV von den ausgewiesenen Pflege- und Betreuungskosten nach den §§ 11-14 dieser Verordnung abgezogen.
+<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung gemäss Art. 14 Abs. 4 ELG oder Art. 19b der Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^3], werden die Hilflosenentschädigung der IV und UV sowie der Assistenzbeitrag der IV von den ausgewiesenen Pflege- und Betreuungskosten gemäss den §§ 11–14 abgezogen. \*
 
-<sup>2</sup> Soweit ein Versicherer nach Art. 11 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^4] die Hilflosenentschädigung der IV oder der UV bereits bei der Vergütung von Pflege- und Betreuungskosten zu Hause berücksichtigt hat, wird diese nicht mehr angerechnet.
+<sup>2</sup> Soweit ein Versicherer gemäss Art. 11 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^4] die Hilflosenentschädigung der IV oder UV oder den Assistenzbeitrag der IV bereits bei der Vergütung von Pflege- und Betreuungskosten zu Hause berücksichtigt hat, werden diese nicht mehr angerechnet. \*
 
-<sup>3</sup> Die Hilflosenentschädigung der IV oder UV für mittelschwere oder schwere Hilflosigkeit wird für zu Hause wohnende Personen von den ausgewiesenen Pflege- und Betreuungskosten abgezogen, wenn
+<sup>3</sup> Die Hilflosenentschädigung der IV oder UV für mittelschwere oder schwere Hilflosigkeit und der Assistenzbeitrag der IV werden für zu Hause wohnende Personen von den ausgewiesenen Pflege- und Betreuungskosten abgezogen, wenn \*
 
-- a) die ausgewiesenen Pflege- und Betreuungskosten höher sind als die Hilflosenentschädigung und
-- b) die Beträge gemäss Art. 14 Abs. 3 lit. a Ziffern 1 und 2 ELG vor dem Abzug der Hilflosenentschädigung nicht ausreichen, um sämtliche Krankheits- und Behinderungskosten zu vergüten.
+- a) \* die ausgewiesenen Pflege- und Betreuungskosten höher sind als die Hilflosenentschädigung zuzüglich eines allfälligen Assistenzbeitrags und
+- b) \* die Beträge gemäss Art. 14 Abs. 3 lit. a Ziff. 1 und 2 ELG vor dem Abzug der Hilflosenentschädigung und des Assistenzbeitrags nicht ausreichen, um sämtliche Krankheits- und Behinderungskosten zu vergüten.
 
-<sup>4</sup> Die Hilflosenentschädigung darf nur soweit abgezogen werden, als die Beträge nach Art. 14 Abs. 3 lit. a Ziffern 1 und 2 ELG nicht unterschritten werden.
+<sup>4</sup> Die Hilflosenentschädigung und der Assistenzbeitrag dürfen nur soweit abgezogen werden, als die Beträge gemäss Art. 14 Abs. 3 lit. a Ziff. 1 und 2 ELG nicht unterschritten werden. \*
 
-<sup>5</sup> Von den Kosten der Hilfe zu Hause und den Kosten in Tages- oder Nachtstrukturen wird die Hilflosenentschädigung nicht abgezogen.
+<sup>5</sup> Die Hilflosenentschädigung wird weder von den Kosten der Hilfe zu Hause noch von den Kosten in Tages- oder Nachtstrukturen abgezogen. Der Assistenzbeitrag wird von den Kosten der Hilfe zu Hause abgezogen, nicht aber von den Kosten in Tages- oder Nachtstrukturen. \*
 
 <sup>6</sup> Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Absätze 1-5 sinngemäss.
 
@@ -200,7 +200,7 @@ beschliesst
 
 ###### § 19 Vorübergehender Heimaufenthalt
 
-<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim gelten die maximal anrechenbaren Tagestaxen gemäss § 2 Abs. 1 lit. a ELG-AG und § 11 der Pflegeverordnung (PflV) vom 14. November 2007[^10]. Von der anrechenbaren Tagestaxe wird der Betrag für volle Verpflegung nach Art. 11 Abs. 2 AHVV in Abzug gebracht.
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim gelten die maximal anrechenbaren Tagestaxen gemäss § 2 Abs. 1 lit. a ELG-AG und § 11 der Pflegeverordnung (PflV) vom 21. November 2012[^10][^11]. Von der anrechenbaren Tagestaxe wird der Betrag für volle Verpflegung nach Art. 11 Abs. 2 AHVV in Abzug gebracht.
 
 <sup>2</sup> Kosten von Aufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem Heim erfolgt.
 
@@ -228,7 +228,7 @@ beschliesst
 - c) Transporte zur nächstgelegenen medizinischen Behandlungsstelle,
 - d) Transporte zu Tages- oder Nachstrukturen gemäss § 17 dieser Verordnung.
 
-<sup>2</sup> Vergütet werden die tatsächlich anfallenden Kosten, die den günstigsten Preisen der öffentlichen Transportmittel für Fahrten auf direktem Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines anderen Transportmittels angewiesen, werden diese Kosten vergütet. Bei Personenwagen wird pro Kilometer die Pauschale nach Art. 5 Abs. 3 der Verordnung des EFD über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer (Berufskostenverordnung) vom 10. Februar 1993[^11] vergütet, bei Taxifahrten die tatsächlichen Ausgaben.
+<sup>2</sup> Vergütet werden die tatsächlich anfallenden Kosten, die den günstigsten Preisen der öffentlichen Transportmittel für Fahrten auf direktem Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines anderen Transportmittels angewiesen, werden diese Kosten vergütet. Bei Personenwagen wird pro Kilometer die Pauschale nach Art. 5 Abs. 3 der Verordnung des EFD über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer (Berufskostenverordnung) vom 10. Februar 1993[^12] vergütet, bei Taxifahrten die tatsächlichen Ausgaben.
 
 <sup>3</sup> Anfallende Kosten für Fahrbegleitungen werden nicht vergütet.
 
@@ -242,7 +242,7 @@ beschliesst
 
 <sup>2</sup> Ein Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrags der AHV besteht zudem bei Hilfsmitteln,
 
-- a) die im Anhang der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) vom 28. August 1978[^12] aufgeführt sind und
+- a) die im Anhang der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) vom 28. August 1978[^13] aufgeführt sind und
 - b) an welche die AHV einen Kostenbeitrag geleistet hat.
 
 ###### § 24 Leihweise Abgabe von Hilfsmitteln
@@ -251,11 +251,11 @@ beschliesst
 
 ###### § 25 Reparaturen, Anpassungen und Erneuerungen von Hilfsmitteln
 
-<sup>1</sup> Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Verordnung über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) vom 29. November 1976.[^13]
+<sup>1</sup> Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Verordnung über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) vom 29. November 1976.[^14]
 
 ###### § 26 Kostenbeteiligung in der Krankenversicherung
 
-<sup>1</sup> Die ordentliche Franchise gemäss Art. 103 Abs. 1 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^14] wird vergütet. Der Selbstbehalt nach Art. 103 Abs. 2 KVV wird bis zum ausgewiesenen jährlichen Höchstbetrag vergütet.
+<sup>1</sup> Die ordentliche Franchise gemäss Art. 103 Abs. 1 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^15] wird vergütet. Der Selbstbehalt nach Art. 103 Abs. 2 KVV wird bis zum ausgewiesenen jährlichen Höchstbetrag vergütet.
 
 <sup>2</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 KVV gewählt, entspricht die Kostenbeteiligung höchstens der Summe von ordentlicher Franchise und Selbstbehalt gemäss Absatz 1.
 
@@ -286,12 +286,30 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-36 |
+| 27.06.2012 | 01.09.2012 | § 8 Abs. 2 | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 | Titel geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 1 | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 2 | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 3 | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 3, lit. a) | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 3, lit. b) | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 4 | geändert | 2012/5-12 |
+| 27.06.2012 | 01.09.2012 | § 9 Abs. 5 | geändert | 2012/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | 2010/5-36 |
+| § 8 Abs. 2 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 | 27.06.2012 | 01.09.2012 | Titel geändert | 2012/5-12 |
+| § 9 Abs. 1 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 Abs. 2 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 Abs. 3 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 Abs. 3, lit. a) | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 Abs. 3, lit. b) | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 Abs. 4 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 9 Abs. 5 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
 
 [^1]: SAR 831.300
 [^2]: SR 831.30
@@ -302,8 +320,9 @@ Dr. Grünenfelder
 [^7]: SAR 428.511
 [^8]: SAR 301.200
 [^9]: SR 831.101
-[^10]: SAR 301.211
-[^11]: SR 642.118.1
-[^12]: SR 831.135.1
-[^13]: SR 831.232.51
-[^14]: SR 832.102
+[^10]: SAR 301.215
+[^11]: Formlos berichtigt gemäss § 10 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^12]: SR 642.118.1
+[^13]: SR 831.135.1
+[^14]: SR 831.232.51
+[^15]: SR 832.102
