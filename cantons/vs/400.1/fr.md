@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/97292/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/97294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -178,10 +178,8 @@ cours dans le canton sont pris en charge à parts égales par le canton et les
 communes de domicile des apprentis et des étudiants, déduction faite de la
 participation parentale. Les formations suivies hors canton et autorisées par le
 Département sont incluses.
-Art. 13 3 Assurance accidents
-Alinéas 1 à 3 abrogés.
-Les communes assurent le personnel enseignant contre les risques d'accidents
-professionnels.
+Art. 13 15
+Abrogé
 
 Chapitre 3: La scolarité obligatoire
 Art. 14 2 Durée de la scolarité obligatoire
@@ -742,131 +740,22 @@ l'encadrement pédagogique des enseignants, débutants, à la création de
 nouvelles sections ou de cours spéciaux sont régies par une ordonnance du
 Conseil d'Etat.
 Ce dernier règle les cas particuliers.
-Art. 75 2 Nomination
-Le personnel de l'enseignement primaire des écoles communales est nommé
-par le conseil communal.
-Lorsque les circonstances l'exigent, le Département peut pourvoir d'office un
-poste, afin d'assurer la continuité de l'enseignement.
-Art. 76
-Remplacement
-Les remplacements en cours d'année scolaire qui n'impliquent pas
-d'engagement ultérieur sont du ressort de la commission scolaire, sous réserve
-de l'approbation du Département.
-Art. 77
-Engagement et résiliation
-Le règlement précise la procédure à suivre pour l'offre de service et pour le
-choix entre plusieurs candidatures; il fixe les dispositions à observer par
-l'instituteur et les autorités communales en cas de résiliation de l'engagement.
-La résiliation est subordonnée à l'approbation du Département, sous réserve de
-recours au Conseil d'Etat.
-Art. 78
-Recours
-Les décisions du conseil communal et de la commission scolaire concernant la
-nomination peuvent faire l'objet d'un recours auprès du Département qui
-statue définitivement.
-Art. 79
-Diligence requise - Activités accessoires
-Le personnel enseignant est tenu de vouer tout son temps à l'éducation et à
-l'instruction des enfants qui lui sont confiés.
-Toute activité accessoire préjudiciable à ses fonctions est interdite au
-personnel enseignant. Le Département statue, l'inspecteur scolaire entendu. Le
-recours au Conseil d'Etat est réservé.
-Art. 80
-Interruption
-L'instituteur qui interrompt son enseignement pendant trois années
-consécutives sans être au bénéfice d'un congé réglementaire ou d'une
-autorisation approuvée par le Département, perd le droit d'enseigner. Il peut le
-recouvrer aux conditions prévues par le règlement.
+Art. 75 à 80 15
+Abrogés
 Art. 81
 Litiges
 Toute difficulté relative à l'école, survenant entre les élèves, les parents, les
 tuteurs ou les tiers et le personnel enseignant est tranchée par la commission
 scolaire, sous réserve de recours à l'inspecteur scolaire.
-
-400.1
-- 17 Toute difficulté survenant entre le personnel enseignant ou les parents et
+Toute difficulté survenant entre le personnel enseignant ou les parents et
 l'autorité locale est du ressort de l'inspecteur scolaire, sous réserve de recours
 au Département.
-Art. 82
-Règlement
-Le règlement prévoit les autres obligations et attributions du personnel
-enseignant primaire. Il règle les incompatibilités.
+Art. 82 15
+Abrogé
 
 Chapitre 2: Personnel enseignant du secondaire 1er et 2e degrés
-A. Formation
-Art. 83 7,11
-
-Enseignement du degré secondaire I
-
-1
-
-Les enseignants des écoles de l'enseignement du degré secondaire I doivent
-être porteurs d'un titre d'enseignement conforme aux normes intercantonales
-(normes CDIP).
-2
-Est considéré comme tel le(s) titre(s) qui inclut(ent):
-a) une formation certifiée bachelor universitaire ou polytechnique dans au
-moins une discipline enseignable dans les écoles de ce degré et
-b) une formation professionnelle à l'enseignement certifiée « master in
-secondary education », délivrée par une haute école reconnue attestant
-l'aptitude à l'enseignement dans les écoles du degré secondaire I.
-3
-Le département peut reconnaître d'autres titres qu'il juge équivalents.
-4
-L'autorité de nomination veille à ce que le titre de l'enseignant de
-discipline(s) principale(s) corresponde à la (aux) discipline(s) à enseigner.
-Art. 84 7,11
-
-Enseignement des écoles du degré secondaire II
-
-1
-
-Les enseignants des écoles du degré secondaire II doivent être porteurs d'un
-titre d'enseignement conforme aux normes intercantonales (normes CDIP)
-pour ce degré.
-2
-Est considéré comme tel le(s) titre(s) qui inclut(ent):
-a) un « master » attestant une formation universitaire/polytechnique dans la
-branche à enseigner et
-b) une formation professionnelle à l'enseignement dans les écoles du
-secondaire II certifiée par une école du degré tertiaire reconnue.
-3
-Le département peut reconnaître d'autres titres qu'il juge équivalents.
-Art. 84a 7 Formation complémentaire
-Les porteurs d'autres titres universitaires qui ne répondent pas aux dispositions
-des articles 83 et 84 dans le domaine de la psychopédagogie, de la didactique
-et de la pratique doivent acquérir ce complément de formation selon les
-exigences et les conditions précisées par le Département.
-Art. 84b 7 Encadrement pédagogique
-L'encadrement pédagogique des enseignants, spécialement des débutants, est
-assuré par les directeurs, les recteurs et les inspecteurs.
-
-400.1
-- 18 7
-
-Art. 85
-Abrogé.
-
-B. Nominations
-Art. 86 2 Ecoles du cycle d'orientation
-Les maîtres des cycles d'orientation communaux sont nommés par le conseil
-communal.
-Les maîtres des cycles d'orientation intercommunaux sont nommés par le
-conseil d'administration.
-La nomination doit être approuvée par le Département.
-Lorsque les circonstances l'exigent, le Département peut pourvoir d'office un
-poste, afin d'assurer la continuité de l'enseignement.
-Les articles 77 à 81 sont applicables par analogie.
-Art. 87 7 Collèges et autres établissements cantonaux
-Les professeurs des collèges et des autres établissements cantonaux sont
-nommés par le Conseil d'Etat.
-
-C. Statut
-Art. 88
-Règlement
-Le règlement prévoit le statut des maîtres de l'enseignement secondaire. Il fixe
-notamment leurs droits et leurs obligations, le régime des congés, des
-dispenses et des remplacements.
+Art. 83 à 88 15
+Abrogés
 
 Chapitre 3: Dispositions communes
 A. Office de documentation pédagogique
@@ -887,12 +776,10 @@ créatrices manuelles et autres disciplines de nature analogue doivent justifier
 d'une bonne formation générale, d'une formation psychopédagogique et d'une
 formation spécifique attestée dans la branche enseignée.
 Le Département précise les exigences requises.
-Ces formations peuvent être organisées sur le plan intercantonal.
 
 400.1
-- 19 7
-
-Art. 89b Education artistique
+- 17 Ces formations peuvent être organisées sur le plan intercantonal.
+Art. 89b 7 Education artistique
 Les enseignants des disciplines artistiques doivent justifier d'une bonne
 formation générale, d'une formation psychopédagogique et d'une formation
 spécifique dispensée par les institutions officielles habilitées à décerner ces
@@ -900,11 +787,8 @@ titres d'enseignement.
 Art. 89c 7 Education physique
 Les maîtres d'éducation physique sont formés selon les dispositions fédérales
 ou universitaires en la matière.
-Art. 89d 7 Enseignement spécialisé
-Les maîtres de l'enseignement spécialisé doivent être au bénéfice de la
-formation de base prévue à l'article 74 et justifier d'une formation
-pédagogique spécialisée dont la nature et le contenu sont précisés par le
-Département.
+Art. 89d 15
+Abrogé
 Art. 89e 7,11
 Titres de formation spéciale
 L'ordonnance du Conseil d'Etat précise, par division de l'enseignement, par
@@ -913,31 +797,8 @@ disciplines spéciales prévues aux articles 89a à 89c de la présente loi ains
 les arts visuels, l'informatique et la musique.
 
 C. Formation continue des enseignants
-Art. 90 7 Définition
-La formation continue est le prolongement nécessaire, sous des formes
-appropriées, de la formation initiale.
-Art. 90a 7 Objectifs
-La formation continue vise à compléter la formation des enseignants, à
-adapter l'enseignement à l'évolution de la société, à favoriser les échanges
-entre les divers degrés de la scolarité, à développer les facultés individuelles et
-les intérêts pour les problèmes pédagogiques généraux.
-Art. 90b 7 Formes
-La formation continue doit en premier lieu être une démarche personnelle.
-Elle revêt également un caractère organisé, structuré, institutionnel. A cet
-effet, le Département peut organiser des cours, des conférences, des
-séminaires. Il en fixe les conditions, en règle la fréquentation et peut rendre
-certaines activités obligatoires.
-Il peut soutenir des activités de formation à l'intérieur et à l'extérieur du
-canton.
-Le Conseil d'Etat arrête les dispositions relatives au congé de formation.
-
-400.1
-- 20 7,8
-
-Art. 90c
-Responsabilité
-Le Conseil d'Etat confie à la haute école pédagogique supérieure la
-responsabilité de la formation continue.
+Art. 90 à 90c 15
+Abrogés
 
 D. Traitement
 Art. 91 2
@@ -957,47 +818,23 @@ Le traitement du personnel enseignant des collèges et des autres
 établissements cantonaux est fixé par la loi. Les conventions avec l'autorité
 ecclésiastique et les congrégations religieuses sont réservées.
 Le Département est chargé de l'exécution de la présente loi.
-Art. 94
+
+400.1
+- 18 Art. 94
 Contribution communale
 Les communes du siège des collèges et établissements cantonaux peuvent être
 appelées à contribuer aux dépenses d'exploitation.
 Cette contribution est fixée par le Grand Conseil.
 
 E. Caisse de retraite
-Art. 95 10,12
-Personnel enseignant primaire et secondaire du premier degré
-Le personnel enseignant de l'enseignement primaire et de l'enseignement
-secondaire du premier degré est assuré contre les conséquences économiques
-de la vieillesse, de l'invalidité et du décès auprès de CPVAL, sous réserve de
-dispositions légales spéciales.
-Deuxième alinéa: abrogé
-Art. 96 10,12
-Personnel des établissements cantonaux
-Le personnel enseignant des collèges et établissements cantonaux est affilié à
-CPVAL.
+Art. 95 et 96 15
+Abrogés
 Art. 97 10
 Abrogé
 
-400.1
-- 21 -
-
 F. Sanctions disciplinaires
-Art. 98
-Le Département peut, sur rapport motivé de la commission scolaire ou d'un
-autre organe de surveillance, et après avoir dûment constaté les faits,
-prononcer contre le personnel enseignant qui n'accomplit pas ses obligations
-ou se rend coupable d'insubordination, de négligence grave ou de mauvais
-traitements, les sanctions suivantes:
-a) le blâme,
-b) la retenue partielle du traitement,
-c) la suspension sans traitement,
-d) la mise à la retraite,
-e) la révocation et la perte du droit à la retraite,
-f) le retrait du brevet.
-Le Département peut, par voie de mesures provisionnelles, prononcer la
-suspension pendant l'enquête.
-Le recours au Conseil d'Etat et le droit pour l'intéressé d'être entendu sont
-réservés.
+Art. 98 15
+Abrogé
 
 Titre 2:
 
@@ -1027,10 +864,10 @@ autorités communales et régionales compétentes.
 Elle a notamment les attributions suivantes:
 a) elle donne son préavis pour l'engagement de l'enseignant et la résiliation
 de son contrat, pour les mesures disciplinaires et pour l'établissement du
-plan de scolarité;
 
 400.1
-- 22 b) elle surveille l'activité scolaire et la tenue des classes, notamment par des
+- 19 plan de scolarité;
+b) elle surveille l'activité scolaire et la tenue des classes, notamment par des
 visites; elle seconde l'enseignant dans l'accomplissement de ses tâches;
 c) elle informe et consulte les parents et leurs associations sur les questions
 scolaires importantes.
@@ -1053,28 +890,9 @@ Tout différend dans lequel est impliquée la commission scolaire est tranché
 par l'inspecteur scolaire, sous réserve de recours au Département.
 
 B. Inspecteurs scolaires
-Art. 103 Arrondissements scolaires
-Le canton est divisé pour l'inspection des écoles en arrondissements délimités
-par le Conseil d'Etat.
-Art. 104 2 Attributions de l'inspecteur scolaire
-L'inspecteur scolaire a notamment les attributions suivantes:
-a) il guide et contrôle l'enseignant dans l'accomplissement de ses tâches et la
-réalisation des programmes;
-b) il apporte son soutien et ses conseils aux autorités scolaires et à
-l'enseignant;
-c) il soumet aux autorités scolaires ses suggestions et propositions;
-d) il veille à l'application des dispositions légales.
-Art. 105 2 Organisation de l'inspection scolaire
-Le Conseil d'Etat nomme, après mise au concours public, les inspecteurs
-généralistes et les inspecteurs spécialisés chargés du contrôle d'une ou de
-plusieurs branches particulières. Il définit les arrondissements d'inspection,
-respectivement le champ d'activité des inspecteurs.
-Le règlement fixe les modalités, notamment les exigences de formation, la
-coordination des fonctions, les compétences et les tâches diverses. En
-principe, l'inspecteur scolaire conserve une activité partielle d'enseignant.
-
-400.1
-- 23 Art. 106 Contestations
+Art. 103 à 105 15
+Abrogés
+Art. 106 Contestations
 Les différends dans lesquels est impliqué l'inspecteur sont tranchés par le
 Département. Le recours au Conseil d'Etat est réservé.
 
@@ -1089,6 +907,9 @@ programmes et le choix des manuels de l'enseignement primaire et secondaire.
 Les membres des commissions font partie du jury des examens.
 Le règlement organise les commissions et leurs sections. Il fixe leurs autres
 attributions.
+
+400.1
+- 20 -
 
 Chapitre 2: Conseil de l'instruction publique
 Art. 109 Composition - Nomination
@@ -1117,9 +938,7 @@ réservé.
 Art. 112 Approbation des plans et emplacements
 Les plans de construction, de transformation ou de réparation sont soumis à
 l'approbation du Département.
-
-400.1
-- 24 L'approbation est également nécessaire pour le choix de l'emplacement ou
+L'approbation est également nécessaire pour le choix de l'emplacement ou
 l'acquisition d'un bâtiment destiné à l'école.
 Art. 113 Règlement des constructions et de l'entretien
 Le Conseil d'Etat fixe dans un règlement les conditions que doivent remplir
@@ -1135,7 +954,9 @@ Le Département s'assure, par des contrôles réguliers, de l'exécution correct
 de toutes ces obligations.
 Art. 114 4
 Abrogé
-Art. 115 Matériel scolaire
+
+400.1
+- 21 Art. 115 Matériel scolaire
 Les communes font l'acquisition des manuels en usage dans les classes
 primaires et secondaires du premier degré auprès du Dépôt cantonal du
 matériel scolaire.
@@ -1164,9 +985,7 @@ Le personnel du service sanitaire est nommé par le Conseil d'Etat. Le service
 est organisé par un règlement qui détermine ses attributions, son mode de
 rémunération et qui définit son statut par rapport au Département de
 l'instruction publique et au Département de la santé publique.
-
-400.1
-- 25 Le règlement fixe la nature et l'étendue des prestations sanitaires dont les frais
+Le règlement fixe la nature et l'étendue des prestations sanitaires dont les frais
 incombent à l'Etat.
 Art. 117
 
@@ -1186,7 +1005,9 @@ Art. 118 14
 Bâtiments scolaires et places
 L’Etat subventionne l’achat, la construction, l’agrandissement des édifices et
 des locaux scolaires destinés à l’enseignement public de la scolarité
-obligatoire. L’Etat subventionne également les rénovations qui touchent la
+
+400.1
+- 22 obligatoire. L’Etat subventionne également les rénovations qui touchent la
 structure, l’enveloppe des bâtiments et la location des locaux mis
 temporairement à la disposition des communes. Il subventionne dans la même
 proportion l’aménagement de places de récréation ou de gymnastique.
@@ -1213,9 +1034,7 @@ b) abrogé;
 c) abrogé;
 d) l'acquisition de livres, d'appareils et d'instruments nécessaires à
 l'enseignement;
-
-400.1
-- 26 e) les échanges linguistiques et l’enseignement en immersion dans les classes
+e) les échanges linguistiques et l’enseignement en immersion dans les classes
 du cycle d’orientation.
 L'Etat peut subventionner les associations poursuivant un but scientifique,
 artistique ou littéraire. Il peut subventionner ou créer des foyers d'étudiants
@@ -1233,7 +1052,9 @@ Des décharges peuvent être accordées à des enseignants du centre scolaire
 pour assurer la gestion et l'animation de ces activités. Si nécessaire une
 formation spécifique peut être exigée. Les communes peuvent toutefois
 engager du personnel spécialisé dont le salaire est subventionné
-conformément à la loi.
+
+400.1
+- 23 conformément à la loi.
 Les locaux et équipements des centres scolaires sont ouverts au public.
 Art. 120ter 2 Activités parascolaires
 L'Etat encourage les activités parascolaires organisées dans le cadre d'un
@@ -1259,9 +1080,7 @@ La commission scolaire prononce contre l'enfant à qui les absences sont
 imputables les sanctions disciplinaires prévues par le règlement.
 S'il y a négligence des parents ou de la personne chez qui l'enfant est placé, le
 cas est dénoncé à l'inspecteur scolaire qui peut prononcer l'amende. Le
-
-400.1
-- 27 règlement fixe les modalités de la peine.
+règlement fixe les modalités de la peine.
 Art. 123 Congés abusifs
 Les demandes de congés ou de permissions accordées sur la base de motifs
 reconnus faux font l'objet de sanctions disciplinaires contre l'enfant coupable.
@@ -1277,7 +1096,9 @@ l'intermédiaire de l'inspecteur, celle de la police cantonale.
 Si l'insubordination met en cause une décision de l'inspecteur scolaire, ce
 dernier prend les sanctions disciplinaires prévues par le règlement. Il peut
 requérir l'assistance de la police cantonale.
-Art. 125 Négligence des parents - Entrave au personnel enseignant
+
+400.1
+- 24 Art. 125 Négligence des parents - Entrave au personnel enseignant
 Les parents ou la personne chez qui l'enfant est placé qui négligent gravement
 l'instruction de l'enfant, malgré les avertissements reçus, celui qui entrave
 intentionnellement le personnel enseignant dans l'exercice de ses fonctions
@@ -1302,12 +1123,7 @@ Art. 129 2 Recours
 Les décisions administratives des autorités sont susceptibles de recours. Les
 dispositions de la loi sur la procédure et la juridiction administratives sont
 applicables.
-
-400.1
-- 28 2
-
-Art. 129bis
-Décret
+Art. 129bis 2 Décret
 Un décret du Grand Conseil fixe les modalités et/ou critères relatifs:
 a) aux conditions d'admission au cycle d'orientation;
 b) à l'organisation des trois années du cycle d'orientation;
@@ -1321,7 +1137,9 @@ la loi du 16 novembre 1946 sur l'enseignement primaire et ménager;
 la loi du 25 novembre 1910 sur l'enseignement secondaire;
 la loi du 15 novembre 1930 concernant les conditions d'engagement du
 personnel enseignant des écoles primaires et des cours complémentaires;
-la loi du 12 mai 1971 concernant l'organisation de l'école valaisanne; le décret
+
+400.1
+- 25 la loi du 12 mai 1971 concernant l'organisation de l'école valaisanne; le décret
 du 16 mai 1972 concernant l'introduction du cycle d'orientation.
 Est également abrogée toute autre disposition contraire à la présente loi.
 Art. 132 2 Règlements, conventions et statuts intercommunaux
@@ -1354,26 +1172,7 @@ Modification selon la loi sur
 l'assurance-maladie du 17.11.1988
 4
 Modification selon la loi sur les bourgeoisies
-
-Publication
-RO/VS 1962, 196
-RO/VS 1980, 9
-
-Entrée en
-vigueur
-1.9.1963
-1.5.1981
-
-RO/VS 1986, 1
-
-1.9.1987
-
-RO/VS 1989, 23
-
-1.1.1990
-
-400.1
-- 29 du 28.06.1989
+du 28.06.1989
 5
 Modification selon la loi du 20.06.1995
 modifiant la loi concernant le traitement du
@@ -1397,18 +1196,23 @@ Modification du 12.10.2006
 Modification du 14.02.2008
 12
 Modification du 10.09.2009
-13
-Abrogé selon l'art. 31 let. a de la loi sur les
-allocations de formation du 18.11.2010
-14
-Nouvelle teneur selon ch. II/3 de la loi
-concernant la deuxième étape de la mise en
-oevre de la réforme de la pérequation
-financière et de la répartition des tâches entre
-la Confédération, le canton et les communes
-du 15.09.2011
 
-Powered by TCPDF (www.tcpdf.org)
+Publication
+RO/VS 1962, 196
+RO/VS 1980, 9
+
+Entrée en
+vigueur
+1.9.1963
+1.5.1981
+
+RO/VS 1986, 1
+
+1.9.1987
+
+RO/VS 1989, 23
+
+1.1.1990
 
 RO/VS 1990, 6
 
@@ -1435,12 +1239,39 @@ RO/VS 1997, 43
 RO/VS 2007, 54
 RO/VS 2008, 29
 BO No 38/2009
-BO No 48/2010;
-27/2011
-BO No 38/2011
 
 1.1.2007
 1.3.2008
 1.1.2010
+
+400.1
+- 26 13
+
+Abrogé selon l'art. 31 let. a de la loi sur les
+allocations de formation du 18.11.2010
+14
+Nouvelle teneur selon ch. II/3 de la loi
+concernant la deuxième étape de la mise en
+oevre de la réforme de la pérequation
+financière et de la répartition des tâches entre
+la Confédération, le canton et les communes
+du 15.09.2011
+15
+Abrogé selon l'art. 93 let. a de la loi sur le
+personnel de la scolarité obligatoire et de
+l'enseignement secondaire du deuxième degré
+général et professionnel du 14.09.2011
+
+Powered by TCPDF (www.tcpdf.org)
+
+BO No 48/2010;
+27/2011
+BO No 38/2011
+
 1.07.2011
+
+BO No 38/2011
+
+1.09.2012
+
 1.01.2012
