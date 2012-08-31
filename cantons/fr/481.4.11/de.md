@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/27345/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/27347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 7. September 2004
 
 über das Konservatorium
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen
 Institutionen des Staates (KISG);
@@ -26,9 +25,7 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Zweck
-
 Das Konservatorium bietet Gesangs- und Instrumentalunterricht sowie
 Tanz- und Schauspielunterricht im Rahmen des Laienunterrichts und des
 berufsvorbereitenden Unterrichts an.
@@ -38,11 +35,8 @@ Gliederung
 
 …
 Art. 3
-
 Direktorin oder Direktor
-
 1
-
 Die Direktorin oder der Direktor des Konservatoriums hat die
 künstlerische und administrative Leitung der Schule inne und organisiert
 und überwacht den Unterricht.
@@ -54,9 +48,9 @@ Kultur (das Amt).
 
 1
 
-Konservatorium – V
-
 481.4.11
+
+Konservatorium – V
 
 Art. 4
 
@@ -65,27 +59,35 @@ a) Zusammensetzung
 1 Die Kommission setzt sich aus einer Präsidentin oder einem Präsidenten,
 einer Vizepräsidentin oder einem Vizepräsidenten und elf Mitgliedern
 zusammen, die vom Staatsrat für eine Amtsperiode ernannt werden.
-2 Jeder Bezirk ist vertreten.
-3 Die Abteilungsleiterkonferenz und die Lehrervereinigung sind mit je
+2 Jeder Bezirk
+
+ist vertreten.
+Die Abteilungsleiterkonferenz und die Lehrervereinigung sind mit je
 einem Mitglied mit beratender Stimme in der Kommission vertreten. Diese
 Mitglieder nehmen nicht teil an den Verhandlungen über die Anstellung,
 das Dienstverhältnis oder die Tätigkeit der Direktorin oder des Direktors,
 die Bezeichnung von Abteilungsleiterinnen und -leitern oder über die
 Tätigkeit einer bestimmten Abteilungsleiterin oder eines bestimmten
 Abteilungsleiters.
-4 Die Kommission bezeichnet eine Sekretärin oder einen Sekretär.
+3
+
+4 Die Kommission
+
 Art. 5
+
+bezeichnet eine Sekretärin oder einen Sekretär.
 
 b) Befugnisse
 
-1 Die Kommission sorgt für einen guten Betrieb des Konservatoriums und
-
+Die Kommission sorgt für einen guten Betrieb des Konservatoriums und
 trägt zu seiner Ausstrahlung bei. Sie ist Bindeglied zu den Kreisen, die an
 den Zielen des Konservatoriums interessiert sind. Sie kann jeden Vorschlag
 vorbringen, der den Betrieb und die Entwicklung des Konservatoriums
 begünstigt.
 2 Die Kommission wird zu allen wichtigen Fragen im Zusammenhang mit
 der Tätigkeit des Konservatoriums angehört. Sie nimmt vorgängig Stellung:
+1
+
 a) zum allgemeinen Tätigkeitsprogramm;
 b) zum Reglement über die Zulassungsbedingungen zu den Prüfungen,
 über die Beförderungen und die Erteilung der Diplome sowie zu den
@@ -94,34 +96,40 @@ c) zur geografischen Organisation des Unterrichts;
 d) zu den Kurs- und Prüfungsgebühren;
 e) zur Anstellung der Direktorin oder des Direktors;
 f) zur Bezeichnung der Abteilungsleiterinnen und -leiter;
-g) zum Entwurf des Voranschlags, zur Rechnung und zum
+g) zum Entwurf des Voranschlags, zur Rechnung
 Tätigkeitsbericht des Konservatoriums.
+
+und
+
+zum
+
 Art. 6
-
 c) Sitzungen
-
-1
-
-Die Kommission tagt mindestens zweimal pro Jahr und sooft es die
+1 Die Kommission tagt mindestens zweimal pro Jahr und sooft es die
 Präsidentin oder der Präsident für nötig erachtet. Sie muss einberufen
 werden, wenn die Direktion oder drei Mitglieder dies verlangen.
-
 2
-
-Konservatorium – V
 
 481.4.11
 
-2 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-3
+Konservatorium – V
+2 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder
 
+anwesend ist.
 Sie trifft ihre Entscheidungen mit der Mehrheit der stimmenden
 Mitglieder. Die Präsidentin oder der Präsident ist stimmberechtigt; bei
 Stimmengleichheit hat sie oder er den Stichentscheid. Es wird eine geheime
 Abstimmung durchgeführt, wenn ein Mitglied es verlangt.
-4 Über die Beratungen der Kommission wird Protokoll geführt.
+3
+
+4 Über die Beratungen der Kommission
+
 Art. 7
+
+wird Protokoll geführt.
+
 d) Büro
+
 Das Büro der Kommission setzt sich aus der Präsidentin oder dem
 Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und drei
 weiteren Kommissionsmitgliedern zusammen, die die Kommission selbst
@@ -139,11 +147,8 @@ Art. 8
 Die Direktorin oder der Direktor wird in seinen Aufgaben durch die
 Abteilungsleiterkonferenz und durch den Direktionsrat unterstützt.
 Art. 9
-
 Abteilungsleiterinnen und -leiter
-
 1
-
 Die Direktion bezeichnet in der Regel für jedes Fach eine
 Abteilungsleiterin oder einen Abteilungsleiter. Eine Person kann für
 mehrere Fächer gewählt werden. Die Wahl erfolgt aufgrund einer internen
@@ -158,52 +163,57 @@ Abteilungsleiterin oder der Abteilungsleiter tätig ist.
 
 3
 
-Konservatorium – V
-
 481.4.11
 
-4 Die Aufgaben der Abteilungsleiterinnen und -leiter werden in einem von
+Konservatorium – V
 
+Die Aufgaben der Abteilungsleiterinnen und -leiter werden in einem von
 der Direktion beschlossenen Pflichtenheft festgelegt.
+
+4
+
 Art. 10
-
 Abteilungsleiterkonferenz
-
-1 An der Abteilungsleiterkonferenz nehmen die Abteilungsleiterinnen und
-
+An der Abteilungsleiterkonferenz nehmen die Abteilungsleiterinnen und
 -leiter aller Fächer teil. Sie wird von der Direktorin oder vom Direktor
 präsidiert.
 2 Die Konferenz trägt die hauptsächliche Verantwortung für die Qualität
 des Unterrichts. Sie sorgt insbesondere:
 a) dafür, dass das Unterrichtsangebot den Bedürfnissen des kulturellen
 Lebens im Kanton entspricht;
+1
+
 b) für die Entwicklung von Pädagogik und Didaktik.
 3 Ihre besonderen Aufgaben werden in einem Pflichtenheft festgelegt, das
 von der Direktion auf Antrag des Amts genehmigt wird.
 4 Die Konferenz tagt in der Regel sechsmal im Jahr und sooft es die
 Präsidentin oder der Präsident für nötig erachtet. Sie muss einberufen
 werden, wenn die Direktion oder drei Mitglieder es verlangen.
-5 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-6 Über die Beratungen der Konferenz wird Protokoll geführt.
+5 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder
+6 Über die Beratungen der Konferenz wird
+
+anwesend ist.
+
+Protokoll geführt.
+
 Art. 11
-
 Fachkonferenz
-
-1 Die Abteilungsleiterinnen und -leiter berufen mindestens zweimal im Jahr
-
+Die Abteilungsleiterinnen und -leiter berufen mindestens zweimal im Jahr
 eine Fachkonferenz mit den Dozentinnen und Dozenten ein, die die Fächer
 der Abteilung unterrichten, für die sie verantwortlich sind.
 2 Die Fachkonferenz sorgt für die Koordination der pädagogischen Ziele,
 der Inhalte und der Unterrichtsmethoden jedes Fachs. Sie kann zur
 Verteilung der Schülerinnen und Schüler und zur Wahl der
 Abteilungsleiterin oder des Abteilungsleiters angehört werden.
-3 Über die Beratungen der Fachkonferenz wird Protokoll geführt.
+1
+
+3 Über die Beratungen der Fachkonferenz wird Protokoll
+
+geführt.
+
 Art. 12
-
 Direktionsrat
-
 1 Der Direktionsrat setzt sich aus der Direktorin oder dem Direktor, der
-
 Verwaltungsadjunktin oder dem Verwaltungsadjunkten und einer
 Vertreterin oder einem Vertreter der Abteilungsleiterinnen und -leiter
 zusammen. Er wird von der Direktorin oder vom Direktor präsidiert.
@@ -213,88 +223,108 @@ wieder wählbar.
 
 4
 
-Konservatorium – V
-
 481.4.11
 
-3
+Konservatorium – V
 
 Der Direktionsrat ist für den guten Betrieb des Konservatoriums
 verantwortlich. Er sorgt insbesondere für:
+3
+
 a) eine effiziente Organisation des Konservatoriums;
 b) eine effiziente Verwaltungs- und Haushaltsführung.
 4 Seine besonderen Aufgaben werden in einem Pflichtenheft festgelegt, das
 von der Direktion auf Antrag des Amts genehmigt wird.
 5 Der Direktionsrat tagt in der Regel dreimal im Jahr und sooft die
 Präsidentin oder der Präsident es für nötig erachtet.
-6 Über die Beratungen des Direktionsrats wird Protokoll geführt.
+6 Über die Beratungen des Direktionsrats
+
 Art. 13
-…
+
+wird Protokoll geführt.
 
 Verwaltungsbüro
 
+…
 2. Ausbildung und Unterricht
 Art. 14
+
 Ausbildungsstufen
+
 Das Konservatorium erteilt Musik- und Tanzunterricht auf folgenden
 Stufen:
+1
+
 a) Unterstufe;
 b) Mittelstufe;
 c) Sekundarstufe;
-d) Zertifikatsstufe (Amateur- oder Studien-Zertifikat). 1)
+d) Zertifikatsstufe (Amateur- oder Studien-Zertifikat ). 1)
 2 Es erteilt Schauspielunterricht auf Zertifikatsstufe (Amateur- oder
-Studien-Zertifikat). 1)
-1
-
+Studien-Zertifikat ). 1)
 1) Datum des Inkrafttretens des Artikels 14 Abs. 1 Bst. d und Abs. 2: 1.September
 
 2010.
 
 Art. 15
+
 Schaffung und Aufhebung von Kursen
+
 Für die Schaffung oder Aufhebung von Kursen ist die Direktion zuständig.
 Sie entscheidet auf Antrag der Direktorin oder des Direktors.
 Art. 16
+
 Ausbildungsdauer
+
 1 Die Studiendauer beträgt höchstens:
+
 a) jeweils drei Jahre für die Unter-, Mittel- und Sekundarstufe;
 b) vier Jahre für die Zertifikatsstufe in den Fächern Musik und Tanz;
-c) drei Jahre für die Amateurzertifikatsstufe im Fach Schauspiel;
-d) ein Jahr für die Studienzertifikatsstufe im Fach Schauspiel. 1)
+c) jeweils ein Jahr für die Mittel- und Sekundarstufe sowie für das
+Amateurzertifikat im Fach Schauspiel;
 5
 
 Konservatorium – V
 
 481.4.11
 
-2 Die Unterrichtsjahre vor dem vollendeten 10. Altersjahr zählen halb.
-3 Die Direktorin oder der Direktor kann ausnahmsweise ein Überschreiten
+d) ein Jahr für die Studienzertifikatsstufe im Fach Schauspiel. 1)
+2 Die Unterrichtsjahre
 
+vor dem vollendeten 10. Altersjahr zählen halb.
+Die Direktorin oder der Direktor kann ausnahmsweise ein Überschreiten
 der maximalen Ausbildungsdauer bewilligen, wenn besondere Umstände
 dies rechtfertigen. Wer in den Genuss einer solchen Bewilligung kommt,
 muss eine Zusatzgebühr nach Artikel 63 Abs. 4 dieser Verordnung
 bezahlen.
-1) Datum des Inkrafttretens des Artikels 16 Abs. 1 Bst. d: 1.September 2010.
+3
+
+1) Datum des Inkrafttretens des Artikels 16 Abs. 1 Bst. d: 1.September
+
+2010.
 
 Art. 17
-
 Ausbildungs- und Prüfungsprogramm
-
 Die Direktorin oder der Direktor legt nach Stellungnahme der
 Abteilungsleiterinnen und -leiter die Ausbildungs- und Prüfungsprogramme
 für sämtliche Unterrichtsfächer fest.
 Art. 18
+
 Prüfungen, Beförderungen und Vergabe von Zertifikaten
+
 Die Zulassung der Schülerinnen und Schüler zu den Prüfungen und die
 Vergabe von Zertifikaten werden in einem separaten Reglement geregelt.
 Art. 19
+
 Schuljahr
-1 Das administrative Schuljahr umfasst zwei Semester. Es beginnt am 1.
+
+Das administrative Schuljahr umfasst zwei Semester. Es beginnt am 1.
 September und endet am 31. August.
 2 Das Schuljahr umfasst mindestens 37 Unterrichtswochen. Es beginnt
 zwischen dem 15. August und dem 15. September.
 3 Der Schulkalender und die Bestimmungen über die Anzahl und Dauer der
 Lektionen werden von der Direktion festgelegt.
+1
+
 Art. 20
 
 Zuteilung der Lektionen
@@ -305,40 +335,33 @@ Schülerinnen und Schüler berücksichtigt.
 2 Die Direktorin oder der Direktor teilt die Lektionen in erster Linie den
 offiziell anerkannten Dozentinnen und Dozenten zu.
 Art. 21
-
 b) Ausbildungsstufen
-
-1
-
-Die Direktorin oder der Direktor bestimmt, auf welcher Stufe eine
+1 Die Direktorin oder der Direktor bestimmt, auf welcher Stufe eine
 Dozentin oder ein Dozent Unterricht erteilen darf.
 2 Für diese Entscheidung stützt sich die Direktorin oder der Direktor auf
 Kriterien und auf ein Verfahren, die sie oder er zuvor der Direktion zur
 Genehmigung vorgelegt hat.
-
 6
 
 Konservatorium – V
 
 481.4.11
 
-3
-
 Die Direktorin oder der Direktor legt für jede Ausbildungsstufe die
 Anzahl und die Dauer der Lektionen fest.
+3
+
 Art. 22
-
 c) Unterrichtsorte
-
-1
-
-Die Direktorin oder der Direktor legt zu Beginn jedes Schuljahrs die
+1 Die Direktorin oder der Direktor legt zu Beginn jedes Schuljahrs die
 Unterrichtsorte der Dozentinnen und Dozenten fest.
 2 Die Dozentinnen und Dozenten sind auf Verlangen der Direktorin oder
 des Direktors verpflichtet, Lektionen an einem dezentralen Unterrichtsort
 zu erteilen.
 Art. 23
+
 Dezentraler Unterricht
+
 Das Konservatorium erteilt seine Kurse an seinem Sitz in Granges-Paccot,
 an seiner Zweigstelle in Bulle sowie an den dezentralen Unterrichtsorten.
 Art. 24
@@ -366,12 +389,12 @@ Art. 25
 
 b) Örtliche Verantwortliche
 
-1 Die oder der örtliche Verantwortliche ist in Zusammenarbeit mit dem
-
+Die oder der örtliche Verantwortliche ist in Zusammenarbeit mit dem
 Konservatorium für die administrative Organisation eines Unterrichtsorts
 veantwortlich.
 2 Sie oder er nimmt an den Informations- und Koordinationssitzungen teil,
 die von der Direktorin oder vom Direktor einberufen werden.
+1
 
 7
 
@@ -381,26 +404,21 @@ Konservatorium – V
 
 3. Schülerinnen und Schüler
 Art. 26
+
 Einschreibung
+
 Neue Schülerinnen und Schüler schreiben sich innerhalb der vom
 Konservatorium festgelegten Fristen für ein Schuljahr ein. Schülerinnen
 und Schüler werden für das folgende Schuljahr automatisch wieder
 eingeschrieben, wenn sie sich nicht schriftlich abmelden.
-Art. 26a
-
-Neuer Studiengang
-
+Art. 26a Neuer Studiengang
 Schülerinnen und Schüler, die bereits einen kompletten Studiengang (von
-der Unterstufe bis zur Zertifikatsklasse) abgeschlossen haben, können ohne
+der Unterstufe bis zur Zertifikatsstufe) abgeschlossen haben, können ohne
 ausdrückliche Genehmigung durch die Direktorin oder den Direktor keinen
 neuen Studiengang mit einem anderen Instrument oder in einem anderen
 Fach beginnen.
-Art. 26b
-
-Beschränkung der Lektionen
-
+Art. 26b Beschränkung der Lektionen
 1
-
 Die Schülerinnen und Schüler können sich ohne ausdrückliche
 Genehmigung durch die Direktorin oder den Direktor für höchstens einen
 Einzelkurs einschreiben.
@@ -411,24 +429,21 @@ ihrem Instrument besuchen.
 Die Schülerinnen und Schüler der Sekundarstufe oder der
 Zertifikatsklasse können pro Woche höchstens 60 Minuten Einzelunterricht
 in ihrem Fach oder auf ihrem Instrument besuchen.
-4 Die Direktorin oder der Direktor kann Ausnahmen von diesen
+4
+Die Direktorin oder der Direktor kann Ausnahmen von diesen
 Bestimmungen beschliessen.
-Art. 26c
-
-Personen, die ausserhalb des Kantons wohnen
-
-1
-
-Personen, die ausserhalb des Kantons wohnen, werden nur dann ins
+Art. 26c Personen, die ausserhalb des Kantons wohnen
+1 Personen, die ausserhalb des Kantons wohnen, werden nur dann ins
 Konservatorium aufgenommen, wenn es in der Region ihres Wohnortes
 keine Musikschule mit vergleichbarem Kursangebot gibt.
 2 Absatz 1 ist nicht anwendbar auf Personen, die an einer Schule des
 Kantons oder an der Universität Freiburg eingeschrieben sind.
 Art. 27
+
 Zulassung
+
 Die Direktorin oder der Direktor entscheidet, zu welcher Stufe eine
 Schülerin oder ein Schüler zugelassen wird.
-
 1
 
 8
@@ -437,26 +452,21 @@ Konservatorium – V
 
 481.4.11
 
-2
-
 Sie oder er kann besondere Bedingungen für die Zulassung der
 Schülerinnen und Schüler zu einer Ausbildungsstufe festlegen. Diese
 Bestimmungen werden der Direktion zur Genehmigung vorgelegt.
+2
+
 Art. 28
-
 Ausschluss
-
 1 Die Direktorin oder der Direktor kann Schülerinnen und Schüler, die die
-
 für eine ordnungsgemässe Befolgung des Programms nötige Begabung oder
 den erforderlichen Fleiss vermissen lassen, vom Unterricht ausschliessen.
 2 Vor dem Entscheid hört sie oder er die zuständigen Dozentinnen und
 Dozenten sowie die betreffenden Schülerinnen und Schüler oder, wenn
 diese minderjährig sind, ihre Eltern an.
 Art. 29
-
 Disziplinarstrafen
-
 Bei Verstössen gegen die Ordnung des Konservatoriums kann die
 Direktorin oder der Direktor nach Anhören der betreffenden Schülerinnen
 und Schüler und, wenn diese minderjährig sind, ihrer Eltern folgende
@@ -470,13 +480,15 @@ Art. 30
 
 Dienstverhältnis
 
-1 Die Dozentinnen und Dozenten werden von der Direktion angestellt.
-2
+1 Die Dozentinnen und Dozenten werden von der Direktion
 
+angestellt.
 Sie unterstehen der Gesetzgebung über das Dienstverhältnis des
 Staatspersonals sowie den besonderen reglementarischen Bestimmungen
 für das Lehrpersonal der Direktion für Erziehung, Kultur und Sport.
 Vorbehalten bleiben die besonderen Bestimmungen dieser Verordnung.
+2
+
 Art. 31
 
 Befugnisse der Dienstchefinnen und Dienstchefs und
@@ -487,7 +499,6 @@ Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)
 werden von der Direktorin oder vom Direktor ausgeübt.
 2 Die übrigen den Dienstchefinnen und Dienstchefs vom StPR übertragenen
 Befugnisse werden vom Amt ausgeübt.
-
 9
 
 Konservatorium – V
@@ -500,15 +511,20 @@ Wöchentliche Unterrichtseinheiten der Lehrpersonen
 
 Ein Vollpensum umfasst 26 Lektionen pro Woche.
 Art. 33
+
 Fahrt zum Arbeitsort
+
 1 Die Dozentinnen und Dozenten werden für die Fahrten an die dezentralen
+
 Unterrichtsorte entschädigt.
+
 2 Die Entschädigung besteht in einer Vergütung der Fahrkosten.
 3 Die Berechnung der Fahrkostenvergütung erfolgt nach Artikel 38 des
 Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für
 Erziehung, Kultur und Sport untersteht (LPR), und aufgrund der
 zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der
 Dozentinnen und Dozenten und ihrem Arbeitsort.
+
 3. KAPITEL
 Musikhochschule (MHS)
 Art. 34–57
@@ -523,11 +539,8 @@ Die Kosten des Konservatoriums werden je zur Hälfte auf Staat und
 Gemeinden aufgeteilt. Die durch ausserkantonale Schülerinnen und Schüler
 verursachten Kosten trägt jedoch der Staat allein.
 Art. 59
-
 b) Kosten
-
 1
-
 Das Konservatorium bezieht bei der Gemeinde mindestens eine
 Anzahlung an die Kosten. Die Differenz zum Jahresanteil der Gemeinde
 wird am Ende des Kalenderjahres überwiesen.
@@ -542,32 +555,24 @@ vorgängigen Bewilligung durch die Direktion.
 
 Konservatorium – V
 
-Art. 60
-
 481.4.11
 
+Art. 60
 c) Junge Schülerinnen und Schüler
-
 Als junge Schülerinnen und Schüler einer Gemeinde gelten Personen, die
 das 18. Altersjahr noch nicht vollendet haben, auf dem Gemeindegebiet
 wohnhaft und am Konservatorium eingeschrieben sind.
 Art. 61
-
 d) Rechnungseinheit
-
 1 Die Rechnungseinheit, die zur Ermittlung des jährlichen Anteils einer
-
 Gemeinde dient, ist die halbe Unterrichtsstunde, die den jungen
 Schülerinnen und Schülern aus dem Gemeindegebiet erteilt wird.
 2 Ändern junge Schülerinnen und Schüler den Wohnsitz während des
 Schuljahres, so erfolgt die Berechnung im Verhältnis zur Anzahl Monate,
 in denen sie in den betroffenen Gemeinden wohnhaft waren.
 Art. 62
-
 e) Beleg
-
 1 Das Konservatorium sendet jeder Gemeinde, aus der junge Schülerinnen
-
 und Schüler eingeschrieben sind, eine Liste als Beleg für die von ihnen
 während des Schuljahres besuchten Lektionen.
 2 Einsprachen gegen diese Liste können innerhalb von 30 Tagen nach
@@ -576,9 +581,10 @@ Art. 63
 
 Kursgebühren
 
-1 Die Kursgebühren werden in einer Verordnung festgelegt.
-2 Den Schülerinnen und Schülern wird jedes Semester, in der Regel im
+1 Die Kursgebühren werden in einer Verordnung
 
+festgelegt.
+Den Schülerinnen und Schülern wird jedes Semester, in der Regel im
 November und im April, Rechnung gestellt. Die Gebühren sind innert 30
 Tagen nach Empfang der vom Konservatorium ausgestellten Rechnung zu
 bezahlen.
@@ -587,17 +593,19 @@ werden vom weiteren Kursbesuch oder von den Prüfungen ausgeschlossen.
 4 Wird die maximale Studiendauer in einer Ausbildungsstufe überschritten,
 so werden die Kursgebühren für die Dauer der Überschreitung um 30 %
 erhöht.
+2
+
 Art. 64
 
 Rückerstattung der Kursgebühren
 
-1 Den Schülerinnen und Schülern, die das Konservatorium im Lauf des
-
+Den Schülerinnen und Schülern, die das Konservatorium im Lauf des
 Schuljahrs aufgrund höherer Gewalt verlassen, können die Kursgebühren
 ab ihrem Austritt zurückerstattet werden.
 2 Den Schülerinnen und Schülern, die wegen ärztlich bestätigter Krankheit
 fehlen, werden die Kursgebühren ab der siebten verpassten Lektion
 zurückerstattet; den Schülerinnen und Schülern, deren Lehrerin oder Lehrer
+1
 
 11
 
@@ -623,18 +631,16 @@ Art. 66
 
 b) Ausserkantonale Schülerinnen und Schüler
 
-1 Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons, zahlen
-
+Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons, zahlen
 eine zusätzliche Semestergebühr, die in einer Verordnung festgelegt wird.
 Sie ist zusätzlich zu der in Artikel 65 vorgesehenen Gebühr zu entrichten.
 2 Ausgenommen von dieser Zusatzgebühr sind Schülerinnen und Schüler,
 die in einer Schule des Kantons regulär eingeschrieben sind.
+1
+
 Art. 67
-
 Herabsetzung der Gebühren
-
-1 Sind aus einer Familie zwei oder mehr minderjährige Kinder, die am
-
+Sind aus einer Familie zwei oder mehr minderjährige Kinder, die am
 Konservatorium eingeschrieben sind, noch in Ausbildung, so werden die
 Gebühren für alle Kinder herabgesetzt, und zwar ab dem zweiten Kind um
 10 %, ab dem dritten Kind um 20 %.
@@ -645,6 +651,7 @@ so werden die Gebühren um 5 % gesenkt.
 3 Auf Antrag der Direktorin oder des Direktors kann die Direktion
 verdienstvollen Schülerinnen und Schülern in schwierigen finanziellen
 Verhältnissen die Kursgebühren ermässigen.
+1
 
 12
 
@@ -667,7 +674,8 @@ Tagen schriftlich bei der Direktorin oder beim Direktor Einsprache
 erheben. Minderjährige Schülerinnen und Schüler können nur mit dem
 Einverständnis ihrer Eltern Einsprache erheben.
 2…
-3 Die Einsprache muss eine kurze Darstellung des Sachverhalts und eine
+
+Die Einsprache muss eine kurze Darstellung des Sachverhalts und eine
 Begründung sowie Rechtsbegehren enthalten.
 4 Die Direktorin oder der Direktor fordert die Dozentinnen und Dozenten
 und die Abteilungsleiterinnen und Abteilungsleiter zu einer unverzüglichen
@@ -683,8 +691,12 @@ Begründung. Wenn der Entscheid den Begehren der Einsprecherin oder des
 Einsprechers voll entspricht und keine Partei eine Begründung verlangt,
 kann die Direktorin oder der Direktor auf eine Begründung des Entscheids
 verzichten oder ihn nur mündlich begründen.
+3
+
 Art. 69
+
 b) Entscheide der Direktorin oder des Direktors
+
 Gegen jeden Entscheid der Direktorin oder des Direktors, der die Stellung
 einer Schülerin oder eines Schülers beeinträchtigt oder zu beeinträchtigen
 vermag, insbesondere die Entscheide über einen Ausschluss oder
@@ -697,12 +709,10 @@ Beschwerde einreichen.
 
 Konservatorium – V
 
-Art. 70
-
 481.4.11
 
+Art. 70
 c) Entscheide der Direktion
-
 Gegen Entscheide der Direktion kann innert 30 Tagen beim Kantonsgericht
 Beschwerde eingereicht werden.
 Art. 71
@@ -721,7 +731,9 @@ informiert die Klägerin oder den Kläger darüber.
 Beschwerde führen, mit dem die Klage für unzulässig oder unbegründet
 erklärt oder Verfahrenskosten auferlegt werden.
 Art. 72
+
 b) Klageverfahren
+
 Die Klage muss schriftlich bei der zuständigen Behörde eingereicht
 werden; bei Klagen gegen Handlungen oder Unterlassungen von
 Dozentinnen und Dozenten und Abteilungsleiterinnen und -leitern ist dies
@@ -740,14 +752,11 @@ missbräulich ist.
 1
 
 Art. 73
-
 Angabe der Rechtsmittel
-
 Schriftliche Entscheide, die die Stellung einer Schülerin oder eines
 Schülers beeinträchtigen, insbesondere Entscheide über den Ausschluss
 oder Disziplinarstrafen, müssen die Einsprache- und Beschwerdemittel und
 die entsprechenden Fristen anführen.
-
 14
 
 Konservatorium – V
@@ -763,7 +772,9 @@ in der Gesetzgebung über das Dienstverhältnis des Staatspersonals geregelt.
 6. KAPITEL
 Schlussbestimmungen
 Art. 75
+
 Übergangsbestimmungen
+
 Schülerinnen und Schüler, die vor dem 1. September 2009 an der
 Musikhochschule eingeschrieben waren, setzen ihr Studium bis zur
 Erlangung des Abschlussausweises ihres Studiengangs nach den Artikeln
@@ -771,21 +782,19 @@ Erlangung des Abschlussausweises ihres Studiengangs nach den Artikeln
 und der Verordnung vom 5. April 2005 über die Prüfungen am
 Konservatorium fort.
 Art. 76
+
 Änderung bisherigen Rechts
+
 Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion
 für Erziehung, Kultur und Sport untersteht (LPR; SGF 415.0.11), wird wie
 folgt geändert:
 …
 Art. 77
-
 Aufhebung bisherigen Rechts
-
 Das Reglement des Konservatoriums vom 2. Februar 1993 (SGF 481.4.11)
 wird aufgehoben.
 Art. 78
-
 Inkrafttreten
-
 Diese Verordnung wird rückwirkend auf den 1. September 2004 in Kraft
 gesetzt.
 
