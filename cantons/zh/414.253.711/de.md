@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/132825/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/132828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "pdf"
 ---
@@ -27,7 +27,8 @@ A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)2 die Bachelorstudiengänge des
-Departements Technik und Informatik (School of Engineering), welche in den folgenden Vertiefungen durchgeführt werden können:
+Departements Technik und Informatik (School of Engineering), welche
+in den folgenden Vertiefungen durchgeführt werden können:
 a. Aviatik mit Vertiefung in
 – Operation & Management
 – Technics & Engineering
@@ -41,9 +42,10 @@ d. Maschinentechnik mit Vertiefung in
 – Allgemeine Maschinentechnik
 – Maschinentechnik-Informatik
 – Material- und Verfahrenstechnik
-e. Informatik
+e.3 Energie- und Umwelttechnik
+f. Informatik
 
-1. 7. 10 - 69
+1. 1. 13 - 79
 
 1
 
@@ -51,12 +53,10 @@ e. Informatik
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
-f.
-
-Verkehrssysteme mit Vertiefung in
+g. Verkehrssysteme mit Vertiefung in
 – Engineering
 – Verkehrsmanagement
-g. Wirtschaftsingenieurwesen mit Vertiefung in
+h. Wirtschaftsingenieurwesen mit Vertiefung in
 – Wirtschaftsmathematik
 – Industrial Engineering
 – Service Engineering und Marketing
@@ -82,7 +82,8 @@ B. Zulassung zum Studium
 Aufnahmeprüfung
 
 § 5. 1 Nicht prüfungsfrei zugelassene Studienanwärterinnen und
--anwärter müssen eine Aufnahmeprüfung ablegen. Es werden die Fächer Deutsch, Geschichte und Staatskunde, Rechts- und Wirtschaftskunde, Englisch, Mathematik, Physik und Chemie geprüft.
+-anwärter müssen eine Aufnahmeprüfung ablegen. Es werden die
+Fächer Deutsch, Geschichte und Staatskunde, Rechts- und Wirtschaftskunde, Englisch, Mathematik, Physik und Chemie geprüft.
 2 Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 3 Über die Anerkennung von anderen Aufnahmeprüfungen entscheidet die Studienleitung.
 
@@ -125,7 +126,7 @@ abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von
 mindestens 130 Credits begonnen werden.
 § 13. Die Kursnoten werden auf halbe Noten gerundet.
 
-1. 7. 10 - 69
+1. 1. 13 - 79
 
 Rundung
 von Kursnoten
@@ -157,9 +158,10 @@ a. Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering
 b. Elektrotechnik mit Vertiefung in [Energiesysteme oder Informationstechnologie],
 c. Systemtechnik mit Vertiefung in [Mechatronik oder Medizintechnik],
 d. Maschinentechnik mit Vertiefung in [Allgemeine Maschinentechnik, Maschinentechnik-Informatik oder Material- und Verfahrenstechnik],
-e. Informatik,
-f. Verkehrssysteme mit Vertiefung in [Engineering oder Verkehrsmanagement],
-g. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
+e.3 Energie- und Umwelttechnik,
+f. Informatik,
+g. Verkehrssysteme mit Vertiefung in [Engineering oder Verkehrsmanagement],
+h. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
 
 G. Übergangsbestimmungen
 Allgemein
@@ -213,7 +215,7 @@ Studium dieser Studienordnung unterstellt.
 3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
 Leistungen.
 
-1. 7. 10 - 69
+1. 1. 13 - 79
 
 5
 
@@ -232,9 +234,11 @@ Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für
 Angewandte Wissenschaften vom 4. Juni 2009.
 
 1
-2
-
-6
 
 OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
 LS 414.252.3.
+3 Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit
+1. September 2012.
+2
+
+6
