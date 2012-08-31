@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/26883/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/26889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 10 avril 1990
 
 relatif à la conservation du patrimoine architectural
 alpestre
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
 (LATeC) ;
@@ -71,8 +70,10 @@ Recensement des chalets d’alpage
 
 1 Les chalets d’alpage sont recensés.
 2 Le recensement est un constat scientifique de l’intérêt que présente le
+
 chalet d’alpage. Il vise un but d’information et sert de base au prononcé des
 mesures de protection.
+
 3 La législation spéciale est réservée.
 
 Art. 3
@@ -113,23 +114,35 @@ Art. 5
 Etat de conservation du bâtiment
 
 L’état de conservation du bâtiment est évalué selon l’échelle suivante :
-1 = Bâtiment bien entretenu ou restauré selon les règles de l’art.
-2 = Bâtiment partiellement entretenu ou dont la restauration est aisée.
-3 = Bâtiment menaçant ruine ou déprécié par une rénovation ou une
+1
+
+=
+
+Bâtiment bien entretenu ou restauré selon les règles de l’art.
+
+2
+3
+
+=
+=
+
+Bâtiment partiellement entretenu ou dont la restauration est aisée.
+Bâtiment menaçant ruine ou déprécié par une rénovation ou une
 transformation.
-4 = Bâtiment en état de ruine.
+
+4
+
+=
+
+Bâtiment en état de ruine.
+
 Art. 6
-
 Devoirs du propriétaire
-
 Tout propriétaire d’un chalet d’alpage est tenu de veiller à l’entretien et à la
 conservation de son bâtiment, conformément à l’article 169 LATeC.
 Art. 7
-
 Demande préalable
-
 1 Il est recommandé de présenter auprès du Service des constructions et de
-
 l’aménagement une demande préalable pour tout projet de construction
 relatif à un chalet d’alpage de catégorie A, B ou C.
 2 Cette demande est soumise aux préavis du conseil communal, du préfet et
@@ -180,56 +193,49 @@ Valeur typologique D
 13,5 %
 –
 Pour les immeubles en faveur desquels une subvention fédérale est allouée,
-le taux de subvention est déterminé en fonction de l’importance de
-l’immeuble. Il est ainsi fixé :
-– objet d’importance nationale : 22 %
-– objet d’importance régionale : 15 %.
+le taux de subvention est fixé à 20 %
 4 Sur demande, le Service des biens culturels renseigne les propriétaires sur
 les démarches éventuelles à entreprendre en vue de l’octroi de subventions
 par d’autres autorités ou institutions.
 Art. 9
-
 Conservation
-
 Les chalets d’alpage de haute qualité (A) sont à conserver dans leur
 substance, leur structure et leur volumétrie, ceux de bonne qualité (B), dans
 leur structure et leur volumétrie et ceux de qualité moyenne (C), dans leur
 volumétrie. L’article 12 est réservé.
 Art. 10
+
 Restauration
+
 1 La restauration des chalets d’alpage doit être faite selon les règles de l’art.
 2 La restauration comporte la remise en état du bâtiment avec des matériaux
+
 traditionnels.
-3 La restauration est exigée pour les bâtiments de la catégorie A, elle est
-recommandée pour les autres bâtiments.
+3 La restauration est exigée pour les bâtiments des catégories A et B, elle
+est recommandée pour les autres bâtiments.
 Art. 11
-
 Rénovation
-
 1 La rénovation des chalets d’alpage peut comporter la remise en état du
-
 bâtiment avec des matériaux non traditionnels, à condition qu’ils soient
 adaptés au site et au type d’architecture. Ne sont toutefois pas admis, tant
-pour les toitures que pour les façades, notamment les matériaux suivants :
-les tuiles, la brique apparente, le métal, l’amiante-ciment ondulé ainsi que
-les revêtements synthétiques.
+pour les toitures que pour les façades, les matériaux suivants : les tuiles, la
+brique apparente, les plaques de métal ou de fibre-ciment ondulées ou
+trapézoïdales ainsi que les revêtements synthétiques. Les ardoises ou
+bardeaux de fibre-ciment ou de métal non réfléchissant et de teinte
+s’apparentant à celle des tavillons vieillis sont admis.
 2 La rénovation de chalets d’alpage est admise pour les bâtiments des
-catégories B, C et D.
+catégories C et D.
+Art. 12
+Transformation
+1 La transformation d’un chalet d’alpage est admise compte tenu des
+nécessités de l’exploitation alpestre et du confort minimal pour l’habitat lié
 
 4
 
 Conservation du patrimoine architectural alpestre – A
 
-Art. 12
-
 482.43
 
-Transformation
-
-1
-
-La transformation d’un chalet d’alpage est admise compte tenu des
-nécessités de l’exploitation alpestre et du confort minimal pour l’habitat lié
 à l’exploitation (aménagement de l’espace habitable, de toilettes, percement
 d’ouverture en façade, etc.) ainsi que pour d’autres motifs d’intérêt général.
 2 La transformation d’un chalet d’alpage doit tenir compte de la typologie
@@ -245,24 +251,18 @@ dont le maintien est souhaitable dans l’intérêt général et si la nouvelle
 destination ne porte pas atteinte à la typologie du bâtiment et à ses qualités
 originelles.
 Art. 14
-
 Construction nouvelle
-
 La construction nouvelle d’un chalet d’alpage ou sa reconstruction doit
 respecter la typologie du chalet d’alpage.
 Art. 15
-
 Permis de construire
-
 Tout projet de construction, d’agrandissement, de transformation, de
 démolition ou de changement de destination de chalets d’alpage est soumis
 à une autorisation spéciale de la Direction de l’aménagement, de
 l’environnement et des constructions, délivrée dans le cadre de la procédure
 de demande de permis de construire.
 Art. 16
-
 Mesures de police
-
 Si des raisons de sécurité, de salubrité ou d’esthétique l’exigent, le conseil
 communal peut ordonner à un propriétaire de chalet d’alpage les mesures
 de police prévues par l’article 170 LATeC.
@@ -272,7 +272,6 @@ Entrée en vigueur
 
 1 Cet arrêté entre en vigueur le 1er juin 1990.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
 imprimé en livrets.
 
 5
