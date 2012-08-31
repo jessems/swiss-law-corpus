@@ -1,0 +1,368 @@
+---
+jurisdiction: "BL"
+number: "481"
+title: "Strassenverkehrsgesetz Basel-Landschaft"
+lang: "de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/16784/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3878"
+format: "pdf"
+---
+
+481
+
+1
+
+Strassenverkehrsgesetz Basel-Landschaft (SVG BL)
+Vom 3. Mai 2012 (Stand 1. September 2012)
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 106 Absätze 2
+und 3 des Bundesgesetzes vom 19. Dezember 19581) über den Strassenverkehr und § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19842), beschliesst:3)
+
+1 Allgemeine Bestimmungen
+§ 1
+Zweck
+1
+Dieses Gesetz legt die Zuständigkeiten zum Vollzug des Strassenverkehrsrechts von Bund und Kanton sowie ergänzende kantonale Strassenverkehrsvorschriften fest, soweit das Bundesrecht solche zulässt.
+§ 2
+Vollzug und Aufsicht
+1
+Die Sicherheitsdirektion vollzieht das Strassenverkehrsrecht von Bund und
+Kanton, soweit gesetzlich nichts anderes bestimmt ist, und übt die Aufsicht
+über den Strassenverkehr aus.
+2
+Schreibt das Bundesrecht eine vom Kanton zu bezeichnende Behörde als Beschwerdeinstanz vor, ist dies der Regierungsrat.
+§ 3
+Kantonale Zuständigkeiten
+1
+Die Sicherheitsdirektion entscheidet in Verbindung mit der Bau- und Umweltschutzdirektion über:
+a.
+alle Verkehrsanordnungen und Verkehrsbeschränkungen auf Kantonsstrassen, nach Anhören der Gemeinde bei Massnahmen innerhalb von
+Ortschaften;
+b.
+abweichende Höchstgeschwindigkeiten auf Gemeindestrassen, nach Anhören der Gemeinde;
+c.
+den Standort von Ortschaftstafeln, nach Anhören der Gemeinde;
+d.
+die Erteilung von Ausnahmebewilligungen für Gesellschaftswagen im
+fahrplanmässigen Verkehr konzessionierter Transportunternehmungen.
+
+1) SR 741.01
+2) GS 29.276, SGS 100
+3) Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 5. Juli 2012.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+2
+
+481
+
+2
+
+Die dem Kanton übertragenen Aufgaben beim Vollzug der bundesrechtlichen
+Bestimmungen über Gefahrengutbeauftragte für die Beförderung gefährlicher
+Güter auf Strasse, Schiene und Gewässern werden von der Bau- und Umweltschutzdirektion erfüllt.
+§ 4
+Kommunale Zuständigkeiten
+1
+Auf Gemeindestrassen entscheidet die Gemeinde über Verkehrsanordnungen
+und Verkehrsbeschränkungen sowie über die Anbringung von Signalen und
+Markierungen; sie orientiert die Polizei Basel-Landschaft über ihre Entscheide.
+2
+Vorbehalten bleiben § 3 Absatz 1 Buchstaben b und c.
+3
+Die Gemeinde hat die Polizei Basel-Landschaft vorgängig anzuhören bei:
+a.
+Vortrittsregelungen,
+b.
+Überholverboten,
+c.
+Fussgängerstreifen,
+d.
+Markierungen für den fahrenden Verkehr (Mittelmarkierungen).
+
+2 Strassenverkehrsvorschriften
+2.1 Allgemeine Vorschriften
+§ 5
+Reinigung, Reparatur und Wartung auf öffentlichem Grund
+1
+Das Reinigen, Reparieren und Warten von Fahrzeugen auf öffentlichem
+Grund ist verboten.
+2
+In Notfällen dürfen Reparaturen an Fahrzeugen auf öffentlichem Grund vorgenommen werden, falls der Schaden sofort behoben werden kann und die Umwelt nicht gefährdet wird.
+3
+Bei Defekten, die nicht sofort behoben werden können, ist das Fahrzeug vom
+öffentlichen Grund zu entfernen.
+§ 6
+Raupenfahrzeuge
+1
+Auf öffentlichen Strassen dürfen Raupenfahrzeuge nur mit einem geeigneten
+Transportfahrzeug befördert werden.
+2.2 Vorschriften über das Parkieren
+§ 7
+Fahrzeuge ohne Kontrollschilder
+1
+Die Sicherheitsdirektion kann in besonderen Fällen das Abstellen von
+Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen
+Strassen und Parkplätzen für eine beschränkte Zeit bewilligen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+3
+
+481
+
+2
+
+Handelt es sich um Gemeindestrassen und -parkplätze, ist vorgängig die Zustimmung der Gemeinde einzuholen.
+§ 8
+Schwere Motorwagen und Anhänger
+1
+Ausserhalb von besonders gekennzeichneten Parkplätzen ist das regelmässige Parkieren auf öffentlichem Grund über Nacht sowie an Sonn- und Feiertagen für schwere Motorwagen und Anhänger jeder Art verboten.
+2
+Die Sicherheitsdirektion kann für Kantonsstrassen und die Gemeinde kann für
+Gemeindestrassen Ausnahmen gestatten.
+§ 9
+Bewilligungspflicht für Dauerparkieren
+1
+Das regelmässige Parkieren von Fahrzeugen über Nacht an gleicher Stelle
+auf öffentlichen Strassen und Plätzen der Gemeinde und des Kantons kann
+von der Gemeinde unter Bewilligungspflicht gestellt werden; sie kann dafür
+eine Gebühr erheben.
+2
+In der Bewilligung ist darauf hinzuweisen, dass Parkierfelder auf Kantonsstrassen vom Kanton gesperrt werden können und dies entschädigungslos zu
+dulden ist, wenn die Parkierfelder als Ersatzflächen beim Strassenbau, bei
+Betriebsvorkommnissen oder aus anderen Gründen benötigt werden.
+§ 10
+Entfernen von Fahrzeugen
+1
+Fahrzeuge, die vorschriftswidrig parkiert sind oder die den Verkehr behindern
+oder gefährden oder die herrenlos sind, sind durch die zuständige Behörde zu
+entfernen, sofern die Halterin oder der Halter innert nützlicher Frist nicht auffindbar ist oder der Aufforderung zur Entfernung nicht nachkommt.
+2
+Zuständig für die Entfernung von vorschriftswidrig parkierten und von verkehrsbehindernden oder -gefährdenden Fahrzeugen ist die Polizei Basel-Landschaft; werden Fahrzeuge in Absprache mit der Polizei Basel-Landschaft durch
+die Gemeinde entfernt, erhebt diese die Aufwandgebühr und Auslagen gemäss
+Absatz 5.
+3
+Zuständig für die Entfernung von herrenlosen Fahrzeugen, die weder vorschriftswidrig parkiert sind noch den Verkehr behindern oder gefährden, obliegt
+der Eigentümerschaft der öffentlichen Strasse, auf der sie sich befinden.
+4
+Die Entfernung ist der Halterin bzw. dem Halter oder der Eigentümerin bzw.
+dem Eigentümer des Fahrzeugs sobald als möglich mitzuteilen.
+5
+Für die Entfernung und Unterbringung des Fahrzeugs wird eine Aufwandgebühr erhoben; Auslagen für den Beizug Dritter werden zusätzlich in Rechnung
+gestellt.
+6
+Nach sechs Monaten können nicht abgeholte Fahrzeuge verwertet werden;
+der Erlös wird mit den entstandenen Gebühren und Auslagen verrechnet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+4
+
+481
+
+§ 11
+Parkierungserleichterungen
+1
+Die Sicherheitsdirektion kann auf Gesuch hin Parkierungserleichterungen für
+die öffentlichen Strassen und Plätze von Kanton und Gemeinden bewilligen:
+a.
+für Personen oder Organisationen, die beruflich die medizinische Versorgung von Patientinnen und Patienten in deren Haushalt sicherstellen;
+b.
+für gehbehinderte Personen sowie für Personen oder Organisationen, die
+sie regelmässig transportieren.
+2
+Die Bewilligungsbehörde orientiert sich bezüglich der Voraussetzungen und
+des Umfangs der Parkierungserleichterung sowie bezüglich der Bewilligungssausstellung und des Bewilligungsentzugs an den Richtlinien der Interkantonalen Kommission für den Strassenverkehr (IKST).
+3
+Die Bewilligungsbehörde kann im Rahmen der Gesuchsprüfung und der
+Kontrollverfahren Auskünfte bei der gesuchstellenden Person sowie bei weiteren betroffenen Personen einholen und ergänzende Unterlagen verlangen.
+§ 12
+Parkieren in besonderen Fällen
+1
+Das Reservieren von öffentlichen Parkplätzen auf Kantons- und Gemeindestrassen für Güterumschlag, Wohnungsumzug und dergleichen ist bewilligungspflichtig.
+2
+Die Bewilligung wird von der zuständigen Behörde der betroffenen Gemeinde
+erteilt und ist zu befristen.
+2.3 Strafbestimmung
+§ 13
+Strafbestimmung
+1
+Wer vorsätzlich oder fahrlässig
+a.
+gegen das Verbot der Reinigung, Reparatur und Wartung von Fahrzeugen auf öffentlichem Grund gemäss § 5 Absatz 1 verstösst,
+b.
+gegen das Verbot der Beförderung von Raupenfahrzeugen mit einem ungeeigneten Transportfahrzeug gemäss § 6 verstösst,
+c.
+gegen das Parkierungsverbot für schwere Motorwagen und Anhänger
+ausserhalb von besonders gekennzeichneten Parkplätzen gemäss
+§ 8 Absatz 1 verstösst,
+wird mit Busse bestraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+5
+
+481
+
+3 Besondere Bestimmungen
+§ 14
+Zuteilung von Kontrollschildern, Wunschkontrollschilder
+1
+Der Regierungsrat regelt die Zuteilung der Kontrollschilder für Motorfahrzeuge.
+2
+Erfolgt die Zuteilung eines Kontrollschilds auf speziellen Wunsch der Fahrzeughalterin oder des Fahrzeughalters ausserhalb der ordentlichen Zuteilungskriterien, wird für die Zuteilung und Benützung dieses Kontrollschilds eine besondere Abgabe erhoben.
+3
+Die Höhe der Sonderabgabe richtet sich nach der Anzahl Ziffern auf dem
+Wunschkontrollschild und kann bis zu 5'000 Fr. betragen; der Regierungsrat
+legt die Ansätze fest.
+4
+Die Zuteilung kann auch durch Versteigerung an meistbietende Personen
+ohne Begrenzung der Abgabenhöhe erfolgen.
+§ 15
+Online-Zugriff auf Daten der Fahrzeugzulassung
+1
+Daten aus den Registern der Fahrzeugzulassung dürfen durch ein elektronisches Abrufverfahren (Online-Zugriff) zugänglich gemacht werden:
+a.
+gegenüber Behörden zur Erfüllung ihrer gesetzlichen Aufgaben;
+b.
+gegenüber Motorfahrzeughaftpflicht-Versicherungsgesellschaften zur Abwicklung der Motorfahrzeughaftpflicht-Versicherung.
+2
+Der Online-Zugriff gemäss Absatz 1 Buchstabe b ist kostenpflichtig. Die Aufwandgebühr (inklusive Kontoeinrichtung und Stichprobenüberprüfung durch die
+Motorfahrzeugkontrolle gemäss [[§ 16 Absatz 1v) richtet sich nach der Zahl der
+Online-Zugriffe.
+3
+Namen und Adressen von Inhaberinnen und Inhabern eines Kontrollschilds
+dürfen Privaten für Abfragen im Einzelfall durch ein elektronisches Abrufverfahren (Online-Zugriff) zugänglich gemacht werden. Die Kontrollschild-Inhaberinnen und -Inhaber können den Online-Zugriff auf ihre Daten gebührenfrei sperren lassen.
+§ 16
+Kontrolle der Online-Zugriffe, Entzug der Zugriffsberechtigung
+1
+Die Motorfahrzeugkontrolle überprüft stichprobenweise, ob der Online-Datenbezug bestimmungsgemäss erfolgt. Sie teilt die Ergebnisse der Aufsichtsstelle
+Datenschutz mit.
+2
+Bei konkreten Hinweisen auf einen Missbrauch kann die Motorfahrzeugkontrolle externe Fachleute beiziehen. Wird einer Organisation gemäss § 15 Absatz 1 Buchstabe b ein missbräuchlicher Datenbezug nachgewiesen, trägt diese die Kosten für den Beizug externer Fachleute.
+3
+Bei Missbrauch der Systeme und Daten kann die Online-Zugriffsberechtigung
+entzogen werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+481
+
+6
+4 Schlussbestimmungen
+
+§ 17
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 4. April 19681) zum Bundesgesetz über den Strassenverkehr wird aufgehoben.
+§ 18
+Inkrafttreten
+1
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 2).
+
+1) GS 23.665, SGS 481.1
+2) Vom Regierungsrat am 14. August 2012 auf den 1. September 2012 in Kraft gesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+481
+
+7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+03.05.2012
+
+01.09.2012
+
+Erlass
+
+Erstfassung
+
+GS 37.1009
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+481
+
+8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+03.05.2012
+
+01.09.2012
+
+Erstfassung
+
+GS 37.1009
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+Erlasstitel:
+
+Strassenverkehrsgesetz Basel-Landschaft (SVG BL)
+
+SGS-Nr.
+
+481
+
+GS-Nr.
+
+37.1009
+
+Erlassdatum 3. Mai 2012 (LRV 2012-004)
+In Kraft seit
+
+1. September 2012
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+www.bl.ch
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
