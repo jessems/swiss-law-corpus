@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120701-it-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° luglio 2012)
+del 25 giugno 1997 (Stato 1° settembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -852,13 +852,12 @@ Allegati 1 – 358
 
 58
 
-I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2009 6371,
-2012 1773 3249). Possono essere consultati in Internet all’indirizzo www.seco.admin.ch >
-Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali
-(dual use) e beni militari speciali (licensing) > Legge e elenchi dei beni, ed è ottenibile
-presso la Segreteria di Stato dell’economia, Settore Controlli all’esportazione/Prodotti
-industriali, Holzikofenweg 36, 3003 Berna, o consultabile presso tale sede durante gli orari
-d’ufficio usuali.
+I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2012 1773 4353).
+Sono disponibili su Internet all'indirizzo www.seco.admin.ch>Temi>Politica economica
+esterna>Controlli delle esportazioni>Prodotti industriali (dual use) e beni militari speciali
+(Licensing)> Legge e elenchi dei beni. Possono anche essere chiesti alla SECO, settore
+Controlli all’esportazione/Prodotti industriali, Holzikofenweg 36, 3003 Berna o consultati
+presso tale sede durante gli orari d'ufficio usuali.
 
 13
 
