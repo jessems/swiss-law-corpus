@@ -3,121 +3,100 @@ jurisdiction: "AG"
 number: "165.321"
 title: "Verordnung über die vorzeitige Pensionierung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5744/de"
+version: "2012-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.321/versions/3601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1512"
-format: "pdf"
+format: "lexwork"
 ---
 
 165.321
 
-Verordnung
-über die vorzeitige Pensionierung (VvP)
-Vom 17. November 2010 (Stand 1. Januar 2011)
+Verordnung<br>über die vorzeitige Pensionierung
+
+(VvP)
+
+Vom 17.11.2010 (Stand 01.09.2012)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 8 Absatz 2 des Dekrets über die vorzeitige Pensionierung (DvP) vom
-1. Juni 2010,
+
+gestützt auf § 8 Absatz 2 des Dekrets über die vorzeitige Pensionierung und die Entschädigungen bei Nichtwiederwahl (DvPEN) vom 1. Juni 2010[^1], \*
+
 beschliesst:
-§ 1
-Vereinbarung
-1
-Einigen sich die Anstellungsbehörde und die Mitarbeiterin beziehungsweise der
-Mitarbeiter über die zu beantragenden Einzelheiten einer vorzeitigen Pensionierung,
-werden diese in einer schriftlichen, von beiden Parteien unterzeichneten,
-Vereinbarung festgehalten.
-2
-Diese Vereinbarung enthält neben der Bezeichnung der Parteien insbesondere
-folgende Angaben:
-1.
-das geplante Datum der Auflösung des Arbeitsverhältnisses oder die
-beabsichtigten Teilschritte der Pensionierung,
-2.
-die Höhe der Einmaleinlage in die Aargauische Pensionskasse (APK)
-zugunsten der versicherten Person mit dem Vorbehalt allfälliger Änderungen
-der geltenden Berechnungsgrundlagen (z.B. bei Änderung des Zivilstandes)
-vor der vorzeitigen Pensionierung,
-3.
-die Regelung eines allfälligen Ferienanspruchs, Gleitzeitsaldos oder
-Überstundenguthabens.
-3
-In der Vereinbarung ist festzuhalten, dass sie erst mit Genehmigung des Antrages
-über eine vorzeitige Pensionierung durch die zuständige Behörde in Kraft tritt.
-§ 2
-Ausgleich der Leistungskürzung
-Der Arbeitgeber beteiligt sich am Ausgleich der Leistungskürzungen nach
-Massgabe seines Interesses an der Weiterbeschäftigung der Mitarbeiterin oder des
-Mitarbeiters.
 
-1
+###### § 1 Vereinbarung
 
-AGS 2010/5-29
+<sup>1</sup> Einigen sich die Anstellungsbehörde und die Mitarbeiterin beziehungsweise der Mitarbeiter über die zu beantragenden Einzelheiten einer vorzeitigen Pensionierung, werden diese in einer schriftlichen, von beiden Parteien unterzeichneten, Vereinbarung festgehalten.
 
-1
+<sup>2</sup> Diese Vereinbarung enthält neben der Bezeichnung der Parteien insbesondere folgende Angaben:
 
-165.321
-2
+- 1. das geplante Datum der Auflösung des Arbeitsverhältnisses oder die beabsichtigten Teilschritte der Pensionierung,
+- 2. die Höhe der Einmaleinlage in die Aargauische Pensionskasse (APK) zugunsten der versicherten Person mit dem Vorbehalt allfälliger Änderungen der geltenden Berechnungsgrundlagen (z.B. bei Änderung des Zivilstandes) vor der vorzeitigen Pensionierung,
+- 3. die Regelung eines allfälligen Ferienanspruchs, Gleitzeitsaldos oder Überstundenguthabens.
 
-Ist das Interesse an einer Weiterbeschäftigung gering, beteiligt er sich bis zum
-Maximum des vom Grossen Rat bestimmten Rahmens am Ausgleich der
-Leistungskürzungen. Bei mittlerem Interesse gleicht er maximal 60 % dieses
-Rahmens aus.
-3
-Er berücksichtigt dabei die Leistung und das Verhalten der letzten fünf Jahre. Als
-Grundlage dienen in erster Linie Mitarbeitendenbeurteilungen beziehungsweise bei
-Lehrpersonen die Beurteilungen durch die Schulleitenden. Bei Personen ohne
-regelmässige Beurteilungen von Leistung und Verhalten gibt die vorgesetzte Stelle
-oder, wenn keine solche vorgesehen ist, die Aufsichtsbehörde eine entsprechende
-Beurteilung ab. Mitarbeiterinnen und Mitarbeiter mit guten bis sehr guten
-Beurteilungen können das jeweilige Maximum erreichen.
-4
-Der Arbeitgeber berücksichtigt beim Ausgleich der Leistungskürzungen zudem die
-persönlichen Verhältnisse, namentlich allfällige berufsbedingte gesundheitliche
-Beeinträchtigungen, und die Arbeitsmarktfähigkeit der Mitarbeitenden.
-§ 3
-Gesamtbeurteilung
-1
-Die Kriterien zur Bemessung der Beteiligung des Arbeitgebers an der
-Ausfinanzierung der Kürzungen der Altersleistungen sind von der
-Anstellungsbehörde in einer Gesamtbeurteilung zu würdigen.
-§ 4
-APK-Bestimmungen
-Im Rahmen der Abwicklung von vorzeitigen Pensionierungen sind die
-Bestimmungen des Vorsorgereglements und des Kernplans der Aargauischen
-Pensionskasse (APK) zu berücksichtigen.
-1
+<sup>3</sup> In der Vereinbarung ist festzuhalten, dass sie erst mit Genehmigung des Antrages über eine vorzeitige Pensionierung durch die zuständige Behörde in Kraft tritt.
 
-§ 5
-Information
-1
-Die Anstellungsbehörde hat in Zusammenarbeit mit dem für das Personal
-zuständigen Departement sicherzustellen, dass die Mitarbeiterin oder der Mitarbeiter
-über die weitergehenden finanziellen Folgen der allfälligen vorzeitigen
-Pensionierung wie Steuern oder AHV-Beiträge vor dem Abschluss einer
-Vereinbarung informiert wird.
-§ 6
-Überweisung an APK
-1
-Der Kanton vergütet der APK seinen Anteil an der Ausfinanzierung des
-Ausgleichs der Kürzung der ordentlichen APK-Altersrente und die
-Überbrückungsrente auf den Zeitpunkt der vorzeitigen Pensionierung.
+###### § 1a \* Mitglieder der Gerichte
 
-2
+<sup>1</sup> Bei den Mitgliedern der Gerichte gemäss § 7 Abs. 2 DvPEN übernimmt die Justizleitung die Aufgaben der Anstellungsbehörde und der Kanton Aargau diejenigen des Arbeitgebers.
 
-165.321
+###### § 2 Ausgleich der Leistungskürzung
 
-§ 7
-Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2011 in Kraft.
+<sup>1</sup> Der Arbeitgeber beteiligt sich am Ausgleich der Leistungskürzungen nach Massgabe seines Interesses an der Weiterbeschäftigung der Mitarbeiterin oder des Mitarbeiters.
+
+<sup>2</sup> Ist das Interesse an einer Weiterbeschäftigung gering, beteiligt er sich bis zum Maximum des vom Grossen Rat bestimmten Rahmens am Ausgleich der Leistungskürzungen. Bei mittlerem Interesse gleicht er maximal 60 % dieses Rahmens aus.
+
+<sup>3</sup> Er berücksichtigt dabei die Leistung und das Verhalten der letzten fünf Jahre. Als Grundlage dienen in erster Linie Mitarbeitendenbeurteilungen beziehungsweise bei Lehrpersonen die Beurteilungen durch die Schulleitenden. Bei Personen ohne regelmässige Beurteilungen von Leistung und Verhalten gibt die vorgesetzte Stelle oder, wenn keine solche vorgesehen ist, die Aufsichtsbehörde eine entsprechende Beurteilung ab. Mitarbeiterinnen und Mitarbeiter mit guten bis sehr guten Beurteilungen können das jeweilige Maximum erreichen.
+
+<sup>4</sup> Der Arbeitgeber berücksichtigt beim Ausgleich der Leistungskürzungen zudem die persönlichen Verhältnisse, namentlich allfällige berufsbedingte gesundheitliche Beeinträchtigungen, und die Arbeitsmarktfähigkeit der Mitarbeitenden.
+
+###### § 3 Gesamtbeurteilung
+
+<sup>1</sup> Die Kriterien zur Bemessung der Beteiligung des Arbeitgebers an der Ausfinanzierung der Kürzungen der Altersleistungen sind von der Anstellungsbehörde in einer Gesamtbeurteilung zu würdigen.
+
+###### § 4 APK-Bestimmungen
+
+<sup>1</sup> Im Rahmen der Abwicklung von vorzeitigen Pensionierungen sind die Bestimmungen des Vorsorgereglements und des Kernplans der Aargauischen Pensionskasse (APK) zu berücksichtigen.
+
+###### § 5 Information
+
+<sup>1</sup> Die Anstellungsbehörde hat in Zusammenarbeit mit dem für das Personal zuständigen Departement sicherzustellen, dass die Mitarbeiterin oder der Mitarbeiter über die weitergehenden finanziellen Folgen der allfälligen vorzeitigen Pensionierung wie Steuern oder AHV-Beiträge vor dem Abschluss einer Vereinbarung informiert wird.
+
+###### § 6 Überweisung an APK
+
+<sup>1</sup> Der Kanton vergütet der APK seinen Anteil an der Ausfinanzierung des Ausgleichs der Kürzung der ordentlichen APK-Altersrente und die Überbrückungsrente auf den Zeitpunkt der vorzeitigen Pensionierung.
+
+###### § 7 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2011 in Kraft.
 
 Aarau, 17. November 2010
 
 Regierungsrat Aargau
-Landammann:
-BEYELER
-Staatsschreiber:
-DR. GRÜNENFELDER
 
-3
+Landammann:
+
+Beyeler
+
+Staatsschreiber:
+
+Dr. Grünenfelder
+
+2010/5-29
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-29 |
+| 27.06.2012 | 01.09.2012 | Ingress | geändert | 2012/5-09 |
+| 27.06.2012 | 01.09.2012 | § 1a | eingefügt | 2012/5-09 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | 2010/5-29 |
+| Ingress | 27.06.2012 | 01.09.2012 | geändert | 2012/5-09 |
+| § 1a | 27.06.2012 | 01.09.2012 | eingefügt | 2012/5-09 |
+
+[^1]: SAR 165.320
