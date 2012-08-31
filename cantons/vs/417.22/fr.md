@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.22"
 title: "Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums"
 lang: "fr"
-version: "1989-02-01"
-source: "https://www.lexfind.ch/tolv/97709/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/97711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19179"
 format: "pdf"
 ---
@@ -194,10 +194,9 @@ Les droits et obligations du personnel enseignant sont fixés dans un
 règlement du Conseil d'Etat soumis à l'approbation du Grand Conseil.
 4
 Le traitement du personnel enseignant est fixé par le Grand Conseil.
-Art. 17
-Personnel administratif
-Le personnel administratif est nommé par le Conseil d'Etat. Ses rapports de
-service sont régis par la loi du 11 mai 1983 sur le statut des fonctionnaires.
+Art. 17 1 Personnel administratif
+Le personnel administratif est engagé par le Conseil d'Etat. Ses rapports de
+service sont régis par la loi sur le personnel de l’Etat.
 
 4. Finances
 Art. 18
@@ -310,7 +309,21 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 25
 janvier 1989.
 Le président du Grand Conseil: Wilhelm Schnyder
 Les secrétaires: Antoine Burrin, Peter Amherd
+Intitulé et modifications
 1
-Entrée en vigueur le 1er février 1989.
+
+Nouvelle teneur selon l'art. 92 ch. 5 de la loi
+sur le personnel de la scolarité obligatoire et de
+l'enseignement secondaire du deuxième degré
+général et professionnel du 14.09.2011
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 1983,
+BO No 38/2011
+
+Entrée en
+vigueur
+1.02.1989
+1.09.2012
