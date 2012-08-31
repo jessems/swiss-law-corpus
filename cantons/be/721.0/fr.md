@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/108040/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/108051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -923,7 +923,7 @@ construire. [Teneur du 22. 3. 1994]
 4 ... [Abrogé le 28. 1. 2009]
 
 Art. 35a
-5.2 Droit d’opposition des organisations privées [Teneur du 28. 1. 2009]
+5.2 Droit d'opposition des organisations privées [Teneur du 28. 1. 2009]
 1 Les organisations privées ont qualité pour faire opposition si elles [Teneur du 28. 1. 2009]
 
 a
@@ -934,15 +934,13 @@ b
 
 poursuivent un but non lucratif.
 
-2 Les organisations privées peuvent formuler des oppositions en faveur de la sauvegarde de leur but
+2 Leurs éventuelles activités économiques servent le but non lucratif. [Teneur du 28. 1. 2009]
+3 L'organe exécutif suprême de l'organisation privée est compétent pour décider d'une opposition. [Teneur
 
-statutaire.
-3 L’organe exécutif suprême de l’organisation privée est compétent pour décider d’une opposition.
-
-[Teneur du 28. 1. 2009]
+du 28. 1. 2009]
 4 Les organisations privées peuvent habiliter de manière générale leurs structures, lorsque celles-ci sont
 
-indépendantes sur le plan juridique, à faire opposition s’agissant de leur champ d’activité local. [Teneur du
+indépendantes sur le plan juridique, à faire opposition s'agissant de leur champ d'activité local. [Teneur du
 28. 1. 2009]
 
 Art. 35b [Introduit le 28. 1. 2009]
@@ -968,6 +966,7 @@ concerner la défense des intérêts publics qui leurs sont confiés.
 3 Les griefs formulés par les organisations privées visées à l’article 35a doivent concerner les domaines
 
 du droit faisant partie de leurs buts statutaires depuis dix ans au moins.
+
 Art. 35d [Introduit le 28. 1. 2009]
 6. Publication d’ordonnances
 Les ordonnances de procédure peuvent être publiées dans la feuille officielle d’avis ou dans la feuille
@@ -1037,7 +1036,6 @@ les objets de la demande qu'il reste à examiner en cas de permis de construire 
 
 Art. 38a [Introduit le 28. 1. 2009]
 8.4 Accords entre requérants et organisations privées
-
 1 Un accord conclu entre un requérant et une organisation privée concernant des engagements relevant
 
 du droit public a uniquement valeur de proposition commune à l’endroit de l’autorité. Celle-ci le prend en
@@ -1122,7 +1120,6 @@ dans leur opposition.
 2 L’organisation privée peut habiliter de cas en cas une structure indépendante sur le plan juridique à
 
 former recours.
-
 3 L’autorité de recours n’entre pas en matière sur un recours si l’organisation privée a émis des
 
 prétentions à des prestations illicites au sens de l’article 38a, alinéa 2.
@@ -1195,8 +1192,8 @@ statue sans autre procédure. Les alinéas 1 et 3 de l’article 38 s’applique
 4 La décision de l’autorité d’octroi du permis peut, dans les trente jours à compter de sa notification, faire
 
 l’objet d’un recours déposé par le requérant auprès de la Direction cantonale compétente. [Anciens alinéas
-
 3 et 4]
+
 5 Les dispositions divergentes de la législation spéciale sont réservées. [Anciens alinéas 3 et 4]
 
 7. Police des constructions
@@ -1278,7 +1275,6 @@ Art. 47
 
 les délais impartis ou l'ont été en violation des prescriptions, l'autorité de la police des constructions les fait
 exécuter par des tiers aux frais de l'obligé.
-
 2 Il existe, en faveur de la commune, une hypothèque légale au sens de l'article 109a, lettre e LiCCS pour
 
 garantir les créances et les intérêts moratoires. [Teneur du 16. 6. 2011]
@@ -1336,8 +1332,8 @@ II. Dispositions concernant l'aménagement du territoire
 1. Généralités
 1.1 Tâches et organisation de l'aménagement du territoire
 Art. 53
-
 1. Portée, buts
+
 1 L'aménagement doit permettre d'organiser le territoire en fonction du développement souhaité du
 
 canton. Il doit en outre favoriser la coopération dans l'accomplissement des tâches ayant des incidences
@@ -1427,6 +1423,7 @@ Art. 56
 1 Les organes chargés de l'aménagement informent la population sur les objectifs que visent les plans
 
 d'aménagement et sur le déroulement de la procédure, conformément à la présente loi.
+
 2 Ils échangent des informations relatives à tous leurs travaux importants en matière d'aménagement et
 
 fournissent sur demande en vue de la collaboration toutes les indications nécessaires concernant leurs
@@ -1645,8 +1642,8 @@ Art. 62a [Introduit le 22. 3. 1994]
 1 Dans la zone réservée, rien ne doit être entrepris qui puisse porter atteinte au but de l'aménagement. La
 
 décision portant création de ladite zone a force obligatoire dès sa publication. L'octroi d'un permis de
-
 construire est soumis à l'approbation de l'autorité ayant décidé la création de la zone réservée.
+
 2 La commune ou la conférence régionale qui publie des plans ou des prescriptions nouveaux ou modifiés
 
 rend sans tarder sa décision y relative et demande l'approbation du service compétent de la Direction de la
@@ -1727,8 +1724,8 @@ Art. 64a [Teneur du 8. 9. 1999]
 1 Sur la base des inventaires définis à l'article 10d, les communes peuvent désigner, dans leurs plans et
 
 prescriptions, les monuments historiques, les objets archéologiques et les autres objets relevant de la
-
 protection particulière des paysages.
+
 2 Dans la mesure où les monuments historiques et les objets relevant de la protection particulière des
 
 paysages (à l'exception des objets archéologiques) sont déterminés dans les plans et prescriptions
@@ -1807,8 +1804,8 @@ déclarés zone à bâtir avant le 31 décembre 1987 au plus tard; à défaut, i
 
 2.2 Etudes de base et plans directeurs
 Art. 68
-
 Définition et portée
+
 1 Toutes les données essentielles pour décrire la situation réelle et l'organisation future du territoire
 
 communal doivent être réunies dans une étude de base élaborée en vue de l'aménagement local. L'article
@@ -3886,7 +3883,7 @@ ROB 08–131 (art. 96); L sur les routes (LR); en vigueur dès le 1. 1. 2009
 ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 28.1.2009 L
-ROB 09–64; en vigueur dès le 1. 9. 2009
+ROB 09–64; en vigueur dès le 1. 9. 2009 et le 1. 9. 2012 (art. 35a, al. 2)
 Dispositions transitoires
 1. Les organisations privées qui avaient qualité pour faire opposition selon l'ancien droit, peuvent
 formuler des griefs pendant cinq ans après l'entrée en vigueur de la présente modification dans

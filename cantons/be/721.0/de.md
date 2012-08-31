@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/108040/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/108051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -880,7 +880,9 @@ b
 
 rein ideelle Zwecke verfolgen.
 
-2 Die privaten Organisationen können Rügen zur Wahrung ihres statutarischen Zweckes geltend machen.
+2 Allfällige wirtschaftliche Tätigkeiten müssen der Erreichung des ideellen Zwecks dienen. [Fassung vom
+
+28. 1. 2009]
 3 Zuständig zur Einspracheerhebung ist das oberste Exekutivorgan der privaten Organisation. [Fassung
 
 vom 28. 1. 2009]
@@ -889,6 +891,7 @@ vom 28. 1. 2009]
 örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen ermächtigen. [Fassung vom 28. 1. 2009]
 Art. 35b [Eingefügt am 28. 1. 2009]
 5.3 Kollektiveinsprachen und vervielfältigte oder weitgehend identische Einsprachen
+
 1 In Kollektiveinsprachen und vervielfältigten oder weitgehend identischen Einsprachen ist anzugeben,
 
 wer befugt ist, die Einsprechergruppe rechtsverbindlich zu vertreten.
@@ -958,7 +961,6 @@ Art. 38
 
 die Baubewilligungsbehörde weiter und weist auf offenkundige materielle Mängel hin. [Fassung vom 22. 3.
 1994]
-
 2 Im Bauentscheid wird geurteilt über das Baugesuch und die zugehörigen Ausnahmegesuche sowie die
 
 Kostenpflicht. Der Bauentscheid setzt sich mit den unerledigten Einsprachen auseinander. [Fassung vom
@@ -1044,6 +1046,7 @@ und die zuständige Gemeindebehörde.
 3 Die Baubeschwerden werden von der Bau-, Verkehrs- und Energiedirektion ohne Verzug beurteilt. Sie
 
 prüft das Bauvorhaben frei und kann den angefochtenen Entscheid nach Anhörung der Parteien von
+
 Amtes wegen abändern, wenn er erhebliche Mängel aufweist. [Fassung vom 22. 3. 1994]
 4 Verfügungen und Entscheide können nach Artikel 35d und 39 Absatz 3 veröffentlicht werden. [Fassung
 
@@ -1113,11 +1116,11 @@ wenn der Gesuchsteller die Bewilligung durch Irreführung erwirkt hat.
 3 Die Widerrufsverfügung ist sofort vollstreckbar. Sie kann wie ein Bauentscheid angefochten werden.
 
 Art. 44
+
 12. Genehmigung für Gegenstände von untergeordneter Bedeutung [Fassung vom 28. 1. 2009]
 1 Die Baubewilligungsbehörde kann mit der Baubewilligung verfügen, dass die Unterlagen über
 
 untergeordnete Gegenstände des Bauvorhabens wie beispielsweise Einzelheiten der Gebäudeinstallation
-
 oder die Haustechnik erst vor Baubeginn zur Genehmigung vorgelegt werden müssen. [Fassung vom 28. 1.
 2009]
 2 Dieses Genehmigungsverfahren ist nicht zulässig, wenn die Unterlagen zur Beurteilung und zum
@@ -1260,6 +1263,7 @@ bisherigen Absätzen 2 und 3]
 Art. 51 [Fassung vom 28. 1. 2009]
 2. Verjährung
 Widerhandlungen gemäss Artikel 50 verjähren nach sieben Jahren.
+
 Art. 52
 3. Verschiedene Bestimmungen
 1 Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder
@@ -1344,6 +1348,7 @@ der Privaten dürfen durch Massnahmen der Raumplanung nur soweit eingeschränkt 
 Gemeinwohl erfordert.
 Art. 55
 3. Planungsstufen; Zuständigkeit
+
 1 Die Ortsplanung befasst sich mit der räumlichen Ordnung des Gemeindegebiets. Sie ist Aufgabe der
 
 Gemeinden.
@@ -1417,11 +1422,11 @@ oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Proto
 5 Die Gemeinden und die Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] können
 
 ein weitergehendes Mitwirkungsverfahren durchführen. Insbesondere können die Gemeindebehörden die
+
 Quartierbevölkerung zur Lösung von Fragen der Quartierplanung heranziehen. [Entspricht dem bisherigen
 Absatz 4]
 
 Art. 59
-
 2. Vorprüfung
 1 Die Entwürfe für Richt- und Nutzungspläne (Art. 57) sind der zuständigen Stelle der Justiz-, Gemeinde-
 
@@ -1485,6 +1490,7 @@ bleibt vorbehalten. [Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2
 Genehmigungsverfahren mehr als drei Monate, so ist die Gemeinde oder die Planungsregion bzw.
 Regionalkonferenz unter Angabe der Gründe zu benachrichtigen. [Die Absätze 3 bis 5 entsprechen den
 bisherigen Absätzen 2 bis 4]
+
 5 Für die Behandlung mutwilliger Einsprachen wird eine Gebühr erhoben. [Die Absätze 3 bis 5 entsprechen
 
 den bisherigen Absätzen 2 bis 4]
@@ -1563,6 +1569,7 @@ Absatz 2 Buchstabe c oder Wasserbaupläne erlassen. [Fassung vom 24. 3. 2010]
 komplexen sonstigen Planungen auf höchstens fünf Jahre verlängert werden, wenn nachgewiesen wird,
 dass die neuen Pläne und Vorschriften innert der ursprünglichen Frist nicht aufgelegt werden konnten.
 [Fassung vom 22. 3. 1994]
+
 5 Für die Verlängerung ist zuständig
 
 a
@@ -1724,11 +1731,11 @@ Art. 67
 1 Die Justiz-, Gemeinde- und Kirchendirektion kann ländliche Gemeinden mit geringer baulicher
 
 Entwicklung von den Aufgaben der Ortsplanung entbinden.
+
 2 In diesen Gemeinden gilt das kantonale Normalbaureglement [BSG 723.13] (Art. 70). Aufgrund des
 
 bisherigen Rechts provisorisch festgelegte Baugebiete sind bis zum 31. Dezember 1987 als Bauzone
 auszuscheiden; andernfalls gelten sie als Landwirtschaftszone.
-
 3 ... [Aufgehoben am 25. 11. 2004]
 
 2.2 Grundlagen und Richtpläne
@@ -1920,11 +1927,11 @@ gemischte Zonen einteilen.
 
 Ferienhauszonen, Zonen für öffentliche Nutzungen und Zonen für Sport- und Freizeitanlagen.
 Art. 73
+
 4.2 Besondere Fälle
 1 Die Gemeinden können Wohnzonen bezeichnen, in denen im Interesse eines genügenden
 
 Wohnungsangebotes für die ansässige Bevölkerung ein Mindestanteil an Erstwohnungen, oder eine
-
 gleichwertige Regelung, vorgeschrieben ist. Sie erlassen die näheren Bestimmungen.
 2 Teile der Bauzone, deren Überbauung der Landschaft oder Siedlung besonders angepasst werden soll
 
@@ -2000,11 +2007,11 @@ etappenweise geordnet zu erfolgen.
 
 und Unterhalt der Erschliessungsanlagen nicht belastet werden.
 Art. 77
+
 6. Zonen für öffentliche Nutzungen (Freiflächen)
 1 Die Gemeinden bezeichnen die für Bauten und Anlagen im öffentlichen Interesse verwendeten oder
 
 noch benötigten Grundstücke oder Grundstückteile als Zonen für öffentliche Nutzungen (Freiflächen).
-
 Diese sind insbesondere auszuscheiden für
 a
 
@@ -2077,11 +2084,11 @@ Abs. 3 RPG
 
 über eine innere Aufstockung hinausgehen, auf regionaler Ebene ein Richtplan oder ein
 Landschaftsentwicklungskonzept vorzulegen.
+
 2 Für die Beurteilung der Baugesuche ist auf Gemeindeebene eine kommunale Nutzungsplanung
 
 (Schutzzonenplan, Zonenplan oder Überbauungsordnung) erforderlich. Wenn die kommunale Planung die
 Kriterien gemäss Artikel 80b erfüllt, kann auf die regionale Planung verzichtet werden.
-
 Art. 80b [Eingefügt am 4. 4. 2001]
 9.3 Kriterien für die Gebietsausscheidung
 1 Bei der Ausscheidung von Gebieten für Bauten und Anlagen gemäss Artikel 80a sind der
@@ -2157,11 +2164,11 @@ Wohnnutzung nach Artikel 24d Absatz 1 des Raumplanungsgesetzes [SR 700] zugelass
 Sie bedarf der Zustimmung der zuständigen Behörde der Erziehungsdirektion. [Fassung vom 4. 4. 2001]
 Art. 84
 12. Zuständigkeit und Verfahren ausserhalb der Bauzone [Fassung vom 25. 11. 2004]
+
 1 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion entscheidet über die
 
 Zonenkonformität bei Bauvorhaben ausserhalb der Bauzone und über Ausnahmegesuche nach den
 Artikeln 24 bis 24d und 37a des Raumplanungsgesetzes [SR 700]. Sie holt Amts- und Fachberichte von
-
 den betroffenen kantonalen Amtsstellen ein. [Fassung vom 25. 11. 2004]
 2 und 3 ... [Aufgehoben am 25. 11. 2004]
 4 Die Ausnahmeentscheide können zusammen mit dem Bauentscheid mit Baubeschwerde bei der Bau-,
@@ -2309,11 +2316,11 @@ jene des Einführungsgesetzes [BSG 211.1] zum schweizerischen Zivilgesetzbuch [S
 
 öffentlichen Verkehrsraum zu verschieben oder zu erweitern, so kann dies innerhalb der beidseitigen
 Baulinien ohne Änderung der Überbauungsordnung geschehen. Die Interessen der Anstösser sind
+
 möglichst zu berücksichtigen.
 4 Baulinien, die zugleich auch den Waldabstand bestimmen (Waldabstandslinien), dürfen nur mit
 
 Zustimmung der kantonalen Volkswirtschaftsdirektion in einem geringeren als dem gesetzlichen
-
 Waldabstand festgelegt oder mit vorspringenden Bauteilen (Abs. 2) überschritten werden.
 Art. 91
 3.2 Besondere Baulinien
@@ -2382,7 +2389,6 @@ Grundeigentümern der Zone oder nach ihrer Anhörung von Amtes wegen eingeleitet
 2 Der Gemeinderat hat innert 18 Monaten wenigstens für das Gebiet der bauwilligen Grundeigentümer die
 
 Überbauungsordnung zur Vorprüfung (Art. 59) einzureichen und innert zwei Monaten nach Vorprüfung
-
 öffentlich aufzulegen.
 3 Er beschliesst in der Regel innert drei Monaten nach Ablauf der Einsprachefrist über die
 
@@ -2447,7 +2453,6 @@ kommenden Planungsregionen sind vorgängig anzuhören. [Eingefügt am 25. 11. 20
 [Eingefügt am 25. 11. 2004]
 
 Art. 97a [Eingefügt am 17. 6. 2007]
-
 2. Regionalkonferenz
 1 Wo eine Regionalkonferenz nach den Bestimmungen des Gemeindegesetzes besteht, tritt diese für die
 
@@ -2519,11 +2524,11 @@ regionalen Verkehrskonferenzen und Planungsregionen für die Erarbeitung des RGS
 Abstimmung und allfälligen Überarbeitung durch den Regierungsrat (Abs. 4) beschliessen die betroffenen
 Planungsregionen die Massnahmen des RGSK nach Anhörung der betroffenen regionalen
 Verkehrskonferenzen als regionalen Teilrichtplan und reichen diesen zur Genehmigung gemäss Artikel 61
+
 wieder ein. [Fassung vom 24. 3. 2010]
 6 Der Regierungsrat erlässt das RGSK, wenn es nicht innert Frist erarbeitet wird oder nicht den Vorgaben
 
 gemäss Absatz 3 entspricht.
-
 Art. 98b [Eingefügt am 17. 6. 2007]
 5. Regionale Überbauungsordnung
 1 Die Regionalkonferenz kann zur Wahrung regionaler Interessen regionale Überbauungsordnungen
@@ -2592,6 +2597,7 @@ Verwendung der zweckgebundenen Mineralölsteuer (MinVG [SR 725.116.2]).
 2 Der Regierungsrat schliesst die entsprechenden Vereinbarungen über die Mitfinanzierung mit dem Bund
 
 ab.
+
 3 Vor dem Abschluss von solchen Vereinbarungen hört der Regierungsrat die Gemeinden und die
 
 weiteren Träger der regionalen Agglomerationsprogramme gemäss Artikel 98a an. [Fassung vom 17. 6.
@@ -2672,13 +2678,13 @@ Gemeinde- und Kirchendirektion. [Fassung vom 25. 11. 2004]
 
 die Nachbarkantone wird er erst mit der Genehmigung durch den Bundesrat verbindlich (Art. 11 Abs. 2
 RPG [SR 700]).
+
 5 Nach einer Gesamtüberarbeitung wird der Richtplan dem Grossen Rat zur Kenntnisnahme unterbreitet.
 
 [Eingefügt am 25. 11. 2004]
 
 Art. 105
 ... [Aufgehoben am 25. 11. 2004]
-
 III. Massnahmen und Finanzierung
 1. Erschliessung der Bauzone
 Art. 106
@@ -2759,7 +2765,6 @@ Gegen Verfügungen über die Ersatzvornahme kann Beschwerde [Fassung vom 29. 10.
 zuständigen Fachdirektion erhoben werden. Deren Beschwerdeentscheide können beim
 Verwaltungsgericht angefochten werden. [Entspricht dem bisherigen Absatz 3]
 Art. 108a [Eingefügt am 22. 3. 1994]
-
 4. Erschliessungsanspruch
 1 Liegt eine Überbauungsordnung vor oder ist keine nötig, so gilt:
 
@@ -2844,7 +2849,6 @@ spätestens aber ein Jahr nach der amtlichen Abnahme der fertig gestellten Anlag
 
 Art. 111
 6. Erschliessungsabgaben der Grundeigentümer [Fassung vom 22. 3. 1994]
-
 1 Erschliessungsabgaben der Grundeigentümer sind
 
 a
@@ -2916,6 +2920,7 @@ Beitragsplan festgelegt und den Grundeigentümern unter Ansetzung einer Einsprac
 eröffnet. Der Gemeinderat entscheidet über die Einsprachen. Seine Entscheide unterliegen der
 Beschwerde [Fassung vom 29. 10. 2008] an den Regierungsstatthalter. Dessen Entscheide können mit
 Beschwerde beim Verwaltungsgericht angefochten werden.
+
 2 Die Kosten einer aussergewöhnlichen Erschliessung (Art. 112 Abs. 3) werden den pflichtigen
 
 Grundeigentümern durch Kostenverfügung des Gemeinderates auferlegt. Für Einsprache und Beschwerde
@@ -2924,7 +2929,6 @@ gilt Absatz 1 hievor.
 
 rechtskräftiger Erledigung der Einsprache oder Beschwerde. Rechtskräftige Beitragsverfügungen sind
 einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und
-
 Konkursgesetzes [SR 281.1] gleichgestellt.
 Art. 115
 7.3 Verwirkung; Sicherung [Fassung vom 22. 3. 1994]
@@ -2989,12 +2993,12 @@ Vereinbarung den Eigentümern oder Dritten obliegt.
 
 werden dadurch öffentliche Interessen erheblich beeinträchtigt, so kann die Justiz-, Gemeinde- und
 Kirchendirektion nach fruchtloser Mahnung der Pflichtigen auf deren Kosten die Ersatzvornahme
+
 anordnen. Bei Rad-, Fuss- und Wanderwegen ist die Bau-, Verkehrs- und Energiedirektion zuständig.
 [Fassung vom 4. 6. 2008]
 
 3. Baulandumlegung, Grenzregulierung, Ablösung von Dienstbarkeiten
 Art. 119
-
 1. Baulandumlegung
 1.1 Grundsätze
 1 Die Baulandumlegung kann durchgeführt werden, wenn es die Nutzungspläne (Art. 57 Abs. 2) erfordern
@@ -3062,6 +3066,7 @@ Verwaltungsrechtspflege [BSG 155.21] angefochten werden. [Fassung vom 17. 9. 199
 
 die Neuzuteilung und allfällige Ausgleichsentschädigungen sowie bezüglich des Kostenverteilers über die
 Umlegungskosten. Der von der Umlegungsgenossenschaft bestellte Umlegungsausschuss prüft die
+
 Einsprachen, versucht eine Verständigung herbeizuführen, und entscheidet über unerledigte Einsprachen.
 Gegen seinen Einspracheentscheid kann Beschwerde [Fassung vom 29. 10. 2008] bei der örtlich
 zuständigen Enteignungsschätzungskommission geführt werden. Der Beschwerdeentscheid der
@@ -3132,10 +3137,10 @@ Entschädigung zu leisten. Im Streitfall entscheidet der Enteignungsrichter.
 4 Die Ablösung oder Verlegung wird mit der Bezahlung der Entschädigung von Gesetzes wegen
 
 rechtswirksam. Die Rechtsänderung ist im Grundbuch nachzutragen.
+
 4. Enteignung und Eigentumsbeschränkungen
 Art. 127
 1. Verhältnis zu den Enteignungsgesetzen
-
 1 Soweit dieses Gesetz nicht ergänzende oder abweichende Vorschriften aufstellt, gilt für die formelle und
 
 die materielle Enteignung das kantonale Enteignungsgesetz [BSG 711.0].
@@ -3213,12 +3218,12 @@ Art. 131
 1 Die Festlegung einer Erschliessungsanlage in einem Überbauungsplan begründet in der Regel keinen
 
 Anspruch aus materieller Enteignung.
+
 2 Nach Ablauf von zehn Jahren seit der Planauflage kann der Grundeigentümer, der durch die
 
 Weiterdauer des Plans nachweisbar geschädigt wäre, vom zuständigen Gemeinwesen verlangen, dass es
 entweder die ausgeschiedene Grundfläche zur Durchführung des Plans erwirbt beziehungsweise für den
 Erwerb durch den Enteigner sorgt oder dass es sie durch Aufhebung oder Änderung des Plans freigibt.
-
 Art. 132
 3.3 Rückforderung
 1 Wird eine Eigentumsbeschränkung nachträglich aufgehoben oder entfällt ihre die Entschädigungspflicht
@@ -3293,10 +3298,10 @@ ausserdem in den Fällen gemäss Artikel 135 des Obligationenrechts [SR 220].
 
 Art. 135
 6. Besondere Entschädigung für Projektierungskosten
+
 ... [Aufgehoben am 22. 3. 1994]
 Art. 136
 7. Beschränkungen von untergeordneter Bedeutung
-
 7.1 Grundsätze
 1 Als Eigentumsbeschränkungen von untergeordneter Bedeutung sind namentlich die nachgenannten
 
@@ -3459,7 +3464,6 @@ e
 2 Die Dekrete können den Erlass von Ausführungsbestimmungen dem Regierungsrat übertragen.
 
 Art. 144
-
 2. Verordnungen
 1 Soweit nicht Dekrete des Grossen Rates vorbehalten sind, erlässt der Regierungsrat die zum Vollzug
 
@@ -3551,6 +3555,7 @@ Art. 146
 1 Die Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung
 
 vom 17. 6. 2007] sind, soweit nötig, bei nächster Gelegenheit den Bestimmungen des
+
 Raumplanungsgesetzes [SR 700] und dieses Gesetzes anzupassen.
 2 Ihre redaktionelle Anpassung kann in einem vereinfachten Verfahren beschlossen werden. Dafür gilt:
 
@@ -3621,8 +3626,8 @@ Art. 150
 1 Wo die Überbauung den Erlass eines Überbauungsplanes nach dem Baugesetz vom 7. Juni 1970
 
 voraussetzt, legt die Gemeinde innert drei Jahren nach Inkrafttreten dieser Bestimmung eine
-Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für
 
+Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für
 Ferienhauszonen nach Artikel 25 des Baugesetzes vom 7. Juni 1970. [Fassung vom 18. 6. 1997]
 2 Nach unbenütztem Ablauf dieser Frist können die Grundeigentümer verlangen,
 
@@ -3745,7 +3750,7 @@ Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
 28.1.2009 V
-BAG 09–64, in Kraft am 1. 9. 2009
+BAG 09–64, in Kraft am 1. 9. 2009 bzw. 1. 9. 2012 (Art 35a Abatz 2)
 Übergangsbestimmungen
 1. Private Organisationen, die nach bisherigem Recht zur Einsprache befugt waren, können
 während fünf Jahren nach Inkrafttreten dieser Änderung Rügen erheben in Rechtsbereichen, die
