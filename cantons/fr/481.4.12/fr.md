@@ -3,472 +3,369 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/22057/fr"
+version: "2012-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.12/versions/6365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
-format: "pdf"
+format: "lexwork"
 ---
 
 481.4.12
-Ordonnance
-du 5 avril 2005
 
-concernant les examens au Conservatoire
+Ordonnance concernant les examens au Conservatoire
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 2 octobre 1991 sur les institutions culturelles de l’Etat (LICE) ;
-Vu les articles 18 et 37 de l’ordonnance du 7 septembre 2004 concernant le
-Conservatoire ;
-Sur la proposition de la Direction de l’instruction publique, de la culture et
-du sport,
-
-Arrête :
-CHAPITRE PREMIER
-Dispositions générales
-Art. 1
-
-Objet
-
-La présente ordonnance fixe les dispositions applicables aux examens de
-passage et à l’octroi de certificats au sein du Conservatoire.
-Art. 2
-
-Dispositions techniques
-
-La Direction de l’instruction publique, de la culture et du sport (ci-après : la
-DICS) peut édicter des dispositions techniques complémentaires, en
-particulier sur le programme des examens.
-Art. 3
+du 05.04.2005 (version entrée en vigueur le 01.09.2012)
 
-Dispositions concernant l’examinateur ou l’examinatrice
-et les jurys
-a) Récusation de l’examinateur ou de l’examinatrice
-1 Lorsque l’examinateur ou l’examinatrice est parent ou parente ou allié-e
-de la personne candidate en ligne directe à tous les degrés et jusqu’au
-quatrième degré inclusivement en ligne collatérale ou qu’il ou elle est son
-tuteur ou sa tutrice ou son curateur ou sa curatrice, il ou elle doit se récuser.
-2 Lorsque des motifs sérieux rendent douteuse l’impartialité de
-l’examinateur ou de l’examinatrice, celui-ci ou celle-ci peut se récuser.
+Le Conseil d'Etat du canton de Fribourg
 
-1
-
-Conservatoire, examens – O
-
-481.4.12
-
-3 Si un examinateur ou une examinatrice se récuse ou ne peut fonctionner,
-
-le directeur ou la directrice du Conservatoire désigne un remplaçant ou une
-remplaçante.
-4 La personne candidate qui entend demander la récusation doit formuler sa
-requête dès qu’elle a connaissance du nom de l’examinateur ou de
-l’examinatrice.
-Art. 4
-
-b) Récusation d’un membre du jury
+Vu la loi du 2 octobre 1991 sur les institutions culturelles de l'Etat (LICE);
 
-1 Lorsqu’un membre du jury est parent ou allié d’une personne candidate en
+Vu les articles 18 et 37 de l'ordonnance du 7 septembre 2004 concernant le Conservatoire;
 
-ligne directe ou jusqu’au quatrième degré inclusivement en ligne collatérale
-ou qu’il est son tuteur ou son curateur, il doit se récuser.
-2 Lorsque des motifs sérieux rendent douteuse l’impartialité d’un membre
-du jury, celui-ci peut se récuser.
-3 Si un membre du jury se récuse ou ne peut fonctionner, le président ou la
-présidente du jury désigne un remplaçant ou une remplaçante.
-4 La personne candidate qui entend demander la récusation doit formuler sa
-requête dès qu’elle a connaissance de la composition du jury.
-Art. 5
+Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
-c) Discrétion
+Arrête:
 
-L’examinateur ou l’examinatrice et les membres du jury sont tenus de
-garder le secret sur tout ce qui touche aux examens, en particulier sur les
-questions des épreuves, les délibérations et les résultats non proclamés.
-Art. 6
+# 1 Dispositions générales
 
-Fraude
-
-1 La personne candidate qui a recours à des moyens frauduleux est exclue
-
-de la session par le président ou la présidente du jury.
-2 Cette exclusion est considérée comme un échec.
-
-Art. 7
-Dates des examens
-Les dates des examens sont affichées au Conservatoire ou communiquées
-directement aux personnes candidates.
-Art. 8
-Inscription
-La personne candidate aux examens s’inscrit au secrétariat du
-Conservatoire dans le délai prescrit.
-
-2
-
-Conservatoire, examens – O
-
-481.4.12
-
-CHAPITRE II
-Examens de passage
-Art. 9
-Définition
-Les examens de passage au sein du Conservatoire permettent l’accès du
-degré inférieur au degré moyen, du degré moyen au degré secondaire, du
-degré secondaire au degré classe de certificat amateur.
-Art. 10
-Conditions d’admission
-1 L’examen de passage d’un degré d’enseignement à un autre doit être subi
-dès que l’élève a accompli six semestres dans un degré d’enseignement.
-2 Les élèves qui ne se présentent pas à l’examen de passage dès
-l’accomplissement de leur sixième semestre dans le degré qu’ils
-fréquentent ne peuvent, sauf circonstances particulières, demeurer inscrits
-au Conservatoire.
-Art. 11
-
-Examinateur ou examinatrice
-
-1 Le directeur ou la directrice ou un doyen ou une doyenne examine les
-
-aptitudes des personnes candidates.
-2 Le directeur ou la directrice peut charger un expert ou une experte de son
-
-choix d’examiner à sa place les personnes candidates.
-Art. 12
-
-Déroulement de l’examen
-
-1 Les examens ont lieu à huis clos, en présence du ou de la professeur-e de
-
-la personne candidate.
-2 L’examen porte sur le programme d’études fixé pour chaque degré et dure
+###### Art. 1 Objet
 
-quinze minutes pour l’accès au degré moyen, vingt minutes pour l’accès au
-degré secondaire et vingt-cinq minutes pour l’accès au degré classe de
-certificat amateur.
-Art. 13
+<sup>1</sup> La présente ordonnance fixe les dispositions applicables aux examens de passage et à l'octroi de certificats au sein du Conservatoire.
 
-Résultat
-a) Décision
-1 L’examinateur ou l’examinatrice décide, après avoir pris l’avis du ou de
-la professeur-e de la personne candidate, de la réussite ou de l’échec de
-l’examen de passage. Sa décision se fonde sur les qualités techniques et
-artistiques de l’exécution.
-2 La décision motivée est communiquée sur-le-champ et oralement à la
-personne candidate. En cas de décision négative, elle est confirmée par
-écrit, avec une brève motivation, dans un délai de dix jours dès sa
-communication orale.
-3
+###### Art. 2 Dispositions techniques
 
-Conservatoire, examens – O
+<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport (ci-après: la DICS) peut édicter des dispositions techniques complémentaires, en particulier sur le programme des examens.
 
-Art. 14
+###### Art. 3 Dispositions concernant l'examinateur ou l'examinatrice et les jurys – Récusation de l'examinateur ou de l'examinatrice
 
-481.4.12
+<sup>1</sup> Lorsque l'examinateur ou l'examinatrice est parent ou parente ou allié-e de la personne candidate en ligne directe à tous les degrés et jusqu'au quatrième degré inclusivement en ligne collatérale ou qu'il ou elle est son tuteur ou sa tutrice ou son curateur ou sa curatrice, il ou elle doit se récuser.
 
-b) Réussite
+<sup>2</sup> Lorsque des motifs sérieux rendent douteuse l'impartialité de l'examinateur ou de l'examinatrice, celui-ci ou celle-ci peut se récuser.
 
-La personne candidate qui a réussi l’examen de passage est admise au degré
-immédiatement supérieur et reçoit une attestation de la direction.
-Art. 15
+<sup>3</sup> Si un examinateur ou une examinatrice se récuse ou ne peut fonctionner, le directeur ou la directrice du Conservatoire désigne un remplaçant ou une remplaçante.
 
-c) Echec
+<sup>4</sup> La personne candidate qui entend demander la récusation doit formuler sa requête dès qu'elle a connaissance du nom de l'examinateur ou de l'examinatrice.
 
-1
+###### Art. 4 Dispositions concernant l'examinateur ou l'examinatrice et les jurys – Récusation d'un membre du jury
 
-La personne candidate qui a échoué à l’examen de passage peut être
-admise à un second examen au plus tard l’année suivante.
-2 Un nouvel échec est définitif.
-CHAPITRE III
-Examens concernant l'octroi de certificats
-SECTION 1
-…
-1. Dispositions générales
-Art. 16
+<sup>1</sup> Lorsqu'un membre du jury est parent ou allié d'une personne candidate en ligne directe ou jusqu'au quatrième degré inclusivement en ligne collatérale ou qu'il est son tuteur ou son curateur, il doit se récuser.
 
-Certificats
-a) Types
-Les certificats délivrés par le Conservatoire sont :
-a) le certificat amateur, qui couronne des études poursuivies à titre
-d’amateur ;
-b) le certificat préprofessionnel, qui couronne des études préparant aux
-examens d’admission aux hautes écoles supérieures. 1)
-1) Date d’entrée en vigueur de l’article 16 let. b : 1er septembre 2010.
+<sup>2</sup> Lorsque des motifs sérieux rendent douteuse l'impartialité d'un membre du jury, celui-ci peut se récuser.
 
-Art. 17
+<sup>3</sup> Si un membre du jury se récuse ou ne peut fonctionner, le président ou la présidente du jury désigne un remplaçant ou une remplaçante.
 
-b) Octroi
+<sup>4</sup> La personne candidate qui entend demander la récusation doit formuler sa requête dès qu'elle a connaissance de la composition du jury.
 
-L’octroi d’un certificat exige la réussite des examens prescrits.
-Art. 18
-Conditions d’admission aux examens
-Pour être admise aux examens de certificats, la personne candidate doit :
-a) suivre depuis deux semestres au moins, de façon régulière,
-l’enseignement de la musique ou de la danse au Conservatoire dans les
-classes du degré certificat amateur ;
-b) suivre depuis deux semestres au moins, de façon régulière,
-l’enseignement de l’art dramatique au Conservatoire dans les classes du
-degré certificat préprofessionnel ; 1)
+###### Art. 5 Dispositions concernant l'examinateur ou l'examinatrice et les jurys – Discrétion
 
-4
+<sup>1</sup> L'examinateur ou l'examinatrice et les membres du jury sont tenus de garder le secret sur tout ce qui touche aux examens, en particulier sur les questions des épreuves, les délibérations et les résultats non proclamés.
 
-Conservatoire, examens – O
+###### Art. 6 Fraude
 
-481.4.12
+<sup>1</sup> La personne candidate qui a recours à des moyens frauduleux est exclue de la session par le président ou la présidente du jury.
 
-c) avoir achevé les classes de degré certificat de la formation musicale,
-sous réserve de l’article 25 ;
-d) avoir fréquenté, pour le certificat préprofessionnel, une classe de
-solfège durant deux ans, sauf dérogation expresse de la direction ; 1)
-e) avoir déposé une inscription aux examens quatre mois au moins avant
-la date de l’examen.
-1) Date d’entrée en vigueur de l’article 18 let. b et d : 1er septembre 2010.
+<sup>2</sup> Cette exclusion est considérée comme un échec.
 
-2. Organisation
-Art. 19
+###### Art. 7 Dates des examens
 
-Composition du jury des examens
+<sup>1</sup> Les dates des examens sont affichées au Conservatoire ou communiquées directement aux personnes candidates.
 
-1 Le jury des examens est composé de trois membres au moins, soit le
+###### Art. 8 Inscription
 
-directeur ou la directrice et deux experts ou expertes.
-2 Le directeur ou la directrice préside le jury. Il ou elle est responsable de la
+<sup>1</sup> La personne candidate aux examens s'inscrit au secrétariat du Conservatoire dans le délai prescrit.
 
-constitution du jury et de l’organisation des examens.
-3…
-4 Le ou la professeur-e de la personne candidate peut assister aux examens.
+# 2 Examens de passage
 
-Art. 20
+###### Art. 9 Définition
 
-Publicité des examens
+<sup>1</sup> Les examens de passage au sein du Conservatoire permettent l'accès du degré inférieur au degré moyen, du degré moyen au degré secondaire, du degré secondaire au degré certificat amateur.
 
-Les examens ont lieu à huis clos.
-3. Examen final
-Art. 21
+###### Art. 10 Conditions d'admission
 
-Notion
+<sup>1</sup> L'examen de passage d'un degré d'enseignement à un autre doit être subi dès que l'élève a accompli, dans un degré d'enseignement:
 
-1
+- a) six semestres, pour les études en musique et danse;
+- b) deux semestres, pour les études en art dramatique.
 
-L’examen final consiste en une audition (exécution instrumentale ou
-vocale) devant le jury.
-2 La durée de l’audition est de trente à quarante-cinq minutes.
-Art. 22
+<sup>2</sup> Les élèves qui, au terme du nombre de semestres fixé à l'alinéa précédent, ne se présentent pas à l'examen de passage dans le degré qu'ils fréquentent ne peuvent, sauf circonstances particulières, demeurer inscrits.
 
-Objet de l’examen
+###### Art. 11 Examinateur ou examinatrice
 
-1 L’audition porte sur des œuvres de toutes les époques et de tous les styles,
+<sup>1</sup> Le directeur ou la directrice ou un doyen ou une doyenne examine les aptitudes des personnes candidates.
 
-dans la mesure où un tel répertoire existe.
-2 Les œuvres choisies par la personne candidate et son ou sa professeur-e
+<sup>2</sup> Le directeur ou la directrice peut charger un expert ou une experte de son choix d'examiner à sa place les personnes candidates.
 
-sont proposées à la direction environ quatre mois avant l’audition. La
-direction peut exiger de la personne candidate qu’elle modifie son
-programme.
-3 Le programme doit présenter un degré de difficulté équivalant à celui des
-œuvres étudiées dans les classes du degré certificat.
+###### Art. 12 Déroulement de l'examen
 
-5
+<sup>1</sup> Les examens ont lieu à huis clos, en présence du ou de la professeur-e de la personne candidate.
 
-Conservatoire, examens – O
+<sup>2</sup> L'examen porte sur le programme d'études fixé pour chaque degré et dure quinze minutes pour l'accès au degré moyen, vingt minutes pour l'accès au degré secondaire et vingt-cinq minutes pour l'accès au degré certificat amateur.
 
-481.4.12
+###### Art. 13 Résultat – Décision
 
-4
+<sup>1</sup> L'examinateur ou l'examinatrice décide, après avoir pris l'avis du ou de la professeur-e de la personne candidate, de la réussite ou de l'échec de l'examen de passage. Sa décision se fonde sur les qualités techniques et artistiques de l'exécution.
 
-Le degré de difficulté des examens pour l’obtention du certificat
-préprofessionnel doit être plus élevé que celui des examens pour
-l’obtention du certificat amateur. 1)
-5 … 1)
-1) Date d’entrée en vigueur de l’article 22 al. 4 et 5 : 1er septembre 2010.
+<sup>2</sup> La décision motivée est communiquée sur-le-champ et oralement à la personne candidate. En cas de décision négative, elle est confirmée par écrit, avec une brève motivation, dans un délai de dix jours dès sa communication orale.
 
-Art. 23
+###### Art. 14 Résultat – Réussite
 
-Résultat
-a) Décision
-Le jury décide de la réussite ou de l’échec de l’examen final. Sa décision se
-fonde essentiellement sur les qualités techniques et artistiques de
-l’exécution.
-Art. 24
+<sup>1</sup> La personne candidate qui a réussi l'examen de passage est admise au degré immédiatement supérieur et reçoit une attestation de la direction.
 
-b) Echec
+###### Art. 15 Résultat – Echec
 
-La personne candidate qui a échoué à l’examen final peut être admise à un
-second examen final à la session suivante. Un nouvel échec est définitif.
-4. Examens des disciplines théoriques
-Art. 25
-Délais
-1 La personne candidate peut se présenter aux examens des disciplines
-théoriques au cours de sa formation dans la classe de certificat
-préprofessionnelle, mais au plus tard au terme de celle-ci. 1)
-2 La personne candidate peut se présenter aux examens des disciplines
-théoriques au terme de sa formation dans la classe de certificat amateur,
-voire au cours de cette formation, mais au plus tard dans les trois ans qui
-suivent l’examen final, faute de quoi ce dernier doit être subi de nouveau.
-3 La direction peut accorder des dérogations pour des raisons justifiées.
-1) Date d’entrée en vigueur de l’article 25 al.1: 1er septembre 2010.
+<sup>1</sup> La personne candidate qui a échoué à l'examen de passage peut être admise à un second examen au plus tard l'année suivante.
 
-Art. 26
-
-Objet des examens
-a) Généralités
-1 Les examens théoriques portent sur le solfège, la dictée et les
-connaissances théoriques.
-2 Les sujets et les questions des examens sont choisis par un membre du
-jury et approuvés par le jury. L'article 22 al. 4 est applicable par analogie.
-Art. 27
-b) Solfège
-L’épreuve de solfège consiste en une lecture chantée. L’épreuve est orale,
-d’une durée de cinq minutes environ.
-
-6
-
-Conservatoire, examens – O
-
-Art. 28
-
-481.4.12
-
-c) Dictée musicale
-
-La dictée porte sur une mélodie (intervalles et rythmes). L’épreuve est
-écrite, d’une durée de trente minutes environ.
-Art. 29
-
-d) Théorie
-
-Les connaissances théoriques font l’objet d’un examen écrit, d’une durée de
-trente minutes environ.
-Art. 30
-
-Notation
-
-Les prestations sont notées de 6 à 1, la note 4 correspondant à la note
-minimale de réussite. Les notes sont exprimées en entiers ou en demis.
-Art. 31
-
-Résultats
-a) Décision
-Le jury décide de la réussite ou de l’échec aux examens théoriques. Sa
-décision se fonde essentiellement sur les connaissances et les aptitudes de
-la personne candidate.
-Art. 32
-b) Echec
-La personne candidate qui a échoué aux examens théoriques peut être
-admise à un second examen. Un nouvel échec est définitif.
-5. Octroi du certificat
-Art. 33
-
-Conditions d’octroi et mentions
-a) Principe
-Le certificat est décerné aux personnes candidates qui ont subi avec succès
-l’examen final et les examens théoriques.
-Art. 34
-
-b) Certificat amateur
+<sup>2</sup> Un nouvel échec est définitif.
 
-Le certificat amateur est délivré par la direction. Il porte la mention « Avec
-distinction » ou « Avec succès », suivant la qualité des prestations fournies
-lors des examens.
-Art. 35
-
-c) Certificat préprofessionnel 1)
-
-Le certificat préprofessionnel 1) est délivré par la direction. Il porte une des
-mentions suivantes :
-a) Excellent
-b) Très bien
-c) Bien
-
-7
-
-Conservatoire, examens – O
-
-481.4.12
-
-d) Assez bien
-e) Satisfaisant.
-1) Date d’entrée en vigueur de l’article 35: 1er septembre 2010.
-
-SECTION 2
-Diplômes de la HEM
-Art. 36 à 51
-…
-CHAPITRE IV
-Voies de droit et dispositions finales
-Art. 52
-
-Voies de droit en matière d’examen de passage
-a) Réclamation
-L’échec à un examen de passage peut faire l’objet d’une réclamation écrite
-et motivée à l’examinateur ou à l’examinatrice, dans les dix jours dès la
-communication écrite du résultat.
-Art. 53
-
-b) Recours
-aa) à la DICS
-1 La nouvelle décision de l’examinateur ou de l’examinatrice peut faire
-l’objet d’un recours à la DICS, dans les trente jours dès sa communication.
-2…
-Art. 54 bb) au Tribunal cantonal
-La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
-cantonal. Les dispositions du code de procédure et de juridiction
-administrative sont applicables.
-Art. 55
-
-Voies de droit en matière d’autres examens
-a) Réclamation
-L’échec à un examen et l’exclusion de la session peuvent faire l’objet d’une
-réclamation écrite et motivée au jury, dans les dix jours dès la
-communication des résultats.
-Art. 56
-
-b) Recours
-aa) à la DICS
-1 La nouvelle décision du jury peut faire l’objet d’un recours à la DICS,
-dans les trente jours dès sa communication.
-8
-
-Conservatoire, examens – O
-
-481.4.12
-
-2 La DICS se prononce sur la décision du jury sous l’angle du respect des
-
-règles d’organisation ou de procédure et de l’interdiction de l’arbitraire.
-Art. 57
-
-bb) au Tribunal cantonal
-
-La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
-cantonal. Les dispositions du code de procédure et de juridiction
-administrative sont applicables.
-Art. 57a
-
-Dispositions transitoires
-
-Les élèves inscrits en classe professionnelle et qui n’ont pas pu poursuivre
-leur cursus auprès de la HEM-CdL site de Fribourg poursuivent leurs
-études selon les dispositions y relatives de l'ordonnance du 5 avril 2005
-concernant les examens au Conservatoire dans sa version en vigueur au 31
-août 2009, jusqu’à l’obtention du titre final de leur classe.
-Art. 58
-
-Abrogation
-
-Le règlement du 23 décembre 1991 concernant les examens pour les divers
-degrés d’enseignement de la musique au Conservatoire (RSF 481.4.12) est
-abrogé.
-Art. 59
-
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er mai 2005.
-2
-
-Elle est applicable, dès son entrée en vigueur, à toutes les personnes
-candidates aux examens. La direction du Conservatoire peut, au besoin,
-accorder des dérogations aux personnes candidates pour lesquelles les
-modalités d’obtention d’un diplôme ont déjà été définies avant l’entrée en
-vigueur de cette ordonnance.
-
-9
+# 3 Examens concernant l'octroi de certificats
+
+## 3.1 …
+
+### 3.1.1 Dispositions générales
+
+###### Art. 16 Certificats – Types
+
+<sup>1</sup> Les certificats délivrés par le Conservatoire sont:
+
+- a) le certificat amateur, qui couronne des études poursuivies à titre d'amateur;
+- b) le certificat préprofessionnel, qui couronne des études préparant aux examens d'admission aux hautes écoles supérieures.
+
+###### Art. 17 Certificats – Octroi
+
+<sup>1</sup> L'octroi d'un certificat exige la réussite des examens prescrits.
+
+###### Art. 18 Conditions d'admission aux examens
+
+<sup>1</sup> Pour être admise aux examens de certificats, la personne candidate doit:
+
+- a) suivre depuis deux semestres au moins, de façon régulière, l'enseignement de la musique ou de la danse au Conservatoire dans les classes du degré certificat amateur;
+- b) suivre depuis deux semestres au moins, de façon régulière, l'enseignement de l'art dramatique au Conservatoire dans les classes du degré certificat préprofessionnel;
+- b<sup>bis</sup>) suivre depuis six semestres au moins, de façon régulière, l'enseignement de la direction chorale au Conservatoire dans les classes du degré certificat amateur;
+- c) avoir achevé les classes de formation musicale (culture musicale), sous réserve de l'article 25;
+- d) avoir fréquenté, pour le certificat préprofessionnel, une classe de solfège durant deux ans, sauf dérogation expresse de la direction;
+- e) avoir déposé une inscription aux examens quatre mois au moins avant la date de l'examen.
+
+### 3.1.2 Organisation
+
+###### Art. 19 Composition du jury des examens
+
+<sup>1</sup> Le jury des examens est composé de trois membres au moins, soit le directeur ou la directrice et deux experts ou expertes.
+
+<sup>2</sup> Le directeur ou la directrice préside le jury. Il ou elle est responsable de la constitution du jury et de l'organisation des examens.
+
+<sup>3</sup> …
+
+<sup>4</sup> Le ou la professeur-e de la personne candidate peut assister aux examens.
+
+###### Art. 20 Publicité des examens
+
+<sup>1</sup> Les examens ont lieu à huis clos.
+
+### 3.1.3 Examen final
+
+###### Art. 21 Notion
+
+<sup>1</sup> L'examen final consiste en une audition devant le jury.
+
+<sup>2</sup> La durée de l'audition est de trente à quarante-cinq minutes.
+
+###### Art. 22 Objet de l'examen
+
+<sup>1</sup> L'audition porte sur des œuvres de toutes les époques et de tous les styles, dans la mesure où un tel répertoire existe.
+
+<sup>2</sup> Les œuvres choisies par la personne candidate et son ou sa professeur-e sont proposées à la direction environ quatre mois avant l'audition. La direction peut exiger de la personne candidate qu'elle modifie son programme.
+
+<sup>3</sup> Le programme doit présenter un degré de difficulté équivalant à celui des œuvres étudiées dans les classes du degré certificat.
+
+<sup>4</sup> Le degré de difficulté des examens pour l'obtention du certificat préprofessionnel doit être plus élevé que celui des examens pour l'obtention du certificat amateur.
+
+<sup>5</sup> …
+
+###### Art. 23 Résultat – Décision
+
+<sup>1</sup> Le jury décide de la réussite ou de l'échec de l'examen final. Sa décision se fonde essentiellement sur les qualités techniques et artistiques de l'exécution.
+
+###### Art. 24 Résultat – Echec
+
+<sup>1</sup> La personne candidate qui a échoué à l'examen final peut être admise à un second examen final à la session suivante. Un nouvel échec est définitif.
+
+### 3.1.4 Examens des disciplines théoriques
+
+###### Art. 25 Délais
+
+<sup>1</sup> La personne candidate peut se présenter aux examens des disciplines théoriques au cours de sa formation dans le degré de certificat préprofessionnel , mais au plus tard au terme de celle-ci.
+
+<sup>2</sup> La personne candidate peut se présenter aux examens des disciplines théoriques au terme de sa formation dans le degré de certificat amateur, voire au cours de cette formation, mais au plus tard dans les trois ans qui suivent l'examen final, faute de quoi ce dernier doit être subi de nouveau.
+
+<sup>3</sup> La direction peut accorder des dérogations pour des raisons justifiées.
+
+###### Art. 26 …
+
+###### Art. 27 …
+
+###### Art. 28 …
+
+###### Art. 29 …
+
+###### Art. 30 Notation
+
+<sup>1</sup> Les prestations sont notées de 6 à 1, la note 4 correspondant à la note minimale de réussite. Les notes sont exprimées en entiers ou en demis.
+
+###### Art. 31 Résultats – Décision
+
+<sup>1</sup> Le jury décide de la réussite ou de l'échec aux examens théoriques. Sa décision se fonde essentiellement sur les connaissances et les aptitudes de la personne candidate.
+
+###### Art. 32 Résultats – Echec
+
+<sup>1</sup> La personne candidate qui a échoué aux examens théoriques peut être admise à un second examen. Un nouvel échec est définitif.
+
+### 3.1.5 Octroi du certificat
+
+###### Art. 33 Conditions d'octroi et mentions – Principe
+
+<sup>1</sup> Le certificat est décerné aux personnes candidates qui ont subi avec succès l'examen final et les examens théoriques.
+
+###### Art. 34 Conditions d'octroi et mentions – Certificat amateur
+
+<sup>1</sup> Le certificat amateur est délivré par la direction. Il porte la mention «Avec distinction» ou «Avec succès», suivant la qualité des prestations fournies lors des examens.
+
+###### Art. 35 Conditions d'octroi et mentions – Certificat préprofessionnel
+
+<sup>1</sup> Le certificat préprofessionnel est délivré par la direction. Il porte une des mentions suivantes:
+
+- a) Excellent
+- b) Très bien
+- c) Bien
+- d) Assez bien
+- e) Satisfaisant.
+
+## 3.2 ...
+
+###### Art. 36–51 ...
+
+# 4 Voies de droit et dispositions finales
+
+###### Art. 52 Voies de droit en matière d'examen de passage – Réclamation
+
+<sup>1</sup> L'échec à un examen de passage peut faire l'objet d'une réclamation écrite et motivée à l'examinateur ou à l'examinatrice, dans les dix jours dès la communication écrite du résultat.
+
+###### Art. 53 Voies de droit en matière d'examen de passage – Recours à la DICS
+
+<sup>1</sup> La nouvelle décision de l'examinateur ou de l'examinatrice peut faire l'objet d'un recours à la DICS, dans les trente jours dès sa communication.
+
+<sup>2</sup> …
+
+###### Art. 54 Voies de droit en matière d'examen de passage – Recours au Tribunal cantonal
+
+<sup>1</sup> La décision de la DICS peut faire l'objet d'un recours auprès du Tribunal cantonal. Les dispositions du code de procédure et de juridiction administrative sont applicables.
+
+###### Art. 55 Voies de droit en matière d'autres examens – Réclamation
+
+<sup>1</sup> L'échec à un examen et l'exclusion de la session peuvent faire l'objet d'une réclamation écrite et motivée au jury, dans les dix jours dès la communication des résultats.
+
+###### Art. 56 Voies de droit en matière d'autres examens – Recours à la DICS
+
+<sup>1</sup> La nouvelle décision du jury peut faire l'objet d'un recours à la DICS, dans les trente jours dès sa communication.
+
+<sup>2</sup> La DICS se prononce sur la décision du jury sous l'angle du respect des règles d'organisation ou de procédure et de l'interdiction de l'arbitraire.
+
+###### Art. 57 Voies de droit en matière d'autres examens – Recours au Tribunal cantonal
+
+<sup>1</sup> La décision de la DICS peut faire l'objet d'un recours auprès du Tribunal cantonal. Les dispositions du code de procédure et de juridiction administrative sont applicables.
+
+###### Art. 57a Dispositions transitoires
+
+<sup>1</sup> Les élèves inscrits en classe professionnelle et qui n'ont pas pu poursuivre leur cursus auprès de la HEM-CdL site de Fribourg poursuivent leurs études selon les dispositions y relatives de l'ordonnance du 5 avril 2005 concernant les examens au Conservatoire dans sa version en vigueur au 31 août 2009, jusqu'à l'obtention du titre final de leur classe.
+
+###### Art. 58 Abrogation
+
+<sup>1</sup> Le règlement du 23 décembre 1991 concernant les examens pour les divers degrés d'enseignement de la musique au Conservatoire (RSF 481.4.12) est abrogé.
+
+###### Art. 59 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2005.
+
+<sup>2</sup> Elle est applicable, dès son entrée en vigueur, à toutes les personnes candidates aux examens. La direction du Conservatoire peut, au besoin, accorder des dérogations aux personnes candidates pour lesquelles les modalités d'obtention d'un diplôme ont déjà été définies avant l'entrée en vigueur de cette ordonnance.
+
+2005_038
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 05.04.2005 | Acte | acte de base | 01.05.2005 | 2005_038 |
+| 19.09.2006 | Art. 1 | modifié | 01.09.2006 | 2006_094 |
+| 08.01.2008 | Art. 54 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 57 | modifié | 01.01.2008 | 2008_001 |
+| 03.11.2008 | Art. 53 | modifié | 01.01.2009 | 2008_123 |
+| 03.11.2008 | Art. 56 | modifié | 01.01.2009 | 2008_123 |
+| 18.08.2009 | Art. 1 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 8 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Section 2 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 9 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 12 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Section 3 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Section 3.1 | abrogé | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 16 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 16 | modifié | 01.09.2010 | 2009_087 |
+| 18.08.2009 | Art. 18 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 18 | modifié | 01.09.2010 | 2009_087 |
+| 18.08.2009 | Art. 19 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 20 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 22 | modifié | 01.09.2010 | 2009_087 |
+| 18.08.2009 | Art. 25 | modifié | 01.09.2010 | 2009_087 |
+| 18.08.2009 | Art. 26 | modifié | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 35 | modifié | 01.01.2010 | 2009_087 |
+| 18.08.2009 | Section 3.2 | abrogé | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 36–51 | abrogé | 01.09.2009 | 2009_087 |
+| 18.08.2009 | Art. 57a | introduit | 01.09.2009 | 2009_087 |
+| 21.08.2012 | Art. 9 | modifié | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 10 | modifié | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 12 | modifié | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 18 | modifié | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 21 | modifié | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 25 | modifié | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 26 | abrogé | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 27 | abrogé | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 28 | abrogé | 01.09.2012 | 2012_064 |
+| 21.08.2012 | Art. 29 | abrogé | 01.09.2012 | 2012_064 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 05.04.2005 | 01.05.2005 | 2005_038 |
+| Art. 1 | modifié | 19.09.2006 | 01.09.2006 | 2006_094 |
+| Art. 1 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 8 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Section 2 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 9 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 9 | modifié | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 10 | modifié | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 12 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 12 | modifié | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Section 3 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Section 3.1 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 16 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 16 | modifié | 18.08.2009 | 01.09.2010 | 2009_087 |
+| Art. 18 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 18 | modifié | 18.08.2009 | 01.09.2010 | 2009_087 |
+| Art. 18 | modifié | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 19 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 20 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 21 | modifié | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 22 | modifié | 18.08.2009 | 01.09.2010 | 2009_087 |
+| Art. 25 | modifié | 18.08.2009 | 01.09.2010 | 2009_087 |
+| Art. 25 | modifié | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 26 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 26 | abrogé | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 27 | abrogé | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 28 | abrogé | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 29 | abrogé | 21.08.2012 | 01.09.2012 | 2012_064 |
+| Art. 35 | modifié | 18.08.2009 | 01.01.2010 | 2009_087 |
+| Section 3.2 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 36–51 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 53 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 54 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 56 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 57 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 57a | introduit | 18.08.2009 | 01.09.2009 | 2009_087 |
