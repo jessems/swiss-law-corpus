@@ -3,11 +3,13 @@ jurisdiction: "ZG"
 number: "811.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/110066/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/110082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20611"
 format: "pdf"
 ---
+
+Kanton Zug
 
 811.11
 
@@ -15,7 +17,7 @@ Verordnung
 zum Einführungsgesetz zum Bundesgesetz über den
 Umweltschutz
 (V EG USG)
-Vom 5. Mai 1998 (Stand 1. Oktober 2009)
+Vom 5. Mai 1998 (Stand 1. September 2012)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 4 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 19981) sowie § 47 Bst. d Kantonsverfassung vom
@@ -40,7 +42,7 @@ GS 26, 63
 1
 
 811.11
-2. Prüfung der Umweltverträglichkeit1)
+2. Prüfung der Umweltverträglichkeit1) *
 § 2
 Massgebliches Verfahren2)
 1
@@ -83,8 +85,7 @@ nicht zulässig ist.
 
 2
 
-Art. 9 USG; Anhang zur Verordnung über die Umweltverträglichkeit vom 19. Okt. 1988
-(SR 814.011; UVPV); § 7 EG USG.
+Art. 9 USG streichen. Art. 10a, 10b, 10c, 10d USG; Anhang zur Verordnung über die Umweltverträglichkeit vom 19. Okt. 1988 (SR 814.011; UVPV); § 7 EG USG
 Für Sondernutzungspläne gilt Art. 5 Abs. 3 UVPV.
 Art. 10 USG; Verordnung über den Schutz vor Störfällen vom 27. Febr, 1991 (SR 814.012;
 StFV); § 8 EG USG
@@ -113,8 +114,8 @@ und erteilt Verhaltensanweisungen. Bei grösseren Ereignissen bleibt die Katastr
 Die Meldung von Störfällen an die Alarmzentrale des Bundes bei der
 Schweizerischen Meteorologischen Anstalt (ARMA) 4) ist in jedem Fall Aufgabe der Einsatzzentrale der Polizei. *
 4
-Der Inhaber eines Betriebes oder Verkehrsweges hat der Baudirektion
-über den Störfall innert dreier Monate einen Bericht5) einzureichen.
+Der Inhaber eines Betriebes oder Verkehrsweges hat der Baudirektion über
+den Störfall innert dreier Monate einen Bericht5) einzureichen.
 § 5
 Information des Bundesamtes
 1
@@ -154,105 +155,152 @@ Art und Menge sind, für welche die Vorschriften zur Luftreinhaltung
 keine Emissionsbegrenzungen mit Masszahlen enthalten, insbesondere
 wenn sie zu Beanstandungen im unmittelbaren Einwirkungsbereich
 der Emissionen führen;
-b) Feuerungsanlagen mit einer Feuerungswärmeleistung bis 1 MW, die
+b) * Feuerungsanlagen mit einer Feuerungswärmeleistung bis 1 MW, die
 mit Heizöl «Extra-leicht» oder Gas betrieben werden (Öl- und Gasfeuerungskontrolle). Davon ausgenommen ist die erste Messung der
-Emissionen3) bei mit Heizöl «Extra-leicht» oder mit Gas betriebenen
-Anlagen mit einer Feuerungswärmeleistung von über 350 kW. Diese
-Anlagen werden dem Amt für Umweltschutz von den Gemeinden zur
-Abnahmemessung gemeldet;
+Emissionen bei mit Heizöl «Extra-leicht» oder mit Gas betriebenen
+Anlagen mit einer Feuerungswärmeleistung von über 350 kW;
 c) Anlagen mit einer Feuerungswärmeleistung bis zu 70 kW, die mit
 Holz, Kohle usw. betrieben werden.
 2
-Die Gemeinden stellen im Rahmen dieser Kontrollen und bei der Bauabnahme sicher, dass nur typengeprüfte Heizkessel und Brenner in Betrieb genommen werden4).
+Die Gemeinden stellen im Rahmen dieser Kontrollen und bei der Bauabnahme sicher, dass nur typengeprüfte Heizkessel und Brenner in Betrieb genommen werden3). Sie melden dem Amt für Umweltschutz: *
+a) * Industrie- und Gewerbeanlagen, soweit deren Emissionen von einer
+Art und Menge sind, für welche die Vorschriften zur Luftreinhaltung
+Emissionsbegrenzungen mit Masszahlen enthalten;
+b) * Feuerungsanlagen mit einer Feuerungswärmeleistung von über
+350 kW, die mit Heizöl «Extra-leicht» oder Gas betrieben werden;
+c) * Feuerungsanlagen mit einer Feuerungswärmeleistung von über 40 kW,
+die mit Restholz betrieben werden;
+d) * Feuerungsanlagen mit einer Feuerungswärmeleistung von über 70 kW,
+die mit Holz, Kohle usw. betrieben werden.
 3
 Der Vollzug bei den übrigen Anlagen fällt in die Zuständigkeit des Amtes
-für Umweltschutz5).
+für Umweltschutz4).
+
+1)
+2)
+3)
+4)
+
+4
+
+Luftreinhalteverordnung vom 16. Dez. 1985 (SR 814.318.142, LRV); § 9 ff. EG USG.
+Art. 3, 6, 7 und 13 LRV
+Art. 20 LRV
+§§ 2 und 9 EG USG
+
+811.11
 § 7
 Emissionserklärung
 1
 Ist für die Inbetriebnahme oder wesentliche Änderung einer stationären
 Anlage, die Luftverunreinigungen verursacht, kein Baubewilligungs- oder
 Plangenehmigungsverfahren erforderlich, ist die Emissionserklärung vor Inbetriebnahme der zuständigen Behörde einzureichen.
+2
+Wer eine Umgehungsleitung1) verwendet, hat beim Einreichen der Emissionserklärung oder vor dem Einbau der Umgehungsleitung die zuständige
+Behörde um Zustimmung zu ersuchen. Sie bestimmt die notwendigen Massnahmen2).
+§ 7a *
+Flüchtige organische Verbindungen
+1
+Das Amt für Umweltschutz unterstützt die Eidgenössische Zollverwaltung
+beim Vollzug der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV). Es überprüft insbesondere die VOC Bilanzen3).
+§ 7b *
+Vollzug der Partikelfilterpflicht
+1
+Vollzug und Kontrolle der Partikelfilterpflicht der Geräte, Maschinen und
+Fahrzeuge im stationären Einsatz ab Baujahr 2012 werden durch das Amt
+für Umweltschutz koordiniert und in Zusammenarbeit mit dem Strassenverkehrsamt durchgeführt.
+§ 7c *
+Interventionskonzept bei übermässiger Luftbelastung (Smog)
+1
+Die Auslösewerte für PM10 betragen4):
+a) für die Informationsstufe: Tagesmittelwert über 150 % vom Immissionsgrenzwert (>75 μg/m³);
+b) für die Interventionsstufe 1: Tagesmittelwert über 200 % vom Immissionsgrenzwert (>100 μg/m³);
+c) für die Interventionsstufe 2: Tagesmittelwert über 300 % vom Immissionsgrenzwert (>150 μg/m³).
 
 1)
 2)
 3)
 4)
-5)
 
-4
+Art. 16 LRV
+Art. 16 Abs. 2 LRV
+Art. 4 Abs. 1bis und Art. 10 VOCV
+§ 12 Abs. 2 Bst. c EG USG
 
-Luftreinhalteverordnung vom 16. Dez. 1985 (SR 814.318.142, LRV); § 9 ff. EG USG.
-Art. 3, 6, 7 und 13 LRV
-Art. 13 Abs. 2 LRV
-Art. 20 LRV
-§§ 2 und 9 EG USG
+5
 
 811.11
-2
-
-Wer eine Umgehungsleitung1) verwendet, hat beim Einreichen der Emissionserklärung oder vor dem Einbau der Umgehungsleitung die zuständige
-Behörde um Zustimmung zu ersuchen. Sie bestimmt die notwendigen Massnahmen2).
-
-5. Lärmschutz3)
+5. Lärmschutz1)
 § 8
 Aufgaben des Amtes für Umweltschutz
 1
 Das Amt für Umweltschutz
 a) kann bei der Erschliessung Ausnahmen für kleine Teile von Bauzonen
-gestatten, wenn die Planungswerte auch durch eine Änderung der Nutzungsart oder durch planerische, gestalterische oder bauliche Massnahmen nicht eingehalten werden können4);
-b) erteilt die Zustimmung für Bauvorhaben in lärmbelasteten Gebieten5),
-c) reicht dem Bundesamt den Lärmkataster ein6).
+gestatten, wenn die Planungswerte auch durch eine Änderung der Nutzungsart oder durch planerische, gestalterische oder bauliche Massnahmen nicht eingehalten werden können2);
+b) erteilt die Zustimmung für Bauvorhaben in lärmbelasteten Gebieten3),
+c) * sorgt für die Überprüfung und Berichtigung des Lärmkatasters und
+reicht diesen auf Aufforderung dem Bundesamt ein4).
 
 6. Schutz vor Schalleinwirkungen und Laserstrahlen bei
-Veranstaltungen7)
+Veranstaltungen5)
 § 9
-Aufgaben des Amtes für Umweltschutz und der Gemeinden
+Meldepflicht bei Veranstaltungen *
 1
 Bei Veranstaltungen obliegt der Vollzug der Verordnung über den Schutz
-vor Schalleinwirkungen und Laserstrahlen dem Amt für Umweltschutz. Es
-gewährt Erleichterungen in der Regel nur in Absprache mit den betroffenen
-Gemeinden8).
+vor Schalleinwirkungen und Laserstrahlen dem Amt für Umweltschutz. *
 2
-Die Gemeinden koordinieren die Bewilligungsverfahren bei Veranstaltungen9).
+Die Gemeinden koordinieren die Meldepflicht mit ihren ordentlichen Bewilligungsverfahren für Veranstaltungen. *
 
+7. Umweltgefährdende Organismen *
+§ 10 *
+Überwachung in Betrieben und in der Umwelt
+1
+Das Amt für Umweltschutz:
+a) überwacht die Einhaltung der Sorgfaltspflicht, die Pflicht zum Umgang in geschlossenen Systemen sowie die Sicherheitsmassnahmen 6)
+und den Markt7), sofern keine andere Behörde zuständig ist;
+b) führt die notwendigen Stichprobenkontrollen durch8);
 1)
 2)
 3)
 4)
 5)
+
 6)
 7)
-
 8)
-9)
 
-Art. 16 LRV
-Art. 16 Abs. 2 LRV
+6
+
 Lärmschutzverordnung vom 15. Dez. 1986 (SR 814.41; LSV); § 13 f. EG USG.
 Art. 30 LSV
 Art. 31 Abs. 2 LSV
-Art. 37 Abs. 3 LSV
-Verordnung über den Schutz vor Schalleinwirkungen und Laserstrahlen bei Veranstaltungen vom 24. Jan. 1996 (SR 814.49; Schall- und Laserverordnung)
-Art. 4 Schall- und Laserverordnung
-§§ 14bis und 21 Verwaltungsrechtspflegegesetz (VRG)
-
-5
+Art. 37 Abs. 3 und 4 LSV
+Verordnung über den Schutz vor Schalleinwirkungen und Laserstrahlen bei Veranstaltungen
+vom 24. Jan. 1996 (SR 814.49; Schall- und Laserverordnung)
+Art. 23 Abs. 1 ESV; Art. 49 Abs. 1 FrSV
+Art. 48 FrSV
+Art. 23 Abs. 2 ESV
 
 811.11
-7. Umweltgefährdende Stoffe
-§ 10 *
+c)
 
-…
+stellt der Baudirektion Anträge für zusätzliche Massnahmen, falls die
+Kontrollen Anlass zu Beanstandungen geben1);
+d) teilt dem Bundesamt für Umwelt BAFU die erforderlichen Daten zum
+Aufbau des Monitoringsystems mit2).
+2
+Treten Organismen auf, die Mensch, Tier oder Umwelt schädigen oder die
+biologische Vielfalt oder deren nachhaltige Nutzung beeinträchtigen können, koordiniert das Amt für Umweltschutz den Informationsaustausch und
+die zu treffenden notwendigen Massnahmen.
 
-8. Getränkeverpackungen1)
+8. Getränkeverpackungen3)
 § 11 *
 Aufgabe des Amtes für Verbraucherschutz
 1
 Das Amt für Verbraucherschutz überwacht den Vollzug der Verordnung
 über Getränkeverpackungen.
 
-9. Abfälle2)
+9. Abfälle4)
 § 12
 Abfälle aus Industrie-, Gewerbe- oder Dienstleistungsbetrieben
 1
@@ -261,48 +309,49 @@ von Industrie-, Gewerbe- oder Dienstleistungsbetrieben verlangen, dass sie
 a) abklären, ob für ihre Abfälle Möglichkeiten zur Verwertung bestehen,
 und
 b) die entsprechende Gemeinde oder das Amt für Umweltschutz über die
-Ergebnisse der Abklärungen orientieren3); handelt es sich um Sonderabfälle, ist das Amt für Umweltschutz zu informieren.
+Ergebnisse der Abklärungen orientieren5); handelt es sich um Sonderabfälle, ist das Amt für Umweltschutz zu informieren.
 2
 Das Amt für Umweltschutz kann diese Pflichten auch den Inhabern von
 Abfallanlagen auferlegen, die zahlreiche kleine Mengen gleicher Abfälle
-annehmen4).
-§ 13
-Sonderabfälle
-1
-Wer Abfälle abgibt, hat zu prüfen, ob sich darunter Sonderabfälle befinden5).
-2
-Das Amt für Umweltschutz
-a) erteilt die Bewilligung für die Annahme von Sonderabfällen6);
+annehmen6).
 
 1)
 2)
-
 3)
 4)
-5)
 
+5)
 6)
 
-6
-
+Art. 23 Abs. 4 ESV; Art. 49 Abs. 2 FrSV
+Art. 51 Abs. 4 FrSV
 Verordnung über Getränkeverpackungen vom 22. Aug. 1990 (SR 814.017; VGV).
 Art. 30 ff. USG; Technische Verordnung über Abfälle vom 10. Dez. 1990 (SR 814.015;
 TVA); § 16 ff. EG USG.
 Art. 12 Abs. 1 TVA
 Art. 12 Abs. 2 TVA
-Art. 8 TVA; Art. 3 Verordnung über den Verkehr mit Sonderabfällen vom 12. Nov. 1986
-(SR 814.014;VVS).
-Art. 17 VVS
+
+7
 
 811.11
-b)
-
-sorgt für die Behandlung, Verwertung oder Beseitigung von Sonderabfällen, deren Inhaber unbekannt oder zahlungsunfähig sind.
+§ 13
+Sonderabfälle
+1
+Wer Abfälle abgibt, hat zu prüfen, ob es sich dabei um Sonderabfälle oder
+andere kontrollpflichtige Abfälle handelt1). *
+2
+Das Amt für Umweltschutz
+a) * erteilt Bewilligungen für die Entgegennahme von Sonderabfällen und
+anderen kontrollpflichtigen Abfällen2);
+b) * erteilt den Abgeberbetrieben und den Entsorgungsunternehmen die
+Betriebsnummern3);
+c) * sorgt dafür, dass die Entsorgungsunternehmen ihre Meldepflicht erfüllen4);
+d) * sorgt für die Entsorgung von Sonderabfällen und anderen kontrollpflichtigen Abfällen, deren Inhaber unbekannt oder zahlungsunfähig
+sind, und trägt die entsprechenden Kosten, sofern keine andere Behörde zuständig ist5).
 3
-Das Amt für Umweltschutz nimmt die Meldungen über die Annahme von
-Sonderabfällen entgegen und ist über die beabsichtigte Ausfuhr von Sonderabfällen aus der Schweiz zu informieren1).
+Das Amt für Umweltschutz ist Ansprechstelle des Bundesamtes für Umwelt BAFU beim grenzüberschreitenden Verkehr mit Abfällen6). *
 § 14
-Bauabfälle2)
+Bauabfälle7)
 1
 Die Baubewilligungsbehörde überwacht die auf der Baustelle vorzunehmende Abfalltrennung in:
 a) unverschmutztes Aushub- und Abraummaterial;
@@ -315,59 +364,6 @@ Sie kann eine weitergehende Trennung verlangen, wenn dadurch Teile der
 Abfälle verwertet werden können.
 3
 Ist die Trennung auf der Baustelle nicht möglich, sind Bauschutt und Bausperrgut – soweit technisch möglich und wirtschaftlich tragbar – auf bewilligten Sortieranlagen oder -plätzen zu trennen.
-§ 15
-
-Bewilligungen für die Errichtung und den Betrieb von
-Abfallanlagen generell
-1
-Die Baubewilligung für die Errichtung von Abfallanlagen, ausgenommen
-für Deponien, erteilt die zuständige Baubewilligungsbehörde3).
-2
-Die Bewilligungsbehörde hat der Baudirektion das Gesuch zur Stellungnahme zu unterbreiten.
-§ 16
-Regelmässige Meldungen über Abfallanlagen an die Behörden
-1
-Der Inhaber eines Zwischenlagers für Abfälle hat dem Amt für Umweltschutz jeweils bis zum 15. Januar ein Verzeichnis der Gewichte von zwischengelagerten Abfällen zu unterbreiten4). Daraus müssen die Abfallart, die
-Herkunft, der künftige Bestimmungsort sowie die vorgesehene Behandlungsmethode hervorgehen.
-1)
-2)
-3)
-4)
-
-Art. 9 VVS
-Art. 9 TVA; § 19 EG USG
-Art. 19 TVA
-Art. 37 Abs. 2 TVA
-
-7
-
-811.11
-2
-
-Der Inhaber einer Kompostierungsanlage, in der jährlich mehr als 100 t
-kompostierbare Abfälle behandelt werden, hat dem Amt für Umweltschutz
-jeweils bis zum 15. Januar das Gewicht der im Vorjahr angenommenen Abfälle mitzuteilen1). Im Weiteren hat er das Amt für Umweltschutz umgehend
-zu benachrichtigen, falls der Kompost übermässig Schwermetalle enthält 2).
-§ 17
-Kontrolle von Abfallanlagen
-1
-Das Amt für Umweltschutz kontrolliert den Betrieb aller Abfallanlagen 3)
-im Kanton4). Bei Mängeln koordiniert die Baudirektion die von den zuständigen Behörden zu treffenden Massnahmen.
-
-10. Deponien und andere durch Abfälle belastete Standorte5)
-§ 18
-
-Bewilligungen für die Errichtung und den Betrieb von
-Deponien
-1
-Die Baudirektion erteilt die Errichtungs- und Betriebsbewilligung für Deponien6).
-§ 19
-Spezialfinanzierung
-1
-Der Zins der Spezialfinanzierung entspricht dem Zinssatz der Zuger
-Kantonalbank für 1. Althypotheken anfangs des jeweiligen Kalenderjahres7).
-2
-Reichen die Mittel der Spezialfinanzierung nicht aus, beschliesst der Regierungsrat einen Vorschuss. Er legt gleichzeitig den Zins und die Rückerstattung im Einzelnen fest8).
 
 1)
 2)
@@ -376,142 +372,700 @@ Reichen die Mittel der Spezialfinanzierung nicht aus, beschliesst der Regierungs
 5)
 6)
 7)
-8)
 
 8
 
-Art. 44 Abs. 1 lit. b TVA
-Anhang 4.5 StoV
-Art. 3 Abs. 4 TVA
-vgl. Art. 42 und 45 TVA
-§ 23 ff. EG USG
-Art. 21, 25 und 27 TVA
-§ 30 Abs. 1 EG USG
-§ 31 Abs. 2 EG USG
+Art. 4 Abs. 1 VeVA
+Art. 10 Abs. 1 VeVA
+Art. 40 Abs. 1 VeVA
+Art. 40 Abs. 2 VeVA
+Art. 32 Abs. 2 USG, § 18 Abs. 3 EG USG
+Art. 19 Abs. 3, Art. 23 Abs. 2, Art. 25 Abs. 2 VeVA
+Art. 9 TVA; § 19 EG USG
 
 811.11
+§ 15
+
+Bewilligungen für die Errichtung und den Betrieb von
+Abfallanlagen generell
+1
+Die Baubewilligung für die Errichtung von Abfallanlagen, ausgenommen
+für Deponien, erteilt die zuständige Baubewilligungsbehörde8).
+2
+Die Bewilligungsbehörde hat dem Amt für Umweltschutz das Gesuch zur
+Stellungnahme zu unterbreiten. *
+§ 15a *
+Betriebsbewilligung für Abfallanlagen
+1
+Folgende Abfallanlagen benötigen eine Betriebsbewilligung:
+a) Anlagen mit einer Kapazität für die Behandlung oder Zwischenlagerung von mehr als 100 Tonnen Abfälle pro Jahr;
+b) Anlagen, die Sonderabfälle oder andere kontrollpflichtige Abfälle entgegennehmen.
+2
+Keine Betriebsbewilligung benötigen Anlagen, in denen ausschliesslich
+betriebseigene Abfälle zwischengelagert oder behandelt werden.
+3
+Das Amt für Umweltschutz erteilt die Bewilligung für Abfallanlagen und
+erstellt das Abfallverzeichnis.
+§ 15b *
+Betriebsbewilligungsgesuch
+1
+Gesuche um Erteilung oder Verlängerung einer Betriebsbewilligung sind
+mindestens drei Monate vor der geplanten Inbetriebnahme der Anlage bzw.
+dem Ablauf der geltenden Betriebsbewilligung beim Amt für Umweltschutz
+einzureichen. Das Gesuch muss mindestens enthalten:
+a) Angaben über Abfälle, die entgegengenommen werden sollen, sowie
+über deren Behandlung;
+b) Angaben zur Eingangs- und Betriebskontrolle;
+c) Betriebsreglement oder Pflichtenheft für das Personal;
+d) Angaben zum Stand der Technik der Anlage sowie zur Ausbildung des
+Personals zur Gewährleistung der umweltgerechten Entsorgung der
+Abfälle.
+§ 16
+Regelmässige Meldungen über Abfallanlagen an die Behörden
+1
+Die Inhaberin oder der Inhaber einer bewilligungspflichtigen Abfallanlage
+hat dem Amt für Umweltschutz jeweils bis Ende Januar die verarbeiteten
+Abfälle des Vorjahres nach dessen Vorgaben zu melden. *
+2
+…*
+8)
+
+Art. 19 TVA
+
+9
+
+811.11
+§ 17
+Kontrolle der Abfallanlagen *
+1
+Das Amt für Umweltschutz kontrolliert den Betrieb der Abfallanlagen. Bei
+Mängeln ordnet es die erforderlichen Massnahmen an. Ist die umweltgerechte Behandlung der Abfälle nicht mehr gewährleistet, kann es die
+Betriebsbewilligung entziehen. *
+
+10. Deponien und durch Abfälle belastete Standorte1) *
+§ 18
+
+Bewilligungen für die Errichtung und den Betrieb von
+Deponien
+1
+Die Baudirektion erteilt die Errichtungsbewilligung für Deponien. *
+2
+Das Amt für Umweltschutz erteilt die Betriebsbewilligung für Deponien
+und führt das Deponieverzeichnis. *
+§ 19
+Spezialfinanzierung
+1
+Der Zins der Spezialfinanzierung entspricht dem Zinssatz der Zuger
+Kantonalbank für 1. Althypotheken anfangs des jeweiligen Kalenderjahres2).
+2
+Reichen die Mittel der Spezialfinanzierung nicht aus, beschliesst der Regierungsrat einen Vorschuss. Er legt gleichzeitig den Zins und die Rückerstattung im Einzelnen fest3).
 § 20
 Kontrolle von Deponien
 1
-Das Amt für Umweltschutz kontrolliert die Deponien1). Bei Mängeln hat
-die Baudirektion die erforderlichen Massnahmen anzuordnen. Ist die umweltgerechte Behandlung der Abfälle nicht mehr gewährleistet, beantragt
-das Amt für Umweltschutz bei der Baudirektion die Aufhebung der
-Betriebsbewilligung2).
+Das Amt für Umweltschutz kontrolliert die Deponien. Bei Mängeln ordnet
+es die erforderlichen Massnahmen an. Ist die umweltgerechte Behandlung
+der Abfälle nicht mehr gewährleistet, kann es die Betriebsbewilligung entziehen. *
+2
+Das Amt für Umweltschutz trifft den Feststellungsentscheid bei der
+Kontrolle nach Abschluss der Deponie4). *
 § 21
-Kataster der durch Abfälle belasteten Standorte
+Kataster der belasteten Standorte *
 1
-Das Amt für Umweltschutz führt den Kataster der Deponien und anderen
-durch Abfälle belasteten Standorte 3) und stellt ihn in der jeweils gültigen
-Fassung dem Bundesamt für Umwelt, Wald und Landschaft zu. Der Kataster kann von jedermann eingesehen werden.
+Das Amt für Umweltschutz führt den Kataster der belasteten Standorte und
+stellt ihn in der jeweils gültigen Fassung dem Bundesamt für Umwelt
+BAFU zu. *
+1)
+2)
+3)
+4)
 
-11. Schlussbestimmung
+10
+
+§ 23 ff. EG USG
+§ 30 Abs. 1 EG USG
+§ 31 Abs. 2 EG USG
+§ 25 EG USG
+
+811.11
+2
+
+Das Amt für Umweltschutz trifft die notwendigen Entscheide über das
+weitere Vorgehen bei Bauvorhaben auf durch Abfälle belasteten Standorten 1)
+und Entscheide über weitere Massnahmen2). *
+
+11. Bodenschutz *
+§ 21a *
+Aufgaben des Amtes für Umweltschutz und der Gemeinden
+1
+Das Amt für Umweltschutz führt den Prüfperimeter für die Verschiebung
+von Bodenaushub.
+2
+Die Gemeinden stellen dem Amt für Umweltschutz die notwendigen Daten zur Verfügung.
+
+12. Nichtionisierende Strahlung *
+§ 21b *
+Mobilfunkanlagen
+1
+Die Baubehörde unterbreitet dem Amt für Umweltschutz Baugesuche von
+Mobilfunkanlagen zur Stellungnahme. Sie stellt Baubewilligungen zur
+Nachführung des Antennenkatasters dem Amt für Umweltschutz zu.
+
+13. Schlussbestimmungen *
 § 22
 Aufhebung bisherigen Rechts
 1
 Die Verordnung betreffend vorläufige Einführung des Bundesgesetzes
-über den Umweltschutz vom 7. Juli 19924) wird auf den Zeitpunkt des Inkrafttretens dieser Verordnung aufgehoben.
+über den Umweltschutz vom 7. Juli 19923) wird auf den Zeitpunkt des Inkrafttretens dieser Verordnung aufgehoben.
 § 23
 Inkrafttreten
 1
 Die Verordnung unterliegt der Genehmigung des Bundes.
 2
 Sie tritt zusammen mit dem Einführungsgesetz zum Bundesgesetz über
-den Umweltschutz5) in Kraft6).
-
-Vom Bund genehmigt am 12. Juni 1998
+den Umweltschutz4) in Kraft5).
 
 1)
 2)
 3)
 4)
 5)
-6)
 
-Art. 28 TVA
-Art. 29 TVA
-Art. 32c Abs. 2 USG; Art. 23 TVA; § 5 Abs. 2 EG USG.
+§ 21 Abs. 2 EG USG
+§ 21 Abs. 3 EG USG
 GS 24, 93
 Einführungsgesetz zum Umweltschutzgesetz vom 29. Jan. 1998 (BGS 811.1; EG USG).
 Inkrafttreten am 1. Juli 1998 (GS 26, 61).
 
-9
+11
+
+811.11
+Vom Bund genehmigt am 12. Juni 1998.
+Änderung vom 3. Juli 2012 genehmigt am 29. August 2012.
+
+12
 
 811.11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+05.05.1998
 11.12.2007
 11.12.2007
 11.12.2007
 11.11.2008
-15.09.2009
-
-10
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
 
 Inkrafttreten
+01.07.1998
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2009
-01.10.2009
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
 
 Element
+Erlass
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3
 § 11
+Titel 2.
+§ 6 Abs. 1, b)
+§ 6 Abs. 2
+§ 6 Abs. 2, a)
+§ 6 Abs. 2, b)
+§ 6 Abs. 2, c)
+§ 6 Abs. 2, d)
+§ 7a
+§ 7b
+§ 7c
+§ 8 Abs. 1, c)
+§9
+§ 9 Abs. 1
+§ 9 Abs. 2
+Titel 7.
 § 10
+§ 13 Abs. 1
+§ 13 Abs. 2, a)
+§ 13 Abs. 2, b)
+§ 13 Abs. 2, c)
+§ 13 Abs. 2, d)
+§ 13 Abs. 3
+§ 15 Abs. 2
+§ 15a
+§ 15b
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17
+§ 17 Abs. 1
+Titel 10.
+§ 18 Abs. 1
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 26, 63
 GS 29, 557
 GS 29, 557
 GS 29, 557
 GS 29, 961
-GS 30, 257
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+
+13
+
+811.11
+Beschluss
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+
+14
+
+Inkrafttreten
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+
+Element
+§ 18 Abs. 2
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 2
+Titel 11.
+§ 21a
+Titel 12.
+§ 21b
+Titel 13.
+
+Änderung
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
 
 811.11
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+Titel 2.
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3
+§ 6 Abs. 1, b)
+§ 6 Abs. 2
+§ 6 Abs. 2, a)
+§ 6 Abs. 2, b)
+§ 6 Abs. 2, c)
+§ 6 Abs. 2, d)
+§ 7a
+§ 7b
+§ 7c
+§ 8 Abs. 1, c)
+§9
+§ 9 Abs. 1
+§ 9 Abs. 2
+Titel 7.
 § 10
 § 11
+§ 13 Abs. 1
+§ 13 Abs. 2, a)
+§ 13 Abs. 2, b)
+§ 13 Abs. 2, c)
+§ 13 Abs. 2, d)
+§ 13 Abs. 3
+§ 15 Abs. 2
+§ 15a
+§ 15b
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17
+§ 17 Abs. 1
+Titel 10.
+§ 18 Abs. 1
 
 Beschluss
+05.05.1998
+03.07.2012
 11.12.2007
 11.12.2007
 11.12.2007
-15.09.2009
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
 11.11.2008
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
 
 Inkrafttreten
+01.07.1998
+01.09.2012
 01.01.2008
 01.01.2008
 01.01.2008
-01.10.2009
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
 01.01.2009
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
 
 Änderung
+Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 aufgehoben
-totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 26, 63
+GS 31, 583
 GS 29, 557
 GS 29, 557
 GS 29, 557
-GS 30, 257
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
 GS 29, 961
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
 
-11
+15
+
+811.11
+Element
+§ 18 Abs. 2
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 2
+Titel 11.
+§ 21a
+Titel 12.
+§ 21b
+Titel 13.
+
+16
+
+Beschluss
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+
+Inkrafttreten
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+
+Änderung
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
+GS 31, 583
