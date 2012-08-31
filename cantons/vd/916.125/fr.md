@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106053/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/106074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "pdf"
 ---
 
-Adopté le 21.11.1973, entrée en vigueur le 01.01.1974 - Etat au 01.01.2011 (en vigueur)
+Adopté le 21.11.1973, entrée en vigueur le 01.01.1974 - Etat au 01.09.2012 (en vigueur)
 
 LOI
 sur la viticulture
@@ -86,22 +86,23 @@ Les parcelles qui étaient déjà plantées en vignes au 1er janvier 1957 et qui
 viticole :
 a.
 b.
+2
 
 peuvent y être maintenues ;
 peuvent être arrachées et replantées à condition que la replantation intervienne dans le délai prévu, pour la
 reconstitution des surfaces viticoles, par l'ordonnance fédérale sur la viticulture et l'importation de vin A.
-2
+
 Ces parcelles doivent être inscrites en nature de vigne au registre foncier, l'obligation incombant au propriétaire.
-Art. 6
-Vignes plantées illicitement 6, 7
-1
-Les vignes plantées au mépris des règles prévues aux articles 4 et 5 ci-dessus doivent être arrachées sur décision du
-département en charge de la viticulture (ci-après : le département) A, aux frais du viticulteur (propriétaire ou fermier).
 
 916.125
 
 L. viticulture
 
+Art. 6
+Vignes plantées illicitement 6, 7
+1
+Les vignes plantées au mépris des règles prévues aux articles 4 et 5 ci-dessus doivent être arrachées sur décision du
+département en charge de la viticulture (ci-après : le département)A, aux frais du viticulteur (propriétaire ou fermier).
 Art. 7
 Admission en zone du cadastre viticole 6
 1
@@ -124,11 +125,14 @@ eaux, sols et assainissement et de la CIVV.
 
 Ces plantations ne sont pas inscrites en nature de vigne au registre foncier.
 
+Art. 7b
+
 Commission d'experts en matière de cadastre viticole 6
 a) Compétences
+
 1
+
 La commission a pour mission d'appliquer la législation fédérale Aet cantonale Ben matière de cadastre viticole.
-Art. 7b
 
 2
 
@@ -141,15 +145,18 @@ vinicole (art. 7a).
 
 La commission peut dans tous les cas subordonner une autorisation à la plantation de cépages qu'elle détermine.
 
-b) Composition et secrétariat 6, 7
 Art. 7c
 1
+
+b) Composition et secrétariat 6, 7
+
 La commission est composée comme suit :
 a. le chef de l'office, qui la préside;
 b. un membre représentant la région du Chablais;
 c. un membre représentant la région de Lavaux;
 d. un membre représentant la région de La Côte;
 e. un membre représentant les régions des Côtes-de-l'Orbe, de Bonvillars et du Vully.
+
 2
 
 Selon la nature des problèmes traités, la commission peut ponctuellement s'adjoindre la collaboration de spécialistes
@@ -162,9 +169,12 @@ L'office assure le secrétariat de la commission.
 
 Les membres de la commission sont nommés pour cinq ans par le Conseil d'Etat, sur proposition du chef du département,
 après consultation de la CIVV.
-c) Recours 6, 8
 Art. 7d
+
+c) Recours 6, 8
+
 1
+
 Les décisions prises par la commission peuvent faire l'objet d'un recours auprès du chef de département. La loi sur la
 procédure administrative Aest applicable.
 2
@@ -185,6 +195,11 @@ Terrasses 6
 Sont réputées en terrasses, au sens de la présente loi, les vignes:
 a. dont la terre est supportée par des murs ou d'autres ouvrages et qui ne pourrait être maintenue sans ceux-ci;
 b. et dont la culture présente des difficultés particulières.
+
+916.125
+
+Vigne et vin
+
 2
 
 …
@@ -193,10 +208,6 @@ Art. 9a
 Forte pente 6
 1
 Sont réputées en forte pente les vignes dont la déclivité est de 30 % ou plus.
-
-916.125
-
-Vigne et vin
 
 Chapitre III
 Art. 10 6
@@ -239,11 +250,14 @@ Le Conseil d'Etat règle, par voie d'arrêté A, notamment :
 –
 –
 
+3
+
 les conditions d'octroi et de retrait de l'autorisation ;
 les exigences imposées aux pépiniéristes-viticulteurs quant à leur formation professionnelle et quant à
 l'obligation de tenir un registre des ventes et de fournir certains renseignements à l'autorité.
-3
+
 Le département délivre les autorisations d'exercer le métier de pépiniériste-viticulteur et contrôle l'exercice du métier.
+
 Art. 15
 Exception 6
 1
@@ -294,13 +308,19 @@ dans ce cas, elle peut être de vingt centimètres au minimum.
 
 Sur préavis de la CIVV, le Conseil d'Etat peut fixer la densité par voie d'arrêté.
 
+916.125
+
+L. viticulture
+
 Art. 20 6
 
 …
 
-Art. 21 6
+6
 
 …
+
+Art. 21
 
 Art. 22
 Rapports de voisinage
@@ -308,10 +328,7 @@ Rapports de voisinage
 Celui qui effectue un traitement sur un bien-fonds doit choisir et utiliser les produits de manière judicieuse, afin d'éviter
 de porter préjudice aux cultures des fonds voisins.
 
-916.125
 Chapitre V
-
-L. viticulture
 
 Maladies de la vigne. Grêle. Risques non assurables
 
@@ -319,9 +336,14 @@ Art. 23
 Mesures 6
 1
 Le Conseil d'Etat peut fixer par voie d'arrêté Ales mesures imposées aux viticulteurs (propriétaire ou fermier) :
-– pour lutter contre les parasites et les maladies de la vigne ;
-– pour remettre en état les vignes abandonnées.
+–
+–
+
+pour lutter contre les parasites et les maladies de la vigne ;
+pour remettre en état les vignes abandonnées.
+
 2
+
 Les vignes dont la culture reste à l'abandon et qui peuvent porter préjudice aux cultures voisines doivent être arrachées sur
 décision et par les soins de la municipalité et aux frais du viticulteur (propriétaire ou fermier).
 Art. 24
@@ -355,36 +377,45 @@ Jusqu'à sa dissolution, le fonds sera administré par le département, ses capi
 finances.
 
 Chapitre VI
+Art. 26
 
 Récolte
 
 Bans de vendanges 2, 5
 a) définition
+
 1
+
 Les autorités communales peuvent par règlement instituer des bans de vendanges. En un tel cas elles fixent les dates de la
 mise à ban et après consultation des viticulteurs de la levée des bans.
-Art. 26
-
 2
 
 La levée des bans tient compte de la maturité et de l'état sanitaire du raisin; elle peut être différente selon les cépages et
 selon qu'il s'agit de la cueillette de raisin de table ou de raisin de cuve.
-Art. 26a 2, 5 b) portée
+Art. 26a 2, 5
 1
+
+b) portée
+
 Lorsque les autorités communales font usage de l'article 26, nul ne peut vendanger avant la date fixée.
+
 2
 
 La municipalité peut accorder la permission de vendanger avant la levée des bans au propriétaire dont la récolte aurait à
 souffrir d'un retard ou si d'autres circonstances exceptionnelles le justifient. En cas de refus de la part de la municipalité, il
 peut y avoir recours au département.
 3
+4
 
 Si la permission accordée entraîne des frais extraordinaires de garde ou de police, ils sont à la charge du propriétaire.
 
-4
-
 Il est interdit de vendanger de nuit. Lors de vendanges mécanisées, il peut être dérogé à cette interdiction avec l'accord de
 l'acheteur de la vendange.
+
+916.125
+
+Vigne et vin
+
 Art. 27
 Contrôle de la vendange 2, 9
 1
@@ -407,10 +438,6 @@ Division du vignoble 2, 6
 1
 Le vignoble vaudois est divisé en six régions viticoles: Bonvillars, Chablais, La Côte, Les Côtes-de-l'Orbe, Lavaux et
 Vully.
-
-916.125
-
-Vigne et vin
 2
 
 Le Conseil d'Etat, par voie de règlement A, délimite les régions viticoles et leurs subdivisions qui déterminent les
@@ -446,12 +473,15 @@ Conseils et renseignements 6
 1
 Le département, par l'office, est chargé :
 a.
+b.
 
 d'exécuter les tâches spécifiques à la viticulture incombant au canton selon l'ordonnance fédérale sur la
 protection des végétaux A ;
-b. à leur demande ou selon les nécessités, de donner des conseils aux viticulteurs et encaveurs et de fournir des
+à leur demande ou selon les nécessités, de donner des conseils aux viticulteurs et encaveurs et de fournir des
 renseignements aux organisations professionnelles.
+
 2
+
 Des émoluments couvrant les frais effectifs engendrés par les prestations fournies peuvent être perçus; ils sont toutefois
 dus pour les analyses selon un tarif fixé par le chef du département.
 Art. 33
@@ -479,6 +509,10 @@ l'Etat.
 Pour garantir la créance éventuelle de l'Etat contre le propriétaire des vins bloqués, l'Etat dispose d'une hypothèque légale
 mobilière sur le vin bloqué.
 
+916.125
+
+L. viticulture
+
 Chapitre VIII
 
 Office des vins vaudois
@@ -503,10 +537,6 @@ de direction.
 5
 
 Le comité est organisé par la CIVV.
-
-916.125
-
-L. viticulture
 
 6
 
@@ -533,7 +563,7 @@ Conseil d'Etat pour approbation.
 Le Conseil d'Etat peut en tout temps demander un rapport sur les décisions prises par la CIVV concernant l'organisation et
 la gestion de l'OVV.
 Art. 36
-Ressources 6
+Ressources 6, 10
 1
 Les ressources de l'OVV sont constituées :
 a.
@@ -541,56 +571,99 @@ b.
 c.
 d.
 
-par le produit intégral des taxes prélevées auprès des propriétaires de vignes et encaveurs, conformément à
-l'article 37 de la présente loi ;
+par le produit intégral des taxes prélevées auprès des producteurs et encaveurs, conformément à l'article 37 de
+la présente loi ;
 par des contributions volontaires ;
 par des contributions fédérales ;
 le cas échéant, par un subside de l'Etat inscrit au budget.
+
+Art. 36a
+Définitions 10
+1
+Par producteur, on entend la personne physique ou morale bénéficiant des droits de production qui cultive ou fait cultiver
+par un tiers des terres dans le but d'en retirer les fruits et de les valoriser.
+2
+
+Par encaveur, on entend la personne physique ou morale qui transforme ou fait transformer par un tiers du raisin et/ou du
+moût en vin pour son propre compte pour le commercialiser et/ou achète du vin dans ce même but.
 
 Chapitre IX
 
 Taxe en faveur de l'Office des vins vaudois
 
 Art. 37
-Nature des taxes 2, 6
+Cercle des assujettis et mode de calcul des taxes 2, 6, 10
 1
-Les taxes prélevées annuellement sont basées :
-a. sur les surfaces viticoles plantées ou non plantées de chaque propriétaire, inscrites en nature de vigne au
-registre foncier au 1er janvier de l'année de taxation;
-b. sur le volume total de vin clair de catégorie 1 (AOC) encavé l'année qui précède celle de taxation; sa
-valorisation peut être différenciée selon les régions et/ou appellations.
+Chaque producteur est tenu de payer annuellement une taxe à la surface calculée sur l'ensemble des parcelles viticoles
+qu'il exploite.
 2
 
-L'office communique à l'OVV les données personnelles indispensables.
+Chaque encaveur est tenu de payer annuellement une taxe à l'encavage calculée sur le volume total de vin clair de
+classe 1 (AOC, Grand cru et Premier grand cru) encavé l'année qui précède celle de la taxation ; sa valorisation peut être
+différenciée selon les régions et/ou appellations.
+3
+
+Les surfaces inférieures à un fossorier, soit 450 m², et les volumes inférieurs à 500 litres ne sont pas soumis à la taxe.
 
 Art. 38
-Fixation des montants 6
+Montants maximaux, affectation et fixation des taxes 6, 10
 1
-Sur préavis de la CIVV, le chef du département fixe annuellement le montant de chacune des taxes.
+Les taxes ne doivent pas dépasser 8 centimes par mètre carré pour la taxe à la surface et 6 centimes par litre pour la taxe à
+l'encavage.
 2
 
-Le préavis doit être adressé au chef du département avant le 1er février de l'année de taxation; à défaut, les taxes sont
-maintenues aux mêmes montants que l'année précédente.
+Le produit des taxes est affecté :
+a.
+
+à des actions de promotion au niveau régional, cantonal et national ;
+
+916.125
+
+Vigne et vin
+
+b.
+c.
+
+à l'amélioration de la connaissance et de la transparence de la production et du marché et
+aux coûts de fonctionnement annuels de l'OVV, à raison de 15% au maximum.
+
+3
+
+Après consultation de la CIVV, le chef du département fixe, en principe tous les trois ans, le montant des taxes en
+fonction des actions et des engagements de l'OVV en faveur de la promotion des vins vaudois visant au maintien et à la
+progression des parts de marché de ceux-ci.
+4
+
+Les modalités de la procédure de consultation sont fixées par le département.
+
 Art. 39
-Perception des taxes 6, 8, 9
+Perception des taxes 6, 8, 9, 10
 1
 Les taxes sont prélevées par l'OVV. Elles sont exigibles le 30 juin de chaque année.
 2
 
-Les taxes sont communiquées aux propriétaires et encaveurs sous forme d'un bordereau, qui peut faire l'objet d'un recours
-auprès de l'office. La décision de l'office est susceptible de recours au département.
+Les taxes sont communiquées aux producteurs et encaveurs sous forme d'un bordereau.
+
 3
 
-Le recours en matière de taxes s'exerce dans les 10 jours à compter de la communication du bordereau ou de la décision
-sur recours. La loi sur la procédure administrative Aest applicable pour le surplus.
+L'office communique à l'OVV les données personnelles nécessaires au calcul et à la perception des taxes.
+
 4
 
 …
 
 5
 
-A défaut de recours ou après liquidation de celui-ci, le bordereau de taxe a force exécutoire au sens de l'article 80 de la loi
-fédérale sur la poursuite pour dettes et la faillites B.
+…
+
+Art. 39a
+Recours 10
+1
+Le bordereau de taxation peut faire l'objet d'un recours auprès de l'office.
+2
+
+La décision de l'office est susceptible de recours auprès du Tribunal cantonal. Pour le surplus, la loi sur la procédure
+administrative Aest applicable.
 Art. 40 2
 
 …
@@ -618,10 +691,6 @@ l'amélioration de la viticulture et de l'économie vinicole ;
 exécute les autres tâches qui lui sont expressément confiées par la présente loi ;
 règle enfin l'application de la législation fédérale Bdans la mesure où la présente loi ne le fait pas.
 
-916.125
-
-Vigne et vin
-
 Art. 42
 Contributions techniques et financières 6, 9, 9
 1
@@ -644,6 +713,11 @@ l'exécution.
 
 D'entente avec les parties intéressées, il détermine le montant de la rétribution qui leur est allouée pour les tâches confiées
 et les compétences déléguées.
+
+916.125
+
+L. viticulture
+
 Art. 44
 Municipalités 2, 6
 1
@@ -699,12 +773,8 @@ La loi sur les contraventions Aest applicable à la répression des infractions 
 La prescription de la poursuite est de deux ans; l'action pénale est prescrite à l'expiration d'un délai de cinq ans dès la
 commission de l'infraction.
 
-916.125
-
-L. viticulture
-
 Chapitre XII
-6
+Art. 48 6
 
 …
 
@@ -716,11 +786,11 @@ Art. 50 6
 
 …
 
-Art. 51 6
+6
 
 …
 
-Art. 48
+Art. 51
 
 Dispositions transitoires, abrogatoires et finales
 
@@ -731,6 +801,11 @@ Les actes suivants sont abrogés:
 a. la loi du 19 novembre 1924 sur la viticulture, ainsi que les lois modificatrices des 29 août 1939, 17 décembre
 1947, 8 septembre 1954, 27 février 1963 et 15 septembre 1971;
 b. les articles 96 à 100 du Code rural, du 22 novembre 1911.
+
+Vigne et vin
+
+916.125
+
 Art. 53
 Entrée en vigueur
 1
@@ -745,13 +820,12 @@ Disposition finale
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 Entrée en vigueur : 01.01.1974.
 
+en vigueur
+Etat au 01.09.2012
+
 Tableau des modifications ( LV )
 
 916.125
-
-en vigueur
-Etat au 01.01.2011
-
 Loi sur la viticulture (LV)
 du 21.11.1973
 
@@ -772,14 +846,6 @@ modif. en
 
 (RA/FAO 1983 170)
 
-EMPL :
-16.05.1983 pm 616, 626,
-627, 641
-
-1er débat :
-2ème débat :
-17.05.1983 am 700, 710, 711 24.05.1983 am 947
-
 ev le 01.01.1974
 
 (RA/FAO 1973 311)
@@ -789,21 +855,38 @@ ev le 02.08.1983
 (RA/FAO 1983 170)
 
 bloc le 24.05.1983
+EMPL :
+16.05.1983 pm 616, 626,
+627, 641
+
+1er débat :
+2ème débat :
+17.05.1983 am 700, 710, 711 24.05.1983 am 947
 
 Révision liée à la redéfinition et à la restructuration des tâches de l'Etat et à la révision de la loi sur l'assurance-grêle
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
 24
 
-(RA/FAO 1984 434)
+Alinéa(s)
 
 916.125-02
 
+En vigueur le
+
 modif. en
 
+Etat
+Modification
+
+(RA/FAO 1984 434)
+
+historique
+
+ev le 01.01.1985
+
+(RA/FAO 1984 434)
+
+bloc le 27.11.1984
 EMPL :
 20.11.1984 am 284
 
@@ -815,73 +898,103 @@ EMPL :
 
 Art.
 11
-16
-17
-26
-26a
-27
-27
-28
-29
-37
-40
-44
-46
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-
-ev le 01.01.1985
 
 historique
 
-(RA/FAO 1984 434)
+16
 
-bloc le 27.11.1984
+Modification
+
+historique
+
+17
+
+Abrogation
+
+historique
+
+26
+
+Modification
+
+historique
+
+26a
+
+Introduction
+
+historique
 
 Alinéa(s)
 3
 
-1
-2
+27
 
 1
-1a
+
+Modification
+
+historique
+
+27
+
+2
+
+Abrogation
+
+historique
+
+28
+
+Modification
+
+historique
+
+29
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+37
+
 1
+
+40
+44
+
+1a
+
+Modification
+
+historique
+
+46
+
+1
+
+Modification
+
+historique
 
 916.125-03
 
 modif. en
 
 (RA/FAO 1987 175)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 04.08.1987
 
@@ -939,24 +1052,15 @@ En vigueur le
 Etat
 Abrogation
 
+916.125-05
+
 Alinéa(s)
 1c
 
-916.125-05
-
 modif. en
-
-EMPL :
-13.11.1991 pm 297
-
-1er débat :
-13.11.1991 pm 305, 306
+bloc le 18.11.1991
 
 (RA/FAO 1991 613)
-
-bloc le 18.11.1991
-2ème débat :
-18.11.1991 pm 319
 
 historique
 
@@ -964,36 +1068,43 @@ ev le 31.01.1992
 
 (RA/FAO 1991 613)
 
-Art.
+EMPL :
+13.11.1991 pm 297
 
-Alinéa(s)
+1er débat :
+13.11.1991 pm 305, 306
+
+2ème débat :
+18.11.1991 pm 319
+
+Art.
+4
 
 En vigueur le
 
 Etat
 Modification
-Modification
+
+historique
+
+26
+
 Modification
 
-4
-26
+historique
+
 26a
+
+Modification
+
+historique
+
+Alinéa(s)
 
 916.125-06
 
 modif. en
 
-(RA/FAO 2004 213)
-
-historique
-historique
-historique
-
-ev le 01.06.2004
-
-(RA/FAO 2004 213)
-
-bloc le 16.03.2004
 EMPL :
 02.03.2004 pm 7837
 
@@ -1005,201 +1116,376 @@ EMPL :
 
 Art.
 2
-3
-4
-4
-5
-6
-7
-7a
-7b
-7c
-7d
-8
-9
-9
-9a
-10
-11
-11
-12
-13
-15
-16
-18
-19
-19
-20
-21
-23
-25a
-28
-30
-31
-32
-33
-34
-34
-35
-36
-37
-38
-39
-41
-41
-42
-43
-44
-45
-46
-46
-47
-48
-49
-50
-51
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+
+historique
+
+(RA/FAO 2004 213)
+
+ev le 01.06.2004
+
+(RA/FAO 2004 213)
+
+bloc le 16.03.2004
 
 Alinéa(s)
 
-1,3
+3
 4
+
+1,3
+
+Modification
+
+historique
+
+4
+
+4
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+7
+
+Modification
+
+historique
+
+7a
+
+Introduction
+
+historique
+
+7b
+
+Introduction
+
+historique
+
+7c
+
+Introduction
+
+historique
+
+7d
+
+Introduction
+
+historique
+
+8
+
+Abrogation
+
+historique
+
+5
+6
+
 t
 
+9
+
 2
-1
+
+Abrogation
+
+historique
+
+9
 
 1
-2,3
+
+Modification
+
+historique
+
+9a
+
+Introduction
+
+historique
+
+10
+
+Abrogation
+
+historique
+
+11
+
 1
+
+Modification
+
+historique
+
+11
+
+2,3
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+15
+
+Modification
+
+historique
+
+16
+
+Modification
+
+historique
+
+18
+
+Modification
+
+historique
+
+12
+13
+
+1
+
+19
 
 1,4
+
+Modification
+
+historique
+
+19
+
 2,3
+
+Abrogation
+
+historique
+
+20
+
+Abrogation
+
+historique
+
+21
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+23
 
 1
+
+25a
+28
+
 2
+
+Modification
+
+historique
+
+30
+
 2,3
 
+Introduction
+
+historique
+
+31
+
+Modification
+
+historique
+
+32
+
+Modification
+
+historique
+
+33
+
+Modification
+
+historique
+
+34
+
 1-5
+
+Modification
+
+historique
+
+34
+
 6-8
 
+Abrogation
+
+historique
+
+35
+
+Modification
+
+historique
+
+36
+
+Modification
+
+historique
+
+37
+
+Modification
+
+historique
+
+38
+
+Modification
+
+historique
+
+39
+
+Modification
+
+historique
+
+41
+
 1a
+
+Modification
+
+historique
+
+41
+
 1d
 
-1 a,e,g,h
-1 b,d
-t
+Abrogation
 
 historique
+
+42
+
+Modification
+
 historique
+
+43
+
+Modification
+
 historique
+
+44
+
+Modification
+
 historique
+
+45
+
+Modification
+
 historique
+
+46
+
+1 a,e,g,h
+
+Modification
+
 historique
+
+46
+
+1 b,d
+
+Abrogation
+
 historique
+
+47
+
+Modification
+
 historique
+
+48
+
+t
+
+Abrogation
+
 historique
+
+49
+
+Abrogation
+
 historique
+
+50
+
+Abrogation
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+51
+
+Abrogation
+
 historique
 
 916.125-07
@@ -1208,7 +1494,7 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -1216,26 +1502,32 @@ bloc le 06.05.2008
 Actes liés
 Art.
 6
-7c
 
 Alinéa(s)
 
 En vigueur le
-
-4
-
-916.125-08
-
-modif. en
+01.01.2009
 
 Etat
 Modification
+
+historique
+
+7c
+
+4
+
+01.01.2009
+
 Modification
+
+historique
+
+modif. en
 
 (RA/FAO 11.11.2008)
 
-historique
-historique
+916.125-08
 
 ev le 01.01.2009
 
@@ -1243,17 +1535,42 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 7 et 8 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 7d
-7d
-39
-39
 
 Alinéa(s)
 1
+
+7d
+
+Etat
+Modification
+
+historique
+
 2-3
+
+Abrogation
+
+historique
+
+39
+
 2
+
+Modification
+
+historique
+
+39
+
 4
+
+Abrogation
+
+historique
 
 916.125-09
 
@@ -1261,18 +1578,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Abrogation
-Modification
-Abrogation
-
 (RA/FAO 24.09.2010)
-
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -1282,13 +1588,29 @@ bloc le 31.08.2010
 Actes liés
 Art.
 27
-39
-42
 
 Alinéa(s)
 2,3
+
+39
+42
+
+Etat
+Modification
+
+historique
+
 2,3
+
+Modification
+
+historique
+
 2
+
+Abrogation
+
+historique
 
 916.125-10
 
@@ -1296,16 +1618,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Modification
-Abrogation
-
 (RA/FAO 03.07.2012)
-
-historique
-historique
-historique
 
 ev le 01.09.2012
 
@@ -1315,46 +1628,76 @@ bloc le 19.06.2012
 Actes liés
 Art.
 36
-36a
-37
-37
-38
-38
-39
-39
-39a
 
 Alinéa(s)
 1
-t,1,2
-3
-t,1,2
-3,4
-1-3
-5
+
+36a
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
+
+historique
+
 Introduction
 
 historique
+
+37
+
+t,1,2
+
+Modification
+
 historique
+
+37
+
+3
+
+Introduction
+
 historique
+
+38
+
+t,1,2
+
+Modification
+
 historique
+
+38
+
+3,4
+
+Introduction
+
 historique
+
+39
+
+1-3
+
+Modification
+
 historique
+
+39
+
+5
+
+Abrogation
+
 historique
+
+Introduction
+
 historique
-historique
+
+39a
 
 Tableau des commentaires (LV)
 
@@ -1366,6 +1709,7 @@ lien vers acte en vigueur
 
 Loi sur la viticulture (LV)
 du 21.11.1973
+
 Préambule
 Comm. A : Actuellement loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 
@@ -1379,13 +1723,13 @@ Art. 6
 
 lien vers article
 
-Comm. A : Département de l'Economie
+Comm. A : Actuellement Département de l'économie et du sport
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières (RSV 913.11)
 
 Art. 7b
 
@@ -1438,14 +1782,13 @@ Art. 34
 
 lien vers article
 
-Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
 
-Art. 39
+Art. 39a
 
 lien vers article
 
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 41
 
@@ -1463,4 +1806,4 @@ Art. 47
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
