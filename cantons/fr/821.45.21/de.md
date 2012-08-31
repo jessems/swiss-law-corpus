@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/30378/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/30382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 8. Juli 2008
 
 über die Impfung gegen den Gebärmutterhalskrebs
 (Humanes Papillomavirus)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bundesverordnung vom 29. September 1995 über
 Leistungen in der obligatorischen Krankenpflegeversicherung (KLV);
@@ -41,7 +40,9 @@ Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
+
 Zweck
+
 Diese Verordnung bezweckt die einfache, praktische und wirtschaftliche
 Regelung der Organisation und der Vergütung der HPV-Impfungen (gegen
 Gebärmutterhalskrebs) zu Lasten der OKPV, die im Rahmen des
@@ -50,21 +51,18 @@ kantonalen Impfprogramms vorgenommen werden.
 
 Impfung gegen den Gebärmutterhalskrebs – V
 
-Art. 2
-
 821.45.21
 
+Art. 2
 Geltungsbereich
-
 1 Das kantonale HPV-Impfprogramm wird gemäss den Empfehlungen des
-
 Bundesamtes für Gesundheit (BAG) und der Eidgenössischen Kommission
 für Impffragen (EKIF) für Mädchen im Alter von 11 bis 14 Jahren
-durchgeführt. In der Übergangsphase vom 1. Januar 2008 bis zum 31.
-Dezember 2012 werden auch Mädchen und junge Frauen im Alter von 15
-bis 19 Jahren geimpft. In der Übergangsphase vom 1. Januar 2011 bis zum
-31. Dezember 2012 werden auch junge Frauen im Alter von 20 bis 26
-Jahren geimpft.
+durchgeführt. In der Übergangsphase vom 1. Januar 2008 bis 31. Dezember
+2017 werden auch Mädchen und junge Frauen im Alter von 15 bis 19
+Jahren geimpft. In der Übergangsphase vom 1. Januar 2011 bis 31.
+Dezember 2017 werden auch junge Frauen im Alter von 20 bis 26 Jahren
+geimpft.
 2 So weit wie möglich werden die Impfungen im Rahmen der schulischen
 Impfprogramme auf der Orientierungsstufe (OS) durchgeführt. Nur in
 Ausnahmefällen werden jüngere Mädchen vor der OS geimpft. In diesem
@@ -73,11 +71,12 @@ für Mädchen, die die OS beendet haben.
 3 Damit die vollständige Impfung von der OKPV übernommen wird, muss
 die erste der drei Impfstoff-Dosen auf jeden Fall vor dem Ende der Zeit
 verabreicht werden, in der das Mädchen oder die junge Frau für die
-Impfung gemäss Absatz 1 in Frage kommt. Die folgenden Dosen müssen
-grundsätzlich im Lauf der sechs folgenden Monate verabreicht werden.
+Impfung gemäss Absatz 1 in Frage kommt. Die anschliessenden Dosen
+müssen gemäss den Empfehlungen der Eidgenössischen Kommission für
+Impffragen verabreicht werden.
 Art. 3
 Ärztinnen und Ärzte
-Ärztinnen und Ärzte, die sich am kantonalen HPV-Impfprogramm
+1 Ärztinnen und Ärzte, die sich am kantonalen HPV-Impfprogramm
 beteiligen möchten, müssen sich beim Kantonsarztamt melden. Es können
 Fachärztinnen und -ärzte für Pädiatrie, Gynäkologie, Allgemeinmedizin
 oder innere Medizin sowie praktische Ärztinnen und Ärzte zugelassen
@@ -93,28 +92,25 @@ Impfprogramms angeschafft worden sind und am Ende der Teilnahme der
 Ärztin oder dem Arzt vom Impfstofflieferanten zum programmexternen
 Preis verrechnet und können von der Ärztin oder vom Arzt ausserhalb des
 kantonalen Impfprogramms eingesetzt werden.
-1
 
-Art. 4
-
-Bedingungen der Impfstoffbeschaffung
-
-1 Die Impfstoffe werden von der Ärztin oder dem Arzt direkt bei dem oder
-
-den vom Kanton zugelassenen Lieferanten bestellt. Hierfür dürfen
 2
 
 Impfung gegen den Gebärmutterhalskrebs – V
 
 821.45.21
 
+Art. 4
+Bedingungen der Impfstoffbeschaffung
+1 Die Impfstoffe werden von der Ärztin oder dem Arzt direkt bei dem oder
+den vom Kanton zugelassenen Lieferanten bestellt. Hierfür dürfen
 ausschliesslich die offiziellen Bestellformulare verwendet werden, die das
 Kantonsarztamt zur Verfügung stellt.
-2 Bei Bestellungen von drei Dosen und mehr erfolgt die Lieferung frei
-Haus. Allfällige Mehrkosten, die der Lieferant für kleinere Bestellungen
-verrechnet (zum Beispiel Verwaltungs- oder Lieferkosten für kleine
-Mengen), gehen zu Lasten der Ärztin oder des Arztes. Diese Kosten zieht
-das Kantonsarztamt von der Bezahlung der Ärztin oder des Arztes ab.
+2 Bei Bestellungen gemäss den Bedingungen der kantonalen Lieferverträge
+mit den Impfstofflieferanten erfolgt die Lieferung frei Haus. Allfällige
+Mehrkosten, die der Lieferant für kleinere Bestellungen verrechnet (zum
+Beispiel Verwaltungs- oder Lieferkosten für kleine Mengen), gehen zu
+Lasten der Ärztin oder des Arztes. Diese Kosten zieht das Kantonsarztamt
+von der Bezahlung der Ärztin oder des Arztes ab.
 3 Eine obere Bestellungslimite gibt es nicht. Die Anzahl bestellter
 Impfstoffe muss aber dem von der Ärztin oder vom Arzt gezählten Bedarf
 entsprechen.
@@ -147,18 +143,17 @@ vergütet.
 Pauschaltarif von 17.50 Franken je Impfakt vergütet.
 3 Die Vergütung deckt sämtliche ärztliche Leistungen in Verbindung mit
 dem HPV-Impfakt. Dazu gehören namentlich die Kontrolle der
-Gegenindikationen für den Impfstoff durch die Ärztin oder den Arzt sowie
-die vorgängige Kontrolle der Impfbüchlein im Hinblick auf die Bestellung
-der für die Impftermine nötigen Impfstoffe und die Eintragung in das
-Impfbüchlein.
 3
 
 Impfung gegen den Gebärmutterhalskrebs – V
 
 821.45.21
 
+Gegenindikationen für den Impfstoff durch die Ärztin oder den Arzt sowie
+die vorgängige Kontrolle der Impfbüchlein im Hinblick auf die Bestellung
+der für die Impftermine nötigen Impfstoffe und die Eintragung in das
+Impfbüchlein.
 4 Schulärztinnen und Schulärzte, die an den Informationssitzungen für die
-
 Schülerinnen und deren Eltern mitwirken, haben Anspruch auf eine
 Pauschalvergütung von 190 Franken je Präsentation (Vorbereitung
 inbegriffen), unabhängig von der Anzahl Personen, die der Präsentation
@@ -185,7 +180,7 @@ a) Name und Vorname;
 b) Geburtsdatum;
 c) Wohngemeinde;
 d) Wohnkanton;
-e) Impfstatus (1., 2. oder 3. Dosis).
+e) Impfstatus.
 4 Das Kantonsarztamt kann im Hinblick auf eine Verbesserung der
 Effizienz des Impfprogramms Zusatzinformationen einfordern und
 Weisungen erlassen. Die Ärztin oder der Arzt ist zu einer engen
@@ -197,17 +192,16 @@ Kontrolle
 
 Bei Unregelmässigkeiten, insbesondere wenn Impfstoffe, die im Rahmen
 des kantonalen Programms bestellt wurden, für nicht in Frage kommende
-Personen verwendet werden, ergreift das Kantonsarztamt die nötigen
-Massnahmen. Es kann namentlich die betreffende Ärztin oder den
-betreffenden Arzt einstweilig oder endgültig aus dem kantonalen Programm
-ausschliessen. Die Kosten in Verbindung mit dem Vollzug der
-
 4
 
 Impfung gegen den Gebärmutterhalskrebs – V
 
 821.45.21
 
+Personen verwendet werden, ergreift das Kantonsarztamt die nötigen
+Massnahmen. Es kann namentlich die betreffende Ärztin oder den
+betreffenden Arzt einstweilig oder endgültig aus dem kantonalen Programm
+ausschliessen. Die Kosten in Verbindung mit dem Vollzug der
 Massnahmen gehen zu Lasten der betroffenen Ärztin oder des betroffenen
 Arztes.
 Art. 8
