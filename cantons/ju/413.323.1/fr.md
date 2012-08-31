@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "413.323.1"
-title: "Règlement concernant l’organisation et la formation à l'Ecole supérieure jurassienne d'informatique de gestion (ESIG)"
+title: "Règlement concernant l’organisation et la formation à l'Ecole supérieure d'informatique de gestion (ESIG)"
 lang: "fr"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/46045/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/46049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8609"
 format: "pdf"
 ---
@@ -12,727 +12,495 @@ format: "pdf"
 413.323.1
 
 Règlement
-concernant l’organisation et la formation à l'Ecole supérieure
-jurassienne d'informatique de gestion (ESIG)
-du 23 février 2004
+concernant l’organisation et la formation
+supérieure d'informatique de gestion (ESIG)
 
-Le Département de l'Economie,
-vu l'ordonnance fédérale du 17 août 1992 concernant les conditions
-minimales de reconnaissance des écoles supérieures d'informatique de
-gestion1),
+à
+
+l'Ecole
+
+du 13 mars 2013
+
+Le Département de la Formation, de la Culture et des Sports,
+vu l'ordonnance fédérale du 11 mars 2005 concernant les conditions
+minimales de reconnaissance des filières de formation et des études
+postdiplômes des écoles supérieures1),
 vu l'article premier, alinéa 4, de l'arrêté du Parlement du 23 janvier 2002
-portant création de l'Ecole supérieure jurassienne d'informatique de gestion2),
+portant création de l'Ecole supérieure jurassienne d'informatique de
+gestion2),
+vu l'article 90, alinéa 4, de la loi du 1er octobre 2008 sur l'enseignement et
+la formation des niveaux secondaire II et tertiaire et sur la formation
+continue3),
 arrête :
 
 SECTION 1 : Dispositions générales
 Buts
 
-Article premier 1 L’Ecole supérieure d'informatique de gestion (ci-après :
-"l'Ecole") a pour but de dispenser l’enseignement théorique et pratique
-nécessaire à l’exercice des professions de l’informatique de gestion de niveau
-supérieur. Elle entretient des relations étroites avec son environnement
-économique.
-2
-
-L’Ecole favorise la formation continue et le perfectionnement.
-
+1 L’Ecole supérieure d'informatique de gestion
+Article premier
+(dénommée ci-après : "l'Ecole") a pour but de dispenser l’enseignement
+théorique et pratique nécessaire à l’exercice des professions de
+l’informatique de gestion de niveau supérieur. Elle entretient des relations
+étroites avec l'environnement économique concerné.
+2 L’Ecole favorise la formation continue et le perfectionnement.
 3
 
-L’Ecole est habilitée à assumer des mandats, notamment de recherche
-appliquée.
+Elle est habilitée à assumer des mandats dans le cadre des travaux
+pratiques.
 Terminologie
 
-Art. 2
-Les termes du présent règlement désignant des personnes
-s'appliquent indifféremment aux femmes et aux hommes.
+Art. 2 Les termes utilisés dans le présent règlement pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 
 Organes
 
 Art. 3 Les organes de l'Ecole sont :
-a) la commission de surveillance;
-b) la direction;
-c) la commission d'experts;
-d) la conférence des maîtres;
-e) la délégation des classes.
-
+a) la direction de la division commerciale;
+b) la conférence des maîtres;
 1
 
 413.323.1
-
+c) la délégation des classes;
+d) la commission d'experts;
+e) la commission de la division commerciale.
 Réglementation
 interne
 
-Art. 4 1 Les tâches des organes de l’Ecole sont précisées dans le règlement
-interne de l’Ecole sanctionné par le Service de la formation professionnelle.
+Art. 4 1 Les tâches des organes de l’Ecole sont précisées dans le
+règlement interne de l’Ecole validé par le Centre jurassien d'enseignement
+et de formation (CEJEF).
 2
 
-Les aspects du fonctionnement de détail de l’Ecole sont réglés par des
-directives internes.
-
+La direction de la division peut, dans le cadre fixé par le présent
+règlement et le règlement interne de l'Ecole, adopter des directives
+concernant l'organisation et le fonctionnement de l'Ecole ou précisant le
+déroulement des différentes étapes de la formation.
 SECTION 2 : Etudes à l’Ecole supérieure d'informatique de gestion
-
 Formations
 
-Art. 5 1 L’Ecole comprend une voie de formation à plein temps sur deux ans
-ou à mi-temps sur quatre ans.
-2
+Art. 5 1 L’Ecole comprend une voie de formation à plein temps sur deux
+ans ou à temps partiel sur quatre ans.
+2 Elle peut, avec l’accord du Département de la Formation, de la Culture et
 
-Elle peut, avec l’accord du Département de l'Economie, exploiter en parallèle
-une filière en emploi et ouvrir des cours à option et postgrades ou des
-formations en rapport avec les nouvelles technologies de l’information et de la
-communication.
+des Sports, exploiter en parallèle une filière en emploi, ouvrir des cours à
+option et postgrades ou des formations en rapport avec les nouvelles
+technologies de l’information et de la communication.
+3
+
+La formation est organisée en modules qui contiennent plusieurs
+branches.
+4 Les modules sont validés par l'octroi de crédits.
+5 La direction de la division est compétente pour définir les aménagements
+
+organisationnels et les équivalences liés à la formation à temps partiel ou
+en emploi.
 Accès aux
 études
 
-Art. 6 Les cours s'adressent aux personnes disposant d'une bonne formation
-de base, désireuses d'acquérir des compétences en informatique de gestion
-en vue d'assumer des tâches à responsabilités dans l'économie et
-l'administration.
+Article 6 Les cours s'adressent aux personnes disposant d'une bonne
+formation de base, désireuses d'acquérir des compétences en informatique
+de gestion en vue d'assumer des tâches à responsabilités dans l'économie
+et l'administration.
 
-Etapes de la
-formation
+Etapes et plan
+de la formation
 
-Art. 7 La formation d'informaticien de gestion ES comprend les étapes
-suivantes :
+Art. 7 1 La formation d'informaticien de gestion diplômé ES comprend les
+étapes suivantes :
 a) les cours de la 1ère année;
-b) les cours blocs de la 1ère année;
-c) l'examen préliminaire;
-d) les cours de la 2ème année;
-e) les cours blocs de la 2ème année;
-f) l'examen final;
-g) le travail de diplôme.
+b) les ateliers de pratique de la 1ère année;
+c) les cours de la 2ème année;
+2
 
+413.323.1
+d) les ateliers de pratique de la 2ème année;
+e) le stage en entreprise;
+f) le travail de diplôme.
+2
+
+Le plan de formation, la grille horaire et l'organisation des stages en
+entreprise sont définis par la direction de la division sur la base du plan
+d'étude cadre fédéral.
 Evaluation des
 travaux des
-élèves
+étudiants
 
-Art. 8 1 Les travaux des étudiants, les notes de l'année, les notes d'examens,
-les moyennes, les notes de promotion et de diplôme sont évalués et exprimés
-au moyen de notes chiffrées s'échelonnant de 1 à 6, 6 étant la meilleure note
-et 1 la plus mauvaise.
-2
+Art. 8 1 Les travaux personnels des étudiants, les travaux écrits et oraux
+des branches ainsi que les moyennes sont évalués et exprimés au moyen
+de notes chiffrées s'échelonnant de 1 à 6, 6 étant la meilleure note et 1 la
+plus mauvaise.
+2 Les notes sont arrondies au dixième et à une décimale.
+3 Les critères définis pour l'acquisition des crédits sont fixés à l’article 11.
 
-Les notes sont arrondies au dixième et à une décimale près.
+Branches sans
+note
 
-2
+Art. 9 Pour les branches sans note, l'étudiant doit obtenir l'attestation qu'il
+a répondu aux exigences définies dans un cahier des charges initial.
+
+Modules
+a) Mode de
+calcul
+
+Art. 10 1 Les notes de branche sont la moyenne arithmétique simple des
+notes obtenues aux travaux et évaluations des connaissances effectués
+dans les branches du module.
+2 Les notes de branche pondérées résultent de la multiplication de la note
+
+de branche avec le facteur de pondération de la branche.
+3 L'acquisition d'un module, respectivement des crédits correspondants, est
+
+déterminée sur la base de deux éléments, à savoir la moyenne des notes
+de branche pondérées et le taux de fréquentation des cours.
+b) Détermination
+des crédits
+
+Art. 11 L'acquisition des crédits est établie selon le mode de calcul et les
+conditions ci-dessous :
+a) la moyenne des notes de branche du module doit être égale ou
+supérieure à 4;
+b) toutes les attestations des branches sans note du module ont été
+acquises;
+c) aucune note de branche du module n'est inférieure à 3;
+d) le taux de fréquentation pour chaque branche est de 80 % au minimum.
+
+3
 
 413.323.1
 
 SECTION 3 : Conditions d’admission
+Admission
+définitive
 
-Sans examen
+Art. 12 Les titulaires d'une maturité professionnelle commerciale ou
+technique, d'une maturité gymnasiale avec option spécifique ou
+complémentaire "économie et droit" font l'objet d'une admission définitive.
 
-Art. 9 Les titulaires d'une maturité professionnelle, d'une maturité fédérale
-avec option spécifique "sciences économiques et droit" ou d'un brevet fédéral
-d'analyste-programmeur sont admis à l'Ecole sans examen.
+Admission
+provisoire
 
-Avec examen
+Art. 13 Les titulaires d'un certificat fédéral de capacité obtenu après un
+apprentissage de trois ans au moins, d'un certificat d'une école de
+commerce, d'une maturité différente de celles citées à l'article 12 ou d'un
+autre titre jugé équivalent par la direction de la division sont admis
+provisoirement à l'Ecole.
 
-Art. 10 Les titulaires d'un certificat fédéral de capacité obtenu après un
-apprentissage de trois ans au moins, d'un diplôme d'une école supérieure de
-commerce, d'une maturité fédérale sans option spécifique "sciences
-économiques et droit" ou d'un autre titre jugé équivalent par la direction de
-l'établissement sont admis à l'Ecole après avoir passé un examen d'entrée.
-
-Branches de
-l'examen
-
-Art. 11 1 L'examen d'entrée porte sur les branches suivantes :
-a) techniques quantitatives
-comptabilité);
-b) mathématiques (algèbre);
-c) français;
-d) anglais.
-
-de
-
-gestion
-
-(arithmétique
-
-commerciale
-
-et
-
-2
-
-Le niveau des exigences correspond en principe à celui de l'examen final
-des apprentissages de commerce. L'Ecole définit le cadre précis des
-examens par voie de directives.
 Titulaires de
 diplômes dans
 une langue
 étrangère
 
-Art. 12 Lorsque le candidat est titulaire d'un titre donnant accès à l'Ecole,
-avec ou sans examen, obtenu dans une langue étrangère, il passe dans tous
-les cas un examen de français.
+Art. 14 Lorsque le candidat est titulaire d'un titre donnant accès à l'Ecole,
+avec admission définitive ou provisoire, obtenu dans une langue étrangère,
+il passe dans tous les cas un examen de français.
 
-Examen partiel
+Conditions
+d'admission
+définitive
 
-Art. 13 1 Le candidat titulaire d'une maturité fédérale sans option spécifique
-"sciences économiques et droit" subit un examen de techniques quantitatives
-de gestion.
+Art. 15 1 Pour les étudiants admis provisoirement, l'admission définitive est
+déterminée sur la base des résultats au terme du 1er semestre sur les
+branches suivantes :
+a) comptabilité;
+b) mathématiques;
+c) français et communication;
+d) anglais et communication.
 2
 
-Les titulaires d'un diplôme d'ingénieur ETS ou d'un certificat fédéral de
-capacité d'informaticien subissent un examen d'anglais et de techniques
-quantitatives de gestion.
-Dispense
+L'admission définitive est acquise lorsque le candidat a obtenu une
+moyenne générale aux quatre branches précitées d'au moins 4, pas plus
+d'une note inférieure à 4 et aucune note inférieure à 3.
+3 L'admission définitive est la condition pour la poursuite de la formation.
 
-Art. 14 La direction de l'Ecole peut dispenser de l'une ou l'autre branche
-d'examen un candidat possédant une formation complémentaire sanctionnée
-par un titre reconnu.
+SECTION 4 : Promotion en 2ème année
+Branches et
+modules de
+promotion
 
-3
+Art. 16 Le suivi des branches, les résultats obtenus aux travaux écrits ou
+oraux ainsi que lors des travaux pratiques déterminent l'acquisition des
+crédits. Les modules regroupant les branches enseignées durant la 1 ère
+année qui entrent en considération pour la promotion sont les suivants :
+
+
+
+
 
-413.323.1
-
-Organisation et
-déroulement de
-l'examen
-
-Finance
-d'examen
-
-Art. 15 1 La direction de l'Ecole organise l'examen.
-2
-
-Tous les travaux sont examinés par deux experts désignés par la direction.
-
-Art. 16 1 Le candidat à l'examen paie une finance d'examen par branche, au
-moins dix jours avant le début de la session.
-2
-
-Le candidat qui a participé à l'un des cours préparatoires est exempté de la
-finance d'examen pour la branche étudiée.
-Réussite de
-l'examen
-
-Art. 17 L'examen d'admission est réussi lorsque le candidat a obtenu une
-moyenne générale à l'examen d'au moins 4, pas plus d'une note inférieure à 4
-et aucune note inférieure à 3.
-
-Maladie ou
-accident
-
-Art. 18 1 Le candidat qui ne peut se présenter à l'examen pour cause de
-maladie ou d'accident est tenu de produire un certificat médical. A défaut, il
-est réputé avoir échoué.
-2
-
-Le candidat peut se présenter à la prochaine session d'examen d'admission
-organisée par l'Ecole, en principe l'année suivante.
-Fraude
-
-Art. 19 Si un candidat se rend coupable d'inconvenance ou de fraude, en
-particulier en utilisant, en mettant à disposition ou en transmettant des
-moyens interdits, la direction de l'Ecole l'exclut de la session d'examen.
-L'examen est réputé échoué pour l'ensemble des branches.
-
-Répétition de
-l'examen
-
-Art. 20 1 L'examen d'admission ne peut être répété qu'une seule fois, au plus
-tôt à la prochaine session.
-2
-
-Sous réserve des cas de fraude, le candidat repasse les branches dans
-lesquelles il a obtenu une note inférieure à 4.
-SECTION 4 : Examen préliminaire et promotion
-
-Notes de l'année
-a) Moyenne
-
-Art. 21 Les notes de l'année sont la moyenne arithmétique simple des notes
-obtenues durant les deux premiers semestres d'études.
-
+architectures matérielle et logicielle;
+gestion de données;
+bases de la programmation;
+projets informatiques;
 4
 
 413.323.1
+
+
+
+
 
-b) Branches
-sans note
-(séminaires et
-cours blocs)
+comptabilité financière;
+mathématiques;
+communication;
+branches instrumentales.
 
-Art. 22 Pour les branches sans note, l'étudiant doit obtenir l'attestation que
-les séminaires et les applications pratiques ont été suivis d'une manière
-régulière et, le cas échéant, qu'un travail personnel jugé suffisant a été
-présenté.
+Organisation et
+déroulement
 
-Examen
-préliminaire
-a) But
+Art. 17 Au terme de la 1ère année de formation, la récapitulation des
+crédits est établie sur la base des conditions décrites à l'article 11. La
+promotion ou les mesures de remédiation sont décidées par la direction de
+la division sur proposition du collège des maîtres.
 
-Art. 23 L'examen préliminaire permet de contrôler si l'étudiant possède les
-connaissances suffisantes pour suivre les cours de la 2ème année.
+Validité des
+crédits
 
-b) Branches
-
-Art. 24 1 Le candidat subit un examen préliminaire écrit dans les branches
-suivantes, enseignées durant la 1ère année :
-−
-−
-−
-−
-−
-−
-−
-−
-−
-2
-
-c) Organisation
-et déroulement
-
-analyse, conception, modélisation;
-algorithmes et programmation;
-bases de données;
-bureautique;
-machines et systèmes d'exploitation;
-droit;
-gestion d'entreprise;
-français et communication;
-mathématiques et statistiques.
-Il subit en outre un examen oral en français et communication.
-
-Art. 25 1 L'examen préliminaire est organisé par l'Ecole. Tous les travaux
-sont examinés par deux experts, dont l'un en principe externe à l'Ecole,
-désignés par la direction.
-2
-
-La matière des différentes épreuves, la durée des examens et les moyens
-auxiliaires autorisés figurent dans le programme remis aux candidats au plus
-tard un mois avant le début de l'examen.
-d) Participation
-obligatoire
-
-Art. 26 1 La participation à l'examen préliminaire est obligatoire. Sauf
-absence dûment justifiée, la non-participation est assimilée à un échec.
-2
-
-L'abandon de la formation en cours d'année est également assimilé à un
-échec.
-e) Finance
-d'examen
-
-Art. 27 1 Pour les étudiants réguliers de l'Ecole, la finance d'examen est
-comprise dans l'écolage.
-
-5
-
-413.323.1
-2
-
-Pour les candidats entrés à l'Ecole en cours de formation, la finance de base
-est fixée par la direction de l'établissement; le prix facturé est en principe
-calculé en fonction du nombre de semestres passés à l'Ecole.
-
-f) Maladie ou
-accident
-
-Art. 28 1 L'étudiant qui ne peut se présenter à l'examen pour cause de
-maladie ou d'accident est tenu de produire un certificat médical. A défaut, il
-est réputé avoir échoué.
-2
-
-L'étudiant passe les branches dans lesquelles il n'a pu se présenter, en
-principe lors de la prochaine session officielle. Il peut toutefois, moyennant
-une participation aux frais, demander l'organisation d'une session spéciale
-dans un délai raisonnable.
-g) Fraude
-
-Art. 29 Si un candidat se rend coupable d'inconvenance ou de fraude, en
-particulier en utilisant, en mettant à disposition ou en transmettant des
-moyens interdits, la direction de l'Ecole l'exclut de la session d'examen.
-L'examen est réputé échoué pour l'ensemble des branches.
+Art. 18 La durée de validité des crédits pour la promotion en 2 ème année
+est de deux ans.
 
 Promotion
 a) Conditions
 
-Art. 30 Les conditions de réussite de l'examen et de promotion en 2ème
-année sont :
-a) obtenir une moyenne générale supérieure ou égale à 4;
-b) ne pas obtenir plus de trois notes de promotion inférieures à 4;
-c) ne pas obtenir une note de promotion inférieure à 3;
-d) obtenir tous les crédits de réussite pour les branches sans note.
+Art. 19 Pour la promotion en 2ème année, l'étudiant doit obtenir 10 crédits
+au minimum.
 
-b) Calcul des
-notes de
-promotion
+b) Crédits non
+acquis
 
-Art. 31 Les notes de promotion sont établies de la manière suivante :
-a) pour les branches dans lesquelles il y a un examen écrit ou oral, elle
-correspond à la moyenne arithmétique de la note de l'année et de la note
-d'examen;
-b) pour les branches dans lesquelles il y a un examen écrit et oral, elle
-correspond à la moyenne arithmétique de la note de l'année et de la
-moyenne arithmétique des notes des examens écrit et oral;
-c) pour les branches sans examen, la note de promotion est la note de
-l'année;
-d) pour les branches appartenant à un même domaine de compétences
-("analyse, conception, modélisation" et "algorithmes et programmation"), la
-note de promotion résulte de la moyenne arithmétique des notes de ces
-branches établies conformément à la lettre a.
+Art. 20 1 L'étudiant qui n'obtient pas le nombre de crédits nécessaires pour
+la promotion peut passer une remédiation dans les branches dont la
+moyenne se situe entre 3,0 et 3,9.
+2 Pour les branches dont la moyenne est inférieure à 3,0, l'étudiant doit
+
+répéter la branche, suivre à nouveau la totalité de l'enseignement de celleci et effectuer les évaluations concernées.
+3 Les notes nouvellement acquises remplacent les anciennes.
+
+c) Remédiation
+
+Art. 21 1 La remédiation consiste en un examen écrit ou oral.
+2 Elle peut avoir lieu pour trois branches au plus et concerner deux modules
+
+au maximum.
+3 La remédiation ne peut être passée qu'une seule fois par branche. La
+
+répétition de la branche ne donne plus droit à la remédiation.
+
+5
+
+413.323.1
+
+SECTION 5 : Validation des modules de la 2ème année en vue du
+stage en entreprise
+Branches et
+modules de
+diplôme
+
+Art. 22 Le suivi des branches, les résultats obtenus aux travaux écrits ou
+oraux ainsi que lors des travaux pratiques déterminent l'acquisition des
+crédits. Les modules regroupant les branches enseignées durant la 2ème
+année qui entrent en considération pour la validation de la formation sont
+les suivants :
+
+
+
+
+
+
+
+
+
+
+
+systèmes et réseaux;
+systèmes de gestion de bases de données;
+approche objet;
+génie logiciel;
+développements web;
+organisation de l'entreprise;
+gestion d'entreprise;
+économie d'entreprise;
+gestion opérationnelle;
+spécialisations.
+
+Organisation et
+déroulement
+
+Art. 23 Au terme de la 2ème année de formation, la récapitulation des
+crédits est établie sur la base des conditions décrites à l'article 11. La
+direction de la division, sur proposition du collège des maîtres, décide si
+l'étudiant est autorisé à commencer le stage ou s'il doit suivre des mesures
+de remédiation.
+
+Validité des
+crédits
+
+Art. 24 La durée de validité des crédits en vue du départ en stage est de
+deux ans.
+
+Départ en stage
+et travail de
+diplôme
+a) Conditions
+
+Art. 25 Pour pouvoir réaliser le stage en entreprise et débuter son travail
+de diplôme, l'étudiant doit obtenir 10 crédits au minimum.
+
+b) Crédits non
+acquis
+
+Art. 26 Les articles 20 et 21 s'appliquent par analogie lorsque l'étudiant
+n'obtient pas le nombre de crédits nécessaires.
+SECTION 6 : Stage, travail de diplôme et obtention du diplôme
+
+Obtention du
+diplôme
+
+Art. 27 1 Les conditions pour l'obtention du diplôme sont :
+a) obtenir la validation du stage en entreprise;
 
 6
 
 413.323.1
+b) obtenir au minimum la note 4 au travail de diplôme.
+2 La vérification de ces conditions est effectuée au cours de l'examen final.
 
-Moyenne
-générale
+Stage en
+entreprise
 
-Art. 32 La moyenne générale de promotion est la moyenne arithmétique des
-notes de promotion obtenues conformément à l'article 31.
+Art. 28 1 Le stage en entreprise, d'une durée minimale de neuf semaines,
+a pour but de mettre en pratique les connaissances et compétences
+acquises par l'étudiant.
+2 L'organisation et le suivi du stage sont du ressort de l'Ecole, qui collabore
 
-Non-promotion
+à cette fin avec un répondant désigné par l'entreprise.
+3 La
 
-Art. 33 1 L'étudiant qui ne remplit pas les conditions de promotion répète
-l'année au terme de laquelle il a échoué.
-2
+validation du stage s'appuie sur le rapport de suivi de stage établi
+conjointement par les répondants de l'Ecole et de l'entreprise, sur le bilan
+de stage rédigé par l'étudiant, ainsi que sur la présentation de ce bilan par
+l'étudiant au cours de l'examen final.
+4 L'étudiant qui n'obtient pas la validation du stage doit refaire un stage
 
-Il doit suivre la totalité de l'enseignement s'il a échoué avec une moyenne
-générale inférieure à 4. En cas de moyenne générale égale ou supérieure à 4,
-il est dispensé de l'enseignement des branches dans lesquelles il a obtenu
-une note de promotion d'au moins 5.
+dans les deux ans.
+Travail de
+diplôme
 
-Répétition de
-l'examen
-préliminaire
+Art. 29 1 Le travail de diplôme permet de contrôler si, dans un cadre défini
+et dans un laps de temps limité, l'étudiant est capable de mener à chef un
+projet ou une étude d'une manière claire, rationnelle et conforme aux
+besoins de la pratique.
+2 Il est en principe réalisé durant le stage en entreprise. Le sujet du travail,
 
-3
+proposé par l'étudiant, doit être validé par l'Ecole. La réalisation d’un travail
+de diplôme qui n'est pas en relation directe avec l’entreprise peut être
+autorisée.
+3 Le travail de diplôme est examiné par deux experts, dont l'un externe à
 
-Les notes nouvellement acquises remplacent les anciennes.
-
+l'Ecole. Ceux-ci sont désignés par la direction de la division.
 4
 
-L'étudiant ne peut répéter l'année qu'une seule fois.
+La note finale du travail de diplôme est calculée sur la base de
+l'évaluation du dossier remis par l'étudiant et de l'évaluation de la défense
+orale du travail.
+Examen final
 
-Art. 34 1 L'étudiant non-promu repasse l'examen préliminaire dans son
-ensemble s'il a obtenu une moyenne générale inférieure à 4. S'il a obtenu une
-moyenne générale égale ou supérieure à 4, il ne repasse que les branches
-dans lesquelles il a obtenu une note de promotion inférieure à 5.
-2
+Art. 30 1 L'examen final permet de contrôler si l'étudiant a acquis les
+connaissances nécessaires à la pratique de la profession, ainsi que les
+compétences pour conduire un projet concret dans le domaine de
+l'informatique de gestion.
+2 Au cours de l'examen final, l'étudiant présente le bilan de son stage et
 
-L'examen préliminaire ne peut être répété qu'une seule fois lors d'une
-session ordinaire, au plus tôt une année et au plus tard deux ans après
-l'échec à l'examen.
-Examen
-complémentaire
-
-Art. 35 L'étudiant qui n'a pas obtenu l'attestation requise dans les branches
-sans note doit se présenter, à ses frais, à un examen complémentaire.
-SECTION 5 : Examen final et obtention du diplôme
-
-Notes de l'année
-a) Moyenne
-
-Art. 36 Les notes de l'année sont la moyenne arithmétique simple des notes
-obtenues durant les troisième et quatrième semestres d'études.
-
-b) Branches
-sans note
-(séminaires et
-cours blocs)
-
-Art. 37 Pour les branches sans note, l'étudiant doit obtenir l'attestation que
-les séminaires et les applications pratiques ont été suivis d'une manière
-régulière et, le cas échéant, qu'un travail personnel jugé suffisant a été
-présenté.
-
+procède à la défense orale de son travail de diplôme.
 7
 
 413.323.1
 
-Examen final
-a) But
+3 L'examen final est organisé par l'Ecole. Il est mené par deux experts au
 
-Art. 38 L'examen final permet de contrôler si, dans les branches enseignées,
-l'étudiant a assimilé les connaissances indispensables à la prise en charge de
-tâches complexes dans les domaines de l'informatique et de la gestion.
+moins, dont l'un externe à l'Ecole.
+Participation à
+l'examen final
 
-b) Branches
+Art. 31 1 L'examen final doit avoir lieu dans un délai de 12 mois à compter
+de l'obtention des crédits autorisant le départ en stage.
+2 A moins qu'elle ne soit dûment justifiée, en particulier par un certificat
 
-Art. 39 1 Le candidat subit un examen final écrit dans les branches
-suivantes :
-−
-−
-−
-−
-−
-−
-−
-−
-−
-−
-−
-−
-2
-
-−
-−
-−
-−
-−
-c) Organisation
-et déroulement
-
-analyse, conception, modélisation;
-algorithmes et programmation;
-conception et gestion de sites;
-machines et systèmes d'exploitation;
-organisation et gestion de projets;
-réseaux, internet et intranet;
-sécurité des systèmes d'information;
-anglais;
-comptabilité et finances;
-droit;
-gestion d'entreprise;
-mathématiques et statistiques.
-Il subit en outre un examen oral dans les disciplines suivantes :
-analyse, conception et modélisation;
-conception et gestion de sites;
-télécommunications et téléphonie;
-anglais;
-droit.
-
-Art. 40 1 L'examen final est organisé par l'Ecole. Tous les travaux sont
-examinés par deux experts, dont l'un en principe externe à l'Ecole, désignés
-par la direction.
-2
-
-La matière des différentes épreuves, la durée des examens et les moyens
-auxiliaires autorisés figurent dans le programme remis aux candidats au plus
-tard un mois avant le début de l'examen.
-d) Participation
-obligatoire
-
-Art. 41 1 La participation à l'examen final est obligatoire au terme du
-quatrième semestre. Sauf absence dûment justifiée, la non-participation est
+médical en cas de maladie ou d'accident, l'absence à l'examen est
 assimilée à un échec.
+Fraude
+
+Art. 32 Toute fraude ou tentative de fraude lors de la procédure de
+qualification entraîne l'exclusion immédiate du candidat. Ce dernier est
+réputé avoir échoué.
+
+Echec au travail
+de diplôme
+
+Art. 33 1 Si la note obtenue au travail de diplôme est inférieure à 4, les
+experts décident si le travail peut faire l'objet d'une remédiation ou si un
+nouveau travail doit être réalisé.
+2 En cas de réalisation d'un nouveau travail, une nouvelle période est fixée
+
+d'un commun accord entre la direction de la division et l'étudiant. La
+présentation du nouveau travail doit intervenir dans un délai de deux ans à
+partir de l'examen final.
+3 Le travail de diplôme ne peut être répété qu'une seule fois.
+
+SECTION 7 : Voies de droit, dispositions transitoires et finales
+
+Voies de droit
+
+Art. 34 Les décisions prises en vertu du présent règlement sont sujettes à
+opposition et à recours conformément aux dispositions du Code de
+procédure administrative4).
+
+Dispositions
+transitoires
+
+Art. 35 1 Les évaluations et acquis obtenus par les étudiants avant l'entrée
+en vigueur du présent règlement font l'objet d'une reconnaissance
+d'équivalence par la direction de la division. Pour la suite de leur formation,
+le nouveau règlement est appliqué.
 2
 
-L'abandon de la formation en cours d'année est également assimilé à un
-échec.
+Des décisions portant sur les équivalences sont prises en cas de
+changement du plan de formation.
 
 8
 
 413.323.1
 
-e) Finance
-d'examen
+3 L'ancien droit est applicable aux étudiants qui passeront l'examen final en
 
-Art. 42 1 Pour les étudiants réguliers de l'Ecole, la finance d'examen est
-comprise dans l'écolage.
-2
+automne 2013 et, le cas échéant, également en cas de répétition de
+l'examen.
+Abrogation
 
-Pour les candidats entrés à l'Ecole en cours de formation, la finance de base
-est fixée par la direction de l'établissement; le prix facturé est en principe
-calculé en fonction du nombre de semestres passés à l'Ecole.
-f) Maladie ou
-accident
+Art. 36 Le règlement du 23 février 2004 concernant l'organisation et la
+formation à l'Ecole supérieure jurassienne d'informatique de gestion (ESIG)
+est abrogé.
 
-Art. 43 1 L'étudiant qui ne peut se présenter à l'examen pour cause de
-maladie ou d'accident est tenu de produire un certificat médical. A défaut, il
-est réputé avoir échoué.
-2
+Entrée en
+vigueur
 
-L'étudiant passe les branches dans lesquelles il n'a pu se présenter en
-principe lors de la prochaine session officielle. Il peut toutefois, moyennant
-une participation aux frais, demander l'organisation d'une session spéciale
-dans un délai raisonnable.
-g) Fraude
+Art. 37 Le présent règlement prend effet le 1er septembre 2012.
+Delémont, le 13 mars 2013
 
-Art. 44 Si un candidat se rend coupable d'inconvenance ou de fraude, en
-particulier en utilisant, en mettant à disposition ou en transmettant des
-moyens interdits, la direction de l'Ecole l'exclut de la session d'examen.
-L'examen est réputé échoué pour l'ensemble des branches.
+DEPARTEMENT DE LA FORMATION,
+DE LA CULTURE ET DES SPORTS
+La Ministre : Elisabeth Baume-Schneider
 
-Travail de
-diplôme
-a) But
+1)
+2)
+3)
+4)
 
-Art. 45 Le travail de diplôme permet de contrôler si, dans un cadre défini,
-l'étudiant est capable, dans un laps de temps limité, de mener à chef un projet
-ou une étude d'une manière claire, rationnelle et conforme aux besoins de la
-pratique.
-
-b) Modalités
-
-Art. 46 La direction de l'Ecole définit dans un règlement les objectifs et le
-cadre détaillé pour l'exécution du travail de diplôme.
-
-Obtention du
-diplôme
-a) Conditions
-d'obtention
-
-Art. 47 Les conditions de réussite de l'examen final et d'obtention du diplôme
-sont :
-a) obtenir une moyenne générale supérieure ou égale à 4;
-b) ne pas obtenir plus de trois notes de diplôme inférieures à 4;
-c) ne pas obtenir de note de diplôme inférieure à 3;
-d) obtenir au minimum la note 4 au travail de diplôme;
-e) obtenir tous les crédits de réussite pour les branches sans note.
+RS 412.101.61
+RSJU 413.323
+RSJU 412.11
+RSJU 175.1
 
 9
 
 413.323.1
 
-b) Calcul des
-notes finales en
-général
-
-Art. 48 Les notes finales sont établies de la manière suivante :
-
-c) Calcul des
-notes finales
-pour les
-branches de
-même domaine
-
-Art. 49 Pour les branches ci-après, la note finale est calculée de la manière
-suivante :
-
-d) Notes de
-diplôme et
-moyenne
-générale
-
-1
-Art. 50
-La note de diplôme correspond à la note finale établie
-conformément aux articles 48 et 49.
-
-a) pour les branches dans lesquelles il y a un examen écrit ou oral, elle
-correspond à la moyenne arithmétique de la note de l'année et de la note
-d'examen;
-b) pour les branches dans lesquelles il y a un examen écrit et oral, elle
-correspond à la moyenne arithmétique de la note de l'année et de la
-moyenne arithmétique des notes des examens écrit et oral;
-c) pour les branches sans examen, la note finale est la note de l'année;
-d) pour les branches qui ne sont plus enseignées en 2ème année, la note
-finale est la note obtenue lors de la promotion en 2ème année;
-e) pour les branches appartenant à un même domaine de compétences, la
-note finale est calculée conformément à l'article 49.
-
-a) pour les branches "analyse, conception, modélisation", "algorithmes et
-programmation", "bases de données" et "architectures distribuées", il est
-calculé une moyenne arithmétique des quatre branches, formée de la
-moyenne de chacune des branches "analyse, conception, modélisation",
-"algorithmes et programmation", établie conformément à l'article 48, lettre
-a, de la note de promotion de la branche "bases de données" et de la note
-de l'année de la branche "architectures distribuées";
-b) pour les branches "bureautique utilisation" et "bureautique assistance", il
-est calculé la moyenne arithmétique de la note de promotion de la
-première et de la note de l'année de la seconde;
-c) pour les branches "organisation et gestion de projets" et "gestion
-documentaire", il est calculé la moyenne arithmétique formée de la
-moyenne de la branche "organisation et gestion de projets", établie
-conformément à l'article 48, lettre a, et de la note de l'année de la branche
-"gestion documentaire";
-d) pour les branches "réseaux, internet et intranet" et "télécommunications et
-téléphonie", il est calculé la moyenne arithmétique formée de la moyenne
-de chacune des deux branches, établie conformément à l'article 48,
-lettre a.
-
-2
-
-La moyenne générale de diplôme est la moyenne arithmétique des notes de
-diplôme.
-
 10
-
-413.323.1
-
-Echec
-
-Art. 51 1 L'étudiant qui a échoué à l'examen répète l'année au terme de
-laquelle il a échoué.
-2
-
-Il doit suivre la totalité de l'enseignement s'il a échoué avec une moyenne
-générale inférieure à 4. En cas de moyenne générale égale ou supérieure à 4,
-il est dispensé de l'enseignement des branches dans lesquelles il a obtenu
-une note finale d'au moins 5.
-3
-
-Répétition de
-l'examen
-
-Les notes nouvellement acquises remplacent les anciennes.
-
-Art. 52 1 L'étudiant qui a échoué à l'examen repasse ce dernier dans son
-ensemble s'il a obtenu une moyenne générale inférieure à 4. S'il a obtenu une
-moyenne générale égale ou supérieure à 4, il ne repasse que les branches
-dans lesquelles il a obtenu une note finale inférieure à 5.
-2
-
-L'examen final ne peut être répété qu'une seule fois lors d'une session
-ordinaire, au plus tôt une année et au plus tard deux ans après l'échec à
-l'examen.
-Examen
-complémentaire
-
-Art. 53 L'étudiant qui n'a pas obtenu l'attestation requise dans les branches
-sans note doit se présenter, à ses frais, à un examen complémentaire.
-
-Répétition du
-travail de
-diplôme
-
-Art. 54 1 Le travail de diplôme ne peut être répété qu'une seule fois.
-2
-
-Une nouvelle période est fixée d'un commun accord entre la direction de
-l'Ecole et l'étudiant. La présentation du nouveau travail doit intervenir dans un
-délai de deux ans après l'échec.
-3
-
-Si l'étudiant échoue à l'examen et au travail de diplôme, il doit répéter les
-branches de l'examen et le travail de diplôme sur une même année scolaire.
-SECTION 6 : Ecolage
-Ecolage
-
-Art. 55 1 Les étudiants paient un écolage semestriel dont le montant est fixé
-par le Département de l’Economie; à l’écolage s’ajoute une contribution au
-frais de matériel d’enseignement.
-2
-
-Les étudiants domiciliés en dehors du Canton sont soumis aux conventions
-existantes ou devront s’acquitter d’une contribution fixée par le Département
-de l’Economie.
-11
-
-413.323.1
-
-SECTION 7 : Voies de droit et disposition finale
-Voies de droit
-
-Art. 56 1 Les décisions prises en vertu du présent règlement sont sujettes à
-opposition et à recours conformément aux dispositions du Code de procédure
-administrative3).
-2
-
-Le recours contre les décisions des organes de l'Ecole est adressé au
-Département de l'Economie.
-
-Entrée en
-vigueur
-
-Art. 57 Le présent règlement prend effet le 1er octobre 2003.
-Delémont, le 23 février 2004
-
-DEPARTEMENT DE L'ECONOMIE
-Le ministre : Jean-François Roth
-
-1)
-2)
-3)
-
-RS 412.115.0
-RSJU 413.323
-RSJU 175.1
-
-12
