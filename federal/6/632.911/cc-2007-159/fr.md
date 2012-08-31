@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120601-fr-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er juin 2012)
+du 16 mars 2007 (Etat le 1er septembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -44,7 +44,7 @@ Préférences tarifaires généralisées
 duits originaires de pays en développement.
 2 Ils ne sont octroyés que sur présentation des preuves de l’origine conformément
 
-aux dispositions de l’ordonnance du 17 avril 1996 relative aux règles d’origine3.
+aux dispositions de l’ordonnance du 30 mars 2011 relative aux règles d’origine3.
 Art. 44
 
 Contingents tarifaires
@@ -62,7 +62,8 @@ RS 632.91
 2
 RS 632.10
 3
-RS 946.39
+RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin
+2004 sur les publications officielles (RS 170.512).
 4
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7053).
@@ -147,7 +148,7 @@ Coopération administrative
 
 1 L’entraide administrative et la coopération administrative sont régies par les art. 38
 
-à 45 de l’ordonnance du 17 avril 1996 relative aux règles d’origine8.
+à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine8.
 2 Le DFE peut suspendre toutes les préférences tarifaires octroyées à un pays bénéfi-
 
 ciaire si celui-ci n’accorde pas sa coopération administrative en matière de contrôle
@@ -192,12 +193,14 @@ Art. 11
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
+
 8
 9
 10
 11
 
-RS 946.39
+RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin
+2004 sur les publications officielles (RS 170.512).
 RS 946.201
 [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2,
 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
@@ -244,7 +247,6 @@ AO
 AR
 AZ
 BA
-BB
 BD
 BF
 BH
@@ -261,7 +263,6 @@ Angola
 Argentine
 Azerbaïdjan
 Bosnie et Herzégovine
-Barbade
 Bangladesh
 Burkina Faso
 Bahreïn
@@ -274,10 +275,17 @@ X
 
 BT
 BY
+BZ
+CD
 
 Bhoutan
 Bélarus
+Belize
+République démocratique
+du Congo
+République centrafricaine
 
+CF
 12
 
 4
@@ -291,19 +299,18 @@ X
 X
 X
 Les droits de douane préférentiels des
-nos 0901.1200/2200 (café) et 1701
-(sucres de canne ou de betterave et
-saccharose chimiquement pur, à l’état
-solide) du tarif des douanes suisses ne
-sont pas applicables aux marchandises
-originaires de ce pays.
+numéros 0901.1200/2200 (café) et
+1701 (sucres de canne ou de betterave
+et saccharose chimiquement pur, à
+l’état solide) du tarif des douanes
+suisses ne sont pas applicables aux
+marchandises originaires de ce pays.
+X
+X
 X
 
-Nouvelle teneur selon le ch. I al. 1 de l’O du 10 juin 2011, en vigueur depuis le
-1er juillet 2011 (RO 2011 2541 3781). Selon l’O du 9 mai 2012, l’entrée en vigueur pour
-l’Ukraine est fixée au 1er juin 2012 (RO 2012 2749). Pour l’Arabie saoudite, le Bahreïn et
-Oman (RO 2011 2539), la date d’entrée en vigueur sera fixée ultérieurement. Mise à jour
-selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331, 2012 1507).
+Nouvelle teneur selon le ch. I de l’O du 15 août 2012, en vigueur depuis le 1er sept. 2012
+(RO 2012 4331).
 
 632.911
 
@@ -313,19 +320,12 @@ A
 
 B
 
-BZ
-CD
-CF
 CG
 CI
 CK
 CM
 CN
 
-Belize
-République démocratique
-du Congo
-République centrafricaine
 République du Congo
 Côte d’Ivoire
 Iles Cook
@@ -347,6 +347,10 @@ FM
 GA
 GD
 GE
+GH
+GM
+GN
+GQ
 
 Costa Rica
 Cuba
@@ -363,16 +367,15 @@ Micronésie
 Gabon
 Grenade
 Géorgie
+Ghana
+Gambie
+Guinée
+Guinée équatoriale
 
 C
 
 D E
 
-X
-
-X
-
-X
 X
 Les droits de douane préférentiels des
 chap. 50 à 64 du tarif des douanes
@@ -384,11 +387,12 @@ hygiéniques, couches et langes pour
 bébés et articles similaires, en matières
 textiles) ne sont pas applicables aux
 marchandises originaires de ce pays ou
-territoire, à l’exclusion des marchandises des numéros ex 5007.2010 (tissus
-de pongée, habutaï, honan, shantung,
-corah et tissus similaires d’ExtrêmeOrient, de soie pure, non mélangés de
-bourre de soie, de déchets de bourre de
-soie ou d’autres textiles),
+territoire, à l’exclusion des marchandises des numéros ex 5007.2010
+(tissus de pongée, habutaï, honan,
+shantung, corah et tissus similaires
+d’Extrême-Orient, de soie pure, non
+mélangés de bourre de soie, de déchets
+de bourre de soie ou d’autres textiles),
 5101.1100/1900, 5307.2000,
 5310.1000/9000, 5607.9020,
 ex 5608.9000 (produits en jute et en
@@ -402,19 +406,23 @@ X
 X
 
 X
+X
+X
+
+X
+
+X
 
 5
 
 632.911
 
+Régime tarifaire en faveur des pays en voie de développement
+
 A
 
 B
 
-GH
-GM
-GN
-GQ
 GT
 GW
 GY
@@ -433,10 +441,6 @@ KM
 KN
 KP
 
-Ghana
-Gambie
-Guinée
-Guinée équatoriale
 Guatemala
 Guinée-Bissau
 Guyana
@@ -453,19 +457,26 @@ Cambodge
 Kiribati
 Comores
 Saint-Kitts-et-Nevis
-Corée du Nord
+République populaire
+démocratique de Corée
 
 KZ
 LA
 LC
+LK
+LR
+LY
+MD
 
 Kazakhstan
 Laos
 Sainte-Lucie
+Sri Lanka
+Libéria
+Libye
+Moldova
 
 6
-
-Régime tarifaire en faveur des pays en voie de développement
 
 C
 
@@ -473,17 +484,7 @@ D E
 
 X
 X
-X
 
-X
-
-X
-
-X
-
-X
-
-X
 X
 X
 X
@@ -499,11 +500,12 @@ hygiéniques, couches et langes pour
 bébés et articles similaires, en matières
 textiles) ne sont pas applicables aux
 marchandises originaires de ce pays ou
-territoire, à l’exclusion des marchandises des numéros ex 5007.2010 (tissus
-de pongée, habutaï, honan, shantung,
-corah et tissus similaires d’ExtrêmeOrient, de soie pure, non mélangés de
-bourre de soie, de déchets de bourre de
-soie ou d’autres textiles),
+territoire, à l’exclusion des marchandises des numéros ex 5007.2010
+(tissus de pongée, habutaï, honan,
+shantung, corah et tissus similaires
+d’Extrême-Orient, de soie pure, non
+mélangés de bourre de soie, de déchets
+de bourre de soie ou d’autres textiles),
 5101.1100/1900, 5307.2000,
 5310.1000/9000, 5607.9020,
 ex 5608.9000 (produits en jute et en
@@ -511,6 +513,7 @@ coco), 5701.1000/5703.9000,
 5705.0000, 5805.0000, 6305.1000,
 ex 6305.9000 (produits en coco).
 
+X
 X
 
 632.911
@@ -523,11 +526,6 @@ B
 
 C
 
-LK
-LR
-LY
-MD
-ME
 MG
 MH
 ML
@@ -563,19 +561,18 @@ SL
 SN
 SO
 SR
+SS
 ST
 SV
 SY
 TD
 TG
 TH
+TJ
+TK
+TL
+TM
 
-Sri Lanka
-Libéria
-X
-Libye
-Moldova
-Monténégro
 Madagascar
 X
 Iles Marshall
@@ -589,7 +586,6 @@ X
 Montserrat
 Maurice
 Maldives
-X
 Malawi
 X
 Malaisie
@@ -613,7 +609,7 @@ Paraguay
 Rwanda
 X
 Arabie saoudite
-Salomon
+Iles Salomon
 X
 Seychelles
 Soudan
@@ -626,6 +622,7 @@ X
 Somalie
 X
 Suriname
+Soudan du Sud
 Sao Tomé-et-Principe
 X
 El Salvador
@@ -635,6 +632,11 @@ X
 Togo
 X
 Thaïlande
+Tadjikistan
+Tokelau
+Timor-Leste
+X
+Turkménistan
 
 D E
 
@@ -642,9 +644,6 @@ X
 
 X
 
-X
-
-X
 X
 
 7
@@ -655,35 +654,17 @@ A
 
 B
 
-TJ
-TK
-TL
-TM
 TO
-TT
 TV
 TZ
-UA
 UG
 UY
 UZ
 VC
-VE
-VN
-VU
-WF
-WS
-XK
 
-Tadjikistan
-Tokelau
-Timor-Leste
-Turkménistan
 Tonga
-Trinité-et-Tobago
 Tuvalu
 Tanzanie
-Ukraine
 Ouganda
 Uruguay
 Ouzbékistan
@@ -694,14 +675,19 @@ Vanuatu
 Wallis-et-Futuna
 Samoa
 Kosovo
-
-YE
-ZM
-ZW
-
 Yémen
 Zambie
 Zimbabwe
+
+VE
+VN
+VU
+WF
+WS
+XK
+YE
+ZM
+ZW
 
 8
 
@@ -710,14 +696,11 @@ Régime tarifaire en faveur des pays en voie de développement
 C
 
 X
-
-X
-X
-X
-
 X
 X
 
+X
+X
 X
 X
 

@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120601-de-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Juni 2012)
+vom 16. März 2007 (Stand am 1. September 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -45,7 +45,7 @@ Ursprungserzeugnisse aus Entwicklungsländern gelten die Präferenzzollansätze 
 
 2 Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeug-
 
-nisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 17. April 19963 vorliegt.
+nisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 30. März 20113 vorliegt.
 Art. 44
 
 Zollkontingente
@@ -60,7 +60,7 @@ SR 632.91
 2
 SR 632.10
 3
-SR 946.39
+SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 4
 Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 7053).
@@ -149,7 +149,7 @@ Verwaltungszusammenarbeit
 
 1 Die Amtshilfe und die Verwaltungszusammenarbeit richten sich nach
 
-keln 38–45 der Ursprungsregelnverordnung vom 17. April 19968.
+keln 38–45 der Ursprungsregelnverordnung vom 30. März 20118.
 
 den Arti-
 
@@ -191,7 +191,7 @@ der Entwicklungsländer wird aufgehoben.
 9
 10
 
-SR 946.39
+SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 SR 946.201
 [AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
 2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9
@@ -240,7 +240,7 @@ angeschlossen haben und noch nicht entschuldet worden sind
 (Art. 6 Abs. 2)
 Aussetzungen von Zollpräferenzen
 (Art. 5 Abs. 4; Art. 2 Abs. 1 Zollpräferenzengesetz vom
-9. Okt. 1981)
+9. Oktober 1981)
 
 A
 
@@ -256,7 +256,6 @@ AO
 AR
 AZ
 BA
-BB
 BD
 BF
 BH
@@ -273,7 +272,6 @@ Angola
 Argentinien
 Aserbaidschan
 Bosnien und Herzegowina
-Barbados
 Bangladesch
 Burkina Faso
 Bahrain
@@ -283,6 +281,17 @@ Bolivien
 Brasilien
 
 X
+
+BT
+BY
+BZ
+CD
+
+Bhutan
+Belarus
+Belize
+Demokratische Republik
+Kongo
 
 12
 
@@ -301,12 +310,11 @@ sowie chemisch reine Saccharose, fest)
 des schweizerischen Zolltarifs sind auf
 Waren mit Ursprung in diesem Land
 nicht anwendbar.
+X
+X
 
-Fassung gemäss Ziff. I Abs. 1 der V vom 10. Juni 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2541 3781). Gemäss V vom 9. Mai 2012 wurde das Inkrafttreten für die Ukraine auf den 1. Juni 2012 festgelegt (AS 2012 2749). Die Änderung ist betreffend Bahrain,
-Oman und Saudi-Arabien (AS 2011 2539) noch nicht in Kraft getreten. Bereinigt gemäss
-Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit
-1. Jan. 2012 (AS 2011 3331, 2012 1507).
+Fassung gemäss Ziff. I der V vom 15. Aug. 2012, in Kraft seit 1. Sept. 2012
+(AS 2012 4331).
 
 5
 
@@ -320,10 +328,7 @@ B
 
 C
 
-BT
-BY
-BZ
-CD
+CF
 
 X
 
@@ -333,14 +338,9 @@ CK
 CM
 CN
 
-Bhutan
-Belarus
-Belize
-Kongo,
-Demokratische Republik
 Zentralafrikanische
 Republik
-Kongo, Republik
+Republik Kongo
 Côte d’Ivoire
 Cookinseln
 Kamerun
@@ -361,6 +361,9 @@ FM
 GA
 GD
 GE
+GH
+GM
+GN
 
 Costa Rica
 Kuba
@@ -377,29 +380,29 @@ Mikronesien
 Gabun
 Grenada
 Georgien
-
-CF
+Ghana
+Gambia
+Guinea
 
 6
-
-X
 
 D E
 
 X
-
-X
-X
 Die Präferenzansätze der
 Kapitel 50–64 des schweizerischen
 Zolltarifs (Spinnstoffe, Waren daraus
-und Schuhe) sowie der Nr. 9405.9912
-(Lampenschirme) sind auf Waren mit
-Ursprung in diesem Land nicht anwendbar, ausgenommen: Waren der
-Nrn. ex 5007.2010 (Pongée-, Habutai-,
-Honan-, Shantung- oder Corahgewebe
-und ähnliche ostasiatische Gewebe,
-ganz aus Seide, nicht mit Schappeseide, Bourretteseide
+und Schuhe) sowie der Nrn. 9405.9912
+(Lampenschirme) und ex 9619.0000
+(hygienische Binden und Tampons,
+Windeln für Kleinkinder und ähnliche
+Waren aus Spinnstoffen) sind auf
+Waren mit Ursprung in diesem Land
+nicht anwendbar, ausgenommen:
+Waren der Nrn. ex 5007.2010
+(Pongée-, Habutai-, Honan-, Shantung
+oder Corahgewebe und ähnliche ostasiatische Gewebe, ganz aus Seide,
+nicht mit Schappeseide Bourretteseide
 oder anderen Spinnstoffen gemischt),
 5101.1100/1900, 5307.2000,
 5310.1000/9000, 5607.9020,
@@ -413,6 +416,11 @@ X
 X
 
 X
+X
+
+X
+
+X
 
 632.911
 
@@ -422,9 +430,8 @@ A
 
 B
 
-GH
-GM
-GN
+C
+
 GQ
 GT
 GW
@@ -444,9 +451,6 @@ KM
 KN
 KP
 
-Ghana
-Gambia
-Guinea
 Äquatorialguinea
 Guatemala
 Guinea-Bissau
@@ -464,57 +468,58 @@ Kambodscha
 Kiribati
 Komoren
 St. Kitts und Nevis
-Korea (Nord-)
+Demokratische Volksrepublik Korea
+
+X
 
 KZ
 LA
 LC
 LK
+LR
+LY
+MD
 
 Kasachstan
 Laos
 St. Lucia
 Sri Lanka
-
-C
+Liberia
+Libyen
+Moldau
 
 D E
 
 X
 X
-X
 
-X
-
-X
-
-X
-
-X
-
-X
 X
 X
 X
 
 X
-Die Präferenzansätze der Kapitel
-50–64 des schweizerischen Zolltarifs
-(Spinnstoffe, Waren daraus und Schuhe) sowie der Nrn. 9405.9912 (Lampenschirme) und ex 9619.0000 (hygienische Binden und Tampons, Windeln
-für Kleinkinder und ähnliche Waren
-aus Spinnstoffen) sind auf Waren mit
-Ursprung in diesem Land nicht anwendbar, ausgenommen: Waren der
-Nrn. ex 5007.2010 (Pongée-, Habutai-,
-Honan-, Shantung- oder Corahgewebe
-und ähnliche ostasiatische Gewebe,
-ganz aus Seide, nicht mit Schappeseide
-Bourretteseide oder anderen Spinnstoffen gemischt), 5101.1100/1900,
-5307.2000, 5310.1000/9000,
-5607.9020,
+Die Präferenzansätze der
+Kapitel 50–64 des schweizerischen
+Zolltarifs (Spinnstoffe, Waren daraus
+und Schuhe) sowie der Nrn. 9405.9912
+(Lampenschirme) und ex 9619.0000
+(hygienische Binden und Tampons,
+Windeln für Kleinkinder und ähnliche
+Waren aus Spinnstoffen) sind auf
+Waren mit Ursprung in diesem Land
+nicht anwendbar, ausgenommen:
+Waren der Nrn. ex 5007.2010
+(Pongée-, Habutai-, Honan-, Shantung
+oder Corahgewebe und ähnliche ostasiatische Gewebe, ganz aus Seide,
+nicht mit Schappeseide Bourretteseide
+oder anderen Spinnstoffen gemischt),
+5101.1100/1900, 5307.2000,
+5310.1000/9000, 5607.9020,
 ex 5608.9000 (Jute und Kokosprodukte), 5701.1000/5703.9000,
 5705.0000, 5805.0000, 6305.1000,
 ex 6305.9000 (Kokosprodukte).
 
+X
 X
 
 7
@@ -529,12 +534,6 @@ B
 
 C
 
-D E
-
-LR
-LY
-MD
-ME
 MG
 MH
 ML
@@ -570,6 +569,7 @@ SL
 SN
 SO
 SR
+SS
 ST
 SV
 SY
@@ -577,11 +577,10 @@ TD
 TG
 TH
 TJ
+TK
+TL
+TM
 
-Liberia
-Libyen
-Moldau
-Montenegro
 Madagaskar
 Marshallinseln
 Mali
@@ -608,8 +607,8 @@ Pakistan
 Palau
 Paraguay
 Ruanda
-Saudiarabien
-Salomonen
+Saudi-Arabien
+Salomoninseln
 Seychellen
 Sudan
 St. Helena
@@ -617,25 +616,28 @@ Sierra Leone
 Senegal
 Somalia
 Suriname
-São Tomé und Principe
+Südsudan
+São Tomé und Príncipe
 El Salvador
 Syrien
 Tschad
 Togo
 Thailand
 Tadschikistan
-
-X
+Tokelau
+Timor-Leste
+Turkmenistan
 
 X
 
 8
 
+D E
+
 X
 X
 X
-X
-X
+
 X
 X
 X
@@ -658,6 +660,7 @@ X
 X
 
 X
+
 X
 
 632.911
@@ -668,32 +671,22 @@ A
 
 B
 
-TK
-TL
-TM
 TO
-TT
 TV
 TZ
-UA
 UG
 UY
 UZ
 VC
 
-Tokelau
-Timor-Leste
-Turkmenistan
 Tonga
-Trinidad und Tobago
 Tuvalu
 Tansania
-Ukraine
 Uganda
 Uruguay
 Usbekistan
-St. Vincent
-und die Grenadinen
+St. Vincent und die
+Grenadinen
 Venezuela
 Vietnam
 Vanuatu
@@ -717,8 +710,6 @@ ZW
 C
 
 D E
-
-X
 
 X
 X
