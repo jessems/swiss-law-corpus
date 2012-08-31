@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung"
 lang: "de"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/73699/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/73700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -168,13 +168,12 @@ II. Besondere Bestimmungen24
 Feste Vergütungen
 Art. 16.26
 1
-Die Mitglieder des Erziehungsrates, die Präsidenten der regionalen
-Schulaufsicht, der Präsident der Konferenz der regionalen Schulaufsichten,
-der Präsident der Sonderschulkommission, die Präsidenten von
-Berufsschulkommissionen, die Präsidenten der Waldräte sowie der Präsident
-und der Vizepräsident der Ethikkommission erhalten neben den Bezügen
-nach dieser Verordnung von der Regierung beschlossene feste jährliche
-Vergütungen.
+Die Mitglieder des Erziehungsrates, die Präsidenten und Vizepräsidenten
+sowie die Mitglieder der Rekursstellen Volksschule, der Präsident der
+Sonderschulkommission, die Präsidenten von Berufsschulkommissionen, die
+Präsidenten der Waldräte sowie der Präsident und der Vizepräsident der
+Ethikkommission erhalten neben den Bezügen nach dieser Verordnung von
+der Regierung beschlossene feste jährliche Vergütungen.
 
 2.27
 Art. 17. 28
@@ -182,8 +181,7 @@ Art. 17. 28
 
 Vergütungen für besondere Verrichtungen
 Art. 18. 29
-1
-Für nachstehende Arbeiten werden als Vergütungen ausgerichtet:
+1 Für nachstehende Arbeiten werden als Vergütungen ausgerichtet:
 Fr.
 
 a) Protokollführung, je Sitzung
@@ -199,8 +197,7 @@ c) Gesamtbericht von nebenamtlichen Lehrer- und Fachberatern
 
 Stundenentschädigung
 Art. 19. 33
-1
-Die Mitglieder der Bezirksschulräte, die nebenamtlichen Lehrer- und
+1 Die Mitglieder der Bezirksschulräte, die nebenamtlichen Lehrer- und
 Fachberater sowie die Mitglieder von Jugendschutzkommissionen mit
 individuellen Betreuungsaufgaben werden nach Stunden entschädigt, wenn
 der Zeitaufwand nicht mehr als vier Stunden beträgt.
@@ -216,10 +213,9 @@ Art. 20. 37
 III. Schlussbestimmungen
 Aufhebung bisherigen Rechtes
 Art. 21.
-
 1
-
 Es werden aufgehoben:
+
 a) die Verordnung über die Entschädigungen staatlicher Kommissionen und
 Experten vom 22. Januar 196338;
 b) die Verordnung über die Entschädigungen der Bezirksschulräte, der
@@ -227,8 +223,7 @@ Turnexperten, der Arbeitsschulinspektorinnen und der Betreuer junger
 Lehrer vom 22. Januar 196339;
 c) die Verordnung über die Entschädigungen der Jugendschutzkommissionen
 vom 22. Januar 196340;
-41
-d)
+d)41
 e)42
 f)43
 g)44
@@ -291,46 +286,81 @@ Experten im Bereich des Bevölkerungsschutzes
 
 Volkswirtschaftsdepartement
 
-210.0 Aufsichtskommission für die landwirtschaftliche Berufsbildung
-210.3 Fachkommission für das Gastwirtschaftsgewerbe
-210 Kantonale Bodenrechtskommission
-211.5 Kommission für den Arbeitsmarktfond
-211.9 Kommission für Fremdenverkehr
-212.3 Prüfungskommission für das Gastwirtschaftsgewerbe
-213.5 Vertreter des Kantons in der Kommission der Linthebene-Melioration
-216.0 Jägerprüfungskommission
-216.1 Wildschadenschätzer
+210.0
+210.3
+210
+211.5
+211.9
+212.3
+213.5
+216.0
+216.1
+
+Aufsichtskommission für die landwirtschaftliche Berufsbildung
+Fachkommission für das Gastwirtschaftsgewerbe
+Kantonale Bodenrechtskommission
+Kommission für den Arbeitsmarktfond
+Kommission für Fremdenverkehr
+Prüfungskommission für das Gastwirtschaftsgewerbe
+Vertreter des Kantons in der Kommission der Linthebene-Melioration
+Jägerprüfungskommission
+Wildschadenschätzer
+
 22
 
 Departement des Innern
 
-220.0 Prüfungskommission für Grundbuchverwalter
-220.5 ...
+220.0
+220.5
+220.9
 
-220.9 ...
-221.3 Kantonales Wahlbüro
-221.8 Kommission für Behindertenfragen
+Prüfungskommission für Grundbuchverwalter
+...
+...
+
+221.3
+
+Kantonales Wahlbüro
+
+221.8
+
+Kommission für Behindertenfragen
+
 23
 
 Bildungsdepartement
 
 230.0 Aufsichtskommissionen und Prüfungsexperten für Mittelschulen
-230.5 Mitglieder der regionalen Schulaufsichten
-230.9 ...
-231.2 Fachexperten für Augenscheine bei Beendigung der Anlehre
-231.5 Kantonale Sonderschulkommission
-231.6 Mitglieder von Berufsschulkommissionen und von Fachkommissionen an
+230.554 Mitglieder der Rekursstellen Volksschule
+230.9
+231.2
+231.5
+231.6
+231.7
+231.8
+232.5
+232.9
+233.3
+233.8
+234.2
+235.2
+
+...
+Fachexperten für Augenscheine bei Beendigung der Anlehre
+Kantonale Sonderschulkommission
+Mitglieder von Berufsschulkommissionen und von Fachkommissionen an
 Berufsschulen
-231.7 Mitglieder von Berufsberatungskommissionen
-231.8 Kommission für Berufsbildung
-232.5 Kommission für Turnen und Sport
-232.9 Fachexperten für Betriebsprüfungen und Zwischenprüfungen
-233.3 Patronatskommission für die Schweizerschule Rom
-233.8 Prüfungsexperten für die Lehrabschlussprüfungen in den allgemeinbildenden
+Mitglieder von Berufsberatungskommissionen
+Kommission für Berufsbildung
+Kommission für Turnen und Sport
+Fachexperten für Betriebsprüfungen und Zwischenprüfungen
+Patronatskommission für die Schweizerschule Rom
+Prüfungsexperten für die Lehrabschlussprüfungen in den allgemeinbildenden
 Fächern
-234.2 Stipendienkommission
-235.2 Aufsichtskommission und Prüfungsexperten für die Haushaltungsschule
+Stipendienkommission
+Aufsichtskommission und Prüfungsexperten für die Haushaltungsschule
 Broderhaus Sargans
+
 24
 
 ...
@@ -343,26 +373,43 @@ Finanzdepartement
 
 Baudepartement
 
-260.0 Wohnbaukommission
+260.0
+
+Wohnbaukommission
+
 27
 
 Sicherheits- und Justizdepartement
 
-270.0 Disziplinarkommission
-271.0 Zivilschutzausbildungskommission
+270.0
+
+Disziplinarkommission
+
+271.0
+
+Zivilschutzausbildungskommission
+
 28
 
 Gesundheitsdepartement
 
-280.0 Schulzahnpflegekommission
-281.0 Fachkommission Psychotherapeuten/Psychologen
-282.0 Schätzungsexperten für die Tierseuchenbekämpfung
-282.1 Tierversuchskommission
-282.2 Sachverständige für Tierschutz und Tierhaltung
-283.0 Rindvieh- und Kleinviehexperten
-284.0 AOC-Degustationskommission
+280.0
+281.0
+282.0
+282.1
+282.2
+283.0
+284.0
 
-Anhang C54
+Schulzahnpflegekommission
+Fachkommission Psychotherapeuten/Psychologen
+Schätzungsexperten für die Tierseuchenbekämpfung
+Tierversuchskommission
+Sachverständige für Tierschutz und Tierhaltung
+Rindvieh- und Kleinviehexperten
+AOC-Degustationskommission
+
+Anhang C55
 Taggeld von Fr. 125.(Art. 4 Abs. 1 der Verordnung)
 Alle Kommissionen und Experten, für die die Regierung keine andere
 Regelung getroffen hat
@@ -438,7 +485,8 @@ V zum EG zur eidg Waldgesetzgebung vom 7. November 2006, nGS 41-81
 (sGS 651.11); Abschnitt II Ziff. 4 des VI. Nachtrags zum GeschR vom
 30. Oktober 2007, nGS 42-101 (sGS 141.3); XI. Nachtrag vom 22. Januar
 2008, nGS 43-49; Abschnitt II Ziff. 2 des III. Nachtrags zur LaV vom
-17. August 2010, nGS 45-94 (sGS 610.11).
+17. August 2010, nGS 45-94 (sGS 610.11); XII. Nachtrag vom 28. August
+2012, nGS 47-112.
 2 Fassung gemäss X. Nachtrag.
 3 Fassung gemäss X. Nachtrag.
 4 Fassung gemäss X. Nachtrag.
@@ -464,13 +512,13 @@ Amtes, richten sich die Vergütungen nach SpesV, sGS 143.6.
 23 Fassung gemäss X. Nachtrag.
 24 Fassung gemäss XI. Nachtrag.
 25 Fassung gemäss XI. Nachtrag.
-26 Fassung gemäss XI. Nachtrag.
+26 Fassung gemäss XII. Nachtrag.
 27 Aufgehoben durch VIII. Nachtrag.
 28 Aufgehoben durch VIII. Nachtrag.
 29 Fassung gemäss VIII. Nachtrag.
 30 Fassung gemäss X. Nachtrag.
-31 Fassung gemäss X. Nachtrag.
 
+31 Fassung gemäss X. Nachtrag.
 32 Fassung gemäss X. Nachtrag.
 33 Fassung gemäss VIII. Nachtrag
 34 Eingefügt durch II. Nachtrag; aufgehoben durch VIII. Nachtrag.
@@ -494,4 +542,5 @@ die Gebühren und Entschädigungen in der Zivil- und Strafrechtspflege.
 51 Gegenstandslos infolge Aufhebung des Erlasses.
 52 Geändert durch XI. Nachtrag.
 53 Geändert durch III. Nachtrag LaV, sGS 610.11.
-54 Geändert durch VI. Nachtrag zum GeschR.
+54 Fassung gemäss XII. Nachtrag.
+55 Geändert durch VI. Nachtrag zum GeschR.
