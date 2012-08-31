@@ -1,0 +1,480 @@
+---
+jurisdiction: "TI"
+number: "563.200"
+title: "Regolamento della legge sulla collaborazione fra la Polizia cantonale e le Polizie comunali"
+lang: "it"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/130777/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23243"
+format: "pdf"
+---
+
+1.4.2.5.1
+Regolamento
+della legge sulla collaborazione fra la Polizia cantonale
+e le Polizie comunali
+(del 27 giugno 2012)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+richiamata la legge sulla collaborazione fra la Polizia cantonale e le Polizie comunali (LCPol) del
+16 marzo 2011,
+decreta:
+Regioni di polizia comunale
+(art. 7 LCPol)
+1Le otto regioni di polizia comunale stabilite nell’art. 7 cpv. 1 LCPol, in applicazione del
+Art. 1
+principio di coerenza territoriale (art. 7 cpv. 2 LCPol) e del principio di polizia di prossimità, si
+compongono dei comuni elencati nell’Allegato 1 al presente regolamento.
+2In ogni regione di polizia comunale, il servizio di polizia di prossimità è garantito da tutti i corpi di
+polizia comunale strutturati presenti nella stessa, mentre il coordinamento del servizio è di
+competenza del corpo di polizia del comune polo e del suo comandante (art. 6 LCPol).
+3È riservato il diritto ad interventi d’urgenza, effettuati sul territorio di una regione differente a
+quella d’appartenenza, segnatamente per osservazione diretta od indiretta dell’evento o
+coinvolgimento nello stesso, o su specifica richiesta della regione coinvolta o della polizia
+cantonale, quale autorità di coordinamento.
+Competenze e compiti
+delle polizie comunali
+(art. 3 LCPol)
+1Previa ratifica del Consiglio di Stato, i comuni polo, cui compete il coordinamento
+Art. 2
+regionale, con i comuni provvisti di un corpo di polizia strutturata, esercitano le competenze di
+polizia indicate nella Sezione A dell’Allegato 2 al presente regolamento, oltre a competenze di cui
+all’art. 107 della Legge organica comunale.
+2In ogni regione di polizia comunale, con il coordinamento del comune polo, tutti i corpi della
+stessa sono chiamati a garantire congiuntamente la presenza di un servizio di polizia di
+prossimità, basato su di un adeguato effettivo di polizia uniformata operativa («agenti», ai sensi
+dell’art. 3 LCPol) per l’adempimento sull’arco dell’intera giornata (24 ore) dei compiti di base di cui
+ai punti 1, 2, 3, 4 e 5.9 dell’Allegato 2 (Sezione A). Le regioni di polizia comunale sono tenute ad
+offrire al pubblico i servizi residuali della Sezione A dell’Allegato 2 unicamente durante gli orari di
+apertura degli uffici.
+3Ulteriori competenze, di cui alla Sezione B dell’Allegato 2, possono essere attribuite in base alla
+specifica struttura del corpo ed al grado di formazione del personale. L’eventuale delega non
+preclude l’intervento della polizia cantonale.
+4In caso di estensione di competenza, di cui al precedente capoverso, l’estensione avviene
+automaticamente ai comuni ed alle giurisdizioni comunali dei comuni convenzionati (art. 4 LCPol),
+e ciò perlomeno sino al primo termine di disdetta della relativa convenzione.
+5Le prestazioni di polizia, fornite sulla base delle competenze di cui al cpv. 1 o, in aggiunta, di cui
+al cpv. 3, devono rispettare il principio della parità di trattamento (per territori e cittadinanze
+toccate), senza discriminazione di sorta.
+6Per tutte le competenze di polizia giudiziaria concernenti reati minori e ricorrenti in applicazione
+del Codice di procedura penale, è necessario il preavviso favorevole della competente autorità di
+perseguimento penale (Ministero pubblico, Magistrato dei minorenni o Autorità amministrativa con
+competenza penale), salvo per quelle competenze direttamente conferite ai comuni da leggi
+speciali cantonali.
+Convenzione
+1I comuni sprovvisti di un corpo di polizia strutturato sono tenuti alla conclusione di una
+Art. 3
+convenzione (contratto di prestazione) con il comune polo, o con una polizia strutturata della
+propria regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati
+(parità di trattamento; art. 2 cpv. 5).
+
+1
+
+2I comuni sprovvisti di un corpo di polizia finanziano l’esecuzione dei compiti di sicurezza che
+
+concernono la loro giurisdizione territoriale, nel contesto regionale, con controprestazioni
+patrimoniali. Entità e natura delle controprestazioni patrimoniali vengono liberamente definite tra le
+parti, ritenuto il criterio fondamentale per cui l’entità del contributo deve poggiarsi su di una base
+calcolatoria pro-capite, per principio riferita alla popolazione residente in maniera permanente.
+Nella formula calcolatoria che porta all’identificazione del costo pro-capite delle prestazioni di
+polizia, le parti possono ritenere ulteriori criteri oggettivi, anche di tipo qualitativo.
+3In caso di disaccordo tra le parti in relazione alle controprestazioni patrimoniali, il fabbisogno di
+servizi di polizia finalizzato alla garanzia di un adeguato effettivo ai sensi dell’art. 2 cpv. 2,
+espresso in termini di agenti (art. 3 LCPol), ed il relativo costo pro-capite, vengono calcolati in
+base ad una formula fattoriale che ritenga quale elemento principale l’imputazione del territorio
+comunale e della popolazione residente ad uno spazio funzionale, così come individuato nella
+Scheda R1 del Piano Direttore cantonale, ritenuto un coefficiente massimo di fabbisogno di servizi
+di polizia di un agente di polizia uniformato operativo ogni 500 unità di popolazione residente
+permanente nelle zone centrali ed un coefficiente minimo di fabbisogno di servizi di polizia di un
+agente di polizia uniformato operativo ogni 2000 unità di popolazione residente permanente nelle
+zone di montagna.
+4Il Dipartimento delle istituzioni regola per mezzo di un’apposita direttiva i dettagli del modello
+calcolatorio fattoriale di cui al precedente capoverso, fondandolo su elementi quantitativi e
+qualitativi. Il modello calcolatorio fattoriale contenuto nella direttiva trova parimenti applicazione in
+caso di disaccordo tra le parti nell’ambito di un eventuale conferimento, successivo all’entrata in
+vigore della convenzione, di ulteriori competenze di polizia sulla base dell’art. 2 cpv. 3.
+5Ai corpi di polizia dei comuni polo ed ai corpi di polizia comunale strutturati sono di principio
+riconosciuti gli stessi rimborsi finanziari in vigore per la polizia cantonale. Il Dipartimento delle
+istituzioni regola con un’apposita direttiva i dettagli dei rimborsi finanziari per le deleghe di cui
+all’art. 2 cpv. 1 e, se del caso, delle singole deleghe di cui all’art. 2 cpv. 3.
+6Il Consiglio di Stato, prima di procedere alla ratifica di cui all’art. 3 cpv. 1 LCPol, verifica l’insieme
+delle convenzioni sottoscritte dal comune polo o dal comune avente una polizia strutturata,
+accertando l’assenza di un finanziamento eccessivo ad opera dei comuni convenzionati con lo
+stesso (art. 4 cpv. 3 LCPol).
+Revoca delle competenze
+1Qualora l’una o l’altra delle condizioni poste al momento della ratifica di cui all’art. 2
+Art. 4
+cpv. 1 non fossero più soddisfatte, il Consiglio di Stato può in qualsiasi momento decidere, su
+segnalazione o in base ad altri fondati motivi d’intervento, i provvedimenti adeguati per ovviare
+all’inadempienza riscontrata.
+2In caso di manifesta e ripetuta inadempienza, il Consiglio di Stato può revocare, immediatamente
+o con un congruo preavviso, l’esercizio delle competenze conferite.
+Corpi misti
+(art. 7 cpv. 5 e 6 LCPol)
+1I corpi di polizia composti da agenti di polizia cantonale e di polizia comunale, per
+Art. 5
+quanto attiene alla collaborazione e alla conduzione, soggiacciono alle condizioni poste dalla
+speciale convenzione sottoscritta fra Cantone e comuni interessati.
+2Gli agenti di polizia comunale sono soggetti al coordinamento del servizio, così come previsto
+all’art. 1 cpv. 2.
+3Il Dipartimento delle istituzioni è l’autorità competente a sottoscrivere le relative convenzioni a
+nome del Consiglio di Stato.
+4Il numero degli agenti di polizia cantonale non è conteggiato nei minimi di cui all’art. 3 cpv. 3.
+Contestazioni
+1Qualsiasi contestazione in relazione alla convenzione o alle conseguenze della
+Art. 6
+disdetta deve essere sottoposta ad un tentativo di conciliazione d’innanzi alla Sezione degli enti
+locali.
+2In assenza di conciliazione, decide il Consiglio di Stato in prima istanza (art. 15 LCPol).
+Norma transitoria
+1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
+Art. 7
+sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
+strutturato della medesima regione (art. 7 LCPol) o direttamente con il comune polo entro tre anni
+dall’entrata in vigore del presente regolamento.
+
+2
+
+2In caso di mancato adempimento a questo obbligo il Consiglio di Stato impone l’affiliazione del
+
+comune interessato ad un corpo di polizia comunale strutturato (art. 4 cpv. 4 LCPol), definendo
+contestualmente i costi per le prestazioni fornite.
+Entrata in vigore
+Art. 8
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi ed entra in vigore il 1° settembre 2012.
+
+Pubblicato nel BU 2012, 253.
+
+Allegato 1
+(art. 7 LCPol)
+Le otto regioni di polizia comunale con il relativo comune polo, sono così composte:
+REGIONE I (Mendrisiotto sud, comune polo Chiasso)
+Chiasso, Balerna, Breggia, Coldrerio, Morbio Inferiore, Novazzano, Vacallo.
+REGIONE II (Mendrisiotto nord, comune polo Mendrisio)
+Mendrisio, Arogno, Besazio, Bissone, Brusino Arsizio, Castel San Pietro, Ligornetto, Maroggia,
+Melano, Meride, Riva San Vitale, Rovio, Stabio.
+REGIONE III (Luganese, comune polo Lugano)
+Lugano, Agno, Alto Malcantone, Aranno, Astano, Bedano, Bedigliora, Bioggio, Bogno, Cademario,
+Cadempino, Cadro, Canobbio, Capriasca, Carona, Caslano, Certara, Cimadera, Collina d’Oro,
+Comano, Croglio, Cureglia, Curio, Grancia, Gravesano, Isone, Lamone, Magliaso, Manno, Massagno,
+Melide, Mezzovico Vira, Miglieglia, Monteceneri, Monteggio, Morcote, Muzzano, Neggio, Novaggio,
+Origlio, Paradiso, Ponte Capriasca, Ponte Tresa, Porza, Pura, Savosa, Sessa, Sonvico, Sorengo,
+Torricella Taverne, Valcolla, Vernate, Vezia, Vico Morcote.
+REGIONE IV (Bellinzonese sud, comune polo Giubiasco)
+Giubiasco, Cadenazzo, Camorino, Gudo, Pianezzo, Sant’Antonino, Sant’Antonio, Sementina.
+REGIONE V (Bellinzonese nord, comune polo Bellinzona)
+Bellinzona, Arbedo Castione, Claro, Gnosca, Gorduno, Lumino, Moleno, Monte Carasso, Preonzo.
+REGIONE VI (Locarnese est e Valle Maggia, comune polo Locarno)
+Locarno, Avegno Gordevio, Bosco Gurin, Brione sopra Minusio, Brione Verzasca, Campo
+Vallemaggia, Cavigliano, Cerentino, Cevio, Corippo, Cugnasco-Gerra, Frasco, Gambarogno,
+Gordola, Gresso, Isorno, Lavertezzo, Lavizzara, Linescio, Maggia, Mergoscia, Minusio, Mosogno,
+Muralto, Onsernone, Orselina, Sonogno, Tegna, Tenero-Contra, Vergeletto, Verscio.
+REGIONE VII (Locarnese ovest, comune polo Ascona)
+Ascona, Brissago, Centovalli, Losone, Ronco sopra Ascona.
+REGIONE VIII (Riviera, Blenio e Leventina, comune polo Biasca)
+Biasca, Acquarossa, Airolo, Bedretto, Blenio, Bodio, Cresciano, Dalpe, Faido, Giornico, Iragna,
+Lodrino, Osogna, Personico, Pollegio, Prato Leventina, Quinto, Serravalle, Sobrio.
+Allegato 2
+(art. 3 cpv. 2 LCPol)
+Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
+A) Compiti di base (conferiti automaticamente con l’entrata in vigore della LCPol e del
+RLCPol)
+1.
+
+Circolazione stradale
+(LCStr e relative
+Ordinanze)
+
+Condizioni
+
+3
+
+1.1
+
+1.2
+1.3
+
+1.4
+
+1.5
+
+2.
+2.1
+2.2
+2.3
+
+2.4
+
+2.5
+
+3.
+3.1
+3.2
+
+3.3
+3.4
+3.5
+
+3.6
+
+3.7
+
+4.
+
+Tutte le competenze
+previste dagli art. 8 cpv. 1
+lett. b) e 14 LACS e i
+compiti elencati all’art. 6
+RLACS
+Incidente della
+Incidente solo danni materiali con
+circolazione
+accertamento dei fatti.
+Disciplinamento generale Secondo la prassi usuale o in base
+e locale del traffico
+a singoli accordi specifici con la
+polizia cantonale, riservato l’art. 107
+LOC.
+Sequestro di veicoli, di
+Secondo quanto previsto dagli art.
+licenze di condurre e di
+54 cpv. 1 LCStr e 32 OCCS.
+circolazione
+Segnalazioni alla
+Secondo la prassi amministrativa
+competente autorità
+già in vigore e in applicazione
+amministrativa su motivi dell’art. 37 OCCS.
+di perdurante inattitudine
+alla guida
+Ordine pubblico in
+Condizioni
+generale
+Controllo d’identità
+In applicazione degli art. 215 cpv. 1
+lett. a) CPP e 25 cpv. 1 LPol.
+Controllo all’interno di
+In applicazione dell’art. 215 cpv. 2
+veicoli
+lett. d) CPP.
+Conflitti domestici (liti
+Solo come primo intervento, ad
+famigliari, ecc.)
+esclusione del seguito penale e
+l’eventuale misura di
+allontanamento che rimangono alla
+polizia cantonale, fatta salva la
+registrazione per il controllo di tutti
+gli interventi effettuati.
+Servizio d’ordine
+Secondo le disposizioni previste dai
+pianificato in occasione rispettivi comandi.
+di manifestazioni
+pubbliche
+Mantenimento dell’ordine Secondo le disposizioni usuali o
+in occasione di
+accordi particolari con la polizia
+manifestazioni a rischio cantonale a dipendenza delle
+di violenza
+circostanze.
+Altri interventi particolari Condizioni
+Rinvenimento di cadavere Solo come primo intervento per
+assicurare i luoghi e le tracce.
+Scomparsa di persona
+Solo come primo intervento in
+coordinamento con la polizia
+cantonale.
+Infortuni domestici
+Solo come primo intervento per
+assicurare i luoghi e le tracce.
+Infortuni sul lavoro
+Solo come primo intervento per
+assicurare i luoghi e le tracce.
+Interventi per ricoveri
+Come intervento in supporto alla
+coatti di persone
+competente autorità decidente
+bisognose di assistenza (medici, autorità tutorie ed altre
+psichiatrica
+previste dall’art. 20 LASP).
+Allagamenti e
+Solo come primo intervento per
+scoscendimenti
+assicurare i luoghi, le tracce e la
+sicurezza pubblica.
+Incendi, esplosioni e
+Solo come primo intervento per
+inquinamenti
+assicurare i luoghi, le tracce e la
+sicurezza pubblica.
+Contravvenzione alla
+Secondo le vigenti disposizioni
+
+4
+
+LStup
+
+della normativa cantonale e gli
+accordi particolari con la
+competente autorità di
+perseguimento penale.
+5.
+Attività amministrative
+Condizioni
+5.1 Ricezione di denunce per Secondo la prassi usuale già in
+smarrimento di oggetti
+vigore.
+e/o furto o smarrimento di
+documenti d’identità
+5.2 Ricezione di querele allo Secondo quanto previsto dall’art.
+sportello e servizio di
+301 CPP, trasmettendo poi la
+consulenza all’utente
+querela alla polizia cantonale.
+5.3 Sequestro di targhe per
+Esecuzione e trasmissione alla
+ordine della Sezione
+Sezione circolazione del rapporto
+circolazione
+sull’avvenuto atto di sequestro.
+5.4 Notifica di atti ufficiali
+In applicazione dell’art. 85 cpv. 2
+CPP o su specifiche indicazioni
+dell’autorità richiedente.
+5.5 Esecuzione dello sfratto Secondo le relative disposizioni di
+legge.
+5.6 Controlli vari su ordine
+Secondo le indicazioni specifiche
+dell’autorità cantonale
+stabilite di caso in caso dall’Autorità
+competente
+di perseguimento penale.
+5.7 Rapporti e segnalazioni
+Se richiesti o dalle circostanze o da
+varie a autorità cantonali doveri d’ufficio, oppure su esplicita
+richiesta dell’autorità cantonale
+competente.
+5.8 Controlli e inchieste in
+Secondo le disposizioni dell’autorità
+materia di LStr
+cantonale competente.
+5.9 Tutte le competenze
+previste dall’art. 36 Lear e
+86 RLear
+5.10 Controlli e inchieste in
+materia di legge di
+applicazione della legge
+federale sul commercio
+ambulante (art. 3)
+5.11 Controlli, inchieste e
+sequestri in materia di
+legge concernente la
+raccolta di funghi (art. 5)
+B) Compiti ulteriormente conferibili (solo con apposita e specifica delega singola del
+Consiglio di Stato, d’intesa con la competente autorità di perseguimento penale)
+6.
+6.1
+6.2
+6.3
+6.4
+6.5
+6.6
+6.7
+
+Reati del CP perseguiti a Condizioni
+querela di parte
+Lesioni semplici (art. 123 Quelle fissate nella decisione di
+cifra 1 CP)
+delega.
+Vie di fatto (art. 126 cpv. 1 Quelle fissate nella decisione di
+CP)
+delega.
+Furto di lieve entità (art. Quelle fissate nella decisione di
+139 cifra 1 e 172ter CP)
+delega.
+Danneggiamento (art. 144 Quelle fissate nella decisione di
+cpv. 1 CP)
+delega.
+Diffamazione (art. 173 CP) Quelle fissate nella decisione di
+delega.
+Calunnia (art. 174 CP)
+Quelle fissate nella decisione di
+delega.
+Ingiuria (art. 177 CP)
+Quelle fissate nella decisione di
+delega.
+
+5
+
+6.8
+
+Abuso di impianti di
+telecomunicazioni (art.
+179septies CP)
+6.9 Minaccia (art. 180 cpv. 1
+CP)
+6.10 Violazione di domicilio
+(art. 186 CP)
+6.11 Esibizionismo (art. 194
+CP)
+7.
+Altri reati
+7.1 Inchieste per infrazione
+(semplice e bagatellare)
+alla LStup
+7.2 Competenza
+contravvenzionale in
+materia di legge di
+applicazione della legge
+federale sul commercio
+ambulante
+
+Quelle fissate nella decisione di
+delega.
+Quelle fissate nella decisione di
+delega.
+Quelle fissate nella decisione di
+delega.
+Quelle fissate nella decisione di
+delega.
+Condizioni
+Quelle fissate nella decisione di
+delega.
+Quelle fissate nella decisione di
+delega.
+
+LEGENDA
+CP: codice penale svizzero del 21 dicembre 1937
+CPP:
+codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura
+penale)
+LCStr:
+legge federale sulla circolazione stradale del 19 dicembre 1958
+OCCS:
+ordinanza sul controllo della circolazione stradale del 28 marzo 2007
+LACS:
+legge di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul
+traffico pesante del 24 settembre 1985
+RLACS: regolamento della legge cantonale di applicazione alla legislazione federale sulla
+circolazione stradale del 2 marzo 1999
+LPol:
+legge sulla polizia del 12 dicembre 1989
+LStr:
+legge federale sugli stranieri del 16 dicembre 2005
+Lear:
+legge sugli esercizi alberghieri e sulla ristorazione del 1. giugno 2010
+RLear:
+regolamento della legge sugli esercizi alberghieri e sulla ristorazione del 16 marzo
+2011
+LStup:
+legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre 1951 (Legge
+sugli stupefacenti)
+LOC:
+legge organica comunale del 10 marzo 1987
+LASP:
+legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
+Lorp:
+legge sull’ordine pubblico del 29 maggio 1941
+
+6
