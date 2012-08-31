@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Gewährung von Ausbildungsbeiträgen"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/94700/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/94702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -95,10 +95,10 @@ structure sport-arts-formation, l’apprentissage et la formation secondaire
 II, le calcul se fait en utilisant le barème «bourse»;
 b) pour les formations initiales de degré tertiaire et les formations dans une
 école privée, le calcul se fait en utilisant le barème «bourse» pour l’octroi
-des bourses et le barème « prêt » pour l’octroi des prêts; les 80 pour cent du
-montant ressortant du calcul avec le barème «bourse» et les 20 pour cent
+des bourses et le barème «prêt» pour l’octroi des prêts; le 80 pour cent du
+montant ressortant du calcul avec le barème «bourse» et le douze pour cent
 du montant ressortant du calcul avec le barème «prêt» seront alloués; les
-montants cumulés n’excéderont pas les maximums fixés à l’annexe I;
+montants cumulés n’excéderont pas les maximums fixés à l’annexe I; 1
 c) pour le temps de formation dépassant de plus de deux semestres la durée
 réglementaire des études, pour le perfectionnement professionnel en cours
 d’emploi, pour les deuxièmes formations universitaires, les formations
@@ -286,21 +286,29 @@ entrer en vigueur le 1er juillet 2011.
 Ainsi arrêté en Conseil d'Etat, à Sion, le 24 juin 2011.
 Le président du Conseil d’Etat: Jacques Melly
 Le chancelier d’Etat: Philipp Spörri
+Intitulé et modifications
+1
+
+Modification du 20.06.2012
+
+Publication
+BO No 27/2011
+BO No 27/2012
+
+Entrée en
+vigueur
+1.07.2011
+1.09.2012
 
 416.100
 -6-
 
-Annexe I
+I
 Montants maximums alloués
 
 Les montants maximums alloués à titre de bourses et de prêts
 d’études sont les suivants:
 Genre de formation
-
-Montants maximums
-servant de base aux
-calculs
-
 a) la préparation à la formation, à la condition
 qu’elle débute après l’achèvement de la scolarité
 obligatoire;
@@ -310,29 +318,41 @@ d’une structure sport-arts-formation;
 l’apprentissage;
 la formation secondaire du deuxième degré;
 - sur place
-3'400 francs
 - repas de midi à la maison avec frais de
-4'300 francs
 déplacement
 - repas de midi à l’extérieur
-6'100 francs
 - pension et logement hors de la famille
-9'300 francs
 - pension et logement hors du canton
-12'000 francs
 b) étudiants de la HEVs et des écoles du canton
 assimilées;
 - sur place
-5'000 francs
+
+Montants maximums
+servant de base aux
+calculs
+
+3'400 francs
+4'300 francs
+6'100 francs
+9'300 francs
+12'000 francs
+4'000 francs 1
+
 - repas de midi à la maison avec frais de
-6'000 francs
 déplacement
 - repas de midi à l’extérieur
-8'500 francs
+
+5'000 francs 1
+
 - pension et logement hors de la famille
-14'700 francs
+
+13'700 francs 1
+
 c) formation tertiaire hors du canton
-16'000 francs
+
+7'500 francs 1
+15'000 francs 1
+
 d) dans les cas où des apprentis ou des étudiants suivent une formation pour
 laquelle un écolage de plus de 6'000 francs est exigé, le montant
 maximum est augmenté du 75 pour cent de la part de cet écolage,
@@ -345,11 +365,12 @@ territoire du canton.
 416.100
 -7-
 
-Annexe II
-Tableau de la contribution des parents
+II
+Tableau de la contribution des parents 1
 Revenu déterminant en
 francs
-26'000
+20'000
+25'000
 30'000
 35'000
 40'000
@@ -364,52 +385,45 @@ francs
 85'000
 90'000
 95'000
-100'000
-105'000
-110'000
-115'000 et plus
+100'000 et plus
 
 Powered by TCPDF (www.tcpdf.org)
 
 Contribution des parents en francs
 Barème «bourse»
-278
-1'533
-3'280
-5'100
-6'982
-9'110
-12'202
-15'502
-18'986
-22'313
-25'296
-28'899
-32'899
-37'149
-41'649
-46'149
-50'649
-55'149
-50 %
+1'955
+3'908
+5'861
+7'832
+10'232
+13'492
+16'944
+20'308
+23'676
+26'879
+30'499
+34'599
+38'949
+43'449
+47'949
+52'449
+55 %
 
 Barème «prêt»
-222
-1'226
-2'624
-4'080
-5'585
-7'288
-9'761
-12'401
-15'188
-17'850
-20'236
-23'119
-26'319
-29'719
-33'319
-36'919
-40'519
-44'119
-40 %
+1'564
+3'126
+4'688
+6'265
+8'185
+10'793
+13'555
+16'246
+18'940
+21'503
+24'399
+27'679
+31'159
+34'759
+38'359
+41'959
+44 %
