@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "913.1"
 title: "Loi sur les améliorations structurelles"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/45871/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/45872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8567"
 format: "pdf"
 ---
@@ -52,13 +52,15 @@ l'aménagement du territoire.
 
 2
 
-Les améliorations structurelles comprennent les améliorations foncières
-ainsi que les constructions rurales.
+Les améliorations structurelles comprennent les améliorations foncières,
+les constructions rurales ainsi que d'autres projets visant le but de
+l'alinéa 1.21)
 3
 
 La présente loi régit les améliorations foncières individuelles et
-collectives, les améliorations foncières forestières ainsi que les
-constructions rurales entreprises avec l'aide des pouvoirs publics.
+collectives, les améliorations foncières forestières, les constructions
+rurales ainsi que les autres améliorations structurelles entreprises avec
+l'aide des pouvoirs publics.21)
 Améliorations
 foncières
 intercantonales
@@ -70,14 +72,14 @@ sur territoire jurassien.
 Autorités
 compétentes
 
-Art. 3 1 Les améliorations foncières et les constructions rurales réalisées
-avec l'aide des pouvoirs publics, de même que leur entretien, sont placés
-sous la surveillance du Gouvernement qui l'exerce par le Département de
-l'Economie.
+Art. 3 1 Les améliorations foncières, les constructions rurales et les autres
+améliorations structurelles réalisées avec l'aide des pouvoirs publics, de
+même que leur entretien, sont placés sous la surveillance du
+Gouvernement qui l'exerce par le Département de l'Economie.21)
 2
 
 Le Service de l'économie rurale est le service officiel compétent en
-matière d'améliorations foncières et de bâtiments agricoles.
+matière d'améliorations structurelles.21)
 3
 
 Lorsqu'il s'agit d'entreprises forestières, le Département de
@@ -104,15 +106,15 @@ cadastrales.
 
 La collaboration des autorités administratives est gratuite dans le cadre
 de leur activité de surveillance et de coordination.
-4
-
-Les conflits d'intérêts et de compétence sont tranchés conformément au
-Code de procédure administrative7).
 
 2
 
 913.1
 
+4
+
+Les conflits d'intérêts et de compétence sont tranchés conformément au
+Code de procédure administrative7).
 Protection de la
 nature, du
 paysage et
@@ -129,19 +131,18 @@ Enquête
 publique et
 publication
 
-Art. 6 Les projets d'améliorations foncières et de bâtiments ruraux pour
-lesquels des subventions sont accordées sont mis à l'enquête publique et
-font l'objet d'une publication dans le Journal officiel.
+Art. 621) Les projets d'améliorations structurelles pour lesquels des
+subventions sont accordées sont mis à l'enquête publique et publiés
+conformément aux exigences posées par l'article 97 de la loi fédérale sur
+l'agriculture2).
 TITRE DEUXIEME : Subventions
 
 Principes
 
-1
-Art. 7
-L'Etat favorise les améliorations foncières, ainsi que la
-construction et l'amélioration de bâtiments agricoles, selon les dispositions
-de la loi fédérale sur l'agriculture et des ordonnances du Conseil fédéral
-qui s'y rapportent.
+Art. 7 1 L'Etat favorise les améliorations foncières, la construction et
+l'amélioration de bâtiments agricoles, ainsi que les autres améliorations
+structurelles, selon les dispositions de la loi fédérale sur l'agriculture2) et
+des ordonnances du Conseil fédéral qui s'y rapportent.21)
 2
 
 Il peut allouer des subventions dans les cas où la Confédération n'en
@@ -171,32 +172,49 @@ délimitation de zones8) servent de référence.
 Taux des
 subventions
 
-Art. 9 1 Le taux maximum pour les différentes améliorations est le suivant
-:
+Art. 9 1 Le taux maximal pour les différentes améliorations est le suivant :
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+g)
+h)
+i)22)
+j)22)
+
+Remaniements parcellaires
+Chemins agricoles et accès aux
+fermes
+Assainissements, drainages et
+irrigations
+Installations destinées à
+recueillir les engrais naturels
+Bâtiments ruraux, y compris
+fermes de colonisation
+Travaux de protection et de
+remise en état de terres
+cultivées
+Fromageries et installations
+d'écrémage
+Alimentation en eau et électricité
+Projets de développement
+régional au sens de l'article 93,
+alinéa 1, lettre c, LAgr2)
+Bâtiments de petites entreprises
+artisanales au sens de l'article
+93, alinéa 1, lettre d, LAgr2)
+
 Plaine
 
 Zone des collines
 Zone de montagne I
 
-a) Remaniements parcellaires
-b) Chemins agricoles et accès aux
-fermes
-c) Assainissements, drainages et
-irrigations
-d) Installations destinées à recueillir les
-engrais naturels
-e) Bâtiments ruraux, y compris fermes
-de colonisation
-f) Travaux de protection et de remise
-en état de terres cultivées
-g) Fromageries et installations
-d'écrémage
-h) Alimentation en eau et électricité
-
 Zones de
-montagn
-e
-ll-lll
+montagne ll-lll
 
 (en %)
 
@@ -249,11 +267,23 @@ ll-lll
 40
 45
 
+34
+
+37
+
+40
+
+0
+
+22
+
+22
+
 2
 
 Des subventions pour l'alimentation en eau et en électricité ne peuvent
-être octroyées en plaine qu'en liaison avec la construction de fermes de
-colonisation dans le cadre d'un remaniement parcellaire.
+être octroyées en plaine qu'en faveur d'exploitations de cultures spéciales
+et de fermes de colonisation sises hors de la zone à bâtir.21)
 3
 
 S'il s'agit d'alimentation en eau, l'ensemble des subventions cantonales
@@ -272,15 +302,15 @@ Demande
 
 Art. 10 1 La demande de subvention est adressée par écrit au Service de
 l'économie rurale.
-2
-
-Le requérant présente, selon les directives du Service de l'économie
-rurale, un projet accompagné des indications nécessaires.
 
 4
 
 913.1
 
+2
+
+Le requérant présente, selon les directives du Service de l'économie
+rurale, un projet accompagné des indications nécessaires.
 3
 
 Le Service de l'économie rurale s'assure que le projet est rationnel et qu'il
@@ -332,15 +362,15 @@ conditions
 Art. 15 Les subventions sont liées à des charges et à des conditions
 imposées par le Département de l'Economie ou par le Gouvernement.
 
+5
+
+913.1
+
 Notification des
 décisions
 
 Art. 16 Le Service de l'économie rurale notifie par écrit aux bénéficiaires
 les décisions de la Confédération et du Canton.
-
-5
-
-913.1
 
 Révocation ou
 modification de
@@ -398,6 +428,10 @@ Art. 22 Les travaux sont adjugés conformément à la loi concernant les
 marchés publics10) et à l'ordonnance concernant l'adjudication des
 marchés publics11).
 
+6
+
+913.1
+
 Versement des
 subventions
 a) Acomptes
@@ -405,10 +439,6 @@ a) Acomptes
 Art. 23 Des acomptes peuvent être versés au prorata des travaux déjà
 exécutés et selon les crédits disponibles, sur présentation d'une estimation
 des dépenses établie par l'ingénieur ou l'architecte.
-
-6
-
-913.1
 
 b) Décompte
 final
@@ -463,15 +493,14 @@ du Code civil suisse est seule en mesure d'exécuter une amélioration
 foncière, elle doit s'organiser en une collectivité de droit public cantonal et
 former un syndicat d'améliorations foncières.
 
-Périmètre
-
-Art. 30 1 L'ensemble des terrains englobés dans l'entreprise constitue le
-périmètre.
-
 7
 
 913.1
 
+Périmètre
+
+Art. 30 1 L'ensemble des terrains englobés dans l'entreprise constitue le
+périmètre.
 2
 
 Le périmètre s'étend à une région pourvue de limites naturelles ou
@@ -521,14 +550,14 @@ b) le projet de statuts;
 c) l'avant-projet;
 d) le devis provisoire.
 
+8
+
+913.1
+
 Opposition
 
 Art. 34 1 Il peut être formé opposition au périmètre pour cause de violation
 d'intérêts privés ou publics.
-
-8
-
-913.1
 2
 
 L'opposition, écrite et motivée, est remise au secrétariat communal
@@ -585,15 +614,15 @@ l'assemblée constitutive.
 Vote
 
 Art. 38 1 L'assemblée décide de la création du syndicat par un vote.
-2
-
-Cette décision engage les propriétaires quant à l'élaboration et au
-principe de la réalisation du projet.
 
 9
 
 913.1
 
+2
+
+Cette décision engage les propriétaires quant à l'élaboration et au
+principe de la réalisation du projet.
 Ayants droit
 au vote
 
@@ -645,15 +674,14 @@ intéressés possédant plus de la moitié du terrain.
 Statuts, organes
 
 Art. 43 1 Constitué, le syndicat acquiert la personnalité juridique.
-2
-
-L'assemblée adopte les statuts et élit les organes statutaires ainsi que le
-directeur technique et un notaire consultant.
 
 10
 
 913.1
+2
 
+L'assemblée adopte les statuts et élit les organes statutaires ainsi que le
+directeur technique et un notaire consultant.
 Approbation
 
 Art. 44 Le Gouvernement approuve le périmètre et les statuts. Il publie la
@@ -1753,48 +1781,53 @@ Le vice-chancelier : Jean-Claude Montavon
 913.1
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
 
 RS 210
 RS 910.1
+3)
 RS 725.11
+4)
 RS 921.0
+5)
 RS 913.1
+6)
 RSJU 910.1
+7)
 RSJU 175.1
+8)
 RS 912.1
+9)
 RSJU 752.41
+10)
 RSJU 174.1
+11)
 RSJU 174.11
+12)
 RS 211.412.11
+13)
 RSJU 325.1
+14)
 RSJU 190.11
+15)
 RS 281.1
+16)
 RSJU 211.1
+17)
 RSJU 172.356
+18)
 RSJU 701.1
-1er septembre 2001
+19) er
+1 septembre 2001
+20)
 Nouvelle teneur selon le ch. XV de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
 depuis le 1er juin 2012
+21)
+Nouvelle teneur selon le ch. I de la loi du 20 juin 2012, en vigueur depuis le
+1er septembre 2012
+22)
+Introduite par le ch. I de la loi du 20 juin 2012, en vigueur depuis le 1er septembre 2012
+2)
 
 29
 
