@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.366"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.366/versions/1019/show_as_json"
+version: "2012-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.366/versions/1020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20874"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Pädagogischen Hochschule Zentralschwei
 
 (PHZ-Gebührenverordnung)
 
-Vom 18. Dezember 2008 (Stand 1. September 2009)
+Vom 18. Dezember 2008 (Stand 1. September 2012)
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahmegebühren betragen:
 
-- a) Diplomstudien ohne Masterstudium Schulische Heilpädagogik
+- a) \* Diplomstudien
 - b) Masterstudium Schulische Heilpädagogik
 
 <sup>2</sup> Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des Studiengangs keine zusätzliche Aufnahmegebühr erhoben.
@@ -186,12 +186,14 @@ GS 30, 65
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 18.12.2008 | 01.09.2009 | Erlass | Erstfassung | GS 30, 65 |
+| 22.06.2012 | 01.09.2012 | Art. 2 Abs. 1, a) | geändert | GS 31, 581 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2008 | 01.09.2009 | Erstfassung | GS 30, 65 |
+| Art. 2 Abs. 1, a) | 22.06.2012 | 01.09.2012 | geändert | GS 31, 581 |
 
 [^1]: BGS 414.361
 [^2]: GS 27, 727
