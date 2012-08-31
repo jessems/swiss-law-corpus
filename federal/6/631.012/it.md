@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120801-it-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° agosto 2012)
+del 4 aprile 2007 (Stato 1° settembre 2012)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -742,11 +742,11 @@ dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei
 31 gen. 2011 (RU 2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011
 3717), dell’O del DFF dell’11 ago. 2011 (RU 2011 3895), delle O del DFF del
 26 ott. 2011 (RU 2011 5017), del 28 nov. 2011 (RU 2011 5917), delle O della DGD del
-28 nov. 2011 (RU 2011 5921), del 21 dic. 2011 (RU 2012 349), del 30 gen. 2012 (RU
-2012 701), del 29 feb. 2012 (RU 2012 953), del 27 mar. 2012 (RU 2012 1603), del
+28 nov. 2011 (RU 2011 5921), del 21 dic. 2011 (RU 2012 349), del 30 gen. 2012
+(RU 2012 701), del 29 feb. 2012 (RU 2012 953), del 27 mar. 2012 (RU 2012 1603), del
 25 apr. 2012(RU 2012 2395), del DFF del 27 apr. 2012 (RU 2012 2581), della DGD del
-29 mag. 2012 (RU 2012 3135), del 26 giu. 2012 (RU 2012 3779) e del 27 lug. 2012, in
-vigore dal 1° ago. 2012 (RU 2012 4171).
+29 mag. 2012 (RU 2012 3135), del 26 giu. 2012 (RU 2012 3779) e del 27 lug. 2012
+(RU 2012 4171) e del 27 ago. 2012, in vigore dal 1° set. 2012 (RU 2012 4581).
 RS 632.10 all.
 
 11
@@ -1532,11 +1532,9 @@ di frumento segalato o di triticale, mondati o perlati
 29 22 – – – di miglio
 
 29 22 – – – di miglio
-1104.
+.
 
-29 32
-
-Altri cereali lavorati di orzo
+29 32 – – – di orzo
 
 29 32 – – – di orzo
 29 99 – – – di altri cereali
@@ -1618,7 +1616,7 @@ l’alimentazione umana
 ––.20
 
 10.—
-9.60
+9.––
 
 10.—
 10.—
