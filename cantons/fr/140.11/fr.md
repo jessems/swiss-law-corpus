@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/22169/fr"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/22170/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -66,13 +66,15 @@ pour faciliter la rédaction du procès-verbal ; il enregistre en outre les déb
 si un membre de l’assemblée le demande et que sa proposition est agréée
 par le cinquième des membres présents. Ces enregistrements peuvent être
 effacés après que l’approbation du procès-verbal est devenue définitive.
-3 Toute prise de son ou d’images, y compris celle qui est effectuée à titre
-privé, doit préalablement être annoncée à l’assemblée.
+3 Les prises de son ou d’images par des personnes privées ainsi que leur
+retransmission sont soumises à l’autorisation de l’assemblée.
+4 Toute prise de son ou d’images doit préalablement être annoncée à
+l’assemblée.
 Art. 4
-…
 
 b) Discussion
 
+…
 Art. 5
 
 Délégation de compétence financière relative aux ententes
@@ -83,8 +85,6 @@ engagé pour une entente intercommunale.
 2 Si l’entente intercommunale engendre des dépenses périodiques, le
 montant prévu à l’alinéa 1 est déterminé par les dépenses prévisibles des
 cinq premières années. Toutefois, si l’entente prévoit une durée de plus de
-cinq ans, les dépenses prévisibles jusqu’au premier terme de résiliation sont
-prises en considération.
 
 2
 
@@ -92,8 +92,9 @@ Communes – R
 
 140.11
 
+cinq ans, les dépenses prévisibles jusqu’au premier terme de résiliation sont
+prises en considération.
 3 Une entente intercommunale continue de déployer ses effets après la fin
-
 de la période administrative si elle reposait sur une délégation de
 compétence valable au moment de sa conclusion.
 4 Les dépenses prévisibles engendrées par les ententes intercommunales et
@@ -108,7 +109,9 @@ disposition des citoyens, du public et des médias, au secrétariat communal,
 au moins dix jours avant l’assemblée communale.
 2 Ils peuvent également être joints à la convocation.
 Art. 6
+
 Attributions du bureau (art. 15 al. 2 LCo)
+
 En cas de contestation, le bureau statue notamment sur les demandes
 suivantes :
 a) de récusation ;
@@ -123,13 +126,11 @@ Déroulement des délibérations (art. 16 LCo)
 1 Les délibérations se déroulent en suivant l’ordre des objets à traiter tel
 
 qu’il figure dans la convocation.
-Les propositions touchant l’ordre des objets à traiter sont à faire
+2 Les propositions touchant l’ordre des objets à traiter sont à faire
 immédiatement après l’annonce de ceux-là et à traiter immédiatement.
 3 Les projets de règlement doivent être mis en discussion article par article
 si un membre de l’assemblée le demande et que sa proposition est agréée
 par le cinquième des membres présents.
-2
-
 Art. 8
 
 Propositions et questions sous « Divers » (art. 17 LCo)
@@ -138,8 +139,6 @@ Propositions et questions sous « Divers » (art. 17 LCo)
 
 questions sur un objet de l’administration communale peuvent être faites
 oralement ou par écrit.
-2 Les propositions et questions formulées par écrit au préalable doivent être
-réitérées par leurs auteurs lors de l’assemblée.
 
 3
 
@@ -147,8 +146,10 @@ Communes – R
 
 140.11
 
-3 La proposition ou la question ainsi que la réponse du conseil communal
+2 Les propositions et questions formulées par écrit au préalable doivent être
 
+réitérées par leurs auteurs lors de l’assemblée.
+3 La proposition ou la question ainsi que la réponse du conseil communal
 sont inscrites dans le procès-verbal. Sur demande, le citoyen concerné en
 reçoit copie.
 Art. 9 et 10
@@ -173,7 +174,6 @@ b) Publicité du procès-verbal (art. 22 LCo)
 
 dès sa rédaction par toute personne qui le demande.
 2 Le procès-verbal est publié sur le site Internet de la commune dès sa
-
 rédaction ; toutefois :
 a) jusqu’à son approbation, une précision relative à son caractère
 provisoire doit être donnée ;
@@ -187,13 +187,11 @@ a) Entrée en matière
 L’assemblée vote en premier lieu, le cas échéant, les propositions de nonentrée en matière ou de renvoi.
 Art. 14bis b) Délibérations
 1 Lorsqu’un projet a été examiné par une commission, la parole est donnée
+
 au président ou au rapporteur de la commission ; le cas échéant, le
 rapporteur de la minorité défend les propositions de celle-là.
 2 Le représentant du conseil communal a ensuite la parole. Il l’a en premier
 lorsqu’il n’y a pas de commission.
-3 Pour le budget et les comptes, le représentant du conseil communal
-s’exprime le premier ; le président ou le rapporteur de la commission
-financière donne ensuite le préavis de celle-là.
 
 4
 
@@ -201,13 +199,20 @@ Communes – R
 
 140.11
 
+3
+
+Pour le budget et les comptes, le représentant du conseil communal
+s’exprime le premier ; le président ou le rapporteur de la commission
+financière donne ensuite le préavis de celle-là.
 Art. 14ter c) Rapport de minorité
 Lorsqu’un projet a été examiné par une commission et qu’une proposition
 minoritaire obtient au moins les deux cinquièmes des voix, la minorité peut
 désigner un rapporteur pour soutenir sa proposition devant l’assemblée
 communale ou le conseil général.
 Art. 15
+
 d) Ordre des votes
+
 1 La proposition du conseil communal est soumise en premier au vote.
 2 Lorsque la proposition du conseil communal obtient la majorité des voix,
 les autres propositions ne sont plus soumises à l’assemblée.
@@ -216,6 +221,7 @@ voix, on vote selon la même procédure d’abord sur la proposition de la
 commission et, le cas échéant, sur les autres propositions.
 4 Les communes peuvent toutefois, par un règlement de portée générale,
 prescrire un ordre des votes différent.
+
 2. Conseil général
 Art. 16
 
@@ -226,10 +232,10 @@ groupes représentés au conseil général.
 2 Les présidents des partis ou groupes présentent au bureau, par écrit, leurs
 propositions de candidats.
 Art. 17
+...
 
 b) Organisation
 
-...
 Art. 18
 
 c) Rapport de minorité
@@ -244,24 +250,19 @@ Elections (art. 46 LCo)
 les bulletins blancs et les bulletins nuls n’étant pas comptés. Au deuxième
 tour, la majorité relative suffit.
 2 En cas d’égalité des voix, le président procède au tirage au sort.
-Art. 20 et 21
-...
-
 5
 
 Communes – R
 
-Art. 22
-
 140.11
 
+Art. 20 et 21
+...
+Art. 22
 Renvoi (art. 51bis LCo)
-
 1 Pour le reste, les dispositions des articles 2 et 3, 6 à 8 et 11 à 15 du
-
 présent règlement sont applicables par analogie au conseil général.
 2 Les tâches dévolues au conseil communal par l’article 13 sont exercées
-
 par le bureau.
 Art. 23
 
@@ -298,15 +299,14 @@ présence, défraiement) ;
 g) prévention des conflits internes et procédure de règlement ;
 h) conditions de retrait d’avoirs bancaires et de remboursement des
 placements (art. 40) ;
-i) mesures d’organisation du travail et mesures préventives en matière de
-sécurité financière ;
-
 6
 
 Communes – R
 
 140.11
 
+i) mesures d’organisation du travail et mesures préventives en matière de
+sécurité financière ;
 j) règlement des compétences en matière de visa des pièces justificatives
 (art. 43b) ;
 k) remise des affaires à la fin du mandat (information aux successeurs,
@@ -332,44 +332,43 @@ c) Rapport étroit d’alliance
 
 Le rapport d’alliance est étroit jusqu’au deuxième degré inclusivement.
 Art. 28
+
 d) Rapport étroit d’obligation ou de dépendance
+
 Il y a rapport étroit d’obligation ou de dépendance, notamment :
 a) entre le tuteur et le pupille ;
 b) entre le curateur et la personne sous curatelle ;
 c) entre le conseil légal et la personne sous conseil légal ;
 d) entre personnes qui vivent dans le même ménage.
 Art. 29
-
 e) Décision sur l’obligation de se récuser
-
 1 L’intéressé doit se récuser d’office.
 2 Le conseil communal veille à l’application des règles de récusation.
 3 Lorsque l’obligation de se récuser est contestée, le conseil communal dans
 son ensemble, toutefois sans l’intéressé, a qualité pour décider de
 l’obligation de se récuser.
-
 Art. 30
+
 f) Sortie de la salle de séance
+
 1 La personne récusée doit quitter la salle de séance avant toute délibération
+
 sur l’objet qui la concerne.
-2 ...
 
 7
 
 Communes – R
 
-Art. 31
-
 140.11
 
-g) Mention au procès-verbal
+2 ...
 
+Art. 31
+g) Mention au procès-verbal
 Le procès-verbal mentionne les noms des personnes récusées et les motifs
 de leur récusation.
 Art. 32
-
 Procès-verbal (art. 66 LCo)
-
 Le procès-verbal d’une séance du conseil communal doit être mis à
 disposition des conseillers avant la séance suivante ou bien lu au début de
 celle-ci.
@@ -394,11 +393,8 @@ a) Secrétaire
 Le secrétaire sortant remet à son successeur les documents commis à sa
 garde et l’informe sur le classement des dossiers et la tenue des archives.
 Art. 35
-
 b) Caissier
-
 1 Lorsque le caissier quitte sa fonction, le conseil communal procède ou fait
-
 procéder à une remise de caisse et fait dresser un inventaire des documents
 qui sont remis au nouveau caissier.
 2 Les documents non remis au successeur sont répertoriés et intégrés aux
@@ -412,7 +408,6 @@ c) Remise de caisse
 au moins :
 a) les noms des personnes présentes, le lieu et la date de la remise ;
 b) le solde en caisse et celui du compte de chèques postaux ;
-c) l’état détaillé des créances et des dettes ;
 
 8
 
@@ -420,6 +415,7 @@ Communes – R
 
 140.11
 
+c) l’état détaillé des créances et des dettes ;
 d) la balance intermédiaire.
 L’inventaire des documents est joint au procès-verbal.
 2 Le procès-verbal signé est communiqué au caissier sortant, au nouveau
@@ -463,14 +459,10 @@ interdit.
 retrait d’avoirs bancaires ou de remboursement de placements doivent être
 signées par le syndic ou son remplaçant et par le caissier ou le secrétaire.
 Art. 41
-
 c) Renseignements
-
 1 Le caissier communique au conseil communal, d’office ou sur requête, les
-
 renseignements utiles à une saine gestion.
 2 Il peut demander à être entendu par le conseil communal.
-
 9
 
 Communes – R
@@ -500,12 +492,8 @@ principales décisions du conseil communal, les travaux importants de
 l’administration communale, les collaborations intercommunales et les
 éventuels établissements communaux.
 3 L’article 42b est en outre réservé.
-Art. 42b
-
-b) Site Internet
-
+Art. 42b b) Site Internet
 1 Les communes disposent, seules ou en commun avec d’autres, d’un site
-
 Internet sur lequel elles publient et mettent à jour au moins les informations
 et documents mentionnés à l’alinéa 2.
 2 Les sites Internet des communes contiennent notamment :
@@ -598,7 +586,7 @@ leur compétence décisionnelle.
 2 Dans les autres cas, les règles de compétence définies à l’article 42e sont
 applicables.
 Art. 42g c) Réponses aux demandes d’accès à un document
-La commune saisie d’une demande d’accès à un document officiel
+1 La commune saisie d’une demande d’accès à un document officiel
 détermine si elle est compétente pour y répondre ; les articles 17 et 18 de
 l’ordonnance du 14 décembre 2010 sur l’accès aux documents (OAD) sont
 applicables.
@@ -607,8 +595,6 @@ a) par l’administration communale, lorsqu’elles ne soulèvent pas de
 difficultés particulières au sens de l’article 8 OAD ;
 b) conformément aux règles de compétence définies à l’article 42e, dans
 les autres cas.
-1
-
 Art. 42h
 
 Présence de tiers lors de séances à huis clos
@@ -690,10 +676,10 @@ b) Pièces justificatives
 
 écrite, munie du visa de contrôle de la personne compétente.
 2 A défaut de précision dans le règlement d’organisation, la pièce doit être
-
 visée par le conseiller communal chargé du dicastère concerné.
+
 Art. 43c Plan financier (art. 86d LCo)
-Le conseil communal établit un plan financier sur cinq ans, prenant
+1 Le conseil communal établit un plan financier sur cinq ans, prenant
 notamment en compte l’évolution des chiffres des cinq dernières années
 comptables. Ce plan doit répertorier :
 a) les comptes par nature ou les chapitres du compte de fonctionnement.
@@ -709,7 +695,6 @@ amortissements et les éventuelles charges d’exploitation ;
 d) les apurements effectués des charges et produits uniques ou qui n’ont
 pas de caractère structurel.
 1bis Les autres planifications pluriannuelles sont prises en compte.
-1
 
 14
 
@@ -720,14 +705,11 @@ Communes – R
 2 Le plan financier est mis à jour en fonction des dernières informations
 
 connues, mais au moins une fois par année.
-Les services de l’Etat et les associations de communes communiquent
+3 Les services de l’Etat et les associations de communes communiquent
 régulièrement aux communes les données pouvant avoir une influence sur les
 plans financiers de ces dernières, notamment les mises à jour du plan
 financier de l’Etat et des éventuels plans financiers des associations de
 communes.
-
-3
-
 Art. 44
 
 Budget (art. 87 et 88 LCo)
@@ -743,6 +725,7 @@ b) Procédure en cas de refus
 qu’il soumet à l’assemblée communale ou au conseil général dans un délai
 de soixante jours à partir du refus.
 2 Le conseil communal avise du refus le Service et le préfet.
+
 Art. 46
 c) Transmission (art. 88 al. 5 LCo)
 Le budget est transmis au Service et au préfet au plus tard quinze jours
@@ -801,11 +784,8 @@ durée de vie présumée de l’investissement qu’il concerne.
 l’emprunt initial, toutefois au plus sur la dépense nette à la charge de la
 commune, participations de tiers et subventions éventuelles déduites.
 Art. 53
-
 b) Taux minimaux annuels
-
 1 Les taux minimaux d’amortissement annuel des emprunts ainsi que des
-
 limites de cautionnements accordés par la commune à des tiers sont les
 suivants :
 - 1 % bâtiment appartenant au patrimoine financier ;
@@ -847,11 +827,8 @@ institue des mesures de promotion économique régionale. La durée
 d’amortissement de ces prêts est celle qui est fixée par les organes de prêt
 fédéraux et cantonaux.
 Art. 54
-
 Contrôle périodique des valeurs au bilan (art. 94 LCo)
-
 1 Le contrôle périodique porte au moins sur les points suivants :
-
 a) mise à jour régulière de la comptabilité ;
 b) concordance physique et comptable des comptes de liquidités, de
 trésorerie et d’emprunts ;
@@ -928,7 +905,6 @@ b) Indépendance (art. 98b LCo)
 
 faits, ni en apparence.
 2 L’indépendance de l’organe de révision est, en particulier, incompatible
-
 avec :
 a) l’appartenance au conseil communal, à la commission financière ou des
 rapports de service avec la commune ;
@@ -964,7 +940,7 @@ de l’organe supérieur de direction ou d’administration ou d’autres
 personnes qui exercent des fonctions décisionnelles ne remplissent pas les
 exigences relatives à l’indépendance.
 Art. 60c c) Vérification des comptes (art. 98d LCo)
-L’organe de révision exerce son activité notamment en s’assurant de
+1 L’organe de révision exerce son activité notamment en s’assurant de
 l’application correcte du droit, de l’exactitude et du bien-fondé des
 écritures comptables.
 2 L’organe de révision a pour tâches de vérifier :
@@ -976,7 +952,6 @@ e) les facturations et les encaissements ;
 f) l’exercice, par le conseil communal, des éventuelles délégations de
 compétence ;
 g) la tenue du contrôle des engagements ;
-1
 
 19
 
@@ -1048,8 +1023,11 @@ temps opportun, sur la base du registre électoral, au minimum chaque fois
 qu’il le faut pour respecter le délai de convocation prévu à l’article 12 de la
 loi.
 Art. 69
+
 Procédure et organisation (art. 106 LCo)
+
 1 Les articles 2 et 3, 5a à 8, 11 à 15, 42a al. 1 et 42c al. 1 du présent
+
 règlement sont applicables par analogie à l’assemblée bourgeoisiale ; la
 publication du procès-verbal de l’assemblée bourgeoisiale peut avoir lieu
 sur le site de la commune.
@@ -1090,7 +1068,6 @@ b) Information du public
 
 aux associations de communes.
 2 A défaut d’un règlement de l’assemblée des délégués sur l’information du
-
 public et le droit d’accès, la compétence d’informer, y compris celle de
 répondre aux demandes de renseignements et aux demandes d’accès aux
 documents, incombe :
@@ -1164,14 +1141,9 @@ a) de constater les irrégularités affectant la commune ou l’association de
 communes ;
 b) d’en déterminer les causes ;
 c) de proposer les mesures propres à y remédier.
-Art. 73f
-
-d) Consultation du dossier
-
+Art. 73f d) Consultation du dossier
 1 Une fois l’enquête terminée, l’enquêteur met le dossier en consultation.
-2
-
-Les personnes concernées par l’enquête peuvent se déterminer sur le
+2 Les personnes concernées par l’enquête peuvent se déterminer sur le
 résultat de l’enquête et demander un complément d’enquête. Elles disposent
 à cet effet d’un délai de vingt jours, non prolongeable.
 Art. 73g

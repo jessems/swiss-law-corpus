@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/22169/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/22170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -76,8 +76,10 @@ der entsprechende Antrag von einem Mitglied der Versammlung gestellt
 und von einem Fünftel der anwesenden Mitglieder gutgeheissen wird.
 Diese Aufzeichnungen dürfen gelöscht werden, nachdem die Genehmigung
 des Protokolls rechtskräftig geworden ist.
-3 Jede Bild- oder Tonaufzeichnung, auch wenn sie privat vorgenommen
-wird, muss der Versammlung vorgängig angekündigt werden.
+3 Für Bild- und Tonaufzeichnungen durch Privatpersonen sowie deren
+Wiedergabe braucht es die Bewilligung der Versammlung.
+4 Jede Bild- oder Tonaufzeichnung muss der Versammlung vorgängig
+angekündigt werden.
 Art. 4
 
 b) Beratung
@@ -90,15 +92,17 @@ Gemeindeübereinkünfte (Art. 10 Abs. 4 GG)
 1 Der finanzielle Rahmen der Kompetenzdelegation im Sinne von Artikel
 10 Abs. 4 GG besteht grundsätzlich in einem Höchstbetrag, der für eine
 Gemeindeübereinkunft ausgegeben werden kann.
-2 Zieht die Gemeindeübereinkunft wiederkehrende Ausgaben nach sich, so
-wird der in Absatz 1 vorgesehene Betrag aufgrund der in den ersten fünf
-Jahren zu erwartenden Ausgaben ermittelt. Sieht die Gemeindeübereinkunft
+
 2
 
 Gemeinden – R
 
 140.11
 
+2 Zieht die Gemeindeübereinkunft wiederkehrende Ausgaben nach sich, so
+
+wird der in Absatz 1 vorgesehene Betrag aufgrund der in den ersten fünf
+Jahren zu erwartenden Ausgaben ermittelt. Sieht die Gemeindeübereinkunft
 jedoch eine Dauer von mehr als fünf Jahren vor, so werden die bis zum
 ersten Kündigungstermin zu erwartenden Ausgaben berücksichtigt.
 3 Eine Gemeindeübereinkunft bleibt auch nach dem Ende der Amtsperiode
@@ -142,7 +146,6 @@ behandeln.
 3 Reglementsentwürfe müssen artikelweise zur Beratung gestellt werden,
 wenn ein Mitglied der Versammlung dies verlangt und sein Antrag von
 einem Fünftel der anwesenden Mitglieder gutgeheissen wird.
-
 3
 
 Gemeinden – R
@@ -180,7 +183,7 @@ a) Aufzeichnung mit technischen Hilfsmitteln
 …
 Art. 13
 b) Öffentlichkeit des Protokolls (Art. 22 GG)
-Der Gemeinderat ist dafür besorgt, dass das Protokoll ab dessen
+1 Der Gemeinderat ist dafür besorgt, dass das Protokoll ab dessen
 Ausfertigung von jeder Person, die es wünscht, eingesehen werden kann.
 2 Das Protokoll wird ab dessen Ausfertigung auf der Website der Gemeinde
 veröffentlicht. Indessen:
@@ -189,8 +192,6 @@ es sich um eine provisorische Fassung handelt;
 b) kann der Gemeinderat aus Gründen des Schutzes der Personendaten in
 der auf dem Internet publizierten Fassung des Protokolls gewisse
 Stellen anonymisieren; er muss im Dokument klar darauf hinweisen.
-1
-
 Art. 14
 
 Verfahren in der Versammlung (Art. 24 GG)
@@ -205,9 +206,7 @@ Gemeinden – R
 140.11
 
 Art. 14bis b) Verhandlungen
-1
-
-Wurde eine Vorlage durch eine Kommission geprüft, so erhält der
+1 Wurde eine Vorlage durch eine Kommission geprüft, so erhält der
 Präsident oder der Berichterstatter der Kommission das Wort;
 gegebenenfalls verteidigt der Berichterstatter der Minderheit deren
 Anträge.
@@ -217,13 +216,16 @@ spricht als erster, wenn keine Kommission eingesetzt wurde.
 Vertreter des Gemeinderates als erster; der Präsident oder der
 Berichterstatter der Finanzkommission gibt anschliessend deren
 Stellungnahme bekannt.
+
 Art. 14ter c) Berichterstattung der Minderheit
 Wurde eine Vorlage durch eine Kommission geprüft und erhält ein
 Minderheitsantrag mindestens zwei Fünftel der Stimmen, so kann die
 Minderheit einen Berichterstatter bezeichnen, der ihren Antrag vor der
 Gemeindeversammlung oder vor dem Generalrat vertritt.
 Art. 15
+
 d) Reihenfolge der Abstimmungen
+
 1 Der Antrag des Gemeinderates gelangt als erster zur Abstimmung.
 2 Erhält der Antrag des Gemeinderates die Mehrheit der Stimmen, werden
 die anderen Anträge der Versammlung nicht mehr unterbreitet.
@@ -232,6 +234,7 @@ wird nach dem gleichen Verfahren zuerst über den Antrag der Kommission
 und gegebenenfalls über die übrigen Anträge abgestimmt.
 4 Die Gemeinden können jedoch in einem allgemein verbindlichen
 Reglement eine andere Abstimmungsreihenfolge vorschreiben.
+
 2. Generalrat
 Art. 16
 
@@ -246,7 +249,6 @@ Art. 17
 b) Organisation
 
 …
-
 5
 
 Gemeinden – R
@@ -274,7 +276,9 @@ Verweis (Art. 51bis GG)
 1 Im Übrigen gelten die Bestimmungen der Artikel 2 und 3, 6–8 und 11–15
 
 dieses Reglementes für den Generalrat sinngemäss.
+
 2 Die in Artikel 13 dem Gemeinderat zugewiesenen Aufgaben werden vom
+
 Büro wahrgenommen.
 Art. 23
 
@@ -368,14 +372,10 @@ e) Entscheid über die Ausstandspflicht
 Ist die Ausstandspflicht streitig, so entscheidet darüber der
 Gesamtgemeinderat unter Ausschluss des Betroffenen.
 Art. 30
-
 f) Verlassen des Sitzungsraumes
-
 1 Eine Person, die in den Ausstand getreten ist, hat den Sitzungsraum vor
-
 jeglicher Beratung über das betreffende Geschäft zu verlassen.
 2…
-
 Art. 31
 g) Erwähnung im Protokoll
 Das Protokoll erwähnt die Namen der Personen, die in den Ausstand
@@ -522,7 +522,6 @@ Geschäfte der Gemeindeversammlung oder des Generalrates, die Absichten
 und wesentlichen Beschlüsse des Gemeinderates, wichtige Arbeiten der
 Gemeindeverwaltung, die interkommunale Zusammenarbeit und allfällige
 Gemeindeanstalten.
-
 10
 
 Gemeinden – R
@@ -531,12 +530,8 @@ Gemeinden – R
 
 3 Artikel 42b bleibt ausserdem vorbehalten.
 
-Art. 42b
-
-b) Website
-
+Art. 42b b) Website
 1 Die Gemeinden verfügen, einzeln oder zusammen, über eine Website, auf
-
 der sie mindestens die in Absatz 2 aufgezählten Informationen und
 Dokumente veröffentlichen und aktualisieren.
 2 Die Websites der Gemeinden enthalten insbesondere:
@@ -592,12 +587,8 @@ Zugang zu Dokumenten (DZV) gelten für die Gemeinden in den Grenzen
 von Artikel 1 DZV.
 2 Die Artikel 42d und 42g des vorliegenden Reglements bleiben ausserdem
 vorbehalten.
-Art. 42d
-
-d) Gemeindereglement
-
+Art. 42d d) Gemeindereglement
 1 Die Gemeinden erlassen bei Bedarf allgemeinverbindliche Bestimmungen
-
 über die Information der Öffentlichkeit und über das Recht auf Zugang zu
 Dokumenten; diese können folgende Punkte regeln:
 a) die Organisation der Informationsaktivitäten in der Gemeinde;
@@ -644,7 +635,7 @@ administrative Fragen beziehen oder wenn sie Gegenstände in deren
 Entscheidungsbereich betreffen.
 2 In den übrigen Fällen gilt die Zuständigkeitsordnung von Artikel 42e.
 Art. 42g c) Beantwortung der Zugangsgesuche zu Dokumenten
-Wird ein Gesuch um Zugang zu einem amtlichen Dokument an eine
+1 Wird ein Gesuch um Zugang zu einem amtlichen Dokument an eine
 Gemeinde gerichtet, so prüft diese, ob sie für die Beantwortung des
 Gesuchs zuständig ist; die Artikel 17 und 18 der Verordnung vom 14.
 Dezember 2010 über den Zugang zu Dokumenten (DZV) sind anwendbar.
@@ -653,8 +644,6 @@ behandelt:
 a) von der Gemeindeverwaltung, wenn sie keine besondere Schwierigkeit
 bereiten im Sinne von Artikel 8 DZV;
 b) gemäss der Zuständigkeitsordnung in Artikel 42e in den übrigen Fällen.
-1
-
 Art. 42h
 
 Anwesenheit von Drittpersonen an Sitzungen
@@ -745,7 +734,7 @@ Kontrollvisum der zuständigen Person zugrunde liegen.
 müssen die Buchhaltungsbelege vom Gemeinderatsmitglied, das für das
 betreffende Ressort zuständig ist, visiert werden.
 Art. 43c Finanzplan (Art. 86d GG)
-Der Gemeinderat erstellt einen Finanzplan über fünf Jahre, wobei er
+1 Der Gemeinderat erstellt einen Finanzplan über fünf Jahre, wobei er
 insbesondere die zahlenmässige Entwicklung der fünf letzten
 Rechnungsjahre berücksichtigt; es sind aufzuführen:
 a) die Artenkonten oder die Kapitel der Laufenden Rechnung, wobei für
@@ -768,8 +757,6 @@ Gemeinden regelmässig die Daten mit, die einen Einfluss auf die Finanzpläne
 der Gemeinden haben können, insbesondere die Nachführungen des
 Finanzplans des Kantons und der allfälligen Finanzpläne der
 Gemeindeverbände.
-1
-
 Art. 44
 
 Voranschlag (Art. 87 und 88 GG)
@@ -807,7 +794,7 @@ zur guten Funktionsweise der Verwaltung unentbehrlichen Ausgaben
 vornehmen.
 Art. 48
 b) Bericht zu Investitionsprojekten
-Jedes der Gemeindeversammlung oder dem Generalrat unterbreitete
+1 Jedes der Gemeindeversammlung oder dem Generalrat unterbreitete
 Investitionsprojekt bildet Gegenstand eines Berichtes, der angibt:
 a) den Zweck der Ausgabe;
 b) den Finanzierungsplan (finanzielle Deckung und jährliche
@@ -826,8 +813,6 @@ Generalrates
 als
 reiner
 Grundsatzentscheid zu betrachten.
-1
-
 Art. 49
 
 c) Besonderer Beschluss
@@ -987,7 +972,6 @@ b) Unabhängigkeit (Art. 98b GG)
 
 Anschein nach beeinträchtigt sein.
 2 Mit der Unabhängigkeit nicht vereinbar ist insbesondere:
-
 a) die Mitgliedschaft im Gemeinderat oder in der Finanzkommission oder
 ein dienstrechtliches Verhältnis zur Gemeinde;
 b) eine enge Beziehung des leitenden Prüfers zu einem Mitglied des
@@ -1029,7 +1013,7 @@ den an der Revision beteiligten Personen, den Mitgliedern des obersten
 Leitungs- oder Verwaltungsorgans oder anderen Personen mit
 Entscheidfunktion nahestehen.
 Art. 60c c) Rechnungsprüfung (Art. 98d GG)
-Die Revisionsstelle prüft bei ihrer Tätigkeit insbesondere die richtige
+1 Die Revisionsstelle prüft bei ihrer Tätigkeit insbesondere die richtige
 Rechtsanwendung, die Korrektheit und die sachliche Richtigkeit der
 Buchungen.
 2 Die Revisionsstelle überprüft:
@@ -1048,8 +1032,6 @@ i) die Sicherheit im Zusammenhang mit EDV-Buchführungssystemen.
 konkretisieren.
 4 Für ihre Prüfarbeiten hat die Revisionsstelle Zugang zu sämtlichen
 Buchhaltungsbelegen und insbesondere zu den Dispositiven der
-1
-
 20
 
 Gemeinden – R
@@ -1165,7 +1147,6 @@ b) Information der Öffentlichkeit
 
 Gemeindeverbände.
 2 Fehlt ein Reglement der Delegiertenversammlung über die Information
-
 der Öffentlichkeit und das Zugangsrecht, so obliegt die Zuständigkeit für
 die Information, einschliesslich der Beantwortung von Auskunfts- und
 Zugangsgesuchen:
@@ -1228,15 +1209,10 @@ c) die mit der Führung der Untersuchung beauftragte Person
 d) den Gegenstand der Untersuchung sowie mögliche Vorwürfe, auf die
 sie sich bezieht, zu formulieren;
 e) das Verhältnis mit einer möglichen Strafuntersuchung zu klären.
-Art. 73e
-
-c) Administrativuntersuchung
-
+Art. 73e c) Administrativuntersuchung
 1 Die Administrativuntersuchung wird von der in der Anordnung über die
-
 Eröffnung der Untersuchung bezeichneten Person geleitet.
 2 Die Untersuchung hat zum Zweck:
-
 a) Unregelmässigkeiten, die die Gemeinde oder den Gemeindeverband
 betreffen, festzustellen;
 b) die Ursachen dieser Unregelmässigkeiten festzustellen;
@@ -1249,7 +1225,6 @@ d) Akteneinsicht
 
 zur Einsichtnahme auf.
 2 Die von der Untersuchung betroffenen Personen können zum Ergebnis der
-
 Untersuchung Stellung nehmen und eine ergänzende Untersuchung
 verlangen. Sie verfügen dazu über eine Frist von 20 Tagen, die nicht
 verlängert werden kann.
