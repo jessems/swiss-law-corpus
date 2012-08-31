@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120501-it-pdf-a.pdf"
+version: "2012-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° maggio 2012)
+del 14 giugno 2002 (Stato 1° settembre 2012)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -50,24 +50,23 @@ Notifica degli impianti di radiocomunicazione
 
 dell’articolo 9 OIT, la notifica è valida per tutti gli impianti di radiocomunicazione
 identici, indipendentemente dell’autore della notifica.7
+
 RU 2002 2111
 1
 RS 784.10
 2
 RS 784.101.2
 3
-Nuovo testo del comma giusta il n. I dell’O dell’UFCOM del 28 apr. 2008
-(RU 2008 1907).
+Nuovo testo del comma giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore
+dal 15 mag. 2008 (RU 2008 1907).
 4
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1001).
 5
 RS 784.101.113
 6
 Introdotto dal n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5839).
-7
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 7081).
 
 1
 
@@ -145,16 +144,19 @@ Informazioni all’utente
 
 riguardanti l’uso cui essi sono destinati.
 
+7
 8
 9
 10
 
 2
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 7081).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 7081).
 Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
 
@@ -210,33 +212,36 @@ numero 1; oppure
 
 b.15 un contrassegno di conformità straniero così come riprodotto all’allegato 4
 numero 2.
-Art. 4
 
-Numero d’identificazione
-
-1 Per la procedura del controllo di fabbricazione interno, più prove specifiche (alle-
-
-gato III OIT), a condizione che le serie di prove radio essenziali siano state scelte
 11
 12
 13
 14
 15
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 7081).
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag.
+2008 (RU 2008 1907).
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 7081).
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1907).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
 (RU 2009 4229).
 
 3
 
 784.101.21
+Art. 4
 
 Telecomunicazioni
 
+Numero d’identificazione
+
+1 Per la procedura del controllo di fabbricazione interno, più prove specifiche (alle-
+
+gato III OIT), a condizione che le serie di prove radio essenziali siano state scelte
 dall’organismo, per la procedura del dossier tecnico di fabbricazione (allegato IV
 OIT) e per la procedura della garanzia qualità totale (allegato V OIT), la rappresentazione grafica del numero d’identificazione dell’organo responsabile della valutazione della conformità è:
 a.
@@ -288,15 +293,13 @@ Consegna di impianti di telecomunicazione
 
 1 Gli impianti di telecomunicazione elencati nell’articolo 16 lettera a OIT possono
 
-essere ceduti solo contro ricevuta ad autorità militari, a organismi addetti alla protezione civile o ad altri organismi operanti in situazioni eccezionali (art. 31 cpv. 5
-LTC).
-
-16
+essere ceduti solo contro ricevuta ad autorità militari, a organismi addetti alla prote16
 17
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag.
+2008 (RU 2008 1907).
 Introdotto dal n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1391).
 
@@ -304,6 +307,8 @@ Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
 
+zione civile o ad altri organismi operanti in situazioni eccezionali (art. 31 cpv. 5
+LTC).
 2 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono
 essere ceduti unicamente:
 
@@ -344,21 +349,21 @@ un anno.
 2 Dalla data in cui una norma tecnica definita cessa di dar luogo alla presunzione di
 
 conformità alle esigenze fondamentali, gli impianti di telecomunicazione la cui
-procedura di valutazione della conformità secondo l’allegato III OIT si basa su
-questa norma non possono più essere offerti né immessi in commercio.
-
 18
 19
 20
+
 21
 22
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
 (RU 2009 4229).
 RS 784.102.1
-Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
-giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
-Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo
+testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1001).
+Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1001).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1391).
 
@@ -368,6 +373,8 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 
 
 Telecomunicazioni
 
+procedura di valutazione della conformità secondo l’allegato III OIT si basa su
+questa norma non possono più essere offerti né immessi in commercio.
 3 Dalla data in cui una norma tecnica definita cessa di dar luogo alla presunzione di
 
 conformità alle esigenze fondamentali, gli impianti di telecomunicazione che rientrano nel campo d’applicazione di questa norma, ma la cui procedura di valutazione
@@ -415,8 +422,8 @@ La presente ordinanza entra in vigore il 1° luglio 2002.
 6
 
 [RU 1998 485, 2000 1077 3017, 2001 968 2881]
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907). Nuovo
+testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1391).
 
 Impianti di telecomunicazione. O dell’UFCOM
@@ -555,11 +562,11 @@ Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
 8
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
-11
+12
 7
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-16
+17
 Telefonia digitale cellulare
 9
 Telefoni senza filo
@@ -567,8 +574,8 @@ Telefoni senza filo
 Impianti di radiocomunicazione del servizio di emergenza
 5
 Impianti di ricerca di persona (Pager)
-3
-10
+4
+11
 Impianti di radiocomunicazione PMR/PAMR
 Sistemi intelligenti di trasporto (ITS)
 3
@@ -590,7 +597,7 @@ Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 Sistemi di navigazione satellitare (RNSS)
 1
 Sistemi d’allarme
-6
+7
 Applicazioni ferroviarie
 6
 Ricerca, seguito ed acquisizione di dati
@@ -609,8 +616,8 @@ Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai 
 O dell’UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), del
 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dal n. II dell’O dell’
 UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4339), dai n. I delle
-O dell’UFCOM del 14 nov. 2011 (RU 2011 5265) e del 12 apr. 2012, in vigore dal 1°
-mag. 2012 (RU 2012 1921).
+O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU 2012 1921) e del
+13 ago. 2012, in vigore dal 1° set. 2012 (RU 2012 4337).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e
@@ -660,13 +667,13 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
-10
-7
+11
 8
+9
 4
-9
+10
 14
-9
+10
 7
 5
 9
@@ -702,7 +709,8 @@ l’esercizio deve cessare al più tardi il
 
 10
 
-Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1001).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -733,7 +741,8 @@ reciproco riconoscimento della loro conformità. L’illustrazione è puramente 
 30
 31
 
-Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag.
+2008 (RU 2008 1907).
 GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l’UFCOM,
 rue de l’Avenir, casella postale, 2501 Bienne.
 
