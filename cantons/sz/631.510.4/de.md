@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.4"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/84671/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/84673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17167"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz (
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Art. 12 Abs. 4 des Konkordates über die Pädagogische Hochschule
-Zentralschweiz (PHZ- Konkordat) vom 15. Dezember 2000,2
+Zentralschweiz (PHZ- Konkordat) vom 15. Dezember 2000, 2
 
 beschliesst:
 
@@ -24,7 +24,6 @@ Art. 1
 
 Geltungsbereich
 
-1
 Diese Verordnung regelt die Gebühren für
 a) das erweiterte Aufnahmeverfahren gemäss dem PHZ-Aufnahmereglement
 und
@@ -33,21 +32,18 @@ b) sämtliche Studienangebote des Kompetenzbereichs Ausbildung (Diplomstudien).
 Für Bildungsangebote, welche in Zusammenarbeit mit anderen Institutionen
 erstellt werden, kann der Direktor PHZ oder die Direktorin PHZ auf Antrag der
 Direktionskonferenz von dieser Verordnung abweichende Bestimmungen erlassen.
+1
 
 II. Aufnahmegebühren
 Art. 2
 
 Aufnahmegebühren
 
-Die Aufnahmegebühren betragen:
-a) Diplomstudien ohne Masterstudium Schulische
-Heilpädagogik
-CHF
-200.-b) Masterstudium Schulische Heilpädagogik
-CHF
-400.-2
+Die Aufnahmegebühren betragen für die Diplomstudien CHF 200.--.
 Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des Studiengangs keine zusätzliche Aufnahmegebühr erhoben.
+
 1
+2
 
 III. Teilnahme- und Studiengebühren
 Art. 3
@@ -55,15 +51,16 @@ Art. 3
 Vorbereitungskurs
 
 Für den Besuch des Vorbereitungskurses im Rahmen des erweiterten Aufnahmeverfahrens werden folgende Teilnahmegebühren erhoben:
+
 1
 
-SRSZ 1.2.2010
+a) für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem
+Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist:
+SRSZ 1.2.2013
 
 1
 
 631.510.4
-a) für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem
-Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist:
 Vorbereitungskurs Niveau I
 CHF
 500.-Vorbereitungskurs Niveau II
@@ -99,7 +96,6 @@ Art. 5
 
 Instrumental- oder Gesangsunterricht
 
-1
 Im Bereich Diplomstudien beträgt die Gebühr für den Instrumental- oder Sologesangsunterricht pro Lektion von 45 Minuten während eines Semesters:
 a) obligatorischer Instrumentalunterricht
 unentgeltlich
@@ -125,6 +121,8 @@ CHF
 900.-Gruppenunterricht
 CHF
 450.--
+
+1
 
 2
 
@@ -154,7 +152,6 @@ Art. 7
 
 Diplomstudien
 
-1
 Die Prüfungsgebühren werden wie folgt festgelegt:
 a) Bachelorprüfung
 CHF
@@ -165,6 +162,7 @@ CHF
 200.-2
 Die Gebühren für Wiederholungsprüfungen betragen die Hälfte der Gebühren
 nach Abs. 1.
+1
 
 V. Dokumentengebühren
 Art. 8
@@ -191,7 +189,7 @@ Hochschulsport Campus Luzern
 Die Rektorate sind berechtigt, für die Benützung von Angeboten des Hochschulsports Campus Luzern einen Beitrag von maximal CHF 50.- pro Semester zu
 erheben. Bei besonders personal- oder materialintensiven Angeboten kann der
 Beitrag entsprechend den anfallenden Kosten erhöht werden.
-SRSZ 1.2.2010
+SRSZ 1.2.2013
 
 3
 
@@ -212,7 +210,6 @@ Art. 12
 
 Abmeldung und Studienabbruch
 
-1
 Erfolgt beim Vorbereitungskurs eine Abmeldung oder ein Abbruch innerhalb
 der ersten zwei Wochen seit Kursbeginn, bleiben die in Art. 3 Abs. 1 Bst. a
 bestimmten Teilnahmegebühren geschuldet. Teilnehmenden gemäss Bst. b wird
@@ -220,22 +217,22 @@ die Differenz zu Bst. a zurückerstattet.
 2
 Bei einer Abmeldung von einer Prüfung mindestens vier Wochen vor deren
 Durchführung werden allfällige Prüfungs- und Dokumentengebühren zurückerstattet.
+1
 
 Art. 13
 
 Härtefälle
 
-1
 In Härtefällen können die Rektorate im Rahmen der Richtlinien der Direktionskonferenz die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen.
 2
 Aufnahmegebühren können nicht erlassen werden.
+1
 
 VIII. Schlussbestimmungen
 Art. 14
 
 Zahlungspflicht
 
-1
 Die Bezahlung der Aufnahme- und Studien- beziehungsweise Teilnahmegebühr
 ist Voraussetzung für die Zulassung zum Studium beziehungsweise zum Vorbereitungskurs.
 2
@@ -244,12 +241,14 @@ entsprechenden Prüfung.
 3
 Die Bezahlung der Dokumentengebühr ist Voraussetzung für den Erhalt der
 entsprechenden Dokumente.
+1
 
 Art. 15
 
 Fälligkeit
 
 Die Gebühren werden mit der Rechnungsstellung fällig. Sie werden vom zuständigen Rektorat eingezogen.
+
 4
 
 631.510.4
@@ -257,35 +256,36 @@ Art. 16
 
 Rechtsmittel
 
-1
 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern
 vom 3. Juli 1972 beim Bildungsdepartement des Kantons Luzern schriftlich und
 begründet Verwaltungsbeschwerde geführt werden.
 2
 Die Beschwerdefrist beträgt 30 Tage.
+1
 
 Art. 17
 
 Aufhebung eines Erlasses
 
 Die Verordnung über die Studiengebühren an der Pädagogischen Hochschule
-Zentralschweiz vom 13. März 20033 wird aufgehoben.
+Zentralschweiz vom 13. März 2003 3 wird aufgehoben.
 Art. 18
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. September 20094 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. September 2009 4 in Kraft. Sie ist zu veröffentlichen.
 1
 
-GS 22-56.
+GS 22-56 mit Änderungen vom 22. Juni 2012 (GS 23-43).
 SRSZ 631.510.1.
 3
 GS 20-405.
 4
-Abl 2009 312.
+Abl 2009 312. Inkrafttreten der Änderungen: vom 22. Juni 2012 am 1. September 2012 (Abl
+2012 1620).
 2
 
-SRSZ 1.2.2010
+SRSZ 1.2.2013
 
 5
