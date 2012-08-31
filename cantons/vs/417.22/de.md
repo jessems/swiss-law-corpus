@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.22"
 title: "Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums"
 lang: "de"
-version: "1989-02-01"
-source: "https://www.lexfind.ch/tolv/97709/de"
+version: "2012-09-01"
+source: "https://www.lexfind.ch/tolv/97711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19179"
 format: "pdf"
 ---
@@ -207,12 +207,10 @@ Rechte und Pflichten der Lehrkräfte sind in einem Reglement des Staatsrates
 festgelegt, das der Genehmigung des Grossen Rates unterstellt ist.
 4
 Die Besoldung der Lehrkräfte wird durch den Grossen Rat festgelegt.
-Art. 17
-Verwaltungspersonal
-Das Verwaltungspersonal wird durch den Staatsrat ernannt.
-Dienstverhältnis ist im Beamtengesetz vom 11. Mai 1983 geregelt.
-
-Das
+Art. 17 1 Verwaltungspersonal
+Das Verwaltungspersonal wird vom Staatsrat angestellt. Die entsprechenden
+Dienstverhältnisse werden vom Gesetz über Personal des Staates Wallis
+geregelt.
 
 4. Finanzielles
 Art. 18
@@ -238,10 +236,10 @@ Art. 20
 Dezentralisierte Kurse
 Gemeinden, auf deren Gebiet dezentralisierte Kurse durchgeführt werden,
 haben Leistungen zu erbringen, die im gemeinsamen Einvernehmen zwischen
-beiden Parteien vereinbart werden.
 
 417.22
--5Art. 21
+-5beiden Parteien vereinbart werden.
+Art. 21
 Schulgeld
 1
 Der Besuch der Kurse am SPAZ sind für Schüler, die mindestens seit zwei
@@ -303,10 +301,11 @@ Gesetzes
 oder
 seiner
 Ausführungsbestimmungen entstehen können, entscheidet das zuständige
-Departement unter Vorbehalt der Beschwerde an den Staatsrat.
 
 417.22
--6Streitigkeiten betreffend das Gehalt der Lehrkräfte werden nach Anhören des
+-6Departement unter Vorbehalt der Beschwerde an den Staatsrat.
+2
+Streitigkeiten betreffend das Gehalt der Lehrkräfte werden nach Anhören des
 Finanzdepartements durch das ED unter Vorbehalt der Beschwerde an den
 Staatsrat entschieden.
 3
@@ -314,8 +313,6 @@ Streitigkeiten aus der Zeit vor dem Inkrafttreten dieses Gesetzes werden nach
 den Bestimmungen des Reglements vom 26. Oktober 1977 über das
 sozialpädagogische Ausbildungszentrum im welschsprachigen Kantonsteil
 entschieden.
-2
-
 Art. 27
 Vorbehaltvertraglicher und gesetzlicher Bestimmungen
 Die interkantonalen Vereinbarungen sowie die Bestimmungen des Dekretes
@@ -334,8 +331,20 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 25. Januar
 1989.
 Der Präsident des Grossen Rates: Wilhelm Schnyder
 Die Schriftführer: Peter Amherd, Antoine Burrin
+Titel und Änderungen
 1
+
+Fassung gemäss Art. 92 Ziff. 5 des Gesetzes
+über das Personal der obligatorischen Schulzeit
+und der allgemeinen Mittelschule und
+Berufsfachschule vom 14.09.2011
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 1. Februar 1989.
+Veröffentlichung
+GS/VS 1990
+Abl. Nr. 38/2011
+
+Inkrafftreten
+1.02.1989
+1.09.2012
