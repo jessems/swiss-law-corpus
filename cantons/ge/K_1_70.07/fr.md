@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.07"
 title: "Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/177868/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31648"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Art. 1 (1) But
 1 Le présent règlement a pour but de protéger les personnes contre les rayons non ionisants nuisibles ou incommodants émis par les installations stationnaires de téléphonie mobile,
 les installations émettrices des entreprises et les stations de transformation.
 2 En matière d’installations destinées à la téléphonie mobile, les modalités particulières de la procédure, en particulier pour ce qui a trait à la coordination des emplacements, peuvent
-être déterminées par le biais d’une convention entre le département des constructions et des technologies de l’information (2), d’une part, le département chargé de l’environnement (3),
-d’autre part, et les opérateurs au bénéfice d’une concession fédérale.
+être déterminées par le biais d’une convention entre le département de l’urbanisme (5), d’une part, le département chargé de l’environnement (3), d’autre part, et les opérateurs au
+bénéfice d’une concession fédérale.
 3 Les dispositions de droit fédéral demeurent réservées.
 Art. 2 (1)
 Art. 3 (1) Définitions
@@ -51,11 +51,10 @@ En plus des pièces visées par la loi sur les constructions et les installation
 a) d’un exemplaire dûment rempli de la feuille de calcul des évaluations du rayonnement non ionisant élaborée par l’Office fédéral de l’environnement, des forêts et du paysage;
 b) d’une fiche de données spécifiques au site, sous un format convenu avec l’autorité, permettant l’établissement d’un cadastre des installations.
 Art. 6 (1) Autorité
-1 L’autorisation relative aux installations stationnaires est délivrée par le département des constructions et des technologies de l’information (2).
-2 Le département des constructions et des technologies de l’information (2) est l’autorité de coordination au sens de l’article 19 de l’ordonnance fédérale.
+1 L’autorisation relative aux installations stationnaires est délivrée par le département de l’urbanisme (5).
+2 Le département de l’urbanisme (5) est l’autorité de coordination au sens de l’article 19 de l’ordonnance fédérale.
 Art. 7 Préavis
-Le département des constructions et des technologies de l’information (2) consulte le département chargé de l’environnement (3) qui lui communique les préavis de ses services
-concernés.
+Le département de l’urbanisme (5) consulte le département chargé de l’environnement (3) qui lui communique les préavis de ses services concernés.
 Art. 8 (1)
 Art. 9 (1) Non assujettissement
 Les installations de téléphonie mobile stationnaires ou des stations de radiocommunication d’une puissance apparente rayonnée (ERP) inférieure à 6W ne sont pas assujetties à une
@@ -75,11 +74,11 @@ Art. 12 Contrôle
 
 Chapitre IV Information et cadastre
 Art. 13(1) Obligation de renseigner et de notifier
-1 Le détenteur ou l’exploitant d’une installation visée par le présent règlement est tenu de fournir au département des constructions et des technologies de l’information (2) tous les
-renseignements nécessaires relatifs à l’installation; il notifie en particulier sans délai toutes les modifications, notamment les constructions, déplacements ou changements de puissance
-ou de direction apportées à l’installation.
+1 Le détenteur ou l’exploitant d’une installation visée par le présent règlement est tenu de fournir au département de l’urbanisme (5) tous les renseignements nécessaires relatifs à
+l’installation; il notifie en particulier sans délai toutes les modifications, notamment les constructions, déplacements ou changements de puissance ou de direction apportées à
+l’installation.
 2 Cette obligation s’étend aux anciennes installations au sens de l’ordonnance fédérale; le détenteur ou l’exploitant de telles installations fournit les informations requises jusqu’au 31
-décembre 2000. Sur demande, le département des constructions et des technologies de l’information(2) peut accorder un délai complémentaire.
+décembre 2000. Sur demande, le département de l’urbanisme (5) peut accorder un délai complémentaire.
 Art. 14 Cadastre des installations
 1 Dans la règle, la notification consiste dans la transmission dans un format convenu des pièces visées à l’article 5 du présent règlement.
 2 Les informations fournies par le détenteur ou l’exploitant sont consignées dans un cadastre des installations géré par le département chargé de l’environnement (3).
@@ -116,10 +115,12 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 06.04.2011
+03.09.2012
 
 28.02.2006
 18.05.2010
 14.04.2011
+03.09.2012
 
 Modifications :
 1. n.t. : intitulé du règlement, 1, 3-4, 6, 9, 11, 13;
@@ -127,3 +128,4 @@ a. : 2, 8
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 6, 7, 10, 11, 12, 13, 14)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 7, 10, 11/1, 12/1, 14/2)
 4. n.t. : 16
+5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6/1, 6/2, 7, 13/1, 13/2)
