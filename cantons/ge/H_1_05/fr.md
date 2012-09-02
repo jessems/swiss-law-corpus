@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2012-05-23"
-source: "https://www.lexfind.ch/tolv/173908/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ juin 1970, ainsi que de leurs dispositions d’exécution.
 Chapitre II Réglementation et restriction de la circulation
 Section 1 Généralités
 Art. 2 Autorité compétente
-1 Le département de l’intérieur et de la mobilité (19) (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la
-circulation sur certaines routes.
+1 Le département de l’intérieur, de la mobilité et de l’environnement (22) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire,
+restreindre ou régler la circulation sur certaines routes.
 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
 
 Section 2 Réglementation locale du trafic
@@ -111,8 +111,8 @@ charge du bénéficiaire.
 
 Chapitre III Conducteurs et véhicules
 Art. 9 (17) Compétence
-Le département de la sécurité, de la police et de l’environnement (19) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal
-n'attribuent pas à une autre autorité.
+Le département de la sécurité (22) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre
+autorité.
 Art. 9A (8) Obligation de renseigner
 1 En cas d’infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d’une personne morale ou immatriculé sous l’adresse d’une entreprise à raison
 individuelle, le détenteur de ce véhicule est tenu d’indiquer à la police l’identité du conducteur ou de désigner la personne à laquelle le véhicule a été confié.
@@ -149,15 +149,14 @@ Fondation des parkings
 infliger des amendes d’ordre, en matière de stationnement. (10)
 Coordination
 
-5 Une commission présidée par un représentant du département de la sécurité, de la police et de l’environnement (19) et composée d’un responsable de chacun des corps d’agents
-habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés. (10)
+5 Une commission présidée par un représentant du département de la sécurité (22) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes
+d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 Chapitre V Organismes consultatifs
 Section 1 Groupe de travail interdépartemental
 Art. 13 Composition
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’intérieur et de la mobilité (19), des constructions et des technologies de
-l’information(13) et de la sécurité, de la police et de l’environnement (19), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des
-représentants d’autres communes.
+Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’intérieur, de la mobilité et de l’environnement (22), de l’urbanisme (22) et de la
+sécurité(22), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des représentants d’autres communes.
 Art. 14 Rôle
 Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
 
@@ -178,7 +177,6 @@ et de la navigation en application de la loi fédérale sur la circulation routi
 Chapitre VII Disposition pénale
 Art. 20 Disposition pénale
 1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
-
 2 La complicité est punissable.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -255,6 +253,10 @@ Entrée en vigueur
 01.01.2011
 23.05.2012
 
+03.09.2012
+
+03.09.2012
+
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
 1. n.t. : 10/a
@@ -279,3 +281,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 20. n.t. : rectification selon 7C/1, B 2 05 (6A/1, chap. VI, 17)
 21. n. : (d. : section 3 du chap. II >> section 4 du chap. II) section 3 du chap. II,
 (d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
+22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
