@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 20.02"
 title: "Règlement relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes"
 lang: "fr"
-version: "2012-04-25"
-source: "https://www.lexfind.ch/tolv/176890/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Chapitre I Autorités compétentes
 Art. 1 Compétence – En général
 1 Le département des affaires régionales, de l'économie et de la santé (1) (ci‑après : département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée
 d'appliquer la loi.
-2 Demeurent toutefois réservées les attributions conférées au département de la sécurité, de la police et de l’environnement (1) et aux autorités judiciaires.
+2 Demeurent toutefois réservées les attributions conférées au département de la sécurité (5) et aux autorités judiciaires.
 Art. 2 (3) Département
 Le département délivre aux établissements hospitaliers, aux instituts de recherche scientifique ainsi qu'aux autorités cantonales et communales les autorisations prévues aux articles 14
 et 14a de la loi fédérale.
@@ -179,8 +179,10 @@ Entrée en vigueur
 01.02.2012
 
 18.04.2012
+03.09.2012
 
 25.04.2012
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
@@ -189,3 +191,4 @@ Modifications :
 n.t. : 2°cons., 3°cons., 2, 3, 4/1, 5/2, chap. III, 7, 8, 10, 11, 12, 23/2;
 a. : 9, 13, 20/2
 4. n.t. : 15/1, 15/2
+5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
