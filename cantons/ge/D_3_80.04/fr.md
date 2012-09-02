@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/172781/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 30 décembre 1958 (a)
 (Entrée en vigueur : 1 er avril 1959)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I(21) Impôt fédéral direct
@@ -120,8 +120,7 @@ Section 1(23) Redevance pour le trafic des poids lourds
 (Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997 (ci-après : LRPL), et ordonnance fédérale concernant une redevance
 sur le trafic des poids lourds liée aux prestations, du 6 mars 2000 (ci-après : ORPL))
 Art. 17A(23) Autorité compétente
-Le département de la sécurité, de la police et de l’environnement (28) (ci‑après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au
-canton.
+Le département de la sécurité (31) (ci-après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au canton.
 Art. 17B(23) Paiement et remboursement de la redevance
 1 Le département perçoit la redevance forfaitaire pour les véhicules qui stationnent sur le territoire du canton, conformément aux articles 30 et 31, ORPL.
 2 Dans les cas visés aux articles 32 et 33, ORPL, le département est compétent pour rembourser la redevance.
@@ -245,6 +244,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 06.04.2011
+03.09.2012
 
 28.02.2006
 11.11.2008
@@ -253,6 +253,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 14.04.2011
+03.09.2012
 
 a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -289,3 +290,4 @@ n.t. : chap. IIA, 17A-17D
 28. n.t. : rectification selon 7C/1, B 2 05 (17A)
 29. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 8, 9/2, 15/1)
 30. n.t. : 17D
+31. n.t. : rectification selon 7C/1, B 2 05 (17A)
