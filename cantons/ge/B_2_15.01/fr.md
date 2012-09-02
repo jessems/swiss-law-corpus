@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15.01"
 title: "Règlement d’application de la loi sur les archives publiques"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/177311/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31590"
 format: "pdf"
 ---
@@ -25,8 +25,7 @@ arrête :
 
 Titre I Disposition générale
 Art. 1 Autorités compétentes
-1 Le département de la sécurité, de la police et de l’environnement (2) (ci‑après : département) est chargé de l’application de la loi sur les archives publiques, du 1 er décembre 2000
-(ci‑après : la loi).
+1 Le département de la sécurité (4) (ci-après : département) est chargé de l’application de la loi sur les archives publiques, du 1 er décembre 2000 (ci‑après : la loi).
 2 Les Archives d’Etat sont rattachées au département et exercent les compétences qui leur sont attribuées par la loi et le présent règlement.
 
 Titre II(3)
@@ -96,11 +95,12 @@ protégeant l’ordre public et la personnalité.
 Calcul du délai de protection
 
 3 Le dernier apport organique au dossier, au sens de l’article 12, alinéa 3, de la loi, déterminant l’année de clôture du dossier à partir de laquelle court le délai de protection se définit
+
 comme l’ultime ajout d’un document présentant un lien matériel avec le dossier et intégré à celui-ci.(3)
 Art. 17 Modalités
-1 L’utilisateur qui souhaite consulter des documents visés à l’article 12, alinéa 2 de la loi, du vivant de la personne concernée, doit fournir une autorisation écrite de celle-ci.
+1 L’utilisateur qui souhaite consulter des documents visés à l’article 12, alinéa 2, de la loi, du vivant de la personne concernée, doit fournir une autorisation écrite de celle-ci.
 2 L’utilisateur qui souhaite consulter des archives avant l’expiration des délais prévus aux alinéas 1 et 2 de l’article 12 de la loi formule une demande écrite auprès de l’autorité
-compétente désignée à l’article 12, alinéas 4 et 5 de la loi, indiquant le contenu et les objectifs de sa recherche.
+compétente désignée à l’article 12, alinéas 4 et 5, de la loi, indiquant le contenu et les objectifs de sa recherche.
 Art. 18 Accès des personnes à leurs données personnelles
 1 La personne qui souhaite consulter des données personnelles visées à l’article 14 de la loi doit justifier de son identité.
 2 Toute rectification ou version des faits que la personne concernée souhaite verser à son dossier est formulée par écrit. Elle indique explicitement qu’il s’agit d’une rectification ou d’une
@@ -145,7 +145,7 @@ Titre VI Dispositions particulières relatives aux Archives d’Etat
 Art. 24 Salles publiques de travail
 Un règlement des salles publiques de travail des Archives d’Etat, approuvé par le chef du département, fixe les modalités de consultation et de reproduction.
 Art. 25 Dépôts par des particuliers ou des institutions
-1 Le dépôt d’archives privées, visées à l’article 1, alinéa 3 de la loi, aux Archives d’Etat fait, en principe, l’objet d’une convention fixant les modalités de gestion, de consultation et
+1 Le dépôt d’archives privées, visées à l’article 1, alinéa 3, de la loi, aux Archives d’Etat fait, en principe, l’objet d’une convention fixant les modalités de gestion, de consultation et
 éventuellement de retrait.
 2 Un inventaire du contenu du dépôt est établi en deux exemplaires, dont l’un est remis au déposant et le deuxième conservé aux Archives d’Etat.
 Art. 26 Classement, inventaires, instruments de recherche
@@ -178,8 +178,8 @@ Manuscrits historiques
 Classement général par fonds
 1 re section : Conseils
 2 e section : Politique intérieure
-
 3 e section : Politique extérieure
+
 4 e section : Confédération
 5 e section : Administrations publiques
 6 e section : Archives judiciaires
@@ -221,12 +221,15 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 21.12.2011
+03.09.2012
 
 28.02.2006
 18.05.2010
 29.12.2011
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 3. n. : 16/3; a. : titre II, 2, 3, 4, 5, 6
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
