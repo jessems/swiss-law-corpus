@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53.01"
 title: "Règlement d’application de la loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176864/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31548"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 22 octobre 1997
 (Entrée en vigueur : 1 er novembre 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’aide à la propriété individuelle du 2 mai 1997, notamment les articles 5, 9 et 10 (ci-après : la loi),
 arrête :
 
@@ -117,8 +117,8 @@ sollicitées doivent être indiquées dans les conclusions de la demande.
 2 A la demande préliminaire, doivent être annexés :
 a) tous les documents utiles concernant l’identité du requérant, son domicile légal et le nombre de personnes composant le groupe familial;
 b) tous les documents utiles établissant le revenu et la fortune du groupe familial; il est tenu compte des éléments de revenu et de fortune tels qu’ils interviennent dans le calcul
-de l’impôt de l’année en cours ou à défaut, ceux de l’année en cours.
-c) les plans du logement tels qu’autorisés par le département des constructions et des technologies de l’information, (1) le cas échéant, une copie de l’autorisation de construire;
+de l’impôt de l’année en cours ou à défaut, ceux de l’année en cours;
+c) les plans du logement tels qu’autorisés par le département de l’urbanisme (4), le cas échéant, une copie de l’autorisation de construire;
 d) pour les logements en propriété par étage, le cahier de répartition des locaux établi par le géomètre;
 e) le projet d’acte d’achat;
 f) pour les maisons individuelles à construire, le projet d’acte d’achat du terrain avec devis et description détaillés des travaux;
@@ -192,12 +192,15 @@ Entrée en vigueur
 28.02.2006
 28.07.2010
 01.01.2011
+03.09.2012
 
 28.02.2006
 01.09.2010
 01.01.2011
+03.09.2012
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (21, 25)
+1. n.t. : rectification selon 7C/1, B 2 05 (21/2c, 25/2g)
 2. n.t. : 25/2g
 3. n.t. : rectification selon 7C/1, B 2 05 (29)
+4. n.t. : rectification selon 7C/1, B 2 05 (21/2c)
