@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/175864/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31460"
 format: "pdf"
 ---
@@ -103,10 +103,9 @@ troubles graves de l’ordre public.
 2 Le département de l’instruction publique, de la culture et du sport (6) peut fixer une limite d’âge ou d’autres conditions à l’admission de mineurs lorsqu’un spectacle ou un
 divertissement est susceptible de porter atteinte à leur développement physique ou psychique. Sont réservées les dispositions relatives au cinéma et aux bals.
 Art. 19 Lieu de déroulement
-1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département des constructions et
-des technologies de l'information(4).
+1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département de l’urbanisme (8).
 2 Les spectacles peuvent également avoir lieu dans des installations particulières, telles que stades, chapiteaux ou estrades élevées en plein air, à condition qu’elles aient été agréées
-par le département des constructions et des technologies de l'information(4).
+par le département de l’urbanisme(8).
 3 Le département peut exiger que les lieux de spectacles ou de divertissements disposent d’une dotation en personnel suffisante pour assurer une prévention efficace des incendies et
 soient au bénéfice d’une assurance-responsabilité civile offrant une couverture adéquate.
 Art. 20 Heures d’exploitation
@@ -167,8 +166,8 @@ Art. 29 Publication de l’âge
 Art. 30 Interdiction de la projection de films dans les établissements publics
 1 La projection de films dans les cafés-restaurants, les dancings et les cabarets-dancings est prohibée.
 2 Le département est habilité à déroger à l’alinéa 1 à titre exceptionnel et pour une durée limitée; les articles 25 à 29 sont applicables par analogie.
-
 Art. 31 Publicité en faveur des films
+
 1 Toute publicité en faveur d’un spectacle cinématographique indique le titre original du film; en cas de modification, le titre original doit figurer entre parenthèses.
 2 Est interdite la projection de bandes de lancement concernant des films pour lesquels l’âge d’admission est supérieur à celui fixé pour le film principal.
 3 Lorsque l’âge d’entrée du film promu par la bande de lancement n’a pas encore été fixé, celle-ci peut être soumise pour elle-même, sur requête de l’exploitant, à la procédure
@@ -262,10 +261,11 @@ Entrée en vigueur
 3. n. : 33A;
 n.t. : 9/a, 17, 22/1, 33/1, 38, 41;
 a. : chap. III du titre II, 16, 32
-4. n.t. : rectification selon 7C/1, B 2 05 (8, 19)
+4. n.t. : rectification selon 7C/1, B 2 05 (8/1, 19/1, 19/2)
 5. n.t. : 6/2; a. : 6/2 (d. : 6/3 >> 6/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (8/1, 18/2, 21/2, 25/2, 25/3, 26, 27/1, 27/5, 27/6, 28/1, 28/3, 37/1)
 7. n.t. : 27/3
+8. n.t. : rectification selon 7C/1, B 2 05 (19/1, 19/2)
 
 28.04.1994
 11.06.1999
@@ -279,10 +279,12 @@ a. : chap. III du titre II, 16, 32
 22.01.2009
 18.05.2010
 02.07.2010
+03.09.2012
 
 30.05.2006
 31.10.2009
 18.05.2010
 31.08.2010
+03.09.2012
 
 Modifications :
