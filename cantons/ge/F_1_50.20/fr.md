@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.20"
 title: "Règlement du centre de sociothérapie « La Pâquerette »"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176457/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31513"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ Chapitre I Dispositions générales
 Art. 1 Affectation
 1 Le centre de sociothérapie « La Pâquerette » (ci-après : centre) est un établissement destiné à l’exécution des peines; il peut recevoir, le cas échéant, des personnes détenues
 préventivement.
-2 Le centre est géré par l’Institut universitaire de médecine légale (ci-après : l’institut). Sa surveillance est assurée par le département de la sécurité, de la police et de
-l’environnement(3) (ci‑après : département).
+2 Le centre est géré par l’Institut universitaire de médecine légale (ci-après : l’institut). Sa surveillance est assurée par le département de la sécurité (4) (ci‑après : département).
 Art. 2 But
 1 Le centre reçoit des détenus atteints de désordres graves de la personnalité et qui demandent à y être traités.
 2 Il a pour but d’améliorer leur condition personnelle et de préparer leur retour à la vie libre, conformément à l’article 37, chiffre 1, alinéa 1, du code pénal suisse.
@@ -95,12 +94,15 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (1/2)
-2. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
