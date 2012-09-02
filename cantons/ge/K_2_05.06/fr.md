@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2012-05-02"
-source: "https://www.lexfind.ch/tolv/178750/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ l’incendie, est réservée.
 Art. 4 Création, transformation
 1 Toute demande de création, d'extension ou de transformation d’une institution doit être transmise, avec les plans, à l'autorité compétente, soit au pharmacien cantonal ou au médecin
 cantonal, avant le début des travaux.
-2 L’autorité compétente préavise les plans à l’attention du département des constructions et des technologies de l'information.
+2 L’autorité compétente préavise les plans à l’attention du département de l’urbanisme (10).
 3 Dès l’achèvement des travaux, l’autorité compétente contrôle que les conditions de l’autorisation et les règles en vigueur sont respectées. Elle délivre son préavis à l’attention du
 département.
 Art. 5 Reprise
@@ -720,6 +720,8 @@ a. : 39/3
 9. n.t. : 1/a, chap. XI du titre II, 98, 99 (note), 99/1, 99/4, 100, 101, 102, 103, 104, 105/1, 105/2, 106;
 25.04.2012
 a. : 105/2 (d. : 105/3 >> 105/2)
+10. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+03.09.2012
 
 01.07.2007
 05.07.2007
@@ -734,3 +736,4 @@ Modifications :
 16.06.2011
 
 02.05.2012
+03.09.2012
