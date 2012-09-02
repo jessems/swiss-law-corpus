@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 10.04"
 title: "Règlement relatif aux fermes et loyers cantonaux"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/172764/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31174"
 format: "pdf"
 ---
@@ -21,11 +21,11 @@ du 6 janvier 1934
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (6) Redevances cantonales
-Le département des constructions et des technologies de l'information et le département de l’intérieur et de la mobilité sont chargés de s’occuper des redevances cantonales
-(notamment autorisations à bien plaire, empiétement, saillies, fouilles, occupations du domaine public, grèves, ports et débarcadères sur le lac, concessions pour extraction de gravier).
+Le département de l’urbanisme (7) et le département de l’intérieur, de la mobilité et de l’environnement (7) sont chargés de s’occuper des redevances cantonales (notamment
+autorisations à bien plaire, empiétement, saillies, fouilles, occupations du domaine public, grèves, ports et débarcadères sur le lac, concessions pour extraction de gravier).
 Art. 2 (6) Gérances et locations
-Le département des constructions et des technologies de l’information est chargé du service des fermes et loyers cantonaux, soit de la gérance des bâtiments et terrains appartenant à
-l’Etat et de toutes les locations cantonales.
+Le département de l’urbanisme (7) est chargé du service des fermes et loyers cantonaux, soit de la gérance des bâtiments et terrains appartenant à l’Etat et de toutes les locations
+cantonales.
 [Art. 3, 4, 5, 6] (6)
 Art. 7 (1)
 Les dispositions du présent règlement sont applicables dès le 1 er janvier 1934; elles abrogent celles de l’arrêté du Conseil d’Etat du 7 juin 1932 réglant l’administration des fermes,
@@ -56,12 +56,14 @@ Entrée en vigueur
 30.05.2006
 18.05.2010
 29.06.2011
+03.09.2012
 
 28.02.1964
 01.01.1994
 30.05.2006
 18.05.2010
 07.07.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 2, 7
@@ -71,3 +73,4 @@ Création du RSG
 4. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 4, 5, 6)
 5. n.t. : rectification selon 7C/1, B 2 05 (6)
 6. n.t. : 1, 2; a. : 3, 4, 5, 6
+7. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
