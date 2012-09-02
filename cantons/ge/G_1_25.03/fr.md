@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 25.03"
 title: "Règlement fixant le statut des corps de musique d’Elite et de Landwehr"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175661/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31443"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (1) Subordination, but et composition
 1 Les corps de musique d’Elite et de Landwehr, respectivement fanfare et harmonie officielles de l’Etat de Genève (ci-après : corps de musique), sont des corps militaires cantonaux,
-placés sous l’autorité du département de la sécurité, de la police et de l’environnement(5) (ci-après : département).
+placés sous l’autorité du département de la sécurité(6) (ci-après : département).
 2 Leur but est de développer l’art musical dans le respect des traditions des anciens corps de musique militaire de la République et canton et prendre part aux services officiels
 mentionnés à l’article 2, alinéa 1.
 3 La composition respective et le nombre des registres de chacun des corps sont semblables à ceux qui sont arrêtés dans l’ordonnance du Département militaire fédéral pour les
@@ -141,16 +141,19 @@ Entrée en vigueur
 06.12.2004
 28.02.2006
 18.05.2010
+03.09.2012
 
 01.12.1992
 01.01.2005
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n. : 4/3, ( d. : 16/2 >> 16/3) 16/2
 n.t. : 1, 2/1, 3, 6/3, 10, 13, 14/2, 19
 2. n. : 2/3 phr. 2, 16/3 phr. 3
 3. n.t. : 16/2
-4. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
