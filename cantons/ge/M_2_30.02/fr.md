@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 30.02"
 title: "Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs"
 lang: "fr"
-version: "2011-04-07"
-source: "https://www.lexfind.ch/tolv/175561/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31436"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'intérieur et de la mobilité (ci-après : département), soit pour lui la direction générale de l'agriculture (ci-après : la direction générale), est l'autorité compétente au
-sens des ordonnances fédérales.
+1 Le département de l'intérieur, de la mobilité et de l’environnement (1) (ci‑après : département), soit pour lui la direction générale de l'agriculture (ci‑après : la direction générale), est
+l'autorité compétente au sens des ordonnances fédérales.
 2 La direction générale détermine en particulier le droit aux contributions, fixe le montant de celles-ci et gère la coordination des contrôles.
 3 Pour accomplir ses tâches, la direction générale tient compte des contrôles réalisés par :
 a) les experts cantonaux à la culture des champs;
@@ -40,7 +40,7 @@ de la nature et du paysage.
 Art. 2 Experts cantonaux à la culture des champs
 1 Le département, sur préavis de la direction générale, nomme des experts cantonaux à la culture des champs (ci-après : experts cantonaux).
 2 Les experts cantonaux doivent exécuter les tâches qui leur sont confiées par la direction générale, notamment en application du règlement d'exécution de la loi visant à encourager
-l'implantation, la sauvegarde et l'entretien des surfaces de compensation écologique, du 20 février 2002, et communiquer à la direction générale tous les renseignements utiles.
+l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique, du 20 février 2002, et communiquer à la direction générale tous les renseignements utiles.
 3 Nommés pour une durée indéterminée, ils sont considérés comme démissionnaires dès qu'ils atteignent l'âge de 70 ans révolus.
 4 Ils peuvent en tout temps démissionner de leur fonction pour la fin d'une année, moyennant un préavis de 3 mois.
 5 En cas de faute ou de négligence grave, ils peuvent être révoqués par le département sur préavis de la direction générale.
@@ -122,4 +122,9 @@ des champs
 
 07.04.2011
 
-Modification : néant
+03.09.2012
+
+03.09.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
