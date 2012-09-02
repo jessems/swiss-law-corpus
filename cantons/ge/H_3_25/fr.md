@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l’aéroport international de Genève"
 lang: "fr"
-version: "2011-09-06"
-source: "https://www.lexfind.ch/tolv/174784/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -206,8 +206,8 @@ Art. 25 Composition
 1 La commission se compose :
 a) du directeur général de l’aéroport et du chef de service chargé des questions d’environnement;
 b) d’un représentant du département de la solidarité et de l’emploi (5);
-c) d’un représentant du département des constructions et des technologies de l'information (8);
-d) d’un représentant du département chargé de l'environnement (9);
+c) d’un représentant du département de l’urbanisme (10);
+d) d’un représentant du département chargé de l’environnement (9);
 e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’aéroport international de Genève, proposés par l’Association des
 communes genevoises;
 f) d’un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
@@ -316,6 +316,7 @@ Entrée en vigueur
 14.03.2008
 18.05.2010
 06.09.2011
+03.09.2012
 
 25.06.1994
 07.02.1997
@@ -326,6 +327,7 @@ Entrée en vigueur
 15.05.2008
 18.05.2010
 06.09.2011
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (25/1c)
@@ -337,3 +339,4 @@ Modifications :
 7. n.t. : 38
 8. n.t. : rectification selon 7C/1, B 2 05 (25/1c, 25/1d)
 9. n.t. : rectification selon 7C/1, B 2 05 (25/1d)
+10. n.t. : rectification selon 7C/1, B 2 05 (25/1c)
