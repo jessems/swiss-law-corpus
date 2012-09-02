@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.11"
 title: "Règlement sur la protection du paysage, des milieux naturels et de la flore"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178984/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31756"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ f) de sensibiliser la population à l'état et à l'importance du paysage, des m
 2 Il a également pour but de promouvoir l'établissement de grands ensembles paysagers mettant en valeur, en particulier, les intérêts de la nature et de l'agriculture, et de s'assurer de
 leur reconnaissance auprès de la Confédération.
 Art. 2 Autorité compétente
-1 Le département de l’intérieur et de la mobilité (2) (ci-après : département), soit pour lui la direction générale de la nature et du paysage (1) (ci-après : la direction générale (1)), est
-l'autorité compétente pour l'application du présent règlement.
+1 Le département de l’intérieur, de la mobilité et de l’environnement (3) (ci‑après : département), soit pour lui la direction générale de la nature et du paysage (1) (ci-après : la direction
+générale(1)), est l'autorité compétente pour l'application du présent règlement.
 2 Il agit par l'intermédiaire du conservateur de la nature et du paysage, dont les compétences sont précisées dans le règlement d'application de la loi cantonale et qui est le répondant
 de la Confédération, au sens de l'article 26, alinéa 1, de l'ordonnance fédérale.
 3 Conformément à la loi instituant une commission consultative de la diversité biologique, du 20 mai 1999, ladite commission assiste la direction générale (1) dans sa tâche.
@@ -280,7 +280,7 @@ Art. 31 Surveillance
 1 Un groupe d'experts réunissant les partenaires concernés par la problématique des néophytes assiste la direction générale (1) et est notamment constitué par :
 a) 1 représentant de la direction générale de l’agriculture (1);
 b) 1 représentant de la direction générale (1);
-c) 1 représentant de la direction des routes (1) du département des constructions et des technologies de l'information;
+c) 1 représentant de la direction des routes (1) du département de l’urbanisme (3);
 d) 1 représentant des Hôpitaux universitaires de Genève;
 e) 1 représentant du Conservatoire et Jardin botaniques de la Ville de Genève;
 f) 1 représentant de l'Ecole d'ingénieurs de Lullier.
@@ -332,3 +332,5 @@ Modifications :
 25 (note), 25, 26/4, 26/5, 27/4, 28/1, 28/2, 30/1, 30/3, 31/1, 31/1a, 31/1b, 31/1c, 32/1, 35/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 18.05.2010 18.05.2010
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1, 31/1c)
+03.09.2012 03.09.2012
