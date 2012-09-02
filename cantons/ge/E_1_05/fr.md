@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/175904/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -305,7 +305,7 @@ d'assistance, du 7 avril 2006.
 Art. 52 Recours
 La procédure de recours est décrite à l'article 19 de la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006.
 Art. 53 Exécution des décisions
-1 L'exécution des décisions est assurée par le département de la sécurité, de la police et de l’environnement.
+1 L'exécution des décisions est assurée par le département de la sécurité (7).
 2 En cas de nécessité, le Tribunal tutélaire peut requérir l'assistance de la force publique.
 Art. 54 Examen périodique
 Le Tribunal tutélaire examine périodiquement le cas des personnes placées, au besoin en recourant aux services des institutions médico-sociales.
@@ -502,13 +502,13 @@ Art. 94 Renvois
 Dans la mesure nécessaire, les dispositions du code de procédure civile et les articles 8 à 25 de la présente loi s’appliquent par analogie aux procédures régies par les articles 27 à 93.
 
 Chapitre III Autres autorités
-Art. 95 Département de la sécurité, de la police et de l’environnement et département des affaires régionales, de l’économie et de la santé
-1 Le département de la sécurité, de la police et de l’environnement est compétent pour les avis concernant les enfants trouvés (art. 330 du code civil).
+Art. 95 Département de la sécurité (7) et département des affaires régionales, de l’économie et de la santé
+1 Le département de la sécurité (7) est compétent pour les avis concernant les enfants trouvés (art. 330 du code civil).
 2 Il est également compétent pour :
 a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 du code civil);
 b) les mesures concernant les choses trouvées (art. 720 à 722 du code civil).
-3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité, de la police et de l’environnement, pour
-recevoir les déclarations relatives aux chiens errants (art. 720a du code civil).
+3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité (7), pour recevoir les déclarations relatives
+aux chiens errants (art. 720a du code civil).
 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
 les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 du code civil.
 Art. 96(4) Surveillance des fondations et des institutions de prévoyance
@@ -1363,10 +1363,12 @@ Entrée en vigueur
 14.10.2011
 18.11.2011
 21.02.2012
+03.09.2012
 
 01.01.2012
 01.01.2012
 21.02.2012
+03.09.2012
 
 Modifications :
 1. a. : 160/1d 13°
@@ -1376,3 +1378,4 @@ n.t. : 8/1, 8/2, 15/3d, 29/1, 35/1, 41/2, 118, 177/2
 4. n.t. : 96; a. : 97
 5. n. : (d. : 160/3-4 >> 160/4-5) 160/3
 6. n.t. : rectification selon 7C/1, B 2 05 (160/1d 12°)
+7. n.t. : rectification selon 7C/1, B 2 05 (53/1, 95 (note), 95/1, 95/3)
