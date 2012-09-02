@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 15"
 title: "Loi sur l’encouragement aux sports"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/178277/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31688"
 format: "pdf"
 ---
@@ -39,13 +39,12 @@ b) le directeur du service des loisirs du département de l’instruction publiq
 c) le maître des sports pour l’enseignement universitaire;
 d) l’inspecteur de gymnastique pour l’enseignement secondaire;
 e) le responsable du secteur de l’éducation physique pour l’enseignement primaire; (3)
-f) 1 représentant du département de l’intérieur et de la mobilité (2);
+f) 1 représentant du département de l’intérieur, de la mobilité et de l’environnement (4);
 g) 1 représentant du service des sports de la Ville de Genève;
 h) 3 représentants des communes;
 i) 5 représentants des milieux sportifs.
 3 La commission est présidée par le chef du département compétent ou par son remplaçant.
 Art. 4 Compétences
-
 1 La commission est chargée de donner son avis et de faire des recommandations au Conseil d’Etat sur les problèmes relevant de l’organisation du sport dans le canton.
 2 En outre, elle donne son préavis sur :
 a) les projets de constructions et d’équipements sportifs présentés par l’Etat ou par les communes;
@@ -62,7 +61,6 @@ Pour les installations sportives
 versement d’une participation financière appropriée des communes. Il est tenu compte d’éventuelles subventions cantonales ou fédérales accordées.
 2 Le montant des subventions demandées est inscrit chaque année au budget des grands travaux.
 Art. 6 Pour l’encadrement et l’entraînement des jeunes
-
 1 Le Conseil d’Etat peut accorder une subvention aux sociétés sportives du canton dans le but de parfaire l’encadrement et l’entraînement des jeunes sportifs de moins de 20 ans. Il
 peut également octroyer des prestations similaires aux associations sportives qui organisent des stages et des cours de perfectionnement.
 2 Les conditions pour bénéficier d’une telle subvention sont celles prévues dans les prescriptions d’exécution de la loi fédérale mentionnée à l’alinéa 1.
@@ -91,12 +89,15 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 02.07.2010
+03.09.2012
 
 28.02.2006
 18.05.2010
 31.08.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2b, 3/2f)
 3. n.t. : 3/2e
+4. n.t. : rectification selon 7C/1, B 2 05 (3/2f)
