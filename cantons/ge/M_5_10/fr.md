@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173621/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 But et champ d'application
 a) d'assurer la protection du milieu forestier, notamment en tant que milieu naturel;
 b) de conserver les forêts dans leur étendue et de garantir leurs fonctions protectrice, sociale et économique;
 c) de promouvoir l'économie forestière et du bois;
-d) d'exécuter et de compléter la loi fédérale sur les forêts et son ordonnance (ci-après : loi fédérale).
+d) d'exécuter et de compléter la loi fédérale sur les forêts et son ordonnance (ci-après : la loi fédérale).
 2 Elle régit toutes les forêts du canton répondant aux définitions de la loi fédérale.
 Art. 2 Définition de la forêt
 1 Sont considérés comme forêts les peuplements boisés présentant toutes les caractéristiques qualitatives d'une forêt, exerçant une fonction forestière et répondant aux critères
@@ -61,10 +61,10 @@ g) maintenir, dans la mesure du possible, des lisières étagées.
 Chapitre II Conservation et protections
 Section 1 Constatation et délimitation des forêts
 Art. 4 Constatation de la nature forestière et délimitation des forêts
-1 Quiconque prouve un intérêt digne d'être protégé peut demander à l'inspecteur cantonal des forêts (ci-après l'inspecteur) de décider si un bien-fonds doit être considéré comme forêt
+1 Quiconque prouve un intérêt digne d'être protégé peut demander à l'inspecteur cantonal des forêts (ci-après : l'inspecteur) de décider si un bien-fonds doit être considéré comme forêt
 ou non. Les communes et les associations d'importance cantonale, qui, aux termes de leurs statuts, se vouent par pur idéal à la protection des monuments, de la nature et des sites,
 ainsi qu'à la protection de l'environnement, ont également qualité pour déposer une telle demande.
-2 Il appartient à l'inspecteur rattaché au département compétent (ci-après le département), de procéder à la constatation de la nature forestière des terrains, de façon :
+2 Il appartient à l'inspecteur rattaché au département compétent (ci-après : département) de procéder à la constatation de la nature forestière des terrains, de façon :
 a) à déterminer si un bien-fonds doit être considéré comme forêt;
 b) à dresser le cadastre des forêts;
 c) à permettre à l'autorité compétente de délimiter la zone des bois et forêts.
@@ -106,8 +106,8 @@ fixée à 80% de la plus-value.
 Section 3 Constructions
 Art. 11 Constructions à proximité de la forêt
 1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite.
-2 Le département des constructions et des technologies de l’information (4) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et
-des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1)
+2 Le département de l’urbanisme (10) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission
+consultative de la diversité biologique, accorder des dérogations pour : (1)
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de
 constructions existantes;
@@ -349,8 +349,8 @@ Art. 62 Infractions
 Art. 63 Recours au Tribunal administratif de première instance (9)
 1 Les décisions prises par le département en application de la présente loi et de son règlement d’application peuvent faire l'objet d'un recours auprès du Tribunal administratif de
 première instance(9), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (7)
-2 Les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives
-à l'aménagement du territoire, à la protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir. (2)
+2 Les communes et les associations d'importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à
+l'aménagement du territoire, à la protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(2)
 3 Les requêtes, les décisions et les autorisations délivrées en vertu des articles 4, alinéa 2, lettre a, alinéa 3 et alinéa 4, articles 7, 11, 13, 14, alinéa 2, et 15, alinéas 2 et 3, de la
 présente loi sont publiées dans la Feuille d'avis officielle, avec indication des voies de recours.
 Art. 64(8)
@@ -383,37 +383,40 @@ Entrée en vigueur
 
 15.11.1999
 
-1. n.t. : 11/2 phr. 1, 47
-2. n.t. : 63-64
-3. n. : 11/4; n.t. : 11/2c
-4. n.t. : rectification selon 7C/1, B 2 05 (11)
-5. n.t. : 62/4; a. : 65
-6. n.t. : 58/2 e
-
 20.05.1999
 11.06.1999
 28.04.2005
 28.02.2006
-17.11.2006
-23.03.2007
 
 01.01.2000
 01.01.2000
 28.06.2005
 28.02.2006
-27.01.2007
-01.01.2008
 
-7. n.t. : 63 (note), 63/1
-8. a. : 64
-9. n.t. : rectification selon 7C/1, B 2 05 (63 (note), 63/1)
-
+17.11.2006
+23.03.2007
 18.09.2008
 26.09.2010
 01.01.2011
+03.09.2012
 
+27.01.2007
+01.01.2008
 01.01.2009
 01.01.2011
 01.01.2011
+03.09.2012
 
 Modifications :
+1. n.t. : 11/2 phr. 1, 47
+2. n.t. : 63-64
+3. n. : 11/4; n.t. : 11/2c
+4. n.t. : rectification selon 7C/1, B 2 05
+(11/2 phr. 1)
+5. n.t. : 62/4; a. : 65
+6. n.t. : 58/2e
+7. n.t. : 63 (note), 63/1
+8. a. : 64
+9. n.t. : rectification selon 7C/1, B 2 05 (63 (note), 63/1)
+10. n.t. : rectification selon 7C/1, B 2 05
+(11/2 phr. 1)
