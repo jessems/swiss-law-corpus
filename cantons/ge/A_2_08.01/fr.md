@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/179970/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -54,9 +54,9 @@ duquel elles sont placées. Cette liste est régulièrement mise à jour et rend
 2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste faisant foi :
 a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 7 décembre 2009;
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le règlement sur les commissions officielles, du 10 mars 2010.
-3 S’agissant des administrations communales et des commissions qui en dépendent, le service de surveillance des communes du département de l’intérieur et de la mobilité dresse,
-après consultation de l’Association des communes genevoises, au début de chaque législature municipale un inventaire des subdivisions administratives des communes genevoises et
-des commissions qui en dépendent, au sens de l’article 3, alinéa 1, lettre b, de la loi.
+3 S’agissant des administrations communales et des commissions qui en dépendent, le service de surveillance des communes du département de l’intérieur, de la mobilité et de
+l’environnement(1) dresse, après consultation de l’Association des communes genevoises, au début de chaque législature municipale un inventaire des subdivisions administratives des
+communes genevoises et des commissions qui en dépendent, au sens de l’article 3, alinéa 1, lettre b, de la loi.
 4 La chancellerie d’Etat publie en outre sur le site Internet du service de la législation une liste semestriellement mise à jour des institutions autonomes de droit public, au sens de
 l’article 3, alinéa 1, lettre c, de la loi, ainsi qu’une liste des groupements visés à l’article 3, alinéa 1, lettre d, de la loi.
 5 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise effective ou qui sont chargées de remplir des tâches de droit public
@@ -128,7 +128,7 @@ En général
 
 1 La procédure de médiation a pour but la recherche d’une solution consensuelle relative à la communication d’un ou de plusieurs documents détenus par l’institution, suite à une
 requête individuelle d’accès d’une personne physique ou morale.
-2 La médiation nécessite le consentement de toutes les parties. La procédure se déroule avec le concours du préposé cantonal à la protection des données et à la transparence (ciaprès : préposé cantonal) et des parties. Elle doit être simple et rapide, afin de faciliter son issue.
+2 La médiation nécessite le consentement de toutes les parties. La procédure se déroule avec le concours dupréposé cantonal à la protection des données et à la transparence (ciaprès : préposé cantonal) et des parties. Elle doit être simple et rapide, afin de faciliter son issue.
 3 La confidentialité des échanges oraux ou écrits qui ont lieu entre les parties à cette occasion est garantie.
 4 Le document dont l’accès est contesté doit, sur demande du préposé cantonal, lui être communiqué. Cette communication se fait en principe au moyen de la consultation sur place
 du document; exceptionnellement, le préposé cantonal peut en recevoir une copie, à charge pour lui de la restituer ou de la détruire à la fin de la procédure de médiation.
@@ -237,12 +237,12 @@ c) l’existence de procédures civiles, pénales ou administratives pendantes o
 Art. 16 Vidéosurveillance (art. 42 de la loi)
 Planification
 
-1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité, de la police et de
-l'environnement, planifie la vidéosurveillance sur le domaine public du canton.
+1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité (1), planifie la
+vidéosurveillance sur le domaine public du canton.
 Commission consultative de sécurité municipale
 
-2 Le département de la sécurité, de la police et de l'environnement informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la
-police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
+2 Le département de la sécurité (1) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police municipale, les contrôleurs
+municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
 Interconnexion entre systèmes de vidéosurveillance
 
 3 Toute institution publique exploitant un système de vidéosurveillance sur le domaine public peut autoriser une autre institution publique disposant d'ores et déjà d'un système de
@@ -434,4 +434,9 @@ données personnelles
 
 29.12.2011
 
-Modification : néant
+03.09.2012
+
+03.09.2012
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
