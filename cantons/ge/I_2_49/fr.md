@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49"
 title: "Loi sur la prostitution"
 lang: "fr"
-version: "2011-04-12"
-source: "https://www.lexfind.ch/tolv/179723/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31854"
 format: "pdf"
 ---
@@ -259,6 +259,10 @@ Entrée en vigueur
 16.12.2010
 07.07.2011
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
 2. n. : 2/3, 20/3, 29/4;
@@ -275,3 +279,5 @@ a. : 32, 35
 11. n. : (d. : 5°-6°cons. >> 6°-7°cons.) 5°cons.;
 n.t. : 29/1, 36;
 a. : 2/1a 4° (d. : 2/1a 5° >> 2/1a 4°), 37A
+12. n.t. : rectification selon 7C/1, B 2 05
+(2/1a 1°, 2/1a 3°, 34/3)
