@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177268/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -953,7 +953,7 @@ Art. 26(10) Désignation des institutions d’assistance privée
 Les personnes régulièrement assistées par les institutions de bienfaisance privées genevoises, confédérées ou étrangères, domiciliées à Genève, qui ont pour but l’assistance des
 indigents, sont exemptées de la taxe personnelle conformément à l’article 377, lettre d, de la loi.
 Art. 27 Chômeurs
-1 Les contribuables qui ont chômé plus de six mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
+1 Les contribuables qui ont chômé plus de 6 mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
 demander l’exonération de la taxe personnelle pour ladite année.
 2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les 30 jours qui suivent la fin de la période de 6 mois de
 chômage.
@@ -985,8 +985,8 @@ la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département de la sécurité, de la police et de l’environnement (223), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et
-percevoir l’impôt sur les véhicules à moteur et sur leurs remorques.
+Le département de la sécurité (229), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à
+moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
@@ -994,18 +994,16 @@ b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 k
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
-détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de la sécurité, de la police et de
-l’environnement(223).
+détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de la sécurité(229).
 2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422,
 al. 1, de la loi), s’ils sont utilisés exclusivement pour l’activité foraine.
 3 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice
 d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département de la
-sécurité, de la police et de l’environnement(223) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
+sécurité(229) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
 4 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la valeur fixée par arrêté du Conseil d’Etat.
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
-7 Sous l’égide du département de la sécurité, de la police et de l’environnement (223), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil
-d’Etat. Il est composé comme suit :
+7 Sous l’égide du département de la sécurité (229), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
 a) 1 représentant de l’office cantonal des automobiles et de la navigation (214);
 b) 1 représentant du service de l’énergie (214);
 c) 1 représentant du service de protection de l’air (214).
@@ -1031,8 +1029,7 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département de la sécurité, de la police et de l’environnement (223), soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et
-percevoir l’impôt sur les bateaux.
+Le département de la sécurité (229), soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1052,7 +1049,6 @@ Tout changement apporté à un bateau de nature à entraîner une modification d
 Art. 45A(218)
 
 Chapitre IV(125)
-
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V Taxe sur les compagnies d’assurance contre l’incendie
@@ -1636,3 +1632,7 @@ a. : 12A/1 (n° : 123, 126, 136c)
 16.11.2011 01.01.2012
 21.12.2011 01.01.2012
 30.05.2012 01.01.2012
+
+229. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
+
+03.09.2012 03.09.2012
