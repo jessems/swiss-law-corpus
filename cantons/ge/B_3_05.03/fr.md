@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176368/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -88,9 +88,15 @@ b) enfants jusqu'à 18 ans
 
 30 F
 
-c) déclaration de vol, perte ou destruction 10 F
+c) déclaration de vol, perte ou destruction
+
+10 F
+
 3. Passeport et carte d’identité (combiné)
-a) adultes, dès 18 ans révolus 148 F
+a) adultes, dès 18 ans révolus
+
+148 F
+
 b) enfants jusqu'à 18 ans
 
 68 F
@@ -98,7 +104,7 @@ b) enfants jusqu'à 18 ans
 2 La moitié de la part des émoluments attribués au canton est acquise à la commune de domicile, lorsque la demande de carte d'identité est déposée auprès d'elle.
 Art. 12 Exonération
 1 Les personnes indigentes sont exonérées du paiement des taxes, moyennant la présentation d’une justification.
-2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité, de la police et de l’environnement (4).
+2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité (6).
 Art. 13 Recours
 Toute décision prise en application du présent règlement peut faire l’objet d’un recours à la chambre administrative de la Cour de justice (5) dans les 30 jours dès son prononcé.
 Art. 14 Clause abrogatoire
@@ -128,12 +134,14 @@ Entrée en vigueur
 23.11.2009
 18.05.2010
 01.01.2011
+03.09.2012
 
 28.02.2006
 01.01.2007
 01.03.2010
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12)
@@ -141,3 +149,4 @@ Modifications :
 3. n.t. : 2, 3, 7, 10/1, 10/2, 11
 4. n.t. : rectification selon 7C/1, B 2 05 (12/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (13)
+6. n.t. : rectification selon 7C/1, B 2 05 (12/2)
