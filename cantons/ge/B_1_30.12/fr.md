@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 30.12"
 title: "Règlement instituant un service et une commission consultative de l'égalité entre homme et femme"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/174089/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31301"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c) les départements, offices et services chargés de la mise en œuvre pratique
 
 Chapitre II Service pour la promotion de l'égalité entre homme et femme
 Art. 3 Rattachement
-Le service est rattaché au département de la sécurité, de la police et de l’environnement (3).
+Le service est rattaché au département de la sécurité (4).
 Art. 4 Mission
 1 Le service collabore avec les départements concernés à l'élaboration des dispositions qui réalisent le principe de l'égalité entre homme et femme et examine le contenu de la
 législation genevoise sous l'angle de l'égalité.
@@ -91,13 +91,12 @@ Art. 8 Mandat
 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition des départements, associations féminines, partis politiques et organisations professionnelles pour
 une période de 4 ans.
 Art. 9 Présidence et secrétariat
-1 La commission est présidée par la conseillère ou le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (3). La direction du service assiste aux
-séances avec voix consultative.
+1 La commission est présidée par la conseillère ou le conseiller d’Etat chargé du département de la sécurité (4). La direction du service assiste aux séances avec voix consultative.
 2 Le secrétariat de la commission est assuré par le service.
 Art. 10 Organisation et fonctionnement
 1 La commission se réunit aussi souvent que cela est nécessaire, mais au minimum 3 fois par an, sur convocation de la présidence.
-
 2 Elle peut, lorsqu'elle le juge nécessaire, mandater des expertes et experts externes à l'administration pour mener à bien certaines missions ou atteindre des objectifs précis et
+
 concrets. (2)
 Art. 11(2) Indemnité
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
@@ -132,8 +131,10 @@ Entrée en vigueur
 01.06.2010
 
 18.05.2010
+03.09.2012
 
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 9)
@@ -141,3 +142,4 @@ Modifications :
 n.t. : 5, 6/c, 7, 10/2, 11;
 a. : 8/2, 12
 3. n.t. : rectification selon 7C/1, B 2 05 (3, 9/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (3, 9/1)
