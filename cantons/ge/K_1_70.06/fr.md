@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2010-12-16"
-source: "https://www.lexfind.ch/tolv/175024/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ b) la direction générale de l'eau (7);
 c) le service de l'environnement des entreprises (ci-après : service); (10)
 d) la police;
 e) le service du pharmacien cantonal;
-f) la direction générale de l'aménagement du territoire (7);
+f) l’office de l’urbanisme(11);
 g) le service d'incendie et de secours de la Ville de Genève. (10)
 2 La commission choisit son président ou sa présidente parmi ses membres.
 
@@ -100,9 +100,9 @@ j) de se prononcer, dans le cadre des études d’impact sur l’environnement (
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d’informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 
 l) de fournir périodiquement à l’Office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
-m) de renseigner, sur demande, la direction générale de l’aménagement du territoire (7) dans le cadre de la coordination prévue par l’article 8 de la loi fédérale sur l’aménagement
-du territoire, en ce qui concerne l’implantation de nouvelles installations soumises à l’OPAM dans des zones à forte densité de population (zones d’habitation, centres
-commerciaux, stades de sport, etc.), ainsi que l’utilisation des zones à bâtir dans le voisinage d’installations existantes soumises à l’OPAM.(3)
+m) de renseigner, sur demande, l’office de l’urbanisme (11) dans le cadre de la coordination prévue par l’article 8 de la loi fédérale sur l’aménagement du territoire, du 22 juin
+1979, en ce qui concerne l’implantation de nouvelles installations soumises à l’OPAM dans des zones à forte densité de population (zones d’habitation, centres commerciaux,
+stades de sport, etc.), ainsi que l’utilisation des zones à bâtir dans le voisinage d’installations existantes soumises à l’OPAM.(3)
 Art. 9 Autres attributions en matière de risque
 Le service (10) est chargé :
 a) de faire appliquer les dispositions de l’article 10, alinéa 1, LPE aux entreprises qui, en cas d’événements extraordinaires, pourraient causer de graves dommages à la
@@ -130,8 +130,8 @@ d) la procédure d’autorisation concernant les laboratoires d’analyses médi
 Section 3 Voies de communication
 Art. 12 Autorités compétentes
 1 Le service est compétent pour l'application de l'OPAM aux voies de communication. (10)
-2 Sont réservées les compétences du département de la sécurité, de la police et de l’environnement (8), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit
-notamment les mesures de limitation de la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
+2 Sont réservées les compétences du département de la sécurité (11), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit notamment les mesures de limitation de
+la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13 Attributions
 Le service est chargé : (10)
 a) de déterminer quelles voies de communication doivent être considérées comme des installations ferroviaires et des routes de grand transit au sens de l’article 1, alinéa 2,
@@ -155,7 +155,7 @@ m) de fournir périodiquement à l’Office fédéral de l’environnement, des 
 
 Section 4 Autres constructions et installations
 Art. 14 Compétence
-1 L’office des autorisations de construire (7) est compétent pour l’application de l’article 10, alinéa 1, LPE, dans les cas non prévus aux articles 7 à 13 du présent règlement.
+1 L’office de l’urbanisme(11) est compétent pour l’application de l’article 10, alinéa 1, LPE, dans les cas non prévus aux articles 7 à 13 du présent règlement.
 2 Demeurent réservées les compétences de la police genevoise.
 
 Chapitre IV Protection contre les organismes dangereux pour l’environnement
@@ -250,6 +250,10 @@ vigueur
 31.08.2010
 16.12.2010
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : 11/1a
 2. n.t. : rectification selon 7C/1, B 2 05 (2, 12)
@@ -264,3 +268,4 @@ Modifications :
 Remplacement de « office » par « service » : 7, 8, 9, 10, 11/2, 15, 16;
 a. : 4/1g (d. : 4/1h >> 4/1g),
 13/l (d. : 13/m-n >> 13/l-m)
+11. n.t. : rectification selon 7C/1, B 2 05 (4/1f, 8/m, 12/2, 14/1)
