@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/171887/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -26,16 +26,15 @@ arrête :
 
 Chapitre I Etudes et projets
 Art. 1 (6) Etudes directrices
-Le département des constructions et des technologies de l’information (9) (ci‑après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études
-directrices contenant les indications générales nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
+Le département de l’urbanisme (12) (ci-après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études directrices contenant les indications générales
+nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
 Art. 2 (6) Plans localisés de quartier
 1 Les projets de plans localisés de quartier sont élaborés, au fur et à mesure des besoins, selon les modalités fixées par l’article 5A de la loi.
 2 En règle générale, les éléments d’un projet de plan localisé de quartier sont déterminés à partir de l’analyse des composantes de la demande de renseignement.
 3 Le requérant d'une demande de renseignement est tenu de déposer les plans et documents requis pour une demande préalable d'autorisation de construire par l’article 7, alinéa 2, du
 règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978, applicable par analogie aux demandes de renseignement.
-4 Lorsque la demande de renseignement porte sur un périmètre soumis ou destiné à l'adoption d’un plan localisé de quartier et dans l’hypothèse où le préavis de la direction générale
-de l’aménagement du territoire(7) est favorable, le département peut, dans le cadre de ce préavis, demander tous renseignements ou pièces complémentaires nécessaires à cet effet,
-en particulier :
+4 Lorsque la demande de renseignement porte sur un périmètre soumis ou destiné à l'adoption d’un plan localisé de quartier et dans l’hypothèse où le préavis de l’office de
+l’urbanisme(12) est favorable, le département peut, dans le cadre de ce préavis, demander tous renseignements ou pièces complémentaires nécessaires à cet effet, en particulier :
 a) plan du registre foncier au sens de l’article 7, alinéa 2, lettre b, du règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978,
 précisant également l’aménagement des espaces extérieurs;
 b) plans et coupes précisant la situation par rapport au terrain naturel adjacent et le volume des constructions hors sol et sous-sol composant le projet;
@@ -93,8 +92,8 @@ est tenue d’adopter en vue du financement des travaux nécessaires, le montant
 plan doit correspondre à 75% du montant total de ces frais. La taxe est répartie entre les différents propriétaires concernés proportionnellement aux surfaces brutes de plancher, telles
 qu’elles résultent du tableau de répartition des droits à bâtir afférent au plan localisé de quartier considéré.
 4 Dans tous les cas, la taxe d'équipement nécessaire à la réalisation des équipements publics nécessaires à la réalisation de l’ouvrage projeté par l'autorisation définitive de construire
-
 ne doit pas excéder 2,5% du coût de construction de cet ouvrage.
+
 5 Le montant de 40 F le m 2 de surface brute de plancher à créer, visé à l'alinéa 2, est adapté à l'indice suisse des prix de la construction applicable à la région lémanique à compter du
 1 er janvier 2004, lors de chaque écart égal ou supérieur de 5%.
 Art. 11A(4) Exonération
@@ -180,8 +179,8 @@ Les mesures sont ordonnées et les amendes infligées par le département, sous 
 
 Section 2 Recouvrement
 Art. 18 Taxes d’équipement et frais des mesures d’office
-
 1 Les taxes d’équipement et les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département. Ce bordereau
+
 peut être frappé d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
@@ -260,6 +259,7 @@ Entrée en vigueur
 18.05.2010
 28.07.2010
 03.11.2010
+03.09.2012
 
 30.06.1988
 01.10.1992
@@ -272,6 +272,7 @@ Entrée en vigueur
 18.05.2010
 05.08.2010
 11.11.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 15-16
@@ -285,3 +286,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
 10. n. : 2/4g
 11. n. : 2°cons.; n.t. : 5
+12. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4 phr. 1)
