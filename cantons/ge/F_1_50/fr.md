@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/171070/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ a) les fonctionnaires de la prison, soit au maximum :
 6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
 b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives.
 2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus.
-3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (19) (ci-après : département), compte tenu des besoins. Il ne peut
-dépasser le tiers de l’effectif total des fonctionnaires de la prison.
+3 Le nombre des personnes gradées est fixé par le département de la sécurité (24) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des
+fonctionnaires de la prison.
 Art. 4 Attributions du directeur
 1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (19).(11)
 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
@@ -293,6 +293,7 @@ Entrée en vigueur
 03.12.2010
 01.01.2011
 15.04.2011
+03.09.2012
 
 01.01.2009
 01.01.2009
@@ -303,6 +304,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.07.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 1/2
@@ -330,3 +332,4 @@ a. : 30, 31
 21. n.t. : 16
 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3)
 23. n.t. : 16/1
+24. n.t. : rectification selon 7C/1, B 2 05 (3/3)
