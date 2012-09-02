@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 25.04"
 title: "Règlement concernant les inventaires et l’assurance-incendie des biens de l’Etat"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171731/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31064"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 10 avril 1991
 (Entrée en vigueur : 18 avril 1991)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Inventaire des biens mobiliers et immobiliers
@@ -71,7 +71,7 @@ Les estimations du mobilier et du matériel ainsi que celles des immeubles serve
 Art. 12 Paiement des indemnités
 1 En cas de sinistre, les indemnités des compagnies d’assurance sont payées à l’office du personnel, division des assurances sociales, qui en crédite le service intéressé, afin de leur
 permettre de remplacer ou de réparer le mobilier ou le matériel endommagé.(2)
-2 Les indemnités concernant la remise en état des immeubles sont créditées au département des constructions et des technologies de l’information. (3)
+2 Les indemnités concernant la remise en état des immeubles sont créditées au département de l’urbanisme (5).
 
 Chapitre III Dispositions finales et transitoires
 Art. 13 Clause abrogatoire
@@ -97,14 +97,17 @@ Entrée en vigueur
 21.01.2004
 28.02.2006
 11.11.2008
+03.09.2012
 
 01.01.1994
 29.01.2004
 28.02.2006
 11.11.2008
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (5/2, 7/1-3, 12/2)
 2. n.t. : 12/1
-3. n.t. : rectification selon 7C/1, B 2 05 (12)
+3. n.t. : rectification selon 7C/1, B 2 05 (12/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3b, 9/2b, 9/3a)
+5. n.t. : rectification selon 7C/1, B 2 05 (12/2)
