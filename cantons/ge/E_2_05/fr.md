@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/171579/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -443,7 +443,7 @@ Art. 55 Inscription au budget de l’Etat
 financière de l’Etat de Genève, du 7 octobre 1993.
 Art. 56 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
-2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de la police et de l’environnement.
+2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (11).
 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 Titre VI Levée du secret de fonction
@@ -511,7 +511,7 @@ e) disposent de qualifications et d’aptitudes particulières en matière de m�
 f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
-a) d’un représentant du département de la sécurité, de la police et de l’environnement, désigné par le Conseil d’Etat;
+a) d’un représentant du département de la sécurité (11), désigné par le Conseil d’Etat;
 b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 c) de 4 médiateurs, désignés par le Conseil d’Etat.
 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
@@ -521,8 +521,8 @@ c) la conformité de l’activité des médiateurs à leur serment et aux règle
 d) une éventuelle sanction disciplinaire.(4)
 3 Lors d’une demande d’inscription, la commission examine si le candidat remplit les conditions énumérées à l’article 67. Si nécessaire, elle entend l’intéressé. (4)
 4 Dans les limites du règlement visé à l’article 75, la commission arrête son organisation. (4)
-Art. 69 Serment
 
+Art. 69 Serment
 Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
 – d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité;
@@ -1086,3 +1086,6 @@ e
 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2 partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2 partie, 125, 126/1 phr. 1, chap. III du
 titre VIII de la 2e partie, 129/2, 129/3, chap. IV du titre VIII de la 2 e partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
+11. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
+
+03.09.2012 03.09.2012
