@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.11"
 title: "Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l’enseignement primaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173877/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173878/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31281"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ base d’un projet précis et arrêté. Elle est calculée en fonction de la cap
 5 Dans les écoles intercommunales, ces frais sont répartis après entente entre les communes intéressées. A défaut, le département de l’instruction publique, de la culture et du
 sport(3) intervient en qualité d’arbitre.
 Art. 3 Approbation des projets de construction, de rénovation et de transformation
-1 L’emplacement et les plans des bâtiments et des aménagements extérieurs doivent être approuvés par les départements de l’instruction publique, de la culture et du sport (3) et des
-constructions et des technologies de l’information(2). Il en va de même pour toutes les rénovations et transformations des bâtiments.
+1 L’emplacement et les plans des bâtiments et des aménagements extérieurs doivent être approuvés par les départements de l’instruction publique, de la culture et du sport (3) et de
+l’urbanisme(4). Il en va de même pour toutes les rénovations et transformations des bâtiments.
 2 Les aménagements intérieurs et le mobilier doivent être approuvés par le département de l’instruction publique, de la culture et du sport (3).
 3 Le département de l’instruction publique, de la culture et du sport (3), en liaison avec l’Association des communes genevoises, établit les fiches techniques détaillées nécessaires à la
 conception des locaux et du mobilier scolaire.
@@ -478,12 +478,15 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (3/1)
-2. n.t. : rectification selon 7C/1, B 2 05 (3)
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/5, 3/1, 3/2, 3/3, 8/4, 12/1, 13, 25/2, 26/2a)
+4. n.t. : rectification selon 7C/1, B 2 05 (3/1)
