@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05"
 title: "Loi sur la faune"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177176/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31577"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 4 Restrictions
 Demeurent réservées les dispositions en matière de police des épizooties.
 Art. 5 Autorité compétente
 1 La haute surveillance appartient au Conseil d’Etat.
-2 Le département de l’intérieur et de la mobilité (9) (ci-après : département) est l’autorité compétente pour l’application de la présente loi. (2)
+2 Le département de l’intérieur, de la mobilité et de l’environnement (11) (ci‑après : département) est l’autorité compétente pour l’application de la présente loi. (2)
 
 Chapitre II Protection des espèces animales
 Art. 6 Etendue de la protection
@@ -252,6 +252,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 02.07.2010
+03.09.2012
 
 25.06.1994
 01.01.2000
@@ -263,15 +264,17 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 31.08.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (5/2)
 2. n.t. : 5/2, 21, 34, 37/3, 38/1; a. : 35-36
 3. n.t. : chap. IX; a. : 44
-4. n.t. : rectification selon 7C/1, B 2 05 (5)
+4. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3)
 6. n.t. : 42
 7. n. : 40/d, 40/e, 40/f; n.t. : 39
 8. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3)
 9. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 10. n.t. : 38/1
+11. n.t. : rectification selon 7C/1, B 2 05 (5/2)
