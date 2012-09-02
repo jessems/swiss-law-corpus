@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/179707/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Tableau historique
 du 14 avril 2010
 (Entrée en vigueur : 1 er mai 2010)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 199 du code pénal suisse;
 vu l'article 27 de la loi sur la prostitution, du 17 décembre 2009 (ci-après : la loi),
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de la sécurité, de la police et de l'environnement
-1 Le département de la sécurité, de la police et de l'environnement (ci-après : département) est chargé de l'application de la loi et du présent règlement.
+Art. 1 Département de la sécurité(2)
+1 Le département de la sécurité (2) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
 2 Il prend les mesures nécessaires pour atteindre les buts visés par la loi et assurer une application cohérente de cette dernière en coordonnant ses activités avec celles des autres
 autorités et des associations dont le but est de venir en aide aux personnes exerçant la prostitution.
 3 Il prend toutes les décisions et les mesures qui ne sont pas attribuées à une autre autorité et est notamment compétent pour :
@@ -159,8 +159,11 @@ Entrée en vigueur
 01.05.2010
 
 29.06.2011
+03.09.2012
 
 07.07.2011
+03.09.2012
 
-Modifications:
+Modifications :
 1. a. : 9/2e, 12/2e
+2. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
