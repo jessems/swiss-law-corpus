@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 55.01"
 title: "Règlement d’application de la loi sur l’intégration des étrangers"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174329/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31321"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ arrête :
 
 Chapitre I Bureau de l’intégration des étrangers(2)
 Art. 1 Rattachement
-Le bureau de l’intégration des étrangers (2) (ci-après : bureau) est rattaché administrativement au département de la sécurité, de la police et de l’environnement (3) (ci-après :
-département). Il collabore étroitement avec les services de la division de l’intérieur.
+Le bureau de l’intégration des étrangers (2) (ci-après : bureau) est rattaché administrativement au département de la sécurité (4) (ci-après : département). Il collabore étroitement avec
+les services de la division de l’intérieur.
 Art. 2 Direction
 Le bureau est dirigé par un délégué à l’intégration (ci-après : délégué) nommé par le Conseil d’Etat sur proposition du chef du département.
 Art. 3 Missions
@@ -91,12 +91,15 @@ Entrée en vigueur
 30.05.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 30.05.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (chap. I, 1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
