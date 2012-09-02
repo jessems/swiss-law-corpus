@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179535/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31830"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ a) d’élargir la péréquation financière intercommunale par l’instauration
 3° d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements
 publics,
 4° d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial
-à la journée;
+de jour (2);
 b) d’instaurer un Fonds intercommunal participant, au moyen de contribution des communes, au financement de certains investissements et dépenses de fonctionnement relatifs
 à des prestations de caractère intercommunal assumées par une entité intercommunale, des prestations assumées par une seule commune mais bénéficiant aux habitants
 d’autres communes ou des prestations incombant à l’ensemble des communes.
@@ -135,7 +135,7 @@ par
 b) le quotient obtenu en divisant le montant total annuel des intérêts pris en charge en vertu des articles 14 et 15 par la somme des valeurs de centime de toutes les communes.
 
 Chapitre IV Financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la
-petite enfance et des places d’accueil familial à la journée
+petite enfance et des places d’accueil familial de jour(2)
 Art. 17 Principe
 Une contribution spécifique est prélevée auprès de l’ensemble des communes pour participer au financement des frais d’exploitation des structures de la petite enfance à charge des
 communes, à raison de 10 000 F par place d’accueil à plein temps et par an.
@@ -154,11 +154,11 @@ additionnels sur l’impôt cantonal sur le bénéfice net et le capital des per
 fonds de péréquation intercommunale institué par l’article 295 de la loi générale sur les contributions publiques, du 9 novembre 1887);
 par
 b) le quotient obtenu en divisant le montant total annuel des participations forfaitaires selon l’article 17 par la somme des valeurs de centime de toutes les communes.
-Art. 20 Places d’accueil familial à la journée
-1 Par voie de règlement, le Conseil d’Etat, en accord avec l'Association des communes genevoises, peut assimiler les places d’accueil familial à la journée à des fractions de places
+Art. 20 Places d’accueil familial de jour (2)
+1 Par voie de règlement, le Conseil d’Etat, en accord avec l'Association des communes genevoises, peut assimiler les places d’accueil familial de jour (2) à des fractions de places
 d’accueil exploitées dans des structures de la petite enfance, aux fins d’étendre le financement partiel selon les articles 17 à 19.
-2 Seules peuvent être prises en considération les places d’accueil familial exploitées en conformité à la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial à la
-journée, du 14 novembre 2003.
+2 Seules peuvent être prises en considération les places d’accueil familial exploitées en conformité à la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de
+jour (2), du 14 novembre 2003.
 
 Chapitre V Dispositions communes aux contributions péréquatives
 Art. 21 Droit aux allocations
@@ -182,8 +182,8 @@ publiques, du 9 novembre 1887.
 Art. 24 Procédure de calcul des contributions et allocations
 Le Conseil d’Etat règle la procédure applicable au calcul des contributions et allocations.
 Art. 25 Procédure d’opposition
-1 Les communes peuvent former opposition auprès du Conseil d’Etat contre les montants définitifs des contributions et allocations calculés par le département, dans les 30 jours suivant
 
+1 Les communes peuvent former opposition auprès du Conseil d’Etat contre les montants définitifs des contributions et allocations calculés par le département, dans les 30 jours suivant
 leur notification.
 2 A l’issue du délai d’opposition, le Conseil d’Etat approuve par arrêté les contributions et allocations calculées par le département. Le Conseil d’Etat tranche simultanément les
 oppositions éventuelles des communes.
@@ -247,31 +247,59 @@ Les membres du conseil et du bureau du Fonds intercommunal sont désignés, dès
 Annexe n° 1 (voir article 10) : formule de calcul de la contribution des communes à fort potentiel de
 ressources
 La contribution d'une commune dont l’indice de ressource par habitant est supérieur à 100 est égale à :
-(IRHc.contr - 100)1+ Pcontr x Habc.contr x 1% x SPRC divisé par :
-N∑ [ (IRHc.contr - 100) 1+ Pcontr x Habc.contr ]Ncontr = 1
+(IRHc.contr - 100)1+ Pcontr x Habc.contr x 1% x SPRC
+divisé par :
+N
+∑ [ (IRHc.contr - 100) 1+ Pcontr x Habc.contr ]Ncontr = 1
 étant entendu que :
-a) définitions des paramètres :SPRC = Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communesIRHc.contr = Indice de
-ressources par habitant d'une commune dont ledit indice est supérieur à 100Habc.contr = Nombre d'habitants d'une commune dont l'indice de ressources est supérieur à 100 Ncontr =
-Nombre de communes dont l'indice de ressources par habitant est supérieur à 100Pcontr = Paramètre déterminant la progressivité exponentielle du barème
+a) définitions des paramètres :
+SPRC = Somme des potentiels de ressources de toutes les communes
+Hab = Nombre d’habitants de toutes les communes
+IRHc.contr = Indice de ressources par habitant d'une commune dont ledit indice est supérieur à 100
+Habc.contr = Nombre d'habitants d'une commune dont l'indice de ressources est supérieur à 100
+Ncontr = Nombre de communes dont l'indice de ressources par habitant est supérieur à 100
+Pcontr = Paramètre déterminant la progressivité exponentielle du barème
 b) valeur Pcontr :
-c) Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale à la division de : N∑ [ (IRHc.contr - 100) 1+ Pcontr x Habc.contr
-]Ncontr = 1par :Hab x ( 1+ Pcontr ) x 1 % x 100 le tout élevé à la puissance :1 / Pcontr le tout diminué de 100.Pour que cette condition soit dûment remplie, il faut ensuite rechercher la
-valeur de Pcontr pour laquelleIRHc.contr max = IRHc.contr de la commune ayant l'indice de ressources par habitant le plus élevé
+c) Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale à la division de :
+N∑ [ (IRHc.contr - 100) 1+ Pcontr x Habc.contr ]
+
+Ncontr = 1
+par :
+Hab x ( 1+ Pcontr ) x 1 % x 100
+le tout élevé à la puissance :
+1 / Pcontr
+le tout diminué de 100.
+Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pcontr pour laquelle
+IRHc.contr max = IRHc.contr de la commune ayant l'indice de ressources par habitant le plus élevé
 
 Annexe n° 2 (voir article 11) : formule de calcul de l’allocation aux communes à faible potentiel de
 ressources
 L’allocation à une commune dont l’indice de ressource par habitant est inférieur à 100 est égale à :
-(100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf x 1% x SPRC divisé par :
-M∑ [ (100 - IRHc.bénéf ) 1+ Pbénéf x Habc.bénéf ]Mbénéf = 1
-
+(100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf x 1% x SPRC
+divisé par :
+M
+∑ [ (100 - IRHc.bénéf ) 1+ Pbénéf x Habc.bénéf ]
+Mbénéf = 1
 étant entendu que :
-a) définitions des paramètres :SPRC = Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communesIRHc.bénéf = Indice de
-ressources par habitant d'une commune dont ledit indice est inférieur à 100Habc.bénéf = Nombre d'habitants d'une commune dont l'indice de ressources est inférieur à 100 Mbénéf =
-Nombre de communes dont l'indice de ressources est inférieur à 100Pbénéf = Paramètre déterminant la progressivité exponentielle du barème
+a) définitions des paramètres :
+SPRC = Somme des potentiels de ressources de toutes les communes
+Hab = Nombre d’habitants de toutes les communes
+IRHc.bénéf = Indice de ressources par habitant d'une commune dont ledit indice est inférieur à 100
+Habc.bénéf = Nombre d'habitants d'une commune dont l'indice de ressources est inférieur à 100
+Mbénéf = Nombre de communes dont l'indice de ressources est inférieur à 100
+Pbénéf = Paramètre déterminant la progressivité exponentielle du barème
 b) valeur Pbénéf :
-Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale à la division de : M∑ [ (100 - IRHc.bénéf) 1+ Pbénéf x Habc.bénéf
-]Mbénéf = 1par :Hab x ( 1+ Pbénéf ) x 1 % x 100 le tout élevé à la puissance :1 / Pbénéf le tout venant diminuer le montant de 100 .Pour que cette condition soit dûment remplie, il faut
-ensuite rechercher la valeur de Pbénéf pour laquelle IRHc.bénéf min = IRHc.bénéf de la commune ayant l'indice de ressources par habitant le plus faible
+Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale à la division de :
+M
+∑ [ (100 - IRHc.bénéf) 1+ Pbénéf x Habc.bénéf ]
+Mbénéf = 1
+par :
+Hab x ( 1+ Pbénéf ) x 1 % x 100
+le tout élevé à la puissance :
+1 / Pbénéf
+le tout venant diminuer le montant de 100 .
+Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pbénéf pour laquelle
+IRHc.bénéf min = IRHc.bénéf de la commune ayant l'indice de ressources par habitant le plus faible
 
 RSG
 
@@ -291,8 +319,11 @@ l'intercommunalité
 Entrée en vigueur
 
 01.01.2011
+03.09.2012
 
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (32 (note), 32)
+2. n.t. : rectification selon 7C/1, B 2 05 (2/a 4°, chap. IV du titre II, 20 (note), 20/1, 20/2)
