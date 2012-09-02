@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 06.01"
 title: "Règlement d'exécution de la loi pour la construction de logements d'utilité publique"
 lang: "fr"
-version: "2012-04-14"
-source: "https://www.lexfind.ch/tolv/179563/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31834"
 format: "pdf"
 ---
@@ -89,9 +89,9 @@ Art. 13 Utilisation du Fonds propre affecté
 Fonds, elle doit adresser une demande écrite au service compétent.
 2 Les prestations sollicitées doivent être indiquées dans les conclusions de la demande.
 Art. 14 Commission d’attribution
-1 A la demande du département des constructions et des technologies de l’information (ci-après : département), les fondations immobilières de droit public, la Fondation pour la
-promotion du logement bon marché et de l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires
-et l’Association des communes genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
+1 A la demande du département de l’urbanisme (2) (ci-après : département), les fondations immobilières de droit public, la Fondation pour la promotion du logement bon marché et de
+l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires et l’Association des communes
+genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
 
 2 Le département nomme les membres de la commission d’attribution parmi les propositions faites par les entités représentées, pour une durée de 4 ans. Il peut radier les membres en
 cas de faute grave ou de non présence répétée à la commission d’attribution.
@@ -207,8 +207,11 @@ Entrée en vigueur
 01.12.2009
 
 04.04.2012
+03.09.2012
 
 14.04.2012
+03.09.2012
 
-Modification :
+Modifications :
 1. n. : 16/2
+2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
