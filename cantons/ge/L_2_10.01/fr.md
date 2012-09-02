@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179377/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
@@ -26,20 +26,20 @@ arrête :
 
 Chapitre I Autorisations « à bien plaire » dans les eaux publiques(6)
 Art. 1 Conditions
-1 Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont personnelles et intransmissibles; elles ne sont délivrées que contre paiement
-d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat. (6)
+1 Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont personnelles et intransmissibles; elles ne sont délivrées que contre
+paiement d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat. (6)
 2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la voirie et les cours d’eau.
 Art. 2 Requête
-1 Les demandes d'autorisation doivent être adressées, en deux exemplaires, au département de l’intérieur et de la mobilité (9) (ci-après : département). (6)
+1 Les demandes d'autorisation doivent être adressées, en 2 exemplaires, au département de l’intérieur, de la mobilité et de l’environnement (11) (ci-après : département). (6)
 2 Elles doivent être accompagnées des plans nécessaires.
 3 Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988. (6)
 Art. 3 Compétence
 1 Les autorisations sont accordées :
 a) par le Conseil d’Etat pour toutes les installations présentant un caractère de fixité et de durée, telles que ports, digues, môles, jetées, enrochements ou débarcadères;
 b) par le département pour tous les autres ouvrages de moindre importance.
-2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas, elle est facultative. Le département sollicite, en cas de besoin, le préavis des
-divers intéressés, soit, cas échéant, celui des autres départements, de la commune du lieu de situation, des entreprises assurant un service public, des professionnels de la navigation et des
-Services industriels de Genève.(6)
+2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas, elle est facultative. Le département sollicite, en cas de besoin, le
+préavis des divers intéressés, soit, cas échéant, celui des autres départements, de la commune du lieu de situation, des entreprises assurant un service public, des professionnels de la
+navigation et des Services industriels de Genève. (6)
 Art. 4 (4) Cadastre
 Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par les soins d’un spécialiste en mensuration au sens de l’article 3 du règlement sur le service de la mensuration
 officielle(7), du 9 juin 1997, aux frais du requérant, dès l’achèvement des travaux. Une copie du tableau de cadastration est remise au département, afin de permettre le calcul de la
@@ -67,11 +67,9 @@ plus le développement, le mètre linéaire
 4F
 
 2° industriels notamment cafés (sans louage de bateaux)
-
-101 F
-
 plus le développement, le mètre linéaire
 
+101 F
 4F
 
 3° particuliers
@@ -96,19 +94,13 @@ a) sur estacade, par mètre linéaire
 
 203 F
 
-b) au large (pour 3 pontons au maximum)
-
-507 F
-
+b) au large (pour 3 pontons au maximum) 507 F
 3 Les activités commerciales ou sportives dans ou en bordure des eaux publiques, telles les terrasses de café et installations analogues, sont soumises au paiement d'une redevance
 annuelle de 53 F par m 2 de surface occupée. (10)
 4 Pour l'adaptation en 2011, le niveau de l'indice s'élève à 104,1 points. (10)
 5 Les installations provisoires et occasionnelles sont soumises au paiement des redevances suivantes : (10)
 Redevances fixes
-a) pour une durée de 7 jours maximum, par m 2
-
-10 F
-
+a) pour une durée de 7 jours maximum, par m 2 10 F
 b) pour une durée de 8 jours et plus, par m 2
 
 45 F
@@ -119,8 +111,8 @@ b) pour une durée de 8 jours et plus, par m 2
 Chapitre II Dispositions diverses
 Art. 6 (2)
 [Art. 7, 8, 9] (6)
-[Art. 10, 11, 12, 13] (2)
 
+[Art. 10, 11, 12, 13] (2)
 Art. 14(6)
 Art. 15(2) Emoluments
 Le département perçoit pour toute autorisation, permission ou concession délivrée en application du présent règlement un émolument calculé selon le tarif suivant :
@@ -178,16 +170,20 @@ Entrée en vigueur
 26.04.2007
 
 11.11.2008
-—
+24.02.2009
 31.03.2010
 18.05.2010
 19.10.2011
 
 11.11.2008
-—
+24.02.2009
 08.04.2010
 18.05.2010
 01.01.2011
+
+03.09.2012
+
+03.09.2012
 
 Modifications et commentaire :
 1. n. : 5/2
@@ -195,7 +191,7 @@ Modifications et commentaire :
 a. : 6, 7/6-7, 10-13, 18
 3. n.t. : dénomination du département (2/1)
 4. n.t. : 4
-5. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 6. n. : 5/3, 5/4;
 n.t. : intitulé du règlement, 1°-2° cons., chap. I, 1/1, 2/1, 2/3, 3/2, 5/1 phr. 1;
 a. : 7, 8, 9, 14
@@ -205,3 +201,4 @@ a. changement de la référence du règlement (anc. L 1 05.04)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 10. n. : (d. : 5/3-4 >> 5/6-7) 5/3, 5/4, 5/5;
 n.t. : 5/1, 5/2
+11. n.t. : rectification selon 7C/1, B 2 05 (2/1)
