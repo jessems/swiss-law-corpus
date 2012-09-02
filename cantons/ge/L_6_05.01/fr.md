@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2011-03-31"
-source: "https://www.lexfind.ch/tolv/173389/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 17 décembre 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Titre I Dispositions générales et champ d'application
@@ -434,8 +434,8 @@ Titre VI Dispositions finales et transitoires
 Art. 59 Commissions consultatives
 1 Les questions de principe que pose l'application du présent règlement sont soumises à des commissions consultatives composées notamment de représentants des autorités
 adjudicatrices et des associations professionnelles reconnues.
-2 Pour les marchés et les mandats liés à la construction, la commission consultative est présidée par le chef du département des constructions et des technologies de l'information ou
-par un haut fonctionnaire désigné par lui et comprend des représentants des associations d'entrepreneurs et de mandataires de la construction et des syndicats de travailleurs.
+2 Pour les marchés et les mandats liés à la construction, la commission consultative est présidée par le chef du département de l’urbanisme (6) ou par un haut fonctionnaire désigné par
+lui et comprend des représentants des associations d'entrepreneurs et de mandataires de la construction et des syndicats de travailleurs.
 3 Pour les fournitures et services non liés à la construction, la commission consultative est présidée par le chef du département des finances ou par un haut fonctionnaire désigné par
 lui.
 4 Les commissions fixent elles-mêmes leurs règles de fonctionnement.
@@ -452,33 +452,33 @@ l'envoi de l'invitation à soumissionner.
 
 ANNEXE 1a(3)
 Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
-Marchés de
+
+Marchés
+de construction
+
 Autorités adjudicatrices
 
-Marchés de
+Marchés
+de fournitures
 
-Marchés de
-
-fournitures
-
-services
+Marchés
+de services
 
 350 000 F
 
 350 000 F
 
-construction
 (valeur totale de l'ouvrage)
 8 700 000 F
-
 Cantons
 
 (5 000 000 DTS)
-8 700 000 F
-
-Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
 
 (200 000 DTS) (200 000 DTS)
+
+8 700 000 F
+Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
+
 700 000 F
 
 (5 000 000 DTS)
@@ -489,19 +489,12 @@ Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergi
 
 ANNEXE 1b(3)
 Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
-Marchés de
-Marchés
-de
 
 Marchés
-de
+de fournitures
 
-(valeur totale
-de l'ouvrage)
-
-fournitures
-
-services
+Marchés
+de services
 
 8 700 000 F
 
@@ -509,61 +502,89 @@ services
 
 350 000 F
 
-construction
+(6 000 000 €)
 
-Autorités adjudicatrices
+(240 000 €)
 
-Communes
+(240 000 €)
 
-(6 000 000 €) (240 000 €) (240 000 €)
 8 700 000 F
 
-Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
-
 700 000 F
 
 700 000 F
 
-(6 000 000 €) (480 000 €) (480 000 €)
+(6 000 000 €)
+
+(480 000 €)
+
+(480 000 €)
+
 8 000 000 F
 
 640 000 F
 
 640 000 F
 
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
-énergétique (approvisionnement en gaz et en chaleur)
+(5 000 000 €)
 
-(5 000 000 €) (400 000 €) (400 000 €)
+(400 000 €)
 
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications Ce secteur est exempté
-(ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
+(400 000 €)
 
-(5 000 000 €) (600 000 €) (600 000 €)
+Marchés
+de construction
+
+Autorités adjudicatrices
+
+(valeur totale de l'ouvrage)
+
+Communes
+
+Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du
+transport
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport
+ferroviaire et dans le secteur énergétique (approvisionnement en gaz et en chaleur)
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des
+télécommunications Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des
+marchés publics, spécialement annexe – RS 172.056.111).
 
 8 000 000 F
 
 960 000 F
 
+960 000 F
+
+(5 000 000 €)
+
+(600 000 €)
+
+(600 000 €)
+
 ANNEXE 2
 Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
-Types de
+Types
+de procédure
 
-Marchés de Marchés de
+Procédure de gré à gré
+
+Procédure sur invitation
+
+Procédure ouverte /
+Procédure sélective
+
+Marchés
+de fournitures
+
+Marchés
+de services
 
 Second
-
-Gros œuvre
-
-procédure
-
-fournitures
-
-services
-
 œuvre
 
+Gros œuvre
 et génie civil
 
 jusqu’à
@@ -576,13 +597,11 @@ jusqu’à
 
 100 000 F
 
-150 000 F 150 000 F
+150 000 F
+
+150 000 F
 
 300 000 F
-
-Procédure de gré à gré
-
-Procédure sur invitation
 
 jusqu’à
 
@@ -594,23 +613,26 @@ jusqu’à
 
 250 000 F
 
-250 000 F 250 000 F
+250 000 F
+
+250 000 F
 
 500 000 F
 
 dès
-Procédure ouverte /
-Procédure sélective
+
+dès
+
+dès
+
+dès
 
 250 000 F
 
-dès
+250 000 F
 
-dès
+250 000 F
 
-250 000 F 250 000 F
-
-dès
 500 000 F
 
 ANNEXE 3
@@ -648,8 +670,6 @@ n° de référence
 8. Location et crédit-bail portant sur des équipements de construction ou de démolition, travaux du personnel compris
 
 518
-
-960 000 F
 
 ANNEXE 4
 Liste des marchés de services soumis aux traités internationaux
@@ -751,12 +771,14 @@ Entrée en vigueur
 11.06.2010
 01.01.2011
 23.03.2011
+03.09.2012
 
 10.04.2008
 11.03.2010
 01.07.2010
 01.01.2011
 31.03.2011
+03.09.2012
 
 Modifications :
 1. n. : 42/1f
@@ -764,3 +786,4 @@ Modifications :
 3. n.t. : annexe 1a, annexe 1b
 4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
 5. n.t. : 20
+6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
