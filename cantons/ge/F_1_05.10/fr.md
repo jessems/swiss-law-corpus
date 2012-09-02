@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.10"
 title: "Règlement concernant les indemnités des fonctionnaires de police"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179629/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31841"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 21 décembre 2009
 (Entrée en vigueur : 1 er janvier 2010)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 45 de la loi sur la police, du 26 octobre 1957, (1)
 arrête :
 Art. 1 Indemnité pour service de nuit
@@ -28,13 +28,13 @@ Art. 1 Indemnité pour service de nuit
 Art. 2 Indemnité pour responsabilités spéciales
 1 Les fonctionnaires de police, non cadres supérieurs, chargés de responsabilités d'un niveau supérieur à celles attendues pour l'exercice de la fonction qu'ils occupent reçoivent une
 indemnité.
-2 La liste des bénéficiaires de cette indemnité est approuvée par l'office du personnel de l'Etat sur proposition du département de la sécurité, de la police et de l’environnement.
+2 La liste des bénéficiaires de cette indemnité est approuvée par l'office du personnel de l'Etat sur proposition du département de la sécurité (2).
 3 Le montant de cette indemnité, versée mensuellement, est fixé à 300 F, au prorata du taux d'activité.
 4 Le versement de cette indemnité cesse après 60 jours d'absence consécutifs.
-Art. 3 (1) Indemnité pour risques inhérents à la fonction
+Art. 3 (3) Indemnité pour risques inhérents à la fonction
 1 Le montant de l'indemnité pour risques inhérents à la fonction de policier représente 15% de la classe 14, annuité 0, de l'échelle des traitements.
 2 L'indemnité est versée chaque mois, 12 fois par an, au prorata du taux d'activité; son versement cesse après 60 jours d'absence consécutifs, sauf si l'absence résulte d'un accident
-professionnel.
+professionnel, d'une maladie professionnelle au sens de l'article 9 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, ou d'un congé maternité.
 Art. 4 (1) Agents de la PSI
 Le présent règlement s'applique par analogie aux agents de la police de la sécurité internationale.
 Art. 5 (1) Entrée en vigueur
@@ -57,8 +57,14 @@ Entrée en vigueur
 01.01.2010
 
 09.06.2010
+03.09.2012
+30.01.2013
 
 01.06.2010
+03.09.2012
+01.01.2012
 
 Modifications :
 1. n. : (d. : 3-4 >> 4-5) 3; n.t. : cons.
+2. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+3. n.t. : 3
