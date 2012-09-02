@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/170247/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ Art. 1 (23) Haute surveillance
 1 La haute surveillance et la direction de la police des épizooties entrent dans les attributions du département des affaires régionales, de l'économie et de la santé (25) (ci-après :
 département) et dans celles du service de la consommation et des affaires vétérinaires (ci-après : service).
 2 Le service est notamment chargé de l'application du présent règlement.
-3 Le département de la sécurité, de la police et de l’environnement (25) est compétent en matière de police des chiens et des animaux dangereux et du transport d'animaux (art. 26, 27,
-29 à 32).
+3 Le département de la sécurité (28) est compétent en matière de police des chiens et des animaux dangereux et du transport d'animaux (art. 26, 27, 29 à 32).
 Art. 2 (23) Compétences
 Le service est autorisé à se mettre directement en relation, pour les affaires de sa compétence, avec les services fédéraux, les autorités cantonales et communales, les associations,
 syndicats ou corporations et les particuliers.
@@ -132,8 +131,8 @@ transports.
 4 La mention dans le permis de circulation n’est pas nécessaire pour le transport occasionnel, par leurs détenteurs, d’animaux élevés ou introduits dans leurs exploitations comme bétail
 de rente ou d’engraissement.
 Art. 32 Retrait du permis de circulation et des plaques de contrôle
-Le département de la sécurité, de la police et de l’environnement (25) peut, sans préjudice d’éventuelles sanctions pénales, prononcer le retrait du permis de circulation et des plaques
-de contrôle des véhicules qui ne sont pas reconnus propres à de tels transports.
+Le département de la sécurité (28) peut, sans préjudice d’éventuelles sanctions pénales, prononcer le retrait du permis de circulation et des plaques de contrôle des véhicules qui ne
+sont pas reconnus propres à de tels transports.
 
 Section 4 Trafic frontalier
 Art. 33(23) Autorisations
@@ -481,6 +480,7 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 25. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 27/2, 32)
 26. n.t. : rectification selon 7C/1, B 2 05 (108)
 27. a. : 25/4, 25/5, 27, 29, 29A
+28. n.t. : rectification selon 7C/1, B 2 05 (1/3, 32)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -513,3 +513,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 18.05.2010 18.05.2010
 01.01.2011 01.01.2011
 27.07.2011 30.08.2011
+03.09.2012 03.09.2012
