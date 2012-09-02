@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/173650/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
@@ -44,7 +44,8 @@ Art. 3 Loi et règlement sur les constructions
 Sous réserve du présent règlement, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de son règlement d'application, du 27 février 1978,
 sont applicables.
 Art. 4 (6) Requête en autorisation d'installer
-Aucun équipement au sens de l'article 2 ne peut être installé ou transformé sans une autorisation du département de l’intérieur et de la mobilité (ci‑après : département).
+Aucun équipement au sens de l'article 2 ne peut être installé ou transformé sans une autorisation du département de l’intérieur, de la mobilité et de l’environnement (7) (ci-après :
+département).
 Art. 5 Pièces à fournir
 Les demandes d’autorisation d'installer doivent être adressées au département, accompagnées des pièces suivantes :
 a) un formulaire d'autorisation d'installer;
@@ -179,6 +180,7 @@ Entrée en vigueur
 11.11.2008
 31.08.2010
 29.06.2011
+03.09.2012
 
 28.02.2006
 01.01.2007
@@ -186,6 +188,7 @@ Entrée en vigueur
 11.11.2008
 31.08.2010
 07.07.2011
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
@@ -194,3 +197,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (7)
 5. n.t. : rectification selon 7C/1, B 2 05 (7)
 6. n.t. : cons., 4, 11
+7. n.t. : rectification selon 7C/1, B 2 05 (4)
