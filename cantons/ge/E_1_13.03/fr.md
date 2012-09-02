@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/172616/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ conditions prévues par le droit national de l’un des fiancés et s’il est c
 Art. 3 (3) Enfant mort-né
 Un certificat médical émanant d'un médecin autorisé à pratiquer dans le canton de Genève doit être établi pour chaque naissance d'un enfant mort-né (art. 35, al. 5, OEC).
 Art. 4 (6) Direction cantonale de l'état civil
-La direction cantonale de l’état civil est placée sous la surveillance directe du département de la sécurité, de la police et de l’environnement (ci-après : département).
+La direction cantonale de l’état civil est placée sous la surveillance directe du département de la sécurité (8) (ci-après : département).
 Art. 5 Office cantonal de l'état civil spécialisé
 L’office cantonal de l’état civil spécialisé est rattaché administrativement à la direction cantonale de l’état civil.
 Art. 6 Attributions de la direction cantonale de l'état civil
@@ -199,8 +199,10 @@ R sur l’état civil
 25.02.2010
 
 21.12.2011
+03.09.2012
 
 29.12.2011
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
@@ -213,3 +215,4 @@ a. : 2/1, 2/4 ( d. : 2/2-3 >> 2/1-2), 13/2e
 6. n.t. : 4, 7A/a, 8/1, 9, 13/2a, 18, 19, 20;
 a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
 7. n.t. : 16
+8. n.t. : rectification selon 7C/1, B 2 05 (4)
