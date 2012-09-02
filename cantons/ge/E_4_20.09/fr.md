@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 20.09"
 title: "Règlement sur le sort des pièces à conviction de peu de valeur"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/176820/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31543"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 2 (4) Autorité compétente
 Le Ministère public est l'autorité compétente pour ordonner la vente, le don ou la destruction de ces objets conformément aux dispositions des articles 3 à 5.
 Art. 3 Vente
 1 Les objets peuvent être vendus de gré à gré ou aux enchères.
-2 Ils ne peuvent être vendus de gré à gré à un magistrat ou à un membre du département de la sécurité, de la police et de l’environnement (3).
+2 Ils ne peuvent être vendus de gré à gré à un magistrat ou à un membre du département de la sécurité (5).
 Art. 4 Don
 Les vêtements peuvent être donnés à des œuvres de bienfaisance.
 Art. 5 Destruction
@@ -56,14 +56,17 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 06.04.2011
+03.09.2012
 
 01.01.1994
 28.02.2006
 18.05.2010
 14.04.2011
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (3/2)
-2. n.t. : rectification selon 7C/1, B 2 05 (3)
+2. n.t. : rectification selon 7C/1, B 2 05 (3/2))
 3. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 4. n.t. : cons., 1, 2
+5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
