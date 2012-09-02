@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/174454/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -202,7 +202,7 @@ l’hygiène.
 d’un diplôme reconnu suffisant, est révocable en tout temps. Le règlement fixe les conditions de l’autorisation.(126)
 3 Les dispositions relatives aux autorisations de séjour et de travail sont réservées.
 Art. 14A(49) Ecole privée : autorisation préalable
-1 L’exploitation d’une école privée, pour quelque enseignement que ce soit, ainsi que l’organisation de cours par correspondance, doivent faire l’objet d’une autorisation préalable du
+1 L’exploitation d’une école privée, pour quelque enseignement que ce soit, ainsi que l’organisation de cours par correspondance doivent faire l’objet d’une autorisation préalable du
 département.
 2 Cette autorisation, qui n’est accordée que si l’enseignement projeté et les conditions dans lesquelles il doit être donné ne sont pas contraires à l’ordre public, aux bonnes moeurs et à
 l’hygiène, est révocable en tout temps.
@@ -258,7 +258,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 département, qui veille à faciliter son organisation. Cet enseignement, de même que celui qui est destiné aux catéchumènes, ne doit pas empiéter sur les heures de l’enseignement
 ordinaire.
 Art. 19(21) Cours agricoles (47)
-Le département de l’intérieur et de la mobilité (125) peut organiser des cours agricoles.
+Le département de l’intérieur, de la mobilité et de l’environnement (133) peut organiser des cours agricoles.
 Art. 20(47) Education routière
 
 1 L'éducation routière est enseignée pendant la scolarité obligatoire. (132)
@@ -272,7 +272,7 @@ b) la directrice générale ou le directeur général de l’enseignement primai
 c) la directrice générale ou le directeur général de l’enseignement secondaire I ou sa représentante ou son représentant;
 d) 4 membres du corps enseignant, soit 2 appartenant à l’enseignement primaire, 1 à l’enseignement secondaire I, et 1 à l’enseignement secondaire II, chaque corps enseignant
 désignant son délégué;
-e) 4 représentantes ou représentants du département de la sécurité, de la police et de l’environnement;
+e) 4 représentantes ou représentants du département de la sécurité (133);
 f) 1 représentante ou 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 h) 3 représentantes ou représentants des associations de parents à raison de :
@@ -345,8 +345,8 @@ Art. 20J (117)
 représentants de collectivités publiques. Les participants au réseau résident dans un espace de proximité.
 3 Le réseau de proximité se forme de sa propre initiative.
 4 Le réseau de proximité entreprend des actions de formation et de développement civique, communautaire et culturel auxquelles participent ou qu’initient élèves ou enseignants
-intéressés.
 
+intéressés.
 5 Le réseau vise en particulier à créer un partenariat éducatif entre des acteurs divers et établissements scolaires privés ou publics.
 Il représente une contribution à l’éducation citoyenne, par l’organisation notamment :
 a) d’activités culturelles, humanitaires et sportives;
@@ -500,8 +500,8 @@ Les établissements peuvent décerner un certificat aux élèves qui le mériten
 Art. 49 Préparation aux titres des degrés secondaire II et tertiaire ne relevant pas des hautes écoles (132)
 1 Les établissements de formation générale du degré secondaire II offrent l'enseignement leur permettant de délivrer les certificats suivants : (132)
 a) certificat de maturité gymnasiale pour le collège de Genève et le collège pour adultes;
-b) certificat de culture générale et certificat de maturité spécialisée pour l'école de culture générale et l'école de culture générale pour adultes.
 
+b) certificat de culture générale et certificat de maturité spécialisée pour l'école de culture générale et l'école de culture générale pour adultes.
 2 Les centres de formation professionnelle offrent la formation scolaire (générale et spécifique à la profession) et, dans les écoles de métiers au sens de la loi fédérale sur la formation
 professionnelle, du 13 décembre 2002, la pratique professionnelle et la formation scolaire, permettant d'obtenir les attestations et certificats suivants :
 a) attestation fédérale de formation et attestation cantonale de formation au sens de la loi cantonale sur la formation professionnelle, du 15 juin 2007;
@@ -580,8 +580,8 @@ Les connaissances et compétences scolaires de chaque élève font l'objet d'une
 Art. 53F(119) Notes et moyennes
 1 Le travail des élèves fait l'objet d'une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum). Le seuil de suffisance est fixé à 4. La note 0 est réservée à la fraude.
 2 L'évaluation est certificative à la fin de chacune des 3 périodes de l'année scolaire.
-3 La moyenne annuelle de chaque discipline notée, le total des moyennes annuelles des disciplines principales, la moyenne générale de l'ensemble des disciplines, entrent dans les
 
+3 La moyenne annuelle de chaque discipline notée, le total des moyennes annuelles des disciplines principales, la moyenne générale de l'ensemble des disciplines, entrent dans les
 conditions de promotion.
 Art. 53G(119) Epreuves communes
 1 Des épreuves communes sont organisées dans chacune des 3 années du cycle d'orientation.
@@ -589,9 +589,9 @@ Art. 53G(119) Epreuves communes
 
 Section 3(119) Orientation, soutien, aides et passerelles
 Art. 54(119) Orientation
-1 L'orientation des élèves est continue au cours des 3 années du cycle d'orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès
-lapremière année, l'observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l'élève et ses parents ou ses
-responsables légaux.
+1 L'orientation desélèvesest continue au cours des 3 années du cycle d'orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la première
+année, l'observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l'élève et ses parents ou ses responsables
+légaux.
 2 Une réorientation de l'élève d'un regroupement à un autre ou d'une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par le
 règlement.
 3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l'établissement et regroupant les maîtresses
@@ -623,14 +623,14 @@ destination des élèves pour toutes les questions relatives à leur projet d'é
 
 Section 4(119) Promotion et redoublement
 Art. 54D(119) Conditions
-1 Dans le cadre fixé par l'article 53F, les conditions de promotion à la fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le
+1 Dans le cadre fixé par l'article 53F, les conditions de promotionàla fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le
 règlement.
 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
 a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu'il n'ait pas déjà redoublé une année au cycle
 d'orientation;
 b) un élève qui ne remplit pas les conditions de promotion peut être admis, au degré suivant, dans une section dont il remplit les normes d'admission;
 c) un élève qui ne remplit pas les conditions de promotion peut demander à redoubler son année.
-3 Un élève ne peut redoubler qu'une fois au cours des 3 années du cycle d'orientation, à condition qu'il n'atteigne pas l'âge de 18 ans au cours de la dernière année du cycle
+3 Un élève ne peutredoubler qu'une fois au cours des 3 années du cycle d'orientation, à condition qu'il n'atteigne pas l'âge de 18 ans au cours de la dernière année du cycle
 d'orientation.
 
 Section 5(132) Transition entre le cycle d'orientation et le degré secondaire II
@@ -791,8 +791,8 @@ mesure où la loi sur l’information du public, l’accès aux documents et la 
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (131)
-5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé
-du département.
+5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat
+chargé du département.
 Art 120B(109) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des fonctionnaires de l'instruction publique, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
@@ -809,8 +809,8 @@ Art. 122 Nomination
 surcroît une année après l'obtention du titre professionnel requis.(122)
 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement
 primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un
-baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire. (122)
 
+baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire. (122)
 5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio
 européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(122)
 6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (122)
@@ -873,7 +873,7 @@ Art. 129A(109) Résiliation des rapports de service pour motif fondé
 1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller
 d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée.
 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein
-de l'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement.
+del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement.
 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
 a) l'insuffisance des prestations;
 b) l'inaptitude à remplir les exigences du poste;
@@ -890,9 +890,9 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction;
 c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé :
+
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
-
 5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d'un mois.
@@ -968,8 +968,8 @@ Art. 139 (127)
 Art. 140
 Le Conseil d’Etat a toujours le droit de permuter sans indemnité un fonctionnaire d’une commune dans une autre. Il en avise préalablement les communes intéressées.
 Art. 141 (108)
-Art. 142
 
+Art. 142
 Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir les fonctions de secrétaire de commune ni exercer une industrie ou un commerce quelconque.
 
 Section 3 Direction des écoles
@@ -1049,9 +1049,9 @@ Modifications du 17 mai 2009
 2 Les élèves ayant commencé le cycle d’orientation avant l’entrée en vigueur des articles 52 à 55A sont soumis aux dispositions antérieures, sauf si, lorsqu'ils redoublent, ils rejoignent
 une volée d'élèves régis par la présente loi. (119)
 Art. 166 (112) Titres professionnels délivrés
+
 Les titres professionnels sont délivrés selon l'ancienne loi fédérale sur la formation professionnelle, du 19 avril 1978, et l'accord intercantonal sur la reconnaissance des diplômes de
 fins d'études, du 18 février 1993, jusqu'à l'entrée en vigueur dans les divers pôles des ordonnances fédérales sur la formation professionnelle prises en application de la loi fédérale sur
-
 la formation professionnelle, du 13 décembre 2002.
 Art. 167 (132) Disposition transitoire relative à la mise en œuvre de l’accord HarmoS et de la convention scolaire romande
 Le Conseil d’Etat fixe le calendrier de mise en œuvre du plan d’études romand de manière à ce qu’il soit entièrement entré en vigueur à la rentrée 2015 au plus tard.
@@ -1410,6 +1410,7 @@ n.t. : 3A/1, 3B, 4/f, 7, 7B, 7D/2, 7D/3a, 8A/1, 9, 11, 20/1, 20A/2, 20B/2 phr. 2
 44A/1b phr. 1, 45, 47, 49 (note), 49/1 phr. 1, 50/2a, 51, chap. II du titre III, 52, 53D, section 5 du chap. II du titre III, 55, 55A, chap. III du titre III, 56/2, 63/2, 74D, 74E/1, 74F/1,
 143, 144;
 a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du titre II >> chap. II et III du titre II), 25
+133. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e)
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1423,3 +1424,5 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 15.04.2011 01.07.2011
 27.05.2011 27.09.2011
 10.06.2011 29.08.2011
+
+03.09.2012 03.09.2012
