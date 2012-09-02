@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 25.03"
 title: "Règlement relatif au fonds cantonal des épizooties"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171143/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31012"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ a) un représentant des éleveurs de bovins;
 b) un représentant des éleveurs de chevaux;
 c) un représentant des éleveurs de menu bétail;
 d) un représentant d’AgriGenève; (2)
-e) le chef de la direction générale de l’agriculture (4) du département de l’intérieur et de la mobilité (5);
+e) le chef de la direction générale de l’agriculture (4) du département de l’intérieur, de la mobilité et de l’environnement (6);
 f) le vétérinaire cantonal, à titre consultatif.
 2 La commission se réunit une fois par an.
 Art. 3 Clause abrogatoire
@@ -52,20 +52,23 @@ Entrée en vigueur
 05.01.1991
 
 22.12.1993
-06.12.200447
-28.02.200651
-11.11.200863
-18.05.201069
+06.12.2004
+28.02.2006
+11.11.2008
+18.05.2010
+03.09.2012
 
 01.01.1994
 01.01.2005
 28.02.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (1, 2/1e)
 2. n.t. : 2/1d
-3. n.t. : rectification selon 7C/1, B 2 05 (2)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1e)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1e)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1e)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1e)
