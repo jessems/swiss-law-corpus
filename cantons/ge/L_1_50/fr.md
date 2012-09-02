@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/177037/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31562"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ Art. 9 Mesure conservatoire
 Dès l’ouverture de l’enquête publique ou, si elle n’a pas lieu, dès la notification prévue aux articles 30 et 118, tout acte de disposition de droit ou de fait de nature à compromettre d’une
 manière quelconque l’exécution du projet de remembrement foncier, ou à la rendre plus onéreuse, est interdit sans le consentement du Conseil d’Etat.
 Art. 10 Mesure de sauvegarde
-1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département des constructions et des technologies de l'information (9) (ci‑après : département) peut refuser
-toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé.
+1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département de l’urbanisme (14) (ci-après : département) peut refuser toute autorisation tant qu’un projet de
+remembrement foncier n’a pas été approuvé.
 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
 Art. 11 Actes préparatoires
 1 Tout titulaire de droit réel ou personnel est tenu de laisser procéder, moyennant production d’une autorisation du Conseil d’Etat, aux actes préparatoires nécessaires à l’établissement
@@ -99,7 +99,7 @@ Section 2 Principes de l’estimation
 Art. 16 Valeur d’échange
 Des anciens immeubles
 
-1 La valeur d’échange des anciens immeubles est fixée selon les règles de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (ci‑après : loi sur l’expropriation).
+1 La valeur d’échange des anciens immeubles est fixée selon les règles de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (ci‑après : la loi sur l’expropriation).
 2 Toutefois, il n’est tenu compte ni de la possibilité d’utilisation plus lucrative résultant du plan d’aménagement joint au projet de remembrement, ni des servitudes qui ne donnent pas
 droit à indemnité.
 Art. 17 Des nouveaux immeubles
@@ -747,3 +747,5 @@ n.t. : rectification selon 7C/1, B 2 05 (paragraphe 1 de la section 2 du chap. I
 27.09.2011 27.09.2011
 13. n.t. : rectification selon 7C/1, B 2 05 (35/1)
 15.05.2012 15.05.2012
+14. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+03.09.2012 03.09.2012
