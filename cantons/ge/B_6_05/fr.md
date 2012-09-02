@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/176004/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -591,7 +591,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la police et de l’environnement(32).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité(38).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -942,9 +942,11 @@ Entrée en vigueur
 
 01.01.2011
 27.05.2011
+03.09.2012
 
 01.01.2011
 27.09.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 86/2
@@ -990,3 +992,4 @@ a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.
 n.t. : titre IV
 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
 37. a. : 85
+38. n.t. : rectification selon 7C/1, B 2 05 (49)
