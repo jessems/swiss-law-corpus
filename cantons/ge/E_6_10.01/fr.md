@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10.01"
 title: "Règlement d’application de la loi sur la profession d’avocat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172075/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31104"
 format: "pdf"
 ---
@@ -178,7 +178,7 @@ financière, sous réserve des compétences des autres organes de l’universit�
 Art. 18 Composition du conseil de direction
 1 Le conseil de direction est composé de 7 membres, nommés par le Conseil d’Etat, soit :
 a) 1 représentant du département de l’instruction publique, de la culture et du sport;
-b) 1 représentant du département de la sécurité, de la police et de l'environnement;
+b) 1 représentant du département (1);
 c) 2 avocats inscrits au registre cantonal;
 d) 1 magistrat du pouvoir judiciaire;
 e) 2 professeurs de la faculté de droit.
@@ -371,10 +371,17 @@ E 6 10.01
 
 R d’application de la loi sur la profession d’avocat
 
-Modification : néant
-
 Date d'adoption
-07.12.2010
 
 Entrée en vigueur
+
+07.12.2010
+
 01.01.2011
+
+03.09.2012
+
+03.09.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (18/1b)
