@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170736/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
@@ -65,9 +65,9 @@ Les requêtes en autorisation de construire font l'objet d'un préavis, notammen
 commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l'article 2, alinéa 1, la délivrance des
 autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site.
 Art. 8 Terres agricoles
-Sauf dérogation accordée par le département de l’intérieur et de la mobilité (3) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone
-agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture
-respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département de l’intérieur, de la mobilité et de l’environnement (5) ou convention particulière conclue entre ce département et les exploitants, les
+terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une
+agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 Art. 9 Frondaisons
 Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de la nature et du paysage (2) peut demander qu'il soit adapté ou complété par des plantations d'essences
 locales.
@@ -84,11 +84,11 @@ Art. 11 Zones dangereuses
 Art. 12 Restriction du droit de propriété
 Les restrictions du droit de propriété résultant de l'application de la présente loi peuvent faire l'objet d'une mention au registre foncier.
 Art. 13 Recours
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des
-constructions et des technologies de l'information (1) prises en application de la présente loi et de ses dispositions d'exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information (1). Ont également qualité pour
-recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions
-relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de
+l’urbanisme(5) prises en application de la présente loi et de ses dispositions d'exécution.
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’urbanisme (5). Ont également qualité pour recourir les communes et les associations
+d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la
+protection de l'environnement, des monuments, de la nature et des sites.
 Art. 14 Oppositions
 Les oppositions à la création d'une zone à protéger formées par : la commune de Collex-Bossy, M. et M me René et Danièle Buchmann, M. et M me Michel et Suzy Mezzena ainsi que
 M. Christian Salzmann, Mme Fabienne Brunet, M. et M me Jean-François et Christiane Cohanier, représentés par M e Pierre-Louis Manfrini, avocat, la société Usine Electrique Jean
@@ -120,14 +120,17 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 28.11.2010
+03.09.2012
 
 30.05.2006
 11.11.2008
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13)
+1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13/1, 13/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (9)
 3. n.t. : rectification selon 7C/1, B 2 05 (8)
 4. n.t. : 11/2
+5. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2)
