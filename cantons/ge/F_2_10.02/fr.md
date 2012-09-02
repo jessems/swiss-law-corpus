@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.02"
 title: "Règlement d'application de l'ordonnance sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange"
 lang: "fr"
-version: "2012-03-21"
-source: "https://www.lexfind.ch/tolv/179522/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31829"
 format: "pdf"
 ---
@@ -43,12 +43,12 @@ Art. 1 (3) But
 Le présent règlement met en œuvre l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et,
 d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (ci-après : OLCP).
 Art. 2 Autorités compétentes
-1 Le département de la sécurité, de la police et de l’environnement (6), ainsi que le département de la solidarité et de l'emploi, sont chargés conjointement de l'application de l'OLCP.
+1 Le département de la sécurité (8) ainsi que le département de la solidarité et de l'emploi sont chargés conjointement de l'application de l'OLCP.
 2 Le département de la solidarité et de l'emploi prend l'avis du conseil de surveillance du marché de l'emploi pour toutes les questions relatives à l'application du présent règlement.
-3 Le département de la sécurité, de la police et de l’environnement (6), soit pour lui l'office cantonal de la population, reçoit les demandes d'autorisation de séjour et détermine sous quel
-statut elles doivent être examinées.
-4 Le département de la sécurité, de la police et de l’environnement (6), soit pour lui l'office cantonal de la population, transmet au département de la solidarité et de l'emploi, soit pour lui
-l'office cantonal de l'inspection et des relations du travail, les demandes qui relèvent de sa compétence au sens du présent règlement. (3)
+3 Le département de la sécurité (8), soit pour lui l'office cantonal de la population, reçoit les demandes d'autorisation de séjour et détermine sous quel statut elles doivent être
+examinées.
+4 Le département de la sécurité (8), soit pour lui l'office cantonal de la population, transmet au département de la solidarité et de l'emploi, soit pour lui l'office cantonal de l'inspection et
+des relations du travail, les demandes qui relèvent de sa compétence au sens du présent règlement. (3)
 5 L'office cantonal de la population et l'office cantonal de l’inspection et des relations du travail (2) instruisent les demandes, conformément aux titres II et III du présent règlement.
 Art. 3 Compétence de la commission tripartite pour l'économie
 La commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée par l'article 16, alinéa 2, de la loi sur le service de l'emploi, du 18
@@ -58,7 +58,7 @@ Les demandes d'autorisation de séjour B CE/AELE, les demandes d'autorisation de
 d'autorisation de travail pour frontaliers G CE/AELE, doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
 Art. 5 Logement
 1 L’existence d’un logement adéquat, au sens de l’article 3, annexe I ALCP, est une condition préalable à l'installation à Genève des travailleurs et des membres de leur famille.
-2 Par logement adéquat, on entend un logement qui répond aux conditions fixées par le titre IV de la loi cantonale sur les constructions et les installations diverses, du 14 avril 1988.
+2 Par logement adéquat, on entend un logement qui répond aux conditions fixées par le titre IV de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 3 Conformément à l’article 16 de la loi sur l’inspection et les relations du travail, du 12 mars 2004, l’office cantonal de l’inspection et des relations du travail est compétent lorsque le
 logement est mis à disposition par l’employeur.
 Art. 6 Professions réglementées
@@ -73,13 +73,13 @@ Art. 7 (5) Obligation d'annonce (durée inférieure à 3 mois)
 La prise d'emploi auprès d'un employeur établi en Suisse, dont la durée n'excède pas 3 mois par année civile, doit être annoncée à l'office cantonal de la population au moyen du
 formulaire officiel au plus tard la veille du jour marquant le début de l'activité, conformément à l'article 9, alinéa 1 bis, OLCP.
 Art. 8 (3) Demande d'autorisation (durée supérieure à 3 mois)
-1 La prise d'emploi, auprès d'un employeur établi en Suisse, dont la durée excède trois mois par année civile, est soumise à autorisation.
+1 La prise d'emploi, auprès d'un employeur établi en Suisse, dont la durée excède 3 mois par année civile, est soumise à autorisation.
 2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel. Elle sont régies par l'OLCP.
 
 Chapitre II(3) Prestations de services inférieures à 90 jours ou à 3 mois consécutifs
 Art. 9 Travailleurs détachés
-Les prestations de services exécutées par des travailleurs détachés, dont la durée n’excède pas 90 jours par année civile ou trois mois consécutifs, sont régies par la loi sur les
-travailleurs détachés et son ordonnance d'application, ainsi que par la loi sur l'inspection et les relations du travail, du 12 mars 2004.
+Les prestations de services exécutées par des travailleurs détachés, dont la durée n’excède pas 90 jours par année civile ou 3 mois consécutifs, sont régies par la loi sur les travailleurs
+détachés et son ordonnance d'application, ainsi que par la loi sur l'inspection et les relations du travail, du 12 mars 2004.
 Art. 10(4) Prestataires de services indépendants
 1 Les prestations de service effectuées par un indépendant, dont la durée n'excède pas 90 jours par année civile ou 3 mois consécutifs, doivent être annoncées à l'office cantonal de
 l'inspection et des relations du travail au moyen du formulaire officiel lorsque la durée de la prestation est supérieure à 8 jours par année civile, conformément à l'article 9, alinéa 1,
@@ -106,7 +106,7 @@ Art. 12 Travailleurs détachés
 relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24
 octobre 2007.(4)
 Art. 13 Prestataires de services indépendants
-1 Les prestations de services exécutées par des indépendants, dont la durée excède 90 jours par année civile ou trois mois consécutifs, sont soumises à autorisation.
+1 Les prestations de services exécutées par des indépendants, dont la durée excède 90 jours par année civile ou 3 mois consécutifs, sont soumises à autorisation.
 2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de l'inspection et des
 relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24
 octobre 2007.(4)
@@ -194,7 +194,10 @@ Art. 31 Office cantonal de l’inspection et des relations du travail (2)
 1 Un émolument administratif est perçu auprès des employeurs pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail. (7)
 2 Le montant de l'émolument est fixé selon la nature de l’autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
-a) demandes d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du regroupement familial 200 F (1)
+a) demandes d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du regroupement familial
+
+200 F (1)
+
 b) demandes d’autorisation de séjour de longue durée
 
 300 F (1)
@@ -249,10 +252,11 @@ a. changement de la référence du règlement (anc. J 2 09.02)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 2/4)
 7. n.t. : titre II, titre III, 31/1;
 a. : 24A/2, 24A/3, 24A/4, 31/3c
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 2/4)
 
 07.02.2007 15.02.2007
 
-Modifications :
+Modifications et commentaire :
 
 20.02.2007 20.02.2007
 23.05.2007 01.06.2007
@@ -260,7 +264,7 @@ Modifications :
 09.03.2009 17.03.2009
 26.08.2009 03.09.2009
 
-—
-—
+10.11.2009 10.11.2009
 18.05.2010 18.05.2010
 14.03.2012 21.03.2012
+03.09.2012 03.09.2012
