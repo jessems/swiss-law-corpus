@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/169559/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/169560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
@@ -23,9 +23,9 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de l’intérieur et de la mobilité (8)
-Le département de l’intérieur et de la mobilité (8), soit pour lui la direction générale de l’agriculture (7) (ci-après : la direction générale (7)), est désigné en qualité d’autorité cantonale de
-surveillance, pour l’application de la législation sur le droit foncier rural.
+Art. 1 Département de l’intérieur, de la mobilité et de l’environnement (10)
+Le département de l’intérieur, de la mobilité et de l’environnement (10), soit pour lui la direction générale de l’agriculture (7) (ci-après : la direction générale (7)), est désigné en qualité
+d’autorité cantonale de surveillance, pour l’application de la législation sur le droit foncier rural.
 Art. 2 Commission foncière agricole
 Composition
 
@@ -47,7 +47,7 @@ Art. 3 Compétences du géomètre
 l’article 86, alinéa 1, lettre a, de la loi fédérale sur le droit foncier rural, du 4 octobre 1991 (ci-après : la loi fédérale).
 2 Les tableaux de mutation sont déposés auprès de la direction générale (7). Les dossiers relevant de la compétence de la commission sont transmis à cette dernière.
 3 Le géomètre indique la zone dans laquelle l’immeuble concerné est situé.
-4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la direction générale de l'aménagement du territoire (7).
+4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de l’office de l’urbanisme (10).
 Art. 4 Décision de la commission
 La commission adresse sa décision au géomètre et en transmet une copie à la direction générale (7).
 
@@ -57,7 +57,7 @@ Art. 5 Compétences du notaire
 alinéa 1, lettre a, de la loi fédérale.
 2 Il transmet le dossier au secrétariat de la commission.
 3 Il atteste que l’immeuble concerné est situé en zone agricole.
-4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la direction générale de l'aménagement du territoire (7).
+4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de l’office de l’urbanisme (10).
 5 Si le notaire peut attester, au vu des pièces déposées à son étude, que l’acquéreur est au bénéfice des exceptions précisées à l’article 62 de la loi fédérale, il dépose son acte au
 registre foncier sans requérir d’autorisation.
 Art. 6 Contenu du dossier
@@ -153,6 +153,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 10.11.2010
+03.09.2012
 
 24.03.1994
 17.10.1995
@@ -163,14 +164,16 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 01.12.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 2/2
 2. n. : 10A
 3. n.t. : 2/1d
 4. n.t. : 2/1a
-5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5)
+5. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1, 3/4, 5/4)
 6. n.t. : 2/2
 7. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4, 3/2, 3/4, 4, 5/4, 7, 9/1, 10/3)
 8. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
 9. n. : 6A
+10. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1, 3/4, 5/4)
