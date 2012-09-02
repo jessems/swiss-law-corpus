@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/172362/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ arrête :
 
 Titre I Dispositions générales
 Art. 1 Champ d'application
-Le présent règlement définit l'affectation, les formes d'exécution, les règles et les régimes applicables dans les établissements suivants (ci-après : les établissements) :
+Le présent règlement définit l'affectation, les formes d'exécution, les règles et les régimes applicables dans les établissements suivants (ci-après : établissements) :
 a) Riant-Parc;
 b) Villars;
 c) Le Vallon;
@@ -106,7 +106,7 @@ lieu en dehors du service.
 Art. 6 Organisation et rattachement
 1 Pour atteindre les objectifs fixés par l'exécution de la sanction pénale, les établissements disposent d'une direction, de personnel de surveillance, social, éducatif et administratif.
 2 Les établissements peuvent également bénéficier de l'appui de personnel thérapeutique, social et médical externe.
-3 Les établissements sont rattachés au service des établissements de détention et des peines alternatives (ci-après : le service) qui est placé sous l'autorité du directeur de l'office
+3 Les établissements sont rattachés au service des établissements de détention et des peines alternatives (ci-après : service) qui est placé sous l'autorité du directeur de l'office
 pénitentiaire.
 Art. 7 Buts des établissements
 1 Les établissements ont notamment pour but d'améliorer le comportement de la personne détenue et de lui permettre d'établir au point de vue social et professionnel des liens
@@ -200,7 +200,7 @@ droit fédéral, ceux-ci sont pris en charge par le service placeur.
 Chapitre V Assistance spirituelle et sociale
 Art. 26 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée philosophique, librement et sans témoin. L'interlocuteur retenu doit être
-agréé par le chef du département de la sécurité, de la police et de l’environnement(1) (ci-après : département).
+agréé par le chef du département de la sécurité (3) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire fixé par le directeur de l'établissement.
 Art. 27 Assistance sociale
 1 La personne détenue peut solliciter l'aide d'un assistant social.
@@ -379,7 +379,12 @@ Entrée en vigueur
 18.05.2010
 14.04.2011
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 2. n.t. : 6°cons., 8°cons., 10/1, 49/1, 49/5;
 a. : 9°cons.
+3. n.t. : rectification selon 7C/1, B 2 05 (26/1)
