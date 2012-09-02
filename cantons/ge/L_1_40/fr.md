@@ -3,14 +3,16 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/173513/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
 
-Loi sur l’extension des voies de communication
-et l’aménagement des quartiers ou localités
+Loi sur l’extension des
+voies de communication et l’aménagement des
+quartiers
+ou localités
 (LExt)
 
 L 1 40
@@ -26,11 +28,11 @@ Chapitre I(15) Plans localisés de quartier
 Art. 1 (20) Développement normal
 1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à
 mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier.
-Elaboration du projet de plan localisé de quartier par le département des constructions et des technologies de l’information (35)
+Elaboration du projet de plan localisé de quartier par le département de l’urbanisme (40)
 
-2 A cet effet, un projet de plan localisé de quartier est élaboré par le département des constructions et des technologies de l’information (35) (ci‑après : département) de sa propre
-initiative ou sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un
-avant-projet étudié par le département, la commune ou des particuliers.
+2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’urbanisme (40) (ci-après : département) de sa propre initiative ou sur demande du Conseil d’Etat
+ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avant-projet étudié par le département, la
+commune ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
 
 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
@@ -81,7 +83,7 @@ Déclaration d’utilité publique
 l’expropriation à leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi. (32)
 Délais pour équiper
 
-7 Dans un délai de deux ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
+7 Dans un délai de 2 ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
 intéressée est tenue d’adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département(33) informe
 immédiatement la commune du dépôt d’une telle demande d’autorisation. Ce délai est toutefois suspendu en cas de référendum municipal ou de recours dirigé contre le crédit
 municipal destiné à financer les travaux d’équipement.(32)
@@ -95,19 +97,18 @@ leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés
 11 Dans les deux cas prévus à l’alinéa 10, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
 constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un an à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux
 propriétaires la totalité de leurs avances de frais, y compris les intérêts. Dans ce cas, la taxe d’équipement prévue à l’article 4 est exigible sitôt le remboursement effectué.(32)
-12 Le délai de deux ans visé à l’alinéa 7 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa
-2, lettre b.(32)
+12 Le délai de 2 ans visé à l’alinéa 7 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2,
+lettre b.(32)
 Art. 4 (38) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
 1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d'une collectivité publique, au sens de l'article 80A de la
 constitution de la République et canton de Genève, du 24 mai 1847, sont des appartements à louer.
 2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
 pour la construction de logements d'utilité publique, du 24 mai 2007.
 3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
+
 sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
 sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
-4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « Praille-
-
-Acacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
+4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
 ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
 Art. 5 (24) Procédure d’adoption
 Enquête publique
@@ -198,10 +199,10 @@ suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé.
 confirmation du tracé précédemment adopté.
 4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que six ans après le rejet de la précédente par le Grand Conseil.
 Art. 14
+
 Lorsqu’un plan d’extension est modifié ou supprimé, le propriétaire qui a subi un préjudice du fait de l’interdiction de bâtir peut en demander la réparation.
 Art. 15
 Toute demande de réparation du préjudice causé du fait de changement apporté à un plan d’extension doit être adressée par écrit, et à peine de forclusion, au Conseil d’Etat, dans un
-
 délai de 6 mois, dès la signification aux propriétaires intéressés, par le département, de la décision concernant la suppression ou la modification du plan. Pour l’estimation du
 dommage, il est procédé de la même façon qu’en cas d’expropriation pour la fixation de l’indemnité.
 
@@ -278,10 +279,10 @@ Art. 22
 Il y a compensation à due concurrence entre l’indemnité d’expropriation et la contribution de plus-value due par le propriétaire exproprié.
 Art. 23(16)
 Les contributions prévues à l’article 19 sont recouvrées auprès des intéressés par un bordereau qu’envoie le département compétent. Il peut être recouru contre ce bordereau
+
 conformément aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Lorsque le bordereau est définitif, son recouvrement est poursuivi
 comme en matière d’impôts.
 Art. 24
-
 1 Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de
 voie exécutée. Elle sont exigibles, en capital et intérêts, comme suit :
 a) pour les immeubles bâtis, sitôt après cette approbation de compte;
@@ -445,6 +446,10 @@ Entrée en vigueur
 30.08.2011
 15.05.2012
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
 2. n.t. : 35-36
@@ -490,4 +495,6 @@ n.t. : 3/3, 3/11-12
 36. n.t. : 21/2
 37. n.t. : rectification selon 7C/1, B 2 05 (15F/1)
 38. n. : 2, 4
-39. n.t. : (3/6, 9)
+39. n.t. : rectification selon 7C/1, B 2 05
+(3/6, 9)
+40. n.t. : rectification selon 7C/1, B 2 05 (1/2)
