@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/179468/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Art. 5 Commission consultative d'experts du cadastre viticole
 1 La commission consultative d'experts du cadastre viticole (ci-après : la commission du cadastre) est composée de :
 a) 5 viticulteurs répartis par région, soit 2 dont l'exploitation se situe sur la rive droite, 1 dans la région Arve-Lac et 2 dans la région Arve-Rhône;
 b) 1 représentant de la direction générale qui la préside;
-c) 1 représentant de la direction générale de l'aménagement du territoire.
+c) 1 représentant de l’office de l’urbanisme (3).
 2 Un représentant de la direction générale de la nature et du paysage assiste, en cas de besoin, aux séances de la commission du cadastre.
 3 La commission du cadastre préavise :
 a) les requêtes relatives aux nouvelles plantations et celles visant à modifier le cadastre viticole;
@@ -362,55 +362,75 @@ haies, bois ou ravins.
 6 Pour une désignation « coteau », le vignoble doit être situé sur le versant d'une colline reconnue comme telle par sa configuration géographique.
 Art. 54 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Premier cru doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
-% Brix ° Oechslé
-1° vins tranquilles
+% Brix
+1°
+
+2°
+
+° Oechslé
+
+vins tranquilles
 a)
-b)
-c)
-d)
 
 chasselas et riesling-sylvaner
-gamay
-autres cépages blancs
-autres cépages rouges
 
 17,6%
 
 72,4°
 
+b)
+
+gamay
+
 19,8%
 
 82,1°
 
+c)
+
+autres cépages blancs
+
 19,8%
 
 82,1°
+
+d)
+
+autres cépages rouges
 
 20,2%
 
 83,9°
 
+vins mousseux
+a)
+
+cépages blancs
+
 15,2%
 
 62,0°
+
+b)
+
+cépages rouges
 
 17,0%
 
 69,6°
 
-2° vins mousseux
-a)
-b)
-
-cépages blancs
-cépages rouges
-
 Art. 55 Normes de limitation de la production
 Le rendement autorisé est limité à :
-a) chasselas et riesling-sylvaner
-b) autres cépages
+a)
+
+chasselas et riesling-sylvaner
 
 80 hl/hectare
+
+b)
+
+autres cépages
+
 70 hl/hectare
 
 Art. 56 Elaboration et conditionnement
@@ -448,56 +468,74 @@ régionale ou communale pouvant être indiquée sur l'étiquette d'un vin AOC Ge
 5 Toute mention du nom d'une région française pour les vins issus de raisins en provenance du territoire français est exclue. (2)
 Art. 60 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Genève doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
-% Brix ° Oechslé
-1° vins tranquilles
+% Brix
+1°
+
+° Oechslé
+
+vins tranquilles
 a)
-b)
-c)
-d)
-e)
-f)
 
 chasselas
-riesling-sylvaner
-gamay
-dornfelder, dunkelfelder, galotta
-autres cépages blancs
-autres cépages rouges
 
 15,2%
 
 62,0°
+
+b)
+
+riesling-sylvaner
 
 16,0%
 
 65,4°
 
+c)
+
+gamay
+
 17,0%
 
 69,6°
+
+d)
+
+dornfelder, dunkelfelder, galotta
 
 17,2%
 
 70,6°
 
+e)
+
+autres cépages blancs
+
 17,6%
 
 72,4°
+
+f)
+
+autres cépages rouges
 
 18,2%
 
 75,0°
 
-2° vins mousseux
+2°
+
+vins mousseux
 a)
-b)
 
 cépages blancs
-cépages rouges
 
 15,2%
 
 62,0°
+
+b)
+
+cépages rouges
 
 17,0%
 
@@ -505,27 +543,40 @@ cépages rouges
 
 Art. 61 Normes de limitation de la production
 Le rendement autorisé est limité à :
-1° vins tranquilles
+1°
+
+2°
+
+vins tranquilles
 a)
-b)
-c)
 
 chasselas et riesling-sylvaner
-gamay
-autres cépages blancs et rouges
 
 95 hl/hectare°
-90 hl/hectare°
-80 hl/hectare°
 
-2° vins mousseux
-a)
 b)
 
+gamay
+
+90 hl/hectare°
+
+c)
+
+autres cépages blancs et rouges
+
+80 hl/hectare°
+
+vins mousseux
+a)
+
 cépages blancs
-cépages rouges
 
 112 hl/hectare°
+
+b)
+
+cépages rouges
+
 96 hl/hectare°
 
 Titre IV Contrôle de la vendange
@@ -766,16 +817,19 @@ Art. 99 Programme d'analyses de vin
 L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
 générale, à :
 a)
-b)
-c)
-
-8,50 F
 
 programme complet
 
-7F
+8,50 F
+
+b)
 
 programme partiel, par groupe
+
+7F
+
+c)
+
 analyses et prestations complémentaires
 
 11 F
@@ -785,45 +839,54 @@ L'émolument perçu pour les travaux liés aux analyses spécifiques de raisins,
 Art. 101 Interprétations des analyses de sol
 Les interprétations des analyses de sol font l'objet d'un émolument en fonction du tarif suivant :
 a)
-b)
 
 analyses périodiques, par interprétation
-analyses de reconstitution, par interprétation
 
 15 F
+
+b)
+
+analyses de reconstitution, par interprétation
+
 25 F
 
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
-a) si la valeur de l'expertise est inférieure ou égale
-à 1 000 F
+a)
+
+si la valeur de l'expertise est inférieure ou égale à 1 000 F
 
 140 F
 
 b)
 
+si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
+
 270 F
 
 c)
-d)
 
-si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
 si la valeur de l'expertise est supérieure à 5 000 F mais inférieure ou égale à 10 000 F
 
 400 F
-670 F
+
+d)
 
 si la valeur de l'expertise est supérieure à 10 000 F
+
+670 F
 
 2 Les frais extraordinaires occasionnés par une expertise particulièrement complexe peuvent être facturés en sus, au prix coûtant.
 Art. 103 Analyse et examen organoleptique des AOC
 La direction générale perçoit, sous réserve que la prestation ne soit pas autofinancée, l'émolument suivant pour chaque vin dégusté par la commission AOC :
 a)
-b)
+
+vin sélectionné
 
 100 F
 
-vin sélectionné
+b)
+
 demande spontanée de l'encaveur
 
 150 F
@@ -831,63 +894,94 @@ demande spontanée de l'encaveur
 Art. 104 Requête en autorisation de plantation de nouvelles vignes
 La direction générale perçoit les émoluments suivants, fixés en fonction de la surface de plantation requise :
 a)
-b)
 
 jusqu'à 10 000 m²
-supérieure à 10 000 m²
 
 150 F
+
+b)
+
+supérieure à 10 000 m²
+
 300 F
 
 Art. 105 Extrait du registre des vignes
 1 La délivrance d'un extrait du registre des vignes donne lieu à la perception d'un émolument de base de 40 F, lorsque celle-ci ne s'inscrit pas dans le cadre du processus du contrôle
 de la vendange.
 2 Un émolument complémentaire est perçu, en fonction de l'objet de la demande :
-a) parcelle
+a)
+
+parcelle
+
+b)
+
+parcelles d'un exploitant, d'une surface totale :
+
+c)
+
+d)
 
 5F
 
-b) parcelles d'un exploitant, d'une surface totale :
 1°
-2°
-3°
 
 inférieure à 5 hectares
-entre 5 et 10 hectares
-supérieure à 10 hectares
 
 10 F
-20 F
-30 F
 
-c) parcelles d'une commune, d'une surface totale :
-1°
 2°
+
+entre 5 et 10 hectares
+
+20 F
+
 3°
 
-inférieure à 10 hectares
-entre 10 et 100 hectares
-supérieure à 100 hectares
+supérieure à 10 hectares
 
-d) parcelles du canton
+30 F
+
+parcelles d'une commune, d'une surface totale :
+1°
+
+inférieure à 10 hectares
 
 20 F
+
+2°
+
+entre 10 et 100 hectares
+
 40 F
+
+3°
+
+supérieure à 100 hectares
+
 60 F
+
+parcelles du canton
+
 500 F
 
 Art. 106 Impression de plans
 1 L'impression et la délivrance d'un plan donne lieu à la perception d'un émolument en fonction du format requis :
 a)
-b)
-c)
 
 formats A3 et A4
-formats A1 et A2
-format A0
 
 25 F
+
+b)
+
+formats A1 et A2
+
 35 F
+
+c)
+
+format A0
+
 45 F
 
 2 Pour les impressions spéciales ou en grand nombre, un tarif de 90 F par heure est appliqué.
@@ -935,7 +1029,12 @@ Entrée en vigueur
 01.06.2010
 01.08.2010
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
 2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
 n.t. : 10/1, 10/4, 57, 58/1, 59/1
+3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
