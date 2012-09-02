@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2008-09-18"
-source: "https://www.lexfind.ch/tolv/170535/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
@@ -19,18 +19,18 @@ Tableau historique
 du 10 septembre 2008
 (Entrée en vigueur : 18 septembre 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
 vu la loi fédérale sur la protection contre les substances et les préparations dangereuses, du 15 décembre 2000;
 vu la loi fédérale sur l’assurance-accidents, du 20 mars 1981;
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964;
-vu l'ordonnance sur la protection de l'air, du 16 décembre 1985;
-vu l'ordonnance sur le traitement des déchets, du 10 décembre 1990;
-vu l'ordonnance sur les mouvements de déchets, du 22 juin 2005;
-vu l'ordonnance sur la réduction des risques liés aux produits chimiques, du 18 mai 2005;
-vu l'ordonnance sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005;
-vu l'ordonnance sur la radioprotection, du 22 juin 1994;
+vu l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985;
+vu l'ordonnance fédérale sur le traitement des déchets, du 10 décembre 1990;
+vu l'ordonnance fédérale sur les mouvements de déchets, du 22 juin 2005;
+vu l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques, du 18 mai 2005;
+vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005;
+vu l'ordonnance fédérale sur la radioprotection, du 22 juin 1994;
 vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997,
 arrête :
 
@@ -47,11 +47,11 @@ Art. 3 Missions du service
 1 Le service s'assure du respect de la législation en matière de substances dangereuses et autres substances dans l'environnement bâti et de l'application correcte des directives
 émises par les autorités fédérales; il élabore les éventuelles directives cantonales complémentaires.
 2 Il accomplit les tâches et prend les mesures prévues dans le présent règlement.
-3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des relations du travail, l'office des autorisations de construire, les services de la
-sécurité civile, du pharmacien cantonal, de géologie, sols et déchets et le secteur santé du personnel de l'Etat.
+3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des relations du travail, l’office de l’urbanisme (1), les services de la sécurité civile,
+du pharmacien cantonal, de géologie, sols et déchets et le secteur santé du personnel de l'Etat.
 Art. 4 Définitions
-1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et les substances figurant dans l'annexe 1 de l'ordonnance sur la réduction
-des risques liés aux produits chimiques, du 18 mai 2005.
+1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et les substances figurant dans l'annexe 1 de l'ordonnance fédérale sur la
+réduction des risques liés aux produits chimiques, du 18 mai 2005.
 2 Les autres substances sont celles qui se trouvent dans l'air ambiant et qui, à certaines doses, présentent un danger pour les personnes. Ce sont, en particulier, les composés
 organiques volatils (COV), le monoxyde de carbone (CO), le formaldéhyde, le gaz radon et les poussières de métaux.
 Art. 5 Accès aux bâtiments et chantiers
@@ -69,7 +69,7 @@ Art. 7 Information du public et des autorités
 1 Le département informe et conseille les particuliers, les autorités cantonales et communales et les établissements publics en matière de substances dangereuses et autres
 substances dans l'environnement bâti.
 2 Il informe des résultats des relevés et des analyses portant sur la qualité de l'air ambiant des locaux l'organe fédéral de réception des notifications des produits chimiques
-conformément à l'ordonnance sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005.
+conformément à l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005.
 Art. 8 Campagnes d'information des corps de métier concernés
 Le département organise, en coordination avec l'office cantonal de l'inspection et des relations du travail, des campagnes d'information et de sensibilisation des corps de métier
 concernés par les substances dangereuses dans l'environnement bâti.
@@ -144,10 +144,17 @@ K 1 70.14
 
 R sur les substances dangereuses dans l’environnement bâti
 
-Modification : néant
-
 Date d'adoption
-10.09.2008
 
 Entrée en vigueur
+
+10.09.2008
+
 18.09.2008
+
+03.09.2012
+
+03.09.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/3)
