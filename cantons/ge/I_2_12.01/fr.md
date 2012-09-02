@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175277/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : la loi), (7)
 arrête :
 Art. 1 (16) Autorité compétente
-Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité (18) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 2 (12) Demande d'autorisation
 1 Celui qui désire exercer l'une des professions définies par la loi doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -167,8 +167,10 @@ Entrée en vigueur
 11.11.2010
 
 01.01.2011
+03.09.2012
 
 01.01.2011
+03.09.2012
 
 Modifications :
 1. d.t. : 26 devenu sans objet
@@ -191,3 +193,4 @@ a. : 8
 16. n. : 3 (note), 12 (note), 13 (note), 14 (note), 17 (note), 21 (note), 22 (note), 23 (note), 24 (note), 25 (note);
 n.t. : 1
 17. n.t. : rectification selon 7C/1, B 2 05 (15/2)
+18. n.t. : rectification selon 7C/1, B 2 05 (1)
