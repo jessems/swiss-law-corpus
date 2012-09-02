@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/173463/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -38,9 +38,9 @@ protéger la population, les infrastructures et les bases de la vie.
 Art. 2 Organes permanents
 1 La mise en œuvre du présent règlement relève :
 a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑après : la délégation) composée :
-1° du chef du département de la sécurité, de la police et de l’environnement (8) (président),
+1° du chef du département de la sécurité (12) (président),
 2° du chef du département des affaires régionales, de l’économie et de la santé (8),
-3° du chef du département de l’intérieur et de la mobilité (8),
+3° du chef du département de l’intérieur, de la mobilité et de l’environnement (12),
 4° du chancelier d’Etat, qui peut être représenté par le secrétaire général de la chancellerie; (11)
 b) d'une commission de la protection de la population composée :
 1° du chef de la police (président),
@@ -263,8 +263,8 @@ Art. 34 Dispositions financières
 l’établissement public autonome dont sont issus les responsables de cellules.
 3 Toutes les autres dépenses de fonctionnement et d’investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 exercices de personnes non rattachées à des corps d’intervention, équipements particuliers, font l’objet d’un centre de responsabilité budgétaire spécifique, géré par la police, qui est
-inscrit sous le département de la sécurité, de la police et de l’environnement (8). Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les
-dépenses de fonctionnement ou d’investissement relevant du présent alinéa qui sont inscrites sous d’autres centres de responsabilité.
+inscrit sous le département de la sécurité(12). Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les dépenses de fonctionnement ou
+d’investissement relevant du présent alinéa qui sont inscrites sous d’autres centres de responsabilité.
 
 Art. 35(2)
 Art. 36(11) Service sanitaire coordonné
@@ -323,6 +323,10 @@ Entrée en vigueur
 16.12.2010
 07.07.2011
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
 2. n. : 2/3, 20/3, 29/4;
@@ -339,3 +343,5 @@ a. : 32, 35
 11. n. : (d. : 5°-6°cons. >> 6°-7°cons.) 5°cons.;
 n.t. : 29/1, 36;
 a. : 2/1a 4° (d. : 2/1a 5° >> 2/1a 4°), 37A
+12. n.t. : rectification selon 7C/1, B 2 05
+(2/1a 1°, 2/1a 3°, 34/3)
