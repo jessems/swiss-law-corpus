@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies)"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172478/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31147"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ arrête :
 Chapitre I Lutte contre les maladies transmissibles de l’homme et leur propagation
 Art. 1 Département compétent
 Le département des affaires régionales, de l’économie et de la santé (11) (ci‑après : département) est désigné pour l’application dans le canton de la loi fédérale sur les épidémies (ciaprès : la loi fédérale) et des ordonnances qui la complètent.
-Art. 2 Organe d’exécution: médecin cantonal
+Art. 2 Organe d’exécution : médecin cantonal
 Le département charge le service médical et prophylactique de l’institut d’hygiène, représenté par le médecin cantonal, de prendre les mesures propres à lutter contre les maladies
 transmissibles sur le territoire du canton.
 Art. 3 (8) Maladies à déclaration obligatoire
@@ -109,9 +109,8 @@ tuberculose. Le département lui confie, en application des articles 12 de la lo
 Chapitre VI Inspection des logements
 Art. 17 Autorité compétente
 En application des articles 11 de la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928, et 42 de son ordonnance d’exécution, du 20 juin 1930, relatifs à l’hygiène des
-habitations, le département des constructions et des technologies de l’information(10) est chargé du service d’inspection des logements; il est l’autorité compétente pour interdire
-d’habiter des locaux reconnus susceptibles de favoriser la propagation de la tuberculose ou pour prescrire les améliorations que ces locaux doivent subir avant de pouvoir être utilisés à
-nouveau.
+habitations, le département de l’urbanisme(12) est chargé du service d’inspection des logements; il est l’autorité compétente pour interdire d’habiter des locaux reconnus susceptibles
+de favoriser la propagation de la tuberculose ou pour prescrire les améliorations que ces locaux doivent subir avant de pouvoir être utilisés à nouveau.
 
 Chapitre VII(7)
 [Art. 18, 19] (7)
@@ -150,6 +149,7 @@ l’homme (loi sur les épidémies)
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 29.01.1981
 25.03.1982
@@ -162,6 +162,7 @@ l’homme (loi sur les épidémies)
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 12/3
@@ -175,3 +176,4 @@ Modifications :
 9. n.t. : dénomination du département (1, 4, 17)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 17)
 11. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 11/1, 12/2)
+12. n.t. : rectification selon 7C/1, B 2 05 (17)
