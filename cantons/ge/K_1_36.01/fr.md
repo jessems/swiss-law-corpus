@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d’application de la loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/176666/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 26 novembre 2003
 (Entrée en vigueur : 1 er janvier 2004)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 7, 13, lettres d et p, 14, 22, lettre d, 25, 47, alinéa 3, 49A, alinéa 2, et 55 de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (ci-après : la loi),
 arrête :
 
@@ -98,8 +98,8 @@ b) le président ou la présidente et la direction, respectivement leurs représ
 directement ni indirectement fournisseurs de l'établissement ou chargés de travaux pour son compte.
 
 Art. 14 Autorisation d’exploitation et émolument
-1 L’autorisation d’exploitation est délivrée par le département au titulaire de l’autorisation. La décision du département est écrite est motivée. Elle est rendue dans les 45 jours qui
-suivent le dépôt de la demande complète.
+1 L’autorisation d’exploitation est délivrée par le département au titulaire de l’autorisation. La décision du département est écrite et motivée. Elle est rendue dans les 45 jours qui suivent
+le dépôt de la demande complète.
 2 L’autorisation d’exploitation mentionne :
 a) le nom et/ou la raison sociale du titulaire de l’autorisation;
 b) le nom et/ou la raison sociale de l’établissement;
@@ -131,9 +131,8 @@ travail, d'occupation, de loisirs, aux relations entre les personnes accueillies
 4 Le département élabore les directives d'exécution.
 Art. 20(2) Projet architectural
 1 La conception architecturale de l'établissement doit répondre aux capacités des personnes accueillies.
-2 Le département des constructions et des technologies de l'information et le département de la solidarité et de l'emploi élaborent conjointement les directives d'exécution relatives à
-l'aménagement des établissements qui portent notamment sur l'implantation et l'organisation de l'établissement, les chambres des personnes accueillies, la délimitation et la circulation
-entre les espaces dévolus aux différentes activités.
+2 Le département de l’urbanisme (4) et le département (4) élaborent conjointement les directives d'exécution relatives à l'aménagement des établissements qui portent notamment sur
+l'implantation et l'organisation de l'établissement, les chambres des personnes accueillies, la délimitation et la circulation entre les espaces dévolus aux différentes activités.
 
 Chapitre V Subventions d’exploitation
 Art. 21(2) Procédure
@@ -168,23 +167,23 @@ c) le résumé des travaux envisagés;
 d) le devis général détaillé;
 e) le plan de financement des travaux envisagés, avec la répercussion sur les budgets annuels d'exploitation;
 f) le calendrier de réalisation des travaux.
-2 Les directives d'exécution sont élaborées conjointement par le département des constructions et des technologies de l'information et le département de la solidarité et de l'emploi.
+2 Les directives d'exécution sont élaborées conjointement par le département de l’urbanisme (4) et le département (4).
 Art. 26(2) Modalités, examen et décision pour les demandes de subventions d'investissement
 1 L'enveloppe pluriannuelle prévue à l'article 23, alinéa 1, lettres a et b, de la loi est destinée prioritairement aux dépenses d'investissement pour les ateliers.
-2 Le département de la solidarité et de l'emploi statue sur les dépenses mentionnées à l'alinéa 1. Le détail est présenté dans les comptes de l'Etat.
-3 Les demandes portant sur des subventions au sens de l'article 23, alinéa 1, lettre c, de la loi, sont examinées conjointement par le département de la solidarité et de l'emploi et par le
-département des constructions et des technologies de l'information, en particulier sous l'angle de la conformité à la planification des besoins, de la qualité et du coût de la construction.
+2 Le département (4) statue sur les dépenses mentionnées à l'alinéa 1. Le détail est présenté dans les comptes de l'Etat.
+3 Les demandes portant sur des subventions au sens de l'article 23, alinéa 1, lettre c, de la loi, sont examinées conjointement par le département (4) et par le département de
+l’urbanisme(4), en particulier sous l'angle de la conformité à la planification des besoins, de la qualité et du coût de la construction.
 4 Le coût pris en compte est déterminé selon les standards reconnus dans le canton de Genève. Ces standards sont spécifiés dans les directives.
 5 Sur la base du rapport conjoint des deux départements, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement.
 Art. 27(2)
 Art. 28(2) Versement
 1 Lorsque le Grand Conseil a approuvé le montant de la subvention d'investissement, celle-ci est versée au titulaire de l'autorisation à l'achèvement des travaux, sur présentation des
-
 devis, factures et, le cas échéant, des comptes.
+
 2 Pour les subventions destinées à la construction, la rénovation, l'agrandissement ou l'aménagement, les pièces suivantes sont présentées à cet effet :
 a) déclarations formelles et sans réserve des artisans et entrepreneurs reconnaissant avoir été payés et n'avoir pas lieu de requérir l'inscription d'une hypothèque légale, au sens
 de l'article 837, alinéa 1, chiffre 3, du code civil;
-b) autorisation délivrée par le département des constructions et des technologies de l'information avant la mise en exploitation;
+b) autorisation délivrée par le département de l’urbanisme (4) avant la mise en exploitation;
 c) attestation prouvant le paiement des taxes d'équipement, d'épuration des eaux usées et d'écoulement des eaux.
 3 L'Etat peut consentir des versements par acomptes, échelonnés au gré de l'avancement des travaux. Les modalités de versement sont définies par les directives d'exécution.
 4 Durant les travaux, les agents et les mandataires de l'Etat ont libre accès aux chantiers et aux installations. Ils vérifient, en particulier, que les travaux exécutés sont conformes aux
@@ -249,13 +248,16 @@ Entrée en vigueur
 15.02.2008
 
 10.03.2010
+03.09.2012
 
 01.06.2010
+03.09.2012
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (2, 26, 27, 28)
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 26/1, 27/1, 28/2b)
 2. n. : 13A, ( d. : chap. VII >> chap. VIII) chap. VII, section 1 du chap. VII,
 (d. : 29-30 >> 38-39) 29-30, 31, 32, 33, section 2 du chap. VII, 34, 35, 36, 37, 40;
 n.t. : cons., 1, chap. III, 13/2, 18, chap. IV, 19, 20, 21, 22, 23, 24/2, 25, 26, 28;
 a. : 11, 27
 3. a. : 30/3, 32, 33
+4. n.t. : rectification selon 7C/1, B 2 05 (20/2, 25/2, 26/2, 26/3, 28/2b)
