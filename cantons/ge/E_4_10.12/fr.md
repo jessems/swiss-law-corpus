@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.12"
 title: "Règlement de l’office cantonal du casier judiciaire"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/171543/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31047"
 format: "pdf"
 ---
@@ -25,11 +25,10 @@ vu l’ordonnance du Conseil fédéral sur le casier judiciaire, du 21 décembre
 vu l’article 8 de la loi pénale genevoise, du 20 septembre 1941, (5)
 arrête :
 Art. 1
-L’office cantonal du casier judiciaire, placé sous la direction du département de la sécurité, de la police et de l’environnement (10), est rattaché au greffe de la Cour de justice.
+L’office cantonal du casier judiciaire (ci-après : l’office), placé sous la direction du département de la sécurité (12), est rattaché au greffe de la Cour de justice.
 Art. 2
 1 Tous les jugements rendus dans le canton, contradictoirement ou par défaut, non frappés d’opposition et soumis à l’inscription à teneur des articles 62, 360 et 361 du code pénal, 9 à
-12 de l’ordonnance fédérale et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l’office cantonal du casier judiciaire par l’autorité qui a
-prononcé.(4)
+12 de l’ordonnance fédérale et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l’office par l’autorité qui a prononcé.(4)
 2 Il en est de même des décisions qui entraînent une modification des inscriptions ou concernent l’exécution des peines ou mesures de sûreté.
 Art. 3 (4)
 1 L’office inscrit au casier judiciaire les faits donnant lieu à inscription. Il procède à la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, 49, ch. 4, al. 2, du code pénal).
@@ -44,9 +43,9 @@ b) les personnes ayant 80 ans révolus.
 Art. 5
 1 Les communications se font au moyen de formules prévues à l’article 19 (4) de l’ordonnance fédérale.
 2 Elles sont établies, savoir :
-a) pour les infractions au code pénal ou à d’autres lois fédérales : en deux exemplaires s’il s’agit de ressortissants du canton et en trois exemplaires si elles concernent des
+a) pour les infractions au code pénal ou à d’autres lois fédérales : en 2 exemplaires s’il s’agit de ressortissants du canton et en 3 exemplaires si elles concernent des
 ressortissants d’un autre canton ou des étrangers;
-b) pour les infractions à la loi pénale genevoise : en deux exemplaires.
+b) pour les infractions à la loi pénale genevoise : en 2 exemplaires.
 Art. 6
 L’office cantonal de la population (7) communique chaque mois à l’office la liste des personnes décédées dans le canton.
 Art. 7
@@ -66,8 +65,8 @@ fédérales ou cantonales.
 5 S’il n’existe aucune fiche au nom du requérant ou que celui-ci soit au bénéfice d’une des causes prévues à l’alinéa 4, l’office délivre un extrait sans mention en traçant, sur l’espace
 réservé à l’indication des condamnations, une barre transversale.
 Art. 8
-1 L’office du casier judiciaire délivre à toute personne qui n’est pas ressortissante du canton ou qui a acquis la nationalité genevoise par naturalisation ou mariage, sur sa demande, un
-certificat constatant s’il y a lieu, qu’elle n’a pas subi de condamnation à Genève.
+1 L’office délivre à toute personne qui n’est pas ressortissante du canton ou qui a acquis la nationalité genevoise par naturalisation ou mariage, sur sa demande, un certificat constatant
+s’il y a lieu, qu’elle n’a pas subi de condamnation à Genève.
 2 Ce certificat mentionne expressément qu’il ne concerne que le casier judiciaire cantonal.
 3 S’il existe une fiche de condamnation, l’office délivre un extrait établi conformément à l’article 6.
 Art. 9
@@ -78,9 +77,9 @@ Art. 9
 Art. 10(4)
 Les extraits délivrés aux autorités le sont gratuitement, sous la réserve prévue à l’article 18, chiffre 2, de l’ordonnance fédérale.
 Art. 11
-1 L’office signale immédiatement au département de la sécurité, de la police et de l’environnement (10) les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés
-ou sur le droit du requérant à demander la délivrance d’un extrait.
-2 Le département de la sécurité, de la police et de l’environnement statue, sous réserve de recours à la chambre administrative de la Cour de justice. (11)
+1 L’office signale immédiatement au département de la sécurité (12) les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés ou sur le droit du requérant à
+demander la délivrance d’un extrait.
+2 Le département de la sécurité (12) statue, sous réserve de recours à la chambre administrative de la Cour de justice. (11)
 Art. 12
 Est abrogé le règlement d’exécution de la loi du 17 mars 1900 sur l’organisation d’un office du casier judiciaire, du 29 juin 1900.
 Art. 13
@@ -113,6 +112,7 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 06.04.2011
+03.09.2012
 
 18.08.1966
 21.06.1971
@@ -125,6 +125,7 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 14.04.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 9/1
@@ -134,7 +135,8 @@ Modifications :
 5. n. : 4°cons.; n.t. : 3°cons.
 6. n.t. : 9/1
 7. n.t. : 4/a, 6
-8. n.t. : dénomination du département (1, 11)
-9. n.t. : rectification selon 7C/1, B 2 05 (1, 11)
+8. n.t. : dénomination du département (1, 11/1, 11/2)
+9. n.t. : rectification selon 7C/1, B 2 05 (1, 11/1, 11/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 11/1, 11/2)
 11. n.t. : 11/2; a. : 4°cons.
+12. n.t. : rectification selon 7C/1, B 2 05 (1, 11/1, 11/2)
