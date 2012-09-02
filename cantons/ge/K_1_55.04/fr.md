@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 55.04"
 title: "Règlement de l’Institut universitaire de médecine légale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172210/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
@@ -38,8 +38,8 @@ c) un centre de sociothérapie « La Pâquerette » situé à la prison de Champ
 d) une subdivision universitaire dans le cadre de la faculté de médecine;
 e) une unité administrative.
 Art. 4 Direction
-1 Le directeur de l’institut doit avoir le titre de professeur ordinaire à la faculté de médecine. Il est nommé par le Conseil d’Etat, sur proposition conjointe du département de la sécurité,
-de la police et de l’environnement (9) et de l’Université de Genève.
+1 Le directeur de l’institut doit avoir le titre de professeur ordinaire à la faculté de médecine. Il est nommé par le Conseil d’Etat, sur proposition conjointe du département de la
+sécurité(11) et de l’Université de Genève.
 2 Il est rémunéré, par analogie, conformément aux normes du règlement sur les traitements du corps enseignant universitaire, du 10 mars 1986. (1)
 Art. 5 (5)
 
@@ -62,18 +62,18 @@ Art. 8 Vérification des décès
 1 Les médecins de l’institut procèdent à la vérification des décès.
 2 Les corps des personnes décédées de mort violente ou dans des conditions suspectes sont transférés à l’institut. Un cadavre n’est admis que sur réquisition signée par un officier de
 police et doit être accompagné de tous les objets et documents utiles à la mission du médecin légiste.
-3 Si un cadavre est réclamé par un parent, un ami ou une connaissance, le département de la sécurité, de la police et de l’environnement (9) s’assure préalablement des raisons de la
-demande et, le cas échéant, des relations de ces derniers avec le défunt.
+3 Si un cadavre est réclamé par un parent, un ami ou une connaissance, le département de la sécurité (11) s’assure préalablement des raisons de la demande et, le cas échéant, des
+relations de ces derniers avec le défunt.
 4 Le certificat de décès et le certificat en vue d’incinération ou de transport sont délivrés conformément à la loi sur les cimetières, du 20 septembre 1876, et à son règlement
 d’application.
 Art. 9 Régime de la morgue
 1 Aucune dépouille mortelle ne peut être emportée de l’institut, si ce n’est pour être inhumée, incinérée ou transportée dans les locaux de la faculté de médecine.
 2 Les cadavres déposés à l’institut et non réclamés sont, dans un délai de 5 jours après les constatations légales, mis à la disposition de la faculté de médecine, moyennant
-l’autorisation du département de la sécurité, de la police et de l’environnement(9).
+l’autorisation du département de la sécurité(11).
 3 Sont conservés à l’institut les cadavres qui ne sont ni inhumés dans une commune du canton dans les délais légaux, ni déposés dans une chambre mortuaire, et dont la sépulture est
 retardée.
 Art. 10 Contrôle
-La procédure de vérification des décès et le régime de la morgue sont placés sous la surveillance du département de la sécurité, de la police et de l’environnement (9).
+La procédure de vérification des décès et le régime de la morgue sont placés sous la surveillance du département de la sécurité (11).
 
 Chapitre III(3) Division de médecine pénitentiaire
 Art. 11(3) Composition
@@ -86,7 +86,7 @@ e) la consultation psychiatrique destinée aux adolescents ou jeunes adultes pla
 f) des consultations psychiatriques et sociothérapeutiques à l’institut.
 Art. 12 Règles applicables et contrôle
 L’activité de l’institut en rapport avec les personnes détenues s’exerce conformément aux dispositions applicables aux établissements concernés, sous la surveillance du département
-de la sécurité, de la police et de l’environnement (9).
+de la sécurité(11).
 
 Chapitre IV Honoraires et émoluments
 Art. 13(8) Travaux pour les cantons romands et du Tessin
@@ -598,14 +598,12 @@ minutes; (02.0160.12.49) 5 minutes
 1 546.40 pts
 
 14° Expertise psychologique + Tests (TARMED 02.0110.12.49; 02.0160.12.49)
-
-599.28 pts
-
 15° Frais de dossier UMPT
 16° Autres frais UMPT
 
 e) Psychiatrie médico-légale
 
+599.28 pts
 100 F
 selon décision du directeur de
 l'institut
@@ -680,6 +678,7 @@ Entrée en vigueur
 05.11.2008
 18.05.2010
 01.01.2011
+03.09.2012
 
 01.01.1994
 01.01.1999
@@ -688,6 +687,7 @@ Entrée en vigueur
 13.11.2008
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications et commentaire :
 a. ad 5/1 : (entrée en vigueur différée)
@@ -704,3 +704,4 @@ a. : 11A
 8. n.t. : 13; a. : 14
 9. n.t. : rectification selon 7C/1, B 2 05 (4/1, 8/3, 9/2, 10, 12)
 10. n.t. : rectification selon 7C/1, B 2 05 (13/1a 38°)
+11. n.t. : rectification selon 7C/1, B 2 05 (4/1, 8/3, 9/2, 10, 12)
