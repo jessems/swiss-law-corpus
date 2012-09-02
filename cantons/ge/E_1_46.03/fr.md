@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur le service de la mensuration officielle"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/171926/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ arrête :
 
 Chapitre I Organisation
 Art. 1 Structures
-1 Le service de la mensuration officielle (4) (ci-après : service de la mensuration (4)) est rattaché au département de l’intérieur et de la mobilité (5).
+1 Le service de la mensuration officielle (4) (ci-après : service de la mensuration (4)) est rattaché au département de l’intérieur, de la mobilité et de l’environnement (8).
 Direction
 
 2 Il a à sa tête un directeur administratif chargé notamment de gérer le personnel, l’administration et le budget du service.
@@ -264,10 +264,12 @@ R sur le service de la mensuration officielle
 18.05.2010
 01.01.2011
 06.04.2011
+03.09.2012
 
 18.05.2010
 01.01.2011
 14.04.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 43/1
@@ -278,3 +280,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (6°cons., 3/1 phr. 1, 6/2, 30, 32/c, 38/3, 41/1, 43/1, 46/2)
 7. a. : chap. VI, 49
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
