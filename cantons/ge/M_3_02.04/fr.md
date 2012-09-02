@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 02.04"
 title: "Règlement relatif au commerce du bétail"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/169650/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/169651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30872"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 3 décembre 1943
 (Entrée en vigueur : 1 er janvier 1944)
 
-Le CONSEIL D’ETAT de la République et canton de Genève, (1)
+Le CONSEIL D’ÉTAT de la République et canton de Genève, (1)
 vu la loi fédérale du 1 er juillet 1966 sur les épizooties et son ordonnance d'exécution, du 27 juin 1995; (11)
 vu le règlement d'application, du 30 mai 1969, de la loi fédérale sur les épizooties; (11)
 vu la convention intercantonale sur le commerce du bétail, du 13 septembre 1943, (11)
@@ -40,11 +40,12 @@ Art. 5 Taxes (11)
 a) une taxe fixe :
 1° pour le commerce des chevaux, des mulets, des ânes et du gros bétail (bétail bovin âgé de plus de 3 mois)
 2° pour le commerce du petit bétail (veaux jusqu’à l’âge de 3 mois, moutons, chèvres et porcs)
+b)
 
 200 F
 100 F (3)
 
-b) une taxe proportionnelle, dite de transaction, pour tout animal ayant fait l’objet d’une transaction :
+une taxe proportionnelle, dite de transaction, pour tout animal ayant fait l’objet d’une transaction :
 1° par cheval, mulet, âne, âgé de plus d’un an
 
 20 F
@@ -54,8 +55,7 @@ b) une taxe proportionnelle, dite de transaction, pour tout animal ayant fait l�
 10 F
 
 3° par tête de bétail bovin âgé de plus de 3 mois
-4° par tête de petit bétail (veaux jusqu’à l’âge de
-3 mois, moutons, chèvres, porcs d’élevage et d’engrais)
+4° par tête de petit bétail (veaux jusqu’à l’âge de 3 mois, moutons, chèvres, porcs d’élevage et d’engrais)
 5° par porcelet
 c) une taxe cantonale de chancellerie de
 
@@ -80,8 +80,8 @@ Les contrevenants sont passibles des dispositions pénales des articles 26, 27 e
 Art. 11 Clause abrogatoire (11)
 Sont abrogées toutes dispositions contraires au présent règlement, notamment l’arrêté du Conseil d’Etat du 26 février 1930.
 Art. 12(11) Dispositions d’application et entrée en vigueur
-Le département des affaires régionales, de l'économie et de la santé (12) et le département de la sécurité, de la police et de l’environnement (12) sont chargés de l'application du présent
-règlement, qui entre en vigueur le 1er janvier 1944.
+Le département des affaires régionales, de l'économie et de la santé (12) et le département de la sécurité (14) sont chargés de l'application du présent règlement, qui entre en vigueur le
+1 er janvier 1944.
 
 RSG
 
@@ -127,9 +127,11 @@ Entrée en vigueur
 
 18.05.2010
 01.01.2011
+03.09.2012
 
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 3°cons., 5/1d; a. : 5°cons.
@@ -147,3 +149,4 @@ Création du RSG
 n.t. : cons., 3, 4, 5/2, 6, 8, 12
 12. n.t. : rectification selon 7C/1, B 2 05 (12)
 13. n.t. : rectification selon 7C/1, B 2 05 (9)
+14. n.t. : rectification selon 7C/1, B 2 05 (12)
