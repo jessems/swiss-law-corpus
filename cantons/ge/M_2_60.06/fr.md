@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 60.06"
 title: "Règlement concernant l’emploi de produits toxiques pour la protection des végétaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170390/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30937"
 format: "pdf"
 ---
@@ -21,13 +21,13 @@ du 1 er septembre 1976
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur le commerce des toxiques, du 21 mars 1969;
-vu l’ordonnance sur les toxiques, du 19 septembre 1983; (1)
+vu l’ordonnance fédérale sur les toxiques, du 19 septembre 1983; (1)
 vu l’ordonnance fédérale sur l’interdiction des substances toxiques, du 23 décembre 1971;
 vu l’ordonnance fédérale sur la protection des végétaux, du 5 mars 1962;
 vu le règlement concernant la station phytosanitaire cantonale, du 3 décembre 1963,
 arrête :
 Art. 1 Définition
-Par toxiques, au sens du présent règlement, on entend ceux qui sont destinés à la protection des végétaux, principalement les produits antiparasitaires (ou pesticides), à savoir:
+Par toxiques, au sens du présent règlement, on entend ceux qui sont destinés à la protection des végétaux, principalement les produits antiparasitaires (ou pesticides), à savoir :
 fongicides, insecticides, acaricides, nématicides, molluscicides, rodenticides, herbicides, fumigants, produits de désinfection et autres produits divers.
 Art. 2 Responsabilité
 L’emploi des toxiques est placé sous la responsabilité de celui qui les détient, les utilise ou les fait utiliser pour son compte par un tiers.
@@ -42,7 +42,7 @@ e) les quantités de bouillies doivent être préparées de façon qu’il en re
 éliminés loin de tout point d’eau et loin de tout drainage; leur rejet ne doit pas former de flaques sur le terrain;
 f) les restes de fongicides et d’insecticides doivent être répandus sur les terrains de cultures et les restes d’herbicides sur les bordures ou les chemins;
 g) les appareils doivent être lavés et rincés minutieusement après leur emploi; les emballages doivent être livrés pour leur destruction à la direction de l’assainissement dépendant
-du département de l’intérieur et de la mobilité (6).
+du département de l’intérieur, de la mobilité et de l’environnement(7).
 Art. 4 Fournisseurs
 Le fournisseur est tenu, sur demande, de reprendre gratuitement les restes de produits toxiques qu’il a vendus dans le commerce de détail et que le possesseur ne veut plus détenir ou
 qu’il ne peut plus détenir.
@@ -57,9 +57,9 @@ Art. 6 Station phytosanitaire cantonale
 parasitaires dangereux.
 3 Dans l’exécution de leur mission, ses agents sont habilités à pénétrer sur le domaine privé.
 Art. 7 Sanctions
-Tout contrevenant aux dispositions du présent règlement est passible des peines prévues à l’articles 41 de l’ordonnance fédérale sur la protection des végétaux, du 5 mars 1962.
+Tout contrevenant aux dispositions du présent règlement est passible des peines prévues à l’article 41 de l’ordonnance fédérale sur la protection des végétaux, du 5 mars 1962.
 Art. 8 Autorité
-Le département de l’intérieur et de la mobilité (6) est chargé de l’exécution du présent règlement.
+Le département de l’intérieur, de la mobilité et de l’environnement (7) est chargé de l’exécution du présent règlement.
 Art. 9 Clause abrogatoire
 Le règlement concernant l’emploi de produits toxiques dans la production végétale, du 13 décembre 1972, est abrogé.
 
@@ -85,6 +85,7 @@ Entrée en vigueur
 19.10.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 20.12.1983
 30.12.1989
@@ -92,11 +93,13 @@ Entrée en vigueur
 27.10.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 2°cons.
 2. n.t. : dénomination du département (8)
 3. n.t. : dénomination du département (8)
 4. n.t. : 3/g
-5. n.t. : rectification selon 7C/1, B 2 05 (3, 8)
+5. n.t. : rectification selon 7C/1, B 2 05 (3/g, 8)
 6. n.t. : rectification selon 7C/1, B 2 05 (3/g, 8)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/g, 8)
