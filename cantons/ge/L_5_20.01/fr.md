@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/172553/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Les travaux de transformation modifiant la distribution intérieure d’un bâti
 intérieure du bâtiment et modifiant la typologie des appartements.
 Art. 3 (2) Ouverture de chantier
 En règle générale, l’exécution des travaux visés à l’article 3, alinéa 2, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996 (ci-après :
-loi), nécessite une déclaration d’ouverture de chantier au sens de l’article 4 du règlement sur les chantiers, du 30 juillet 1958.
+la loi), nécessite une déclaration d’ouverture de chantier au sens de l’article 4 du règlement sur les chantiers, du 30 juillet 1958.
 Art. 4 Résidences meublées
 1 A l’exclusion des chambres meublées isolées, la résidence meublée est un logement qui est loué meublé à des fins commerciales dans une maison d’habitation.
 2 Les appartements meublés loués par un employeur au profit de ses employés ne sont pas assimilés à des résidences meublées dans la mesure où cette location n’implique pas de
@@ -42,13 +42,13 @@ prise de bénéfice.
 
 Section 2 Procédure
 Art. 5 (2) Pièces à fournir
-1 Lors du dépôt d'une demande d'autorisation portant sur des travaux de démolition, de transformation ou de rénovation, le requérant communique au département des constructions et
-des technologies de l'information (ci-après : département), en cas de démolition, un rapport technique sur l'état de l'immeuble et, en cas de transformation, la liste complète des travaux
-projetés. Dans les deux cas, les pièces justificatives relatives, d'une part, à la performance énergétique avant travaux des installations techniques et des éléments de l'enveloppe
-thermique du bâtiment (composition et caractéristiques thermiques des éléments opaques et translucides, photographies du détail des fenêtres types et de chacune des façades, etc.)
-et, d'autre part, à la baisse prévisible des consommations énergétiques sont fournies. Les indications et les documents relatifs aux montants des loyers, aux charges énergétiques avant
-travaux (avec la clé de répartition entre logements), au coût des travaux et à leur incidence sur les loyers, et au calcul de la baisse prévisible des charges sont également remis. Une
-distinction est faite entre les coûts liés à l'amélioration énergétique de l'immeuble et ceux qui ne le sont pas.(6)
+1 Lors du dépôt d'une demande d'autorisation portant sur des travaux de démolition, de transformation ou de rénovation, le requérant communique au département de l’urbanisme (7)
+(ci-après : département), en cas de démolition, un rapport technique sur l'état de l'immeuble et, en cas de transformation, la liste complète des travaux projetés. Dans les deux cas, les
+pièces justificatives relatives, d'une part, à la performance énergétique avant travaux des installations techniques et des éléments de l'enveloppe thermique du bâtiment (composition et
+caractéristiques thermiques des éléments opaques et translucides, photographies du détail des fenêtres types et de chacune des façades, etc.) et, d'autre part, à la baisse prévisible
+des consommations énergétiques sont fournies. Les indications et les documents relatifs aux montants des loyers, aux charges énergétiques avant travaux (avec la clé de répartition
+entre logements), au coût des travaux et à leur incidence sur les loyers, et au calcul de la baisse prévisible des charges sont également remis. Une distinction est faite entre les coûts
+liés à l'amélioration énergétique de l'immeuble et ceux qui ne le sont pas. (6)
 2 En règle générale, la part des travaux d’amélioration énergétique qui constitue des prestations supplémentaires au sens de l’article 14, alinéa 3, de l’ordonnance sur le bail à loyer et
 le bail à ferme d’habitations et de locaux commerciaux, du 9 mai 1990, s’élève à 50% du coût total des travaux d’amélioration énergétique considéré.(6)
 3 Le solde constitue d’importantes réparations au sens de l’article 14, alinéa 1, de l’ordonnance précitée et doit être considéré, en règle générale, à raison de 50 à 70%, comme des
@@ -214,13 +214,18 @@ Entrée en vigueur
 01.06.2010
 05.08.2010
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
 2. n. : 5A, section 3 du chap. I, 7A-7D, 11/3, 11/3 (sous-note), 11/4;
 n.t. : 3, 5, 12/1, 13/2, 15;
 a. : 4/4
-3. n.t. : rectification selon 7C/1, B 2 05 (5)
+3. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 4. n.t. : 18
 5. n.t. : 8/4; a. : 8/6
 6. n. : (d. : 5/2 >> 5/4) 5/2, 5/3, 10A;
 n.t. : 5/1, 8/1, 8/2, 8/3
+7. n.t. : rectification selon 7C/1, B 2 05 (5/1)
