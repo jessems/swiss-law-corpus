@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/170870/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170871/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -398,7 +398,7 @@ a) entre parents en ligne directe au premier degré, entre époux lorsqu’il ex
 
 500 001 à 1 000 000 F
 
-à 6,00% de 1 000 001à et au-dessus
+à 6,00% de 1 000 001 et au-dessus
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%.
 Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%;
 Epoux sans enfants
@@ -1183,8 +1183,8 @@ Art. 260 Amende en cas de fraude
 
 Sous-section 6 Prescriptions
 Art. 261 Deux ans
-1 Après deux années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de succession, il y a prescription pour la demande des droits s’il s’agit d’un
-droit non perçu sur une disposition particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation dans une déclaration de succession.
+1 Après 2 années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de succession, il y a prescription pour la demande des droits s’il s’agit d’un droit
+non perçu sur une disposition particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation dans une déclaration de succession.
 2 L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux années dès le jour du dépôt de la déclaration de succession ou de
 l’enregistrement.
 3 L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle est définie aux articles 23 et suivants du code des obligations.
@@ -1214,7 +1214,7 @@ dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département de la sécurité, de la police et de l’environnement (233) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité (239) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1235,9 +1235,15 @@ suivent leur rédaction.
 à date ou par la signature avec date manuscrite de la personne qui l’a apposée.
 Art. 271 (132) Dimensions du papier
 Les droits sur le timbre fixe sont, en règle générale, déterminés d’après les diverses dimensions du papier, comme suit :
-Droit du timbre Désignation du papier
+Droit du timbre
 
-Hauteur Largeur Superficie
+Désignation du papier
+
+Hauteur
+
+Largeur
+
+Superficie
 
 1,50 F
 
@@ -1245,9 +1251,17 @@ Petit papier (la demi-feuille)
 
 24 cm
 
+18 cm
+
+432 cm 2
+
 2,50 F
 
-Moyen papier (la demi-feuille) 29,7 cm 21 cm
+Moyen papier (la demi-feuille)
+
+29,7 cm
+
+21 cm
 
 623,7 cm2
 
@@ -1280,10 +1294,6 @@ Grand papier (la feuille)
 48 cm
 
 1728 cm2
-
-18 cm
-
-432 cm 2
 
 Art. 272 (132) Droit maximum
 Il n’y a pas de droit fixe supérieur à 6 F, quelle que soit la dimension du papier.
@@ -1840,7 +1850,7 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404 (166) Perception
-L’impôt est perçu par le département de la sécurité, de la police et de l’environnement (233) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la sécurité (239) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 Art. 405 (166) Montant
 Le montant de l’impôt est de 10 F.
 Art. 406 (166) Dégrèvement
@@ -1874,23 +1884,33 @@ Art. 415 (209) Voitures de tourisme
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur
 calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
 2 Le barème est le suivant :
-a) jusqu’à 31 kW
+a)
+
+jusqu’à 31 kW
 
 165 F
 
-b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW
+b)
+
+en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW
 
 5F
 
-c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW
+c)
+
+en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW
 
 20 F
 
-d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW
+d)
+
+en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW
 
 30 F
 
-e) en sus, par tranche ou fraction de tranche de 5 kW
+e)
+
+en sus, par tranche ou fraction de tranche de 5 kW
 
 40 F
 
@@ -1964,15 +1984,21 @@ celle du conducteur).
 Art. 418 (209) Motocyclettes, tricycles, quadricycles
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW.
 2 Le barème est le suivant :
-a) jusqu’à 2 kW
+a)
+
+jusqu’à 2 kW
 
 25 F
 
-b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW
+b)
+
+en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW
 
 4F
 
-c) en sus, par tranche ou fraction de tranche de 5 kW
+c)
+
+en sus, par tranche ou fraction de tranche de 5 kW
 
 4F
 
@@ -1981,20 +2007,32 @@ charge au détenteur du véhicule d’amener la preuve de la puissance inférieu
 Art. 419 (209) Tracteurs
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F.
 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
-a) pour un poids total jusqu’à 3 500 kg
+a)
+
+pour un poids total jusqu’à 3 500 kg
 
 300 F
 
-b) pour un poids total supérieur à 3 500 kg 750 F
+b)
+
+pour un poids total supérieur à 3 500 kg
+
+750 F
 
 Art. 420 Chariots et machines de travail
 1 Les chariots et machines de travail sont taxés d’après leur poids total. (209)
 2 Le barème est le suivant :
-a) jusqu’à 3 500 kg
+a)
+
+jusqu’à 3 500 kg
 
 77 F
 
-b) plus de 3 500 kg 153 F (95)
+b)
+
+plus de 3 500 kg
+
+153 F (95)
 
 Art. 421 (95) Taxis, ambulances
 L’impôt sur les taxis et les ambulances est de 128 F.
@@ -2824,6 +2862,7 @@ a. : 189
 237. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396;
 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
 238. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d)
+239. n.t. : rectification selon 7C/1, B 2 05 (266, 404)
 
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
@@ -2887,3 +2926,4 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 01.01.2011 01.01.2011
 27.11.2011 01.01.2012
 21.02.2012 21.02.2012
+03.09.2012 03.09.2012
