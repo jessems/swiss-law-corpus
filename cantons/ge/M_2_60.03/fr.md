@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 60.03"
 title: "Règlement d’application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174406/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31328"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ c) le degré de pureté de la matière.
 
 Chapitre III Dispositions générales
 Art. 6 Autorité d’application
-L’application du présent règlement est confiée au département de l’intérieur et de la mobilité(5).
+L’application du présent règlement est confiée au département de l’intérieur, de la mobilité et de l’environnement(6).
 Art. 7 Sanctions pénales
 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 
@@ -124,11 +124,13 @@ employés en agriculture
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 30.12.1989
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. Refonte du règlement
@@ -137,3 +139,4 @@ Création du RSG
 3. n.t. : dénomination du département (6)
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
 5. n.t. : rectification selon 7C/1, B 2 05 (6)
+6. n.t. : rectification selon 7C/1, B 2 05 (6)
