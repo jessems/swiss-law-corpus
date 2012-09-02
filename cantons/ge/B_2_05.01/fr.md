@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05.01"
 title: "Règlement d’exécution de la loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/175430/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31423"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Les règlements et arrêtés sont ainsi conçus :
 RÈGLEMENT (ou ARRÊTÉ)
 (intitulé)
 du .............
-LE CONSEIL D’ETAT,
+LE CONSEIL D’ÉTAT,
 vu ............ (considérants éventuels),
 sur la proposition ............. (uniquement pour les arrêtés de nomination, confirmation, etc.),
 Arrête:
@@ -114,8 +114,8 @@ Panneaux
 Art. 12 Obligation pour les communes
 Les communes sont tenues de procéder à l’affichage des actes et avis officiels.
 Art. 13 Emplacement
-Les panneaux sont placés aux endroits choisis par les communes d’entente avec le département des constructions et des technologies de l'information (5) et, s’il y a lieu, avec le
-département de l’intérieur et de la mobilité(6) et la chancellerie d’Etat.
+Les panneaux sont placés aux endroits choisis par les communes d’entente avec le département de l’urbanisme (8) et, s’il y a lieu, avec le département de l’intérieur, de la mobilité et de
+l’environnement(8) et la chancellerie d’Etat.
 Art. 14 Frais
 Les frais d’établissement et d’entretien des panneaux ainsi que les frais d’affichage sont à la charge des communes.
 Art. 15 Publications officielles
@@ -180,6 +180,7 @@ Entrée en vigueur
 30.05.2006
 18.05.2010
 21.12.2011
+03.09.2012
 
 06.05.1960
 25.05.1989
@@ -188,6 +189,7 @@ Entrée en vigueur
 30.05.2006
 18.05.2010
 29.12.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 6/a-b, 8 phr. 1, 10 phr. 1, 10 in fine
@@ -197,3 +199,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (13)
 6. n.t. : rectification selon 7C/1, B 2 05 (13)
 7. n.t. : 5, 16, 17, 18, 19
+8. n.t. : rectification selon 7C/1, B 2 05 (13)
