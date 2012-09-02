@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/170037/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1 Autorités compétentes
 1 Le département de l’instruction publique, de la culture et du sport (9), soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est chargé de
 l’application de la loi sur la formation continue des adultes, du 18 mai 2000 (ci-après : la loi) ainsi que du présent règlement. (4)
 2 A cette fin, l’office collabore avec les services de l’Etat.
-3 Sont réservées les compétences dévolues par la loi et le présent règlement au service des allocations d’études et d’apprentissage (ci-après : service).
+3 Sont réservées les compétences dévolues par la loi et le présent règlement au service des bourses et prêts d’études (11) (ci-après : service).
 
 Titre II Certification/qualité
 Chapitre I Qualité de l’enseignement
@@ -320,11 +320,13 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 02.05.2012
+03.09.2012
 
 02.07.2009
 01.06.2010
 18.05.2010
 01.06.2012
+03.09.2012
 
 Modifications :
 1. n.t. : 14/3
@@ -341,3 +343,4 @@ Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 8. n.t. : 5/3
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
 10. a. : 28/2
+11. n.t. : rectification selon 7C/1, B 2 05 (1/3)
