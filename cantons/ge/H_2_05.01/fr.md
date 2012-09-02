@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2012-03-07"
-source: "https://www.lexfind.ch/tolv/170406/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -28,15 +28,15 @@ Chapitre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement a pour but de déterminer les conditions applicables à la navigation, à l'amarrage, au stationnement des bateaux, ainsi qu’à l’usage des ports, des quais et des
 installations portuaires.
-Art. 2 Compétences du département de la sécurité, de la police et de l’environnement (5)
-Le département de la sécurité, de la police et de l’environnement (5) est compétent pour :
+Art. 2 Compétences du département de la sécurité (8)
+Le département de la sécurité (8) est compétent pour :
 a) assurer la police et la sécurité de la navigation;
 b) délivrer les permis de conduire et de navigation;
 c) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées à une autre autorité;
 d) autoriser les manifestations nautiques;
 e) prendre les mesures qui s'imposent, d'entente avec les autorités compétentes, lorsqu'une voie d'eau touche le territoire d'autres cantons.
-Art. 3 Compétences du département de l’intérieur et de la mobilité (5)
-1 Le département de l’intérieur et de la mobilité (5) (ci-après : département) est compétent pour :
+Art. 3 Compétences du département de l’intérieur, de la mobilité et de l’environnement (8)
+1 Le département de l’intérieur, de la mobilité et de l’environnement (8) (ci‑après : département) est compétent pour :
 a) émettre des préavis en matière de construction, d'exploitation et de surveillance d'installations portuaires;
 b) prendre toutes mesures relatives à la protection des eaux;
 c) désigner les membres de la commission des ports;
@@ -226,19 +226,17 @@ conformément aux directives.
 Art. 30 Emplacements à laisser libres
 Les épuisoirs, les abords des grues, ainsi que les accès aux installations portuaires, doivent rester libres en tout temps.
 Art. 31 Manifestations nautiques
-Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité, de la police et de l’environnement (5) 30 jours au moins avant la date de la
-manifestation.
+Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité (8) 30 jours au moins avant la date de la manifestation.
 
 Chapitre VII Signalisation
 Art. 32 Signalisation de la voie navigable
-1 Le département de la sécurité, de la police et de l’environnement (5) fixe le lieu et le genre de signaux à installer ou à enlever.
+1 Le département de la sécurité (8) fixe le lieu et le genre de signaux à installer ou à enlever.
 2 Le département assure la mise en place et l'entretien de la signalisation.
 Art. 33 Signalisation des bateaux de pêche
 La signalisation des bateaux de pêche prévue par l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978, doit être enlevée lorsque l'activité relative à la
 signalisation n'est plus exercée.
 Art. 34 Pose de bouées
-1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département de la sécurité, de la police et de
-l’environnement(5).
+1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département de la sécurité (8).
 2 Les bouées doivent être conformes aux prescriptions fédérales.
 
 Chapitre VIII Mesures et sanctions
@@ -266,7 +264,6 @@ Sont abrogés :
 a) le règlement d’application de la loi sur la navigation dans les eaux genevoises, du 14 juin 1993;
 b) le règlement instituant une commission des ports, du 3 mars 1964.
 Art. 40 Entrée en vigueur
-
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -296,12 +293,14 @@ Entrée en vigueur
 18.05.2010
 19.10.2011
 29.02.2012
+03.09.2012
 
 29.01.2009
 01.06.2010
 18.05.2010
 01.01.2011
 07.03.2012
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -314,3 +313,4 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 5. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
 6. n.t. : 19
 7. n. :11/5; n.t. : 3/2, 12/1a
+8. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2 phr. 1, 3 (note), 3/1 phr. 1, 31, 32/1, 34/1)
