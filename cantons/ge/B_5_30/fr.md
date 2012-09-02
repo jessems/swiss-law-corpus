@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/170840/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30987"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ décrète ce qui suit :
 Chapitre I Principe
 Art. 1 Champ d’application
 La présente loi s’applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
-a) de l’Etat (y compris les anciens ouvriers du département des constructions et des technologies de l’information (3));
+a) de l’Etat (y compris les anciens ouvriers du département de l’urbanisme (6));
 b) de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA);
 c) de la caisse de prévoyance des fonctionnaires de police et de la prison (CP);
 d) de la caisse de prévoyance du personnel des établissements hospitaliers du canton de Genève (CEH);
@@ -144,7 +144,6 @@ pension de base)
 8
 
 1) jusqu’à 24 615,40 F de pension de base :
-
 —
 
 4 800 F
@@ -342,7 +341,6 @@ e) en raison de circonstances particulières, il y a lieu de compléter les pres
 Chapitre IV Dispositions finales et transitoires
 Art. 14 Clause abrogatoire
 La loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963, est abrogée.
-
 Art. 15 Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1978.
 
@@ -370,16 +368,19 @@ vigueur
 28.02.2006
 24.01.2008
 31.08.2010
+03.09.2012
 
 12.01.1991
 25.06.1994
 28.02.2006
 01.07.2008
 31.08.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 1/e
 2. n.t. : dénomination du département (1/a)
-3. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/a)
 4. n.t. : 5/2b phr. 1
 5. n.t. : rectification selon 7C/1, B 2 05 (2)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/a)
