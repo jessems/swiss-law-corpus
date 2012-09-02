@@ -3,15 +3,17 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171620/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
 
-Règlement d’application de la loi sur l’extension
-des voies de communication et l’aménagement
-des quartiers ou localités(12)
+Règlement d’application
+de la loi sur l’extension des
+voies de communication et l’aménagement des
+quartiers
+ou localités(12)
 (RExt)
 
 L 1 40.01
@@ -26,8 +28,8 @@ arrête :
 Section 1(4) Plan d’aménagement
 Art. 1 Délai pour la mise à l’enquête publique
 Lorsque l’établissement d’un plan d’aménagement est nécessaire pour permettre de fixer les alignements de constructions nouvelles, d’établir des chemins ou de morceler une
-propriété, le département des constructions et des technologies de l’information(20) (ci‑après : département) dispose d’un délai de 6 mois pour mettre à l’enquête publique le secteur
-intéressé. Le Conseil d’Etat peut prolonger ce délai si les études présentent une importance ou des difficultés particulières.
+propriété, le département de l’urbanisme(21) (ci‑après : département) dispose d’un délai de 6 mois pour mettre à l’enquête publique le secteur intéressé. Le Conseil d’Etat peut
+prolonger ce délai si les études présentent une importance ou des difficultés particulières.
 Art. 2 Publication
 L’enquête publique prend date à partir du jour de l’envoi aux propriétaires, par le département, des lettres recommandées. La publication dans la Feuille d’avis officielle se fait par les
 soins du département.(16)
@@ -85,10 +87,10 @@ Art. 18 Avis aux propriétaires
 1 Les conclusions du rapport de l’expert sont communiquées par les services du département (16) et par lettre recommandée à chaque propriétaire intéressé. Ces documents sont
 accompagnés d’un bordereau indiquant la contribution de plus-value demandée.
 2 Pour l’envoi de l’extrait du rapport d’expertise et du bordereau de contribution, il est procédé conformément aux prescriptions du présent règlement en matière d’enquête publique.
+
 Art. 19(13) Recours
 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Une
 fois le délai de recours écoulé, les dispositions des articles 21 et 24 de la loi sur l’extension sont appliquées.
-
 Art. 20 Accord en cas de cession de terrain
 Lorsque l’exécution d’un travail nécessite l’acquisition d’un terrain, la contribution de plus-value due par le propriétaire qui cède le terrain peut être fixée d’un commun accord entre celuici et le département (16), sans qu’il soit nécessaire de recourir aux formalités ci-dessus. Dans ce cas, il y a compensation, à due concurrence, entre le prix d’achat et la contribution de
 plus-value due par le propriétaire.
@@ -111,8 +113,8 @@ Art. 24 Préavis de la commune
 Les communes intéressées ont un délai de 15 jours pour donner leur préavis au département.
 Art. 25(7)
 Art. 26 Echelle et nivellement des plans de parcellement
-Les plans de parcellement présentés par les propriétaires doivent être établis à l’échelle de 1:1000 ou 1:500 sur la base de plans cadastraux avec courbes de niveau équidistantes de 1
-m et indication de la pente des artères.
+Les plans de parcellement présentés par les propriétaires doivent être établis à l’échelle de 1:1000 ou 1:500 sur la base de plans cadastraux avec courbes de niveau équidistantes de
+1 m et indication de la pente des artères.
 Art. 27 Plans de zone des bourgs et villages
 1 L’étendue exacte de la IV e zone, prévue pour les agglomérations rurales dans le plan à l’échelle de 1:25000 adopté par le Grand Conseil, fait l’objet d’études plus détaillées (à
 l’échelle de 1:2500 au moins), au fur et à mesure des besoins.
@@ -129,6 +131,7 @@ Art. 33(4) Etablissement des requêtes et dossiers
 les indications complémentaires.
 Art. 34 Entrée en vigueur
 Le présent règlement entre en vigueur le 11 juillet 1930.
+
 ANNEXE
 Tarif des émoluments (15)
 1. Etablissement d’un plan délivré avec alignements :
@@ -172,10 +175,12 @@ par bâtiment
 25 F
 
 5. Visa des plans de parcellement
+
 Si le parcellement comporte plus de 2 parcelles,
 par parcelle supplémentaire
 
 10 F
+
 5F
 
 6. Visa des plans de servitude
@@ -250,6 +255,7 @@ ou localités
 23.07.2008
 11.11.2008
 18.05.2010
+03.09.2012
 
 23.11.1995
 30.05.2006
@@ -257,6 +263,7 @@ ou localités
 31.07.2008
 11.11.2008
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 28
@@ -284,3 +291,4 @@ Création du RSG
 18. n. : 13A
 19. n.t. : rectification selon 7C/1, B 2 05 (23/2)
 20. n.t. : rectification selon 7C/1, B 2 05 (1)
+21. n.t. : rectification selon 7C/1, B 2 05 (1)
