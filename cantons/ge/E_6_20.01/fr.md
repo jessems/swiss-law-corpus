@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176603/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -38,11 +38,11 @@ l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que 
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
 des poursuites, (4) et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité, de la police et de l’environnement (17).
+4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité (20).
 
-Chapitre II Exercice de la profession d’agent d’affaires Conditions d’admission
+Chapitre II Exercice de la profession d’agent d’affaires – Conditions d’admission
 Art. 4 (18) Autorité compétente
-Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité (20) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 5 (13) Requête
 1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -89,8 +89,8 @@ branche.
 Art. 10B(11) Recours (18)
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès de la chambre administrative de la Cour de justice (19). Cette dernière ne peut contrôler que la légalité du
 résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
-Art. 11 Commission d’examen (13)
 
+Art. 11 Commission d’examen (13)
 1 La commission d'examens, nommée par le Conseil d'Etat, se compose de 7 à 9 membres et de 2 suppléants, pris parmi les magistrats du pouvoir judiciaire, les professeurs ou
 chargés de cours à la faculté de droit, les avocats inscrits au tableau et de 2 agents d'affaires au moins. Les préposés aux offices des poursuites et des faillites en font partie de
 droit.(16)
@@ -190,8 +190,10 @@ R sur l’exercice de la profession d’agent d’affaires
 11.11.2010
 
 01.01.2011
+03.09.2012
 
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -215,3 +217,4 @@ n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
 18. n. : 1 (note), 2 (note), 3 (note), 10 (note), 10A (note), 10B (note), 13 (note), 14 (note), 15 (note), 16 (note), 17 (note), 18 (note), 21 (note), 23 (note);
 n.t. : 4
 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 10B, 18/c, 21)
+20. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
