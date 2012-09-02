@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/171280/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
@@ -27,7 +27,8 @@ arrête :
 
 Chapitre I Autorités
 Art. 1 Département compétent
-L'application de la législation sur la protection civile est du ressort du département de l’intérieur et de la mobilité (1) (ci-après : département) chargé du service de la sécurité civile (2) (ciaprès : la sécurité civile) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département de la sécurité (3) (ci-après : département) chargé du service de la sécurité civile (2) (ci-après : la
+sécurité civile) qui exerce les compétences en la matière.
 Art. 2 Prescriptions en matière de protection civile
 La sécurité civile édicte, après approbation du chef du département, des prescriptions d’ordre technique, organisationnel et administratif en matière de protection civile et en contrôle
 l’application.
@@ -226,10 +227,13 @@ Entrée en vigueur
 
 18.05.2010
 31.08.2010
+03.09.2012
 
 18.05.2010
 31.08.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
