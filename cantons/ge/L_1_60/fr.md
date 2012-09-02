@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172337/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31136"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 4 décembre 1998
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 octobre 1985;
-vu l’ordonnance sur les chemins pour piétons et les chemins de randonnée pédestre, du 26 novembre 1986,
+vu l’ordonnance fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 26 novembre 1986,
 décrète ce qui suit :
 
 Titre I Dispositions générales
@@ -32,7 +32,7 @@ chemins de randonnée pédestre, afin de créer des réseaux cohérents et attra
 2 Elle règle la procédure d’établissement et de modification des plans fixant les réseaux des chemins pour piétons et des chemins de randonnée pédestre, fixe leurs effets ainsi que les
 mesures d’aménagement et de conservation des réseaux.
 Art. 2 Autorité compétente
-Le département de l’intérieur et de la mobilité (3) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de l’intérieur, de la mobilité et de l’environnement (5) (ci‑après : département) est chargé de l’application de la présente loi.
 Art. 3 Définitions
 1 Les chemins pour piétons se trouvent, en général, à l’intérieur des agglomérations. Ils visent à faciliter les déplacements à pied. Ils comprennent les chemins pour piétons proprement
 dits, les zones piétonnes, les rues résidentielles ou autres voies du même type, ainsi que les promenades dans les parcs publics. Ils desservent et relient notamment les zones
@@ -114,11 +114,9 @@ Art. 14 Effets juridiques
 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l’accès n’est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan
 d’affectation au sens de l’article 13 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont déclarés d’utilité publique et leur établissement, maintien
 et remplacement peuvent être assurés par voie d’expropriation selon la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Lorsque la commune concernée entend
-exercer son droit d’expropriation, elle soumet le projet d’expropriation au département des constructions et des technologies de l'information (2) qui procède conformément aux articles
-32 et suivants de cette loi.
+exercer son droit d’expropriation, elle soumet le projet d’expropriation au département de l’urbanisme(5) qui procède conformément aux articles 32 et suivants de cette loi.
 3 L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable. (1)
-4 Les restrictions à la propriété foncière en faveur du public peuvent faire l’objet de mentions au registre foncier à la demande du département des constructions et des technologies de
-l'information.(2)
+4 Les restrictions à la propriété foncière en faveur du public peuvent faire l’objet de mentions au registre foncier à la demande du département de l’urbanisme (5).
 
 Titre III Réalisation, entretien, signalisation des chemins, coordination avec les mesures de circulation et
 remplacement
@@ -167,14 +165,17 @@ Entrée en vigueur
 30.05.2006
 18.05.2010
 01.01.2011
+03.09.2012
 
 29.05.2004
 30.05.2006
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 14/3
-2. n.t. : rectification selon 7C/1, B 2 05 (2, 14, 16)
+2. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4, 16)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
 4. n.t. : rectification selon 7C/1, B 2 05 (13/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4)
