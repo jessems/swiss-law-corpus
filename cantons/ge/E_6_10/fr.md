@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/174821/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -142,11 +142,11 @@ représentation en justice en Suisse de manière permanente sous leur titre d’
 barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le département de la sécurité, de la police et de l’environnement (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association
-européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une
-attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même
-nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue
-française. La preuve de la réciprocité peut être requise.
+1 Le département de la sécurité (9) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à
+assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité
+compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il
+désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la
+réciprocité peut être requise.
 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours
 de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
@@ -214,8 +214,8 @@ présentées lors de la session qui suit immédiatement la fin des enseignements
 3 Le candidat à l'examen approfondi peut se représenter une fois en cas d'échec, lors de la session suivant immédiatement la première tentative.
 Art. 30A(2) Ecole d'avocature
 1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève.
-2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, du département des institutions, du pouvoir judiciaire,
-ainsi que d'avocats inscrits au registre cantonal.
+2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la
+sécurité(9), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement
 leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération.
@@ -395,6 +395,7 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 25. Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
 26. Art. 156 ch. 2 (extorsion et chantage par métier)
 27. Art. 156 ch. 3 (extorsion et chantage aggravés)
+
 28. Art. 156 ch. 4 (extorsion et chantage aggravés)
 29. Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
 30. Art. 158 ch. 2 (gestion déloyale avec abus du pouvoir de représentation et plancher de 100 000 F)
@@ -416,7 +417,6 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 46. Art. 193 (abus de la détresse)
 47. Art. 195 (encouragement à la prostitution)
 48. Art. 221 al. 1 (incendie intentionnel)
-
 49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 50. Art. 223 ch. 1 al. 1 (explosion)
 51. Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
@@ -442,6 +442,7 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 71. Art. 266 (atteinte à l’indépendance de la Confédération)
 72. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
 73. Art. 267 ch. 1 (trahison diplomatique)
+
 74. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
 75. Art. 272 ch. 2 (service de renseignements politiques)
 76. Art. 273 (service de renseignements économiques – cas graves)
@@ -500,6 +501,10 @@ Entrée en vigueur
 01.01.2011
 27.09.2011
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : 42/3, 51
 2. n. : 43/3; n.t. : 9/1, 10/2;
@@ -513,3 +518,4 @@ n.t. : chap. IV, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33
 8. n. : 8A/4;
 n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40;
 a. : 33/2, 38, 41
+9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
