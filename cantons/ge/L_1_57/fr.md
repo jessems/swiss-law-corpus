@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 57"
 title: "Loi sur la fonction d'architecte cantonal"
 lang: "fr"
-version: "2010-02-23"
-source: "https://www.lexfind.ch/tolv/179700/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31851"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ L’architecte cantonal remplit les conditions d’un mandataire professionnelle
 10 ans.
 Art. 3 Missions
 1 L’architecte cantonal joue un rôle essentiellement culturel. Il a pour mission :
-a) d’assister dans leurs fonctions, et à leur demande, le chef du département des constructions et des technologies de l’information, le Conseil d’Etat et les communes lors de
-l’élaboration et de la réalisation de projets dans les domaines de l’architecture, de l’urbanisme et de l’aménagement du territoire;
-b) de conseiller le chef du département des constructions et des technologies de l’information dans ses tâches et à sa demande, notamment en matière de programme et de
-projets d’architecture, de concours, de construction et d’urbanisme;
+a) d’assister dans leurs fonctions, et à leur demande, le chef du département de l’urbanisme (1), le Conseil d’Etat et les communes lors de l’élaboration et de la réalisation de
+projets dans les domaines de l’architecture, de l’urbanisme et de l’aménagement du territoire;
+b) de conseiller le chef du département de l’urbanisme (1) dans ses tâches et à sa demande, notamment en matière de programme et de projets d’architecture, de concours, de
+construction et d’urbanisme;
 c) de promouvoir l’information et la diffusion des projets dont il a la charge.
 2 Le Conseil d’Etat peut confier à l’architecte cantonal des missions casuelles d’expertises ou d’arbitrage.
 3 Les tâches de l’architecte cantonal sont clairement définies dans un cahier des charges. Il s’acquitte avec soin et diligence des missions qui lui sont confiées. Il agit dans l’intérêt
@@ -51,10 +51,17 @@ L 1 57
 
 L sur la fonction d'architecte cantonal
 
-Modification : néant
-
 Date d'adoption
-10.11.1995
 
 Entrée en vigueur
+
+10.11.1995
+
 23.02.2010
+
+03.09.2012
+
+03.09.2012
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/1a, 3/1b)
