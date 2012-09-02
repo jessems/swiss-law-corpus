@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d’application de l’ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171331/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -24,15 +24,15 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur le transport de voyageurs et les entreprises de transport par route, du 18 juin 1993;
 vu l’article 20 de la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950;
 vu l’article 7 de la loi fédérale sur la navigation intérieure, du 3 octobre 1975;
-vu les articles 6, alinéa 2, 32 à 36 et 53 de l’ordonnance sur les concessions pour le transport des voyageurs, du 25 novembre 1998 (ci-après : l’ordonnance fédérale),
+vu les articles 6, alinéa 2, 32 à 36 et 53 de l’ordonnance fédérale sur les concessions pour le transport des voyageurs, du 25 novembre 1998 (ci‑après : l’ordonnance fédérale),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
 Autorisations cantonales
 
-1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département de l’intérieur et de la mobilité (4)
-(ci-après : département).
+1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département de l’intérieur, de la mobilité et de
+l’environnement(5) (ci-après : département).
 Surveillance
 
 2 Le département exerce la surveillance des activités autorisées au sens de l’alinéa 1.
@@ -41,7 +41,7 @@ Préavis
 3 Le département est compétent pour délivrer le préavis du canton avant l’octroi d’une concession, d’une autorisation cantonale délivrée par un autre canton ou d’une autorisation
 fédérale conformément aux articles 21, 32, alinéa 2, et 47, alinéa 3, de l’ordonnance fédérale.
 Art. 2 Demandes d’autorisation
-1 Les demandes d’octroi, de renouvellement, de transfert ou de modification des autorisations cantonales doivent être adressées en cinq exemplaires au département au plus tard trois
+1 Les demandes d’octroi, de renouvellement, de transfert ou de modification des autorisations cantonales doivent être adressées en cinq exemplaires au département au plus tard 3
 mois avant que les courses ne commencent.
 2 Les demandes d’autorisation doivent :
 a) indiquer les nom, prénom et adresse du requérant ou la raison sociale de l’entreprise, le siège et l’adresse de celle-ci;
@@ -143,14 +143,17 @@ Entrée en vigueur
 13.12.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 28.02.2006
 21.12.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1)
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 2. n.t. : 9
 3. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
