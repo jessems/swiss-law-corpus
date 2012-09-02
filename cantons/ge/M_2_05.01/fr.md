@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/178243/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -289,18 +289,22 @@ Art. 34(5) Autres subventions
 Chapitre VI Préservation de l'espace rural et des ressources naturelles
 Section 1 Mesures d'aménagement
 Art. 35 Compensations financières
-1 Tout projet d’aménagement conduisant à une perte de la surface agricole utile, tel que les opérations de renaturation de cours d’eau ou les constructions d’ouvrages et de bâtiments,
-fait l’objet d’une compensation financière.
-2 Cette compensation est due soit par la Confédération, le canton ou les communes concernées et alimente le fonds de compensation agricole.
+Mesure d'aménagement
+
+1 La compensation du canton consécutive aux mesures d’aménagement visées à l’article 30E, alinéa 2, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
+1987, est assurée par les versements effectués au fonds de compensation agricole par le fonds de compensation institué par l’article 30D de cette même loi. (9)
+Autre projet
+
+2 Subsidiairement, tout autre projet conduisant à une perte de la surface agricole utile en zone agricole, tel que les opérations de renaturation de cours d'eau ou les travaux routiers, fait
+l'objet d'une compensation financière.(9)
+3 Cette compensation est due soit par la Confédération, le canton ou les communes concernées et alimente le fonds de compensation agricole.
 Elle s’élève, en principe, à :
 a) 8 F/m2 en cas de perte définitive de la surface agricole utile;
-b) 3 F/m2 dans tous les autres cas.
-3 Toutefois, tant qu’un régime de compensation n’est pas instauré en vertu de l’article 5 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, la compensation du canton
-est fixée forfaitairement et figure au budget de l’Etat des entités concernées.
+b) 3 F/m2 dans tous les autres cas. (9)
 4 La compensation est exigible dès l’ouverture du chantier.
 5 La direction générale (3) perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d’ouverture de chantier qui lui sont
-communiquées par le département des constructions et des technologies de l’information. (1) Les entités du canton qui doivent s’acquitter d’une compensation financière la versent
-spontanément à la direction générale(3) dès qu’elle est exigible.
+communiquées par le département de l’urbanisme(10). Les entités du canton qui doivent s’acquitter d’une compensation financière la versent spontanément à la direction générale (3)
+dès qu’elle est exigible.
 
 Section 2 Mesures de protection (5)
 Art. 35A(5) Protection des ressources naturelles
@@ -344,8 +348,8 @@ Art. 40 Collaboration
 2 Elle exécute ses tâches conformément aux directives, en particulier, de l'office fédéral de l'agriculture et des stations fédérales de recherches agronomiques.
 3 Elle peut déléguer certaines tâches de contrôle et de lutte aux communes, ainsi qu'aux organisations professionnelles reconnues.
 Art. 41 Contrôles
-L'accès aux propriétés privées ou publiques par les contrôleurs munis d'une pièce de légitimation délivrée par l'autorité compétente, doit être facilité.
 
+L'accès aux propriétés privées ou publiques par les contrôleurs munis d'une pièce de légitimation délivrée par l'autorité compétente, doit être facilité.
 Art. 42 Mesures financières
 1 La direction générale (3) est autorisée à recevoir de la Confédération les fonds destinés à subventionner les mesures de contrôle et la lutte.
 2 Elle peut verser aux exploitants professionnels des indemnités pour :
@@ -396,9 +400,7 @@ a) pour les subventions :
 600 F
 
 4° au-delà de 100 000 et jusqu'à 1 000 000 F 1 000 F
-5°
-
-au-delà de 1 000 000 F
+5° au-delà de 1 000 000 F
 
 10 000 F
 
@@ -470,3 +472,9 @@ a. : 9/2, 23/2, 46/2 (d. : 46/3 >> 46/2)
 24.03.2010 01.04.2010
 8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 18.05.2010 18.05.2010
+9. n. : (d. : 35/2 >> 35/3) 35/2;
+21.08.2012 29.08.2012
+n.t. : 35/1;
+a. :35/3
+10. n.t. : rectification selon 7C/1, B 2 05 (35/5)
+03.09.2012 03.09.2012
