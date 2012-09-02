@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172935/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ Art. 1 (1) Adhésion
 1 Le Conseil d'Etat est autorisé, au nom de la République et canton de Genève, à adhérer au concordat sur les entreprises de sécurité, du 18 octobre 1996.
 2 Il est autorisé à adhérer à la convention portant révision du concordat, du 3 juillet 2003.
 Art. 2 Compétence
-Le département de la sécurité, de la police et de l’environnement (3) (ci-après : département) est chargé des relations avec les cantons concordataires.
+Le département de la sécurité (4) (ci-après : département) est chargé des relations avec les cantons concordataires.
 
 Chapitre II Dispositions particulières
 Art. 3 (1)
@@ -83,12 +83,15 @@ Entrée en vigueur
 11.06.2004
 30.05.2006
 18.05.2010
+03.09.2012
 
 01.09.2004
 30.05.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 1°-3°cons., 1, 4/1a-b, 8; a. : 3
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
