@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.20"
 title: "Règlement concernant le calcul de la capacité financière des communes"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/172186/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31119"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ Art. 10 Classement
 2 Ce classement ainsi que les renseignements nécessaires sont communiqués aux communes au plus tard le 30 juin.
 3 Les communes disposent d’un délai de 30 jours pour faire valoir leurs observations éventuelles.
 Art. 11(7) Compétences
-1 Le département des finances détermine, en liaison avec le département de l’intérieur et de la mobilité (10), la capacité financière des communes.
+1 Le département des finances détermine, en liaison avec le département de l’intérieur, de la mobilité et de l’environnement (12), la capacité financière des communes.
 2 Les communes doivent collaborer avec les départements et en particulier fournir toutes les informations nécessaires aux calculs prévus dans le présent règlement.
 3 Les services cantonaux disposant de données statistiques, nécessaires aux calculs prévus dans le présent règlement, sont tenus de les fournir.
 4 La liste des biens-fonds inscrits comme appartenant au domaine public communal est établie sur la base des données fournies par le service de la mensuration officielle (9) (art. 6, al.
@@ -122,6 +122,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 21.12.2011
+03.09.2012
 
 28.10.1976
 03.03.1977
@@ -134,6 +135,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 29.12.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 3/1f
@@ -147,3 +149,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (11/4)
 10. n.t. : rectification selon 7C/1, B 2 05 (11/1)
 11. n.t. : 5/3
+12. n.t. : rectification selon 7C/1, B 2 05 (11/1)
