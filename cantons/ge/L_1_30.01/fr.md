@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176996/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -20,15 +20,64 @@ du 1 er juillet 1992
 (Entrée en vigueur : 9 juillet 1992)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987,
+vu la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (ci-après : la loi);
+vu l’article 2, alinéa 4, de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, (6)
 arrête :
 
-Surfaces d’assolement
-Art. 1 (4) Plan
+Chapitre I(6) Compensation des plus-values et indemnisation
+Section 1(6) Fonds de compensation et commission d’attribution
+Art. 1 (6) Fonds de compensation
+1 Le produit des taxes sur la plus-value perçues en vertu des articles 30E et suivants de la loi et entrant dans le fonds de compensation est réparti à raison de :
+a) 50% pour les équipements communaux;
+b) 50% pour le fonds de compensation agricole créé par la loi sur la promotion de l’agriculture, du 21 octobre 2004.
+Sont réservées les indemnités à verser en application de l’article 30F de la loi.
+2 Le département de l'urbanisme gère le fonds de compensation de l’article 30D de la loi et établit à l’attention du Conseil d’Etat le rapport que ce dernier doit présenter au Grand
+Conseil, à la fin de chaque législature, conformément à l’article 30D, alinéa 4, de la loi.
+3 Par équipements communaux au sens de l’article 30D, alinéa 1, lettre a, de la loi et de l’alinéa 1, lettre a, du présent article, il faut entendre toutes les constructions et installations à la
+charge des communes suite à l’adoption d’une mesure d’aménagement, notamment les infrastructures de quartier liées à la petite enfance et aux écoles primaires, à l’activité
+socioculturelle ou à celle des associations locales, ainsi que celles liées à l’aménagement d’espaces et de parcs publics intégrant la nature en ville, y compris les terrains nécessaires à
+cet effet, à l’exclusion des équipements de base du quartier, au sens de l’article 19 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979.
+Art. 2 (6) Commission d’attribution du fonds de compensation
+1 La commission d’attribution du fonds de compensation (ci-après : la commission) est composée de 3 membres, nommés par le Conseil d’Etat, et comprend :
+a) 1 représentant de l’office de l’urbanisme du département de l'urbanisme, qui la préside;
+b) 1 représentant du service de surveillance des communes du département de l’intérieur, de la mobilité et de l'environnement;
+c) 1 représentant de l’Association des communes genevoises.
+2 La commission se réunit en fonction des besoins.
+3 Elle est chargée, après étude, de rendre un préavis sur l’attribution, par le département de l'urbanisme, des montants du fonds de compensation destinés au financement des frais
+d’équipements communaux visés à l’article 30D, alinéa 1, lettre a, de la loi en fonction des demandes qui lui sont soumises.
+4 Elle élabore des directives fixant les principes d’octroi de ces financements et consulte à ce propos l'Association des communes genevoises.
+5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par l’office de l’urbanisme.
+
+Section 2(6) Taxe sur la plus-value
+Art. 3 (6) Taxation
+Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir au registre foncier les mentions relatives aux décisions de
+taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures d’aménagement du territoire que lui fournit régulièrement le
+département de l'urbanisme.
+Art. 4 (6) Révision
+1 Le département des finances est compétent pour procéder, le cas échéant, à la révision de la taxe.
+2 Sont de nature à influencer sensiblement les possibilités de mise en valeur du terrain, au sens de l’article 30L de la loi, les éléments postérieurs à la taxation qui ont pour effet de
+provoquer une différence de valeur du terrain égale ou supérieure à 100 000 F par rapport à la valeur de ce même terrain après déclassement retenue par la décision initiale de
+taxation.
+Art. 5 (6) Obligations de l’aliénateur
+Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser immédiatement le département des finances, au plus tard lors du dépôt de l'acte au
+registre foncier. Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K de la loi est définie par l’article 80, alinéa 4, de
+la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
+Art. 6 (6) Adaptation du montant de la taxe
+1 L’adaptation prévue à l’article 30I de la loi est calculée en fonction de l’évolution de l’indice suisse des prix à la consommation (base décembre 2010 = 100).
+2 Le calcul tient compte de l’indice du mois au cours duquel le bordereau de taxation initial a été notifié (indice de référence), et de l’indice du troisième mois qui précède celui au cours
+duquel la créance devient exigible selon l’article 30K de la loi. Aucune adaptation n’a lieu lorsque la créance devient exigible au cours des 3 mois qui suivent la notification du bordereau
+de taxation initial.
+3 L’adaptation selon les alinéas 1 et 2 porte sur le montant de la taxe révisée le cas échéant.
+Art. 7 (6) Recouvrement
+Le département des finances est compétent pour procéder au recouvrement des créances exigibles découlant de taxations définitives et notamment pour requérir, le cas échéant,
+l’inscription au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
+
+Chapitre II(6) Surfaces d’assolement
+Art. 8 (6) Plan
 Un plan fixant le relevé des surfaces d’assolement du canton est établi en conformité aux articles 26 à 30 de l’ordonnance fédérale sur l’aménagement du territoire, du 20 juin 2000.
-Art. 2 (1) Procédure
-1 Le projet de plan fixant le relevé des surfaces d’assolement est dressé par le département des constructions et des technologies de l’information (5) (ci‑après : département). Il est
-soumis à une enquête publique de 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans les communes concernées.
+Art. 9 (6) Procédure
+1 Le projet de plan fixant le relevé des surfaces d’assolement est dressé par le département de l’urbanisme (7) (ci-après : département). Il est soumis à une enquête publique de 30
+jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans les communes concernées.
 Enquête publique
 
 2 Pendant la durée de l’enquête publique, toute personne intéressée peut prendre connaissance du projet de plan des surfaces d’assolement à la mairie ou au département et adresser
@@ -43,33 +92,42 @@ modifications. L’adoption du plan fait l’objet d’une publication dans la F
 6 Le Conseil d’Etat est compétent pour abroger ou modifier le plan des surfaces d’assolement. Dans l’une ou l’autre de ces hypothèses, les alinéas 1 à 3 ne sont pas applicables. La
 décision est publiée dans la Feuille d’avis officielle. (4)
 
+Chapitre III(6) Dispositions finales et transitoires
+Art. 10(6) Entrée en vigueur
+
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+
 RSG
 
 Intitulé
+
+Date d'adoption
 
 L 1 30.01
 
 R d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire
 
-Date d'adoption
-
-Entrée en vigueur
-
 01.07.1992
 
 09.07.1992
+
+Entrée en vigueur
 
 15.09.1993
 22.12.1993
 30.05.2006
 27.08.2008
 18.05.2010
+21.08.2012
+03.09.2012
 
 25.09.1993
 01.01.1994
 30.05.2006
 04.09.2008
 18.05.2010
+29.08.2012
+03.09.2012
 
 Modifications :
 1. n.t. : 2
@@ -77,3 +135,5 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
 4. n.t. : 1, 2/6
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n. : 2° cons., chap. I, section 1 du chap. I, ( d. : 1 >> 8) 1, ( d. : 2 >> 9) 2, section 2 du chap. I, 3, 4, 5, 6, 7, chap. II, chap. III, 10
+7. n.t. : rectification selon 7C/1, B 2 05 (9/1)
