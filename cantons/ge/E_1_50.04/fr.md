@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.04"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176499/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31519"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I Organisation
 Art. 1 Surveillance administrative
-Le registre foncier est placé sous l’autorité administrative du département des constructions et des technologies de l’information. (6)
+Le registre foncier est placé sous l’autorité administrative du département de l’urbanisme (8).
 Art. 2 Office
 L’office du registre foncier comprend :
 a) le conservateur qui le dirige;
@@ -165,11 +165,13 @@ Entrée en vigueur
 15.12.1999
 28.02.2006
 01.01.2011
+03.09.2012
 
 24.06.1999
 01.01.2000
 28.02.2006
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (1)
@@ -181,3 +183,4 @@ a. : 17, chap. III (19-22)
 5. a. : 23-25
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
 7. n.t. : rectification selon 7C/1, B 2 05 (cons.)
+8. n.t. : rectification selon 7C/1, B 2 05 (1)
