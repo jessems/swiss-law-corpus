@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/169974/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/169975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -52,8 +52,9 @@ Art. 4 Principes
 2 Les noms géographiques et leur orthographe ne peuvent être modifiés que si l’intérêt public l’exige.
 
 Chapitre II Organes cantonaux
-Art. 5 Conseil d'Etat et département de l’intérieur et de la mobilité (2)
-Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département de l’intérieur et de la mobilité (2) (ci-après : département).
+Art. 5 Conseil d'Etat et département de l’intérieur, de la mobilité et de l’environnement (4)
+Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département de l’intérieur, de la mobilité et de l’environnement (4) (ci-après :
+département).
 Art. 6 Service de la mensuration officielle
 Les noms géographiques sont relevés, mis à jour et gérés par le service de la mensuration officielle (ci-après : service).
 Art. 7 Commission cantonale de nomenclature
@@ -66,7 +67,7 @@ Art. 8 Composition
 1 La commission comprend 7 membres, soit :
 a) le géomètre cantonal, directeur du service, qui la préside;
 b) 1 autre représentant du service;
-c) 1 représentant de la direction générale de l'aménagement du territoire;
+c) 1 représentant de l’office de l’urbanisme (4);
 d) 1 représentant des Archives d'Etat;
 e) 1 représentant de l'Association des communes genevoises;
 f) 1 représentant de la Ville de Genève;
@@ -209,12 +210,15 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 25.07.2012
+03.09.2012
 
 01.06.2010
 18.05.2010
 01.08.2012
+03.09.2012
 
 Modifications :
 1. n.t. : 5°cons., 8/2
 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5)
 3. n.t. : 13
+4. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5, 8/1c)
