@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 30.08"
 title: "Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale"
 lang: "fr"
-version: "2010-06-17"
-source: "https://www.lexfind.ch/tolv/174305/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31319"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 28 juillet 1999
 (Entrée en vigueur : 5 août 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Champ d’application
@@ -71,8 +71,8 @@ l’étendue de la contribution qui leur est demandée, ainsi que leurs tâches 
 des données statistiques relatives aux accidents et maladies professionnels, ainsi que des connaissances nécessaires pour garantir la santé et la sécurité au travail.
 4 Ils conseillent et informent les chefs de départements, les chefs de services, le personnel, les élèves et étudiants, sur tous les aspects relatifs à l’hygiène, à la santé et à la sécurité
 au travail.
-5 Ils consultent le service d’inspection des chantiers (2) du département des constructions et des technologies de l’information (1) ou le service de santé de la jeunesse pour les
-questions relevant de leurs compétences respectives.
+5 Ils consultent le service d’inspection des chantiers (2) du département de l’urbanisme (4) ou le service de santé de la jeunesse pour les questions relevant de leurs compétences
+respectives.
 6 Les services spécialisés collaborent étroitement entre eux.
 Art. 8 Tâches et statut des spécialistes
 1 Les spécialistes conseillent l’employeur et l’aident dans les tâches définies à l’article 5. En particulier, ils procèdent aux évaluations ou analyses de risques nécessaires et proposent
@@ -142,12 +142,15 @@ Entrée en vigueur
 28.02.2006
 11.11.2008
 09.06.2010
+03.09.2012
 
 28.02.2006
 11.11.2008
 17.06.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (7/5)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2, 7/5)
 3. n.t. : 9/3, chap. IV, 10 (note), 10/1, 10/2
+4. n.t. : rectification selon 7C/1, B 2 05 (7/5)
