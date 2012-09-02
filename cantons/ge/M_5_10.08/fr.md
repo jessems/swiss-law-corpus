@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.08"
 title: "Règlement concernant la circulation des véhicules automobiles et des cyclomoteurs dans les forêts, sites protégés, secteurs mis à ban et les cultures"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/172575/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31155"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ b) dans les sites protégés;
 c) dans les secteurs mis à ban;
 d) dans les cultures.
 Art. 2 Autorité compétente
-Le département de l’intérieur et de la mobilité (9) (ci-après : département) est chargé de l’application du présent règlement.
+Le département de l’intérieur, de la mobilité et de l’environnement (8) (ci‑après : département) est chargé de l’application du présent règlement.
 Art. 3 Interdiction de circuler
 1 La circulation des véhicules automobiles et des cyclomoteurs est interdite en dehors de la voie publique dans les zones mentionnées à l’article 1.
 Travaux forestiers et agricoles
@@ -78,6 +78,7 @@ vigueur
 11.11.2008
 18.05.2010
 29.06.2011
+03.09.2012
 
 30.12.1989
 01.01.1994
@@ -86,6 +87,7 @@ vigueur
 11.11.2008
 18.05.2010
 07.07.2011
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (2)
@@ -95,3 +97,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (6)
 6. n.t. : rectification selon 7C/1, B 2 05 (2)
 7. a. : 1°cons.
+8. n.t. : rectification selon 7C/1, B 2 05 (2)
