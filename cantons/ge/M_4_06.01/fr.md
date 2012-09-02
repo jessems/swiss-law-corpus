@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/175634/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’intérieur et de la mobilité (7) (ci-après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994.
+1 Le département de l’intérieur, de la mobilité et de l’environnement (9) (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994.
 2 Il délègue au service de la faune et de la pêche (5) (ci-après : service) la charge de l’application des dispositions du présent règlement.
 Art. 2 Champ d’application
 1 Le présent règlement s’applique aux cours d’eau, retenues et étangs du canton, publics et privés.
@@ -403,9 +403,11 @@ R d’application de la loi sur la pêche
 
 18.05.2010
 01.12.2010
+03.09.2012
 
 18.05.2010
 01.12.2010
+03.09.2012
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -414,7 +416,7 @@ Modifications :
 2. n. : 17/4-5, 23/3;
 n.t. : 6/1-2, 6/5, 7/3, 8-9, 10/1, 13/2e, 13/4a 3°, 13/4d, 14/2-3, 14/7, 15/2a-b, 17/3, 18-19, 21a-c, 23/1a 2°-3°, 23/1a 6°, 23/1c, 23/1f, 27 (note), 38/1;
 a. : 23/1a 7°
-3. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/2b)
 6. n. : 18/d;
@@ -422,3 +424,4 @@ n.t. : 7/3, 13/1, 18/c, 19/1 phr. 2, 19/2 phr. 2;
 a. : 23/1e (d. : 23/1f >> 23/1e)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 8. n.t. : 7/1
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
