@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30.03"
 title: "Règlement concernant la commission consultative sur les violences domestiques"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/178998/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31757"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ d) de représentants d'institutions privées.
 4 Sur proposition des membres de la commission ou du bureau du délégué aux violences domestiques, des personnalités et des experts extérieurs peuvent être invités à participer aux
 travaux de la commission.
 Art. 3 Présidence et secrétariat
-1 La commission est présidée par le chef du département de la sécurité, de la police et de l’environnement (2) ou son représentant.
+1 La commission est présidée par le chef du département de la sécurité (3) ou son représentant.
 2 Le secrétariat de la commission est assuré par le bureau du délégué aux violences domestiques.
 Art. 4 Compétences
 La commission a notamment pour tâches :
@@ -83,10 +83,13 @@ Entrée en vigueur
 
 10.03.2010
 18.05.2010
+03.09.2012
 
 01.06.2010
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 1/1, 1/2; a. : 2/1e, 8, 9
 2. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (3/1)
