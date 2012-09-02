@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2012-07-28"
-source: "https://www.lexfind.ch/tolv/172429/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -36,8 +36,7 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département des constructions et des technologies de l’information (50) (ci‑après : département) est chargé
-de l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (60) (ci-après : département) est chargé de l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -102,8 +101,8 @@ Art. 6 (48) Modification du plan directeur cantonal
 cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
-
 pour approbation à l’office fédéral compétent.
+
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 Art. 7 (48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
@@ -203,6 +202,7 @@ c) les zones protégées.
 Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent.
+
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
@@ -294,7 +294,6 @@ Proposition du Grand Conseil
 canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
-
 Art. 16 Préconsultation
 Avant-projet de loi
 
@@ -396,8 +395,8 @@ par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'
 6 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
-
 suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
+
 7 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(37)
 8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
@@ -483,8 +482,8 @@ transformées conformément au droit matériel en vigueur à l’époque, mais q
 plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi fédérale et 41 à 43 de l'ordonnance fédérale et aux conditions fixées par ces dispositions.
 2 Les constructions visées à l’article 43 de l’ordonnance fédérale sont régies par les normes de la 4 e zone. Les autres constructions existantes sont régies par les normes de la 5 e
 zone.
-
 Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
+
 1 Le département (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement complet d’affectation de constructions ou installations
 dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
@@ -579,8 +578,8 @@ Voie de recours
 
 Titre IIIA(51) Compensation des plus-values et indemnisation
 Art. 30C(51) Principe
-
 Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
+
 Art. 30D(51) Fonds de compensation
 1 Un fonds de compensation recueille le produit des taxes perçues en vertu des articles 30E et suivants. Il finance, dans la mesure de ses disponibilités :
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en fonction de la capacité financière de la commune concernée;
@@ -624,8 +623,7 @@ taxe.
 Art. 30M(51) Hypothèque légale
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
-2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département des constructions et des technologies de l’information, accompagnée du
-bordereau de taxation.
+2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (60), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée d'office au paiement complet de la taxe.
 Art. 30N(51) Recouvrement
 1 Les bordereaux définitifs relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur
@@ -655,9 +653,9 @@ Art. 34(40) Recours contre les décisions du département
 département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
 2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours au Tribunal administratif de première instance (55), dans sa composition prévue par l’article 44 de
 la loi de procédure fiscale, du 4 octobre 2001.(51)
-
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
+
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
 2 Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation
 de la loi pour les plans visés à l’article 12.
@@ -676,7 +674,6 @@ Modification du 29 novembre 2002
 
 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal.
 Modifications du 1 er juillet 2010
-
 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51)
 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1 er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur
 terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force. (51)
@@ -870,6 +867,7 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 57. n.t. : 26/1
 58. n.t. : 12/4
 59. n.t. : rectification selon 7C/1, B 2 05 (35A)
+60. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
 
 03.04.2009
 
@@ -886,6 +884,7 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 16.03.2012
 11.05.2012
 15.05.2012
+03.09.2012
 
 24.11.2009
 18.05.2010
@@ -898,5 +897,6 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 12.05.2012
 28.07.2012
 15.05.2012
+03.09.2012
 
 Modifications et commentaire :
