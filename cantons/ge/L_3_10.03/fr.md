@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171972/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
@@ -148,7 +148,7 @@ Art. 25 Clôture
 Une clôture solide et efficace doit être maintenue pendant toute la période d’exploitation de la gravière, jusqu’à la remise en état. Un portail d’accès muni d’un écriteau mentionnant le
 nom et l’adresse de l’exploitant doit être mis en place et verrouillé en dehors des heures de travail.
 Art. 26 Explosifs
-L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité, de la police et de l’environnement (5).
+L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité (6).
 Art. 27 Eaux usées
 L’eau de lavage et l’eau ayant servi au nettoiement des roues des véhicules de l’exploitation ne doivent pas être refoulées dans la nappe et ne peuvent être rejetées dans les cours
 d’eau sans traitement préalable.
@@ -250,10 +250,11 @@ Art. 44 Responsabilité
 Les contrôles de l’administration ne libèrent pas les intéressés de leurs obligations et leur responsabilité.
 Art. 45 Tarifs
 1 Le service perçoit pour la constitution du dossier et l’élaboration du plan d’extraction, un émolument calculé comme suit :
-a) volume global d’exploitation inférieur ou égal à 300 000 m 3 1 500 F
+a) volume global d’exploitation inférieur ou égal à 300 000 m 3
 volume global d’exploitation supérieur à 300 000 m 3
 b) dossier fourni avec le projet de plan d’extraction :
 
+1 500 F
 2 500 F
 
 volume global d’exploitation inférieur ou égal à 300 000 m 3
@@ -295,12 +296,14 @@ Entrée en vigueur
 16.01.2008
 11.11.2008
 18.05.2010
+03.09.2012
 
 28.02.2006
 30.05.2006
 01.01.2008
 11.11.2008
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 26, 36, 37)
@@ -308,3 +311,4 @@ Modifications :
 3. n.t. : 1
 4. n.t. : rectification selon 7C/1, B 2 05 (39/8)
 5. n.t. : rectification selon 7C/1, B 2 05 (14/2, 24/2, 26, 36/2, 37)
+6. n.t. : rectification selon 7C/1, B 2 05 (26)
