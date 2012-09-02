@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2010-10-21"
-source: "https://www.lexfind.ch/tolv/171411/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ arrête :
 
 Titre I Compétences
 Art. 1 Champ d’application
-1 Le département de la sécurité, de la police et de l’environnement (6) (ci‑après : département) est chargé de l’application de la loi fédérale sur les substances explosibles, du 25 mars
-1977, sous réserve des compétences attribuées expressément au département des constructions et des technologies de l’information(4).
-2 En application de l’article 3 de la loi fédérale sur les substances explosibles, il faut entendre par commerce des matières explosives et des engins pyrotechniques, toutes les
-opérations relatives aux matières explosives et les engins pyrotechniques, en particulier le fait d’en fabriquer, entreposer, détenir, importer, fournir, acquérir, utiliser et détruire.
+1 Le département de la sécurité (8) (ci-après : département) est chargé de l’application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous réserve des
+compétences attribuées expressément au département de l’urbanisme(8).
+2 En application de l’article 3 de la loi fédérale sur les substances explosibles, du 25 mars 1977, il faut entendre par commerce des matières explosives et des engins pyrotechniques,
+toutes les opérations relatives aux matières explosives et les engins pyrotechniques, en particulier le fait d’en fabriquer, entreposer, détenir, importer, fournir, acquérir, utiliser et détruire.
 3 Sont réservées les compétences du département de la solidarité et de l’emploi (4), soit pour lui l’office cantonal de l’inspection et des relations du travail (4), en matière de protection
 des travailleurs dans les entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 
@@ -45,8 +45,8 @@ détention, l’utilisation, la saisie et la destruction des matières explosive
 a) délivrer, retirer ou révoquer les autorisations de vente et les permis d’acquisition, ainsi que pour retirer les permis d’emploi;
 b) prescrire toute mesure en matière de protection des tiers;
 c) séquestrer, le cas échéant, les matières explosives et les engins pyrotechniques, sous réserve des compétences des autorités pénales.
-4 L’emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département des constructions et des technologies de
-l’information(4) avant le début des travaux.
+4 L’emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département de l’urbanisme (8) avant le début des
+travaux.
 
 Chapitre II Matières explosives
 Art. 3 Poudre de guerre à l’état foisonné
@@ -98,8 +98,8 @@ les pièces d'artifice qui présentent un risque moyen lorsqu'elles sont utilis�
 espaces ouverts, et dont le niveau sonore n'est pas dangereux pour la santé humaine,
 4° Catégorie 4 :
 les pièces d'artifice qui présentent un risque élevé même lorsqu'elles sont utilisées conformément à leur destination, qui sont destinées à être utilisées uniquement par des
-
 personnes ayant des connaissances particulières (normalement désignées par l'expression « pièces d'artifice à usage professionnel ») et dont le niveau sonore n'est pas
+
 dangereux pour la santé humaine.
 Art. 8 (7) Permis d'acquisition pour engins pyrotechniques
 1 Un permis est requis pour l'acquisition d'engins pyrotechniques des catégories T2, P2 et 4.
@@ -243,6 +243,10 @@ Entrée en vigueur
 18.05.2010
 21.10.2010
 
+03.09.2012
+
+03.09.2012
+
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
 1. n.t. : 3°cons.
@@ -253,6 +257,7 @@ a. : titre III, 17-39, 40, 44
 5. n. : 9/3f, 9/5, 9/6, 9/7, 9/8, 16/e;
 n.t. : intitulé du règlement, 2° cons., 3/1, 7, 8, 9 (note), 9/1, 9/3d, 9/4, 10, 11, 12, 13, 14/1, 14/2 phr. 1, 14/2d, 16/b, 16/c
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 3/1, 5/1, 5/2)
-5. n. : 8A, 8B, 9/9;
+7. n. : 8A, 8B, 9/9;
 n.t. : 7, 8, 9/1, 9/3 phr. 1, 9/8, 10 (note), 10/1, 11, 12, 13, 14, 15;
 a. : 4°cons.
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/4)
