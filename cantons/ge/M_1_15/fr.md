@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175495/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31430"
 format: "pdf"
 ---
@@ -74,9 +74,9 @@ reconnaître son droit.
 
 Chapitre III Compétence et procédure
 Art. 11 Autorités compétentes
-Département de l’intérieur et de la mobilité (9)
+Département de l’intérieur, de la mobilité et de l’environnement (13)
 
-Le département de l’intérieur et de la mobilité (9) (ci-après : département) est l’autorité compétente pour : (3)
+Le département de l’intérieur, de la mobilité et de l’environnement (13) (ci‑après : département) est l’autorité compétente pour : (3)
 a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 b) autoriser l’affermage par parcelles, après avoir requis le préavis de la commission d’affermage agricole (art. 30 de la loi fédérale);
 c) former opposition contre le fermage d’un immeuble agricole (art. 43 de la loi fédérale); (8)
@@ -94,7 +94,7 @@ Art. 13 Composition de la commission
 a) 2 représentants des fermiers;
 b) 2 représentants des propriétaires non exploitants;
 c) 1 représentant d'AgriGenève. (4)
-3 La commission élit sont président et est assistée d’un juriste du département.
+3 La commission élit son président et est assistée d’un juriste du département.
 4 Elle est nommée par le Conseil d’Etat.(10)
 5 Le Conseil d’Etat édicte les prescriptions nécessaires concernant l’organisation de la commission.
 
@@ -160,11 +160,13 @@ Entrée en vigueur
 02.07.2010
 28.11.2010
 01.01.2011
+03.09.2012
 
 18.05.2010
 31.08.2010
 01.01.2011
 01.01.2011
+03.09.2012
 
 a. approuvée par le Conseil fédéral
 le 03.11.1988
@@ -185,3 +187,4 @@ a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b
 10. n.t. : 13/4
 11. n.t. : 16
 12. n.t. : rectification selon 7C/1, B 2 05 (14)
+13. n.t. : rectification selon 7C/1, B 2 05 (11)
