@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178599/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Art. 5 Information et protection des données
 3 Il veille au respect des règles de protection des données par l’ensemble des acteurs.
 Art. 6 Organisation
 1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information.
-2 Ce délégué est rattaché administrativement au département de la sécurité, de la police et de l’environnement (2).
+2 Ce délégué est rattaché administrativement au département de la sécurité (6).
 3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont
 des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4)
 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat.
@@ -72,8 +72,9 @@ Art. 9 (3) Procédure
 s’exprimer à ce sujet.
 2 La mesure d’éloignement est prononcée par un officier de police et notifiée séance tenante. Un formulaire d’opposition est remis à la personne éloignée au moment de la notification.
 L’opposition peut être formulée directement auprès de l’officier de police, qui la transmet sans délai à l’autorité compétente.
-3 Une liste de lieux d'hébergement est remise à la personne éloignée. 4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est
-éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les remettre à la police.
+3 Une liste de lieux d'hébergement est remise à la personne éloignée.
+4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les
+remettre à la police.
 5 Lorsqu’un mineur ou une personne sous tutelle est susceptible d’être touché par les effets de la mesure, la police en informe le service de protection des mineurs, respectivement
 l’autorité tutélaire.
 6 La police informe par écrit la personne éloignée et les personnes directement concernées de leurs droits.
@@ -88,8 +89,8 @@ Art. 11(3) Opposition et prolongation
 première instance(5). L’opposition n’a pas d’effet suspensif.
 2 Toute personne directement touchée par la mesure d’éloignement a le droit d’en solliciter la prolongation auprès du Tribunal administratif de première instance (5), au plus tard 4 jours
 avant l’expiration de la mesure. La prolongation est prononcée pour 30 jours au plus. Depuis le prononcé initial de la mesure, sa durée totale ne peut excéder 90 jours.
-3 Le Tribunal administratif de première instance (5) dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, il statue avant
 
+3 Le Tribunal administratif de première instance (5) dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, il statue avant
 l’expiration de la mesure. Son pouvoir d’examen s’étend à l’opportunité. S’il n’a pas statué à l’échéance du délai, la mesure cesse de déployer ses effets.
 Art. 12(3) Sanctions pénales
 Les mesures prises en application de la présente section sont assorties de la menace des peines prévues à l’article 292 du code pénal suisse, du 21 décembre 1937.
@@ -124,9 +125,11 @@ Entrée en vigueur
 
 02.07.2010
 01.01.2011
+03.09.2012
 
 31.08.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 8/9, 8/11
@@ -135,3 +138,4 @@ Modifications :
 n.t. : 8, 9, 10
 4. n.t. : 6/3
 5. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2, 11/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (6/2)
