@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.04"
 title: "Règlement instituant une commission consultative de la politique d'asile"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179731/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31855"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ législation fédérale, examine les projets de modification de la législation 
 Art. 3 Composition et nomination
 1 La commission se compose de la manière suivante :
 a) 1 représentant du département de la solidarité et de l'emploi;
-b) 1 représentant du département de la sécurité, de la police et de l'environnement;
+b) 1 représentant du département de la sécurité (1);
 c) 1 représentant du département de l'instruction publique, de la culture et du sport;
-d) 1 représentant du département des constructions et des technologies de l'information;
+d) 1 représentant du département de l’urbanisme (1);
 e) 1 représentant de l'Hospice général;
 f) 1 représentant du département de médecine communautaire et de premier recours des Hôpitaux universitaires de Genève;
 g) 2 représentants des communes dont 1 de la Ville de Genève;
@@ -69,10 +69,17 @@ J 4 04.04
 
 R instituant une commission consultative de la politique d'asile
 
-Modification : néant
-
 Date d'adoption
-19.05.2010
 
 Entrée en vigueur
+
+19.05.2010
+
 01.06.2010
+
+03.09.2012
+
+03.09.2012
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/1b, 3/1d)
