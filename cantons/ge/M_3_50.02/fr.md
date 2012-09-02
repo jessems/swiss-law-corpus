@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2011-06-23"
-source: "https://www.lexfind.ch/tolv/176058/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -35,8 +35,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-Le département des affaires régionales, de l'économie et de la santé et le département de l'intérieur et de la mobilité sont compétents pour l'application de la loi fédérale, de
-l'ordonnance fédérale et des autres ordonnances du Département fédéral de l'économie et de l'Office vétérinaire fédéral relatives à la protection des animaux, et du présent règlement.
+Le département des affaires régionales, de l'économie et de la santé et le département de l'intérieur, de la mobilité et de l’environnement (1) sont compétents pour l'application de la loi
+fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l'économie et de l'Office vétérinaire fédéral relatives à la protection des animaux, et du présent
+règlement.
 Art. 2 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
 a) la direction générale de la santé;
@@ -108,8 +109,8 @@ vétérinaire fédéral. Ils doivent également suivre 4 jours de formation cont
 Compétences
 
 4 La commission cantonale pour les expériences sur les animaux est compétente pour :
-a) donner un préavis à la direction générale de la santé sur les demandes pour expériences sur les animaux leur causant des contraintes;
 
+a) donner un préavis à la direction générale de la santé sur les demandes pour expériences sur les animaux leur causant des contraintes;
 b) effectuer des contrôles dans les établissements détenant des animaux d'expérience;
 c) effectuer des contrôles dans le cadre des expériences autorisées.
 5 Lorsque sa décision va à l'encontre du préavis de la commission cantonale pour les expériences sur les animaux, la direction générale de la santé doit l'en informer en lui faisant part
@@ -194,10 +195,17 @@ M 3 50.02
 
 R d’application de la loi fédérale sur la protection des animaux
 
-Modification : néant
-
 Date d'adoption
-15.06.2011
 
 Entrée en vigueur
+
+15.06.2011
+
 23.06.2011
+
+03.09.2012
+
+03.09.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
