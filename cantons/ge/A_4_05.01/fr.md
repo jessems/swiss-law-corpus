@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2011-12-15"
-source: "https://www.lexfind.ch/tolv/172803/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ vu la loi sur la nationalité genevoise, du 13 mars 1992,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 (9) Département de la sécurité, de la police et de l’environnement (13)
-1 Le département de la sécurité, de la police et de l’environnement (13) (ci‑après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ciaprès : la loi), sous réserve des attributions conférées à la chancellerie d'Etat.
+Art. 1 (9) Département de la sécurité (17)
+1 Le département de la sécurité (17) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi), sous réserve des
+attributions conférées à la chancellerie d'Etat.
 2 Le département délègue cette tâche au service cantonal des naturalisations (ci-après : service) sous réserve des attributions conférées à la direction cantonale de l'état civil.
 Art. 2 (9) Autres autorités
 1 Le service des passeports et de la nationalité est l'autorité compétente pour :
@@ -118,9 +119,9 @@ b) se conformer aux directives administratives du département.
 2 Le département peut surseoir en tout temps à l’envoi de dossiers si des circonstances particulières l’exigent.
 3 Une convention signée entre le chef du département et le Conseil administratif ou le maire fixe la délégation de compétence.
 4 Cette convention a une durée d’une année. Elle est renouvelable tacitement et peut être dénoncée par les parties moyennant un préavis de 6 mois avant son échéance.
-Art. 17(5) Préavis du conseil administratif ou du maire
-Le conseil administratif ou le maire retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
-Art. 18(5) Préavis du conseil municipal
+Art. 17(5) Préavis du Conseil administratif ou du maire
+Le Conseil administratif ou le maire retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
+Art. 18(5) Préavis du Conseil municipal
 Le Conseil municipal retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
 [Art. 19, 20] (6)
 Art. 21 Examen par le Conseil d’Etat
@@ -261,6 +262,10 @@ Entrée en vigueur
 01.01.2011
 15.12.2011
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : 33/c
 2. n.t. : dénomination du département (1/1,
@@ -283,3 +288,4 @@ a. : 7, 8, 9
 16. n. : 13/6, 13/7;
 n.t. : 11/1, 13/1, 13/2;
 a. : 11/4
+17. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
