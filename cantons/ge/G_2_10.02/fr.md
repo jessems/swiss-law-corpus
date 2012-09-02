@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176114/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -28,8 +28,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Autorité compétente
-Le département de l’intérieur et de la mobilité (9) (ci-après : département) est chargé de l’application des dispositions fédérales sur la protection des biens culturels en cas de conflit
-armé.
+Le département de la sécurité (11) (ci-après : département) est chargé de l’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé.
 Art. 2 Organes
 Le département dispose :
 a) d’une commission pour la protection des biens culturels en cas de conflit armé (ci-après : la commission);
@@ -95,8 +94,8 @@ c) préparation de l’évacuation des biens meubles désignés.
 2 Les personnes chargées du contrôle des mesures prescrites sont autorisées à pénétrer dans les bâtiments. Elles doivent justifier de leur qualité.
 
 Chapitre III(8) Exécution d’office
-
 Art. 10(8) Carence
+
 En cas de carence des intéressés, le département est compétent pour ordonner d’office et à leurs frais l’exécution des mesures prescrites.
 
 RSG
@@ -138,9 +137,11 @@ Entrée en vigueur
 
 18.05.2010
 31.08.2010
+03.09.2012
 
 18.05.2010
 31.08.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 12/1
@@ -158,3 +159,4 @@ a. : 7/c 1° phr. 2-3
 a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
 10. n.t. : rectification selon 7C/1, B 2 05 (6)
+11. n.t. : rectification selon 7C/1, B 2 05 (1)
