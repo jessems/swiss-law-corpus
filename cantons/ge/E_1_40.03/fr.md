@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 40.03"
 title: "Règlement concernant les objets trouvés"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170151/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30915"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 95, alinéas 2, lettre b, et 4, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (13),
 arrête :
 Art. 1 Autorité compétente
-Le département de la sécurité, de la police et de l’environnement (12) (ci‑après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
+Le département de la sécurité (14) (ci-après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
 Art. 2 Publicité et recherches
 1 Celui qui trouve une chose perdue est tenu soit d’informer le propriétaire s’il le connaît, soit de la déposer auprès de la police ou du service cantonal des objets trouvés, lorsque sa
 valeur excède manifestement 10 F.(3)
@@ -150,6 +150,7 @@ Entrée en vigueur
 13.12.2006
 18.05.2010
 01.01.2011
+03.09.2012
 
 04.10.1990
 05.01.1990
@@ -164,6 +165,7 @@ Entrée en vigueur
 01.01.2007
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n. : 6A
@@ -179,3 +181,4 @@ Modifications :
 11. n.t. : 4/2, 4/4, 4/5, 4/6, 4/7, 4/9, 5, 6A
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
 13. n.t. : rectification selon 7C/1, B 2 05 (cons.)
+14. n.t. : rectification selon 7C/1, B 2 05 (1)
