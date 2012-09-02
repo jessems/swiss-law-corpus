@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 15.06"
 title: "Règlement sur la lutte contre le feu bactérien"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176254/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31497"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Le présent règlement a pour but de fournir au canton les bases nécessaires à
 maladie particulièrement dangereuse et contagieuse qui noircit et déforme jusqu'à la mort les arbres fruitiers à pépins et les arbres et arbustes indigènes et ornementaux à pépins de la
 famille des rosacées.
 Art. 2 Autorité compétente
-1 Le département de l’intérieur et de la mobilité (3), soit pour lui la direction générale de l'agriculture (2) (ci-après : la direction générale (2)), est l'autorité compétente pour l'application du
-présent règlement.
+1 Le département de l'intérieur, de la mobilité et de l’environnement (4), soit pour lui la direction générale de l'agriculture (2) (ci-après : la direction générale (2)), est l'autorité compétente
+pour l'application du présent règlement.
 2 Il travaille selon les directives de l’Office fédéral de l’agriculture et des stations fédérales de recherches agronomiques.
 Art. 3 Champ d'application
 1 Les dispositions du présent règlement s'appliquent aux plantes hôtes du feu bactérien.
@@ -135,17 +135,29 @@ e) Cotonéaster
 
 Cotoneaster
 
-f) Néflier
+f)
 
 Mespilus
 
-g) Néflier du Japon Eriobotyra
+Néflier
+
+g) Néflier du Japon
+
+Eriobotyra
+
 h) Pommier
 
 Malus
 
-i) Pommier, poirier Pyrus
-j) Sorbier
+i)
+
+Pommier, poirier
+
+Pyrus
+
+j)
+
+Sorbier
 
 Sorbus (à l’exception de S. intermedia)
 
@@ -159,8 +171,15 @@ Français
 
 Latin
 
-a) Cotonéaster Cotoneaster ssp
-b) Stranvésia
+a)
+
+Cotonéaster
+
+Cotoneaster ssp
+
+b)
+
+Stranvésia
 
 Photinia davidiana et Photinia nussia (Stranvaesia)
 
@@ -180,16 +199,19 @@ Date d'adoption
 
 Entrée en vigueur
 
-1. n.t. : rectification selon 7C/1, B 2 05 (2)
+1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4, 5/1, 6/1, 7/1, 7/3a, 9 (note), 9, 10/1, 12/1, 12/4)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 28.02.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 28.02.2006
 11.11.2008
 18.05.2010
+03.09.2012
 
 Modifications :
