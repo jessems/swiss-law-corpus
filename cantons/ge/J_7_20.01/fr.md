@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/177561/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 16 mars 2010
 (Entrée en vigueur : 1 er avril 2010)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 39 de la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009 (ci-après : la loi),
 arrête :
 
@@ -88,8 +88,8 @@ loyer et donc du prix de pension.
 Art. 9 Standards de construction
 1 La conception fonctionnelle du bâtiment tient compte de la situation des personnes âgées dépendantes.
 2 Les standards de construction au sens de l'article 30, alinéa 1, lettre b, de la loi sont définis dans la directive relative au programme des locaux des établissements médico-sociaux,
-établie en collaboration avec le département des constructions et des technologies de l'information. Les standards de construction portent notamment sur l'organisation spatiale de
-l'établissement, les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.
+établie en collaboration avec le département de l’urbanisme(1). Les standards de construction portent notamment sur l'organisation spatiale de l'établissement, les chambres des
+résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.
 Art. 10 Autorisation d'exploitation
 1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de l'action sociale.
 2 La demande est accompagnée des informations ou des documents suivants :
@@ -306,10 +306,17 @@ J 7 20.01
 
 R d'application de la loi sur la gestion des établissements pour personnes âgées
 
-Modification : néant
-
 Date d'adoption
-16.03.2010
 
 Entrée en vigueur
+
+16.03.2010
+
 01.04.2010
+
+03.09.2012
+
+03.09.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
