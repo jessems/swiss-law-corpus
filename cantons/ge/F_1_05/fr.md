@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/171184/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité supérieure
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (58) (ci‑après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité (62) (ci-après : département).
 Art. 2 Attributions du secrétaire général du département
 Le secrétaire général du département, placé sous les ordres directs du conseiller d’Etat, est chargé :
 a) de toutes les affaires relatives à l’administration, l’organisation, l’économat et la comptabilité du département, ainsi que des services qui relèvent de ce dernier;
@@ -164,7 +164,7 @@ Section 3(54) Droit à une décision relativement à des interventions de la pol
 Art. 22D(54) Droit à une décision
 1 Toute intervention de la police, sauf si elle est soumise au code de procédure pénale suisse, du 5 octobre 2007, peut faire l’objet d’une demande de décision écrite.
 2 L'article 4A de la loi sur la procédure administrative, du 12 septembre 1985, est applicable.
-3 La demande est formée auprès du département de la sécurité, de la police et de l’environnement. Celui-ci peut allouer une indemnité équitable au plaignant à titre de réparation.
+3 La demande est formée auprès du département (62). Celui-ci peut allouer une indemnité équitable au plaignant à titre de réparation.
 
 Chapitre V(28) Rétention policière
 Art. 23(28) Registre des violons
@@ -698,14 +698,17 @@ n.t. : 28
 59. n.t. : rectification selon 7C/1, B 2 05 (33/1)
 60. n.t. : rectification selon 7C/1, B 2 05 (22B/3e, 27/4, 40A (note), 40A/1, 40A/2, 40A/3)
 61. n.t. : 28/1
+62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3)
 
 18.05.2010
 31.08.2010
 01.01.2011
 15.04.2011
+03.09.2012
 
 01.01.2011
 18.05.2010
 31.08.2010
 01.01.2011
 01.07.2011
+03.09.2012
