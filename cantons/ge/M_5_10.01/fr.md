@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175172/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l’intérieur et de la mobilité (9) (ci-après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999 (ci-après : la loi).
+1 Le département de l’intérieur, de la mobilité et de l’environnement (10) (ci‑après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999 (ciaprès : la loi).
 2 Il agit par l’intermédiaire de l’inspecteur cantonal des forêts (ci-après : l’inspecteur), rattaché à la direction générale de la nature et du paysage (7) (ci‑après : la direction générale (7)).
 3 Le département est assisté dans sa tâche par la commission consultative de la diversité biologique, instituée par la loi instituant une commission consultative de la diversité
 biologique, du 20 mai 1999 (ci-après : la commission).
@@ -90,20 +90,20 @@ e) l’emplacement, la surface et la nature des compensations prévues;
 f) les délais pour l’exécution du défrichement et des compensations;
 g) les autres éventuelles compensations en nature ou en argent.
 Art. 15 Validité des autorisations de défrichement
-1 Les autorisations de défrichement sont caduques si les travaux ne sont pas entrepris dans les deux ans qui suivent leur publication dans la Feuille d’avis officielle. En cas de recours,
-le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale.
+1 Les autorisations de défrichement sont caduques si les travaux ne sont pas entrepris dans les 2 ans qui suivent leur publication dans la Feuille d’avis officielle. En cas de recours, le
 
-2 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa 1, le département peut prolonger d’une année la validité des autorisations de
+délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale.
+2 Lorsque la demande en est présentée 1 mois au moins avant l’échéance du délai fixé à l’alinéa 1, le département peut prolonger d’une année la validité des autorisations de
 défrichement.
-3 Sous réserve de circonstances exceptionnelles, les autorisations ne peuvent être prolongées que deux fois. La décision refusant une deuxième prolongation n’est pas susceptible de
+3 Sous réserve de circonstances exceptionnelles, les autorisations ne peuvent être prolongées que 2 fois. La décision refusant une deuxième prolongation n’est pas susceptible de
 recours.
 4 La décision accordant une prolongation est publiée dans la Feuille d’avis officielle; elle n’est pas susceptible de recours.
 5 L’article 4, alinéa 6, de la loi sur les constructions et les installations diverses, du 14 avril 1988, est réservé.
 
 Section 3 Constructions
 Art. 16 Constructions
-Les constructions visées aux articles 11, 13, 14 et 15 de la loi relèvent de la compétence du département des constructions et des technologies de l’information, (3) et sont soumises à
-la procédure prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Les constructions visées aux articles 11, 13, 14 et 15 de la loi relèvent de la compétence du département de l’urbanisme (10) et sont soumises à la procédure prévue par la loi sur les
+constructions et les installations diverses, du 14 avril 1988.
 
 Chapitre III Protection des forêts
 Art. 17 Clairières
@@ -122,7 +122,7 @@ Art. 21 Restrictions
 5 Ces mesures font l’objet d’une information au public.
 Art. 22 Manifestation
 1 Par manifestation, il faut entendre tout rassemblement de caractère organisé.
-2 L’autorisation doit être en principe requise deux mois au moins avant l’échéance, sauf dans les cas d’urgence. Elle indique :
+2 L’autorisation doit être en principe requise 2 mois au moins avant l’échéance, sauf dans les cas d’urgence. Elle indique :
 a) le type et l’ampleur de la manifestation;
 b) le secteur concerné et les éventuels itinéraires retenus;
 c) le responsable de l’organisation.
@@ -146,7 +146,7 @@ Art. 25 Feux
 4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
 (µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air, qu'une situation
 météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur le territoire d'au moins un
-autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département chargé de l’environnement(9).(8)
+autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département(10).(8)
 Art. 26 Substances dangereuses
 La formation et les examens en vue de l’utilisation de substances dangereuses sont organisés de manière intercantonale dans les centres de formation forestière.
 
@@ -173,8 +173,8 @@ dans la Feuille d’avis officielle.
 7 Les révisions du plan directeur sont soumises à la même procédure.
 Art. 29 Plans sectoriels forestiers
 1 Les forêts dont la gestion s’écarte de manière importante des principes généraux en la matière, en fonction de critères contraignants (notamment sécurité routière, ferroviaire ou
-aéroportuaire), ou d’exigences importantes du point de vue de la protection de la nature et du paysage (notamment régénération des cordons boisés liés aux cours d’eau), font l’objet
 
+aéroportuaire), ou d’exigences importantes du point de vue de la protection de la nature et du paysage (notamment régénération des cordons boisés liés aux cours d’eau), font l’objet
 de plans sectoriels forestiers.
 2 La prise en compte des particularités de gestion de ces objets, les étapes de réalisation et leur périodicité, sont consignés dans ces plans.
 3 Les mesures prescrites doivent avoir reçu l’accord écrit des propriétaires.
@@ -255,8 +255,8 @@ a) les propriétaires de forêt;
 b) les associations de propriétaires de forêt;
 c) les entreprises forestières professionnelles.
 Art. 44 Affectation et montant des crédits
-1 Les crédits sont octroyés, jusqu’à 80% des frais :
 
+1 Les crédits sont octroyés, jusqu’à 80% des frais :
 a) comme crédits de construction;
 b) pour financer le solde des frais de mesures susceptibles d’être subventionnées, notamment la régénération de la chênaie et la réparation des dommages dus aux
 catastrophes naturelles;
@@ -292,12 +292,12 @@ R d'application de la loi sur les forêts
 31.08.2000
 
 14.02.2001
-06.12.200447
-28.02.200651
-30.05.200652
-13.12.200655
-05.12.200759
-11.11.200863
+06.12.2004
+28.02.2006
+30.05.2006
+13.12.2006
+05.12.2007
+11.11.2008
 
 01.07.2001
 14.12.2004
@@ -307,16 +307,18 @@ R d'application de la loi sur les forêts
 13.12.2007
 11.11.2008
 
-03.06.200966
-18.05.201069
+03.06.2009
+18.05.2010
+03.09.2012
 
 11.06.2009
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 40/2
 2. n.t. : 21/2
-3. n.t. : rectification selon 7C/1, B 2 05 (1, 16)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n. : 25/4
 6. n. : 41A
@@ -324,3 +326,4 @@ Modifications :
 46/2)
 8. n.t. : 25/4
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 25/4)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16, 25/4)
