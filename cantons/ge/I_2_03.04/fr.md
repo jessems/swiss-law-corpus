@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170714/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -27,8 +27,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorisation de construire
-1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département des constructions et des technologies de
-l'information(10) doit être demandée.
+1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département de l’urbanisme (14) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2 (12) Autorisation d'exploitation et obligation d'annonce
 1 L'installation et l'exploitation de tout appareil automatique placé dans un établissement public ou dans un lieu accessible au public sont assujettis à l'obtention préalable d'une patente
@@ -139,8 +138,10 @@ Entrée en vigueur
 01.12.2007
 
 18.05.2010
+03.09.2012
 
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 2°cons.
@@ -157,3 +158,4 @@ Modifications :
 12. n. : chap. V, 16;
 n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
 13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
