@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176208/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 30 septembre 1985
 (Entrée en vigueur : 15 octobre 1985)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 1 et 33 de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984 (ci-après : la loi),
 arrête :
 
@@ -70,8 +70,8 @@ Art. 6 Ordres de service
 1 Les ordres de service sont transmis au directeur de l'office pénitentiaire. (4)
 2 La direction l’informe régulièrement des modifications importantes apportées à la marche du service.
 Art. 7 (4) Rapport d’entrées et de sorties
-Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité, de la police et de l’environnement (9) (ci‑après : département), au
-directeur de l'office pénitentiaire, au chef de la police et au Ministère public(12).
+Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité (13) (ci-après : département), au directeur de l'office pénitentiaire, au
+chef de la police et au Ministère public(12).
 
 Chapitre II Dispositions applicables à l’ensemble du personnel
 Art. 8 Comportement à l’égard des détenus
@@ -194,8 +194,7 @@ Statut du personnel
 c) de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (11), du 4 décembre 1997, et de son
 règlement d'application, du 24 février 1999, à titre subsidiaire et sous réserve des nécessités du service.(8)
 Art. 29A(5) Délégation de compétences
-1 Le chef du département de la sécurité, de la police et de l’environnement (9) est habilité à exercer les compétences énoncées aux articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15,
-alinéa 3, et 15A, alinéa 2, de la loi.
+1 Le chef du département (13) est habilité à exercer les compétences énoncées aux articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15, alinéa 3, et 15A, alinéa 2, de la loi.
 2 La délégation de compétences de l'alinéa 1 ne s'étend pas à la fonction de directeur de la prison.
 
 Chapitre IV Dispositions finales et transitoires
@@ -243,11 +242,13 @@ Entrée en vigueur
 26.05.2010
 31.08.2010
 01.01.2011
+03.09.2012
 
 18.05.2010
 03.06.2010
 31.08.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -264,3 +265,4 @@ a. : 29/c (d. : 29/d >> 29/c)
 10. n.t. : 9A (note), 9A/1, 9A/5, 9A/6
 11. n.t. : rectification selon 7C/1, B 2 05 (5/1, 29/c)
 12. n.t. : rectification selon 7C/1, B 2 05 (7)
+13. n.t. : rectification selon 7C/1, B 2 05 (7, 29A/1)
