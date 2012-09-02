@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.09"
 title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173729/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
 format: "pdf"
 ---
@@ -23,18 +23,26 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 10 de la loi sur l’état civil, du 19 décembre 1953,
 arrête :
 Art. 1 Disposition générale
-Le département de la sécurité, de la police et de l’environnement (4) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de
-l’administration cantonale, du 15 septembre 1975, et au tarif prévu à l’article 2.
+Le département de la sécurité (5) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15 septembre
+1975, et au tarif prévu à l’article 2.
 Art. 2 (3) Changement de nom
 Changement de nom en application de l'article 30, alinéa 1, du code civil :
-300 F
 a) changement de prénom
-350 F
+
+300 F
+
 b) changement de nom d'un enfant
-250 F
+
+350 F
+
 c) option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987
-600 F
+
+250 F
+
 d) autres cas
+
+600 F
+
 Art. 3 Indigence
 Sur requête, les émoluments prévus à l’article 2 peuvent être remis, partiellement ou totalement, à une personne privée de ressources suffisantes.
 Art. 4 Perception
@@ -65,14 +73,17 @@ Entrée en vigueur
 28.02.2006
 13.12.2006
 18.05.2010
+03.09.2012
 
 27.09.2001
 28.02.2006
 01.01.2007
 18.05.2010
+03.09.2012
 
 Modifications :
 1. a. : 2/2
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 2
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
