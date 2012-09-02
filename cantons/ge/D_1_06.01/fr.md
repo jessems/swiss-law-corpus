@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/169507/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/169508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -49,10 +49,10 @@ f) protection de la vie et des droits humains (promotion de la paix, bonne gouve
 g) coopération au développement économique et commercial (partenariat public-privé (PPP) selon les critères définis dans le cadre de l'Agenda 21 cantonal). (1)
 2 Elle prend en général la forme d’un soutien financier, conformément aux dispositions du chapitre II.
 Art. 4 (1) Autorité compétente
-1 Le département de la sécurité, de la police et de l’environnement (3) (ci‑après : département) est chargé de l'exécution de la loi et du présent règlement.
+1 Le département de la sécurité (5) (ci-après : département) est chargé de l'exécution de la loi et du présent règlement.
 2 Il peut déléguer certaines tâches au service de la solidarité internationale.
-3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions respectivement avec celles de la chancellerie d'Etat et du département des
-constructions et des technologies de l'information.
+3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions respectivement avec celles de la chancellerie d'Etat et du département de
+l’urbanisme(5).
 
 Chapitre II Subventions
 Art. 5 Principes
@@ -123,8 +123,8 @@ Composition
 a) 1 représentant du département, en qualité de président;
 b) 1 représentant du département des affaires régionales, de l'économie et de la santé (3);
 c) 1 représentant du département de l'instruction publique, de la culture et du sport (3);
-d) 1 représentant du département de l’intérieur et de la mobilité (3);
-e) 1 représentant du département des constructions et des technologies de l'information;
+d) 1 représentant du département de l’intérieur, de la mobilité et de l’environnement (5);
+e) 1 représentant du département de l’urbanisme (5);
 f) (4)
 g) 1 représentant de la chancellerie d'Etat; (2)
 h) 4 experts reconnus pour leur compétence technique en matière de coopération au développement. (2)
@@ -180,10 +180,11 @@ Art. 21 Dispositions transitoires
 1 Pour les années 2003, 2004 et 2005, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année par un extrait de procès-verbal le montant total, en pourcentage du budget de
 fonctionnement courant de l'Etat, hors imputations internes, consacré à la solidarité internationale.
 2 En dérogation à l'article 11, alinéa 3, le premier mandat des membres de la commission consultative prend fin le 28 février 2006.
+
 Modification du 29 novembre 2006
 
-3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le montant total, en pourcentage du budget de fonctionnement courant
-de l'Etat (hors imputations internes, subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale.(1)
+3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le montant total, en pourcentage du budget de fonctionnement courant de
+l'Etat (hors imputations internes, subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale. (1)
 
 RSG
 
@@ -211,9 +212,11 @@ Entrée en vigueur
 
 18.05.2010
 29.06.2011
+03.09.2012
 
 18.05.2010
 07.07.2011
+03.09.2012
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -222,3 +225,4 @@ n.t. : 2/1, 3/1 phr. 1, 4, 5/4, 8/2, 8/4, 10/3, 11/2
 n.t. : 11/3
 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 11/2b, 11/2c, 11/2d)
 4. a. : 11/2f
+5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/3, 11/2d, 11/2e)
