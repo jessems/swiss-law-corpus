@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2011-11-15"
-source: "https://www.lexfind.ch/tolv/177020/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ c) l’aliénation d’appartements loués, en application de l’article 39.
 4 Il n’y a pas de changement d’affectation lorsque des locaux à usage commercial, administratif, artisanal ou industriel ont été temporairement affectés à l’habitation et qu’ils retrouvent
 leur destination commerciale, administrative, artisanale ou industrielle antérieure, pour autant qu’ils n’aient jamais été précédemment affectés au logement.(2)
 Art. 4 Compétence
-Le département des constructions et des technologies de l’information (9) (ci‑après : département) est l’autorité compétente pour l’application de la présente loi.
+Le département de l’urbanisme (17) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
 
 Chapitre II Démolitions
 Art. 5 Principe
@@ -451,7 +451,7 @@ chambre administrative de la Cour de justice(15). Dans le cas d'application des 
 du recourant.
 Composition du Tribunal administratif de première instance
 
-3 Pour les causes relevant de l’application de la présente loi, le Tribunal administratif de première instancesiège dans la composition d’un juge, qui le préside, et des juges assesseurs
+3 Pour les causes relevant de l’application de la présente loi, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et des juges assesseurs
 suivants :
 a) 1 architecte représentant les milieux professionnels de sa branche;
 b) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
@@ -530,10 +530,12 @@ faveur des locataires et de l’emploi)
 26.09.2010
 01.01.2011
 15.11.2011
+03.09.2012
 
 01.01.2011
 01.01.2011
 15.11.2011
+03.09.2012
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -556,3 +558,4 @@ a. : 9/5b, 9/5c
 14. n. : 45/4; n.t. : 45/3; a. : 46
 15. n.t. : rectification selon 7C/1, B 2 05 (45 (note), 45/1, 45/2, 45/5)
 16. n.t. : rectification selon 7C/1, B 2 05 (38)
+17. n.t. : rectification selon 7C/1, B 2 05 (4)
