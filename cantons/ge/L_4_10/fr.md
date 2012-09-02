@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178286/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -37,20 +37,19 @@ Art. 3 Rapport de surface
 alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n’est donc pas applicable.
 2 L’octroi d’une autorisation de construire portant sur un bâtiment nouveau projeté à l’intérieur du périmètre à protéger peut être subordonné à l’accord du propriétaire que la partie de sa
 parcelle bordant le lac fasse l’objet d’aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d’enrochements ou de murs dont le maintien dans leur
-état actuel ne se justifie pas et dont la suppression ou la modification n’entraîne pas un coût disproportionné. Le département des constructions et des technologies de l’information(4)
-(ci-après : département) peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une autorisation portant sur une
-construction de peu d’importance.
+état actuel ne se justifie pas et dont la suppression ou la modification n’entraîne pas un coût disproportionné. Le département de l’urbanisme(8) (ci-après : département) peut, toutefois,
+renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une autorisation portant sur une construction de peu d’importance.
 Art. 4 Plans de site
 Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus particulièrement à l’intérieur des secteurs figurant à cet effet sur les plans visés à l’article 2, des plans de site au
-sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites.
+sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 5 Alignements
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
 Art. 6 Constructions lacustres
 1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac.
 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport avec l’utilisation du lac ou des ouvrages de protection contre l’érosion.
-3 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département de l’intérieur et de la
-mobilité(7), assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux
-propices au frai.(2)
+3 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département de l’intérieur, de la mobilité
+et de l’environnement(8), assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle
+des lieux propices au frai.(2)
 Art. 7 Normes de construction
 1 Les constructions situées en 5 e zone ne peuvent en principe comporter que deux niveaux avec toiture plate ou un niveau avec toiture habitable. Le nombre de niveaux est déterminé
 sur la façade côté lac.
@@ -109,6 +108,7 @@ Entrée en vigueur
 11.11.2008
 19.03.2010
 18.05.2010
+03.09.2012
 
 25.06.1994
 01.01.2000
@@ -117,6 +117,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (2/1, 3/2, 6/3)
@@ -126,3 +127,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (11, 13)
 6. n.t. : 2/1
 7. n.t. : rectification selon 7C/1, B 2 05 (6/3)
+8. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/3)
