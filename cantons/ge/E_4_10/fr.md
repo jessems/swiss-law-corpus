@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/170218/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -117,8 +117,8 @@ c) de 3 psychiatres, nommés par le Conseil d’Etat.
 4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office pénitentiaire et d’un psychiatre.
 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant.
 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
-Art. 5 Département de la sécurité, de la police et de l’environnement
-1 Le département de la sécurité, de la police et de l’environnement est l’autorité d’exécution compétente pour :
+Art. 5 Département de la sécurité(2)
+1 Le département de la sécurité (2) est l’autorité d’exécution compétente pour :
 a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement
 immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
 b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
@@ -126,7 +126,7 @@ c) exprimer son point de vue en cas d’échec de la mise à l’épreuve consé
 al. 1, CP);
 d) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer d’une manière
 catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al. 1, et 90, al. 4bis, CP).
-2 Le département de la sécurité, de la police et de l’environnement est compétent pour :
+2 Le département de la sécurité (2) est compétent pour :
 a) ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
 b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d’exécution et en arrêter les charges (art. 39, al. 1, et 375, al. 2, CP);
 c) prononcer l’avertissement à l’endroit du condamné qui n’exécute pas le travail d’intérêt général (art. 36, al. 5, 39, al. 1, et 107, al. 3, CP);
@@ -140,12 +140,10 @@ h) surveiller les associations privées chargées de l’assistance de probation
 i) exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP);
 j) surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);
 k) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP).
-3 Le département de la sécurité, de la police et de l’environnement assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de
-liberté ou une mesure.
+3 Le département de la sécurité (2) assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure.
 4 D’office et par écrit, il transmet au Ministère public toutes les informations et pièces qui sont nécessaires à ce dernier pour requérir une décision du Tribunal d’application des peines et
 des mesures.
-5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité, de la police et de l’environnement à ses offices ou services, à l’exception de
-celles prévues à l’alinéa 1, lettre d.
+5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité (2) à ses offices ou services, à l’exception de celles prévues à l’alinéa 1, lettre d.
 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
 Art. 6 Conseil d’Etat
 1 Le Conseil d’Etat est compétent pour :
@@ -196,8 +194,8 @@ Art. 12 Jonction de procédures
 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus
 grave.
 Art. 13 Langue de la procédure
-
 La langue de la procédure est le français (art. 67, al. 1, CPP).
+
 Art. 14 Chronique judiciaire
 La loi sur l’organisation judiciaire, du 26 septembre 2010, et ses dispositions d’exécution régissent l’accréditation des chroniqueurs judiciaires et définissent leurs droits et leurs devoirs
 (art. 72 CPP).
@@ -326,19 +324,19 @@ a) édicter l’ordre d’exécution de peine (art. 439, al. 2, CPP);
 b) demander l’extradition du condamné (art. 439, al. 4, CPP);
 c) ordonner la détention pour des motifs de sûreté et déférer le cas au tribunal compétent (art. 440, al. 1 et 2, CPP);
 d) examiner si la peine est prescrite (art. 441, al. 2, CPP).
-Art. 40 Département de la sécurité, de la police et de l’environnement
-1 Le département de la sécurité, de la police et de l’environnement statue dans les cas visés à l’article 5 (art. 363, al. 3, et 439, al. 1, CPP).
+Art. 40 Département de la sécurité (2)
+1 Le département de la sécurité (2) statue dans les cas visés à l’article 5 (art. 363, al. 3, et 439, al. 1, CPP).
 2 En outre, il est compétent pour :
 a) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
 b) recouvrer les prestations financières (art. 442, al. 3, CPP).
-3 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité, de la police et de l’environnement à ses offices ou services.
+3 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité (2) à ses offices ou services.
 4 La loi sur la procédure administrative, du 12 septembre 1985, s’applique (art. 439, al. 1, CPP).
 Art. 41 Tribunal d’application des peines et des mesures
 Le Tribunal d’application des peines et des mesures statue dans les cas visés à l’article 3 (art. 439, al. 1, CPP).
 Art. 42(1) Cour de justice
 1 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre :
-a) les décisions rendues par le département de la sécurité, de la police et de l’environnement, ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les
-articles 379 à 397 CPP s’appliquant par analogie;
+a) les décisions rendues par le département de la sécurité (2), ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les articles 379 à 397 CPP s’appliquant
+par analogie;
 b) les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
 2 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant
 conformément à l’article 41 (art. 439, al. 1, CPP).
@@ -478,7 +476,7 @@ e) entendre brièvement la personne poursuivie sur sa situation personnelle, not
 Art. 68 Procès-verbal d’extradition simplifiée
 Le Ministère public est compétent pour dresser le procès-verbal d’extradition simplifiée (art. 54, al. 1, EIMP).
 Art. 69 Exécution de l’extradition
-Le département de la sécurité, de la police et de l’environnement exécute la décision d’extradition (art. 57, al. 1, EIMP).
+Le département de la sécurité (2) exécute la décision d’extradition (art. 57, al. 1, EIMP).
 
 Chapitre III Autres actes d’entraide
 Section 1 Entraide en faveur de la Suisse
@@ -645,7 +643,12 @@ Entrée en vigueur
 
 27.09.2011
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
 n.t. : 42, 79/3, 80/3, 83, 85;
 a. : 3/ze, 11/5
+2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
