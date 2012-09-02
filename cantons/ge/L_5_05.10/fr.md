@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.10"
 title: "Règlement relatif aux places de stationnement sur fonds privés"
 lang: "fr"
-version: "2009-11-26"
-source: "https://www.lexfind.ch/tolv/179278/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31793"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 23 juillet 2008
 (Entrée en vigueur : 31 juillet 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 11 et 12 de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
 vu l’article 32 de l’ordonnance sur la protection de l’air, du 16 décembre 1985;
 vu l'article 9 de l'ordonnance sur la protection contre le bruit, du 15 décembre 1986;
@@ -57,11 +57,11 @@ de plancher réservée à la vente.
 7 Par cases clients, on entend les cases affectées aux clients des surfaces commerciales qui viennent en leur qualité de consommateurs,
 8 Par cases visiteurs, on entend les cases affectées aux personnes qui viennent en leur qualité de partenaire commercial lié aux activités développées sur place.
 Art. 3 Autorités compétentes
-1 Le Conseil d’Etat ou le département des constructions et des technologies de l’information est chargé d’appliquer le présent règlement.
+1 Le Conseil d’Etat ou le département de l'urbanisme (2) est chargé d’appliquer le présent règlement.
 2 Les modalités régissant l'aménagement de places de stationnement sur fonds privés sont fixées dans les plans d’affectation du sol spéciaux visés à l’article 13, alinéa 1, lettres a, b et
 c, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, et dans les autorisations de construire.
-3 Le département des constructions et des technologies de l’information, en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de
-construire qu'après consultation du département chargé de la mobilité.
+3 Le département de l'urbanisme (2), en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de construire qu'après consultation du
+département chargé de la mobilité.
 
 Chapitre II Dimensionnement des parcs de stationnement sur fonds privés
 Section 1 Ratios de stationnement
@@ -88,8 +88,13 @@ Cases habitants
 
 Cases visiteurs
 
-Nombre de places minimum pour 100 m 2 de SBP Nombre de places minimum pour 100 m 2 de SBP
+Nombre de places minimum pour 100 m 2 de SBP
+
+Nombre de places minimum pour 100 m 2 de SBP
+
 Secteur I
+
+0
 
 0
 
@@ -97,7 +102,6 @@ Secteur II
 
 0,5
 
-0
 0
 
 Secteur III, IV, V
@@ -199,9 +203,11 @@ h) les établissements d'éducation et de formation,
 i) les équipements de sport et de loisirs,
 les besoins de stationnement maximums pour les employés et les visiteurs ou clients sont calculés sur la base du ratio fixé dans la norme VSS SN 640 281 du 1 er février 2006 et du
 facteur de réduction figurant pour chacun des secteurs I à VII ci-dessous :
+
 Secteurs
 
-Offre de stationnement en % des valeurs de la norme VSS SN 640 281 du 1 er février 2006
+Offre de stationnement en % des valeurs de la norme
+VSS SN 640 281 du 1 er février 2006
 
 Secteur I
 
@@ -263,9 +269,10 @@ Secteur VI, VII
 
 4,0
 
+1,0
+
 Reste du canton
 
-1,0
 Non limité
 
 Non limité
@@ -304,8 +311,8 @@ d) sur des engagements ou conventions particulières lorsque ceux-ci comportent 
 stationnement et qui lient les usagers futurs et figurent au registre foncier;
 e) sur des améliorations notables en matière d’offre en transports publics en lien avec des plans directeurs de quartier ou des plans localisés de quartier importants;
 f) dans le cadre de l'exploitation de l'entreprise, sur des besoins nouveaux justifiés par un plan de mobilité d'entreprise et sur préavis des départements chargés de l'économie, de
-la mobilité et de l'environnement;
 
+la mobilité et de l'environnement;
 g) dans le cas de la création d’un ou de plusieurs appartements par le biais d’aménagement de combles ou de surélévation d’immeubles situés dans les secteurs I, II et III
 délimités selon la carte figurant en annexe au présent règlement. (1)
 
@@ -322,7 +329,9 @@ Modification du 18 novembre 2009
 3 L'article 8, alinéa 2, lettre g, s'applique aux demandes d'autorisation pendantes devant le département au jour de son entrée en vigueur, ainsi qu'à celles qui, à ce même jour, font
 l'objet de procédures pendantes devant la commission cantonale de recours en matière administrative ou le Tribunal administratif.(1)
 Art. 10 Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle. ANNEXE
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+
+ANNEXE
 Carte en couleur [pdf]
 Carte en noir et blanc:
 Carte des secteurs
@@ -344,11 +353,14 @@ Entrée en vigueur
 31.07.2008
 
 18.11.2009
+03.09.2012
 
 26.11.2009
+03.09.2012
 
 Modifications :
 1. n. : 8/2g, 9/3
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3)
 
 République et canton de Genève
 Département du Territoire
@@ -410,6 +422,9 @@ Entrée en vigueur
 11.11.2008
 31.08.2010
 29.06.2011
+03.09.2012
+04.03.2013
+03.06.2013
 
 28.02.2006
 01.01.2007
@@ -417,6 +432,9 @@ Entrée en vigueur
 11.11.2008
 31.08.2010
 07.07.2011
+03.09.2012
+04.03.2013
+03.06.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
@@ -425,3 +443,6 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (7)
 5. n.t. : rectification selon 7C/1, B 2 05 (7)
 6. n.t. : cons., 4, 11
+7. n.t. : rectification selon 7C/1, B 2 05 (4)
+8. n.t. : rectification selon 7C/1, B 2 05 (7)
+9. n.t. : rectification selon 7C/1, B 2 05 (4)
