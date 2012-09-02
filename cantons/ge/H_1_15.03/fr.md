@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 15.03"
 title: "Règlement concernant les garages publics souterrains de l’Etat de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171425/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31034"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 4 mai 1983
 (Entrée en vigueur : 12 mai 1983)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (1) Champ d’application
 1 Sont soumis au présent règlement les garages souterrains de l’Etat de Genève destinés au parcage des voitures automobiles légères et ouverts au public.
@@ -38,7 +38,7 @@ Art. 4 Tarifs
 1 Les taxes de stationnement sont, par case de :
 a) tarif normal, du lundi au vendredi de 7 h à 19 h : 1 F par heure;
 b) tarif réduit, du lundi au vendredi de 19 h à 7 h et du vendredi à 19 h au lundi à 7 h, ainsi que pendant les jours fériés : 1 F par tranche de 4 heures;
-c) les tarifs adoptés par le Conseil d’Etat pour les abonnements consentis par le département des constructions et des technologies de l’information (5) aux fonctionnaires.
+c) les tarifs adoptés par le Conseil d’Etat pour les abonnements consentis par le département de l’urbanisme (7) aux fonctionnaires.
 2 Dès qu’il occupe une case de stationnement, le conducteur doit faire fonctionner le parcomètre en introduisant la monnaie, conformément aux indications figurant sur l’appareil, ou,
 dans le cas d’un parcomètre collectif, placer de façon bien visible, derrière le pare-brise de son véhicule, le ticket délivré par l’appareil contre paiement de la somme correspondant à la
 durée de parcage envisagée.(2)
@@ -54,10 +54,10 @@ réparation de véhicules, cas d’urgence réservés.
 2 En cas d’incendie dans les garages, les usagers doivent se conformer rigoureusement aux indications affichées ainsi qu’aux instructions du personnel. Il faut notamment quitter les
 garages par les escaliers de secours et ne pas sortir les véhicules. L’accès aux garages peut être interdit.
 Art. 6 Compétence
-1 Le département des constructions et des technologies de l’information (5) est chargé de l’exploitation et de l’entretien des garages.
-2 Le département de l’intérieur et de la mobilité (6) est chargé :
-a) de contrôler le respect des durées de parcage autorisées et la perception des taxes de stationnement et de relever le produit des taxes pour le compte du département des
-constructions et des technologies de l’information(5);
+1 Le département de l’urbanisme (7) est chargé de l’exploitation et de l’entretien des garages.
+2 Le département de l’intérieur, de la mobilité et de l’environnement (7) est chargé :
+a) de contrôler le respect des durées de parcage autorisées et la perception des taxes de stationnement et de relever le produit des taxes pour le compte du département de
+l’urbanisme(7);
 b) de mettre en place la signalisation routière découlant du présent règlement ou, en outre, celle jugée nécessaire au sens de l’article 2 de la loi d’application de la législation
 fédérale sur la circulation routière, du 18 décembre 1987, notamment pour assurer la sécurité, faciliter ou régler la circulation dans les garages (voies d’accès y comprises), ou
 satisfaire à d’autres exigences imposées par les conditions locales.(3)
@@ -91,6 +91,7 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 16.06.1983
 02.08.1984
@@ -98,11 +99,13 @@ Entrée en vigueur
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 1
 2. n.t. : 3/1, 3/3, 4/2-3, 6/2a
 3. n.t. : 6/2b
 4. n.t. : dénomination du département (4/1c, 6/1, 6/2 phr. 1, 6/2a)
-5. n.t. : rectification selon 7C/1, B 2 05 (4, 6)
+5. n.t. : rectification selon 7C/1, B 2 05 (4/1c, 6/1, 6/2 phr. 1, 6/2a)
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (4/1c, 6/1, 6/2 phr. 1, 6/2a)
