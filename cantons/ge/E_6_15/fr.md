@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/179860/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31871"
 format: "pdf"
 ---
@@ -35,8 +35,7 @@ peut être requise pour la notification des actes judiciaires ou l’exécution 
 Art. 2 Obligation de procéder personnellement
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction.
-3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité, de
-la police et de l’environnement.
+3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité (2).
 Art. 3 Nomination
 Le Conseil d’Etat nomme les huissiers judiciaires et en fixe le nombre.
 Art. 4 Conditions
@@ -73,7 +72,7 @@ e) de 3 membres et de 3 suppléants désignés par le Conseil d’Etat.
 2 La composition de la commission est fixée par arrêté du Conseil d’Etat.
 Art. 9 Organisation
 1 La commission est présidée par le procureur général ou par le magistrat désigné par lui.
-2 Son secrétariat est assuré par le département de la sécurité, de la police et de l’environnement.
+2 Son secrétariat est assuré par le département de la sécurité (2).
 Art. 10 Compétences
 1 La commission statue sur tout manquement aux devoirs professionnels.
 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d.
@@ -110,8 +109,11 @@ Entrée en vigueur
 01.01.2011
 
 27.05.2011
+03.09.2012
 
 27.09.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 10/3, 12/2
+2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2)
