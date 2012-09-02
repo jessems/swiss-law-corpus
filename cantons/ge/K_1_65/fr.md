@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65"
 title: "Loi sur les cimetières"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175104/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31386"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ Art. 1
 3 Les cimetières transfrontaliers déjà utilisés sur territoire étranger au jour de l’entrée en vigueur de la présente disposition peuvent bénéficier, pour leur extension sur le territoire du
 canton, d’une autorisation accordée par le Conseil d’Etat.(6)
 Art. 2
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de la police et de l’environnement (7) (ci-après : département), pour tout ce qui concerne la
-police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité (8) (ci-après : département), pour tout ce qui concerne la police des inhumations.
 Art. 3
 Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sans une autorisation spéciale du Conseil d’Etat.
 Art. 3A (4)
@@ -113,6 +112,7 @@ Création du RSG
 5. n.t. : rectification selon 7C/1, B 2 05 (2)
 6. n. : 7, 8/2c, 8/3; n.t. : 1/3
 7. n.t. : rectification selon 7C/1, B 2 05 (2)
+8. n.t. : rectification selon 7C/1, B 2 05 (2)
 
 15.11.1958
 
@@ -124,6 +124,7 @@ Création du RSG
 28.02.2006
 25.05.2007
 18.05.2010
+03.09.2012
 
 25.06.1994
 23.08.1997
@@ -131,5 +132,6 @@ Création du RSG
 28.02.2006
 31.07.2007
 18.05.2010
+03.09.2012
 
 Modifications :
