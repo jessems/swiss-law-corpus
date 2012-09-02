@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/178447/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l’intérieur et de la mobilité (5) (ci-après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi) et du présent règlement
-(ci-après : règlement). (2)
+1 Le département de l’intérieur, de la mobilité et de l’environnement (9) (ci‑après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi) et du
+présent règlement (ci-après : règlement).(2)
 Autorité de surveillance
 
 2 Il a qualité d’autorité de surveillance.
@@ -412,6 +412,8 @@ a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 01.01.2011
 8. n. : 40 (note), 66 (note)
 29.06.2011
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+03.09.2012
 
 30.12.1989
 07.01.1995
@@ -424,3 +426,4 @@ Modifications :
 08.07.2010
 01.01.2011
 07.07.2011
+03.09.2012
