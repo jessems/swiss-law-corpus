@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2012-07-28"
-source: "https://www.lexfind.ch/tolv/175511/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/175512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 (3) Compétences(6)
-1 Le département de la sécurité, de la police et de l’environnement (17) (ci‑après : département) est l’autorité cantonale de police des étrangers.
+1 Le département de la sécurité (22) (ci-après : département) est l’autorité cantonale de police des étrangers.
 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre
 autorité (art. 97 et 98 de la loi fédérale). (13)
 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
@@ -257,6 +257,7 @@ vigueur
 01.01.2011
 21.02.2012
 10.05.2012
+03.09.2012
 
 01.01.2009
 01.01.2011
@@ -266,6 +267,7 @@ vigueur
 01.01.2011
 21.02.2012
 28.07.2012
+03.09.2012
 
 Modifications :
 1. n.t. : 6/2
@@ -296,3 +298,4 @@ a. : 12C, 12D/2
 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/2, 10 (note), 10/1, 10/2)
 20. n.t. : rectification selon 7C/1, B 2 05 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1)
 21. n.t. : 6/3, 7/1a, 7/2a
+22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
