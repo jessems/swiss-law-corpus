@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170468/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -20,19 +20,19 @@ du 19 décembre 1953
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu les articles 40 et 119 du code civil;
-vu l’ordonnance fédérale sur l’état civil, du 1 er juin 1953 (ci-après : l’ordonnance), (3)
+vu l’ordonnance fédérale sur l’état civil, du 1 er juin 1953 (ci-après : ordonnance fédérale), (3)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 (5) Arrondissement
 1 Le Conseil d’Etat définit les arrondissements de l’état civil, sur proposition des communes intéressées. (9)
 2 Le Conseil d’Etat peut, avec l’accord des communes intéressées, concentrer les registres des familles de plusieurs communes sur un arrondissement voisin ou en un seul registre
-des familles central subordonné à l’autorité cantonale de surveillance (art. 113, ordonnance).
+des familles central subordonné à l’autorité cantonale de surveillance (art. 113, ordonnance fédérale).
 Art. 2 Langue usitée
 1 Les registres de l’état civil, les extraits et les communications doivent être rédigés en français.
 2 Les noms, prénoms et indications appartenant aux langues nationales sont transcrits tels quels en lettres latines. Ceux qui appartiennent à une langue étrangère sont transcrits aussi
 exactement que possible en lettres latines.
-3 Sont réservées les dispositions des articles 43, alinéas 2 et 3, 43 a et 139 de l’ordonnance. (6)
+3 Sont réservées les dispositions des articles 43, alinéas 2 et 3, 43a et 139 de l’ordonnance fédérale. (6)
 Art. 3 Officiers et suppléants
 1 Les officiers de l’état civil et leurs suppléants sont nommés par le Conseil d’Etat, sur présentation des conseils administratifs ou des maires.
 2 (3)
@@ -43,24 +43,24 @@ sont montrés incapables d’exercer leur fonction ou dont le comportement est i
 Art. 4 Obligations des communes
 Les autorités communales doivent mettre à la disposition des officiers de l’état civil le personnel, le matériel et les locaux nécessaires.
 Art. 5 (3) Autorité de surveillance
-Le département de la sécurité, de la police et de l’environnement (11) (ci‑après : département) constitue l’autorité de surveillance de l’état civil.
+Le département de la sécurité (13) (ci-après : département) constitue l’autorité de surveillance de l’état civil.
 Art. 6 (12) Délégation de compétence
 La compétence attribuée au Conseil d’Etat par l’article 103, alinéa 1, lettre c, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010
 (autorisations pour la célébration du mariage d’un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l’un
 des départements.
-Art. 7 (3) Attributions du département de la sécurité, de la police et de l’environnement (11)
+Art. 7 (3) Attributions du département de la sécurité (13)
 Le département est l’autorité compétente dans les cas suivants :
-a) demande de rectification (art. 50, al. 2, ordonnance); (9)
-b) autorisation d’inhumation, d’incinération ou de transport d’un corps avant l’inscription du décès (art. 86, al. 2, ordonnance);
-c) communication des changements de bourgeoisie et de nom (art. 131, ordonnance).
+a) demande de rectification (art. 50, al. 2, ordonnance fédérale); (9)
+b) autorisation d’inhumation, d’incinération ou de transport d’un corps avant l’inscription du décès (art. 86, al. 2, ordonnance fédérale);
+c) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale).
 Art. 8 (3) Autorité de police
-Le département est l’autorité de police, au sens de l’ordonnance sur l’état civil, dans les cas suivants :
-a) déclaration de naissance (art. 61, al. 3, ordonnance); (9)
-b) déclaration du décès d’une personne inconnue (art. 77, ordonnance).
+Le département est l’autorité de police, au sens de l’ordonnance fédérale, dans les cas suivants :
+a) déclaration de naissance (art. 61, al. 3, ordonnance fédérale); (9)
+b) déclaration du décès d’une personne inconnue (art. 77, ordonnance fédérale).
 Art. 9 (7) Conservation de documents
 La direction cantonale de l’état civil, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver
 certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de
-l’ordonnance).
+l’ordonnance fédérale).
 Art. 10 Règlement d’exécution
 Le Conseil d’Etat édicte le règlement d’exécution en matière d’état civil. Il fixe le tarif des émoluments.
 
@@ -74,8 +74,8 @@ Art. 12(3) Procédure et décision
 Art. 13(2) Décision
 Le Conseil d’Etat statue définitivement par un arrêté.
 Art. 14(3) Avis
-Si l’autorisation de changer de nom est accordée, le département communique la décision aux offices de l’état civil compétents selon l’article 131, alinéa 1, chiffre 2, de l’ordonnance,
-ainsi qu’aux divers services cantonaux intéressés.
+Si l’autorisation de changer de nom est accordée, le département communique la décision aux offices de l’état civil compétents selon l’article 131, alinéa 1, chiffre 2, de l’ordonnance
+fédérale, ainsi qu’aux divers services cantonaux intéressés.
 Art. 15(3) Changement de prénom
 Les dispositions du présent chapitre sont applicables au changement de prénom.
 
@@ -123,11 +123,13 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 28.11.2010
+03.09.2012
 
 01.01.2000
 28.02.2006
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 7/c, 9
@@ -145,3 +147,4 @@ a. : 3/2
 10. n.t. : rectification selon 7C/1, B 2 05 (5, 7)
 11. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note))
 12. n.t. : 6
+13. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note))
