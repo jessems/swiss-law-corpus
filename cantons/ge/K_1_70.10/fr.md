@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174190/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 12 février 2003
 (Entrée en vigueur : 20 février 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci‑après : la loi fédérale);
 vu l’ordonnance sur la protection contre le bruit, du 15 décembre 1986 (ci‑après : OPB);
 vu l’ordonnance sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, du 28 février 2007 (ci-après : l’ordonnance son et laser); (4)
@@ -90,14 +90,13 @@ f) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités
 3 Elle est composée de représentants des services et collectivités publics suivants, nommés par le Conseil d'Etat :
 a) le service de protection contre le bruit et les rayonnements non ionisants (5);
 b) l’office du génie civil (5);
-c) l’office des autorisations de construire (5);
+c) l'office de l’urbanisme; (10)
 d) l’office du patrimoine et des sites (5);
-e) la direction générale de l'aménagement du territoire (5);
-g) la direction générale de la mobilité (5);
-h) la direction générale de la santé;
-i) les transports publics genevois;
-j) la gendarmerie;
-k) la Ville de Genève.
+e) la direction générale de la mobilité (5);(10)
+f) la direction générale de la santé; (10)
+g) les transports publics genevois;(10)
+h) la gendarmerie;(10)
+i) la Ville de Genève. (10)
 4 La commission est présidée par un représentant du service de protection contre le bruit et les rayonnements non ionisants (5). Selon les projets, un ou plusieurs représentants de la
 commune concernée sont associés aux travaux de la commission. Pour le surplus, la commission s'organise librement.
 
@@ -111,16 +110,16 @@ b) de coordonner les décisions des autorités en matière de traitement des pla
 c) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
 3 Elle est composée de représentants des services suivants, nommés par le Conseil d'Etat :
 a) le service de protection contre le bruit et les rayonnements non ionisants (5);
-b) l’office des autorisations de construire (5);
+b) l’office de l’urbanisme (11);
 c) le service de l'environnement des entreprises; (8)
 d) le service du commerce;(4)
 e) le service de la consommation et des affaires vétérinaires; (4)
 f) le service de la sécurité civile (7);
 g) la gendarmerie.(1)
-4 La commission est présidée par un représentant de l’office des autorisations de construire (5). Pour le surplus, la commission s'organise librement.
+4 La commission est présidée par un représentant de l’office de l’urbanisme (11). Pour le surplus, la commission s'organise librement.
 Art. 8 Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux mesures de réduction des nuisances sonores, à leur exécution et au bilan
-de leur mise en oeuvre.(3)
+de leur mise en œuvre. (3)
 2 Le service de protection contre le bruit et les rayonnements non ionisants (5) est chargé de la publication et de la mise à jour des cadastres des immissions, notamment par le biais du
 système d'information sur l'environnement et l'énergie de la région genevoise.
 
@@ -134,8 +133,7 @@ construire, sur préavis du service de protection contre le bruit et les rayonne
 
 Chapitre IV Bâtiments et installations fixes
 Art. 10 Constructions et transformations des bâtiments dans les zones exposées au bruit
-1 L’office des autorisations de construire (5) prend toutes les décisions nécessaires à l'application des mesures de protection contre le bruit dans le cadre d'une demande en autorisation
-de construire.
+1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'application des mesures de protection contre le bruit dans le cadre d'une demande en autorisation de construire.
 2 Il statue sur les dérogations prévues à l'article 31, alinéa 2, OPB.
 3 Il effectue les contrôles et fait procéder aux expertises nécessaires à l'application de l'article 35 OPB, lesquelles peuvent être confiées au service de protection contre le bruit et les
 rayonnements non ionisants. Les frais de contrôle sont mis à la charge de celui qui est à l'origine du défaut constaté.(8)
@@ -147,18 +145,18 @@ c) les éléments extérieurs des bâtiments et les éléments de séparation de
 d) les mesures prévues pour respecter les valeurs limites d'immissions conformément à l'article 31 OPB.
 2 Sur demande de l'autorité compétente le requérant établit un pronostic des émissions et des immissions du bruit des installations et des équipements.
 Art. 12 Protection contre le bruit produit par des installations de tir civiles et militaires
-1 L’office des autorisations de construire (5) prend toutes les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et
-de vibrations produites par des installations de tir civiles.
+1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
+produites par des installations de tir civiles.
 2 Le département chargé de l’environnement (6) est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
 produites par des installations de tir militaires.
 Art. 13 Protection contre le bruit des installations sportives ou de loisirs en plein air
-L’office des autorisations de construire (5) est l'autorité compétente pour l'exécution de l'ordonnance sur la protection contre le bruit quand il s'agit de nuisances sonores et de vibrations
-produites par des installations sportives et de loisirs en plein air.
+L’office de l’urbanisme (11) est l'autorité compétente pour l'exécution de l'ordonnance sur la protection contre le bruit quand il s'agit de nuisances sonores et de vibrations produites par
+des installations sportives et de loisirs en plein air.
 Art. 14 Protection contre le bruit des routes
 1 L’office du génie civil(5) prend les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites
 par le trafic routier. La direction générale de la mobilité (5) est consultée à chaque fois que cela est nécessaire.
 2 Il assure la coordination de l'assainissement des routes nationales, cantonales et communales ainsi que la gestion des subventions fédérales. Il élabore les plans pluriannuels
-d'assainissement et les communique à l'office fédéral des routes selon le calendrier fixé par l'ordonnance sur la protection contre le bruit.
+d'assainissement et les communique à l'Office fédéral des routes selon le calendrier fixé par l'ordonnance sur la protection contre le bruit.
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
 Art. 15 Protection contre le bruit produit par les activités des entreprises
 1 Le service de l'environnement des entreprises est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
@@ -173,19 +171,18 @@ non ionisants(5).
 
 Chapitre V Appareils et machines mobiles
 Art. 16 Protection contre le bruit des machines mobiles
-1 L’office des autorisations de construire (5) prend toutes les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et
-de vibrations produites par des chantiers.
+1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
+produites par des chantiers.
 2 Le service de protection contre le bruit et les rayonnements non ionisants (5) est l'autorité compétente pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit
 de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il octroie notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles
-selon le règlement sur la tranquillité publique et l'exercice des libertés publiques, du 8 août 1956.
+selon le règlement concernant la tranquillité publique(11), du 8 août 1956.
 3 L’office cantonal des automobiles et de la navigation (5) ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une
 origine technique ou qui relève du comportement inapproprié du conducteur.
 
 Chapitre VI Nuisances sonores liées à des manifestations
-
 Art. 17 Protection contre le bruit lors de manifestations sportives ou de loisirs en plein air
-1 Le département de la sécurité, de la police et de l’environnement (6) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de
-loisirs en plein air.
+
+1 Le département de la sécurité (11) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
 2 En cas de nécessité, il requiert le préavis du service de protection contre le bruit et les rayonnements non ionisants (5).
 3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués par la gendarmerie. Celle-ci peut faire appel au service de protection
 contre le bruit et les rayonnements non ionisants (5) afin que celui-ci procède à des contrôles ou des expertises.
@@ -249,11 +246,15 @@ vigueur
 31.08.2010
 07.12.2010
 01.01.2011
+21.08.2012
+03.09.2012
 
 18.05.2010
 31.08.2010
 16.12.2010
 01.01.2011
+29.08.2012
+03.09.2012
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -266,3 +267,5 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (7/3f)
 8. n. : 20/3; n.t. : 7/3c, 10/3, 15/1; a. : 10/4
 9. n.t. : rectification selon 7C/1, B 2 05 (21 (note), 21/1)
+10. n.t. : 6/3c; a. : 6/3e (d. : 6/3g-k >> 6/3e-i)
+11. n.t. : rectification selon 7C/1, B 2 05 (7/3b, 7/4, 10/1, 12/1, 13, 16/1, 16/2, 17/1)
