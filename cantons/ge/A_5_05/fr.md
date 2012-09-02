@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2012-06-16"
-source: "https://www.lexfind.ch/tolv/169866/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/169867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -277,7 +277,7 @@ Art. 44(9)
 Art. 45 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique.
 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de la police et de l’environnement (40).(9)
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité (49).(9)
 [Art. 46, 47] (9)
 Art. 48(9) Matériel
 Le service des votations et élections (34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -876,9 +876,8 @@ a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 b) lorsque le titulaire employeur devient salarié ou inversement.
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité, de la police et de l’environnement (40).
-3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité, de la police et de l’environnement (40) les cas de fin de fonction dont il a
-connaissance.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité (49).
+3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité (49) les cas de fin de fonction dont il a connaissance.
 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 § 7(31) Cour des comptes
@@ -899,8 +898,8 @@ Chapitre III Elections proportionnelles
 Section 1 Système proportionnel applicable aux élections cantonales et municipales
 Art. 149 Listes
 1 Les listes doivent porter les noms de :
-
 a) 15 candidats au moins pour l’élection du Grand Conseil;
+
 b) 2 candidats au moins pour l’élection des conseillers municipaux. (9)
 2 Elles sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 Art. 150 Option
@@ -978,8 +977,8 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 de plus de 800 habitants
 Art. 171 (9) Mode et date
 L’élection des membres des Conseils municipaux a lieu, conformément aux articles 147, 148, 149, 153 et 154 de la constitution genevoise et à la loi sur l’administration des communes,
-
 au cours de la période allant du 1 er mars au 30 avril.
+
 Art. 172 Choix des candidats
 1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46)
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
@@ -1028,7 +1027,8 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-b) (9)
+(9)
+b)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1056,8 +1056,8 @@ La complicité est punissable.(33)
 Section 2(46) Sanctions administratives
 Art. 187 (46) Utilisation illicite des armoiries publiques – amende administrative
 1 Tout contrevenant aux dispositions de l’article 31, alinéa 3, est passible d’une amende administrative d’au maximum 60 000 F.
-
 2 En cas de récidive, l’amende est au minimum de 5 000 F.
+
 3 De plus, si l’infraction émane d’un parti politique, association ou groupement, la participation de l’Etat aux frais électoraux n’est pas due.
 4 Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale
 sur la poursuite pour dettes et la faillite, du 11 avril 1889.
@@ -1178,6 +1178,7 @@ n.t. : 19/1, 24/6, 25/3, 31/3, 38, 39, 40/1, 59, 62/1, 65A/3, 66, 67, 79/1, 81/4
 a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 47. n.t. : 141
 48. n.t. : 53/2 phr. 2, 53/3 phr. 2
+49. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3)
 
 17.11.2006 27.01.2007
 
@@ -1230,3 +1231,4 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 
 18.11.2011 14.01.2012
 20.04.2012 16.06.2012
+03.09.2012 03.09.2012
