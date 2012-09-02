@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/170585/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
@@ -98,8 +98,7 @@ Art. 12(9) Confirmation de l'annonce d'un décès
 L'officier de l'état civil délivre la confirmation de l'annonce d'un décès sur la base du certificat de décès et de la déclaration de décès.
 Art. 13(2) Inhumation
 
-1 L’inhumation ne peut avoir lieu que 48 heures après le décès, sauf en cas d’urgence et sur décision du département de la sécurité, de la police et de l’environnement (11) (ci-après :
-département).
+1 L’inhumation ne peut avoir lieu que 48 heures après le décès, sauf en cas d’urgence et sur décision du département de la sécurité (13) (ci-après : département).
 2 L’heure de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre chronologique des décès.
 3 Le fossoyeur doit toujours exiger la confirmation de l'annonce d'un décès délivrée par l'office de l'état civil et la retourner ensuite à la mairie. (9)
 Art. 14(2) Incinération
@@ -199,6 +198,7 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 27.07.2011
+03.09.2012
 
 18.08.1966
 20.02.1975
@@ -210,6 +210,7 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 30.08.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 6/2b
@@ -226,3 +227,4 @@ a. : chap. III, 16-17, chap. V, 23
 10. n.t. : rectification selon 7C/1, B 2 05 (18, 20, 21, 24)
 11. n.t. : rectification selon 7C/1, B 2 05 (13/1, 18/1, 20/2, 20/3, 21/1, 21/2, 24)
 12. a. : 2/2
+13. n.t. : rectification selon 7C/1, B 2 05 (13/1)
