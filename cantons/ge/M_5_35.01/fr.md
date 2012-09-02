@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 35.01"
 title: "Règlement d’application de la loi sur l’organisation de la direction générale de la nature et du paysage"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/174807/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31361"
 format: "pdf"
 ---
@@ -20,13 +20,14 @@ Tableau historique
 du 25 juin 2003
 (Entrée en vigueur : 3 juillet 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l'organisation de la direction générale de la nature et du paysage (3), du 22 avril 1977 (ci-après : la loi),
 arrête :
 
 Chapitre I Compétences
 Art. 1 Autorité compétente
-1 La direction générale de la nature et du paysage (3) (ci-après : direction générale (3)) est rattachée au département du territoire (1) (ci-après : département).
+1 La direction générale de la nature et du paysage (3) (ci-après : la direction générale (3)) est rattachée au département de l’intérieur, de la mobilité et de l’environnement (6) (ci-après :
+département).
 2 Conformément à l'article 1 de la loi, la direction générale (3) a notamment pour tâche d'exécuter, sur le territoire du canton de Genève, la législation fédérale, ainsi que les dispositions
 cantonales d'application, relatives :
 a) aux forêts;
@@ -114,7 +115,7 @@ tenue et le service de piquet.
 Art. 14 Transmissions
 La direction générale (3) dispose des moyens de communication et de transmission nécessaires à l'accomplissement de ses tâches.
 Art. 15 Aptitudes particulières
-1 En plus des conditions que doit remplir l'ensemble des membres du personnel de l'Etat, les agents du corps de gardes doivent répondre, lors de leur engagement, aux exigences
+1 En plus des conditions que doit remplir l'ensemble des membres du personnel de l'Etat, les agents du corps des gardes doivent répondre, lors de leur engagement, aux exigences
 suivantes :
 a) justifier d'une formation de base en adéquation avec les activités de la direction générale (3);
 b) être de constitution physique robuste et être apte à effectuer tous les travaux manuels liés aux tâches de la direction générale (3);
@@ -175,14 +176,20 @@ R d’application de la loi sur l’organisation de la direction générale de l
 30.05.2006
 11.11.2008
 08.12.2008
+18.05.2010
+03.09.2012
 
 28.02.2006
 30.05.2006
 11.11.2008
 01.01.2009
+18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 20)
 2. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1/1 )
 3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1/1, 1/2, 2/1, 2/2, 3/1, 3/2, 6/1, 9, 13/1, 13/2, 14, 15/1a, 15/1b, 20/2, 20/3, 20/5, 21)
 4. n. : (d. : 5/4 >> 5/5) 5/4
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
