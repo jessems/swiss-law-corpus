@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 30.03"
 title: "Règlement sur les bains publics"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170454/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30947"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 12 avril 1929
 (Entrée en vigueur : 13 avril 1929)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 37, chiffre 1, de la loi pénale genevoise, du 20 septembre 1941, (3)
 arrête :
 Art. 1 Baignades au lac (9)
@@ -53,7 +53,7 @@ Art. 6 Horaires d’ouverture (9)
 Il est interdit, dans les bains publics, de se baigner avant l’ouverture ou après la fermeture de l’établissement.
 Art. 7 Instructions du département(9)
 Pour tout ce qui concerne la sécurité des baigneurs, le bon ordre et la décence dans les bains publics, le gardien doit se conformer aux instructions qui peuvent lui être données par le
-département de la sécurité, de la police et de l’environnement(10).
+département de la sécurité(11).
 Art. 8 Sanctions pénales(9)
 Les contrevenants aux dispositions qui précèdent sont passibles de peines de police.
 Art. 9 (3) Clause abrogatoire (9)
@@ -98,8 +98,10 @@ Entrée en vigueur
 01.03.2007
 
 18.05.2010
+03.09.2012
 
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n. : 2bis, 4bis; n.t. : 1
@@ -114,3 +116,4 @@ Création du RSG
 9. n. : 1 (note), 2 (note), 2A (note), 3 (note), 3A, 4 (note), 4A (note), 5 (note), 6 (note), 7 (note), 8 (note), 9 (note);
 a. : 1/2
 10. n.t. : rectification selon 7C/1, B 2 05 (7)
+11. n.t. : rectification selon 7C/1, B 2 05 (7)
