@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179510/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31827"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 3 avril 2009
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006 (ci-après : la loi fédérale);
-vu l'ordonnance sur l'harmonisation de registres, du 21 novembre 2007 (ci‑après : l’ordonnance),
+vu l'ordonnance fédérale sur l'harmonisation de registres, du 21 novembre 2007 (ci-après : l’ordonnance fédérale),
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -32,18 +32,18 @@ a) simplifier la collecte de données à des fins statistiques par l'harmonisati
 b) mettre en œuvre l’échange, prévu par la loi fédérale, de données personnelles entre les registres.
 Art. 2 Champ d'application
 La présente loi s'applique aux registres cantonaux suivants :
-a) le registre des habitants géré par le service des étrangers et des Confédérés (ci-après : service);
+a) le registre des habitants géré par l’office cantonal de la population (ci‑après : l’office) (3);
 b) le fichier de référence des bâtiments géré par le service de la mensuration officielle;
 c) le fichier de référence des logements géré par l'office cantonal de la statistique.
 Art. 3 Compétence
-1 Le service est chargé de coordonner et d'appliquer les mesures d'harmonisation (art. 9 de la loi fédérale).
+1 L’office(3) est chargé de coordonner et d'appliquer les mesures d'harmonisation (art. 9 de la loi fédérale).
 2 Il procède aux contrôles de qualité s'y rapportant, en collaboration avec l'office cantonal de la statistique.
 3 La tenue des fichiers mentionnés à l'article 2 est de la responsabilité de chacune des unités administratives qui les gère.
 Art. 4 Contenu du registre des habitants
 1 Pour chaque personne établie ou en séjour dans le canton, aux termes de l'article 3, lettres a à c, de la loi fédérale, les données prévues à l'article 6 de la loi fédérale figurent dans le
 registre des habitants.
-2 Si les registres mentionnés à l’article 2, alinéa 1, de la loi fédérale ne contiennent pas toutes ces données, le service se limite à faire figurer dans son registre les données fédérales.
-3 L'appartenance à une communauté religieuse, au sens de l'article 6, lettre l, de la loi fédérale, n’est enregistrée de manière facultative que si l'administré la fournit au service
+2 Si les registres mentionnés à l’article 2, alinéa 1, de la loi fédérale ne contiennent pas toutes ces données, l’office (3) se limite à faire figurer dans son registre les données fédérales.
+3 L'appartenance à une communauté religieuse, au sens de l'article 6, lettre l, de la loi fédérale, n’est enregistrée de manière facultative que si l'administré la fournit à l’office (3)
 volontairement.
 
 Chapitre II Dispositions particulières
@@ -52,28 +52,28 @@ Art. 5 Obligation de s'annoncer
 a) arrive dans le canton, sous réserve de dispositions contraires de la loi fédérale sur les étrangers, du 16 décembre 2005;
 b) réside ou séjourne dans le canton;
 c) entend s’établir hors du canton ou mettre fin à son séjour.
-2 Toute annonce ou communication doit être faite auprès du service. Le Confédéré peut s’adresser à l’autorité communale compétente de son lieu de résidence.
+2 Toute annonce ou communication doit être faite auprès de l’office (3). Le Confédéré peut s’adresser à l’autorité communale compétente de son lieu de résidence.
 3 Toute annonce ou communication doit être effectuée dans les 14 jours dès la survenance du fait.
 Art. 6 Obligation d'annoncer
-Les responsables des ménages collectifs, au sens de l'article 2 de l'ordonnance, annoncent au service les données, au sens de l'article 6 de la loi fédérale, de toutes les personnes
-résidant depuis au moins 3 mois dans leur établissement à la date de référence du 31 décembre. Cette annonce doit être faite jusqu'au 14 janvier de l'année suivante.
+Les responsables des ménages collectifs, au sens de l'article 2 de l'ordonnance fédérale, annoncent à l’office (3) les données, au sens de l'article 6 de la loi fédérale, de toutes les
+personnes résidant depuis au moins 3 mois dans leur établissement à la date de référence du 31 décembre. Cette annonce doit être faite jusqu'au 14 janvier de l'année suivante.
 Art. 7 Obligation de renseigner
-1 Toute entité, publique ou privée au bénéfice d’un mandat de droit public, tenant un registre doit mettre gratuitement à la disposition du service les données dont ce dernier a besoin
+1 Toute entité, publique ou privée au bénéfice d’un mandat de droit public, tenant un registre doit mettre gratuitement à la disposition de l’office (3) les données dont ce dernier a besoin
 pour déterminer et mettre à jour les identificateurs de bâtiment et de logement d’une personne (articles 3, lettre e, 6, lettres c et d, et 8 de la loi fédérale) qui constituent le numéro officiel
 de logement.
-2 Les bailleurs, sous-bailleurs et gérants d'immeubles doivent communiquer gratuitement au service, dans un délai de 14 jours, chaque emménagement et déménagement de locataires
-et sous-locataires habitant dans leurs immeubles, en précisant s'il s'agit de leur lieu de résidence. Ils communiquent tous les renseignements nécessaires au service, notamment,
-lorsqu'ils en disposent, le numéro officiel de logement, au sens de l'alinéa 1.
-3 Les personnes logeant chez elles, à titre onéreux, des adultes ou des enfants, communiquent gratuitement au service, dans un délai de 14 jours, les données des personnes habitant
+2 Les bailleurs, sous-bailleurs et gérants d'immeubles doivent communiquer gratuitement à l’office (3), dans un délai de 14 jours, chaque emménagement et déménagement de
+locataires et sous-locataires habitant dans leurs immeubles, en précisant s'il s'agit de leur lieu de résidence. Ils communiquent tous les renseignements nécessaires à l’office(3),
+notamment, lorsqu'ils en disposent, le numéro officiel de logement, au sens de l'alinéa 1.
+3 Les personnes logeant chez elles, à titre onéreux, des adultes ou des enfants, communiquent gratuitement à l’office (3), dans un délai de 14 jours, les données des personnes habitant
 dans leur ménage, au sens de l'article 6, lettres e à k, m et n, de la loi fédérale. Si le logement est mis à disposition à titre gratuit, l'annonce par le logeur n'est obligatoire que si les
 personnes logées ne l'ont pas déjà fait conformément à l'article 5.
-4 Les employeurs communiquent gratuitement sur demande du service, dans un délai de 14 jours, les données de leurs employés, au sens de l'article 6, lettres a, e à k, m et n, de la loi
-fédérale, conformément à l'article 12, alinéa 1, lettre a, de la loi fédérale.
+4 Les employeurs communiquent gratuitement sur demande de l’office (3), dans un délai de 14 jours, les données de leurs employés, au sens de l'article 6, lettres a, e à k, m et n, de la
+loi fédérale, conformément à l'article 12, alinéa 1, lettre a, de la loi fédérale.
 Art. 8 Echange de données en cas de déménagement
-Lors du départ ou de l'arrivée d'habitants, le service met à disposition, sur la plateforme informatique fédérale, les données énumérées à l'article 6 de la loi fédérale.
+Lors du départ ou de l'arrivée d'habitants, l’office (3) met à disposition, sur la plateforme informatique fédérale, les données énumérées à l'article 6 de la loi fédérale.
 Art. 9 Mise à disposition des données à des fins statistiques
-Le service, en collaboration avec l'office cantonal de la statistique, met gratuitement à la disposition de l'office fédéral de la statistique les données visées à l'article 6 de la loi fédérale.
-Aucune autre donnée ne peut être transmise à l'office fédéral de la statistique (art. 14 de la loi fédérale).
+L’office (3), en collaboration avec l'office cantonal de la statistique, met gratuitement à la disposition de l'Office fédéral de la statistique les données visées à l'article 6 de la loi fédérale.
+Aucune autre donnée ne peut être transmise à l'Office fédéral de la statistique (art. 14 de la loi fédérale).
 Art. 10 Protection des données
 Les départements et serviceschargés des registres au sens de l'article 2 sont responsables de la protection des données dans le cadre de la tenue de ces registres. Ils prennent en
 particulier toutes les mesures juridiques, techniques et organisationnelles nécessaires pour la sécurité des données. Ils appliquent la loi sur l’information du public, l’accès aux
@@ -84,15 +84,16 @@ Art. 11 Dispositions pénales
 1 Est passible d'une amende de 1 000 F au plus :
 a) celui qui ne s’annonce pas ou ne communique pas son départ du canton, ou une modification de données le concernant ou de son état personnel alors qu’il en avait l’obligation
 au sens de l’article 5;
-b) celui qui, selon l’article 6, n’annonce pas au service les personnes présentes depuis au moins 3 mois dans son établissement;
-c) celui qui, selon l’article 7, refuse de fournir au service les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des
+b) celui qui, selon l’article 6, n’annonce pas à l’office (3) les personnes présentes depuis au moins 3 mois dans son établissement;
+c) celui qui, selon l’article 7, refuse de fournir à l’office (3) les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des
 renseignements inexacts ou erronés.
-2 Le département de la sécurité, de la police et de l’environnement (2) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la sécurité (3) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
 Art. 12 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 13 Clause abrogatoire
 La loi concernant le contrôle de la population, du 16 juillet 1881, est abrogée.
+
 Art. 14 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -113,10 +114,13 @@ officiels de personnes
 
 27.08.2009
 18.05.2010
+03.09.2012
 
 01.01.2011
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 11/3
 2. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/a, 3/1, 4/2, 4/3, 5/2, 6, 7/1, 7/2, 7/3, 7/4, 8, 9, 11/1b, 11/1c, 11/2)
