@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.08"
 title: "Règlement désignant les autorités compétentes en matière d’application du code pénal"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/173062/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31201"
 format: "pdf"
 ---
@@ -24,21 +24,19 @@ vu la loi d’application du code pénal suisse et d’autres lois fédérales e
 vu la loi sur l’organisation judiciaire, du 26 septembre 2010, (7)
 arrête :
 Art. 1
-Le département de la sécurité, de la police et de l’environnement (6) est l’autorité compétente pour exercer la surveillance sur les établissements publics et privés servant à l’exécution
-des peines et mesures de sûreté prononcées tant à l’égard des majeurs que des mineurs.
+Le département de la sécurité (8) est l’autorité compétente pour exercer la surveillance sur les établissements publics et privés servant à l’exécution des peines et mesures de sûreté
+prononcées tant à l’égard des majeurs que des mineurs.
 Art. 2
 Le département des affaires régionales, de l’économie et de la santé (6) est l’autorité compétente pour exercer la surveillance sur les établissements servant à l’internement, au
 traitement et à l’hospitalisation des délinquants irresponsables ou à responsabilité restreinte.
 Art. 3
-Le département de la sécurité, de la police et de l’environnement (6) est l’autorité compétente pour exécuter la décision du juge tendant à l’internement, au traitement ou à
-l’hospitalisation des délinquants irresponsables ou à responsabilité restreinte.
+Le département de la sécurité (8) est l’autorité compétente pour exécuter la décision du juge tendant à l’internement, au traitement ou à l’hospitalisation des délinquants irresponsables
+ou à responsabilité restreinte.
 Art. 4 (2)
 Art. 5
-Le département de la sécurité, de la police et de l’environnement (6) est l’autorité compétente pour autoriser un acte de procédure à faire dans le canton par l’autorité ou un tribunal d’un
-autre canton.
+Le département de la sécurité (8) est l’autorité compétente pour autoriser un acte de procédure à faire dans le canton par l’autorité ou un tribunal d’un autre canton.
 Art. 6
-Le département de la sécurité, de la police et de l’environnement (6) est l’autorité compétente pour accorder ou demander une extradition et pour tout ce qui concerne l’entraide
-judiciaire.
+Le département de la sécurité (8) est l’autorité compétente pour accorder ou demander une extradition et pour tout ce qui concerne l’entraide judiciaire.
 
 RSG
 
@@ -69,10 +67,12 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 06.04.2011
+03.09.2012
 
 28.02.2006
 18.05.2010
 14.04.2011
+03.09.2012
 
 Modifications :
 1. a. : 2°cons., 7
@@ -83,3 +83,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 5, 6)
 6. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 5, 6)
 7. n.t. : cons.
+8. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5, 6)
