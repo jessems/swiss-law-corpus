@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/172701/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -101,7 +101,7 @@ l'organisateur doit immédiatement en informer le service ou, en cas d'urgence, 
 graves de l'ordre public, soit de la sécurité, de la santé, de la moralité et de la tranquillité publique ainsi que de la bonne foi en affaires (art. 18, al. 1, de la loi).
 Art. 14 Lieux de déroulement
 Les spectacles et les divertissements qui ne se déroulent pas dans une salle autorisée au sens de la loi ne peuvent être autorisés que si les locaux ou les installations ont été agréés
-par le département des constructions et des technologies de l'information(9) (art. 19, al. 1 et 2, de la loi).
+par le département de l’urbanisme(19) (art. 19, al. 1 et 2, de la loi).
 Art. 15 Heures limites pour l’admission des mineurs
 1 Les mineurs de moins de 16 ans non accompagnés d’une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 24 h dans les spectacles et les divertissements.
 2 Les mineurs de moins de 18 ans non accompagnés d’une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 2 h dans les spectacles et les divertissements.
@@ -229,6 +229,7 @@ R concernant les spectacles et divertissements
 07.10.2009
 18.05.2010
 03.11.2010
+03.09.2012
 
 18.12.2007
 11.11.2008
@@ -236,6 +237,7 @@ R concernant les spectacles et divertissements
 31.10.2009
 18.05.2010
 11.11.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 16/2-3
@@ -247,7 +249,7 @@ Modifications :
 7. n.t. : 1/2, 1/4, 1/5a, 2/c, 6-7, 16/2-3, chap. I du titre II, 28, chap. II du titre II, 29-32, chap. III du titre II, 40-41;
 a. : 4°-5° cons., 2/b, 3/1b, 5/2, 9, 10/5, 27/b, 33-39, 42-43
 8. n.t. : 12/1; a. : chap. III du titre I, 11
-9. n.t. : rectification selon 7C/1, B 2 05 (1, 14)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 14)
 10. n.t. : 1, 4, 7, 8/1, 13, 27, 28, 29/1, 30, 31, 32, 40, 41/1, 41/2
 11. a. : 24
 12. n. : (d. : 44-45 >> 28-29) chap. VI;
@@ -259,3 +261,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 16. a. : 12/2, 12/3
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
 18. n.t. : 27
+19. n.t. : rectification selon 7C/1, B 2 05 (14)
