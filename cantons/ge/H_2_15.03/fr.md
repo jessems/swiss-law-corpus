@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 15.03"
 title: "Règlement concernant l’indication du poids sur les gros colis destinés à être transportés par bateaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174534/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/174535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31336"
 format: "pdf"
 ---
@@ -24,8 +24,7 @@ vu la loi fédérale du 28 mars 1934 concernant l’indication du poids sur les 
 vu, d’autre part, les circulaires du Département fédéral de l’économie publique, des 8 novembre 1934 et 2 août 1935,
 arrête :
 Article unique
-Le département de la sécurité, de la police et de l’environnement (3) est chargé de l’exécution de la loi fédérale du 28 mars 1934. Il prend à cet effet les mesures d’exécution
-nécessaires.
+Le département de la sécurité (4) est chargé de l’exécution de la loi fédérale du 28 mars 1934. Il prend à cet effet les mesures d’exécution nécessaires.
 
 RSG
 
@@ -46,12 +45,15 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (article unique)
 2. n.t. : rectification selon 7C/1, B 2 05 (article unique)
 3. n.t. : rectification selon 7C/1, B 2 05 (article unique)
+4. n.t. : rectification selon 7C/1, B 2 05 (article unique)
