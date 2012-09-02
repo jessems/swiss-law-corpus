@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 27.01"
 title: "Règlement concernant le concordat latin sur la culture et le commerce du chanvre"
 lang: "fr"
-version: "2012-07-04"
-source: "https://www.lexfind.ch/tolv/180056/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/180057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31902"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ vu la loi autorisant le Conseil d'Etat à adhérer au concordat latin sur la cul
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de la sécurité, de la police et de l'environnement
-1 Le département de la sécurité, de la police et de l'environnement (ci-après : département) est chargé de l'application du concordat et du présent règlement.
+Art. 1 Département de la sécurité(1)
+1 Le département de la sécurité (1) (ci-après : département) est chargé de l'application du concordat et du présent règlement.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
 a) délivrer les autorisations ordinaires de faire le commerce du chanvre (art. 8 du concordat);
 b) délivrer les autorisations spéciales de faire le commerce du chanvre (art. 11, al. 3, lettre b, du concordat);
@@ -83,10 +83,17 @@ I 2 27.01
 
 R concernant le concordat latin sur la culture et le commerce du chanvre
 
-Modification : néant
-
 Date d'adoption
-27.06.2012
 
 Entrée en vigueur
+
+27.06.2012
+
 04.07.2012
+
+03.09.2012
+
+03.09.2012
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
