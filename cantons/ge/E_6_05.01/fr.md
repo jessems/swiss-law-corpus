@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2012-05-09"
-source: "https://www.lexfind.ch/tolv/170308/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/170309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I(9) Dispositions générales
 Art. 1 (13) Compétence
-1 Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+1 Le département de la sécurité (16) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 2 Le département tient à jour les données relatives aux notaires du canton figurant dans le registre suisse des personnes habilitées à dresser des actes authentiques, conformément à
 l'ordonnance fédérale sur l'acte authentique électronique, du 23 septembre 2011.(15)
 
@@ -124,9 +124,9 @@ Art. 13(4) Modalités et notation
 2 Pour chaque épreuve le maximum est 6.
 3 Toute note égale ou supérieure à 5 est définitivement acquise, quels que soient les résultats obtenus aux autres épreuves.
 4 L'examen est réussi seulement si la moyenne est de 4 pour les épreuves écrites et de 4 pour les épreuves orales. (8)
-5 Est éliminatoire toute note inférieure ou égale à 1, écrits et oraux confondus. Entraîne également l'échec le fait d'avoir au moins deux notes inférieures à 3 (écrits seulement). (8)
+5 Est éliminatoire toute note inférieure ou égale à 1, écrits et oraux confondus. Entraîne également l'échec le fait d'avoir au moins 2 notes inférieures à 3 (écrits seulement). (8)
 6 En cas d’échec, le candidat ne peut se représenter au plus tôt qu’une année après. (8)
-7 Si le candidat échoue à trois reprises, il ne peut se présenter à nouveau. (8)
+7 Si le candidat échoue à 3 reprises, il ne peut se présenter à nouveau. (8)
 Art. 13A(5) Recours
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès de la chambre administrative de la Cour de justice (14). Cette dernière ne peut contrôler que la légalité du
 résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
@@ -239,6 +239,10 @@ Entrée en vigueur
 01.01.2011
 09.05.2012
 
+03.09.2012
+
+03.09.2012
+
 Modifications :
 1. n.t. : dénomination du département (5)
 2. n. : 7/3, ( d. : 15/6 >> 15/7) 15/6,
@@ -263,3 +267,4 @@ n.t. : 14
 14. n.t. : rectification selon 7C/1, B 2 05 (10/7, 13A)
 15. n. : 1/2, 1A/3, 2A, 3A, 3B, 3C;
 n.t. : chap. IA, 3, 10/5
+16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
