@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171691/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ a) le conseil de fondation;
 b) l’organe de contrôle.
 Art. 13 Conseil de fondation
 La fondation est gérée par un conseil de fondation formé de :
-a) 3 représentants de l’Etat, dont le conseiller d’Etat chargé du département de l’intérieur et de la mobilité (5), désignés par le Conseil d’Etat;
+a) 3 représentants de l’Etat, dont le conseiller d’Etat chargé du département de l’intérieur, de la mobilité et de l’environnement (8), désignés par le Conseil d’Etat;
 b) 2 représentants du Conseil administratif de la Ville de Genève, désignés par ce conseil;
 c) 1 représentant de l’Association des communes genevoises, désigné par celle-ci;
 d) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
@@ -167,6 +167,7 @@ Entrée en vigueur
 18.05.2010
 02.07.2010
 01.01.2011
+03.09.2012
 
 28.02.2006
 16.05.2006
@@ -174,6 +175,7 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n. : 13A-13B;
@@ -185,3 +187,4 @@ a. : 13/2
 5. n.t. : rectification selon 7C/1, B 2 05 (13/a)
 6. a. : 14/3 (d. : 14/4 >> 14/3)
 7. n.t. : rectification selon 7C/1, B 2 05 (21/3)
+8. n.t. : rectification selon 7C/1, B 2 05 (13/a)
