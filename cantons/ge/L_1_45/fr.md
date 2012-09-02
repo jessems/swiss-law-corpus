@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178125/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/178126/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -55,8 +55,8 @@ loi générale sur les zones de développement, du 29 juin 1957;
 b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée.
 Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après :
-département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’urbanisme (12) (ci-après : département) peut délivrer d’emblée
+l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
 directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 a) dans les secteurs de développement déjà fortement bâtis;
@@ -192,6 +192,7 @@ Entrée en vigueur
 18.09.2009
 18.05.2010
 01.01.2011
+03.09.2012
 
 16.04.1988
 11.06.1988
@@ -204,6 +205,7 @@ Entrée en vigueur
 24.11.2009
 18.05.2010
 01.01.2011
+03.09.2012
 
 Modifications :
 1. n.t. : 2, 4-5, 8/a
@@ -217,3 +219,4 @@ Modifications :
 9. n. : 4/3, 4/4
 10. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 11. n.t. : rectification selon 7C/1, B 2 05 (12/7)
+12. n.t. : rectification selon 7C/1, B 2 05 (4/2)
