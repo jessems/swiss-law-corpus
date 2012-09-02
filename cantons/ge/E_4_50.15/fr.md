@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/177346/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/177347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -61,18 +61,18 @@ Art. 5 Collaboration en général
 1 Le service instaure une collaboration avec les personnes physiques ou les organismes publics et privés, afin de remplir ses missions.
 2 Il peut faire appel à des spécialistes externes au service.
 Art. 6 Collaboration privilégiée
-1 Le service bénéficie du soutien de la société genevoise de probation (ci‑après : société) et de la fondation des Ateliers Feux-Verts (ci-après : fondation) dans l'accomplissement de
-ses missions.
+1 Le service bénéficie du soutien de la société genevoise de probation (ci‑après : la société) et de la fondation des Ateliers Feux-Verts (ci-après : la fondation) dans l'accomplissement
+de ses missions.
 Société genevoise de probation
 
 2 La société est une association de droit privé qui apporte son aide aux personnes prévenues d'une infraction pénale et aux personnes ayant fait l'objet d'une condamnation pénale afin
 de favoriser l'intégration sociale ou une adaptation à la vie en société. Les statuts de la société sont approuvés par le Conseil d'Etat. Le conseiller d'Etat chargé du département de la
-sécurité, de la police et de l’environnement(1), ou son délégué, fait partie de droit du comité, avec voix délibérative.
+sécurité(3), ou son délégué, fait partie de droit du comité, avec voix délibérative.
 Fondation des Ateliers Feux-Verts
 
 3 La fondation est une fondation de droit privé qui a pour but de gérer des ateliers favorisant des mesures éducatives ainsi que la réinsertion sociale. La modification des buts de la
 fondation doit être approuvée par le Conseil d'Etat.
-4 La société et la fondation sont placées sous la surveillance du département de la sécurité, de la police et de l’environnement (1).
+4 La société et la fondation sont placées sous la surveillance du département de la sécurité (3).
 Art. 7 Rapports
 1 A la demande du juge ou de l'autorité d'exécution, le service établit un rapport sur la personne susceptible de faire l'objet d'une assistance de probation ou de règles de conduite. La
 personne est entendue. Les avis divergents sont mentionnés dans le rapport qui est également signé par la personne concernée.
@@ -127,10 +127,13 @@ Entrée en vigueur
 
 18.05.2010
 06.04.2011
+03.09.2012
 
 18.05.2010
 14.04.2011
+03.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
 2. n.t. : 2°cons., 7/3, 11; a. : 3°cons.
+3. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
