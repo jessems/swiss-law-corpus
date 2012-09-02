@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.16"
 title: "Règlement du quartier carcéral psychiatrique"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172350/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/172351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31137"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Rattachement
 1 Le quartier carcéral psychiatrique est une section de la prison de Champ-Dollon. Il est un établissement psychiatrique au sens de la loi.
-2 Il est géré par l’institut universitaire de médecine légale. La surveillance est assurée par le département de la sécurité, de la police et de l’environnement (3).
+2 Il est géré par l’institut universitaire de médecine légale. La surveillance est assurée par le département de la sécurité (4).
 Art. 2 But
 Le quartier carcéral psychiatrique dispense des traitements et des soins psychiatriques hospitaliers en milieu pénitentiaire à des malades qui sont détenus ou internés en application de
 l’article 43, chiffre 1, alinéa 2, du code pénal suisse.
@@ -95,9 +95,9 @@ d’une admission sont remplies. Le conseil de surveillance psychiatrique doit �
 Chapitre VII Dispositions finales et transitoires
 
 Art. 14 Instructions complémentaires et ordres de service
-1 Le chef du département de la sécurité, de la police et de l’environnement (3) et le médecin responsable du quartier carcéral psychiatrique édictent, sur la base du présent règlement,
-les instructions complémentaires nécessaires.
-2 Les ordres de service du médecin responsable sont transmis au chef du département de la sécurité, de la police et de l’environnement (3), ainsi qu’à la prison.
+1 Le chef du département de la sécurité (4) et le médecin responsable du quartier carcéral psychiatrique édictent, sur la base du présent règlement, les instructions complémentaires
+nécessaires.
+2 Les ordres de service du médecin responsable sont transmis au chef du département de la sécurité (4), ainsi qu’à la prison.
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 12 mai 1988.
 
@@ -120,12 +120,15 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+03.09.2012
 
 01.01.1994
 28.02.2006
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (1/2, 9/3, 14/1-2)
-2. n.t. : rectification selon 7C/1, B 2 05 (1, 9, 14)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/3, 14/1, 14/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/3, 14/1, 14/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/2, 14/1, 14/2)
