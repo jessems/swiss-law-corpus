@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60.02"
 title: "Règlement instituant des mesures d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/171343/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/171344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31026"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ leurs gouvernements, de désigner les services qui s’occupent des chemins pour
 chemins,
 arrête :
 Article unique (3)
-La direction générale de la nature et du paysage du département de l’intérieur et de la mobilité est le service technique compétent pour s’occuper, au sens de l’article 13 de la loi
-fédérale sur les chemins de randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée pédestre.
+La direction générale de la nature et du paysage du département de l’intérieur, de la mobilité et de l’environnement (4) est le service technique compétent pour s’occuper, au sens de
+l’article 13 de la loi fédérale sur les chemins de randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée pédestre.
 
 RSG
 
@@ -47,12 +47,15 @@ de randonnée pédestre
 30.05.2006
 18.05.2010
 29.06.2011
+03.09.2012
 
 30.05.2006
 18.05.2010
 07.07.2011
+03.09.2012
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (article unique)
-2. n.t. : rectification selon 7C/1, B 2 05 (article unique, al. 1)
+1. n.t. : rectification selon 7C/1, B 2 05 (article unique/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (article unique/1)
 3. n.t. : article unique
+4. n.t. : rectification selon 7C/1, B 2 05 (article unique)
