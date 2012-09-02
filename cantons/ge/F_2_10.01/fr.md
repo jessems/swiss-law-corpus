@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179452/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/179453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ a) de l'accord entre la Confédération suisse, d’une part, et la Communauté 
 ou
 b) de l'accord amendant la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange, du 21 juin 2001.
 Art. 2 Départements compétents
-1 Le département de la sécurité, de la police et de l’environnement (3) et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
+1 Le département de la sécurité (4) et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
 2 Ils peuvent déléguer tout ou partie de leurs attributions aux offices qui leur sont subordonnés, soit en particulier l'office cantonal de la population et l'office cantonal de l'inspection et
 des relations du travail.
 
@@ -82,9 +82,9 @@ Art. 9 Devoir de collaborer
 L'employeur ainsi que le ressortissant étranger concerné sont tenus de collaborer avec les autorités compétentes et de fournir des indications exactes et complètes sur les éléments
 déterminants pour l'examen de la demande.
 Art. 10 Logement
-1 Lorsque l'existence d'un logement approprié est une condition à l'admission des ressortissants étrangers, l'office cantonal de la population peut demander au département des
-constructions et des technologies de l'information de vérifier si les logements respectent toutes les exigences légales et réglementaires en matière de salubrité et de sécurité.
-2 Pour ce faire, le département des constructions et des technologies de l'information ainsi que l'office cantonal de la population ont accès en tout temps auxdits logements.
+1 Lorsque l'existence d'un logement approprié est une condition à l'admission des ressortissants étrangers, l'office cantonal de la population peut demander au département de
+l’urbanisme(4) de vérifier si les logements respectent toutes les exigences légales et réglementaires en matière de salubrité et de sécurité.
+2 Pour ce faire, le département de l’urbanisme (4) ainsi que l'office cantonal de la population ont accès en tout temps auxdits logements.
 3 Par logement approprié, on entend un logement dont les caractéristiques permettent de loger convenablement le nombre de personnes appelées à l'occuper, et qui répond à toutes
 les exigences légales et réglementaires en matière de salubrité et de sécurité.
 4 Les propriétaires des logements sont tenus de répondre aux demandes d'information des autorités compétentes.
@@ -108,7 +108,10 @@ b) demandes d'autorisation pour l'exercice d'une première activité des requér
 
 50 F
 
-c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial 200 F
+c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial
+
+200 F
+
 d) demande de passage d'une activité salariée à une activité indépendante
 
 200 F
@@ -199,12 +202,15 @@ Entrée en vigueur
 26.08.2009
 10.03.2010
 18.05.2010
+03.09.2012
 
 03.09.2009
 01.06.2010
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 4/3
 2. n.t. : 5/2
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 10/1, 10/2)
