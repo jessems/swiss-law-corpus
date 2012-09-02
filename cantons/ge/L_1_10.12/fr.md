@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/173566/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/173568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Chapitre I Dispositions générales
 Art. 1 (2) Octroi des permissions
 1 Toute utilisation du domaine public excédant l’usage commun, au sens des articles 13 de la loi sur le domaine public, du 24 juin 1961, et 56 de la loi sur les routes, du 28 avril 1967,
 doit faire l’objet d’une permission octroyée, sous réserve de celles qui sont de la compétence du Conseil d’Etat, par :
-a) le département des constructions et des technologies de l'information (6) pour les voies publiques au sens de l’article 4 de la loi sur les routes;
+a) le département de l’urbanisme(10) pour les voies publiques au sens de l’article 4 de la loi sur les routes;
 b) l’autorité communale pour les voies publiques communales au sens de l’article 4 de la loi sur les routes.
 2 Dans les limites de la loi et le respect des conditions liées à l’octroi de la permission, les particuliers disposent d’un droit à l’utilisation du domaine public excédant l’usage commun
 lorsqu’aucun intérêt prépondérant ne s’y oppose.
@@ -53,15 +53,14 @@ Les permissions doivent être présentées, à toute réquisition, aux agents de
 Art. 6 (2) Modification de l’utilisation
 Le bénéficiaire de la permission doit aviser immédiatement les services compétents de toute modification ainsi que de la fin de l’utilisation du domaine public.
 Art. 7 Obligations du bénéficiaire
-1 Indépendamment de l’obtentiond’une permission, aucun travail, dépôt de matériaux ou d’objets pouvant gêner la circulation ne sera entrepris sans que les départements de la
-sécurité, de la police et de l’environnement(8) et des constructions et des technologies de l'information (6) en aient été informés une semaine à l’avance. (2)
-2 Demeurent toutefois réservés les travaux urgents qui doivent être entrepris sans délai, à charge pour l’intéressé d’en informer immédiatement les départements des constructions et
-des technologies de l'information(6) et de la sécurité, de la police et de l’environnement (8).
+1 Indépendamment de l’obtention d’une permission, aucun travail, dépôt de matériaux ou d’objets pouvant gêner la circulation ne sera entrepris sans que les départements de la
+sécurité(10) et de l’urbanisme(10) en aient été informés une semaine à l’avance. (2)
+2 Demeurent toutefois réservés les travaux urgents qui doivent être entrepris sans délai, à charge pour l’intéressé d’en informer immédiatement les départements de l’urbanisme (10) et
+de la sécurité(10).
 3 Ces départements prescrivent dans chaque cas, en tenant compte de toutes les circonstances, les mesures qui doivent être prises pour assurer dans la mesure du possible la liberté
 de la circulation, sans préjudice de toutes les mesures de sécurité que l’entrepreneur est tenu de prendre ou d’autres dispositions légales applicables.
 4 Un passage suffisant doit toujours rester libre pour la circulation des piétons.
-5 Aucune rue, route ou place ouverte à la circulation publique ne peut être barrée, même partiellement ou temporairement, sans la permission du département de la sécurité, de la
-police et de l’environnement(8).
+5 Aucune rue, route ou place ouverte à la circulation publique ne peut être barrée, même partiellement ou temporairement, sans la permission du département de la sécurité (10).
 6 Toute utilisation du domaine public excédant l’usage commun doit être effectuée de manière à ne masquer aucune plaque indicatrice d’un nom de rue, d’un numéro de maison, la
 signalisation routière ou les plaques de signalisation des services publics.(2)
 7 Le propriétaire d’une tente, d’une marquise, de parements de décoration, d’attributs de commerce et d’autres objets faisant saillie sur le domaine public doit veiller au bon entretien de
@@ -75,9 +74,9 @@ Art. 9 Installations occasionnelles
 octroyées pour une courte durée.(2)
 2 Elles font l’objet d’une taxe fixe qui doit être payée avant l’utilisation de la permission.
 Art. 9A (9) Désaffectation
-Avec l’accord du département des constructions et des technologies de l’information, le département chargé de la surveillance des communes est compétent pour approuver la
-désaffectation du domaine public communal, lorsqu’il s’agit d’une situation visée par l’article 11, alinéa 2, de la loi sur le domaine public, du 24 juin 1961, et qu’une délibération du
-Conseil municipal y relative a été approuvée.
+Avec l’accord du département de l’urbanisme (10), le département chargé de la surveillance des communes est compétent pour approuver la désaffectation du domaine public
+communal, lorsqu’il s’agit d’une situation visée par l’article 11, alinéa 2, de la loi sur le domaine public, du 24 juin 1961, et qu’une délibération du Conseil municipal y relative a été
+approuvée.
 
 Chapitre II Utilisation du domaine public(2)
 Section 1 Saillies, enseignes, panneaux et banderoles
@@ -147,8 +146,8 @@ pas constituer une gêne pour la visibilité ni entraver la circulation.
 Section 8 Occupations diverses
 Art. 32(2) Stationnement des cycles, cyclomoteurs et motocycles
 1 L’autorité compétente peut permettre aux marchands de cycles, cyclomoteurs ou motocycles d’occuper une partie déterminée du trottoir ou de la chaussée pour le stationnement de
-ces véhicules, pour autant que la largeur du domaine public et les conditions générales de la circulation le permettent. Le préavis du département de l’intérieur et de la mobilité(8) est
-requis pour toute occupation de la chaussée.
+ces véhicules, pour autant que la largeur du domaine public et les conditions générales de la circulation le permettent. Le préavis du département de l’intérieur, de la mobilité et de
+l’environnement(10) est requis pour toute occupation de la chaussée.
 2 Tout autre dépôt de même que tous travaux de réparation et d’entretien de véhicules sont interdits.
 3 Les véhicules doivent être enlevés dès la fermeture obligatoire du commerce, sauf dérogation.
 [Art. 33, 34] (2)
@@ -172,7 +171,7 @@ Art. 39 Canalisations souterraines
 2 Il demeure responsable des dégâts causés aux canalisations publiques ou privées.
 Art. 40 Eclairage et moyens de protection
 Les chantiers doivent être signalés, éclairés et clôturés conformément aux dispositions de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979, et aux instructions
-du département de l’intérieur et de la mobilité (8).
+du département de l’intérieur, de la mobilité et de l’environnement(10).
 Art. 41 Remise en état
 L’occupation du domaine public peut faire l’objet d’un constat contradictoire avant les travaux et le bénéficiaire de la permission est tenu de la remise en état à ses frais.
 Art. 42 Bennes
@@ -201,15 +200,15 @@ Art. 48 Enquête
 1 Dès que des travaux comportant construction, correction ou réfection de routes sont envisagés par les services d’une collectivité publique, ceux-ci sont tenus d’en avertir les divers
 services concernés ainsi que, dans la mesure du possible, les propriétaires intéressés pour leur permettre de présenter leurs observations éventuelles et d’étudier la pose ou la
 modification des installations qui les intéressent.
-2 Un délai leur est imparti pour soumettre au département des constructions et des technologies de l'information (6) les projets des travaux qu’ils envisagent et demander à l’autorité
-compétente les permissions nécessaires.
+2 Un délai leur est imparti pour soumettre au département de l’urbanisme (10) les projets des travaux qu’ils envisagent et demander à l’autorité compétente les permissions
+nécessaires.
 3 Un avis est publié dans la Feuille d’avis officielle.
 Art. 49 Avis aux autorités
 1 Afin de permettre la surveillance des fouilles le requérant doit prévenir l’autorité compétente avant de commencer les travaux.
-2 Pour permettre l’exécution et la surveillance des raccordements de canalisations sur tous les réseaux publics, communaux et cantonaux, le requérant doit prévenir le département
-des constructions et des technologies de l'information (6) ainsi que l’autorité communale.
-3 Avant de commencer les travaux le requérant communique au département des constructions et des technologies de l'information (6) la date de mise en chantier ainsi que la date à
-laquelle le raccordement doit être exécuté. Suivant l’importance du travail, un programme d’avancement des travaux peut être demandé au requérant.
+2 Pour permettre l’exécution et la surveillance des raccordements de canalisations sur tous les réseaux publics, communaux et cantonaux, le requérant doit prévenir le département de
+l’urbanisme(10) ainsi que l’autorité communale.
+3 Avant de commencer les travaux le requérant communique au département de l’urbanisme (10) la date de mise en chantier ainsi que la date à laquelle le raccordement doit être
+exécuté. Suivant l’importance du travail, un programme d’avancement des travaux peut être demandé au requérant.
 4 Dans le cas où le remblayage est effectué sans avertissement préalable, l’autorité compétente fait procéder à une réouverture totale ou partielle de la fouille, aux frais du requérant,
 en vue de contrôler si le travail a été fait conformément aux normes et règlements en vigueur.
 Art. 49A(5) Champ d’application et définitions
@@ -265,14 +264,14 @@ Section 3 Parois moulées et ancrages
 Art. 56 Parois moulées, ancrages et installations analogues
 1 L’autorité compétente peut restreindre ou même refuser les parois moulées, ancrages ou installations analogues si elle juge qu’ils aliènent par trop le domaine public ou peuvent être
 la cause d’inconvénients graves ou représentent un danger pour autrui ainsi que pour tout autre motif d’intérêt général ou public.
-2 Dans les cas où ce genre d’installations est permis, le requérant doit en présenter la cadastration au département des constructions et des technologies de l'information, (6) en 10
-exemplaires, au plus tard 30 jours dès l’achèvement des travaux.
+2 Dans les cas où ce genre d’installations est permis, le requérant doit en présenter la cadastration au département de l’urbanisme (10), en 10 exemplaires, au plus tard 30 jours dès
+l’achèvement des travaux.
 3 Les ancrages ou installations analogues situés sur le tracé de futurs ouvrages publics doivent être supprimés ou modifiés aux frais du propriétaire actuel de la construction.
 
 Section 4 Opérations de vidange
 Art. 57 Modalités
 L’entrepreneur qui procède à des opérations de vidange sur le domaine public doit se conformer aux instructions qui peuvent lui être données par les agents de la police, du
-département des constructions et des technologies de l'information(6), et des Services industriels.
+département de l’urbanisme (10), et des Services industriels.
 Art. 58 Gêne
 Le travail doit être fait avec la plus grande célérité et de façon à gêner le moins possible la circulation publique. Il doit être exécuté de jour, sauf autorisation ou permission spéciale.
 Art. 59 Etat du matériel
@@ -321,6 +320,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 03.11.2010
+03.09.2012
 
 15.11.2001
 15.09.2005
@@ -328,6 +328,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 11.11.2010
+03.09.2012
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -343,3 +344,4 @@ a. : 2, 12-17
 7. n.t. : rectification selon 7C/1, B 2 05 (49B/1, 49C/1, 49C/2)
 8. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/5, 32/1, 40, 50/2)
 9. n. : 3°cons., 9A
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 56/2, 57)
