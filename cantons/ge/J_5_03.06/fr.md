@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/176925/fr"
+version: "2012-09-03"
+source: "https://www.lexfind.ch/tolv/176926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
@@ -36,8 +36,8 @@ Art. 3 Composition
 a) 1 président n’appartenant pas aux cadres de l’administration cantonale genevoise;
 b) 4 représentants de l’administration cantonale (2), soit :
 – 1 représentant du département de l’instruction publique, de la culture et du sport (4),
-– 1 représentant du département de la sécurité, de la police et de l’environnement (4),
-– 1 représentant du département des constructions et des technologies de l'information (2),
+– 1 représentant du département de la sécurité (5),
+– 1 représentant du département de l’urbanisme (5),
 – 1 représentant du département de la solidarité et de l’emploi (2);
 c) 3 représentants de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève;
 d) 6 représentants des associations privées travaillant dans le domaine de la politique familiale;
@@ -81,14 +81,17 @@ Entrée en vigueur
 30.05.2006
 10.03.2010
 18.05.2010
+03.09.2012
 
 09.03.2006
 30.05.2006
 01.06.2010
 18.05.2010
+03.09.2012
 
 Modifications :
 1. n.t. : 3/1b, 6
-2. n.t. : rectification selon 7C/1, B 2 05 (3, 6)
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1b, 6)
 3. n. : 3/5; n.t. : 3/3, 5
 4. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
+5. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
