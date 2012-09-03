@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.125"
 title: "Règlement général des études des lycées d'enseignement professionnel"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/61054/fr"
+version: "2012-09-04"
+source: "https://www.lexfind.ch/tolv/61056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11551"
 format: "pdf"
 ---
@@ -18,22 +18,20 @@ Règlement général
 des études des lycées d'enseignement professionnel
 
 Etat au
-er
-1 août 2011
+4 septembre 2012
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
+vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 1);
 vu l'ordonnance fédérale sur la maturité professionnelle, du 30 novembre
 19982);
-3)
-vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 ;
-vu le règlement organique des lycées d'enseignement professionnel, du 12
-mai 19994),
+vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 3);
+vu le règlement organique des lycées d'enseignement professionnel, du 12 mai
+19994),
 arrête:
 
 I. Dispositions générales
-Etablissements de
+Établissements de
 formation
 
 Article premier 1Sont habilités à préparer à la maturité professionnelle les
@@ -42,7 +40,7 @@ Centre de formation professionnelle du Littoral neuchâtelois (CPLN) et au
 Centre intercommunal de formation des Montagnes neuchâteloises (CIFOM).
 2
 
-L'Ecole supérieure de commerce de Neuchâtel (Lycée Jean-Piaget) est
+L'École supérieure de commerce de Neuchâtel (Lycée Jean-Piaget) est
 habilitée à préparer à la maturité professionnelle commerciale.
 Organisation
 
@@ -83,11 +81,9 @@ RSN 414.110.1
 1
 
 411.125
-5)
-
 Directives
 
-Art. 4 La mise en application des modèles mentionnés à l'article 2 du
+Art. 45) La mise en application des modèles mentionnés à l'article 2 du
 présent règlement fait l'objet de directives édictées par le Département de
 l'éducation, de la culture et des sports.
 
@@ -113,8 +109,8 @@ obligatoire
 Art. 66) 1Sont admis aux études de la maturité professionnelle les candidats
 promus du degré 11 de la section de maturité, de la section moderne, de la
 section préprofessionnelle de l'école secondaire ou d'une classe de
-raccordement et qui remplissent les conditions particulières fixées pour
-chaque filière.
+raccordement et qui remplissent les conditions particulières fixées pour chaque
+filière.
 2
 
 Les candidats peuvent être tenus de passer un examen d'admission.
@@ -255,14 +251,13 @@ note suffisante est 4.0.
 3
 
 411.125
-8)
-
 Calcul des
 moyennes
 
-Art. 16 A l'exception de la moyenne générale, et sous réserve de l'article
-33, alinéa 3, du présent règlement, toutes les moyennes se calculent au
-centième de point et sont arrondies au demi-point supérieur à partir de vingtcinq centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
+Art. 168) A l'exception de la moyenne générale, et sous réserve de l'article 33,
+alinéa 3, du présent règlement, toutes les moyennes se calculent au centième
+de point et sont arrondies au demi-point supérieur à partir de vingt-cinq
+centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
 
 Moyennes
 semestrielles
@@ -294,8 +289,8 @@ dixième supérieur à partir de cinq centièmes.
 Bulletin semestriel
 
 Art. 20 Les appréciations sont consignées dans des bulletins semestriels qui
-contiennent également les observations éventuelles à valeur promotionnelle
-ou indicative.
+contiennent également les observations éventuelles à valeur promotionnelle ou
+indicative.
 
 Bulletin annuel
 
@@ -307,12 +302,7 @@ c) la décision de promotion.
 lV. Promotion
 Conditions
 
-10)
-
-1
-
-Art. 22
-Pour être promu dans une année subséquente d'études, l'élève
+Art. 2210) 1Pour être promu dans une année subséquente d'études, l'élève
 doit satisfaire aux conditions cumulatives suivantes:
 a) une moyenne générale de 4.0 au moins;
 b) pas plus de deux moyennes annuelles inférieures à 4.0;
@@ -365,8 +355,8 @@ V. Examens
 Admission aux
 examens
 
-Art. 26 1Sont admis aux examens les candidats qui remplissent les
-conditions de fréquentation et de promotion des filières respectives.
+Art. 26 1Sont admis aux examens les candidats qui remplissent les conditions
+de fréquentation et de promotion des filières respectives.
 2
 
 Des directives fixent les modalités.
@@ -389,9 +379,7 @@ Pour les candidats des modèles échelonnés, la branche pratique est évaluée
 au terme de l'activité pratique en entreprise.
 Jury
 
-1
-
-Art. 28 Tous les examens sont appréciés et notés par un jury qui comprend
+Art. 28 1Tous les examens sont appréciés et notés par un jury qui comprend
 au moins deux membres, dont le maître enseignant et un expert externe.
 2
 
@@ -401,8 +389,8 @@ Préparation des
 examens
 
 Art. 29 1Tous les examens sont préparés dans le cadre de réunions
-d'enseignants des LEP auxquelles participent, dans la mesure du possible,
-des enseignants des Hautes écoles spécialisées.
+d'enseignants des LEP auxquelles participent, dans la mesure du possible, des
+enseignants des Hautes écoles spécialisées.
 2
 
 Les examens de maturité professionnelle sont harmonisés et coordonnés
@@ -418,16 +406,15 @@ Art. 30 Le candidat qui a recours à des moyens frauduleux est renvoyé. Le
 renvoi est considéré comme un échec à la session en cours. Le candidat ne
 peut se prévaloir d'aucun acquis.
 
-5
-
-411.125
 Branches
 d'examens
 
-Art. 31 Les candidats à la maturité professionnelle passent les examens
-dans les branches de maturité professionnelle définies dans les plans
-d'études.
+Art. 31 Les candidats à la maturité professionnelle passent les examens dans
+les branches de maturité professionnelle définies dans les plans d'études.
 
+5
+
+411.125
 Durée des
 examens
 
@@ -450,8 +437,8 @@ l'article 15.
 
 En cas d'examen écrit et oral, la note d'examen résulte de la moyenne,
 calculée au centième et arrondie au demi-point supérieur à partir de vingt-cinq
-centièmes ou à l'entier supérieur à partir de septante-cinq centièmes des
-notes de chacun de ces examens.
+centièmes ou à l'entier supérieur à partir de septante-cinq centièmes des notes
+de chacun de ces examens.
 3
 
 Dans les branches soumises à l'examen, la moyenne de branche correspond
@@ -462,14 +449,12 @@ d'enseignement de la branche.
 4
 Dans chaque branche qui n'est pas soumise à un examen, la moyenne finale
 de maturité est la moyenne de la dernière année où elle a été enseignée.
-Moyenne générale Art. 34
+Moyenne générale Art. 34 La moyenne générale de maturité professionnelle est égale à la
 de maturité
-
-La moyenne générale de maturité professionnelle est égale à la
 moyenne arithmétique de toutes les notes des branches d'examen et des
+
 moyennes des branches non soumises à l'examen. Elle est calculée au
 centième et arrondie au dixième supérieur à partir de cinq centièmes.
-
 Conditions de
 réussite
 
@@ -489,12 +474,22 @@ En dérogation à l'alinéa 1, lettre b, du présent article, une insuffisance
 supplémentaire, mais supérieure ou égale à 3.0 peut être admise dans les
 branches de formation CFC ou diplôme pour les filières intégrées ou
 échelonnées à plein temps en école.
-Articulation de la Art. 36 1L'élève qui échoue à l'examen de maturité professionnelle reçoit un
+Articulation de la
+Art. 36 1L'élève qui échoue à l'examen de maturité professionnelle reçoit un
 maturité avec le
-CFC ou un diplôme, pour autant qu'il remplisse les conditions requises pour
+CFC ou un diplôme, pour autant qu'il remplisse les conditions requises pour les
 CFC ou le diplôme
 
-les obtenir.
+obtenir.
+2
+
+Les candidats à la maturité professionnelle doivent réussir respectivement
+leur examen de CFC ou de diplôme et leur examen de maturité
+professionnelle.
+3
+
+Dans ces cas-là, les notes de branches de maturité professionnelle
+s'appliquent également au CFC et au diplôme.
 
 11)
 12)
@@ -505,20 +500,12 @@ Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 Teneur selon arrêté du 23 mars 2000 et A du 4 septembre 2009 (FO 2009 N° 37)
 
 411.125
-2
-
-Les candidats à la maturité professionnelle doivent réussir respectivement
-leur examen de CFC ou de diplôme et leur examen de maturité
-professionnelle.
-3
-
-Dans ces cas-là, les notes de branches de maturité professionnelle
-s'appliquent également au CFC et au diplôme.
 4
 
 En cas d'échec au CFC ou au diplôme et de réussite des examens de la
 maturité, le titre de maturité est remis au moment où le CFC ou le diplôme est
 acquis.
+
 Mentions
 
 Art. 37 La mention "Très bien" est décernée aux candidats obtenant la
@@ -551,8 +538,8 @@ Département de l'éducation, de la culture et des sports, Château, 2001
 Neuchâtel.
 2
 
-Le recours doit être adressé par écrit, dans les vingt jours dès la
-communication de la décision.
+Le recours doit être adressé par écrit, dans les 30 jours dès la communication
+de la décision.
 Dispositions
 transitoires
 
@@ -576,19 +563,20 @@ b) les directives d'examens pour l'obtention de la maturité professionnelle
 commerciale – Voie A, du 20 décembre 1996;
 c) les directives relatives à l'acquisition des trois derniers crédits nécessaires à
 l'obtention de la maturité commerciale – Voie A, du 20 décembre 1996;
-
-13)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-7
-
-411.125
 d) les directives relatives au déroulement de l'activité professionnelle et à
 l'attribution des crédits concernant le travail personnel pour l'obtention de la
 maturité professionnelle commerciale – Voie B, du 20 décembre 1996;
 e) les directives relatives à l'obtention de la maturité professionnelle
 commerciale – Voie C post-CFC et post-diplôme, du 22 février 1999;
+
+13)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 septembre 2012 (FO 2012 N° 37)
+avec effet immédiat
+
+7
+
+411.125
 f) le règlement général de la maturité professionnelle technique, du 12 mai
 1998;
 g) le règlement général de la maturité professionnelle artisanale – admission,
