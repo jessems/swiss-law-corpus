@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120831/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120831-de-pdf-a.pdf"
+version: "2012-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120904-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 31. August 2012)
+vom 16. Mai 2007 (Stand am 4. September 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -211,7 +211,8 @@ Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
-Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
+Gebiete und Teile davon, aus denen das Verbringen bestimmter
+Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
@@ -219,8 +220,8 @@ Nr. 644/2012, ABl. L 187 vom 17.7.2012, S. 18.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Durchführungsbeschluss 2012/111/EU,
-ABl. L 50 vom 23.2.2012, S. 49.
+zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
+ABl. L 231 vom 28.8.2012, S. 13.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -255,9 +256,9 @@ vom 19. Okt. 2011 (AS 2011 4597), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez.
 Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 28. Febr. 2012 (AS 2012 961),
 vom 29. März 2012 (AS 2012 1607), vom 26. April 2012 (AS 2012 2413), vom 16. Mai
 2012 (AS 2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012
-3795), vom 31. Juli 2012 (AS 2012 4177), vom 21. Aug. 2012 (AS 2012 4491), vom 27.
-Aug. 2012 (AS 2012 4557) und vom 13. Aug. 2012, in Kraft seit 31. Aug. 2012 (AS 2012
-4349).
+3795), vom 21. Aug. 2012 (AS 2012 4491), vom 27. Aug. 2012 (AS 2012 4557), vom 13.
+Aug. 2012 (AS 2012 4349) und vom 3. Sept. 2012, in Kraft seit 3. Sept. 2012 (AS 2012
+4609).
 
 916.443.106
 
@@ -268,10 +269,9 @@ Kategorie
 EU-Erlass
 
 Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE
-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Durchführungsbeschluss 2012/111/EU,
-ABl. L 50 vom 23.2.2012, S. 49.
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
+zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
+ABl. L 231 vom 28.8.2012, S. 13.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -466,8 +466,8 @@ ABl. L 198 vom 30.7.2011, S. 3.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Durchführungsbeschluss 2012/111/EU,
-ABl. L 50 vom 23.2.2012, S. 49.
+zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
+ABl. L 231 vom 28.8.2012, S. 13.
 
 7
 
@@ -1128,28 +1128,23 @@ die Europäische Union, ABl. L 175 vom 10.7.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 914/2011, ABl. L 237 vom 14.9.2011, S. 1.
 
-20. Tierdärme zur
-Umhüllung
+20. Tierdärme zur Umhüllung
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
-und des Rates vom 22. Mai 2001 mit Vorschriften zur
-Verhütung, Kontrolle und Tilgung bestimmter transmissibler
-spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001,
-S. 1;
+und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 189/2011,
 ABl. L 53 vom 26.2.2011, S. 56.
-Entscheidung 2003/779/EG der Kommission vom
-31. Oktober 2003 zur Festlegung der Veterinärbedingungen
-und des Veterinärzeugnisses für die Einfuhr von Tierdärmen
-aus Drittländern, ABl. L 285 vom 1.11.2003, S. 38;
+Entscheidung 2003/779/EG der Kommission vom 31. Oktober
+2003 zur Festlegung der Veterinärbedingungen und
+des Veterinärzeugnisses für die Einfuhr von Tierdärmen aus
+Drittländern, ABl. L 285 vom 1.11.2003, S. 38;
 zuletzt geändert durch Entscheidung 2004/414/EG, ABl. L 151
 vom 30.4.2004, S. 65, berichtigt in ABl. L 208 vom 10.6.2004,
 S. 56.
 Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE
-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Durchführungsbeschluss 2012/111/EU,
-ABl. L 50 vom 23.2.2012, S. 49.
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
+zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
+ABl. L 231 vom 28.8.2012, S. 13.
 
 21. tierische Nebenprodukte
 

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120831-fr-pdf-a.pdf"
+version: "2012-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120904-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 31 août 2012)
+du 16 mai 2007 (Etat le 4 septembre 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -227,7 +227,7 @@ déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
-2012/111/UE, JO L 50 du 23.2.2012, p. 49.
+2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -261,9 +261,9 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 le ch. II de l’O du DFE du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du
 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 26 avril 2012
 (RO 2012 2413), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
-27 juin 2012 (RO 2012 3795), du 31 juil. 2012 (RO 2012 4177), du 21 août 2012
-(RO 2012 4491), du 27 août 2012 (RO 2012 4557) et du 13 août 2012, en vigueur depuis
-le 31 août 2012 (RO 2012 4349).
+27 juin 2012 (RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 13 août 2012
+(RO 2012 4349), du 27 août 2012 (RO 2012 4557) et du 3 sept. 2012, en vigueur depuis
+le 4 sept. 2012 (RO 2012 4609).
 
 Ordonnance sur les contrôles OITE
 
@@ -278,7 +278,7 @@ déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
-2012/111/UE, JO L 50 du 23.2.2012, p. 49.
+2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -493,7 +493,7 @@ Agriculture
 Texte législatif de l’UE
 
 modifiée en dernier lieu par la décision d’exécution
-2012/111/UE, JO L 50 du 23.2.2012, p. 49.
+2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 14. lait
 
 Règlement (UE) no 605/2010 de la Commission du 2 juillet
@@ -1228,18 +1228,17 @@ Agriculture
 Texte législatif de l’UE
 
 Décision 2003/779/CE de la Commission du 31 octobre 2003
-établissant les conditions sanitaires et la certification
-vété-rinaire requises à l’importation de boyaux d’animaux en
-provenance de pays tiers, JO L 285 du 01.11.2003, p. 38;
-modifiée en dernier lieu par la décision 2004/414/CE, JO L
-151 du 30.4.2004, p. 65, rectifiée au JO L 208 du 10.6.2004,
-p. 56.
+établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
+provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
+modifiée en dernier lieu par la décision 2004/414/CE,
+JO L 151 du 30.4.2004, p. 65, rectifiée au JO L 208 du
+10.6.2004, p. 56.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
-2012/111/UE, JO L 50 du 23.2.2012, p. 49.
+2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 21. sous-produits animaux
 
 Règlement (CE) no 1069/2009 du Parlement européen et du

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120831/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120831-it-pdf-a.pdf"
+version: "2012-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120904-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 31 agosto 2012)
+del 16 maggio 2007 (Stato 4 settembre 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -226,7 +226,7 @@ alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
-2012/111/UE, GU L 50 del 23.2.2012, pag. 49.
+2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -246,8 +246,6 @@ importazioni da paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
-modificata in ultimo dalla decisione di esecuzione
-2012/479/UE, GU L 219 del 17.8.2012, pag. 23.
 
 17
 
@@ -261,9 +259,9 @@ del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011 (RU 2011 4597), del 10 nov. 20
 n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 28
 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del 26 apr. 2012
 (RU 2012 2413), del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469),
-del 27 giu. 2012 (RU 2012 3795), del 31 lug. 2012 (RU 2012 4177), del 21 ago. 2012
-(RU 2012 4491), del 27 ago. 2012 (RU 2012 4557) e del 13 ago. 2012, in vigore dal 31
-ago. 2012 (RU 2012 4349).
+del 27 giu. 2012 (RU 2012 3795), del 13 ago. 2012 (RU 2012 4349), del 21 ago. 2012
+(RU 2012 4491), del 27 ago. 2012 (RU 2012 4557) e del 3 set. 2012, in vigore dal 4 set.
+2012 (RU 2012 4609).
 
 916.443.106
 
@@ -273,13 +271,15 @@ Categoria
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2012/479/UE, GU L 219 del 17.8.2012, pag. 23.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
-2012/111/UE, GU L 50 del 23.2.2012, pag. 49.
+2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -328,19 +328,19 @@ Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata in ultimo dalla decisione di esecuzione
-2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 
 5
 
 916.443.106
 
-Agricoltura
-
 Categoria
+
+Agricoltura
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 5. embrioni di bovini
 
 Decisione 2006/168/CE della Commissione, del 4 gennaio
@@ -404,6 +404,16 @@ Comunità, GU L 8 del 13.1.2007, pag. 29;
 modificata in ultimo dalla decisione di esecuzione
 2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
 
+6
+
+916.443.106
+
+Ordinanza sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 11. carni dei conigli
 d’allevamento, carni di
 leporidi selvatici, carni di
@@ -417,23 +427,13 @@ fini dell’importazione nella Comunità, o del transito sul suo
 territorio, della carne dei leporidi selvatici, di alcuni mammiferi
 terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12.
-
-6
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
+
 12. lumache, cosce di rana,
 gelatina, miele e pappa reale
 destinati al consumo umano
@@ -478,7 +478,17 @@ uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
 modificata in ultimo dalla decisione di esecuzione
-2012/111/UE, GU L 50 del 23.2.2012, pag. 49.
+2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
+
+7
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
 
 14. latte
 
@@ -487,17 +497,6 @@ Regolamento (UE) n. 605/2010 della Commissione, del
 sanitaria e la certificazione veterinaria per l’introduzione
 nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
-
-7
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 914/2011, GU L 237 del 14.9.2011, pag. 1.
 Decisione 2011/163/UE della Commissione, del
@@ -506,6 +505,7 @@ da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
+
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -1161,11 +1161,9 @@ Consiglio, del 22 maggio 2001, recante disposizioni per la
 prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
 modificato in ultimo dal regolamento (UE) n. 189/2011,
 GU L 53 del 26.2.2011, pag. 56.
-Decisione 2003/779/CE della Commissione, del
-31 ottobre 2003, che stabilisce le norme di polizia sanitaria e
-di certificazione veterinaria per l’importazione di involucri di
-origine animale da paesi terzi, GU L 285 dell’1.11.2003,
-pag. 38;
+Decisione 2003/779/CE della Commissione, del 31 ottobre
+2003, che stabilisce le norme di polizia sanitaria e di certificazione veterinaria per l’importazione di involucri di origine
+animale da paesi terzi, GU L 285 dell’1.11.2003, pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 64, rettificata nella GU L 208 del
 10.6.2004, pag. 56.
@@ -1175,7 +1173,7 @@ uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
 modificata in ultimo dalla decisione di esecuzione
-2012/111/UE, GU L 50 del 23.2.2012, pag. 49.
+2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 
 21. sottoprodotti di origine
 animale
