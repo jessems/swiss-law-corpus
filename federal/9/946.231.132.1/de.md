@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Verordnung vom 2. Februar 2011 über Massnahmen gegen gewisse Personen aus der Arabischen Republik Ägypten"
 lang: "de"
-version: "2011-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110216-de-pdf-a.pdf"
+version: "2012-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20120906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20120906-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über Massnahmen gegen gewisse Personen aus der
 Arabischen Republik Ägypten
-vom 2. Februar 2011 (Stand am 16. Februar 2011)
+vom 2. Februar 2011 (Stand am 6. September 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -160,10 +160,56 @@ Elham Sayed Salem Sharshar,
 Ehefrau des ehemaligen Innenministers Habib Ibrahim El Adli
 Sherif Habib Ibrahim El Adli,
 Sohn des ehemaligen Innenministers Habib Ibrahim El Adli
-
+Hussein Kamal El Din Ibrahim Salem, geboren am 11. November 1933,
+Unternehmer
+Nazima Abdel Hamid Ismail Mohamed, geboren am 9. Juli 1936,
+Ehefrau von Hussein Kamal El Din Ibrahim Salem
+Khaled Hussein Kamal El Din Ibrahim Salem, geboren am 4. August 1961,
+Sohn von Hussein Kamal El Din Ibrahim Salem
+Ain Al Hayah Abbas Mosaad Alhamamy, geboren am 14. August 1969,
+Ehefrau von Khaled Hussein Kamal El Din Ibrahim Salem (Passnummer 99133)
+Mohamed Ibrahim Ibrahim Soliman, geboren am 6. Juni 1946,
+ehemaliger Minister für Wohnungsbau und Stadtentwicklung
+Mona Salah El Din El Monayeri, geboren am 7. November 1954,
+Ehefrau von Mohamed Ibrahim Ibrahim Soliman
 3
 
 4
 
-Bereinigt gemäss Ziff. I der V des EDA vom 16. Febr. 2011, in Kraft seit 16. Febr. 2011
-(AS 2011 803).
+Bereinigt gemäss Ziff. I der V des EDA vom 16. Febr. 2011 (AS 2011 803) und vom
+4. Sept. 2012, in Kraft seit 6. Sept. 2012 (AS 2012 4613).
+
+Massnahmen gegen gewisse Personen aus Ägypten
+
+946.231.132.1
+
+Yassin Ibrahim Lotfy Mansour, geboren am 8. August 1961, Unternehmer
+Sherin Mohamed Kamel Moustafa Kamel, geboren am 11. September 1975,
+Ehefrau von Yassin Ibrahim Lotfy Mansour
+Gamal Eddin Abdel Aziz Amin Rashid, geboren am 16. Oktober 1936,
+ehemaliger Sekretär von Hosni Mubarak
+Magda Abdel Fattah Elbendary, geboren am 12. Mai 1936,
+Ehefrau von Gamal Eddin Abdel Aziz Amin Rashid
+Ahmed Mahmoud Nazief, geboren am 8. Juli 1952, ehemaliger Premierminister
+Atef Mohamed Mohamed Ebid, geboren am 14. April 1932,
+ehemaliger Premierminister (Passnummer 324)
+Nagd Mohamed Khames Hemedah, geboren am 11. Januar 1941,
+Ehefrau von Atef Mohamed Mohamed Ebid (Passnummer 323)
+Amin Sameh Samir Fahmy, geboren am 14. August 1949,
+ehemaliger Ölminister
+(Passnummer A01490000 und Diplomatenpassnummer 20469)
+Nahed Tewfik Mahmoud Saad, geboren am 15. Juli 1957,
+Ehefrau von Amin Sameh Samir Fahmy
+(Passnummer A01495444 und Diplomatenpassnummer23156)
+Mohamed Magdy Hussein Rasikh, geboren am 23. Dezember 1943,
+Schwiegervater von Alaa Mubarak (Passnummer A01499775)
+Mervat Abd El Kader Salah Eid, geboren am 24. März 1945,
+Ehefrau von Mohamed Magdy Hussein Rasikh (Passnummer A00533208)
+
+5
+
+946.231.132.1
+
+6
+
+Aussenhandel

@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Ordinanza del 2 febbraio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Repubblica araba d'Egitto"
 lang: "it"
-version: "2011-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110216-it-pdf-a.pdf"
+version: "2012-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20120906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20120906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Repubblica araba d’Egitto
-del 2 febbraio 2011 (Stato 16 febbraio 2011)
+del 2 febbraio 2011 (Stato 6 settembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -155,10 +155,55 @@ Elham Sayed Salem Sharshar,
 moglie del già Ministro dell’Interno Habib Ibrahim El Adli
 Sherif Habib Ibrahim El Adli,
 figlio del già Ministro dell’Interno Habib Ibrahim El Adli
-
+Hussein Kamal El Din Ibrahim Salem, nato l’11 novembre 1933, imprenditore
+Nazima Abdel Hamid Ismail Mohamed, nata il 9 luglio 1936,
+moglie di Hussein Kamal El Din Ibrahim Salem
+Khaled Hussein Kamal El Din Ibrahim Salem, nato il 4 agosto 1961,
+figlio di Hussein Kamal El Din Ibrahim Salem
+Ain Al Hayah Abbas Mosaad Alhamamy, nata il 14 agosto 1969,
+moglie di Khaled Hussein Kamal El Din Ibrahim Salem (passaporto numero 99133)
+Mohamed Ibrahim Ibrahim Soliman, nato il 6 giugno 1946,
+ex Ministro dell’alloggio e dello sviluppo urbano
+Mona Salah El Din El Monayeri, nata il 7 novembre 1954,
+moglie di Mohamed Ibrahim Ibrahim Soliman
+Yassin Ibrahim Lotfy Mansour, nato l’8 agosto 1961, imprenditore
 3
 
 4
 
-Aggiornato dal n. I dell’O del DFAE del 16 feb. 2011, in vigore dal 16 feb. 2011
-(RU 2011 803).
+Aggiornato dai n. I delle O del DFAE del 16 feb. 2011 (RU 2011 803) e del 4 set. 2012,
+in vigore dal 6 set. 2012 (RU 2012 4613).
+
+Provvedimenti nei confronti di talune persone originarie d’Egitto
+
+946.231.132.1
+
+Sherin Mohamed Kamel Moustafa Kamel, nata l’11 settembre 1975,
+moglie di Yassin Ibrahim Lotfy Mansour
+Gamal Eddin Abdel Aziz Amin Rashid, nato il 16 ottobre 1936,
+ex segretario di Hosni Mubarak
+Magda Abdel Fattah Elbendary, nata il 12 maggio 1936,
+moglie di Gamal Eddin Abdel Aziz Amin Rashid
+Ahmed Mahmoud Nazief, nato l’8 luglio 1952, ex primo ministro
+Atef Mohamed Mohamed Ebid, nato il 14 aprile 1932,
+ex primo ministro (passaporto numero 324)
+Nagd Mohamed Khames Hemedah, nata l’11 gennaio 1941,
+moglie di Atef Mohamed Mohamed Ebid (passaporto numero 323)
+Amin Sameh Samir Fahmy, nato il 14 agosto 1949, ex ministro del petrolio
+(passaporto numero A01490000 e passaporto diplomatico numero 20469)
+Nahed Tewfik Mahmoud Saad, nata il 15 luglio 1957,
+moglie di Amin Sameh Samir Fahmy
+(passaporto numero A01495444 e passaporto diplomatico numero 23156)
+Mohamed Magdy Hussein Rasikh, nato il 23 dicembre 1943,
+suocero d’Alaa Mubarak, ex presidente di Arabia Gaz
+(passaporto numero A01499775)
+Mervat Abd El Kader Saleh Eid, nata il 24 marzo 1945, moglie di Mohamed Magdy
+Hussein Rasikh (passaporto numero A00533208)
+
+5
+
+946.231.132.1
+
+6
+
+Commercio con l'estero
