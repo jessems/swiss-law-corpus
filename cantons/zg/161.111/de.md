@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.111"
 title: "Geschäftsordnung des Kantonsgerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.111/versions/871/show_as_json"
+version: "2012-09-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.111/versions/1038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20779"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsordnung des Kantonsgerichts
 
-Vom 6. September 2010 (Stand 1. Januar 2011)
+Vom 6. September 2010 (Stand 8. September 2012)
 
 Das Kantonsgericht des Kantons Zug,
 
@@ -34,16 +34,22 @@ beschliesst:
 <sup>1</sup> Das Plenum hat folgende Aufgaben:
 
 - a) Erlass der Geschäftsordnung (§ 55 GOG);
-- b) Wahl der Vizepräsidentin oder des Vizepräsidenten sowie Bestellung der Abteilungen und Bezeichnung von deren Präsidien (§ 25 Abs. 2 GOG);
+- b) \* Wahl und Abberufung der Vizepräsidentin oder des Vizepräsidenten, Bestellung der Abteilungen und Wahl und Abberufung der Präsidien der 1. bis 3. Abteilung (§ 25 Abs. 2 GOG);
 - c) Zuweisung der Arbeitspensen an die Einzelrichterinnen und Einzelrichter;
 - d) Wahl von zwei Mitgliedern und der Sekretärin oder des Sekretärs der Rekurskommission Bostadel;
-- e) Wahl der Stellvertreterin oder des Stellvertreters der Vorsteherin oder des Vorstehers der Kanzlei;
+- e) \* Wahl und Abberufung der Stellvertreterin oder des Stellvertreters der Vorsteherin oder des Vorstehers der Kanzlei;
 - f) Zuweisung der Gerichtsschreiberinnen und Gerichtsschreiber an die Abteilungen;
 - g) Beurteilung grundsätzlicher Rechtsfragen;
 - h) Erstattung des Rechenschaftsberichts zu Handen des Obergerichts;
-- i) Unterbreitung von Anstellungs- und Beförderungsanträgen zu Handen des Obergerichts.
+- i) \* Unterbreitung von Anstellungs- und Beförderungsanträgen zu Handen des Obergerichts;
+- j) \* Behandlung von administrativen Geschäften, die ihm von der Geschäftsleitung überwiesen werden;
+- k) \* Erlass eines Verhaltenskodex für die Mitglieder und Ersatzmitglieder sowie Wahl und Abberufung von zwei Kodexverantwortlichen.
 
-<sup>2</sup> Das Plenum ist mit mindestens fünf Mitgliedern beschlussfähig.
+<sup>2</sup> Eine Abberufung ist aus wichtigen Gründen zulässig. \*
+
+<sup>3</sup> Das Plenum ist mit mindestens sieben Mitgliedern oder Ersatzmitgliedern beschlussfähig. Ein Beschluss kommt mit dem einfachen Mehr der anwesenden Mitglieder oder Ersatzmitglieder zustande. Bei Stimmengleichheit wird die Wahl oder die Abstimmung wiederholt. Bei erneuter Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu. Auf Antrag von mindestens drei Mitgliedern oder Ersatzmitgliedern erfolgen Wahlen und Abstimmungen geheim. \*
+
+<sup>4</sup> Das Plenum wird von der Präsidentin oder vom Präsidenten so oft wie erforderlich einberufen. Die Einberufung kann verlangt werden von der Geschäftsleitung, einer Abteilung oder von mindestens drei Mitgliedern oder Ersatzmitgliedern unter Angabe des Verhandlungsgegenstandes. \*
 
 ###### § 3 Abteilungen
 
@@ -62,17 +68,23 @@ beschliesst:
 
 ###### § 4 Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung setzt sich aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie den Präsidien der Abteilungen zusammen. Den Vorsitz führt die Präsidentin oder der Präsident. Als Sekretärin oder Sekretär amtet die Vorsteherin oder der Vorsteher der Kanzlei.
+<sup>1</sup> Die Geschäftsleitung besteht aus fünf Mitgliedern und zwei Ersatzmitgliedern. Ihr gehören die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die Abteilungspräsidentinnen oder Abteilungspräsidenten von Amtes wegen an. Bei Doppelfunktion Präsidium bzw. Vizepräsidium und Abteilungspräsidium sind entsprechend weitere Mitglieder zu bestimmen. Als Sekretärin oder Sekretär amtet die Vorsteherin oder der Vorsteher der Kanzlei. \*
 
 <sup>2</sup> Die Geschäftsleitung ist zur Behandlung aller administrativer Geschäfte zuständig, soweit diese nicht durch Gesetz oder Verordnung einer anderen Behörde zugewiesen sind.
 
-<sup>3</sup> Die Geschäftsleitung kann die Erledigung bestimmter Geschäfte an einzelne Mitglieder des Gerichts delegieren. Sie kann auch Geschäfte von grundsätzlicher Bedeutung, die an sich in ihre Zuständigkeit fallen, mit einem Antrag an das Plenum überweisen.
+<sup>3</sup> Die Geschäftsleitung kann die Erledigung bestimmter Geschäfte an einzelne Mitglieder des Gerichts delegieren. Sie kann auch Geschäfte, die in ihre Zuständigkeit fallen, dem Plenum zur Entscheidung überweisen. \*
 
-<sup>4</sup> Die Geschäftsleitung ist mit mindestens drei Mitgliedern beschlussfähig.
+<sup>4</sup> Die Geschäftsleitung ist mit fünf Mitgliedern oder Ersatzmitgliedern beschlussfähig. \*
+
+<sup>5</sup> Die Geschäftsleitung konstituiert sich im Übrigen selbst. Sie kann aus den Reihen ihrer Mitglieder einen Ausschuss von drei Mitgliedern und zwei Ersatzmitgliedern wählen. Ihm gehören die Präsidentin bzw. der Präsident und die Vizepräsidentin bzw. der Vizepräsident von Amtes wegen an. \*
+
+<sup>6</sup> Der Ausschuss befindet über Geschäfte von untergeordneter Tragweite oder von absoluter Dringlichkeit. \*
+
+<sup>7</sup> Der Ausschuss ist mit drei Mitgliedern oder Ersatzmitgliedern beschlussfähig. Ein Beschluss bedarf in jedem Falle der Einstimmigkeit. \*
 
 ###### § 5 Zirkulationsbeschlüsse
 
-<sup>1</sup> Beschlüsse können auf dem Zirkulationsweg gefasst werden, sofern nicht ein Mitglied des Gerichts bzw. der Geschäftsleitung oder die Gerichtsschreiberin bzw. der Gerichtsschreiber die Beratung und Beschlussfassung an einer Sitzung verlangt.
+<sup>1</sup> Beschlüsse können auf dem Zirkulationsweg gefasst werden, sofern nicht ein Mitglied oder Ersatzmitglied des Gerichts bzw. der Geschäftsleitung oder die Gerichtsschreiberin bzw. der Gerichtsschreiber die Beratung und Beschlussfassung an einer Sitzung verlangt. \*
 
 <sup>2</sup> Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
 
@@ -86,7 +98,10 @@ beschliesst:
 - d) Zuweisung der Geschäfte an das Plenum, die einzelnen Abteilungen und die Einzelrichterinnen oder die Einzelrichter;
 - e) Festsetzung der Gerichtskostenvorschüsse;
 - f) Überwachung der Tätigkeit der Abteilungen, der Einzelrichterinnen oder Einzelrichter und des Kanzleipersonals;
-- g) Vertretung des Gerichts nach aussen.
+- g) \* Vertretung des Gerichts nach aussen;
+- h) \* Vorsitz im Plenum und in der Geschäftsleitung.
+
+<sup>2</sup> Sie oder er kann einzelne Geschäfte der Geschäftsleitung zur Entscheidung überweisen. \*
 
 ###### § 7 Abteilungspräsidien
 
@@ -164,12 +179,48 @@ GS 30, 723
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 06.09.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 723 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 1, b) | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 1, e) | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 1, i) | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 1, j) | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 1, k) | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 2 | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 3 | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 2 Abs. 4 | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 4 Abs. 1 | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 4 Abs. 3 | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 4 Abs. 4 | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 4 Abs. 5 | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 4 Abs. 6 | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 4 Abs. 7 | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 5 Abs. 1 | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 6 Abs. 1, g) | geändert | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 6 Abs. 1, h) | eingefügt | GS 31, 611 |
+| 19.03.2012 | 08.09.2012 | § 6 Abs. 2 | eingefügt | GS 31, 611 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.09.2010 | 01.01.2011 | Erstfassung | GS 30, 723 |
+| § 2 Abs. 1, b) | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 2 Abs. 1, e) | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 2 Abs. 1, i) | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 2 Abs. 1, j) | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 2 Abs. 1, k) | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 2 Abs. 2 | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 2 Abs. 3 | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 2 Abs. 4 | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 4 Abs. 1 | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 4 Abs. 3 | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 4 Abs. 4 | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 4 Abs. 5 | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 4 Abs. 6 | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 4 Abs. 7 | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 5 Abs. 1 | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 6 Abs. 1, g) | 19.03.2012 | 08.09.2012 | geändert | GS 31, 611 |
+| § 6 Abs. 1, h) | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
+| § 6 Abs. 2 | 19.03.2012 | 08.09.2012 | eingefügt | GS 31, 611 |
 
 [^1]: BGS 161.1
 [^2]: vgl. BGS 141.1
