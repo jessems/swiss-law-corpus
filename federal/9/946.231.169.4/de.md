@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2012-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120502-de-pdf-a.pdf"
+version: "2012-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120911/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120911-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.169.4
 
-vom 13. Mai 2009 (Stand am 2. Mai 2012)
+vom 13. Mai 2009 (Stand am 11. September 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -229,7 +229,7 @@ die sich die Massnahmen nach den Artikeln 1, 2 und 4 richten
 Abkürzungen
 DOB (date of birth)
 Geboren am: Geburtsdatum, inkl. allfälliger anderer Daten
-alt DOB: alternatives Geburtsdatum
+alt. DOB: alternatives Geburtsdatum
 POB (place of birth)
 Ort: Geburtsort, inkl. allfälliger anderer Orte
 a.k.a. (also known as)
@@ -252,8 +252,8 @@ Adresse: Bezeichnet den/die ständigen oder vorübergehenden (legalen oder illeg
 alt. Location: alternative Adresse
 5
 
-Fassung gemäss Ziff. I der V des EVD vom 27. April 2012, in Kraft seit 2. Mai 2012
-(AS 2012 2547).
+Fassung gemäss Ziff. I der V des EVD vom 7. Sept. 2012, in Kraft seit 11. Sept. 2012
+(AS 2012 4863).
 
 5
 
@@ -265,7 +265,7 @@ Other information
 Andere Informationen: Angaben, die zusätzlich zu den unter den anderen Rubriken
 erwähnten aufgeführt werden.
 
-A. Liste der natürlichen Personen (11 Namen)
+A. Liste der natürlichen Personen (13 Namen)
 Yasin Ali Baynah
 a.k.a.: ALI, Yasin Baynah; a.k.a.: ALI, Yassin Mohamed; a.k.a.: BAYNAH,
 Yasin; a.k.a.: BAYNAH, Yassin; a.k.a.: BAYNAX, Yasiin Cali; a.k.a.: BEENAH,
@@ -293,16 +293,17 @@ Fuad Khalaf; aka: Fuad Shongale; a.k.a.: Fuad Shongole; a.k.a.: Fuad Shangole;
 a.k.a.: Fuad Songale; a.k.a.: Fouad Shongale; a.k.a.: Fuad Muhammad Khalaf
 Shongole; Nationality: Somali; Location: Mogadishu, Somalia; alt. Location:
 Somalia.
-Bashir Mohamed Mahamoud
-a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
-Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
-Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
+
 6
 
 Massnahmen gegenüber Somalia
 
 946.231.169.4
 
+Bashir Mohamed Mahamoud
+a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
+Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
+Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
 «Qorgab»; DOB: circa 1979–1982; alt. DOB: 1982; Nationality: Somali; Location: Mogadishu, Somalia.
 Mohamed Sa’id
 a.k.a.: «Atom»; a.k.a.: Mohamed Sa’id Atom; a.k.a.: Mohamed Siad Atom; DOB:
@@ -331,6 +332,19 @@ Sheikh Ahmed; a.k.a.: JIM’ALE, Ahmad Ali; a.k.a.: JIM’ALE, Shaykh Ahmed
 Nur; DOB: 1954; POB: Eilbur, Somalia; Nationality: Somalia; alt. Nationality:
 Djibouti; Passport no.: A0181988 (Somalia), exp. 23 January 2011; Location:
 Djibouti, Republic of Djibouti.
+Mohammed, Aboud Rogo
+a.k.a.: Aboud Mohammad Rogo; a.k.a.: Aboud Seif Rogo; a.k.a.: Aboud Mohammed Rogo; a.k.a.: Sheikh Aboud Rogo; a.k.a.: Aboud Rogo Muhammad; a.k.a.:
+Aboud Rogo Mohamed; DOB: 11 November 1960; alt. DOB: 11 November 1967;
+alt. DOB: 11 November 1969; alt. DOB: 1 January 1969; POB: Lamu Island,
+Kenya.
+Ahmed, Abubaker Shariff
+a.k.a.: Makaburi; a.k.a.: Sheikh Abubakar Ahmed; a.k.a.: Abubaker Shariff Ahmed; a.k.a.: Abu Makaburi Shariff; a.k.a.: Abubaker Shariff; a.k.a.: Abubakar
+Ahmed; DOB: 1967; POB: Kenya; Location: Majengo area, Mombasa, Kenya.
+7
+
+946.231.169.4
+
+Aussenhandel
 
 B. Liste der Unternehmen und Organisationen (1 Name)
 AL-SHABAAB
@@ -343,10 +357,5 @@ WING; a.k.a.: AL-SHABAAB AL-ISLAAM; a.k.a.: AL-SHABAAB AL-JIHAAD;
 a.k.a.: THE UNITY OF ISLAMIC YOUTH; a.k.a.: HARAKAT AL-SHABAAB
 AL-MUJAAHIDIIN; a.k.a.: HARAKATUL SHABAAB AL MUJAAHIDIIN;
 a.k.a.: MUJAAHIDIIN YOUTH MOVEMENT; Location: Somalia.
-7
-
-946.231.169.4
 
 8
-
-Aussenhandel

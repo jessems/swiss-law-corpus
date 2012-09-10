@@ -4,15 +4,15 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie"
 lang: "fr"
-version: "2012-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120502-fr-pdf-a.pdf"
+version: "2012-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120911/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120911-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.4
 Ordonnance
 instituant des mesures à l’encontre de la Somalie
-du 13 mai 2009 (Etat le 2 mai 2012)
+du 13 mai 2009 (Etat le 11 septembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -230,16 +230,16 @@ Annexe5
 Personnes physiques, entreprises et entités visées
 par les mesures des art. 1, 2 et 4
 Abréviations
-DOB (date of birth)
+DOB (Date of birth)
 Né le: date de naissance, y compris autre(s) date(s) possible(s)
-alt DOB: date de naissance alternative
-POB (place of birth)
+alt. DOB: date de naissance alternative
+POB (Place of birth)
 Lieu: lieu de naissance, y compris autre(s) lieu(x) possible(s)
 a.k.a. (also known as)
 Alias: alias (également connu sous le(s) nom(s) de)
 Nationality
 Nationalité: indique la citoyenneté/nationalité
-alt Nationality: nationalité alternative
+alt. Nationality: nationalité alternative
 Citizen
 Ressortissant
 Passport no.
@@ -254,11 +254,11 @@ Date de délivrance
 Location
 Adresse: indique le(s) lieu(x) de résidence permanente ou temporaire (légale ou
 illégale) de l’intéressé
-alt Location: adresse alternative
+alt. Location: adresse alternative
 5
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 27 avril 2012, en vigueur depuis le
-2 mai 2012 (RO 2012 2547).
+Nouvelle teneur selon le ch. I de l’O du DFE du 7 sept. 2012, en vigueur depuis le
+11 sept. 2012 (RO 2012 4863).
 
 5
 
@@ -270,7 +270,7 @@ Other information
 Autres informations: données fournies en plus de celles figurant dans les autres
 catégories.
 
-A. Liste des personnes physiques (11 individus)
+A. Liste des personnes physiques (13 individus)
 Yasin Ali Baynah
 a.k.a.: ALI, Yasin Baynah; a.k.a.: ALI, Yassin Mohamed; a.k.a.: BAYNAH,
 Yasin; a.k.a.: BAYNAH, Yassin; a.k.a.: BAYNAX, Yasiin Cali; a.k.a.: BEENAH,
@@ -286,27 +286,29 @@ OAIS, Hassan Tahir; a.k.a.: UWAYS, Hassan Tahir; a.k.a.: «HASSAN, Sheikh»;
 DOB: 1935; Citizen: Somali; Nationality: Somali; Location: Somalia.
 Hassan Abdullah Hersi Al-Turki
 a.k.a.: AL-TURKI, Hassan; a.k.a.: TURKI, Hassan; a.k.a.: TURKI, Hassan Abdillahi Hersi; a.k.a.: TURKI, Sheikh Hassan; a.k.a.: XIRSI, Xasan Cabdilaahi; a.k.a.:
-XIRSI, Xasan Cabdulle; DOB: circa 1944; POB: Ogaden Region, Ethiopia; Nationality: Somali; Location: Somalia.
+XIRSI, Xasan Cabdulle; DOB: circa 1944; POB: Ogaden Region, Ethiopia;
+Nationality: Somali; Location: Somalia.
 Ahmed Abdi aw-Mohamed
-a.k.a.: ABU ZUBEYR, Muktar Abdirahman; a.k.a.: ABUZUBAIR, Muktar Abdulrahim; a.k.a.: AW MOHAMMED, Ahmed Abdi; a.k.a.: AW-MOHAMUD, Ahmed Abdi; a.k.a.: «GODANE»; a.k.a.: «GODANI»; a.k.a.: «MUKHTAR,
-Shaykh»; a.k.a.: «ZUBEYR, Abu»; DOB: 10 July 1977; POB: Hargeysa, Somalia;
-Nationality: Somali.
+a.k.a.: ABU ZUBEYR, Muktar Abdirahman; a.k.a.: ABUZUBAIR, Muktar Abdulrahim; a.k.a.: AW MOHAMMED, Ahmed Abdi; a.k.a.: AW-MOHAMUD, Ahmed
+Abdi; a.k.a.: «GODANE»; a.k.a.: «GODANI»; a.k.a.: «MUKHTAR, Shaykh»;
+a.k.a.: «ZUBEYR, Abu»; DOB: 10 July 1977; POB: Hargeysa, Somalia; Nationality: Somali.
 Fuad Mohamed Khalaf
 a.k.a.: Fuad Mohamed Khalif; a.k.a.: Fuad Mohamed Qalaf; a.k.a.: Fuad Mohammed Kalaf; a.k.a.: Fuad Mohamed Kalaf; a.k.a.: Fuad Mohammed Khalif; a.k.a.:
 Fuad Khalaf; aka: Fuad Shongale; a.k.a.: Fuad Shongole; a.k.a.: Fuad Shangole;
 a.k.a.: Fuad Songale; a.k.a.: Fouad Shongale; a.k.a.: Fuad Muhammad Khalaf
 Shongole; Nationality: Somali; Location: Mogadishu, Somalia; alt. Location:
 Somalia.
-Bashir Mohamed Mahamoud
-a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
-Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
-Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
+
 6
 
 Mesures à l'encontre de la Somalie
 
 946.231.169.4
 
+Bashir Mohamed Mahamoud
+a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
+Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
+Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
 «Qorgab»; DOB: circa 1979–1982; alt. DOB: 1982; Nationality: Somali; Location: Mogadishu, Somalia.
 Mohamed Sa’id
 a.k.a.: «Atom»; a.k.a.: Mohamed Sa’id Atom; a.k.a.: Mohamed Siad Atom; DOB:
@@ -314,20 +316,20 @@ circa 1966; POB: Galgala, Somalia; Location: Galgala, Somalia; alt. Location:
 Badhan, Somalia.
 Fares Mohammed Mana’a
 a.k.a.: Faris Mana’a; a.k.a.: Fares Mohammed Manaa; DOB: 8 February 1965;
-POB: Sadah, Yemen; Passport no.: 00514146; Place of Issue: Sanaa, Yemen; ID
-Card no.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: 7 January
+POB: Sadah, Yemen; Passport No.: 00514146; Place of Issue: Sanaa, Yemen; ID
+Card No.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: 7 January
 1996.
 Hassan Mahat Omar
 a.k.a.: Hassaan Hussein Adam; a.k.a.: Hassane Mahad Omar; a.k.a.: Xassaan
 Xuseen Adan; a.k.a.: Asan Mahad Cumar; a.k.a.: Abu Salman; a.k.a.: Abu Salmaan; a.k.a.: Sheikh Hassaan Hussein; DOB: 10 April 1979; POB: Garissa, Kenya;
-Nationality: Possibly Ethiopian; Passport no.: A1180173 ( Kenya), exp. 20 Aug
-2017; ID Card no.: 23446085 Location: Nairobi, Kenya.
+Nationality: Possibly Ethiopian; Passport No.: A1180173 ( Kenya), exp. 20 Aug
+2017; ID Card No.: 23446085 Location: Nairobi, Kenya.
 Omar Hammami
 a.k.a.: Abu Maansuur Al-Amriki; a.k.a.: Abu Mansour Al-Amriki; a.k.a.: Abu
 Mansuur Al-Amriki; a.k.a.: Umar Hammami; a.k.a.: Abu Mansur Al-Amriki;
 DOB: 6 May 1984; POB: Alabama, United States; Nationality: United States; alt.
-Nationality: also believed to hold Syrian nationality; Passport no.: 403062567
-(US); ID Card no.: 423-31-3021 (US Social Security Number); Location: Somalia.
+Nationality: also believed to hold Syrian nationality; Passport No.: 403062567
+(US); ID Card No.: 423-31-3021 (US Social Security Number); Location: Somalia.
 Lived in Egypt in 2005 and moved to Somalia in 2009; Other information: Married to a Somali woman.
 Jim’ale, Ali Ahmed Nur
 a.k.a.: JIM’ALE, Ahmed Ali; a.k.a.: JIM’ALE, Ahmad Nur Ali; a.k.a.: JIM’ALE,
@@ -335,6 +337,19 @@ Sheikh Ahmed; a.k.a.: JIM’ALE, Ahmad Ali; a.k.a.: JIM’ALE, Shaykh Ahmed
 Nur; DOB: 1954; POB: Eilbur, Somalia; Nationality: Somalia; alt. Nationality:
 Djibouti; Passport no.: A0181988 (Somalia), exp. 23 January 2011; Location:
 Djibouti, Republic of Djibouti.
+Mohammed, Aboud Rogo
+a.k.a.: Aboud Mohammad Rogo; a.k.a.: Aboud Seif Rogo; a.k.a.: Aboud Mohammed Rogo; a.k.a.: Sheikh Aboud Rogo; a.k.a.: Aboud Rogo Muhammad; a.k.a.:
+Aboud Rogo Mohamed; DOB: 11 November 1960; alt. DOB: 11 November 1967;
+alt. DOB: 11 November 1969; alt. DOB: 1 January 1969; POB: Lamu Island,
+Kenya.
+Ahmed, Abubaker Shariff
+a.k.a.: Makaburi; a.k.a.: Sheikh Abubakar Ahmed; a.k.a.: Abubaker Shariff Ahmed; a.k.a.: Abu Makaburi Shariff; a.k.a.: Abubaker Shariff; a.k.a.: Abubakar
+Ahmed; DOB: 1967; POB: Kenya; Location: Majengo area, Mombasa, Kenya.
+7
+
+946.231.169.4
+
+Commerce extérieur
 
 B. Liste des entités et entreprises (1 entité)
 AL-SHABAAB
@@ -347,10 +362,5 @@ WING; a.k.a.: AL-SHABAAB AL-ISLAAM; a.k.a.: AL-SHABAAB AL-JIHAAD;
 a.k.a.: THE UNITY OF ISLAMIC YOUTH; a.k.a.: HARAKAT AL-SHABAAB
 AL-MUJAAHIDIIN; a.k.a.: HARAKATUL SHABAAB AL MUJAAHIDIIN;
 a.k.a.: MUJAAHIDIIN YOUTH MOVEMENT; Location: Somalia.
-7
-
-946.231.169.4
 
 8
-
-Commerce extérieur
