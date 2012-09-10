@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Legge federale del 3 ottobre 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge sulla fusione, LFus)"
 short: "LFus"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20100101-it-pdf-a.pdf"
+version: "2012-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20120911/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20120911-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e il trasferimento di patrimonio
 221.301
 
 (Legge sulla fusione; LFus)
-del 3 ottobre 2003 (Stato 1° gennaio 2010)
+del 3 ottobre 2003 (Stato 11 settembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 122 capoverso 1 della Costituzione federale1,
@@ -2391,9 +2391,10 @@ Diritto applicabile
 1 Le disposizioni della presente legge si applicano per analogia alla fusione di sog-
 
 getti giuridici di diritto privato con istituti di diritto pubblico, alla trasformazione di
-tali istituti in soggetti giuridici di diritto privato e a qualsiasi trasferimento di patrimonio cui partecipa un istituto di diritto pubblico. In caso di fusione e di trasformazione secondo l’articolo 99 capoverso 1, il diritto pubblico può prevedere disposizioni derogatorie per gli istituti di diritto pubblico partecipanti. Si applicano tuttavia
-in ogni caso gli articoli 99–101, tranne che alle imprese di trasporto e d’infrastruttura titolari di una concessione, nella misura in cui il diritto pubblico preveda
-una regolamentazione derogatoria.45
+tali istituti in soggetti giuridici di diritto privato e a qualsiasi trasferimento di patrimonio cui partecipa un soggetto giuridico di diritto pubblico.45 In caso di fusione e
+di trasformazione secondo l’articolo 99 capoverso 1, il diritto pubblico può prevedere disposizioni derogatorie per gli istituti di diritto pubblico partecipanti. Si applicano tuttavia in ogni caso gli articoli 99–101, tranne che alle imprese di trasporto e
+d’infrastruttura titolari di una concessione, nella misura in cui il diritto pubblico
+preveda una regolamentazione derogatoria.46
 2 Gli istituti di diritto pubblico devono stilare un inventario che designi chiaramente
 
 e valuti le componenti attive e passive del patrimonio interessate dalla fusione, dalla
@@ -2401,14 +2402,16 @@ trasformazione o dal trasferimento di patrimonio. I fondi, i titoli di credito e
 immateriali vanno menzionati singolarmente. L’inventario dev’essere verificato da
 un perito revisore abilitato, se non è garantito altrimenti che l’allestimento e la
 valutazione dell’inventario sono conformi ai principi riconosciuti in materia di
-rendiconto.46
+rendiconto.47
 3 La decisione del soggetto giuridico di diritto pubblico relativa alla fusione, alla
 trasformazione o al trasferimento di patrimonio è disciplinata dalle disposizioni e dai
 principi di diritto pubblico della Confederazione, dei Cantoni e dei Comuni.
 
 45
 46
+47
 
+RU 2012 4617
 Nuovo testo del per. giusta il n. II 4 della LF del 20 mar. 2009 sulla Riforma delle
 ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
 Nuovo testo del per. giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società
@@ -2449,7 +2452,7 @@ produrre.
 Sezione 2: Tasse di mutazione
 Art. 103
 È esclusa la riscossione di tasse di mutazione cantonali e comunali in caso di ristrutturazioni ai sensi degli articoli 8 capoverso 3 e 24 capoversi 3 e 3quater della legge
-federale del 14 dicembre 199047 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni. Rimangono salvi gli emolumenti a copertura delle spese.
+federale del 14 dicembre 199048 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni. Rimangono salvi gli emolumenti a copertura delle spese.
 
 Sezione 3: Domanda d’iscrizione nel registro fondiario
 Art. 104
@@ -2463,7 +2466,7 @@ le modifiche derivanti da tali operazioni.
 
 del trapasso di proprietà di un fondo non appena l’operazione acquisisce validità
 giuridica se:
-47
+48
 
 36
 
@@ -2557,7 +2560,7 @@ fatta salva la responsabilità dei promotori.
 trasformazione o del trasferimento di patrimonio rispondono, sia nei confronti dei
 soggetti giuridici, sia nei confronti dei singoli soci e creditori, del danno loro causato
 mediante la violazione, intenzionale o colposa, degli obblighi loro incombenti.
-3 Si applicano gli articoli 756, 759 e 760 del Codice delle obbligazioni48. In caso di
+3 Si applicano gli articoli 756, 759 e 760 del Codice delle obbligazioni49. In caso di
 fallimento di una società di capitali o di una società cooperativa, sono applicabili per
 analogia gli articoli 757, 764 capoverso 2, 827 e 920 del Codice delle obbligazioni.
 4 La responsabilità delle persone che agiscono per conto di un istituto di diritto
@@ -2576,7 +2579,7 @@ Disposizione transitoria
 La presente legge si applica alle fusioni, alle scissioni, alle trasformazioni e ai trasferimenti di patrimonio che sono notificati per iscrizione al registro di commercio
 dopo la sua entrata in vigore.
 
-48
+49
 
 38
 
@@ -2595,10 +2598,10 @@ Referendum ed entrata in vigore
 3 L’articolo 103 entra in vigore cinque anni dopo le altre disposizioni della presente
 
 legge.
-Data dell’entrata in vigore: 1° luglio 200449
+Data dell’entrata in vigore: 1° luglio 200450
 L’art. 103 entra in vigore il 1° luglio 2009
 
-49
+50
 
 DCF del 21 apr. 2004 (RU 2004 2653).
 
@@ -2612,171 +2615,10 @@ Allegato
 (art. 109)
 
 Modifica del diritto vigente
-I seguenti atti legislativi sono modificati come segue:
+…51
 
-1. Legge federale del 4 ottobre 199150 sul diritto fondiario rurale
-Art. 62 lett. g
-…
-
-2. Codice delle obbligazioni51
-Art. 181 cpv. 2 e 4
-…
-Art. 182
-Abrogato
-Art. 704 cpv. 1 n. 8
-Abrogato
-Art. 727c cpv. 1
-…
-Art. 738
-…
-Art. 748–750
-Abrogati
-Art. 770 cpv. 3
-Abrogato
-
-50
 51
 
 40
 
-RS 211.412.11. La modifica qui appresso é inserita nella L menzionata.
-RS 220. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Disposizioni di complemento e d’applicazione del CO
-
-221.301
-
-Art. 824–826
-Abrogati
-Art. 888 cpv. 2
-…
-Art. 893 cpv. 2
-…
-Art. 914
-Abrogato
-Art. 936a
-…
-Disposizioni finali e transitorie dei titoli XXIV–XXXIII
-Art. 4
-Abrogato
-
-3. Legge federale del 24 marzo 200052 sul foro in materia civile
-Art. 29a
-…
-
-4. Legge federale del 18 dicembre 198753 sul diritto internazionale
-privato
-Art. 161, titolo marginale
-…
-Art. 162, titolo marginale e cpv. 3
-…
-52
-53
-
-RS 272. La modifica qui appresso é inserita nella L menzionata.
-RS 291. Le modifiche qui appresso sono inserite nella L menzionata.
-
-41
-
-221.301
-
-Legge sulla fusione
-
-Art. 163
-…
-Art. 163a–163d
-…
-Art. 164
-…
-Art. 164a–164b
-…
-Art. 165, titolo marginale
-…
-
-5. Codice penale54
-Art. 326ter
-…
-
-6. Legge federale del 27 giugno 197355 sulle tasse di bollo
-Art. 6 cpv. 1 lett. abis
-Concerne soltanto il testo tedesco.
-Art. 9 cpv. 1 lett. e
-…
-Art. 14 cpv. 1 lett. b, i e j
-…
-
-54
-55
-
-42
-
-RS 311.0. La modifica qui appresso é inserita nel Codice menzionato.
-RS 641.10. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Disposizioni di complemento e d’applicazione del CO
-
-221.301
-
-7. Legge federale del 14 dicembre 199056 sull’imposta federale diretta
-Art. 19, rubrica e cpv. 1 e 2
-…
-Art. 61
-…
-Art. 64 cpv. 1bis
-…
-
-8. Legge federale del 14 dicembre 199057 sull’armonizzazione delle
-imposte dirette dei Cantoni e dei Comuni
-Art. 8 cpv. 3 e 3bis
-…
-Art. 12 cpv. 4 lett. a
-…
-Art. 24 cpv. 3, 3ter, 3quater, 3quinquies e 4bis
-…
-Art. 72e
-…
-
-9. Legge federale del 13 ottobre 196558 sull’imposta preventiva
-Art. 5 cpv. 1 lett. a
-…
-
-56
-57
-58
-
-RS 642.11. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 642.14. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 642.21. La modifica qui appresso é inserita nella L menzionata.
-
-43
-
-221.301
-
-Legge sulla fusione
-
-10. Legge federale del 25 giugno 198259 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità
-Art. 62 cpv. 3
-…
-
-11. Legge dell’8 novembre 193460 sulle banche
-Art. 14
-Abrogato
-
-12. Legge del 23 giugno 197861 sulla sorveglianza degli assicuratori
-Art. 9a
-…
-Art. 42 cpv. 1 lett. a n. 1
-…
-
-59
-60
-61
-
-44
-
-RS 831.40. La modifica qui appresso é inserita nella L menzionata.
-RS 952.0
-[RU 1978 1837, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
-1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232,
-2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3].
+Le mod. possono essere consultate alla RU 2004 2617.
