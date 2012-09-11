@@ -1,76 +1,84 @@
 ---
 jurisdiction: "GE"
 number: "C 1 20.08"
-title: "Règlement concernant le remboursement partiel des écolages aux élèves des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre"
+title: "Règlement concernant l'exonération partielle des écolages aux élèves des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/175525/fr"
+version: "2012-09-12"
+source: "https://www.lexfind.ch/tolv/175526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31432"
 format: "pdf"
 ---
 
-Règlement concernant le remboursement partiel
-des écolages aux élèves des écoles accréditées
-pour l'enseignement de la musique, de la
-rythmique, de la danse et du théâtre (15)
-(RRPEM)
+Règlement concernant l'exonération partielle des
+écolages aux élèves des écoles accréditées pour
+l'enseignement de la musique, de la rythmique,
+de la danse et du théâtre (REPEM)
 
 C 1 20.08
 
 Tableau historique
-du 22 juillet 1981
-(Entrée en vigueur : 1 er septembre 1981)
+du 5 septembre 2012
+(Entrée en vigueur : 12 septembre 2012)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l’instruction publique, du 6 novembre 1940;
+vu la loi sur les bourses et prêts d’études, du 17 décembre 2009,
 arrête :
-Art. 1 (15) Principe
-Les élèves réguliers des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre ont droit au remboursement partiel des écolages, aux
+Art. 1 Principe
+Les élèves réguliers des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre ont droit à l'exonération partielle des écolages, aux
 conditions définies ci-après.
 Art. 2 Elèves
 Par élève, il faut entendre au sens du présent règlement :
 a) les enfants mineurs;
-b) les personnes majeures, âgées au plus de 25 ans, qui ont commencé leurs études musicales dans l’un des établissements mentionnés à l’article 1, avant d’avoir atteint leur
+b) les personnes majeures, âgées au plus de 25 ans, qui ont commencé leurs études musicales dans l’un des établissements mentionnés à l’article 1 avant d’avoir atteint leur
 majorité.
 Art. 3 Bénéficiaires
-1 Ont droit à un remboursement partiel des écolages :
-a) les élèves genevois;
-b) les élèves confédérés dont les parents ou les répondants légaux sont domiciliés et contribuables dans le canton;
-c) les élèves étrangers dont le répondant est domicilié et contribuable dans le canton.
-2 Les ayants droit ne peuvent bénéficier d’un remboursement partiel des écolages que pour autant qu’ils suivent normalement leurs études, que le revenu du groupe familial ne dépasse
-pas les limites du barème des revenus et que leurs parents ou les autres personnes pour lesquelles ils constituent une charge de famille au sens de l’article 31 de la loi générale sur les
-contributions publiques, du 9 novembre 1887, ne soient pas exemptés des impôts sur le revenu et la fortune en vertu des immunités fiscales en matière internationale prévues à l’article
-7 de ladite loi.
-Art. 4 Remboursement partiel
-Le remboursement partiel est égal à 90% du montant des écolages.
-Art. 5 Barème des revenus
-1 La limite du barème du revenu du groupe familial est fixée à 46 655 F, montant auquel s’ajoutent 7 780 F : (12)
-a) pour le père ou le répondant au sens de la loi sur l’encouragement aux études, du 4 octobre 1989 (ci-après : loi); (11)
-b) pour son conjoint ou son partenaire enregistré; (13)
+1 Ont droit à une exonération partielle des écolages tous les élèves quelle que soit leur nationalité, dont le responsable légal est contribuable et domicilié dans le canton de Genève ou
+en zone frontalière.
+2 Les ayants droit ne peuvent bénéficier d’une exonération partielle des écolages que pour autant qu’ils suivent normalement leurs études, que le revenu du groupe familial ne dépasse
+pas les limites du barème des revenus et que leurs parents ou les autres personnes pour lesquelles ils constituent une charge de famille au sens de l’article 39 de la loi sur l’imposition
+des personnes physiques, du 27 septembre 2009, ne soient pas exemptés des impôts sur le revenu et la fortune en vertu des immunités fiscales en matière internationale prévues à
+l’article 16 de ladite loi.
+Art. 4 Délai pour le dépôt de la demande
+Les formulaires de demande d'exonération doivent être remis au service des bourses et prêts d'études au plus tard 6 mois après la confirmation de l'inscription de l'élève dans l'école
+accréditée. Au-delà de ce délai, la demande n'est pas prise en compte.
+Art. 5 Exonération partielle
+L'exonération partielle est égale à 90% du montant des écolages.
+Art. 6 Barème des revenus
+1 La limite du barème du revenu du groupe familial est fixée à 50 332 F, montant auquel s’ajoutent 8 393 F :
+a) par responsable légal (mère ou père) dont les revenus sont retenus pour l'application du barème;
+b) pour son conjoint ou son partenaire enregistré;
 c) pour chaque enfant mineur;
-d) pour chaque élève majeur (dans les limites de l’art. 2, lettre b, du présent règlement);
-e) pour chaque enfant majeur, reconnu comme charge par l’administration des contributions publiques dans la déclaration fiscale du répondant. (2)
+d) pour chaque élève majeur (dans les limites de l’article 2, lettre b, du présent règlement);
+e) pour chaque enfant majeur, reconnu comme charge par l’administration des contributions publiques dans la déclaration fiscale du répondant.
 2 La limite du barème du revenu familial fixée dans le présent règlement est indexée sur l’indice genevois des prix à la consommation calculés au 1 er mai, pour autant que l’indice ait
-varié de plus de 1,5% depuis la précédente indexation. L’indexation prend effet au 1er septembre. (10)
-Art. 6 Revenu du groupe familial
+varié de plus de 1,5% depuis la précédente indexation. L’indexation prend effet au 1er septembre.
+Art. 7 Revenu du groupe familial
 1 Le revenu du groupe familial est la somme des montants suivants :
-a) le revenu brut du répondant et de son conjoint ou de son partenaire enregistré tel que retenu par l’administration fiscale cantonale sur la base de la loi, après déduction du total
-des allocations familiales reçues, jusqu’à concurrence du montant fixé par la législation genevoise sur les allocations familiales;(13)
+a) le revenu brut du répondant et de son conjoint ou de son partenaire enregistré tel que retenu par l’administration fiscale cantonale, après déduction du total des allocations
+familiales reçues, jusqu’à concurrence du montant fixé par la législation genevoise sur les allocations familiales;
 b) des gains annuels bruts provenant de l’activité des enfants mineurs;
-c) des revenus bruts de l’élève majeur tels que retenus par l’administration fiscale cantonale. (13)
+c) des revenus bruts de l’élève majeur tels que retenus par l’administration fiscale cantonale.
 2 Cette somme des revenus est augmentée du quinzième de la fortune, après déduction d’une franchise de 25 000 F par membre du groupe familial.
-Art. 7 Non-promotion
-1 Un élève non promu perd son droit au remboursement partiel des écolages.
-2 Néanmoins, il peut présenter une demande au service des allocations d’études et d’apprentissage (14), qui tranche selon les critères adoptés par la commission des allocations
-spéciales prévue à l’article 41 de la loi.(11)
-Art. 8 Exécution
-1 Le service des allocations d’études et d’apprentissage (14) est chargé d’appliquer, en collaboration avec le conseil mixte des écoles de musique, le présent règlement.
-2 Le service des allocations d’études et d’apprentissage (14) effectue les remboursements à fin janvier et à fin juin, soit respectivement à la fin du premier et du second semestre de
-l’année scolaire.
-3 Les cas non prévus par le présent règlement sont traités par analogie avec les dispositions de la loi.
-Art. 9 Clause abrogatoire
-Le règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique, du 22 juin 1971, est abrogé.
-Art. 10 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er septembre 1981.
+Art. 8 Vérification du suivi effectif des cours
+1 Les écoles accréditées au sens de la loi sur l'instruction publique, du 6 novembre 1940, tiennent à disposition de l'office pour l’orientation, la formation professionnelle et continue (ciaprès : l'office) les feuilles de présence des élèves candidats à l'exonération et celles de ceux ayant bénéficié de l'exonération.
+2 En cas d'absences répétées au cours, d'interruption de la formation ou de non-promotion dans le cursus de formation, le droit à l'exonération partielle est interrompu et le paiement de
+l'écolage peut être exigé.
+3 Chaque année, l'office organise l'audit d'une ou de plusieurs écoles visées à l'alinéa 1. L'office définit par la voie d'une directive les modalités de l'audit et le référentiel. Lorsque les
+résultats de l'audit mettent en évidence des dysfonctionnements, l'office requiert de l'établissement concerné une mise en conformité.
+Art. 9 Non-promotion
+1 Un élève non promu perd son droit à l'exonération partielle des écolages pour l'année redoublée.
+2 Néanmoins, il peut présenter une demande d'exonération motivée au service des bourses et prêts d'études, qui peut accorder une dérogation basée sur des critères, entres autres,
+médicaux et sociaux.
+Art. 10 Exécution
+1 Le service des bourses et prêts d'études est chargé d’appliquer, en collaboration avec la Confédération des écoles genevoises de musique, rythmique, danse et théâtre, le présent
+règlement.
+2 Il effectue les versements des allocations aux écoles à fin janvier et à fin juin, soit respectivement à la fin du premier et du second semestre de l’année scolaire.
+Art. 11 Clause abrogatoire
+Le règlement concernant le remboursement partiel des écolages aux élèves des écoles accréditées pour l’enseignement de la musique, de la rythmique, de la danse et du théâtre, du
+22 juillet 1981, est abrogé.
+Art. 12 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
 
@@ -78,64 +86,15 @@ Intitulé
 
 C 1 20.08
 
-R concernant le remboursement partiel des écolages aux élèves des écoles accréditées pour
-l'enseignement de la musique, de la rythmique, de la danse et du théâtre
+R concernant l’exonération partielle des écolages aux élèves des écoles accréditées pour l'enseignement
+de la musique, de la rythmique, de la danse et du théâtre
+
+Modification : néant
 
 Date
 d'adoption
+05.09.2012
 
 Entrée en
 vigueur
-
-22.07.1981
-
-01.09.1981
-
-23.06.1982
-22.06.1983
-18.07.1984
-03.07.1985
-02.07.1986
-24.06.1987
-29.06.1988
-28.06.1989
-11.07.1990
-30.07.1991
-12.08.1992
-28.08.2002
-01.11.2006
-11.11.2008
-09.06.2010
-
-01.09.1982
-01.09.1983
-01.09.1984
-01.09.1985
-01.09.1985
-01.09.1987
-01.09.1988
-01.09.1989
-01.09.1990
-01.09.1991
-01.09.1992
-01.09.2002
-01.01.2007
-11.11.2008
-01.09.2010
-
-Modifications :
-1. n.t. : 5/1
-2. n.t. : 5/1
-3. n.t. : 5/1 phr. 1
-4. n.t. : 5/1 phr. 1
-5. n.t. : 5/1 phr. 1
-6. n.t. : 5/1 phr. 1
-7. n.t. : 5/1 phr. 1
-8. n.t. : 5/1 phr. 1
-9. n.t. : 5/1 phr. 1
-10. n.t. : 5/1 phr. 1, 5/2
-11. n.t. : 5/1 phr. 1, 5/1a, 6/1a, 6/1c, 7/2
-12. n.t. : 5/1 phr. 1
-13. n.t. : 5/1 phr. 1, 5/1b, 6/1a, 6/1c
-14. n.t. : rectification selon 7C/1, B 2 05 (7/2, 8/1, 8/2)
-15. n.t. : intitulé du règlement, 1
+12.09.2012
