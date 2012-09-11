@@ -4,8 +4,8 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Europäisches Übereinkommen vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen den Mitgliedstaaten des Europarates (mit Anlage)"
 lang: "de"
-version: "2007-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20071220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20071220-de-pdf-a.pdf"
+version: "2012-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20120912/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20120912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. September 19662
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 1. Januar 1967
 
-(Stand am 20. Dezember 2007)
+(Stand am 12. September 2012)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarates,
 in dem Wunsch, den Personenverkehr zwischen ihren Staaten zu erleichtern,
@@ -57,7 +57,7 @@ einzustellen (AS 1983 97).
 
 0.142.103
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Art. 2
 Soweit eine oder mehrere Vertragsparteien es für erforderlich halten, darf die Grenze
@@ -87,7 +87,7 @@ Partei nur insoweit verlangen, als sie es selbst gegenüber dieser Partei anwend
 
 2
 
-Personenverkehr
+Personenverkehr zwischen den Mitgliedstaaten des Europarates
 
 0.142.103
 
@@ -135,7 +135,7 @@ die Hinterlegung jeder Beitrittserklärung gemäss Artikel 10;
 0.142.103
 c.
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 jede gemäss Artikel 13 eingegangene Mitteilung sowie den Zeitpunkt, in
 dem sie wirksam wird.
@@ -152,7 +152,7 @@ den unterzeichnenden Regierungen beglaubigte Abschriften.
 
 4
 
-Personenverkehr
+Personenverkehr zwischen den Mitgliedstaaten des Europarates
 
 0.142.103
 Anlage:
@@ -203,7 +203,7 @@ AS 2004 3215
 
 0.142.103
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Bundesrepublik
 Deutschland8
@@ -268,9 +268,9 @@ AS 1971 727
 AS 2004 3215
 AS 1971 727
 
-0.142.103
+Personenverkehr zwischen den Mitgliedstaaten des Europarates
 
-Personenverkehr
+0.142.103
 
 Niederlande14
 
@@ -294,23 +294,21 @@ Portugal15
 – Gültige nationale Identitätskarte;
 – Gültiger Kollektivausweis für Reisegesellschaften.
 
-Schweiz
+Schweiz16
 
-Gültiger oder seit weniger als fünf Jahren abgelaufener
-Schweizerpass;
-gültige schweizerische Identitätskarte, ausgestellt durch eine
-Kantons- oder Gemeindebehörde;
-für Kinder unter fünfzehn Jahren, die weder Pass noch
-Identitätskarte besitzen: Kinderausweis, ausgestellt durch eine
-Kantonsbehörde.
+Schweizer Pass, gültig oder seit höchstens fünf Jahren abgelaufen;
+Gültige Schweizer Identitätskarte;
+Ein von einer Schweizer Vertretung im Ausland ausgestelltes
+Laisser-passer, das zu einer einmaligen direkten Rückkehr in die
+Schweiz berechtigt.
 
-Slowenien16
+Slowenien17
 
 – Gültiger Reisepass
 – Gültiger Diplomatenpass
 – Gültiger Dienstpass
 
-Spanien17
+Spanien18
 
 Gültiger oder seit weniger als fünf Jahren abgelaufener Reisepass;
 gültige Identitätskarte;
@@ -323,9 +321,11 @@ Postens der Zivilgarde abgegeben worden sein muss.
 15
 16
 17
+18
 
 AS 2004 3215
 AS 2004 3215
+AS 2013 57
 AS 2004 3215
 AS 1982 1934
 
@@ -333,15 +333,15 @@ AS 1982 1934
 
 0.142.103
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
-Türkei18
+Türkei19
 
 Gültiger Reisepass;
 amtliche Identitäts- und Reisepapiere (nur für eine einzige
 Aus- und Rückreise in der Türkei).
 
-Ukraine19
+Ukraine20
 
 – Reisepass eines Ukrainischen Staatsbürgers für die Reise ins
 Ausland;
@@ -355,8 +355,8 @@ auf der Flugliste vorliegt);
 – Identitätsausweis für die Rückkehr in die Ukraine (nur für die
 Rückkehr in die Ukraine).
 
-18
 19
+20
 
 8
 
@@ -365,9 +365,9 @@ AS 2008 651
 
 0.142.103
 
-Personenverkehr
+Personenverkehr zwischen den Mitgliedstaaten des Europarates
 
-Geltungsbereich des Übereinkommens am 2. Oktober 200620
+Geltungsbereich des Übereinkommens am 2. Oktober 200621
 Vertragsstaaten
 
 Ratifikation
@@ -463,15 +463,15 @@ Vorbehalte, Erklärungen und Einwendungen gibt die Internetseite des Europarates
 Eidgenössisches Departement für auswärtige Angelegenheiten, 3003 Bern, Auskunft.
 
 Vorbehalte und Erklärungen
-Schweiz21
+Schweiz22
 Die Schweiz und die Ukraine sind Vertragsparteien des Europäischen Übereinkommens vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen
 den Mitgliedstaaten des Europarates. Gestützt auf Artikel 7 dieses Übereinkommens
 hat die Schweiz beschlossen, die Anwendung dieses Übereinkommens, mit Ausnahme der Bestimmungen des Artikels 5, gegenüber der Ukraine mit sofortiger
 Wirkung vorübergehend einzustellen.
 Die Anwendung dieses Übereinkommens gegenüber der Ukraine ist unvereinbar mit
 der Verordnung (EG) Nr. 539/2001, deren Anhang I festlegt, dass die Ukraine zu
-20
 21
+22
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
@@ -481,12 +481,12 @@ AS 2007 421
 
 0.142.103
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 den Staaten gehört, deren Angehörige beim Überschreiten der Aussengrenzen der
 Mitgliedstaaten im Besitz eines Visums sein müssen.
 
-Einwendung gemäss Artikel 1122
+Einwendung gemäss Artikel 1123
 Schweiz
 Partielle Einwendung vom 19. Dezember 2001
 Mit Notifikation vom 26. Oktober 2001 über die Änderung der Anlage hat das
@@ -533,13 +533,13 @@ die Wiedereinreise in in ihr Hoheitsgebiet, auch wenn die Staatsangehörigkeit d
 Betreffenden strittig ist.» Indessen kommt keine Formulierung vor, welche die
 Auslegung erlauben würde, der Reiseausweis für Flüchtlinge und der Pass für ausländische Personen seien für die Wiedereinreise in die Niederlande ebenfalls bedingungslos und ohne weiteres gültig.
 
-22
+23
 
 10
 
 AS 2004 3215
 
-Personenverkehr
+Personenverkehr zwischen den Mitgliedstaaten des Europarates
 
 0.142.103
 
@@ -553,4 +553,4 @@ ausländische Personen bezieht.
 
 12
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration

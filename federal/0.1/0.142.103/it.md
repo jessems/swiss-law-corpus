@@ -4,8 +4,8 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Accordo europeo del 13 dicembre 1957 sulla circolazione delle persone fra i Paesi membri del Consiglio d'Europa (con All.)"
 lang: "it"
-version: "2007-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20071220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20071220-it-pdf-a.pdf"
+version: "2012-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20120912/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20120912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 27 settembre 19662
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrato in vigore per la Svizzera il 1° gennaio 1967
 
-(Stato 20 dicembre 2007)
+(Stato 12 settembre 2012)
 
 I governi firmatari, Membri del Consiglio d’Europa,
 animati dal desiderio di agevolare gli spostamenti delle persone fra i loro paesi,
@@ -57,7 +57,7 @@ Il Consiglio federale ha deciso di sospendere temporaneamente, con effetto dal
 
 0.142.103
 
-Amicizia Domicilio Dimora
+Migrazione
 
 Art. 2
 Nella misura in cui sia ritenuto necessario da una o più Parti Contraenti, il passaggio
@@ -94,7 +94,7 @@ possono divenirne Parte mediante:
 
 2
 
-Circolazione delle persone
+Circolazione delle persone fra i paesi membri del Consiglio d’Europa
 
 a.
 
@@ -149,7 +149,7 @@ e la data alla quale essa esplicherà effetto.
 
 0.142.103
 
-Amicizia Domicilio Dimora
+Migrazione
 
 Art. 13
 Ciascuna Parte Contraente potrà mettere fine, per quanto la concerne, all’applicazione del presente Accordo, mediante un preavviso di tre mesi, dato con la notificazione al Segretario Generale del Consiglio d’Europa.
@@ -162,7 +162,7 @@ d’Europa. Il Segretario Generale del Consiglio trasmetterà copia certificata 
 
 4
 
-Circolazione delle persone
+Circolazione delle persone fra i paesi membri del Consiglio d’Europa
 
 0.142.103
 Allegato
@@ -227,7 +227,7 @@ RU 2008 651
 
 Italia:
 
-Amicizia Domicilio Dimora
+Migrazione
 
 Passaporto nazionale della Repubblica italiana valido;
 carta d’identità ufficiale della Repubblica italiana, vidimata dalle
@@ -281,7 +281,7 @@ RU 1971 728
 RU 2004 3215
 RU 2004 3215
 
-Circolazione delle persone
+Circolazione delle persone fra i paesi membri del Consiglio d’Europa
 
 0.142.103
 
@@ -312,20 +312,19 @@ esercita la patria potestà davanti al Commissariato centrale di
 polizia, Giudice istruttore, Notaio, Sindaco o Comandante d’un
 posto della Guardia civile.
 
-Svizzera:
+Svizzera:18
 
-Passaporto svizzero valido o scaduto da meno di cinque anni;
-carta d’identità svizzera valida, rilasciata da un’autorità cantonale o
-comunale;
-per minori di 15 anni, privi di passaporto o carta d’identità,
-un certificato rilasciato da una autorità cantonale.
+Passaporto nazionale valido o scaduto da meno di cinque anni;
+carta d’identità svizzera valida;
+lasciapassare rilasciato da una Rappresentanza svizzera all’estero
+valido unicamente per un ritorno diretto in Svizzera.
 
 Turchia:
 
 Passaporto nazionale valido;
 visto di viaggio (per un solo viaggio di andata e ritorno in Turchia).
 
-Ucraina:18
+Ucraina:19
 
 – Passaporto di viaggio di cittadino ucraino per il viaggio all’estero;
 – passaporto diplomatico;
@@ -342,19 +341,21 @@ in Ucraina).
 16
 17
 18
+19
 
 RU 2012 2895
 RU 2004 3215
 RU 1982 1934
+RU 2013 57
 RU 2008 651
 
 7
 
 0.142.103
 
-Amicizia Domicilio Dimora
+Migrazione
 
-Campo d’applicazione il 2 ottobre 200619
+Campo d’applicazione il 2 ottobre 200620
 Stati partecipanti
 
 Ratifica
@@ -459,7 +460,7 @@ Consiglio d’Europa: http://conventions.coe.int od ottenere presso la Direzione
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
-Svizzera20
+Svizzera21
 La Svizzera e l’Ucraina sono parti dell’Accordo europeo del 13 dicembre 1957 sulla
 circolazione delle persone fra i Paesi membri del Consiglio d’Europa. Conformemente all’articolo 7 di tale Accordo, la Svizzera ha deciso di sospenderne temporaneamente l’applicazione rispetto all’Ucraina, salvo per quanto concerne le disposizioni dell’articolo 5.
 L’applicazione dell’Accordo nei confronti dell’Ucraina non è compatibile con il
@@ -467,8 +468,8 @@ Regolamento CE no 539/2001 il cui allegato I stabilisce che l’Ucraina figura t
 Stati i cui cittadini sottostanno all’obbligo del visto per varcare le frontiere esterne
 degli Stati membri dell’UE.
 
-19
 20
+21
 
 8
 
@@ -476,12 +477,12 @@ Una versione del campo d’applicazione aggiornata è pubblicata sul sito Intern
 DFAE (www.eda.admin.ch/trattati).
 RU 2007 421
 
-Circolazione delle persone
+Circolazione delle persone fra i paesi membri del Consiglio d’Europa
 
 0.142.103
 
 Obiezione
-Obiezione relativa all’articolo 1121
+Obiezione relativa all’articolo 1122
 Obiezione parziale del 19 dicembre 2001
 Con la notifica del 26 ottobre 2001 relativa alla modifica dell’Allegato, il Segretariato ha trasmesso agli Stati parte all’Accordo una dichiarazione contenuta in una nota
 verbale del 21 settembre 2001 del Ministero degli affari esteri dei Paesi Bassi.
@@ -530,7 +531,7 @@ Di conseguenza, la Svizzera fa un’obiezione alla modifica prevista nell’Alle
 nella misura in cui essa si riferisce al passaporto di rifugiato e al passaporto per
 stranieri.
 
-21
+22
 
 RU 2004 3215
 
@@ -540,4 +541,4 @@ RU 2004 3215
 
 10
 
-Amicizia Domicilio Dimora
+Migrazione
