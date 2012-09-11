@@ -4,8 +4,8 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Accord européen du 13 décembre 1957 sur le régime de la circulation des personnes entre les pays membres du Conseil de l'Europe (avec annexe)"
 lang: "fr"
-version: "2007-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20071220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20071220-fr-pdf-a.pdf"
+version: "2012-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20120912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20120912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,12 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19661
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entré en vigueur pour la Suisse le 1er janvier 1967
 
-(Etat le 20
+(Etat le 12
 
-décembre 2007)
+septembre 2012)
 
 Les gouvernements signataires, Membres du Conseil de l’Europe, Désireux de faciliter les déplacements des personnes entre leurs pays,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. 1
 1. Les ressortissants des Parties Contractantes, quel que soit le pays de leur résidence, peuvent entrer sur le territoire des autres Parties et en sortir par toutes les
 frontières sous le couvert de l’un des documents énumérés à l’Annexe au présent
@@ -42,17 +42,17 @@ RO 1967 886; FF 1966 I 465
 1
 Art. 1, al. 1, de l’AF du 27 sept. 1966 (RO 1967 845)
 2
-Temporairement suspendu à l’égard de la Turquie par D du CF avec effet dès le 15 juillet
-1982 (RO 1983 97).
+Temporairement suspendu à l’égard de la Turquie par D du CF dès le 15 juil. 1982
+(RO 1983 97).
 3
-Temporairement suspendu à l’égard de la Turquie par D du CF avec effet dès le 15 juillet
-1982 (RO 1983 97).
+Temporairement suspendu à l’égard de la Turquie par D du CF dès le 15 juil. 1982
+(RO 1983 97).
 
 1
 
 0.142.103
 
-Amitié. Etablissement et séjour
+Migration
 
 Art. 2
 Dans la mesure où l’une ou plusieurs des Parties Contractantes le jugerait nécessaire,
@@ -83,7 +83,7 @@ Partie que dans la mesure où elle l’appliquera elle-même à l’égard de ce
 
 2
 
-Circulation des personnes
+Circulation des personnes entre les pays membres du Conseil de l’Europe
 
 0.142.103
 
@@ -125,7 +125,7 @@ l’Annexe.
 
 0.142.103
 
-Amitié. Etablissement et séjour
+Migration
 
 Art. 12
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Membres du Conseil et
@@ -158,26 +158,25 @@ gouvernements signataires.
 
 4
 
-Circulation des personnes
+Circulation des personnes entre les pays membres du Conseil de l’Europe
 
 0.142.103
 Annexe4
 
 République
 Fédérale
-d’Allemagne:
+d’Allemagne
 
-– Passeport en cours de
-validité ou périmé depuis moins d’un an;
-– passeport provisoire en cours de
-validité ou périmé depuis moins d’un an;
-– passeport pour enfant ou certificat de voyage pour enfant de la
-République fédérale d’Allemagne en cours de
-validité ou périmé depuis moins d’un an;
-– carte d’identité officielle de la République fédérale d’Allemagne
+Passeport en cours de validité ou périmé depuis moins d’un an;
+Passeport provisoire en cours de validité ou périmé depuis moins
+d’un an;
+Passeport pour enfant ou certificat de voyage pour enfant de la
+République fédérale d’Allemagne en cours de validité ou périmé
+depuis moins d’un an;
+Carte d’identité officielle de la République fédérale d’Allemagne
 en cours de validité;
-– carte d’identité provisoire en cours de validité de la
-République fédérale d’Allemagne.
+Carte d’identité provisoire en cours de validité de la République
+fédérale d’Allemagne.
 
 Autriche:
 
@@ -185,7 +184,7 @@ Passeport valable ou périmé depuis moins de cinq ans;
 Carte d’identité officielle;
 Certificat de voyage pour enfants.
 
-Belgique:
+Belgique
 
 Passeport national de la Belgique en cours de validité ou périmé
 depuis moins de 5 ans;
@@ -220,9 +219,9 @@ RO 1989 2433
 
 0.142.103
 
-Amitié. Etablissement et séjour
+Migration
 
-Espagne8:
+Espagne8
 
 Passeport en cours de validité ou périmé depuis moins de cinq ans;
 Carte nationale d’identité en cours de validité;
@@ -230,27 +229,28 @@ Pour les moins de 18 ans, carte nationale d’identité en cours de
 validité accompagnée de l’autorisation donnée par la personne
 exerçant la puissance paternelle ayant comparu devant le
 Commissariat central de police, Juge d’instruction, Notaire, Maire
-ou Commandant d’un poste de la Garde civile.
+ou Commandant d’un poste de la Garde civile
 
-France9:
+France9
 
-– Passeport national de la République française en cours de
-validité ou périmé depuis moins de cinq ans (un nouveau modèle
-a été mis en circulation depuis le 28 avril 1999; l’ancien modèle,
-délivré dans certaines hypothèses, demeure valable);
-– Carte officielle d’identité de la République française, en cours de
+Passeport national de la République française en cours de validité
+ou périmé depuis moins de cinq ans (un nouveau modèle a été mis
+en circulation depuis le 28 avril 1999; l’ancien modèle, délivré
+dans certaines hypothèses, demeure valable);
+Carte officielle d’identité de la République française, en cours de
 validité;
-– Carte d’identité provisoire valable trois mois;
-– Carte d’identité pour étrangers, en cours de validité, délivrée par
+Carte d’identité provisoire valable trois mois;
+Carte d’identité pour étrangers, en cours de validité, délivrée par
 l’autorité compétente du pays de résidence, pour les Français
-résidant régulièrement en Belgique, au Luxembourg et en Suisse; cette carte devra mentionner la nationalité du titulaire.
+résidant régulièrement en Belgique, au Luxembourg et en Suisse;
+cette carte devra mentionner la nationalité du titulaire.
 
-Grèce10:
+Grèce10
 
 Passeport national en cours de validité;
 Carte d’identité personnelle.
 
-Italie:
+Italie
 
 Passeport national de la République italienne en cours de validité;
 Carte d’identité officielle de la République italienne;
@@ -259,8 +259,9 @@ délivré par l’administration communale du lieu de naissance ou de
 résidence, avec photographie, validé par la police;11
 Carte personnelle d’identité délivrée aux fonctionnaires de l’Etat12
 
-Liechtenstein13 – le passeport national de la Principauté de Liechtenstein;
-– la carte d’identité de la Principauté de Liechtenstein.
+Liechtenstein13 Le passeport national de la Principauté de Liechtenstein;
+La carte d’identité de la Principauté de Liechtenstein.
+Luxembourg
 
 8
 9
@@ -271,6 +272,16 @@ Liechtenstein13 – le passeport national de la Principauté de Liechtenstein;
 
 6
 
+Passeport en cours de validité ou périmé depuis moins de 5 ans;
+Carte d’identité officielle;
+Titre d’identité et de voyage délivré à un enfant de moins de 15 ans
+par une administration communale luxembourgeoise;
+Carte d’identité pour étrangers en cours de validité, délivrée par
+l’autorité compétente du pays de résidence, pour les
+Luxembourgeois résidant régulièrement en Belgique, en France, en
+Suisse et au Liechtenstein, mentionnant que le titulaire est de
+nationalité luxembourgeoise.
+
 RO 1982 1934
 RO 2004 3215
 RO 2008 651
@@ -278,36 +289,25 @@ RO 1989 2433
 RO 1971 728
 RO 2004 3215
 
-Circulation des personnes
+Circulation des personnes entre les pays membres du Conseil de l’Europe
 
 0.142.103
 
-Luxembourg:
-
-Passeport en cours de validité ou périmé depuis moins de 5 ans;
-Carte d’identité officielle;
-Titre d’identité et de voyage délivré à un enfant de moins de 15 ans
-par une administration communale luxembourgeoise;
-Carte d’identité pour étrangers en cours de validité, délivrée par
-l’autorité compétente du pays de résidence, pour les Luxembourgeois résidant régulièrement en Belgique, en France, en Suisse
-et au Liechtenstein, mentionnant que le titulaire est de nationalité
-luxembourgeoise.
-
-Malte14:
+Malte14
 
 Passeport national en cours de validité;
 Carte d’identité officielle en cours de validité.
 
-Pays-Bas15:
+Pays-Bas15
 
-– passeport national;
-– carte d’identité néerlandaise;
-– passeport d’affaires;
-– passeport diplomatique;
-– passeport de service;
-– laissez-passer;
-– passeport provisoire de service) et laissez-passer;
-Carte d’identité en cours de validité (carte de touriste) modèle B;
+Passeport national;
+Carte d’identité néerlandaise;
+Passeport d’affaires;
+Passeport diplomatique;
+Passeport de service;
+Laissez-passer;
+Passeport provisoire de service) et laissez-passer;
+Carte d’identité en cours de validité (carte de touriste) modèle B
 Carte d’identité pour étrangers, en cours de validité, délivrée par
 les autorités belges et mentionnant que le titulaire est de nationalité
 néerlandaise;
@@ -315,76 +315,76 @@ Carte d’identité pour étrangers, en cours de validité, délivrée par
 les autorités luxembourgeoises et mentionnant que le titulaire est
 de nationalité néerlandaise.
 
-Portugal16:
+Portugal16
 
-– passeport valable ou périmé depuis moins de cinq ans;
-– carte nationale d’identité valable;
-– certificat collectif d’identité et de voyage valable.
+Passeport valable ou périmé depuis moins de cinq ans;
+Carte nationale d’identité valable;
+Certificat collectif d’identité et de voyage valable.
 
 Slovénie17
 
-– passeport ordinaire en cours de validité;
-– passeport diplomatique en cours de validité;
-– passeport de service en cours de validité.
+Passeport ordinaire en cours de validité;
+Passeport diplomatique en cours de validité;
+Passeport de service en cours de validité.
 
-14
-15
-16
-17
-
-RO 1971 728
-RO 2004 3215
-RO 2004 3215
-RO 2004 3215
-
-7
-
-0.142.103
-
-Amitié. Etablissement et séjour
-
-Suisse:
+Suisse18
 
 Passeport national en cours de validité ou périmé depuis moins de
 cinq ans;
-Carte suisse d’identité en cours de validité, délivrée par une
-autorité cantonale ou communale;
-Pour les enfants de moins de quinze ans dépourvus de passeport et
-de carte d’identité, un laissez-passer délivré par l’autorité
-cantonale.
+Carte d’identité suisse en cours de validité;
+Laissez-passer délivré par une Représentation suisse à l’étranger
+uniquement valable pour un retour direct en Suisse.
 
-Turquie18:
+Turquie19
 
 Passeport national en cours de validité;
 Certificat de voyage (pour un seul voyage et pour rentrer en
 Turquie).
 
-Ukraine19
-
-– le passeport du citoyen de l’Ukraine pour le voyage à l’étranger;
-– le passeport diplomatique;
-– le passeport de service;
-– le document de voyage de l’enfant;
-– la carte d’identité du marin (en cas de présence
-d’nscription au role du navire ou relevé dudit role);
-– le certificat de membre de l’équipage (en cas de présence
-d’inscription à la mission de vol);
-– le certificat pour le retour en Ukraine (seulement pour le retour
-en Ukraine).
-
+14
+15
+16
+17
 18
 19
 
-8
-
+RO 1971 728
+RO 2004 3215
+RO 2004 3215
+RO 2004 3215
+RO 2013 57
 RO 1981 499
-RO 2008 651.
+
+7
 
 0.142.103
 
-Circulation des personnes
+Migration
 
-Champ d’application le 2 octobre 200620
+Ukraine20
+
+Le passeport du citoyen de l’Ukraine pour le voyage à l’étranger;
+Le passeport diplomatique;
+Le passeport de service;
+Le document de voyage de l’enfant;
+La carte d’identité du marin (en cas de présence d’nscription au
+role du navire ou relevé dudit role);
+Le certificat de membre de l’équipage (en cas de présence
+d’inscription à la mission de vol);
+Le certificat pour le retour en Ukraine (seulement pour le retour en
+Ukraine).
+
+20
+
+8
+
+RO 2008 651.
+
+Circulation des personnes entre les pays membres du Conseil de l’Europe
+
+0.142.103
+
+Champ d’application le 2 octobre 200621
 Etats parties
 
 Ratification
@@ -425,9 +425,6 @@ Ukraine*
 20 décembre
 25 mai
 21 juin
-
-*
-**
 
 Entrée en vigueur
 
@@ -482,39 +479,40 @@ Entrée en vigueur
 1961
 2006
 
+*
+**
+
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
 site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Réserves et déclarations
-Suisse21
-La Suisse et l’Ukraine sont Parties à l’Accord européen du 13 décembre 1957 sur le
-régime de la circulation des personnes entre les pays membres du Conseil de
-l’Europe. Conformément à l’art. 7 de cet Accord, la Suisse a décidé la suspension
-temporaire avec effet immédiat de son application à l’égard de l’Ukraine, sauf en ce
-qui concerne les dispostions de l’art. 5.
-L’application de cet Accord à l’égard de l’Ukraine est imcompatible avec le Règlement CE no 539/2001 dont l’annexe I dispose que l’Ukraine figure parmi les Etats
-dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières
-extérieures des Etats membres.
-
-20
 21
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/traites).
-RO 2007 421
+(www.eda.admin.ch/traites).
 
 9
 
 0.142.103
 
-Amitié. Etablissement et séjour
+Migration
+
+Réserves et déclarations
+Suisse22
+La Suisse et l’Ukraine sont Parties à l’Accord européen du 13 décembre 1957 sur le
+régime de la circulation des personnes entre les pays membres du Conseil de
+l’Europe. Conformément à l’art. 7 de cet Accord, la Suisse a décidé la suspension
+temporaire avec effet immédiat de son application à l’égard de l’Ukraine, sauf en ce
+qui concerne les dispostions de l’art. 5.
+L’application de cet Accord à l’égard de l’Ukraine est incompatible avec le Règlement CE no 539/2001 dont l’annexe I dispose que l’Ukraine figure parmi les Etats
+dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières
+extérieures des Etats membres.
 
 Objection relative à l’art. 11
-Suisse22
+Suisse23
 Objection partielle du 19 décembre 2001
 Par notification de modification d’annexe, datée du 26 octobre 2001, le Secrétariat a
 transmis aux Etats parties à l’accord une déclaration contenue dans une note verbale,
@@ -556,7 +554,19 @@ documents ne sont pas ressortissants de l’une des Parties contractantes, les f
 en matière d’entrée sur le territoire des autres Parties prévues par l’accord ne leur
 sont pas applicables (cf. art. 1, par. 1, de l’accord).
 Par ailleurs, l’accord précise, en son art. 5, que «chacune des Parties contractantes
-réadmettra sans formalité sur son territoire tout titulaire de l’un des documents énumérés dans la liste établie par elle et figurant à l’annexe au présent Accord, même
+réadmettra sans formalité sur son territoire tout titulaire de l’un des documents énu22
+23
+
+10
+
+RO 2007 421
+RO 2004 3215
+
+Circulation des personnes entre les pays membres du Conseil de l’Europe
+
+0.142.103
+
+mérés dans la liste établie par elle et figurant à l’annexe au présent Accord, même
 dans le cas où la nationalité de l’intéressé serait contestée». Or, aucune information
 ne permet de considérer que le passeport de réfugié et le passeport pour étrangers
 sont également valables pour la (ré)admission aux Pays-Bas sans condition et sans
@@ -565,8 +575,10 @@ En conséquence, la Suisse fait objection à la modification envisagée de l’a
 dans la mesure où elle se rapporte au passeport de réfugié et au passeport pour
 étrangers.
 
-22
+11
 
-10
+0.142.103
 
-RO 2004 3215
+12
+
+Migration
