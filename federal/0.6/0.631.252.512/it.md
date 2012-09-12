@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20120101-it-pdf-a.pdf"
+version: "2012-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20120913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20120913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1805,7 +1805,7 @@ uffici di partenza, di destinazione o di passaggio, può essere considerato un�
 0.1 f)
 
 Per eccezioni (tasse e aggravi) previste alla lettera f) dell’articolo 1
-s’intendono tutte le somme diverse dai tributi riscossi dalle Parti con-
+s’intendono tutte le somme diverse dai tributi riscossi dalle Parti contraenti all’atto dell’importazione o dell’esportazione o in correlazione
 
 58
 
@@ -1817,9 +1817,8 @@ il 18 dic. 1991 (RU 1992 86), il 29 giu. 1994 (RU 1994 1921), il 12 mag. 1995
 (RU 1997 881), dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293), dal CF
 l’8 mar. 2002 (RU 2003 915), il 26 set. 2003 (RU 2004 2421), il 14 set. 2005
 (RU 2006 2045), dalla mod. in vigore dal 12 ago. 2006 (RU 2007 1345), dalle mod.
-approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349) dalla
-mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925) e dalle mod. dei 3 e 4
-feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 4567).
+approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349) e dalle
+mod. dei 3 e 4 feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 4567).
 
 47
 
@@ -1827,7 +1826,6 @@ feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 4567).
 
 Ordinamento generale
 
-traenti all’atto dell’importazione o dell’esportazione o in correlazione
 con l’importazione o l’esportazione. Gli importi di tali somme saranno limitati al costo approssimativo dei servizi resi e non dovranno
 costituire un mezzo indiretto di protezione dei prodotti nazionali o
 una tassa di carattere fiscale riscossa su le importazioni o le esportazioni. Tali tasse e aggravi comprendono, tra altro, i versamenti
@@ -1888,24 +1886,24 @@ raccomanda tuttavia alle autorità doganali di rinunciare ad un tale
 documento, sostituendolo con un’annotazione particolare sul libretto
 TIR.
 
+0.2.2
+
+Le disposizioni di detto articolo permettono il trasporto di merci con
+libretto TIR anche quando solo una parte del tragitto è percorsa per
+strada. Esse non precisano quale parte del tragitto debba essere
+
 48
 
 0.631.252.512
 
 Conv. TIR 1975
 
-0.2.2
-
-Le disposizioni di detto articolo permettono il trasporto di merci con
-libretto TIR anche quando solo una parte del tragitto è percorsa per
-strada. Esse non precisano quale parte del tragitto debba essere
 percorsa per strada e basta che tale parte si trovi tra l’inizio del trasporto TIR e la sua fine. Tuttavia, contrariamente alle intenzioni del
 mittente alla partenza, può capitare per motivi imprevisti, di carattere
 commerciale o accidentale, che nessuna parte del tragitto possa essere
 percorsa per strada. In tali casi straordinari le Parti contraenti
 accetteranno il libretto TIR e la responsabilità delle associazioni
 garanti rimarrà immutata.
-
 03
 
 Articolo 3
@@ -2778,7 +2776,12 @@ gestione.
 9
 
 Annesso
-...
+
+9.I.1 a)
+
+Organizzazione
+Le disposizioni del paragrafo 1 a) della prima parte dell’Allegato 9
+concernono le organizzazioni che partecipano al commercio internazionale delle merci, incluse le Camere di commercio.
 
 9.II.3
 
@@ -3782,103 +3785,100 @@ Allegato 963
 
 Accesso al regime TIR
 Parte prima
-Autorizzazione delle associazioni a rilasciare i libretti TIR
-e ad agire come garanti
-Condizioni e requisiti
-1. Le condizioni e i requisiti che le associazioni devono rispettare per essere
-autorizzate dalle Parti contraenti a rilasciare i libretti TIR e ad agire come garanti
-secondo quanto disposto nell’articolo 6 della Convenzione sono i seguenti:
+Autorizzazione concessa alle associazioni per il rilascio dei libretti TIR
+Condizioni e prescrizioni minime
+1. Per ottenere dalle Parti contraenti l’autorizzazione a rilasciare i libretti TIR
+nonché a fungere da garante secondo l’articolo 6 della Convenzione, un’associazione deve soddisfare le condizioni e prescrizioni minime qui appresso:
 a)
 
-provata esistenza per almeno un anno come associazione stabilita sul territorio della Parte contraente in cui l’autorizzazione è rilasciata;
+Provare che opera ufficialmente in quanto organizzazione rappresentativa
+degli interessi del settore dei trasporti da almeno un anno.
 
 b)
 
-prova di solida situazione finanziaria e di capacità organizzative che consentono all’associazione di adempiere agli obblighi previsti dalla Convenzione;
+Provare la solidità della situazione finanziaria e l’esistenza di mezzi logistici
+che le consentono di ottemperare agli obblighi derivanti dalla Convenzione.
 
 c)
 
-assenza di gravi o reiterati reati contro la legislazione doganale o fiscale;
+Provare che il suo personale possiede le conoscenze per applicare adeguatamente la Convenzione.
 
 d)
 
-istituzione di un accordo scritto o di un altro strumento giuridico fra l’associazione e le competenti autorità della Parte contraente sul cui territorio essa
-è stabilita, che comprenda l’assunzione da parte dell’associazione degli
-impegni indicati al paragrafo 3 del presente articolo.
+Non avere commesso infrazioni gravi o ripetute nei confronti della legislazione doganale o fiscale.
 
-2. Una copia certificata dell’accordo scritto o di un altro strumento giuridico di cui
-al paragrafo 1 lettera d), ove necessario insieme a una traduzione certificata in
-inglese, francese o russo, è depositata presso la Commissione di controllo TIR. Le
-eventuali modifiche sono portate immediatamente all’attenzione della Commissione
-di controllo TIR.
-3. Gli impegni dell’associazione sono:
-i)
+e)
 
-conformarsi agli obblighi fissati nell’articolo 8 della Convenzione;
+Aver stipulato un accordo o qualsiasi altro strumento giuridico tra l’associazione e le autorità competenti della Parte contraente sul cui territorio risiede.
+Una copia certificata conforme dell’accordo scritto o di ogni altro strumento
+giuridico eventualmente corredato di un’esatta traduzione certificata, in
+inglese, francese o russo, sarà depositata presso la Commissione di controllo
+TIR. Ogni modifica dell’accordo scritto o di qualsiasi altro strumento giuridico sarà tempestivamente comunicata alla Commissione di controllo TIR.
 
-ii)
+f)
 
-accettare l’importo massimo per libretto TIR determinato dalla Parte contraente che può essere richiesto all’associazione in base a quanto previsto
-all’articolo 8 paragrafo 3 della Convenzione;
+Dichiarare, nell’accordo scritto o in ogni altro strumento giuridico di cui alla
+lettera e) qui innanzi, che l’associazione:
+i) rispetterà gli obblighi convenuti nell’articolo 8 della Convenzione;
+ii) accetterà l’importo massimo per ogni libretto TIR, fissato dalla Parte
+contraente, che può essere richiesto in conformità del paragrafo 3 dell’articolo 8 della Convenzione;
+iii) verificherà sistematicamente, in particolare, prima di chiedere che delle
+persone siano autorizzate ad accedere al regime TIR, l’osservanza da
+parte di queste persone delle condizioni e prescrizioni minime convenute nella seconda parte del presente allegato;
+iv) concederà la propria garanzia per le obbligazioni incorse nel Paese sul
+cui territorio risiede, in occasione delle operazioni effettuate sotto la
+copertura dei libretti TIR da essa stessa rilasciati o rilasciati da associazioni estere affiliate all’organizzazione internazionale a cui è affiliata;
 
-iii) verificare continuamente e, in particolare, prima della richiesta di autorizzazione all’accesso di persone al regime TIR, l’adempimento delle condizioni
-e dei requisiti minimi da parte delle stesse, così come stabilito nella seconda
-parte del presente allegato;
-iv) prestare la propria garanzia per tutte le obbligazioni a suo carico nel Paese in
-cui è stabilita relative alle operazioni accompagnate dai libretti TIR rilasciati
-da essa stessa o da associazioni estere affiliate alla medesima organizzazione
-internazionale cui essa stessa è affiliata;
 63
 
 100
 
 Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998
-(RU 2003 664 663; FF 1998 3293). Aggiornato dalla mod. approvata dal CF il
-21 dic. 2005 (RU 2006 1157) e dalla mod. in vigore per la Svizzera dal 1° gen. 2012
-(RU 2012 6925).
+(RU 2003 664 663; FF 1998 3293). Aggiornato giusta la mod. approvata dal CF il
+21 dic. 2005 e in vigore dal 1o apr. 2006 (RU 2006 1157).
 
 Conv. TIR 1975
 
-v)
-
 0.631.252.512
 
-coprire le proprie obbligazioni, con soddisfazione delle competenti autorità
-della Parte contraente sul territorio della quale è stabilita, presso una compagnia assicurativa, un gruppo di assicurazioni o un istituto finanziario. Il contratto o i contratti di assicurazione o garanzia finanziaria riguardano tutte le
-obbligazioni a suo carico concernenti le operazioni accompagnate da libretto
-TIR rilasciati da essa stessa e da associazioni estere affiliate alla medesima
-organizzazione internazionale cui essa stessa è affiliata.
-I termini di notifica dell’annullazione del(i) contratto(i) di assicurazione o
-garanzia finanziaria non sono inferiori a quelli per l’annullazione
-dell’accordo scritto o di un altro strumento giuridico di cui al paragrafo 1 lettera d). Una copia certificata del(i) contratto(i) di assicurazione o garanzia
-finanziaria, nonché delle eventuali modifiche apportatevi, è depositata presso la Commissione di controllo TIR, inclusa una traduzione certificata, ove
-necessario, in inglese, francese o russo;
+v)
 
-vi) comunicare alla Commissione di controllo TIR, entro il 1° marzo di ogni
-anno, il prezzo di ciascun tipo di libretto TIR da essa rilasciato;
-vii) consentire alle autorità competenti di controllare tutti i registri e la contabilità relativi all’amministrazione del regime TIR;
-viii) accettare una procedura per l’efficiente soluzione delle controversie derivanti dall’uso improprio o fraudolento dei libretti TIR, se possibile senza
-adire i tribunali;
-ix) conformarsi strettamente alle decisioni delle autorità competenti della Parte
-contraente sul territorio in cui essa è stabilita riguardo alla revoca dell’autorizzazione o all’esclusione di persone nel rispetto degli articoli 6 e 38 della
-Convenzione e della seconda parte del presente allegato;
-x)
+coprirà le proprie obbligazioni presso una compagnia di assicurazioni,
+gruppo di assicuratori o ente finanziario, in conformità di quanto auspicato dalle autorità competenti delle Parti contraenti sul cui territorio
+risiede. Il (i) contratto (i) di assicurazione o di garanzia finanziaria
+coprirà (copriranno) la totalità delle obbligazioni in relazione con le
+operazioni effettuate sotto la copertura del libretto TIR rilasciati dalla
+medesima o lo saranno stati da associazioni estere affiliate alla stessa
+organizzazione internazionale a cui essa è affiliata.
+I termini di notifica dell’annullazione dei contratti di assicurazione o di
+garanzia finanziaria non saranno inferiori a quelli della notifica di
+annullazione dell’accordo scritto o di qualsiasi altro strumento giuridico
+di cui alla lettera e). Copia certificata conforme del (dei) contratto (i) di
+assicurazione o di garanzia finanziaria e di tutti gli allegati ulteriori a
+detti documenti sarà depositata presso la Commissione di controllo TIR
+e corredata di una traduzione fedele, all’occorrenza in inglese, francese
+o russo.
+vi) consentirà alle autorità competenti di verificare tutti gli incarti e i conti
+amministrativi del regime TIR;
+vii) accetterà una procedura per la composizione delle controversie legate
+all’utilizzazione indebita o fraudolenta dei libretti TIR;
+viii) accetterà che ogni infrazione grave o ripetuta alle presenti condizioni e
+prescrizioni minime comporti la revoca dell’autorizzazione a rilasciare
+libretti TIR;
+ix) rispetterà scrupolosamente le decisioni delle autorità competenti della
+Parte contraente sul cui territorio risiede per quanto concerne l’esclusione di persone conformemente all’articolo 38 della Convenzione e
+alla seconda parte del presente allegato;
+x) accetterà di applicare scrupolosamente tutte le decisioni adottate dal
+Comitato di gestione e dalla Commissione di controllo TIR, sempre che
+siano state adottate dalle autorità competenti delle Parti contraenti sul
+cui territorio risiede.
+2. Le Parti contraenti sul cui territorio risiede l’associazione revocheranno l’autorizzazione per il rilascio dei libretti TIR in caso di infrazioni gravi o ripetute alle presenti condizioni e prescrizioni minime.
+3. L’autorizzazione conferita ad un’associazione alle condizioni enunciate qui
+innanzi non pregiudicherà le responsabilità e gli impegni che incombono a detta
+associazione in virtù della Convenzione.
+4. Le condizioni e prescrizioni minime convenute qui innanzi non pregiudicano le
+condizioni e prescrizioni supplementari che le Parti contraenti auspicano eventualmente di stabilire.
 
-acconsentire all’attuazione fedele di tutte le decisioni adottate dal Comitato
-di gestione e dalla Commissione di controllo TIR, nella misura in cui dette
-decisioni sono state accettate dalle competenti autorità della Parte contraente
-sul cui territorio l’associazione è stabilita.
-
-4. Quando, conformemente alle procedure indicate all’articolo 11, un’associazione
-garante è invitata a pagare le somme di cui all’articolo 8 paragrafi 1 e 2, essa
-informa l’organizzazione internazionale del ricevimento di tale richiesta conformemente all’accordo scritto menzionato nella nota esplicativa 0.6.2bis-1 relativa all’articolo 6 paragrafo 2bis.
-5. La Parte contraente sul cui territorio l’associazione è stabilita revoca l’autorizzazione a rilasciare i libretti TIR e ad agire come garante in caso di non conformità alle
-presenti condizioni e requisiti. Se una Parte contraente decide di revocare
-l’autorizzazione, la decisione diviene esecutiva non prima di tre (3) mesi dalla data
-della revoca.
-6. L’autorizzazione di un’associazione nei termini sopra stabiliti non pregiudica le
-responsabilità e gli obblighi dell’associazione previsti dalla Convenzione.
-7. Le condizioni e i requisiti sopra stabiliti non pregiudicano le condizioni e i requisiti ulteriori che le Parti contraenti possano voler prescrivere.
 101
 
 0.631.252.512
