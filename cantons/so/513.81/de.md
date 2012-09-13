@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "513.81"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/76662/de"
+version: "2012-09-14"
+source: "https://www.lexfind.ch/tolv/76665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15350"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Gesetz über das Gastgewerbe und den
 Handel mit alkoholhaltigen Getränken
 (Wirtschaftsgesetz)
-Vom 9. Juni 1996 (Stand 1. Januar 1997)
+Vom 9. Juni 1996 (Stand 14. September 2012)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 31ter Absatz 1 und Artikel 32quater Absätze 1-4 und 6 der
+gestützt auf Artikel 31ter Absatz 1 und Artikel 32 quater Absätze 1-4 und 6 der
 Bundesverfassung vom 28. Mai 1874, Artikel 41a, 42 und 57 Absatz 3 des
 Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni
 19321) und Artikel 17, 21, 71 und 128 der Kantonsverfassung vom 8. Juni
@@ -178,7 +178,7 @@ c)
 
 Jugendliche unter 16 Jahren. Vom Verbot ausgenommen sind Jugendliche in Begleitung von Personen mit elterlicher Gewalt oder
 deren Stellvertretung, wenn diese die Abgabe von nicht gebrannten
-Wassern erlauben. Die Abgabe von gebrannten Wassern an Jugendliche unter 18 Jahren ist untersagt.1)
+Wassern erlauben. Die Abgabe von gebrannten Wassern an Jugendliche unter 18 Jahren ist untersagt. 1)
 
 § 16
 Alkoholfreie Getränke
@@ -285,16 +285,22 @@ Die gesetzlichen Freinächte gelten nicht für Bewilligungen im Sinne von
 Freinachtbewilligungen
 1
 Auf Gesuch hin können im Einzelfall Ausnahmen von den Schliessungszeiten nach § 23 Absatz 1 bewilligt werden.
+§ 27bis* Durchführung von Versuchen
+1
+Der Regierungsrat ist ermächtigt, die Schliessungszeiten nach § 23 Absatz
+1 (Polizeistunde) versuchsweise hinauszuschieben oder aufzuheben.
+2
+Der Regierungsrat bestimmt die sachlichen, räumlichen und zeitlichen
+Kriterien der Versuche.
 
+5
+
+513.81
 1.5. Erlöschen und Entzug der Patente und Bewilligungen
 § 28
 Erlöschen
 1
 Patente und Bewilligungen erlöschen von Gesetzes wegen mit dem ausdrücklichen Verzicht oder mit dem Tod des Inhabers oder der Inhaberin.
-
-5
-
-513.81
 § 29
 Entzug
 1
@@ -306,7 +312,8 @@ wenn die Voraussetzungen zur Erteilung nicht mehr bestehen;
 c)
 wenn die verantwortliche Person ihren Pflichten nicht nachkommt;
 d)
-bei schwerwiegenden Verstössen gegen dieses Gesetz oder die Lebensmittelgesetzgebung;
+bei schwerwiegenden Verstössen gegen dieses Gesetz oder die
+Lebensmittelgesetzgebung;
 e)
 bei schwerwiegender Missachtung des Arbeitsrechts, des Fremdenpolizeirechts oder des Landesgesamtarbeitsvertrages des Gastgewerbes;
 f)
@@ -322,11 +329,11 @@ Grundsatz
 Die Bestimmungen dieses Abschnittes gelten für.
 a)
 den Kleinhandel mit gebrannten Wassern (Verkauf und Versand) im
-Sinne von Artikel 41 a Alkoholgesetz1) und Artikel 390 ff. Lebensmittelverordnung;2)
+Sinne von Artikel 41 a Alkoholgesetz 1) und Artikel 390 ff. Lebensmittelverordnung;2)
 b)
 den Handel (Verkauf und Versand) mit Sauser und Wein (Art. 332 ff.
 Lebensmittelverordnung)3), Obstwein und anderen Fruchtweinen, im
-Gärstadium pasteurisierten Kernobstsäften (Art. 369 ff. Lebensmittelverordnung)4) und Bier (Art. 377 ff. Lebensmittelverordnung)5).
+Gärstadium pasteurisierten Kernobstsäften (Art. 369 ff. Lebensmittelverordnung)4) und Bier (Art. 377 ff. Lebensmittelverordnung) 5).
 § 31
 Patentpflicht, Ausnahmen
 1
@@ -337,14 +344,8 @@ a)
 der Verkauf von gebrannten Wassern durch Personen, die einen
 Auftrag zum Brennen geben oder ausführen, nach den eidgenössischen Vorschriften;
 b)
-der Verkauf von Wein, Obstwein und Gärmost aus eigenem Gewächs;
-c)
-Apotheken und Drogerien für den Verkauf und Versand von alkoholhaltigen Getränken, die in der Schweizerischen Pharmakopöe zu
-medizinischen Zwecken aufgeführt sind.
-§ 32
-Patent
-1
-Das Patent wird einer natürlichen Person für bestimmte Räume erteilt.
+der Verkauf von Wein, Obstwein und Gärmost aus eigenem
+Gewächs;
 
 1)
 2)
@@ -361,9 +362,17 @@ SR 817.02.
 SR 817.02.
 
 513.81
-Inhaber und Inhaberinnen von Gastgewerbepatenten oder -bewilligungen sind zum Handel mit alkoholhaltigen Getränken im Sinne dieser Vorschrift berechtigt.
-2
+c)
 
+Apotheken und Drogerien für den Verkauf und Versand von alkoholhaltigen Getränken, die in der Schweizerischen Pharmakopöe zu
+medizinischen Zwecken aufgeführt sind.
+
+§ 32
+Patent
+1
+Das Patent wird einer natürlichen Person für bestimmte Räume erteilt.
+2
+Inhaber und Inhaberinnen von Gastgewerbepatenten oder -bewilligungen sind zum Handel mit alkoholhaltigen Getränken im Sinne dieser Vorschrift berechtigt.
 § 33
 Persönliche Voraussetzungen
 1
@@ -413,12 +422,6 @@ Versandhandel von alkoholhaltigen Getränken in den Kanton.
 2
 Wer ein Nachtlokal (§ 7) betreibt, hat zusätzlich eine jährliche Gebühr
 von 10’000 Franken zu bezahlen.
-§ 38
-Bemessung
-1
-Die Gebühr nach § 37 Absatz 1 Buchstabe a richtet sich nach den erzielten
-Umsätzen; sie beträgt mindestens 250 Franken und höchstens 2500 Franken pro Jahr.
-
 1)
 2)
 
@@ -428,6 +431,12 @@ SR 680.
 7
 
 513.81
+§ 38
+Bemessung
+1
+Die Gebühr nach § 37 Absatz 1 Buchstabe a richtet sich nach den erzielten
+Umsätzen; sie beträgt mindestens 250 Franken und höchstens 2500 Franken pro Jahr.
+2
 Die Gebühren nach § 37 Absatz 1 Buchstaben b und c richten sich nach
 den erzielten Umsätzen; sie betragen mindestens 150 Franken und höchstens 1500 Franken pro Jahr.
 3
@@ -436,8 +445,6 @@ Der Kantonsrat regelt die Einzelheiten und setzt die Gebühren für Bewilligunge
 Der Regierungsrat kann die Minimal- und Maximalgebühren und die Gebühr für Nachtlokale nach den §§ 37 und 38 der Teuerung anpassen, wenn
 sich der Landesindex der Konsumentenpreise gemäss BIGA um mindestens
 10 Indexpunkte seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung erhöht hat.
-2
-
 § 39
 Spezialfinanzierung
 1
@@ -473,14 +480,14 @@ Gegen alle andern Verfügungen des Departementes kann innert 10 Tagen beim Verwa
 Allgemeine Strafnorm
 1
 Widerhandlungen gegen die Vorschriften dieses Gesetzes und der Vollzugsverordnung werden mit Busse von 20-5000 Franken bestraft.
+8
+
+513.81
 § 44
 Patentanmassung
 1
 Wer ohne Patent eine Handlung vornimmt, für die ein Patent erforderlich
 ist, wird mit Busse von 50-5000 Franken bestraft.
-8
-
-513.81
 § 45
 Bewilligungsanmassung
 1
@@ -508,7 +515,7 @@ Im Wiederholungsfall kann die Busse bis auf 5000 Franken erhöht werden.
 Missachtung der Handelsvorschriften für gebrannte Wasser
 (Artikel 57 Absatz 3 Alkoholgesetz)
 1
-Widerhandlungen gegen Artikel 41 und 41 a Absätze 1 und 2 Alkoholgesetz1) werden mit Busse von 20–5000 Franken bestraft.
+Widerhandlungen gegen Artikel 41 und 41 a Absätze 1 und 2 Alkoholge setz1) werden mit Busse von 20–5000 Franken bestraft.
 
 6. Übergangs- und Schlussbestimmungen
 § 49
@@ -531,12 +538,6 @@ Die Bar- und Dancingbewilligungen werden als Bewilligungen für Nachtlokale nach
 Die Gärprodukte- und Spirituosenpatente und die Doppelpatente werden
 als Patente für den Handel mit alkoholhaltigen Getränken nach § 31 dieses
 Gesetzes weitergeführt.
-4
-Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen behalten
-ihre Gültigkeit.
-5
-Reservierte und zugesicherte Patente nach altem Recht bleiben bis zum
-Ablauf in Kraft.
 
 1)
 2)
@@ -547,14 +548,20 @@ GS 83,113 (BGS 513.81).
 9
 
 513.81
-Alle noch nicht rechtskräftig erledigten Verfahren werden nach dem neuen Recht beurteilt.
+Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen behalten
+ihre Gültigkeit.
+5
+Reservierte und zugesicherte Patente nach altem Recht bleiben bis zum
+Ablauf in Kraft.
 6
+Alle noch nicht rechtskräftig erledigten Verfahren werden nach dem neuen Recht beurteilt.
+4
 
 § 52
 Zweckvermögen
 1
 Das Zweckvermögen nach § 101 des Gesetzes über das Gastgewerbe und
-den Handel mit geistigen Getränken vom 6. Dezember 19641) fällt mit Ablauf des Jahres, in dem das neue Recht in Kraft tritt, an die Staatskasse.
+den Handel mit geistigen Getränken vom 6. Dezember 1964 1) fällt mit Ablauf des Jahres, in dem das neue Recht in Kraft tritt, an die Staatskasse.
 § 53
 Inkrafttreten
 1
@@ -568,3 +575,41 @@ Inkrafttreten am 1. Januar 1997.
 10
 
 GS 83,113 (BGS 513.81).
+
+513.81
+* Änderungstabelle - Nach Beschluss
+Beschluss
+25.01.2012
+
+Inkrafttreten
+14.09.2012
+
+Element
+§ 27bis
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2012, 10
+
+11
+
+513.81
+* Änderungstabelle - Nach Artikel
+Element
+§ 27bis
+
+12
+
+Beschluss
+25.01.2012
+
+Inkrafttreten
+14.09.2012
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2012, 10
