@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Amendement du Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 29 juin 1990"
 lang: "fr"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20090519-fr-pdf-a.pdf"
+version: "2012-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20120914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20120914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 juin 19921
 Instrument de ratification déposé par la Suisse le 16 septembre 1992
 Entré en vigueur pour la Suisse le 15 décembre 1992
 
-(Etat le 22 juillet 2009)
+(Etat le 14 septembre 2012)
 
 Art. 1
 
@@ -108,7 +108,7 @@ apparaissent pour la première fois, les mots suivants:
 
 2
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 0.814.021.1
@@ -201,7 +201,7 @@ produisant cette substance veille, pendant cette même période, à ce que son
 Nouvelle teneur selon le ch. II des ajustements du 25 nov. 1992, en vigueur pour
 la Suisse depuis le 22 sept. 1993 (RO 1994 797).
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 0.814.021.1
@@ -292,7 +292,7 @@ Parties qui ne s’y sont pas opposées, conformément à ces procédures, inter
 
 6
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 0.814.021.1
@@ -369,7 +369,7 @@ en œuvre effective de la coopération financière prévue à l’art. 10 et au 
 par écrit au Secrétariat que, ayant pris toutes les mesures en son pouvoir, elle
 n’est pas en mesure d’appliquer une ou plusieurs des mesures de réglemen8
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 0.814.021.1
@@ -465,7 +465,7 @@ multilatéral, régional et de coopération bilatérale.
 
 10
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 0.814.021.1
@@ -551,9 +551,7 @@ Réunions des Parties
 Le par. 4, al. g), de l’art. 11 du Protocole est remplacé par ce qui suit:
 g) Evaluer, en application de l’art. 6, les mesures de réglementation et la
 situation en ce qui concerne les substances de transition;
-W.
-
-Art. 17
+W. Art. 17
 
 Parties adhérant après l’entrée en vigueur
 
@@ -566,7 +564,7 @@ Art. 19
 
 Dénonciation
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 0.814.021.1
@@ -655,7 +653,7 @@ La formule ne se rapporte pas au 1,1,2-trichloroéthane.
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 Annexe C
@@ -765,7 +763,7 @@ d’acceptation, d’approbation ou d’adhésion.
 
 Protection de l’équilibre écologique
 
-Champ d'application le 22 juillet 20096
+Champ d'application le 14 septembre 20126
 Etats parties
 
 Ratification
@@ -779,6 +777,7 @@ Albanie
 Algérie
 Allemagne
 Andorre
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
@@ -805,7 +804,6 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
 
 17 juin
 12 mai
@@ -813,6 +811,7 @@ Canada
 20 octobre
 27 décembre
 26 janvier
+21 juin
 23 février
 1er mars
 4 décembre
@@ -839,7 +838,6 @@ Canada
 18 octobre
 31 janvier
 8 juin
-5 juillet
 
 6
 
@@ -853,6 +851,7 @@ Entrée en vigueur
 1992 A
 1991
 2009 A
+2011 A
 1993 A
 1993 A
 1992
@@ -879,7 +878,6 @@ Entrée en vigueur
 2001
 2007 A
 1992
-1990
 
 15 septembre
 10 août
@@ -887,6 +885,7 @@ Entrée en vigueur
 18 janvier
 10 août
 26 avril
+19 septembre
 24 mai
 30 mai
 4 mars
@@ -913,7 +912,6 @@ Entrée en vigueur
 16 janvier
 1er mai
 6 septembre
-10 août
 
 2004
 1992
@@ -921,6 +919,7 @@ Entrée en vigueur
 1993
 1992
 2009
+2011
 1993
 1993
 1993
@@ -947,14 +946,15 @@ Entrée en vigueur
 2002
 2007
 1992
-1992
 
+RO 1993 3018, 2002 2657, 2004 4005, 2005 2339, 2007 5081, 2009 2557 et
+2012 5263.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 Etats parties
@@ -964,8 +964,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Canada
 Cap-Vert
 Chili
 Chine
@@ -973,8 +972,6 @@ Hong Konga
 Macaob
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -996,6 +993,7 @@ Erythrée
 Espagne
 Estonie
 Etats-Unis
+Ethiopie
 Fidji
 Finlande
 France
@@ -1007,7 +1005,10 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée équatoriale
+Guinée-Bissau
 
+5 juillet
 31 juillet
 9 avril
 14 juin
@@ -1015,32 +1016,6 @@ Guinée
 19 octobre
 11 octobre
 6 décembre
-
-2001 A
-1992
-1991
-1997
-1999
-1994
-1993 A
-
-29 octobre
-10 août
-10 août
-1er juillet
-20 décembre
-9 janvier
-6 mars
-
-2001
-1992
-1992
-1997
-1999
-1995
-1994
-
-20 décembre
 31 octobre
 16 novembre
 30 novembre
@@ -1062,6 +1037,7 @@ Guinée
 19 mai
 12 avril
 18 décembre
+25 novembre
 9 décembre
 20 décembre
 12 février
@@ -1073,8 +1049,19 @@ Guinée
 7 décembre
 21 janvier
 25 juin
+11 juillet
+12 novembre
 
+Entrée en vigueur
+
+1990
+2001 A
+1992
 1991
+1997
+1999
+1994
+1993 A
 1994 A
 1994
 1994 A
@@ -1096,6 +1083,7 @@ Guinée
 1992
 1999
 1991
+2009
 1994 A
 1991
 1992
@@ -1107,8 +1095,17 @@ Guinée
 1993 A
 2002 A
 1992 A
+2007 A
+2002 A
 
 10 août
+29 octobre
+10 août
+10 août
+1er juillet
+20 décembre
+9 janvier
+6 mars
 29 janvier
 14 février
 28 février
@@ -1130,6 +1127,7 @@ Guinée
 17 août
 11 juillet
 10 août
+23 février
 9 mars
 10 août
 10 août
@@ -1141,8 +1139,17 @@ Guinée
 7 mars
 21 avril
 23 septembre
+9 octobre
+10 février
 
 1992
+2001
+1992
+1992
+1997
+1999
+1995
+1994
 1995
 1995
 1995
@@ -1164,6 +1171,7 @@ Guinée
 1992
 1999
 1992
+2010
 1995
 1992
 1992
@@ -1175,7 +1183,8 @@ Guinée
 1994
 2002
 1992
-
+2007
+2003
 17
 
 0.814.021.1
@@ -1189,8 +1198,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Guinée équatoriale
-Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -1214,6 +1221,7 @@ Kirghizistan
 Kiribati
 Koweït
 Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -1231,9 +1239,10 @@ Malte
 Maroc
 Maurice
 Mauritanie
+Mexique
+Micronésie
+Moldova
 
-11 juillet
-12 novembre
 23 juillet
 29 mars
 24 janvier
@@ -1257,6 +1266,7 @@ Mauritanie
 9 août
 22 juillet
 28 juin
+15 avril
 2 novembre
 31 mars
 15 janvier
@@ -1274,13 +1284,14 @@ Mauritanie
 28 décembre
 20 octobre
 22 juillet
+11 octobre
+27 novembre
+25 juin
 
 18
 
 Entrée en vigueur
 
-2007 A
-2002 A
 1999
 2000 A
 2002
@@ -1304,6 +1315,7 @@ Entrée en vigueur
 2004 A
 1994 A
 2006 A
+2010 A
 1998 A
 1993 A
 1996 A
@@ -1321,9 +1333,10 @@ Entrée en vigueur
 1995 A
 1992 A
 2005
+1991
+2001 A
+2001 A
 
-9 octobre
-10 février
 21 octobre
 27 juin
 24 avril
@@ -1347,6 +1360,7 @@ Entrée en vigueur
 7 novembre
 20 octobre
 26 septembre
+14 juillet
 31 janvier
 29 juin
 14 avril
@@ -1364,9 +1378,10 @@ Entrée en vigueur
 27 mars
 18 janvier
 20 octobre
+10 août
+25 février
+23 septembre
 
-2007
-2003
 1999
 2000
 2002
@@ -1390,6 +1405,7 @@ Entrée en vigueur
 2004
 1994
 2006
+2010
 1999
 1993
 1996
@@ -1407,10 +1423,13 @@ Entrée en vigueur
 1996
 1993
 2005
+1992
+2002
+2001
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 Etats parties
@@ -1420,12 +1439,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mexique
-11 octobre
-Micronésie
-27 novembre
-Moldova
-25 juin
 Monaco
 12 mars
 Mongolie
@@ -1503,12 +1516,17 @@ Iles Vierges britanniques
 Jersey
 4 janvier
 Territoire antarctique britannique 8 septembre
+Russie
+13 janvier
+Rwanda
+7 janvier
+Saint-Kitts-et-Nevis
+8 juillet
+Sainte-Lucie
+24 août
 
 Entrée en vigueur
 
-1991
-2001 A
-2001 A
 1993 A
 1996 A
 2006 S
@@ -1548,10 +1566,11 @@ Entrée en vigueur
 1995
 1995
 1993
+1992
+2004 A
+1998
+1999 A
 
-10 août
-25 février
-23 septembre
 10 juin
 5 juin
 3 juin
@@ -1591,10 +1610,11 @@ Entrée en vigueur
 30 octobre
 4 janvier
 8 septembre
+10 août
+6 avril
+6 octobre
+22 novembre
 
-1992
-2002
-2001
 1993
 1996
 2006
@@ -1634,7 +1654,10 @@ Entrée en vigueur
 1995
 1995
 1993
-
+1992
+2004
+1998
+1999
 19
 
 0.814.021.1
@@ -1648,10 +1671,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Russie
-Rwanda
-Saint-Kitts-et-Nevis
-Sainte-Lucie
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
@@ -1677,6 +1696,7 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
@@ -1685,14 +1705,12 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne
 Uruguay
 Vanuatu
 Venezuela
+Vietnam
 
-13 janvier
-7 janvier
-8 juillet
-24 août
 23 avril
 5 mai
 2 décembre
@@ -1718,6 +1736,7 @@ Venezuela
 16 avril
 30 mai
 25 juin
+16 septembre
 6 juillet
 26 novembre
 10 juin
@@ -1726,18 +1745,16 @@ Venezuela
 13 avril
 31 août
 6 février
+20 décembre
 16 novembre
 21 novembre
 29 juillet
+26 janvier
 
 20
 
 Entrée en vigueur
 
-1992
-2004 A
-1998
-1999 A
 2009 A
 2008 A
 1996 A
@@ -1763,6 +1780,7 @@ Entrée en vigueur
 1993 A
 2001
 1992
+2009 A
 1998
 2003
 1999
@@ -1771,14 +1789,12 @@ Entrée en vigueur
 1995
 2000
 1997
+1991
 1993 A
 1994
 1993
+1994 A
 
-10 août
-6 avril
-6 octobre
-22 novembre
 22 juillet
 3 août
 2 mars
@@ -1804,6 +1820,7 @@ Entrée en vigueur
 15 juillet
 28 août
 23 septembre
+15 décembre
 4 octobre
 24 février
 8 septembre
@@ -1812,14 +1829,12 @@ Entrée en vigueur
 12 juillet
 29 novembre
 7 mai
+10 août
 14 février
 19 février
 27 octobre
+26 avril
 
-1992
-2004
-1998
-1999
 2009
 2008
 1997
@@ -1845,6 +1860,7 @@ Entrée en vigueur
 1993
 2001
 1992
+2009
 1998
 2004
 1999
@@ -1853,13 +1869,15 @@ Entrée en vigueur
 1995
 2000
 1997
+1992
 1994
 1995
 1993
+1994
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
 Etats parties
@@ -1869,12 +1887,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Vietnam
 Yémen
 Zambie
 Zimbabwe
 
-26 janvier
 23 avril
 15 avril
 3 juin
@@ -1889,13 +1905,10 @@ c
 
 Entrée en vigueur
 
-1994 A
 2001 A
 1994
 1994
 
-26 avril
-1994
 22 juillet
 2001
 14 juillet
