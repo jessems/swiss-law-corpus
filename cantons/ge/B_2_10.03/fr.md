@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 10.03"
 title: "Règlement relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177940/fr"
+version: "2012-09-14"
+source: "https://www.lexfind.ch/tolv/177941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31657"
 format: "pdf"
 ---
@@ -105,7 +105,7 @@ prévu à l’article 16 sauf si la demande en est faite par la chancellerie d�
 5 Les avis d’urgence du Conseil d'Etat et de la chancellerie d’Etat doivent être acceptés par l'adjudicataire s'ils lui sont remis avant 14 h le jour qui précède celui de la publication. (46)
 6 Les bons à tirer des textes rédactionnels et de la Une sont remis par la chancellerie d’Etat à l’adjudicataire au plus tard à 14 h le jour qui précède celui de la publication. (46)
 Art. 18(45) Dommages-intérêts
-En cas de non-insertion d’un texte remis dans les délais, l’adjudicataire est tenu de respecter les conditions générales de l’Association des Sociétés suisses de Publicité.
+En cas de non-insertion d’un texte remis dans les délais, l’adjudicataire est tenu de respecter les conditions générales de l’Association des sociétés suisses de publicité.
 Art. 19 Edition spéciale tous ménages
 1 Une édition spéciale tous ménages est éditée à l’occasion de certaines élections organisées dans le canton de Genève, selon les instructions de la chancellerie d’Etat. Elle est
 distribuée à tous les ménages du canton de Genève.(46)
@@ -128,7 +128,7 @@ des numéros de dépôt de leurs listes, une surface maximum d’une demi-page d
 à l’occasion des élections du Grand Conseil, du Conseil d’Etat ou des Chambres fédérales. (46)
 3 Pour toutes les mesures d’application des dispositions du présent article et pour les interdictions décidées par le Conseil d’Etat, dont le droit à cet égard est réservé, l’adjudicataire
 doit se conformer strictement aux ordres qui lui sont donnés par la chancellerie d’Etat.(45)
-4 La chancellerie d'Etat tranche, sur la demande de l’adjudicataire, les cas douteux qui lui sont soumis en autorisant ou en refusant l’insertion par annotation écrite. Elle peut en outre en
+4 La chancellerie d’Etat tranche, sur la demande de l’adjudicataire, les cas douteux qui lui sont soumis en autorisant ou en refusant l’insertion par annotation écrite. Elle peut en outre en
 tout temps interdire à l’adjudicataire de procéder à une insertion impropre à la publication ou qui ne lui convient pas.(45)
 Art. 22 Responsabilité de l’adjudicataire
 1 L’adjudicataire peut toujours exiger la signature de l’auteur d’un texte qu’il juge devoir entraîner pour lui une responsabilité légale.
@@ -151,8 +151,8 @@ Feuille d’avis officielle.
 peuvent être imposés pour un motif quelconque aux intéressés.
 4 Le même droit de gratuité est réservé à la chancellerie d’Etat pour la publication de certains avis fédéraux.
 Art. 25(46) Tarifs
-1 Les modalités tarifaires, les prix des abonnements et le prix de la vente au numéro sont fixés par voie d’arrêté du Conseil d’Etat. Ces tarifs doivent être supportables par le marché,
-les annonceurs et les entités administratives concernées.
+1 Les modalités tarifaires, les prix des abonnements et le prix de la vente au numéro sont fixés dans l’annexe du présent règlement. Ces tarifs doivent être supportables par le marché,
+les annonceurs et les entités administratives concernées.(47)
 2 Des rabais peuvent être accordés sur autorisation de la chancellerie d’Etat.
 Art. 26(46) Abonnement
 L’adjudicataire gère le fichier des abonnés, lequel doit être restitué à l’issue de l’adjudication à la chancellerie d’Etat qui en est propriétaire.
@@ -169,8 +169,8 @@ h) à la Chancellerie fédérale.
 
 Chapitre VI Dispositions financières
 Art. 28(46) Règlement des comptes
-Le règlement des comptes a lieu chaque mois et le paiement est effectué dans les 30 jours qui suivent la fin du mois.
 
+Le règlement des comptes a lieu chaque mois et le paiement est effectué dans les 30 jours qui suivent la fin du mois.
 Art. 29(43) Contrôle
 L’inspection cantonale des finances a le droit de vérifier en tout temps la comptabilité et d’exiger toutes justifications.
 Art. 30 Cautionnement
@@ -200,8 +200,206 @@ Art. 33A(46) Disposition transitoire
 1 La chancellerie d’Etat dispose d’un délai au 30 juin 2012 pour mettre en œuvre l’article 11, alinéas 2 et 3.
 2 Dans l’intervalle, les éventuelles rectifications touchant la version électronique de la Feuille d'avis officielle destinées à sauvegarder d’éventuels intérêts privés prépondérants de tiers
 quant à leurs données personnelles ont lieu, sur décision de la chancellerie d’Etat, selon les modalités de l’article 11, alinéa 4.
+Modification du 21 août 2012
+
+3 Le délai mentionné à l’alinéa 1 est prolongé jusqu’au 14 septembre 2012. (47)
 Art. 34 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1963.
+
+ANNEXE(47)
+1) Abonnements
+Les abonnements, incluant la version papier et Internet, sont payables d'avance selon le tarif ci-après, frais de port compris :
+a)
+
+b)
+
+c)
+
+canton de Genève (TVA incluse à 2,5%)
+1°
+
+12 mois
+
+195 F
+
+2°
+
+6 mois
+
+170 F
+
+3°
+
+3 mois
+
+158 F
+
+4°
+
+cafés (12 mois)
+
+165 F
+
+5°
+
+AVS (12 mois)
+
+165 F
+
+hors du canton de Genève (TVA incluse à 2,5%)
+1°
+
+12 mois
+
+222 F
+
+2°
+
+6 mois
+
+195 F
+
+3°
+
+3 mois
+
+181 F
+
+à l’étranger (TVA incluse à 2,5%)
+1°
+
+12 mois (uniquement)
+
+2°
+
+Les abonnés ne doivent aucune gratification aux porteurs.
+
+373 F
+
+2) Vente au numéro
+Vente au numéro de la Feuille d’avis officielle
+(TVA incluse à 2,5%)
+
+2,70 F
+
+3) Publicité et autres avis (hors TVA)
+a)
+
+Prix au ½ module (51 x 20 mm non-cumulable)
+noir/blanc
+quadrichromie
+
+90 F
+120 F
+
+b)
+
+Prix au module de base (51 x 40 mm cumulable)
+noir/blanc
+quadrichromie
+
+160 F
+210 F
+
+c)
+
+Prix pleine page (216 x 265 mm)
+noir/blanc
+quadrichromie
+
+3 500 F
+4 500 F
+
+d)
+
+Prix ½ de page (216 x 130 mm – 106 x 265 mm)
+noir/blanc
+quadrichromie
+
+1 800 F
+2 340 F
+
+e)
+
+Prix ¼ de page (106 x 130 mm – 161 x 85 mm)
+noir/blanc
+quadrichromie
+
+950 F
+1 230 F
+
+f)
+
+Prix 4 e de couverture (216 x 256 mm)
+noir/blanc
+quadrichromie
+
+4 200 F
+5 400 F
+
+g)
+
+Oreille de Une (51 x 55 mm)
+noir/blanc
+quadrichromie
+
+400 F
+500 F
+
+h)
+
+Bandeau de Une (161 x 40 mm)
+noir/blanc
+quadrichromie
+
+550 F
+750 F
+
+i)
+
+Supplément divers : emplacement prescrit
+
++ 20%
+
+j)
+
+Les tarifs des éditions tous ménages correspondent à 2 fois le prix de base.
+
+k)
+
+Tarif Web emplacement unique Skyscraper
+120 x 600 pixels
+Page d’accueil
+
+l)
+
+par mois
+
+700 F
+
+Moteur de recherche par mois
+
+600 F
+
+Autres pages
+
+300 F
+
+par mois
+
+Des prix spéciaux (tarifs d’encartage, triage augmenté et rabais) peuvent être définis par la chancellerie d’Etat en accord avec l’adjudicataire, pour autant qu’ils soient
+suffisamment diffusés.
+
+4) Actes et avis officiels (hors TVA) : largeur colonne 51 mm
+a)
+
+Tarif officiel, le mm
+
+b)
+
+Des prix spéciaux et rabais peuvent être définis par la chancellerie d’Etat en accord avec l’adjudicataire.
+
+1,57 F
 
 RSG
 
@@ -218,6 +416,60 @@ Entrée en vigueur
 18.12.1962
 
 01.01.1963
+
+1. n.t. : 24, 26/1a, 26/3
+2. n.t. : 12
+3. n.t. : 12, 24
+4. n.t. : 26/1
+5. n.t. : 10/3-4, 11, 16/1, 24-25, 26/1a 4°
+6. n.t. : 23, 25
+7. n. : (d. : 25/b 4°-6° >> 25/b 5°-7°) 25/b 4°;
+n.t. : 25/b 3°
+8. n.t. : 25-26
+9. a. : 24/3g
+10. n.t. : 25-26; a. : 19
+11. n.t. : 17/3-4, 25-26/1
+12. n.t. : 25-26/1
+13. n.t. : 25-26/1;
+n.t. : 26/3
+14. n.t. : 25-26/1
+15. n.t. : 26/1, 26/3
+16. n.t. : 25
+17. n.t. : 25-26/1
+18. n.t. : 25-26
+19. n.t. : 25-26
+20. n. : 21/3; n.t. : 21/2
+21. n.t. : 24/3e
+22. n.t. : 25-26
+23. n.t. : 25-26
+24. n.t. : 25-26
+25. n.t. : 25-26
+26. n.t. : 25-26
+27. n.t. : 25-26
+28. n.t. : 25-26
+29. n.t. : 25-26
+30. n.t. : 25-26
+31. n.t. : 10/1, 10/3-4, 11, 21/2, 24/3 après let. h, 25/a 2°ligne, 25/b 2°, 5°, 6°
+32. n.t. : 25-26
+33. n.t. : 25-26
+34. n.t. : 25-26
+35. n.t. : dénomination du département (21/3, 22/4)
+36. n.t. : 25-26
+37 n.t. : 25/a 1°
+38. n.t. : 25-26
+39. n.t. : 25/b 5°
+40. n.t. : 25-26
+41. n.t. : 25-26
+42. n.t. : 25-26
+43. n.t. : 2/2, 10/3-4, 12, 17/2, 25/a, 25/b 1°, 25/b 6°, 27, 29;
+a. : 26/2
+44. n.t. : 25/b 1°, 25/b 6°
+45. n. : 21/4;
+n.t. : 1, 2/1, 4/2, 10, 17/4, 18, 20, 21/1, 21/3, 22/4, 24, 25, 30/1, 31/1b, 32;
+a. : 6, 7/2 phr. 2-3, 11, 26
+46. n. : 6, 10 (note), 11, 17/5, 17/6, 19/1, 26, 33A;
+n.t. : 1, 3/1, 4/3, 5/1, 7/2, 13, 17/2, 17/3, 17/4, 20, 22/4, 23, 24/2, 25, 27, 28;
+n. : 19/2; n.t. : 12, 21/2
 
 29.09.1964
 10.06.1965
@@ -320,59 +572,11 @@ Entrée en vigueur
 
 07.07.2011
 
-Modifications :
-1. n.t. : 24, 26/1a, 26/3
-2. n.t. : 12
-3. n.t. : 12, 24
-4. n.t. : 26/1
-5. n.t. : 10/3-4, 11, 16/1, 24-25, 26/1a 4°
-6. n.t. : 23, 25
-7. n. : (d. : 25/b 4°-6° >> 25/b 5°-7°) 25/b 4°;
-n.t. : 25/b 3°
-8. n.t. : 25-26
-9. a. : 24/3g
-10. n.t. : 25-26; a. : 19
-11. n.t. : 17/3-4, 25-26/1
-12. n.t. : 25-26/1
-13. n.t. : 25-26/1;
-n.t. : 26/3
-14. n.t. : 25-26/1
-15. n.t. : 26/1, 26/3
-16. n.t. : 25
-17. n.t. : 25-26/1
-18. n.t. : 25-26
-19. n.t. : 25-26
-20. n. : 21/3; n.t. : 21/2
-21. n.t. : 24/3e
-22. n.t. : 25-26
-23. n.t. : 25-26
-24. n.t. : 25-26
-25. n.t. : 25-26
-26. n.t. : 25-26
-27. n.t. : 25-26
-28. n.t. : 25-26
-29. n.t. : 25-26
-30. n.t. : 25-26
-31. n.t. : 10/1, 10/3-4, 11, 21/2, 24/3 après let. h, 25/a 2°ligne, 25/b 2°, 5°, 6°
-32. n.t. : 25-26
-33. n.t. : 25-26
-34. n.t. : 25-26
-35. n.t. : dénomination du département (21/3, 22/4)
-36. n.t. : 25-26
-37 n.t. : 25/a 1°
-38. n.t. : 25-26
-39. n.t. : 25/b 5°
-40. n.t. : 25-26
-41. n.t. : 25-26
-42. n.t. : 25-26
-43. n.t. : 2/2, 10/3-4, 12, 17/2, 25/a, 25/b 1°, 25/b 6°, 27, 29;
-a. : 26/2
-44. n.t. : 25/b 1°, 25/b 6°
-45. n. : 21/4;
-n.t. : 1, 2/1, 4/2, 10, 17/4, 18, 20, 21/1, 21/3, 22/4, 24, 25, 30/1, 31/1b, 32;
-a. : 6, 7/2 phr. 2-3, 11, 26
-46. n. : 6, 10 (note), 11, 17/5, 17/6, 19/1, 26, 33A;
-n.t. : 1, 3/1, 4/3, 5/1, 7/2, 13, 17/2, 17/3, 17/4, 20, 22/4, 23, 24/2, 25, 27, 28;
-n. : 19/2; n.t. : 12, 21/2
+47. n. : 33A/3, annexe; n.t. : 25/1
+
+21.08.2012
 
 01.01.2012
+14.09.2012
+
+Modifications :
