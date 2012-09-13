@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "513.81"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "1997-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/513.81/versions/3356/show_as_json"
+version: "2012-09-14"
+source: "https://bgs.so.ch/api/de/texts_of_law/513.81/versions/4014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken
 
 (Wirtschaftsgesetz)
 
-Vom 09.06.1996 (Stand 01.01.1997)
+Vom 09.06.1996 (Stand 14.09.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -207,6 +207,12 @@ beschliesst:
 ###### § 27 Freinachtbewilligungen
 
 <sup>1</sup> Auf Gesuch hin können im Einzelfall Ausnahmen von den Schliessungszeiten nach § 23 Absatz 1 bewilligt werden.
+
+###### § 27<sup>bis</sup>\* Durchführung von Versuchen
+
+<sup>1</sup> Der Regierungsrat ist ermächtigt, die Schliessungszeiten nach § 23 Absatz 1 (Polizeistunde) versuchsweise hinauszuschieben oder aufzuheben.
+
+<sup>2</sup> Der Regierungsrat bestimmt die sachlichen, räumlichen und zeitlichen Kriterien der Versuche.
 
 ## 1.5. Erlöschen und Entzug der Patente und Bewilligungen
 
@@ -401,12 +407,14 @@ GS 93, 967
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.06.1996 | 01.01.1997 | Erlass | Erstfassung | GS 93, 967 |
+| 25.01.2012 | 14.09.2012 | § 27<sup>bis</sup> | eingefügt | GS 2012, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.06.1996 | 01.01.1997 | Erstfassung | GS 93, 967 |
+| § 27<sup>bis</sup> | 25.01.2012 | 14.09.2012 | eingefügt | GS 2012, 10 |
 
 [^1]: SR 680.
 [^2]: Artikel 41 Absatz 1 Buchstabe i Alkoholgesetz; SR 680.
