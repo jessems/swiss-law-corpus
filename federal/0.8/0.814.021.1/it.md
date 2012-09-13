@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 29 giugno 1990"
 lang: "it"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20090519/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20090519-it-pdf-a.pdf"
+version: "2012-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20120914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20120914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Traduzione1
 
 Emendamento al Protocollo di Montreal
-sulle sostanze che riducono lo strato di ozono
+sulle sostanze che impoveriscono lo strato di ozono
 Adottato dalla Seconda riunione delle Parti a Londra il 29 giugno 1990
 Approvato dall’Assemblea federale il 3 giugno 19922
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1992
 Entrato in vigore per la Svizzera il 15 dicembre 1992
 
-(Stato 22 luglio 2009)
+(Stato 14 settembre 2012)
 
 Art. 1
 
@@ -115,7 +115,7 @@ Allegato A o Allegato B
 
 2
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 0.814.021.1
@@ -203,7 +203,7 @@ corrispondere ai loro fabbisogni in utilizzazioni essenziali.
 Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la
 Svizzera il 22 set. 1993 (RU 1994 797).
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 L. Articolo 2D
@@ -323,7 +323,7 @@ protocollo.
 
 6
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 0.814.021.1
@@ -424,7 +424,7 @@ la propria osservanza delle misure di controllo.
 
 8
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 0.814.021.1
@@ -523,7 +523,7 @@ riciclaggio o la distruzione delle sostanze controllate e di quelle di transizio
 
 10
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 T.
@@ -627,7 +627,7 @@ a) i migliori prodotti di sostituzione disponibili, non nocivi per l’ambiente,
 e le relative tecnologie, siano inviati con sollecitudine alle Parti contraenti indicate all’articolo 5 paragrafo 1; e
 12
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 b)
@@ -733,7 +733,7 @@ La formula non si riferisce al tricloroetano 1, 1, 2.
 
 0.814.021.1
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 Allegato C
@@ -845,7 +845,7 @@ accettazione o approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione il 22 luglio 20097
+Campo di applicazione il 14 settembre 20127
 Stati partecipanti
 
 Ratifica
@@ -857,6 +857,7 @@ Afghanistan
 Albania
 Algeria
 Andorra
+Angola
 Antigua e Barbuda
 Arabia Saudita
 Argentina
@@ -887,13 +888,12 @@ Canada
 Capo Verde
 Ceca, Repubblica
 Centrafricana, Repubblica
-Ciad
-Cile
 
 17 giugno
 25 maggio
 20 ottobre
 26 gennaio
+21 giugno
 23 febbraio
 1° marzo
 4 dicembre
@@ -924,8 +924,6 @@ Cile
 31 luglio
 18 dicembre
 29 maggio
-30 maggio
-9 aprile
 
 7
 
@@ -937,6 +935,7 @@ Entrata in vigore
 2006 A
 1992 A
 2009 A
+2011 A
 1993 A
 1993 A
 1992
@@ -967,13 +966,12 @@ Entrata in vigore
 2001 A
 1996 A
 2008
-2001
-1992
 
 15 settembre
 23 agosto
 18 gennaio
 26 aprile
+19 settembre
 24 maggio
 30 maggio
 4 marzo
@@ -1004,13 +1002,12 @@ Entrata in vigore
 29 ottobre
 18 marzo
 27 agosto
-28 maggio
-10 agosto
 
 2004
 2006
 1993
 2009
+2011
 1993
 1993
 1993
@@ -1041,15 +1038,14 @@ Entrata in vigore
 2001
 1997
 2008
-2001
-2001
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 1993 3018, 2002 2657, 2004 4005, 2005 2339, 2007 5081, 2009 2557 e 2012 5263.
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 0.814.021.1
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 Stati partecipanti
@@ -1059,13 +1055,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ciad
+Cile
 Cina
 Hong Konga
 Macaob *
 Cipro
 Colombia
 Comore
-Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -1084,6 +1081,7 @@ El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
+Etiopia
 Figi
 Filippine
 Finlandia
@@ -1097,15 +1095,15 @@ Giamaica
 Giappone*
 Gibuti
 Giordania
-Grecia
 
+30 maggio
+9 aprile
 6 giugno
 6 giugno
 19 ottobre
 11 ottobre
 6 dicembre
 31 ottobre
-20 dicembre
 16 novembre
 30 novembre
 17 giugno
@@ -1124,6 +1122,7 @@ Grecia
 16 febbraio
 5 luglio
 12 aprile
+25 novembre
 9 dicembre
 9 agosto
 20 dicembre
@@ -1137,17 +1136,17 @@ Grecia
 4 settembre
 30 luglio
 12 novembre
-11 maggio
 
 Entrata in vigore
 
+2001
+1992
 1997
 1997
 1999
 1994
 1993 A
 1994 A
-1991
 1994
 1994 A
 1999 A
@@ -1166,6 +1165,7 @@ Entrata in vigore
 2005 A
 2005 A
 1999
+2009
 1994 A
 1993
 1991
@@ -1179,15 +1179,15 @@ Entrata in vigore
 1991
 1999 A
 1993
-1993
 
+28 maggio
+10 agosto
 1° luglio
 1° luglio
 20 dicembre
 9 gennaio
 6 marzo
 29 gennaio
-10 agosto
 14 febbraio
 28 febbraio
 15 settembre
@@ -1206,6 +1206,7 @@ Entrata in vigore
 17 maggio
 3 ottobre
 11 luglio
+23 febbraio
 9 marzo
 7 novembre
 10 agosto
@@ -1219,15 +1220,15 @@ Entrata in vigore
 10 agosto
 28 ottobre
 10 febbraio
-9 agosto
 
+2001
+2001
 1997
 1997
 1999
 1995
 1994
 1995
-1992
 1995
 1995
 1999
@@ -1246,6 +1247,7 @@ Entrata in vigore
 2005
 2005
 1999
+2010
 1995
 1993
 1992
@@ -1259,7 +1261,6 @@ Entrata in vigore
 1992
 1999
 1994
-1993
 
 17
 
@@ -1274,6 +1275,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Grecia
 Grenada
 Guatemala
 Guinea
@@ -1298,6 +1300,7 @@ Kirghizistan
 Kiribati
 Kuwait
 Laos
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -1313,8 +1316,8 @@ Maldive
 Mali
 Malta
 Marocco
-Mauritania
 
+11 maggio
 7 dicembre
 21 gennaio
 25 giugno
@@ -1339,6 +1342,7 @@ Mauritania
 9 agosto
 22 luglio
 28 giugno
+15 aprile
 2 novembre
 31 marzo
 15 gennaio
@@ -1354,12 +1358,12 @@ Mauritania
 28 ottobre
 4 febbraio
 28 dicembre
-22 luglio
 
 18
 
 Entrata in vigore
 
+1993
 1993 A
 2002 A
 1992 A
@@ -1384,6 +1388,7 @@ Entrata in vigore
 2004 A
 1994 A
 2006 A
+2010 A
 1998 A
 1993 A
 1996 A
@@ -1399,10 +1404,10 @@ Entrata in vigore
 1994 A
 1994
 1995 A
-2005
 
+9 agosto
 7 marzo
-21 aprile
+22 aprile
 23 settembre
 9 ottobre
 10 febbraio
@@ -1425,6 +1430,7 @@ Entrata in vigore
 7 novembre
 20 ottobre
 26 settembre
+14 luglio
 31 gennaio
 29 giugno
 14 aprile
@@ -1440,8 +1446,8 @@ Entrata in vigore
 26 gennaio
 5 maggio
 27 marzo
-20 ottobre
 
+1993
 1994
 2002
 1992
@@ -1466,6 +1472,7 @@ Entrata in vigore
 2004
 1994
 2006
+2010
 1999
 1993
 1996
@@ -1481,11 +1488,10 @@ Entrata in vigore
 1995
 1994
 1996
-2005
 
 0.814.021.1
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 Stati partecipanti
@@ -1495,6 +1501,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mauritania
 Maurizio
 Messico
 Micronesia
@@ -1535,6 +1542,7 @@ Romania
 Ruanda
 Russia
 
+22 luglio
 20 ottobre
 11 ottobre
 27 novembre
@@ -1577,6 +1585,7 @@ Russia
 
 Entrata in vigore
 
+2005
 1992 A
 1991
 2001 A
@@ -1617,6 +1626,7 @@ Entrata in vigore
 2004 A
 1992
 
+20 ottobre
 18 gennaio
 10 agosto
 25 febbraio
@@ -1657,6 +1667,7 @@ Entrata in vigore
 6 aprile
 10 agosto
 
+2005
 1993
 1992
 2002
@@ -1739,6 +1750,7 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor-Leste
 Togo
 Tonga
 Trinidad e Tobago
@@ -1749,8 +1761,7 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
-Uruguay
-Uzbekistan
+Unione europea
 
 8 luglio
 24 agosto
@@ -1781,6 +1792,7 @@ Uzbekistan
 7 gennaio
 16 aprile
 25 giugno
+16 settembre
 6 luglio
 26 novembre
 10 giugno
@@ -1791,8 +1803,7 @@ Uzbekistan
 6 febbraio
 20 gennaio
 9 novembre
-16 novembre
-10 giugno
+20 dicembre
 
 20
 
@@ -1827,6 +1838,7 @@ Entrata in vigore
 1998 A
 1993 A
 1992
+2009 A
 1998
 2003
 1999
@@ -1837,8 +1849,7 @@ Entrata in vigore
 1997
 1994
 1993
-1993 A
-1998 A
+1991
 
 6 ottobre
 22 novembre
@@ -1869,6 +1880,7 @@ Entrata in vigore
 7 aprile
 15 luglio
 23 settembre
+15 dicembre
 4 ottobre
 24 febbraio
 8 settembre
@@ -1879,8 +1891,7 @@ Entrata in vigore
 7 maggio
 20 aprile
 7 febbraio
-14 febbraio
-8 settembre
+10 agosto
 
 1998
 1999
@@ -1911,6 +1922,7 @@ Entrata in vigore
 1998
 1993
 1992
+2009
 1998
 2004
 1999
@@ -1921,12 +1933,11 @@ Entrata in vigore
 1997
 1994
 1994
-1994
-1998
+1992
 
 0.814.021.1
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
 Stati partecipanti
@@ -1936,6 +1947,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uruguay
+Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
@@ -1943,6 +1956,8 @@ Yemen
 Zambia
 Zimbabwe
 
+16 novembre
+10 giugno
 21 novembre
 29 luglio
 26 gennaio
@@ -1960,6 +1975,8 @@ c
 
 Entrata in vigore
 
+1993 A
+1998 A
 1994
 1993
 1994 A
@@ -1967,6 +1984,8 @@ Entrata in vigore
 1994
 1994
 
+14 febbraio
+8 settembre
 19 febbraio
 27 ottobre
 26 aprile
@@ -1974,6 +1993,8 @@ Entrata in vigore
 14 luglio
 1° settembre
 
+1994
+1998
 1995
 1993
 1994
