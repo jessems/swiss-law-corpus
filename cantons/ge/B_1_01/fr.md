@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2012-06-16"
-source: "https://www.lexfind.ch/tolv/174675/fr"
+version: "2012-09-15"
+source: "https://www.lexfind.ch/tolv/174679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -637,8 +637,8 @@ h) questions écrites.
 11. Remarques sur la liste des objets en suspens devant le Grand Conseil
 12. Nomination des scrutateurs
 13. Elections et nominations de commissions
-14. Interpellations urgentes
-15. Réponses du Conseil d’Etat aux interpellations urgentes
+14. (102)
+15. (102)
 16. Projets de lois portant sur des aliénations de biens immobiliers par la Fondation de valorisation des actifs de la Banque cantonale de Genève et rapports de commission
 sur ces projets de lois.(47)
 b) objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département : (19)
@@ -678,8 +678,8 @@ Art. 97(47) Maîtrise du Grand Conseil
 3 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes
 formées par un député au nom du bureau ou d'une commission unanime.(99)
 4 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non
-controversés.(99)
 
+controversés.(99)
 5 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant
 automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une
 année. (99)
@@ -756,8 +756,8 @@ Art. 109 (19) Bulletins
 2 Chaque député présent reçoit un bulletin indiquant la nature et le nombre des offices à repourvoir.
 3 Ces bulletins portent la griffe du président ou d’un des vice-présidents.
 4 A la séance initiale de la législature, les bulletins portent la griffe du doyen d’âge.
-5 Toutefois, lors des séances où il est procédé à l’élection du bureau, les bulletins de vote peuvent porter la griffe du président sortant.
 
+5 Toutefois, lors des séances où il est procédé à l’élection du bureau, les bulletins de vote peuvent porter la griffe du président sortant.
 Art. 110 Distribution et dépouillement
 Dès que les députés ont rejoint leurs places respectives, les huissiers distribuent les bulletins. Les scrutateurs procèdent ensuite au dépouillement, sous la présidence d'un des
 membres du bureau, qui dispose àcet effet du secrétariat général du Grand Conseil. (76)
@@ -1008,7 +1008,7 @@ Le bureau achemine la résolution adoptée par le Grand Conseil à son destinata
 Art. 156 Initiative en matière fédérale
 Compétence
 
-1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la constitution fédérale du 18 avril 1999. (39)
+1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la constitution fédérale, du 18 avril 1999. (39)
 Mode
 
 2 Lorsque le Grand Conseil veut faire usage de ce droit, il adopte une résolution.
@@ -1036,32 +1036,30 @@ b) à une séance ultérieure, oralement ou exceptionnellement par écrit, mais 
 Art. 162 (19) Prise à partie
 Le président peut donner la parole à un député qui estime avoir été pris à partie.
 
-Chapitre XA(19) Interpellation urgente
-Art. 162A(55) Définition
-L’interpellation urgente est une question posée par écrit au Conseil d’Etat sur un événement ou un objet d’actualité.
-Art. 162B(55) Forme
-1 L’interpellation est rédigée d’une manière concise et elle est signée par son auteur. Elle doit porter un titre et doit être remise au sautier le premier jour de la session, avant 19 h pour
-qu’elle soit enregistrée, numérotée et transmise au Conseil d’Etat.
-2 Lors de la première séance du deuxième jour de session, les interpellations urgentes sont distribuées aux députés. Elles ne sont pas lues.
+Chapitre XA(102)
+[Art. 162A, 162B] (102)
 Art. 162C(55)
-Art. 162D(55) Réponse
-Le Conseil d’Etat, respectivement le conseiller d’Etat interpellé, répond par écrit, au plus tard lors de la session suivante.
-Art. 162E(55) Clôture
-Sitôt après la réponse du Conseil d’Etat, le président déclare l’interpellation urgente close.
+[Art. 162D, 162E] (102)
 
 Chapitre XI Question écrite
-Art. 163 Définition
-La question est une demande de renseignement posée par écrit au Conseil d’Etat sur un objet déterminé d’intérêt général.
-Art. 164 Forme de la question
-La question, rédigée sur la formule ad hoc d’une manière concise, doit être signée par son auteur. Elle doit porter un titre et peut être succinctement motivée.
-Art. 165 Procédure
-1 La question peut être remise en tout temps au sautier. Le président donne connaissance du titre de celle-ci au Grand Conseil.
-2 Elle est enregistrée et numérotée et le texte est ensuite transmis au Conseil d’Etat ainsi qu’aux chefs de groupes.
-3 Le Conseil d’Etat doit répondre dans les 2 mois qui suivent le dépôt de la question.
-4 Le texte de la question et de la réponse est envoyé en priorité à chaque député, puis inséré au Mémorial.
-5 Le président donne connaissance au Grand Conseil du nom de l’auteur et du numéro des questions auxquelles le Conseil d’Etat a répondu.
-Art. 166 Retrait
-L’auteur d’une question peut en tout temps la retirer.
+Art. 163 (102) Définition
+1 La question écrite est une demande de renseignements adressée au Conseil d’Etat. Elle est soit ordinaire, soit urgente.
+2 La question écrite ordinaire porte sur un objet déterminé d’intérêt général.
+3 La question écrite urgente porte sur un événement ou un objet d’actualité.
+Art. 164 (102) Forme
+1 La question écrite porte un titre et est signée; elle peut être succinctement motivée et ne comporte pas d’annexe.
+2 Si elle contient plusieurs questions ou sous-questions, celles-ci doivent avoir un lien de connexité entre elles.
+3 L’article 102, alinéa 2, s’applique par analogie.
+Art. 165 (102) Dépôt
+1 La question écrite doit être déposée le premier jour de la session, avant 19 h, pour être enregistrée, numérotée et transmise au Conseil d’Etat.
+2 Lors de la première séance du deuxième jour de la session, les questions écrites sont distribuées aux députés et annoncées par le président. Elles ne sont pas lues.
+3 L’auteur d’une question écrite peut en tout temps la retirer.
+Art. 166 (102) Réponse
+1 Le Conseil d’Etat répond par écrit à la question écrite urgente au plus tard lors de la session suivante et à la question écrite ordinaire au plus tard lors de la deuxième session qui suit
+son dépôt.
+2 Les questions écrites accompagnées de la réponse sont remises aux députés lors de la première séance du deuxième jour de la session qui suit le dépôt de la réponse. Elles ne sont
+pas lues.
+3 Les questions écrites sont ensuite insérées avec la réponse du Conseil d’Etat au Mémorial.
 
 Chapitre XII Pétition
 Art. 167 Définition
@@ -1079,9 +1077,9 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 Art. 171 Procédure
 1 Le président du Grand Conseil annonce les pétitions au cours de la séance qui suit leur réception.
 2 Il n’en est donné lecture que sur demande de 20 députés. (47)
-
 3 Elles sont renvoyées à la commission des pétitions sans discussion. Toutefois, cette dernière peut décider de les renvoyer à une autre commission saisie de l’objet auquel elles se
 rapportent. A l'unanimité, la commission peut décider souverainement de ne pas auditionner les pétitionnaires.(60)
+
 4 Le texte de la pétition est en principe joint au rapport. (60)
 Art. 172 Rapport de la commission
 1 Après avoir délibéré sur le rapport de la commission, le Grand Conseil statue sur l’une des propositions formulées par la commission :
@@ -1089,7 +1087,7 @@ a) renvoi à une autre commission du Grand Conseil;
 b) renvoi pour examen au Conseil d’Etat ou à une autre autorité compétente;
 c) dépôt pour information sur le bureau;
 d) classement.(60)
-2 La proposition de classement qui n’est pas assortie d’un rapport de minorité ne donne pas lieu à un débat à moins que dix députés ne proposent l’un des trois autres modes de
+2 La proposition de classement qui n’est pas assortie d’un rapport de minorité ne donne pas lieu à un débat à moins que 10 députés ne proposent l’un des trois autres modes de
 traitement de la pétition.(60)
 Rapport du Conseil d’Etat
 
@@ -1160,8 +1158,8 @@ b) par toutes autres pièces dignes d’être conservées.
 2 Après 10 ans, ces registres sont déposés aux Archives d’Etat. (19)
 
 Titre IV Commissions
-
 Chapitre I Règles générales
+
 Art. 179 Nomination
 1 Le Grand Conseil peut nommer parmi ses membres des commissions chargées d’examiner des objets.
 2 Le bureau forme les commissions avec les députés désignés par les groupes. (47)
@@ -1226,7 +1224,7 @@ b) le président.
 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la
 commission.
 4 La commission détermine l’ordre des rapports de minorité.
-5 Les votes d’abstention ne peuvent donner lieu à un rapport
+5 Les votes d’abstention ne peuvent donner lieu à un rapport .
 Art. 189 (46) Procès-verbaux
 1 Les séances des commissions font l'objet de procès-verbaux tenus par des personnes mises à disposition par le secrétariat général du Grand Conseil. (76)
 2 Le procès-verbal de chaque séance est communiqué à l’état de projet présenté comme tel, pour vérification, en principe avant la séance suivante :
@@ -1241,9 +1239,9 @@ approbation.
 5 Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d, ainsi que, sauf décision contraire de la commission, aux autres députés et autres
 conseillers d'Etat et aux assistants politiques qui en font la demande.(48)
 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut
-
 être assortie de charges et conditions. Elle n'est pas sujette à recours. (48)
 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat.
+
 Art. 189A(56) Secrétaires de commissions
 1 Chaque commission parlementaire bénéficie des services d'un secrétaire de commission ayant qualité de collaborateur scientifique, qui fait partie du secrétariat général du Grand
 Conseil.(76)
@@ -1272,7 +1270,7 @@ a) un projet de loi en une proposition de motion ou de résolution;
 b) une proposition de motion en un projet de loi ou une proposition de résolution;
 c) une proposition de résolution en un projet de loi ou une proposition de motion.
 3 Au cours de ses travaux, la commission suit régulièrement l’évolution des affaires relatives à son domaine d’activité et, lorsqu’elle l’estime utile, peut faire rapport au Grand Conseil
-sur ses constations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28)
+sur ses constatations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28)
 4 Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en
 complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
 Art. 191 Sous-commissions
@@ -1308,10 +1306,11 @@ Section 1(6) Commission d’aménagement du canton
 Art. 198 (21) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’aménagement du canton composée de 15 membres. (28)
 2 Cette commission examine :
-a) les projets de loi portant sur la modification des limites de zones au sens des articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire;
-b) les motions demandant une modification des limites de zones en vertu de l’article 15 A de la loi d’application de la loi fédérale sur l’aménagement du territoire;
-c) les oppositions formées par les communes au sens des articles 6 de la loi sur les zones de développement, 5 de la loi sur l’extension des voies de communication et
-l’aménagement des quartiers ou localités et 40 de la loi sur la protection des monuments, de la nature et des sites;
+a) les projets de loi portant sur la modification des limites de zones au sens des articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire, du
+4 juin 1987;
+b) les motions demandant une modification des limites de zones en vertu de l’article 15A de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
+c) les oppositions formées par les communes au sens des articles 6 de la loi générale sur les zones de développement, du 29 juin 1957, 5 de la loi sur l’extension des voies de
+communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 40 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 d) les objets que le Grand Conseil décide de lui envoyer, touchant notamment l’urbanisme et l’aménagement du territoire. (28)
 
 Section 2 Commission de l’économie
@@ -1321,8 +1320,8 @@ Art. 199 Composition et attributions
 commerce, du travail et de l’emploi.
 
 Section 3 Commission de l’enseignement, de l’éducation, de la culture et du sport (94)
-
 Art. 200 (94) Composition et attributions
+
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement, de l’éducation, de la culture et du sport composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la formation des jeunes, leur instruction et leur éducation, ainsi que les
 questions relatives à la culture et au sport.
@@ -1486,8 +1485,8 @@ Art. 216 Composition et attributions
 2 Cette commission examine la validité de toute initiative populaire dont le Conseil d’Etat a constaté l’aboutissement. Elle peut être chargée de vérifier la constitutionnalité d’un projet,
 de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses
 commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.(17)
-
 3 Tout objet peut lui être renvoyé par le Grand Conseil.
+
 4 L’auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative.
 5 Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission
 législative siège à huis clos pour examiner les demandes de levée d’immunité.(46)
@@ -1565,8 +1564,8 @@ Art. 226 Organisation
 La commission se réunit dans un délai de 30 jours à compter de la date de sa constitution ou de son renouvellement et désigne un président, un vice-président et un rapporteur.
 Art. 227 (34) Compétences
 1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton.
-
 2 Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives
+
 de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois. (80)
 3 La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise.
 4 La commission entend les personnes privées de liberté qui en font la demande. Elle peut proposer à d’autres détenus d’être entendus. L’audition a lieu en présence de deux
@@ -1949,6 +1948,8 @@ n.t. : 107/2b, 107/3, 107A/1
 100. n.t. : rectification selon 7C/1, B 2 05 (200B/2b)
 101. n. : section 2A du chap. VII du titre III, 139;
 n.t. : section 2 du chap. VII du titre III, 137, 138
+102. n.t. : 163, 164, 165, 166;
+a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
 
 14.06.2007 28.08.2007
 
@@ -1986,3 +1987,4 @@ n.t. : section 2 du chap. VII du titre III, 137, 138
 23.06.2011 30.08.2011
 21.02.2012 21.02.2012
 20.04.2012 16.06.2012
+29.06.2012 15.09.2012
