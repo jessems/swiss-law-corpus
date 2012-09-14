@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173336/fr"
+version: "2012-09-15"
+source: "https://www.lexfind.ch/tolv/173337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -196,6 +196,19 @@ a) à la présente loi;
 b) aux règlements édictés en vertu de la présente loi;
 c) aux ordres ou autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
 2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 F.
+Art. 32A(10) Infractions commises par une entreprise
+1 Lorsqu’une infraction à la présente loi a été commise au sein d’une entreprise dans l’exercice de ses activités conformes à ses buts, les sanctions prévues à l’article 32 sont
+applicables aux personnes qui ont agi ou auraient dû agir en son nom.
+2 Une infraction à la présente loi qui a été commise au sein d’une entreprise dans l’exercice de ses activités conformes à ses buts est imputée à cette entreprise, si, en raison du
+manque d’organisation de celle-ci, cette infraction ne peut être imputée à aucune personne physique déterminée. Dans ce cas, l’entreprise est punie d’une amende de 60 000 F au plus.
+3 Indépendamment de la punissabilité des personnes physiques, l’entreprise en infraction est punissable s’il doit lui être reproché de ne pas avoir pris toutes les mesures d’organisation
+raisonnables et nécessaires pour empêcher une telle infraction. Dans ce cas, l’entreprise est punie d’une amende de 60 000 F au plus.
+4 L’autorité fixe l’amende en particulier d’après la gravité de l’infraction, du manque d’organisation et du dommage causé, et d’après la capacité économique de l’entreprise.
+5 Sont des entreprises au sens du présent article :
+a) les personnes morales de droit privé, y compris les sociétés d’économie mixte dont l’Etat est l’actionnaire majoritaire ou minoritaire;
+b) les personnes morales de droit public, à l’exception des corporations territoriales;
+c) les sociétés;
+d) les entreprises en raison individuelle.
 Art. 33 Procès-verbaux
 1 Les amendes sont infligées par la commune sans préjudice de plus fortes peines en cas de crimes ou de délits et de tous dommages-intérêts.
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
@@ -269,6 +282,7 @@ Entrée en vigueur
 26.09.2010
 01.01.2011
 03.09.2012
+29.06.2012
 
 12.10.2007
 01.01.2009
@@ -277,6 +291,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 03.09.2012
+15.09.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
@@ -289,3 +304,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 7. a. : 39
 8. n.t. : rectification selon 7C/1, B 2 05 (38)
 9. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
+10. n. : 32A
