@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordinanza del 3 luglio 2001 sul personale federale (OPers)"
 short: "OPers"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20110101-it-pdf-a.pdf"
+version: "2012-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20120915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20120915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale federale
 172.220.111.3
 
 (OPers)
-del 3 luglio 2001 (Stato 1° gennaio 2011)
+del 3 luglio 2001 (Stato 15 settembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -72,7 +72,7 @@ RS 172.010.1
 3
 RS 173.71
 4
-Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5793).
 5
 RS 220
@@ -160,7 +160,7 @@ secondo il capoverso 1 in quanto altri atti legislativi non dispongano diversame
 
 2
 
-Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5793).
 [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288
 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 art. 2,
@@ -168,10 +168,10 @@ all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 ar
 13 dic. 2002 (RS 412.10).
 RS 822.31
 Nuovo testo giusta l’art. 42 n. 1 dell’O del 2 dic. 2005 sul personale impiegato per la
-promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario
-(RU 2005 5607).
+promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario, in
+vigore dal 1° gen. 2006 (RU 2005 5607).
 RS 172.220.111.9
-Abrogata n. I dell'O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5793).
+Abrogata n. I dell’O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5793).
 Abrogata dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
 (RU 2005 4595).
 
@@ -240,7 +240,7 @@ lavoro presso un’unità amministrativa secondo l’articolo 1.13
 
 13
 
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 
 3
@@ -320,7 +320,7 @@ misure mirate per promuovere una rappresentanza adeguata delle comunità linguis
 
 4
 
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 
 Ordinanza sul personale federale
@@ -382,7 +382,7 @@ misure di medicina del lavoro.
 
 15
 
-Nuovo testo giusta il n. II 4 dell'all. all' O sulle lingue del 4 giu. 2010, in vigore dal
+Nuovo testo giusta il n. II 4 dell’all. all’ O sulle lingue del 4 giu. 2010, in vigore dal
 1° lug. 2010 (RU 2010 2653).
 
 5
@@ -613,7 +613,7 @@ d.
 effettuano il controlling del personale nel proprio settore coordinandolo con
 il controlling strategico dell’UFPER.
 
-Nuovo testo giusta il n. II 4 dell'all. all' O sulle lingue del 4 giu. 2010, in vigore dal
+Nuovo testo giusta il n. II 4 dell’all. all’ O sulle lingue del 4 giu. 2010, in vigore dal
 1° lug. 2010 (RU 2010 2653).
 
 Ordinanza sul personale federale
@@ -686,7 +686,8 @@ informatico di gestione del personale dell’Amministrazione federale.
 19
 20
 
-Abrogata dal n. I dell’O del 24 gen. 2007 (RU 2007 271 869).
+Abrogata dal n. I dell’O del 24 gen. 2007, con effetto dal 1° gen. 2007 (RU 2007 271
+869).
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008, in vigore dal 1° feb. 2009
 (RU 2008 5643).
 
@@ -778,7 +779,7 @@ accesso nella messa a concorso dei posti (art. 22).
 
 10
 
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 Abrogata dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
 (RU 2005 4595).
@@ -997,7 +998,7 @@ nale. Essa inizia il 1° gennaio e termina il 31 dicembre.
 24
 
 RS 220
-Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5793).
 
 13
@@ -1076,7 +1077,7 @@ interessi pubblici preponderanti.
 
 Nuovo testo giusta il n. I dell’O del 15 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2007 2871, 2008 577).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 Nuovo testo giusta il n. II 3 dell’O del 21 mag. 2008 concernente modifiche del
 diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore
@@ -1150,7 +1151,7 @@ b.
 al più presto al compimento del 60° anno d’età e dura al massimo 12 mesi
 per gli alti ufficiali superiori con il grado di brigadiere, ad eccezione dell’uditore in capo dell’esercito.
 
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 
 15
@@ -1215,11 +1216,11 @@ dell’età del pensionamento, direttamente in contanti all’impiegato.
 Introdotto dal n. II 3 dell’O del 21 mag. 2008 concernente modifiche del diritto federale
 in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008
 (RU 2008 2181).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
-Nuovo testo giusta il n. I dell'O dell'11 giu. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2649).
 RS 831.40
 
@@ -1298,7 +1299,7 @@ Importi massimi in franchi
 34
 35
 
-Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5793).
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
@@ -1595,7 +1596,7 @@ spondono al livello di valutazione 1.
 45
 46
 
-Introdotta dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
+Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 Abrogato dal n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
@@ -1745,7 +1746,7 @@ della funzione legato specificamente all’impiegato interessato. Alle stesse co
 54
 
 RS 836.21
-Introdotto dal n. I dell'O del 6 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1137).
+Introdotto dal n. I dell’O del 6 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1137).
 Introdotto dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore dal
 1° gen. 2009 (RU 2008 145).
 
@@ -1799,13 +1800,14 @@ il 10 per cento a quello della classe precedente.
 
 24
 
-Nuovo testo giusta il n. I dell’O del 24 gen. 2007 (RU 2007 271 869).
-Abrogato dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2007, in vigore dal 1° gen. 2007 (RU 2007
+271 869).
+Abrogato dal n. I dell’O del 22 dic. 2004, con effetto dal 1° gen. 2005 (RU 2005 3).
 Introdotto dal n. I 1 dell’O del 5 nov. 2008 2008 concernente l’ottimizzazione del sistema
 salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 Introdotto dal n. I 1 dell’O del 5 nov. 2008 2008 concernente l’ottimizzazione del sistema
 salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Introdotto dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 3).
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
@@ -1869,8 +1871,10 @@ porti di lavoro di durata determinata.
 62
 63
 
-Nuovo testo giusta il n. I dell’O del 24 gen. 2007 (RU 2007 271 869).
-Abrogati dal n. I dell’O del 24 gen. 2007 (RU 2007 271 869).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2007, in vigore dal 1° gen. 2007
+(RU 2007 271 869).
+Abrogati dal n. I dell’O del 24 gen. 2007, con effetto dal 1° gen. 2007 (RU 2007 271
+869).
 
 25
 
@@ -1932,7 +1936,7 @@ di protezione civile svizzero e per tutta la durata del servizio civile, è vers
 
 26
 
-Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
 RS 832.10
 RS 832.20
 
@@ -1993,14 +1997,17 @@ interruzione del lavoro.
 3 Sono fatti salvi i disciplinamenti cantonali.69
 
 67
+
 68
 69
 
 Nuovo testo giusta il n. I 2 dell’O del 10 giu. 2005 concernente l’introduzione
-dell’indennità di maternità nella legislazione sul personale federale (RU 2005 2479).
+dell’indennità di maternità nella legislazione sul personale federale, in vigore dal 1° lug.
+2005 (RU 2005 2479).
 RS 834.1
 Introdotto dal n. I 2 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di
-maternità nella legislazione sul personale federale (RU 2005 2479).
+maternità nella legislazione sul personale federale, in vigore dal 1° lug. 2005 (RU 2005
+2479).
 
 27
 
@@ -2268,7 +2275,7 @@ d’accordo con il datore di lavoro, lavorano a tempo pieno o parziale al propri
 74
 
 Introdotto dal n. I dell’O del 15 giu. 2007 (RU 2007 2871). Nuovo testo giusta il n. I
-dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 
 31
 
@@ -2439,7 +2446,7 @@ Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6411).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6411).
-Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5793).
 
 33
@@ -2480,7 +2487,7 @@ svolgono una attività lucrativa, oppure se il suo partner segue una formazione;
 
 b.
 
-tra l’impiegato e il bambino custodito sussiste una rapporto di filiazione ai
+tra l’impiegato e il bambino custodito sussiste un rapporto di filiazione ai
 sensi dell’articolo 252 del Codice civile80 e l’impiegato detiene la custodia
 del bambino, oppure se il bambino custodito è un affiliato o un figliastro
 dell’impiegato;
@@ -2511,8 +2518,8 @@ custodito.
 
 34
 
-Introdotto dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
-Introdotto dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 RS 210
 
 Ordinanza sul personale federale
@@ -2682,14 +2689,14 @@ l’indennità corrisponde a uno stipendio annuo.
 
 36
 
-Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 FF 2009 2287. La versione aggiornata è disponibile sul sito Internet dell’UFPER
-(http://www.epa.admin.ch) e su quello di PUBLICA (http://www.publica.ch).
+(www.epa.admin.ch) e su quello di PUBLICA (www.publica.ch).
 Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3). Nuovo testo giusta il n. I
 dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
-Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 3).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 
@@ -2743,7 +2750,7 @@ componenti dello stipendio di cui all’allegato 2 lettere a–e nonché l.91
 91
 
 FF 2009 2287. La versione aggiornata è disponibile sul sito Internet dell’UFPER
-(http://www.epa.admin.ch) e su quello di PUBLICA (http://www.publica.ch).
+(www.epa.admin.ch) e su quello di PUBLICA (www.publica.ch).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 Nuovo testo giusta il n. II 3 dell’O del 21 mag. 2008 concernente modifiche del
@@ -2881,10 +2888,10 @@ rivoluzione o tumulti o ad altri motivi connessi al soggiorno all’estero.
 93
 94
 
-Nuovo testo giusta il n. I dell'O del 6 mar. 2009, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° gen. 2009
 (RU 2009 1137).
 Introdotto dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari (RU 2008 145).
-Abrogato dal n. I dell'O del 6 mar. 2009, con effetto dal 1° gen. 2009 (RU 2009 1137).
+Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° gen. 2009 (RU 2009 1137).
 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
 
@@ -2951,7 +2958,8 @@ rabile è determinato in funzione del piano sociale.
 40
 
 RS 192.12
-Introdotto dal n. 4 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RU 2007 6657).
+Introdotto dal n. 4 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
 Introdotto dal n. I dell’O del 15 giu. 2007, in vigore dal 1° lug. 2008 (RU 2007 2871,
 2008 577).
 Nuovo testo giusta il n. II 3 dell’O del 21 mag. 2008 concernente modifiche del
@@ -3013,7 +3021,7 @@ riduzione dello stipendio.
 100
 101
 
-Introdotto dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 RS 831.40
 
 41
@@ -3083,7 +3091,7 @@ toria secondo il RPIC105, il datore di lavoro assume una parte dei costi per il 
 
 42
 
-Introdotto dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 RS 831.40
 Non ancora pubblicato.
 Non ancora pubblicato.
@@ -3139,9 +3147,9 @@ dell’articolo 57 RPIC. I dipartimenti rimborsano a PUBLICA la parte non finanz
 106
 
 FF 2009 2287 7387. La versione aggiornata si trova nelle pagine Internet dell’UFPER
-(http://www.epa.admin.ch) e di PUBLICA (http://www.publica.ch).
-107 Introdotto dal n. I dell'O del 27 nov. 2009 (RU 2009 6417). Nuovo testo giusta il n. I
-dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+(www.epa.admin.ch) e di PUBLICA (www.publica.ch).
+107 Introdotto dal n. I dell’O del 27 nov. 2009 (RU 2009 6417). Nuovo testo giusta il n. I
+dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 
 43
 
@@ -3203,7 +3211,7 @@ alcun diritto a prestazioni secondo l’articolo 88i.
 108
 109
 
-Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 110 RS 831.40
@@ -3267,11 +3275,11 @@ per motivi di servizio.
 Introdotta dal n. II 3 dell’O del 21 mag. 2008 concernente modifiche del diritto federale
 in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° giu. 2008
 (RU 2008 2181).
-Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5793).
 Nuovo testo giusta il n. 6 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-Introdotto dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 RS 173.71
 
 45
@@ -3297,9 +3305,12 @@ Occupazioni accessorie
 1 Gli impiegati comunicano ai propri superiori tutte le cariche pubbliche esercitate e
 
 tutte le attività svolte dietro pagamento al di fuori del rapporto di lavoro.
-2 L’esercizio delle cariche e delle attività di cui al capoverso 1 necessita di un’auto-
+1bis Le attività svolte gratuitamente devono essere comunicate se non possono essere
 
-rizzazione, se:119
+esclusi conflitti di interessi.119
+2 L’esercizio delle cariche e delle attività di cui ai capoversi 1 e 1bis necessita
+dell’autorizzazione se:120
+
 a.
 
 esse occupano gli impiegati in una misura tale da diminuire le loro prestazioni nell’ambito del rapporto di lavoro con la Confederazione;
@@ -3330,7 +3341,22 @@ impiegati dei servizi di carriera del DFAE soggiacciono all’obbligo di autoriz
 
 svolte dietro pagamento dalle persone al seguito del personale impiegato in una
 rappresentanza svizzera all’estero.
+
+118
+
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6417).
+119 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
+120 Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012
+(RU 2012 4483).
+
+46
+
+Ordinanza sul personale federale
+
 Art. 92
+
+172.220.111.3
 
 Obbligo di fornire tutto o parte del reddito da attività
 a favore di terzi
@@ -3341,41 +3367,85 @@ a favore di terzi
 con la Confederazione devono versare a quest’ultima il reddito ricavato nella misura
 in cui esso, sommato allo stipendio, superi nel corso di un anno civile il 110 per
 cento dell’importo massimo previsto dalla classe di stipendio stabilita nel contratto
-118
-
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6417).
-119 Nuovo testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5793).
-
-46
-
-Ordinanza sul personale federale
-
-172.220.111.3
-
 di lavoro. Essi devono fornire tutti i dati necessari all’autorità competente ai sensi
-dell’articolo 2.120
+dell’articolo 2.121
 2 Se l’attività esercitata a favore di terzi riveste un notevole interesse per la Confede-
 
 razione, gli impiegati possono essere esentati del tutto o in parte dall’obbligo di fornire il reddito conseguito.
 3 Il DFF stabilisce il reddito da prendere in considerazione e il modo in cui deve
 
 essere versato.
-Art. 93
+Art. 93122
 
-Accettazione di vantaggi
+Accettazione di omaggi e di altri vantaggi
 (art. 21 cpv. 3 LPers)
 
-1 Vantaggi esigui conformi agli usi sociali non sono considerati omaggi o altri van-
+1 L’accettazione di vantaggi esigui conformi agli usi sociali non è considerata accet-
 
-taggi ai sensi dell’articolo 21 capoverso 3 LPers.
-2 I Dipartimenti disciplinano in dettaglio l’accettazione di tali vantaggi. Essi possono
+tazione di omaggi ai sensi della legge. Sono considerati vantaggi esigui gli omaggi
+in natura il cui valore di mercato non supera i 200 franchi.
+2 Agli impiegati che partecipano a un processo di acquisto o decisionale è vietato ac-
 
-limitarli ulteriormente oppure vietarli.121
-3 In caso di dubbio, gli impiegati accertano con i propri superiori l’ammissibilità
+cettare anche vantaggi esigui conformi agli usi sociali, se
+a.
+
+il vantaggio è proposto da:
+1. un offerente effettivo o potenziale,
+2. una persona che partecipa al processo decisionale o che è interessata da
+quest’ultimo; oppure
+
+b.
+
+non può essere esclusa una relazione tra la concessione del vantaggio e il
+processo di acquisto o decisionale.
+
+3 Se gli impiegati non possono rifiutare gli omaggi per motivi di cortesia sono tenuti
+
+a consegnarli all’autorità competente secondo l’articolo 2. L’accettazione per cortesia deve essere nell’interesse generale della Confederazione. L’accettazione e
+l’eventuale realizzazione di tali omaggi avviene tramite l’autorità competente secondo l’articolo 2 a favore della Confederazione.
+4 In caso di dubbio, gli impiegati accertano con i propri superiori l’ammissibilità
 
 dell’accettazione di un vantaggio.
+
+121
+
+Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+122 Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012
+(RU 2012 4483).
+
+47
+
+172.220.111.3
+Art. 93a123
+
+Personale federale
+
+Inviti
+(art. 21 cpv. 3 LPers)
+
+1 Gli impiegati rifiutano gli inviti suscettibili di compromettere la loro indipendenza
+
+o capacità di agire. Gli inviti all’estero devono essere rifiutati, salvo autorizzazione
+scritta del superiore.
+2 Agli impiegati che partecipano a un processo di acquisto o decisionale è vietato
+
+accettare inviti, se:
+a.
+
+l’invito è proposto da:
+1. un offerente effettivo o potenziale,
+2. una persona che partecipa al processo decisionale o che è interessata da
+quest’ultimo; oppure
+
+b.
+
+non può essere esclusa una relazione tra l’invito e il processo di acquisto o
+decisionale.
+
+3 In caso di dubbio, gli impiegati accertano con i propri superiori l’ammissibilità
+
+dell’accettazione di un invito.
 Art. 94
 
 Segreto professionale, di affari e d’ufficio
@@ -3393,55 +3463,129 @@ anche dopo la cessazione del rapporto di lavoro.
 impiegati non possono deporre in giudizio come parti, testimoni o periti giudiziari
 intorno a constatazioni attinenti ai loro compiti fatte in virtù di questi ultimi o
 nell’esercizio delle loro funzioni.
-4 È fatto salvo l’articolo 47bis delle legge del 23 marzo 1962122 sui rapporti fra i
+4 È fatto salvo l’articolo 47bis delle legge del 23 marzo 1962124 sui rapporti fra i
+
 Consigli.
 
-120
+123
+124
 
-Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-121 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6417).
-122 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
+48
+
+Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
 1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
 1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all.
-n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n.
+1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento
 (RS 171.10).
 
-47
+Ordinanza sul personale federale
+
+Art. 94a125
 
 172.220.111.3
-Art. 94a123
 
-Personale federale
+Ricusazione
+(art. 20 LPers)
+
+1 Gli impiegati devono ricusarsi quando la loro imparzialità rischia di essere messa
+
+in dubbio a causa di un interesse personale in una determinata questione oppure per
+altri motivi. L’apparenza di prevenzione è motivo sufficiente di ricusazione.
+2 Sono considerati motivi di prevenzione segnatamente:
+
+a.
+
+le relazioni particolarmente strette oppure le amicizie o inimicizie personali
+nei confronti di persone fisiche o giuridiche che partecipano a un affare o a
+un processo decisionale oppure che sono interessate da questi ultimi;
+
+b.
+
+l’esistenza di un’offerta per un posto di lavoro da parte di una persona fisica
+o giuridica che partecipa a un affare o a un processo decisionale oppure che
+è interessata da questi ultimi.
+
+3 Gli impiegati presentano tempestivamente ai propri superiori i motivi di preven-
+
+zione inevitabili. In caso di dubbio, i superiori decidono in merito alla ricusazione.
+4 Agli impiegati che devono prendere o preparare una decisione si applica l’arti-
+
+colo 10 della legge federale del 20 dicembre 1968126 sulla procedura amministrativa
+(PA).
+Art. 94b127
 
 Indipendenza
 (art. 23 LPers)
 
-1 Gli impiegati devono ricusarsi quando adottano una decisione o quando parteci-
-
-pano a un processo decisionale che riguarda:
-a.
-
-lo statuto giuridico della Posta svizzera, delle Ferrovie federali svizzere, di
-un’unità amministrativa decentralizzata ai sensi dell’articolo 3 capoverso 2
-LPers o di un datore di lavoro che non sottostà alla LPers, da cui hanno ricevuto o accettato un’offerta di lavoro attuale; oppure
-
-b.
-
-un partito rappresentato da una persona che negli ultimi due anni ha operato
-nella stessa unità organizzativa.
-
-2 Le unità amministrative che adottano o preparano decisioni in materia di vigilanza,
-
+Le unità amministrative che adottano o preparano decisioni in materia di vigilanza,
 tassazione, aggiudicazione o altre decisioni di portata simile possono convenire con
 gli impiegati che svolgono funzioni di direttore, direttore sostituto o vicedirettore il
 divieto di svolgere attività per altri datori di lavoro o mandatari. Questi impiegati,
 durante un periodo di due anni al massimo dopo la cessazione del loro rapporto di
 lavoro, non possono operare per un destinatario nel quadro di un rapporto di assunzione o di mandato che nei due anni precedenti la cessazione del loro rapporto di
 lavoro è stato interessato in misura determinante da una delle suddette decisioni.
+Art. 94c128
+
+Affari per conto proprio
+(art. 20 LPers)
+
+1 Gli impiegati non sono autorizzati a utilizzare informazioni che non sono di domi-
+
+nio pubblico, ottenute nell’ambito della loro attività professionale, per conseguire un
+vantaggio per sé o per terzi.
+2 Gli impiegati che dispongono segnatamente di informazioni che non sono di domi-
+
+nio pubblico, la cui divulgazione può influenzare la quotazione di valori mobiliari e
+valute in maniera prevedibile, non possono effettuare affari per conto proprio con
+125
+
+Introdotto dal n. I dell’O del 27 nov. 2009 (RU 2009 6417). Nuovo testo giusta il n. I
+dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
+126 RS 172.021
+127 Originario art. 94a cpv. 2. Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal
+15 set. 2012 (RU 2012 4483).
+128 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
+
+49
+
+172.220.111.3
+
+Personale federale
+
+tali valori mobiliari o valute. L’acquisto di valute per la copertura del fabbisogno
+giornaliero è sempre consentito.
+3 È considerato affare per conto proprio ogni negozio giuridico che:
+
+a.
+
+l’impiegato compie in nome proprio e per proprio conto o per conto di terzi;
+
+b.
+
+l’impiegato dà l'incarico di concludere per conto di persone vicine; oppure
+
+c.
+
+l’impiegato fa compiere da un terzo, in particolare al fine di nascondere la
+propria identità.
+
+4 Sono fatte salve le disposizioni di diritto borsistico e di diritto penale.
+
+Art. 94d129
+
+Concretizzazione degli obblighi comportamentali
+(art. 20 LPers)
+
+1 I dipartimenti e le unità amministrative possono emanare istruzioni sugli artico-
+
+li 91–94c al fine di evitare conflitti di interessi, l’apparenza di conflitti di interessi e
+l’abuso di informazioni che non sono di dominio pubblico.
+2 Possono disciplinare in maniera più severa o vietare l’accettazione di vantaggi esi-
+
+gui conformi agli usi sociali o di inviti, nonché gli affari per conto proprio.
 Art. 95
 
 Obblighi particolari del personale impiegato all’estero
@@ -3468,7 +3612,7 @@ all’estero.
 3 Il DFAE può prevedere un obbligo di notifica e di autorizzazione per l’esercizio di
 
 cariche pubbliche all’estero da parte di persone al seguito del personale impiegato in
-una rappresentanza svizzera all’estero.124
+una rappresentanza svizzera all’estero.130
 Art. 96
 
 Soppressione del diritto di scioperare
@@ -3477,10 +3621,10 @@ Soppressione del diritto di scioperare
 È vietato scioperare agli appartenenti alle seguenti categorie di personale che adempiono compiti essenziali per la sicurezza dello Stato, la tutela degli interessi negli
 affari esteri o la garanzia dell’approvvigionamento del Paese in beni e servizi vitali:
 
-123
-124
+129
+130
 
-48
+50
 
 a.
 
@@ -3490,7 +3634,7 @@ b.
 
 alle autorità inquirenti della Confederazione;
 
-Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
+Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 sei. 2012 (RU 2012 4483).
 Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
 
 Ordinanza sul personale federale
@@ -3506,11 +3650,11 @@ d.
 
 al Corpo delle guardie di confine e al personale civile delle dogane;
 
-e.125 ai membri della squadra di vigilanza, del personale militare della sicurezza
+e.131 ai membri della squadra di vigilanza, del personale militare della sicurezza
 aerea e della formazione di professionisti della sicurezza militare.
 
 Capitolo 6: Violazione degli obblighi professionali
-Art. 97126
+Art. 97132
 Art. 98
 
 Inchiesta disciplinare
@@ -3522,7 +3666,7 @@ la persona incaricata di svolgerla. L’inchiesta può essere affidata anche a p
 esterne all’Amministrazione federale.
 2 La procedura disciplinare di prima istanza è disciplinata dalla legge federale del
 
-20 dicembre 1968127 sulla procedura amministrativa.
+20 dicembre 1968133 sulla procedura amministrativa.
 3 L’inchiesta disciplinare termina automaticamente con la cessazione del rapporto di
 
 lavoro.
@@ -3553,15 +3697,15 @@ c.
 
 modifica dell’ambito di attività.
 
-125
+131
 
 Nuovo testo giusta il n. II 1 dell’O del 5 dic. 2003 concernente l’abrogazione e la
-modifica di ordinanze in relazione con la nuova regolamentazione del personale militare
-(RU 2003 5011).
-126 Abrogato dal n. II dell’O del 10 dic. 2004 (RU 2004 5251).
-127 RS 172.021
+modifica di ordinanze in relazione con la nuova regolamentazione del personale militare,
+in vigore dal 1° gen. 2004 (RU 2003 5011).
+132 Abrogato dal n. II dell’O del 10 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5251).
+133 RS 172.021
 
-49
+51
 
 172.220.111.3
 
@@ -3608,7 +3752,7 @@ Responsabilità degli impiegati
 
 La responsabilità degli impiegati che hanno causato un danno alla Confederazione o
 a terzi e la procedura intesa a far valere questo danno sono determinate secondo la
-legge federale del 14 marzo 1958128 sulla responsabilità.
+legge federale del 14 marzo 1958134 sulla responsabilità.
 Art. 102
 
 Responsabilità penale
@@ -3620,7 +3764,7 @@ di un reato secondo il diritto penale federale o cantonale, i Dipartimenti trasm
 gli atti, con i verbali degli interrogatori, al Ministero pubblico della Confederazione.
 2 L’apertura di un procedimento penale contro gli impiegati è disciplinata dall’arti-
 
-colo 7 dell’ordinanza del 30 dicembre 1958129 concernente la legge sulla responsabilità.
+colo 7 dell’ordinanza del 30 dicembre 1958135 concernente la legge sulla responsabilità.
 Art. 103
 
 Sospensione dal servizio
@@ -3630,10 +3774,10 @@ Sospensione dal servizio
 
 dell’articolo 2 può sospendere in via cautelare l’impiegato dal servizio oppure attribuirgli un’altra funzione se:
 
-128
-129
+134
+135
 
-50
+52
 
 RS 170.32
 RS 170.321
@@ -3720,7 +3864,7 @@ c.
 nell’ambito di un’azione di solidarietà con impiegati più giovani il cui posto
 è soppresso.
 
-51
+53
 
 172.220.111.3
 
@@ -3728,12 +3872,12 @@ Personale federale
 
 2 All’impiegato sono versate una rendita di PUBLICA e una rendita transitoria non
 
-restituibile ai sensi dell’articolo 64 RPIC130. Questa pensione di vecchiaia è calcolata come una rendita di invalidità ai sensi dell’articolo 57 RPIC.131
+restituibile ai sensi dell’articolo 64 RPIC136. Questa pensione di vecchiaia è calcolata come una rendita di invalidità ai sensi dell’articolo 57 RPIC.137
 3 La parte delle prestazioni secondo il capoverso 2 che al momento del pensiona-
 
 mento anticipato dell’impiegato non è stata finanziata, nonché i corrispondenti
 contributi alle assicurazioni sociali dovuti dall’impiegato sono interamente a carico
-del datore di lavoro.132
+del datore di lavoro.138
 Art. 106
 
 Prestazioni supplementari del datore di lavoro
@@ -3770,17 +3914,17 @@ Comitato di seguito delle parti sociali
 1 Come misura atta a creare un clima di fiducia, il capo del DFF istituisce un comi-
 
 tato di seguito delle parti sociali quale organo consultivo. Compiti, organizzazione e
-130
-131
+136
+137
 
 Non ancora pubblicato.
 Nuovo testo giusta il n. II 5 dell’O del 21 mag. 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
 1° lug. 2008 (RU 2008 2181).
-132 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+138 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 
-52
+54
 
 Ordinanza sul personale federale
 
@@ -3846,13 +3990,13 @@ b.
 la Direzione generale delle dogane oppure i gruppi per le decisioni di prima
 istanza di organi inferiori.
 
-53
+55
 
 172.220.111.3
 
 Personale federale
 
-Art. 111133
+Art. 111139
 Art. 112
 
 Procedura
@@ -3860,8 +4004,8 @@ Procedura
 
 1 La procedura dinanzi all’istanza di ricorso interna è retta dalla legge federale del
 
-20 dicembre 1968134 sulla procedura amministrativa.135
-2 …136
+20 dicembre 1968140 sulla procedura amministrativa.141
+2 …142
 3 Contro le decisioni di trasferimento o altre istruzioni di servizio destinate al perso-
 
 nale soggetto all’obbligo di trasferimento non è ammesso il ricorso.
@@ -3871,7 +4015,7 @@ Prescrizione
 (art. 34 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro sono disciplinati
-dagli articoli 127 e 128 CO137.
+dagli articoli 127 e 128 CO143.
 
 Capitolo 10: Disposizioni d’esecuzione
 Art. 114
@@ -3910,15 +4054,15 @@ f.
 
 articolo 46: indennità di funzione;
 
-g.138 articolo 49: premi di prestazione;
-133
-134
-135
-136
-137
-138
+g.144 articolo 49: premi di prestazione;
+139
+140
+141
+142
+143
+144
 
-54
+56
 
 Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
 (RU 2005 4595).
@@ -3939,7 +4083,7 @@ h.
 
 articolo 52: valutazione della funzione;
 
-hbis.139articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio;
+hbis.145articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio;
 i.
 
 articolo 53: organi di valutazione;
@@ -3952,7 +4096,7 @@ k.
 
 articolo 64: tempo di lavoro;
 
-kbis.140articolo 64a: orario di lavoro basato sulla fiducia;
+kbis.146articolo 64a: orario di lavoro basato sulla fiducia;
 l.
 
 articolo 65: lavoro aggiuntivo e lavoro straordinario;
@@ -3966,8 +4110,8 @@ o.
 
 articolo 68: congedi;
 
-obis.141articolo 75a capoverso 2: Custodia di bambini complementare alla famiglia;
-oter.142 articolo 75b: Diritto al rimborso dei costi per la custodia di bambini complementare alla famiglia;
+obis.147articolo 75a capoverso 2: Custodia di bambini complementare alla famiglia;
+oter.148 articolo 75b: Diritto al rimborso dei costi per la custodia di bambini complementare alla famiglia;
 p.
 
 articolo 78 capoverso 3 lettera b: versamento d’indennità al personale della
@@ -3978,7 +4122,7 @@ q.
 articolo 79 capoverso 2: indennità al personale della DSC per cessazione del
 rapporto di lavoro intervenuta di comune accordo;
 
-r. e s. ... 143
+r. e s. ... 149
 3 Nel determinare le retribuzioni e altre misure a favore del personale secondo gli
 
 articoli 63 e 81–88 si tiene conto della situazione peculiare del personale distaccato.
@@ -3993,6 +4137,13 @@ della popolazione e dello sport (DDPS)
 
 Il DDPS può, d’intesa con il DFF, emanare disposizioni derogatorie applicabili al
 personale militare nei settori seguenti:
+
+145
+146
+147
+148
+149
+
 a.
 
 articolo 4: sviluppo del personale e formazione;
@@ -4001,17 +4152,15 @@ b.
 
 articolo 5: promovimento dei quadri e sviluppo delle capacità gestionali;
 
-139
-140
-
-Originaria lett. r. Introdotta dal n. I dell'O del 22 dic. 2004 (RU 2005 3).
-Originaria lett. s. Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
+Originaria lett. r. Introdotta dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2005 3).
+Originaria lett. s. Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6411).
-141 Introdotta dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
-142 Introdotta dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
-143 Abrogate dal n. I dell'O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5793).
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
+Abrogate dal n. I dell’O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5793).
 
-55
+57
 
 172.220.111.3
 
@@ -4061,7 +4210,7 @@ disposizioni necessarie all’applicazione unitaria della presente ordinanza.
 
 derogatorie:
 
-56
+58
 
 a.
 
@@ -4088,15 +4237,15 @@ Ordinanza sul personale federale
 
 172.220.111.3
 
-Capitolo 11: Disposizioni finali144
-Art. 116a145
-Art. 116b146
+Capitolo 11: Disposizioni finali150
+Art. 116a151
+Art. 116b152
 
 Disposizioni transitorie relative alle prestazioni versate nel caso
 di disdette di rapporti di lavoro di impiegati secondo l’articolo 26
 capoverso 1
 
-1 …147
+1 …153
 2 Le persone di età superiore ai 58 anni che al 1° gennaio 2005 sono impiegate in
 
 una funzione secondo l’articolo 26 capoverso 1 ma il cui contratto di lavoro è disdetto in base all’articolo 26 capoverso 1 hanno diritto a una rendita di PUBLICA al
@@ -4110,7 +4259,7 @@ del rapporto di lavoro. La rendita transitoria non è finanziata dal datore di l
 
 delle finanze delle Camere federali. Essa è informata in merito ai costi secondo il
 capoverso 2.
-Art. 116c148
+Art. 116c154
 
 Disposizioni transitorie relative alla modifica del 15 giugno 2007
 (art. 41a cpv. 1 LPers)
@@ -4118,22 +4267,23 @@ Disposizioni transitorie relative alla modifica del 15 giugno 2007
 1 Gli impiegati, ad eccezione del personale trasferibile del DFAE, il cui rapporto di
 
 lavoro è terminato in seguito a un pensionamento anticipato secondo il diritto anteriore prima dell’entrata in vigore della modifica del 15 giugno 2007, hanno diritto
-alle rendite e alle prestazioni complementari secondo il diritto anteriore149.
+alle rendite e alle prestazioni complementari secondo il diritto anteriore155.
 
-144
-145
+150
+151
 
-146
-147
+152
+153
 
-148
-149
+154
+155
 
-Originario avanti art. 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Originario avanti art. 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal
+1° gen. 2005 (RU 2005 3).
 Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3). Abrogato dal n. II 3 dell’O del
 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di
 primato presso PUBLICA, con effetto dal 1° lug. 2008 (RU 2008 2181).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Introdotto dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 3).
 Abrogato dal n. II 5 dell’O del 21 mag. 2008 concernente modifiche del diritto federale
 in seguito al cambiamento di primato presso PUBLICA, con effetto dal 1° lug. 2008
 (RU 2008 2181).
@@ -4144,7 +4294,7 @@ del 5 dic. 2003 concernente l’abrogazione e la modifica di ordinanze in relazi
 nuova regolamentazione del personale militare (RU 2003 5011); art. 16 dell’O del 2 dic.
 1991 sulle prestazioni in caso di pensionamento anticipato di dipendenti in speciali rapporti di servizio, nella versione della modifica del 28 giu. 2000 (RU 2000 2429).
 
-57
+59
 
 172.220.111.3
 
@@ -4152,7 +4302,7 @@ Personale federale
 
 2 All’inizio del congedo di prepensionamento ai sensi dell’articolo 34 le persone
 
-seguenti percepiscono, in luogo della prestazione secondo l’articolo 88h, un’indennità unica equivalente ai tre quarti dell’ultimo salario annuo:150
+seguenti percepiscono, in luogo della prestazione secondo l’articolo 88h, un’indennità unica equivalente ai tre quarti dell’ultimo salario annuo:156
 a.
 
 gli impiegati di cui all’articolo 33 capoverso 1 lettere a e b che al momento
@@ -4171,11 +4321,11 @@ vigore integrale della legge su PUBLICA hanno compiuto il 55° anno d’età per
 ultimo salario annuo.
 4 L’indennità unica secondo i capoversi 2 e 3 è accreditata sull’avere di vecchiaia
 
-dell’assicurato presso PUBLICA nel quadro della LPP151 o versata direttamente
+dell’assicurato presso PUBLICA nel quadro della LPP157 o versata direttamente
 all’assicurato su sua richiesta.
-5 L’articolo 34a capoverso 2 non si applica agli impiegati di cui al capoverso 2.152
+5 L’articolo 34a capoverso 2 non si applica agli impiegati di cui al capoverso 2.158
 
-Art. 116d153
+Art. 116d159
 
 Disposizione transitoria della modifica del 5 dicembre 2008
 (art. 17 LPers)
@@ -4189,23 +4339,23 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-150
+156
 
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
-151 RS 831.40
-152 Nuovo testo giusta il n. II 3 dell’O del 21 mag. 2008 concernente modifiche del diritto
+157 RS 831.40
+158 Nuovo testo giusta il n. II 3 dell’O del 21 mag. 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug.
 2008 (RU 2008 2181).
-153 Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6411).
+159 Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6411).
 
-58
+60
 
 172.220.111.3
 
 Ordinanza sul personale federale
 
-Allegato154
+Allegato160
 (art. 88f cpv. 1)
 
 Partecipazione del datore di lavoro al finanziamento
@@ -4258,7 +4408,7 @@ pensionamento
 50 %
 50 %
 
-154
+160
 
 80 %
 85 %
@@ -4269,23 +4419,23 @@ pensionamento
 Introdotto dal n. II dell’O del 15 giu. 2007, in vigore dal 1° lug. 2008 (RU 2007 2871,
 2008 577).
 
-59
+61
 
 172.220.111.3
 
 Personale federale
 
-Allegato 2155
+Allegato 2161
 (art. 88a cpv. 1 OPers)
 
 Componenti dello stipendio assicurabile
 
-155
+161
 
 a.
 
 stipendio mensile secondo l’articolo 36 e stipendio mensile degli impiegati
-della Confederazione secondo l’articolo 12 capoverso 2 OPers-PRA156, ma
+della Confederazione secondo l’articolo 12 capoverso 2 OPers-PRA162, ma
 al massimo lo stipendio mensile del dipartimento da cui proviene
 l’impiegato. L’evoluzione dello stipendio secondo l’articolo 39 capoversi 1–
 5 e gli adeguamenti straordinari dello stipendio secondo l’articolo 40 fino
@@ -4341,6 +4491,6 @@ Introdotto dal n. II 3 dell’O del 21 mag. 2008 concernente modifiche del dirit
 in seguito al cambiamento di primato presso PUBLICA (RU 2008 2181). Aggiornato dal
 n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema salariale del
 personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-156 RS 172.220.111.9
+162 RS 172.220.111.9
 
-60
+62
