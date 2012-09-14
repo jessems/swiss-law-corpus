@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 43"
 title: "Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176958/fr"
+version: "2012-09-15"
+source: "https://www.lexfind.ch/tolv/176959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31556"
 format: "pdf"
 ---
@@ -100,13 +100,12 @@ pièces justificatives nécessaires.
 Art. 15 Emolument
 1 Lors du dépôt de la requête, le versement d’un émolument est exigé; la fixation de l’émolument est régie par les principes suivants :
 a) un émolument de 1,2‰ est perçu sur le prix de vente brut de l’immeuble arrondi aux francs mille supérieurs;
-b) l’émolument est d’au minimum 500 F et d’au maximum 30 000 F;
+b) l’émolument est d’au minimum 500 F; (8)
 c) pour l’acquisition des droits décrits à l’article 4 de la loi fédérale, l’émolument est prélevé selon les mêmes modalités sur le montant global des prestations que la partie à l’acte
 doit fournir pour acquérir le droit;
 d) l’émolument est dû par la partie requérante;
 e) il n’est procédé à l’examen de la demande qu’une fois l’émolument versé;
-f) l’émolument peut être partiellement restitué si la demande est retirée. Il en va de même si l’autorité compétente admet dans sa décision qu’il n’y a pas assujettissement au
-régime de l’autorisation. Dans les deux cas, l’autorité statue librement.
+f) l’émolument peut être partiellement restitué si la demande est retirée. L’autorité statue librement. (8)
 2 En cas de demande visant à obtenir la modification du dispositif d’une autorisation, soit par exemple la révocation d’une charge, il est perçu un émolument pouvant varier de 200 F à
 5 000 F.
 Art. 16 Administration des preuves
@@ -198,11 +197,13 @@ Entrée en vigueur
 18.09.2008
 26.09.2010
 01.01.2011
+29.06.2012
 
 27.01.2007
 01.01.2009
 01.01.2011
 01.01.2011
+15.09.2012
 
 Modifications :
 1. n.t. : 27
@@ -215,3 +216,4 @@ a. : 2/b, section 2 du chap. II, 5-7
 5. a. : 22
 6. n.t. : 9
 7. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+8. n.t. : 15/1b, 15/1f
