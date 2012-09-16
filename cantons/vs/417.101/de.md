@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.101"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis"
 lang: "de"
-version: "2011-09-19"
-source: "https://www.lexfind.ch/tolv/94059/de"
+version: "2012-09-17"
+source: "https://www.lexfind.ch/tolv/94062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18679"
 format: "pdf"
 ---
@@ -29,15 +29,23 @@ auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
 
 1. Abschnitt:
+Art. 1 1
 
 Allgemeine Bestimmungen
 
-Art. 1 1
 Anwendungsbereich
+
+1
+
 Das vorliegende Reglement legt die Anwendungsbestimmungen für die
 Studiengänge fest, die zu einem Bachelortitel führen, der von der
 Fachhochschule Wallis in den Bereichen Ingenieurwissenschaften sowie
 Wirtschaft & Dienstleistungen verliehen wird.
+2
+Die Anwendungsbestimmungen betreffend die Studiengänge des Bereichs
+Wirtschaft & Dienstleistungen sind in den Richtlinien für die Studiengänge
+Bachelor of Science HES-SO in Betriebsökonomie, Wirtschaftsinformatik und
+Tourismus der HES-SO festgelegt. 2
 Art. 2
 Gleichstellungsprinzip
 Jede Bezeichnung der Person, des Status oder der Funktion gilt
@@ -57,14 +65,13 @@ den Studiengangsrichtlinien festgelegten Modalitäten bewilligt werden.
 Im Falle der Anerkennung von Gleichwertigkeiten im Sinne von Artikel
 8bis, kann die Höchstdauer des Studiums reduziert werden. Gegebenenfalls
 wird die Entscheidung dem Studenten zu Beginn seiner Ausbildung mitgeteilt.
-4
-In der Höchstdauer des Studiums sind die in Artikel 16 Absatz 4
-vorgesehenen Unterbrüche in Form von Urlauben nicht inbegriffen.
 
 417.101
--2Art. 4
+-2In der Höchstdauer des Studiums sind die in Artikel 16 Absatz 4
+vorgesehenen Unterbrüche in Form von Urlauben nicht inbegriffen.
+4
 
-1
+Art. 4 1
 
 Zulassung - Studenten
 
@@ -75,6 +82,10 @@ Richtlinien für die Zulassung zu den Bachelorstudiengängen im Bereich
 Ingenieurwesen und Architektur der HES-SO bzw. in den Richtlinien für die
 Zulassung zu den Studiengängen des Bereichs Wirtschaft & Dienstleistungen
 der HES-SO festgehalten sind.
+1bis
+Die Direktion des Bereichs der FH-Wallis entscheidet über die Zulassung
+sur Dossier gemäss den Richtlinien betreffend die Zulassung sur Dossier
+(ZSD) zu den Bachelorstudiengängen der HES-SO. 2
 2
 Als Studenten gelten gemäss dem vorliegenden Reglement alle Personen, die
 in einem Studiengang der Bereiche Ingenieurwissenschaften oder Wirtschaft
@@ -124,23 +135,25 @@ Der Bachelorstudiengang entspricht 180 Credits.
 3
 Die Studienprogramme werden jeweils vor Beginn des Studienjahres
 festgelegt und von der Direktion der FH-Wallis genehmigt. Sie entsprechen
-den Rahmenstudienplänen derselben Studiengänge der HES-SO.
+
+417.101
+-3den Rahmenstudienplänen derselben Studiengänge der HES-SO.
 Art. 8 1
-1
 
 Unterrichtssprachen
 
+1
+
 In der Regel sind die Unterrichtssprachen Deutsch und/oder Französisch. Der
 Unterricht kann teilweise oder vollständig in Englisch erteilt werden.
-
-417.101
--3Die fortlaufenden Kontrollen und Prüfungen werden in der vom Studenten
+2
+Die fortlaufenden Kontrollen und Prüfungen werden in der vom Studenten
 gewählten Sprache (Deutsch oder Französisch) formuliert oder, wenn der
 Unterricht zweisprachig ist, in beiden Sprachen.
 3
-Aufgehoben
-2
-
+Wenn ein Teil oder der gesamte Unterricht auf Englisch erteilt wird, können
+die fortlaufenden Kontrollen und die Prüfungen ebenfalls in dieser Sprache
+abgehalten werden. 2
 Art. 8bis 1 Gleichwertigkeiten und Validierung von Bildungsleistungen
 1
 
@@ -153,8 +166,40 @@ Leiter des Studiengangs entsprechend den Empfehlungen und den
 Bedingungen bezüglich der Teilanerkennung von Credits in den
 Bachelorstudiengängen der HES-SO gewährt.
 3
-Das System zur Validierung von Bildungsleistungen ist Gegenstand
-besonderer Richtlinien der HES-SO.
+Die Validierung von Bildungsleistungen wird durch die HES-SO geregelt
+und ist Gegenstand der Richtlinien für die Validierung von
+Bildungsleistungen für die Bachelorstudierenden an der HES-SO. 2
+Art. 8ter 2 Wechsel zwischen Hochschulen
+1
+
+Ein im Studiengang Betriebsökonomie oder Wirtschaftsinformatik der
+FH-Wallis eingeschriebener Student kann beantragen, seine Ausbildung in
+demselben Studiengang an einer anderen Hochschule der HES-SO
+fortzusetzen, wenn er die folgenden Bedingungen erfüllt:
+a) Er wurde nicht definitiv vom Studium ausgeschlossen.
+b) Er hat alle Evaluationen absolviert, die für den Erwerb der ECTS-Credits
+der Module, für die er sich eingeschrieben hat, erforderlich sind. Für jedes
+nicht abgeschlossene Modul wird die Note 1 vergeben. Der Student muss
+seinen Verlegungsantrag zwingend an die Hochschule richten, an der er
+sein Studium fortsetzen möchte, mit Kopie an den Direktor des
+betroffenen Bereichs der FH-Wallis.
+2
+Grundsätzlich können Genehmigungen für einen Wechsel nur für den Beginn
+eines neuen Studienjahres erteilt werden.
+Art. 8quater 2 Wechsel von einer Ausbildungsform zu einer anderen
+1
+
+Im Studiengang Betriebsökonomie oder Wirtschaftsinformatik und unter
+Vorbehalt der formellen Genehmigung des Direktors des Bereichs der
+FH-Wallis hat der Student die Möglichkeit, von einer Ausbildungsform zu
+einer anderen zu wechseln.
+
+417.101
+-4Die Bedingungen für einen Wechsel von einer Ausbildungsform zu einer
+anderen werden vom Direktor des Bereichs der FH-Wallis anhand der
+Vorbildung des Studenten und des Vorbescheids des Leiters des Studiengangs
+festgelegt.
+2
 
 3. Abschnitt:
 Art. 9
@@ -205,24 +250,24 @@ erneut angeboten wird.
 2
 Jedes Modul kann nur einmal wiederholt werden. Wird ein Modul
 abgebrochen, gilt es als nicht bestanden. Spezialfälle bleiben vorbehalten.
-
-417.101
--4Der Unterricht desselben Moduls kann für einen Studenten, der das Modul
+3
+Der Unterricht desselben Moduls kann für einen Studenten, der das Modul
 zum ersten Mal absolviert und denjenigen, der das Modul wiederholt,
 unterschiedlich sein.
-3
-
 Art. 12 1
+1
 
 Experten
-
-1
 
 Die Experten beteiligen sich an der Bewertung der Module, die wiederholt
 werden.
 2
 Die Direktion stellt die Experten auf Vorschlag des Leiters des Bereichs an.
-Art. 13 1
+
+417.101
+-5Art. 13
+
+1
 
 Validierungskommission
 
@@ -244,21 +289,30 @@ ungenügend sind, gilt dieses Modul als definitiv nicht bestanden.
 2
 Vorbehalten bleiben besondere Umstände, die eindeutig belegt werden
 müssen.
-Art. 15
+Art. 15 2
+
 Ausschluss aus dem Studiengang
-Der Student wird in folgenden Fällen vom Studiengang ausgeschlossen:
-a) definitives Nichtbestehen eines obligatorischen Moduls;
-b) Nichterwerb der 180 Credits innerhalb der vorgegebenen Zeit.
+
+1
+
+Der Student, der eine der folgenden Bedingungen erfüllt, wird endgültig aus
+dem Studiengang ausgeschlossen:
+a) Er hat ein Pflichtmodul definitiv nicht bestanden.
+b) Er hat die 180 Credits nicht innerhalb der vorgeschriebenen Zeit erworben.
+2
+Der Beschluss über den Ausschluss aus dem Studiengang wird dem
+Studenten von der Direktion des Bereichs der FH-Wallis schriftlich mitgeteilt.
 
 4. Abschnitt:
 Art. 16
-1
 
 1
 
 Rechte und Pflichten der Studenten
 
 Teilnahme am Unterricht, Absenzen
+
+1
 
 Die Anforderungen betreffend die Teilnahme am Unterricht sind in den
 Modulbeschrieben festgelegt. Die Teilnahme an allen vom Studiengang
@@ -275,25 +329,23 @@ Der Student, der seine Ausbildung unterbrechen will, um sie später wieder
 aufzunehmen, kann einen Urlaub von einem Semester oder einem Jahr
 beantragen. Die Direktion fällt den Entscheid auf Vormeinung des Leiters des
 Studiengangs.
-
-417.101
--5Art. 17
-
+Art. 17 1
 1
 
 Studiengebühren und Beiträge zu den Studienkosten
-
-1
 
 Die von der HES-SO vorgesehenen Studiengebühren müssen spätestens 45
 Tage nach Beginn des Schuljahres bezahlt werden.
 2
 Die Beiträge zu den Studienkosten müssen innerhalb von 45 Tagen ab
 Semesterbeginn bezahlt werden.
-3
-Falls diese Rechnungen ohne hinreichende Begründung innerhalb der
+
+417.101
+-6Falls diese Rechnungen ohne hinreichende Begründung innerhalb der
 festgesetzten Frist nicht bezahlt werden, kann dem Studenten der Besuch der
 Vorlesungen verweigert werden.
+3
+
 Art. 18
 Versicherungen
 Die Studenten müssen auf ihre Kosten eine Kranken- und Unfallversicherung
@@ -347,9 +399,8 @@ informiert. Die Benutzung von unerlaubten Hilfsmitteln wird bestraft.
 Der Dozent, der einen Studenten beim Betrug ertappt, muss augenblicklich
 mündlich intervenieren. Solange die Sanktion nicht ausgesprochen ist, kann
 der Student die Prüfungen fortsetzen.
-
-417.101
--6Im Fall eines Betrugs muss der Dozent den Leiter seines Studiengangs
+3
+Im Fall eines Betrugs muss der Dozent den Leiter seines Studiengangs
 informieren, der die Sanktion ausspricht.
 4
 Jeder Betrug (einschliesslich Plagiats oder Betrugsversuchs) im Rahmen von
@@ -357,11 +408,12 @@ Evaluationsarbeiten, Prüfungen sowie der Bachelor- oder Masterarbeit hat die
 Nichtvergabe der entsprechenden ECTS-Credits oder sogar die
 Ungültigkeitserklärung des Diploms zur Folge und kann Gegenstand einer der
 in Artikel 22 vorgesehenen Sanktionen sein.
-5
-Der Gebrauch falscher Urkunden oder Ausweise durch Studenten hat die
+
+417.101
+-7Der Gebrauch falscher Urkunden oder Ausweise durch Studenten hat die
 Annullierung früherer Entscheidungen und den definitiven Ausschluss von der
 HES-SO zur Folge.
-3
+5
 
 Art. 22 1
 
@@ -378,7 +430,7 @@ Schäden verantwortlich.
 Der Student, welcher gegen die Vorschriften und Gepflogenheiten verstösst,
 wird je nach Grad des Verschuldens mit einer der folgenden Disziplinarstrafen
 belegt:
-a) Verweis;
+a) Verweis oder Verwarnung je nach Studiengang; 2
 b) vorübergehender Ausschluss von den Vorlesungen;
 c) endgültiger Verweis von der FH-Wallis;
 d) Ausschluss aus dem Studiengang oder auch aus dem Fachbereich der
@@ -386,8 +438,11 @@ HES-SO, wenn die Richtlinien des Bereichs dies vorsehen.
 3
 Bevor eine Sanktion ausgesprochen wird, muss der Student angehört werden.
 4
-Sanktionen werden von der Direktion ausgesprochen. Der Beschluss wird
-dem Studenten schriftlich unter Angabe der Rechtsmittel mitgeteilt.
+Sanktionen werden von der Direktion der FH-Wallis ausgesprochen.
+Bezüglich der Anwendung der Massnahme unter Absatz 2 Buchstabe d dieses
+Artikel entscheidet sie unter Berücksichtigung des Vorbescheids des
+Bereichsrats der HES-SO. Der Beschluss wird dem Studenten schriftlich unter
+Angabe der Rechtsmittel mitgeteilt.
 
 5. Abschnitt:
 
@@ -416,13 +471,13 @@ Ein Student wird exmatrikuliert, wenn er:
 a) das Diplom erhalten hat;
 b) auf Grund eines definitiven Nichtbestehens ausgeschlossen wird;
 c) in Folge von Disziplinarstrafen ausgeschlossen wird;
-
-417.101
--7die Studiengebühren und Beiträge zu den Studienkosten auch nach zwei
+d)
+die Studiengebühren und Beiträge zu den Studienkosten auch nach zwei
 Mahnungen noch nicht entrichtet hat;
 e) seine Ausbildung abgebrochen hat.
-2
-Die Exmatrikulation führt zu einem Verbot der Wiederaufnahme des
+
+417.101
+-8Die Exmatrikulation führt zu einem Verbot der Wiederaufnahme des
 Studiums im jeweiligen Studiengang oder auch im jeweiligen Fachbereich,
 wenn die Richtlinien des Bereichs dies vorsehen, während eines Zeitraums
 von fünf Jahren in den unter Absatz 1 Buchstaben b und c dieses Artikels
@@ -444,7 +499,7 @@ b) nach einem dritten definitiven Nichtbestehen in mehreren Studiengängen.
 Nach einem Exmatrikulationsbeschluss und im Falle einer Wiederaufnahme
 des Studiums ist der Student gezwungen, sich einem Zulassungs- und
 Immatrikulationsverfahren zu unterziehen.
-d)
+2
 
 Art. 25
 Übergangsbestimmungen
@@ -476,22 +531,30 @@ Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt auf den
 2
 Es hebt das Reglement vom 6. März 2002 betreffend die Studiengänge der
 Fachhochschule Wallis sowie dessen Anhänge auf.
-
-417.101
--8So beschlossen im Staatsrat zu Sitten, den 20. September 2006.
+So beschlossen im Staatsrat zu Sitten, den 20. September 2006.
 Der Präsident des Staatsrats: Thomas Burgener
 Der Staatskanzler: Henri v. Roten
+
+417.101
+-9Übergangsbestimmung der Änderung vom 24. April 2013: Art. 8ter und
+8quater gelten für die Studierenden der Betriebsökonomie und der
+Wirtschaftsinformatik, die ihre Ausbildung zu Beginn des Studienjahres
+2012/2013 oder später aufgenommen haben.
 Titel und Änderungen
 1
+2
 
 Powered by TCPDF (www.tcpdf.org)
 
 Änderung vom 5.10.2011
+Änderung vom 24.04.2013
 
 Veröffentlichung
 Abl. Nr. 39/2006
 Abl. Nr. 41/2011
+Abl. Nr. 18/2013
 
 Inkrafftreten
 18.09.2006
 19.09.2011
+17.09.2012
