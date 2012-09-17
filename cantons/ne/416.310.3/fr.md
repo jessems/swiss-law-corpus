@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.3"
 title: "Règlement du doctorat ès lettres ou en sciences humaines"
 lang: "fr"
-version: "2011-09-20"
-source: "https://www.lexfind.ch/tolv/63538/fr"
+version: "2012-09-18"
+source: "https://www.lexfind.ch/tolv/63540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12114"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du doctorat ès lettres ou en sciences humaines
 
 Etat au
-20 septembre 2011
+18 septembre 2012
 
 Le Conseil de faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
@@ -114,10 +114,10 @@ c) qui fait l’objet d’une décision au sens de l’article 9 alinéa 3.
 
 Direction de thèse
 
-Art. 6 1La directrice ou le directeur de thèse doit être choisi parmi les
+Art. 62) La directrice ou le directeur de thèse doit être choisi parmi les
 professeures et professeurs ordinaires, extraordinaires, assistants et
-assistantes ainsi que les directrices et directeurs de recherches de la Faculté.
-Les cas de cotutelle sont réservés (cf. article 15 ci-après).
+assistantes ainsi que les directrices et directeurs de recherches de l’Université
+de Neuchâtel. Les cas de cotutelle sont réservés (cf. article 15 ci-après).
 2
 
 Lorsqu’il estime qu’une personne est habilitée à diriger des recherches, le
@@ -148,11 +148,14 @@ nouvelles inscriptions en thèse à la faculté.
 Langue de la
 thèse
 
-2
-
 Art. 7 1En principe, la thèse est rédigée en français. Toutefois, sur accord
 entre la candidate ou le candidat et la directrice ou le directeur de thèse, elle
 peut être rédigée et soutenue dans une autre langue.
+2)
+
+2
+
+Teneur selon A du 7 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 
 416.310.3
 2
@@ -242,7 +245,7 @@ Le colloque, qui n’est pas ouvert au public, permet aux membres du jury de
 communiquer à la candidate ou au candidat leurs critiques et commentaires et
 de demander des modifications.
 Soutenance de
-Art. 132) 1A l’issue du colloque de thèse, la directrice ou le directeur de thèse
+Art. 133) 1A l’issue du colloque de thèse, la directrice ou le directeur de thèse
 thèse, manuscrit et propose une date de soutenance, d’entente avec la candidate ou le candidat et
 présentation
 les autres membres du jury. Elle ou il transmet cette proposition au décanat.
@@ -301,7 +304,7 @@ exigences des directives de l’Université), deux exemplaires ou tirés à part
 gratuits, un pour la Faculté des lettres et sciences humaines et un pour la BPU
 de Neuchâtel.
 
-2)
+3)
 
 4
 
@@ -327,7 +330,7 @@ rectorat.
 2
 
 Le présent règlement abroge le règlement du doctorat ès lettres ou en
-sciences humaines, du 20 mars 20073).
+sciences humaines, du 20 mars 20074).
 3
 
 Le présent règlement s’applique avec effet immédiat à toutes les doctorantes
@@ -340,7 +343,7 @@ de la législation neuchâteloise.
 
 Règlement ratifié par le rectorat le 11 janvier 2010
 
-3)
+4)
 
 FO 2008 N° 24
 
