@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la Faculté des sciences"
 lang: "fr"
-version: "2010-09-21"
-source: "https://www.lexfind.ch/tolv/54513/fr"
+version: "2012-09-18"
+source: "https://www.lexfind.ch/tolv/54514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ mai
 
 Règlement
 d’études et d’examens de la Faculté des sciences
+
+Etat au
+18 septembre 2012
 
 Le Conseil de Faculté de la Faculté des sciences,
 vu les articles 36, alinéa 2 et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -31,9 +34,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Objet
 
-Article premier 1Le présent règlement fixe les objectifs généraux des études
-à la Faculté des sciences ainsi que les conditions et la procédure d’acquisition
-des différents grades et titres suivants:
+Article premier4) 1Le présent règlement fixe les objectifs généraux des
+études à la Faculté des sciences ainsi que les conditions et la procédure
+d’acquisition des différents grades et titres suivants:
 a) Baccalauréat universitaire ès sciences (Bachelor of Science) (ci-après
 Bachelor);
 b) Maîtrise universitaire ès sciences (Master of Science) (ci-après Master);
@@ -45,37 +48,40 @@ règle la procédure et les voies de recours.
 3La
 
 Faculté peut, dans le cadre de l'article 17, alinéa 5, de la loi sur
-l'Université, du 5 novembre 2002, convenir avec une ou d'autres Facultés ou
-universités de plans d'études aboutissant à la délivrance de titres communs.
+l'Université, du 5 novembre 2002, convenir avec une ou plusieurs autres
+facultés ou universités de plans d'études aboutissant à la délivrance de titres
+communs.
 Champ
 d’application
 
-Art. 2 1Le présent règlement s’applique aux grades, titres et attestations
+Art. 25) 1Le présent règlement s’applique aux grades, titres et attestations
 mentionnés à l’article premier.
 2
 
 II s’applique à toutes les personnes qui sont candidates à l’obtention d’un tel
-grade, titre ou attestation et qui sont admises à l’Université de Neuchâtel,
-conformément à l’article 65 de la loi sur l’Université, du 5 novembre 2002.
-3
+grade, titre ou d’une telle attestation et qui sont admises à l’Université de
+Neuchâtel, conformément à l’article 65 de la loi sur l’Université, du 5 novembre
+2002.
 
-Il s’applique également aux auditeurs et auditrices, dans la mesure où ces
-personnes demandent à valider des crédits ECTS par un des modes
-d’évaluation prévus par l’article 17.
-
-o
-
-FO 2010 N 36
+FO 2010 No 36
 1)
 RSN 416.10
 2)
 RSN 416.101
 3)
 RSN 416.182
+4)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+5)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 
 1
 
 416.320
+3
+
+Il s’applique également aux auditeurs et auditrices, dans la mesure où ces
+personnes demandent à se présenter à des évaluations.
 4
 
 Il s’applique également aux personnes qui suivent un cursus à temps partiel à
@@ -85,25 +91,22 @@ l’Université ou immatriculées dans une autre Haute école suisse.
 
 Sont réservés:
 
-a) Les conventions de mobilité qui régissent le statut des étudiants et
+a) les conventions de mobilité qui régissent le statut des étudiants et
 étudiantes d’autres universités ou établissements d’enseignement
 supérieur, dans la mesure où elles dérogent au présent règlement;
-b) Les conventions et règlements interuniversitaires relatifs à des titres
+b) les conventions et règlements interuniversitaires relatifs à des titres
 communs, dans la mesure où ils dérogent au présent règlement;
-c) Le règlement d’études et d’examens de la 1ère année du Baccalauréat
+c) le règlement d’études et d’examens de la 1 ère année du Baccalauréat
 universitaire en médecine;
-d) Le règlement d’études et d’examens de la 1ère année du Baccalauréat
+d) le règlement d’études et d’examens de la 1 ère année du Baccalauréat
 universitaire en sciences pharmaceutiques;
-e) Les conventions et règlements relatifs aux écoles doctorales ou aux grades
-et titres sanctionnant des études post-Master (3ème cycle) autres que le
-Doctorat ès sciences, tels que les titres de formation continue
-(CAS/DAS/MAS).
+e) les conventions et règlements relatifs aux programmes doctoraux reconnus.
 Validation des
 prestations
 d’études et calcul
 des crédits ECTS
 
-Art. 3 1Toutes les prestations d’études sont exprimées en crédits ECTS
+Art. 36) 1Toutes les prestations d’études sont exprimées en crédits ECTS
 (European Credit Transfer and accumulation System) et doivent être validées
 par l’un des modes d’évaluation prévus à l’article 17.
 2
@@ -116,12 +119,12 @@ Les crédits ECTS ne sont acquis qu’une fois remplies les conditions de
 réussite du mode d’évaluation.
 4
 
-Les prestations d’études et les crédits ECTS acquis ne peuvent être
-comptabilisés qu’une seule fois dans le cadre d’un même cursus.
+Abrogé.
+
 Langues
 d’enseignement
 
-Art. 4
+Art. 47)
 
 1
 
@@ -129,9 +132,9 @@ En règle générale, l’enseignement est dispensé en français.
 
 2
 
-Certains enseignements de Master peuvent, avec l’accord du décanat, être
-dispensés en anglais ou dans une des autres langues officielles suisses
-(allemand ou italien).
+Les enseignements de Master peuvent être dispensés en anglais ou dans une
+des autres langues officielles suisses (allemand ou italien). Le cas échéant le
+plan d’études et les descriptifs le prévoient.
 
 CHAPITRE 2
 Baccalauréat universitaire ès sciences (Bachelor of science)
@@ -151,16 +154,23 @@ a) Baccalauréat universitaire ès sciences en biologie (Bachelor of Science in
 Biology);
 b) Baccalauréat universitaire ès sciences en mathématiques (Bachelor of
 Science in Mathematics);
-c) Baccalauréat universitaire ès sciences en biologie et ethnologie (Bachelor
-of Science in Biology and Ethnology);
+
+6)
+7)
+
 2
 
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
 416.320
+c) Baccalauréat universitaire ès sciences en biologie et ethnologie (Bachelor
+of Science in Biology and Ethnology);
 d) Baccalauréat universitaire ès sciences en sciences et sport (Bachelor of
 Science in Science and Sports).
 3
 
-La Faculté des sciences propose une 1ère année dans les cursus d’études
+La Faculté des sciences propose une 1 ère année dans les cursus d’études
 suivants:
 a) Baccalauréat universitaire en médecine;
 b) Baccalauréat universitaire en sciences pharmaceutiques.
@@ -173,12 +183,13 @@ l’Université de Neuchâtel peut être admise dans un cursus de Bachelor.
 Organisation des
 études
 
-Art. 7 1Le Bachelor comporte 180 crédits ECTS et se déroule sur six
+Art. 78) 1Le Bachelor comporte 180 crédits ECTS et se déroule sur six
 semestres, selon un plan d’études établi par la Faculté.
 2
 
 La durée maximale des études de Bachelor est de dix semestres, sous peine
-d’élimination.
+d’élimination. Sur requête motivée et pour de justes motifs, le décanat peut
+prolonger ce délai.
 3
 
 Lorsqu’il existe de justes motifs, le décanat peut autoriser des études à temps
@@ -205,15 +216,23 @@ Conditions
 d’obtention du
 Bachelor
 
-Art. 9 Le titre de Bachelor est décerné à la personne qui remplit les
+Art. 99) Le titre de Bachelor est décerné à la personne qui remplit les
 conditions cumulatives suivantes:
-a) Être immatriculée à l’Université de Neuchâtel et être inscrite à la Faculté
-des sciences dans le cursus de Bachelor considéré;
-b) Avoir été immatriculée au moins deux semestres à l’Université de
-Neuchâtel;
-c) Avoir satisfait aux exigences prévues par le présent règlement et par le plan
+a) être immatriculée à l’Université de Neuchâtel et être inscrite à la Faculté des
+sciences dans le cursus de Bachelor considéré;
+b) avoir été immatriculée au moins trois semestres à l’Université de Neuchâtel;
+c) avoir satisfait aux exigences prévues par le présent règlement et par le plan
 d’études du cursus de Bachelor considéré.
 
+8)
+9)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+3
+
+416.320
 CHAPITRE 3
 Maîtrise universitaire ès sciences (Master of Science)
 Maîtrise
@@ -225,10 +244,6 @@ Art. 10 1Le cursus de Maîtrise universitaire ès sciences doit permettre à tou
 personne candidate d’approfondir ses connaissances dans au moins une
 discipline en sciences et acquérir ainsi les compétences nécessaires à une
 activité professionnelle.
-
-3
-
-416.320
 2
 
 La Faculté des sciences propose les cursus de Master suivants:
@@ -248,25 +263,26 @@ l’Université de Lausanne) (Master of Science in Biogeosciences).
 Conditions
 d’admission
 
-Art. 11 1Sont admissibles dans un cursus de Master, les personnes titulaires
-d’un Bachelor dans la même branche d’études délivré par une Haute école
-universitaire suisse ou d’un titre jugé équivalent.
+Art. 1110) 1Sont admissibles dans un cursus de Master, les personnes
+titulaires d’un Bachelor dans la même branche d’études délivré par une Haute
+école universitaire suisse ou d’un titre jugé équivalent.
 2
 
 Si un titre n’est jugé que partiellement équivalent, l’accès au cursus de Master
 est possible moyennant un complément de maximum 60 crédits ECTS. Le
-contenu des compléments est fixé dans un contrat pédagogique entre la
+contenu du complément est fixé dans un contrat pédagogique entre la
 personne concernée et le décanat.
 Organisation des
 cursus d’études
 
-Art. 12 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule sur
-trois ou quatre semestres, selon un plan d’études établi par la Faculté.
+Art. 1211) 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule
+sur trois ou quatre semestres, selon un plan d’études établi par la Faculté.
 2
 
 La durée maximale des études de Master est de cinq semestres pour un
 Master à 90 crédits ECTS et de six semestres pour un Master à 120 crédits
-ECTS.
+ECTS, sous peine d’élimination. Sur requête motivée et pour de justes motifs,
+le décanat peut prolonger ce délai.
 3
 
 Lorsqu’il existe de justes motifs, le décanat peut autoriser des études à temps
@@ -274,18 +290,36 @@ partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et la personne concernée.
 Travail de Master
 
-Art. 13 1Le travail de Master est un travail personnel de recherche qui est
-présenté à la fin des études de Master. Le sujet du travail de Master doit être
-préalablement agréé par le professeur ou la professeure responsable.
+Art. 1312) 1Le travail de Master est un travail personnel de recherche qui est
+présenté à la fin des études de Master. Il est effectué sous la responsabilité
+d’un membre du corps professoral, à l’exception des chargés de cours et
+d’enseignement. Le sujet du travail de Master doit préalablement être agréé
+par le responsable ou la responsable.
+
+10)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+12)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+11)
+
+4
+
+416.320
 2
 
 En principe, le travail de Master est rédigé en français. Toutefois, avec
-l’accord du professeur ou de la professeure responsable, il peut être rédigé
+l’accord de la personne responsable du travail de Master, il peut être rédigé
 dans une autre langue, notamment en anglais, allemand ou italien.
 3
 
 Le travail de Master doit être évalué par une note suffisante. S’il est évalué
 par une note insuffisante, il doit être refait et ne peut être compensé.
+4
+
+Les modalités de validation du travail de Master pour chaque cursus sont
+précisées dans une directive ratifiée par le rectorat.
 Conditions
 d’obtention du
 Master
@@ -296,10 +330,6 @@ a) Être immatriculée à l’Université de Neuchâtel et inscrite à la Facult
 sciences dans le cursus de Master considéré;
 b) Avoir été immatriculée au moins deux semestres à l’Université de
 Neuchâtel;
-
-4
-
-416.320
 c) Avoir satisfait aux exigences prévues par le présent règlement et par le plan
 d’études du cursus de Master considéré, notamment avoir rendu un travail
 de Master jugé suffisant.
@@ -335,14 +365,21 @@ premier semestre d’études. Cette procédure s’applique par analogie aux
 modifications de plan d’études.
 Mode d’évaluation
 
-Art. 17 1En principe, chaque enseignement prévu par les plans d’études fait
+Art. 1713) 1En principe, chaque enseignement prévu par les plans d’études fait
 l’objet d’une évaluation sous forme d’un examen oral ou écrit ou d’un mode
 alternatif d’évaluation.
 2
 
-Les modes alternatifs d’évaluation ont lieu en dehors de toute session
-d’examens, durant le semestre ou à la fin d’un cours bloc. Les dates et les
-modalités sont annoncées par écrit au début de l’enseignement concerné.
+Les modes alternatifs d’évaluation ont lieu, en principe, en dehors de toute
+session d’examens, durant le semestre ou à la fin d’un cours bloc. Les dates et
+les modalités sont annoncées par écrit au début de l’enseignement concerné.
+13)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+5
+
+416.320
 Acquisition et
 comptabilisation
 des crédits ECTS
@@ -353,10 +390,12 @@ pour cette prestation.
 
 Equivalences
 
-Art. 19 1La personne candidate à l’un des titres ou grades de la Faculté, qui a
-effectué des prestations d’études auprès d’une autre Haute école ou un séjour
-de mobilité dans une autre université, peut demander les équivalences
-comprenant la note reçue pour les prestations d’études effectuées.
+Art. 1914) 1La personne candidate à l’un des titres ou grades de la Faculté, qui
+a effectué des prestations d’études auprès d’une autre Haute école ou un
+séjour de mobilité dans une autre université, peut demander les équivalences
+comprenant la note reçue pour les prestations d’études effectuées. Toutefois,
+les équivalences accordées ne peuvent dépasser 90 ECTS pour un cursus de
+Bachelor et 30 ECTS pour un cursus de Master.
 2
 
 Sur préavis du directeur ou de la directrice de l’institut concerné, le décanat
@@ -367,13 +406,8 @@ le doyen ou la doyenne.
 
 Une équivalence ne peut être octroyée que si l’étudiant ou l’étudiante a
 obtenu une note suffisante ou une appréciation réussie à la dernière évaluation
-passée pour la matière considérée. Le cas échéant, les crédits ECTS
-
-5
-
-416.320
-correspondants sont comptabilisés dans le cursus pour lequel la demande a
-été faite.
+passée pour la matière considérée. Le cas échéant, des crédits ECTS sont
+comptabilisés dans le cursus pour lequel la demande a été faite.
 4
 
 La personne qui obtient l’équivalence demandée renonce à son droit à passer
@@ -423,6 +457,13 @@ valablement inscrite à l’enseignement et à l’examen.
 
 L’inscription aux examens se fait en ligne via le site internet de l’Université au
 moyen du système informatique ad hoc mis à disposition. Les délais
+14)
+
+6
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+416.320
 d’inscription sont fixés par le décanat et publiés sur le site internet de la
 Faculté au début de chaque année académique.
 3
@@ -448,12 +489,8 @@ Cette disposition s’applique par analogie aux autres modes d’évaluation.
 Retrait avant le
 premier examen
 
-6
-
 Art. 24 1Passé le délai fixé à l’article 23, la personne candidate ne peut se
 retirer de la session d’examens que pour raison impérieuse (par exemple:
-
-416.320
 maladie, accident, décès d’un proche), moyennant une requête écrite
 adressée sans délai au doyen ou à la doyenne et accompagnée des
 justificatifs nécessaires.
@@ -499,6 +536,10 @@ ne l'empêche pas de se présenter aux examens ultérieurs de la session.
 
 Le présent article s’applique par analogie aux autres modes d’évaluation et à
 l’absence à une évaluation.
+
+7
+
+416.320
 Fraude
 
 Art. 26 1En cas de fraude à un examen, la personne candidate est réputée
@@ -525,31 +566,24 @@ Un examen écrit doit durer au moins 1 heure, mais ne peut pas excéder 4
 heures. Il se déroule sous la surveillance d'un membre du corps professoral
 ainsi que de collaborateurs ou collaboratrices de l'enseignement et de la
 recherche.
-
-7
-
-416.320
-
 Jury
 
-Art. 28 1Le jury des épreuves orales et écrites est composé de deux
+Art. 2815) 1Le jury des épreuves orales et écrites est composé de deux
 membres au moins, dont le responsable de l'enseignement. Si l’examen porte
 sur des enseignements donnés par plusieurs enseignants ou enseignantes,
 chacun ou chacune d'eux doit faire partie du jury.
-un examen, un seul responsable de l’enseignement est présent, le
-jury doit être complété par un autre membre du corps professoral ou des
+2Si pour un examen oral, un seul responsable de l’enseignement est présent,
+
+le jury doit être complété par un autre membre du corps professoral ou des
 collaborateurs ou collaboratrices de l’enseignement et de la recherche, ou
 encore par un expert ou une experte externe à l'Université.
-2Si pour
+3En cas d’empêchement d’un membre d'un jury, un des membres du décanat
 
-3En
-
-cas d’empêchement d’un membre d'un jury, le doyen ou la doyenne
 désigne un remplaçant ou une remplaçante.
 Résultat des
 évaluations
 
-Art. 29 1Chaque évaluation est en principe appréciée par une note dont
+Art. 2916) 1Chaque évaluation est en principe appréciée par une note dont
 l’échelle va de 1 (la plus mauvaise) à 6 (la meilleure). Une note inférieure à 4
 ou une appréciation «échec» représente une prestation insuffisante.
 2Seule la fraction 0,5 est admise.
@@ -574,84 +608,101 @@ repassée.
 
 évaluation est répétée, seule la dernière note ou appréciation
 obtenue est prise en compte.
+15)
+16)
+
+8
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+416.320
 7Le même enseignement ne peut pas faire l’objet d’une évaluation plus de trois
 
-fois pour un bachelor ou un master et plus de deux fois pour un doctorat.
+fois pour un bachelor et plus de deux fois pour un master ou pour l’acquisition
+de crédits ECTS complémentaires en application de l’article 40bis al. 4 du
+présent règlement.
 Procédure
 d’évaluation
 spéciale
 
-Art. 30 1A la fin de chaque session d’examens, le décanat organise une
+Art. 3017) 1A la fin de chaque session d’examens, le décanat organise une
 consultation afin d’apprécier, sur la base de l’ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2Le décanat convoque au besoin les membres du corps professoral concernés
 
 qui doivent se tenir à disposition.
-3Avec
+3Après consultation du jury de l'examen concerné, le décanat peut corriger le
 
-l'accord du jury de l'examen concerné, le décanat peut corriger le
 résultat en faveur de l’étudiant ou l’étudiante.
 4Les membres du corps professoral n'ont aucune compétence pour modifier de
 
 leur propre chef les notes décernées.
-Réussite d’un
-module
+Art. 31 et 3218)
+Art. 33
+Calcul de la
+moyenne générale 2
 
-Art. 31 1La note du module est obtenue par la pondération de l’ensemble des
-notes des enseignements le composant en fonction des crédits ECTS. Elle est
-calculée au centième et arrondie au demi-point le plus proche.
-2Un module dont la note est de 4 au moins est acquis et ne peut plus être
+19)
 
-examiné dans le cadre du plan d’études.
+1
 
-8
+Abrogé.
 
-416.320
-3Un module dont la note est inférieure à 4 entraîne un échec et ne peut pas
-
-être compensé. En cas d’échec du module, la personne candidate doit refaire
-toutes les évaluations insuffisantes du module.
-Réussite d’une
-année
-
-Réussite du titre
-
-Art. 32 Une année est considérée comme réussie lorsque chaque module
-composant le plan d’études est acquis au sens de l’article 31, alinéa 2.
-Art. 33 1Peut prétendre à l’obtention du titre la personne qui a acquis chaque
-module au sens de l’article 31, alinéa 2 et qui n’a pas dépassé la durée
-maximale des études au sens des articles 7, alinéa 2 et 12, alinéa 2.
-2La moyenne générale du titre est la moyenne pondérée des notes de tous les
-
-modules prévus par le plan d’études. Elle est calculée au centième.
+La moyenne générale du titre est le résultat de la pondération des moyennes
+de modules et des notes d’enseignements isolés, par le nombre de crédits
+ECTS attribués à chacun d’eux. Elle est calculée au centième.
 3
 
 Les notes et crédits ECTS supplémentaires acquis qui ne sont pas requis
 pour l’obtention du titre ne comptent pas dans le calcul de la moyenne.
 Echec simple
 
-Art. 34 Est en situation d’échec, la personne candidate qui:
-a) Sans dérogation du doyen ou de la doyenne ne se présente pas à une
+Art. 3420) Est en situation d’échec, la personne candidate qui:
+a) sans dérogation du doyen ou de la doyenne ne se présente pas à une
 évaluation à laquelle elle était inscrite, sous réserve des dispositions de
 l’article 23;
-b) Obtient une note inférieure à 3 ou une appréciation «échec» à une
+b) obtient une note inférieure à 3 ou une appréciation «échec» à une
 évaluation;
-c) Ne satisfait pas aux conditions de réussite d’un module ou d’une évaluation
-isolée;
-d) Se rend coupable de fraude ou de plagiat au sens de l’article 26.
+c) abrogé;
+d) se rend coupable de fraude ou de plagiat au sens de l’article 26.
 
 Echec définitif
 
-Art. 35 Est en situation d’échec définitif, l’étudiant ou l’étudiante qui:
-a) Lors de son troisième et ultime essai, obtient une note éliminatoire ou une
+Art. 3521) 1Est en situation d’échec définitif, l’étudiant ou l’étudiante en cursus
+de Bachelor qui:
+a) lors de son troisième et ultime essai, obtient une note éliminatoire ou une
 appréciation « échec » à une évaluation d’un enseignement obligatoire;
-b) Lors de son troisième et ultime essai, obtient une note insuffisante à un
-module au sens de l’article 31, alinéa 3;
-c) Dépasse la durée maximale pour la passation des examens au sens de
+b) après avoir épuisé toutes les possibilités de tentatives, obtient une moyenne
+insuffisante à un module;
+c) dépasse la durée maximale pour la passation des examens au sens de
 l’article 8, alinéa 3;
-d) Dépasse la durée maximale pour le cursus suivi au sens des articles 7,
-alinéa 2 et 12, alinéa 2.
+17)
 
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Abrogés par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+19)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+20)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+21)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+18)
+
+9
+
+416.320
+d) dépasse la durée maximale pour le cursus suivi, au sens de l’article 7,
+alinéa 2.
+2
+
+Est en situation d’échec définitif, l’étudiant ou l’étudiante en cursus de Master
+qui:
+a) lors de son second essai, obtient une note éliminatoire ou une appréciation
+«échec» à une évaluation d’un enseignement obligatoire;
+b) après avoir épuisé toutes les possibilités de tentatives, obtient une moyenne
+insuffisante à un module;
+c) dépasse la durée maximale pour le cursus au sens de l’article 12, alinéa 2.
 Résultats
 
 Art. 36 1Les résultats des examens ne sont pas communiqués avant la fin de
@@ -669,10 +720,6 @@ Mention
 
 Art. 37 1Tout titre de Bachelor ou de Master délivré porte la mention
 «excellent» si la moyenne générale est de 5.75 au moins, la mention «très
-
-9
-
-416.320
 bien» si la moyenne générale est de 5.5 au moins et la mention «bien» si la
 moyenne est de 5.0 au moins, sous réserve de l’alinéa 2.
 2
@@ -684,13 +731,13 @@ insuffisante (ou appréciation «échec») pour le cursus de Master, et ce
 indépendamment du fait que la note ait été repassée ou compensée.
 Remise du titre
 
-Art. 38 1Une fois que la personne candidate a rempli toutes les conditions de
-réussite du titre, le titre correspondant lui est conféré.
+Art. 3822) 1Une fois que la personne candidate a rempli toutes les conditions
+de réussite du titre, le titre correspondant lui est conféré.
 2En
 
 plus du titre de Bachelor ou de Master, un supplément au diplôme est
 remis.
-3La cérémonie de remise des diplômes a lieu une fois par année.
+3La cérémonie de remise des titres a lieu une fois par année.
 
 CHAPITRE 5
 Doctorat
@@ -704,53 +751,79 @@ scientifiques étendues et approfondies.
 Conditions
 d’admission
 
-Art. 40 1Sont admissibles en doctorat, les personnes titulaires d’un Master
-d’une Haute école universitaire européenne dans une des branches enseignée
-à la Faculté ou d’un titre jugé équivalent. Dans ce dernier cas, la personne
-candidate doit présenter une demande de reconnaissance de titre au décanat
-qui doit être approuvée avant son immatriculation.
+Art. 4023) 1Sont admissibles en filière de doctorat, les personnes titulaires
+d’un Master d’une Haute école universitaire soumise au système de Bologne
+dans une des branches enseignée à la Faculté ou d’un titre jugé équivalent.
+
+22)
+23)
+
+10
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+416.320
+Dans tous les cas, une demande de reconnaissance de titre doit être faite au
+décanat au moment de l’immatriculation.
 2
 
 La personne candidate au doctorat et son sujet de thèse doivent être
-acceptés par un directeur ou une directrice de thèse qui rédige et signe une
-lettre d’acceptation. Le dossier complet est transmis au décanat.
+acceptés par un directeur ou une directrice de thèse.
 3
 
-La personne candidate au doctorat doit joindre à sa demande
-d’immatriculation la lettre d’acceptation de son directeur ou de sa directrice de
-thèse ainsi que le cas échéant, la décision de reconnaissance du titre du
-décanat.
-4Le décanat peut imposer à toute personne candidate ayant obtenu un Master
+Abrogé.
 
-sans mention au sens du présent règlement, ou avec une branche d'études qui
-ne correspond pas au domaine de la thèse, de passer un examen préliminaire
-écrit ou oral dans la discipline dont relève le sujet de thèse. Le décanat fixe
-l'objet et l'échéance de l'examen et désigne les professeurs et professeures
-responsables. La personne candidate est éliminée du cursus d’études de
-doctorat si elle échoue à l’examen.
-5La règle de l’alinéa précédent peut s’appliquer par analogie aux personnes
+4Abrogé.
+5Abrogé.
+6Abrogé.
 
-provenant d'une université non européenne.
-6Le décanat, sur préavis du directeur ou de la directrice de thèse, peut imposer
+Procédure
+d’admission
 
+Art. 40bis24) 1La personne candidate s’immatricule à l’Université en règle
+générale dès le début de ses démarches. Le dossier d’immatriculation
+comprend, en plus du formulaire de demande d’immatriculation, une lettre
+d’acceptation et un préavis de reconnaissance de titre signés par le directeur
+ou la directrice de thèse. Le directeur ou la directrice de thèse en informe par
+écrit le décanat.
+2
+
+Sur la base du préavis du directeur ou de la directrice de thèse, le décanat
+décide de la reconnaissance de titre.
+3
+
+S’il l’estime nécessaire, le décanat peut imposer à toute personne candidate
+ayant obtenu un Master dans une branche d’études qui ne correspond pas au
+domaine de la thèse de passer un examen préliminaire écrit ou oral dans la
+discipline dont relève le sujet de thèse.
+4
+
+Le décanat, sur préavis du directeur ou de la directrice de thèse, peut imposer
 à la personne candidate l’acquisition de crédits ECTS complémentaires. La
 validation de ces crédits ECTS est soumise aux règles du chapitre 4 du
 présent règlement et fait l’objet d’un contrat pédagogique qui fixe une
 échéance pour l’acquisition de ces crédits.
-
-10
-
-416.320
 Direction de la
 thèse
 
-Art. 41 Le directeur ou la directrice de thèse doit être choisi parmi les
-professeurs et professeures ordinaires, les professeurs et professeures
-extraordinaires, les professeurs assistants et professeures assistantes ou les
-directeurs ou directrices de recherche de la Faculté. Le décanat peut autoriser
-une personne n'appartenant pas à l'une de ces catégories à fonctionner
-comme directeur, directrice, co-directeur ou co-directrice de thèse.
+Art. 4125) 1Le directeur ou la directrice ou le co-directeur ou la co-directrice de
+la thèse doit être choisi parmi les professeurs et professeures ordinaires, les
+professeurs et professeures extraordinaires, les professeurs assistants et
+professeures assistantes, les directeurs ou directrices de recherche de
+l’Université.
+2
 
+Les privat-docents et professeurs associés, professeures associées, de la
+Faculté peuvent sur demande au décanat être autorisés à diriger ou co-diriger
+une thèse. Cette autorisation peut être limitée dans le temps.
+3
+
+Sur demande motivée et pour la direction ou la co-direction d’une thèse
+précise, le décanat peut autoriser des personnes n’appartenant pas à l’une des
+catégories décrites aux alinéas 1 et 2 à diriger ou co-diriger une thèse. La
+demande doit être faite au décanat avant que la personne candidate ne
+dépose sa demande d’immatriculation.
 Langue de la
 thèse
 
@@ -759,119 +832,174 @@ entre la personne candidate et le directeur ou la directrice de thèse, elle peu
 être rédigée dans l’une des autres langues officielles suisses (allemand ou
 italien) ou en anglais.
 
-Remise du
-manuscrit et jury
+24)
+25)
+
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+11
+
+416.320
+Approbation du
+Art. 42bis26) 1Le directeur ou la directrice de thèse remet le projet de thèse, le
+projet de thèse et curriculum vitae et soumet la composition du jury de thèse au Conseil des
+désignation du jury
+professeurs pour approbation.
 de thèse
+2Le jury de thèse est composé de trois membres au moins, tous titulaires d'un
 
-Art. 43 1La personne candidate doit remettre au directeur ou à la directrice de
-thèse un manuscrit résumant les résultats de ses travaux de recherche. Ce
-manuscrit peut comprendre des publications faites ou en cours.
-2En temps opportun, le directeur ou la directrice de thèse transmet au décanat
+doctorat. Le directeur ou la directrice et, le cas échéant, le co-directeur ou la
+co-directrice de thèse en font partie. Le jury de thèse doit comprendre au
+moins deux membres internes, et au moins un expert ou une experte externe.
+3
 
-un préavis sur l'achèvement du travail et propose le jury de thèse. La
-composition du jury est arrêtée par le décanat.
-3Le jury de thèse est composé de trois membres au moins, tous titulaires d'un
+Au moins trois membres du jury de thèse sont désignés comme rapporteur-s
+ou rapporteure-s. Un expert ou une experte externe au moins est
+obligatoirement désigné-e comme rapporteur ou rapporteure.
+Remise du
+manuscrit et thèse
+par article
 
-doctorat. Le directeur ou la directrice et, le cas échéant, le codirecteur ou la
-codirectrice de thèse en font partie. Le jury de thèse doit comprendre au moins
-deux membres internes à l'Université de Neuchâtel et un expert ou une
-experte externe à l'Université de Neuchâtel.
-4Lorsque
+Art. 4327) 1La personne candidate remet le manuscrit de thèse au directeur ou
+à la directrice de thèse. Ce manuscrit peut comprendre des publications faites
+ou en cours. Le cas échéant, les droits de republication dans la thèse doivent
+être acquis.
+2
 
-le jury de thèse a été désigné, la personne candidate remet son
-curriculum vitae au secrétariat de la Faculté.
+Pour les thèses par article (publications parues ou en cours), le manuscrit doit
+contenir un chapitre de synthèse.
+3Abrogé.
+4Abrogé.
+
 Convocation du
 jury
 
-Art. 44 1Le directeur ou la directrice de thèse transmet le manuscrit aux
-membres du jury au minimum trois semaines avant la soutenance et désigne
-trois membres du jury au moins comme rapporteurs.
+Art. 4428) 1Le doctorant ou la doctorante remet un exemplaire de sa thèse au
+directeur ou à la directrice qui, s’il ou elle juge la thèse recevable, invite le
+doctorant ou la doctorante à en soumettre un exemplaire aux autres membres
+du jury au minimum trois semaines avant la soutenance.
 2Le
 
 directeur ou la directrice de thèse décide de la date de la soutenance,
 d’entente avec la personne candidate et les autres membres du jury. Il ou elle
 transmet l’information au secrétariat de la Faculté.
-3Les
+3
 
-membres du jury désignés rapporteurs font parvenir leur rapport au
-directeur ou à la directrice de thèse avant la soutenance.
+Les membres du jury désignés rapporteurs font parvenir leur rapport dûment
+signé au directeur ou à la directrice de thèse avant la soutenance. Chaque
+rapport contient un préavis se déclinant comme suit:
+a) travail recevable (éventuellement avec des corrections mineures);
+b) travail nécessitant des corrections majeures;
+c) travail inacceptable.
+4
+
+Si un rapporteur ou une rapporteure juge le manuscrit inacceptable, ce qui
+correspond à un échec, le jury peut ajourner la soutenance. Il en informe le
+décanat.
 Soutenance de
-Art. 45 1La soutenance de thèse consiste en un examen oral d'au moins une
+Art. 4529) 1La soutenance de thèse consiste en un examen oral d'au moins
 thèse, manuscrit et
-heure, partant du manuscrit et s'étendant au domaine de travail de la personne
+une heure, partant du manuscrit et s'étendant au domaine de travail de la
 présentation
-candidate. Elle est présidée par le directeur ou la directrice de thèse et se
+personne candidate. Elle est présidée par le directeur ou la directrice de thèse
 publique
 
-déroule en présence de trois membres du jury au moins. Elle a lieu en dehors
-des sessions d’examens. Le doyen ou la doyenne peut accorder des
-dérogations.
-2Avec
+ou par un membre interne du jury et se déroule en présence de trois membres
+du jury au moins.
 
-l'approbation du décanat, le doyen ou la doyenne peut dispenser un
-expert ou une experte externe à l'Université d'être présent à la soutenance. Il
-ou elle peut désigner alors un suppléant ou une suppléante choisi dans le
-corps professoral de la Faculté.
-3A la suite de la soutenance, le directeur ou la directrice de thèse fait parvenir
+26)
 
-au doyen ou à la doyenne, dans le délai d'une semaine, les rapports des
-membres du jury ainsi qu'un rapport relatif à la soutenance elle-même. Dans
-ce rapport, signé par tous les experts, figure une appréciation du travail de la
-personne candidate et de la soutenance de thèse. Le décanat autorise la
-11
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+28)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+29)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+27)
+
+12
 
 416.320
-présentation publique de la thèse, si le jury propose d’accepter le travail et
-considère la soutenance comme réussie. Si le jury juge la soutenance
-insuffisante, il peut demander à la personne candidate de présenter des
-compléments lors d'une séance ultérieure.
-4Un exemplaire au moins du manuscrit corrigé doit être remis par la personne
+2Avec
 
-candidate à l'institut dont il dépend.
-5Sur
+l'approbation du décanat, le doyen ou la doyenne peut autoriser un
+expert ou une experte externe à l'Université à suivre la soutenance par
+téléconférence.
+3A la suite de la soutenance, le directeur ou la directrice de thèse fait parvenir
 
-proposition du directeur ou de la directrice de thèse, le doyen ou la
-doyenne fixe la date de la présentation publique, présidée par lui-même ou par
-un membre du décanat. Elle a lieu durant la période des cours et hors
-examens, au plus tôt deux semaines après la soutenance réussie et au plus
-tard dans le courant du semestre suivant. Le doyen ou la doyenne peut
-accorder des dérogations.
+au doyen ou à la doyenne, dans le délai d’un mois, les rapports des membres
+du jury ainsi qu'un rapport relatif à la soutenance elle-même. Dans ce rapport,
+signé par tous les experts, figure une appréciation du travail de la personne
+candidate et de la soutenance de thèse. Si un membre externe du jury a
+assisté à la soutenance par téléconférence, il approuve le rapport de
+soutenance en envoyant un courriel en ce sens au doyen ou à la doyenne.
+4
+
+L’appréciation du jury de thèse suite à la soutenance se décline comme suit:
+
+a) la soutenance est réussie. Des corrections mineures peuvent être exigées
+et le manuscrit final doit être remis au directeur ou à la directrice de thèse
+un mois au plus tard après la soutenance.
+b) si des corrections majeures doivent être effectuées, le directeur ou la
+directrice de thèse informe le candidat ou la candidate des corrections à
+faire telles que demandées par le jury et du délai fixé. Une nouvelle
+soutenance doit avoir lieu au plus tard un an après la première soutenance
+et le candidat ou la candidate peut demander à ce qu’un nouveau jury de
+thèse soit constitué. Les dispositions des articles 43 à 46 s’appliquent par
+analogie.
+5
+
+Si lors de la seconde soutenance, la personne candidate n’obtient pas la
+mention « réussie », alors elle est en échec définitif.
+Présentation
+publique
+
+Art. 45bis30) 1Sur proposition du directeur ou de la directrice de thèse, le
+doyen ou la doyenne fixe la date de la présentation publique, présidée par luimême ou par un membre du décanat.
+2
+
+La présentation publique ne peut avoir lieu qu’après la remise du rapport de
+soutenance au décanat. La remise doit être effectuée au plus tôt deux
+semaines après la soutenance et au plus tard six mois après la soutenance.
 Imprimatur
 
-Art. 46 L'imprimatur est accordé par le doyen ou la doyenne sur préavis du
-directeur ou de la directrice de thèse. Si la thèse est publiée in extenso,
-l'imprimatur doit apparaître sur chaque exemplaire de la thèse. Si elle est
-publiée sous forme d'articles, il doit être apposé au verso de la première page
-de couverture et la liste des publications doit apparaître au recto de la
-deuxième page de couverture, avec une mention de l'endroit où le texte
-complet de la thèse est déposé.
+Art. 4631) L'imprimatur est accordé par le doyen ou la doyenne sur préavis du
+directeur ou de la directrice de thèse. L'imprimatur doit apparaître sur chaque
+exemplaire de la thèse.
 
 Forme et nombre
 d’exemplaires
 
-Art. 47 1La forme et le nombre d’exemplaires requis sont réglés par les
+Art. 4732) 1La forme et le nombre d’exemplaires requis sont réglés par les
 dispositions en vigueur édictées par le service des bibliothèques.
-2L'impression
+2Abrogé.
+3Abrogé.
+4
 
-peut être effectuée in extenso sur support papier, numérique,
-électronique ou sous forme d'un ou de plusieurs articles. Ces articles doivent
-représenter l'essentiel du travail de thèse. Le directeur ou la directrice de thèse
-est responsable du choix des articles.
-3Les
-
-tirés à part sont réunis dans un dossier qui porte le titre, le nom de
-l'auteur ou auteure et une note mentionnant qu'il s'agit d'une forme réduite de
-la thèse pour l'obtention du grade de docteur ès sciences de l'Université de
-Neuchâtel.
-Grade docteur ès
+Un exemplaire au moins du manuscrit corrigé doit être remis par la personne
+candidate à l'institut dont il dépend.
+Titre de docteur ès Art. 4833)
 sciences
 
-Art. 48 Lorsque la soutenance de thèse est réussie, le doyen ou la doyenne
-délivre, sur demande, une attestation à la personne candidate. Le grade de
-docteur ès sciences est décerné par l'Université de Neuchâtel. Il n'est pas
-conféré avant le dépôt des exemplaires requis par les règles en vigueur. Le
-diplôme de docteur porte la date de la soutenance de thèse.
+Lorsque la soutenance de thèse est réussie, le doyen ou la
+doyenne délivre, sur demande, une attestation à la personne candidate. Le
+titre de docteur ès sciences est décerné par l'Université de Neuchâtel. Il n'est
+30)
 
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+32)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+33)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+31)
+
+13
+
+416.320
+pas conféré avant le dépôt des exemplaires requis par les règles en vigueur.
+Le titre de docteur porte la date de la soutenance de thèse.
 Doctorat en
 cotutelle
 
@@ -888,13 +1016,9 @@ conformément au règlement spécifique de la formation concernée.
 
 Attestation
 
-12
-
 Art. 51 1En accord avec l’enseignant ou l’enseignante responsable, la Faculté
 peut décerner des attestations lorsque les enseignements suivis ne font pas
 partie du plan d’études.
-
-416.320
 2Tout
 
 étudiant ou étudiante qui se présente à une évaluation qui n’est pas
@@ -921,7 +1045,7 @@ loi sur l'Université, du 5 novembre 2002.
 2La
 
 loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794), est applicable.
+197934), est applicable.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -934,11 +1058,21 @@ moment de son entrée en vigueur.
 2
 
 Il abroge dès son entrée en vigueur le règlement d’études et d’examens de la
-Faculté des sciences, du 22 juin 20045).
+Faculté des sciences, du 22 juin 200435).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+34)
+35)
+
+14
+
+RSN 152.130
+FO 2004 N° 78
+
+416.320
 Dispositions
 transitoires
 
@@ -951,12 +1085,15 @@ c) Baccalauréat universitaire ès sciences en micro et nanosciences;
 d) Baccalauréat universitaire ès sciences en sciences de la Terre (BENEFRI);
 e) Baccalauréat universitaire ès sciences en physique.
 
+Disposition transitoire à la modification du 29 mai 201236)
+Les dispositions des articles 29, alinéa 7 et 35 alinéa 2, lettres a) et b) ne
+s’appliquent qu’aux étudiantes et étudiants qui débutent leur cursus de Master
+à la rentrée académique 2012-2013.
+
 Règlement ratifié par le rectorat, le 5 juillet 2010.
 
-4)
-5)
+36)
 
-RSN 152.130
-FO 2004 N° 78
+FO 2012 N°36
 
-13
+15
